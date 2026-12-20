@@ -1723,361 +1723,361 @@ God willing, it won't happen. But again, somehow, the San Diego Fast Blaster cau
 [02:34:46] Art Bell:  
 Hello?
 
-[02:34:47] Caller 8 (Mario):  
+[02:34:47] Caller 7 (Mario):  
 Good mo—good morning.
 
 [02:34:47] Art Bell:  
 Yes, sir.
 
-[02:34:48] Caller 8 (Mario):  
+[02:34:48] Caller 7 (Mario):  
 How are you?
 
 [02:34:49] Art Bell:  
 I'm fine. What is your first name, and where are you?
 
-[02:34:52] Caller 8 (Mario):  
+[02:34:52] Caller 7 (Mario):  
 My name is Mario, and I'm in Welsh, Louisiana, right now.
 
 [02:34:55] Art Bell:  
 Okay, where is that?
 
-[02:34:57] Caller 8 (Mario):  
+[02:34:57] Caller 7 (Mario):  
 I'm between Lake Charles. I'm sorry, I'm on a cell phone. Between Lake Charles and Lafayette.
 
 [02:35:03] Art Bell:  
 Yes, sir.
 
-[02:35:04] Caller 8 (Mario):  
+[02:35:04] Caller 7 (Mario):  
 And the main thing is I'm. I took me 12 hours to get from New Orleans to where I'm at.
 
 [02:35:12] Art Bell:  
 Oh, so you're an evacuee?
 
-[02:35:14] Caller 8 (Mario):  
+[02:35:14] Caller 7 (Mario):  
 Yes, sir.
 
 [02:35:14] Art Bell:  
 Ah, you have a home in New Orleans?
 
-[02:35:16] Caller 8 (Mario):  
+[02:35:16] Caller 7 (Mario):  
 Yes, sir. And I'm very afraid with what's going to happen to my home.
 
 [02:35:19] Art Bell:  
 Yeah, I'm sure you are, and I'm sure just you've probably although you've been driving, so you probably haven't seen much of anything. Are you now in a place where you can you know stop and watch the media, or are?
 
-[02:35:30] Caller 8 (Mario):  
+[02:35:30] Caller 7 (Mario):  
 Well, I'm fortunate that my wife works for a company that owns a bunch of apartment complexes, and we were able to stop at one of them that had an opening, open residence, and we were able to take it over. But the main thing is, is what you're saying about New Orleans is, is I think it will never be a dead city. It's what you're saying, you know, it's an American city. We will be back. You know what I mean,
 
 [02:35:59] Art Bell:  
 Mario? If it was essentially destroyed, if this horrible mixture of stuff made it uninhabitable for a very long period of time, do you think the people of New Orleans would want to rebuild where it is now, or would they rebuild New Orleans in a new place?
 
-[02:36:13] Caller 8 (Mario):  
+[02:36:13] Caller 7 (Mario):  
 Just like they would in every Gulf Coast city in along the Gulf Coast, of course they would. You know, it's a great city. It's a city of history and great faith and everything. And we're all looking for this storm that passes by. I mean, I've cried like three times today just thinking about what could happen to my own home. You know, I bet. A long, I'm sorry, I'm nervous and everything, but just alone, just my home and my other friends' homes and businesses that I know they're in there. I'm afraid of what's going to happen to everybody there, and it's really heartbreaking for me.
 
 [02:36:54] Art Bell:  
 Mario, are you outside now?
 
-[02:36:56] Caller 8 (Mario):  
+[02:36:56] Caller 7 (Mario):  
 Yeah, I'm. I'm actually. There's wind blowing in my ear right now.
 
 [02:36:59] Art Bell:  
 I was going to say I can hear the wind affecting the cell phone.
 
-[02:37:03] Caller 8 (Mario):  
+[02:37:03] Caller 7 (Mario):  
 Yeah, I'm sorry. I had to get away from the radio because you said to get away from it.
 
 [02:37:07] Art Bell:  
 Fine, you were. You did the right thing. All right, Mario. So you've got everything at risk back home.
 
-[02:37:14] Caller 8 (Mario):  
+[02:37:14] Caller 7 (Mario):  
 Everything. And it's just, this is a. I came here with you know my, you know the titles to my house, my everything that I own and everything, and I'm sitting out here in the middle somewhere. I don't even know where the hell I'm at to tell you the truth. And it's just a heartbreaking situation, you know. We don't know what we're going to go back to.
 
 [02:37:34] Art Bell:  
 Are there a lot of people around you, Mario? Are a lot of other people who stopped roughly where you stopped?
 
-[02:37:40] Caller 8 (Mario):  
+[02:37:40] Caller 7 (Mario):  
 Yeah, but they don't. Unfortunately for myself, my from because of where my wife works at, that I'm able to be. I'm somewhere that other people aren't able to get to. It's not a regular hotel or anything. It's an apartment complex, and but you know you should see the people alongside the road. The things that I saw today were just. It was. It was a great. It was. This was the best evacuation I've ever seen from the city. I've been in two others before.
 
 [02:38:12] Art Bell:  
 And this, I don't think, Mario. I don't think they've ever evacuated a large American city.
 
-[02:38:16] Caller 8 (Mario):  
+[02:38:16] Caller 7 (Mario):  
 Not, not, not, not. I mean, we evacuated a few times before, but not because we had to before.
 
 [02:38:23] Art Bell:  
 Gotcha, gotcha.
 
-[02:38:24] Caller 8 (Mario):  
+[02:38:24] Caller 7 (Mario):  
 But this is the best one I've ever seen.
 
 [02:38:27] Art Bell:  
 So it went pretty well.
 
-[02:38:28] Caller 8 (Mario):  
+[02:38:28] Caller 7 (Mario):  
 It took us a long time to get here, but I think the reason why it took us a long time to get here is because there were quite a few rude people taking the emergency lane roads and covering those up when they shouldn't have been covered up, and doing a whole lot of things that shouldn't have been done. But you know,
 
 [02:38:46] Art Bell:  
 But still, by and large, you think it's gone well.
 
-[02:38:49] Caller 8 (Mario):  
+[02:38:49] Caller 7 (Mario):  
 Oh man, it's gone great.
 
 [02:38:50] Art Bell:  
 Okay, Mario, thank you very, very much for the call. There's an evacuee, somebody who left everything at home and just left, and I guess took, as he said the deed to the house, that sort of thing. Hope the deed means something. We're watching very carefully. It's a Category Four storm now. Winds remaining though, unfortunately, at 155 miles an hour, but downgraded to a Category Four with about 115 millibars right now. I think 115 millibars is correct or 915 millibars. Excuse me, and that is remarkably low. And that little fight they had on CNN that I was telling you about, he was trying to explain at the time how really low that was and what that would mean if you were actually looking at your barometer. Wildcard line, you're on the air. Good morning.
 
-[02:39:44] Caller 9 (Evie):  
+[02:39:44] Caller 8 (Evie):  
 Hello.
 
 [02:39:44] Art Bell:  
 Hi.
 
-[02:39:45] Caller 9 (Evie):  
+[02:39:45] Caller 8 (Evie):  
 Hi. Yeah. I was speaking to you before and got cut off.
 
 [02:39:50] Art Bell:  
 Oh, that's right. Your first name is?
 
-[02:39:52] Caller 9 (Evie):  
+[02:39:52] Caller 8 (Evie):  
 Evie.
 
 [02:39:53] Art Bell:  
 And where are you?
 
-[02:39:54] Caller 9 (Evie):  
+[02:39:54] Caller 8 (Evie):  
 I'm in Baker, Louisiana.
 
 [02:39:56] Art Bell:  
 Baker,
 
-[02:39:56] Caller 9 (Evie):  
+[02:39:56] Caller 8 (Evie):  
 Not too far, about an hour away. And we're getting some rain, but not a lot. But basically, I haven't been able to listen to the show. I've been on the phone with friends, and my friends are just flipping out, and it's starting to just sink in because we're not really accept because we're all from New Orleans, and we're all it's not really sinking in completely, and we just go to extremes. We're like, oh my god, the city's going to be gone, and then the next thing is, oh, maybe it'll be okay.
 
 [02:40:22] Art Bell:  
 Did you evacuate from New Orleans to Baker?
 
-[02:40:25] Caller 9 (Evie):  
+[02:40:25] Caller 8 (Evie):  
 Yes.
 
 [02:40:26] Art Bell:  
 You did.
 
-[02:40:26] Caller 9 (Evie):  
+[02:40:26] Caller 8 (Evie):  
 Yes, I did, and I have friends in Houston and friends in New Orleans still, and friends just all over the place, Tennessee, Florida, gosh, and people are just leaving. But every, I mean, I have one friend who is just his whole family is there. You know, not staying there, but you know, he just has they have several homes there and just so much. They all grew up there, and he's just really really worried. And a lot of friends just going to the school I go to the university down there. Where, you know, what if our school disappears? You know, it's such. I mean, it's such a cultural mecca. It's just such a wonderful city. And
 
 [02:41:05] Art Bell:  
 Well, then maybe our friend in San Diego has a good question for you, and that is that if we actually lost an American city, if we actually lost New Orleans, something horrible to contemplate. How would it affect America? We've never lost a city.
 
-[02:41:21] Caller 9 (Evie):  
+[02:41:21] Caller 8 (Evie):  
 No, I know. And honestly, Art, I-I have this-the thought of it. I think is really what's making people break down and what's making people freak out because just to contemplate it when we don't want to. And I don't-I-I wanted to call in to say with all of this mayhem and what you said with the anchor and everything freaking out on CNN. Just for everyone, please, please to just take a moment. And I-I mean, if you pray, that's your choice. Or just try and envision it. Try and envision it going the other way.
 
 [02:41:58] Art Bell:  
 All right, all right. Thank you very much. Yup. Look. Look. Yeah. I witnessed that fight on CNN. It's stress. People under severe stress sometimes break down a little bit. I mean, it just happens. It's human, and that tells you how dire this whole situation is. People trying to explain it. People trying to come up with words to convey what's happening or what might happen. These people are under enormous stress. This is. It's one of those moments in history, and we've had others, haven't we? 9/11, things that sort of tweaked the national consciousness. Well, this is one of those things, and so again, I'm not surprised that the Princeton eggs are jumping up and down like Mexican jumping beans right now, the consciousness of America, in fact, the world. I understand this story is really hitting hard in Great Britain, for example, and being followed very carefully around the world. They understand how vulnerable New Orleans is. They understand how strong this storm is, and so this story has taken immediate and almost total worldwide attention. East of the Rockies, you're on the air. Hi.
 
-[02:43:14] Caller 10 (Sandra):  
+[02:43:14] Caller 9 (Sandra):  
 Hi.
 
 [02:43:15] Art Bell:  
 What is your first name?
 
-[02:43:16] Caller 10 (Sandra):  
+[02:43:16] Caller 9 (Sandra):  
 Hi. It's Sandra, and I live in Pensacola.
 
 [02:43:19] Art Bell:  
 Yes, Sandra.
 
-[02:43:20] Caller 10 (Sandra):  
+[02:43:20] Caller 9 (Sandra):  
 Okay. The problem we're having, well, we're getting tropical force winds, our lights are flickering off and on.
 
 [02:43:26] Art Bell:  
 Oh, they are.
 
-[02:43:27] Caller 10 (Sandra):  
+[02:43:27] Caller 9 (Sandra):  
 Yeah, and some of the downtown's already flooded. Two main roads, the bridges are already closed. The problem we're having is our gas stations have no gas.
 
 [02:43:40] Art Bell:  
 In Pensacola.
 
-[02:43:41] Caller 10 (Sandra):  
+[02:43:41] Caller 9 (Sandra):  
 In Pensacola. Now we get our gas from Louisiana and Mississippi.
 
 [02:43:45] Art Bell:  
 Right.
 
-[02:43:47] Caller 10 (Sandra):  
+[02:43:47] Caller 9 (Sandra):  
 We've already been told we're going to have a gas shortage. Now then, on top of that, as of Friday, because we thought the storm was going to come in here, some gas stations were three dollars and nine tenths.
 
 [02:44:02] Art Bell:  
 Wow.
 
-[02:44:02] Caller 10 (Sandra):  
+[02:44:02] Caller 9 (Sandra):  
 Now then, we've got that. Now, what's it going to be like when we don't have any?
 
 [02:44:07] Art Bell:  
 Yeah, it's hard to imagine what's going to happen to the price and the availability of gasoline.
 
-[02:44:13] Caller 10 (Sandra):  
+[02:44:13] Caller 9 (Sandra):  
 Right. And when Ivan hit here, it looked like a war zone. It looked like Iraq. It was that bad. And I can just my heart goes out to New Orleans and to Mississippi.
 
 [02:44:26] Art Bell:  
 But at this point, you're way over in Pensacola, and you're getting feeder bands, and you're getting power that's going on and off.
 
-[02:44:33] Caller 10 (Sandra):  
+[02:44:33] Caller 9 (Sandra):  
 Yes.
 
 [02:44:34] Art Bell:  
 Okay, Sandra. Thank you very, very much for the report. We'll continue to move through with what we do here, talk radio west of the Rockies. You're on the air. Hi.
 
-[02:44:42] Caller 11 (Brian):  
+[02:44:42] Caller 10 (Brian):  
 Good evening, Art. This is Brian in Bakersfield on KNZR.
 
 [02:44:46] Art Bell:  
 Hi, Brian.
 
-[02:44:47] Caller 11 (Brian):  
+[02:44:47] Caller 10 (Brian):  
 Good evening. It's good to talk with you. And I've been trying to collect my thoughts here as best I can, listening to the calls that have been coming in.
 
 [02:44:56] Art Bell:  
 Right.
 
-[02:44:57] Caller 11 (Brian):  
+[02:44:57] Caller 10 (Brian):  
 And I know that you have been and were a good friend of the late Father Malachi Martin.
 
 [02:45:03] Art Bell:  
 Indeed, Brian, you're going to have to yell at me. You're not too loud here. I've got you sort of pumped up as high as I can get you.
 
-[02:45:08] Caller 11 (Brian):  
+[02:45:08] Caller 10 (Brian):  
 Sorry about that. Ain't that better?
 
 [02:45:10] Art Bell:  
 Better, yes.
 
-[02:45:11] Caller 11 (Brian):  
+[02:45:11] Caller 10 (Brian):  
 And I'm sure over the course of the conversations that you were privileged to have with Father Malachi Martin over the years, he discussed with you the aspect of temporal consequence for sin. There are eternal consequences for sin, ultimately, but there are also temporal consequences. That is, those consequences we suffer here on earth in time, and one of those is the natural phenomena, the natural effects of the various actions we perform on earth. Some being good and some being deleterious, and we don't seem to think about this until it hits us square in the face, as it were. And people tend to look at themselves and look at the people around them when something bad happens, when something on a huge scale happens, and ask, "Is it me? What did I do? Did I cause this?" Well, the answer is not necessarily directly, but we all play a part in our surroundings and the effects we have on each other and on ourselves. And I would like to take this opportunity to say, first of all, that I'm praying for New Orleans and everyone affected by the impending storm.
 
 [02:46:34] Art Bell:  
 It's a lot more than just New Orleans. There are many people that are going to be affected across, you know, thousands of miles.
 
-[02:46:42] Caller 11 (Brian):  
+[02:46:42] Caller 10 (Brian):  
 Of course, but I am a Catholic, and the main reason I say this is that I am convinced that the Catholic faith is true, and I know that many, many people find that outrageous and incredible.
 
 [02:46:57] Art Bell:  
 Not of the Catholic faith. Well, look, you're basically this comes down to a God is angry kind of call, right?
 
-[02:47:05] Caller 11 (Brian):  
+[02:47:05] Caller 10 (Brian):  
 Well, it comes down to the reality that we're all responsible ultimately for our destiny.
 
 [02:47:11] Art Bell:  
 So this is a result of sin. I'm not getting that wrong, right?
 
-[02:47:16] Caller 11 (Brian):  
+[02:47:16] Caller 10 (Brian):  
 No, you're correct.
 
 [02:47:17] Art Bell:  
 Yeah. Okay.
 
-[02:47:17] Caller 11 (Brian):  
+[02:47:17] Caller 10 (Brian):  
 But collectively, see, we have a hard time with the concept that we are all sinners, and the fact is that God many times uses one instance of justice to spare many, many other people if we take heed.
 
 [02:47:36] Art Bell:  
 Sir, sir, I'm going to agree with you that there's none that walks without sin, not on the globe right now. But I, I'm not going to cozy up to the concept of this is because of our sin that this hurricane, this terrible tragedy, may be about to hit New Orleans and whatever other damage and death it produces because of something we did. Not, not in that way, anyhow. On the other hand, I also don't rule out what you're saying. I'm not a person of great faith. I'm sort of a Christian. I know I'll get a million emails. You can't be a sort of a Christian, but I still have difficulty with the concept that this is a very directly a result of any sin. That's me right now, anyway. First-time caller line, you're on the air. Hello.
 
-[02:48:33] Caller 12 (Brenda):  
+[02:48:33] Caller 11 (Brenda):  
 Hello.
 
 [02:48:34] Art Bell:  
 Yes.
 
-[02:48:35] Caller 12 (Brenda):  
+[02:48:35] Caller 11 (Brenda):  
 This is Brenda. I'm sitting in my car, listening to rain out in the middle of nowhere. It's taken me hours to get here. I'm two states away, and I'm worried to death about these people in the Superdome.
 
 [02:48:45] Art Bell:  
 Where are you now, Brenda?
 
-[02:48:47] Caller 12 (Brenda):  
+[02:48:47] Caller 11 (Brenda):  
 I'm in Daphne, Alabama.
 
 [02:48:49] Art Bell:  
 Daphne, Alabama. And where did you come from?
 
-[02:48:52] Caller 12 (Brenda):  
+[02:48:52] Caller 11 (Brenda):  
 Gulfport, Mississippi.
 
 [02:48:53] Art Bell:  
 Gulfport, Mississippi.
 
-[02:48:56] Caller 12 (Brenda):  
+[02:48:56] Caller 11 (Brenda):  
 Northeast quadrant.
 
 [02:48:57] Art Bell:  
 Yeah.
 
-[02:48:58] Caller 12 (Brenda):  
+[02:48:58] Caller 11 (Brenda):  
 Where it would be hit really bad, but you think about all those people in the Superdome, and I really feel bad for any of those people that might be listening to us now. But when they say if you go to the top of the two-story building, you could not possibly be safe with the surges that are coming in-twenty-foot surges or so forth-in that Superdome below sea level.
 
 [02:49:21] Art Bell:  
 Yes.
 
-[02:49:22] Caller 12 (Brenda):  
+[02:49:22] Caller 11 (Brenda):  
 And nobody can tell me that it's sin that has caused these children sitting in the Superdome sleeping right now to even have to face that kind of a threat.
 
 [02:49:33] Art Bell:  
 Yeah, I don't buy into that concept myself.
 
-[02:49:36] Caller 12 (Brenda):  
+[02:49:36] Caller 11 (Brenda):  
 No, but I think everybody really needs to be praying for those people right now.
 
 [02:49:41] Art Bell:  
 Prayers.
 
-[02:49:41] Caller 12 (Brenda):  
+[02:49:41] Caller 11 (Brenda):  
 I would have taken everybody I could have out of there. However, the powers that be waited to the very last second. I feel to have announced this type of an emergency because he was criticized so badly last time for saying get out.
 
 [02:49:54] Art Bell:  
 Yeah, I am.
 
-[02:49:55] Caller 12 (Brenda):  
+[02:49:55] Caller 11 (Brenda):  
 It's so late, and it was so late that I could get out. I could barely get out when I did.
 
 [02:50:01] Art Bell:  
 And so, so did you wait? Did you wait until it was mandatory? Is that when you left?
 
-[02:50:06] Caller 12 (Brenda):  
+[02:50:06] Caller 11 (Brenda):  
 After it was mandatory.
 
 [02:50:08] Art Bell:  
 That's what I'm saying.
 
-[02:50:09] Caller 12 (Brenda):  
+[02:50:09] Caller 11 (Brenda):  
 Obligations at work, but they released me of that obligation. But as people in Louisiana, there's only one way in, one way out, and this fella, because he was criticized so badly, he waited until there was not a chance for a lot of people to get out. And so many people, there were just a couple people in a car, and they were saying, "Take a neighbor, help somebody."
 
 [02:50:28] Art Bell:  
 Yeah.
 
-[02:50:29] Caller 12 (Brenda):  
+[02:50:29] Caller 11 (Brenda):  
 All these one and two people in a car-they could have taken so many people out, but everybody was just panicked. By the time that announcement was made, they didn't have a chance.
 
 [02:50:38] Art Bell:  
 Well, I can't imagine the political dynamics that were behind this. I knew that it was a very incredibly, incredibly tough call. They have never evacuated a city of this size ever in all of our history that I know of, and the implications of doing it alone are staggering. I mean, they know that a certain amount of death and destruction and a lot of things will occur when you order an evacuation of you know of this magnitude. They know that, so it's a hard decision to make. And as you pointed out, there was one made before that may have brought additional pressure to bear here. But I sure as hell would not have wanted to be the person making that decision. Would you?
 
-[02:51:19] Caller 12 (Brenda):  
+[02:51:19] Caller 11 (Brenda):  
 Oh heavens, no, no. He really jumped the gun last time. I felt like I didn't think it was that much of a threat. Of course, I'm sitting in the sidelines saying it wasn't that bad of a threat. It was a bad rainstorm. That was it. This time is on the TV 24 hours before he makes that call, saying maybe I should. And then they're saying, would you send people house to house to try to get all these people out that can't get out on their own?
 
 [02:51:43] Art Bell:  
 Yeah.
 
-[02:51:43] Caller 12 (Brenda):  
+[02:51:43] Caller 11 (Brenda):  
 He just went around the question. He just danced right around it, and then you hear about people that are left in nursing homes. I understood that there was a nursing home that there was only one staff member left.
 
 [02:51:57] Art Bell:  
 Listen to me.
 
-[02:51:57] Caller 12 (Brenda):  
+[02:51:57] Caller 11 (Brenda):  
 Everybody else took off.
 
 [02:51:58] Art Bell:  
 Listen to me. We're coming up on a break. Do you have the ability to hold on?
 
-[02:52:05] Caller 12 (Brenda):  
+[02:52:05] Caller 11 (Brenda):  
 I'm going to let you go. I appreciate.
 
 [02:52:07] Art Bell:  
@@ -2089,298 +2089,298 @@ To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The fir
 [02:54:48] Art Bell:  
 It's a dreadful nightmare in progress right now, as this horrible hurricane, packing winds still of 150 miles an hour at this hour, moves toward New Orleans, Louisiana, and the associated coastline north at 15 miles an hour. It's a little bit faster. It's sped up a little bit. The pressure at 917 millibars, which is damn low, 28.8 North, 89.6 West. The exact I know a lot of you plot on a map, and it's beginning to happen. The winds they expected are beginning to occur now in the area. So we'll just watch it. Obviously, it's coming ashore a little faster than they thought it would. Let's see, 150, make that 90 miles rather south-southeast of New Orleans, and 15 miles an hour, and you can do the math. But you know, major portions of the storm are beginning to hit now. The network anchors I've been listening to are expressing fears that the levees in New Orleans will not hold. Of course, that was you know a fear all along, and I guess it's an appropriate time to say pray because there's nothing else to say, is there? Pray. As you know, on this program, we deal with a very great number of people who make predictions, whether it would be through remote viewing or what other, whatever other extra sort of sensory method of perceiving events. We have a lot of those kind of guests, many of them, and there's only one that I know that essentially called this. And you're welcome to, you know. You're welcome to go review the tapes for yourself. But Evelyn Paglini, I think, called it right down the line in terms of what was coming and what now is happening. I assume a lot of you are with us in the overnight hours, watching the coverage, listening to us, kind of hopping and skipping around the media. Generally, that's certainly what I do. I'm a news junkie, and so I kind of hop and skip around the media to find out what I can find out. I'm sure you're doing the same. And if you're hopping and skipping over us at the moment, welcome. We're talking to people in the area, people who have been affected or will be by this massive hurricane. First-time caller line, you're on the air. Hi.
 
-[02:57:27] Caller 13 (Tom):  
+[02:57:27] Caller 12 (Tom):  
 Hello.
 
-[02:57:29] Caller 13 (Tom):  
+[02:57:29] Caller 12 (Tom):  
 Yeah, my name's Tom.
 
 [02:57:30] Art Bell:  
 Yes, Tom.
 
-[02:57:31] Caller 13 (Tom):  
+[02:57:31] Caller 12 (Tom):  
 Yeah, I'm. I left my home right outside of New Orleans, and little town in the suburbs called Avondale on the west bank of the river.
 
 [02:57:39] Art Bell:  
 Yes, sir.
 
-[02:57:40] Caller 13 (Tom):  
+[02:57:40] Caller 12 (Tom):  
 And been on the road about 15 hours, and just getting close to en route to Beaumont.
 
 [02:57:48] Art Bell:  
 Fifteen hours on the road. You're probably beginning to get just about punch drunk by now.
 
-[02:57:55] Caller 13 (Tom):  
+[02:57:55] Caller 12 (Tom):  
 Oh yeah, I'm well in my third thermos of coffee.
 
 [02:57:59] Art Bell:  
 I can understand. What do you think is going to happen? What do you imagine will happen to home?
 
-[02:58:11] Caller 13 (Tom):  
+[02:58:11] Caller 12 (Tom):  
 Oh, I'm afraid it's just gonna it's gonna be gone. You know the way the eye of the storm is going. You know they're saying it's gonna come right over Barataria Bay, which is directly south of my home.
 
 [02:58:30] Art Bell:  
 Yes, sir.
 
-[02:58:31] Caller 13 (Tom):  
+[02:58:31] Caller 12 (Tom):  
 And the levee on that side, they say it's only good for seven feet. You know they're talking 20, 30 feet of water coming over. So.
 
 [02:58:42] Art Bell:  
 Yeah. So.
 
-[02:58:43] Caller 13 (Tom):  
+[02:58:43] Caller 12 (Tom):  
 I don't think there'll be anything left.
 
 [02:58:45] Art Bell:  
 It does indeed look as though it's just aiming. It's so incredibly aiming for New Orleans. Several days ago, if you listen to people talk, and I don't know what the talk was like in New Orleans. You were there. Maybe you can tell me. But the people I talked to seemed convinced from the beginning, and I'm going back several days now that New Orleans was flat, going to get hit, and damned if that isn't what's happening.
 
-[02:59:13] Caller 13 (Tom):  
+[02:59:13] Caller 12 (Tom):  
 Yeah. Well, to be honest with you, on Friday, yeah, went to work, came home, I knew about the storm being down there, but last I heard, it was going to hit the panhandle of Florida, and went to sleep Friday night and I got up Saturday, did my little business around the house, turned on the TV, and Category Five heading right to New Orleans. I was shocked.
 
 [02:59:42] Art Bell:  
 Yes. Oh, I'm sure many were. I live in the overnight hours. It's a very good point. I, of course, knew about it, but a lot of people would have been just like yourself, you know, getting up at what? What time of day do you normally get up?
 
-[02:59:55] Caller 13 (Tom):  
+[02:59:55] Caller 12 (Tom):  
 Well, I normally get up about five in the morning. For you know, so even on the weekends I get up early just out of habit. But you know, I just I don't turn on the TV. You know, the only thing I just turn the TV on to watch the news and weather mostly.
 
 [03:00:12] Art Bell:  
 And bang, there it was, headed right at you. So what do you do? You just packed up and took off right then, or did you what?
 
-[03:00:19] Caller 13 (Tom):  
+[03:00:19] Caller 12 (Tom):  
 Well, actually, I was going to send the wife and the kids, and I was going to stay. And then I don't know what was it yesterday, today. I don't know. Whenever it hit 175 mile an hour winds, and before it started calming down,
 
 [03:00:35] Art Bell:  
 Right.
 
-[03:00:36] Caller 13 (Tom):  
+[03:00:36] Caller 12 (Tom):  
 You know, and when I saw it getting that big, I decided to go too.
 
 [03:00:40] Art Bell:  
 All right. Well, it looks like you made a good decision. Even at this hour, as the eye approaches, it looks like you made a good decision to leave. That would be my take on it. Thank you very much for the call. I think anybody who evacuated ahead of this can be said at this hour. This hour is so close to whatever it is that's going to happen to New Orleans and to everything in the path of this hurricane. At this hour, it's fair to say those who evacuated, you did the right thing. You know, in case you were wondering. Oh, I heard about it lessening a little bit, not much. 150 mile an hour winds, and it's closing in quickly now. So I think everybody out there on the road tonight, everybody in hotels who left home, did the right thing. So if there was any question in your mind about whether you did the right thing or not, this hour says you did. East of the Rockies, you're on the air. Hi.
 
-[03:01:35] Caller 14 (Dennis):  
+[03:01:35] Caller 13 (Dennis):  
 Yeah, this is Dennis from Lufkin, Texas, listening to you on 1200 WOAI, San Antonio.
 
 [03:01:40] Art Bell:  
 Of course, yes sir.
 
-[03:01:41] Caller 14 (Dennis):  
+[03:01:41] Caller 13 (Dennis):  
 Yeah, coming in real clear tonight, which is a strange thing.
 
 [03:01:45] Art Bell:  
 A blessing. A blessing indeed. Yeah, there's been a lot of static on the radio lately, a lot of thunderstorms. So I'm glad you're getting us.
 
-[03:01:53] Caller 14 (Dennis):  
+[03:01:53] Caller 13 (Dennis):  
 Yeah. Okay. My aunt works at Lufkin Daily News, and she just came in from work about an hour and 17 minutes ago, and she said, "If you need to fill up, go do it now because by daylight the prices of gas here in Texas are going to be $3 a gallon." Also.
 
 [03:02:09] Art Bell:  
 Oh, I believe it.
 
-[03:02:10] Caller 14 (Dennis):  
+[03:02:10] Caller 13 (Dennis):  
 Yeah.
 
 [03:02:10] Art Bell:  
 I absolutely believe it.
 
-[03:02:12] Caller 14 (Dennis):  
+[03:02:12] Caller 13 (Dennis):  
 I guess they pretty much wrote those refineries off in that little valley there.
 
 [03:02:18] Art Bell:  
 Yeah, it's just I guess sinking in to me how much this means to have that refinery infrastructure gone or offline for a certain period of time. You know, we're already in a precarious situation with gas prices. This is just going to do the worst.
 
-[03:02:34] Caller 14 (Dennis):  
+[03:02:34] Caller 13 (Dennis):  
 Yeah, well, this is where everybody says in America that they'll change their driving habits at $3 a gallon.
 
 [03:02:40] Art Bell:  
 Vacations get shorter and closer or not at all. Yeah, that's like saying get ready for a new lifestyle because we're on the edge of that right now.
 
-[03:02:54] Caller 14 (Dennis):  
+[03:02:54] Caller 13 (Dennis):  
 You know, my uncle, whenever she was saying that, we got to talking about it, and you know, he was cussing the oil companies, and I said, well, you know, there's one reason that the American oil companies could be letting the prices go up when they've always protected us before. You know, it'll help us explore new energy sources because now they're feasible. That wasn't much comfort for him, but I think that may be part of it.
 
 [03:03:22] Art Bell:  
 Well, it's going to get a lot rougher before it gets better.
 
-[03:03:25] Caller 14 (Dennis):  
+[03:03:25] Caller 13 (Dennis):  
 Yeah, he was talking about propane. Propane would be better than gas about now, wouldn't it?
 
 [03:03:33] Art Bell:  
 It might seem better, indeed. But on the other hand, if you're talking about transportation, for example, driving, there's not much infrastructure to get you anywhere on propane right now, is there? Nor any other alternative fuel. We haven't moved that far yet, and I've been screaming and just bloody murder about the fact that we haven't in America begun to move toward these alternative sources. I don't know if this will do it. I don't know what will ultimately do it. I know that something will come along to cause it. I just don't know when. West of the Rockies, you're on the air.
 
-[03:04:10] Caller 15:  
+[03:04:10] Caller 14:  
 Hi. Hey, are you?
 
 [03:04:11] Art Bell:  
 I'm fine, sir.
 
-[03:04:13] Caller 15:  
+[03:04:13] Caller 14:  
 Good. Well, one thing I have to say. First of all, I'm on my cell phone, so bear with me here. But you know, my condolences go out to all the people out there that's going through this rough time. It must be pretty unbelievable experience on them right now.
 
 [03:04:30] Art Bell:  
 If that's your radio in the background, turn it down right away, please.
 
-[03:04:33] Caller 15:  
+[03:04:33] Caller 14:  
 Okay.
 
 [03:04:34] Art Bell:  
 Never ever have your radio on when you're on talk radio, folks. That's a big no-no. All right.
 
-[03:04:40] Caller 15:  
+[03:04:40] Caller 14:  
 Okay. But I can't help but wonder if this could be part of maybe weather control.
 
 [03:04:48] Art Bell:  
 You mean you're implying somebody intentionally doing this?
 
-[03:04:52] Caller 15:  
+[03:04:52] Caller 14:  
 Yeah. There's a very interesting book out there by an author that you know quite well, Dr. Nick Begich.
 
 [03:04:59] Art Bell:  
 Yes, I know him well.
 
-[03:05:01] Caller 15:  
+[03:05:01] Caller 14:  
 Yes, the book Angels Don't Play This HAARP.
 
 [03:05:04] Art Bell:  
 Right.
 
-[03:05:04] Caller 15:  
+[03:05:04] Caller 14:  
 And there's some pretty interesting paragraphs in there that talk about the DOD sampled lightning and hurricane manipulation studies in Project Skyfire and Project Stormfury. And there's another little paragraph in here. It's editorial, 1977, in Saturday Review, and it warned about weather warfare and called it a moral issue, saying, "If the world is in for a long spell of crippling weather, and we are fools and monsters if we don't get together for the purpose of monitoring and response, as though our life depended on it, as indeed it does."
 
 [03:05:43] Art Bell:  
 All right. Well, you know, I'll accept some of that. I think that there's research, for example, going into the possibility of something like HAARP or something HAARP-like affecting the weather. And I don't deny that I'm imagining that this experimentation is going on. That said, though, I don't for one second think that we're perpetrating this tragedy upon ourselves, as so many have thought with the 9/11, the 9/11 occurrence. I mean, a lot of people thought that. Think that now. So I'm unwilling to accept that we, in some way, manipulated the storm to head directly toward New Orleans. That will be said to be naive by some, but I think that we cannot. We can barely predict, although one has to say they've done a wonderful job in predicting where this hurricane is going to go. Right along, they've had the center of the cone be the exact place. So you know, kudos to the people who do that. Somebody else might say, sure, that's because they're controlling it. I'm not one of them. International line, you're on the air. Hi.
 
-[03:06:47] Caller 16:  
+[03:06:47] Caller 15:  
 Hi. I just want to mention that you have lost one city in history. The Great Chicago Fire, clean Chicago, clean, was a long time ago.
 
 [03:06:56] Art Bell:  
 Well, that's true.
 
-[03:06:57] Caller 16:  
+[03:06:57] Caller 15:  
 But it did take out the entire city, and they did rebuild. And my hopes are that New Orleans will be able to do the same thing. I'm sure the country will help.
 
 [03:07:05] Art Bell:  
 One question, though, that I'm sure would be asked by a lot of people, sir, is the difference between Chicago and New Orleans is that New Orleans is below sea level, and so to rebuild, you know, below sea level, intentionally rebuild there might be it might be a pretty strong argument to move it.
 
-[03:07:28] Caller 16:  
+[03:07:28] Caller 15:  
 Yeah, I don't. I'm not an engineer, so I don't know. I mean, is if it survived for many many years prior to this, so one could say, well, once every couple hundred years, we'll take this gamble and let these people live their lives where they've always lived their lives, and their generations before them have lived their lives, and I think there's going to be a lot of strong sentiment to rebuild there.
 
 [03:07:53] Art Bell:  
 That's it. Thank you very much. That's a very interesting question, and I wonder how some of you would answer it. Perhaps you wouldn't want to, at a dire moment like this. Maybe you don't want to answer a question like that, but it's an obvious one. If something did happen to New Orleans, how strong would the argument be to not rebuild in a place that is that begins below sea level, knowing the kind of fight you would have, that inevitably you would have again? It'd be a pretty strong argument, I suspect. First-time caller line, you're on the air. Hello.
 
-[03:08:29] Caller 17 (Keith):  
+[03:08:29] Caller 16 (Keith):  
 Yes, hello, Art. This is Keith. I tried calling you earlier.
 
 [03:08:31] Art Bell:  
 Keith, turn your radio off, please.
 
-[03:08:33] Caller 17 (Keith):  
+[03:08:33] Caller 16 (Keith):  
 I did.
 
 [03:08:34] Art Bell:  
 Yes, okay.
 
-[03:08:35] Caller 17 (Keith):  
+[03:08:35] Caller 16 (Keith):  
 And I'm trying to call from Arizona because the West Coast line can't get through from here.
 
 [03:08:39] Art Bell:  
 Well, and see now, so I'm sorry, Keith. You're going to have to call the West Coast line if you want to get through. Let me reiterate again. All right, these are hard and fast rules. Let me give out the numbers for people in the affected areas. And I realize you might not have heard this, but Keith had heard it. Three lines. I'm going to hold for people in the affected area only. The first-time caller line at area code 775-727-1222. The wildcard line at area code 775-727-1295. And east of the Rockies at 1-800-825-5033. The affected area only. First-time caller line, you're on the air. Hi.
 
-[03:09:25] Caller 18:  
+[03:09:25] Caller 17:  
 Oh, hi, sir. How you doing?
 
 [03:09:27] Art Bell:  
 I'm all right. Where are you?
 
-[03:09:29] Caller 18:  
+[03:09:29] Caller 17:  
 I'm in Lafayette, Louisiana. But we left New Orleans. I left first across the causeway, went I-12 to Baton Rouge. It was wonderful. There was no traffic. I was going 65 miles an hour. And then when I got to Lafayette, about four hours later, the causeway I-12 was a parking lot.
 
 [03:09:54] Art Bell:  
 Parking lot?
 
-[03:09:55] Caller 18:  
+[03:09:55] Caller 17:  
 A parking lot.
 
 [03:09:56] Art Bell:  
 And that was how long ago?
 
-[03:09:58] Caller 18:  
+[03:09:58] Caller 17:  
 Oh, that was a Saturday.
 
 [03:10:01] Art Bell:  
 Saturday. Okay.
 
-[03:10:01] Caller 18:  
+[03:10:01] Caller 17:  
 Oh yeah, we left early. And then my sister was here visiting from France, from Paris.
 
 [03:10:07] Art Bell:  
 Yes.
 
-[03:10:08] Caller 18:  
+[03:10:08] Caller 17:  
 And she had to wait four hours to get a rental car. And when she finally got the rental car, she got in the rental car and she drove to Jackson, Mississippi, where she got the plane to Atlanta and the Air France to Paris.
 
 [03:10:24] Art Bell:  
 To back home, yeah.
 
-[03:10:25] Caller 18:  
+[03:10:25] Caller 17:  
 So it was quite a deal. I live in an apartment, but my nephew has a beautiful home on Canal Boulevard, and he is distressed big time.
 
 [03:10:39] Art Bell:  
 Well, all we can do at this point is pray. That's all that's left.
 
-[03:10:42] Caller 18:  
+[03:10:42] Caller 17:  
 We have we pray and we trust in God. We're Catholics. Not that that makes us better than anybody else, but you know we are, and we've been praying, and that the winds have come down, and I heard on the Weather Channel, that it's going to it's due north, and then it's going to turn a little bit to the east.
 
 [03:11:04] Art Bell:  
 Okay. Well, we'll see how that manifests. In fact, we're watching all of that very closely. They're evacuating, of course, the bottom floors of many buildings in that area. They are almost sure that the water level is going to come up and be a problem for people on the first floors of just about anything. Wildcard line, you're on the air. Good morning.
 
-[03:11:27] Caller 19 (Brown):  
+[03:11:27] Caller 18 (Brown):  
 Hello?
 
 [03:11:27] Art Bell:  
 Yes, hello.
 
-[03:11:29] Caller 19 (Brown):  
+[03:11:29] Caller 18 (Brown):  
 Yeah. Brown is the name. Or I was in one. Had one question I wanted to ask, and I'm going to hang up, and I want to see who's going to answer it.
 
 [03:11:40] Art Bell:  
 I'm the only person here.
 
-[03:11:42] Caller 19 (Brown):  
+[03:11:42] Caller 18 (Brown):  
 Bonnet Carré Spillway, that was built above New Orleans to take care of the Mississippi River in case it ever did get up like that. They could break it and let it run into the Lake Pontchartrain.
 
 [03:11:54] Art Bell:  
 Okay, well,
 
-[03:11:54] Caller 19 (Brown):  
+[03:11:54] Caller 18 (Brown):  
 You know what I'm talking about.
 
 [03:11:55] Art Bell:  
 I do, but I'm definitely not the person who's going to be able to answer your question.
 
-[03:12:01] Caller 19 (Brown):  
+[03:12:01] Caller 18 (Brown):  
 I can hardly hear you.
 
 [03:12:03] Art Bell:  
 I said I'm not the person who's going to be able to answer your question.
 
-[03:12:07] Caller 19 (Brown):  
+[03:12:07] Caller 18 (Brown):  
 Well, I have. I've been waiting all night for somebody because I used to live in New Orleans for five years.
 
 [03:12:12] Art Bell:  
 All right. Look, what we can do is toss your question out to the greater audience, which you have just done, and see if anybody out there has that answer. I detected a little bit of anger in his voice, and I'm sure there's going to be a great deal of that. There's a very great deal of stress. I understand that for a lot of people with what's going on right now, and the best thing that everybody can do, easy to say from here in the desert, is remain calm. At this point, the way it's bearing down, if you've not left, if you're there, all you can do is pray and try and remain calm because you'll make better decisions. East of the Rockies, you're on the air.
 
-[03:12:52] Caller 20 (Michael):  
+[03:12:52] Caller 19 (Michael):  
 Hi, this is Michael in Norfolk, Virginia.
 
 [03:12:54] Art Bell:  
 Hi, Michael.
 
-[03:12:55] Caller 20 (Michael):  
+[03:12:55] Caller 19 (Michael):  
 Listen, you have asked a very important question here, and I don't think anybody has addressed it as seriously as it needs to be. What would happen if we lose a great American city like New Orleans?
 
 [03:13:08] Art Bell:  
 Yes.
 
-[03:13:10] Caller 20 (Michael):  
+[03:13:10] Caller 19 (Michael):  
 This question has been addressed on your program by more than one of your esteemed guests, one that I'm going to mention now is Sean David Morton. He has predicted that the city would be left uninhabitable. He has suggested, as have others, that we could take intelligent steps towards preparing for that, and I think that needs to be addressed in a panel discussion in the future.
 
 [03:13:45] Art Bell:  
@@ -2404,367 +2404,367 @@ Hello?
 [03:17:41] Art Bell:  
 Yes, you're breaking up, sir. Where are you?
 
-[03:17:44] Caller 21:  
+[03:17:44] Caller 20:  
 I'm in my building.
 
 [03:17:45] Art Bell:  
 Okay, you're going to have to get to a better location. You're going to have to walk a few inches or something to get that. So
 
-[03:17:51] Caller 21:  
+[03:17:51] Caller 20:  
 I'm behind the sticks on the boat here. I'm on watch. It's going to be kind of difficult to do. Hey, take this.
 
 [03:17:56] Art Bell:  
 All right, all right. Hold it right there. You're okay now. You're on. You say you're on a boat?
 
-[03:18:01] Caller 21:  
+[03:18:01] Caller 20:  
 Yeah, I'm on a riverboat. I'm 25 loaded bar.
 
 [03:18:06] Art Bell:  
 And where are you actually right now?
 
-[03:18:09] Caller 21:  
+[03:18:09] Caller 20:  
 I'm in Arkansas. My wife and my
 
 [03:18:11] Art Bell:  
 Repeat it again. You broke up.
 
-[03:18:14] Caller 21:  
+[03:18:14] Caller 20:  
 I'm in Arkansas.
 
 [03:18:16] Art Bell:  
 Okay.
 
-[03:18:17] Caller 21:  
+[03:18:17] Caller 20:  
 Southbound. I'm on a pilot on a riverboat here, and we're right now. This is stressful enough job as it is, and now I got to worry about if my wife and my kids are going to get out of town.
 
 [03:18:28] Art Bell:  
 And they're where in?
 
-[03:18:29] Caller 21:  
+[03:18:29] Caller 20:  
 I don't know. They're somewhere on the Interstate 10. I'm not sure. What I'm hearing is that the traffic's backed up for miles.
 
 [03:18:36] Art Bell:  
 And they were evacuating from New Orleans. How long ago? How long ago, sir?
 
-[03:18:40] Caller 21:  
+[03:18:40] Caller 20:  
 Oh, they left. Gee, early last night.
 
 [03:18:44] Art Bell:  
 Okay.
 
-[03:18:45] Caller 21:  
+[03:18:45] Caller 20:  
 Fort Lauderdale.
 
 [03:18:46] Art Bell:  
 I don't know very much about the speed of movement on the highways, but my guess would be they - if they really did leave, then they're probably safe by now.
 
-[03:18:55] Caller 21:  
+[03:18:55] Caller 20:  
 Well, I don't know. Last time I talked to them, they hadn't even got in. They were outside of LaPlace, and now I can't get a hold of them. Their phones - you know, my son has a cell phone, and it's - I guess it's not working.
 
 [03:19:06] Art Bell:  
 When did you? When did you last speak to them?
 
-[03:19:09] Caller 21:  
+[03:19:09] Caller 20:  
 Oh, gee, that was at eleven o'clock last night. They left at around seven, so it was five hours, and they hadn't even made. Usually, from my house to LaPlace is like a - I don't know - 30-minute drive.
 
 [03:19:19] Art Bell:  
 Oh my God!
 
-[03:19:20] Caller 21:  
+[03:19:20] Caller 20:  
 So it wasn't looking good. I got two brothers that stayed, and luckily I talked my mother into leaving, and my two brothers - they stayed there and -
 
 [03:19:31] Art Bell:  
 What was their well? If you don't mind, sir, if you could tell me what was their thinking, their rationale for staying in a situation like that?
 
-[03:19:39] Caller 21:  
+[03:19:39] Caller 20:  
 Well, it was more or less getting split up, and they couldn't get back together. My brother's cars broke down. My little brother don't even have a car. My older brother, his car was in the shop. Everybody, you know, the deal was, you know, you leave at a certain time. So my mom left, and they're kind of stuck there. So.
 
 [03:19:59] Art Bell:  
 Well, I certainly hope it all works out. I'm sorry to hear that it apparently was moving so slowly, and I hope others will call us and tell us what the current situation on the highway is. That would be a valuable call. If you're out there and you can describe the situation along the evacuation routes, that might be certainly worth knowing. Area code 775-727-1295. Let's go east of the Rockies. You're on the air. Hello.
 
-[03:20:27] Caller 22 (John):  
+[03:20:27] Caller 21 (John):  
 Yes. Good morning, Art.
 
 [03:20:28] Art Bell:  
 Good morning, sir.
 
-[03:20:29] Caller 22 (John):  
+[03:20:29] Caller 21 (John):  
 Yeah, I'm right in New Orleans. I'm ironically, I'm flabbergasted by the lack of any callers from. I seem to be the first from New Orleans.
 
 [03:20:39] Art Bell:  
 Well, they're a little busy. We've of course heard from quite a number who have fled New Orleans, sir. But no, we haven't had a lot of calls from inside New Orleans, and that's you're really inside the city.
 
-[03:20:52] Caller 22 (John):  
+[03:20:52] Caller 21 (John):  
 Oh yes, quite inside. Matter of fact, you might even call it mid-city, the very center.
 
 [03:20:58] Art Bell:  
 Why didn't you leave?
 
-[03:20:59] Caller 22 (John):  
+[03:20:59] Caller 21 (John):  
 Well, it's easier said than done. You know, there's a combination of reasons. Poverty is one of them. No car,
 
 [03:21:07] Art Bell:  
 Right?
 
-[03:21:07] Caller 22 (John):  
+[03:21:07] Caller 21 (John):  
 And this, you know, it's no time to whine and make excuses. But
 
 [03:21:13] Art Bell:  
 What kind of situation are you in now? What kind of building are you in?
 
-[03:21:18] Caller 22 (John):  
+[03:21:18] Caller 21 (John):  
 I'm on the second floor of a house, you know, house.
 
 [03:21:23] Art Bell:  
 Okay, second floor of a house.
 
-[03:21:25] Caller 22 (John):  
+[03:21:25] Caller 21 (John):  
 Two apartments, and the wolf is knocking at the windows. And I think if the roof doesn't come off and the creek don't rise, I just might make it.
 
 [03:21:33] Art Bell:  
 Yeah, well,
 
-[03:21:34] Caller 22 (John):  
+[03:21:34] Caller 21 (John):  
 I mean, I'm not being flippant, but
 
 [03:21:36] Art Bell:  
 The roof part is real important.
 
-[03:21:39] Caller 22 (John):  
+[03:21:39] Caller 21 (John):  
 Yeah, I like to keep, you know, keep the top of my head on. Yeah.
 
 [03:21:43] Art Bell:  
 What's the condition like outside now?
 
-[03:21:47] Caller 22 (John):  
+[03:21:47] Caller 21 (John):  
 I would call it only blustery. I haven't stuck my head out, but
 
 [03:21:51] Art Bell:  
 Right.
 
-[03:21:51] Caller 22 (John):  
+[03:21:51] Caller 21 (John):  
 You know, it's just that. Well, it goes one pop. You don't know what that was, part of a tree or something. But you know, it's kicking up slowly. It's a slow gradient on up in activity, and I guess let me just peek at my little battery. Yeah, 4:44 here.
 
 [03:22:06] Art Bell:  
 Right.
 
-[03:22:07] Caller 22 (John):  
+[03:22:07] Caller 21 (John):  
 So
 
 [03:22:07] Art Bell:  
 Landfall is landfall expected near New Orleans? CNN is saying so.
 
-[03:22:14] Caller 22 (John):  
+[03:22:14] Caller 21 (John):  
 Sevenish, I think.
 
 [03:22:14] Art Bell:  
 The eye is going to apparently come very, very close to New Orleans.
 
-[03:22:19] Caller 22 (John):  
+[03:22:19] Caller 21 (John):  
 Yeah.
 
 [03:22:20] Art Bell:  
 If not over.
 
-[03:22:21] Caller 22 (John):  
+[03:22:21] Caller 21 (John):  
 Yeah. Yeah. Well, one of my three children called me. That was nice, and a couple of old friends called me long distance though. It's just a combination of you know certain things along with it, all in a day-you know-a 24-hour period where it went from a relaxed thing to doing it and didn't have the wherewithal to do it. But I, you know, I've called you before, and I'm confident that this won't be the last time I call you.
 
 [03:22:52] Art Bell:  
 Right, I'm with you, and so even if it gets bad, it could be the first floor. Perhaps would get wet or be under even underwater. But you think you might be okay there?
 
-[03:23:05] Caller 22 (John):  
+[03:23:05] Caller 21 (John):  
 I honestly, the answer is yes. As silly as it sounds, I have-I've inverted a little two-seater couch upside down onto the bed, and that'll be my cocoon.
 
 [03:23:18] Art Bell:  
 I see. That's as high as you're going to be able to get.
 
-[03:23:21] Caller 22 (John):  
+[03:23:21] Caller 21 (John):  
 Go ahead, no, not up, just in case the you know in case a window, just in case the wolf pokes its nose into the window.
 
 [03:23:30] Art Bell:  
 Yes, yes, indeed.
 
-[03:23:32] Caller 22 (John):  
+[03:23:32] Caller 21 (John):  
 And my little cocoon will, you know, like I say, if the roof doesn't come off and the creek don't rise, you know, over the second floor, I think I'm going to be calling you again.
 
 [03:23:44] Art Bell:  
 All right, we'll look forward to more calls from you.
 
-[03:23:46] Caller 22 (John):  
+[03:23:46] Caller 21 (John):  
 That's John from New Orleans.
 
 [03:23:47] Art Bell:  
 All right, John.
 
-[03:23:48] Caller 22 (John):  
+[03:23:48] Caller 21 (John):  
 I'm known.
 
 [03:23:49] Art Bell:  
 Take care, buddy, and thank you. Thank you. All right, he's known, John of New Orleans. All right, let me give you the east of the one that just cleared east of the Rockies. Well, it's already ringing, and the wild card line, of course, at area code 775-727-1295, but from the area affected only, please. And he's right. That's actually the first call from somebody from New. Still in, I guess, would be a better way to put it. New Orleans, west of the Rockies. You're on the air. Hi.
 
-[03:24:21] Caller 23:  
+[03:24:21] Caller 22:  
 Hi, Art. How are you?
 
 [03:24:22] Art Bell:  
 All right.
 
-[03:24:22] Caller 23:  
+[03:24:22] Caller 22:  
 Thanks for taking my call. First, I want to say you're definitely the best host of this program ever. And what I wanted to say briefly was, I don't know if you remember. I don't remember his name, but last month you had a guest on your program that said that between August 29th and 30th there would be an evacuation of thousands of people. He predicted that, and I don't remember his name, but he was obviously 100% accurate.
 
 [03:24:47] Art Bell:  
 Yes. Well, if that was in fact said, that's right on the noggin. Okay.
 
-[03:24:52] Caller 23:  
+[03:24:52] Caller 22:  
 Yeah, just wanted to remind you of that.
 
 [03:24:54] Art Bell:  
 All right, thank you very much. Well, it may be a guest that George had. So, at any rate, if somebody obviously said that, they're right on the money. Personally, from the interviews that I have done, I'm recalling what Evelyn Paglini said, and I think if you review that, as in you know, reviewing some kind of playback of the last time, or perhaps the time prior to that, that Evelyn, yeah, it would be the time prior to that Evelyn Paglini was on the program. She certainly nailed it. East of the Rockies, you're on the air. Hello.
 
-[03:25:27] Caller 24 (Chris):  
+[03:25:27] Caller 23 (Chris):  
 Hey, Art, how's it going?
 
 [03:25:28] Art Bell:  
 Well, it's going.
 
-[03:25:30] Caller 24 (Chris):  
+[03:25:30] Caller 23 (Chris):  
 This is Chris up here in Sherwood Park, Alberta.
 
 [03:25:33] Art Bell:  
 Yes, sir.
 
-[03:25:34] Caller 24 (Chris):  
+[03:25:34] Caller 23 (Chris):  
 Yeah. We're. I can't imagine what those people are going through down there. Like, I find myself to be sensitive, and like I can feel things, and it's just not good. I'm watching the news here. I just got off work. It's unreal.
 
 [03:25:51] Art Bell:  
 Yeah, it's unreal. What's happening is indeed unreal. It looks as though the eye is just about to close on land. It's just now closing on land.
 
-[03:26:01] Caller 24 (Chris):  
+[03:26:01] Caller 23 (Chris):  
 So it was 30 degrees Celsius up here, and I was bitching all day, and now I feel bad.
 
 [03:26:07] Art Bell:  
 Yeah, I hear you're turning on the news. Hear that? All right. Thank you very, very much for the call. First-time caller line, you're on the air.
 
-[03:26:11] Caller 25:  
+[03:26:11] Caller 24:  
 Hello.
 
 [03:26:13] Art Bell:  
 Hello. Okay. Well, somebody's got their radio on, going once, going twice. Hello. Hello. Let's try it again.
 
-[03:26:23] Caller 25:  
+[03:26:23] Caller 24:  
 Hello.
 
 [03:26:24] Art Bell:  
 All right, we lost her. And do we have you? Hello there, Wildcard Line.
 
-[03:26:30] Caller 26:  
+[03:26:30] Caller 25:  
 Hello.
 
 [03:26:31] Art Bell:  
 Yes, hello.
 
-[03:26:32] Caller 26:  
+[03:26:32] Caller 25:  
 You can hear me.
 
 [03:26:33] Art Bell:  
 I hear you.
 
-[03:26:34] Caller 26:  
+[03:26:34] Caller 25:  
 I thought that was. I thought we talked about it a minute ago. I had a couple of comments.
 
 [03:26:39] Art Bell:  
 Sounds like you're outside in the wind.
 
-[03:26:41] Caller 26:  
+[03:26:41] Caller 25:  
 I well, and I'm in Pensacola, Florida, and you can hear it.
 
 [03:26:45] Art Bell:  
 I can hear it.
 
-[03:26:46] Caller 26:  
+[03:26:46] Caller 25:  
 Miles, we're 200 miles from New Orleans.
 
 [03:26:47] Art Bell:  
 Yeah, so you're getting a pretty brisk breeze right now.
 
-[03:26:51] Caller 26:  
+[03:26:51] Caller 25:  
 Yeah, and they say it's going to get worse. And I had a couple of comments. You know, we've been through two tropical storms and two hurricanes since September of last year. We someone called earlier, and they were talking about Ivan, and this city was devastated, and it was a category three, a high three. But you know, I can only imagine what New Orleans is going through. And as bad as it is right now, those people, my house is still damaged. I mean, it's been a year, and my house is still damaged from Ivan. So those people are. This is just beginning for them. And the caller who made the comment about this is because of sin, and I just I can think of nothing that I did in my life that would have caused me to have spent the last year living and not me, but my child having to live in the situation that we're living in.
 
 [03:27:56] Art Bell:  
 I just don't buy into that whole theory, ma'am.
 
-[03:27:58] Caller 26:  
+[03:27:58] Caller 25:  
 Oh, it's just you know we're here. People are entitled to their beliefs.
 
 [03:28:02] Art Bell:  
 Exactly, exactly what I was going to say. We're here as talk radio to allow people to express those kind of beliefs, but I don't buy into it, and obviously you don't either.
 
-[03:28:11] Caller 26:  
+[03:28:11] Caller 25:  
 Oh, no. And the guilt. There may be people who do, but I can't make myself believe that there's anything that any woman in any city has done to cause this. And the other comment that I had, and it's nothing against that caller, but someone had sort of criticized the mayor of New Orleans. I believe it was mayor earlier about not getting the word out fast enough to be able to—
 
 [03:28:38] Art Bell:  
 Well, not making the decision for mandatory fast enough. She was criticizing, yes.
 
-[03:28:43] Caller 26:  
+[03:28:43] Caller 25:  
 I know, and that may very well be, but at the same time, we've been through these storms. I've lived here for 40 years in Pensacola, and we've been through these storms over and over and over. And they say they're going to hit, they don't. And you pack, and it's gotten where every seems like every two months we spend $150 to $200 preparing for storms, and then they don't come. And it's almost you're not disappointed, but it's almost like we did it again. But
 
 [03:29:12] Art Bell:  
 I know
 
-[03:29:13] Caller 26:  
+[03:29:13] Caller 25:  
 Since Ivan, this city has been out of gas. I mean, we have our gas lines for two or three days have been. I mean, you'd have to wait for gas. It took us losing our part of our city, and still we're still recovering. It took us to open our eyes to say, "Okay, we don't need somebody to tell us get out." This is 175 mile an hour winds. No one should have to tell us to prepare.
 
 [03:29:46] Art Bell:  
 Okay, well that also is true. But thank you. Somebody has to tell you to prepare, and I can only imagine going back to the decision that had to be made, the incredible dynamics that went into that decision to order a mandatory evacuation of a major American city. My God, to make such a decision alone is there's so many angles to it, so many potential liabilities and problems that it's just a heroic thing to even come to that kind of decision. In a in one way of looking at it, certainly. East of the Rockies, you're on the air. Hello.
 
-[03:30:25] Caller 27:  
+[03:30:25] Caller 26:  
 Hi, East of the Rockies.
 
 [03:30:26] Art Bell:  
 Yes, sir.
 
-[03:30:26] Caller 27:  
+[03:30:26] Caller 26:  
 Hi. We it's a pleasure to talk to you. I wish it was under happier circumstances, and I'll be brief. I'm calling from Athens, Georgia, but they are saying that we will have outer feeder bands and the possibility of isolated tornadoes here in North Georgia.
 
 [03:30:42] Art Bell:  
 Yes.
 
-[03:30:43] Caller 27:  
+[03:30:43] Caller 26:  
 And I would like to say one quick thing that we hope and be prepared in the future for the people and also the little souls, the four-legged souls and the thin souls, the animals and the dogs that will need help after this disaster. And the best of luck to everybody. And I just wanted to call and say that the effects are going to be quite large. And we've had floods from several of the storms that we've this deluge of rough storms we've experienced flooding here and tornadoes and a lot of damage here in Georgia as well. But our hearts and prayers go out to these people down in the Gulf because they all need it.
 
 [03:31:30] Art Bell:  
 They all need it indeed. Thank you very very much. Yes, prayers. That's all there is right now is prayers and they are a force. I don't think you find too many people who would disagree with that. That prayers are a force. It may be a force associated with that other force we're examining. They may in fact be synonymous, but they are a force. It's real. First-time caller line, you're on the air. Hello.
 
-[03:31:56] Caller 28 (Ted):  
+[03:31:56] Caller 27 (Ted):  
 Yes. Good morning.
 
 [03:31:57] Art Bell:  
 Good morning.
 
-[03:31:59] Caller 28 (Ted):  
+[03:31:59] Caller 27 (Ted):  
 I'm Ted here in Butte La Rose, Louisiana, on the Atchafalaya River, which is the old Mississippi floodway where they built the dam. I wanted to answer that caller's question. He was comparing earlier. He was comparing apples and oranges. What's happening now has no bearing on whether or not there's a spillway above New Orleans, which there is. There's quite an extensive flood control program, but that's for in the spring whenever all the snow melts up north and comes down the Mississippi.
 
 [03:32:37] Art Bell:  
 Okay.
 
-[03:32:37] Caller 28 (Ted):  
+[03:32:37] Caller 27 (Ted):  
 And when you buy property here in Louisiana, one of the first things that you have to go in front of a lawyer for one thing, and one of the first things they look right at you and they say, now you understand that before we let New Orleans flood, we will flood the entire west, you know, rest of the state, and so you shake your head in agreement. Obviously, if you want to live here and you want to own something, and so, you know, what's going to happen to New Orleans, it looks like I'm sitting here watching it now, is that they're going to get the backflow. They're going to get the backhand of this. Thank goodness. And it's actually going to push water out of Lake Pontchartrain over into New Orleans. If people can understand, if you took a saucer or took a bowl and filled your bathtub up to the edge of that bowl,
 
 [03:33:30] Art Bell:  
 Yes.
 
-[03:33:30] Caller 28 (Ted):  
+[03:33:30] Caller 27 (Ted):  
 And then put you know, then tried to live in that bowl. So, but anyway, that yeah, there is a spillway and there's an extensive flood control program, but that's not what's going on this morning. I just looked outside and the banana leaves are just now starting to sway a little bit. But I imagine within the next two or three hours, we're only about 70 miles west of New Orleans, and I imagine here in the next few hours, my things are going to get pretty interesting.
 
 [03:33:58] Art Bell:  
 Pretty rough, yeah.
 
-[03:34:00] Caller 28 (Ted):  
+[03:34:00] Caller 27 (Ted):  
 Yeah.
 
 [03:34:00] Art Bell:  
 Do you is it your opinion, sir, that they won't hold? That New Orleans will end up getting flooded? Is that what's about to happen?
 
-[03:34:09] Caller 28 (Ted):  
+[03:34:09] Caller 27 (Ted):  
 Oh, you know, that's. I really don't know. I've spent a lot of time in New Orleans, and you stand there and you look up at those massive levees that they've built, and those massive gates and everything, and you think, how could the water possibly get that high? But then when you sit and you look at the force that's getting ready to come down on their head in just an hour and a half or two hours from now. Then you start to question. You know, maybe you start second guessing yourself. I just don't really have any kind of an educated opinion of whether it's going to hold or not. It's going to be by the skin of their teeth if it does.
 
 [03:34:57] Art Bell:  

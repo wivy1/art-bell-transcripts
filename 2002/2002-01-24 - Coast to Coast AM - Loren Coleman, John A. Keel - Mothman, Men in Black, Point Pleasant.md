@@ -719,7 +719,7 @@ I'm in Madrid, Spain.
 In Madrid, Spain. On the internet.
 
 [01:11:54] Ross Mitchell (recording):  
-West of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:12:52] Art Bell:  
 You know, like angels don't play this harp. Angels don't have red eyes. Anyway, we're going to talk more about the Mothman prophecies in a moment. That's a question in itself. Why? I wonder how why they derived the word prophecies. That implies that something was told about something that would happen, something prophetic. John A. Keel will be right back.
