@@ -875,7 +875,7 @@ Well, I don't think so. That guy was in there like in about two seconds.
 So now you've got the chief of police coming in.
 
 [00:59:53] John McKinnon:  
-Right. The police chief grabs the phone out of my hand, hangs up on my attorney, and then says, "You either give me those keys to this studio, or you're going to be arrested right now." Well, I gave them the keys to the studio because I didn't want to be, of course, you know, I didn't want to spend any.
+Right. The police chief grabs the phone out of my hand, hangs up on my attorney, and then says, "You either give me those keys to this studio, or you're going to be arrested right now." Well, I gave them the keys to the studio because I didn't want to be, of course, you know, I didn't want to spend any time.
 
 [01:00:18] Art Bell:  
 You didn't want to go to jail.
@@ -935,7 +935,7 @@ Oh yeah. They.
 Holy mackerel.
 
 [01:01:17] John McKinnon:  
-That was it. That was it. You know, and they. It was. It was really. You know, I love God, country, and in the case of Door County, Wisconsin, cherry pie, and my mom and dad. But something is peculiar. Something very peculiar about this kind of.
+That was it. That was it. You know, and they. It was. It was really. You know, I love God, country, and in the case of Door County, Wisconsin, cherry pie, and my mom and dad. But something is peculiar. Something very peculiar about this kind of thing.
 
 [01:01:36] Art Bell:  
 Well, and here may come the answer. The station then came back on the air after four days

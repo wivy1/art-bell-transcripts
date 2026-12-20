@@ -248,7 +248,7 @@ Let me tell you what it is. It's Santiago, Chile.
 Santiago. Oh, all right.
 
 [00:26:05] Richard C. Hoagland:  
-And the little bright instance you have a copy. You can now go look at it and match it with your maps. And there's a good friend of ours in New Mexico helped us figure that out a couple weeks ago. Anyway, so Balpariser was down to the bottom right, and he's zooming in. Now you have to understand: when you're 220 miles above the Earth is a brilliantly lit by moonlight on this shot carpet, which stretches from horizon to horizon. It's 180 degrees, or almost 175 degrees, because you're so close to it, and it's so big that it the field of view literally blanks out half the sky beneath you, or to the side of you, depending upon your frame of reference.
+And the little bright instance you have a copy. You can now go look at it and match it with your maps. And there's a good friend of ours in New Mexico helped us figure that out a couple weeks ago. Anyway, so Balpariser was down to the bottom right, and he's zooming in. Now you have to understand: when you're 220 miles above the Earth, the Earth is a brilliantly lit by moonlight on this shot carpet, which stretches from horizon to horizon. It's 180 degrees, or almost 175 degrees, because you're so close to it, and it's so big that it the field of view literally blanks out half the sky beneath you, or to the side of you, depending upon your frame of reference.
 
 [00:26:47] Art Bell:  
 Right.
@@ -332,7 +332,7 @@ And all hell breaks loose down below.
 Oh boy, does it!
 
 [00:31:59] Richard C. Hoagland:  
-One thing at the terminator, there are all kinds of interesting thunderstorms. There's an intense concentration of electrical activity in the ITCZ, the Intertropical Convergence Zone, which is over that part of the Amazon jungle at that time of year, and then there are these things that begin to enter. Some of them slowly, some of them zipping by at warp nine, that appear so non-Newtonian, so non-ballistic, so non-natural, that everyone to whom this video now has been shown, Art, at NASA, at Houston, and we've had our people now quietly taking this from office to kind of get a feeling, a qualitative feeling.
+One thing at the terminator, there are all kinds of interesting thunderstorms. There's an intense concentration of electrical activity in the ITCZ, the Intertropical Convergence Zone, which is over that part of the Amazon jungle at that time of year, and then there are these things that begin to enter. Some of them slowly, some of them zipping by at warp nine, that appear so non-Newtonian, so non-ballistic, so non-natural, that everyone to whom this video now has been shown, Art, at NASA, at Houston, and we've had our people now quietly taking this from office to office to kind of get a feeling, a qualitative feeling.
 
 [00:32:47] Art Bell:  
 Right.
@@ -1727,7 +1727,7 @@ It isn't random. There's incredible, important meaning here. There's meaning in 
 All right, hold it right there, and we'll be right back to you. And yes, we are about to open the phone lines. Coming up next, this is CBC. Once again, here is Richard C. Hoagland. And Richard, there are a lot of people sitting waiting to talk to you.
 
 [02:18:44] Richard C. Hoagland:  
-Okay, make one more statement here.
+Okay, let me make one more statement here.
 
 [02:18:46] Art Bell:  
 All right, go ahead.

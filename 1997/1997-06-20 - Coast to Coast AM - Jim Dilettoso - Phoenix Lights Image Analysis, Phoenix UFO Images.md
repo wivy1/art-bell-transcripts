@@ -83,7 +83,7 @@ Starting at 8:16 PM on March 13th, Thursday, March 13th,
 And then going through that particular sighting lasted how long?
 
 [00:08:03] Jim Dilettoso:  
-That lasted until 8:25 PM, where it started to be seen in the center of Phoenix by people that lived up in altitudes, about 1,500 feet above the floor of the valley. Okay. Now these people were saying that the object was so close that they could throw a ball and hit it, and they saw actual structure to it, still in a V or boomerang shape. Some people said that it took two to three minutes to go overhead, moving like a freight train.
+That lasted until 8:25 PM, where it started to be seen in the center of Phoenix by people that lived up in higher altitudes, about 1,500 feet above the floor of the valley. Okay. Now these people were saying that the object was so close that they could throw a ball and hit it, and they saw actual structure to it, still in a V or boomerang shape. Some people said that it took two to three minutes to go overhead, moving like a freight train.
 
 [00:08:40] Art Bell:  
 Like a freight train.
@@ -668,7 +668,7 @@ Gentlemen, this is deteriorating to something really silly.
 No, it's getting an honesty in what the real agenda is.
 
 [01:04:56] Jim Dilettoso:  
-Okay, then my turn to talk. So we can stop this. All right, good. I have never done this for money, ever. I have never taken money for any television program or anything, any research I have ever done. When someone comes to me and movie can be made, and I listen and I sit there and listen because that's part of what we do. Is we are very involved in major Hollywood projects, and everyone knows that. There's a parade to my office every day. I sit and listen. That does not mean that I am participating or have any designs or any reason to make a movie. If I wanted to make a movie, I just say I would have gotten involved with something, anything, with the Billy Meier case or any other case. This is not even remotely close to why I would be involved with this. And anyone that's close to this and knows me knows this for a fact. It's not why I do it.
+Okay, then my turn to talk. So we can stop this. All right, good. I have never done this for money, ever. I have never taken money for any television program or anything, any research I have ever done. When someone comes to me and proposes that a movie can be made, and I listen and I sit there and listen because that's part of what we do. Is we are very involved in major Hollywood projects, and everyone knows that. There's a parade to my office every day. I sit and listen. That does not mean that I am participating or have any designs or any reason to make a movie. If I wanted to make a movie, I just say I would have gotten involved with something, anything, with the Billy Meier case or any other case. This is not even remotely close to why I would be involved with this. And anyone that's close to this and knows me knows this for a fact. It's not why I do it.
 
 [01:05:55] Art Bell:  
 Richard's allegation is that you are making the ten o'clock footage UFO footage, so that you can make a movie deal.

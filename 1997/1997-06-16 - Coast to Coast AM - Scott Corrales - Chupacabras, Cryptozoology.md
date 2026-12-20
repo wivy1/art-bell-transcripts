@@ -725,7 +725,7 @@ Right?
 And all over the Northwest, you hear the same thing from the local folks up there that they have sightings all the time.
 
 [01:13:31] Art Bell:  
-Well, I've got an idea. Let us ask our guest, Scott. We've got a lot of Bigfoot sightings in the Northwest. Are there in Mexico, in Spanish lands, around the world, for that matter, of what we call Bigfoot?
+Well, I've got an idea. Let us ask our guest, Scott. We've got a lot of Bigfoot sightings in the Northwest. Are there sightings in Mexico, in Spanish lands, around the world, for that matter, of what we call Bigfoot?
 
 [01:13:47] Scott Corrales:  
 Yes, we certainly do. In fact, one of the chapters of Chupacabras and Other Mysteries is devoted to that subject. You have the Sasquatch-like creature called the Ucumar Zupai, which is in the Andes between Chile and Argentina.

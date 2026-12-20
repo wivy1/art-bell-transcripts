@@ -431,7 +431,7 @@ I am. Uh huh. I was. Yeah.
 How? All right, let's explore this. How are you able to change reality for people?
 
 [01:02:10] Caller 3:  
-Well, I work with energy, and first I look at the energy, and then just help them it. I have lots of help. I bring in lots of kind of angelic types.
+Well, I work with energy, and first I look at the energy, and then just help them shift it. I have lots of help. I bring in lots of kind of angelic types.
 
 [01:02:25] Art Bell:  
 Angelic types. So in other words, you are
@@ -3839,7 +3839,7 @@ Yes, they are.
 Well, find a unique way to do it and be my guest.
 
 [03:25:12] Evelyn Paglini:  
-Listen every single night that you can to Art Bell, because he's a man that has a lot of knowledge, reaching a lot of people, doing a lot of good. In tomorrow night.
+Listen every single night that you can to Art Bell, because he's a man that has a lot of knowledge, reaching a lot of people, doing a lot of good. Tune in tomorrow night.
 
 [03:25:28] Art Bell:  
 That was not a curse, ladies and gentlemen. That was an invitation. Evelyn, thank you.
