@@ -38,7 +38,7 @@ Yes. Yes.
 So you think it's for real? And you know, if you do believe in that, and I know that a maybe even a majority of the audience out there does this sound like it to you?
 
 [00:24:41] Caller 1:  
-This sounds very much, very much like it. If this not it, I would say this would have to be the predecessor to what it's going to be. My father is a zone manager for a Kroger for a grocery company, the Kroger Company, and he can recall when the scan bars first came out, and he raved about how this was going to revolutionize everything.
+This sounds very much, very much like it. If this not it, I would say this would have to be the predecessor to what it's going to be. My father is a zone manager for a Kroger for a grocery company, the Kroger Company, and he can recall when the scan bars first came out, and he ran and raved about how this was going to revolutionize everything.
 
 [00:25:08] Art Bell:  
 Oh man, the barcodes, yeah, barcodes, of course. And it did revolutionize the way you check out at the grocery store, right?
