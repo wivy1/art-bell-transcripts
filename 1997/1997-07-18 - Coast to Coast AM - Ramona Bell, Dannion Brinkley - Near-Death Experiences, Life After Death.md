@@ -302,13 +302,13 @@ Yeah, it's like if it becomes an established system.
 Yeah.
 
 [00:34:31] Dannion Brinkley:  
-Before it wasn't that. It was as we made inroads to control certain governments and aspects of governments and banking and collapses of banks and S and L stuff. I've watched a lot of that through the years. But I saw the early days of its development. But I never could put that together because I didn't have that much sense. But I think that we're going to learn a lot in the next couple of years because people are beginning to talk who had never spoken before. So I wanted to add that. But after I came home, I was going over all this stuff in my mind like this first day now as I look at being 47 years old. And I really wasn't concerned except doing a good except for doing a good job and getting paid for it.
+Before it wasn't that. It was as we made inroads to control certain governments and aspects of governments and banking and collapses of banks and S and L stuff. I've watched a lot of that through the years. But I saw the early days of its development. But I never could put that together because I didn't have that much sense. But I think that we're going to learn a lot in the next couple of years because people are beginning to talk who had never spoken before. So I wanted to add that. But after I came home, I was going over all this stuff in my mind like this birthday now, as I look at being 47 years old. And I really wasn't concerned except doing a good except for doing a good job and getting paid for it.
 
 [00:35:12] Art Bell:  
-By the way, your birthday on the 20th Sunday. Happy birthday, Dan. It's a very, it is a very.
+By the way, your birthday on the 20th Sunday. Happy birthday, Dan.
 
 [00:35:17] Dannion Brinkley:  
-I believe that I got this far.
+Thank you very, very much. It's pretty amazing I got this far.
 
 [00:35:20] Art Bell:  
 Yeah, I feel the same way. Sometimes about myself, but listen, that's an important day. The twentieth is a very interesting day. It could be a day when things will occur.
@@ -1948,7 +1948,7 @@ I think that's wonderful. I don't know about you turning into a fish.
 Well, it just it was the weirdest thing. There's no way I could have gotten out of the jacket as it was. But
 
 [04:10:28] Dannion Brinkley:  
-You see, I can imagine, and I hear you talking. When you lift into that blue-gray place, or that place where I was floating, or where a lot of people describe it as though they're in water, or they're buoyant, or they're floating, I can see how that would be the first place that you would think of as this floating period started. As you watch the place, the bottom of the lake or the river turn to bright light. A lot of people just all of a sudden see the bright light. They don't. They move down a tunnel, or they're not aware that's what they're doing in the bright light. And then you come back. You're not afraid of dying.
+You see, I can imagine, and I hear you talking. When you lift into that blue-gray place, or that place where I was floating, or where a lot of people describe it as though they're in water, or they're buoyant, or they're floating, I can see how that would be the first place that you would think of as this floating period started. As you watch the place, the bottom of the lake or the river turn to bright light. A lot of people just all of a sudden see the bright light. They move down a tunnel, or they're not aware that's what they're doing in the bright light. And then you come back. You're not afraid of dying.
 
 [04:11:05] Caller 6:  
 No.

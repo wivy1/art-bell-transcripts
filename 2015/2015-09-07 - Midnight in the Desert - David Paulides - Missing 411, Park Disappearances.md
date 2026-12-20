@@ -824,10 +824,10 @@ Now, one thing, Art, he did touch on these small kids that are missing for a cou
 Right?
 
 [01:26:41] David Paulides:  
-I have more than probably two or three dozen cases of two-year-old, three-year-old, four-year-old kids that disappeared and were found thousands of feet uphill from where they disappeared from, or many, many miles from the location they disappeared from. So, the idea that these kids got from A to B on their own-yeah-once you read the facts,
+I have more than probably two or three dozen cases of two-year-old, three-year-old, four-year-old kids that disappeared and were found thousands of feet uphill from where they disappeared from, or many, many miles from the location they disappeared from. So, the idea that these kids got from A to B on their own-yeah-once you read the facts, it's impossible.
 
 [01:27:05] Art Bell:  
-It's impossible. Impossible is a word, and that's that's what keeps drawing people back. I think too, including me, to the paranormal aspect of this because there's no rational explanation. Otherwise, none. I mean, there simply isn't. These kids can't do that.
+Impossible is a word, and that's that's what keeps drawing people back. I think too, including me, to the paranormal aspect of this because there's no rational explanation. Otherwise, none. I mean, there simply isn't. These kids can't do that.
 
 [01:27:26] David Paulides:  
 Well, there's a Survivorman, Les Stroud. He he's read the books. We actually interviewed him for the trailer for our movie.

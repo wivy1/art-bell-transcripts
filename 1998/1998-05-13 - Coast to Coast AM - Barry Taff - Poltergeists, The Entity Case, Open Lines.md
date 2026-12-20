@@ -1586,7 +1586,7 @@ All right, and how long a book is it?
 Oh, it's about it'll be about 240 pages, I guess 250 pages, depending on how it's formatted.
 
 [02:39:24] Art Bell:  
-The final chapter just really jumps into what we've been talking about tonight. The name of the final chapter is the psi-UFO connection, right?
+The final chapter just really jumps into what we've been talking about tonight. The name of the final chapter is the psi-UFO connection. Is that right?
 
 [02:39:35] Barry Taff:  
 Yes.

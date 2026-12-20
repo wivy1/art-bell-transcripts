@@ -1243,10 +1243,10 @@ So of course, one of these days, one of these days, Richard, maybe they'll be ri
 Well, if they're ever right, then we can all put our heads between our knees and kiss our butts goodbye.
 
 [02:27:05] Art Bell:  
-That's right, and it won't matter.
+That's right.
 
 [02:27:07] Richard Dolan:  
-But no, the predictions-this is just a little pet peeve of mine. I mean, I'm at the point where I just-I used to laugh. I still laugh at them, but I think that they're actually a problem in this field.
+And it won't matter. But no, the predictions-this is just a little pet peeve of mine. I mean, I'm at the point where I just-I used to laugh. I still laugh at them, but I think that they're actually a problem in this field.
 
 [02:27:19] Art Bell:  
 Well, they are. Jordan, you're on the air on Skype. Hi.

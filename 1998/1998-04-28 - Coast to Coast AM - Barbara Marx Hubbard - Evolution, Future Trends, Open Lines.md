@@ -857,7 +857,7 @@ Okay. Suppose you were standing at the end of the assembly line for General Moto
 No.
 
 [01:16:33] Caller 3 (John):  
-Assembly line didn't create anything, Barbara.
+Okay. The assembly line didn't create anything, Barbara.
 
 [01:16:36] Barbara Marx Hubbard:  
 I know.
