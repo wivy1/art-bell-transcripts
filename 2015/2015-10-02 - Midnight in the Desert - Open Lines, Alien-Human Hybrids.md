@@ -414,7 +414,7 @@ Awful. All right, sir. Thank you for the call, and good luck.
 Thank you, Art. I appreciate talking to you so much.
 
 [00:32:08] Art Bell:  
-Yeah. Take care. That's a sad story. That's a really sad story. Not sure I can go on picturing him night after night after- Cody, hello there. You're on the air on Skype.
+Yeah. Take care. That's a sad story. That's a really sad story. I'm not sure I can go on picturing him night after night after- Cody, hello there. You're on the air on Skype.
 
 [00:32:23] Caller 8 (Cody):  
 Oh hi.

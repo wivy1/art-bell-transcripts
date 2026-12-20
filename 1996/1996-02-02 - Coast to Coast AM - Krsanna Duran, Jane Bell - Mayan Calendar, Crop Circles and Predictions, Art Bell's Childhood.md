@@ -2599,10 +2599,10 @@ Yes, where where Trey was born, and those years were very interesting. I thought
 But still, you had to be in basic training. There are certain things that are done that kind of test the person, so you couldn't have been a pure sweetheart.
 
 [02:30:08] Jane Bell:  
-Well, I'm speaking for myself. I don't know what the platoon, the gals in the platoon,
+Well, I'm speaking for myself. I don't know what the platoon, the gals in the platoon would...
 
 [02:30:14] Art Bell:  
-Would ah perspective, huh? huh? You know, perspective. That's right. In other words, my drill sergeant may remember us all fondly too, but believe me, many of us remember him as about the meanest man walk the face of the earth.
+Ah, perspective, huh? You know, perspective. That's right. In other words, my drill sergeant may remember us all fondly too, but believe me, many of us remember him as about the meanest man walk the face of the earth.
 
 [02:30:24] Jane Bell:  
 And he shouldn't turn his back, right?
@@ -2626,10 +2626,10 @@ Yeah.
 And I was just curious. With all the traveling that Art does, I'm surprised that you you haven't been a you guys haven't connected, you know, haven't seen each other in such a long time. Do you have an explanation for that?
 
 [02:30:55] Jane Bell:  
-Well, he lived a gypsy life for a long time. He he was going from one radio job to another, climbing the ladder to where he is right now, and I always lived on the East Coast in a climate that he detests. So our paths just didn't cross. I was busy and he was busy and.
+Well, he lived a gypsy life for a long time. He was going from one radio job to another, climbing the ladder to where he is right now, and I always lived on the East Coast in a climate that he detests. So our paths just didn't cross. I was busy and he was busy and.
 
 [02:31:15] Art Bell:  
-It is true. I she's right. I led a very gypsy-like existence. It is the nature of those who are in radio, and I she's right. I detest the Northeast. As a matter of fact, since she's been out here, you know, it went up to 60 today and the sun was shining, and I said, you know, why don't you sell that place back there and move out here? And she's still clinging to Long Island, where the snow is probably piling up to about hip deep by now.
+It is true. She's right. I led a very gypsy-like existence. It is the nature of those who are in radio. And she's right. I detest the Northeast. As a matter of fact, since she's been out here, you know, it went up to 60 today and the sun was shining, and I said, you know, why don't you sell that place back there and move out here? And she's still clinging to Long Island, where the snow is probably piling up to about hip deep by now.
 
 [02:31:41] Jane Bell:  
 And where the real estate market is so limp that I couldn't sell my house if I wanted to.
@@ -2653,7 +2653,7 @@ Oh, of course. No, I'll let Trey take care of that. But you know something? This
 The Vidian, yes. I've turned off the screen because it's simply too distracting. Television, but maybe not for you because you're doing this anyway. But for me, I find it really distracting, and I'm not going to be able to have the screen on when I do this, I can see that now.
 
 [02:32:32] Jane Bell:  
-Well, you'll get used to that after a while. You told me that it wouldn't be any problem for me to be on. I I told you I was very stage-struck, but you'll feel the same way after that.
+Well, you'll get used to that after a while. You told me that it wouldn't be any problem for me to be on. I told you I was very stage-struck, but you'll feel the same way after that.
 
 [02:32:44] Art Bell:  
 This is remarkable technology.

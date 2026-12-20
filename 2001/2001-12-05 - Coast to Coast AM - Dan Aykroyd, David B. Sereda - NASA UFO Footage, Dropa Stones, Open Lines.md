@@ -1206,7 +1206,7 @@ You've got relativity. Sure, you can clearly see the objects are going behind th
 Many, many of them, David.
 
 [01:40:10] David B. Sereda:  
-There's many of them, and the largest using measuring the diameters of the UFOs against the 12 mile length of the tether, I estimate two to three miles in diameter minimum sizes. And if they're farther behind the tether than I think, they could be much larger than that even. These are
+There's many of them, and the largest, measuring the diameters of the UFOs against the 12 mile length of the tether, I estimate two to three miles in diameter minimum sizes. And if they're farther behind the tether than I think, they could be much larger than that even. These are
 
 [01:40:29] Art Bell:  
 But at minimum,
@@ -1465,7 +1465,7 @@ Well, I don't think there's a big argument. I
 Those were two to three hundred mile wide circles, and they were moving, and they showed up on radar, but we couldn't see them. That is exactly what we should be looking for in regards to considering Einstein's law that a solid craft can't do the speed of light, but if you turn into pure energy, you can. That's what we should be looking for.
 
 [02:16:52] Dan Aykroyd:  
-How does that happen? How do we take mass and turn it into light? And how is it possible that these that from eight and a half light years away, these craft are able to make this journey in much less time than that?
+How does that happen? How do we take mass and turn it into light? And how is it possible that from eight and a half light years away, these craft are able to make this journey in much less time than that?
 
 [02:17:08] David B. Sereda:  
 Well, that's a subject that in the video, in the documentary, and also in the book, I treat with incredible respect. What I did is, I with a zero point energy scientist named Steve Okerlund in Maui, we got a giant TV, plugged the tether tape into an incredibly good quality VCR, and we watched the pulsing waves, the UFOs that are actually pulsing as they move over the top of the tether.
@@ -1585,7 +1585,7 @@ You bet.
 That is a compelling ghost story, and that's one I frequently tell around the fire here in Canada. There are many, many books out. I have photos that were taken. We took a bike ride up through Louisiana and into Mississippi, and we went to the Myrtles Plantation there. And with our Harleys, we pulled up in our leathers. We were walking around, and I have Polaroids of things in behind my friends' heads, shapes, shrouds, shrouded figures, right there on camera. And people purport that the Myrtles is one of the most haunted places in America. I've spoken to United States Park Rangers who work at Ellis Island, and they say that walking those parapets at night, they have seen gray apparitions. They've they felt cold spots. They've heard voices. You know, Hans Holzer was a great researcher of all of this stuff, and he's got audio tapes of otherworldly voices that just are again, you know, compelling, compelling evidence.
 
 [02:31:40] Art Bell:  
-Well, okay, I agree with you. I, too, believe in ghosts. I've heard the stories for years, years and years. So compelling. And I've seen a lot of very compelling photographs. So I believe. What I- what I'm interested in, though, is the possibility that these ghosts or these entities are hard to separate from some of what we're talking about with David. We don't really know that they're from necessarily Sirius or who they are, or what dimension they're from, or anything else about them, in quotes. And I'm not so sure that all of this is not connected.
+Well, okay, I agree with you. I, too, believe in ghosts. I've heard the stories for years and years and years. So compelling. And I've seen a lot of very compelling photographs. So I believe. What I- what I'm interested in, though, is the possibility that these ghosts or these entities are hard to separate from some of what we're talking about with David. We don't really know that they're from necessarily Sirius or who they are, or what dimension they're from, or anything else about them, in quotes. And I'm not so sure that all of this is not connected.
 
 [02:32:18] David B. Sereda:  
 Well, remember, Art, I mentioned how these higher spectrum of light, which are essentially higher energy.

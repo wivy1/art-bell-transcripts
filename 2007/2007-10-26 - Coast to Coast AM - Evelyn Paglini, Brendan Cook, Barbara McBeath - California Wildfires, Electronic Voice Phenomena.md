@@ -2823,10 +2823,10 @@ That's what's so unusual about that one because the building has no water source
 I just wanted to tell Art thanks. You two are in the top ten. You and Evelyn is two of my top ten. Thank you. You made my whole world tonight.
 
 [02:33:15] Art Bell:  
-You take care, my friend, and thank you. Be safe on the highway. East of the Rockies, you're on the air with the GIS. Good morning.
+You take care, my friend, and thank you. Be safe on the highway. East of the Rockies, you're on the air with the GIS.
 
 [02:33:22] Caller 20 (Gay):  
-Hi, this is Gay.
+Good morning. Hi, this is Gay.
 
 [02:33:24] Art Bell:  
 Hi, Gay.

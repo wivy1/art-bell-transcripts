@@ -194,7 +194,7 @@ Well, I mean, I only play say up to fifty times a year, and it's done in sort of
 You were not that long ago in Las Vegas, weren't you?
 
 [00:16:06] Gordon Lightfoot:  
-We did. We played at the House of Blues in Las Vegas. We had a great time, and the and everything went really well there.
+We did. We played at the House of Blues in Las Vegas. We had a great time, and everything went really well there.
 
 [00:16:14] Art Bell:  
 Las Vegas is just over the hill from me. If I go outside right now, I can see the lights of Las Vegas, ah, lighting up the night sky. I'm about sixty five miles away, and that's how much light there comes from Las Vegas. Is that not an amazing place now?

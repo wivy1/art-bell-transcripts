@@ -2056,7 +2056,7 @@ It's already there now.
 Yeah.
 
 [02:32:12] Art Bell:  
-That's quite a project. So, really, you always knew, or you were always who you are now. You're just sort of a progression of what you were.
+That's quite a project. So, really, you always knew... you were always who you are now. You're just sort of a progression of what you were.
 
 [02:32:20] George Carlin:  
 That's right. When I was 11 years old in fifth grade, they they said we wrote little autobiographies. I think 11 is a good year for that. And the last page was, "What do you want to be?" You know, "What about your future?" And I I still know mine. I still have it. Actually, I have the little piece of paper. It says, "I want to be an actor, comedian, impersonator, disc jockey, radio announcer, or trumpet player." I always knew what I wanted, and I planned I planned my life when I was about fourteen or fifteen. I planned how I would go about it. I'd become a disc jockey, and then that would get me into comedy.
