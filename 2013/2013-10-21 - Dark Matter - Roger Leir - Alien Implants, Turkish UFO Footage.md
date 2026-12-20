@@ -455,7 +455,7 @@ From a civilization which he says is 80 to 100 million years older than we are.
 How are they able to make that determination?
 
 [01:15:33] Roger Leir:  
-It's all with advanced mathematics, and it boils down to basically how Uncle Stan Friedman can say you live in New Jersey, you don't go to the Bronx to buy your bread. So, if the materials come from a certain area, then you can tell by how long it took the change from one isotope to a next element, how long it took to get there, and you can figure out the age of the civilization. That's the best as I am able to explain it. It's much more complex. So, again, I have to take the word of a noted world-renowned physicist.
+It's all with advanced mathematics, and it boils down to basically how Uncle Stan Friedman can say, if you live in New Jersey, you don't go to the Bronx to buy your bread. So, if the materials come from a certain area, then you can tell by how long it took the change from one isotope to a next element, how long it took to get there, and you can figure out the age of the civilization. That's the best as I am able to explain it. It's much more complex. So, again, I have to take the word of a noted world-renowned physicist.
 
 [01:16:17] Art Bell:  
 Okay. How, with respect to the implants that have been removed and tested, how many of them have actually shown isotopes that would lead a person away from Earth?

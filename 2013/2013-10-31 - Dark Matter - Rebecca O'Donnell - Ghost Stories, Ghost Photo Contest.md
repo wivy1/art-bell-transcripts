@@ -409,7 +409,7 @@ We had just gotten from the academy, but neither of us had a half a year in yet.
 Okay.
 
 [00:33:10] Caller 4 (Chris):  
-So they send us down. They tell us to go fight crime, midnights. So we're driving down the river, looking for anything that we could see that didn't look right. Not really knowing what we're doing, but trying to get on-the-job experience. We see a bonfire out on this hill that we used to refer to as the party house. It was at the time it was out of town quite a ways, but now it's almost in town. And we drove towards it, thinking, well, maybe somebody's down there, maybe some aliens, maybe some smuggling.
+So they send us down. They tell us to go fight crime, midnights. So we're driving down the river, looking for anything that we could see that didn't look right. Not really knowing what we were doing, but trying to get on-the-job experience. We see a bonfire out on this hill that we used to refer to as the party house. It was at the time it was out of town quite a ways, but now it's almost in town. And we drove towards it, thinking, well, maybe somebody's down there, maybe some aliens, maybe some smuggling.
 
 [00:33:47] Art Bell:  
 Right.
@@ -754,7 +754,7 @@ Right.
 So after about six weeks, oh, it was getting pretty old, and we, me and my four officers, we went in, done our inspection. Well, this time the captain called an emergency count, and this is about three o'clock in the morning. And while they're counting, we're going in there and looking around. Didn't find anything. Secured the door, and as we were leaving, you know, we're going down a little service road in between these two buildings, and not a whole lot of light back in that area. A few security lights on the buildings, but the main lights was from the perimeter lights around the fence. And I happened to turn around and looked up on the second floor window at the end of the wing, and I seen a little girl about 8 to 10 years old, blonde hair, and I just told my other officers, "Hey, come here." So I said, "Look up there. What do you see?" And all their jaws went slack, and their eyes got about as big as silver dollars. I said, "What did you see? Do you see a little girl?" They all went, "huh." And about that time, she raised up her right hand and waved at us, and never seen her again. Never had any more problems with that door. Needless to say, that did not go on our reports.
 
 [00:55:03] Art Bell:  
-No, I wonder what her connection to that door was. Maybe
+Now, I wonder what her connection to that door was. Maybe
 
 [00:55:08] Caller 6 (Larry):  
 That was an old mental health building because part of our institution, especially on we had two sides, and the side that I was on, we had about a half a dozen of these old mental health buildings, and like I said, built around 1910, 1908.

@@ -407,7 +407,7 @@ Well, that particular those particular three the R2-D2, the B-9 from Lost in Spa
 Servo two. It says Servo two, investigative robotic vehicle observer.
 
 [01:23:04] Albert Taylor:  
-Right. He's the Roomba on steroids. That's the one that is capable autonomous investigation. The other one, which is and one of the investigations I did was with a little girl, and she was having the glass. This was interesting. The glass in a picture kept breaking at night, the shattering in the middle of the night. There was nothing was thrown at it; it was just breaking. We found glass bits and pieces all over the floor, where right below it. So what that what we did is I put servo in the room with her, and it stayed in the room with her all night long, and it was capable of monitoring the room, and it picked up some audio sounds of something moving around, and it picked up a shadowy image by the window, which there was nothing out there. But the thing about it is servo. Every time it would move to take a photo or something, it would wake her up and scare her because it doesn't look, you know, all that friendly. So that's why I created, designed, and built Oscar, which Oscar, you notice, is a little bit more colorful and a little more friendly, and it has six or seven facial expressions and is more interactive and works better with children. When we, when I do investigative investigations with children,
+Right. He's the Roomba on steroids. That's the one that is capable autonomous investigation. The other one, which is and one of the investigations I did was with a little girl, and she was having the glass. This was interesting. The glass in a picture kept breaking at night, the shattering in the middle of the night. There was nothing was thrown at it; it would just break. We found glass bits and pieces all over the floor, where right below it. So what that what we did is I put servo in the room with her, and it stayed in the room with her all night long, and it was capable of monitoring the room, and it picked up some audio sounds of something moving around, and it picked up a shadowy image by the window, which there was nothing out there. But the thing about it is servo. Every time it would move to take a photo or something, it would wake her up and scare her because it doesn't look, you know, all that friendly. So that's why I created, designed, and built Oscar, which Oscar, you notice, is a little bit more colorful and a little more friendly, and it has six or seven facial expressions and is more interactive and works better with children. When we, when I do investigative investigations with children,
 
 [01:24:19] Art Bell:  
 If I was a kid, I would like Oscar much, much better.
@@ -908,7 +908,7 @@ I'm in Toronto, Canada.
 Toronto, Canada. And how did you find us?
 
 [02:29:58] Caller 5:  
-Well, I listened to your show before Dark Matter, and George mentioned that you are actually having a new show on. So I went to your website and I found out that you were on Sirius XM, and I signed up.
+Well, I listened to your show before Dark Matter, and George mentioned that you were actually having a new show on. So I went to your website and I found out that you were on Sirius XM, and I signed up.
 
 [02:30:14] Art Bell:  
 Thank you, George. All right, all right. So, what do you have for Doctor Taylor?

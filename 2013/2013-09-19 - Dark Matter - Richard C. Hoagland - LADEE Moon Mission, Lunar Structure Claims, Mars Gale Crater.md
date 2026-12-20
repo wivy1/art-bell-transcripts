@@ -1197,7 +1197,7 @@ The face on Mars. What is your position now on the face on Mars?
 Well, do you want to leave the moon yet? Because I wanted to get to the point.
 
 [01:14:18] Art Bell:  
-Just for a moment. I will come back to the moon.
+Just for a moment. We'll come back to the moon.
 
 [01:14:20] Richard C. Hoagland:  
 Well, the face on Mars is real. There's an ancient city around it. There's been umpteen spacecraft that has taken you know images of it. Do you know that for a place that NASA claims it has no scientific interest in the Cydonia region of Mars, where the face is, is the most photographed region on Mars of any place on Mars in the last 30 years?
@@ -2954,7 +2954,7 @@ Hello.
 Hello.
 
 [03:02:15] Caller 14:  
-Yes, I wanted to ask Richard. You know, with it, I'm kind of a skeptic. Was it being space junk, and then I don't know why they would use just glass on the moon? That's kind of crazy to me. What really got me was the lack of feelings from the astronauts that they just forgot. You know, their life's work. Where can I find more information about that?
+Yes, I wanted to ask Richard. You know, with it, I'm kind of a skeptic. Was it being space junk, and then I don't know why they would use just glass on the moon? That's kind of crazy to me. What really got me was the lack of feelings from the astronauts that they just forgot. You know, their life's work. Where could I find more information about that?
 
 [03:02:36] Art Bell:  
 Well, listen, I did a show with Edgar Mitchell. You know, a long form, just like this talk show, and I actually got to the point where I asked him, "Please, for the sake of my audience, close your eyes and tell me what it felt like, and you know all your all the senses that you can recall, what it felt like to be on the moon," and there was a big long pause, and he said, "You know what? I really can't remember." And you know, I that just floored me. It literally almost put me on the floor. I couldn't believe it because if you had been one of the first men to ever walk on the moon, I don't think you'd forget what you'd done, would you?
@@ -3203,7 +3203,7 @@ Yeah, it's my two favorite people. My name is Marge. As a youth, I carried that 
 Could be tired by now.
 
 [03:11:58] Caller 17 (Marge):  
-Yeah, it was. It was pretty ratty by the time I was finished with it. No, I like the Roswell thing, Art, but there's one other greeting that could be a little more functional that I'd like to suggest if "Roswells" gets old, and that's "turn off your radio." It's my favorite thing you say. It's constant, and we can turn it into a greeting rather than a roadblock.
+Yeah, it was. It was pretty ratty by the time I was finished with it. No, I like the Roswell thing, Art, but there's one other greeting that could be a little more functional that I'd like to suggest if "Roswells" gets old, and that's "turn off your radio." It's my favorite thing you say. It's constant, and we could turn it into a greeting rather than a roadblock.
 
 [03:12:20] Art Bell:  
 Anyway, well, Roswell's pretty good.

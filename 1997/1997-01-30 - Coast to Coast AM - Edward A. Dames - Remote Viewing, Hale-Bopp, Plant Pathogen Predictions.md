@@ -1360,10 +1360,10 @@ Ah, well, I don't want to get into the long history there. I actually I don't kn
 Not to me, and it's one of the reasons I've contemplated doing it. Interestingly, for spiritual reasons. All right.
 
 [02:07:47] Ed Dames:  
-Let let Mrs. Bell take the course first, and then let her tell you about
+Let let Mrs. Bell take the course first, and then let her tell you about it.
 
 [02:07:52] Art Bell:  
-It. First time caller line. You're on the air with Ed Major Ed Dames. Hi.
+First time caller line. You're on the air with Ed Major Ed Dames. Hi.
 
 [02:07:57] Caller 4 (Robin):  
 Hi, Ed. Hi, Art.
@@ -1393,10 +1393,10 @@ What that about humanity being more or less part of a garden, and our soul is is
 I mentioned that it appears to me that we're being harvested. I knew Bob Bob Monroe, but I don't remember him saying that.
 
 [02:08:36] Caller 4 (Robin):  
-That was in his second book. I didn't read
+That was in his second book.
 
 [02:08:38] Ed Dames:  
-Bob's second book.
+I didn't read Bob's second book.
 
 [02:08:39] Caller 4 (Robin):  
 That that that that's what that's what we're here for, is that our souls, in a sense, are harvested for beings of some sort, and I guess my other question would would pertain to a repetitive dream that I a huge comet appearing in the sky, and then I'm walking around on the surface of the Earth, and like everything is total destruction. Is that some kind of remote viewing?

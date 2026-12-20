@@ -237,7 +237,7 @@ Yeah. Now, what does that mean? Well, all it adds up to is really something very
 I'm with you, Whitley. Animals have instincts. I believe that human beings either had them at one time and to some degree do, or are now developing them. I can't tell which. I'm a mere mortal, but a lot of us can feel it. You know, you can feel something about to happen. The other foot, oh yeah, the other shoe about to come down.
 
 [00:24:07] Whitley Strieber:  
-Yeah, I've been feeling that very strongly since I first had my encounters in in with with the visitors, because there's been a I had a a real quicking quickening of that take place in 1989, too, and then again in 1994 when I started writing Breakthrough, and then again just recently there've been some like the finishing of The Secret School was accompanied by the biggest physical encounter I've had with with non-human beings in years.
+Yeah, I've been feeling that very strongly since I first had my encounters in in with with the visitors, because there's been a I had a a real quickening of that take place in 1989, too, and then again in 1994 when I started writing Breakthrough, and then again just recently there've been some like the finishing of The Secret School was accompanied by the biggest physical encounter I've had with with non-human beings in years.
 
 [00:24:46] Art Bell:  
 Can you describe? Would you describe that?
