@@ -2320,7 +2320,7 @@ You think people are really going to remember that?
 Probably not.
 
 [01:56:20] Art Bell:  
-Yeah, probably not. So everybody's rushing for a pen, and oh, the things that you're going to see there, folks! Give it one more time.
+Yeah, probably not. So everybody's rushing for a pen, and all of the things that you're going to see there, folks! Give it one more time.
 
 [01:56:30] Caller 29 (Jazmunda):  
 It's `YouTube.com/c/ArtBell51`.

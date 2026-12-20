@@ -1544,7 +1544,7 @@ I am.
 Okay, go ahead. Real quick.
 
 [02:26:40] Caller 13 (Robert):  
-Okay, Doctor Taylor, one question for you: When you reach the highest astral plane, is it possible you come in contact with something else that is in translucent color, such as yourself? You're a being. You feel like some somebody is communicating with you, but yet, I hate to say this, but and I'll say it this way: they're very metallic and almost glistening and flying with you side by side and feeling the same feelings and thoughts that you have.
+Okay, Doctor Taylor, one question for you: When you reach the highest astral plane, is it possible you come in contact with something else that is in translucent color, such as yourself? You're a being. You feel like somebody is communicating with you, but yet, I hate to say this, but and I'll say it this way: they're very metallic and almost glistening and flying with you side by side and feeling the same feelings and thoughts that you have.
 
 [02:27:22] Albert Taylor:  
 Yeah, well, that yeah, definitely. That's what I was hinting at earlier. Art is that you think you're alone, but you're not alone. Now think about this. Imagine the astral plane being from on a dial from zero to ten, and then imagine there's a higher frequency from zero to twenty. Well, imagine you only have a vibration, or your dial can only go up to seven, but another being's dial can go all the way up to seventeen. So they can come from seventeen to encounter your realm, but you can't go up to seventeen to experience theirs. But you can meet when they meet you at the lower levels, and your higher self is definitely with you all the time, and will be with you to protect you in the encounters and guide you through the experiences that you have.

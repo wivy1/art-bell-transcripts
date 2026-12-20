@@ -2311,7 +2311,7 @@ It was one that was carrying your station, your show, which astounded me. But so
 Wow.
 
 [02:00:11] Caller 21 (Joy):  
-And my friend and I, one of the people who was looking at it with me, the people we were having dinner with, looked at it through the spyglass and we could see, you know, the spyglasses that you can look at over the-
+And my friend and I, one of the people who was looking at it with me, the people we were having dinner with, looked at it through the spyglass and we could see, you know, the spyglasses that you could look at over the-
 
 [02:00:24] Art Bell:  
 Sure, sure, sure.

@@ -1681,7 +1681,7 @@ Or caller, do you have a response?
 Oh.
 
 [02:28:01] Art Bell:  
-Oh. No? I guess that's a no. All right, caller. Well, thank you. Nobody had any anything to say. Let's go to the phones and say hello. You're on with Grant Cameron.
+Oh. No? I guess that's a no. All right, caller. Well, thank you. Nobody had anything to say. Let's go to the phones and say hello. You're on with Grant Cameron.
 
 [02:28:19] Caller 15:  
 You rock, Art.

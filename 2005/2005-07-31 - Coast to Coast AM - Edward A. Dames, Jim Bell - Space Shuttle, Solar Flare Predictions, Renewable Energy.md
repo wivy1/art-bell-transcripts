@@ -1118,7 +1118,7 @@ It's going to be there, you know. And really, everything on my website is free, 
 This is coming from your heart.
 
 [01:11:28] Jim Bell:  
-Yeah, and like I, you know, I, you know, like if some - somebody would maybe look at my life and say, well, I don't think I would, you know, like to live there, but I do like to live where I live, and it's actually comfortable. I have good friends, and we're doing. I think we're doing some important things, and I have a lot of fun. And -
+Yeah, and like I, you know, I, you know, like if somebody would maybe look at my life and say, well, I don't think I would, you know, like to live there, but I do like to live where I live, and it's actually comfortable. I have good friends, and we're doing. I think we're doing some important things, and I have a lot of fun. And -
 
 [01:11:47] Art Bell:  
 You wouldn't go as far as to say you live a sort of a commune type life, right?

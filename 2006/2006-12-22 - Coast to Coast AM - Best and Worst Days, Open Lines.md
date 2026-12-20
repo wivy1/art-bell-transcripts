@@ -616,7 +616,7 @@ Hi. Can you hear me?
 I hear you now. Yes, somebody didn't turn up a pot. Yes, go ahead.
 
 [01:19:11] Caller 14 (Terry):  
-Oh, sorry. First note I wanted to say was about your cats. I think that's really cool how they're so close. I've got two my myself that are really close in age, and they're the same way. If one leaves the room, the other one cries for the other one.
+Oh, sorry. First note I wanted to say was about your cats. I think that's really cool how they're so close. I've got two myself that are really close in age, and they're the same way. If one leaves the room, the other one cries for the other one.
 
 [01:19:26] Art Bell:  
 Oh, it's something.

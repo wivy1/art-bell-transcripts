@@ -1613,7 +1613,7 @@ And they were using it to create a bio some kind of a bio prevention system, a b
 All right, maybe you can explain the part of this that I've never been able to grasp, Richard, and that is, why would the government need to do this to farmers' cows when they could easily get their own cows?
 
 [01:37:03] Richard Doty:  
-That's why. That's why it's a complicated system. It's again, it stemmed around wanting the government was doing this, but they wanted everybody to think it was some something else, some other entity doing it.
+That's why. That's why it's a complicated system. It's again, it stemmed around wanting the government was doing this, but they wanted everybody to think it was something else, some other entity doing it.
 
 [01:37:15] Art Bell:  
 They wanted people to think it was aliens.
