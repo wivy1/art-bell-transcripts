@@ -1647,10 +1647,7 @@ Superconductors.
 You may call it superconductors, but it's a non-resistant material. It's a material they can make at very low temperatures.
 
 [02:33:50] Howard Bloom:  
-Right.
-
-[02:33:50] Art Bell:  
-Okay. Well, the answer to the question - the answer to the question is -
+Right. Okay. Well, the answer to the question - the answer to the question is -
 
 [02:33:54] Howard Bloom:  
 Excuse me. In some medical equipment, they're having a lot of problems in scaling it up the way that they thought they'd be able to scale it up in the late 1980s, because it turns out electrons don't really want to move the way that theoretically they're supposed to move. We think.

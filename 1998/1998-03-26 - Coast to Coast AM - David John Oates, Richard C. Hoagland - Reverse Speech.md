@@ -602,7 +602,7 @@ Ken, your reversals finally did come through clear. I don't know what you did to
 Okay,
 
 [00:32:58] David John Oates:  
-One more before you go. Yes, would you be interested in starting up a local chapter of DORSA in Las Vegas? What DORSA is is the David Oates Reverse Speech Alliance. It's a series of chat clubs set up across the United States. It's been in formation for about a month now, and it's a group of researchers just like yourself who are getting together to look at all this stuff and to answer all these questions. And if you want to, there's a phone number I can give you to call for the local DORSA chapter. Well, actually, the national co coordinator is a chap called B.J. Bruchok, B-R-U-C-H-O-K, and you can call him at area code 360-766-296. That's 360-876-6296. And see, what I want to see happen is there's so many people like you who are really infused and really excited about this. And currently, all our efforts are fragmented. You're doing your thing, I'm doing my thing, Joe Blow's doing his. If we can all come together under one national organization, DORSA, and let's pool our research results and resolve these questions. I mean, this is a very new field. Obviously, there is something there. After all my work, it's for 15 years. There's very strong and definitive evidence that this exists, but it's such a new field. All right, Ken. So much research left to be done.
+One more before you go. Yes, would you be interested in starting up a local chapter of DORSA in Las Vegas? What DORSA is is the David Oates Reverse Speech Alliance. It's a series of chat clubs set up across the United States. It's been in formation for about a month now, and it's a group of researchers just like yourself who are getting together to look at all this stuff and to answer all these questions. And if you want to, there's a phone number I can give you to call for the local DORSA chapter. Well, actually, the national co coordinator is a chap called B.J. Bruchok, B-R-U-C-H-O-K, and you can call him at area code 360-766-296. That's 360-876-6296. And see, what I want to see happen is there's so many people like you who are really enthused and really excited about this. And currently, all our efforts are fragmented. You're doing your thing, I'm doing my thing, Joe Blow's doing his. If we can all come together under one national organization, DORSA, and let's pool our research results and resolve these questions. I mean, this is a very new field. Obviously, there is something there. After all my work, it's for 15 years. There's very strong and definitive evidence that this exists, but it's such a new field. All right, Ken. So much research left to be done.
 
 [00:34:34] Art Bell:  
 All right, we're woefully short on time.
@@ -659,7 +659,7 @@ Sure. Sure.
 And I noticed when I was doing the Dames tapes, he said the very similar thing about remote viewing. The more people he has doing it, the greater is the accuracy. Absolutely correct. And that's the same with reverse speech. It's the same with any new discipline like this.
 
 [00:39:01] Art Bell:  
-All right, let us drop it at this point, and maybe our friend can or others will get a good system to play into the phone, so we can be better judges.
+All right, let us drop it at this point, and maybe our friend Ken or others will get a good system to play into the phone, so we can be better judges.
 
 [00:39:11] David John Oates:  
 Oh, I would love to do that. I mean, I would love to get all these people together and let's pool our results. As I said many times, you know, I don't have all the answers, but I got sufficient answers and sufficient evidence to say there is something to this.
@@ -1225,7 +1225,7 @@ In reverse, his unconscious subconscious is saying, "Gonna meet your new father 
 Richard. Hold it, everybody. David, does your analysis of these metaphors agree with that?
 
 [01:27:07] David John Oates:  
-It absolutely agrees with that. There is this whole spiritual mission to going back to Mars. For some reason, the NASA people are thinking that this is a spiritual pilgrimage to return home. Look, this is a reversal I found on Ray Savage actually describing the space. I'll just play the reversal. It says he says that's divine. That's divine. You remember this one I played? That's divine.
+It absolutely agrees with that. There is this whole spiritual mission to going back to Mars. For some reason, the NASA people are thinking that this is a spiritual pilgrimage to return home. Look, this is a reversal I found on Ray Savage actually describing the face. I'll just play the reversal. It says he says that's divine. That's divine. You remember this one I played? That's divine.
 
 [01:27:35] Art Bell:  
 I do.
@@ -2451,7 +2451,7 @@ Well, I tell you what, I'm gonna have an open mind, but listening to some of you
 All right. I appreciate the call, sir. Thank you. Yeah, we're speeding towards something. I don't think there's any question about that, and the weather change is part of that. Are we the reason for it, or is it something that is occurring to us without our input? East of the Rockies, you're on the air.
 
 [02:30:32] Caller 5 (Dominic):  
-Hi, Art. Dominic from New York. Yes. I loved your show tonight. But, you remember I talked to you about we keep drilling, taking oil out of the earth. Yes. I think that that's something to do with all of our, aluminum and all the weather conditions that we're having. It can't take things out of the spirit and say,
+Hi, Art. Dominic from New York. Yes. I loved your show tonight. But, you remember I talked to you about we keep drilling, taking oil out of the earth. Yes. I think that that's something to do with all of our El Nino and all the weather conditions that we're having. It can't take things out of the spirit and say,
 
 [02:30:52] Art Bell:  
 Well, look, it could well be. Oil is burned or is used as energy, and then converted to heat, which goes into the atmosphere.

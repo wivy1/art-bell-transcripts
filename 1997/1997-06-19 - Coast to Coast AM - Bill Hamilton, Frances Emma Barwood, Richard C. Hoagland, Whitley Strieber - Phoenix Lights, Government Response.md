@@ -848,7 +848,7 @@ I would like the Art Bell audience, which has come through before, and has made 
 All right.
 
 [01:23:43] Richard C. Hoagland:  
-If interested people who would like to get to the bottom of this, I don't frankly trust fax is going to the City Council of Phoenix because there is obviously a cover-up going on.
+If interested people who would like to get to the bottom of this, I don't frankly trust faxes going to the City Council of Phoenix because there is obviously a cover-up going on.
 
 [01:23:52] Art Bell:  
 I'm just trying to help her out politically.
@@ -1211,7 +1211,7 @@ I have not yet read it, but I have been hearing from a million people. You ought
 Well, you have to talk to the publicity director at Pocket Books.
 
 [02:07:34] Art Bell:  
-Yeah, probably so. So, I think Miss Corso may be presently out of the country. I'm not sure,
+Yeah, probably so. So, I think Mr. Corso may be presently out of the country. I'm not sure,
 
 [02:07:41] Whitley Strieber:  
 Colonel Corso.
@@ -1610,7 +1610,7 @@ Whitley, do you feel personally safe?
 I never think about it. It was obvious to Anne and I back in as we began to realize there was all kinds of government involvement and cover-ups, and people from Washington started wanting to come up to our old cabin and so on and so forth, that there was clearly an element of danger involved, just from a human standpoint. Not only God knows what the visitors are, or what they may do. So I just never think about it anymore. I'm here right now, and I'm fine.
 
 [02:51:59] Art Bell:  
-Well, I don't mean so much. Do you feel safe from, with respect to the visitors? But with all of this possible scolduggery and manipulation and all the rest of it going on.
+Well, I don't mean so much. Do you feel safe from, with respect to the visitors? But with all of this possible skullduggery and manipulation and all the rest of it going on.
 
 [02:52:13] Whitley Strieber:  
 Well, I've been the. I've been. I remember a lot of persecution, and because I'm still standing, it's always possible that someone will, of course, decide that I shouldn't be standing. Yeah, I mean, I remember
