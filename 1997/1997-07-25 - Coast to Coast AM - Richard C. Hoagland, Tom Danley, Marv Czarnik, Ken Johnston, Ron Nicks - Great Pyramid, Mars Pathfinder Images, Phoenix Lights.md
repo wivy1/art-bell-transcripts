@@ -2221,13 +2221,13 @@ Well, now we don't know that they're back up. I've been up there.
 [02:59:57] Caller 7:  
 You've been on. All right, you've been on the mirror site. I've been on the government site today, and looked at them both places. There.
 
-[03:00:04] Art Bell:  
+[03:00:04] Richard C. Hoagland:  
 Why do you sound so nervous?
 
 [03:00:07] Caller 7:  
 Basically because I'm talking on the radio all over the country right now.
 
-[03:00:11] Art Bell:  
+[03:00:11] Richard C. Hoagland:  
 No, you're just talking to me.
 
 [03:00:12] Caller 7:  
