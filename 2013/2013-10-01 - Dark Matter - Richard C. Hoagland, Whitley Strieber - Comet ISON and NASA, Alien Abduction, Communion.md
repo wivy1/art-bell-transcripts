@@ -1584,7 +1584,7 @@ Yes.
 Oh, okay.
 
 [02:47:04] Caller 4 (Tim):  
-Yes, front cover. Anyway, I thought I would call and share that. I believe you. I totally believe you. I follow this stuff. I try to. I'm fascinated with it, but I've never seen anything myself. Maybe someday I will, but I'd never want to have to go through the experience that you went through. And anyway, Roswell's again to you guys, and thank you for taking my call.
+Yes, front cover. Anyway, I thought I would call and share that. I believe you. I totally believe you. I follow this stuff. I try to. I'm fascinated with it, but I've never seen anything myself. Maybe someday I will, but I'd never want to have to go through the experience that you went through. And anyway, Roswells again to you guys, and thank you for taking my call.
 
 [02:47:23] Art Bell:  
 Thank you very much for the story. I thought he saw you.
@@ -1992,7 +1992,7 @@ Yeah, relaxed. I am thoughtful. It's very good. It's really, and I must tell you
 So well, as I said, you can just sort of relax and get into the content and almost get lost, just get lost in it. You're on the air with Whitley Strieber. Hi,
 
 [03:22:08] Caller 11:  
-Eric. I just wanted to tell you Mega Roswell's, and I wanted to tell Whitley that I've enjoyed his books. I've read almost all of them, and I find them to be riveting and so informative. And the work that he's done has helped everybody by letting them know what's going on. And I was unaware that things had kind of gone downhill, but I pray that they are getting better.
+Eric. I just wanted to tell you Mega Roswells, and I wanted to tell Whitley that I've enjoyed his books. I've read almost all of them, and I find them to be riveting and so informative. And the work that he's done has helped everybody by letting them know what's going on. And I was unaware that things had kind of gone downhill, but I pray that they are getting better.
 
 [03:22:34] Whitley Strieber:  
 Well, they are. I mean, yeah, there's always ups and downs in this life, and thank you very much.

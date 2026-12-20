@@ -1197,7 +1197,7 @@ Yes.
 So.
 
 [01:44:10] Timothy Good:  
-Well, if that's all they do, at the very least, that is a great step forward. While I remember it, may I mention this book now?
+Well, if that's all they do, at the very least, that is a great step forward. While I remember it, Art, may I mention this book now?
 
 [01:44:19] Art Bell:  
 Please.

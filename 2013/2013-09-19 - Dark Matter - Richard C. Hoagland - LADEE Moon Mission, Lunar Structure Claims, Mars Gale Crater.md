@@ -3203,7 +3203,7 @@ Yeah, it's my two favorite people. My name is Marge. As a youth, I carried that 
 Could be tired by now.
 
 [03:11:58] Caller 17 (Marge):  
-Yeah, it was. It was pretty ratty by the time I was finished with it. No, I like the Roswell thing, Art, but there's one other greeting that could be a little more functional that I'd like to suggest if Roswell's gets old, and that's "turn off your radio." It's my favorite thing you say. It's constant, and we can turn it into a greeting rather than a roadblock.
+Yeah, it was. It was pretty ratty by the time I was finished with it. No, I like the Roswell thing, Art, but there's one other greeting that could be a little more functional that I'd like to suggest if "Roswells" gets old, and that's "turn off your radio." It's my favorite thing you say. It's constant, and we can turn it into a greeting rather than a roadblock.
 
 [03:12:20] Art Bell:  
 Anyway, well, Roswell's pretty good.

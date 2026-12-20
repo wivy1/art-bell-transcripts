@@ -3182,7 +3182,7 @@ But hypnosis surely qualifies as a altered state.
 Absolutely, absolutely. But an altered state in which the unconscious is in control, and that's why both Gautama Buddha and Sigmund Freud excluded it from their systems because they wanted the conscious mind to be in control, which is what you get in neurofeedback.
 
 [02:51:25] Art Bell:  
-Uh huh. So the fact that you could not be hypnotized wouldn't have any, wouldn't have the first bit of effect with this biofeedback system because it's all conscious,
+Uh huh. So the fact that you could not be hypnotized wouldn't have the first bit of effect with this biofeedback system because it's all conscious?
 
 [02:51:39] James V. Hardt:  
 All conscious, superconscious in some cases.

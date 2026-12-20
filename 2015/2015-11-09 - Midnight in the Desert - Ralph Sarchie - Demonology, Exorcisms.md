@@ -1511,7 +1511,7 @@ Well, just like you said, in my opinion, they don't need to do that. And you're 
 We don't know, right? All right.
 
 [02:21:20] Caller 18 (Bill):  
-But anyway, I just wanted to do that. I know we're coming to the end of the show. Thank you, Art Roswell's, and I'm receiving you very warmly, even though, like I said, I'm an atheist.
+But anyway, I just wanted to do that. I know we're coming to the end of the show. Thank you, Art. Roswells, and I'm receiving you very warmly, even though, like I said, I'm an atheist.
 
 [02:21:29] Ralph Sarchie:  
 Well,

@@ -407,7 +407,7 @@ And the phone rang and rang and rang, and then the young man answered, and I sai
 Yeah.
 
 [00:37:50] Caller 8 (Janice):  
-And they said, "He and the young man." There was dead silence, and then the man said, "Yes." And I says, "Well, can you tell me how long you're going to be off the air?" And he said, "Probably at least an hour." And I said, "Oh, you were sabotaged because of HAARP?" And he said, "Probably." And I says, "Well, I said I guess I'll just go to bed then." So I went onto bed and went to sleep, and I missed your show on HAARP.
+And the young man… There was dead silence, and then the man said, "Yes." And I says, "Well, can you tell me how long you're going to be off the air?" And he said, "Probably at least an hour." And I said, "Oh, you were sabotaged because of HAARP?" And he said, "Probably." And I says, "Well, I said I guess I'll just go to bed then." So I went onto bed and went to sleep, and I missed your show on HAARP.
 
 [00:38:15] Art Bell:  
 Well, I'm sorry to hear that, but probably you slept better because if you had heard the show, you might have had trouble sleeping. Thank you very much. No, there are. It's not all a secret plan. It's not all conspiracy. Occasionally, stations do have planned maintenance, and so they will shut off, and you will hear nothing but static. Now, if you have a good radio, a radio that hears well in the nighttime and the conditions allow for it, you can tune around the dial, and inevitably, because we are so prolific in the nighttime, you will find us somewhere else. So don't just give up and go to bed unless you want a good night's rest, and you don't want to hear a subject like HAARP. In which case, like that young lady, perhaps you sleep well. West of the Rockies, you're on the air. Hello.

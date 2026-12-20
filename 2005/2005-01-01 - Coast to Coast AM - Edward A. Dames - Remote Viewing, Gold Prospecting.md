@@ -1018,7 +1018,7 @@ There.
 Yes, the map is quite clear.
 
 [01:02:45] Edward A. Dames:  
-And that is an earthquake. Not that it won't be a volcano. That will be an earthquake.
+And that is an earthquake. It won't be a volcano. That will be an earthquake.
 
 [01:02:50] Art Bell:  
 Well, all right. What about magnitude?
