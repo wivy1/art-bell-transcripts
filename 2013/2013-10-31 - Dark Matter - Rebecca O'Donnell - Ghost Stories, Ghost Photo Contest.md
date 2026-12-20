@@ -1389,7 +1389,7 @@ The thing got nasty.
 Yeah, it claimed it was a female, and it said it was from hell. I can't confirm any of this. I don't know if it was real or not. But
 
 [01:45:29] Art Bell:  
-It told you on the Ouija board that it was from hell?
+In other words, it told you on the Ouija board that it was from hell?
 
 [01:45:34] Caller 16 (John):  
 Yes, and we spoke to this thing many times, and one night me and two of my friends were there. Three bright flashes came out of the mirror, and they were blue, electric blue, you call it back in the '80s, I guess. Out of the mirror, they were white, blowing out the mirror, but they were not blowing out lights. There were three bright flashes out of the mirror, and they were blue. So we got really scared, and we ran out of there. We were around for about two hours, and had to come back because we left everything on in the place we weren't supposed to be where we were at the time. When we came back, the light outside turned on on its own. There was no motion sensor on at the time. It was probably '87. No, it was probably '87 or '88.

@@ -1705,7 +1705,7 @@ Yeah.
 And to reach in a glass, to reach through a physical barrier,
 
 [01:58:00] Edward A. Dames:  
-Through a physical barrier, grab something and pull it out. And they can do more. They can do more than that. That's just the start because nobody said they couldn't.
+Right through a physical barrier, grab something and pull it out. And they can do more. They can do more than that. That's just the start because nobody said they couldn't.
 
 [01:58:10] Art Bell:  
 So what are the implications of that? What does somebody like that? Let's just for the sake of the conversation say it can be done, is done. You know, I'm more of a doubter than you are, Ed. But does it mean that with the mind they're somehow changing the molecular structure so that they can, like they're invisible to, or what?

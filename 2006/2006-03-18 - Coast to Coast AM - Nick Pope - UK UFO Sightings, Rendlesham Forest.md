@@ -559,7 +559,10 @@ Who's Denny Crane?
 Don't ever ask that. Doesn't matter, sir. Go ahead. Take me on about the war.
 
 [00:35:07] Caller 8 (Robert):  
-Well, do you tell me where you stand? I don't know where you stand.
+Well, do you tell me where you stand?
+
+[00:35:09] Art Bell:  
+I don't know where you stand.
 
 [00:35:10] Art Bell:  
 I'm I stand confused. Okay. Confused about why we did it?

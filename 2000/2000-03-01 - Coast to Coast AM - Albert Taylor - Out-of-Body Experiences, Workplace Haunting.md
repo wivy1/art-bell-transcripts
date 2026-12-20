@@ -38,10 +38,10 @@ No, that's all right.
 It really-it's the one thing I will not talk about on the air.
 
 [00:19:07] Caller 1:  
-Okay, I have a question for you, and it's a specific question on
+Okay, I have a question for you, and it's a specific question on entities.
 
 [00:19:11] Art Bell:  
-Entities. Entities. All right. Well, I'm not an expert on entities, but ask away.
+Entities. All right. Well, I'm not an expert on entities, but ask away.
 
 [00:19:17] Caller 1:  
 I work in a machine shop by myself every night. There's no one else in the building that ever has been. But lately, I've been seeing and hearing things that just not right. And this evening, a buddy of mine left from here, and I felt a hard shove into my back, and there is no one else here.

@@ -196,7 +196,7 @@ Sure.
 [00:16:35] Caller 3 (Frank):  
 The Baylis clock with the
 
-[00:16:39] Art Bell:  
+[00:16:39] Caller 3 (Frank):  
 Clockwork generator,
 
 [00:16:40] Caller 3 (Frank):  

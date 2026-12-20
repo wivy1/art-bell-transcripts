@@ -1700,7 +1700,7 @@ I don't think we have an appropriate baseline to see how big or how severe globa
 Oh, okay. So, but I sort of asked you that before, and you said, well, that's going to take a lot of research, and now you're saying that about 30 years, there's a point where you can see this technology beginning to emerge in our cloud patterns, in our climate, in our whatever, right?
 
 [01:57:46] Scott Stevens:  
-We use 30 years as normals when we go and say, "All right, January 30th normal high is 37 degrees." We compare that to the previous 30 years, not the previous hundred or not the previous 500 years.
+We use 30 years as normals when we go and say, "All right, January 30th normal high is 37 degrees." We compare that to the previous 30 years, not to the previous hundred or not to the previous 500 years.
 
 [01:57:59] Art Bell:  
 Okay.

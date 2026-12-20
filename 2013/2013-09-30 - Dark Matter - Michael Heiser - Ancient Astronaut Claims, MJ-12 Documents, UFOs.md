@@ -455,7 +455,7 @@ So you believe you do believe, to boil it down, in intelligent design that there
 I think that any creator would have to be a creator like is described in the Bible, and that is totally distinct from creation, and again, characteristics of omn, you know, omnipotence and that sort of thing. I don't believe, however, that creation had to be perfect. In fact, I actually think, and this gets me in trouble again with the Christian camp. I don't think that the Bible describes a perfect creation. That opens all kind of you know worms for that audience. But when you start to say things like, well, the creator would have done this or that, or would not have done this or that, and evolutionists who want to be materialists, you know, who are atheistic, they say these things all the time. Well, you can't have intelligent design because God wouldn't have done this, would he? Well, you're making a theological argument. I hope you realize that, Mister Scientist. That's a theological argument. You're telling me what the deity that you don't believe in would or would not have done. That's not a science-based argument. That is a theological argument. So again, just to get that off the table, I don't believe that that imperfection argues against intelligent design. Let's just put it that way.
 
 [01:29:42] Art Bell:  
-Okay. Do you think that the process of evolution is ongoing, as in still?
+Okay. I accept imperfection. Do you think that the process of evolution is ongoing, as in still?
 
 [01:29:49] Michael Heiser:  
 Yeah, I don't see if we accept the idea of evolution, I don't think that there would be any way to coherently demonstrate that it's all stopped. I don't. I don't know how you'd demonstrate that. I don't see any reason to conclude that.

@@ -1142,10 +1142,16 @@ Really does it. Doesn't evolve. It's evolution's up there, and I think that thos
 I hope they're not too. Yes, they are. And I consider it about a 50-50 proposition. Why should we imagine that they would have our best interests in mind? Now that means they could either actively be not our friends, or they could be so superior to us that they simply would not notice us any more than we notice, you know, the ant hill.
 
 [01:25:33] Edward A. Dames:  
-I don't. I don't think those circles are for them. I think they're for us, and we need their conundrum.
+I don't. I don't think those circles are for them. I think they're for us, and we need their conundrum -
 
 [01:25:39] Art Bell:  
-I hope you're right. I hope you're correct.
+I hope you're right.
+
+[01:25:40] Edward A. Dames:  
+To be solved.
+
+[01:25:41] Art Bell:  
+I hope you're correct.
 
 [01:25:41] Edward A. Dames:  
 And if they are Ferengi, then I'm going to trade them. I plan on trading them some Earth women, probably American women, for some of their advanced technology. And Lex Luthor ain't got nothing on you.

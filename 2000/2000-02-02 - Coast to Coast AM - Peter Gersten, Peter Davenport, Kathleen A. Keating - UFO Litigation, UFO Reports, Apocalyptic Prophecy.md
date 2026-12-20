@@ -3177,10 +3177,10 @@ Right.
 And I believe in what the Old Testament refers to as the Day of the Lord, or the judgment falling, as the rapture occurs.
 
 [03:01:06] Kathleen A. Keating:  
-Where we will be snatched up in the twinkling of an
+Where we will be snatched up in the twinkling of an eye.
 
 [03:01:08] Caller 17 (Nancy):  
-Eye. Exactly.
+Exactly.
 
 [03:01:09] Kathleen A. Keating:  
 Right.

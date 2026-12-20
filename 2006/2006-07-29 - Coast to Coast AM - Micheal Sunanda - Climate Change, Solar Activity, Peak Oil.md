@@ -106,7 +106,7 @@ Hello, Art.
 Yeah, yeah, I hear the CQ in code.
 
 [00:27:00] Caller 2 (Tom):  
-All right, it's a great pleasure to work you. This is Tom and Marilyn. We did work you on thirty-eight forty while back when you were in Nevada.
+Art, it's a great pleasure to work you. This is Tom in Maryland. We did work you on thirty-eight forty while back when you were in Nevada.
 
 [00:27:06] Art Bell:  
 Hey, Tom.

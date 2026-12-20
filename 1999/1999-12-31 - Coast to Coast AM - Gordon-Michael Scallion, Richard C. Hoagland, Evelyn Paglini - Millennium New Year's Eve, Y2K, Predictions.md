@@ -1794,7 +1794,16 @@ No, I have not heard anything. I was just talking to a gentleman that was on his
 Well, I can tell you that there in Japan there were a couple of minor incidents at nuclear plants.
 
 [03:11:26] Caller 8 (David):  
-Oh, there were. Yes, there were. And I and you'd be a little more explicit on that. Well, if I could find it,
+Oh, there were?
+
+[03:11:27] Art Bell:  
+Yes, there were.
+
+[03:11:28] Caller 8 (David):  
+Can you be a little more explicit on that?
+
+[03:11:30] Art Bell:  
+Well, if I could find it...
 
 [03:11:33] Art Bell:  
 Nothing serious, nothing that would cause them to shut down. But I think a couple of sensors or something or another due to Y2K quit working and Wait a minute, here. Let me see if I can find it. I'm sure you'd be. Yeah, here it is. Let's see. It says the anticipated first bite from the Y2K bug was barely felt Saturday as computers around the world silently made the transition from 1999 2000, lights stayed on in Asia, and Eastern Russia's nuclear plants ran without a hitch. In Japan, the failure of a computer linked to a nuclear plant monitoring device wasn't considered serious enough to shut the plant down, but they say it's still too early to assess the impact. So, there is a little something there in Japan.

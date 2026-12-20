@@ -857,10 +857,10 @@ Ten percent. They've gone off to do things, and they've changed the names, and w
 All right, Wildcard Line, you're on the air with Major Ed Dames. Hi. Hi. Hi. Where are you, sir?
 
 [01:18:52] Caller 9 (Kevin):  
-This is Kevin in
+This is Kevin in Houston.
 
 [01:18:53] Art Bell:  
-Houston. Houston. Yes, sir.
+Houston. Yes, sir.
 
 [01:18:55] Caller 9 (Kevin):  
 Couple items. I guess if he was born some time ago, he would have been burned at the stake. That's why Nostradamus was so cagey about everything he came up with.

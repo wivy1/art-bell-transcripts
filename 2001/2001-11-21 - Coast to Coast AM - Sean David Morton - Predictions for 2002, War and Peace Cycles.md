@@ -887,10 +887,10 @@ Okay, there we are.
 Boy, that's a keeper.
 
 [00:49:32] Sean David Morton:  
-Yeah, it's right. It's got the foam, you know, clown nose on the end of it. It's got the
+Yeah, it's right. It's got the foam, you know, clown nose on the end of it.
 
 [00:49:37] Art Bell:  
-Clown nose.
+It's got the clown nose.
 
 [00:49:39] Sean David Morton:  
 What do they call it? Prophylactic, whatever thing on the end.

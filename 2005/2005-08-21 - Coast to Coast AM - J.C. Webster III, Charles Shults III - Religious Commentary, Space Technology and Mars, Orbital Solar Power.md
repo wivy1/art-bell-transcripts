@@ -1781,7 +1781,13 @@ Okay, why should we be interested in Mars, Sir Charles? Is it-
 That is an excellent question.
 
 [01:11:19] Art Bell:  
-Well, it is. Very good answer. Okay.
+Well, it is.
+
+[01:11:20] Charles Shults III:  
+And I have a very good answer.
+
+[01:11:20] Art Bell:  
+Okay.
 
 [01:11:21] Charles Shults III:  
 Okay. Let me tell you a story about an ice cap. For forty years, this northern ice cap has been melting. It's melting away, and there's no question about it. Over 10,000 measurements have been made with CCD instruments, like cameras. But this ice cap is not melting because of SUVs or exhaust or oil companies or industry. And the reason they know that is because it is Mars' north polar cap that is melting. So somehow, both Earth and Mars appear to be undergoing a phase of global warming simultaneously.

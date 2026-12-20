@@ -1764,7 +1764,10 @@ And after the show, I went home and I Googled it every way I could think of, and
 I can tell you that hypnotists can clearly make people think they're experiencing that, and I know that our brains are capable of directing things like marks on our body and other physical manifestations because of the strength of what the brain is concentrating on. So, I mean, all of that is true. What right words to insert in Google to get the needed result? I can't help you with it all.
 
 [02:08:36] Caller 17:  
-I definitely agree with you. I was just hoping to have something to tell people. No, look, there it is. It really happened.
+I definitely agree with you. I was just hoping to have something to tell people. No, look, there it is.
+
+[02:08:41] Art Bell:  
+It really happened.
 
 [02:08:44] Art Bell:  
 There are many, many more examples, sir, of people that have had, for example, religious claimed phenomena. You know, marks on the body that originate with some faith belief, even bleeding. I mean, all of these things have happened. Wildcard line, you're on the air. Hi. Hello.

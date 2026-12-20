@@ -286,16 +286,16 @@ I hope not too. I've been battling these viruses over here since my arrival, and
 Yes,
 
 [00:39:28] Art Bell:  
-And read all about
+And read all about it.
 
 [00:39:29] Barbara McBeath:  
-Our website. Also,
+We have that on our website also.
 
 [00:39:31] Art Bell:  
 Oh, you do?
 
 [00:39:32] Barbara McBeath:  
-To it.
+That they can link to it.
 
 [00:39:32] Art Bell:  
 Okay, the Meek experiment was incredible. It used electronics, and they had an ongoing discussion that'll raise the hair, I guarantee, on the back of your neck. It's a little hard to understand because it's an old recording, but oh my god, it's scary stuff. Wouldn't you agree?
