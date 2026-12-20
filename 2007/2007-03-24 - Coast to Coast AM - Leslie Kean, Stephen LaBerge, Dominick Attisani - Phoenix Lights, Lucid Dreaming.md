@@ -1371,7 +1371,7 @@ Okay.
 Okay.
 
 [02:35:24] Art Bell:  
-All right. So short on time. Wish we had more of it. Gregory in California, you're on the air with Dominick.
+All right. So short on time. I wish we had more of it. Gregory in California, you're on the air with Dominick.
 
 [02:35:31] Caller 8 (Gregory):  
 Hi, Dominick. How you doing?

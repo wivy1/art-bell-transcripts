@@ -1197,7 +1197,7 @@ Yeah, that was J. Allen Hynek's favorite. Yep.
 Okay, Kent, thank you very much. Listen, John and Lisa, and they give their last name in Saylorsburg, Pennsylvania, say, my wife and I are regular listeners. We took part in your experiment. We went outside, and we saw two lights in the sky. Just incredible. These are big white lights. Glad to be a part of this. Now, these are beginning to flood in, and I only, of course, you know, I only get samples, but I wonder what we've done here. Interesting. All right, I believe it's Solomon in Vancouver, BC. Oh, Vancouver, you're on with James.
 
 [02:03:56] Caller 10 (Solomon):  
-Hi, Art and James. As a matter of fact, I'm standing outside, involved in the experiment, and I know that it's valid because three weeks ago I had a major vision that people all over the world were looking skywards, and there was all type of apparitions and UFO phenomenon taking place. But it had to do with the second coming of the Sacred Heart of Jesus Christ, and I believe that very, very firmly. Also, Art, I was on with you about three or four weeks ago, and I had made the prediction that your wife was going to have a baby girl. And listen, and then two or three weeks later, I heard you on the air talking about the ultrasound and congratulations on the young lady. Question I want to ask James. James.
+How are you doing, Art and James? As a matter of fact, I'm standing outside, involved in the experiment, and I know that it's valid because three weeks ago I had a major vision that people all over the world were looking skywards, and there was all type of apparitions and UFO phenomenon taking place. But it had to do with the second coming of the Sacred Heart of Jesus Christ, and I believe that very, very firmly. Also, Art, I was on with you about three or four weeks ago, and I had made the prediction that your wife was going to have a baby girl. And listen, and then two or three weeks later, I heard you on the air talking about the ultrasound and congratulations on the young lady. Question I want to ask James. James.
 
 [02:04:46] James Gilliland:  
 Yes.
@@ -1513,7 +1513,7 @@ You know I haven't completely decided yet. They want me to go as kind of a you k
 Okay, we'll see what happens. Tracy in Minnesota, you're on with James Gilliland. Hi.
 
 [02:27:35] Caller 17 (Tracy):  
-Hi, hi, Art. This is a definite honor. First of all, I just want to let you know that I did go outside, and it's really foggy out here in Minnesota, and so I was like, "Oh, I'm probably not going to see much." But what I did notice, and I don't-I mean, it wasn't anything very, very like definite, but it was like bright sprinkles in my periphery, and it was kind of weird because I thought it was the snow, but it was way, way up, and it was just like it kept blinking, and so I don't know. But I do have a question for James.
+Hi, hi, Art. This is a definite honor. First of all, I just want to let you know that I did go outside, and it's really foggy out here in Minnesota, and so I was like, "Oh, I'm probably not going to see much." But what I did notice, and I don't-I mean, it wasn't anything very, very like definite, but it was like bright sprinkles in my periphery, and it was kind of weird because I thought it was the snow, but it was way, way up, and it was just like it kept blinking, and so I don't know. I don't know. But I do have a question for James.
 
 [02:28:06] James Gilliland:  
 Yes.

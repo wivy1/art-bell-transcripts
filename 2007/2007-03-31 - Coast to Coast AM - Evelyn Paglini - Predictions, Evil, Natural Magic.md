@@ -268,7 +268,7 @@ Okay, so I have a question. Why you and your former wife, when the UFO flew over
 No, sir. We were on the way back. If you remember the story, we were on the way back from Las Vegas. We were about I can estimate for you about a quarter or a half mile away from our home when we stopped the car and saw it. So we were in a vehicle pulled over to the side of the road. We were not at home. Otherwise, I promise you, I would have been running for a camera.
 
 [00:29:29] Caller 8 (John):  
-Okay, just have one more quick question here. I called on prediction night. That was the one that told you UFOs are probably, you know, going to double-not double, but actually triple. Don't you think right now that
+Okay, I just have one more quick question here. I called on prediction night. That was the one that told you UFOs are probably, you know, going to double-not double, but actually triple. Don't you think right now that
 
 [00:29:42] Art Bell:  
 Ding, ding, ding,

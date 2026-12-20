@@ -1453,7 +1453,7 @@ Okay. All right. Well, that's pretty close. All right, Doctor, hold on. We're at
 
 Here I am. Chuck in Anchorage, Alaska has a very, very interesting question. That is, what our guest thinks about the idea of replacing our judicial system with artificial intelligence. Namely, he says to prevent judges from legislating from the bench. Well, a lot of times there are decisions made that are real headshakers, and you wonder why somebody got a sentence that just didn't seem right. Wonder what Doctor Wilson thinks about that. We'll find out in a moment.
 
-You know, I suppose in a way, computers or robots, if you will, could be seen to almost be reading minds. If they could learn body language, they could almost be seen to be reading minds. But to the question about our judicial system, wouldn't that be almost an ideal starting point for artificial intelligence, Doctor?
+You know, I suppose in a way, in a way, computers or robots, if you will, could be seen to almost be reading minds. If they could learn body language, they could almost be seen to be reading minds. But to the question about our judicial system, wouldn't that be almost an ideal starting point for artificial intelligence, Doctor?
 
 [02:19:11] Daniel H. Wilson:  
 I think that's a really scary setup, mainly because, well, there's really no room for exceptions with AI. A lot of the time, so that would be an expert system, like I talked about earlier, where it just takes into account every rule and every precedent, then makes a decision. Just and that is highly deterministic, actually.
