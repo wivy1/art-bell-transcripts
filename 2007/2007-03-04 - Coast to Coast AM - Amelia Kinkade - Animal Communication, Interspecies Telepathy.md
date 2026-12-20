@@ -611,10 +611,10 @@ And then when I returned to America, I went through the exact same thing. And bo
 Of course, they did.
 
 [01:10:23] Art Bell:  
-I just I had these long talks with them, and for example, Yeti, who's a very bright cat, he would just sit there and stare into my eyes as I told him what was going to happen and promised him that there's no way on God's green earth he was going to be abandoned, and he'd be with me the whole time. I promise. I promise. Boy, did you could look into his eye, you could look into his soul, and you could understand that he understood, as did Abydos. And then on the return trip, we adopted a little cat in Manila, a little street cat in Manila. Boy, what a joy she is, and brought her back, and she is so close to- anyway. You know, I'm just rattling on here, but I had these long discussions with my cats, and I know they understood. I know they understood. They grieved with me. They understood when I took them away.
+I just I had these long talks with them, and for example, Yeti, who's a very bright cat, he would just sit there and stare into my eyes as I told him what was going to happen and promised him that there's no way on God's green earth he was going to be abandoned, and he'd be with me the whole time. I promise. I promise. Boy, did you could look into his eye, you could look into his soul, and you could understand that he understood, as did Abydos. And then on the return trip, we adopted a little cat in Manila, a little street cat in Manila. Boy, what a joy she is, and brought her back, and she is so close to- anyway. You know, I'm just rattling on here, but I had these long discussions with my cats, and I know they understood. I know they understood. They grieved with me. They understood when I took them away. They understood when I brought them back.
 
 [01:11:17] Amelia Kinkade:  
-Do you know what? It's arrogant idea it is that human beings, that human monkeys, have come up with that we're so much more intelligent than all the other living beings on this planet. I mean, that's the other enormous paradigm shift that we have to make.
+Do you know what an arrogant idea it is that human beings, that human monkeys, have come up with, that we're so much more intelligent than all the other living beings on this planet? I mean, that's the other enormous paradigm shift that we have to make.
 
 [01:11:32] Art Bell:  
 Well, we can talk.

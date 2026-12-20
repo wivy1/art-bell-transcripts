@@ -1667,7 +1667,7 @@ It can't. It just can't happen.
 Well, why do you say that?
 
 [02:13:36] Caller 22 (Jim):  
-Well, because on the left of my graph is God, and immediately under God is love. Now, love increases the more that we use it, the more that we spread it around, the more it grows. On the right side of my graph is evil. Underneath Satan the devil or STD, you know, anyway, think of it. But Satan doesn't loan evil. Satan is the ultimate capitalist. The evil that Satan the devil owns is the devil's property.
+Well, because on the left of my graph is God, and immediately under God is love. Now, love increases the more that we use it, the more that we spread it around, the more it grows. On the right side of my graph is evil. Underneath Satan the devil or STD, you know, any way you want to think of it. But Satan doesn't loan evil. Satan is the ultimate capitalist. The evil that Satan the devil owns is the devil's property.
 
 [02:14:12] Art Bell:  
 No, no, wait a minute. The implication of that is that capitalism is satanic?

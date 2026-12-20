@@ -193,7 +193,7 @@ All right, here's the first question for you: Were you able to see this person i
 Directly head-on. Both of us, me and my brother, were directly head-on, and we approached him for a good ten, fifteen seconds, and then and I said, "Where'd that guy go?" And my brother said, "You saw it too, right?"
 
 [00:18:53] Art Bell:  
-Did you? And did you at any point take your eyes off him because he suddenly ran away?
+Did you? And did you at any point take your eyes off him? Did he suddenly run away?
 
 [00:18:58] Caller 1:  
 Yeah, I did. And when I looked back, he was gone. But my brother was staring at him, and my brother said he just kind of, he was kind of like doubled over, like he was. My brother said he looked like he was rolling a joint, and so my brother said he just kind of like fell forward and melted into the ground.

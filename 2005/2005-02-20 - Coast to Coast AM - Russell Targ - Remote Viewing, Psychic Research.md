@@ -280,7 +280,7 @@ And it's been raining very much down here in the desert as you were speaking ear
 Yes, yes. The desert. If this keeps up, it's not going to be a desert.
 
 [00:34:16] Caller 5:  
-That's absolutely right. What I wanted to actually bring up with you is there's a lot of things that I study on the internet. My roommate Richard has told me a lot of things about - you know, he got me into Coast to Coast. Been listening to you for a while, first time been calling. And when you were talking about the large creatures -
+That's absolutely right. What I wanted to actually bring up with you is there's a lot of things that I study on the internet. My roommate Richard has told me a lot of things about - you know, he got me into Coast to Coast. Been listening to you for a while, first time I've been calling. And when you were talking about the large creatures -
 
 [00:34:38] Art Bell:  
 Yes.

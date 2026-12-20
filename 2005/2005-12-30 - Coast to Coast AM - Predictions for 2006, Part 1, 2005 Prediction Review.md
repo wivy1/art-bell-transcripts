@@ -2176,10 +2176,10 @@ Okay, I got a prediction for 2006.
 Yes, sir.
 
 [01:37:09] Caller 40 (Jason):  
-I'm kind of feeling that there's going to be a discovery in the ocean, and it's going to be a discovery of some kind of vessel or some kind of ship that they don't know what it is, and it's going to start out to be small. They're not. It's not going to be major news, but it's going to lead over time. Maybe not next year. Or now?
+I'm kind of feeling that there's going to be a discovery in the ocean, and it's going to be a discovery of some kind of vessel or some kind of ship that they don't know what it is, and it's going to start out to be small. It's not going to be major news, but it's going to lead over time. Maybe not next year. Or now?
 
 [01:37:29] Art Bell:  
-Are you referring you say a ship? Do you mean an extraterrestrial type craft or an ocean going vessel?
+Now, are you referring to, you say a ship? Do you mean an extraterrestrial-type craft or an ocean-going vessel?
 
 [01:37:36] Caller 40 (Jason):  
 I don't think extraterrestrial, but something of this earth that they don't know what it is, but it's going to lead to something bigger.

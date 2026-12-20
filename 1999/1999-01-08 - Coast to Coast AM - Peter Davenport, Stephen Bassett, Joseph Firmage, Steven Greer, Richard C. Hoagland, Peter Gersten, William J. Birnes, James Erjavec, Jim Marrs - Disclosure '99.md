@@ -1089,7 +1089,7 @@ So the obvious question we asked this man is well what was number one? He said a
 All right, I agree with you. Absolutely agree, Peter. It has been, as always, a pleasure having you on, and I have a feeling you'll be a frequent guest.
 
 [02:16:36] Peter Gersten:  
-Thank you
+Thank you, Art.
 
 [02:16:37] Art Bell:  
 Again, folks. Go to my website, just scroll down to the name Peter Gersten, go over, and by all means, join up and get the CAUS list. It's free, it comes to your email every day, and you will be up on the latest of what's occurring. Peter, thank you.
@@ -1179,12 +1179,10 @@ What is the SPSR group, Society for Planetary SETI Research? What is it, James?
 What is it? It's a group of scientists. Most of us communicate mainly by email, and we started with just a few of us back to '93, '94, and the group has grown over time. I mean, we've got specialists in geology, in astronomy, in engineering, in philosophy, in religion. You know, architects. I mean, it's a whole interdisciplinary group. I mean, that really is a great resource for studying, you know, something like possible artificial structures on Mars. And you know, it's just kind of moved with time. We've and we've added more people. We've you know we've added some more recently who are interested in the area, and it's just something that's continues to grow right now. But again, you know, it's difficult. Most of these people have other jobs. They don't necessarily you know do this as a full time thing. I myself do not. So it's kind of slow work because of that, but I think we've made a lot of progress in getting the book, The Case for the Face, you know, out to the public. You know, before they took the images, I think that was a big plus.
 
 [02:24:55] Stephen Bassett:  
-Has not the case changed that this group is virtually entirely made up of mainstream scientists, engineers, and professionals?
+Is it not the case, James, that this group is virtually entirely made up of mainstream scientists, engineers, and professionals, correct?
 
 [02:25:00] James Erjavec:  
-Correct.
-
-It is many are you know from institutions, universities, and that you know working with industry and with the governments. Yeah, it is a very mainstream.
+Yes, it is. Many are, you know, from institutions, universities, and that, you know, working with industry and with the government. So, yeah, it is a very mainstream group.
 
 [02:25:10] Stephen Bassett:  
 Some of them have worked for NASA in the past.
@@ -1198,7 +1196,7 @@ That is correct.
 And did I understand you correctly when you earlier said that the current consensus of this fairly large group of individuals is that the structures in the Cydonia region of Mars are in fact artificial?
 
 [02:25:27] James Erjavec:  
-Not that that is the consensus, but that it certainly has been, but not been proven the other way, and we're continuing. There are some. I mean, there's always disagreement within group. There are some members of the group who feel very strongly that they are artificial. It's undeniable. There's other members of the group are on the line saying, boy, I don't know. It really looks like it, but no, where's that? You know, next piece of evidence. And there are a few who you know really were disappointed by the images and you know don't feel that we really have you know something there.
+Not that that is the consensus, but that it certainly has been, but not been proven the other way, and we're continuing. There are some. I mean, there's always disagreement within group. There are some members of the group who feel very strongly that they are artificial. It's undeniable. There's other members of the group who are on the line saying, boy, I don't know. It really looks like it, but no, where's that? You know, next piece of evidence. And there are a few who you know really were disappointed by the images and you know don't feel that we really have you know something there.
 
 So it is a broad mix, but the platform of the group in general. I'm just speaking for myself. Is that you know we still have some work to do on this. I mean, not only the Cydonia, the image of the face, but it turns out with the MGS images we did get, we found quite a few other anomalous features that, frankly, at least from the geologic aspect, can't be explained. You know, by NASA, you know, scientists, and they've either ignored them or brushed over them. And you know, there's a lot more work to be done.
 
@@ -1287,7 +1285,7 @@ Who's been studying Erjavec?
 Exactly.
 
 [02:38:37] Art Bell:  
-I thought that's what you were going to.
+I thought that's what you were going to say.
 
 [02:38:40] Stephen Bassett:  
 Jim and I are going to talk about a number of things later on toward the end of the program. But I wanted to give James a chance to say a little bit more about SPSR's mission and and the book, educate people a little bit who may not know that a lot of mainstream scientists, a lot of mainstream engineers, have been studying face intently and have by no means put this issue aside, as explained.

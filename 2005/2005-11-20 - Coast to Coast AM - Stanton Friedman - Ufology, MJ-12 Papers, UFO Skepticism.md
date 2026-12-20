@@ -821,7 +821,7 @@ There's only been a dozen PhD theses on UFOs. There's room for a lot more. The t
 The SETI cultists-that's a little harsh.
 
 [01:23:00] Stanton Friedman:  
-I don't. I think that their actions and their commentary deserve it, and then some. Art, quite frankly, it's Really Silly Effort To Investigate, which is even harsher. I guess.
+I think that their actions and their commentary deserve it, and then some. Art, quite frankly, it's Really Silly Effort To Investigate, which is even harsher. I guess.
 
 [01:23:11] Art Bell:  
 Well, if Rodney was here, he'd just say, "Why can't we get along? All get along now."
@@ -881,7 +881,7 @@ No, because we have evidence and they have none.
 If they're not there, then how can they be here?
 
 [01:25:40] Stanton Friedman:  
-Yeah, but we won't. You won't know whether they're there or not by listening for signals that it seems almost certain would not be put out by an advanced civilization because they've gone past that, I don't use the slide rule anymore. Art, I did when I started work.
+Yeah, but you won't know whether they're there or not by listening for signals that it seems almost certain would not be put out by an advanced civilization because they've gone past that, I don't use the slide rule anymore. Art, I did when I started work.
 
 [01:25:57] Art Bell:  
 Still, though, you've got to admit, Stan, scientifically, it is possible that we could suddenly begin picking something up. It's not out of the realm.

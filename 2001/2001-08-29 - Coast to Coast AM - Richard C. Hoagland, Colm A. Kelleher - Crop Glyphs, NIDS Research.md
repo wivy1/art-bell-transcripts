@@ -906,7 +906,7 @@ Hi, Mr. Kelleher. Yourself. This is Steve out of Tennessee near the hospital pla
 Yes, sir.
 
 [01:33:44] Caller 6 (Steve):  
-I wanted to mention is I don't know if either one of you have ever noticed. I saw a movie. I don't believe in a lot of science fiction movies, but I saw a movie one time called the Roswell UFO autopsy. And in that thing, they showed this metal piece, and this pertains something to the crop circles we're talking about. On that metal piece, you have to observe it very quick and very close. The same symbols that are in these fields are on those pieces of metal. If you follow my means,
+What I wanted to mention is I don't know if either one of you have ever noticed. I saw a movie. I don't believe in a lot of science fiction movies, but I saw a movie one time called the Roswell UFO autopsy. And in that thing, they showed this metal piece, and this pertains something to the crop circles we're talking about. On that metal piece, you have to observe it very quick and very close. The same symbols that are in these fields are on those pieces of metal. If you follow my means,
 
 [01:34:25] Art Bell:  
 I don't think I've ever seen it. I certainly know what you're referring to. I'd have to go back and look.
@@ -1023,7 +1023,7 @@ Yeah. Okay, west of the Rockies, you're on the air with Colm Kelleher. Hello. He
 Hello.
 
 [01:40:28] Art Bell:  
-Yes, sir. You're on the air, sir. Going once, going twice, gone.
+Yes, sir. You're on the air. You're on the air, sir. Going once, going twice, gone.
 
 [01:40:37] Art Bell:  
 Wildcard line. You're on the air with Colm Kelleher. Hello.

@@ -1579,10 +1579,10 @@ Yeah. So anyway, here's the guy on the table, and he's got the fracture, and it'
 They don't move.
 
 [02:17:42] Roger Leir:  
-Can't pull them apart. So I started asking.
+Can't pull them apart. So I started asking him.
 
 [02:17:47] Art Bell:  
-Meaning what? That had healed already?
+Meaning what? That it healed already?
 
 [02:17:49] Roger Leir:  
 It had already started to heal.

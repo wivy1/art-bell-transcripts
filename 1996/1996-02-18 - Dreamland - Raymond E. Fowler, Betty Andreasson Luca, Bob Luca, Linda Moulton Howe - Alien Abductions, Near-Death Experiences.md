@@ -605,10 +605,10 @@ Thank you. Okay, take care.
 [01:14:16] Betty Andreasson Luca:  
 Okay,
 
-You too. God bless you. And
+You too. God bless you.
 
 [01:14:18] Art Bell:  
-You as well. That's Betty Andreasson Luca and her husband Bob, and I would guess that would be one of the most famous abduction stories documented. It's in Raymond Fowler's books, culminating in The Watchers II, available now, book stands everywhere. So there you've got it, ladies and gentlemen. There's the story laid out in front of you by Raymond Fowler, and the abductee herself. We'll be back with more. This is Dreamland. 
+And you as well. That's Betty Andreasson Luca and her husband Bob, and I would guess that would be one of the most famous abduction stories documented. It's in Raymond Fowler's books, culminating in The Watchers II, available now, book stands everywhere. So there you've got it, ladies and gentlemen. There's the story laid out in front of you by Raymond Fowler, and the abductee herself. We'll be back with more. This is Dreamland. 
 
 Now, all the way back to Philadelphia. Everybody's on the East Coast tonight. It's Linda Moulton Howe, Emmy Award-winning, well, reporter, I guess. Linda, how should I introduce you? I always lose track. Emmy-winning. I know you've done documentaries, right?
 

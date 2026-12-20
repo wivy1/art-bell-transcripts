@@ -499,7 +499,13 @@ I see. So you didn't hear. Well, there are questions, but what I'm saying is tha
 Well, what about the evidence the other way? What evidence have you?
 
 [00:37:58] Art Bell:  
-Well, okay, good. I'm glad. Bring it up now. Let's just stop right here, and you give me the evidence that President Bush ordered this. Go ahead, the air time is yours, sir. You said
+Well, okay, good. I'm glad. Bring it up now. Let's just stop right here, and you give me the evidence that President Bush ordered this. Go ahead.
+
+[00:38:05] Caller 9:  
+I'm not talking about the president.
+
+[00:38:06] Art Bell:  
+The air time is yours, sir. You said
 
 [00:38:08] Caller 9:  
 I'm not talking about the president.

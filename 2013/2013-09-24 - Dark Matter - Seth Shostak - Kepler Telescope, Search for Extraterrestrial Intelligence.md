@@ -843,7 +843,13 @@ But nonetheless, that thing had it actually hit the ground, you know, they would
 Okay, well, okay then. I've got a question, and it's this: a lot of times we are told about something that will be a close encounter, something of pretty good size that'll come whizzing by Earth. But then there's other times, Seth, where the story reads like this: Yesterday we had a very close call. It doesn't say we're going to have a close call. It says yesterday we had a very close call. Those are the ones that worry me, Seth. Because, well, that was yesterday, which means they didn't know enough ahead of time to write about tomorrow. We're going to have a close call. They only saw it after it passed us. That's very worrisome.
 
 [01:46:09] Seth Shostak:  
-Yes, well, well, you have some reason to be worried, mind you, in all of recorded history. Yeah, but listen, honestly, if you have a dental appointment this week, I would worry more about that because
+Yes, well, well, you have some reason to be worried, mind you, in all of recorded history-
+
+[01:46:14] Art Bell:  
+Thank you.
+
+[01:46:15] Seth Shostak:  
+Yeah, but listen, honestly, if you have a dental appointment this week, I would worry more about that because
 
 [01:46:20] Art Bell:  
 I do. I hate the dentist. I worry a great deal about it.

@@ -1129,10 +1129,10 @@ Did she report anything specifically happening? her recollections, the daughter.
 No, she had no recollection of the event.
 
 [01:21:49] Budd Hopkins:  
-But was anything physical?
+But was there anything physical?
 
 [01:21:51] Caller 9 (Tim):  
-Not, not to her, but to her mother. Yeah,
+Not to her, but to her mother. Yeah.
 
 [01:21:55] Budd Hopkins:  
 More to her mother than to her. Yeah. Well, let's hope she wasn't taken. No. But well, thanks very much, Tim. I'm, you know, sorry this happened. These have been extremely difficult situations to handle for a family, but I think you're doing a fine job.
@@ -1456,13 +1456,13 @@ No. We'll be when we come back.
 All right, very good. We'll do that indeed at that time. You're listening to the CBC Radio Network. Want to remind everybody, for copies of this program, you can call at any time, 24 hours a day. Area code 503-664-7966, 503-664-7966. Sorry to make it. Where are you?
 
 [01:46:58] Caller 15:  
-I'm in Gig Harbor.
+I'm in Gig Harbor, Art.
 
 [01:47:00] Art Bell:  
 Gig Harbor, Washington. All right.
 
 [01:47:02] Caller 15:  
-Yeah, KBI.
+Yeah, KVI.
 
 [01:47:03] Art Bell:  
 Yes, go right ahead.

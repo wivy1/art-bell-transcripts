@@ -3026,7 +3026,7 @@ Well, Art, I had I had never had anybody die around me, but sure enough, within 
 Yeah.
 
 [02:32:44] Caller 33 (Pat):  
-But did he not die on a motorcycle down out front of the beach? He was going too fast. We were taking turns on this motorcycle. Woman from the middle lane cut across right in front of him into the parking
+But did he not die on a motorcycle down out front of the beach? He was going too fast. We were taking turns on this motorcycle. Woman from the middle lane cut across right in front of him to get into the parking lot.
 
 [02:33:00] Art Bell:  
 Maybe that was the Grim Reaper.
@@ -3662,7 +3662,7 @@ Janice in Tacoma. I'm out delivering papers, so it's not the best night to be li
 Hi, Janice.
 
 [03:03:55] Caller 43 (Janice):  
-But when we- when I was first married, my husband and I lived in Redlands, California. He flew C-141s down there at Norton Air Force Base, and so I was home alone a lot. And we had purchased a brand new home, and it was a real peaceful home. But I went through a period of time where things were going on that just I kind of ignored. But there were kind of sounds at night and things. And one night I remember the garage door there was the doorknob was moving, and my dog started barking absolutely crazy. So I police and they came out and looked, found nothing. And then slowly, this just an ominous kind of feeling began to come through the home when I would be alone at night. And I was always glad when my husband would come home from his trips because I would feel a little bit more secure. But this one night, this coldness that would come into the house became more and more obvious. And I realize, I look back on, become more aware of it than I was at that point. But I felt an uneasiness in the home.
+But when we- when I was first married, my husband and I lived in Redlands, California. He flew C-141s down there at Norton Air Force Base, and so I was home alone a lot. And we had purchased a brand new home, and it was a real peaceful home. But I went through a period of time where things were going on that just I kind of ignored. But there were kind of sounds at night and things. And one night I remember the garage door there was the doorknob was moving, and my dog started barking absolutely crazy. So I called the police and they came out and looked, found nothing. And then slowly, this just an ominous kind of feeling began to come through the home when I would be alone at night. And I was always glad when my husband would come home from his trips because I would feel a little bit more secure. But this one night, this coldness that would come into the house became more and more obvious. And I realize, I look back on, become more aware of it than I was at that point. But I felt an uneasiness in the home.
 
 One night I was laying in bed and we had a full-length mirror on a dresser at the foot of the bed. And I was sound asleep, and all of a sudden I was just like a shock. I was woken. I don't know if you've ever experienced that. Some people are just like brought out of sleep, like in a cold sweat.
 
@@ -3734,10 +3734,10 @@ Sure, it's almost dark.
 [03:07:33] Caller 44 (Jeff):  
 I turned around and it was going there, and my heart just leaped into my throat. I thought, what the heck?
 
-I must have been imagining things. I turned around, started to walk again, and very definitely, I was listening this time. I heard it again,
+I must have been imagining things. I turned around, started to walk again, and very definitely, I was listening this time. I heard it again, right behind me.
 
 [03:07:45] Art Bell:  
-Crunching, crunching, walking.
+Crunching. Walking.
 
 [03:07:48] Caller 44 (Jeff):  
 Right, like a footstep on the gravel.

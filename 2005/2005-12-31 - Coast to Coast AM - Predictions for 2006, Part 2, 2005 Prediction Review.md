@@ -1920,7 +1920,7 @@ Oh, totally.
 Okay. Now I see a 13 or 14 year old boy. I think he's 13 now. He'll be 14 when you meet him. I know. I see a Native American Indian kid. That is to say, I see yourself and Ramona, the lovely Mrs. Bell, falling completely in love with this kid. And if not adoption, I'm thinking certainly a mentor nurturing relationship between the three of you. I also see a bestseller. You're working on it. Come on. All right. Any questions?
 
 [01:26:59] Art Bell:  
-Ah, no, not no questions. Thank you very much, and I appreciate it. So he thinks we will adopt or take under our wings some Native American child. All right, that was number 99. Rounding it off to 100 will be the Wildcard line. Hi, Florida. No, I had to bleep that out. You're only allowed to give your first name.
+No, no questions. Thank you very much, and I appreciate it. So he thinks we will adopt or take under our wings some Native American child. All right, that was number 99. Rounding it off to 100 will be the Wildcard line. Hi, Florida. No, I had to bleep that out. You're only allowed to give your first name.
 
 [01:27:22] Caller 36 (Rick):  
 Okay. All right. Thanks.

@@ -903,10 +903,16 @@ Okay, two questions. Is this power system related to the Tesla system that was s
 Yeah, yeah. Well, that's basically true. And Tesla came up with one design, and there have been just literally hundreds of different designs of the kinds of systems that can pluck this energy out of the vacuum. So some of it is transmission that was in Tesla's time, but now I think we need to bring the context up to date and talk about it in terms of contemporary inventions that are coming along, and that includes solid state devices, cold fusion devices, rotating magnet devices, and certain Tesla devices.
 
 [01:27:35] Caller 8 (Doug):  
-Will these devices be encumbered by patents, or will it be possible since they've been tried and tested around the world that it'll be a more of an open market? No, good question. Will they? Very
+Will these devices be encumbered by patents, or will it be possible since they've been tried and tested around the world that it'll be a more of an open market?
+
+[01:27:45] Dr. Brian O'Leary:  
+Oh, good question.
+
+[01:27:46] Caller 8 (Doug):  
+Will they be?
 
 [01:27:46] Dr. Brian O'Leary:  
-Good question.
+Very good question.
 
 [01:27:46] Caller 8 (Doug):  
 Will they be encumbered?
