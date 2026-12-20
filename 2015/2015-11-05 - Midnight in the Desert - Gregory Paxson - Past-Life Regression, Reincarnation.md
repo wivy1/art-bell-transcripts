@@ -1837,7 +1837,7 @@ Just like to give a quick shout out to all your fans listening on the MITD Faceb
 Yes.
 
 [01:53:16] Caller 1 (Amanda):  
-Hoping I can get two quick questions in. The first one you kind of touched on, Art, about if anyone could see their death before it happens. I was wondering, is there any correlation between stories you've heard from your clients of their past lives and any present birthmarks they would have?
+I'm hoping I can get two quick questions in. The first one you kind of touched on, Art, about if anyone could see their death before it happens. I was wondering, is there any correlation between stories you've heard from your clients of their past lives and any present birthmarks they would have?
 
 [01:53:32] Art Bell:  
 Amanda, hold on. I didn't ask that question. So let's ask it, Gregory. Is it possible for people to see their own death? You know, before it happens.

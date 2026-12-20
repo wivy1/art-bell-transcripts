@@ -1783,7 +1783,7 @@ Well, thank you.
 In 1977, actually, I had just rented a lovely little, cozy little duplex, half of a duplex in Portland's West Hills, and about the third night that I was there, just settling in, first I sensed this entity behind me as I walked into, I was going in and out of my little place, and it was evening, and I sensed first, and I figured, well, maybe you know, maybe I'm wrong about this. I sensed a very tall being, and I actually turned around and I addressed him, and it was a male. I knew somehow was a male, and I said and I greeted him and told him I was no harm, I would be no harm to him, and he was welcome in my home.
 
 [01:40:51] Art Bell:  
-You mean sensed in the you know in the sense that you know somebody's in the room with you, or -
+Do you mean sensed in the, you know, in the sense that you know somebody's in the room with you, or -
 
 [01:40:55] Caller 20 (Michael):  
 Yes, I sensed that somebody had walked into the door, and he was right there in my little little place. Well, I didn't think much of it after that, and I was doing some things, and finally I got ready for bed, and I went to sleep. And I swear to God, this story is true, and I swear on my wonderful own my own father's memory. About somewhere around two a.m., give or take an hour. Perhaps it was two a.m. I was sound asleep. All of a sudden, the house had these beautiful little French windows that opened in. You had to open the window in to get air into the room.

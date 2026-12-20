@@ -595,7 +595,7 @@ Right. So, but they're going at ISIS is going after Russia, trying to draw Russi
 Well, not really. I mean, the end of any of this could be catastrophic. Could be World War Three.
 
 [00:41:36] Caller 6 (Justin):  
-Yeah, and that's a scary prospect. For
+Yeah, and that's a scary prospect for sure.
 
 [00:41:38] Art Bell:  
 And so, if that's what they're trying to bring about, they're on the right track so far.
@@ -1549,7 +1549,7 @@ Yeah, absolutely.
 Now there's something that are called fighting words. I get that, and I guess there's hate speech. I get that, but there's still this First Amendment saying you can say what you want. Now there's consequences.
 
 [01:32:15] Caller 16:  
-And nobody's saying that you can't say something, but I guess the issue is, you know, for example, Brandenburg v. Ohio, the case that really established this test of imminent lawless danger, is, or you know, came from a Brandenburg, the defendant was part of the KKK, and what the case upheld is the right to prosecute if someone is inciting action that is, you know, what the there has to be a high likelihood that it's going to cause somebody to cause harm to someone else. So if you're on a street and you have fifty people who have guns and you say-
+Sure, and nobody's saying that you can't say something, but I guess the issue is, you know, for example, Brandenburg v. Ohio, the case that really established this test of imminent lawless danger, is, or you know, came from a Brandenburg, the defendant was part of the KKK, and what the case upheld is the right to prosecute if someone is inciting action that is, you know, what the there has to be a high likelihood that it's going to cause somebody to cause harm to someone else. So if you're on a street and you have fifty people who have guns and you say-
 
 [01:32:48] Art Bell:  
 Yeah, I mean, look, the law there's a law against incite inciting to murder, right? Or
@@ -1903,7 +1903,7 @@ Yes.
 So back to the story. Okay, so there, I had been doing these practices, and I had gone to bed that evening, and I was laying in my bed on my side, facing the doorway, and I was in that kind of relaxed place, kind of in between waking and sleep. And I suddenly perceived a being at my door, and I was told immediately, "Do not open your eyes, or you will lose your mind. Be still, do not move." And I did not let the fear of it override my reason, so I complied. The being approached my bed and started working on my body, leaning over me, and I could see through my eyelids. I could see that it was hooded.
 
 [01:47:15] Art Bell:  
-Do you mean, working on your body?
+What do you mean, working on your body?
 
 [01:47:18] Caller 20 (Fontaine):  
 It was like a if you could imagine a chiropractor, except with a quantum level of ability to permeate the tissues and do things. Quantum.

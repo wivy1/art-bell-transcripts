@@ -1243,7 +1243,7 @@ Yes, I have a. Sorry to tell you.
 Okay. Did this is your first call?
 
 [01:49:49] Caller 26 (Andrew):  
-Yes.
+Yes, sir.
 
 [01:49:49] Art Bell:  
 Okay. Where are you calling from?
