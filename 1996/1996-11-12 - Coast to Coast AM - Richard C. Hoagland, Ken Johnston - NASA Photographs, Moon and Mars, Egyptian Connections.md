@@ -244,7 +244,6 @@ Inevitably,
 [00:30:14] Art Bell:  
 Inevitably.
 
-[00:30:14] Art Bell:  
 Richard, during these press pieces, were you able to succinctly get across why you were there and what it was about?
 
 [00:30:22] Richard C. Hoagland:  
@@ -872,9 +871,6 @@ No, because you have no proof. This is just hearsay.
 
 [01:40:42] Art Bell:  
 No, it's not hearsay. It's not hearsay.
-
-[01:40:45] Art Bell:  
-It's
 
 [01:40:45] Art Bell:  
 It's eyewitness evidence. It's first person caller. At least give it that. He's saying here's what occurred.
