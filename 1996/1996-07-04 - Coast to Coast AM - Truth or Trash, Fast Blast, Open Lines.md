@@ -4434,7 +4434,7 @@ Yeah, I know, but you didn't say the line about Bill and Hillary. No. Well, all 
 Yes, and this is to Geekmeister Yankard. Return to your commandant for admiration.
 
 [03:00:37] Art Bell:  
-East of the Rockies, you're on the
+East of the Rockies, you're on the air.
 
 [03:00:39] Caller 172:  
 Westemitaunga Chupaca.

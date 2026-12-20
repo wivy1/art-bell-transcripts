@@ -1175,7 +1175,7 @@ In retirement.
 Yes, I was basically just sitting here at my house in front of my computer, out in the garage with tools in the yard, I go actually weeks without having contact with any previous colleagues.
 
 [01:23:27] Art Bell:  
-Fair enough. All right, Art. This is truly an intriguing account I'm hearing. Just one question, and that is, you were told a great many things. Obviously, many of which you've already told us. I'm sure the complete account of which is in your book. How do you know that you were told the truth?
+Fair enough. All right. This is truly an intriguing account I'm hearing. Just one question, and that is, you were told a great many things. Obviously, many of which you've already told us. I'm sure the complete account of which is in your book. How do you know that you were told the truth?
 
 [01:23:49] Phillip H. Krapf:  
 I have no proof to offer at all.
