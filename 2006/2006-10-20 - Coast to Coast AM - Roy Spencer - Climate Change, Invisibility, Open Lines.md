@@ -614,10 +614,10 @@ Just I've been seeing it a lot lately. I don't know what causes it. Just like I'
 A version of yourself. I kind of like that.
 
 [01:19:32] Caller 10:  
-It's pretty scary. I don't know.
+It's pretty scary.
 
 [01:19:35] Art Bell:  
-Well, it is kind of scary, and I wonder if it means if it's kind of a warning to you that something or another is about to happen, as though your time shifted a little bit. I don't know. Anyway, interesting stuff. You're the first person who has ever said to me. I looked around and saw a version of myself. That's definitely a new one. Anybody else experience anything like that? From Manila in the Philippines, Southeast Asia? I'm Art Bell. Yes, ladies and gentlemen, we are getting close to Halloween, and in an absolute tradition, I will be here on Halloween, and we will do what we call Ghost to Ghost. Very tradition, a big tradition on this radio program. I'm Art Bell. More of all of you in a moment. Thanks to the wonder of call screening. I can say, well, it's the devil himself, J.C. I think it's J.C. Excuse me. Yeah, hello.
+I don't know. Well, it is kind of scary, and I wonder if it means if it's kind of a warning to you that something or another is about to happen, as though your time shifted a little bit. I don't know. Anyway, interesting stuff. You're the first person who has ever said to me. I looked around and saw a version of myself. That's definitely a new one. Anybody else experience anything like that? From Manila in the Philippines, Southeast Asia? I'm Art Bell. Yes, ladies and gentlemen, we are getting close to Halloween, and in an absolute tradition, I will be here on Halloween, and we will do what we call Ghost to Ghost. Very tradition, a big tradition on this radio program. I'm Art Bell. More of all of you in a moment. Thanks to the wonder of call screening. I can say, well, it's the devil himself, J.C. I think it's J.C. Excuse me. Yeah, hello.
 
 [01:21:13] J.C.:  
 How dare you call me the devil when you know that you are the devil, the devil's mouthpiece?

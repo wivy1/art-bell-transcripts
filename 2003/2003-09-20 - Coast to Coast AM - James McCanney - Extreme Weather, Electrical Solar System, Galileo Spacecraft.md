@@ -1303,7 +1303,7 @@ You know about the city off the coast of Cuba?
 [02:01:21] James McCanney:  
 Yes, absolutely.
 
-[02:01:23] Art Bell:  
+[02:01:23] James McCanney:  
 How did it get there?
 
 [02:01:25] Art Bell:  
