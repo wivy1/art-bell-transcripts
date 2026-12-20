@@ -100,7 +100,7 @@ God, I really appreciate the call. Thank you.
 All right, thanks, Arthur.
 
 [00:07:15] Art Bell:  
-All right, take care. There's a police officer, and as I said, the last thing you want to contemplate is that if there is another life that had spent on this earth, perhaps in the same form, eternally, there is one counterbalance argument to that possibility, and that is that it is only an echo of you that your soul has moved on, and that what remains to be heard, like by those two police officers, is only an echo of some sort of your life. First-time caller line, you're on the air. Good morning.
+All right, take care. There's a police officer, and as I said, the last thing you want to contemplate is that if there is another life that it's spent on this earth, perhaps in the same form, eternally, there is one counterbalance argument to that possibility, and that is that it is only an echo of you that your soul has moved on, and that what remains to be heard, like by those two police officers, is only an echo of some sort of your life. First-time caller line, you're on the air. Good morning.
 
 [00:07:50] Caller 2 (Dan):  
 Good morning.
@@ -835,7 +835,7 @@ Was there? I mean, this is something you must have talked over with your husband
 Oh yes, many times,
 
 [00:45:54] Art Bell:  
-And so by the end of this, you were both absolutely convinced what was going. Do you think that these spirits stayed with the home when you moved? It all stopped.
+And so by the end of this, you were both absolutely convinced what was going on. Do you think that these spirits stayed with the home when you moved? It all stopped.
 
 [00:46:05] Caller 8 (Peggy):  
 No, it did not stop. As a matter of fact, six months after we moved out, the new owner telephoned us very late at night, and I would guess around midnight, and he asked my husband if he was the original owner of the home, and we knew exactly why he was asking.

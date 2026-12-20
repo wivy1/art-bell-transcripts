@@ -1464,7 +1464,7 @@ But basically just empty space.
 Well, it's radiation, and we can't because there was there were no stars or galaxies back then.
 
 [01:56:29] Art Bell:  
-Can we actually not define a space? In other words, if we cannot see something physical in it, how can we even call it space?
+Can we actually not define it as space? In other words, if we cannot see something physical in it, how can we even call it space?
 
 [01:56:36] Charles Seife:  
 Well, because we know what temperature it was roughly, and at that temperature, weird things aren't really going on. This is actually in the region of physics that is understood very well. That's why these models are so beautifully that you have this great precision and predictions what this radiation looks like, and when you look up in the sky, it's exactly what you'd expect the predictions to say.

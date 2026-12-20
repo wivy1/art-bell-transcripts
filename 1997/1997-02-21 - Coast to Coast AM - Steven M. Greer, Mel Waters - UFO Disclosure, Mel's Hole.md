@@ -2959,7 +2959,7 @@ Pardon me?
 Do you think you have 20 pounds of line in the hole already?
 
 [02:42:54] Mel Waters:  
-Oh, I'm sure there's more line than that. It won't break by then. You know, we're talking. How many? How many?
+Oh, I'm sure there's more line than that. It would break by then. You know, we're talking. How many? How many?
 
 [02:43:02] Art Bell:  
 There must be a lot of tension.

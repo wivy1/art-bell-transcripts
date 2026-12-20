@@ -203,7 +203,7 @@ Yep. Well, now what I was going to say about these Karankawas is that, and many 
 Well,
 
 [00:14:02] Rob Riggs:  
-It could look like you. Now, I have had sightings in the Big Thicket of people describing that.
+It could look like it. Now, I have had sightings in the Big Thicket of people describing that.
 
 [00:14:08] Art Bell:  
 Would be if I recovered from my heart bleed.
@@ -623,7 +623,7 @@ It actually had it actually has different phases that it can you know that it ca
 Who caught these photographs as it manifested like this? Wow.
 
 [00:41:02] Rob Riggs:  
-My friend and Bill Fleming and I, who is my associate, research done a lot of research down there with me, and I took this photograph. Now listen to this is really interesting. We went to the ghost road, and drove about halfway down the length. And in the distance, we thought we saw a light cross the road and go off in into the woods. So we drove up to about where we thought that was, and we set up. And we had talked to a man from Joplin, Missouri, who had done some photographic studies.
+My friend and Bill Fleming and I, who is my associate, research done a lot of research down there with me, and I took this photograph. Now listen to this. This is really interesting. We went to the ghost road, and drove about halfway down the length. And in the distance, we thought we saw a light cross the road and go off in into the woods. So we drove up to about where we thought that was, and we set up. And we had talked to a man from Joplin, Missouri, who had done some photographic studies.
 
 [00:41:37] Art Bell:  
 Hold your story. Hold your no. Hold your story right there. It'll be a cliffhanger during the break. That's how we get people to stick around. Well, his pictures are awesome. You've got to see what he's got. Go to my website. Go to tonight's guest info and click on his website. This is absolutely excellent stuff. Really good photographs. My, my, my! It's the `mysteriousdimension.com` website, and the link is right there on my website. So go take a look. It's well worth the look. I'm Art Bell.
@@ -716,7 +716,7 @@ Yes. Chase.
 Now, do you really mean that in the literal sense of the word? Because that implies intelligent action. Yes.
 
 [00:47:55] Rob Riggs:  
-I interviewed a man in Beaumont when I was teaching school there, and word got out that I was. This is when I first started researching the book. This man came to me. His name was Jim. And he said, "Mr. Riggs," he says, "I want to tell you about what happened to me on Bragg Road. And it's been 30 years since I saw this thing, and I have never told anyone before, and I have never been back to that place." He saw the light. He went out there when he was a teenager, bunch of kids. The light comes up, approaches them from the front of their vehicle, gets right over their car, into their car, and stalls the engine.
+I interviewed a man in Beaumont when I was teaching school there, and word got out that I was. This is when I first started researching the book. This man came to me. His name was Jim. And he said, "Mr. Riggs," he says, "I want to tell you about what happened to me on Bragg Road. And it's been 30 years since I saw this thing, and I have never told anyone before, and I have never been back to that place." He saw the light. He went out there when he was a teenager, a bunch of kids. The light comes up, approaches them from the front of their vehicle, gets right over their car, into their car, and stalls the engine.
 
 [00:48:36] Art Bell:  
 Oh, that would indicate electromagnetic, right?
@@ -1244,7 +1244,7 @@ That's what they would be. They would be, in essence, some sort of wormhole.
 Right.
 
 [01:19:57] Art Bell:  
-Sure. And it might be that it might even be this might be stretching it, or maybe it isn't stretching it. If creatures can come from one side to the side, then why not have the opposite be true?
+Sure. And it might be that it might even be this might be stretching it, or maybe it isn't stretching it. If creatures can come from one side to this side, then why not have the opposite be true?
 
 [01:20:15] Rob Riggs:  
 Right?
@@ -1682,7 +1682,7 @@ You haven't heard any reports of it.
 Of course, I'm from Texas, and I would hope they would also speak Spanish.
 
 [01:42:24] Caller 4:  
-Well, I lived most my life in Montana.
+Well, I lived most of my life in Montana.
 
 [01:42:27] Rob Riggs:  
 Yeah.

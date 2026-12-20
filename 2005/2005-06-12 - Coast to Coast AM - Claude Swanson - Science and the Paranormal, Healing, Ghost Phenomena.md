@@ -655,7 +655,7 @@ Exactly right. And when you can't have a theory of everything, if you're leaving
 That's correct.
 
 [00:42:17] Claude Swanson:  
-And so once I realized that it was leaving out that, I said, well, what else is it leaving out? What else that we've been told is a hoax that's not a hoax? What else is being left out? So I began a very intensive program in the mid-'80s for about 15 years, just researching every literature on every aspect of the paranormal. And eventually, of course, UFOs come into there too, because it occurred to me one day that maybe somebody has already figured out this stuff a long time ago and has engineering now. So -
+And so once I realized that it was leaving out that, I said, well, what else is it leaving out? What else have we been told is a hoax that's not a hoax? What else is being left out? So I began a very intensive program in the mid-'80s for about 15 years, just researching every literature on every aspect of the paranormal. And eventually, of course, UFOs come into there too, because it occurred to me one day that maybe somebody has already figured out this stuff a long time ago and has engineering now. So -
 
 [00:42:47] Art Bell:  
 Well, I'm big on the search for truth as well, Doctor. So, in all these years, I mean, you obviously approached this whole subject as a scientist.

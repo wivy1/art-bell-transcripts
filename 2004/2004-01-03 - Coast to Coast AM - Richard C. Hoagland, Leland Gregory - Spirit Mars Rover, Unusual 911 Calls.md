@@ -2981,9 +2981,15 @@ Now it's fine. And then I put.
 Hey, ma'am, it's okay.
 
 [01:59:42] Caller 20 (recording):  
-No, it's not because I just failed my midterm because of stupid me. God, into a life saver. I was a stupid me letting people use it. Okay, I can't get my comp my computer to print anything but this one stupid paper. I can't find it. I don't know where it is, it's not on my computer, and I can't get my computer to show What?
+No, it's not because I just failed my midterm because of stupid me. God, into a life saver. I was a stupid me letting people use it. Okay, I can't get my comp my computer to print anything but this one stupid paper. I can't find it. I don't know where it is, it's not on my computer, and I can't get my computer to shut down properly because it keeps saying there's a print monitor problem. And then this thing shows up. It's got all these button bar, button bar, button bar, button bar things on it. And I can't get that to shut down. And when that's on, all it does is continue to print the same paper over and over. And I can't even—
 
-[02:00:03] Unknown Speaker 22 (recording):  
+[02:00:23] Unknown Speaker 22 (recording):  
+Okay, ma'am.
+
+[02:00:24] Caller 20 (recording):  
+What?
+
+[02:00:24] Unknown Speaker 22 (recording):  
 If you want me to help you, you're gonna have to.
 
 [02:00:26] Art Bell:  

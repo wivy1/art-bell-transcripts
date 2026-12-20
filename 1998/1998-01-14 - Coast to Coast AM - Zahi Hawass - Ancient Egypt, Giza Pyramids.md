@@ -275,7 +275,10 @@ Aren't really? Not true.
 My way, but I will tell you why it's my way. When they, when the Florida State University and they asked to drill that, the reason that we refused it in that time is because Stanford Research Institute did drilling in 1977.
 
 [00:19:47] Art Bell:  
-All right, Doctor, hold on. We are at the bottom of the hour. Take a break, and we'll be right back. My guest is the very powerful Doctor Zahi Hawass. I'm Art Bell from the High Desert. You're listening to Coast to Coast AM. Keep it right where you've got-
+All right, Doctor, hold on. We are at the bottom of the hour. Take a break, and we'll be right back. My guest is the very powerful Doctor Zahi Hawass. I'm Art Bell from the High Desert. You're listening to Coast to Coast AM. Keep it right where you've got it.
+
+[00:20:49] Ross Mitchell (recording):  
+This is Coast to Coast AM from the Kingdom of Nye.
 
 [00:20:54] Ross Mitchell (recording):  
 Now, once again, here's Art Bell.
@@ -512,10 +515,10 @@ Yes, of course. This really is a very important discovery.
 Yes, it is. I agree with you, Doctor. Hold on, you've got a good break here. We'll get back to you in a moment. Doctor Zahi Hawass, the director of antiquities at Giza in Egypt, is my guest. A rare opportunity. We'll tell you about the cruise and how you can be part of that if you want. Gosh, I hope we don't throw anybody in the water.
 
 [00:41:46] Ross Mitchell (recording):  
-This is Coast to Coast AM. From east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard line at area code 702-727-1295 to reach Art from outside the U.S. First dial your access number to the U.S.A. then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
+This is Coast to Coast AM. To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard line at area code 702-727-1295 to reach Art from outside the U.S. First dial your access number to the U.S.A. then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [00:43:07] Art Bell:  
-All right, once again here I am not in great shape. I'm not going to kid you. I'm sort of a ball of snot. The flu has come back on me big time. Running about a hundred and two, and sweat is just pouring off me. But I am bound and determined to complete this interview. I have with me Dr. Zahi Hawass, who is the director of antiquities at Giza in Egypt. He is a very powerful kind of wild man. We are going to be going on a cruise, which is really going to be a debate in May. It's going to be, let me see, May tenth through the seventeenth. Now this cruise is going to go to some of the most beautiful places you've ever seen in your whole life in Alaska. You will see things that will remain with you for the rest of your life, and I'm not kidding about that. You will see ice fields. You will see things that simply will remain with you for the rest of your life. However, on this cruise will be Doctor Zahi Hawass, the man I've got on the line now, Dannion Brinkley, Graham Hancock, Robert Bauval, Doctor Ed Krupp, and I will moderate all this, trying to see that somebody does not get tossed into the sea, as Doctor Hawass suggested. And so, if you would like to come along on this cruise, you are still welcome to do it. I want to remind you that only those of you who book through Visions Travel are going to have the opportunity to attend the very important functions, the very important debates that are going to occur in the course of this cruise. Now, I'll give you the numbers, and you can call between nine in the morning and six in the evening Pacific time. The number is 1-800-888-5509. You can call tomorrow beginning at nine o'clock. 1-800-888-5509. If you're in California, you must call area code 310-568-0138. That's 310-568-0138. It should be truly the experience of a lifetime. In a moment, we'll get back to Dr. Hawass. All right. In a moment, I'm going to give you an opportunity to ask Dr. a question. So, if you would like to call now, it would be good timing. Back now to Dr. Zahi Hawass, doctor.
+All right, once again here I am not in great shape. I'm not going to kid you. I'm sort of a ball of snot. The flu has come back on me big time. Running about a hundred and two, and sweat is just pouring off me. But I am bound and determined to complete this interview. I have with me Dr. Zahi Hawass, who is the director of antiquities at Giza in Egypt. He is a very powerful kind of wild man. We are going to be going on a cruise, which is really going to be a debate in May. It's going to be, let me see, May tenth through the seventeenth. Now this cruise is going to go to some of the most beautiful places you've ever seen in your whole life in Alaska. You will see things that will remain with you for the rest of your life, and I'm not kidding about that. You will see ice fields. You will see things that simply will remain with you for the rest of your life. However, on this cruise will be Doctor Zahi Hawass, the man I've got on the line now, Dannion Brinkley, Graham Hancock, Robert Bauval, Doctor Ed Krupp, and I will moderate all this, trying to see that somebody does not get tossed into the sea, as Doctor Hawass suggested. And so, if you would like to come along on this cruise, you are still welcome to do it. I want to remind you that only those of you who book through Visions Travel are going to have the opportunity to attend the very important functions, the very important debates that are going to occur in the course of this cruise. Now, I'll give you the numbers, and you can call between nine in the morning and six in the evening Pacific time. The number is 1-800-888-5509. You can call tomorrow beginning at nine o'clock. 1-800-888-5509. If you're in California, you must call area code 310-568-0138. That's 310-568-0138. It should be truly the experience of a lifetime. In a moment, we'll get back to Dr. Hawass. All right. In a moment, I'm going to give you an opportunity to ask Dr. Hawass a question. So, if you would like to call now, it would be good timing. Back now to Dr. Zahi Hawass, doctor.
 
 [00:47:27] Zahi Hawass:  
 Yes.
@@ -572,7 +575,7 @@ Nothing. And we will try in the future to take this water out, and drain the wat
 All right. I would like to turn you over. I do have one other question, and then I would like to turn you over to some callers. There are many people, Doctor, who believe that the NASA program here in America, the space program, and nearly everything they do-the launches, the timing of the launches-this is from Richard C. Hoagland-is driven by things that have been found at Giza, and that there have been officials from NASA at Giza. Can you tell us anything about that?
 
 [00:51:30] Zahi Hawass:  
-Really, Art, that is not true. I never met any official from NASA at Giza. Never, never. I only meet archaeologists, and I think they're accusing also my friend in Farouk El-Baz, who's a geologist who's working at remote sensing at Boston University, and Farouk El-Baz is a respected scholar in his field, and he did not work at Giza, and that thing that I hear all the time, it is not really true. I hope that they will give me evidence about anything like that, and I will tell you right away.
+Really, Art, that is not true. I never met any official from NASA at Giza. Never, never. I only meet archaeologists, and I think they're accusing also my friend in Boston, Farouk El-Baz, who's a geologist who's working at remote sensing at Boston University, and Farouk El-Baz is a respected scholar in his field, and he did not work at Giza, and that thing that I hear all the time, it is not really true. I hope that they will give me evidence about anything like that, and I will tell you right away.
 
 [00:52:09] Art Bell:  
 All right.
@@ -632,7 +635,7 @@ Oh well, well, this sounds amazing. I wanted to ask you first of all one questio
 First of all, are you coming to the debate or not?
 
 [00:53:07] Caller 1 (Mary):  
-I would love to come to the debate if it's possible and I am available in this country. I will. But as you know, I go back and forth to Egypt so much that I may not be able to make the.
+I would love to come to the debate if it's possible and I am available in this country. I will. But as you know, I go back and forth to Egypt so much that I may not be able to make the debate.
 
 [00:53:16] Zahi Hawass:  
 And Mary, you were in Luxor.
@@ -671,7 +674,7 @@ Exactly, and that is my objection, Mary, about this guy who wants to bring singe
 No. Do you see any connection between Giza and the millennium? The millennium is coming fast now. So you want some events at Giza?
 
 [00:57:30] Zahi Hawass:  
-That's exactly what we are planning to do. We are planning to do what each Egyptian did when the Egyptian built the pyramid. They put above the pyramid the capstone, and they cased it with gold. When they put the capstone, means the pyramid. Everyone has to dance and sing because the national project of the whole nation is finished, and that exactly what we are going to do for the millennium is to have two top events happening, spotlighted from Giza to the people all over the world to tell the people that the Egyptians are very peaceful people. We are a people of peace, and also we would like them to come back, would like them to see the pyramid and to enjoy the discoveries that we make around the pyramid.
+That's exactly what we are planning to do. We are planning to do what each Egyptian did when the Egyptian built the pyramid. They put above the pyramid the capstone, and they cased it with gold. When they put the capstone, means the pyramid is finished. Everyone has to dance and sing because the national project of the whole nation is finished, and that exactly what we are going to do for the millennium is to have two top events happening, spotlighted from Giza to the people all over the world to tell the people that the Egyptians are very peaceful people. We are a people of peace, and also we would like them to come back, would like them to see the pyramid and to enjoy the discoveries that we make around the pyramid.
 
 [00:58:20] Art Bell:  
 Exactly. How long will the Great Pyramid be lost, closed?
@@ -806,7 +809,7 @@ It is not cancelled.
 No, he is his request of drilling, and not Doctor Schor. We have to distinguish between Florida State University and an individual. Joseph Schor just funded Florida State University expedition. Then we are working with Florida State University, not with Dr. Schor. Therefore, Florida State University only the request of the drilling is rejected. Is rejected, but therefore they can still continue the underground map for the radar to the whole plateau, and also at the same time they could drill around the Queen's Pyramid. I think there is the committee. I don't think that there is no reason for the committee to stop the drilling on this area. There at least to prove if the radar is right or not.
 
 [01:08:06] Art Bell:  
-Okay. This is a very hard question, and I'm not sure whether I should ask it or not, but I will. Do there been persistent rumors, Doctor. I am told, in fact, a recent article in a Cairo newspaper suggesting that Princess Diana was deliberately killed by British government agents because of her impending marriage to a prominent Egyptian family that is held in great disfavor by the British Crown. There have even been suggestions she was killed because she was pregnant. In view of your recent meetings with the late princess, what is your opinion about this tragic incident?
+Okay. This is a very hard question, and I'm not sure whether I should ask it or not, but I will. There have been persistent rumors, Doctor. I am told, in fact, a recent article in a Cairo newspaper suggesting that Princess Diana was deliberately killed by British government agents because of her impending marriage to a prominent Egyptian family that is held in great disfavor by the British Crown. There have even been suggestions she was killed because she was pregnant. In view of your recent meetings with the late princess, what is your opinion about this tragic incident?
 
 [01:08:48] Zahi Hawass:  
 You know, I don't think really that she's killed at all, or she was intended to be killed by anyone. I think this is just an accident happened, it's a tragedy, of course, because the lady was so wonderful, and the Egyptian gentleman also was a very nice guy. I think they were in love. Then, because of the attack from the reporters to them, the accident happened. But I don't think that there is any killing involved in that at all.
@@ -851,7 +854,7 @@ Genetic studies.
 Yes. Oh. Is going to be done by the by Hawaii State University in Honolulu, and we sent pieces from these bones last week.
 
 [01:12:43] Art Bell:  
-When do you think all of this information generally be released to the world?
+When do you think all of this information will generally be released to the world?
 
 [01:12:47] Zahi Hawass:  
 I mean, part of it should be. I should have some of it in the cruise. Of course, I will tell all the data that we have and all the information. I will tell the people about all of that.

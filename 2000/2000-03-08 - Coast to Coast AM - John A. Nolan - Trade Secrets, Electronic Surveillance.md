@@ -1022,10 +1022,7 @@ Is that if you may not be, but
 I am, she may not. As a matter of fact, that's that's why she's sleeping upstairs.
 
 [01:08:46] Art Bell:  
-These
-
-[01:08:47] Art Bell:  
-Shows are archived.
+These shows are archived.
 
 [01:08:49] John A. Nolan:  
 Yes, the deal is that if you know what it is that you need to protect, whether it's your secret patent application elements, whether it's your mistress, whether it's your bank account, whether it's the the dope that you're selling to the guy down the street, whatever it is, and you and you know that that's got certain nuggets to it, then you just don't place those nuggets out there where people can find them. You don't put them in the newspaper, you don't talk about them over the phone, and etc. The second part of it is knowing who can get that from you, who has an interest in getting that from you. Okay, may I

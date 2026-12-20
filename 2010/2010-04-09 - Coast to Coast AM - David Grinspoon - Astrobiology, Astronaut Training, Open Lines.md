@@ -220,7 +220,7 @@ All right, all right. Doctor, break-
 attention to.
 
 [00:40:27] Art Bell:  
-Break point. We've got a break right here. Hold tight, I mean, look, you know, if aliens are deciding whether or not to squish us based on watching our television, I say to you, prepare to be squished. From Manila in the Philippines, I'm Art Bell. It is. We own the night. We own the night.
+Break point. We've got a break right here. Hold tight, Dave. Look, you know, if aliens are deciding whether or not to squish us based on watching our television, I say to you, prepare to be squished. From Manila in the Philippines, I'm Art Bell. It is. We own the night. We own the night.
 
 [00:40:49] Art Bell:  
 Good morning, everybody. My guest is Professor David Grinspoon, and among other things, Professor Grinspoon has just gone through training to be an astronaut. That's right, to be an astronaut, and he'll be participating in private low Earth orbit missions. And I, you know, I've wondered for a long time what it's like to train to be an astronaut. In this next hour, among other things, we're going to find out. Stay right there.

@@ -691,10 +691,7 @@ Morning.
 You know what, Arthur?
 
 [01:10:48] Art Bell:  
-I know a lot of things, dear. What do you have
-
-[01:10:50] Art Bell:  
-In mind?
+I know a lot of things, dear. What do you have in mind?
 
 [01:10:51] Caller 13:  
 I can feel your feelings. Isn't that weird?
@@ -961,10 +958,7 @@ Talk to Art Bell.
 That's me.
 
 [01:19:40] Caller 18:  
-All right. I can't believe
-
-[01:19:43] Caller 18:  
-This.
+All right. I can't believe this.
 
 [01:19:43] Art Bell:  
 Come on, let's rock. Time is money.
@@ -1177,10 +1171,7 @@ Well, hi, Art. How are you doing?
 I'm okay.
 
 [01:39:57] Caller 22:  
-Now, I was reviewing a tape by Stan
-
-[01:40:03] Caller 22:  
-Dale.
+Now, I was reviewing a tape by Stan Dale.
 
 [01:40:04] Art Bell:  
 Dale. Yes, sir.
@@ -1210,10 +1201,7 @@ What?
 If you check the latitude of those earthquakes, and you check the latitude of the earthquakes in north of Tokyo, you will find similar, exactly similar latitudes.
 
 [01:40:48] Caller 22:  
-That is very interesting. I hadn't thought of that. I thought maybe it was just a couple of old mine shafts
-
-[01:40:53] Caller 22:  
-Caved in.
+That is very interesting. I hadn't thought of that. I thought maybe it was just a couple of old mine shafts caved in.
 
 [01:40:54] Art Bell:  
 I'll tell you. You get a globe and you plot those earthquakes, and then you look across at the the latitude, about 850 miles north of Tokyo. Take a look, see. You're in for a major surprise. We're here at the bottom of the hour. We're going to break. I'm Art Bell, and this is Coast to Coast AM.
@@ -1297,10 +1285,7 @@ I don't know that at all. You may know it. You may think you know it.
 They found him guilty on three charges already.
 
 [01:46:19] Art Bell:  
-That's
-
-[01:46:20] Art Bell:  
-Enough,
+That's enough.
 
 [01:46:20] Caller 24 (Doctor Democrat):  
 As you know, Art.
@@ -1391,10 +1376,7 @@ Well, that's a secret because I don't pay any taxes. I have a feeling. What I wa
 Well, he didn't win anything yet. He vetoed something, Doc. The final shape of things to come, whether or not there's going to be a seven-year budget, that's all to be bargained.
 
 [01:48:27] Caller 24 (Doctor Democrat):  
-Right, but Clinton's going to propose deeper welfare cuts. That's going to sell with American
-
-[01:48:32] Caller 24 (Doctor Democrat):  
-People.
+Right, but Clinton's going to propose deeper welfare cuts. That's going to sell with American people.
 
 [01:48:32] Art Bell:  
 Well, proposing and disposing are two different things.
@@ -1717,10 +1699,7 @@ Yeah. Oh yeah.
 Well.
 
 [01:59:15] Caller 29 (Anti-Extremist):  
-Just
-
-[01:59:18] Caller 29 (Anti-Extremist):  
-Call me the anti-extremist.
+Just call me the anti-extremist.
 
 [01:59:21] Art Bell:  
 You're an anti-extremist.
@@ -1732,13 +1711,7 @@ No, I am the anti-extremist. The
 Anti, as like in the the anti-christ.
 
 [01:59:28] Caller 29 (Anti-Extremist):  
-As opposed to
-
-[01:59:30] Caller 29 (Anti-Extremist):  
-What's
-
-[01:59:31] Caller 29 (Anti-Extremist):  
-His name, Doctor Democrat, and what's his name, Liberal, whatever the heck.
+As opposed to what's his name, Doctor Democrat, and what's his name, Liberal, whatever the heck.
 
 [01:59:38] Art Bell:  
 Charlie.
@@ -1771,10 +1744,7 @@ Okay, and also once you have
 Technology,
 
 [02:01:03] Art Bell:  
-No matter how stealthy they tried to make the B two, sir, it is seen on radar. So that's what I meant when I said it didn't fully work, and there have been a lot of tests with the B two, and it has not been able. But then, on the other hand, I haven't seen one. How about the rest of you? Have any of you seen any B twos? So maybe maybe it does work. Maybe they don't have the same kind of stealth system. System, maybe they've got the Klingons' cloaking system. Okay, here are two contrasting faxes on the Michael New thing. Dear Art Bell, you pompous realist! How dare you bring into the Michael New discussion military law and the duty of an enlisted man? Don't you realize that in the modern world, the feelings and desires of the individual supersede the unfair rules that society imposes upon us? Why, the next thing you know, you'll be advocating self-sacrifice for a higher ideal. Shame on you! That's from Martin in Alameda. And then this Art, you keep saying we just don't get it about Michael New. Guess we must be stupid out here. I think we do. He did not follow an order, and yes, he should be court-martialed. But he knew, no pun intended, I'm sure, that under those circumstances, he challenged U.N. authority versus our constitutional authority. I think your initial statement is: should we be discussing? Is he a hero, Joe at KCMO? No, Joe. I don't think so. Not my estimation. I, to me, somebody who disobeys a lawful order is not a hero. Now I realize, to some who would call themselves and do patriots, it is a very patriotic, proper thing to do. But if you want to argue Constitution, then you've got to understand that under the Constitution, we can make treaties and they are the supreme law of the land. And if you want to change some, you change the treaty. You don't say no, sir. I'm not going to do that. We'll be
-
-[02:03:09] Art Bell:  
-Right back.
+No matter how stealthy they tried to make the B two, sir, it is seen on radar. So that's what I meant when I said it didn't fully work, and there have been a lot of tests with the B two, and it has not been able. But then, on the other hand, I haven't seen one. How about the rest of you? Have any of you seen any B twos? So maybe maybe it does work. Maybe they don't have the same kind of stealth system. System, maybe they've got the Klingons' cloaking system. Okay, here are two contrasting faxes on the Michael New thing. Dear Art Bell, you pompous realist! How dare you bring into the Michael New discussion military law and the duty of an enlisted man? Don't you realize that in the modern world, the feelings and desires of the individual supersede the unfair rules that society imposes upon us? Why, the next thing you know, you'll be advocating self-sacrifice for a higher ideal. Shame on you! That's from Martin in Alameda. And then this Art, you keep saying we just don't get it about Michael New. Guess we must be stupid out here. I think we do. He did not follow an order, and yes, he should be court-martialed. But he knew, no pun intended, I'm sure, that under those circumstances, he challenged U.N. authority versus our constitutional authority. I think your initial statement is: should we be discussing? Is he a hero, Joe at KCMO? No, Joe. I don't think so. Not my estimation. I, to me, somebody who disobeys a lawful order is not a hero. Now I realize, to some who would call themselves and do patriots, it is a very patriotic, proper thing to do. But if you want to argue Constitution, then you've got to understand that under the Constitution, we can make treaties and they are the supreme law of the land. And if you want to change some, you change the treaty. You don't say no, sir. I'm not going to do that. We'll be right back.
 
 [02:04:24] Art Bell:  
 I just got a fax from Tony, who said, "Do not read on the air, please." And so I'm not going to. It is about Stan Deyo. Tony had just spoken with Stan Deyo down in Australia, way down under in Perth, Australia. So I believe in going straight to the source. And since Tony doesn't want me to tell what Stan wants to say, I'm going to let Stan say it for himself. I've got Stan from Perth, Australia, on the line. First, I want to read, and I know he's listening, the Scallion fax that I've got. Here it is, Stan. "Dear Art, as you are aware, Japan's Kuril Islands were hit with a magnitude 8.0 earthquake this week. This is the first of four events I have predicted for the time frame beginning December of 95. See the Earth Changes report in March of 95. It signals the beginning of my third four quake scenario for 1995. Events will now progress quickly. On Friday, December 8, 1995, I will be releasing a press and media update to this prophecy, including potential events I see occurring in the U.S. as part of this scenario. I promise to keep you informed on any updates, and I will send you the latest release on Friday, the eighth at 9 a.m. Eastern. I regret my health is such that I cannot appear on your program due to its late airtime. Five years of visions has taken its toll. I can, if you wish, discuss this update for up to an hour with you on the phone at 10 a.m. or 2 p.m. Eastern time on the eighth, which, if appropriate for you and your listeners, could be rebroadcast on your Friday or Saturday evening. In other words, Friday night, Saturday morning. I do not wish to alarm anyone, but I sense we are very close to major geological events occurring in the U.S. and elsewhere. Since both of my earlier four-quake scenarios have occurred in sequence and on time, I can only assume the potential now exists that the complete four quake scenario, which has just begun, may now occur. Even if the percentage of such an event occurring is low, I would still feel that everyone in high risk areas should be prepared, no different than a hurricane warning. I pray the visions I'm seeing are wrong. Should it turn out to be so, those who prepared will be better prepared for when it does occur. The scientific community and myself are no longer so far apart in our predictions. The only difference between us is the time frame and extent of damage. Sincerely, Gordon Michael." Well, that's the prophecy end of it. The guy who watches the thermal areas of the Earth is on the line with me from Perth, Australia. Yo, Stan, it's Artichoke here. Are you there? Are you there? Are you
@@ -2497,10 +2467,7 @@ Yeah, I'll see you later. There's no question about it. Pure political payback, 
 What an honor. Let me get my radio.
 
 [02:40:18] Art Bell:  
-All
-
-[02:40:19] Art Bell:  
-Right. Get that radio.
+All right. Get that radio.
 
 [02:40:21] Caller 40:  
 Thank you. Been with you about a year. Listen to you every night. I really enjoy it.
@@ -2605,10 +2572,7 @@ I hope so. I'm really getting excited about getting it.
 Well, for good reason.
 
 [02:42:19] Caller 41 (Dan):  
-Well, it's about twenty-three below here and no
-
-[02:42:23] Caller 41 (Dan):  
-Snow.
+Well, it's about twenty-three below here and no snow.
 
 [02:42:23] Art Bell:  
 That's weird.

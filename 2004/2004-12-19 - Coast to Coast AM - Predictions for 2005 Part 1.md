@@ -233,10 +233,10 @@ So, anyways, do you want to hear my prediction before you put me on?
 See, there's something you don't get. You've been on the air the whole time. I don't screen my calls, buddy. You're on the air now.
 
 [00:17:57] Caller 4 (Jeff):  
-Oh, I apologize. I thought -
+Oh, I apologize. I thought you were screened.
 
 [00:17:58] Art Bell:  
-Nothing to apologize for. You're in bed. I mean, fortunately, you didn't tell us more, but
+There's nothing to apologize for. You're in bed. I mean, fortunately, you didn't tell us more, but
 
 [00:18:05] Caller 4 (Jeff):  
 Trust me, I'm alone.

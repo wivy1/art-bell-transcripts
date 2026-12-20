@@ -405,13 +405,7 @@ They were assured that they would be
 By who?
 
 [00:54:17] Caller 7 (Kim):  
-And well, by my understanding, in
-
-[00:54:20] Art Bell:  
-Their
-
-[00:54:20] Caller 7 (Kim):  
-Committee meeting,
+And well, by my understanding, in their committee meeting,
 
 [00:54:21] Art Bell:  
 My my understanding is Newt Gingrich took them into nice, well, probably not smoke filled room anymore, whatever filled room, and told them they will vote for it.
@@ -1428,10 +1422,10 @@ Yeah, can.
 Sure.
 
 [01:41:08] Art Bell:  
-You can hold on through a break because we've got we've got a break coming up, and I'll
+You can hold on through a break because we've got a break coming up, and-
 
 [01:41:12] Caller 20:  
-Be happy.
+I'll be happy to.
 
 [01:41:13] Art Bell:  
 All right, then stay right there. I know you're in Dallas, and we'll be right back. Gotta tell you again about the frogs.
@@ -1449,16 +1443,16 @@ And they're worried about the frogs. Aloha, Art. Did you see the report on CNN t
 Well, it's good to talk to you. I'm surprised you're still quick to believe what the government says.
 
 [01:43:43] Art Bell:  
-No, I'm not. But I don't think it's the government saying the frogs are bad. As a matter of fact, I've got an Associated Press story here that says that the frogs are. you hear me read it earlier? I
+No, I'm not. But I don't think it's the government saying the frogs are bad. As a matter of fact, I've got an Associated Press story here that says that the frogs are- Did you hear me read it earlier?
 
 [01:43:56] Caller 20:  
-Sure did.
+I sure did.
 
 [01:43:57] Art Bell:  
 You did.
 
 [01:43:58] Caller 20:  
-I Read it in the paper too.
+I read it in the paper too.
 
 [01:43:59] Art Bell:  
 Yeah. Well, there you go. What do you think?
@@ -2710,13 +2704,7 @@ Do you know I've got a brand new transceiver here? I mean, we're talking serious
 Oh
 
 [02:49:47] Art Bell:  
-Yeah. And it is beautiful. And I sit here and I look at it, and I go and I turn on twenty meters, fifteen meters during the day. My face sags. I mean, this brand new transceiver, and I want the bands
-
-[02:49:59] Caller 32 (Dwight):  
-To get
-
-[02:49:59] Art Bell:  
-Better.
+Yeah. And it is beautiful. And I sit here and I look at it, and I go and I turn on twenty meters, fifteen meters during the day. My face sags. I mean, this brand new transceiver, and I want the bands to get better.
 
 [02:50:00] Caller 32 (Dwight):  
 Yeah, I've got. Stupid son. I got a Kenwood four fifty at home, and then a ICOM seven hundred six here in the truck with me.
@@ -2878,10 +2866,10 @@ And and then that just will make when he does reveal after he finishes the proje
 Well, I'm also holding on to the very detailed report on Flight 800, But Ed Dames is a sobering character.
 
 [02:58:25] Caller 33 (Mike):  
-Boy, I'll tell
+Boy, I'll tell you.
 
 [02:58:26] Art Bell:  
-You. I appreciate your call, sir. All
+I appreciate your call, sir. All
 
 [02:58:28] Caller 33 (Mike):  
 Righty.

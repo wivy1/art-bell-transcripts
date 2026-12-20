@@ -134,7 +134,7 @@ Okay, you mentioned Kepler. Kepler, I guess, is in trouble. I've heard that it's
 Yeah, well, I yeah, I'm afraid it is.
 
 [00:29:03] Art Bell:  
-Oh no! What happened?
+Dead? What happened?
 
 [00:29:05] Seth Shostak:  
 Well, maybe moribund would be a better adjective. Well, what happened is, in order for this thing to find planets, the way Kepler finds planets, is it just stares at 150,000 stars all the time. Right, it's just the ultimate staring contest. And what it is is it's just a big light meter, really, like cameras have. You know, a light meter to measure the light. It's just measuring the brightness of all of these 150,000 stars. Every 30 seconds, it dumps some more data with the brightness as it was for the last 30 seconds, and it's just looking for little dips in the brightness when a star gets a little dimmer because some planet has crossed in front of it, and that will occur occasionally. And it has occurred thousands of times. So that's what it's doing. But in order to pull this little trick of measuring the brightness of all these stars, you have to be very accurate in how you point the telescope. The telescope has to be pointed very accurately so that you don't confuse one star with another.

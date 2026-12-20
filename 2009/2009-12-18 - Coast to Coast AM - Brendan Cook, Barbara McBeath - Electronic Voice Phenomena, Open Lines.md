@@ -205,7 +205,7 @@ The two of you, you've been doing this a long time. There's more than two of you
 Your
 
 [00:33:38] Barbara McBeath:  
-mind. I've never had a concern about death. I, kind of. The older I get, I'm looking forward to it. I am concerned about my loved ones. You know, I- But I don't have a concern about death.
+Mine? I've never had a concern about death. I, kind of. The older I get, I'm looking forward to it. I am concerned about my loved ones. You know, I- But I don't have a concern about death.
 
 [00:33:59] Art Bell:  
 Wait a minute. You said you're looking forward to it.

@@ -597,10 +597,7 @@ Back now to Patrick Combs in of of all places, Kansas City. Patrick, You're not 
 No. No.
 
 [01:01:34] Art Bell:  
-All
-
-[01:01:36] Art Bell:  
-Right. That's an old story.
+All right. That's an old story.
 
 [01:01:41] Patrick Combs:  
 Art.

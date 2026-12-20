@@ -355,7 +355,7 @@ Have you heard anything about these lights that are flickering up here in the, w
 No, it's fine.
 
 [00:27:27] Holly Graves (recording):  
-Wow, you might not have had somebody tell you, look, it's different. I've never seen anything like it. The air was like, you didn't get used to it at all. I don't know. It's strange. But it's right out east southeast, just way up, and it's just like a circle of a lot of different lights. And it's different than any airplane.
+Wow, you might not have had somebody take a look. It's different. I've never seen anything like it. The air was like, you didn't get used to it at all. I don't know. It's strange. But it's right out east southeast, just way up, and it's just like a circle of a lot of different lights. And it's different than any airplane.
 
 [00:27:49] Unknown Speaker 4 (recording):  
 Your address, please.
@@ -916,7 +916,13 @@ All I'm giving you is special thirteen for an ace card. Okay, let's put special 
 Right. Thank you. And so they scrambled and went up and took a look, and that's what occurred at Edwards. So if you have any question in your mind about whether or not the Air Force does respond to things that it sees when it paints them with radar, there you are. All right. Well, that has been quite an hour, and I hope many of you out there who are skeptical are sitting there at the moment, sort of shaking your head side to side in a bit of wonderment. Once again, from Seattle, Washington, here is Peter Davenport. Peter.
 
 [01:01:58] Peter Davenport:  
-Hi, Art. Hi. Storing tapes. Really interesting stuff. I have a lot of responses. I've heard these tapes before, of course, in past months and years, but it is proof positive. I feel that the Air Force clearly addresses the UFO phenomenon seriously, indeed. They send hardware out to look at it from time to time. Indeed, no question about it.
+Hi, Art.
+
+[01:01:59] Art Bell:  
+Hi.
+
+[01:02:00] Peter Davenport:  
+Stirring tapes. Really interesting stuff. I have a lot of responses. I've heard these tapes before, of course, in past months and years, but it is proof positive. I feel that the Air Force clearly addresses the UFO phenomenon seriously, indeed. They send hardware out to look at it from time to time. Indeed, no question about it.
 
 [01:02:21] Art Bell:  
 That would have been the case certainly over Edwards. I imagine, as you pointed out earlier, it was probably the case when they had the Phoenix sightings here not long ago.
@@ -928,7 +934,7 @@ That's my suspicion. That's for sure.
 I understand that while I was playing those tapes, you were taking a UFO report simultaneously.
 
 [01:02:45] Peter Davenport:  
-That is correct, which underscores just how busy we can get here on certain occasions. But a person who's listening to us in the Sacramento area just called in to report what he and I believe his wife saw while they drove north on I-5, Walnut Grove or near Sacramento, generally in the Sacramento area, yesterday morning, Saturday morning, the 31st of January, 1998.
+That is correct, which underscores just how busy we can get here on certain occasions. But a person who's listening to us in the Sacramento area just called in to report what he and I believe his wife saw while they drove north on I-5, near Walnut Grove or near Sacramento, generally in the Sacramento area, yesterday morning, Saturday morning, the 31st of January, 1998.
 
 [01:03:08] Art Bell:  
 Right.
@@ -1022,7 +1028,7 @@ Anybody, anybody who can sit out in the audience tonight and listen to all of th
 That is my impression too, Art. And again, my only raison d'être, the only reason I do this, is to bring to the American public, to those individuals who might like to know what is really going on, bring to them the evidence and the information. Thanks to Dreamland and Art Bell, what is really going on on this planet. It is clear that the U.S. government is going to be the last ones to inform the citizens of our country what is really going on, and that they know is going on. After my meeting with representatives of the federal government just about seven months ago, I know that they are aware of.
 
 [01:14:12] Art Bell:  
-Actually, you didn't tell the Dreamland audience about that. You have two representatives of the government who came to see you and identified themselves and said essentially,
+Actually, you didn't tell the Dreamland audience about that. You had two representatives of the government who came to see you and identified themselves and said essentially,
 
 [01:14:28] Peter Davenport:  
 Well, if I said two, I erred. I'm not sure I've ever identified the number of people with whom I met back in May of 1997.

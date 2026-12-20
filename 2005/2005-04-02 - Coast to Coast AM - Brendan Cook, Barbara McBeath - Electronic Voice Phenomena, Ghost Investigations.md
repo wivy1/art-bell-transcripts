@@ -598,7 +598,7 @@ I mean we've you know we've talked about this, and we basically we work to suppo
 All right. Here's another sort of thing that a caller threw up, and I want to address it with you, and that is, do you have a religious bias? In other words, everybody's looking for. Well, why might Brendan and Barbara do this? Maybe they've got some sort of religious bias, and they're trying to convince the world that heaven and God await on the other side.
 
 [00:59:19] Barbara McBeath:  
-Well, there's Mormons and yeah -
+Well, there's Mormons and Catholics.
 
 [00:59:24] Art Bell:  
 You're up in you're in Utah, right?
@@ -1039,7 +1039,7 @@ I think we've got time for one more. Number three.
 Okay. Now this one, this was also recorded in Barbara and Roger's house, and it should be mentioned that both Barbara and Rogers, and Jenny and I's house, I believe, are both haunted now. And I'm not sure if this is something that's followed us or something that's maybe always been here. I'm betting that something that has followed us from some investigation.
 
 [01:25:47] Art Bell:  
-Well, we have a lot to talk about on that subject, indeed. But fine, let's go ahead and play it. What was do the setup here?
+Well, we have a lot to talk about on that subject, indeed. But fine, let's go ahead and play it. Let's do the setup here.
 
 [01:25:57] Brendan Cook:  
 All right. Now, what you're going to hear is Barbara saying, "But he was by himself when he got that voice. He wasn't in that room." And she's just referring to a voice that we had recorded earlier. And then you hear me say, "Oh, okay." And then you hear a woman say, "Why can't they shut up?"

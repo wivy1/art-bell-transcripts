@@ -164,7 +164,7 @@ And they were the first ones that did it. Judas Priest did it really strong with
 Listen, as long as I've got you, would you like to say anything about the time you worked at Area 51?
 
 [00:18:23] Caller 1:  
-Most of it, I'd said to Linda. I grew up in Farmington, New Mexico, which you know we saw the UFOs a couple different times in Farmington when I was like nine and eleven years old, and we saw them on the playground. I mean, it was a huge amount of them in formation, a triangular formation, and then they had the crash in Aztec between Farmington and Aztec, and it come out in the paper there. And my mom had read me this.
+Most of it, I'd said to Linda. I grew up in Farmington, New Mexico, which you know we saw the UFOs a couple different times in Farmington when I was like nine and eleven years old, and we saw them on the playground. I mean, there was a huge amount of them in formation, a triangular formation, and then they had the crash in Aztec between Farmington and Aztec, and it come out in the paper there. And my mom had read me this.
 
 [00:18:52] Art Bell:  
 Listen, hold your story right there. Can you hold through the break?
@@ -578,7 +578,7 @@ That's not in part. That's not what I mean. I mean that the people that actually
 Oh, oh. I'm sorry. An entirely different question. Well, that depends on your view of the afterlife, I suppose. Would they know what had happened to them?
 
 [00:37:04] Caller 5:  
-Yeah. Well, yes and no. My question is, like, let's say, as morbid as it is, you're there one second, and in the next, you're gone, among hundreds of thousand others. Let's say it's a huge calamity.
+Yeah. Well, yes and no. My question is, like, let's say, as morbid as it is, you're there one second, and in the next, you're gone, among hundreds of thousands of others. Let's say it's a huge calamity.
 
 [00:37:17] Art Bell:  
 Yeah, I'm with you. Sure.
@@ -860,7 +860,7 @@ But it seems to me that most of the time, when you encounter a haunting or some 
 Do you think that's the reason, or do you think they are sort of stuck to something? I mean, a lot of times it seems like in a haunted house, they are virtually stuck in that house. I mean, almost stuck where they died, not remaining there necessarily by their own choosing, but stuck there.
 
 [00:55:57] Joshua P. Warren:  
-Right. Yeah, that is a very peculiar situation. It does seem that in some cases, spirits have the ability to travel wherever they choose. In other cases, like you've just pointed out, it seems like there is some invisible force or invisible principle, if you will, which traps them there, and we can't really say that we have any evidence to give us an idea about what that is, but it might have something to do with the fact that when you live in a particular location and you make that your home, you permeate it with your energy, so to speak. Maybe on an energy level, after you pass on, that area which you have sort of pre or prepared for yourself in life is an easier area for you to reside in. Maybe there's something that you have literally done to this area in life by your mere presence and by saturating this area with your presence that makes this the spot you have to stay. I mean, again, where you can only speculate, but it's funny to see how that sometimes they do seem to have much more freedom than in other cases. But
+Right. Yeah, that is a very peculiar situation. It does seem that in some cases, spirits have the ability to travel wherever they choose. In other cases, like you've just pointed out, it seems like there is some invisible force or invisible principle, if you will, which traps them there, and we can't really say that we have any evidence to give us an idea about what that is, but it might have something to do with the fact that when you live in a particular location and you make that your home, you permeate it with your energy, so to speak. Maybe on an energy level, after you pass on, that area which you have sort of pre or prepared for yourself in life is an easier area for you to reside in. Maybe there's something that you have literally done to this area in life by your mere presence and by saturating this area with your presence that makes this the spot you have to stay. I mean, again, we can only speculate, but it's funny to see how that sometimes they do seem to have much more freedom than in other cases. But
 
 [00:57:10] Art Bell:  
 Or maybe it's the spot where it's easiest for you to transition. In other words, maybe when you die, it's necessary that you have familiar surroundings so you don't go into some sort of psychic shock.
@@ -1739,10 +1739,31 @@ National Institute for Discovery Science. It's funded by a very wealthy man out 
 I've heard of it.
 
 [02:16:48] Art Bell:  
-Yes. And they've done a lot of infrared research. They have a ranch that they purchased where a lot of paranormal type things were going on. And they witnessed with infrared equipment and night vision, they witnessed a portal opening. Now I'm talking about legitimate scientists who are out doing the kind of research you do, they witnessed a portal opening, and a creature coming through it, and then the portal closing again. And that was just one of the paranormal things they documented at this ranch out here. Actually, we don't identify specifically where the ranch is. I'm Art Bell, and we'll continue with Joshua Warren in just a moment from the High Desert. This is Coast to Coast AM.
+Yes. And they've done a lot of infrared research. They have a ranch that they purchased where a lot of paranormal type things were going on. And they witnessed with infrared equipment and night vision, they witnessed a portal opening. Now I'm talking about legitimate scientists who were out doing the kind of research you do, they witnessed a portal opening, and a creature coming through it, and then the portal closing again. And that was just one of the paranormal things they documented at this ranch out here. Actually, we don't identify specifically where the ranch is. I'm Art Bell, and we'll continue with Joshua Warren in just a moment from the High Desert. This is Coast to Coast AM.
 
-[02:18:27] Ross Mitchell (recording):  
-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the Wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+[02:18:02] Unknown Speaker 2 (recording):  
+Art Bell welcomes a variety of interesting guests to his program. Some are names you may not know. Others are names you know very well.
+
+[02:18:11] Art Bell (recording):  
+This is Leonard Nimoy. Leonard, welcome to the program.
+
+[02:18:13] Leonard Nimoy (recording):  
+Thank you. Hi.
+
+[02:18:15] Art Bell (recording):  
+Hi. We have such a short time that I feel obligated to literally pummel you with questions.
+
+[02:18:22] Leonard Nimoy (recording):  
+Okay, go.
+
+[02:18:23] Art Bell (recording):  
+How much chance do you think there really is that we will be contacted?
+
+[02:18:27] Leonard Nimoy (recording):  
+There are something like four billion stars in our galaxy alone. There are billions of other galaxies. Each of those stars are potential suns just like ours. And that means that if one out of every million of those stars has planets around it-
+
+[02:18:46] Ross Mitchell (recording):  
+Dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the Wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [02:19:18] Art Bell:  
 It is indeed the proud Premiere Networks. Hi everybody, we're talking about things paranormal with somebody who investigates exactly that, Joshua P. Warren. I'm Art Bell, and if you'll stay right there, we'll continue with your call.
@@ -1817,7 +1838,7 @@ But one night, you know, I could feel this presence, this right next to me, and 
 Right.
 
 [02:23:40] Caller 10 (Eric):  
-And I'm praying to Christ, and he called it pleading the blood of the Lamb, and you know, as the strangest thing, it was late at night, and the wind was very calm. And as I'm praying, the wind outside came up. It must have been 60, 70 miles. This started howling, and whatever this was, I felt that something bigger, something stronger, came and told it to go away.
+And I'm praying to Christ, and he called it pleading the blood of the Lamb, and you know, it was the strangest thing, it was late at night, and the wind was very calm. And as I'm praying, the wind outside came up. It must have been 60, 70 miles. This started howling, and whatever this was, I felt that something bigger, something stronger, came and told it to go away.
 
 [02:24:06] Art Bell:  
 All right. Well, there, Joshua, is a typical, a religious testimony.

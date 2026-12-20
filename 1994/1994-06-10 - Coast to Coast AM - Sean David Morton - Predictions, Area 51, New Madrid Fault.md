@@ -1146,10 +1146,7 @@ Here I am. Good morning. It is a fitting end of the week. I think it's been that
 Well, gosh, they should probably ask Richard Hoagland that.
 
 [01:47:01] Art Bell:  
-I. Well, I have, and we had him on, and he told us there are structures on the
-
-[01:47:05] Art Bell:  
-Moon.
+I. Well, I have, and we had him on, and he told us there are structures on the moon.
 
 [01:47:05] Sean David Morton:  
 Absolutely.

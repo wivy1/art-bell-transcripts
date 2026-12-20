@@ -455,10 +455,7 @@ Gone. That's correct. Now what's important is that the gentleman that he's refer
 All right, hold it there. We'll come back to this, Richard. That just blows me away. Look, if you can't believe them once, then in my opinion, that lays a foundation for why you shouldn't believe them twice. We'll be right back.
 
 [00:56:19] Art Bell:  
-Art Bell is taking calls on the wild card line. Richard C. Hoagland and Ken Johnston. We'll get back
-
-[00:56:38] Art Bell:  
-To them in a moment.
+Art Bell is taking calls on the wild card line. Richard C. Hoagland and Ken Johnston. We'll get back to them in a moment.
 
 [00:56:58] Art Bell:  
 Now to our guests, Richard C. Hoagland and Ken Johnston. Richard, you're back on.
@@ -1171,10 +1168,7 @@ It's been a couple years. I was going to try and get hold of you last week. Cong
 Thank you.
 
 [01:56:42] Caller 9 (Scott):  
-I've been here with you since you was in the
-
-[01:56:45] Caller 9 (Scott):  
-Double digits.
+I've been here with you since you was in the double digits.
 
 [01:56:45] Art Bell:  
 Oh yes, that's a long time.

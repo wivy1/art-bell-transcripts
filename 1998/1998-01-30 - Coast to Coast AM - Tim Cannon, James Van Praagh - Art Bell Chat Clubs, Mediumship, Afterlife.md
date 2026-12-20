@@ -365,10 +365,10 @@ Well, you can talk about feelings, right? Although when I went to the Great Pyra
 Right.
 
 [00:27:18] Art Bell:  
-It was. It was. Well, there you are. See, I really can't talk too much about it. My whole body knew it. Everything. I mean, it was just. See, no words. That's it. So for some things, there really are not words to impart. Exactly. And this is one of those things. Tell me about talking to. Tell me about heaven.
+It was. It was. Well, there you are. See, I really can't talk too much about it. My whole body knew it. Everything. I mean, it was just. See, no words. That's it. So for some things, there really are not words to impart. Exactly. And this is one of those things. Tell me about Talking to Heaven. Tell me about heaven.
 
 [00:27:41] James Van Praagh:  
-Tell about heaven.
+Tell us about heaven.
 
 [00:27:42] Art Bell:  
 Yeah, that's right. Everybody wants to know about heaven. What lies on the other side? You've talked to people there; you must know.
@@ -434,7 +434,7 @@ And that's what they saw was that aura, and they interpreted that as wings, and 
 As a matter of fact, it's interesting you should mention auras because my guest this coming week on Dreamland is going to talk about auras. It's one of the most I've been searching for a guest on the subject for I don't know how long. Do you see auras?
 
 [00:31:25] James Van Praagh:  
-I see. Yes, I do see auras. I see auras, and I will tell you, it's stronger with certain people than other people, and it's very interesting because the aura, of course, records your thoughts, your you know, your feelings, your emotions, your mental state, your health state. And many times I'll see things. The color, for instance, I'll see a lot of green around someone around their neck area, their shoulder, and I'll say, "I'm having trouble your shoulder, neck, aren't you?" And they'll say, "Yes, I am. I have pain there."
+I see. Yes, I do see auras. I see auras, and I will tell you, it's stronger with certain people than other people, and it's very interesting because the aura, of course, records your thoughts, your you know, your feelings, your emotions, your mental state, your health state. And many times I'll see things. The color, for instance, I'll see a lot of green around someone around their neck area, their shoulder, and I'll say, "You're having trouble with your shoulder and neck, aren't you?" And they'll say, "Yes, I am. I have pain there."
 
 [00:31:49] Art Bell:  
 Green means pain.
@@ -500,7 +500,7 @@ More so, even more so. They say they can smell things, they can feel, and they a
 There is nature there as there is here.
 
 [00:35:28] James Van Praagh:  
-There is nature there. There are animals over there. Animals. And they are not fierce animals. You can talk to the animals. You can by telepathy. Everything's done with telepathy over there. You don't have to speak. It's all done by the mind. You see. And there's no reason for them to fear over there. There's no fear. And people are revealed for who they are. It's almost like with no clothes on. You see who the person is for their true being. See, everything is uncovered. You are completely naked. In that you are who you are, and people see you for your character of who you are. That scary?
+There is nature there. There are animals over there. Animals. And they are not fierce animals. You can talk to the animals. You can by telepathy. Everything's done with telepathy over there. You don't have to speak. It's all done by the mind. You see. And there's no reason for them to fear over there. There's no fear. And people are revealed for who they are. It's almost like with no clothes on. You see who the person is for their true being. See, everything is uncovered. You are completely naked. In that you are who you are, and people see you for your character of who you are. Isn't that scary?
 
 [00:36:01] Art Bell:  
 That's exactly what I was sitting here thinking. Isn't that scary? I want to talk a little bit more about animals because there's some pretty weird things going on right now in our world with animals, and I'll tell you about that, and you can comment on it when we come back. My guest is James Van Praagh. He's the nation's, I think, premier spiritual medium. He also has the nation's number one bestseller right now, a book called Talking to Heaven. So obviously, an awful lot of people believe what James Van Praagh does is absolutely right on the money. From the High Desert, the place that will answer this is Coast to Coast AM. Is James Van Praagh?

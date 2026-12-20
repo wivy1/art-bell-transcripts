@@ -331,10 +331,10 @@ Yes. I wanted to say thank you very much for finally admitting on the air that y
 Well, sir, it was just you I had in mind when I said it. I knew it would please you, and
 
 [00:40:06] Caller 6 (Jack):  
-My name is Jack. I'm calling from Olympia. Okay,
+My name is Jack. I'm calling from Olympia.
 
 [00:40:08] Art Bell:  
-Jack.
+Okay, Jack.
 
 [00:40:08] Caller 6 (Jack):  
 I've been seduced by your voice for these three years. I've been listening to you. I'm a lightweight. I don't usually make it to the late morning hours, but it was good to hear that finally from you.
@@ -1929,16 +1929,22 @@ I am in Greeley, Colorado. I'm north of Denver, about 50 miles.
 All right.
 
 [02:40:30] Caller 20:  
-First of all, sir, you are brilliant. You shine like no star I've ever seen. I wanted to ask this doctor about term he was using. How is spelled? Eschatology. It's
+First of all, sir, you are brilliant. You shine like no star I've ever seen. I wanted to ask this doctor about the term he was using. How is it spelled? Eschatology?
 
 [02:40:43] Dr. Rod Lewis:  
-Called eschatology.
+It's called eschatology.
 
 [02:40:45] Caller 20:  
-How is
+How is it spelled?
 
 [02:40:46] Dr. Rod Lewis:  
-It spelled? And it comes from the root word eschaton, which just means the the end of time or the end. E S C. Yeah, E S C. C H A T O L O G Y. Eschatology.
+And it comes from the root word eschaton, which just means the end of time or the end.
+
+[02:40:51] Caller 20:  
+E-S-C?
+
+[02:40:52] Dr. Rod Lewis:  
+Yeah, E-S-C. C-H-A-T-O-L-O-G-Y. Eschatology.
 
 [02:40:59] Caller 20:  
 And it means what?

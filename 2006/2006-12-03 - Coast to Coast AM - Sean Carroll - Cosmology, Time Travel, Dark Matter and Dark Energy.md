@@ -144,13 +144,13 @@ No, it was an emergency signal, huh?
 Yeah, it's supposed to be for the Homeland Security in case of a security threat.
 
 [00:34:18] Art Bell:  
-I see. I don't know
+I see.
 
 [00:34:20] Caller 3 (Scott):  
-What they're trying to do or anything
+So, I don't know what they were trying to do or anything like that.
 
 [00:34:23] Art Bell:  
-Like that. So they weren't actually trying to open or close garage doors.
+So they weren't actually trying to open or close garage doors.
 
 [00:34:26] Caller 3 (Scott):  
 No, no, I just said when they tested out the signal that over fifth. I'm sorry, it says in the article over 50 million garage door openers and hundreds of residents found that theirs suddenly had stopped working.
