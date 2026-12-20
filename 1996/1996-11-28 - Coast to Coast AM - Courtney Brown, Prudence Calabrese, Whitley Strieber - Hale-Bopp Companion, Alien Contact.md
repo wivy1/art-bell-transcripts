@@ -344,10 +344,10 @@ Absolutely, absolutely. What we did when we first heard about a possible anomaly
 Yes.
 
 [00:47:07] Prudence Calabrese:  
-We targeted Hale-Bopp and found out through the remote viewing sessions that there apparently was some large object as a companion to Hale-Bopp, but we didn't stop there. We decided, as we always do with any professional session at the Farsight Institute, that we need to find cooperating cooperating evidence. And as far as a large companion to Hale-Bopp, if it's there, someone somewhere must have seen it.
+We targeted Hale-Bopp and found out through the remote viewing sessions that there apparently was some large object as a companion to Hale-Bopp, but we didn't stop there. We decided, as we always do with any professional session at the Farsight Institute, that we need to find cooperating- corroborating evidence. And as far as a large companion to Hale-Bopp, if it's there, someone somewhere must have seen it.
 
 [00:47:35] Art Bell:  
-All right, this is where it begins to get very serious because a lot of people in the audience will say, "Okay, remote viewing. Yes, the government did it. Yes, it's very interesting, but it's still off into the land in the publics from a lot of the public's point of view of psychic research." Now, when you begin to talk about cooperating evidence, then you're talking about a very very serious revelation. Tell us, please, what you can about this professor.
+All right, this is where it begins to get very serious because a lot of people in the audience will say, "Okay, remote viewing. Yes, the government did it. Yes, it's very interesting, but it's still off into the land in the publics from a lot of the public's point of view of psychic research." Now, when you begin to talk about corroborating evidence, then you're talking about a very very serious revelation. Tell us, please, what you can about this professor.
 
 [00:48:05] Prudence Calabrese:  
 Okay, this astronomer-he's an astrophysicist, actually-and he is one of just impeccable credentials. He has taught at more than one of the top ten universities in the United States in the areas of physics, astrophysics, and astronomy. Now, his specialty is in planetary science, which is the formation and the life of planets and planet-like material, of which comets is included in that. So, he has the ideal specialty for an expert involved in this kind of discovery.
