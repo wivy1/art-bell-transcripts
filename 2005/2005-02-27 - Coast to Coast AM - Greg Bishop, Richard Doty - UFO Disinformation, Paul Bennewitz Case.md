@@ -926,7 +926,7 @@ Okay. Do you want to give his name?
 I think I'll let him give his name.
 
 [00:51:55] Art Bell:  
-You're going to let him do it.
+You're going to let him do it. All right.
 
 [00:51:55] Greg Bishop:  
 Yeah, I believe he said it was all right to give his name, but I'll just let him do it because I want to make absolutely sure that's what he wants to do because he hasn't talked anywhere to anyone publicly.
@@ -1970,7 +1970,7 @@ Ah, they also did this. You mean an actual implication that a real elected offic
 Well, I don't. You know, I don't know. That's too. That was way above my pay grade. I don't know that.
 
 [01:59:35] Greg Bishop:  
-They have a lot of people around them, and so that that kind of shapes the policy. I think the cabinet, the appointments for that administration, etc.
+They have a lot of people around them, and so that kind of shapes the policy, I think. The cabinet, the appointments for that administration, etc.
 
 [01:59:44] Art Bell:  
 But at some point, you're saying, Richard, at least they were preparing the public for the big story.
@@ -2558,7 +2558,7 @@ I was just wondering what you thought of Doctor Greer and the Disclosure Project
 Yeah, there's a good question. Excellent question.
 
 [02:37:12] Richard Doty:  
-Absolutely, I hope. I hope and pray. I've spoken to a couple representatives from Pennsylvania. Actually, Senator Specter a little while back and about it because he's a former OSI agent and he wasn't. He was non-committal, but he, you know, he thought that something should push forth. I agree that I support Dr. Greer's efforts.
+Absolutely, I hope. I hope and pray. I've spoken to a couple representatives from Pennsylvania. Actually, Senator Specter a little while back and about it because he's a former OSI agent and he wasn't. He was non-committal, but he, you know, he thought that something should push it forth. I agree that I support Dr. Greer's efforts.
 
 [02:37:43] Art Bell:  
 Okay. East of the Rockies, you're on the air with the group.
