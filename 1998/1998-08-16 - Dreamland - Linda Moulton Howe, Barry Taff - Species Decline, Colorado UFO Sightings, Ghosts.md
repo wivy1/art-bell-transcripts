@@ -680,7 +680,7 @@ That it's the product of a living human psyche. That, but we occasionally get th
 Okay, let's take those ninety percent and throw them away, and talk about the ten percent. In your opinion, if you document those ten percent, how conclusive is the evidence?
 
 [01:19:12] Barry Taff:  
-Well, give an example. One of the most, in my thirty years of work, the most spectacular case, bar none, what I call the Mount Everest of my cases, took place in 1976 in the Hollywood Hills. We call it the Hollymont case, and this is in chapter one in my book. And what makes this case unique is that no one was living in the house while I was investigated initially. That no pubescent adolescent children, no emotionally troubled or disturbed adults, and that we found a body buried under the house. 1922.
+Well, I'll give you an example. One of the most, in my thirty years of work, the most spectacular case, bar none, what I call the Mount Everest of my cases, took place in 1976 in the Hollywood Hills. We call it the Hollymont case, and this is in chapter one in my book. And what makes this case unique is that no one was living in the house while I was investigated initially. That no pubescent adolescent children, no emotionally troubled or disturbed adults, and that we found a body buried under the house. 1922.
 
 [01:19:44] Art Bell:  
 You're kind of leaping ahead here in the story. There were no adolescents living in the house. Was there anybody living in the house? Well, what happened?

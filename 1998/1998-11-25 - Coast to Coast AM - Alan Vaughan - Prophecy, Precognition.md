@@ -787,7 +787,7 @@ Well, Gordon-Michael, one of the more interesting people that I've interviewed o
 Yeah, well, I think he's correct in that. Of course, people perceive these images somewhat differently. I sometimes will see pictures in my mind. Sometimes I'll hear things like when I five years ago when I was somebody asked me about Russia and what's going to happen leader of Russia, and I saw that a picture of a riot. But I heard, oh, it's going to be in October. There's going to be, there're going to be riots, and that's in fact what happened. And then the name Yevgeny came to me, and I had studied Russian years ago, so as such an uncommon name, I knew that's got to be right. And he's going to be taking over for Yeltsin, and now this has happened.
 
 [00:59:05] Art Bell:  
-Doesn't seem like Yeltsin has very long.
+It doesn't seem like Yeltsin has very long to go.
 
 [00:59:07] Alan Vaughan:  
 No, Yeltsin's in the hospital. He hasn't got much long, much longer to go. So with the combination of things, but I often, you know.

@@ -2699,10 +2699,10 @@ All right. You know, I would remind people, you know, what I did. I made a littl
 You did hear that change in weather report? I read you, didn't you?
 
 [03:05:41] Neil Slade:  
-Yeah, you know, I wouldn't surprise me if we see something in the next few hours. You just see a cloud appear over this thing, but you know, you got to stick with it for something of that scale. You got to stick with it for. You also have to
+Yeah, you know, I wouldn't surprise me if we see something in the next few hours. You just see a cloud appear over this thing, but you know, you got to stick with it for something of that scale. You've got to stick with it for a while.
 
 [03:05:55] Art Bell:  
-Scientifically verify it. So in other words, if this occurs, if this seemingly works, then we've got to try it again, in a different area under different circumstances.
+You also have to scientifically verify it. So in other words, if this occurs, if this seemingly works, then we've got to try it again, in a different area under different circumstances.
 
 [03:06:05] Neil Slade:  
 Yeah,

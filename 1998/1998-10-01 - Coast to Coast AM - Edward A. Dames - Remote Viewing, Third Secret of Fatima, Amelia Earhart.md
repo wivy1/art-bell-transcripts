@@ -788,7 +788,7 @@ Twenty-four hours a day, anywhere, or you could write us at P.O. Box 3762, Bever
 I would be really hesitant if I could remote view to take on a project that has been said to be such a terrible thing by Father Malachi Martin. I mean, he doesn't take this lightly at all. He-
 
 [00:58:31] Edward A. Dames:  
-I did not know that he said that.
+I did not know that he said that, Art.
 
 [00:58:34] Art Bell:  
 He said that. I can't give you the details. He has sworn to secrecy, but he did say, "If you can imagine the worst, the worst you can imagine in your mind, the worst you can conjure in your mind, it's worse than that."
@@ -896,7 +896,7 @@ Uh huh.
 Do you allow for the possibility that you could be off by a year? In other words, astronomers right now are equally divided about whether we are going to have this large event with regard to the Leonid showers in November in '98 or '99.
 
 [01:05:52] Edward A. Dames:  
-I'm aware of that. I allow for that possibility. Yes. But my gut - it begins now. Now, what has come out of this for me is some very serious life changes, and another - and something that I've decided to do that - a project that is the most important project that any remote viewer, anyone who learns technical remote viewing or PSI TECH, can do in my mind. And this is the project that I dedicate to Father Malachi Martin, and that is this: if you look forward in time, the way that along the timetable, the Revelations timetable in the Bible, the most important thing that technical remote viewing can do for generations to come is to identify what the mark of the beast is and who the beast is.
+I'm aware of that. I allow for that possibility. Yes. But my gut feeling is that it begins now. Now, what has come out of this for me is some very serious life changes, and another - and something that I've decided to do that - a project that is the most important project that any remote viewer, anyone who learns technical remote viewing or PSI TECH, can do in my mind. And this is the project that I dedicate to Father Malachi Martin, and that is this: if you look forward in time, the way that along the timetable, the Revelations timetable in the Bible, the most important thing that technical remote viewing can do for generations to come is to identify what the mark of the beast is and who the beast is.
 
 [01:06:57] Art Bell:  
 Oh yes.
