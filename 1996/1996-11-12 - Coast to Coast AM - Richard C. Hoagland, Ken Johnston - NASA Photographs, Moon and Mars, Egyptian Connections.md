@@ -554,7 +554,7 @@ No,
 I'm not sitting here tonight.
 
 [01:08:21] Art Bell:  
-No, not Richard. I'm. I, I, over the years, I have talked to so many people who are so who interpret the Bible so literally that I understand there's a large body of people out there who don't have your ability to accept that.
+No, I'm not, Richard. Over the years, I have talked to so many people who are so who interpret the Bible so literally that I understand there's a large body of people out there who don't have your ability to accept that.
 
 [01:08:42] Art Bell:  
 No,
@@ -1262,7 +1262,7 @@ All right.
 Okay. Thank you. I'm sure you feel fine tonight, Richard, but I'd like to give you a stroke. And I'm sure I don't speak for me. I'd like to make a comment first that I believe that you know Dana's spirit reflects how a lot of friends of mine and myself were pulled in about three years ago to all of this data, and how we all discovered how one data point connects to another. Now, with me, it was you know I went to Stan McDaniel, Horace Crater, Hancock, Erjavec, and I've been working with you know Richard for a little while. And the more one absorbs and follows up and spreads the word about how how all of this data that you know Richard and his colleagues speaks of, we see how it converges, and the more one is pulled into the inevitability and the truth of taking back what's ours, it's just really very profound. And we're in a position to redefine the history of our planet. And all of this knowledge has the capacity to transform all of us in a very positive way, if it's acknowledged. So why should we be afraid? That is a in you know my opinion. There's a fine line between anger and fear.
 
 [02:01:17] Art Bell:  
-Yes there is. Yes there is. And one generally generates the other. Thank you, my friend Richard. Hold tight. We'll be right back. You're listening to the CBC Radio Network. I'm Art Bell. And then we'll go into the stretch run here in just
+Yes there is. Yes there is. And one generally generates the other. Thank you, my friend Richard. Hold tight. We'll be right back. You're listening to the CBC Radio Network. I'm Art Bell. And then we'll go into the stretch run here in just a moment. Stay right there.
 
 [02:01:47] Unknown Speaker 5:  
 Is a friend

@@ -1181,7 +1181,7 @@ Well, I was just wondering, in regards to the pyramids, it seems to me like most
 Okay.
 
 [02:18:08] Robert Morning Sky:  
-Yes, I I with all the respect that's due, I I don't agree that it that most religions start or or end with the pyramid. I think it has played a major role in many of the religions.
+Yes, with all the respect that's due, I don't agree that most religions start or end with the pyramid. I think it has played a major role in many of the religions.
 
 [02:18:22] Art Bell:  
 That's Robert. That's going to have to do. We're at the bottom of the hour once again. It just flies by, doesn't it?
@@ -1211,7 +1211,7 @@ Good morning. I'm from South Dakota, and I'm Native American too.
 All right.
 
 [02:21:10] Caller 14:  
-What I have, many years ago, my grandmother told me a story about the white buffalo.
+What I have, many years ago, my grandmother told me a story about the prophecy of the white buffalo.
 
 [02:21:17] Art Bell:  
 Sir, I can barely hear you.
@@ -1447,7 +1447,7 @@ You bet it is. Open lines coming up. Anything you want to talk about? Fair game.
 Yes, is this Art Bell?
 
 [02:40:02] Art Bell:  
-I know it's Howard Stern.
+No, it's Howard Stern.
 
 [02:40:05] Caller 19:  
 What?
@@ -1465,7 +1465,13 @@ Yes. Oh, there's there's a girl over here taking her clothes off right now.
 Yeah.
 
 [02:40:13] Art Bell:  
-Do you have a question for her? No. Yes, it's Art Bell. What can I do for you?
+Do you have a question for her?
+
+[02:40:15] Caller 19:  
+No.
+
+[02:40:16] Art Bell:  
+Yes, it's Art Bell. What can I do for you?
 
 [02:40:18] Caller 19:  
 I want to ask you about that radio you've been advertising, the one with the that's supposed to be better than the Sony.
@@ -2134,7 +2140,7 @@ Hello, Art Bell. Yes. Well, Mr. Bell, glad to be on the show. Yeah, I was listen
 No, it wasn't.
 
 [03:08:39] Caller 32:  
-No, it wasn't.
+Oh, it wasn't.
 
 [03:08:39] Art Bell:  
 Well, wait a minute. Dreamland was not a replay. Then we did a replay of Al Bielek and Sean Morton.

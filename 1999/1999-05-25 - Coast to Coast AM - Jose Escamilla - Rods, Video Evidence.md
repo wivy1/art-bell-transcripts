@@ -670,7 +670,7 @@ Okay, just with the single camera shots that we have, the largest rod we've seen
 200 feet.
 
 [00:45:35] Jose Escamilla:  
-Yeah, at least, and traveling at higher velocity. Now we're talking about an object that's 200 feet in length, and that on two frames of video at 30 frames per second, about 2,000 feet above the Earth, traveling at such a velocity - that when we've been traveling in thousands of miles per hour, as opposed to hundreds - you know, if you look at the weight and the length ratio, that sucker must have been going real fast.
+Yeah, at least, and traveling at higher velocity. Now we're talking about an object that's 200 feet in length, and that on two frames of video at 30 frames per second, about 2,000 feet above the Earth, traveling at such a velocity - that one would have been traveling in thousands of miles per hour, as opposed to hundreds - you know, if you look at the weight and the length ratio, that sucker must have been going real fast.
 
 [00:45:58] Art Bell:  
 All right, here's another really good question for you, Jose. The person writes, "It is hard to see in the video, but is it possible with good shots to see, virtually see inside rods? Can you actually look through them? Are they semi-transparent? Do you see any structure within them?"

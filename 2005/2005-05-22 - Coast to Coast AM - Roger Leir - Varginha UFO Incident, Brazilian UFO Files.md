@@ -613,7 +613,7 @@ When I think of UFOs in Brazil, I automatically think of Dr. Roger Leir. Matter 
 Good evening, Art.
 
 [00:45:34] Art Bell:  
-Good evening, Doctor. And gee, your latest book, UFO Crash in Brazil, how it resonates with today's breaking news. Now you tell 'em I called you a couple hours, few hours before the show tonight and said, "Oh, look what's breaking in the news," and you said, "Well, that wasn't supposed to be out. That was supposed to be secret," or something, right?
+Good evening, Doctor. And gee, your latest book, UFO Crash in Brazil, how it resonates with today's breaking news. Now you tell 'em I called you a couple hours, a few hours before the show tonight and said, "Whoa, look what's breaking in the news," and you said, "Well, that wasn't supposed to be out. That was supposed to be secret," or something, right?
 
 [00:45:58] Roger Leir:  
 Yeah, that's exactly what I said.

@@ -320,7 +320,7 @@ Oh yeah.
 Yeah. When well, you know, he had a rough experience at the Garden, and I wonder if that translates. I mean, sometimes when you go and you play and you lay down the old stuff and you lay down the new stuff, do you ever get a Garden Party kind of feeling? You know, like they want to hear the old stuff, they don't want to hear the new stuff.
 
 [00:21:35] Mark Farner:  
-Well, I keep enough of it in there, to and because I've got so much music to pull from from all the albums and the people that you know the hardcore fans that come to see me, they like to hear all that three piece stuff that I just you know some obscure song like "People Let's Stop the War." I mean, it's very apropos today.
+Well, I keep enough of it in there, because I've got so much music to pull from all the albums and the people that you know the hardcore fans that come to see me, they like to hear all that three piece stuff that I just you know some obscure song like "People Let's Stop the War." I mean, it's very apropos today.
 
 [00:21:53] Art Bell:  
 It is again, isn't it?
@@ -893,7 +893,7 @@ Oh my goodness.
 They concluded first of all that it was not a military threat to Allied forces in Europe, which was the whole reason the study was established. In the three-year study, they concluded that apparently we have been under some kind of a survey or observation for a very long time by one or more, got this, extraterrestrial civilizations. Now they published this in NATO in '64, Art. I was to learn later that our own government had known this as early as 1950.
 
 [00:55:34] Art Bell:  
-But Robert, you know, even in years later, the U.S. government in the military continues to say, "Whatever these things are, we've concluded that they are not a threat to national security."
+But Robert, you know, even in years, years later, years later, the U.S. government and the military continues to say, "Whatever these things are, we've concluded that they are not a threat to national security."
 
 [00:55:48] Robert O. Dean:  
 That's exactly what the NATO study concluded in '64. They concluded, Art, that if these objects, if this civilization, if this technology were hostile or malevolent, that the game would have been up a long time ago.
@@ -1478,7 +1478,7 @@ Really?
 Yeah.
 
 [01:27:09] Art Bell:  
-Well, a lot of people, of course, don't definitely don't want to believe any of this, and very much hold on to what they believe. And this is true of. I fear, we're at the edge of this war. Take me back to Inman, would you please? You said, Inman was up to his neck in all of this.
+Well, a lot of people, of course, definitely don't want to believe any of this, and very much hold on to what they believe. And this is true of. I fear, we're at the edge of this war. Take me back to Inman, would you please? You said, Inman was up to his neck in all of this.
 
 [01:27:30] Robert O. Dean:  
 Well, Bobby Ray, as you maybe remember, was a. I think he was a director of the National Security Agency.

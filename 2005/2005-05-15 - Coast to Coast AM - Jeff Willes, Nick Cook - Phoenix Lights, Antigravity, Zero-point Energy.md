@@ -367,7 +367,7 @@ You're aware that Nick Cook, who wrote "Hunt for Zero Point," is going to be our
 Really?
 
 [00:29:01] Art Bell:  
-You did not just - you didn't know that? My goodness, man! Right on point.
+You didn't know that? My goodness, man! Right on point.
 
 [00:29:05] Caller 2 (Dave):  
 The symmetry won't quit because there was a moment from last night and tonight, which was the field that you're talking about - the atmosphere - that brought to mind a connection between three shows last year, and this would be two triple crowns. And I'm just going to shoo away my customers so I can give you my full attention tonight. Well, from last year, when you first had Lynne McTaggart on, I was like I said, I was enthralled, and I had to call. I didn't have much to say. Matter of fact, the first time you ever answered the phone, these drunken revelers stumbled into the street in front of me. You answered the phone. I went, I'm flustered, and you said, "Okay," which was about all you could say. Two weeks later, you had on Sheve. I believe the last name's Becker, who was the holographic, not holographic, the lie detector tracings. And about five minutes into the interview, I'm going, "Well, this is the field at work." Later in the show -

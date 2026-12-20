@@ -2723,7 +2723,7 @@ The reason this is such a powerful model and so amazing, and I want everybody in
 Why do you think Arthur C. Clarke is suggesting there may be now large life still on Mars?
 
 [02:04:18] Richard C. Hoagland:  
-It falls out of the model. Get this, okay? If Tom is right, and you know how Tom Van Flandern created the idea of a possible other set of planets out there, Mars's satellite.
+It falls out of the model. Get this, okay? If Tom is right, and you know how Tom Van Flandern created the idea of a possible other set of planets out there, Mars is a satellite?
 
 [02:04:31] Art Bell:  
 Yes.

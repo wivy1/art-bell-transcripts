@@ -1140,7 +1140,7 @@ I got ran over. Oh, hello, Dr. Moody. Hello, Art.
 Yes, sir.
 
 [02:26:06] Caller 14 (J.R.):  
-Yes, Sir. I got ran over when I was six years old by a truck. My boy was chasing me across the street. truck backed up and he caught me and he drugged me. And the first thing that I remember in the hospital was leaving my body. And I don't, I don't know if it was near death or an out of body experience because I was looking down at my body and there was like a bench and I was sitting on this bench in the in my room looking down on my body and it looked like a woman in a habit, you know, like a nun.
+Yes, Sir. I got ran over when I was six years old by a truck. My boy was chasing me across the street. truck backed up and he caught me and he drugged me. And the first thing that I remember in the hospital was leaving my body. And I don't know if it was near-death or an out-of-body experience because I was looking down at my body and there was like a bench and I was sitting on this bench in the in my room looking down on my body and it looked like a woman in a habit, you know, like a nun.
 
 [02:26:50] Art Bell:  
 Yes.

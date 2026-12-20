@@ -620,7 +620,7 @@ Ha ha.
 Now this is really cool because silicon, we now know in the life process is important, and back in '74 when the biochemists put together the message with Carl and Frank,
 
 [00:30:47] Art Bell:  
-Been theories that silicon could be a base for life.
+The theory is that silicon could be a base for life.
 
 [00:30:50] Richard C. Hoagland:  
 Well, that's another. But if silicon was a base, you wouldn't have a lot of the other stuff that you have. You wouldn't have carbon, for instance. So it's not like it's the silicon life we heard from science fiction.

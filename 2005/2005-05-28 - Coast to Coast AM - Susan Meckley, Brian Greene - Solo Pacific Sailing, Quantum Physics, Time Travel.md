@@ -32,7 +32,7 @@ Well, the swells, the biggest swells I've run into have been those long rolling 
 I'm sure that's right. Wow, that's quite an undertaking for somebody of your age, Susan. Why did you decide to do it? I mean, you had to know you'd be risking your life.
 
 [00:10:37] Susan Meckley (recording):  
-Well, the way I figured, I've done an awful lot of my life, far more than most people ever dream of doing, and most people never get to live their dream. And I don't know what I did correct in my life, but here I am, I'm living my dream, and I don't think it's all that dangerous. There are very few boats out here. You don't see. You hardly ever see anyone. I haven't seen another boat on radar, which is 24 miles for the last four or five days. The boat sails itself. I hooked up Martha. Martha is my wind vane, and Martha has been steering without a complaint all the way from Puerto Vallarta to here. So raise the sails, hook up your wind vane, and lean back.
+Well, the way I figured, I've done an awful lot of my life, far more than most people ever dream of doing, and most people never get to live their dream. And I don't know what I did correct in my life, but here I am, I'm living my dream, and I don't think it's all that dangerous. There are very few boats out here. You hardly ever see anyone. I haven't seen another boat on radar, which is 24 miles for the last four or five days. The boat sails itself. I hooked up Martha. Martha is my wind vane, and Martha has been steering without a complaint all the way from Puerto Vallarta to here. So raise the sails, hook up your wind vane, and lean back.
 
 [00:11:32] Art Bell (recording):  
 All right, W7KFI Maritime Mobile, about 200 miles from Hawaii. This is W6OBB in Pahrump, Nevada. Very good. I'm glad I got a chance to chat with you, and I am recording this. So I guess you're looking forward to a shower and a good meal when you get to the islands, and then your plans are to stay there for some period of time. And then are you going to take off again, or have you rethought that, Susan? Over.
@@ -1014,10 +1014,10 @@ You understand what I'm asking, though, right?
 So the observer is certainly part of the story, but in a manner that we think we understand pretty well.
 
 [01:26:20] Art Bell:  
-But not central to the story. In other words-
+But not central to the story.
 
 [01:26:22] Brian Greene:  
-Not central. In other words, there was a time when people tried to say the observer is absolutely central in quantum physics, and the reason for that was there's this notion that I mentioned before that quantum physics says things evolve probabilistically, but yet when you make a measurement, it's always in one place or another. The electron, it's not sort of 22% over there and 11% over here. When you do a measurement, it's always in one definite position.
+In other words, there was a time when people tried to say the observer is absolutely central in quantum physics, and the reason for that was there's this notion that I mentioned before that quantum physics says things evolve probabilistically, but yet when you make a measurement, it's always in one place or another. The electron, it's not sort of 22% over there and 11% over here. When you do a measurement, it's always in one definite position.
 
 [01:26:48] Art Bell:  
 Got it. All right, hold it right there, Professor. Professor Brian Greene is my guest from the High Desert in the middle of the night, where we talk things just like this all the time. I'm Art Bell. As the old saying goes, touch not that dial.
@@ -1572,7 +1572,7 @@ Yeah.
 We've just backed so far away. I mean, the shuttle is getting old. I guess there's going to be a replacement, but I don't see it yet. And I don't know. It's like we've stalled in so many areas.
 
 [02:21:40] Brian Greene:  
-Yeah, I agree. And part of what I hope you know through you know the books I've written and the TV shows that I've done, if in some way I can contribute to the enthusiasm for discovery and the enthusiasm for science, maybe there can be a bit of a public upswelling of support for putting our resources back into fundamental research.
+Yeah, I agree. And part of what I hope, you know, through the books I've written and the TV shows that I've done, if in some way I can contribute to the enthusiasm for discovery and the enthusiasm for science, maybe there can be a bit of a public upswelling of support for putting our resources back into fundamental research.
 
 [02:21:59] Art Bell:  
 Well, Professor, it doesn't seem as though today's youth-and I sound like the typical old person complaining-but I don't know; they're just not being as fired up about things technological as they once were, and it's a great concern.

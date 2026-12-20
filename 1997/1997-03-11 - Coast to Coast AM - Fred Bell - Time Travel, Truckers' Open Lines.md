@@ -2467,7 +2467,7 @@ You know, I have a tarantula, and I was kind of disappointed because
 A pet tarantula.
 
 [02:14:58] Caller 17 (Kate):  
-Yeah, it's a Chilean rose. It's really beautiful, tarantula-haired, and she's actually it's a boy. Thought it was a girl, but anyway, it's a boy. And you know how you always want your pets to like have an affection for you and everything.
+Yeah, it's a Chilean rose. It's really beautiful. It's a rose-haired, and actually it's a boy. I thought it was a girl, but anyway, it's a boy. And you know how you always want your pets to like have an affection for you and everything.
 
 [02:15:10] Art Bell:  
 Does it? How does a? Excuse me. How does a tarantula express affection?
@@ -2551,10 +2551,10 @@ Yeah, this video network and stuff. I'll be turning my car radio down. Coming up
 Eleven. Call the Wild Card Lines area 702-727-1295.
 
 [02:21:09] Caller 18:  
-Just one question I want to
+Just one question I want to ask.
 
 [02:21:11] Art Bell:  
-Ask. Yes.
+Yes.
 
 [02:21:12] Caller 18:  
 Are you going to be having any guests on pretty soon?

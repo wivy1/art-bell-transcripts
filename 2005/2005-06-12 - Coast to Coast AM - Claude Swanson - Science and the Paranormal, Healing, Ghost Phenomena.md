@@ -1024,7 +1024,7 @@ Yeah, yeah.
 Let me ask you a couple things. Do you firmly believe in this expanding new field of consciousness? Do you believe, for example, that we can affect plants and animals and even human behavior with directed willpower, conscious, you know, directing something to happen that many mind, one mind or many minds can do that?
 
 [01:05:00] Claude Swanson:  
-Right. Well, my book, The Synchronized Universe. Most of the book is about the evidence for exactly that. It's about the twelve chapters, each of which goes into a specific phenomenon. The first one's remote viewing, then one on ESP, one on PK. Fourth one is the Backster effect, which is about plant communication and cell-to-cell communication. And absolutely, you know, when Cleve Backster hooked his first plant up to a lie detector, a polygraph, and he gave it a drink of water, and he was watching how the trace was behaving. And then he thought, "What would happen if I burned one of its leaves?" And the moment he formed that thought in his mind, the trace went crazy.
+Right. Well, my book, The Synchronized Universe. Most of the book is about the evidence for exactly that. There's about the 12 chapters, each of which goes into a specific phenomenon. The first one's remote viewing, then one on ESP, one on PK. Fourth one is the Backster effect, which is about plant communication and cell-to-cell communication. And absolutely, you know, when Cleve Backster hooked his first plant up to a lie detector, a polygraph, and he gave it a drink of water, and he was watching how the trace was behaving. And then he thought, "What would happen if I burned one of its leaves?" And the moment he formed that thought in his mind, the trace went crazy.
 
 [01:05:41] Art Bell:  
 Yes.
@@ -2134,7 +2134,7 @@ Of course.
 Of course. So I wonder.
 
 [02:19:51] Claude Swanson:  
-What I was going to say is that my understanding is that they used to do a lot more of these public demonstrations, and they've kind of gone behind the scenes now because of legal problems. But -
+What I was going to say is that my understanding is that they used to do a lot more of these sort of public demonstrations, and they've kind of gone behind the scenes now because of legal problems. But -
 
 [02:20:03] Art Bell:  
 I can bet. Yeah, I'm sure.

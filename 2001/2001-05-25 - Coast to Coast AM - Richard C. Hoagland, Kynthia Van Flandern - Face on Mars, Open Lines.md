@@ -154,6 +154,9 @@ I agree.
 [00:17:30] Kynthia:  
 On the cliff side, it's smooth with striations, horizontal striations. That's how the wind is moving across.
 
+[00:17:38] Art Bell:  
+I'll buy that.
+
 [00:17:38] Richard C. Hoagland:  
 That's mass wasting.
 

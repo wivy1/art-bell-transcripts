@@ -640,10 +640,10 @@ No, I did not. And of course, it was very brief. And by the time I really, what 
 All right. Again, you received that call when on Sunday
 
 [00:40:43] Guy Kirkwood:  
-Night about
+Sunday night, about ten thirty.
 
 [00:40:44] Art Bell:  
-Ten thirty. Sunday night. All right. I didn't air the business with David Oates until last night. Were you aware? I guess you you know David Oates.
+Sunday night. All right. I didn't air the business with David Oates until last night. Were you aware? I guess you you know David Oates.
 
 [00:40:54] Guy Kirkwood:  
 Yes, I do know. I've known David since he lived in Dallas some few years ago.
@@ -895,10 +895,10 @@ Well, I'm aware of some of the people that were planning to to do this, and they
 Well, look, I don't for one second blame Guy Kirkwood. If somebody tells you your house is going up in flames, if you go back there and somebody else's house just did, I don't think I would have gone to Washington under those circumstances either.
 
 [01:00:29] Whitley Strieber:  
-Of course not. And I think that Kirkwood was extremely courageous to come on the
+Of course not. And I think that Kirkwood was extremely courageous to come on the air.
 
 [01:00:33] Art Bell:  
-Air. Well, right. I told him earlier I thought it was his best. You know, being public-it's
+Well, right. I told him earlier I thought it was his best. You know, being public-it's
 
 [01:00:39] Whitley Strieber:  
 A very good defense against people people who are obviously vulnerable in this way.

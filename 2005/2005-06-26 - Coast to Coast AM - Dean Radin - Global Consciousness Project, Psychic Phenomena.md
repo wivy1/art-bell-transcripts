@@ -1631,7 +1631,7 @@ I talked about that, I think, last time I was on. So then I looked at another ga
 Well, Coast to Coast, we're experts at crashing websites. Let's see how we can do with `gotpsi.org`. That's where the games are now. These games test psi ability. Various games up there that test psi ability, and again, they're at `gotpsi.org`. G-O-T-P-S-I dot org. Very easy. Now, Dean, I may have brushed on this some years ago with you, but do you individually track results? Do you have gongs and sirens go off if some sort of savant gets on the page and knocks them down one after the other?
 
 [01:53:20] Dean Radin:  
-Well, we do track. I don't. I wouldn't say we have gongs and sirens.
+Well, we do track. I wouldn't say we have gongs and sirens.
 
 [01:53:25] Art Bell:  
 Well, I'm dramatic, you know.

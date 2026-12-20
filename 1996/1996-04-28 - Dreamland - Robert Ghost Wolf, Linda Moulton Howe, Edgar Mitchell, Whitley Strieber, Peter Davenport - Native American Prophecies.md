@@ -340,7 +340,7 @@ So, so people again are are releasing their their frustration to through through
 A warrior society.
 
 [00:39:01] Robert Ghost Wolf:  
-Yes, we basically have a warrior society, which is alien to the Earth. This is not the way things are here in a natural state. If you you follow the Native American way or read it to any degree, you'll understand that number one, everything was a matrarchy and not a patriarchy. Everything came through the mother. Everything and the family was held together by the mother. The Iroquois people based their whole cultural understanding and their whole history and the teachings of their prophet, the Canawida, based on on the family fire, and it all comes from the feminine. And we're living in a world where the feminine and the male are of balance.
+Yes, we basically have a warrior society, which is alien to the Earth. This is not the way things are here in a natural state. If you you follow the Native American way or read it to any degree, you'll understand that number one, everything was a matriarchy and not a patriarchy. Everything came through the mother. Everything and the family was held together by the mother. The Iroquois people based their whole cultural understanding and their whole history and the teachings of their prophet, Deganawida, based on the family fire, and it all comes from the feminine. And we're living in a world where the feminine and the male are totally out of balance.
 
 [00:39:47] Art Bell:  
 Do you view, as many Native Americans do, the Earth to be a living organism?
@@ -548,7 +548,7 @@ Many of the galactic beings have technology that's beyond our comprehension. We'
 Do you know the manner of that revelation?
 
 [01:02:46] Robert Ghost Wolf:  
-The revelation will come through a an actual appearance and a worldwide disclosure by the global government that we are in fact involved with extraterrestrials and have this because basically the agreements that they got into with the world governments back in 1953, when Eisenhower went out there, and we made that wonderful movie Close Encounters about it, but it was very coded. Is is that basically their contracts are up in 1997, and they have to turn over their part of the contract, which unfortunately was us.
+The revelation will come through a an actual appearance and a worldwide disclosure by the global government that we are in fact involved with extraterrestrials and have been. They have to do this because basically the agreements that they got into with the world governments back in 1953, when Eisenhower went out there, and we made that wonderful movie Close Encounters about it, but it was very coded. Is is that basically their contracts are up in 1997, and they have to turn over their part of the contract, which unfortunately was us.
 
 [01:03:27] Art Bell:  
 Yeah, excuse me. Let's roll over that one one more time. Their part of the contract to them is us.

@@ -1713,13 +1713,13 @@ I got. I gotta go. I gotta go. I'm sorry. I gotta go.
 See you later. Yes, yes, indeed. Well, it's Friday night, and I asked for it. Right. The one thing I haven't heard yet is, I hate Art Bell. I've got the weird addiction line. These, this one line carries all these things. Weird addiction line. I hate Art Bell. Soulless people. Somebody snuck in under that one. And shape shifters. And we just had our first shape shifter. If you are any of those things or want to talk about them, it is area code 575-208-7787 575-208-7787. I was going to ask him about fire hydrants, but I thought, "Nah, that's rude." Right? First time caller line. You are on the air.
 
 [01:27:59] Caller 17:  
-Cool.
+Who?
 
 [01:28:01] Art Bell:  
 You.
 
 [01:28:02] Caller 17:  
-Me,
+Me?
 
 [01:28:03] Art Bell:  
 You.
@@ -1752,7 +1752,13 @@ Really?
 Yeah, on all the telegraph gear and all and the radar and you know anything electronic on the ship on the bridge. And it wound up being.
 
 [01:29:32] Art Bell:  
-Oh! You're starting to break up on us. No, now you're really breaking up on us.
+Oh! You're starting to break up on us.
+
+[01:29:34] Caller 17:  
+Oh, I'm breaking up on you.
+
+[01:29:36] Art Bell:  
+No, now you're really breaking up on us.
 
 [01:29:38] Caller 17:  
 I'm breaking up on you. Oh goodness.

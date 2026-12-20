@@ -2237,10 +2237,10 @@ Well, there's a lot of people in NASA that are apparently in denial.
 I would agree with that.
 
 [03:16:40] David John Oates:  
-I would totally agree. And I thought, you, the end result of denial is intense anger when you get confronted with the
+I would totally agree. And I thought, you, the end result of denial is intense anger when you get confronted with the truth.
 
 [03:16:49] Art Bell:  
-Truth. Yeah, and so my word to you, David, is get ready because there are going to be some angry people.
+Yeah, and so my word to you, David, is get ready because there are going to be some angry people.
 
 [03:16:55] David John Oates:  
 I know. I've already taken
