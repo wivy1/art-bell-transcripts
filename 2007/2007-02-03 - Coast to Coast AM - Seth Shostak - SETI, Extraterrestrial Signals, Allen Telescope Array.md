@@ -42,7 +42,7 @@ Okay. Yeah. Okay. Well, I found out recently that I have the same birthday as he
 And that mean. And what does all that mean?
 
 [00:15:56] Caller 1 (David):  
-Well, that's what I'm getting into right now. I was talking to somebody that knows a little bit more than I do about the whole subject of astrology and zodiacs and things like that. And there she was explaining to me that Pisces is the twelve zodiac, which I didn't know exactly how that worked. But she said that when you're a Pisces, you have been each zodiac through one life already, and I want to know what you know about that. I've been looking on the internet, I just can't seem to find what I'm looking for, and
+Well, that's what I'm getting into right now. I was talking to somebody that knows a little bit more than I do about the whole subject of astrology and zodiacs and things like that. And there she was explaining to me that Pisces is the 12th zodiac, which I didn't know exactly how that worked. But she said that when you're a Pisces, you have been each zodiac through one life already, and I want to know what you know about that. I've been looking on the internet, I just can't seem to find what I'm looking for, and
 
 [00:16:23] Art Bell:  
 I'm not clear. I'm not clear on what you're looking for.

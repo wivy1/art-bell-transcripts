@@ -1850,7 +1850,7 @@ I said, "Well, my in my last experience, I said I've never described the entitie
 Okay, if they're not here to save the planet, then what are they here for?
 
 [01:57:58] Derrel Sims:  
-These entities are here. The second tier and higher are the one that make those decisions about what is to be done. And I think that based on what we're seeing, that the generational effects, how they seem to followed us for who knows for how many generations, but-
+These entities are here. The second tier and higher are the ones that make those decisions about what is to be done. And I think that based on what we're seeing, that the generational effects, how they seem to followed us for who knows for how many generations, but-
 
 [01:58:18] Art Bell:  
 The answer to the question- The answer to the question is-

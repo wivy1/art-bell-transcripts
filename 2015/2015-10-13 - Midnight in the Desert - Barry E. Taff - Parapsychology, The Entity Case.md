@@ -63,7 +63,7 @@ And so you know, I went. Oh my God, this is ridiculous. So you know, we all got 
 Yeah.
 
 [00:12:44] Barry E. Taff:  
-I guess. And the end of that, it's dealing with these people is very odd because they're not like normal people. Their whole mentality is different. They're more paranoid. They're more reclusive. They're more, little more angry, a little more bitter. A lot of them see what I've done. They don't like their jobs because it turns them into sort of machines that are there to do one thing only, and that's it. And but it's been a long time since I've dealt with them, and I don't miss them.
+I guess. And the end of that, it's dealing with these people is very odd because they're not like normal people. Their whole mentality is different. They're more paranoid. They're more reclusive. They're a little more angry, a little more bitter. A lot of them see what I've done. They don't like their jobs because it turns them into sort of machines that are there to do one thing only, and that's it. And but it's been a long time since I've dealt with them, and I don't miss them.
 
 [00:13:13] Art Bell:  
 I totally get that the machine part. I don't know how people can do jobs like that. Honest to God, whether it's sitting in a factory and you know stamping the same thing again and again and again, or whatever it is, I just really can't imagine it. All right, so you've been in this field a long, long time now, and I do wonder how a person clinically sets about to study the paranormal.

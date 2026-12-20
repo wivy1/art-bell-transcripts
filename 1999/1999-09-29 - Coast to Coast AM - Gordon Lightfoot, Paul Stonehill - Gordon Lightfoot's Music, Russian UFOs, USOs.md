@@ -1200,10 +1200,10 @@ My sweet Lord, indeed. Good morning, everybody. Paul Stonehill is here. He's an 
 Well, it's quite possible. I think it's quite possible. And whatever the government know, you know, whatever information they drill out, I think hundreds more is being kept away from us. And they just don't trust us.
 
 [01:58:18] Art Bell:  
-They don't.
+They don't trust us.
 
 [01:58:18] Paul Stonehill:  
-They don't trust us. But we have to trust them.
+But we have to trust them.
 
 [01:58:20] Art Bell:  
 Well, you know, I don't know about you. I don't trust them as far as I can throw them. Right, first time caller line. You're on the air with Paul Stonehill. Where are you, please?

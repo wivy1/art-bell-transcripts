@@ -463,13 +463,13 @@ Yeah, it's not a very big one, but I was listening earlier on two meters, and I 
 Yes.
 
 [01:06:02] Gordon-Michael Scallion:  
-And the highest number never reached 200. And all of a sudden, bingo! In June, it
+And the highest number never reached 200. And all of a sudden, bingo! In June, it hits 340.
 
 [01:06:11] Art Bell:  
-Hits
+It did indeed.
 
 [01:06:11] Gordon-Michael Scallion:  
-340\. It did indeed. And then again in November, it punched over the 340 mark again.
+And then again in November, it punched over the 340 mark again.
 
 [01:06:17] Art Bell:  
 And it's still climbing.
@@ -1124,13 +1124,16 @@ Happy New Year from New York, Art.
 Oh, how's it going there?
 
 [02:21:02] Caller 3 (John):  
-Things are going fine. All essential services up and running. I'm calling from Yonkers, which is about 15 miles north of Times Square. We saw the fireworks go up. It was very spectacular. Oh, it really?
+Things are going fine. All essential services up and running. I'm calling from Yonkers, which is about 15 miles north of Times Square. We saw the fireworks go up. It was very spectacular.
 
-[02:21:12] Caller 3 (John):  
-Well, I saw it too.
+[02:21:12] Art Bell:  
+Oh, it really was. Well, I saw it too.
 
-[02:21:13] Caller 3 (John):  
-Oh, it was gorgeous. I'm listening to you, of course, on 77 WABC. You may be interested to know that Curtis Sliwa broke in on you twice.
+[02:21:13] Art Bell:  
+Oh, it was gorgeous.
+
+[02:21:14] Caller 3 (John):  
+I'm listening to you, of course, on 77 WABC. You may be interested to know that Curtis Sliwa broke in on you twice.
 
 [02:21:20] Art Bell:  
 Oh, no surprise there.

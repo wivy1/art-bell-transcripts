@@ -1655,7 +1655,7 @@ The CIA will do that. They'll use it. What did happen? They'll use a cutout, som
 Wildcard line, you're on the air with Major Ed Dames.
 
 [01:54:51] Caller 16:  
-Hey, good morning. I tell you, I really enjoy your show. Your show really helps me through the night working. Now, Major, so I have a question, and hopefully I can I have a comment after you give me your answer. I am calling from New Orleans, so you can imagine being a victim of Katrina and everything we've been through. Early, I was listening, and there was some mention of you know if possible you can help for this hurricane season. Could you give me your answer? How you know some encouragement would really help. So if you can tell me, I'd like you to give me that answer, and I'd really have a comment afterwards.
+Hey, good morning. I tell you, I really enjoy your show. Your show really helps me through the night working. Now, Major, so I have a question, and hopefully I can I have a comment after you give me your answer. I am calling from New Orleans, so you can imagine being a victim of Katrina and everything we've been through. Earlier, I was listening, and there was some mention of you know if possible you can help for this hurricane season. Could you give me your answer? How you know some encouragement would really help. So if you can tell me, I'd like you to give me that answer, and I'd really have a comment afterwards.
 
 [01:55:31] Edward A. Dames:  
 Okay, the answer is, per Art's suggestion, is where will the where will hurricane actually hit landfall? Where will the landfall be? And that is something that I and my team can now do quite accurately.
