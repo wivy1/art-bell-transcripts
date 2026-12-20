@@ -152,7 +152,7 @@ So, but Voyager 2, of course, didn't have anything tethered; it was all by itsel
 [00:11:15] Richard C. Hoagland:  
 Exactly. If you look at the numbers, the physical effects on an object in space are proportional to a quantity we call angular momentum. If I'm a little spacecraft flying by a massive, rapidly spinning planet like Saturn, or I'm a big spacecraft, 12 miles wide, you know, because that's really the size spacecraft that NASA created the other night. Yes. Yes. And I'm moving at 17,000 miles an hour around a relatively tiny planet like the Earth, spinning much slower than Saturn. If you look at the numbers, the effects can be almost the same. And NASA, nobody has a clue as to what's going on.
 
-Now, there's all kinds of other little wonderful data points that I will get to, you know, later in our discussion. The bottom line is that you know if you don't learn the lessons of history, you are doomed to repeat them.
+Now, there's all kinds of other little wonderful data points that I will get through later in our discussion. The bottom line is that you know if you don't learn the lessons of history, you are doomed to repeat them.
 
 [00:12:04] Art Bell:  
 Well, how close did they come up there to a disaster?
@@ -236,7 +236,7 @@ Now, basic celestial mechanics: the closer you are to the Earth, the faster you'
 Yeah, a spacecraft that's 22,300 just stays stationary with respect to the Earth.
 
 [00:15:13] Richard C. Hoagland:  
-That's right. Now, one of those three examples we've just named. One is Sputnik, 1957, or the shuttle, which is just above the atmosphere,
+That's right. Now, what are those three examples we've just named? One is Sputnik, 1957, or the shuttle, which is just above the atmosphere,
 
 [00:15:20] Art Bell:  
 Or the NOAA satellite.

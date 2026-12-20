@@ -60,7 +60,7 @@ What? What do you mean? She lived with you as a ghost?
 Yes. Yes.
 
 [00:15:34] Art Bell:  
-Did I know? How did you know she was there? Did you see her, hear her, feel her? How did you know?
+Now, how did you know she was there? Did you see her, hear her, feel her? How did you know?
 
 [00:15:39] Caller 1 (Orisha):  
 I felt her.
@@ -1286,7 +1286,7 @@ That really scared me.
 [01:25:46] Art Bell:  
 Thank you very much. I can imagine it would. I mean, you're set up for that. Your arm's hanging out. That's actually kind of funny. I appreciate the story, sir. What we're telling are true, real ghost stories for the most part. That was an almost ghost story, and I'm sure that the emotion he felt at that moment was very real.
 
-You can get psychologically set up for something like that, which may have happened to him, and certainly may have occurred also to the man who's reading The Exorcist? I mean, there is- cannot be a better setup than that. The Exorcist had to be one of the most frightening movies ever done, and to this day, I believe The Exorcist is one of the most frightening movies ever made. And if you sit down and watch it today, it will scare you as much as it did then. There was something about it that no other ghost film quite ever lived up to, and I'm not sure what it was. I believe it had to do with the church and its involvement. Not exactly sure, but nothing has quite ever lived up to it. The other film that I thought was very frightening was the original Poltergeist. Very well done.
+You can get psychologically set up for something like that, which may have happened to him, and certainly may have occurred also to the man who's reading The Exorcist? I mean, there is- cannot be a better setup than that. The Exorcist had to be one of the most frightening movies ever done, and to this day, I believe The Exorcist is one of the most frightening movies ever made. And if you sit down and watch it today, it will scare you as much as it did then. There was something about it that no other ghost film quite ever lived up to, and I'm not sure what it was. I believe it had to do with the church and its involvement. I'm not exactly sure, but nothing has quite ever lived up to it. The other film that I thought was very frightening was the original Poltergeist. Very well done.
 
 On the toll-free line, you're on the air. Hello.
 
@@ -2407,7 +2407,7 @@ And things, you know, like I said, things continue to disappear. Things we've ne
 Yes.
 
 [02:39:16] Caller 36:  
-And I said, "Yeah, I realize that." And he said, "Well, you do realize that when a group of settlers would stop and camp, there was a group that stopped here, where we are." And I said, "No, I didn't know this." And a renegade band of Indians had come in and massacred the people.
+And I said, "Yeah, I realize that." And they said, "Well, you do realize that when a group of settlers would stop and camp, there was a group that stopped here, where we are." And I said, "No, I didn't know this." And a renegade band of Indians had come in and massacred the people.
 
 [02:39:35] Art Bell:  
 Oh, there we go.
