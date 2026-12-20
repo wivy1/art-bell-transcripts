@@ -617,7 +617,7 @@ Right?
 It's worth an explanation. How do you get from the hard science of space stations and you know high performance aircraft to this?
 
 [00:43:08] Albert Taylor:  
-Well, it wasn't easy because I would say that when I first started letting people know that I was going to write a book regarding these experiences and on the space station, they I had this little phrase that they either they would either run to me or run from me, and that was literally what happened sometimes, Art, is I would walk down the hallways in a different subcontractor, at Johnson Space Center, or whatever, and the people that knew me prior to me revealing this about myself would literally step to the other side of the hallway and walk right past me without looking at me.
+Well, it wasn't easy because I would say that when I first started letting people know that I was going to write a book regarding these experiences and on the space station, I had this little phrase that they would either run to me or run from me, and that was literally what happened sometimes, Art, is I would walk down the hallways in a different subcontractor, at Johnson Space Center, or whatever, and the people that knew me prior to me revealing this about myself would literally step to the other side of the hallway and walk right past me without looking at me.
 
 [00:43:43] Art Bell:  
 Really?

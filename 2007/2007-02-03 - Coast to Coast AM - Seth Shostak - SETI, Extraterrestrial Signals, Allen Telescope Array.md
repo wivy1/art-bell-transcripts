@@ -1223,7 +1223,7 @@ Yeah. So the greys are not an unreasonable example of what they might be like, a
 I don't think that the greys are. You know, I wouldn't argue that the, for example, that the greys don't exist on this planet because they look too much like us. I don't think you can make that argument. I think that if the greys were on this planet, you'd have some good pictures of them.
 
 [01:50:55] Art Bell:  
-Isn't it also reasonable that if we're being watched and not contacted, again we come back to this prime directive. I suppose if we're being watched and not contacted, we might get exactly what we get, and that is occasional photographs that really cannot be explained. Even Blue Book came up with quite a bit, a fairly decent percentage that simply could had no rational explanation. They shook their heads and said, "We don't know."
+Isn't it also reasonable that if we're being watched and not contacted, again we come back to this prime directive. I suppose if we're being watched and not contacted, we might get exactly what we get, and that is occasional photographs that really cannot be explained. Even Blue Book came up with quite a bit, a fairly decent percentage that simply had no rational explanation. They shook their heads and said, "We don't know."
 
 [01:51:27] Seth Shostak:  
 Well, I'm not sure that I agree with that. I really have problems with that because if we're just talking about five years worth of sightings or even ten years, I would say, okay, the fact that these pictures are you know you look at the pictures of the UFO seen over Hawaii recently, or the descriptions of what was seen at O'Hare Airport here in November and so forth.

@@ -581,7 +581,7 @@ Sure, I think what happened in Africa-it was a volcanic lake-is a very special c
 That's right.
 
 [00:44:30] Peter Ward:  
-And it kept releasing volcanic gas, but the warm water on top trapped it down in the bottom, and the colder water on the bottom. But the whole system just overturned. It may have been a big storm, something, an earthquake, something perturbed it, and the cold came to the surface. It's an oceanic overturning, it's called. Now, this mechanism was thought to be what caused the Permian extinction in a paper in 1996, and that's in my book, Under a Green Sky, which is really the one of the really interesting bits of evidence in that book: how that extinction could have happened.
+And it kept releasing volcanic gas, but the warm water on top trapped it down in the bottom, and the colder water on the bottom. But the whole system just overturned. It may have been a big storm, something, an earthquake, something perturbed it, and the cold came to the surface. It's an oceanic overturning, it's called. Now, this mechanism was thought to be what caused the Permian extinction in a paper in 1996, and that's in my book, Under a Green Sky, which is really one of the really interesting bits of evidence in that book: how that extinction could have happened.
 
 [00:45:05] Art Bell:  
 All right, let's begin at the beginning. What are mass extinctions? I think I know, but let's get it nailed down.

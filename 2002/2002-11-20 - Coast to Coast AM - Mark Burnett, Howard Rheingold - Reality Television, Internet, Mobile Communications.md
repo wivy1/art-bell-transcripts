@@ -2015,8 +2015,11 @@ Yes. Well, you know, it's not you. You can have your email read to you, and then
 [02:49:20] Art Bell:  
 So, in a sense, they are one of the main beneficiaries of the information revolution, aren't they? The people who are otherwise handicapped.
 
-[02:49:30] Howard Rheingold:  
-They're one of the main beneficiaries. Assistive technologies are making the world available to people who were locked in their rooms before, or who are locked in their bodies.
+[02:49:30] Art Bell:  
+They're one of the main beneficiaries.
+
+[02:49:32] Howard Rheingold:  
+Assistive technologies are making the world available to people who were locked in their rooms before, or who are locked in their bodies.
 
 [02:49:42] Art Bell:  
 There you are.
