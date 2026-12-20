@@ -1171,10 +1171,8 @@ First time caller line, you're on the air with William Thomas and Art Bell.
 [01:55:20] Art Bell:  
 Hello.
 
-Hello,
-
 [01:55:21] Caller 8:  
-I'm on a cell. I hope you can hear me well. I saw something about Y2K on a news show a couple of days ago. They said that. the midnight after midnight, you should not pick up your telephone because if everybody does that, the phones won't work.
+Hello, I'm on a cell. I hope you can hear me well. I saw something about Y2K on a news show a couple of days ago. They said that. the midnight after midnight, you should not pick up your telephone because if everybody does that, the phones won't work.
 
 [01:55:41] Art Bell:  
 Well, of course that is absolutely correct, and that's good advice for everybody. If everybody did everything at once, obviously turned on their air conditioners all at once, the grid's going to go down. Picked up their telephones all at once, and the phone system is going to go down. None of these utilities are designed to take that kind of load all at once. Period. A wild card line. You're on the air with William Thomas.
