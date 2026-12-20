@@ -1616,7 +1616,10 @@ There's something very interesting. It's interesting you should bring that up be
 Yes.
 
 [02:37:20] Richard C. Hoagland:  
-And if you go read that with a couple of graphics, you will see how impossible it is at face value, unintended, for NIMA to have accomplished what they claim to have done, given only Dr. Malin's published data. There is a backstory here. We are in the process, like we are with Frasier. We haven't dropped the Frasier thing, by the way. There's some new news coming on that. Did you get the tape I sent you?
+And if you go read that with a couple of graphics, you will see how impossible it is at face value, unintended, for NIMA to have accomplished what they claim to have done, given only Dr. Malin's published data. There is a backstory here. We are in the process, like we are with Frasier. We haven't dropped the Frasier thing, by the way. There's some new news coming on that.
+
+[02:37:42] Eugene Mallove:  
+Did you get the tape I sent you?
 
 [02:37:44] Art Bell:  
 Not yet. Not yet. It has not arrived.
