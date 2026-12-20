@@ -1647,7 +1647,7 @@ About four hours later, I'm awakened by someone in my hotel room. The room is co
 It wasn't Al Gore saying Florida's mine, Florida's mine, right?
 
 [01:55:34] Caller 9:  
-I don't think it was. Didn't appear that way. But as I'm trying to, as I see this figure, I turn around and look, and this face appears toward me, comes toward me. It's a female face.
+I don't think it was. It didn't appear that way. But as I'm trying to, as I see this figure, I turn around and look, and this face appears toward me, comes toward me. It's a female face.
 
 [01:55:46] Art Bell:  
 A face.
@@ -2400,7 +2400,7 @@ Describe it, and I would put the books down.
 So was it ever so annoyingly hot that you would intentionally call on whatever this was to get it cold?
 
 [02:37:41] Caller 19 (Deb):  
-That's a good idea. I'll think about that this summer when our electric bill comes in. But, and I would put it down, and then I would go look through the Bible to see what kind of scriptures that said, and then you know it would you know dissipate, and then every time I would go read these books, it would get absolutely so cold, and I just thought I didn't think anything about it. Well, except for cool, you know, I was ignorant. I guess I didn't really think anything about it. I guess after a week I was reading, and I kept feeling like there was something watching me, following me around, and it would just be a really weird presence in the house. My husband was working, the baby would be napping, or he would look at something like he was like a cat tracked something, and he would start crying, and I would think, what is going on? And this would go on, and then I was at the kitchen sink. It's an old house, you know, with the windows, old, deep sinks. I was washing dishes, and I wasn't thinking about anything that I was reading. It was just a very hot, sultry day, and all of a sudden, Art, I felt these very thick, cold, icy fingers touch my shoulders, move up to my neck, wrap around my neck, and gave me a gentle squeeze.
+That's a good idea. I'll think about that this summer when our electric bill comes in. But, and I would put it down, and then I would go look through the Bible to see what kind of scriptures that said, and then you know it would you know dissipate, and then every time I would go read these books, it would get absolutely so cold, and I just thought I didn't think anything about it. Well, except for cool, you know, I was ignorant. I guess I didn't really think anything about it. I guess after a week I was reading, and I kept feeling like there was something watching me, following me around, and it would just be a really weird presence in the house. My husband was working, the baby would be napping, or he would look at something like he was like a cat tracked something, and he would start crying, and I would say, what is going on? And this would go on, and then I was at the kitchen sink. It's an old house, you know, with the windows, old, deep sinks. I was washing dishes, and I wasn't thinking about anything that I was reading. It was just a very hot, sultry day, and all of a sudden, Art, I felt these very thick, cold, icy fingers touch my shoulders, move up to my neck, wrap around my neck, and gave me a gentle squeeze.
 
 [02:39:04] Art Bell:  
 Oh my God!

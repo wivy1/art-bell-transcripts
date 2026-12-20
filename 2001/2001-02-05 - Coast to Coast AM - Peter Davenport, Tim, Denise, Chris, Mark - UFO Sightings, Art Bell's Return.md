@@ -1042,7 +1042,7 @@ How far above you was it?
 And how big was it?
 
 [01:52:25] Chris:  
-When I went out later and we looked, and my impression is to try and make sure that I was, you know, correct, and it was. My estimation is it's about 300 feet wide. It was a big black, perfect triangle, sitting right above our camp. Wasn't hovering. It was just in the air, not moving, dead silent, pitch black. It blocked out the sky above me. I could see the stars around the edges. It's like if you see the outline of a tree against a night sky, you can see it. You know, it's there. You know, no doubt whatsoever.
+When I went out later and we looked, and my impression is to try and make sure that I was, you know, correct, and it was. My estimation is it's about 300 feet wide. It was a big black, perfect triangle, sitting right above our camp. It wasn't hovering. It was just in the air, not moving, dead silent, pitch black. It blocked out the sky above me. I could see the stars around the edges. It's like if you see the outline of a tree against a night sky, you can see it. You know, it's there. You know, no doubt whatsoever.
 
 [01:53:09] Art Bell:  
 I hear you. I saw the same thing. A triangle directly above me. There's, and I don't know how we can impart to the people listening to this, you know, when you've seen it, you've seen it, and there's, believe me, there's no question in your mind about what you have seen. I have experienced this as well, so I can share the feeling with you. I wish we could find words, maybe we can, to tell everybody what it's like to see something that big directly above you.

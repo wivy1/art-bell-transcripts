@@ -1028,7 +1028,7 @@ Yeah.
 How does that go to suggesting, though, that a rod has actual mass?
 
 [01:11:25] Jose Escamilla:  
-Well, the mass of the rod. I mean, you have to figure. You know, if the sunlight can if the shadow can overshadow most of the torso, you know, it's definitely got mass. I mean, we've got footage of them going in the ocean and leave a bubble trail.
+Well, the mass of the rod. I mean, you have to figure. You know, if the sunlight can if the shadow can overshadow most of the torso, you know, it's definitely got mass. I mean, we've got footage of them going in the ocean and they fall in, they leave a bubble trail.
 
 [01:11:40] Art Bell:  
 If it's that big, if it's four feet long, let's say. Mm. This is so so convincing. Then how can we not see it? In other words, how can we not see it with normal vision? Now, I can see them in the manner occasionally that I talked about, but that's sort of a out of the corner of your eye. Did I really see that kind of thing? I know that's what I'm seeing, but what if it's that big? How are our eyes not able to see it, but a camera can?
