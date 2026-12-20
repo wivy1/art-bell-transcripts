@@ -1559,10 +1559,10 @@ The thing about flying around here in town once we get it set up right.
 Well, see, you're advertising it ahead of time. Now you're going to take all the fun out of it.
 
 [02:45:31] Caller 16 (Chris):  
-Oh no, no, no! We're not going to film or anything. I didn't say that.
+Oh no, no, no! We're not going to sell them or anything.
 
 [02:45:34] Art Bell:  
-I mean, you're going to fly a remote control UFO around Fairbanks.
+I didn't say that. I mean, you're going to fly a remote control UFO around Fairbanks.
 
 [02:45:38] Caller 16 (Chris):  
 Yeah.

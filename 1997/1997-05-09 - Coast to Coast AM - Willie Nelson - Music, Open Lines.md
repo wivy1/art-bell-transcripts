@@ -586,10 +586,10 @@ This fax says, I hate people who do this, but I'm reading it anyway. It says, Ar
 How did I beat the IRS? I didn't.
 
 [00:44:54] Art Bell:  
-You pretty much paid him, didn't you?
+You pretty much paid them, didn't you?
 
 [00:44:55] Willie Nelson:  
-Paid him, yeah.
+I paid them, yeah.
 
 [00:44:56] Art Bell:  
 Yeah. So there's your answer, wherever you are out there. Now, ask Willie what is the brand and model of guitar he plays, and when and how did he get the extra hole in the top, and can he give a recommendation for someone who wants to graduate from a cheap guitar to a good one?
