@@ -65,7 +65,7 @@ No, that's not.
 Eleven o'clock at night.
 
 [00:26:50] Art Bell:  
-That's not. That's not strange. Thank you very much. What it is is they've got a manner of propulsion that simply doesn't make noise. In everything we do here on Earth right now, propulsion-wise, makes noise. Takes engines, fuel, rockets, rotors, jet blast, propellers. All the things man does on Earth to move through the air make noise. If it's silent, there's a good bet there. It's not from here. East of the Rockies, you're on the air. Hi.
+That's not. That's not strange. Thank you very much. What it is is they've got a manner of propulsion that simply doesn't make noise. And everything we do here on Earth right now, propulsion-wise, makes noise. Takes engines, fuel, rockets, rotors, jet blast, propellers. All the things man does on Earth to move through the air make noise. If it's silent, there's a good bet there. It's not from here. East of the Rockies, you're on the air. Hi.
 
 [00:27:24] Caller 2:  
 Yes, sir. If they are capable of attaining zero mass, just a light would be an accelerator, and they would be able to hover with just lights or accelerate to extreme speeds with lights and the zero mass.

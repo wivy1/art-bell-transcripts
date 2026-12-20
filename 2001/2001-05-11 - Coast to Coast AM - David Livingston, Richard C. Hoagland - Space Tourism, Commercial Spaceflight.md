@@ -1064,10 +1064,10 @@ Yeah,
 All right, who's not coming off our tax dole, is just, it's totally absurd. The more you look at this, I'm not surprised, David, that your friend stands up at a major conference and says, in essence, there's something weird going on here, because there's something weird going on here. Well, it's not just Hoagland saying it.
 
 [01:43:46] David Livingston:  
-Let me take you a dimension deeper, because the United States has an absolute bona fide history, and precedence of helping industries get started. So when we were doing the transcontinental railroad, we had land grants. When we were trying to get the airline industry off the ground, the Kelly Air Mail Act was passed in 1925, and it subsidized the manufacturing of American airplanes and the airline industry. When the biotech industry was getting started, they rushed to make it possible to have patents on biotech material, and all of a sudden they had value, and that industry had value. When PCs were getting started, DARPA made a huge contract to get that happening. The telecommunications industry, the United States government formed Comsat, which was partially private, partially government. The rest is history. They helped fund the research program for communications and telecommunications with Echo. So,
+Let me take you a dimension deeper, because the United States has an absolute bona fide history, and precedence of helping industries get started. So when we were doing the transcontinental railroad, we had land grants. When we were trying to get the airline industry off the ground, the Kelly Air Mail Act was passed in 1925, and it subsidized the manufacturing of American airplanes and the airline industry. When the biotech industry was getting started, they rushed to make it possible to have patents on biotech material, and all of a sudden they had value, and that industry had value. When PCs were getting started, DARPA made a huge contract to get that happening. The telecommunications industry, the United States government formed Comsat, which was partially private, partially government. The rest is history. They helped fund the research program for communications and telecommunications with Echo.
 
 [01:44:42] Art Bell:  
-David, why are they not doing it with space?
+So, David, why are they not doing it with space?
 
 [01:44:46] David Livingston:  
 Whatever you want to say is as plausible as it can be. I mean, how can you?

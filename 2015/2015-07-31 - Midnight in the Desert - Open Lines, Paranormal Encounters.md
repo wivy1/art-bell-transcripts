@@ -504,7 +504,7 @@ Seasons have changed. Same woman. Same dress. You know, same like nightgown or w
 Now we're talking.
 
 [00:37:07] Caller 3:  
-Long hair. Yeah, that's so. That's what I figured. And she looked directly at my car, and her head followed my car as I drove by her. That's the first time that I real- And as I got home, I realized that's the first time she's ever looked at me.
+Long hair. Yeah, that's so. That's what I figured. And she looked directly at my car, and her head followed my car as I drove by her. That's the first time that I realized. And as I got home, I realized that's the first time she's ever looked at me.
 
 [00:37:23] Art Bell:  
 That's pretty freaky too.

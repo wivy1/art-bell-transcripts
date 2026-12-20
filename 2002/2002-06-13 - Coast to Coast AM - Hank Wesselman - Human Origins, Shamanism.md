@@ -663,10 +663,10 @@ Oh man! You oh oh my! Oh my God! You could convert a man in a flight like that.
 You just don't let him sleep. I mean, you keep hitting him with scientific facts. Well,
 
 [00:44:56] Hank Wesselman:  
-It was an interesting experience. You know, one of the first things I did is I got into my knapsack and I hauled out this big chunk of fossil wood and put it in his hands. And I said, "Now this is a piece of a tree that was around about five and a half million years ago. What do you think of this?" And it's very difficult, you know, when you put the evidence right in somebody's hand for them to say that it doesn't exist. Okay.
+It was an interesting experience. You know, one of the first things I did is I got into my knapsack and I hauled out this big chunk of fossil wood and put it in his hands. And I said, "Now this is a piece of a tree that was around about five and a half million years ago. What do you think of this?" And it's very difficult, you know, when you put the evidence right in somebody's hand for them to say that it doesn't exist.
 
 [00:45:15] Art Bell:  
-Well, let me be him for a second. All right.
+Okay. Well, let me be him for a second. All right.
 
 [00:45:17] Hank Wesselman:  
 Okay.

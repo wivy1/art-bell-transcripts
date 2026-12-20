@@ -337,7 +337,7 @@ Oh gee, what's it been now? I don't know. I'd have to look it up. It's been - it
 Yeah, very, very intriguing man. I saw The Exorcist as a child and scared the hell out of me. And you know, you just go on and you think it's all hocus pocus. But there's something in that man in his interview, very believable.
 
 [00:27:24] Art Bell:  
-Thank you very much. There was no hocus pocus involved in Father Malachi Martin. None at all. Let me see. Father Malachi Martin, born July 23, 1921, ordained August 15 of 1954, and passed away July 27. There you go, of 1999. So, it's been a while. He's an- was an incredible, incredible man, definitely one of a kind. Wildcard line, you're on the air. Hi.
+Thank you very much. There was no hocus pocus involved in Father Malachi Martin. None at all. Let me see. Father Malachi Martin, born July 23, 1921, ordained August 15 of 1954, and passed away July 27. There you go, of 1999. So, it's been a while. He was an incredible, incredible man, definitely one of a kind. Wildcard line, you're on the air. Hi.
 
 [00:27:57] Caller 2 (Dave):  
 Oh, Art.

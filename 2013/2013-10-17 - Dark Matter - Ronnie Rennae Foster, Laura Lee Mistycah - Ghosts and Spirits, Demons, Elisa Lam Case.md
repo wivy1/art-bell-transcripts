@@ -550,7 +550,7 @@ I mean, where else do you get a stone not from this planet? Well, maybe if it fe
 [00:57:37] Ronnie Rennae Foster:  
 That's what it did.
 
-[00:57:38] Art Bell:  
+[00:57:38] Laura Lee Mistycah:  
 No,
 
 [00:57:39] Laura Lee Mistycah:  
