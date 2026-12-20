@@ -100,10 +100,16 @@ Hi, calling from Florida, WOKV 690.
 Yes, ma'am.
 
 [00:23:07] Caller 3:  
-And what I heard last night was feel the beat, feel the beat. That's all I had.
+And what I heard last night was feel the beat, feel the beat. That's all I have.
 
 [00:23:14] Art Bell:  
-That was- All right, thank you very much. Wildcard line, you are on the air. Hi.
+That was it?
+
+[00:23:15] Caller 3:  
+That was it.
+
+[00:23:15] Art Bell:  
+All right, thank you very much. Wildcard line, you are on the air. Hi.
 
 [00:23:19] Caller 4 (Wayne):  
 Oh, hi, Art. This is Wayne. No, I am calling from Honolulu. I was wondering next time you have Richard C. Hoagland on, can you ask him that if he thinks that the submarine experiments in the Pacific Ocean had anything to do with hyperdimensional earth physics? Since the Big Island is at 19.5 degrees.
@@ -1291,7 +1297,13 @@ Three things for Robert. Number one. Wow. That's all I have to say.
 I take it that is a reaction to the photographs.
 
 [02:18:34] Caller 10 (Pat):  
-Yes, it definitely is. It's just funny how we have a conglomerate of different things that are all at one site. And. And well, yeah, you're going to find more than one, I'm sure of it. The second thing is keep up the good work there, Robert. I really really believe that it's going to do some good. Third thing, I have some supposition. You wonder why it would have kangaroos and the such at the in the petroglyphs, and I kind of almost connect this. You said that you've broken Bible code to a certain extent. I'm wondering back in early Old Testament, they discussed the Tower of Babel and how God or thundered all the races and split them apart, basically making sure that all knowledge was kind of those twelve tribes. Yes, was kind of forgot. And it almost makes you wonder whether that could be something that would be tied into this. And I just was wondering your thoughts of how you might want.
+Yes, it definitely is. It's just funny how we have a conglomerate of different things that are all at one site.
+
+[02:18:45] Robert Ghost Wolf:  
+And apparently at another site.
+
+[02:18:47] Caller 10 (Pat):  
+And, well, yeah, you're going to find more than one, I'm sure of it. The second thing is keep up the good work there, Robert. I really really believe that it's going to do some good. Third thing, I have some supposition. You wonder why it would have kangaroos and the such at the in the petroglyphs, and I kind of almost connect this. You said that you've broken Bible code to a certain extent. I'm wondering back in early Old Testament, they discussed the Tower of Babel and how God or thundered all the races and split them apart, basically making sure that all knowledge was kind of those twelve tribes. Yes, was kind of forgot. And it almost makes you wonder whether that could be something that would be tied into this. And I just was wondering your thoughts of how you might want.
 
 [02:19:55] Robert Ghost Wolf:  
 I believe it's entirely possible. The situation here, though, is that kangaroos didn't speak a language, and what we're dealing with is geophysical reality. Kangaroos aren't here. No, they're not. Kangaroos here. How could they possibly? So what we're dealing with is an animal, and if we study some of the animal species throughout history that we have recorded of the species that are in Australia. They have some very unique creatures there that are specific to that area only. So to see that here, plus the didgeridoo, I don't have any record of that being a commonly known Native American instrument. As a matter of fact, I've never heard of it until the past ten years being played in any connection with Native American music. It is not an instrument indigenous to the Turtle Island here.

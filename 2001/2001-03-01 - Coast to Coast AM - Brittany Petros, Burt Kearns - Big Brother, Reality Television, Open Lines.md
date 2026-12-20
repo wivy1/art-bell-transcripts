@@ -13,10 +13,10 @@ From the high desert and the great American Southwest, I bid you all good evenin
 All right, here we go. Who is Brittany Petros? Well, along with ten other people, she, in her case at least, she gave up her job, quit her job, in order to go into the Big Brother house with ten other people. In a big reality TV experiment, it had been done all over Europe, and it was the hottest thing in Europe. And they thought they'd try it here in the U.S. and they did, and Brittany was selected to be one of the ten people who go into this house. She was born in Robbinsdale, Minnesota, on September 4, 1974, and here she is, Brittany. Welcome to the program.
 
 [00:05:32] Brittany Petros:  
-Hi, thank you. Thanks for having me. What an introduction. Wow.
+Hi, thank you. Thanks for having me. What an introduction. Wow. Thank you.
 
 [00:05:36] Art Bell:  
-Well, thank you. Well, we really, as I said, my wife and I fell in love with the show. So, what we want to do, if we can, by the way, the guest I'm going to have on in the next hour turned down the job of producing Big Brother.
+Well, we really, as I said, my wife and I fell in love with the show. So, what we want to do, if we can, by the way, the guest I'm going to have on in the next hour turned down the job of producing Big Brother.
 
 [00:05:48] Brittany Petros:  
 Really?

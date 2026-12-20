@@ -464,10 +464,10 @@ Is there any question in your mind about that, Richard? That my audience did tha
 Not at all. I mean, given the fact that we have our sources at NASA and our sources at ABC and CNN, and literally tens of thousands of faxes, I know, papered Dan Goldin's floor.
 
 [00:54:40] Art Bell:  
-I know. I know. So they took anyway. The bottom line is they took yes for an answer.
+I know. I know. So they took anyway. The bottom line is they took yes for an answer, gave yes for an answer.
 
 [00:54:47] Richard C. Hoagland:  
-Yep. The question is, how serious is the yes? When we come back after the break, I want to read you a story by an old friend of mine, David Perlman, who is the Chronicle science editor for the San Francisco Chronicle. And it is stories like this by a very good science journalist that give me great hesitation to say tonight we're going to get an honest test.
+The question is, how serious is the yes? When we come back after the break, I want to read you a story by an old friend of mine, David Perlman, who is the Chronicle science editor for the San Francisco Chronicle. And it is stories like this by a very good science journalist that give me great hesitation to say tonight we're going to get an honest test.
 
 [00:55:09] Art Bell:  
 Do you have? Do we have in the private sector the ability to examine the photographs they send and determine that they have or have not been doctored? That's one question.
@@ -2174,7 +2174,7 @@ Bring me the guy. Bring me. Do you have any proof?
 Well, I have him.
 
 [03:14:59] Art Bell:  
-You have him.
+You have him. But you don't have him.
 
 [03:14:59] Caller 18 (Hayden):  
 I can't guarantee that he would want to talk on the radio about it.
