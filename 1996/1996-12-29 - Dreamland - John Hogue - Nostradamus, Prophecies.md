@@ -340,10 +340,10 @@ I'm Steve in Ohio.
 All right, Steve, go ahead.
 
 [00:47:07] Caller 2 (Steve):  
-I just wanted to tell them that I'm sitting here in Ohio in the snow belt and it's 60
+I just wanted to tell them that I'm sitting here in Ohio in the snow belt and it's 60 degrees.
 
 [00:47:15] Art Bell:  
-In Ohio.
+60 degrees in Ohio?
 
 [00:47:16] Caller 2 (Steve):  
 Yep, it was sixty degrees yesterday, and it was about fifty-eight today.

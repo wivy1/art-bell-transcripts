@@ -1224,7 +1224,7 @@ So Art, is it really true? You're becoming the medicine man of the airwaves.
 I hope not. We were about to get into something very serious. So, switching from something lovely to something very serious. Ah, would you explain about the images up on the web right now. What they are, what you think they mean, what we're seeing.
 
 [01:40:37] Robert Ghost Wolf:  
-These are NASA photographs taken by SOHO. Let me explain. They're not. They're not taken as stills. These are stills from films, films that SOHO runs. And what we did was take freezes from those films, and catch images in various configurations and positions.
+These are NASA photographs taken by SOHO. Let me explain. They're not taken as stills. These are stills from films, films that SOHO runs. And what we did was take freezes from those films, and catch images in various configurations and positions.
 
 [01:40:56] Art Bell:  
 All right.

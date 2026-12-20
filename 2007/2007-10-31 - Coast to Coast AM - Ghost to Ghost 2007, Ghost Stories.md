@@ -817,7 +817,7 @@ Go home. And I assume you kept going home.
 Yeah,
 
 [01:07:34] Art Bell:  
-That's because EVPs work. Now, what they are, of course, we don't know, but we know they're real. That's why I continue to have my EVP guests on the air because they're real. And if you doubt it, get a recorder. If you've got the cojones for it, take it to a graveyard or somewhere else where there might be spirits about. Do a few hours of recording. Come home, and well, then send me an email or let me know what was said. Fact of the matter is, EVP works. What it really is, we have no way of knowing, but it's not a joke. And those who take the time and trouble to really go out and try it inevitably get something they cannot explain. First time caller line, you're on the air.
+That's because EVPs work. Now, what they are, of course, we don't know, but we know they're real. That's why I continue to have my EVP guests on the air because they're real. And if you doubt it, get a recorder. If you've got the cojones for it, take it to a graveyard or somewhere else where there might be spirits about. Do a few hours of recording. Come home, and well, then send me an email or let me know what was said. The fact of the matter is, EVP works. What it really is, we have no way of knowing, but it's not a joke. And those who take the time and trouble to really go out and try it inevitably get something they cannot explain. First time caller line, you're on the air.
 
 [01:08:22] Caller 17 (Vince):  
 Hi, Art. This is Vince from Wyoming. I got to ghost story for you.

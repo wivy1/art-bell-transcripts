@@ -488,10 +488,10 @@ All right. How did it get there? Well, I mean,
 Aren't you claiming it's unnatural?
 
 [00:54:15] Richard C. Hoagland:  
-At based on what we looked at, four years of data from manned unmanned missions, I would be hard pressed to explain this as anything now but an an unnatural set. Okay, then you've
+At based on what we looked at, four years of data from manned and unmanned missions, I would be hard pressed to explain this as anything now but an unnatural set of explanations.
 
 [00:54:27] Edgar Mitchell:  
-Jumped right into it. Don't gloss it over. If you're having to claim it's unnatural, that opens up an entirely different ballgame of explanation.
+Okay, then you've jumped right into it. Don't gloss it over. If you're having to claim it's unnatural, that opens up an entirely different ballgame of explanation.
 
 [00:54:34] Richard C. Hoagland:  
 Well, no,

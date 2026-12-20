@@ -538,7 +538,7 @@ Huh? I wonder if he was even still alive.
 I don't know. I don't know.
 
 [01:09:56] Art Bell:  
-Apparently not. All right, dear. Thank you very much for the call. Somebody with a little unfinished business. Now, I wonder if that has something to do or a lot to do with time. In other words, was that kind some sort of a ghostly time slip? Somebody who had passed away, who had lived there previously, who had some unfinished business, but to use a phone and make a call and consummate a deal-that's really odd. But you see, it is a very odd world that we live in, isn't it? Very odd indeed. On the fourth wild card line, you're on the air, Michael, from Michigan.
+Apparently not. All right, dear. Thank you very much for the call. Somebody with a little unfinished business. Now, I wonder if that has something to do or a lot to do with time. In other words, was that kind some sort of a ghostly time slip? Somebody who had passed away, who had lived there previously, who had some unfinished business, but to use a phone and to make a call and consummate a deal-that's really odd. But you see, it is a very odd world that we live in, isn't it? Very odd indeed. On the fourth wild card line, you're on the air, Michael, from Michigan.
 
 [01:10:38] Caller 10 (Michael):  
 Good morning, Mr. Bell.

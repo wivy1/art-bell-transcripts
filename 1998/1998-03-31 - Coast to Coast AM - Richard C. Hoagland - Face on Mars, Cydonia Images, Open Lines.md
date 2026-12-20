@@ -2264,7 +2264,7 @@ Yeah, yeah, yeah. Call her, call her, call her. You're absolutely right, Richard
 No, the news release is not a joke. No, I have to know it's for real.
 
 [03:21:27] Richard C. Hoagland:  
-But that's my point. My point is, given the Brookings history, if NASA is really serious about this, they have done no preparation at all of the general public, which concurs means thirty-five of thinking we were going to hide under our beds and tear our sheets limb from limb.
+But that's my point. My point is, given the Brookings history, if NASA is really serious about this, they have done no preparation at all of the general public, which contravenes 35 years of thinking we were going to hide under our beds and tear our sheets limb from limb.
 
 [03:21:49] Art Bell:  
 Ooh, Richard jumping over on the Brookings side.

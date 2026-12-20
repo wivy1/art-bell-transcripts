@@ -1420,7 +1420,13 @@ I didn't see that movie.
 Did you?
 
 [01:44:49] Caller 14:  
-Did you? But you reminded me. I asked approach control if they saw something on the radar that proceeded north at a high rate of speed, and they reported negative. And I have another question for you, Budd. Sure, very quickly. Do you recall back in the fifties and into the sixties, there was the Air Force had an operation called Operation Blue Book. It was supposedly the big government collection of data on UFOs.
+Did you? But you reminded me. I asked approach control if they saw something on the radar that proceeded north at a high rate of speed, and they reported negative. And I have another question for you, Budd.
+
+[01:45:02] Budd Hopkins:  
+Sure, very quickly.
+
+[01:45:04] Caller 14:  
+Do you recall back in the fifties and into the sixties, there was the Air Force had an operation called Operation Blue Book. It was supposedly the big government collection of data on UFOs.
 
 [01:45:16] Budd Hopkins:  
 It was called Project Blue Book, and it was very little actually. It was billed as big, but it was little. But go ahead.

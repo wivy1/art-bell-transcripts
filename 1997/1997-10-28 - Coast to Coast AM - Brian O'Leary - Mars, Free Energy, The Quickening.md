@@ -725,10 +725,10 @@ Huh. Are you ever going to have Richard Hoagland on again?
 Oh yes, I talked to Richard yesterday. And as soon as he's got something new, he's putting something together right now. We'll have him back on, of course.
 
 [01:06:19] Caller 10 (Debbie):  
-No, if he got a ride in the space shuttle, there would probably be a man in black waiting for him in there.
+You know, if he got a ride in the space shuttle, there would probably be a man in black waiting for him in there.
 
 [01:06:24] Art Bell:  
-It probably would. Thank you very much. Men in Black. It's funny, I'm hearing more and more about Men in Black. We've had a few on the air. One night I did a Men in Black line, and by golly, we got Men in Black. I finally saw the movie Men in Black, incidentally, and I thought it was pretty well done. Actually, the effects, of course, were great. The storyline a little fantastic, but all in all, very entertaining. First time caller line, you're on the air. Good morning.
+There probably would. Thank you very much. Men in Black. It's funny, I'm hearing more and more about Men in Black. We've had a few on the air. One night I did a Men in Black line, and by golly, we got Men in Black. I finally saw the movie Men in Black, incidentally, and I thought it was pretty well done. Actually, the effects, of course, were great. The storyline a little fantastic, but all in all, very entertaining. First time caller line, you're on the air. Good morning.
 
 [01:07:07] Caller 11:  
 Hi, Art.

@@ -344,7 +344,7 @@ So they're beginning to switch over now too, and that's why I don't really know 
 And then somehow, in the pursuit of all this, at some point, you ran into Nostradamus.
 
 [00:36:06] Dolores Cannon:  
-No, that's why I wanted to give a little background. It turned out to be a more than a little background.
+Yeah. That's why I wanted to give a little background. It turned out to be more than a little background.
 
 [00:36:11] Art Bell:  
 Oh no, that's quite all right.
