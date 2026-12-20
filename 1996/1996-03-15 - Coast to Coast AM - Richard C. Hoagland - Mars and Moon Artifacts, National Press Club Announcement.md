@@ -1137,10 +1137,10 @@ Did I really?
 Well, because it was the thirty years and all that.
 
 [01:26:39] Art Bell:  
-Oh, I see.
+Oh, I see. Come on, folks.
 
 [01:26:40] Richard C. Hoagland:  
-Come on, folks. That's right. It's a moveable feast, and it is going to be a feast. All right. Let me let me get to the specifics for a second here. But but someone sent in some fax questions. We're getting faxes here as well.
+That's right. It's a moveable feast, and it is going to be a feast. All right. Let me let me get to the specifics for a second here. But but someone sent in some fax questions. We're getting faxes here as well.
 
 [01:26:52] Art Bell:  
 Of course.

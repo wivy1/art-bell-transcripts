@@ -788,10 +788,10 @@ Sure.
 It's almost as though evil, real evil.
 
 [01:16:25] Hal Lindsey:  
-Well, that's a factor too. Yeah, I know what you're driving at. There's an evil, there is an evil spirit about in the land that goes, and you know the society in general is breaking down, and so even if a child comes from a relatively good home, he can be greatly influenced by the general society. So anyway, that's a side note to what I usually think about, but definitely you can see it taking place. All right.
+Well, that's a factor too. Yeah, I know what you're driving at. There's an evil, there is an evil spirit about in the land that goes, and you know the society in general is breaking down, and so even if a child comes from a relatively good home, he can be greatly influenced by the general society. So anyway, that's a side note to what I usually think about, but definitely you can see it taking place.
 
 [01:16:54] Art Bell:  
-Well, I keep up on this kind of news intentionally. Here's a story. It just got to my desk tonight. The headline is: Mysterious Virus Causes Alarm in Greece. Greece's health ministry on Tuesday ordered all schools and universities closed.
+All right. Well, I keep up on this kind of news intentionally. Here's a story. It just got to my desk tonight. The headline is: Mysterious Virus Causes Alarm in Greece. Greece's health ministry on Tuesday ordered all schools and universities closed.
 
 [01:17:09] Hal Lindsey:  
 Yes,

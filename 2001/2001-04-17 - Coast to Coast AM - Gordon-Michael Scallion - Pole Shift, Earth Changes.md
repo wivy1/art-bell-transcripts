@@ -659,10 +659,10 @@ Just like the tectonic plate system, you know, and the fact that the Earth and a
 Well, does cataclysm also equal evolutionary process?
 
 [01:00:05] Gordon-Michael Scallion:  
-I think so. I think it's a changing from one- it's a cycle, so cataclysm would do that.
+I think so. I think it's a changing from one- it's a cycle, so cataclysm would do that, yes.
 
 [01:00:12] Art Bell:  
-Yes, big rock or sun radiation kills dinosaurs, whatever you want to believe, followed by the emergence of mankind. That sort of thing.
+Big rock or sun radiation kills dinosaurs, whatever you want to believe, followed by the emergence of mankind. That sort of thing.
 
 [01:00:21] Gordon-Michael Scallion:  
 Yeah, and the decline of certain species and the birth of new species and new flora. We, you know, we know that animals were very large at some point in our history. We can argue when that was, whether it was millions of years ago or tens of thousands of years ago. But we knew we had animals, and all of a sudden, these animals that were giants became very small. And we also know that somewhere along the line, you know, humankind appeared. And we also had theories that the Earth was a certain age, but every five years, ten years or so, we push that boundary back, and we now say the Earth is older. And we now say that these changes may have happened very quickly.

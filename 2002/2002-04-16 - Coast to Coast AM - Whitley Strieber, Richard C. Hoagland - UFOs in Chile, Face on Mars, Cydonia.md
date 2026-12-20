@@ -3401,10 +3401,10 @@ Dot com. Well, that would be it. That's not an email address.
 No, that is an email.
 
 [03:44:15] Art Bell:  
-No lunar anomalies. Well, is it? Yeah.
+No lunar anomalies. Well, is it?
 
 [03:44:17] Richard C. Hoagland:  
-If you go to `www.lunaranomalies.com`, there's an email.
+Yeah. If you go to `www.lunaranomalies.com`, there's an email.
 
 [03:44:22] Art Bell:  
 Okay. Okay. Okay. See, that's a web address.

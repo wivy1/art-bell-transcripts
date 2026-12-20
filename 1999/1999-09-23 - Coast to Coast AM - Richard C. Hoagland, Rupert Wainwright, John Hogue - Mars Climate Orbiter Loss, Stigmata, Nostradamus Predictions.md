@@ -189,10 +189,10 @@ And now hidden from the honest guys NASA, because the little clique that's been 
 Oh yes.
 
 [00:17:47] Richard C. Hoagland:  
-For the people in the know in NASA, this will stink to high heaven because it just makes no sense. Software is very stupid and follows rules, and the way you find out whether you got a problem is you run the program. Yeah, you run it on the ground in a simulation. Yeah,
+For the people in the know in NASA, this will stink to high heaven because it just makes no sense. Software is very stupid and follows rules, and the way you find out whether you got a problem is you run the program. Yeah, you run it on the ground in a simulation.
 
 [00:18:05] Art Bell:  
-I agree with this. I don't know that I agree with as far as you go, but look, they if they had that kind of little kind, I mean here they're saying essentially, oh well, you know mistakes will happen in the space program, and I think every everybody understands that. But that wasn't their attitude about Cassini that got a damn sight or closer. I think just as close to Earth.
+Yeah, I agree with this. I don't know that I agree with as far as you go, but look, they if they had that kind of little kind, I mean here they're saying essentially, oh well, you know mistakes will happen in the space program, and I think every everybody understands that. But that wasn't their attitude about Cassini that got a damn sight or closer. I think just as close to Earth.
 
 [00:18:31] Richard C. Hoagland:  
 Well, it was about 700 miles miss distance. But remember, if you miss by twelve to fifteen miles, in terms of the Earth, a twelve or fifteen mile miss because of the gravity would have curved you around in a way that you would have totally missed Saturn, and if you had missed on the mid course by twelve or fifteen miles, which was several months back, you would have hit Earth. In other words, this is an error which propagates with time, and if it can happen on such a routine operation as we have done so many times in the past thirty years, this is the same mission profile that was flown by Mars Surveyor a couple of years ago. Same mission profile that's been flown by the Voyagers and by the Vikings and by the Mariners. I mean, this is not a new thing. We're not at the beginning of the learning curve. We're at the end of a generational plus learning curve, and we're doing stupid things. Now, why are we doing stupid things? Because boys, we know more now, and there are certain things that everybody, the rest of us out here paying for it, are not supposed to know.

@@ -1729,10 +1729,10 @@ Believe that there's about 400 years made-up history that they have discovered t
 Figures.
 
 [03:07:40] Richard C. Hoagland:  
-And the question would be, why would you make up four hundred years? And they actually believe it was pulled from the Byzantine Empire. Oh,
+And the question would be, why would you make up four hundred years? And they actually believe it was pulled from the Byzantine Empire.
 
 [03:07:47] Art Bell:  
-I know the answer to that. And they've got to cover up what happened during that four hundred years.
+Oh, I know the answer to that. And they've got to cover up what happened during that four hundred years.
 
 [03:07:51] Richard C. Hoagland:  
 Well, among other things, but also to cover up the fact that the calendar was off by something like four hundred years. Now, how can a calendar be off? If the if timekeeping is arbitrary, it there's no way it could be off. In other words, at some point you start the clock and you just keep rolling, right? Right. Well, but suppose there is a bigger clock. Suppose there is an absolute clock. Suppose there's a fundamental clock like the like the atomic clock at Boulder, to use an analogy.

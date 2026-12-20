@@ -47,10 +47,10 @@ I know. But in the seventies, I got this great inspiration with a machine shop t
 Yeah, I can see it.
 
 [00:04:09] John Hutchison:  
-Just I just went on and on and on, and it seemed that nothing was impossible to achieve. Well,
+Just I just went on and on and on, and it seemed that nothing was impossible to achieve.
 
 [00:04:14] Art Bell:  
-What were you trying to achieve? In other words, what was your goal when you began?
+Well, what were you trying to achieve? In other words, what was your goal when you began?
 
 [00:04:20] John Hutchison:  
 More or less, more or less, basically just having fun. That's basically it. I was just having fun. Yeah,

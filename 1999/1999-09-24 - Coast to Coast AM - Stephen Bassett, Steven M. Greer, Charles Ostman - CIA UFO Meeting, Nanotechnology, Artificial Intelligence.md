@@ -532,10 +532,10 @@ That this is just in the world of autonomous agents in a synthetic environment f
 In other words, it learns.
 
 [01:05:34] Charles Ostman:  
-Yes, precisely so. In fact, at the at UCLA there's actually a department of evolutionary intelligence, and I'm fairly familiar with the folks there. I visit there sometimes. But what I'm hoping to get to now is that it's not just a matter of taking a bunch of Pentiums and hooking them together, making a giant supercomputer, and then can it think? That's not the way it is at all, really. What is happening, though, is that as I was trying to allude to before the break, it's a systems approach, and part of what makes a systems approach possible are and I promise I won't get too complicated here. Well,
+Yes, precisely so. In fact, at the at UCLA there's actually a department of evolutionary intelligence, and I'm fairly familiar with the folks there. I visit there sometimes. But what I'm hoping to get to now is that it's not just a matter of taking a bunch of Pentiums and hooking them together, making a giant supercomputer, and then can it think? That's not the way it is at all, really. What is happening, though, is that as I was trying to allude to before the break, it's a systems approach, and part of what makes a systems approach possible are and I promise I won't get too complicated here.
 
 [01:06:03] Art Bell:  
-You already are. I don't know what you mean by a systems approach.
+Well, you already are. I don't know what you mean by a systems approach.
 
 [01:06:05] Charles Ostman:  
 Well, because if one utilizes different kinds of computational elements that really almost behave like organs, for instance, let me give an example. There's a person by the name of Steve Grand, one of the real practitioners of artificial life as a business, as a deliverable, and he actually produced a product called Creatures. Now it's kind of a fun thing; it's just something for kids to have fun with. But it's actually much more sophisticated than what the average person might realize.

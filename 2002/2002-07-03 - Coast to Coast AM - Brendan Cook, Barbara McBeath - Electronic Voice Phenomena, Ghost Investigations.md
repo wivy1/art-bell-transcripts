@@ -1484,10 +1484,10 @@ Yes, this particular one. They used this prison more as a rehabilitation prison 
 Okay.
 
 [01:34:57] Barbara McBeath:  
-And they never did any executions at this location. One man died, I believe, of natural causes. And you know, when we were talking earlier about the how dismal they sound, One thing to keep in mind: the places that we go are not very happy places. Yeah,
+And they never did any executions at this location. One man died, I believe, of natural causes. And you know, when we were talking earlier about the how dismal they sound, One thing to keep in mind: the places that we go are not very happy places.
 
 [01:35:21] Art Bell:  
-But you go where you find the EVPs.
+Yeah, but you go where you find the EVPs.
 
 [01:35:23] Barbara McBeath:  
 Where the ghost activity takes place.
