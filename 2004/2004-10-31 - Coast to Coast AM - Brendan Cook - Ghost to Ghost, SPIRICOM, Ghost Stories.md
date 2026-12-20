@@ -275,7 +275,7 @@ I've been listening to it, and you know, Art, my dad lost his larynx, and for ab
 And it sounded kind of like that, didn't it?
 
 [01:00:34] Caller 1 (Gene):  
-Exactly like that. And maybe I can probably understand more than the average person can because when my dad first started, hadn't to use it, he was difficult to understand at first,
+Exactly like that. And maybe I can probably understand more than the average person can because when my dad first started to use it, he was difficult to understand at first.
 
 [01:00:45] Art Bell:  
 I think it's a remarkable, incredible demonstration of actual ongoing communication with the dead. I've never heard anything like it.
@@ -1745,7 +1745,7 @@ It seems to be that way, definitely.
 Doesn't it? All right. Thank you very very much for the call. Apparently, you can be skeptical and safe, but if you move and cross over the line into mocking, well, you've been listening, right? Yeah. Wildcard line, you're on the air.
 
 [02:36:23] Caller 25 (Clint):  
-Hello. Hello there. How you doing?
+Hello. Hello there, Art. How are you doing?
 
 [02:36:24] Art Bell:  
 I'm fine. What is your first name?

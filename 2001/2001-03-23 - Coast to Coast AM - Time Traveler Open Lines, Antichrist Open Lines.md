@@ -2191,7 +2191,13 @@ But he never. I never caught the other two. Did he? Did he say what they were?
 Yeah, I caught one of them. It was March 25th of 2001.
 
 [01:44:15] Caller 16 (Steve):  
-Okay, and anything significant. Do you know when that is? The date that the satellite went down.
+Okay, and anything significant?
+
+[01:44:18] Art Bell:  
+Do you know when that is?
+
+[01:44:20] Caller 16 (Steve):  
+The date that the satellite went down?
 
 [01:44:23] Art Bell:  
 No.

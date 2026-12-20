@@ -1337,7 +1337,13 @@ Okay.
 And yeah, I think there's merit. Now, a billion dollars is one power plant.
 
 [01:53:44] Art Bell:  
-Yeah, I know. It's not that much. It's not that much in the overall scheme of things. What? How much would that do?
+Yeah, I know. It's not that much.
+
+[01:53:46] Donald Wulfinghoff:  
+It's not that much.
+
+[01:53:47] Art Bell:  
+In the overall scheme of things. What? How much would that do?
 
 [01:53:50] Donald Wulfinghoff:  
 Well, the Denis Hayes's notion, which I think is perfectly valid, is that what you want to do is to drive down the cost of the photovoltaic or the wind or whatever.

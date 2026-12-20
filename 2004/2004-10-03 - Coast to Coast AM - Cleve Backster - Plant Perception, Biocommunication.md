@@ -1517,13 +1517,13 @@ I know that. I think this ties in a little bit to some of the material that is d
 You betcha.
 
 [01:45:53] Cleve Backster:  
-And I think that I'm more informed of his research than perhaps he was of mine. So I'm not complaining, but he hadn't he didn't show too much insight when it came up.
+And I think that I'm more informed of his research than perhaps he was of mine. So I'm not complaining, but he didn't show too much insight when it came up.
 
 [01:46:05] Art Bell:  
-Well, he should indeed be reading about it. Yes. So
+Well, he should indeed be reading about it. Yes.
 
 [01:46:08] Cleve Backster:  
-I admire his work, though his work, of course, with the dog, you know, the dog going to the door when the owner decided to come home from wherever the owner was.
+So I admire his work, though. His work, of course, with the dog, you know, the dog going to the door when the owner decided to come home from wherever the owner was.
 
 [01:46:17] Art Bell:  
 It's absolutely all connected, Cleve.

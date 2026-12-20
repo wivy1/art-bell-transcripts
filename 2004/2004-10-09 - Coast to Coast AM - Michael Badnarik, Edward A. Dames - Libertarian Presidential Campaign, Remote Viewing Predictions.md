@@ -1294,7 +1294,7 @@ I have to put it into perspective, and again, that's why I wanted to bring up Jo
 Let's. I'm so sorry, John Mack gone.
 
 [01:45:03] Ed Dames:  
-I am greatly saddened by his passing. He and I have not spent enough time together. I had the privilege of speaking with alongside him in Germany a number of years ago, and something he presented had such an impact on me. Not that's not to say that all of his other work. And I encourage your listeners, if you do not, if you're not familiar with Professor Mack's work, that it's.
+I am greatly saddened by his passing. He and I have not spent enough time together. I had the privilege of speaking with alongside him in Germany a number of years ago, and something he presented had such an impact on me. That's not to say that all of his other work. And I encourage your listeners, if you do not, if you're not familiar with Professor Mack's work, that it's.
 
 [01:45:34] Art Bell:  
 Well, I have interviews with Professor Mack that have been on the website since his untimely passing, so people can familiarize themselves with Professor Mack. That will live forever. That's one of the wonderful things, like a book. The audio of this will be available forever. So, people, what was it about his work, Ed, that so hit you, so impressed you?

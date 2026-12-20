@@ -1672,7 +1672,13 @@ I think it's very similar to the appeal that tabloid television had ten, fifteen
 Voyeuristic.
 
 [01:48:19] Burt Kearns:  
-It's voyeuristic. It's our native curiosity, and you're looking at the drama that goes on a daily basis between people. The one show that I am hooked on is a show that I find to be must-see TV. It's a show called Blind Date. Blind Date. It's a syndicated show, and they on every show they just take two people and send them out on a date together. They've never met before, and one of them usually treats you know the other one quite horribly, and there's a little bit of a drama every night in these little 15-minute vignettes of you know what's going to happen on this blind date, and you're watching real people, you know acting you know in their lives.
+It's voyeuristic. It's our native curiosity, and you're looking at the drama that goes on a daily basis between people. The one show that I am hooked on is a show that I find to be must-see TV. It's a show called Blind Date.
+
+[01:48:37] Art Bell:  
+Blind Date?
+
+[01:48:38] Burt Kearns:  
+It's a syndicated show, and they on every show they just take two people and send them out on a date together. They've never met before, and one of them usually treats you know the other one quite horribly, and there's a little bit of a drama every night in these little 15-minute vignettes of you know what's going to happen on this blind date, and you're watching real people, you know acting you know in their lives.
 
 [01:49:02] Art Bell:  
 Well, there's something about it. There's something about it. I mean, we, I don't want to say exactly we plan our lives around Survivor, for example, but that's almost true.

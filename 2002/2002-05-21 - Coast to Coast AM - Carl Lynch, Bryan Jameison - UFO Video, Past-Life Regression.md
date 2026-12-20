@@ -182,7 +182,13 @@ Because this thing is like it takes up normally like 75 megabytes, of you know i
 Of course, yes.
 
 [00:28:27] Carl Lynch:  
-So you know then you're looking at a one megabyte file, so it's quite compressed, right? So it looks a heck of a lot better, you know, and on tape.
+So you know then you're looking at a one megabyte file.
+
+[00:28:30] Art Bell:  
+So it's quite compressed.
+
+[00:28:32] Carl Lynch:  
+Right. So it looks a heck of a lot better, you know, and on tape.
 
 [00:28:37] Art Bell:  
 How has this? I'm curious to have such a incredible sighting. I'm wondering how it has affected you.

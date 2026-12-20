@@ -548,7 +548,13 @@ Yeah, yeah.
 Sounds too much like a dog.
 
 [00:18:53] Caller 4:  
-Or an instant up button. An up button. An instant up button. On backup. You know, at like a high speed.
+Or an instant up button.
+
+[00:18:54] Art Bell:  
+An up button?
+
+[00:18:55] Caller 4:  
+An instant up button. On backup. You know, at like a high speed.
 
 [00:19:02] Art Bell:  
 And you could take a camera with you.

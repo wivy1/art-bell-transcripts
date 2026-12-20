@@ -1814,7 +1814,13 @@ The physicians indicated to me, but sweetheart, you had no brain, and it wasn't 
 You need brain waves and neural activity to have a hallucination.
 
 [01:27:17] Pamela Reynolds:  
-Precisely. Not only that, but when I came back into the body, and it still to this day astounds me, Art, that I'm able to recall this, that it registered and downloaded, and it's such a vivid memory. It's as if it's still happening. And how does that happen? I see that to me is one of those physical answers that I believe is knowable. I think that eventually, through research, we can know absolutely, and that's why I totally support Barrow Institute Foundation because they are the cutting edge research foundation for the brain.
+Precisely. Not only that, but when I came back into the body, and it still to this day astounds me, Art, that I'm able to recall this, that it registered and downloaded, and it's such a vivid memory. It's as if it's still happening. And how does that happen? I see that to me is one of those physical answers that I believe is knowable. I think that eventually, through research...
+
+[01:27:46] Art Bell:  
+We can know?
+
+[01:27:47] Pamela Reynolds:  
+Absolutely, and that's why I totally support Barrow Institute Foundation because they are the cutting edge research foundation for the brain.
 
 [01:27:56] Art Bell:  
 Pun intended, I guess. Pam, I want to tell you about a quick experience I had because it seems parallels something that happened to you. This is the only time it ever happened in my life. I, you know, for years I've interviewed people about out of body experiences and all the rest of it, and it was all very interesting, but nothing had ever happened to me. My wife and I had the opportunity; it was really cool to go to Paris on the Concorde. You know, it was one of those deals where we got to ride along as part of a sort of a radio station thing.

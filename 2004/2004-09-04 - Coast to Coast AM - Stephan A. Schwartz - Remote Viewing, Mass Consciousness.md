@@ -234,7 +234,7 @@ And we're feeling a lot of squalls and bad storms out here. I can only imagine w
 It's going to get a lot worse there before it gets better.
 
 [00:16:56] Caller 6 (Dave):  
-Yeah, I'm surprised there's not really a whole lot of coverage on it. How big this thing is.
+Yeah, I'm surprised there's not really a whole lot of coverage on it, as big as this thing is.
 
 [00:17:02] Art Bell:  
 Oh, there certainly is on the Weather Channel and CNN. They're in just about constant coverage, and from what I could see, CNN has their people in more perilous places at the moment. If I were to judge,
