@@ -764,7 +764,7 @@ Good night.
 [00:42:20] Art Bell:  
 All right, there you have it. What an honor for me. What a privilege for me. You can imagine. I mean, you have a lot of favorite shows, right? What if you were a talk show host and you got to interview the star of your favorite show? Well, that's how it just was for me. It's called Dead Like Me, and it's on Showtime. If you haven't caught it yet, catch it. I'm Art Bell from the High Desert. We'll be right back. We'll see you next time.
 
-[00:44:06] Ross Mitchell:  
+[00:44:06] Ross Mitchell (recording):  
 With Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222 to talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:44:46] Art Bell:  
