@@ -602,7 +602,7 @@ And again, noise is in this case unwanted sound, unwanted energy. You can also p
 That's a good point.
 
 [01:02:11] Bart Kosko:  
-That does help to do that. There's other thing. If you take your windows, there's two ways to go. One is simply to caulk them. Caulking makes a big difference. It helps seal the sound waves coming in and helps damp down those vibrations because those windows almost perfect vibrators.
+That does help to do that. There's other thing. If you take your windows, there's two ways to go. One is simply to caulk them. Caulking makes a big difference. It helps seal the sound waves coming in and helps damp down those vibrations because those windows are almost perfect vibrators.
 
 [01:02:26] Art Bell:  
 Boy, is that a good idea!
@@ -1348,7 +1348,7 @@ Good. I'm a little nervous here, but my question for Dr. Kosko is: If someone wa
 The trouble with time travel is twofold. First, we don't see time travelers around us. That's pretty good evidence. No one's done it in the future. Not conclusive evidence, but it's evidence. The second problem is, to the extent that we see how you would do that through wormholes or other techniques. As I understand it, you've got to, in effect, bend two parts of the universe, just like you take two parts of a piece of paper and make them touch. That takes such tremendous amounts of energy. Just to do it would be hard, but to go back and then undo it would take even more energy. I think highly unlikely.
 
 [02:25:07] Art Bell:  
-There is some indication, Doctor, that consciousness, as being measured by experiments that were going on at Princeton, may eclipse time in a way. I don't know if you followed any of that or not. It's very interesting.
+There is some indication, Doctor, that consciousness, as being measured by experiments that were going on at Princeton, may eclipse time in a way. I don't know if you followed any of that or not, but it's very interesting.
 
 [02:25:26] Bart Kosko:  
 I'm not sure I followed it. Eclipse time?

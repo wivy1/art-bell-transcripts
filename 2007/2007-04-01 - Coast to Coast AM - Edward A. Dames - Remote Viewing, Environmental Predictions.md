@@ -616,7 +616,7 @@ Or to be what we need is habitat. On your first show, ten and a half years ago, 
 If the plankton dies, what's the chain? What happens?
 
 [01:03:00] Edward A. Dames:  
-Produce most of the oxygen that we breathe.
+Plankton produces most of the oxygen that we breathe.
 
 [01:03:05] Art Bell:  
 That really is true, isn't it? People have said trees convert to oxygen, right?

@@ -296,7 +296,7 @@ Could you clear up one thing for me? I would appreciate it. You're an old Air Fo
 That's right.
 
 [00:36:40] Caller 7:  
-And I've listened and loved you for years, but it sure sounds like any time you personally are talking about a UFO, that you're insinuating that it's otherworldly. Well, right or wrong.
+And I've listened and loved you for years, but it sure sounds like any time you personally are talking about a UFO, that you're insinuating that it's otherworldly. Is that right or wrong?
 
 [00:36:55] Art Bell:  
 Well, wrong.

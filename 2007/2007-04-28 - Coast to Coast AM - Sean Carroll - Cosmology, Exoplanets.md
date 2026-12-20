@@ -1113,7 +1113,7 @@ You do?
 Oh yeah.
 
 [02:02:12] Art Bell:  
-And I take it doesn't last.
+And I take it it doesn't last.
 
 [02:02:15] Sean Carroll:  
 No, it generally doesn't last. In fact, that's one of the tricks. So you want to make antimatter, and you want to do things with it. So you want to keep it from touching anything else. If you make an anti-electron and it touches a regular electron, then it annihilates into a very high-energy photon, a very high-energy gamma ray. So you want to trap it and keep it far away from everything else. And we've sort of developed techniques to do that. So we've mentioned before the particle accelerator at CERN in Geneva.
