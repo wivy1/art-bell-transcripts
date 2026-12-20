@@ -2485,7 +2485,13 @@ Run to my parents' room. There's something wrong with Dennis. There's something 
 Right.
 
 [02:05:37] Caller 27 (Jack):  
-Immediately, my father wakes up, and he's a police officer in the town. He grabs his gun and he runs into the room, and there's this thing is on the wall, and it slides through the window, not out the window, through the window. My dad grabs my brother, and he says to my mom, "He's ice cold. He's ice cold, and I don't feel anything." To the hospital. The next morning, he gets back and he tells me that your brother was treated for hypothermia. They're going to keep him overnight. Holy smokes! So I am never without cats. My brother's never without cats. I swear by them. I mean, and I don't know what was shadow people or whatever it was, but that lingers in my mind, Art.
+Immediately, my father wakes up, and he's a police officer in the town. He grabs his gun and he runs into the room, and there's this thing is on the wall, and it slides through the window, not out the window, through the window. My dad grabs my brother, and he says to my mom, "He's ice cold. He's ice cold, and I don't feel anything." To the hospital. The next morning, he gets back and he tells me that your brother was treated for hypothermia. They're going to keep him overnight.
+
+[02:06:10] Art Bell:  
+Holy smokes!
+
+[02:06:12] Caller 27 (Jack):  
+So I am never without cats. My brother's never without cats. I swear by them. I mean, and I don't know what was shadow people or whatever it was, but that lingers in my mind, Art.
 
 [02:06:26] Art Bell:  
 I'll bet that'll be there forever, imprinted on your brain. Breathe well. I'll tell you that. I appreciate the call, sir. Thank you.

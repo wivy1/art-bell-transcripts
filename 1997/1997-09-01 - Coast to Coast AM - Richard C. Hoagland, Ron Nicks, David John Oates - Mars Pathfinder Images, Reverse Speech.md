@@ -1070,7 +1070,7 @@ And he, referring to the Cydonia region of Mars in the face, said that the human
 That's always a possibility, but part of what we want to do tonight. I need other people. We need other people to look at these things, other experts to look at these things to try to get to the point that it isn't just one or two people that see this. Now you're still faced with the fact that it's human beings looking at it, and you know his statement is sort of a blanket statement that says, well, you know, we tend to try to make order out of chaos, and I suppose this is true. But when you have multiple people looking at something without having told them what to look at, and they come up with the same reordering that you do, yes, well, yes, well, that's some indication at least. I would think that perhaps there it may not be as chaotic as you think.
 
 [01:32:15] Art Bell:  
-We've held him on hold long enough. Let's bring Richard on. Richard, welcome to the program.
+All right. I guess we've held him on hold long enough. Let's bring Richard on. Richard, welcome to the program.
 
 [01:32:22] Richard C. Hoagland:  
 Hey, Ron's doing a great job.

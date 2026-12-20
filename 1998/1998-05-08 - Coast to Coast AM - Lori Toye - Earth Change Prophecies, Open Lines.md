@@ -311,7 +311,7 @@ Okay.
 If you can give us a general idea of the changes, if this comes to pass, what will our country look like after the changes?
 
 [00:29:53] Lori Toye:  
-Well, the biggest change, of course, is that California, Nevada, and Utah are all under water, and Arizona's new coastline runs all the way up to Denver, and then parts of Idaho, southern Idaho, are the new boundary for the Pacific Ocean. There's a peninsula of land that comes out. That's where Mount Shasta is. Seattle and Tacoma, and Portland are all under water, and the new coastline in the Pacific Northwest is Spokane, Washington.
+Well, the biggest change, of course, is that California, Nevada, and Utah are all underwater, and Arizona is the new coastline. It runs all the way up to Denver, and then parts of Idaho, southern Idaho, are the new boundary for the Pacific Ocean. There's a peninsula of land that comes out. That's where Mount Shasta is. Seattle and Tacoma, and Portland are all under water, and the new coastline in the Pacific Northwest is Spokane, Washington.
 
 [00:30:25] Art Bell:  
 Spokane, that far east.

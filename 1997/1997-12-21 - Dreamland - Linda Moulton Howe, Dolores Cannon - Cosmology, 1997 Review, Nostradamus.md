@@ -1262,7 +1262,7 @@ Have you been watching Mammoth?
 I saw something on the news the other night that they said there's a volcano out there that's beginning to rumble. Is that? I began to wonder, could that be the one?
 
 [01:36:34] Art Bell:  
-Well, at Mammoth, they are either in or close to a yellow alert. They haven't exactly told us whether they've gone to yellow or not. There are those who believe that they have, and that would be the birth of a new volcano.
+Well, at Mammoth, they are either in or close to a yellow alert. They haven't exactly told us whether they've gone to yellow or not. There are those who believe that they have, and that would be the birth of a new volcano at Mammoth.
 
 [01:36:47] Dolores Cannon:  
 He said that the soil will be red where this happens. I don't know if that area is the area or not.

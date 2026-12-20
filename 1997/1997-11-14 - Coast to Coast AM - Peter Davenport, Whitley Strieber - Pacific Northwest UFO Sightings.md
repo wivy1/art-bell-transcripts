@@ -151,7 +151,7 @@ No, it disappeared over what would be the Beacon Hill area of downtown, and it w
 And-
 
 [00:10:52] Caller 2:  
-It, I, where I work, we go outside quite-
+And where I work, we go outside quite a bit.
 
 [00:10:55] Art Bell:  
 Can you estimate the altitude?

@@ -611,7 +611,7 @@ Oh, good.
 Yes, but at the time you have quivering second thoughts. Believe me.
 
 [01:12:45] Boris Said:  
-Representative of one of the major networks got down as far as the second level, and he fled. And as a matter of fact, we took him down there on Halloween, which was really funny a couple of years ago.
+Well, a representative of one of the major networks got down as far as the second level, and he fled. And as a matter of fact, we took him down there on Halloween, which was really funny a couple of years ago.
 
 [01:12:57] Art Bell:  
 Oh, great!
@@ -2237,10 +2237,10 @@ Well, thanks again, Art.
 Ah, you bet. Thank you. We'll do it again, and I guess pretty soon, Boris, we'll know.
 
 [03:29:11] Boris Said:  
-Well, I hope so. I hope so. I hope you can join us when we go
+Well, I hope so. I hope so. I hope you can join us when we go over.
 
 [03:29:16] Art Bell:  
-That, or I will read your eulogy. Good night, Boris.
+Either that or I will read your eulogy. Good night, Boris.
 
 [03:29:21] Boris Said:  
 Good night, Art.
