@@ -80,7 +80,7 @@ That's all right. So what I want to do this morning, and it's going to take us s
 Wait a minute! You don't have pictures of Atlantis, and you're going to try and convince us that it's real, right? Okay.
 
 [00:06:51] Richard C. Hoagland:  
-What we do have in radio, which is why is my favorite medium, is we have a little cherished quality of the human system, the human imagination, called imagination.
+What we do have in radio, which is why is my favorite medium, is we have a little cherished quality of the human system, of the human imagination, called imagination.
 
 [00:07:03] Art Bell:  
 Theater of the mind, Richard.
@@ -380,7 +380,7 @@ One possibility. Now, again, we're going to mix tonight hard fact and informed s
 All right.
 
 [00:31:13] Richard C. Hoagland:  
-The facts are that we've got data unequivocally demonstrating that NASA knew that Cydonia was there before Viking got there and took the pictures that we've all come to know. The speculation is, and keep me honest on this, Art. The speculation is, how did they know? The one possible answer is that Mariner 9 was there before Viking, and it spent several years in orbit and took over a hundred thousand pictures. And it is quite likely that among those pictures, most of which nobody has had time to look at or has seen, because the files on Mariner 9 are so chaotic and so disorganized. And I know this because during our first years in the in the Independent Mars Investigation ( SMI), we had dedicated people like John Brandenburg and Vince DePietro go to Goddard and try to get photographs from the Mariner 9 sequences to kind of corroborate some of the things we're looking at in the Viking data. And we found at that point that at the NSSDC they were hopelessly misfiled and not organized at all the way you would want them to.
+The facts are that we've got data unequivocally demonstrating that NASA knew that Cydonia was there before Viking got there and took the pictures that we've all come to know. The speculation is, and keep me honest on this, Art. The speculation is, how did they know? The one possible answer is that Mariner 9 was there before Viking, and it spent several years in orbit and took over a hundred thousand pictures. And it is quite likely that among those pictures, most of which nobody has had time to look at or has seen, because the files on Mariner 9 are so chaotic and so disorganized. And I know this because during our first years in the Independent Mars Investigation at SRI, we had dedicated people like John Brandenburg and Vince DePietro go to Goddard and try to get photographs from the Mariner 9 sequences to kind of corroborate some of the things we're looking at in the Viking data. And we found at that point that at the NSSDC they were hopelessly misfiled and not organized at all the way you would want them to.
 
 [00:32:16] Art Bell:  
 So you're not claiming to have found Mariner 9 data.
@@ -1778,7 +1778,7 @@ Oh no, no, I totally understand. I totally understand. It's because this is prep
 And then it will go away. And the real date is December 5. Mark it on your calendars, folks.
 
 [01:55:29] Art Bell:  
-Oh, I've marked it.
+Oh, I'd mark it.
 
 [01:55:30] Richard C. Hoagland:  
 It's exactly 10,000 nights since we...

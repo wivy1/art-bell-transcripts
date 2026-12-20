@@ -2194,7 +2194,7 @@ And all of a sudden, I was asleep one night, and there was like two other foster
 Yes.
 
 [01:54:33] Caller 23:  
-And I'm asleep on my bed, and they're asleep in their bed. All of a sudden, I feel my bed press down real hard, like someone sitting on it. And I got scared. I didn't even want to open up my eyes. I- "Get out of here in the name of Jesus!" And all of a sudden, the bed just boom, raised up.
+And I'm asleep on my bed, and they're asleep in their bed. All of a sudden, I feel my bed press down real hard, like someone sitting on it. And I got scared. I didn't even want to open up my eyes. I said, "Get out of here in the name of Jesus!" And all of a sudden, the bed just boom, raised up.
 
 [01:54:51] Art Bell:  
 Raised up?
@@ -2218,7 +2218,7 @@ Yep, and I went to the foster mother, and she said, "Oh, it was the dog. He was 
 You're sure of that?
 
 [01:55:10] Caller 23:  
-Yeah, I was positive that. And I asked everyone else in the bedroom after they woke up, "Did you feel anything?" They looked at me. They said, "You're crazy."
+Yeah, I was positive of that. And I asked everyone else in the bedroom after they woke up, "Did you feel anything?" They looked at me. They said, "You're crazy."
 
 [01:55:21] Art Bell:  
 Well, it's a good story, and I appreciate you telling it. All right. Thank you. That to me seems like it was a story of just evil. East of the Rockies, you're on the air. Hello.

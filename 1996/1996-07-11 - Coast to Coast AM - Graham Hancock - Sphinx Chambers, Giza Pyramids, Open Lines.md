@@ -2089,7 +2089,7 @@ Love the program, Art. Thank you very much.
 I appreciate your call. Thank you. I love it too. I love doing it. All right, we're going to break here at the bottom of the hour, and we've got another good half hour to go. It is a pleasure to be with you on this magical night from a magical area, the Great American Southwest Desert, where it's raining. I'm Art Bell. We'll be right back.
 
 [03:01:05] Art Bell:  
-This story, just in, sent me-I can't say story-sent to me by fax, Art. On the last news break, there was a report about hundreds of sharks invading the Sea of Bengal. Bengal, I guess, actually Sea of Bengal. Gathering in packs, the sharks turned over a boat and ate the fishermen aboard. Holy cow, Monty and Maui! So, has anybody seen that report? My oh my! Why would hundreds of sharks gather, turn a boat over, and eat the occupants? I'm telling you, we are cursed to live in interesting times. Are we not? West of the Rockies, you're on the air. Hi.
+This story, just in, sent to me-I can't say story-sent to me by fax, Art. On the last news break, there was a report about hundreds of sharks invading the Sea of Bengal. Bengal, I guess, actually Sea of Bengal. Gathering in packs, the sharks turned over a boat and ate the fishermen aboard. Holy cow, Monty and Maui! So, has anybody seen that report? My oh my! Why would hundreds of sharks gather, turn a boat over, and eat the occupants? I'm telling you, we are cursed to live in interesting times. Are we not? West of the Rockies, you're on the air. Hi.
 
 [03:01:58] Caller 31:  
 Hi. How are you?
