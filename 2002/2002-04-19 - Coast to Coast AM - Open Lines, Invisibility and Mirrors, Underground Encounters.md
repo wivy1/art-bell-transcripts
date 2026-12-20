@@ -1572,10 +1572,10 @@ Had the guts to knock over a bank yet because I don't know how long it's going t
 In other words, you're telling me this can end involuntarily. Yeah,
 
 [01:46:11] Caller 21:  
-I don't control it. It just comes and goes. Oh,
+I don't control it. It just comes and goes.
 
 [01:46:14] Art Bell:  
-Then you're right. It could be awfully dangerous. Yeah,
+Oh, then you're right. It could be awfully dangerous. Yeah,
 
 [01:46:16] Caller 21:  
 So you got to be real careful.
@@ -3508,10 +3508,10 @@ Oh,
 You too?
 
 [03:35:07] Caller 33:  
-Yeah, yeah. I can't tell you how many times I've been zooming down the highway, seventy, eighty miles an hour, past a cop before I realize it, and look in my rearview mirror, and they never move, you know. And now either they're sleeping, didn't notice, weren't clocking. Maybe I'm just lucky. Well,
+Yeah, yeah. I can't tell you how many times I've been zooming down the highway, seventy, eighty miles an hour, past a cop before I realize it, and look in my rearview mirror, and they never move, you know. And now either they're sleeping, didn't notice, weren't clocking. Maybe I'm just lucky.
 
 [03:35:22] Art Bell:  
-Some of the above are possible, but on a regular basis. And then the other interesting thing you'll recall she said was, if she didn't notice it, in other words, if it escaped her attention, if she didn't have the opportunity to concentrate or create this condition, then she has been caught.
+Well, some of the above are possible, but on a regular basis. And then the other interesting thing you'll recall she said was, if she didn't notice it, in other words, if it escaped her attention, if she didn't have the opportunity to concentrate or create this condition, then she has been caught.
 
 [03:35:42] Caller 33:  
 That's true. I can also seem to sense radar whenever it's around for some strange reason.

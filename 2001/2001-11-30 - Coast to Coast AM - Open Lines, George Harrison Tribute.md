@@ -1624,10 +1624,10 @@ No, correct. But that particular image was taken from the show that was aired on
 Okay, well, whatever.
 
 [01:43:10] Caller 24 (Kurt):  
-So anyway, the point being is that. All right.
+So anyway, the point being is that.
 
 [01:43:14] Art Bell:  
-I'll tell you what. Listen to me. The point being, after the break, if you can hold on.
+All right, I'll tell you what. Listen to me. The point being, after the break, if you can hold on.
 
 [01:43:18] Caller 24 (Kurt):  
 Sure.

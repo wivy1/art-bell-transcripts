@@ -928,7 +928,7 @@ And that's when I was enveloped by the white light. As soon as that occurred, I 
 There you go.
 
 [01:21:34] Joseph McMoneagle:  
-So we do see things about ourself about our lives. It's usually spontaneous. You can't, of course, target something specifically because then it's not remote viewing because you're not blind to the target, but we do get things spontaneously. The problem is we put the best slant or the best understanding of it. It is in the way we analyze it, and that necessarily is wrong because we don't have enough data usually. But we will jump to conclusions, and in many cases, you know, that turns out to be erroneous.
+So we do see things about ourselves, about our lives. It's usually spontaneous. You can't, of course, target something specifically because then it's not remote viewing because you're not blind to the target, but we do get things spontaneously. The problem is we put the best slant or the best understanding of it. It is in the way we analyze it, and that necessarily is wrong because we don't have enough data usually. But we will jump to conclusions, and in many cases, you know, that turns out to be erroneous.
 
 [01:22:17] Art Bell:  
 Sure,

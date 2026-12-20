@@ -2946,10 +2946,10 @@ Something you you play my favorite song early on the evening. That nothing but h
 You just can't believe it. I mean, you just can't believe it. No, you're not the only one. I am getting a million. I'm getting a million faxes about that.
 
 [03:24:22] Caller 17:  
-I thought I was the only one. No,
+I thought I was the only one.
 
 [03:24:24] Art Bell:  
-Somebody needs to re-release that song. I wonder if the people who did that song are still around.
+No, somebody needs to re-release that song. I wonder if the people who did that song are still around.
 
 [03:24:31] Caller 17:  
 I hope so. I really do. Because

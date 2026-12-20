@@ -1524,7 +1524,7 @@ Oh yes, fracking without a doubt can cause earthquakes. It doesn't always. Howev
 Right,
 
 [01:48:05] John Dvorak:  
-And they are well. Actually, it's not frac. It's not actually the fracturing that's going on. It's the reinjection of wastewater that's going on, and that is producing these earthquakes.
+And they are well. Actually, it's not frac. It's not actually the fracking that's going on. It's the reinjection of wastewater that's going on, and that is producing these earthquakes.
 
 [01:48:17] Art Bell:  
 But that is a product of fracking, right?

@@ -374,7 +374,7 @@ Oh, Art. Yeah. This thing is just cackling away at me, right? And it won't shut 
 Uh huh.
 
 [00:28:08] Caller 7:  
-And I want to sleep, so I get up. I go outside. The goose follows. I was living in a trailer, so you know you can hear people walking inside the trailer. The goose followed me. He was waiting in front of my front door when I went out and just started cooing at me, Art. And I thought, "What is this?" Yeah. And when I was a kid, my brother and I were feeding geese at a pond, and my brother got his hand too close to the goose's mouth with popcorn, and damn near took his hand off. So I'm scared of the geese, right? But before I know it, this goose has got his neck wrapped around my leg, and he's got his wing up, and he's patting me on the bottom.
+And I want to sleep, so I get up. I go outside. The goose follows. I was living in a trailer, so you know you can hear people walking inside the trailer. The goose followed me. He was waiting in front of my front door when I went out and just started cooing at me, Art. And I thought, "What is this?" Yeah. And when I was a kid, my brother and I were feeding geese at a pond, and my brother got his hand too close to the goose's mouth with popcorn, and damn near took his hand off. So I'm scared of the goose, right? But before I know it, this goose has got his neck wrapped around my leg, and he's got his wing up, and he's patting me on the bottom.
 
 [00:28:50] Art Bell:  
 Patting you on the bottom?

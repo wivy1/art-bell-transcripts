@@ -2219,10 +2219,10 @@ And so the little placebo baby does all the realistic things like
 It even defecates, yeah,
 
 [02:00:46] Art Bell:  
-And it teaches these little tykes what it would be really like, right?
+And it teaches these little tykes what it would be really like.
 
 [02:00:51] Caller 13 (Mark):  
-And it does help somewhat, but the government, you know, had this, you know, voluntary sterilization. But there was a big thing about, you know, it was very, you know, opposed.
+Right, and it does help somewhat, but the government, you know, had this, you know, voluntary sterilization. But there was a big thing about, you know, it was very, you know, opposed.
 
 [02:01:00] Art Bell:  
 But the other thing they could do, and I'm just thinking ahead, of course, would be to make them wear this thing that would simulate, you know, a giant belly in weight and size.

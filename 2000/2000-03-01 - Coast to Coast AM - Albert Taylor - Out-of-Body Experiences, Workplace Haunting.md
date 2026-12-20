@@ -2130,10 +2130,10 @@ Hello. I just had a question and a comment. Yep. Question: If you think that out
 That. But go on.
 
 [02:18:58] Caller 5:  
-Well, that's kind of what you're implying. Well,
+Well, that's kind of what you're implying.
 
 [02:19:00] Art Bell:  
-You did say Albert that being on Earth is the closest thing to what you would think of as hell. You said
+Well, you did say Albert that being on Earth is the closest thing to what you would think of as hell. You said
 
 [02:19:06] Albert Taylor:  
 Some of the experiences can be yes, but I don't consider my life a complete hell. Okay. Well, I had some hellish experiences.

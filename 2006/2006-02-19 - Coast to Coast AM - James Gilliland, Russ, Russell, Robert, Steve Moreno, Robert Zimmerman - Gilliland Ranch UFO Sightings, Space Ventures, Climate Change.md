@@ -1204,7 +1204,7 @@ Well, you know, there's a lot of controversy about it. I mean, a lot of people h
 I only know one person who said that, and that was Sean O'Keefe. I haven't come across very many people who say let it die. When he tried to do that, there was it was insanity of protests.
 
 [01:37:31] Art Bell:  
-That's what I said. Big controversies. So you know, in every respect, while the private sector is doing some interesting things, we're moving further and further away from space exploration. It seems to me.
+That's what I said. Big controversy. So you know, in every respect, while the private sector is doing some interesting things, we're moving further and further away from space exploration. It seems to me.
 
 [01:37:44] Robert Zimmerman:  
 You mean as a nation?
@@ -1282,7 +1282,7 @@ Hello, Art.
 Hello.
 
 [01:41:49] Caller 2:  
-Yeah, hi, Mr. Zimmerman. I just had one question. With all the activity going on with the magnetic field, the Earth's starting to flip. The sunspot activity that's been pretty unusual the last couple of years, and the recent - well, I don't know if it's recent - but about six months ago, I read a report that the ice caps. There's evidence that the ice caps on Mars are actually melting, also. So, with all that taken into consideration, it seems like if there is global warming, it would be more of a natural phenomena than one caused by any activity that man could be, you know, causing.
+Yeah, hi, Mr. Zimmerman. I just had one question. With all the activity going on with the magnetic field, the Earth's starting to flip. The sunspot activity that's been pretty unusual the last couple of years, and the recent - well, I don't know if it's recent - but about six months ago, I read a report that the ice caps. There's evidence that the ice caps on Mars are actually melting, also. So, with all that taken into consideration, it seems like if there is global warming, it would be more of a natural phenomenon than one caused by any activity that man could be, you know, causing.
 
 [01:42:24] Robert Zimmerman:  
 I'm not sure. I'm not sure about the poles of the Mars melting. They actually melt naturally seasonally.

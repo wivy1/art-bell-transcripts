@@ -2678,10 +2678,10 @@ I didn't say that.
 No.
 
 [02:31:07] Art Bell:  
-Nancy Lieder said it. Mark Hazlewood said it. A lot of people are saying it. Not me. I'm just having guests on there talking about it, and I am looking at these ABC and BBC articles and saying, gee whiz, you know, what a coincidence, huh? Well,
+Nancy Lieder said it. Mark Hazlewood said it. A lot of people are saying it. Not me. I'm just having guests on there talking about it, and I am looking at these ABC and BBC articles and saying, gee whiz, you know, what a coincidence, huh?
 
 [02:31:24] Caller 36:  
-I've been online looking at them, and the thing I was wondering is, for example, if we send a satellite to, let's say Mars, okay, it takes about six months. Now we gotta see this planet coming from outside the solar system, and and comparing the satellite going to Mars that takes six months.
+Well, I've been online looking at them, and the thing I was wondering is, for example, if we send a satellite to, let's say Mars, okay, it takes about six months. Now we gotta see this planet coming from outside the solar system, and and comparing the satellite going to Mars that takes six months.
 
 [02:31:43] Art Bell:  
 Yeah, but this thing is moving much faster.
@@ -2909,10 +2909,10 @@ Mm-hmm.
 Yeah, got to think about Mars. Now you could say it's hysteria, but but look at Mars. I mean, one time Mars, you know, had an atmosphere and it had flowing water and it was warm and all that stuff. And now it still has water. We we just proved that, but it's all frozen. The atmosphere is nearly non-existent, and the temperatures are not survivable without, you know, extreme shelter. So something really big happened to Mars. Does you know? Got to think about that a little.
 
 [02:40:46] Caller 39:  
-Well, yeah, but any planet coming through here would be captured by the sun. It would still be part of our solar system. Okay,
+Well, yeah, but any planet coming through here would be captured by the sun. It would still be part of our solar system.
 
 [02:40:53] Art Bell:  
-Then what happened to Mars? Which one came by and got captured and did Mars in first?
+Okay, then what happened to Mars? Which one came by and got captured and did Mars in first?
 
 [02:40:57] Caller 39:  
 Oh, how would I know that?
@@ -2975,10 +2975,10 @@ Let me ask you this:
 Yes, sir.
 
 [02:43:16] Art Bell:  
-If you've listened to the majority of the program tonight. Oh,
+If you've listened to the majority of the program tonight.
 
 [02:43:19] Caller 40:  
-I listen to you all the time, and I read every book I can.
+Oh, I listen to you all the time, and I read every book I can.
 
 [02:43:22] Art Bell:  
 Okay. Well, then, having listened to the majority of the program, how can you be so hopeful?

@@ -134,10 +134,10 @@ Yeah, well, I imagine because as I say, he got quite a lot of notoriety over the
 Would you do it?
 
 [00:11:17] Caller 1:  
-Huh? Would I get on a bicycle tire? Well,
+Huh? Would I get on a bicycle tire?
 
 [00:11:20] Art Bell:  
-I mean, not necessarily a bicycle tire.
+Well, I mean, not necessarily a bicycle tire.
 
 [00:11:22] Caller 1:  
 No. Well, he had. He also corrected. He had a pillow where the hub of the thing was because it got a little uncomfortable if you didn't.
