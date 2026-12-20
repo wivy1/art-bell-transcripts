@@ -1467,7 +1467,6 @@ Run this by me again, Montana.
 [01:23:36] Caller 23:  
 It's in Montana.
 
-[01:23:36] Caller 23:  
 I'm not sure. I don't know a city or anything.
 
 [01:23:39] Art Bell:  

@@ -712,7 +712,7 @@ Simply because that's their mission.
 Right.
 
 [01:24:59] Kevin D. Randle:  
-But Project Blue Book closed in 1969, and they said, "We're all done. We don't investigate UFOs anymore." This is something they'd done before. Originally, it was Project Sign in 1947. They said, "Well, we studied this. We couldn't find anything. We've closed Project Sign." What they did was change the name to Project Grudge and keep on investigating. In the early 1950s, they did the same thing. Said, "Well, we've had this big report. There's nothing to it. We're not investigating." They changed the name to Blue Book and kept right on investigating.
+But Project Blue Book closed in 1969, and they said, "We're all done. We don't investigate UFOs anymore." This is something they'd done before. Originally, it was Project Sign in 1947. They said, "Well, we studied this. We couldn't find anything. We've closed Project Sign." What they did was change the name to Project Grudge and keep on investigating. In the early 1950s, they did the same thing. They said, "Well, we've had this big report. There's nothing to it. We're not investigating." They changed the name to Blue Book and kept right on investigating.
 
 [01:25:27] Art Bell:  
 So you think it's still going on today?
@@ -1033,7 +1033,7 @@ Well, sorry.
 Try sitting where I am every night. Anyway, go ahead.
 
 [01:45:12] Caller 3 (Troy):  
-So the thing is, is I was coming back from a science competition in Yuma, Arizona, and on that night, it was the night of the Phoenix Lights. And when we were driving back on, I think it was the 8, there was this weird light. It was like really late at night, and it was like circling around up in the sky, zigzagged around, and then just shot off. And we were all like, "Oh my God, what was that? Was that?" And then we got home, and there was all these news reports about the Phoenix Lights. And I was just curious if you had heard anything else about that of that happening that night.
+So the thing is, is I was coming back from a science competition in Yuma, Arizona, and on that night, it was the night of the Phoenix Lights. And when we were driving back on, I think it was the 8, there was this weird light. It was like really late at night, and it was like circling around up in the sky, zigzagged around, and then just shot off. And we were all like, "Oh my God, what was that? What was that?" And then we got home, and there was all these news reports about the Phoenix Lights. And I was just curious if you had heard anything else about that of that happening that night.
 
 [01:45:45] Art Bell:  
 Okay,

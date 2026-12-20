@@ -486,7 +486,7 @@ Oh, you're an optimist.
 Yeah, I know I am.
 
 [01:13:36] Art Bell:  
-Somehow that commercial. You ever seen that commercial on TV about the guy in a horror movie watching these people run away? Let's get in the running car. No, no, no, no. Let's hide behind the chainsaws. You've seen that, right?
+Somehow that commercial. Have you ever seen that commercial on TV about the guy in a horror movie watching these people run away? Let's get in the running car. No, no, no, no. Let's hide behind the chainsaws. You've seen that, right?
 
 [01:13:51] Jim Elvidge:  
 No, I haven't seen that one.
@@ -603,7 +603,7 @@ Oh yeah, they're super servers somewhere. They're sitting in Amazon's you know d
 I mean, everybody just throws that phrase around the cloud like crazy, and I-I've never-I don't know where the cloud is. Actually,
 
 [01:30:11] Jim Elvidge:  
-It's kind of funny because I could have like a mini cloud in my closet by having a like a backup server that I'm storing movies on or something like that. No different than the other cloud.
+It's kind of funny because I could have like a mini cloud in my closet by having a like a backup server that I'm storing movies on or something like that. It's no different than the other cloud.
 
 [01:30:20] Art Bell:  
 That-that's right. That's right. I mean, we all think of it as godlike. Nothing can ever disappear in the cloud, and maybe it can't. I'd love to have that explained to me. All right, overseas somewhere, Daniel, you're on the air.

@@ -752,7 +752,7 @@ Yeah, it does. But people who are mentally ill don't know they're mentally ill. 
 And I'm sure a nuisance to you as well too, in trying to differentiate.
 
 [01:29:16] Ralph Sarchie:  
-I don't look at it like that, you know. That whether they're suffering from diabolical activity for real or whether they're imagining it, they're still suffering either way. So, you know, I have to help. I try to help them, but I help them in a different way. You know, I'm not going to push. If somebody's suffering from mental illness, I'm certainly not going to push the fact that they're possessed. I'm going to try to lead them more in towards a discussion about faith and God. Instead of talking about the devil, I want their mind off the devil and I want their mind on God, where they would be more inclined to find peace and help this suffering a little, at least a little bit. You know.
+I don't look at it like that, you know. That whether they're suffering from diabolical activity for real or whether they're imagining it, they're still suffering either way. So, you know, I have to help. I try to help them, but I help them in a different way. You know, I'm not going to push. If somebody's suffering from mental illness, I'm certainly not going to push the fact that they're possessed. I'm going to try to lead them more in towards a discussion about faith and God. Instead of talking about the devil, I want their mind off of the devil and I want their mind on God, where they would be more inclined to find peace and help this suffering a little, at least a little bit. You know.
 
 [01:30:00] Art Bell:  
 Gotcha. All right, let's keep going. A lot of people want to talk to you. Tmac, whatever that is, you're on the air.
