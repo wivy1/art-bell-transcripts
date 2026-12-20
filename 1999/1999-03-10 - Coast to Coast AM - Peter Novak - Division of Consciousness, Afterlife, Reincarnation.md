@@ -2382,7 +2382,7 @@ Nothing.
 That's what I mean. Keep on talking, you know.
 
 [02:46:59] Art Bell:  
-All right, I understand what you're saying, but I've done that. Come on, don't think I haven't. Haven't you all done that? Haven't you ever said things like you know the reborn do? You know the reborn people out there is a lot of them. Jesus, if you're there, God, come into my life, give me a sign, that kind of thing, right? We all ask ourselves those personal things. So don't think I haven't done that. So far, nothing apparent. No particular answer, or maybe at least one that I would understand. I sure I've done that. Of course, I think everybody has done that. Some people seem to get answers and confirmations, and others just keep asking. West of the Rockies, you're on the air. Hi.
+All right, I understand what you're saying, but I've done that. Come on, don't think I haven't. Haven't you all done that? Haven't you ever said things like you know the reborn do? You know the reborn people out there, there's a lot of them. Jesus, if you're there, God, come into my life, give me a sign, that kind of thing, right? We all ask ourselves those personal things. So don't think I haven't done that. So far, nothing apparent. No particular answer, or maybe at least one that I would understand. I sure I've done that. Of course, I think everybody has done that. Some people seem to get answers and confirmations, and others just keep asking. West of the Rockies, you're on the air. Hi.
 
 [02:47:54] Caller 26 (Tim):  
 Hey, what's going on?

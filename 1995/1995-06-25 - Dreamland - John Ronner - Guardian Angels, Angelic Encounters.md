@@ -154,7 +154,7 @@ What I'm referring to when I say scientific developments, I'm talking about thin
 
 And Niels Bohr, the great mind in physics in the 20th century, he had this in mind when he said that anyone who is not shocked by what quantum physics has to say about the world has not understood it. And this one little development here has shaken materialism at its root.
 
-And you've got the Gaia hypothesis, which indicates that some sort of planetary intelligence may be in effect guiding and and the systems of the Earth to interact with one another to maintain conditions suitable for life, you've got the anthropic principle coming out of astrophysics, which suggests that we appear to be living in a designer universe suitable for human life against incredible odds. And any one of these things we can go into later if there's more time.
+And you've got the Gaia hypothesis, which indicates that some sort of planetary intelligence may be in effect guiding and causing the systems of the Earth to interact with one another to maintain conditions suitable for life, you've got the anthropic principle coming out of astrophysics, which suggests that we appear to be living in a designer universe suitable for human life against incredible odds. And any one of these things we can go into later if there's more time.
 
 [00:15:33] Art Bell:  
 Oh, there's time.
@@ -494,7 +494,7 @@ No, that's right, John. I've had one.
 Certainly, it comes.
 
 [00:53:21] Art Bell:  
-I've had one, and it came at me like ocean waves, strongly. I could not ignore it. So it was the only one, and it was really strong. I've got another fax for you in just a moment. John Ronner is my guest. He'll be right back.
+I've had one, and it came at me like ocean waves, so strongly I could not ignore it. So it was the only one, and it was really strong. I've got another fax for you in just a moment. John Ronner is my guest. He'll be right back.
 
 Do you believe in angels? According to a Time/CNN poll, 69% of all American adults believe that angels are real. They're all the rage. You can hardly go anywhere these days without seeing angels. Maybe not real angels, but every other kind, from porcelain to plastic. Guess what? The American Gold Rose Company has created an assortment of guardian angels to decorate your home, office, or even your car. And that's right, you guessed it. These little guys are dipped in 24-karat, 99.9% pure gold. No tarnishing for these guys. Just a golden glow to brighten up everybody's day. My favorite is the praying angel, quietly kneeling with its wings spread. But there's another little guardian you'll love. He just sits there casually blowing a kiss to everybody who walks by.
 

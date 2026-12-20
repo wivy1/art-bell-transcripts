@@ -323,7 +323,7 @@ But Gordon, there's a lot of people that can carry a tune.
 And she did it in a gentle way too. That's the nice part about it.
 
 [00:26:38] Art Bell:  
-But there, it's like a another genius was, in my opinion, John Lennon, who wrote and wrote. And I mean, there are only a few people like you, Gordon. There aren't many, and that maybe you don't see it that way. But there aren't many of you out there. And so where does this come from?
+But there, it's like a another genius was, in my opinion, John Lennon, who wrote and wrote and wrote. And I mean, there are only a few people like you, Gordon. There aren't many, and that maybe you don't see it that way. But there aren't many of you out there. And so where does this come from?
 
 [00:27:01] Gordon Lightfoot:  
 Maybe it's just it helps to pay the bills. Maybe it was the recording contracts because when I started to get recording contracts,
