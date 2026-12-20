@@ -982,7 +982,10 @@ So it turns out that Ford, GM, and Chrysler are already turning out 36 different
 There are a lot of people who think that the reason that officially we have not heard from others is because they tend to, when they get to about the stage we're at now, blow themselves up.
 
 [01:28:49] Howard Bloom:  
-That's a - yes, it is a theory. It's a reasonable hypothesis, actually.
+That's a - yes, it is a theory.
+
+[01:28:50] Art Bell:  
+It's a reasonable hypothesis, actually.
 
 [01:28:53] Art Bell:  
 Right. So, look, help me out here again with NASA. You're suggesting we need to get going in space, and of course, we're sort of going backwards right now. Are we really in that dangerous a time with NASA? In other words, are they really in that much trouble?

@@ -1789,11 +1789,11 @@ Well, basically we are now. I mean, they're not over here overseeing us the way 
 [03:06:55] Caller 19 (Paul):  
 Those are theories that you have, and your theory has you know gets the respect that it deserves. And I appreciate your questioning the paradigms that we generally accept. But I would rather go for the free soul theory.
 
-[03:07:09] Art Bell:  
-Yes, you're welcome to do that.
+[03:07:09] Caller 19 (Paul):  
+That's what I hang my hat on.
 
 [03:07:10] Art Bell:  
-Absolutely welcome to do that. This is simply food for thought. East of the Rockies, you're on the air with Lloyd Pye.
+Yes, you're welcome to do that. Absolutely welcome to do that. This is simply food for thought. East of the Rockies, you're on the air with Lloyd Pye.
 
 [03:07:18] Caller 20:  
 Hello, gentlemen. Good evening.
