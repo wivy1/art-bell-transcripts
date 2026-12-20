@@ -139,7 +139,7 @@ Well, I'm going to keep on knocking at the door as long as I have legal justific
 Well, I like your spirit.
 
 [00:12:50] Peter Gersten:  
-And it's funny; it might be a frivolous- Listen to this thought: it might be a frivolous lawsuit that I need. In other words, I might need the judge to dismiss, say, this lawsuit I'm bringing under the invasion clause of the United States Constitution. If the judge dismisses that because it's frivolous, then I might get a hearing. I need a hearing where I can present evidence.
+And it's funny; it might be a frivolous- Listen to this, Art: it might be a frivolous lawsuit that I need. In other words, I might need the judge to dismiss, say, this lawsuit I'm bringing under the invasion clause of the United States Constitution. If the judge dismisses that because it's frivolous, then I might get a hearing. I need a hearing where I can present evidence.
 
 [00:13:09] Art Bell:  
 Yeah, and we need people like you and Stephen Bassett. But I tell Stephen the same things that I'm telling you: that you know, you can pound your head up against a wall in Washington, and all you'll get is a bloody head until they want you to know something.

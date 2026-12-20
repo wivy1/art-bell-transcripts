@@ -98,7 +98,7 @@ Do you think they're being dishonest?
 Well, I think there's dishonesty, but I think that there's also something that's involved more like a paradigm whose time has passed. That there's a mindset they're working on an old model of the universe.
 
 [00:05:34] Art Bell:  
-What do you mean by that? A paradigm whose time has passed. You mean the old expanding universe, Big Bang, that whole trip?
+What do you mean by that? A paradigm whose time has passed? Do you mean the old expanding universe, Big Bang, that whole trip?
 
 [00:05:41] Earl Crockett:  
 Well, yes. You know, we people in cultures like ourselves want to assume, somewhat in an arrogant manner, that if people have thought differently in the past about their universe, that they were just dumber than us, that we've got all the answers because we have the science and technology. When, before Newton, we had the Earth being the center of the universe, and we had social institutions that modeled that. We had the king and the subjects. That was overturned. That was overturned for a scientific model, one of objective, verifiable, independent existence, and we've operated on it now for some 300 years.
@@ -146,7 +146,7 @@ Well, that's where they say things like, "Well, that's a ridiculous question. Th
 Right.
 
 [00:08:17] Earl Crockett:  
-But the fact is, is that the story goes on to say that five billion years after the creation, there was a supernova explosion, or many of them, creating carbon-based heavy metals and such, that became, eventually, vast clouds of frozen dust. These vast clouds of frozen dust then begin to congeal, and when they got massive enough, the gravity by gravity alone is remember all we're dealing with is Newton, and all Newton dealt with was gravity. When they got enough, then they created nuclear fusion and became like our sun, and the other ones who didn't get enough mass became planets, and then even other ones who didn't quite even get that point became dirty snowballs,
+But the fact is, is that the story goes on to say that five billion years after the creation, there was a supernova explosion, or many of them, creating carbon-based heavy metals and such, that became, eventually, vast clouds of frozen dust. These vast clouds of frozen dust then began to congeal, and when they got massive enough, the gravity by gravity alone is remember all we're dealing with is Newton, and all Newton dealt with was gravity. When they got enough, then they created nuclear fusion and became like our sun, and the other ones who didn't get enough mass became planets, and then even other ones who didn't quite even get that point became dirty snowballs,
 
 [00:09:15] Art Bell:  
 Comets.
