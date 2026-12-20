@@ -1573,7 +1573,7 @@ Yeah, it sure is. It was published here in this Albuquerque Tribune, and. They h
 Earth Week. Oh yes, I get that. I get that by electronic means.
 
 [02:29:30] Caller 18 (Nick):  
-Yeah, it's really interesting. They have some really fantastic articles in here, but I just I'd relay this to you that
+Yeah, it's really interesting. They have some really fantastic articles in here, but I just thought I'd relay this to you that
 
 [02:29:37] Art Bell:  
 Oh thank you

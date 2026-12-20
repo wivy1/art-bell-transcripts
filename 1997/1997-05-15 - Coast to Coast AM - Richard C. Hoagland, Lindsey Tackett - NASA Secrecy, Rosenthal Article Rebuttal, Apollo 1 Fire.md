@@ -768,7 +768,7 @@ That's right.
 A story written to tell tell it to the American people in a certain way. Frankly, mind control.
 
 [01:16:20] Lindsey Tackett:  
-Well, you know what the really odd and Richard? Do you know what the really depressing thing is? Is that those people, those men, those fair journalists we all trust and in those people were laughing about something that was important. A man whose career was nearly impeccable. And did you know that he would not? And I kept asking him for about ten, fifteen minutes at different points. Tell me one thing that Dr. Mitchell should be called a nutcase for, Mr. Rosenthal, and he refused to do it. That man served our nation aught and Richard, and for him to say, for him to degrade that man who risked his life in us.
+Well, you know what the really odd and Richard? Do you know what the really depressing thing is? Is that those people, those men, those fair journalists we all trust and believe in, those people were laughing about something that was important. A man whose career was nearly impeccable. And did you know that he would not? And I kept asking him for about ten, fifteen minutes at different points. Tell me one thing that Dr. Mitchell should be called a nutcase for, Mr. Rosenthal, and he refused to do it. That man served our nation aught and Richard, and for him to say, for him to degrade that man who risked his life in us.
 
 [01:17:04] Richard C. Hoagland:  
 Well, I mean, it sounds like Harry is an equal opportunity destroyer.
@@ -1475,7 +1475,7 @@ I'm in Virginia, and my name's Dan.
 Yes, Dan.
 
 [02:12:33] Caller 7 (Dan):  
-I would like to comment that I really appreciate listening to Richard. He's a great teacher because we have forgotten a lot of American people have gotten how to think properly. They don't how to use their intellect. Richard is teaching us in his way, even though it takes a little time, you know, to get to the bottom line, how to think again and how to evaluate and find our own answers. And I'm glad that this thing has happened, you know, with the Associated Press, because what that tells me, I have to go out there and do my own investigation to get to the truth. Yes, and Richard is teaching us how to do that. Well,
+I would like to comment that I really appreciate listening to Richard. He's a great teacher because we have forgotten a lot of American people have gotten how to think properly. They don't know how to use their intellect. Richard is teaching us in his way, even though it takes a little time, you know, to get to the bottom line, how to think again and how to evaluate and find our own answers. And I'm glad that this thing has happened, you know, with the Associated Press, because what that tells me, I have to go out there and do my own investigation to get to the truth. Yes, and Richard is teaching us how to do that. Well,
 
 [02:13:20] Richard C. Hoagland:  
 You know, sir, it's very interesting because a lot of people, from time to time, including Art last night, very artfully ( pun intended).

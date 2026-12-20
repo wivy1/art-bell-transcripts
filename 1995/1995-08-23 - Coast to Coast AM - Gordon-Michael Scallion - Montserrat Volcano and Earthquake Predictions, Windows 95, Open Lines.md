@@ -1166,10 +1166,10 @@ Anyway, I'd like to leave a little test for your callers about the millennium, i
 Yeah, sure. Go ahead.
 
 [02:01:11] Caller 21 (Elizabeth):  
-Well, I'm calculating the millennium differently, and I think that we're it's either past and we're in the first year of the third millennium, or it might be this year. My math isn't that good, but I'd like to leave four basic, five basic clues. I've got a lot more research that I might bring up. You
+Well, I'm calculating the millennium differently, and I think that we're it's either past and we're in the first year of the third millennium, or it might be this year. My math isn't that good, but I'd like to leave four basic, five basic clues. I've got a lot more research that I might bring up later.
 
 [02:01:27] Art Bell:  
-Calculate the error to be about six years, I would bet.
+You calculate the error to be about six years, I would bet.
 
 [02:01:30] Caller 21 (Elizabeth):  
 You're so right.

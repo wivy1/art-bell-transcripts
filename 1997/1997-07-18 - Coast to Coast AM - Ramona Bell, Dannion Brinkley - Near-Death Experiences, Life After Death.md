@@ -428,7 +428,7 @@ And this guy was having a great time trying to resuscitate me. He was pounding a
 Huh?
 
 [00:45:16] Dannion Brinkley:  
-And I hear the guy say he's gone. And I look over his shoulder, Neil. But I tell this all the time, but it was it still was happened. I remember looking over his shoulder and looking down at myself and thinking to myself that I thought I was a much better looking guy than that.
+And I hear the guy say he's gone. And I look over his shoulder. And, you know, I tell this all the time, but it's still what happened. I remember looking over his shoulder and looking down at myself and thinking to myself that I thought I was a much better looking guy than that.
 
 [00:45:32] Art Bell:  
 And when you think that,
@@ -1160,7 +1160,7 @@ Ah.
 And I saw them saw my chest open, spread my heart, my chest open with this device, reach in, take my heart out, cut on the machines. What was wondrous about the machines when they cut on the machines that your heart, this heart stops beating, and they switch it over to this automatic system that's pumping your blood.
 
 [02:33:51] Art Bell:  
-Okay.
+That's right.
 
 [02:33:51] Dannion Brinkley:  
 I felt an exhilaration when they did that. I mean, I didn't move from where I was, but I felt a freedom.

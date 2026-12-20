@@ -1661,7 +1661,7 @@ Who come off as calm and smooth, and we know what we're doing. And when you remo
 All right. What happens when Mars Pathfinder lands at Cydonia. Is that the moment chosen to? Is that the aha moment, the Brookings moment, when suddenly it is going to be revealed to us that indeed these structures at Cydonia are not natural.
 
 [02:13:50] Richard C. Hoagland:  
-Well, it will be undeniable if this is the plan that when you look from the surface with those cameras, you're going to see you know things like the lawn furniture, and that gets back to the structure of the mission itself. If you were to design a spacecraft to get down into Cydonia and survive, because it's a tight space, you've got targeting errors, you don't know whether junk there is in the sand that we're not seeing at the level of the Viking data, it's a very dangerous place to try to land anything.
+Well, it will be undeniable if this is the plan that when you look from the surface with those cameras, you're going to see you know things like the lawn furniture, and that gets back to the structure of the mission itself. If you were to design a spacecraft to get down into Cydonia and survive, because it's a tight space, you've got targeting errors, you don't know what other junk there is in the sand that we're not seeing at the level of the Viking data, it's a very dangerous place to try to land anything.
 
 [02:14:18] Art Bell:  
 Sure,

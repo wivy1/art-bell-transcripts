@@ -799,7 +799,7 @@ Yes.
 All right.
 
 [01:36:29] Richard C. Hoagland:  
-Then there was priceless information which we were supposed to go to the moon and retrieve and bring home.
+Which means there was priceless information which we were supposed to go to the moon and retrieve and bring home.
 
 [01:36:34] Art Bell:  
 That's right.

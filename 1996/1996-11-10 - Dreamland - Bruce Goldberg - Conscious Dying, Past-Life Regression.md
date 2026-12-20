@@ -1442,10 +1442,10 @@ And that is that's Ray Moody's work. And we all know who Ray
 Moody is. Oh, we sure do. And
 
 [01:20:10] Bruce Goldberg:  
-That's very impressive. And Ray's also a good dear personal friend, and he speaks the truth with no forked tongue. My point here is that when you when you leave the body, wait a minute, wait
+That's very impressive. And Ray's also a good dear personal friend, and he speaks the truth with no forked tongue. My point here is that when you when you leave the body...
 
 [01:20:17] Art Bell:  
-A minute, hold it, hold it, hold it. Yeah, I've got a question.
+Wait a minute, wait a minute, hold it, hold it, hold it. Yeah, I've got a question.
 
 [01:20:20] Bruce Goldberg:  
 Yeah.

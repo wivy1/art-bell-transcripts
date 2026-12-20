@@ -1984,7 +1984,7 @@ San Diego.
 Yes, sir. Yes, I have three questions. One is for Steve, and that would be: Can you bring objects back from the future, or let's say people?
 
 [01:35:15] Art Bell:  
-Okay, we already covered that. We didn't cover people. Can you bring people back?
+Okay, we already covered that. We didn't cover people. How can you bring people back?
 
 [01:35:23] Steven Gibbs:  
 If you take a person back, though, there's a danger there in bringing human beings, especially from the past to the future, the reason for that is they proven in the Montauk Project that if you travel, like say, into the future and stay too long there, you'll begin to age rapidly.
@@ -3634,7 +3634,7 @@ Why do you ask?
 Well, the theme is one world government, is it not? In the end.
 
 [02:55:38] Art Bell:  
-Well, that's a facade. Yeah, it is. Well, no, it really isn't. It's a one-world cause, but if you watch and listen very carefully, Washington instructed the other nations on how to destroy the craft.
+Well, that's just a thought. Yeah, it is. Well, no, it really isn't. It's a one-world cause, but if you watch and listen very carefully, Washington instructed the other nations on how to destroy the craft.
 
 [02:55:54] Caller 31 (Fred):  
 Right.

@@ -2980,7 +2980,7 @@ Okay. My brother was friends with this lady, but I didn't know her. And my heart
 You'd been slimed.
 
 [02:55:24] Caller 30 (Angela):  
-That my husband said too.
+That's what my husband said too.
 
 [02:55:27] Art Bell:  
 Well, he's got a good sense of humor.
