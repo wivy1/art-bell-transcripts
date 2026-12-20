@@ -227,7 +227,7 @@ I know.
 Hearing it's getting worse and worse, and there are things people can do, and that they should do.
 
 [00:21:30] Art Bell:  
-Okay, I hear you saying that, Noam. But again, what we're talking about here, for example, is people giving up meat, moving to vegetarianism. We're talking about people giving up cars and moving to I don't know what, and other sources of energy change, and I just I'm going to be honest with you, Noam. I agree with you. I don't think it's realistic.
+Okay, I hear you saying that, Noam. But again, what we're talking about here, for example, is people giving up meat, moving to vegetarianism. We're talking about people giving up cars and moving to I don't know what, and other sources of energy change, and I just, I've got to be honest with you, Noam. I agree with you. I don't think it's realistic.
 
 [00:21:56] Noam Mohr:  
 Well, you know, I have to disagree. It might be unrealistic for everyone to give up meat or everyone to you know buy a hybrid. But I think that's the trend that you're seeing. More and more people are doing it, and I think if people realize what a powerful effect it would have, it's something that they could do. In fact, there are a lot of organizations that send free information about how easy it is to become vegetarian. I know you can go to websites like `goveg.com`, `g-o-v-e-g.com`, or `tryveg.com`, and you know they'll send you free information. In fact, just in case people are interested, there's a 1-800 number they can call 1-888-VEG-FOOD, V-E-G F-O-O-D. Also, to get free information sent to them, because I think that a lot of people are interested in doing something, and they are willing, even if they're not going to go entirely vegetarian, they are willing to make changes in their life, cut down on the amount of meat they eat, because it will make a difference.
@@ -635,7 +635,7 @@ So far, it is holding up, but it's holding up in part by sort of hiding in the c
 A question for the common guy: Is there any danger at all to a giant collider that will attempt to answer these questions? Could more occur than we expect?
 
 [00:55:34] Lisa Randall:  
-No, we really we have you know because we basically understand energies very well. We understand how to build up the theories we have and to go to shorter distances, higher energies. So we have a lot of constraints. It's not like anything can happen, even though it's a little bit in energy beyond where we are. We, if something cataclysmic happened there, it would have had consequences already. So we're pretty safe. I wouldn't worry about it too much.
+No, we could really… We have, you know, because we basically understand energies very well. We understand how to build up the theories we have and to go to shorter distances, higher energies. So we have a lot of constraints. It's not like anything can happen, even though it's a little bit in energy beyond where we are. We, if something cataclysmic happened there, it would have had consequences already. So we're pretty safe. I wouldn't worry about it too much.
 
 [00:55:59] Art Bell:  
 I need to understand that if something cataclysmic had happened, it would have already had consequences. What do you mean?

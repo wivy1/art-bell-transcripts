@@ -1124,7 +1124,7 @@ Huh. Okay. Well, that would suggest, if true, that it is kind of like RF in a se
 [02:14:59] Dean Radin:  
 It is also true that, at least within the experiments on precognition, that there is a fall off in accuracy with increased time. 
 
-So both in time and space, the assumption for a long time was that this is completely non-local and that it is the same everywhere. But in looking, I've sifted through the data pretty significantly to see if I could find evidence that for that or against it. And to my surprise too, I found that there actually is some reason to believe that there it does drop off, which is great because it means that there's a way to get a handle on what's happening physically.
+So both in time and space, the assumption for a long time was that this is completely non-local and that it is the same everywhere. But in looking, I've sifted through the data pretty significantly to see if I could find evidence for that or against it. And to my surprise too, I found that there actually is some reason to believe that there it does drop off, which is great because it means that there's a way to get a handle on what's happening physically.
 
 [02:15:40] Art Bell:  
 That's exactly where I was going to be going. In other words, some way to measure its frequency or the medium through which this communication is occurring, ultimately it would say that, wouldn't it?

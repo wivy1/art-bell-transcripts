@@ -869,7 +869,7 @@ Missouri.
 Yes.
 
 [01:52:47] Caller 13 (Kathleen):  
-I just wanted to say that I'm very happy with our Missouri Botanical Gardens, our glass dome that he was speaking of, and that I understood that it could take 500 mile an hour winds, and that it was very energy efficient, and that there's a lot of books written from the Appalachians about living off the land, and I was hoping that you could give some ideas of maybe local governments and groups that can get together to find more green answers to our problems.
+I just wanted to say that I'm very happy with our Missouri Botanical Gardens, our glass dome that he was speaking of, and that I understood that it could take 500 mile an hour winds, and that it was very energy efficient, and that there's a lot of books written from the Appalachians about living off the land, and I was hoping that you could give some ideas of maybe local governments and groups that could get together to find more green answers to our problems.
 
 [01:53:23] Art Bell:  
 All right, that's certainly a fair question, Michael.
