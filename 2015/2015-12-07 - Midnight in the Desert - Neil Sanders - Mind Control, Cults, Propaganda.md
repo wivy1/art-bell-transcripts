@@ -631,10 +631,10 @@ I guess. I guess that's true. So, Advertising. Tell me, just moving backward a l
 Well, I don't really know. Again, I don't imagine it's nearly as bad as we're painting it because we seem to be rather heavy-handedly propagandizing it. There are certain bloggers and activists and stuff that are sending like videos from inside Syria that paint a very different a scenario to what's being painted of him. No doubt, he's grimy. He's a dictator. What? He's curious about that I find curious is that if there are these definite reasons to depose him, why do we need to go around the bushes with it? Why do we need to hire proxy armies and create situations whereby you're trying to create uprisings and such like that?
 
 [01:08:33] Art Bell:  
-Right. Well, I mean, you can kind of make the same case for Saddam Hussein that he held that country together in a way that nobody else certainly has demonstrated they're capable of doing, including the full U.S.
+Right. Well, I mean, you can kind of make the same case for Saddam Hussein that he held that country together in a way that nobody else certainly has demonstrated they're capable of doing, including the full U.S. Again, it's complicated because Saddam was a monster.
 
 [01:08:47] Neil Sanders:  
-Again, it's complicated because Saddam was a monster. There's no doubting that he was an absolute monster.
+There's no doubting that he was an absolute monster.
 
 [01:08:52] Art Bell:  
 And Assad on the monster scale, where's Assad?
