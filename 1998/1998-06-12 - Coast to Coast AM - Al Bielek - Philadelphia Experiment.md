@@ -1127,7 +1127,7 @@ Yeah, that was Duncan.
 Oh, that was Stalker. Okay, I'm sorry. You said he jumped back overboard, went back to the future. Did he go back to the future, or did he just
 
 [01:28:53] Al Bielek:  
-He went back to the future in the Montauk sometime in the period of late '82 to '83. I'm not sure where. Have you ever met him again? Months had a severe accident, aged very rapidly and essentially died. And since the technology at that point had advanced to the point, plus we had time travel, he went back and contacted father and says, "Hey, your Philadelphia Experiment. So his fifth wife, the new Duncan, was born in 1951, but the personality of the old Duncan did not enter the body until 1963, and that we've been able to prove under hypnosis. But that is the fact that what happened because when you try to take him back earlier than 63, he's on the decks of the Eldridge, and he had no interest in the whole foot-up experiment. Suddenly it hit him in the face. There is yes, there's many problems here in terms of the whole story.
+He went back to the future in the Montauk sometime in the period of late '82 to '83. I'm not sure where. Have you ever met him again? Months had a severe accident, aged very rapidly and essentially died. And since the technology at that point had advanced to the point, plus we had time travel, he went back and contacted father and says, "Your son is dying. Get busy and make a new son." So his fifth wife, the new Duncan, was born in 1951, but the personality of the old Duncan did not enter the body until 1963, and that we've been able to prove under hypnosis. But that is the fact that what happened because when you try to take him back earlier than 63, he's on the decks of the Eldridge, and he had no interest in the whole foot-up experiment. Suddenly it hit him in the face. There is yes, there's many problems here in terms of the whole story.
 
 [01:29:48] Art Bell:  
 Yep, it is weird, but of course it would be.
@@ -1688,7 +1688,7 @@ But see, when I talk to him, he's totally clear. He's totally clear. It's almost
 Well, there's lots of normal. You got to remember, there's lots of normal citizens in Roswell.
 
 [01:56:46] Caller 19 (Joe):  
-Oh no! This is why I'm coming to Bielek. I didn't know that. I thought it was just an air force base because I was adopted on an air force base, and I never even knew that that was actually like a city or anything. And then I heard your term. Somebody Philadelphia Experiment. Have you heard that before?
+Oh no! This is why I'm coming to believe. I didn't know that. I thought it was just an air force base because I was adopted on an air force base, and I never even knew that that was actually like a city or anything. And then I heard your term. Somebody Philadelphia Experiment. Have you heard that before?
 
 [01:57:04] Art Bell:  
 No. Okay. That probably didn't come from my show. I appreciate the call, but I'm not exactly sure where you're coming from, other than Roswell. Interesting, though. And I have wondered many times: those people that we call crazy, or that we convince institutionally that they are crazy, how many really are? And how many perhaps are not so crazy, just conveniently labeled that way? International line.

@@ -110,7 +110,7 @@ Of course, yeah.
 Well, that didn't happen, and from the August 10th on, the crop circle season in England came to screeching halt.
 
 [00:08:42] Art Bell:  
-That in itself is unprecedented, just to suddenly stop like that. Well, what do you imagine? Do you imagine crop circles have been prevented from being laid down? Do you think that that there has been some sort of contact between one of our governments and those laying down the crop circles. What? What? How? What are you imagining happened?
+That in itself is unprecedented, just to suddenly stop like that. Well, what do you imagine? Do you imagine crop circles have been prevented from being laid down? Do you think that that there has been some sort of contact between one of our governments and those laying down the crop circles. What are you imagining happened?
 
 [00:09:07] Marshall Masters:  
 Well, what I'm imagining happened was that there was a sequence building.
@@ -1228,7 +1228,7 @@ Huh.
 Is is there a real Millennium Group beyond a Millennium website, but a true group like that? That's my question.
 
 [01:21:07] Art Bell:  
-You don't think I could answer that and live, do you? I appreciate your call. All right. Well, the experience of being on *Millennium*. God, I hate television. I like watching it, but I don't like being on it. And I've always had a kind of a prejudice against television. I don't know why. Yes, I do, because it's all rehearsed, and it has to be. There are so many takes to get something done. Everything has to be just right, and then of course you have to remember your lines too. And then when you're, you know, you're somebody like me, right, who is spontaneous and doesn't memorize lines, I just come in here and say whatever the hell I want to say. You know, you have trouble remembering lines, and you're nervous anyway, and that contributes to your forgetting lines and cues and all that stuff. So my experience in making Millennium was cool and fun, but God, I hate television. I really do hate television. This is the medium we're talking. The medium right here. Radio is the real medium. Television is great to watch and terrible to try to be on. West of the Rockies, you're on the air. Hello.
+You don't think I could answer that and live, do you? I appreciate your call. All right. Well, the experience of being on *Millennium*. God, I hate television. I like watching it, but I don't like being on it. And I've always had a kind of a prejudice against television. I don't know why. Yes, I do, because it's all rehearsed, and it has to be. There are so many takes to get something done. Everything has to be just right, and then of course you have to remember your lines too. And then when you're somebody like me, right, who is spontaneous and doesn't memorize lines, I just come in here and say whatever the hell I want to say. You know, you have trouble remembering lines, and you're nervous anyway, and that contributes to your forgetting lines and cues and all that stuff. So my experience in making Millennium was cool and fun, but God, I hate television. I really do hate television. This is the medium we're talking. The medium right here. Radio is the real medium. Television is great to watch and terrible to try to be on. West of the Rockies, you're on the air. Hello.
 
 [01:22:17] Caller 12:  
 Holy smokes, I'm on the air.

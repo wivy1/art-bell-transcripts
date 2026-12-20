@@ -591,7 +591,7 @@ Three. I have three cats.
 Oh, three cats. I'm sorry.
 
 [01:08:05] Art Bell:  
-Yeah, I've got kind of a story for you, Amelia. My wife Ramona died, and actually, you know, my cats at that time were about the only thing that kept me alive. You want to know the truth? And so, I spent a lot of time with them, curled up with them, and they kept me alive. I mean, I came as close to communicating. Some interesting things happened. They did keep me alive, Amelia.
+Yeah, I've got kind of a story for you, Amelia. My wife Ramona died, and actually, you know, my cats at that time were about the only thing that kept me alive, if you want to know the truth. And so, I spent a lot of time with them, curled up with them, and they kept me alive. I mean, I came as close to communicating. Some interesting things happened. They did keep me alive, Amelia.
 
 [01:08:42] Amelia Kinkade:  
 And they saved your life, didn't they?

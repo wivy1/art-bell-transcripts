@@ -14,7 +14,7 @@ You want your Saturday night back yet? Is that what this is about?
 I don't want it back. No, no, it's all yours, buddy. And what do you have planned?
 
 [00:21:01] Ian Punnett:  
-Well, first of all, let me just say, always a pleasure to hear you on. And secondly, I had a, I thought you, I got to get this to you. A friend of mine named David Mack, who writes Daredevil and a couple of other comics, written a children's book. He sent me a copy of it to give to you for Asia Rayne. Ah, about a little girl who wants to be the vet for Bigfoot, Yeti, and Loch Ness Monster and other shy creatures.
+Well, first of all, let me just say, always a pleasure to hear you on. And secondly, I had a, I thought you, I got to get this to you. A friend of mine named David Mack, who writes Daredevil and a couple of other comics. He's written a children's book. He sent me a copy of it to give to you for Asia Rayne. Ah, about a little girl who wants to be the vet for Bigfoot, Yeti, and Loch Ness Monster and other shy creatures.
 
 [00:21:30] Art Bell:  
 I know she wants to get to my Yeti. She keeps reaching out for him. Soon she'll be able to do it, and then my cats will learn real fear.

@@ -2287,7 +2287,7 @@ Okay. Please continue.
 Okay. I was hovering up above the ground, and I noticed a large group of people on the road, and I was curious, so I kind of just floated over and I looked in there, and I was really startled when I saw myself laying on the ground, and with that, I just kind of-that's last thing I remember. I was like sucked back into my body. That was just like the beginning of everything that started happening to me.
 
 [02:12:27] Art Bell:  
-Many, many people who have near-death experiences have a lot of follow-on stuff happen to them.
+Many, many people who have had near-death experiences have a lot of follow-on stuff happen to them.
 
 [02:12:33] Caller 27 (Marilyn):  
 Mm-hmm. Well, I would get these what I called visitations at night before a close friend or a relative in our family would die. I would have visitations by ghosts, and there would always be more than one night of it. So when it started, I would just be terrified because I couldn't fall asleep. I knew it would keep happening and happening. Well, one time, this visitations had started happening to me, and I knew another one was going to come that night. I had the bed pushed up against the wall, and my husband sleeping on the outside. I was kind of afraid there.
@@ -2398,7 +2398,7 @@ There was ours. There were tracks from deer, but there was no foot tracks from t
 Again, that's kind of like some kind of slip. It's you know almost like you went to another time, or another time came to you, or there was some little window of something that just should not have been.
 
 [02:19:44] Caller 29 (Walt):  
-Well, it's more like I think it was more like there was a window that came to us because about three quarters of a mile from us used to be an old farm up at this place. It's up in the state park, and there was an old farm up there because we found foundation stones from like 1810, 1835 up here, and you know kind of wondering you know wondering what happened back then that you see a young guy and a young woman and they're making tracks up through the woods, and when you leave for the day, you see no tracks in the snow from and it didn't snow, and the snow didn't melt. So
+Well, it's more like I think it was more like there was a window that came to us because about three quarters of a mile from us used to be an old farm up at this place. It's up in the state park, and there was an old farm up there because we found foundation stones from like 1810, 1835 up here, and you know kind of wondering you know wondering what happened back then that you see a young guy and a young woman and they're making tracks up through the woods, and when you leave for the day, you see no tracks in the snow from them, and it didn't snow, and the snow didn't melt. So
 
 [02:20:19] Art Bell:  
 No, I'm with you. I'm with you. I've got it, all right. Thank you very much. Well, there have been quite a few like that tonight, haven't there? Sort of little shifts or little immersions into different times, like the lady with all the contemporary things that were actually really old, not dusty, brand new, just used but really old. That's kind of like you went to a different place, a different time. East of the Rockies, you're on the air. Hello,

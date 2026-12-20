@@ -1228,7 +1228,7 @@ Something. I don't know what.
 Well, probably you are.
 
 [01:31:58] Art Bell:  
-But I guess my point is that if I can observe this, then I have to imagine that what you're doing may have some validity. I it just it you. I wonder if you're tapping into virtually the same thing in some different way or some completely different power source or what you found?
+But I guess my point is that if I can observe this, then I have to imagine that what you're doing may have some validity. I wonder if you're tapping into virtually the same thing in some different way or some completely different power source or what you found?
 
 [01:32:16] John Hutchison:  
 I feel that with the Hutchison effect apparatus, it has to be zero-point energy because it's the only energy that can deliver that amount of energy to take metal bars and twist them in knots or melt them, or much like the little battery.
@@ -2170,7 +2170,7 @@ Very much so. And and that that was my point. Even though that we've we've got s
 Oh, with the
 
 [02:15:58] Caller 1:  
-Video, and I try and I try and follow up there as well as you know whenever you have any shows on or whatnot.
+Video, and I try and follow up there as well as you know whenever you have any shows on or whatnot.
 
 [02:16:03] Art Bell:  
 All right, John, that's a worthwhile question. In other words, why not go out and educate people of science to the degree that they can at least plow into an experiment that will cause their eyes to pop open?

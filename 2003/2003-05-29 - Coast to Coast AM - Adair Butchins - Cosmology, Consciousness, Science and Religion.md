@@ -649,7 +649,7 @@ Yes, but we wouldn't survive because the contracting universe would have far too
 Oh yeah, it'd kill us, of course. So we wouldn't get to see it. But we speculate here about what would happen, right? Begin to snap back. But you don't think that's going to happen?
 
 [01:11:39] Adair Butchins:  
-No, no. The other argument is the argument for the creation, for the existence of a God, is the argument from ethics. The universal nature of ethics gives them an objective structure that can only be the result of planned creativity. In my book, I have a there are letters at the end from various religious authorities, and Rabbi Rayner writes, "I think that genuine ethical principles are, by definition, universal."
+No, no. The other argument is the argument for the creation, for the existence of a God, is the argument from ethics. The universal nature of ethics gives them an objective structure that can only be the result of planned creativity. In my book, there are letters at the end from various religious authorities, and Rabbi Rayner writes, "I think that genuine ethical principles are, by definition, universal."
 
 [01:12:16] Art Bell:  
 They appear to be, don't they?
@@ -939,7 +939,7 @@ Really.
 Yes, I consider there to be a parallel universe which has a boundary or an intersection with our universe. Now, the physical universe, with its atoms and its protons and its various and its stars and all the laws of physics, is intersected by a parallel universe which has ethics and mathematics and aesthetics, and it's intersected through consciousness throughout the universe. This is what I think.
 
 [01:38:04] Art Bell:  
-That there is a universal consciousness. There is a universe. You think there is a consciousness beyond the individual self-awareness. You think there is a greater collective consciousness.
+That there is a universal consciousness. You think there is a consciousness beyond the individual self-awareness. You think there is a greater collective consciousness.
 
 [01:38:15] Adair Butchins:  
 Well, I think that there certainly could be, and I think that the.

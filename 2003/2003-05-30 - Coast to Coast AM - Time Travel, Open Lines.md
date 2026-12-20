@@ -591,7 +591,7 @@ Yes.
 All right. All right. So, what shall we call you?
 
 [00:45:43] Caller 6 (Nunnehi):  
-I don't think you could call me a time traveler, because I don't have-I don't know how to time travel. I don't have a machine, you know.
+I don't think you could call me a time traveler, because I don't know how to time travel. I don't have a machine, you know.
 
 [00:45:51] Art Bell:  
 But you have. But you no, I meant as in a name. Let's begin simply here. What
@@ -1808,7 +1808,7 @@ Yes, sir. I wonder if you could shed a little light on a, I don't know what you'
 It's not some kind of infinite loop. It is an infinite loop. You're looking down the hallways of infinity. If you had the resolution to display it, you would in fact see. Probably, you know what you would see is a very good question.
 
 [01:54:37] Caller 19 (John):  
-Well, Mr. Bell, I happen what what I'm almost finished here. What I did was I happened to have a Macintosh, well, a computer with some software, and I was able to put the film. Now it was very tedious, and
+Well, Mr. Bell, I'm almost finished here. What I did was I happened to have a Macintosh, well, a computer with some software, and I was able to put the film. Now it was very tedious, and
 
 [01:54:54] Art Bell:  
 Some people claim Macintosh is a computer.
