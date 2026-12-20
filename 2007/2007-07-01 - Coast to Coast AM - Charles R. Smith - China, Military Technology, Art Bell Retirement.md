@@ -47,7 +47,7 @@ Well,
 Get a crow debate.
 
 [00:24:22] Art Bell:  
-Crow debate. Listen, you get it on the air like this, and that's the first step. Okay.
+A crow debate. Listen, you get it on the air like this, and that's the first step. Okay.
 
 [00:24:27] Caller 1:  
 We love you, Art.
@@ -92,7 +92,7 @@ Rick in Toronto.
 Yes. Hello, Rick.
 
 [00:26:31] Caller 3 (Rick):  
-I just like to thank you as well for all the years. I first started listening the night of the Gulf War, first one. Couldn't sleep that night and listening ever since.
+I'd just like to thank you as well for all the years. I first started listening the night of the Gulf War, first one. Couldn't sleep that night and been listening ever since.
 
 [00:26:42] Art Bell:  
 Believe me, my friend, it is my pleasure.
@@ -242,7 +242,7 @@ Oh, this is John, and here in Texas, and I just wanted to say, you know, it's sa
 Thank you, John.
 
 [00:35:03] Caller 7 (John):  
-And it's been it's an amazing program, and like I said, I'm sad to see you leave, but I know you got to do what you got to do.
+And it's been it's an amazing program, and like I said, I'm sad to see you leave, but I know you've got to do what you got to do.
 
 [00:35:10] Art Bell:  
 Right, and the program will continue, John. It's a unique program. I hope it doesn't change. It presents material that other talk shows don't even touch.
