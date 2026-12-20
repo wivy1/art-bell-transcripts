@@ -1705,7 +1705,7 @@ Okay. Well, anyway, these six points prove that that light was used to make mass
 All right. Well, we'll have to hold it right there. Do you make anything out of that, Doctor?
 
 [02:05:32] Tess Gerritsen:  
-You know, I don't. I don't know how that leads me to a creator.
+You know, I don't know how that leads me to a creator.
 
 [02:05:36] Art Bell:  
 I didn't get it either.

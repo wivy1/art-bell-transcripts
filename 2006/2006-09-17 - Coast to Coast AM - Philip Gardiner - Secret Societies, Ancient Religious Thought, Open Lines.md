@@ -697,7 +697,7 @@ Yeah, I described it before as a quasi kind of Templars, you know.
 Yeah. All right. Now on to the Da Vinci Code. I saw that. What was your opinion of the movie?
 
 [01:22:04] Philip Gardiner:  
-The book or the movie? I haven't seen the movie.
+Of the movie? I haven't seen the movie.
 
 [01:22:07] Art Bell:  
 Okay, the book.
@@ -1212,8 +1212,11 @@ Okay, there are multiple triggering platforms for the Kundalini. Okay, what you'
 [02:03:48] Art Bell:  
 Oh, okay.
 
-[02:03:49] Caller 13 (Chris):  
-They do exist. You will be drawn to them. Okay, so that does happen. It doesn't happen twenty-four-seven. It happens on the initial activation point when the energy reaches the top of your head at the fontanel. Okay, it expands and it feels like there's electricity running through the first dermal layer of your skin. It feels like electric insects that are just swirling around your head. Your body is engulfed in a huge wave of tingles and -
+[02:03:49] Art Bell:  
+They do exist.
+
+[02:03:50] Caller 13 (Chris):  
+You will be drawn to them. Okay, so that does happen. It doesn't happen twenty-four-seven. It happens on the initial activation point when the energy reaches the top of your head at the fontanel. Okay, it expands and it feels like there's electricity running through the first dermal layer of your skin. It feels like electric insects that are just swirling around your head. Your body is engulfed in a huge wave of tingles and -
 
 [02:04:21] Art Bell:  
 Yeah, that's a - yeah, perfect description, Chris. That's exactly what I experienced.

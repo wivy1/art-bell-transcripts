@@ -809,7 +809,7 @@ Oh my God!
 And she was convinced that the devil had come to collect.
 
 [01:49:46] Art Bell:  
-So I never ever ever say anything.
+Never, ever, ever say anything like that.
 
 [01:49:48] Caller 19 (Rebecca):  
 Never, no, no, no. I said you never say anything like that.

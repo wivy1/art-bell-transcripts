@@ -2043,7 +2043,7 @@ Is that something you could look at?
 Absolutely, but I mean, there's so many things that are valuable in terms of information out there, and I mean the zillion things that are interesting and are mysteries. I mean, I have some pets, and that's not one of them. Is that something you want me to look at?
 
 [02:03:53] Art Bell:  
-I don't. I don't know. I'm. I'm repeating what the caller said, Ed.
+I don't know. I'm repeating what the caller said, Ed.
 
 [02:03:56] Edward A. Dames:  
 We have not, and I have no desire to do that unless somebody asks me to for a good reason.

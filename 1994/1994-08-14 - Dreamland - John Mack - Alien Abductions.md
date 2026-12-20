@@ -367,7 +367,7 @@ Abductees will often say, by the way, during their experiences, as they would ca
 All right. Well, while we're on that subject, I interviewed Mr. Monroe from the Monroe Institute a few weeks ago, and he talks a great deal about out-of-body travel, which is clearly some sort of altered state. And I wonder if it has any relationship to either the altered states that we've been examining tonight, or whether the process, the out-of-body process, also has some relationship to what we're discussing.
 
 [00:39:03] John Mack:  
-The argument against that that Budd Hopkins and others have used is that the people are really gone. In other words, it's not just out-of-body experiences. He puts, it's out-of-the-house experience.
+The argument against that that Budd Hopkins and others have used is that the people are really gone. In other words, it's not just an out-of-body experience. As he puts it, it's an out-of-the-house experience.
 
 [00:39:16] Art Bell:  
 Yes, they're physically gone.
@@ -541,7 +541,7 @@ Is that the idea?
 Yeah, I'm sure it is. So, what do you say to that?
 
 [00:53:05] John Mack:  
-Well, I mean, I just don't. I don't know if any such. I'm not familiar with any such conspiracy. I mean, Mr. Rockefeller that has been interested in human consciousness, human development, a very quite a progressive, unusual thinker. But I don't know if he's been part of any. I know he's interested in the UFO phenomenon, and I, but I don't know if any, is being part of any kind of conspiracy.
+Well, I mean, I just don't. I don't know if any such. I'm not familiar with any such conspiracy. I mean, Mr. Rockefeller is somebody that has been interested in human consciousness, human development, a very quite a progressive, unusual thinker. But I don't know if he's been part of any. I know he's interested in the UFO phenomenon, and I, but I don't know if any, is being part of any kind of conspiracy.
 
 [00:53:34] Art Bell:  
 All right, good. On the on the toll-free line, you're on the air with Doctor Mack. Hello, where are you calling from, please? Hello there. No, you're not on the first time caller line. You're on the air with Doctor Mack.
@@ -667,7 +667,7 @@ I mean, it's the near-death experience has a whole lot of elements to it which a
 I guess I'm reaching out looking for some commonality in these varying described altered states. I wonder if there is any commonality in them.
 
 [01:04:16] John Mack:  
-Well, I think that they all they all involve the question of whether there can be a consciousness separated from the body or the brain, or whether you know whether there can be experiences not simply explainable in the ordinary physiological way. You know that there's a what Dr. Stan, Stanislav Grof calls transpersonal experiences, where our our nature or our being or our existence can travel outside of our brains or outside of our present limits of reality. I mean, I think that it has that element in common.
+Well, I think that they all they all involve the question of whether there can be a consciousness separated from the body or the brain, or whether you know whether there can be experiences that are not simply explainable in the ordinary physiological way. You know that there's a what Dr. Stan, Stanislav Grof calls transpersonal experiences, where our our nature or our being or our existence can travel outside of our brains or outside of our present limits of reality. I mean, I think that it has that element in common.
 
 [01:04:57] Art Bell:  
 Dr. Mack, what do you think, as you look down the research road, will finally put this thing in a box so that we can understand it? Will anything ever do that? Will it be physical evidence, or do you think that these alternative areas of research will finally prove to be the key to unlock all this?
@@ -702,7 +702,7 @@ Yes, ma'am.
 Doctor Mack, has any abductee that you've ever discussed abduction with ever told you that a medical doctor has advised them that they, during a skull X-ray or isotope scan, had had laser surgery on their skull, without...
 
 [01:08:22] John Mack:  
-I'm not on the skull, but I I've certainly had situations where somebody had, say, an implant in the nose, or a one man who had a very a major kind of cut in his nose following an abduction, and then it healed up in a couple of days. And a man looked in his nose and said, "There must be some extraordinary surgery went on here." You know, I mean, that this this was healed up so fast, or there people be asked, "Have you had any surgery?" In other cases, "Have you had any surgery done to your mouth?"
+I'm not on the skull, but I I've certainly had situations where somebody had, say, an implant in the nose, or a one man who had a very a major kind of cut in his nose following an abduction, and then it healed up in a couple of days. And a man looked in his nose and said, "There must be some extraordinary surgery went on here." You know, I mean, that this this was healed up so fast, or there people be asked, "Have you had any surgery?" In other cases, "Have you had any surgery done to your nose or to your mouth?"
 
 [01:09:01] Caller 12:  
 I had this kind of question asked me in 1976 during the isotope scan, and I had no skin scar, but I was shown an incision that the doctor claimed was a... or shown, you know, the isotope scan thing on the whatever those right things was during the scan that I had a size of about a half dollar circle on my right skull.

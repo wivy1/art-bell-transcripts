@@ -1292,7 +1292,7 @@ No, it grabs onto the jet stream and slams it down the.
 Maybe the only answer is they're testing.
 
 [02:16:31] Caller 1:  
-That could be, Sean. I've got one quick question about the last two popes after John Paul.
+That could be. Hey, Sean, I've got one quick question about the last two popes after John Paul.
 
 [02:16:36] Sean David Morton:  
 Okay.
@@ -1649,7 +1649,7 @@ Welcome back.
 Ah, thank you.
 
 [02:42:21] Caller 7:  
-Just had to say that I know Bugsy. I think you're so powerful on the radio. I got your cold or your flu.
+Just had to say that I know it bugs you. I think you're so powerful on the radio. I got your cold or your flu.
 
 [02:42:26] Art Bell:  
 Oh no.

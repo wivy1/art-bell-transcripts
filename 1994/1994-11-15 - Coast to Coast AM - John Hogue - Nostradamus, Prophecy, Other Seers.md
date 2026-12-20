@@ -1395,7 +1395,7 @@ Yeah.
 Look, I've got four very fast questions here, and I'd like fast answers if we can get them. One, this comes by fax. Have a few questions on different areas of interest. One, are there any predictions about the fall of the English monarchy?
 
 [03:10:16] John Hogue:  
-Well, there are some that could be applied to it. A change of reign has come up a few times. I've even commented on it in the previous book. However, it is pretty obscure. It could be a change of, or the reign of centuries, which, or the reign of many things. So there again, there are many Nostradamus quatrains that really expose the interpreter and the interpretation, rather than actually clarify a future event.
+Well, there are some that could be applied to it. A change of reign has come up a few times. I've even commented on it in the previous book. However, it is pretty obscure. It could be a change of the reign of centuries, or the reign of many things. So there again, there are many Nostradamus quatrains that really expose the interpreter and the interpretation, rather than actually clarify a future event.
 
 [03:10:50] Art Bell:  
 There have been very recent difficulties, as you know, for the monarchy.

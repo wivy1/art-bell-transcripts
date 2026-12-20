@@ -1491,7 +1491,7 @@ And actually, he wrote a paper that was published, and of course, I have it cite
 Okay. Yes, this is very important stuff. I'm going to get hold of Dean Radin on this issue as well.
 
 [01:57:02] Dianne Arcangel:  
-So that would be great.
+That would be great.
 
 [01:57:04] Art Bell:  
 Yeah, that would be great. I'd really like to know what they were looking at the spectrum, what they were seeing, and then what they did not see. What was Mr. Anderson's intent?

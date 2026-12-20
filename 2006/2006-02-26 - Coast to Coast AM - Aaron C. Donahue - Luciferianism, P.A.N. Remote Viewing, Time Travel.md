@@ -953,7 +953,7 @@ But we all manipulate our future. We all create our own future. It's just knowin
 Okay, again, we're on break. Are are you actually talking about physical transportation into the past?
 
 [01:15:17] Aaron C. Donahue:  
-I'm talking about information systems of information. You will never be able to take your body. We don't. We are not smart enough to create technology to travel physically in the past.
+I'm talking about information systems of information. You will never be able to take your body. We're not smart enough to create technology to travel physically in the past.
 
 [01:15:30] Art Bell:  
 All right.
@@ -2192,7 +2192,7 @@ We are winning, and you're going to see a great spiritual change throughout the 
 All right, we are at the end of the program, so I hope that you feel like you got to say what you wanted to say in the hours we had.
 
 [02:30:01] Aaron C. Donahue:  
-Art, you're wonderful. Of course. There's so much more. Well, excuse me, I could go on for another ten hours.
+Aren't you wonderful? Of course. There's so much more. Well, excuse me, I could go on for another ten hours.
 
 [02:30:07] Art Bell:  
 Well, it sounds like you could, and and I'm sure we'll give you another opportunity to come back and do some more. Bless you. I appreciate it, and have a good night.

@@ -41,7 +41,7 @@ So I stepped out on my front porch, and I looked again. These lights were very s
 I have your good drawing from your letter, and for listeners, you've got a rectangle that has those red and green lights around it. And then, if people could imagine taking a triangle and lying it on its side, that would be what it transformed into. Correct?
 
 [00:08:02] Tina (recording):  
-Yes, ma'am. Exactly. And the thing that amazed me is that I had no fear whatsoever. Neither one of my dogs were concerned about it, and not make a sound, nor did it move. Like I said, it went from the Christmas tree lights going clockwise to this solid white light, and changed. Hey, right.
+Yes, ma'am. Exactly. And the thing that amazed me is that I had no fear whatsoever. Neither one of my dogs were concerned about it, and it did not make a sound, nor did it move. Like I said, it went from the Christmas tree lights going clockwise to this solid white light, and changed. Hey, right.
 
 And whatever's going on in these mountains, I think they are interested in. I was informed that there is a military base in this area. I do not know the name, but there is an old ammunition dump that supposedly the military is destroying this old ammunition, and there are times that you can hear this, the bang or the boom of exploding ammunition.
 
@@ -968,7 +968,7 @@ That's better. Thank you.
 Okay.
 
 [01:15:27] Art Bell:  
-It's like there was another phone off the hook.
+It's like there was another phone off the hook or something.
 
 [01:15:29] J.W. McGinnis:  
 Yeah, it seemed that way to me. I was barely hearing you.

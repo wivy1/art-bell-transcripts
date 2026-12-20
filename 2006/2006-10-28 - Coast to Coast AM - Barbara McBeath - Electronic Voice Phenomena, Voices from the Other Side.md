@@ -1805,8 +1805,11 @@ Yeah. Well, as many people as you have taped, I'm just beginning to wonder.
 [02:26:40] Barbara McBeath:  
 Well, especially the children.
 
-[02:26:42] Caller 16 (Paula):  
-Yes, I know. That's really got me upset.
+[02:26:42] Barbara McBeath:  
+Yes, I know.
+
+[02:26:43] Caller 16 (Paula):  
+That's really got me upset.
 
 [02:26:45] Barbara McBeath:  
 It is upsetting because it's just thrown my perception of what happens to little children right out the window.

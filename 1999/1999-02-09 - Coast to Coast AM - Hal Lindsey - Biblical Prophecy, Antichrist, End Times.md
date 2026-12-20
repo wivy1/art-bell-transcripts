@@ -2837,7 +2837,7 @@ Okay.
 Is that man himself is the one who brings such destruction on the planet that all life is almost wiped out, which shows us that that couldn't have happened before today when we have weapons of mass destruction.
 
 [02:50:59] Caller 17 (Karen):  
-All right, and I've got another question for you. This is kind of off the wall, maybe. Christ was walking upon the earth, and He came upon the possessed man that had the demons in Him that called themselves Legion, and when they knew that He was going to expel them, all right, they pleaded with Christ to send them into a herd of swine rather than just expel them. Why do you think this would be? Is there something to dimensionality, the places where the soul can be and where it can return from, or where it just goes and poof, it's gone?
+All right, and I've got another question for you. This is kind of off the wall, maybe. In demon possession, whenever Christ was walking upon the earth, and He came upon the possessed man that had the demons in Him that called themselves Legion, and when they knew that He was going to expel them, all right, they pleaded with Christ to send them into a herd of swine rather than just expel them. Why do you think this would be? Is there something to dimensionality, the places where the soul can be and where it can return from, or where it just goes and poof, it's gone?
 
 [02:51:38] Art Bell:  
 Oh yes, actually, a very good question. Now, let me.
@@ -2891,7 +2891,7 @@ Yeah, and I've seen too. I've seen on there were three occasions. But I believe 
 You think it could obviously you lean toward the possibility of it being demonic,
 
 [02:53:38] Hal Lindsey:  
-Right? Is they certainly have the power to materialize things.
+Right. Because they certainly have the power to materialize things.
 
 [02:53:44] Art Bell:  
 I also interview a lot of scientists, and one of my favorite is Dr. Michio Kaku, New York City University, theoretical physicist, and he strongly believes that we are but one dimension, and that ultimately there will be discovered as many as ten to twelve or more dimensions.
