@@ -14,7 +14,7 @@ Once again, here I am in a moment. Graham Hancock. You should know who Graham Ha
 Hi, how are you?
 
 [00:03:24] Art Bell:  
-I'm just fine, Graham. Very honored to have you back on again.
+Hi, I'm just fine, Graham. Very honored to have you back on again.
 
 [00:03:28] Graham Hancock:  
 Thanks. It's a pleasure. It's a pleasure to be on. And I suppose it's deep in the night where you are, and I'm looking at a misty morning in the southwest of England here.

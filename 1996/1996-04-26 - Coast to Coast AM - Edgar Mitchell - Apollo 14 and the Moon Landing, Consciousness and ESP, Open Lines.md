@@ -1619,7 +1619,7 @@ Not really exceed the speed of light, but but it would appear that one is exceed
 Is this a theory that embraces virtually folding, sort of folding space, so that you, in effect, jump from point to point?
 
 [01:56:22] Edgar Mitchell:  
-No, that's that is the wormholes or tunneling tunneling approach. Now this is goes right to the very definition of what is the speed of light, and it's the electrical and magnetic permea. It's associated with the electric magnetic permeability of the of the medium, and if you can modify that, then you could modify the apparent speed of light. But it's very far out. There's just a few papers been written on it, and it's being looked at at this point. But it holds some promise from a from a scientific point of view. Very, very hard nosed approach to it.
+No, that is the wormholes or tunneling approach. No, this goes right to the very definition of what is the speed of light, and it's the electrical and magnetic permea. It's associated with the electric magnetic permeability of the of the medium, and if you can modify that, then you could modify the apparent speed of light. But it's very far out. There's just a few papers been written on it, and it's being looked at at this point. But it holds some promise from a from a scientific point of view. Very, very hard nosed approach to it.
 
 [01:57:00] Art Bell:  
 All right. One of the things that Richard C. Hoagland may not be so far out on, and that you may wish to comment on, is he talks about a new type of physics that seems to sound a lot like what Tesla worked on, that that seems to relate to something you've talked about, this zero point energy.
@@ -2020,7 +2020,7 @@ Closer to the Native American model,
 It's very close to the Native American model and virtually all of the early models. Yeah, and and I think we will find it very productive if we continue to develop that model of the interconnectedness of things and how everything relates to each other, and the fact that these effects take place is hardly disputable. It is the meaning or the interpretation that is in question here.
 
 [02:34:41] Art Bell:  
-All right, fascinating. I do you do you think, given the direction that you see and I see, we're headed toward a a good outcome or without change a catastrophic outcome?
+All right, fascinating. Do you think, given the direction that you see and I see, we're headed toward a good outcome or without change a catastrophic outcome?
 
 [02:34:57] Edgar Mitchell:  
 Well, without change, it can be very catastrophic. But that is precisely the point. With change, with human awareness, with human willingness to take responsibility for some of these actions, then the outcome can be very very beneficial. What the futurist is looking for is sustainable processes, and right now we're creating processes that are not sustainable.
@@ -2207,7 +2207,7 @@ It's two dimensional and three dimensional, and it turns out that the brain cons
 Fascinating. Okay, we are the sum total of our experiences and maybe more. We are now entering an age where all kinds of memory and computer tricks are possible, and storage and speed or increasing of CPUs, will the day not come when information may be exchanged between biological entities and machines, or or at least I guess what we call machines now may become part biological themselves.
 
 [02:53:44] Edgar Mitchell:  
-Well, I kind of question that, and this this is a central point, so we can't be too adamant about it. But it's the fact that the inner experience of a silicon chip is probably quite different than the inner experience of a carbon based brain. So it's not likely that we will have androids that are very good humans. is it because of this subtle difference in non-locality or inner experience, which goes to our intuition, our ESP, etc., etc., all of which we humans experience because of the particular nature of our carbon-based mind, brain, spirit, if you will, which is somewhat different than a silicon silicon entity.
+Well, I kind of question that, and this is a central point, so you can't be too adamant about it. But it's the fact that the inner experience of a silicon chip is probably quite different than the inner experience of a carbon based brain. So it's not likely that we will have androids that are very good humans. is it because of this subtle difference in non-locality or inner experience, which goes to our intuition, our ESP, etc., etc., all of which we humans experience because of the particular nature of our carbon-based mind, brain, spirit, if you will, which is somewhat different than a silicon silicon entity.
 
 [02:54:35] Art Bell:  
 It is, but there are people who talk of biologically based or hybrid computers of the future.

@@ -1137,7 +1137,7 @@ All right.
 And see what happens.
 
 [01:25:12] Art Bell:  
-All right, see what happens. Indeed, hold on, Ed. We'll be back to you after the break. We are obligated to do that, and we'll get some news and information. Then we'll be back. We'll talk about the People's Republic of China and the most secret weapons program that they have because Ed apparently knows what it is from the high desert in the middle of the night. This is coast to coast AM.
+All right, see what happens. Indeed, hold on, Ed. We'll be back to you after the break. We are obligated to do that, and we'll get some news and information. Then we'll be back. We'll talk about the People's Republic of China and the most secret weapons program that they have because Ed apparently knows what it is from the high desert in the middle of the night. This is Coast to Coast AM.
 
 [01:25:37] Ross Mitchell (recording):  
 Subscribe to After Dark. Call toll free 1-888-727-5505. Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT and T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
@@ -1466,7 +1466,7 @@ No, they are not. They're aware of the possibility. But even if they're aware of
 Our CIA guys, who you know, were hired guns. They're not allowed to have any identifying characteristics, including tattoos. All their weapons are marked. You know, they're from Bulgaria and Sweden or wherever the heck. you don't have have chain of custody tracked back to the United States. What it's all about.
 
 [01:46:35] Art Bell:  
-Gotcha, Ed. All right, stand by. We've got a lot of territory to cover. To be sure. Can you imagine letting a weapon of that nature go? No matter who it was who let it go, and suddenly all the wheat everywhere simply began to die, and pretty quickly at that. From the high desert in the middle of the night. This is coast to coast AM.
+Gotcha, Ed. All right, stand by. We've got a lot of territory to cover. To be sure. Can you imagine letting a weapon of that nature go? No matter who it was who let it go, and suddenly all the wheat everywhere simply began to die, and pretty quickly at that. From the high desert in the middle of the night. This is Coast to Coast AM.
 
 [01:47:14] Unknown Speaker 2:  
 Gone.
@@ -1695,7 +1695,7 @@ It's one of the reasons you're there.
 One of the reasons, yes.
 
 [02:08:03] Art Bell:  
-Okay, hold on. We will come back, and we've got one more hour of sheer terror ahead. My guest is Major Ed Dames, otherwise known as Doctor Doom for reasons that, if you've been listening, are already apparent. I don't know if I like the idea of being able to look into the future and maybe even my future. At any rate, we'll continue to probe from the high desert. This is coast to coast AM.
+Okay, hold on. We will come back, and we've got one more hour of sheer terror ahead. My guest is Major Ed Dames, otherwise known as Doctor Doom for reasons that, if you've been listening, are already apparent. I don't know if I like the idea of being able to look into the future and maybe even my future. At any rate, we'll continue to probe from the high desert. This is Coast to Coast AM.
 
 [02:08:59] Unknown Speaker 2:  
 You,

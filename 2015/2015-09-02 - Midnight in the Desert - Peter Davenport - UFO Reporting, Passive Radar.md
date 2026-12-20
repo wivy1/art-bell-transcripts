@@ -326,7 +326,7 @@ Unless it's Photoshop.
 Yeah, exactly, and set up a system of passive radar to see what we can detect.
 
 [00:45:32] Art Bell:  
-All right, all right. You're really onto it, buddy. Hold on, we're at a break. We'll be back. Think of it, folks. I think I know the answer of how to get this going. This is midnight in the desert. We'll be right back.
+All right, all right. You're really onto it, buddy. Hold on, we're at a break. We'll be back. Think of it, folks. I think I know the answer of how to get this going. This is Midnight in the Desert. We'll be right back.
 
 [00:45:52] Ross Mitchell (recording):  
 Coming to you at the speed of light in the darkness. This is Midnight in the Desert with Art Bell. Now here's Art.
@@ -710,7 +710,7 @@ Yes.
 And for that article, I contacted my the special agents who had with whom I had met on the East Coast, who had contacted me on April 22nd, 1997.
 
 [01:31:16] Art Bell:  
-All right, I'm sorry to break you off, but I'm going to have to do it. We'll come back and we'll talk about contacts from the FBI and the CIA. Really, the CIA contacted Peter Davenport. Interesting. Rocking through the night. This is midnight in the desert.
+All right, I'm sorry to break you off, but I'm going to have to do it. We'll come back and we'll talk about contacts from the FBI and the CIA. Really, the CIA contacted Peter Davenport. Interesting. Rocking through the night. This is Midnight in the Desert.
 
 [01:31:38] Ross Mitchell (recording):  
 It's not radio, but it is what's next, exclusively on the Dark Matter Digital Network. Midnight in the Desert with Art Bell. Now here's Art.
