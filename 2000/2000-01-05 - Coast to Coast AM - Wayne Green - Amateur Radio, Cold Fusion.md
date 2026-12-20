@@ -428,10 +428,10 @@ I recognize your method is a far better method for attaining the higher speeds. 
 It is certainly going down and down as far as newcomers are concerned. But then there has been virtually no promotion.
 
 [00:52:47] Art Bell:  
-That's
+That's right.
 
 [00:52:47] Wayne Green:  
-Right. I give lectures at colleges on entrepreneurialism and starting small businesses and so forth. And I always ask the classes that I'm lecturing. I say, you know, how many of you here are familiar with amateur radio? And I'll have maybe fifty or sixty people there, and two hands will go up, and one will say, " That's like CB, isn't
+I give lectures at colleges on entrepreneurialism and starting small businesses and so forth. And I always ask the classes that I'm lecturing. I say, you know, how many of you here are familiar with amateur radio? And I'll have maybe fifty or sixty people there, and two hands will go up, and one will say, "That's like CB, isn't it?"
 
 [00:53:11] Art Bell:  
 Yeah. Or try asking a harder question: How many of you hold licenses?
@@ -617,7 +617,7 @@ Yes, but now it's spreading like the Melissa virus.
 Well, one of the reasons that it's spreading is that there has been no good test case to fight it. And one of the things that I wanted to do many years ago, and I formed a group to do this called the Institute of Amateur Radio, and we put in we put aside a fund to help any amateur with a legal battle that would affect all of amateur radio. And the ARRL did everything they could to put the Institute of Amateur Radio out of business.
 
 [01:08:17] Art Bell:  
-Why? I mean, now because that's a very serious allegation. This is an organization that supposedly speaks in behalf of hams to the government, to the FCC. So why would they do things to hurt ham radio?
+Why? I mean, now because that's a very serious allegation. This is an organization that supposedly speaks on behalf of hams to the government, to the FCC. So why would they do things to hurt ham radio?
 
 [01:08:29] Wayne Green:  
 They considered it to be a in competition, and they with what like any other organization. They
@@ -629,7 +629,7 @@ With what
 With the ARRL, even though they were not funding any amateurs in their legal battles.
 
 [01:08:46] Art Bell:  
-Yeah, see, I talked to a couple of hams recently who said my town is making me take down my antenna or lower my antenna or whatever, and they went to the ARRL, who's you know you pay dues to, and they say they will help you out in legal battles. And the ARRL told him to get lost.
+Yeah, see, I talked to a couple of hams recently who said my town is making me take down my antenna or lower my antenna or whatever, and they went to the ARRL, who's you know you pay dues to, and they say they will help you out in legal battles. And the ARRL told them to get lost.
 
 [01:09:02] Wayne Green:  
 That's right. Well, the best that you can get is some copies of past legal rulings on that from the ARRL. But it seemed to me that these were battles that were worth fighting, and so I started the Institute of Amateur Radio for that purpose. But the ARRL figured that that was competition for them. Now you know if somebody starts another medical association, the AMA is going to spend whatever it takes to put them out of business, as they did with homeopathy,
@@ -3191,7 +3191,7 @@ Currently, it went smoother than a baby's bottom. We had nothing happen.
 Right.
 
 [03:07:48] Caller 28 (Ed):  
-Eventually, they end up sending everybody home pretty early.
+Eventually, they ended up sending everybody home pretty early.
 
 [03:07:51] Art Bell:  
 Well, I'm sure they were happy about that.
@@ -3434,7 +3434,7 @@ Yes, sir.
 And the guy called a little bit ago about running HF mobile. I used to do that quite a bit.
 
 [03:14:38] Art Bell:  
-I was trying to explain to him you could sit in there and talk to the world.
+I was trying to explain to him he could sit in there and talk to the world.
 
 [03:14:42] Caller 31 (Rick):  
 Yeah. Yeah, I used to talk to a guy up in Pennsylvania every morning and New Zealand.
@@ -3503,7 +3503,7 @@ Yeah,
 I know. Rush takes the position that global warming is bunk, but it's not, and he's in a dispute with the top U.S. meteorological person in America and Britain, which just issued a joint statement to the contrary, Rush is taking a political position on a scientific reality.
 
 [03:18:28] Caller 32:  
-Okay. No, I just ordered your book. I'm kind of interested into hearing what it had to say.
+Okay. No, I just ordered your book. I'm kind of interested in hearing what it had to say.
 
 [03:18:35] Art Bell:  
 Well, if you were on my website, you go up there and you read the climate statement just issued by the two top people in America and Britain. Read that. All right.
@@ -3557,7 +3557,7 @@ Well, I just well, I solved the Y2K problem. You wouldn't believe the problems I
 So it was you, huh?
 
 [03:19:34] Caller 33 (Dave):  
-Oh yeah, it all hit me. But I got a new computer up now, and finally got the SETI screensaver.
+Oh yeah, it all hit me. But I got a new computer up now, and I finally got the SETI screensaver.
 
 [03:19:41] Art Bell:  
 Oh, you mean your computer died?

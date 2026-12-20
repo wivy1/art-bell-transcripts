@@ -1529,7 +1529,7 @@ And I would say to you, look, if anybody thinks that that's that makes the case 
 Well, wait a minute now, Michael. It does make the case true or not true. If you got negatives and it turned out they were hoaxed, then you might as well take that whole story and just toss it out the window.
 
 [02:08:41] Michael Horn:  
-Well, here, okay. Let me. Here's something I think we could even look at just for a moment as a as an interim step before I go to Switzerland and try and get negatives. There is a video that Meier took in 1981. It is taken on a bright sunny day outside where he is approximately 300 300 feet from a tree on a hill, with a 14-foot bizarre-looking metallic UFO hovering in front of it.
+Well, here, okay. Let me. Here's something I think we could even look at just for a moment as a as an interim step before I go to Switzerland and try and get negatives. There is a video that Meier took in 1981. It is taken on a bright sunny day outside where he is approximately 300 feet from a tree on a hill, with a 14-foot bizarre-looking metallic UFO hovering in front of it.
 
 [02:09:08] Art Bell:  
 All right, hold that thought. We're at the top of the hour. We'll come back to the evidence, the negatives, and the quest for the negatives, which would perhaps be the holy grail, or maybe not. Maybe, as he says, it wouldn't matter. They'd get the negatives, and they'd rip those apart too. I call them pixel people. I know.

@@ -227,10 +227,10 @@ Yes.
 And if any of the viewers would know how to contact,
 
 [00:20:36] Art Bell:  
-We only have listeners. We're radio, not right.
+We only have listeners. We're radio, not TV.
 
 [00:20:38] Caller 5 (Thomas):  
-Any of the listeners would know how to contact him. I'm sorry.
+Right. Any of the listeners would know how to contact him. I'm sorry.
 
 [00:20:41] Art Bell:  
 All right. Well, then send me some email if that's the case, or is it just fool's gold? Huh? Remember those Arctic flights, folks? Just take a break from the movies. Crack those windows open and take a look.
@@ -950,10 +950,10 @@ Uh-huh.
 I think it tends to. It's not fatal to it, but it tends to weaken it because my basic notion is that life will arise relatively routinely as a matter of kind of the laws of chemistry that are programmed in programmed into our universe.
 
 [01:16:54] Art Bell:  
-And if we're alone.
+And if we're alone?
 
 [01:16:56] James Gardner:  
-Well, I mean, there's two two ways to view that. If we're alone, you know, all the eggs are in our basket. The theory. My theory still could work, but it becomes a lot less plausible.
+Well, I mean, there's two ways to view that. If we're alone, you know, all the eggs are in our basket. The theory. My theory still could work, but it becomes a lot less plausible.
 
 [01:17:11] Art Bell:  
 Yes, that's right. So then you must be.

@@ -1966,7 +1966,7 @@ Well, the easiest way is to go to my website, which is `www.synchronizeduniverse
 I'm sure we have a link.
 
 [02:09:55] Claude Swanson:  
-Order it there, and synchronized has a Z in it. Some people, the English, you have put S's in that word, but it has a Z in American. So, but that's the best way to buy it.
+Order it there, and synchronized has a Z in it. Some people, the English, you have to put S's in that word, but it has a Z in it in American. So, but that's the best way to buy it.
 
 [02:10:07] Art Bell:  
 Okay. And so you sort of, I don't know, chapter by chapter, try and bring all the proof together.

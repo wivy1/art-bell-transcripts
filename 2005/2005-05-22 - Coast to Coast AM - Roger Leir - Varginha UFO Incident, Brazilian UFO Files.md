@@ -1630,7 +1630,7 @@ Right. Blood sample of alien blood and bone. They sent them both to the lab. So 
 Right.
 
 [02:20:11] Roger Leir:  
-So he watched it, and in a 24-hour period everything healed, including the skin.
+So he watched it, and he said in a 24-hour period everything healed, including the skin.
 
 [02:20:19] Art Bell:  
 Okay. So right now we have a healthy, healed alien, and soon we have a dead alien. I mean, how do we get from there to there?
@@ -1654,7 +1654,7 @@ I asked the doctor, as any curious person would ask, medical and otherwise, "Did
 Thank you. Yes.
 
 [02:22:12] Roger Leir:  
-He became silent, and he said, "Well, I'm going to tell you something that happened in the operating room. You can believe it or not." He said, "When we, was almost finished the surgery," he said the room began to fill with a greenish haze. He didn't know whether it was coming from the creature or whether it was coming from somewhere else. He didn't know whether it was going to be toxic. They didn't smell anything, and as the room filled with this greenish haze, he turned around and he saw that the source of it was the being laying on the table. He locked eyes with the creature, which he didn't want to do, and he said at this point he could not remove his eyes, and he said that it downloaded into his head is the best way he could describe it these thoughtgrams, and he said it was like somebody had physically taken a rubber hammer and hit him over the head time after time after time after time after time, resulting in something that was akin to the worst possible migraine headache with nausea and vomiting, which lasted for over two weeks.
+He became silent, and he said, "Well, I'm going to tell you something that happened in the operating room. You can believe it or not." He said, "When we, was almost finished the surgery," he said the room began to fill with a greenish haze. He said he didn't know whether it was coming from the creature or whether it was coming from somewhere else. He didn't know whether it was going to be toxic. They didn't smell anything, and as the room filled with this greenish haze, he turned around and he saw that the source of it was the being laying on the table. He locked eyes with the creature, which he didn't want to do, and he said at this point he could not remove his eyes, and he said that it downloaded into his head is the best way he could describe it these thoughtgrams, and he said it was like somebody had physically taken a rubber hammer and hit him over the head time after time after time after time after time, resulting in something that was akin to the worst possible migraine headache with nausea and vomiting, which lasted for over two weeks.
 
 [02:23:27] Art Bell:  
 Was he being? Was information being imparted with every hit of the mallet?

@@ -722,7 +722,7 @@ Yeah, that's about it.
 Oh man, that's so incredible. Maybe it's just the fact that we never thought of it the right way, and nanotechnology wasn't there to give us the final material answers. That's incredible.
 
 [01:13:20] Douglas Mulhall:  
-Well, this guy also got the right idea. You know, instead of this, the idea was really stuck for about 18 months because people said, " Oh, we're going to have to build this huge, you know, 20 twenty-mile high tower and everything else, and this guy went, well, you know, why don't we just drop a ribbon down? And everyone went, oh yeah, right. And this actually happened at a conference this month at Los Alamos, so it's quite new the development.
+Well, this guy also got the right idea. You know, instead of this, the idea was really stuck for about 18 months because people said, " Oh, we're going to have to build this huge, you know, 20-mile-high tower and everything else, and this guy went, well, you know, why don't we just drop a ribbon down? And everyone went, oh yeah, right. And this actually happened at a conference this month at Los Alamos, so it's quite new the development.
 
 [01:13:45] Art Bell:  
 And so, if you think about it, there wouldn't be friction really once this was established. You've got something rotating at the same speed as the Earth. That's what being in geosynchronous orbit means. It means satellite relative to Earth is staying in exactly the same spot. So there wouldn't be any friction because everything's moving together as the Earth turns, as it were, right?

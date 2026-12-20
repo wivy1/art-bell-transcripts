@@ -404,7 +404,7 @@ I don't know any more than what you just said because he said the same to us. He
 Well, I can help you out with the photos.
 
 [00:28:04] Seth Shostak:  
-Well, okay, I should check them out. But I have a feeling, you know, they're going to be launching a new probe to Mars in a couple of weeks. I think you know about that, the Odyssey spacecraft. Yes. Yes. And that's going to have a camera on board. They'll have a lot of instruments on board, but one of the things that'll have on board is a camera that'll be pretty high resolution, a lot better than the old Viking photos. Not quite as good as the Mars Global Surveyor that's orbiting our little ruddy buddy right now.
+Well, okay, I should check them out. But I have a feeling, you know, they're going to be launching a new probe to Mars in a couple of weeks. I think you know about that, the Odyssey spacecraft. Yes. Yes. And that's going to have a camera on board. It'll have a lot of instruments on board, but one of the things it'll have on board is a camera that'll be pretty high resolution, a lot better than the old Viking photos. Not quite as good as the Mars Global Surveyor that's orbiting our little ruddy buddy right now.
 
 [00:28:30] Art Bell:  
 Yeah. Speaking of the surveyor, let me just stop you one second. I don't know if you're up on the breaking news or not. Are you up on the news about the Polar Lander?
@@ -461,7 +461,7 @@ Anyway, optical SETI. Now, obviously, we're not lighting fires except for the on
 Exactly. I mean, Saddam Hussein has tried a little bit of optical SETI by lighting fires in Kuwait.
 
 [00:30:51] Art Bell:  
-That's right. What are we really looking for in the way in flashing lights? Are you talking about lasers, for example?
+That's right. What are we really looking for in the way of flashing lights? Are you talking about lasers, for example?
 
 [00:31:00] Seth Shostak:  
 Exactly what we're talking about. Lasers, you know, are fairly recent invention, and that's probably why we're doing more radio SETI perhaps than optical SETI. Well, we are doing more radio SETI. That may just be an historical accident. We invented radio before we invented lasers.
@@ -767,7 +767,7 @@ No, it's true.
 And so a civilization like that might keep a pretty low profile.
 
 [00:46:40] Art Bell:  
-So in other words, the length of time that a civil any given civilization we can set up a hypothesis here they'd be transmitting high powered television, radar, microwave, radio. It'd be a pretty small amount of time, actually, wouldn't it? If they progress technically as we have.
+So in other words, the length of time that a civil any given civilization we can set up a hypothesis here they'd be transmitting high powered television, radar, microwave, radio. It'd be a pretty small amount of time, actually, wouldn't it? If they progressed technically as we have.
 
 [00:47:04] Seth Shostak:  
 If they follow our path of development, and you know maybe ours is typical. Yes, the bottom line there is that maybe they're only noisy for you know, 100 years, 200 years, or even less.
@@ -842,7 +842,7 @@ Okay, okay, you're talking about intelligent life. I'm going to say if you're wi
 Well, let's reject stupid life for the argument here.
 
 [00:52:57] Seth Shostak:  
-Okay, if you're talking intelligent life, there's a whole bunch of things you need. Of course, you need that planet that's going to spawn a little bit of biology.
+Okay, if you're talking intelligent life, there are a whole bunch of things you need. Of course, you need that planet that's going to spawn a little bit of biology.
 
 [00:53:05] Art Bell:  
 Yes.
@@ -989,7 +989,7 @@ We could, yeah, absolutely. It's the best spot.
 I mean, they even have big craters up there where you could build an Arecibo-like thing.
 
 [01:02:42] Seth Shostak:  
-Well, I've seen drawings where they've people, you know, sort of filled in a whole slew of craters with antennas and just perfectly situated there. And in fact, there was a French astronomer, Jean Heidmann. He just died a couple of months ago, but he spent quite a bit of time looking over maps of the moon, trying to figure out well, which crater should we put a telescope in? I mean, very serious. And he found a telescope. Oh, sorry, he found a crater. It would be better if he'd found a telescope. He found a crater just around the edge, one edge of the moon from here. Okay, you don't want to put all the way around the backside. I mean, that would work, but you've got to get the signals back to Earth somehow. It's no good having the telescope there. You got to get the information back to.
+Well, I've seen drawings where they've people, you know, sort of filled in a whole slew of craters with antennas and just perfectly situated there. And in fact, there was a French astronomer, Jean Heidmann. He just died a couple of months ago, but he spent quite a bit of time looking over maps of the moon, trying to figure out well, which crater should we put a telescope in? I mean, very serious. And he found a telescope. Oh, sorry, he found a crater. It would be better if he'd found a telescope. He found a crater just around the edge, one edge of the moon from here. Okay, you don't want to put it all the way around the backside. I mean, that would work, but you've got to get the signals back to Earth somehow. It's no good having the telescope there. You got to get the information back to.
 
 [01:03:30] Art Bell:  
 Oh, you just put something orbiting the moon.
@@ -1109,7 +1109,7 @@ That's what they tell me.
 Yep, getting close to artificial intelligence, and is it not possible that a civilization hundreds of years, which is not very much, ahead of ours, would not be a biological civilization anymore? It might be a civilization of machines.
 
 [01:10:57] Seth Shostak:  
-I think that's very possible. I mean, if you look at the sorts of things that are going to happen to us in you know the next 20, 30, 40, 50 years, there are three things that strike me. I think one of your guests, Michio Kaku, has you know written books on this by talking to a lot of people about what they think is going happen in the next 100 years, but three things strike me. One is, of course, we're finally understanding biology, and you know the immediate consequence of that will be to cure a lot of disease, but also to encourage us to have designer babies and you know other things like that. But that's obviously going to shake society up. You know, you suddenly double the lifespan of everybody. Doubling the lifespan is not such a big deal, but of course, if you really begin to increase the lifespan, if you increase your lifespan to 8,000 years, I think, which is a long time. Of course, can you imagine going to the dentist for 8,000 years? No. But you wouldn't go. You wouldn't go to the local supermarket if you lived for 8,000 years, because at 8,000 years, it turns out that the chance that you'll get killed in an automobile accident are essentially 100%.
+I think that's very possible. I mean, if you look at the sorts of things that are going to happen to us in you know the next 20, 30, 40, 50 years, there are three things that strike me. I think one of your guests, Michio Kaku, has you know written books on this by talking to a lot of people about what they think is going to happen in the next 100 years, but three things strike me. One is, of course, we're finally understanding biology, and you know the immediate consequence of that will be to cure a lot of disease, but also to encourage us to have designer babies and you know other things like that. But that's obviously going to shake society up. You know, you suddenly double the lifespan of everybody. Doubling the lifespan is not such a big deal, but of course, if you really begin to increase the lifespan, if you increase your lifespan to 8,000 years, I think, which is a long time. Of course, can you imagine going to the dentist for 8,000 years? No. But you wouldn't go. You wouldn't go to the local supermarket if you lived for 8,000 years, because at 8,000 years, it turns out that the chance that you'll get killed in an automobile accident are essentially 100%.
 
 [01:12:04] Art Bell:  
 Yeah, I suppose.
@@ -1148,7 +1148,7 @@ Yes, yes, indeed, and a machine would be very fast. So conceivably there would b
 That's possible. It's really tough to. I mean, I think you're right, Art, and I occasionally say this that I'm willing to bet anybody a cup of coffee that when we make that first contact via some SETI experimenter, maybe an astronomer will find something, you know, outside of a SETI experiment. But whenever we make that first contact, I'm willing to bet anybody a cup of coffee that what's at the other end, what's behind the microphone, is not a soft, squishy alien made out of protoplasm or anything like protoplasm, but is some sort of machine intelligence. And it's very hard to figure out what a machine would find interesting about biology. Yeah, it may be the way we regard, you know, bacteria. I mean, they're worthy of.
 
 [01:15:20] Art Bell:  
-Well, I was going to be kinder and say perhaps the way we regard dolphins. You know, I mean, they're there and they're interesting, but they're not intelligent in quite the same way we are. And I stress that they may be very intelligent, just not the same way. So a machine might sort of look right past us as completely irrelevant radio signal or no.
+Well, I was going to be kinder and say perhaps the way we regard dolphins. You know, I mean, they're there and they're interesting, but they're not intelligent in quite the same way we are. And I stress that they may be very intelligent, just not in the same way. So a machine might sort of look right past us as completely irrelevant radio signal or no.
 
 [01:15:44] Seth Shostak:  
 Yeah, that's possible. That's certainly possible. That indeed, we're you know a few facts might be gathered just to put in the archive somewhere for any machine that's interested. But that indeed, this is just something that is a very temporary stage. Biology is great for getting things started, but after four million years or four billion years of biology, then you can expect the biology to produce the machines, and after that, things really get interesting. And that may be their attitude.
@@ -1279,7 +1279,7 @@ Okay, so you've been following this dumb star up there, and suddenly you get a s
 Right.
 
 [01:24:39] Seth Shostak:  
-Okay. You pick it up and you hit the right frequency and you say, My God, hey, there's a signal here. All right. Well, it takes you 10 minutes to confirm that with the second telescope in England, all right? And now you say, well, it's beginning to look good. Now this happens, that sort of scenario up to that point happens you know a couple of times a night, so hardly anybody's paying any attention at that point. But then more tests are made, and it's beginning to look better, right? Now you're beginning to pay attention, but within an hour or something like that, that star is out of your range. Now what do you do? You call up the newspapers and say, you know, for all we're good to go on the Nobel Prize.
+Okay. You pick it up and you hit the right frequency and you say, My God, hey, there's a signal here. All right. Well, it takes you 10 minutes to confirm that with the second telescope in England, all right? And now you say, well, it's beginning to look good. Now this happens, that sort of scenario up to that point happens you know a couple of times a night, so hardly anybody's paying any attention at that point. But then more tests are made, and it's beginning to look better, right? Now you're beginning to pay attention, but within an hour or something like that, that star is out of your range. Now what do you do? Do you call up the newspapers and say, you know, for all we're good to go on the Nobel Prize.
 
 [01:25:18] Art Bell:  
 No, no, no, no, no. You call another telescope. Maybe you call somebody with a radio telescope that moves.
@@ -1309,7 +1309,7 @@ And this is now day two, and you say, you know, this fills the bill. This looks 
 Cockpit error here at Arecibo?
 
 [01:26:34] Seth Shostak:  
-Cockpit error, right, pilot error. Okay, so you know, okay, so they go to work and they bolt on the right receiver and they tune it up and you know they spend a couple hours or maybe you figure maybe you're going to lose half a day or a day there. Now at that point you begin to think this is for real. But I can assure you that at this point you're already reading it about it in the checkout line at your local supermarket, because the media are all over this. Okay, whenever we get a signal, the media call up, and you know, any interesting.
+Cockpit error, right, pilot error. Okay, so you know, okay, so they go to work and they bolt on the right receiver and they tune it up and you know they spend a couple hours or maybe you figure maybe you're going to lose half a day or a day there. Now at that point you're beginning to think this is for real. But I can assure you that at this point you're already reading it about it in the checkout line at your local supermarket, because the media are all over this. Okay, whenever we get a signal, the media call up, and you know, any interesting.
 
 [01:27:05] Art Bell:  
 Even if the media was sitting right there at Arecibo, and they sat there through your confirmation of it, the point where you were calling somebody else, at the point that a call came in from somebody else, that's where I think the media would be escorted out by guys in suits or guys in uniforms, one of the two, either way.

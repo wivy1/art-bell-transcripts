@@ -14,7 +14,19 @@ Now, currency historian Andrew Gause is a nationally recognized authority on the
 Yes, I am. It's a pleasure to be here as well.
 
 [00:03:29] Art Bell:  
-Well, I'm glad to have you. I have a lot of. I am personally confused. I fancy myself as an amateur economist in a way, and I thought I understood the way things worked. And every time I think I do, I realize how wrong I am. Right now, the stock market is hitting daily new highs. What are we around fifty-five something or another? That's correct. And I always thought that when times were good and the stock market was booming, people put their money there. That's right. All right. The economy may be okay. I wouldn't. Doesn't seem to me that it's ragingly good. The Christmas season was bad. People are not feeling particularly comfortable about keeping their jobs, that you know that's a that's a fair economy I guess, but it's not great, and so the stock market is going up and the price of gold has gone up precipitously. You you don't have the latest figures on that, do you?
+Well, I'm glad to have you. I have a lot of. I am personally confused. I fancy myself as an amateur economist in a way, and I thought I understood the way things worked. And every time I think I do, I realize how wrong I am. Right now, the stock market is hitting daily new highs. What are we around fifty-five something or another?
+
+[00:03:52] Andrew Gause:  
+That's correct.
+
+[00:03:53] Art Bell:  
+And I always thought that when times were good and the stock market was booming, people put their money there.
+
+[00:04:03] Andrew Gause:  
+That's right.
+
+[00:04:04] Art Bell:  
+All right. The economy may be okay. I wouldn't. Doesn't seem to me that it's ragingly good. The Christmas season was bad. People are not feeling particularly comfortable about keeping their jobs, that you know that's a that's a fair economy I guess, but it's not great, and so the stock market is going up and the price of gold has gone up precipitously. You you don't have the latest figures on that, do you?
 
 [00:04:30] Andrew Gause:  
 Gold closed today at four oh seven eighty.
@@ -323,7 +335,13 @@ I can hardly imagine.
 Exactly. Exactly. You know, when when we were brought into the UN, it was all tongue in cheek, so to speak. Oh well, we're in the UN and we're we have voting power and we'll abide by their decisions. But if we don't like what they're doing, wink, wink, we'll veto it. And that's why the American people bought our membership in that body. But now, you know, with the World Trade Organization and that loss of sovereignty, who are the sanctions being put against? We, the people, we, the United States, and that's not what we intended, I'm sure.
 
 [00:26:08] Art Bell:  
-I'm sure. My God, that's a frightening scenario. It certainly is. So they would eventually come and they would bail us out, as Mexico was, except on a much larger scale, of course. And we would then be in their debt.
+I'm sure. My God, that's a frightening scenario.
+
+[00:26:11] Andrew Gause:  
+It certainly is.
+
+[00:26:12] Art Bell:  
+So they would eventually come and they would bail us out, as Mexico was, except on a much larger scale, of course. And we would then be in their debt.
 
 [00:26:23] Andrew Gause:  
 That's right.
@@ -1392,10 +1410,16 @@ Kansas City, of course. Yes. Welcome to the program.
 Thank you. I was wondering something about this gold thing. Now, I have a nonprofit organization that I'm trying to get off the ground, and I was wondering if it was okay or legal for nonprofit organizations to invest in gold and silver.
 
 [01:36:55] Art Bell:  
-Oh, that's an interesting question. Is it?
+Oh, that's an interesting question.
 
 [01:36:58] Andrew Gause:  
-A nonprofit organization. I assume you mean chartered under the IRS code. Exactly. I don't believe you can buy gold with that, but I I couldn't pretend to give you tax advice. I would urge you to consult an account that 503c I think is what that falls under. And I don't believe you can buy gold, but I could be wrong on that count. Okay.
+Is it a nonprofit organization? I assume you mean chartered under the IRS code.
+
+[01:37:04] Caller 14 (Steve):  
+Exactly.
+
+[01:37:04] Andrew Gause:  
+I don't believe you can buy gold with that, but I I couldn't pretend to give you tax advice. I would urge you to consult an account that 503c I think is what that falls under. And I don't believe you can buy gold, but I could be wrong on that count. Okay.
 
 [01:37:19] Art Bell:  
 All right. Sorry. Thank you very much for the call. What about? I mean, if somebody's sitting with a wad of cash, you want some diversity. Obviously, you're not going to go out and buy all gold. Municipal bonds.

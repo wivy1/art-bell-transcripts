@@ -424,7 +424,7 @@ Yeah. All right. Your prediction is number 7, one of the coldest winters on reco
 It sure would. You know, they say El Niño this year. I don't know if I believe them.
 
 [00:35:56] Art Bell:  
-Well, we tried the year of the typhoon over here where I am.
+Well, we sure had the year of the typhoon over here where I am.
 
 [00:36:00] Caller 8:  
 Yeah, it's been a scary year for you guys.

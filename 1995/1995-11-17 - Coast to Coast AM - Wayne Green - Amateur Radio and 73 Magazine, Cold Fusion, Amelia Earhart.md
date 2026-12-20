@@ -677,16 +677,13 @@ Actually, it's done that for America and every other country around the world.
 Well, we could do a lot more. I've been plugging to have the fundamentals of electronics and electricity taught in all of our public schools, and I'd like to see an eight-year course from grades five through twelve teaching this.
 
 [00:45:15] Art Bell:  
-Why are we Why are we not doing it, Wayne?
+Why are we not doing it, Wayne?
 
 [00:45:17] Wayne Green:  
-Well, I
-
-[00:45:19] Art Bell:  
-Mean, we are.
+Well, I mean, we are-
 
 [00:45:20] Wayne Green:  
-You know, you you're well aware of the sad state of our educational system.
+You know, you're well aware of the sad state of our educational system.
 
 [00:45:24] Art Bell:  
 I am.
@@ -845,11 +842,8 @@ Yeah.
 [00:57:42] Art Bell:  
 I recently had a lot of dental work done. I asked my dentist about that,
 
-[00:57:46] Wayne Green:  
-And
-
-[00:57:47] Art Bell:  
-She a she,
+[00:57:46] Art Bell:  
+And she, a she,
 
 [00:57:48] Wayne Green:  
 Right,
@@ -1438,10 +1432,10 @@ Well, because nobody has done it. I talked with the owners of several of the com
 Right.
 
 [01:29:58] Wayne Green:  
-And I wrote about this in my editorial, and I said, "Well, now ARRL, do something about this. The channels are available. It's a wonderful, an incredibly good emergency system that we could set up." You
+And I wrote about this in my editorial, and I said, "Well, now ARRL, do something about this. The channels are available. It's a wonderful, an incredibly good emergency system that we could set up."
 
 [01:30:10] Art Bell:  
-Bet.
+You bet.
 
 [01:30:10] Wayne Green:  
 Nobody did anything.

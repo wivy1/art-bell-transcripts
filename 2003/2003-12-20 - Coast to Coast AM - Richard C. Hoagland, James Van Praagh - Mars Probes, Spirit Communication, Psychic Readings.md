@@ -452,7 +452,7 @@ If you go to Enterprise quickly, Art, `enterprisemission.com`.
 I can't go quick.
 
 [00:24:13] Richard C. Hoagland:  
-You can.
+You can't?
 
 [00:24:13] Art Bell:  
 Not at the moment. Now what would I see?

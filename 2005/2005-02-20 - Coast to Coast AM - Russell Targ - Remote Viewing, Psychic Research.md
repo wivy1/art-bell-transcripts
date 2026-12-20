@@ -637,7 +637,7 @@ Oh well, I wasn't suggesting that so much as sitting. I suppose remote viewing d
 Remote viewer could have a kind of global task focusing on what's the next hazard?
 
 [01:00:46] Art Bell:  
-Exactly. I mean, how can we not be doing this, Russell? How can we not be doing it if you really believe in what you were doing and you really believe that these results were real and you're quoting as results? How can we not be doing it?
+Exactly. I mean, how can we not be doing this, Russell? How can we not be doing it if you really believe in what you were doing and you really believe that these results were real and you're quoting us results? How can we not be doing it?
 
 [01:01:00] Russell Targ:  
 Oh, we found a downed Soviet airplane and Chinese atomic bomb tests, and we worked on the Iranian hostage situation. So I have no doubt that what we're doing is real. We even had a commendation from Jimmy Carter for finding a downed Russian bomber with a atomic bomb on it, which we found by remote viewing. So we have a lot of experience and a lot of accreditation for things that we did.

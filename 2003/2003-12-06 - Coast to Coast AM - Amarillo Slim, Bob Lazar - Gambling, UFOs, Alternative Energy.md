@@ -2504,7 +2504,7 @@ I know it was. The intention was, well, the frustration was with the reactor at 
 Oh really? Yeah. Oh my!
 
 [02:46:29] Bob Lazar:  
-Extra smart guys working on this problem. So they took this, they took the one of the prototype, not the prototype, but as one of the reactors from one of the other craft. And by the way, they all looked exactly the same, not the craft, but the reactors. And they took it to the nuclear test site, and it was done remotely, underground, and the people monitoring it apparently were too close, and they didn't realize the explosion was you know going to be that large, and it did. And again, this is something I witnessed. This is something I was told, but it was something I was told while I was out at the site, so it just has another notch of authenticity because I heard it out.
+Extra smart guys working on this problem. So they took this, they took the one of the prototype, not the prototype, but as one of the reactors from one of the other craft. And by the way, they all looked exactly the same, not the craft, but the reactors. And they took it to the nuclear test site, and it was done remotely, underground, and the people monitoring it apparently were too close, and they didn't realize the explosion was you know going to be that large, and it did. And again, this isn't something I witnessed. This is something I was told, but it was something I was told while I was out at the site, so it just has another notch of authenticity because I heard it out there.
 
 [02:47:10] Art Bell:  
 How many people allegedly lost their lives in this? Do you know?

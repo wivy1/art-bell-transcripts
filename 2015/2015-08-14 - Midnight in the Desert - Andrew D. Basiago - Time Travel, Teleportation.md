@@ -1028,7 +1028,7 @@ Yes, I was hoping your guest could describe in detail the clothes that you were 
 The clothes I was wearing?
 
 [02:12:31] Andrew D. Basiago:  
-Art was wearing a standard sort of technical clothes of the era. You know, with a basic pair of pants and you know a tailored shirt with a pen holder. Just the sort of the techie look of 1971. It did look like Art, and the individual did possess a kind of an august personality, like Art possesses. But he also kind of backed off and flirted pretty- pretty assertively with our very beautiful facilitator Elaine Gallagher.
+The clothes Art was wearing? Standard sort of technical clothes of the era. You know, with a basic pair of pants and you know a tailored shirt with a pen holder. Just the sort of the techie look of 1971. It did look like Art, and the individual did possess a kind of an august personality, like Art possesses. But he also kind of backed off and flirted pretty- pretty assertively with our very beautiful facilitator Elaine Gallagher.
 
 [02:13:04] Art Bell:  
 That's me,

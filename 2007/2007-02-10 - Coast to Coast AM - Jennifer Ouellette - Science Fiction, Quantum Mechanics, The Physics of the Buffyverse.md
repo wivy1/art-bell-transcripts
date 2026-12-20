@@ -278,7 +278,7 @@ Not offhand, but
 Oh, oh, you don't. I thought that maybe you would have stuck something in your mind about that.
 
 [00:29:53] Art Bell:  
-No, I probably had a little doll and been sticking pins in them, you know. So
+No, I probably would have had a little doll and been sticking pins in them, you know. So
 
 [00:29:58] Caller 5:  
 Yeah, I know, I know. I just wanted to compliment you on your composure on that because I know you really liked that movie a lot, so did I.

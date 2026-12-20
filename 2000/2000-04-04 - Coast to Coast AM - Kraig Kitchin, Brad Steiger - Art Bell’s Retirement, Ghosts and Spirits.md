@@ -38,7 +38,7 @@ And I know that there are a great number of listeners, and I can identify thousa
 Well, thanks, Kraig. By the way, everybody should. You know, there's been a lot of speculation about why I made the announcement on what appeared to be April Fool's Day. Well, it wasn't that so much as it was the first day of the last month that I was going to be on the air, and I knew full well. You know, I'm not doing any interviews, as you well know. Any at all, and so I knew full well that if I did it late on Friday, I would have at least until tonight before the real siege began. So it wasn't so much to do it on that day as it was to do it at the first of the month and the end of the weekday and the beginning of the weekend to give myself the maximum amount of time, press-free time as possible.
 
 [00:03:26] Kraig Kitchin:  
-Sure. Well, and it also by sheer coincidence, Friday nights is typically one of the largest listening nights of your broadcast week. So, while I know you've really been able to focus on yourself on Monday and Fridays and being with the audience Tuesday, Wednesday, and Thursday, the fact that you could be on the air with us last Friday, in spite of the news, I think was good. And like you say, you could have the weekend to yourself to decompress a little after making such a very emotional announcement to so many people that I think kind of treats you like almost one of their best friends.
+Sure. Well, and it also by sheer coincidence, Friday nights is typically one of the largest listening nights of your broadcast week. So, while I know you've really been able to focus on yourself on Monday and Fridays and being with your audience Tuesday, Wednesday, and Thursday, the fact that you could be on the air with us last Friday, in spite of the news, I think was good. And like you say, you could have the weekend to yourself to decompress a little after making such a very emotional announcement to so many people that I think kind of treats you like almost one of their best friends.
 
 [00:03:58] Art Bell:  
 Well, I've learned how the press rooms of America run, and they're fully staffed during the week, and they kind of go down to a skeleton crew on the weekend. So that was a reason for it. It's the same reason that a lot of stock announcements are made right at the very end day. Same kind of deal.
@@ -458,7 +458,7 @@ Right. Right.
 And 61% say they have encountered spirit entities in haunted places. Spirit entities. So that's a gigantic majority. I they don't call them ghosts, but spirit entities. How do they delineate between? What is the difference between a spirit entity and a ghost in a haunted place?
 
 [00:38:20] Brad Steiger:  
-Well, there again, it's I try to make it as general as possible. Aren't ghost, spirit, entity, whatever you want to call it, but somehow spirit entity seems to be a more collective. I again feel there is a difference between what I call a ghost and call a ghost in shadow world, and what we would call a spirit entity. And just to delineate that for one minute here, a ghost I feel is most often a residue that somehow left in an environment, somehow left in a house, and then someone of the proper or more receptive telepathic affinity enters that area and somehow picks up on it, just like seeing a real motion picture film, and they see a scene being enacted, or they see a person, a personality, and this is extremely common. And I don't think that that has anything to do with survival of the spirit. That is that somehow an emotion is impressed in the environment in a way we don't understand, and then it's picked up. And I think a lot of people have those experiences,
+Well, there again, it's I try to make it as general as possible. Aren't ghost, spirit, entity, whatever you want to call it, but somehow spirit entity seems to be a more collective. I again feel there is a difference between what I call a ghost and call a ghost in shadow world, and what we would call a spirit entity. And just to delineate that for one minute here, a ghost I feel is most often a residue that's somehow left in an environment, somehow left in a house, and then someone of the proper or more receptive telepathic affinity enters that area and somehow picks up on it, just like seeing a real motion picture film, and they see a scene being enacted, or they see a person, a personality, and this is extremely common. And I don't think that that has anything to do with survival of the spirit. That is that somehow an emotion is impressed in the environment in a way we don't understand, and then it's picked up. And I think a lot of people have those experiences,
 
 [00:39:35] Art Bell:  
 But not the spirit itself, the conscious remaining spirit or soul of that person.
@@ -470,7 +470,7 @@ No, I don't think so because in the what I call a ghost, the entity repeats a ph
 Okay, delineate then between that for me and what is called up when one uses a Ouija board. Well, I mean, what because we the Ouija board seems to, it seems to have a definite consciousness and purpose behind what it says.
 
 [00:40:18] Brad Steiger:  
-The Ouija board again. I generally launch into a little polemic at this point. If you feel, and I'm using the ubiquitous " you" here, if you feel that you have the proper discipline and training, and you've studied, a Ouija board can be of use. But I definitely am against it with teenage girls at slumber parties, doing it on Friday night type of thing. I've been called in far too often by parents to work with hysterical young women. At one time, a group of college girls came to see me in my office. They had been playing with a Ouija board. Now they had again an intelligence. It was giving them all sorts of data. But it so often then we have so many what I call astral masqueraders out there, and you find that too often it ends up with obscenity. It ends up with outright filth. It ends up with having them do ridiculous and suggestive things. So you have to be very, very careful using a Ouija board. It is not. I'm just amazed that it's sold in catalogs as a game for children, like a Monopoly board. You know.
+The Ouija board again. I generally launch into a little polemic at this point. If you feel, and I'm using the ubiquitous " you" here, if you feel that you have the proper discipline and training, and you've studied, a Ouija board can be of use. But I definitely am against it with teenage girls at slumber parties, doing it on Friday night type of thing. I've been called in far too often by parents to work with hysterical young women. At one time, a group of college girls came to see me in my office. They had been playing with a Ouija board. Now they had again an intelligence that was giving them all sorts of data. But it so often then we have so many what I call astral masqueraders out there, and you find that too often it ends up with obscenity. It ends up with outright filth. It ends up with having them do ridiculous and suggestive things. So you have to be very, very careful using a Ouija board. It is not. I'm just amazed that it's sold in catalogs as a game for children, like a Monopoly board. You know.
 
 [00:41:33] Art Bell:  
 It is.
@@ -521,7 +521,7 @@ Would possibly still have a very strong attachment to the ones around them, to l
 Yeah, I again we can't be dogmatic in any of our answers, but at this point in my research, I have to give credence to the dozens of people who contact me, write to me every week with accounts of having made what they feel is verifiable contact with a loved one.
 
 [00:44:49] Art Bell:  
-That is recent. By the way, some things happened since we last talked. Did you see The Sixth Sense?
+That is recent. By the way, something's happened since we last talked. Did you see The Sixth Sense?
 
 [00:44:54] Brad Steiger:  
 Yes. For me, it was like seeing the story of my childhood, only I was never frightened. Well, I was at the beginning, but when I saw that they didn't hurt me, I mean, I really now that's not saying that I haven't had the hackles in the back of my neck rise more than once. I'm very whenever I go to investigate, I do not go alone. You know, I think when you're alone is when things can get out of hand.
@@ -530,7 +530,7 @@ Yes. For me, it was like seeing the story of my childhood, only I was never frig
 Yeah, yeah.
 
 [00:45:27] Brad Steiger:  
-I think if you have even one other person, or preferably two that are sensitive and in balance and so forth, but no, no, that sort of experience, I guess for me, I didn't realize who I was seeing until many years later, when I saw the in a family album, that it would have been my great grandparents that were coming to see me when I was a little boy. I mean, I would first, you know, put the covers over my head and then look, and they're still there. And put the covers over my head and look, and they're still there. And then, and night after night, when all they did was stand and smile at me, I thought, well, you know, what's to worry, you know?
+I think if you have even one other person, or preferably two that are sensitive and balanced and so forth, but no, no, that sort of experience, I guess for me, I didn't realize who I was seeing until many years later, when I saw the in a family album, that it would have been my great grandparents that were coming to see me when I was a little boy. I mean, I would first, you know, put the covers over my head and then look, and they're still there. And put the covers over my head and look, and they're still there. And then, and night after night, when all they did was stand and smile at me, I thought, well, you know, what's to worry, you know?
 
 [00:46:15] Art Bell:  
 They're smiling.
@@ -644,7 +644,7 @@ So again, it was like putting your hand in the, if as if it were dry ice. It was
 I don't. By the way, I don't want to give away the end of The Sixth Sense. By now, a lot of people have seen it. But did your teeth drop the way mine did at the end?
 
 [01:01:39] Brad Steiger:  
-I told Sherry before we watched it. I said I think I know because they said there was a twist. So again, I put my writer's. I read a review, you know, about the child scene. So I put my writer's mind to what would I do if I were going to do a twist, and that's what I would have done.
+I told Sherry before we watched it. I said I think I know because they said there was a twist. So again, I put my writer's mind... I read a review, you know, about the child thing. So I put my writer's mind to what would I do if I were going to do a twist, and that's what I would have done.
 
 [01:02:01] Art Bell:  
 Really?
@@ -683,7 +683,7 @@ And during those programs, I have received some of the scariest, strangest, obvi
 Oh, absolutely.
 
 [01:03:27] Art Bell:  
-As I've ever heard my whole life. I mean, just really serious stuff. And I thought it might be fun one night, maybe this night, because you're such an expert in the area to open up the lines to specifically to those stories, just the way we do on Ghost to Ghost, except to get your comment on them because normally, I'm here and my jaw's dropping and I don't have the first inkling of what to say to people except, "Holy smokes" or something, its equivalent.
+As I've ever heard in my whole life. I mean, just really serious stuff. And I thought it might be fun one night, maybe this night, because you're such an expert in the area to open up the lines to specifically to those stories, just the way we do on Ghost to Ghost, except to get your comment on them because normally, I'm here and my jaw's dropping and I don't have the first inkling of what to say to people except, "Holy smokes" or something, its equivalent.
 
 [01:03:59] Brad Steiger:  
 Or what was it, Billy Batson used to say, "Holy moly" or whatever before he turned into Captain Marvel.
@@ -743,7 +743,7 @@ Yes. Well, okay then. Hold on, Brad. What I would like to do, let me instruct th
 Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:09:54] Art Bell:  
-And with Brad Steiger, and maybe sort of a portion of Ghost to Ghost AM, we're soliciting from you the stories that you have told so many times on Ghost to Ghost, maybe even some repeats of those, and then the opinion of an expert. We've got that, Brad Steiger. His brand new book deals with this kind of thing. It's called Shadow World. You'll find it on `amazon.com`. It's just now available, and then eventually, of course, at bookstores across America. But Shadow World, you should definitely check out. The man who's lived in it for so many years, Brad Steiger is here, and we're about to launch into a series of your stories. I'm Art Bell. Stay right where you are.
+And with Brad Steiger, and maybe sort of a portion of Ghost to Ghost AM, we're soliciting from you the stories that you have told so many times on Ghost to Ghost, maybe even some repeats of those, and then the opinion of an expert. We've got that, Brad Steiger. His brand new book deals with this kind of thing. It's called Shadow World. You'll find it on `amazon.com`. It's just now available, and then eventually, of course, in bookstores across America. But Shadow World, you should definitely check out. The man who's lived in it for so many years, Brad Steiger is here, and we're about to launch into a series of your stories. I'm Art Bell. Stay right where you are.
 
 [01:10:48] Ross Mitchell (recording):  
 Now, from the Kingdom of Nye, more Coast to Coast AM with Art Bell. Here again is Art.

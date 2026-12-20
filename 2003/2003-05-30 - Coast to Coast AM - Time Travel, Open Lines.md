@@ -2285,7 +2285,7 @@ And there's nothing on the premises. To his car is gone. His you know and we're 
 Yeah.
 
 [02:17:34] Caller 22:  
-And there is no basis for why this man has done this. He was a jubilant, single man and is fifty nine, sixty sixty years old. I would say. I think it was fifty nine if my memory is right. But anyway, and that was it. I mean, that was you know.
+And there is no basis for why this man has done this. He was a jubilant, single man and is 59, 60 years old, I would say. I think it was fifty nine if my memory is right. But anyway, and that was it. I mean, that was you know.
 
 [02:18:00] Art Bell:  
 Story. That's plenty story. That's that's plenty of story, sir. Now, you think that you were either shifted geographically or shifted in time?

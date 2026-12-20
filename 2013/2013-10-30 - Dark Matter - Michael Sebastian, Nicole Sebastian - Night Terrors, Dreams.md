@@ -556,7 +556,7 @@ Yeah, you need consent.
 Consent. Oh, and now see, you wouldn't think in the astral plane you'd have to have consent. You would think the consent would be like automatic.
 
 [01:08:35] Nicole Sebastian:  
-No, no, with the karma.
+Along with the karma. Along with the karma.
 
 [01:08:38] Michael Sebastian:  
 As above, so below. In other words,

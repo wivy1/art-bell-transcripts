@@ -119,7 +119,7 @@ I went through it, and then I said, okay, you know, first time I videotaped rods
 Right?
 
 [00:14:45] Jose Escamilla:  
-And I said, oh, that's a bug. That's a bird. That's a bug. That's a bird. I was shooting at one two thousand shutter setting, which was the highest shutter setting available on cameras at that time. And it wasn't until I went back and started looking at the footage frame by frame that I saw insects passing by, and you could see the legs, the antennae, and and the wings flapping. You could see the birds, and then these things that were blurring. They were elongated things flying. Now it was a high shutter setting. Now maybe, perhaps, we were filming things that are going so fast that even at the high shutter setting,
+And I said, oh, that's a bug. That's a bird. That's a bug. That's a bird. I was shooting at 1/2,000 shutter setting, which was the highest shutter setting available on cameras at that time. And it wasn't until I went back and started looking at the footage frame by frame that I saw insects passing by, and you could see the legs, the antennae, and and the wings flapping. You could see the birds, and then these things that were blurring. They were elongated things flying. Now it was a high shutter setting. Now maybe, perhaps, we were filming things that are going so fast that even at the high shutter setting,
 
 [00:15:19] Art Bell:  
 Yes, exactly, the same artifact became present.
@@ -296,7 +296,7 @@ Okay, well,
 Say that it don't exist. That's why.
 
 [00:27:41] Jose Escamilla:  
-Well, yeah, but you know, that's that's one opinion, and that's one one-sided opinion because he has not come forward. He has not sat down here and looked at all the evidence that we have here, and we have more evidence. You know, there's a lot of stuff that we didn't release to the public. You know, and there's a reason behind that. Is because why we have well, number one, we have a lot of evidence here that we are still mulling over. We've got, like I said, we've got stuff from NASA that's pretty incredible stuff. We got rods flying in in V formations into Earth. Okay, now years ago, if I would have said, well, you know, rods are from outer space and this and the other, I'd be a total whack.
+Well, yeah, but you know, that's one opinion, and that's one-sided opinion because he has not come forward. He has not sat down here and looked at all the evidence that we have here, and we have more evidence. You know, there's a lot of stuff that we didn't release to the public. You know, and there's a reason behind that. Is because why we have well, number one, we have a lot of evidence here that we are still mulling over. We've got, like I said, we've got stuff from NASA that's pretty incredible stuff. We got rods flying in in V formations into Earth. Okay, now years ago, if I would have said, well, you know, rods are from outer space and this and the other, I'd be a total whack.
 
 [00:28:16] Art Bell:  
 No, you never said that.
