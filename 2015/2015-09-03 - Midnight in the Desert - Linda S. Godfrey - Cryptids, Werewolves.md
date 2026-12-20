@@ -794,7 +794,7 @@ I just met you the other night when I was scared of the ghost that I don't belie
 Oh, that's right.
 
 [01:27:39] Caller 4 (Abby):  
-Yeah. So we listen to you every night. And tonight I was thinking, okay, this this won't scare me because werewolves, you know. But I had a really weird experience about three months ago, and I was driving home. I had gone to, I had to move my mom to mini, from Minneapolis to Madison, and I was driving home on one of my trips, moving her stuff, alone. It was about 1 a.m. and I was in the middle of nowhere, so I wasn't in a town or anything, and I was really tired because I've been driving all day. And all of a sudden, out of the corner of my eye, I distinctly saw a person running out of the woods straight towards the side of my car, and I was going about 65. And I thought, okay, I've been driving too long. I'm seeing things, and all of a sudden, smack into the side of my car, and I was terrified because it was pitch black out. There's no traffic. There's nobody around, and there's nothing near me. I was just in the middle of nowhere. This came out of the woods.
+Yeah. So we listen to you every night. And tonight I was thinking, okay, this won't scare me because werewolves, you know. But I had a really weird experience about three months ago, and I was driving home. I had gone to, I had to move my mom from Minneapolis to Madison, and I was driving home on one of my trips, moving her stuff, alone. It was about 1 a.m. and I was in the middle of nowhere, so I wasn't in a town or anything, and I was really tired because I've been driving all day. And all of a sudden, out of the corner of my eye, I distinctly saw a person running out of the woods straight towards the side of my car, and I was going about 65. And I thought, okay, I've been driving too long. I'm seeing things, and all of a sudden, smack into the side of my car, and I was terrified because it was pitch black out. There's no traffic. There's nobody around, and there's nothing near me. I was just in the middle of nowhere. This came out of the woods.
 
 [01:28:45] Art Bell:  
 You're telling me you hit this thing, or it hit you?
@@ -821,10 +821,10 @@ It looked like a person, you said?
 Yeah, like out of the corner of my eye. I was really tired, so I don't, you know, I don't know what I saw, but I could have sworn it was on, it was on two legs, and it was probably about six feet tall or taller, and in the corner of my eye, I saw it, and what I thought I saw was a man wearing a gray sweatshirt with a hood on.
 
 [01:29:22] Art Bell:  
-Holy smokes! All right, listen to me. Let's have the rest of the story. I don't want to get. I don't don't want this hanging. So obviously, you would stop your car, right? I
+Holy smokes! All right, listen to me. Let's have the rest of the story. I don't want to get. I don't want this hanging. So obviously, you would stop your car, right? I
 
 [01:29:32] Caller 4 (Abby):  
-Was too scared. I was in the middle of nowhere, and and it was pitch black, and I didn't understand why someone would come out of the woods and run straight into my car when there's no traffic or anything. If they needed to cross the street, why would they wait until there was a car coming?
+I was too scared. I was in the middle of nowhere, and it was pitch black, and I didn't understand why someone would come out of the woods and run straight into my car when there's no traffic or anything. If they needed to cross the street, why would they wait until there was a car coming?
 
 [01:29:49] Art Bell:  
 Right.

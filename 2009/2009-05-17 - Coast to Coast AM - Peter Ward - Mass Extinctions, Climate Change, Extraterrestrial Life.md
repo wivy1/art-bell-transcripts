@@ -287,7 +287,7 @@ Absolutely.
 Wow, that's fascinating. But if you get out, what about the big tomato here? What about the possibility of, as we understand it, intelligent life somewhere?
 
 [00:49:13] Peter Ward:  
-Well, that's the big hope, isn't it? Except that how much has SETI spent? 50 years of SETI work for nothing. I mean, at what point do you say you know maybe not? Well, at least maybe not in our corner of the galaxy where at least they can pick up radio waves. But they will admit even Seth Shostak, whom I know quite well, will admit that you know it isn't the one million estimate that Carl Sagan made. He suggested there may be a million civilizations in our galaxy, which means that any time you go out and look into the night sky, you would see at least one, and we would be hearing them. That's not true.
+Well, that's the big hope, isn't it? Except that how much has SETI spent? 50 years of SETI work for nothing. I mean, at what point do you say you know maybe not? Well, it's at least maybe not in our corner of the galaxy where at least they can pick up radio waves. But they will admit even Seth Shostak, whom I know quite well, will admit that you know it isn't the one million estimate that Carl Sagan made. He suggested there may be a million civilizations in our galaxy, which means that any time you go out and look into the night sky, you would see at least one, and we would be hearing them. That's not true.
 
 [00:49:51] Art Bell:  
 Well, 50 years is long, but it's not that long. In other words, anything transmitted at the speed of light would only be 50 years out by now, or 50 light years out by now, and that's not that far.
@@ -353,7 +353,7 @@ Well, possibly, but you know, there's a much greater danger from aliens than ali
 I was about to ask you, how smart is that?
 
 [00:56:59] Peter Ward:  
-I've been concerned. I actually raised questions. I was at a TED meeting. This really interesting group of people they get together once a year. I was the main speaker. Craig Venter was the speaker, and I asked him flat out, "What about weaponization?" And he said, "Oh, it's no problem because my group could make a defense just as quickly as terrorists made an offense." And that's complete nonsense. I mean, yes, you can get the defense, but how many millions are dead first? That's crazy.
+I've been concerned. I actually raised questions. I was at a TED meeting, this really interesting group of people that get together once a year. I was the main speaker. Craig Venter was the speaker, and I asked him flat out, "What about weaponization?" And he said, "Oh, it's no problem because my group could make a defense just as quickly as terrorists made an offense." And that's complete nonsense. I mean, yes, you can get the defense, but how many millions are dead first? That's crazy.
 
 [00:57:27] Art Bell:  
 So, in other words, we now have the ability to manipulate genetic structure to the point where you just said it. We can actually create alien something so alien that it would be called an alien here on Earth.
