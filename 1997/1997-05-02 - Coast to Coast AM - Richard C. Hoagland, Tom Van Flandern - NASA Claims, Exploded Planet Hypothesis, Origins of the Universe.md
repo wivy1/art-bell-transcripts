@@ -1686,22 +1686,16 @@ All right.
 That's right. It's because we're both following a process, or we're trying to. And what we're simply asking NASA to do is follow a process.
 
 [02:18:35] Art Bell:  
-All right, but what I think they are concerned about, Richard, is that I'll be the NASA guy. You be Richard C. Hoagland. That's easy for
-
-[02:18:43] Richard C. Hoagland:  
-You.
-
-[02:18:43] Art Bell:  
-They're, they're afraid that I'll have to sit here, and you'll say, " Look, you guys have been lying to the American people. You're lying to them now. You have spacecraft that are zipping around out there and can do all this stuff. You have anti gravity. You have all the rest of it, and you're hiding that from the American public,
+All right, but what I think they are concerned about, Richard, is that I'll be the NASA guy. You be Richard C. Hoagland. That's easy for you. They're, they're afraid that I'll have to sit here, and you'll say, " Look, you guys have been lying to the American people. You're lying to them now. You have spacecraft that are zipping around out there and can do all this stuff. You have anti gravity. You have all the rest of it, and you're hiding that from the American public,
 
 [02:19:01] Art Bell:  
 Aren't you?"
 
 [02:19:02] Richard C. Hoagland:  
-Art, I've never said NASA has anything
+Art, I've never said NASA has anything like that.
 
 [02:19:05] Art Bell:  
-Like that. Well, that no,
+Well, that no,
 
 [02:19:05] Richard C. Hoagland:  
 No, I did not.

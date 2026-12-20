@@ -1764,7 +1764,7 @@ To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The fir
 It is what a pleasure to be with you. I am Art Bell, and Ed Dames is my guest, Major Ed Dames, the very controversial Ed Dames. And if you've been listening tonight, you know why. Once again, Major Ed Dames. Ed, is there anything in the program thus far that you wanted to cover that you haven't?
 
 [02:35:58] Edward A. Dames:  
-Not nothing I can think of.
+Nothing I can think of.
 
 [02:36:00] Art Bell:  
 All right. Well, lots of people want to talk to you. So, first-time caller line, your turn with Major Ed Dames.

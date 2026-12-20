@@ -276,7 +276,7 @@ No, no.
 Of self abuse, which masturbation-the gateway sin.
 
 [00:31:35] Art Bell:  
-Your whole telephone call demonstrates that, buddy. Thank you. God, where was I? East of the Rockies. You're on the air. Hello.
+Your whole telephone call demonstrates that, buddy. Thank you. Oh, my God. Oh, where was I? East of the Rockies, you're on the air. Hello.
 
 [00:31:50] Caller 5:  
 Hi, Art.

@@ -1368,35 +1368,8 @@ Sure.
 [02:10:34] Art Bell:  
 And we'll be right back. And when we do come back, we'll go to the phones. Remember, we're talking all the way to Belgium. So.
 
-[02:10:41] Unknown Speaker 9:  
-Yeah.
-
 [02:10:43] Art Bell:  
 In a moment, it will begin.
-
-[02:10:45] Unknown Speaker 1 (recording):  
-Now that
-
-[02:10:51] Unknown Speaker 10 (recording):  
-You're
-
-[02:10:53] Unknown Speaker 1 (recording):  
-Gone, needles
-
-[02:10:54] Unknown Speaker 11 (recording):  
-And pins.
-
-[02:10:56] Unknown Speaker 1 (recording):  
-While I sit here, watching that
-
-[02:10:59] Unknown Speaker 12 (recording):  
-Clock, till
-
-[02:11:04] Unknown Speaker 1 (recording):  
-You return, lighting
-
-[02:11:11] Unknown Speaker 13 (recording):  
-That
 
 [02:12:38] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll-free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.

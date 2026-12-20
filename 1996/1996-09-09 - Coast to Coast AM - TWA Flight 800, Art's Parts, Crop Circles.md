@@ -1167,7 +1167,7 @@ You sound the same.
 But but I'm not the person. I've never watched Arnold Palmer in person my life.
 
 [01:14:31] Caller 15 (Antonio):  
-You were down there when Nixon was there.
+You weren't down there when Nixon was there?
 
 [01:14:33] Art Bell:  
 No.

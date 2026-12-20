@@ -59,10 +59,10 @@ In the 56 sighting, we were returning from Denver, looking over the valley of Bo
 Right?
 
 [00:08:15] R. Leo Sprinkle:  
-But the next day, no mention in the newspapers. So I said, "Oh, it's happening, but there's not much public recognition of what's going on." Still
+But the next day, no mention in the newspapers. So I said, "Oh, it's happening, but there's not much public recognition of what's going on."
 
 [00:08:28] Art Bell:  
-Isn't. Yep, you're right. And that's really a good question for you. Do you think that will change?
+Still is. Yep, you're right. And that's really a good question for you. Do you think that will change?
 
 [00:08:33] R. Leo Sprinkle:  
 I think it's changing gradually. More and more people are involved. In '49, when my buddy and I saw flying saucer, there was a lot of newspaper hype, but it was more in the sense of sensationalism, according to some people, and wasn't accepted by the general public. Now I think that the general public. partly because of people like you and others who have brought information to the forefront, there's not only a recognition by the public in general, but there are more and more people who are military, professional, governmental, who are accepting the information as an indication of extraterrestrial presence.

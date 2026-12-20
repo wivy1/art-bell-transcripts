@@ -1774,7 +1774,13 @@ Wait a minute. That's a woman's voice, isn't it?
 Yes.
 
 [02:19:02] Art Bell:  
-Oh, okay. You agree with that? I thought you were saying it was a man's voice. No, it's a woman's voice. He's been cut open. Let's—one more time.
+Oh, okay. You agree with that. I thought you were saying it was a man's voice.
+
+[02:19:05] Barbara McBeath:  
+No, it's a woman's voice. "He's been cut open."
+
+[02:19:08] Art Bell:  
+Let's—one more time.
 
 [02:19:09] Unknown Speaker 14 (recording):  
 You're in the bank right now. You're in customer service.
@@ -1893,17 +1899,26 @@ Oh, again! All right.
 [02:24:04] Barbara McBeath (recording):  
 Please come and talk with us.
 
-[02:24:10] Unknown Speaker 16 (recording):  
-Be careful. Be careful. Be careful.
+[02:24:08] Unknown Speaker 16 (recording):  
+Be careful.
 
-[02:24:13] Unknown Speaker 17:  
+[02:24:11] Unknown Speaker 16 (recording):  
+Be careful.
+
+[02:24:15] Unknown Speaker 16 (recording):  
+Be careful.
+
+[02:24:19] Unknown Speaker 17:  
 Again.
 
-[02:24:19] Barbara McBeath (recording):  
+[02:24:21] Barbara McBeath (recording):  
 Please come and talk with us.
 
 [02:24:23] Unknown Speaker 16 (recording):  
-Be careful. Be careful. Be careful.
+Be careful.
+
+[02:24:27] Unknown Speaker 16 (recording):  
+Be careful.
 
 [02:24:34] Art Bell:  
 I heard something like thumping or making a noise in with that. Did you?
@@ -2121,10 +2136,10 @@ Well, there you have it. I think that's right. I was working is exactly what was
 In that location, that's true.
 
 [02:31:20] Art Bell:  
-And you think because it was a mental hospital that is why we came up with such a non-responsive? Well -
+And you think because it was a mental hospital that is why we came up with such a non-responsive—
 
-[02:31:31] Brendan Cook:  
-Think that I mean there. I think definitely there was a lot of residual energy in this location, and obviously a lot of these tracks, like you mentioned, don't seem to be responding to us.
+[02:31:27] Brendan Cook:  
+Well, I think that, I mean, I think definitely there was a lot of residual energy in this location, and obviously a lot of these tracks, like you mentioned, don't seem to be responding to us.
 
 [02:31:44] Art Bell:  
 Right.

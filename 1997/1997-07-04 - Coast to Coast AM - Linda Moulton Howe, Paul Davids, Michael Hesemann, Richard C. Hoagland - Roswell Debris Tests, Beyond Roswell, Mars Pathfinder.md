@@ -2081,7 +2081,7 @@ Well, Keith and I were in touch today, so you know, Scotty Roland is on the job.
 All right. Well, as always, even though we disagree on this one, Richard.
 
 [02:53:52] Richard C. Hoagland:  
-Is that what friends are for, Art?
+Isn't that what friends are for, Art?
 
 [02:53:53] Art Bell:  
 That's right, and I'm glad you came on. I think it was.

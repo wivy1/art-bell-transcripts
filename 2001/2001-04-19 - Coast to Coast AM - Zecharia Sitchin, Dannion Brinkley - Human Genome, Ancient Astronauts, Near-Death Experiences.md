@@ -818,10 +818,10 @@ You know, not just knocking you down and getting up and writing the book and tel
 No, yeah, I know. I know, dying. It's dying.
 
 [00:58:38] Dannion Brinkley:  
-Lost everything, and what I went through in the course of understanding what people go through in the notion of pain and suffering and that kind of stuff did not compare, and still has not compared to what happened to me in that 28 minutes. Those 28 minutes, the first time, which was my first, my- that wasn't a near-death experience. That was a death. A death experience.
+Lost everything, and what I went through in the course of understanding what people go through in the notion of pain and suffering and that kind of stuff did not compare, and still has not compared to what happened to me in that 28 minutes. Those 28 minutes, the first time, which was my first, my- that wasn't a near-death experience. That was a death experience.
 
-[00:59:04] Art Bell:  
-Now, slow up for a second, Dan. There was a lady who had a tumor in her brain, and 60 Minutes did a piece on it. It was the most amazing thing you ever saw, actually, it was a bulging blood vessel, is what it was, and there was no way they could operate on her because to do so would have killed her.
+[00:59:03] Art Bell:  
+Yeah, a death experience. Now, slow up for a second, Dan. There was a lady who had a tumor in her brain, and 60 Minutes did a piece on it. It was the most amazing thing you ever saw, actually, it was a bulging blood vessel, is what it was, and there was no way they could operate on her because to do so would have killed her.
 
 [00:59:24] Dannion Brinkley:  
 I had three of those.
@@ -2097,6 +2097,9 @@ I do. I fight the National- before we get away from it, I fight the Veterans Adm
 
 [02:32:07] Art Bell:  
 I know you do. I know you do. Mike said, "P.S. Tell Dannion he was right with his prediction. I'm getting married on May 19th."
+
+[02:32:15] Unknown Speaker (recording):  
+East of the Rockies, call toll-free, 1-800-825-5033.
 
 [02:32:21] Dannion Brinkley:  
 He's a really smart guy, and he studies and tries to put together programs. And he asked me about it. He was dating this other person, and you know the same stuff.

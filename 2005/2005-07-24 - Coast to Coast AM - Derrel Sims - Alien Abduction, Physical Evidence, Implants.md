@@ -581,7 +581,7 @@ Okay.
 The first thing is which this is real unusual. My parents, I never told them anything. In fact, my 74-year-old mother saw me on the History Channel the other night, and she says, "I knew you do the investigations, but Derrel, they said you were an abductee."
 
 [00:48:27] Art Bell:  
-What were you doing on the History Channel? Oh, you were interviewed as an abductee or an investigator?
+What were you doing on the History Channel? Oh, you were interviewed as an abductee. As an abductee or an investigator?
 
 [00:48:33] Derrel Sims:  
 As an investigator who is also an abductee on this particular show.

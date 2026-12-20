@@ -118,13 +118,7 @@ They are us.
 They are us, and no more us, no more them.
 
 [00:22:40] Art Bell:  
-All right, well that that does say it. Let's work with that for a second, and then does that, how does that mix in with people's religious concepts? Or in your research, do you try to separate as carefully as you can religion from research?
-
-[00:23:00] Raymond E. Fowler:  
-Or
-
-[00:23:00] Art Bell:  
-Is
+All right, well that that does say it. Let's work with that for a second, and then does that, how does that mix in with people's religious concepts? Or in your research, do you try to separate as carefully as you can religion from research? Or is-
 
 [00:23:00] Raymond E. Fowler:  
 I try to be religion neutral in my research. I only get involved with it with Betty because she interprets her experiences, you know, within a religious context. But they told Betty that human beings. Let's just go through a few things. They told Betty. They told Betty that human beings were more than flesh and blood. They told her husband Bob that the human form would continue in another existence after death, and they indicated that humans will someday know the universe as they do. And these entities and the UFOs appear to enter our space time from a dimension that may even coexist with ours. For example, when someone has an out of the body experience, they are here, but no one sees them. They can't interface with what they see, and people who are left behind in what you might call a physical world can't see them either. So that's the only other dimension that humans routinely experience is during an OBE an NDE, which even goes further. So this dimension, maybe where the UFOs and entities originate, and this would explain the similarities between humanoids seen in both NDEs and UFO abductions. You know, scientists say that the humanoid form is unique to Earth, and if that's true, this is another indication that we're related to some of these humanoid Nordics that look almost just like us. In fact, Betty was told that the small grays were genetically altered human fetuses. So UFO entities assume other humanoid forms that appear to be. In fact, I don't think most people are going to believe what I even even said. This whole hypothesis is based on a what if situation, but all you have to look at and read in the newspapers, the TV, you see that countless rivers and streams and ponds are dead and slowly dying. Oh yes. You have acid rain. You have dioxide, dioxin rather, producing changes in reproductive and immune systems of animals. They told Betty that eventually mankind was going to become sterile. So you have all of these different things that are going on. The sperm count of men, for example, has fallen dramatically over the past fifty years, according to a number of studies.

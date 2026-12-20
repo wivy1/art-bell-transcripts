@@ -2605,4 +2605,10 @@ Okay, we're way short on time.
 Okay, there. Anyway, I started. I could feel snakes falling off the ceiling and hitting me on the head. And as they did, they would slither down my body. I could feel them, and plopping right into the bathtub. I could hear everything. It was just-I, I just-I freaked. I jumped out, ran into the to the living room. Well, actually, I yelled, "Stop it!" Okay, this is the bad part. Because when I yelled, "Stop it," this voice, this cackle-it was-it was the most evil, hideous laugh I have ever heard, and I have never forgotten it. And it was-it was in the bathroom with me, and it was just-I still can't even. I had to go to a priest and talk to him actually.
 
 [02:30:32] Art Bell:  
-Well, that is exactly where we're going to have to end it. Take care, buddy. Okay, thanks. I appreciate the stories.
+Well, that is exactly where we're going to have to end it. Take care, buddy.
+
+[02:30:35] Caller 32 (Zach):  
+Okay, thanks, sir.
+
+[02:30:36] Art Bell:  
+I appreciate the stories.

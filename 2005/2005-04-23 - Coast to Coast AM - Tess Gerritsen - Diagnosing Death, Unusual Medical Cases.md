@@ -2006,7 +2006,7 @@ That's what they take.
 That's what they take.
 
 [02:18:09] Art Bell:  
-Well, again, though, is there a way to know? Do they have any statistics on how effective it apparently is?
+Well, again, though, is there a way to know? Do they have any statistics on how effective it apparently is or isn't?
 
 [02:18:15] Tess Gerritsen:  
 Well, we're not entirely sure about bird flu because you know it does appear to be effective though in bird flu. And the way Tamiflu works is it affects one of the proteins on the virus, which it prevents. It actually prevents the virus from being spread once it's invaded your cells. So it kind of keeps it from multiplying very quickly. And it works for other viruses as well. But it does seem to be the one thing that is the most effective. Unfortunately, it's pretty expensive. And as I said, we this country just does not have enough. Now, the other thing, of course, is a vaccine. The problem with developing a vaccine is you are working with a moving target. By the time you figure out what the final flu virus is going to look like, it's going to take you six months to manufacture the vaccine, and by that time, you may have had you know already one wave of an epidemic.

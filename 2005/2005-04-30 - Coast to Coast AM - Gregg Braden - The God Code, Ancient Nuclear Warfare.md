@@ -1523,13 +1523,7 @@ Could a message in our cells have that effect?
 Right. First-time caller-
 
 [02:17:21] Caller 12:  
-Calling-
-
-[02:17:21] Gregg Braden:  
-Morning. Gregg.
-
-[02:17:22] Caller 12:  
-Calling from Alaska. Hi, Gregg. Yeah, boy, you're after my heart here. I've been studying this for 35 years, and I came upon it upon a life death experience 35 years ago, and I laid there for three hours in a cardiac arrest just seeing the parable of the Bible and what it means. And now is the time that it's meant to be released. I believe that intensely, but I see the simplistic side. You see the more of a complex side. I look at the Bible as no more than an owner's manual to the temple of God, which is you and we are the greatest riddle upon this face of the planet, and we're just beginning to. Oh, I can go on and on and on here, and I'd really like to get your number and talk to you in depth more after-
+Morning, Gregg. Calling from Alaska. Hi, Gregg. Yeah, boy, you're after my heart here. I've been studying this for 35 years, and I came upon it upon a life death experience 35 years ago, and I laid there for three hours in a cardiac arrest just seeing the parable of the Bible and what it means. And now is the time that it's meant to be released. I believe that intensely, but I see the simplistic side. You see the more of a complex side. I look at the Bible as no more than an owner's manual to the temple of God, which is you and we are the greatest riddle upon this face of the planet, and we're just beginning to. Oh, I can go on and on and on here, and I'd really like to get your number and talk to you in depth more after-
 
 [02:18:18] Art Bell:  
 Well, I don't know that we can arrange that for you, but we can arrange perhaps a way to contact Gregg Braden now. Gregg, you've got a website. Obviously, there's going to be some way to contact you. Do you want to give out your email?

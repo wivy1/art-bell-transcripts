@@ -888,7 +888,7 @@ You know, I don't know. That's a very good question. To a certain extent, it's g
 Well, I wish I could agree with you, but looking at other things that perhaps are near this magnitude, assassinations and other things. Oh, the moon!
 
 [02:03:54] Ben Chertoff:  
-Yeah, that one's still there.
+Yeah, that one's still there, isn't it?
 
 [02:03:56] Art Bell:  
 Lots of people who don't think we ever went to the moon. Let me go to the phones. I really do want to let the audience ask their questions. I think it's important, so let's do it. First-time caller line, you're on the air with Ben Chertoff. Hi.

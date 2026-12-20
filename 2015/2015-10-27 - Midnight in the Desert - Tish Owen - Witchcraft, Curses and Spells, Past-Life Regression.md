@@ -912,7 +912,7 @@ I would throw everything in me at them.
 There you have it. There you have it. And so that's some pretty powerful mojo headed toward the people out there clapping and having a good old time,
 
 [00:56:17] Tish Owen:  
-And so it should be. But I mean, there's you know there's legends of Irish curses that were put on Cromwell and the you know the House of Orange that there's all that emotion that almost the death throes that if they took everything and they killed everything and they even killed the dog and you know there's so much anger and emotion put into that and so you know you- words. Why do you think that in all the books and all the movies and all the stories that the wizards had magic words? Because words are powerful. They have magic words. It wasn't abracadabra. It is "I'm gonna screw you up forever."
+And so it should be. But I mean, there's you know there's legends of Irish curses that were put on Cromwell and the you know the House of Orange that there's all that emotion that almost the death throes that if they took everything and they killed everything and they even killed the dog and you know there's so much anger and emotion put into that and so you know you- words. Why do you think that in all the books and all the movies and all the stories that the wizards had magic words? Because words are powerful. They didn't have magic words. It wasn't abracadabra. It is "I'm gonna screw you up forever."
 
 [00:57:04] Art Bell:  
 Yeah,

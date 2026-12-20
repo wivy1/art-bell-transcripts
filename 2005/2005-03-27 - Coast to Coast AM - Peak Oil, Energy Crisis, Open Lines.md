@@ -630,10 +630,10 @@ This is Kevin from Wilkes-Barre, Pennsylvania.
 Yes, Kevin.
 
 [00:55:41] Caller 8 (Kevin):  
-Yeah. You know, I just like to point out something that that I think is real obvious and how pathetic we are as a society these days. We've been around in existence as a human society for thousands of years. We've only depended on oil for a hundred years. And why there's a crisis and why people would kill or steal or whatever because we can't find we can't be look be more futuristic and look into other opportunities is pathetic. Well, okay. Show us how pathetic
+Yeah. You know, I just like to point out something that that I think is real obvious and how pathetic we are as a society these days. We've been around in existence as a human society for thousands of years. We've only depended on oil for a hundred years. And why there's a crisis and why people would kill or steal or whatever because we can't find we can't be look be more futuristic and look into other opportunities is pathetic. Well, okay. It shows how pathetic we are.
 
 [00:56:15] Art Bell:  
-Pretty general. Be more specific. If we are dependent on oil now, look around you, sir. Your yeah,
+That's pretty general. Be more specific. We are dependent on oil now, look around you, sir. Your yeah,
 
 [00:56:22] Caller 8 (Kevin):  
 We only have been for 100 years. But thousands and thousands of years, mankind has existed without. I agree with you.
@@ -2188,7 +2188,7 @@ Right.
 But I think the what we're getting ready here in the short term to have to face up to is the result of short-sightedness on the part of humanity as a whole. You know, back a hundred years or so ago, when you know the combustion engines and the world started getting itself addicted on oil, and you know we're all in love with the power and the way that it eased our lives and everything, and no one ever stopped to consider what
 
 [02:20:05] Caller 25 (Sean):  
-The long-term ramifications of building up a world economy that depends on this fuel source I mean it's not just you know.
+the long-term ramifications of building up a world economy that depends on this fuel source would be. And I mean, it's not just, you know.
 
 [02:20:18] Art Bell:  
 Well, let's take what you've said. We're not long-term thinkers, and I don't know how we change that. Our CEOs can't think past the next quarter. Our politicians, most part, can't think past four years max. So, how do we develop long long-term thinking?

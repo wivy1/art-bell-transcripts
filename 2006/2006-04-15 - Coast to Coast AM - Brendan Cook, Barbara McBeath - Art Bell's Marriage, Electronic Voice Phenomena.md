@@ -2218,7 +2218,7 @@ Is your thing recording?
 Not yet.
 
 [02:04:53] Brendan Cook (recording):  
-Oh, God.
+Oh, okay.
 
 [02:04:53] Unknown Speaker 8 (recording):  
 You
@@ -2274,14 +2274,20 @@ All right, now this one, you're going to hear me say, "Okay, this is our second 
 [02:06:45] Brendan Cook (recording):  
 Okay, this is our second recording from the building. We are now getting ready to leave.
 
+[02:06:53] Unknown Speaker 9 (recording):  
+It's dead.
+
 [02:06:55] Art Bell:  
 Oh boy.
 
-[02:06:57] Art Bell:  
-Second retirement one.
+[02:06:57] Unknown Speaker 9 (recording):  
+It's dead.
 
-[02:07:01] Art Bell:  
-That this is bad. It's dead. In insert of a. I don't know. There's emotion behind the voice. Listen.
+[02:07:01] Unknown Speaker 9 (recording):  
+It's dead.
+
+[02:07:02] Art Bell:  
+Second retirement one. This is bad. It's dead. In sort of a... I don't know. There's emotion behind the voice. Listen.
 
 [02:07:14] Brendan Cook (recording):  
 Okay, this is our second recording from the building. We are now getting ready to leave.
@@ -2289,7 +2295,7 @@ Okay, this is our second recording from the building. We are now getting ready t
 [02:07:25] Unknown Speaker 9 (recording):  
 It's dead.
 
-[02:07:26] Unknown Speaker 2 (recording):  
+[02:07:26] Unknown Speaker 9 (recording):  
 It's dead.
 
 [02:07:31] Art Bell:  

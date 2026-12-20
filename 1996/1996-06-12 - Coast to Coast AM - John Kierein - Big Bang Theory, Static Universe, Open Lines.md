@@ -568,19 +568,19 @@ I'm here.
 [01:07:21] Art Bell:  
 All right, we've got a lot of people who want to talk to you, so let's move through some calls. East of the Rockies, you're on the air with John Kierein. Hi. Hi.
 
-[01:07:30] Caller 7:  
+[01:07:30] Caller 7 (Carlson):  
 This is Carlson, Minneapolis.
 
 [01:07:31] Art Bell:  
 Yes.
 
-[01:07:33] Caller 7:  
+[01:07:33] Caller 7 (Carlson):  
 I have a couple quick questions for you, John.
 
 [01:07:36] Unknown Speaker 3:  
 Okay.
 
-[01:07:37] Caller 7:  
+[01:07:37] Caller 7 (Carlson):  
 First of all, this your theories of static universe, your calculations-how does that affect, if at all, the notion of alternate universes or universes existing side by side? And the second thing I want to say to you is, I think it's very curious that so much is being done on static universes because I have heard a number of people who have had what they call near-death experiences come back with knowledge, and they say that the universe is static and it's always been here. And I was thinking about this myself, and I'm wondering this: if we have detected black holes and as of yet not detected any white holes, which should be there if nature is egalitarian, is it not possible that we can account for the motion of the universe and its eternal nature, by the universe recycling itself through some point or points, and in other words, coming out of itself.
 
 [01:08:35] John Kierein:  

@@ -115,13 +115,13 @@ Okay. Now there is- now, that being said, sir, there is a natural oscillation an
 Yeah, and so if that is in fact happening, if the days are going to shorten and the axis tilt, are we going to start seeing major weather pattern changes, or is it going to take a few more this caliber earthquakes for this to start actually affecting our Earth in a drastic way? I.e., something as you're in The Day After Tomorrow.
 
 [00:18:19] Art Bell:  
-Well, you want my opinion? The weather changes were already underway. It didn't need-
+Well, you want my opinion? The weather changes were already underway.
 
 [00:18:25] Caller 3:  
 I agree.
 
 [00:18:25] Art Bell:  
-Didn't need a kick in the Earth to hurry that along. It's already happening, in my opinion.
+It didn't need a kick in the Earth to hurry that along. It's already happening, in my opinion.
 
 [00:18:32] Caller 3:  
 So do you think over the- I guess over the next year, coming years, we'll see even more drastic? I mean, do you think if the axis tilts a certain way, then you'll get more melting of the polar ice caps? If I'm correct-
@@ -725,9 +725,6 @@ And it's just saturated with gold-bearing- with mineralized gold. So I look at m
 
 [00:52:42] Art Bell:  
 That wouldn't impress me at all, Ed.
-
-[00:52:44] Edward A. Dames:  
-No, no.
 
 [00:52:44] Art Bell:  
 Just dirt. No, it wouldn't impress me.

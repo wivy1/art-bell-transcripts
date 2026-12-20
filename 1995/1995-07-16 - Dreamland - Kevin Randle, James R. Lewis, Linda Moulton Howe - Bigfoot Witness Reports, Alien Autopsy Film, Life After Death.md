@@ -1444,19 +1444,19 @@ Okay, well, I guess I'm a mean, mean, mean guy. But to effectively run a show, t
 
 West of the Rockies, you're on the air with Doctor Lewis. Hi.
 
-[01:40:09] Caller 12:  
+[01:40:09] Caller 12 (Tony Kinney):  
 Hi, is this the Dreamscape?
 
 [01:40:11] Art Bell:  
 Dreamscape? No, this is Dreamland.
 
-[01:40:13] Caller 12:  
+[01:40:13] Caller 12 (Tony Kinney):  
 Oh yeah. Oh yeah.
 
 [01:40:15] Art Bell:  
 Where are you?
 
-[01:40:15] Caller 12:  
+[01:40:15] Caller 12 (Tony Kinney):  
 I'm in I'm Tony Kinney.
 
 I'm in Maplewood, Minnesota.
@@ -1464,13 +1464,13 @@ I'm in Maplewood, Minnesota.
 [01:40:20] Art Bell:  
 Okay. And do you have a question?
 
-[01:40:23] Caller 12:  
+[01:40:23] Caller 12 (Tony Kinney):  
 No, I just like to comment about the people who happen small men like, or people who saw him before.
 
 [01:40:35] Art Bell:  
 I'm, I'm not understanding you, sir. I'm sorry.
 
-[01:40:40] Caller 12:  
+[01:40:40] Caller 12 (Tony Kinney):  
 People who that like woman who called in before and talked about
 
 [01:40:47] Art Bell:  

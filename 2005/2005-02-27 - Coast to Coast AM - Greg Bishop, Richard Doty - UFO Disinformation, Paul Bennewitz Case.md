@@ -2207,7 +2207,7 @@ But it wasn't to disinform people on UFOs because of the aliens. In your case, a
 Exactly. Our job had nothing to do. We never were told, hey, now we don't want the public to know about UFOs or about aliens. That never surfaced.
 
 [02:16:31] Art Bell:  
-Well, you did say you were shown a film though of what actually happened at Roswell and had to sign a form that you know sign your life away.
+Well, we were told— You did say you were shown a film, though of what actually happened at Roswell and had to sign a form that you know sign your life away.
 
 [02:16:40] Richard Doty:  
 Well, it just wasn't Roswell. It was the his our history, United States history, of involvement with the ETV. And let me tell you something. There was one of your guests one time some years ago. I don't know exactly how long ago I was listening to it. That got it right. If you look at government, which most of our which are still classified, most of the government documents they don't refer to this as UFOs or some of these other things that you're reading today. The official government terminology was ETV, extraterrestrial visitation. Linda Howe got it right, and there was one other guest on your show a couple years ago that got it right.

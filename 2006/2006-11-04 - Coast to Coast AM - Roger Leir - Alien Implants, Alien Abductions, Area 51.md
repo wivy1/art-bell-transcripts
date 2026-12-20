@@ -599,7 +599,7 @@ So you know, you were able to see some of that, but you didn't see a great deal 
 I was going to ask if you took any night vision stuff.
 
 [01:12:25] Roger Leir:  
-Yeah, well, I have the camera, and it's there, ready to go, sitting on my lap, driving along. And I was sitting in the back, and two other people, one driving in the front, and the fellow that's driving as we're cruising down this dirt road says, "Oh, look, there's a light on that hill." Where, where? So we look, and yeah, there's a light on a hill which wasn't there before. And then we slowed down a little bit, and there was two lights, and then there was three lights, and then four lights, and then five, and then six, and then pretty soon the lights you could see were going around in a circle counterclockwise.
+Yeah, well, I have the camera, and it's there, ready to go, sitting on my lap, driving along. And I was sitting in the back, and two other people, one driving in the front, and the fellow that's driving as we're cruising down this dirt road says, "Oh, look, there's a light on that hill." And I said, "Oh, where, where?" So we look, and yeah, there's a light on a hill which wasn't there before. And then we slowed down a little bit, and there was two lights, and then there was three lights, and then four lights, and then five, and then six, and then pretty soon the lights you could see were going around in a circle counterclockwise.
 
 [01:13:10] Art Bell:  
 Wow.

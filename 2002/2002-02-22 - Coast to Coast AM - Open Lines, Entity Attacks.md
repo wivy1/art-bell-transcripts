@@ -373,7 +373,13 @@ What do you know?
 It'll be in the next year. It will be completely possible. The device that Cayce talked about and you know Tesla talked about it. What's happened to me are you know all this, but for those who are listening, I'm a very curious person after three near death experiences, and I look for ways that will help people better achieve the fact that they should not be afraid of dying because I'm not afraid of it and I've been through every phase of it. And once you have that place, you can see how to care about the people around you and how you do your great spiritual work. But you could also have freedom to not penalize and torture yourself over things that you think you've done that's so evil, but you really didn't do as bad as you thought.
 
 [00:45:40] Art Bell (recording):  
-Yeah, I had Professor John Mack on last night. He's a great guy. Yeah, he's a great guy, and he said, you know, after these experiences, one thing that we psychiatrists have thoroughly noted is that people absolutely lose their fear of dying. And I think I brought up your name, and he cited you as a prime example.
+Yeah, I had Professor John Mack on last night.
+
+[00:45:42] Dannion Brinkley (recording):  
+He's a great guy.
+
+[00:45:43] Art Bell (recording):  
+Yeah, he's a great guy, and he said, you know, after these experiences, one thing that we psychiatrists have thoroughly noted is that people absolutely lose their fear of dying. And I think I brought up your name, and he cited you as a prime example.
 
 [00:46:01] Dannion Brinkley (recording):  
 Because John knows me, we've you know what? Everybody, well, you laugh, Art. People know I stand for what I stand for, and no matter how crazy I appear to be, I'm very methodical about achieving this. I have before me, right in front of me, a grant proposal, an RFA grant proposal, Art, to the National Institute for Health for a two-year project and a budget of $200,000 to take the centers that I wrote about in my books and what they told me to do. That I have the a grant proposal in front of me now to go to the National Institute for Health in combination with the Veterans Administration to fund and finance the study of the centers with Larry Dossey as the lead prime researcher and Beverly Rubik and a couple of other and the ex head of the National Institute for Health Wayne Jonas on a board of review of this study. Wow. I mean, here it is. Here's all 260 pages filled out and ready.

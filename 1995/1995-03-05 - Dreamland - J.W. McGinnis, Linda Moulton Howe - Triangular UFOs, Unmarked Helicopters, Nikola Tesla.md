@@ -32,31 +32,31 @@ Because in the Greensburg Tribune-Review reported yesterday that on Friday, this
 
 And since my report about CIA development of a technology to affect the retina of the eye so that aerial craft will appear invisible, I have heard from several people with more information about either disappearing helicopters, which I will have some more reports on in the future, or objects that change shape suddenly in the sky. One is a Dreamland listener named Tina Hoflander of Reno, Nevada. On January 6 this year at 2 o'clock in the morning at a location southeast of Doyle, California, in the mountains below Eagles Peak, she suddenly awoke. She told me what happened, and again it involves a change to a triangle. And here she is now, Tina of Reno.
 
-[00:06:27] Tina:  
+[00:06:27] Tina (recording):  
 And I looked out and I saw what appeared to be a window in a home, a large bay window with yellow - or, excuse me, red and green twinkly Christmas tree lights surrounding it, and I looked again because where this was, there is no house there, and especially not up in the air. It was about a mile away, and I stood just absolutely transfixed. And neither one of my pups were disturbed, and I thought, well, this is really - maybe it's some kind of an optical illusion.
 
 So I stepped out on my front porch, and I looked again. These lights were very stable; it did not move. Yet within the blink of an eye, it went from green and red to a solid white color and into a horizontal triangle.
 
-[00:07:43] Linda Moulton Howe:  
+[00:07:43] Linda Moulton Howe (recording):  
 I have your good drawing from your letter, and for listeners, you've got a rectangle that has those red and green lights around it. And then, if people could imagine taking a triangle and lying it on its side, that would be what it transformed into. Correct?
 
-[00:08:02] Tina:  
+[00:08:02] Tina (recording):  
 Yes, ma'am. Exactly. And the thing that amazed me is that I had no fear whatsoever. Neither one of my dogs were concerned about it, and not make a sound, nor did it move. Like I said, it went from the Christmas tree lights going clockwise to this solid white light, and changed. Hey, right.
 
 And whatever's going on in these mountains, I think they are interested in. I was informed that there is a military base in this area. I do not know the name, but there is an old ammunition dump that supposedly the military is destroying this old ammunition, and there are times that you can hear this, the bang or the boom of exploding ammunition.
 
 But here lately, there have been a lot of movement with helicopters. They have no markings, they have no numbers on them, and they kind of go back and forth across this one mountain range. And there is absolutely no reason for them to be here. One person said they thought they were logging, but all they're doing is trailing this, like a cable, a very long cable. There was a large one and a small one, but not at any time in two months did I see any logs or anything else. So, I'll tell you something that's really strange, Linda, is that after all of a sudden for two solid months, there was a - it's like a Huey, you know, the double-bladed helicopter, the large one,
 
-[00:09:44] Linda Moulton Howe:  
+[00:09:44] Linda Moulton Howe (recording):  
 Right?
 
-[00:09:45] Tina:  
+[00:09:45] Tina (recording):  
 And it was painted red and white. There were no markings on it whatsoever. I have a pair of binoculars because I'm always looking for the wildlife. And then there was a smaller helicopter, same colors. Both were constantly going back and forth, trailing these cables.
 
-[00:10:02] Linda Moulton Howe:  
+[00:10:02] Linda Moulton Howe (recording):  
 And now, when you say trailing, were they actually hanging in the air, or were they sort of floating in the air behind the helicopter?
 
-[00:10:10] Tina:  
+[00:10:10] Tina (recording):  
 They were coming out of the bottom of the helicopters, probably at least, I'd say, two hundred feet of cable dangling behind these helicopters. But they were attached to the choppers themselves.
 
 But immediately after these helicopters stopped coming around, there were two green Huey helicopters, as the military would use. No serial numbers. I only saw them one time. They went over the mountain where these other two helicopters had been going. And two days after that, there were two jet fighters that flew through this valley. And there has been no activity since.

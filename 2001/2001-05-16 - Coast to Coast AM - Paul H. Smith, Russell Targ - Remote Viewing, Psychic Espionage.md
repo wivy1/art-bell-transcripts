@@ -774,7 +774,7 @@ Yeah, you certainly have to do that. But by showing people tricks to separate ou
 Yeah. If a massive number of people began to do this worldwide, how would it change the world?
 
 [01:14:37] Russell Targ:  
-One way it would change the world is the people would quit lying to each other. Would that be a good idea?
+One way it would change the world is that people would quit lying to each other. Wouldn't that be a good idea?
 
 [01:14:44] Art Bell:  
 I don't know. I've often wondered about that. They've actually done studies of what kind of world it would be like if everybody had to tell everybody the precise truth. And of course, we every day make up nice little white lies and things to make people feel better, not hurt feelings, and all sorts of things.

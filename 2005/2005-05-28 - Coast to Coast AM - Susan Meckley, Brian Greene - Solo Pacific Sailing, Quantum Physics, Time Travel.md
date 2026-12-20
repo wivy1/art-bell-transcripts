@@ -513,10 +513,7 @@ You do not? He's an incredible person also. He's in his seventies, and he's a cr
 Well, I just can't believe she's out there in that tiny craft alone. I just I'm not that much of a sailor. I guess I would take my own path of something like that spectacular to do, but it wouldn't be that.
 
 [00:42:17] Caller 8:  
-When you're out there, you know why. You know why when you're out there, and it's just beautiful. It's the sky is incredible, and you know the ocean can be friendly, and you know it can also be violent. But you know she's capable woman. You know she's real capable, and I didn't take her to be 72 at all.
-
-[00:42:38] Art Bell:  
-Yes.
+When you're out there, you know why. You know why when you're out there, and it's just beautiful. The sky is incredible, and you know the ocean can be friendly, and you know it can also be violent. But you know she's a capable woman. You know she's real capable, and I didn't take her to be 72 at all.
 
 [00:42:39] Caller 8:  
 Not at all. You know, she's, you know, a person of that vitality. You know she's just younger. Everybody was fascinated with her, anyway.

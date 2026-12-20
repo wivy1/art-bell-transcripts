@@ -2120,12 +2120,16 @@ Well, people have been known to come and go. We don't know. I've known several p
 Well, would you would you walk into that particular area?
 
 [01:39:13] Caller 28 (Joe):  
-I have walked in there at midnight, without light.
+I have walked in there.
 
-No, I would.
+[01:39:14] Art Bell:  
+At midnight without light?
+
+[01:39:18] Caller 28 (Joe):  
+No, I wouldn't.
 
 [01:39:19] Art Bell:  
-You wouldn't do that.
+You wouldn't do that?
 
 [01:39:20] Caller 28 (Joe):  
 No, I wouldn't.

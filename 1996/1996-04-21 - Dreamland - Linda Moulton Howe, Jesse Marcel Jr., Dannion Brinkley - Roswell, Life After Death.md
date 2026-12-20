@@ -612,10 +612,10 @@ All right, you know Dannion that the the candidate leading a big lead right now 
 Now see, and it was gonna. It's not. It's going to shift back. I honestly believe that everything that we've been hearing about the Russians was only to gain Western technology and to delude the United States. I mean, everything that I saw in the future predictions. I think that they're far stronger, far more powerful than we've ever let know. And when you look at the the information from those last years of Gorbachev, that two thousand tons of gold was shipped to America. Now Gorbachev has a hundred million dollar tank tank, and that I I talk about Gorbachev in the predictions and who I think he is and how I think he's evolved. And now he just recently found an environmental group called Green Cross.
 
 [01:05:10] Art Bell:  
-I know that
+I know.
 
 [01:05:11] Dannion Brinkley:  
-Supersedes all kinds of laws and and when I look at all that stuff and I see it coming to pass exactly like the vision was shown to me, then I see that we are not doing enough to change it.
+That supersedes all kinds of laws and and when I look at all that stuff and I see it coming to pass exactly like the vision was shown to me, then I see that we are not doing enough to change it.
 
 [01:05:24] Art Bell:  
 Yep, that's well. That's where I was going. Without change, major change, it's not going to be very long, is it?

@@ -1297,10 +1297,7 @@ Sure. Well, as I said earlier, this past couple of years has just really been th
 Yeah, it opens a lot of doors.
 
 [02:14:27] Nick Cook:  
-And it does, and that journey goes on, and there'll be more of that in the second book. But there were two fundamental questions which were left unanswered at the end of the first book, and those need to be answered when I write the second.
-
-[02:14:44] Art Bell:  
-Right.
+And it does, and it does. And that journey goes on, and there'll be more of that in the second book. But there were two fundamental questions which were left unanswered at the end of the first book, and those need to be answered when I write the second.
 
 [02:14:44] Nick Cook:  
 The first was, show me a zero-point energy device that works.

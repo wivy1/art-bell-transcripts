@@ -880,11 +880,8 @@ Good morning. We only have a short time with Benjamin Crème. He's got an obliga
 [01:21:19] Benjamin Crème:  
 It's a talk at the in New York at the Hotel Pennsylvania, the Skytop Ballroom, which is on Seventh Avenue, opposite the Madison Square Garden. Seventh Avenue and 33rd Street, New York City.
 
-[01:21:36] Art Bell:  
-And it will be a
-
-[01:21:37] Benjamin Crème:  
-Lecture on the emergence of Maitreya, the World Teacher.
+[01:21:36] Benjamin Crème:  
+And it will be a lecture on the emergence of Maitreya, the World Teacher.
 
 [01:21:41] Art Bell:  
 And so, if people want to know more, they can find out more later today.

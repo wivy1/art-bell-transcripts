@@ -894,7 +894,7 @@ What's happening is this: they are trying to describe in a language that was not
 That's right.
 
 [02:22:59] Whitley Strieber:  
-Undoubtedly, they can. They're in the same position with us, and these visitors are even farther away. They're just light years away. But the struggle of the government agent in the book, Lauren Glass, to communicate with the captive Gray Adam is my struggle to communicate with the Grays as I lived it, and once we are - we're better at communicating, these stories that you hear will seem equally strange to what you are hearing, but there will be a consistency to them in the sense of not that everyone will be describing the same thing, but we'll all understand what the heck they mean when somebody says "Well, a Gray came out of so-and-so."
+Undoubtedly, they can't. They're in the same position with us, and these visitors are even farther away. They're just light years away. But the struggle of the government agent in the book, Lauren Glass, to communicate with the captive Gray Adam is my struggle to communicate with the Grays as I lived it, and once we are - we're better at communicating, these stories that you hear will seem equally strange to what you are hearing, but there will be a consistency to them in the sense of not that everyone will be describing the same thing, but we'll all understand what the heck they mean when somebody says "Well, a Gray came out of so-and-so."
 
 [02:23:50] Art Bell:  
 Right. Okay, east of the Rockies, you're on the air with Whitley Strieber and Art Bell. Good morning.

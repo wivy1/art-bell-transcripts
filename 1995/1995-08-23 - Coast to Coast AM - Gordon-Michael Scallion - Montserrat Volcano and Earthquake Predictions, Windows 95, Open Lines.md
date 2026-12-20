@@ -2848,31 +2848,31 @@ That well, you got me there.
 [03:16:37] Art Bell:  
 Okay. Well, I had to get you somewhere. All right, thank you. I don't know if that's true or not. Some of the rest of you may want to comment. Do we use a hundred percent of our brain? I don't think so. All traditional science that I've heard of all my life indicated something like ten percent. Now maybe that's wrong. West of the Rockies, you're on the air.
 
-[03:16:56] Caller 47:  
+[03:16:56] Caller 47 (Coma Vic):  
 This is Coma Vic in Kennewick.
 
 [03:16:58] Art Bell:  
 Yes, sir.
 
-[03:16:58] Caller 47:  
+[03:16:58] Caller 47 (Coma Vic):  
 I was wondering, sir, if you got the Bigfoot article in the mail.
 
 [03:17:01] Art Bell:  
 I did. Thank you.
 
-[03:17:03] Caller 47:  
+[03:17:03] Caller 47 (Coma Vic):  
 Okay, great. And I wanted to ask you, do pictures from newspapers turn out on faxes?
 
 [03:17:10] Art Bell:  
 Hardly ever. Okay. If you if you know what you're doing, and you go, you put it in light mode for transmit. You've got a real good chance. But if you let it go normally through, you generally get a black blob.
 
-[03:17:26] Caller 47:  
+[03:17:26] Caller 47 (Coma Vic):  
 Oh, okay. I wanted to just make one comment. I sure hope they use primer paint on the Space Needle. Would that be a good idea? You know, after the show is done, then you'll make-
 
 [03:17:40] Art Bell:  
 Yeah yeah
 
-[03:17:42] Caller 47:  
+[03:17:42] Caller 47 (Coma Vic):  
 it back to normal.
 
 [03:17:42] Art Bell:  

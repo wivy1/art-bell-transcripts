@@ -867,10 +867,10 @@ Two.
 Wow.
 
 [01:38:49] Bill Sweet:  
-And the point involved is that they didn't want to get the store where they bought the guns in trouble, so they went in a completely different direction out of a county. And it's very strange why they would go to such extreme. There were, there was, there's a whole list of things. One is is that there might have been a threat against Spindrift, and that there is the perceived thing that a person is a quack if he prays for people, and yeah, but
+And the point involved is that they didn't want to get the store where they bought the guns in trouble, so they went in a completely different direction out of a county. And it's very strange why they would go to such extreme. There were, there was, there's a whole list of things. One is is that there might have been a threat against Spindrift, and that there is the perceived thing that a person is a quack if he prays for people, and—
 
 [01:39:26] Art Bell:  
-This was nothing new. I mean, there was this intense, perhaps hatred of what Spindrift was doing.
+Yeah, but this was nothing new. I mean, there was this intense, perhaps hatred of what Spindrift was doing.
 
 [01:39:34] Bill Sweet:  
 Well, a lot of things went wrong. For instance, we were going to have a be on a TV show, and they filmed it, and it was going to be great. And at the last minute, they called and said we were going to be kicked out because what we were doing was too controversial. And we asked them who stopped them who stopped it, and they said, "Well, we can't tell you who stopped it. It was just a business decision. Just all kinds of things happened. It's they were very strange."

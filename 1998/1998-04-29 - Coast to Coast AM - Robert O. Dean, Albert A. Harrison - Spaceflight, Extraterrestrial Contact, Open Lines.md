@@ -614,13 +614,7 @@ That's right. I interviewed him.
 That provided much of the inspiration for my own work, that have encouraged me in a lot of ways. And John Billingham of the SETI Institute was instrumental in getting me to go to the International Astronautical Federation committee meetings, and ultimately getting a hitch on the SETI committee. So I think it's the rationale to me. The rationale for SETI makes a lot of sense. I believe that the terms in the Drake Equation, which indicate the probability of extraterrestrial intelligence, I think they're quite favorable. That with each discovery, we're getting more and more circumstantial evidence, and that the search is conducted not only at the SETI Institute but by many other radio astronomers could very easily yield results. I do think that it's a very conservative kind of enterprise.
 
 [00:55:14] Art Bell:  
-It is,
-
-[00:55:14] Albert A. Harrison:  
-And that not,
-
-[00:55:16] Art Bell:  
-Not, though, among radio astronomers. Among radio astronomers, I think the SETI effort is pretty well considered to be fringy, isn't it?
+It is. And that's not, though, among radio astronomers. Among radio astronomers, I think the SETI effort is pretty well considered to be fringy, isn't it?
 
 [00:55:25] Albert A. Harrison:  
 Well, that may be. I think that the you know with people like Phil Morrison at MIT, Frank Drake, formerly of Santa Cruz, and many other places, Carl Sagan. I think the giggle factor is what we refer to it, and I think that's been reduced substantially. My understanding is that if you pick up an introductory astronomy book these days, you're quite likely to find a whole chapter on SETI. But yes, I suspect compared to some physicists, it's seen as fringy, and I've certainly, when I've talked about it to some of my physicist friends on campus, I certainly got different reactions from different physicists, ranging from enthusiasm to " Wouldn't we rather talk about golf?"

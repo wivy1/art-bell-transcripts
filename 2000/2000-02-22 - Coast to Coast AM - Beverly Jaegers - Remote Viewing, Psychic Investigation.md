@@ -2136,7 +2136,7 @@ Right.
 And what he did say, believe me, was that they had had control groups of Christians and Buddhists and other religions praying for patients with a hundred percent and better outcomes, improvements in outcomes, for those who were prayed for, but no delineation between whether it was a Christian or a Buddhist or anything else.
 
 [01:56:03] Beverly Jaegers:  
-No, I don't think there isn't. If there is a Creator, He does not wear a certain church on His arm.
+No, I don't think there is. If there is a Creator, He does not wear a certain church on His arm.
 
 [01:56:10] Art Bell:  
 All

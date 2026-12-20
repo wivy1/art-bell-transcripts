@@ -284,7 +284,7 @@ Listening to what?
 To you. And unfortunately, and regrettably, I was not aware of you until just a few weeks ago.
 
 [00:22:12] Art Bell:  
-Well, KNYE is what you were supposed to say.
+Well, K-N-Y-E is what you were supposed to say.
 
 [00:22:15] Caller 6 (Sherry):  
 Oh, I'm sorry. I'm in the Kingdom of Nye is where I'm at.

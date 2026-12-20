@@ -2347,16 +2347,10 @@ You are the man. I should tell everybody. Everybody needs to hear this. I signed
 Yeah, that was that was really something. I I had no idea I'd see that in there.
 
 [02:21:22] Art Bell:  
-Well, it was such a captivating picture that we had to put it
-
-[02:21:27] Caller 38 (Leon):  
-In.
-
-[02:21:28] Art Bell:  
-Yeah,
+Well, it was such a captivating picture that we had to put it in.
 
 [02:21:28] Caller 38 (Leon):  
-That was great.
+Yeah, that was great.
 
 [02:21:29] Art Bell:  
 Your head is now immortalized.

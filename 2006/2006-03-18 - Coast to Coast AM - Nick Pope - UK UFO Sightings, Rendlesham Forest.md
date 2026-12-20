@@ -679,22 +679,10 @@ Well, how do you know that?
 Well, because, because we're the United States, sir, and we're going to kick his butt. Which, of course, we did.
 
 [00:37:04] Caller 8 (Robert):  
-And and
-
-[00:37:05] Art Bell:  
-Who
-
-[00:37:05] Caller 8 (Robert):  
-Started
-
-[00:37:05] Art Bell:  
-This
-
-[00:37:06] Caller 8 (Robert):  
-War
+And who started this war, though?
 
 [00:37:07] Art Bell:  
-Though? This one?
+This one?
 
 [00:37:07] Caller 8 (Robert):  
 No,
@@ -724,25 +712,25 @@ Sir, sir, sir, sir, you are the one bending history here, brother. We we had our
 No, no.
 
 [00:37:24] Art Bell:  
-We won. We kept them out of Kuwait. We did exactly what we said we did.
+We won. We kicked them out of Kuwait. We did exactly what we said we did.
 
 [00:37:28] Caller 8 (Robert):  
 You're forgetting a component, and there was a component why we left.
 
 [00:37:33] Art Bell:  
-And that was they had
+And that was?
 
 [00:37:34] Caller 8 (Robert):  
-To follow certain things, right? Yes or
+And they had to follow certain things, right? Yes or no?
 
 [00:37:36] Art Bell:  
-No? What now?
+What now? What now?
 
 [00:37:38] Caller 8 (Robert):  
-What now? 1991 act. 1991. What
+1991, Art. 1991.
 
 [00:37:40] Art Bell:  
-About it?
+What about it?
 
 [00:37:41] Caller 8 (Robert):  
 When the when the war stopped in 1991.
@@ -757,19 +745,31 @@ It's about oil, Art.
 Oh
 
 [00:37:52] Caller 8 (Robert):  
-Yes, I'm not.
+Yes, I'm not afraid.
 
 [00:37:54] Art Bell:  
 Did I hear you correctly? Would you repeat that, please?
 
 [00:37:56] Caller 8 (Robert):  
-I'm not afraid to say it. Did you walk to work today? Say it again. Did you walk to work today? It's about oil. Are you telling me that you want the people with a mindset that would kill themselves like they do in control of the oil? If you if it comes rolling, sir, if it
+I'm not afraid to say it's about oil. Art, did you walk to work today?
+
+[00:37:59] Art Bell:  
+Say it again.
+
+[00:37:59] Caller 8 (Robert):  
+Did you walk to work today?
+
+[00:38:01] Art Bell:  
+It's about oil.
+
+[00:38:02] Caller 8 (Robert):  
+Are you telling me that you want the people with a mindset that would kill themselves like they do in control of the oil? Are you going to walk? Are you going to walk, Art?
 
 [00:38:12] Art Bell:  
-Comes rolling off your lips so easily, then, how come it can't come rolling off the lips of our president? Are
+If it comes rolling off your lips so easily, then how come it can't come rolling off the lips of our president?
 
 [00:38:18] Caller 8 (Robert):  
-You going to?
+Are you going to, Art?
 
 [00:38:19] Art Bell:  
 It's about oil.
