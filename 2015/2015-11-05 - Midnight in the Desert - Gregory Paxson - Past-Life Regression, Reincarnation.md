@@ -64,7 +64,7 @@ Okay, so you have taken back 3,500 clients. Ah, in what, 13,000 past life regres
 Yes.
 
 [00:11:51] Art Bell:  
-That's astounding, absolutely astounding. Here, here's how I first heard of it, Gregory. I had a couple of doctors on, who it was not their intention to go into past lives, and they began regressing people for, I guess, a medical reason. You know, to try to help them with something or another, smoking, whatever. And they accidentally, I guess, suddenly took them back too far, and bingo, into another life. And I found that astounding to hear, you know, from a doctor. But I did, and I've heard it now from oh, two or three doctors, so I know it's real. And you obviously really know it's real. I guess, right?
+That's astounding, absolutely astounding. Here's how I first heard of it, Gregory. I had a couple of doctors on, who it was not their intention to go into past lives, and they began regressing people for, I guess, a medical reason. You know, to try to help them with something or another, smoking, whatever. And they accidentally, I guess, suddenly took them back too far, and bingo, into another life. And I found that astounding to hear, you know, from a doctor. But I did, and I've heard it now from oh, two or three doctors, so I know it's real. And you obviously really know it's real. I guess, right?
 
 [00:12:42] Gregory Paxson:  
 I do. I do. And the story of the doctor taking somebody back through hypnosis of one form or another to the source of a symptomatic problem that usually, just as they've been treating it for a while and they're not getting anywhere,
@@ -270,7 +270,7 @@ Dark Matter Network News. This is Amy Martin. Russia and Egypt have both dismiss
 In a big Mars announcement from NASA on Thursday, NASA's MAVEN mission has identified the process that appears to have played a key role in the transition from the Martian climate from an early warm and wet environment that might have supported surface life to the cold, arid planet Mars is today. The suspected cause: solar winds. A series of dramatic solar winds hit Mars's atmosphere in March 2015, and MAVEN found that the loss was accelerated. The combination of greater loss rates and increased solar storms in the past suggests that the loss of atmosphere to space was likely a major process in changing the Martian climate. According to John Grunsfeld, astronaut and associate administrator for the NASA Science Mission Directorate in Washington, "Understanding what happened to the Mars atmosphere will inform our knowledge of the dynamics and evolution of any planetary atmosphere. Learning what can cause changes to a planet's environment from one that could host microbes at the surface to one that doesn't is important to know, and is a key question that is being addressed in NASA's journey to Mars." Still, most of the atmospheric damages seem to have occurred over a longer period of time, according to the University of Colorado astrophysicist Nick Schneider. The theory is Mars has lost 99 percent of its atmosphere over many billions of years, and maybe an ocean along with it. Read more about this announcement over on `NASA.gov`. This has been Amy Martin for Dark Matter Network News.
 
 [00:27:08] Art Bell:  
-A lot of times, people are sort of only half listening, and when Ross says that, I get emails. They say, "Sniff our what?" I get a lot of emails about that. Our packets. Packets are things that go out on the internet. I'm sorry, but it is funny, and so is that commercial. Okay, a quick little note from Allison in Rhode Island: "Art, you have christened the KIC star Abby." I did by mistake, Allison. Shouldn't it be Tabby, or Tabby? Yes, it is Tabby. Actually, that's why when the mouse came up last night, I called it Abby. And then somebody corrected me and said it should be Abby Normal. And certainly that mouse acted Abby Normal. So yeah, it's Abby Normal. And I'm wafting this peanut butter smell all over the room. So I'm sure Abby Normal's going nuts out there somewhere. If she's even in the same room now. When do mice ever do that? Not in this lifetime. Anyway, speaking of lifetimes, that's what we're talking about. This is going to be a really, really interesting show. Gregory Paxson is here. His life's work has been regressions and proof of prior lives. And so I've got a few questions I'd like to ask if I can, because you- nobody has ever done as many as you have done, Gregory. So, sorry, but-
+A lot of times, people are sort of only half listening, and when Ross says that, I get emails. They say, "Sniff our what?" I get a lot of emails about that. Our packets. Packets are things that go out on the internet. I'm sorry, but it is funny, and so is that commercial. Okay, a quick little note from Allison in Rhode Island: "Art, you have christened the KIC star Abby." I did by mistake, Allison. Shouldn't it be Tabby, or Tabby? Yes, it is Tabby. Actually, that's why when the mouse came up last night, I called it Abby. And then somebody corrected me and said it should be Abby Normal. And certainly that mouse acted Abby Normal. So yeah, it's Abby Normal. And I'm wafting this peanut butter smell all over the room. So I'm sure Abby Normal's going nuts out there somewhere. If she's even in the same room now. When do mice ever do that? Not in this lifetime. Anyway, speaking of lifetimes, that's what we're talking about. This is going to be a really, really interesting show. Gregory Paxson is here. His life's work has been regressions and proof of prior lives. And so I've got a few questions I'd like to ask if I can, because nobody has ever done as many as you have done, Gregory. So, sorry, but-
 
 [00:28:41] Gregory Paxson:  
 Is that true? I have no idea.
@@ -285,7 +285,7 @@ But before we get into the questions, just to wrap up what I was talking about b
 Yes.
 
 [00:28:50] Gregory Paxson:  
-In remembering how to ski from a past life, something that is really improbable for me, it awakened me to the idea that it's possible for human beings to remember skills and abilities from past lives and use them in their current life, pretty much like a download. So, yeah, by the time I got back to Chicago, I really had to know, and I started regressing volunteers or asking people to get regressed. But the first time I remember being really shocked involved regression with a young guy, probably in his middle twenties, from southern Illinois, who sang Gregorian chants in Latin in his regression.
+In remembering how to ski from a past life, something that is really improbable for me, it awakened me to the idea that it's possible for human beings to remember skills and abilities from past lives and use them in their current life, pretty much like a download. So, yeah, by the time I got back to Chicago, I really had to know, and I started regressing volunteers or asking people to get regressed. But the first time I remember being really shocked involved a regression with a young guy, probably in his middle twenties, from southern Illinois, who sang Gregorian chants in Latin in his regression.
 
 [00:29:28] Art Bell:  
 All right, hold that story. Hold that. Hold on to that story. Hold it. Hold it. Hold it. Hold it. Stop.
@@ -318,7 +318,7 @@ I don't understand. You began hypnotizing people.
 Well, I'm pretty good at that stuff.
 
 [00:30:35] Art Bell:  
-I get it, and I know I've studied it myself. It takes a specific kind of personality and strength, and so forth and so on, and you have to establish certain things before. So I did a lot of reading about hypnosis. I know something about it myself, and I-that's what you did.
+I get it, and I know I've studied it myself. It takes a specific kind of personality and strength, and so forth and so on, and you have to establish certain things before. So I did a lot of reading about hypnosis. I know something about it myself, and that's what you did.
 
 [00:30:52] Gregory Paxson:  
 I basically used a technique that had been used with me to regress me. I remembered it, and I used it.
@@ -327,7 +327,7 @@ I basically used a technique that had been used with me to regress me. I remembe
 Okay.
 
 [00:31:00] Gregory Paxson:  
-I was just asking different questions because I knew that past life therapy was around, but it was all focused on people's symptoms, and I was interested in what they could bring out-that they was like a strength or a gift or a skill that they could use.
+I was just asking different questions because I knew that past life therapy was around, but it was all focused on people's symptoms, and I was interested in what they could bring out-that was like a strength or a gift or a skill that they could use.
 
 [00:31:14] Art Bell:  
 Sure.
@@ -756,7 +756,7 @@ But you know, things that you would never think of, and I just cite that as an e
 All right.
 
 [00:51:47] Gregory Paxson:  
-So she did this, you know, many, many, many times. Other clients have investigated things on their own, checked things on a map. I had one woman tell me that she and her man came to a workshop, that a regression workshop, where I regress a group of people all at once, and had gone out and found the cemetery where this past incarnation has been buried and found the gravestone. You know, there's, you know, I could tell you stories like that for the rest of two hours.
+So she did this, you know, many, many, many times. Other clients have investigated things on their own, checked things on a map. I had one woman tell me that she and her man came to a workshop, a regression workshop, where I regress a group of people all at once, and had gone out and found the cemetery where this past incarnation has been buried and found the gravestone. You know, there's, you know, I could tell you stories like that for the rest of two hours.
 
 [00:52:17] Art Bell:  
 I bet you could, but I've got so many questions and so much I want to cover. I mean, we may have another show at some time, at some point, but I want to get through the big stuff here if I can do it.
@@ -786,7 +786,7 @@ That's one. The other one is, and this has just always been with me. When people
 Okay,
 
 [00:54:05] Gregory Paxson:  
-Something like that. So when I can't see it, they're probably making it up because I can't see things that people make up. And I remember the regressions. I just flick on a switch in my head, and the it's like a movie rolling in my head, and I just remember the whole thing. I don't have to take notes.
+Something like that. So when I can't see it, they're probably making it up because I can't see things that people make up. And I remember the regressions. I just flick on a switch in my head, and it's like a movie rolling in my head, and I just remember the whole thing. I don't have to take notes.
 
 [00:54:27] Art Bell:  
 I can hear the ease of control in your voice as you speak, and so I can understand how you're able to do what you do. Very interesting. Okay, so these past life memories-a very important point-are Are these memories that are somehow being passed genetically forward? Because, I mean, at birth it's a brand new brain, or is it? I mean, is there something that's stored in that brain from a previous life that you just don't, you know, kind of like a I don't know, part of a disk drive that you don't access or something? That's the best analogy I can come up with. Or is it genetic? Purely genetic?
@@ -924,7 +924,7 @@ And getting over their excitement and/or fear,
 Sure.
 
 [01:00:46] Gregory Paxson:  
-And actually trying to bore them to the point where they're ready to be regressed. But also, I'm telling very specifically, I'm going to do these things, and this is how you. I want you to respond to that when I ask you a question. Just tell me the first thing that comes into your head. If you start editing, things will stop coming into your head.
+And actually trying to bore them to the point where they're ready to be regressed. But also, I'm telling very specifically, I'm going to do these things, and this is how I want you to respond to that when I ask you a question. Just tell me the first thing that comes into your head. If you start editing, things will stop coming into your head.
 
 [01:01:06] Art Bell:  
 So are you sometimes so boring that you look over at the person and oh my God, they're already in a trance?
@@ -993,7 +993,7 @@ All right. Well, I totally get it. So here comes another question. When you've g
 Yes,
 
 [01:03:55] Art Bell:  
-Whatever, and they're suddenly in another life. Is how can you know? I mean, at what point in this other life are you likely to end up? We're talking now about a person's lifetime,
+Whatever, and they're suddenly in another life. How can you know? I mean, at what point in this other life are you likely to end up? We're talking now about a person's lifetime,
 
 [01:04:11] Gregory Paxson:  
 Right?
@@ -1065,7 +1065,7 @@ Right.
 If the answer is yes, tell me the words you are saying, and then I want to make the least change in it I can that will get the effect I want because I don't want to manipulate it, but I do want the person to be free from a declaration they claimed in another life that will pop up in the current life.
 
 [01:08:16] Art Bell:  
-All right. Here's a question for you. Let's take your example. The man says, "I'll never love another woman," and in fact, that's very powerful, very emotional, and it's it is now carried forward to the current life, and this is what we're trying to cure. So, at this point, when you're asking, "Do you want this to continue to be true?" Who are you asking, Gregory? Are you asking?
+All right. Here's a question for you. Let's take your example. The man says, "I'll never love another woman," and in fact, that's very powerful, very emotional, and it is now carried forward to the current life, and this is what we're trying to cure. So, at this point, when you're asking, "Do you want this to continue to be true?" Who are you asking, Gregory? Are you asking?
 
 [01:08:47] Gregory Paxson:  
 Yeah,
@@ -1190,7 +1190,7 @@ While policies in New York will have the water main rerouted, paleontologists in
 All right, I've done decades of interviews, and so I'm telling you, from what we've been on the air that long, really, an hour and thirty-eight minutes. Gregory Paxson is the real McCoy, and I'm sure most of you can tell he is by now too. 3,500 clients, 13,000 past life regressions, and I'm asking him all about, well, hypnosis, regression, the nature of reincarnation, and I want to sort of move over there for a moment, the nature of reincarnation is so interesting. Obviously, you know a lot about it, Gregory. The nature of reincarnation-that is to say-and so here come some questions. For example, when you take somebody back into a prior life, are they-if it's an American, somebody from Chicago, let's say-do you generally find an American in a prior life, or do you run into sometimes a Frenchman or a German or a Japanese? I mean, I'm trying to get an idea now that I know that you really are the real thing. Maybe you can answer some of these.
 
 [01:18:42] Gregory Paxson:  
-Well, fine. I'm delighted. Answer to your question is: There's no particular connection between what country you're in now and what country you were in your last life.
+Well, fine. I'm delighted. The answer to your question is: There's no particular connection between what country you're in now and what country you were in your last life.
 
 [01:18:56] Art Bell:  
 If I had to make a guess about myself, Gregory, and we'll talk about this maybe on another show because we'll be doing another show, I would bet an awful lot of money that in a prior life I was Asian.
@@ -1205,7 +1205,7 @@ I just know it. I know it.
 I wouldn't dispute that.
 
 [01:19:14] Art Bell:  
-And if you could get me under, I bet that's what you'd find out. And I have a million reasons for that, but anyway, I'm going to leave it at that. I spent a great deal of my adult life in Asia. This life, that is to say, living in Asia. So I have a an attraction for Asian everything, and it's almost supernatural. I guess that's what we call it.
+And if you could get me under, I bet that's what you'd find out. And I have a million reasons for that, but anyway, I'm going to leave it at that. I spent a great deal of my adult life in Asia. This life, that is to say, living in Asia. So I have an attraction for Asian everything, and it's almost supernatural. I guess that's what we call it.
 
 [01:19:40] Gregory Paxson:  
 Well, well, you notice not everybody has that.
@@ -1382,7 +1382,7 @@ I didn't tell her what I was doing. I mean, I hate to spoil my own fun.
 I am right.
 
 [01:26:48] Gregory Paxson:  
-So, I actually went to a abduction support group in suburban Chicago, and she went with me. And with the good news that these abductions could be stopped, and to my surprise, no one there was remotely interested in such a thing.
+So, I actually went to an abduction support group in suburban Chicago, and she went with me. And with the good news that these abductions could be stopped, and to my surprise, no one there was remotely interested in such a thing.
 
 [01:27:06] Art Bell:  
 Huh?
@@ -1412,7 +1412,7 @@ Yes. But I think you know, it's a shared grief, a shared problem, and I guess th
 Well, nothing
 
 [01:27:50] Gregory Paxson:  
-But the idea that this-I mean, this becomes part of people's identities of who I am. All of our-you know-we all have a personal story of who we are and all we've been through, and it's a whole autobiography that comprises our sense of self. And it probably is the most, you know, dramatic and interesting thing that ever happened to them. Even though painful, also interesting, and the-they just weren't interested in stepping aside from that and being free of it.
+But the idea that this-I mean, this becomes part of people's identities of who I am. All of our-you know-we all have a personal story of who we are and all we've been through, and it's a whole autobiography that comprises our sense of self. And it probably is the most, you know, dramatic and interesting thing that ever happened to them. Even though painful, also interesting, and they just weren't interested in stepping aside from that and being free of it.
 
 [01:28:22] Art Bell:  
 Well, what you needed was a lady that you set the ship on fire for, and she just stands up and says, "Look, this guy destroyed their ship. He can do it."
@@ -1699,7 +1699,7 @@ Okay. I use the name of the person of the client.
 I get it right.
 
 [01:43:16] Gregory Paxson:  
-And then they'll describe looking, usually looking down, and I'll ask them, you know, where are you looking at them from? A person. Very often, a child. Very often, very young, one or two or three years old, but it could be an adult. And then I'll ask them if there's a time when they get closer, and they will say yes. And then I'll also ask, is there something about them that attracted your attention? Yes or no. And there's usually a yes, and some reason is given. In one case, I remember vividly, the answer was as he looked down at this little one and a half or two year old girl, he said, "Happy." He was attracted to her happiness and got into her body and had been riding around with her for you know all those years until she was forty when I did the session with her. But that when that shows up, then the past life the person has described belongs to the entity that's been riding around with them, and not to the person I'm working with.
+And then they'll describe looking, usually looking down, and I'll ask them, you know, where are you looking at them from? A person. Very often, a child. Very often, very young, one or two or three years old, but it could be an adult. And then I'll ask them if there's a time when they get closer, and they will say yes. And then I'll also ask, is there something about them that attracted your attention? Yes or no. And there's usually a yes, and some reason is given. In one case, I remember vividly, the answer was as he looked down at this little one and a half or two year old girl, he said, "Happy." He was attracted to her happiness and got into her body and had been riding around with her for you know all those years until she was forty when I did the session with her. But when that shows up, then the past life the person has described belongs to the entity that's been riding around with them, and not to the person I'm working with.
 
 [01:44:23] Art Bell:  
 All right, leads me to another question, and that is: Have you encountered entities during regression? And by entity, I mean a spirit that is other than something that was at any time a human being.
@@ -1717,7 +1717,7 @@ There have been some. One was an elf.
 Oh, really?
 
 [01:45:24] Gregory Paxson:  
-An elf who got kicked out of his domain for being annoying, and was floating around a hospital recovery room. And my client was a nurse in that recovery room, and the doctor was so full of entities. The elf reported he didn't want to go into that guy, but my client was pretty clear, so he slipped into her. Just needed a place to go, and a lot of entities are literally beings, formerly human or otherwise, who are just looking for a place to hang out. But you know, it's if somebody has an entity that's pretty neutral, it's still like if you're a radio in a room, and suddenly there's another radio in a room playing on a different station, it kind of disrupts the whole situation. You see what I mean?
+An elf who got kicked out of his domain for being annoying, and was floating around a hospital recovery room. And my client was a nurse in that recovery room, and the doctor was so full of entities. The elf reported he didn't want to go into that guy, but my client was pretty clear, so he slipped into her. Just needed a place to go, and a lot of entities are literally beings, formerly human or otherwise, who are just looking for a place to hang out. But you know, if somebody has an entity that's pretty neutral, it's still like if you're a radio in a room, and suddenly there's another radio in a room playing on a different station, it kind of disrupts the whole situation. You see what I mean?
 
 [01:46:14] Art Bell:  
 I do.
@@ -1765,7 +1765,7 @@ Yes.
 Wow.
 
 [01:48:45] Gregory Paxson:  
-Okay. The last one I remember was hilarious because it went on for some time, and while in trance, she walked around my flat, which was pretty large, and was marveling. Looked out the window and said, "Those are cars. That's what you call cars." I said, "Yeah, really." And walked into my office area, and she was recalling a lifetime in the future of a young man who was a I think a biochemist, who remarked, "You must be rich." And I said, "How come?" "You have a lot of paper?" I mean, this was just you know strange and wonderful stuff.
+Okay. The last one I remember was hilarious because it went on for some time, and while in trance, she walked around my flat, which was pretty large, and was marveling. Looked out the window and said, "Those are cars. That's what you call cars." I said, "Yeah, really." And walked into my office area, and she was recalling a lifetime in the future of a young man who was, I think, a biochemist, who remarked, "You must be rich." And I said, "How come?" "You have a lot of paper?" I mean, this was just you know strange and wonderful stuff.
 
 [01:49:23] Art Bell:  
 No, I can easily imagine a future in which paper is rare and just not used and not needed.
@@ -1801,7 +1801,7 @@ And how else could he describe this to people who really were working with a ver
 Wow.
 
 [01:50:35] Gregory Paxson:  
-The distinction is this: when we're in a physical body, what we learn and accomplish stays with us karmically; becomes part of our permanent being. What we learn in other dimensions is only to prepare us for living it out in the physical. So that doesn't stay with us permanently. One reason that people feel a certain spiritual longing is to reconnect with the learning that they accomplished before they came back into their body.
+The distinction is this: when we're in a physical body, what we learn and accomplish stays with us karmically; it becomes part of our permanent being. What we learn in other dimensions is only to prepare us for living it out in the physical. So that doesn't stay with us permanently. One reason that people feel a certain spiritual longing is to reconnect with the learning that they accomplished before they came back into their body.
 
 [01:51:08] Art Bell:  
 Okay,
@@ -1810,7 +1810,7 @@ Okay,
 Or came back into another body. I mean,
 
 [01:51:13] Art Bell:  
-All right. How many people like you, Gregory, are there? I mean, that's actually a question from a listener here on the computer. I've just got screens full of it here. If somebody wants to find a somebody who will do regressions as you do, there is you. But how many others? I mean, you're semi-retired, right?
+All right. How many people like you, Gregory, are there? I mean, that's actually a question from a listener here on the computer. I've just got screens full of it here. If somebody wants to find somebody who will do regressions as you do, there is you. But how many others? I mean, you're semi-retired, right?
 
 [01:51:39] Gregory Paxson:  
 I don't know. I would refer someone to the website for it's called IARRT, which stands for the International Association for Regression Research and Therapy.
@@ -1858,7 +1858,7 @@ Okay, go ahead with your question now. That was a new question, so I couldn't le
 Oh, sorry. No, I just meant like, was there any correlation? Like, if someone had a birthmark and they went back, and maybe that was an injury from a past life that, like, physically carried over. Is there any correlation?
 
 [01:54:14] Gregory Paxson:  
-Well, I guess I'd say might be, but I have probably heard or come up had that situation arise maybe twice in 38 years. So it, I wouldn't attach a lot of importance to it.
+Well, I guess I'd say might be, but I have probably heard or come up had that situation arise maybe twice in 38 years. So I wouldn't attach a lot of importance to it.
 
 [01:54:27] Caller 1 (Amanda):  
 Okay, and my second question: You said that you kind of inadvertently helped a woman quit smoking. If you really tried, would this not cure maybe a lot of addiction and possibly mental illness, like something like locked-in syndrome, for example?
@@ -2134,7 +2134,7 @@ Yeah, I was on my way back from the post office, and real quickly, I'll tell you
 Yes.
 
 [02:09:56] Caller 4 (Michelle):  
-So my question is, I'm hoping perhaps you can answer a question that I've had for a long time, and I'll make it quick. And but it's kind of a two-part. The first part is, do you have any knowledge of how past life experiences relate to transgender experiences? And if so, would you ever regress someone that's transgender and try to figure out if there's any cause to it, or do you find that that perhaps too dangerous?
+So my question is, I'm hoping perhaps you can answer a question that I've had for a long time, and I'll make it quick. But it's kind of a two-part. The first part is, do you have any knowledge of how past life experiences relate to transgender experiences? And if so, would you ever regress someone that's transgender and try to figure out if there's any cause to it, or do you find that that perhaps too dangerous?
 
 [02:10:23] Gregory Paxson:  
 I would gladly. I think I've only had two clients who are transgender,
@@ -2308,7 +2308,7 @@ Nice to speak to. Anyways, I wanted to talk to your guest about a certain dream 
 Just relax. A dream. You had a dream about a death. Is that right?
 
 [02:18:23] Caller 7:  
-Right. And I was wondering if he could possibly match it up with a different description of death he's gotten before. Anyways, a thing happened in my dream, and I was no longer alive, and I just immediately was overwhelmed with a very calm feeling. Immediately followed by this feeling. It was just this great expansion, just like this ever expanding feeling, I just felt like I was a million miles wide, and then I woke up.
+Right. And I was wondering if he could possibly match it up with a different description of death he's gotten before. Anyways, a thing happened in my dream, and I was no longer alive, and I just immediately was overwhelmed with a very calm feeling. Immediately followed by this feeling. It was just this great expansion, just like this ever expanding feeling, it just felt like I was a million miles wide, and then I woke up.
 
 [02:18:52] Art Bell:  
 Okay.
