@@ -885,10 +885,10 @@ I was on the north side of town, going going into town at the time, and it was- 
 All right, let's hold it right there. We don't have a lot of time, George. Many times, UFOs, crop circles, all the rest of this sort of thing, seem to be accompanied by reports of U.S. aircraft, fighter aircraft, or helicopters.
 
 [01:11:32] George Knapp:  
-Well, that's true. It's not only in the U.S., but as Linda mentioned earlier, it happened in Britain as well. Almost as if our military is monitoring whatever is going on.
+Well, that's true. It's not only in the U.S., but as Linda mentioned earlier, it happened in Britain as well. Almost as if our military is monitoring whatever is going on. No question about that.
 
 [01:11:44] Art Bell:  
-No question about that. That would imply, though, not just a national effort, but a full international effort.
+That would imply, though, not just a national effort, but a full international effort.
 
 [01:11:50] George Knapp:  
 True, and it- and it's not necessarily as I just stated. It's not necessarily that the U.S. is monitoring it. I mean, it could be in some of these cases that it's- it is an advanced weapon system that we just haven't heard about yet that that they're flying along with.

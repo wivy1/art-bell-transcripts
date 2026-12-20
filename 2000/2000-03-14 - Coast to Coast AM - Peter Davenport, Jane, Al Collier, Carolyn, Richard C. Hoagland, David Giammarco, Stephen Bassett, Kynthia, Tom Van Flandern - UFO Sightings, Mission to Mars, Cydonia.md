@@ -752,10 +752,10 @@ Call Art Bell in the Kingdom of Nye from West of the Rockies at 1-800-618-8255. 
 Yes, it is, and Richard C. Hoagland is here, along with David Giammarco, and to be joined shortly by Stephen Bassett in Washington D.C. or actually just outside, but in the Beltway area. So if you'll stand by, we've got a lot planned for you tonight and a lot to fit in, so we'll be right back.
 
 [00:56:19] Art Bell:  
-All right, back now to Richard C. Hoagland, and of course David Giammarco, who's in California trying to figure out what's going on. Richard, yeah, all right. I think we're almost finished with David, and it's been very enlightening indeed. And so nobody wants to talk about anything.
+All right, back now to Richard C. Hoagland, and of course David Giammarco, who's in California trying to figure out what's going on. Richard, yeah, all right. I think we're almost finished with David, and it's been very enlightening indeed. And so nobody wants to talk about anything, it seems like.
 
 [00:56:40] Richard C. Hoagland:  
-It seems like NASA doesn't want to talk about the film. Dan Goldin, who gave the orders that are not supposed to talk about the film, doesn't want to talk about the film. Story Musgrave, who David interviewed during his interviews, said all of the opposite things. Remember, David, what some of the things were that Musgrave told you about NASA being most open agency ever created?
+NASA doesn't want to talk about the film. Dan Goldin, who gave the orders that are not supposed to talk about the film, doesn't want to talk about the film. Story Musgrave, who David interviewed during his interviews, said all of the opposite things. Remember, David, what some of the things were that Musgrave told you about NASA being most open agency ever created?
 
 [00:57:03] David Giammarco:  
 Yeah, I mean in the interview, and it was very strange. I mean, he really seemed to be talking in a sort of double speak, a sort of, you know, I mean, I've interviewed a lot of, you know, intelligence guys that worked, you know, sort of came of age during the Cold War, and they, a lot of them tend to speak in the same manner. It's the sort of read between the lines, you know, kind of thing. And he kept saying to me, you know, there is no cover up. The government is the most open body, you know, in America. You know, there are no cover ups. There is no this. There is no that. There is no evidence. And you know, he kept hammering, hammering this home. And it got to the point, you know, where it was like, okay, you know, I get it.

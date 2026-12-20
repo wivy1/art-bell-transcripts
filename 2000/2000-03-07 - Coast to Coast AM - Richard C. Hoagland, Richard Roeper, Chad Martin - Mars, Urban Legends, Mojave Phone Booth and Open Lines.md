@@ -78,10 +78,10 @@ And beginning Sunday night, my source has been giving me a kind of a running com
 Weird world of Disney.
 
 [00:07:26] Richard C. Hoagland:  
-Because Brian De Palma, who has been for two years now shepherding this 120 million dollar mega project, ranking up there with some of the most expensive films of all time. Of
+Because Brian De Palma, who has been for two years now shepherding this 120 million dollar mega project, ranking up there with some of the most expensive films of all time.
 
 [00:07:37] Art Bell:  
-All time, yeah. This is basically a movie about a mission to Mars and and then losing contact with it, and a second rescue mission going to Mars to get the first guys and find out what the hell's going on. Basically, that's right, right?
+Of all time, yeah. This is basically a movie about a mission to Mars and and then losing contact with it, and a second rescue mission going to Mars to get the first guys and find out what the hell's going on. Basically, that's right, right?
 
 [00:07:51] Richard C. Hoagland:  
 Yep. Anyway, the Sunday night of the of the print press preview, the print press premiere, De Palma suddenly, with absolutely no excuse, cancels all of his interviews, and has steadfastly for over a week and a half now refused to talk to anybody. In fact, one report coming out of Disney this afternoon said that the night following the premiere, he got on a plane and was in Europe somewhere.

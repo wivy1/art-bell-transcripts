@@ -941,10 +941,10 @@ Well, you know, first of all, what we'll do is, well, I mean, obviously, we know
 Does a ghost voice on tape have any different characteristics than the normal human voice?
 
 [01:08:03] Brendan Cook:  
-You know, as far as speech wise, it sounds like they do. It seems as almost they talk syllabically. They don't talk like a normal human does. In other words, they form words extremely different. Actually, it has
+You know, as far as speech wise, it sounds like they do. It seems as almost they talk syllabically. They don't talk like a normal human does. In other words, they form words extremely different, actually.
 
 [01:08:19] Barbara McBeath:  
-A different sound to it too. Like it's either coming through water. There's a different quality to the sound.
+It has a different sound to it too. Like it's either coming through water. There's a different quality to the sound.
 
 [01:08:29] Art Bell:  
 Okay. All right. Here comes number three. Where was this done?

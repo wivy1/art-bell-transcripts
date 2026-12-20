@@ -2237,10 +2237,10 @@ Might not be good for us. Well, you know, here's a side of the argument for you.
 It could, but I don't think it does. You know,
 
 [02:20:38] Art Bell:  
-If life is plentiful, if life is common, then that might argue on that side.
+If life is plentiful, if life is common, then that might argue on that side, actually.
 
 [02:20:45] Seth Shostak:  
-Actually, well, you could interpret it that way, but I don't think it's fair to do so simply because we really haven't examined enough real estate closely enough yet. But this is an exponentially improving search. That's just the nature of SETI these days, it's mostly a digital processing problem. So just like you know the computer you've got on your desk today is more powerful than all the previous computers you had put together,
+Well, you could interpret it that way, but I don't think it's fair to do so simply because we really haven't examined enough real estate closely enough yet. But this is an exponentially improving search. That's just the nature of SETI these days, it's mostly a digital processing problem. So just like you know the computer you've got on your desk today is more powerful than all the previous computers you had put together,
 
 [02:21:10] Art Bell:  
 True, which it is.

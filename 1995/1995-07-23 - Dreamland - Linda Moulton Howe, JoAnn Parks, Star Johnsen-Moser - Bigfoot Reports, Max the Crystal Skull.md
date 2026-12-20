@@ -1003,7 +1003,7 @@ Well, I don't know that I'm fully comfortable with that. Ladies, stay where you 
 We're going to continue to allow Max to be a joy and inspiration to many thousands of people to come.
 
 [01:02:58] Art Bell:  
-Well, I find that you do not charge to be a credible thing. Both of you, JoAnn Star. Thank you.
+Well, I find that you do not charge to be a credible thing. Both of you, JoAnn, Star, thank you.
 
 [01:03:04] Star Johnsen-Moser:  
 Thank you very much.

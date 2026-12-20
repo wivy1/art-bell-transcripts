@@ -785,10 +785,10 @@ Well, in America we say the American natives. We say indigenous, original to thi
 Well, they sure took a lot of vacations and brought home a lot of great treasures from about twenty-five countries when they were indigenous here. They did it with canoes too. Yeah, before Christ at that. Yeah, they probably swam over there. So what really means is a bunch of Native Nation people discovered us.
 
 [00:59:09] Art Bell:  
-Well, I'm telling you, this is not going to go down well in a lot of places. It-it just isn't. Robert, when if ever are you going to make public the location of these artifacts? When we go
+Well, I'm telling you, this is not going to go down well in a lot of places. It-it just isn't. Robert, when if ever are you going to make public the location of these artifacts?
 
 [00:59:24] Robert Ghost Wolf:  
-Into the actual other chambers, right now we're going to rubble, and then I think that one of the things we're going to do is to bring you in there with a camera.
+When we go into the actual other chambers, right now we're going to rubble, and then I think that one of the things we're going to do is to bring you in there with a camera.
 
 [00:59:35] Art Bell:  
 You, I'd love it. You know there are more chambers already.

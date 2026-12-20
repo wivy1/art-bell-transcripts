@@ -1259,10 +1259,10 @@ Yes,
 We were dealing with big Martians
 
 [00:50:35] Art Bell:  
-Because of the lesser gravity, the lesser gravity,
+Because of the lesser gravity.
 
 [00:50:38] Richard C. Hoagland:  
-And several other factors that will be in the sequel to Monument.
+The lesser gravity and several other factors that will be in the sequel to Monument.
 
 [00:50:41] Art Bell:  
 So clearly said they would build big,

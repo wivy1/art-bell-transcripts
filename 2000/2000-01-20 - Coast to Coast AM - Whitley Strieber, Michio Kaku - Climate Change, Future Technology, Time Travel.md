@@ -715,10 +715,10 @@ At Type Two, because Type Two, by definition, is a civilization that has stellar
 And if you were Type III, then of course you exist on many star systems, and then of course you are literally invulnerable. You simply move to another star system, or simply bounce that black hole back where it came from. But that's if you're Type III, and that of course requires about, you see, a billion billion times the energy output of the Earth.
 
 [00:54:29] Art Bell:  
-A very good friend of mine, a doctor in Southern California, wrote a sentence that he wanted me to relay to you about when we were talking about black holes tonight. And he simply said, "And for Dr. Kaku, black holes are where God divides by zero." Mm-hmm.
+A very good friend of mine, a doctor in Southern California, wrote a sentence that he wanted me to relay to you about when we were talking about black holes tonight. And he simply said, "And for Dr. Kaku, black holes are where God divides by zero."
 
 [00:54:45] Michio Kaku:  
-Yes, these are called singularities. And if you take a pocket calculator and you divide by zero on that pocket calculator, the pocket calculator says error, error, error.
+Mm-hmm. Yes, these are called singularities. And if you take a pocket calculator and you divide by zero on that pocket calculator, the pocket calculator says error, error, error.
 
 [00:54:56] Art Bell:  
 That's right.

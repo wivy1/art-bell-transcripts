@@ -411,7 +411,13 @@ I'd like to ask your guest if he's familiar with Richard Hoagland and some of hi
 Yeah, very much so. Sure.
 
 [00:52:20] Art Bell:  
-Oh, really? Really? Really? And we all know each other. Okay. How do you view Richard's work? in so many ways, particularly with the Cydonia region of Mars, how do you view that?
+Oh, really? Really? Really?
+
+[00:52:22] John Anthony West:  
+And we all know each other.
+
+[00:52:23] Art Bell:  
+Okay. How do you view Richard's work? in so many ways, particularly with the Cydonia region of Mars, how do you view that?
 
 [00:52:38] John Anthony West:  
 Well, there's been a ton of work done on Richard's work. My feeling is that obviously, I think Richard would be the first one to say so. The final proof of the pudding is going to be another Mars shot that actually with better photographs that says yes or no. Until that happens, the evidence is now, and there have been a lot of very highly qualified people who've been working on this. The evidence is good enough. So as far as I'm concerned, the burden of disproof is upon the opponent.

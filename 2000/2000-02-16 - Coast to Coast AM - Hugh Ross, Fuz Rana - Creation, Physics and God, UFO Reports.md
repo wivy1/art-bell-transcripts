@@ -1094,13 +1094,13 @@ Well, that's the spirit, doctor. Again, your latest book is.
 Two books have come out: The Genesis Question and Beyond the Cosmos.
 
 [02:00:51] Art Bell:  
-And the are they generally available in bookstores? `Amazon.com`,
+And the are they generally available in bookstores? `Amazon.com`, I'm sure.
 
 [02:00:55] Hugh Ross:  
-I'm sure. `Amazon.com` has it. Christian bookstores have it, and they can get it at our website at `reasons.org` at
+`Amazon.com` has it. Christian bookstores have it, and they can get it at our website at `reasons.org`.
 
 [02:01:04] Art Bell:  
-`reasons.org`. All right, doctors, hold on. We will be back shortly. What a program, Doctor Hugh Ross and Doctor Fuz Rana from Reasons to Believe, internationally recognized. You're going to want to check out their website. There's a lot of wisdom there. I'm Art Bell from the High Desert. This is Coast to Coast AM.
+At `reasons.org`. All right, doctors, hold on. We will be back shortly. What a program, Doctor Hugh Ross and Doctor Fuz Rana from Reasons to Believe, internationally recognized. You're going to want to check out their website. There's a lot of wisdom there. I'm Art Bell from the High Desert. This is Coast to Coast AM.
 
 [02:02:40] Art Bell:  
 And with us this night, we're honored to have a very prestigious group, couple, Dr. Hugh Ross and Dr. Fuz Rana from Reasons to Believe. And if you want to read more about it and read more about their approach, it's all on their website, which is available from mine, of course. A link is there. You can just hop right over at `www.artbell.com`. In a moment, I've got a kind of an interesting fax that I want to read. Actually, there are two facts here, and then we'll get back to the calls.
