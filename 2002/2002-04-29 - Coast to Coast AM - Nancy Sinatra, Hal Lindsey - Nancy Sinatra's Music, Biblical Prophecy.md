@@ -344,7 +344,7 @@ You mean lyrically?
 Yeah.
 
 [00:33:00] Nancy Sinatra:  
-Yeah, I guess. You know, there were two bass players on that session.
+Yeah, I guess. You know, there were two bass players on that session?
 
 [00:33:05] Art Bell:  
 Really?

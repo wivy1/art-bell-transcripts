@@ -839,7 +839,7 @@ All right. How many people do you think there are in this country? Bearing in mi
 Yes.
 
 [00:58:15] Art Bell:  
-How many people are there using this kind of energy against others, how widespread is it?
+How many people are there using this kind of energy against others? How widespread is it?
 
 [00:58:22] Evelyn Paglini:  
 Very widespread. Very widespread. Most people don't realize that a little bit of knowledge is certainly going to affect others. And if they acquire more, if they get into nature and the elements, if they get into herbs and plants and roots and gums and resins and oils, then they have got more tools to assist them in achieving their desired goal. And that desired goal may be to block and stop you, or to cause you harm. So there are many people out there that have acquired the knowledge and are still acquiring it. There are schools that are taught. There are books that are out there. There are societies, lodges, and covens that you can belong to and gain this kind of knowledge.
@@ -2873,7 +2873,7 @@ Yes. Yeah, we're listening and sort of waiting for you to tell us what you say h
 Yeah, that he was going to be used as a like the sacrifice for. And he got away. Yeah, and he told me that it was because like his parents, when they found out they had to give him up, he they took him and they moved away. He said they just moved away so they wouldn't have to sacrifice their own kid. And story has been told over and over again.
 
 [03:16:31] Art Bell:  
-Oh, yeah. That's not so unusual, Evelyn.
+Oh, yeah. That's not so unusual, Evelyn?
 
 [03:16:34] Evelyn Paglini:  
 Not at all. There are many people that have been duped because they have joined an organization or a society and they believe that this society is going to help enlighten them as well as possibly even do good work or charitable work. Later, as they go into the ranks and they go up to the levels and the different hierarchy of evil, they find that they have been duped and that they will ask for their offspring.

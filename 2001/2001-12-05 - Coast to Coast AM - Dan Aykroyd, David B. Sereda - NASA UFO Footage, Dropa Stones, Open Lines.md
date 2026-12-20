@@ -1033,7 +1033,7 @@ Possible.
 Or is it a foreign species in a foreign star system? And I think that David's book presents a very very plausible and believable and compelling evidence that we are being visited by a benevolent and beneficent species that really cares about us and our environment.
 
 [01:27:52] Art Bell:  
-Well, they must, or we'd already be gone. They certainly would have the power if they can do what they're doing, whether it's traverse, you know, dimensions or traverse the amount of space required to get here. They could instantly get rid of us if they really wanted to. So the question is, what are they doing? Observing. This is for either one of you. Do you think they're observing? Do you think they will step in at some point if we're about to wink ourselves out? Or why have they not contacted us after all?
+Well, they must, or we'd already be gone. They certainly would have the power if they can do what they're doing, whether it's traverse, you know, dimensions or traverse the amount of space required to get here. They could instantly get rid of us if they really wanted to. So the question is, what are they doing? Observing? This is for either one of you. Do you think they're observing? Do you think they will step in at some point if we're about to wink ourselves out? Or why have they not contacted us after all?
 
 [01:28:23] Dan Aykroyd:  
 Well, they, you know, they're abducting. Some species are abducting people all the time. Yeah, I know. If you and so that's a contact. It's not a. It is. It is kind of a positive contact. Many of these abductees, and I've been in a room with them. You say, would you want to be visited again and taken again? And you know, three quarters of the hands go up.

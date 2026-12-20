@@ -1553,7 +1553,7 @@ But in other words, that you could be projecting this one of you yourselves.
 Yeah.
 
 [01:43:05] Art Bell:  
-So you don't rule that out.
+So you don't rule that out?
 
 [01:43:07] Barbara McBeath:  
 No, you can't rule out anything, really.

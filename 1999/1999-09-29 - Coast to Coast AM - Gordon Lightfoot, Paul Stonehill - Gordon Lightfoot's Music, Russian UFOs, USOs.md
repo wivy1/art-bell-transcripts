@@ -65,7 +65,7 @@ It hit me right between the eyes, and I can only imagine it had to come from som
 Well, you know, it happened right around the end of my first marriage, which lasted for seven years, and it I'm sure was reflected in that song.
 
 [00:07:23] Art Bell:  
-It was. It really was. Is it fair to say, Gordon, that some of the best out of musicians and artists and all kinds of creative people comes at some of the worst times.
+It was. It really was. Is it fair to say, Gordon, that some of the best out of musicians and artists and all kinds of creative people comes at some of the worst times?
 
 [00:07:41] Gordon Lightfoot:  
 Yeah, you the you just seem to get into it and it takes your mind off it. You know what I mean?

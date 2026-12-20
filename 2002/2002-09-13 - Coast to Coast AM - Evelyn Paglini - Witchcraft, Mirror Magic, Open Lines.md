@@ -674,7 +674,7 @@ I know.
 And see how many beings, deities, spirits have been seen in the vicinity of mirrors and glass, and that which is polished
 
 [01:00:03] Art Bell:  
-Again, because it's some sort of portal. Yeah, it's some kind of opening. So a mirror is a particularly efficient way to render this. In other words, it's polished. It's intended to reflect image beyond that of a pond or a piece of metal or anything, even a crystal for that matter. A mirror is fully intended to reflect an accurate rendering. Yes.
+Again, because it's some sort of portal. Yeah, it's some kind of opening. So a mirror is a particularly efficient way to render this. In other words, it's polished. It's intended to reflect image beyond that of a pond or a piece of metal or anything, even a crystal for that matter. A mirror is fully intended to reflect an accurate rendering, yes?
 
 [01:00:29] Evelyn Paglini:  
 Yes, that's why it's such an ancient and powerful technique. I mean, Catherine de Medici used her magic mirror in order for her to understand what was going on in her sixth century. Now it was taken from the Louvre. I would like to know who's using it now. Your Hindus and your Chinese used your polished bronze in order for their magic mirrors. So in every culture they have used it. You can take an innocent child, give them a mirror, and because they can go into an altered state of consciousness, they can use their alpha brainwave rhythm. They are able to perceive not only scenes and images, but they can also receive spirit communication through mirrors.
@@ -1007,7 +1007,7 @@ That is correct.
 Good, good day for you.
 
 [01:22:49] Evelyn Paglini:  
-Pardon me.
+Pardon me?
 
 [01:22:50] Art Bell:  
 Good day for you.
