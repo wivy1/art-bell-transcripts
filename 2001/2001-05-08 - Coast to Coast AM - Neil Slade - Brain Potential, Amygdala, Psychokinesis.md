@@ -1931,10 +1931,10 @@ I would love to.
 All right, then it's a done deal. We'll be back with more of your phone calls for Neil Slade. It's all about our brains, right here on Coast to Coast AM. Good morning. It's a great morning out there.
 
 [02:43:38] Art Bell:  
-Here's Neil Slade. Neil, welcome back. Thanks.
+Here's Neil Slade. Neil, welcome back.
 
 [02:43:42] Neil Slade:  
-You know, I got a little story about cosmic memory. Relate that to you?
+Thanks. You know, I got a little story about cosmic memory. Can I relate that to you?
 
 [02:43:47] Art Bell:  
 Yeah, sure. What is cosmic memory?

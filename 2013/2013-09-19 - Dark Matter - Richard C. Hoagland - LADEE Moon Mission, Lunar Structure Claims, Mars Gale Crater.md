@@ -1869,7 +1869,7 @@ There you are. You don't think it was photoshopped, do you?
 I don't know. I have been to the Cape a million times.
 
 [02:05:19] Art Bell:  
-Okay, you've got another radio behind you there.
+Okay, you've got another radio behind you there, Richard.
 
 [02:05:22] Richard C. Hoagland:  
 Oh, I'm sorry. You have a weird delay on Sirius. I don't know why.

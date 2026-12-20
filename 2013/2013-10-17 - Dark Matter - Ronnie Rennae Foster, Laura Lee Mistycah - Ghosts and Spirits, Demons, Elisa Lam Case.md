@@ -1310,7 +1310,7 @@ Yes, but one God.
 But one God and no hell.
 
 [01:54:10] Ronnie Rennae Foster:  
-No hell unless you want it. But no, God will never, ever, ever, ever, ever send one of His children to hell. Don't it doesn't happen. So that's part of it.
+No hell unless you want it. But no, God will never, ever, ever, ever, ever send one of His children to hell. It doesn't happen. So that's part of it.
 
 [01:54:22] Art Bell:  
 Have you ever been able to discern much from an alien spirit?

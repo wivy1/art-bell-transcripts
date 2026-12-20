@@ -541,7 +541,7 @@ Hey, is this me?
 It is you, Ben.
 
 [00:38:55] Caller 5 (Ben):  
-Hey, Roswell. Thank you. I've actually called in and called, told you my ghost stories before, but I've got one more story I haven't told you.
+Hey, Roswell. Thank you. I've actually called in and called and told you my ghost stories before, but I've got one more story I haven't told you.
 
 [00:39:05] Art Bell:  
 You've told me ghost stories before.

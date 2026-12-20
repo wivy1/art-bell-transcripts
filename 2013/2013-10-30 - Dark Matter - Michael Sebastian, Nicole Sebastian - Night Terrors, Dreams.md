@@ -1721,7 +1721,7 @@ It was like you know everything's going to be all right and stuff like that, and
 And this was all said by your dog, by your dog, right?
 
 [02:51:47] Caller 13 (Jason):  
-Yeah, yeah. Like it wasn't physically said. It was like said like telepathically. I don't know about
+Yeah, yeah. Like it wasn't, like it wasn't physically said. It was like said like telepathically. I don't know about
 
 [02:51:56] Art Bell:  
 Yeah, yeah, yeah. Okay, animals. Yeah, I guess animals can do that. You would think he'd be complaining about I don't know being fed more or something like that, but no, it was a message actually from the other side. So that's pretty wild. Okay, to Oregon and Josh. Hello, Josh.

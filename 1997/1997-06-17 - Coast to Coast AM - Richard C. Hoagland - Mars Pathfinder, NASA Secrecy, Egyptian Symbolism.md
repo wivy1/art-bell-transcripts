@@ -734,13 +734,13 @@ And there was a little crack on the bottom right-hand side of the door. Well, ye
 You bet.
 
 [00:57:22] Richard C. Hoagland:  
-Instead, Zahi Hawass and people around him said no. There have been other expeditions, French, Japanese, and German, over the years, where they found chambers. You know, on the north side of the Queen's Chamber, they found radioactive sand in some of those chambers. They found really.
+Instead, Zahi Hawass and people around him said no. There have been other expeditions, French, Japanese, and German, over the years, where they found chambers. You know, on the north side of the Queen's Chamber, they found radioactive sand in some of those chambers. They found other...
 
 [00:57:43] Art Bell:  
-I have never heard that radioactive sand.
+I have never heard that. Radioactive sand?
 
 [00:57:47] Richard C. Hoagland:  
-Yes, all these things are found by foreign experts and technologists invited by the Antiquities Council to do this under license to the Egyptian government, and then just on the eve of unveiling what is causing these mysteries, why these chambers are there, what's behind the door, these guys, to a man, are kicked out, and the lid comes down, and you never get to find out what's going on.
+Radioactive sand, yes. All these things are found by foreign experts and technologists invited by the Antiquities Council to do this under license to the Egyptian government, and then just on the eve of unveiling what is causing these mysteries, why these chambers are there, what's behind the door, these guys, to a man, are kicked out, and the lid comes down, and you never get to find out what's going on.
 
 [00:58:16] Art Bell:  
 So what? So in other words, to speak clearly, what appears to be going on is Egypt or Zahi will invite people with money in to do very expensive research, and just at the very moment when they are prepared to culminate that research with a finding or a dig, they're booted out. They're used.

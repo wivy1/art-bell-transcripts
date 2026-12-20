@@ -1265,7 +1265,7 @@ Yeah, I very much enjoyed the show, and Brad, I tell you, I'd love to meet you.
 Well, maybe that'll happen one day.
 
 [02:18:43] Caller 5 (Richard):  
-Yeah, I when I was fourteen, my mother died of cancer, and my dad was an alcoholic, and I just you know thought it was the end of the world, and I flipped the gun out of the house and went to the woods, and I was going to commit suicide.
+Yeah, I hope so. When I was fourteen, my mother died of cancer, and my dad was an alcoholic, and I just you know thought it was the end of the world, and I flipped the gun out of the house and went to the woods, and I was going to commit suicide.
 
 [02:19:03] Art Bell:  
 Oh, oh.

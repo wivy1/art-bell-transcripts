@@ -32,7 +32,7 @@ It's just... Oh yeah. I mean, I'm just I got to take a breath here. I don't want
 Well, it's called a non-compete, Mike.
 
 [00:20:27] Michael Heiser:  
-Oh man, that would I would have just been pulling my hair out.
+Oh, man, I would have just been pulling my hair out.
 
 [00:20:33] Art Bell:  
 What little I have left, yes.

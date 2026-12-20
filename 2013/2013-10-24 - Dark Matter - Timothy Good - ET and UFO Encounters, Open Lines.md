@@ -227,13 +227,13 @@ It could be, but there's just something about these guys that I've encountered a
 Where are you from? How did you get here? Why are you here?
 
 [00:39:02] Timothy Good:  
-You're right, but this chap didn't. He didn't say anything to me. I spoke to him very briefly, and I said, "I think you have a great deal of knowledge." He said absolutely nothing.
+You're right, but this chap didn't say anything to me. I spoke to him very briefly, and I said, "I think you have a great deal of knowledge." He said absolutely nothing.
 
 [00:39:15] Art Bell:  
 No,
 
 [00:39:15] Timothy Good:  
-I mean I could have spoken to the guy in New York. I'm quite sure, but I didn't. I just didn't feel it was appropriate, and I just sat there and I thought, well, you know, he might say something to me, but he didn't either. So there we are.
+I mean I could have spoken to the guy in New York. I'm quite sure, but I just didn't feel it was appropriate, and I just sat there and I thought, well, you know, he might say something to me, but he didn't either. So there we are.
 
 [00:39:28] Art Bell:  
 Okay, it is what it is. Hold tight. Going to take a quick break here. You can relax a little bit, grab a cup of whatever it is you like, or a glass of whatever it is you like, and we'll come back and do more of this. It's Dark Matter. My guest is Timothy Good, all the way from London, England, and it's interesting. Asked him for the best documented case he ever ran into, and he gave me a personal case that I can identify with. Now, I know every time I see a really cute girl, I too have mental projections, but they've never resulted in even so much as a curtsy. Timothy, welcome back. So, what you gave us obviously was a personal best, as it were. And you know what? I get it. If I had done that and people had responded that way, I would also regard that as incredible stuff. But I, when you tell it to other people, they're going to regard that as, you know, oh come on.

@@ -1756,7 +1756,13 @@ This is Raymond calling from South Texas.
 Okay.
 
 [02:47:05] Caller 19 (Raymond):  
-Last, I guess it's been the last couple weeks. You'd received a couple calls, and you said some emails about people being awakened by people calling yes. I'd recently and suffered a minor back injury, and I'd been off work. And during the time that I was off, I had occasion to be in bed quite a bit.
+Last, I guess it's been the last couple weeks. You'd received a couple calls, and you said some emails about people being awakened by people calling their names.
+
+[02:47:15] Art Bell:  
+Oh, yes.
+
+[02:47:16] Caller 19 (Raymond):  
+I'd recently suffered a minor back injury, and I'd been off work. And during the time that I was off, I had occasion to be in bed quite a bit.
 
 [02:47:27] Art Bell:  
 Sure.

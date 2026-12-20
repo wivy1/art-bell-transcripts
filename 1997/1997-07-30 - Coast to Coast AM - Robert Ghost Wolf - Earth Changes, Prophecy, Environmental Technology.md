@@ -142,7 +142,7 @@ Mm-hmm.
 And one of the interesting things that he brought out with his documents and photographs is that, well, what they're doing is they are building a factory in space for the purposes of manufacturing at this point different types of metal that can be formed by using sound and tone in zero gravity.
 
 [00:14:35] Art Bell:  
-Who is building the factory?
+Who is building a factory in space?
 
 [00:14:38] Robert Ghost Wolf:  
 We would say the world governments. At this point, it's a conglomeration of Russia, the United States, Canada, and the European market. It's supported. The experiments were supported very heavily by BMW,

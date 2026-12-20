@@ -35,7 +35,7 @@ Definitely, Jimmy. And well, it's great to have you on, Jimmy. It's a good free 
 Oh, I'm here. I am here.
 
 [00:24:00] Art Bell:  
-You both sound great, actually.
+Okay, you both sound great, actually.
 
 [00:24:02] Jimmy Chunga:  
 Wonderful.

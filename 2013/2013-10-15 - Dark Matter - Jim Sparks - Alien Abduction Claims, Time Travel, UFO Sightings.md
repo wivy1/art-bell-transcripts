@@ -54,7 +54,7 @@ Well, I actually I think it's more than 7,000 because it's like 7,700 or somethi
 Yeah.
 
 [00:21:48] Art Bell:  
-Yeah. All right. You know what? I you probably didn't hear it in the beginning of the show, Jim, but we're on SiriusXM now. Now SiriusXM has like 27 million subscribers, so a whole bunch of loyal people have come over. You know who are my listeners, Jim? But then we've got these like 27 million people, many of whom are hearing this show for the first time, and they never heard you, and they never heard your story. So, I you know we're going to have to start from the beginning if we can.
+Yeah. All right. You know what? I you probably didn't hear it in the beginning of the show, Jim, but we're on SiriusXM now. Now SiriusXM has like 27 million subscribers, so a whole bunch of loyal people have come over. You know who are my listeners, Jim? But then we've got these like 27 million people, many of whom are hearing this show for the first time, and they never heard you, and they never heard your story. So, you know, we're going to have to start from the beginning if we can.
 
 [00:22:24] Jim Sparks:  
 Yeah, sure, that'd be fine.

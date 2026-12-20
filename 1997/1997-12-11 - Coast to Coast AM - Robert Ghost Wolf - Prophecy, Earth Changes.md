@@ -854,7 +854,7 @@ Yes.
 And he was in the hospital for 17 days, being taken care of before they could finally stop it.
 
 [01:35:46] Art Bell:  
-One of two things will happen if you get it: you will either lose your limbs, a limb, limbs, or you will die. Or they will amputate ahead of it and save your
+One of two things will happen if you get it: you will either lose your limbs, a limb, limbs, or you will die. Or they will amputate ahead of it and save your life.
 
 [01:36:00] Robert Ghost Wolf:  
 It's called. They call it the Green Mist of Death. Now it sounds a little biblical to me. Wasn't that the kind of thing that came through Egypt when Moses was there?

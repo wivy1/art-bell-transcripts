@@ -716,7 +716,7 @@ True.
 Well, and again, so they're so then that must mean that you know the great big bird is also out there because that's who I see when I shoot up ketamine for recreational reasons.
 
 [01:17:40] Art Bell:  
-You really see Big Bird?
+Do you really see Big Bird?
 
 [01:17:42] Matthew Alper:  
 Well, no, but makes good radio.

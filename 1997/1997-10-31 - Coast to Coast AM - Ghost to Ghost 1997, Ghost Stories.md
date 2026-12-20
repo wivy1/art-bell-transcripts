@@ -2191,7 +2191,7 @@ Good. Welcome.
 And I wanted to tell you a different kind of ghost story.
 
 [03:41:37] Art Bell:  
-Sorry.
+It's all right.
 
 [03:41:38] Caller 27:  
 I think I know a little bit about the fact that I'm eventually going to be a ghost.
@@ -2617,10 +2617,10 @@ A driverless.
 So I burned out of there and got about to 110 and a quarter mile, I think. And I went through an S turn, taking my life in my hands, and lost sight of the Chevy partway through the turn. It was still after me. Well, I waited for his lights to reappear, but they never did. So after about a mile or so, I turned around and went back. I checked all up and down that stretch of road where I last seen him.
 
 [04:20:08] Art Bell:  
-No, now wait a minute. Now you risked your life doing 100 miles an hour to get away from the Zane. You turned around and went back.
+No, now wait a minute. Now you risked your life doing 100 miles an hour to get away from this thing, and you turned around and went back?
 
 [04:20:16] Caller 32 (Stu):  
-Out of curiosity or wondering if somebody had gotten hurt or what. But I looked all up and down that stretch of road. There was no sign that any car had even been on the road. There was no car on the road or off. No skid marks, no tire tracks, nothing. The car had vanished.
+Yes. Out of curiosity or wondering if somebody had gotten hurt or what. But I looked all up and down that stretch of road. There was no sign that any car had even been on the road. There was no car on the road or off. No skid marks, no tire tracks, nothing. The car had vanished.
 
 [04:20:37] Art Bell:  
 Well, that's a hell of a story.
@@ -2722,7 +2722,7 @@ And the mill's been out for about 25. Almost 30 years now, and basically the hom
 You bet.
 
 [04:35:45] Caller 34 (Ken):  
-We had a Great Dane, in fact, one of the biggest in the state. And my mom was upstairs one night, alone. My father was out in business out of state, and she remembers quite vividly the animal. Her name, Hawaiian, and would get very sensitive at night, and she would get chicken skin and get that feeling like you're in the presence of a ghost.
+We had a Great Dane, in fact, one of the biggest in the state. And my mom was upstairs one night, alone. My father was out in business out of state, and she remembers quite vividly the animal. Hina was her name, Hawaiian name, and would get very sensitive at night, and she would get chicken skin and get that feeling like you're in the presence of a ghost.
 
 [04:36:14] Art Bell:  
 Yes.

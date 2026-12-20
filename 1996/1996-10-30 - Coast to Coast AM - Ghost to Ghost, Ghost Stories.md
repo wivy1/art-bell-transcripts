@@ -425,10 +425,10 @@ But we looked over, and there was nothing. It was dark.
 Would you- would you turn your- before you go on? Would you turn your radio off, please?
 
 [00:30:35] Caller 6 (Tony):  
-It's okay. Yeah, hold on.
+It's okay. Yeah, hold on. Can you hold on?
 
 [00:30:37] Art Bell:  
-Hold on. Oh yes, yes. Rather hold on than have the radio going. It's simply too confusing for all concerned to have it going on in the background. So have it close so you can turn it off right away when you get on the air.
+Oh yes, yes. I'd rather hold on than have the radio going. It's simply too confusing for all concerned to have it going on in the background. So have it close so you can turn it off right away when you get on the air.
 
 [00:30:48] Caller 6 (Tony):  
 Yeah, I'm here.

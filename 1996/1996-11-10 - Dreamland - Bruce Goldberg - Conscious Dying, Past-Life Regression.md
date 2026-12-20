@@ -921,10 +921,10 @@ So did that lighten up his attitude towards? Oh yes,
 He never made fun of me again.
 
 [00:57:12] Bruce Goldberg:  
-Okay, you see, this is all karma we chose, and this is what I'm saying. All this became. There's a lot of spiritual growth that was going on in your family, you and your husband, especially as a result of visitations. In your husband's case, in your case, into a regular, spontaneous out-of-body experience. That's a very, very, very good question. An interesting story, and I appreciate you. Very
+Okay, you see, this is all karma we chose, and this is what I'm saying. All this became. There's a lot of spiritual growth that was going on in your family, you and your husband, especially as a result of visitations. In your husband's case, in your case, into a regular, spontaneous out-of-body experience. That's a very, very, very good question. And an interesting story, and I appreciate your time.
 
 [00:57:29] Art Bell:  
-Remarkable. Yes, indeed. All right, we don't have a lot of time before the top of the hour. Your your book, Doctor. Yeah, but the
+Very remarkable. Yes, indeed. All right, we don't have a lot of time before the top of the hour. Your your book, Doctor. Yeah, but the
 
 [00:57:39] Bruce Goldberg:  
 New one, Soul Healing, now.
