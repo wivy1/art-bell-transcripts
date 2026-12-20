@@ -395,7 +395,7 @@ Well, yes. Actually, many times they are victorious. They sit in trees, and nobo
 Yeah, that's kind of cool. I got a girlfriend out of that deal.
 
 [00:39:34] Art Bell:  
-You got a girlfriend out of the deal?
+You got a— You got a girlfriend out of the deal?
 
 [00:39:37] Caller 6:  
 Yeah, kind of.

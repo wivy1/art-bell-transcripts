@@ -510,7 +510,7 @@ Some, some.
 Really?
 
 [00:36:33] Richard C. Hoagland:  
-Remember, it's not dealing when people say the government is against this. That's wrong. The government is intensely factionalized. It's like a series of Middle Ages baronial fiefdoms, and there are warring factions. I am here. I have had dinner in the last week with some people who are very plugged into the military-industrial black ops NASA process. They have told us some pretty astonishing things about an opening of the system. Now, as I was reading the tea leaves, you know, literally looking at that in the context of the last sixteen years of this journey we've been on, suddenly I get the news today that this new spacecraft suddenly is gone missing.
+Remember, it's not dealing when people say the government is against this. That's wrong. The government is intensely factionalized. It's like a series of Middle Ages baronial fiefdoms, and there are warring factions. I am here. I have had dinner in the last week with some people who are very plugged into the military-industrial black ops NASA process. They have told us some pretty astonishing things about an opening of the system. Now, as I was reading the tea leaves, you know, literally looking at that in the context of the last sixteen years of this journey we've been on, suddenly I get the news today that this new spacecraft suddenly has gone missing.
 
 [00:37:16] Art Bell:  
 I know, incredible.

@@ -577,10 +577,10 @@ Huh. And just back to the 19.5. I mean, when was the last time there was a count
 Really?
 
 [00:32:02] David Giammarco:  
-Yeah. I mean, you know, 1950. What spaceship is due to take off at 10 minutes to an hour? Isn't it usually always on the dot, on the hour or the half hour?
+Yeah. I mean, you know, 1950. Which spaceship is due to take off at 10 minutes to an hour? Isn't it usually always on the dot, on the hour or the half hour?
 
 [00:32:10] Richard C. Hoagland:  
-Depending upon your launch windows, but obviously that number is is iconized in terms of what we found and figured out, look, I the the bottom line here is we have a paper trail. We have an eminent director who somehow got in charge of this major film going to Mars, changed the script, inserted the whole face persona.
+Depending upon your launch windows, but obviously that number is iconized in terms of what we found and figured out. Look, the bottom line here is we have a paper trail. We have an eminent director who somehow got in charge of this major film going to Mars, changed the script, inserted the whole face persona.
 
 [00:32:30] Art Bell:  
 Right.

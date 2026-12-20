@@ -46,7 +46,7 @@ Yeah, this would be an excellent way of doing that. And in fact, you know that R
 How credible?
 
 [00:10:41] Steven M. Greer:  
-This man was very credible, extremely credible, and his testimony has been corroborated to me by other people. I have a man who is an Air Force officer, special investigations, who knew of this plan. I have a gentleman who has been read into " quote unquote" other technologies that can simulate these kinds of events. You know, and when I first heard it, you know, with this paper I wrote, you know, I opened it talking about, gee, what if somebody at this time last year came and gave you the scenario of what happened on nine eleven? Most people, even if you were, you know, a writer for a TV show or a novel would have checked. Too far out. Too far out. Yeah, yeah, just too far out. This is crazy. And when I first started hearing these things, I said, "Oh, come on." Then I met a man, a very interesting gentleman, whose testimony has also been corroborated by others, who was quote read into, and that's the term used in the military, a very top secret technology that involved electronic warfare systems that could literally involve the control of people's awareness, their state of awareness, and their experiences, and that these have been used to induce what some people would call abductions, things that look like an extraterrestrial experience but are hoaxes. This is not to say that people haven't had actual extraterrestrial contact. It's just to say that there's a whole lot of disinformation that's been put out there. And one insider told me back in 1994, after I met with President Clinton's first CIA director, that in fact this whole thing is is hidden in plain sight, and that the activity that's been going on is if you expose sort of this Wizard of Oz phenomenon, I call it, where there's some people behind some curtains pulling a lot of levers, deceiving people. That no one would believe it. That the deception is is is a more implausible though true explanation than having people believe it's actually all extraterrestrial. So there's an enormous amount of disinformation, and I liken it to taking a you know you have a few gold nuggets of extraterrestrial events that have happened and not a few but a large number, but those have been hidden by covering them, laying on top of them, literally tons and tons of fool's gold, and unfortunately not enough people have been doing assays of this thing, and I think it's a big problem.
+This man was very credible, extremely credible, and his testimony has been corroborated to me by other people. I have a man who is an Air Force officer, special investigations, who knew of this plan. I have a gentleman who has been read into " quote unquote" other technologies that can simulate these kinds of events. You know, and when I first heard it, you know, with this paper I wrote, you know, I opened it talking about, gee, what if somebody at this time last year came and gave you the scenario of what happened on nine eleven? Most people, even if you were, you know, a writer for a TV show or a novel would have checked. Too far out. Too far out. Yeah, yeah, just too far out. This is crazy. And when I first started hearing these things, I said, "Oh, come on." Then I met a man, a very interesting gentleman, whose testimony has also been corroborated by others, who was quote read into, and that's the term used in the military, a very top secret technology that involved electronic warfare systems that could literally involve the control of people's awareness, their state of awareness, and their experiences, and that these have been used to induce what some people would call abductions, things that look like an extraterrestrial experience but are hoaxes. This is not to say that people haven't had actual extraterrestrial contact. It's just to say that there's a whole lot of disinformation that's been put out there. And one insider told me back in 1994, after I met with President Clinton's first CIA director, that in fact this whole thing is is hidden in plain sight, and that the activity that's been going on is if you expose sort of this Wizard of Oz phenomenon, I call it, where there's some people behind some curtains pulling a lot of levers, deceiving people. That no one would believe it. That the deception is a more implausible though true explanation than having people believe it's actually all extraterrestrial. So there's an enormous amount of disinformation, and I liken it to taking a you know you have a few gold nuggets of extraterrestrial events that have happened and not a few but a large number, but those have been hidden by covering them, laying on top of them, literally tons and tons of fool's gold, and unfortunately not enough people have been doing assays of this thing, and I think it's a big problem.
 
 [00:13:06] Art Bell:  
 Here's a question for you, Doctor. You know, and I certainly believe that UFOs are really, on occasion, extraterrestrial craft visiting Earth. So,
@@ -136,7 +136,7 @@ Right.
 Okay. And in fact, in terms of hours spent listening, my program is the number one program in America? Hours spent listening. That's something a lot of people don't know. Now, is it reasonable to ask you if they didn't want this discussed, particularly the kind of thing we're talking about right now? And these are people who would reach out and touch with murder if they had to. Why do you think my program, after all, if they didn't want me here, I I wouldn't be here, would I?
 
 [00:31:14] Steven M. Greer:  
-Well, I don't I don't know that that's necessarily the case. I think there are a lot of things here that that are protective. I mean, for example, long before we started talking about any of these things openly, publicly, we had meetings with folks at the Pentagon who, what I call the White Hats, which are ninety I mean, the vast majority of people in our armed services and intelligence community are actually appalled at these kind of rogue operations, and I think that we began to talk with them, and there is a growing, not a diminishing, a growing amount of support in those quarters for what we are doing and for getting this information out.
+Well, I don't know that that's necessarily the case. I think there are a lot of things here that that are protective. I mean, for example, long before we started talking about any of these things openly, publicly, we had meetings with folks at the Pentagon who, what I call the White Hats, which are ninety I mean, the vast majority of people in our armed services and intelligence community are actually appalled at these kind of rogue operations, and I think that we began to talk with them, and there is a growing, not a diminishing, a growing amount of support in those quarters for what we are doing and for getting this information out.
 
 [00:31:48] Art Bell:  
 So maybe maybe I'm sure. Yeah, but yeah, still,
@@ -169,7 +169,7 @@ We have other people who have testified that when we tried to do certain things 
 Fascinating.
 
 [00:35:50] Steven M. Greer:  
-And and and and this was a man who stuck his neck way back there. I mean, you know, I was a five year old kid when he said that.
+And this was a man who stuck his neck way back there. I mean, you know, I was a five year old kid when he said that.
 
 [00:35:56] Art Bell:  
 So then, if you read between those lines, what do you read? The secrecy surrounding the UFO, being kept secret, or that whole thing is a threat to national security. Not the UFOs, but the secrecy is a threat. Right. Was so read between the lines. What does he mean?
@@ -373,7 +373,7 @@ Well, he and his wife stayed the night, and he prayed, read a chapter from the B
 Really.
 
 [00:54:37] Neal Sibley:  
-And then and then it would just laugh. Okay, so it started, you know, laughing. Of course, this is you know really starting to get serious.
+And then it would just laugh. Okay, so it started, you know, laughing. Of course, this is you know really starting to get serious.
 
 [00:54:45] Art Bell:  
 Yeah.
@@ -534,7 +534,7 @@ Right, right, right. Well, this I can't answer that question, but I can, I can, 
 [01:00:47] Art Bell:  
 Oh, great!
 
-Put that on me. A guy named Bell. Yeah, I wonder if I should be concerned. And you know, all the years that I've been doing this program, I've had references to the Bell Witch. People have mentioned it many times, but for some reason, I've never chosen to research what the Bell Witch really was all about. And and and I wonder why it's called Bell Witch.
+Put that on me. A guy named Bell. Yeah, I wonder if I should be concerned. And you know, all the years that I've been doing this program, I've had references to the Bell Witch. People have mentioned it many times, but for some reason, I've never chosen to research what the Bell Witch really was all about. And I wonder why it's called Bell Witch.
 
 [01:01:11] Neal Sibley:  
 Well, this is why. When when it first appeared, or made its presence known, the slaves on the farm, the servants, they they labeled this a witch. Now I think that terminology is comparable to demon.
@@ -777,7 +777,7 @@ The documentation on it is what first just absolutely blew me away. Now, I've ne
 In what ways, Neal? I mean, were there extensive newspaper articles? Was it well? Was a lot of the documentation local? Obviously, it was a national story.
 
 [01:14:53] Neal Sibley:  
-Well, it was a national story, but evidently, over the years, for some reason, it is it is little known outside until recently, outside of the region, in Middle Tennessee, where where this haunting occurred. Now, I had never heard of this before I got involved in this, and it simply was by chance. It well, it literally came to me. The story did. I'm kind of avoiding your question, but I'm gonna come back to your question you asked. Hey, I came home one day and there was a book on my desk, a history book on Southern history, and for the first time, I read the story of the Bell Witch haunting.
+Well, it was a national story, but evidently, over the years, for some reason, it is little known outside until recently, outside of the region, in Middle Tennessee, where where this haunting occurred. Now, I had never heard of this before I got involved in this, and it simply was by chance. It well, it literally came to me. The story did. I'm kind of avoiding your question, but I'm gonna come back to your question you asked. Hey, I came home one day and there was a book on my desk, a history book on Southern history, and for the first time, I read the story of the Bell Witch haunting.
 
 [01:15:33] Art Bell:  
 It's in Southern history books.
@@ -1301,7 +1301,7 @@ Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. 
 There's nothing at all imaginary about the Bell Witch, which killed eventually John Bell in December of eighteen twenty one. And there's nothing imaginary about what's going on right now because I've got some cautionary news for you. The Bell Witch, the Bell Witch isn't gone. My guest is Neal Sibley, and we're discussing the Bell Witch. Now, something happened when Neal began writing about the Bell Witch, when he began to write the screenplay about the Bell Witch, I believe he opened a door and things began to happen to him. Neal, you want to pick it up there?
 
 [01:46:01] Neal Sibley:  
-Yes. What happened? I'm going to backtrack here a little bit. But when I when this was first revealed to me, and again, I had never heard of it, and it was, you know, a history book was just essentially left on my desk, and I came in and after sort of getting a feel for this story, and and when I read the the history of the Bell Witch, I knew right away that was that was my that was what I was looking for.
+Yes. What happened? I'm going to backtrack here a little bit. But when I when this was first revealed to me, and again, I had never heard of it, and it was, you know, a history book was just essentially left on my desk, and I came in and after sort of getting a feel for this story, and and when I read the the history of the Bell Witch, I knew right away that was what I was looking for.
 
 [01:46:22] Art Bell:  
 Yeah.
@@ -1448,7 +1448,7 @@ Yeah, well, I was too. I mean, it's- this is new for me. I'm gonna let me kind o
 It is yes.
 
 [01:54:20] Neal Sibley:  
-And and and you can't if if you really believe the Bible, you've got to believe in spiritual warfare, the struggle between Satan and his demons and the Lord and good and evil angels.
+And you can't if if you really believe the Bible, you've got to believe in spiritual warfare, the struggle between Satan and his demons and the Lord and good and evil angels.
 
 [01:54:30] Art Bell:  
 All right, so what exactly happened to you?
@@ -1685,7 +1685,7 @@ Hold it right there, Neal. We're about to get Neal's story. Actually, we're alre
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT and T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:06:24] Art Bell:  
-It is. Good morning, everybody. This this Bell Witch story really is beginning to seriously bother me, and I'll tell you why. There are certain things about my family that I would never tell you, and will never tell you. And you know, I think that's probably true of everybody everywhere, isn't it? know certain family things, right? So that's that's all I'll say about that. But when I was young, we had a cane in our family, and the cane hung over the the fireplace. It was over our, you know, up on the mantle over the fireplace. And that cane traveled with us, I guess, ever since I could first remember it being there, and until I went into the Air Force. And then after I was in the Air Force, this is you know 22 years after I'm born, my parents divorce. My father took possession of this cane. Now, what what was it about this cane? This cane had been in our family since the Mayflower. Actually, since the Mayflower, and the cane traced every Arthur Bell name going all the way back that far, the Mayflower. And my father, at the divorce, came into possession of the cane, and then it disappeared. And I've asked my mom about it a bunch of times, and it's just you know it's gone. And she says she's sorry she ever let my dad keep possession of the cane that it should have gone to me. But that cane had our family history on it. And so I don't claim any connection to this Bell Witch thing at all in any way. But then again, I don't know my full family history. That cane just disappeared. It is the Bell Witch. Remember, now I was born in North Carolina, right? And and it is my birthday today, and I am a Bell. Now, I you know that's just probably a lot of coincidence, but it is it is starting to freak me out. Anyway, the story is not mine. It's Neal's, and we were to the point where with Neal, where it was beginning to to affect Neal personally, and that's exactly what we'll get back to in a moment.
+It is. Good morning, everybody. This this Bell Witch story really is beginning to seriously bother me, and I'll tell you why. There are certain things about my family that I would never tell you, and will never tell you. And you know, I think that's probably true of everybody everywhere, isn't it? know certain family things, right? So that's that's all I'll say about that. But when I was young, we had a cane in our family, and the cane hung over the the fireplace. It was over our, you know, up on the mantle over the fireplace. And that cane traveled with us, I guess, ever since I could first remember it being there, and until I went into the Air Force. And then after I was in the Air Force, this is you know 22 years after I'm born, my parents divorce. My father took possession of this cane. Now, what what was it about this cane? This cane had been in our family since the Mayflower. Actually, since the Mayflower, and the cane traced every Arthur Bell name going all the way back that far, the Mayflower. And my father, at the divorce, came into possession of the cane, and then it disappeared. And I've asked my mom about it a bunch of times, and it's just you know it's gone. And she says she's sorry she ever let my dad keep possession of the cane that it should have gone to me. But that cane had our family history on it. And so I don't claim any connection to this Bell Witch thing at all in any way. But then again, I don't know my full family history. That cane just disappeared. It is the Bell Witch. Remember, now I was born in North Carolina, right? And and it is my birthday today, and I am a Bell. Now, I you know that's just probably a lot of coincidence, but it is starting to freak me out. Anyway, the story is not mine. It's Neal's, and we were to the point where with Neal, where it was beginning to to affect Neal personally, and that's exactly what we'll get back to in a moment.
 
 [02:09:01] Art Bell:  
 Well, all right, Neal. Let us continue with your story.
@@ -1766,7 +1766,7 @@ Anyhow, so. I thought. Well, it's just somebody in Hollywood at that time. I was
 Right.
 
 [02:14:35] Neal Sibley:  
-And and I was getting ready to go back to North Alabama to some kin folks' home and spend Easter weekend. It's Easter, and to make a long story short, during this time before I got there, I was just over and over. It's like this. This I was being told. Now you're going to encounter a demonic spirit, but don't be afraid. You know, a lot like a ghost, but you know what it is. It's a demonic entity counterfeiting itself as a ghost, and don't be afraid. You know what to do. And it's over and over. It's like I was being told this, and I was, I was like, okay, I'm cool. I can handle it. It's not a problem.
+And and I was getting ready to go back to North Alabama to some kin folks' home and spend Easter weekend. It's Easter, and to make a long story short, during this time before I got there, I was just over and over. It's like this. This I was being told. Now you're going to encounter a demonic spirit, but don't be afraid. You know, a lot like a ghost, but you know what it is. It's a demonic entity counterfeiting itself as a ghost, and don't be afraid. You know what to do. And it's over and over. It's like I was being told this, and I was like, okay, I'm cool. I can handle it. It's not a problem.
 
 [02:15:18] Art Bell:  
 Yeah.
@@ -1862,7 +1862,7 @@ It could morph itself into anything. It's a demon, okay? So, anyhow, I went thro
 Okay.
 
 [02:21:05] Neal Sibley:  
-But the the room came alive as if a bird had gotten into the room and was just bouncing off the walls. You know, you know what I'm saying? Like you heard a bird get in the house and it was just panic and.
+But the the room came alive as if a bird had gotten into the room and was just bouncing off the walls. You know what I'm saying? Like you heard a bird get in the house and it was just panic and.
 
 [02:21:16] Art Bell:  
 Yes, and boom, boom, boom, boom off all the walls. Yeah, right.

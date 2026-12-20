@@ -1189,7 +1189,7 @@ But you're ducking the question. The question is, why do you need legislation fo
 Wait a minute now. He didn't say he wanted to capture one.
 
 [01:47:22] Todd Standing:  
-I would never. I would never do that.
+No, never. I would never do that.
 
 [01:47:24] Caller 14 (Steve):  
 He wanted to tranquilize one. He had a buddy with a tranquilizer ready to go out and dart one.

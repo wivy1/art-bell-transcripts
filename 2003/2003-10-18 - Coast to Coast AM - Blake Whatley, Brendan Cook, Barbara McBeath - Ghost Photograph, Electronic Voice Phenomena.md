@@ -1130,7 +1130,13 @@ And then you'll hear Brendan radio back and tell me to hold on a second, Barbara
 All right.
 
 [01:38:38] EVP recording:  
-Brendan. Hold. Hold on a second, Barbara. Clear. Brendan. Brendan.
+Brendan. Hold.
+
+[01:38:43] Brendan Cook (recording):  
+Hold on a second, Barbara.
+
+[01:38:47] EVP recording:  
+Clear. Brendan. Brendan.
 
 [01:38:51] Art Bell:  
 Oh, no question about it, and a young woman's voice at that. Listen very carefully. This is a good one. This is a very good one.
@@ -1138,7 +1144,7 @@ Oh, no question about it, and a young woman's voice at that. Listen very careful
 [01:38:59] Unknown Speaker 5 (recording):  
 Brendan.
 
-[01:39:00] Brendan Cook:  
+[01:39:00] Brendan Cook (recording):  
 Hold on a second, Barbara.
 
 [01:39:06] Unknown Speaker 5 (recording):  

@@ -327,7 +327,7 @@ Well, but you could. Oh, there are people who do feel that that you don't have t
 Well, I didn't say I believe that. I, but that is what you're saying, correct?
 
 [00:26:02] Bruce Goldberg:  
-Right. What I'm saying that hell is the negativity that you have on the earth plane that you create yourself, and as a result of your own karmic actions and and this and that. So so that that that that's what what I'm what I'm referring at the same time, if there was a hell, so to speak, you see, then there would be a real problem with the soul plane and ascending, because what about the people who go to hell? Does that mean they're off the ticket here? They're off the team, and they think
+Right. What I'm saying that hell is the negativity that you have on the earth plane that you create yourself, and as a result of your own karmic actions and and this and that. So so that's what what I'm what I'm referring at the same time, if there was a hell, so to speak, you see, then there would be a real problem with the soul plane and ascending, because what about the people who go to hell? Does that mean they're off the ticket here? They're off the team, and they think
 
 [00:26:26] Art Bell:  
 So. Yeah, that was always what I heard. They're off the ticket, off the team.
@@ -363,7 +363,7 @@ Well, that's what we describe as the lower astral planes, not hell. See, the low
 Okay, but if you die and find yourself keeping company with John Wayne Gacy, there's a message there.
 
 [00:28:17] Bruce Goldberg:  
-Yeah, but that doesn't that doesn't mean a hell because according to the theory of hell, you can never leave because after eternity in this situation, the lower astral planes, you can then go to the regular astral plane. Eventually, your higher self will escort you, so to speak, to the soul plane, and then you can either reincarnate or eventually ascend and go to the higher plane. So there is sort of like probation and parole here, rather than the permanent sentence of you know life without parole or eternity without parole, which is what hell signifies. It's just a matter of of of of my experience as well as as again the majority of my colleagues in the literature itself. Nobody describes and says step definitely that there is by the way the hell and that's it. You never get out of there. What they describe is some uncomfortable experiences that some of the near death experiences report, and very often you have to separate that from the drugs they're given as well as the other parts of their environment that we don't really know of because we're not there when it happens.
+Yeah, but that doesn't that doesn't mean a hell because according to the theory of hell, you can never leave because after eternity in this situation, the lower astral planes, you can then go to the regular astral plane. Eventually, your higher self will escort you, so to speak, to the soul plane, and then you can either reincarnate or eventually ascend and go to the higher plane. So there is sort of like probation and parole here, rather than the permanent sentence of you know life without parole or eternity without parole, which is what hell signifies. It's just a matter of my experience as well as as again the majority of my colleagues in the literature itself. Nobody describes and says step definitely that there is by the way the hell and that's it. You never get out of there. What they describe is some uncomfortable experiences that some of the near death experiences report, and very often you have to separate that from the drugs they're given as well as the other parts of their environment that we don't really know of because we're not there when it happens.
 
 [00:29:08] Art Bell:  
 Okay, but wait a minute. If you're going to suggest that the bad experiences are a result of drugs or some other external influence, then you've got to imagine the same thing for the positive influences.
@@ -576,7 +576,7 @@ What are they? Well, again, this goes now. This is where you can call them, if y
 Yep.
 
 [00:43:35] Bruce Goldberg:  
-They can do all these things. So apparently they fit into some lower level form of what people might refer to as an angelic or perfect entity, if you will. Perfect being that they came from a higher source. But again, their purpose is simply to, of course, their purpose is to take over the body and to take over the earth, which of course they're failing miserably in doing. But they, they, they are definitely very high powered and very nasty entities who do not mean us well.
+They can do all these things. So apparently they fit into some lower level form of what people might refer to as an angelic or perfect entity, if you will. Perfect being that they came from a higher source. But again, their purpose is simply to, of course, their purpose is to take over the body and to take over the earth, which of course they're failing miserably in doing. But they are definitely very high powered and very nasty entities who do not mean us well.
 
 [00:44:00] Art Bell:  
 Well, then what is the difference between the lower levels you talk about and hell? I mean, effectively, what is the difference if you have beings that are this demonic, this all, this terrible,
@@ -633,13 +633,13 @@ Doctor, doctor, that might be kind of an elitist position. There are a lot of pe
 Well,
 
 [00:47:03] Bruce Goldberg:  
-I'm not saying the level of evolution either. What I'm saying is that it's equivalent. Like, for example, my purpose in life is to make myself obsolete. I don't believe, although I do feel most people do need therapy. I really don't like that concept. I like the idea of people being trained to be empowered, and when it comes to people can believe in any religion they want to. I, you know, God bless them, and I'm a first amendment activist, which includes religion as well as you know speech and press. And I feel that they can believe anything they want to. I'm a mild atheist myself, but I'm a free agent, if you will. I don't, I don't have, I don't take my formal association with any established religion per se. I just believe in one. No,
+I'm not saying the level of evolution either. What I'm saying is that it's equivalent. Like, for example, my purpose in life is to make myself obsolete. I don't believe, although I do feel most people do need therapy. I really don't like that concept. I like the idea of people being trained to be empowered, and when it comes to people can believe in any religion they want to. I, you know, God bless them, and I'm a first amendment activist, which includes religion as well as you know speech and press. And I feel that they can believe anything they want to. I'm a mild atheist myself, but I'm a free agent, if you will. I don't have, I don't take my formal association with any established religion per se. I just believe in one. No,
 
 [00:47:32] Art Bell:  
 That's fine. That's absolutely fine. But
 
 [00:47:34] Bruce Goldberg:  
-She's also fine if you're a Jew, Christian, a Muslim, or or or a Shintoist or a Buddhist. My point is that, but if you do that to the extent where you are going to be depressed by the negativism, for example, we have a good thing coming up. Let's talk about Millennium issues. People think that next year, you know, the UFO type. Some of them feel that next July is it for us, and the UFOs can take over. Some people feel that, of course, the cases, the the Bible, the Nostradamus, the and your friend Gordon Michael talks about the earth splitting up or the United States splitting up, and I-I tell you right now, it's going to be a Saint Patrick's Day parade on the year 2000, January 1st, because that's not going to happen. And and this is the kind of mentality where people, I feel, of course, living in Los Angeles, I have patients and people who come to me that literally have panic attacks, driving their car just drive east. I don't blame them.
+She's also fine if you're a Jew, Christian, a Muslim, or a Shintoist or a Buddhist. My point is that, but if you do that to the extent where you are going to be depressed by the negativism, for example, we have a good thing coming up. Let's talk about Millennium issues. People think that next year, you know, the UFO type. Some of them feel that next July is it for us, and the UFOs can take over. Some people feel that, of course, the cases, the the Bible, the Nostradamus, the and your friend Gordon Michael talks about the earth splitting up or the United States splitting up, and I-I tell you right now, it's going to be a Saint Patrick's Day parade on the year 2000, January 1st, because that's not going to happen. And and this is the kind of mentality where people, I feel, of course, living in Los Angeles, I have patients and people who come to me that literally have panic attacks, driving their car just drive east. I don't blame them.
 
 [00:48:19] Art Bell:  
 I don't blame them. I was just down in Los Angeles, and I can tell you, I almost had a panic attack, and I wasn't even driving.
@@ -720,7 +720,7 @@ All look, I expect to make it long before twenty twelve. Okay.
 All right.
 
 [00:49:56] Bruce Goldberg:  
-And and by the way, and and and still, if you're if you're somehow alive in year twenty fifty, we can we can then add the the multi factorials on that.
+And and by the way, and still, if you're if you're somehow alive in year twenty fifty, we can we can then add the the multi factorials on that.
 
 [00:50:06] Art Bell:  
 I'll be collecting before twenty fifty. No problem. Okay. I'm happy with twenty twelve.
@@ -831,7 +831,7 @@ All right.
 I am 68 years old now. When I was 29, I first started to leave my body, and nothing was ever written about it. And I tell my husband about it, and he'd say, "Keep your mouth shut. People think you're crazy." And then over the years, finally things was written about it. And one time, when my son-in-law was out at Lamor, he worked out there. He's in the Navy. He come in at night. That morning, I'd been out of my body that night, and I told him about the huge underground complex out there, and the silos and missiles. He looked at me, turned around, walked away, and never said a word. But I got confirmation of it about eight years ago.
 
 [00:54:59] Bruce Goldberg:  
-You you you were doing remote viewing, and actually in the old days, in those days, there was books written by Robert Crookall and several others, but they were pretty technical and pretty heavy. But you're right; most of the books weren't weren't out until the seventies or so on out of body experiences.
+You were doing remote viewing, and actually in the old days, in those days, there was books written by Robert Crookall and several others, but they were pretty technical and pretty heavy. But you're right; most of the books weren't weren't out until the seventies or so on out of body experiences.
 
 [00:55:12] Art Bell:  
 Oh.
@@ -867,7 +867,7 @@ Okay, which means I think what you were trying to say is that maybe you thought 
 Had the out of body experiences, it didn't bother me at all. I see my body laying on the bed.
 
 [00:55:49] Bruce Goldberg:  
-But I think I think what you're talking about here is maybe the idea that if you entered into that white light, that would escort you to the soul plane, and you weren't ready yet. You had many years to go. Yeah. Well, I'll tell you one
+But I think what you're talking about here is maybe the idea that if you entered into that white light, that would escort you to the soul plane, and you weren't ready yet. You had many years to go. Yeah. Well, I'll tell you one
 
 [00:55:58] Caller 2:  
 Thing. I know what my next lifetime is going to be.
@@ -1337,7 +1337,7 @@ All right.
 So to be fair here, if there's anybody out there with a negative OBE, I would like to know about it. Be sure to contact me or
 
 [01:16:21] Bruce Goldberg:  
-Email me or send your or send your mouse to to to the to the discussion. But what I'm saying is that when you see this, you'll see people who, of course, will respond to fear of the unknown, but no one's going to really report. And I'll be happy. Listen, I'm willing to believe you. I'm willing to talk to them. But unless you're getting some demonic entity, which is possible, very, very rare and unlikely. When you talk to people who are the the priests who do exorcisms, when you ask them about the percentage of people they have to do that to, it's really the proverbial drop in the bucket, the pebble on Santa Monica Beach, as we say. So basically, these out of body experiences are safe. The only reason I I recommend white lights and using more conscious out of body experience techniques is because they're far more controllable. You don't have the physical discomforts of the paralysis or the numbness. You can maintain. You can be a lot more efficient in what you want to do with it, as well as obviously prepare yourself so that you don't have to reincarnate and ascend spiritually.
+Email me or send your or send your mouse to the to the discussion. But what I'm saying is that when you see this, you'll see people who, of course, will respond to fear of the unknown, but no one's going to really report. And I'll be happy. Listen, I'm willing to believe you. I'm willing to talk to them. But unless you're getting some demonic entity, which is possible, very, very rare and unlikely. When you talk to people who are the the priests who do exorcisms, when you ask them about the percentage of people they have to do that to, it's really the proverbial drop in the bucket, the pebble on Santa Monica Beach, as we say. So basically, these out of body experiences are safe. The only reason I I recommend white lights and using more conscious out of body experience techniques is because they're far more controllable. You don't have the physical discomforts of the paralysis or the numbness. You can maintain. You can be a lot more efficient in what you want to do with it, as well as obviously prepare yourself so that you don't have to reincarnate and ascend spiritually.
 
 [01:17:13] Art Bell:  
 Do you think that you should devise a name that is more attractive than conscious dying.
@@ -1349,7 +1349,7 @@ Well, it's a name that people can relate to, and and I understand the idea of pu
 It is what it is.
 
 [01:17:31] Bruce Goldberg:  
-It is what it is. You are consciously doing something. You are sure dying. There's difference between conscious dying is I separate it from unconscious dying, which is what a near death experience. I think near death experience is one of the most politically incorrect terms you'll ever find to describe an experience. You know, I mean, it is true. You almost die. You do die for a moment or two, but near death sounds like you know you're on the borderline and you may not come back. But to me, I just call it. To me, if if if some publicist convinces me in the years from now, I'll consider it. But right now, conscious dying is is is the label, and you? Well,
+It is what it is. You are consciously doing something. You are sure dying. There's difference between conscious dying is I separate it from unconscious dying, which is what a near death experience. I think near death experience is one of the most politically incorrect terms you'll ever find to describe an experience. You know, I mean, it is true. You almost die. You do die for a moment or two, but near death sounds like you know you're on the borderline and you may not come back. But to me, I just call it. To me, if if if some publicist convinces me in the years from now, I'll consider it. But right now, conscious dying is the label, and you? Well,
 
 [01:18:00] Art Bell:  
 Good enough. All right, East of the Rockies. You're on the air with Dr. Bruce Goldberg. Where are you calling from, please?

@@ -3079,7 +3079,7 @@ Hi, Art.
 Hi.
 
 [02:20:37] Caller 49 (David):  
-I'm David, sitting in a control room in wonderful Upland, California, listening to you on 640 AM talk radio. More talk than human containers allowed to have in one evening.
+Hi, this is David, sitting in a control room in wonderful Upland, California, listening to you on 640 AM talk radio. More talk than human containers allowed to have in one evening.
 
 [02:20:46] Art Bell:  
 Okay.

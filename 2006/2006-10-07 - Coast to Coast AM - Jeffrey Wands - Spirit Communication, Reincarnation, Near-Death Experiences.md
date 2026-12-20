@@ -527,7 +527,7 @@ Does the soul come in with a specific purpose?
 In my experiences, I would say most definitely. I mean, there are no accidents in the things that I've seen. From the point that you are guided, I think that you do these little bumps along the way sometimes, where you kind of I don't want to say sabotage yourself, but you stop yourself from reaching where you're supposed to be. I had put examples of things I came across. I had this very well-known actress who constantly, in the beginning, was in her way, in her way, in her way, and every time she was close to stardom, you know, she would crash. And then finally, she achieved where she was supposed to be. But it was a constant struggle from the point that anything that could go wrong, you know, did go wrong.
 
 [00:49:54] Art Bell:  
-Yeah, there are people, aren't there, who constantly are sabotaging themselves.
+Yeah, there are people out there who constantly are sabotaging themselves.
 
 [00:49:58] Jeffrey Wands:  
 And I really believe that's where the soul map comes in because we have these things that we bring in. You can call them gifts. You can call them abilities, but they are things that are very much you know they're prevalent. They play a role.

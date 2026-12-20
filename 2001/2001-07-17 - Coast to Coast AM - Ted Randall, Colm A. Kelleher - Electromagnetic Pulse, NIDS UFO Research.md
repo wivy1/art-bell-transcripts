@@ -80,48 +80,51 @@ But you're always looking for one, two, three, four, and some sort of chronologi
 Absolutely.
 
 [00:14:13] Ted Randall:  
-I could start off with my sales manager, who took the bird home, and on the website it's labeled Steve's bird. And in a way, it was kind of touching. It was tragic, and in another way, a little bit humorous. And I don't know how you get all that going at the same time, but basically that's what we have. But now this is what I got from Steve when I talked to Steve. I'm talking with Steve, the sales manager of WJKM. Steve, you were in the building on Friday, when the lights went out, so to speak?
+I could start off with my sales manager, who took the bird home, and on the website it's labeled Steve's bird. And in a way, it was kind of touching. It was tragic, and in another way, a little bit humorous. And I don't know how you get all that going at the same time, but basically that's what we have. But now this is what I got from Steve when I talked to Steve.
+
+[00:14:37] Ted Randall (recording):  
+I'm talking with Steve, the sales manager of WJKM. Steve, you were in the building on Friday, when the lights went out, so to speak?
 
 [00:14:48] Steve (recording):  
 Correct.
 
-[00:14:49] Ted Randall:  
+[00:14:49] Ted Randall (recording):  
 Why don't you describe to me, if you can, what it was that you heard, saw, experienced, and what made it unusual?
 
 [00:14:59] Steve (recording):  
 Okay. Well, the lights flickered a time or two, and then there was a kind of a low-level rumbling kind of noise. Sounded like a little kind of electric current, like a. Only lasted about two or three seconds. Maybe it tops two, maybe. And that was about it. Then the lights were down.
 
-[00:15:23] Ted Randall:  
+[00:15:23] Ted Randall (recording):  
 Well, you talked to me before. You said something about you never heard anything like that, or you'd never, you know.
 
 [00:15:29] Steve (recording):  
 Yeah, never heard anything quite like it. It was rather unusual. It sounded like somebody. It sounded like something hit something, and there was a charge go off or something, kind of like a rumbling, like an electric current kind of thing.
 
-[00:15:44] Ted Randall:  
+[00:15:44] Ted Randall (recording):  
 You didn't see any lights or anything.
 
 [00:15:46] Steve (recording):  
 Yeah, outside the sun was shining. There were no lights inside.
 
-[00:15:52] Ted Randall:  
+[00:15:52] Ted Randall (recording):  
 Yeah, okay. I did not. Well, how's your bird doing?
 
 [00:15:56] Steve (recording):  
 Bird died.
 
-[00:15:56] Ted Randall:  
+[00:15:56] Ted Randall (recording):  
 The bird died?
 
 [00:15:59] Steve (recording):  
 Yeah, the bird died that night.
 
-[00:16:01] Ted Randall:  
+[00:16:01] Ted Randall (recording):  
 Your description of what this bird looked like was what now?
 
 [00:16:04] Steve (recording):  
 Yeah, the bird's wing on one side, especially, looked like it was kind of like a broiled chicken wing, and the wings were coming out right by the bloodline. In fact, it was bleeding a little bit, but it was kind of curled a little bit, and it looked as if even if the bird was able to recuperate some, there was some question the way that the feathers were coiled like that if they would ever grow back,
 
-[00:16:32] Ted Randall:  
+[00:16:32] Ted Randall (recording):  
 I think the curl. Do you think the curling was from heat?
 
 [00:16:34] Steve (recording):  
@@ -442,49 +445,49 @@ No. And you know, just unusual. But would you like me to play this gentleman's o
 [00:32:51] Art Bell:  
 Let it rip. Yes.
 
-[00:32:53] Ted Randall:  
+[00:32:53] Ted Randall (recording):  
 Talking with, I guess what I'll choose to. Do you want to say Dave?
 
 [00:32:59] Dave (recording):  
 Well, we can use Dave.
 
-[00:33:01] Ted Randall:  
+[00:33:01] Ted Randall (recording):  
 Okay, we don't go any further than Dave. All right, Dave. Quickly, you got some property, or had some?
 
 [00:33:09] Dave (recording):  
 Had some property. Yeah.
 
-[00:33:10] Ted Randall:  
+[00:33:10] Ted Randall (recording):  
 How many acres of property were there?
 
 [00:33:11] Dave (recording):  
 It was about ten acres.
 
-[00:33:13] Ted Randall:  
+[00:33:13] Ted Randall (recording):  
 And about how far were you located from the nuclear power site?
 
 [00:33:18] Dave (recording):  
 We're approximately about two miles from there.
 
-[00:33:20] Ted Randall:  
+[00:33:20] Ted Randall (recording):  
 Okay. Now, what was it you had happen? You discovered this by accident, but well,
 
 [00:33:25] Dave (recording):  
 Actually, by see, we were in the process of moving from California to out here in Hartsville, Tennessee, right by the nuclear plant, and we were doing a lot of you know construction work on the house and the trailers and things of that nature. And I had a fluorescent bulb in my hand, and we were kind of just walking around, and it was at night. It was probably about eight or nine o'clock at night, and noticed that the fluorescent bulb lit up. And I says, "What in the world is causing this thing to light up?" You know, I didn't have any transmitters or anything going. You know, which I'm into transmitting apparatuses and things, and this thing just lit up. Couldn't understand what the heck was going on, and it did it two nights in a row. As far as heliacs or helical coils go, we had a an interesting look at the nuclear Harshaw nuclear plant down here within the last year, and there's thousands and thousands and thousands of turns of piping that goes around in a helical, you know, dimension. It's kind of very similar to a coil. Now, I was thinking that if lightning was to strike in close proximity to that tower, it could be enough voltage in the air to excite that coil and could cause all kinds of strange things.
 
-[00:34:32] Ted Randall:  
+[00:34:32] Ted Randall (recording):  
 What if that coil were excited at the bottom, though, much like a Tesla coil?
 
 [00:34:35] Dave (recording):  
 Well, how does lightning strike? It goes from the bottom up. I think it's negative on the bottom and positive on the top. Is that how it goes?
 
-[00:34:41] Ted Randall:  
+[00:34:41] Ted Randall (recording):  
 I don't know, but anyways, the other thing I wanted to ask you about too is you've monitored up on the hill where you're at. You've had a radar system set up there, and you're monitoring basically for the purposes of weather,
 
 [00:34:54] Dave (recording):  
 Yeah, weather radar and incoming aircraft.
 
-[00:34:57] Ted Randall:  
+[00:34:57] Ted Randall (recording):  
 But in the process of this, you noticed that there was some other radar coming from where?
 
 [00:35:02] Dave (recording):  
@@ -493,31 +496,31 @@ The nuclear plant.
 [00:35:04] Art Bell:  
 What?
 
-[00:35:04] Ted Randall:  
+[00:35:04] Ted Randall (recording):  
 Now, are you sure this was radar coming from there?
 
 [00:35:06] Dave (recording):  
 No, I'm not sure. As a matter of fact, I don't really know what it is. I can tell you that it's interference. Radar is very ambiguous anyway. Just because you see something on the radar screen does not mean it's exactly where it says it is, you know. And so, but anyway, the area where the interference was coming from was just like a beam. Every time the sweep would come around, there would be this like beam of interference that would be towards the nuclear plant. And I plotted it out right down to the foot, just about, and it's within the nuclear plant tower, you know, the actual stack. So there is some interference coming over there. I've noted that probably about a half a dozen times already. You know, within interference coming from that area.
 
-[00:35:44] Ted Randall:  
+[00:35:44] Ted Randall (recording):  
 There's other radio towers that's right near the nuclear cooling plant.
 
 [00:35:48] Dave (recording):  
 Yeah, a couple thousand feet from there. It looks like an AM broadcast tower for some reason.
 
-[00:35:51] Ted Randall:  
+[00:35:51] Ted Randall (recording):  
 That's what it looks like to me. But there's insulators that are all busted up inside the guy lines,
 
 [00:35:56] Dave (recording):  
 Which makes you think that it would radiate like a broadcast tower to you know the insulators would be used to break up the radiation so that it doesn't react with the you know the guy wires.
 
-[00:36:06] Ted Randall:  
+[00:36:06] Ted Randall (recording):  
 Well, has anyone ever explained what that's for or what they're using it for?
 
 [00:36:09] Dave (recording):  
 Somebody told me it was used for NOAA, the National Oceanic Aviation Administration, or you know something having to do with weather. But the thing is, is during major storms like tornadoes and stuff, I've actually monitored on a spectrum analyzer different frequencies that have never seen or heard anything directed or coming from that tower. So if they're using it for NOAA, what is it?
 
-[00:36:32] Ted Randall:  
+[00:36:32] Ted Randall (recording):  
 What else have you noticed? Okay, you're in the area and you're high up in the air. You're able to look and observe that nuclear plant area.
 
 [00:36:42] Dave (recording):  

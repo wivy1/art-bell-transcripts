@@ -37,13 +37,13 @@ This is John Vasquez now speaking in his own firsthand eyewitness testimony abou
 Okay, excellent. Here comes the report.
 
 [00:03:46] John T. Vasquez (recording):  
-And by this time it was already coming down to Charlie Company, and it was just this one ball of light, and it was about 15 feet in the air, maybe 10, and, and, and I didn't know what that thing was. I thought it was still a truck or jeep, and and when I pulled myself backwards, I looked up at the guy who was in front of me, and, and he was standing there asleep, with his head bowed, and his eyes closed. Eyes closed. He was asleep, so I pulled myself backwards, leaned backwards a little, and by this time I don't know what happened, but I guess I became unconscious or something.
+And by this time it was already coming down to Charlie Company, and it was just this one ball of light, and it was about 15 feet in the air, maybe 10, and I didn't know what that thing was. I thought it was still a truck or jeep, and and when I pulled myself backwards, I looked up at the guy who was in front of me, and, and he was standing there asleep, with his head bowed, and his eyes closed. Eyes closed. He was asleep, so I pulled myself backwards, leaned backwards a little, and by this time I don't know what happened, but I guess I became unconscious or something.
 
 [00:04:31] Linda Moulton Howe (recording):  
 Do you remember going to black, or your body moving, or did you?
 
 [00:04:34] John T. Vasquez (recording):  
-No, it just- I just became somehow. I, I felt this, this, this falling out, or, or this unconsciousness coming across, like somehow falling asleep.
+No, it just- I just became somehow. I, I felt this falling out, or, or this unconsciousness coming across, like somehow falling asleep.
 
 [00:04:49] Linda Moulton Howe (recording):  
 And the sound of your commander's voice as he was speaking from the podium?
@@ -85,7 +85,7 @@ When when I couldn't move, I had to call my buddy to come back to help me, and h
 
 And I I called my buddy who was on my left hand side now that I wanted to see the CO, and and he was screaming something, but I I didn't understand what he was saying. I wanted to see. I was screaming. I was screaming too, and and I was I wanted to see the CO. So we ran over to the CO, and he was standing behind a podium, asleep, with his eyes closed. Yeah, he had his eyes closed, and his head was partially bowed, and he was standing there asleep. And I screamed, I know I screamed, "Wake up," out loud, out loud, and he wouldn't.
 
-And and by this time, my friend who or my buddy who was standing to my left had turned around, and he was whatever he was looking at. He was looking at kind of sort of straight up, and his face was all pale, and his eyes were like fishbowl, and and and like he had had his jaw open, and and I was looking at him with like, something was draining sort of out of him, like he was in a kind of a trance look. So I shook him violently. I shook him real hard, and I told him, "Don't look, don't look." And when he when he came to, he he was saying, "What's going on?" What's- and I just told him, "Just take cover. Just take cover." And we started to run.
+And and by this time, my friend who or my buddy who was standing to my left had turned around, and he was whatever he was looking at. He was looking at kind of sort of straight up, and his face was all pale, and his eyes were like fishbowl, and like he had had his jaw open, and and I was looking at him with like, something was draining sort of out of him, like he was in a kind of a trance look. So I shook him violently. I shook him real hard, and I told him, "Don't look, don't look." And when he when he came to, he he was saying, "What's going on?" What's- and I just told him, "Just take cover. Just take cover." And we started to run.
 
 And what and by this time, this ball of light, huge ball light, just showed up in the first building in front of us, and it was so bright it silhouetted all the frames of the glass and and the the scenes of the buildings, you could see it. It was that bright, and it was in the other side of this this building, and it was coming around this building,
 
@@ -101,7 +101,7 @@ They didn't move. I know we were screaming out loud for that same guy who just j
 And did the light seem to respond in any way to the sound of your yell?
 
 [00:09:03] John T. Vasquez (recording):  
-No, it just kept, it just kept coming around the building. The first building, it just kept coming around the first building. And when when it came about to the edge of the the first building, I I saw partially just the first edge of the the thing, and it was so bright, I I I guess I got fixed on this light. And have you ever seen those those searchlights at a car sale?
+No, it just kept, it just kept coming around the building. The first building, it just kept coming around the first building. And when when it came about to the edge of the the first building, I I saw partially just the first edge of the the thing, and it was so bright, I guess I got fixed on this light. And have you ever seen those those searchlights at a car sale?
 
 [00:09:34] Linda Moulton Howe (recording):  
 Sure, yeah, it's like looking right into one of them.
@@ -627,7 +627,7 @@ Oh, no, no, no. There wasn't. There was no classification. He said I was okay. I
 Well, that would describe many of us.
 
 [00:58:00] Katharina Wilson:  
-Yeah, yeah, but he, you know, he didn't, you know, I mean, he, he, he was nice, and he really helped me.
+Yeah, yeah, but he, you know, he didn't, you know, I mean, he was nice, and he really helped me.
 
 And he also, we, what we did, what I did with him too, was he charted everything I ate for three months and how I felt. We charted my mood on a, on a daily basis, and he diagnosed me with severe PMS because it was just showing. I mean, I thought, well, gee, you know, what's this guy? You know, I didn't believe in PMS back then. I didn't believe that this was a real thing, and it just you know this is what my diagnosis was: low self-esteem and PMS. Okay.
 
@@ -919,7 +919,7 @@ Well, you know this is purely speculation on my part, and you know I really don'
 Increasing numbers.
 
 [01:16:19] Katharina Wilson:  
-Yeah, I would say increasing numbers and leave it at that because I'm really I don't I don't really know.
+Yeah, I would say increasing numbers and leave it at that because I'm really... I don't really know.
 
 [01:16:23] Art Bell:  
 What makes you think, Katharina, that we are not being, in effect, slowly - it's a hor- horrible scenario - but we are not being slowly replaced as as the gray replaced or joined the life force of the five-year-old boy you talked about?
@@ -1118,7 +1118,7 @@ Do you have any opinion as to whether some of these many thousands and thousands
 It's a good point, Katharina.
 
 [01:30:05] Katharina Wilson:  
-Yeah, it is. It's a good question. I think I think some of the people that have disappeared may be abductees that are were not returned.
+Yeah, it is. It's a good question. I think some of the people that have disappeared may be abductees that are were not returned.
 
 I think many of the children and adolescents that are disappearing are probably done by a family member, and, you know, we're going to find them one day. And unfortunately, I think there is another percentage that that have been murdered. You know,
 
@@ -1546,7 +1546,7 @@ During all of these examinations, probes, pregnancies, or or just removal of of 
 [01:57:07] Katharina Wilson:  
 Physically, they hurt me physically, and they hurt me mentally. The physical pain, as any woman who's born a child will tell you, passes, and it does. You know, I don't enjoy physical pain. I have gotten out of bed and fallen to the floor because I couldn't walk. I've had blood on my sheet. I've had puncture wounds in my body. You know, that that doesn't feel good, but it heals.
 
-I think I think the hardest thing is the mental the mental wounds. You know, the anxiety, the constant anxiety of, "Okay, I know they're going to come back. When is it going to be?" And you, but you know, you cannot focus on that. You cannot keep focusing on the what-ifs. You know, "What if? What if? I'm scared. I'm frightened." Yeah, but you have to. You have to get beyond that, or you're never going to have a life. I mean, we have a life here. We have a right to live our life.
+I think the hardest thing is the mental the mental wounds. You know, the anxiety, the constant anxiety of, "Okay, I know they're going to come back. When is it going to be?" And you, but you know, you cannot focus on that. You cannot keep focusing on the what-ifs. You know, "What if? What if? I'm scared. I'm frightened." Yeah, but you have to. You have to get beyond that, or you're never going to have a life. I mean, we have a life here. We have a right to live our life.
 
 [01:58:01] Art Bell:  
 Yes.

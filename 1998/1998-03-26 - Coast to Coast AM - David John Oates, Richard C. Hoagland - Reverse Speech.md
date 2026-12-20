@@ -68,7 +68,7 @@ Right, which is why I reject that. Now I'm not sure whether that's the one he wa
 Now I must say that what he played sounded more definitive to me. And what I would like to do.
 
 [00:07:11] David John Oates:  
-Well, he may have gone to a different section. This is the section that I.
+Well, he may have gone to a different section. This is the section that I found in my reject file.
 
 [00:07:15] Art Bell:  
 All right, all right. Look, look. I want this guy to listen. If he's out there tonight, and I know he is, email me right now with your phone number. We'll get you on the air. No problem. You've got to get me a phone number though, because I didn't retain the one you sent so long ago, as I said on the air. So, give me that phone number. We'll get you on the air with David.
@@ -1030,10 +1030,10 @@ When David called me up a couple days ago, of course you had scheduled this show
 That's right.
 
 [01:15:35] Richard C. Hoagland:  
-This announcement, and it was because of the timing and because of David's interesting reversals on Malin that he asked you if I could do the show with him in terms of interpretation. Makes sense. This has all converged together. If it weren't for the reversal,
+This announcement, and it was because of the timing and because of David's interesting reversals on Malin that he asked you if I could do the show with him in terms of interpretation. Makes sense. This has all converged together.
 
 [01:15:52] David John Oates:  
-I played you yes today, Richard.
+And what was the reversal I played you yesterday, Richard?
 
 [01:15:55] Richard C. Hoagland:  
 About
@@ -1458,8 +1458,17 @@ No, I'm with you.
 [01:40:47] Richard C. Hoagland:  
 That's the thing we've got. It's the Gestalt. And when you say certain, no, I am not certain. Please do not interpret my enthusiasm for this as certainty. What it is is apprehension that we're going to be given the shaft once again. Because if anything, what this is revealing is that the Doctor Malin, who's you know, talking to Linda in forward speech about numbers and orbits and you know misdistances, is not the same Malin who secretly is worshipping a goddess and thinks he's going to go meet the father in the light when he flies over the face of Cydonia.
 
-[01:41:19] David John Oates:  
-Okay, now I'm making statements here. Sure. Okay, let me say this: there is a consistent theme through the reversals, all the reversals I have done on all the Mars missions. Of that, there's no doubt. I've got hundreds of reversals on the Mars missions, and they all have this undercurrent of this Egyptian metaphoric theme to them. I don't understand what that means. I don't understand. I draw on Richard because he's the only person I know who knows about Mars. I certainly don't. I stand by reverse speech. I stand by the fact that these phrases do exist. I stand by the fact that there is a spiritual side to the whole Mars mission. Now, when we move on the reversals on Ed Dames, you will see another consistent theme that is totally different to the Mars mission.
+[01:41:19] Art Bell:  
+Okay.
+
+[01:41:20] David John Oates:  
+May I make some statements here?
+
+[01:41:21] Art Bell:  
+Sure.
+
+[01:41:22] David John Oates:  
+Okay, let me say this: there is a consistent theme through the reversals, all the reversals I have done on all the Mars missions. Of that, there's no doubt. I've got hundreds of reversals on the Mars missions, and they all have this undercurrent of this Egyptian metaphoric theme to them. I don't understand what that means. I don't understand. I draw on Richard because he's the only person I know who knows about Mars. I certainly don't. I stand by reverse speech. I stand by the fact that these phrases do exist. I stand by the fact that there is a spiritual side to the whole Mars mission. Now, when we move on the reversals on Ed Dames, you will see another consistent theme that is totally different to the Mars mission.
 
 [01:42:08] Art Bell:  
 All right, but did anybody out there see did anybody out there see Conspiracy Theory with Mel Gibson?

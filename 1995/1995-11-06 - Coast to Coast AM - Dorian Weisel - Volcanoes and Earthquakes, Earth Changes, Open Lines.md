@@ -130,10 +130,10 @@ So what do you have, like a five-minute delay here?
 No, five seconds.
 
 [00:13:49] Caller 2:  
-Oh, all right. Okay. Sorry about that, Art. All right, let's get on with it then, because I know how bored I get listening to calls where people say, "Is it you, Art? Is it you?" Anyway, okay, Art. Colin Powell don't know not don't know enough about him, so I don't see how anyone can really say that he would win or should win or that they would vote for him because you don't know anything. I don't mean you, but well,
+Oh, all right. Okay. Sorry about that, Art. All right, let's get on with it then, because I know how bored I get listening to calls where people say, "Is it you, Art? Is it you?" Anyway, okay, Art. Colin Powell don't know not don't know enough about him, so I don't see how anyone can really say that he would win or should win or that they would vote for him because you don't know anything. I don't mean you, but the people.
 
 [00:14:12] Art Bell:  
-Then your question is why are the polls saying that he would win? Would you turn that radio off, please, sir?
+Well, then your question is why are the polls saying that he would win? Would you turn that radio off, please, sir?
 
 [00:14:17] Caller 2:  
 It's off.

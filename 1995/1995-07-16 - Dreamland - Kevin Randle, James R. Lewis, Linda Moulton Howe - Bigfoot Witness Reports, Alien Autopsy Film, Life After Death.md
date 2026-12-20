@@ -354,10 +354,10 @@ Here we go again, boy. We've done a lot on angels lately, and so we'll talk abou
 Okay,
 
 [00:22:45] Art Bell:  
-But so you've done you you began with sort of hard, tough stuff, encyclopedia type work, and even I I noticed that even well it says Encyclopedia of Afterlife Beliefs and Phenomena, and it reads about like that. It just kind of moves through about everything.
+But so you've done you you began with sort of hard, tough stuff, encyclopedia type work, and even I noticed that even well it says Encyclopedia of Afterlife Beliefs and Phenomena, and it reads about like that. It just kind of moves through about everything.
 
 [00:23:05] James R. Lewis:  
-Right, right, yeah, and and I I took my background in religious studies, and a lot of the what's central to a lot of religions is afterlife beliefs, so I brought that together with a lot of the contemporary interest in in the afterlife, with the kind of near-death experiences that Raymond investigates, and just tried to bring together together everything.
+Right, right, yeah, and and I took my background in religious studies, and a lot of the what's central to a lot of religions is afterlife beliefs, so I brought that together with a lot of the contemporary interest in in the afterlife, with the kind of near-death experiences that Raymond investigates, and just tried to bring together together everything.
 
 It's - I think what's happened is that a lot of the population now, the baby boom generation, has reached a point in their lives where they're they're like over the hill. They're looking down the slope.
 
@@ -451,7 +451,7 @@ But if you were to ask me what were you doing on your 45th birthday of your last
 [00:28:17] James R. Lewis:  
 Right. Well, we we have we have clues to what we may have done, you know, at various stages in this life.
 
-But again, the the point is, just because we don't remember it, doesn't mean that we weren't there, or that those memories aren't recoverable. I mean, they can take you into a an operating room, cut off the top of your head, electrically stimulate part of your the memory part of your brain, and you'll like relive an experience that you've totally forgotten.
+But again, the point is, just because we don't remember it, doesn't mean that we weren't there, or that those memories aren't recoverable. I mean, they can take you into a an operating room, cut off the top of your head, electrically stimulate part of your the memory part of your brain, and you'll like relive an experience that you've totally forgotten.
 
 [00:28:48] Art Bell:  
 Okay, here's a parallel for you. See if this works. Do you have a computer?
@@ -475,7 +475,7 @@ Yeah. Yeah.
 Is that roughly the state?
 
 [00:29:09] James R. Lewis:  
-Yes, I I would say that that's a good that's a good parallel.
+Yes, I would say that that's a good that's a good parallel.
 
 [00:29:13] Art Bell:  
 Mm-hmm. Well, then that's not as much as I had hoped for. In other words, I viewed the afterlife as perhaps containing something more than dead cyberspace.
@@ -493,7 +493,7 @@ Yeah.
 Now, what's happening there is that is that part of the road toward a reincarnated state? Do you believe, or
 
 [00:30:51] James R. Lewis:  
-Well, no. I mean, I think, I think what the near-death experience is, and here again, I'm talking about my own my own beliefs, which I try I try not to talk about. But I believe that that's a a foretaste of what will happen when you when you finally actually do die. And and again, even a reincarnationist scheme, when you die in this lifetime, you don't immediately reincarnate into a new body, but you spend a greater or lesser time in a in a heaven world.
+Well, no. I mean, I think what the near-death experience is, and here again, I'm talking about my own my own beliefs, which I try I try not to talk about. But I believe that that's a a foretaste of what will happen when you when you finally actually do die. And and again, even a reincarnationist scheme, when you die in this lifetime, you don't immediately reincarnate into a new body, but you spend a greater or lesser time in a in a heaven world.
 
 [00:31:26] Art Bell:  
 Okay. Well, from the stories we get, there seems to be consciousness during this whole process.
@@ -505,13 +505,13 @@ Oh yeah, oh yeah, oh yeah. You know, and I would, I would say that, you know, th
 Huh. So then, do you? I know it's like asking how high is the sky, but I'll probe anyway until you stop me. Okay. So so then, our consciousness, as we know it now, yeah, our reality continues to be that reality through a near-death experience and presumably into it or and or until we are reincarnated or or not.
 
 [00:32:14] James R. Lewis:  
-Well, to tell you what what I I I believe I believe that when I die,
+Well, to tell you what what I believe that when I die,
 
 [00:32:24] Art Bell:  
 Yes,
 
 [00:32:25] James R. Lewis:  
-I will go, you know, into a realm of light and communicate with people I knew from the past. I will still be in a state of full consciousness or or even fuller consciousness there, and interact and communicate with people and in a in a kind of in a spiritual realm that's a a highly refined state that I, I really don't. I really don't know what what what my what I will see or anything like that.
+I will go, you know, into a realm of light and communicate with people I knew from the past. I will still be in a state of full consciousness or or even fuller consciousness there, and interact and communicate with people and in a in a kind of in a spiritual realm that's a a highly refined state that I really don't. I really don't know what what what my what I will see or anything like that.
 
 [00:33:08] Art Bell:  
 Well, you no doubt have interviewed people who have seen things. Stand by just one moment, Doctor. We'll be right back to you. We're speaking with Dr. James R. Lewis, who has written along with other things, the Encyclopedia of Afterlife Beliefs and Phenomena. We've looked very carefully into all of this. Right back.
@@ -549,7 +549,7 @@ Yeah.
 Yeah. So what did you discover?
 
 [00:35:04] James R. Lewis:  
-Well, I have I have talked to a number of Catholic priests who have actually done exorcisms, and also- least one conservative Christian minister who feels like he's done, who he's done an exorcism, and I, I believe that what happens in in those cases is that a disembodied spirit of some sort comes in and tries to get back into the physical by controlling another person.
+Well, I have I have talked to a number of Catholic priests who have actually done exorcisms, and also- least one conservative Christian minister who feels like he's done, who he's done an exorcism, and I believe that what happens in in those cases is that a disembodied spirit of some sort comes in and tries to get back into the physical by controlling another person.
 
 [00:35:38] Art Bell:  
 Do you think this is a spirit of one who has been in the physical world, or do you believe this to be a spirit, the devil?
@@ -569,7 +569,7 @@ So that whether whether one whether one wants to believe in in a devil doing tha
 The ethics of somebody else, one would think that everybody would strive for life, and that holding, grabbing, and holding life, even if it happened to be in somebody else's body, might be argued as might be argued as ethical. I don't know.
 
 [00:37:04] James R. Lewis:  
-Well, I mean, if if you were starving and there was a little child next to you and you took their food away, you know, so that you could live, you might say that that there's a higher ethic that requires you to do that. But I don't, I don't think that our ordinary-
+Well, I mean, if if you were starving and there was a little child next to you and you took their food away, you know, so that you could live, you might say that that there's a higher ethic that requires you to do that. But I don't think that our ordinary-
 
 [00:37:20] Art Bell:  
 That's true.
@@ -601,7 +601,7 @@ That's exactly what it is. Sunday evening Dreamland underway. My guest is Doctor
 That is examined evidence that would lead one to believe there is or is not afterlife. He firmly believes there is, and we were about well, sort of in the middle of a bit of a discussion of exorcism, and we'll get back to that just a moment. Right, exorcisms. Did you study any particular exorcism? And everybody remembers the movie The Exorcist and all the things that went on-the head twisting and turning, and the green pea soup, and all the rest of it. What what generally is an exorcism really like, and what what symptoms would a typically afflicted person or possessed person demonstrate?
 
 [00:39:49] James R. Lewis:  
-Well, well, the interesting thing about exorcism is that you have the phenomenon of possession, exorcism across the globe. It's not just something that confined to the West. And yeah, that's very interesting, and I I really hadn't had a awareness of that until I until I really looked into it. And there's frequently some kind of struggle between the person doing the the exorcism and the spirit who's doing the possession.
+Well, well, the interesting thing about exorcism is that you have the phenomenon of possession, exorcism across the globe. It's not just something that confined to the West. And yeah, that's very interesting, and I really hadn't had a awareness of that until I until I really looked into it. And there's frequently some kind of struggle between the person doing the the exorcism and the spirit who's doing the possession.
 
 [00:40:29] Art Bell:  
 Well, we all know what it would be like in our culture, say with a Catholic priest, and I know the church is very carefully investigates, very carefully investigates any case before they okay an extreme measure like an exorcism.
@@ -700,7 +700,7 @@ Yes.
 That it made, that it made the general public look skeptically on on all mediums, mediums, even the ones who were at least attempting to be serious.
 
 [00:48:12] Art Bell:  
-I I look very skeptically at the channeling business. My very own sister, doctor, has been a channel. And and I've told her just as I'm going to tell you right now, I'm sorry, but I think it's a bunch of baloney. Now maybe maybe not, but and maybe there's some seed of reality behind the whole concept of channeling.
+I look very skeptically at the channeling business. My very own sister, doctor, has been a channel. And and I've told her just as I'm going to tell you right now, I'm sorry, but I think it's a bunch of baloney. Now maybe maybe not, but and maybe there's some seed of reality behind the whole concept of channeling.
 
 [00:48:40] James R. Lewis:  
 Yeah.
@@ -741,7 +741,7 @@ I have talked with so many real people.
 Yeah.
 
 [00:50:08] Art Bell:  
-And I and you'll hear them this morning or this evening, I'm sure. I I mean substantial people who have talked to people who have passed on, and there was no doubt about it. You know, they can't perhaps convince us. They can tell us the story, but the stories are credible, and the people are credible. So something's going on.
+And I and you'll hear them this morning or this evening, I'm sure. I mean substantial people who have talked to people who have passed on, and there was no doubt about it. You know, they can't perhaps convince us. They can tell us the story, but the stories are credible, and the people are credible. So something's going on.
 
 [00:50:27] James R. Lewis:  
 Yeah, well, I mean, I do think that there can be communication from the other side. I think that that in many cases there's a lot of wishful thinking involved, and sometimes that that's all that there is. But other times, I think too many people report it for it to be complete to completely dismiss it. I do think that there are authentic examples of communications from the other side.
@@ -750,7 +750,7 @@ Yeah, well, I mean, I do think that there can be communication from the other si
 So do I. Let's discuss for a second the other side. What is your best guess? The other side. In other words, is the other side another dimension? Is the other side a higher astral or a spiritual plane, or what is it?
 
 [00:51:09] James R. Lewis:  
-Well, again, again, I don't, I don't normally talk about my own beliefs, but well, I guess, I guess, I think, I personally, I think in terms of different planes or levels or dimensions of reality that are separated from each other by what by what we might call a different vibratory rate.
+Well, again, again, I don't normally talk about my own beliefs, but well, I guess, I guess, I think, I personally, I think in terms of different planes or levels or dimensions of reality that are separated from each other by what by what we might call a different vibratory rate.
 
 [00:51:36] Art Bell:  
 Okay, this comes very close to. Are you familiar with Dr. Monroe and the Monroe Institute? I have interviewed Dr. Monroe, and that is more or less what he believes that there there are levels,
@@ -788,7 +788,7 @@ Do you believe it is possible for one person to put a curse on another, in effec
 Well, you thought this was going to be an easy night.
 
 [00:57:11] James R. Lewis:  
-Yes, yes, yes. Well, well, again, again, I rarely talk with personality, although I, I don't mind talking about this. I just, I just thought more. I'd be talking more about the beliefs and promoting the book. But I'm happy.
+Yes, yes, yes. Well, well, again, again, I rarely talk with personality, although I don't mind talking about this. I just, I just thought more. I'd be talking more about the beliefs and promoting the book. But I'm happy.
 
 [00:57:26] Art Bell:  
 Oh, you're you look. We promote the heck out of your book because your book really it does. After all, I'm picking a lot of these subjects directly from your book.
@@ -797,7 +797,7 @@ Oh, you're you look. We promote the heck out of your book because your book real
 Yes.
 
 [00:57:37] James R. Lewis:  
-Well, I, I don't. A lot of the the little accoutrements of of magic vary across from one culture to another. I mean, I don't think that those things are what's effective. Like some people believe that if you take a certain kind of a substance from the earth and a certain, say, a certain verbal formula, that that's effective. I think that to the extent that there is a that there is magic, I think it in terms of the will of the individual magician.
+Well, I don't. A lot of the the little accoutrements of of magic vary across from one culture to another. I mean, I don't think that those things are what's effective. Like some people believe that if you take a certain kind of a substance from the earth and a certain, say, a certain verbal formula, that that's effective. I think that to the extent that there is a that there is magic, I think it in terms of the will of the individual magician.
 
 [00:58:22] Art Bell:  
 Okay, okay, we're we're at a break point. We've got a break here, and that's where we'll pick up because that provokes a wonderful question. We'll be back. This is Dreamland.
@@ -914,7 +914,7 @@ And when I looked back, he was gone. But I saw him, plain as day. All right. Is 
 Well, right. It is actually it leads us into an interesting area. Apparitions, generally, Doctor. I have several photographs that I believe to be photographs of of real ghosts. Yeah. And I solicit and I want those photographs. And anybody who sends them to me is rewarded somehow or another. They'll get it in my book or whatever. But are there apparitions? Are there ghosts? And can they be indeed photographed? And what do you think that lady saw?
 
 [01:07:15] James R. Lewis:  
-Well, it's hard to tell what she saw because she was coming directly out of a dream state. And when you're in a dream state, you're already in an altered state of consciousness. And as you know, when you first wake up, you're still sort of back in a dream, and so I think that that her consciousness was much more open when she she woke up, so that perhaps she could see something on the other side. Perhaps she saw, you know, something that was more mentally produced, like a dream image.
+Well, it's hard to tell what she saw because she was coming directly out of a dream state. And when you're in a dream state, you're already in an altered state of consciousness. And as you know, when you first wake up, you're still sort of back in a dream, and so I think that that her consciousness was much more open when she woke up, so that perhaps she could see something on the other side. Perhaps she saw, you know, something that was more mentally produced, like a dream image.
 
 As far as apparitions go, what again? The kind of traditional spiritualist literature says is that by have you heard of ectoplasm?
 
@@ -928,13 +928,13 @@ That supposedly our bodies exude a certain energy, and that people or entities o
 Do you believe you have documented evidence of that?
 
 [01:08:36] James R. Lewis:  
-Well, I think that enough people have seen apparitions and enough credible people have seen apparitions that I tend to give it credence. I mean, I what what can I say? I I have all this background in academia, but basically, I'm a believer. I mean, I I mean, I I mean, I have a skeptical training as a skeptical scholar, but
+Well, I think that enough people have seen apparitions and enough credible people have seen apparitions that I tend to give it credence. I mean, I what what can I say? I have all this background in academia, but basically, I'm a believer. I mean, I have a skeptical training as a skeptical scholar, but
 
 [01:09:02] Art Bell:  
 As it should be,
 
 [01:09:03] James R. Lewis:  
-Yes. But you know, enough people have reported seeing things like that that that I give it credibility. I haven't, I haven't myself seen what I would call an apparition, but but I, you know, I wouldn't dismiss it out of hand.
+Yes. But you know, enough people have reported seeing things like that that I give it credibility. I haven't, I haven't myself seen what I would call an apparition, but but I, you know, I wouldn't dismiss it out of hand.
 
 [01:09:17] Art Bell:  
 All right, let's try one more quick one. East of the Rockies, you're on the air with Doctor Lewis. Hello.
@@ -1000,7 +1000,7 @@ Okay, you wanted to know the origin of the story, was that correct?
 Yes, from I heard it was from a hospital in St. Louis.
 
 [01:12:51] James R. Lewis:  
-I I honestly don't know. I information I looked at, nobody talked about where the story came from. I I did come across the very interesting information that while they were making the movie The Exorcist, they had all kinds of very strange, bizarre phenomena occur on the set.
+I honestly don't know. I information I looked at, nobody talked about where the story came from. I did come across the very interesting information that while they were making the movie The Exorcist, they had all kinds of very strange, bizarre phenomena occur on the set.
 
 [01:13:13] Art Bell:  
 Really?
@@ -1377,13 +1377,13 @@ Have you ever heard of a fellow named by the name of Aidan Kelly?
 Yeah. Well, she's gone.
 
 [01:37:09] James R. Lewis:  
-Oh, okay. So I used to work with the one of the people who founded one of the witchcraft traditions, and and it's kind of complex to explain traditions, but he, you know, I used to attend his circle on a regular basis, and I'd also go with him to larger Neopagan festivals, and so I would- I would say my, my direct contact with the movement has been at one time in my life was very extensive. I, I haven't really done much in that area for quite a few years.
+Oh, okay. So I used to work with the one of the people who founded one of the witchcraft traditions, and and it's kind of complex to explain traditions, but he, you know, I used to attend his circle on a regular basis, and I'd also go with him to larger Neopagan festivals, and so I would- I would say my, my direct contact with the movement has been at one time in my life was very extensive. I haven't really done much in that area for quite a few years.
 
 [01:37:52] Art Bell:  
 But was the nature of your study academic, or did it become for you personal? In other words, did you begin to enter the realm?
 
 [01:38:04] James R. Lewis:  
-Well, I mean, I, I, I practiced it as when I- when I would attend the gatherings, I would participate in it in the same way one would participate in a church service, although, although Wiccans may or may not like that comparison.
+Well, I mean, I practiced it as when I- when I would attend the gatherings, I would participate in it in the same way one would participate in a church service, although, although Wiccans may or may not like that comparison.
 
 [01:38:22] Art Bell:  
 So I may be dealing with a warlock here.

@@ -1188,7 +1188,7 @@ Do you know the subject material of any of those advisories?
 Again, we know that Angleton kept track of a great deal number of UFO reports, and again, that's covered in the book.
 
 [01:23:11] Robert Collins:  
-That he fed these reports to the director, and we know. I know from other sources that I've talked to who, in fact, is Rick's father, Charles Doty, knew Angleton, and the another source, Edmondson, last name Edmondson, knew Angleton. But Angleton was in charge of protecting MJ12 as far as the CIA was concerned, because because before MJ12 got moved, and it wasn't CIA before it got moved, it Angleton was responsible for doing that. And eventually, back in I think it was back in 1986, they moved the responsibility for MJ12
+That he fed these reports to the director, and we know. I know from other sources that I've talked to who, in fact, is Rick's father, Charles Doty, knew Angleton, and the another source, Edmondson, last name Edmondson, knew Angleton. But Angleton was in charge of protecting MJ12 as far as the CIA was concerned, because before MJ12 got moved, and it was at CIA before it got moved, Angleton was responsible for doing that. And eventually, back in I think it was back in 1986, they moved the responsibility for MJ12
 
 [01:24:01] Art Bell:  
 Maybe you have an answer.

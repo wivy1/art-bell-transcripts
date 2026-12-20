@@ -101,7 +101,7 @@ On GATT, and he wants to try to explain GATT to the American pe- to the Kansas p
 On the pro side of GATT. I do want to say this. I think it was a Time magazine article I was reading earlier today. GATT, if implemented, they claim, would bring the equivalent of $1,500. Put it into the wallet of every American.
 
 [00:28:18] Caller 1 (Bryce):  
-Well, I don't, I don't really agree with those figures. But what I really, really don't want to see, I don't think something as important as GATT should be voted on in the lame duck session.
+Well, I don't really agree with those figures. But what I really, really don't want to see, I don't think something as important as GATT should be voted on in the lame duck session.
 
 [00:28:28] Art Bell:  
 You're damn right.
@@ -241,7 +241,7 @@ Yeah, I understand. Required. That's that's mandatory. That is a requirement tha
 No, it's a requirement that you perform service. They schoolyarded it by using.
 
 [00:33:35] Art Bell:  
-Yes, but this, this, sir, is not paid service. Therefore, it is it is volunteerism.
+Yes, but this, this, sir, is not paid service. Therefore, it is volunteerism.
 
 [00:33:43] Caller 3 (Anthony):  
 Yeah, I guess you could say that. I haven't formed a opinion either way, but I want to talk about the revolution that happened Tuesday.
@@ -306,7 +306,7 @@ Once, once they don't receive the benefits, they'll go to other places.
 Okay, we'll see. That's what I've been trying to say all along. It was inevitable. Other states are going to now begin to move on it. It is not the job of the states. The only reason this is happening is because the idiot feds aren't doing their job.
 
 [00:35:43] Caller 4 (Tim):  
-Absolutely, and I, I think in two years from now, Oregon will probably have the same measure on our ballot.
+Absolutely, and I think in two years from now, Oregon will probably have the same measure on our ballot.
 
 [00:35:50] Art Bell:  
 Well, I hope it doesn't have to come to that.
@@ -330,7 +330,7 @@ I do understand that.
 All right.
 
 [00:36:36] Caller 4 (Tim):  
-What I'm saying is, I, I think it's a, it's a great prop, and I, I support it 100%. But do you think the government is actually going to take these people and deport them back? I don't think we have the manpower, the money, the resources, and I think we really -
+What I'm saying is, I think it's a, it's a great prop, and I support it 100%. But do you think the government is actually going to take these people and deport them back? I don't think we have the manpower, the money, the resources, and I think we really -
 
 [00:36:49] Art Bell:  
 All right, all right. Thank you. Look, we don't have the money, the manpower, the resources. Right now, having them here is costing three, upwards of $4 billion. So what are you talking about? We don't have the resources. If we took half a billion dollars and put it into border enforcement, into ejecting those who are not here legally, half a billion, I say, we would end up saving conservatively $3 billion. So I don't know what you're talking about. What we can't afford is to let it continue the way it's going right now. That's what we can't afford.
@@ -492,7 +492,7 @@ Oh yes. Oh, I can see. All right, John. Thank you. I can see you're going to be 
 It's going to be on new diseases, new and awful diseases. What might be coming? There was a CDC press conference not long ago, and they said, for whatever reason that they believe it, that major new and terrible diseases are coming. Some people charge it is from the over-prescribing of antibiotics and other drugs that these little bugs are now beginning to learn to get around, and certain strains are beginning to come out now. Pretty scary stuff that are resistant to any form of cure that we have. There was a recent thing in India about the plague and how resistant it was. There's all kinds of pretty awful things on the horizon, and we're going to talk about all of that tomorrow morning. And it sounds right down John's alley. So he's going to go into the military and hopes to work with biological agents. Ah, it's the American dream. We'll be back.
 
 [00:44:18] Art Bell:  
-Good morning. Remember that toll-free line at this hour and for the next two hours is restricted for people east of the Rockies. Then it opens for everybody. That number is 1-800-618-8255. All right. We're talking about a number of things this morning. 187, and whether or not you think it is constitutional. If you think it is constitutional, then don't be afraid of a court test. Let it be. It is the federal government's job to enforce our borders and our immigration policies. Let me repeat that. Breathe my lips. It is the federal government's policy of responsibility to enforce our border and our immigration rules and regulations and laws, and if 187 is ruled to be constitutional, that in effect is going to say the federal government is not and must do its job, and that is preferable to Arizona, New Mexico, Utah, Nevada, Washington, Oregon, all of these other states that will be affected having to pass their own laws, no doubt with different application in each state. That's why we have a federal government to enforce policies that have to do with international borders and that kind of thing. So we don't have to have the various states or the several states doing it. And, and as I also said, in Texas, where it was ruled they must educate illegal aliens under the equal protection clause. That was only because the the people who were seeking to have them tossed out did not show harm. In California, there's all kinds of harm to be shown. I believe it is constitutional and will pass and should. And when I I say pass, I mean the legal test, which inevitably is going to get.
+Good morning. Remember that toll-free line at this hour and for the next two hours is restricted for people east of the Rockies. Then it opens for everybody. That number is 1-800-618-8255. All right. We're talking about a number of things this morning. 187, and whether or not you think it is constitutional. If you think it is constitutional, then don't be afraid of a court test. Let it be. It is the federal government's job to enforce our borders and our immigration policies. Let me repeat that. Breathe my lips. It is the federal government's policy of responsibility to enforce our border and our immigration rules and regulations and laws, and if 187 is ruled to be constitutional, that in effect is going to say the federal government is not and must do its job, and that is preferable to Arizona, New Mexico, Utah, Nevada, Washington, Oregon, all of these other states that will be affected having to pass their own laws, no doubt with different application in each state. That's why we have a federal government to enforce policies that have to do with international borders and that kind of thing. So we don't have to have the various states or the several states doing it. And, and as I also said, in Texas, where it was ruled they must educate illegal aliens under the equal protection clause. That was only because the the people who were seeking to have them tossed out did not show harm. In California, there's all kinds of harm to be shown. I believe it is constitutional and will pass and should. And when I say pass, I mean the legal test, which inevitably is going to get.
 
 On the subject of President Clinton, yesterday I was wondering whether he was going to be conciliatory, or whether the president was going to continue to doggedly pursue his own agenda. Well, there are all kinds of surveys out this morning that show the American people indeed voted on Tuesday as a referendum on the Clinton administration, and President Clinton yesterday came out and showed his true colors. He defended in sort of a long, rambling Fidel Castro-style address, and only in the sense I'm not likening him to Fidel in any way, except the long, rambling kind of defense of his policies that Fidel does. That President Clinton did yesterday. Long, rambling. I don't think we. I think we were on the right track. He said he doesn't see anything wrong with what he was doing. In other words, he didn't get the message. Didn't get the message. So we're talking about that a little bit. Some shakers down in San Diego. Just all kinds of things.
 
@@ -926,7 +926,7 @@ Yes, hi, Rob. How's Waikiki?
 Oh, we're doing okay. Though we didn't get the same turnover in politics as you did in the mainland.
 
 [01:07:56] Art Bell:  
-Well, not quite, but I'm. You know, I I guess you had some close elections, and at least you had the spirit of change.
+Well, not quite, but I'm. You know, I guess you had some close elections, and at least you had the spirit of change.
 
 [01:08:03] Caller 15 (Rob):  
 Oh yeah, we had a huge amount of people went ahead and turned out to vote.
@@ -944,10 +944,10 @@ You're a real purist, huh? Well, look, enough for enough for cleared out, sir, s
 Oh yeah, I it's I just want to see them get it together. And Newt Gingrich, you know, I yeah that gee whiz, man. I I kind of hope that we'd send a man into his position, but he's calling he's calling people names. I think he's got the wrong attitude for a position of power right now. He needs to focus in, get strength, and and focus on his agenda and go for it.
 
 [01:09:10] Art Bell:  
-Yeah, well, I I feel differently about it. At least as far as his temperament is concerned, I actually like that. I actually like a little bomb throwing, and God knows Washington needs a few bombs thrown at it. And so does this president. So I I don't have a problem with it. I understand that as Speaker of the House, he's going to have to mellow out a little bit. But I'm sorry, I kind of like it.
+Yeah, well, I feel differently about it. At least as far as his temperament is concerned, I actually like that. I actually like a little bomb throwing, and God knows Washington needs a few bombs thrown at it. And so does this president. So I I don't have a problem with it. I understand that as Speaker of the House, he's going to have to mellow out a little bit. But I'm sorry, I kind of like it.
 
 [01:09:33] Caller 15 (Rob):  
-Well, yeah, no, I I can understand you guys. I know you're Republican. You got to be stoked. I would be too. Actually, I don't I don't like to take any sides on that. I just want I want a good American man.
+Well, yeah, no, I can understand you guys. I know you're Republican. You got to be stoked. I would be too. Actually, I don't like to take any sides on that. I just want I want a good American man.
 
 [01:09:46] Art Bell:  
 So somehow I I somehow, sir, I have more of the feeling that instead of seeing us stoked, you'd like to see us stuffed.
@@ -962,7 +962,7 @@ Uh huh.
 I just like to wish those guys the best luck, man. Please do do some good for our nation.
 
 [01:10:06] Art Bell:  
-All right, sir. Thank you very much. Somehow I I read all that a little differently. Hey, I'm really stoked for you, Republicans. Yeah, I don't. I think "stuffed" was closer to the word he was wishing he could reach for. On the toll free line, you're on the air. Good morning.
+All right, sir. Thank you very much. Somehow I read all that a little differently. Hey, I'm really stoked for you, Republicans. Yeah, I don't. I think "stuffed" was closer to the word he was wishing he could reach for. On the toll free line, you're on the air. Good morning.
 
 [01:10:25] Caller 16 (Raymond):  
 How you doing, Art? This is Raymond in San Antonio.
@@ -1129,7 +1129,7 @@ Yes. Yeah, I get I get it from there, and I can't get anything locally here. Onc
 It was a revolution, sir, without a shot being fired.
 
 [01:18:20] Caller 19:  
-It was, and it was just just made me so happy. I I think I stayed up the rest of the night watching. I know, and I just wanted to tell you that I think maybe well, I know that you're one of the biggest reasons that this has happened.
+It was, and it was just just made me so happy. I think I stayed up the rest of the night watching. I know, and I just wanted to tell you that I think maybe well, I know that you're one of the biggest reasons that this has happened.
 
 [01:18:37] Art Bell:  
 Oh, that's very kind.
@@ -1485,7 +1485,7 @@ Right?
 And I was kind of pushed in the wrong direction by Bush and Pat Buchanan and some of those people who didn't seem to have the best interests of the country or myself at heart. Well,
 
 [01:35:50] Art Bell:  
-Of course, that that that of course is perceptual. In other words, you disagreed with them.
+Of course, that of course is perceptual. In other words, you disagreed with them.
 
 [01:35:54] Caller 26:  
 Right, I disagreed with their stand on some issues. Clinton disappointed me. He let me down. You know, first thing right out of the chute, he tackled the gays and the military issue, which I thought was an issue that he never should have tackled. It
@@ -1549,7 +1549,7 @@ Okay. When the new Congress comes, when the new Congress comes in, can they chan
 Well, I guess they could, but I don't think they would. And so I think the only way that we can approach this is to flood Bob Dole and others in Congress with a request that they not do it in the lame duck session, that they stop that, and absolutely wait until the new Congress gets in, and everybody has a chance to read it and understand it, and then vote on it. We've got to stop the vote coming up this stupid one day session.
 
 [01:39:55] Caller 27 (Mark):  
-Yeah. exactly, and I think that you know, honestly, that's what they're going to do, and I, I can't imagine. It's like, like I said, Ralph Nader said, it's a, it's a NAFTA on steroids. I was reading that Macrovina report.
+Yeah. exactly, and I think that you know, honestly, that's what they're going to do, and I can't imagine. It's like, like I said, Ralph Nader said, it's a, it's a NAFTA on steroids. I was reading that Macrovina report.
 
 [01:40:09] Art Bell:  
 Yeah, well, Nader's right in this case.
@@ -1573,7 +1573,7 @@ Murry, I called yesterday about Proposition 187.
 Yes.
 
 [01:40:34] Caller 27 (Mark):  
-Huh. I, I, I figured that they would throw it in the court system.
+Huh. I figured that they would throw it in the court system.
 
 [01:40:40] Art Bell:  
 Yeah.
@@ -1591,7 +1591,7 @@ Before they decided. So it really made no difference.
 Well, that was predictable. It wasn't going to make a real difference. It's the message that counts, and it is going to go to the courts, and I think ultimately it's going to be declared constitutional and thrown right back into the face of the federal government, which, sir, is where it belongs.
 
 [01:41:02] Caller 27 (Mark):  
-I and I agree with you, 100. I wish it would be that way. I wish you know, I I mean, there's a lot of people in this country are fed up paying taxes. That I mean, those high taxes. I mean, I try to buy a home and I can't afford to do that.
+I and I agree with you, 100. I wish it would be that way. I wish you know, I mean, there's a lot of people in this country are fed up paying taxes. That I mean, those high taxes. I mean, I try to buy a home and I can't afford to do that.
 
 [01:41:14] Art Bell:  
 A lot of people are now having trouble buying homes, sir. Thank you very much for the call.
@@ -1707,7 +1707,7 @@ But do you think a Republican Congress would be willing to give a Democratic pre
 Why? Yes. I mean, what do we look like, Democrats?
 
 [01:45:02] Caller 29 (Bill):  
-Well, I, I, I don't know. I mean, there are certainly several ideological differences between the two parties.
+Well, I don't know. I mean, there are certainly several ideological differences between the two parties.
 
 [01:45:08] Art Bell:  
 Well, I, there sure are, and I think that the the ideological purity of the Republicans is makes it makes the Democrats look silly. I mean, they just thrive on hypocrisy.
@@ -1722,7 +1722,7 @@ And and so I think that the Republicans have an opportunity to demonstrate they 
 Really, well, it'll be interesting then to see how far they push term limits.
 
 [01:45:30] Art Bell:  
-Now that they're in there, that's right. I I said the same thing not an hour ago.
+Now that they're in there, that's right. I said the same thing not an hour ago.
 
 [01:45:33] Caller 29 (Bill):  
 And and oh, and and something else too. I really do hope, and and all this all this partisan bickering is kind of fun actually, but I really do hope, and in all sincerity, that they can get together and work things out, and and because that's what's best for the country. It's not it's not a question of us versus you. Ha ha ha ha ha.
@@ -1858,7 +1858,7 @@ That's correct.
 Now, I wonder if you heard this. I heard Rush Limbaugh talking about this the other day. On your on your $20 bills, nineteen and ninety one sequence, there is down in the lower right hand corner a little international code. It's between the layers, and he said that that they took one apart, yeah, and found that if you go on a plane with money, and you've got one of those bills in your pocket, they can they can run you through the scanner and find out exactly how much money you're taking out of the country. Had you heard that?
 
 [01:53:38] Art Bell:  
-No, but I I have heard there's a new currency about to dawn, and I wouldn't be surprised, but that they might have that ability with this new currency. We don't know what the makeup of it is yet.
+No, but I have heard there's a new currency about to dawn, and I wouldn't be surprised, but that they might have that ability with this new currency. We don't know what the makeup of it is yet.
 
 [01:53:53] Caller 31:  
 Well, that's the currency that we now have.
@@ -1928,7 +1928,7 @@ Yeah, well,
 That's right. I mean, in some in some districts, that still it'll still sell. You know, some of the urban districts and so forth about well, they're cutting away all our good federal programs and so on. But I think I think it'll put a I think this past election put a real scare a lot of a lot of Democratic congressmen. The Senate has the majority. I mean, they. the Republicans have majorities in both houses, and I think if it takes a an override, I think, I suspect the Republicans may have the the frightened votes on the Democratic side to do it.
 
 [01:58:58] Art Bell:  
-Well, it could be, but you know, traditionally vetoes very hard to override, and he could make it very difficult. Now, the one thing we do have, of course, are the committee ships. We have the head. We're going to head these committees. For example, your Jesse Helms there is going to head foreign relations, and foreign relations. And I I very much doubt that Jesse would be in the category of a friend, a person friendly to the UN, the one world order.
+Well, it could be, but you know, traditionally vetoes very hard to override, and he could make it very difficult. Now, the one thing we do have, of course, are the committee ships. We have the head. We're going to head these committees. For example, your Jesse Helms there is going to head foreign relations, and foreign relations. And I very much doubt that Jesse would be in the category of a friend, a person friendly to the UN, the one world order.
 
 [01:59:28] Caller 33 (Dennis):  
 That's right, right, right. I think what what may see happening is sort of a like a two two front war. You'll have the frontal assault with the Contract with America, but you'll also have the aerial attack of the various committees dragging, you know, Helms's Foreign Relations Committee and D’Amato’s Banking Committee, and and the President. I mean, he's going to be isolated.
@@ -2031,7 +2031,7 @@ Now, I know Mike Synar was a Democrat too, and the Democrats were the ones that 
 See what you're documenting for me is absolutely correct. The country, the entire country, not just Republicans, but the whole country, has moved to the right.
 
 [02:05:30] Caller 35:  
-That's right. That they're angry and they're not going to put up any more of this. And I, I don't care if Clinton vetoes everything comes to him. I just think they didn't do anything else in Washington. They need to undo a bunch of things.
+That's right. That they're angry and they're not going to put up any more of this. And I don't care if Clinton vetoes everything comes to him. I just think they didn't do anything else in Washington. They need to undo a bunch of things.
 
 [02:05:46] Art Bell:  
 Well, yes, but you see, that's what the Republicans may indeed do. So don't hope for vetoes because what they send him will be a lot of undoing legislation, less government, not more, less tax, not more, that sort of thing, ma'am.
@@ -2043,7 +2043,7 @@ I hope so.
 Yeah.
 
 [02:06:00] Caller 35:  
-And I, I really don't know. I hope they get term limits because I'd like to see all of those, such as Kennedy, Henry González, or even Dole, Gingrich, all of them. I'd like to see them all go because there's a lot of young,
+And I really don't know. I hope they get term limits because I'd like to see all of those, such as Kennedy, Henry González, or even Dole, Gingrich, all of them. I'd like to see them all go because there's a lot of young,
 
 [02:06:20] Art Bell:  
 Young blood.
@@ -2546,7 +2546,7 @@ Yeah, come on. Go ahead.
 You know who,
 
 [02:27:56] Art Bell:  
-right? I, I mean, let's maybe we can take care of it. You know, we'll get so many of them into custody, and then they can be deported.
+right? I mean, let's maybe we can take care of it. You know, we'll get so many of them into custody, and then they can be deported.
 
 [02:28:03] Caller 43:  
 Yeah, you know who these people think they are, and you know, I was watching this oh, from California, the protest.
@@ -3166,7 +3166,7 @@ That would-yeah. I just wanted to understand that because if so, I'm all for tha
 [02:56:16] Art Bell:  
 You're absolutely right, Roger. And I said it to somebody earlier. Thank you. That the best thing the Republicans can do now is prove that they have the strength of their convictions, unlike Democrats. What do I mean by that? I mean that we can send the things that we say we're for.
 
-The line-item veto. Sure, let's send it to this Democrat president. See what he does with it. Oh, let's see. What else could we send? Well, we could send a middle-class tax break. We're for that. It is it is our conviction that in the end that will produce more income for the government, not greater deficits, smaller deficits, because we will become a greater producer. Tax revenues, as a result, will go up.
+The line-item veto. Sure, let's send it to this Democrat president. See what he does with it. Oh, let's see. What else could we send? Well, we could send a middle-class tax break. We're for that. It is our conviction that in the end that will produce more income for the government, not greater deficits, smaller deficits, because we will become a greater producer. Tax revenues, as a result, will go up.
 
 Gee, we could just do all kinds of things that we say we believe in. Term limits, you betcha. Let's go ahead and send that one up to the president too. I'm all for it. We can prove that unlike the Democrats, we don't just mouth issues. When we get legislative control, we we go for it.
 
@@ -3237,7 +3237,7 @@ Oh no, no, no! Well, I don't know that he ever said he would actually send them 
 [02:58:52] Caller 54 (Malia):  
 Oh,
 
-I was, I was under that impression.
+I was under that impression.
 
 [02:58:54] Art Bell:  
 No, he said that he's seen them, and that he was going to send me something about them, but not actually the bills. Yeah.
@@ -3436,7 +3436,7 @@ No, no, I'm sorry, I don't.
 The do-do-do-do-do-do-do-do-do-do-do. You don't know?
 
 [03:02:48] Art Bell:  
-Well, that was fairly good, and I sort of recognize it. I, I can't put it an immediate… Most of it is Cusco. Most of what I use is a group called Cusco. Cusco? Yeah, C-U-S-C-O, and they're a German group.
+Well, that was fairly good, and I sort of recognize it. I can't put it an immediate… Most of it is Cusco. Most of what I use is a group called Cusco. Cusco? Yeah, C-U-S-C-O, and they're a German group.
 
 [03:03:01] Caller 56 (Michael):  
 Oh, really?
@@ -3463,13 +3463,13 @@ Okay, because, because I bought, ah, Midnight Express.
 Oh, yes. Uh-huh.
 
 [03:03:26] Caller 56 (Michael):  
-And I, I didn't find the one I wanted.
+And I didn't find the one I wanted.
 
 [03:03:30] Art Bell:  
 Oh, what do you mean?
 
 [03:03:31] Caller 56 (Michael):  
-The, the, the songs that I wanted.
+The songs that I wanted.
 
 [03:03:33] Art Bell:  
 Well, there's only one song, sir, on Midnight Express, and that's, that's my main theme.

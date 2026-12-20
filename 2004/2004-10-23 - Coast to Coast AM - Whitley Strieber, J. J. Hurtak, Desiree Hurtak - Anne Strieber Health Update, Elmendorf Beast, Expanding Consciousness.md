@@ -1010,16 +1010,10 @@ We have to juggle a whole practical schedule of happenings and make fifty to fiv
 And I also have to say that she's right that you need the practical. But many people who are starting to develop the practical, the electromagnetic motors, the more far out technologies, have to step outside the box and look at the fact that there are other realities, and they can bring it back. And things are moving very quickly, as I think you know from many of your own interviews, that we might have a over unity motor fairly soon. Thank goodness, because the planet certainly needs it.
 
 [02:16:21] Art Bell:  
-We might. All right, let's begin to take some questions from the audience. Line one. Good morning. You're on the air with the Hurtaks and Art Bell.
+We might. All right, let's begin to take some questions from the audience. Line one. Good morning. You're on the air with the Hurtaks and Art Bell. How are you doing?
 
 [02:16:30] Caller 1:  
-J. J. Hurtak, Desiree Hurtak and Art Bell. How are you doing?
-
-[02:16:32] Art Bell:  
-Hi, I'm doing great.
-
-[02:16:32] Caller 1:  
-Am I on the air?
+Hi, I'm doing great. Am I on the air?
 
 [02:16:32] Art Bell:  
 You are on the air.

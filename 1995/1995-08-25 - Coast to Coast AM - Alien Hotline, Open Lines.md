@@ -34,7 +34,7 @@ And I wonder if you agree with that, tortured. Should somebody who has done some
 
 From Steve in Santa Barbara, the following. Dear Art, KCBS Television in Los Angeles at 5:45 p.m. today, did a report on the upcoming Fox presentation of the Roswell crash. They claim to have an exclusive preview of some of the photos. Indeed, they did show the six stills you currently have on the bulletin board, although of slightly better quality, as well as some stills that I've never seen before. Indeed, there are about six or seven more new ones out this morning. We'll get them, including close-ups of the six-digit limbs and a close-up of the face of one of them. They also said the Fox Network paid an undisclosed amount, thought to be in the neighborhood of about $250,000. The producer of the Showtime movie Roswell had this to say: If they can in fact prove this film was made in the '40s, this would be something important. It would be well beyond Hollywood's ability to forge something like that back then. As usual, the talking heads had a bit of a snicker and injected their own little snipes. Still, I can't help thinking this just might be the proof so many have looked so hard for for so long.
 
-So it may be, and we are now- well, shortly, we'll be here on the West Coast into Saturday morning, and then two days, and I did an interview yesterday in Phoenix at KFYI in Phoenix yesterday morning after the show, and that's what we talked about. And I told them, and I'm going to tell you that I have no idea whether this is the real thing. I am an investigator, not, not a devotee, not a believer. I don't know. I'm honestly telling you, I don't know. And a lot of people say, "Well, gee, what a cop-out!" You know, you do a lot of shows on this kind of thing. It's not a cop-out. It's the real me. I believe very few things that I cannot lay my hand on and prove scientifically, one way or the other, and that even extends to some aspects of religious belief. So that's me, and I, I can't tell you it's real. I have no idea whether it's real, and but it's going to be fascinating.
+So it may be, and we are now- well, shortly, we'll be here on the West Coast into Saturday morning, and then two days, and I did an interview yesterday in Phoenix at KFYI in Phoenix yesterday morning after the show, and that's what we talked about. And I told them, and I'm going to tell you that I have no idea whether this is the real thing. I am an investigator, not, not a devotee, not a believer. I don't know. I'm honestly telling you, I don't know. And a lot of people say, "Well, gee, what a cop-out!" You know, you do a lot of shows on this kind of thing. It's not a cop-out. It's the real me. I believe very few things that I cannot lay my hand on and prove scientifically, one way or the other, and that even extends to some aspects of religious belief. So that's me, and I can't tell you it's real. I have no idea whether it's real, and but it's going to be fascinating.
 
 And what is really going to be fascinating, and what you may want to comment on, those of you particularly that have seen the still photographs either on television or in my newsletter, you might try and characterize how you think, how you think the American public is going to react. Are they because of you know, Close Encounters of the Third Kind, and all the other movies we've had? Are they going to go, "Oh, well," and just sort of ho hum. Or those of you who have seen the photographs, do you think they're going to kind of freak out, frankly, and look at this and say, "God, it's real." That's- that is what I did, and I remain, you know, if I were to, I'm not a betting man when it comes to aliens, but I would bet they're genuine more than I would bet they are a fake. And for that reason, this is more than just another show. This is it's something. Well, I can't wait to see the way the American public will react. Some will get angry, some will deride it, joke about it. Others will get quiet and serious, and realize that in fact we may not be alone. So I don't know.
 
@@ -131,7 +131,7 @@ Ah, very well. Thank you.
 I've been listening to your show, and I got the guys at work here in in Washington here, KVI, listening, and yeah, you're excellent.
 
 [00:24:03] Caller 2:  
-I I wanted to bring up that I haven't heard you talk too much about the power surge that we had.
+I wanted to bring up that I haven't heard you talk too much about the power surge that we had.
 
 [00:24:10] Art Bell:  
 Oh, that was really something. The one here in the West, where as about the whole western third of the U.S. went.
@@ -357,7 +357,7 @@ Maybe that could well be.
 And I was hoping that maybe some of your northeastern listeners would say something about what they saw.
 
 [00:32:29] Art Bell:  
-Well, now I know that sun flares, or more accurately, the solar storms from them, can cause great havoc with the power grid. But I, I am unaware of meteors having that ability. So interesting story. Anyway, all right, thank you. From Dorothy Country, Kansas. We'll be right back.
+Well, now I know that sun flares, or more accurately, the solar storms from them, can cause great havoc with the power grid. But I am unaware of meteors having that ability. So interesting story. Anyway, all right, thank you. From Dorothy Country, Kansas. We'll be right back.
 
 East of the Rockies, you're on the air.
 
@@ -383,7 +383,7 @@ Portions of it, yes.
 There is some discrepancies in it. One being some of the military personnel on the crash site, supposedly these aliens had these boxes, and they were crying or whatnot. And one of these soldiers took the butt of his rifle.
 
 [00:33:51] Art Bell:  
-Sir, yes, I, I, I had all of this on Dreamland last week.
+Sir, yes, I had all of this on Dreamland last week.
 
 [00:33:56] Caller 6 (Mark):  
 Yeah, but I have a problem with that. Wouldn't I-
@@ -413,7 +413,7 @@ It's not killing a human being.
 Well, an alien is a rare thing. Why would you want to destroy the-
 
 [00:34:19] Art Bell:  
-Well, I didn't. I'm not suggesting that it should have been. I'm- and nor am I affirming that what is in this letter is accurate or inaccurate. I have no way of knowing, but I, I imagine then it engendered a hell of a lot of fear, and you've got to remember we were at the beginning of the nuclear age then, right?
+Well, I didn't. I'm not suggesting that it should have been. I'm- and nor am I affirming that what is in this letter is accurate or inaccurate. I have no way of knowing, but I imagine then it engendered a hell of a lot of fear, and you've got to remember we were at the beginning of the nuclear age then, right?
 
 [00:34:38] Caller 6 (Mark):  
 Yes.
@@ -586,7 +586,7 @@ Outgassing.
 Right, and that the magma is apparently like just a mile and a half below surface.
 
 [00:43:51] Art Bell:  
-I, I know. Listen, this is getting very serious, and the people of Montserrat are being evacuated. The scientists consider an 80 percent probability of a major eruption. Mother, Mama Earth, getting ready here.
+I know. Listen, this is getting very serious, and the people of Montserrat are being evacuated. The scientists consider an 80 percent probability of a major eruption. Mother, Mama Earth, getting ready here.
 
 [00:44:05] Caller 8:  
 Right, and this is the place in California, Mammoth Lakes, where all the trees are dying around it
@@ -610,7 +610,7 @@ You're dead right.
 Anyway, I was just thinking about those things and thinking about the quickening, and thought you might like to hear about them.
 
 [00:44:21] Art Bell:  
-I'm glad you brought them forward. Thank you. Yes, I've been getting a lot of reports on Mammoth. Something's going on there. Mother Earth is kind of, kind of getting ready to bring the other shoe down, or something. You get that feeling? I, I certainly do. It's all part of the thing that I call- I have dubbed the quickening, whatever that is.
+I'm glad you brought them forward. Thank you. Yes, I've been getting a lot of reports on Mammoth. Something's going on there. Mother Earth is kind of, kind of getting ready to bring the other shoe down, or something. You get that feeling? I certainly do. It's all part of the thing that I call- I have dubbed the quickening, whatever that is.
 
 All right, sticking my neck out as usual on my alien line. You're on the air.
 
@@ -761,7 +761,7 @@ Okay. Serious question.
 Yes.
 
 [00:49:30] Caller 10 (Tanya):  
-I, I need to do a reality check. Okay,
+I need to do a reality check. Okay,
 
 [00:49:33] Art Bell:  
 Me too.
@@ -1043,13 +1043,13 @@ Uh-huh.
 Will you speak? Your English is quite good.
 
 [00:58:27] Caller 13 (Jimmy):  
-Oh, I, I don't have that, so-
+Oh, I don't have that, so-
 
 [00:58:30] Art Bell:  
 That's what I noticed. How, how is it being half human, half alien? I mean, do you have some instincts that are alien and some that are human?
 
 [00:58:41] Caller 13 (Jimmy):  
-Well, I'm, I'm not really sure, but I, I see ghosts and I see auras.
+Well, I'm, I'm not really sure, but I see ghosts and I see auras.
 
 [00:58:48] Art Bell:  
 You do.
@@ -1316,7 +1316,7 @@ Oh, no, it doesn't. So now, now we've got another requirement. There's got to be
 Well, you have to supply basic human needs.
 
 [01:08:01] Art Bell:  
-Well, you, you, you really do have a good point there. And who would want to go to Mars? It was a man-only kind of thing.
+Well, you really do have a good point there. And who would want to go to Mars? It was a man-only kind of thing.
 
 [01:08:07] Caller 17 (David):  
 I mean, NASA isn't- space exploration isn't the only thing, but we need to, as a people and as a species, we need to do things.
@@ -1344,7 +1344,7 @@ Well, I agree with that.
 And
 
 [01:08:50] Art Bell:  
-In other words, they are not yet a player quite equal with CBS, ABC, and NBC. I, I agree with that.
+In other words, they are not yet a player quite equal with CBS, ABC, and NBC. I agree with that.
 
 [01:08:57] Caller 18:  
 No real serious news. A lot of people are going see that show as entertainment.
@@ -1507,7 +1507,7 @@ Okay. But
 Anybody who wants to start an Art Bell web page has my permission.
 
 [01:13:08] Caller 20:  
-Huh. Ah, well, I, I don't really have much to say. Your show is is great, and I listen to it every chance I get.
+Huh. Ah, well, I don't really have much to say. Your show is is great, and I listen to it every chance I get.
 
 [01:13:15] Art Bell:  
 It is different, isn't it?
@@ -1712,7 +1712,7 @@ Of course.
 Make sure your 16 pounder don't kill it, because then the feds might come down on you for destroying evidence.
 
 [01:28:18] Art Bell:  
-All right. No thanks. No, he's not going to kill her. He's chewing her up a little bit, but that's all right. I mean, I, I don't get in the middle of that. If they want to have a fight, you know, I let them fight, and they've got to. You can't really keep them apart. They're going to have to work this out themselves. This is cat business, not human business. So, when they fight and they tromp around, I allow them to do all that they want.
+All right. No thanks. No, he's not going to kill her. He's chewing her up a little bit, but that's all right. I mean, I don't get in the middle of that. If they want to have a fight, you know, I let them fight, and they've got to. You can't really keep them apart. They're going to have to work this out themselves. This is cat business, not human business. So, when they fight and they tromp around, I allow them to do all that they want.
 
 First time caller line, you're on. Oh, alien line, you're on the air.
 
@@ -1929,7 +1929,7 @@ I wanted to ask you, you know, on the Noah's Ark thing is so fascinating.
 Oh boy, is it! Yeah,
 
 [01:34:14] Caller 25 (Susan):  
-And I just, you know, I, I couldn't remember because I was half dozing off of sleep if, if the man had said that he had also the person he was talking about was Lendale, I believe.
+And I just, you know, I couldn't remember because I was half dozing off of sleep if, if the man had said that he had also the person he was talking about was Lendale, I believe.
 
 [01:34:26] Art Bell:  
 Yes.
@@ -1947,7 +1947,7 @@ Oh, gee.
 Oh, I know.
 
 [01:34:39] Caller 25 (Susan):  
-I mean, I, I would be-
+I mean, I would be-
 
 [01:34:41] Art Bell:  
 Either one of them.
@@ -2021,7 +2021,7 @@ How?
 Well, I'm not sure how, Art. I'm just, I'm just praying that maybe something, maybe some power can be derived from it and straighten everybody out. What do you think?
 
 [01:38:18] Art Bell:  
-Well, I don't know what to think. Anything's possible, sir. I, I don't know what else to say. Maybe they've got it. Maybe they don't.
+Well, I don't know what to think. Anything's possible, sir. I don't know what else to say. Maybe they've got it. Maybe they don't.
 
 [01:38:28] Caller 26 (Bill):  
 Has anybody called you with the information about the Holy Grail?
@@ -2051,7 +2051,7 @@ All right, sir.
 Hopefully, somebody else will call about the Holy Grail.
 
 [01:38:46] Art Bell:  
-All right, thank you. No, I, I really- I, I don't think I've had any calls about it. I've heard something about it. Wouldn't it be something if we really began to uncover all sorts of biblical evidence, whether it be that or the ark or the ark of the covenant of the ark, ark of the covenant, covenant of the ark. Anyway, you get the idea.
+All right, thank you. No, I really- I don't think I've had any calls about it. I've heard something about it. Wouldn't it be something if we really began to uncover all sorts of biblical evidence, whether it be that or the ark or the ark of the covenant of the ark, ark of the covenant, covenant of the ark. Anyway, you get the idea.
 
 Wild card line, you're on the air. Would have been wild card line too. You're on the air.
 
@@ -2394,7 +2394,7 @@ Yeah, and some of these people call in say, "You know what? I, I hate Bill Clint
 Again, you're right in the same sense that the the devil balances the positive God for us.
 
 [01:51:17] Caller 29 (Charlie Liberal):  
-Well, liberalism, conservatism isn't evil, and liberalism isn't evil. It's just, you have a different political- you have a different political philosophy as far as what government should be doing. I think, I think government should be proactive. You think government should kind of stay back a little bit.
+Well, liberalism, conservatism isn't evil, and liberalism isn't evil. It's just, you have a different political- you have a different political philosophy as far as what government should be doing. I think government should be proactive. You think government should kind of stay back a little bit.
 
 [01:51:34] Art Bell:  
 That's right.
@@ -2582,7 +2582,7 @@ Well, look, in another several hundred thousand years, that may be all they find
 I think they find more. I think we've polluted this planet. You know, we've polluted so much, and.
 
 [01:55:24] Art Bell:  
-You may be overestimating what we're able to do to Mother Earth. Thank you. I, I kind of follow Rush on that. That is to say, I do believe we are polluting the Earth, and I do believe that we are hurting the Earth. But I don't think that we really have the capacity to do very much negative, other than to affect our own position here. Now, our position is rather tenuous. That of the Earth itself, I think, is pretty, pretty solid.
+You may be overestimating what we're able to do to Mother Earth. Thank you. I kind of follow Rush on that. That is to say, I do believe we are polluting the Earth, and I do believe that we are hurting the Earth. But I don't think that we really have the capacity to do very much negative, other than to affect our own position here. Now, our position is rather tenuous. That of the Earth itself, I think, is pretty, pretty solid.
 
 All right, Art. Get this, folks. I cannot call, for my identity and location would be revealed. But I must make the truth known. I am, as are all humans, originally from another planet. I was born on Earth, but have been educated as to our true origin because I, like all my ancestors, function as a community, community monitor. Really? I am at the bottom of the hierarchy here and report regularly to a superior. You see, about 35,000 Earth years ago, a terrible disease was unleashed on our home planet by one of our galactic enemies. The disease affected the ability of our women to reproduce, eventually leading to a 95 percent reduction in population. Apparently, no matter how hard they tried, in order to avoid extinction, we began transplanting healthy seed communities (in quotes) to several compatible planets, including Earth. Approximately 26,000 years ago, our home planet is now a desolate wasteland, but we have managed to thrive here.
 
@@ -2845,7 +2845,7 @@ KFAB.
 You bet.
 
 [02:05:54] Caller 34 (Tom):  
-I, I would say I'm kind of a reformed liberal because I've come to the realization lately that liberals are fascist, but I'm still of the opinion that many of the conservatives, once they hold office, that they are fascist.
+I would say I'm kind of a reformed liberal because I've come to the realization lately that liberals are fascist, but I'm still of the opinion that many of the conservatives, once they hold office, that they are fascist.
 
 [02:06:10] Art Bell:  
 Well, I think that you know the old expression about absolute power corrupting absolutely, and it can corrupt on both, both sides. But the liberals, in the practice or the preaching of their ideas, such as they are, are or tend to be more fascist and vocal and with higher decibel levels. So I think they, they, they move toward fascist tactics in argument, very much more quickly than do conservatives.
@@ -2872,10 +2872,10 @@ I know. I do know. I mean, in a way, Newt Gingrich is a little bit fascist, but 
 Not to mention Jesse Helms, or
 
 [02:07:30] Art Bell:  
-Yeah, not to mention Jesse. But these are men of very strong conviction, and maybe that translates. Maybe we're being a little free with the word fascist here. But Newt has slight tendencies. It's just that I, I admire him. I think he's the guy who could beat Bill Clinton, who is certainly, in his own way, fascist.
+Yeah, not to mention Jesse. But these are men of very strong conviction, and maybe that translates. Maybe we're being a little free with the word fascist here. But Newt has slight tendencies. It's just that I admire him. I think he's the guy who could beat Bill Clinton, who is certainly, in his own way, fascist.
 
 [02:07:55] Caller 34 (Tom):  
-Oh, oh, and I, I will mention. I know many avid liberals who care for Bill Clinton not at all. At least here in Omaha, I only have a small sphere of influence, but or people I know. But a lot of liberals consider Bill Clinton an absolute phony.
+Oh, oh, and I will mention. I know many avid liberals who care for Bill Clinton not at all. At least here in Omaha, I only have a small sphere of influence, but or people I know. But a lot of liberals consider Bill Clinton an absolute phony.
 
 [02:08:14] Art Bell:  
 Mm-hmm. Well, it's not a hard conclusion to come to. You know, he kind of drifts with the wind. I liked, thank you very much, what his advisor said. His closest advisor, that when Bill Clinton is at a press conference and somebody will ask him a question, he will visualize Gallup polls in his mind instantly. You know, he's able to look at them, see what the results would be of the various answers that he's contemplating, and like the liberal whiz of a computer that he is, come up with the answer that would please the most people. Amazing, huh? But so effective. You know, I mean, we are a nation that wants to hear certain things from our politicians, and Bill Clinton is the ideal person to mete this out. I call him the monster from our id, and that's what he is. We created him. We wanted him, and now we've got him.
@@ -3070,7 +3070,7 @@ All right, sir. Thanks a lot.
 
 Thank you. I'm unclear about it. know, somebody mentioned earlier that Fox is regarded as kind of a. What? How are they regarded? Kind of a. Leading edge. Entertainment oriented. A kind of network. They've not achieved quite the same. You know, it's not the same as if it were running on NBC. I'll tell you something though. I will bet you. I'll bet you. That after Fox runs it, the other networks will pick up film courtesy of Fox. Probably. And run something on their evening news. That would be interesting.
 
-I just, I, I really can't figure out how the public is going to react to this. The photographs that I saw are disturbing. That's a good word for it. Disturbing. These things are close to human, and yet not human. Obviously not human. And hoax? Maybe. I tend to think not. I've heard people trying to knock holes in this, and I've not heard any serious holes knocked in it.
+I just, I really can't figure out how the public is going to react to this. The photographs that I saw are disturbing. That's a good word for it. Disturbing. These things are close to human, and yet not human. Obviously not human. And hoax? Maybe. I tend to think not. I've heard people trying to knock holes in this, and I've not heard any serious holes knocked in it.
 
 They talked about phone cords curled, phone cords. You'll see that. But they had them then. They've talked about people on Earth who exhibit similar characteristics-six digits, that sort of thing. But there was more: a full autopsy, examination of the brain. The pathologist in England who watched it said it did not appear to be a human brain. There are no nipples, as in male or female. I don't know how they conclude it is a female, other than the absence of male genitalia. I don't know how they conclude it is a. It's odd and it's disturbing, and I don't know whether it's real. But I tend toward believing it may be.
 
@@ -3284,7 +3284,7 @@ Do you have time for my theory on Noah's Ark?
 No. No,
 
 [02:29:13] Art Bell:  
-I I do. What is your? I like the guy who just wrote to me and said, "What if it turns out to be a spaceship? Now that would be a problem."
+I do. What is your? I like the guy who just wrote to me and said, "What if it turns out to be a spaceship? Now that would be a problem."
 
 [02:29:22] Caller 41 (Mickey):  
 Yes. Well, at one time the Strait of Gibraltar was not there; it was closed off. Spain and Morocco were joined, and during the time when a lot of the water in on the Earth was frozen during an ice age, then the Mediterranean was almost like a desert. There was not very much water there at all, and then, with a global warming, the Black Sea filled very, very high, and then the Strait of Gibraltar broke through, or the Atlantic broke through, and this was such a deluge that it- if you look on the map, you can see some of the places where.
@@ -3299,7 +3299,7 @@ Yes, there is. Anyway, that you
 Know, I think a lot of people believe in your theory because I remember driving around when I was a kid, and a lot of people had concrete boats in their front yards. Remember that?
 
 [02:30:49] Caller 41 (Mickey):  
-Oh yes, yes. I, I used to know someone who had.
+Oh yes, yes. I used to know someone who had.
 
 [02:30:53] Art Bell:  
 I have never known one person. They, they- all these people built these concrete boats, and I never heard of anybody launching one.
@@ -3382,10 +3382,10 @@ Well, I don't know. I think for the better. I'm sure I have changed a little bit
 I have listened to a lot of them.
 
 [02:34:30] Art Bell:  
-I, I don't. Yeah, I don't. I never did embrace this one-worldism business.
+I don't. Yeah, I don't. I never did embrace this one-worldism business.
 
 [02:34:36] Caller 42:  
-Right. Well, you know, not a hundred percent, but you, you just, you know. I mean, I, I listen to you. I appreciate your show. You have a lot of good people calling. You have some good comments, but you've, you've just gotten a little tighter, Art. That's all. But you're still, you know, we still listen to you. We dig your show.
+Right. Well, you know, not a hundred percent, but you, you just, you know. I mean, I listen to you. I appreciate your show. You have a lot of good people calling. You have some good comments, but you've, you've just gotten a little tighter, Art. That's all. But you're still, you know, we still listen to you. We dig your show.
 
 [02:34:55] Art Bell:  
 All right. Thank you.
@@ -3394,7 +3394,7 @@ All right. Thank you.
 Thank you.
 
 [02:34:57] Art Bell:  
-See you later. A little tighter. Actually, I think I've become a little looser. I think the exact opposite. I've become a little looser. I have never been one to quickly embrace conspiracy theories. They are not the most logical first thing. No matter what you're looking at, that's not to say there are not conspiracies because there are, but they are not necessarily the first and most logical thing to look at when you're trying to figure out what's going on. And I think, frankly, there is much more that argues against some grand conspiracy, some grand hidden hand, both in our government and the world. And if there is some single hand running everything, it's doing a damn lousy job because we've got wars and rumors of wars and chemical- Saddam was loading chemical and biological weapons and we were going to retaliate with nukes and all the rest of it. And if, if there was any single hand controlling things, why would it allow all this to go on? "Well, Art, so there can be strife, so they can get control." I just, you know, I just don't jump to embracing that as, as the first item of biz. I'm not. Oh, Chuck Harder's all right. I was just having fun with him. You know, I think you're a little uptight about it, sir. That was a joke. That really was a joke. I mean, Chuck Harder, you got to admit that's funny. Doesn't stink, you Chuck Harder. That was, that was actual humor, sir. Bear with me here, little- east of the Rockies. You're on the air.
+See you later. A little tighter. Actually, I think I've become a little looser. I think the exact opposite. I've become a little looser. I have never been one to quickly embrace conspiracy theories. They are not the most logical first thing. No matter what you're looking at, that's not to say there are not conspiracies because there are, but they are not necessarily the first and most logical thing to look at when you're trying to figure out what's going on. And I think, frankly, there is much more that argues against some grand conspiracy, some grand hidden hand, both in our government and the world. And if there is some single hand running everything, it's doing a damn lousy job because we've got wars and rumors of wars and chemical- Saddam was loading chemical and biological weapons and we were going to retaliate with nukes and all the rest of it. And if, if there was any single hand controlling things, why would it allow all this to go on? "Well, Art, so there can be strife, so they can get control." I just, you know, I just don't jump to embracing that as, as the first item of biz. I'm not. Oh, Chuck Harder's all right. I was just having fun with him. You know, I think you're a little uptight about it, sir. That was a joke. That really was a joke. I mean, Chuck Harder, you got to admit that's funny. Doesn't stink, you Chuck Harder. That was actual humor, sir. Bear with me here, little- east of the Rockies. You're on the air.
 
 [02:36:50] Caller 43 (Ron):  
 All right. Hi, Art. This is Ron from Erie, Pennsylvania.

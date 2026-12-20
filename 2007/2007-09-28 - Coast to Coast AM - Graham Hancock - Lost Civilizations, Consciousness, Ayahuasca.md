@@ -95,7 +95,7 @@ Where was the transplant? Where was the implant?
 It was like about six inches above my knee to the inside of my thigh, like, and the little thing that I got out of there was about. It looked like a. I thought it was a maybe a piece of a fishbone, but it looked like a piece of rice or something like that. It was, you know, like white, like, and it looked like a grain of rice to me whenever I took it out.
 
 [00:24:52] Art Bell:  
-Well, I listen, sir. I appreciate the story. I don't know what to make of it, nor stories like it. On `coasttocoastam.com` right now, there is an X-ray of a small implanted something or another in somebody. I was looking at that a little bit earlier, so you can't rule all this out. It's certainly a possibility. He actually removed it himself. Yikes! Wildcard line, you're on the air. Good morning.
+Well, listen, sir, I appreciate the story. I don't know what to make of it, nor stories like it. On `coasttocoastam.com` right now, there is an X-ray of a small implanted something or another in somebody. I was looking at that a little bit earlier, so you can't rule all this out. It's certainly a possibility. He actually removed it himself. Yikes! Wildcard line, you're on the air. Good morning.
 
 [00:25:18] Caller 2:  
 Hello, Art. Welcome back to the air.

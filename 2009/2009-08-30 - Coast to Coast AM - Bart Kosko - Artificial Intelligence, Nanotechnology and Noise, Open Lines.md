@@ -64,7 +64,7 @@ Well, I would do the same. I mean, I read recently, about within the last week, 
 Well, let me ask you a question, along with everybody else who's listening. If this thing morphs into something extremely deadly, you know, the kind of, I believe that big danger is that there's this storm. Your own immune system produces a storm. Your lungs fill with liquid, and you expire. That's how you die. If this thing gets loose and starts killing a lot of people, what are you personally going to do?
 
 [00:25:25] Caller 1 (Evo):  
-Well, I'm not. I'm not exactly sure. I wouldn't know what to do, but I think, I mean, I live in a big urban area, and I think I would need to stay put for quite a long time. And if I could work from home, if people are still working at that time, then I would do it. But I think there might be a period of time where people just have to sort of hunker down and be at home for a while and ride it out.
+Well, I'm not exactly sure I would know what to do, but I think, I mean, I live in a big urban area, and I think I would need to stay put for quite a long time. And if I could work from home, if people are still working at that time, then I would do it. But I think there might be a period of time where people just have to sort of hunker down and be at home for a while and ride it out.
 
 [00:25:53] Art Bell:  
 But I started wondering about a funny thing, which I'll tell you about a little while ago, and that was this: everybody got scared when the first round of virus made its way, which it's doing right now. And you know, after hiding for a while and thinking, "Uh-oh," I thought, "Hey, maybe these people are right, and it's going to turn deadly. Maybe it's better to get it now and be immune later."

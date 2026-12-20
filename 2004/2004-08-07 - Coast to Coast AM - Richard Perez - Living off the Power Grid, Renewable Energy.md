@@ -216,8 +216,11 @@ Right. Take care. You think President Bush really said this? Our enemies are inn
 [00:22:53] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
-[00:23:35] Art Bell:  
-Yeah, I couldn't resist. Remember that, everybody. Do you remember that? They're up there, aren't they? Yeah. Anyway, back to open lines in a moment. Are you? Yeah, I guess the president did say this. He did. Now I've had about I don't know a couple dozen fast blasts here saying yes. Unfortunately, he did say that. I wonder if he they don't. There's no follow up here to tell me if he realized what he said when he said it. But you know those things happen, and I definitely don't hold that against the president in any way. I mean it's just a slip. Of course this is worse than your average slip, but I wouldn't hold it against President. And they're under a great deal of pressure. Any candidate for the highest office in the land, and they do a lot of speaking. Millions of words come from their mouth, and every single one of them is dissected. Nevertheless, this will rate up there as one of the classics of all time, and I really would like to have a copy of it. Wildcard line, you're on the air. Hello.
+[00:23:27] Art Bell:  
+Oh, yeah. I couldn't resist. Remember that, everybody? Do you remember that? They're up there, aren't they? Oh, yeah. Anyway, back to open lines in a moment.
+
+[00:23:49] Art Bell:  
+Oh, yeah. I guess the president did say this. He did. Now I've had about I don't know a couple dozen fast blasts here saying yes. Unfortunately, he did say that. I wonder if he they don't. There's no follow up here to tell me if he realized what he said when he said it. But you know those things happen, and I definitely don't hold that against the president in any way. I mean it's just a slip. Of course this is worse than your average slip, but I wouldn't hold it against President. And they're under a great deal of pressure. Any candidate for the highest office in the land, and they do a lot of speaking. Millions of words come from their mouth, and every single one of them is dissected. Nevertheless, this will rate up there as one of the classics of all time, and I really would like to have a copy of it. Wildcard line, you're on the air. Hello.
 
 [00:25:05] Caller 4:  
 Hey RBD in Las Vegas.

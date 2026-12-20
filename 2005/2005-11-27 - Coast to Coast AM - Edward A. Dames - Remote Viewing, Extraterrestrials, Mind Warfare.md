@@ -2121,7 +2121,7 @@ I never thought about anything like that. I would that's not anything that would
 Andromeda strain. You have talked so much about the possibility of an Andromeda strain-like result that you've seen with that many people sick. So, it what if it's not the bird flu? What if it is something the Japanese cart back from something in space?
 
 [02:07:30] Edward A. Dames:  
-It's nothing that I've looked at. That's all I can say.
+It's something that I've looked at. That's all I can say.
 
 [02:07:33] Art Bell:  
 Okay, international line. You're on the air with Major Ed Dames. Good morning.

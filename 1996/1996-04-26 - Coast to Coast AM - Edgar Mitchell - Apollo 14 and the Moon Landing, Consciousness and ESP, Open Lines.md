@@ -377,7 +377,7 @@ miracle,
 new miracle about Whitewater or something.
 
 [00:35:19] Art Bell:  
-Right. Thank you. In other words, the only way to beat Clinton, put another way, that gentleman's phrase, put another way, the only way to beat Bill Clinton is for Bill Clinton to beat himself, and that's probably true. It's going to be, unless there is a political miracle, a very boring race, and I'm afraid Bob Dole is going to lose, and we're going to have Bill Clinton for four more years. Bob Dole has a very big challenge in front of him, very, very daunting. Without Colin Powell, nobody's numbers say it can be done. And I'm open to any discussion of it, but I, I frankly, at this stage, I don't think the public is particularly engaged in the presidential race. There are a lot of talk programs that spend all of their hours talking about it. I don't know how they can do that. My take on it at this point is that Bob Dole, obviously, if the election were held today, could not possibly win, not possibly. And it's going to be a walkaway for President Clinton. Now, that's today's perspective. It doesn't mean it's going to turn out that way. President Clinton went from ninety-one percent approval down to losing the race. The man who couldn't lose lost. So I suppose that could occur to Bill Clinton, but short of some sort of political miracle—put that one in quotes—I don't think so. East of the Rockies, you're on the air. Hi.
+Right. Thank you. In other words, the only way to beat Clinton, put another way, that gentleman's phrase, put another way, the only way to beat Bill Clinton is for Bill Clinton to beat himself, and that's probably true. It's going to be, unless there is a political miracle, a very boring race, and I'm afraid Bob Dole is going to lose, and we're going to have Bill Clinton for four more years. Bob Dole has a very big challenge in front of him, very, very daunting. Without Colin Powell, nobody's numbers say it can be done. And I'm open to any discussion of it, but I frankly, at this stage, I don't think the public is particularly engaged in the presidential race. There are a lot of talk programs that spend all of their hours talking about it. I don't know how they can do that. My take on it at this point is that Bob Dole, obviously, if the election were held today, could not possibly win, not possibly. And it's going to be a walkaway for President Clinton. Now, that's today's perspective. It doesn't mean it's going to turn out that way. President Clinton went from ninety-one percent approval down to losing the race. The man who couldn't lose lost. So I suppose that could occur to Bill Clinton, but short of some sort of political miracle—put that one in quotes—I don't think so. East of the Rockies, you're on the air. Hi.
 
 [00:36:54] Caller 9:  
 Oh, good morning, Art.
@@ -529,7 +529,7 @@ Are you a parent?
 I'm a parent and grandparent, both.
 
 [00:46:26] Art Bell:  
-Okay, well then you remember, I I too was a parent. There are times, I guess, when you're in another room, another part of the house. I mean, would that
+Okay, well then you remember, I too was a parent. There are times, I guess, when you're in another room, another part of the house. I mean, would that
 
 [00:46:37] Caller 12:  
 Baby not cry? Would that baby not do? Would they not hear it thump on the floor. Did they not hear these?
@@ -627,7 +627,7 @@ Yeah, right. I didn't catch that last transmission.
 Was terrible.
 
 [00:49:54] Caller 13 (Dale):  
-I I was really into it as a child, and have all the tapes on that. And in fact, I got that from Moon Shot, the documentary by Slayton.
+I was really into it as a child, and have all the tapes on that. And in fact, I got that from Moon Shot, the documentary by Slayton.
 
 [00:50:03] Art Bell:  
 Yes.
@@ -672,7 +672,7 @@ Me, I'm 33.
 Yeah, well, I have a six-year-old and a nine-year-old kids, and both of them are extremely compassionate, you know, loving children, and it wouldn't affect them. But I think a child that wasn't really brought up in a super loving home, was bonded with the mother at birth, and and really loved, might might become kind of disconnected from society and just just kind of buy into that violent thing. I don't know; it's hard to understand, but when I saw these these children's cartoons that are on, I just, it just kind of struck me that maybe that was part of the problem.
 
 [00:52:00] Art Bell:  
-I, I appreciate the call, and we'll think about that, of course. And I did think about that, and I've seen the experts endlessly talking on CNN and elsewhere, you know, about this thing. They talk about television and about cartoon characters, but hell, I watched all that stuff, and I bet a lot of you did too. And I, I don't for a second believe that that is the factor that could precipitate a three hundred percent change in these kinds of crimes in a decade. I don't believe that for a second. There's something else at work here. Cartoons were always that way. Remember Tweety Bird. I mean, we could go on and on and on and on with cartoons where there was violence in one second-a crash, a kaboom, a fall off a cliff. Oh, let me document the ways. And then in the next scene, they're back up, unsmushed, and back at it. And the charge is, well, children see this kind of thing and they assume that they're not really doing any harm. Bull. I'm sorry to say, I believe that child. I believe my belief knew what it was doing. The signs are that it did. And now, the more that I think back on it, at even six, I I would have I knew. Didn't you? You understand death and dying even at six? sure you did. Wildcard line, you're on the air. Good morning.
+I appreciate the call, and we'll think about that, of course. And I did think about that, and I've seen the experts endlessly talking on CNN and elsewhere, you know, about this thing. They talk about television and about cartoon characters, but hell, I watched all that stuff, and I bet a lot of you did too. And I don't for a second believe that that is the factor that could precipitate a three hundred percent change in these kinds of crimes in a decade. I don't believe that for a second. There's something else at work here. Cartoons were always that way. Remember Tweety Bird. I mean, we could go on and on and on and on with cartoons where there was violence in one second-a crash, a kaboom, a fall off a cliff. Oh, let me document the ways. And then in the next scene, they're back up, unsmushed, and back at it. And the charge is, well, children see this kind of thing and they assume that they're not really doing any harm. Bull. I'm sorry to say, I believe that child. I believe my belief knew what it was doing. The signs are that it did. And now, the more that I think back on it, at even six, I I would have I knew. Didn't you? You understand death and dying even at six? sure you did. Wildcard line, you're on the air. Good morning.
 
 [00:53:32] Caller 15:  
 Yes, Mr. Bell.
@@ -921,7 +921,7 @@ What the heck do you do? I mean, it is a very sad thing that the thirty-day-old 
 I know. I appreciate the call. The father and mother of the baby, who had three other children, get this, folks. According to the Associated Press, were out shopping, grocery shopping, at the time of the beating. They had not taken the young Ignacio along because he had a cough. They worried the chilly evening air would make it worse. So, the parents of this little baby weren't home. They left at home alone. Who the hell would leave a thirty-day-old child at home alone? There's there's one good point now. So the parents of the infant were not even home at the time, and they don't say anybody was left there with the infant. So That's crazy. That's crazy. Never left my son alone for a second. Well, alone maybe in a room. That's what I speculated about earlier, but not alone in the house. Of course not. There could be a fire. Anything could happen. So that's an amazing bit of news, isn't it? West of the Rockies, you're on the air. Hello.
 
 [01:08:06] Caller 20:  
-Yes. All right. I I asked you two questions for tonight. Now, what was this thing about this guy calling you a demon?
+Yes. All right. I asked you two questions for tonight. Now, what was this thing about this guy calling you a demon?
 
 [01:08:15] Art Bell:  
 Oh, you had to hear the call.
@@ -1106,7 +1106,7 @@ Mm-hmm.
 You know, so I mean, for everybody to think about that, what if that happened tomorrow? What do they think would happen? You know, all the people that they know. How many of the people do they know could handle this rationally, and some who wouldn't handle this rationally? There's enough crazy people already.
 
 [01:15:09] Art Bell:  
-Well, this happens. Yeah, it would be a mixture and absolutely true that a lot of people would not handle it well, and it would not take a lot of people not to handle it well to cause a big problem. So there you are, and I I just think that is a fact, and it leaves me in a very tough spot with regard to the materials that I have. No question about that. Art May 7th, Paranormal Borderline. Is that 9 p.m. Eastern or Western? I think it's nine. I think it's nine o'clock here in the West. I'm pretty sure it's nine o'clock, but I'm not positive. So check your TV guide. All right. Richard C. Hoagland was supposedly to team up with Sarah McClendon. What happened? Well, they did get together, is what happened, and Sarah McClendon wrote an article about it. You should put your hands on that, sir. All right, back to the lines. First-time caller line. You're on the air. Hello.
+Well, this happens. Yeah, it would be a mixture and absolutely true that a lot of people would not handle it well, and it would not take a lot of people not to handle it well to cause a big problem. So there you are, and I just think that is a fact, and it leaves me in a very tough spot with regard to the materials that I have. No question about that. Art May 7th, Paranormal Borderline. Is that 9 p.m. Eastern or Western? I think it's nine. I think it's nine o'clock here in the West. I'm pretty sure it's nine o'clock, but I'm not positive. So check your TV guide. All right. Richard C. Hoagland was supposedly to team up with Sarah McClendon. What happened? Well, they did get together, is what happened, and Sarah McClendon wrote an article about it. You should put your hands on that, sir. All right, back to the lines. First-time caller line. You're on the air. Hello.
 
 [01:16:16] Caller 23:  
 Yes.
@@ -1287,7 +1287,7 @@ I have a problem with with your view in that we wouldn't be able to handle it, o
 Well, I didn't say that they couldn't. I said some people clearly would not be able to handle it. Do you challenge that?
 
 [01:26:18] Caller 25 (Mike):  
-Well, I I believe that they wouldn't, but I have a bigger problem with the fact that we're dealing with deception as it is, and I see that as a larger problem. If we start getting some truth about what's out there and about how everything works, it might end up being more beneficial than non-beneficial. Do you understand what I'm saying?
+Well, I believe that they wouldn't, but I have a bigger problem with the fact that we're dealing with deception as it is, and I see that as a larger problem. If we start getting some truth about what's out there and about how everything works, it might end up being more beneficial than non-beneficial. Do you understand what I'm saying?
 
 [01:26:45] Art Bell:  
 Yes. There's a lot of people who feel that way, but the question is not about them. The question is about the, admittedly, the minority, but still a large number of people numerically, who would go batoid.
@@ -1308,7 +1308,7 @@ It is indeed. Good morning, everybody. Doctor Edgar Mitchell, Apollo fourteen as
 Well, good morning, Art.
 
 [01:29:58] Art Bell:  
-It is it is really an honor to have you on the show.
+It is really an honor to have you on the show.
 
 [01:30:01] Edgar Mitchell:  
 Well, thank you. I'm pleased to be here.
@@ -1757,7 +1757,7 @@ I doubt if it really started that way, but there's some interesting speculation 
 Zecharia
 
 [02:10:16] Edgar Mitchell:  
-Sitchin. Zech Sitchin. Thank you. That says, well, maybe they intervened along the way, and that the the historical biblical story out of out of Samaria could very well have been that sort of influence. I would love to have Sitchin's work either confirmed or denied by additional scholarship because it's intriguing and he makes a very strong case and it's interesting stuff, and it's quite possible. But I I think we probably originated much like life originated elsewhere. Of it, the model for that is what I give in my new book as to how that could possibly happen.
+Sitchin. Zech Sitchin. Thank you. That says, well, maybe they intervened along the way, and that the the historical biblical story out of out of Samaria could very well have been that sort of influence. I would love to have Sitchin's work either confirmed or denied by additional scholarship because it's intriguing and he makes a very strong case and it's interesting stuff, and it's quite possible. But I think we probably originated much like life originated elsewhere. Of it, the model for that is what I give in my new book as to how that could possibly happen.
 
 [02:10:58] Art Bell:  
 Ah, interesting.
@@ -2246,7 +2246,7 @@ Absolutely excellent. All right, please go right ahead and do that. In the meant
 All right. Very good.
 
 [02:56:57] Art Bell:  
-So go get some tea, and we'll hold you another hour. My guest is Apollo 14 astronaut Doctor. Edgar Mitchell. This is a priceless opportunity, and we will lay more heavily on the phones in this final hour. He has written a book. It's called The Way of the Explorer. That's a good title, isn't it? The Way of the Explorer, or otherwise to go where no man has gone before. Anyway, if you would like an autographed copy of his book, it really is a rare opportunity-an autographed copy of his book, dedicated. I guess supply the verbiage you would like. He's willing to do that. He's going to be signing a lot of books. To get it, you send thirty-five dollars to Post Office Box six seven two eight sixty seven twenty eight Lake Worth, that's two words. Lake, as in that which holds all that water, and Worth, as in Fort Worth, Texas, but not Texas. So Lake Worth, Florida. Zip code three three four six one. Let me get that to you again. I know a lot of you are rushing for pens. This will be a priceless opportunity and probably a one one one time chance to get an autographed copy like this. The Way of the Explorer. It is thirty five dollars. It will be less in the stores, but of course you will not have a personally autographed version, and that's something to have as a keepsake. Post office box six seven two eight, Lake Worth, Florida, three three four, six, one, and I would like to thank you all for participating. If you would like to either speak with Dr. Mitchell or you're welcome to send a fax with a question. Let me give you my fax number. Here in Nevada, it is area code seven zero two seven two seven eight four nine nine. Now I ask that you hold it to three pages, please. No more than that. I prefer one page if you can do that. A faxed question at area code seven zero two seven two seven eight four nine nine. And so there you have it. An evening with somebody who's been to the moon, it's always been a dream of mine to be able to ask these kinds of questions to somebody who's done something that I, Dr. Mitchell said I may, but I suspect I may not ever get to the moon. In fact, that is a good question, I suppose, when we come back here in a moment, to ask whether any of us may have an opportunity to go. You never know. I I never thought that I would get to fly at Mach two plus, but I did. I got to go to Paris in the Concorde, so who knows? Maybe an opportunity will present itself and I will get to go to the moon yet. Just that I'm not betting on it. So when we've got somebody here who's actually been, it is indeed a priceless opportunity. More of it coming up in a moment from the high desert. You're listening to the American CBC Radio Network. I'm Art Bell. Don't move.
+So go get some tea, and we'll hold you another hour. My guest is Apollo 14 astronaut Doctor. Edgar Mitchell. This is a priceless opportunity, and we will lay more heavily on the phones in this final hour. He has written a book. It's called The Way of the Explorer. That's a good title, isn't it? The Way of the Explorer, or otherwise to go where no man has gone before. Anyway, if you would like an autographed copy of his book, it really is a rare opportunity-an autographed copy of his book, dedicated. I guess supply the verbiage you would like. He's willing to do that. He's going to be signing a lot of books. To get it, you send thirty-five dollars to Post Office Box six seven two eight sixty seven twenty eight Lake Worth, that's two words. Lake, as in that which holds all that water, and Worth, as in Fort Worth, Texas, but not Texas. So Lake Worth, Florida. Zip code three three four six one. Let me get that to you again. I know a lot of you are rushing for pens. This will be a priceless opportunity and probably a one one one time chance to get an autographed copy like this. The Way of the Explorer. It is thirty five dollars. It will be less in the stores, but of course you will not have a personally autographed version, and that's something to have as a keepsake. Post office box six seven two eight, Lake Worth, Florida, three three four, six, one, and I would like to thank you all for participating. If you would like to either speak with Dr. Mitchell or you're welcome to send a fax with a question. Let me give you my fax number. Here in Nevada, it is area code seven zero two seven two seven eight four nine nine. Now I ask that you hold it to three pages, please. No more than that. I prefer one page if you can do that. A faxed question at area code seven zero two seven two seven eight four nine nine. And so there you have it. An evening with somebody who's been to the moon, it's always been a dream of mine to be able to ask these kinds of questions to somebody who's done something that I, Dr. Mitchell said I may, but I suspect I may not ever get to the moon. In fact, that is a good question, I suppose, when we come back here in a moment, to ask whether any of us may have an opportunity to go. You never know. I never thought that I would get to fly at Mach two plus, but I did. I got to go to Paris in the Concorde, so who knows? Maybe an opportunity will present itself and I will get to go to the moon yet. Just that I'm not betting on it. So when we've got somebody here who's actually been, it is indeed a priceless opportunity. More of it coming up in a moment from the high desert. You're listening to the American CBC Radio Network. I'm Art Bell. Don't move.
 
 [03:00:51] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
@@ -2342,7 +2342,7 @@ Well, the way I explain it in my book, and I go into this also, that you tie it 
 Yes, it is.
 
 [03:09:34] Edgar Mitchell:  
-But that seems to be the best description. In that it is, it is simply a transformation of the viewpoint of information that exists, and information apparently exists everywhere simultaneously.
+But that seems to be the best description. In that it is simply a transformation of the viewpoint of information that exists, and information apparently exists everywhere simultaneously.
 
 [03:09:50] Art Bell:  
 I had the honor of interviewing Dr. Monroe before he died, and I found his information to be absolutely captivating? Are you? Do you believe that I, or that any, or that a human being sufficiently trained and disciplined, could take roughly the same trip you took without all the expense?
@@ -2378,7 +2378,7 @@ And they were present here on Earth. But what they did was give us clues as to h
 What is the best theory about how the Moon was formed? Was it from Earth? There are people who feel it was early on from Earth.
 
 [03:12:20] Edgar Mitchell:  
-I will, I will, going to have to beg off a little bit. I haven't read the most recent literature, but they were formed at about the same time, early in the process, and apparently from the same giant mix. And but were, I'm maybe a little tentative here. I I believe that they have had a long, long history of separate as being independent entities, but they have been may have been in conjunction at one time. There's one theory, and I'm a little confused here because I haven't studied it in quite a number of years, there was one theory that the great part of the Pacific Ocean is a place where, like Siamese twins, they were separated at one point. Indeed, I'm not sure whether that theory is held up or not. But and I'll have to beg off without reading the the more most recent literature.
+I will, I will, going to have to beg off a little bit. I haven't read the most recent literature, but they were formed at about the same time, early in the process, and apparently from the same giant mix. And but were, I'm maybe a little tentative here. I believe that they have had a long, long history of separate as being independent entities, but they have been may have been in conjunction at one time. There's one theory, and I'm a little confused here because I haven't studied it in quite a number of years, there was one theory that the great part of the Pacific Ocean is a place where, like Siamese twins, they were separated at one point. Indeed, I'm not sure whether that theory is held up or not. But and I'll have to beg off without reading the the more most recent literature.
 
 [03:13:16] Art Bell:  
 All right, dear Art, please ask Dr. Mitchell about crop circles. What's his opinion? That's something I know you know, Linda Moulton Howe. As a matter of fact, I think she interviewed you for this coming Dreamland this Sunday. What do you think about these crop circles? They are odd. Any theories?
@@ -2432,7 +2432,7 @@ Well? That was because on Apollo 13, Ken Mattingly was exposed to Charlie Duke's
 Oh, that's right.
 
 [03:17:42] Edgar Mitchell:  
-And got bumped from the flight because of it. Which, as it turned out, Ken helped get them back. So, as Jim Lovell says, they were blessings come in disguises. But we were we were pre-flight quarantined to prevent disease from getting into space, and we were post-flight quarantined to keep space disease from getting here. It turns out there wasn't any.
+And got bumped from the flight because of it. Which, as it turned out, Ken helped get them back. So, as Jim Lovell says, they were blessings come in disguises. But we were pre-flight quarantined to prevent disease from getting into space, and we were post-flight quarantined to keep space disease from getting here. It turns out there wasn't any.
 
 [03:18:04] Art Bell:  
 Obviously, since you were slated for 14, when the problems occurred, 13, I'm sure to have your attention.
@@ -2550,7 +2550,7 @@ Hi, Doctor. My one. A little earlier we talked about whether I would ever have a
 That's a problem.
 
 [03:29:47] Art Bell:  
-Uh huh. And and and you flew at Mach.
+Uh huh. And you flew at Mach.
 
 [03:29:52] Edgar Mitchell:  
 I forgot how to convert it, but it's let me just figure for a minute.

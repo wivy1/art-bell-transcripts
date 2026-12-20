@@ -265,7 +265,7 @@ Fourteen thousand feet. Wow. Well, then it's no wonder that nobody has seen this
 There's a lot of things, if I can put it that way, that are right around the corner in the mountains, but you don't go there because there's not a road that goes there, or it's just too hard to transverse, or they have signs that say "Do not trespass." This is public park, but you can't come here. Or you can go into the canyons in Sedona and see things that people don't even know are there, and you can get lost in the labyrinth of canyons.
 
 [00:38:51] Art Bell:  
-When you wrote me that email, Robert, you seemed to feel as though there was at least a chance you might not come
+When you wrote me that email, Robert, you seemed to feel as though there was at least a chance you might not come back. Is that accurate?
 
 [00:39:01] Robert Ghost Wolf:  
 I felt that. Right now, to be frank, I'm being watched. I went in to discover not only an ancient city, but what could be a UFO base. Because I was interested in where do these ships come from and where do they go. We have a lot of stories about ships that come from the inner Earth, and we know that there are openings. We know that they come out from there.
@@ -517,10 +517,10 @@ Not reptilians, but dragons. The dragons of old. The kinds of things that we see
 Right.
 
 [00:59:38] Robert Ghost Wolf:  
-They're dragons. They come from that era. They come from that mythology. They come from those stories. You know. And again, my term for mythology is my story, rather than history, which is his story. And they always protect. They always guard. They guard places where supernatural things occur, where things happen on another level of consciousness that cannot necessarily be comprehended by the everyday layman, the everyday ordinary human being, unless they were trained at certain levels of understanding. And they're always around ancient temples. They're always around ancient sites. This got carried over into France and the Gothic buildings, where you had gargoyles. Notre Dame has gargoyles and griffins, which basically are the same all over the architecture, and they're used to put away the dark, to move away the dark. Find us. We call the griffin, the one of the two that I have photographed that I'm showing as the guardians, which meant to me that obviously there was something big
+They're dragons. They come from that era. They come from that mythology. They come from those stories. You know. And again, my term for mythology is my story, rather than history, which is his story. And they always protect. They always guard. They guard places where supernatural things occur, where things happen on another level of consciousness that cannot necessarily be comprehended by the everyday layman, the everyday ordinary human being, unless they were trained at certain levels of understanding. And they're always around ancient temples. They're always around ancient sites. This got carried over into France and the Gothic buildings, where you had gargoyles. Notre Dame has gargoyles and griffins, which basically are the same all over the architecture, and they're used to put away the dark, to move away the dark. Find us. We call the griffin, the one of the two that I have photographed that I'm showing as the guardians, which meant to me that obviously there was something big going on in here.
 
 [01:00:45] Art Bell:  
-No, obviously.
+Obviously.
 
 [01:00:46] Robert Ghost Wolf:  
 So, we're crawling through the rocks, having fun, slipping and sliding, bringing a camera crew with us. At one point, we realized it was ridiculous to bring all the equipment up because there was no way we could carry it. We brought video cams and everything, but you couldn't get up there with them. Huh? So, next time we'll have to bring people to carry them, I guess. As we move down, this is where I found what I felt. If I had only come to find this, it would have been worth the whole trip. And what I'm looking at as I'm getting in front of the Griffin and climbing up the hill, and right before me is a

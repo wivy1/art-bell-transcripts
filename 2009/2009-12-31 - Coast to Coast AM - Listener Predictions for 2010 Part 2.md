@@ -618,7 +618,7 @@ No, I haven't.
 I haven't either. But you see it coming. In other words, you see perhaps a variant of the H1N1 or something brand new, huh?
 
 [00:43:58] Caller 13 (Judy):  
-It could be brand new, but now that it's been found in turkeys, since it's circulating through birds now, I am concerned, and I also find it rather disquieting that there's been very little news of the seasonal flu this year. Where there isn't, what's going on there?
+It could be brand new, but now that it's been found in turkeys, since it's circulating through birds now, I am concerned, and I also find it rather disquieting that there's been very little news of the seasonal flu this year. Where is it? What's going on there?
 
 [00:44:16] Art Bell:  
 Quite right. The whole thing is somewhat suspect, frankly. Anyway, okay, it's prediction number 68, and I hope you're all wrong.

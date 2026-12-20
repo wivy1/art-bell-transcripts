@@ -1639,22 +1639,22 @@ Yes.
 Dying, and he says, and I'm like, oh, upset because I'm not there to help, or I feel like I should be doing something, and of course, I can't get away because we're in the middle of this film thing, and he says, it's okay, honey. Everything's going to be all right. He goes, don't trust the aliens. This is my dad, you know, like Mr. Straight, and I'm like, okay, Dad, I know. I never have trusted him, you know. And I, my first sighting of a weird flying saucer type thing, I guess, was when I was 14 in Alaska. You know, that happened. I've seen other things. I've seen interdimensional beings. I've seen winged demons. I've seen all kinds of weird stuff. But I can tell you one thing: Zeph is a healer, and I knew that when I first met him. And now, more and more, I'm seeing that come to pass with a lot of people being blessed by what he does. He could read the phone book to somebody, and you know something will happen.
 
 [02:15:24] Art Bell:  
-All right, listen. I want to thank you for coming on the phone. Go ahead and hand.
+All right, listen. I want to thank you for coming on the phone. Go ahead and hand it—
 
 [02:15:27] Caller 12 (Trish):  
 Well, it's great to talk to you, Art.
 
 [02:15:29] Art Bell:  
-Good to talk to you. And go ahead and hand it back to your husband and thank you for coming on. So thank you,
+Good to talk to you. And go ahead and hand it back to your husband and thank you for coming on.
 
 [02:15:33] Caller 12 (Trish):  
-And God bless you.
+Thank you, and God bless you.
 
 [02:15:35] Art Bell:  
 You as well. All right, back now to Zeph.
 
 [02:15:38] Zeph Daniel:  
-Yes, Art, I'm back.
+Yes, all right. I'm back.
 
 [02:15:40] Art Bell:  
 Okay. Well, that that was interesting, certainly to hear. And now you know you're going to leave me the way John Lear did. Now even more in doubt about all this for the rest of my life, and then I don't know what.

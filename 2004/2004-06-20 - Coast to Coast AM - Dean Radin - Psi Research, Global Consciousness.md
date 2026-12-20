@@ -712,13 +712,16 @@ After my little speech, both of my new acquaintances adopted scowls for differen
 
 I sighed, realizing that I had just made a mistake. From past experience, I knew it would take about six hours of discussion about science, history, psychology, and physics just to reach the starting ground of educated opinion. I wanted to explain to Harry and Shirley that what many people think they know about psychic phenomena ain't necessarily so. I wanted to describe how scientists had essentially proven that psi exists using the same well-accepted experimental methods familiar to scientists in many disciplines. I also wanted to explain why hardly anyone knew this yet, but no one likes a lecture. So instead, I wished I just had a book that I could hand to them that would explain all of this for me. This is that book.
 
-And that book is called The Conscious Universe. Its author, Dean Radin. In a moment. So Dean, welcome back to the program.
+And that book is called The Conscious Universe. Its author, Dean Radin. In a moment.
+
+[00:50:56] Art Bell:  
+So, Dean, welcome back to the program.
 
 [00:51:00] Dean Radin:  
 Thanks very much, Art.
 
 [00:51:01] Art Bell:  
-Do you carry a, now that it's published, do you carry a copy of this book around just in case you get on a train and run into a couple like that now?
+Do you carry—now that it's published, do you carry a copy of this book around just in case you get on a train and run into a couple like that now?
 
 [00:51:09] Dean Radin:  
 I don't. But after listening to you read the preface, I think what I should do is have you read the entire book, and then I'll have an audio version that I can give to people.

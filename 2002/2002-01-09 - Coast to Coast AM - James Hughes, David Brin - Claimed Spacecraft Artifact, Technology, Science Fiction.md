@@ -59,7 +59,7 @@ No.
 I I think it'd be kind of cool. I guess the first few times it is, and then after that it kind of wears on you.
 
 [00:07:55] James Hughes:  
-Yeah. Well, when I say near it, and and and how much disturbance it is, it's not it's not much disturbance at my distance. But if you were over there, next to it, then you'd probably be breaking your windows.
+Yeah. Well, when I say near it, and how much disturbance it is, it's not it's not much disturbance at my distance. But if you were over there, next to it, then you'd probably be breaking your windows.
 
 [00:08:10] Art Bell:  
 Uh huh. Okay. Well, listen. Anyway, the reason I've got you here is because you you placed this ad in Florida today, right?
@@ -259,10 +259,10 @@ Oh, it morphs. You said?
 Well, I mean, you said you got two reports of it being. Listen, hold on. We're at a break point. I've really got to get this straightened out in my own mind. How are you this morning, James Hughes? Is here? He wants nine million bucks. You absolutely know God is smiling on you, and He brings you people like James Hughes, who put an ad in Florida Today for anybody who wants to save America's greatness for nine million dollars, because he's got a piece. He's got the secret. It may be the secret of anti-gravity, and that that would easily, easily be worth nine million dollars, probably nine billion dollars actually. So on the one hand, sounds like a lot of money. Definitely nothing you could do this payday, right? But the other hand, if it really was or is anti-gravity, nine million dollars would be a great bargain. More in a moment. Oh, the Internal Revenue Service-they'll be interested in James if he gets his nine million. James, welcome back. You're back on the air again. Hi. Hi. Okay. So, by the way, somebody writes to me. Mark in Phoenix sends me on the computer. Art, pure antimony is very rare on Earth. It must be extracted from an ore. So, antimony would be very rare, huh?
 
 [00:19:52] James Hughes:  
-Well, I really don't know how rare it is. We were we were studying it, studying some of its properties, but the the commonality of it, the percentage of it, I'm not, I don't know.
+Well, I really don't know how rare it is. We were studying it, studying some of its properties, but the the commonality of it, the percentage of it, I'm not, I don't know.
 
 [00:20:04] Art Bell:  
-So was there any? I don't know how much testing they did, but they can actually do all kinds of interesting tests and see if there's any sort of not just radiation, radiation coming from it, but whether it's got offworldly counts in it, I can't exactly remember what it is. But they they they can actually determine if something comes from Earth or elsewhere.
+So was there any? I don't know how much testing they did, but they can actually do all kinds of interesting tests and see if there's any sort of not just radiation, radiation coming from it, but whether it's got offworldly counts in it, I can't exactly remember what it is. But they can actually determine if something comes from Earth or elsewhere.
 
 [00:20:29] James Hughes:  
 Oh.
@@ -1365,7 +1365,7 @@ Are we within thinking distance of uplifting an animal to the like a dolphin, fo
 Well, it's fascinating. We are building. We can't do it now. We can't even design the process.
 
 [01:18:36] Art Bell:  
-Why no? But but but is it? It's thinkable.
+Why no? But is it? It's thinkable.
 
 [01:18:39] David Brin:  
 It is definitely thinkable. And some of my friends who are engaged in dolphin research, they say something very interesting.
@@ -1955,7 +1955,7 @@ You want it to be a huge success as a movie. You want it to be make a lot of mon
 Which one was that?
 
 [01:56:58] David Brin:  
-It was the most important one. It was the only one that really mattered. Costner's movie is a great, big, somewhat dumb, somewhat lobotomized, but but but truly faithful version of the book. In that it it had the heart. It had the basic message that we're in it together, that we should love our civilization and give it a little loyalty. The interesting thing is that the critics all slammed the Postman for its patriotism four years ago when it came out, and for the ludicrous notion that postal workers would be a symbol of courage against in a post-bio terror world. Which you know he was just four years early.
+It was the most important one. It was the only one that really mattered. Costner's movie is a great, big, somewhat dumb, somewhat lobotomized, but truly faithful version of the book. In that it it had the heart. It had the basic message that we're in it together, that we should love our civilization and give it a little loyalty. The interesting thing is that the critics all slammed the Postman for its patriotism four years ago when it came out, and for the ludicrous notion that postal workers would be a symbol of courage against in a post-bio terror world. Which you know he was just four years early.
 
 [01:57:44] Art Bell:  
 Yeah.

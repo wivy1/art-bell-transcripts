@@ -795,10 +795,10 @@ LaGuardia. LaGuardia. Interesting. What do you need an airport for? All right, s
 Well, that's what that's what I call it because I remember a sensation, but it was almost you know instantaneous. There was there actually was a sense.
 
 [01:08:36] Art Bell:  
-What what kind of sense? Now sensations can be described. I I once had the honor of being able to fly faster than the speed of sound between the United States and Paris, France. And as you pass the speed of sound, Robert, there is a kind of a all I can I can describe it this way: your body feels like it goes forward a little and then and then back, you know, like there's acceleration. So you go forward a little bit, which is sort of like dipping through the barrier, and then back again with the acceleration. It's kind of a weird, little subtle feeling, but that's what it feels like when you break the sound barrier. When when you teleported, is there any similar feeling you can describe?
+What what kind of sense? Now sensations can be described. I I once had the honor of being able to fly faster than the speed of sound between the United States and Paris, France. And as you pass the speed of sound, Robert, there is a kind of a all I can I can describe it this way: your body feels like it goes forward a little and then back, you know, like there's acceleration. So you go forward a little bit, which is sort of like dipping through the barrier, and then back again with the acceleration. It's kind of a weird, little subtle feeling, but that's what it feels like when you break the sound barrier. When when you teleported, is there any similar feeling you can describe?
 
 [01:09:22] Robert D. Miles:  
-Well, it felt like a rush, you know. It just felt like I was I was just propelled, but it's so instantaneous. It was awesome.
+Well, it felt like a rush, you know. It just felt like I was just propelled, but it's so instantaneous. It was awesome.
 
 [01:09:35] Art Bell:  
 I know it's really hard to find words for this kind of thing, but but a kind of a rush, as in, did you did you have a sensation of speed?
@@ -1179,7 +1179,7 @@ They were like just moving.
 So then it may two to three minutes of of what you consider to be our time, linear time. A lot could have happened in that two to three minutes.
 
 [01:22:55] Robert D. Miles:  
-Absolutely, I think there's an experiential difference in time. There's there's a there's some kind of a time dilation or or warp. You know, I don't want to use the word warp, but I don't I don't know what else to use. It's definitely a compressed. There's a whole change in time thing that that we can talk about. We talk about how long the experience actually took.
+Absolutely, I think there's an experiential difference in time. There's there's a there's some kind of a time dilation or or warp. You know, I don't want to use the word warp, but I don't know what else to use. It's definitely a compressed. There's a whole change in time thing that that we can talk about. We talk about how long the experience actually took.
 
 [01:23:22] Art Bell:  
 Right. What do do you know what the digital displays were indicating? Were they a measure of time, distance, speed? Do you have any idea at all what they meant?
@@ -1500,7 +1500,7 @@ Why? Why did he change his mind?
 Well, the reason he changed his mind is that he himself was one of those leaders, and as he developed an awareness, which is one of the things that happens through the process that the federation uses, they're able to not only allow the individual access to their past life memories, but also to be able to deal with the transmigration and transformation of matter, energy, and are able to allow the individual to become more and more capable, powerful, and aware. Exias had implanted the concept of the Safe Space Project and the concept of helping the planet into Varce, and nurtured that over many, many thousands of years and lifetimes.
 
 [01:44:37] Art Bell:  
-You're, but but but are you suggesting we are all and all populations are controlled?
+You're, but are you suggesting we are all and all populations are controlled?
 
 [01:44:46] Robert D. Miles:  
 You're, I sure am, Art, and I'm and I'm saying that so many people out there are engaged in war, poverty, disease, starvation, and battling against one another with opposite goals.
@@ -1806,7 +1806,7 @@ The worst,
 The worst, but they can also prepare for the better. I mean, what people out there have a feeling that there's more to to being on this planet, art, And to being a part of something greater, there's like a resonant chord that reverberates when we're told truth, and when we're given hope, and we're given the opportunity to employ our skills and our worth to be to do something that's valuable. And throughout the world, people know that this is not the way it's supposed to be. There's got to be answers, not just problems. You know, we we just can't continue as a civilization to rehash the same old problems over and over. There are answers, and the answers are out there.
 
 [02:07:26] Art Bell:  
-Well, maybe, Maybe you have not you have not yet convinced me that you have the answers. You you you sort of like a politician, Robert, who I don't know has it's like you know the promises, a chicken in every basket, and it sounds so good. The world will get together and we'll all live together and make you know food that is grown in just the right way and eat right and do all the rest of this sort of stuff. But I don't know. I just don't know. We'll be back.
+Well, maybe, Maybe you have not you have not yet convinced me that you have the answers. You sort of like a politician, Robert, who I don't know has it's like you know the promises, a chicken in every basket, and it sounds so good. The world will get together and we'll all live together and make you know food that is grown in just the right way and eat right and do all the rest of this sort of stuff. But I don't know. I just don't know. We'll be back.
 
 [02:08:14] Unknown Speaker 1:  
 Find
@@ -1961,7 +1961,7 @@ All right. Yeah, I'll give you. I'll give you this. I'll give you this, Robert. 
 Yeah, and I and I invite your listeners to you know do some research that's being done you know like by Hal Puthoff and by other individuals on on the the power of this monoatomic gold and and the fact that it's been used in ancient civilizations down since recorded time, and we as individuals you know have a requirement for gold within our system to be able to help make, if you would, the the vibrational leap into some of these other dimensions, and and a lot of this information I think will be forthcoming in the future because science is working on it now. The quantum physicists are dealing with it, you know, on a on a day to day basis, and they're discovering that it has amazing properties.
 
 [02:18:32] Art Bell:  
-Well, again, Robert, at the beginning of the program, I spent a lot of time on you because I knew what you were going to say was going to go pretty far out on a limb, and you know, to go that far out on a little limb, you got to be sure you got a big limb behind you, and so you had a pretty straight-on early life, nothing crazy, nothing whack. But this thing is so far out of left field to happen to you, or to anybody, for that matter. I just I felt like I had to establish that that that base before you went off, and and even with having done that, it's still pretty out there. But you think you met the people that Zecharia Sitchin has always talked about?
+Well, again, Robert, at the beginning of the program, I spent a lot of time on you because I knew what you were going to say was going to go pretty far out on a limb, and you know, to go that far out on a little limb, you got to be sure you got a big limb behind you, and so you had a pretty straight-on early life, nothing crazy, nothing whack. But this thing is so far out of left field to happen to you, or to anybody, for that matter. I just I felt like I had to establish that base before you went off, and and even with having done that, it's still pretty out there. But you think you met the people that Zecharia Sitchin has always talked about?
 
 [02:19:16] Robert D. Miles:  
 Well, I think that I didn't meet the Anunnaki or the Nibirians, or as he describes them, but I I the Federation predated, and predates that that civilization, but certainly their desire for gold and the tribute that is paid to them and paid by all interstellar civilizations is gold is a very valuable ingredient. And I think that we're going to see a lot more about that in the future.
@@ -2189,7 +2189,7 @@ Into a state of of awe.
 All right.
 
 [02:35:56] Robert D. Miles:  
-And you know, I was I was ready to listen.
+And you know, I was ready to listen.
 
 [02:35:58] Art Bell:  
 All right. Oh yeah, I clearly have that. Okay, good enough. Good answer. East of the Rockies, you're on the air with Robert. Hello.

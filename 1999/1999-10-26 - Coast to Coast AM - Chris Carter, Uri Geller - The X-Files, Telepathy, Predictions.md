@@ -31,7 +31,7 @@ So when you say political, you mean within the network, the politics within the 
 No, it's really internal. Internal.
 
 [00:06:26] Art Bell:  
-I guess Friday nights we're having a rough time of it anyway, aren't they?
+I guess Friday nights were having a rough time of it anyway, weren't they?
 
 [00:06:29] Chris Carter:  
 Yeah, it's a tough night of television. Even though that's where the X-Files started originally and built an audience, but it's a tough night because people the number of viewers is is low. So even if you are a winner on Friday nights, you wind up in the big tally, somewhere in the middle of the pack, even with winning scores. So it's a tough night of television. It can be a great night of television, but you really, really have to work to build an audience there.
@@ -154,7 +154,10 @@ And well, we weren't even on the air then, so they didn't know I was just some y
 Well, they're not so obvious in the way they work, Chris. They're not so obvious. It can be in a lot more subtle ways. I mean, Harsh Realm is gone, but and we talk about a lot of things about why we think it might be gone, but maybe we don't truly know.
 
 [00:17:17] Chris Carter:  
-I hope you're right, Art. You know, you sound a lot like Lance Henriksen. You've got that quality to your voice, a little bit of that quality to your voice.
+I hope you're right, Art.
+
+[00:17:22] Art Bell:  
+You know, you sound a lot like Lance Henriksen. You've got that quality to your voice, a little bit of that quality to your voice.
 
 [00:17:31] Art Bell:  
 He was perfect in that part, wasn't he?
@@ -262,7 +265,7 @@ Yeah, I haven't.
 That's interesting.
 
 [00:27:37] Chris Carter:  
-I mean, I've heard of the people believe that sunspots, which are the same thing, but not the degree you're talking about, profound effect on weather and on global, even earthquakes.
+I mean, I've heard of the people who believe that sunspots, which are the same thing, but not the degree you're talking about, have a profound effect on weather and on global, even earthquakes.
 
 [00:27:52] Art Bell:  
 Even earthquakes. So, are you where are you going to take the show? I mean, the Millennium now is racing at us. We're almost here. We are almost at November and December, and that's it.
@@ -370,7 +373,7 @@ I'm lucky that I've found something that makes me happy. Mostly.
 So, so you're in search of it. In other words, you would be if suddenly the light bulb went off in the middle of the night for you, yeah, you wouldn't hesitate to begin development.
 
 [00:35:22] Chris Carter:  
-No, I mean I'm a hard worker, so I'm if I see something that is helps gives me the continues to generate story ideas. Like the X-Files is a perfect example. I mean the show could go on indefinitely, really, because it just there's so many things to explore and stories to tell. If I find another idea like that, I get very excited about it because it's almost like the original idea begins to work for you and allows you it creates the resources where it does.
+No, I mean I'm a hard worker, so if I see something that gives me the, you know, continues to generate story ideas. Like the X-Files is a perfect example. I mean the show could go on indefinitely, really, because it just there's so many things to explore and stories to tell. If I find another idea like that, I get very excited about it because it's almost like the original idea begins to work for you and allows you it creates the resources where it does.
 
 [00:35:58] Art Bell:  
 Well, the Chinese have a curse about interesting times, and a lot of people suggest that at the millennium, why programs like mine and programs like yours may suffer. I think not. I think that the times are going to get really, really interesting going into 2000 and beyond.

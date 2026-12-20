@@ -586,7 +586,13 @@ Do you really believe, though, that if it have you seen you know there's a movie
 I have not, and I need to look at it. I haven't seen it. I think if we can keep the power grid up, there's hope. I think if the grid goes down, we have a serious problem. Just simply, because our society is addicted to electricity, and we've had electricity as long as anyone alive now can remember, and we don't know what it's like to live without it.
 
 [00:37:05] Art Bell:  
-Well, I have advised people, Lia, to go to their breaker panels in their home, and turn the main breaker off, and then spend about an hour walking through their house, preferably at night, and they'll get an idea of what it's going to be like.
+Well, I have advised people, Lia, to go to their breaker panels in their home, and turn the main breaker off.
+
+[00:37:13] Lia Marie Danks:  
+Right.
+
+[00:37:14] Art Bell:  
+And then spend about an hour walking through their house, preferably at night, and they'll get an idea of what it's going to be like.
 
 [00:37:21] Lia Marie Danks:  
 And I advise them to do it for a weekend.

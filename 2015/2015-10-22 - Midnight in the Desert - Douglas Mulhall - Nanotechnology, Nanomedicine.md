@@ -191,7 +191,7 @@ That's astounding. 30% of the total energy.
 Yeah, and it's important because when we talked earlier about skeptics about technology, all the skeptics were saying, "Never possible. Going to be too expensive. Yada yada yada." And here we are. It's happening ahead of time. It's realistic to the extent where some people are complaining that Germany is exporting too much of its renewable energy across the borders and competing against fossil fuel energy in surrounding countries. Can you imagine?
 
 [00:29:09] Art Bell:  
-I'm afraid I can't actually. All right, let's go back to Cuba now. Meningitis. Where you started to lose me was meningitis. I guess when it infects you, has these nanoparticles that you were describing. Is that right?
+I'm afraid I can, actually. All right, let's go back to Cuba now. Meningitis. Where you started to lose me was meningitis. I guess when it infects you, has these nanoparticles that you were describing. Is that right?
 
 [00:29:27] Douglas Mulhall:  
 Yeah, that's correct. And to be clear, this was the big discovery of those years. Every cell, almost every cell in your body, releases these nanoparticles, and they were originally thought just to be garbage delivery packets that just basically reject things from cells, and that was because of our limitation in technology. We didn't really understand, and we were not able to show with protein technology what they were. Today, we now know that they are specifically programmed in health and in sickness to do hundreds of different things that larger cells are too big to do themselves.

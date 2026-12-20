@@ -178,7 +178,7 @@ It's a means of disposal.
 And why disposal? Huh. And why is this not common knowledge?
 
 [00:12:30] Ann N. Martin:  
-I don't know. I have when I started this, I was I was absolutely shocked. I I didn't know this was the thing. Consumers don't know, and it was a matter of I think the problem has been that it is extremely time-consuming to find out any information from government officials. Well, even our vet clinics here, the vets were unaware of what was happening.
+I don't know. I have when I started this, I was absolutely shocked. I I didn't know this was the thing. Consumers don't know, and it was a matter of I think the problem has been that it is extremely time-consuming to find out any information from government officials. Well, even our vet clinics here, the vets were unaware of what was happening.
 
 [00:12:58] Art Bell:  
 All right. Now, this is the one area of this whole topic that I covered with you earlier because I couldn't believe it. Now, naturally, I don't want to get sued, so we're not going to mention. No, no. We're not going to mention any manufacturers. However, the fact of the matter is, you told me the manufacturers of pet food really don't know what the rendering plants are sending them, do they?
@@ -295,7 +295,7 @@ I'm sure there is, Ann.
 And and that seems to be. a lot of this. Is where there's money, it's going to be made. Our pets, our pets, a lot of them from here in London were traveling further when they were dead than when they were alive.
 
 [00:19:04] Art Bell:  
-I'm never, I, I, I never cease to be amazed at what the reality is versus what I imagine we can do in, in evil. And hold on, we're at the bottom of the hour, and we'll be back. So I warned you. I warned you. If you want to know the truth, keep listening. If you can't handle it, you know where the dial is.
+I never cease to be amazed at what the reality is versus what I imagine we can do in, in evil. And hold on, we're at the bottom of the hour, and we'll be back. So I warned you. I warned you. If you want to know the truth, keep listening. If you can't handle it, you know where the dial is.
 
 [00:21:02] Art Bell:  
 I warn you, the material we're covering right now is not easy intellectually or emotionally to digest, pun intended. If you can't handle this kind of information, and/or if you have children around, I suggest you get them out and either listen yourself, or if you're in their category, go elsewhere. I'm serious. My guest is Ann Martin, and she wrote a book called "Food Pets Die For," in the literal sense. We'll get back to her in a moment. All right, back now to Ann Martin in London, Ontario, and what you know. I was thinking during the break. I mean, this is so horrible. I was thinking during the break. What about dogs, for example, that have rabies?
@@ -403,7 +403,7 @@ And I mean, as I say, I'm not saying anything against the vets because knowing w
 Now, how many have you gone to vets, and have you said, "Look, here's what I know, here's what I can prove"? Did you know it was going on?
 
 [00:29:59] Ann N. Martin:  
-Right, I have done that, and and and just by the vets here in London, they didn't know what was going on. When they found out, they immediately canceled their contracts with this company. All the vets in London and the surrounding area are now using the Humane Society, where they are incinerated.
+Right, I have done that, and just by the vets here in London, they didn't know what was going on. When they found out, they immediately canceled their contracts with this company. All the vets in London and the surrounding area are now using the Humane Society, where they are incinerated.
 
 [00:30:22] Art Bell:  
 God, you know you're going to step on some really big money toes here.
@@ -574,7 +574,7 @@ Well, Ann, you better get more than information. You better get protection.
 No, I I don't know. I've never been that concerned about it.
 
 [00:40:14] Art Bell:  
-Well, people that have tampered with billion-dollar businesses, Ann. I I I hope I hope you'll be safe. Listen, I would like you to stick around because I want the audience to be able to respond to you. All right.
+Well, people that have tampered with billion-dollar businesses, Ann. I hope I hope you'll be safe. Listen, I would like you to stick around because I want the audience to be able to respond to you. All right.
 
 [00:40:28] Ann N. Martin:  
 Sure.
@@ -616,7 +616,7 @@ And then from the Summer '96 Earth Island Journal, the rendering plant a floor i
 No, no.
 
 [00:45:56] Art Bell:  
-That probably well, I don't I don't want to say that. I want to ask you: Would you say that the majority of pet food producers are using this product?
+That probably well, I don't want to say that. I want to ask you: Would you say that the majority of pet food producers are using this product?
 
 [00:46:07] Ann N. Martin:  
 Well, let's put it this way: There isn't one pet food that I have come across that I would feed my dog or cat.
@@ -1623,7 +1623,7 @@ Yes.
 Are you familiar with the name David Adair?
 
 [01:50:30] Art Bell:  
-David Adair. Yeah. The the the guy who puts out oil fires is it that Adair?
+David Adair. Yeah. The guy who puts out oil fires is it that Adair?
 
 [01:50:36] Caller 14 (Don):  
 That's a different Adair. No, David Adair is a rocket scientist.
@@ -1891,7 +1891,7 @@ So, so it's not so serious.
 Okay.
 
 [02:00:27] Art Bell:  
-And and and you can imagine for the people on the East Coast and the other time zones, it makes a gigantic difference.
+And you can imagine for the people on the East Coast and the other time zones, it makes a gigantic difference.
 
 [02:00:34] Caller 18 (Alex):  
 Yeah. By the way, Art, I just wanted to tell you that my brother and I we both listen to you and we just love your program. We love it when Richard Hoagland comes on, and and tonight's tonight's show totally sick, just completely sick.
@@ -2305,7 +2305,7 @@ I don't believe that's a decision for the doctor. I think that the doctor's duty
 I used to.
 
 [02:28:23] Art Bell:  
-And I can't tell you this second what I would do under those circumstances. I would talk to my wife, and I would ask her how she wanted to proceed. I think I think I'm telling you what I would do.
+And I can't tell you this second what I would do under those circumstances. I would talk to my wife, and I would ask her how she wanted to proceed. I think I'm telling you what I would do.
 
 [02:28:34] Caller 25 (Matthew):  
 I used to. I used to work in delivery room, and in cases like what you're stating, you know, where the baby looks like it's going to take the mother's life, if they can ask the mother, they do. If they can't ask the mother, the doctors that I worked with lots of times would just automatically take the baby's wife. They wouldn't even ask the husband.
@@ -2587,7 +2587,7 @@ I understand. I understand.
 It was part of it was part of their heritage.
 
 [02:39:59] Art Bell:  
-If you get an opportunity, go to a bookstore and and get a book called "Speaker for the Dead." You want to read a good book, and that that that comment with regard to the tree just reminded me of it. Get a book called "Speaker for the Dead" and read it. East of the Rockies, you're on the air. Good morning.
+If you get an opportunity, go to a bookstore and and get a book called "Speaker for the Dead." You want to read a good book, and that comment with regard to the tree just reminded me of it. Get a book called "Speaker for the Dead" and read it. East of the Rockies, you're on the air. Good morning.
 
 [02:40:21] Caller 29 (Chris):  
 Ah, good morning to you too. This is Chris in Seminole, Florida. I have a few things to say.
