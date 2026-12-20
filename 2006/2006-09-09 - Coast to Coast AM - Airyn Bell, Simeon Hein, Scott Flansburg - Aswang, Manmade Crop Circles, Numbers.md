@@ -420,7 +420,7 @@ Yes, yes. And we were - and they were looking at it, and so they were kind enoug
 Well, it's big, and if you can get that photograph off, and you can, the website put it in a you know a good viewer and blow it up.
 
 [00:38:52] Caller 8 (Deborah):  
-We did on the computer. We had a pretty good sized screen, and we did blow it up, and it to where it's where you couldn't tell what it was distorted, and then we brought it back down a bit.
+We did it on the computer. We had a pretty good-sized screen, and we did blow it up to where you couldn't tell what it was, distorted, and then we brought it back down a bit.
 
 [00:39:01] Art Bell:  
 Right.

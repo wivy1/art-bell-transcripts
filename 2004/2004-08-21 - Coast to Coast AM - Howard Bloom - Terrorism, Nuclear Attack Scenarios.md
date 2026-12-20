@@ -13,7 +13,7 @@ Now, let's see. Oh, we have here we have a story sent in by a listener, which is
 
 All right, coming up in a moment, we will do. We'll practice for tomorrow night. How's that? We're going to have open lines tomorrow night, and that means the evil mutant telephones will ring and ring and ring. With well, it's just impossible to tell, and that, of course, is the fun of it. Anything can get through on my lines, and generally will. So once again, I guess I would solicit from all of you any thoughts you may have on what would make a great and special open line situation. So feel free to suggest it. I'm reachable in two major ways: Art Bell at `mindspring.com` and Art Bell at `aol.com`. It's that simple. That's all lowercase: A R T B E L L at mindspring or aol. Either one will reach me one way or the other. What a show! This last episode of Dead Like Me was absolutely fantastic, fantastic! That's on Showtime. If you haven't caught Dead Like Me yet, check it out. It's on Showtime every week. They're in their second season. From the High Desert, I'm Art Bell.
 
-[00:21:15] Ross Mitchell:  
+[00:21:15] Ross Mitchell (recording):  
 Sign up for Streamlink at `www.coasttocoastam.com`, and you can hear tonight's show over and over and over.
 
 [00:23:42] Ross Mitchell:  

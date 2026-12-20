@@ -650,10 +650,10 @@ I have not seen anything that he put down on, you know, a pen of paper on this t
 What happened to the car that held those parts? Sold.
 
 [00:35:57] Jesse Marcel Jr.:  
-Well, you know, we went on a vacation to Yellowstone National Park, and we. This is after well. First of all, we moved from Roswell to Washington D.C. Then we went on a vacation to Yellowstone Park, and coming back to from Yellowstone, we stopped in Cincinnati, Ohio, and got a 1950 Studebaker. Traded the
+Well, you know, we went on a vacation to Yellowstone National Park, and we. This is after well. First of all, we moved from Roswell to Washington D.C. Then we went on a vacation to Yellowstone Park, and coming back to from Yellowstone, we stopped in Cincinnati, Ohio, and got a 1950 Studebaker. Traded the car.
 
-[00:36:17] Art Bell:  
-Car. Traded the car, huh?
+[00:36:18] Art Bell:  
+Traded the car, huh?
 
 [00:36:19] Jesse Marcel Jr.:  
 Traded the car in on a 1950 Studebaker. Because

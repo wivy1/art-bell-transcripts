@@ -802,8 +802,11 @@ Okay. I haven't previewed any of these folks, so we get what we get.
 [00:40:57] Barbara McBeath (recording):  
 But he was by himself when he got that voice. He wasn't in that room.
 
-[00:40:57] EVP recording:  
-Oh. Why can't they shut up?
+[00:41:04] Brendan Cook (recording):  
+Oh.
+
+[00:41:05] EVP recording:  
+Why can't they shut up?
 
 [00:41:07] Art Bell:  
 Oh man. Okay, so that one on all kinds of levels.
@@ -812,13 +815,13 @@ Oh man. Okay, so that one on all kinds of levels.
 Yeah, but okay, so here's a spin on that voice. You hear Barbara talking about one of the investigators who was alone when he got that voice. Yes, nothing to do with the voice we just recorded. It was a previous voice, and it almost makes you wonder if this spirit is refer, or you know, speaking back to Barbara, saying, "Well, why do they keep talking and not us, but the spirits that we're recording?"
 
 [00:41:53] Art Bell:  
-Really? I didn't like it one bit. It sounded like a young person to me.
+Really? I didn't like it one bit. It sounded like a young person to me. Yes?
 
 [00:41:59] Brendan Cook:  
-Yes, a little bit,
+A little bit.
 
 [00:42:00] Art Bell:  
-A little bit. Let's listen.
+A little bit? Let's listen.
 
 [00:42:03] Barbara McBeath (recording):  
 But he was by himself when he got that voice.
@@ -829,8 +832,11 @@ That's Barbara.
 [00:42:09] Barbara McBeath (recording):  
 He wasn't in that room.
 
-[00:42:09] EVP recording:  
-Oh. Why can't they shut up? Why can't they shut up? Why can't they shut up?
+[00:42:11] Brendan Cook (recording):  
+Oh.
+
+[00:42:12] EVP recording:  
+Why can't they shut up? Why can't they shut up? Why can't they shut up?
 
 [00:42:23] Art Bell:  
 Yeah, I think that's a young person.
@@ -877,8 +883,11 @@ All right, we're going to take a brief break. So you two hold it right where you
 [00:43:57] Barbara McBeath (recording):  
 But he was by himself when he got that voice. He wasn't in that room.
 
-[00:43:57] EVP recording:  
-Oh. Why can't they shut up? Why can't they shut up? Why can't they shut up?
+[00:44:04] Brendan Cook (recording):  
+Oh.
+
+[00:44:05] EVP recording:  
+Why can't they shut up? Why can't they shut up? Why can't they shut up?
 
 [00:44:18] Art Bell:  
 They were talking about you. That's what I think. I know you don't want to think that, right?

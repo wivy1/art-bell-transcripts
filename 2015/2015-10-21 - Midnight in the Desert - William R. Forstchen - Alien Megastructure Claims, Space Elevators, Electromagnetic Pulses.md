@@ -997,7 +997,7 @@ Oh, okay.
 [01:30:47] Art Bell:  
 So we got a break. We'll be right back.
 
-[01:31:33] Ross Mitchell:  
+[01:31:33] Ross Mitchell (recording):  
 Midnight in the Desert, exclusively on the Dark Matter Digital Network, with Art Bell. Invite you to call now. 1-952-CALL-ART. That's 1-952-225-5278.
 
 [01:31:46] Art Bell:  

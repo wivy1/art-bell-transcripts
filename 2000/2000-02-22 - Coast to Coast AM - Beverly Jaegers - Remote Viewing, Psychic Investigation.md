@@ -154,13 +154,7 @@ Was coming out of Russia itself, and later two gals wrote a book about that.
 Oh, you mean you mean you wanted to know what the Russians were doing and how they were doing?
 
 [00:08:30] Beverly Jaegers:  
-Yeah, if they were going to teach ordinary people, I wanted to know just what did you have to do, you
-
-[00:08:35] Art Bell:  
-Know?
-
-[00:08:35] Beverly Jaegers:  
-Take off your clothes and dance around a candle, or what? And it turned out not to be bad at all. And after a little while, I got intrigued and tried to learn some of these things myself.
+Yeah, if they were going to teach ordinary people, I wanted to know just what did you have to do, you know? Take off your clothes and dance around a candle, or what? And it turned out not to be bad at all. And after a little while, I got intrigued and tried to learn some of these things myself.
 
 [00:08:48] Art Bell:  
 Suppose it had been that, stripping down naked and dancing around a candle, Beverly, would you have done that?
@@ -622,13 +616,7 @@ Yeah, I mean, you said, did did you say you were a cop once?
 My dad was a police officer. My uncle and my dad were both police detectives. My grandfather was a police detective. My brother was a police officer, and I tried really hard to be one, but my dad wouldn't let me. So I came in through the back door as a private eye.
 
 [00:31:10] Art Bell:  
-Well, I worked with the police as a dispatcher for years. Actually, a year to be specific, one year, and cops are an entirely different breed. And you know,
-
-[00:31:23] Beverly Jaegers:  
-They
-
-[00:31:24] Art Bell:  
-Begin to get really cynical about people.
+Well, I worked with the police as a dispatcher for years. Actually, a year to be specific, one year, and cops are an entirely different breed. And you know, they begin to get really cynical about people.
 
 [00:31:28] Beverly Jaegers:  
 Come

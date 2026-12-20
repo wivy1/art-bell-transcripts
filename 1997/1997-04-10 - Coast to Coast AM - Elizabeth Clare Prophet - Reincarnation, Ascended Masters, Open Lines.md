@@ -215,16 +215,10 @@ Yes,
 Then we don't hear what what the angels are saying to us from inner planes and from the heaven world.
 
 [00:28:06] Art Bell:  
-Well, we have a lot of noise going on in this world of ours today.
-
-[00:28:10] Elizabeth Clare Prophet:  
-You
-
-[00:28:11] Art Bell:  
-You believe there are many planes of existence, etheric, astral, mental, but
+Well, we have a lot of noise going on in this world of ours today. You believe there are many planes of existence, etheric, astral, mental.
 
 [00:28:17] Elizabeth Clare Prophet:  
-Many divisions of those planes according to what people have done in their previous lives.
+But many divisions of those planes according to what people have done in their previous lives.
 
 [00:28:22] Art Bell:  
 So many, many divisions.
@@ -410,13 +404,7 @@ All right, take a good rest. We're at the top of the hour, and we'll be back sho
 My guest is somebody you may never have heard. You probably heard of her, but in all likelihood you've not heard her. This is your chance to do so. She is Elizabeth Clare Prophet. Coming up again in a moment. All right, back now to Elizabeth Clare Prophet. Welcome back. Hi. Hi there, Elizabeth. May I ask you a little bit about the the press? Now, for a long time, you did not do interviews. Now you're going to go back on the circuit again, and I'm wondering how you feel in your life. You have been treated by the press, local in Montana, national. When you have said things, when you have been in the news, how would you rate your treatment by the press?
 
 [00:43:30] Elizabeth Clare Prophet:  
-Oh, I would say it's capricious.
-
-[00:43:32] Art Bell:  
-You
-
-[00:43:32] Elizabeth Clare Prophet:  
-Know, now and then you get a good article, but but you don't always. And depending on popular opinion and how much opinion is going for you or against you, the press will will follow the popular opinion. I've had very good articles in the Wall Street Journal, other international papers, and when when when people are on to you and they feel that you're weak, that you're weak, then they move against you. When they feel that you're strong, then they don't move against you. It's kind of you know, it's kind of an up and down thing. It's like the stock market, as you were saying.
+Oh, I would say it's capricious. You know, now and then you get a good article, but but you don't always. And depending on popular opinion and how much opinion is going for you or against you, the press will will follow the popular opinion. I've had very good articles in the Wall Street Journal, other international papers, and when when when people are on to you and they feel that you're weak, that you're weak, then they move against you. When they feel that you're strong, then they don't move against you. It's kind of you know, it's kind of an up and down thing. It's like the stock market, as you were saying.
 
 [00:44:10] Art Bell:  
 Well, that's right. You had an interview not too long ago with 2020, and I thought they did something of a hatchet job on you. How did you feel about that?

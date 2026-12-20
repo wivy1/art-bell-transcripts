@@ -582,10 +582,10 @@ All right, well that ought to do it. Good luck. I hope you like being on the pho
 Hi.
 
 [01:09:05] Caller 3:  
-Hi, I'm in Baton Rouge, Baton
+Hi, I'm in Baton Rouge.
 
 [01:09:06] Art Bell:  
-Rouge, Louisiana. Yes, sir.
+Baton Rouge, Louisiana. Yes, sir.
 
 [01:09:08] Caller 3:  
 I lived in North Carolina back in the '80s, and there was a, I think, fairly well-known legend or set of stories about lights that danced through the hills and hollows in some part of the Piedmont or the Appalachians. I wonder if you're familiar with that.
@@ -840,10 +840,10 @@ Question for Greg Long. Yes, or not a question. You were talking about ghost lig
 Back in the late fifties, down around Carthage, Joplin, Missouri, they had some ghost lights out in the hinterlands. Even had a little telescope set up. You can put a quarter in and view them. And we had a kid there in high school named Bill Underwood who made that his science project, and he studied them and used very powerful refractive optics and resolved the images of the ghost lights. And it turned out that they were made by headlights on a highway, some miles away.
 
 [01:33:04] Greg Long:  
-Yeah, I'm familiar with that study. The Marfa lights in Texas. People have been looking at those as well, and and are looking at the idea that headlights are actually being observed at some distance and being distorted through haze or or simply distance and are are being resolved with the human eye as balls of light. So there are some explanations for these things.
+Yeah, I'm familiar with that study. The Marfa lights in Texas. People have been looking at those as well, and and are looking at the idea that headlights are actually being observed at some distance and being distorted through haze or or simply distance and are are being resolved with the human eye as balls of light. So there are some explanations for these things. That might not explain everything.
 
 [01:33:26] Unknown Speaker 4:  
-That might not explain everything. Excuse me.
+Excuse me.
 
 [01:33:28] Greg Long:  
 That might not explain everything, but
@@ -942,7 +942,7 @@ Well, my conclusion is after these many years of studying this is that indeed th
 You know, we talk about technological devices, triangles, and spacecraft, and that kind of thing. Yes. Remarkably, my research has uncovered a significant number of photographs of balls of light, not only in this country but in other countries, such as the Hessdalen sightings in Norway in the late 1980s, as an example. There really is a lot of good photographic evidence, so I have to conclude that balls of light, spheres of light, are real, definitely real. I think there's some subcategories in which some of these things are
 
 [01:43:24] Art Bell:  
-Divine. Divine, real for me. Real, you mean?
+Define real for me. Real, you mean?
 
 [01:43:26] Greg Long:  
 Well, you

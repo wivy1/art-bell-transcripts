@@ -203,14 +203,12 @@ Yeah. Well, I mean, let's face it. Nobody owns Alien Invasion and nobody owns UF
 But we're talking Hive here, really.
 
 [00:18:47] Bryce Zabel:  
-Yeah, exactly. I mean, I I'm just willing to be a little more broad-minded about it because I got stung pretty badly at the beginning of the season. It seemed like every critic in the country wanted to imply that somehow X Files had copyrighted UFOs and government conspiracy, and that somehow I was infringing their copyright by doing a show in the same area. And so, my feeling is, you know, just because they made Bonanza didn't mean that they couldn't make another Western, and just because Hill Street existed doesn't mean that you can't have NYPD Blue. So just because there's X Files, certainly didn't mean there couldn't be Dark Skies, and there's probably room for invasion. I didn't happen to think it was intellectually interesting as our show, and I, I didn't find it as interesting. But on the other hand, you know, it's a big, it's a big television dial. There's
+Yeah, exactly. I mean, I I'm just willing to be a little more broad-minded about it because I got stung pretty badly at the beginning of the season. It seemed like every critic in the country wanted to imply that somehow X Files had copyrighted UFOs and government conspiracy, and that somehow I was infringing their copyright by doing a show in the same area. And so, my feeling is, you know, just because they made Bonanza didn't mean that they couldn't make another Western, and just because Hill Street existed doesn't mean that you can't have NYPD Blue. So just because there's X Files, certainly didn't mean there couldn't be Dark Skies, and there's probably room for invasion. I didn't happen to think it was intellectually interesting as our show, and I, I didn't find it as interesting. But on the other hand, you know, it's a big, it's a big television dial. There's lots of room there.
 
 [00:19:41] Art Bell:  
-Lots of room there. Sure. look, we're coming toward the bottom of the hour, but I would love to keep you on for about a half hour and let some of the fans call in. Do you think we could do
+Sure. Look, we're coming toward the bottom of the hour, but I would love to keep you on for about a half hour and let some of the fans call in. Do you think we could do that?
 
 [00:19:49] Bryce Zabel:  
-That?
-
 I would. I always love to talk to the fans because that they keep us honest.
 
 [00:19:53] Art Bell:  

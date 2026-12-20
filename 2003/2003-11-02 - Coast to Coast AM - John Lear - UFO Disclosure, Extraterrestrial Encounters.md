@@ -605,7 +605,7 @@ I don't know either. We might have over you know a lot of control over a great d
 Boy, I'm glad that's not my problem.
 
 [01:21:53] Art Bell:  
-Because at some point the Chinese are going to be looking at things that I guess we don't want them looking at. Or do you suppose that at the very very highest, in other words, you've got to imagine? I guess you firmly believe, don't you, John, that there is a fully operational? What kind of government, John? How does it work? Do you suppose any idea how our elected, in quotes, government, in effect, takes its instruction from?
+Because at some point the Chinese are going to be looking at things that I guess we don't want them looking at. Or do you suppose that at the very very highest, in other words, you've got to imagine? I guess you firmly believe, don't you, John, that there is a fully operational? What kind of government, John? How does it work, do you suppose? Any idea how our elected, in quotes, government, in effect, takes its instruction from?
 
 [01:22:28] John Lear:  
 I don't know, but my favorite story about the secret government is: Remember Dick D'Amato? Do you remember that name?

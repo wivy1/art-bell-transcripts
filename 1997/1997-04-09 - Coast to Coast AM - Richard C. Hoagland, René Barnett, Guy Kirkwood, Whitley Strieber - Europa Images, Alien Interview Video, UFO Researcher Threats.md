@@ -148,13 +148,7 @@ Rocket Pictures in Beverly
 Hills. Pictures. All
 
 [00:12:21] René Barnett:  
-Right. Right, and was able to contact a representative there, and has been in conversations with him over the last several months. The the story was that they were contacted by this gentleman who they didn't take seriously in the beginning, but he called back, I think, a couple of times, and they began to become intrigued by his story, and I guess it had some ring of authenticity to it. They ended up meeting with him, saw the video, and thought it was quite remarkable.
-
-[00:13:01] Art Bell:  
-And
-
-[00:13:02] René Barnett:  
-What they've decided to do is to create a documentary for release on the home video market, which is coming out, I believe, sometime this summer.
+Right. Right, and was able to contact a representative there, and has been in conversations with him over the last several months. The the story was that they were contacted by this gentleman who they didn't take seriously in the beginning, but he called back, I think, a couple of times, and they began to become intrigued by his story, and I guess it had some ring of authenticity to it. They ended up meeting with him, saw the video, and thought it was quite remarkable. And what they've decided to do is to create a documentary for release on the home video market, which is coming out, I believe, sometime this summer.
 
 [00:13:11] Art Bell:  
 How long is the actual footage?

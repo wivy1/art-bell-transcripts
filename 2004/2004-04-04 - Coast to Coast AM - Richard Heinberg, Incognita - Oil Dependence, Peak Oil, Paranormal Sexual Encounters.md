@@ -488,7 +488,7 @@ Richard, how much oil do we have in reserve when everything's full, and we have 
 I don't have that figure.
 
 [00:50:16] Art Bell:  
-Well, I didn't mean in gallons so much, but I mean as it's a month worth, six months worth.
+Well, I didn't mean in gallons so much, but I mean, is it a month's worth? Six months' worth?
 
 [00:50:21] Richard Heinberg:  
 Yeah, it's between one and two months worth.

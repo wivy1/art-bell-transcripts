@@ -544,13 +544,7 @@ It is a primary component. It's a way to measure that. I mean, if you have to ha
 That would that emotion be a benign thing in your well, hopefully
 
 [00:56:29] Charles Ostman:  
-So. But I will submit to you
-
-[00:56:30] Art Bell:  
-That
-
-[00:56:31] Charles Ostman:  
-Yes, there will be some unfriendly ones and some friendly ones. That's the whole point.
+So. But I will submit to you that, yes, there will be some unfriendly ones and some friendly ones. That's the whole point.
 
 [00:56:34] Art Bell:  
 Yeah, let's not forget jealousy, anger,
@@ -1699,13 +1693,7 @@ As spectacular example, yes. And so you would then create a machine, and I'm goi
 Absolutely.
 
 [02:07:02] Art Bell:  
-Find it, eliminate it, automatically as
-
-[02:07:05] Charles Ostman:  
-A
-
-[02:07:05] Art Bell:  
-Robot.
+Find it, eliminate it, automatically as a robot.
 
 [02:07:06] Charles Ostman:  
 And exactly right. And this is one of the low levels, by the way. You want to go up a step from this? I call it the ubiquitous data grid. To me, the scariest thing from the micro moment is the national ID card that also becomes the electronic currency card, into which you have then embedded your entire genetic code, your history of your family, any physiological and or even mental, you know, things that are part of your family history, that the genie gets fed into the matrix of the insurance. Oh well,

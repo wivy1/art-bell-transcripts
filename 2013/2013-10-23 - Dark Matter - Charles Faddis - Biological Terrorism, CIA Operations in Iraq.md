@@ -4,7 +4,7 @@
 **Guest:** Charles Faddis  
 **Topics:** Biological Terrorism, CIA Operations in Iraq  
 
-[00:01:36] Ross Mitchell:  
+[00:01:36] Ross Mitchell (recording):  
 From the high desert and the great American Southwest exclusively on Sirius XM Radio. This is Dark Matter with your host Art Bell. Now here's Art
 
 [00:01:47] Art Bell:  
@@ -802,7 +802,7 @@ Probably, I would agree.
 [02:28:38] Art Bell:  
 Probably, all right. Hold it right there. Here's a pretty good sized break. Relax. Grab a cup of coffee, whatever. My guest is an ex CIA officer, Charles Faddis. Written a new book, and I'm going to go order that book as soon as I get off the air. That's how good I think it's going to be. This is dark matter. Mississippi
 
-[02:31:13] Ross Mitchell:  
+[02:31:13] Ross Mitchell (recording):  
 From the area of 51, this is Dark Matter with Art Bell. To join the show, please call 1855 Real UFO. That's 1855 732 5836.
 
 [02:31:25] Art Bell:  

@@ -1051,13 +1051,13 @@ Ha ha! Alrighty.
 But he was by himself when he got that voice. He wasn't in that room.
 
 [01:26:22] Unknown Speaker 8 (recording):  
-What's the picture?
+Why can't they shut up?
 
 [01:26:27] Art Bell:  
 Ha ha! I heard it.
 
 [01:26:28] Unknown Speaker 8 (recording):  
-What's the picture? What's the picture?
+Why can't they shut up? Why can't they shut up?
 
 [01:26:34] Art Bell:  
 Oh, that one was great. A little, a little attitude there.
@@ -1066,7 +1066,7 @@ Oh, that one was great. A little, a little attitude there.
 But he was by himself when he got that voice. He wasn't in that room.
 
 [01:26:47] Unknown Speaker 8 (recording):  
-What's the picture? What's the picture? What's the picture?
+Why can't they shut up? Why can't they shut up? Why can't they shut up?
 
 [01:26:53] Art Bell:  
 All right, there you got it. My guests are Brendan Cook and Barbara McBeath, two of the five members of the Ghost Investigator Society, the GIS, from the High Desert, middle of the night. I'm Art Bell. Good morning. Stay where you are, and be warned. It's going to get rough.
@@ -1087,7 +1087,7 @@ This piece of bumper music fits in so well with so much of what I do, including 
 But he was by himself when he got that voice. He wasn't in that room.
 
 [01:30:32] Unknown Speaker 8 (recording):  
-What's the witcher? What's the witcher? What's the witcher?
+Why can't they shut up? Why can't they shut up? Why can't they shut up?
 
 [01:30:43] Art Bell:  
 Could that voice have been referring to you two?

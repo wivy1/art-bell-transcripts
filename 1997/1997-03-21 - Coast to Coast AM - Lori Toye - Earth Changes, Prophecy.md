@@ -2105,13 +2105,7 @@ And what about El Paso, Texas, right on the border of Mexico?
 It does still exist. However, it's not in the vortex area. Some of the prophecies for New Mexico and the Southwest is they talked about fires that would sort of rage throughout a lot of New Mexico. So that is another thing to consider.
 
 [02:48:30] Caller 22:  
-And what is
-
-[02:48:30] Lori Toye:  
-What
-
-[02:48:30] Caller 22:  
-Is the time frame on this? We haven't talked about it.
+And what is the time frame on this? We haven't talked about it.
 
 [02:48:33] Art Bell:  
 Everybody, everybody asks about that.

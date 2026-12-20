@@ -475,7 +475,7 @@ That's. I mean, so that that Iraq, some. I mean, that Iraq somehow would, that t
 [00:52:20] Art Bell:  
 Okay. Yes, but is it fair to say Saddam bad, ISIS worse? Hold your thought on that. We've got to take a break. We'll be right back. Charles Faddis, CIA guy, now retired. We'll be back.
 
-[00:53:45] Ross Mitchell:  
+[00:53:45] Ross Mitchell (recording):  
 Wanna take a ride? Exclusively on the Dark Matter Digital Network. This is Midnight in the Desert with your host Art Bell. To call Art, please dial 1-952-225-5278. That's 1-952-CALL-ART.
 
 [00:54:01] Art Bell:  

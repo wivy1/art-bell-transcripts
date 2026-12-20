@@ -86,13 +86,7 @@ What we do have in radio, which is why is my favorite medium, is we have a littl
 Theater of the mind, Richard.
 
 [00:07:04] Richard C. Hoagland:  
-Exactly, and with all the data that we have presented over the years, we're going to draw upon all of that this evening, in the wee hours of this morning, as the Terminator sweeps westward, and we are going to limn out the most extraordinary puzzle, connecting the dots, as my friend Zohar Anima said in Washington this morning, and by the end of this program, I hope that people will be intrigued. They will want to pursue the evidence we're going to lay out on the worldwide web at Enterprise on our website. They are going to want to join us at Cape Canaveral on the third of November when Doctor Doctor, yes yes Ken I have just promoted you when Engineer Ken Johnston Jr. Formerly at NASA currently at Boeing
-
-[00:07:46] Art Bell:  
-Is
-
-[00:07:47] Richard C. Hoagland:  
-Going to join me for a three hour briefing of the public and press at Brevard County Community College on the evening of Sunday night, November third, three days before NASA launches the next unmanned mission back to Mars, and we are going to lay out many many pieces of this puzzle with illustrations, graphs, documents, and all the things you can't see on radio.
+Exactly, and with all the data that we have presented over the years, we're going to draw upon all of that this evening, in the wee hours of this morning, as the Terminator sweeps westward, and we are going to limn out the most extraordinary puzzle, connecting the dots, as my friend Zohar Anima said in Washington this morning, and by the end of this program, I hope that people will be intrigued. They will want to pursue the evidence we're going to lay out on the worldwide web at Enterprise on our website. They are going to want to join us at Cape Canaveral on the third of November when Doctor Doctor, yes yes Ken I have just promoted you when Engineer Ken Johnston Jr. Formerly at NASA currently at Boeing, is going to join me for a three hour briefing of the public and press at Brevard County Community College on the evening of Sunday night, November third, three days before NASA launches the next unmanned mission back to Mars, and we are going to lay out many many pieces of this puzzle with illustrations, graphs, documents, and all the things you can't see on radio.
 
 [00:08:11] Art Bell:  
 All right, we are launching again to Mars. What are we launching?
@@ -332,13 +326,7 @@ Where he claimed everything was invented by you know Russians.
 Yes.
 
 [00:25:29] Richard C. Hoagland:  
-Well, this it turned out was correct. Avinsky had independently, from us and from the Petr Molynar and others, had been looking at this provocative set of imagery from the Viking missions. In fact, it looks like he actually got copies of the Viking data itself somehow into into Moscow, and
-
-[00:25:46] Art Bell:  
-He
-
-[00:25:47] Richard C. Hoagland:  
-Published in the same time frame an independent assessment, which was provocative to me for a couple of reasons. Not only because it was independent, but because his conclusions were eerily similar to what ours would eventually be. And that was a he called the face for the first time on record the Martian Sphinx. How eerily prescient Vladimir turned out to be.
+Well, this it turned out was correct. Avinsky had independently, from us and from the Petr Molynar and others, had been looking at this provocative set of imagery from the Viking missions. In fact, it looks like he actually got copies of the Viking data itself somehow into Moscow. And he published in the same time frame an independent assessment, which was provocative to me for a couple of reasons. Not only because it was independent, but because his conclusions were eerily similar to what ours would eventually be. And that was a he called the face for the first time on record the Martian Sphinx. How eerily prescient Vladimir turned out to be.
 
 [00:26:12] Art Bell:  
 Yes.
@@ -752,13 +740,7 @@ Well, it's the same geometry, the same tetrahedral hyperdimensional geometry I t
 Yes.
 
 [00:49:26] Richard C. Hoagland:  
-Is also found at Giza. Now stop there for a minute. Think about this. Giza is supposed to be this primitive bunch of stuff, six and a half million tons of pyramid, and the Great Pyramid alone, thrown up by a bunch of savages who didn't know about the wheel, and only had copper tools. And guess what? They've incorporated in the measurements and the architectural layout of these pyramids and this plateau the most sophisticated hyperdimensional mathematics and geometry that we have uncovered. Now that's a neat trick, and it begins to give credence to the idea that Graham and Robert have been so eloquent at putting forth a new, although they are the first to admit that they have not originated this idea. There's a lot of very important researchers who have gone before us, who have all been looking at this plateau and saying it's not, you know, an origination. It is a legacy. It is a descendants. It is something that was passed down from a time before. The Egyptians themselves did not do what's on that plateau. It was there from people who came before. And this may violate some of the nationalistic tendencies of Egyptians now, but in fact, the early investigators of Egypt, the French and the Germans and the British, all felt from their own scholarship that there was something special and unique about the plateau as apart from the rest of Egypt. There's no doubt that in the rest of Egypt, the Egyptians did amazing, stunning, wondrous things. But those pyramids and that Sphinx on that plateau seem to be unique, seem to be different, seem to be a time capsule from an era before. And that era we generally call under the rubric Atlantis, which is a kind of a a general term for the high civilization that existed on this planet thousands of years before any known civilization. That comes down to us by way of Plato's tale from Solon, from the Greeks, from the from the Egyptians themselves. And it's only in a couple of places that we have fragments relating to this mythical high civilization. What is stunning is that NASA tonight has a shuttle named Atlantis, and that absolutely has to be answered. We got to find out why our space agency, out of all the possible names, of all the gin joints in all the world, you know, why did they call a shuttle named Atlantis? The answer is that we now have found an extraordinary and stunning connection, a provable, on the record, documentable connection between NASA and ancient Egypt itself,
-
-[00:52:10] Art Bell:  
-And
-
-[00:52:11] Richard C. Hoagland:  
-We have put it up on the web tonight.
+Is also found at Giza. Now stop there for a minute. Think about this. Giza is supposed to be this primitive bunch of stuff, six and a half million tons of pyramid, and the Great Pyramid alone, thrown up by a bunch of savages who didn't know about the wheel, and only had copper tools. And guess what? They've incorporated in the measurements and the architectural layout of these pyramids and this plateau the most sophisticated hyperdimensional mathematics and geometry that we have uncovered. Now that's a neat trick, and it begins to give credence to the idea that Graham and Robert have been so eloquent at putting forth a new, although they are the first to admit that they have not originated this idea. There's a lot of very important researchers who have gone before us, who have all been looking at this plateau and saying it's not, you know, an origination. It is a legacy. It is a descendants. It is something that was passed down from a time before. The Egyptians themselves did not do what's on that plateau. It was there from people who came before. And this may violate some of the nationalistic tendencies of Egyptians now, but in fact, the early investigators of Egypt, the French and the Germans and the British, all felt from their own scholarship that there was something special and unique about the plateau as apart from the rest of Egypt. There's no doubt that in the rest of Egypt, the Egyptians did amazing, stunning, wondrous things. But those pyramids and that Sphinx on that plateau seem to be unique, seem to be different, seem to be a time capsule from an era before. And that era we generally call under the rubric Atlantis, which is a kind of a a general term for the high civilization that existed on this planet thousands of years before any known civilization. That comes down to us by way of Plato's tale from Solon, from the Greeks, from the from the Egyptians themselves. And it's only in a couple of places that we have fragments relating to this mythical high civilization. What is stunning is that NASA tonight has a shuttle named Atlantis, and that absolutely has to be answered. We got to find out why our space agency, out of all the possible names, of all the gin joints in all the world, you know, why did they call a shuttle named Atlantis? The answer is that we now have found an extraordinary and stunning connection, a provable, on the record, documentable connection between NASA and ancient Egypt itself. And we have put it up on the web tonight.
 
 [00:52:14] Art Bell:  
 Oh, it is on our website.
@@ -839,13 +821,7 @@ Why is it Orion? Why is it Osiris? Why does the real origin and root derivation 
 And they've known all
 
 [01:01:23] Richard C. Hoagland:  
-Along. And they've known all along. Now let me tell you how we know it's for real. Back when I was a not dry behind the ears curator in the Museum of Science in Springfield. I kind of moonlighted. That's a deliberate pun. I had a day job at the museum. You know, curator of astronomy, giving classes, teaching kids how to make telescopes. You know, going around to schools. You know, consulting with the mayor and how to get tourists to come to
-
-[01:01:50] Art Bell:  
-See
-
-[01:01:50] Richard C. Hoagland:  
-Our science museums. And in the morning and the evening, I had a radio show. Even before you.
+Along. And they've known all along. Now let me tell you how we know it's for real. Back when I was a not dry behind the ears curator in the Museum of Science in Springfield. I kind of moonlighted. That's a deliberate pun. I had a day job at the museum. You know, curator of astronomy, giving classes, teaching kids how to make telescopes. You know, going around to schools. You know, consulting with the mayor and how to get tourists to come to see our science museums. And in the morning and the evening, I had a radio show. Even before you.
 
 [01:01:57] Art Bell:  
 Okay.
@@ -1364,13 +1340,7 @@ That El-Baz be hired. Ed Nixon was Richard Milhouse Nixon's brother.
 No kidding.
 
 [01:37:01] Richard C. Hoagland:  
-The man who ended Apollo abruptly after six missions. And Farouk El-Baz's brother is currently on the senior staff of Hosni Mubarak, the current president of Egypt.
-
-[01:37:21] Art Bell:  
-Do
-
-[01:37:22] Richard C. Hoagland:  
-You begin to get the picture?
+The man who ended Apollo abruptly after six missions. And Farouk El-Baz's brother is currently on the senior staff of Hosni Mubarak, the current president of Egypt. Do you begin to get the picture?
 
 [01:37:24] Art Bell:  
 I do.
@@ -1547,13 +1517,7 @@ It does. At that site, if you had been standing there in your spacesuit in the f
 There would have been Orion at 195.
 
 [01:45:42] Richard C. Hoagland:  
-No, Orion. The ancient Egyptian paradigm, the celestial cosmology, the horizon and the mid heaven or the meridian, are exactly the same three points that are critical in our the hyperdimensional physics. The tangent is at the dawn and setting horizon, and the mid heaven is 90 degrees, which is a key part of the physics.
-
-[01:46:10] Art Bell:  
-The
-
-[01:46:10] Richard C. Hoagland:  
-Ancient Egyptian cosmology is a code for the physics itself.
+No, Orion. The ancient Egyptian paradigm, the celestial cosmology, the horizon and the mid heaven or the meridian, are exactly the same three points that are critical in our the hyperdimensional physics. The tangent is at the dawn and setting horizon, and the mid heaven is 90 degrees, which is a key part of the physics. The ancient Egyptian cosmology is a code for the physics itself.
 
 [01:46:15] Art Bell:  
 To what end, Richard? I know this is a level two question at least, but to what end are we following this little intricate, complicated ancient dance? To what end?

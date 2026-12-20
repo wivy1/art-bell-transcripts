@@ -291,10 +291,10 @@ You buried an axe head.
 We did in the direction from which the storm was coming.
 
 [00:27:36] Art Bell:  
-Cool, and that and it works like
+Cool. And it works?
 
 [00:27:39] Tish Owen:  
-A charm.
+It works like a charm.
 
 [00:27:40] Art Bell:  
 Really. All right, let's switch topics a little bit. Right? Is it possible or not to put a curse on a person or an organization?

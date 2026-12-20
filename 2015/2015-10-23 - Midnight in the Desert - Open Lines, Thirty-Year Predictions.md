@@ -579,7 +579,7 @@ Yeah, I'm calling in Calgary, Alberta.
 Okay, you're kind of in and out on us a little bit there. I'm not sure what's going on.
 
 [00:43:13] Caller 6 (Ryan):  
-Is that?
+Is that better?
 
 [00:43:14] Art Bell:  
 No, that wasn't better at all. That was like blow. Something blew up in my ear when you did that. What- just get close to the mic and fire away.
@@ -1990,7 +1990,7 @@ That's it. That's perfect. So keep it at that.
 All right.
 
 [01:47:51] Caller 25 (Bob):  
-And as far as the aliens and the religion, I would have to say that if they're that technically, technologically advanced, that their arrogance would probably have surpassed any feelings of hope they would have over God. That's what I would have to say about that.
+And as far as the aliens and the religion, I would have to say that if they're that technically, technologically advanced, that their arrogance would probably have surpassed any feelings of hope they would have of a god. That's what I would have to say about that.
 
 [01:48:14] Art Bell:  
 Wow.

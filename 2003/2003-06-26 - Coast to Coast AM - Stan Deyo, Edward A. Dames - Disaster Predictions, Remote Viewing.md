@@ -834,7 +834,7 @@ Well, Artie, you have to look at the reservoir of the virus. In this case, for S
 [01:24:12] Art Bell:  
 Well, I remember that. I remember that very well indeed. We should dig it up from the archives and play it. No, you're absolutely right. You did certainly say that, and that's what I've been. I was trying to point out a little earlier. For whatever you've missed, you've had a lot of really big hits. It's just that your detractors tend to, like with the CIA, and you know, they just go after the failures or the misses or the things that have not yet occurred, and they bring those to mind when they come after you. It's the normal human way to react to the kind of news that you give out, you know, news of catastrophes and disasters and the darker side of things. Ed Dames is my guest. I'm Art Bell from the High Desert. Riding this horse throughout the night, known as Coast to Coast AM. Stay right there.
 
-[01:26:37] Ross Mitchell:  
+[01:26:37] Ross Mitchell (recording):  
 Premiere Radio Networks presents Coast to Coast AM with George Noory, and now filling in for George here's special guest host Art Bell.
 
 [01:26:46] Art Bell:  

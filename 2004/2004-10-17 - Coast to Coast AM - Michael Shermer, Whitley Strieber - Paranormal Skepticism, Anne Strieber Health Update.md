@@ -152,7 +152,7 @@ I'll get my shovel ready.
 All right. You have a good night, sir. Good night. Yeah. Yeah. BPL broadband over the power lines. The death knell for shortwave listening and information from outside the USA.
 
 [00:21:21] Ross Mitchell (recording):  
-Want to time travel? Go back to past shows on Streamlink. Sign up online at `coasttocoastam.com`. You don't have to shout or leap about. You can even play them easy.
+Want to time travel? Go back to past shows on Streamlink. Sign up online at `coasttocoastam.com`.
 
 [00:22:56] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at 775-727-1295. The first time caller line is 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.

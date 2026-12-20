@@ -603,13 +603,13 @@ Of course it did. But even if it didn't, if the wire is butted at the end, like 
 Yes.
 
 [00:52:10] Richard C. Hoagland:  
-You get a round black sheath. You get a bright copper thing in the center.
+You get a round black sheath. You get a bright copper thing in the center. That's the wire.
 
 [00:52:15] Art Bell:  
-Correct. That's right. Yes. The
+Correct. That's right. Yes.
 
 [00:52:16] Richard C. Hoagland:  
-Only place where it can see space, it can see the ion cloud, and the whole 13 miles is the end of the tether. That's the other spark, brilliantly glowing, as bright as the five-foot satellite at the top thirteen miles above it. I rest my case.
+The only place where it can see space, it can see the ion cloud, and the whole 13 miles is the end of the tether. That's the other spark, brilliantly glowing, as bright as the five-foot satellite at the top thirteen miles above it. I rest my case.
 
 [00:52:34] Art Bell:  
 Oh.
@@ -1830,10 +1830,10 @@ Why don't you give out your fax number in case there's any, and there sure may b
 Oh, I need all all the information we can get. The faxes that came in from the last several shows was incredibly helpful.
 
 [02:14:10] Art Bell:  
-All right. The
+All right.
 
 [02:14:11] Richard C. Hoagland:  
-Grassroots network is alive and well.
+The grassroots network is alive and well.
 
 [02:14:12] Art Bell:  
 Oh yes.

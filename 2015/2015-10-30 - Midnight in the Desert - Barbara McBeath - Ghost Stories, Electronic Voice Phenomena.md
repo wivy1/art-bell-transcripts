@@ -686,7 +686,7 @@ We this was at a mortician's home that he was having activity, and I've always f
 Okay. So, I guess first choice would be I don't know if I want to live. Here we go.
 
 [00:48:02] Unknown Speaker 1 (recording):  
-Can you see the waves here? Can you see the lights?
+Can you see the lights here? Can you see the lights?
 
 [00:48:16] Unknown Speaker 2 (recording):  
 I don't know if I want to live. I don't know if I want to live. I don't know if I want to live.
@@ -707,7 +707,7 @@ Or the mind is continuing, and they want to stop. And they're still, as far as t
 All right. One more time from the other side.
 
 [00:48:58] Unknown Speaker 1 (recording):  
-Can you see the waves here? Can you see the lights?
+Can you see the lights here? Can you see the lights?
 
 [00:49:03] Unknown Speaker 2 (recording):  
 I don't know if I want to live. I don't know if I want to live. I don't know if I want to live.
@@ -2375,7 +2375,7 @@ Very feisty. Very feisty. Very feisty.
 Wow, the unusual things that come from the other side. It's just what a comment. Very feisty. That's -
 
 [02:24:00] Barbara McBeath:  
-And it makes you wonder. Did he know the Doctor Ed Woodward Woodruff's wife?
+And it makes you wonder. Did he know Doctor Ed Woodruff's wife?
 
 [02:24:07] Art Bell:  
 Yeah, that's right. That's right. Okay, last one. Last one, Barb.

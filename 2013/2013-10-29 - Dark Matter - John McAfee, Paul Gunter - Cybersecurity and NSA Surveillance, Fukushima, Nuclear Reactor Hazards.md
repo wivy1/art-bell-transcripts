@@ -4,7 +4,7 @@
 **Guests:** John McAfee, Paul Gunter  
 **Topics:** Cybersecurity and NSA Surveillance, Fukushima, Nuclear Reactor Hazards  
 
-[00:01:36] Ross Mitchell:  
+[00:01:36] Ross Mitchell (recording):  
 Wanna take a ride? From the high desert and the Great American Southwest exclusively on SiriusXM Radio. This is Dark Matter with your host Art Bell.
 
 [00:01:47] Art Bell:  

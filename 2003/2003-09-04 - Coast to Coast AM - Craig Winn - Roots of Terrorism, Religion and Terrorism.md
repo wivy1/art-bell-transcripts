@@ -29,7 +29,7 @@ Then this is worth a thought or two. Three years ago, the BBC ran a story about 
 
 Just a a quick. Somebody sent me this, and I thought it was right. Actually, they sent me a couple of things. Why the old ever-present question of why did the chicken cross the road? Right. If we were to take replies from different luminaries, they might sound something like this: George W. Bush. We don't really care why the chicken crossed the road. We just want to know if the chicken is on our side of the road or not. The chicken is either with us or it is against us. There is no middle ground here, and we don't like French chickens. Colin Powell. This goes back to the war. Colin Powell. Now at the left of the screen, you can clearly see the satellite image of the chicken crossing the road. We'll see how. Ralph Nader, the chicken's habitat on the original side of the road had been polluted by unchecked industrialist greed. The chicken did not reach the unpolluted habitat on the other side of the road because it was crushed by the wheels of a gas-guzzling SUV. Or Rush Limbaugh, good old Rush. I don't know why the chicken crossed the road, but I'll bet it was getting a government grant across the road. Now I bet someone out there is already forming a support group to help chickens with crossing the road syndrome. Can you believe it? How much more of this can real Americans take? Chickens crossing the road, paid for by their tax dollars, and when I say tax dollars, I'm talking about your money, money the government took from you to build roads for chickens to cross. And then, and then finally there's Jerry Falwell. Jerry Falwell, because the chicken was gay, isn't it obvious? Can't you people see the plain truth in front of your face? The chicken was going to the other side. That's what they call it, the other side. Yes, my friends, that chicken is gay. And if you eat that chicken, you'll become gay too. I say we boycott all chickens until we sort out this abomination that the liberal media whitewashes with seemingly harmless phrases like the other side. One more, Albert Einstein. Did the chicken really cross the road, or did the road move beneath the chicken?
 
-[00:22:34] Ross Mitchell:  
+[00:22:34] Ross Mitchell (recording):  
 Premiere Radio Networks presents Coast to Coast AM with George Noory, and now filling in for George here's special guest host Art Bell.
 
 [00:22:43] Art Bell:  
@@ -574,7 +574,7 @@ And and bars on the little slit that that exists in the room and that's it. I wa
 [01:03:20] Art Bell:  
 All right, hold it right there. Well, how many of us would have the guts to do that? Nine year olds with automatic weapons pointing at you. Welcome, glad to have you here. I'm Art Bell. We'll be right back.
 
-[01:05:20] Ross Mitchell:  
+[01:05:20] Ross Mitchell (recording):  
 Premiere Radio Networks presents Coast to Coast AM with George Noory, and now filling in for George here's special guest host Art Bell.
 
 [01:05:29] Art Bell:  
@@ -814,7 +814,7 @@ Yes. The.
 [01:23:58] Art Bell:  
 Yeah, we'll take that. Yes, just hold it right there. We'll be right back. We'll take a break here. I'm Art Bell.
 
-[01:25:58] Ross Mitchell:  
+[01:25:58] Ross Mitchell (recording):  
 Premiere Radio Networks presents Coast to Coast AM with George Noory, and now filling in for George, here's special guest host Art Bell.
 
 [01:26:07] Art Bell:  

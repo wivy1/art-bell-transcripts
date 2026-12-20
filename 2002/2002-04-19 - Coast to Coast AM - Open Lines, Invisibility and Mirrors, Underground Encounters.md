@@ -1227,13 +1227,13 @@ Oslo, Norway.
 [01:24:15] Unknown Speaker 4 (recording):  
 Coast to Coast AM with Art Bell. Coast to Coast and worldwide.
 
-[01:25:26] Caller 16 (Caleb) (recording):  
-Hi, this is Caleb. I'd like to tell you about the shadow people I've seen.
+[01:25:26] Caller 16 (Kayla) (recording):  
+Hi, this is Kayla. I'd like to tell you about the shadow people I've seen.
 
 [01:25:31] Art Bell (recording):  
 You've seen them?
 
-[01:25:32] Caller 16 (Caleb) (recording):  
+[01:25:32] Caller 16 (Kayla) (recording):  
 Yes.
 
 I looked over to the hall, the hallway, the entrance to the hallway, and I saw these figures standing there. I mean, they were shadows, like black shadows of figures of people.
@@ -1241,7 +1241,7 @@ I looked over to the hall, the hallway, the entrance to the hallway, and I saw t
 [01:25:43] Art Bell (recording):  
 That's right. Yes. You looked at them. Was there any sign that they knew you were seeing them?
 
-[01:25:50] Caller 16 (Caleb) (recording):  
+[01:25:50] Caller 16 (Kayla) (recording):  
 I got up and I went in my grandma's room and I could not sleep there anymore.
 
 [01:25:58] Art Bell (recording):  

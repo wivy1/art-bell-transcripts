@@ -350,16 +350,16 @@ How frequently does Hale-Bopp come come by?
 Currently, the last time around was about 4,000 years ago. The period is now a little shorter. It'll be about 2,400 years to the next return. Okay.
 
 [00:35:51] Art Bell:  
-Are there any comets out there with return times in excess of 3.2 million years? the
+Are there any comets out there with return times in excess of 3.2 million years?
 
 [00:35:58] Tom Van Flandern:  
-Short answer is no. There are some with additional scatter. You can't always determine the period accurately. So there are some raw numbers that look a little bit larger than that. But the uncertainty point two million years as
+The short answer is no. There are some with additional scatter. You can't always determine the period accurately. So there are some raw numbers that look a little bit larger than that. But the uncertainty point two million years as
 
 [00:36:14] Richard C. Hoagland:  
-A possibility. Well, for instance, Kohoutek I believe, was a one and a half million year period. Am I not correct on that, Tom? I don't even remember what the the
+A possibility. Well, for instance, Kohoutek I believe, was a one and a half million year period. Am I not correct on that, Tom?
 
-[00:36:24] Tom Van Flandern:  
-Formal number was, but the uncertainty included.
+[00:36:22] Tom Van Flandern:  
+I don't even remember what the formal number was, but the uncertainty included.
 
 [00:36:27] Richard C. Hoagland:  
 Exactly. In other words, when you get out past a million, are we really
@@ -877,10 +877,10 @@ Sure.
 And what he you know he made it sound like the Europa stuff came in out of somebody's garage here in Hoboken. In fact, one of the Europa proposals was from a splendid team at JPL, and it was designed to get the answers to the questions he was posing that they said they needed before they could go. In other words, there was a very interesting closed loop set of reasoning. I almost got the vision that there'd be a bunch of guys at NASA headquarters sitting in a room holding a séance to get some of these questions before they would commit the money
 
 [01:19:57] Art Bell:  
-To go. They didn't tell us what it was, or even that JPL proposed. Now, if you know what it is, tell us. What did JPL propose to do? The
+To go. They didn't tell us what it was, or even that JPL proposed. Now, if you know what it is, tell us. What did JPL propose to do?
 
 [01:20:07] Richard C. Hoagland:  
-Same mission they're going to send to the moons of Mars. The idea was this proposal. I forget the name of the scientist, but he's he's one of one of the in crowd, you know. Remember, we've been doing this now for thirty some years, right? As a culture, there has developed a whole subculture. And Tom, please break in at any moment. The aerospace community, where everybody scratches everybody's back. You talk about the old boy network. I mean, this is really the old boy network. And there's only a small group of people who who know how to do this, and they all talk to each other, and they all work on each other's projects. And so when NASA puts out these requests, it isn't Joe Blow down the street proposing to go off to look at life on Europa. It's members of the club.
+The same mission they're going to send to the moons of Mars. The idea was this proposal. I forget the name of the scientist, but he's he's one of one of the in crowd, you know. Remember, we've been doing this now for thirty some years, right? As a culture, there has developed a whole subculture. And Tom, please break in at any moment. The aerospace community, where everybody scratches everybody's back. You talk about the old boy network. I mean, this is really the old boy network. And there's only a small group of people who who know how to do this, and they all talk to each other, and they all work on each other's projects. And so when NASA puts out these requests, it isn't Joe Blow down the street proposing to go off to look at life on Europa. It's members of the club.
 
 [01:20:52] Art Bell:  
 I understand.
@@ -1377,16 +1377,10 @@ I covered the space program. I was an advisor, you know, to to NASA at Goddard. 
 Okay, but
 
 [01:55:58] Richard C. Hoagland:  
-You so it was a natural segue
+You so it was a natural segue when the Mars data came my way to continue to ask questions. I'm a curious person. I want to know the answers.
 
-[01:56:00] Art Bell:  
-When
-
-[01:56:00] Richard C. Hoagland:  
-The Mars data came my way to continue to ask questions. I'm a curious person. I want to know the
-
-[01:56:06] Art Bell:  
-Answers. But that's when you got out on an astronomical limb.
+[01:56:07] Art Bell:  
+But that's when you got out on an astronomical limb.
 
 [01:56:10] Richard C. Hoagland:  
 But that's a political problem. In fact, I'm just keeping on, keeping on. I'm going to know what I can find out. Okay. I'm going to apply the best democratic science techniques and tools that are available to find out. Now, if anyone had told me 15 years ago, in '83, when I started, that we'd be sitting here tonight and Tom and I would be discussing data affirming his model, which connects to my interests, you know, after Cydonia and the artifact quest and all that, on your radio show with an audience of 15 plus million people who are hopefully interested and intrigued, I would not have given high probabilities for that set of events. 
@@ -1671,10 +1665,10 @@ That their stated agenda is not in consonance with their real agenda.
 Yes, I know, but that, but and Cydonia, the the argument or the debate, better said, could be on purely on
 
 [02:18:09] Tom Van Flandern:  
-Science, right? That's right, it could, and you could act as moderator and make sure that people don't interrupt one another or hurl insults. Keep keep it on topic and on science and on merit. That's my
+Science, right? That's right, it could, and you could act as moderator and make sure that people don't interrupt one another or hurl insults. Keep it on topic and on science and on merit.
 
-[02:18:21] Art Bell:  
-Idea.
+[02:18:20] Art Bell:  
+That's my idea.
 
 [02:18:21] Richard C. Hoagland:  
 I mean, you'll notice that Tom and I do not agree on everything tonight.

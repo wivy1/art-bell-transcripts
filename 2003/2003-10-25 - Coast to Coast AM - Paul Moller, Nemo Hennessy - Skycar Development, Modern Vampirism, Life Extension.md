@@ -1028,7 +1028,7 @@ Somewhere up the road there.
 So you're going to see a world where you have, as we do right now, have preventive maintenance where the vehicle itself will shut off and not operate, will not be able to take off if any of the required maintenance items is not has not been taken care of. It's all part of the need to provide the reliability and safety that people are going to demand in the future.
 
 [01:38:22] Art Bell:  
-As a matter of interest, Doctor, how much maintenance is going to? I mean, we all know we have to take our cars down, get oil, and get the filters changed, and you know, tires taken care of, and so on and so on. What about the Skycar maintenance wise?
+As a matter of interest, Doctor, how much maintenance is going to be? I mean, we all know we have to take our cars down, get oil, and get the filters changed, and you know, tires taken care of, and so on and so on. What about the Skycar maintenance wise?
 
 [01:38:34] Paul Moller:  
 Well, it is an extremely long life engine historically, so we feel comfortable with that. We don't have any. We have extremely small amount of mechanical components because we've taken and replaced most of those with electronic hardware and software. And because it's redundant, you just pull out a module and replace it. The idea being that if one fails, the other one takes over. If that fails, another one takes over. But of course, as soon as you have your first failure, you're ready to have it replaced with a new module, so it's going to be a fairly low maintenance vehicle in principle. In practice, we'll have to see if that comes about.
