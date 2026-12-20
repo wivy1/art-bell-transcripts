@@ -564,7 +564,7 @@ Exactly, and it's very unfortunate because you need that kind of childlike curio
 Never lost it.
 
 [00:51:38] Brian Greene:  
-No, he was asking questions. In fact, on his deathbed, he was scribbling out equations in an attempt to find what he called this unified theory of the universe, he never stopped the search for answers, even in those final moments.
+No, he was asking questions. In fact, on his deathbed. On his deathbed, he was scribbling out equations in an attempt to find what he called this unified theory of the universe, he never stopped the search for answers, even in those final moments.
 
 [00:51:55] Art Bell:  
 Do you think that, given enough years, in addition to the life he had, that he might have found that for us?

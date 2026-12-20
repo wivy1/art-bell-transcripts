@@ -1628,7 +1628,7 @@ And it really began to develop into such an extraordinary, compelling picture th
 How much? How much agreement in all of these witnesses was there in what was seen?
 
 [01:54:37] Michael Tanner:  
-Well, the problem was, and as Peter will tell you, he's got a tremendous base database of information, illustrations of all kinds of say generally V formations of lights, but in the fine detail began to be a very confusing picture. And it wasn't until I was able to gather a number of witnesses up in the Prescott area and getting them together and realizing clearly that they saw separate objects and how they seemed to converge into the Prescott area and then head toward Phoenix and down the I-17 corridor and then beyond to I-10 between Phoenix and Tucson.
+Well, the problem was, and as Peter will tell you, he's got a tremendous base database of information, illustrations of all kinds of say generally V formations of lights, but in the fine detail, it began to be a very confusing picture. And it wasn't until I was able to gather a number of witnesses up in the Prescott area and getting them together and realizing clearly that they saw separate objects and how they seemed to converge into the Prescott area and then head toward Phoenix and down the I-17 corridor and then beyond to I-10 between Phoenix and Tucson.
 
 [01:55:19] Art Bell:  
 How many people did you run into that described something as dramatic as being so close that they could describe seams in the craft? Did you run into any of those people?

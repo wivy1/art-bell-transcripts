@@ -1257,7 +1257,7 @@ Well, I think what you'll see in the Sun Belt is that it will suffer in proporti
 All right, but the Northeast doesn't get off the hook. I mean, why?
 
 [02:06:25] James Howard Kunstler:  
-No, doesn't get off the hook.
+No, it doesn't get off the hook.
 
 [02:06:26] Art Bell:  
 We've got to run the air conditioners, but during those long, cold winters, you've got to have the oil.

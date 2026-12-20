@@ -2246,7 +2246,7 @@ Robert, why do you think the Vatican applied that much pressure to get that tele
 Now, at the end of the program, we've reached a point here where you've touched on really dynamite, and that's Nibiru, the tenth planet.
 
 [02:08:30] Art Bell:  
-You think that's what they're looking?
+You think that's what they're looking for?
 
 [02:08:32] Robert O. Dean:  
 That's what the government, the Vatican, wants to be able to photograph and keep track of. Years ago, Art, Robert Harrington, who was the chief astronomer at the United States Naval Observatory, told Zecharia in an interview. He says, "We've seen the tenth planet. We've discovered it. We know it's there. It's real. All we need to do is name it." And Zecharia said to him, he says, "It's already been named. The Sumerians named it." The tenth planet is a reality, Art, and it's

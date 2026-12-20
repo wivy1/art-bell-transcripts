@@ -734,7 +734,7 @@ If you say so.
 I guess I do.
 
 [01:00:31] Edward A. Dames:  
-I wouldn't call evidence. We already have seen what the problem we have with evidence, which we're about to fix. In fact, if I'm going to furnish that map to Dave Holloway, to Natalee's father, but I'm also going to give it to Lex Lonehood, your webmaster, to post on your page.
+I wouldn't call it evidence. We already have seen what the problem we have with evidence, which we're about to fix. In fact, if I'm going to furnish that map to Dave Holloway, to Natalee's father, but I'm also going to give it to Lex Lonehood, your webmaster, to post on your page.
 
 [01:00:49] Art Bell:  
 That's what you need to do.
