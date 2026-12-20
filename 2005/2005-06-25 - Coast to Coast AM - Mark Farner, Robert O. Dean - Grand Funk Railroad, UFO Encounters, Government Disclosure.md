@@ -86,7 +86,7 @@ Yeah.
 Must have been really rough. The world has changed an awful lot since those days. I see it, and you must too. I mean, what do you see that's so different around you now?
 
 [00:08:14] Mark Farner:  
-Well, from you know, I stayed in the music business for all these years, Art, and from my perspective, the freedom that you once had, and a lot of my brother DJs out there, to grab something while you were on vacation, you know, a tune that you heard while you were in Miami or something, and you come back and spin it for the folks that you're, you know, locally broadcasting to. You're a DJ sitting there. You're a personality, a real person. It's like those days are gone.
+Well, from you know, I've stayed in the music business for all these years, Art, and from my perspective, the freedom that you once had, and a lot of my brother DJs out there, to grab something while you were on vacation, you know, a tune that you heard while you were in Miami or something, and you come back and spin it for the folks that you're, you know, locally broadcasting to. You're a DJ sitting there. You're a personality, a real person. It's like those days are gone.
 
 [00:08:48] Art Bell:  
 They sure are.

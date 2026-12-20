@@ -103,7 +103,7 @@ Well, fortunately or unfortunately, there wasn't any tape of me doing that. It w
 I see.
 
 [00:10:06] Chris Moneymaker:  
-And it was actually brought to my attention by a fellow player that was already busted out the tournament. So he was nice enough to let me know, and then so I started using that to my advantage later on in the tournament and started flaring my nostrils on purpose.
+And it was actually brought to my attention by a fellow player that was already busted out of the tournament. So he was nice enough to let me know, and then so I started using that to my advantage later on in the tournament and started flaring my nostrils on purpose.
 
 [00:10:17] Art Bell:  
 Oh, oh, really? So in other words, when you wanted to send a false, that's pretty cool. And do these tells get sort of rumored around everywhere?

@@ -694,7 +694,7 @@ Well, it's speculative, but I know of the three cases and the three flaps that t
 Certainly, it's not everything. So then it is measured.
 
 [00:54:39] Roger Leir:  
-I would say at this point it's measured. You know, but you know, here comes my pessimistic view. We're all excited. I mean, I am really excited. I had a talk with Whitley today and explained a couple things to him because he put it up on his website. It's probably on every website.
+I would say at this point it's measured. You know, but you know, here comes my pessimistic view. We're all excited. I mean, I am really excited. I had a talk with Whitley today and explained a couple of things to him because he put it up on his website. It's probably on every website.
 
 [00:54:59] Art Bell:  
 Sure as hell isn't going to hurt your book either, is it?
