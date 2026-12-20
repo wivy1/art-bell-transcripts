@@ -1001,7 +1001,7 @@ Okay.
 So an object the size of a small airport that was extremely brightly lit was remained in the sky in Utah in the area between Randlett and Roosevelt, Utah, for about 15 minutes. And we would be very interested if any of your listeners, number one, has have ever seen anything of that ilk, and number two, if they were in the area in June of 2000. It's a long shot, but we figured it would be it'd be worth following up on because the way this object came together was different from a lot of the reports that we have got in the past. Usually, what we get is objects either vanishing or objects appearing suddenly. But this was seemed to be like a sequence of events that resulted in this object appearing.
 
 [02:11:44] Art Bell:  
-You know, the average person, Colm, if they were to see something the size of an airport, probably wouldn't report it. I mean, that's really a tough one to get somebody to swallow. The size of an airport in the sky, you might not talk about that. You might file that one away and think, well, maybe I won't talk about it.
+You know, the average person, Colm, if they were to see something the size of an airport, probably, probably wouldn't report it. I mean, that's really a tough one to get somebody to swallow. The size of an airport in the sky, you might not talk about that. You might file that one away and think, well, maybe I won't talk about it.
 
 [02:12:06] Colm Kelleher:  
 Yeah, and I think that's what we're kind of afraid of because we have definitely put the word out to see if we can get other eyewitnesses because it would be really good if we were able to triangulate different eyewitness descriptions of that object.

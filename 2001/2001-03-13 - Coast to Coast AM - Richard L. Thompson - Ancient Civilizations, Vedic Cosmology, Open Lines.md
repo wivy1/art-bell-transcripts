@@ -56,7 +56,7 @@ Right. That's what it certainly seems to be. I mean, literally, it says that we'
 Only you have determined it was not that at all, but rather a description of the universe.
 
 [00:06:56] Richard L. Thompson:  
-Yes, of the solar system. In fact, you see one interesting thing about the solar system: the planets orbit all in just about the same plane. I'll use the word ecliptic a lot, probably. The if you take the Earth as a fixed center point for reference purposes, the Sun seems to go around the Earth in a big orbit.
+Yes, of the solar system. In fact, you see one interesting thing about the solar system: the planets orbit all in just about the same plane. I'll use the word ecliptic a lot, probably. If you take the Earth as a fixed center point for reference purposes, the Sun seems to go around the Earth in a big orbit.
 
 [00:07:19] Art Bell:  
 Right.

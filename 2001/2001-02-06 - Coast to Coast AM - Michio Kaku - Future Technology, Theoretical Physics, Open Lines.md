@@ -956,7 +956,7 @@ That's right. With the Hubble Space Telescope and other devices, they've seen th
 Really?
 
 [01:10:42] Michio Kaku:  
-Which simply means that our universe is probably a hyper bubble. Our universe is probably a bubble. We live on the skin of this bubble, and no matter where we jump, we're always stuck on the surface of this bubble. So our universe itself is probably a black hole. Now I mentioned this because there is a theory that if you go through a black hole or through tremendous concentration of energy, you may wind up before you left. And there are many solutions of Einstein's equations which allow for time travel. The simplest one is if the universe itself would rotate. If you had a rotating universe and you walked around the universe in a circle, you would arrive before you left.
+Which simply means that our universe is probably a hyper bubble. Our universe is probably a bubble. We live on the skin of this bubble, and no matter where we jump, we're always stuck on the surface of this bubble. So our universe itself is probably a black hole. Now I mentioned this because there is a theory that if you go through a black hole or through tremendous concentration of energy, you may wind up before you left. And there are many solutions of Einstein's equations which allow for time travel. The simplest one is if the universe itself were to rotate. If you had a rotating universe and you walked around the universe in a circle, you would arrive before you left.
 
 [01:11:27] Art Bell:  
 Right.
@@ -1682,7 +1682,7 @@ Well, yes and no. At Brookhaven National Laboratories, which is not that far fro
 Yes.
 
 [02:16:31] Michio Kaku:  
-However, if you take a look at the mathematics, we are talking about the energy of a Type Three before you could begin to access the Planck energy. At the Planck energy, that's when space time becomes unstable, bubbles begin to form, holes begin to form in space time. Now we're Type Zero. Our most powerful atom smasher cannot even create energies that cosmic rays create all the time on the planet Earth. We're being bathed by cosmic rays that are more energetic than anything created by our machines. Our machines are puny compared to what's required to create a black hole. So you don't have to worry tonight that you're going to be sucked into Long Island.
+However, if you take a look at the mathematics, we are talking about the energy of a Type Three before you can begin to access the Planck energy. At the Planck energy, that's when space time becomes unstable, bubbles begin to form, holes begin to form in space time. Now we're Type Zero. Our most powerful atom smasher cannot even create energies that cosmic rays create all the time on the planet Earth. We're being bathed by cosmic rays that are more energetic than anything created by our machines. Our machines are puny compared to what's required to create a black hole. So you don't have to worry tonight that you're going to be sucked into Long Island.
 
 [02:17:13] Art Bell:  
 All right, but going back to the Big Bang for a second, you said it probably came from nothing.

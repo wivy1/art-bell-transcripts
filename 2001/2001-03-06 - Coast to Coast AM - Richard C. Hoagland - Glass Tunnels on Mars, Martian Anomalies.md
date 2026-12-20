@@ -203,7 +203,7 @@ But large forms of life on Mars.
 Large forms. That's the key. Large forms of life. Now, I thought originally, well, he's referring to the microbial life that they claim to have discovered in the meteorite and the crystalline formations, all the rest of it. That would be common to life here on Earth, but obviously not. Large form of life. Large form of life is very, very different.
 
 [00:16:58] Richard C. Hoagland:  
-Now, when we come back, we're going to kind of parse what he said because Arthur is a very sharp guy. He's also a wordsmith like you and I. He knows how to use the English language, so he's saying exactly what he means. But what he means is extraordinary at several different levels. It's not just a simple statement. I mean, imagine this: if he is saying there are large forms of life on Mars, does he mean large forms of life there now? Well, he didn't say fossils.
+Now, when we come back, we're going to get into, we're going to kind of parse what he said because Arthur is a very sharp guy. He's also a wordsmith like you and I. He knows how to use the English language, so he's saying exactly what he means. But what he means is extraordinary at several different levels. It's not just a simple statement. I mean, imagine this: if he is saying there are large forms of life on Mars, does he mean large forms of life there now? Well, he didn't say fossils.
 
 [00:17:30] Art Bell:  
 He didn't quantify that one.

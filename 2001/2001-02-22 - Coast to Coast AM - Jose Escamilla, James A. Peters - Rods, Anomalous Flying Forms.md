@@ -1304,7 +1304,7 @@ Yeah, and this rod, man, must be doing about 30, 40 miles an hour, man, because 
 Right, right.
 
 [01:27:41] Jose Escamilla:  
-When you see it in regular motion, man, it just goes boom. I mean, you can't even see it do the turn that it does around this kid's waist. And what's amazing about it is you can actually see it turn. I don't know if some of your audience may be able to do frame by frame, but man, it's just an most amazing shot of a rod. And then-
+When you see it in regular motion, man, it just goes boom. I mean, you can't even see it do the turn that it does around this kid's waist. And what's amazing about it is you can actually see it turn. I don't know if some of your audience may be able to do frame by frame, but man, it's just an amazing shot of a rod. And then-
 
 [01:28:02] Art Bell:  
 I agree. And then at the end, you zoom in and actually show the rod. You freeze frame the rod and zoom in on it after it's done the circle around the guy.

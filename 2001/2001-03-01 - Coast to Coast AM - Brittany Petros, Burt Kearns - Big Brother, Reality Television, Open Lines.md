@@ -2389,7 +2389,7 @@ Documentaries,
 And there are a lot of good people out there who have given me work and hired me because of my book because they liked what I wrote, and I have to thank them for it. As I thank you for you know for putting me on the air and many people know about the book.
 
 [02:25:37] Art Bell:  
-Well, isn't tabloid TV and reality TV always walking that fine line between the best story you can tell and a possible disaster? I mean, it's always kind of near that line, isn't it?
+Well, wasn't tabloid TV and reality TV always walking that fine line between the best story you can tell and a possible disaster? I mean, it's always kind of near that line, isn't it?
 
 [02:25:49] Burt Kearns:  
 It always was because we were always going for those stories that were right on the edge. We were going for the stories that had all those classic elements, stories that really you know came from the heart but aimed for the gut. And of course you're going to walk that edge because though that's where the drama is.
