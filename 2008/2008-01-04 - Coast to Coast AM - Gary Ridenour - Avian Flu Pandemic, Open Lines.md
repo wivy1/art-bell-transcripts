@@ -1835,10 +1835,10 @@ Yeah, hi, Doctor. The upcoming Olympics in China, the athletes' possible exposur
 Thank you. You too.
 
 [02:32:38] Gary C. Ridenour:  
-Okay. The yeah, China is really having a lot of problems. You know, one having a lot of people coming into their country as tourists doesn't make them very happy, and having the bird flu there is also a great concern. Also, and you're right, this that could be a possible starting place of the pandemic. You know that it'll get picked up by tourists and brought out of the country. That's good. Good possibility. It
+Okay. The yeah, China is really having a lot of problems. You know, one having a lot of people coming into their country as tourists doesn't make them very happy, and having the bird flu there is also a great concern. Also, and you're right, this that could be a possible starting place of the pandemic. You know that it'll get picked up by tourists and brought out of the country. That's good. Good possibility.
 
 [02:33:05] Art Bell:  
-Would be bad timing, that's for sure.
+It would be bad timing, that's for sure.
 
 [02:33:06] Gary C. Ridenour:  
 Oh, horrible!

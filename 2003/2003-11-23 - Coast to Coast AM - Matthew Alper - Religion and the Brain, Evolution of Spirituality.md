@@ -916,10 +916,10 @@ But even with all that you've told us about the brain and the God part of the br
 Right. Well, again, then you go back to the question.
 
 [01:31:10] Art Bell:  
-I'm just simply saying you haven't conclusively proven your case with respect to.
+I'm just simply saying you haven't conclusively proven your case with respect to the brain.
 
 [01:31:16] Matthew Alper:  
-Okay, but this is thing. I can prove that there's a part of the brain that, if electrically stimulated, will make you think of God.
+Okay, but this is the thing. I can prove that there's a part of the brain that, if electrically stimulated, will make you think of God.
 
 [01:31:24] Art Bell:  
 Okay.

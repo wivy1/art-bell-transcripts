@@ -72,7 +72,7 @@ The more I've worked with it, the more I'm convinced there is something there be
 
 What the fractal analysis does is it, if you will, it ranks the image by its degree of artificiality, and it uses fractals as a model for deciding whether something in an image is artificial or natural.
 
-Fractals are, as they used to model a whole range of natural phenomena. In fact, if I've seen Star Trek II, the Genesis sequence where they create this magnificent planet, all done with computer graphics and fractals.
+Fractals have been used to model a whole range of natural phenomena. In fact, if I've seen Star Trek II, the Genesis sequence where they create this magnificent planet, all done with computer graphics and fractals.
 
 But essentially what we're doing in fractal analysis is turning it around instead of using fractals to generate images, we're using fractals to analyze it. And when you do this, the face stands out like a sore thumb.
 
@@ -123,7 +123,7 @@ Let's see. Next Sunday, I think I will be back in Philadelphia again after a tri
 That's excellent. We'll look forward to it, and thank you very, very much.
 
 [00:16:52] Linda Moulton Howe:  
-Yes, and my best, Professor McDaniel. I think his report is going to be coming out in book form. It's extremely important information, and I'm glad he's on tonight.
+Yes, and my best to Professor McDaniel. I think his report is going to be coming out in book form. It's extremely important information, and I'm glad he's on tonight.
 
 [00:17:01] Art Bell:  
 All right. Thank you, Linda. Good evening. That's Linda Moulton Howe. That was a good report, and it relates and makes it a kind of a neat segue to Professor McDaniel. Professor McDaniel is, of course, the author of the McDaniel Report, much discussed in scientific circles. The basis of, as a matter of fact, a couple of other shows that we've done, most notably with Richard C. Hoagland, and we'll ask him about that.
@@ -351,7 +351,7 @@ Most interesting is one called the crater pyramid, which is some I think 200 mil
 Ooh.
 
 [00:37:40] Stanley McDaniel:  
-There's no indication that, for example, the material piled up on the side of it where the crater would have impacted, and then there would be what they call an impact shadow behind the object. And so that's a very interesting object. But yes, there are but a few. Most of those are outlined in Mark Carlotto's book called Martian Enigmas.
+There's no indication that, for example, the material piled up on the side of it where the crater would have impacted, and then there would be what they call an impact shadow behind the object. And so that's a very interesting object. But yes, there are quite a few. Most of those are outlined in Mark Carlotto's book called Martian Enigmas.
 
 [00:38:03] Art Bell:  
 Well, it probably calls for conjecture, but I'm interested. Would you think which of these two possibilities would you think more likely? An ancient civilization, some sort that was thrived at one point apparently on Mars did it, or that somebody from someplace else did it as to leave some sort of message or I'm fumbling here, but I think you understand.
@@ -379,7 +379,7 @@ So, since there is, I'm very favorable toward the evidence that there is a geome
 What do we know about Mars's past scientifically? In other words, you said there was water on the planet at one time, or there was evidence there was water. What about atmosphere? Is there any way to know what once was?
 
 [00:41:38] Stanley McDaniel:  
-I have to bow out on that. When I'm not an expert planetologist on Mars, that wasn't my job here with this document. But I believe that it's understood that there may have been more atmosphere on Mars in the past. There have been some articles come out on this recently, speculating about possible warm periods with more atmosphere and conditions that could promote life, but I don't have the data enough to say whether or not there was a richer atmosphere.
+I have to bow out on that one. I'm not an expert planetologist on Mars, that wasn't my job here with this document. But I believe that it's understood that there may have been more atmosphere on Mars in the past. There have been some articles come out on this recently, speculating about possible warm periods with more atmosphere and conditions that could promote life, but I don't have the data enough to say whether or not there was a richer atmosphere.
 
 [00:42:11] Art Bell:  
 All right, let's deal with NASA a little bit. They claim, I guess, that the face on Mars is a trick of light and shadow.
@@ -465,7 +465,7 @@ Just about three or four days before the Mars Observer was lost, Dr. Michael Mal
 It seems to me, with the body of evidence that exists and the scientific mathematical probabilities, NASA is the one that should be the subject of mainstream scientific ridicule.
 
 [00:52:05] Stanley McDaniel:  
-I have to say that I have taken the arguments against the object being artificial or probably artificial put forward by NASA people, and I have found that almost 100 percent in every case they are fallacious from a strict logical point of view, and do not seem to acknowledge scientific methodology. I find them shocking, and as a matter of fact, that's why I really wrote the report. Once I got into the copy, as a philosopher, I was so shocked by the poor nature of the reasoning that was coming out of NASA that I really went ahead with this report.
+I have to say that I have taken the arguments against the object being artificial or probably artificial put forward by NASA people, and I have found that almost 100 percent in every case they are fallacious from a strict logical point of view, and do not seem to acknowledge scientific methodology. I find them shocking, and as a matter of fact, that's why I really wrote the report. Once I got into the topic, as a philosopher, I was so shocked by the poor nature of the reasoning that was coming out of NASA that I really went ahead with this report.
 
 [00:52:46] Art Bell:  
 All right, professor, this is a point where we have to take a break for news at the top of the hour. That means five minutes to sit back and relax, and we'll be back at it. All right, stay right there, and we'll be back with Professor Stanley McDaniel right after the news. You're listening, of course, to Area 2000 from Las Vegas. I'm Art Bell. Glad you're with us this evening, and if you'll stay right there, there's a lot more to come.
@@ -1088,7 +1088,7 @@ Certainly, with the publication of this, the widespread publication, you're like
 I'm afraid that it's hard to avoid, but to the best of my ability, I'm going to maintain a low profile.
 
 [01:45:24] Art Bell:  
-All right. Well, I'm certainly glad you decided to come on the program this morning. It's been extremely informative, and your good interview.
+All right. Well, I'm certainly glad you decided to come on the program this morning. It's been extremely informative, and you're a good interview.
 
 [01:45:33] Stanley McDaniel:  
 Thank you very much, Art.

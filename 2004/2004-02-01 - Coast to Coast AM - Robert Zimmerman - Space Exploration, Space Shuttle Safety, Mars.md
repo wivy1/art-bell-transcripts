@@ -512,7 +512,7 @@ Welcome
 To you on KSTP.
 
 [00:33:53] Art Bell:  
-Happy to have.
+Happy to have you.
 
 [00:33:53] Caller 9 (Adam):  
 I have some questions regarding your ice age.
@@ -1685,7 +1685,7 @@ In terms of every loss of human life in space, we knew when it happened because 
 Yes.
 
 [01:55:43] Robert Zimmerman:  
-But this is not.
+But this is not the same thing.
 
 [01:55:44] Art Bell:  
 That's actually what I was referring to. Some of the very.
