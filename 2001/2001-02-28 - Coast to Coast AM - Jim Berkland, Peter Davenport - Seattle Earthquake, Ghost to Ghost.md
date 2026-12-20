@@ -245,7 +245,7 @@ Well, that might be enough for me.
 So,
 
 [00:15:07] Art Bell (recording):  
-I think I'd probably.
+I think I'd probably get out myself.
 
 [00:15:09] Caller 1 (Reba) (recording):  
 It was serious. Yeah, it was serious enough that I that yes, I moved here five years ago, and I couldn't get out fast enough, and I made sure that I was up at the 3,500-foot level when I moved.

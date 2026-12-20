@@ -590,7 +590,7 @@ Yes, there is.
 Brad, hold on. We're up at the top of the hour. Tails. There's a scientist who says he can give us tails now. Not only wings but tails too. That's another story. So we'd be getting our tails again. Once again, here is Brad Steiger. Brad, when you talk about giants and you know seven and eight feet tall giants, and I don't know about horns and tails, but giants certainly would call to mind. I mean, what are all these reports of Bigfoot? After all, if not either a relative of, a relic of, or in some way related to what we're talking about right now, what do you think?
 
 [00:56:18] Brad Steiger:  
-I think we have to think about that. That we were hoping the special would be ninety minutes long, but Discovery Learning Channel said an hour, and in the half hour you won't see we didn't get to see the Bigfoot giant link.
+I think we have to think about that. That we were hoping the special would be ninety minutes long, but Discovery Learning Channel said an hour, and in the half hour you won't see, we did go into the Bigfoot giant link.
 
 [00:56:39] Art Bell:  
 So unfortunately, Bigfoot suffered on the cutting room floor when you had to go to an hour.
@@ -890,7 +890,7 @@ And numerous of them. Ohio is, you know, it's one of the heaviest states for UFO
 That's right.
 
 [01:16:07] Brad Steiger:  
-All kinds of interesting things. I have some dear friends who live in Ohio, and you know, continually strange things happen in that state. And strange things happen all over, as we know.
+And there's all kinds of interesting things. I have some dear friends who live in Ohio, and you know, continually strange things happen in that state. And strange things happen all over, as we know.
 
 [01:16:20] Art Bell:  
 They do. Speaking of that, did you see that Issaquah photograph?

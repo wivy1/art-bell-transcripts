@@ -896,10 +896,10 @@ I do too, Elizabeth. We're at the top of an hour. Can you spend one more?
 I'll give it a try.
 
 [01:23:28] Art Bell:  
-Give it a try. All right. It sounds like you might be. Have you been doing a lot of talking? Quite a
+Give it a try. All right. It sounds like you might be. Have you been doing a lot of talking?
 
 [01:23:33] Elizabeth Clare Prophet:  
-Bit of talking, yes. And I caught the same cold that my son got. He's going on three years old.
+Quite a bit of talking, yes. And I caught the same cold that my son got. He's going on three years old.
 
 [01:23:39] Art Bell:  
 Uh huh. They're little. They're little germ carriers, Elizabeth. All right, stay right there. My guest is Elizabeth Clare Prophet. A bit of a cold, but I bet she makes it.

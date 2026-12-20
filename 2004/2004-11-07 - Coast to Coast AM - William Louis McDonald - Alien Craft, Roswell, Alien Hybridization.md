@@ -46,10 +46,10 @@ This is Art Bell.
 I have a ghost story for you.
 
 [00:19:27] Art Bell:  
-You- Well, listen, hon. We kind of reserve those away for special Ghost to Ghost nights, like-
+Well, listen, hon. We kind of reserve those away for special Ghost to Ghost nights.
 
 [00:19:35] Caller 1 (Jan):  
-We are out here in the rain in the middle of the night in the middle of the desert.
+We're out here in the rain in the middle of the night in the middle of the desert.
 
 [00:19:40] Art Bell:  
 I beg your pardon?

@@ -14,7 +14,7 @@ Well, welcome. Thank you. I'm in Houston, Texas, and glad to be on your show.
 Houston, huh? All right. How did- first of all, most people, as I've said, I, you know, I've read the story of Larry Walters to my audience a couple of times. The man who attached balloons to his wheelchair or wheelchair lawn chair. But a lot of people, I think, don't believe it's a real story for starters. How did you get onto this? And it is a real story, isn't it?
 
 [00:00:51] Mark Barry:  
-It is. And for those who are not familiar with the Lawnchair Pilot, you know when we explain this incredible, controversial story, most of your listeners probably will not believe what we're about to tell them. I mean, it's just a crazy story. But give you a little history. The reason why I put together and dedicated some research and a website for Larry Walters was a few years ago. I had an aviation website and I kind of stuck an article on there about Larry Walters. Next thing I knew, I was getting a bunch of emails from people from all over the world, basically saying, "Oh, come on! This is one of those urban legends, and you know, this is not true." And
+It is. And for those who are not familiar with the Lawnchair Pilot, you know when we explain this incredible, controversial story, most of your listeners probably will not believe what we're about to tell them. I mean, it's just a crazy story. But I'll give you a little history. The reason why I put together and dedicated some research and a website for Larry Walters was a few years ago. I had an aviation website and I kind of stuck an article on there about Larry Walters. Next thing I knew, I was getting a bunch of emails from people from all over the world, basically saying, "Oh, come on! This is one of those urban legends, and you know, this is not true." And
 
 [00:01:36] Art Bell:  
 Well, it does sound like one.
@@ -164,7 +164,7 @@ Well, I think it was a BB or a pellet gun. Because his intentions was to shoot t
 Good powers of observation on the part of a pilot who must have been passing the lawn chair, right? Fairly quickly.
 
 [00:09:12] Mark Barry:  
-Exactly. So you can imagine they wanted to report that or not.
+Exactly. So you can imagine if they wanted to report that or not.
 
 [00:09:15] Art Bell:  
 Well, he-
@@ -269,7 +269,7 @@ Well, all right. So we're back live, and if that was part number one, part numbe
 
 Now, I should also tell you, I'm working on a guest right now, who makes some pretty wild claims. He claims. Now he's got this contraption that I'm not sure about yet. I'm not sure about it at all. Using a Briggs and Stratton engine, and he apparently doesn't have a large enough engine to power a man. But he claims that just a little bit bigger Briggs and Stratton engine and this device would provide personal flight. You know, like a it would be a backpack kind of deal. And you know me, I'm absolutely riveted, fascinated with all of this sort of thing. And so I may pursue him as a guest. I'm not sure yet. I may pursue him as a guest. At any rate, I will continue to pursue these stories, and if you have not yet turned on your tape recorder, you should have. You know, for the background that I just gave you in the first segment, then you're going to want to get it on during the break because I'm telling you, folks, this audio is just it's beyond anything you've ever heard in your whole life. So, crank out a tape recorder and you'll have a little bit of history by the time the hour is over. At any rate, this half hour is over, and when we get back, we'll go right into the audio of what Larry Walters did, the actual communications by radio. Of course.
 
-[00:17:56] Ross Mitchell:  
+[00:17:56] Ross Mitchell (recording):  
 Reach Art Bell in the Kingdom of Nye from West of the Rockies, dial 1-800-618-8255. East of the Rockies. 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:18:46] Art Bell:  
@@ -285,7 +285,7 @@ Okay, so this where we hear this tape begin is when?
 Well, what you're about to hear is the actual conversations between Larry Walters, his ground crew, and the local and federal authorities. And the tape begins right after liftoff. Now, keep in mind, he had tied his lawn chair to the bumper of his Jeep, and there was a picture taken right before he took off. But what happened was he took off prematurely. The lines broke, and so your first thing you're going to hear is that he lost his glasses, and his girlfriend Carol is freaking out. Everything started off really bad, and so that's where you're gonna. That's where we're gonna start the tape, and it's gonna go about 12, 14.
 
 [00:19:37] Art Bell:  
-All right, sounds like he had about 20 balloons too many, and he dropped like a rocket.
+All right, sounds like he had about 20 balloons too many, and he took off like a rocket.
 
 [00:19:41] Mark Barry:  
 All right, he did. He did a little error on his calculations, but for the most part, it's an exciting tape to listen to.
@@ -294,7 +294,7 @@ All right, he did. He did a little error on his calculations, but for the most p
 All right, so okay, folks, here we go.
 
 [00:19:52] Larry Walters (recording):  
-You read me, anyone? Ron, the Inspiration, you read me, over. Right now, I can hear you. Okay, evidently I lost my glasses.
+Can you read me, anyone? Ron, the Inspiration, you read me, over. Right now, I can hear you. Okay, evidently I lost my glasses.
 
 [00:20:10] Carol Van Deusen (recording):  
 Ron, cut him down. You gotta cut him down if you can't see. Cut him down.
@@ -309,19 +309,13 @@ I copy. Are you sure you're okay? There's planes up there. We can hear them. Are
 I'm okay. Going through a thin fog layer, over.
 
 [00:20:39] Carol Van Deusen (recording):  
-Oh God, keep talking, Larry. So everybody can see you. We're an airplane.
+Oh God, keep talking, Larry. We can't see you. We hear airplanes.
 
 [00:20:45] Larry Walters (recording):  
 Okay, I'm, yeah, I'm okay. I'm rising. My altitude's 1,500 feet.
 
 [00:20:52] Carol Van Deusen (recording):  
-No, you're heading for the ocean. You do not want to go over the ocean, so you're gonna have to come down too.
-
-[00:20:57] Larry Walters (recording):  
-I don't want to go over the ocean, Sylvie.
-
-[00:20:58] Carol Van Deusen (recording):  
-You're going to have to come down soon. Listen to me.
+No, you're heading for the ocean. You do not want to go over the ocean, so you're going to have to come down soon. Listen to me.
 
 [00:21:01] Larry Walters (recording):  
 I'm coming over the fog. Over.
@@ -645,7 +639,10 @@ What information do you wish me to tell them at this time as to your location an
 The difficulty is, this is an unauthorized balloon launch. And I'm sorry, I know I'm interfering with federal airspace, and I'm sure my ground crew has alerted the proper authority. But just to call them and tell them that I'm okay.
 
 [00:33:49] Unknown Speaker 1 (recording):  
-Roger, that is a man-virus frequency. I'll stay on the frequency, over. Okay. All right, that is somebody standby this frequency. I'll stand by this frequency, over.
+Roger, that's affirmative. Stand by this frequency.
+
+[00:33:55] Larry Walters (recording):  
+I'll stay on the frequency. Over.
 
 [00:34:01] Larry Walters (recording):  
 Okay.
@@ -660,7 +657,7 @@ Oh, I think it went on for another hour or more even. I don't know the exact tim
 Yeah, his girlfriend was really losing it there.
 
 [00:34:34] Mark Barry:  
-Oh yeah, she's just is freaking out. I get and it's for his safety. She's concerned about his safety.
+Oh yeah, she just is freaking out. And it's for his safety. She's concerned about his safety.
 
 [00:34:39] Art Bell:  
 Of course.

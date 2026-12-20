@@ -1863,7 +1863,7 @@ And this kid says there was blood.
 Oh great! All right, here it comes. Stand by, everybody.
 
 [02:09:04] Brendan Cook (recording):  
-Is anyone here? Do they want to talk to me?
+Is anyone here? Does anyone want to talk to me?
 
 [02:09:14] Art Bell:  
 Ooh, that's awfully clear. very, very clear. There was blood.
@@ -1893,7 +1893,7 @@ All right, it's...
 I understand. It's coming up once more here, folks. Understand that what you're hearing is the result of hundreds of hours of work listening to basically nothing until you get to one of these EVPs here.
 
 [02:10:15] Brendan Cook (recording):  
-Anyone here? They want to talk to me?
+Is anyone here? Does anyone want to talk to me?
 
 [02:10:26] Art Bell:  
 Am I right? Hundreds of hours?

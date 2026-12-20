@@ -1415,7 +1415,7 @@ I've got a degree in philosophy. Happy to talk about that. Technically, no. As l
 Okay. West of the Rockies, you're on air with Professor Kosko. Hi.
 
 [02:44:45] Caller 8:  
-Hello, Art. Hello, Professor Kosko. I have a question about cryogenics. I mean, I'm of the belief that after the physical body dies, the person's spirit rather rapidly goes on. If he's the great white light, you know, eventually reincarnates or whatever. How in the heck is your spirit going to be convinced to wait around a cryogenics lab quite a few years until it's going to get downloaded back into the body?
+Hello, Art. Hello, Professor Kosko. I have a question about cryogenics. I mean, I'm of the belief that after the physical body dies, the person's spirit rather rapidly goes on to see the great white light, you know, eventually reincarnates or whatever. How in the heck is your spirit going to be convinced to wait around a cryogenics lab quite a few years until it's going to get downloaded back into the body?
 
 [02:45:09] Art Bell:  
 All right. Well, I don't want to depress you with this information, sir. But there was a 60 Minutes piece. Maybe you remember it?

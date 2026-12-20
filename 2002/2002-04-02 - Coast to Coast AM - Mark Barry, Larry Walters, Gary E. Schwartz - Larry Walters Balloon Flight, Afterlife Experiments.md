@@ -300,10 +300,10 @@ Okay, evidently I lost my glasses.
 Ron, cut! They cut him down. You gotta come down if you can't see. Cut him down.
 
 [00:24:14] Larry Walters (recording):  
-I've got my other glasses. I can see perfectly. Don't worry. Okay, okay, okay. Everything's a-okay. Notify all the proper authorities, etc.
+I've got my other glasses. I can see perfectly. Don't worry. Okay, okay, okay. Everything's a-okay. Notify all the proper authorities, etc. Do you copy? Over.
 
-[00:24:24] Carol Van Deusen (recording):  
-We copy. Over. I copy. Are you sure you're okay? There's planes up there. We can hear them. Are you okay?
+[00:24:31] Carol Van Deusen (recording):  
+I copy. Are you sure you're okay? There's planes up there. We can hear them. Are you okay?
 
 [00:24:38] Larry Walters (recording):  
 I'm okay. Going through a thin fog layer. Over.
@@ -654,7 +654,7 @@ Oh, I think it went on for another hour or more, even. I don't know the exact ti
 Yeah, his girlfriend was really losing it there.
 
 [00:38:34] Mark Barry (recording):  
-Oh yeah, she's just is freaking out. I get this for his safety; she's concerned about his safety. But
+Oh yeah, she just is freaking out. And it's for his safety. She's concerned about his safety. But
 
 [00:38:39] Art Bell (recording):  
 Of course.

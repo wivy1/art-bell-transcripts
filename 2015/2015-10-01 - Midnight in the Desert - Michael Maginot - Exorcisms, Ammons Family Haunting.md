@@ -979,7 +979,7 @@ And so and then we come to there's this bike tunnel under a very busy street, an
 You were headed straight for those kids.
 
 [01:59:09] Michael Maginot:  
-Yeah. So and luckily, and if the kids didn't, you know, they all went. Some went one way, someone the other way. Some froze. I mean, it would have been disastrous.
+Yeah. So and luckily, and if the kids didn't, you know, they all went. Some went one way, some went the other way. Some froze. I mean, it would have been disastrous.
 
 [01:59:20] Art Bell:  
 Right.

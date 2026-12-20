@@ -974,7 +974,7 @@ Hi. In your case, I would say there is a good possibility that observing crop ci
 So, are are you suggesting that he just you know his imagination went wild with what he saw?
 
 [01:27:38] Caller 7:  
-No, not that his imagination went wild. That his imagination put together, and maybe it is. Maybe those crop circles are from aliens. I keep an open mind about it. It's just that most of the people who look into them say that same thing. Oh, I can debunk ninety-two percent of them, and the other two percent are real. Or maybe the other three percent are just by some very clever Englishmen who have too much time on their hands and they paint the best.
+No, not that his imagination went wild. That his imagination put together, and maybe it is. Maybe those crop circles are from aliens. I keep an open mind about it. It's just that most of the people who look into them say that same thing. Oh, I can debunk 93% of them, and the other 3% are real. Or maybe the other 3% are just by some very clever Englishmen who have too much time on their hands and they paint the best.
 
 [01:28:12] Art Bell:  
 Yeah, yeah, could be.

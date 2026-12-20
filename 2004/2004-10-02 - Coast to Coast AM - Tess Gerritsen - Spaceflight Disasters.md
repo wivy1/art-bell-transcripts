@@ -2347,7 +2347,7 @@ Yes. Hi, Art. Excellent show tonight. This is Orville calling from Miami, Florid
 Way to go.
 
 [02:43:52] Caller 13 (Orville):  
-Have a question for your caller, for your guest. Earlier, when you were discussing Gravity, you said that there was a range safety officer that had the ability to destroy the shuttle if it went over a populated area. And then later in the discussion of Gravity, you said that if all the astronauts died before the retro rockets were fired, that the shuttle would probably stay in orbit for several months, being an embarrassment to NASA. Why wouldn't NASA use the range safety officer's explosives to destroy the shuttle in that case?
+Have a question for your caller, for your guest. Earlier, when you were discussing Gravity, you said that there was a range safety officer that had the ability to destroy the shuttle if it went over a populated area. And then later in the discussion of Gravity, you said that if all the astronauts died before the retro rockets were fired, that the shuttle would probably stay in orbit for several months, being an embarrassment to NASA. Why would NASA use the range safety officer's explosives to destroy the shuttle in that case?
 
 [02:44:24] Tess Gerritsen:  
 Well, I never, I never thought about that. I guess they would have the capability of doing it if they wanted to. A good point. I hadn't thought about that, but that was all - all I remember is that was what the PAO told me was that their worst nightmare was having one up there for four to five months.

@@ -1781,10 +1781,16 @@ Sharia law.
 Sir, I'm going to have to leave the line, and you can have another one. Okay.
 
 [01:39:37] Caller 23:  
-Okay. You cut me off.
+Okay. Are you cutting me off?
 
 [01:39:38] Art Bell:  
-Yeah, I am. Okay, I'm cutting you off. Thank you, and have a good day. You're on the air. This is Midnight. Hello.
+Yeah, I am.
+
+[01:39:39] Caller 23:  
+Okay, that's fine.
+
+[01:39:40] Art Bell:  
+I'm cutting you off. Thank you, and have a good day. You're on the air. This is Midnight. Hello.
 
 [01:39:46] J.C. Webster:  
 Let me speak to Mister Bell immediately.
@@ -2486,7 +2492,7 @@ See what that would do.
 Right.
 
 [02:09:03] Caller 30:  
-And I put it into neutral, and the car jolted, and it slowed down. And then I said, okay, I had to try and steer it over to the side. I got it over to a big there was a big shoulder, and it was kind of near civilization. And I managed to get it over there, and the brake worked, and the accelerator worked, and I just sat there. The whole thing had taken about 20 seconds or so. Those were the longest 20 seconds.
+And I put it into neutral, and the car jolted, and it slowed down. And then I said, okay, I had to try and steer it over to the side. I got it over to a big there was a big shoulder, and it was kind of near civilization. And I managed to get it over there, and the brake worked, and the accelerator worked, and I just sat there. The whole thing had taken about 20 seconds or so. Those were the longest 20 seconds of my life.
 
 [02:09:39] Art Bell:  
 I bet they were. That is scary. And you're right.

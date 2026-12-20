@@ -1138,14 +1138,23 @@ So I mean, it's just such a weird context of this woman asking me, "Am I alone?"
 [01:11:38] Art Bell:  
 Here it is.
 
-[01:11:48] Unknown Speaker 1 (recording):  
+[01:11:42] Unknown Speaker 1 (recording):  
 Are you alone?
 
-[01:11:50] Brendan Cook (recording):  
-It's acting weird.
+[01:11:45] Brendan Cook (recording):  
+That didn't work.
 
-[01:11:52] Art Bell:  
-Wow. Are you alone? Are you alone? Well, there's nothing. You know, that's absolutely clear. While there are some of them that are perhaps difficult to understand, there's nothing hard to understand about that. That voice asks, "Are you alone?" Now, is it your impression, Brendan, that that was addressed to you?
+[01:11:48] Art Bell:  
+Wow.
+
+[01:11:49] Unknown Speaker 1 (recording):  
+Are you alone?
+
+[01:11:51] Unknown Speaker 1 (recording):  
+Are you alone?
+
+[01:11:54] Art Bell:  
+Well, there's nothing. You know, that's absolutely clear. While there are some of them that are perhaps difficult to understand, there's nothing hard to understand about that. That voice asks, "Are you alone?" Now, is it your impression, Brendan, that that was addressed to you?
 
 [01:12:17] Brendan Cook:  
 Yeah, yeah, I would think so. But I think that's mainly just because I was there and I know, you know, how it was set up in the context of how it happened. I would think that it was directed towards me, but at the same time, it may have been, you know, like some of these other EVP recordings where it has absolutely nothing to do with what we were doing at the time.
@@ -1980,14 +1989,26 @@ And I seem to remember playing that on your show, and you didn't like that too m
 [02:12:29] Art Bell:  
 I don't think I did, yeah.
 
-[02:12:32] Barbara McBeath:  
-All right, we got the name Alma Berg also.
+[02:12:32] Art Bell:  
+All right.
 
-[02:12:34] Art Bell:  
-That's right, Alma Berg. Did you trace that then to when you have a first and last name? That's really something.
+[02:12:33] Barbara McBeath:  
+We got the name Alma Berg also.
+
+[02:12:34] Brendan Cook:  
+That's right.
+
+[02:12:35] Art Bell:  
+Alma Berg. Did you trace that then to—when you have a first and last name, that's really something.
 
 [02:12:41] Brendan Cook:  
-Actually, we did find a headstone there in the cemetery that we recorded that
+Actually, we did find a headstone.
+
+[02:12:43] Barbara McBeath:  
+We had a headstone there.
+
+[02:12:44] Brendan Cook:  
+In the cemetery that we recorded that.
 
 [02:12:46] Art Bell:  
 Alma Berg, I remember the name. Okay, we've got to move here. We've been slow. Eleven.
@@ -2528,6 +2549,24 @@ Yes. In this one, this is still at the mortician's home, and I was setting up eq
 
 [02:42:00] Art Bell:  
 Tell your friend to run. All right, here we go.
+
+[02:42:03] Barbara McBeath (recording):  
+Right there.
+
+[02:42:04] Roger McBeath (recording):  
+Yeah.
+
+[02:42:05] Barbara McBeath (recording):  
+Okay.
+
+[02:42:06] Unknown Speaker (recording):  
+Tell your friend to run.
+
+[02:42:11] Unknown Speaker (recording):  
+Tell your friend to run.
+
+[02:42:15] Unknown Speaker (recording):  
+Tell your friend to run.
 
 [02:42:16] Art Bell:  
 Now, is there any question about that? Not to me. It's "tell your friend" or "your friends," I'm not sure about that part, "to run." And if I heard that, I'd be running. Listen again.

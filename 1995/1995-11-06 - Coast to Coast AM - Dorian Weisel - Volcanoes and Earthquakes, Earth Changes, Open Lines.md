@@ -238,7 +238,7 @@ All right. Listen, we're glad to be in New York.
 All right, and Art, have a nice day. It's great listening to you and Howard Stern Baba Booey.
 
 [00:16:39] Art Bell:  
-All right, take care, Howard. Nice to see Howard doing earlier today. Howard was appeared somewhere in drag, and with his hair as long as it is, he probably looked okay. Baba Booey, west of the Rockies, you're on the air. Hello.
+All right, take care, Howard. What did I see Howard doing earlier today? Howard was appeared somewhere in drag, and with his hair as long as it is, he probably looked okay. Baba Booey, west of the Rockies, you're on the air. Hello.
 
 [00:17:02] Caller 3 (Chris):  
 Hello. My name is Chris, and I'm calling from Nampa, Idaho.
@@ -1180,7 +1180,7 @@ Well, that's true.
 That is. If you want to give another bend to your concept of quickening, you know it's essentially what I believe. I see all the people around me going through is an internal search for a betterment, a way, and and they're still bouncing up against a wall. They're still trying their damnedest to be good people, and somehow hitting hard. And to to have so much hell on this earth, so many starving people, so many hurt people, so many people trying and not accomplishing.
 
 [01:26:42] Art Bell:  
-Okay, look, we're at the we're at the we're at the top of the hour, so we got to go. We'll sum up this hour by saying, "Don't fear the reaper."
+Okay, look, listen to me, listen to me, Dorian. We're at the top of the hour, so we got to go. We'll sum up this hour by saying, "Don't fear the reaper."
 
 [01:26:52] Dorian Weisel:  
 Amen.

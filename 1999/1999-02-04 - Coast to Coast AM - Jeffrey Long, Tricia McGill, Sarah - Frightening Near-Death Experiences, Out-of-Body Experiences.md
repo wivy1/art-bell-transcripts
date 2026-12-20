@@ -456,8 +456,8 @@ I mean, you sound articulate. You sound like a housewife. You sound pretty norma
 [00:32:41] Sarah:  
 Oh, I am. I well, I listen to you, so I don't know.
 
-[00:32:46] Art Bell:  
-Well, I put you out there a notch or so. Okay,
+[00:32:45] Art Bell:  
+Well, all right. Well, I put you out there a notch or so. Okay,
 
 [00:32:49] Tricia McGill:  
 You're not that normal then.

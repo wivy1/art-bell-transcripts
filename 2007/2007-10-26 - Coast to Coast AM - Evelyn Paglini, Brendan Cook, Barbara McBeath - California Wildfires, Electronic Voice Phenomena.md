@@ -2068,13 +2068,13 @@ Okay. Now this one, I was in the basement, and you're going to hear me say, "Is 
 Was blood. Okay. Great. Here we go.
 
 [01:57:19] Brendan Cook (recording):  
-Anyone here? Do you want to talk to me?
+Anyone here? Does anyone want to talk to me?
 
 [01:57:28] Art Bell:  
 No question about that. Here it is again, very quickly.
 
 [01:57:34] Brendan Cook (recording):  
-Anyone here? Do you want to talk to me? Oh.
+Anyone here? Does anyone want to talk to me? Oh.
 
 [01:57:44] Art Bell:  
 Oh, oh, guys! I hadn't heard that one before. There was blood. Bad, bad, bad, bad. All recorded in a witch's house. And when we come back, the balance of what they found, or no, what they heard after they left the witch's house and sat down and listened to the recording. EVPs. I'm Art Bell. The high desert, actually, adjacent to Area 51, kind of an eerie area, all by itself. Brendan Cook, Barbara McBeath, are my guests. GIS. They record. Well, they record voices from the other side, and there was quite a reaction to that. That little water segment we did a moment ago, we may have to return to it. I've got a couple of comments that I'll pass on to you from listeners who heard it. In a moment, once again, the GIS and you two, a couple of responses, many really. But Steve R from Wisconsin says, "Hey Art, can you play the clip with the kid being drowned by his mother again? I just want to make sure that I'll never be able to sleep again." Or Josh in Salt Lake City, up near y'all, Art. In the last EVP from the exchange, is it possible that the voices we heard were that of a mother killing her child, and the low male voice was that of a demon telling the mother to do it? And the event was so horrible that all three voices were picked up.

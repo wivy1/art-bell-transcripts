@@ -103,14 +103,44 @@ Sir. I understood, doctor. Okay. Yes, sir.
 [00:36:40] William O'Neil (recording):  
 All right, doctor. I'm sorry. I was lighting a cigarette.
 
-[00:36:51] Tape recording:  
-Very well, doctor. One one one two three four five.
+[00:36:51] William O'Neil (recording):  
+Very well, Doctor.
+
+[00:36:52] Dr. Mueller (recording):  
+One, one, one, two, three, four, five.
 
 [00:37:22] George Meek (recording):  
 Well, Mary's little lamb certainly is adding to its claim to immortality. But since one of the first rules of science is that of replication, nothing could be more gratifying than to have Doctor Mueller's conversation confirmed that we have at last established meaningful instrumental communication with a person who has shed his physical body. Now, thanks to Dr. Mueller's contributions to the new communication systems, we want to share a remarkable conversation with another communicator. What makes it remarkable is that he says he died 151 years ago. Fred Ingstrom, which is how he identifies himself, says he lived in a rural area in Virginia and died in 1830. Our check of the scanty birth records of that place and time has not yet confirmed his existence then. But as you learned in the magic of living forever, serial time, as we know it, does not exist in the world of the spirit. When you listen to this next conversation, observe that this quality of Fred Ingstrom's voice, while still robot-like, is vastly better than that of Doc Nick's voice at the time of our first breakthrough.
 
 [00:38:29] Tape recording:  
-Okay. I understand. Now let me simply make a little What do you think? Oh, boy! What a blast! Oh, boy! What a blast! Now, go ahead and laugh. Okay, go, go, go. I see you. I'll make a change in it. Now, I'll say something. Now, give me a count of five. One, two, three, four, five, six... It's down there like a robot. I doubt that very much. I'm going to change it back again. Now give me a count of five. Again. Sorry! I can't. Wait a minute. Sorry! Sorry! Sorry! Sorry! Sorry! Sorry! Yeah, I heard you. Wait a minute. I'll get another count of five. One, two, three. 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 22 23 26 27 29 30 31 Oh, what's that you see there? All the stockings in my life. Oh, that's right. Yes, you are very good. Oh, okay. Oh, boy. I'm glad you have a sense of humor. Well, if you can hear me, you'll be able to hear... You'll be able to hear that because I'll make a tape of it, okay? Okay, yeah, oh boy, that'll be fine. Oh boy, oh boy, that's right, you're 57, but you were married, how long have you been married, Bill? Uh, about eight years. Oh, well, so, uh, how old are you, Bill? I'm 63. Oh boy. And I thought you'd maybe get some money from my kids. Well, mentally, I feel like I'm in my 20s, but when I shave, my mirror says, "Who are you fooling, old man?"
+Okay. I understand. Now let me simply make a little What do you think? Oh, boy! What a blast! Oh, boy! What a blast! Now, go ahead and laugh. Okay, go, go, go. I see you. I'll make a change in it. Now, I'll say something. Now, give me a count of five. One, two, three, four, five, six... It's down there like a robot. I doubt that very much. I'm going to change it back again. Now give me a count of five. Again. Sorry! I can't. Wait a minute. Sorry! Sorry! Sorry! Sorry! Sorry! Sorry! Yeah, I heard you. Wait a minute. I'll get another count of five. One, two, three. 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 22 23 26 27 29 30 31 Oh, what's that you see there? All the stockings in my life. Oh, that's right. Yes, you are very good. Oh, okay.
+
+[00:40:42] William O'Neil (recording):  
+Oh, boy. I'm glad you have a sense of humor. Well, if you can hear me, you'll be able to hear that because I'll make a tape of it, okay?
+
+[00:40:52] Fred Ingstrom (recording):  
+Okay, yeah. Oh, boy, that'll be fine. Oh, boy. Oh, boy, that's right, you mentioned you were married. How long have you been married, Bill?
+
+[00:41:04] William O'Neil (recording):  
+About eight years.
+
+[00:41:07] Fred Ingstrom (recording):  
+Oh, well—how old are you, Bill?
+
+[00:41:15] William O'Neil (recording):  
+I'm 63.
+
+[00:41:16] Fred Ingstrom (recording):  
+Oh, boy. And I thought maybe you were in your 20s.
+
+[00:41:24] William O'Neil (recording):  
+Well, mentally, I feel like I'm in my 20s, but when I shave, my mirror says, "Who are you fooling, old man?"
+
+[00:41:46] William O'Neil (recording):  
+Yeah, it's okay, Fred. Good night.
+
+[00:41:50] Fred Ingstrom (recording):  
+Good night.
 
 [00:42:00] George Meek (recording):  
 The following examples of Dr. Mueller's voice are taken from many hours of two-way conversations with him, some of which lasted for half an hour or more. These tapes represent the present limited capability of the electromagnetic etheric device we call Spiricom, a word coined by taking portions of the two words spirit and communication. This particular device is called Spiricom Mark Four.

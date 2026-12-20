@@ -1528,10 +1528,10 @@ Yep. There's been a number of really good controlled tests of water witches in a
 You're telling me they couldn't.
 
 [01:56:01] Michael Shermer:  
-And they can't. No, they never do. They have never once been able to do this under lots. Not just boxes. Sometimes they have pipes running through. Some pipes have water. They don't. The experiments get more or less elaborate, but they always they are never never able to find the water greater than randomly guessing. Yeah.
+And they can't. No, they never do. They have never once been able to do this. Not just boxes. Sometimes they have pipes running through. Some pipes have water. They don't. The experiments get more or less elaborate, but they are never able to find the water greater than randomly guessing. Yeah.
 
 [01:56:20] Art Bell:  
-No kidding. So it's just not a thing to it.
+No kidding. So there's just not a thing to it?
 
 [01:56:23] Michael Shermer:  
 No, there's not. I mean, people can find water, but that doesn't mean they're that that they're doing it by that effect. It's just that there's a lot of groundwater, and if you make enough guesses, you're going to be right.

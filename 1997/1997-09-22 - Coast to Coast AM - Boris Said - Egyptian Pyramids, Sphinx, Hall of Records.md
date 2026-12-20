@@ -380,7 +380,7 @@ Yes.
 All right. What I'm going to want to do is again tell everybody the photographs we're about to discuss are on my website. If you wish to go see them at `www.artbell.com`, and so with that in mind, we'll take the photographs one by one. So you paid somebody twenty bucks.
 
 [00:56:15] Boris Said:  
-Take me down the well. To take me down a well, take me down an iron ladder, a rusty iron ladder.
+To take me down a well, take me down an iron ladder, a rusty iron ladder.
 
 [00:56:23] Art Bell:  
 Where was this well?
@@ -1400,10 +1400,10 @@ Most would. Most would. Most Christians believe, I think, that modern civilizati
 Well, yeah, that would be Ussher's chronology. But I'm just saying the Institute for Christian Research, which believes in a 10,000-year time period, does say the further back you go in time, the more advanced the civilization gets, and the theory being, you know, God created us advanced to begin with, and we degraded.
 
 [02:17:15] Art Bell:  
-Well, or some something catastrophic came along. Boris, here's a good question for you. Somebody faxed and said, "Look, I don't think there was any previous civilization, and the reason I don't believe that is because there is no garbage. There's no there's nothing left. Where are all the artifacts of this ancient civilization? Their modes of transportation, their buildings, whatever they might have had that was magnificent or large. Where is it?" Well, maybe it's deeper.
+Well, or some something catastrophic came along. Boris, here's a good question for you. Somebody faxed and said, "Look, I don't think there was any previous civilization, and the reason I don't believe that is because there is no garbage. There's no there's nothing left. Where are all the artifacts of this ancient civilization? Their modes of transportation, their buildings, whatever they might have had that was magnificent or large. Where is it?"
 
-[02:17:45] Boris Said:  
-We've only scratched the surface. Don't forget, there is a fossil of a sea urchin on the back of the Sphinx that was under seawater millions of years ago. Who knows how deep the stuff is buried? I mean, that's our that's Mark Lehner's argument. Show me a potsherd. Show me one shred of an ancient civilization. But that's because we assume that ancient civilizations left that kind of garbage because that's what we leave.
+[02:17:42] Boris Said:  
+Well, maybe it's deeper. We've only scratched the surface. Don't forget, there is a fossil of a sea urchin on the back of the Sphinx that was under seawater millions of years ago. Who knows how deep the stuff is buried? I mean, that's our that's Mark Lehner's argument. Show me a potsherd. Show me one shred of an ancient civilization. But that's because we assume that ancient civilizations left that kind of garbage because that's what we leave.
 
 [02:18:09] Art Bell:  
 You say there's a sea urchin.

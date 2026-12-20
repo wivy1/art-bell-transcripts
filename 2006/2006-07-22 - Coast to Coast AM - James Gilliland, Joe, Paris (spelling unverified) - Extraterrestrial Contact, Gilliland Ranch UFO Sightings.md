@@ -985,7 +985,7 @@ Yes, the best way is to go to the website when it gets back up, which is `eceti.
 2092.
 
 [02:02:27] James Gilliland:  
-And hopefully we're on Pacific Standard Time, so it'd be good to call us, you know, between you know nine and nine and six or so.
+And hopefully we're on Pacific Standard Time, so it'd be good to call us, you know, between, you know, nine and six or so.
 
 [02:02:34] Art Bell:  
 All right, you've got it, 509-395-2092. Hold on, James. We'll be right back. And when we get back, we're going to allow the audience to ask questions. And if you've been listening carefully and don't have questions by now, well, if you don't have questions, you haven't - you've not been listening. From the high desert - whoops! You see, I did it. From Manila in the Philippines. I'm Art Bell.

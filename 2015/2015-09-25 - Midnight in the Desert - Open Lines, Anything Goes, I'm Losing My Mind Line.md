@@ -2422,7 +2422,7 @@ Oh my god!
 Yeah, I have pictures of him in the stands and stuff.
 
 [02:00:41] Art Bell:  
-So in other words, passed about that been a bunch of soulless people being born, and we are now bearing the brunt of that.
+So in other words, past about that date, it's been a bunch of soulless people being born, and we are now bearing the brunt of that.
 
 [02:00:52] Caller 30 (Quake Guy):  
 Well, so many people died during the war, right? And then so many others came afterwards with the great baby boom. And somewhere along the way, I just think that there's just not enough souls for all the bodies going around.

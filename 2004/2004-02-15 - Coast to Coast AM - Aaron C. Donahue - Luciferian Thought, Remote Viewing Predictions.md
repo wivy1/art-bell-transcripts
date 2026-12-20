@@ -1172,7 +1172,7 @@ Now, the legs of Spider Woman are the four angels guarding the gates of Eden. It
 Yes.
 
 [01:39:40] Aaron C. Donahue:  
-What we're going to do is we're going to look at our Earth's chemistry, and we're going to relate it to that chemistry there, and we're going to realize something has gone terribly wrong. It'll be an indirect result of this work. We're going to realize with science, hardcore science, we're not coming back here. That planet Earth is going to have eventually an atmosphere like Venus. Can't come back.
+What we're going to do is we're going to look at our Earth's chemistry, and we're going to relate it to that chemistry there, and we're going to realize something has gone terribly wrong. It'll be an indirect result of this work. We're going to realize with science, hardcore science, we're not coming back here. That planet Earth is going to have eventually an atmosphere like Venus. We can't come back here.
 
 [01:40:05] Art Bell:  
 That would be very troublesome for us. Now, so, but the original question, Aaron, was how is this preventable?

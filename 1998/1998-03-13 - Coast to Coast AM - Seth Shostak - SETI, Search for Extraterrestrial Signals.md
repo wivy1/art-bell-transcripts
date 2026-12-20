@@ -569,10 +569,10 @@ Almost like a lockout on a scanner, just locking that one out.
 You got it.
 
 [00:41:55] Art Bell:  
-Okay. So the satellites you really have to worry about are these polar orbiters that are all over the place and the defense satellites and no doubt Russia's and China's and everybody else's satellites that are
+Okay. So the satellites you really have to worry about are these polar orbiters that are all over the place and the defense satellites and no doubt Russia's and China's and everybody else's satellites that are crisscrossing all over the place.
 
 [00:42:11] Seth Shostak:  
-Crisscrossing all over the place. That's the trouble. Yeah, those are the kinds of things that the ones that come and go. Those are the hardest ones to discriminate against. Although, as I say, with this two two antenna scheme, we've been fairly successful. In fact, unlike the early experiments that used to be done in this field, we don't end up after a year of observing with a drawer full of interesting candidates. You see, we check everyone out, and we've been able to do that.
+That's the trouble. Yeah, those are the kinds of things that the ones that come and go. Those are the hardest ones to discriminate against. Although, as I say, with this two two antenna scheme, we've been fairly successful. In fact, unlike the early experiments that used to be done in this field, we don't end up after a year of observing with a drawer full of interesting candidates. You see, we check everyone out, and we've been able to do that.
 
 [00:42:35] Art Bell:  
 Everyone.

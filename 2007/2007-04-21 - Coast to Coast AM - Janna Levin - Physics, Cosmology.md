@@ -304,7 +304,7 @@ I was just listening to that gentleman talking about 9/11. Were y'all aware that
 No, I was not aware.
 
 [00:36:11] Caller 11:  
-You were aware?
+You weren't aware?
 
 [00:36:12] Art Bell:  
 Oh,

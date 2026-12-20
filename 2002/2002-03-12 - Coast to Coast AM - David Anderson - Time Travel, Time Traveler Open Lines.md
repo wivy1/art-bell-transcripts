@@ -155,7 +155,7 @@ Oh, wow, that's awesome! Right.
 Anyway, you're going to give back. What?
 
 [00:08:19] Caller 1 (Connor):  
-Whatever the students need to talk to me about. I mean, if they needed talking about something, you know.
+Whatever the students need to talk to me about. I mean, if they need to talk to me about something, you know.
 
 [00:08:24] Art Bell:  
 Do you have any as senior? If you if you if you are elected, do you have power to help them?
@@ -1312,7 +1312,7 @@ So the sun pulls it, actually, doesn't it?
 Yeah, it actually twists space and time around it. The the the the element of gravity itself can can dilate or change time. The fact that a massive body is spinning it adds another small effect to that dilation that is called frame dragging.
 
 [01:08:10] Art Bell:  
-All right, all right. You know, I can buy that. So taking that as the basis of something that can occur, you've designed the time warp field generator, and you claim that you can actually change. What's the right way to put it? Achieve time dilation, using your phrase, with lower energy levels. How low, relatively, can you begin to see? Because after all, even though a planet may not exert a lot of pressure on time and space, you have shown it does exert some. Yes. How do you then distill this to achieve it at a lower energy level? Those are planets. Got a lot of energy after all.
+All right, all right. You know, I can buy that. So taking that as the basis of something that can occur, you've designed the time warp field generator, and you claim that you can actually change. What's the right way to put it? Achieve time dilation, using your phrase, with lower energy levels. How low, relatively, can you begin to see? Because after all, even though a planet may not exert a lot of pressure on time and space, you have shown it does exert some. Yes. How do you then distill this to achieve it at a lower energy level? Because a planet's got a lot of energy after all.
 
 [01:08:56] David Anderson:  
 Well, I'd like to go back and first comment on your question from Dr. Kaku, and I have a lot of respect for Dr. Kaku. His work is phenomenal. His view he presented is a very common view today, that that time travel to actually control or alter time rates would take a massive amount of energy.

@@ -2185,10 +2185,16 @@ It's just. It's. I think nobody thinks it's going to happen on their watch becau
 Not on our watch, right?
 
 [02:43:17] Art Bell:  
-Well, wild card line. You're on the air with Major Ed Dames. Hello. Hello. Yes, sir.
+Well, wild card line. You're on the air with Major Ed Dames. Hello.
+
+[02:43:22] Caller 9:  
+Hello?
+
+[02:43:23] Art Bell:  
+Yes, sir.
 
 [02:43:24] Caller 9:  
-Hi. Could you elaborate a little bit on the about? I heard you talking about different dimensions in time.
+Hi. Could you elaborate a little bit on—about—I heard you talking about different dimensions in time.
 
 [02:43:33] Edward A. Dames:  
 Yeah, yeah.
@@ -2197,7 +2203,7 @@ Yeah, yeah.
 I experienced some things about there.
 
 [02:43:41] Edward A. Dames:  
-What are these? A lot of these abductions, for instance, the gentleman that was our guest last night, Robert Miles.
+A lot of these abductions, for instance, the gentleman that was our guest last night, Robert Miles.
 
 [02:43:50] Art Bell:  
 Yes.

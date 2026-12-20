@@ -2108,13 +2108,13 @@ And we just began to get a great deal of interference. Yeah.
 Sometimes that does that.
 
 [02:04:20] Art Bell:  
-How's that?
+How's that? Much better.
 
 [02:04:22] Caller 22 (Dave):  
-Much better. Yes, but the you know it's the that was the only one of those natures. That
+Yes, but, you know, that was the only one of those natures. Isn't that even strange?
 
 [02:04:30] Art Bell:  
-Strange. Strange indeed. All right. Well, thank you. A brain aneurysm, and then the not only do the visions disappear, but the dreams, for the most part, except for one that he couldn't talk about, disappear as well. And again, I say it again: our brains really are the final frontier. There's so much we can learn. Wildcard line, you're on the air. Hi.
+Strange indeed. All right. Well, thank you. A brain aneurysm, and then the not only do the visions disappear, but the dreams, for the most part, except for one that he couldn't talk about, disappear as well. And again, I say it again: our brains really are the final frontier. There's so much we can learn. Wildcard line, you're on the air. Hi.
 
 [02:04:56] Caller 23 (Marianne):  
 Oh, good evening, Art. Thank you for taking my call.

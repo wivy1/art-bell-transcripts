@@ -1049,7 +1049,7 @@ Hey, this is Billy. How y'all doing today?
 Fine, Billy.
 
 [02:38:15] Caller 9 (Billy):  
-Good. I got a couple. I got a couple questions. I got a point that I got a point to make. And first of all, you've read that you're all over the we're all over the page here. First thing you know, first thing we get. First we get we got a creator, which is the Lord, right? Okay. So you want you need a biological point. Well, let's just say here, if an alien kidnapped us and was was not thinking as, would you think that he would need a biological point too? You know, everything is molecular and made up by molecular. And if you have a creator, the creator lets made the the molecular thing for it. You know what I'm saying?
+Good. I got a couple. I got a couple questions. I got a point that I got a point to make. And first of all, you've read that you're all over the we're all over the page here. First thing you know, first thing we get. First we get we got a creator, which is the Lord, right? Okay. So you want you need a biological point. Well, let's just say here, if an alien kidnapped us and was dissecting us, would you think that he would need a biological point too? You know, everything is molecular and made up by molecular. And if you have a creator, the creator lets made the the molecular thing for it. You know what I'm saying?
 
 [02:39:05] Art Bell:  
 Okay, Mike. This is your your Mike. If you're breathing into the phone,

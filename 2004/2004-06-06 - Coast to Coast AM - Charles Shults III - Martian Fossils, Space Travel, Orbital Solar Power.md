@@ -26,7 +26,7 @@ Okay, my name is Jennifer.
 Hi, Jen.
 
 [00:15:40] Caller 1 (Jennifer):  
-This is Art Bell.
+This is Art Bell?
 
 [00:15:41] Art Bell:  
 Uh huh.

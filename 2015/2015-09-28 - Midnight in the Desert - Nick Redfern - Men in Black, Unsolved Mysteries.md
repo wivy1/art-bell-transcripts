@@ -843,7 +843,7 @@ No, most. I mean, with the new book, I think there are only two people who didn'
 Okay, all right, I understand. I'm just telling you that people do.
 
 [02:14:43] Nick Redfern:  
-Oh no, no, no, I understand that. I mean, I understand people's concerns. That you know, I always try and get people to speak on the record, and I think that's an important thing. I think sometimes the problem we have with the men in black mystery is people are so frightened by these experiences that that can make them reluctant to speak out publicly, and I do totally understand that. But I always try, you know, where possible to encourage people to go public if they want, and if they don't, obviously, you know, I don't push them. That's you know, I'm not in the business of forcing people.
+Oh no, no, no, I understand that. I mean, I understand people's concerns. That you know, I always try and get people to speak on the record, and I think that's an important thing. I think sometimes the problem we have with the men in black mystery is people are so frightened by these experiences that that can make them reluctant to speak out publicly, and I do totally understand that. But I always try, you know, where possible to encourage people to go public if they want, and if they don't, obviously, you know, I don't push them. That's you know, I'm not in the business of forcing people at all.
 
 [02:15:16] Art Bell:  
 Understood. All right, all right. Understood. Look, first time caller line again. You're on the air with Nick Redfern. Hi.

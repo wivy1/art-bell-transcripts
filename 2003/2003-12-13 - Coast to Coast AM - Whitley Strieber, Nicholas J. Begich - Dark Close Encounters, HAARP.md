@@ -368,7 +368,7 @@ Absolutely, and maybe, just maybe, the close encounter experience is beginning t
 As we would step on ants.
 
 [00:34:06] Whitley Strieber:  
-As we exactly, with the same kind of indifference. And are they treating us as we treat others? Would it improve if we got better? Or are they just?
+Exactly, with the same kind of indifference. And are they treating us as we treat others? Would it improve if we got better? Or are they just simply bad?
 
 [00:34:18] Art Bell:  
 And another question for you is: Are we getting better? I don't think so.

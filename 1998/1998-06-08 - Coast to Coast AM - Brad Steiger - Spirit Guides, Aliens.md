@@ -1177,13 +1177,19 @@ Right.
 But here's the gentleman who said past fifty. I mean, he's had this, and now it's beginning to diminish.
 
 [01:47:31] Brad Steiger:  
-I would think it might be something that that your own individual quest is telling you to emphasize. And of course, not knowing, you know, the details of your life, I couldn't be more specific. But to ask questions like, "Do you do drugs? Do you drink?" I think these things probably get in the way. Is he still on the line?
+I would think it might be something that that your own individual quest is telling you to emphasize. And of course, not knowing, you know, the details of your life, I couldn't be more specific.
+
+[01:47:44] Art Bell:  
+But to ask questions like, "Do you do drugs? Do you drink?" I think these things probably get in the way.
+
+[01:47:54] Brad Steiger:  
+Is he still on the line?
 
 [01:47:55] Art Bell:  
-No, no, no.
+No, no, no. Oh, oh, oh! I'm playing it safe here. I'm saying you could ask questions like that.
 
-[01:47:55] Brad Steiger:  
-Oh, oh, oh! I'm playing it safe here. I'm saying you could ask questions like that. Well, you can, and again, is there, like you said, the comforter, which in Christian context is the Holy Spirit. We know. He says he doesn't feel that. It seems the people, and no, this is not judgmental. I'm just saying the feedback I'm getting is that people who are contacting me seem to be feeling it more, and seem to be feeling the intensity of these times, whether you consider them the end times, the transition times, or simply, you know, we're hitting year two thousand and it has no other meaning than that. But there is an atmosphere, there is an attitude, there is a flavor to these times. There's no question about that. However, you want to define it, and it seems me the majority of people I'm hearing from are feeling an intensification right now. So, again, you know, we would have to visit with the gentleman much in greater detail to be able to be specific.
+[01:48:00] Brad Steiger:  
+Well, you can, and again, is there, like you said, the comforter, which in Christian context is the Holy Spirit. We know. He says he doesn't feel that. It seems the people, and no, this is not judgmental. I'm just saying the feedback I'm getting is that people who are contacting me seem to be feeling it more, and seem to be feeling the intensity of these times, whether you consider them the end times, the transition times, or simply, you know, we're hitting year two thousand and it has no other meaning than that. But there is an atmosphere, there is an attitude, there is a flavor to these times. There's no question about that. However, you want to define it, and it seems me the majority of people I'm hearing from are feeling an intensification right now. So, again, you know, we would have to visit with the gentleman much in greater detail to be able to be specific.
 
 [01:49:00] Art Bell:  
 Maybe his eventual destination is changing.

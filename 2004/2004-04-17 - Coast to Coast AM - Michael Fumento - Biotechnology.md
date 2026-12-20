@@ -692,10 +692,10 @@ Yeah, you can't do it. And I tell you, one reason you can't do it, which is real
 Yes.
 
 [01:09:47] Michael Fumento:  
-Within 20 years, we're going to have quantum computing. It's already been proved that it is doable. It's no longer a-
+Within 20 years, we're going to have quantum computing. It's already been proved that it is doable. It's no longer a theory.
 
 [01:09:54] Art Bell:  
-You explain to laymen what quantum computing, how it would be different, for example, from what we have now?
+Can you explain to laymen what quantum computing—how it would be different, for example, from what we have now?
 
 [01:10:04] Michael Fumento:  
 Really, it's not my cup of tea. The best explanation I can give, and the most important one I think to your listeners, is simply that in terms of power, it's going to make today's most powerful supercomputers seem like the Commodore 64 you had, you threw away 20 years ago.

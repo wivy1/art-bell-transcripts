@@ -502,13 +502,7 @@ It picked up, and I left the message.
 And you left the message, and then you got home, and the same call came through again. Was the original message there first?
 
 [00:41:20] Caller 8:  
-No. All
-
-[00:41:21] Art Bell:  
-Now.
-
-[00:41:25] Caller 8:  
-The two of us are sitting there looking at each other, and I said, "That's me."
+No. I mean, me and my son are sitting there looking at each other, and I said, "That's me."
 
 [00:41:28] Art Bell:  
 You weren't dragging that 18-wheeler across some sort of fog in Antarctica, were you?

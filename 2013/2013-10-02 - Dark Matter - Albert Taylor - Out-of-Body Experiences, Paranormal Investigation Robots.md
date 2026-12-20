@@ -998,7 +998,7 @@ Well, one of the things that's interesting about that is that everyone I've ever
 Okay, well, if that is the case, then if you appear to a mere mortal, do you appear to be younger and healthier, or do you appear still in the wheelchair for their recognition? I mean, if somebody is suddenly 30 years old who was 90, you might not even recognize them.
 
 [02:42:25] Albert Taylor:  
-From all the reports that I've had, not one person, and then may there may be somebody out there because it's not absolute, but I'd say 98% of the reports that I've gotten have talked about a person being younger. They weren't no longer limped. They no longer were in a wheelchair. They were no longer handicapped. They didn't take that physical abnormality to the other side with them.
+From all the reports that I've had, not one person, and then may there may be somebody out there because it's not absolute, but I'd say 98% of the reports that I've gotten have talked about a person being younger. They no longer limped. They no longer were in a wheelchair. They were no longer handicapped. They didn't take that physical abnormality to the other side with them.
 
 [02:42:50] Art Bell:  
 Okay, all right, that answers that. And you're on the air with Doctor Taylor. Hi.

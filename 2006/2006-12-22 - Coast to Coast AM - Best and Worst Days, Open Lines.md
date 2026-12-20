@@ -702,7 +702,7 @@ And I heard this voice, and it was like over top of my head, and it says, "Get u
 Right?
 
 [01:28:25] Caller 6 (Mel):  
-And it was Beverly, and she said, " What's wrong?" I said, " I'm having a heart attack, Bev. Call nine one one." one, and the lights went out. That I didn't know nothing.
+And it was Beverly, and she said, " What's wrong?" I said, "I'm having a heart attack, Bev. Call 911." And the lights went out. That I didn't know nothing.
 
 And presently, I guess minutes later, I was only three miles from a hospital, and I all of a sudden become aware again. I cracked my eyes, and a really bright light. I could hardly see, and I heard this rattling noise. And I'm laying down, and I see my partial vision there. I see this metal tray being rolled up beside me, and it's got all kinds of instruments on it. And I see these hands reaching for these paddle looking things.
 

@@ -2236,10 +2236,10 @@ Hi, Art. You know the Michael New thing. The New American December issue has got
 Yes, I know.
 
 [02:32:45] Caller 36:  
-And the North Atlantic Treaty, NATO treaty, specifies that the alliance exists to serve the purposes and principles of the United Nations, and recognizes the primary responsibility of the
+And the North Atlantic Treaty, NATO treaty, specifies that the alliance exists to serve the purposes and principles of the United Nations, and recognizes the primary responsibility of the Security Council for the maintenance of international peace.
 
 [02:33:03] Art Bell:  
-Point here is that if you wish to change this, you don't do it as a GI refusing a lawful order.
+Ma'am, the whole point here is that if you wish to change this, you don't do it as a GI refusing a lawful order.
 
 [02:33:09] Caller 36:  
 No, he has no right. I always thought he had a right, but he. The thing is, I think our military people aware of this particular United Nations. Well,

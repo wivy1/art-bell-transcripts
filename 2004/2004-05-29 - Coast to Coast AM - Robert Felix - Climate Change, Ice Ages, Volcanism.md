@@ -611,10 +611,10 @@ That's a way we can see where it's coming from.
 Yes, well, yes, well, that what happens is a Gulf Stream picks up warm water from the tropics and moves it north up between the United States and Europe, it moves it to the north, and it ends up warming England and warming parts of Europe. They're quite a bit further north than New York City, but and yet they're actually-
 
 [01:12:13] Art Bell:  
-Actually, I believe you'd find that that part of Europe is roughly the same latitude as Labrador. Okay. So it should have the climate of Labrador, but it doesn't exactly. It's warmer,
+Actually, I believe you'd find that that part of Europe is roughly the same latitude as Labrador. Okay. So it should have the climate of Labrador, but it doesn't.
 
 [01:12:27] Robert Felix:  
-A lot warmer, because of the Gulf Stream that you're talking about.
+Exactly. It's warmer, a lot warmer, because of the Gulf Stream that you're talking about.
 
 [01:12:30] Art Bell:  
 Yes.
@@ -632,7 +632,7 @@ And they're the ones that have been tracking this.
 Right.
 
 [01:12:41] Robert Felix:  
-And they're the ones that have been tracking this. And they're the ones that realize that all of this fresh water that has been pouring into the Atlantic-fresh water, both from the melting and also from the huge increase in precipitation-that fresh water could change the salinity of the ocean enough. What happens is that the warm water goes north until it gets up somewhere near Iceland, and then it starts to sink back down into the depths of the ocean, moves back to the tropics, and then it comes back up, and it's like a giant conveyor belt that continually moves this warm water to Europe. Too much fresh water in the past has apparently, but scientists believe this is that too much fresh water can cause that conveyor belt to shut down, and it can shut down in a matter of three years.
+And they're the ones that realize that all of this fresh water that has been pouring into the Atlantic-fresh water, both from the melting and also from the huge increase in precipitation-that fresh water could change the salinity of the ocean enough. What happens is that the warm water goes north until it gets up somewhere near Iceland, and then it starts to sink back down into the depths of the ocean, moves back to the tropics, and then it comes back up, and it's like a giant conveyor belt that continually moves this warm water to Europe. Too much fresh water in the past has apparently, but scientists believe this is that too much fresh water can cause that conveyor belt to shut down, and it can shut down in a matter of three years.
 
 [01:13:35] Art Bell:  
 Yeah, I read some amazing things about that. As you point out, it can shut down very quickly, and the recent measurements-I'm trying to recall exactly-but it was like 30 or 40 percent change in this conveyor belt already measured. And of course, as you know, Europe had this incredible heat wave where thousands died in France last year. And I just read an article said a scientists are saying, "Well, here you go. This-that was the number one event that marks the beginning of this whole thing, this cycle." Whether we agree or disagree on the causes,
