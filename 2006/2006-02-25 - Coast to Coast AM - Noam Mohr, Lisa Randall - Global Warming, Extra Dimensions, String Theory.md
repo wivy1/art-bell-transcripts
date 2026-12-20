@@ -1130,7 +1130,7 @@ All right, Professor. Al Gore, and I know a lot of people are on the other side 
 No.
 
 [01:34:44] Art Bell:  
-So what's wrong?
+So it's wrong.
 
 [01:34:45] Lisa Randall:  
 But I'm not an expert, so I don't want to swear on this one. But I do want to say a couple of things. I mean, one is that I'm not getting all my science from Al Gore. The question that I was answering was, have you seen pictures of what's happening in the Arctic? And I've read about many of the phenomena that are occurring. And I think the measurements of the ice cores are really the most compelling argument that there is global warming, because we see over the period. Don't forget, volcanoes have been occurring throughout the history. They didn't just start yesterday.

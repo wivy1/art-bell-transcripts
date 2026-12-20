@@ -1895,7 +1895,7 @@ To Kim on the air Kim Davis, if you anyone who knows her, just call her and play
 If she wants.
 
 [01:44:31] J.C. Webster:  
-How old are you?
+Hallelujah.
 
 [01:44:32] Art Bell:  
 Yeah, but I'm all right, J.C.

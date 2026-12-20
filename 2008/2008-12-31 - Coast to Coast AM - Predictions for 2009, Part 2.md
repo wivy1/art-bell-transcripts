@@ -565,7 +565,7 @@ Ah, yes, I am. I'm going down the road through Arkansas right now.
 I see through Arkansas. Okay. Watch out for pirates.
 
 [00:31:12] Caller 11 (Curtis):  
-Art.
+Pardon?
 
 [00:31:13] Art Bell:  
 That's quite all right. Go ahead, sir.

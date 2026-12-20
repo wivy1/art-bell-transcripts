@@ -671,7 +671,7 @@ And that was nice, and that's what I did: is I let them lay me off, and I tell y
 All right. Again, going back to why I sent you that email, I started getting all these calls about people having various states of paralysis. People who would call up and say things like, you know, I felt like I was falling down through my bed, and or rising up above my body, and it scared the you know what out of me, and I snapped awake. So after a number of those calls, I truly began to want to know what's going on. It was obvious. The number of emails I was getting. This was a real -
 
 [00:46:34] Albert Taylor:  
-Phenomena.
+Phenomenon.
 
 [00:46:35] Art Bell:  
 Absolutely a real phenomenon.

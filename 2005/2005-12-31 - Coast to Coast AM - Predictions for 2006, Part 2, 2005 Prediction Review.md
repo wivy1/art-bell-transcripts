@@ -1962,7 +1962,7 @@ Huh. And any idea how it'll be found? I mean, is there going to be some big Eart
 No, it will be dug up.
 
 [01:28:23] Art Bell:  
-It'll be dug out.
+It'll be dug up.
 
 [01:28:24] Caller 36 (Rick):  
 They'll find the ruins, and they are in the western part of the United States up against an Indian reservation.

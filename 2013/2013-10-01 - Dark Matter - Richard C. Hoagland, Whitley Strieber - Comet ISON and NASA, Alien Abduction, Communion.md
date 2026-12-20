@@ -149,13 +149,13 @@ They will in orbit.
 All right.
 
 [00:24:49] Richard C. Hoagland:  
-So holding on.
+So, moving on.
 
 [00:24:50] Art Bell:  
 Yes.
 
 [00:24:51] Richard C. Hoagland:  
-I thought we'd do a reprise. I want to see your un unspoiled reaction to image number two.
+I thought we'd do a reprise. I want to see your unspoiled reaction to image number two.
 
 [00:24:58] Art Bell:  
 Okay. Image number two. let me get it closer. I don't know, Richard. It looks like a mangled engagement ring.

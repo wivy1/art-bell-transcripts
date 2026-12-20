@@ -937,7 +937,7 @@ When I came to, I was in what looked like a foyer, but a huge foyer, huge hallwa
 Okay. They're they're almost treating you like a trustee in jail.
 
 [02:12:39] Jim Sparks:  
-Yeah, he got it.
+Yeah, you got it.
 
 [02:12:41] Jim Sparks:  
 Lead them. I mean, the words I remember specifically: lead them. And what am I leading them to slaughter? You know, a lot of things go come through your mind, of course.
