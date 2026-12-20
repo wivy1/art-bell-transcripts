@@ -1027,7 +1027,7 @@ Oh no, we would be in a deep depression.
 Oh yeah. Well, you know, we'd have to change some things. I'd go back to paper bags, and you know stuff like that, but you know Steven Greer has really-he's-he's got contacts, and from what he says,
 
 [01:18:54] Art Bell:  
-I know. But that's the trouble, sir. So far, I really-I-I nobody has more respect for Steven Greer than myself, but I've hosted him on the show now for years, and he has been in search of the Holy Grail of energy, whether it has something to do or not with some sort of alien technology or some just some new technology that somebody in their basement has invented. He's been talking to people. He's had leads. He's been hot. He's been cold. He's had leads that have fallen apart. He's come on the show so excited he could hardly speak, and then been disappointed, and the Holy Grail has not yet appeared. International line, you're on the air. From where are you calling, please? If I push the button, now you're on the air. Hello.
+I know. But that's the trouble, sir. So far, I really-I-I nobody has more respect for Steven Greer than myself, but I've hosted him on the show now for years, and he has been in search of the Holy Grail of energy, whether it has something to do or not with some sort of alien technology or some just some new technology that somebody in their basement has invented. He's been talking to people. He's had leads. He's been hot. He's been cold. He's had leads that have fallen apart. He's come on the show so excited he could hardly speak, and then been disappointed, and the Holy Grail has not yet appeared. International line, you're on the air. From where are you calling, please? If I push the button. Now you're on the air. Hello.
 
 [01:19:45] Caller 15:  
 Hello.

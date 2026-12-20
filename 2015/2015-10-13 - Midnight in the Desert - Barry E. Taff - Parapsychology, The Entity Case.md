@@ -1551,10 +1551,10 @@ Quite all right.
 The question for the doctor: What is the scariest thing you have witnessed with your own eyes?
 
 [02:13:44] Barry E. Taff:  
-Huh. Two things come to mind. One was in 1992 in a case in the, I think it was the Hyde Park district. I remember was the case. A nice Hispanic family and were standing in large.
+Huh. Two things come to mind. One was in 1992 in a case in the, I think it was the Hyde Park district. I remember it was the case in a nice Hispanic family and were standing in large.
 
 [02:14:00] Art Bell:  
-Doctor.
+Doctor?
 
 [02:14:02] Barry E. Taff:  
 Yeah.
