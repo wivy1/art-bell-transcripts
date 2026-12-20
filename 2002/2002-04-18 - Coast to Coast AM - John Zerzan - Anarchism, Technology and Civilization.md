@@ -704,7 +704,7 @@ Well,
 Very different picture.
 
 [01:20:15] Art Bell:  
-Is that different picture? I mean, as I pointed out, the cave people were battling each other. It was survival of the fittest.
+Where is that different picture? I mean, as I pointed out, the cave people were battling each other. It was survival of the fittest.
 
 [01:20:22] John Zerzan:  
 No, no, that's I. I really, I think the literature has undermined that for us, and it was a great revelation to me. But you know, really, this is the kind of standard stuff now in the textbooks. In other words, I'm just I'm not making it up to make a point.
@@ -1127,7 +1127,13 @@ My guest is John Zerzan. He's an anarchist, and I have a feeling that's what he'
 Web, the wonderful web at `ccradio.com`, `ccradio.com`. Now Lear Financial. Well, the markets went down a little today, not drastically, but always worrisome when they're going in that direction, right? Don't know what the market's going to do, and if you've got most of your retirement savings in the market, then in my estimation, you're crazy. You should have, obviously, you should have investments. I certainly believe that, but you should have a hedge against what's going on in the market right now and what may be going on. It may not come back the way we want, folks. Even Warren Buffett, people like that, are saying look for some disappointment in the market. May not have the recovery we think we're going to get. And if we don't, and the market continues present trends, then you're going to want to have some gold in your portfolio because historically, for all the time we can measure, when markets go down, investments collapse. You get the Enrons, that sort of thing. People turn quickly to gold, and when they do, law of supply and demand, price of gold goes up. So a hedge against the market? Hell yes. Your broker certainly will not tell you about this. Very unlikely, but Lear Financial certainly will, free of charge, no obligation. You call them, tell them you're listening to this program, Art Bell, and they'll send you free information. The number is 1-800-474-4259. 1-800-474-4259. The company's name once again is Lear Financial. All right. Once again, here is John Zerzan. John, welcome back. If you had your way, would you basically blow up all technology?
 
 [02:06:02] John Zerzan:  
-Oh, I don't know. Blowing it up is-that's pretty dramatic. But it might be abandoned by people who see its real result in so many ways. For example, I'm sure that product you were just touting works just fine. But you know, like all that stuff, it looks real clean on the shelf. But when you think about what happens to the earth to get it, what all the toxicity, all the drudgery, all the smelting, the plastics, the furnaces, the mines-absolutely. Would you go down in the mine if to get to in order to have one of these devices or pieces of technology?
+Oh, I don't know. Blowing it up is-that's pretty dramatic. But it might be abandoned by people who see its real result in so many ways. For example, I'm sure that product you were just touting works just fine. But you know, like all that stuff, it looks real clean on the shelf. But when you think about what happens to the earth to get it, what all the toxicity, all the drudgery, all the smelting, the plastics, the furnaces, the mines.
+
+[02:06:31] Art Bell:  
+Absolutely.
+
+[02:06:31] John Zerzan:  
+Would you go down in the mine to get to, in order to have one of these devices or pieces of technology?
 
 [02:06:39] Art Bell:  
 I wouldn't.
@@ -2036,7 +2042,7 @@ Well, they have. They've been there have been raids. Yep. But I don't know. That
 Well, one thing they're pumping out right now is you. Some of the biggest listen. Right here, WABC in New York, WLS in Chicago, KFI in Los Angeles. We're talking some of the well, the biggest radio stations in the entire country right now, and they're pumping out you.
 
 [03:42:44] John Zerzan:  
-There another contradiction, eh?
+There you go. Another contradiction, eh?
 
 [03:42:47] Art Bell:  
 A big one too. All right,

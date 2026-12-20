@@ -3124,7 +3124,7 @@ But there's a bunch of us get together on a pretty good coverage repeater in mid
 Well, what I'm trying to do is to talk to the broadcasters in a sense and let them hear from you guys because I know we've got more truckers listening than these so-called truckers networks. Yeah,
 
 [02:37:27] Caller 34 (Nick):  
-They're kind of stale. You know, I'm Charlie Douglas, Road Gang and stuff like that, I've been on the road off and on for about twenty twenty years or so. Of course, I don't fit the stereotype anyway. I don't wear Tony Lama boots and don't don't have a chain drive wallet. But I'm a rock and roller too. But the truckers and that's I guess are okay if you want to hear a weather forecast in Southwest Missouri when you're in in Eastern Tennessee. But I really enjoy your show. And like I said, there's there's a bunch of us out here, and you know, you're the topic of conversation during the break.
+They're kind of stale. You know, I'm Charlie Douglas, Road Gang and stuff like that, I've been on the road off and on for about twenty years or so. Of course, I don't fit the stereotype anyway. I don't wear Tony Lama boots and don't don't have a chain drive wallet. But I'm a rock and roller too. But the truckers and that's I guess are okay if you want to hear a weather forecast in Southwest Missouri when you're in in Eastern Tennessee. But I really enjoy your show. And like I said, there's there's a bunch of us out here, and you know, you're the topic of conversation during the break.
 
 [02:37:57] Art Bell:  
 I thank you, my friend. Thank you very much for the call. Wildcard line, you're on the air. Hi.

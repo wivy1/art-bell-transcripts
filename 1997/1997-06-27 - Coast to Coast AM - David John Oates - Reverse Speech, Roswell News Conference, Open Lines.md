@@ -486,7 +486,7 @@ And a very bizarre reversal. There's ships in Eden, buildings, and Americans the
 [00:56:40] Don Savage (recording):  
 Certainly, if you do the math, the probability is very high, almost 100%, that there is life out there, and a very good chance that there's intelligent life somewhere out there.
 
-[00:56:49] Art Bell:  
+[00:56:49] Art Bell (recording):  
 That's quite a statement to make.
 
 [00:56:51] David John Oates:  

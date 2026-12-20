@@ -3970,7 +3970,7 @@ I'll be looking forward to the first two hours though about that Ouija board sho
 [02:46:15] Art Bell:  
 It'll be coming up next. And that was a big national story. You'll find that fascinating. So enjoy that now in Hawaii, I guess.
 
-I want to thank you all. I hope I see you on June ninth, ninth, last hour. We'll have one hour to worry through, and then it'll be June tenth. But even then, will we be clear? Because it might occur, whatever it is, right up until the sixteenth.
+I want to thank you all. I hope I see you on June ninth, last hour. We'll have one hour to worry through, and then it'll be June tenth. But even then, will we be clear? Because it might occur, whatever it is, right up until the sixteenth.
 
 Either way, I know that this may seem out of place this morning, but I'll say it anyway. Everybody out there, have a nice day.
 

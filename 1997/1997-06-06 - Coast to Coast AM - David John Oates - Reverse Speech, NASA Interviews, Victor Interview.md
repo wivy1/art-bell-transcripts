@@ -856,7 +856,7 @@ Yeah.
 [01:21:11] David John Oates:  
 And it's interesting because there's a reversal right at the very end of the tape, a few reversals away. About he's talking about something he's not too sure what it is. So I'll just remind you of that one. And here he is talking about Europa and life on Europa. Life on Europa and the mission's been cancelled.
 
-[01:21:32] Art Bell:  
+[01:21:32] Art Bell (recording):  
 Two proposals to go to Europa did not make the cut. Is that correct?
 
 [01:21:38] Don Savage (recording):  
@@ -983,7 +983,7 @@ All right. Well, please continue. Okay.
 So now we're moving right along, and they're talking about mapping.
 
 [01:35:57] Don Savage (recording):  
-Shortly after it when the mapping began that year, Viking Orbiter One sent back the picture, and somebody noticed it on there. And it's kind of a neat thing.
+Shortly after it got there, when the mapping began that year, Viking Orbiter One sent back the picture, and somebody noticed it on there. And it's kind of a neat thing.
 
 [01:36:09] David John Oates:  
 Jim, he's trying to downplay the face on Mars, is what he's doing. And back with there's two reversals. First one says they scanned it. They scanned it.
@@ -1438,11 +1438,14 @@ Some of what's going to come from the broadcast, I can already tell you, is goin
 [02:16:51] David John Oates:  
 I have anticipated that myself, frankly. Okay, here we go.
 
-[02:16:55] Art Bell:  
+[02:16:55] Art Bell (recording):  
 So you're saying we really have not effectively communicated with them.
 
-[02:16:59] Victor (recording):  
-There has been no vocal communication. The aliens do not speak.
+[02:16:59] Art Bell (recording):  
+There has been no vocal communication?
+
+[02:17:03] Victor (recording):  
+The aliens do not speak.
 
 [02:17:04] David John Oates:  
 Hey, listen to this one. It's from the Pleiades. You're unfamiliar with this.
@@ -1642,14 +1645,14 @@ Well, I'm listening. I'm you know when we get into these metaphoric things, I do
 [02:35:07] David John Oates:  
 I know they're very. In order to explain it, I really got to start from scratch and get right into it. I cover a lot of that in my training course. I spent several weekends on the whole metaphoric function of reverse speech, and it's just too involved even to even get started on the air. So, but I wanted to play it anyway. So let's move on. Sure.
 
-[02:35:29] Art Bell:  
+[02:35:29] Art Bell (recording):  
 What the buildings are like? Anything at all about?
 
 [02:35:31] Victor (recording):  
 Are you referring to the Groom Lake facility or to S-4?
 
-[02:35:36] Art Bell:  
-Either one that you're able to describe.
+[02:35:36] Art Bell (recording):  
+Either one that you're able to describe, actually.
 
 [02:35:38] David John Oates:  
 Actually, very significant because you actually said, "Tell us what the buildings are like," and he just said that in reverse. Ear earlier, you know, we've got a new building, and then you asked to tell us what the building's like, and then he says backwards, "We all moved with it." You know, they just move with the building to the new facility. This next one's a little bit scary. I want to show exactly what he means. So, let's just play it, and maybe someone can have a clue on this one.
