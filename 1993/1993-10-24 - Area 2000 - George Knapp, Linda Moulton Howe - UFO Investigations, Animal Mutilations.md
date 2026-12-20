@@ -118,7 +118,7 @@ Fine. It is kind of a cross we've made here.
 It's kind of weird, yeah, but it's a real nice place out here.
 
 [00:17:23] Art Bell:  
-Oh, it's beautiful in Pahrump. And as a matter of fact, keep your eyes open out there.
+Oh, it's beautiful in Pahrump. And as a matter of fact, keep your eyes open out there, George.
 
 [00:17:28] George Knapp:  
 Oh, I know. I've heard some very prominent broadcast personalities have seen some interesting things out here.

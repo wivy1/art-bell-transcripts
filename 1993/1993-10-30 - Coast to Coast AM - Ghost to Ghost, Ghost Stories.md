@@ -1705,7 +1705,7 @@ And about a week later, I was involved in an explosion and I was the only one th
 All right, we're about to not be able to continue, so I'm going to have to say we'll hold it there. Call me next hour if you can get through. Thank you. I'm sorry, but that's the end of the time. But not the end of the program by any means. The place where Halloween is really occurring right here. It's called Coast to Coast AM.
 
 [02:11:53] Art Bell:  
-If you have a story for us, come on ahead. We've only got one more hour of it, and this is it. Card Line Three. You're on the air. Good morning.
+If you have a story for us, come on ahead. We've only got one more hour of it, and this is it. Wildcard line three, you're on the air. Good morning.
 
 [02:12:02] Caller 29:  
 Good morning. I kind of like to share a story, or well, three stories if I have the time.

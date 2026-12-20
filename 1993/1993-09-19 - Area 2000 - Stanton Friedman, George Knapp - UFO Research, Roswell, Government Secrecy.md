@@ -111,7 +111,7 @@ Lazar, basically. Lazar. Stan has had significant doubts about Lazar all the way
 [00:12:38] Art Bell:  
 Good enough, George. I really appreciate it. Okay, and filling in a little bit on the other side for Linda as well, in a way.
 
-[00:12:44] George Knapp:  
+[00:12:44] Art Bell:  
 We'll be back.
 
 [00:12:45] Art Bell:  
