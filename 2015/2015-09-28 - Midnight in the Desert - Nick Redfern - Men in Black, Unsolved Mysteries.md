@@ -864,7 +864,7 @@ Yes.
 That's one of my favorite Coast to Coasts, and he talked about the Men in Black. Do you think the Men in Black had something to do with him passing away?
 
 [02:15:41] Art Bell:  
-How can I answer that? I don't know. Very best I can do. I'm sorry, I don't know.
+How can I answer that? I don't know. Well, that's the very best I can do. I'm sorry, I don't know.
 
 [02:15:53] Caller 13:  
 All right. Well, thanks a lot.

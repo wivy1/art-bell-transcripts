@@ -185,7 +185,7 @@ Yeah, this had to do with who I am and who I was before I was placed on this ear
 Wow.
 
 [00:30:35] R. Scott Lemriel:  
-Yeah, it was a shock to me. I can tell you, I got up, I looked this beer, I dumped it in the dirt, put the can in the garbage, and went to sleep. Never told a soul. My parents never knew. About a week later, I was coming home from a choir practice, and this bus would drive a couple miles up the hill to a little wooden bus stop shed.
+Yeah, it was a shock to me. I can tell you, I got up, I looked at this beer, I dumped it in the dirt, put the can in the garbage, and went to sleep. Never told a soul. My parents never knew. About a week later, I was coming home from a choir practice, and this bus would drive a couple miles up the hill to a little wooden bus stop shed.
 
 [00:31:00] Art Bell:  
 I'm sorry to stop you, but you said you dumped the beer. Yep. And went home and went to sleep, or-
@@ -203,7 +203,7 @@ Correct.
 Wow. All right, continue.
 
 [00:31:18] R. Scott Lemriel:  
-Never told a soul. It was probably a good thing. You imagine me telling somebody that at that age back then?
+Never told a soul. It was probably a good thing. Can you imagine me telling somebody that at that age back then?
 
 [00:31:23] Art Bell:  
 No.
@@ -1079,7 +1079,7 @@ We're going to get to how you can you're going to be safe and protected and neut
 It's the misbehavior of crazy people. You know, the world is full of it.
 
 [01:34:53] R. Scott Lemriel:  
-They could think that what you're saying is anti-Bible. Could be one of those people.
+They could think that what you're saying is anti-Bible. It could be one of those people.
 
 [01:34:57] Art Bell:  
 Yeah, I know it. I you know I thought all this something I said something.

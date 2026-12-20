@@ -2024,7 +2024,7 @@ But okay, well then, don't plug it. But please do a show on the sun. That would 
 Well, do you follow it? And you've got to admit that what we've got going on right now is just crazy. And that and they're talking about the next cycle being even less than this one, which would be sort of nothing.
 
 [03:25:43] Caller 20 (John):  
-Oh wow! And there was one other thing that this could create a situation as far as the thickness of the atmosphere. So there's two two possible problems. One cloud formation due to the allowing of more cosmic rays hitting the Earth, and which would cool the Earth. There's more clouds, obviously, and then this other thing with the I'm losing my mind again. I'm just all nervous.
+Oh wow! And there was one other thing that this could create a situation as far as the thickness of the atmosphere. So there's two two possible problems. One cloud formation due to the allowing of more cosmic rays hitting the Earth, and which would cool the Earth if there's more clouds, obviously, and then this other thing with the I'm losing my mind again. I'm just all nervous.
 
 [03:26:13] Art Bell:  
 Okay, well, just you know, relax.

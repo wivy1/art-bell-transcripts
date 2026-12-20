@@ -464,7 +464,7 @@ Yes.
 Just one more question, by the way, about this booking deal. Did they offer to rebook you on the show at a later date?
 
 [00:47:10] Ronnie Rennae Foster:  
-You know, I was hoping that they would, since we've had a history with them, and I called Tom and left a message that's virtually said, we're doing the Art Bell show, the Dark Matter show. But maybe we could do another show with you guys in November, December, because ghosts are not around just at Halloween; they're everywhere all the time. So I didn't hear anything back, nothing, nothing, and that's what was so disappointing. If he had said, "Well, you can't do this October show; we'll book you some other time," I wouldn't have been so hurt by it.
+You know, I was hoping that they would, since we've had a history with them, and I called Tom and left a message that's virtually said, we're doing the Art Bell show, the Dark Matter show. But maybe we could do another show with you guys in November or December, because ghosts are not around just at Halloween; they're everywhere all the time. So I didn't hear anything back, nothing, nothing, and that's what was so disappointing. If he had said, "Well, you can't do this October show; we'll book you some other time," I wouldn't have been so hurt by it.
 
 [00:47:55] Art Bell:  
 I'm sorry, ladies. I'm really sorry that happened. There's no need for it.

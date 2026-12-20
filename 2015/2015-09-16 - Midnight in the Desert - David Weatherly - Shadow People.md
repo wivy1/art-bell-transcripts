@@ -231,7 +231,7 @@ Right? And of course, there are other accounts of these things leaving by going 
 Yeah, mirrors are interesting.
 
 [00:37:25] David Weatherly:  
-They are indeed, and you know, a mirror in a dark room Kind of adds to the eeriness of some of these encounters. You know, some cultures around the world have a lot of things connected with mirrors and believe that those are sometimes can be used as portals or gateways into other realities. Essentially,
+They are indeed, and you know, a mirror in a dark room, it kind of adds to the eeriness of some of these encounters. You know, some cultures around the world have a lot of things connected with mirrors and believe that those are sometimes can be used as portals or gateways into other realities. Essentially,
 
 [00:37:50] Art Bell:  
 Of the shadow people stories that you hear, how many of them result in some sort of physical confrontation?

@@ -257,7 +257,7 @@ Oh, is this Sharon?
 Yes.
 
 [00:20:46] Art Bell:  
-All right, Sharon. Well, I'll have you back. We'll do it again. I you I really enjoyed your voice and your verdicts. I might add.
+All right, Sharon. Well, I'll have you back. We'll do it again. I really enjoyed your voice and your verdicts, I might add.
 
 [00:20:54] Caller 1 (Sharon):  
 Well, well, thank you. I really enjoyed. I really enjoyed the whole thing.
