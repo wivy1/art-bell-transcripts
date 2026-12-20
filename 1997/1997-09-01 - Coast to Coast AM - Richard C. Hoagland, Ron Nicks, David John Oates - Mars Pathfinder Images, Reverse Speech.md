@@ -1793,10 +1793,10 @@ Okay, we'll do it one more time. Let me go brain, let me. What brain? I mean, wh
 I have no idea.
 
 [02:32:01] David John Oates:  
-I have no idea either. Let me play you one more reversal about the brain. This is a word I've never ever heard before on any of the Mars that I've done. So let's run this one
+I have no idea either. Let me play you one more reversal about the brain. This is a word I've never ever heard before on any of the Mars or space tapes that I've done. So let's run this one as well.
 
 [02:32:19] Donna Shirley (recording):  
-As well. There may be some rocks that are entrained in the airbag, and we may pull them in if they're free. But that doesn't represent a problem for us.
+There may be some rocks that are entrained in the airbag, and we may pull them in if they're free. But that doesn't represent a problem for us.
 
 [02:32:27] David John Oates:  
 And this one says, "Name the lock, damn you with our brain." Name the lock, damn you with our brain. Very puzzling reversal. And I want to get Richard's opinion on this, and then I'll.
@@ -2397,7 +2397,7 @@ And you'd be willing to accept any qualified geologist who would be willing to l
 Well, we already have several independent geologists, some of whom are going to be on site on Thursday night to provide their own opinions. We would like more, and the reason I say independent is because unfortunately we have now arrived at a situation where, because of this thing of job security and the fact that the federal government is the primary employer of geologists, unless it's the oil companies, there basically is no other venue for scientists who would be, shall we say, a dissident voice, which is a very sad commentary on science.
 
 [03:20:53] Art Bell:  
-Well, I, all I can say is I wish you both a lot of luck. I think it's going to be a very interesting indeed, and I hope some of the press shows up as well. Would you want them to, Richard?
+Well, I, all I can say is I wish you both a lot of luck. I think it's going to be a very interesting event, very interesting indeed, and I hope some of the press shows up as well. Would you want them to, Richard?
 
 [03:21:07] Richard C. Hoagland:  
 Absolutely, of course.

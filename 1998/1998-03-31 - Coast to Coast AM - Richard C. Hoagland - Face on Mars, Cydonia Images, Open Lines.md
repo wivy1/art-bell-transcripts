@@ -1415,7 +1415,7 @@ Let me give one important thing tonight.
 Wait,
 
 [02:29:09] Richard C. Hoagland:  
-Part of the physics, part of the serendipitous discoveries that I have made this search, which would be proven if the artifacts on Mars are incontrovertibly tested and found to be artificial, is specific talented individuals who I have discovered over the last five years, Art, literally can work with this physics in their mind, and one of them I want to do a show with you very soon. Her name is Mary Ann Cassio Schenefeld, and she is working tonight with among others Dr. Robert Gallo, applying this hyperdimensional physics of the mind to some of his modalities in clinical trials with things like Beres Drops with people who have HIV and cancer.
+Part of the physics, part of the serendipitous discoveries that I have made as part of this search, which would be proven if the artifacts on Mars are incontrovertibly tested and found to be artificial, is specific talented individuals who I have discovered over the last five years, Art, literally can work with this physics in their mind, and one of them I want to do a show with you very soon. Her name is Mary Ann Cassio Schenefeld, and she is working tonight with among others Dr. Robert Gallo, applying this hyperdimensional physics of the mind to some of his modalities in clinical trials with things like Beres Drops with people who have HIV and cancer.
 
 [02:30:01] Art Bell:  
 Well, I know what they're working on an enzyme. I think that comes from the urine of pregnant women.

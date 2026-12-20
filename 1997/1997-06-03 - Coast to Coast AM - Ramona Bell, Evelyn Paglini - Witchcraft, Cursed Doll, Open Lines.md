@@ -3194,7 +3194,7 @@ Right.
 I knew I remembered it from somewhere.
 
 [02:55:30] Caller 29:  
-Right, and that's www dot com walking in wonderland dot com actually. Okay.
+Right, and that's www dot com, walking in winterland dot com, actually. Okay.
 
 [02:55:37] Art Bell:  
 Oh,

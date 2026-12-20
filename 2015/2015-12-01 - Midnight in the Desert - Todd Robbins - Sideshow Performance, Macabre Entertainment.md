@@ -64,7 +64,7 @@ Yeah, yeah, often hand in hand.
 Yes, indeed, I'm sure. So you are originally from Southern California, is that right?
 
 [00:12:47] Todd Robbins:  
-Yeah, yeah. That's that explains why for a lot of people why I do unusual things that I do, but it goes a little further than that. I grew up in the Long Beach, California area, kind of on the outskirts of the town there, sort of on the border with Orange County, and Long Beach was a mixed town. The downtown area had kind of seen better days, and it sprawled into the former farmland. The reason it was called Orange County was because of all the orange groves.
+Yeah, yeah. That's that explains why for a lot of people why I do the unusual things that I do, but it goes a little further than that. I grew up in the Long Beach, California area, kind of on the outskirts of the town there, sort of on the border with Orange County, and Long Beach was a mixed town. The downtown area had kind of seen better days, and it sprawled into the former farmland. The reason it was called Orange County was because of all the orange groves.
 
 [00:13:20] Art Bell:  
 I know, but who moves from Southern California east to New York? I mean, you obviously you did.
@@ -790,7 +790,7 @@ Right there as you walked in. And I thought, you know, well, if they don't like 
 Yeah.
 
 [01:10:53] Todd Robbins:  
-And went upstairs, and it was for the embassy, the kids. It was some Libyan holiday. I don't even know what it was, but they hired me to do a magic act for all the kids of the people that worked in the embassy there. And it was interesting because all the wives were in the full burka and they were behind a curtain, and could not. I could not address them. I could not make any contact with them whatsoever. But the funny thing is, they kept peeking around the curtain to watch what I was doing, which I found very strange and very amusing. And I was doing jokes. They all spoke English, and I'm doing jokes, and I'm doing all this kind of physical comedy with the kids, and the kids are rolling and laughing. And then these women, in you know head to toe with just the eyes, you could see them laughing, belly laughing under the burkas. They were just shaking, as you could hear these high pitched laughs from these cloaked figures. And it was very strange. I was happy it went well. I was glad to get out of there.
+And went upstairs, and it was for the embassy, the kids. It was some Libyan holiday. I don't even know what it was, but they hired me to do a magic act for all the kids of the people that worked in the embassy there. And it was interesting because all the wives were in the full burka and they were behind a curtain, and could not. I could not address them. I could not make any contact with them whatsoever. But the funny thing is, they kept peeking around the curtain to watch what I was doing, which I found very strange and very amusing. And I was doing jokes. They all spoke English, and I'm doing jokes, and I'm doing all this kind of physical comedy with the kids, and the kids are rolling and laughing. And then these women, in you know head to toe with just the eyes, you could see them laughing, belly laughing under the burkas. They were just shaking, and you could hear these high pitched laughs from these cloaked figures. And it was very strange. I was happy it went well. I was glad to get out of there.
 
 [01:11:58] Art Bell:  
 Are you still feeling okay?
@@ -908,7 +908,7 @@ Oh, there's so much so that when I walked out of there, I had but one very dark 
 Yeah, yeah. Now, now that's a rough audience.
 
 [01:21:53] Todd Robbins:  
-Yeah, it's a rough audience. Yes, and here's the quirky little thing. This is sort of like what we do in True Nightmares. A strange tale that has an ironic twist to it. All the guys in that room were working at their little cubicles there in their office,
+Yeah, it's a rough audience. Yes, and here's the quirky little thing. This is sort of like what we do on True Nightmares. A strange tale that has an ironic twist to it. All the guys in that room were working at their little cubicles there in their office,
 
 [01:22:12] Art Bell:  
 Right.
@@ -1722,7 +1722,7 @@ No.
 Chances are, as soon as you bite into it, it's going to go out. And but you still have electricity flowing through there, and it can be a little. I like to make it shocking for the audience, not shocking for me.
 
 [02:11:31] Art Bell:  
-Okay, I'll tell you a story. I'll tell you a story, Todd. And this is the truth. When I was pretty young, after I got into the Air Force, I went to work for a while as an electrician's apprentice. And I worked for this older guy, and I swear what I'm about to tell you is true. He was kind of a crusty old guy, and he could take two fingers, lick them and put them across 110 volts, and tell me, okay, that's 110. Lick them again, put it on the next one. That's the 220.
+Okay, I'll tell you a story. I'll tell you a story, Todd. And this is the truth. When I was pretty young, after I got out of the Air Force, I went to work for a while as an electrician's apprentice. And I worked for this older guy, and I swear what I'm about to tell you is true. He was kind of a crusty old guy, and he could take two fingers, lick them and put them across 110 volts, and tell me, okay, that's 110. Lick them again, put it on the next one. That's the 220.
 
 [02:12:10] Todd Robbins:  
 Yeah,
