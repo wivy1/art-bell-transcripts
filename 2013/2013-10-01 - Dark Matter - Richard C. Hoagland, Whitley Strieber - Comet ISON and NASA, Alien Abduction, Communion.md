@@ -1689,7 +1689,7 @@ Hello.
 Yes.
 
 [02:52:18] Caller 6 (Bob):  
-Yeah, this Bob. I was wondering. I got kind of a twofold question. Is there any way that these little blue guys did? Did you summon them in, or did they just happen? I can't. And I was wondering if maybe they're.
+Yeah, this Bob. I was wondering. I got kind of a twofold question. Is there any way that these little blue guys did? Did you summon them in, or did they just happen? And I was wondering if maybe they're related.
 
 [02:52:33] Art Bell:  
 Wait a minute. Repeat your question. Please repeat your question. The little blue guy. What about the little blue guys?
@@ -1701,7 +1701,7 @@ Does he? Is there any way to get them to come to you or do they just show up? An
 Well, I don't know about that. But is well, is it really a good question? Okay.
 
 [02:52:53] Whitley Strieber:  
-Yeah, I think it is. We were able to get the these beings, and there's two types that are in my life, and other third type also. I will say these tall blonde creatures, but that's another story, part of my story. In any case, the two that are the most alien-looking are these little, short, very short, dark blue creatures, and the very fragile, gray-colored creatures with the big eyes. There's two different types, and they often come together. And in my life, and in the lives of many, many other close encounter witnesses. Now, Anne was able to a couple of times, two or three times, to get groups of people to the cabin, and they would. The visitors showed up definitely, in no questions whatsoever about it. In complex, elaborate experiences that were not hallucinations or dreams on anybody's part.
+Yeah, I think it is. We were able to get these beings, and there's two types that are in my life. A third type also. I will say these tall blonde creatures, but that's another story, part of my story. In any case, the two that are the most alien-looking are these little, short, very short, dark blue creatures, and the very fragile, gray-colored creatures with the big eyes. There's two different types, and they often come together. And in my life, and in the lives of many, many other close encounter witnesses. Now, Anne was able to a couple of times, two or three times, to get groups of people to the cabin, and they would. The visitors showed up definitely, in no questions whatsoever about it. In complex, elaborate experiences that were not hallucinations or dreams on anybody's part.
 
 [02:53:59] Whitley Strieber:  
 Uh, mostly, when they came, they just came. Now, I spent many years meditating. I meditate daily. I was doing that when this started. I was open to it, and I was there for it.

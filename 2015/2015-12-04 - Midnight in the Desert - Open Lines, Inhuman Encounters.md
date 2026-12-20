@@ -418,7 +418,7 @@ Okay. Well, anyway, what's up?
 Oh, not too much. Well, I had a strange experience when I was younger. I don't know if it had to do with UFOs or whatnot, but when I was nine years old, I had an encounter with an alien. I thought it was all a dream until I woke up and there was blood on my arm.
 
 [00:32:10] Art Bell:  
-Well, when you began the conversation, you said you don't didn't know whether it was an alien or not, and then you said when you were nine, it was an alien, and there was blood on your arm.
+Well, when you began the conversation, you said you didn't know whether it was an alien or not, and then you said when you were nine, it was an alien, and there was blood on your arm.
 
 [00:32:20] Caller 4 (Marie):  
 Yeah.

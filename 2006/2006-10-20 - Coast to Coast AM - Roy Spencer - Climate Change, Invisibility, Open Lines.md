@@ -1361,7 +1361,7 @@ Uh huh. Well, I can't. There's no way. There are some callers that I feel I coul
 No, is he a person or is he just a character? I wonder.
 
 [01:44:55] Art Bell:  
-No, no, no. A lot of people ask that. A lot of people think that J.C. is, you know a put on, but he's not. I mean, he is a put on, but he's not. He's not an arranged put on. J.C. just happened, and he's been calling the show now for years.
+No, no, no. A lot of people ask that. A lot of people think that J.C. is, you know a put on, but he's not. I mean, he is a put on, but he's not an arranged put on. J.C. just happened, and he's been calling the show now for years.
 
 [01:45:09] Caller 17 (Rob):  
 I know he's tried to disguise his voice. I actually thought about imitating a relative of his, or maybe doing a counter rebuttal guy like Rob the Awoken, and ask J.C. with some hardcore questions.
