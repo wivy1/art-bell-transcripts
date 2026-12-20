@@ -1582,7 +1582,7 @@ Which you have to give me the contents.
 One of our panelists in Roswell wrote this really affirming post conference email.
 
 [02:22:55] Michael Heiser (recording):  
-Well, that was Chris.
+Oh, that was Chris.
 
 [02:22:56] Richard C. Hoagland (recording):  
 Okay.

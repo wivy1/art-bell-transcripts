@@ -302,7 +302,7 @@ As opposed to where they are and where they would probably rather be.
 Yes.
 
 [00:42:22] Art Bell:  
-Well, no, wait a minute. You said they had a choice, so I guess they're happy where they are. Although certainly
+Oh, no, wait a minute. You said they had a choice, so I guess they're happy where they are. Although certainly
 
 [00:42:27] Barbara McBeath:  
 Happy ghosts.
@@ -675,7 +675,7 @@ Yeah, and you think the entities that might come through with the use of a Ouija
 I believe that. Yes.
 
 [01:04:34] Art Bell:  
-Yeah, that it. That is a difference. All right. Good. All right. Number 8. Tell me about number 8.
+Yeah, that is a difference. All right. Good. All right. Number 8. Tell me about number 8.
 
 [01:04:41] Barbara McBeath:  
 This was sent to us by the Historic Ghost Watch, and Ed says you're going to hear one of the team members say what quite abruptly, and then this ghost man says, "Talk to me longer."

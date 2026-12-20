@@ -1844,7 +1844,13 @@ Get your rocks now.
 I would have said something, but we're on the radio. I'm not going to say it.
 
 [02:25:26] Art Bell:  
-No, don't say it. I know what it would be. I know say it. Don't say it. All right, we're gonna break here. This is Dark Matter in the middle of the night from the high desert and the great American Southwest. I'm Art Bell.
+No, don't say it. I know what it would be.
+
+[02:25:29] Ronnie Rennae Foster:  
+I know you do.
+
+[02:25:30] Art Bell:  
+Don't say it. Don't say it. All right, we're gonna break here. This is Dark Matter in the middle of the night from the high desert and the great American Southwest. I'm Art Bell.
 
 [02:27:37] Ross Mitchell (recording):  
 The collective awaits your input. Come to us before we are forced to come to you by quickly calling 855-REAL-UFO. That's 855-732-5836.
