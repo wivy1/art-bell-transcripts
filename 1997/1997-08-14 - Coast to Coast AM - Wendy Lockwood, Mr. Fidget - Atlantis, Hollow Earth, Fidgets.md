@@ -2214,10 +2214,10 @@ Were you a problem?
 Oh, Art, I was hell on wheels. The first day of first grade, I skipped school. I'm not kidding.
 
 [02:09:08] Art Bell:  
-The first day of
+The first day of first grade?
 
 [02:09:09] Mr. Fidget:  
-First. Absolutely, they called my father in the next morning, and the principal said, "You know, we just can't have your son leaving school like this." And
+Absolutely, they called my father in the next morning, and the principal said, "You know, we just can't have your son leaving school like this." And
 
 [02:09:17] Art Bell:  
 Yeah.
