@@ -1281,7 +1281,7 @@ Well, it certainly brushes up against what a lot of our other guests have had to
 Oh, my pleasure.
 
 [01:54:16] Art Bell:  
-Been a pleasure having you, and we'll have you back again sometime.
+It's been a pleasure having you, and we'll have you back again sometime.
 
 [01:54:20] Dave Talbott:  
 Oh, I hope so.

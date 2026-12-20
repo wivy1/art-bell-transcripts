@@ -1179,7 +1179,7 @@ That's right, and I certainly hope that some of our listeners will try to get so
 All right, good. On the wildcard line, you're on the air with Linda Moulton Howe. Hello? Well, no, you're not. On the toll-free line, you're on the air with Linda Moulton Howe. Good evening.
 
 [01:51:45] Caller 16 (Carl):  
-I'm afraid I'm going to have to shut off my radio. Can you hold on a second?
+Yes, I'm afraid I'm going to have to shut off my radio. Can you hold on a second?
 
 [01:51:48] Art Bell:  
 Ah, yes, indeed. Remember to do that, everybody. We have about a six-second delay system here, seven seconds maybe, and it is very confusing.

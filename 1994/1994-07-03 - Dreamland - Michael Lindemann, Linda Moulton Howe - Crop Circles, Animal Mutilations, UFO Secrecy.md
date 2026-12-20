@@ -943,7 +943,7 @@ I'm sorry, I'm not I'm not entirely sure what what you're saying.
 Try try that question again.
 
 [01:21:33] Caller 4:  
-He made a prediction a couple years ago that as a lot of this information became analyzed -
+You made a prediction a couple years ago that as a lot of this information became analyzed -
 
 [01:21:42] Michael Lindemann:  
 Yeah, yeah.

@@ -1348,13 +1348,13 @@ I think it's when I looked it up, it's a Jewish word that goes back even before 
 [01:37:07] Art Bell:  
 All right, we've got about a minute on the wild card line. You're on the air with Professor Deardorff. Hi.
 
-[01:37:13] Caller 14 (Fred):  
-Good evening. This is Fred from Phoenix calling.
+[01:37:13] Caller 14 (Fritz):  
+Good evening. This is Fritz from Phoenix calling.
 
 [01:37:15] Art Bell:  
 Hello there.
 
-[01:37:16] Caller 14 (Fred):  
+[01:37:16] Caller 14 (Fritz):  
 Well, Jim, it's time that you came on Dreamland. Dreamland has made a full circle now. You let the cat out of the bag. Fantastic with Jezebel and Belimaya, and let's go a little step further. The books of Abraham, Moses, Mohammed, and Joseph Smith will also be rewritten. That will be a fact. And now, Jim, why don't you tell them the rest of the story about Jmmanuel, that he has already recycled? Are you aware of it?
 
 [01:37:47] James W. Deardorff:  
