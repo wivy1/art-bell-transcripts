@@ -515,7 +515,7 @@ Baghouse is what you clean your particulates, your carbon black, and all the stu
 Okay.
 
 [00:37:24] Stan Abrams:  
-Okay. And our temperature to the atmosphere is less than 120 degrees, and in your normal stacks that you see in the large power plants, some of those are in the 3 to 600 degree temperatures.
+Okay. And our temperature to the atmosphere is less than 120 degrees, and in your normal stacks that you see in the large power plants, some of those are in the 300 to 600 degree temperatures.
 
 [00:37:45] Art Bell:  
 So that's amazing too. So I'm just really you've got to excuse me. I'm learning about this technology from you really for the first time. I've never really talked about this or even thought that hard about it, Stan.

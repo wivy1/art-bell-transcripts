@@ -1540,7 +1540,7 @@ You ought to you ought to read it then. It's on the website now. It's a real win
 Oh, okay.
 
 [02:51:30] Caller 7 (Ron):  
-Those longtime listeners know your stance on that. Know you had nothing to do with that. It was just something that was thrown at you. So what I predict is going to happen here in the year three thousand is that the real truth about hailbop is going to come out, and I actually think that probably you and the major might be the ones to be the media or the forum to present that truth.
+Those longtime listeners know your stance on that. Know you had nothing to do with that. It was just something that was thrown at you. So what I predict is going to happen here in the year 2000 is that the real truth about Hale-Bopp is going to come out, and I actually think that probably you and the major might be the ones to be the media or the forum to present that truth.
 
 [02:51:57] Art Bell:  
 All right, sir. I appreciate the call. Thank you. We've got to go. We'll be right back.

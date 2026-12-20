@@ -1108,7 +1108,7 @@ I would really like to know, Art. I noticed a peak in the frequency spectrum, ex
 What is the frequency, Charlie?
 
 [01:13:09] Charlie Plyler:  
-It started out. What right now it is 0.04 hertz, which is extremely, extremely low. That would equate to a wavelength of approximately 4,232,995. That - those figures may not be exactly right, but pretty close to four, little over four million miles.
+It started out. What right now it is 0.045 hertz, which is extremely, extremely low. That would equate to a wavelength of approximately 4,232,995. That - those figures may not be exactly right, but pretty close to four, little over four million miles.
 
 [01:13:31] Art Bell:  
 Close enough.
