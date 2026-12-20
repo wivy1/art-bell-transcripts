@@ -1064,7 +1064,13 @@ Going back to something a little more solid for a second about the pyramids. Her
 Right. How do you place them? How do you remove whatever it is you lifted them with? How do you get whatever it is out from underneath the stone?
 
 [02:03:37] Art Bell:  
-All right. These are the reasons, or at least some of the reasons, Boris, that I suspect there is a Hall of Records, and there is an answer that we may not be so comfortable with getting when we get in there. I agree. And so, what you are proposing is extremely exciting, extremely interesting, and you're probably right. We need to know, but I'm not sure what effect it'll have on the world.
+All right. These are the reasons, or at least some of the reasons, Boris, that I suspect there is a Hall of Records, and there is an answer that we may not be so comfortable with getting when we get in there.
+
+[02:03:54] Boris Said:  
+I agree.
+
+[02:03:55] Art Bell:  
+And so, what you are proposing is extremely exciting, extremely interesting, and you're probably right. We need to know, but I'm not sure what effect it'll have on the world.
 
 [02:04:12] Boris Said:  
 Well, let me take your supposition a step further, Art. I mean, as long as we're going to get out there, let's get out there. It's the hour for that. If the answer is that some sort of an external civilization from another planet
