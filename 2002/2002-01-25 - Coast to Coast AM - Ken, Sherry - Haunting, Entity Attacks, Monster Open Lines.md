@@ -935,13 +935,13 @@ Oh my god!
 And and it's like its head's tipped down, like it's looking at the floor where it's going, and it comes gets up like the stairs end, and you know you got the where the platform goes all the way around that you walk on, and it just starts rotating towards me as it you know rotates to the right, and I'm standing there looking at this thing
 
 [00:53:00] Art Bell:  
-Not on feet though, just rotating in yeah just
+Not on feet, though, just rotating in the air.
 
 [00:53:02] Ken:  
-Rotating
+Yeah, just rotating.
 
 [00:53:03] Art Bell:  
-In the air
+In the air.
 
 [00:53:04] Ken:  
 Yeah yeah and I'm looking at the dog, and the dogs look you know looking at it, and it's like you know dogs being like well screw me you know and and sure, he just drops to his knees, and I just there's just the thought going through my mind is if this thing looks up, I'm done, I'm dead. This thing is coming. This is has an agenda. It is right now. It is decided that it is going to do some damage, and it starts coming towards us. It's just like I don't know if you ever seen the movie Alien, where there's a part in the film where it comes at the one girl in the spaceship, and it's just like in slow motion as it comes to her, she's just freaked out. That's the way this thing was coming. You know, like there was nothing I could do, and it was going to have me. And as it came towards me, it got just about to the door, and it just turned to the right and was a blur, gone, blink, and I'm she just screams out, "Did you see that?" And I'm like, "Hell yes!" Did you see the size of the head on this thing? And I run to the door and I look out, expecting to see this thing right there, but there's nothing. All the doors are shut. You know, there's no light in the hallway except for the light that's coming from our room, which is just the light through the windows.

@@ -625,7 +625,13 @@ But the dark web in your time is you can't access it by only by proxy. If you wa
 I heard of the Silk Road, yes.
 
 [00:45:59] Caller 5 (John):  
-Yes, and that is one example of the dark web. Basically, the drugs, the society using the internet for every wrong reason and very dangerous, the deepest, darkest things you can imagine on the internet.
+Yes, and that is one example of the dark web. Basically, the drugs, the society using the internet for every wrong reason.
+
+[00:46:09] Art Bell:  
+Right. Very dangerous.
+
+[00:46:11] Caller 5 (John):  
+And I just want to say, the deepest, darkest things you can imagine on the internet.
 
 [00:46:16] Art Bell:  
 You said you're now in 2034. Is that correct?

@@ -2190,7 +2190,7 @@ Yeah. Good morning. What a treat it is to hear you at six o'clock in the Philade
 You bet.
 
 [02:48:50] Caller 27:  
-Yeah, I'm the one that sent you the email that started out our host, Art and Trump. I'll leave it at that. Remember that?
+Yeah, I'm the one that sent you the email that started out, "Our host, Art in Pahrump." I'll leave it at that. Remember that?
 
 [02:48:57] Art Bell:  
 Yes, I do.

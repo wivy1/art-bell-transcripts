@@ -1395,10 +1395,7 @@ Sure.
 Or Discover magazine is a very good one. Well, in any event, my my my training was as a physicist, as an astronomer. So, when I talk about aliens and and things like that,
 
 [01:22:00] Art Bell:  
-Oh, and
-
-[01:22:01] Unknown Speaker 1:  
-We will
+Oh, and we will.
 
 [01:22:01] David Brin:  
 And astronomical things, I sometimes know what I'm talking about. When it comes to biology and uplifting dolphins and uplifting chimpanzees and genetic engineering on people, I have to rely on what I can learn by studying. And getting to know Louis Herman, for instance, at the Kewalo Basin Marine Lab in Hawaii, and Jack Gonzalez here in San Diego studying the Navy dolphins. I've come to understand that these people who care a lot about their dolphins, but they don't mythologize them. They don't make up fancy stories, wish fulfillment stories. They come to realize one thing: that the dolphins, like the chimpanzees, are at an edge. They're sort of at a threshold, and when they work with the dolphins and the chimps, the experts in these fields tell me again and again that they feel as if the creatures they're dealing with are frustrated, as if they know that humans know stuff that they don't, and they try very, very hard. And they can do stuff. They they can they can they can parse out simple sentence grammars, for instance.
@@ -2176,54 +2173,54 @@ We're on a break here.
 All right. See if you can find any guns. There are no guns. Humans are just using flashlights trying to find out what's going on.
 
 [02:13:32] Art Bell:  
-Hold it right there, David Brin is my guest. I'm Art Bell. This, of course, is Coast to Coast AM, raging through the nighttime, racing with the shadows.
+All right, hold it right there. David Brin is my guest. I'm Art Bell. This, of course, is Coast to Coast AM, raging through the nighttime, racing with the shadows.
 
-[02:13:39] Unknown Speaker 2 (recording):  
+[02:13:39] Unknown Speaker 1 (recording):  
 News Talk Radio 630 WPRO Providence. Southern New England depends on
 
 [02:13:59] Reggie Luff:  
 WPRO's exclusive AccuWeather forecast. Partly cloudy overnight, low 34. Thursday, breezy and mild with clouds and sunshine, high 52. Thursday night, mostly cloudy, low 34. Friday, cloudy to partly sunny and cooler, high high forty four. With WPRO's exclusive AccuWeather, I'm Reggie Luff.
 
-[02:14:20] Unknown Speaker 2 (recording):  
+[02:14:20] Unknown Speaker 1 (recording):  
 You can depend on AccuWeather and News Talk Radio six thirty WPRO.
 
-[02:14:27] Sherry Preston:  
+[02:14:27] Cheri Preston:  
 Search and rescue teams were hampered in their effort to get to a downed refueling plane in southwest Pakistan because of rough, mountainous terrain. Seven U.S. Marines were killed in the crash, including the first service woman killed in the Afghanistan operation. ABC's Vic Ratner has more on the plane itself.
 
 [02:14:44] Vic Ratner:  
 The plane that went down is a workhorse of the military. Variations of the C-130 are used for everything from gunships to refueling systems. This particular model was used by the Marines to refuel helicopters, and it was also used to carry cargo and troops. seven people on board when it crashed into a mountain. There was no mayday call from the pilot.
 
-[02:15:05] Sherry Preston:  
+[02:15:05] Cheri Preston:  
 The investigation into why the plane went down is underway. President Bush is expressing sympathy to the families of those killed, but he says the battle in the war against terror must continue.
 
-[02:15:15] George W. Bush:  
+[02:15:15] George W. Bush (recording):  
 I'm proud to report the Americans are patient. That we're entering into a dangerous phase in our war against terror.
 
-[02:15:25] Sherry Preston:  
-I'm Sherry Preston, ABC News.
+[02:15:25] Cheri Preston:  
+I'm Cheri Preston, ABC News.
 
-[02:15:28] Unknown Speaker 3 (recording):  
+[02:15:28] Unknown Speaker 2 (recording):  
 Steve Kass and Rush Limbaugh back to back on WPRO. Steve Kass takes your calls mornings, following Paul Harvey at 8:35.
 
 [02:15:36] Steve Kass (recording):  
 Are they doing some profiling? Sure they are. Last time I checked, everybody who was a terrorist has been of Arabic descent.
 
-[02:15:42] Unknown Speaker 3 (recording):  
+[02:15:42] Unknown Speaker 2 (recording):  
 And at noon, it's Megaland of the Free Dittos with Rush Limbaugh.
 
 [02:15:46] Rush Limbaugh (recording):  
 What's the Senate doing? Well, turns out the work of the American people has ground to a near standstill.
 
-[02:15:52] Unknown Speaker 3 (recording):  
+[02:15:52] Unknown Speaker 2 (recording):  
 Steve Kass and Rush Limbaugh, back to back on AM six thirty WPRO.
 
-[02:17:58] Unknown Speaker 4 (recording):  
+[02:17:58] Unknown Speaker 3 (recording):  
 This is coast to coast with Art Bell
 
-[02:18:01] Unknown Speaker 5 (recording):  
+[02:18:01] Unknown Speaker 4 (recording):  
 Afternoons at three. It's the Dan Yorke Show on WPRO. Give him a week and you'll be hooked on AM six thirty WPRO.
 
-[02:18:09] Unknown Speaker 6 (recording):  
+[02:18:09] Unknown Speaker 5 (recording):  
 This is coast to coast AM with Art Bell on the Premiere Radio Network.
 
 [02:18:35] Art Bell:  
@@ -2403,7 +2400,7 @@ Caller, anything else?
 [02:31:50] Caller 5 (Steve):  
 Well, yes. If I may ask one more question, it's regarding the I believe the mummy's name was Harvey. Oh, the
 
-[02:31:58] Unknown Speaker 7:  
+[02:31:58] Unknown Speaker 6:  
 Herbie.
 
 [02:31:59] David Brin:  

@@ -1890,7 +1890,7 @@ Ah, well, it is indeed an honor to have you here, Bob. It really is. If I might,
 Oh yes, boy, I'm really honored. This is my second time. I called earlier on the first-time caller line. You couldn't remember my third question, which had to do with Atlantis.
 
 [02:46:21] Art Bell:  
-Oh, thank you. Yes, thank you, and thank you for the call back, John. That's right. It was
+Oh, thank you. Yes, thank you, and thank you for the call back. John, that's right. It was
 
 [02:46:27] John Lear:  
 It was Atlantis. Yes, there there probably you know is based in fact for a lot of mythology. The one thing that I can't find any information on is where did the myth of the dragon come from? Was there really something? I mean, usually there is a basis in fact of most mythology. Something happened to make that. But I've always wondered where the dragon came from.

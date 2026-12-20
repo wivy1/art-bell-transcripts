@@ -837,7 +837,7 @@ Right.
 And I just I've been inside and looked inside that. I can't imagine two six foot men with backpacks in that room. I mean, it's so small. I can't even hardly imagine one guy, yet let alone two. Yet they're telling us that they had two. There's another thing about the Apollo missions which needs to be brought up, besides the improving production values and all that, and that is the fact that the that. And Stan, you're going to appreciate this one. I know. I'm a former computer programmer. Besides being a filmmaker, I've always wanted to learn how to program computers, and I learned COBOL and assembly and all this. And I know one thing.
 
 [01:38:05] Stanton Friedman:  
-Not in a long time.
+Not heard that word in a long time.
 
 [01:38:08] Jay Weidner:  
 Yeah, I know one thing about technical things. They never go right the first time. I don't care what anyone says. They never go right the first time. The only incident that I can ever think of where everything sailed perfectly the first time is Apollo 11. We had over 500,000 technical things that had to be done between launch and the set down in the ocean, and all of them functioned perfectly. They all functioned perfectly on Apollo 12. They functioned perfectly on 14, 15, 16, and 17. No glitches, nothing. The only glitch in the entire thing was Apollo 13, and I just don't buy it. I just don't buy it. I work with technology all day long. I know it is prone to every kind of glitch possible.

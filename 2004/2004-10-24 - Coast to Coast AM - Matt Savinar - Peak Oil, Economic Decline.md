@@ -1373,7 +1373,7 @@ Well, I'm actually a subscriber to Infinite Energy Magazine, and prior to his de
 No, I've had Dr. Mallove on.
 
 [01:52:05] Matt Savinar:  
-And here's the thing: is what people have to understand is that oil essentially has been free energy. The amount of energy contained in the gas in a gallon of gasoline, it would take 600 hours of human labor to produce that amount of energy. Now, even if you work a minimum wage job at $5.15 an hour, you can acquire $2 in about less than about what two minutes? Less than two minutes. And so you can with your two twenty minutes of labor. Excuse me, not two minutes, twenty minutes to get your $2. Twenty minutes of labor, you can go out and afford 600 hours of human labor. Okay, because a gallon of gas costs about $2.
+And here's the thing: is what people have to understand is that oil essentially has been free energy. The amount of energy contained in the gas in a gallon of gasoline, it would take 600 hours of human labor to produce that amount of energy. Now, even if you work a minimum wage job at $5.15 an hour, you can acquire $2 in about less than about what two minutes? Less than two minutes. And so you can with your twenty minutes of labor. Excuse me, not two minutes, twenty minutes to get your $2. Twenty minutes of labor, you can go out and afford 600 hours of human labor. Okay, because a gallon of gas costs about $2.
 
 [01:52:43] Art Bell:  
 Sure.

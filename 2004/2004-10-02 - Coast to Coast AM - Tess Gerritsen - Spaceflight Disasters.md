@@ -187,7 +187,7 @@ Hello. Yeah, talking about propaganda and propagandizing population on different
 You bet.
 
 [00:30:15] Caller 3:  
-And I notice spinmeisters, naysayers, propagandists with extremist views. For example, there are some people that are certainly not conservative. Not conservative. Instead, they're a right wing nutcase, and it's a real difference, and it's an embarrassment to a good conservative who would have moral absolutes. Now, extremists, they seem to think that the ends justify the means. They'll lie, tell one one-sided stories. Don't want to look at both views. A guy like Rush Limbaugh would be a good example. Now, some people call him an entertainer. To that, I say,
+And I notice spinmeisters, naysayers, propagandists with extremist views. For example, there are some people that are certainly not conservative. Not conservative. Instead, they're a right wing nutcase, and it's a real difference, and it's an embarrassment to a good conservative who would have moral absolutes. Now, extremists, they seem to think that the ends justify the means. They'll lie, tell one-sided stories. Don't want to look at both views. A guy like Rush Limbaugh would be a good example. Now, some people call him an entertainer. To that, I say,
 
 [00:30:56] Art Bell:  
 Well, he is.

@@ -494,7 +494,7 @@ Oh, okay.
 You think he'd be up for doing that?
 
 [00:24:34] Cynthia L. Turnage:  
-Yeah, he probably will. Let me tell you about heaven, though. You wanted to know how, why I think that Nibiru is heaven. Yes. First of all, if you study Mesopotamian texts, referred to as the kingdom of the heavens, and if you take the Bible and you look at its literal form, when it's talking about the kingdom of God or the kingdom of heaven,
+Yeah, he probably will. Let me tell you about heaven, though. You wanted to know how, why I think that Nibiru is heaven. Yes. First of all, if you study Mesopotamian text, it's sometimes referred to as the kingdom of the heavens, and if you take the Bible and you look at its literal form, when it's talking about the kingdom of God or the kingdom of heaven,
 
 [00:24:57] Art Bell:  
 Right.
@@ -623,7 +623,13 @@ Oh.
 We don't have software loaded on. See, we've been having computer problems. He just had to rebuild my computer. He knows how to do stuff like that. My husband's a genius. I mean, kind of like Nikola Tesla.
 
 [00:30:41] Art Bell:  
-Well, too bad. Gee, I would just dearly love to get some of these photographs. Let me ask you this. I want to send you some. Okay, here we go. That's right. That's right. That's you have negatives.
+Well, too bad. Gee, I would just dearly love to get some of these photographs. Let me ask you this.
+
+[00:30:47] Cynthia L. Turnage:  
+Well, I'll just send you some.
+
+[00:30:48] Art Bell:  
+Okay, here we go. That's right. That's right. That's you have negatives.
 
 [00:30:52] Cynthia L. Turnage:  
 Oh yeah.
@@ -770,10 +776,10 @@ So here we have two of the same type of spacecraft on two different planets, the
 Right.
 
 [00:38:46] Cynthia L. Turnage:  
-Right below that one, and then I have a picture of the Phobos 2 in there also that I took at a space exhibit over here in Fort Worth just to show people what the thing looked like, and then all pictures of all the other things we've been.
+Right below that one, and then I have a picture of the Phobos 2 in there also that I took at a space exhibit over here in Fort Worth just to show people what the thing looked like, and then all pictures of all the other things we've been doing.
 
 [00:39:00] Art Bell:  
-Why, I have got to get my hands on some of these pictures.
+Boy, I have got to get my hands on some of these pictures.
 
 [00:39:04] Cynthia L. Turnage:  
 Get my book. I will send you some though, some of the photos.
@@ -1091,7 +1097,7 @@ Oh no no no, I know, and I my boyfriend made the same point to me actually earli
 Have you looked at the dark side of the moon?
 
 [01:00:11] Caller 1 (Laura):  
-The dark side. I've seen photographs of it. NASA photographs, yes.
+The dark side of the moon. I've seen photographs of it. NASA photographs, yes.
 
 [01:00:15] Cynthia L. Turnage:  
 Well, so have I, and I've also seen the microfiche, and I have photographs of the vegetation.
@@ -1343,7 +1349,7 @@ Yeah. I was wondering back in the 1970s, where I got interested in the alien and
 In other words, they reproduced the ark as described in the Bible.
 
 [01:10:17] Caller 4 (Tom):  
-Yeah, and it when they got it together, it produced starts produced electricity and sends out radio waves. I was wondering if Tom you guys knew anything about that.
+Yeah, and it when they got it together, it produced starts produced electricity and sends out radio waves. I was wondering if your guest knew anything about that.
 
 [01:10:27] Cynthia L. Turnage:  
 Yes, I do know about it, and I'm writing a book about the Hebrew temple and the Ark of the Covenant and the costume of the high priest and how that costume was designed to protect him from that electricity that came out of the Ark. And there's a possibility that there was radiation coming out of the Ark. And my understanding, the Ark was a giant electrical condensing unit.

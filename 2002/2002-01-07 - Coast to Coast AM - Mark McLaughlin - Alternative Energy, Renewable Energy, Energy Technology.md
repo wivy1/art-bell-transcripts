@@ -41,7 +41,7 @@ Yes.
 Since the year 325 A.D., the devil has been deceiving the nations.
 
 [00:20:02] Art Bell:  
-No. Now you see what I mean. This has attracted a tremendous, just a tremendous amount of response. Answering it sometimes in exactly, in my opinion, the wrong way. I mean, if I asked you to get into the devil's shoes, you're not supposed to say, "Well, Father Devil, I get down on my hands and knees and pray to God and Jesus and everything," because the devil's a bad dude, and he's not interested in doing any of that stuff. Not at all. He's interested in subterfuge, killing Armageddon, and harvesting of human souls. So, if you're truly putting yourself in his shoes, I mean, you got to move out of character a little bit. West of the Rockies, you're on the air. Hello.
+No. Now you see what I mean. This has attracted a tremendous, just a tremendous amount of response. Answering it sometimes in exactly, in my opinion, the wrong way. I mean, if I asked you to get into the devil's shoes, you're not supposed to say, "Well, if I was the devil, I get down on my hands and knees and pray to God and Jesus and everything," because the devil's a bad dude, and he's not interested in doing any of that stuff. Not at all. He's interested in subterfuge, killing Armageddon, and harvesting of human souls. So, if you're truly putting yourself in his shoes, I mean, you got to move out of character a little bit. West of the Rockies, you're on the air. Hello.
 
 [00:20:52] Caller 2 (Jim):  
 Hi.
@@ -1415,7 +1415,7 @@ We are what we are.
 Yeah, I know, but I, I do think there's a lot of people that care. And why do you think GM's so fired up about putting out that vehicle?
 
 [01:31:28] Art Bell:  
-I don't know. After hearing what you said about hybrids, I know. I don't have the slightest idea.
+I don't know. After hearing what you said about hydrogen, I don't have the slightest idea.
 
 [01:31:33] Mark McLaughlin:  
 I felt like I burst the bubble there, you know. Plus, the fuel cells themselves use, you know, platinum and things, a very expensive metal, and they're a little bit pricey. So, but over time, they will come down, and you know, they probably are better and more fuel-efficient. Like we didn't talk about the hybrid vehicles, you know, that are better out now.
@@ -1823,10 +1823,10 @@ Nobody knows.
 No. No. But I know some people that I respect highly who believe it's something worth pursuing.
 
 [01:49:15] Art Bell:  
-Well, I do too. I just thought you might have some inside. Yeah.
+Well, I do too. I just thought you might have some insight.
 
 [01:49:19] Mark McLaughlin:  
-No, I wish I had. You know, all this kind of inside information about all these wonderful things, and in a sense, it's well.
+Yeah. No, I wish I had. You know, all this kind of inside information about all these wonderful things, and in a sense, it's well.
 
 [01:49:26] Art Bell:  
 If you did, you'd have to be killed. Oh, I tell you, sure. Oh, you'd have to be killed. Supposed to be immediately with prejudice, so that's why you don't have.
@@ -2015,7 +2015,7 @@ They're apparently, I don't know what's going on with that. They kind of come up
 But I wonder why. I mean, I saw that Good Morning America piece.
 
 [02:00:08] Mark McLaughlin:  
-Yes, the actual show.
+Did you? I didn't see the actual show.
 
 [02:00:10] Art Bell:  
 Oh, not only did it generate power, but it did it from nuclear waste. It converted nuclear waste into transmutation usable power. It was amazing, amazing, amazing. And you know, they had this big demonstration. Everybody went, "Oh my God!" And I haven't seen a word about it since.
@@ -2171,10 +2171,10 @@ Yeah, it's it doesn't seem to work on that level on that size that scale.
 That's interesting. All right, I've never heard that said before. So and there are problems. It seems like no matter what you use and what you do and what idea you come up with, unless it's absolutely free, ain't it the truth? And the truth is, it don't come cheap either.
 
 [02:09:21] Unknown Speaker 2 (recording):  
-News Talk Radio 630 WPRO.
+News Talk Radio 630 WPRO Providence.
 
 [02:09:44] Reggie Luck:  
-Brisk and colder overnight with a few flurries. Low 22. Tuesday, brisk and cold, partly sunny. High 34. Partly to mostly cloudy Tuesday night. Low 26. With WPRO's exclusive AccuWeather, I'm Reggie Luck.
+Southern New England depends on WPRO's exclusive AccuWeather forecast. Brisk and colder overnight with a few flurries. Low 22. Tuesday, brisk and cold, partly sunny. High 34. Partly to mostly cloudy Tuesday night. Low 26. With WPRO's exclusive AccuWeather, I'm Reggie Luck.
 
 [02:10:03] Unknown Speaker 2 (recording):  
 You can depend on AccuWeather at News Talk Radio 630 WPRO.

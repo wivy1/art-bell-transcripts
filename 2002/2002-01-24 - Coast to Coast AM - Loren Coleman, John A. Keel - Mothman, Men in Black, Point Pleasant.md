@@ -236,7 +236,7 @@ Well, I'm not comfortable. A lot of bad things can happen from this, besides des
 But I mean that's good for starters. The entire world.
 
 [00:38:16] Caller 3 (Don):  
-Yeah, but I don't think it'll be that bad. Can I comment on the Mothman real quick for a ring off?
+Yeah, but I don't think it'll be that bad. Can I comment on the Mothman real quick before I ring off?
 
 [00:38:21] Art Bell:  
 Yes.
@@ -794,7 +794,7 @@ I think that's as you know, his last speech was I've been to the mountain top, a
 Right.
 
 [01:17:55] John A. Keel:  
-He must have been aware of all this. There were predictions that the Pope was going to be assassinated, and there was an incident where a man dressed as a priest attacked the Pope with a black knife. Unfortunately, the Pope's guards subdued this man, but it was a real attempt. There were a lot of predictions, which are, of course, in some of my books, outlined in full.
+He must have been aware of all this. There were predictions that the Pope was going to be assassinated, and there was an incident where a man dressed as a priest attacked the Pope with a black knife. And fortunately, the Pope's guards subdued this man, but it was a real attempt. There were a lot of predictions, which are, of course, in some of my books, outlined in full.
 
 [01:18:29] Art Bell:  
 Was this coming, John, at Point Pleasant or following Point Pleasant or what?

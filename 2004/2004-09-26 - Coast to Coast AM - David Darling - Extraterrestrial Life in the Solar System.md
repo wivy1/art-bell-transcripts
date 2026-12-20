@@ -2174,7 +2174,7 @@ Yeah, yeah, and I know people have seen these things. I know somebody personally
 You've got to stay close to the phone for me. There you go.
 
 [02:27:42] David Darling:  
-Of a large triangle, you know, maybe hundred feet across, something like that. Yes, typical size, yes. Lit up like a Christmas tree. Not hiding. That's the interesting thing about them. They don't seem to be.
+Of a large triangle, you know, maybe 200 feet across, something like that. Yes, typical size, yes. Lit up like a Christmas tree. Not hiding. That's the interesting thing about them. They don't seem to be.
 
 [02:27:55] Art Bell:  
 Well, actually, even beyond that, Professor, NIDS did a study on these triangular craft and found that they tend to frequent the interstate highways.

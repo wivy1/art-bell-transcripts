@@ -613,7 +613,7 @@ On those dates. However, don't think - again, repeat myself - California is goin
 All right. Do you have anything specifically for Mount Shasta?
 
 [00:38:42] Louis Turi:  
-As far as Mount Shasta is concerned, again, this is where I need to have the longitude and latitude of that specific location, and I could be more precise. Remember, I am also a scientist, and I need to find out the location of all this planet and base it on a longitude and latitude to be more precise. All right. Prediction.
+As far as Mount Shasta is concerned, again, this is where I need to have the longitude and latitude of that specific location, and I could be more precise. Remember, I am also a scientist, and I need to find out the location of all these planets and base it on a longitude and latitude to be more precise. All right. Prediction.
 
 [00:38:58] Art Bell:  
 All right. I understand. You're on the air with Doctor Turi, from-
@@ -847,7 +847,7 @@ Obviously, he's born with the moon in Scorpio. Scorpio is the sign of death, and
 All right. Now another question, Dr. Turi. Does positive energy, positive, ever come down also in large bursts?
 
 [00:52:58] Louis Turi:  
-Yes, it does. Basically, the reason why I emphasize negativity is because if I say you're going to get hurt, you'll remember me. But the responsibility also to channel this positive energy, I have to mention that the thought process is extremely strong. If you have a lot of people which are generating positive thoughts, they will create the future.
+Yes, it does. Basically, the reason why I emphasize negativity is because if I say you're going to get hurt, you'll remember me. But there is possibility also to channel this positive energy, I have to mention that the thought process is extremely strong. If you have a lot of people which are generating positive thoughts, they will create the future.
 
 The future is the reincarnation of the thoughts in my work. Matter is a concentration of thoughts or electricity. So, in other words, when you have a lot of people thinking positively, they will be some magical forces because yes, magic indeed exists.
 
@@ -1233,7 +1233,7 @@ Okay, I think United States should be more concerned with the upcoming internal 
 Excuse me, religious war inside the United States?
 
 [01:12:20] Louis Turi:  
-Yes, there going to be some. Once the dragon tail- and once the dragon tail under the sign of Pisces, that's going to produce some serious stress on the religious front. Sad enough, there going to be more killing, more, more disruption with war against abortion dilemma that would go out of hand.
+Yes, there going to be some. Once the dragon's head- and once the dragon's head under the sign of Pisces, that's going to produce some serious stress on the religious front. Sad enough, there going to be more killing, more, more disruption with war against abortion dilemma that would go out of hand.
 
 Then on top of that, you have to keep in mind that the next two years are going to be taken care by the planet Mars, which is the planet of war. So indeed, we're going to some serious trouble here unless we get to understand what's going on and start to use diplomacy in every area. The thing that's going to- that really worries me most is the the attack, so to speak, of the police force against the young generation, which is going to get out of hand. We're talking about a gang generation now.
 

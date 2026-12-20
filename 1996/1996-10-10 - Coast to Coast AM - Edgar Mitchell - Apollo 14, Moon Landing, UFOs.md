@@ -1408,25 +1408,25 @@ Yeah, exactly.
 [01:50:22] Art Bell:  
 Moving into it. All right. West of the Rockies. You're on the air with Doctor Edgar Mitchell. Hello.
 
-[01:50:28] Caller 6:  
+[01:50:28] Caller 6 (Matt):  
 Hello.
 
 [01:50:28] Art Bell:  
 Yes, sir. Where are you?
 
-[01:50:29] Caller 6:  
+[01:50:29] Caller 6 (Matt):  
 Calling from Idaho Falls, Idaho.
 
 [01:50:31] Art Bell:  
 All right.
 
-[01:50:32] Caller 6:  
+[01:50:32] Caller 6 (Matt):  
 And I talked to you last time, Doctor Mitchell, when you were on our show. Oh, no kidding. I'm the one that had the aha experience on the shore of Jackson Lake, where you were talking about the synchronicity of the whole thought processes in the universe type thing. And would it be fair to say that you could consider just the universe as a whole as one sentient being?
 
 [01:50:58] Edgar Mitchell:  
 Well, one can think of it that way in a metaphysical or metaphorical sense. I like to try to be more specific because that's what our science is about-is specificity. And but we sometimes we have to use generalizations and metaphors to express the idea.
 
-[01:51:16] Caller 6:  
+[01:51:16] Caller 6 (Matt):  
 Well, I mean, if you if you look at everything being interconnected, the conscious consciousness as well as matter. I don't know. Could you? You know, for me, it makes sense just to extend it all the way out. Just okay, the whole thing is one being. Being that you know.
 
 [01:51:35] Edgar Mitchell:  

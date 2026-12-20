@@ -1280,7 +1280,7 @@ When I started looking at the celestial mechanics, because remember, in our mode
 Right.
 
 [01:55:00] Richard C. Hoagland:  
-By the way, with one homage to David, the galaxy is important, but only in terms of the center of mass, the center of the galaxy, and how the solar system is slowly moving into an alignment on the winter solstice in the northern hemisphere on December 21, 2012, with the center of the Milky Way, the biggest spinning mass in our neighborhood, so to speak. Only 20,000 light-years away. It's these spinning masses that trigger the shifts and the ducting of energy. And if the system is not capable of handling it, if the energy is dissonant, if the music is off key, think of running fingernails over a blackboard.
+By the way, with one homage to David, the galaxy is important, but only in terms of the center of mass, the center of the galaxy, and how the solar system is slowly moving into an alignment on the winter solstice in the northern hemisphere on December 21, 2012, with the center of the Milky Way, the biggest spinning mass in our neighborhood, so to speak. Only 26,000 light-years away. It's these spinning masses that trigger the shifts and the ducting of energy. And if the system is not capable of handling it, if the energy is dissonant, if the music is off key, think of running fingernails over a blackboard.
 
 [01:55:50] Art Bell:  
 Try and explain to me how pyramids, properly placed, and I presume operating with capstones or whatever, would affect this.

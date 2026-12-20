@@ -26,7 +26,7 @@ Yeah.
 And now you're doing a podcast. I was on national radio everywhere. Now I'm doing a podcast. Pretty cool.
 
 [00:01:55] Joe Rogan:  
-Well, it's a beautiful time for broadcasting. In that sense, that anybody can put something out online. You don't have to have a network. You don't have to have anything other than an internet connection and someplace that's willing to host it. It's really incredible times, and because of it, I think we're getting like really diverse shows. We're getting all these different people that, like myself, that probably would have never done an actual radio show, who are enjoying the freedom that the internet provides.
+Well, it's a beautiful time for broadcasting. In that sense, that anybody can put something out online. You don't have to have a network. You don't have to have anything other than an internet connection and someplace that's willing to host it. It's really incredible times, and because of it, I think we're getting like really diverse shows. You're getting all these different people that, like myself, that probably would have never done an actual radio show, who are enjoying the freedom that the internet provides.
 
 [00:02:20] Art Bell:  
 I agree, Joe. Where do you think this means broadcasting is going? I mean, there's these giant radio networks, even television. I think AT&T just ate DirecTV, and now you can see all DirecTV on AT&T.

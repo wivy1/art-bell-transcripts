@@ -992,7 +992,7 @@ All right, Dean. Are you good to go for another hour of questions?
 As long as you want me, there, Art.
 
 [02:30:28] Art Bell:  
-All right. Another hour it shall be. Stay right there. I'm Art Bell. All good things eventually end. Or do they? Maybe they. Maybe they in a different way, a different place. This is Coast to Coast AM. Stay right where you are.
+All right. Another hour it shall be. Stay right there. I'm Art Bell. All good things eventually end. Or do they? Maybe they just change, sort of happen in a different way, a different place. This is Coast to Coast AM. Stay right where you are.
 
 [02:33:45] Art Bell:  
 Koontz is here and he's all yours this hour. This is an eerie song and this is the song that man was talking about. Pretty eerie, huh? Phaedra, what a name! I am convinced that playing this song, talking about it, and we're going to check the birth records. That a year from now we're going to have a lot of little Phaedras running around out there. We'll see.

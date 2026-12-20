@@ -982,7 +982,7 @@ And the percentage of success so far in the tests you have done?
 100%.
 
 [01:25:34] Ed Dames:  
-100. And no reason to believe that it will ever fail because it's foolproof. So we've got to show the public this, and we're doing it in two two venues. One is with the cold case, the remains of a murdered child, and the other is with a gold treasure in the Southwest. What we're going to do is we picked a treasure that's on public lands. We're going to it's on homogeneous terrain.
+100. And no reason to believe that it will ever fail because it's foolproof. So we've got to show the public this, and we're doing it in two venues. One is with the cold case, the remains of a murdered child, and the other is with a gold treasure in the Southwest. What we're going to do is we picked a treasure that's on public lands. We're going to it's on homogeneous terrain.
 
 [01:26:01] Art Bell:  
 Don't forget Amelia Earhart either, right?

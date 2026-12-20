@@ -653,7 +653,7 @@ Well, I'm not as much of an optimist as you are. And what you point out about th
 Yeah. Well, you know, we have some bad guys on our side too. If we're going to think in those terms,
 
 [01:29:17] Art Bell:  
-We do. I agree.
+Oh no, we do. I agree.
 
 [01:29:18] Graham Hancock:  
 I really don't want to think of myself as a member of a particular nation. You know, I'm not. By the way, when I say that, I instantly realise there's a button that gets pressed. I am not in favour of one world government. Okay, I am not in favour of any bloody government. I hate government. Is an old phase of human activity. Our next phase is going to have a much smaller role for government. So when I say that I don't see the point of nationalism, I don't see why I should automatically owe allegiance to somebody else just because they happen to be born on the same piece of land as me. I'm not arguing for one world government. I'm arguing for an awakening of the human species where we realise for the first time our full potential, instead of allowing it to be harnessed and channeled and narrowed down by sectarian interests, which include, of course, death cults like ISIS.
