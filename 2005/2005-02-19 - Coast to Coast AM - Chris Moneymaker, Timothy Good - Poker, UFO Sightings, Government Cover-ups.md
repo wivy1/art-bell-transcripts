@@ -334,7 +334,7 @@ Whatever does it?
 It does help. Yeah, I mean it all depends on the person. So use every little trick in the book you can to get someone off the game.
 
 [00:30:08] Art Bell:  
-Al, I've seen. I mean, you've been called by those. You know, I did a little internet search on you, and a number of people have written stories about you, and they all seem impressed with how much of a gentleman you are after the game. Now, of course, I don't get to see that a lot on television. But when you get up from the table, you shake hands with everybody. I might add, not everybody does. There are some pretty poor losers, aren't there?
+I've seen. I mean, you've been called by those. You know, I did a little internet search on you, and a number of people have written stories about you, and they all seem impressed with how much of a gentleman you are after the game. Now, of course, I don't get to see that a lot on television. But when you get up from the table, you shake hands with everybody. I might add, not everybody does. There are some pretty poor losers, aren't there?
 
 [00:30:33] Chris Moneymaker:  
 I mean, there are some sore losers, and there's some very good gentlemen in the game. It's a great game because I think more and more now you're seeing a lot more gentlemen in the game.

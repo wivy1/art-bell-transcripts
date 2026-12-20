@@ -1715,7 +1715,7 @@ And I think most people would say it's probably humans can do better things than
 [02:30:00] Art Bell:  
 But see, now even technological jobs, Howard, are themselves falling victim to greater technology, as in the case of what I just described to you. And so people are losing jobs, and this caller was saying, you know, I mean, what the hell? Where are all these people going to work?
 
-[02:30:19] Caller 3 (Bob):  
+[02:30:19] Howard Rheingold:  
 Well, there was a recent strike of the longshoremen on the West Coast.
 
 [02:30:25] Art Bell:  

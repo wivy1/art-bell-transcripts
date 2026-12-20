@@ -936,10 +936,10 @@ Yes, it is. I have a quick question, kind of physics sort of thing.
 Sure.
 
 [01:43:32] Caller 5:  
-If you stick some ice cubes in a glass of water and let them melt, the water level doesn't rise. That's right. That's right. So if all that ice up north is just floating there, then how is that melting going to affect the? It's not.
+If you stick some ice cubes in a glass of water and let them melt, the water level doesn't rise. That's right. That's right. So if all that ice up north is just floating there, then how is that melting going to affect the—
 
 [01:43:45] Linda Moulton Howe:  
-It doesn't affect sea level rise. The Arctic. What it is affecting is that that is fresh water that is melting into the salty Atlantic, and that very important North Atlantic Drift and other currents. When you have a lot of fresh water that is coming into salty water, it dilutes the salt. Okay. And when you dilute the salty water, you change the density of the water. When you change the density of the water to a certain degree, it's going to change the speed of the current. That is what scientists have been monitoring, and they have been seeing some changes in the North Atlantic Drift.
+It's not. It doesn't affect sea level rise. The Arctic. What it is affecting is that that is fresh water that is melting into the salty Atlantic, and that very important North Atlantic Drift and other currents. When you have a lot of fresh water that is coming into salty water, it dilutes the salt. Okay. And when you dilute the salty water, you change the density of the water. When you change the density of the water to a certain degree, it's going to change the speed of the current. That is what scientists have been monitoring, and they have been seeing some changes in the North Atlantic Drift.
 
 [01:44:26] Art Bell:  
 I think what he's asking is, with the old ice cube and the glass question, you have said that ocean levels, as a result of what's going on, will ultimately rise. How can that happen? He says.
