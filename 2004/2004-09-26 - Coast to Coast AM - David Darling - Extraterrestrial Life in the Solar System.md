@@ -2063,10 +2063,7 @@ Exactly. You know, and is looking at those with a scientific eye and saying, fir
 That's right, or a modern man. It would be. Yeah,
 
 [02:23:12] David Darling:  
-Yeah.
-
-[02:23:12] David Darling:  
-I was thinking of going back way before that, but you know, you know, I suppose it could have happened at any point in our evolution. But I was thinking millions of years ago.
+Yeah, I was thinking of going back way before that, but you know, you know, I suppose it could have happened at any point in our evolution. But I was thinking millions of years ago.
 
 [02:23:23] Art Bell:  
 All right, west of the Rockies, you're on the air with Professor Darling. Hello, hello, going once, going twice, gone. First time caller line, you're on the air with Professor Darling. Hi.

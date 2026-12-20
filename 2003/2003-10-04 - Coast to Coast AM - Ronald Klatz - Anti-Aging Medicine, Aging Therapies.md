@@ -98,10 +98,7 @@ Okay. You had another guy on. I don't remember his name, and I'm sorry. And it's
 Oh, yes.
 
 [00:31:01] Caller 2:  
-Okay. You know where
-
-[00:31:01] Caller 2:  
-I'm.
+Okay. You know where I'm going?
 
 [00:31:01] Art Bell:  
 Oh, well, of course. Yeah. In other words, the entire thing was claimed to be faked, right?
