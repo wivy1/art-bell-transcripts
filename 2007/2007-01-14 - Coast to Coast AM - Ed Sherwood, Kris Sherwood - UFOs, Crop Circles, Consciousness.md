@@ -391,7 +391,7 @@ Okay, you're using Hi8 video equipment. Is that correct?
 Yes, it's an old camera, but it's a very good one. We're told by people who are expert with these cameras has a very good zoom. some of these objects that we've filmed, even though they are close to us, i.e., less than a quarter of a mile away, a thousand or a few thousand feet up, some of the objects have been at the limit of our camera's ability to get them in detail. I think this is a symptom of ufology. It
 
 [00:44:39] Art Bell:  
-Is, and and let me tell you, both. I've got a new video camera. Actually, I bought it about a year ago, so it's been out for a while now. It's a Sony high definition camera, and there is so much difference between high definition and standard video that for a ufologist, it's really, really worth the investment. It's a couple thousand dollars, but for high definition and it's real-the real McCoy, real high definition-I would sure recommend that to you as a dream to have.
+Is, and let me tell you, both. I've got a new video camera. Actually, I bought it about a year ago, so it's been out for a while now. It's a Sony high definition camera, and there is so much difference between high definition and standard video that for a ufologist, it's really, really worth the investment. It's a couple thousand dollars, but for high definition and it's real-the real McCoy, real high definition-I would sure recommend that to you as a dream to have.
 
 [00:45:16] Ed Sherwood:  
 Sure,
@@ -1492,7 +1492,7 @@ Who knows? Okay. Appreciate the call. Thank you very much. Intriguing junk DNA, 
 Hi, Art. You know what? You with JC? I want JC to understand that Jack Kevorkian recently got paroled, and if there's a medical consult, that's the way to go. But anyway, my thing about cats-about you know-you have cats. I have-I've always had cats. And the ancient ancient Egyptians used to evacuate cats out of a burning house before women and children because they idolized them. They used to shave their eyebrows during the period of mourning when a cat died, and I feel like that. I have a condition called mitral valve prolapse where my heart palpitates sometimes. My little cat used to lay on my chest and make me feel better than any medicine I've ever had. That that purring, that purring the cats have, they they look for years as to why the purring has a certain sound to it.
 
 [02:29:38] Art Bell:  
-Actually, they have they have no idea, sir, why cats purr.
+Actually, they have no idea, sir, why cats purr.
 
 [02:29:41] Caller 24 (Jim):  
 I know that's why, and you know what? I believe me, Art. I know when that cat lay because she was 21 years old when she died. But but when she laid on my chest and worked better than any medicine that I ever had for my condition, she she would purr, and that is sort of like we'll call it an ultrasonic. feeling; it it made me feel like a real person.

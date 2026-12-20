@@ -201,7 +201,7 @@ I see.
 Thank you for taking my call.
 
 [00:36:54] Art Bell:  
-You're very welcome, and and take care, Jeff. Yes, well, global warming. A lot of people say that. Some in jest because they really understand what I'm saying. Others really are quite serious about what they're saying. It's cold, so global warming is baloney. Well, no, global warming will produce weather extremes of all sorts, and that includes cold as well. We're simply going to get increasingly. I hear a cat scratching on the door. We're going to get increasingly extreme weather of all varieties on the international line. Matt in Ontario, welcome to the program.
+You're very welcome, and take care, Jeff. Yes, well, global warming. A lot of people say that. Some in jest because they really understand what I'm saying. Others really are quite serious about what they're saying. It's cold, so global warming is baloney. Well, no, global warming will produce weather extremes of all sorts, and that includes cold as well. We're simply going to get increasingly. I hear a cat scratching on the door. We're going to get increasingly extreme weather of all varieties on the international line. Matt in Ontario, welcome to the program.
 
 [00:37:36] Caller 5 (Matt):  
 Thank you very much. I just have a quick question.
@@ -339,7 +339,7 @@ Even better. What would you guess would be in the category of even better?
 Well, we what is certainly there, and certainly elsewhere in the universe, in other examples, are very large concentrations of mass in very small regions of space. So, according to general relativity, according to Einstein's theory of gravity, the only thing those can be are black holes. If they're not black holes, that means that Einstein was not right, and that means that gravity is described in some way that we don't yet understand, and therefore we would have to understand that to understand what these things are, and that's what physicists love when you describe when you discover something out there in the universe that our current theories don't quite explain perfectly. But so far, I should say that our theories are explaining things quite well. Everything that we see in astrophysical situations near black hole candidates is quite consistent with what Einstein predicted.
 
 [00:52:14] Art Bell:  
-So gravity, that which keeps our feet on the ground and so forth and so on, is is mass.
+So gravity, that which keeps our feet on the ground and so forth and so on, is mass.
 
 [00:52:21] Sean Carroll:  
 Gravity is created by mass. What gravity is is the curvature of spacetime. So that's why gravity comes involved when you want to make a time machine, because gravity is a manifestation of the fact that space and time are not like Euclid thought they were, with triangles having 180 degree angles inside, et cetera, et cetera, everything you learned in high school. But mass and other forms of energy actually warp space and time into each other.
@@ -1024,7 +1024,7 @@ Well, I'm about as obscure as a clerk in a patent office. Okay, but I'll give yo
 Hold on, hold on a second, caller. Did Einstein say that, doctor?
 
 [02:16:42] Sean Carroll:  
-There was there was some quote very much like that. I don't know the exact details, but it's close enough. Yeah.
+There was some quote very much like that. I don't know the exact details, but it's close enough. Yeah.
 
 [02:16:47] Art Bell:  
 All right, very interesting, caller. Go ahead.

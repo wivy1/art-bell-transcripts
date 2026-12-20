@@ -263,7 +263,7 @@ I can neither confirm nor deny, Art.
 Okay, that's good enough. That's good enough. That's good enough. Now, what happened is a UFO traveling at a tremendous rate of speed stopped directly above that facility recently, paused, and then shot on. You've told me what you can tell me. Apparently, this incident occurred in the last on in a week or two.
 
 [00:32:54] Caller 5 (Eric):  
-Right. I heard the program when you discussed it. But you're from Mr. Davenport.
+Right. I heard the program when you discussed it with your friend, Mr. Davenport?
 
 [00:32:57] Art Bell:  
 Yes.
@@ -827,7 +827,7 @@ One day I was looking in a cupboard and it knocked out, you know, that shave and
 Yeah. Oh yeah. Yeah.
 
 [01:12:21] Caller 6 (Sandy):  
-And I didn't knock back, and so it knocked back real hard. You know that last little butt that it just slammed it into the wall.
+And I didn't knock back, and so it knocked back real hard. You know that last little bit that it just slammed it into the wall.
 
 [01:12:29] Art Bell:  
 I experienced that once here several months ago in the studios, Sandy. I'm telling you the truth now. All of a sudden there was a crash on my door. I mean I've got a studio inside my home, and there's nobody here. Some cats, right? And they were all asleep on the bed with my wife, and of course I didn't know that at the time. But I mean it's like in the movies where you see that horrible crash and a door bends inward. Oh yeah. I'm not saying it bent inward. It didn't. But I mean I thought my God, 200 pounds just hit that door. It was a big crash, and I ran over and opened the door, and there was absolutely nothing there. Ran across the house into the bedroom. My wife was asleep with all three cats sitting right there. So I know about these horrible knocks and bangs.
@@ -929,7 +929,7 @@ Absolutely not. But we did find out after you know the house was kind of active,
 I hear you. Now that is creepy. That is really creepy.
 
 [01:16:05] Caller 6 (Sandy):  
-It just made it just makes the hair stand up, you know. I'm used to it now, but it used to just make my hair smooth.
+It just made it just makes the hair stand up, you know. I'm used to it now, but it used to just make my hair stand up.
 
 [01:16:10] Art Bell:  
 Well, I'm not. So, play it one last time. Hit it one last time. I want to listen very carefully.
@@ -1040,7 +1040,7 @@ Hello.
 Hello. Turn your radio off. That's number one. Are you there?
 
 [01:27:19] Caller 7:  
-Yes. Is this right?
+Yes. Is this Art?
 
 [01:27:20] Art Bell:  
 Yes, it is.
@@ -1628,7 +1628,7 @@ Who do you want?
 I'm looking for Art Bell.
 
 [01:52:53] Art Bell:  
-Is that who you found?
+That's who you found.
 
 [01:52:54] Caller 17 (Wolf):  
 Are you Art Bell?
@@ -1787,7 +1787,7 @@ This is the Bronx brother.
 All right. Welcome to the show.
 
 [01:56:33] Caller 18 (Bronx Brother):  
-Welcome. Have you been?
+Welcome. How have you been?
 
 [01:56:34] Art Bell:  
 I have been very well indeed.
@@ -2105,7 +2105,7 @@ It's the only copy of it that I know of. East of the Rockies, you're on the air.
 Hello. Thank you. How you doing? This is Marco calling you from Houston.
 
 [02:06:38] Art Bell:  
-Yes, sir. Would you turn your radio?
+Yes, sir. Would you turn your radio off?
 
 [02:06:39] Caller 22 (Marco):  
 Yes, I'm doing so now.

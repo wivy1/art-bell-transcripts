@@ -741,7 +741,7 @@ And there is absolutely no medical or physiologic explanation for why the dying 
 It always went black for me. I've been under a few times, and it definitely went black. I didn't see any light. All right. There are multiple descriptions of God. you say in terms of light in the Bible and other religious texts. Yeah. What What kind of descriptions lead you? Or where do you see this in Scripture where it refers to light, other than " Let there be"?
 
 [01:17:52] T. Lee Baumann:  
-I can give you multiple examples if if you would like.
+I can give you multiple examples if you would like.
 
 [01:17:56] Art Bell:  
 I would like.
@@ -881,7 +881,7 @@ Yes.
 Did there since you knew these people, I guess to some degree, if you were to have judged them from what you knew of them, would you be surprised that they went to hell and came back?
 
 [01:30:38] T. Lee Baumann:  
-From from the stories that I have heard, yes, and you know, I think you could argue why that might or might not be the case.
+From the stories that I have heard, yes, and you know, I think you could argue why that might or might not be the case.
 
 [01:30:50] Art Bell:  
 Wait a minute. Yes, you were surprised, or...
@@ -899,7 +899,7 @@ At least I thought they were good people.
 I see. All right. Interesting. So you do have a few problems then with the whole evolution thing, and then what the Bible says.
 
 [01:31:14] T. Lee Baumann:  
-Well, actually, if if I interpret the six days of Genesis based upon Schroeder's universal days, there is no problem at all.
+Well, actually, if I interpret the six days of Genesis based upon Schroeder's universal days, there is no problem at all.
 
 [01:31:22] Art Bell:  
 Well, I know, but then there's Adam and Eve, and I mean it sort of describes how it all happened, and That does that still work with even those very long days?
@@ -917,7 +917,7 @@ And that type of thing. So I haven't filled in all of those spaces yet.
 Right, nor have I. Do you think that the Bible has made it through all of these years intact, or it's been tampered with?
 
 [01:32:05] T. Lee Baumann:  
-Ooh, that that is actually a subject I do an entire two hour talk on. So it's I'm very opinionated when it comes to that. You know, you get into the Dan Brown arguments, the Da Vinci Code, and whatnot. I think the tampering has been minimal, actually, despite despite those arguments that you read about and have been so successful in books like the Da Vinci Code. I feel those have been overblown.
+Ooh, that is actually a subject I do an entire two hour talk on. So it's I'm very opinionated when it comes to that. You know, you get into the Dan Brown arguments, the Da Vinci Code, and whatnot. I think the tampering has been minimal, actually, despite despite those arguments that you read about and have been so successful in books like the Da Vinci Code. I feel those have been overblown.
 
 [01:32:33] Art Bell:  
 If you've done talks, then you've done obviously quite a bit of research in this area. Was there ever in the Bible, Doctor, a strong case for reincarnation?
@@ -947,7 +947,7 @@ So then you kind of cherry pick a little bit, right? I do the same thing, so don
 I do. No, I do. I do things that tend to fit within my belief systems the most conveniently. Yes, I do favor those.
 
 [01:34:29] Art Bell:  
-Do you do you think that time travel will eventually be possible into the future and or the past?
+Do you think that time travel will eventually be possible into the future and or the past?
 
 [01:34:39] T. Lee Baumann:  
 Well, in a certain perspective, I definitely. In fact, I feel there's no doubt, and again, I feel it's a proven fact from past scientific experiments. If you'll allow me, I'll just take some time to give some give a backdrop to this.
@@ -1141,7 +1141,7 @@ Sadly, it seems to be the case, and it's a very complex situation. I'm not sure 
 All right, with that in mind, to the audience we go. First time caller line, you are on the air with Dr. Lee Baumann.
 
 [02:03:31] Caller 10 (Kevin):  
-Yeah. Good morning, gentlemen. This is a great conversation, Doctor, and Art. You're both doing great jobs. My name's Kevin. I'm from Western Pennsylvania. And as I was listening earlier in your conversations, you were talking about time and relativity and so forth, and being that religion kind of gets smacked around when your conversation goes between science and religion, trying to find common ground, religion takes kind of a hit. But there are indications in the Bible, and and just briefly, in the New Testament, Jesus said, "In my kingdom, a day is as a thousand years, as a thousand years is as a day." And I'd like to get your opinion on that quote as to Genesis, relativity, and time. And the other, being Catholic that I am, we recite what's called the Nicene Creed at Mass, and your questions I heard you asking earlier, in reference to is God light. Even way back when they in time when they made the Nicene Creed, after the Council of Nicaea, they came up with this creed, and I'm just going to read a very brief part of it: God from God, light from light, true God from true God, begotten, not made, one in being with the Father. So I throw that at you, something to think about. What, Doctor? What would your opinion be on on that?
+Yeah. Good morning, gentlemen. This is a great conversation, Doctor, and Art. You're both doing great jobs. My name's Kevin. I'm from Western Pennsylvania. And as I was listening earlier in your conversations, you were talking about time and relativity and so forth, and being that religion kind of gets smacked around when your conversation goes between science and religion, trying to find common ground, religion takes kind of a hit. But there are indications in the Bible, and and just briefly, in the New Testament, Jesus said, "In my kingdom, a day is as a thousand years, as a thousand years is as a day." And I'd like to get your opinion on that quote as to Genesis, relativity, and time. And the other, being Catholic that I am, we recite what's called the Nicene Creed at Mass, and your questions I heard you asking earlier, in reference to is God light. Even way back when they in time when they made the Nicene Creed, after the Council of Nicaea, they came up with this creed, and I'm just going to read a very brief part of it: God from God, light from light, true God from true God, begotten, not made, one in being with the Father. So I throw that at you, something to think about. What, Doctor? What would your opinion be on that?
 
 [02:05:03] T. Lee Baumann:  
 First of all, Kevin, I think that's an excellent question. The passage about a thousand years, I think, works in so beautifully with what I described earlier about Gerald Schroeder's melding of the days of Genesis with the scientific era of 16 billion years, and I would have to wonder whether that passage isn't a reference to a similar relationship. The fact that the day that is used in Genesis is is and cannot be just the 24-hour Earth day, and is probably indeed much more. In fact, I would argue more than even thousands of years. We would actually be talking billions of years. So so that is how I would address the first question regarding the Nicene Creed. I think again the comment relative to God is God, light is light. I could see that some would argue that they're not the same; that indeed they're separated in that creed. And I think others would take the opposite viewpoint and say, you know, they're right next to one another, and they're implying a relationship. So I don't know what the people who attended the Council of Nicaea what their actual intent was, but certainly you know my viewpoint.
@@ -1356,7 +1356,7 @@ Yes. Well, actually, physicists, the majority feel that it is impossible to go f
 Okay. Well, wouldn't that also apply to this spooky new world of quantum physics? In other words, I'm you know I've had it explained to me, but still do not understand how two particles could react in a way that implies communication between them without there being communication between them. And if there is communication between them, it's occurring at faster than light speed.
 
 [02:31:52] T. Lee Baumann:  
-Correct. That that certainly is a concept that neither I nor probably most physicists have worked out. It seems to be the case that information, and that's the key. It's information. It's not a particle. It's not a wave. It's information. Almost
+Correct. That certainly is a concept that neither I nor probably most physicists have worked out. It seems to be the case that information, and that's the key. It's information. It's not a particle. It's not a wave. It's information. Almost
 
 [02:32:11] Art Bell:  
 Okay.

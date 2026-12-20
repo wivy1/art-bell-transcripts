@@ -86,7 +86,7 @@ Thirty years ago. Twenty-five,
 Thirty
 
 [00:17:12] Art Bell:  
-Years. Well, well, yes. I don't think that 30 years ago he saw any U.S. government stealth triangular object, my friend. That no way, no way. I don't know. Well, I think I do. If we have such a craft, it's only in very recent years. Now, there's no absolutely no way that I can deny the possibility that that it is a secret U.S. aircraft of some sort. Of course, it could be. But it silently flew above my head. It certainly didn't look like any lighter-than-aircraft to me, not at all. And when I say silent, and I've repeated this several times, my wife and I could could could hear the crickets. You know, a quarter of a mile away. We're out here in the middle of the desert, not all that far from Area 51, and this thing just silently traversed directly above us. And then we stood and watched it disappear toward a west-northwesterly direction, which would be indeed Area 51. Wildcard line, you're on the air. Hi.
+Years. Well, well, yes. I don't think that 30 years ago he saw any U.S. government stealth triangular object, my friend. That no way, no way. I don't know. Well, I think I do. If we have such a craft, it's only in very recent years. Now, there's no absolutely no way that I can deny the possibility that it is a secret U.S. aircraft of some sort. Of course, it could be. But it silently flew above my head. It certainly didn't look like any lighter-than-aircraft to me, not at all. And when I say silent, and I've repeated this several times, my wife and I could hear the crickets. You know, a quarter of a mile away. We're out here in the middle of the desert, not all that far from Area 51, and this thing just silently traversed directly above us. And then we stood and watched it disappear toward a west-northwesterly direction, which would be indeed Area 51. Wildcard line, you're on the air. Hi.
 
 [00:18:27] Caller 2:  
 Good evening, Art. Good evening. From LV.
@@ -176,7 +176,7 @@ May I ask a couple of questions?
 Of course.
 
 [00:23:34] Art Bell:  
-During those 14 seconds, do you have do you have memory of what was going on? Did you hear things? Did you perceive anything? What what happened?
+During those 14 seconds, do you have memory of what was going on? Did you hear things? Did you perceive anything? What what happened?
 
 [00:23:45] Caller 3:  
 I could hear voices, and I could hear them saying, "He's flattened. He's flatlined."
@@ -398,7 +398,7 @@ Okay, so it's kind of like a reset. In other words, start from zero.
 No, Mother Earth is a living being, and she has to rebuild and reconstruct and transform her body, just as we all do. We cleanse ourselves when we become ill and toxic for different reasons.
 
 [00:34:41] Art Bell:  
-All right. All right. Well, we're we're drifting here. I appreciate your call, and I appreciate the insights. And certainly, what he said could could occur. I mean, there's ample evidence that the the earth. There are many who believe that the earth has been populated, then depopulated, right down to the you know the size of bacteria or smaller. And then life again appearing, and it may well have come and gone many times. So that reset that he talked about talked about. Well, you never know. First time caller line, you're on the air. Good morning.
+All right. All right. Well, we're we're drifting here. I appreciate your call, and I appreciate the insights. And certainly, what he said could occur. I mean, there's ample evidence that the the earth. There are many who believe that the earth has been populated, then depopulated, right down to the you know the size of bacteria or smaller. And then life again appearing, and it may well have come and gone many times. So that reset that he talked about talked about. Well, you never know. First time caller line, you're on the air. Good morning.
 
 [00:35:16] Caller 7 (Eric):  
 Yeah, Art. My name's Eric. I'm in East Missoula, Montana.
@@ -566,7 +566,7 @@ Is that person on the table still able to hear anything? Are they able to percei
 Yes, we do. We have quite a lot of information about that. There has been a lot of research carried out in studying the whole process of what happens during a cardiac arrest, which is essentially the same as what happens when we're dying. So, in other words, the heart stops beating, patient stops breathing, and then very quickly after that, because there's a lack of blood flow to the brain, of course the brain the brain then shuts down and it stops functioning as well. Now there have been lots of studies carried out both in humans and animals, and what they have indicated is that the brain shuts down in terms of its function in a range of time that varies between about two seconds up to about twenty seconds, and the average length of time is about ten seconds. So in that sort of range of time, the brain then ceases functioning for various obvious reasons, and that's measured by using various apparatus which measures the electricity going across the brain.
 
 [00:46:24] Art Bell:  
-So that that once the electrical activity in the brain ceases, that person is dead.
+So that once the electrical activity in the brain ceases, that person is dead.
 
 [00:46:35] Sam Parnia:  
 That person has started the process. Yes, the process of dying. Although I have to point out that, of course, death itself is a process. It's not a an instant. It is a process that starts at the moment the heart stops and then continues. Now, in the early stages, it's potentially reversible, which is why we try to resuscitate patients. The longer that process goes on, the less likely we are to get somebody back to life. And this is really why we study people at that time. I'm sorry.
@@ -908,7 +908,7 @@ Right.
 We currently our neurobiological views are that these are generated by the brain. Although I have to point out that nobody has yet been able to put forward a mechanism by which brain cells could generate thoughts. Nobody knows how that comes to be. And what the occurrence of these experiences, these near-death experiences during cardiac arrest, does is it somewhat challenges that view because we have a group of people who have essentially no brain activity, no electrical activity of the brain, yet nevertheless they're able to come back and have very lucid consciousness, have thought processes, and describe what happened.
 
 [01:14:27] Art Bell:  
-So there, there really is no medical explanation for how they're able to do this, and I, I can understand that a physician probably would say, you know what, I'm not going to think about this anymore because the implications are simply too great.
+So there, there really is no medical explanation for how they're able to do this, and I can understand that a physician probably would say, you know what, I'm not going to think about this anymore because the implications are simply too great.
 
 [01:14:44] Sam Parnia:  
 Absolutely.
@@ -947,7 +947,7 @@ Well, then there's one other thing that I would have brought up in protest to th
 That's that's a very valid point. I mean, certainly I have studied hundreds of cases of people who have had out of body and near death experiences, and it's very variable. I mean, some of them will tell you that they were watching themselves, but also they were watching things around the room, and they were just really intrigued as to what was happening. That was such a unusual phenomenon for them to be up there at the ceiling looking down that they were looking around. And some of them were only looking at themselves, and some of them will tell you that actually I just went straight through the ceiling. I didn't even, you know, had a glance, and then I went. So that's why, really, in order for this to work, we would have to look at, you know, over a thousand, maybe 1,500 cardiac arrest survivors, and then to try and see really what people describe and see if they can identify these hidden images and targets.
 
 [01:20:10] Art Bell:  
-Well, doctor, with with the importance of this question, I mean, I started out the program saying I think it's got to be the biggest question of all for mankind. There is no bigger question than this: Is it all over when it's over, or is there something else? So, why has there not been more study? Why does it take somebody like Dr. Moody or yourself, or you know, a very few others? In other words, there's so little study of the death process itself and NDEs. Why? Why? Why?
+Well, doctor, with the importance of this question, I mean, I started out the program saying I think it's got to be the biggest question of all for mankind. There is no bigger question than this: Is it all over when it's over, or is there something else? So, why has there not been more study? Why does it take somebody like Dr. Moody or yourself, or you know, a very few others? In other words, there's so little study of the death process itself and NDEs. Why? Why? Why?
 
 [01:20:43] Sam Parnia:  
 I think there are different. There are lots of reasons for this, but really, it comes down to a few basic issues. One simple reason is that it's actually very difficult to study people at the end of life because if you imagine, if you take the cardiac arrest scenario, well, most of those people don't survive, and even if they do, the whole priority is really geared towards getting that person back to life, and it's very difficult to do, you know, a controlled study to find out what was happening.
@@ -995,7 +995,7 @@ That's right.
 But as I said, a Gallup survey has suggested that maybe four to five percent of the population have had one at some point in their life. So you can imagine that's a lot of people.
 
 [01:27:14] Art Bell:  
-Well, and and I don't know how many told Gallup no when it was really yes. So even there, I'm not...
+Well, and I don't know how many told Gallup no when it was really yes. So even there, I'm not...
 
 [01:27:20] Sam Parnia:  
 That's also a good point. Yes, absolutely.
@@ -1067,7 +1067,7 @@ That seems very, very unlikely, Doctor. Hold it. We're at the bottom of the hour
 I think it is obviously interesting. We simply don't know enough about this, and you know, I've just described a certain you know an anecdote or an individual person's experience. So I think we simply need more research into the dying process to see how we what we experience and what happens.
 
 [01:35:15] Art Bell:  
-Let me run this one by you. I have interviewed many over the years who have had NDEs, doctor, and I once interviewed a young lady named Sarah, and I have never had a story stop me in my tracks the way this one did. She had this. She was hit by a car. She was definitely clinically dead, and she was thrown way into the air. I mean, it was a terrible accident, and she described her NDE was so specific, doctor, that she talked about actually moving to the other side, down long halls full of different rooms, and she got to look into these rooms, and in some she saw people apparently suffering, and others she saw great visions. It was just so incredibly detailed and and told with such conviction that you knew it was true. How many NDEs do you get of that caliber?
+Let me run this one by you. I have interviewed many over the years who have had NDEs, doctor, and I once interviewed a young lady named Sarah, and I have never had a story stop me in my tracks the way this one did. She had this. She was hit by a car. She was definitely clinically dead, and she was thrown way into the air. I mean, it was a terrible accident, and she described her NDE was so specific, doctor, that she talked about actually moving to the other side, down long halls full of different rooms, and she got to look into these rooms, and in some she saw people apparently suffering, and others she saw great visions. It was just so incredibly detailed and told with such conviction that you knew it was true. How many NDEs do you get of that caliber?
 
 [01:36:15] Sam Parnia:  
 I haven't. I have to admit, I haven't ever seen or spoken to anybody who's told me that they've seen, for example, different rooms. It's difficult for me to comment on that, but certainly,
@@ -1088,7 +1088,7 @@ Are you still practicing?
 Oh yes, of course.
 
 [01:36:54] Art Bell:  
-Yes, you are. Do you do you ever get into conversations with any of your patients on these on on this topic, or is it something you stay away from in your personal practice?
+Yes, you are. Do you ever get into conversations with any of your patients on these on on this topic, or is it something you stay away from in your personal practice?
 
 [01:37:08] Sam Parnia:  
 I would certainly talk to patients if they bring it up with me, but I have to say that usually in the acute hospital setting, patients who have had near-death experiences won't bring it up unless they're specifically asked and if they trust the person who's asking them because they're usually afraid of being labelled in a negative manner, and also sometimes it's a little bit in the initial stages. It can be a little bit traumatic for them because it gives them a realization that they really had been close to dying, and that maybe they wouldn't be here today or at that time to talk about it.
@@ -1274,7 +1274,7 @@ Yes.
 They shouldn't do. So we have it. This is called the hard problem of consciousness because we simply don't know how these things arise. We know they interact with the brain. We can demonstrate which areas of the brain become active when we have certain thoughts. That can be done very easily. But the big step of jumping from electrical activity in the brain to thoughts, which really, to some extent, almost feel like something completely different, we don't know.
 
 [01:54:18] Art Bell:  
-Doctor, in the computer field, they're getting closer, and I guess closer, to someday being being able to emulate the brain in storage, in speed, in all these different categories. So I wonder if it would be fair to say, if someday they create consciousness in a machine, that they have created life.
+Doctor, in the computer field, they're getting closer, and I guess closer, to someday being able to emulate the brain in storage, in speed, in all these different categories. So I wonder if it would be fair to say, if someday they create consciousness in a machine, that they have created life.
 
 [01:54:51] Sam Parnia:  
 Well, I think we have to just touch on a point here, which is that when we talk about consciousness, we're not talking simply about calculations.
@@ -1286,7 +1286,7 @@ Right.
 We're not talking. Yes, we know that brain. You can think of it as a very complex computer that can carry out thousands and millions of calculations at every moment in our lives, based upon information that it receives from all over our body, inside and outside the body. But we're not talking about that. We're talking about having thought processes. In other words, what we experience as our conscious self, and how that comes to be, and that's really different to a complex machine that may do very complex calculations,
 
 [01:55:34] Art Bell:  
-Is it is it necessarily different? Really, I mean, once you get to enough speed and enough storage, storage being memory, speed being, I guess, the you know the way neurons communicate with chemical messengers to each other. If you if if you get to that point with a machine, one has to wonder if they will in fact discover consciousness, or it is if it is completely unique. Then the case that you're making is quite good.
+Is it necessarily different? Really, I mean, once you get to enough speed and enough storage, storage being memory, speed being, I guess, the you know the way neurons communicate with chemical messengers to each other. If you if if you get to that point with a machine, one has to wonder if they will in fact discover consciousness, or it is if it is completely unique. Then the case that you're making is quite good.
 
 [01:56:01] Sam Parnia:  
 Well, yes, of course. If if brain cells can generate thoughts, and if it's simply a matter of fact that we haven't been able to discover them, then in theory, if at some point in the future, whether it's now, hundred years or five hundred years in the future, we can discover machinery that mimics the brain in some way through its complexity. Then, in theory, we might be able to discover or generate some form of consciousness as well. If, however, consciousness is a separate scientific entity that hasn't yet been discovered and that isn't generated by those neurons, those brain cells,
@@ -1298,13 +1298,13 @@ Right?
 Then, of course, we will simply manufacture a very complex machine.
 
 [01:56:43] Art Bell:  
-Yeah, exactly, exactly. And that that would, I guess, prove your point. So, science someday, science someday may be able to actually establish that what we call consciousness. And and by the way, do you find define consciousness as more than awareness of self?
+Yeah, exactly, exactly. And that that would, I guess, prove your point. So, science someday, science someday may be able to actually establish that what we call consciousness. And by the way, do you find define consciousness as more than awareness of self?
 
 [01:57:03] Sam Parnia:  
 Yes, I describe it really as everything that we experience-the whole subjective world that we experience within ourselves. So our thoughts, feelings, emotions, everything that we have that makes us unique as individuals and gives us life and personality.
 
 [01:57:18] Art Bell:  
-And these are probably the things that that compel you to believe that these NDEs are real. The mystery of this.
+And these are probably the things that compel you to believe that these NDEs are real. The mystery of this.
 
 [01:57:29] Sam Parnia:  
 It depends what you mean by real. I think, you know, I think that, like I explained earlier, we're at a very interesting point in science where we can actually test the validity of these claims, and these may indicate to us that actually, indirectly, they may indicate that mind or consciousness is a separate scientific entity that hasn't yet been discovered.
@@ -1436,7 +1436,7 @@ Oh yes.
 We simply don't have a tool or a machine that can show us thoughts and consciousness yet. It doesn't mean that we won't have it, but we don't have it yet. So, how that relates to consciousness in terms of energy, of course, we simply don't know because we don't know what consciousness is yet.
 
 [02:07:43] Art Bell:  
-Well, no, but it makes the fact that energy does not die. I guess you know gives people hope. It it it, and it's true. Energy does not die. That's right. I suppose the most you could say is, well, it might disperse randomly and just sort of become something else, but it doesn't die. So, I don't know. This is all. This is all really something to even contemplate, even to think about, and and certainly very difficult to get funding for. Where would you first think you would look for funding? Not to the government, I presume, but to some wealthy individual who wants answers.
+Well, no, but it makes the fact that energy does not die. I guess you know gives people hope. It it it, and it's true. Energy does not die. That's right. I suppose the most you could say is, well, it might disperse randomly and just sort of become something else, but it doesn't die. So, I don't know. This is all. This is all really something to even contemplate, even to think about, and certainly very difficult to get funding for. Where would you first think you would look for funding? Not to the government, I presume, but to some wealthy individual who wants answers.
 
 [02:08:29] Sam Parnia:  
 I think I mean either a philanthropist who is interested in supporting scientific research, or ultimately medical charities that deal with understanding what happens during cardiac arrest, because essentially we are studying the human mind and consciousness during that time. And as I pointed out, there are reports that consciousness may continue during that time. Another way of obviously getting funding maybe potentially to try to, as I said, devise new therapies for people who have depressive illnesses, based upon identifying which areas of the brain become active after a near-death experience,
@@ -1481,7 +1481,7 @@ If you mean, do they mean an afterlife? I don't yet know.
 Do you have hope that in your lifetime you will know?
 
 [02:12:12] Sam Parnia:  
-I certainly hope that we'll be able to do the right test. Yes, that we're able to find out what happens when people die through scientific means, and to answer this age-old, philosophical and and religious question through the objectivity of science.
+I certainly hope that we'll be able to do the right test. Yes, that we're able to find out what happens when people die through scientific means, and to answer this age-old, philosophical and religious question through the objectivity of science.
 
 [02:12:28] Art Bell:  
 Doctor, how's your book doing? Is it it's just out, isn't it?
@@ -1616,7 +1616,7 @@ And you get up there and say, "My God, it's Aunt well, Aunt Doris."
 Yeah, the people say that. You know, I saw my aunt who died, you know, thirty years ago, and she was there. And you know, they've described that absolutely.
 
 [02:20:06] Art Bell:  
-That that also is very interesting because it would mean you were you were having an experience that there was no immediate frame of reference for you might expect to meet mom or dad, but not sort of a further away relative. So that's fascinating. A wild card line: you're on the air with Dr. Parnia. Hello.
+That also is very interesting because it would mean you were having an experience that there was no immediate frame of reference for you might expect to meet mom or dad, but not sort of a further away relative. So that's fascinating. A wild card line: you're on the air with Dr. Parnia. Hello.
 
 [02:20:26] Caller 12:  
 Hello, Art and Dr. Parnia.
@@ -1649,7 +1649,7 @@ Because, as you know, I'm sure, you know, when we see something and we experienc
 So if two people see a UFO, it's real.
 
 [02:22:28] Sam Parnia:  
-It's real for them. That's all we can say. That's that's the point. You know, if if for example I say that I saw my my mother, even that's real for me. It's difficult for anybody else to say whether it was really real or not. I just want to also point out that we're also limited in terms of understanding the reality of the world around us. We're very much limited by the apparatus that we have. In other words, the brain. Our brain is tuned to being able to take data and information in a 3D way. We know that there are more than three dimensions out in the in the universe. Science has shown that, but our brain, our computer, however you want to think of it, is limited in the way that it can take information, and so are all our senses. Our eyes can only see within a certain limited amount. Our ears are the same limited. So, what we do to compensate for that is we devise instruments, we build microscopes, we build telescopes to be able to see beyond what we can normally see with the naked eye.
+It's real for them. That's all we can say. That's that's the point. You know, if if for example I say that I saw my mother, even that's real for me. It's difficult for anybody else to say whether it was really real or not. I just want to also point out that we're also limited in terms of understanding the reality of the world around us. We're very much limited by the apparatus that we have. In other words, the brain. Our brain is tuned to being able to take data and information in a 3D way. We know that there are more than three dimensions out in the universe. Science has shown that, but our brain, our computer, however you want to think of it, is limited in the way that it can take information, and so are all our senses. Our eyes can only see within a certain limited amount. Our ears are the same limited. So, what we do to compensate for that is we devise instruments, we build microscopes, we build telescopes to be able to see beyond what we can normally see with the naked eye.
 
 [02:23:29] Art Bell:  
 Right.

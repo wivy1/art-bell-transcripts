@@ -340,7 +340,7 @@ Very well.
 Hey, thanks for taking my call. I just wanted to share a couple experiences with you from out of my body. Started back when I was in school. I woke up one evening and there was an entity on my chest, and I tried to get up and it slammed me back down. And I was kind of freaked out by the whole thing because I had never been conscious and had a spirit on top of me or gotten out of my body. But the point being, all of a sudden, I kind of focused in on this electric space heater we had, and it just kind of sizzled and blew up. But if I wasn't awake, I would have never caught it. But continuing on a couple years, I was able to have these out of body experiences, and the one thing I really wanted to share with the listeners is I never knew about the I guess you guys call it the old sea hag. But I was actually down in Florida with my family on vacation, and I woke up with an entity on my chest, and I never really could see a picture of what the entity looked like until the first time was down in Florida, where I saw this old scary sea hag kind of witch looking entity on top of me, and I never really could put anything together on it until I heard your show. So just wanted to share that with you.
 
 [00:29:04] Art Bell:  
-I'll be darned! I, I don't recall talking about a sea hag, but anything on your chest unexpectedly that's an entity is going to get your attention. How'd you get rid of it?
+I'll be darned! I don't recall talking about a sea hag, but anything on your chest unexpectedly that's an entity is going to get your attention. How'd you get rid of it?
 
 [00:29:14] Caller 5 (John):  
 Yeah, I'm with you. I just when one of your previous shows, I heard some of your callers talking about the old sea hag, the old sea witch. That
@@ -481,7 +481,7 @@ The science of it. I started looking at the very frontier of science after I pub
 Okay, I guess what I'm asking for is you traveled extensively. I mean, you were in Russia, you were all over the place. I take it that you examined. There are people who claim they can heal. They claim they can heal either person in person or even remotely can heal with intention. Now, what have you actually seen done?
 
 [00:46:40] Lynne McTaggart:  
-Okay, I've seen I've seen studies, and first of all, I've been I've seen intention masters, and I've talked to intention masters, and I've seen what they could do. I've seen evidence of chi masters, you know, qigong masters being able to throw people across a room with their thoughts. I've seen a video of that. I've seen evidence where people. I've seen very very good evidence that people on one part of America could send their thoughts to heal people on another part of America, and then that worked. I've seen evidence that people could calm down other people with their thoughts.
+Okay, I've seen studies, and first of all, I've been I've seen intention masters, and I've talked to intention masters, and I've seen what they could do. I've seen evidence of chi masters, you know, qigong masters being able to throw people across a room with their thoughts. I've seen a video of that. I've seen evidence where people. I've seen very very good evidence that people on one part of America could send their thoughts to heal people on another part of America, and then that worked. I've seen evidence that people could calm down other people with their thoughts.
 
 [00:47:21] Art Bell:  
 Have you actually have you actually followed it up, Lynne, with medical? For example, let's say somebody in New York heals somebody in California.

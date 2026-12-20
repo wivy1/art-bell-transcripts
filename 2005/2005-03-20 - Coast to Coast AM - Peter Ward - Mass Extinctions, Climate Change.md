@@ -1001,7 +1001,7 @@ Yes.
 Global warming will be a great inconvenience, but glaciation is technological disaster.
 
 [01:10:51] Art Bell:  
-All right, let's get back to man's hand in this. This is very controversial, and I'm not-I'm not exactly sure where I come down, even myself, on the question, Peter. It may be the forces of nature are so profound that man's hand in this is fairly trivial, and what's going to happen is going to happen anyway. But you're the guy with the computer models and so forth and so on, and you can measure how much we're doing. Human beings are contributing, so you tell me how important is man's hand in what in the ongoing process?
+All right, let's get back to man's hand in this. This is very controversial, and I'm not exactly sure where I come down, even myself, on the question, Peter. It may be the forces of nature are so profound that man's hand in this is fairly trivial, and what's going to happen is going to happen anyway. But you're the guy with the computer models and so forth and so on, and you can measure how much we're doing. Human beings are contributing, so you tell me how important is man's hand in what in the ongoing process?
 
 [01:11:28] Peter Ward:  
 Well, again, we are producing the majority of CO2. That's being done by the Earth itself.
@@ -1010,10 +1010,10 @@ Well, again, we are producing the majority of CO2. That's being done by the Eart
 Right.
 
 [01:11:33] Peter Ward:  
-We're actually putting a minority of it into the atmosphere, but what we're adding to what is already there is just enough to cause it to rise. And the rise, generally, there are there are a bunch of feedback systems. For instance, when it gets warmer, the Earth has evolved some really fantastic systems to scrub CO2 out of the atmosphere. One of these ways is building coral reefs. If you build calcium carbonate organisms, carbonate systems-in such a way, they take carbon dioxide. They need it, and so when it gets warmer, you build more coral reefs.
+We're actually putting a minority of it into the atmosphere, but what we're adding to what is already there is just enough to cause it to rise. And the rise, generally, there are a bunch of feedback systems. For instance, when it gets warmer, the Earth has evolved some really fantastic systems to scrub CO2 out of the atmosphere. One of these ways is building coral reefs. If you build calcium carbonate organisms, carbonate systems-in such a way, they take carbon dioxide. They need it, and so when it gets warmer, you build more coral reefs.
 
 [01:12:08] Art Bell:  
-But doggone, you know, Peter, I've been hearing these news stories about coral reefs dying. That-that could be worrisome, couldn't it?
+But doggone, you know, Peter, I've been hearing these news stories about coral reefs dying. That could be worrisome, couldn't it?
 
 [01:12:14] Peter Ward:  
 Well, the problem is too that if you get past a certain temperature range, they do die.

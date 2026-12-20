@@ -248,7 +248,7 @@ Well, it's what got me into this, and then as I got into it, like with the Bigfo
 Yeah yeah they're they're the greats, all right.
 
 [00:46:21] Peter von Puttkamer:  
-And and and and so in working with them and and going out and meeting some very credible witnesses, such as you know state troopers people who are professional, you know, wildlife officers-and know what big game looks like-and when they tell you they saw a creature that is man-like, it's hair-covered, it smelled bad, it was, you know, standing on the road in front of their patrol car, and they could clearly see the eyes and the intelligence in the eyes, but they knew it wasn't a bear and they knew it wasn't human. That I tend to believe a guy who's been a state trooper for twenty years telling me this-he's got nothing to gain by it. You know what I mean?
+And so in working with them and and going out and meeting some very credible witnesses, such as you know state troopers people who are professional, you know, wildlife officers-and know what big game looks like-and when they tell you they saw a creature that is man-like, it's hair-covered, it smelled bad, it was, you know, standing on the road in front of their patrol car, and they could clearly see the eyes and the intelligence in the eyes, but they knew it wasn't a bear and they knew it wasn't human. That I tend to believe a guy who's been a state trooper for twenty years telling me this-he's got nothing to gain by it. You know what I mean?
 
 [00:47:05] Art Bell:  
 I too tend to absolutely believe them. They're trained observers. Yes. However, Peter, there is another part of me that is concerned that we don't have any hard evidence yet.
@@ -488,7 +488,7 @@ Good for you! I love high definition. It's one thing I'm missing terribly over h
 Oh, it's phenomenal. I mean, we we're going to be premiering the show on a big screen here in Los Angeles tomorrow night, actually, and it it's just fabulous. Even like forty, thirty, forty feet across, it still looks amazing. And no,
 
 [01:16:57] Art Bell:  
-Peter, I've got to I've got to ask you. Don't have to answer because the you know you're very close to the debut. But did you? I've got to try. Did you catch anything on film that that you've been describing?
+Peter, I've got to I've got to ask you. Don't have to answer because the you know you're very close to the debut. But did you? I've got to try. Did you catch anything on film that you've been describing?
 
 [01:17:13] Peter von Puttkamer:  
 Well, this is what I'm going to tell you. We, we, I think if we caught a dinosaur, you might have heard about it by now.
@@ -515,7 +515,7 @@ Well, we handpicked a team. We put together a dream team, if you will, of spider
 In total, about how many people?
 
 [01:21:29] Peter von Puttkamer:  
-Well, all told, with our with our five team members and then our film crew and support team, we were about twenty.
+Well, all told, with our five team members and then our film crew and support team, we were about twenty.
 
 [01:21:39] Art Bell:  
 Wow!
@@ -650,7 +650,7 @@ Yeah. Well, this is what I'm saying is that we got up there. I mean, as you come
 In other words, it had its own ecology.
 
 [01:34:57] Peter von Puttkamer:  
-It does, and and they're all black. So the butterflies are black.
+It does, and they're all black. So the butterflies are black.
 
 [01:35:01] Art Bell:  
 They're all black.

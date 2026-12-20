@@ -98,7 +98,7 @@ Yes, that's how we refer to it. Coming out of the broom closet.
 That's great. Okay. Oh God. Yes. When I originally advertised, I sort of said, well, you know, I want a cauldron stirring, spell casting, broom riding witch. And you are as close as it gets. Now, did you hear the many many interviews I did with Evelyn Paglini?
 
 [00:11:42] Debbie Anderson:  
-I heard very many of them. Yes. She she was an amazing woman and such a great loss. She was such a wonderful teacher. And because of people like Dr. Paglini, it makes it easier for people like me to be out of the broom closet as a witch. She. Because she did so much good.
+I heard very many of them. Yes. She was an amazing woman and such a great loss. She was such a wonderful teacher. And because of people like Dr. Paglini, it makes it easier for people like me to be out of the broom closet as a witch. She. Because she did so much good.
 
 [00:12:00] Art Bell:  
 Yeah, she called herself a spiritual warrior. Spiritual warrior.
@@ -176,7 +176,7 @@ Yes, I am. Very proud to be.
 And an attorney. Holy moly, and a criminal defense attorney at that. I was saying jokingly, but I'm really not joking. If I was a criminal and I was seeking a defense attorney, I don't think I would be bothered one little bit by knowing that you were actually a witch. Now, is that the way you can kind of make it work?
 
 [00:15:35] Debbie Anderson:  
-That's part of the way I make it work. I also investigate my cases thoroughly. I also fight with any tools available to me, whether it be a a spell, a really effective motion. I'm always going to use spellcrafting the night before a trial.
+That's part of the way I make it work. I also investigate my cases thoroughly. I also fight with any tools available to me, whether it be a spell, a really effective motion. I'm always going to use spellcrafting the night before a trial.
 
 [00:16:01] Art Bell:  
 Wow!
@@ -215,7 +215,7 @@ Yeah, JC, huh? You're breaking up right now, actually, which is really weird. I 
 The person whom you are trying to reach is currently unavailable. Please leave a message after the beep.
 
 [00:18:43] Art Bell:  
-Whoa, that beep hurt. Hi there. You're going to get this a long time from now, Linda. I tried calling you and you weren't there, so I'm going to try your landline number. And I'm going to do that after we take a break. So if if somebody would like to make a call right now, I think I'll take a call and see. See, that's what I get. So is this going to be my night? Ah, we'll try the call again. Really weird stuff. Really weird. you all heard that developing, and it just got scratchier and scratchier. Really weird stuff. So we're trying Linda again. I think what she's done probably is that she's gone to a landline. You know,
+Whoa, that beep hurt. Hi there. You're going to get this a long time from now, Linda. I tried calling you and you weren't there, so I'm going to try your landline number. And I'm going to do that after we take a break. So if somebody would like to make a call right now, I think I'll take a call and see. See, that's what I get. So is this going to be my night? Ah, we'll try the call again. Really weird stuff. Really weird. you all heard that developing, and it just got scratchier and scratchier. Really weird stuff. So we're trying Linda again. I think what she's done probably is that she's gone to a landline. You know,
 
 [00:19:34] Unknown Speaker 1 (recording):  
 The person whom you're trying to reach is currently unavailable.
@@ -290,7 +290,7 @@ Exactly.
 And it seems to work.
 
 [00:22:12] Caller 1 (Sharon):  
-Well, yeah, it seems like you've been you've been doing pretty well with with what you do.
+Well, yeah, it seems like you've been you've been doing pretty well with what you do.
 
 [00:22:19] Art Bell:  
 Well, I have noticed something very different about Midnight in the Desert.
@@ -797,7 +797,7 @@ Hi Stephanie. Please let me know what I can do for you.
 Well, I am newly into witchcraft in this life, but it's very comfortable for me. And I've been told by other witches that I have come across that I was a dark witch in previous life, and I'm just wondering how I can do light work in this one because I find myself falling back into old patterns. If that makes sense.
 
 [00:54:37] Debbie Anderson:  
-Certainly. Yes, I understand what you're saying. Certainly, for it would be a great idea. work light to serve people. Do you have any interest in working in soup kitchens, in volunteering at an animal shelter? Those are the kinds of things that I see as being very beneficial because witchcraft and and humanit living should ultimately be about service. Right. So if you're out there doing something that's helping others, that is, I think a very positive way to work light. If you're interest, if you want something that is more personal, I would get a candle, a white. I personally like. soy wax or coconut wax candles, I don't like candles that are made from slaughterhouse products because you're taking in an awful lot of suffering and misery along with with that candle. So if you get a white candle that's made out of some non-animal product, tie a white ribbon around it. Okay, and if you can get a piece of oak, fortunately we have the internet these days, and we can get anything online. Right, oak is about power and strength, and burn that candle in a private area, and just concentrate on all the good qualities that you have. Okay. And concentrate on the fact that you have come back to witchcraft in this lifetime. Okay. And you're seeing its positive, beautiful aspects. Yeah. So those are the two things that I would do: service to others and peace and healing for yourself.
+Certainly. Yes, I understand what you're saying. Certainly, for it would be a great idea. work light to serve people. Do you have any interest in working in soup kitchens, in volunteering at an animal shelter? Those are the kinds of things that I see as being very beneficial because witchcraft and and humanit living should ultimately be about service. Right. So if you're out there doing something that's helping others, that is, I think a very positive way to work light. If you're interest, if you want something that is more personal, I would get a candle, a white. I personally like. soy wax or coconut wax candles, I don't like candles that are made from slaughterhouse products because you're taking in an awful lot of suffering and misery along with that candle. So if you get a white candle that's made out of some non-animal product, tie a white ribbon around it. Okay, and if you can get a piece of oak, fortunately we have the internet these days, and we can get anything online. Right, oak is about power and strength, and burn that candle in a private area, and just concentrate on all the good qualities that you have. Okay. And concentrate on the fact that you have come back to witchcraft in this lifetime. Okay. And you're seeing its positive, beautiful aspects. Yeah. So those are the two things that I would do: service to others and peace and healing for yourself.
 
 [00:56:43] Caller 3 (Stephanie):  
 Okay. Excellent. Thank you so much.
@@ -869,7 +869,7 @@ But it can be done.
 Yes, it can be done. And then you're bringing. I also believe in karma, and another thing that we almost all of us witches believe in is the law of threefold return. What you sent out comes back to you three times over. I don't want to take that heavy karmic burden on myself. I don't want to do something that is going to stab me in the back later down the line.
 
 [01:02:04] Art Bell:  
-Is there any way in witchcraft to prevent or mitigate that that karmic return that's going to come to you no matter no matter what? Or is there a way to mitigate it if you're way high up in witchcraft?
+Is there any way in witchcraft to prevent or mitigate that karmic return that's going to come to you no matter no matter what? Or is there a way to mitigate it if you're way high up in witchcraft?
 
 [01:02:21] Debbie Anderson:  
 I would say a lot of prayers, saying how sorry you are that you did whatever you did that is that putting you in fear of your eternal soul being yeah being in a great deal of trouble.
@@ -917,7 +917,7 @@ That we spend a lot of time with.
 It's probably like sitting in a Chevrolet dealer's waiting room. You know, you can have coffee and you go thinking back to earlier in the day. So if you're not reincarnated, then what? Is there a heaven? Is there a hell? You don't think so, right? Or do you?
 
 [01:05:58] Debbie Anderson:  
-I there's some sort of afterlife. I presume I will find it when I get there. If if I can explain it this way, and this is not to pick on Catholics because I love Catholics. I find a lot of similarities between Catholicism and witchcraft. They we have gods and goddesses. They have saints, but a Catholic will say God is unknowable, and then spend five hundred or a thousand pages writing about God. We say the goddess is unknowable. Do you have another question?
+I there's some sort of afterlife. I presume I will find it when I get there. If I can explain it this way, and this is not to pick on Catholics because I love Catholics. I find a lot of similarities between Catholicism and witchcraft. They we have gods and goddesses. They have saints, but a Catholic will say God is unknowable, and then spend five hundred or a thousand pages writing about God. We say the goddess is unknowable. Do you have another question?
 
 [01:06:43] Art Bell:  
 All right.
@@ -1061,7 +1061,7 @@ And so then,
 God geometry. I know that the G in Freemasonry, that that wonderful symbol that we in that craft have, can stand for all sorts of things. And there, I believe in some unifying force.
 
 [01:17:41] Art Bell:  
-Okay, Debbie. Then then it does make sense in the larger picture. If you believe life is out there, as you just suggested, you don't always get reincarnated on Earth. Makes sense. So it rips that part of my objection away to reincarnation. Let's see what else is there. Oh yes, reincarnation supposedly, according to the masters and the Buddhists, is so that one might, well, I don't know, sort of re up themselves and fix whatever little thing or big thing was wrong in the last life. In other words, make it better, right?
+Okay, Debbie. Then it does make sense in the larger picture. If you believe life is out there, as you just suggested, you don't always get reincarnated on Earth. Makes sense. So it rips that part of my objection away to reincarnation. Let's see what else is there. Oh yes, reincarnation supposedly, according to the masters and the Buddhists, is so that one might, well, I don't know, sort of re up themselves and fix whatever little thing or big thing was wrong in the last life. In other words, make it better, right?
 
 [01:18:21] Debbie Anderson:  
 That's yes. That is a very Buddhist interpretation. Mine is a little different. I believe that we're here to learn lessons, whatever those lessons may be.
@@ -1265,7 +1265,7 @@ No, it's getting worse and worse. So let's disconnect and you call me back again
 I will do that. Okay.
 
 [01:26:59] Art Bell:  
-All right, thank you. I have no idea what that is, but I have suspicions. I have my suspicions. Now, if it is possible, and and here she is. Okay, Debbie. Let's see if it's better.
+All right, thank you. I have no idea what that is, but I have suspicions. I have my suspicions. Now, if it is possible, and here she is. Okay, Debbie. Let's see if it's better.
 
 No, it's right back to being bad again.
 
@@ -1417,7 +1417,7 @@ Yes,
 I know you're going through some growing pains a little bit with the technical aspects. You probably have high speed connection and can get all the bandwidth you need, but then the people calling in or the guests might not have the same bandwidth, so you get bad connection. But when I worked at headquarters, Special Operations Command is the data manager of the Special Operations Joint Interagency Collaboration Center. MITRE organization is working for Google to meta-tag the entire internet, which they are now controlling. I would love for you and your allies to get together and create a new internet for the people, because the government is now actually the United States Corporation, because they're not a government; they're just posing as a government.
 
 [01:33:06] Art Bell:  
-Okay, sir. Our our time is very nearly up. We're at a break,
+Okay, sir. Our time is very nearly up. We're at a break,
 
 [01:33:09] Caller 9:  
 So my two quick questions. First of all, you said you asked her, you asked your guest about how witchcraft works.
@@ -1666,7 +1666,7 @@ Oh, you're going to be fine.
 They were just wonderful.
 
 [01:45:35] Art Bell:  
-You're going to be fine. You just, you know, it's one of those things where the next time you and I do a show, and I, I can tell we're going to do another one, so you'll relax. You'll you'll get used to it after a while. Trust me. Okay.
+You're going to be fine. You just, you know, it's one of those things where the next time you and I do a show, and I can tell we're going to do another one, so you'll relax. You'll you'll get used to it after a while. Trust me. Okay.
 
 [01:45:48] Debbie Anderson:  
 I will.
@@ -1732,7 +1732,7 @@ Yeah, you know he's scrambling for a pencil or a pen, and probably just now has 
 D-C-A-N-D-E-0-1 at Gmail.com.
 
 [01:48:54] Art Bell:  
-Okay. And if if he gets to you, then you will attempt to help him.
+Okay. And if he gets to you, then you will attempt to help him.
 
 [01:48:59] Debbie Anderson:  
 I will. Yes.
@@ -2050,7 +2050,7 @@ Well, yes, but what are you trying to say that she doesn't? That it's not a good
 I guess.
 
 [02:05:07] Art Bell:  
-Yeah, I guess it is, and I'm sorry for that. And when when you're sitting behind bars someday, you'll probably feel real different about it.
+Yeah, I guess it is, and I'm sorry for that. And when you're sitting behind bars someday, you'll probably feel real different about it.
 
 [02:05:16] Caller 16 (Torch):  
 Yeah. Well, I don't plan on killing anybody or raping anybody, so I guess I'll be pretty safe there.
@@ -2110,7 +2110,7 @@ Sure.
 As a high priestess, are you able to communicate with the dead? And also, if so, is there any safe way for me to do so?
 
 [02:07:26] Debbie Anderson:  
-Let me go with number two first. If you're interested in communicating with with dead people, find yourself someone who was already very good at it. Apprentice yourself out to them, and learn how to do it properly. As can I communicate with the dead? I, in some ways, yes. It's not something that I have been particularly drawn to. I do a different kind of spell cast crafting, but certainly, I send those energies out there. If I want to manifest somebody, I can do so. I choose mostly not to disturb them.
+Let me go with number two first. If you're interested in communicating with dead people, find yourself someone who was already very good at it. Apprentice yourself out to them, and learn how to do it properly. As can I communicate with the dead? I, in some ways, yes. It's not something that I have been particularly drawn to. I do a different kind of spell cast crafting, but certainly, I send those energies out there. If I want to manifest somebody, I can do so. I choose mostly not to disturb them.
 
 [02:08:15] Caller 18:  
 Is there a reason for that, or is that just your personal preference, or is it more so a religious purpose?

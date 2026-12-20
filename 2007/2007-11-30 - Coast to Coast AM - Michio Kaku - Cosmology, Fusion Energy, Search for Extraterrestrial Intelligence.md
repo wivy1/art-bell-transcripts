@@ -461,7 +461,7 @@ Well, I'm an optimist. There, I think that just like the frog that's in a frying
 Yeah, but I don't get it. I'm just a little frog, and I don't see how I get out of this pan. I mean, we're all like in the same pan, aren't we?
 
 [00:50:05] Michio Kaku:  
-Yeah. Well, no. There's a little glimmer of hope. I mean, take a look at the automobile industry, for example. Right? Yes. Ford going bankrupt. No one is crying a tear because everyone believes deep down in their soul that they deserve it. They ignored all these warnings, and now foreign cars are coming out with hybrids. Honda is just coming out with a fuel cell car. I mean, that was considered science fiction just a few years ago-science fiction-and already they're marketing it on on TV now.
+Yeah. Well, no. There's a little glimmer of hope. I mean, take a look at the automobile industry, for example. Right? Yes. Ford going bankrupt. No one is crying a tear because everyone believes deep down in their soul that they deserve it. They ignored all these warnings, and now foreign cars are coming out with hybrids. Honda is just coming out with a fuel cell car. I mean, that was considered science fiction just a few years ago-science fiction-and already they're marketing it on TV now.
 
 [00:50:36] Art Bell:  
 Yeah, I don't get it, Professor. I mean, if you go back to the '70s, we had the oil shortage. I was part of that, where we all stood in lines, you know, waiting for gas, and was horrible. Fistfights broke out. It was you know disruptive.
@@ -1040,7 +1040,7 @@ Well, it's hard to say. You know, we do have the second law of thermodynamics, w
 Right.
 
 [01:47:41] Michio Kaku:  
-According to the laws of thermodynamics, you always create waste heat, so that there will be waste electromagnetic waste radiation coming from a planet, no matter how they try to keep their presence a secret. It will broadcast, and you know that's what the SETI people are hoping. They're hoping that it's going to be in the hydrogen frequencies because that's the only frequency that that they look at right now, but if that
+According to the laws of thermodynamics, you always create waste heat, so that there will be waste electromagnetic waste radiation coming from a planet, no matter how they try to keep their presence a secret. It will broadcast, and you know that's what the SETI people are hoping. They're hoping that it's going to be in the hydrogen frequencies because that's the only frequency that they look at right now, but if that
 
 [01:48:04] Art Bell:  
 By the way, is that going to change with this new setup with the new?
@@ -1076,7 +1076,7 @@ However, it's the only thing we have. Hydrogen is universal, so the SETI people 
 Pretty stupid?
 
 [01:50:30] Michio Kaku:  
-I think it's a pretty stupid idea. However, they have a point, and that is, they only have so much money. There are a lot of frequencies to look at, and they don't have the money to scan all frequencies. So they look at what I call the watering hole frequencies that any civilization in outer space would know the hydrogen frequencies. But you know, it's like the Pony Express. Today, we don't think that the Pony Express is the most efficient way to communicate. Right? There are more efficient ways than the Pony Express. So we keep on assuming that they're as primitive as us. Okay, we assume that they have radio telescopes, that they are primitive just like us, that they're not that sophisticated. Which I think is is kind of silly. That's why I think still, even with this massive influx of funds, it's still a few percent chance that we'll actually receive signals from outer space. But hey, a few percent is a lot better than 0.0001%.
+I think it's a pretty stupid idea. However, they have a point, and that is, they only have so much money. There are a lot of frequencies to look at, and they don't have the money to scan all frequencies. So they look at what I call the watering hole frequencies that any civilization in outer space would know the hydrogen frequencies. But you know, it's like the Pony Express. Today, we don't think that the Pony Express is the most efficient way to communicate. Right? There are more efficient ways than the Pony Express. So we keep on assuming that they're as primitive as us. Okay, we assume that they have radio telescopes, that they are primitive just like us, that they're not that sophisticated. Which I think is kind of silly. That's why I think still, even with this massive influx of funds, it's still a few percent chance that we'll actually receive signals from outer space. But hey, a few percent is a lot better than 0.0001%.
 
 [01:51:25] Art Bell:  
 That's right. It's very exciting, actually.

@@ -271,7 +271,7 @@ Even see why it was a debate. What debate?
 Well, I guess it's more of a comment about. Sorry. Sorry about the word debate. I'm a little nervous.
 
 [00:36:47] Art Bell:  
-No, I'm being a little facetious. To me, there is no debate. There's just you don't give up your guns, and and when you do, you could imagine what would happen, and and what did happen in Australia, what I just read you.
+No, I'm being a little facetious. To me, there is no debate. There's just you don't give up your guns, and and when you do, you could imagine what would happen, and what did happen in Australia, what I just read you.
 
 [00:36:57] Caller 9 (Courtney):  
 And I'm agreeing. I'm an NRA member myself, and but I was just going to extrapolate just a little bit and wonder about. You say you live in a fairly remote area.
@@ -801,7 +801,7 @@ Well, you know, I just, I yes, yes, I remain baffled by this. You know, I've had
 Yes.
 
 [01:41:27] Raymond Moody:  
-And I was just worried to death, worried sick about this all day. Well, that evening, I went over to this person's house, and when I walked in the door, his daughter came up and she said, "We just can't figure it out." She said, "All day he's been going on and on about," and then she said, "My exact problem that was bugging me that day." Now, you know, I mean, I'm sure many, many other physicians could share similar things with you. It's, it's, I mean, and there's not really any way I think within the current logic that we use of computing this or, or figuring these things out. But certainly, when they happen to you, they're quite, of course.
+And I was just worried to death, worried sick about this all day. Well, that evening, I went over to this person's house, and when I walked in the door, his daughter came up and she said, "We just can't figure it out." She said, "All day he's been going on and on about," and then she said, "My exact problem that was bugging me that day." Now, you know, I mean, I'm sure many, many other physicians could share similar things with you. It's, it's, I mean, and there's not really any way I think within the current logic that we use of computing this or figuring these things out. But certainly, when they happen to you, they're quite, of course.
 
 [01:42:20] Raymond Moody:  
 I mean, they are life-changing.
@@ -861,7 +861,7 @@ Maybe one day a scientific explanation will be possible. Dr. Raymond Moody is my
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:51:30] Art Bell:  
-Boy, I'll tell you, if a woman can be dead in every clinical manner for forty minutes and then come back with a big story, if people can tell us about not being able to get through a kitchen door when their heart was stopped, no blood was moving. Well, all of these things mean we don't know a lot about the brain. We certainly don't know much about the process of death itself. In fact, that that alone is pretty scary. What if, what if when we die we don't intellectually die right away? What if we are aware of things around us for quite a while after they've zipped up the bag? That's something to think about. If patients know what's going on while their heart stops and while the blood's not moving, the brain's not being nourished, then that means we just don't understand all that much about death and the process of death and what really is death. I mean, we define it in a certain way, but what if we're wrong, Doctor?
+Boy, I'll tell you, if a woman can be dead in every clinical manner for forty minutes and then come back with a big story, if people can tell us about not being able to get through a kitchen door when their heart was stopped, no blood was moving. Well, all of these things mean we don't know a lot about the brain. We certainly don't know much about the process of death itself. In fact, that alone is pretty scary. What if, what if when we die we don't intellectually die right away? What if we are aware of things around us for quite a while after they've zipped up the bag? That's something to think about. If patients know what's going on while their heart stops and while the blood's not moving, the brain's not being nourished, then that means we just don't understand all that much about death and the process of death and what really is death. I mean, we define it in a certain way, but what if we're wrong, Doctor?
 
 [01:52:52] Raymond Moody:  
 Well, you know, I think we probably are wrong. I mean, you know, by definition, the big, the big mysteries of existence are big mysteries, and you know, to me, it just seems rather foolhardy for anybody to think that they would have a clear notion about that. I mean, let's hypothesize that there is some kind of life after death. Then, at the very minimum, we can sort of imagine that it's a trans transformation of some kind that's far more dramatic than we have ever experienced while we're alive, even just unimaginable. So, in a way, all bets are off. I mean, even the people who've come very close to death, about the most common thing they tell us is that they just don't have any words to describe what they went through, and they also say that time and space, as you and I appreciate it, evaporate at that point, so that they find themselves in a timeless, spaceless existence that they can't even describe.
@@ -918,7 +918,7 @@ Well, I did. I worked for a while in a maximum security unit, Art, for the crimi
 Yes.
 
 [01:59:55] Raymond Moody:  
-The schizophrenics and so on. I mean, you could kind of understand that because it's as though they're in a dream. I mean, I think it was Jung who said the schizophrenic is a dreamer awake, and and you know to them they weren't killing an innocent person; they were killing the communist, you know, who was chasing them or whatever in their minds. But the serial killers, that was very tough because you know most of them are sociopaths, and you can't really tell what's going on with them because they will just try to figure out what you they think you want to hear, and then they'll figure feed it back to you. Really, so you can never get a sense of a real person operating, and you know, with a sociopath, and so for that very reason, I mean, they're very enigmatic. I could never figure out what was going on, if anything, inside a sociopath. So,
+The schizophrenics and so on. I mean, you could kind of understand that because it's as though they're in a dream. I mean, I think it was Jung who said the schizophrenic is a dreamer awake, and you know to them they weren't killing an innocent person; they were killing the communist, you know, who was chasing them or whatever in their minds. But the serial killers, that was very tough because you know most of them are sociopaths, and you can't really tell what's going on with them because they will just try to figure out what you they think you want to hear, and then they'll figure feed it back to you. Really, so you can never get a sense of a real person operating, and you know, with a sociopath, and so for that very reason, I mean, they're very enigmatic. I could never figure out what was going on, if anything, inside a sociopath. So,
 
 [02:00:59] Art Bell:  
 In other words, their serial killers are a blank to you.
@@ -1200,7 +1200,7 @@ That's right, and sometimes able to accurately describe what was going on in the
 Well, so many doctors have heard that. How do they explain that? I mean, the person is out cold. They've got no heart moving. They've got nothing feeding the brain. They couldn't possibly know these things, but they know them.
 
 [02:32:22] Raymond Moody:  
-Art, I don't know. It just-I mean, I, I just don't know. It's okay to say things in my practice that I really-it certainly inspires me to go on to try to learn more. But I would be foolish to think that to say that I have the answer to that.
+Art, I don't know. It just-I mean, I just don't know. It's okay to say things in my practice that I really-it certainly inspires me to go on to try to learn more. But I would be foolish to think that to say that I have the answer to that.
 
 [02:32:41] Art Bell:  
 All right, Doctor Moody, hold it right there. We're at the bottom of the hour. Doctor Raymond Moody, the world's foremost authority on NDEs, and still there are many things to which he responds properly. I might add, I don't know. It's refreshing to hear sometimes.

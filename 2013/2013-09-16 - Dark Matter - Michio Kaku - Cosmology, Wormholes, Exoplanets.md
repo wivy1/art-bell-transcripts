@@ -131,7 +131,7 @@ That's right. It could have been dead as well, but the fact that when you open t
 Well, that would be the wave choosing, not me.
 
 [00:35:35] Michio Kaku:  
-Ah, yeah, we don't choose ahead of time the fact that the cat is alive. We don't choose; it's the observation process that that chooses it. So, by opening the box, you now know the cat is, let's say, alive. We can't choose that it's alive. It's a 50-50 either alive or dead.
+Ah, yeah, we don't choose ahead of time the fact that the cat is alive. We don't choose; it's the observation process that chooses it. So, by opening the box, you now know the cat is, let's say, alive. We can't choose that it's alive. It's a 50-50 either alive or dead.
 
 [00:35:50] Art Bell:  
 Okay, now I get it.
@@ -140,7 +140,7 @@ Okay, now I get it.
 Right, and this works for electrons, and it works for transistors, and that's why your laptop works. You know why is it that transistors and laptops are so miraculous and do so many crazy things? It's precisely because of this effect. If quantum mechanics were turned off, lasers would no longer work. The satellites we have in outer space wouldn't work. The internet would collapse. All modern electronics would grind to a halt if the quantum mechanical interpretation is turned off. So we live the quantum theory every single second. You're online.
 
 [00:36:26] Art Bell:  
-Wow. Okay. All right. Let's change gears. I'm sorry. I just had to ask about that. And there's one one other thing. Remember, we've got a big new audience here. We're on Sirius XM. So if you would run through the various types of civilizations that that I know you measure or it's a way of measuring, I guess. And again, we are before we even begin, we remain. I take it a type zero.
+Wow. Okay. All right. Let's change gears. I'm sorry. I just had to ask about that. And there's one one other thing. Remember, we've got a big new audience here. We're on Sirius XM. So if you would run through the various types of civilizations that I know you measure or it's a way of measuring, I guess. And again, we are before we even begin, we remain. I take it a type zero.
 
 [00:36:57] Michio Kaku:  
 That's right. We physicists like to measure everything in terms of energy. That's how we quantify things, including civilizations in outer space. So if you look at outer space, there must be three types of civilizations: type one, type two, type three, depending on energy output. Eventually, a civilization becomes planetary. They control the oceans. They mine the. They can mine the earth. They can mine the oceans. They control the weather, so they control all planetary energy, like volcanoes and earthquakes. That's type one. Type two is they've exhausted the power of a planet, and they start to mobilize the power of a star. They play with stars, like Star Trek. The Federation of planets would be a very typical type two civilization, where they've colonized just a few star systems. Then eventually you exhaust the power of a star, and you go to the galaxy. That's type three, where you roam the galactic space lanes, like the Empire of Empire Strikes Back. So we have planets, stars, and galaxies. But recently I was speaking in London, and a little kid comes up to me, and he says, "Professor, you're wrong. There's got to be type four." And I said, "Well, you're crazy. There's no such thing as type four. They're only planets, stars, and galaxies." And he said, "No, this is type four. The power of the continuum." And then I realized, yeah, there is something beyond galactic power, and that's dark energy, and that's the continuum. That's the power of the Q. And I realized, oh my God, there really is an extragalactic source of energy out there-dark energy-which actually makes up about 73% of the universe's energy.
@@ -755,7 +755,7 @@ So any big sun flare, any sort of radiation at all after that would get us.
 That's right. We'd be constantly bathed by intense X rays, which would kill off vegetation, kill off animals, blind animals with eyes. It's not going to be pleasant, and so it means that the population that survived underground is going to have a food crisis. They may have to grow food under underground, you know, using hydroponics, basically to create a whole civilization underground in order to grow food that is not going to be hit with all the X rays coming from the sun. So civilization, as we know it, would shrink enormously, because we would have to create an entire agriculture underground to survive, because it would be permanently too radioactive outside. That is too much X rays bathing the surface outside.
 
 [01:43:01] Art Bell:  
-Wow, that that would change everything. Even if you got underground, and you were under Cincinnati or whatever, as you point out, you need food. All the green stuff would be gone. You'd need hydroponics. You'd need to plan ahead for this by years and years. I wonder, Professor, will there come a time when the world scientists will say, "Hey, this is happening," or we just observed a bright flash, and it's about to happen, or it's happening. However, the word will come down. Will there come a time that people like yourself will inform governments like ours that okay, it's a sink or swim, so to speak?
+Wow, that would change everything. Even if you got underground, and you were under Cincinnati or whatever, as you point out, you need food. All the green stuff would be gone. You'd need hydroponics. You'd need to plan ahead for this by years and years. I wonder, Professor, will there come a time when the world scientists will say, "Hey, this is happening," or we just observed a bright flash, and it's about to happen, or it's happening. However, the word will come down. Will there come a time that people like yourself will inform governments like ours that okay, it's a sink or swim, so to speak?
 
 [01:43:45] Michio Kaku:  
 Well, we used to be worried about stars like Betelgeuse. That is, we used to catalog all the nearby unstable stars that are red giants that will pop and become a supernova. However, Betelgeuse is far enough away that a conventional supernova at that scale will not affect the Earth that much. It'll light up the night sky. It'll probably be as bright as the moon, but it's not going to kill the Earth with this radiation. Now, a gamma ray reverse is a game changer? It's a game changer because now we're talking about you know the formation of a black hole. Now we're talking about the largest energy source that we can conceive of in after the Big Bang, and so and their kill radius can go to thousands of light years. And so all of a sudden now we're scanning the heavens to see if there are any other WR104s out there within the Milky Way.
@@ -1172,7 +1172,7 @@ Well, right now, no. Just two years ago, there was some concern that maybe somet
 If you thought that Yellowstone was going to go in a big way. What would you do?
 
 [02:24:03] Michio Kaku:  
-Well, if the signs are there, you know, politicians always say don't cause panic. You know, you'll cause disruption. But if it really does look like Yellowstone is is getting ready for another super eruption, I think you should let the word out. People are going to have to evacuate. Look at Mount Vesuvius. The people there at Pompeii didn't have a chance. They had very little warning, and they were caught right there. You know, two thousand.
+Well, if the signs are there, you know, politicians always say don't cause panic. You know, you'll cause disruption. But if it really does look like Yellowstone is getting ready for another super eruption, I think you should let the word out. People are going to have to evacuate. Look at Mount Vesuvius. The people there at Pompeii didn't have a chance. They had very little warning, and they were caught right there. You know, two thousand.
 
 [02:24:31] Art Bell:  
 Okay, let's put it this way: You're in New York, right?
@@ -1646,7 +1646,7 @@ Yeah.
 So in that sense, that's right. Facebook is the reason I'm here.
 
 [03:07:09] Caller 12:  
-A few things I wanted to kind of go over with you since you seem to be very open. I just kind of would like to kind of get your. You've talked about George a little bit on Facebook, and I mean, are you at odds with him, or is is it all Premiere?
+A few things I wanted to kind of go over with you since you seem to be very open. I just kind of would like to kind of get your. You've talked about George a little bit on Facebook, and I mean, are you at odds with him, or is it all Premiere?
 
 [03:07:28] Art Bell:  
 No, I'm not at odds with him. It's as far as I'm concerned. In terms of what anger I had, it was all Premiere. You know, George did something that disappointed me, but you know that's small potatoes.

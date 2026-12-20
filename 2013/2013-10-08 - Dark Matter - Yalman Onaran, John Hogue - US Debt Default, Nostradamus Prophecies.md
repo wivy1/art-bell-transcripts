@@ -59,7 +59,7 @@ Oh yes, definitely. We would be hurt more than many others, but we would hurt a 
 All right, real quick question: the banks that you mentioned that were too big to fail back then, some of them actually now they're bigger, aren't they?
 
 [00:24:03] Yalman Onaran:  
-They are. They are. During the crisis, they were gobbling each other up. You know, they got bigger. Bank of America bought the Merrill Lynch and Countrywide, which were both falling apart and failing. Wells Fargo bought a couple. J P Morgan bought a couple. So they all really were buying failing rivals, and and so they're much bigger. And we have a bigger, you know, a smaller group concentrated. So they are more vulnerable, and the interconnections between these these giants, financial giants, are worse than ever. They have all kinds of esoteric securities that they trade with each other. They write all these contracts that they call derivatives that are still impossible to understand by anyone who, except the person who deals with seven of them at a time, and and so just you know all of that would again come crumbling down like a house of cards if the treasuries, which are considered the safest investment in the world in the last 250 years, would no longer be so.
+They are. They are. During the crisis, they were gobbling each other up. You know, they got bigger. Bank of America bought the Merrill Lynch and Countrywide, which were both falling apart and failing. Wells Fargo bought a couple. J P Morgan bought a couple. So they all really were buying failing rivals, and so they're much bigger. And we have a bigger, you know, a smaller group concentrated. So they are more vulnerable, and the interconnections between these giants, financial giants, are worse than ever. They have all kinds of esoteric securities that they trade with each other. They write all these contracts that they call derivatives that are still impossible to understand by anyone who, except the person who deals with seven of them at a time, and so just you know all of that would again come crumbling down like a house of cards if the treasuries, which are considered the safest investment in the world in the last 250 years, would no longer be so.
 
 [00:25:18] Art Bell:  
 That's almost impossible to believe. I mean, every time there's trouble in the world, money just floods into the safe haven, the dollar, and so to put all that to risk over some stupid political fight seems to me to be on the verge of absolute insanity, economic insanity. But you know, I mean, we're within days of it. I'm really thinking they won't do it, Yalman. But I'm starting to get worried. I mean, seriously worried.
@@ -101,7 +101,7 @@ Yeah, I was asked this yesterday as well. I was on another show, and in a differ
 I have friends too. I agree with you. But even beyond that, Yalman, the dollar they say would tank, meaning the dollar would be worth less, and then at the same time, inflation would begin. So the dollar that's now worth less won't buy much.
 
 [00:31:34] Yalman Onaran:  
-Right, those are all possibilities, and that means you know when we travel anywhere or the goods we buy here are gonna be more expensive. Even the goods from China that are cheap because you know they're made cheaper there would be worth more because the dollar would be worth less. So, I mean, it could be all kinds of things, and perhaps eventually the dollar would rise again because it's the safe currency, and despite all the defaults and everything, the people would come back to dollar. But if we are back to 12% unemployment and millions of people are out there again, and we're and we've lost, you know, half our market value of the stock market. We'll be poorer, and our housing market will crash again. So, even if the dollar isn't in the doldrums, all these other elements are so horrendous, and the impact on real people's lives are so big that I just can't. I mean, I hope they realize that it's not only one side of it. There are so many sides to this equation that that one has to consider, and they don't go there.
+Right, those are all possibilities, and that means you know when we travel anywhere or the goods we buy here are gonna be more expensive. Even the goods from China that are cheap because you know they're made cheaper there would be worth more because the dollar would be worth less. So, I mean, it could be all kinds of things, and perhaps eventually the dollar would rise again because it's the safe currency, and despite all the defaults and everything, the people would come back to dollar. But if we are back to 12% unemployment and millions of people are out there again, and we're and we've lost, you know, half our market value of the stock market. We'll be poorer, and our housing market will crash again. So, even if the dollar isn't in the doldrums, all these other elements are so horrendous, and the impact on real people's lives are so big that I just can't. I mean, I hope they realize that it's not only one side of it. There are so many sides to this equation that one has to consider, and they don't go there.
 
 [00:32:51] Art Bell:  
 Okay, well, there are some people making the argument that look, even if we default, you mentioned it earlier. Some people are saying, okay, fine, let's have it default and see how it goes. It's my understanding that right now the money we they you know they say, oh it'll be all right because you know we get enough money every month to cover well frankly either our payments that we have to make on what we borrowed or all of these social programs, social security, support checks, I don't know, food stamps, all that kind of stuff. So we could do one or the other, but not both on a month to month basis. Is that about right?
@@ -326,7 +326,7 @@ You can read about it in my book and the source. I can't think of the moment rig
 Good point.
 
 [01:10:46] John Hogue:  
-So, so somebody thought, well, we'll just say, well, because what what he was saying in that speech. I mean, I've studied the speech. I've had Farsi specialists talk to me about what it meant. He was saying that what he thought that was that the Palestine needed to be a state with two peoples, one state with two peoples, and that the concept of a political identity called Israel needed to disappear. And when that would happen, when they'd get together and and make peace and make one nation live together. Then the whole concept of Israel would disappear. But what they did in Farsi is they made it wipe off the map. Which in in Persian and Farsi they don't see that in the kind of volatile terms that we Judeo Christian conditioned people see that.
+So, so somebody thought, well, we'll just say, well, because what what he was saying in that speech. I mean, I've studied the speech. I've had Farsi specialists talk to me about what it meant. He was saying that what he thought that was that the Palestine needed to be a state with two peoples, one state with two peoples, and that the concept of a political identity called Israel needed to disappear. And when that would happen, when they'd get together and make peace and make one nation live together. Then the whole concept of Israel would disappear. But what they did in Farsi is they made it wipe off the map. Which in in Persian and Farsi they don't see that in the kind of volatile terms that we Judeo Christian conditioned people see that.
 
 [01:11:34] Art Bell:  
 All right, two things here. Now, as you know, one way or the other, Israel doesn't want to disappear, and and so the question is, if something doesn't change, I mean, Israel, after all, is convinced that Iran is building the bomb. They are so convinced they say the red line has already been passed. So Israel may not feel the same way about a state, as in country, disappearing, and they have the power to make one disappear. So, if we begin to cozy up to Iran, as we appear to be doing, sort of now, beginning now, the question is, will Israel strike Iran?
@@ -628,7 +628,7 @@ Well, climate change, climate change, climate change. Okay, there’s three fire
 Well, trust me, I'm right about that.
 
 [02:04:05] John Hogue:  
-Oh, I know you are. All fired up. It's not just you, Art. It's my own. You should see what I'm seeing on my screen now. This has been going on for years. You know, you go against the wind of what people want sometimes with prophecy, and and it's part of the occupational hazard that you will get people who will wildly love you for stuff because for a while it matches their biases, and then you'll get people because you're not living. Your prophecies aren't upholding their their hopes. It's upholding their fears. They'll hate you for it.
+Oh, I know you are. All fired up. It's not just you, Art. It's my own. You should see what I'm seeing on my screen now. This has been going on for years. You know, you go against the wind of what people want sometimes with prophecy, and it's part of the occupational hazard that you will get people who will wildly love you for stuff because for a while it matches their biases, and then you'll get people because you're not living. Your prophecies aren't upholding their their hopes. It's upholding their fears. They'll hate you for it.
 
 [02:04:42] Art Bell:  
 I know.
@@ -997,7 +997,7 @@ Okay, so for the first thing, yes, Cruz will definitely be a candidate, but so w
 Well, basically predictions about earth changes. You know, like Edgar Cayce has a lot of safe zones, and your question about that. Would Nostradamus's predictions about safe zones? What are good areas to live in?
 
 [02:29:00] John Hogue:  
-Okay, it is a common question, and prophecy does describe a lot about that. I know that in the prophecies of the Mormons, it's one of the reasons why Utah was chosen as a safe place. It would have been very interesting if Mitt Romney had won, because we would be talking a lot about these fascinating prophecies that that Joseph Smith created before he died or assassinated and martyred. That sound very similar to the breakdown of the government, and that basically the people in Utah take his prophecies very seriously in the Mormon Church, and they are preparing what they feel is a safe haven for their view of the world being sustained after the chaos. Oh, this is
+Okay, it is a common question, and prophecy does describe a lot about that. I know that in the prophecies of the Mormons, it's one of the reasons why Utah was chosen as a safe place. It would have been very interesting if Mitt Romney had won, because we would be talking a lot about these fascinating prophecies that Joseph Smith created before he died or assassinated and martyred. That sound very similar to the breakdown of the government, and that basically the people in Utah take his prophecies very seriously in the Mormon Church, and they are preparing what they feel is a safe haven for their view of the world being sustained after the chaos. Oh, this is
 
 [02:29:51] Art Bell:  
 I know where there's a safe haven, John.
@@ -1135,7 +1135,7 @@ I think a lot of people are ready for that.
 What is it? Yes, what is it? What is it? What is it?
 
 [02:34:18] John Hogue:  
-Okay, the first the first thing is we don't live in a democracy. We will confront the fact that we live in a mobocracy, where the mob rules, and that usually leads inherently into a period of fascism, which I'm talking about.
+Okay, the first thing is we don't live in a democracy. We will confront the fact that we live in a mobocracy, where the mob rules, and that usually leads inherently into a period of fascism, which I'm talking about.
 
 [02:34:36] Art Bell:  
 If it's not democracy, I'm sorry, John. If it's not democracy, how can we get beyond it?
@@ -1144,7 +1144,7 @@ If it's not democracy, I'm sorry, John. If it's not democracy, how can we get be
 I'm, I'm, yeah, I know, I know. You want it quick, but you guys keep asking profound questions. You're going to have to have a little patience. So there's nobody out there. But you're making profound. Wait a minute. You're making a profound talk. If you keep talking, I can't. I know that. Go through the process.
 
 [02:34:59] Art Bell:  
-I know, John, but you destroyed your own premise by saying what's beyond democracy, and then you, you said we don't have democracy.
+I know, John, but you destroyed your own premise by saying what's beyond democracy, and then you said we don't have democracy.
 
 [02:35:07] John Hogue:  
 No,

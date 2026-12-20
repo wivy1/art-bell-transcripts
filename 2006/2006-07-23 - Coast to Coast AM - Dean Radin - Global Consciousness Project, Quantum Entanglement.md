@@ -172,7 +172,7 @@ Can you talk? Can you sing for Art?
 Can you try it on your knee for me?
 
 [00:32:49] Caller 3:  
-Yeah, right. That that was a good one. You well, someone I think it was you, the guy that just knocked everything to all the hell when he tried his wife the way he would bother his wife.
+Yeah, right. That was a good one. You well, someone I think it was you, the guy that just knocked everything to all the hell when he tried his wife the way he would bother his wife.
 
 [00:32:56] Art Bell:  
 Yes, that was me.
