@@ -1936,7 +1936,7 @@ Yeah.
 With an end result of,
 
 [02:58:28] John Hogue:  
-well, it it it made me like sometimes in around three a.m. If I'm working, sometimes you can just sort of that barrier between the conscious and the unconscious is not so strong with me anymore. I can.
+well, it made me like sometimes in around three a.m. If I'm working, sometimes you can just sort of that barrier between the conscious and the unconscious is not so strong with me anymore. I can.
 
 [02:58:43] Art Bell:  
 That's right.
@@ -2026,7 +2026,7 @@ Ah, yes.
 Yeah, really excellent. And I was calling because, like, there are several books that I've looked at about Nostradamus and everything, and it seems like so much of what he predicted was really accurate up until the whole Hitler atrocity. But then, if you look at the predictions that he made that were supposed to come after that, the further away you get from World War II and Hitler, it seems like almost something happened, like something changed that and the way predictions are played out.
 
 [03:05:59] John Hogue:  
-Well, it might have happened because there is some. He's a bit perplexed when he gets into our latter half of the twentieth century, and I think the reason why is that his anchor for seeing the future was France. It was he's very French in that he sees things through what happens to France, and if and then he starts talking about Europe as a nation, and when he starts talking about that, it's like France is not no longer in the forefront. It's like he's lost his anchor. He can't filter the future through the national body of that country because we are entering a period of time of globalism where nation bodies are going the way of the dinosaur. That wouldn't make sense, and so like his first two antichrists answered part two of one of the other questions. are very clearly defined, but the third is he's a little perplexed. Is it a person? It's a. Is it a thing? Is it a weapon? It seems like he can't quite grasp it. Is it somebody from the Middle East or North Africa, or is it actually the code name for what Saddam Hussein calls his missile, the Alabas, the Mabas? it's. I think it's much harder to delve into Nostradamus and find clear messages from this point on, except for the few real blazers like 3797 A.D. and the sun devouring the earth, and the references after that where people living in the constellations of Aquarius and Cancer, but it's it's it's out there for most of it. But there's still maybe hundreds of prophecies that talk about the times coming, thousands of years.
+Well, it might have happened because there is some. He's a bit perplexed when he gets into our latter half of the twentieth century, and I think the reason why is that his anchor for seeing the future was France. It was he's very French in that he sees things through what happens to France, and if and then he starts talking about Europe as a nation, and when he starts talking about that, it's like France is not no longer in the forefront. It's like he's lost his anchor. He can't filter the future through the national body of that country because we are entering a period of time of globalism where nation bodies are going the way of the dinosaur. That wouldn't make sense, and so like his first two antichrists answered part two of one of the other questions. are very clearly defined, but the third is he's a little perplexed. Is it a person? It's a. Is it a thing? Is it a weapon? It seems like he can't quite grasp it. Is it somebody from the Middle East or North Africa, or is it actually the code name for what Saddam Hussein calls his missile, the Alabas, the Mabas? it's. I think it's much harder to delve into Nostradamus and find clear messages from this point on, except for the few real blazers like 3797 A.D. and the sun devouring the earth, and the references after that where people living in the constellations of Aquarius and Cancer, but it's out there for most of it. But there's still maybe hundreds of prophecies that talk about the times coming, thousands of years.
 
 [03:07:43] Art Bell:  
 Are there any modern day prophets that you are following and consider to be worthy of following? I guess I'll put it that way.
@@ -2074,7 +2074,7 @@ I'm in San Diego.
 Okay.
 
 [03:09:04] Caller 16:  
-No wonder I have like three questions. The first one is is is a two parter. It has to do with medical. Since the new millennium is on its way, does any of the prophecies mention anything about cures of diseases and stuff such as cancer and AIDS, HIV, and the new Ebola that just came out?
+No wonder I have like three questions. The first one is a two parter. It has to do with medical. Since the new millennium is on its way, does any of the prophecies mention anything about cures of diseases and stuff such as cancer and AIDS, HIV, and the new Ebola that just came out?
 
 [03:09:23] John Hogue:  
 Well, I'm thumbing through the book right now because I have a whole section on medical breakthroughs and science, scientific breakthroughs. Certainly, yes, and it'll be probably through genetic levels of discovery. There's really going to be within a century, most of the diseases of the world could disappear.

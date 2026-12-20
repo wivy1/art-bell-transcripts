@@ -130,7 +130,7 @@ Well, they they've ruled that administered that country before the years leading
 You know, it wouldn't be it wouldn't be such a bad way for us to get out of the whole thing, would it?
 
 [00:15:45] Caller 3 (John):  
-No, because they have ruled it before. They they administer the the area. I mean, they install the rupee as the currency in the whole general area, including Arabia and Kuwait. You know, before they started getting money from the oil, they were very very poor. You know, people in that Arabian Peninsula, and so when they ruled Iraq for a few years, they they were essentially ruling the whole area, and they they they ruled it with the rupee, and everybody was making money, and actually everybody was kind of happy there for a while.
+No, because they have ruled it before. They they administer the the area. I mean, they install the rupee as the currency in the whole general area, including Arabia and Kuwait. You know, before they started getting money from the oil, they were very very poor. You know, people in that Arabian Peninsula, and so when they ruled Iraq for a few years, they they were essentially ruling the whole area, and they ruled it with the rupee, and everybody was making money, and actually everybody was kind of happy there for a while.
 
 [00:16:19] Art Bell:  
 Officially recorded as prediction number fifty-five. Okay, sir John.
@@ -1098,7 +1098,7 @@ Yeah, but see, the the reason that I'm not using it, sir, if if not yet clear to
 Yeah, but the thing is, if you shoot it over the White House, how do you cover that up?
 
 [01:15:58] Art Bell:  
-Right. Well, you you you don't. But suppose that would start a war with, you know, some other superior race of folks.
+Right. Well, you don't. But suppose that would start a war with, you know, some other superior race of folks.
 
 [01:16:09] Caller 26 (Frenchie):  
 You know, you do A mass conscious thing, consciousness thing where nobody gets shot down and no wars get started. You know what I'm saying?
@@ -1455,10 +1455,10 @@ Well, see
 That that is one of the four. Here's here's the way it works. I wake up and with my first cup of coffee, I have a cigarette. After that, I begin chewing gum, and I usually do not have another cigarette until oh, say after the afternoon meal. And it's after meals. It's really, really, really hard. And lately, I've been able to cure myself. For example, when the phone rings, I've always picked up a cigarette. And what I've been able to do lately is pick it up, and then realize I'm just, you know, I'm just reacting to a, an impulse and a habit. And so I put it back down again and have my phone call.
 
 [01:41:34] Caller 35 (Bud):  
-Well, I I I quit when I was 43, and I'm I'm 57 now. And the way I did it is I got up one day, went to go do my laundry, and got sick. You know, I get that cough in the morning from smoking. The first when I got out behind the car and I'm puking up my guts, and I said, "That's it," you know. So I smoked the rest of the day. Well, that night I slept all night. And the next morning I didn't take that first cigarette, and that's the way to start. You've got already that eight hours that it's out of your system, you know, and and it's gone. Just keep right on going, and don't take these pills and them because all you all you're doing is just going from from cigarettes to these pills, and that that's
+Well, I quit when I was 43, and I'm 57 now. And the way I did it is I got up one day, went to go do my laundry, and got sick. You know, I get that cough in the morning from smoking. The first when I got out behind the car and I'm puking up my guts, and I said, "That's it," you know. So I smoked the rest of the day. Well, that night I slept all night. And the next morning I didn't take that first cigarette, and that's the way to start. You've got already that eight hours that it's out of your system, you know, and and it's gone. Just keep right on going, and don't take these pills and them because all you all you're doing is just going from from cigarettes to these pills, and that that's
 
 [01:42:09] Art Bell:  
-Well. Actually, I've gone. I've actually, sir, I've gone from cigarettes to the gum because so I'm still hooked. In other words, I'm still putting nicotine into my system. I'm just doing it with gum now. That, of course, saves your lungs, and I'm not sure that nicotine is all that harmful for you. I'm not a doctor, so I can't really say that with authority. But I don't think it's really that. It's a stimulant of sorts, kind of like coffee, I guess. But it doesn't damage your lungs, so that's what I've been doing. But I fully realize I'm still hooked on the gum, so. I I I thought I would give this I you know this new drug is getting rave reviews so I thought I would give it a try, and that might actually relieve me of the the nicotine habit and if that that would be wonderful if that occurred. Now here is something I have noticed since you brought it up, the first cigarette of the day, is beginning to make me dizzy. Ha ha ha! Now I know what that means. I've been smoking long enough to know what that means. When you take your when you have your first few cigarettes before you actually acquire the habit, it makes you dizzy as hell. And I've noticed that I've begun to get dizzy with that first cigarette. So, I think that's making some progress. International line, Clark from Calgary, Canada. You're on the air.
+Well. Actually, I've gone. I've actually, sir, I've gone from cigarettes to the gum because so I'm still hooked. In other words, I'm still putting nicotine into my system. I'm just doing it with gum now. That, of course, saves your lungs, and I'm not sure that nicotine is all that harmful for you. I'm not a doctor, so I can't really say that with authority. But I don't think it's really that. It's a stimulant of sorts, kind of like coffee, I guess. But it doesn't damage your lungs, so that's what I've been doing. But I fully realize I'm still hooked on the gum, so. I thought I would give this I you know this new drug is getting rave reviews so I thought I would give it a try, and that might actually relieve me of the the nicotine habit and if that that would be wonderful if that occurred. Now here is something I have noticed since you brought it up, the first cigarette of the day, is beginning to make me dizzy. Ha ha ha! Now I know what that means. I've been smoking long enough to know what that means. When you take your when you have your first few cigarettes before you actually acquire the habit, it makes you dizzy as hell. And I've noticed that I've begun to get dizzy with that first cigarette. So, I think that's making some progress. International line, Clark from Calgary, Canada. You're on the air.
 
 [01:43:39] Caller 36 (Clark):  
 Happy New Year, Art.
@@ -1891,7 +1891,7 @@ And here in Fort Lauderdale, I'm, what, a mile and a half from the Atlantic Ocea
 I think that there is the light bulb is going on for more and more people. As you know, I've been involved in this now for years. I've known for years what was happening, and I really I can, I can feel the change. The scientists in the last couple of years have started to collectively get together and say, " Well, sorry, but it's true. It's really happening, and so they're pretty much in agreement now. There's very little dissension on the whole subject of global warming, but I think it's beginning to spread to the people. So you never know.
 
 [02:07:43] Caller 47 (Larry):  
-Well, he would be the likely person that is, you know, in office. Doesn't seem to be caught up in the current fray of diversions. He does seem to be simple, purposed, a single, purposed at this mind at this point. But I believe that people will look at him again, and he didn't exactly lose by that much of a margin the last time. So I do believe that that that will be a little bit of a surprise that we'll see in two thousand seven.
+Well, he would be the likely person that is, you know, in office. Doesn't seem to be caught up in the current fray of diversions. He does seem to be simple, purposed, a single, purposed at this mind at this point. But I believe that people will look at him again, and he didn't exactly lose by that much of a margin the last time. So I do believe that that will be a little bit of a surprise that we'll see in two thousand seven.
 
 [02:08:08] Art Bell:  
 Okay, my friend, thank you very much, and it is duly recorded. You know, I'm going to make a statement right now. I'm going to bet you that the predictions that you all have made on on these two programs this year, and I guess really now it's 2007 technically, so a few hours into the new year, I am going to be willing to bet you that we get a better hit rate out of these predictions than any of the professional psychics who come on the air and make predictions. That's my prediction. That's how much I believe in what I've been hearing the last couple of days. East of the Rockies, Rob in Hammond, Indiana. You're on the air.
@@ -2369,7 +2369,7 @@ Oh, we know Hong Kong, no question about it, and her name will be Asia.
 Oh, awesome name! I like that.
 
 [02:31:20] Art Bell:  
-Well, it it it works.
+Well, it works.
 
 [02:31:22] Caller 56 (Brenda):  
 Mm-hmm. And she's going to be the apple of her daddy's eye.

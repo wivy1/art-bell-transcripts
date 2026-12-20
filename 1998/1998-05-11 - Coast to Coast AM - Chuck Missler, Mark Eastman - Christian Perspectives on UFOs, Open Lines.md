@@ -1714,13 +1714,13 @@ Hello.
 Hello there.
 
 [02:26:43] Caller 9:  
-Oh, hi.
+Oh, hi. How are you doing?
 
 [02:26:44] Art Bell:  
-How are you doing? Okay, where are you?
+Okay, where are you?
 
 [02:26:45] Caller 9:  
-I'm California.
+I'm in California.
 
 [02:26:46] Art Bell:  
 California, okay.

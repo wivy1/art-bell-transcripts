@@ -1118,10 +1118,10 @@ Yeah, sure.
 All right, well I got to run.
 
 [01:41:41] Caller 3 (Paul):  
-Hey, take care. Thanks for.
+Hey, take care. Thanks for having me.
 
 [01:41:42] Art Bell:  
-And thank you for listening to the Art Bell Show. East of the Rockies, you're on the air.
+All right, and thank you for listening to the Art Bell Show. East of the Rockies, you're on the air.
 
 [01:41:48] Caller 4:  
 Hi,

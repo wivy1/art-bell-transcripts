@@ -47,7 +47,19 @@ All right, here comes Chris.
 Yes.
 
 [00:04:15] Art Bell:  
-Chris. Yes. Welcome to the program. You're going to have to get real close to the telephone and talk real loud for us. Okay. If you're able to, that's really good. Okay, Chris, you were a brigadier general in the South African Army. Is that correct?
+Chris?
+
+[00:04:16] Chris:  
+Yes.
+
+[00:04:17] Art Bell:  
+Welcome to the program. You're going to have to get real close to the telephone and talk real loud for us.
+
+[00:04:22] Chris:  
+Okay.
+
+[00:04:23] Art Bell:  
+If you're able to, that's really good. Okay, Chris, you were a brigadier general in the South African Army. Is that correct?
 
 [00:04:30] Chris:  
 Yes, I was. I also, I was attached to special ops and special units.

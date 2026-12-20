@@ -298,7 +298,7 @@ The state came and took her children away from her, and eventually locked her up
 Has it occurred to you, as it certainly has to me, listening to this, that she may have been absolutely right?
 
 [00:23:36] Caller 1:  
-Yes, it has. It it it absolutely has.
+Yes, it has. It absolutely has.
 
 [00:23:39] Art Bell:  
 In other words, that there was a curse that, whatever it is, some entity, some something, had entered that boy and was with the, the rest of the family. I mean, the story you just told is one of. Certainly, of evil, isn't it?

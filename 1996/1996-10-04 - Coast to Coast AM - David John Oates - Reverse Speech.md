@@ -514,7 +514,7 @@ Ah, not specifically. No, reversals are very, very simple and basic, like they a
 And as you get older, does the ethereal sound that we heard begin to change?
 
 [00:41:49] David John Oates:  
-You lose the impact of it. Yes. So if one could consider right brain communication as being spirit communication, then it depends on what you mean by it's that word. The meaning varies from person to person. So yes, the etheric sound that you're hearing in the young children does drop off as they get older. Reverse speech is very much a spiritual language too. It it it speaks extensively about the state of the soul, about our connection with God, our mission in in life, and they get stronger as you get older. The children don't talk much about that, and as once they get to the twos and the threes, the word soul and God begins to creep into the reversals. So
+You lose the impact of it. Yes. So if one could consider right brain communication as being spirit communication, then it depends on what you mean by it's that word. The meaning varies from person to person. So yes, the etheric sound that you're hearing in the young children does drop off as they get older. Reverse speech is very much a spiritual language too. It speaks extensively about the state of the soul, about our connection with God, our mission in in life, and they get stronger as you get older. The children don't talk much about that, and as once they get to the twos and the threes, the word soul and God begins to creep into the reversals. So
 
 [00:42:37] Art Bell:  
 Really?
@@ -1149,7 +1149,7 @@ Was in actual length of time quite a bit longer than the reverse portion.
 Oh, okay. I know what you're saying.
 
 [01:07:32] Art Bell:  
-And so, what actual portion did you? If you were to give me only the the the equivalent amount forward and the equivalent amount backward.
+And so, what actual portion did you? If you were to give me only the equivalent amount forward and the equivalent amount backward.
 
 [01:07:41] David John Oates:  
 Okay. What I'm doing now is I'm actually on my computer. I'm reversing the entire track. Okay. So I'll run the whole track, but it takes a little bit time for my computer to process this.
@@ -1260,7 +1260,7 @@ Yeah, I've just. There's a little bit of a lock mode right now while it's reproc
 All right.
 
 [01:11:02] David John Oates:  
-My entire theory is that the process of spoken communication is twofold, as the human brain is constructing the sounds of speech. It's constructing it in such a way that two messages are communicated simultaneously. One is forward, which is as you're hearing me speak now, and the other one is is is in reverse from the unconscious mind. Now this is actually a communication process. We are all receiving the reversals from others all the time, and we normally recognise these messages as intuition, that gut sense or feeling that there's more going on than what meets the eye.
+My entire theory is that the process of spoken communication is twofold, as the human brain is constructing the sounds of speech. It's constructing it in such a way that two messages are communicated simultaneously. One is forward, which is as you're hearing me speak now, and the other one is in reverse from the unconscious mind. Now this is actually a communication process. We are all receiving the reversals from others all the time, and we normally recognise these messages as intuition, that gut sense or feeling that there's more going on than what meets the eye.
 
 [01:11:40] Art Bell:  
 Sure.
@@ -1904,7 +1904,7 @@ Oh, totally, completely.
 Employers recording employees.
 
 [01:41:25] David John Oates:  
-The ethical problems are vast. I I I don't pretend to have the answer to that. I mean, I I really don't. I can see Congress and law courts going berserk. Absolutely. It's the the ethical problems are just endless. I am, you know, I have a fairly strict code of ethics in my training class for my students.
+The ethical problems are vast. I don't pretend to have the answer to that. I mean, I I really don't. I can see Congress and law courts going berserk. Absolutely. It's the the ethical problems are just endless. I am, you know, I have a fairly strict code of ethics in my training class for my students.
 
 [01:41:45] Art Bell:  
 Attorneys using it to break down witnesses on the stand, as you talked about earlier.
