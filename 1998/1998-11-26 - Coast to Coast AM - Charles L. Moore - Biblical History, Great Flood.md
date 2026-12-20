@@ -3179,7 +3179,7 @@ Okay. Have you written a book?
 No.
 
 [03:17:50] Art Bell:  
-Are you going? Are you going to?
+Are you going to?
 
 [03:17:52] Charles L. Moore:  
 Well, all kinds of people are on me to do that, and I probably will, but it hasn't happened yet.

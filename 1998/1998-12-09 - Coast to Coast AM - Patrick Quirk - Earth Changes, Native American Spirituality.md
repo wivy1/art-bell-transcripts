@@ -16,7 +16,7 @@ Thank you, Art.
 Great to have you. I have heard of you from many people, but this is the first time that we have ever spoken.
 
 [00:03:07] Patrick Quirk:  
-Yes, it is, and I would like to extend the compliment that I have heard from you - about you from many of my friends, and everyone speaks of you with a really good heart and a good face.
+Yes, it is, and I would like to extend the compliment that I have heard about you from many of my friends, and everyone speaks of you with a really good heart and a good face.
 
 [00:03:18] Art Bell:  
 Spawns of Satan, huh?

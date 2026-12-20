@@ -14,7 +14,7 @@ Yes, I'm here.
 Well, welcome to the program.
 
 [00:01:51] Preston Nichols:  
-Thank you. Pleasure is mine.
+Thank you. The pleasure is mine.
 
 [00:01:53] Art Bell:  
 Preston, I don't have any sort of biographical sketch on you, so why don't you tell me, tell everybody who you are?
@@ -2424,7 +2424,7 @@ And the second one is, is a challenge to the Bible of how did Noah possibly get 
 And when he came off, how poorly did he smell? Thanks for the call. 120 days on a boat with all the world's animals, boy, you'd come off reeking. Hello there on the toll free line. You're on the air.
 
 [01:59:50] Caller 25:  
-Hi, Art. Goodness, I about fell over. This is in Glendale, KFYI, I wanted to say hi to King Arthur of the Kingdom of Nye. I think that's kind of neat.
+Hi, Art. Goodness, I about fell over. This is in Glendale, KFYI. And I wanted to say hi to King Arthur of the Kingdom of Nye. I think that's kind of neat.
 
 [02:00:09] Art Bell:  
 And I greet you.

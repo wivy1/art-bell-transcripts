@@ -1906,7 +1906,7 @@ Would you please, at the onset, give us sort of a brief bio of yourself. You're 
 Yeah, I started in 1980, and not only in documentation, then also with the NASA fine art program. And most of what I do is a lot of CAD drawings on modifications on the orbiter, the parts that go onto the shuttle in flight and in static. And then we do a lot of work. These, you know, you submit work for NASA, and then they spread it out. They seed it out to the vendors for modification or failure or things that they want to implement into the STS program. And then we also on the other side, I've done the painting and documentation when I applied through the Smithsonian NASA art program.
 
 [01:29:59] Art Bell:  
-And how long have you? How long have you been doing all this?
+And how long have you been doing all this?
 
 [01:30:02] Robert A.M. Stephens:  
 I started in 1980.
@@ -1969,7 +1969,7 @@ Well, even before we got into that, if you took everything that you read from th
 Yes.
 
 [01:31:32] Robert A.M. Stephens:  
-And if he is who he says he is, and he has presented that to you and Richard and so forth, I concur. I concur over period of say, ten years Navy and twenty years NASA or so. And I and I'm saying this from the standpoint I've never been involved with this. I've never. So I'm saying this by I've I'm saying this from the standpoint of involvement, not through intent. Whereas, like for instance, Richard through intent, he's interested in this particular field. So he that's by intent. For me, I my intent had nothing to do with this. So it was by involvement by association. I would have to say that what you have read there, regardless of who the individual is, but let's say that that's a legitimate individual.
+And if he is who he says he is, and he has presented that to you and Richard and so forth, I concur. I concur over period of say, ten years Navy and twenty years NASA or so. And I and I'm saying this from the standpoint I've never been involved with this. I've never. So I'm saying this from the standpoint of involvement, not through intent. Whereas, like for instance, Richard through intent, he's interested in this particular field. So he that's by intent. For me, I my intent had nothing to do with this. So it was by involvement by association. I would have to say that what you have read there, regardless of who the individual is, but let's say that that's a legitimate individual.
 
 [01:32:11] Art Bell:  
 It is
