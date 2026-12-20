@@ -2149,7 +2149,7 @@ You have to go on your instinct, and you, you know, don't be taken in by the fir
 Does that help you?
 
 [02:11:37] Caller 18:  
-In some ways, I've had a lot of people tell me, like meditating, to ask for to come into my dreams and things like that, which hasn't worked so far. So I'll definitely try that and see if it helps. Thank you.
+In some ways, I've had a lot of people tell me, like meditating, to ask her to come into my dreams and things like that, which hasn't worked so far. So I'll definitely try that and see if it helps. Thank you.
 
 [02:11:52] Art Bell:  
 Right. Thank you.

@@ -488,7 +488,7 @@ Now, my question is, why don't we hear about these anymore? Why aren't they on d
 And, and I might add, Michael, in the business, in my view, of distorting or trying to- even recent history, with respect to World War II, but that's another story.
 
 [00:45:50] Michael Cremo:  
-All right, but you can see there's a whole history of how that distortion goes on. So this, this is what- this is- Doctor Holmes of the Smithsonian Institution said to Whitney out in California. He said, he said- and the exact quotes in our book, but this is a, a good, good rendition of it. He said, if, if Doctor Whitney had understood the theory of human evolution as we understand it today, then he would have hesitated to announce his conclusion. You know, despite the imposing array of facts with which he was confronted. In other words, the facts don't go along with the theory. Then the facts have to go, and Doctor Whitney has to go, and the artifacts have to go. So, so there you had some very good evidence showing you had human beings up to 50 million years ago in California.
+All right, but you can see there's a whole history of how that distortion goes on. So this, this is what- this is- Doctor Holmes of the Smithsonian Institution said to Whitney out in California. He said, he said- and the exact quotes in our book, but this is a good rendition of it. He said, if Doctor Whitney had understood the theory of human evolution as we understand it today, then he would have hesitated to announce his conclusion. You know, despite the imposing array of facts with which he was confronted. In other words, the facts don't go along with the theory. Then the facts have to go, and Doctor Whitney has to go, and the artifacts have to go. So, so there you had some very good evidence showing you had human beings up to 50 million years ago in California.
 
 You know, going back a little bit further, we had in 1862 a scientific magazine called The Geologist that told how in Macoupin County, Illinois, which is right here in the United States, at 90 feet deep below the ground in coal, in a layer of coal that was below two solid feet of slate rock, an entire human skeleton, no different than ours. In other words, not an ape-man skeleton, but a skeleton no different than ours was found in the coal there.
 
@@ -499,7 +499,7 @@ That, it just seems impossible that this could have happened, and I realize wher
 Well, it does, it does happen, and it's still happening today. We shouldn't be so surprised that evidence can be kept secret. For example, we find that governments have- they can keep secrets.
 
 [00:47:56] Art Bell:  
-Well, you know, I know that's true, Michael, but the origins of the the human being- it's such an important question that you would think that even scientists with egos regarding previously established theories would not be blind to really significant evidence like a skeleton in coal. No, no, no. How are they able to just dismiss? And how can they call themselves scientists if they do?
+Well, you know, I know that's true, Michael, but the origins of the human being, it's such an important question that you would think that even scientists with egos regarding previously established theories would not be blind to really significant evidence like a skeleton in coal. No, no, no. How are they able to just dismiss? And how can they call themselves scientists if they do?
 
 [00:48:22] Michael Cremo:  
 Well, I just gave you the example of this William Holmes of the Smithsonian Institution, just saying, just bluntly dismissing a huge body of evidence: human skeletons, tools, all kinds of things, you know, from, from California, just because it went against the idea of human evolution.
@@ -1422,7 +1422,7 @@ Rockton, Illinois.
 Yes, Nick.
 
 [01:48:17] Caller 16 (Nick):  
-Well, Michael, I I tend to disagree with you. I think it's obvious that evolution happened by itself. Look at dogs and cats and and what's a hyena? You know what I'm saying? There's there's no animal. There's no plant. I I would say that plants and animals evolved from one being that I would call God. And-
+Well, Michael, I tend to disagree with you. I think it's obvious that evolution happened by itself. Look at dogs and cats and what's a hyena? You know what I'm saying? There's no animal. There's no plant. I would say that plants and animals evolved from one being that I would call God. And-
 
 [01:48:41] Michael Cremo:  
 Well-
@@ -1431,7 +1431,7 @@ Well-
 I love the show.
 
 [01:48:44] Michael Cremo:  
-We might not have a disagreement if if we see what what the process is, if you're talking about because I I would agree with you that there's God at the top of the hierarchy, and there's a process of of descent with modification by which from one generation to another, all the creatures that we're familiar with us- familiar with on this Earth, including ourselves, had been produced. Now, but that's not the kind of evolution that you'll find described in
+We might not have a disagreement if we see what the process is, if you're talking about, because I would agree with you that there's God at the top of the hierarchy, and there's a process of descent with modification by which from one generation to another, all the creatures that we're familiar with us- familiar with on this Earth, including ourselves, had been produced. Now, but that's not the kind of evolution that you'll find described in
 
 [01:49:23] Art Bell:  
 Bible?
