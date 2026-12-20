@@ -473,11 +473,8 @@ You're kidding.
 [00:57:18] Matthew Alper:  
 You pulled me down many thousands, and then I sank back into the muck.
 
-[00:57:23] Art Bell:  
-But
-
-[00:57:24] Matthew Alper:  
-It's still selling reasonably well. That's actually not even that bad. It goes. They carry like something like four hundred thousand books. So if you're still in the top fifty thousand, it's not that bad actually.
+[00:57:23] Matthew Alper:  
+But it's still selling reasonably well. That's actually not even that bad. It goes. They carry like something like four hundred thousand books. So if you're still in the top fifty thousand, it's not that bad actually.
 
 [00:57:34] Art Bell:  
 Oh no, that's right. And I mean, we'll probably take you right back up into the top hundred tonight. I would hope
@@ -1076,11 +1073,8 @@ You cite. Let's get back to the science part. You cite as one of the reasons tha
 [01:31:49] Matthew Alper:  
 Okay. Well, it was one of the most provocative experiments done that sort of led to even the. I mean, I had written my book before that experiment was done, but now the main body of neurophysiologists believe what they call that there is a God module in the brain. That's their word for it. And this this research was triggered by a series of experiments done by a Dr. Ramachandran, who came out with a book last year called "Phantoms in the Brain," and he was at UC San Diego. And he found that there were, while studying epileptics, that there was a there was a group, a population of epileptics whose epilepsy, whereas like some people, the epilepsy was triggered by like a flashing light, in others it was triggered by a sequence of certain musical notes or chords,
 
-[01:32:44] Art Bell:  
-And
-
 [01:32:44] Matthew Alper:  
-In others it was triggered by religious icons or language. And he found that in these people, that when their brains were studied, that the neural activity was based in their temporal lobes. And not only was it religious language or icons that could trigger, that could affect an epileptic seizure in them, but furthermore, these were people who tended to be highly religious in general in their normal life, and during their seizure, came out of it, professing that they had had like a religious experience, that they felt a union with God during their seizure. And it was found that there was this neural activity in the temporal lobe, which seems to be the part of the brain from which our perceptions of some kind of higher being are located. This was this this study was further supported by research done by a doctor Michael Persinger, who created a. He's a neurophysiologist who created a helmet called a transcranial magnetic stimulator.
+And in others it was triggered by religious icons or language. And he found that in these people, that when their brains were studied, that the neural activity was based in their temporal lobes. And not only was it religious language or icons that could trigger, that could affect an epileptic seizure in them, but furthermore, these were people who tended to be highly religious in general in their normal life, and during their seizure, came out of it, professing that they had had like a religious experience, that they felt a union with God during their seizure. And it was found that there was this neural activity in the temporal lobe, which seems to be the part of the brain from which our perceptions of some kind of higher being are located. This was this this study was further supported by research done by a doctor Michael Persinger, who created a. He's a neurophysiologist who created a helmet called a transcranial magnetic stimulator.
 
 [01:33:50] Art Bell:  
 What is that?
@@ -1199,11 +1193,8 @@ But but if you but if you ask them, if you ask them if there's a creator and if 
 [01:48:19] Art Bell:  
 All right, let's try this out on you, just for the fun of it, Matthew. Here you are contemplating how your book's doing. After the show tonight, maybe.
 
-[01:48:29] Matthew Alper:  
-And
-
-[01:48:30] Art Bell:  
-There is an apparition that appears in your room.
+[01:48:29] Art Bell:  
+And there is an apparition that appears in your room.
 
 [01:48:33] Matthew Alper:  
 And

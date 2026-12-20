@@ -247,9 +247,6 @@ Warmer.
 [00:16:09] Richard C. Hoagland:  
 The occultation of this star showed the atmosphere was fluffier.
 
-[00:16:13] Art Bell:  
-How could that be?
-
 [00:16:13] Richard C. Hoagland:  
 There was more activity.
 
@@ -812,7 +809,13 @@ So, and by the way, folks, George has a cold too. We both have colds, so bear wi
 It's pretty amazing.
 
 [00:51:07] Art Bell:  
-Yep. All right. So you went to look at the house at 112 Ocean Avenue in Amityville. All of you, I presume, are just you and Kathy. No, all of us, all even the children, huh?
+Yep. All right. So you went to look at the house at 112 Ocean Avenue in Amityville. All of you, I presume, or just you and Kathy?
+
+[00:51:15] George Lutz:  
+No, all of us.
+
+[00:51:16] Art Bell:  
+Even the children, huh?
 
 [00:51:17] George Lutz:  
 Yes. And we had a criteria that was we were trying to find a home on the water because I had a boat then that wasn't trailerable really, and it was important to have the boat close by rather than travel back and forth to it since we tried to use it as much as we could.
@@ -914,7 +917,7 @@ No.
 It was, you know, look, you're going to have the same bedrooms that these kids had, and they were killed here. Is that going to be a problem? You know, that kind of thing. We asked them, and we talked about it at length as a family. It wasn't a snap decision by any means. We went back and saw the house a number of times. One time, Kathy and I even went down in my boat to see it from the water, see if we could find it. South Shore isn't always the easiest thing to get up into the little rivers and whatever, and find a house along there.
 
 [00:56:15] Art Bell:  
-You and Kathy have enough from your other the sale of your other houses to afford the $20,000 down payment?
+Did you and Kathy have enough from your other, the sale of your other houses to afford the $20,000 down payment?
 
 [00:56:21] George Lutz:  
 Oh yeah, sure.

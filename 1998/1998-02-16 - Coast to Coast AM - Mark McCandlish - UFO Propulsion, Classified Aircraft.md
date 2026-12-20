@@ -850,7 +850,7 @@ Yeah. Well, the best way to describe that would be to say that all around us, be
 [01:45:00] Art Bell:  
 All right, hold that thought. We will come back to zero point after some break at the bottom of the hour, which we must make right now. This is Coast to Coast AM. I'm Art Bell. My guest is Mark McCandlish.
 
-[01:45:44] Ross Mitchell:  
+[01:45:44] Ross Mitchell (recording):  
 Talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may call Art on the wildcard line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [01:46:48] Art Bell:  

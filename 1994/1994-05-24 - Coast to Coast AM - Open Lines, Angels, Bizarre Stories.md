@@ -1750,7 +1750,7 @@ Oh no! Oh, not supporting med a health care for working people who don't have it
 Well, we could, but I would say that conservatives are merely not stupid.
 
 [01:48:26] Caller 22 (Charlie Liberal):  
-No, I would say that they're merely protecting their own. But like I say, we disagree on that. Obviously, that's why you're that's why you're an extremist, and I'm not. But anyway, let me just say on the the gun thing, I do agree with you on the thing in the where's it St Louis.
+No, I would say that they're merely protecting their own. But like I say, we disagree on that. Obviously, that's why you're an extremist, and I'm not. But anyway, let me just say on the the gun thing, I do agree with you on the thing in the where's it St Louis.
 
 [01:48:41] Art Bell:  
 St Louis.
@@ -1765,7 +1765,7 @@ Well, isn't that like saying the end justifies the means, Charlie?
 In that situation, yes, these people don't have freedom anyway. You can't go if you're afraid to go outside your house at six o'clock in the evening, and you're you're basically a prisoner in your own home. You don't have freedom to begin with.
 
 [01:49:22] Art Bell:  
-Gee, no, Charlie. I'm curious. Why would you say the end justifies the means here? But when you look at something like support of the contras and anti-communist activity, Then all of a sudden, why the end does not justify the means? Because the means, because the means is anti-communist.
+Gee, no, Charlie. I'm curious. Why would you say the end justifies the means here? But when you look at something like support of the contras and anti-communist activity, Then all of a sudden, why the end does not justify the means? Because the means is anti-communist.
 
 [01:49:38] Caller 22 (Charlie Liberal):  
 Situation: the people would be less free under either one of those governments. They're both scuzz buckets. But I'm saying these people, these people need to be. These people are living in a state of siege in these in these urban dwellings, and they need to be protected. And I think that's what the law enforcement and government means to do, even if we have to get past the the gun owners. Excuse me, gun nuts.
@@ -3276,7 +3276,7 @@ Well, that's what I believe, and well, what I'm worried about is that the devil 
 Well, that's it. So, what is a mother to do?
 
 [02:56:59] Caller 37 (Al):  
-Well, get real scared, I guess. I mean, it's good that her daughter died peacefully, but I would just really like to caution anyone who believes that they've seen angels that they recognize as people that they've known in their past, that they may not be, they may not be being contacted by angelic beings. They may be having contact with something that's a lot more dark than that. I mean, being former angels, fallen angels, the demonic beings can appear to be angels. They can appear to be very beautiful and very wonderful.
+Well, get real scared, I guess. I mean, it's good that her daughter died peacefully, but I would just really like to caution anyone who believes that they've seen angels that they recognize as people that they've known in their past, that they may not be being contacted by angelic beings. They may be having contact with something that's a lot more dark than that. I mean, being former angels, fallen angels, the demonic beings can appear to be angels. They can appear to be very beautiful and very wonderful.
 
 [02:57:28] Art Bell:  
 Well, that's what I mean. So, how's a mother to know? Maybe that little girl, according to what you're saying, was hauled straight to hell.

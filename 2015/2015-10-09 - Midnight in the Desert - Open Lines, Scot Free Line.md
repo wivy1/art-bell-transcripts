@@ -1708,7 +1708,7 @@ And we got back out in one piece. So I mean, that was very scot-free. I'm sure I
 [01:34:37] Art Bell:  
 Right, we don't put those on the air. But all right, thank you very much. I appreciate it, and you take care. Seven threes, as they say. I think everybody has had one of those moments when you get away with something that you probably have no right getting away with. He mixed up his own body heat with cows. Ah, life is like that. Sometimes you get away with things, and sometimes you simply don't get away with them. And then you spend well time with other people who are also incarcerated for reasons of not getting away with whatever they were doing. Anybody wanting to comment on this George H. W. Bush story, are certainly welcome to. I think it is the question of the weekend. Is it a true story? Is it a false story? Is it something that is, well, kind of true, but not being reported by mainstream media? I don't know.
 
-[01:36:05] Ross Mitchell:  
+[01:36:05] Ross Mitchell (recording):  
 You're raging into the night with Midnight in the Desert. To be part of the show, please call 1-952-CALL-ART. That's 1-952-225-5278.
 
 [01:36:16] Art Bell:  

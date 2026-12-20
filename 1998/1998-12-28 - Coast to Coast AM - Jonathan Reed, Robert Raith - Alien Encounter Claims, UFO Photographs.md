@@ -712,7 +712,7 @@ Well, in this, you see everything.
 Right.
 
 [00:42:38] Jonathan Reed:  
-At that point, I, within the next few days, Gary and I decided we needed some help, and we set out to get people who could help us and that we could trust. Gary was a very very dear friend. 18 years I have known this person. I could trust him, and he and I set out to find some people to help us. During this process, again, we took him out of the freezer, Freddy, Gary, and laid him down in the garage and did a much closer examination, which in the book we call a closer look, where I reviewed and took photographs of every part of this being as much as I could.
+At that point, I, within the next few days, Gary and I decided we needed some help, and we set out to get people who could help us and that we could trust. Gary was a very very dear friend. 18 years I have known this person. I could trust him, and he and I set out to find some people to help us. During this process, again, we took him out of the freezer—Freddy, not Gary—and laid him down in the garage and did a much closer examination, which in the book we call a closer look, where I reviewed and took photographs of every part of this being as much as I could.
 
 [00:43:26] Robert Raith:  
 There was a professor that was supposed to be there.

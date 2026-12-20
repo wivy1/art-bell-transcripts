@@ -1943,11 +1943,8 @@ Yeah.
 [02:06:33] Caller 23:  
 And it ran on it.
 
-[02:06:35] Art Bell:  
-And
-
-[02:06:37] Caller 23:  
-After some more refining, when we progressed to where we have a 55 Chevy, he says, "Here, let's try it in your '55 Chevy." So we fill up the tank. Of all things, it runs on it.
+[02:06:35] Caller 23:  
+And after some more refining, when we progressed to where we have a 55 Chevy, he says, "Here, let's try it in your '55 Chevy." So we fill up the tank. Of all things, it runs on it.
 
 [02:06:53] Art Bell:  
 What happened to this man?

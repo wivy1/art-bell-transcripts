@@ -1759,11 +1759,8 @@ Eliminated.
 [02:14:30] Ingo Swann:  
 Eliminated.
 
-[02:14:31] Art Bell:  
-Or
-
-[02:14:32] Ingo Swann:  
-There's a historical stream of this that goes on through.
+[02:14:31] Ingo Swann:  
+Or there's a historical stream of this that goes on through.
 
 [02:14:36] Art Bell:  
 In modern times, you come to some sort of accommodation with them. You're still here. I must presume, either we are sophisticated beyond what I thought we were, or you have come to some accommodation with them.

@@ -335,7 +335,7 @@ Well, that's the big question. Is this some kind of a blank piece of paper that 
 So you're concerned that might be a soulless being.
 
 [00:35:21] Elizabeth Clare Prophet:  
-Absolutely. I mean, who's going to create a soul for that body? Where's that soul going to come from? It's not going to come from nowhere. It might as well be an animal. It might as well be some kind of a human animal.
+Absolutely. I mean, who's going to create a soul for that body? Where's that soul going to come from? It's going to come from nowhere. It might as well be an animal. It might as well be some kind of a human animal.
 
 [00:35:36] Art Bell:  
 Well then, and and perhaps it would be. Until we do it, I guess we will not know. Then, what about the process of reincarnation itself? The age-old question that I might as well ask you. There are consistently more people on Earth, and more people on Earth, and more people on Earth, and the obvious question is, where are all these souls coming from? Previously, previous incarnations, or what? What is the answer to that one?

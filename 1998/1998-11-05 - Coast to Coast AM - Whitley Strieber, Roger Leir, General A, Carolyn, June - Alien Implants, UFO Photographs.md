@@ -1838,7 +1838,7 @@ Or an HMO.
 [02:16:31] Art Bell:  
 Yeah, yeah, stay right there. All right, everybody. It is the bottom of the hour. We're going to take a break and come back and see what more we can get from General A here tonight, without a voice changer. And when we come back, we'll ask him why he feels it's safe now, when it wasn't then. This is Coast to Coast AM.
 
-[02:17:28] Ross Mitchell:  
+[02:17:28] Ross Mitchell (recording):  
 Talk with Art Bell in the Kingdom of Nye. From outside the U.S., first dial your access number to the U.S.A., then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the Wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [02:18:11] Art Bell:  
@@ -2306,7 +2306,7 @@ Well, one time you said this and it caught my ear. You said that well maybe some
 [02:56:33] Art Bell:  
 Nothing is impossible. All right. Thank you very much. Could be. I'm going to have to give that a try now that he's challenged. Dump all the Frito-Lay's out, crunch it up, and then watch it unfold to its original condition, much like the material was said to have done at Roswell. Live and learn, I guess. I'm Art Bell. This is Coast to Coast AM, and we'll continue with calls after the break at the bottom of the hour. Dr. Roger Leir, whose new book is The Aliens and the Scalpel, you're going to want a copy of that. And Whitley Strieber are my guests.
 
-[02:58:27] Ross Mitchell:  
+[02:58:27] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye, from East of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard Line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A., then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [02:59:18] Art Bell:  

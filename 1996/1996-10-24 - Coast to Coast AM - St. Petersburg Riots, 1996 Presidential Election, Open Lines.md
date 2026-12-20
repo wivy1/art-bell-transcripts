@@ -115,19 +115,10 @@ So I was going to do that for you, but curiosity's up over tomorrow night's show
 All right. Tell me about it. I don't even know. I mean, can you imagine Richard's comment to me? I ask him what it's about, and he kind of hems and haws, and really doesn't want to tell me, and so I said, "Come on, Richard, I got to know what it's about." He said, "Well, then you'll ask good questions."
 
 [00:20:21] Caller 2 (Tim):  
-But aren't you always asking good questions? That's one of the reasons we like to listen to you.
+But Art, you always ask good questions. That's one of the reasons we like to listen to you.
 
-[00:20:25] Art Bell:  
-You're always
-
-[00:20:26] Caller 2 (Tim):  
-Asking the questions that we're thinking that we would
-
-[00:20:28] Art Bell:  
-Like to
-
-[00:20:29] Caller 2 (Tim):  
-Ask ourselves.
+[00:20:25] Caller 2 (Tim):  
+You're always asking the questions that we're thinking that we'd like to ask ourselves.
 
 [00:20:30] Art Bell:  
 I hope so.
@@ -322,7 +313,7 @@ Well, yes, true, but I think we should we we have to take care of the environmen
 All right. Well, all of this, thank you, is not coming from the Sierra Club. Believe me, the story on the frogs is not a Sierra Club press release. The story on the frogs is coming from all over the world. And while it certainly might be true that there's a pollution problem, to have a pollution problem simultaneously across the U.S. all the way to Japan Seems unlikely. I can easily understand that an area, or even a river, or a system, could be polluted, but that doesn't account for these deformities in Vermont, Montreal, California, Texas, Missouri, Minnesota, the Dakotas, in Japan. It just can't account for all of that at once, can it? Or if it can, then explain to me how that could occur. That's all. First time caller line, you're on the air.
 
 [00:31:17] Caller 5:  
-All right, Bill.
+Art Bell?
 
 [00:31:18] Art Bell:  
 Yes.
@@ -3074,7 +3065,7 @@ And I'm not saying that it was.
 And I'm not saying that it was, but it may have very well may have looked that way.
 
 [02:31:00] Caller 45 (Rob):  
-No, but what what I'm saying is that if everybody would get this upset about shooting each other, I'm saying if it would have been another black guy on the street, and I don't want to make this a black-white thing. If it was just another guy on the street shot, there wouldn't have been a riot. Somebody probably would have gotten arrested, or somebody would have gotten away with a crime for a while, or whatever it would have been. And the second thing I'd like to ask you about is oh, God, it just slipped out of top my about Ross Perot. I have not been able to hear anything on the news. I just lost my cable; my TV blew up. But what is the deal with Bob Dole asking Ross Perot to drop out of the race? Was that the thing he was? That
+No, but what what I'm saying is that if everybody would get this upset about shooting each other, I'm saying if it would have been another black guy on the street, and I don't want to make this a black-white thing. If it was just another guy on the street shot, there wouldn't have been a riot. Somebody probably would have gotten arrested, or somebody would have gotten away with a crime for a while, or whatever it would have been. And the second thing I'd like to ask you about is oh, God, it just slipped out of the top of my head. Oh, it's about Ross Perot. I have not been able to hear anything on the news. I just lost my cable; my TV blew up. But what is the deal with Bob Dole asking Ross Perot to drop out of the race? Was that the thing he was? That
 
 [02:31:43] Art Bell:  
 Was the deal. He sent his campaign manager down there. He is probably at this point desperate, or even if he isn't, it makes it look that way. And wanted Ross Perot to drop out, endorse him, and Ross Perot basically said, "Nuts, no."

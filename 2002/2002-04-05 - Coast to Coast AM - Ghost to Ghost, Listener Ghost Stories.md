@@ -1206,7 +1206,7 @@ KOMO Seattle, Fisher. ABC and KOMO for news. First for local news from ABC News.
 [01:58:54] Unknown Speaker 1 (recording):  
 Coast to coast with Art Bell on KOMO AM 1000, Voice of the Northwest.
 
-[02:00:03] Ross Mitchell:  
+[02:00:03] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the Wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:00:39] Art Bell:  
@@ -1515,7 +1515,7 @@ All right. Well, that's how a lot of horror movies begin. Let's go visit this ho
 [02:24:47] Art Bell (recording):  
 Military weather control, the Indiana Hum, Planet X, Earth changes, underground cities, human experiments by the Grays at New Mexico military bases, lizard people under the Denver Airport, green children, robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. You can believe that in the April issue of After Dark. Subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get two free issues, fourteen for the price of twelve. The number to subscribe is 1-888-727-5505. Or log on to `artbell.com`, hit the library link to the secure server to order. Call now 1-888-727-5505.
 
-[02:26:14] Ross Mitchell:  
+[02:26:14] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the Wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:27:13] Art Bell:  
@@ -2142,7 +2142,7 @@ I'm Art Bell.
 [03:22:29] Art Bell (recording):  
 Military weather control, the Indiana Hum, Planet X, Earth changes, underground cities, human experiments by the Grays at New Mexico military bases, lizard people under the Denver Airport, green children, robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you can believe that, in the April issue of After Dark, subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get two free issues, fourteen for the price of twelve. The number to subscribe is 1-888-727-5505, or log on `artbell.com`. Hit the library link to the secure server to order. Call now 1-888-727-5505.
 
-[03:24:40] Ross Mitchell:  
+[03:24:40] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye. From west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the Wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [03:25:16] Art Bell:  

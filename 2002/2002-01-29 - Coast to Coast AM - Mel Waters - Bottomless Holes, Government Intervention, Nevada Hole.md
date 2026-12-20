@@ -670,7 +670,7 @@ I know.
 [00:43:06] Art Bell:  
 All right, you get him to me, dear. I've got to go. Mel Waters coming up. Mel's Hole, and now a new one.
 
-[00:44:46] Ross Mitchell:  
+[00:44:46] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the Wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:45:22] Art Bell:  

@@ -283,7 +283,7 @@ Yeah, basically, he suggested that maybe he can arrange a meeting for us. But I 
 [00:15:58] Art Bell:  
 No, I hear that. Hold on, we'll be right back to you, Peter. Peter, Peter, Peter Gersten, indeed. Peter Davenport. My, my, my, my, my, my. This really is a kind of a tough call. Was not exactly a question that I was prepared for. You knew that, didn't you, Gersten? We'll be right back.
 
-[00:17:11] Ross Mitchell:  
+[00:17:11] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye from west of the Rockies, dial 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:17:47] Art Bell:  
@@ -946,7 +946,7 @@ But I'm telling you that we are- we, in cases like that as remote viewers, there
 [00:56:10] Art Bell:  
 Really, really interesting. All right, Ed, hold it right there. We're going to go to the bottom of the hour. My guest, my guest is the King of Terror. Seventh Month King of Terror, Doctor Doom. He's Ed Dames, and he'll be right back. From the high desert, I'm Art Bell and this is the Unexpected Coast to Coast AM.
 
-[00:57:38] Ross Mitchell:  
+[00:57:38] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies. 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:58:13] Art Bell:  
@@ -2629,7 +2629,7 @@ It may be the- she may be referring to my teacher, my mentor, and the person who
 [03:00:18] Art Bell:  
 All right, good. We are at the bottom of the hour, folks, and again, I want to remind you to order PSI TECH's TRV training tapes. You can call 24 hours a day one of two numbers, either 1-888-878-0333, or 1-877-878-1777, and then one more thing. If you would like a copy of this program, and I can imagine you would, because you'd want others to hear it, it's 1-800-917-4278. Again, to get a copy of this program, right now 1-800-917-4278. We'll be right back.
 
-[03:02:16] Ross Mitchell:  
+[03:02:16] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies dial 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [03:02:52] Art Bell:  

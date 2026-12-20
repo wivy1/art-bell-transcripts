@@ -788,11 +788,8 @@ And we're going to get evidence.
 [01:23:14] Stephan A. Schwartz:  
 We will get a feedback presentation, and it is something that has high numinosity, high psychic interest. People have a lot of interest in it. So my guess would be you'd get pretty high quality viewing.
 
-[01:23:30] Art Bell:  
-And
-
-[01:23:32] Stephan A. Schwartz:  
-Yes, I think this could be worked out. Actually, it's quite an intriguing idea as a matter of fact.
+[01:23:30] Stephan A. Schwartz:  
+And yes, I think this could be worked out. Actually, it's quite an intriguing idea as a matter of fact.
 
 [01:23:35] Art Bell:  
 My poor email. I see it coming.

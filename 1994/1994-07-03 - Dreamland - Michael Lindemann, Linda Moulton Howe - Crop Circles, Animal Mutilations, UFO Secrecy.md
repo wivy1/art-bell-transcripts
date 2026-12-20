@@ -226,7 +226,7 @@ Well, Michael, it's an awfully good question, particularly in view of the fact t
 [00:19:09] Michael Lindemann:  
 Exactly. "Who are we fighting potentially?" is a very important question. Not only do we have a fairly large, very large defense budget out in the open, Art, the money that people all know about in the federal budget, but there is also, much more importantly, even the black budget about which very few people know.
 
-And we may have occasion to speak of that later in the, in the, in the, in the program. But I would like to mention to all of your listeners that if you have not yet heard or seen the book Blank Check by Timothy Weiner, I strongly recommend that you go out and get that book. It's in softcover. "Blank Check," subtitled "The Pentagon's Black Budget."
+And we may have occasion to speak of that later in the program. But I would like to mention to all of your listeners that if you have not yet heard or seen the book Blank Check by Timothy Weiner, I strongly recommend that you go out and get that book. It's in softcover. "Blank Check," subtitled "The Pentagon's Black Budget."
 
 [00:19:43] Art Bell:  
 What about this theory, if you don't mind, Michael, that old habits die hard? And I know that sounds laughable and silly, but we have a long tradition now of connection between the government and defense contractors, and all the rest of it. Jobs are at stake. Lots of things I can think of might drive, other than a real national security need, weapons development.
@@ -295,7 +295,7 @@ Well, it is still a lie, and I'll tell you, you know, but it is a lie with a rat
 
 Now this is this is the way policy is conducted, and I am not saying that it's always wrong. I am simply saying it is something we must understand. We must factor it in. I'm not pointing a moralistic finger at these people. I'm just saying facts are facts. These people lie for a living.
 
-Now, when it comes to, when it comes to the UFO subject, of course, we're up against what is arguably the biggest secret in world history, and there, of course, I think, I think, for all practical purposes, it is being conducted in a war mentality, though it is not necessarily a war issue, but it is certainly being conducted with a war mentality. And so we have to assume that this- lies in defense of policy, lies as policy, is very much the order of the day.
+Now, when it comes to the UFO subject, of course, we're up against what is arguably the biggest secret in world history, and there, of course, I think, I think, for all practical purposes, it is being conducted in a war mentality, though it is not necessarily a war issue, but it is certainly being conducted with a war mentality. And so we have to assume that this- lies in defense of policy, lies as policy, is very much the order of the day.
 
 [00:29:38] Art Bell:  
 Have you concluded, Michael, that we are being visited?
@@ -424,7 +424,7 @@ Well, a man named John Anthony West, a couple of years ago, noted something most
 
 So the question is, how is it possible that the Sphinx could have been eroded with water? When did it rain in Egypt? And the bottom line there is, it didn't rain. It hasn't rained any- in any significant amount in Egypt for 10,000 years.
 
-Now, this, of course, raises a firestorm with Egyptologists because they have nailed down the age of the Sphinx, who built it, what it's for, and all of that. But nonetheless, the geologists have come on board like gangbusters because John Anthony West, who's no geologist at all, enlisted the aid of some geologists from various universities in the East, in the East Coast, and they went out there very grudgingly at first, but they had a look and they said, "By golly, this guy is absolutely right. This bloody monument is eroded with water, and there's some- and it's very apparent. It's not an ambiguous matter." So now every geologist that has a look at it just, you know, drops his jaw to the floor and says, "This is, this is the most fantastic thing we've ever seen."
+Now, this, of course, raises a firestorm with Egyptologists because they have nailed down the age of the Sphinx, who built it, what it's for, and all of that. But nonetheless, the geologists have come on board like gangbusters because John Anthony West, who's no geologist at all, enlisted the aid of some geologists from various universities in the East Coast, and they went out there very grudgingly at first, but they had a look and they said, "By golly, this guy is absolutely right. This bloody monument is eroded with water, and there's some- and it's very apparent. It's not an ambiguous matter." So now every geologist that has a look at it just, you know, drops his jaw to the floor and says, "This is, this is the most fantastic thing we've ever seen."
 
 Bottom line, what does it mean? This thing can't be 5,000 or 4,000 years old like people say. It can't be an artifact of that dynasty that everyone pins it on. It is something that was built 10,000 or 12,000 years ago, long enough ago, Art, that rain, substantial amounts of rain, could have substantially eroded it before the rain stopped, and that is an absolutely stunning change in our whole view of that area.
 
@@ -901,7 +901,7 @@ Ma'am. We have this number to make it easier for people who are trying to get th
 I see. I would just -
 
 [01:20:37] Art Bell:  
-Okay, do you have do you have a question?
+Okay, do you have a question?
 
 [01:20:39] Caller 3:  
 Not really. Not tonight.
@@ -1064,7 +1064,7 @@ I've seen his photos. I want to say, first of all, I think, I think Richard is a
 
 I think his basic concepts about the face on Mars are pretty well established, and I was, I was slow to, to agree with that, but I will say there's a report that your listeners should read that really nails it down in a way that, to me, is indisputable, and that's a report called The McDaniel Report. It was published by North Atlantic Books out of Berkeley in 1993. It is very important, and your readers should read it because it establishes that NASA knows that there is something up on Mars, and that the high probability is that that is an artificial construct, which suggests the possibility that a humanoid type of life form - Richard Hoagland's analysis there, of course, is nowhere - I don't have the detail that some of the other photos have got, but there are some structures there that really oughtn't to be there, and it takes somebody like Richard to explain why they shouldn't be there, and that has to do with the way erosion occurs on the moon.
 
-All the surfaces of the moon are of basically two kinds. Either relatively new impact features, basically from the impact of meteoroids that cause craters, and for a time those features are rather jagged. But over time, because of the constant rain of small meteoroids, you get a, you get a wearing down, and all of the older features of the moon are extremely smooth, undulating features. In that picture, a couple of extraordinarily odd, out-of-place things. And here again, we have this concept of out-of-place things, things that oughtn't to be there.
+All the surfaces of the moon are of basically two kinds. Either relatively new impact features, basically from the impact of meteoroids that cause craters, and for a time those features are rather jagged. But over time, because of the constant rain of small meteoroids, you get a wearing down, and all of the older features of the moon are extremely smooth, undulating features. In that picture, a couple of extraordinarily odd, out-of-place things. And here again, we have this concept of out-of-place things, things that oughtn't to be there.
 
 [01:33:12] Art Bell:  
 Less than a minute now.
@@ -1711,7 +1711,7 @@ Okay.
 I'm terribly sorry.
 
 [02:10:14] Caller 20 (Mike):  
-Let me just, let me just thank you. I'll tell you what: if they want to come to the MUFON meeting at the Bothell Library next, let's see, on July 16th, they can get a copy there.
+Let me just thank you. I'll tell you what: if they want to come to the MUFON meeting at the Bothell Library next, let's see, on July 16th, they can get a copy there.
 
 [02:10:24] Art Bell:  
 That's fine.
@@ -1779,7 +1779,7 @@ What can we expect in the future? I mean, is this the, the strange goings-on in 
 All right, there is a good question.
 
 [02:12:23] Michael Lindemann:  
-There's a good question. Well, I think we touched on that earlier. There are, of course, many prophecies from the Bible as well as other scriptures around the world indicating this is a very special time. There may be events that occur over the next couple of years that have the that have the appearance of the fulfillment of prophecy.
+There's a good question. Well, I think we touched on that earlier. There are, of course, many prophecies from the Bible as well as other scriptures around the world indicating this is a very special time. There may be events that occur over the next couple of years that have the appearance of the fulfillment of prophecy.
 
 I believe we are going to gradually - we are, as I said earlier, coming of age in the cosmic neighborhood. We are learning that we are part of a very broad, very diverse neighborhood of cosmic intelligences. Many of these beings do not look like us. Some seem to look rather like us, but we're just getting to know the neighbors, and we, in fact, are the new kids on the block. It's going to be a very interesting time.
 

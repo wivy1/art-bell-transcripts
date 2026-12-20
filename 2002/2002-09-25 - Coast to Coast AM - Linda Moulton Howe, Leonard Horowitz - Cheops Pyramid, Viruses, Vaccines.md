@@ -4,7 +4,7 @@
 **Guests:** Linda Moulton Howe, Leonard Horowitz  
 **Topics:** Cheops Pyramid, Viruses, Vaccines  
 
-[00:00:57] Ross Mitchell:  
+[00:00:57] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:01:30] Art Bell:  
@@ -124,7 +124,7 @@ Well, they're saying they're talking about various strains that can cause variou
 [00:18:30] Art Bell:  
 To make such a sweeping statement about vaccinations, I can only presume they know something that we don't know yet.
 
-[00:20:09] Ross Mitchell:  
+[00:20:09] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:20:43] Art Bell:  
@@ -265,7 +265,7 @@ Well, you're making vast fortunes off of humanity's suffering. That's what I'm s
 [00:40:22] Art Bell:  
 All right, hold on, Doctor. We'll be right back. Doctor Leonard Horowitz is my guest. I'm Art Bell. This is Coast to Coast AM.
 
-[00:42:44] Ross Mitchell:  
+[00:42:44] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:43:19] Art Bell:  
@@ -715,7 +715,7 @@ Do you think that the vaccine issue and agenda is based on science? Would you sa
 [01:21:45] Art Bell:  
 I'll come back and say something in a moment about that. Do I think it's based on science? I don't know, but I certainly agree with that.
 
-[01:23:41] Ross Mitchell:  
+[01:23:41] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:24:16] Art Bell:  
@@ -964,7 +964,7 @@ I'm not going to say anything else beyond that, but Art, I'm glad you're back, a
 [01:41:32] Art Bell:  
 All right, thank you. And Doctor, hold on-we're at the bottom of the hour. I suspect, Doctor, he was very sound. I agreed with the great majority of that. My guest is Doctor Leonard G. Horowitz, kind of a controversial character. I'm Art Bell. This is Coast.
 
-[01:43:25] Ross Mitchell:  
+[01:43:25] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:44:01] Art Bell:  

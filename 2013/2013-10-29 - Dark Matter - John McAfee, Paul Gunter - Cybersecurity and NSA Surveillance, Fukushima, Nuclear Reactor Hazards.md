@@ -414,7 +414,7 @@ There you have it.
 [00:40:41] Art Bell:  
 Well, at least here, John, you remember you can say, "I want a lawyer." Right? Hold tight. We'll be right back. We've got one more segment to do. John McAfee is my guest. I'm sure you've seen a lot about John or read about him. Fascinating stuff. Fascinating guy. We'll be right back.
 
-[00:42:33] Ross Mitchell:  
+[00:42:33] Ross Mitchell (recording):  
 If you have a serious Dark Matter to share, be not in fear as you dial 855-REAL-UFO. That's 855-732-5836.
 
 [00:42:43] Art Bell:  
@@ -754,7 +754,7 @@ And, they still have these tanks leaking now.
 [01:34:37] Art Bell:  
 Paul, Paul, hold on. Hold on, we've got yeah. I know. Paul Gunter is my guest. We're talking about Fukushima.
 
-[01:36:41] Ross Mitchell:  
+[01:36:41] Ross Mitchell (recording):  
 Please motivate your container to turn to Dark Matter. No, it's not a trick. Just call 855-REAL-UFO. That's 855-732-5836.
 
 [01:36:51] Art Bell:  
@@ -876,7 +876,7 @@ No, we don't believe that Japan is capable. This should be an international effo
 [02:01:06] Art Bell:  
 All right, hold it, hold it right there. We'll come right back. We've got to take breaks every now and then. My guest is scaring me. Paul Gunter is his name, and we're talking about Fukushima. What a mess!
 
-[02:02:59] Ross Mitchell:  
+[02:02:59] Ross Mitchell (recording):  
 Let your thoughts take a quantum leap straight to the input sensor of Dark Matter's conscious minds by dialing 855-REAL-UFO. That's 855-732-5836.
 
 [02:03:07] Art Bell:  
@@ -1188,7 +1188,7 @@ Well, we've seen super. We've seen some supercell tornadoes now. I mean, one of 
 [02:35:31] Art Bell:  
 All right, Paul, hold tight, hold tight. We're going to do a break here. We'll come back and explore more of all of this, all things nuclear. Actually, not just Fukushima, though. It is the main focus of the night. I might add, of the year, maybe the century. From the high desert, the Great American Southwest. This is Dark Matter.
 
-[02:37:31] Ross Mitchell:  
+[02:37:31] Ross Mitchell (recording):  
 The Prime Directive disallows Dark Matter contact with emerging AM world lifeforms. However, as an extraterrestrial client, you are cleared to call 855-REAL-UFO. That's 855-732-5836.
 
 [02:37:44] Art Bell:  
@@ -1356,7 +1356,7 @@ There, I'd say that there already we have a problem with how stories are being f
 [02:54:11] Art Bell:  
 Right, hold tight, Paul. We're at a break point. Paul Gunter is my guest, and we're discussing Fukushima, and things nuclear. What a joy! And by the way, thank you, Joy. I'm Art Bell.
 
-[02:55:29] Ross Mitchell:  
+[02:55:29] Ross Mitchell (recording):  
 The Prime Directive disallows Dark Matter contact with emerging AM world lifeforms. However, as an extraterrestrial client, you are cleared to call 855-REAL-UFO. That's 855-732-5836.
 
 [02:56:27] Art Bell:  

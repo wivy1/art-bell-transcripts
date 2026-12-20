@@ -1187,7 +1187,7 @@ And if he were on the air, what
 We can talk about what's going on?
 
 [01:11:49] Art Bell:  
-Yeah, I know, but I mean, what would the line of questioning beyond what we think we know? The radar images, the story we got from Daryl up that all of this is going on as some sort of protective thing for the planet, or maybe not, maybe something else. I mean, where would we go beyond where we have gone?
+Yeah, I know, but I mean, what would the line of questioning beyond what we think we know? The radar images, the story we got from Daryl up in the mountain, the possibility that all of this is going on as some sort of protective thing for the planet, or maybe not, maybe something else. I mean, where would we go beyond where we have gone?
 
 [01:12:12] Peter Gersten:  
 Well, I guess you know Richard could supply some more technical data. He could give his opinion. He could draw inferences from the evidence. He has spoken to me about you know some of the things that he believes is going to be going on as early as what's today's date, the fourteenth, this week. So I don't know. It's your show. It's up to you. I just offered, made that suggestion.

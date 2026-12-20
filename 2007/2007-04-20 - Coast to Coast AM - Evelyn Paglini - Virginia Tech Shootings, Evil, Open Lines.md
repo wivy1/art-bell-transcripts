@@ -13,25 +13,28 @@ I'm fine. Thank you for having me.
 [00:16:02] Art Bell:  
 You're very welcome. I'm going to play now two audio clips, Evelyn, for the audience. The first is well a hit. I wouldn't jump up and down about it. Going on at the time you were on, we were already getting a lot of news on the pet food problem. But you had this to say. Listen here.
 
-[00:16:25] Evelyn Paglini:  
+[00:16:25] Evelyn Paglini (recording):  
 Go to the phones, Art. Can I make one more little statement?
 
-[00:16:29] Art Bell:  
+[00:16:29] Art Bell (recording):  
 Yes.
 
-[00:16:29] Evelyn Paglini:  
+[00:16:29] Evelyn Paglini (recording):  
 I know you have cats, and so do I. And I'm very worried because I feel that this recall is not over. I feel that it's going to spread and continue to spread, and so I really want to tell people out there that have pets, please be very, very careful, because I think this is not over with.
 
 [00:16:49] Art Bell:  
-Okay, that was one. And here comes the one that really set me off. And by the way, it was not only here. There was a part that they missed later, earlier or later in the show. I can't recall. But listen to this next prediction. Here we go. When I interviewed Father Malachi Martin in a long series of interviews, Evelyn, he said that in his area of responsibility in the New York City area, in the New York area, evil-and this was years ago-was up 800 percent in the year previous. You know,
+Okay, that was one. And here comes the one that really set me off. And by the way, it was not only here. There was a part that they missed later, earlier or later in the show. I can't recall. But listen to this next prediction. Here we go.
 
-[00:17:29] Evelyn Paglini:  
+[00:17:08] Art Bell (recording):  
+When I interviewed Father Malachi Martin in a long series of interviews, Evelyn, he said that in his area of responsibility in the New York City area, in the New York area, evil-and this was years ago-was up 800 percent in the year previous. You know,
+
+[00:17:29] Evelyn Paglini (recording):  
 Yeah.
 
-[00:17:29] Art Bell:  
+[00:17:29] Art Bell (recording):  
 Had just gone up 800 percent, and he felt that would continue to rise. And what you're saying is coming online. Without you're saying,
 
-[00:17:36] Evelyn Paglini:  
+[00:17:36] Evelyn Paglini (recording):  
 Yeah, now it's so prevalent, and it's coming from all facets and facets of life. You're seeing now people, parents that are killing children, children killing children. You're seeing catastrophes where people walk in and go into a Mormon school and just annihilate youngsters, innocence. This is going to escalate to beyond our wildest dreams. We are not going to be able to get our head around the kind of carnage that people are going to be doing to others.
 
 [00:18:10] Art Bell:  

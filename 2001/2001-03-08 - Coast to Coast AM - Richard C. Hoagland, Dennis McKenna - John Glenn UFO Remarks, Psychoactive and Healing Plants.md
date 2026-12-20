@@ -1189,7 +1189,7 @@ Sure.
 [02:06:52] Art Bell:  
 Are you? Okay. Good. Stay right there then. My guest is Dr. Dennis McKenna, the brother of the late Terence McKenna, who appeared on the show many, many times. And they're both obviously brilliant minds. I'm Art Bell, and this is Coast to Coast AM. Screaming through the night like a freight train. Glad to have you along as passenger. Sit down. Stick around.
 
-[02:08:41] Ross Mitchell:  
+[02:08:41] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. And the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:09:16] Art Bell:  

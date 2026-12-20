@@ -197,10 +197,10 @@ Okay. I wanted. I go ahead.
 I don't believe in lashing out and doing harm. I believe in protection.
 
 [00:16:40] Art Bell:  
-We're starting to get a little interference from something. I don't know what it is. Probably based on the nature of our conversation. But that is possible.
+We're starting to get a little interference from something. I don't know what it is. Probably based on the nature of our conversation.
 
 [00:16:48] Debbie Anderson:  
-Is
+That is quite possible.
 
 [00:16:49] Art Bell:  
 Oh, it's doing it.

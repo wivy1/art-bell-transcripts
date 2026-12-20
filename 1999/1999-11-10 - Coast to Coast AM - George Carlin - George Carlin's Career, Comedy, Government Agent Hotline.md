@@ -1218,11 +1218,8 @@ That's incredible. Well, that must. The only reason for that could be that you h
 [01:34:58] George Carlin:  
 Well, I, you know, the problem is when you scratch a cynic, you find a disappointed idealist underneath.
 
-[01:35:05] Art Bell:  
-And
-
 [01:35:05] George Carlin:  
-I will cop out to that. I'm sure there's some flame burning dimly in me that would like to see everything work, but it doesn't look like that is what is in the cards. If we had another maybe thousand or ten thousand years to evolve, and we got past this stuff of national borders with 168 countries or whatever it is, and two thousand or five thousand languages or whatever it is, and all of these rivalries, we could have a chance.
+And I will cop out to that. I'm sure there's some flame burning dimly in me that would like to see everything work, but it doesn't look like that is what is in the cards. If we had another maybe thousand or ten thousand years to evolve, and we got past this stuff of national borders with 168 countries or whatever it is, and two thousand or five thousand languages or whatever it is, and all of these rivalries, we could have a chance.
 
 [01:35:33] Art Bell:  
 Now you see, I had callers just before you came on who were talking about this. They're in great fear of it. They talk about the new world order. They're talking about UN troops coming in and taking over the U.S. and the world and all, all of that.
@@ -2466,11 +2463,8 @@ I used to be.
 [02:54:19] Art Bell:  
 Used to be. Yes.
 
-[02:54:21] Caller 14:  
-And.
-
-[02:54:22] Art Bell:  
-When I pick this up, and I do screen this line to be sure, you know, I have to do that. You said it's a secure line.
+[02:54:21] Art Bell:  
+And when I pick this up, and I do screen this line to be sure, you know, I have to do that. You said it's a secure line.
 
 [02:54:29] Caller 14:  
 Yeah.

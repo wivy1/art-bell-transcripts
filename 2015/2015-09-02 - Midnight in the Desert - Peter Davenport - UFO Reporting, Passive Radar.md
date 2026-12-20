@@ -328,7 +328,7 @@ Yeah, exactly, and set up a system of passive radar to see what we can detect.
 [00:45:32] Art Bell:  
 All right, all right. You're really onto it, buddy. Hold on, we're at a break. We'll be back. Think of it, folks. I think I know the answer of how to get this going. This is midnight in the desert. We'll be right back.
 
-[00:45:52] Ross Mitchell:  
+[00:45:52] Ross Mitchell (recording):  
 Coming to you at the speed of light in the darkness. This is Midnight in the Desert with Art Bell. Now here's Art.
 
 [00:46:22] Art Bell:  

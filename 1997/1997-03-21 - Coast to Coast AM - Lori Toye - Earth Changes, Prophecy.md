@@ -677,7 +677,13 @@ You're doing that process.
 Yes,
 
 [01:10:27] Art Bell:  
-Yes, but you're doing that. But I would say more people than not are not doing that, and so is it. So they're not aware of how to do it, right? But is it not possible, Lori, that by telling them what's about to occur, and I believe it is, that you put so much fear in them, and they then, as a group consciousness, and I'm sorry, there are more of them than there are of you.
+Yes, but you're doing that. But I would say more people than not are not doing that.
+
+[01:10:33] Lori Toye:  
+Because they're not aware of how to do it.
+
+[01:10:35] Art Bell:  
+Right, but is it not possible, Lori, that by telling them what's about to occur, and I believe it is, that you put so much fear in them, and they then, as a group consciousness, and I'm sorry, there are more of them than there are of you.
 
 [01:10:51] Lori Toye:  
 That is their choice. That is ultimately their choice of how they're going to deal with the information. I mean, if that were the case, then maybe we better not even turn on the news anymore.
@@ -824,7 +830,7 @@ Right now it it was literally our move to Arizona. That was a lot for us to take
 All right, Lori. But if your power goes out, your water stops, food production grinds to a halt, the stores would empty within days. What have you done?
 
 [01:24:38] Lori Toye:  
-Well, one thing that I do know is that I have a vast amount of knowledge of how to grow my own food. I've done that before in the past, and can't do that again. I do encourage people now, this preliminary stage, because I think we're still in the early warning system is going off right now, to think about where they would live, for instance, if they did live in a coastal community, and I think that that is something that no one can tell you where to go. I think that you have to know where to go. For instance, there are people who call into our office all the time. Are you know, and they say, well, you know, we really accept what you're doing. We accept the prophecies. We know the times the changes are coming, but our inner guidance is telling us that we must stay here. That our work is here for now. And you know, it's funny.
+Well, one thing that I do know is that I have a vast amount of knowledge of how to grow my own food. I've done that before in the past, and can do that again. I do encourage people now, this preliminary stage, because I think we're still in the early warning system is going off right now, to think about where they would live, for instance, if they did live in a coastal community, and I think that that is something that no one can tell you where to go. I think that you have to know where to go. For instance, there are people who call into our office all the time. Are you know, and they say, well, you know, we really accept what you're doing. We accept the prophecies. We know the times the changes are coming, but our inner guidance is telling us that we must stay here. That our work is here for now. And you know, it's funny.
 
 [01:25:29] Art Bell:  
 I was about to ask you about that. In other words, can you imagine a scenario somebody coming to you and saying, " Look, I live in L.A. I believe what you say is going to occur, and I'm staying. And I'm staying.

@@ -1324,7 +1324,7 @@ Oh, that's nonsense. That that's gonna not gonna affect the price well at all.
 [01:41:47] Art Bell:  
 Well, it may not. Doctor, hold on. Monica, hold on. It's the bottom of the hour. I'm Art Bell, and this is Coast to Coast AM.
 
-[01:42:52] Ross Mitchell:  
+[01:42:52] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:43:32] Art Bell:  
@@ -1993,7 +1993,7 @@ Carry on.
 [02:20:16] Art Bell:  
 All right, that's it, folks. We'll be right back. It's the bottom of the hour. I'm Art Bell.
 
-[02:21:30] Ross Mitchell:  
+[02:21:30] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:22:09] Art Bell:  
@@ -2212,7 +2212,7 @@ Well, I think that there would be all kinds of reactions, and they would run the
 [02:40:49] Art Bell:  
 Yes, indeed. [unclear: Doug], listen, you too. I'm sorry, we're out of time. Hold on, we'll be back and go to the phones after the break. I'm Art Bell. This is Coast to Coast AM. Stay right where you are. We're not done yet.
 
-[02:42:01] Ross Mitchell:  
+[02:42:01] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:42:37] Art Bell:  

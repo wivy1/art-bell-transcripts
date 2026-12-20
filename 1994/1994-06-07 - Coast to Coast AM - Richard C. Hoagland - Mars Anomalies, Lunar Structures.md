@@ -4154,7 +4154,7 @@ Oh yes, absolutely. I mean, you ought to have Bruce Cornett on from Lamont. He's
 All right. Well, this story is important enough, so when you get them the data that you feel would convince them,
 
 [03:18:25] Richard C. Hoagland:  
-They're going to get they're going to get their video the same as you're going to get.
+They're going to get their video the same as you're going to get.
 
 [03:18:28] Art Bell:  
 I understand, but theirs is a scientific look, mine is just a look, and so you get.

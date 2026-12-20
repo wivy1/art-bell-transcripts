@@ -132,11 +132,8 @@ Well, here's a few things that I don't understand. When we all get DSL or better
 [00:15:34] Michio Kaku:  
 It can go through the internet, and well, people will be able to access any form of media through their watch, through their glasses, through the wall screen in their house, and they'll be able to pick and choose what they want. And of course, on one hand, it means a democratic proliferation of channels. Instead of 500 channels, we'll have 5 billion channels. Every human will have a channel. You'll be able to bore millions of people with your baby pictures on the internet, and everyone will have their own channel in the future. But it also means, of course, you'll have big companies like AOL Time Warner,
 
-[00:16:08] Art Bell:  
-And
-
-[00:16:09] Michio Kaku:  
-They will have shows that are produced with high quality production values. And most people will watch the few shows produced by the big conglomerates. But everyone will have their own channel on the internet. Five billion channels in the future,
+[00:16:08] Michio Kaku:  
+And they will have shows that are produced with high quality production values. And most people will watch the few shows produced by the big conglomerates. But everyone will have their own channel on the internet. Five billion channels in the future,
 
 [00:16:23] Art Bell:  
 Just like everybody can have a web page now.
@@ -290,11 +287,8 @@ The internet is democratic; information flows through. And in the future, you'll
 [00:26:36] Art Bell:  
 Well, they tried.
 
-[00:26:37] Michio Kaku:  
-And
-
-[00:26:38] Art Bell:  
-For a while, the traffic from China got pretty sparse. But I mean, they're everywhere now. So that's right. They did not succeed.
+[00:26:37] Art Bell:  
+And for a while, the traffic from China got pretty sparse. But I mean, they're everywhere now. So that's right. They did not succeed.
 
 [00:26:43] Michio Kaku:  
 They did not succeed. And same thing in France, by the way. You know, my book hit hit hit Paris just a few months ago, and the French wanted to keep the internet out of France because there were too many English webpages around.
@@ -585,7 +579,7 @@ Now then the question is, what about real cyber sex that you know some scientist
 Complete experience that I'm talking about.
 
 [00:47:03] Michio Kaku:  
-Then we're going to have some problems. If you ever been to a virtual reality emporium, if ever put on those clunky gloves and those clunky glasses, you'll realize that we have decades to go before we can begin to simulate real human interactions? These gloves are simply gigantic mittens with very low resolution. These glasses basically show cartoons to you.
+Then we're going to have some problems. If you've ever been to a virtual reality emporium, if you ever put on those clunky gloves and those clunky glasses, you'll realize that we have decades to go before we can begin to simulate real human interactions? These gloves are simply gigantic mittens with very low resolution. These glasses basically show cartoons to you.
 
 [00:47:30] Michio Kaku:  
 And so the whole sense of touch, I think, is going to take many, many decades. We're talking mid-century before we come to the ability to begin to reproduce touch the way that we feel it. Okay, but remember that cyber, I mean, sex toys have been with us ever since humans left the forest. Okay. Oh, absolutely. That hasn't replaced human interaction because we are social animals. We're social animals. We've had sex toys for millions of years, and we still reproduce. We still fall in love. We still have children. We still search for mates.
@@ -1070,7 +1064,7 @@ Exactly. In other words, if you took, for example, all of the ice at the Arctic 
 That's right. In other words, if the ice shelves were to gradually break up and huge chunks the size of Delaware have already broken up, by the way, broken off the Antarctic, the immediate danger would not necessarily be sea level rise. The immediate danger would be a disruption of the ocean currents. And if these ocean currents are disrupted, that means warm water will not wind up where it should go, like to England, and a disruption of that belt of warm water to England could freeze large parts of Europe. And it's happened in the past, by the way. You know, 10,000 years ago, we now realize there was a very major shift in sea level rise about 10,000 years ago, and it happened within about just a few years. Just a few years, this gigantic rise in sea level took place.
 
 [01:20:37] Art Bell:  
-Well, they found these woolly mammoths, you know, with all the green things in their bellies undigested. Where the green things come from, and how could they have been so quickly frozen?
+Well, they found these woolly mammoths, you know, with all the green things in their bellies undigested. Where did the green things come from, and how could they have been so quickly frozen?
 
 [01:20:46] Michio Kaku:  
 In fact, you're going to see a lot of prehistoric men and women and mammoths thawing out because the ice cover is thawing out universally over the planet Earth. Every piece of ice on the planet Earth is gradually receding, and it's leaving behind frozen carcasses that have been frozen for thousands of years, and they've been stable for thousands of years, stable. And all of a sudden we see them, okay? And you're going to have more and more science specials on frozen humans and frozen mammoths that are discovered as the glaciers recede, which is a warning. The past is warning the present that we're monkeying with cosmic forces by heating up the temperature of the Earth.

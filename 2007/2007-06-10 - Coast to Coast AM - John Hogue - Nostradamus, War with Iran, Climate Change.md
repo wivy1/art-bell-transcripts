@@ -899,10 +899,10 @@ I hope he's wrong about the Hillary prediction.
 I
 
 [02:03:42] Caller 9 (Treetop):  
-Told you they'd win more. Well, vote
+Told you they'd win more. Well.
 
 [02:03:43] John Hogue:  
-For Greenberg for me.
+Vote for Greenberg for me.
 
 [02:03:46] Art Bell:  
 Anyway, go ahead.

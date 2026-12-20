@@ -37,7 +37,7 @@ Right, and so and that literally crashed the servers in Europe for Jane's Defenc
 [00:19:08] Art Bell:  
 All right. Well, in this case, that certainly would seem to be what they did. They caused the truth to suffer. Hold on, Stephen. Stephen Quayle is with me. It's the bottom of the hour. I'm Art Bell. It's just nice to be able to say that. Hi, I'm Art Bell. It's been a while. Oh, what a couple of weeks it's been, folks. Stay right where you are. We'll be right back.
 
-[00:19:57] Ross Mitchell:  
+[00:19:57] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:20:33] Art Bell:  
@@ -418,7 +418,7 @@ Well, it wasn't that clear-cut at the time. Puthoff was the designer, the major 
 [01:01:23] Art Bell:  
 All right, hold it right there, Ingo. Ingo Swann is my guest along with Paul Smith, and we're discussing remote viewing, with a man who would know most about it. I'm Art Bell.
 
-[01:02:19] Ross Mitchell:  
+[01:02:19] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:02:55] Art Bell:  
@@ -640,7 +640,7 @@ And so we did that, and that was successful. And
 [01:22:47] Art Bell:  
 And you were able to what, change it? I'll tell you what. Hold on, we're at the top of the hour. Both of you hold tight. We'll be right back. I'm Art Bell. That would be me. Ingo Swann and Paul Smith are here, and we'll be right back.
 
-[01:24:17] Ross Mitchell:  
+[01:24:17] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:24:51] Art Bell:  
@@ -835,7 +835,7 @@ Well, not exactly from this point of view. The first volume, Power One, is shows
 [01:43:17] Art Bell:  
 Gentlemen, I've got to pause right there. We'll be right back from the High Desert. I'm Art Bell. This is Coast to Coast AM.
 
-[01:44:44] Ross Mitchell:  
+[01:44:44] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222 and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:45:18] Art Bell:  
@@ -1198,7 +1198,7 @@ It's an old adage. It goes back some time that states very clearly that nothing,
 [02:25:15] Art Bell:  
 Ah ha ha! All right, hold on, gentlemen. We'll be right back for another segment, and we will get the phone lines very quickly. Fascinating stuff. I'm Art Bell. This is Coast-
 
-[02:26:42] Ross Mitchell:  
+[02:26:42] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:27:16] Art Bell:  

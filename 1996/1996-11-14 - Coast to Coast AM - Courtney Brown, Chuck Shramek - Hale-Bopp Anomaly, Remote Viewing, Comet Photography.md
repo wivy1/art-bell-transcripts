@@ -242,10 +242,10 @@ You're getting the biological warfare weapons of Saddam Hussein, or you're doing
 Yes.
 
 [00:39:28] Courtney Brown:  
-And then you go home and you talk to your spouse, who's been fighting traffic jams and picking the kids up from the daycare. How do you coordinate the two? It's too much of a disjuncture. There have been reports of family stress because things just can
+And then you go home and you talk to your spouse, who's been fighting traffic jams and picking the kids up from the daycare. How do you coordinate the two? It's too much of a disjuncture. There have been reports of family stress because things just weren't normal.
 
 [00:39:46] Art Bell:  
-Imagine that. I can imagine that. Plus, in the military, check me if I'm wrong here. They encountered these great spiritual things that the military, of course, wanted nothing to do with because they felt that it was diverting from. You know, the military is very focused. For them, there is a specific mission: find the canisters, do whatever. Well, no, that's that's the way they are, and so they disregarded these, didn't they? They they tried to get not
+I can imagine that. I can imagine that. Plus, in the military, check me if I'm wrong here. They encountered these great spiritual things that the military, of course, wanted nothing to do with because they felt that it was diverting from. You know, the military is very focused. For them, there is a specific mission: find the canisters, do whatever. Well, no, that's that's the way they are, and so they disregarded these, didn't they? They they tried to get not
 
 [00:40:15] Courtney Brown:  
 Necessarily. All right, I have to say that you can hear that from some people, but other people, other people in the military have told me that they have had tremendously profound experiences. Well,
@@ -878,10 +878,10 @@ Take care. That's Chuck Shramek in Houston, and so I'm not sure what to make of 
 I'm here, Art.
 
 [01:28:17] Art Bell:  
-All right. I felt I had to do that, Professor. This is
+All right. I felt I had to do that, Professor.
 
 [01:28:20] Courtney Brown:  
-Wonderful. In fact, I really liked Mr. Mr. Shramek. I thought he did a great job.
+I thought it was wonderful. In fact, I really liked Mr. Mr. Shramek. I thought he did a great job.
 
 [01:28:24] Art Bell:  
 Well, this is such rock you back in your seat information that I had to redo this. I just had to for my own sanity. Now,
@@ -1430,10 +1430,10 @@ Yeah, it's a it's a great question. I personally am interested in the answer mys
 Do that after the top of the hour break. You have given us so much information this morning. You you study social phenomena. You look at politics. That's part of what you do.
 
 [02:31:26] Courtney Brown:  
-That's my
+That's my specialty.
 
 [02:31:26] Art Bell:  
-Specialty, professor. It's your specialty, doctor. Are we ready for this? Now, I don't mean is Professor Brown ready for it.
+As a professor, it's your specialty. Doctor, are we ready for this? Now, I don't mean is Professor Brown ready for it.
 
 [02:31:35] Courtney Brown:  
 Right, right,

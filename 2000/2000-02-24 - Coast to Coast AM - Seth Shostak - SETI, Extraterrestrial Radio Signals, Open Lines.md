@@ -1432,11 +1432,8 @@ But I know what it takes to get funding.
 [01:41:38] Seth Shostak:  
 Yeah. Now I hear you. What you're saying about 10 meters and it sounds like the band's dead, but in fact, all that's happening is everybody sitting around. I have to say, my own experience isn't quite the same. You know, if I get invited to a party and it sounds like it's going to be pretty dull, you know, I might suggest to my wife, "Well, I'll go to the party, but I'm not going to talk to anyone."
 
-[01:41:59] Art Bell:  
-And
-
-[01:42:01] Seth Shostak:  
-How often is it that you go to a party like that and nobody talks because they've all made this kind of deal? So, you know, it may be the case, but remember, unlike, unlike in in, Jill just passed me a note here. Wait a minute, transmitting makes no sense unless you're prepared to do it forever. Well, that's that's another point, but we'll get on that in a moment. I just think that there are probably lots of good reasons why you might want to transmit that we haven't even thought of.
+[01:41:59] Seth Shostak:  
+And how often is it that you go to a party like that and nobody talks because they've all made this kind of deal? So, you know, it may be the case, but remember, unlike, unlike in in, Jill just passed me a note here. Wait a minute, transmitting makes no sense unless you're prepared to do it forever. Well, that's that's another point, but we'll get on that in a moment. I just think that there are probably lots of good reasons why you might want to transmit that we haven't even thought of.
 
 [01:42:31] Art Bell:  
 May I please ask your your partner's name again?
@@ -1795,11 +1792,8 @@ What happened?
 [02:04:51] Seth Shostak:  
 I got a lot of email.
 
-[02:04:53] Art Bell:  
-But
-
-[02:04:55] Seth Shostak:  
-I'll be happy to give it out again and see whether it works again. It was
+[02:04:53] Seth Shostak:  
+But I'll be happy to give it out again and see whether it works again. It was
 
 [02:04:58] Art Bell:  
 Oh, it'll work.

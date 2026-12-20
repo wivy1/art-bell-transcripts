@@ -1342,7 +1342,7 @@ That's Kevin Ryerson, folks. And the Age of Aquarius. Yep. Yes, it's on the way.
 [02:20:44] Ross Mitchell:  
 You're listening to the Art Bell Show. Art Bell Show on Hot Talk 105.1.
 
-[02:21:40] Ross Mitchell:  
+[02:21:40] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [02:22:23] Art Bell:  

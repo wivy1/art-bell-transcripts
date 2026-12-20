@@ -688,13 +688,10 @@ Really,
 And that means you have to be careful when you drop that pebble in the stream or in the lake. Remember the ripples that you let loose, and that takes a very strong sense of ethics. Just because you have a skill, as my teacher in fourth grade said, just because you have a pencil doesn't mean you should put it in your ear. Same thing with these skills. Just simply because you have the skill doesn't mean you should use it for purposes that I believe are moral, unethical, and downright dangerous.
 
 [00:58:15] Art Bell:  
-Too bad,
-
-[00:58:15] Caller 9:  
-Because
+Too bad.
 
 [00:58:16] Art Bell:  
-I was about to hire you.
+Because I was about to hire you.
 
 [00:58:18] Caller 9:  
 No,
@@ -1419,11 +1416,8 @@ If you could do that, sorry, if you could do that, what would you tell your twen
 [01:35:00] Caller 17 (Tom):  
 You know, I would say you know study harder. I would say quit goofing around with you know this stuff and that stuff. But you know, there's also
 
-[01:35:13] Art Bell:  
-I
-
 [01:35:13] Caller 17 (Tom):  
-Don't know. It's just like I just constantly wonder about it, you know. If I could sort of give myself the advice, and what would I give it? And then I, when I think of that art, I think, well, if I do that, and then I do alter myself in the past, will I be in Beijing now? You know, would I have done all the stuff I've done? Would I have had the family I've had? You know, so you know, it's a quandary to think about.
+I don't know. It's just like I just constantly wonder about it, you know. If I could sort of give myself the advice, and what would I give it? And then I, when I think of that art, I think, well, if I do that, and then I do alter myself in the past, will I be in Beijing now? You know, would I have done all the stuff I've done? Would I have had the family I've had? You know, so you know, it's a quandary to think about.
 
 [01:35:43] Art Bell:  
 All right. Well, listen, brother, I've got to go. We've got a break, and I've got to go. But Tom, call me again.
@@ -1689,11 +1683,8 @@ Oh, it is so much better.
 [01:47:32] Caller 21:  
 All right, so look, I made my list here. You ready? First, I wanted to thank you for coming back on the air. I'm the guy who called earlier and called you timeless art. I am just, I am excited to be able to talk to you after all these years. But thank you. Your popularity, I think, will probably overwhelm that opportunity pretty soon here. Are there rules to calling into your show, like once a week or month
 
-[01:47:55] Art Bell:  
-Or
-
-[01:47:56] Caller 21:  
-Something,
+[01:47:55] Caller 21:  
+Or something?
 
 [01:47:56] Art Bell:  
 Or? Well, right now it's once, no more than one call a day. And then of course no bad language. And on days like Friday night, Saturday morning, there is a two drink maximum. And

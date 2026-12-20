@@ -1098,11 +1098,8 @@ None whatsoever.
 [01:56:09] Stephan A. Schwartz:  
 None, whatever. In fact, there's several experiments that are that demonstrate this. Ingo Swann and Harold Sherman. Harold was a man who wrote a number of books about ESP back in the '30s and '40s, early '50s, was very well known at the time, and was quite a gifted remote viewer. And he and Ingo Swann became friendly, and they did an experiment that two experiments. I'll just talk about the Mercury one. Before the Mercury satellite, that we the probe that we sent up, like the name has gone out of my head for the moment, but before we sent it up to Mercury, they did a remote viewing, and they described Mercury as having a slight atmosphere and a magnetic field that was shaped like a pear. And it's been so many years I can't remember all the things. But they gave a whole sequence of specific testable information weeks before the little surveyor got to the planet and went around.
 
-[01:57:14] Art Bell:  
-And-
-
-[01:57:15] Stephan A. Schwartz:  
-It turned out they were just spot on. I mean, this is not we're not talking about weird stuff that can never be tested. This was stuff that they then got very clear, meticulous, standard, objective, instrumental feedback on.
+[01:57:14] Stephan A. Schwartz:  
+And it turned out they were just spot on. I mean, this is not we're not talking about weird stuff that can never be tested. This was stuff that they then got very clear, meticulous, standard, objective, instrumental feedback on.
 
 [01:57:29] Art Bell:  
 Well, I have over the years of interviewing so many remote viewers. I have certainly come to the point where I believe it's absolutely true. I just

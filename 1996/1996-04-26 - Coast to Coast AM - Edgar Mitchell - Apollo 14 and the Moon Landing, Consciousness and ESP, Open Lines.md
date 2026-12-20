@@ -789,7 +789,7 @@ And my question for Edgar would be about what happens in the debriefing process 
 You mean? You mean where they tell you what you can say and what you can't?
 
 [00:56:25] Caller 17 (Steve):  
-Yeah, exactly. I mean, it was always it was always mysterious, you know. They'd pick them up out of the ocean, and then they'd be gone for a while.
+Yeah, exactly. I mean, it was always mysterious, you know. They'd pick them up out of the ocean, and then they'd be gone for a while.
 
 [00:56:32] Art Bell:  
 Well, yes, I believe in the beginning they were doing quite a isolation period after after they came back.
@@ -1473,7 +1473,7 @@ Absolutely not. No, the secrets he was referring to was a little teaser for the 
 Of course, if you had classified information that you couldn't talk about, then you obviously couldn't talk about it, right?
 
 [01:41:38] Edgar Mitchell:  
-No, but yes, that is true. Except the fact I deny that that's the case. We were totally open program. We had nothing to hide. We were to tell the world what we found, and as far as as far as whatever we saw, we can talk about it.
+No, but yes, that is true. Except the fact I deny that that's the case. We were totally open program. We had nothing to hide. We were to tell the world what we found, and as far as whatever we saw, we can talk about it.
 
 [01:41:56] Art Bell:  
 All right, I don't shy away from things. Here's another fax. He says, "Don't ask this directly. You may not be able to broach the subject without causing some tension between you and your guest." Edgar Mitchell's company, this fax says, has been and is still funded by the CIA.
@@ -1541,7 +1541,7 @@ Not particularly.
 How did you decide to concoct that experiment?
 
 [01:45:21] Edgar Mitchell:  
-Well, as I tell in my book, that's coming out. I had been in discussion with some other, with some medical people, as a matter of fact, who were very good scientists and who were frustrated with the establishment's lack of interest in these human capabilities. And it seemed like too good an, too good an opportunity to pass up, because no one had ever been able to conduct an experiment over those distances. Now it's a simple experiment. It didn't show a lot because one set of experiments is never enough, but it was indicative. And the only problem with it, only problem was that it got broken to the press before we were ready to, and before we had had chance to analyze the results and do it in a thoroughly scientific, proper way.
+Well, as I tell in my book, that's coming out. I had been in discussion with some other, with some medical people, as a matter of fact, who were very good scientists and who were frustrated with the establishment's lack of interest in these human capabilities. And it seemed like too good an opportunity to pass up, because no one had ever been able to conduct an experiment over those distances. Now it's a simple experiment. It didn't show a lot because one set of experiments is never enough, but it was indicative. And the only problem with it, only problem was that it got broken to the press before we were ready to, and before we had had chance to analyze the results and do it in a thoroughly scientific, proper way.
 
 [01:46:14] Art Bell:  
 Care to say how it got out?
@@ -1670,7 +1670,7 @@ Well, surely many are, and I get-I would be certain you would be, and I would be
 I think that's probably true, but not nearly like it was 25 years ago. A recent study done by my own institute demonstrates that has broken the demographics down into three different groups called the traditionalists, the moderns, and the postmoderns. And the postmoderns, another name for them, is called cultural creatives, which is the group like you and I are that are looking for new answers, looking for where the future is, not afraid of these ideas. That group has changed from two percent to twenty-four percent in the last twenty years, and is in equal in size in the United States. We're talking about U.S. demographics, equal in size to the traditionalists and the moderns. Or the moderns would be your corporate people, your materialist scientists, the yuppie group, and so forth. And the cultural creatives would be the greens, the environmentally sensitive people looking to the future. All those groups are now roughly the same size, with the cultural creatives increasing and the others decreasing.
 
 [02:04:34] Art Bell:  
-All right, look, you've got a book, and I want to I want to plug it for you. It's called The Way of the Explorer. Can you give us? I'll tell everybody how to get the book and stuff in a moment. But can you give us an idea of what The Way of the Explorer tells us?
+All right, look, you've got a book, and I want to plug it for you. It's called The Way of the Explorer. Can you give us? I'll tell everybody how to get the book and stuff in a moment. But can you give us an idea of what The Way of the Explorer tells us?
 
 [02:04:48] Edgar Mitchell:  
 We I talk a bit about the space experience, of course, how I got into all of that. And but most of the book and these the story of looking at the universe and being awestruck by what I was experiencing. But most of it is the research of the last twenty five years, going into these various topics of mystical experience, of parapsychological experience, studying consciousness. How does it relate to our psychology, to our religion, to our mystical experience, to our science, and giving my thoughts on it and my work of the last twenty some years. and coming to a new model called the dyadic model of how it relates, how what all what does all this mean to us, and where does it seem to be taking us in the future? And I touch upon the UFO experience a bit, the the notion that intelligent life is probably throughout the universe, and the real question is, have we found each other yet? All of these items are touched upon, some of them in significant detail, and it's kind of the result of my last twenty some years of research. It's hung upon a autobiographical story, and the people that have read it say, “Hey, that's a pretty interesting tale you got there, man.”
@@ -1793,7 +1793,7 @@ Oh, it's Robert Watts as a producer.
 Oh.
 
 [02:11:58] Edgar Mitchell:  
-One of the producers, he does a marvelous job. He also did the Indiana Jones series and Star Wars trilogy. He was involved with all of that, so he's a marvelous producer that helped to do some of our work. And we're trying to do some of this, some of this work around what's coming out of this this new approach to to science and to mystical approaches.
+One of the producers, he does a marvelous job. He also did the Indiana Jones series and Star Wars trilogy. He was involved with all of that, so he's a marvelous producer that helped to do some of our work. And we're trying to do some of this work around what's coming out of this this new approach to to science and to mystical approaches.
 
 [02:12:20] Art Bell:  
 Well, there there is certainly a lot suddenly happening. Your statements, those that are going to be interestingly made May seventh, which is the date your book is coming out, I know by by Gordon Cooper, on Paranormal Borderline, apparently some incredible statements coming. I don't have a full text, but the people that do have told me they're amazing statements, and a lot of people would say the things you have said, that Gordon Cooper will say, and others, are all leading up to something. That it's a slow sort of preparation. That's the way people feel, and that motion pictures are adding to that. You know, Independence Day coming up, the big movie, the whole thing. That all of this is leading to a sort of crescendo of information when there'll be some big revelation. Do you think that may be?
@@ -1832,10 +1832,10 @@ Well, I think we're probably doing a lot of the right things right now. But in d
 Does that overview, seeing the Earth that way, cause you to become an environmentalist.
 
 [02:18:59] Edgar Mitchell:  
-It certainly causes you to become far to ask questions in a different way, and most of the people who have been in space, I would say, are now, if not ardent environmentalists, certainly very sensitive to the environmental issues. It's very obvious from the space from the space overview.
+It certainly causes you to become far to ask questions in a different way, and most of the people who have been in space, I would say, are now, if not ardent environmentalists, certainly very sensitive to the environmental issues. It's very obvious from the space overview.
 
 [02:19:17] Art Bell:  
-A lot of people have asked this, and I've always wanted to. A lot of people, doctor, who went to space, went to the moon, or even in the early Mercury program, have had terribly troubling lives: broken marriages, drug or alcohol problems, just generally have had trouble. But I would guess, and this is just my guess, that that's true of a lot of test pilots too. People who live on the edge, one way or the other, is that the is that the answer?
+A lot of people have asked this, and I've always wanted to. A lot of people, doctor, who went to space, went to the moon, or even in the early Mercury program, have had terribly troubling lives: broken marriages, drug or alcohol problems, just generally have had trouble. But I would guess, and this is just my guess, that that's true of a lot of test pilots too. People who live on the edge, one way or the other, is that the answer?
 
 [02:19:44] Edgar Mitchell:  
 That's largely true. I think the the NASA program itself, in the early days, we had very high family problems just because of the intensity, the dedication. This idea of going to the moon back in the '60s was so exciting, and people were so dedicated that the men and women, mostly men in those days, focused on their jobs, and families came second. And that's just not the way you keep a family together. And as a result, we had our casualties. And I think the timbre of the times, as we see in American society in general these times, that we're undergoing a transition, and it has been very difficult on the families themselves. But it's just a part of the times, I believe, and the intensity of this very marvelous program we were a part of.
@@ -2034,7 +2034,7 @@ Good, doctor. Hold on. His writing is entitled "The Way of the Explorer," and he
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [02:37:28] Art Bell:  
-Here again, I am. My guest is Apollo fourteen astronaut Dr. Edgar Mitchell. He'll be right back.  Neil Armstrong at the White House, July twentieth, nineteen ninety four. There are great, quote, “There are great ideas, undiscovered breakthroughs available to those who can remove one of truth's protective layers. There are places to go beyond belief.” That, Doctor was what Neil Armstrong said, and that part of the that part of the line, to those who can remove one of truth's protective layers, seems awfully suggestive.
+Here again, I am. My guest is Apollo fourteen astronaut Dr. Edgar Mitchell. He'll be right back.  Neil Armstrong at the White House, July twentieth, nineteen ninety four. There are great, quote, “There are great ideas, undiscovered breakthroughs available to those who can remove one of truth's protective layers. There are places to go beyond belief.” That, Doctor was what Neil Armstrong said, and that part of the line, to those who can remove one of truth's protective layers, seems awfully suggestive.
 
 [02:40:27] Edgar Mitchell:  
 Yeah, we do have a way. The way we organize information in our mind brain, we have a way of protecting ourselves from shocking ideas, and if we want to be ultra ultra cautious, We just let shocking new ideas kind of float over our heads and we don't buy into them.

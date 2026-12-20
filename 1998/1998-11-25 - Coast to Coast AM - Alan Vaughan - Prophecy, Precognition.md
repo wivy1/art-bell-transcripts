@@ -2026,13 +2026,7 @@ Hi, Catherine.
 Okay, well, I've got a quick question for you. I was wondering if you had any theories on, well, like, you know, when you have the little synchronicities in your life, like, well, I just moved to Los Angeles, but a while ago I was living in Wisconsin, and I used to belong to the PETA, the People for the Ethical Treatment of Animals, and I had been hoping that I would get some information in the mail from them. And the same day that I had been asking my mother about it, I got some stuff in the mail. And you know how you can just sort of make things like that happen. You know what I mean?
 
 [02:40:27] Alan Vaughan:  
-Yeah. Well,
-
-[02:40:28] Caller 10 (Catherine):  
-Like the like. You know, how you have.
-
-[02:40:31] Alan Vaughan:  
-I think synchronicity provides signposts of life.
+Yeah, well, I think synchronicity provides signposts of life.
 
 [02:40:35] Caller 10 (Catherine):  
 Right.

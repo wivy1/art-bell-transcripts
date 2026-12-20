@@ -94,7 +94,7 @@ Fifty dollars a week?
 Yeah. I do so much around here.
 
 [00:24:25] Art Bell (recording):  
-Oh, what do you what do you presently get?
+Oh, what do you presently get?
 
 [00:24:28] Caller 2 (recording):  
 Five dollars.
@@ -340,7 +340,7 @@ I thought it was kind of funny.
 You thought it was funny, yeah.
 
 [00:36:05] Caller 5 (Eric):  
-Well, that lady on that lady on Friday, that last caller that was talking about past lives.
+Well, that lady on Friday, that last caller that was talking about past lives.
 
 [00:36:11] Art Bell:  
 Yes.
@@ -775,7 +775,7 @@ Absolutely fascinating stuff. We're talking about spontaneous. Actually, no, we'
 All right.
 
 [01:06:12] Art Bell:  
-Once again, back to our caller, and caller, you said that you said that a voice then said to you, "Do you want essentially? Do you want to proceed? Is that correct?"
+Once again, back to our caller, and caller, you said that a voice then said to you, "Do you want essentially? Do you want to proceed? Is that correct?"
 
 [01:06:26] Caller 8 (Kelly):  
 Yes. Well, first, I'd like to clarify. I've never done drugs, and I don't drink alcohol.
@@ -2289,7 +2289,7 @@ Dollars a week?
 Yeah. I do so much around here.
 
 [02:24:25] Art Bell (recording):  
-Oh, what do you what do you presently get?
+Oh, what do you presently get?
 
 [02:24:27] Caller 2 (recording):  
 Five dollars.
@@ -2994,7 +2994,7 @@ If
 I sir,
 
 [03:05:48] Art Bell:  
-Let me interrupt you and ask you what was your what was your job description in all of this? What were you doing?
+Let me interrupt you and ask you what was your job description in all of this? What were you doing?
 
 [03:05:56] Caller 31 (Mark):  
 My my job description was operate various equipment, mainly computer equipment that stored the information. I was I was trained mainly for the recognition side, and then on the rigging, I did operation of the mechanical side, mechanical arms, and devices that would be manual rigging for inflation recovery that type.

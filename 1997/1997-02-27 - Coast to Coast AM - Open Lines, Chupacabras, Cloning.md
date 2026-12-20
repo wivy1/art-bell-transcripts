@@ -2317,7 +2317,7 @@ It's going to be some pretty wild weather, huh?
 Yes, it's very very cold.
 
 [02:14:38] Art Bell:  
-I've got you. Yeah, I've been up on Haleakalā. It's really a secret. All right, well listen, great hearing from you. Thank you for making my night. Okay. See you later. Now if I were a dictator, what do you think I would have done with all those callers who were anyone's paying attention to what I was trying to do, huh? Shredded. That's what with prejudice.
+I've got you. Yeah, I've been up on Haleakalā. It's really a secret. All right, well listen, great hearing from you. Thank you for making my night. Okay. See you later. Now if I were a dictator, what do you think I would have done with all those callers who weren't even paying attention to what I was trying to do, huh? Shredded. That's what with prejudice.
 
 [02:15:32] Ross Mitchell (recording):  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll-free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.

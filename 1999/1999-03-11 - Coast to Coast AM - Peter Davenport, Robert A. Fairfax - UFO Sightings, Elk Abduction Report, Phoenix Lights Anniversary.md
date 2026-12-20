@@ -21,7 +21,7 @@ Just as Columbo would say, just one little more thing. This goes back again to s
 
 So we've kind of stumbled into something here, with so many stories, with what we heard last night, with what I've been getting by fax and email, and I only gave you a small portion of what I received. They came pouring in. How many more parents out there have asked their children similar questions, getting answers that sent chills right down their spine? Because obviously it wasn't coming from their little one, but from some big one who was alive before. You never look at little Johnny the same way again, huh? I'm Art Bell, and this is Coast to Coast AM.
 
-[00:20:02] Ross Mitchell:  
+[00:20:02] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the Wild Card line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A., then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [00:21:05] Art Bell:  

@@ -106,11 +106,8 @@ I recall.
 [00:08:53] Richard C. Hoagland:  
 We would send unmanned spacecraft in the Mariner series to Mars, and I remember vividly one experience late afternoon in La Cañada, which is a little town next to JPL, next to Pasadena. We were-I had just come off the off the Apollo Eleven beat down at Rockwell, where a whole bunch of us had spent an extraordinary experience covering Neil Armstrong and Buzz Aldrin's first landing on the moon.
 
-[00:09:18] Art Bell:  
-And
-
 [00:09:18] Richard C. Hoagland:  
-Then we packed up our stuff and we moved north to the foot of the San Gabriel Mountains to hang out, waiting for the flybys of two little unmanned spacecraft, Mariner Six and Mariner Seven, that were going to fly by Mars about a week later. We're having lunch, you know, hanging out with you know the in crowd, you know, because we all talked to each other and we went to parties and we you know drank too much booze and we we basically had a lot of fun and we also got the job done. So we're hanging out at this little place, this little bar down the street from JPL. And one of the public affairs guys that we were, you know, there with, his beeper went off.
+And then we packed up our stuff and we moved north to the foot of the San Gabriel Mountains to hang out, waiting for the flybys of two little unmanned spacecraft, Mariner Six and Mariner Seven, that were going to fly by Mars about a week later. We're having lunch, you know, hanging out with you know the in crowd, you know, because we all talked to each other and we went to parties and we you know drank too much booze and we we basically had a lot of fun and we also got the job done. So we're hanging out at this little place, this little bar down the street from JPL. And one of the public affairs guys that we were, you know, there with, his beeper went off.
 
 [00:09:55] Richard C. Hoagland:  
 So in those days, you know, you had to literally-it wasn't alphanumeric. It just went beep beep, and you had to go to find a phone.
@@ -426,11 +423,8 @@ All the meteorite, yes. Right. Life.
 [00:40:03] Richard C. Hoagland:  
 And look at what did not happen around the gold card. What I found remarkable was that that pre-dawn morning, when there even just rumors that that these guys at NASA Johnson had submitted a paper to Science magazine. I got calls from Fox. I got calls from CNN. I got calls from the BBC, and I wound up being a very busy boy that day, including NBC until like like midnight, and I was on with the players, the creme de la creme. I was on Richard Berendzen. I was on with one of the co-discoverers of the rock. You know, I was on on Talkback Live. I mean, I was on for that twelve-hour period, non-stop, in equal footing with the rest of the discussion.
 
-[00:40:51] Art Bell:  
-And
-
-[00:40:52] Richard C. Hoagland:  
-What I found extraordinary was how limited and narrowly held the discussion was in terms of what it might mean if there was life in a rock that had come from Mars. You follow?
+[00:40:51] Richard C. Hoagland:  
+And what I found extraordinary was how limited and narrowly held the discussion was in terms of what it might mean if there was life in a rock that had come from Mars. You follow?
 
 [00:41:09] Art Bell:  
 I do. Why don't you roll over some of it, though? In other words, they discovered. They said, microbial life.
@@ -546,11 +540,8 @@ No, we're still here, and we're we are winning in a weird way. Art and everybody
 [00:51:28] Art Bell:  
 Why send?
 
-[00:51:30] Richard C. Hoagland:  
-Why
-
 [00:51:30] Art Bell:  
-Send people home? Were there really two guys programming stuff to one of the Mars spacecraft who had nothing to do with NASA?
+Why send people home? Were there really two guys programming stuff to one of the Mars spacecraft who had nothing to do with NASA?
 
 [00:51:40] Richard C. Hoagland:  
 See, what I would like is for the honest folks who are listening, and we know Art that the honest people in NASA who would not be caught dead appearing with me anywhere, do listen. I know

@@ -241,7 +241,7 @@ Right through the middle of Flagstaff.
 [00:41:47] Art Bell:  
 Yeah, yeah. Sir, you're exactly right. Thank you. I mean, I did the old Route 66 same way I went, and you know, I did that, and I was young. It was so easy. And now here I am. Look at me, a luxurious coach where you're going to lie on a couch while your wife drives, and you can't make it past the border of New Mexico. Oh my! Usually. Coming up, Nick Cook from Jane's Defence Weekly, as a guy who may tell us a few secrets if you'll stay right where you are. I'm Art Bell.
 
-[00:42:28] Ross Mitchell:  
+[00:42:28] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:44:32] Art Bell:  
@@ -418,7 +418,7 @@ And they described the people. Multiple witnesses described craft very similar t
 [01:02:38] Art Bell:  
 All right, hold tight. We're at the bottom of the hour. Nick Cook from Jane's Defence Weekly is my guest. I'm Art Bell, and this is Coast to Coast AM, roaring through the nighttime like a freight train.
 
-[01:03:37] Ross Mitchell:  
+[01:03:37] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:05:02] Art Bell:  
@@ -748,7 +748,7 @@ Well, I happen to believe that would be the case if there were one big golden nu
 [01:43:56] Art Bell:  
 All right, all right, all right. Hold it right there, Nick. We'll be right back. Nick Cook, Jane's Defence Weekly is with us. I'm Art Bell, and if you listen carefully, particularly between the lines, that line that Nick walks, you're liable to hear all kinds of things in the middle of the night. I'm Art Bell.
 
-[01:44:34] Ross Mitchell:  
+[01:44:34] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:46:16] Art Bell:  
@@ -910,7 +910,7 @@ Absolutely, but you know, bear in mind that biological weapons were developed du
 [02:04:45] Art Bell:  
 Oh, that's right. Oh, you're exactly right. The balance of terror it worked so well for so long, but you know, how can you have a balance when you have an insane person from our perspective, like Osama bin Laden and company? You can't, Nick. Hold on, we're at the top of the hour. Be right back.
 
-[02:06:51] Ross Mitchell:  
+[02:06:51] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:07:26] Art Bell:  

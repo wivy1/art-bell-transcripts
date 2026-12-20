@@ -956,7 +956,7 @@ Will release an energy equivalent to 100,000 megatons.
 [00:56:09] Art Bell:  
 100,000 megatons. All right, hold on, Roy. We're at the bottom of the hour and approaching twelve o'clock in more ways than one. Whoo! I'll tell you that'd be one big bang. A gong.
 
-[00:57:20] Ross Mitchell:  
+[00:57:20] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:57:57] Art Bell:  
@@ -1190,7 +1190,7 @@ Yeah, well, an object penetrating the atmosphere would leave a long trail. That 
 [01:16:03] Art Bell:  
 Oh, of course, I know all about that one. Yeah, man. As a matter of fact, we saw satellite photographs showing its trail as it went apparently across the snow in Greenland. I remember seeing that photograph. Listen, we're at the top of the hour. We'll pick up on that when we come back. My guest, Roy A. Tucker, is an expert on near-Earth objects, asteroids, those dark, silent, big rocks that cross our path. Some we know about. Most we don't have the slightest idea about. Some we find out after they passed. And then, of course, there is the obvious. I'm Art Bell, and this is Coast to Coast AM.
 
-[01:17:31] Ross Mitchell:  
+[01:17:31] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:18:07] Art Bell:  
@@ -1436,7 +1436,7 @@ Yeah. The bottom line is, yeah.
 [01:35:09] Art Bell:  
 All right, Roy. Hold on. We're at the bottom of the hour. We're going to break here. We're talking about near-Earth asteroids, some very near, and in a moment we're going to touch on the sun because that's another thing Roy talks about. Don't touch that dial.
 
-[01:36:27] Ross Mitchell:  
+[01:36:27] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:37:02] Art Bell:  
@@ -1688,7 +1688,7 @@ No, the moon is a very massive object. It would have to be an extraordinary impa
 [01:56:14] Art Bell:  
 If that were to occur. I do understand. All right, stay right there. Yes, the release of energy, of something nearly as large as the moon hitting the moon. You don't want to be in that room. We'll be right back.
 
-[01:57:18] Ross Mitchell:  
+[01:57:18] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:57:53] Art Bell:  
@@ -2594,7 +2594,7 @@ We're at another break point. We'll be right back.
 [02:56:19] Art Bell:  
 Remember, Roy said it. Do you feel lucky today?
 
-[02:56:27] Ross Mitchell:  
+[02:56:27] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:57:03] Art Bell:  

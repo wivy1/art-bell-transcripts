@@ -1191,7 +1191,7 @@ The new 411 system will allow U.S. West customers in Washington State to get pho
 [01:16:33] Eric Kirschner:  
 That's reporter George Lynn in Tacoma. In the KOMO 24-hour traffic network report. State Patrol says the road should be wide open this morning. In the exclusive KOMO Weather Center forecast, partly cloudy skies, low about 38 degrees. Clouds and 43 in downtown Seattle. At KOMO News Talk 1000.
 
-[01:20:00] Ross Mitchell:  
+[01:20:00] Ross Mitchell (recording):  
 Talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [01:20:53] Art Bell:  
@@ -1647,7 +1647,7 @@ Back with traffic and weather after this on KOMO News Talk 1000. In the KOMO 24-
 [01:50:45] Unknown Speaker 1:  
 He's intriguing. He's captivating. And he can stay up really late. It's Coast to Coast with Art Bell on KOMO News Talk 1000.
 
-[01:51:22] Ross Mitchell:  
+[01:51:22] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico. Call Art at 1-800-618-8255, or call Art on the Wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [01:52:02] Art Bell:  

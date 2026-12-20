@@ -3862,7 +3862,7 @@ It is.
 Well, can I give you one, even though it's over?
 
 [02:28:53] Art Bell:  
-Oh, sure. It won't be an official prediction.
+Oh, sure. It will be an official prediction.
 
 [02:28:56] Caller 47 (David):  
 Okay. Oh, by the way, I'm David, Portland, Oregon.

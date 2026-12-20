@@ -725,11 +725,8 @@ Okay, I sent one to Lisa. I believe Lisa has a copy.
 [00:56:43] Art Bell:  
 Right. It just didn't make it to me in time. That's all right. We're on radio anyway, so what we've got to try to do is describe. You know, if somebody lost their security clearance over this, and you've got it in a book, then it's public knowledge, right?
 
-[00:56:58] Robert Collins:  
-At
-
 [00:56:58] Art Bell:  
-This at this point.
+At this point.
 
 [00:57:00] Robert Collins:  
 We've got enough. If we get enough of it, that we were given permission, we could prove the case there in a couple days. That's how confident we are.

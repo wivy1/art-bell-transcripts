@@ -764,11 +764,8 @@ I have the pictures. They weren't put. Did you get a copy of the book, by the wa
 [01:06:47] Art Bell:  
 I got a copy of the book, but I got the trade version.
 
-[01:06:52] Ellen Crystall:  
-And
-
-[01:06:53] Art Bell:  
-I've got a feeling that it doesn't have all of the photographs in it. Now it's got.
+[01:06:52] Art Bell:  
+And I've got a feeling that it doesn't have all of the photographs in it. Now it's got.
 
 [01:06:57] Ellen Crystall:  
 You got the little paperback.

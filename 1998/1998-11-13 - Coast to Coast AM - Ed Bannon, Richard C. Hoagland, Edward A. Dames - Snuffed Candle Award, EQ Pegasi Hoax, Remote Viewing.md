@@ -929,7 +929,7 @@ We finally have it down within a date that we're comfortable with. That we're co
 More and more scientists now, Ed, are suggesting that the dinosaurs received their own very special kill shot. I have talked to a number of credentialed PhD types lately who have said that kill shots of the kind you describe, they believe, instead of the Big Bang theory, are responsible for the creation-destruction cycle that mainstream science is now beginning to embrace. So what you're suggesting is now believed by many.
 
 [01:08:59] Edward A. Dames:  
-We consider how short a generation of man is, it's interesting to be alive at this point in time to actually bear witness to these kinds of things that- there's the horror and all of the other attendant human emotions. But nevertheless, it happens to be a very unique synchronistic time to be alive.
+Well, it's interesting to be alive. When we consider how short a generation of man is, it's interesting to be alive at this point in time to actually bear witness to these kinds of things that- there's the horror and all of the other attendant human emotions. But nevertheless, it happens to be a very unique synchronistic time to be alive.
 
 [01:09:30] Art Bell:  
 I think it is that.

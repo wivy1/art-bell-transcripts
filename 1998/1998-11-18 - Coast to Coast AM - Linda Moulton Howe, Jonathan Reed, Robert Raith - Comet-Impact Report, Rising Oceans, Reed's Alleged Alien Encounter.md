@@ -1747,7 +1747,7 @@ Good morning, KOMO News. Time 1:29. I'm Eric Heintz with a look at this hour's t
 [02:25:51] Unknown Speaker 3 (recording):  
 With the growing concern about the year 2000 computer crisis and its direct threat to our food supplies, more and more Americans have begun to buy large amounts of emergency food stocks. Frankly, there's beginning to be a run on emergency food supplies. Many dehydrated food companies are back ordered six to eight months. This is not so with PermaPak, the leader in emergency food preparedness for over 45 years. We have food in stock right now for you and your family. Call 1-800-664-4808. That's 1-800-664-4808, and arrange for your food allocation. Very soon, reserves may not be available, or the already high demands upon the emergency food industry may cause prices to skyrocket. Call 1-800-664-4808. That's PermaPak at 800-664-4808, or visit their website at `wellprepared.com`. That's `wellprepared.com`.
 
-[02:28:29] Ross Mitchell:  
+[02:28:29] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. If you're a first time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico. Call Art at 1-800-618-8255 or call Art on the Wildcard Line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [02:29:12] Art Bell:  

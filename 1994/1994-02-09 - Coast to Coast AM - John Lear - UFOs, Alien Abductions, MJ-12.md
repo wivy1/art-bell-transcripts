@@ -440,7 +440,7 @@ No. He somebody was going to try and wake him up at one o'clock, but he sleeps p
 Well, maybe sometime during the night he'll wake up and call. At any rate, he's been on here before and has told us exactly what he did. The next interesting aspect of the story, when people like yourself and others set out to verify Bob's story, a number of rather interesting things occurred, didn't they?
 
 [00:45:18] John Lear:  
-Yeah. When people are brought into a very secret program like that, the first thing the government wants to do is protect themselves. That if should these people ever want to talk and go public with this information, they want to they want to be sure that this person will not be credible.
+Yeah. When people are brought into a very secret program like that, the first thing the government wants to do is protect themselves. That if should these people ever want to talk and go public with this information, they want to be sure that this person will not be credible.
 
 In other words, the first thing they do is wipe out all the records, wipe out their schooling, which they did with Bob. There's no trace that he ever went to MIT. No trace that he went to Caltech, but in their ingenious way of spreading disinformation, they left his attendance record at Northridge College, which would seem that yes, he did take a couple of electrical engineering courses, but certainly not what he claimed to be.
 
@@ -714,7 +714,7 @@ Right. Thank you.
 All right. Thank you very much for the call. Good morning. Line one, you're on the air in Las Vegas with John Lear. Good morning.
 
 [01:09:03] Caller 4:  
-Yes. Two quick questions. The first being arguments against these visitors would be that we have a press that uncovered Watergate, uncovered a lot of a lot of things that were done under under cover. And I'd like to know that, given all the years that this has been going on, why hasn't the press been able to uncover it?
+Yes. Two quick questions. The first being arguments against these visitors would be that we have a press that uncovered Watergate, uncovered a lot of things that were done under under cover. And I'd like to know that, given all the years that this has been going on, why hasn't the press been able to uncover it?
 
 That's a and b. How is it possible that given the even if these crafts were able to fly at the speed of light, given the vast amount of space between the stars and the hundreds of years that it would take to get to the planet Earth.
 
@@ -1113,7 +1113,7 @@ People like you to get in touch with people like, say, the Dalai Lama, and talk 
 Well, all right.
 
 [01:31:00] Caller 10:  
-People that are people that are realized or or that have studied mystical or metaphysical stuff that are you know that are in that genre.
+People that are realized or or that have studied mystical or metaphysical stuff that are you know that are in that genre.
 
 [01:31:10] Art Bell:  
 All right, thank thank you, John. You don't seem inclined to really be pursuing this much more. In other words, my assessment of you psychologically is that you have reached some kind of inner conclusion. And stop me if I'm wrong. And you're kind of settled about it now. Is that right?
@@ -2313,7 +2313,7 @@ He said they had special editions of films that were very subliminal, and they w
 and they would program these people up to a point where they would either give them a hypnotic experience, or they would actually, and I thought this kind of amusing, but he said they actually hired dwarfs and would dress them up and have a whole theater set up to be like a ship and give these people a physical experience, so that even if they took them out and they got out to a psychiatrist or a hypnotist who was not even believing in this, when he would put them under, that he would get the reading back from them that they actually believed what they went under.
 
 [02:16:31] Art Bell:  
-What all right, kind of a kind of a Mission: Impossible sort of setup.
+What all right, kind of a Mission: Impossible sort of setup.
 
 [02:16:34] John Lear:  
 Yeah, that's true, and it's been detailed by Martin Cannon, the government abductions, and yeah, they do pretend they're aliens.

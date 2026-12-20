@@ -482,7 +482,7 @@ Yes. They started the fair yesterday the capital is Plymouth, they have to move 
 Hot, yes.
 
 [01:08:08] Caller 8:  
-Yes. So I my theory is that if it rain, if it rain like we have tree, tree storm right now in the in the waters, I think if enough rain come, it cool it down and the volcano won't erupt again.
+Yes. So I my theory is that if it rain like we have tree, tree storm right now in the in the waters, I think if enough rain come, it cool it down and the volcano won't erupt again.
 
 [01:08:25] Art Bell:  
 All right, thank you very, very much for the call. There's the U.S. Virgin Islands again, so that's what's going on. And it seemed to me that what Mr. Scallion had to say was particularly relevant. Accept it or reject it as you will. That's up to all of you. But that is the latest news.

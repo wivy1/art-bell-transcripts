@@ -662,7 +662,7 @@ One gets down to the problem of is there a residual? Is there some sort of tiny 
 I do understand, and there have been reports that SETI has had hits, in other words, things that it could not explain, signals it could not explain, but they were not repeated.
 
 [01:01:40] Albert A. Harrison:  
-That's true, and of course now there's a problem. There is, isn't there? Because if it happens to be a one-shot signal, you're going to discard it, and it's sort of too bad. But you really have no choice. You know, if you're going to try to make some sort of momentous discovery, some sort of announcement on something like that, you've really got to be pretty sure about what you're talking about.
+That's true. And of course now there's a problem there, isn't there? Because if it happens to be a one-shot signal, you're going to discard it, and it's sort of too bad. But you really have no choice. You know, if you're going to try to make some sort of momentous discovery, some sort of announcement on something like that, you've really got to be pretty sure about what you're talking about.
 
 [01:02:00] Art Bell:  
 Oh, you've got to be very sure.
@@ -692,7 +692,7 @@ Well, see, my presumption is it wouldn't necessarily be just dumped on us. First
 Actually, the movie Contact with Jodie Foster was fairly intriguing in terms of the manner in which it would be found. You would find a marker signal of some sort, which SETI he would locate, and then you would find some sort of subcarrier or adjacent signal, which would then give you more information, and presumably all of that would be transmitted simultaneously. Isn't that a great prospect?
 
 [01:05:34] Albert A. Harrison:  
-That's one possibility, and the movie sure makes it look good. But it may also be that we intercept something that we have to really work to get the information. But there's another part to my answer, and that is, it seems to me that there would be a good likelihood that we would not be we would not be the first society that this other society contacted. That would just be too large a coincidence for two neophytes to encounter each other for the first time.
+That's one possibility, and the movie sure makes it look good. But it may also be that we intercept something that we have to really work to get the information. But there's another part to my answer, and that is, it seems to me that there would be a good likelihood that we would not be the first society that this other society contacted. That would just be too large a coincidence for two neophytes to encounter each other for the first time.
 
 [01:06:04] Art Bell:  
 Yes,

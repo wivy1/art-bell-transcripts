@@ -86,16 +86,10 @@ Yes,
 It's specifically denoting the boundary between finite and infinite diversity, and that's of course the centerpiece of this new slash old physics that we've talked about for an age.
 
 [00:05:49] Art Bell:  
-Well, I have no explanation for something like this. In the case of Stonehenge, we do have a picture up there. It's not quite as spectacular as this latest one. This is amazing. So that, the fact is, they've got testimony, Richard, from a pilot who flew over that area. Says it absolutely was not there. Fifteen minutes-
+Well, I have no explanation for something like this. In the case of Stonehenge, we do have a picture up there. It's not quite as spectacular as this latest one. This is amazing. So that, the fact is, they've got testimony, Richard, from a pilot who flew over that area. Says it absolutely was not there. Fifteen minutes, came back.
 
 [00:06:10] Richard C. Hoagland:  
-This
-
-[00:06:10] Art Bell:  
-Was the
-
-[00:06:10] Richard C. Hoagland:  
-Stonehenge one.
+This was the Stonehenge one.
 
 [00:06:11] Art Bell:  
 That's right. Fifteen minutes came back over the same area, and there it was.
@@ -495,10 +489,10 @@ Now he talked extensively about the monuments of Earth. Yeah, and to some degree
 Well, remember the model that we've been talking about now for months and months, which is this dysfunctional family model, which is that the human race is a lot more diverse and interesting, with a much more interesting heritage, a richer heritage, than the last thousand years, and that we're kind of like the poor cousins. We're reconnecting with folks who are related, who are family, who simply hang their hat on a different piece of real estate tonight than planet Earth. and that there are people in this government and other governments who have known this for a long time, and for whatever reason have taken it upon themselves to keep the rest of us from figuring this out.
 
 [00:33:56] Art Bell:  
-You're saying, translation, there are in fact ETs. You're not not alien.
+You're saying, translation, there are in fact ETs.
 
 [00:34:02] Richard C. Hoagland:  
-There's a difference.
+But not aliens. There's a difference.
 
 [00:34:03] Art Bell:  
 Well,

@@ -56,11 +56,8 @@ Oh, I've never imagined that we were. There are cycles and cycles within cycles,
 [00:08:30] Whitley Strieber:  
 Right. Well, of course, you know there's a real open question about that because take a company like DuPont, which went on a program of massively reducing its atmospheric emissions just as a company,
 
-[00:08:46] Art Bell:  
-And
-
-[00:08:47] Whitley Strieber:  
-Of course DuPont being a chemical company, it has heavy duty emissions. And what they found was that a program that they had budgeted millions of dollars for became so cost effective so quickly that it's become a profit center because in reducing their emissions they increase their efficiency so much they also reduce their costs.
+[00:08:46] Whitley Strieber:  
+And of course DuPont being a chemical company, it has heavy duty emissions. And what they found was that a program that they had budgeted millions of dollars for became so cost effective so quickly that it's become a profit center because in reducing their emissions they increase their efficiency so much they also reduce their costs.
 
 [00:09:13] Art Bell:  
 Well, emissions as a general rule, Whitley, when you're talking about energy emissions or significant emissions, absolutely equate to efficiency.

@@ -720,7 +720,7 @@ Mm-hmm. And actually, it was weird because I was really hurt and I didn't want t
 [00:42:13] Art Bell:  
 Hey Britt, I'm going to ask you to hold on for a few more minutes. I've got just a couple of more questions. All right, stay right there. We're at the top of the hour, and we'll bring Burt Kearns on shortly. But just a couple of more questions for Brittany Petros, houseguest on Big Brother. There's another Big Brother on the way, so we're told. From the High Desert, I'm Art Bell, and this is Coast to Coast AM. Don't touch that dial.
 
-[00:43:08] Ross Mitchell:  
+[00:43:08] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:44:08] Art Bell:  
@@ -1665,7 +1665,7 @@ It's there.
 [01:44:45] Art Bell:  
 All right, hold on. My guest is Burt Kearns, and we're going to take another half hour of questions here about reality TV.
 
-[01:46:13] Ross Mitchell:  
+[01:46:13] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:46:49] Art Bell:  
@@ -3287,7 +3287,7 @@ Okay.
 [03:08:31] Art Bell:  
 All right. Stay right there.
 
-[03:09:47] Ross Mitchell:  
+[03:09:47] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [03:10:22] Art Bell:  

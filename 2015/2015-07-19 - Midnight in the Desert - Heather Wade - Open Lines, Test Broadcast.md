@@ -309,7 +309,7 @@ Researchers have discovered the world's oldest fossilized sperm. According to th
 [00:35:22] Unknown Speaker 4:  
 Do you find it aggravating to wait for your slow flow gravity filter to produce water? Does your system run so slow that it takes an hour or more to get less than a gallon of water? Slow flow gravity water filters often utilize inferior technology that requires four elements to produce less than a gallon of filtered water per hour. Moreover, these elements don't eliminate a broad spectrum of difficult to remove contaminants such as viruses. We have good news for you. You can upgrade your slow flow system with the power of Black Berkey purification elements. That's because they are interchangeable with most slow flow systems, and they purify water up to eight times faster. Remarkably, you could replace four of the slow flow elements with a single Black Berkey purification element and double the speed of your system. Upgrade today to Black Berkey purification elements-the fastest and most powerful gravity elements available. Call New Millennium at 888-803-4438 and ask about our specials. That's toll free 888-803-4438.
 
-[00:38:18] Ross Mitchell:  
+[00:38:18] Ross Mitchell (recording):  
 Come on, men and women, Skype up! Call Midnight in the Desert at MITD51. That's MITD51.
 
 [00:38:30] Art Bell:  
@@ -894,7 +894,7 @@ The Circle. 1959. Russian Mountains. Nine dead students. The greatest unsolved m
 [01:00:13] Unknown Speaker 1:  
 WBCQ, Monticello, Maine, USA.
 
-[01:01:44] Ross Mitchell:  
+[01:01:44] Ross Mitchell (recording):  
 Midnight matter can be explored on Midnight in the Desert with Art Bell. If using Skype from your computer, please be sure to use a headset mic and call MITD51. That's MITD51.
 
 [01:01:55] Art Bell:  
@@ -1845,7 +1845,7 @@ Bye bye.
 [01:59:39] Unknown Speaker 4:  
 Did you know that you can bring Berkey purification power anywhere with a Sport Berkey filtration bottle? It's ideal for sporting games, camping, and boating. The Sport Berkey bottle is small enough to store in a glove box, so it's the ideal backup for unexpected emergencies like blackouts, floods, or earthquakes. It's simply the best personal water filtration system available. So effective, it filters raw, untreated water from lakes, rivers, and streams. Unlike other sport models, this sport features proprietary filter formulation. Removes cysts, parasites, harmful bacteria, and chemicals like herbicides and pesticides. It even reduces pharmaceutical drugs and heavy metals. This lightweight, rugged twenty-two ounce filter.
 
-[02:02:12] Ross Mitchell:  
+[02:02:12] Ross Mitchell (recording):  
 The clock strikes 12, and Midnight in the Desert is pounding packets your way on the Dark Matter Digital Network. To call the show, please direct your finger digits to dial 1-952-225-5278. That's 1-952-CALL-ART.
 
 [02:02:30] Art Bell:  

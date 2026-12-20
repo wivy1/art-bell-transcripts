@@ -1004,7 +1004,7 @@ Yes, ma'am.
 And well, I remember hearing a lot about this over the years. I'm a little surprised that you know, you're not giving your audience credit for being aware of this because I remember not supporting the super collider in Texas not only because of the danger but because of the incredible expense.
 
 [01:43:14] Art Bell:  
-Well, I remember the expense issue. I don't.
+Well, I remember the expense issue.
 
 [01:43:17] Caller 9:  
 Not the danger.

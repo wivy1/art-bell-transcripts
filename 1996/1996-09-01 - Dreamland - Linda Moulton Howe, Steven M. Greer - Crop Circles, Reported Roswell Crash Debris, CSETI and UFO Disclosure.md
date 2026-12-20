@@ -152,7 +152,7 @@ Yes. The first two to appear, one is a little smaller than the other. The larger
 And so now the question is, what are these objects? And if they are the objects that have been making the formations for the last seven, eight, nine, maybe ten years, in fact, are they someone's technology, or are they in fact some kind of non-human intelligence interaction with these formations?
 
 [00:12:25] Colin Andrews (recording):  
-Well, that that's right. I mean, I think if we can confirm fairly urgently, fairly soon, the authenticity of this footage, this is going to open up a huge can of worms because I have already established that there was a major NATO military exercise in that area that night. There was a military presence that general area that night? And of course, people are already beginning to wonder. Well, you know, are these fears some part of our our technology? And are the military directly involved? Well, if they are, there's something here new for sure. Right. Right.
+Well, that that's right. I mean, I think if we can confirm fairly urgently, fairly soon, the authenticity of this footage, this is going to open up a huge can of worms because I have already established that there was a major NATO military exercise in that area that night. There was a military presence that general area that night? And of course, people are already beginning to wonder. Well, you know, are these spheres some part of our technology? And are the military directly involved? Well, if they are, there's something here new for us all, for sure. Right. Right.
 
 [00:13:03] Linda Moulton Howe (recording):  
 Advanced technology, regardless of whether it's human made or other intelligence made.

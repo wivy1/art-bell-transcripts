@@ -459,7 +459,7 @@ That's Steve Craddie. He lives next door to the police station where the bombing
 [00:49:10] Unknown Speaker 4 (recording):  
 He's intriguing. He's captivating, and he can stay up really late. It's Coast to Coast with Art Bell on KOMO News Talk 1000.
 
-[00:49:26] Ross Mitchell:  
+[00:49:26] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [00:50:48] Art Bell:  
@@ -1620,7 +1620,7 @@ Gates is a busy man, so busy that the company says he cannot provide two days of
 [02:11:34] Eric Kirschner:  
 In the KOMO 24-hour traffic network, lots of construction out there, but no accidents blocking your way or disabled. This traffic is service of the Odyssey, the Discovery of Maritime Center. Catch the action in Elliott Bay live from Harbor Watch Exhibit at Odyssey, the Maritime Discovery Center. The weekend pier is at Pier sixty-six, north of the Seattle Aquarium. Call 374-4000. In the exclusive KOMO Weather Center forecast, low clouds, fog developing, local morning drizzle, lows near fifty-five degrees. Cloudy skies, sixty-four in downtown Seattle at KOMO News Talk 1000.
 
-[02:15:03] Ross Mitchell:  
+[02:15:03] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. If you're a first time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico. Call Art at 1-800-618-8255, or call Art on the Wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [02:16:01] Art Bell:  

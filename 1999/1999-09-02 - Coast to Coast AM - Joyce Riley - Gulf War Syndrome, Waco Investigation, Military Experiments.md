@@ -17,7 +17,7 @@ By the way, I'm also probably going to get up a letter from Dave Allen on the si
 
 Also from CNN, a few days ago, a handful of satellites in space watched the sun spit up an unusually high energy flux of X-rays, followed by what could have been an Earth-threatening cloud of charged particles. Now the solar flare fell into the most powerful category of electromagnetic radiation, and the burp that followed, called a coronal mass ejection, had the potential to disrupt power grids on Earth and kill astronauts. Luckily, it was pointed the wrong way and ended up just glancing the Earth. No troubles were reported, but believe me when I tell you that had this hit us, it would have been a real zinger. And between now and the first of the year, it's going to increase. As a matter of fact, the title of the article I think is quite revealing. It says, " Forget Y2K. Prepare for the solar maximum." A very, very, very interesting article, and I'll try and get to more of it as the night goes on. We are going to talk about Waco tonight. It certainly is the top of the news everywhere, and Joyce Riley in the next hour has some shocking, shocking news for you. This hour, I have it for you. Read the John Kelly sworn statements on the internet on my website at `www.artbell.com`, and while you're there, read some of the others, and I think you will see how it all comes together. This is Coast to Coast AM.
 
-[00:18:58] Ross Mitchell:  
+[00:18:58] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:19:34] Art Bell:  
@@ -355,7 +355,7 @@ Sure will, Art.
 [00:39:37] Art Bell:  
 You will hear it, of course, right here.
 
-[00:40:57] Ross Mitchell:  
+[00:40:57] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:41:38] Art Bell:  
@@ -411,7 +411,7 @@ Well, unfortunately, the Department of Defense did not have a religious experien
 [00:55:28] Art Bell:  
 All right, Joyce, hold it right there. We're at the bottom of the hour, and again, my very good friend, deceased now, John Pyre, who was a retired FBI, and prior to that, was in Vietnam, fighting for his country, and doing a lot of very secret kinds of things. Very secret kinds of things. Died a really terrible death, and his body was racked with tumors, and he definitely had been exposed to Agent Orange and had those records, and they're disappearing, and we're not going to let that happen. I'm Art Bell, and this is Coast to Coast AM.
 
-[00:57:00] Ross Mitchell:  
+[00:57:00] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:57:36] Art Bell:  
@@ -605,7 +605,7 @@ It is collusion. I mean, this is just genocide of our military. And you read tho
 [01:15:59] Art Bell:  
 I have no idea, Joyce. I have no idea. Hold on, but believe me, they knew it. I've got the original script to prove it, and it was changed by the time we did the shooting of that episode, which was, by the way, a very good episode, and you can probably still catch it in rerun. When we come back, we're going to talk about a similar thing, Waco, the government doing unto its own. Stay right there.
 
-[01:18:04] Ross Mitchell:  
+[01:18:04] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:18:40] Art Bell:  
@@ -743,7 +743,7 @@ Prior to the time of the fire, there were people inside there that actually saw,
 [01:35:27] Art Bell:  
 All right, Joyce, hold it right there. Well, did you digest what you just heard? Fully armed, heavily weighted down Apache helicopters with the ordnance just described coming back with about half of what they left with. I wonder where it went. To serve and protect, huh? And then I suppose at times to slaughter as well. From the high desert, this is Coast to Coast AM.
 
-[01:37:02] Ross Mitchell:  
+[01:37:02] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the Wild Card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:37:38] Art Bell:  
@@ -959,7 +959,7 @@ Oh, I think that what has happened is there is an agenda now to get to the truth
 [01:57:31] Art Bell:  
 All right, Joyce, hold it right there. We're at the top of the hour right now, and we're going to pause. And when we come back, we're going to take phone calls for Joyce Riley. What about you? Are you now willing to believe this of your government? Would you believe that your government would arm Apache helicopters, send them in, expend half of the very, very lethal ordnance into that compound? You believe they would do that? I'm Art Bell, and this is Coast to Coast AM.
 
-[01:58:45] Ross Mitchell:  
+[01:58:45] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:59:55] Art Bell:  
@@ -1217,7 +1217,7 @@ Truth. The truth is, yes, Miss Joyce. I've noticed the press is reporting that t
 [02:15:03] Art Bell:  
 All right, that is exactly where we're going to go when we come back, sir. The flammable canisters. We'll talk about that when we get back, which will be in just a moment. My guest is Joyce Riley, and this, of course, is the latest revelation that there were flammable canisters used when they previously had told us no such thing was done. Another lie, of course.
 
-[02:16:59] Ross Mitchell:  
+[02:16:59] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:17:36] Art Bell:  
@@ -1553,7 +1553,7 @@ Good night.
 [02:34:19] Art Bell:  
 All right, folks. That's Joyce Riley. Some world we live in, huh? Okay, we're going to come back and do one hour of open lines. Anything that you would like to talk to, and that gentleman on hold, just stay right there. I'll come back to you in a moment. From the high desert, you're listening to Coast to Coast AM. Coming up, unscreened, anything goes phone calls. Stay right there.
 
-[02:36:02] Ross Mitchell:  
+[02:36:02] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:36:42] Art Bell:  
@@ -1919,7 +1919,7 @@ All right.
 [02:55:34] Art Bell:  
 That I will get through it. Thank you very much, and take care. Yes, and while I'm on the subject, again, I would urge those of you who have not done so to go to my website, which is `www.artbell.com`, and there is shocking, startling, sad new information there. And all you do is go to a lawsuit update, and the title of the latest signed statement is John Kelly speaks out about Oates, and it will update you on the situation. With respect to that, you should also read the statement by Mr. Tuck, Michael Tuck. And I would like to add that with respect to both of those statements, don't read them in part. Read the entire statements, and then from there explore the other statements in that area if you wish. And you get a pretty good idea of what's going on and what I've been going through. This is Coast to Coast AM.
 
-[02:57:59] Ross Mitchell:  
+[02:57:59] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:58:34] Art Bell:  

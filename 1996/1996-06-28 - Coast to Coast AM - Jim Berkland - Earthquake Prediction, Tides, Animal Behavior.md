@@ -2902,7 +2902,7 @@ Yeah.
 We were living in California, Southern California, at the time. For over two weeks, I was having tremendous dreams. I couldn't even close my eyes without seeing earthquake. About four days before the earthquake hit in San Francisco, I told my husband you can't go on your trip, and he was going down to San Jose. I said because I know it's in San Francisco, and you can't go. And it's just so funny because it happened the day before he was going to leave. Of course, he didn't go because he freaked out. But anyway, I've lived in Washington State here two years, and in December, I was telling everybody that I think this coming year is going to be a very active one for Washington. And I even took out earthquake insurance at my house this year.
 
 [02:56:25] Art Bell:  
-Well, that's putting your money-that's putting your money where your dreams are.
+Well, that's putting your money where your dreams are.
 
 [02:56:29] Caller 20 (Denise):  
 Yeah.

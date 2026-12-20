@@ -334,7 +334,7 @@ Also, there is sonar recording activity, so that they may be able to piece toget
 [00:21:47] Chuck Sivertsen:  
 Reporter Keoki Kerr in Honolulu. The Senate Judiciary Committee Wednesday starts investigating then President Clinton's pardon of Marc Rich. Plans are to have giant windmills generate electricity for Australian bases at the South Pole. Australian Antarctic scientists say it could reduce greenhouse gases and save money. Chuck Sivertsen, ABC News.
 
-[00:24:43] Ross Mitchell:  
+[00:24:43] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:25:46] Art Bell:  
@@ -1408,7 +1408,7 @@ I know that mind is that the idea of mind. Our own minds, for instance, you know
 [01:48:03] Art Bell:  
 Okay, all right. When we get back, I want to ask about one of your predictions. So stay right where you are. It was a prediction about the mother's milk. Do you all remember that prediction about mother's milk? Well, there may be a connection to something going on now in the world. And maybe more than miles, maybe across time itself, because there really is no time with remote viewing. We'll be right back.
 
-[01:49:32] Ross Mitchell:  
+[01:49:32] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:50:11] Art Bell:  
@@ -2356,7 +2356,7 @@ Yes, we're going to need help repairing the when the ozone layer. We did a study
 [03:12:49] Art Bell:  
 All right, Ed, we're at the bottom of the hour. Hold on, we will be right back. My guest is Major Ed Dames. I'm Art Bell.
 
-[03:14:12] Ross Mitchell:  
+[03:14:12] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [03:14:46] Art Bell:  

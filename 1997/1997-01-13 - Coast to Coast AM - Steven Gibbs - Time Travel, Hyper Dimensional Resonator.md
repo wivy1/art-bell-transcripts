@@ -680,7 +680,7 @@ Or I mean, do even family members call you up? Something like, "Hi, Steven, I'm 
 It's- well, yeah, I can understand what you're getting at. Generally, the people that buy these from me are either- well, you see that the person by the name of Kalil Lutfi, who bought the machine from me, he was an orphan to begin with, and he was staying with a- he was staying at a halfway place that was run by a bunch of nuns over in Chicago, and so when he disappeared, there was no family concern on his behalf.
 
 [00:33:44] Art Bell:  
-Well, no, that makes sense. It also makes sense that people who would want to time travel are probably dissatisfied or not very well connected in this time.
+Well, now that makes sense. It also makes sense that people who would want to time travel are probably dissatisfied or not very well connected in this time.
 
 [00:33:54] Steven Gibbs:  
 Yeah.

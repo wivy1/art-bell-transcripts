@@ -301,7 +301,7 @@ I think so.
 [00:22:02] Art Bell:  
 All right. Well, you know, whatever turns your crank, everybody's suddenly gone. Just ahead of the event, maybe that's what they're working on. Talk about a paradigm shift. If they knew that something really catastrophic and unavoidable was about to happen, they would simply shift all of us in the wink of an eye. If they could. I'm Art Bell, and this is Coast to Coast AM.
 
-[00:28:45] Ross Mitchell:  
+[00:28:45] Ross Mitchell (recording):  
 Talk with Art Bell in the Kingdom of Nye, from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the Wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [00:29:28] Art Bell:  
@@ -1762,7 +1762,7 @@ Despite reports to the contrary this weekend, people on all sides of the case to
 [01:58:43] Claudia Marshall:  
 Senate budget writers want to take $12 million in federal aid away from well-to-do American Indian tribes with big casinos and give it to poorer reservations. They call it the Robin Hood plan. Washington State Republican Slade Gorton is leading the charge. Claudia Marshall, CBS News.
 
-[02:00:31] Ross Mitchell:  
+[02:00:31] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the wildcard line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [02:01:15] Art Bell:  
@@ -2872,7 +2872,7 @@ The remarkable thing about Duract is that even though the liver toxicity of this
 [02:58:39] Claudia Marshall:  
 Larry Sasich is a pharmacist with a watchdog organization, Public Citizen's Health Research Group. A funeral procession in Freestone County, Texas, turned into a traffic pileup that killed three people Monday. The funeral was delayed, but went ahead anyway. I'm Claudia Marshall, CBS News.
 
-[03:00:36] Ross Mitchell:  
+[03:00:36] Ross Mitchell (recording):  
 Talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. If you're a first time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255. Or call Art on the wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [03:01:19] Art Bell:  
@@ -4543,7 +4543,7 @@ That's a very interesting show, and I like to thank you for having those guys on
 [04:21:20] Art Bell:  
 Yeah, they better. They better. The answer is they better take some of what they heard seriously. I certainly am. Because no matter what you may have thought about their attitude, you know they had an attitude, no question about it. What they were saying to you was absolutely correct and absolutely true. And I suppose you can think of it any way you want, but the fact of the matter is, what they had to say was absolutely accurate information. You may not appreciate the manner in which it was dispensed to you, but it certainly is accurate information. So, if the question is, should you be afraid of hackers? The answer would have to be only if they came after you. Then you should be afraid, very afraid. According to them, why going after the average Joe is a boring, non-productive thing to do. Could it be done? Absolutely. So, is there a reason to fear? Oh, you bet. At least that would be my conclusion from the high desert. I'm Art Bell, and this is Coast to Coast AM. Tomorrow night, Sean David Morton.
 
-[04:28:30] Ross Mitchell:  
+[04:28:30] Ross Mitchell (recording):  
 Talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the Wildcard Line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [04:29:14] Art Bell:  

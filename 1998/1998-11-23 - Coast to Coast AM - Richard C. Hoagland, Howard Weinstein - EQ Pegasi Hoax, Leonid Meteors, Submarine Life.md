@@ -667,7 +667,7 @@ Mm-hmm.
 [00:35:35] Art Bell:  
 Mm-hmm. All right, gotta run, sir. Thank you very much. When we come back, we're going to be talking about submarines with somebody who spent a lot of time in submarines. Actually, the sub commanded by the man who was a technical advisor for The Hunt for Red October, Howard Weinstein, should be very interesting. Don't move.
 
-[00:36:37] Ross Mitchell:  
+[00:36:37] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial your access number to the U.S.A., then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the Wildcard Line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [00:37:21] Art Bell:  
@@ -1273,7 +1273,7 @@ No, but that's correct. But their philosophy in nuclear in military hardware, as
 [01:11:33] Art Bell:  
 Yeah, they do massive firepower and massive overkill in megatonnage and all the rest of it to make up for whatever inaccuracies they might have. On our side, smaller bombs, far more accurate. All right, hold on, stay right where you are. We're at the top of the hour. You've got a pretty good break now, and we're getting a pretty good idea, and we'll continue to do so of what it's like to be on board an American nuclear attack boat. My guest served with the captain, who was the advisor for, tech advisor for The Hunt for Red October. Clancy's book. We'll be right back.
 
-[01:12:43] Ross Mitchell:  
+[01:12:43] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A., then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [01:13:27] Art Bell:  
@@ -1639,7 +1639,7 @@ I had - that would have been my assumption also, Art. But I, in some reading and
 [01:31:00] Art Bell:  
 All right, Howard. Hold on. We're at the bottom of the hour. When we come back, we're going to begin taking calls. If you have questions for somebody who was on one of the more interesting nuclear attack boats we've ever put in the water, now would be a good time. This is Coast to Coast AM.
 
-[01:31:30] Ross Mitchell:  
+[01:31:30] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222 From east of the Rockies, 1-800-825-5033, west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico. Call Art at 1-800-618-8255, or call Art on the Wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [01:32:38] Art Bell:  
@@ -2428,7 +2428,7 @@ All right, listen, caller, hold on. We'll come back and address that issue in ju
 [02:09:04] Art Bell:  
 This is Coast to Coast AM, and this, of course, is Crystal Gayle. Stay right where you are.
 
-[02:10:02] Ross Mitchell:  
+[02:10:02] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard Line at area code 702-727-1295 to reach Art from outside the U.S. First, dial your access number to the U.S.A. Then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [02:10:46] Art Bell:  
@@ -2806,7 +2806,7 @@ I'm underway on nuclear power, Art. I can go another hour.
 [02:29:45] Art Bell:  
 That's the spirit, all right. Okay, then stay right where you are, Howard. I want to remind my audience that this rare thing that I do once a year, and this may be the last year for it, by the way. I have two books. One, The Art of Talk, about my life, about behind-the-scenes talk radio, and all of that. Hardcover book, $24.95. The Art of Talk, cutesy name, huh? And The Quickening, which continues to sell like hotcakes. It's about changes that are coming. Now, let me correct that. When I wrote it, they were coming. It's now about changes that are upon us. You can get autographed copies of both books, The Art of Talk, and The Quickening, in a very tiny little window here around Christmas, right now, until I get sick of signing, and then I will end it without notice. If you want them, call 1-800-864-7991. That's 1-800-864-7991. 24 hours a day.
 
-[02:31:45] Ross Mitchell:  
+[02:31:45] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the Wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [02:32:28] Art Bell:  

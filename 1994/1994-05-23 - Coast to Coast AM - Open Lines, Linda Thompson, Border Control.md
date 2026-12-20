@@ -2512,7 +2512,7 @@ Listen, Mister, I called. I hope you don't mind me changing over here, but this 
 No
 
 [01:53:37] Caller 33:  
-High interest rates. Well, no, they haven't shut it down. They controlled it. Now Reagan and your philosophy of laissez-faire government interference in the marketplace. I don't know where this all sets with your people's ideology, and what is the purpose? We didn't have any inflation. Why are they Why are they turning down the heat when we don't have any inflation?
+High interest rates. Well, no, they haven't shut it down. They controlled it. Now Reagan and your philosophy of laissez-faire government interference in the marketplace. I don't know where this all sets with your people's ideology, and what is the purpose? We didn't have any inflation. Why are they turning down the heat when we don't have any inflation?
 
 [01:53:59] Art Bell:  
 Well, it's a preventative move. It's like preventative medicine. Even though there is no apparent inflation, they want to keep it that way. Now, it's a slightly controversial move, but the Fed's move lately with respect to managing the economy have been pretty good.
@@ -3795,7 +3795,7 @@ No, I am aware of it. It is true. It's part of the Brady Bill.
 Yeah, well, tell anybody else out there that if they have to pawn a gun, that's what they're up against.
 
 [02:38:42] Art Bell:  
-All right, sir. Thank you. Thank you. Bye bye. It's true. That's nuts, isn't it? In other words, if you are if you are grandfathered and you already own it, oh well. On the first time caller line, you're on the air.
+All right, sir. Thank you. Thank you. Bye bye. It's true. That's nuts, isn't it? In other words, if you are grandfathered and you already own it, oh well. On the first time caller line, you're on the air.
 
 [02:38:58] Caller 49:  
 Hello, Art.

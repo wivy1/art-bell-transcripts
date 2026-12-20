@@ -243,10 +243,10 @@ And all of these other transmitters around the world are designed where they spr
 Doctor, at what frequency range will HAARP operate?
 
 [00:55:40] Nicholas J. Begich:  
-Oof, you're asking me a question. I'm not going to be able to readily answer. I don't have that in front
+Oof, you're asking me a question. I'm not going to be able to readily answer. I don't have that in front of me.
 
 [00:55:46] Art Bell:  
-Of me. They're telling us, eh?
+They're not telling us, eh?
 
 [00:55:48] Nicholas J. Begich:  
 Well, it's in the documents. They've got. There's two ways to look at that question, and this is sort of the steps outside of my field, and I relied heavily on people with that expertise. But the way the contract document reads, that built the project.

@@ -56,7 +56,7 @@ Yeah.
 Okay.
 
 [00:01:27] Dannion Brinkley:  
-Yeah, I guess people know, I was struck by lightning, and then I had to have open-heart surgery, and then I had to have brain surgery. And thank you and Ramona for that for being there through that. That helped me a lot.
+Yeah, I guess—I have to know. You know, after this last near-death experience, Art, and most people know, I was struck by lightning, and then I had to have open-heart surgery, and then I had to have brain surgery. And thank you and Ramona for that for being there through that. That helped me a lot.
 
 [00:01:45] Art Bell:  
 I understand. We talked earlier today that briefly that you took a slide, a photograph of Ramona when she was giving you aromatherapy.
@@ -371,7 +371,7 @@ It was empty. It was empty. No one was there, and we have to.
 Last time Borasaid came back, which was not long ago, he said, "You have never seen so many men with so many guns."
 
 [00:34:24] Dannion Brinkley:  
-Well, I think that what you know, I'm going to support President and when he saw this and the things that happened, he has taken to create security. I am not going to let any fundamentalist or terrorist of any kind stop me from being able to see what will change my life and the lives of the people that I know in a historical time and event with these discoveries.
+Well, I think that what you know, I'm going to support President Mubarak. I think when he fired, and when he saw this and the things that happened, he has taken to create security. I am not going to let any fundamentalist or terrorist of any kind stop me from being able to see what will change my life and the lives of the people that I know in a historical time and event with these discoveries.
 
 [00:34:50] Art Bell:  
 By the way, earlier today, you told me this paradigm-shattering discovery occurred right in the middle of fundamentalist geography. Is that?

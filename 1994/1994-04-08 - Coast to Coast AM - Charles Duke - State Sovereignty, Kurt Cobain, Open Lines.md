@@ -343,7 +343,7 @@ That's true.
 One last thing for you. Cut me off. Like I said, I really enjoy your show, but just out of curiosity, do you know what the main thing that Bill and Hillary Clinton have in common?
 
 [00:35:44] Art Bell:  
-Call toll-free 1-800-618-8255. Yeah. Okay, sir. You take care. See, then that's terrible. That's I took that out. I knew I knew that that was going to be trouble. I don't know why I I don't know why I let him go on. I knew it was going to be trouble. You can only imagine what he said. Maybe you can imagine what he said. It was it was a slam on the first lady. Hello there, on the wild card line, you're on the air.
+Call toll-free 1-800-618-8255. Yeah. Okay, sir. You take care. See, then that's terrible. That's I took that out. I knew I knew that that was going to be trouble. I don't know why I let him go on. I knew it was going to be trouble. You can only imagine what he said. Maybe you can imagine what he said. It was it was a slam on the first lady. Hello there, on the wild card line, you're on the air.
 
 [00:36:14] Caller 5:  
 Saint Louis KSD five fifty.
@@ -557,7 +557,7 @@ Yes.
 So I thought the time was right, and it turned out that it was.
 
 [00:53:45] Art Bell:  
-Interesting. So then you got plenty of support there in Colorado. What exactly is this going to do? Is it going to is it going to say, look, we assert state sovereignty, take your mandate, and shove it?
+Interesting. So then you got plenty of support there in Colorado. What exactly is this going to do? Is it going to say, look, we assert state sovereignty, take your mandate, and shove it?
 
 [00:53:59] Charles Duke:  
 Well, I think it makes sense for us to talk about the two important paragraphs that are contained in the resolution.
@@ -744,7 +744,7 @@ Oh, I'm sorry. I'm first time caller. I don't know the. I'm calling from Wash, B
 All right. Very good.
 
 [01:11:33] Caller 7:  
-And you mentioned just a couple minutes ago some sort of a primal feeling when this issue came up, and boy, you put it you put it better than I could have. Listening to you talk, I can't describe the excitement and just the the feeling of of a weight being lifted off. I and many friends have been so depressed for the last six months. It's hard to describe.
+And you mentioned just a couple minutes ago some sort of a primal feeling when this issue came up, and boy, you put it better than I could have. Listening to you talk, I can't describe the excitement and just the the feeling of of a weight being lifted off. I and many friends have been so depressed for the last six months. It's hard to describe.
 
 [01:11:56] Charles Duke:  
 Well, we have cause to to feel that way, and and I'm really happy that it's helping you as it has helped us.
@@ -1195,7 +1195,7 @@ God bless and keep you both, gentlemen. Thank you. From the People's Republic of
 Well, you know, I haven't really treated. I would not necessarily want to venture a guess there as to what might happen with the Indian nations. That's a a special problem all all its own. I've never been happy with the fact that the Indians are not full citizens like the rest of us, and that they have reservations and and they're exempt from a lot of other laws. And to me, if we really want to be the melting pot, let's get rid of all that nonsense and grant them every other privilege that every other American citizen has, and get rid of the reservations and and go on about our business. So I really would prefer, before answering that explicitly, I'd prefer to hear from some of the legal scholars that might want to tell me what might happen there. Okay, I'm sure that most legislates. We have a lot of Indian reservations here in Colorado.
 
 [01:39:02] Caller 14:  
-Oh, I know you do. I and and I don't mean to cast aspersions on the on the Indian reservations or the people on them. Right. These are different. A number of a number of the of the Indian tribes are trying to establish Vegas-style casino gambling as a as a revenue source, and they're asserting their right to do so under their sovereignty. Right. Yes. They that they are not subject to the laws of of the states within which their reservations lie.
+Oh, I know you do. I and and I don't mean to cast aspersions on the on the Indian reservations or the people on them. Right. These are different. A number of the of the Indian tribes are trying to establish Vegas-style casino gambling as a as a revenue source, and they're asserting their right to do so under their sovereignty. Right. Yes. They that they are not subject to the laws of of the states within which their reservations lie.
 
 [01:39:35] Art Bell:  
 That's a very good point, caller. And so then, in effect, representative, they're doing in a way what you're also trying to do. But in answering his question, you suggested that they would be better integrated into the larger society, and the reservations would disappear.
@@ -1323,7 +1323,7 @@ Good. Again, some very strong support. It's coming from all over the place.
 [01:48:13] Charles Duke:  
 I tell you, I hear it almost every day, Art. And we might just we had a caller last hour that was saying, "What can people do in their states? They could certainly contact their local representatives and encourage them to adopt this resolution in your state. It's available from the 10th Amendment Committee, which we may want to give the address for that.
 
-But the other thing you can do, this is a litmus test. You can hold every candidate running for office, and the answer to the question is: Do you support this resolution? Can only be yes or no. Any other answer, in fact, yes is really the only answer. Any other answer must be considered a no, and that means that they do not support the Constitution of the United States, and those are enemies of patriots. I hate to say that, but that is a that is a plain fact.
+But the other thing you can do, this is a litmus test. You can hold every candidate running for office, and the answer to the question is: Do you support this resolution? Can only be yes or no. Any other answer, in fact, yes is really the only answer. Any other answer must be considered a no, and that means that they do not support the Constitution of the United States, and those are enemies of patriots. I hate to say that, but that is a plain fact.
 
 [01:49:12] Art Bell:  
 It probably means they're they've got federal stars in their eyes.
@@ -1420,7 +1420,7 @@ Oh gosh, no doubt about it. It was the the ability to make your own decisions. t
 I'm not sure who said it, but somebody great said, "Our most profound right is the right to be left alone."
 
 [01:55:01] Charles Duke:  
-Well, that's similar to what I was what I was saying. It's a marvelous gift in a very special time when this country was formed. And I don't, I don't think it's reactionary at all to say, "Let's return to some of the principles that made this country good." It's not dissimilar from someone who's in a bad state of health trying to do healthy things now in order to get yourself back healthy again.
+Well, that's similar to what I was saying. It's a marvelous gift in a very special time when this country was formed. And I don't, I don't think it's reactionary at all to say, "Let's return to some of the principles that made this country good." It's not dissimilar from someone who's in a bad state of health trying to do healthy things now in order to get yourself back healthy again.
 
 [01:55:27] Art Bell:  
 That's a good way to look at it. On our toll free line. You're on the air. Good morning. Hello there.

@@ -32,7 +32,7 @@ I heard you describe it from north to south, east to west.
 Oh, yes, yes, yes. Covers a lot of territory. I, I'm not. My background, doctor, is not Catholicism. I'm not Catholic. My wife is. So I'm going to stumble and bumble, and I hope you'll bear with me.
 
 [00:08:42] Malachi Martin:  
-I doubt that you could stumble and bumble in anything, but anyway, we'll take that as a, as a, as a, as a simple statement.
+I doubt that you could stumble and bumble in anything, but anyway, we'll take that as a simple statement.
 
 [00:08:50] Art Bell:  
 And take this also as a simple statement. many years ago, many years ago now, I, I, you can tell me how many. The movie The Exorcist came out. Yeah, it was the first of its kind, really. Major movies, and it scared it scared it scared the hell out of me. Be honest with you, and as no movie, even with all their horrible little monsters, ever has since. And I'm not sure why.
@@ -236,7 +236,7 @@ Yes, he will accept that. That will be those are the three marks of the Antichri
 Well, you've already done it to me. You're already giving me chills. I've been a talk show host, doctor, for about in this incarnation, thirteen years doing this program, and in the last several years, Doctor, I have begun to observe something that I just picked a word and I began to call it the quickening.
 
 [00:33:55] Malachi Martin:  
-And it's a very good word, Art. It's a very it's a very discerning word. You you must speak from experience.
+And it's a very good word, Art. It's a very discerning word. You you must speak from experience.
 
 [00:34:02] Art Bell:  
 Well, you must.
@@ -365,7 +365,7 @@ Yes,
 Help me!" The really the perfectly possessed we call them the perfectly possessed are those that completely at peace, and I've known several of the perfectly possessed, and I avoid them like the pest. And you you know them only by almost accidental means. Sometimes they're perfectly normal, by the way, and they've got great business property. They're married, they have children and wives, and they they put down responsible jobs. There's nothing nothing wrong there. Now and again, just now and again, it's as it were a veil is drawn aside, and you see somebody you don't know at all. You just don't know this person, this man, this woman, and there's a completely alien look, a completely alien attitude, and they breathe alienation, And you know then, if you if you have a nose for it, you know then that they're perfectly possessed, and there's nothing to be done about it. The first man I knew like that was called Beedham, John Beedham, and it was a frightening experience because I had known him for years.
 
 [00:45:15] Art Bell:  
-In other words, their pact, their deal, they are at they are at peace with and comfortable with their deal.
+In other words, their pact, their deal, they are at peace with and comfortable with their deal.
 
 [00:45:22] Malachi Martin:  
 That's right. That's right. And they have passed through the usual satanist rituals too, the three satanist rituals: the power of inflicting pain, the power of hating, and the power of burning fire. Fire is a is is part of the satanist and the luciferian Development, and they've passed through all those with flying colors.

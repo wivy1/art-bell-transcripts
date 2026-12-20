@@ -212,7 +212,7 @@ You asked about Waco, and not only Nancy Ammerman's presentation to the Justice 
 
 The what they were told was, well, we have our own professionals, and what they depended upon were psychiatrists. And of course, these people here from the criminal association network.
 
-What there's an article written by in the Nation by Alexander Cockburn, May ninth, nineteen ninety four, and people might pick that up because it's a rather it's a rather strong analysis of what occurred in that situation down there, and it involves the person who had held one of the Davidians for five days over here in Glendale, California, and quote deprogrammed him and then taken him to the Bureau of Alcohol, Tobacco, and Firearms as a former Davidian and used him as a key person to file complaints against the Davidians, and again, it was indicated by Ammerman's report that taking people with such extreme animosity as was presented here to then express themselves against that group really did not serve a good purpose.
+What there's an article written by in the Nation by Alexander Cockburn, May ninth, nineteen ninety four, and people might pick that up because it's a rather strong analysis of what occurred in that situation down there, and it involves the person who had held one of the Davidians for five days over here in Glendale, California, and quote deprogrammed him and then taken him to the Bureau of Alcohol, Tobacco, and Firearms as a former Davidian and used him as a key person to file complaints against the Davidians, and again, it was indicated by Ammerman's report that taking people with such extreme animosity as was presented here to then express themselves against that group really did not serve a good purpose.
 
 And of course, it was horrible. I just came back from Europe two days ago, and people over there are appalled. Such a thing happened. They, in fact, they are terrified about such a thing. And I was interested. The commentary comes down to this: at a place called East Grinstead, there's a St. Swithun's Church, and as you walk around the yard. I just saw this last week. There are three tombstones, and in Latin, it is the it is the ashes of the last three witches which were buried in 1567 or 1557, burned at the stake in England. And it says they were of the other faith.
 
@@ -515,7 +515,7 @@ Yes, I like to know. I like to know the opinion on faith healing.
 Faith healing-that's a good question.
 
 [00:57:07] Heber Jentzsch:  
-Well, you know, I I've seen faith healing work tremendously. I've seen people do it. It is something which exists in the society, and it's something which should not be should not be put down. Religions do it. I've experienced and watched that sort of thing in Utah when I grew up.
+Well, you know, I I've seen faith healing work tremendously. I've seen people do it. It is something which exists in the society, and it's something which should not be put down. Religions do it. I've experienced and watched that sort of thing in Utah when I grew up.
 
 [00:57:28] Art Bell:  
 Are there power? Are there people, Reverend, with the power to heal with their hands or with some power that comes from within?
@@ -898,7 +898,7 @@ That would be equivalent to what Gautama Buddha was talking about, the state of 
 
 So, yes, in Scientology, that concept of clear, and in Dianetics, is the first time that concept came up. It is definitely a part of it.
 
-In terms of concept of evolution, No, I don't know that you know evolution is is such a thing. There isn't really, I got to say, the scientific evidence to show it because all those little missing links and a number of a number of mathematical capabilities to have such a thing happen, I think, is pretty pretty far out.
+In terms of concept of evolution, No, I don't know that you know evolution is is such a thing. There isn't really, I got to say, the scientific evidence to show it because all those little missing links and a number of mathematical capabilities to have such a thing happen, I think, is pretty pretty far out.
 
 The other thing I always find interesting is where the scientists say that you know a bunch of molecules got together and said, " Hey, listen, what do you think, Harry? Let's just become some genetic material, and we'll grow into something.
 
@@ -924,7 +924,7 @@ Sure. 1-800-334-5433. And I'm not the Moonchild.
 All right. Well, it has been a pleasure interviewing you, and I would like to have you back again sometime. We were able to touch on just about every subject. So, would you come back again?
 
 [01:27:02] Heber Jentzsch:  
-Sure, I'd love to, Art. And listen, thanks to all your listeners out there. There's some good questions, and I really enjoyed this. And I think that you have a, you have a great show. And I think there's obviously a lot of folks up at this hour all across America.
+Sure, I'd love to, Art. And listen, thanks to all your listeners out there. There's some good questions, and I really enjoyed this. And I think that you have a great show. And I think there's obviously a lot of folks up at this hour all across America.
 
 [01:27:15] Art Bell:  
 Oh yes, oh yes, in the middle of the night, Reverend.

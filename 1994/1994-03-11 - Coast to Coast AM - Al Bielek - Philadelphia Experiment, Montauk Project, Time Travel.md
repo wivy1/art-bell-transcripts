@@ -17,7 +17,7 @@ On the House side, Banking Chairman Henry Gonzalez asked the federal regulators 
 
 The Clinton administration is saying there is an epidemic of violence in America. Donna Shalala said it's terrorism, terrorism right in the home, and that's what we ought to call it. She said one in four women in their lifetime will suffer it. Two to four million women suffer it every single year. The administration is making available seven and one half million dollars to shelter victims, safe houses, that kind of thing. They've got an idea too. They want a national hotline, a hotline number that women can call when they're being clubbed. And I wonder whether you think that's a good idea. And I would say that hotline ought to be available for men too. In case there's any more Bobbitt-type cases, they could just dial up the 800 line and scream and moan and groan and yell and, I guess, have their wife arrested.
 
-In Boston, after a court ruling, actually it was the it was the state supreme court in Massachusetts ruled that gay and lesbian groups can participate in Boston's St. Patrick's Day celebration. The mayor of Boston canceled the entire event. Incredible!
+In Boston, after a court ruling, actually it was the state supreme court in Massachusetts ruled that gay and lesbian groups can participate in Boston's St. Patrick's Day celebration. The mayor of Boston canceled the entire event. Incredible!
 
 [00:08:29] Art Bell:  
 That is a big, big event in Boston. The St. Patty's Day parade and celebration-it's a big thing. And the moment they got this court ruling, the mayor of Boston canceled the whole thing. And I wonder whether you think he was right. Should he have canceled it, or should he have abided by the court ruling, and go ahead and let the gays and lesbians march along? Or do you think it is time that somebody like the mayor here took a stand and didn't let it happen.
@@ -343,7 +343,7 @@ Well, I'll tell you, Al Bielek is now beginning to get older, and the Philadelph
 Okay, I wanted to mention something real quick to you here. You've been talking about this deal here recently about these hitchhikers that have been picked up by people, and then they've told them that Gabriel's about to blow the trumpet.
 
 [00:27:58] Art Bell:  
-That's right, and then they and then they disappear. Yeah, yeah, and you know it's a funny thing. I kind of laughed that one off, and then I talked to somebody up in Oregon, a friend of mine in Oregon, and he said, "Look, don't laugh this one off. We've got reports of it up here. The police up here have reports of it."
+That's right, and then they disappear. Yeah, yeah, and you know it's a funny thing. I kind of laughed that one off, and then I talked to somebody up in Oregon, a friend of mine in Oregon, and he said, "Look, don't laugh this one off. We've got reports of it up here. The police up here have reports of it."
 
 [00:28:15] Caller 3:  
 Yeah, our pastor just recently talked to us about that, and one of the ministers in our church, his wife had this happen to her, and I believe that it's quite reliable. So I do believe that this is very very true. What I wanted to say to you, Art, you have mentioned on the radio several times. I've heard you. You have said that if you had some proof, you would be more of a believer than you are.
@@ -747,7 +747,7 @@ I was about to ask Al when you when you die, who's going to be left, if anybody,
 The only one who would know any part of the story today would be one retired naval officer living in New York City, and my brother Duncan, the younger brother, who remembers a good part of the story at having been resurrected under hypnosis. And he is not one, however, to go around the circuit doing a lecturing. He prefers to be somewhat retiring and makes little effort, not doing any lectures. He's been at one or two with me, but
 
 [00:50:54] Art Bell:  
-Okay. What about the what about the retired naval officer in New York? Has he been on the circuit talking about this at all?
+Okay. What about the retired naval officer in New York? Has he been on the circuit talking about this at all?
 
 [00:51:00] Al Bielek:  
 He has not. He is not reluctant to tell a story if somebody asks. But I and a person by the name of Preston Nichols are the only ones that ever asked him. And how I came to know of his involvement with it was the fact that Preston Nichols knew him, and suddenly one time, and this was back in 1988, the subject matter came up with the Philadelphia Experiment Act of 89, January February. And he says, " Oh, I know all about it." He says, " How come?" He says, " I was there." And Preston says, " I've got to get you on the phone with somebody."
@@ -1589,7 +1589,7 @@ This was in 1951.
 No, this was in 1940, late 43, early 44.
 
 [02:02:08] Art Bell:  
-And at that point, he was going to he was going to build a time machine.
+And at that point, he was going to build a time machine.
 
 [02:02:13] Al Bielek:  
 Yes, and he did.

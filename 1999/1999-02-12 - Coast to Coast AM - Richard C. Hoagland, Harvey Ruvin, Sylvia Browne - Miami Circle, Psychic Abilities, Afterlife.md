@@ -1211,7 +1211,7 @@ This is Leonard Nimoy with news of hope for anyone who's been diagnosed with can
 [01:59:34] Unknown Speaker 3:  
 Coast to Coast with Art Bell now on KOMO News Talk 1000.
 
-[02:00:00] Ross Mitchell:  
+[02:00:00] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may   reach Art at area code 702-727-1222, and you may call Art on the Wild Card Line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [02:00:51] Art Bell:  
@@ -1583,7 +1583,7 @@ Wow, Art Bell's now on when you're actually awake. Coast to Coast with Art Bell 
 [02:26:57] Art Bell:  
 Well, I just got a neat email. By the way, there are these kinds of devils. No question about it. I've known a few of these.
 
-[02:27:02] Ross Mitchell:  
+[02:27:02] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the Wildcard Line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [02:27:44] Art Bell:  
@@ -2281,7 +2281,7 @@ At 1:33, the 24-hour traffic network reports no blocking accidents or stalls on 
 [03:25:03] Unknown Speaker 3:  
 Coast to Coast with Art Bell now starts at 7 p.m. Only in Seattle on KOMO News Talk 1000.
 
-[03:25:30] Ross Mitchell:  
+[03:25:30] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard Line at area code 702-727-1295. To reach Art from outside the U.S., first, dial your access number to the U.S.A. Then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [03:26:28] Art Bell:  

@@ -3253,13 +3253,10 @@ Like what?
 There, I don't know what it was. It was patting my bed all night, and I would try to ignore it, and then it would shake the bed harder.
 
 [02:11:27] Art Bell:  
-It was
-
-[02:11:28] Caller 36:  
-And
+It was patting your bed?
 
 [02:11:28] Art Bell:  
-Patting your bed. I mean, like
+I mean, like
 
 [02:11:30] Caller 36:  
 Yeah,

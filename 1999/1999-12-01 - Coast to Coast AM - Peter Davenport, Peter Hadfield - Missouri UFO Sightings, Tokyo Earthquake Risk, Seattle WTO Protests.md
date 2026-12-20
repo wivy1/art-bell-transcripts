@@ -2053,11 +2053,8 @@ You're welcome.
 [03:06:14] Caller 19 (Lyotta):  
 I love you, and I love your show,
 
-[03:06:15] Art Bell:  
-And
-
-[03:06:16] Caller 19 (Lyotta):  
-You are a bringer of light and truth.
+[03:06:15] Caller 19 (Lyotta):  
+And you are a bringer of light and truth.
 
 [03:06:17] Art Bell:  
 I love you. Take care. Take care. East of the Rockies, you're on the air. Hi.

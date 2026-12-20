@@ -15,7 +15,7 @@ Then there is also the next item down. What I've been doing lately with ham radi
 
 This, I think, is in view of the war and what's going on with the scientists who are digging up the bacterial life and all the rest. I think this just goes right down that alley. Are you ready? Several scientists got together and decided they could do anything that God could do. Oh, they could change weather and create life and so forth. They met with God, the scientists did, and told him he could leave. We didn't need him anymore. God said, "Well then, okay, let's have a contest. The one that makes man first wins. If I win, I stay. If you win, you. If you win, I'll leave." The scientists all agreed. God reached down and picked up a handful of dirt. The scientists reached down and picked up a handful of dirt. God said, "No, no, no, no. Get your own dirt." Anyway, folks, it's coming.
 
-[00:22:02] Ross Mitchell:  
+[00:22:02] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:22:37] Art Bell:  
@@ -1292,7 +1292,7 @@ Well, the newspaper reports are sketchy because, of course, it's been classified
 [02:06:18] Art Bell:  
 Professor, hold tight. We're at the top of the hour. Well, you know, I just didn't know about that. I wonder how close whatever it is came to getting out.
 
-[02:07:35] Ross Mitchell:  
+[02:07:35] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:08:11] Art Bell:  

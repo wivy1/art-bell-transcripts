@@ -373,7 +373,7 @@ I plan to continue the research, and I. What I really have pointed out earlier i
 All right. Yeah. Yeah. Let me try this angle of attack. In the investigations that you've done of animal mutilations, how frequently have there been connected observations or reports of UFO activity?
 
 [00:42:13] John Altshuler:  
-I can't give you percentages, but out of the ones that have been currently unexplained, that have not been that have not been predator or surgical behavior or other natural causes, I would make a off-the-cuff guess probably somewhere around 50%.
+I can't give you percentages, but out of the ones that have been currently unexplained, that have not been predator or surgical behavior or other natural causes, I would make a off-the-cuff guess probably somewhere around 50%.
 
 There have been a number of cases where there's not been anything identified or anything unusual, no unusual light, and other situations that have been rather unusual lights that are unexplained. The observation of unmarked helicopters is going.
 
@@ -541,7 +541,7 @@ But even again, presuming they have the technological means, why is an awfully b
 [00:59:33] John Altshuler:  
 And to me, it the other thing that has been proposed, and I've heard this said, and I haven't said it. This isn't my thought, but I've heard it said time and time again that the government is doing this because there is a reality of UFOs, and because they recognize the reality of it, they are trying to confuse the public by launching unmarked helicopters to raise questions, to try and muddy the waters with information that isn't true.
 
-Now, I feel that if we were, if I were to be asked, and I would, and I would tell anybody this feeling, if I were to be asked, well, do you really believe that UFOs exist? My answer to you is very simple.
+Now, I feel that if we were, if I were to be asked, and I would tell anybody this feeling, if I were to be asked, well, do you really believe that UFOs exist? My answer to you is very simple.
 
 If you were to take every grain of sand in every beach in the entire world, think of how many grains of sand in one cup. But if you were to take it on every beach in the entire world, that you would not have the number of heavenly bodies in the universe. I counted every grain, and I think that to be true.
 
@@ -651,7 +651,7 @@ Yes.
 And in such rare instances, people do come to you after these sorts of appearances?
 
 [01:09:51] John Altshuler:  
-Not really. I haven't yet. And I would like to have some credible people approach me and be willing to help. Because I think it would be very, I think it would be very good scientifically, and I certainly think the scientific endeavor by more than one investigator would give a lot more speed to all of it.
+Not really. I haven't yet. And I would like to have some credible people approach me and be willing to help. Because I think it would be very good scientifically, and I certainly think the scientific endeavor by more than one investigator would give a lot more speed to all of it.
 
 [01:10:18] Art Bell:  
 Without asking you for specifics, because when I ask my question, it will be obvious why you would not give them. But is there anything that you have encountered that you would be hesitant to, or would not even talk about here.

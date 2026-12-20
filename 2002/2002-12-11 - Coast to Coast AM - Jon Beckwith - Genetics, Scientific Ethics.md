@@ -475,7 +475,7 @@ Oh, exactly.
 [01:04:41] Art Bell:  
 Ah, okay, professor. Hold tight. We're at the bottom of the hour. We'll be right back. Professor Jon Beckwith is my guest, and we're talking about genetics. From the high desert, I'm Art Bell, and this, of course, is Coast to Coast AM. Thank you, Mr. Spielberg.
 
-[01:06:00] Ross Mitchell:  
+[01:06:00] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:06:37] Art Bell:  
@@ -835,7 +835,7 @@ But of course, the human genome was sequence was just the beginning. It didn't t
 [01:45:55] Art Bell:  
 All right, professor, hold on. We're at the bottom of the hour. Information that would be very suitable
 
-[01:47:35] Ross Mitchell:  
+[01:47:35] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the Wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:48:09] Art Bell:  
@@ -1249,7 +1249,7 @@ Right. Well, you know, there are in some case there are supposedly safeguards. I
 [02:28:42] Art Bell:  
 Those would be safeguards in America, but you know, the Chinese, they just, they don't work things the same way. In fact, the Chinese line people up and shoot them for the organs. We'll be right back. Professor Jon Beckwith is my guest. Yes, do we have those kind of safeguards?
 
-[02:29:59] Ross Mitchell:  
+[02:29:59] Ross Mitchell (recording):  
 Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The Wild Card line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:30:58] Art Bell:  

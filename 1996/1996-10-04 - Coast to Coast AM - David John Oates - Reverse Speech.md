@@ -1567,7 +1567,7 @@ Correct.
 We're playing that person's speech in reverse.
 
 [01:23:44] David John Oates:  
-Correct. All I'm doing is quoting what they have said. You know, I'm not altering this. No, I understand. I'm not manipulating this. This is using their own words forwards and backwards. And this will be the trend of the future. Right. Which has examined forward and reverse.
+Correct. All I'm doing is quoting what they have said. You know, I'm not altering this. No, I understand. I'm not manipulating this. This is using their own words forwards and backwards. And this will be the trend of the future. Let us examine forward and reverse.
 
 [01:24:00] Art Bell:  
 All right, all right. Here's a question for you that goes with what we just did.

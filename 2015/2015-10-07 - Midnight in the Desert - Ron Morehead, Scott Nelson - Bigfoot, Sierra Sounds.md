@@ -601,7 +601,7 @@ Happening all over, it seems like.
 [00:51:28] Art Bell:  
 Gentlemen, hold tight. We're at a break, short one, albeit but a break. I'm Art Bell. And this is Midnight in the Desert, raging into the night.
 
-[00:52:45] Ross Mitchell:  
+[00:52:45] Ross Mitchell (recording):  
 Remember, when calling Midnight in the Desert, let the phone ring until answered. These calls are unscreened for your listening pleasure. Call 1-952-CALL-ART. That's 1-952-225-5278.
 
 [00:52:59] Art Bell:  
@@ -1005,7 +1005,7 @@ Dark Matter Network News. I'm Amy Martin. An anti-drone death ray will be up for
 
 Owners of the house which inspired the blockbuster film The Conjuring are reportedly suing Warner Brothers, following threats of violence and hordes of investigators looking to capture poltergeists in a Rhode Island farmhouse. The couple, who weren't the owners of the property at the time of the original paranormal incident, claim the property was inundated by curiosity seekers and trespassers who, at all hours of day and night, come to and on the property, approach and seek to enter the house, take photographs and videos, ignore the no trespassing signs, fences and barriers installed. The movie itself chronicles the real life memoirs of Ed and Lorraine Warren, the paranormal investigators made famous by the Amityville Horror incident. Also founded the oldest ghost hunting group in New England in 1952. The sequel to The Conjuring, scheduled to debut in 2016, will feature the Enfield poltergeist incident, also made famous by the Warrens, though many still consider the original incident to be a hoax. Butt dialing is currently putting a strain on emergency management systems all over the world. According to a study in San Francisco, over 30% of calls placed to the 911 are indeed accidental. For every accidental call, a dispatcher spends an average of one minute and 14 seconds to leave each number a voicemail message. This has been Amy Martin with Dark Matter Network News.
 
-[01:26:02] Ross Mitchell:  
+[01:26:02] Ross Mitchell (recording):  
 Midnight in the Desert doesn't screen calls. We trust you, but remember the NSA. Well, you know. To call the show, please dial 1-952-225-5278. That's 1-952-CALL-ART.
 
 [01:26:16] Art Bell:  

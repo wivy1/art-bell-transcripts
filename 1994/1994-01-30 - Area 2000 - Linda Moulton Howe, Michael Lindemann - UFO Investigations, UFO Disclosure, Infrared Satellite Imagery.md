@@ -465,7 +465,7 @@ Well, I think an experiment like that could be extremely valuable. My sense is t
 
 But Battelle was also commissioned to do a number of more covert studies to assess how the society would react to some of these issues. And because those studies have been sequestered ever since, I don't know anyone who can authoritatively say what what was in them. But the assumption has been that that they were not at all pleased by the way people would react.
 
-Now, the one model that is touted constantly is the one you've already mentioned, which we have the Orwell broadcast in Halloween of 1938, and it was, of course, it's hardly a scientific demonstration, but as a but as a sort of a symbol of how people react, it was extremely impressive. People don't react well at all when the reality is suddenly challenged.
+Now, the one model that is touted constantly is the one you've already mentioned, which we have the Orwell broadcast in Halloween of 1938, and it was, of course, it's hardly a scientific demonstration, but as a sort of a symbol of how people react, it was extremely impressive. People don't react well at all when the reality is suddenly challenged.
 
 [00:39:30] Art Bell:  
 Right, but there's been a lot of sightings under the bridge since then, and a lot of information and a lot of programs like the one we're doing right now, and I guess the question is, are we better prepared today than we were then?
@@ -532,7 +532,7 @@ All right. Suppose you were Michael in the government, well aware that we've had
 [00:45:41] Michael Lindemann:  
 Oh boy! It's a perfectly fair question, and I'm thinking here. Holy Moses, this guy's got some tough questions. What do you do? Sit up all night thinking of these things. It's a very fair question. What would we do?
 
-Well, I think we would we would have to first of all ask people to sit tight for some very important information, and then walk them through some historical background. I think that that's very important. I think what I think what happens right away is there's a breakdown in confidence, and what the people want is confidence that whoever is talking to them actually has the quote unquote answer.
+Well, I think we would we would have to first of all ask people to sit tight for some very important information, and then walk them through some historical background. I think that that's very important. I think what happens right away is there's a breakdown in confidence, and what the people want is confidence that whoever is talking to them actually has the quote unquote answer.
 
 Now that's going to be very tough, and that has been a tough problem from the get go, which is why I think the government has not done exactly what you say, and why? Frankly, I am not confident that they're going to anytime soon.
 
@@ -780,7 +780,7 @@ Yes.
 Would you? What would you then do? Would you go to the press and you? Would you tell your story? Would you blow the whole thing wide open?
 
 [01:07:16] Michael Lindemann:  
-Well, I'm not sure if I'm not sure if that would actually work because clearly, if they came to me in that fashion, they would know that they had perfect deniability. So I don't think I would have any grand leverage at that point. it would.
+Well, I'm not sure if that would actually work because clearly, if they came to me in that fashion, they would know that they had perfect deniability. So I don't think I would have any grand leverage at that point. it would.
 
 [01:07:31] Art Bell:  
 Well, you would have though a lot of hard information, and how could you continue doing what you're doing, without telling that story?
@@ -922,7 +922,7 @@ But at any moment, a government can say, "All right, clean slate. We are going t
 Present trends noted. Are we, in your opinion, headed to the end of this century? You gave two possibilities: one that we go over and we learn and we progress and we prosper, and the other that we fall down and fail at the last moment. What would you have to predict right now?
 
 [01:18:15] Michael Lindemann:  
-Truth is, it's a it's a toss up. All my indicators are that it is that it is absolutely a toss up. But I am, you might say, wired for optimism. I do believe we will pull it out, but by the skin of our teeth. It's going to be very scary, and there's going to be a lot of damage.
+Truth is, it's a it's a toss up. All my indicators are that it is absolutely a toss up. But I am, you might say, wired for optimism. I do believe we will pull it out, but by the skin of our teeth. It's going to be very scary, and there's going to be a lot of damage.
 
 [01:18:36] Art Bell:  
 Going to be a close one. All right, Michael Lindemann, hold on for a moment while we ID. Be right back to you.
@@ -992,7 +992,7 @@ Yes.
 How do you think it's going to be greeted? Since it represents a lot of documentation, how's it going to be greeted in the scientific community? Do you think?
 
 [01:25:09] Michael Lindemann:  
-Well, it's interesting because one of the one of the people that she showed it to was an eminent scientist who who took it very very seriously. He was not at all predisposed to believe this stuff, but when he looked at it, he said, "My lord, this is you know this is very impressive and it's very depressing." he said. In effect, that wasn't the exact word, but he said, "This gives me the impression of a very unfriendly universe."
+Well, it's interesting because one of the people that she showed it to was an eminent scientist who who took it very very seriously. He was not at all predisposed to believe this stuff, but when he looked at it, he said, "My lord, this is you know this is very impressive and it's very depressing." he said. In effect, that wasn't the exact word, but he said, "This gives me the impression of a very unfriendly universe."
 
 And, but I think what that points up is that it it is profoundly impressive and will indeed cause people to stop and look and assess.
 
@@ -1259,7 +1259,7 @@ I think it's just going to be called Roswell.
 Roswell,
 
 [01:41:16] Michael Lindemann:  
-And I think people should know that it is a that it is a somewhat fictionalized scenario, but based very very closely on the known evidence.
+And I think people should know that it is a somewhat fictionalized scenario, but based very very closely on the known evidence.
 
 Now, as for the fact that witnesses are dying off, you're quite right, caller, but there are more today still, more than 30 living eyewitnesses, firsthand eyewitnesses to the wreckage and/or the bodies.
 

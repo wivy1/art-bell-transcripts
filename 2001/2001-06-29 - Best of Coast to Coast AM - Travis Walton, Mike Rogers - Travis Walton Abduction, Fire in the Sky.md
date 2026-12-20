@@ -2023,7 +2023,7 @@ Yeah, Hollywood.
 You know, some of the things they did in the film, I can excuse. You know.
 
 [02:02:59] Art Bell:  
-Yeah, weren't you guys weren't you guys advisors to the film in some? Travis
+Yeah, weren't you guys advisors to the film in some? Travis
 
 [02:03:04] Travis Walton:  
 Was. Well, you know, in the early going that was the case, and and the script was already a script, in its earliest form. It was much more accurate, and then as time went on, as more and more people bought the script and it changed hands and but was sold to another person, another studio, and another producer. More and more people started pulling it this way and that way.

@@ -432,11 +432,8 @@ Or
 [00:27:05] Richard C. Hoagland:  
 And this is the one that I really love. He is off somewhere secretly editing his new ending, and that that's being shipped even as we speak to all the theaters.
 
-[00:27:13] Art Bell:  
-And
-
-[00:27:14] Richard C. Hoagland:  
-This has been done before. Remember, Art, I mentioned two thousand and one.
+[00:27:13] Richard C. Hoagland:  
+And this has been done before. Remember, Art, I mentioned two thousand and one.
 
 [00:27:18] Art Bell:  
 Yes.

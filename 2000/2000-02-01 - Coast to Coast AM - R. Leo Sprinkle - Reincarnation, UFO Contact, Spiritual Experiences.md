@@ -471,11 +471,8 @@ I think so. So many people I've talked with, they said, " Well, the government s
 
 Yeah, right.
 
-[00:54:12] Art Bell:  
-And
-
-[00:54:13] R. Leo Sprinkle:  
-Of course, credibility can be dealt with that way very easily. But integrity, to me, that's stronger. There's a there's a marvelous book by David Hawkins. He's an MD, PhD, psychiatrist. He's written a book called Power versus Force, and he has used muscle testing as a means of gathering information about levels of consciousness.
+[00:54:12] R. Leo Sprinkle:  
+And of course, credibility can be dealt with that way very easily. But integrity, to me, that's stronger. There's a there's a marvelous book by David Hawkins. He's an MD, PhD, psychiatrist. He's written a book called Power versus Force, and he has used muscle testing as a means of gathering information about levels of consciousness.
 
 [00:54:35] Art Bell:  
 What kind of testing?
@@ -827,11 +824,8 @@ Yes.
 [01:28:26] Caller 2 (Wayne):  
 And I think that it's a result of your laying in the pyramid long-term effect. Maybe it's opening up your psychic abilities.
 
-[01:28:31] Art Bell:  
-But
-
-[01:28:32] Caller 2 (Wayne):  
-Anyway, Doctor, good evening to you, sir.
+[01:28:31] Caller 2 (Wayne):  
+But anyway, Doctor, good evening to you, sir.
 
 [01:28:35] Art Bell:  
 That, by the way, sir, is called a wag, and that's a wild-ass guess.
@@ -887,11 +881,8 @@ Yes.
 [01:30:29] Caller 3 (Jeff Waller):  
 And my my comment is, a couple of times, I actually had an occasion to speak with him. On occasion, actually, only one time, actually, he actually divulges these these this information to me. But in one occasion, he was as a fighter pilot instructor, he was observing his squadron on the deck at of at a Nevada Nellis Air Force Base, I believe, and he observed an object come upon his wingtip. And these are things he told me. And only after I asked him, after knowledge of, I actually had to ask him under these questions, he he told me that he saw these things come upon his wingtip one time, and it followed him for five to seven minutes. He was on the deck in a T-33. This thing took off at a 45 degree angle, accelerated at a speed that he estimated in in excess of 10,000 miles an hour, made a right angle turn in the atmosphere at that rate of speed, of course, he did everything he could as he told me to keep him flying into a mountain, and landed it and went immediately to ops. He told me he was debriefed. He made no bones about it. The fact that the they recorded the information, it was a an instructional flight, and and all the information was sent on to the powers that be. And on another occasion, after this, of course, I was born in '60, and this was late '50s, and I was born in '60, and he was he was on at the Pentagon, and he had an occasion to to to get to know one of the women in Project Blue Book at the Pentagon, at the actual office in the Pentagon, which and was quite alarming to to understand that there were only five or eight or nine people involved in that actual project directly,
 
-[01:32:24] Art Bell:  
-And
-
 [01:32:24] Caller 3 (Jeff Waller):  
-One of the people was a woman who was the secretary, and he kind of humorously took her out on occasion and on occasion got her kind of tipsy at the officers' club, and the only time I ever saw my dad's goosebumps raise on his arms was when he told me what he what she said after after she got a little bit drunk, and she told him, Bob, all I do is shred papers, and you would freak out if I told you what I read and shred.
+And one of the people was a woman who was the secretary, and he kind of humorously took her out on occasion and on occasion got her kind of tipsy at the officers' club, and the only time I ever saw my dad's goosebumps raise on his arms was when he told me what he what she said after after she got a little bit drunk, and she told him, Bob, all I do is shred papers, and you would freak out if I told you what I read and shred.
 
 [01:33:00] Art Bell:  
 Man!

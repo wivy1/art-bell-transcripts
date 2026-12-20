@@ -313,7 +313,7 @@ Well, you got to be out here, but there's at least you know a few thousand Arabs
 [00:19:45] Art Bell:  
 All right, sir. I've got to hold it right there. You know, that's pretty dangerous thing to say because the suggestion, of course, is that because people are Arab extraction out there driving trucks, we're dead meat if war breaks out. I don't think it works that way. I really don't. They're not all terrorists out there. They're really not.
 
-[00:20:27] Ross Mitchell:  
+[00:20:27] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the Wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:22:03] Art Bell:  
@@ -1528,7 +1528,7 @@ Yes.
 [01:44:35] Art Bell:  
 Yeah, yeah, yes. You know, you're listen. I don't just don't have much more time here. Sorry. But wait a minute. That isn't what I wanted. That isn't what I wanted. That wasn't going to work right anyway. I've got a special piece of music I want for you. This works right. The words just fit just right. Yeah. You roll those war dice. You're rolling the dice.
 
-[01:46:47] Ross Mitchell:  
+[01:46:47] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:47:22] Art Bell:  

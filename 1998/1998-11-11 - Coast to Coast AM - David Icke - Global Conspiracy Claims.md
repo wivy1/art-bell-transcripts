@@ -389,7 +389,7 @@ Well, one of the things that I document in great detail in my last book, And the
 [00:57:31] Art Bell:  
 All right, hold it right there, David. David Icke is my guest. Get a pencil and paper when we come back. We'll tell you how to get his book. Go get that pencil and paper right now.
 
-[00:58:11] Ross Mitchell:  
+[00:58:11] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A., then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [00:58:55] Art Bell:  
@@ -481,7 +481,7 @@ When you're in fear of what other people think, you are no longer living your li
 [01:17:04] Art Bell:  
 All right, David, I think I've got it. Hold it right there for a moment. As we close this hour, we're going to take calls next hour. Yes, we are going to take calls. And I think David has made a very cogent presentation. If you would like his book, "And the Truth Shall Set You Free," call right now 1-800-321-9054. That's 1-800-321-9054. If you want a copy of this entire program, beginning to end, five hours, you can get it by calling 1-800-917-4278. I can well understand you might want a copy of this one. 1-800-917-4278 to get a copy of this program. That will do it for this hour. In some markets, when we get back, we'll take calls. Don't move.
 
-[01:18:35] Ross Mitchell:  
+[01:18:35] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial your access number to the U.S.A., then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the Wildcard Line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [01:19:18] Art Bell:  

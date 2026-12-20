@@ -2002,19 +2002,7 @@ No. That isn't what you read. You read about as far as an enigmatic thing happen
 So you are again. Let me say this: individual was responding to Richard's request for scientific testimony and backing and cooperation of what he's been posting on his website with respect to weather modification, and that's what this individual was responding to. Basically, saying, "Look, I've had it. I've had a long life, and if I go public on this, I'll be dead within forty-eight hours." That's what it boils down to.
 
 [01:33:45] Robert A.M. Stephens:  
-You have to go back and take everything you just read.
-
-[01:33:47] Art Bell:  
-Yes.
-
-[01:33:47] Robert A.M. Stephens:  
-In its entirety.
-
-[01:33:48] Art Bell:  
-Yeah.
-
-[01:33:48] Robert A.M. Stephens:  
-That wasn't. That was just one part of it. We can address that. That was just one part of it.
+You have to go back and take everything you just read in its entirety. That was just one part of it. We can address that. That was just one part of it.
 
 [01:33:52] Art Bell:  
 Ah, but not exactly an insignificant part of it. Richard, as I said earlier,

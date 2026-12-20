@@ -1732,7 +1732,7 @@ Now I will say I don't drink, I don't use drugs, I don't do any of that stuff. I
 They they were.
 
 [01:17:33] Art Bell:  
-Have you ever have you ever been under the care of a psychiatrist?
+Have you ever been under the care of a psychiatrist?
 
 [01:17:36] Preston Nichols:  
 No.

@@ -607,11 +607,8 @@ That list.
 [00:59:58] R. Scott Lemriel:  
 And they had a good vibration, but it scared him, and that has to do with another thing we'll talk about called implants and how they work. So he told them, he says, "I can't command the Soviet Union or the people not to give up all radioactive isotopes they're refining and making unstable and making bombs." And he knew he couldn't do that, so they basically said, "Look, we'll come back in a few years. Maybe you'll have a different heart." They left, but under treaty, and this is true: the treaty allows another group to approach Earth. They are not supposed to directly reveal themselves or intervene, so they broke the treaty to do this. But they met with Eisenhower a few months later, and those guys Were guys that really scared them because they weren't human, and they were very haughty. They had very, very eloquent, long, big ego type of names, imperial type names,
 
-[01:00:58] Art Bell:  
-And
-
-[01:00:59] R. Scott Lemriel:  
-They said, "Look, you can make a treaty with us to get some of our advanced extraterrestrial technology. We don't care if you give up your nuclear weapons." Eisenhower turned them down on the spot. He didn't like the way they felt, neither did the generals who were meeting with him. And they said, very cleverly, "If you don't sign a treaty with us to get the technology that you want, now that you've met us, we'll go to the Soviet Union and we'll make a treaty with them. We'll make them the preeminent power on this planet."
+[01:00:58] R. Scott Lemriel:  
+And they said, "Look, you can make a treaty with us to get some of our advanced extraterrestrial technology. We don't care if you give up your nuclear weapons." Eisenhower turned them down on the spot. He didn't like the way they felt, neither did the generals who were meeting with him. And they said, very cleverly, "If you don't sign a treaty with us to get the technology that you want, now that you've met us, we'll go to the Soviet Union and we'll make a treaty with them. We'll make them the preeminent power on this planet."
 
 [01:01:27] Art Bell:  
 Good threat.

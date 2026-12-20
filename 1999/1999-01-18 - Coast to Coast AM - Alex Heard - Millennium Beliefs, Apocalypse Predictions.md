@@ -286,11 +286,8 @@ No, I'm saying I don't think so.
 [00:13:39] Art Bell:  
 Oh, thank you.
 
-[00:13:39] Alex Heard:  
-But
-
-[00:13:40] Art Bell:  
-I mean, a lot of people do. They say that. I get emails, I get faxes, and they are convinced I am the Antichrist.
+[00:13:39] Art Bell:  
+But I mean, a lot of people do. They say that. I get emails, I get faxes, and they are convinced I am the Antichrist.
 
 [00:13:49] Alex Heard:  
 Well, I had an angry email on my website referring to you today.
@@ -695,7 +692,7 @@ Right, and you know White is very controversial. And I remember a few years ago 
 That's right.
 
 [00:33:35] Alex Heard:  
-And I find that very scary. I don't know, but my friend Chet Fleming found it so scary that he decided to get this patent to stop anybody from looking into it.
+And I find that very scary. I don't know why, but my friend Chet Fleming found it so scary that he decided to get this patent to stop anybody from looking into it.
 
 [00:33:46] Art Bell:  
 Okay, according to Dr. White, the only thing holding him back from doing this was the attachment of the spinal cord. Now, if you could attach the spinal cord, you could literally take a 70-year-old head and transplant it to a 20-year-old body.
@@ -1401,7 +1398,7 @@ You mean that look at the way that whole thing played out?
 Yeah, that's right.
 
 [01:05:53] Alex Heard:  
-Yeah, I mean, you know, that assignment was made. He was he'd been writing for the magazine a long time. Is one of the best writers there, and he was really going to go over there, obviously with nothing in mind like that. He was just going to try to write about the fact that Everest these days is overcrowded and overworked, and there are just too many people up there.
+Yeah, I mean, you know, that assignment was made. He was he'd been writing for the magazine a long time. He's one of the best writers there, and he was really going to go over there, obviously with nothing in mind like that. He was just going to try to write about the fact that Everest these days is overcrowded and overworked, and there are just too many people up there.
 
 [01:06:15] Art Bell:  
 Right,
@@ -3495,7 +3492,7 @@ Yeah, but whoa, whoa, whoa, whoa, whoa! Hold on. That's where that theory breaks
 Right, but even the internet. Once a long distance call is established, there has to be there is a two well, there's a four wire circuit seized between point A and point B for the duration of that call. All long distance calls are four wire circuits. In other words, the talking path in one direction is on a pair of wires.
 
 [02:40:30] Art Bell:  
-No, I understand that. That's for a long distance connection. That's not what we're talking about here. We're talking about people have massive bandwidth available.
+No, I understand that. That's for a long distance connection. That's not what we're talking about here. We're talking about people who have massive bandwidth available.
 
 [02:40:38] Caller 14 (Dave):  
 Yeah, but that massive bandwidth is simply a whole bunch of those long distance connections. And let's talk about the call from Las Vegas to Chicago. Let's say.

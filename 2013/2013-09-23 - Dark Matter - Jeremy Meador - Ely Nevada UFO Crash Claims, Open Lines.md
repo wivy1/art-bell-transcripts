@@ -2303,10 +2303,10 @@ Guided, yeah, maybe you were guided.
 Well, and see, that's not the only experience of a psychic, I guess, nature that I've had in the mid '80s. I studied with a psychic, and the very first day of class, there were about a dozen people in the class, none of whom I met, I had ever known before. And the first exercise that we did was to hold an object owned by somebody else. Okay, I held this woman's ring. I guess it was or a bracelet, and picked up vibes or impressions of her home.
 
 [03:17:03] Art Bell:  
-I
+I believe it.
 
 [03:17:03] Caller 22:  
-Believe it. A half a dozen things. No,
+About a half a dozen things. No,
 
 [03:17:05] Art Bell:  
 I believe it, and probably more than that-things about her life and the rest of what might come along with something like that. You can do that. You might try it. Pick up an object that belongs to somebody else and just have some quiet time. You know, in this day and age, we don't have much quiet time. As I mentioned earlier, we have the internet, we have Facebook, we have a million different things to occupy our minds, and we have very little downtime, very little quiet time. But if you want to try an experiment, you want to have some fun. If this kind of thing for you is fun, then give it a shot. Pick up an object of somebody else that belongs to somebody else. Don't be seen marching away with it. But if you can do it reasonably, hold on to something and see what you get. It requires, as I mentioned, quiet time. Dark matter. You're on the air. Hi,

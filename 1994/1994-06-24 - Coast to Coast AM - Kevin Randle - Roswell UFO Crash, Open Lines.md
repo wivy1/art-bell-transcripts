@@ -454,7 +454,7 @@ Oh, that's wonderful. I've, I've interviewed Michael Lindemann, and he is a grea
 Absolutely, yes.
 
 [00:39:49] Art Bell:  
-All right, again, where is it? How do people, how do people get in? What do they have to cough up?
+All right, again, where is it? How do people get in? What do they have to cough up?
 
 [00:39:55] Kevin Randle:  
 Well, it says here they have to cough up 15 bucks, and for that you get all three of us talking about our research, and it's at the Red Lion Lloyd Center in downtown Portland, Oregon. And for ticket information in this area, they can call 224-8499.
@@ -598,7 +598,7 @@ There you go. We've had that before. Anyway, my question: it's so hard for me to
 For the scientific community, there - the, the evidence they require is somewhat different than the evidence we've been searching for. We need to prove the case so we know where to look for the proper evidence, I guess.
 
 [00:49:08] Caller 2 (Stan):  
-Okay. Now, so how do they how do they explain? I mean, the Roswell's been around forever. I can't believe there haven't been ten thousand scientists that aren't curious. But how, how do they explain the absolute evidence of the pyramids and that they could not have been built by anybody here?
+Okay. Now, so how do they explain? I mean, the Roswell's been around forever. I can't believe there haven't been ten thousand scientists that aren't curious. But how, how do they explain the absolute evidence of the pyramids and that they could not have been built by anybody here?
 
 [00:49:23] Art Bell:  
 All right, thank you. The pyramids - have you looked into that at all, Kevin?
@@ -834,7 +834,7 @@ Anyway, like the guy was talking before said, "Where was it coming from?" I hear
 Well, or from Earth at some prior civilization, yes.
 
 [01:02:08] Kevin Randle:  
-Or they could be, they could be from the Earth in the future, coming back through time travel to take a look at us as well.
+Or they could be from the Earth in the future, coming back through time travel to take a look at us as well.
 
 [01:02:13] Art Bell:  
 Yeah, there's another one.

@@ -1671,16 +1671,16 @@ So, okay.
 So,
 
 [01:50:57] Art Bell:  
-It's not a bad
+It's not a bad idea.
 
 [01:50:58] Michael Marcum:  
-Idea. It's actually an idea. It
+It's actually an idea.
 
 [01:50:59] Art Bell:  
-Is.
+It is.
 
 [01:51:00] Michael Marcum:  
-Mean, in one of your original callers from back the from '95, they asked me if I was going to be publishing. Well, I'm not your typical. Basically, one of your other like one of your other guests. Most of your other guests already have like a book published or whatever, and then they go on your show to promote it.
+I mean, one of your original callers from back from '95, they asked me if I was going to be publishing. Well, I'm not your typical. Basically, one of your other like one of your other guests. Most of your other guests already have like a book published or whatever, and then they go on your show to promote it.
 
 [01:51:15] Art Bell:  
 Yes, I know you don't have a book to sell, right?
@@ -2019,19 +2019,16 @@ So your family or anybody like keep any of your stuff? I mean, do you have any p
 Would be like I basically had to start over. So I'm sure basically I don't know well what happens to stuff when somebody disappears for two years.
 
 [02:09:24] Art Bell:  
-You will hear when you listen to the rest of the show about his ID being gone, about
-
-[02:09:29] Michael Marcum:  
-It
+You will hear when you listen to the rest of the show about his ID being gone.
 
 [02:09:30] Art Bell:  
-A lot. Trust me. I more
+About a lot. Trust me.
 
 [02:09:33] Michael Marcum:  
-Or less I basically I basically was in the same boat for with somebody somebody's house burning down and with with every all their possessions inside. I basically in 2000 I had nothing. So I
+More or less, I basically was in the same boat with somebody's house burning down and with all their possessions inside. Basically, in 2000, I had nothing.
 
 [02:09:45] Art Bell:  
-Imagine when you went back to yeah when you went back to the warehouse I'm sure it was just a gigantic depressing moment.
+I imagine when you went back to the warehouse, I'm sure it was just a gigantic depressing moment.
 
 [02:09:53] Michael Marcum:  
 Oh yeah, I

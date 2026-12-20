@@ -491,7 +491,7 @@ I'll go take another look tomorrow.
 All right. The reason I say this is because I was sent the original thirty-five millimeter photograph. I scanned that in myself.
 
 [00:43:01] Kevin Randle:  
-Well, but what I'm saying, what I'm saying is it's so easy to even create a negative in today's environment. Yes. That that it's almost impossible for even the experts to tell whether or not that's been manipulated with some kind of a computer program.
+Well, but what I'm saying is it's so easy to even create a negative in today's environment. Yes. That that it's almost impossible for even the experts to tell whether or not that's been manipulated with some kind of a computer program.
 
 [00:43:15] Art Bell:  
 Okay, so then photographic evidence, whether it's a still photograph or even video, video, no matter how good it is, it's not going to be accepted.
@@ -500,7 +500,7 @@ Okay, so then photographic evidence, whether it's a still photograph or even vid
 I in today's environment, we've got a real problem with that, and in fact, I just saw something somewhere on the web today talking about a video toaster for for under ten thousand dollars. Now I know when they originally came out, they were half a million dollars or more.
 
 [00:43:41] Kevin Randle:  
-A video toaster? It's a it's a piece of equipment that allows you to manipulate video tapes. And I have a friend, Russ Estes, who showed me how easy it was for him to create a very good looking video tape of a flying saucer with the equipment that he has at at his studio. And so we've got a real problem with looking at that sort of thing today. So we need, if if you've got video tape of a flying saucer or an object, who has impeccable credentials or multiple witness. Now, if you get if you get videotape of the same object from two or three locations, it's going to be very hard for someone to fake that.
+A video toaster? It's a it's a piece of equipment that allows you to manipulate video tapes. And I have a friend, Russ Estes, who showed me how easy it was for him to create a very good looking video tape of a flying saucer with the equipment that he has at at his studio. And so we've got a real problem with looking at that sort of thing today. So we need, if if you've got video tape of a flying saucer or an object, who has impeccable credentials or multiple witness. Now, if you get videotape of the same object from two or three locations, it's going to be very hard for someone to fake that.
 
 [00:44:26] Art Bell:  
 All right. All right.
@@ -508,7 +508,7 @@ All right. All right.
 What about Phoenix? Phoenix is a good example of that. Sightings over Phoenix were seen by thousands, and they've got videotape as well. Where does that investigation stand?
 
 [00:44:39] Kevin Randle:  
-My understanding is they're still in the process of investigating it because it's a fairly it's a fairly recent activity, and you have to take a look at the whole body of evidence that is available from that. And if you've got, as I say, videotape from two or three cameras from two or two or three sources, and you have people who are credible people, such as you and I. I mean, you wouldn't be out there faking a video of a flying saucer, neither would I. No, we don't have a history of creating those sorts of of hoaxes, if you will. Then, then you begin to to assemble some some very credible evidence. But I think the point that we need to take a look at, and and you allude to it, so another sighting of of lights in the sky, or even a daylight disc, isn't going to help us. If we start building the cases from a scientific standpoint and looking at the evidence very very carefully, and taking the the witness testimony and asking all the questions that should be asked, not just the ones we want to hear the answers for, and put together a solid body of evidence. Even if we do not have a bit of metal, we're still going to be able to put together some very credible cases. And when those opportunities to collect the bits of metal have come about, the scientific community have ignored them. Chris Styles and Don Ledger in Nova Scotia have just spent the last couple of years investigating the Shag Harbour case from October of 1967.
+My understanding is they're still in the process of investigating it because it's a fairly recent activity, and you have to take a look at the whole body of evidence that is available from that. And if you've got, as I say, videotape from two or three cameras from two or two or three sources, and you have people who are credible people, such as you and I. I mean, you wouldn't be out there faking a video of a flying saucer, neither would I. No, we don't have a history of creating those sorts of of hoaxes, if you will. Then, then you begin to to assemble some some very credible evidence. But I think the point that we need to take a look at, and and you allude to it, so another sighting of of lights in the sky, or even a daylight disc, isn't going to help us. If we start building the cases from a scientific standpoint and looking at the evidence very very carefully, and taking the the witness testimony and asking all the questions that should be asked, not just the ones we want to hear the answers for, and put together a solid body of evidence. Even if we do not have a bit of metal, we're still going to be able to put together some very credible cases. And when those opportunities to collect the bits of metal have come about, the scientific community have ignored them. Chris Styles and Don Ledger in Nova Scotia have just spent the last couple of years investigating the Shag Harbour case from October of 1967.
 
 [00:46:14] Art Bell:  
 I don't know about that.
@@ -526,7 +526,7 @@ It's my opinion that there has been no good scientific investigation of the UFO 
 All right, and blue book blue book concluded, didn't it, at the very end, that whatever it is, it's not a threat to national security. Wasn't that in their final statement?
 
 [00:48:57] Kevin Randle:  
-That was what that was what they always they always played off. Well, it's no threat to national security. We have done our job because it doesn't threaten the national security. We don't have to look at this anymore.
+That was what they always they always played off. Well, it's no threat to national security. We have done our job because it doesn't threaten the national security. We don't have to look at this anymore.
 
 [00:49:07] Art Bell:  
 All right, I have interviewed officers who were in missile silos in this country who said that UFOs hovered over their installations. That UFOs, in fact, deactivated some intercontinental ballistic missiles. I've had other people tell me that story is absolutely accurate, but I actually talked to one of the officers. 2020, long time ago, I think it was, did a story on a UFO that hovered over a Russian similar installation and began activating an ICBM. Now, whatever UFOs are, it seems to me that if they're doing that kind of thing, if they're not a threat to national security, then the people in Washington have their heads in a very dark place indeed.
@@ -682,7 +682,7 @@ Now, one of the statements I read was that someone was told mankind's going to b
 All right, ma'am, let me form that into a question for you, Kevin. She's right. When you look at contact the vast majority of them appear to include experimentation that has to do with reproduction or genetics. Is that a fair conclusion?
 
 [01:05:28] Kevin Randle:  
-I'm not sure that it's fair to say the vast majority of them. There is a there is a majority of them that's when you collect the data from people who claim to have been abducted is suggestive of some kind of genetic manipulation and experimentation.
+I'm not sure that it's fair to say the vast majority of them. There is a majority of them that's when you collect the data from people who claim to have been abducted is suggestive of some kind of genetic manipulation and experimentation.
 
 [01:05:46] Art Bell:  
 Yes. And then let's talk about the first little bit of what she said. In your opinion, you know what the Brookings report is, was,
@@ -1033,7 +1033,7 @@ Uh huh. Yeah.
 Kevin,
 
 [01:35:12] Kevin Randle:  
-There have been there have been suggestions that life on Earth was transplanted from other planets in other solar systems a long time ago. I think that that we have been, and I say we, the human race has been on Earth long enough that we've evolved through various stages. I think the fossil record is very clear about that. Well, maybe I shouldn't say very clear because they keep changing what the fossil record says. Yes, they do. It seems to be that there there is good solid evidence that we we Homo sapiens have been around for four or five million years now, which is not to say that some time prior to that we couldn't have been transplanted to Earth. But it seems that that life originated on Earth through a series that are not ET driven.
+There have been suggestions that life on Earth was transplanted from other planets in other solar systems a long time ago. I think that that we have been, and I say we, the human race has been on Earth long enough that we've evolved through various stages. I think the fossil record is very clear about that. Well, maybe I shouldn't say very clear because they keep changing what the fossil record says. Yes, they do. It seems to be that there there is good solid evidence that we we Homo sapiens have been around for four or five million years now, which is not to say that some time prior to that we couldn't have been transplanted to Earth. But it seems that that life originated on Earth through a series that are not ET driven.
 
 [01:36:03] Art Bell:  
 All right, all right, Kevin. Hold on. We'll do another half hour with Kevin Randle. I'm Art Bell, and this is the CBC Radio
@@ -1446,7 +1446,7 @@ Yeah, absolutely. That you, if you go far enough in a straight line from the Ear
 Well, if you look at what conventional science says about the Big Bang, it it seems to look out about fifteen billion years and say the the objects that we can see as far as we can see are it's about fifteen billion years, and that the Big Bang all began from one central point and through began throwing objects in an outward direction, and the most distant we can see is about fifteen billion years out. Well, a really good question is what's beyond that.
 
 [02:04:13] Kevin Randle:  
-And I think if we could see if we could see, then there would be objects behind that because every time we've limited ourselves on how far we can see out from from the Earth, new technology pushes that limit back. Because I seem to remember twenty five years ago reading something that we could see about six billion years out, and now it's fifteen billion years. And the Hubble is pushing that back even further. So, yeah,
+And I think if we could see, then there would be objects behind that because every time we've limited ourselves on how far we can see out from from the Earth, new technology pushes that limit back. Because I seem to remember twenty five years ago reading something that we could see about six billion years out, and now it's fifteen billion years. And the Hubble is pushing that back even further. So, yeah,
 
 [02:04:40] Art Bell:  
 Who knows? All right. Well, then, what is that going to do to the whole Big Bang theory? Does it mean there was more than one Big Bang? That there are other that there's there is something beyond? I mean, you have to imagine there is something beyond that fifteen billion light year mark.

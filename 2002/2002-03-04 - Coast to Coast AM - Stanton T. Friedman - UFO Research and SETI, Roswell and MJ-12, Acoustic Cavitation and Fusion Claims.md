@@ -4,7 +4,7 @@
 **Guest:** Stanton T. Friedman  
 **Topics:** UFO Research and SETI, Roswell and MJ-12, Acoustic Cavitation and Fusion Claims  
 
-[00:00:46] Ross Mitchell:  
+[00:00:46] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:01:23] Art Bell:  
@@ -616,7 +616,7 @@ Yeah, and you know, friendly-I'd say neutral. They're here out of enlightened se
 [00:47:12] Art Bell:  
 Well, when we get back from the break, tell me what it is about blowing up this green little dot in all that is that would make a damn bit of difference to anybody? Stanton Friedman is my guest. He's a nuclear physicist. Why would they care if we blew ourselves to smithereens or poisoned ourselves? Then they'd have lots of real estate. I mean, why would they care? Be right back.
 
-[00:49:17] Ross Mitchell:  
+[00:49:17] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:49:52] Art Bell:  
@@ -1546,7 +1546,7 @@ Well, you know what? A major contributor to the American Humanist Association, w
 [01:58:49] Art Bell:  
 All right, hold it right there, Stanton. That is the way to find out where it's all coming from, isn't it? Many aspects seem very well financed, and we should follow the money. I'm Art Bell.
 
-[01:59:55] Ross Mitchell:  
+[01:59:55] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye from west of the Rockies, dial 1-800-618-8255 East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:00:32] Art Bell:  

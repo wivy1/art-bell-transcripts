@@ -1511,7 +1511,7 @@ Well, it takes something a bit less extreme. People who are on major medicine, d
 You have to have insulin.
 
 [02:27:20] Edward Yourdon:  
-Insulin has to be refrigerated. There are people who have tracked down the very interesting statistic that one company in Denmark produces 50 percent of the world supply of insulin. So, if Denmark goes down, you're going to have insulin shortages. If electricity drops out within a short period of time, the insulin loses its effectiveness. So, I mean, and a number of people who are very dependent on the infrastructure running properly really ought to be quite concerned about this.
+Insulin has to be refrigerated. There are people who have tracked down the very interesting statistic that one company in Denmark produces 50 percent of the world supply of insulin. So, if Denmark goes down, you're going to have insulin shortages. If electricity drops out within a short period of time, the insulin loses its effectiveness. So, I mean, blind people and diabetics and a number of people who are very dependent on the infrastructure running properly really ought to be quite concerned about this.
 
 [02:27:55] Art Bell:  
 So like always, the poor, the sick, the third world nations, they're all going to be the first to suffer the most.

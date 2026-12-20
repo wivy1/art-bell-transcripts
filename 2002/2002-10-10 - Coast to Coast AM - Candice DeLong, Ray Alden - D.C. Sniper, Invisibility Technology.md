@@ -286,7 +286,7 @@ Yeah, I guess not. Right. Hold on, hold on, Candice. Yeah, he left a message in 
 [00:20:59] Art Bell:  
 There's very, very little points in fearing what you cannot control, and yet people still do, and that means something. We'll talk about that in a moment.
 
-[00:21:32] Ross Mitchell:  
+[00:21:32] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye from West of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:22:12] Art Bell:  
@@ -1671,7 +1671,7 @@ I'm meeting with two of the top fifteen defense contractors over the next two we
 [02:04:33] Art Bell:  
 Yeah. Well, there's some problems. Ray, hold on. We're at the top of the hour. When we get back, I'm going to begin taking some phone calls for Ray Alden, who's got a workable, real patent for a cloaking device, a device to render things or people or assets, as he calls them, invisible, invisible to the human eye and beyond. If you have any questions about this emerging technology, we'll open phone lines at the top of the hour here. After the top of the hour, and see what Ray has to say. I'm Art Bell from the High Desert. This is Coast to Coast AM.
 
-[02:06:44] Ross Mitchell:  
+[02:06:44] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:07:21] Art Bell:  
@@ -1941,7 +1941,7 @@ If they wanted to commit enough resources to do it, they could.
 [02:25:08] Art Bell:  
 They could. So there is enough information in that patent if you were to read it and apply it to build it. Right. All right, Ray. Hold on. We're at bottom of the hour. Ray Alden is my guest. We're talking about cloaking.
 
-[02:26:58] Ross Mitchell:  
+[02:26:58] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:27:51] Art Bell:  
