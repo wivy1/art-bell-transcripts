@@ -493,7 +493,6 @@ And and the same thing holds for prudence. I mean, all
 [00:52:51] Art Bell:  
 Right.
 
-[00:52:51] Art Bell:  
 Well, I am not saying that Shramek's photograph was a fraud at all, and as a matter of fact, there's quite a bit of evidence that it is what it was. Now, whether it was a star, which astronomers say, or not, I I don't know. I have no way of knowing.
 
 [00:53:08] Ed Dames:  

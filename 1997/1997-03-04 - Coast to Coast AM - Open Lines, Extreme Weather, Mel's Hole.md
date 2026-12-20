@@ -4569,10 +4569,8 @@ It's cold, about sixteen to twenty degrees below zero. And as we speak, I'm look
 [03:04:08] Caller 66:  
 Ah,
 
-[03:04:08] Caller 66:  
 Yeah. What?
 
-[03:04:08] Caller 66:  
 The problem in North Dakota, you were saying. I'm driving east on Highway 15. Problem in North Dakota, you were saying. You know, look to the east and then kind of off to the north and up.
 
 [03:04:16] Art Bell:  

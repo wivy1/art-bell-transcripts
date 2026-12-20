@@ -807,11 +807,10 @@ Yeah, well, that like Kobe, that sounds like a good place to have, you know, whe
 [01:09:18] Art Bell:  
 Okay.
 
-[01:09:18] Art Bell:  
-Do you do you have a question? Or
+Do you have a question?
 
 [01:09:20] Caller 6:  
-Maybe just as unimportant.
+Or maybe just as unimportant.
 
 [01:09:23] Art Bell:  
 Do you have a question?

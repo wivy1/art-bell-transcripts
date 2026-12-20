@@ -937,7 +937,6 @@ Well, first of all, once you have the target, what you're going to do is you are
 [01:17:19] Art Bell:  
 Yeah.
 
-[01:17:19] Art Bell:  
 Oh, yeah.
 
 [01:17:20] Evelyn Paglini:  

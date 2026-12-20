@@ -2384,7 +2384,6 @@ Oh yeah, jumps around. I'm sorry.
 [02:42:13] Caller 41:  
 Thank you.
 
-[02:42:13] Caller 41:  
 Yeah, I enjoy your program.
 
 [02:42:15] Art Bell:  

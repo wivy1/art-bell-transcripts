@@ -452,7 +452,7 @@ Remember when there was no television.
 I remember the first round little TV that came in a giant box. My dad put an antenna out on the fence, and lo and behold, images appeared. So that dates me.
 
 [00:58:44] Jim Marrs:  
-Right, but I'm saying, you know, I'm still thinking myself as a young guy. I'm just a little over fifty, and yet, when I was like you know eight, nine, ten years old, there was no television. We listened to radio.
+Right, but I'm saying, you know, I still think of myself as a young guy. I'm just a little over fifty, and yet, when I was like you know eight, nine, ten years old, there was no television. We listened to radio.
 
 [00:58:58] Art Bell:  
 Yeah.
@@ -461,7 +461,7 @@ Yeah.
 That was it.
 
 [00:59:00] Art Bell:  
-Sure, I remember radio too. Early days when radio told stories. Actually, you know, a lot of ways we've come full circle because here we are doing the kind of thing we're doing right now, which is not that far flung from what was done then on radio. Interesting, huh?
+Sure, I remember radio too. Early days when radio told stories. Actually, in a lot of ways we've come full circle because here we are doing the kind of thing we're doing right now, which is not that far flung from what was done then on radio. Interesting, huh?
 
 [00:59:17] Jim Marrs:  
 It is. What goes around comes around.

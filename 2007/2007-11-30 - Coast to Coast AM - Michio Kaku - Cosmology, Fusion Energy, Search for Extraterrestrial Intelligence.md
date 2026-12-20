@@ -395,7 +395,7 @@ Some people were like flipped out and said, "This is nonsense. This is science f
 That's right.
 
 [00:44:37] Michio Kaku:  
-Well, not anymore. Since I came on your show, there have been a lot of papers published on parallel universes. So much now that it's mainstream, and the latest Scientific American has a whole article devoted to parallel universes. So the point is that if our universe is a bubble, and is it's expanding out of control, so that the surface of the bubble is going to get colder and colder in the future, we may have to leave our bubble. We may have to create a little baby bubble, which Stephen Hawking calls a baby universe. Leave our universe and attach ourselves to a younger universe, and perhaps start all over again. So this may seem far-fetched, but again, a technology trillions of years from now may have the ability to, you know, punch a hole in space, leap through eleven-dimensional hyperspace into another parallel universe to start all over again.
+Well, not anymore. Since I came on your show, there have been a lot of papers published on parallel universes. So much now that it's mainstream, and the latest Scientific American has a whole article devoted to parallel universes. So the point is that if our universe is a bubble, and is it's expanding out of control, so that the surface of the bubble is going to get colder and colder and colder in the future, we may have to leave our bubble. We may have to create a little baby bubble, which Stephen Hawking calls a baby universe. Leave our universe and attach ourselves to a younger universe, and perhaps start all over again. So this may seem far-fetched, but again, a technology trillions of years from now may have the ability to, you know, punch a hole in space, leap through eleven-dimensional hyperspace into another parallel universe to start all over again.
 
 [00:45:35] Art Bell:  
 Well, that's all very interesting. But actually, having listened to you over the years, I know that the chances of our making it that far are well, there was a lady here in Pahrump, Nevada, who not very long ago hit $18 million on a penny slot machine.
@@ -899,7 +899,7 @@ Theoretically, they could be out that far, right?
 Right. However, these intelligent life forms may be centuries, millennia, millions of years old. They could be quite ancient, and they could be much wiser than us. They maybe have access to tremendous amounts of energy that can be detected over thousands of light years. Or even if they disintegrated and killed themselves, their radiation would live on even after their death, and that would be picked up by our radio telescopes. So my only point is not that we're going to find evidence of extraterrestrial intelligence, but we have the best shot in a generation. The best, you know, the convergence of two technologies: Kepler going up next year in orbit. The French already have a satellite in orbit, by the way, the CoRoT satellite. It's smaller, and the CoRoT satellite is already looking for Earth-like twins in outer space, and also this massive influx of energy, massive influx of money from Paul Allen. These two factors are beginning to mean that we're entering the golden age of possibly making contact with intelligent life.
 
 [01:37:00] Art Bell:  
-You remember the beginning of contact when the signal got weaker and weaker the further out you got.
+You remember the beginning of contact when the signal got weaker and weaker and weaker and weaker the further out you got?
 
 [01:37:07] Michio Kaku:  
 Okay,
@@ -1454,7 +1454,7 @@ Nuclear energy would not be economical unless the taxpayer had had funded resear
 Here's another taxpayer, Harry in Texas. You're on with Dr. Kaku.
 
 [02:24:26] Caller 10 (Harry):  
-Thank you. I'm an amateur astronomer, and I just have a craving for books. And let me run a scenario by you. I'd like your comments on it. To me, the question of is there life out there is not a matter of logistics or finding luck or whatever. It's more a matter of timing since we all originated apparently from a big bang. All the ingredients are there elsewhere. It's a matter of timing. When does it evolve into something that can sustain life? So what I think about is well, what is the universe for? What is it doing? What is it trying to accomplish? And it seems to always fall back to motion, vibration, frequency. Every solar system is a giant armature. Every galaxy a giant armature, and so.
+Thank you, thank you. I'm an amateur astronomer, and I just have a craving for books. And let me run a scenario by you. I'd like your comments on it. To me, the question of is there life out there is not a matter of logistics or finding luck or whatever. It's more a matter of timing since we all originated apparently from a big bang. All the ingredients are there elsewhere. It's a matter of timing. When does it evolve into something that can sustain life? So what I think about is well, what is the universe for? What is it doing? What is it trying to accomplish? And it seems to always fall back to motion, vibration, frequency. Every solar system is a giant armature. Every galaxy a giant armature, and so.
 
 [02:25:15] Art Bell:  
 Sounds a lot like string theory to me.

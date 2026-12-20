@@ -1340,7 +1340,7 @@ One of these sort of strange theories about what's going on in the universe is t
 Yes,
 
 [02:10:27] Richard Massey:  
-And that the dark matter. So and these might be reasonably near to each other, but in some different dimension, and that dark matter is not actually dark matter at all; it's just ordinary matter on this different universe, and that gravity travels between this between these two universes, and we see sort of a shadow or an echo of this ordinary matter, which we interpret as we see its gravitational effects because the gravity travels through the between the universes, but we don't see any dark and we don't see any matter there, and that's yeah, it's a really interesting idea about what the dark matter might be, but again, we haven't really got up to the point of proving any of that yet, so it's still speculation at this stage, but really interesting stuff.
+And that the dark matter. So and these might be reasonably near to each other, but in some different dimension, and that dark matter is not actually dark matter at all; it's just ordinary matter on this different universe, and that gravity travels between this between these two universes, and we see sort of a shadow or an echo of this ordinary matter, which we interpret as we see its gravitational effects because the gravity travels between the universes, but we don't see any matter there, and that's a really interesting idea about what the dark matter might be, but again, we haven't really got up to the point of proving any of that yet, so it's still speculation at this stage, but really interesting stuff.
 
 [02:11:11] Art Bell:  
 Okay, somebody calling himself Ratman in Hoagie Land. You're on with Professor Massey.

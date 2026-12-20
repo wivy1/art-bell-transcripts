@@ -41,10 +41,10 @@ Yes, I am. The reason I'm happy is because since it's fake to begin with, the so
 Bottom of the article says NASA spokesman Doug Isbell said the Europa proposals quote just didn't make the cut end quote. Now, what the hell does that mean? Didn't make the cut. It's more interesting than any other thing that I can think of to go to out there, and it didn't make the cut. How did it miss the cut?
 
 [00:13:38] Richard C. Hoagland:  
-Exactly. Obviously, what we need to find out is how this decision was arrived at. Whether somebody didn't have their Wheaties this morning, you know, the guy on the wrong side of the bed. Maybe they
+Exactly. Obviously, what we need to find out is how this decision was arrived at. Whether somebody didn't have their Wheaties this morning, you know, they got up on the wrong side of the bed.
 
 [00:13:48] Art Bell:  
-Throw darts, you know, with planets and and
+Maybe they throw darts, you know, with planets and and
 
 [00:13:51] Richard C. Hoagland:  
 Moons. One of the things you ought to do is next week you should pick up the phone and call John Delaney, who is the oceanographer at the University of Washington, who invited me to go down in the bathosphere or the Alvin,
@@ -53,7 +53,7 @@ Moons. One of the things you ought to do is next week you should pick up the pho
 Right,
 
 [00:14:03] Richard C. Hoagland:  
-To look at some of these underwater smokers that we believe are the analogs, right, of the volcanoes on the seafloors of Europa,
+To look at some of these underwater smokers that we believe are the analogs of some of the volcanoes on the seafloors of Europa,
 
 [00:14:11] Art Bell:  
 Right.
@@ -80,7 +80,7 @@ Could it be the people at NASA have just been reading too much Arthur C. Clarke 
 I doubt it. What I think this is indicative of is a much more interesting and serious revelation about this hidden agenda, because you know that at the major press conference, the one that was held on April ninth, the one thing that was glaringly missing from all the excitement and celebration and all that was our work seventeen years ago, which laid out the scenario, which predicted the ocean, predicted the biology, predicted the conditions, et cetera, et cetera. That's not our, you know, and I'm going to try to do this in a way that doesn't appear self-serving, but that's not the way you play the game. History is replete with people who have, in some quiet garret, penned a theory, and then science caught up with a technology to measure or find out or whatever, 20, 30, 40, 50 years later, and they're remembered. In this case, NASA politically could not remember me because I come, as Jay Ingram said, the guy who wrote for the Toronto Star a few weeks ago, I come with baggage. I come with Sedonia. I come with the moon. I come claiming that a tiny part of NASA has been manipulating the rest of the agency and the rest of all of this, and has hidden most of the neat stuff that the space program has now found over the last thirty years, and up until the evening of April ninth, the official efforts to keep me out of the dialogue and the work that I did twenty years ago was succeeding and brilliantly until Nightline.
 
 [00:16:45] Richard C. Hoagland:  
-And then Ted Koppel basically blew the game totally out of the water by being a man of integrity and truth. And you could see it on the face of Wes Huntress, who is the deputy administrator for space science. And all the while that West sat there regaling Ted with missions to Europa and digging under the ice and putting down antennas and little Alvin-type submersibles and sniffing for biology and an incredible scenario, you could see in the back of his mind he was thinking How in the world can we get out of this box? Because you understand that once Copel opened the door, two days later NBC called, and then this week PBS is called, and there's a series of people who want to talk to me, as is kind of appropriate, to find out what I was thinking. Tales to paper almost 20 years ago, predicting that Galileo would in fact find exactly what NASA claimed it had found.
+And then Ted Koppel basically blew the game totally out of the water by being a man of integrity and truth. And you could see it on the face of Wes Huntress, who is the deputy administrator for space science. And all the while that West sat there regaling Ted with missions to Europa and digging under the ice and putting down antennas and little Alvin-type submersibles and sniffing for biology and an incredible scenario, you could see in the back of his mind he was thinking How in the world can we get out of this box? Because you understand that once Koppel opened the door, two days later NBC called, and then this week PBS has called, and there's a series of people who want to talk to me, as is kind of appropriate, to find out what I was thinking. Tales to paper almost 20 years ago, predicting that Galileo would in fact find exactly what NASA claimed it had found.
 
 [00:17:41] Art Bell:  
 Well, if we go with this scenario, then what do you think NASA thinks that if they simply cancel the mission to Europa now, that all will fade away and interest will go and people will forget and what?
@@ -98,7 +98,7 @@ The public has a very brief, evanescent memory. You know, you come up with a 90 
 Yeah.
 
 [00:18:56] Richard C. Hoagland:  
-And at some point, because this is an entirely a battle about credibility, this is all about do I know what I'm talking about, or I'm some kook or flake or idiot. The fact that the mainstream is now recognizing that I'm not those other things, but in fact I do know what I'm talking about, and we are doing careful science. All of that. We have found some amazing things. That must be terrifying. Some of those in NASA who would seek to prevent us from knowing what's really out there on Earth's moon.
+And at some point, because this is an entirely a battle about credibility, this is all about do I know what I'm talking about, or I'm some kook or flake or idiot. The fact that the mainstream is now recognizing that I'm not those other things, but in fact I do know what I'm talking about, and we are doing careful science and we have found some amazing things. That must be terrifying. Some of those in NASA who would seek to prevent us from knowing what's really out there on Earth's moon.
 
 [00:19:25] Art Bell:  
 Yes. If if what you say about what they're hiding is true, then it would make sense that it would terrify them. No question about it.
@@ -146,7 +146,7 @@ Exactly. Well, if you go to the web and you look on the Galileo page, you can co
 They haven't. We don't know.
 
 [00:21:17] Richard C. Hoagland:  
-We don't know. And unless we make one heck of a big fuss, we're never going to know. And that's what it comes back to the American people. If you guys out there really give a damn, other than me and Art and a few you know wackos who think this is important to the future destiny of the human race, it's only if you make your voices known. If you contact Copple at ABC and John Holliman at CNN, don't bother you know telegraphing or faxing or calling NASA. they don't care. You don't count on their radar screen.
+We don't know. And unless we make one heck of a big fuss, we're never going to know. And that's what it comes back to the American people. If you guys out there really give a damn, other than me and Art and a few you know wackos who think this is important to the future destiny of the human race, it's only if you make your voices known. If you contact Koppel at ABC and John Holliman at CNN, don't bother you know telegraphing or faxing or calling NASA. they don't care. You don't count on their radar screen.
 
 [00:21:48] Art Bell:  
 So you've given up on NASA.
@@ -449,7 +449,7 @@ That's right, in Atlanta or anywhere in the country, call the Georgia telephone 
 CNN is listening, Richard. So I'm sure they are. They always listen. So
 
 [00:46:53] Richard C. Hoagland:  
-Just send faxes to John Holliman, chair of CNN. And when he gets back, which will be when the water gets down another few feet, probably Monday or Tuesday, I will have a talk with him. I will have a talk with with Mr. Copple. If they have gotten an appropriate response from enough Americans, they will know because of their nose for news. See, a hard part of this is when you have NASA people sitting on your show, and they sit there with absolute sincere voices and faces, and claim they really want to know. You tend to believe them.
+Just send faxes to John Holliman, chair of CNN. And when he gets back, which will be when the water gets down another few feet, probably Monday or Tuesday, I will have a talk with him. I will have a talk with Mr. Koppel. If they have gotten an appropriate response from enough Americans, they will know because of their nose for news. See, a hard part of this is when you have NASA people sitting on your show, and they sit there with absolute sincere voices and faces, and claim they really want to know. You tend to believe them.
 
 [00:47:23] Art Bell:  
 Sure.

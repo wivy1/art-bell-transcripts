@@ -145,7 +145,7 @@ So he was still there.
 So they say.
 
 [00:15:43] Art Bell:  
-Yeah, I really appreciate the story. Thank you. I've heard similar stories. There was a, believe I think it was Homicide: Life on the Street, a very famous series in which a man, in a similar fashion, was squeezed by a subway train, and they actually got the train stopped, and it hit him about midline, in other words, right across the stomach. And as long as that subway was in place, much as the man just talked about the arms around the missile, the blood flow or the blood pressure in the upper part of the body stayed roughly, well, kept him alive. But the very moment, of course, they moved the train or changed anything. Blood pressure immediately dropped, and the man passed away. So, what that man just had to say about Kilo Eleven was entirely possible. What followed, with that alarm going off on a nightly basis, is well. It's why we're here talking about ghosts. Many times, spirits appear, and this is a part of life after death that I would love to have solved, because I think it kind of makes us all a little nervous. It sometimes appears as though a spirit or an echo of a spirit, if you will, remains continually setting off alarms, or you know, people getting a glimpse of the same thing again and again, like a terrible tape loop, like something that wasn't finished. Wildcard line, you're on the air. Good morning.
+Yeah, I really appreciate the story. Thank you. I've heard similar stories. There was a, believe I think it was Homicide: Life on the Street, a very famous series in which a man, in a similar fashion, was squeezed by a subway train, and they actually got the train stopped, and it hit him about midline, in other words, right across the stomach. And as long as that subway was in place, much as the man just talked about the arms around the missile, the blood flow or the blood pressure in the upper part of the body stayed roughly, well, kept him alive. But the very moment, of course, they moved the train or changed anything. Blood pressure immediately dropped, and the man passed away. So, what that man just had to say about Kilo Eleven was entirely possible. What followed, with that alarm going off on a nightly basis, is well. It's why we're here talking about ghosts. Many times, spirits appear, and this is a part of life after death that I would love to have solved, because I think it kind of makes us all a little nervous. It sometimes appears as though a spirit or an echo of a spirit, if you will, remains continually setting off alarms, or you know, people getting a glimpse of the same thing again and again and again, like a terrible tape loop, like something that wasn't finished. Wildcard line, you're on the air. Good morning.
 
 [00:17:29] Caller 4 (Herbert):  
 Hi. How are you? It's a pleasure to talk to you.
@@ -730,7 +730,7 @@ Yes, my I'm Kevin Palmer. I'm sorry for the last name. I'm Kevin in Iroquois Fal
 Yes.
 
 [00:58:22] Caller 14 (Kevin):  
-And I have to say, the first time I listened to Coast to Coast AM, like I don't get it. It. I get it through the internet. I was listening to older episodes, and I invoked a demon when I was when I listened to Coast to Coast AM.
+And I have to say, the first time I listened to Coast to Coast AM, I get it through the internet. I was listening to older episodes, and I invoked a demon when I was when I listened to Coast to Coast AM.
 
 [00:58:37] Art Bell:  
 While you were listening to Coast to Coast?
@@ -1666,7 +1666,7 @@ Sorry about that. This is Andrew in Las Vegas.
 Yes, sir.
 
 [02:24:30] Caller 37 (Andrew):  
-Yeah, I was just I got this great story I got to tell you. We used to live in this old house. It's about fifty years old here in Las Vegas. And one night, my dad's like, "So, there's this guy Art Bell. He's doing this show called Coast to Coast," and you're doing Ghost to Ghost tonight. So it's the first time I ever listened to your show, and so it's about one o'clock in the morning. I got up to turn off the radio. I had a remote, so I clicked it. The radio turned off. Then turned right back on. Then clicked it again. Turned off. Turned right back on. This went on for a couple minutes. I went to the radio, pulled it out of the wall, and the other room, the radio turned on and dialed into Ghost to Ghost.
+Yeah, I was just I got this great story I got to tell you. We used to live in this old house. It's about fifty years old here in Las Vegas. And one night, my dad's like, "So, there's this guy Art Bell. He's doing this show called Coast to Coast," and you're doing Ghost to Ghost tonight. So it's the first time I've ever listened to your show, and so it's about one o'clock in the morning. I got up to turn off the radio. I had a remote, so I clicked it. The radio turned off. Then turned right back on. Then clicked it again. Turned off. Turned right back on. This went on for a couple minutes. I went to the radio, pulled it out of the wall, and the other room, the radio turned on and dialed into Ghost to Ghost.
 
 [02:25:11] Art Bell:  
 That is the power of this program, sir.

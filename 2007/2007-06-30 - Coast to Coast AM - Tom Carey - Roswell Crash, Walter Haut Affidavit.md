@@ -1196,7 +1196,7 @@ Yes, but I'm sorry. What year was it? He died.
 Really?
 
 [02:01:12] Tom Carey:  
-And we thought at the time, well, he just must he just must be talking about the book in general. Well, after the key witness in the book imploded, that would be Frank Kaufmann, one of the main witnesses in this book, we caught him in number of fabrications. We started thinking, well, I did right away. You know, I thought, but geez, what could he have been talking about? So I looked at that page again, and the closeness of his handwritten note to the damage control paragraph, I had an epiphany at that point that this is what he was talking about-not the book in general, but what followed in that paragraph. Well,
+And we thought at the time, well, he just must he just must be talking about the book in general. Well, after the key witness in the book imploded, that would be Frank Kaufmann, one of the main witnesses in this book, we caught him in a number of fabrications. We started thinking, well, I did right away. You know, I thought, but geez, what could he have been talking about? So I looked at that page again, and the closeness of his handwritten note to the damage control paragraph, I had an epiphany at that point that this is what he was talking about-not the book in general, but what followed in that paragraph. Well,
 
 [02:02:02] Art Bell:  
 Which was,

@@ -2074,7 +2074,6 @@ Well, I do copious amounts of that on cruises. Everybody does.
 [01:54:33] Caller 18:  
 I did.
 
-[01:54:33] Caller 18:  
 I've seen those commercials.
 
 [01:54:35] Art Bell:  
