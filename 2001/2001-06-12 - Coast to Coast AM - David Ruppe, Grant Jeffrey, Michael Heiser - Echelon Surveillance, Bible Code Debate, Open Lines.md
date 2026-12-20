@@ -2272,7 +2272,7 @@ Okay, sir. I'm going to scoot. I appreciate the call, and I certainly understand
 Well, thank you, Art, and boy, your audience is sharp. The bulk of them, at least, I mean, like a nun. I'm trying to dial. No, the hour you're having the phenomenal debate, and that debate format is excellent.
 
 [04:12:07] Art Bell:  
-Yes, one bad at all, was it? Now, of course, the majority of the audience being sharp, it means probably that you agree with the majority of them, or they agree with you.
+Yes, wasn't bad at all, was it? Now, of course, the majority of the audience being sharp, it means probably that you agree with the majority of them, or they agree with you.
 
 [04:12:19] Caller 14:  
 Well, I was dialing, and I mean, when there was no chance to get on, I had no opposition. But as soon as there was a reasonable chance that you would pick up on the line, your line started to sizzle. They were so hot, I don't even know how I got through.

@@ -1946,7 +1946,7 @@ What I'm asking is if Guy has any information that he can provide to us pertaini
 All right. We'll ask. We'll ask about that. The anti gravity. What do you know about that? Any research that you know of that's going on?
 
 [02:59:41] Don Ecker:  
-Oh, sure. Not more than about a year or so ago, there were some experiments that were taking place in Europe where a type of magnetics was employed that neutralized gravity. Trying to remember now if that was I don't think Sweden or Norway.
+Oh, sure. Not more than about a year or so ago, there were some experiments that were taking place in Europe where a type of magnetics was employed that neutralized gravity. I'm trying to remember now if that was Sweden or Norway.
 
 [03:00:01] Art Bell:  
 Yeah, it didn't neutralize gravity. I believe that they detected a weight change in the objects being-

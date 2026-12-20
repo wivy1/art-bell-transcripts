@@ -310,7 +310,7 @@ Ah, there are titillating stories to be told, are there?
 No, you're twisting my words around.
 
 [00:24:29] Art Bell:  
-No, no.
+No, I'm not.
 
 [00:24:30] Caller 3 (J.C.):  
 Sex is evil. Sex is a punishment by the Lord.

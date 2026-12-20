@@ -816,7 +816,7 @@ It does seem to fit the fact that the universe has a cosmological constant, whic
 Well, actually, it means we'll be all alone, more or less, doesn't it? In other words, everything finally moving away from us, isolating us more and more.
 
 [01:34:04] Michio Kaku:  
-Away from us and getting colder as a consequence, right? And that's kind of depressing. And that could spell the end of all intelligent beings in our universe. If you're Type 1, Type 2, there's no escape from the death of the universe itself. However, if you are Type 3 and you can master the Planck energy, then what you may do is create a baby universe. Okay, this may be the only salvation for intelligent life in our universe. There may be no choice in the matter. That if you have that kind of fabulous energy, you may want to punch a tiny hole in our universe, and not like on a balloon that's expanding.
+Away from us and getting colder as a consequence, right? And that's kind of depressing. And that could spell the end of all intelligent beings in our universe. If you're Type 1, Type 2, there's no escape from the death of the universe itself. However, if you are Type 3 and you can master the Planck energy, then what you may do is create a baby universe. Okay, this may be the only salvation for intelligent life in our universe. There may be no choice in the matter. That if you have that kind of fabulous energy, you may want to punch a tiny hole in our universe, like on a balloon that's expanding.
 
 [01:34:43] Art Bell:  
 Yes.
