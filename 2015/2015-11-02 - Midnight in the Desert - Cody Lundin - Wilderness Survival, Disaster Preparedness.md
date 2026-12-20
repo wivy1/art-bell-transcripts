@@ -50,7 +50,7 @@ Oh well. So basically, you know, I teach primitive living skills, modern surviva
 You call yourself a hippie?
 
 [00:11:18] Cody Lundin:  
-No, I don't. I think I missed that era. I like, you know, I like heavy metal music. I don't know many hippies that like that. And I'm, I have long hair. I've had long hair ever since I was a little kid. But I don't really call myself a hippie because I don't. I don't think that's quite my era.
+No, I don't. I think I missed that era. I like, you know, I like heavy metal music. I don't know many hippies that like that. And I'm, I have long hair. I've had long hair ever since I was a little kid. But I don't really call myself a hippie because I don't think that's quite my era.
 
 [00:11:34] Art Bell:  
 Well, I don't know whether I heard it in the show or that they called you that or someone said, "Can a hippie and a military guy survive together?" Something it came up in the program somewhere.
@@ -355,7 +355,7 @@ Yeah, oh yeah, absolutely great. So don't know. I exactly was not, or I guess I 
 The media, the media called them survivalist, and that's my point again. We're dealing with people's lives, Art. I take that seriously. Survival instruction deals with whether people live or die based on the advice given. There's a time for accuracy, and this profession is it. And when you have a term that not only deals with acts of domestic terrorism that can also supposedly define a community college instructor who teaches outdoor survival skills, that's not accurate, and it further muddies the water, like a lot of survival shows out there, which ends up killing people. And we'll talk about your fascination with survival TV. And you know, you thought it was probably your buddy, but I'm going to be breaking your heart.
 
 [00:33:57] Art Bell:  
-Oh, it's okay. No, it's all right. My heart can stand to be broken about this. Look, originally I thought survival meant you know, like Survivor on TV and who gets voted off next. I mean that was it for me until I ran into Naked and Afraid. And oh, by the way, somebody asks on the computer, do you are you wearing shoes now?
+Oh, it's okay. No, it's all right. My heart can't stand to be broken about this. Look, originally I thought survival meant you know, like Survivor on TV and who gets voted off next. I mean that was it for me until I ran into Naked and Afraid. And oh, by the way, somebody asks on the computer, do you are you wearing shoes now?
 
 [00:34:20] Cody Lundin:  
 Of course not.

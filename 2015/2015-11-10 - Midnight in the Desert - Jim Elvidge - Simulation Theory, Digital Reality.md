@@ -435,7 +435,7 @@ And there are these artifacts in the world, artifacts like books and records and
 All right, so let's imagine for a second that we're sitting in front of a computer 300 years from now, and it's a computer we can't even imagine, but it can create these artificially intelligent. Sorry, Jim. Conscious entities that are in this world that this amazing computer has created, but all of a sudden the very worst happens and it blue screens. Oh, damn! We don't have it backed up. Well, what happened to those intelligent, conscious beings that were running around in that packet tossing world? They're suddenly gone, and there's no backup. And so a body might say, "Well, yeah, but they're not really gone because, well, you know, energy is never really eradicated; it's still somewhere."
 
 [01:09:42] Jim Elvidge:  
-Yeah, I'm not. I'm not too sure about that. I mean,
+Yeah, I'm not too sure about that. I mean,
 
 [01:09:46] Art Bell:  
 Well,

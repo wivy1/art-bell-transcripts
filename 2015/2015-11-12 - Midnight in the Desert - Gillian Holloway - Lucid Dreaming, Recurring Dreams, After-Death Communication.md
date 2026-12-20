@@ -421,7 +421,7 @@ Sure, there are a lot of tricks, and one thing you can do is set up a signal. Wh
 And then at that point, you can do what sort of stand back from the unwinding dream and observe it from a distance, or what?
 
 [00:35:28] Gillian Holloway:  
-Well, you can do whatever you want to do. I mean, the dream will likely unfold the way it is. It's not. It's like you're in a movie, and you suddenly know you're in a movie, but the movie still runs and the plot's still going on, unfolding.
+Well, you can do whatever you want to do. I mean, the dream will likely unfold the way it is. It's like you're in a movie, and you suddenly know you're in a movie, but the movie still runs and the plot's still going on, unfolding.
 
 [00:35:41] Art Bell:  
 Can you get in and mess with the story?

@@ -939,7 +939,7 @@ You do have that quality in your voice, and that I-
 Am I successfully boring you?
 
 [01:01:25] Art Bell:  
-No, it's a kind of a reserved, soft power. I can hear it, and I think probably people listening tonight can hear it too. So,
+No, it's a kind of a reserved, soft power. I can hear it, and I think probably the few people listening tonight can hear it too. So,
 
 [01:01:35] Gregory Paxson:  
 Okay,
