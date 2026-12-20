@@ -515,7 +515,7 @@ Well, I do. I think that it's important to separate the misuse of religion by hu
 As am I. It's just something that I noticed having moved to the other side of the world that I thought was very very interesting. How how long has your book been out, Doctor?
 
 [01:38:00] Bernard Haisch:  
-Came out in May. It's been well, you know, I've got to say I put thirty years worth of thought into this book. It's really kind of a distillation of my decades of being exposed to science, being part of the scientific community, writing research papers, and mulling over the same questions I've thought ever since I left the seminary-is there is there a God? What is the purpose of my life? What's the purpose of the universe? And so I've really tried to distill the 30 years of seeing things from both sides of the fence into a book that proposes something that that I do think you can you can believe in if you want to. You don't have.
+Came out in May. It's been well, you know, I've got to say I put thirty years worth of thought into this book. It's really kind of a distillation of my decades of being exposed to science, being part of the scientific community, writing research papers, and mulling over the same questions I've thought ever since I left the seminary-is there is there a God? What is the purpose of my life? What's the purpose of the universe? And so I've really tried to distill the 30 years of seeing things from both sides of the fence into a book that proposes something that that I do think you can you can believe in if you want to. You don't have to.
 
 [01:38:34] Art Bell:  
 How how has your book been greeted by your colleagues?

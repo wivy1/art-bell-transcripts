@@ -76,7 +76,7 @@ Oh yes.
 Basically, by looking at it. Yeah,
 
 [00:25:45] Art Bell:  
-I think I think you know. Obviously, a photographic expert could date this. I'm not that.
+I think you know. Obviously, a photographic expert could date this. I'm not that.
 
 [00:25:51] Caller 1:  
 If you could take a look at the ink though itself, you could do it yourself with a magnifying glass. Take a look at if it was a ballpoint pen, it would be kind of a long, smooth streak. If it was like one of the old quill type pens, you'll see a kind of jagged, dotted, almost pattern.
@@ -763,7 +763,7 @@ Well, they wanted our samples, Dan, and there's no way in hell. There's no way i
 No, you wouldn't. As a matter of fact, they'd probably give their eye teeth right now to get the samples that you have.
 
 [01:09:32] Art Bell:  
-Well, they've been asking. So, I, I just, I don't know where to go with this. I want to protect you. I don't want anything to happen to you, Dan. And you sounded, particularly in the first half hour, pretty scared. Is that accurate?
+Well, they've been asking. So, I just, I don't know where to go with this. I want to protect you. I don't want anything to happen to you, Dan. And you sounded, particularly in the first half hour, pretty scared. Is that accurate?
 
 [01:09:48] Dan:  
 That that was very accurate. Well, yeah, I think I have a right to be somewhat nervous.
@@ -1062,13 +1062,13 @@ Know, but but if
 Creates a great deal of.
 
 [01:26:37] Art Bell:  
-I I know, sir. But if you're going to go for what you're talking about, we covered this yesterday. Then you've got to go all the way. It's either all or nothing.
+I know, sir. But if you're going to go for what you're talking about, we covered this yesterday. Then you've got to go all the way. It's either all or nothing.
 
 [01:26:44] Caller 9:  
-I agree. I I would say it's all.
+I agree. I would say it's all.
 
 [01:26:47] Art Bell:  
-It's all. I I wouldn't, because I would say the result of all would be two or three times the number of addicts, or even more than we have now.
+It's all. I wouldn't, because I would say the result of all would be two or three times the number of addicts, or even more than we have now.
 
 [01:26:56] Caller 9:  
 Actually, history does not bear that out. They
@@ -1455,7 +1455,7 @@ No, no, I won't tell any any part of it. But it was such a letdown when, like ce
 Star Wars was not meant to be believable.
 
 [01:48:16] Caller 17 (Pat):  
-Well, I mean, I mean, let's say the giving the the the genre the the
+Well, I mean, let's say the giving the genre the the
 
 [01:48:24] Art Bell:  
 For for that matter, ID four is not meant to be believable. It's just meant to be entertainment.
@@ -2690,7 +2690,7 @@ Yeah.
 Okay. Do I want all this to happen? No. Do I want my son to be able to live his life out and enjoy what I've enjoyed in this country? And I have. Yes. So do I want it all to end? No. No.
 
 [02:39:27] Caller 35 (Mike):  
-Well, I, I don't think we're talking about it all ending, though.
+Well, I don't think we're talking about it all ending, though.
 
 [02:39:31] Art Bell:  
 No,

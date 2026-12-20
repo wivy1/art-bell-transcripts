@@ -1694,7 +1694,7 @@ A rock, yeah. Um...
 People are seriously trying to get the government's attention to get a conduit in because of this.
 
 [01:59:46] Art Bell:  
-Is there truly none now? I mean, if if one of our cities vaporized, is there no level-headed person that would imagine it might be something other? I mean, after all, we wouldn't have it. We've got satellites looking for stuff in boost phase, right? From any logical place where they could be launched, in Russia and China and wherever, you know, we we have this this looking shield, don't we? And we could say, well, we didn't see anything in the boost phase, so
+Is there truly none now? I mean, if if one of our cities vaporized, is there no level-headed person that would imagine it might be something other? I mean, after all, we wouldn't have it. We've got satellites looking for stuff in boost phase, right? From any logical place where they could be launched, in Russia and China and wherever, you know, we have this this looking shield, don't we? And we could say, well, we didn't see anything in the boost phase, so
 
 [02:00:16] Peter Ward:  
 They would think they missed it. I mean, we know that there's huge holes in this whole thing. There would be an immediate DEFCON, whatever it is. All the missiles would be put on alert.
@@ -1736,7 +1736,7 @@ We'd never see it coming.
 Never see it coming. All of a sudden, you wake up and you have this destroyed city. What do you do?
 
 [02:01:53] Art Bell:  
-I don't. Well, because you don't know who sent this, I'm trying to imagine that actually occurring. Because you don't know who fired the missile that you suspect, you couldn't just willy nilly dispatch a couple of ICBMs and destroy some of your most unfavorite people. Or or could you?
+I don't. Well, because you don't know who sent this, I'm trying to imagine that actually occurring. Because you don't know who fired the missile that you suspect, you couldn't just willy nilly dispatch a couple of ICBMs and destroy some of your most unfavorite people. Or could you?
 
 [02:02:12] Peter Ward:  
 Or could you? The pressure was certainly on to do something. If you're a leader who has to show decisiveness, we've been attacked. We've been attacked. I mean, that's that's what it would be. Do something quickly. Certainly, the military would go to full-scale alert, and then you always have a greater problem than a further accident. You know, it's going to be provocation. Somebody does something. Somebody does something, and so it is a dangerous scenario, and it is a totally natural scenario.
@@ -1871,7 +1871,7 @@ Well, the two movies you saw actually came right out of a conference that I was 
 I'll be darned!
 
 [02:08:12] Peter Ward:  
-I was lucky enough actually to meet Edward Teller, who is the father of the hydrogen bomb, and had lunch with him. He was the perfect doppelganger, the the double of Bela Lugosi. He looked like him, he sounded like him, and he was as scary as Bela Lugosi. And he was there because it was his point that a hydrogen bomb could deflect one of these. But it was really interesting because Los Alamos at that time, because we were just going out of the Cold War, had redirected its scientists to look for a new threat. In other words, you know, justify your own existence, and the one they looked for were asteroids and meteors. And so they put together a lot of interesting studies. And one of the most interesting and bizarre, they had they did an insurance investigation on looking at the risk to the infrastructure from meteor impact, and they had all the various risk factors, including the number of millions of people killed,
+I was lucky enough actually to meet Edward Teller, who is the father of the hydrogen bomb, and had lunch with him. He was the perfect doppelganger, the double of Bela Lugosi. He looked like him, he sounded like him, and he was as scary as Bela Lugosi. And he was there because it was his point that a hydrogen bomb could deflect one of these. But it was really interesting because Los Alamos at that time, because we were just going out of the Cold War, had redirected its scientists to look for a new threat. In other words, you know, justify your own existence, and the one they looked for were asteroids and meteors. And so they put together a lot of interesting studies. And one of the most interesting and bizarre, they had they did an insurance investigation on looking at the risk to the infrastructure from meteor impact, and they had all the various risk factors, including the number of millions of people killed,
 
 [02:09:08] Peter Ward:  
 And they came up to the conclusion that there was less risk of asteroid impact than there was. I think, oh, they had to prorate it over hundreds of years, and so it came out to you had less risk of dying from an asteroid impact than from being hit by lightning. But the fact that all the deaths happened in one year, and they looked at it over sort of thousand year timescales, didn't make me feel any happier about this.

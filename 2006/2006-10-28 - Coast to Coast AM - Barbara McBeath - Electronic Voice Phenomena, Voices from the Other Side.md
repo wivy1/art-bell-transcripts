@@ -1926,7 +1926,7 @@ Yes. I have a short story and a question. I'm disabled, and I was coming down th
 Well, that would really be up to you. I mean, if you feel like you could handle more than what took place there, you know, go for it. If it's something that's fearful to you and might cause you some fright and discomfort in your home, I would recommend you stay away from it.
 
 [02:33:05] Art Bell:  
-A good advice. First-time caller line, you're on the air with Barbara McBeath. Hi.
+Good advice. First-time caller line, you're on the air with Barbara McBeath. Hi.
 
 [02:33:11] Caller 21:  
 Hello, Art.
@@ -1939,9 +1939,6 @@ Hi, you're the best man. I wanted to have a thought about the children. Maybe yo
 
 [02:33:24] Art Bell:  
 Oh, that's a good comment.
-
-[02:33:26] Caller 21:  
-And
 
 [02:33:28] Barbara McBeath:  
 I agree with you.

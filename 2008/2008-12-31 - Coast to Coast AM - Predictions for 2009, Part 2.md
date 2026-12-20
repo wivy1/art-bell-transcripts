@@ -280,7 +280,7 @@ Oh well, they'd need it.
 Oh yeah, because then they'd have to secure all the food and fuel supplies, and because there'd be people trying to loot it, then they'd have well the dispersion of the military coming in and securing everything. They'd have people being well, they'd have like an instant enlistment people who would be most prone to going into that type of activity.
 
 [00:17:17] Art Bell:  
-Yeah, but I mean, all currency losing value. You look, there's always going to be something that we use to trade. You know, maybe it would be gold, or maybe you know you're a fan of Warren Buffett, so that be the Buffett instead of the dollar. You trading Buffetts or you trading Bells? I mean, I could come up with a currency. I wouldn't take much stock in it, but
+Yeah, but I mean, all currency losing value. You look, there's always going to be something that we use to trade. You know, maybe it would be gold, or maybe you know you're a fan of Warren Buffett, so that be the Buffett instead of the dollar. You'd trade in Buffetts or you'd trade in Bells. I mean, I could come up with a currency. I wouldn't take much stock in it, but
 
 [00:17:37] Caller 5:  
 I'm looking at stuff. You know, it's like what happened to all the gold. You ever wonder where all the gold went to?
@@ -1075,7 +1075,7 @@ Prediction for you,
 Right?
 
 [00:56:40] Caller 20 (Rebecca):  
-I unfortunately, I'm predicting a rising death toll in 2009. From well, a number of different things: economic strife, a war in the Middle East. I don't think there's going to it's going to be from a lot of earth changes or anything like that. But it's is the feeling I get.
+I unfortunately, I'm predicting a rising death toll in 2009. From well, a number of different things: economic strife, a war in the Middle East. I don't think there's going to it's going to be from a lot of earth changes or anything like that. But that's just a feeling I get.
 
 [00:57:01] Art Bell:  
 Well, new diseases-I mean, something that would radically change, you know, the number of people dying. Otherwise, would be-I have to be something big.

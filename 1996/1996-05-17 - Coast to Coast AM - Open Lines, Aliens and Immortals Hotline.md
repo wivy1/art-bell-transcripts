@@ -163,7 +163,7 @@ Really be on at the same time.
 Well, in a way, they're your competition. You know, they're like your. Look, my
 
 [00:26:51] Art Bell:  
-Attitude about talk radio is the more the merrier. Exactly. I really feel that way, so I I don't. You you will not find with an with an occasional exception. I mean, there have been a couple of them that have taken after me. Yeah. Otherwise, I don't pay attention to what they're doing because I do a different kind of talk radio.
+Attitude about talk radio is the more the merrier. Exactly. I really feel that way, so I don't. You you will not find with an with an occasional exception. I mean, there have been a couple of them that have taken after me. Yeah. Otherwise, I don't pay attention to what they're doing because I do a different kind of talk radio.
 
 [00:27:13] Caller 2:  
 Yeah, yours is more like a mellow kind of thing.
@@ -244,7 +244,7 @@ Salt Lake City, Utah. All right. K C
 K C N R. Yeah, and I'm kind of nervous. Well, it'll it'll pass.
 
 [00:31:20] Caller 4:  
-Okay. I I do enjoy Dreamland very much.
+Okay. I do enjoy Dreamland very much.
 
 [00:31:26] Art Bell:  
 Well, coming up this Sunday, Brad and Sherry Steiger.
@@ -319,7 +319,7 @@ Well, Art Bell would never do that.
 So, so go ahead and do it. Bob Dole. Bob Dole. Bob Dole.
 
 [00:34:28] Art Bell:  
-Bob Dole. Thank you. like Bob Dole. Don't get me wrong. I want to interview Bob Dole, as a matter of fact. In fact, I I consider it, frankly imperative. The American people have got to get to know Bob Dole. He took a step at least in the positive direction the other day when he resigned from the Senate. You know, he seemed quite human. But what Bob Dole really needs is a good, relaxed, you know, he can sit at home kind of interview on the telephone, and just let loose. I'm really convinced of it. And if any of you are in contact with his headquarters, please urge him to come on the program. I have been in contact with his campaign, and they promise he will be on. I think if he's going to stand even a chance, he's got to do a lot of that. Just get down with the American people and talk to him. Let us know who he really is. He somehow he never comes through on TV, and I don't think he's going to. So to find out who Bob Dole really is, the man behind the sound bites and the witty humor, he's got a very dry, witty humor. You're just going to have to spend some time with him. That's the only thing I can think is that we've got to spend some time with the man to understand him, and that would really, really, really help. And that's in essence what I told his campaign people, and they agree. They definitely agree, and he may be ready for it soon. West of the Rockies, you're on the air. Hi.
+Bob Dole. Thank you. like Bob Dole. Don't get me wrong. I want to interview Bob Dole, as a matter of fact. In fact, I consider it, frankly imperative. The American people have got to get to know Bob Dole. He took a step at least in the positive direction the other day when he resigned from the Senate. You know, he seemed quite human. But what Bob Dole really needs is a good, relaxed, you know, he can sit at home kind of interview on the telephone, and just let loose. I'm really convinced of it. And if any of you are in contact with his headquarters, please urge him to come on the program. I have been in contact with his campaign, and they promise he will be on. I think if he's going to stand even a chance, he's got to do a lot of that. Just get down with the American people and talk to him. Let us know who he really is. He somehow he never comes through on TV, and I don't think he's going to. So to find out who Bob Dole really is, the man behind the sound bites and the witty humor, he's got a very dry, witty humor. You're just going to have to spend some time with him. That's the only thing I can think is that we've got to spend some time with the man to understand him, and that would really, really, really help. And that's in essence what I told his campaign people, and they agree. They definitely agree, and he may be ready for it soon. West of the Rockies, you're on the air. Hi.
 
 [00:36:19] Caller 6 (Barbie):  
 Oh hi, this is Barbie from Bellingham.
@@ -982,7 +982,7 @@ Yes, that's exactly what they said, and they said they're kind of split, and.
 Well, we've got a whole different situation on our hands. If that's true,
 
 [00:58:34] Caller 14 (John):  
-Yeah. So I don't know how this is going to turn out. It's, it's almost like you know, you know, what are we going to do? Just sit out here and and wait for them? But they don't want it to be another Waco.
+Yeah. So I don't know how this is going to turn out. It's, it's almost like you know, what are we going to do? Just sit out here and and wait for them? But they don't want it to be another Waco.
 
 [00:58:46] Art Bell:  
 No, and I don't either. Thank you very much for the call. Look, they they have not committed a capital crime or a potential capital crime at Waco. No matter how you feel about Waco, there were federal officers killed, people at the compound too. Here, nobody's been killed. There are children and women inside. However, however, if they are being forced to remain, then instead of a standoff, you really have a hostage situation, don't you? So that's going to change it. If this report is true, it's going to change it. And if the report came from Bo Grites, then I would be more inclined to believe it. Not because I'm a Bo Grites follower or fan necessarily, but because Bo Grites would tend, it seems to me, because of his own ideology, to not want to report such a thing. So it it gives it, in a sense, more credibility. And I. hope that it's not true. If it is, it really, really does change things. First time caller line, you're on the air. Hi.
@@ -1123,7 +1123,7 @@ Right?
 So anyway, SETI, the search for extraterrestrial intelligence program, lost its funding from the government, and a few scientists have been doing it cheaply, keeping it going. And
 
 [01:04:48] Art Bell:  
-They well, they will nevertheless, yeah, they will nevertheless monitor literally millions, if not billions, of frequencies at the same time using large radio telescopes. It is what SETI was going to be, perhaps on a slightly smaller scale. You know, you know what I wonder though, sir?
+They well, they will nevertheless, yeah, they will nevertheless monitor literally millions, if not billions, of frequencies at the same time using large radio telescopes. It is what SETI was going to be, perhaps on a slightly smaller scale. You know what I wonder though, sir?
 
 [01:05:05] Caller 16 (Stephen):  
 Yeah.
@@ -1141,7 +1141,7 @@ I wouldn't hold your breath,
 But I think it's a great idea to get because this way they can be with people all around the nation getting involved in it. We can have them pointed at all directions, just like Argus, all seen. All right, it's a good idea, though.
 
 [01:05:32] Art Bell:  
-All right, I I do too. As a matter of fact, I do too. But I do question private or public whether we would really be told. I mean, I wonder what their list of notification reads like. In case you receive a signal, notify the following people. Who do you think is at the top of the list? CBS Dan Rather Wolf Blitzer on CNN. What do you think there are agency names toward the top of the list for notification? Or do you think there's more than one list west of the Rockies? You're on the air. Hello.
+All right, I do too. As a matter of fact, I do too. But I do question private or public whether we would really be told. I mean, I wonder what their list of notification reads like. In case you receive a signal, notify the following people. Who do you think is at the top of the list? CBS Dan Rather Wolf Blitzer on CNN. What do you think there are agency names toward the top of the list for notification? Or do you think there's more than one list west of the Rockies? You're on the air. Hello.
 
 [01:06:16] Caller 17:  
 Hello there.
@@ -1288,7 +1288,7 @@ I don't know. I sometimes I wonder.
 Why
 
 [01:12:06] Caller 19 (Roger):  
-I I get up every morning about two o'clock and listen to you. I've been listening to you for about three years, and I work on VCRs and the old video disc RCA players, and I enjoy your program very much.
+I get up every morning about two o'clock and listen to you. I've been listening to you for about three years, and I work on VCRs and the old video disc RCA players, and I enjoy your program very much.
 
 [01:12:21] Art Bell:  
 Well, I thank you, my friend. I too used to work on VCRs. I went to Sony's school, as a matter of fact, for VCRs, three-quarter inch humatics, and so forth.
@@ -1306,7 +1306,7 @@ Machines and.
 Beta machines were actually superior to VHS, but VHS out marketed them, and and so now we have a format that's okay, but it's not as good as Beta was.
 
 [01:12:54] Caller 19 (Roger):  
-I I like the Beta real well. I have a collection of them. Actually, I have about twenty Beta machines in my collection, and thirty of the RCA video disc players.
+I like the Beta real well. I have a collection of them. Actually, I have about twenty Beta machines in my collection, and thirty of the RCA video disc players.
 
 [01:13:05] Art Bell:  
 You have my goodness, sir. that my goodness, I'll say it again. That's incredible. Your house must look like a store. I too am a video fi. I love video. I love good video. Just love it, and I collect movies. So there you go. I've got satellite dishes coming out my ears. Love the technology. West of the Rockies, you're on the air. Hi.
@@ -1333,7 +1333,7 @@ Yeah, for ropes and for a lot of products, you know, oils and sure. And probably
 Times. The Wall Street Journal a couple of years ago ran an article saying that legalizing hemp in its various forms would add about a half trillion dollars to the tax base in America-a half a trillion dollars per year.
 
 [01:14:34] Caller 20:  
-That's a lot of money. I think I think that we deserve that tax dollars, and I don't think that the police deserve to be able to take people's homes in lieu of it, and then no, our cities fighting.
+That's a lot of money. I think that we deserve that tax dollars, and I don't think that the police deserve to be able to take people's homes in lieu of it, and then no, our cities fighting.
 
 [01:14:49] Art Bell:  
 No, our look, sir. Look, look. There's no question about it. Our laws with regard to marijuana are disproportionate and harmful, even Because it is a lie, and when you lie to children once, then you're leading them down the path. In other words, they try marijuana; their brain doesn't fry. They live through the experience; it's fairly mild compared to what they thought it was. Then they think, "Well, oh, cool." Then, sure, let me try some of this coke.
@@ -1611,7 +1611,7 @@ All right. Well, let me give the audience warnings so that I don't shred laps ou
 Okay. Thanks.
 
 [01:31:11] Art Bell:  
-All right. Yeah, coming right up. All right, everybody. If you now have a cat on your lap, remove it. Trust me. Trust me. You don't want a cat on your lap when I play this. This sound is guaranteed to absolutely drive any cat totally insane. I believe this. I'm just my own belief. I believe this to be the sound of a cat getting its tail stepped on. At least that's what it sounds like to me. And it's it must be real because this this sound this sound really does freak out cats. I guess they all know it. The dreaded foot on the tail, you know that. I think they all fear. Anyway, they know that sound. I mean, they know that feeling. And so I'm now going to play the cat sound. If you wish, turn your radio up and observe your cat at a safe distance. That's my advice to you. now there of course there's the occasional cat that's lazy as hell and doesn't care, but I assure you the majority of cats go crackers when they hear this. Now what did your cat do? I'll repeat it here in a little while just in case you missed it. But it's you know the people I really feel sorry for, the ones that are listening in bed. You know you know cats love to get get on bed and sleep with you down toward the bottom, and that that sound drives a cat insane, absolutely insane. I've got computers all over the house, and I put that sound. You know, I put it's a wave, and I put it in so that when I go into Windows, it makes that sound, or when I exit Windows, it makes that sound. And I've got, of course, three cats in my household, and they all are slowly becoming, by the day, more neurotic. All right, on my A and E line, you're on the air. Hello.
+All right. Yeah, coming right up. All right, everybody. If you now have a cat on your lap, remove it. Trust me. Trust me. You don't want a cat on your lap when I play this. This sound is guaranteed to absolutely drive any cat totally insane. I believe this. I'm just my own belief. I believe this to be the sound of a cat getting its tail stepped on. At least that's what it sounds like to me. And it's it must be real because this this sound this sound really does freak out cats. I guess they all know it. The dreaded foot on the tail, you know that. I think they all fear. Anyway, they know that sound. I mean, they know that feeling. And so I'm now going to play the cat sound. If you wish, turn your radio up and observe your cat at a safe distance. That's my advice to you. now there of course there's the occasional cat that's lazy as hell and doesn't care, but I assure you the majority of cats go crackers when they hear this. Now what did your cat do? I'll repeat it here in a little while just in case you missed it. But it's you know the people I really feel sorry for, the ones that are listening in bed. You know cats love to get get on bed and sleep with you down toward the bottom, and that that sound drives a cat insane, absolutely insane. I've got computers all over the house, and I put that sound. You know, I put it's a wave, and I put it in so that when I go into Windows, it makes that sound, or when I exit Windows, it makes that sound. And I've got, of course, three cats in my household, and they all are slowly becoming, by the day, more neurotic. All right, on my A and E line, you're on the air. Hello.
 
 [01:33:23] Caller 24 (Davros):  
 Hello, Art Bell.
@@ -1704,7 +1704,7 @@ Okay, well, you got to put the decimal in there, or we don't know what you're ta
 Every single night they're out there playing music and noise and really computer game noises, and it's just sickening. And I've I've written to the FCC, but they don't seem to care. A friend of mine says they've been out there for years on that frequency.
 
 [01:36:00] Art Bell:  
-Yeah. Well, the FCC has reduced its monitoring, as you know. Yeah. And so I, I don't know. I think the best thing to do is to sort of just shame them into good behavior.
+Yeah. Well, the FCC has reduced its monitoring, as you know. Yeah. And so I don't know. I think the best thing to do is to sort of just shame them into good behavior.
 
 [01:36:15] Caller 25:  
 Well, this is a good way to do it.
@@ -1866,7 +1866,7 @@ Well, it's very, very disturbing. If they're holding people against their will, 
 Well, it is a real problem. I think that. I think they're really just crybabies who want want money, and I think it's nothing more than that. I think they're crying about people taking stuff away from them. Oh, boo hoo! Oh, the Federal Reserve, etc.
 
 [01:42:52] Art Bell:  
-Yeah, I know. All right, thank you. I I don't go along with that. I have people call me constantly and say, " Well, the Freemons are just doing what the Federal Reserve is doing, and we all know that's wrong. They're printing money out of nothing, and if the Fed can do it, then the Freemons can do it. That's what I hear. Well, the argument about the Federal Reserve aside for just a second, maybe it's all wrong. All right. Suppose I concede to you that it's wrong. Does that mean that it's okay for us to do wrong? I don't think so. I don't think so. Wrong is wrong, and if you're bitching and moaning, complaining about the Fed, then how do you figure that individuals have any right, based on that wrong, to commit wrong themselves? Isn't the way it works? You don't justify one wrong with another, or a perceived wrong with a real wrong, or however you want to look at it. Wrong is wrong. East of the Rockies, you're on the air. Hi.
+Yeah, I know. All right, thank you. I don't go along with that. I have people call me constantly and say, " Well, the Freemons are just doing what the Federal Reserve is doing, and we all know that's wrong. They're printing money out of nothing, and if the Fed can do it, then the Freemons can do it. That's what I hear. Well, the argument about the Federal Reserve aside for just a second, maybe it's all wrong. All right. Suppose I concede to you that it's wrong. Does that mean that it's okay for us to do wrong? I don't think so. I don't think so. Wrong is wrong, and if you're bitching and moaning, complaining about the Fed, then how do you figure that individuals have any right, based on that wrong, to commit wrong themselves? Isn't the way it works? You don't justify one wrong with another, or a perceived wrong with a real wrong, or however you want to look at it. Wrong is wrong. East of the Rockies, you're on the air. Hi.
 
 [01:43:57] Caller 28 (Mark):  
 Hey, how's it going?
@@ -1917,7 +1917,7 @@ Okay.
 Are you beginning to get the idea?
 
 [01:45:35] Caller 28 (Mark):  
-Yeah, I think I understand now. I I just wasn't sure about you know why they I I had heard before you know that the Congress had given the Fed control to be able to do that, or Congress was given control, but I wasn't sure why they, you know, exactly thought that they were doing something wrong.
+Yeah, I think I understand now. I just wasn't sure about you know why they I I had heard before you know that the Congress had given the Fed control to be able to do that, or Congress was given control, but I wasn't sure why they, you know, exactly thought that they were doing something wrong.
 
 [01:45:56] Art Bell:  
 Well, that's it. Thank you very much. And that controversy aside, you know, even if they're right technically, and they technically are correct, one wrong does not justify another. It's as simple as that. It never does. Never, never, never. We'll be back.
@@ -2091,7 +2091,7 @@ Oh, that's a hell of a story.
 That's one of the thing. One of the reasons why they're putting a big cellular network all around Atlanta because they don't have these artificial intelligence things in in the cellular system yet. But the regular phone system could just die dead in a doornail if this sucker, excuse me, if it gets conscious and starts doing things on its own again, it's you know already killed a couple systems in a couple other cities.
 
 [01:55:09] Art Bell:  
-All right, sir, I I appreciate the comment. Believe me, and what you have raised is absolutely been a point of fascination for me forever. As we get faster and faster processors, as we get so much memory available, it is in fact, I believe, possible one day that the processing speed, and I have no idea how far they've gone. I mean, they're beyond the craze. But one day, a machine may assume what we recognize as consciousness, which I believe is self-awareness and decision making, without without input, without additional input. So I don't rule out such a thing as possible. At what speed? With what kind of storage? would such a thing occur? I don't have the slightest idea. Could it already have occurred? Yes. Would the technicians tending such a machine have the you know what scared out of them? Yes, I would imagine so. And would they try to stop it? Yes, I would think so because you want to be in command. Man wants to be in command of machines, not the other way around. On my alien immortal line, you're on the air.
+All right, sir, I appreciate the comment. Believe me, and what you have raised is absolutely been a point of fascination for me forever. As we get faster and faster processors, as we get so much memory available, it is in fact, I believe, possible one day that the processing speed, and I have no idea how far they've gone. I mean, they're beyond the craze. But one day, a machine may assume what we recognize as consciousness, which I believe is self-awareness and decision making, without without input, without additional input. So I don't rule out such a thing as possible. At what speed? With what kind of storage? would such a thing occur? I don't have the slightest idea. Could it already have occurred? Yes. Would the technicians tending such a machine have the you know what scared out of them? Yes, I would imagine so. And would they try to stop it? Yes, I would think so because you want to be in command. Man wants to be in command of machines, not the other way around. On my alien immortal line, you're on the air.
 
 [01:56:45] Caller 32:  
 Hello, mortal.
@@ -2409,7 +2409,7 @@ Yes, sir.
 Stand by. We'll be back to you. This is
 
 [02:09:28] Art Bell:  
-Good morning, everybody. It's great to be here. My name is Art Bell. We come to you from the High Desert in the Great American Southwest, and I guess I've got something I want to say here, something additional, and that is, I think that a lot of the other talk hosts that are attacking me are doing so because they don't understand. They simply don't understand that occasionally the American people can rise to entertainment. The American people can rise to subjects other than political subjects. They can rise to subjects other than anti-government subjects. That there are other things in life to talk about. There's fun to be had. There are we get serious plenty of times here. In fact, so very serious. But at other times, I allow the show to drift. I allow fun things to happen. I do things just offhand because I want to do them. And frankly, these other talk show hosts are losing audience. In fact, talk radio, which is now on top of its game-or at least has been-is beginning to suffer. And I clearly, years ago, understood why and understand why now. It is because everybody's coming at it from this cookie-cutter formula of how it ought to be done. And years ago, I decided I wasn't going to do that. That's all. I just wasn't going to do that, and so I don't. And I do things that two other talk show hosts are outrageous or crazy, sometimes crazy. And it's just fun. It's just a reflection, a more general reflection of real life than this constant, never-ending drumbeat of, frankly, hatred. And I just can't take it. And I I won't take it. I won't do that five hours a night. And what's happened is that the public, not the other talk show hosts, but the public, the listening public, is receptive to it. Everywhere we touch down, we're coming out number one. Los Angeles and two books, boom, number one, San Diego number one in survey after survey. Portland, Seattle, Ah Spokane, numbers that talk radio frankly hasn't seen in years and years and years and years. And I'm thankful for it. I just came on and did what I wanted to do, which was have an open forum, not screen calls to a lot of people. You've got to screen to death if you don't screen, and you don't get callers who just sound just right and agree with you in every respect. Why? You're you're just never going to make it. It's just the biggest fallacy that ever ever was. And any talk show host, in my opinion, worth their salt, can handle whatever comes along. Now, if it's crazy or it's non-productive, you just go on to the next call. But if it's interesting, a little off-center, a little off-beat, a little weird, so what? So what? Why be scared of it? If you're on your feet, you can handle it. And I guess in a way, I'm talking to whatever other talk show hosts are out there blasting away at me. I would say to you, you better take a good look at what's working and why it's working. And instead of getting upset at the fact that it's working, examine what you're doing. We'll be right back.
+Good morning, everybody. It's great to be here. My name is Art Bell. We come to you from the High Desert in the Great American Southwest, and I guess I've got something I want to say here, something additional, and that is, I think that a lot of the other talk hosts that are attacking me are doing so because they don't understand. They simply don't understand that occasionally the American people can rise to entertainment. The American people can rise to subjects other than political subjects. They can rise to subjects other than anti-government subjects. That there are other things in life to talk about. There's fun to be had. There are we get serious plenty of times here. In fact, so very serious. But at other times, I allow the show to drift. I allow fun things to happen. I do things just offhand because I want to do them. And frankly, these other talk show hosts are losing audience. In fact, talk radio, which is now on top of its game-or at least has been-is beginning to suffer. And I clearly, years ago, understood why and understand why now. It is because everybody's coming at it from this cookie-cutter formula of how it ought to be done. And years ago, I decided I wasn't going to do that. That's all. I just wasn't going to do that, and so I don't. And I do things that two other talk show hosts are outrageous or crazy, sometimes crazy. And it's just fun. It's just a reflection, a more general reflection of real life than this constant, never-ending drumbeat of, frankly, hatred. And I just can't take it. And I won't take it. I won't do that five hours a night. And what's happened is that the public, not the other talk show hosts, but the public, the listening public, is receptive to it. Everywhere we touch down, we're coming out number one. Los Angeles and two books, boom, number one, San Diego number one in survey after survey. Portland, Seattle, Ah Spokane, numbers that talk radio frankly hasn't seen in years and years and years and years. And I'm thankful for it. I just came on and did what I wanted to do, which was have an open forum, not screen calls to a lot of people. You've got to screen to death if you don't screen, and you don't get callers who just sound just right and agree with you in every respect. Why? You're you're just never going to make it. It's just the biggest fallacy that ever ever was. And any talk show host, in my opinion, worth their salt, can handle whatever comes along. Now, if it's crazy or it's non-productive, you just go on to the next call. But if it's interesting, a little off-center, a little off-beat, a little weird, so what? So what? Why be scared of it? If you're on your feet, you can handle it. And I guess in a way, I'm talking to whatever other talk show hosts are out there blasting away at me. I would say to you, you better take a good look at what's working and why it's working. And instead of getting upset at the fact that it's working, examine what you're doing. We'll be right back.
 
 [02:13:45] Art Bell:  
 Now back to Mister Rittmeister Gerhard. You're back on the air.
@@ -2643,7 +2643,7 @@ Let's keep it straight. He was a retired CIA director, Colby.
 Well, I'm sorry, but you
 
 [02:29:38] Art Bell:  
-Don't have to. That's right. And then, and then, as you point out, the
+Don't have to. That's right. And then, as you point out, the
 
 [02:29:42] Caller 38:  
 Navy general

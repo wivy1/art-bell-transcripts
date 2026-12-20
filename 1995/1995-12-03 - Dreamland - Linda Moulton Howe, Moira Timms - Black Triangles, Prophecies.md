@@ -596,7 +596,7 @@ Right.
 I didn't mean to smack your fingers.
 
 [01:04:54] Art Bell:  
-Oh, you didn't. No, you didn't. I I simply wanted you to understand that many people out there are able to assimilate this information as it comes in and note what it means without adding to it because of a state of panic. Do you follow me?
+Oh, you didn't. No, you didn't. I simply wanted you to understand that many people out there are able to assimilate this information as it comes in and note what it means without adding to it because of a state of panic. Do you follow me?
 
 [01:05:09] Moira Timms:  
 Yes.
@@ -1022,7 +1022,7 @@ Well, could could this comment, in fact, be the like what the Sumerians had ment
 Well, I think that if you'll recall, we've had recent guests that have called called it the harbinger. I had Zecharia Sitchin on, and he called it the harbinger, like a precursor. Yes, yes, uh huh. You may have missed that show. Would you care to comment on that, Moira? I had Zecharia Sitchin on.
 
 [01:38:02] Moira Timms:  
-Yes, this is possible. I think I think it's still the outcome is still uncertain. There have been a lot of conferences in various parts of the world on cometary collisions. It's definitely something that people have been giving attention to, and they've even been trying to get a government program together to deflect any vectors that would come too close within the Earth's orbit. So, you know, it remains to be seen what scientists had to tell us about it. But mythically, it's arriving at the right time to have some impact upon the Earth. Whether that's psychological or physical, I couldn't say.
+Yes, this is possible. I think it's still the outcome is still uncertain. There have been a lot of conferences in various parts of the world on cometary collisions. It's definitely something that people have been giving attention to, and they've even been trying to get a government program together to deflect any vectors that would come too close within the Earth's orbit. So, you know, it remains to be seen what scientists had to tell us about it. But mythically, it's arriving at the right time to have some impact upon the Earth. Whether that's psychological or physical, I couldn't say.
 
 [01:38:37] Art Bell:  
 All right. East of the Rockies, you're on the air with Moira Timms. Hi.

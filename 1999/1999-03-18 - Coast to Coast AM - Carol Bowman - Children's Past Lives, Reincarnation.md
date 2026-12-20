@@ -1579,43 +1579,43 @@ Yeah, there's no point in going any further with it.
 [02:30:20] Art Bell:  
 That's right. Wildcard line, you're on the air with Carol Bowman and Art Bell. Hi.
 
-[02:30:25] Caller 11 (Jake):  
+[02:30:25] Caller 10 (Jake):  
 Good evening, Art. Good evening, Miss Bowman.
 
 [02:30:26] Carol Bowman:  
 Hi.
 
-[02:30:27] Caller 11 (Jake):  
+[02:30:27] Caller 10 (Jake):  
 I've been studying these kind of things for about the last 25 years. I'm not quite a decade older than Art is, and you have said everything exactly on the money. These are things I've learned from various disciplines. Everything ties together. Indeed, from our scriptures, our Western scriptures, there was a great bowdlerization. Material was taken out, and one point I'd like to make is this: the flock of souls that seem to cling together throughout the years and the generations. I, when I was younger, coined the phrase for it: the karma kazi. It's a support group. By the way, this is Jake from Plantation, Florida, listening in on Charlotte eleven ten.
 
 [02:31:22] Art Bell:  
 Oh yes.
 
-[02:31:23] Caller 11 (Jake):  
+[02:31:23] Caller 10 (Jake):  
 But Art your program? Some you sometimes infuriate me, but you have the data. You name the subject. Last couple nights ago with the ham, wonderful material you present.
 
 [02:31:39] Art Bell:  
 Well, and I, I—
 
-[02:31:40] Caller 11 (Jake):  
+[02:31:40] Caller 10 (Jake):  
 Except your ego.
 
 [02:31:41] Art Bell:  
 I sometimes infuriate myself. So,
 
-[02:31:43] Caller 11 (Jake):  
+[02:31:43] Caller 10 (Jake):  
 one thing. You generally say, " I know, I know," when a person says that. Remember, they're speaking to a vast audience, and it's not really whether you know or not is not the point.
 
 [02:31:58] Art Bell:  
 All right. No, you
 
-[02:31:58] Caller 11 (Jake):  
+[02:31:58] Caller 10 (Jake):  
 know. But I love the. I love everything that you do, Art.
 
 [02:32:02] Art Bell:  
 Okay, sir. I know.
 
-[02:32:02] Caller 11 (Jake):  
+[02:32:02] Caller 10 (Jake):  
 Thank you.
 
 [02:32:03] Art Bell:  
@@ -1624,13 +1624,13 @@ Yes, I know. Thank you.
 [02:32:06] Art Bell:  
 East of the Rockies, you’re on the air with Carol Bowman and Art Bell.
 
-[02:32:09] Caller 10:  
+[02:32:09] Caller 11:  
 Yes, Art?
 
 [02:32:10] Art Bell:  
 Yes.
 
-[02:32:10] Caller 10:  
+[02:32:10] Caller 11:  
 Hey, how you doing, man? Great show again, and I'd like to commend you just quickly. The other night when you had Doctor Day on, how honest and how straightforward you were about where you were and what information she presented. I really appreciated that, and I'd like to ask Ms. Bowman regarding past life. These children that are at an early age, brilliant musicians, are they previously musicians that reincarnate and at such an early age, children play brilliant music?
 
 [02:32:43] Art Bell:  
@@ -1645,37 +1645,37 @@ Wow.
 [02:33:16] Carol Bowman:  
 And both children had talked about their previous lives before, so this was just another piece. But it would be really wonderful if someone could do some serious research in this area too, because I learn- I believe that a lot of unlearned abilities in children or extreme talent are from past lives.
 
-[02:33:38] Caller 10:  
+[02:33:38] Caller 11:  
 Yeah, me being a musician, I at an early age, you know, I picked up an instrument and without any musical lessons, I played. I wasn't brilliant, but I played well, and I wasn't really encouraged to do so very much. Took some lessons, but pretty much I'm a self-taught musician, and I just- I always wondered about that, and I always felt a sense of being an old soul. And when I spoke to my parents, of course, you say parents have a tendency of shutting children down or just like ignoring it, I always feel a sense of frustration about that. And I'd like to ask you if there's any kind of therapy that could go back and unravel some of this past life energy to bring it forth. And also, another question is if this is not fully expressed, can it manifest in some kind of imbalance in the body or some kind of dis-ease?
 
 [02:34:38] Carol Bowman:  
 Absolutely.
 
-[02:34:39] Caller 10:  
+[02:34:39] Caller 11:  
 Okay.
 
 [02:34:40] Carol Bowman:  
 It can manifest emotionally, physically.
 
-[02:34:43] Caller 10:  
+[02:34:43] Caller 11:  
 That's-
 
 [02:34:43] Carol Bowman:  
 You can get stuck in the past life experience. There is past life regression,
 
-[02:34:50] Caller 10:  
+[02:34:50] Caller 11:  
 Mm-hmm.
 
 [02:34:50] Carol Bowman:  
 And let me give you the name of an organization in California, which is a clearinghouse for past life therapists. It's the Association for Past Life Research and Therapies in Riverside, California.
 
-[02:35:02] Caller 10:  
+[02:35:02] Caller 11:  
 Okay.
 
 [02:35:03] Carol Bowman:  
 And you can call them at 909-784-1570 and get a referral list of therapists in your area. Please send them a small donation to cover their mailing, copying costs because it's a small organization. They're doing this service, but a past life regression could help you retrieve these memories. And if there's anything you need to finish or resolve with a competent therapist, you can do that in usually a session or two.
 
-[02:35:37] Caller 10:  
+[02:35:37] Caller 11:  
 Mm-hmm.
 
 [02:35:38] Art Bell:  
@@ -1684,7 +1684,7 @@ How's that?
 [02:35:38] Carol Bowman:  
 Um-
 
-[02:35:38] Caller 10:  
+[02:35:38] Caller 11:  
 Very-
 
 [02:35:40] Carol Bowman:  

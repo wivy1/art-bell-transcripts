@@ -1480,37 +1480,37 @@ In my personal observations over decades, the short answer is highly unusual. I 
 [02:21:52] Art Bell:  
 Yeah, frankly, I haven't either. Just thought I'd ask. East of the Rockies, you're on the air with William Thomas. Hello.
 
-[02:21:59] Caller 10:  
+[02:21:59] Caller 9:  
 Hello.
 
 [02:21:59] Art Bell:  
 Hello, where are you?
 
-[02:22:00] Caller 10:  
+[02:22:00] Caller 9:  
 I'm in Texas.
 
 [02:22:02] Art Bell:  
 Okay.
 
-[02:22:03] Caller 10:  
+[02:22:03] Caller 9:  
 I'm a Gulf War vet, and while I was over in the Gulf, you could basically look up at night and see lights all over the sky. It looked like the stars were just swirling around because we had so many aircraft in the sky. And the night that the Scuds went up toward Israel and Iraq or Saudi Arabia, I'm sorry. I was on radio watch that night, and I was the man that got to go out and alert everyone. Fifty feet from my command vehicle, I smelled something in the air, and was frightened enough that I donned my chemical mask. I've been sick since I got out of the Army, and I'm going through the process of the Gulf War vet physical. And I told this to the doctor I'm seeing, and she just sort of raised her brow and said, "Oh, that's very curious," you know, like she hadn't heard that before. But yes, I do feel that you know something is being experimented here, and a lot of people are getting sick. And I think it very possibly does have something to do with chemical warfare. I'm suffering symptoms such as this joint pain. Many of the veterans are suffering this joint pain.
 
 [02:23:27] Art Bell:  
 That's very well documented now.
 
-[02:23:28] Caller 10:  
+[02:23:28] Caller 9:  
 Depression, confusion. The odd thing, though, that I see is that this is the first year that I've noticed I haven't gotten a cold. I didn't get sick. I'm a smoker. I didn't get bronchitis this year, and actually I'm in pretty good health other than the other symptoms. And I contribute that probably to the fact that I did get an anthrax shot while I was in the military. So digest that one.
 
 [02:24:03] Art Bell:  
 Well, at least you don't have anthrax.
 
-[02:24:06] Caller 10:  
+[02:24:06] Caller 9:  
 Well, not that I can tell. I don't know what to believe anymore.
 
 [02:24:10] Art Bell:  
 All right, thank you. You know, thank you. I feel the same way. I don't know what to believe anymore, William. I'm leaning toward saying that you really are on to something, but I, like most Americans, I don't want to believe it. I don't want to believe it.
 
-[02:24:30] Caller 10:  
+[02:24:30] Caller 9:  
 Thing I've heard on all the talk radio lately, it amazes me that we don't need an excuse to jump up and do certain things, but when we do have a good excuse, we can't seem to get up to the courthouses and the state capitols and say, "Hey, what the hell's going on?"
 
 [02:24:48] Art Bell:  
@@ -1546,79 +1546,79 @@ Great. Forward slash Wilco, and I will say that I have an information kit now av
 [02:29:47] Art Bell:  
 All right, so media, if you've got the cojones for it, why don't you investigate this a little bit? Just email William Thomas at Wilco, W-I-L-C-O at `islandnet.com`. That's easy. Request information and then do what you're supposed to do: investigate. First-time caller. East of the Rockies, call toll-free 1-800-825-5033. David, we don't take last-
 
-[02:30:16] Caller 11 (David):  
+[02:30:16] Caller 10 (David):  
 Okay, I'm sorry. Did you blink that?
 
 [02:30:17] Art Bell:  
 Yes, I did.
 
-[02:30:18] Caller 11 (David):  
+[02:30:18] Caller 10 (David):  
 Wonderful.
 
 [02:30:19] Art Bell:  
 So we're going to have to start all over again. You're David only, and you're calling from where?
 
-[02:30:23] Caller 11 (David):  
+[02:30:23] Caller 10 (David):  
 I am calling from just north of Nashville.
 
 [02:30:25] Art Bell:  
 Okay.
 
-[02:30:25] Caller 11 (David):  
+[02:30:25] Caller 10 (David):  
 Mr. Thomas, I have had direct contact with a spider-type material on a part of my body, and I was wondering how long has this been present?
 
 [02:30:39] William Thomas:  
 Oh boy, some of the reports go back to the '50s.
 
-[02:30:44] Caller 11 (David):  
+[02:30:44] Caller 10 (David):  
 To the '50s. It's been about 23 months for me. I like to, if I could, I have got more physical evidence than you can imagine. Even a videotape of this spider-type material that I have. I've found a method of extracting it. If you would.
 
 [02:31:08] Art Bell:  
 Well, you've got physical evidence?
 
-[02:31:10] Caller 11 (David):  
+[02:31:10] Caller 10 (David):  
 Yes, sir, I do.
 
 [02:31:11] William Thomas:  
 Have you tested it? Had it lab tested?
 
-[02:31:14] Caller 11 (David):  
+[02:31:14] Caller 10 (David):  
 A senior environmental health and safety coordinator for a major petroleum company - I don't want to speak of - has done an X-ray spectrometry lab evaluation on this.
 
 [02:31:26] Art Bell:  
 Oh.
 
-[02:31:26] Caller 11 (David):  
+[02:31:26] Caller 10 (David):  
 Yes, sir. And at this time, they sort of like done the legal eagle, if you would.
 
 [02:31:37] Art Bell:  
 What do you mean?
 
-[02:31:39] Caller 11 (David):  
+[02:31:39] Caller 10 (David):  
 They told me exactly what they wanted me to hear, and then they just got in a position to where nothing could be done.
 
 [02:31:50] Art Bell:  
 I don't follow you. You had an analysis done, and they gave you a report, right?
 
-[02:31:56] Caller 11 (David):  
+[02:31:56] Caller 10 (David):  
 No, sir.
 
 [02:31:57] Art Bell:  
 No?
 
-[02:31:57] Caller 11 (David):  
+[02:31:57] Caller 10 (David):  
 No, sir.
 
 [02:31:58] Art Bell:  
 They didn't give you a report?
 
-[02:31:59] Caller 11 (David):  
+[02:31:59] Caller 10 (David):  
 They promised me a report, and they sent me a very nice letter, if you would. It was eloquently written.
 
 [02:32:07] Art Bell:  
 Which said basically what?
 
-[02:32:09] Caller 11 (David):  
+[02:32:09] Caller 10 (David):  
 Ah, therefore, I've got it in front of me. It says, "Therefore, in conclusion, it is our opinion that the case of the dermatitis is not likely to be connected to our product and probably from another exposure source." But it goes on to say that we cannot guarantee that the grease does not cause your condition or your experience in its original form as virgin product. It is considered to be non-toxic, but we have enclosed for your review a material data safety sheet. Goes on and on and on.
 
 [02:32:41] Art Bell:  
@@ -1675,31 +1675,31 @@ The noise people, and in no cases have I heard of anyone complaining about noise
 [02:39:23] Art Bell:  
 Oh, all right. Well, here we go. First-time caller line. You're on the air with William Thomas. Hi.
 
-[02:39:27] Caller 12 (Susan):  
+[02:39:27] Caller 11 (Susan):  
 Hey. Hello. I'm on my cell phone, so I hope you can hear me.
 
 [02:39:29] Art Bell:  
 I hear you just fine. Where are you?
 
-[02:39:32] Caller 12 (Susan):  
+[02:39:32] Caller 11 (Susan):  
 I'm calling from the Silicon Forest. Otherwise, it is Portland, Oregon.
 
 [02:39:36] Art Bell:  
 Okay.
 
-[02:39:36] Caller 12 (Susan):  
+[02:39:36] Caller 11 (Susan):  
 And my name is Susan. And William, I thought I'd mention that you know a lot of my friends, people out here, I mean people in general - is that I bump into have had recurring flu-like symptoms, like every two or three weeks.
 
 [02:39:51] William Thomas:  
 That's right. That matches. Yeah.
 
-[02:39:52] Caller 12 (Susan):  
+[02:39:52] Caller 11 (Susan):  
 A lot, and then I called my friends in Colorado, and they've had the same thing, and they have other friends that have the same thing, and they bring it up before I do. They'll bring it up in the conversation, like, oh, by the way, this is weird, you know. I said, well, I've had the same thing.
 
 [02:40:11] William Thomas:  
 It's extremely weird and extremely troubling. Again, we're well outside of the flu season. The Center for Disease Control just this week said that we are in an epidemic situation. We're talking deaths here. We're talking fatalities from pneumonia and severe upper respiratory complications. We are talking meningitis outbreaks. We mentioned earlier the strep, the staph that is striking so many people across the country. As my friend Erminia wrote me, she said somebody has opened Pandora's box here, and something is loose in the land.
 
-[02:40:52] Caller 12 (Susan):  
+[02:40:52] Caller 11 (Susan):  
 Yes, I have an aunt out in England, and she's also mentioned the same thing.
 
 [02:40:58] Art Bell:  
@@ -1711,61 +1711,61 @@ Well, the details that people give from across the country do correspond. People
 [02:42:37] Art Bell:  
 Yeah. Wildcard line, you're on the air with William Thomas and Art Bell, top of the morning to you.
 
-[02:42:43] Caller 13 (Mike):  
+[02:42:43] Caller 12 (Mike):  
 Hi, pardon me, Art. This is Mike in Chicago.
 
 [02:42:46] Art Bell:  
 Mike, you're going to have to yell at us. Get real close to that phone.
 
-[02:42:49] Caller 13 (Mike):  
+[02:42:49] Caller 12 (Mike):  
 Okay, we got it. How's that?
 
 [02:42:50] Art Bell:  
 Better.
 
-[02:42:51] Caller 13 (Mike):  
+[02:42:51] Caller 12 (Mike):  
 Okay, listening on WLS and also WTMJ, Milwaukee, and also Cincinnati, and also sometimes Richmond, Virginia.
 
 [02:43:00] Art Bell:  
 Okay.
 
-[02:43:00] Caller 13 (Mike):  
+[02:43:00] Caller 12 (Mike):  
 Depends on who has you when. A medical query, but first a little information. The previous caller had mentioned about the Air Force being very interested in the point where the stratosphere bends down into the troposphere.
 
 [02:43:15] Art Bell:  
 Yes.
 
-[02:43:16] Caller 13 (Mike):  
+[02:43:16] Caller 12 (Mike):  
 And just listening to a report on radio from the recent tornadoes in the Midwest, one of meteorologists stated that one of the storm chasers explained that these bad F5 tornadoes were caused by the warm troposphere bending down into the cold stratosphere, or vice versa, but the warm layer bending down into the cool layer.
 
 [02:43:44] Art Bell:  
 Right.
 
-[02:43:45] Caller 13 (Mike):  
+[02:43:45] Caller 12 (Mike):  
 So the Air Force being interested in that seems to be quite timely.
 
 [02:43:51] Art Bell:  
 Synchronistic, one might say.
 
-[02:43:53] Caller 13 (Mike):  
+[02:43:53] Caller 12 (Mike):  
 Yes. Medically, my wife and I both came down with a recurring flu after January 27th of a contrail, chemtrail flight over Chicago, and she has - while I recovered, basically after a couple months, she has continued to get worse and was even hospitalized with congestive heart failure. She's 50 years old and otherwise in fine health, but her upper respiratory illness was the worst part. And finally, I ran across the Strange Hay site and read up on doxycycline treatments for Gulf War.
 
 [02:44:33] Art Bell:  
 Yes.
 
-[02:44:34] Caller 13 (Mike):  
+[02:44:34] Caller 12 (Mike):  
 And against all of her doctors' wishes, we finally got one doctor to prescribe the doxycycline.
 
 [02:44:39] Art Bell:  
 And?
 
-[02:44:40] Caller 13 (Mike):  
+[02:44:40] Caller 12 (Mike):  
 And now she's clearing up. She's coughing up all the phlegm and stuff and starting to get a little bit better. So we're going to fight against the doctors who just throw up their hands. They all want to apply their own hammer, though. The cardiologist wants to do an angiograph, the pulmonary specialist wants to put a laryngoscope in and take a look at her lungs from the inside.
 
 [02:45:06] Art Bell:  
 Naturally.
 
-[02:45:07] Caller 13 (Mike):  
+[02:45:07] Caller 12 (Mike):  
 So we're not letting any of that happen. But she's also had the strangest - we both had the strangest: the peripheral edema. Instead of just their ankles swelling up, the calves would swell up in the upper calf, and then the ankles would go away, would clear up, and the upper calves would stay swollen and painful, which is sort of the exact opposite of the direction that it should clear up from.
 
 [02:45:34] Art Bell:  
@@ -1831,31 +1831,31 @@ I will get it tested for pathogens as well. And it's one thing we did not test f
 [02:59:47] Art Bell:  
 All right. Here's a headline: "Red dirt falls from sky in Columbia, Missouri." "Art, during your 1:30 a.m. Pacific Time break, your Columbia, Missouri affiliate, News Talk 1400 KFRU, announced that they're going to have a special segment on their show this morning, May 7th, about the red dirt that fell from the sky this week." And so something happened in Missouri, red dirt falling from the sky, and they're going to do a whole program on it. So there is one for you. Here is another. This involves a NASA study. Remember the gentleman we had earlier who said that he was not aware of any studies ongoing about the effects of contrails? Project SUCCESS, Subsonic Aircraft Contrail and Cloud Effects Special Study by NASA. What is SUCCESS, and why is it taking place? SUCCESS is a NASA field program using scientifically instrumented aircraft and ground-based measurements to investigate the effects of subsonic aircraft on contrails, cirrus clouds, and atmospheric chemistry. The experiment is co-sponsored by NASA's Subsonic Assessment Program and the Radiation Sciences Program, which are part of the overall Aeronautics and Mission to Planet Earth programs, respectively. So there you are, ladies and gentlemen. In fact, we are looking into how contrails are affecting our atmosphere and our weather. NASA is doing it. East of the Rockies, you're on the air with William Thomas.
 
-[03:01:32] Caller 14:  
+[03:01:32] Caller 13:  
 Good morning.
 
 [03:01:32] Art Bell:  
 Good morning.
 
-[03:01:35] Caller 14:  
+[03:01:35] Caller 13:  
 Is this- Am I on?
 
 [03:01:37] Art Bell:  
 Sounds like you are.
 
-[03:01:38] Caller 14:  
+[03:01:38] Caller 13:  
 Sorry, I didn't have any warning. A little- Good morning, Will.
 
 [03:01:43] William Thomas:  
 Good morning.
 
-[03:01:44] Caller 14:  
+[03:01:44] Caller 13:  
 A little - to start it off, a little insight on Salt Lake City cover story about the blue ice. Now I know blue ice forms with a leaky valve on an aircraft. When it's in air, it freezes, and this is only in 30,000 feet or more. And then that'll break the panel open and fall out. Now there's no way that blue ice can fall underneath 10,000. It just melts. But that's not why I'm calling. I just left my job with a major airline as a ground fueler. I've been fueling for about five years, and never had a problem. All my coworkers, no one's ever reported a problem until nine months ago. We all started getting very ill.
 
 [03:02:36] Art Bell:  
 Really?
 
-[03:02:37] Caller 14:  
+[03:02:37] Caller 13:  
 Very ill.
 
 [03:02:38] Art Bell:  
@@ -1864,7 +1864,7 @@ I think you need to communicate privately with Mr. Thomas. William, what do you 
 [03:02:45] William Thomas:  
 Absolutely, and I'll mention again that when the tests of jet fuel were taken into Aqua Tech, they said, "Oh, here's another one," and they had many, many complaints from ground crew and refuelers. And I've received reports that Air Force refuelers from the Gulf War, as a group, have taken extremely ill. So you're not alone in your problems.
 
-[03:03:11] Caller 14:  
+[03:03:11] Caller 13:  
 Well, we've all gone to - I stopped going to the doctor over six months ago. They just said, "Oh, it's just the flu. It'll go away. It'll go away." It hasn't gone away. I just quit. Moved to northern Minnesota. Just got away from it, and it hasn't gone away. I've never seen a contrail. I - well, I know contrails very well, but I've never seen what you're describing the contrails. Seen them on Art's website. I know what you're talking about. But I didn't get ill from those contrails. I've gotten ill from handling our jet fuel, our commercial jet fuel.
 
 [03:03:48] Art Bell:  
@@ -1876,49 +1876,49 @@ It's Wilco, W-I-L-C-O at IslandNet. One word, `islandnet.com`. `Wilco@islandnet.
 [03:04:07] Art Bell:  
 All right. West of the Rockies, you're on the air with William Thomas. Hi.
 
-[03:04:11] Caller 15 (Kathy):  
+[03:04:11] Caller 14 (Kathy):  
 Hi, Art.
 
 [03:04:12] Art Bell:  
 Hello.
 
-[03:04:12] Caller 15 (Kathy):  
+[03:04:12] Caller 14 (Kathy):  
 Hi, I'm Kathy. I'm calling from Palmdale, California.
 
 [03:04:16] Art Bell:  
 Yes, Kathy.
 
-[03:04:16] Caller 15 (Kathy):  
+[03:04:16] Caller 14 (Kathy):  
 And we consider ourselves the contrail capital here.
 
 [03:04:20] Art Bell:  
 Contrail capital.
 
-[03:04:22] Caller 15 (Kathy):  
+[03:04:22] Caller 14 (Kathy):  
 Oh yes. It's been going on for three months now, but in particular April 27th was a very monumentous day. There was three aircraft all at once, crisscrossing, going back and forth, back and forth. The skies at the beginning of the day were blue. No forecast of clouds, anything like you in the high desert here. We do not have fog. We do not have low clouds like you find in some valleys.
 
 [03:04:58] Art Bell:  
 The only time we get any sort of mist or obscured sky here is when there are large raging forest fires somewhere here in the West. That occurs every now and then. Otherwise, uh huh.
 
-[03:05:10] Caller 15 (Kathy):  
+[03:05:10] Caller 14 (Kathy):  
 Right, right, because we have high winds all the time.
 
 [03:05:13] Art Bell:  
 Right.
 
-[03:05:14] Caller 15 (Kathy):  
+[03:05:14] Caller 14 (Kathy):  
 And anyways, on the 27th, I watched the skies were blue in the morning, and as the day progressed, I watched three planes going back and forth along the whole Antelope Valley here. And as the day progressed, we got our little crisscrosses, our X's, and they fell spiderwebbed, and then we became getting very overcast. And the strangest thing, and I got a picture of it, was the sun. There was a huge brown ring around the sun.
 
 [03:05:51] Art Bell:  
 Oh boy, I've heard that from a bunch of people.
 
-[03:05:53] Caller 15 (Kathy):  
+[03:05:53] Caller 14 (Kathy):  
 It was the wildest thing I had ever seen.
 
 [03:05:56] Art Bell:  
 No, you're about the second. I would say 24, 25 reports of what you've just said from the same area. So I believe exactly what you're saying.
 
-[03:06:07] Caller 15 (Kathy):  
+[03:06:07] Caller 14 (Kathy):  
 Yeah, and it was just wild. And then again today they started, but they started late, about 7 p.m. And I got some pictures of some nice X's that were just falling, just like oozing out of the sky. And I thought this was so bizarre. I'm just so fascinated with this. And from being out in the outdoors a lot, I've been getting a lot of sore throats, this, that, and whatnot. But I feel the cure of taking my allergy pills and smoking has helped it from progressing.
 
 [03:06:47] Art Bell:  
@@ -1942,31 +1942,31 @@ And she added in a similar note to me, Art, "Take a shower." Erminia was exposed
 [03:08:38] Art Bell:  
 That makes sense to me. All right, to our first-time caller line, you're on the air with William Thomas and Art Bell. Good morning.
 
-[03:08:46] Caller 16:  
+[03:08:46] Caller 15:  
 Hello.
 
 [03:08:47] Art Bell:  
 Hello.
 
-[03:08:47] Caller 16:  
+[03:08:47] Caller 15:  
 Yes, can you hear me good?
 
 [03:08:49] Art Bell:  
 Well, I hear you reasonably well.
 
-[03:08:51] Caller 16:  
+[03:08:51] Caller 15:  
 Well, I'm on a cordless phone, so I wanted to speak up.
 
 [03:08:54] Art Bell:  
 Okay.
 
-[03:08:54] Caller 16:  
+[03:08:54] Caller 15:  
 I'm calling because, well, I've experienced some chemtrail activity, but I was calling more for the adjuvant. What he was talking about, the polymer.
 
 [03:09:05] Art Bell:  
 Yes.
 
-[03:09:06] Caller 16:  
+[03:09:06] Caller 15:  
 That attaches to the - and I read Vanity Fair, you know, but they have a huge investigation about this, and I was very concerned that, you know, if they're starting to link the Gulf War syndrome to the adjuvant that was attached to the anthrax vaccine that they gave. Supposedly, we're not supposed to know this, but supposedly they gave this to the Gulf War, you know, people that were there, and you know why? If they would do it to them without their knowledge, why wouldn't they spray it or spray a germ with the same thing on to us? You know, so and understand the polymer part. That's why I wanted to call. Maybe I'm not making any sense, but I can't believe that earlier you were talking about the same thing that I was concerned about. I mean, I understand the chemical thing, but I'm more concerned about if they did it to the veterans in the Gulf War, why wouldn't they spray it on us as citizens? The same adjuvant attached to some even innocuous germ that wouldn't really hurt us unless it was attached to this thing that made our immune system kick in.
 
 [03:10:26] Art Bell:  
@@ -1990,19 +1990,19 @@ I feel that. I feel it, Art.
 [03:12:28] Art Bell:  
 All right. Wildcard line, you're on the air with William Thomas. Hi.
 
-[03:12:32] Caller 17:  
+[03:12:32] Caller 16:  
 Hi. Good morning, guys.
 
 [03:12:33] Art Bell:  
 Good morning.
 
-[03:12:33] Caller 17:  
+[03:12:33] Caller 16:  
 Got a question to William about pulsing sounds. I live here in Ewa Beach, Hawaii, we're between Iroquois Point and Barbers Point, both naval bases. Just a weird thing, three, four years ago, not this late at night, but a little earlier. But the point was, I heard this like pulsing sound, like a sound. As it higher it got, the more high-pitched the sound got. It sounds nothing like an airplane, jet or propeller, nothing like a helicopter. But it was pretty weird to hear that kind of a sound at night. I couldn't see anything, so I couldn't see if it was an object or plane or whatever. But that, and also wanted to send my condolences from Hawaii to the family in Texas, from the Mark Tuinei football player.
 
 [03:13:31] Art Bell:  
 First-time caller is area code 775-727-1222.
 
-[03:13:37] Caller 17:  
+[03:13:37] Caller 16:  
 In Hawaii are concerned and praying for them.
 
 [03:13:39] Art Bell:  

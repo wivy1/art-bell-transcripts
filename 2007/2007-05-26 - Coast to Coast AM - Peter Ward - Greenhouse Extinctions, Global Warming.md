@@ -1193,7 +1193,7 @@ Honored.
 Glad to have you.
 
 [01:43:22] Caller 18 (Steve):  
-I read a book about 10 years ago called Entropy. I don't remember who it was by, but you can guess where I'm going with this. The guy pretty much said that we reach a watershed with every energy thing, with coal, with wood. We're going to do the same thing with fossil fuels, and I'm just wondering where it's going to go. I mean, we're always going to have some kind of energy source, and it's going to cause some kind of problem. You know, what are we going to do? You know,
+I read a book about 10 years ago called Entropy. I don't remember who it was by, but you can guess where I'm going with this. The guy pretty much said that we reach a watershed with every energy thing, with coal, with wood. We're going to do the same thing with fossil fuels, and I'm just wondering where it's going to go. I mean, we're always going to have some kind of energy source, and it's going to cause some kind of problem. You know, what are we going to do?
 
 [01:44:02] Art Bell:  
 What are we going to do? Well, that's a pretty good question, Professor. What are we going to do?

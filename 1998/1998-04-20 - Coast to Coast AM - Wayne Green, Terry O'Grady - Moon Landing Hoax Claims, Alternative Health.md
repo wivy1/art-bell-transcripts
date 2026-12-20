@@ -644,10 +644,10 @@ Yes,
 Think are the spirits of the people that are contacting. Every major composer has said the music comes to me from somewhere, and you know John Philip Sousa said that every one of his marches came to him when he was kind of meditating, and all of a sudden it came to him completely written. And Mozart reported the same thing as did Beethoven and many other composers. Authors say, "Look, I sat down and the book wrote itself."
 
 [00:36:43] Art Bell:  
-I've said that myself.
+I've said that myself, Wayne.
 
 [00:36:45] Wayne Green:  
-Well, I experience that every day here.
+Exactly. Well, I experience that every day here.
 
 [00:36:48] Art Bell:  
 Yeah, you do a lot of writing, I know.
@@ -1191,10 +1191,10 @@ But I have a question for you first.
 Sure.
 
 [01:02:26] Wayne Green:  
-How can I get some of my books to you? You need to read some. They're not long books. You need to read some. For instance, my guide. But
+How can I get some of my books to you? You need to read some. They're not long books. You need to read some. For instance, my guide to books.
 
 [01:02:34] Art Bell:  
-Wayne, you know books are like belly buttons.
+But Wayne, you know books are like belly buttons.
 
 [01:02:36] Wayne Green:  
 I know, but my guide to books. It's you're crazy if you haven't read. You at least ought to look through and see the reviews of the books. Colonel Corso's book is in there. Now you're asking about night vision.
@@ -1212,7 +1212,7 @@ I know.
 Okay, and I have another book that I just put out. It's a collection of my 1998 editorials, and it runs 92 pages. And I'll be glad to send you a copy, and you'll see just what I've been writing for the last four months. And I'm almost ready to put out the second issue for the next four months. I'm that far ahead.
 
 [01:03:17] Art Bell:  
-All I'm saying is that if I were to read, say, two or three books that documented why we didn't go to the moon, I would still be left with a terrible quandary because there are lots of good arguments about. You know, I could sit here and read you some facts as I receive. Look, here's one. Here's one. Aren't we never send people to the moon? Ridiculous! Of course we did. The stars will be washed out by the exceptional brightness due to the lack of a significant atmosphere of the foreground objects, basic photography, air is required to make dust garbage. Dust is simply small particles of rock. The gap between the particles of dust on Earth is filled with air and filled with nothing on the Moon. The gaps are there because the dust does not fit together like a jigsaw puzzle piece. If the Moon started out as solid rock, which it did not, hits by meteorites would make the rock into dust and larger pieces. The proof that the dust was being kicked up was in a near vacuum is because the dust fell to the ground at nearly the same speed as the astronaut did. If there were air around when they filmed them, the dust would have taken more time to settle. Faked the jumping on a trampoline, and that was one monstrous trampoline. I recall watching one of the astronauts skipping across lunar scape using very little muscle. Observed the lack of bounce of the arms. So, in other words, Wayne, I could go on.
+All I'm saying is that if I were to read, say, two or three books that documented why we didn't go to the moon, I would still be left with a terrible quandary because there are lots of good arguments about. You know, I could sit here and read you some facts as I receive. Look, here's one. Here's one. Art, we never send people to the moon? Ridiculous! Of course we did. The stars will be washed out by the exceptional brightness due to the lack of a significant atmosphere of the foreground objects, basic photography, air is required to make dust garbage. Dust is simply small particles of rock. The gap between the particles of dust on Earth is filled with air and filled with nothing on the Moon. The gaps are there because the dust does not fit together like a jigsaw puzzle piece. If the Moon started out as solid rock, which it did not, hits by meteorites would make the rock into dust and larger pieces. The proof that the dust was being kicked up was in a near vacuum is because the dust fell to the ground at nearly the same speed as the astronaut did. If there were air around when they filmed them, the dust would have taken more time to settle. Faked the jumping on a trampoline, and that was one monstrous trampoline. I recall watching one of the astronauts skipping across lunar scape using very little muscle. Observed the lack of bounce of the arms. So, in other words, Wayne, I could go on.
 
 [01:04:49] Wayne Green:  
 Yep.
@@ -1644,7 +1644,7 @@ So on and so forth, right? My first question is, sir, what is your religion?
 I don't have a name for it. I certainly have a religion. I have beliefs that I have developed after doing a lot of reading and with an open mind. I'm a pragmatist. I'm not a Republican or a Democrat. I'm not a any of the commercial religions, but I'm a pragmatist. So I guess that's my religion.
 
 [01:25:28] Caller 1:  
-Does to you?
+Does the Bible mean anything to you?
 
 [01:25:31] Wayne Green:  
 The Bible is a very good source of information about ancient history. Unfortunately, if you've read much about the Bible, you know that it has been revised and changed substantially, particularly in the early days. And it is, you know, the original Bible was. Do you know what language that was in? Greek and Hebrew, right? And mostly Greek.
@@ -1659,7 +1659,7 @@ Well, we certainly. If you read David Horn's book, you'll get a lot of informati
 What is the point of your question, sir?
 
 [01:26:15] Caller 1:  
-My question is, reincarnation is in severe contrast to what I get from reading my Bible.
+The point of my question is, reincarnation is in severe contrast to what I get from reading my Bible.
 
 [01:26:26] Wayne Green:  
 Well, that's because it's not in there.

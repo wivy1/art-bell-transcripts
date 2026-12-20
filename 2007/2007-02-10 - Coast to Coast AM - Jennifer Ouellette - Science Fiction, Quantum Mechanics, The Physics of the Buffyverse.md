@@ -455,7 +455,7 @@ Well, that too, and it also leads to questions like, in the sense of manipulatin
 There they are, and it looks like this world is directly ahead. I mean, when you get a news story that says the first quantum computer, albeit kind of like a Commodore 64 or something, by comparison is here and available to be purchased now. Well, we've all watched what's happened to regular computers, so you just know in the next-well, I don't know what next decade or less-that we'll be able to. Well, I'm not even going to venture a guess. It may be that in the next decade we'll have that Matrix you just talked about.
 
 [00:38:38] Caller 8:  
-Yeah, I see it as a total possibility, and it also
+Yeah, I see it as a total possibility, and it also raises—
 
 [00:38:42] Art Bell:  
 A good one or a bad one, sir?

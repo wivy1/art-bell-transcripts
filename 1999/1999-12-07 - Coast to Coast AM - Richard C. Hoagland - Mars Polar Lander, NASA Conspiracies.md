@@ -14,7 +14,7 @@ Hi, Art. Thank you. I wish we were doing this under better circumstances.
 Yeah, so do I. But here we are again. I mean, it might be useful for the audience who might not be totally caught up on. You know, they hear the latest failure of this probe, but they probably don't know the history of Mars probes, and it might be useful to for you to kind of roll over it a little bit.
 
 [00:03:23] Richard C. Hoagland:  
-Well, we've had an extraordinary success rate with Mars. The Russians have had a lot of problems. We've had far more successes than the Russians. I I know that earlier you were talking to one of the callers that that the you know Russians have had a problem in the past as well, and and that's true. But theirs seems much more technologically based than ours. back in the good old days when I was, you know, advising Walter Cronkite and running around CBS and traveling around the world on their nickel, I would go to JPL a lot. In fact, I, I mean, JPL to me, which is the Jet Propulsion Laboratory, which is NASA's main unmanned mission center in Pasadena, California, kind of became a second home. I mean, I knew an awful lot of people there. I was allowed free run of an awful lot of of the place, even at a very tender age of eighteen, nineteen. When I was curator of astronomy in Springfield, I was the youngest curator of astronomy in the country for a while, and I got this cockamamie idea in my mind because no one told me I couldn't do it-that a small museum in the middle of New England could establish relations with the space agency, and do things in radio with graphics and cross-country communications that had never been done before, and we actually pulled off some pretty amazing radio stuff with an NBC affiliate called WTIC in Hartford, Connecticut, which was nominated back in '65 for for an Emmy.
+Well, we've had an extraordinary success rate with Mars. The Russians have had a lot of problems. We've had far more successes than the Russians. I know that earlier you were talking to one of the callers that that the you know Russians have had a problem in the past as well, and and that's true. But theirs seems much more technologically based than ours. back in the good old days when I was, you know, advising Walter Cronkite and running around CBS and traveling around the world on their nickel, I would go to JPL a lot. In fact, I mean, JPL to me, which is the Jet Propulsion Laboratory, which is NASA's main unmanned mission center in Pasadena, California, kind of became a second home. I mean, I knew an awful lot of people there. I was allowed free run of an awful lot of of the place, even at a very tender age of eighteen, nineteen. When I was curator of astronomy in Springfield, I was the youngest curator of astronomy in the country for a while, and I got this cockamamie idea in my mind because no one told me I couldn't do it-that a small museum in the middle of New England could establish relations with the space agency, and do things in radio with graphics and cross-country communications that had never been done before, and we actually pulled off some pretty amazing radio stuff with an NBC affiliate called WTIC in Hartford, Connecticut, which was nominated back in '65 for for an Emmy.
 
 [00:04:48] Art Bell:  
 That must have been WTIC. Yeah, in Hartford.
@@ -110,7 +110,7 @@ We would send unmanned spacecraft in the Mariner series to Mars, and I remember 
 And
 
 [00:09:18] Richard C. Hoagland:  
-Then we packed up our stuff and we moved north to the foot of the San Gabriel Mountains to hang out, waiting for the flybys of two little unmanned spacecraft, Mariner Six and Mariner Seven, that were going to fly by Mars about a week later. We're having lunch, you know, hanging out with you know the in crowd, you know, because we all talked to each other and we went to parties and we you know you know drank too much booze and we we basically had a lot of fun and we also got the job done. So we're hanging out at this little place, this little bar down the street from JPL. And one of the public affairs guys that we were, you know, there with, his beeper went off.
+Then we packed up our stuff and we moved north to the foot of the San Gabriel Mountains to hang out, waiting for the flybys of two little unmanned spacecraft, Mariner Six and Mariner Seven, that were going to fly by Mars about a week later. We're having lunch, you know, hanging out with you know the in crowd, you know, because we all talked to each other and we went to parties and we you know drank too much booze and we we basically had a lot of fun and we also got the job done. So we're hanging out at this little place, this little bar down the street from JPL. And one of the public affairs guys that we were, you know, there with, his beeper went off.
 
 [00:09:55] Richard C. Hoagland:  
 So in those days, you know, you had to literally-it wasn't alphanumeric. It just went beep beep, and you had to go to find a phone.
@@ -233,7 +233,7 @@ Now think about this. I mean, I have lived these missions. When I was with Cronk
 Yeah, I. I mean, how do you explain that?
 
 [00:17:16] Richard C. Hoagland:  
-The fix is in, Art. Ladies and gentlemen, all over the United States, the fix is in, and it's such a tiny group that instead of having to control hundreds and hundreds of people, you only have to control ten or fifteen or twenty. And the and the the the benign interpretation is that those people were ordered off those consoles under pain of you won't have a job if you don't. And Cook said that a handful of people, the the key people, the ace people, stayed on the consoles. Well, the people who weren't on those consoles, who were ordered away, they've got to know because of Scuttlebutt that this thing is perfectly okay. And I saw enough Academy Awards in those TV shots of these people with their head in their hands to go around for the next ten years.
+The fix is in, Art. Ladies and gentlemen, all over the United States, the fix is in, and it's such a tiny group that instead of having to control hundreds and hundreds of people, you only have to control ten or fifteen or twenty. And the and the benign interpretation is that those people were ordered off those consoles under pain of you won't have a job if you don't. And Cook said that a handful of people, the the key people, the ace people, stayed on the consoles. Well, the people who weren't on those consoles, who were ordered away, they've got to know because of Scuttlebutt that this thing is perfectly okay. And I saw enough Academy Awards in those TV shots of these people with their head in their hands to go around for the next ten years.
 
 [00:18:00] Art Bell:  
 That's right.
@@ -344,10 +344,10 @@ Yeah.
 Now that's I mean he's a guy who represents a major foreign network. You know he wasn't you know someone you could just kiss off, but they did because he had embarrassed them. He'd asked the question you weren't supposed to ask, which is why is something occurring at a human level that simply makes no sense. I mean I have lived with these missions. I have sweat blood with them, even though I haven't actually physically worked on on them except as a consultant when I was at Goddard. But I understand the the passions of people. I have felt those passions. This if all else were level, if all else were even, if it was honest, the idea of sending a robot to the South Pole of Mars, amid those snow fields of carbon dioxide and those reddish cliffs and that banded terrain and that incredibly sculpted landscape, and all of the things that we could have learned and the vistas and the impressive views and the the different kind of sky-I mean, it just-it makes your heart sing that we were really exploring. And you're going to tell me that in that 12 minutes of silence, from the time that the spacecraft entered the atmosphere of Mars to the time it was supposed to land, followed by half an hour of waiting for the various systems to come up and the panels to unfold and the radio transmitter queued by the computer to send its first signal-you mean to tell me there was any red-blooded American working on that program who could have walked out and gone to lunch?
 
 [00:29:18] Art Bell:  
-No, it's hard to buy. Hard to buy. Hard to buy. I I found the previous mission, not not even counting all the other ones we've lost, but the pre the the orbiter, the climate orbiter. I never bought that, Richard. You know, I just never was able to buy it of of an error in metric to to feed in inches. Again,
+No, it's hard to buy. Hard to buy. Hard to buy. I found the previous mission, not not even counting all the other ones we've lost, but the pre the the orbiter, the climate orbiter. I never bought that, Richard. You know, I just never was able to buy it of of an error in metric to to feed in inches. Again,
 
 [00:29:43] Richard C. Hoagland:  
-It's at the end of the curve. We've been doing this using conversion between English system, which American industry uses, and metric, which NASA and JPL use for decades. I I have a letter which we put on the web. This came to me as an email from a Lisa in Denver. I want to read it to you because it was so telling.
+It's at the end of the curve. We've been doing this using conversion between English system, which American industry uses, and metric, which NASA and JPL use for decades. I have a letter which we put on the web. This came to me as an email from a Lisa in Denver. I want to read it to you because it was so telling.
 
 [00:30:04] Art Bell:  
 All right.
@@ -773,7 +773,7 @@ The end game is that most of us are going to be sitting here with rather terribl
 That-that's where I have a problem. If the Arctic ice is melting, if the North Atlantic current is beginning to change, which would be incredibly awful, if the ice shelves in the in the Antarctic are slipping away, if the ozone is thinning even more, and it is, by the way, they've had a recent measurement showing that over Europe, for example, it is really thinning right now. There's a lot of bad environmental signs. I mean, we're all on the same ship here, partner.
 
 [01:09:36] Richard C. Hoagland:  
-Unless they plan not to be on this ship, unless they are planning to go home, as they perceive home, which is Mars. I mean, this is very heavy stuff, and I I don't think we can probably do it justice without all the documentation. I intend to put on the on the web.
+Unless they plan not to be on this ship, unless they are planning to go home, as they perceive home, which is Mars. I mean, this is very heavy stuff, and I don't think we can probably do it justice without all the documentation. I intend to put on the on the web.
 
 [01:09:55] Art Bell:  
 Yes,
@@ -1277,7 +1277,7 @@ We should touch on Jack Parsons, but quickly, Richard, isn't isn't this mission 
 Now, when you say 33, do you mean in terms of all missions sent to Mars?
 
 [01:51:46] Caller 2 (Dave):  
-I, I think you know. I'm not really sure of this, but I know I I can send this via Mike Bara to you.
+I think you know. I'm not really sure of this, but I know I can send this via Mike Bara to you.
 
 [01:51:56] Richard C. Hoagland:  
 Yeah,
@@ -1742,7 +1742,7 @@ Ah,
 And it kind of freaked me out.
 
 [02:12:22] Richard C. Hoagland:  
-Well, there's a lot of interesting mathematical things that happen when you play with calculators. I don't I don't think I would attribute any special significance to that because you can get a lot of interesting weird weird oddities that way.
+Well, there's a lot of interesting mathematical things that happen when you play with calculators. I don't think I would attribute any special significance to that because you can get a lot of interesting weird weird oddities that way.
 
 [02:12:32] Art Bell:  
 Well, some people would make that same argument though towards some of what you've said.

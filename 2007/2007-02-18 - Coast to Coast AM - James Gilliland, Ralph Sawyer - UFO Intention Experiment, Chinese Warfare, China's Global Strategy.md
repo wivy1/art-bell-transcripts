@@ -578,7 +578,7 @@ Oh well, I'm not a poison tongue yet. Some of the people in Washington who have 
 Oh, really?
 
 [00:58:39] Ralph Sawyer:  
-Well, at least my mailbox will hold.
+Well, as many as my mailbox will hold.
 
 [00:58:42] Art Bell:  
 Ralph, hold it right there. Ralph Sawyer is my guest. He's talking about China. I was recently in China, so I've got a couple of comments and questions for Ralph from the High Desert. I'm Art Bell.
@@ -1119,7 +1119,7 @@ I'll agree with that. All right, thanks, Art.
 You're very welcome. I think you know the markets go where the cheap labor is. Right now that's in China. When that begins to get, be you know he Ralph mentioned on the air they're beginning to organize in China. Well, when they organize, they're gonna you know they're gonna want bigger wages, better working conditions, all the things that people as they begin to get a few bucks in their pocket always want. And when they do, we'll go to the next cheapest labor market. Wildcard line, you're on the air.
 
 [02:07:58] Caller 21:  
-Ah yes, my question was you talked a few weeks ago about your interview with Malachi Martin, and he told you what the third secret was. My question was, how many secrets are there?
+Ah yes, my question was you talked to us several weeks ago about your interview with Malachi Martin, and he told you what the third secret was. My question was, how many secrets are there?
 
 [02:08:08] Art Bell:  
 Well, I only know about the third secret, and he did impart to me some information that I absolutely swore I would keep to myself, and I guess I have to keep that. You know, if your word means anything, then you've got to keep it. So there are some things I know about the third secret. Not a lot. I don't know it all, but there are a few things that he mentioned to me in confidence. And I'm almost sorry that I ever even uttered the words that that had occurred, because now obviously there's pressure on me to divulge what it was, and I can't do that. First time caller line, you're on the air. Hello.

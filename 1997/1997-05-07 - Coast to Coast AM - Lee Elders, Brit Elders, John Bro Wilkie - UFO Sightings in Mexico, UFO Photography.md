@@ -5,7 +5,7 @@
 **Topics:** UFO Sightings in Mexico, UFO Photography  
 
 [00:00:00] Art Bell:  
-But I'm going to be in Egypt, so I said, "Well, look, why don't you come on the program?" He said, "Sure, why not? What do you want to talk about?" He said, "Well, no holds barred, no holds barred. So we'll talk about whatever you want to talk about." So that's what we're going to do with Willie Nelson Friday night, Saturday morning. Now there is a photograph before we get started here that I just got up on my website from a fellow named John Bro. John has been talking to me for some time. He does photography close to the sun. Now he takes video cameras and just barely blocks out the sun, and does photography in the corona of the sun, and what he finds in the corona of the sun is pretty amazing. I I tried to get hold of John a little earlier. Perhaps we'll talk to him at some point tonight. But I've got to be frank with you. I dismissed in my own mind this kind of photography until I saw this photograph. It's the damnedest thing I've ever seen. These are clearly craft that you could almost imagine are jet airplanes. But I've never seen jet looks like this. Maybe one of you can identify it. I don't know what the hell it is. In fact, I will ask Lee and Brit Elders. I presume by now they've seen it. I called them. Fortunately, Keith got it up there for me very quickly tonight. We'll talk with John Bro if that's possible. John, you have my fax number or email if you want to email me quickly. I'd be glad to put you on the air and let you tell the story of how you obtained these photographs. I sure don't know what these are. So anyway, that's a little bit of a promo for what lies. UFOs are not the Elders' only interest, but it seems everything they do encompasses some form of investigation. In 1976, they formed Intersep, a company designed to provide a service that had been unavailable in the private sector-a highly confidential countermeasure security firm specializing in protecting telecommunications for the corporate world. They share a sense of adventure and an enthusiasm for exploration. Lee's professional achievements are uniquely contrasted by his vast experiences in the jungles of South America, where he works with primitive Indians on archaeological and biological projects, including the discovery of Jungus Necta, a medicinal plant he discovered deep within the Ecuadorian rainforest, in 1977, at the request of Lieutenant Colonel Wendelle Stevens, USAF, the Elders led the investigation of the Billy Meier Pleiadian contact case. So, as you can see, most recently in Mexico, they have done all kinds of work in this area. They're a very, very interesting pair. And from Munds Park, Arizona, wherever that is, here they are. Where is Munds Park, Arizona?
+But I'm going to be in Egypt, so I said, "Well, look, why don't you come on the program?" He said, "Sure, why not? What do you want to talk about?" He said, "Well, no holds barred, no holds barred. So we'll talk about whatever you want to talk about." So that's what we're going to do with Willie Nelson Friday night, Saturday morning. Now there is a photograph before we get started here that I just got up on my website from a fellow named John Bro. John has been talking to me for some time. He does photography close to the sun. Now he takes video cameras and just barely blocks out the sun, and does photography in the corona of the sun, and what he finds in the corona of the sun is pretty amazing. I tried to get hold of John a little earlier. Perhaps we'll talk to him at some point tonight. But I've got to be frank with you. I dismissed in my own mind this kind of photography until I saw this photograph. It's the damnedest thing I've ever seen. These are clearly craft that you could almost imagine are jet airplanes. But I've never seen jet looks like this. Maybe one of you can identify it. I don't know what the hell it is. In fact, I will ask Lee and Brit Elders. I presume by now they've seen it. I called them. Fortunately, Keith got it up there for me very quickly tonight. We'll talk with John Bro if that's possible. John, you have my fax number or email if you want to email me quickly. I'd be glad to put you on the air and let you tell the story of how you obtained these photographs. I sure don't know what these are. So anyway, that's a little bit of a promo for what lies. UFOs are not the Elders' only interest, but it seems everything they do encompasses some form of investigation. In 1976, they formed Intersep, a company designed to provide a service that had been unavailable in the private sector-a highly confidential countermeasure security firm specializing in protecting telecommunications for the corporate world. They share a sense of adventure and an enthusiasm for exploration. Lee's professional achievements are uniquely contrasted by his vast experiences in the jungles of South America, where he works with primitive Indians on archaeological and biological projects, including the discovery of Jungus Necta, a medicinal plant he discovered deep within the Ecuadorian rainforest, in 1977, at the request of Lieutenant Colonel Wendelle Stevens, USAF, the Elders led the investigation of the Billy Meier Pleiadian contact case. So, as you can see, most recently in Mexico, they have done all kinds of work in this area. They're a very, very interesting pair. And from Munds Park, Arizona, wherever that is, here they are. Where is Munds Park, Arizona?
 
 [00:03:33] Brit Elders:  
 Well, we're just south of Flagstaff. We're between Flagstaff and Sedona. It's a little community of 500 people up in the trees. We have snow in winter and perfect temperatures in the summer.
@@ -47,7 +47,7 @@ And are they like any flying craft that either of you recognize?
 Nothing like anything I've ever seen before.
 
 [00:05:41] Art Bell:  
-No, absolutely nothing. Same here. These were taken June 24th in Van Nuys, California, and if anybody wants to see them, it's at `www.artbell.com`. That's my website. I I really do advise you to take a look. Now, you two were at last. Last I talked to you, you were at Jaime Maussan's home in Mexico City.
+No, absolutely nothing. Same here. These were taken June 24th in Van Nuys, California, and if anybody wants to see them, it's at `www.artbell.com`. That's my website. I really do advise you to take a look. Now, you two were at last. Last I talked to you, you were at Jaime Maussan's home in Mexico City.
 
 [00:06:05] Brit Elders:  
 Right.
@@ -179,7 +179,7 @@ Well, that that's the next question, Lee. Ah, yes. All that coverage in Mexico, 
 Well, we have the proverbial ostrich with the head in the sand situation, and I think we have to go back a number of years to understand why, because 30, 40 years ago we had more coverage on the events than we do now, and I think maybe media burned out on it. I don't know. Maybe they're looking for this hard evidence, a smoking gun, that that we can't seem to find. I mean, videotape is great, congressional hearings is fine, but until we get some really hard evidence, so many people don't believe it because it has such a stigma attached to it, and that's in part with press and that's in part with Hollywood. This has been going on for many, many years. I hope it changes. Maybe Mexico and what's happening in Arizona and Ohio and Wisconsin Texas and New Mexico right now, will get a lot of people to wake up and demand some sort of press coverage on it.
 
 [00:18:07] Art Bell:  
-All right. Well, here's something I don't understand. Look, in the last week or so, we had Robin Cook's invasion on NBC, a two-night gigantic movie, which, by the way, got great ratings. We've had Independence Day, and we have had I don't know how many films, science fiction about this or about the possibility of this, and so the media is full of that. But when you try to present to them real occurrences, real things that are happening, and God knows there's a ton of footage with regard to Mexico City, nothing, nothing. I I just I don't understand that. If the public is interested at one level, then why not the the level of reality?
+All right. Well, here's something I don't understand. Look, in the last week or so, we had Robin Cook's invasion on NBC, a two-night gigantic movie, which, by the way, got great ratings. We've had Independence Day, and we have had I don't know how many films, science fiction about this or about the possibility of this, and so the media is full of that. But when you try to present to them real occurrences, real things that are happening, and God knows there's a ton of footage with regard to Mexico City, nothing, nothing. I just I don't understand that. If the public is interested at one level, then why not the the level of reality?
 
 [00:18:57] Brit Elders:  
 It's a fascinating question because we don't have an answer to it. We've tried to figure it out since 1991, and we really can't find an adequate response that satisfies us. We've been told that it's not close enough to the United States. It's a third world nation. All of this has been has been presented to us as an excuse for not carrying it in the media here, because the only media that is covered has been sightings, and that's all the television program. So it doesn't make any sense to us why people wouldn't want to really find out what's going on and to know what's happening in our sister country? And this is just south of our border, and it's moving north now. Now it's in Arizona, Texas, New Mexico. The same type of sightings. A pattern seems to be developing.
@@ -200,7 +200,7 @@ This lasted for almost two minutes. And the light is once you see this intense l
 What do you think we're seeing? How would you? Some people call these things plasma balls.
 
 [00:22:27] Lee Elders:  
-Well, yes, they do, and I I do believe they exist, but plasma balls do not travel in formation. They do not take different shapes and form star patterns or form triangles. I've never seen anything like that before. The Mexico night lights, as they call them, form different triangle shapes, and then they seem to regroup. And with every regrouping, there appears to be like a traffic cop there that sort of arranges whatever is happening with the other objects. Then it becomes this one object, and then they fly off in a triangle shape.
+Well, yes, they do, and I do believe they exist, but plasma balls do not travel in formation. They do not take different shapes and form star patterns or form triangles. I've never seen anything like that before. The Mexico night lights, as they call them, form different triangle shapes, and then they seem to regroup. And with every regrouping, there appears to be like a traffic cop there that sort of arranges whatever is happening with the other objects. Then it becomes this one object, and then they fly off in a triangle shape.
 
 [00:23:11] Art Bell:  
 Why?
@@ -242,7 +242,7 @@ Oh my God, this subject matter will drive you nuts. I mean, we've been following
 Yeah, exactly.
 
 [00:26:42] Lee Elders:  
-So you know, I have to go back to what the Japanese call it. The Japanese say it's the most impenetrable mystery of our time. I have, I, I agree with that, definitely.
+So you know, I have to go back to what the Japanese call it. The Japanese say it's the most impenetrable mystery of our time. I have, I agree with that, definitely.
 
 [00:26:52] Art Bell:  
 Well, how would you suggest? I mean, I'm going to be talking to Dr. Greer from CSETI tomorrow night, but how would you suggest we proceed? Is he on the right track, or do we do we have to come up with some body or some piece of physical evidence? How do we proceed?
@@ -278,7 +278,7 @@ Having concluded that something was being seen by Meier.
 And not only that, Art, but we had metal specimens that IBM analyzed. We had sound recordings that Groton, Connecticut, analyzed.
 
 [00:29:35] Art Bell:  
-All right, one at a time. The the metal. I I I knew that there was metal involved in the Meyer case. What did they conclude about the metal?
+All right, one at a time. The the metal. I knew that there was metal involved in the Meyer case. What did they conclude about the metal?
 
 [00:29:44] Lee Elders:  
 Well, Dr. Vogel with IBM used a scanning electron microscope to look inside the metal. Now we had taken the metal to the University of Arizona to a famous metallurgist there who chopped, hacked, and burned it? Okay, like they normally do.
@@ -314,7 +314,7 @@ He personally did. He went into the barn, he pulled out an old brown-looking typ
 Right.
 
 [00:31:20] Lee Elders:  
-And he took it out. He gave it to us, and he said, "Look, I'd like you to test this." It took us two years to find Vogel. Others wouldn't touch it with a ten foot pole because they wanted to know where it came from. They wanted to know what it was. They wanted to know why they were looking into it. The the the very mention of extraterrestrials frightened them off. But Vogel had courage. He was with IBM. He was one of their star scientists. He decided to take a look at it, and he was blown away. He was absolutely blown away because of the bonding technique. But the other thing that excited Vogel was the fact when he was analyzing this metal, he found a trace of the rare earth thulium. Now thulium was only used during the atomic energy program in the late 40s and early 50s, it's very costly to work with, very costly to extract, and as he put it, a simple Swiss farmer with an eighth-grade education would not have the whereabouts or the know-how to fake a piece of metal using thulium. He would use normal lead or try to fake it in that way. But he, how would he get a hold of thulium? So that excited us. That's what led us on into another three-year investigation of it. So there's a lot of ramifications here to the Meyer case, other than just photographs, that shall we say accelerated our interest.
+And he took it out. He gave it to us, and he said, "Look, I'd like you to test this." It took us two years to find Vogel. Others wouldn't touch it with a ten foot pole because they wanted to know where it came from. They wanted to know what it was. They wanted to know why they were looking into it. The very mention of extraterrestrials frightened them off. But Vogel had courage. He was with IBM. He was one of their star scientists. He decided to take a look at it, and he was blown away. He was absolutely blown away because of the bonding technique. But the other thing that excited Vogel was the fact when he was analyzing this metal, he found a trace of the rare earth thulium. Now thulium was only used during the atomic energy program in the late 40s and early 50s, it's very costly to work with, very costly to extract, and as he put it, a simple Swiss farmer with an eighth-grade education would not have the whereabouts or the know-how to fake a piece of metal using thulium. He would use normal lead or try to fake it in that way. But he, how would he get a hold of thulium? So that excited us. That's what led us on into another three-year investigation of it. So there's a lot of ramifications here to the Meyer case, other than just photographs, that shall we say accelerated our interest.
 
 [00:32:57] Art Bell:  
 Yes. Okay. But if the photographs are not genuine. Then it ruins the rest of the story for just about everybody, me included.
@@ -419,7 +419,7 @@ Well, Jaime is an investigative journalist. He's won major awards for his invest
 But excuse me, no, let's slow up and go back to that one. Nothing, as far as I know, can live for any hours after all the the blood is drained from its body.
 
 [00:44:15] Brit Elders:  
-That was that was her feeling, Art. But she had actually seen the animals after they had been brought into the office about an hour after the attack, and the animal was literally still alive. Yet it had no blood. So this she can't explain. It's got her completely baffled, and she's very, very shook up over. And she is a veterinarian.
+That was her feeling, Art. But she had actually seen the animals after they had been brought into the office about an hour after the attack, and the animal was literally still alive. Yet it had no blood. So this she can't explain. It's got her completely baffled, and she's very, very shook up over. And she is a veterinarian.
 
 [00:44:37] Art Bell:  
 I would be too. I would be too. You just that can't be, but yet it is, huh? How many instances has she seen of this?
@@ -548,7 +548,7 @@ And so the oh, that's a good point. And so you think if they cannot do anything 
 They certainly don't want to publicize it because every year they get large amounts of money to develop new fighter programs and bomber programs.
 
 [00:52:21] Art Bell:  
-Uh huh. Yep, that's all possible. Anyway, I I mentioned Linda Moulton Howe before the bottom of the hour, and she was talking yesterday about this very strange organism, that's something between a plant and an animal, if you can believe that. And it lies dormant at the bottom of the sea or any water bed, and it is not brought to life, in effect, until a certain amount of pollutants, or ultraviolet radiation, or whatever, gets to it. When that gets to it, it's like it's a key that suddenly activates it. And I was I was wondering if there might be some relationship to maybe I watched this Robin Cook's Invasion too carefully the other day, but the premise was much the same. Did you two happen to see that?
+Uh huh. Yep, that's all possible. Anyway, I mentioned Linda Moulton Howe before the bottom of the hour, and she was talking yesterday about this very strange organism, that's something between a plant and an animal, if you can believe that. And it lies dormant at the bottom of the sea or any water bed, and it is not brought to life, in effect, until a certain amount of pollutants, or ultraviolet radiation, or whatever, gets to it. When that gets to it, it's like it's a key that suddenly activates it. And I was wondering if there might be some relationship to maybe I watched this Robin Cook's Invasion too carefully the other day, but the premise was much the same. Did you two happen to see that?
 
 [00:53:17] Lee Elders:  
 No, we missed it, unfortunately. But I heard it was a very good show.
@@ -797,7 +797,7 @@ All right, John. If we can, we've in the interest of time here, we've got to get
 Seeing, I don't have a camera. I would go constantly over to Martha's house. She had this camera, and we would shoot together. Okay, so. we had dozens and dozens of hours. I sent you this picture, Art because I've been showing people these pictures, and this one people react to. If you remember, I sent you several.
 
 [01:18:56] Art Bell:  
-I I reacted to it. All right.
+I reacted to it. All right.
 
 [01:18:57] John Bro Wilkie:  
 Yes. Okay. Now the thing about this picture, when this object or objects, pair of objects, passed through the frame, it went through in a frame and a half. This wasn't something that just kind of zoomed by on its leisure. If you know anything about the cameras, there's approximately 30 frames per second. That's
@@ -1040,7 +1040,7 @@ I don't believe that. I mean, I believe that the government knows about UFOs, bu
 Well, look. All right, let's tackle that. Let's tackle that for a second. Yeah, I too believe they know. And once you begin, once you tell a lie, then you go into a mode where you've got to protect that lie with other lies. And to reveal that you've been lying for a very long time is to cause a final erosion of confidence, which is just about gone anyway. I mean, is that what you two think it is with regard to the government?
 
 [01:30:45] Lee Elders:  
-I think so. I I agree with you. I think they know what's going on in the skies, but whether they've had any contact or anything else, as far as intricate detail or information, I question that. But I do believe they're covering up a lot of things that are taking place.
+I think so. I agree with you. I think they know what's going on in the skies, but whether they've had any contact or anything else, as far as intricate detail or information, I question that. But I do believe they're covering up a lot of things that are taking place.
 
 [01:31:04] Art Bell:  
 Yeah. Once you have seen it and know what's going on, we covered this earlier, and you cannot defend against it. Then you really have to tell the public that you don't know what it is, but it's not a threat to national security, so you're not going to investigate it.
@@ -1142,7 +1142,7 @@ I see. All right. Well, how do you two react when you hear about? When you hear 
 I don't know that it it plays into it too much, other than creation, exists in everything as far as I'm concerned. And you have to take this on a very very personal level because everyone's religion is different. So I have a tough time attaching any religious aspect to it. There's not enough communication going on with E.T.s to attach anything to it.
 
 [01:34:28] Art Bell:  
-That's what I would have said. I I can't attach anything to it. I don't know what it is, but when we get these kind of clear photographs, I really, really want to know.
+That's what I would have said. I can't attach anything to it. I don't know what it is, but when we get these kind of clear photographs, I really, really want to know.
 
 [01:34:38] Brit Elders:  
 Yes.
@@ -1376,7 +1376,7 @@ Yes.
 Like I was just wondering, is you know, is that a common thing? Like, does that happen a lot?
 
 [01:46:16] Art Bell:  
-I I really don't know. I'm nobody to to know that. Thank you for the call. I I have no idea. All I know is what I saw, and I would say I saw that three or four times in the years that I commuted to Las Vegas. and I'm telling you, it was heartily impressive. So, you know, I don't know. I don't know. I saw him. First time caller line, you're on the air. Hi.
+I really don't know. I'm nobody to to know that. Thank you for the call. I have no idea. All I know is what I saw, and I would say I saw that three or four times in the years that I commuted to Las Vegas. and I'm telling you, it was heartily impressive. So, you know, I don't know. I don't know. I saw him. First time caller line, you're on the air. Hi.
 
 [01:46:43] Caller 9 (Nancy):  
 Yeah, hi, Art. I love your show. This is Nancy from Vancouver, Washington.
@@ -1466,7 +1466,7 @@ Yeah, it mentions that in the article. Roadkill. I mean, we've got to be out of 
 Oh, sure. The second comment was that I'm a Christian and I know a lot of Christians who do not reflect in the slightest. Most of the Christians that seem to call your show, most of the people that do manage to get in on your line who say they're Christians, sound like they're stoned or something, and it really reflects bad on the those of us who are open-minded. And you know,
 
 [01:50:35] Art Bell:  
-Yeah, I I do know what you mean, and I don't know what to say about that except that this is open line talk radio. Other programs would probably screen those people out. I don't. So the this show then remains as a reflection of whatever's out there.
+Yeah, I do know what you mean, and I don't know what to say about that except that this is open line talk radio. Other programs would probably screen those people out. I don't. So the this show then remains as a reflection of whatever's out there.
 
 [01:50:53] Caller 10 (Larry):  
 Right. Well, I just kind of wanted to give another perspective on it, so people didn't think we were all loony. And the last comment, real quick. Is I have the perfect way to to guarantee success on your next telepathic experiment to bring UFOs down.

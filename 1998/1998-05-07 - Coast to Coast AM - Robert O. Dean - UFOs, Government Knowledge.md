@@ -3266,7 +3266,7 @@ Good. Now, what can I do for you?
 Well, I, throughout the years, I've been looking at the stars at nighttime. I'm kind of drawn to going outside and checking everything out and looking around and
 
 [03:37:32] Art Bell:  
-It's a big sky.
+It's a big sky, isn't it?
 
 [03:37:33] Caller 21:  
 Oh yes, it is. It's very beautiful. And living in Alaska for 13 years, you tend to see a lot.

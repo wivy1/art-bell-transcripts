@@ -103,7 +103,7 @@ Right? That's exactly right.
 Art, thanks a lot.
 
 [00:25:34] Art Bell:  
-You're welcome, sir. Have a good morning. I, I just, you know, we've got the one volcano that's just let loose, and they're planning on detonating high explosives on Vesuvius. Now, I tell you, in the world of things that seem dumb, detonating high explosives at at a volcano that they say will go at any time just doesn't seem like a good idea. But what do I know? East of the Rockies, you're on the air. Top of the morning.
+You're welcome, sir. Have a good morning. I just, you know, we've got the one volcano that's just let loose, and they're planning on detonating high explosives on Vesuvius. Now, I tell you, in the world of things that seem dumb, detonating high explosives at at a volcano that they say will go at any time just doesn't seem like a good idea. But what do I know? East of the Rockies, you're on the air. Top of the morning.
 
 [00:26:07] Caller 2:  
 Happy birthday, Art.
@@ -121,7 +121,7 @@ Yeah. By the way, the the watches, by the way, are almost gone.
 I ordered the very first day
 
 [00:26:22] Art Bell:  
-Without. Well, you're lucky. They're about gone, and they're going to be a single edition. This will be all there is. After this, no more babies. So there'll be a collector's item.
+Well, you're lucky. They're about gone, and they're going to be a single edition. This will be all there is. After this, no more babies. So there'll be a collector's item.
 
 [00:26:30] Caller 2:  
 Another thing I had mentioned is Major Dames, and you had the repeat. Yes. That was very interesting. Yes. One thing I've noticed on the mailing list that you have on the internet was someone told me that he made a prediction about 1994. There'd be a landing of aliens, and how that didn't happen. He said, you know, they'd land and be.
@@ -153,7 +153,7 @@ That's true. Well, happy birthday.
 [00:27:24] Art Bell:  
 All right, thank you very much. Happy birthday. Why do we celebrate birthdays? Should birthdays be celebrated, or should one be depressed about them? Well, I suppose as you're struggling to be 16, and then of course 21, you celebrate. But it seems to me after 21, there is no real reason to celebrate a birthday, exactly, unless you want to celebrate the fact that you've made it another year. Other than that, you're just marking another year of age. So what's to celebrate?
 
-I noticed down here at the bottom, Bob wrote, " Hi guys, meaning Ramona and myself. So we're going to Moscow, no matter who is elected." Question mark. Yes, Bob, we're going, no matter who is elected. Bob, we went to Communist China, and that's a lot scarier than than Moscow any day of the week. I think. Well, I don't know that for sure, but the answer is yes. I I wouldn't miss get all the way over there to St. Petersburg and not go to Moscow. Are you kidding? Of course, I'm going to Moscow. Why not? It's one. I'll never get back there. I'm sure of it. Well, I'm not sure of it, but I imagine that I'll never get back there. So I want to see Moscow. Yes, I'm going. Yes, we are going. Call the Wild Card Lines, area 702-727-1295.
+I noticed down here at the bottom, Bob wrote, " Hi guys, meaning Ramona and myself. So we're going to Moscow, no matter who is elected." Question mark. Yes, Bob, we're going, no matter who is elected. Bob, we went to Communist China, and that's a lot scarier than than Moscow any day of the week. I think. Well, I don't know that for sure, but the answer is yes. I wouldn't miss get all the way over there to St. Petersburg and not go to Moscow. Are you kidding? Of course, I'm going to Moscow. Why not? It's one. I'll never get back there. I'm sure of it. Well, I'm not sure of it, but I imagine that I'll never get back there. So I want to see Moscow. Yes, I'm going. Yes, we are going. Call the Wild Card Lines, area 702-727-1295.
 
 [00:29:11] Unknown Speaker 7:  
 No, no, no, no,
@@ -1339,13 +1339,13 @@ Yes.
 I think what you're concentrating on is it's really fuzzy. I've been practicing this for quite a while, but I'm getting a real fuzzy picture. It's I'm sensing that it's small and rounded, and it's either clear or light colored. That's all I can get.
 
 [01:12:23] Art Bell:  
-No, you started out. I I don't I don't no you didn't get it. I I don't want to say warm, cold, that kind of thing because that'll give up. Yeah. You know, somebody else's.
+No, you started out. I I don't I don't no you didn't get it. I don't want to say warm, cold, that kind of thing because that'll give up. Yeah. You know, somebody else's.
 
 [01:12:33] Caller 17 (James):  
 Yeah.
 
 [01:12:34] Art Bell:  
-All right, all right. Thank you. That's not it. No, that's not it. So again, I I can't sort of I I really can't say warm, cold. I don't want to give hints. I want this to be a real thing. Hey, Art, want to hear something scary? I always do. My friend's dog was bitten on the tail by a snake. It immediately made the dog ill. His tail swelled to about three times the normal size in the space of a few hours. We killed the snake and took both to the vet. The vet said that it was the second case he had seen this month alone. The snake has no official name yet, but it's been identified as a crossbreed between our native breed of rattlesnake and our native breed of bull snake, which, by the way, are natural enemies. He said the halfbreed's venom was nearly half again as powerful as the original rattlers. Step lightly out there, wearing boots. a in Boise. You're on the air, coast to coast AM with Art Bell. Hi,
+All right, all right. Thank you. That's not it. No, that's not it. So again, I can't sort of I really can't say warm, cold. I don't want to give hints. I want this to be a real thing. Hey, Art, want to hear something scary? I always do. My friend's dog was bitten on the tail by a snake. It immediately made the dog ill. His tail swelled to about three times the normal size in the space of a few hours. We killed the snake and took both to the vet. The vet said that it was the second case he had seen this month alone. The snake has no official name yet, but it's been identified as a crossbreed between our native breed of rattlesnake and our native breed of bull snake, which, by the way, are natural enemies. He said the halfbreed's venom was nearly half again as powerful as the original rattlers. Step lightly out there, wearing boots. a in Boise. You're on the air, coast to coast AM with Art Bell. Hi,
 
 [01:13:36] Caller 18 (Salim):  
 Art Bell.
@@ -1767,7 +1767,7 @@ Ah, no. As a matter of fact, I don't. I sleep with some little tiny headphones t
 I wanted to tell you, you know, you can send me some of those flesh-growing seeds that you have. I could scatter them over Harp.
 
 [01:34:20] Art Bell:  
-God, you know, I forgot to tell everybody. I think I think that I've received the seeds.
+God, you know, I forgot to tell everybody. I think that I've received the seeds.
 
 [01:34:27] Caller 26 (Sundae):  
 Oh, oh, well,
@@ -1923,7 +1923,7 @@ Right.
 So I'm about. I'll look forward to hearing what it is. How close I got with that.
 
 [01:40:32] Art Bell:  
-All right. Well, that's it. You're going to have to wait till I announce what it is, because I, I just, I don't want to do a hot cold kind of deal where I tell somebody well you're close here and not close there. That will give too many people an idea. I want this to be a good controlled experiment. East of the Rockies, you're on the air.
+All right. Well, that's it. You're going to have to wait till I announce what it is, because I just, I don't want to do a hot cold kind of deal where I tell somebody well you're close here and not close there. That will give too many people an idea. I want this to be a good controlled experiment. East of the Rockies, you're on the air.
 
 [01:40:50] Caller 31:  
 Hi, Art.
@@ -2214,7 +2214,7 @@ Do you ever just fall asleep? Boom.
 No. No. No. It's a tiredness that comes on.
 
 [01:47:27] Art Bell:  
-Well, I I wish you luck, and we will look into that chronic fatigue. Chronic fatigue. I think a lot of times people who have that are regarded by many as lazy, and I wonder how, without a good medical ability to diagnose, you can differentiate between the two. And we're going to break here at the bottom of the hour, and then we'll be right back. I will do a little more intense concentration for the next two minutes on the object. We'll be right back.
+Well, I wish you luck, and we will look into that chronic fatigue. Chronic fatigue. I think a lot of times people who have that are regarded by many as lazy, and I wonder how, without a good medical ability to diagnose, you can differentiate between the two. And we're going to break here at the bottom of the hour, and then we'll be right back. I will do a little more intense concentration for the next two minutes on the object. We'll be right back.
 
 [01:49:15] Art Bell:  
 You guys aren't going to believe this. Somebody has hit it so close. I would say it definitely is a hit. It's impossible. What I'm going to do is I'm going to call this guy right now. I'm going to try to anyway, and let's see what a surprise it is going to be for him. And I'm going to see if I can do this. Hold on. Let's see. Might be able to do it. See if we get a big surprise to him, for sure. All the way across the country too. Is this Craig?
@@ -2261,7 +2261,7 @@ But I wanted to tell you, you hit it.
 Wow.
 
 [01:50:30] Art Bell:  
-Now I I want to know, Craig. have you have you done this kind of thing before?
+Now I want to know, Craig. have you have you done this kind of thing before?
 
 [01:50:36] Caller 35 (Craig):  
 No.
@@ -2347,7 +2347,7 @@ Because everybody says I'm evil.
 Are you?
 
 [01:52:22] Art Bell:  
-I I have no idea. I just.
+I have no idea. I just.
 
 [01:52:26] Caller 36:  
 I think everybody is in their own way.
@@ -2383,7 +2383,7 @@ I don't know. I think I can only imagine, in my mind, that the motive is to begi
 Well, I don't think that they will be successful in that because I really don't think that any any African Americans or whatever, I really don't think they're going to retaliate. I think they're going to feel sorry for these people who are doing this, and even pray for them.
 
 [01:53:50] Art Bell:  
-Well, I do. I feel very sorry for them. I don't feel like praying for them. Thank you very much for the call. I'm not that much of a Christian. I'm not a good enough Christian. I I told you last week, if I was a church-going person and it was my church that burned and I know who did it, I'd go after him. You know, there's no two ways about it. I'd go after him. Naturally, I would be locked up and/or go to the electric chair or something or another. But I would. You know, I'd go after him. There's no question about it. First time caller line. You're on the air. Hello. Hello. Turn your radio off, sir. That's number one.
+Well, I do. I feel very sorry for them. I don't feel like praying for them. Thank you very much for the call. I'm not that much of a Christian. I'm not a good enough Christian. I told you last week, if I was a church-going person and it was my church that burned and I know who did it, I'd go after him. You know, there's no two ways about it. I'd go after him. Naturally, I would be locked up and/or go to the electric chair or something or another. But I would. You know, I'd go after him. There's no question about it. First time caller line. You're on the air. Hello. Hello. Turn your radio off, sir. That's number one.
 
 [01:54:25] Caller 37 (HF Bob):  
 This is HF Bob. HF Bob. Right. hello there,
@@ -2532,7 +2532,7 @@ Comic relief. Hey, how about that first lady?
 Oh, hey, yes, go Hillary.
 
 [02:00:42] Art Bell:  
-Am I? Was I right about that? I I called that a year and a half ago.
+Am I? Was I right about that? I called that a year and a half ago.
 
 [02:00:48] Caller 39 (Dan):  
 Oh, it's getting too good. You know, it's just it's unreal. I can't believe these people are actually in the Oval Office.
@@ -2541,7 +2541,7 @@ Oh, it's getting too good. You know, it's just it's unreal. I can't believe thes
 What do you think, Bill, will do? Should Hillary be indicted? I'm serious.
 
 [02:00:59] Caller 39 (Dan):  
-Ah, I don't know. He is so unpredictable. I I would.
+Ah, I don't know. He is so unpredictable. I would.
 
 [02:01:03] Art Bell:  
 All right, look, forget Bill, because you're right. He's unpredictable. Let's say you were in the White House.
@@ -2559,7 +2559,7 @@ And it's Hillary. And do I love her? Am I in love with her or not?
 I don't know. You'd have to ask the people at 60 Minutes. If
 
 [02:01:30] Caller 39 (Dan):  
-I loved her, I'd probably. I I don't know. I don't
+I loved her, I'd probably. I don't know. I don't
 
 [02:01:37] Art Bell:  
 Know. I mean, would you issue a pardon?
@@ -2645,7 +2645,7 @@ But what I want to talk about was Major Dames.
 Yes.
 
 [02:04:51] Caller 41 (Joe):  
-I've heard. I don't know how many shows you've done with you, but I've heard the last two. Right. And each time I listen them, I I find myself walking around them like frightened, thinking, okay, how serious is this? How legitimate? But I want to ask you, how legitimate is a, to your knowledge, how legitimate is that?
+I've heard. I don't know how many shows you've done with you, but I've heard the last two. Right. And each time I listen them, I find myself walking around them like frightened, thinking, okay, how serious is this? How legitimate? But I want to ask you, how legitimate is a, to your knowledge, how legitimate is that?
 
 [02:05:07] Art Bell:  
 Well, if you look into his record and his military record and what he did for the military, and I've got quite a bit of documentation. You know, I don't like to legitimize future predictions based on past success.
@@ -3217,7 +3217,7 @@ Well, thank you. That's so sweet of you. East of the Rockies, you're on the air.
 Quick question. A couple of days ago, you had a a guy come on, just a caller who had dreams that were coming true about sports events. Yes, I was wondering which name did he say for the U.S.
 
 [02:26:03] Art Bell:  
-Open? I think I think it was Tom Watson, and I think he blew it. First-time caller line, you're on the air.
+Open? I think it was Tom Watson, and I think he blew it. First-time caller line, you're on the air.
 
 [02:26:09] Caller 88:  
 Yeah. When will you have Major Ed Dames back on again?
@@ -3690,7 +3690,7 @@ Hey, when in combat, never share your foxhole with someone braver than you, and 
 It's true. Wildcard line, you're on the air.
 
 [02:39:41] Caller 130:  
-Did you know that there was a a a volcano in New Zealand today?
+Did you know that there was a volcano in New Zealand today?
 
 [02:39:46] Art Bell:  
 I did know that. I saw it. It spewed ash eight miles into the air, dear.
@@ -3885,7 +3885,7 @@ Oh.
 Hello.
 
 [02:43:27] Caller 149:  
-Yes, sir. Wasn't the the the explosion and the volcanoes maybe to open a vent to keep it from blowing up on the other side?
+Yes, sir. Wasn't the explosion and the volcanoes maybe to open a vent to keep it from blowing up on the other side?
 
 [02:43:36] Art Bell:  
 Well, that's a good theory, but I mean, still high explosives on Vesuvius. Come on. West of the Rockies, you're on the air.
@@ -4671,7 +4671,7 @@ Yeah, but he did not take a lie detector test, and Maggie Williams passed two. W
 who you believe? You're on the jury, Doc. They're not admissible in court.
 
 [03:06:54] Dr. Democrat:  
-Well, so what? You can you can bring them up. They're
+Well, so what? You can bring them up. They're
 
 [03:06:56] Art Bell:  
 probably not going to mean anything. This will be a proper that. See, you just said they don't mean anything. There's going to be a proper legal process that's going to ensue here, and it sure looks like it's going to walk up the first lady's doorstep to me.
@@ -4707,7 +4707,7 @@ Bell. Top of the morning, everybody. Good to be here. On Art's parts, Dan and Eu
 Yes. Pancake.
 
 [03:10:48] Art Bell:  
-I, I don't know what that meant. First-time caller line, you're on the air.
+I don't know what that meant. First-time caller line, you're on the air.
 
 [03:10:52] Caller 193:  
 Yes, sir. I just like to wish you a very happy birthday.
@@ -5085,7 +5085,7 @@ I never said any such thing.
 Well, I have to disagree with you there because I was the person that you were speaking to on the phone, and I asked you straight up, " Do you believe in the Antichrist and and the Mark of the Beast?" And your answer was an unequivocal no.
 
 [03:17:48] Art Bell:  
-Well, then then I was I was joking with you.
+Well, then then I was joking with you.
 
 [03:17:51] Caller 201 (Mitch):  
 Oh wow, that's a pretty serious area to be joking about.

@@ -95,7 +95,7 @@ And this is typical. This is one of probably five, six hundred similar stories I
 Yeah.
 
 [00:09:36] Whitley Strieber:  
-The late at night, ten thirty at night, they've taken the old the dog out for a walk. Now suddenly the dog becomes extremely restless. The wife decides. Well, I'll take him out again. Maybe he's not finished. She goes. She opens the front door. A huge ball of light flies away from the house and across the trees. She yells to her husband, " oh! You're going to get a call because he's in in in air the air business. I don't exactly remember which. I think it was an FAA inspector, and she thought it was a burning plane crashing. At that moment, their little seven-year-old runs down the stairs, saying, " Mommy, daddy, mommy, daddy! Little blue men came into my room, and they had his older brother with them, and he said to tell you he's okay. He had died in an auto accident the week before. Now, this isn't unusual, Art. This is this is typical, and they were frantic to know.
+The late at night, ten thirty at night, they've taken the old the dog out for a walk. Now suddenly the dog becomes extremely restless. The wife decides. Well, I'll take him out again. Maybe he's not finished. She goes. She opens the front door. A huge ball of light flies away from the house and across the trees. She yells to her husband, " oh! You're going to get a call because he's in air the air business. I don't exactly remember which. I think it was an FAA inspector, and she thought it was a burning plane crashing. At that moment, their little seven-year-old runs down the stairs, saying, " Mommy, daddy, mommy, daddy! Little blue men came into my room, and they had his older brother with them, and he said to tell you he's okay. He had died in an auto accident the week before. Now, this isn't unusual, Art. This is this is typical, and they were frantic to know.
 
 [00:10:34] Art Bell:  
 This is recent.
@@ -254,7 +254,7 @@ No,
 And he was wondering if it was, you know, similar here, and and so that was kind of interesting, and in a sort of a blind way, he just put a stamp on a lot of what you just said. It's going nuts down there.
 
 [00:24:58] Whitley Strieber:  
-Ern, before we go on, I want to. People are writing me emails asking where to find this on my website. You know, the news changes every day on the site, and this is not today's news. They need to put British Columbia into the search engine, and the and the the helicopter, the the helicopter we're going to talk about, they need to put the word Brighton into the search engine, and they'll get all of those stories that way. But you know, I did not know until this moment that it's going so big down in Mexico. I knew about the UK. It's big in Canada, in the UK. It's happening across the US. There was even, as I said or alluded to earlier, a police helicopter taping a UFO in in the UK. The the the jury is in on this stuff, and yet the American media is dead silent. I think it's a I think it's a controlled media. I don't think it's really free anymore in any sense that we used to be. And one of the things that they they don't like to talk about is this. And it could be, of course, that they don't want to talk about it because it's now obvious that they've been laughing about it for years and blowing it off, and that's wrong. They've made a mistake.
+Ern, before we go on, I want to. People are writing me emails asking where to find this on my website. You know, the news changes every day on the site, and this is not today's news. They need to put British Columbia into the search engine, and the and the the helicopter, the the helicopter we're going to talk about, they need to put the word Brighton into the search engine, and they'll get all of those stories that way. But you know, I did not know until this moment that it's going so big down in Mexico. I knew about the UK. It's big in Canada, in the UK. It's happening across the US. There was even, as I said or alluded to earlier, a police helicopter taping a UFO in in the UK. The jury is in on this stuff, and yet the American media is dead silent. I think it's a I think it's a controlled media. I don't think it's really free anymore in any sense that we used to be. And one of the things that they they don't like to talk about is this. And it could be, of course, that they don't want to talk about it because it's now obvious that they've been laughing about it for years and blowing it off, and that's wrong. They've made a mistake.
 
 [00:26:10] Art Bell:  
 Well, but see, that's the way all news departments treat it, Whitley, if a story like this comes in, it's used as a kicker. I don't care how serious it is. You know, somebody got abducted. They'll forget the burns and the marks and all the rest of it. It's just a kicker story. You know, something to make people laugh at the end of a newscast. That's all.
@@ -345,7 +345,7 @@ If the world of the spirit is real, and personally, I'd be very amazed if it was
 Now it's just ordinary. You and I can do it. We're doing it now. But and it's the same with this technology. If the soul exists, can penetrate that level of reality, and maybe in their case that's happened. Maybe they've done that. Maybe they are the barrier between the worlds. The unknown country is no longer unknown to them.
 
 [00:33:42] Art Bell:  
-Maybe that's all right. I, I don't know. I, I-
+Maybe that's all right. I don't know. I, I-
 
 [00:33:45] Whitley Strieber:  
 I don't know. I mean-
@@ -437,7 +437,7 @@ And it may well, in Whitley, it may well be, that what we do would have a profou
 Yeah, they may depend on us in some way. But you know, I don't, I don't feel like there's, I never have felt very much like there's something, some huge invasion or something around the corner. What I have felt is that this is something that's probably been with us a long time, and that it kind of smolders along, and that the tragedy is that science won't take a look at it and learn from it.
 
 [00:39:34] Art Bell:  
-Well, I I frequently wonder about you, Whit. In other words, you've got a you've got an implant, and I would have no way of knowing what kind of control that implant has over what, you know, who you are, what you think, what you say. Have you ever wondered about that?
+Well, I frequently wonder about you, Whit. In other words, you've got a you've got an implant, and I would have no way of knowing what kind of control that implant has over what, you know, who you are, what you think, what you say. Have you ever wondered about that?
 
 [00:39:51] Whitley Strieber:  
 Well, of course I have. All I can say is this: that I have, in my life, in dealing with this, there's been a consistent pattern, which is that when it started to happen to me, I was absolutely terrified, and I decided to make something of it for myself because it was there, and I it was like the mountain to climb. I went out into the woods alone in the dead of the night to challenge it, and the result was a whole lot of knowledge came my way that I have been trying to communicate through my books and my website ever since. I have a new journal entry up on my website called "Dancing in the Mirrors," which is about this this amazing mirror like quality that the whole thing has.
@@ -758,7 +758,7 @@ Yeah, well, sure. Yeah, sure. But they would they would see.
 Oh yes, manifestation of a thought form. Yes.
 
 [01:02:24] Art Bell:  
-You know, you know that's interesting because I've had so many emails of strange, unexplainable occurrences from people that are on the highway. Obviously, we have a lot of listeners who are in trucks at this time of night. You know, headed out into the night across the interstates of this country, and you and you've helped out a number of them, huh?
+You know that's interesting because I've had so many emails of strange, unexplainable occurrences from people that are on the highway. Obviously, we have a lot of listeners who are in trucks at this time of night. You know, headed out into the night across the interstates of this country, and you and you've helped out a number of them, huh?
 
 [01:02:44] Evelyn Paglini:  
 Yes, I have, and I've got so many wonderful testimonials.
@@ -917,7 +917,7 @@ You have to wonder the leaders of business, the very successful and rich, those 
 As well as the leaders of nations and countries and religious factors.
 
 [01:15:44] Art Bell:  
-Yes, I'll tell you. Some of our presidents and first ladies have made some of the oddest comments about communication with the dead, and somehow the media, you know, treats it very lightly. But I, I mean, these are first ladies and presidents and leaders of nations, as you point out, and you think they're much more familiar with the craft, let's say, or aspects of it than we would imagine.
+Yes, I'll tell you. Some of our presidents and first ladies have made some of the oddest comments about communication with the dead, and somehow the media, you know, treats it very lightly. But I mean, these are first ladies and presidents and leaders of nations, as you point out, and you think they're much more familiar with the craft, let's say, or aspects of it than we would imagine.
 
 [01:16:10] Evelyn Paglini:  
 And if they personally are not, they have in their employ those who are.
@@ -1456,7 +1456,7 @@ Down the street, how does the moon? You take yourself, you take
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255, east of the Rockies 1-800-825-5033. First time callers may reach art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach art on the toll free international line, call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:49:18] Art Bell:  
-There's actually magic in the music, you know. Good morning, everybody. We have an actual witch with us this morning, and I want to give you an opportunity to talk to her and ask her questions yourself, and I rather suspect that's what we're going to be doing here shortly. So, your instrument for now is the telephone, and you know you know how to get to us, right? Of course, I receive all these messages courtesy of Fast Blast, which is available on the website. You can send me a quick message, and I am being besieged with people asking me to broach the subject of the shadow people with Evelyn. And this is something that I don't know. A couple years ago or more, we stumbled on here in an incredible manner. Somebody called in one of the open line segments, I think, Evelyn.
+There's actually magic in the music, you know. Good morning, everybody. We have an actual witch with us this morning, and I want to give you an opportunity to talk to her and ask her questions yourself, and I rather suspect that's what we're going to be doing here shortly. So, your instrument for now is the telephone, and you know how to get to us, right? Of course, I receive all these messages courtesy of Fast Blast, which is available on the website. You can send me a quick message, and I am being besieged with people asking me to broach the subject of the shadow people with Evelyn. And this is something that I don't know. A couple years ago or more, we stumbled on here in an incredible manner. Somebody called in one of the open line segments, I think, Evelyn.
 
 [01:50:15] Evelyn Paglini:  
 Yes.
@@ -1654,7 +1654,7 @@ After.
 After.
 
 [01:58:41] Caller 1:  
-After, and now I I feel like I'm a much better officer as a result. However, I have to hide it, and that part I really don't like that much. But, you know, I I have to do it.
+After, and now I feel like I'm a much better officer as a result. However, I have to hide it, and that part I really don't like that much. But, you know, I have to do it.
 
 [01:58:52] Evelyn Paglini:  
 I have some good books, ma'am. I have some good books on my website as recommendations for the solitary practitioner.
@@ -2163,7 +2163,7 @@ No, not gray. It is dark magic. I'm sorry. There is no
 Even even love magic.
 
 [02:24:09] Art Bell:  
-Well, I I don't know. I I think I buy that too. Anything that is controlling somebody else's will, as she said, that's that's dark. When you're controlling somebody else's will, that's dark.
+Well, I don't know. I think I buy that too. Anything that is controlling somebody else's will, as she said, that's that's dark. When you're controlling somebody else's will, that's dark.
 
 [02:24:21] Evelyn Paglini:  
 Like I said, the gray. They're they're using the color gray because they're sitting on the fence and don't want to take responsibility.

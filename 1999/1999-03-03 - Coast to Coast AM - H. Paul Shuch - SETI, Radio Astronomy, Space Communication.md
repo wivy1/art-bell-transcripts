@@ -1953,19 +1953,19 @@ And as far as contacting me, the question was about talking to me, dropping an e
 [02:43:11] Art Bell:  
 Excellent. Very good. All right. Good answers. Good questions. West of the Rockies, you're on the air with Dr. Paul Shuch. Hi.
 
-[02:43:18] Caller 10 (Alan):  
+[02:43:18] Caller 9 (Alan):  
 Hi. This is Alan.
 
 [02:43:20] Art Bell:  
 Where are you?
 
-[02:43:21] Caller 10 (Alan):  
+[02:43:21] Caller 9 (Alan):  
 I'm over here in Eugene, Oregon.
 
 [02:43:22] Art Bell:  
 Okay.
 
-[02:43:23] Caller 10 (Alan):  
+[02:43:23] Caller 9 (Alan):  
 And I had just a couple questions. What kind of receivers do you guys use to, you know, to start up? Because I'm just, I was just listening, and right now I'm, you know, wanting to get into this.
 
 [02:43:34] H. Paul Shuch:  
@@ -1977,19 +1977,19 @@ Doctor, I have an AOR three thousand.
 [02:44:16] H. Paul Shuch:  
 Ah, yes. Well, you're you're well on your way then. You just hook that up to your L band feed and L N A, and you can start doing SETI right now. Now the other possibility is there's a company in Australia called Rosetta Labs that use that makes a device called the Win Radio. Win Radio started out as a receiver on a card. It was actually on an I S A card. You plugged it into one of the spare slots in your computer. That receiver is a wonderful microwave scanner, but it wasn't really ideal for SETI. And the reason is computers generate lots of radio frequency interference, and when your receiver lives inside your computer, it is vulnerable to RFI. Win Radio has come out with another product. They call it the 1500e. Now, and E stands for external. It's a separate box that lives outside your computer and connects to your computer via a serial port. That looks like a very good product for SETI. If you're going to be buying a microwave receiver, I would take a look at the Win Radio. All of these receivers are discussed on our website. Go to the Tech Manuals section, the Receivers chapter, talks about all the different options.
 
-[02:45:21] Caller 10 (Alan):  
+[02:45:21] Caller 9 (Alan):  
 Okay, where do you think I could be able to pick up any one of the iComs or the AORs or
 
 [02:45:26] H. Paul Shuch:  
 a lot of hamfests. The Dayton Hamvention is coming up in May. If you happen to be in Ohio, that's the world's biggest ham fest, as far as I know. There'll be lots of booths selling this kind of equipment. Check one of the ham radio magazines. You can pick them up on your local magazine rack. Check the ads.
 
-[02:45:40] Caller 10 (Alan):  
+[02:45:40] Caller 9 (Alan):  
 Okay. Another one is where would I be able to find an L band feed?
 
 [02:45:46] H. Paul Shuch:  
 There's a couple of people making them commercially. Alan, one of our members, Jeff Lichtman in Roswell, Georgia. That's not Roswell, New Mexico. Right. Roswell, Georgia. Hi, Jeff. I hope you're listening. Jeff Lichtman has a company called Radio Astronomy Supplies. They manufacture a commercial L band feed. There's two versions: a hundred dollar version and a hundred and fifty dollar version. I personally use the hundred and fifty dollar version because I have money to burn being a rich professor, right? Actually, it performs very well, and that's linked from our website also, and it's also available. The information is in our tech manual, which is available in hard copy. Ordering information again is on the web or email me radio at SETILeague dot org. Okay,
 
-[02:46:27] Caller 10 (Alan):  
+[02:46:27] Caller 9 (Alan):  
 and the last one would be the LNAs. Can I pick those up over Radio Shack or something?
 
 [02:46:34] H. Paul Shuch:  
@@ -2010,61 +2010,61 @@ www.setileague.org. One word. And-
 [02:47:34] Art Bell:  
 we, for the people used to going to my site, we've got a link up there right now. It'll be up there for several days. So I hope we can generate a lot of interest, caller. Thank you.
 
-[02:47:42] Caller 10 (Alan):  
+[02:47:42] Caller 9 (Alan):  
 Yep.
 
 [02:47:43] Art Bell:  
 Thanks. And take care. First time caller, you're on the air with Dr. Paul Shuch. Hi.
 
-[02:47:47] Caller 11:  
+[02:47:47] Caller 10:  
 Hello.
 
 [02:47:48] Art Bell:  
 Hello there.
 
-[02:47:49] Caller 11:  
+[02:47:49] Caller 10:  
 How's it going?
 
 [02:47:49] Art Bell:  
 Ah, fine. Where are you?
 
-[02:47:51] Caller 11:  
+[02:47:51] Caller 10:  
 I'm in North Carolina.
 
 [02:47:52] Art Bell:  
 Where?
 
-[02:47:53] Caller 11:  
+[02:47:53] Caller 10:  
 North Carolina.
 
 [02:47:53] Art Bell:  
 North Carolina.
 
-[02:47:54] Caller 11:  
+[02:47:54] Caller 10:  
 Okay. My question is, the radios that you mentioned, that they're selling, that's the Y2K compliant. It's got a little pump on the side.
 
 [02:48:06] Art Bell:  
 Ah. The BayGen radio, yes.
 
-[02:48:08] Caller 11:  
+[02:48:08] Caller 10:  
 Yeah, I was just wondering, is with the ham radios, would be would there be any way for them to make one like that if it were to come to that, you know, with the Y2K problem?
 
 [02:48:20] Art Bell:  
 Okay. That this question is unrelated to my guest, sir.
 
-[02:48:23] Caller 11:  
+[02:48:23] Caller 10:  
 Oh, it
 
 [02:48:24] Art Bell:  
 is. Yes, it is. Okay.
 
-[02:48:25] Caller 11:  
+[02:48:25] Caller 10:  
 Well, had one more.
 
 [02:48:26] Art Bell:  
 Sure.
 
-[02:48:27] Caller 11:  
+[02:48:27] Caller 10:  
 Would would the satellites be affected by the Y2K, as well?
 
 [02:48:32] Art Bell:  
@@ -2112,37 +2112,37 @@ Sure, I'll give it all. The website, of course, `www.setileague`, S-E-T-I-L-E-A-
 [02:55:41] Art Bell:  
 Excellent. Back to the lines we go. First time caller line, you're on the air with Dr. H. Paul Shuch. Hi,
 
-[02:55:47] Caller 12 (John):  
+[02:55:47] Caller 11 (John):  
 My name is John in Stockton, California.
 
 [02:55:49] Art Bell:  
 Hi, John.
 
-[02:55:50] Caller 12 (John):  
+[02:55:50] Caller 11 (John):  
 And Dr. Shuch, I just wanted to say that I think this is all just incredibly fascinating, and I would like to graduate up to this someday. But I'm just getting started in short wave listening, and I've ordered my first short wave radio. I'm waiting for it to arrive right now. But I've read a couple books, and I'm having a hard time. I want to become a ham, and I'm having a hard time finding some information at the entry level. And I was wondering about your book. I looked at it through the website on `amazon.com`. Most of the books I've looked at are just way over the top technical.
 
 [02:56:24] H. Paul Shuch:  
 John, that's a problem for people starting out in any new discipline. Most of the best information for beginners is not going to be found in books. It's going to be found in magazine articles. That's my experience. My book, Conquering Communications, was a college-level text for people in electronics technology. It assumes a good bit of electronics background to begin with. It's not impossible, but it would be perhaps a bit challenging for somebody just starting out. Incidentally, congratulations on that first shortwave radio, John, and welcome to the wonderful world of SWL.
 
-[02:56:52] Caller 12 (John):  
+[02:56:52] Caller 11 (John):  
 Okay, great. And another thing, I was wondering if you could just give a quick. I heard you mentioning the upper and lower sidebands. My radio I specifically ordered with the upper and lower sideband capabilities.
 
 [02:57:05] H. Paul Shuch:  
 Very good.
 
-[02:57:06] Caller 12 (John):  
+[02:57:06] Caller 11 (John):  
 Could you give a quick definition? It's my understanding of you know if there's a specific frequency, it seems that people talk about a specific frequency with an upper or a lower sideband. Wouldn't that be a completely different frequency?
 
 [02:57:19] H. Paul Shuch:  
 Well, in fact, it is. But if you imagine an AM signal, you've got a carrier on a frequency.
 
-[02:57:25] Caller 12 (John):  
+[02:57:25] Caller 11 (John):  
 Right.
 
 [02:57:25] H. Paul Shuch:  
 You've got a sideband above it and a sideband below it. What we do for single sideband is we first of all take away the carrier. We throw it away because it's wasteful of energy and we can reinstall it in the receiver anyway. So now you've got just the sideband above and the sideband below, and they're straddling this missing carrier. Now, if you transmit only the upper sideband, you're transmitting one set of frequencies. If you transmit just the lower sideband, you're transmitting a different set of frequencies, and the reason we can call them the same channel is we refer them both back to the frequency that that carrier would have been on if it were there, and that's common to both of them.
 
-[02:57:59] Caller 12 (John):  
+[02:57:59] Caller 11 (John):  
 Okay, thank you very much.
 
 [02:58:01] H. Paul Shuch:  
@@ -2163,25 +2163,25 @@ Well, when I was in academia and considering this SETI League duty, I was, of co
 [02:58:22] Art Bell:  
 That's exactly right. Wildcard line, you're on the air with Dr. Shuch. Hi.
 
-[02:58:26] Caller 13 (Ben):  
+[02:58:26] Caller 12 (Ben):  
 Hey, what's going on, Art? This is Ben with KFMJ 99.9 FM in Ketchikan, Alaska, and I've got a question for Art.
 
 [02:58:34] Art Bell:  
 Okay.
 
-[02:58:35] Caller 13 (Ben):  
+[02:58:35] Caller 12 (Ben):  
 Okay. Okay, I'm making sure I still had through there. I got a buzz on it.
 
 [02:58:38] Art Bell:  
 No, you're on the air, sir. Go right ahead.
 
-[02:58:40] Caller 13 (Ben):  
+[02:58:40] Caller 12 (Ben):  
 Obviously, I'm on a cell phone. At any rate, Paul, that earlier hit-it dawned on me. You said that it was in a region of space that was not near stars. Is that correct?
 
 [02:58:54] H. Paul Shuch:  
 It was not near any nearby known star, Ben. Of course, there were stars out there. There's any time any telescope is pointing at the sky, there are going to be stars in its pattern. And with the Ohio State telescope, no matter where it's pointing, there's always, on average, about five stars in its beam width. But it was not near any of the known interesting nearby stars that appear in anybody's star list.
 
-[02:59:15] Caller 13 (Ben):  
+[02:59:15] Caller 12 (Ben):  
 All right, here's a little glitch you might put into your formula. How about a relay station that just might have been transmitting to a ship in the vicinity, and the ship and the relay station and us all align?
 
 [02:59:31] H. Paul Shuch:  
@@ -2190,55 +2190,55 @@ That is entirely possible, Ben. And in fact, I'm willing to allow that possibili
 [02:59:55] Art Bell:  
 All right, onward we go. East of the Rockies. You're on the air with Dr. Paul Shuch.
 
-[02:59:59] Caller 14 (John):  
+[02:59:59] Caller 13 (John):  
 Yeah, hi, Art. Dr. Paul.
 
 [03:00:02] H. Paul Shuch:  
 Hi there.
 
-[03:00:03] Caller 14 (John):  
+[03:00:03] Caller 13 (John):  
 I'm John from New York.
 
 [03:00:04] H. Paul Shuch:  
 What was the name again?
 
-[03:00:05] Caller 14 (John):  
+[03:00:05] Caller 13 (John):  
 John from New York.
 
 [03:00:06] H. Paul Shuch:  
 Hi, John.
 
-[03:00:07] Caller 14 (John):  
+[03:00:07] Caller 13 (John):  
 And I'm also a ham.
 
 [03:00:08] H. Paul Shuch:  
 Great.
 
-[03:00:08] Caller 14 (John):  
+[03:00:08] Caller 13 (John):  
 And we have something in common. I think we go back to the early early days of satellite TV.
 
 [03:00:13] H. Paul Shuch:  
 Good. Did we meet?
 
-[03:00:14] Caller 14 (John):  
+[03:00:14] Caller 13 (John):  
 No, but I got my first system built from scratch, including the dish, which almost caught my pants on fire because I used aluminum foil to line it.
 
 [03:00:23] H. Paul Shuch:  
 Ah, yes. Those were good days, weren't they?
 
-[03:00:25] Caller 14 (John):  
+[03:00:25] Caller 13 (John):  
 And that goes back to like oh, end of '79, I guess.
 
 [03:00:28] H. Paul Shuch:  
 All right.
 
-[03:00:29] Caller 14 (John):  
+[03:00:29] Caller 13 (John):  
 And even built the LNB at that time, or LNA, I should say. What I want to take issue with is the frequency. You know, like we're not transmitting anything in particular, other than, of course, I guess we can say our satellites now are. Well, you have uplink stations aiming at every satellite up there, multiple ones, not running one heck of a lot of power.
 
 [03:00:53] H. Paul Shuch:  
 Well, not anymore. Not since the Cold War ended, because when you wage peace, you turn off your high power radars.
 
-[03:00:58] Caller 14 (John):  
+[03:00:58] Caller 13 (John):  
 Yeah, I mean, uplinks to the satellites is a couple of hundred watts, usually, no mega power, you know. But I kind of think that, given the small dishes like my home satellite dish, the gain at say 1200 MHz, 1400 MHz is not that great. Well, if you go up to say 3000 or so, you're getting a lot more gain. Since we're, well, it's a guess as to what frequency to listen to. Anyway,
 
 [03:01:27] H. Paul Shuch:  
@@ -2250,61 +2250,61 @@ Okay, but what he did say was that the 3.8 meter dish, which would yield a certa
 [03:02:38] H. Paul Shuch:  
 That's true. That you have more gain as you go higher in frequency, but you know, as you go up in frequency, you also have more free space path loss, and they almost exactly cancel. You end up being pretty much invariant of antenna size or a frequency for a given antenna size. When you double the frequency, your antenna gain goes up 6 dB, and your path loss also goes up 6 dB. So you're right back where you started.
 
-[03:03:02] Caller 14 (John):  
+[03:03:02] Caller 13 (John):  
 Ah, if the sweet point isn't reached someplace in, or you know between 2,000 and 3,000. Given, of course, the accuracy of the dish. You know, if you're going to use a big dish and it's not accurate, and you're going up to 10 gigahertz or so, it's just not going to work.
 
 [03:03:19] H. Paul Shuch:  
 Well, some dishes will work higher in frequency better than others. The answer is you use your dish on whatever frequency it works and hope for the best.
 
-[03:03:26] Caller 14 (John):  
+[03:03:26] Caller 13 (John):  
 Yeah, but I would kind of go for the up to about 3,000, but maybe two to 3,000. I think would be best for the home dish. You know,
 
 [03:03:33] H. Paul Shuch:  
 Great if you've got the equipment, go for it.
 
-[03:03:35] Caller 14 (John):  
+[03:03:35] Caller 13 (John):  
 This is one technical night. Great, really enjoy it, Art.
 
 [03:03:38] Art Bell:  
 Every now and then I try to do something totally different, and that's what this is. West of the Rockies, you're on the air with Dr. Paul Shuch. Hi.
 
-[03:03:46] Caller 15 (Jonathan):  
+[03:03:46] Caller 14 (Jonathan):  
 Hello, Mr. Bell.
 
 [03:03:48] Art Bell:  
 You're going to have to yell at us, sir. You're not too loud.
 
-[03:03:50] Caller 15 (Jonathan):  
+[03:03:50] Caller 14 (Jonathan):  
 I'm sorry.
 
 [03:03:51] Art Bell:  
 Just kind of speak loudly.
 
-[03:03:52] Caller 15 (Jonathan):  
+[03:03:52] Caller 14 (Jonathan):  
 Okay.
 
 [03:03:53] Art Bell:  
 Where are you?
 
-[03:03:53] Caller 15 (Jonathan):  
+[03:03:53] Caller 14 (Jonathan):  
 Mr. Bell? I'm in Los Angeles.
 
 [03:03:56] Art Bell:  
 Okay.
 
-[03:03:56] Caller 15 (Jonathan):  
+[03:03:56] Caller 14 (Jonathan):  
 And my name is Jonathan.
 
 [03:03:58] Art Bell:  
 Okay, Jonathan.
 
-[03:03:59] Caller 15 (Jonathan):  
+[03:03:59] Caller 14 (Jonathan):  
 Calling from KABC.
 
 [03:04:00] Art Bell:  
 Yes, sir.
 
-[03:04:01] Caller 15 (Jonathan):  
+[03:04:01] Caller 14 (Jonathan):  
 My question is probably a little bit off center. I know it's off kilter from everyone else's question. Basically, maybe about a year ago, I started hearing or picking up what I perceived to be sounds or signals or voices, and they were they seem to be audible. And so you know maybe I figured maybe I was you know something in my house maybe was picking it up and so I searched my home and I couldn't find anything. And I looked about, and you know, later on they seemed actually be, you know, they seem to be penetrating my skull.
 
 [03:04:49] H. Paul Shuch:  
@@ -2319,13 +2319,13 @@ Oh yes, this is indeed a valid area for fruitful further study. I just don't hav
 [03:05:33] Art Bell:  
 Understood. First time caller line, you're on the air with Dr. Paul Shuch. Hi.
 
-[03:05:38] Caller 16 (Marty):  
+[03:05:38] Caller 15 (Marty):  
 Hi. This is Marty in San Diego. And if the Wow signal had been repetitive and determined to be intelligent, is there a procedure to find out if the civilization is actually still in existence, or is it impossible to find out if it's gone, like our signal is going out, and if we were destroyed?
 
 [03:05:58] H. Paul Shuch:  
 Marty, that's a very insightful question. The answer is there are some very specific procedures in effect, some protocols for what we do if we get a verifiable signal, and we can learn a great deal about the civilization that sent the signal. But in the case of the Wow! signal, the nearest star from which it could have come is about 200, little more than 200 light years away, and that means that all of our research can only tell us what that civilization was like 200 years ago. The only way to know what it's like today is to keep listening for 200 years.
 
-[03:06:29] Caller 16 (Marty):  
+[03:06:29] Caller 15 (Marty):  
 Okay, thank you.
 
 [03:06:30] H. Paul Shuch:  
@@ -2340,37 +2340,37 @@ This raises an interesting point: that radio telescopes are time machines; they 
 [03:06:36] Art Bell:  
 They sure do. Wildcard line, you're on the air with Dr. Paul Shuch. Hi.
 
-[03:06:40] Caller 17 (Hugh):  
+[03:06:40] Caller 16 (Hugh):  
 Good morning.
 
 [03:06:41] Art Bell:  
 Good morning. Where are you?
 
-[03:06:41] Caller 17 (Hugh):  
+[03:06:41] Caller 16 (Hugh):  
 This is Hugh from Tennessee, 99.7 out of Nashville.
 
 [03:06:45] Art Bell:  
 Yes, sir.
 
-[03:06:46] Caller 17 (Hugh):  
+[03:06:46] Caller 16 (Hugh):  
 I've got a couple of one question for you, Art, and a couple questions for Dr. Shuch.
 
 [03:06:51] Art Bell:  
 Okay. By the way, your radio station there is a 100,000-watt FM, or that's one of those that just fires right out there.
 
-[03:06:57] Caller 17 (Hugh):  
+[03:06:57] Caller 16 (Hugh):  
 Yeah, we get good reception. Yeah, we're really grateful for it and grateful for you.
 
 [03:07:01] Art Bell:  
 Thank you.
 
-[03:07:03] Caller 17 (Hugh):  
+[03:07:03] Caller 16 (Hugh):  
 The question that I have are all of the antenna, are all of your efforts directed toward deep space?
 
 [03:07:10] H. Paul Shuch:  
 Hugh, we have the capability to probe deep space, but of course, if something nearby flies through our antenna beam, we cannot discriminate against it.
 
-[03:07:18] Caller 17 (Hugh):  
+[03:07:18] Caller 16 (Hugh):  
 Okay. Second question. Art had another guest on, Zecharia Sitchin, who talked about a planet on a long orbit of 3,600 years. That orbit has, I believe, Dr. Sitchin determined where that orbit theoretically could be. Has any effort been made to direct an antenna or beam in that direction?
 
 [03:07:49] H. Paul Shuch:  
@@ -2385,25 +2385,25 @@ This is why all-sky surveys are important. If we don't know where to point, let'
 [03:08:44] Art Bell:  
 That's a good point. East of the Rockies, you're on the air with Dr. Paul Shuch. Hi.
 
-[03:08:50] Caller 18 (Kevin):  
+[03:08:50] Caller 17 (Kevin):  
 Hello.
 
 [03:08:50] Art Bell:  
 Hello. Where are - where - Thank you. Where are you?
 
-[03:08:53] Caller 18 (Kevin):  
+[03:08:53] Caller 17 (Kevin):  
 I'm Kevin. I'm in Jacksonville, Florida.
 
 [03:08:55] Art Bell:  
 All right.
 
-[03:08:55] Caller 18 (Kevin):  
+[03:08:55] Caller 17 (Kevin):  
 And we lost your show at five this morning.
 
 [03:08:57] Art Bell:  
 Oh, sorry to hear it.
 
-[03:08:58] Caller 18 (Kevin):  
+[03:08:58] Caller 17 (Kevin):  
 Well, me too. I wanted to ask Dr. Shuch if one of these signals is picked up and verified by two or three different stations. What happens then?
 
 [03:09:07] H. Paul Shuch:  
@@ -2424,25 +2424,25 @@ There is already actually the SETI League has three different email lists in exi
 [03:10:28] Art Bell:  
 Good.
 
-[03:10:28] Caller 18 (Kevin):  
+[03:10:28] Caller 17 (Kevin):  
 One other question, if I could, please.
 
 [03:10:29] H. Paul Shuch:  
 Sure.
 
-[03:10:30] Caller 18 (Kevin):  
+[03:10:30] Caller 17 (Kevin):  
 I don't have a computer, so I can't email. Is there an address where I can write to y'all?
 
 [03:10:33] H. Paul Shuch:  
 Yes, it's to box 555, Department R. It's Box 555, Department R, Little Ferry, as in small boat, Little Ferry, New Jersey, USA, postal code 07643.
 
-[03:10:48] Caller 18 (Kevin):  
+[03:10:48] Caller 17 (Kevin):  
 07643\.
 
 [03:10:49] H. Paul Shuch:  
 That's it, Kevin. Thanks for asking.
 
-[03:10:50] Caller 18 (Kevin):  
+[03:10:50] Caller 17 (Kevin):  
 Okay, and one other thing. This may or may not be along those lines, but it just popped into mind. Along with UFOs or anything like that, if they are visiting Earth, would any communication between them be picked up?
 
 [03:11:02] H. Paul Shuch:  
@@ -2475,43 +2475,43 @@ Thank you, Art. It looks like we're into the homestretch.
 [03:16:23] Art Bell:  
 We are into the homestretch, and I would imagine soon the sun should be coming up if it's not already. Okay, here we go. First-time caller line. You're on the air with Dr. Paul Shuch. Hi.
 
-[03:16:35] Caller 19 (Gary):  
+[03:16:35] Caller 18 (Gary):  
 Hello.
 
 [03:16:36] Art Bell:  
 Hello.
 
-[03:16:36] Caller 19 (Gary):  
+[03:16:36] Caller 18 (Gary):  
 Hello, Art.
 
 [03:16:37] Art Bell:  
 Yes, sir. Good morning.
 
-[03:16:38] Caller 19 (Gary):  
+[03:16:38] Caller 18 (Gary):  
 Good morning, Doctor.
 
 [03:16:39] Art Bell:  
 Where are you, sir?
 
-[03:16:40] Caller 19 (Gary):  
+[03:16:40] Caller 18 (Gary):  
 I'm Gary. I'm in Moreno Valley, California.
 
 [03:16:44] Art Bell:  
 Yes, sir.
 
-[03:16:44] Caller 19 (Gary):  
+[03:16:44] Caller 18 (Gary):  
 Yeah, I have just a couple questions. How much would the if I have nothing but a decent computer? How much would it cost me approximately to get set up for this?
 
 [03:16:57] Art Bell:  
 No dish?
 
-[03:16:57] Caller 19 (Gary):  
+[03:16:57] Caller 18 (Gary):  
 Really interested in it.
 
 [03:16:58] Art Bell:  
 No dish?
 
-[03:17:00] Caller 19 (Gary):  
+[03:17:00] Caller 18 (Gary):  
 No dish. No nothing.
 
 [03:17:01] Art Bell:  
@@ -2526,13 +2526,13 @@ I see. I object to that description of the C band dish.
 [03:17:44] H. Paul Shuch:  
 I thought you might, Art. So actually, you can probably scrounge a C band dish. Now, in terms of the electronics, let's run through the list again briefly. And there is a nice animated block diagram on the website that walks you through this.
 
-[03:18:00] Caller 19 (Gary):  
+[03:18:00] Caller 18 (Gary):  
 I tried to get on your website, but I couldn't.
 
 [03:18:03] H. Paul Shuch:  
 Oh yes, I noticed that our web server is pretty much bogged down right now, so if anybody can't get in right now, be patient. And after the program's over, wait a few hours, and things will probably settle down. Right now, our server capacity is being taxed to the limit, and that's good. But I'm sorry for the inconvenience, Gary.
 
-[03:18:18] Caller 19 (Gary):  
+[03:18:18] Caller 18 (Gary):  
 Fascinating subject, I'm really interested in this.
 
 [03:18:20] H. Paul Shuch:  
@@ -2544,7 +2544,7 @@ Sure.
 [03:18:34] H. Paul Shuch:  
 Converter, $200. So you're out of pocket $500. Now you need the two meter ham receiver. If you already have it, fine.
 
-[03:18:41] Caller 19 (Gary):  
+[03:18:41] Caller 18 (Gary):  
 I have nothing.
 
 [03:18:42] H. Paul Shuch:  
@@ -2556,7 +2556,7 @@ About right. Yes.
 [03:18:47] H. Paul Shuch:  
 Okay. So we're talking $600 or $700, and you're home free. It's a non-trivial expense. We have had members spend as much as $7,000 or $8,000 or $10,000 on their systems. You can go deluxe if you want, but we've also had people.
 
-[03:19:01] Caller 19 (Gary):  
+[03:19:01] Caller 18 (Gary):  
 I spend more than that on my computer systems.
 
 [03:19:03] H. Paul Shuch:  
@@ -2565,7 +2565,7 @@ Well, we've also had people put a whole system together for as little as $200. I
 [03:19:09] Art Bell:  
 That's right.
 
-[03:19:11] Caller 19 (Gary):  
+[03:19:11] Caller 18 (Gary):  
 Yeah. Okay. Hard drive space and CPU.
 
 [03:19:14] Art Bell:  
@@ -2574,175 +2574,175 @@ Oh, that's a good question.
 [03:19:15] H. Paul Shuch:  
 Oh, absolutely. I'm using a 486 in my SETI station. In fact, a 486. A lot of people right now are getting nice high end Pentium II computers, and when they do, I ask them, "What are you going to do with your old computer?" And they say, "Gee, I don't know." And I say, "Boy, have we got a deal for you! You're going to use your old computer in the SETI station because you don't need a lot of computing power. You're only crunching numbers. You're not playing video games."
 
-[03:19:42] Caller 19 (Gary):  
+[03:19:42] Caller 18 (Gary):  
 So RAM would be good.
 
 [03:19:43] H. Paul Shuch:  
 RAM, I would recommend 16 megs minimum.
 
-[03:19:47] Caller 19 (Gary):  
+[03:19:47] Caller 18 (Gary):  
 Oh boy, so 200 with 64 and a 3-gig hard drive would be good.
 
 [03:19:53] H. Paul Shuch:  
 You're well on your way. You're way over the minimum requirement.
 
-[03:19:56] Caller 19 (Gary):  
+[03:19:56] Caller 18 (Gary):  
 Hey, do I need a license?
 
 [03:19:58] H. Paul Shuch:  
 No, absolutely not, Gary. You're just listening to signals from the stars. No license required.
 
-[03:20:02] Caller 19 (Gary):  
+[03:20:02] Caller 18 (Gary):  
 Okay, good enough. What about does this beta program you're working on to connect to everybody? Does that can you read everybody's hard drive? I mean,
 
 [03:20:18] H. Paul Shuch:  
 No.
 
-[03:20:19] Caller 19 (Gary):  
+[03:20:19] Caller 18 (Gary):  
 I don't mean to be paranoid, but I'm just.
 
 [03:20:20] H. Paul Shuch:  
 What's going to happen is that your computer will upload selected signals to a central data storage facility, and it's that hard drive that everybody will be able to access.
 
-[03:20:30] Caller 19 (Gary):  
+[03:20:30] Caller 18 (Gary):  
 Okay, so everybody can access that hard drive.
 
 [03:20:32] H. Paul Shuch:  
 Right.
 
-[03:20:33] Caller 19 (Gary):  
+[03:20:33] Caller 18 (Gary):  
 So a separate hard drive, like a secondary something.
 
 [03:20:35] H. Paul Shuch:  
 It'll be a whole separate server. Yes.
 
-[03:20:37] Caller 19 (Gary):  
+[03:20:37] Caller 18 (Gary):  
 And finally, instructions to make. I get it on your website.
 
 [03:20:41] H. Paul Shuch:  
 There is a tech manual on the website. There is also a tech manual available in hard copy for those who don't have access to the web. To get information about the hard copy tech manual, you can email `radio@setileague.org`. Send your postal address, and we'll give you that information.
 
-[03:20:56] Caller 19 (Gary):  
+[03:20:56] Caller 18 (Gary):  
 Okay.
 
 [03:20:57] H. Paul Shuch:  
 Or you can also write to P.O. Box 555, Department R, Little Ferry, small boat. Little Ferry, New Jersey,
 
-[03:21:05] Caller 19 (Gary):  
+[03:21:05] Caller 18 (Gary):  
 Yeah, I already have that information.
 
 [03:21:06] H. Paul Shuch:  
 07643\. This is for everybody else, Gary.
 
-[03:21:09] Caller 19 (Gary):  
+[03:21:09] Caller 18 (Gary):  
 Okay, good. Okay, hey Art, I love your book, The Quickening.
 
 [03:21:14] Art Bell:  
 Thank you.
 
-[03:21:14] Caller 19 (Gary):  
+[03:21:14] Caller 18 (Gary):  
 Great show. I listen to you every night.
 
 [03:21:16] Art Bell:  
 Thank you, my friend, and take care.
 
-[03:21:17] Caller 19 (Gary):  
+[03:21:17] Caller 18 (Gary):  
 Thank you, gentlemen.
 
 [03:21:17] Art Bell:  
 See you later. Wildcard line, you're on the air with Dr. Paul Shuch and Art Bell. Hi.
 
-[03:21:22] Caller 20 (Steve):  
+[03:21:22] Caller 19 (Steve):  
 Good morning, Mr. Bell.
 
 [03:21:23] Art Bell:  
 Good morning.
 
-[03:21:23] Caller 20 (Steve):  
+[03:21:23] Caller 19 (Steve):  
 My name is Steve, calling from Orlando, Florida.
 
 [03:21:25] Art Bell:  
 Yes, sir.
 
-[03:21:26] Caller 20 (Steve):  
+[03:21:26] Caller 19 (Steve):  
 Listening to you, courtesy of C Band WTN out of Nashville.
 
 [03:21:29] Art Bell:  
 Hey, hey, hey.
 
-[03:21:30] Caller 20 (Steve):  
+[03:21:30] Caller 19 (Steve):  
 Yeah, they shut off our feed at five a.m. for the local news, so I just run over here real quick and get the last hour of your show.
 
 [03:21:35] Art Bell:  
 Well, they have morning shows, yes.
 
-[03:21:36] Caller 20 (Steve):  
+[03:21:36] Caller 19 (Steve):  
 Yeah. I had a question here for the doctor in reference to the LNA. Now, your normal LNB is normally a 70-ohm output. Is the LNA a 50-ohm output then to make it work out with the you know radio?
 
 [03:21:46] Art Bell:  
 You mean 70 MHz?
 
-[03:21:48] Caller 20 (Steve):  
+[03:21:48] Caller 19 (Steve):  
 No, the ohmage that the actual cable ohmage.
 
 [03:21:51] Art Bell:  
 Oh, oh, oh, 70 ohm.
 
-[03:21:52] Caller 20 (Steve):  
+[03:21:52] Caller 19 (Steve):  
 That like 70 ohms.
 
 [03:21:54] H. Paul Shuch:  
 LNA's and LNBs are designed to use 75 ohm coax. Yes, we're using 50 ohm coax in our SETI systems. That's kind of the standard for a lot of ham equipment, and our LNA's for SETI use are designed for 50 ohms in and out. But if you only have 70 ohm cable, you'll have a little bit of loss. You'll have a little bit of mismatch, but it's still usable. The point to make here is that this is amateur radio. This is hobby electronics, and things don't have to be perfect. You start off with what you've got, and then you improve from there.
 
-[03:22:23] Caller 20 (Steve):  
+[03:22:23] Caller 19 (Steve):  
 I like perfect.
 
 [03:22:24] H. Paul Shuch:  
 We like perfect too, Steve.
 
-[03:22:26] Caller 20 (Steve):  
+[03:22:26] Caller 19 (Steve):  
 Just RG8, maybe? Would that be good?
 
 [03:22:29] H. Paul Shuch:  
 We're using RG8. If your coax run is long, you'll want to use hardline. But for a short run, RG8 is fine.
 
-[03:22:35] Caller 20 (Steve):  
+[03:22:35] Caller 19 (Steve):  
 And how if I run? What would you say the limit would be? Would I need an inline amplifier if I was running more than a hundred feet from the dish to my converter?
 
 [03:22:42] H. Paul Shuch:  
 With a hundred feet, I'd recommend you cascade a couple of LNAs. We have some amplifier modules that go after your LNA as a line driver if you need to do that.
 
-[03:22:50] Caller 20 (Steve):  
+[03:22:50] Caller 19 (Steve):  
 Is what I have is an old LNA, and it looks like it takes an RG11, I believe, or PL11. Am I saying that correct?
 
 [03:22:56] H. Paul Shuch:  
 Your connector? You're talking about your satellite TV LNA.
 
-[03:22:59] Caller 20 (Steve):  
+[03:22:59] Caller 19 (Steve):  
 Yeah, I have an old LNA laying around. The converter, the actual converter that goes to it, was blown, so I figure I think the LNA is actually good.
 
 [03:23:06] H. Paul Shuch:  
 Well, that LNA is going to be good for the satellite band, the C band frequencies. If you want to do SETI on L band, you're going to need a different LNA anyway.
 
-[03:23:14] Caller 20 (Steve):  
+[03:23:14] Caller 19 (Steve):  
 Oh, really? I thought the LNA was that was the difference between an LNA and LNB was the frequencies.
 
 [03:23:18] H. Paul Shuch:  
 Well, no, the difference between the LNA and the LNB is one only amplifies, the other amplifies and converts.
 
-[03:23:25] Caller 20 (Steve):  
+[03:23:25] Caller 19 (Steve):  
 Yeah. Then the LNA take a second converter though in your normal C band, and that you just bypass the converter. Oh, well, never mind. I don't want to get too technical here.
 
 [03:23:31] H. Paul Shuch:  
 Not a problem. Take a look at our website. It's all on there.
 
-[03:23:34] Caller 20 (Steve):  
+[03:23:34] Caller 19 (Steve):  
 And okay, so that tells you about all the cables, and then I assume that there's RCA connectors of some kind coming out of the converter, the 23 centimeter converter that would go into the analog into your PC card.
 
 [03:23:43] H. Paul Shuch:  
 The converter that I'm using, Steve, uses a BNC connector.
 
-[03:23:47] Caller 20 (Steve):  
+[03:23:47] Caller 19 (Steve):  
 BNC. Okay. Okay. That's well, that's little stuff. I'm just trying to get in my head because I have most of this gear laying around. I got dish. I've got. How about a scanner? Could you use a regular scanner?
 
 [03:23:55] Art Bell:  
@@ -2751,37 +2751,37 @@ Yeah, we talked about that earlier. I've got an AOR 3000. You could use one of t
 [03:23:59] H. Paul Shuch:  
 If your scanner has single sideband mode, it'll work pretty well. If it has FM, it probably wouldn't be suitable. And the reason is FM receivers have limiters which clamp the signal level, and that's great for listening to FM broadcasts, but not very good for interstellar communication.
 
-[03:24:14] Caller 20 (Steve):  
+[03:24:14] Caller 19 (Steve):  
 Well, we're in there a twenty-three centimeter converter. Hey, Art, I have a question for you, real quick.
 
 [03:24:18] Art Bell:  
 Very quickly, sir.
 
-[03:24:20] Caller 20 (Steve):  
+[03:24:20] Caller 19 (Steve):  
 The Ku band that you send your show out on.
 
 [03:24:23] Art Bell:  
 Yes.
 
-[03:24:23] Caller 20 (Steve):  
+[03:24:23] Caller 19 (Steve):  
 Is that possible to receive with a in the normal Ku band spectrum?
 
 [03:24:27] Art Bell:  
 It is, and it's not encrypted. Only it actually is encrypted in the sense that the simple way they transmit would not— It's not in the clear.
 
-[03:24:38] Caller 20 (Steve):  
+[03:24:38] Caller 19 (Steve):  
 I see.
 
 [03:24:39] Art Bell:  
 I love that. It's all digital, so it's not encrypted so that you can't hear it. It's encrypted so that it's high quality.
 
-[03:24:46] Caller 20 (Steve):  
+[03:24:46] Caller 19 (Steve):  
 But so would a D4 TV receiver encrypt this?
 
 [03:24:51] Art Bell:  
 I've heard people say that they've had digital receivers that have been able to receive it. I don't know what kind they are, and I wish somebody would tell me because I'd love to get one.
 
-[03:25:00] Caller 20 (Steve):  
+[03:25:00] Caller 19 (Steve):  
 Well, gee, I sure like to find out. And if you ever do, I'd love it if you tell us because it'd be great to get your feed after six in the morning. I work graveyard, so sometimes I miss the first couple hours your show.
 
 [03:25:09] Art Bell:  
@@ -2805,37 +2805,37 @@ I imagine so.
 [03:26:03] Art Bell:  
 East of the Rockies, you're on the air, Dr. Paul Shuch.
 
-[03:26:06] Caller 21 (Perry):  
+[03:26:06] Caller 20 (Perry):  
 Hi.
 
 [03:26:07] Art Bell:  
 Hello.
 
-[03:26:08] Caller 21 (Perry):  
+[03:26:08] Caller 20 (Perry):  
 Hello.
 
 [03:26:08] Art Bell:  
 Yes, sir.
 
-[03:26:09] Caller 21 (Perry):  
+[03:26:09] Caller 20 (Perry):  
 Oh, hey, Art. Yeah, this is Perry from New Orleans.
 
 [03:26:12] Art Bell:  
 Hello, Perry.
 
-[03:26:15] Caller 21 (Perry):  
+[03:26:15] Caller 20 (Perry):  
 Two quick questions. One for you and one for Dr. Shuch.
 
 [03:26:18] Art Bell:  
 All right.
 
-[03:26:19] Caller 21 (Perry):  
+[03:26:19] Caller 20 (Perry):  
 Firstly, well, the question to you is going to be obviously contained within my question to him. It is involving spread spectrum technology. Now, what I wish to point out is an article I read. Well, it was actually in a column by Don Lancaster a few months ago. He kind of the point he was trying to make was that intelligent communication is going to be spread spectrum digital, which is going to, which is virtually if you're trying to detect it.
 
 [03:26:56] Art Bell:  
 Well, sir, it's a—
 
-[03:26:57] Caller 21 (Perry):  
+[03:26:57] Caller 20 (Perry):  
 Equipment for background noise.
 
 [03:26:59] Art Bell:  
@@ -2856,145 +2856,145 @@ Oh, to your computer! In other words, you could detect the fact that spread spec
 [03:28:02] H. Paul Shuch:  
 Right, but it certainly stands out as being a clearly discernible artificial signal. So even if extraterrestrial civilizations are using spread spectrum, we may not be able to read their mail, but we can certainly see that it's in the post office.
 
-[03:28:15] Caller 21 (Perry):  
+[03:28:15] Caller 20 (Perry):  
 Oh, way cool! I did not realize that. I mean, it seems like the point Don was trying to make in his column was that hey, give it up, guys, you're not going to be able to detect it.
 
 [03:28:26] H. Paul Shuch:  
 Well, I like Don. I read his columns, and I hope he's listening because he needs to know that it's not all that impossible.
 
-[03:28:31] Caller 21 (Perry):  
+[03:28:31] Caller 20 (Perry):  
 Yes, yes, and as I recall, this was my other question to you, Art. Have you made any progress in perhaps getting Mister Lancaster on your show sometime?
 
 [03:28:45] Art Bell:  
 As a matter of fact, I am working on that. So, some progress, yes. I'm working on it.
 
-[03:28:51] Caller 21 (Perry):  
+[03:28:51] Caller 20 (Perry):  
 He is so cool, and I read all of his columns.
 
 [03:28:53] Art Bell:  
 All right,
 
-[03:28:54] Caller 21 (Perry):  
+[03:28:54] Caller 20 (Perry):  
 As I'm sure you do.
 
 [03:28:55] Art Bell:  
 I do. Thank you very much.
 
-[03:28:57] Caller 21 (Perry):  
+[03:28:57] Caller 20 (Perry):  
 Well, great. Thank you.
 
 [03:28:58] Art Bell:  
 Take care, West of the Rockies. You're on the air with Dr. Paul Shuch. Hi.
 
-[03:29:01] Caller 22 (H.B.):  
+[03:29:01] Caller 21 (H.B.):  
 Yeah.
 
 [03:29:02] Ross Mitchell (recording):  
 First time callers, area 702-727-1222.
 
-[03:29:08] Caller 22 (H.B.):  
+[03:29:08] Caller 21 (H.B.):  
 San Diego, because I can't hear it up in the L.A. area. I'm in Santa Ana, Orange County, and I used to work with a Paul Shuch, but your voice doesn't sound familiar, so I doubt if you're the same person.
 
 [03:29:17] H. Paul Shuch:  
 Where did you work with him, HB?
 
-[03:29:18] Caller 22 (H.B.):  
+[03:29:18] Caller 21 (H.B.):  
 With McDonnell Douglas.
 
 [03:29:19] H. Paul Shuch:  
 Nope, not me. I was with Lockheed.
 
-[03:29:21] Caller 22 (H.B.):  
+[03:29:21] Caller 21 (H.B.):  
 Oh, okay. Definitely not the same then. Anyhow, I had two or three comments. One, you keep mentioning about the sound card for the PCs.
 
 [03:29:28] H. Paul Shuch:  
 Yes.
 
-[03:29:28] Caller 22 (H.B.):  
+[03:29:28] Caller 21 (H.B.):  
 For those of us that have Macs, we've already got an audio input. We don't need the sound card.
 
 [03:29:32] H. Paul Shuch:  
 That's correct.
 
-[03:29:33] Caller 22 (H.B.):  
+[03:29:33] Caller 21 (H.B.):  
 And let's see. I was going to also ask about the SETI@home project.
 
 [03:29:37] H. Paul Shuch:  
 Oh, I'm glad you asked, H. B. There is another SETI program going on right now that's very appealing to people who don't have the radio interest or expertise, and don't want to put up dishes and don't have microwave receivers, but who do have computers. Our friends at the University of California at Berkeley and the University of Washington are in the middle of a project that will make Arecibo radio telescope raw data available on the web. The idea is you download their software, you download a chunk of Arecibo data, and then you become part of a distributed computing network. Your computer, during its idle cycles, can sift through the Arecibo noise looking for coherent patterns. It's got some limitations. It's still under development. They're still having some problems with the software. I know this because I'm one of their beta testers. But it is coming together, and you can find information on the SETI@home project on the SETI League website. Just go to the alphabetical index and click on SETI@home.
 
-[03:30:34] Caller 22 (H.B.):  
+[03:30:34] Caller 21 (H.B.):  
 Right. Well, that's the main reason I mentioned it is that I want to make sure that other people knew about it because
 
 [03:30:38] H. Paul Shuch:  
 I'm really glad you brought it up, H.B.
 
-[03:30:39] Caller 22 (H.B.):  
+[03:30:39] Caller 21 (H.B.):  
 I have my name in for a beta tester, but haven't heard anything back from them yet.
 
 [03:30:43] H. Paul Shuch:  
 Well, they already have their hundred, and they wanted to keep it a small group.
 
-[03:30:45] Caller 22 (H.B.):  
+[03:30:45] Caller 21 (H.B.):  
 Yeah, because the neat thing about it is it's a screensaver, so that when you're not using the computer, then it goes off and does its thing about the SETI project.
 
 [03:30:53] H. Paul Shuch:  
 Right. The only real limitation to SETI@home is you're dependent upon one radio telescope, and you can only see what it saw.
 
-[03:30:59] Caller 22 (H.B.):  
+[03:30:59] Caller 21 (H.B.):  
 Right.
 
 [03:30:59] H. Paul Shuch:  
 So it's complementary with our approach of trying to see in every direction at once.
 
-[03:31:03] Caller 22 (H.B.):  
+[03:31:03] Caller 21 (H.B.):  
 Right. I was going to mention also that those with Macs don't have to worry about the Y2K problem, because it was Y2K compliant from day one. I have another request.
 
 [03:31:12] Art Bell:  
 We will see.
 
-[03:31:13] Caller 22 (H.B.):  
+[03:31:13] Caller 21 (H.B.):  
 Okay. I run an ARES/RACES information net down here in Orange County every Monday night, and one of the things that I've been mentioning to them periodically is about the SETI@home project, and I would like to get information from you people that I could also include in that net because it's on the repeater on top of Santiago Peak, which covers most of Southern California.
 
 [03:31:34] H. Paul Shuch:  
 That's wonderful, H.B. Email me your postal address to `radio@setileague.org`. I'll mail you some information.
 
-[03:31:41] Caller 22 (H.B.):  
+[03:31:41] Caller 21 (H.B.):  
 Great. Okay, I got the address down. So I'll be sending you a message.
 
 [03:31:44] Art Bell:  
 Okay. Thank you.
 
-[03:31:44] Caller 22 (H.B.):  
+[03:31:44] Caller 21 (H.B.):  
 Okay.
 
 [03:31:45] Art Bell:  
 Take care. First time caller line. With time going by rapidly, you're on the air with Dr. Paul Shuch. Hi.
 
-[03:31:50] Caller 23 (Mike):  
+[03:31:50] Caller 22 (Mike):  
 Hello.
 
 [03:31:51] Art Bell:  
 Hello.
 
-[03:31:52] Caller 23 (Mike):  
+[03:31:52] Caller 22 (Mike):  
 Hi. This is Mike from Lake Andes, South Dakota.
 
 [03:31:54] Art Bell:  
 Yes, sir.
 
-[03:31:55] Caller 23 (Mike):  
+[03:31:55] Caller 22 (Mike):  
 I'm just wondering, Dr. Shuch, with all the ancient history and archaeology that's going on in Egypt and everything, has anybody ever tried to, you know, locate star charts from ancient Egypt or ancient Greek or Chinese and focus it toward any of these constellations?
 
 [03:32:12] H. Paul Shuch:  
 Mike, the star charts from the ancient days are remarkably similar to the star charts of today, and that's because although the universe is expanding, our galaxy is pretty stable in the short term. Human history is pretty short, and you really can't see any significant changes from then to now. So today's star charts are just as good as theirs, and it's today's star charts that are being used to make the target lists for the targeted searches.
 
-[03:32:36] Caller 23 (Mike):  
+[03:32:36] Caller 22 (Mike):  
 Okay, I was just wondering-you know, there must be a reason that ancient people, you know, kind of tap these things on stone tablets or
 
 [03:32:44] H. Paul Shuch:  
 Absolutely. Ancient people were fascinated with the sky, just as we are today.
 
-[03:32:48] Caller 23 (Mike):  
+[03:32:48] Caller 22 (Mike):  
 True, but I was wondering if there was any culture, you know, out in these constellations that we might pick up on radio telescope.
 
 [03:32:54] H. Paul Shuch:  

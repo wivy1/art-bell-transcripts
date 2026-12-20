@@ -385,7 +385,7 @@ March thirteenth, nineteen eighty-one.
 March third, and what did you do with the information?
 
 [00:19:24] Beverly Jaegers:  
-I didn't do anything with it. Alan recorded my voice, and he took it to a NASA engineer, Fred Cole, that the apparently Steve was working with this engineer. What they were doing was we hadn't flown the shuttle, and they wanted to know whether there were going to be any problems with it, with the program. And so they came, or he sent Alan to Atlanta with the envelope, and this is what came down. So they stored it because it didn't happen. I said it wasn't going to be the first shuttle; it was going to be a later shuttle. So they put it into the archives of the Mobius Group, and when Challenger went down, it just verified the prediction. while later, Time Life called me and they said they were going to put this into a book. And at the time, I wasn't sure what I'd said, and so I asked for Alan's number and they gave it to me and I called him and he said everything I told him is 100 Betty because I have I have your voice saying so on tape, and the date was March 13th, 81. That was five years before the O-ring thing occurred.
+I didn't do anything with it. Alan recorded my voice, and he took it to a NASA engineer, Fred Cole, that the apparently Steve was working with this engineer. What they were doing was we hadn't flown the shuttle, and they wanted to know whether there were going to be any problems with it, with the program. And so they came, or he sent Alan to Atlanta with the envelope, and this is what came down. So they stored it because it didn't happen. I said it wasn't going to be the first shuttle; it was going to be a later shuttle. So they put it into the archives of the Mobius Group, and when Challenger went down, it just verified the prediction. So a little while later, Time Life called me and they said they were going to put this into a book. And at the time, I wasn't sure what I'd said, and so I asked for Alan's number and they gave it to me and I called him and he said everything I told him is 100 Betty because I have I have your voice saying so on tape, and the date was March 13th, 81. That was five years before the O-ring thing occurred.
 
 [00:20:46] Art Bell:  
 I also have here. I want the public to know who they're dealing with when they hear you. I've got an article from the Business Journal,
@@ -429,8 +429,14 @@ So, if I may, ask this: How did you identify the fact that they were coffee bean
 [00:22:51] Beverly Jaegers:  
 Well, apparently that's what was in the envelope. He didn't tell me until I had finished what I was doing.
 
-[00:22:58] Art Bell:  
-I see. He had written coffee. I see. And so he picked the target.
+[00:22:56] Art Bell:  
+I see.
+
+[00:22:58] Beverly Jaegers:  
+He had written coffee.
+
+[00:22:59] Art Bell:  
+I see. And so he picked the target.
 
 [00:23:02] Beverly Jaegers:  
 Yeah.
@@ -688,19 +694,22 @@ Right.
 And if we get in, it's the same for us as it as it is for the police officers that we're working with. Because if if we're there at approximately sometime in that thirty six hours, it's easier for us to work.
 
 [00:35:11] Art Bell:  
-Any idea why that is true? In in the world in the psychic world. I
+Any idea why that is true? In the world, in the psychic world?
 
 [00:35:18] Beverly Jaegers:  
-Hate that word.
+I hate that word.
 
 [00:35:20] Art Bell:  
-All right, in the in the PSI world, in in the world of you pick the word. What do you
+All right, in the PSI world, in the world of... You pick the word.
 
-[00:35:25] Beverly Jaegers:  
-Like?
+[00:35:25] Art Bell:  
+What do you like?
+
+[00:35:28] Beverly Jaegers:  
+Sensitive.
 
 [00:35:29] Art Bell:  
-Sensitive. Sensitive. All right.
+Sensitive. All right.
 
 [00:35:31] Beverly Jaegers:  
 There there we have to get a whole new vocabulary going here. I've been fighting that for the last thirty some years.
@@ -859,7 +868,7 @@ Ah, this whole psychic field was kind of new, and they were not used to the fact
 I don't know if I want to know, Beverly. I've been throwing this one around in my own mind for a long time. I believe what you're telling me is absolutely true.
 
 [00:48:56] Beverly Jaegers:  
-Yes, Beverly.
+Yes, sir.
 
 [00:48:56] Art Bell:  
 But I mean, in some ways, it's a blessing. But in some ways, I'll bet it's a burden too.
@@ -1258,13 +1267,13 @@ Huh?
 Which, of course, is ridiculous. However, because of that, they quit using coordinates numbers in that way.
 
 [01:15:33] Art Bell:  
-I see. I guess I'm not going to ask you to name who you consider to be the the real heavyweights in this field.
+I see. I guess I'm not going to ask you to name who you consider to be the real heavyweights in this field.
 
 [01:15:43] Beverly Jaegers:  
 Why not?
 
 [01:15:45] Art Bell:  
-Name who you consider to be the real heavyweights.
+Okay. Name who you consider to be the real heavyweights in this field.
 
 [01:15:48] Beverly Jaegers:  
 Well, of those I know, and I don't know them all. I would say Lyn and Paul and Joe McMoneagle are about pretty heavy guys.
@@ -2388,7 +2397,7 @@ I'm sorry. Hey, I've been trying to get a hold of you for a long time.
 Well, here you are.
 
 [02:09:49] Caller 12:  
-Hey, anybody but Gore. I'd like to have my tax lord. I think you should have Harry Browne back on, and I mean, he's got the best ideas. I know he doesn't have a chance to win, but he could sure use. Well,
+Hey, anybody but Gore. I'd like to have my tax lowered. I think you should have Harry Browne back on, and I mean, he's got the best ideas. I know he doesn't have a chance to win, but he could sure use. Well,
 
 [02:10:02] Art Bell:  
 Have you listened to what McCain's been saying about the IRS and taxes?
@@ -2909,7 +2918,7 @@ Immediately. Is it?
 Yeah.
 
 [02:30:48] Art Bell:  
-Okay, thank you. Is that serious? And the truckers are not telling stories. You know, this isn't somebody screaming without cause. They really are that close to the bone. And a lot of the trucks are going to stop. They're going to get parked. And when things aren't hauled, well, you know, it's a lot of disagreeable things are going to occur. Wildcard line, you're on the air. Hi.
+Okay, thank you. It's that serious. And the truckers are not telling stories. You know, this isn't somebody screaming without cause. They really are that close to the bone. And a lot of the trucks are going to stop. They're going to get parked. And when things aren't hauled, well, you know, it's a lot of disagreeable things are going to occur. Wildcard line, you're on the air. Hi.
 
 [02:31:17] Caller 20 (Julie):  
 Hello. Oh. I just wanted to mention the lady's name was Kathleen Keating.

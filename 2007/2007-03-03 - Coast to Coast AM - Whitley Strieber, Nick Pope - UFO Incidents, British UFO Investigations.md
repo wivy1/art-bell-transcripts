@@ -74,7 +74,7 @@ He has not said. But I have seen reports. I have not talked to him personally. I
 Well, Dan Aykroyd says he's got it. I'm betting he's got it.
 
 [00:07:39] Whitley Strieber:  
-Well, that would be my assumption. I think he's extremely straightforward, honest, and competent in this area. In fact, in every area, as far as I know, but certainly in this one. So, yeah, I would think he probably does have it. In any case, that's not the only thing. You know, I was the FAA immediately said that it was a weather phenomenon. However, the witnesses said that it was an- that it made a hole through the clouds-
+Well, that would be my assumption. I think he's extremely straightforward, honest, and competent in this area. In fact, in every area, as far as I know, but certainly in this one. So, yeah, I would think he probably does have it. In any case, that's not the only thing. You know, the FAA immediately said that it was a weather phenomenon. However, the witnesses said that it made a hole through the clouds when it shot up.
 
 [00:08:09] Art Bell:  
 When it shot up.

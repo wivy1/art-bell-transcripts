@@ -115,7 +115,7 @@ Uh huh.
 And it's just not possible to discern. You know, inevitably they say something like, "Mr. Bell, I really enjoy your work. Would you send me an autographed picture, please?" And I know that a lot of these people are professional autograph hunters, and so I kind of don't respond to them for the most part.
 
 [00:26:25] Caller 3:  
-Oh, I'm not one of the-
+I'm not one of them.
 
 [00:26:26] Art Bell:  
 Well, I know, but how do you know? See, from the point of view of an email, how do I know?

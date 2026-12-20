@@ -107,7 +107,7 @@ Absolutely. And to act in mass action in a way that gets people's attention.
 What have you got going on the internet? How can people help out? What can they do?
 
 [00:11:24] Bryce Zabel:  
-Well, great question. Lots of places to to get involved. I'll tell you what. Let me just give you just a tiny bit of background. You'll see what you can do. When I started checking my email box a few weeks ago, I I found it overflowing. Not probably as much as as as yours does, but maybe because I was harder to find. But there were all kinds of fans saying that I should do something to help save the show. And of course, my response is an executive producer can't save a show. Only the fans can really do that. And I wanted to talk to people and tell them what they could do, but I didn't have time to answer everybody individually. So I composed kind of an open letter to the fans and sent it off to these people. Well, before long, this open letter has been posted on anywhere from eight to a dozen websites internationally, where people and it's got the addresses in it where you can write and the names of the people who you should write to and their phone numbers and their email addresses. So it's really news you can use. And and more than that, these this open letter ended up becoming kind of an electronic chain letter. One guy sent it to ten thousand people on his
+Well, great question. Lots of places to to get involved. I'll tell you what. Let me just give you just a tiny bit of background. You'll see what you can do. When I started checking my email box a few weeks ago, I found it overflowing. Not probably as much as as as yours does, but maybe because I was harder to find. But there were all kinds of fans saying that I should do something to help save the show. And of course, my response is an executive producer can't save a show. Only the fans can really do that. And I wanted to talk to people and tell them what they could do, but I didn't have time to answer everybody individually. So I composed kind of an open letter to the fans and sent it off to these people. Well, before long, this open letter has been posted on anywhere from eight to a dozen websites internationally, where people and it's got the addresses in it where you can write and the names of the people who you should write to and their phone numbers and their email addresses. So it's really news you can use. And and more than that, these this open letter ended up becoming kind of an electronic chain letter. One guy sent it to ten thousand people on his
 
 [00:12:32] Art Bell:  
 List, and
@@ -125,13 +125,13 @@ Well, you and I will make that arrangement later, and and I would think that the
 All right. I'm sure that we can get it. As a matter of fact, we've got something up there right now. I'm trying to figure out what it is.
 
 [00:14:11] Bryce Zabel:  
-Well, you know the link. It's kind of funny. I I was just I'm looking at your webpage right now, and the link is to the NBC trilogy, which we're not part of anymore. So we're going to get you updated there.
+Well, you know the link. It's kind of funny. I was just I'm looking at your webpage right now, and the link is to the NBC trilogy, which we're not part of anymore. So we're going to get you updated there.
 
 [00:14:22] Art Bell:  
 All right, we can change that link if you tell me where I can find that letter. 60 greatest conspiracies.
 
 [00:14:28] Bryce Zabel:  
-Well, you know what? I I I think I just downloaded it to you, and I'll and I think you can probably find it.
+Well, you know what? I think I just downloaded it to you, and I'll and I think you can probably find it.
 
 [00:14:34] Art Bell:  
 Okay. And if not,
@@ -203,7 +203,7 @@ Yeah. Well, I mean, let's face it. Nobody owns Alien Invasion and nobody owns UF
 But we're talking Hive here, really.
 
 [00:18:47] Bryce Zabel:  
-Yeah, exactly. I mean, I I'm just willing to be a little more broad-minded about it because I got stung pretty badly at the beginning of the season. It seemed like every critic in the country wanted to imply that somehow X Files had copyrighted UFOs and government conspiracy, and that somehow I was infringing their copyright by doing a show in the same area. And so, my feeling is, you know, just because they made Bonanza didn't mean that they couldn't make another Western, and just because Hill Street existed doesn't mean that you can't have NYPD Blue. So just because there's X Files, certainly didn't mean there couldn't be Dark Skies, and there's probably room for invasion. I didn't happen to think it was intellectually interesting as our show, and I, I didn't find it as interesting. But on the other hand, you know, it's a big, it's a big television dial. There's lots of room there.
+Yeah, exactly. I mean, I I'm just willing to be a little more broad-minded about it because I got stung pretty badly at the beginning of the season. It seemed like every critic in the country wanted to imply that somehow X Files had copyrighted UFOs and government conspiracy, and that somehow I was infringing their copyright by doing a show in the same area. And so, my feeling is, you know, just because they made Bonanza didn't mean that they couldn't make another Western, and just because Hill Street existed doesn't mean that you can't have NYPD Blue. So just because there's X Files, certainly didn't mean there couldn't be Dark Skies, and there's probably room for invasion. I didn't happen to think it was intellectually interesting as our show, and I didn't find it as interesting. But on the other hand, you know, it's a big, it's a big television dial. There's lots of room there.
 
 [00:19:41] Art Bell:  
 Sure. Look, we're coming toward the bottom of the hour, but I would love to keep you on for about a half hour and let some of the fans call in. Do you think we could do that?
@@ -299,7 +299,7 @@ Yes,
 I remember last time I asked you about taping it. You said you didn't have a problem. You wanted everybody to tape it and distribute it to everybody they know. You still don't feel that way?
 
 [00:25:31] Bryce Zabel:  
-Well, sure. I mean, the only problem I have with taping it is is just that in effect, someone who watches a tape that someone else made is is is part of the problem, and that NBC was not measuring them, and and so they feel like those people weren't represented. One of the things that I was encouraging people to do if they taped it is to take that little black tab out of the tape, the the record tab, and mail it to these people and say, hey, you know, just because I'm watching it, a lot of other people are watching it too. Great, appreciate it. Thanks, guys. Thank you. Thank
+Well, sure. I mean, the only problem I have with taping it is is just that in effect, someone who watches a tape that someone else made is part of the problem, and that NBC was not measuring them, and and so they feel like those people weren't represented. One of the things that I was encouraging people to do if they taped it is to take that little black tab out of the tape, the the record tab, and mail it to these people and say, hey, you know, just because I'm watching it, a lot of other people are watching it too. Great, appreciate it. Thanks, guys. Thank you. Thank
 
 [00:26:03] Art Bell:  
 You very much for the call, and have a good morning. First time caller line, you're on the air with Bryce Zabel.
@@ -341,7 +341,7 @@ Well, in fact, that's a that is not a simple question because when Brent Friedma
 Wow!
 
 [00:27:08] Bryce Zabel:  
-And that that was the plan, and and would still be the plan if I had my druthers. Now, I have to tell you there are people who would like to cut the cost of the show, and the period is a very expensive part of the show. You can imagine rounding up all those 1960s cars, and and every set you shoot has to be dressed for that. So there are people who would like to say, "Ah, the the period's not important. We'll just put it in the present, and nobody'll notice." I don't happen to share that opinion, but I have to tell you that that thought's been out there. So one way or another, the show is destined to catch up with the present, and the question is when. If I had my brothers, however, though, the first season that we just finished goes from nineteen sixty through nineteen sixty-seven. Our final episode takes place during the summer of love in San Francisco, and the next season would take us from the that that really important year of nineteen sixty-eight all the way through the Nixon Watergate cattle mutilations, and and and then finally in the in the year that followed that we would in fact leap quickly to the present.
+And that that was the plan, and and would still be the plan if I had my druthers. Now, I have to tell you there are people who would like to cut the cost of the show, and the period is a very expensive part of the show. You can imagine rounding up all those 1960s cars, and and every set you shoot has to be dressed for that. So there are people who would like to say, "Ah, the the period's not important. We'll just put it in the present, and nobody'll notice." I don't happen to share that opinion, but I have to tell you that that thought's been out there. So one way or another, the show is destined to catch up with the present, and the question is when. If I had my brothers, however, though, the first season that we just finished goes from nineteen sixty through nineteen sixty-seven. Our final episode takes place during the summer of love in San Francisco, and the next season would take us from the that that really important year of nineteen sixty-eight all the way through the Nixon Watergate cattle mutilations, and then finally in the in the year that followed that we would in fact leap quickly to the present.
 
 [00:28:17] Caller 2 (Mark):  
 Oh, okay.
@@ -500,7 +500,7 @@ Yes.
 What about a motion picture based on the Dark Skies concept?
 
 [00:37:11] Bryce Zabel:  
-Well, not. I would love to. Although, and Sony is certainly a producer of motion pictures, so potentially we could we could do that. Another idea that has been suggested would be a series of movies in the same way that they maintained the Alien Nation franchise after the series itself was canceled. I I I have said repeatedly that if it comes to it, I'll have to stand on a street corner with a mimeograph machine and and tell the story. I'd rather avoid that and try to tell it in film.
+Well, not. I would love to. Although, and Sony is certainly a producer of motion pictures, so potentially we could we could do that. Another idea that has been suggested would be a series of movies in the same way that they maintained the Alien Nation franchise after the series itself was canceled. I have said repeatedly that if it comes to it, I'll have to stand on a street corner with a mimeograph machine and and tell the story. I'd rather avoid that and try to tell it in film.
 
 [00:37:43] Art Bell:  
 Well,
@@ -530,7 +530,7 @@ Okay, well, I hope you get renewed somewhere else, and good luck.
 All right, thank you very much. And for everybody up there right now, go to my website `www.artbell.com`. Go to the latest news and items section. You will see, as of right now, something entitled " Stroke of Midnight," Bryce Zabel. And if you will click on that, you will get the whole story directly from Bryce. And Bryce, if you had to pick one area, and and you recommend many in your letter, right? Where you would like to concentrate efforts? Where would that be?
 
 [00:39:23] Bryce Zabel:  
-Well, I I think reasonably we could say that UPN is a very strong possibility because I think Sony could make them a very good offer. I think USA is a very strong possibility because of the Sci-Fi Channel. I would single those two out, but at the same time, I realize it is a it's a boatload of material in that letter, but it's because I wanted the fans to have all the details, and I wouldn't rule anybody out because let's face it, we aren't sitting in those network offices, and we don't know how bad their development has been, and so it's hard to predict whether they're optimistic or pessimistic. A lot of times, this time of year, networks are just quaking in their boots over the fact that the stuff that they spent millions of dollars producing looks so bad. So maybe we'll look pretty good in contrast anywhere like CBS or ABC. What
+Well, I think reasonably we could say that UPN is a very strong possibility because I think Sony could make them a very good offer. I think USA is a very strong possibility because of the Sci-Fi Channel. I would single those two out, but at the same time, I realize it is a it's a boatload of material in that letter, but it's because I wanted the fans to have all the details, and I wouldn't rule anybody out because let's face it, we aren't sitting in those network offices, and we don't know how bad their development has been, and so it's hard to predict whether they're optimistic or pessimistic. A lot of times, this time of year, networks are just quaking in their boots over the fact that the stuff that they spent millions of dollars producing looks so bad. So maybe we'll look pretty good in contrast anywhere like CBS or ABC. What
 
 [00:40:17] Art Bell:  
 About networks in general, Bryce? They're getting in increasingly more trouble all the time. Their share is dropping as a general rule, isn't it?

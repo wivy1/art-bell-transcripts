@@ -231,7 +231,7 @@ Hell is heating up.
 And of course the pornographers' souls are going down and stoking the fires of hell.
 
 [00:30:35] Caller 4 (JC):  
-Every soul they can swipe with their demonic claws to drag down with them are going down with them. And I'm going to tell you what: hell is becoming hotter and is boiling over and is bubbling up and the heat and the bodies that are burning and that was.
+Every soul they can swipe with their demonic claws to drag down with them are going down with them. And I'm going to tell you what: hell is becoming hotter and is boiling over and is bubbling up and the heat and the bodies that are burning and the devil is...
 
 [00:30:52] Art Bell:  
 And how do you know that you're not going to be down there stoking the fires yourself?

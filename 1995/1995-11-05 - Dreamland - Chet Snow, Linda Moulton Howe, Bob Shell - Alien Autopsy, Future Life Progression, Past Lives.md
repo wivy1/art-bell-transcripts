@@ -818,7 +818,7 @@ All right, go ahead.
 [01:10:16] Caller 4:  
 My comment is, Art. Is I've been listening to you for a long time, and it's really wonderful to hear the format of your program change ever so, evolve ever so slowly into something that that covers many of the areas that we're covering tonight.
 
-Yes, and Doctor Snow, if I may ask you, you you spoke about the benefit of meditation, and I am a practitioner of meditation and have been for a long time. I I follow a a form by the Maharishi, and I'm wondering if there was any particular type of meditation that you suggest, or and and could you expound a little bit more the benefits of the - for the entire planet?
+Yes, and Doctor Snow, if I may ask you, you spoke about the benefit of meditation, and I am a practitioner of meditation and have been for a long time. I follow a a form by the Maharishi, and I'm wondering if there was any particular type of meditation that you suggest, or and and could you expound a little bit more the benefits of the - for the entire planet?
 
 [01:10:53] Art Bell:  
 All right, in about a minute, because that's all we've got.

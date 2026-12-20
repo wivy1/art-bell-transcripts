@@ -113,7 +113,7 @@ How are you? Congratulations on your newborn. I haven't talked to you before.
 Seven months old now.
 
 [00:18:00] Caller 2 (Larry):  
-Great. Looking forward to talking to you. You mentioned last night something we're interested in chemical trails.
+Great. Looking forward to talking to you. You mentioned last night something of your interest in chemical trails.
 
 [00:18:08] Art Bell:  
 I wasn't on last night.

@@ -4250,7 +4250,7 @@ Really?
 I would like to share them with you. You can clearly see the hole, and on different planets too.
 
 [02:40:35] Caller 20 (Todd):  
-Okay, okay. One other question: Is we're going to be able to go to safe places? You're going to help us know where to go.
+Okay, okay. One other question: If we're going to be able to go to safe places, you're going to help us know where to go?
 
 [02:40:43] Dallas Thompson:  
 Yeah, that's my mission: is to save some tribes, save some bloodlines.

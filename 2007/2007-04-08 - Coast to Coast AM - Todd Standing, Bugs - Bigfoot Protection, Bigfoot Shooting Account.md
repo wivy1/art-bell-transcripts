@@ -688,7 +688,7 @@ I just started investigating the region, and I started working with First Nation
 All right, we'll talk about that now. You mentioned the paranormal. Is Bigfoot, in your opinion, in the paranormal realm, or is this a real creature?
 
 [00:44:36] Todd Standing:  
-This is a real creature. It's actually my human. I refer to it as Gigantopithecus. It's a flesh and blood animal that really exists.
+This is a real creature. It's actually, my team and I refer to it as Gigantopithecus. It's a flesh and blood animal that really exists.
 
 [00:44:43] Art Bell:  
 Okay.
@@ -1466,7 +1466,7 @@ There was no reflection.
 No reflection.
 
 [02:06:44] Bugs:  
-That what you pried back out of me.
+That's what surprised the heck out of me.
 
 [02:06:46] Todd Standing:  
 You know, I wish I had it right now. In the video one that I did shoot, although there was a lot of augmentation and stuff done to it, the it's on the website still. And if it's on Metacafe, it's my video, and I don't even have access to it. But there's a sound of a growling sound.

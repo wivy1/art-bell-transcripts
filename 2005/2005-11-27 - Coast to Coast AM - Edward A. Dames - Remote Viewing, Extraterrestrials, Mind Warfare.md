@@ -1431,7 +1431,7 @@ God, I do remember you're saying that.
 I've been saying it for nine and a half years.
 
 [01:36:38] Art Bell:  
-Yeah, you have. It's true. It's true. And near as I can tell, this, you know, there's a bunch of crap as it always does floating around the internet about how this is just somebody schemed profit or something or another. This is real. As far as I can see, if the fears come true and the fears are saying it not, if but when, and I mean these are legitimate scientists who are saying not if but when, with regard to it being a pandemic.
+Yeah, you have. It's true. It's true. And near as I can tell, this, you know, there's a bunch of crap as it always does floating around the internet about how this is just somebody's scheme to profit or something or another. This is real. As far as I can see, if the fears come true and the fears are saying it not, if but when, and I mean these are legitimate scientists who are saying not if but when, with regard to it being a pandemic.
 
 [01:37:11] Edward A. Dames:  
 We can't. That's again, that exceeds our limitations as viewers, as professionals. We're all we can do is look at the next thing up. We just can't adjudge how far ahead it is. It's that same problem we keep running into.

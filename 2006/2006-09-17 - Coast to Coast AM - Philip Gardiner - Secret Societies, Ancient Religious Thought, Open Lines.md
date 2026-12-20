@@ -1090,7 +1090,7 @@ I'm doing okay, sir.
 That's good. I thought I'd call in and since it's open lines and see what you thought about the walk-in experience.
 
 [01:51:45] Art Bell:  
-The walk-in, the walk-in experience is that correct?
+The walk-in experience, is that correct?
 
 [01:51:49] Caller 12:  
 The walk-in experience.

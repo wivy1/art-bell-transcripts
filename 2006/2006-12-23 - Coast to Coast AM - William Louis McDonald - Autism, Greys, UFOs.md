@@ -962,11 +962,8 @@ Oasis Earth.
 [02:22:07] Art Bell:  
 Yes, there you go.
 
-[02:22:08] William Louis McDonald:  
-And it's
-
 [02:22:09] Art Bell:  
-All right. And a way to contact you, Bill, would be
+All right. And a way to contact you, Bill, would be?
 
 [02:22:12] William Louis McDonald:  
 Okay. There's several ways. The primary way is to go to `www.alienufoart.com`, and you can email me and my wife. She has all kinds of beautiful jewelry, all kinds of products and services, ghost hunting, plus all of my artwork, commissioned artwork. People want to do commissions. All of that through AlienUFOArt dot com. I can be reached through my special private email, and and I want people to understand it's very easy one to remember. It's Bill, B-I-L-L, underscore, K-I-A, at hotmail dot com. KIA is like killed in action. It's an inside joke from my old employers. Bill underscore KIA at hotmail dot com. That's my personal private email. People can get a hold of me anytime through there. If you like artwork, if you want to commission a painting related to your favorite animal, your favorite dragon, your favorite angel, a UFO encounter, a ghost, anything like that. Contact me through our commissions page at alienufoart dot com. That's alienufoart dot com forward slash commissions dot html.

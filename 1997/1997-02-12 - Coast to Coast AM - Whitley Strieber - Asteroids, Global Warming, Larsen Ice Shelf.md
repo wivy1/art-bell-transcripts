@@ -218,7 +218,7 @@ And would have a better, a bigger budget than NASA does. That's just a guess.
 It is also thought that comets and/or asteroids might be the seeders of life, that they may in fact carry the basic building blocks of life from one part of the cosmos to another. Do you think that might be so?
 
 [00:16:43] Whitley Strieber:  
-Well, I think it's a distinct possibility. I think we're learning that the universe is interlinked in all kinds of extraordinary ways. And if the Mars rock that we have does indeed have tiny particles of life on it, it could be, for example, that there has been- we're going to go to Mars and find life forms that are familiar to us here because of the fact that the two planets have been trading bits of debris so often in the distant past that they in effect seeded each other. It's a very interesting story about the Venus flytrap. I believe that is an unusual plant that lives in a small valley. I think only in one place in the world in in in Rhode Island or somewhere some unlikely spot like that that is so genetically different from everything else on the planet that it's been theorized it may be have been I mean just sort of jokingly theorized that it may it may have been something that dropped in a came via a meteor. I think that the that movie that was made about the man-eating plant that was made eventually into a musical was based on that idea when that story was current in the newspapers.
+Well, I think it's a distinct possibility. I think we're learning that the universe is interlinked in all kinds of extraordinary ways. And if the Mars rock that we have does indeed have tiny particles of life on it, it could be, for example, that there has been- we're going to go to Mars and find life forms that are familiar to us here because of the fact that the two planets have been trading bits of debris so often in the distant past that they in effect seeded each other. It's a very interesting story about the Venus flytrap. I believe that is an unusual plant that lives in a small valley. I think only in one place in the world in Rhode Island or somewhere some unlikely spot like that that is so genetically different from everything else on the planet that it's been theorized it may be have been I mean just sort of jokingly theorized that it may it may have been something that dropped in a came via a meteor. I think that the that movie that was made about the man-eating plant that was made eventually into a musical was based on that idea when that story was current in the newspapers.
 
 [00:18:14] Art Bell:  
 Whitley, we had something a planet killer, a killer asteroid, something a mile in size or bigger that would literally wipe out mankind.
@@ -571,7 +571,7 @@ And there has been very little response. There was an Earth Summit conference in
 You know, interestingly, Whitley, there was there is presently a new regulation being contemplated by the EPA that would shut down lawnmowers and people out doing barbecues and all that sort of thing. In other words, really getting strict. But what they're saying is, look, we're not living up to the present regulations we have. There's absolutely no point in piling on new regulations that nobody's going to abide by anyway. It's ridiculous lawmaking, feel-good lawmaking, because we're not going to change. And if we're not going to change, then what's coming is inevitable, isn't it?
 
 [01:01:37] Whitley Strieber:  
-If snow melts and things like the collapse of the of the of this ice shelf cause a decline in the salinity of the ocean, it is going to change ocean currents dramatically, and we're going to lose a lot of crop-growing areas as well as possibly have situations occur, as has happened many times in the past in Earth's history, where there are sudden changes in the in in in the climate, especially in the northern latitudes that render areas that are now inhabited uninhabitable.
+If snow melts and things like the collapse of the of the of this ice shelf cause a decline in the salinity of the ocean, it is going to change ocean currents dramatically, and we're going to lose a lot of crop-growing areas as well as possibly have situations occur, as has happened many times in the past in Earth's history, where there are sudden changes in the in the climate, especially in the northern latitudes that render areas that are now inhabited uninhabitable.
 
 [01:02:18] Art Bell:  
 Well, heaven knows we're not seeing any climate change, are we?
@@ -820,7 +820,7 @@ Well, when we have done cores of deep ice in Greenland, we haven't found that to
 Good.
 
 [01:27:36] Whitley Strieber:  
-So I don't I don't say that it's impossible, but at the moment we have never unleashed any unknown bacteria when we've taken those cores out from from very deep ice, so hopefully that won't happen.
+So I don't say that it's impossible, but at the moment we have never unleashed any unknown bacteria when we've taken those cores out from from very deep ice, so hopefully that won't happen.
 
 [01:27:49] Art Bell:  
 But they have found, have they not, Whitley, animals with, as you put it earlier, greenery still in their digestive systems?
@@ -1174,7 +1174,7 @@ I think he's right on the money. Although the, I think that the species would go
 Like the dying process.
 
 [01:55:29] Whitley Strieber:  
-Yes, and I think that what would happen to us at that time probably would be that the mysteries that surround us of what we really are, where we came from, what the soul is or isn't, whether or not the dead exist, the meaning of of of of our existence, and the way we live in sort of in a kind of enforced ignorance about our our real nature-all of that would be revealed at that point. And what the death of the species would turn out, the physical death of the species would turn out to mean would probably be something very very different from what we now think.
+Yes, and I think that what would happen to us at that time probably would be that the mysteries that surround us of what we really are, where we came from, what the soul is or isn't, whether or not the dead exist, the meaning of our existence, and the way we live in sort of in a kind of enforced ignorance about our our real nature-all of that would be revealed at that point. And what the death of the species would turn out, the physical death of the species would turn out to mean would probably be something very very different from what we now think.
 
 [01:56:16] Art Bell:  
 Interesting. All right, east of the Rockies, you're on the air with Whitley Strieber and Art Bell. Good morning.
@@ -1403,7 +1403,7 @@ I've got a couple of points to make about a caller earlier, the guy who had deal
 Oh, yes.
 
 [02:15:19] Caller 12 (Zeb):  
-I just wanted to say he mentioned that the devil doesn't want to know what he's doing, and I wanted to bring up the fact that also a lot of humankind will not be getting the messages that God will be sending. No matter how you view God, humanity on a whole will not be getting the message, and also that I I had before I went to my philosophy class today in college, I had this thought about the cycles of the past on the Earth, and how I view them more as a cataclysmic birth instead of the eras ending in death.
+I just wanted to say he mentioned that the devil doesn't want to know what he's doing, and I wanted to bring up the fact that also a lot of humankind will not be getting the messages that God will be sending. No matter how you view God, humanity on a whole will not be getting the message, and also that I had before I went to my philosophy class today in college, I had this thought about the cycles of the past on the Earth, and how I view them more as a cataclysmic birth instead of the eras ending in death.
 
 [02:16:18] Art Bell:  
 Well, you know, in other words, you can view the end not as an end but as a beginning, and I think that's fair. There probably have been, in my estimation, many ends and many beginnings, not of everything, but many cycles. So I'm sure that caller is exactly right. Wildcard line, you're on the air with Whitley Strieber and Art Bell. Good morning.
@@ -2254,7 +2254,7 @@ Mm-hmm.
 Um, would it not make sense that if they are have the capability to elude a you know a country full of video cams and still pull off cattle, you know dissections and all that kind of stuff? Wouldn't it make sense that you know they probably have some type of technology which allows them to see our future? And in that respect, maybe they're not coming forward because you know short term you know things look pretty grim, but in the long term they might not be so bad.
 
 [03:11:29] Art Bell:  
-Well, that's all speculative, but it's as good as anybody else's speculation. I, I have no idea. I think there is an equal chance that they're good guys or bad guys. I mean, you can look at it the other way around. They may know that we are doing ourselves in, and they're doing nothing other than monitoring that process. And once we do the job, then they get the planet.
+Well, that's all speculative, but it's as good as anybody else's speculation. I have no idea. I think there is an equal chance that they're good guys or bad guys. I mean, you can look at it the other way around. They may know that we are doing ourselves in, and they're doing nothing other than monitoring that process. And once we do the job, then they get the planet.
 
 [03:11:55] Caller 30:  
 Yeah, I also wanted to make a comment. I find it fairly comical that anybody in the religious right would be blasting Mr. Strieber or others for the type of work that they do, when the types of things that are being talked about here, know, if you think about the religious right, should already have come to terms with. You know, it's my opinion that, you know, the reason they're frightened is, you know, because of the fact that well, they might be hit on the head by a falling asteroid, or or drowned in a flood, and instead of the Almighty One coming down in a on a big cloud in a surgically clean robe, saying, "Hop on, let's go."

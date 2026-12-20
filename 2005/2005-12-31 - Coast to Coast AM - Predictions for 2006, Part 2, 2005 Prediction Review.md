@@ -1857,7 +1857,7 @@ Yes, sir.
 That's getting to be a very rare book.
 
 [01:23:45] Caller 34 (Mike):  
-And I will not part with it in pristine condition. It's still in the original envelope, and it sits right here in my library, and it's prized.
+And I will not part with it. It's in pristine condition. It's still in the original envelope, and it sits right here in my library, and it's prized.
 
 [01:23:50] Art Bell:  
 Well, hang on to it, sir. All right. Do you have a prediction?

@@ -1662,7 +1662,7 @@ Have a nice holiday.
 Thank you.
 
 [02:20:29] Art Bell:  
-And you as well. Stephanie. Coming up from Indianapolis, you're on with Dr. Paglini.
+Thank you as well. Stephanie, coming up from Indianapolis, you're on with Dr. Paglini.
 
 [02:20:35] Caller 24 (Stephanie):  
 Hello. Thank you very much. You had asked people to call in who had had any kind of feelings about the fires.
@@ -1671,10 +1671,10 @@ Hello. Thank you very much. You had asked people to call in who had had any kind
 Yes, please.
 
 [02:20:44] Caller 24 (Stephanie):  
-So, I wanted to tell you that I have been having these very vivid dreams, and there's not very much to them, but I can see vividly in my head for about the last six months, and I've told people about this, and they're like, "Oh, you're just being paranoid. You know nothing's going to happen. It can't possibly be that bad." But I've had in conjunction with the month of August to September. I don't know why I'm feeling that. I don't quite understand it because that's not the time that a fire would really naturally occur. But I just
+So, I wanted to tell you that I have been having these very vivid dreams, and there's not very much to them, but I can see vividly in my head for about the last six months, and I've told people about this, and they're like, "Oh, you're just being paranoid. You know nothing's going to happen. It can't possibly be that bad." But I've had in conjunction with the month of August to September. I don't know why I'm feeling that. I don't quite understand it because that's not the time that a fire would really naturally occur. But I just can't—
 
 [02:21:22] Art Bell:  
-No, actually, I think that it is.
+Actually, I think that it is.
 
 [02:21:24] Caller 24 (Stephanie):  
 Oh

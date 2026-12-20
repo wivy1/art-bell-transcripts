@@ -4075,7 +4075,7 @@ What are your plans?
 My plans, Mr. Bell. My plans, Mr. Bell. The world is exquisitely evil, it always has been, it shall ever be that way, and I shall rule supreme over it all, Mr. Bell.
 
 [02:48:12] Art Bell:  
-Oh, that's enough of that one for me. Oh man, where did he get that sound in the background? That was kind of realistic. That was a really eerie sound. Woman. East of the Rockies, you're on the air. Hello.
+Oh, that's enough of that one for me. Oh man, where did he get that sound in the background? That was kind of realistic. That was a really eerie sound, wasn't it? East of the Rockies, you're on the air. Hello.
 
 [02:48:32] Caller 45 (Jess):  
 Hello. This is Jess from Minneapolis, Minnesota.
@@ -5068,7 +5068,7 @@ NASA is evil.
 NASA.
 
 [03:21:16] Caller 55:  
-They don't tell us things; they go out there and do things. Why don't we stop exploring the moon? How could we possibly have known anything there is to know about the moon by now?
+They don't tell us things; they go out there and do things. Why do we stop exploring the moon? How could we possibly have known anything there is to know about the moon by now?
 
 [03:21:22] Art Bell:  
 I don't know. Look, I'm out of time. Tell everybody good night.

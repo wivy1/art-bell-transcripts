@@ -2076,31 +2076,31 @@ there there is something wrong with the public schools, and you have to remember
 [02:16:44] Art Bell:  
 Look, it's undeniable. No, there's been a change, Stewart, a real change since when I was a child, and I know everybody probably aging says this kind of thing, but it's true. There's a profound, profound change in too many of today's young people. Not all, by far, but too many. I, I, that's undeniable. East of the Rockies, you're on the air with Stewart Best. Hi.
 
-[02:17:08] Caller 6 (Desmond):  
+[02:17:08] Caller 5 (Desmond):  
 Good morning. How are you?
 
 [02:17:09] Art Bell:  
 Well, I'm, I'm, I'm. Seem to be all right.
 
-[02:17:13] Caller 6 (Desmond):  
+[02:17:13] Caller 5 (Desmond):  
 Great. My name is Desmond, and I'm calling from Tuscaloosa, Alabama. Listening to you on News Talk 1230, WTBC.
 
 [02:17:19] Art Bell:  
 That's the way to do it.
 
-[02:17:21] Caller 6 (Desmond):  
+[02:17:21] Caller 5 (Desmond):  
 All right. First of all, I'd like to ask a question, Stewart. How are you, Stewart?
 
 [02:17:24] Stewart Best:  
 Fine.
 
-[02:17:24] Caller 6 (Desmond):  
+[02:17:24] Caller 5 (Desmond):  
 Great. I would like to ask. You made reference earlier to giants.
 
 [02:17:29] Stewart Best:  
 Yes.
 
-[02:17:30] Caller 6 (Desmond):  
+[02:17:30] Caller 5 (Desmond):  
 And can you go into a little bit about that? And I'd like to ask several questions and make well.
 
 [02:17:35] Art Bell:  
@@ -2124,37 +2124,37 @@ And that is not only found in the scriptures, found in the Book of Enoch, and it
 [02:18:05] Art Bell:  
 Next question.
 
-[02:18:06] Caller 6 (Desmond):  
+[02:18:06] Caller 5 (Desmond):  
 Well, this is not a question. It's going to be a comment. What I'd like to say is that there are strange similarities between prophecies in Islam and Christianity. First of all,
 
 [02:18:16] Art Bell:  
 oh yes,
 
-[02:18:16] Caller 6 (Desmond):  
+[02:18:16] Caller 5 (Desmond):  
 those are prophecy made by the Prophet Muhammad that there would be numerous earthquakes to increase as time ends. There will be numerous landslides. those predicted to be in the east, the west, and the south. And after this, I find this very amazing. You talked about an Indian woman, No Eyes, I think that was the name, who prophesized a green haze. In the Islamic religion, it is prophesized that there will become, during the end of time, a smoke.
 
 [02:18:41] Art Bell:  
 Really?
 
-[02:18:42] Caller 6 (Desmond):  
+[02:18:42] Caller 5 (Desmond):  
 Yes, exactly.
 
 [02:18:42] Unknown Speaker 1:  
 Same thing.
 
-[02:18:43] Caller 6 (Desmond):  
+[02:18:43] Caller 5 (Desmond):  
 And there will be a smoke which would engulf the people. Now, the biggest of this, which I find extremely amazing, is that when you talked about the giant, there is a prophecy in which the Prophet Muhammad prophesized that when the word is fulfilled or the truth is fulfilled against people, God will produce a beast from the earth, which will—
 
 [02:19:11] Art Bell:  
 Caller?
 
-[02:19:12] Caller 6 (Desmond):  
+[02:19:12] Caller 5 (Desmond):  
 Yes.
 
 [02:19:12] Art Bell:  
 Caller, can you hold on?
 
-[02:19:13] Caller 6 (Desmond):  
+[02:19:13] Caller 5 (Desmond):  
 Sure.
 
 [02:19:13] Art Bell:  
@@ -2166,13 +2166,13 @@ Mama never told me about that kind of day though. We'll be right back.
 [02:21:31] Art Bell:  
 Stewart Best. And we are talking about the possibility of a really big, really quick change coming upon us, and the fact that the signs are out there right now. We'll get back to Stewart and our caller in a moment. Tomorrow night, Doctor Bruce Goldberg is going to be here, and we are going to discuss time travel. And we going to discuss time travel? You're not going to want to miss that one, believe me. That's tomorrow night on Coast, and in the first hour tomorrow night, assuming that he's feeling up to it, we're going to have Richard C. Hoagland on. And I would like to note the passing of his mother two days ago. Kind of a rough wrap for somebody who just had a major heart attack, but that did occur. Back now to Stewart Best and my caller, who obviously is a follower of Is—Islam. Is that correct?
 
-[02:22:31] Caller 6 (Desmond):  
+[02:22:31] Caller 5 (Desmond):  
 Correct.
 
 [02:22:31] Art Bell:  
 I had a feeling. All right. So in Islamic teachings, there will be a smoke. Is that correct?
 
-[02:22:41] Caller 6 (Desmond):  
+[02:22:41] Caller 5 (Desmond):  
 Correct. This smoke will be as a product of the people's disobedience towards God and their involvement in the worldly life. And after this, there will be numerous signs, and before this, you know, there will be numerous signs. But I think that the sign that sticks out the most is this beast, which will, like I said, it will be a it will be produced from the earth, which will speak to the people, and it will inform the people if they are truly a believer of God or in God or not.
 
 [02:23:18] Art Bell:  
@@ -2262,55 +2262,55 @@ That's what it says.
 [02:27:39] Art Bell:  
 That's the message. Take it or leave it. Yeah, take it or leave it. That's right. All right. West of the Rockies, you're on the air with Stewart Best and Art Bell. Good morning.
 
-[02:27:47] Caller 7 (Tim):  
+[02:27:47] Caller 6 (Tim):  
 Hi. All right. How you doing?
 
 [02:27:48] Art Bell:  
 I'm well. I'm fine.
 
-[02:27:49] Caller 7 (Tim):  
+[02:27:49] Caller 6 (Tim):  
 Good. Hey, this is Tim from Phoenix.
 
 [02:27:52] Art Bell:  
 Yes, Tim.
 
-[02:27:53] Caller 7 (Tim):  
+[02:27:53] Caller 6 (Tim):  
 And I've been deeply involved in researching, you know, biblical prophecies and prophecies of Nostradamus. I particularly got cut up in the books that are out on the subject of Nostradamus some time ago. Sure.
 
 [02:28:09] Art Bell:  
 Sure.
 
-[02:28:10] Caller 7 (Tim):  
+[02:28:10] Caller 6 (Tim):  
 And I, you know, I'm a skeptic. I want to believe. You know, I'm like Agent Mulder. You from The X-Files.
 
 [02:28:20] Art Bell:  
 Why do you want to believe? I mean, if you, if you want to believe in the prophecy of Nostradamus, if you want to believe in the prophecy of Christ and the Bible, then you're you're believing as Stewart is believing, and it's just about time to rock and roll if you believe. So why why do you want to believe?
 
-[02:28:38] Caller 7 (Tim):  
+[02:28:38] Caller 6 (Tim):  
 Well, I disagree with you on that because in Matthew 24, and I think your guest is familiar with that chapter.
 
 [02:28:45] Art Bell:  
 I'm sure.
 
-[02:28:47] Caller 7 (Tim):  
+[02:28:47] Caller 6 (Tim):  
 He talks about the end of the age, and he says all this bad stuff will happen, and then these are the beginning of the birth pangs.
 
 [02:28:54] Art Bell:  
 Right.
 
-[02:28:54] Caller 7 (Tim):  
+[02:28:54] Caller 6 (Tim):  
 Not death pangs, birth pangs.
 
 [02:28:55] Art Bell:  
 Right. Quickening.
 
-[02:28:56] Caller 7 (Tim):  
+[02:28:56] Caller 6 (Tim):  
 Right. Exactly. and
 
 [02:29:01] Art Bell:  
 yeah, but the part you skip over when you say that is there are presently about six billion human beings on the planet, and before you get to the birth pangs, before you get to the birth part, there's going to be an awful lot of death.
 
-[02:29:17] Caller 7 (Tim):  
+[02:29:17] Caller 6 (Tim):  
 I think he was referring back to the days when Rome had the evil of Rome, the empire, the evil
 
 [02:29:26] Art Bell:  
@@ -2319,25 +2319,25 @@ empire. I don't think so, Stewart.
 [02:29:28] Stewart Best:  
 No, no, I would not agree with that either. This most of these prophecies are in fact future, or well, we're in some of them right now, but there's a difference between the end of the age and, like, AD 70. I know there are a lot of people who think that these all terminated in AD 70, but you can easily disprove that just by the language that's used.
 
-[02:29:51] Caller 7 (Tim):  
+[02:29:51] Caller 6 (Tim):  
 Can I can I get my question about the Nostradamus?
 
 [02:29:54] Art Bell:  
 Go go right ahead.
 
-[02:29:55] Caller 7 (Tim):  
+[02:29:55] Caller 6 (Tim):  
 Okay, I was studying Nostradamus, so first I went to the most scholarly works, and there's only two good scholars on the subject: one from out of Oxford, and one from out of Harvard.
 
 [02:30:05] Art Bell:  
 Somewhat subjective, but all right.
 
-[02:30:07] Caller 7 (Tim):  
+[02:30:07] Caller 6 (Tim):  
 All right, and I read their their commentaries on the subject of Nostradamus, and I saw, and I just have to say, I saw such an incredible pattern of disinformation.
 
 [02:30:19] Art Bell:  
 Oh,
 
-[02:30:20] Caller 7 (Tim):  
+[02:30:20] Caller 6 (Tim):  
 yeah. Now it makes me wonder if there is some kind of a global conspiracy, and if it is an occultic conspiracy, if they might have latched onto these words from 500 years ago from this guy, as some kind of roadmap to the future. What's your take on the subject, Stu?
 
 [02:30:38] Stewart Best:  
@@ -2358,31 +2358,31 @@ Oh yes, the scripture is very clear that there are few men left after the polar 
 [02:31:59] Art Bell:  
 Uh huh. That's the part that so many gloss over. First time caller line, you're on the air with Stewart Best. Good morning.
 
-[02:32:06] Caller 8 (Sandra):  
+[02:32:06] Caller 7 (Sandra):  
 Good morning.
 
 [02:32:07] Art Bell:  
 Yes, hello there.
 
-[02:32:08] Caller 8 (Sandra):  
+[02:32:08] Caller 7 (Sandra):  
 Yes, good morning. This is Sandra. I'm calling from Northwestern Pennsylvania.
 
 [02:32:13] Art Bell:  
 Glad to have you.
 
-[02:32:14] Caller 8 (Sandra):  
+[02:32:14] Caller 7 (Sandra):  
 Thank you so very much, Stewart. A couple of things. Number one, I'm deeply grateful for the truth that you're bringing out here, and would like to speak with you a little bit about the deceptive hologram being projected with regard to the coming of the Messiah.
 
 [02:32:34] Stewart Best:  
 Yes, Project Blue Beam.
 
-[02:32:36] Caller 8 (Sandra):  
+[02:32:36] Caller 7 (Sandra):  
 Project Blue Beam. That's exactly right. Prior to that, as as you well know, Christians are expecting the rapture to take place before the actual second coming of the Messiah, would you agree with that?
 
 [02:32:53] Stewart Best:  
 Well, I would agree that the vast majority of Christians are expecting it, but I do not agree with that.
 
-[02:32:59] Caller 8 (Sandra):  
+[02:32:59] Caller 7 (Sandra):  
 Okay, all right. Oh, you don't. Couple of viewpoints on that.
 
 [02:33:03] Art Bell:  
@@ -2397,49 +2397,49 @@ So, so basically, this jubilee stuff is a bunch of wishful thinking.
 [02:33:31] Stewart Best:  
 I believe the way they're teaching it, they call it the pre-tribulational rapture. I, I don't think you can support it with from scripture. No, I don't.
 
-[02:33:40] Caller 8 (Sandra):  
+[02:33:40] Caller 7 (Sandra):  
 Okay, I, I happen to tend to agree with that too. But basically, I've written a book called “Why 2K?” W-H-Y, 2K, question mark, and it correlates the UFOs with the event of the computer chaos of Y2K. And Art, I, I did send you a copy of this book.
 
 [02:34:03] Art Bell:  
 Good book title. Great, great way to get you plugged in.
 
-[02:34:05] Caller 8 (Sandra):  
+[02:34:05] Caller 7 (Sandra):  
 Well, okay. Basically, what this book puts forth is that the UFOs are going to put forth a counterfeit rapture.
 
 [02:34:17] Stewart Best:  
 I would agree with that. From different sources I have read, there would be no better way to bring the world together than to rapture out the religious leaders from all over the world and the political leaders, and then bring them back.
 
-[02:34:31] Caller 8 (Sandra):  
+[02:34:31] Caller 7 (Sandra):  
 Exactly, exactly. That's what this puts forth. Well,
 
 [02:34:34] Art Bell:  
 I say take them and leave them out. All right. Well, I certainly appreciate your call, ma'am. Thank you. Yeah, leave them out there. Who needs it? Who wants them back anyway? Wildcard line, you're on the air with Stewart Best. Hi.
 
-[02:34:48] Caller 9 (John):  
+[02:34:48] Caller 8 (John):  
 Hello, I'm John from Canada.
 
 [02:34:51] Art Bell:  
 Hello, John. What part of Canada?
 
-[02:34:53] Caller 9 (John):  
+[02:34:53] Caller 8 (John):  
 Ontario.
 
 [02:34:54] Art Bell:  
 All right, because that's a big place.
 
-[02:34:55] Caller 9 (John):  
+[02:34:55] Caller 8 (John):  
 Yeah, I got a question and a comment. The comment is that you know that Cambrian event that. Oh
 
 [02:35:02] Art Bell:  
 yes,
 
-[02:35:03] Caller 9 (John):  
+[02:35:03] Caller 8 (John):  
 the pole axis of rotation shifted. Those scientists who did that-they said that took between 10 and 50 million years, so it wasn't wasn't rapid in any sense other than geological.
 
 [02:35:16] Art Bell:  
 Well, there is, of course, some controversy about how long it took.
 
-[02:35:22] Caller 9 (John):  
+[02:35:22] Caller 8 (John):  
 Yeah,
 
 [02:35:22] Art Bell:  
@@ -2451,37 +2451,37 @@ That's because most geologists belong to that uniform, you know, theory, that th
 [02:35:42] Art Bell:  
 periods of stability. After all, sir, how many times have you heard me read an AP or UPI story saying scientists previously believed. However, today they now have found out that, you know, in other words, what was yesterday's science seems to become today's truth. You know, it was untrue yesterday is true today.
 
-[02:36:07] Caller 9 (John):  
+[02:36:07] Caller 8 (John):  
 Yeah, sure, but claims like your guests have made require geologic processes to occur hundreds of millions to billions of times faster than they are observed today, and it really I
 
 [02:36:19] Art Bell:  
 well, if it was
 
-[02:36:19] Caller 9 (John):  
+[02:36:19] Caller 8 (John):  
 I can't believe that.
 
 [02:36:20] Art Bell:  
 But if it was if it was as slow as you suggest, then you're going to have to tell me where the woolly mammoth, the and all the rest of this sort of thing, where there was vegetation, where it was tropical, and then suddenly it was ice.
 
-[02:36:34] Caller 9 (John):  
+[02:36:34] Caller 8 (John):  
 Well, Art, Art, there's no there's no scientific literature over the last thirty years where they've looked at these mammoths, where it says that the vegetation was tropical. What what it says is that you had arctic type plants in the stomach of these animals.
 
 [02:36:48] Art Bell:  
 Arctic type plants.
 
-[02:36:50] Caller 9 (John):  
+[02:36:50] Caller 8 (John):  
 I don't know where where this claim is coming from. I've heard creationists make this argument about buttercups being inside, but they fail to point out that there are a number of species of buttercups, and some of them are arctic plants, meaning the plants that grow in the Arctic. These are what you find in the stomach of these animals. Now, certainly the climate was warmer, you know, fifteen thousand years ago.
 
 [02:37:11] Art Bell:  
 It had to have been. I mean, you don't get buttercups at a hundred below.
 
-[02:37:15] Caller 9 (John):  
+[02:37:15] Caller 8 (John):  
 Well, you do have, you know, in the Arctic, you do have flowers growing. I've been in the Arctic and seen them.
 
 [02:37:21] Stewart Best:  
 It happens, but it's
 
-[02:37:23] Caller 9 (John):  
+[02:37:23] Caller 8 (John):  
 well, no, it happens every year.
 
 [02:37:25] Stewart Best:  
@@ -2490,31 +2490,31 @@ Toward the shore, only toward the shore areas where
 [02:37:29] Art Bell:  
 there's a melt, just a barely barely a melt.
 
-[02:37:33] Caller 9 (John):  
+[02:37:33] Caller 8 (John):  
 Yeah, but the in the scientific literature, the stomachs of these animals over the last thirty years, these have been done. There is no claim in any of this literature of the plants being tropical. The animal, the the plants in the stomach of these animals has been said to be Arctic plants. So I don't like I don't understand why this keeps coming up. You know.
 
 [02:37:59] Art Bell:  
 Well, it keeps coming up because scientists keep finding it.
 
-[02:38:01] Caller 9 (John):  
+[02:38:01] Caller 8 (John):  
 Yeah, but
 
 [02:38:02] Art Bell:  
 and they don't say Arctic plants; they say what were tropic plants, tropical plants.
 
-[02:38:07] Caller 9 (John):  
+[02:38:07] Caller 8 (John):  
 There, there's like there is no papers that say that.
 
 [02:38:11] Art Bell:  
 Well, yes—
 
-[02:38:11] Caller 9 (John):  
+[02:38:11] Caller 8 (John):  
 That's the problem. It's a myth. That's a myth.
 
 [02:38:13] Art Bell:  
 It's a myth.
 
-[02:38:13] Caller 9 (John):  
+[02:38:13] Caller 8 (John):  
 There's no papers that say that.
 
 [02:38:14] Art Bell:  
@@ -2655,25 +2655,25 @@ Because a lot of the other prophecies talk about the thousand-year reign, and th
 [02:51:25] Art Bell:  
 Well, I understand His point of view. Actually, first-time caller line, you're on the air with Stewart Best. Hi.
 
-[02:51:32] Caller 10:  
+[02:51:32] Caller 9:  
 Hello.
 
 [02:51:32] Art Bell:  
 Hello.
 
-[02:51:33] Caller 10:  
+[02:51:33] Caller 9:  
 Oh, hi. Yes, I have actually two questions.
 
 [02:51:35] Art Bell:  
 Okay.
 
-[02:51:36] Caller 10:  
+[02:51:36] Caller 9:  
 I'm calling from Lake Geneva, Wisconsin.
 
 [02:51:38] Art Bell:  
 All right.
 
-[02:51:41] Caller 10:  
+[02:51:41] Caller 9:  
 Number one for your guest, I need to know. You keep referring to the scriptures, and I need to know. Do you have any actual scripture to back all the stuff that-
 
 [02:51:51] Art Bell:  
@@ -2682,7 +2682,7 @@ Yes, yes, he does. But I asked him not to quote that. I asked him to, and I do t
 [02:52:05] Elwood Edwards (recording):  
 You've got mail.
 
-[02:52:06] Caller 10:  
+[02:52:06] Caller 9:  
 Right. But me as a believer, also, you know, he has been saying some things as disillusion. What is that? I must have missed that something with God and disillusion.
 
 [02:52:19] Stewart Best:  
@@ -2691,7 +2691,7 @@ Well, no, what it is is the Lord says in Thessalonians that he will send down a 
 [02:53:22] Art Bell:  
 All right.
 
-[02:53:24] Caller 10:  
+[02:53:24] Caller 9:  
 Okay. That, and one more thing. You had made reference to something in Genesis about it was after the flood about giants.
 
 [02:53:33] Stewart Best:  
@@ -2700,55 +2700,55 @@ No, that- well, yeah, it was prior to the flood. Actually, they were before the 
 [02:53:57] Art Bell:  
 They'd still be here if Noah had enough room in the ark.
 
-[02:53:59] Caller 10:  
+[02:53:59] Caller 9:  
 Yeah.
 
 [02:54:02] Art Bell:  
 All right, ma'am. Thank you. Wildcard line, you're on the air with Stewart Best. Hi.
 
-[02:54:06] Caller 11:  
+[02:54:06] Caller 10:  
 Hi. If that last caller wants to know about the giants, it's in Genesis 6, so she could just read that.
 
 [02:54:11] Art Bell:  
 All right.
 
-[02:54:11] Caller 11:  
+[02:54:11] Caller 10:  
 Anyway, a quick thing about the earthquakes and something about Jerusalem, if I may. I was poking around today, and I was reading some wire stories, and I went back to May 7th of, obviously, of this month. In the last 11 days, I came up with just out of news stories, I came up with 15 quakes of 6 or over. Now, when I went to a site, it was a geological site, and had the whole month- had all the earthquakes listed for the whole month. I counted 25 of 6 or better in the last 11 days with two 7s.
 
 [02:54:46] Art Bell:  
 I know, and if you really want something that'll freak you out, unbelievable. Go take a look at what's occurring at Mammoth.
 
-[02:54:53] Caller 11:  
+[02:54:53] Caller 10:  
 Oh yeah, well see, that's because I live in California. That's what kind of got me started on it.
 
 [02:54:57] Art Bell:  
 Something's about to be born at Mammoth.
 
-[02:54:59] Caller 11:  
+[02:54:59] Caller 10:  
 Yeah, you got that right.
 
 [02:55:01] Art Bell:  
 And those earthquakes are not tectonic movement. Those earthquakes, that's lava moving around under there, brother.
 
-[02:55:08] Caller 11:  
+[02:55:08] Caller 10:  
 Yeah, it's up high.
 
 [02:55:09] Art Bell:  
 Yeah.
 
-[02:55:09] Caller 11:  
+[02:55:09] Caller 10:  
 For your guest, is he familiar with the Temple Mount Faithful?
 
 [02:55:14] Stewart Best:  
 Yes.
 
-[02:55:14] Caller 11:  
+[02:55:14] Caller 10:  
 Oh, have you received their email today about the Holy Rock, which is the Rock of Abraham and Isaac? And it was also reported in Haaretz, the newspaper in Jerusalem.
 
 [02:55:27] Stewart Best:  
 No, yeah, but-
 
-[02:55:28] Caller 11:  
+[02:55:28] Caller 10:  
 Okay. What they're stating is that what Haaretz was alluding to is that they've had reports of the rock starting to- water was coming from the rock to make-
 
 [02:55:39] Stewart Best:  
@@ -2757,73 +2757,73 @@ Oh yes, yes, I've heard that.
 [02:55:42] Art Bell:  
 Well, I haven't. What are you guys talking about?
 
-[02:55:44] Caller 11:  
+[02:55:44] Caller 10:  
 Okay, well, in one of the prophecies in Ezekiel, what will happen in the millennium is that a stream will flow from the Holy Rock, where Abraham- now, here I'm not- I think where Abraham sacrificed Isaac, and this stream will come and it'll purify the waters, and it'll be a healing. Whoever, you know, enters into this stream, it will become a, you know, a blessing and a healing for them. So, but what's happening now is now they're noticing that this rock is- water is actually coming from this rock, and they sent out this email to who's ever on their list today, saying yes, they've confirmed it. Now, it's not the gushing stream of Ezekiel, but it's the beginning, they believe, of the fulfillment of that prophecy. Maybe your guest could go into that more.
 
 [02:56:31] Art Bell:  
 Well, earlier in the program, much earlier in the program, I said I had been taking a youth elixir.
 
-[02:56:38] Caller 11:  
+[02:56:38] Caller 10:  
 No, this isn't Scotch, though.
 
 [02:56:42] Art Bell:  
 Goodbye. East of the Rockies, You're on the air. Hi, Stewart Best, Art Bell, whoever else might be around.
 
-[02:56:50] Caller 12:  
+[02:56:50] Caller 11:  
 Good morning, Art.
 
 [02:56:50] Art Bell:  
 Morning. Where are you?
 
-[02:56:51] Caller 12:  
+[02:56:51] Caller 11:  
 Well, I'm in the north end of Tornado Alley, actually.
 
 [02:56:55] Art Bell:  
 North end of Tornado Alley?
 
-[02:56:57] Caller 12:  
+[02:56:57] Caller 11:  
 Northeast Oklahoma. Listening to you on KWON 1400 AM.
 
 [02:57:03] Art Bell:  
 Yes, yes, sir.
 
-[02:57:04] Caller 12:  
+[02:57:04] Caller 11:  
 Well, so there is no doubt that things are happening. My question is, what- Stewart, What do you attribute the Earth's magnetic field to? I mean, whenever we see magnetism, there's always an electric current to go with it. And one theory that I've looked into is basically an electric current around the iron core.
 
 [02:57:31] Stewart Best:  
 Yes, that's sure-
 
-[02:57:32] Caller 12:  
+[02:57:32] Caller 11:  
 Of the Earth.
 
 [02:57:33] Stewart Best:  
 Exactly, it's its own dynamo.
 
-[02:57:36] Caller 12:  
+[02:57:36] Caller 11:  
 Now, it would of course be getting some energy from someplace. I would say it's a giant induction motor. Having worked with them in the past, getting its induct- you know, the inductive current or the magnetic flux from the sun. If the Earth's field flips, that would be indicative of a flippage or a turning in the sun's current.
 
 [02:57:59] Stewart Best:  
 True, but you also have to remember that the sun undergoes polar shifts as well. In fact, it's undergoing one probably right now.
 
-[02:58:07] Caller 12:  
+[02:58:07] Caller 11:  
 So I would say that our polar shift is corresponding with the sun's polar shift.
 
 [02:58:13] Stewart Best:  
 In this particular instance, it appears that Cycle 23 may exactly do that, but we can't be certain.
 
-[02:58:23] Caller 12:  
+[02:58:23] Caller 11:  
 Well, I can say that if we do have a, you know, as Doctor Doom has said, a kill shot from the sun, we are in serious trouble.
 
 [02:58:34] Stewart Best:  
 Absolutely.
 
-[02:58:35] Caller 12:  
+[02:58:35] Caller 11:  
 That's mainly due to the damage of the ozone layer, and this is not through the use of fluorocarbons.
 
 [02:58:42] Stewart Best:  
 Well, that's true too, but that's another story altogether.
 
-[02:58:45] Caller 12:  
+[02:58:45] Caller 11:  
 Yes.
 
 [02:58:46] Art Bell:  
@@ -2835,19 +2835,19 @@ Yeah, we had heard that. That's been around for about a week. We hadn't put it o
 [03:00:07] Art Bell:  
 Boy, that would be something. West of the Rockies, you're on the air. Hi.
 
-[03:00:13] Caller 13 (Paul):  
+[03:00:13] Caller 12 (Paul):  
 Hi, it's Paul from Tempe, Arizona. How you doing?
 
 [03:00:15] Art Bell:  
 I'm just fine, Paul.
 
-[03:00:17] Caller 13 (Paul):  
+[03:00:17] Caller 12 (Paul):  
 Well, I'm just an old Boy Scout working on a shaman merit badge. But what we're looking at here, I believe, according to Michio Kaku, is a civilization shift. And what's occurring, though, what hasn't been expressed by previous guests on your show, Art, is what we really have here on the planet. What we have, in my opinion, and I've modeled it somewhat recently, is sort of a classification scheme, but really with an infinite number of in-between levels.
 
 [03:00:43] Art Bell:  
 Listen, this sounds like we need to go somewhere. Can you hold on through a break?
 
-[03:00:48] Caller 13 (Paul):  
+[03:00:48] Caller 12 (Paul):  
 Sure, absolutely.
 
 [03:00:48] Art Bell:  
@@ -2868,19 +2868,19 @@ Ah, yes, indeed. I just got sent a very interesting photograph, which we are rev
 [03:03:44] Art Bell:  
 All right, Stewart Best, you're back on. So are you, caller.
 
-[03:03:47] Caller 13 (Paul):  
+[03:03:47] Caller 12 (Paul):  
 Hi.
 
 [03:03:47] Art Bell:  
 Hi.
 
-[03:03:48] Caller 13 (Paul):  
+[03:03:48] Caller 12 (Paul):  
 Okay. Where I was coming from, Art, you can define the classifications. There won't be time for that. With Michio Kaku. Obviously, it's pretty straightforward, fairly simple. But what we have in between is the elements within civilization that account for people's evolutionary changes within the levels, i.e., where are the zeros? Where are the ones? Where are the twos? Well, as I began to look at the planet, and I have to really thank Crazy Richard. And by the way, my nickname's Crazy Paul, so I can relate. The fact that what we have to do is- and by the way, guys, I'm prophesized out. I mean, we can debate this until the next millennium, but I'll tell you what: if I'll be here, I'll be here. If I won't, I won't. It's that simple.
 
 [03:04:26] Art Bell:  
 We probably will be debating this until the next millennium.
 
-[03:04:30] Caller 13 (Paul):  
+[03:04:30] Caller 12 (Paul):  
 Thank you. So, anyway, what I'd like to see is a more generalized model. And where I'm going to is living in Phoenix now for some years. I personally have noticed a sort of spiritual uplifting from me, and with that in mind, I began to look at Michio Kaku's classification and reflect upon myself. And with that process, and of course with your coaching, Art, I found myself locking onto a Type One more and more, i.e. planetary handling. And I have some military, not military, Phoenix missile experience to help justify that in terms of a worldwide handle, shall we say.
 
 [03:05:08] Art Bell:  
@@ -2892,13 +2892,13 @@ No.
 [03:05:15] Art Bell:  
 Okay.
 
-[03:05:16] Caller 13 (Paul):  
+[03:05:16] Caller 12 (Paul):  
 I could define it if you want.
 
 [03:05:17] Art Bell:  
 All right. Let me hear you do it quickly.
 
-[03:05:19] Caller 13 (Paul):  
+[03:05:19] Caller 12 (Paul):  
 Zero- Type Zero basically means that 90% of all the civilizations that ever begin fail. But what he doesn't clearly say is that that failure can be, shall we say, parochial on a planet, i.e. perhaps 90% of the planet gets wiped out, so that accounts for somewhat of the prophecies in saying that there's certain earth changes that will only, shall we say, wipe out certain areas of the planet. So what you have is a Type Zero that can't get past element 92 on the periodic table, i.e. uranium. But within that uranium level, we also can have a positive attitude, perhaps a Type One usage of uranium. So we can kind of look at that later. But what we then do is that the Type Zeros fail, nuclear winter, etc. Then we get to a Type One. As we ease into a Type One, we're going to lose the Type Zeros, perhaps or not. And as the planet gets more of a control of a Type One, i.e. we can now control things that the guys are throwing the missiles around. Okay, we have a nuclear winter controlled. Fine. We can stop comets, perhaps from hitting. Maybe we got one coming June 30th. That's fine.
 
 But where I like to make my inroads as an engineer is what's the worst-case scenario? Well, the worst-case scenario takes a little bit of spookiness because this involves somewhat of a sun vision. In other words, a Type One has control of the planet. Okay, we are ecological; we're balanced. But then, what happens when, shall we say, a supernova happens from our sun, whether it be the internal sun or the external sun, shall we say? Well, then we have perhaps the need for a Type Two lessons or insight. Well, to get from a Type One to a Type Two, you're probably looking at an incredible spiritual paradigm shift, coupled with the facts of the facts. I.e., what are these Northern Lights all about? What is the really heating of the planet? What is the center core that we say is molten? Well, there's a whole bunch of things that say it's not molten, but we won't go there too much because you can't touch it. But from where I'm coming from, I believe we have a planetary assignment here that clearly is a Type One vision with a Type Two need for insight, and that's where we come into beyond the scriptures, beyond the rhetoric, beyond the prophecy, because these Type Twos are here. You want to call it the collective unconscious that James calls a great mind, etc.
@@ -2930,43 +2930,43 @@ Well, Jesus made the comment that strait is the gate and narrow is the way. So t
 [03:09:26] Art Bell:  
 Yeah, one is always left to wonder. First-time caller line, you're on the air with Stewart Best. Hi.
 
-[03:09:32] Caller 14:  
+[03:09:32] Caller 13:  
 It's my turn now?
 
 [03:09:33] Art Bell:  
 Your turn now. Yes, where are you?
 
-[03:09:35] Caller 14:  
+[03:09:35] Caller 13:  
 Okay, I'm in Murray, Kentucky.
 
 [03:09:37] Art Bell:  
 Murray, Kentucky. Well, you're sure gonna have to yell at us because you're not loud.
 
-[03:09:40] Caller 14:  
+[03:09:40] Caller 13:  
 Okay. I just had a couple of questions to ask. You keep referring to the writings of Enoch.
 
 [03:09:50] Stewart Best:  
 Yes.
 
-[03:09:50] Caller 14:  
+[03:09:50] Caller 13:  
 I mean, is that a book that you can buy in any Christian bookstore?
 
 [03:09:58] Stewart Best:  
 No, they're very difficult to find actually, and I don't have a copy of it in front of me, or I'd tell you where you could buy it. If you would write us, we can give you that address.
 
-[03:10:10] Caller 14:  
+[03:10:10] Caller 13:  
 Okay. Well, I've got- Can I get it at the 800 number that you-
 
 [03:10:13] Stewart Best:  
 Yes. Yeah. Just call us at the 800 number, and we can-
 
-[03:10:16] Caller 14:  
+[03:10:16] Caller 13:  
 Is this the Enoch that was caught up in the whirlwind?
 
 [03:10:19] Stewart Best:  
 Yes, that's what it purports to be.
 
-[03:10:22] Caller 14:  
+[03:10:22] Caller 13:  
 Okay.
 
 [03:10:24] Stewart Best:  
@@ -2978,7 +2978,7 @@ Okay.
 [03:10:35] Stewart Best:  
 Gives it a little more veracity, I think.
 
-[03:10:38] Caller 14:  
+[03:10:38] Caller 13:  
 All right, and you also said earlier that in the Bible, that it specifically targeted the United States for being destroyed. Can you tell me where you got that?
 
 [03:10:52] Stewart Best:  
@@ -2987,7 +2987,7 @@ Well, you'll find that in Isaiah chapter 47, Jeremiah chapter 50, 51, Revelation
 [03:11:08] Art Bell:  
 Is that clear enough, caller?
 
-[03:11:11] Caller 14:  
+[03:11:11] Caller 13:  
 Yeah.
 
 [03:11:12] Art Bell:  
@@ -3005,25 +3005,25 @@ I'm not sure what a ghost is, but I do know that the Lord did say that ghosts ex
 [03:12:05] Art Bell:  
 They are. Okay, interesting answer. Wildcard line, you're on the air with Stewart Best. Hi.
 
-[03:12:12] Caller 15 (John):  
+[03:12:12] Caller 14 (John):  
 Hi, Art. This is John in Bozeman, Montana.
 
 [03:12:14] Art Bell:  
 Hello, John.
 
-[03:12:16] Caller 15 (John):  
+[03:12:16] Caller 14 (John):  
 The shifting crust. Hapgood talked about that in the mid-'50s, and Einstein said, "Pretty good theory."
 
 [03:12:25] Stewart Best:  
 Yes.
 
-[03:12:25] Caller 15 (John):  
+[03:12:25] Caller 14 (John):  
 Basically, what happens is the Earth is balanced and spinning, but the snow builds up in higher elevations at the poles and on the mountaintops, and it starts putting a torque on the surface of the Earth. And the Earth has got, what, a skin like a mile deep of hard stuff, and then it's on a molten center of some kind. So as this surface starts to shift to balance itself, at some point it starts heating up that molten lava, which then makes it slipperier, which then lets it slide faster, which makes it hotter and all that. Hapgood says that basically we in North America would go south about 4,000 miles in a period of about four days, and that this is actually the shifting of the poles that's talking about, or the shifting of the Earth's crust, and explains why the woolly mammoths moved up at some point into that frozen area in a very short period of time like that.
 
 [03:13:30] Stewart Best:  
 Well, it's interesting. There are several theories, and of course you've got this Tesla scalar wave operations going on that are being thought of as possibly melting the poles and shifting the weights. But scripture indicates that it is the nuclear attack upon America that literally moves the Earth out of its orbit. Now, a nuclear attack probably wouldn't do that by itself. So the timing has to be right for other things to have to be occurring at that point in time.
 
-[03:14:07] Caller 15 (John):  
+[03:14:07] Caller 14 (John):  
 Well, that would be the idea of those attacks and those vibrations that are being put into the Earth that are going to cause this- make it easier to start this shift. In fact, the shift has already started. The North Pole or true North has moved. I don't know how many hundreds of feet since the '30s.
 
 [03:14:27] Stewart Best:  
@@ -3041,19 +3041,19 @@ This is real. No, this is real.
 [03:14:49] Stewart Best:  
 Yes, you bet it is.
 
-[03:14:50] Caller 15 (John):  
+[03:14:50] Caller 14 (John):  
 Well, another thing that happens with this is, as for instance, we go to the south, we move closer to the equator. You have the equatorial bulge, like riding on the rides at the fairgrounds, you know. And if you're on the outside, you really get flung around. Well, as we move south, the crust doesn't tend to bow out as much as the water does, and that's why all the maps that show the United States being inundated with water, because we're going further south, and this water is being drawn up higher than it normally is, and of course the parts that are at the equator that move further south toward the South Pole, those will actually rise up out of the ground more. Well, that's also where you get the sinking of Atlantis and the rising of Atlantis kind of thing.
 
 [03:15:43] Stewart Best:  
 There is a very interesting statement made in the Book of Revelation, paraphrasing it, that four angels control the winds of the four corners of the Earth, and from satellite technology they have proven that there literally are four corners to the Earth, and because of the prevailing winds, the seas pile up in certain places, and they're slightly lower in other places. Now these angels stop the wind from blowing. Now just imagine what would happen without even a polar shift, as the water seeks to equalize itself. Think of the tsunamis that that would create.
 
-[03:16:29] Caller 15 (John):  
+[03:16:29] Caller 14 (John):  
 And think of it as if we do have the shifting crust. You talk about those very high winds again. How much that's even going to aggravate it from being normal?
 
 [03:16:41] Stewart Best:  
 The human mind could not comprehend the destruction. No way. I just don't think you could fathom it.
 
-[03:16:48] Caller 15 (John):  
+[03:16:48] Caller 14 (John):  
 Well, Michael Gordon Scallion talks about what, level 12 earthquake kind of things.
 
 [03:16:53] Art Bell:  
@@ -3062,7 +3062,7 @@ Yes.
 [03:16:54] Stewart Best:  
 Oh yes.
 
-[03:16:54] Caller 15 (John):  
+[03:16:54] Caller 14 (John):  
 You know the destruction from a nuclear attack, which I think biblically will happen. I think that's one of the four winds, and I think their shifting crust is the last.
 
 [03:17:04] Art Bell:  
@@ -3071,31 +3071,31 @@ Yeah. People say, of course, a level 12 Richter could never occur, but they also
 [03:17:14] Stewart Best:  
 Yes. It's going to be a realignment of thinking among the scientific community.
 
-[03:17:20] Caller 15 (John):  
+[03:17:20] Caller 14 (John):  
 Well, you know how slow the scientists are to change their theories once they're locked into something.
 
 [03:17:27] Stewart Best:  
 Well, yes. But you can't blame them personally. They're raised in it.
 
-[03:17:31] Caller 15 (John):  
+[03:17:31] Caller 14 (John):  
 Right.
 
 [03:17:32] Stewart Best:  
 And it's a tradition. It's a traditional system. You do have your renegades, and thank God for the renegades, because they're the pioneers who probably have more truth about what's going on. You do have the scientists that believe in cataclysm, you know.
 
-[03:17:49] Caller 15 (John):  
+[03:17:49] Caller 14 (John):  
 Well, there's been- I can't pinpoint it, but there's been some studies that I read about that talked about, you know, the rapid evolution thing, that a lot of that takes place
 
 [03:18:02] Art Bell:  
 Out of-
 
-[03:18:03] Caller 15 (John):  
+[03:18:03] Caller 14 (John):  
 When these cataclysmic things happen.
 
 [03:18:05] Stewart Best:  
 That's correct.
 
-[03:18:06] Caller 15 (John):  
+[03:18:06] Caller 14 (John):  
 All of a sudden, there is sort of big leaps in-
 
 [03:18:08] Art Bell:  
@@ -3104,7 +3104,7 @@ No, it makes- that- it makes all sense in the world.
 [03:18:11] Stewart Best:  
 Oh, absolutely.
 
-[03:18:12] Caller 15 (John):  
+[03:18:12] Caller 14 (John):  
 Because they really have to adapt to a new environment.
 
 [03:18:15] Art Bell:  
@@ -3113,25 +3113,25 @@ That's right.
 [03:18:15] Stewart Best:  
 But that's better, probably better termed as adaptation when the species are built to adapt.
 
-[03:18:22] Caller 15 (John):  
+[03:18:22] Caller 14 (John):  
 I personally believe that evolution is true. I believe creation is true, also. I don't think they're contradictory. They just didn't happen in six days. Those six days were, however, millions, billions of years.
 
 [03:18:39] Art Bell:  
 Days as we understand them.
 
-[03:18:41] Caller 15 (John):  
+[03:18:41] Caller 14 (John):  
 Exactly. Exactly.
 
 [03:18:43] Art Bell:  
 I agree with you, caller. Thank you.
 
-[03:18:45] Caller 15 (John):  
+[03:18:45] Caller 14 (John):  
 Thank you.
 
 [03:18:45] Art Bell:  
 Take care. I've always thought the two could go hand in hand. East of the Rockies, you're on the air with Stewart Best, and not a lot of time.
 
-[03:18:52] Caller 16:  
+[03:18:52] Caller 15:  
 Yeah, yeah. Since the term is Earth science, one caller mentioned Mr.- well, that says he had on. Let's look at the oceans as a lens that may be heating the Earth. This is kind of an interesting concept. I'd like to be finding somebody that might- this is my own personal theory that you know the ocean could work as a lens to heat the core of the earth. Now somebody might say, well, the oceans are cold inside there, but a lens stays cold, but yet you can light a cigarette if you light it. Now, you want- I'm a little into astrogeology and volcanology and all that, and why there is a Ring of Fire, and this subject becomes rather interesting. The- to Michio Kaku, he might- I'd like to get some earth scientists interested in this theory of mine. What do you think about that, Art? And I'd like to know what your guest thinks about it too, because I think this could be, you know, kind of profound. There might be mountains in there. You might have scratches in the lens, but you still light a cigarette. The focal end is still in the center of the earth, and as the sun reacts on this, of course the earth is going to heat.
 
 [03:20:06] Art Bell:  

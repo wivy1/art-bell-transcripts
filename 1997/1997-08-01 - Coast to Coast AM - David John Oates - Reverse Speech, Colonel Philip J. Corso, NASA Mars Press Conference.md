@@ -2118,7 +2118,7 @@ We're also very pleased by everything that he's been able to do, and we've loved
 [02:31:22] David John Oates:  
 And she says, " Bless the ale. This is the life.
 
-[02:31:26] Hillary Clinton:  
+[02:31:26] Hillary Clinton (reversed recording):  
 Bless the ale. This is no idea. Bless the ale. This the life,
 
 [02:31:31] David John Oates:  
@@ -2222,7 +2222,7 @@ I was going to say you don't need to be concerned, or maybe there is a.
 [02:38:18] David John Oates:  
 Okay, so she says you don't need to be concerned, but that's what she says. I'll mess with you bloody ass.
 
-[02:38:27] Annie:  
+[02:38:27] Annie (recording):  
 Oh yes, yes, yes. Oh yes, yes, yes.
 
 [02:38:29] David John Oates:  

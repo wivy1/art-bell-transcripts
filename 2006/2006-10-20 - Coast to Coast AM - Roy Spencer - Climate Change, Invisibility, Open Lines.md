@@ -2053,11 +2053,8 @@ Oh, I think there's so much. I think they've pillaged so much of the esoteric kn
 [02:27:17] Art Bell:  
 I could not agree more. There's obviously something going on with Mount Graham, and they know something's out there, or they know something's coming. They know something, or they would not have pushed their way past every environmental objection, and there were many to get that observatory there.
 
-[02:27:35] Caller 28 (Susan):  
-Exactly.
-
 [02:27:35] Art Bell:  
-Believe me, they applied some pressure.
+And believe me, they applied some pressure.
 
 [02:27:38] Caller 28 (Susan):  
 Right, and I believe that they know a lot more than just what's coming. You know, I think they know a lot about the past that we've been that's been kept from us, you know, as you know as human beings for whatever reason, I would just love to go there and look at the old manuscripts and be able to understand what they say because I think that they've got probably most of the information that would really unlock a lot of keys. I think there's as my Nana would say something in the woodpile, and then the Dalai Lama and then the Third Mesa. That's where the Hopi Third Mesa. That's where I'd like to go and just listen and be the fly on the wall. That for me would be like it.

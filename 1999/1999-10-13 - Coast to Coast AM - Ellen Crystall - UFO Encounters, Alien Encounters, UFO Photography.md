@@ -1394,9 +1394,9 @@ USA Radio Network News. I'm Jason Walker.
 The Senate has taken us on a detour, but America eventually always returns to the main road, and we will do so again. When all is said and done, the United States will ratify the Test Ban Treaty.
 
 [01:48:23] Jason Walker:  
-President Clinton says he is very disappointed, but Majority Leader Trent Lott says the treaty was quote fatally flawed. More stories emerging now about alleged civilian murders by U.S. troops during the early days of the Korean War. In one case, American soldiers blew up two bridges as South Korean refugees crossed them. Veteran Rudolph Gianelli the army tried to prevent the refugees from getting on the bridges in the first place.
+President Clinton says he is very disappointed, but Majority Leader Trent Lott says the treaty was quote fatally flawed. More stories emerging now about alleged civilian murders by U.S. troops during the early days of the Korean War. In one case, American soldiers blew up two bridges as South Korean refugees crossed them. Veteran Rudolph Giannelli the army tried to prevent the refugees from getting on the bridges in the first place.
 
-[01:48:49] Korean War veteran (recording):  
+[01:48:49] Rudolph Giannelli (recording):  
 They fired over their heads to keep them back. They tried to tell them they're going to blow the bridge. They not to come to the south over the bridge. But they did that twice when I was there, and then the third time they had to just blow it because the enemy was too close.
 
 [01:49:03] Jason Walker:  

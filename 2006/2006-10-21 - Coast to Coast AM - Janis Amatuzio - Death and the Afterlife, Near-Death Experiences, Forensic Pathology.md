@@ -801,7 +801,7 @@ No, no, let me tell you this story. You know, in every book there is a story. Th
 Oh my God!
 
 [01:27:26] Janis Amatuzio:  
-Yeah, and she, Kim, was puzzled. I mean, she was stunned. She thought, "What an anesthetic reaction we have here!" And she sat down and she held his hand a little longer. But he was just so in and out of anesthesia that she shortly left. She went back and sat in the waiting room, and she told her sister. Her sister says to her, "Oh my gosh, Kim, a man with that name died last night. His name was Danny. Danny Lynch. His name was on the board in the surgical waiting room. They erased it after midnight." Now, understand, this was before HIPAA, which is the Health Information Patient Privacy Act. And now I know that you know, and our listeners know that you know this sort of information, names of people in the hospital, diagnoses, simply cannot be discussed anymore.
+Yeah, and she, Kim, was puzzled. I mean, she was stunned. She thought, "What an anesthetic reaction we have here!" And she sat down and she held his hand a little longer. But he was just so in and out of anesthesia that she shortly left. She went back and sat in the waiting room, and she told her sister. Her sister says to her, "Oh my gosh, Kim, a man with that name died last night. His name was Danny. Danny Lynch. His name was on the board in the surgical waiting room. They erased it after midnight." Now, understand, this was before HIPAA, which is the Health Information Patient Privacy Act. And now I know that you know, and our listeners know that this sort of information, names of people in the hospital, diagnoses, simply cannot be discussed anymore.
 
 [01:28:17] Art Bell:  
 Right.

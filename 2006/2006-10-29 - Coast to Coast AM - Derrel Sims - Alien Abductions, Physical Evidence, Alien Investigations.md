@@ -598,10 +598,10 @@ Yes, sir.
 I know because I had a piece I had tested and it came up very anomalous. But boy, it cost us a bunch of money. And Linda Moulton Howe and I kind of split the cost of having it tested. There's no magic angel that comes along and provides money for this.
 
 [01:34:19] Derrel Sims:  
-That's true. That is so true. So what I've done is I've-I literally prayed about it. I mean, I honestly felt like that if I need to be doing something here, that there need to be some kind of other help, you know. I mean, we got everything against us, and I came into a remarkable situation where a $5 million building with over half built a medical facility came. I put a contract on it, and they agreed to it at a remarkable price. And if I can sell that building to, I will pay for not only all the UFO work that we've done here, but if that thing does go through, I will call you back privately and tell you what we're really going to be looking at, which, in my opinion, will be the smoking gun, so to speak, of physical evidence. But that's at this.
+That's true. That is so true. So what I've done is I've-I literally prayed about it. I mean, I honestly felt like that if I need to be doing something here, that there need to be some kind of other help, you know. I mean, we got everything against us, and I came into a remarkable situation where a $5 million building with over half built a medical facility came. I put a contract on it, and they agreed to it at a remarkable price. And if I can sell that building to, I will pay for not only all the UFO work that we've done here, but if that thing does go through, I will call you back privately and tell you what we're really going to be looking at, which, in my opinion, will be the smoking gun, so to speak, of physical evidence. But that's at this point.
 
 [01:35:08] Art Bell:  
-So you have something you cannot tell me about.
+So you have something you cannot tell me about?
 
 [01:35:11] Derrel Sims:  
 Not over the phone, No, I'd need to do that in person.

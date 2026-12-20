@@ -1926,10 +1926,8 @@ Yes, they would.
 [02:09:33] Art Bell:  
 But it might work.
 
-I
-
 [02:09:37] Art Bell:  
-Hadn't thought of that. Jeb, okay, I've got it.
+I hadn't thought of that, Jeb. Okay, I've got it.
 
 [02:09:42] Caller 48 (Rob):  
 Thank you much, sir.
@@ -1938,10 +1936,10 @@ Thank you much, sir.
 That that would be that would be absolutely incredible, and that prediction, by the way, is number one hundred.
 
 [02:09:49] Caller 48 (Rob):  
-Ah, thank you.
+Ah, thank you. Okay?
 
 [02:09:50] Art Bell:  
-Okay, all right. You're very welcome. Wouldn't that be something? It would be. You know, I almost said something to the other gentleman who predicted that Jeb would become an ambassador to South America or something like that. I think that he's got other aspirations. I kind of don't think the president could get away with this. However, the possibility of the VP resigning for perhaps health reasons can't be ruled out. And if it did occur, would President Bush nominate Jeb? Would he take that chance, Lame duck? Right. At this point in his political career, he's got to be thinking about his legacy, and it would put his legacy in some danger. So, for that reason, I think he would not do it. But on the other hand, if Jeb was there, he certainly would have a chance at staying there, wouldn't he? Keeping it in the family, as it were. God, these have just been fascinating, fascinating predictions. Wildcard line three, you're on the air.
+All right. You're very welcome. Wouldn't that be something? It would be. You know, I almost said something to the other gentleman who predicted that Jeb would become an ambassador to South America or something like that. I think that he's got other aspirations. I kind of don't think the president could get away with this. However, the possibility of the VP resigning for perhaps health reasons can't be ruled out. And if it did occur, would President Bush nominate Jeb? Would he take that chance, Lame duck? Right. At this point in his political career, he's got to be thinking about his legacy, and it would put his legacy in some danger. So, for that reason, I think he would not do it. But on the other hand, if Jeb was there, he certainly would have a chance at staying there, wouldn't he? Keeping it in the family, as it were. God, these have just been fascinating, fascinating predictions. Wildcard line three, you're on the air.
 
 [02:11:09] Caller 49 (Jack):  
 Hello, Art.

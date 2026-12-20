@@ -126,13 +126,7 @@ No. No, but it's right. It's right up there.
 You're the most human person I've ever heard on the radio. I mean, whatever happens, you let everybody know. It's great.
 
 [00:26:43] Art Bell:  
-How can you not? I, you know, it's not like other programs. When you spend four hours on the radio,
-
-[00:26:50] Caller 3 (Robert):  
-Yeah.
-
-[00:26:51] Art Bell:  
-You know, stuff happens.
+Well, how can you not? You know, it's not like other programs. When you spend four hours on the radio, you know, stuff happens.
 
 [00:26:52] Caller 3 (Robert):  
 Something's going to happen. Well, anyway, yeah, God, you're probably going to get a lot of bummer stories with this bad boy.
@@ -1229,7 +1223,7 @@ Okay.
 A little over three years ago, and I don't know how I did it, but it seems I passed out. But I'd call nine one one to get me to the hospital, right? And it turned out that I ended up had water around my heart and in my lungs. They put me on a resuscitator, and I was in a coma for at least three months. And I'm getting better each day now. I'm blind, but I'm in a in a nursing home. But I don't even remember making the phone call or anything.
 
 [02:29:09] Art Bell:  
-Well, that's yeah, that's like a lot of the rest of the callers,
+Well, that's like a lot of the rest of the callers.
 
 [02:29:13] Caller 29 (Dan):  
 Huh?

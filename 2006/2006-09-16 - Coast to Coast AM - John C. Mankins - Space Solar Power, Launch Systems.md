@@ -1198,9 +1198,6 @@ Well, the reason I asked that is you were talking earlier about smaller objects 
 [02:13:58] John C. Mankins:  
 It would depend on whether or not you could get enough power to get a meaningful payload up there. It's a challenge. It's a challenge. The these modular robots that we were talking about earlier, they tend to you know sort of be really successful if it's sort of human size and larger, so like 100 kilograms, 100 pounds to 1,000 pounds, the kinds of light craft that Leik was looking at are much much smaller.
 
-[02:14:27] Art Bell:  
-Okay, first-time -
-
 [02:14:28] John C. Mankins:  
 They're like Mylar balloons. They're a little bit like Mylar balloons that are pushed or accelerated by a beam of light, a laser beam.
 
