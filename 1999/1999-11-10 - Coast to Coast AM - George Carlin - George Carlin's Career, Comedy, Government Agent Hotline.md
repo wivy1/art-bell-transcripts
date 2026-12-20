@@ -1123,10 +1123,10 @@ You don't think there's a God?
 I can't believe that there's a man in the sky keeping score, who watches everything we do and has a little scorecard. It just seems there might be a kind of an organizing intelligence. Somehow the universe seems to have an order to it, but I don't know that it's a judgmental or a or one that really gives a crap. Not supposed to,
 
 [01:29:13] Art Bell:  
-Yeah. The fear God thing-I don't buy into that. Oh
+Yeah. The fear God thing-I don't buy into that.
 
 [01:29:16] George Carlin:  
-My! I mean, it's-it's. I think it's very limiting. I think the belief in God is a form of mental illness. It's a very limiting form of the intellect, the the wonderful intellect that nature has given us. I use the word nature has given us is compromised by surrendering things to the will of God. You know that we don't have any say. Well, well, it didn't happen. My prayer didn't come through. It must be God's will, and and that relieves you of responsibility. I I don't believe that.
+Oh my! I mean, it's-it's. I think it's very limiting. I think the belief in God is a form of mental illness. It's a very limiting form of the intellect, the the wonderful intellect that nature has given us. I use the word nature has given us is compromised by surrendering things to the will of God. You know that we don't have any say. Well, well, it didn't happen. My prayer didn't come through. It must be God's will, and and that relieves you of responsibility. I I don't believe that.
 
 [01:29:44] Art Bell:  
 But you think there is something. In other words, there is some sort of order, and that means there has to be something, right?

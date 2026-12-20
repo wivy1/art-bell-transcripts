@@ -1768,10 +1768,10 @@ Off. All right, Richard. True, even down your prediction, you're incredible. Tha
 Happy New Year, everybody.
 
 [03:09:51] Art Bell:  
-Take care, my friend. And he is now about as you are in the Mountain Time Zones, nine to about seven and one half minutes away from the Millennium as it continues to flash across our continent. Not just America, but Canada and the Americas generally. It is a very exciting time, boy. I'll tell you, just nothing but good news so far. Lots of partying, no lights going out, no crashing, no terrorist actions that I can see. Absolutely nothing. I mean, a really good thing is happening, and let us all cross our fingers and see that it continues to happen. On the international line, you're on the air. Hi, hi, Art. Yes,
+Take care, my friend. And he is now about as you are in the Mountain Time Zones, nine to about seven and one half minutes away from the Millennium as it continues to flash across our continent. Not just America, but Canada and the Americas generally. It is a very exciting time, boy. I'll tell you, just nothing but good news so far. Lots of partying, no lights going out, no crashing, no terrorist actions that I can see. Absolutely nothing. I mean, a really good thing is happening, and let us all cross our fingers and see that it continues to happen. On the international line, you're on the air. Hi.
 
 [03:10:41] Caller 8 (David):  
-My name is David. I'm in Osaka right now, Osaka, Japan. Yes.
+Hi, Art. Yes, my name is David. I'm in Osaka right now, Osaka, Japan. Yes.
 
 [03:10:46] Art Bell:  
 How you doing, David?
@@ -6055,10 +6055,10 @@ Thank you.
 And I hope none of this bad stuff comes up for you. All good. Oh, I'll get right to it. I do believe that in this year there will be a nuclear exchange. Oh. It may only be in one direction, but there will definitely be an aggressive use of a nuclear weapon.
 
 [06:08:12] Art Bell:  
-Yeah, you've got to believe we're getting closer, and it's going to happen eventually. It's
+Yeah, you've got to believe we're getting closer, and it's going to happen eventually.
 
 [06:08:16] Caller 55 (Tony):  
-Frightening, but I I think things are getting out of hand, and I think there's enough time, and it just seems to be running that way. It may not be major, but it'll be enough to really stir things up because it's only happened once before. I
+It's frightening, but I I think things are getting out of hand, and I think there's enough time, and it just seems to be running that way. It may not be major, but it'll be enough to really stir things up because it's only happened once before. I
 
 [06:08:33] Art Bell:  
 Appreciate your call, sir, and that's number seventy-six. And you know, it it I I don't necessarily disagree with this caller. Probably India and Pakistan, possibly North Korea, and possibly something we don't even imagine-one of the suitcase nukes. Who knows? But with a little bit of luck, there'll be a small loss of life if it occurs, and it will remind the world again why you don't use those things. But I have a sneaky feeling the scholar is correct. East of the Rockies, you're on the air. Hi. Hi, Don. Okay, turn your radio off, please.

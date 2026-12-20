@@ -1700,10 +1700,10 @@ I understand.
 So we followed it back, and I was on one side of it. My friend Scott was on the other, and we had- I had stopped against it, pushed me. Well, not pushed, but had backed us up to a wall. My back was facing the wall. My friend Scott was facing me. Then I see my friend Scott's eyes just light up and look behind me, and I'm thinking, "Well, what could possibly be behind me?" There's a wall behind me. Turns out, I had backed up against the elevator doors, and the elevator doors were now opening.
 
 [01:37:40] Art Bell:  
-And oh my God, you were about to walk backwards into the- Oh my. Well,
+And oh my God, you were about to walk backwards into the- Oh my. Well, the elevator was there.
 
 [01:37:44] Caller 11 (Michael Coleman):  
-The elevator was there. It was there previously. It was on a lower floor. Because it had descended down upon us, so now this elevator had. We had had proof that it had actually moved between floors at night by itself.
+It was there previously. It was on a lower floor. Because it had descended down upon us, so now this elevator had. We had had proof that it had actually moved between floors at night by itself.
 
 [01:37:55] Art Bell:  
 Yes.
