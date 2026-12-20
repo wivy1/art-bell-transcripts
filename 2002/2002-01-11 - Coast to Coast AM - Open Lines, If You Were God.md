@@ -2676,7 +2676,13 @@ Speak English.
 It would be on the surface that faces upward or downward. It depends on if it's your uppers or lowers.
 
 [02:13:30] Art Bell:  
-Best yet. All right, I appreciate it, sir. All right, thanks, sir. Take care. Oh my God. So my mark is in your mouth. Thousands of your mouths. My mark is in thousands of your mouths. Every time you chomp down on a quarter pounder or crack a carrot, you're doing it with my initials. That's immortality of a sort. West of the Rockies, you're on the air. Hello.
+That's the best yet. All right, I appreciate it, sir.
+
+[02:13:33] Caller 45:  
+All right, thanks, Art.
+
+[02:13:34] Art Bell:  
+Take care. Oh my God. So my mark is in your mouth. Thousands of your mouths. My mark is in thousands of your mouths. Every time you chomp down on a quarter pounder or crack a carrot, you're doing it with my initials. That's immortality of a sort. West of the Rockies, you're on the air. Hello.
 
 [02:14:11] Caller 46 (Alan):  
 Hey, Art. This is Alan in Riverbank, California, 580 KMJ.

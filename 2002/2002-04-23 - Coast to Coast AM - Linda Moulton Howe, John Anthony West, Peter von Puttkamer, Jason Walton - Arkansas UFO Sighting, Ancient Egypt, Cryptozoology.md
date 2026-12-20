@@ -1738,7 +1738,7 @@ Oh, I've done thousands.
 That's the best yet. All right, I appreciate it, sir.
 
 [02:26:45] Caller 3 (recording):  
-All right, thanks, sir.
+All right, thanks, Art.
 
 [02:26:46] Art Bell (recording):  
 Take care. Oh my God. So my mark is in your mouth. Thousands of your mouths. Every time you chomp down on a quarter pounder, you're doing it with my initials.

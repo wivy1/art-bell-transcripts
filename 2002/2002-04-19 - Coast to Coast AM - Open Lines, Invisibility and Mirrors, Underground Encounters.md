@@ -207,7 +207,7 @@ Oh, I've done thousands.
 Ah. That's the best yet. All right, I appreciate it, sir.
 
 [00:26:43] Caller 4 (recording):  
-All right, thanks, sir.
+All right, thanks, Art.
 
 [00:26:43] Art Bell (recording):  
 Take care. Oh my God. So my mark is in your mouth. Thousands of mouths. Every time you chomp down on a quarter pounder, you're doing it with my initials.
@@ -724,7 +724,13 @@ So there are people walking around with my initials in their in their anatomy an
 Oh, I've done thousands.
 
 [00:53:27] Art Bell (recording):  
-That's the best yet. All right, I appreciate it, sir. All right, thanks, sir. Take care. Oh my God. So my mark is in your mouth. Thousands of mouths. Every time you chomp down on a quarter pounder, you're doing it with my initials.
+That's the best yet. All right, I appreciate it, sir.
+
+[00:53:30] Caller 4 (recording):  
+All right, thanks, Art.
+
+[00:53:31] Art Bell (recording):  
+Take care. Oh my God. So my mark is in your mouth. Thousands of mouths. Every time you chomp down on a quarter pounder, you're doing it with my initials.
 
 [00:54:04] Pete Combs:  
 News. I'm Pete Combs. A warning to America from Attorney General John Ashcroft: Banks from Maine to Virginia could be in danger of being attacked.
