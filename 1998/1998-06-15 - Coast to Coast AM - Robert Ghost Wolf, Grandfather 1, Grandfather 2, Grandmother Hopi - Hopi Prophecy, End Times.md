@@ -623,7 +623,7 @@ To talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial yo
 So, what do you think? We're going to go back to the way it was. I kind of doubt it. My guest is Robert Ghost Wolf. He will remain for the final hour. The preceding program speaks for itself. So, to Robert Ghost Wolf in the Black Hills in a moment. Now, let's go to the Black Hills of South Dakota, and we're going to take calls shortly in just a very few moments. But I would like to simply ask Robert Ghost Wolf. Well, first of all, thank you for bringing the Hopi elders to us, Robert. Number one.
 
 [02:05:55] Robert Ghost Wolf:  
-Welcome.
+You're welcome.
 
 [02:05:56] Art Bell:  
 Number two. I wonder if, as you listened, whether there were any surprise answers for you, and just generally get your reaction to what Grandfather said.

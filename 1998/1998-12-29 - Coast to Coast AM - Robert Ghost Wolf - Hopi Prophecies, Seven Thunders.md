@@ -2109,7 +2109,7 @@ Because I catch a couple of them DXing.
 Yes, we do.
 
 [02:44:38] Caller 23 (France):  
-Oh, okay. So if I just click your site, I just get it?
+Oh, okay. So if I just click your site, I could just get it?
 
 [02:44:42] Art Bell:  
 You can print it out.

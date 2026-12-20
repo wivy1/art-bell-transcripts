@@ -325,7 +325,7 @@ Yes, sir.
 Now, if anything would stop me from having OBEs, assuming I could have them at will, that would do it. You saw your own ghost.
 
 [00:29:44] Caller 3 (Mark):  
-Yes. Well, people who frequently have out-of-body experiences will know that you can sometimes get stuck in your corporeal body or physical body. This frequently happens to me, and this one time, a part of me separated, while my vision remained in my body, my physical body, and I saw this watery-
+Yes. Well, people who frequently have out-of-body experiences will know that you can sometimes get stuck in your corporeal body or physical body. This frequently happens to me, and this one time, a part of me separated, while my vision remained in my body, my physical body, and I saw this watery ghost.
 
 [00:30:08] Art Bell:  
 Oh my! In other words, you saw your spiritual self, in a visual way with the vision from your own body leaving your body.
@@ -2461,7 +2461,7 @@ The first thing that happened was when my little girl who has cerebral palsy, sh
 Right.
 
 [02:41:47] Caller 24 (Jo):  
-Yes, they have the thumb on one side, you know, to lift up the latch on the other side. And after there was just some knocking noise to let me know that there was - it was kind of like a warning that that there was a presence in the room. And then the next thing I know, I'm standing right at this door, it's an inner door, no wind, no scientific reason why this should move, and all of a sudden, just the inner latch is going up and down. So I thought, well, you're supposed to talk to these spirits to see if they might, you know, do something else to communicate with you. But as soon as I did, then it stopped. And there have been oh, like you can hear someone speaking downstairs. Like if you're upstairs, you can hear voices, and you know how you in a different room, you don't really know exactly what they're saying, but you know someone is speaking. You can't really actually hear the words that they're saying.
+Yes, they have the thumb on one side, you know, to lift up the latch on the other side. And after there was just some knocking noise to let me know that there was - it was kind of like a warning that that there was a presence in the room. And then the next thing I know, I'm standing right at this door, it's an inner door, no wind, no scientific reason why this should move, and all of a sudden, just the inner latch is going up and down. So I thought, well, you're supposed to talk to these spirits to see if they might, you know, do something else to communicate with you. But as soon as I did, then it stopped. And there have been oh, like you can hear someone speaking downstairs. Like if you're upstairs, you can hear voices, and you know how you, if it's in a different room, you don't really know exactly what they're saying, but you know someone is speaking. You can't really actually hear the words that they're saying.
 
 [02:42:47] Art Bell:  
 This sounds exactly like a story a man sent me - a really eerie story - not long ago. As a matter of fact, let me tell you that story, and thank you. This man is technically knowledgeable. He's a ham, as I am, and I'm sorry that I didn't save the story. But roughly, here it is. He and his wife slept in one room; his children in another. They were small children, and the children would be awakened in the middle of the night with voices, indistinct, busy voices. You could sort of just barely hear what they were. You know, kind of like you would hear voices carried on the wind from a neighbor's house, something like that. But the voices were so loud in the children's room that it would wake the children up at night. The man finally went into his children's room, and he had to stand on a chair in order to hear the voices. But he heard them not clearly, but with enough volume to be bothered, and he had to be in one particular spot. Now this man monitored these voices for months, and here's the really eerie part: you had to be in one particular place to hear the voices, and the voices would move about an inch or two every day, every day. And he monitored these voices until finally they exited the house spot where you could hear them, and literally moved across his backyard until finally he had to literally stand on the brick, you know, the block wall by the back of his house. He hear the voices, and there they were, chattering away. Months later, they had moved, what, 50 or 60 or 70 feet, and they just kept going. Now you tell me, what he was hearing? He ran through just about everything. Could it be RF from a radio station nearby? No. He ruled that out. What could it possibly be? Some sort of rip, some sort of tear in the continuum. Something from time past. Almost probably that. And as far as he knows, they just kept moving. This little spot where the voices could be heard just kept moving. West of the Rockies, you're on the air. Hi.
@@ -2746,7 +2746,7 @@ Northern California.
 All right.
 
 [03:00:37] Caller 27:  
-I'm an investigator for the county here, and I had to go up to this place 25 miles up this old dirt road.
+I'm an investigator for the county here, and I had to go up to this place about 25 miles up this old dirt road.
 
 [03:00:46] Art Bell:  
 Yes.

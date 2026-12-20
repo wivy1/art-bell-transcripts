@@ -1160,7 +1160,7 @@ No, unquestionably not. No, I think it's going to be. And I'll tell you that I w
 Destabilize culture. Mm-hmm. I do too.
 
 [02:12:14] Barry Taff:  
-People are real content just to move along, live their lives, be happy. You know, have food, have shelter. You know, have friends, have family, experience love and rest and recreation. They don't need their lives disrupted and put into turmoil. And start contemplating other worlds that you have no control over.
+People are real content just to move along, live their lives, be happy. You know, have food, have shelter. You know, have friends, have family, experience love and rest and recreation. They don't need their lives disrupted and put into turmoil. And if you start contemplating other worlds that you have no control over.
 
 [02:12:34] Art Bell:  
 Yeah.
@@ -1358,7 +1358,7 @@ Right, and you can go to your site and go directly to Netbooks, and you can down
 All right, your background has been mainly in paranormal phenomena. What made you begin to examine the whole alien question all of a sudden?
 
 [02:38:20] Barry Taff:  
-Well, for one, probably back to the dawn of human civilization, most cultures have reported phenomena beyond just the paranormal. They've reported odd aerial forms, and these weren't meteorites or comets. These were objects that, for all intents and purposes, resembled modern UFOs. Goes back to prebiblical times, actually. But beyond that, the amount of evidence that's been collected for the last half century and documented in books and periodicals and journals is is is awesome. But even more than that, as I said, many of our cases we've had a plethora of cases that began as poltergeist manifestations and ended up as an abduction or a CE-3, or began as an abduction ended up as a poltergeist case.
+Well, for one reason, probably back to the dawn of human civilization, most cultures have reported phenomena beyond just the paranormal. They've reported odd aerial forms, and these weren't meteorites or comets. These were objects that, for all intents and purposes, resembled modern UFOs. Goes back to prebiblical times, actually. But beyond that, the amount of evidence that's been collected for the last half century and documented in books and periodicals and journals is is is awesome. But even more than that, as I said, many of our cases we've had a plethora of cases that began as poltergeist manifestations and ended up as an abduction or a CE-3, or began as an abduction ended up as a poltergeist case.
 
 [02:39:08] Art Bell:  
 All right. Well, I asked you earlier if you thought in our lifetimes we might break through the barrier of life and death, and you said no. What if I were to ask you, do you think in our lifetimes we will begin to get answers or get answers regarding all of these things that fly in our skies, abduct, make crop circles, whatever it is they're doing?

@@ -2204,7 +2204,7 @@ All I know from what I've heard is that the higher authorities will be in confli
 That doesn't sound so much different than today. Somebody wants to know about free, what we call today, free energy. We talk about it, but we don't really have it. Will there be? I would assume that by the year 4000, fossil fuels will long since be used up.
 
 [02:22:03] Caller 20 (Krista):  
-Oh yeah, there's a totally different system, and I'm not really sure how to describe it in your way. I mean, it's like seeing a great big ball of brightness, and you don't know how to describe it, but a great big ball of brightness. But someone wants to know the details of how bright or how big or how round.
+Oh yeah, there's a totally different system, and I'm not really sure how to describe it in your way. I mean, it's like seeing a great big ball of brightness, and you don't know how else to describe it, but a great big ball of brightness. But someone wants to know the details of how bright or how big or how round.
 
 [02:22:24] Art Bell:  
 What about automobiles? What about transportation?
@@ -2654,7 +2654,7 @@ You got it.
 I really don't know how I can help you though, because
 
 [02:41:23] Caller 26:  
-The way that you can help me is this. Let me explain something to you. In our time, first of all, we have everything is perfectly engineered with regard to genetics. We have occasionally some slip ups where we have some illnesses that we are obligated to fix. Yeah. So we go back into time where these illnesses were prevalent, and we're able to talk to the genetic engineers that are. I mean, obviously they don't know that we're time travelers unless the person. He did on your show. I mean, we can't make predictions. I mean, if I were to tell you what the stock market could do or what was going to do in the next three months, people would be could be jumping out of windows. Now, I'm not going to be… We can't discuss future things.
+The way that you can help me is this. Let me explain something to you. In our time, first of all, we have everything is perfectly engineered with regard to genetics. We have occasionally some slip ups where we have some illnesses that we are obligated to fix. Yeah. So we go back into time where these illnesses were prevalent, and we're able to talk to the genetic engineers that are. I mean, obviously they don't know that we're time travelers unless the person does what he did on your show. I mean, we can't make predictions. I mean, if I were to tell you what the stock market could do or what was going to do in the next three months, people would be could be jumping out of windows. Now, I'm not going to be… We can't discuss future things.
 
 [02:42:20] Art Bell:  
 Now, even that, even what you just said.
