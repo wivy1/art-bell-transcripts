@@ -659,7 +659,13 @@ And how many groups of diggers were there?
 That's what they didn't tell us. But from radio conversations I heard later, there were at least six groups of six groupers, or six groups of six diggers.
 
 [00:32:56] Art Bell:  
-No kidding. Yeah, and they all. you doing this? How long ago?
+No kidding. Yeah.
+
+[00:32:57] Caller 5:  
+And they were all...
+
+[00:33:00] Art Bell:  
+When were you doing this? How long ago?
 
 [00:33:02] Caller 5:  
 Oh, this was last week.
@@ -1516,11 +1522,14 @@ Yeah, well, no. I just want to know where all, and so does everybody else, where
 [01:10:49] Unknown Speaker 5 (recording):  
 I have no idea, sir.
 
+[01:10:51] Caller 9 (recording):  
+Well, get on TV news people and tell them they're supposed to know. But try and get into a news station. You can't do it. You can't do it.
+
 [01:11:06] Art Bell:  
-Well... doesn't that make you just want to rush right down and apply for a job as a 911 operator?
+Doesn't that make you just want to rush right down and apply for a job as a 911 operator?
 
 [01:11:11] Leland Gregory:  
-It does, doesn't it? Because you know they treat them so well. Every one one center I've seen is usually in the basement,
+It does, doesn't it? Because you know they treat them so well. Every 911 center I've seen is usually in the basement,
 
 [01:11:17] Art Bell:  
 Yeah,
@@ -3125,7 +3134,7 @@ A a turd, a piece of a big ass human turd in the back seat of my car.
 Ma'am, I assure you, our guys did not take a dump in your car. If you want to bring that car back, and we'll take a look at it.
 
 [02:07:13] Caller 22 (recording):  
-You oh you want to take a look at it? My car is hot. It's that big ass turd in the back seat.
+Oh, you want to take a look at it? My car is fine. It's that big ass turd in the back seat.
 
 [02:07:18] Unknown Speaker 24 (recording):  
 Okay, what would you like me to do?
@@ -3137,7 +3146,7 @@ I said okay. How about I go to your house and pitch a loaf on your couch? How ab
 Ma'am, what would you like me to do to fix the situation?
 
 [02:07:27] Caller 22 (recording):  
-I want somebody to come over here, get this my backseat.
+I want somebody to come over here, get this turd out my back seat.
 
 [02:07:31] Unknown Speaker 24 (recording):  
 That's not going to happen.

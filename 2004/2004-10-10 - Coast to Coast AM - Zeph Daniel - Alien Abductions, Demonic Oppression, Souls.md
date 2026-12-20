@@ -2011,13 +2011,16 @@ Of course, Yahweh.
 That you're pronouncing it incorrectly.
 
 [02:39:36] Zeph Daniel:  
-No, I'm not
+No, I'm not, actually.
 
-[02:39:37] Caller 15:  
-Actually. Jehovah. Jehovah.
+[02:39:38] Caller 15:  
+Jehovah.
+
+[02:39:39] Zeph Daniel:  
+Jehovah.
 
 [02:39:40] Art Bell:  
-All right, come on, tomato.
+All right, come on. Tomato, tomato.
 
 [02:39:42] Caller 15:  
 No, no, no, no. There is a fine line. Jehovah is God's true name.

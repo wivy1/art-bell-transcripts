@@ -783,7 +783,7 @@ Well, I was working in areas that bridged mind-body medicine, which is sort of m
 So in a way, then you were already slipping out of the mainstream a little bit anyway.
 
 [00:49:15] Gary E. Schwartz:  
-Absolutely. In fact, when we had created this human energy systems laboratory, it was really going from my background, actually in electrical engineering, and taking it into the in contemporary science. In fact, we always talk about that. I do work on using mainstream methods to address frontier questions, but addressing the question of life after life, of course, was way off the mark from where I had been before.
+Absolutely. In fact, when we had created this human energy systems laboratory, it was really going from my background, actually in electrical engineering, and taking it into contemporary science. In fact, we always talk about that. I do work on using mainstream methods to address frontier questions, but addressing the question of life after life, of course, was way off the mark from where I had been before.
 
 [00:49:41] Art Bell:  
 Way way off. It is, however, the in my opinion, the biggest question that all of us have. Period. I mean, that's it. It's the big one. What could be bigger than that? I mean, even aliens.
@@ -975,7 +975,7 @@ Right.
 And it's pretty interesting stuff. And then every now and then, of course, I do a ghost show, and when I do, you know, I do a serious program, and the lines never, ever stop ringing. I mean, the number of people- it would be interesting to do a survey of some sort, maybe some national survey of how many people have had encounters with ghosts, people who have passed on, and the numbers, Doctor, are huge, absolutely huge. I bet they've never done a study like this.
 
 [00:59:32] Gary E. Schwartz:  
-No, in fact, you know it would be wonderful to do, and I'm going to suggest this on the air.
+No, in fact, you know what would be wonderful to do? And I'm going to suggest this on the air.
 
 [00:59:36] Art Bell:  
 What?
@@ -996,7 +996,7 @@ You would get a disproportionate response from my audience.
 Oh, absolutely.
 
 [01:00:00] Art Bell:  
-I mean, in my mind, you've got a commission like a Roper survey or something like that, and do it of the- ultimately you want to get-
+I mean, in my mind, you've got to commission like a Roper survey or something like that, and do it of the- ultimately you want to get-
 
 [01:00:07] Gary E. Schwartz:  
 Ultimately you want to get a random sample.
@@ -1008,7 +1008,7 @@ That's right. Absolutely. But I mean, even with my program, you know, we get tel
 Wow.
 
 [01:00:25] Art Bell:  
-So, a lot of American people across the world, of course, have had these encounters. I don't know what you want to call them: messages, encounters, whatever they are. It's so common. I really would love to see a survey.
+So, a lot of American people, people across the world, of course, have had these encounters. I don't know what you want to call them: messages, encounters, whatever they are. It's so common. I really would love to see a survey.
 
 [01:00:41] Gary E. Schwartz:  
 Well, I think someday it's going to have to happen. Maybe sooner rather than later. You see what's interesting is that the research that I report in this new book, The Afterlife Experiments, this research is so definitive that it now requires us to be open to the idea that observations like ghosts and so on are probably not all just hallucinations or people's misperceptions.
@@ -1055,7 +1055,7 @@ What you're doing to me is you're sending back to me a response of what I sent t
 Correct.
 
 [01:09:12] Gary E. Schwartz:  
-So what I'm actually doing is responding to a history of myself as perceived and revised by you. And the way that the way to simply say this is that what goes around and stays around evolves around. What goes around and stays around evolves around because each time it goes through the loop, it picks up new information. And what's interesting about this analysis, by the way, is that what this says is that anything that is a system, is constantly storing information and energy. And what we call intention or consciousness is involves this memory process, and I call that systemic memory, meaning it's memory in the system. Now, once you understand that basic concept, by the way, that's how neuroscientists explained how neurons learn. You've heard of what's called a neural network.
+So what I'm actually doing is responding to a history of myself as perceived and revised by you. And the way that the way to simply say this is that what goes around and stays around evolves around. What goes around and stays around evolves around because each time it goes through the loop, it picks up new information. And what's interesting about this analysis, by the way, is that what this says is that anything that is a system, is constantly storing information and energy. And what we call intention or consciousness involves this memory process, and I call that systemic memory, meaning it's memory in the system. Now, once you understand that basic concept, by the way, that's how neuroscientists explained how neurons learn. You've heard of what's called a neural network.
 
 [01:10:13] Art Bell:  
 Yes, of course.
@@ -1091,7 +1091,7 @@ Okay. Well, the best way to explain this is to pick like a prototypic experiment
 Of course.
 
 [01:12:37] Gary E. Schwartz:  
-Want to rule out fraud?
+You want to rule out fraud.
 
 [01:12:38] Art Bell:  
 Right.
@@ -1537,11 +1537,8 @@ Yeah, but not under these kind of controlled-
 [01:36:57] Gary E. Schwartz:  
 Even under these kind of controlled conditions in our laboratory, they can do this. Okay. Let me tell you the surprise. For this particular sitter, he gets good 70, 80 percent accurate. Okay. I bring the sitter back to the sequestered area, right, where they're hidden, and now I bring in sitter number four. And John says, he says, I keep hearing the song "On the Good Ship Lollipop".
 
-[01:37:22] Art Bell:  
-Huh.
-
 [01:37:22] Gary E. Schwartz:  
-And then he says, I'm hearing Sabrina, Sabrina, the Teenage Witch. And then he says to me, Gary, he said, "Did you bring a sitter in?" And I said, "Yes." Remember, he couldn't tell.
+And then he goes, "Hmm." And then he says, I'm hearing Sabrina, Sabrina, the Teenage Witch. And then he says to me, Gary, he said, "Did you bring a sitter in?" And I said, "Yes." Remember, he couldn't tell.
 
 [01:37:35] Art Bell:  
 Right.
@@ -1753,7 +1750,7 @@ I did not anticipate that Laurie would get not just a piece of information, but 
 Would you care to say how specific?
 
 [01:51:35] Gary E. Schwartz:  
-Sure. Let me give an example. She received information about this- the deceased best friend of the sitter, where she was shown supposedly by the deceased that on the way home from in Europe she didn't know where in Europe from some major city going to the country that on the way to his country house there was this church, an old monastery-like church, on the right-hand side of the road along a river. Now George did not know that there was any church or old monastery along the right-hand side of the road. So what he did was he called the parents of this man who died. They lived in Germany, and asked the parents, was there such a church? And it turned out that not only was there such, and is there such an old monastery? But two weeks before the experiment, they had held a memorial service in that church for their deceased son. You want to hear another specific one?
+Sure. Let me give you an example. She received information about this- the deceased best friend of the sitter, where she was shown supposedly by the deceased that on the way home from in Europe she didn't know where in Europe from some major city going to the country that on the way to his country house there was this church, an old monastery-like church, on the right-hand side of the road along a river. Now George did not know that there was any church or old monastery along the right-hand side of the road. So what he did was he called the parents of this man who died. They lived in Germany, and asked the parents, was there such a church? And it turned out that not only was there such, and is there such an old monastery? But two weeks before the experiment, they had held a memorial service in that church for their deceased son. You want to hear another specific one?
 
 [01:52:47] Art Bell:  
 Sure.
@@ -2055,7 +2052,7 @@ Now, when that happened, various people called me the next day, were infuriated 
 Now you're probably a public person too, just the way they are. So-
 
 [02:14:12] Gary E. Schwartz:  
-Exactly. Now listen to this. Two weeks ago, on Saturday night, on Larry King, there he had on Dr. Phil, who is a person who apparently is on Oprah every Tuesday, and they were talking about after the afterlife. And Dr. Phil made a comment, essentially saying that he believed in the afterlife, but there was no scientific evidence addressing the question, and not that even that it was unclear where the science could be done. And Larry King agreed. Okay. Now the interesting thing was, however, Larry King had been sent a copy of the Afterlife Experiments book by the publisher, Pocket Books, which is a division of Simon & Schuster, asking him, inviting him to have a discussion on this latest science on his television program. Yet he had declined to have the science discussed on his show.
+Exactly. Now listen to this. Two weeks ago, on Saturday night, on Larry King, there he had on Dr. Phil, who is a person who apparently is on Oprah every Tuesday, and they were talking about after the afterlife. And Dr. Phil made a comment, essentially saying that he believed in the afterlife, but there was no scientific evidence addressing the question, and not that even that it was unclear whether science could be done. And Larry King agreed. Okay. Now the interesting thing was, however, Larry King had been sent a copy of the Afterlife Experiments book by the publisher, Pocket Books, which is a division of Simon & Schuster, asking him, inviting him to have a discussion on this latest science on his television program. Yet he had declined to have the science discussed on his show.
 
 [02:15:09] Art Bell:  
 Why?
@@ -2181,7 +2178,7 @@ Of course, but you see, what we have to do is once we entertain this hypothesis 
 Actually, you know, now this is kind of interesting, Doctor. But the truth of the matter is, after the Wright brothers flew, a majority of the nation still refused to believe they had done it. Now that's the truth, despite the evidence, and there was tons of evidence. People didn't believe it.
 
 [02:22:30] Gary E. Schwartz:  
-Right. And I think that's exactly what's happening in states with this research with mediumship. Even though people like John Edward do this thing on television all the time, now of course what people think is that he must be cheating. By the way, John Edward came to the University of Arizona a few weeks ago, and we did a controlled experiment. And partly it was for my it was my own personal you know suggestion to John. It was partly his own conviction that we wanted to I wanted to actually see whether or not what he does on television the whole group of process could be brought into the laboratory. And we did an experiment with almost 300 people under blind conditions with curtains and complete secrecy and the whole nine yards. And much my absolute amazement, everything that you see John do on television, we were able to replicate under the controlled conditions.
+Right. And I think that's exactly what's happening in spades, this research with mediumship. Even though people like John Edward do this thing on television all the time, now of course what people think is that he must be cheating. By the way, John Edward came to the University of Arizona a few weeks ago, and we did a controlled experiment. And partly it was for my it was my own personal you know suggestion to John. It was partly his own conviction that we wanted to I wanted to actually see whether or not what he does on television the whole group of process could be brought into the laboratory. And we did an experiment with almost 300 people under blind conditions with curtains and complete secrecy and the whole nine yards. And much my absolute amazement, everything that you see John do on television, we were able to replicate under the controlled conditions.
 
 [02:23:22] Art Bell:  
 You know, I made a sort of a weak attempt to contact John Edward, thinking I would like to interview him. I did that, oh, I don't know, about a year ago or so, and didn't really follow up. But if you have an avenue to John Edward,

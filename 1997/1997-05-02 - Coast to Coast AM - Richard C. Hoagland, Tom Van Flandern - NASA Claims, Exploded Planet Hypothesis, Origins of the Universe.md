@@ -1102,10 +1102,7 @@ All right. One of the questions that I asked the two NASA gentlemen last night w
 I would like to to say first an answer to that that Jupiter makes its own problems in this regard. It's like a giant vacuum cleaner out there. Jupiter's gravity gravity is so intense that it grabs everything. If if Shoemaker Levy Nine had come by Earth at the same distance, that's approximately the same distance as Hale-Bopp. Now we'd hardly have
 
 [01:41:20] Art Bell:  
-Noticed. However, it is possible that something could could could be on a trajectory that would
-
-[01:41:26] Art Bell:  
-Hit Earth.
+Noticed. However, it is possible that something could be on a trajectory that would hit Earth.
 
 [01:41:27] Tom Van Flandern:  
 Not only possible, but it happened in
@@ -1444,10 +1441,7 @@ As it flies over during the course of the two-year mission, it will probably hav
 It uses up so much memory. It can't be stored on the tape recorder for a whole strip. You can only take a 25 kilometer strip of data on a whole flight from pole to pole. So they have to, they have to select which 25 kilometers on that particular pass is going to be remembered and sent back to Earth, and all the rest is thrown away.
 
 [02:01:12] Art Bell:  
-I've got
-
-[02:01:13] Art Bell:  
-You.
+I've got you.
 
 [02:01:13] Richard C. Hoagland:  
 It reminds me of that joke about light bulbs in Marin, California. How many psychiatrists does it take to change a light bulb in Marin? Only one, but the light bulb really has to want to change. In other words, NASA really has to want to take a picture of Cydonia to get it, and from everything that McDaniel and Tom and I and all the other people on these disparate teams can find out, they don't really want to take these pictures.
@@ -1768,10 +1762,7 @@ Sure.
 But the first thing I would do would be to track down this tape from Houston, and this individual should try to do that. And if they have trouble, they should you know email us or fax us, and we'll put our you know sources on it, and we'll get a copy. But we've got to have a But
 
 [02:22:30] Art Bell:  
-I can well imagine, Richard, that if the the behavior of these objects that you're talking about in the video you have was observed by people, the conversation probably would go about
-
-[02:22:45] Art Bell:  
-Like this, wouldn't it?
+I can well imagine, Richard, that if the the behavior of these objects that you're talking about in the video you have was observed by people, the conversation probably would go about like this, wouldn't it?
 
 [02:22:45] Richard C. Hoagland:  
 Well, then of course it is. It's obvious from that. Let's just take the dialogue at face value.
@@ -1852,10 +1843,7 @@ The premise is Dan Goldin has said that yes, we're going to try to image Cydonia
 Yes.
 
 [02:25:34] Art Bell:  
-And that should be the argument. Yes. And Richard said that doesn't matter. And I
-
-[02:25:44] Art Bell:  
-I said, Doctor, does it matter?
+And that should be the argument. Yes. And Richard said that doesn't matter. And I said, Doctor, does it matter?
 
 [02:25:44] Tom Van Flandern:  
 Yes, I would. I'd say it matters. I mean, we really ought to be doing these things because they they there is real merit in the science to be achieved here, and because we're a curious species, we really want to know.
@@ -2411,10 +2399,7 @@ Yes.
 I have your book, Monuments of Mars, in front of me. Between pages 198 and 199, there's some fascinating pictures. I'm going to read you just two sentences and ask you a question that's on the bottom of the famous picture, frame 35A74. It has to do with the cliff, the cliff next to the crater, and the crater also has a five-sided tetrahedron, a five-sided pyramid on the rim of the crater. Let me just
 
 [02:59:55] Richard C. Hoagland:  
-Three-sided
-
-[02:59:56] Richard C. Hoagland:  
-Actually, but go ahead.
+Three-sided, actually, but go ahead.
 
 [02:59:57] Caller 9 (Bill):  
 Okay. Frame 35A74, enlargement of of the cliff on ejecta blanket of ancient Martian impact crater, lack of damage or blast shadow around the cliff, despite major impact event at close range, suggests cliff is of later origin than crater. Now, my point is regarding the five-sided image on you know mass on the on the crater itself and the cliff. I think a chipmunk with it with an intelligence with an IQ of about zero point five looking at that, if he were a chipmunk scientist, would say that I don't think could be caused by natural natural origin, natural effects. It had to be maybe maybe artificially produced, man-made, or in other words, by an intelligence. 

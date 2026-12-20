@@ -149,7 +149,7 @@ Nine years old.
 And it just made sense.
 
 [00:10:42] Art Bell:  
-Do you remember any effects in your brain even before that? And I guess to you, it wouldn't be unusual. It wouldn't be abnormally normal for you. It would appear to be the absolute norm until somebody else, like a teacher, said, "Oh my God!"
+Do you remember any effects in your brain even before that? And I guess to you, it wouldn't be unusual. It wouldn't be abnormal. For you, it would appear to be the absolute norm until somebody else, like a teacher, said, "Oh my God!"
 
 [00:11:02] Scott Flansburg:  
 Exactly right. I really thought that all adults and teachers could do this stuff, and I was just way ahead of the kids in my class.

@@ -821,10 +821,10 @@ That's discontinued now, and I can't get another one, and mine's about shot.
 Good. I at least I think good. Now, Brendan, being honest, Barb with her older recorder, is she getting any greater percentage or number of EVPs than the rest of you using a more modern digital?
 
 [00:53:44] Brendan Cook:  
-No.
+No. No, I don't think she is.
 
-[00:53:45] Art Bell:  
-No. Well then, Barbara, my dear, let me teach you a little about signal to noise.
+[00:53:47] Art Bell:  
+Well then, Barbara, my dear, let me teach you a little about signal to noise.
 
 [00:53:51] Barbara McBeath:  
 Okay. Thank you, Art. Thank you very much.
@@ -986,7 +986,7 @@ Have you come to any larger conclusions about all of this? Whether there really 
 I do. You know, I do think that there is something else. I mean, there is another level, and you know whether that's heaven or hell. I mean, who's to really say? But you know, I have realized that there has been locations that we've gone and we've recorded a person's voice. You know, three, four different nights, and then all of a sudden they just don't come back anymore. We never hear from them again.
 
 [01:01:11] Art Bell:  
-And you conclude what about?
+And you conclude what about that?
 
 [01:01:13] Brendan Cook:  
 And it's almost like that by us being there, it's helped them resolve the issue of you know. I mean, it sounds cliched, but maybe it's you know helped them realize that they're dead. They don't belong here anymore.

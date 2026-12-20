@@ -584,13 +584,13 @@ The future won't last; it'll soon be your tomorrows. Ain't that the truth? Good 
 Yeah, that is the most important question, isn't it?
 
 [01:06:57] Art Bell:  
-Do you Do you remember the movie *Independence Day*?
+Do you remember the movie *Independence Day*?
 
 [01:06:59] Craig Winn:  
-Oh, sure. Well,
+Oh, sure. I loved it.
 
 [01:07:00] Art Bell:  
-The really great thing, especially the first half of that movie, was you know the aliens in that movie they really didn't they didn't want to bargain with us. They didn't want to change our national policy. They didn't. The only thing they wanted was us dead.
+Well, the really great thing, especially the first half of that movie, was you know the aliens in that movie they really didn't they didn't want to bargain with us. They didn't want to change our national policy. They didn't. The only thing they wanted was us dead.
 
 [01:07:15] Craig Winn:  
 Yes.

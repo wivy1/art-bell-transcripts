@@ -41,10 +41,7 @@ Yeah.
 Okay, well that that would that would account for some then of your favored bias toward the police. That's good. We
 
 [00:04:36] Beverly Jaegers:  
-Consider it public
-
-[00:04:39] Beverly Jaegers:  
-Service.
+Consider it public service.
 
 [00:04:41] Art Bell:  
 Public service. Well, all right then. How do you survive? I mean, if you are doing this full time, for example, for the police, how do you eat? What brings in the bread?
@@ -71,10 +68,7 @@ Oh, really?
 You mean we don't want to tell anybody how old I am, and they think that that oh heavens! I mean, this person couldn't know anything-they're over thirty.
 
 [00:05:38] Art Bell:  
-Oh, come on
-
-[00:05:40] Art Bell:  
-Now. So you're eighty.
+Oh, come on now. So you're eighty.
 
 [00:05:44] Beverly Jaegers:  
 Eighty.
@@ -97,10 +91,7 @@ Either that, or they don't tell the right age.
 Isn't that you were? I was conditioned by the '60s. Don't talk to anybody over thirty. Yeah,
 
 [00:06:11] Art Bell:  
-I remember
-
-[00:06:13] Art Bell:  
-That.
+I remember that.
 
 [00:06:14] Beverly Jaegers:  
 I'm sorry, Art. I have a sense of humor.
@@ -313,10 +304,7 @@ Ah yes, yes, we have. We've been involved in it with several groups of scientist
 Really.
 
 [00:15:20] Beverly Jaegers:  
-Yes. The squad doesn't do just crime. We have to have other things to balance. So we do some of that kind of stuff, and for relaxation, I do Wall
-
-[00:15:33] Beverly Jaegers:  
-Street.
+Yes. The squad doesn't do just crime. We have to have other things to balance. So we do some of that kind of stuff, and for relaxation, I do Wall Street.
 
 [00:15:35] Art Bell:  
 So. For relaxation, you do Wall Street.
@@ -364,10 +352,7 @@ Right. Once again, here's Beverly Jaegers. Beverly, welcome back.
 Well, thank you.
 
 [00:17:29] Art Bell:  
-All right. You predicted the shuttle disaster, didn't
-
-[00:17:35] Art Bell:  
-You?
+All right. You predicted the shuttle disaster, didn't you?
 
 [00:17:35] Beverly Jaegers:  
 Yes.
@@ -556,10 +541,7 @@ I know John well and Brad.
 Yes. Oh yes.
 
 [00:26:13] Beverly Jaegers:  
-And also the gathering of eagles that you
-
-[00:26:17] Beverly Jaegers:  
-Had.
+And also the gathering of eagles that you had.
 
 [00:26:19] Art Bell:  
 Yes.
@@ -835,10 +817,7 @@ Yes, sir.
 Officially. Wow, isn't that something? I take it that a lot of the specific cases that you've worked on, you can't talk about, or can you talk in general about them?
 
 [00:43:38] Beverly Jaegers:  
-Oh, I can talk in specific about some of them. Would you like to hear a serial killer case? We've handled several, but this one was most interesting and involved the whole squad. Eventually, a young girl was kidnapped from an neighboring community in Illinois, and chief of police telephoned me the very next day and said that she hadn't gotten home the night before from a school play, and that they were quite worried about what might have happened to her. So I told him what I would need, and he sent a detective over with a picture of the girl and her jacket that she hadn't worn that night-it was kind of warm-and from that I could tell that she had been kidnapped, raped, murdered, and the body was discarded like an old glove. And so they didn't want to hear that, and of course neither did I. But that was the fact. So the question was then, where is
-
-[00:44:36] Beverly Jaegers:  
-She?
+Oh, I can talk in specific about some of them. Would you like to hear a serial killer case? We've handled several, but this one was most interesting and involved the whole squad. Eventually, a young girl was kidnapped from an neighboring community in Illinois, and chief of police telephoned me the very next day and said that she hadn't gotten home the night before from a school play, and that they were quite worried about what might have happened to her. So I told him what I would need, and he sent a detective over with a picture of the girl and her jacket that she hadn't worn that night-it was kind of warm-and from that I could tell that she had been kidnapped, raped, murdered, and the body was discarded like an old glove. And so they didn't want to hear that, and of course neither did I. But that was the fact. So the question was then, where is she?
 
 [00:44:36] Art Bell:  
 Yeah, sure.
@@ -1045,10 +1024,10 @@ Ah, since, since, with the ability, the abilities that every human has, if they 
 We are creatures of total free will. Ask Fred Cole, the NASA engineer who tried to get the O-ring fixed before that happened. No, I I believe that many times we're given a warning so that we can do something about it. There are certain things we can't do anything about.
 
 [01:00:34] Art Bell:  
-What's the difference? I mean, why are there some things that I'm asking you? I understand about the nature of time. Why are there some things that are inevitable you can't do anything about, and other things that you can't. Why?
+What's the difference? I mean, why are there some things that I'm asking you? I understand about the nature of time. Why are there some things that are inevitable you can't do anything about, and other things that you can? Why?
 
 [01:00:46] Beverly Jaegers:  
-This is one of the questions that we don't completely and fully understand. I will tell you a very short one about my own family. We had six kids, I told you, and one day I saw our youngest child being hit by a car. And then you're left with a question: Should we talk to the child? Should we tell him what what should be done? Well, what can you tell a six-year-old child other than look both ways? What we ended up with doing was to asking God that this not happen as things, and that's all that could be done.
+This is one of the questions that we don't completely and fully understand. I will tell you a very short one about my own family. We had six kids, I told you, and one day I saw our youngest child being hit by a car. And then you're left with a question: Should we talk to the child? Should we tell him what what should be done? Well, what can you tell a six-year-old child other than look both ways? What we ended up with doing was asking God that this not happen as seen, and that's all that could be done.
 
 [01:01:29] Art Bell:  
 And what happened
@@ -1060,13 +1039,10 @@ When it did occur?
 It did occur.
 
 [01:01:35] Beverly Jaegers:  
-My has actually was my mother that was the person who she was driving past the kindergarten when the kids were getting out of school, and my youngest saw the car, and of course it's grandma, grandma into the street, and my mother said to the day she died that she doesn't know how the oncoming car missed that child. I can only credit the fact that we asked that it not be
-
-[01:02:04] Beverly Jaegers:  
-A scene.
+Actually, it was my mother that was the person who she was driving past the kindergarten when the kids were getting out of school, and my youngest saw the car, and of course it's grandma, grandma into the street, and my mother said to the day she died that she doesn't know how the oncoming car missed that child. I can only credit the fact that we asked that it not be as seen.
 
 [01:02:04] Art Bell:  
-Not be a scene, but still, I'm hearing a click on the phone somehow.
+Not be as seen, but still, I'm hearing a click on the phone somehow.
 
 [01:02:10] Beverly Jaegers:  
 Really?
@@ -1351,10 +1327,7 @@ All right, we're going back now to Beverly Jaegers. In a moment, we're going to 
 Well, you ask wonderful questions, hon.
 
 [01:19:56] Beverly Jaegers:  
-But I'll be happy to answer those from the audience as
-
-[01:19:59] Beverly Jaegers:  
-Well.
+But I'll be happy to answer those from the audience as well.
 
 [01:19:59] Art Bell:  
 All right. Well, then I've got one more for you here. This comes from Vancouver, British Columbia. It says, "Hello, Beverly. I'm listening to you on Art Bell right now in Vancouver, BC, and I'm wondering if you've heard the 27 Eastside Vancouver women." all prostitutes, all addicted to drugs, have disappeared without a trace. Occurred between 1995 and January of 1999. There have been no clues since January of 99. None have disappeared, but a friend of his, and he names her. I won't give the name on the air, is among the missing. Do you have you heard of this?
@@ -1405,37 +1378,31 @@ Oh, golly, I've written 22.
 You have,
 
 [01:21:51] Beverly Jaegers:  
-Yes, over the years. The next one coming out is " You're Gonna Faint." It's called "The Write Stuff," and it's based on our lives as antique viewers. It's about antique fountain pens, inkwells, and things like that. That'll be out in
-
-[01:22:06] Beverly Jaegers:  
-June.
+Yes, over the years. The next one coming out is, you're gonna faint, it's called "The Write Stuff," and it's based on our lives as antique viewers. It's about antique fountain pens, inkwells, and things like that. That'll be out in June.
 
 [01:22:06] Art Bell:  
 You're kidding?
 
 [01:22:07] Beverly Jaegers:  
-No, sir. I told you I work right for
-
-[01:22:09] Beverly Jaegers:  
-A living.
+No, sir. I told you I work- write for a living.
 
 [01:22:10] Art Bell:  
-All right. What What have you written that you would recommend to my listeners as the best book on the kind of topic we're talking about tonight?
+All right. What have you written that you would recommend to my listeners as the best book on the kind of topic we're talking about tonight?
 
 [01:22:21] Beverly Jaegers:  
-Well, The Psychic Paradigm is a primer. It's a good place to start. It's a good place to start looking at that as a 10. All
+Well, The Psychic Paradigm is a primer. It's a good place to start. It's a good place to start looking at that other ten percent.
 
 [01:22:31] Art Bell:  
-Right.
+All right.
 
 [01:22:31] Beverly Jaegers:  
-Touch.
+Psychometry: The Science of Touch.
 
 [01:22:32] Beverly Jaegers:  
-This goes into hard targets. We like hard targets. That's something to hold on to. The socks from the dead girl. The rock. The baggy full of mud from Cahokia Mounds. Dinosaur bones. When that's what's wanted. Sample from a dig, someplace in the world, when they want to know something about archaeology. Those are what we call hard targets. All
+This goes into hard targets. We like hard targets. That's something to hold on to. The socks from the dead girl. The rock. The baggy full of mud from Cahokia Mounds. Dinosaur bones. When that's what's wanted. Sample from a dig, someplace in the world, when they want to know something about archaeology. Those are what we call hard targets.
 
 [01:22:57] Art Bell:  
-Right. Let me ask you about a hard target. Dinosaurs.
+All right. Let me ask you about a hard target. Dinosaurs.
 
 [01:23:02] Beverly Jaegers:  
 Mm hmm.
@@ -1468,10 +1435,7 @@ When we heard when Harold Sherman let us know that he had done a Mars scan befor
 Well, a lot of people would sure like to know what's happening to our Mars probes and the Russians' Mars probes. There's something about Mars that just is not friendly to probes.
 
 [01:24:33] Beverly Jaegers:  
-Amazingly so, isn't
-
-[01:24:34] Beverly Jaegers:  
-It?
+Amazingly so, isn't it?
 
 [01:24:34] Art Bell:  
 Oh yeah, they they just blow up. They twit. They they go tumbling when they ought not. They crash into the atmosphere. They do everything but go where they're supposed to go.
@@ -1582,10 +1546,7 @@ Right?
 I said it was gray and it was strange looking, and I told him where it was. Well, it turned out that that was her gallbladder, but I've never seen a gallbladder.
 
 [01:28:22] Art Bell:  
-Got
-
-[01:28:24] Art Bell:  
-You.
+Got you.
 
 [01:28:25] Beverly Jaegers:  
 Well, they had to take it out, obviously.
@@ -1885,10 +1846,7 @@ I do want to I want to make sure. Look, people are listening tonight. They're go
 Oh, you know, I suppose you have a point. I mean, really, if if I had known and been experienced with what came washing over me, you're right. I'd have gone out and moved my car, and it wouldn't have been hit. I never thought about that, actually.
 
 [01:43:57] Beverly Jaegers:  
-Well, that's that's what happens to most people, and then they start after they've had a couple like that. They start looking for it to happen, and then of course it does because they just opened a door. You
-
-[01:44:10] Beverly Jaegers:  
-Understand that?
+Well, that's that's what happens to most people, and then they start after they've had a couple like that. They start looking for it to happen, and then of course it does because they just opened a door. You understand that?
 
 [01:44:11] Art Bell:  
 Yes, vividly. I understand that.
@@ -1990,10 +1948,7 @@ Yeah, we don't have a telephone service.
 Probably just as well.
 
 [01:48:22] Beverly Jaegers:  
-Yeah, actually, right. All
-
-[01:48:27] Beverly Jaegers:  
-Right,
+Yeah, actually, right. All right,
 
 [01:48:27] Art Bell:  
 Wildcard Line, you're on the air with Beverly Jaegers. Good morning. Now you are. Hello there.
@@ -2226,10 +2181,7 @@ Carry them, and a couple of them are are very hard to get right now because they
 Yes.
 
 [01:57:05] Beverly Jaegers:  
-And one of those is called Ghost Hunting Professional Haunted House Investigation. And Art, if you want to do a show sometime on that subject, I think we have some really unusual
-
-[01:57:18] Beverly Jaegers:  
-Stories to tell.
+And one of those is called Ghost Hunting Professional Haunted House Investigation. And Art, if you want to do a show sometime on that subject, I think we have some really unusual stories to tell.
 
 [01:57:18] Art Bell:  
 Yes, I do. Oh, you bet I do, Beverly. Thank you. And good night.
@@ -2343,10 +2295,7 @@ Twenty miles.
 But the thing you have to remember is that the Clintons' new home is probably maybe ten miles east. Ten miles east. Right, Pound Ridge. Well, I say, I say, in terms of east northeast, they're about ten to fifteen miles away from it. They're inland from the Hudson River, where this nuclear plant is located.
 
 [02:06:22] Art Bell:  
-I was very close to Three Mile Island when it occurred, and I remember the BS they put out in the media to us, even locally, in the beginning. I mean, what a bunch
-
-[02:06:33] Art Bell:  
-Of BS!
+I was very close to Three Mile Island when it occurred, and I remember the BS they put out in the media to us, even locally, in the beginning. I mean, what a bunch of BS!
 
 [02:06:34] Caller 10 (John):  
 So the mayor of the local city wasn't informed until three hours, and no one knew about this until about twelve hours later. Typical.
@@ -2472,10 +2421,7 @@ And so is Harry. I just would like to see Harry get you know, a little bit.
 I'd love to have Harry on anytime. Yeah. You know, I really, really, really like Harry. Hey, you're right, but listen, I think you're right. What are the honest prospects for the possibilities that we have in front of us right now? You and I both know it's going to be Gore or Bradley, all right. And it's going to be Bush or McCain.
 
 [02:10:45] Caller 12:  
-Oh, I realize that. Like I said, anybody but Gore. Have you ever tried to get Mary Summer Rain on
-
-[02:10:53] Caller 12:  
-Your show?
+Oh, I realize that. Like I said, anybody but Gore. Have you ever tried to get Mary Summer Rain on your show?
 
 [02:10:54] Art Bell:  
 Yeah, that's an interesting question. It seems like I had her scheduled or talked to her or something. I don't think I've ever had her on, but I've had information about her. I wouldn't mind having her on.
@@ -2550,13 +2496,7 @@ Yeah, he does sound interesting.
 Yeah, he's he's not your average run-of-the-mill musician.
 
 [02:12:24] Art Bell:  
-Okay, I've had
-
-[02:12:26] Art Bell:  
-Several on. I wouldn't mind
-
-[02:12:27] Art Bell:  
-At all.
+Okay, I've had several on. I wouldn't mind at all.
 
 [02:12:30] Art Bell:  
 Anything else?
@@ -2879,10 +2819,7 @@ Hello, Debbie.
 FYI. Hey, three weeks ago, I don't know if you heard anybody from Phoenix because that guy's doing that court case here about the UFOs. But on local Fox 10 News Channel, the one of the pilots that had been called to intercept that object on March 13th.
 
 [02:27:29] Art Bell:  
-You're kidding, man. They had a pilot
-
-[02:27:31] Art Bell:  
-On.
+You're kidding, man. They had a pilot on.
 
 [02:27:31] Caller 18 (Debbie):  
 Oh yeah.
@@ -2963,10 +2900,7 @@ The government has got
 To do something about that, like now.
 
 [02:30:05] Caller 19 (Mark):  
-Oh yeah, they got to lower the tax or
-
-[02:30:07] Caller 19 (Mark):  
-Something.
+Oh yeah, they got to lower the tax or something.
 
 [02:30:07] Art Bell:  
 Yeah, they actually have that power now. If there were not a giant tax attached that they could remove, particularly, you know, with the with the surplus budget that we've got right now, they can afford to do that. And so, as a short-term measure, they damn well ought to do it and do it quickly, so that there's not a big problem in this country over trucking. It's just that simple.
@@ -3083,10 +3017,7 @@ All right.
 Email.
 
 [02:33:42] Art Bell:  
-I got it there. All right. If it's
-
-[02:33:44] Art Bell:  
-Really good, we'll put it up.
+I got it there. All right. If it's really good, we'll put it up.
 
 [02:33:45] Caller 21:  
 Oh, it's really good.

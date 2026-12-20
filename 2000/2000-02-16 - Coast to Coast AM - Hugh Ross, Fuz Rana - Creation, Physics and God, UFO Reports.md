@@ -75,10 +75,7 @@ I guess I would like to begin, since I've got somebody of your caliber on the ph
 [00:08:01] Hugh Ross:  
 Well, I mean, the Bible tells us that we are body, soul, and spirit, and so it makes sense that the spirit part of us would operate through the physical part of our body to express itself, so in that sense, there's got to be part of the brain that's tied in with spiritual expression.
 
-However, what's interesting is that people that are very severely retarded, with different parts of the brain malfunctioning, are still able to express themselves spiritually. I mean, just like with strokes, the part of the brain that's best adapted for that communication breaks down, it's wiped out. Other parts of the brain shift over and take over that responsibility. So it seemed to indicate that there's more than a biological explanation to the spirit expression of everyone. I mean, all of us are compelled to express ourselves spiritually in one way or another. I mean, it's like the same mistake people make when they say, " Well, you really can't come into a relationship with God unless you've got a certain amount of education about God." When the truth is that education is not the big factor; rather, it's our humility to the to the one that's beyond us that really counts. So, intellect and education aren't what's critical; they're helpful, but they're not what's critical because we see that people without that also
-
-[00:09:30] Hugh Ross:  
-Have the same responses.
+However, what's interesting is that people that are very severely retarded, with different parts of the brain malfunctioning, are still able to express themselves spiritually. I mean, just like with strokes, the part of the brain that's best adapted for that communication breaks down, it's wiped out. Other parts of the brain shift over and take over that responsibility. So it seemed to indicate that there's more than a biological explanation to the spirit expression of everyone. I mean, all of us are compelled to express ourselves spiritually in one way or another. I mean, it's like the same mistake people make when they say, " Well, you really can't come into a relationship with God unless you've got a certain amount of education about God." When the truth is that education is not the big factor; rather, it's our humility to the to the one that's beyond us that really counts. So, intellect and education aren't what's critical; they're helpful, but they're not what's critical because we see that people without that also have the same responses.
 
 [00:09:30] Art Bell:  
 There are also at I interviewed a doctor last night. Very interesting doctor, physician, internal medicine physician, who has begun to follow a kind of a different path, and they are conducting experiments now at Duke University regarding the power of prayer. Yes, and they've done double-blind studies in which Christians, as one group, and Muslims and Buddhists and so forth and so on, have prayed for individuals who are ill. Inevitably, an incredible percentage of the individuals in the control group who were prayed for recovered so much faster with very few side effects. I.e., prayer worked. The catch is that it worked equally well for the Buddhists and for each different religious faction that engaged in prayer. It it really worked, but it worked for all of them.
@@ -90,16 +87,13 @@ Yeah, the report I saw was in the American Medical Association Journal.
 Yes, sir.
 
 [00:10:43] Hugh Ross:  
-Dr. Fuz Rana, who is with us, has more information on that than I do. About I recall is that there was a study done where people were prayed for. They didn't know they were being prayed for.
+Dr. Fuz Rana, who is with us, has more information on that than I do. But what I recall is that there was a study done where people were prayed for. They didn't know they were being prayed for.
 
 [00:10:58] Art Bell:  
 That's right.
 
 [00:10:58] Hugh Ross:  
-So it really was a double blind
-
-[00:11:00] Hugh Ross:  
-Thing.
+So it really was a double blind thing.
 
 [00:11:00] Art Bell:  
 That's correct.
@@ -111,7 +105,7 @@ And the researchers who were conducting the study didn't know which of the patie
 That's right.
 
 [00:11:08] Hugh Ross:  
-But as I recall from the paper, it was not definitive enough to actually break it down into different religious beliefs. beliefs, you know, like Roman Catholic versus Hindu versus Evangelical Christian versus Jew versus
+But as I recall from the paper, it was not definitive enough to actually break it down into different religious beliefs, you know, like Roman Catholic versus Hindu versus Evangelical Christian versus Jew versus
 
 [00:11:23] Art Bell:  
 Right.
@@ -123,10 +117,7 @@ He was he was giving us very late results, and
 I haven't seen anything published that actually breaks it down into different groups or tries to attribute the fervor with which people pray. The study I saw just simply said that they would ask people to pray. It was here in America asking people to pray, so I presumably most of them be coming from a Christian persuasion.
 
 [00:11:46] Art Bell:  
-I would imagine
-
-[00:11:47] Art Bell:  
-So.
+I would imagine so.
 
 [00:11:47] Hugh Ross:  
 But just simply asking people to pray and then measuring what the results would be, without the researchers knowing the details,
@@ -137,19 +128,13 @@ For just academically, however, for the sake of this conversation, let us assume
 [00:12:18] Hugh Ross:  
 Well, again, I'd like to see the details of the actual study. I mean, who was involved? How did they identify these people? But you know, one aspect is that Jews really do pray to the same God as Christians. They may have different doctrinal beliefs. You know, Islam is a monotheistic religion. If you look at the Quran, for example, you'll find about twenty-five thousand words have been borrowed from the Bible and incorporated it. So you know when I'm talking to a Muslim, I say, well, I'm not critiquing that part which you borrowed from the Old and New Testament. And there are certain elements of truth that are common to all faiths. You know, thing I've noticed as I traveled around the world, and you know, say I talk to an audience that's exclusively Buddhist or exclusively Hindu, you always find within the audience a rather large fraction who know that the doctrines they've been taught within their faith don't fit with reality, don't fit with physical reality. Something's not coming together, and they're looking for something beyond what they've been taught. And in fact, what I've done in coming back from overseas is saying, you know, we all have to do that. All of us have been taught things about our belief system that are not true. And the thing that I've noticed is it's much easier to preach the Christian faith, say in Asia or Africa, than it is here in the United States, because we're so close to the truth here. Whereas you're more distant from it, it's easier to spot the errors and pull together those things that you know are true.
 
-As it tells us in the Bible, God reveals His message to us through the record of nature. He's written His law upon the heart of every human being. So in that sense, God's spiritual truth has come from a single source, and that explains why there's a lot in common with the different religions of the world. I guess what's unique to the Christian faith is that we are definitely falling short of God's standard, but we're not going to make it through human effort alone. We need God's help, and God's help alone is what's going to get us across that barrier of imperfection that divides us
-
-[00:14:31] Hugh Ross:  
-From God.
+As it tells us in the Bible, God reveals His message to us through the record of nature. He's written His law upon the heart of every human being. So in that sense, God's spiritual truth has come from a single source, and that explains why there's a lot in common with the different religions of the world. I guess what's unique to the Christian faith is that we are definitely falling short of God's standard, but we're not going to make it through human effort alone. We need God's help, and God's help alone is what's going to get us across that barrier of imperfection that divides us from God.
 
 [00:14:31] Art Bell:  
 I'm far from being an expert in religion, doctor, but if a Buddhist, a group of Buddhists, were to pray, who don't, I don't think they pray necessarily to a specific entity, as such.
 
 [00:14:45] Hugh Ross:  
-Some
-
-[00:14:46] Hugh Ross:  
-Do.
+Some do.
 
 [00:14:47] Art Bell:  
 Some do, but but not all. And prayer results were in fact obtained that equaled those that we've found so far in the double blinds If that should occur, would that be a troublesome thing, or something that you would have to take time in digesting, or would you would do you simply want to reject it?
@@ -161,10 +146,7 @@ No, I would expect that prayers coming from individuals who have a you know a co
 How do we know he's the one who created the universe? How do we know Christians, after all, are the minority? I know that because that was a question on Who Wants to Be a Millionaire the other night. Are the minority in the world? With regard,
 
 [00:16:13] Hugh Ross:  
-We're the largest minority, but we
-
-[00:16:15] Hugh Ross:  
-Are a minority.
+We're the largest minority, but we are a minority.
 
 [00:16:16] Art Bell:  
 Largest minority, but nevertheless a minority. So fewer people believe in God as we know Him, or then then we're a minority. So in other words. you know I'm not even knowing how I'm I don't even know how I want to really construct this question to you because to you I guess that's simply a challenge saying that the word has to be spread to the majority. Would would that be about right?
@@ -187,19 +169,13 @@ The majority of you out there, anyway. Doctor Hugh Ross and Doctor Fuz Rana of a
 I've been told by countless people that the website for this organization, which is linked on my site right now, which is actually `www.reasons.org`, is one of the best in the world, with very, very convincing scientific evidence and reasons to believe. The name of the organization: Reasons to Believe. And Dr. Hugh Ross, we are honored to have you here, along with Dr. Fuz Rana. I hope I'm doing that right. I'm going to try. Gentlemen, are you both there?
 
 [00:20:58] Hugh Ross:  
-Yes, I'm
-
-[00:21:00] Hugh Ross:  
-Here.
+Yes, I'm here.
 
 [00:21:00] Art Bell:  
 Okay, that sounds like at least one, or maybe that was two, or you sound the same. A doctor Rana?
 
 [00:21:07] Fuz Rana:  
-I'm
-
-[00:21:08] Fuz Rana:  
-Here. Can you hear me?
+I'm here. Can you hear me?
 
 [00:21:08] Art Bell:  
 Oh, you are there. Okay, good. Fine. And Doctor Ross?
@@ -213,10 +189,7 @@ Okay, we're off and running then. Let's back up a little bit, since we have Doct
 Now, the doctor I had on last night, a doctor in internal medicine who has been involved in this, said that Buddhists and others had also prayed for patients who were ill with equal results. And we're kind of tossing that around. And Dr. Ross sounded as though he was not impressed until he saw the hard data. Let me put it that way.
 
 [00:22:16] Hugh Ross:  
-Yes, it's not published yet, as far as I
-
-[00:22:20] Hugh Ross:  
-Can tell.
+Yes, it's not published yet, as far as I can tell.
 
 [00:22:20] Art Bell:  
 Were such a thing to be published, can I get you to go out on on a limb? Would that be something to consider? Would would it be a reason to doubt?
@@ -370,10 +343,7 @@ Well,
 Science by its very nature requires demonstration, evidence, proof, repeatability, all of those things that are very, very difficult in terms of reasons to believe for somebody used to pinning something down. So how do they do that? How do they get to their to to to be able to grasp and embrace?
 
 [00:34:09] Fuz Rana:  
-Well, I mean, the fact of the matter is, you know, in science you have absolute proof of nothing. All we really ever have is practical proof or operational proof of the existence of many phenomena. As a chemist, I've never seen an electron, but based on operational proof, I'm convinced that an entity such as an electron must exist, and likewise, the evidence, the circumstantial evidence, the operational proof for the existence of the God of the Bible is sufficient that I'm willing to accept the fact that there must be the God of the Bible, and I choose to conduct my life
-
-[00:34:53] Fuz Rana:  
-Accordingly.
+Well, I mean, the fact of the matter is, you know, in science you have absolute proof of nothing. All we really ever have is practical proof or operational proof of the existence of many phenomena. As a chemist, I've never seen an electron, but based on operational proof, I'm convinced that an entity such as an electron must exist, and likewise, the evidence, the circumstantial evidence, the operational proof for the existence of the God of the Bible is sufficient that I'm willing to accept the fact that there must be the God of the Bible, and I choose to conduct my life accordingly.
 
 [00:34:53] Art Bell:  
 But what, from a science, from a scientific point of view, what specific thing or what even group of things, Doctor, led you to that final incredible moment when you were able to believe?
@@ -396,10 +366,7 @@ Well, there's no problem with millions of years for primitive life up through bi
 But not, but not, not man as we even remotely know him. Is that correct?
 
 [00:38:25] Fuz Rana:  
-Well, if you're talking
-
-[00:38:28] Fuz Rana:  
-About
+Well, if you're talking about-
 
 [00:38:28] Art Bell:  
 Gentlemen, listen, we're at the hour, so let's pick up on this after the break. Stay right there. My guests are Dr. Ross, Dr. Hugh Ross, and Dr. Fuz Rana from Reasons to Believe. I'm Art Bell.
@@ -516,10 +483,7 @@ Well, that's one very logical explanation. The other, by these particular scient
 [00:54:18] Hugh Ross:  
 Well, what came out of the discovery paper in the Astrophysical Journal is that these two factors have been identified as being responsible for the expansion history of the universe we observe. They did speculate that there might be a third factor, but I think what made the paper exciting for those of us from a Christian perspective, they were able to establish that if there only these two factors, both of them must be profoundly designed in order to explain the existence of the right planets and the right stars to make physical life possible. If there is a third factor, that third factor too must be designed. Now they were not saying that they had identified a third factor. In fact, their opinion was there are only these two factors. But they said their measurements were not yet sufficiently accurate to eliminate the possibility of a third factor. But if that third factor exists, it too must be very exquisitely designed in order to sustain the planets and the stars that are necessary for life.
 
-Now trying to appeal to another universe really doesn't wash because once you get observers in, say, there are two universes. Once you've got observers in Universe A, the space-time envelope of that universe cannot possibly overlap the space-time envelope of a second possibly existing universe. What that means is, if God made three universes, those other two can have no effect on our universe today because their space-time manifolds would be
-
-[00:56:08] Hugh Ross:  
-Isolated.
+Now trying to appeal to another universe really doesn't wash because once you get observers in, say, there are two universes. Once you've got observers in Universe A, the space-time envelope of that universe cannot possibly overlap the space-time envelope of a second possibly existing universe. What that means is, if God made three universes, those other two can have no effect on our universe today because their space-time manifolds would be isolated.
 
 [00:56:09] Art Bell:  
 Gentlemen, a question out of the blue here. Not long ago, our time, the Vatican in Rome went whizzing by every environmental objection that would normally be made, and established an observatory on a mountain in Arizona. I mean, they just went whizzing right through. The Vatican, as you know, has a great deal of political and financial power, and so they got the observatory where they wanted it in conjunction with a university in Arizona. And they're looking for something, looking really hard for something out there. Any thoughts on why they might have done that?
@@ -546,13 +510,10 @@ All right, doctors, hold on, stand by. This is very, very interesting. From reas
 The internationally known Reasons to Believe, very well respected Reasons to Believe, is being represented this morning by Doctors Hugh Ross and Fuz Rana, and they'll be back in a moment as we continue this discussion. That I admit is hard to get your head wrapped around a little bit, but I think they're doing quite well, and I've thrown an awful lot of really new stuff at them so far, and they're right on the money with it. We'll be right back. All right, back now to my guests, gentlemen. Welcome back. Fascinating stuff. Have either one of you seen a UFO?
 
 [01:01:55] Hugh Ross:  
-I've photographed a couple of them, but they're not true
-
-[01:01:59] Hugh Ross:  
-UFOs.
+I've photographed a couple of them, but they're not true UFOs.
 
 [01:01:59] Art Bell:  
-They're not true UFOs. what did you see, and what in fact did you photograph?
+They're not true UFOs. What did you see, and what in fact did you photograph?
 
 [01:02:06] Hugh Ross:  
 Well, I photographed these because in dealing with people who see UFOs, I wanted to show them some examples of how things that they think are flying saucers really are nothing of the sort. One of them, for example, is the chandelier effect. You get inside a restaurant and take a shot of the distant horizon. There's a pane of glass between you and that horizon, and reflecting off that glass is a chandelier behind you. What you see in the photograph is a cluster of spaceships dangling over the horizon. And so, a lot of UFO photographs are like that.
@@ -640,10 +601,7 @@ You know, it's going to take a lot of that heavy element material to make planet
 Do you imagine the possibility of extraterrestrial life anywhere other than Earth?
 
 [01:11:30] Hugh Ross:  
-Well, certainly within our solar system, if for no other reason, and that billions of tons of Earth life material have been transported throughout the solar system. But keep in mind this: the transport of life material only works over interplanetary distances, not interstellar distances. And we really are talking the remains of life. I don't really expect NASA to find a bacterium on Mars, but I do expect them to find the remains of a bacterium, just because so much of that stuff has been moved from the surface of the Earth to the surface
-
-[01:12:11] Hugh Ross:  
-Of Mars.
+Well, certainly within our solar system, if for no other reason, and that billions of tons of Earth life material have been transported throughout the solar system. But keep in mind this: the transport of life material only works over interplanetary distances, not interstellar distances. And we really are talking the remains of life. I don't really expect NASA to find a bacterium on Mars, but I do expect them to find the remains of a bacterium, just because so much of that stuff has been moved from the surface of the Earth to the surface of Mars.
 
 [01:12:12] Art Bell:  
 All right, but this we know about, and you're certainly correct with the transfer. After all, we have the Mars rocks and so on and so on. So we know that material transfer is over these short distances. But in all that we are able to observe, do you imagine there could be other intelligent life comparable to ours within all of what we can see? Is that something you imagine or something you highly doubt?
@@ -687,10 +645,7 @@ It would seem so. NASA has made some very careful measurements.
 They have. We cannot say the same thing for global warming. I mean, yeah, there are some good models out there, but it's not definitive yet whether we're really seeing a larger effect from natural causation or from a human activity,
 
 [01:17:16] Art Bell:  
-Right? Well, let's not argue causation right now, but it is, in fact, if you look at our weather, for example, it's obvious the weather patterns are
-
-[01:17:24] Art Bell:  
-Changing,
+Right? Well, let's not argue causation right now, but it is, in fact, if you look at our weather, for example, it's obvious the weather patterns are changing,
 
 [01:17:24] Hugh Ross:  
 Yes,
@@ -707,10 +662,7 @@ But there are always those individuals that aren't going to make any movement un
 Well, are we observing, in all probability, signs of disobedience? There's a straight-on question for you.
 
 [01:18:59] Hugh Ross:  
-Well, I think all you got to do is have some children in your household, and you can see that we all have this innate nature to live lives for ourselves rather than some altruistic purpose beyond
-
-[01:19:13] Hugh Ross:  
-Us.
+Well, I think all you got to do is have some children in your household, and you can see that we all have this innate nature to live lives for ourselves rather than some altruistic purpose beyond us.
 
 [01:19:14] Art Bell:  
 All right, doctors, we're at the top of another hour, and I've had you on for two hours. I want to ask you if you're able to stay on, and if so, whether you're willing to accept calls and questions.
@@ -755,10 +707,7 @@ Well I think you've stated it well when we go in like that we do make mistakes w
 It's more for my benefit. In that process of obeying God to take His message to the outermost parts of the Earth, that gives God the opportunity to transform my character. And if necessary, I think God's going to tolerate a few mistakes, kind of like how we raise our children. You have to let them fail a few times before they really get the training that's necessary. So I think if we realize that we're going, not so much to save those souls, not so much to make ourselves look good in God's eyes, but to realize that this is going to benefit me in terms of transforming my character into that of Jesus Christ, then we'll have a less likelihood to make some of the catastrophic errors that you're reporting.
 
 [01:26:29] Art Bell:  
-All right, let's go to the phones. I've monopolized your time long enough. First time caller line, you're on the air with doctors Ross and
-
-[01:26:38] Art Bell:  
-Rana.
+All right, let's go to the phones. I've monopolized your time long enough. First time caller line, you're on the air with doctors Ross and Rana.
 
 [01:26:38] Caller 1 (Mark):  
 Hello. Hello.
@@ -1043,10 +992,7 @@ It's a bad sign. The suicide rate is a bad sign. Hey, you can just look at the 2
 But there's another one, Doctor, is going on right now that I'm sure deserves your comment, and that is not embracing the Lord and Jesus, but rather embracing a new spirituality that seems minus the Lord as you would describe him, and more of what is called a New Age philosophy. Where does that fit in?
 
 [01:52:54] Hugh Ross:  
-Well, I think that fits in that the evidence scientifically today for the existence of God is so compelling, and yet people's rebellion is still there against God's authority. They're going to express that in different ways than people did 50 years ago. You know, as I speak on university campuses, I'm discovering that atheism and agnosticism doesn't have the attraction it once did. The scientific evidence is just too compelling, and so what they're doing instead of you know going in the Christian faith is saying let's go with the New Age thing. And I asked some students why they were doing that. They said, well, Christianity has a higher price. We want to get our spirituality as cheap as
-
-[01:53:43] Hugh Ross:  
-Possible.
+Well, I think that fits in that the evidence scientifically today for the existence of God is so compelling, and yet people's rebellion is still there against God's authority. They're going to express that in different ways than people did 50 years ago. You know, as I speak on university campuses, I'm discovering that atheism and agnosticism doesn't have the attraction it once did. The scientific evidence is just too compelling, and so what they're doing instead of you know going in the Christian faith is saying let's go with the New Age thing. And I asked some students why they were doing that. They said, well, Christianity has a higher price. We want to get our spirituality as cheap as possible.
 
 [01:53:46] Art Bell:  
 Do you really think that's being fair to those who really do believe that they're able to be spiritual and are in fact very spiritual within themselves?
@@ -1115,10 +1061,7 @@ Right.
 And I look at the Christian faith as a message of deliverance from paradise. I mean, if I wanted to make a very broad generalization, religions outside of Christianity promise the restoration of paradise. Christianity promises deliverance from paradise. So our hope is much better than what we had in the Garden of Eden. And God had the option of keeping Satan out of that garden. He could have kept the human species in that paradisical situation for all of eternity if he wanted to. Instead, he decided to let Satan invade. But he used that invasion of Satan to engineer a means by which evil could be conquered once and for all, and we human beings could be trained to pre to receive a reward far superior to anything possible in the Garden of Eden.
 
 [01:58:38] Caller 5 (Sherry):  
-Interesting. So it's deliverance from paradise as opposed to restoration
-
-[01:58:44] Caller 5 (Sherry):  
-Too.
+Interesting. So it's deliverance from paradise as opposed to restoration to.
 
 [01:58:44] Hugh Ross:  
 Exactly. I mean, all you got to do is look at the last two chapters of the Bible, Revelation 21 and 22. You discover that there's radically different laws of physics, radically different dimensionality. We're not going to be confined in time like we are now, and so it's going to be possible for us to have a level of relationship and intimacy that is impossible even without sin here in this universe.
@@ -1229,10 +1172,7 @@ Now, my own father had that kind of experience where his dead father quote came 
 By what manner did he recognize it years later as not benevolent?
 
 [02:09:40] Hugh Ross:  
-Well, I mean, for one thing, there was contradictions. My quote: " Grandfather was saying that he was visiting from the other side, but one of the things he told my father: ' If anybody tells you there's anything like life after death, don't believe him.' Well, I mean, there's an internal contradiction going
-
-[02:10:01] Hugh Ross:  
-On there.
+Well, I mean, for one thing, there was contradictions. My quote: " Grandfather was saying that he was visiting from the other side, but one of the things he told my father: ' If anybody tells you there's anything like life after death, don't believe him.' Well, I mean, there's an internal contradiction going on there.
 
 [02:10:02] Art Bell:  
 Many have studied these near-death experiences where people report the typical tunnel and the relatives and the light, the very bright light, and these people have, you know, they have virtually had no life signs at all, and they've had these incredible experiences that seem so similar. Have you investigated these, and what do you make of them?
@@ -1252,10 +1192,7 @@ And so we train our elders to be skeptical, to be investigative. Tells us in the
 Most likely,
 
 [02:11:29] Hugh Ross:  
-Right? But I have seen examples where it's been demonic and where it's been from God
-
-[02:11:36] Hugh Ross:  
-Himself.
+Right? But I have seen examples where it's been demonic and where it's been from God himself.
 
 [02:11:36] Art Bell:  
 I understand. West of the Rockies, you're on the air with Dr. Hugh Ross and Dr. Fuz Rana.
@@ -1302,19 +1239,13 @@ Yeah, we are not proponents of the gap theory. I think it's quite clear in the B
 Is it? Is it? I mean, we know, for example, that in the Arctic, they have pulled from the ice the woolly mammoth with the green stuff still in its mouth and undigested in its belly, proving that at one point that animal died very, very rapidly in a climate that grew green stuff and is now buried in the ice, preserved for us to study. Now, if that happened once, why should we not presume that could occur again?
 
 [02:15:54] Hugh Ross:  
-Oh, it can, and it does. I mean, the caller is calling from Anchorage, and I've been up there, and I've been up in northern Canada. And hey, there are conditions where the temperature will drop dramatically in the space of a few minutes. Doesn't happen where I live now in Pasadena, California. But hey, in those northern latitudes, you can get very sudden shifts in temperature. I'm talking like you know, 80 to 100 degrees in just a few minutes. And so you could have this woolly mammoth enjoying his lunch, the temperature drops to a point where he's frozen
-
-[02:16:35] Hugh Ross:  
-In place.
+Oh, it can, and it does. I mean, the caller is calling from Anchorage, and I've been up there, and I've been up in northern Canada. And hey, there are conditions where the temperature will drop dramatically in the space of a few minutes. Doesn't happen where I live now in Pasadena, California. But hey, in those northern latitudes, you can get very sudden shifts in temperature. I'm talking like you know, 80 to 100 degrees in just a few minutes. And so you could have this woolly mammoth enjoying his lunch, the temperature drops to a point where he's frozen in place.
 
 [02:16:35] Art Bell:  
 Oh well, yes, but if such a thing should occur today, for example, I mean you would have to presume the green stuff was growing, so the the temperature was obviously much warmer, and it got colder fast and stayed cold for a long time. Now, if a similar condition were to occur today,
 
 [02:16:56] Hugh Ross:  
-I'm saying it does. This is not something that's happened only in the past; it can happen
-
-[02:17:01] Hugh Ross:  
-Today.
+I'm saying it does. This is not something that's happened only in the past; it can happen today.
 
 [02:17:02] Art Bell:  
 Then, then there would be essentially a reset switch hit, and there wouldn't be many of us around.
@@ -1341,10 +1272,7 @@ There's no question that reversals in the magnetic field of planet Earth has hap
 Right.
 
 [02:17:57] Hugh Ross:  
-It doesn't follow that a magnetic reversal going to make for a catastrophic climatic change. Now there are ways you can get catastrophic climatic changes, and there's plenty of evidence that that's happened in the past history of the Earth. But I wouldn't finger magnetic reversals for those sudden
-
-[02:18:16] Hugh Ross:  
-Climatic changes.
+It doesn't follow that a magnetic reversal going to make for a catastrophic climatic change. Now there are ways you can get catastrophic climatic changes, and there's plenty of evidence that that's happened in the past history of the Earth. But I wouldn't finger magnetic reversals for those sudden climatic changes.
 
 [02:18:17] Art Bell:  
 All right, first time caller line, you are on the air with doctors Ross and Rana. Hi.
@@ -1365,10 +1293,7 @@ Good.
 With President's Day coming up, a question comes to mind. There have been numerous biographies of George Washington and Abraham Lincoln in the last few years. In fact, a couple of new ones just last year. And in discussing the religion of both of these men. These biographies make the point that neither of them, for various intellectual reasons, could accept Jesus Christ as their personal Savior. And in particular, Lincoln, where even quotes from some of his letters, intimate letters to family, make that point. Would you say then, in view of that fact, that Abraham Lincoln and George Washington would be suffering in hell now or some sort of eternal punishment?
 
 [02:19:17] Hugh Ross:  
-Well, Wayne, there's a lot of debate over the spiritual state of both Lincoln and Washington. You can pick up books that claim that they were Bible-believing Christians. You can pick up books like that you've noted, which says that they were simply deists or theists; they weren't really Christians in the way that the evangelicals would define them. So, in that sense, this becomes a debatable point. I think probably a more principled question to ask is: if people die in a state of rebellion against their creator, do they go to heaven or do they go to hell? And the Christian message is: they do not go to heaven; they get to go to the place that they
-
-[02:19:57] Hugh Ross:  
-Choose.
+Well, Wayne, there's a lot of debate over the spiritual state of both Lincoln and Washington. You can pick up books that claim that they were Bible-believing Christians. You can pick up books like that you've noted, which says that they were simply deists or theists; they weren't really Christians in the way that the evangelicals would define them. So, in that sense, this becomes a debatable point. I think probably a more principled question to ask is: if people die in a state of rebellion against their creator, do they go to heaven or do they go to hell? And the Christian message is: they do not go to heaven; they get to go to the place that they choose.
 
 [02:19:57] Caller 8 (Wayne):  
 Would you define rebellion against the creator as not accepting Jesus Christ?
@@ -1469,10 +1394,7 @@ I don't think we've talked about that yet.
 We haven't. There are about sixteen different English translations of the Bible that I'm comfortable with. But hey, when push comes to shove, you go to the original languages: the Greek in the New Testament, the Hebrew in the Old Testament.
 
 [02:31:52] Caller 9:  
-Okay, so do you think most of the English language ones are translated properly
-
-[02:31:58] Caller 9:  
-Or not?
+Okay, so do you think most of the English language ones are translated properly or not?
 
 [02:31:58] Hugh Ross:  
 Well, it depends what you're trying to read it for. If you want to get all the satire and humor, then I would recommend the Living Bible. But I wouldn't recommend it for getting the doctrinal points of the Trinity correct. So you know, different translations have a different focus. The beauty of being an English language reader is that you can you have the luxury of getting so many different translations. You can cover all the bases.
@@ -1531,10 +1453,7 @@ Well, that too, I guess, just all of technology combined, that Satan will be abl
 Even even even like broadcasting.
 
 [02:35:55] Caller 10:  
-Well, just Satan will have the ability to be able to hear all, see all, know all, and track every single human being on the earth, and the government will be his
-
-[02:36:06] Caller 10:  
-On the earth.
+Well, just Satan will have the ability to be able to hear all, see all, know all, and track every single human being on the earth, and the government will be his on the earth.
 
 [02:36:06] Art Bell:  
 All right. Well, then, then let's translate this into all modern communication and this wonderful web of transfer of information and instant transfer of information. Satan's playground, gentlemen.
@@ -1542,10 +1461,7 @@ All right. Well, then, then let's translate this into all modern communication a
 [02:36:22] Hugh Ross:  
 Well, that's all true that Satan is capable of using our technology to further his ends. But I think he's got the short end of the stick because there are lots of good organizations, good people out there that are getting a positive message of redemption through this high technology.
 
-Hey, you know, right now people over the world are able to tie into what we're talking about. So, technology can be used for good. It can be used for evil. But I think the benefits outweigh the dis. You know, the the evil problems. At least that's been true. What we've seen through
-
-[02:37:02] Hugh Ross:  
-Reasons to believe.
+Hey, you know, right now people over the world are able to tie into what we're talking about. So, technology can be used for good. It can be used for evil. But I think the benefits outweigh the dis. You know, the the evil problems. At least that's been true of what we've seen through Reasons to Believe.
 
 [02:37:02] Art Bell:  
 All right, first time caller line. You are on the air with Dr. Hugh Ross and Dr. Fuz Rana and Art Bell. Hello. You're on the air. Yes.
@@ -1575,10 +1491,7 @@ But you do say that there's molecular. Can you conceive that there is molecular 
 I'm saying the opposite.
 
 [02:38:17] Hugh Ross:  
-In fact, molecules are impossible unless you live in a universe described by three very large, rapidly expanding dimensions
-
-[02:38:28] Hugh Ross:  
-Of space.
+In fact, molecules are impossible unless you live in a universe described by three very large, rapidly expanding dimensions of space.
 
 [02:38:29] Caller 11:  
 Okay, I have a theory called dialectical checks and balance, and you know, one thing happens as a result of another. So that if there's molecular expansion, that there has to be creation outside of a because one thing happens as a result of another. You know,
@@ -1593,10 +1506,7 @@ Aha, that would be true. Gentlemen, we are just about out of time, and I want to
 Yeah, that's reasons dot org, and we do offer a free newsletter on the latest scientific discoveries, giving evidences for the existence of God. And there is an eight hundred number. four eight two seven eight three six.
 
 [02:39:47] Art Bell:  
-Is there a charge for people involved
-
-[02:39:50] Art Bell:  
-With that?
+Is there a charge for people involved with that?
 
 [02:39:51] Hugh Ross:  
 No, no. We we offer a free telephone. Well, I mean they get the newsletter for free, and we also have two hours a day where people can call in and ask questions.
@@ -1605,10 +1515,7 @@ No, no. We we offer a free telephone. Well, I mean they get the newsletter for f
 Oh, you do?
 
 [02:40:03] Hugh Ross:  
-Yes. Yeah, we have a hotline where people can call
-
-[02:40:07] Hugh Ross:  
-In.
+Yes. Yeah, we have a hotline where people can call in.
 
 [02:40:08] Art Bell:  
 All right. Would you like to give that number out?

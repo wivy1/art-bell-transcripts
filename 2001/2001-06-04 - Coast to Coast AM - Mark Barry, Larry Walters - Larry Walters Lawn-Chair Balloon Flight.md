@@ -158,7 +158,7 @@ Yeah. If you look at the photos on the website, you'll see the pictures taken du
 What kind of gun?
 
 [00:08:15] Mark Barry:  
-Well, I think it was a BB or a pellet gun. Because his intentions was to shoot the balloons one at a time, so he can descend. And so you've got this guy with the sodas, the sandwiches. You got a gun, and he's prepared. So he even brought a second pair of glasses, which he did need because he lost the first pair when he launched. So he drifts over LAX. Okay, and a TWA pilot spots him, and you can imagine what the conversation that went on in the cockpit. And so what was reported was the TWA pilot reports to LAX saying, "LAX, we've got a guy up here in a lawn chair and balloons, and he's got a gun," and so it's like, "You want to repeat that?"
+Well, I think it was a BB or a pellet gun. Because his intentions was to shoot the balloons one at a time, so he can descend. And so you've got this guy with the sodas, the sandwiches. You got a gun, and he's prepared. So he even brought a second pair of glasses, which he did need because he lost the first pair when he launched. So he drifts over LAX. Okay, and a TWA pilot spots him, and you can imagine the conversation that went on in the cockpit. And so what was reported was the TWA pilot reports to LAX saying, "LAX, we've got a guy up here in a lawn chair and balloons, and he's got a gun," and so it's like, "You want to repeat that?"
 
 [00:09:05] Art Bell:  
 Good powers of observation on the part of a pilot who must have been passing the lawn chair, right? Fairly quickly.
@@ -288,7 +288,7 @@ Well, what you're about to hear is the actual conversations between Larry Walter
 All right, sounds like he had about 20 balloons too many, and he dropped like a rocket.
 
 [00:19:41] Mark Barry:  
-All right, he did. He did a little error on his calculations, but for the most part, it's an exciting tape to listen.
+All right, he did. He did a little error on his calculations, but for the most part, it's an exciting tape to listen to.
 
 [00:19:48] Art Bell:  
 All right, so okay, folks, here we go.
@@ -339,13 +339,7 @@ You're going to land. Let us know so we can come pick you up. We'll hurry you ex
 I'm okay. Everything's fine.
 
 [00:21:28] Carol Van Deusen (recording):  
-Can you see?
-
-[00:21:29] Larry Walters (recording):  
-Yeah.
-
-[00:21:30] Carol Van Deusen (recording):  
-Are you in clear sky?
+Can you see yet? Are you in clear skies?
 
 [00:21:30] Larry Walters (recording):  
 I'm in clear blue skies.
@@ -720,7 +714,7 @@ You know, I don't know that. I know when I contacted them, they were a little bi
 No, of course not.
 
 [00:36:47] Mark Barry:  
-Yeah, and I was letting people know, hey, this was not a myth, and there were a lot of myths out there about he was some psycho. And my website says this guy was not a psycho. He was professional. He worked for the movie studios.
+Yeah, and I was letting people know, hey, this is not a myth, and there were a lot of myths out there about he was some psycho. And my website says this guy was not a psycho. He was professional. He worked for the movie studios.
 
 [00:36:57] Art Bell:  
 Oh, he did.

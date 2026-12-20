@@ -574,7 +574,7 @@ No, in Chicago tonight, he canceled a rally.
 Oh, I didn't know that. I was more speaking about Vermont.
 
 [00:53:57] Art Bell:  
-Oh, I see. No, he canceled a rally with thousands and thousands of people, as he would say, excellent people, lovely people. He cancelled. Well, they weren't all lovely people. I mean, there were protesters from an organized, very organized group, and I mean, making him cancel a thing like that-that's like kicking somebody's First Amendment away.
+Oh, I see. No, he canceled a rally with thousands and thousands of people, as he would say, excellent people, lovely people. He cancelled. Well, they weren't all lovely people. I mean, there were protesters from an organized, very organized group, and I mean, making him cancel a thing like that-that's like taking somebody's First Amendment away.
 
 [00:54:26] Caller 8 (Heather):  
 Yeah, I kind of wonder if that's really the reason he cancelled then, because that doesn't seem like he would cancel for that reason.
@@ -768,7 +768,7 @@ It's evaporating too, just like the money.
 [01:00:39] Art Bell:  
 No, it is, sir. You're absolutely right, and everything else that he talks about, I agree with as well. Look at our roads, God, what a mess! You know, I remember back when I was young that you would drive out west. You'd hit the California roads, and oh, when you got to California, the roads were like heaven because they were relatively new at that point, right? They were great, just cruising along, smooth as can be. But the roads in California now are a holy disaster, quite literally. The bridges aren't safe, and yeah, America has been deteriorating, and in meaningful ways too.
 
-What is it? We are number what in education now? Richest country in the world. Come on, we can't educate people. That's the future. You don't have an educated population, you certainly aren't going to have jobs, no matter what. At least anybody can do them. Okay, let me go to looks like Hays, Kansas, I guess. Hello,
+What is it? We are number what in education now? Richest country in the world. Come on, we can't educate people. That's the future. If you don't have an educated population, you certainly aren't going to have jobs, no matter what. At least anybody can do them. Okay, let me go to looks like Hays, Kansas, I guess. Hello,
 
 [01:02:01] Caller 10 (James):  
 From the Great Plains of Kansas. This is James listening to you on a software-defined radio on WTWW.

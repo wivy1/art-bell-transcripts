@@ -725,7 +725,7 @@ It's just sort of like the last year and a half was a big blank.
 A big blank, and then they begin to get memories and images, and the psychologist has to deal with those.
 
 [01:02:29] Art Bell:  
-All right, I would be interested when we come back. Relax for a moment, Father. In when you know you've got him, that moment after a year and a half, when you know you've got him, and how you know that. Fascinating stuff. Exorcism, the exorcist, Father Malachi Martin. We'll be right back. You've ever wanted to meet the exorcist, this is your morning. He is Father Malachi Martin. He has been doing exorcisms for thirty years. We'll get back to him in just a moment. I'm back now to Father Malachi Martin. Father, hello. How do you know, Father, when you have arrived at that moment when you have him, when you have found the weakness in this evil, and you can you can cause it to leave? How do you know when that moment arrives?
+All right, I would be interested when we come back. Relax for a moment, Father. In when you know you've got him, that moment after a year and a half, when you know you've got him, and how you know that. Fascinating stuff. Exorcism, the exorcist, Father Malachi Martin. We'll be right back. If you've ever wanted to meet the exorcist, this is your morning. He is Father Malachi Martin. He has been doing exorcisms for thirty years. We'll get back to him in just a moment. I'm Art Bell, and this, of course, is CBC. All right, back now to Father Malachi Martin. Father, hello. How do you know, Father, when you have arrived at that moment when you have him, when you have found the weakness in this evil, and you can you can cause it to leave? How do you know when that moment arrives?
 
 [01:03:37] Malachi Martin:  
 That is a question I want to answer, and it's something along the following lines, okay, the confrontation has gone badly for the demon, and it has had to yield its name. And when it started to possess this particular person, and what were its intent, and what has it achieved? And finally, there comes the point where you insist, commandingly, that it depart, and it depart in the name of Jesus Christ.
@@ -875,7 +875,7 @@ Really shamans, you know, the old type,
 Yes,
 
 [01:15:42] Malachi Martin:  
-That because of my beliefs, I must believe. I must conclude that my Lord Jesus Christ-you know, my belief-and who is for me the source of all power-has used them in their innocence and their faith to cure people outside the reach of a Catholic priest like me. Do you understand what I'm trying to say?
+That because of my beliefs, I must believe. I must conclude that my Lord Jesus Christ, in whom I believe and who is for me the source of all power, has used them in their innocence and their faith to cure people outside the reach of a Catholic priest like me. Do you understand what I'm trying to say?
 
 [01:16:08] Art Bell:  
 Perfectly, yes, perfectly.
@@ -1190,7 +1190,7 @@ Is that it's become politicized. It's become it's become a political football.
 It has, yes.
 
 [01:41:34] Malachi Martin:  
-And that therefore obscures the moral issues at stake, and it involves vested interests, including money. But I'm not broaching the whole question of abortion by that. I'm just saying that the the intrusion of government into my private life is unwarranted, and it is a sign of the decadence of our democracy if the government starts entering there,
+And that therefore obfuscates the moral issues at stake, and it involves vested interests, including money. But I'm not broaching the whole question of abortion by that. I'm just saying that the the intrusion of government into my private life is unwarranted, and it is a sign of the decadence of our democracy if the government starts entering there,
 
 [01:42:01] Art Bell:  
 And then is this where the church and the state should be separate?

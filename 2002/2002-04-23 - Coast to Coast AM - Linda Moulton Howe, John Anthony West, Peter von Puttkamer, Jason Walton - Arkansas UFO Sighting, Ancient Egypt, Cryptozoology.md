@@ -1092,7 +1092,7 @@ But it's so odd. I mean, it's like if it happens once, you go, okay, well, you k
 I don't know, but you gave us one description. I mean, what is the Jersey Devil known to have done? Is it actually ever known to have done anything? As in,
 
 [01:34:11] Peter von Puttkamer:  
-Yes, very much, very much so. Going back to the original legend, and there's a lot of different variations on this story. You know, things started during the Revolutionary Wars, and I mean, the most popular legend is there was a lady, Mother Leeds. Now the Leeds family was a wealthy family in that area, had twelve children, was you know burdened with you know too many kids to care of or what have you, and declared let this next child be the be a devil. And this baby was born apparently first it was it looked normal and then it transformed into a demon in front of them, and in one of the more popular accounts actually killed a whole bunch of people, like ate the parents and then flew out the window.
+Yes, very much, very much so. Going back to the original legend, and there's a lot of different variations on this story. You know, things started during the Revolutionary Wars, and I mean, the most popular legend is there was a lady, Mother Leeds. Now the Leeds family was a wealthy family in that area, had twelve children, was you know burdened with you know too many kids to take care of or what have you, and declared let this next child be the be a devil. And this baby was born apparently first it was it looked normal and then it transformed into a demon in front of them, and in one of the more popular accounts actually killed a whole bunch of people, like ate the parents and then flew out the window.
 
 [01:35:03] Art Bell:  
 Oh my god!
@@ -1372,7 +1372,7 @@ Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. 
 [02:01:46] Art Bell:  
 It absolutely is. Hello there, everybody. If you want to see something that'll make your blood run cold, maybe we'll get it up here shortly on the website, just in case you've never seen it. We did a show on the Mothman while we're on the subject of monsters, and the Mothman photographs that we had or depictions. Well, there was somebody who took a picture of the 9/11 disaster and flying to the or adjacent to, or behind, actually, it looks like one of the large skyscraper buildings. Is this incredible thing? My God, it'll make your blood run absolutely cold. If I can get a hold of Keith, and I'm trying to get the photograph up there under what's new, we will.
 
-But the person who took the photograph also then later supplied a blowup. I hope Keith has that version of blowup of this creature. And there's no question; it's a pterodactyl of some sort. But you look at that, and it flew right as the whole 9/11 thing was occurring. You see that photograph, and I to me, it makes my blood run cold to see that. And we'll try and get it up there if I can get a hold of Keith.
+But the person who took the photograph also then later supplied a blowup. I hope Keith has that version, a blowup of this creature. And there's no question; it's a pterodactyl of some sort. But you look at that, and it flew right as the whole 9/11 thing was occurring. You see that photograph, and I to me, it makes my blood run cold to see that. And we'll try and get it up there if I can get a hold of Keith.
 
 Stay right where you are, my guest, who is a monster hunter, Peter von Puttkamer. We'll be right back.
 
@@ -1754,7 +1754,7 @@ Certainly is. Good morning, everybody. All right, we've got it up there right no
 
 Now we have to thank somebody out there for this. Stephen Moran, who apparently is copywriter, has a picture and provided it for us, including a close-up. And holy moly, if this doesn't, I don't care where you think that thing is, close in or far out, it's a pterodactyl. This is some kind of monster and was there during the World Trade Center attack. You go take a look for yourself on my website artbell.com right now. Peter's looking as we speak.
 
-Once me, this is a monster, and I don't know what else you'd call it something prehistoric, something paranormal. There maybe I don't know, but it's an extremely clear shot. Peter, were you able to bring that up on your computer?
+Once again, to me, this is a monster, and I don't know what else you'd call it something prehistoric, something paranormal. There maybe I don't know, but it's an extremely clear shot. Peter, were you able to bring that up on your computer?
 
 [02:33:15] Peter von Puttkamer:  
 I was yes, I've had a look at it.
@@ -2387,7 +2387,7 @@ No, I've had. Well, of course, you probably had this fellow Jack Lapseritis on y
 I don't.
 
 [03:19:49] Peter von Puttkamer:  
-Written a book called The Psychic Sasquatch, but he claims to have had several encounters with sasquatches that did actually speak to him. Some of the more hard nosed people like René Dahinden or Doctor Grover Krantz, they probably wouldn't go along with that.
+He's written a book called The Psychic Sasquatch, but he claims to have had several encounters with sasquatches that did actually speak to him. Some of the more hard nosed people like René Dahinden or Doctor Grover Krantz, they probably wouldn't go along with that.
 
 [03:20:08] Art Bell:  
 But I have recordings on the air.
@@ -2611,7 +2611,7 @@ No pizza.
 All right. Right now to reserve your copy of the April issue of the one and only After Dark newsletter. Don't miss out on important information about Planet X. Could it be the harbinger of massive Earth changes in 2003? Is the Earth hollow? Why did Admiral Byrd call for military backup at the North Pole? What is going on beneath the new Denver airport? It's all in the April issue of After Dark. Call now 1-888-727-5505 and you'll get 14 issues for the price of 12. That's 2 free, free. The number again 1-888-727-5505 or subscribe online at artbell.com. Just hit the yellow library link on the left menu. The secure
 
 [03:28:29] Ross Mitchell (recording):  
-To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [03:29:28] Art Bell:  
 It certainly is. Good morning, everybody. My guest is Peter von Puttkamer and in a moment we've got, I guess a colleague of hers, his rather, Jason Walton, who is a Caddy researcher. We'll find out what that is in just a moment. Stay right where you are.

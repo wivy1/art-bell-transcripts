@@ -374,10 +374,7 @@ Fifty-two. These experiences began when you were how old?
 Thirty-four.
 
 [00:43:22] Art Bell:  
-Eighteen
-
-[00:43:23] Art Bell:  
-Years ago.
+Eighteen years ago.
 
 [00:43:24] Jim Sparks:  
 Eighteen years ago, almost to the month, actually, as we speak.
@@ -728,13 +725,10 @@ Well, even you know what I didn't share earlier, and actually it was pretty neat
 You must have wondered at times about your sanity, did you?
 
 [01:37:17] Jim Sparks:  
-Yeah, but you know, I knew, you know how you know, and I I learned, you know, not not to talk about the stuff, to observe it, and you know something. If if you drop a rock on your toe and it hurts, that's real. And you know you you know there's things that or there's delusions. You can be delusional, or you can. What do they call that when people see things when when maybe they're what do they call that? Always get that one messed up. Well,
+Yeah, but you know, I knew, you know how you know, and I I learned, you know, not not to talk about the stuff, to observe it, and you know something. If if you drop a rock on your toe and it hurts, that's real. And you know you you know there's things that or there's delusions. You can be delusional, or you can. What do they call that when people see things when when maybe they're what do they call that? Always get that one messed up.
 
 [01:37:49] Art Bell:  
-They
-
-[01:37:50] Art Bell:  
-Are delusions.
+Well, there are delusions.
 
 [01:37:51] Jim Sparks:  
 And the other thing, when you see something like you can be like, let's say you were you you haven't had enough sleep, so you see a silly simple thing.
@@ -949,10 +943,7 @@ When I came to, I was in what looked like a foyer, but a huge foyer, huge hallwa
 Okay. They're they're almost treating you like a trustee in jail.
 
 [02:12:39] Jim Sparks:  
-Yeah, he got
-
-[02:12:40] Jim Sparks:  
-It.
+Yeah, he got it.
 
 [02:12:41] Jim Sparks:  
 Lead them. I mean, the words I remember specifically: lead them. And what am I leading them to slaughter? You know, a lot of things go come through your mind, of course.
@@ -1313,10 +1304,7 @@ For you went
 To the FBI.
 
 [02:53:16] Jim Sparks:  
-I
-
-[02:53:17] Jim Sparks:  
-Did, and they followed me right straight over there. That was in Houston. I I went into the office, and the way the office was set up over there, and I don't know if it's still the same now, but I can describe it. It was fenced, and I went. I parked inside the fenced area, and their car sat outside the fenced area, so they didn't even like budge from the FBI. They just sat out there in their car, and and then I made some not nice gestures at them as I was going up the steps to the front door, like I got you now. I thought I did.
+I did, and they followed me right straight over there. That was in Houston. I I went into the office, and the way the office was set up over there, and I don't know if it's still the same now, but I can describe it. It was fenced, and I went. I parked inside the fenced area, and their car sat outside the fenced area, so they didn't even like budge from the FBI. They just sat out there in their car, and and then I made some not nice gestures at them as I was going up the steps to the front door, like I got you now. I thought I did.
 
 [02:53:50] Art Bell:  
 So you got in. You got into the FBI building, and no doubt were given an appointment with an agent. Yeah. God, Jim, what did you say?
@@ -1331,10 +1319,7 @@ Sure.
 And I spoke well. And what he said was simple. He said, he said the FBI will only get involved in things like that. He says first. He said cults are perfectly legal. Okay. He said, however, the ones that are not legal. He said local law enforcement or your local law enforcement has to contact us first to say there's a problem. So what you need to do first is go to your local police. And then
 
 [02:55:47] Art Bell:  
-It sounds
-
-[02:55:48] Art Bell:  
-Exactly like what they would say.
+It sounds exactly like what they would say.
 
 [02:55:49] Jim Sparks:  
 That's what he told me. But I'll tell you what bothered me, Art. And he was nice to me. Okay. And I and I felt calm. Okay. So as and this really bothered me. And look, I'm not pointing fingers at this. I'm not one of those that do that. I don't want to say government conspiracy. I don't want to say this because there's an answer for that too with amnesty, and I can get into that if there's time. And all this is not coming from me. It's coming from higher minds than mine that I've been interacting with, but when he walked me to the door and he opened the door, and as I started to go down the steps, the car with the two guys was still sitting outside the fence, and he gave him a nod.

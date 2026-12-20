@@ -1196,12 +1196,12 @@ Because I mean, otherwise, you know, you're imparting a power to human beings th
 Well, I you know I talked to a caller earlier, Ed, who said we were talking about why remote viewing got, you know, basically axed? And I've always been sort of the view that it might be remote influencing that did the trick. And I can see the fear that would be associated with the possibility of somebody controlling your mind or the mind of a policymaker or something like that. And remote viewers don't like to talk too much about remote influencing, but
 
 [01:38:41] Edward A. Dames:  
-Well, we would have well, we tried it. We would have been glad to make it work. We would have loved to have made it work.
+Well, we would have well, we tried it. We would have been glad to make it work. We would have loved to have made it work. I'll talk a little bit more about that momentarily.
 
-[01:38:47] Art Bell:  
+[01:38:50] Art Bell:  
 Ingo says it can work.
 
-[01:38:48] Edward A. Dames:  
+[01:38:52] Edward A. Dames:  
 Yeah, it can work if it's done the right way. Yes, it can work. But that's not the reason the program was cut. The program was cut for two primary reasons. One, it was a hot potato.
 
 [01:39:03] Art Bell:  

@@ -201,10 +201,7 @@ I think what you were doing, Art, is an uncontrolled experiment, which has been 
 Here, here,
 
 [00:30:01] Larry Dossey:  
-And so I think we're just going to have to take a deep breath in my profession, in particular, and sort of lighten up and just say, "Look, we've we've misunderstood what consciousness is capable of doing." Here's the evidence. We're not justified any longer in ignoring this, particularly since this can make the difference in life and death in sick people. I mean, if this were just a a trivial outcome, I suppose that you could make a case that well, this is just too difficult. I don't want to go there. It's too challenging. But when people's lives and health are concerned, I think we are obligated ethically and morally to take this
-
-[00:30:42] Larry Dossey:  
-On.
+And so I think we're just going to have to take a deep breath in my profession, in particular, and sort of lighten up and just say, "Look, we've we've misunderstood what consciousness is capable of doing." Here's the evidence. We're not justified any longer in ignoring this, particularly since this can make the difference in life and death in sick people. I mean, if this were just a a trivial outcome, I suppose that you could make a case that well, this is just too difficult. I don't want to go there. It's too challenging. But when people's lives and health are concerned, I think we are obligated ethically and morally to take this on.
 
 [00:30:42] Art Bell:  
 I agree with you, but I started having concerns. You know, I was getting emails and faxes from people who say things like, "Oh, there's a horrid hurricane headed for Florida or North Carolina." Concentrate on having people change the course of this thing.
@@ -233,10 +230,7 @@ Right.
 Others want to go farther and say this is mediated by a superior being, God, goddess, Allah, or some other term. I can't imagine a scientific experiment art that would clarify this question. So I think we may be in the dark for an awful long time to come before we understand how this is mediated and what variables underlie it.
 
 [00:34:14] Larry Dossey:  
-Well, if if you had a large body of Christian people praying for an outcome, and you had a positive outcome, and then you had a large body of Buddhist people praying for a certain outcome, and you got that outcome. What would that say? Well, if I may, let me go back to that experiment at Duke by Dr. Mitchell Krucoff in the cardiac cath lab there and the hospital. They've actually recruited to be part of that prayer group many religions, and they've done that to prevent certain religions from claiming if the experiment works, claiming credit for it. In other words, they want a big mix. They want to prevent exactly what you just suggested, because already there have been claims made since the experimental evidence for prayer has been coming on board. There have been prayers, claims made by specific religions that they sort of, they sort of have a monopoly on this
-
-[00:35:16] Larry Dossey:  
-Stuff.
+Well, if if you had a large body of Christian people praying for an outcome, and you had a positive outcome, and then you had a large body of Buddhist people praying for a certain outcome, and you got that outcome. What would that say? Well, if I may, let me go back to that experiment at Duke by Dr. Mitchell Krucoff in the cardiac cath lab there and the hospital. They've actually recruited to be part of that prayer group many religions, and they've done that to prevent certain religions from claiming if the experiment works, claiming credit for it. In other words, they want a big mix. They want to prevent exactly what you just suggested, because already there have been claims made since the experimental evidence for prayer has been coming on board. There have been prayers, claims made by specific religions that they sort of, they sort of have a monopoly on this stuff.
 
 [00:35:17] Art Bell:  
 They were the ones who did it.
@@ -433,10 +427,7 @@ Then, what does that say about the nature of time? If there could be interventio
 [00:51:46] Larry Dossey:  
 What it means, in my judgment, is that time for this factor of the consciousness is not absolute; it's entirely relative. It is not linear and unidirectional. Time may be absolute and linear for that atomic clock you were describing earlier in the program, but for this aspect of the mind, timelessness, not time, is the premier factor.
 
-Let me give you an example of how this was made real to me in my practice. This this way of knowing in which people can acquire information outside the senses and bring it back in ways that may make them help them make smart decisions about their health. I had a patient who came into my office one morning, and she said, " I need your help. I'm scared to death." She said, " Last night I had a dream in which I saw three little white spots on my left ovary," and she said, " I'm afraid that that means cancer." This woman's examination was normal, so we decided to do a sonogram for pelvis. So I took her back and introduced her to the radiologist, and she made the mistake of telling him her dream, and he wasn't exactly into dreams, and and he ridiculed
-
-[00:53:04] Larry Dossey:  
-Her.
+Let me give you an example of how this was made real to me in my practice. This this way of knowing in which people can acquire information outside the senses and bring it back in ways that may make them help them make smart decisions about their health. I had a patient who came into my office one morning, and she said, " I need your help. I'm scared to death." She said, " Last night I had a dream in which I saw three little white spots on my left ovary," and she said, " I'm afraid that that means cancer." This woman's examination was normal, so we decided to do a sonogram for pelvis. So I took her back and introduced her to the radiologist, and she made the mistake of telling him her dream, and he wasn't exactly into dreams, and and he ridiculed her.
 
 [00:53:04] Art Bell:  
 Right.
@@ -837,10 +828,7 @@ Yeah, and it doesn't work.
 There's no way.
 
 [01:24:56] Larry Dossey:  
-No, no. Plus, even if you said that there was some sort of subtle signal that was so subtle we just haven't been able to detect it yet, that still wouldn't help us understand how you're going to have time displacement. So, and plus, there are other other possible signals also. For example, there's no diminution in the strength of telepathy with distance. It doesn't matter if you're at one inch or on the other side of the earth from somebody. So, all sorts of energetic signals fall off according to the inverse square law in physics. They get weaker the farther you get from the source. Telepathy doesn't behave like that. There's no evidence that it does. So we're beyond energy for another reason. We're beyond energy and energetic signals for yet another reason. You can't shield this
-
-[01:25:41] Larry Dossey:  
-Stuff.
+No, no. Plus, even if you said that there was some sort of subtle signal that was so subtle we just haven't been able to detect it yet, that still wouldn't help us understand how you're going to have time displacement. So, and plus, there are other other possible signals also. For example, there's no diminution in the strength of telepathy with distance. It doesn't matter if you're at one inch or on the other side of the earth from somebody. So, all sorts of energetic signals fall off according to the inverse square law in physics. They get weaker the farther you get from the source. Telepathy doesn't behave like that. There's no evidence that it does. So we're beyond energy for another reason. We're beyond energy and energetic signals for yet another reason. You can't shield this stuff.
 
 [01:25:42] Larry Dossey:  
 You can put the recipient or the sender in a in a Faraday cage, a lead-lined box that blocks for all intents and purposes electromagnetic signals of all of all sorts. But the signal of the telepathy gets through just as if the box wasn't there. So for many lines of reasoning, I think that we're going to have to go beyond this idea that there's any specific sort of energetic signal connecting distant individuals when they have telepathic or clairvoyant communications.
@@ -849,10 +837,7 @@ You can put the recipient or the sender in a in a Faraday cage, a lead-lined box
 Did you know that one of our astronauts? one of our Apollo 14 astronauts conducted experiments like that halfway to the moon. I'm sure, much to the chagrin of NASA, secretly conducted experiments which he declared to be successful.
 
 [01:26:28] Larry Dossey:  
-Yes, I
-
-[01:26:30] Larry Dossey:  
-Did.
+Yes, I did.
 
 [01:26:30] Art Bell:  
 And so there you are, wildcard line. You're on the air with Dr. Larry Dossey. Hi.
@@ -1045,10 +1030,7 @@ My radio is off.
 Okay, good.
 
 [01:43:08] Caller 6 (Pamela):  
-Oh, my TV's on. Hold
-
-[01:43:09] Caller 6 (Pamela):  
-On.
+Oh, my TV's on. Hold on.
 
 [01:43:09] Art Bell:  
 Okay.
@@ -1129,10 +1111,7 @@ Actually, the the most popular way is to use images and visualizations that have
 Okay, so once you had the training wheels come off, how did you apply that to your migraines?
 
 [01:50:32] Larry Dossey:  
-It became such a an innate, ingrained part of me that I didn't have to wait until I began to get a headache to do this. It became something that I incorporated automatically. It was it became intrinsic, so that the headaches just stopped. It wasn't that I waited till that warning sign and then turned on my biofeedback
-
-[01:50:56] Larry Dossey:  
-Skills.
+It became such a an innate, ingrained part of me that I didn't have to wait until I began to get a headache to do this. It became something that I incorporated automatically. It was it became intrinsic, so that the headaches just stopped. It wasn't that I waited till that warning sign and then turned on my biofeedback skills.
 
 [01:50:56] Art Bell:  
 Got you. All right, first time caller line. You're on the air with Doctor Larry Dossey. Hi.
@@ -1386,10 +1365,7 @@ I.
 You have a radio on, don't you?
 
 [02:07:21] Caller 11 (Bobby):  
-Oh, I'm sorry. I'm going to run out of the room quicker. I do suggest you check them out. They're kind of an ambient techno group. They're sort of the drug themselves. The music is. very layered and very sort of spiritual, as some of the bumper music you play. I don't
-
-[02:07:35] Caller 11 (Bobby):  
-Know.
+Oh, I'm sorry. I'm going to run out of the room quicker. I do suggest you check them out. They're kind of an ambient techno group. They're sort of the drug themselves. The music is. very layered and very sort of spiritual, as some of the bumper music you play. I don't know.
 
 [02:07:35] Art Bell:  
 Well, music is a drug.
@@ -1556,10 +1532,7 @@ Where are you?
 Chisholm, Minnesota.
 
 [02:13:29] Art Bell:  
-Chisholm, Minnesota. Glad to have
-
-[02:13:31] Art Bell:  
-You.
+Chisholm, Minnesota. Glad to have you.
 
 [02:13:32] Caller 15:  
 Well, I'm glad to be on. Calling because your guest kind of makes the way he feels is kind of like the the Bible has no credibility, and
@@ -1607,10 +1580,7 @@ Sure.
 Okay. Even in the New Testament, it states if a man has the the you know the belief of a mustard seed, he can move a mountain. I mean, a man has the ability to do these things. It's just that there's a higher power that's much more powerful. It's you know, I've been trying to get a hold of you for such a long time because it's such a complicated matter.
 
 [02:15:59] Art Bell:  
-It sure
-
-[02:16:00] Art Bell:  
-Is.
+It sure is.
 
 [02:16:00] Caller 15:  
 You have guests on. You you've done your Antichrist show.
@@ -1922,10 +1892,7 @@ Turn your radio off.
 Please turn your radio off, sir.
 
 [02:29:40] Caller 21:  
-Oh yeah, turn out our radio off. It's messed
-
-[02:29:43] Caller 21:  
-Up.
+Oh yeah, turn that radio off. It's messing it up.
 
 [02:29:44] Art Bell:  
 I'll wait while you turn it off.
@@ -1934,10 +1901,7 @@ I'll wait while you turn it off.
 Sorry. Sorry. You turn it way down, but where are you located at right now?
 
 [02:29:50] Art Bell:  
-Where do you think I
-
-[02:29:52] Art Bell:  
-Am?
+Where do you think I am?
 
 [02:29:52] Caller 21:  
 Well, I think you're out somewhere in Nevada.
@@ -2024,13 +1988,10 @@ You're giving me a parallel.
 Yeah, vegetables clean your system and all that. I know. What I'm trying to get at is okay. The people who's been talking about things about a year ago, I had a dream, and my I was in a big house with my family as children again. It was it was beautiful, and I went to the left, and there's a white door, and I opened it and walked up the stairs, and there's people up there in this room. They they were young again, and I asked him. I said, "Where we at?"
 
 [02:31:56] Art Bell:  
-Yeah, I've always
-
-[02:31:57] Art Bell:  
-Wondered about.
+Yeah, I've always wondered about that.
 
 [02:31:57] Caller 21:  
-You made it. I was almost to heaven.
+They said, "You made it." I was almost to heaven.
 
 [02:31:59] Art Bell:  
 I've got you. I I've always wondered about that. In other words, in heaven or in an afterlife, how would those who preceded us appear? As old and wrinkled and near death as they they were the moment they died, well, not likely. That wouldn't be very heavenly, would it? They would have to appear as we remembered them at their best. So, therefore, I guess we create our own environment over there. That's just about.
@@ -2185,10 +2146,7 @@ Oh, I'm sorry. Well,
 But you may ask me if you wish.
 
 [02:36:16] Caller 24 (Terry):  
-Okay. Well, I'm just going to make a comment. I've been in here on the redial, and was he speaking of just prayer for alternative medicine, or prayer and
-
-[02:36:33] Caller 24 (Terry):  
-Meditation?
+Okay. Well, I'm just going to make a comment. I've been in here on the redial, and was he speaking of just prayer for alternative medicine, or prayer and meditation?
 
 [02:36:35] Art Bell:  
 Meditation. Meditation. In other words, prayer is a word. You could you know concentrate on something to have an effect on something, like healing somebody, without it being specifically prayer, as you know, your local preacher might understand prayer.

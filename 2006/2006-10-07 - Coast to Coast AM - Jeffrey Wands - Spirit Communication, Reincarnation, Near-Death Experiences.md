@@ -593,7 +593,7 @@ I would think you said you were six.
 Yeah.
 
 [00:55:14] Art Bell:  
-I would think that would just scare the hell out of a situat-
+I would think that would just scare the hell out of us.
 
 [00:55:17] Jeffrey Wands:  
 It didn't because she was very friendly and she was like trying to calm me because I was about to get killed for doing what I was doing at that time.

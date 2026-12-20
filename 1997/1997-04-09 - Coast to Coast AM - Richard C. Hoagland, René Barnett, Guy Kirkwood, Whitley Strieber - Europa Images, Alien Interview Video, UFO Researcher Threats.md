@@ -445,10 +445,10 @@ Yeah, I think they probably did. In any case, that that was not to be. Whether f
 In
 
 [00:26:59] Whitley Strieber:  
-Any case, I would also like to talk a little bit about the poor people who were there because two of them were quite unique people in the world. It wasn't just an ordinary sort of garden variety group of witnesses like like me. I mean, I I don't have any. There's no physical evidence connected with my case, at least not yet. But with the case of Alice Levy and Jesse Long, they are unique people because their cases are substantiated by remarkable physical evidence. What
+Any case, I would also like to talk a little bit about the poor people who were there because two of them were quite unique people in the world. It wasn't just an ordinary sort of garden variety group of witnesses like like me. I mean, I I don't have any. There's no physical evidence connected with my case, at least not yet. But with the case of Alice Levy and Jesse Long, they are unique people because their cases are substantiated by remarkable physical evidence.
 
 [00:27:35] Art Bell:  
-Kind of what kind of physical?
+What kind of physical evidence?
 
 [00:27:36] Whitley Strieber:  
 Well, Jesse Long's implant has been studied here in Texas, and is probably the it is in fact the only implant that has ever been studied that has turned out to be intractable to scientific understanding,
@@ -1243,10 +1243,10 @@ Yeah,
 And they're doing it by putting us under the pressure of questions,
 
 [01:21:28] Art Bell:  
-And the pressure is increasing. And that's true. And again, you know, this this that's why I wrote this book because in society right now there's a big argument kind of going on about whether what I call the quickening, without boring everybody by defining it again simply a result of more media, and or whether it's real. And so I thought, you know, do some research and really come up with the answers and try and prove that it's not just more mass media and more communication. That by God, across the whole human spectrum, things are accelerating and we're moving toward something. I don't know what. I'm not a prophet. Tomorrow night, oh, a very rare interview tomorrow night with Elizabeth Clare Prophet. She is one. We'll ask her. But I'm not a prophet. I'm just a you know a talk show host who's been observing the news. And so I thought I would lay it out in this book. And when it gets out, it's going to make a lot of people kind of angry. I think. I
+And the pressure is increasing. And that's true. And again, you know, this this that's why I wrote this book because in society right now there's a big argument kind of going on about whether what I call the quickening, without boring everybody by defining it again simply a result of more media, and or whether it's real. And so I thought, you know, do some research and really come up with the answers and try and prove that it's not just more mass media and more communication. That by God, across the whole human spectrum, things are accelerating and we're moving toward something. I don't know what. I'm not a prophet. Tomorrow night, oh, a very rare interview tomorrow night with Elizabeth Clare Prophet. She is one. We'll ask her. But I'm not a prophet. I'm just a you know a talk show host who's been observing the news. And so I thought I would lay it out in this book. And when it gets out, it's going to make a lot of people kind of angry, I think.
 
 [01:22:31] Whitley Strieber:  
-Would agree with that, Arnold.
+I would agree with that, Art.
 
 [01:22:33] Art Bell:  
 Yeah, kind of angry.

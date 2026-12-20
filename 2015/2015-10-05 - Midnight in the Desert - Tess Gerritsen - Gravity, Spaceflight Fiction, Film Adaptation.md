@@ -461,7 +461,7 @@ What was the rep of the judge that would
 We don't know. I mean, as far as I didn't,
 
 [00:37:20] Art Bell:  
-I'm not asking for the name. I'm asking for the rep. There must be some sort of reputation that made them think we've got it in the bag.
+I'm not asking for the name. I'm asking for the rep. There must have been some sort of reputation that made them think we've got it in the bag.
 
 [00:37:28] Tess Gerritsen:  
 I don't know. I don't know whether it's that or whether they came up with some strategy that they thought could win.

@@ -2357,7 +2357,7 @@ Well, there's a lot of truth there.
 Yeah.
 
 [02:15:09] Robert O. Dean:  
-There, you know, the Constitution is in tatters, but maybe it's not too late. NASA is sitting on top of some of the biggest stories in human history. Just to give you an example of this national security state, how that has become. Did you know that they have photographed a boat on Mount Ararat, and it's been classified top secret?
+There, you know, the Constitution is in tatters, but maybe it's not too late. NASA is sitting on top of some of the biggest stories in human history. Just to give you an example of this national security state, how bad it's become. Did you know that they have photographed a boat on Mount Ararat, and it's been classified top secret?
 
 [02:15:30] Art Bell:  
 Well, I certainly have seen the photograph, Robert.

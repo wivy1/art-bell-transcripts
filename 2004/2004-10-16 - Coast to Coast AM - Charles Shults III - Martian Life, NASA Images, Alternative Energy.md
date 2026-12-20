@@ -574,7 +574,19 @@ Yes, it is. And in fact, because of the fact there is much more water there than
 Well, we have lots of practice in warming planets, don't we?
 
 [01:15:21] Charles Shults III:  
-Yeah, we certainly do. We seem to be practicing nicely on this one. Well, that brings me to another interesting point. You know, we had three major hurricanes here, and I live in Orlando, Florida. Yes. And I have to admit that during those hurricanes, I thought about your movie, which I saw, and I found it was quite entertaining. It was entertaining. Of course, it was an exaggeration, but
+Yeah, we certainly do. We seem to be practicing nicely on this one. Well, that brings me to another interesting point. You know, we had three major hurricanes here, and I live in Orlando, Florida.
+
+[01:15:32] Art Bell:  
+Yes.
+
+[01:15:33] Charles Shults III:  
+And I have to admit that during those hurricanes, I thought about your movie, which I saw, and I found it was quite entertaining.
+
+[01:15:39] Art Bell:  
+It was entertaining. Of course, it was an exaggeration.
+
+[01:15:42] Charles Shults III:  
+But it has a message.
 
 [01:15:44] Art Bell:  
 But it has a message. That's right. And we're increasingly seeing signs that the ocean currents that drive in part our climate are changing radically. And when you look at the North Pole and you look at the South Pole, and you look at them over, say, 10 years, if you don't get rocked back in your seat and go, "Oh my God," you know, the top and the bottom of the world appear to be melting.

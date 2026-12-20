@@ -2235,10 +2235,10 @@ So you're asking how to pay for all what?
 All the large group. It's quite a problem, and the TM movement isn't what it used to be financially.
 
 [02:29:21] Art Bell:  
-I see what you're saying. So motivating and organizing and doing all of that, doctor, he's saying, how do you?
+I see what you're saying. So motivating and organizing and doing all of that, doctor, he's saying, how do you pay for that?
 
 [02:29:29] Garland Landrith:  
-Well, I think it cost. According to what David Lynch is trying to do is really fascinating. He's trying to get enough people meditating in one spot. We they calculated it out for the price of one B-1 bomber, we could do it.
+Well, I think it costs, according to what David Lynch is trying to do. It's really fascinating. He's trying to get enough people meditating in one spot. We they calculated it out for the price of one B-1 bomber, we could do it.
 
 [02:29:44] Art Bell:  
 People always compare things to a B-1.
