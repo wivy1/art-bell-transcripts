@@ -1091,7 +1091,7 @@ Fair enough. Well, that may be, but I mean, I just offered that as a, you know, 
 Oh yes.
 
 [01:24:20] Seth Shostak:  
-And their fate has been somewhat different than that of the Incas, for example, when their contact with a an outside civilization meant that their culture really went away. But in the case of the Japanese, they were able to import what they wanted, and you know, they're importing more and more. That may be our situation, but you know, all of that assumes that we can understand what the extraterrestrials are saying, and we can somehow fit it in. I don't know that's true, but you know, I for one, if they got on the radio and told us, "Look, here's how you can cure death, and here's how you can get along, and stuff like that," I'd listen.
+And their fate has been somewhat different than that of the Incas, for example, when their contact with a an outside civilization meant that their culture really went away. But in the case of the Japanese, they were able to import what they wanted, and you know, they're importing more and more, if you will. But that may be our situation, but you know, all of that assumes that we can understand what the extraterrestrials are saying, and we can somehow fit it in. I don't know that's true, but you know, I for one, if they got on the radio and told us, "Look, here's how you can cure death, and here's how you can get along, and stuff like that," I'd listen.
 
 [01:24:58] Art Bell:  
 You are well aware, though, that there is a slice of the religious world out there that views humanity as the only intelligent life out to the 15 billion year starting point or the Big Bang point, and they would be extremely disturbed by information that there were others. You do well understand there is that group.

@@ -1052,7 +1052,7 @@ System, a system. For example, you believe that the creator or our creator could
 Well, that's interesting. It's not actually something that I believe, but it's a theory that I've read and I find it quite interesting.
 
 [01:49:59] Art Bell:  
-Well, it's because it fits in with what I think you do believe, right? It it it it.
+Well, it's because it fits in with what I think you do believe, right?
 
 [01:50:04] Adair Butchins:  
 The paper actually was written by Edward R. Harrison, the University of Massachusetts. He addresses a connection between black holes and intelligent life. He proposes that our universe was created by superior intelligences existing in another physical universe, in which the constants of physics are finely tuned, and therefore essentially similar to our own.

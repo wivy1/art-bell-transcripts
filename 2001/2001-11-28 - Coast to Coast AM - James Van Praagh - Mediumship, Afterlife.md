@@ -2186,7 +2186,7 @@ Hi. Hello. Hello. Hello.
 Yes, go ahead, ma'am.
 
 [02:25:23] Caller 16:  
-Hoping it's me, it's on.
+I'm hoping it's me that's on.
 
 [02:25:24] Art Bell:  
 It is.

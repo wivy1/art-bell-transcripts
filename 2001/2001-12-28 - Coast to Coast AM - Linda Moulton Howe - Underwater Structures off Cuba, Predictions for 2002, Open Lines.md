@@ -2101,7 +2101,7 @@ My prediction is Al Gore is going to come up and reinvent the cheeseburger, and 
 Al Gore is going to revolutionize the cheeseburger.
 
 [02:01:26] Caller 22:  
-Yes, it's going to be environmental friendly. Call it Slick Willie Sliders.
+Yes, it's going to be environmental friendly, and he's going to call it Slick Willie Sliders.
 
 [02:01:32] Art Bell:  
 Yeah, I knew I wasn't putting that down. I didn't even start writing. Usually these guys who have these things that turn into jokes, you know, I don't officially record them. He just blew his chance to have a real prediction. You know, usually they sucker me, and I'm writing. You know, Al Gore. This, and then I have to end up erasing it. I was onto this guy. Wildcard line, you're on the air. Hello.
@@ -2845,7 +2845,7 @@ Okay.
 After that guy said,
 
 [02:27:04] Art Bell:  
-It'll more than likely Jim Rome came to you in your sleep or something.
+It wasn't like Jim Rome came to you in your sleep or something?
 
 [02:27:09] Caller 32:  
 Yes, sir.
@@ -3025,7 +3025,7 @@ Yeah.
 Yep.
 
 [02:35:55] Caller 35:  
-Thugging number out of this one.
+Do I get a number out of this one?
 
 [02:35:56] Art Bell:  
 That's not a prediction.

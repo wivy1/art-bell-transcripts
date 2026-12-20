@@ -401,7 +401,7 @@ That is a big. That is a big difference. Wow.
 And and how many mothers do you talk to that tell you you know their their child has done this or said this and they don't know where it because they look at them
 
 [00:33:30] Art Bell:  
-So so so so then doctor maybe all of these alien abductions and this interaction between aliens and humans I mean so many researchers think it's for genetic purposes favoring them or favoring us but genetic because of the examination of reproduction, reproductive organs, that kind of thing. The cows, all of that, the genetics there. All of this perhaps could be to our benefit in the sense that right before our very eyes, they're changing us.
+So then doctor maybe all of these alien abductions and this interaction between aliens and humans I mean so many researchers think it's for genetic purposes favoring them or favoring us but genetic because of the examination of reproduction, reproductive organs, that kind of thing. The cows, all of that, the genetics there. All of this perhaps could be to our benefit in the sense that right before our very eyes, they're changing us.
 
 [00:34:08] Roger Leir:  
 Well, I tell you, I tend to lean in that direction, but I hate to use the word all because, as you know, folks like David Jacobs, a very you know famous, well-respected researcher.
@@ -2734,7 +2734,7 @@ They did not help Bill Clinton get elected.
 Right,
 
 [02:42:02] Richard C. Hoagland:  
-They were incredibly, shall we say, put off by Mr. Clinton. Part of the backlash, part of the political war that we have, which is called the cultural divide. People like Bill Bennett is between the the the the state of values as held by that constituency versus what they perceive to be the liberals, the Hollywood left, et cetera, et cetera. You're seeing it again reflected in the last tortured days of the California recall campaign. That divide on cultural values, I have believed for quite a while, is politically what's holding up the train here, and the only way to get past this station is to directly confront it. Show mainstream Christians this is not against their religion, and in fact, it could enhance their religion. But we're not going to know unless we go.
+They were incredibly, shall we say, put off by Mr. Clinton. Part of the backlash, part of the political war that we have, which is called the cultural divide. People like Bill Bennett is between the state of values as held by that constituency versus what they perceive to be the liberals, the Hollywood left, et cetera, et cetera. You're seeing it again reflected in the last tortured days of the California recall campaign. That divide on cultural values, I have believed for quite a while, is politically what's holding up the train here, and the only way to get past this station is to directly confront it. Show mainstream Christians this is not against their religion, and in fact, it could enhance their religion. But we're not going to know unless we go.
 
 [02:42:56] Art Bell:  
 So you're going to try and demonstrate this, in essence, to the political powers that be that they need not be afraid of this. It's going to be your goal, right?

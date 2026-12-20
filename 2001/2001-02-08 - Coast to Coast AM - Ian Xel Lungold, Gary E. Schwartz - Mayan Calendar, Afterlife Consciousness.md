@@ -2174,7 +2174,7 @@ That's what we have heard.
 You mean on the way?
 
 [02:52:57] Gary E. Schwartz:  
-On the way, but after someone's died.
+I don't know what's on the way, but after someone's died.
 
 [02:52:59] Art Bell:  
 Oh, I see. You said even between here and there. I thought you meant in transit.

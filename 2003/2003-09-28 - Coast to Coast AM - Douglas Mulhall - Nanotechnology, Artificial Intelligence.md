@@ -1232,7 +1232,7 @@ Art, you're absolutely right, and the reply that is given to that by people who 
 There's absolutely no question about it. I mean, this is an incredibly powerful future we're talking about. I just, I guess, I fully understand that that power it can be wielded in in any way at all.
 
 [02:01:42] Douglas Mulhall:  
-There's no question that that that human beings' power to make a big mess is going to exponentially increase. But the the the the missing part of the argument that we won't be able to handle it is that our intelligence is somehow going to stay the same. And it's it what these people are arguing, and I tend to agree with them, is that human intelligence is going to start to evolve as quickly as these technologies do. And this means, as you said at the top of the program, Art, It's not going to transform just what we do, but also what we are.
+There's no question that that that human beings' power to make a big mess is going to exponentially increase. But the missing part of the argument that we won't be able to handle it is that our intelligence is somehow going to stay the same. And it's it what these people are arguing, and I tend to agree with them, is that human intelligence is going to start to evolve as quickly as these technologies do. And this means, as you said at the top of the program, Art, It's not going to transform just what we do, but also what we are.
 
 [02:02:22] Art Bell:  
 Oh yes.

@@ -1567,7 +1567,7 @@ Yes,
 It would take it would have taken us about twenty days. Now, if you spend that amount of time in a comet tail, you're going to absorb whatever whatever is there. And now, astronomers like to point out, for example, that Earth passed through Halley's comet tail in 1910. But like I say, Halley's comet is a little poof ball. It's a little nothing. I'm talking about a big comet.
 
 [02:22:44] Art Bell:  
-All right, but what is what is but what is the assumption that that that that oil got deposited here or created a condition that made the oil here? What do you say?
+All right, but what is what is but what is the assumption that that oil got deposited here or created a condition that made the oil here? What do you say?
 
 [02:22:55] James McCanney:  
 No, the the hydrocarbons form just like the water forms in a comet tail from hydrogen and oxygen that's freely floating in the

@@ -350,7 +350,7 @@ That's why I do it because I feel a rush of energy when I do this work, which I 
 Oh, I'm glad you brought that up. One of the most interesting lines in the movie Contact, which I love so dearly, was when Jodie Foster was talking to this man of the cloth, and you know he asked her. In a moment of trying to get to the proof of things, he said, "Did you love your father?" And Jodie Foster said, "Oh yes, of course, deeply." And he said, "Prove it." She just stood there, wide-eyed. And of course, how do you prove that? There's no words that you can say that will prove that you love somebody. It's just something that is.
 
 [00:26:38] James Van Praagh:  
-It just is. It's a different language. And now when you ask people about skeptics, what do I say to skeptics? What can I say to skeptics? How can I describe it? You can't describe these things. They're feelings. How can you describe feelings? How can you describe?
+It just is. It's a different language. And now when you asked me before about skeptics, what do I say to skeptics? What can I say to skeptics? How can I describe it? You can't describe these things. They're feelings. How can you describe feelings? How can you describe?
 
 [00:26:51] Art Bell:  
 Well, you did a little bit of it because you've written a number one bestseller.
@@ -1253,7 +1253,7 @@ I mentioned earlier on the I was on my site early and I mentioned I'm going to b
 Oh, we will get a link up immediately, `vanpraagh.com`, and you've even got a chat room up there.
 
 [01:20:34] James Van Praagh:  
-Yes, I have a chat room. I'm going to have a members chat, and we do readings over the computer.
+Yes, I have a chat room. I'm going to have a members chat, and I'm going to do readings over the computer.
 
 [01:20:38] Caller 1 (Ryan):  
 Oh my gosh! Of course, now it'll be harder to get in touch with you.
@@ -1559,7 +1559,7 @@ Oh, great.
 Okay, my question is, I'm wondering what effect the collective consciousness and negativity have on weather. For example, are tornadoes a big ball of negative energy?
 
 [01:32:16] James Van Praagh:  
-Well, as I pointed out there in the book, I wrote about the consciousness of humankind affects many, many things, and I you know I can't say it affects weather or not I think of many, many factors involved. It certainly could. I think a lot of the events that on our Earth are affected by the consciousness of human beings, and I certainly do believe that. You ever notice around Christmas time? There's always a nicer feeling in the air.
+Well, as I pointed out there in the book, I wrote about the consciousness of humankind affects many, many things, and I you know I can't say it affects weather or not. I think there are many, many factors involved. It certainly could. I think a lot of the events that on our Earth are affected by the consciousness of human beings, and I certainly do believe that. You ever notice around Christmas time? There's always a nicer feeling in the air.
 
 [01:32:45] Caller 5:  
 Right. The holidays.
@@ -1856,7 +1856,7 @@ Oh, good.
 Well, there you are, ma'am. James, that brings to mind a question. She said when she was young that she would see unicorns or see, or and there's a lot of children that have imaginary, so-called imaginary friends. Now, does this mean that when we're born and early in our life, we're open, we're spiritually attuned and able to see these things, and they're as real as real can be then, and we slowly sort of tune them out as we get older?
 
 [01:44:45] James Van Praagh:  
-This is correct. And I put again, I reference my book. It's right in there. I write all about this in the book. In that, children when they're you know they're born, they're closer to the other side than we are as adults, and they are very open because babies, what do they rely on? You know, yet they cry, they feel things. They're relying their sensitivity. And as an actual, I have heard that there is an actual physical mechanism that happens in the brain. It's a shift around the age of six or seven that closes down.
+This is correct. And I put again, I reference my book. It's right in there. I write all about this in the book. In that, children when they're you know they're born, they're closer to the other side than we are as adults, and they are very open because babies, what do they rely on? You know, yet they cry, they feel things. They rely on their sensitivity. And as an actual, I have heard that there is an actual physical mechanism that happens in the brain. It's a shift around the age of six or seven that closes down.
 
 [01:45:17] Art Bell:  
 That starts to shut it down.
@@ -1985,7 +1985,7 @@ Ah. Ah, good question. I once did. I used to work with the police, and I had to 
 Oh my God,
 
 [01:51:33] James Van Praagh:  
-Bury them and put leaves on top and boulders. I stopped doing that, but that was that, and I stopped doing it. I couldn't take it. It was too much for me. There was one situation I did a reading with, which was very very interesting. There was a someone that came to me, and it was the lady and her husband died. Now I didn't know this, but he came through. I said, "You think this was a suicide?" And he says, "It was not a suicide." And she was shocked. And said, "What are you talking about?" I said, "Well, your husband is talking to me that there were two men responsible for his death." And I said, "He's talking about diamonds, and there was a fight about diamonds, and you found him in a field, didn't you?" She says, "Yes." And there was a gun. Yes. What happened was this man, as we found out, was working. He worked in a jewelry exchange, and two coworkers were in some kind of a cahoots, and they killed him. Wow. Made it look like a suicide, and it's the information that was gathered from that. The police listened to it, and they were able to apprehend the two men and announce serving jail time.
+Bury them and put leaves on top and boulders. I stopped doing that, but that was that, and I stopped doing it. I couldn't take it. It was too much for me. There was one situation I did a reading with, which was very very interesting. There was a someone that came to me, and it was the lady and her husband died. Now I didn't know this, but he came through. I said, "You think this was a suicide?" And he says, "It was not a suicide." And she was shocked. And said, "What are you talking about?" I said, "Well, your husband is talking to me that there were two men responsible for his death." And I said, "He's talking about diamonds, and there was a fight about diamonds, and you found him in a field, didn't you?" She says, "Yes." And there was a gun. Yes. What happened was this man, as we found out, was working. He worked in a jewelry exchange, and two coworkers were in some kind of a cahoots, and they killed him. Wow. Made it look like a suicide, and it's the information that was gathered from that. The police listened to it, and they were able to apprehend the two men, and they're now serving jail time.
 
 [01:52:39] James Van Praagh:  
 So isn't that wild?
@@ -2114,13 +2114,13 @@ How does a person like me learn the difference between when God's speaking me, s
 Ha ha.
 
 [01:56:31] James Van Praagh:  
-Aha. Well, you are God. Okay. If you just know that you are God, and that God is pure love, and you start learning to love yourself better, and you know you have to accept that, you have to become one one with yourself, and trust yourself more. You have to trust that loving within you. And I'm going to tell you an exercise to do which is going to help you. Okay. What I want you to do is I want you to write on a piece of butcher first name.
+Aha. Well, you are God. Okay. If you just know that you are God, and that God is pure love, and you start learning to love yourself better, and you know you have to accept that, you have to become one one with yourself, and trust yourself more. You have to trust that loving within you. And I'm going to tell you an exercise to do which is going to help you. Okay. What I want you to do is I want you to write on a piece of... What's your first name?
 
 [01:56:55] Art Bell:  
-Oh, she's gone. She's listening. Okay, good.
+Oh, she's gone. She's listening.
 
 [01:56:58] James Van Praagh:  
-What I would like her to do, and people can do this, they write "I love you" with their name. Okay, you put that on a mirror in the bathroom. You say it three times in the morning and three times at night when you're washing your face, brushing your teeth. Okay, what happens is the word "love," like I said earlier, is the fastest vibrational word we have. When you say that over and over again, it will start changing the energy field around you to one of the higher vibration of love, and you will begin. I've had people do this after like two or three weeks. You begin to feel very, very, very different, very self-confident, and it makes a major, major, profound change in one's life. How they feel about themselves.
+Okay, good. What I would like her to do, and people can do this, they write "I love you" with their name. Okay, you put that on a mirror in the bathroom. You say it three times in the morning and three times at night when you're washing your face, brushing your teeth. Okay, what happens is the word "love," like I said earlier, is the fastest vibrational word we have. When you say that over and over again, it will start changing the energy field around you to one of the higher vibration of love, and you will begin. I've had people do this after like two or three weeks. You begin to feel very, very, very different, very self-confident, and it makes a major, major, profound change in one's life. How they feel about themselves.
 
 [01:57:38] Art Bell:  
 Just one thing, James. When you do that, when you write on the mirror, for example, you must be sure to tell your partner in life what you're doing, right? Yeah.

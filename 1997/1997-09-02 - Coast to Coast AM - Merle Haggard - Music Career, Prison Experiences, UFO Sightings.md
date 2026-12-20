@@ -866,7 +866,7 @@ Yeah, he was big disc jockey in Las Vegas for a long time. Just you know, there'
 Yeah, a long time now, over ten years.
 
 [01:32:23] Merle Haggard:  
-I went in a big circle from Redding, California. I took off to find me a place to live and somewhere in the desert. And I just I went by like Tombstone and then turned left and went back over into Phoenix and saw some unusual things out there and couldn't find any place that wasn't taken. There's somebody living everywhere out there, and but there's an eye that looks like a UFO that's sitting over on top understand the capability of seeing 200 miles in all directions? Really, sitting up on top of this damn mountain over there, and I want to know what it is.
+I went in a big circle from Redding, California. I took off to find me a place to live and somewhere in the desert. And I just I went by like Tombstone and then turned left and went back over into Phoenix and saw some unusual things out there and couldn't find any place that wasn't taken. There's somebody living everywhere out there, and but there's an eye that looks like a UFO that's sitting over on top of the mountain just outside of Tombstone, Arizona. It has, I understand, the capability of seeing 200 miles in all directions? Really, sitting up on top of this damn mountain over there, and I want to know what it is.
 
 [01:33:11] Art Bell:  
 So do I now. I've never even heard of it. Yep. Anyway, look, I worked in rock and roll radio for 20 years, and I bounced all around. And I'm going to be absolutely bluntly honest with you. When I was younger, I hated country music. I hated country music.
@@ -1676,7 +1676,7 @@ Yeah, well, I tell you, the music that you wrote and sang and this is just incre
 All right, well, call. You know, I'm not about certain electrons. I'll take ' em. I won't let them go. I keep. I don't turn them away like or did something or another. Is there? It's you know, I'm a radio. I'm just so into radio. Merle's crazy that way. And is it that way with the guitar? I mean, do you get matched?
 
 [02:30:23] Merle Haggard:  
-Well, there's a lot of years of playing guitars that weren't quite right, and what wasn't right, I could fix it. And that's kind of what this new guitarist guy's talking about. It's a Connell Gibson. It's a
+Well, there's a lot of years of playing guitars that weren't quite right, and what wasn't right, I could fix it. And that's kind of what this new guitar this guy's talking about. It's a Connell Gibson. It's a
 
 [02:30:56] Art Bell:  
 Yeah, and no blame on the guitar.
@@ -1706,7 +1706,7 @@ Well, they build the best guitar in the world right now. I really believe that. 
 Oh my! Oh my! Really?
 
 [02:31:29] Merle Haggard:  
-And that's to do anything on a similar line of quality at all, and they're doing it.
+They're really good, you know. And that's to do anything on a similar line of quality at all, and they're doing it.
 
 [02:31:38] Art Bell:  
 Well, it's night, America.

@@ -520,61 +520,61 @@ So at this point, we'll just go ahead and pick it up as the tapes begin.
 [00:34:49] Art Bell:  
 All right. Here we go.
 
-[00:34:53] RoyAnne Rudolph (recording):  
+[00:34:53] Roy Ann Rudolph (recording):  
 County Dispatch, may I help you?
 
 [00:34:54] Unknown Speaker 1 (recording):  
 Yeah. Did you get any reports of any objects in the air about fifteen minutes ago?
 
-[00:35:00] RoyAnne Rudolph (recording):  
+[00:35:00] Roy Ann Rudolph (recording):  
 Yeah, somebody called in, but I'm not. I really don't know what that would be.
 
 [00:35:06] Unknown Speaker 1 (recording):  
 I don't know either, but it was very strange.
 
-[00:35:06] RoyAnne Rudolph (recording):  
+[00:35:06] Roy Ann Rudolph (recording):  
 Okay.
 
 [00:35:06] Unknown Speaker 1 (recording):  
 Looks like the back end of like one of them fighter planes. You know, like the flame coming out the back.
 
-[00:35:17] RoyAnne Rudolph (recording):  
+[00:35:17] Roy Ann Rudolph (recording):  
 Okay, was it just like moving at a slow rate of speed?
 
 [00:35:19] Unknown Speaker 1 (recording):  
 It wasn't a slow rate, it was a fast rate, but it was coming down.
 
-[00:35:22] RoyAnne Rudolph (recording):  
+[00:35:22] Roy Ann Rudolph (recording):  
 It was coming down.
 
 [00:35:25] Unknown Speaker 1 (recording):  
 Yeah.
 
-[00:35:25] RoyAnne Rudolph (recording):  
+[00:35:25] Roy Ann Rudolph (recording):  
 Like straight down or at an angle?
 
 [00:35:28] Unknown Speaker 1 (recording):  
 Like an angle.
 
-[00:35:29] RoyAnne Rudolph (recording):  
+[00:35:29] Roy Ann Rudolph (recording):  
 At an angle. Okay.
 
 [00:35:32] Unknown Speaker 1 (recording):  
 It was a real big one, though, in the back.
 
-[00:35:34] RoyAnne Rudolph (recording):  
+[00:35:34] Roy Ann Rudolph (recording):  
 Okay.
 
 [00:35:34] Unknown Speaker 1 (recording):  
 Flames.
 
-[00:35:35] RoyAnne Rudolph (recording):  
+[00:35:35] Roy Ann Rudolph (recording):  
 All right. I'll tell you what. We'll check with the airbase in Vienna and see if they have any report of anything in the area.
 
 [00:35:40] Unknown Speaker 1 (recording):  
 Yeah. Okay. Thank you.
 
-[00:35:44] RoyAnne Rudolph (recording):  
+[00:35:44] Roy Ann Rudolph (recording):  
 Okay. Bye. 996. 996. Report by CC. Actually, two calls in of a vehicle in the sky, unknown object above Sampson Drive. Have you noticed anything?
 
 [00:36:05] Unknown Speaker 2 (recording):  
@@ -610,49 +610,49 @@ Call public service, sir. I'll give you further.
 [00:36:41] Unknown Speaker 4 (recording):  
 Okay.
 
-[00:36:51] RoyAnne Rudolph (recording):  
+[00:36:51] Roy Ann Rudolph (recording):  
 County Dispatch.
 
 [00:36:52] Unknown Speaker 5 (recording):  
 Okay.
 
-[00:36:53] RoyAnne Rudolph (recording):  
+[00:36:53] Roy Ann Rudolph (recording):  
 Bob, I swear to God, four calls in on an unidentified object over Liberty.
 
 [00:36:59] Bob (recording):  
 Four calls.
 
-[00:37:00] RoyAnne Rudolph (recording):  
+[00:37:00] Roy Ann Rudolph (recording):  
 Four calls on an unidentified flying object.
 
 [00:37:03] Unknown Speaker 5 (recording):  
 Come on down, take a look. All right, we'll check it out.
 
-[00:37:06] RoyAnne Rudolph (recording):  
+[00:37:06] Roy Ann Rudolph (recording):  
 You want me to call the air base and see if there's anything in the area?
 
 [00:37:10] Unknown Speaker 5 (recording):  
 We'll take a look.
 
-[00:37:11] RoyAnne Rudolph (recording):  
+[00:37:11] Roy Ann Rudolph (recording):  
 I swear to God, you want to hear the call?
 
 [00:37:18] Unknown Speaker 5 (recording):  
 Come out here, too.
 
-[00:37:18] RoyAnne Rudolph (recording):  
+[00:37:18] Roy Ann Rudolph (recording):  
 You want to hear the call? Wait a minute, I'll let you hear the call. Stay on?
 
 [00:37:20] Unknown Speaker 5 (recording):  
 Ah, I believe you.
 
-[00:37:20] RoyAnne Rudolph (recording):  
+[00:37:20] Roy Ann Rudolph (recording):  
 No, I swear to God, listen.
 
 [00:37:21] Unknown Speaker 5 (recording):  
 Okay.
 
-[00:37:21] RoyAnne Rudolph (recording):  
+[00:37:21] Roy Ann Rudolph (recording):  
 Wait a minute.
 
 [00:37:28] Unknown Speaker 5 (recording):  
@@ -664,73 +664,73 @@ What's that?
 [00:37:30] Unknown Speaker 5 (recording):  
 Um, Margarita. Yeah, I know it's going to start coming off, but...
 
-[00:37:34] RoyAnne Rudolph (recording):  
+[00:37:34] Roy Ann Rudolph (recording):  
 Listen to this one. Here. Here.
 
 [00:37:37] Unknown Speaker 1 (recording):  
 Any objects in the air about 15 minutes ago?
 
-[00:37:40] RoyAnne Rudolph (recording):  
+[00:37:40] Roy Ann Rudolph (recording):  
 Mmm. You know, somebody called me in, but I'm... I really don't know what that would be.
 
 [00:37:46] Unknown Speaker 1 (recording):  
 I don't know either, but it was very strange.
 
-[00:37:49] RoyAnne Rudolph (recording):  
+[00:37:49] Roy Ann Rudolph (recording):  
 Okay.
 
 [00:37:50] Unknown Speaker 1 (recording):  
 Looked like the back end of a, like one of them fighter planes.
 
-[00:37:56] RoyAnne Rudolph (recording):  
+[00:37:56] Roy Ann Rudolph (recording):  
 Okay. Was it just like moving at a slow rate of speed?
 
 [00:37:58] Bob (recording):  
 Why don't you call the air base and see if they got-
 
-[00:38:00] RoyAnne Rudolph (recording):  
+[00:38:00] Roy Ann Rudolph (recording):  
 I'm stroking the hell out of this guy. Was it moving at slower speed? Did it dip directly down? I'm gonna start a freaking panic. You guys got freaking UFOs over there?
 
 [00:38:12] Bob (recording):  
 Yeah, ask them if they got any, uh... Spock's in town.
 
-[00:38:15] RoyAnne Rudolph (recording):  
+[00:38:15] Roy Ann Rudolph (recording):  
 Huh?
 
 [00:38:16] Bob (recording):  
 Ask them if Spock is in town.
 
-[00:38:19] RoyAnne Rudolph (recording):  
+[00:38:19] Roy Ann Rudolph (recording):  
 If Doc is in town?
 
 [00:38:20] Bob (recording):  
 Spock.
 
-[00:38:21] RoyAnne Rudolph (recording):  
+[00:38:21] Roy Ann Rudolph (recording):  
 Spock! Oh, you mean like Generations, Star Trek thing?
 
 [00:38:24] Bob (recording):  
 That's it.
 
-[00:38:24] RoyAnne Rudolph (recording):  
+[00:38:24] Roy Ann Rudolph (recording):  
 Smartass. I'll tell them they're filming the sequel right here in Liberty. Okay.
 
 [00:38:33] Bob (recording):  
 All right, let me know.
 
-[00:38:34] RoyAnne Rudolph (recording):  
+[00:38:34] Roy Ann Rudolph (recording):  
 You let me know. That's a lot of shit if you get a bucket. Who am I gonna call? Liberty?
 
 [00:38:39] Bob (recording):  
 He'll beam Toby up.
 
-[00:38:41] RoyAnne Rudolph (recording):  
+[00:38:41] Roy Ann Rudolph (recording):  
 Beam Toby up? They'd spit his ass so fast out of that freaking machine. Swear to God, this is our fourth or fifth call on it.
 
 [00:38:50] Bob (recording):  
 All right.
 
-[00:38:51] RoyAnne Rudolph (recording):  
+[00:38:51] Roy Ann Rudolph (recording):  
 All right, bye-bye.
 
 [00:39:00] Unknown Speaker 4 (recording):  
@@ -739,10 +739,10 @@ All right, bye-bye.
 [00:39:05] Unknown Speaker 3 (recording):  
 998, go ahead.
 
-[00:39:06] Tobe Melero (recording):  
+[00:39:06] Toby Meloro (recording):  
 I'll be in the area in about just 30 seconds here. Is there one particular block that's going over one area of the Sampson Road or drive?
 
-[00:39:22] RoyAnne Rudolph (recording):  
+[00:39:22] Roy Ann Rudolph (recording):  
 Okay, to our knowledge we've had four different calls and this particular one came over Sampson.
 
 [00:39:30] Unknown Speaker 4 (recording):  
@@ -863,7 +863,7 @@ Go, Kenny.
 That's- County dispatch, can I help you?
 
 [00:46:47] Stacey Adger (recording):  
-Hi, dear. This is Stacy from Thirty Three. This is going to sound really dumb. I hear Liberty Police are in an area that I got a call about a little bit ago. A woman called, claims she saw something in the-
+Hi, dear. This is Stacey from Thirty Three. This is going to sound really dumb. I hear Liberty Police are in an area that I got a call about a little bit ago. A woman called, claims she saw something in the-
 
 [00:46:59] Unknown Speaker 6 (recording):  
 Yeah.
@@ -889,85 +889,85 @@ Hold on, I'll let you talk to the Liberty Dispatcher.
 [00:47:19] Stacey Adger (recording):  
 Okay.
 
-[00:47:27] RoyAnne Rudolph (recording):  
+[00:47:27] Roy Ann Rudolph (recording):  
 County Dispatch, may I help you?
 
 [00:47:27] Stacey Adger (recording):  
-Hi, dear. This is Stacy from 33.
+Hi, dear. This is Stacey from 33.
 
-[00:47:30] RoyAnne Rudolph (recording):  
-Hi, Stacy, how are you?
+[00:47:30] Roy Ann Rudolph (recording):  
+Hi, Stacey, how are you?
 
 [00:47:31] Stacey Adger (recording):  
 I think I got one of you.
 
-[00:47:33] RoyAnne Rudolph (recording):  
+[00:47:33] Roy Ann Rudolph (recording):  
 Did you really?
 
 [00:47:34] Stacey Adger (recording):  
 This woman was almost...
 
-[00:47:36] RoyAnne Rudolph (recording):  
+[00:47:36] Roy Ann Rudolph (recording):  
 I'm sorry.
 
 [00:47:38] Stacey Adger (recording):  
 She saw something. She told me that the area was like Sampson Drive. There's a vacant field midway through the block.
 
-[00:47:47] RoyAnne Rudolph (recording):  
+[00:47:47] Roy Ann Rudolph (recording):  
 They're telling me this too, but I mean, it's I mean it's probably some weather balloon or something. You know what I mean? They're checking the area, but I really these UFO calls are getting out of hand.
 
 [00:47:58] Stacey Adger (recording):  
 I don't know what it is.
 
-[00:47:59] RoyAnne Rudolph (recording):  
+[00:47:59] Roy Ann Rudolph (recording):  
 If it was, what the hell would they come to Liberty for? There's no intelligent life in Liberty. Come on now. We're telling everybody they're doing a sequel to the what's that new Star Trek movie, Generation?
 
 [00:48:15] Stacey Adger (recording):  
 Bluish green, no noise,
 
-[00:48:16] RoyAnne Rudolph (recording):  
+[00:48:16] Roy Ann Rudolph (recording):  
 No noise.
 
 [00:48:17] Stacey Adger (recording):  
 It was low flying and took off.
 
-[00:48:19] RoyAnne Rudolph (recording):  
+[00:48:19] Roy Ann Rudolph (recording):  
 Oh come on!
 
 [00:48:22] Stacey Adger (recording):  
 Fifth Avenue.
 
-[00:48:23] RoyAnne Rudolph (recording):  
+[00:48:23] Roy Ann Rudolph (recording):  
 It's driving up Fifth Avenue Extension. Now there'll be. Oh Christ!
 
 [00:48:27] Stacey Adger (recording):  
 What? What? It came down and just swooped over it with a big glowing object.
 
-[00:48:34] RoyAnne Rudolph (recording):  
+[00:48:34] Roy Ann Rudolph (recording):  
 Well, we got four calls on it. The last guy said it was a fighter plane. So you tell me that I would do like a big, big news story on the water in Liberty and the effects on the people because these people are clearly afflicted. But I appreciate the tip. I'll let them know some more on it. I just I dispatched it because God only knows my luck. It would land here, abduct some people, and I would be in trouble for not dispatching.
 
 [00:48:59] Stacey Adger (recording):  
 I was impressed because I heard the way you dispatched it, and I said she's trying real hard not to break.
 
-[00:49:07] RoyAnne Rudolph (recording):  
+[00:49:07] Roy Ann Rudolph (recording):  
 I'm working with the biggest jokers on the force tonight, so it's real hard not to.
 
 [00:49:12] Stacey Adger (recording):  
 You lucky girl.
 
-[00:49:12] RoyAnne Rudolph (recording):  
+[00:49:12] Roy Ann Rudolph (recording):  
 Well, if we do run into a UFO, I swear I will call you personally.
 
 [00:49:17] Stacey Adger (recording):  
 Okay.
 
-[00:49:18] RoyAnne Rudolph (recording):  
+[00:49:18] Roy Ann Rudolph (recording):  
 We'll give you an exclusive.
 
 [00:49:19] Stacey Adger (recording):  
 Okay.
 
-[00:49:20] RoyAnne Rudolph (recording):  
+[00:49:20] Roy Ann Rudolph (recording):  
 Bye bye.
 
 [00:49:20] Stacey Adger (recording):  
@@ -1060,7 +1060,7 @@ All right, ma'am.
 [00:50:59] Unknown Speaker 3 (recording):  
 998, go ahead.
 
-[00:51:01] Tobe Melero (recording):  
+[00:51:01] Toby Meloro (recording):  
 Okay, a CC stopped me, said it appeared to be hovering about 50 feet off the ground heading towards Sodom Hutchings. I'm going to be checking that area. It's supposed to be a large object with a lot of lights on it.
 
 [00:51:15] Unknown Speaker 3 (recording):  
@@ -1190,7 +1190,7 @@ The other comment: fifty feet off the ground and large. Now that's not a star. I
 Well, let's call it the way it is. You know, the star explanation is pretty well trounced right here.
 
 [00:56:26] Art Bell:  
-Trounced, it's stomped upon and laughed at.
+It's not trounced, it's stomped upon and laughed at.
 
 [00:56:30] Kenny Young:  
 Okay, okay, we'll hand that to you. We'll give you that.
@@ -1246,85 +1246,85 @@ All right.
 [01:02:05] Unknown Speaker 10 (recording):  
 Youngstown Air Traffic Control Tower.
 
-[01:02:07] RoyAnne Rudolph (recording):  
-Yes, sir. This is Royanne from Liberty Township Police Department. Youngstown, Ohio. We have reported some flying object in our jurisdiction in our area above the Sampson Drive to Fifth Avenue extension area. I could not give you any kind of traffic, you know, direction that would help you know that area. Do you know of anything that should be in our airspace this time, close to the ground? This is not a prank call. I swear, you can call me back and verify.
+[01:02:07] Roy Ann Rudolph (recording):  
+Yes, sir. This is Roy Ann from Liberty Township Police Department. Youngstown, Ohio. We have reported some flying object in our jurisdiction in our area above the Sampson Drive to Fifth Avenue extension area. I could not give you any kind of traffic, you know, direction that would help you know that area. Do you know of anything that should be in our airspace this time, close to the ground? This is not a prank call. I swear, you can call me back and verify.
 
 [01:02:33] Unknown Speaker 10 (recording):  
 Look at the radar scope, and I go 60 miles diameter of Youngstown, and there is nothing out there.
 
-[01:02:38] RoyAnne Rudolph (recording):  
+[01:02:38] Roy Ann Rudolph (recording):  
 Oh shit!
 
 [01:02:38] Unknown Speaker 10 (recording):  
 Not even anything else high.
 
-[01:02:43] RoyAnne Rudolph (recording):  
+[01:02:43] Roy Ann Rudolph (recording):  
 We've got five, five accounts, five calls in on this.
 
 [01:02:45] Unknown Speaker 10 (recording):  
 Yeah.
 
-[01:02:46] RoyAnne Rudolph (recording):  
+[01:02:46] Roy Ann Rudolph (recording):  
 Something flying in our area that's low to the ground. Would you be able to monitor like a Cessna or something with a light on it?
 
 [01:02:52] Unknown Speaker 10 (recording):  
 Well, if it was- Do you mean visibly?
 
-[01:02:56] RoyAnne Rudolph (recording):  
+[01:02:56] Roy Ann Rudolph (recording):  
 No. With the radar.
 
 [01:02:59] Unknown Speaker 10 (recording):  
 Oh, with the radar, it depends on how high it is, where they are.
 
-[01:03:08] RoyAnne Rudolph (recording):  
+[01:03:08] Roy Ann Rudolph (recording):  
 Okay, now I gotta go over here and tell them something, and I don't want to say you couldn't find anything. Is there any like clause I might use, and it like personal aircraft or something that might be used at night or something?
 
 [01:03:19] Unknown Speaker 10 (recording):  
 Could be, you know, just could be anything. As far as any kind of helicopter traffic, anything down low, they don't have any kind of requirements to.
 
-[01:03:28] RoyAnne Rudolph (recording):  
+[01:03:28] Roy Ann Rudolph (recording):  
 It made no noise.
 
 [01:03:28] Unknown Speaker 10 (recording):  
 Unless they're coming into the airport.
 
-[01:03:31] RoyAnne Rudolph (recording):  
+[01:03:31] Roy Ann Rudolph (recording):  
 Okay, so you have no communications with helicopters. It could be something like that.
 
 [01:03:36] Unknown Speaker 10 (recording):  
 That could be helicopters. The helicopters particularly.
 
-[01:03:39] RoyAnne Rudolph (recording):  
+[01:03:39] Roy Ann Rudolph (recording):  
 All right, I'm buying this 100%.
 
 [01:03:42] Unknown Speaker 10 (recording):  
 Are you know, is that location anywhere near a hospital?
 
-[01:03:46] RoyAnne Rudolph (recording):  
+[01:03:46] Roy Ann Rudolph (recording):  
 We are close to a hospital, but the location is away from. As low as they said it was to the ground, it would be approximately five miles away from the hospital. We're closer to that end of town. Is closer like out towards the Vienna line, Vienna Airbase area, and that's what I thought maybe it was related to.
 
 [01:04:03] Unknown Speaker 10 (recording):  
 Yeah, we haven't had anything go on. You know, nothing come from that direction.
 
-[01:04:10] RoyAnne Rudolph (recording):  
+[01:04:10] Roy Ann Rudolph (recording):  
 Okay.
 
 [01:04:11] Unknown Speaker 10 (recording):  
 Been here for half an hour.
 
-[01:04:12] RoyAnne Rudolph (recording):  
+[01:04:12] Roy Ann Rudolph (recording):  
 I'm gonna.
 
 [01:04:12] Unknown Speaker 10 (recording):  
 Like this. Guys just go out here northbound, climbed up high, and nothing's going on over there.
 
-[01:04:18] RoyAnne Rudolph (recording):  
+[01:04:18] Roy Ann Rudolph (recording):  
 Okay, I am gonna advise you of this. You could take it and file it under G into your garbage can if you want to. We've got accounts of this. Hold one second for me. I've got four to six calls. Hold on one second. Okay, at this time I've had four to six calls come in about a lit object, well lit object, blue green lights hovering above the area of Sampson Drive and Fifth Avenue. The object was low to the ground, did not make any noise, hovered there for some time, then continued moving down the Fifth Avenue extension. Slowed. My unit was out. He caught something he thought was red. Somebody described it as the end of a fighter pilot plane. I don't know what the hell kind of lines of continuity they're drawing here. I don't see any, but this is what I was advised of. So I wanted to call.
 
 [01:05:29] Unknown Speaker 10 (recording):  
 Okay, well, you know, we don't. We I have a. If I was downstairs in the radar room, I would have a binder with some phone numbers to have some eight hundred numbers as far as unidentified flying object reports and things like that. If you wish, you can. Well, you know, during business hours. I like I said, I don't know. No, I don't see anything out there. Nothing on the radar scope. Haven't seen anything, and you know, we don't really do anything with the information.
 
-[01:05:53] RoyAnne Rudolph (recording):  
+[01:05:53] Roy Ann Rudolph (recording):  
 Okay, I just I thought I'd pass along in case somebody was maybe flying without permission and you know night flying or something like that. I didn't know what was going on, but as long as I've done my job, passing along, and I don't want to sound like a crackpot, but that's what we've got in so far. Okay, thank you. Bye.
 
 [01:06:17] Toby Meloro (recording):  
@@ -1795,163 +1795,163 @@ Fire away.
 [01:23:28] Toby Meloro (recording):  
 Back to UFO. I saw it.
 
-[01:23:36] RoyAnne Rudolph (recording):  
+[01:23:36] Roy Ann Rudolph (recording):  
 Did you really?
 
 [01:23:38] Toby Meloro (recording):  
 But it was red, I don't know. You people say it's blue.
 
-[01:23:39] RoyAnne Rudolph (recording):  
+[01:23:39] Roy Ann Rudolph (recording):  
 Right.
 
 [01:23:39] Toby Meloro (recording):  
 I pull up to this.
 
-[01:23:40] RoyAnne Rudolph (recording):  
+[01:23:40] Roy Ann Rudolph (recording):  
 The county just saw it too.
 
 [01:23:40] Toby Meloro (recording):  
 He flagged me down. He goes. Hey, this thing's hovering right, right over Sodom Hutchings. It just came over my house. Right. I said, Are you serious? Oh yeah. Right. Then you tell me you got a report of it on Fifth Avenue Extension, right?
 
-[01:23:49] RoyAnne Rudolph (recording):  
+[01:23:49] Roy Ann Rudolph (recording):  
 Yeah.
 
 [01:23:49] Toby Meloro (recording):  
 Right by Connie Metzinger's house, and I looked towards Fifth Avenue Extension.
 
-[01:23:54] RoyAnne Rudolph (recording):  
+[01:23:54] Roy Ann Rudolph (recording):  
 Huh.
 
 [01:23:55] Toby Meloro (recording):  
 You could see a red glow up in the sky. It was huge. It was like huge.
 
-[01:23:59] RoyAnne Rudolph (recording):  
+[01:23:59] Roy Ann Rudolph (recording):  
 See, but they're telling me blue green because the media call. This woman was crying hysterically. She's like, Oh my god! And she's screaming. And they're like, Oh god! They call me, and I'm laughing it off because I can't, you know, I'm not going to cause a panic. We don't know if they're for something. No, because Toby, I swear to God, we got seven to eight calls on this UFO.
 
 [01:24:21] Toby Meloro (recording):  
 Wow, what they're doing, they're scanning us.
 
-[01:24:23] RoyAnne Rudolph (recording):  
+[01:24:23] Roy Ann Rudolph (recording):  
 No, I'm telling you what, they were coming in at the same time. They were coming at the same time.
 
 [01:24:29] Toby Meloro (recording):  
 Well, anyway, I see this-
 
-[01:24:29] RoyAnne Rudolph (recording):  
+[01:24:29] Roy Ann Rudolph (recording):  
 And the county saw it. Somebody from the county saw it.
 
 [01:24:32] Toby Meloro (recording):  
 Really?
 
-[01:24:33] RoyAnne Rudolph (recording):  
+[01:24:33] Roy Ann Rudolph (recording):  
 I think Pete Lusick saw it because he came across his channel. He goes, "See that big freaking thing in the sky with the lights." And at first we thought they were making fun of us, but they went to another channel to do it because they didn't want to be on their main.
 
 [01:24:45] Toby Meloro (recording):  
 Well, with me, I saw this big red sun glow in the sky.
 
-[01:24:48] RoyAnne Rudolph (recording):  
+[01:24:48] Roy Ann Rudolph (recording):  
 Well, that's what the guy said. He said it looked like fighter pilot lights in the back of the tail of a bomber.
 
 [01:24:52] Toby Meloro (recording):  
 Yeah, that's what it looked.
 
-[01:24:53] RoyAnne Rudolph (recording):  
+[01:24:53] Roy Ann Rudolph (recording):  
 And I said, you know, I said, well, maybe it's a weather balloon. Well, I called up and Toby, I swear to you, I was laughing it off, and I thought, well, he's going to say weather balloon or something, but he says, no, I don't. He says we have nothing because we have, and he's giving, he's trying to give me numbers to report it, and I'm taking, I'm saying no, I don't want any numbers. He's going well. He goes, you know, I don't have anything in a 60-mile radius of Youngstown. He goes, I'm looking at the radar right now.
 
 [01:25:19] Toby Meloro (recording):  
 Well, this thing wasn't more than about 50 feet off the ground.
 
-[01:25:21] RoyAnne Rudolph (recording):  
+[01:25:21] Roy Ann Rudolph (recording):  
 Well, that's what I told him. I said this is low to the ground. I said you might not pick it up. I said, you know, I said he goes, well, maybe it's a helicopter. I said, well, I heard from four people something that low to the ground would be making a hell of a noise.
 
 [01:25:32] Toby Meloro (recording):  
 This thing wasn't making no noise.
 
-[01:25:35] RoyAnne Rudolph (recording):  
+[01:25:35] Roy Ann Rudolph (recording):  
 I know.
 
 [01:25:35] Toby Meloro (recording):  
 Because I rolled down when I called the glove. I rolled down my window. I didn't hear a sound. The only thing I heard was my car.
 
-[01:25:42] RoyAnne Rudolph (recording):  
+[01:25:42] Roy Ann Rudolph (recording):  
 Well, what was? What was? Was it moving or was it just?
 
 [01:25:45] Toby Meloro (recording):  
 Yeah, it was glowing. It was moving. You could see it like up in the air, glowing and getting further away from me. That's why I had to go all the way down Overbrook and cut over to get on Fifth Avenue. But as soon as I turned on Fifth Avenue, I didn't see it.
 
-[01:26:00] RoyAnne Rudolph (recording):  
+[01:26:00] Roy Ann Rudolph (recording):  
 Did Bob see it?
 
 [01:26:01] Toby Meloro (recording):  
 No.
 
-[01:26:01] RoyAnne Rudolph (recording):  
+[01:26:01] Roy Ann Rudolph (recording):  
 Did Steve see it?
 
 [01:26:01] Toby Meloro (recording):  
 No. I'm the only one that saw it.
 
-[01:26:04] RoyAnne Rudolph (recording):  
+[01:26:04] Roy Ann Rudolph (recording):  
 Well, there was about ten other people in Liberty who were just swearing up and down. They saw a UFO.
 
 [01:26:07] Toby Meloro (recording):  
 I heard the police.
 
-[01:26:08] RoyAnne Rudolph (recording):  
+[01:26:08] Roy Ann Rudolph (recording):  
 Oh, they'll have a ball with it because I mean they called already. Well, what did they? Did you guys locate anything? Yeah. Well, they're like, you know, they're like. People are serious. They're very upset. I'm like, well, it's got to be a weather balloon or something. And I knew it wasn't a weather balloon because it, you know,
 
 [01:26:24] Toby Meloro (recording):  
 Well, FAA would know about it. Faust said it was green and blue lights.
 
-[01:26:28] RoyAnne Rudolph (recording):  
+[01:26:28] Roy Ann Rudolph (recording):  
 Green? Well, no, the media said it was green and blue lights. I had a man who said it's huge and it doesn't make any noise.
 
 [01:26:35] Toby Meloro (recording):  
 That's what I saw.
 
-[01:26:37] RoyAnne Rudolph (recording):  
+[01:26:37] Roy Ann Rudolph (recording):  
 And I said, well, I said, could it be like a weather balloon? He goes, no. He goes, these lights are incredibly bright. He goes, and this thing is just. He goes, and this thing's just hovering. It's not moving. And I said, well, maybe it's a private plane or something.
 
 [01:26:50] Toby Meloro (recording):  
 This thing, whatever it was, lit up. I mean, literally lit up. You could stand. If you were underneath it, you could see. It would be like daylight, but red light.
 
-[01:26:59] RoyAnne Rudolph (recording):  
+[01:26:59] Roy Ann Rudolph (recording):  
 Well, I logged it. I knew this is coming back up. I knew everybody and their brother is going to be calling tomorrow. And I'm like, I logged it.
 
 [01:27:07] Toby Meloro (recording):  
 And I saw it. Oh my god.
 
-[01:27:09] RoyAnne Rudolph (recording):  
+[01:27:09] Roy Ann Rudolph (recording):  
 No, I didn't log. You saw it. They're going to be pulling that tape. We're all going to get our asses shucked. You watch, federal government will come on here and go, okay, we're going, oh, little green man, Santa Claus, flying Christmas tree, all this shit on the channel. We're all going to get our asses in a grinder. Maybe I want to. So I don't know. If it was a UFO, it's logged, you know. But I mean, you saw it.
 
 [01:27:31] Toby Meloro (recording):  
 Well, I.
 
-[01:27:32] RoyAnne Rudolph (recording):  
+[01:27:32] Roy Ann Rudolph (recording):  
 Well, what did you think it was? What did you really think it was?
 
 [01:27:36] Toby Meloro (recording):  
 I don't know. Didn't you hear me? I came across it. So whatever it is, it's big.
 
-[01:27:41] RoyAnne Rudolph (recording):  
+[01:27:41] Roy Ann Rudolph (recording):  
 I mean, you know what? I know you play. You knew you joke around. That's what I said.
 
 [01:27:46] Toby Meloro (recording):  
 I wasn't joking. I was not joking.
 
-[01:27:48] RoyAnne Rudolph (recording):  
+[01:27:48] Roy Ann Rudolph (recording):  
 Why? For a minute it didn't sound like you were. I mean, you were laughing, and then all of a sudden you weren't laughing, and I thought, well, maybe he's trying to make me like think there's really this UFO there, and I was like, oh.
 
 [01:27:58] Toby Meloro (recording):  
 No, I wasn't joking. I saw the light. I saw a large red light.
 
-[01:28:03] RoyAnne Rudolph (recording):  
+[01:28:03] Roy Ann Rudolph (recording):  
 Hold on one second, Howland guy thinks I'm a UFO expert. He wants to talk to me. You want me to let you go?
 
 [01:28:11] Toby Meloro (recording):  
 Yeah, all right. I'll talk to you.
 
-[01:28:12] RoyAnne Rudolph (recording):  
+[01:28:12] Roy Ann Rudolph (recording):  
 Okay, sweetheart. Take care. Bye bye. Dispatch, may I help you?
 
 [01:28:18] Unknown Speaker 12 (recording):  
@@ -2167,7 +2167,7 @@ Henn Hyde, half a mile south of King-Graves
 [01:33:01] Unknown Speaker 12 (recording):  
 It's still a little bit south of me, so where are you at as far as on Ridge Road?
 
-[01:33:07] RoyAnne Rudolph (recording):  
+[01:33:07] Roy Ann Rudolph (recording):  
 You guys have to take pee tests at all in Howland? Because we went outside, we didn't see anything.
 
 [01:33:11] Unknown Speaker 13 (recording):  
@@ -2179,7 +2179,7 @@ Hang on.
 [01:33:17] Unknown Speaker 13 (recording):  
 I think it's coming up on me.
 
-[01:33:18] RoyAnne Rudolph (recording):  
+[01:33:18] Roy Ann Rudolph (recording):  
 They all see it. We were all out tonight, we didn't see it.
 
 [01:33:23] Unknown Speaker 12 (recording):  
@@ -2209,85 +2209,85 @@ I'll call the airport.
 [01:33:59] Unknown Speaker 12 (recording):  
 Do you see a pulsating red and green?
 
-[01:34:02] RoyAnne Rudolph (recording):  
+[01:34:02] Roy Ann Rudolph (recording):  
 I'm telling you, we went outside. We didn't see anything.
 
 [01:34:06] Unknown Speaker 12 (recording):  
 Yeah, let's.
 
-[01:34:07] RoyAnne Rudolph (recording):  
+[01:34:07] Roy Ann Rudolph (recording):  
 I'm calling the airbase again. Okay. Hold on. Just stay on the line.
 
 [01:34:11] Unknown Speaker 12 (recording):  
 I'd gladly come down and pick you up in the car and bring you.
 
-[01:34:14] RoyAnne Rudolph (recording):  
+[01:34:14] Roy Ann Rudolph (recording):  
 I want to see it. Come get me.
 
 [01:34:15] Unknown Speaker 12 (recording):  
 All right.
 
-[01:34:16] RoyAnne Rudolph (recording):  
+[01:34:16] Roy Ann Rudolph (recording):  
 Come get me. I'll be outside.
 
 [01:34:18] Unknown Speaker 12 (recording):  
 Okay.
 
-[01:34:18] RoyAnne Rudolph (recording):  
+[01:34:18] Roy Ann Rudolph (recording):  
 All right. I need a break. He's gonna take me to see it. I don't believe this. Where's the number I had?
 
 [01:35:00] Unknown Speaker 10 (recording):  
 Youngstown Air Traffic Control Tower.
 
-[01:35:02] RoyAnne Rudolph (recording):  
-Yes, sir. This is Royanne again from the center here in the 911 center. I called you about Liberty Township. The darn thing is in Howland Township now, and it's hovering over a site. You show anything at all on your radar screen in the Warren area?
+[01:35:02] Roy Ann Rudolph (recording):  
+Yes, sir. This is Roy Ann again from the center here in the 911 center. I called you about Liberty Township. The darn thing is in Howland Township now, and it's hovering over a site. You show anything at all on your radar screen in the Warren area?
 
 [01:35:16] Unknown Speaker 10 (recording):  
 In Howland Township.
 
-[01:35:18] RoyAnne Rudolph (recording):  
+[01:35:18] Roy Ann Rudolph (recording):  
 Howland Township.
 
 [01:35:18] Unknown Speaker 10 (recording):  
 That's hovering where?
 
-[01:35:19] RoyAnne Rudolph (recording):  
+[01:35:19] Roy Ann Rudolph (recording):  
 Hovering over a Henn Hyde in Howland Township. About five minutes here from the center.
 
 [01:35:27] Unknown Speaker 10 (recording):  
 What?
 
-[01:35:28] RoyAnne Rudolph (recording):  
+[01:35:28] Roy Ann Rudolph (recording):  
 They're seeing this. They're watching this thing. It goes 50 feet from the ground. There's blue and green lights. Some people say they see a red holding light. Hovers about 50 feet from the ground with no noise. We've had this all night.
 
 [01:35:39] Unknown Speaker 10 (recording):  
 Looking to the west. Why? Yeah, I don't see anything. I'm 70 feet in the air.
 
-[01:35:44] RoyAnne Rudolph (recording):  
+[01:35:44] Roy Ann Rudolph (recording):  
 I'm going up to look for this right now. My unit's coming up there. Tell me when he's out here.
 
 [01:35:48] Unknown Speaker 10 (recording):  
 Okay. Yeah, let me get a pair of binoculars. Let me call you back.
 
-[01:35:52] RoyAnne Rudolph (recording):  
+[01:35:52] Roy Ann Rudolph (recording):  
 Can you check that? Let me give you a number to contact. 675-2549.
 
 [01:35:57] Unknown Speaker 10 (recording):  
 Okay.
 
-[01:35:57] RoyAnne Rudolph (recording):  
+[01:35:57] Roy Ann Rudolph (recording):  
 All right.
 
 [01:35:58] Unknown Speaker 10 (recording):  
 All right.
 
-[01:35:58] RoyAnne Rudolph (recording):  
+[01:35:58] Roy Ann Rudolph (recording):  
 I'm going to look at it now myself.
 
 [01:35:59] Unknown Speaker 10 (recording):  
 All right.
 
-[01:36:00] RoyAnne Rudolph (recording):  
+[01:36:00] Roy Ann Rudolph (recording):  
 All right. Bye-bye.
 
 [01:36:05] Unknown Speaker 14 (recording):  
@@ -2893,190 +2893,190 @@ All right.
 [02:05:34] Kenny Young:  
 So here we go. I'll play this segment.
 
-[02:05:39] Unknown Speaker 18 (recording):  
+[02:05:39] Hutch (recording):  
 Dispatch. Yeah.
 
-[02:05:41] Unknown Speaker 19 (recording):  
+[02:05:41] Baker (recording):  
 All right. I talked to these guys. Everything's all right. They're going to go back to where they came from.
 
-[02:05:46] Unknown Speaker 18 (recording):  
+[02:05:46] Hutch (recording):  
 Who? Oh.
 
-[02:05:47] Unknown Speaker 19 (recording):  
+[02:05:47] Baker (recording):  
 I can see them.
 
-[02:05:48] Unknown Speaker 18 (recording):  
+[02:05:48] Hutch (recording):  
 Did you see anything?
 
-[02:05:49] Unknown Speaker 19 (recording):  
+[02:05:49] Baker (recording):  
 I got them right here. I'm looking at them.
 
-[02:05:51] Unknown Speaker 18 (recording):  
+[02:05:51] Hutch (recording):  
 What the hell is it?
 
-[02:05:52] Unknown Speaker 19 (recording):  
+[02:05:52] Baker (recording):  
 Hold on a second. I got to turn my lights on before I get rear-ended.
 
-[02:05:54] Unknown Speaker 18 (recording):  
+[02:05:54] Hutch (recording):  
 Roger.
 
-[02:05:59] Unknown Speaker 19 (recording):  
-I can see them from Warner Road. They're sitting stationary. I got three of them.
+[02:05:59] Baker (recording):  
+I can see them from Warren Road. They're sitting stationary. I got three of them.
 
-[02:06:07] Unknown Speaker 18 (recording):  
+[02:06:07] Hutch (recording):  
 Huh?
 
-[02:06:07] Unknown Speaker 19 (recording):  
+[02:06:07] Baker (recording):  
 One is over. Well, there. And then there's two kind of close together.
 
-[02:06:10] Unknown Speaker 18 (recording):  
+[02:06:10] Hutch (recording):  
 What do they look like?
 
-[02:06:12] Unknown Speaker 19 (recording):  
+[02:06:12] Baker (recording):  
 Well, I'd like to say that they're just like flickering stars.
 
-[02:06:15] Unknown Speaker 18 (recording):  
+[02:06:15] Hutch (recording):  
 Huh?
 
-[02:06:16] Unknown Speaker 19 (recording):  
+[02:06:16] Baker (recording):  
 Except I've got four discernible colors.
 
-[02:06:17] Unknown Speaker 18 (recording):  
+[02:06:17] Hutch (recording):  
 Huh?
 
-[02:06:18] Unknown Speaker 19 (recording):  
+[02:06:18] Baker (recording):  
 I got red, yellow, green, and blue. And the one just was like flashes. So if they're those planets those guys were talking about, then they're planets with Christmas lights on.
 
-[02:06:28] Unknown Speaker 18 (recording):  
+[02:06:28] Hutch (recording):  
 You can see them?
 
-[02:06:29] Unknown Speaker 19 (recording):  
+[02:06:29] Baker (recording):  
 I can see them. Not like clear day. I don't see any wings or anything.
 
-[02:06:33] Unknown Speaker 18 (recording):  
+[02:06:33] Hutch (recording):  
 Christmas lights.
 
-[02:06:34] Unknown Speaker 19 (recording):  
+[02:06:34] Baker (recording):  
 Yeah.
 
-[02:06:35] Unknown Speaker 18 (recording):  
+[02:06:35] Hutch (recording):  
 Unreal.
 
-[02:06:35] Unknown Speaker 19 (recording):  
+[02:06:35] Baker (recording):  
 Hold on a second.
 
-[02:06:37] Unknown Speaker 18 (recording):  
+[02:06:37] Hutch (recording):  
 Unreal. What are you doing?
 
-[02:06:41] Unknown Speaker 19 (recording):  
+[02:06:41] Baker (recording):  
 That's what I mean. I mean, I can without my binoculars, I can see red, yellow, green, and blue. I mean, way over there, they got to be way over in Cortland.
 
-[02:06:50] Unknown Speaker 18 (recording):  
+[02:06:50] Hutch (recording):  
 No. Did you hear Cortland on the air?
 
-[02:06:52] Unknown Speaker 19 (recording):  
+[02:06:52] Baker (recording):  
 Yeah.
 
-[02:06:52] Unknown Speaker 18 (recording):  
+[02:06:52] Hutch (recording):  
 Even UFOs won't come to Cortland.
 
-[02:06:55] Unknown Speaker 19 (recording):  
+[02:06:55] Baker (recording):  
 I can't believe it.
 
-[02:06:56] Unknown Speaker 18 (recording):  
+[02:06:56] Hutch (recording):  
 He's killing me. So you're having it like that? You're having the experience?
 
-[02:07:00] Unknown Speaker 19 (recording):  
+[02:07:00] Baker (recording):  
 No, because I can't see. I mean, they look-they're so far away, they look like stars.
 
-[02:07:04] Unknown Speaker 18 (recording):  
+[02:07:04] Hutch (recording):  
 Mm-hmm.
 
-[02:07:05] Unknown Speaker 19 (recording):  
+[02:07:05] Baker (recording):  
 They're just like.
 
-[02:07:06] Unknown Speaker 18 (recording):  
+[02:07:06] Hutch (recording):  
 Well, the first calls we got from Liberty were they were like 50 feet above the ground.
 
-[02:07:10] Unknown Speaker 19 (recording):  
+[02:07:10] Baker (recording):  
 Yeah. Well, they could be on their way home.
 
-[02:07:12] Unknown Speaker 18 (recording):  
+[02:07:12] Hutch (recording):  
 All right. I think everyone else in this county should go home.
 
-[02:07:17] Unknown Speaker 19 (recording):  
+[02:07:17] Baker (recording):  
 Yeah, I'm already through. This is weird. I had a bead on them from on the from the tower. They were they got to be going away because they were closer than this. Now I'm looking at it. Oh my God!
 
-[02:07:32] Unknown Speaker 18 (recording):  
+[02:07:32] Hutch (recording):  
 What?
 
-[02:07:32] Unknown Speaker 19 (recording):  
+[02:07:32] Baker (recording):  
 I'm just. This is, and they're not a plane because here goes a plane, and I can see the plane and the blinking red. And the fact that there's another plane.
 
-[02:07:42] Unknown Speaker 18 (recording):  
+[02:07:42] Hutch (recording):  
 I think they're scrambling planes out of Satcom One to go check them out.
 
-[02:07:46] Unknown Speaker 19 (recording):  
+[02:07:46] Baker (recording):  
 Wait a minute.
 
-[02:07:47] Unknown Speaker 18 (recording):  
+[02:07:47] Hutch (recording):  
 What?
 
-[02:07:49] Unknown Speaker 19 (recording):  
+[02:07:49] Baker (recording):  
 Oh my God! I hope that's a plane. Oh Jesus Christ! Please be a plane. Oh please.
 
-[02:07:57] Unknown Speaker 18 (recording):  
+[02:07:57] Hutch (recording):  
 What?
 
-[02:07:57] Unknown Speaker 19 (recording):  
+[02:07:57] Baker (recording):  
 I ain't ready for this shit. Hold on. Little bitch, where'd you go? That's a plane. Oh thank God. Well, I get nervous when they're coming right at me. There's three planes. I'll tell you what, they're flying from the Air Force Base.
 
-[02:08:18] Unknown Speaker 18 (recording):  
+[02:08:18] Hutch (recording):  
 Really?
 
-[02:08:19] Unknown Speaker 19 (recording):  
+[02:08:19] Baker (recording):  
 Something's got to be.
 
-[02:08:20] Unknown Speaker 18 (recording):  
+[02:08:20] Hutch (recording):  
 Oh really?
 
-[02:08:20] Unknown Speaker 19 (recording):  
+[02:08:20] Baker (recording):  
 Hold on, I'm about to get you rolled again.
 
-[02:08:23] Unknown Speaker 18 (recording):  
+[02:08:23] Hutch (recording):  
 Where are you?
 
-[02:08:25] Unknown Speaker 19 (recording):  
+[02:08:25] Baker (recording):  
 Right here.
 
-[02:08:26] Unknown Speaker 18 (recording):  
+[02:08:26] Hutch (recording):  
 Where are you?
 
-[02:08:28] Unknown Speaker 19 (recording):  
+[02:08:28] Baker (recording):  
 Warner Road, south of Merwin Chase. Four up there now. There's four planes.
 
-[02:08:37] Unknown Speaker 18 (recording):  
+[02:08:37] Hutch (recording):  
 Oh, okay.
 
-[02:08:38] Unknown Speaker 19 (recording):  
+[02:08:38] Baker (recording):  
 What the? No, I mean the other things are still there. But these are like. Nah, yeah, you.
 
-[02:08:42] Unknown Speaker 18 (recording):  
+[02:08:42] Hutch (recording):  
 Yeah. Oh, you feel.
 
-[02:08:43] Unknown Speaker 19 (recording):  
+[02:08:43] Baker (recording):  
 Alright, what are we doing with this now, Pete?
 
-[02:08:47] Unknown Speaker 18 (recording):  
+[02:08:47] Hutch (recording):  
 I have no idea.
 
-[02:08:49] Unknown Speaker 19 (recording):  
+[02:08:49] Baker (recording):  
 Well, you know what? I can tell it's not in our airspace, so it ain't our call.
 
-[02:08:52] Unknown Speaker 18 (recording):  
+[02:08:52] Hutch (recording):  
 Okay.
 
-[02:08:54] Unknown Speaker 19 (recording):  
+[02:08:54] Baker (recording):  
 Bye.
 
 [02:08:59] Toby Meloro (recording):  

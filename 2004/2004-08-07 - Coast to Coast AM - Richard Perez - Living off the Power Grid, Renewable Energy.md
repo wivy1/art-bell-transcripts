@@ -2361,7 +2361,7 @@ Well, wind should be it's like the cheapest per kilowatt. I had heard that wind 
 It is cheaper than solar. As a matter of fact, the major new capacity that utilities are installing is wind. But we're not talking home scale here; we're talking megawatt.
 
 [02:44:58] Art Bell:  
-Okay, but, but, but, but. Maintenance. I mean, you said it yourself. The call the callers had it. I too admit it. I'm waiting on the newest, latest, greatest model. The question is, are we approaching a point where a person can go buy a wind generator, put it up, and forget it, like they can solar panels?
+Okay, but the maintenance. I mean, you said it yourself. The call the callers had it. I too admit it. I'm waiting on the newest, latest, greatest model. The question is, are we approaching a point where a person can go buy a wind generator, put it up, and forget it, like they can solar panels?
 
 [02:45:17] Richard Perez:  
 Yeah, yeah, no, we're not going to do that. I mean, solar panels. You stick them out in the sun. They're going to be they're warranted for 25 years these days. Yeah, and they're going to be producing energy probably for 50 to 100 years. You know, there's nothing that is as supremely reliable as a solar panel. I'm sorry, that's just the way it is.

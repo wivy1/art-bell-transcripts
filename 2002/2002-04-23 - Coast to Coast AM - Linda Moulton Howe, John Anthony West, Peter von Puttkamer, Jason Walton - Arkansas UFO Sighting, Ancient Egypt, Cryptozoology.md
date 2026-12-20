@@ -65,7 +65,7 @@ Holy shit!
 Look, look, right up here. A triangle, there.
 
 [00:08:51] Unknown Speaker 3 (recording):  
-Yeah. Yeah. It's huge and it's just creeping. Yeah. If that's a triangle,
+Yeah. Yeah. It's huge and it's just creeping. Yeah. If that's a triangle, it must be miles.
 
 [00:09:00] Unknown Speaker 3 (recording):  
 It cannot be one thing, can it?
@@ -1175,10 +1175,10 @@ All right, would that be Bob Buck?
 Yes.
 
 [01:44:12] Art Bell:  
-All right, let's play that segment. Here on the chupacabra. Here is Bob.
+All right, let's play that segment. Here on the chupacabra, here is Bob Buck.
 
 [01:44:18] Bob Buck (recording):  
-Not an animal. I think you'd really want to upset. Anything can kill a healthy 1,500 pound bull. Run it down and kill it. I don't think most people would really want to come face to face with it.
+Not an animal I think you'd really want to upset. Anything can kill a healthy 1,500 pound bull. Run it down and kill it. I don't think most people would really want to come face to face with it.
 
 [01:44:33] Unknown Speaker 13 (recording):  
 And one night, we can hear rattling noises. Cages were bent in. Some of them just the wounds were in the neck. The ones that were laid on the floor, but the ones that were still in their cages, it seems like whatever it was was pulling the rabbits out of the cages.
@@ -1196,7 +1196,7 @@ Okay, let's move back one more time to the actual eyewitness accounts.
 And one night, we could hear rattling noises. Cages were bent in. Some of them just the wounds were in the neck. The ones that were laid on the floor, but the ones that were still in their cages, it seems like whatever it was was pulling the rabbits out of the cages.
 
 [01:45:41] Art Bell:  
-That goes along with all these reports we had. I mean, we on the job examining these creatures, and this is not somebody's imagination. Something was definitely poking two holes in the neck, and by the way, I might add a very weird way in drawing every bit of blood out. And then there's this other thing, this weird thing about the cadborosaurus, and that's that it's kind of like it came, it traveled, it killed, and then it went away. It went away, and who knows if it's going to be back? But we haven't had reports now for a while. Or are you getting reports?
+That goes along with all these reports we had. I mean, we had veterinarians on the job examining these creatures, and this is not somebody's imagination. Something was definitely poking two holes in the neck, and by the way, I might add a very weird way in drawing every bit of blood out. And then there's this other thing, this weird thing about the chupacabras, and that's that it's kind of like it came, it traveled, it killed, and then it went away. It went away, and who knows if it's going to be back? But we haven't had reports now for a while. Or are you getting reports?
 
 [01:46:20] Peter von Puttkamer:  
 I haven't had any brand new reports on this, but it seems like these things kind of come and go. In you know different stretches of time. The reports come in, but one thing was interesting is we had a chance to talk to the mayor of the town that actually built a steel cage and had 200 of his civil defense troops, you know, out there trying to trap one of these.

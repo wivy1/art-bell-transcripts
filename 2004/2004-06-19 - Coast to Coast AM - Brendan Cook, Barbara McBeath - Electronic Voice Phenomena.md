@@ -2079,7 +2079,7 @@ It stops. It stops it.
 Oh.
 
 [02:23:20] Unknown Speaker 3 (recording):  
-No. No. No. No.
+No, it's poking out. No, it's poking out. No, it's poking out.
 
 [02:23:38] Art Bell:  
 I don't know what it's talking about. Maybe it's referring to the button.

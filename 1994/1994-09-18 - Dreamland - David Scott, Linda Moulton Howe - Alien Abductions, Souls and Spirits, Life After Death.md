@@ -495,7 +495,7 @@ Okay. Then who is God? All right. If you want to go that route, that's wonderful
 All right. Well, I'm a big boy. I can face up to facts the way they- they really are, and you- you tell me. I mean, you don't believe in the Big Bang. You, in- in essence, tell me that everything always has and always will be here, and the only constant is change. That's a very difficult concept for most people, me included. Always has been, and always will be.
 
 [00:46:29] David Scott:  
-Okay. Let's- let's step into- into what
+Okay. Let's take one more step into what
 
 [00:46:32] Art Bell:  
 What
@@ -955,7 +955,7 @@ This is Fritz from Phoenix.
 Hi, Fritz.
 
 [01:18:27] Caller 7 (Fritz):  
-As man grows with his evolution and grows up, it becomes now easier and easier to grasp the old question, David: Who am I? Where do I come from? And where do I go? David, it is shows like this that educates the public. Keep up the good work.
+As man progresses in his evolution and grows up, it becomes now easier and easier to grasp the old question, David: Who am I? Where do I come from? And where do I go? David, it is shows like this that educates the public. Keep up the good work.
 
 [01:18:44] Art Bell:  
 Thank you.
@@ -1197,7 +1197,7 @@ Like an atheist or a theosophist?
 [01:27:24] David Scott:  
 It doesn't matter. If that person lives his life in such a way on this Earth as to warrant a certain kingdom or a certain inheritance in this life, he will receive that inheritance no matter what he believes.
 
-Now, many say this. There are certain ordinances and things like that that will- only people who receive those ordinances will receive the highest kingdom or the highest sphere, but that's beyond the scope of this conversation right now.
+Now, let me say this. There are certain ordinances and things like that that will- only people who receive those ordinances will receive the highest kingdom or the highest sphere, but that's beyond the scope of this conversation right now.
 
 [01:27:54] Caller 13 (Darren):  
 One other thing, I had a Ouija board night.

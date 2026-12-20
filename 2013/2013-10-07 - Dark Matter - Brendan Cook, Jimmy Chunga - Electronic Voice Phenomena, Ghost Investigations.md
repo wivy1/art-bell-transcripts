@@ -2057,8 +2057,8 @@ Yes. All right. Here we go.
 [02:21:31] Brendan Cook (recording):  
 Are you by yourself? How big are you?
 
-[02:21:52] Unknown Speaker 6:  
-Alone.
+[02:21:39] Unknown Speaker 16 (recording):  
+She knows you're alone. She knows you're alone. She knows you're alone.
 
 [02:21:52] Art Bell:  
 You're alone. Yeah, that's right. She knows you're alone. When I was young, we lived in a place called Blue Ridge Summit, Pennsylvania, or Maryland, depending on how you want to look at it. The state line and the Mason-Dixon ran right through the middle of our house, and it was a big old house with 35 rooms, seven bathrooms, and secret passageways that were used for the slaves that were escaping. It was part of the whole train that allowed slaves to make their way north, and we had secret passages all over that house. It would have been such a wonderful place for you all to go and do some recording.
@@ -2074,6 +2074,9 @@ So yeah, she knows you're alone. Okay, I'm going to do it once more so everybody
 
 [02:22:49] Brendan Cook (recording):  
 Are you by yourself? How big are you?
+
+[02:22:57] Unknown Speaker 16 (recording):  
+She knows you're alone. She knows you're alone. She knows you're alone.
 
 [02:23:10] Art Bell:  
 All right, that had a very interesting effect to it. A kind of a whooshy. It's hard to describe. A kind of in and out phased sound to it. I guess that's the way I'd put it.
@@ -2129,7 +2132,7 @@ All right, here it comes.
 [02:26:46] Brendan Cook (recording):  
 I'm going to walk down and try and find Brian. So let me look here. Timestamp is 8:23. So at 8:23, I am now leaving.
 
-[02:27:05] Unknown Speaker 16 (recording):  
+[02:27:05] Unknown Speaker 17 (recording):  
 Get out! Get out! Get out!
 
 [02:27:27] Art Bell:  
@@ -2159,13 +2162,13 @@ I understand.
 [02:28:16] Brendan Cook (recording):  
 I'm gonna walk down try and find Brian. So let me look here. Timestamp is 8:23. So at 8:23, I am now leaving.
 
-[02:28:33] Unknown Speaker 16 (recording):  
+[02:28:33] Unknown Speaker 17 (recording):  
 Get out.
 
-[02:28:51] Unknown Speaker 16 (recording):  
+[02:28:51] Unknown Speaker 17 (recording):  
 Get out.
 
-[02:28:55] Unknown Speaker 16 (recording):  
+[02:28:55] Unknown Speaker 17 (recording):  
 Get out.
 
 [02:28:59] Art Bell:  
@@ -2363,7 +2366,7 @@ All right, number nineteen.
 [02:43:06] Brendan Cook (recording):  
 Oh, that can't be good.
 
-[02:43:08] Unknown Speaker 17 (recording):  
+[02:43:08] Unknown Speaker 18 (recording):  
 He broke my neck. He broke my neck. He broke my neck.
 
 [02:43:16] Art Bell:  
@@ -2384,7 +2387,7 @@ Okay, here it is. One more time. Listen.
 [02:44:11] Brendan Cook (recording):  
 Oh, that can't be good.
 
-[02:44:13] Unknown Speaker 17 (recording):  
+[02:44:13] Unknown Speaker 18 (recording):  
 He broke my neck. He broke my neck. He broke my neck.
 
 [02:44:20] Art Bell:  

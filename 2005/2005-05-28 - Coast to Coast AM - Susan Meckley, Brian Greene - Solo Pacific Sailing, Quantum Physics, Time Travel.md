@@ -360,7 +360,7 @@ Yes.
 And they imprison our ancestors here. But we're in a sector of the galaxy where we can't hear any contact from the other civilizations out there.
 
 [00:35:36] Art Bell:  
-Maybe we're not allowed contacts there. Maybe we're in the hole, the galactic equivalent of the hole. And you know, when prisoners are really bad, they get thrown in the hole, right? Where it's dark and they barely get anything to eat. And maybe we're cosmically in the hole, prisoners that we are. First-time caller line, you're on the air. Hello. Hello. Hello.
+Maybe we're not allowed contact, sir. Maybe we're in the hole, the galactic equivalent of the hole. And you know, when prisoners are really bad, they get thrown in the hole, right? Where it's dark and they barely get anything to eat. And maybe we're cosmically in the hole, prisoners that we are. First-time caller line, you're on the air. Hello. Hello. Hello.
 
 [00:36:04] Caller 6 (Joseph):  
 Yeah, this is Joseph.

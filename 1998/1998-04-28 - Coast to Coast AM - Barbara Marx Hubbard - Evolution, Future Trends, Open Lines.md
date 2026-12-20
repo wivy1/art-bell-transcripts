@@ -815,10 +815,10 @@ Yes.
 In Houston, that's like a lot of. That's where all hell broke loose, and that's where what we got to correct.
 
 [01:13:33] Art Bell:  
-Well, now that is worth some discussion, and that is there are certain things that have happened in our society, Barbara. The you know the President Kennedy's assassination, Watergate, the assassinating
+Well, now that is worth some discussion, and that is there are certain things that have happened in our society, Barbara. The you know the President Kennedy's assassination, Watergate.
 
 [01:13:53] Barbara Marx Hubbard:  
-Bobby Kennedy.
+Martin Luther King, Bobby Kennedy.
 
 [01:13:54] Art Bell:  
 Yeah, and so on, and a kind of a loss of faith in our institutions. They've fallen one by one, and that has to somehow be turned around.

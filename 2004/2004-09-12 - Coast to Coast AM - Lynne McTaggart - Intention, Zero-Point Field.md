@@ -124,7 +124,7 @@ Right, he provided the transportation for it.
 Wow,
 
 [00:14:36] Caller 2:  
-The stories when I was a kid, and he said that he would have to park the truck at night, and when he'd come back in the morning, the stones would be on it, and he would take it to the new location where it's at now.
+I remember the stories when I was a kid, and he said that he would have to park the truck at night, and when he'd come back in the morning, the stones would be on it, and he would take it to the new location where it's at now.
 
 [00:14:49] Art Bell:  
 So, in other words, then your uncle had no idea how the man got the stones from where they were onto the truck.
@@ -1345,7 +1345,13 @@ Well, I'd sure love to see the documentation of that. You hear of anything like 
 I haven't. No. I mean, I've heard of certain things with, you know, group thought, et cetera, but nothing as powerful as that.
 
 [02:23:44] Art Bell:  
-Immediately dramatic. Yeah. As we said earlier, these things seem to happen at the margins of what we can measure. Meaning, computers spitting out random numbers, we can cause it to start going non random. But that's a very light feather touch in the physical world, right, Lynne?
+Immediately dramatic.
+
+[02:23:45] Lynne McTaggart:  
+Mind over matter.
+
+[02:23:46] Art Bell:  
+Yeah. As we said earlier, these things seem to happen at the margins of what we can measure. Meaning, computers spitting out random numbers, we can cause it to start going non random. But that's a very light feather touch in the physical world, right, Lynne?
 
 [02:24:02] Lynne McTaggart:  
 Well, yeah. I mean, there is some work with you know psychokinesis, you know, which is the real big mind over matter effects, and there's work with you know about poltergeists. But it's been hard to study people like Uri Geller, for instance, who was you know a lot of the scientists working on with him in the seventies said he wasn't a fake. I mean, he was really bending spoons. But every time they tried to actually put him in a lab and put a video camera on him, they couldn't get him. It couldn't. He couldn't do it. So it was some sort of zone he got into where he just couldn't be observed in it. I mean, they would see him doing it, but on an informal basis, but not in a lab.

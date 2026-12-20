@@ -1375,7 +1375,7 @@ So I thank you very much for allowing me that opportunity to say so.
 You're very welcome. It was more of a speech than a question, I guess.
 
 [01:46:43] Robert Zimmerman:  
-You know, Art, I'd like to. I think she misunderstood something I said. I never claimed we should not strive for perfection. In fact, that's one of the things I think is most noble about the human species: our desire to strive for perfection. And I think it's absolutely essential we do that. We try to be the best we can be. We try to solve all our problems. We try. We mustn't give up. We must. To quote Yoda, "There is no try, only do." I absolutely agree with her on that point. But I recognize what makes that effort so, to me, ennobling is the recognition that there really is no way to achieve perfection. You achieve great things, and you're going to find you could still have done better. That's all right. That doesn't mean you don't try still to do better. So that just wanted to make that clarification.
+You know, Art, I'd like to. I think she misunderstood something I said. I never claimed we should not strive for perfection. In fact, that's one of the things I think is most noble about the human species: our desire to strive for perfection. And I think it's absolutely essential we do that. We try to be the best we can be. We try to solve all our problems. We try. We mustn't give up. We must. To quote Yoda, "There is no try, only do." I absolutely agree with her on that point. But I recognize what makes that effort so, to me, ennobling is the recognition that there really is no way to achieve perfection. You achieve great things, and you're going to find you could still have done better. That's all right. That doesn't mean you don't try still to do better. So I just wanted to make that clarification.
 
 [01:47:30] Art Bell:  
 Why do you think, if you agree, or if there is a, you said you go through cycles of belief with regard to this. Why do you think the United States has moved away from space exploration? It has sort of backed almost on every front. I mean, if you're in one of those moments where you believe that, why do you think it might be, Robert?
@@ -1438,7 +1438,7 @@ Yes, well, only you know that for sure, but it sounds like you.
 Okay, sorry about that.
 
 [01:53:02] Art Bell:  
-That's all.
+That's all right.
 
 [01:53:02] Caller 5:  
 Yeah I object to some of the naysaying I guess in regard to the compelling evidence that global warming has been taking place. There's been so many scientists, climatologists, that have been jumping ship, you know, in recent years, that have jumped over to the side that they do support the idea that human beings are impacting the planet. And one of their major concerns. I mean, I've heard this over and over again, and I'm really hoping that this particular argument has been wearing itself out. But I would hear that, well, water vapor is causing most of the global warming, and that's true. And I'm not sure where he stands on that, but it is in fact, you know, a true fact. But it's something that is happening as a result of carbon dioxide emissions. They begin the initial heating process, and after that, the heating process itself begins to cause an evaporation of water off the surfaces of lakes, rivers, and the oceans, and then you get the greenhouse effect turned on, or the Venus effect, I guess is what some scientists are calling it. And so, what is your comment on that?

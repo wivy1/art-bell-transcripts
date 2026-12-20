@@ -1922,7 +1922,7 @@ Okay, a friend of mine did tell me that he will return.
 No, they have Christ. He's first, they alamize him. They Christ is destroyed in the in the Quran, literally destroy him, and they destroy the Gospels. They destroy his message. They say he was not crucified, and yet they say he was resurrected. It's a it's the most odd thing in the world. And they say that that Christ himself has devised a plot against all of those who called him the Messiah, and that he will personally judge and punish all of those who called him the Messiah.
 
 [02:41:10] Caller 13:  
-Oh, interesting. Yeah, but I do find the Quran very hypocritical because they they they they say that they follow Christ's teachings, but
+Oh, interesting. Yeah, but I do find the Quran very hypocritical because they say that they follow Christ's teachings, but
 
 [02:41:18] Unknown Speaker 8:  
 Yes,

@@ -572,7 +572,7 @@ Well, most of the in quotes here witches that I've spoken with in the past and o
 Well, I don't know what tradition or sect of Wiccan that you are talking to. I know that they have a balance. I know that they do not want, okay, to harm another. That is their principle. But I cannot believe that they would not say that evil or negativity or the dark forces do exist because they do. I have always been and will always be. if they choose not to manifest or to use it, that's one thing. But to say it does not exist, like I don't believe that.
 
 [00:51:53] Art Bell:  
-Well, I think the reason perhaps they say that is they just don't want. It has a lot to do, after all, with belief and faith and things. And maybe they feel that if they say that, that people will just conclude that and and and and think that way, and that's.
+Well, I think the reason perhaps they say that is they just don't want. It has a lot to do, after all, with belief and faith and things. And maybe they feel that if they say that, that people will just conclude that and think that way, and that's.
 
 [00:52:08] Evelyn Paglini:  
 And they won't be persecuted. So, in other words, if I keep telling you all I do is practice white magic, you're going to say, "Well, all right, she's safe." Okay, he's safe, so therefore there's no fear. They're only going to practice white magic, but there is no color in magic. Magic is neutral. So if I have knowledge and I have power, it is my responsibility where I direct that power or that action, and it's either going to be black or white, depending on my target.

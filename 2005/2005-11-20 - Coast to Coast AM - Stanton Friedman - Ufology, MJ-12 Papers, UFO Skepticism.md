@@ -212,7 +212,7 @@ Would turn them to mush. Yes,
 And at one point they started coming over to me. There were farm fields in between us, and they were lighting up the farm fields, and they were coming right at me.
 
 [00:38:43] Art Bell:  
-Was quite a sighting?
+Well, it's quite a sighting.
 
 [00:38:46] Caller 4 (Dan):  
 Yeah, and I jumped in my truck and I wrote it. I wrote a note down. I thought I was going to get, you know, taken away, and I turned around and they were headed back. And -
@@ -305,7 +305,7 @@ No, that doesn't bother me. I'm damn glad it didn't.
 Well, I understand, but I mean, I'm not saying you're soulless, but I mean, if it was really searching for souls-
 
 [00:41:29] Caller 4 (Dan):  
-Well, the where it was right to the south. I mean, where it was,
+Well, where it was, right to the south of me, where it was,
 
 [00:41:33] Art Bell:  
 Yes.
@@ -998,7 +998,7 @@ Well, there already are some contenders for the throne. Joe Nickell is one, of c
 Okay.
 
 [01:37:34] Stanton Friedman:  
-And then he neglected to mention another agreement we had, which is that he challenged me about one of the MJ-12 documents, the Cutler-Twining memo, a one pager that mentions NSC MJ-12, National Security Council MJ-12 Special Studies Project. And of course, he said it's obviously a phony, and he pointed out, as of course I had already noted, that it was done in the large pica type, but it should have been done the small elite type, because the National Security Council and the White House used elite type. And he could prove it with these nine documents that he had obtained by mail. He of course never been to the Eisenhower Library, and this was 1954 while Eisenhower was president. And he challenged me. He offered me $100 each for every genuine letter, memo, et cetera, done in the same size and style type as the Cutler-Twining memo. Unfortunately, he set a limit of ten.
+And then he neglected to mention another agreement we had, which is that he challenged me about one of the MJ-12 documents, the Cutler-Twining memo, a one pager that mentions NSC MJ-12, National Security Council MJ-12 Special Studies Project. And of course, he said it's obviously a phony, and he pointed out, as of course I had already noted, that it was done in the large pica type, but it should have been done in the small elite type, because the National Security Council and the White House used elite type. And he could prove it with these nine documents that he had obtained by mail. He of course never been to the Eisenhower Library, and this was 1954 while Eisenhower was president. And he challenged me. He offered me $100 each for every genuine letter, memo, et cetera, done in the same size and style type as the Cutler-Twining memo. Unfortunately, he set a limit of ten.
 
 [01:38:32] Art Bell:  
 Oh, I see. And did you make all ten?
@@ -1477,7 +1477,13 @@ Somehow I had this vision of one popping up through a canopy.
 Sorry, don't know how to do that.
 
 [02:13:37] Art Bell:  
-As in maybe they do, but as in abducted. And the reason I bring up abducted is because we didn't want to get done here without talking a little bit about a new book about abductions. I actually mentioned this to a female caller, Stanton, in the first hour. She was talking about an encounter with an abduction type experience, and I mentioned that there'd been some things written recently putting all this off to psychological,
+As in abducted.
+
+[02:13:38] Stanton Friedman:  
+Maybe they do, but...
+
+[02:13:39] Art Bell:  
+As in abducted. And the reason I bring up abducted is because we didn't want to get done here without talking a little bit about a new book about abductions. I actually mentioned this to a female caller, Stanton, in the first hour. She was talking about an encounter with an abduction type experience, and I mentioned that there'd been some things written recently putting all this off to psychological,
 
 [02:14:04] Stanton Friedman:  
 Oh, yes,
@@ -2116,7 +2122,7 @@ I'm four hours ahead of the West Coast, so I should warn anybody. It's my toll-f
 Right.
 
 [02:50:45] Stanton Friedman:  
-I want to hear from people who know about the time sightings about the Hill case, West Virginia, Flatwoods, the shoot down, the airplanes case and Roswell, of course. My website is `www.friedman.com`. My email address is fs as in flying saucer, phys as in physicist dot com.
+I want to hear from people who know about the time sightings about the Hill case, West Virginia, Flatwoods, the shoot down, the airplanes case and Roswell, of course. My website is `www.stantonfriedman.com`. My email address is F-S as in flying saucer, P-H-Y-S as in physicist, at Rogers.com.
 
 [02:51:11] Art Bell:  
 And now you're going to have to repeat that because you gave out that phone number. Yeah, you're being interrupted. So the email again?

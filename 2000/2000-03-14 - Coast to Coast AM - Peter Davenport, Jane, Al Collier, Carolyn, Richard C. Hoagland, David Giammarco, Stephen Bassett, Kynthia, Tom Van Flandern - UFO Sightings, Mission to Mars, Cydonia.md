@@ -260,10 +260,16 @@ Back in 1987. And you know when he was sitting through it, obviously he had some
 Cydonia. Okay, now I just want to give you my quick. I didn't think the movie was that great, Richard. So, in that we disagree a little bit. It was a $120 million affair, and here's what I see wrong with the movie. Number one, as you just pointed out, it said Cydonia. NASA consulted. NASA was all over this film. Every patch on every uniform said NASA. NASA consulted. NASA was all over it. There's no way in hell NASA would have made a film about Cydonia. No way. It was wrong with that movie.
 
 [00:21:44] Richard C. Hoagland:  
-Yep. The thing. It's like being a little bit pregnant as the old adage.
+Yep.
+
+[00:21:44] Art Bell:  
+The second thing.
+
+[00:21:45] Richard C. Hoagland:  
+It's like being a little bit pregnant as the old adage.
 
 [00:21:47] Art Bell:  
-Item number two. We never saw anything blast off. In other words, we never saw the launch from Earth either. One twenty dollars, you could have a launch. You could have some kind of spacecraft that would launch from Earth, and they never bothered to show that. They showed what? They showed a supposed international or world space station. That's all we ever got to see. Now I understand that Mission Mars would leave from a space station, but still, you would expect to see some sort of advanced craft capable of leaving the atmosphere. That's gone beyond the show. We never saw any of the world's press. Never saw NASA at Mission Control. We all we saw was this World Space Station with this German scientist who was making every decision involving both of the missions, apparently, to Mars. That's all we ever saw: a German guy.
+Item number two. We never saw anything blast off. In other words, we never saw the launch from Earth. Either one. Twenty dollars, you could have a launch. You could have some kind of spacecraft that would launch from Earth, and they never bothered to show that. They showed what? They showed a supposed international or world space station. That's all we ever got to see. Now I understand that Mission Mars would leave from a space station, but still, you would expect to see some sort of advanced craft capable of leaving the atmosphere. That's gone beyond the show. We never saw any of the world's press. Never saw NASA at Mission Control. We all we saw was this World Space Station with this German scientist who was making every decision involving both of the missions, apparently, to Mars. That's all we ever saw: a German guy.
 
 [00:22:47] Richard C. Hoagland:  
 Yes, wearing a big WSS patch.
@@ -1469,7 +1475,7 @@ Well, but look, I mean, remember, there was a little blank piece of DNA that was
 But why would if they were spacefaring on this larger planet, Richard? Why would they not have simply saved as many as they could and have taken them to Earth?
 
 [02:04:12] Tom Van Flandern:  
-Well, aren't the you can't just save the species on Earth because as many as you may transport here, you've come to a planet where the atmospheric gases are different. The pressure is different. The food and energy sources available are different.
+Well, Art, you can't just save the species on Earth because as many as you may transport here, you've come to a planet where the atmospheric gases are different. The pressure is different. The food and energy sources available are different.
 
 [02:04:28] Richard C. Hoagland:  
 From what you're used to.

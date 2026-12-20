@@ -170,7 +170,7 @@ Sure.
 And the movie 2001, which was made in 1968, really was a striking example of what the interiors of these things could look like, as far as hotel suites and the rest of it. I watched that movie again here a couple of months ago, and I was just stunned at how similar those proposals from 1968 are to what would happen inside these.
 
 [00:32:31] Art Bell:  
-All right, let me understand now. The external tanks. I understand your theory on the external tanks using them, but there would be a conversion involved of the external tanks. In other words, you would need obviously windows. You would need. I'm just sitting here beginning to think about what you would need. You would need supplies of oxygen. You would need the interior converted. You lot of work done before an external tank would become part of a luxurious space station for tourism. So you're telling me that the ten billion dollar figure, six billion for a couple, and then four billion after that, would include the conversion money and the work it would take to get that done.
+All right, let me understand now. The external tanks. I understand your theory on the external tanks using them, but there would be a conversion involved of the external tanks. In other words, you would need obviously windows. You would need. I'm just sitting here beginning to think about what you would need. You would need supplies of oxygen. You would need the interior converted. You would need a lot of work done before an external tank would become part of a luxurious space station for tourism. So you're telling me that the ten billion dollar figure, six billion for a couple, and then four billion after that, would include the conversion money and the work it would take to get that done.
 
 [00:33:24] Gene Meyers:  
 Right. The tanks are built down in New Orleans right now by Lockheed Martin.
@@ -425,7 +425,7 @@ Uh huh.
 I've seen shots of astronauts in their forties taking an hour before they were launched and an hour after they got to orbit, and they looked like father and son shots because the extra blood flowing into your face sort of fills in a lot of the lines. You know, it's like a balloon that's partially deflated and then you blow it up a little bit more. So a lot of the age lines disappear. Shannon Lucid, who was 53, was up there for six months on the Mir station. Right. A lot of the commentators commented, the news commentators commented on how different she looked in orbit than she did before launch and when she returned, and that was the reason. She said that she told some of her fellow astronauts when she got back that that some of the physical changes that she went under because of this redistribution of blood made her look like she was twenty years younger than she was when she went up. It's a temporary condition. It only happens when you're in zero g, and you know when you come back to earth, you're back in gravity's grasp. But for you know, as far as being one of the options of a vacation in orbit like that, this is something that you know might not be of interest to twenty year olds, but for the rest of us in the real world here, it's just one more. It's like frosting on the cake.
 
 [00:57:24] Art Bell:  
-I'm really, I'm literally drooling. I mean, I've always wanted to go to space anyway, and I would take the opportunity. Feels like that, or pay dearly to go. Oh, that brings up another topic. It's going to be expensive. I mean, certainly at first, for the individual or to book a couple of weeks or a month is going to be an expensive proposition. How expensive? Would you guess?
+I'm really, I'm literally drooling. I mean, I've always wanted to go to space anyway, and I would take the opportunity. Feels like that, or pay dearly to go. Oh, that brings up another topic. It's going to be expensive. I mean, certainly at first, for the individual or, say, a couple to book a couple of weeks or a month is going to be an expensive proposition. How expensive? Would you guess?
 
 [00:57:53] Gene Meyers:  
 Well, there's kind of two components involved here in the cost. One is the transportation of getting up to the station, and you'd have to you know factor in the shuttle launch costs, which are about a hundred million per launch, and then the cost of the shuttle itself. And the second one is staying aboard the station. But one of the peculiar things that I've found in the in finance, every time the shuttle went up, if it released its external tank and sold it to, in effect, a real estate consortium in orbit that would use the tank to build another station.
@@ -1208,7 +1208,7 @@ Well, I've actually given probably more thought to this than I should have. But 
 That'd be a rough job, but somebody'd have to do it.
 
 [02:08:58] Gene Meyers:  
-Well, yeah, it and he sort of envisioned something that was a couple of steps beyond what you see on NYPD. You know, something that was, you know, that was artistically done, not just some you know some porno and stuff.
+Well, yeah, it would. It would. And he sort of envisioned something that was a couple of steps beyond what you see on NYPD. You know, something that was, you know, that was artistically done, not just some you know some porno and stuff.
 
 [02:09:13] Art Bell:  
 No, of course not.
@@ -1457,7 +1457,7 @@ Hi, Dave.
 Hey, one thing about having sex in space. I think I'd want a padded room or a helmet, because I don't know about you guys, but I'd be slamming all around that room.
 
 [02:32:57] Gene Meyers:  
-Well, that's what bungee cords
+Well, that's what bungee cords are for.
 
 [02:32:59] Caller 5 (Dave):  
 I had a question about the logistics of the turnaround time. I know with a shuttle, I remember right, it takes about seven months or almost up to a year to turn one shuttle around. Is that right?
@@ -1682,7 +1682,7 @@ Hi, this is [unclear: the pool] at San Fran.
 Yes, sir.
 
 [02:57:43] Caller 10:  
-I wanted to call a to ask would one go about applying for a bartending position on one of these spaceships?
+I wanted to call to ask a question. How would one go about applying for a bartending position on one of these spaceships?
 
 [02:57:53] Gene Meyers:  
 Well, that's going to be necessary. I think that's one of the one of these jobs that nobody connects, you know, with the space program the way it's set up now. But that's going to be one of perhaps one of the crucial ones, especially if you know space sickness gets involved, motion sickness. We have to get this move this thing a little bit further ahead before we can set up a real structure with a sponsorship that can go to this company that is controlling the shuttles for NASA now, the United Space Alliance, and lay a proposal on the table with the you with some initial financing, then they're going to take it seriously, and that's the point where we can start signing up people. And I think that could happen within a year.
@@ -1850,7 +1850,7 @@ Yes, sir.
 I was wondering how much money they've already spent on this particular project, or is this just existing technology that he's talking about using?
 
 [03:09:42] Gene Meyers:  
-Or you know, this is pretty much existing technology. Developing the space shuttles up to this point, and that's not including all the launches and stuff they've done after they built the first few of them.
+Or you know, this is pretty much existing technology. NASA has, you know, they spent something like $20 billion developing the space shuttles up to this point, and that's not including all the launches and stuff they've done after they built the first few of them.
 
 [03:09:55] Caller 14:  
 So basically, you just kind of made an architectural rendering of what this would look like.

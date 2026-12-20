@@ -419,7 +419,7 @@ Well, there there are a lot of things at work. We have refrigeration, and becaus
 Right.
 
 [00:53:15] Ronald Klatz:  
-Much better sanitation, so we don't have the these these these vast plagues of of intestinal diseases that killed so many young children.
+We have much better sanitation, so we don't have these vast plagues of intestinal diseases that killed so many young children.
 
 [00:53:29] Art Bell:  
 But there must be more.
@@ -532,10 +532,10 @@ Also, as your DNA unravels, as your DNA starts to to reproduce and the the telom
 Okay.
 
 [00:59:21] Art Bell:  
-Or in other words, you start coming apart like grandma's sweater, one thread being. What a horrible vision! And so, but so telomeres and they're they're an important part of this, but they're not the only part of
+Or in other words, you start coming apart like grandma's sweater, one thread being. What a horrible vision! And so, but so telomeres and they're an important part of this, but they're not the only part of it.
 
 [00:59:36] Ronald Klatz:  
-Not the only part. But there are drugs, by the way, that we are working on that can actually lengthen telomeres.
+They're not the only part. But there are drugs, by the way, that we are working on that can actually lengthen telomeres.
 
 [00:59:43] Art Bell:  
 Really?
@@ -1398,7 +1398,7 @@ Well, it will change everything. and it's already starting to in the first world
 Immigration is the way things are going with immigration. We might as well set up a DMV in Tijuana. The way it's going.
 
 [01:58:51] Ronald Klatz:  
-Well, you're you're right, but that's another issue. But the point is, is that living longer doesn't necessarily lead to overpopulation because when people live long, prodigious lifespans, they have less children because in the Western world, the more children you have, the lower your socio economic status and lower your your your your your less available monies you have to spend on yourself and your enjoyment and your pleasure. In the first world, in the third world countries, the more children you have because it's still an agrarian society, you need kids to work the farm or to go out and make money or to you know a lot of children die during child childbirth and during childhood. You need a lot of kids and a big family just to keep bread on and food on the table.
+Well, you're you're right, but that's another issue. But the point is, is that living longer doesn't necessarily lead to overpopulation because when people live long, prodigious lifespans, they have less children because in the Western world, the more children you have, the lower your socioeconomic status and the less available monies you have to spend on yourself and your enjoyment and your pleasure. In the first world, in the third world countries, the more children you have because it's still an agrarian society, you need kids to work the farm or to go out and make money or to you know a lot of children die during child childbirth and during childhood. You need a lot of kids and a big family just to keep bread on and food on the table.
 
 [01:59:36] Art Bell:  
 Nevertheless, doctor, at this point in this country, for example, where the growth is so low, as you point out, it's still voluntary. Now, if you got to virtual immortality, there'd have to be laws against procreation.
@@ -1914,7 +1914,7 @@ And the reason why I don't is because if that were the case, then people who cam
 And so if immortality came to be, that would still be God's will. I mean, you'd still look at it that way.
 
 [02:24:49] Ronald Klatz:  
-You know, you know, God has given us the intellectual horsepower and the technology to discover our universe and both the exterior universe, or the stars and the planets, and the interior universe, the micro world of the cells and DNA and and and and and quarks and microatomic particles. Now, why would God give us this ability to understand the actual underpinnings of His mechanism if He didn't want us to discover it?
+You know, you know, God has given us the intellectual horsepower and the technology to discover our universe and both the exterior universe, or the stars and the planets, and the interior universe, the micro world of the cells and DNA and quarks and microatomic particles. Now, why would God give us this ability to understand the actual underpinnings of His mechanism if He didn't want us to discover it?
 
 [02:25:21] Art Bell:  
 That's a good point. Wildcard line, you're on the air with Dr. Ronald Klatz. Hello.
@@ -2396,10 +2396,10 @@ Huh.
 However, there are products out there that are growth hormone stimulators, secretagogues, and these are amino acids that work very well in young athletes, and millions of young athletes have taken these amino acids to boost their athletic performance, and it does so in part by stimulating the production of growth hormone or augmenting the natural production of growth hormone. And these things do work. Now they only work up to a certain age, about fifty, fifty-five, depends on the individual, and then you start to lose the ability to release growth hormone. Period. And the only thing that's going to work for you at that point is the injectable form. There are spray products on the market, but they are pretty much without science. They don't really; they are not really growth hormone. There's more marketing than anything else. You have to be buyer beware. Caveat emptor when it comes to anti-aging because it's such a powerful term. Marketeers glom onto anti-aging and they create a real problem for us, the scientists and the physicians in anti-aging medicine. So if you're trying to get hard answers, we address many of these issues with regard to consumer protection at `worldhealth.net`.
 
 [02:50:36] Art Bell:  
-Well, I mean, forever there's been Doctor Hook's magic elixir, right? The magic potion
+Well, I mean, forever there's been Doctor Hook's magic elixir, right? The magic potion.
 
 [02:50:43] Ronald Klatz:  
-Has, and that's really been the bane of our science.
+Yes, there has. And that's really been the bane of our science.
 
 [02:50:45] Art Bell:  
 I bet it has.
