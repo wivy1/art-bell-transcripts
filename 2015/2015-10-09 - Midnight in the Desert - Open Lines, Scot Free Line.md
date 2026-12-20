@@ -1877,13 +1877,13 @@ Who? I'm sorry. Who? I'm not sure. Oh, the woman who stole $10,000 of the Lord's
 So you are now you're now wedded to Kim? Is that right?
 
 [01:43:38] J.C. Webster:  
-Not give me a minute here, Mister Bell. If you'll let me just have a minute to talk, I would like to get here upon my knee and say to you, this is to you, Kim Davis. Will you marry me?
+Not give me a minute here, Mister Bell. If you'll let me just have a minute to talk, I would like to get here upon my knees and say to you, this is to you, Kim Davis. Will you marry me?
 
 [01:43:55] Art Bell:  
 Oh! Oh! Oh!
 
 [01:43:56] J.C. Webster:  
-Yes, yes, Mister Bell. You and this is what the Lord wanted. He called me to the wilderness to explicitly command me to take her as a wife.
+Yes, yes, Mister Bell. A union. This is what the Lord wanted. He called me to the wilderness to explicitly command me to take her as a wife.
 
 [01:44:09] Art Bell:  
 So you are now proposing on the air
