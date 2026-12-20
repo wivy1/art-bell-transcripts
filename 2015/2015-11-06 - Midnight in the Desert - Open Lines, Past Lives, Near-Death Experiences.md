@@ -2413,7 +2413,7 @@ And so this has been like maybe 20 years ago. Yeah, and we realized we've been m
 Holy moly!
 
 [02:09:05] Caller 35 (Jackie):  
-And I've had the same mom, dad, same brother. Yeah, and my son. This is really hilarious. In one of my lives, one of my sons was my horse.
+And I've had the same mom, dad, same brother. Yeah, and even my son. This is really hilarious. In one of my lives, one of my sons was my horse.
 
 [02:09:15] Art Bell:  
 Okay, we're gonna. I've got so little time left, so I'm going to have to leave it there. But that was a good story. Can you imagine a man and woman sort of slowly, detail by detail, realizing that they were previously married? My goodness, pretty good one, I would say. Let's go to the phone and say hi. You're on the air.

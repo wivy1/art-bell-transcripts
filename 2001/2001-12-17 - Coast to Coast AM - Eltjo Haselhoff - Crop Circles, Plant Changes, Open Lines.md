@@ -155,7 +155,7 @@ Yeah.
 By rule?
 
 [00:28:27] Caller 2 (Brandy):  
-Once it's- once the ball is snapped on the next play, you cannot review that play. Period. That's the rule.
+Once the ball is snapped on the next play, you cannot review that play. Period. That's the rule.
 
 [00:28:32] Art Bell:  
 And everybody was properly lined back up again.
@@ -911,7 +911,7 @@ My guest is Dr. Eltjo Haselhoff, actually a relative of the Hasselhoff. He told 
 And once again, Professor Haselhoff, and as I was saying as we were going out of the last hour, you know, you hope for answers. I understand that there are not answers to a lot of this, but you have raised so many really good questions, Professor, that... How do you answer your own questions?
 
 [01:30:54] Eltjo Haselhoff:  
-Well, sometimes I answer some of my questions, but typically when I answer one, I also invent three others. So it's sometimes a little bit frustrating. There are many questions, and interestingly, the crop circle phenomenon is very much underestimated in its complexity. If you read about it in the you know in newspapers and magazines and so on, then usually it's a pretty simple story, and you could easily dismiss it then by just assuming that some people make some every once in a while. It's not that simple. There are many characteristics about the crop circle phenomenon that nobody is really aware of.
+Well, sometimes I answer some of my questions, but typically when I answer one, I also invent three others. So it's sometimes a little bit frustrating. There are many questions, and interestingly, the crop circle phenomenon is very much underestimated in its complexity. If you read about it in the newspapers and magazines and so on, then usually it's a pretty simple story, and you could easily dismiss it then by just assuming that some people make some every once in a while. It's not that simple. There are many characteristics about the crop circle phenomenon that nobody is really aware of.
 
 [01:31:34] Art Bell:  
 I would like to suggest to you, Professor, what one of my guests. I had a guest who was an airline pilot, very bright guy, and he claimed that he had deciphered crop circles using the following method. He simply made replicas of the crop circles in a circle within a circle, and then he took them and spun them on a like a turntable, an old 45 or 78 rpm turntable, and found that they assumed three-dimensional characteristics.
@@ -920,7 +920,7 @@ I would like to suggest to you, Professor, what one of my guests. I had a guest 
 Yes, there's a book actually by Doug Ruby that treats that approach. I don't know. See, the problem is there are so many crop circles, there are so many designs, there are so many different ways in which you can approach the designs and come up with some sort of meaningful explanation. It's hard to figure out if that's actually valid for all of them. It might very well be that some of the formations can be interpreted in that way, but there is so much variance. There are so many different types of formations that I think they are to be interpreted in many different ways. And perhaps this is one of them. Actually, I liked the approach. It was very very original.
 
 [01:32:51] Art Bell:  
-I did too, and I you know I thought somebody like yourself might have followed up on it.
+I did too, and I thought somebody like yourself might have followed up on it.
 
 [01:32:56] Eltjo Haselhoff:  
 I have not. No, really. There's there are so many things to do, really. Sometimes I'm desperate. I'll tell you, I try to stick to the most basic things, and to start at the very beginning and just go step by step without making too large jumps. So I'm actually at the interpretation of the basic symbols and at the biophysical anomalies in the crops because those are extremely interesting.

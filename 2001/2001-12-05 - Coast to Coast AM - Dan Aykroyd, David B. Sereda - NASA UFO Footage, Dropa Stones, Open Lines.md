@@ -682,7 +682,7 @@ Yeah,
 I'm hearing a little.
 
 [00:56:53] Dan Aykroyd:  
-I know. I'm not sure what that is from. I don't. I hope it's not on my end here.
+I know. I'm not sure what that is from. I hope it's not on my end here.
 
 [00:56:56] David B. Sereda:  
 More that could be in my end. I'm sitting next to a computer here. Maybe I should turn it off.
@@ -1188,7 +1188,7 @@ Well now there's a couple of ways that I take the measurements. Firstly, we have
 All on tape, folks.
 
 [01:39:21] David B. Sereda:  
-All on tape. I mean, right now we finished a three part a three hour documentary, so people can order it. People have been going to through Art Bell's Art Bell your site all day today. So everything we're talking about can you can now actually see in the documentary and also read about in the book.
+All on tape. I mean, right now we finished a three-hour documentary, so people can order it. People have been going to through Art Bell's Art Bell your site all day today. So everything we're talking about can you can now actually see in the documentary and also read about in the book.
 
 [01:39:39] Dan Aykroyd:  
 Your measurements are taken how?

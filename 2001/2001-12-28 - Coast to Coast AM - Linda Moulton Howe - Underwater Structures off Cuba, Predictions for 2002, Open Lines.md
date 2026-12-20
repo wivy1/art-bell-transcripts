@@ -739,7 +739,7 @@ Thank you very much.
 All righty, bud.
 
 [01:10:08] Art Bell:  
-Go bask in the sun or something. Waikiki. We've got to go to the. We've got to get back to the islands. It's been so many years, and I would really like to go back. I'd like to go back to Maui. I lived there for a while, and Maui is astounding, you know. And unless it has changed now, and there's fast food joints all the way down these desolate areas of Maui that they're not desolate. Desolate is the wrong word. Tropical paradise roads. Oh, I had some good times on Maui. Wildcard line, you're on the air. Hello.
+Go bask in the sun or something. Waikiki. We've got to get back to the islands. It's been so many years, and I would really like to go back. I'd like to go back to Maui. I lived there for a while, and Maui is astounding, you know. And unless it has changed now, and there's fast food joints all the way down these desolate areas of Maui that they're not desolate. Desolate is the wrong word. Tropical paradise roads. Oh, I had some good times on Maui. Wildcard line, you're on the air. Hello.
 
 [01:10:47] Caller 4:  
 Hi, Art.

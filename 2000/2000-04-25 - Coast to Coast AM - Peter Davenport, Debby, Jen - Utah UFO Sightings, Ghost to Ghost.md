@@ -2144,7 +2144,13 @@ Well, that's what happened, Art. Did you? We finished. We finished the job. It w
 You finished the job.
 
 [02:07:24] Caller 15:  
-Yes, sir. How's life been? Oh well, it's been all right. Like I said, it's art. I'd like to thank you for many, many, many years of outstanding radio programs.
+Yes, sir.
+
+[02:07:27] Art Bell:  
+How's life been?
+
+[02:07:29] Caller 15:  
+Oh, well, it's been all right. Like I said, it's art. I'd like to thank you for many, many, many years of outstanding radio programs.
 
 [02:07:41] Art Bell:  
 Okay, well, thank you very much, sir.

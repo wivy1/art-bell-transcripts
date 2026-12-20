@@ -245,7 +245,7 @@ I met these groups, these individuals from these intelligence agencies. Was they
 Okay, let's switch gears very quickly if we can. I get messages on my computer. I call it the wormhole as we go along. Joe writes, "Art, can you have him go into detail on the entity case? I heard the interview you did with him back in the '90s, and boy, was that a spooky case." Do you remember which one that was, Doctor?
 
 [00:29:53] Barry E. Taff:  
-Well, of course. It began August 22, 1974, Culver City, California. It began when my colleague, my old colleague at the time, was in a bookstore in Westwood, Hunter's Books, and he's talking about our work with a friend, and a woman and her friend on the next aisle overheard him, and she said, "Oh, by the way, my house is haunted." So my colleague went, "Okay, give me your name and number. We'll call you and set up an appointment." So we did. Went out to her house. A week or so later, it was a hot August night. Neil Diamond wasn't there.
+Well, of course. It began August 22, 1974, Culver City, California. It began when my colleague, my old colleague at the time, was in a bookstore in Westwood, Hunter's Books, and he's talking about our work with a friend, and a woman and her friend on the next aisle overheard him, and she said, "Oh, by the way, my house is haunted." So my colleague went, "Okay, give me your name and number. We'll call you and set up an appointment." So we did. Went out to her house maybe a week or so later. It was a hot August night. Neil Diamond wasn't there.
 
 [00:30:27] Art Bell:  
 There you go.

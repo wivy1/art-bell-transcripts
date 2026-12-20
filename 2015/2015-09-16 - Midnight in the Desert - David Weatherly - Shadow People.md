@@ -1321,7 +1321,7 @@ Can you hear me okay?
 Yes, I can.
 
 [02:16:58] Caller 15:  
-I had an experience in 2010 with a very large female black figure in my room over my bed, and she had she was holding a black cube. And you know, and I thought about the sleep paralysis factor with this. She was blowing on the cube, smiling like she was very jovial, very happy. But she was blowing on this cube, and it was dissolving in the air, and it was going into my nostrils. I could not breathe. I was basically inhaling. The whole experience. The reason I called was a couple of things that you had brought up. The thing that snapped me out of it was a lightning strike in the back of my yard, and then I could inhale, and she was gone.
+I had an experience in 2010 with a very large female black figure in my room over my bed, and she had she was holding a black cube. And you know, and I thought about the sleep paralysis factor with this. She was blowing on the cube, smiling like she was very jovial, very happy. But she was blowing on this cube, and it was dissolving in the air, and it was going into my nostrils. I could not breathe. I was basically inhaling through the whole experience. The reason I called was a couple of things that you had brought up. The thing that snapped me out of it was a lightning strike in the back of my yard, and then I could inhale, and she was gone.
 
 [02:17:55] Art Bell:  
 Wow.

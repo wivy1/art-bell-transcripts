@@ -1364,7 +1364,7 @@ All right, let's move on to the next one, and this is entitled "Beautiful," I th
 Well, I will. You'll hear me say, "Please come and talk with us," and it sounds like a child's voice that says, "Be careful."
 
 [01:05:54] Art Bell:  
-Well, here we go again with a child's voice. All right, listen carefully, everybody, and I have to play this more than once. Here we go.
+Well, here we go again with a child's voice. All right, listen carefully, everybody, and I may have to play this more than once. Here we go.
 
 [01:06:05] Barbara McBeath (recording):  
 Please come and talk with us.

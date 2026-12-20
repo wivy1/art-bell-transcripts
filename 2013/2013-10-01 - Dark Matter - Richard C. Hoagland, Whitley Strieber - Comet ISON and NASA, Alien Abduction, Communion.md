@@ -930,7 +930,7 @@ Okay, I am sitting in my office one day. Phone rings. It's my agents, William Mo
 Right.
 
 [01:32:08] Whitley Strieber:  
-At that moment, their little seven-year-old boy comes running downstairs, saying, "Mommy, Daddy, Mommy, Daddy!" Little blue men. Note little blue men. Familiar, I'd seen them. Little blue men, same guys came into my room, and they had Bobby, his older brother, with them, and he said to tell you he's all right. This is why this desperate father had made this call. The boy, the older boy, the teenager had died in an auto accident the week before. He wanted to know, and he asked me, "Can you tell me if anyone else has ever had an experience remotely like this? Do I have any reason to believe this?" And I said to him, "I have, and many others have. It's ordinary."
+At that moment, their little seven-year-old boy comes running downstairs, saying, "Mommy, Daddy, Mommy, Daddy!" Little blue men. Note this: little blue men. Familiar? I'd seen them. Little blue men, same guys came into my room, and they had Bobby, his older brother, with them, and he said to tell you he's all right. This is why this desperate father had made this call. The boy, the older boy, the teenager had died in an auto accident the week before. He wanted to know, and he asked me, "Can you tell me if anyone else has ever had an experience remotely like this? Do I have any reason to believe this?" And I said to him, "I have, and many others have. It's ordinary."
 
 [01:32:56] Art Bell:  
 And this is going to be disturbing to so many people on so many levels,
@@ -1959,7 +1959,7 @@ I get it. Yeah,
 And he said to me, "It's done with sound." And I listened to the tape, and I remember now being extremely happy about what I heard. I do not remember what I said on the tape.
 
 [03:19:09] Art Bell:  
-Okay, quick question for you on behalf of this. Right, missing time on behalf of this last caller. He also said something the back of his neck. There was something.
+Okay, quick question for you on behalf of this. Right, missing time on behalf of this last caller. He also said something at the back of his neck. There was something.
 
 [03:19:20] Whitley Strieber:  
 Yeah, that sounds like an implant. And yeah, it does. You know, if it's bothering him, and if he still got it in there and it's irritating him, go to the doctor and say to the doctor, "I've got something in my neck. Fix it." You know.

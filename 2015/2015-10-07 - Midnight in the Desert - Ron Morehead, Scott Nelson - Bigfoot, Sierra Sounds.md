@@ -716,7 +716,7 @@ I have come to believe that there is, yes, based on all the evidence I've found 
 Oh,
 
 [01:01:10] Ron Morehead:  
-We've had lights following us around. We've had I've seen a control light come down, which I don't know if it well it was unidentified to me, but it was controlled, big blue light come down close to our camp and just get lost behind the trees. There's been sounds that we don't quite know how to interpret. There was a time when we were in our shelter, we heard what we thought our camp was being torn apart. Metallic sounds, like the cans and everything we packed in on our mules, were just being tossed around everywhere. We had barrels up there being banged on. We look out there, thinking we're going to see a mess, and nothing's been disturbed. I mean, nothing has changed. And how does that compute? It's either mass hypnosis, or you're hearing into another dimension that you don't see. Something, I guess you can call it paranormal, because that certainly wasn't normal. And there's been in the daytime, you hear a big tuning fork sound, like there's a huge spaceship over your head, but you're not seeing anything, but you hear it, and it's just things like that happen. We've heard clicking noises, we don't know what to make of. Follow us around, and yeah, I think there's something different going on with these things, and I've got my ideas. I've been all over the world studying these things, and down in Peru mostly, and that's where really put me over the edge because I found some things that are not human down there, and UFOs are commonplace in Central and South America.
+We've had lights following us around. We've had I've seen a control light come down, which I don't know if it well it was unidentified to me, but it was controlled, big blue light come down close to our camp and just get lost behind the trees. There's been sounds that we don't quite know how to interpret. There was a time when we were in our shelter, we heard what we thought our camp was being torn apart. Metallic sounds, like the cans and everything we packed in on our mules, were just being tossed around everywhere. We had barrels up there being banged on. We look out there, thinking we're going to see a mess, and nothing's been disturbed. I mean, nothing has changed. And how does that compute? It's either mass hypnosis, or you're hearing into another dimension that you don't see. Something, I guess you can call it paranormal, because that certainly wasn't normal. And there's been in the daytime, you hear a big tuning fork sound, like there's a huge spaceship over your head, but you're not seeing anything, but you hear it, and it's just things like that happen. We've heard clicking noises, we don't know what to make of. Follow us around, and yeah, I think there's something different going on with these things, and I've got my ideas. I've been all over the world studying these things, and down in Peru mostly, and that's where it really put me over the edge because I found some things that are not human down there, and UFOs are commonplace in Central and South America.
 
 [01:02:38] Art Bell:  
 All right, for Scott-
@@ -2045,7 +2045,7 @@ John Keel.
 How about it, anybody?
 
 [02:30:40] Ron Morehead:  
-I haven't heard that name. I've heard that theory. In fact, I subscribe to that somewhat. They do, I think, are able to get on different frequencies, and if they're interdimensional, like I think they could be, they definitely are have those attributes.
+I haven't heard that name, but I've heard that theory. In fact, I subscribe to that somewhat. They do, I think, are able to get on different frequencies, and if they're interdimensional, like I think they could be, they definitely are have those attributes.
 
 [02:30:57] Art Bell:  
 Okay, there you go. Let's bring Roxanne on Skype. Hi, Roxanne. Extinguish your device, please.
@@ -2135,7 +2135,7 @@ Well, it made me feel great. I called all the way to iHeart in San Antonio, thei
 Where are you? Where are you hearing us now? Where are you hearing us now?
 
 [02:33:13] Caller 14:  
-I'm calling you from Galveston, Texas. I'm catching you on 1030 in Houston.
+I'm calling you from Galveston, Texas, but I'm catching you on 1030 in Houston.
 
 [02:33:18] Art Bell:  
 In Houston. All right. Well, welcome to the program. Do you have a question?

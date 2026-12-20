@@ -1467,13 +1467,13 @@ Thank you.
 Where are you?
 
 [02:37:13] Caller 11:  
-I'm in Miami. But I
+I'm in Miami, but I get you a little wave, Titusville.
 
 [02:37:16] Art Bell:  
-Get you a little wave. Miami.
+Miami. All right.
 
 [02:37:18] Caller 11:  
-Titusville. Miami. All right. Okay. If we can perceive that God exists in ten dimensions, can I speculate that beyond those dimensions there is molecular mass? And and if there is, can we conceive that there is any conceivable molecular existence beyond creation?
+Okay. If we can perceive that God exists in ten dimensions, can I speculate that beyond those dimensions there is molecular mass? And and if there is, can we conceive that there is any conceivable molecular existence beyond creation?
 
 [02:37:40] Hugh Ross:  
 Molecular, no. These ten dimensions define the realm for the operation of matter and energy and the laws of physics. Beyond the ten spacetime dimensions, different physics, different dimensionality. That's the realm of God, hell, heaven, etc. But the scriptures make it clear that the physics and the dimensionality is very different from what exists in our universe.

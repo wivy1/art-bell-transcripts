@@ -186,7 +186,7 @@ Right.
 The energies that are involved in this are unimaginable. We think of the Earth as belonging to us, but nature on Earth is much, much more powerful and much bigger than we are even now.
 
 [00:18:48] Art Bell:  
-Well, I think what we think is that because it's never changed in our lifetimes, it's hard for us to imagine nature, from our point of view, turning us turning against us in such a way. It's just hard to imagine. It's one of those stable things, like you say, standing on the earth. Nature just doesn't do that. There's weather ups and downs, but there's sort of a general average that's pleasing to humanity. Well, that may not always be so. Bottom of the hour, Whitley, and we'll be right back. I'm Art Bell.
+Well, I think what we think is that because it's never changed in our lifetimes, it's hard for us to imagine nature, from our point of view, turning against us in such a way. It's just hard to imagine. It's one of those stable things, like you say, standing on the earth. Nature just doesn't do that. There's weather ups and downs, but there's sort of a general average that's pleasing to humanity. Well, that may not always be so. Bottom of the hour, Whitley, and we'll be right back. I'm Art Bell.
 
 [00:20:13] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033.  First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network. It is.

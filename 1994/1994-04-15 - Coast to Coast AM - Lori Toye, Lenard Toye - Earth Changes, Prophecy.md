@@ -131,7 +131,7 @@ Yeah, a lot of the prophecy regarding Earth change paralleled exactly what I see
 [00:09:49] Lori Toye:  
 Very detailed, and in fact, later on in 1988, when we worked to compile all the information through the process of meditation and channeling, people were just amazed because they said, "This is the most detailed information we have ever seen brought forth in this manner."
 
-And it surprised me too. In fact, at that time, I was living in a small town in northern Idaho. I worked locally, had a small graphic design and advertising agency. I was well known in the local region, and I didn't want anyone to know what I was doing because this was something they called "quote unquote" kooky and weird.
+And it surprised me too. In fact, at that time, I was living in a small town in northern Idaho. I worked locally, had a small graphic design and advertising agency. I was well known in the local region, and I didn't want anyone to know what I was doing because this was something they called, quote unquote, "kooky and weird."
 
 But it was really funny because it was almost like there was a force supporting this information to be heard, almost like a series of hands like I was walking on, you know, effortlessly leading for this thing. And it had its own energy, is what I'm saying. It was just incredible. Doors opened effortlessly.
 
