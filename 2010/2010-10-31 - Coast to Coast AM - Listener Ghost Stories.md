@@ -415,7 +415,7 @@ I try not to think about it.
 Yeah, I know. I feel the same way, but I have to tell the truth. Years ago, my husband had passed away, and before he died, he told me I just got two quick things. Before he died, he told me to watch out for black butterflies, and-
 
 [00:51:46] Art Bell:  
-Don't think I've ever seen a black butterfly.
+I don't think I've ever seen a black butterfly.
 
 [00:51:48] Caller 8 (Agnes):  
 Black butterflies down here in Texas, and in the mornings and even today, I'll be somewhere. It doesn't make any difference where it's at, and more times than not, I will see a black butterfly. Also, there was a smashed image of a face in the window, which that scared the heck out of me. And if anybody can help me understand what that was about, it was right there in the bedroom window. It was like a smashed face. Like I don't know if that was him, you know, trying to, you know, tell me that he was, you know, visiting or what. But I'd appreciate some guidance. And also, after he had passed, I took care of an elderly man, an in his eighties retired colonel. And for some reason, he would get in a bad mood, and his voice would change, and he'd start blaspheming and saying all kinds of horrible things. And I had a friend over one day, and I got so frustrated. Here he was breaking the dishes. You know, I made lunch and everything, and so finally, it occurred to my friend and myself that you know he might have been possessed. So I knew that I had seen something on a program where there was a passage out of the Bible used, and I went through, and he grabbed a camera, one of those instant developing, you know, cameras that pushes out the film.
