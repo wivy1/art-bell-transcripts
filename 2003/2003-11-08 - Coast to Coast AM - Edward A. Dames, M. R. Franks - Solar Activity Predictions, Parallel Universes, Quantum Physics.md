@@ -1727,7 +1727,7 @@ Yes. Hello.
 Hi.
 
 [02:27:59] Caller 5:  
-Talking to me?
+Are you talking to me?
 
 [02:28:00] Art Bell:  
 Yeah, I am.

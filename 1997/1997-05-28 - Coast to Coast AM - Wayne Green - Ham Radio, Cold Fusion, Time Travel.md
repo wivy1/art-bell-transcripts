@@ -2722,7 +2722,7 @@ All right. Next question.
 [02:27:44] Caller 6 (Richard):  
 Okay, I wondered if you had any ideas on ways of increasing the wisdom of the human species, the who-
 
-[02:27:54] Wayne Green:  
+[02:27:54] Art Bell:  
 The wisdom of the human species.
 
 [02:27:56] Art Bell:  

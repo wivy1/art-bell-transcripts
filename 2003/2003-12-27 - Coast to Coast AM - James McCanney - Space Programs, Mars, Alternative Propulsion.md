@@ -1520,7 +1520,7 @@ I believe so. And I think they're going to go there, and I think they're going t
 And we're just going to sit on our collective American duffs while the Chinese do all this.
 
 [02:01:35] James McCanney:  
-We're going to buy SUVs and drive around in shopping malls.
+We're going to buy SUVs and drive around and go to shopping malls.
 
 [02:01:40] Art Bell:  
 You think so?

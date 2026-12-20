@@ -817,7 +817,7 @@ Right. I mean, there's always physical end. So at some point, we have to be conn
 Or even if you're downloaded into a machine, somebody pulls the plug. Yeah, I get it. In other words, there's always going to be the fear of mortality. Okay,
 
 [01:18:43] Matthew Alper:  
-Exactly. We and just the fact that we're aware of it will always exist within us. It's one of the most essential parts of the human condition: is to be aware, have existential awareness.
+Exactly. We and just the fact that we're aware of it, it will always exist within us. It's one of the most essential parts of the human condition: is to be aware, have existential awareness.
 
 [01:18:53] Art Bell:  
 Sure.
