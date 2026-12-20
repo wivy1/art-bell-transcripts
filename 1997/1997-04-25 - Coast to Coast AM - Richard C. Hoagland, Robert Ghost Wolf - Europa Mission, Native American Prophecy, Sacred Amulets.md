@@ -2001,7 +2001,7 @@ Mighty indeed.
 You're ringing loud and clear, Art. Resonating in my brain and feeding my soul. Robert, you're one of my favorite guests. I listen to guests a lot on your program, and Art, you have a doom and gloom report. I'd like to see if there's any solutions or bring some solutions. Would Would hemp, for example, be a solution to you know switch over to a commodity-based economy because I think it's going to collapse, or would your program say it's going to collapse as far as the monetary system? And if this time around is sort of civilization included with with hemp?
 
 [04:12:12] Art Bell:  
-All right, your your question would seem to be, can hemp save civilization? Robert, you want to tackle that? I don't.
+All right, your your question would seem to be, can hemp save civilization? Robert, you want to tackle that?
 
 [04:12:23] Robert Ghost Wolf:  
 I don't think hemp is going to save our civilization. I think that what's going to happen is eventually we're going to move into a form of a a solid republic in in which we're going to. I'm going to take a little step to the edge here and say that, from my understanding of other galactic societies, whether we're talking about Syrians and Andromedans, I could go on and on with that. But there, they do not have a monetary system. The monetary system is basically an archaic system. It's based on well, how do we learn how to how to trade? You know, we're going to go into a form of exchange that's going to have to do on energy to energy and service to service. It's not going to be based upon economy. What's happened with economy is it's become the invisible the invisible leash of the new tyranny. It's we no longer have bars and whips. We now have credit cards and credit reports.

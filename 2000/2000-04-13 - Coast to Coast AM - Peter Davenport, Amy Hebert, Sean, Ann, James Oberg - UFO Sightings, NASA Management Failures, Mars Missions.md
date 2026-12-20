@@ -152,7 +152,7 @@ Okay.
 And if it makes it crash, I don't care.
 
 [00:10:58] Art Bell:  
-Well, let's see. I don't.
+Well, let's see.
 
 [00:11:00] Amy Hebert:  
 I don't have a very big website.

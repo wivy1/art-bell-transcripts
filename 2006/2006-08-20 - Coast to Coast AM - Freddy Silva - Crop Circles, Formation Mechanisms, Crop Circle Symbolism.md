@@ -934,7 +934,7 @@ Good morning. Good morning, Art and Freddy. I have a couple questions here for F
 Oh yes, very much so. In fact, I wrote about him in my book.
 
 [02:32:54] Caller 16:  
-I did a lot of research. Took me about ten years, but basically, mathematically, you can't explain how you can have three-dimensional magnetic field lines on a planet with just the north and the south? There'd be A, B. What's where's the C, or where's a point along that line? And it was very disturbing to me. And I'm wondering if these circles happen to show up on basically where one of these lines come out of the planet. Like say, okay, birds and animals are supposed to be able to see, and science has proven that they can see the magnetic disturbances of the magnetic field lines of the planet.
+I did a lot of research. It took me about ten years, but basically, mathematically, you can't explain how you can have three-dimensional magnetic field lines on a planet with just the north and the south? There'd be A, B. What's where's the C, or where's a point along that line? And it was very disturbing to me. And I'm wondering if these circles happen to show up on basically where one of these lines come out of the planet. Like say, okay, birds and animals are supposed to be able to see, and science has proven that they can see the magnetic disturbances of the magnetic field lines of the planet.
 
 [02:33:34] Art Bell:  
 Well, science has proven that the birds follow the magnetic lines, but I don't know that they see them.

@@ -629,7 +629,7 @@ You really seem to be saying that an awful lot of what we think we know may not 
 I would say that what we believe, a lot of what we believe, is clearly not right, including scientists like myself. What we believe is currently not right. We just don't have a better picture, but we smell a rat somewhere. We sense there's something clearly not right in what we believe the way the world's constructed. We don't quite know what to use in place of what we believe, but we so we more or less stay with what we believe, and then we go and do something. We do, and somebody comes up with an experiment that suddenly shows us something we didn't expect, or somebody comes up with a new idea based on what we think we understand and shows us that we didn't really understand that. And when that happens, we realize that we have to change our belief structure. This is called in the language a paradigm shift.
 
 [01:19:25] Art Bell:  
-Well, precisely that one thing that scientists don't take to too easily. In fact, they resist careers fall, or at the very least, scientists think they will fall. The end of their own personal worlds, all the rest of that sort of thing, and that would seem to block progress, or potentially block.
+Well, precisely that one thing that scientists don't take to too easily. In fact, they resist careers fall, or at the very least, scientists think they will fall. The end of their own personal worlds, all the rest of that sort of thing, and that would seem to block progress, or potentially block progress.
 
 [01:19:41] Fred Alan Wolf:  
 Well, you know, fortunately, they get old and they die.

@@ -1952,10 +1952,10 @@ Yeah.
 You're calling a radio show with your TV on. What's the matter with you?
 
 [02:24:21] Caller 14 (Alex):  
-I don't know. I've never actually called before. Man, first time caller. I see. Oh,
+I don't know. I've never actually called before. I'm a first-time caller.
 
 [02:24:26] Art Bell:  
-Okay.
+I see. Oh, okay.
 
 [02:24:27] Caller 14 (Alex):  
 All right.

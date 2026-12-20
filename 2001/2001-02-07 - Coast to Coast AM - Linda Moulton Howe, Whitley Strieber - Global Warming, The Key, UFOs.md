@@ -767,13 +767,13 @@ Yeah, in sort of the dramatic soap opera fashion.
 That I have some sort of, that I actually have that final answer and that I'm holding back. I'm not holding anything back, believe me, Mister. You get what I got, and if I don't, if I can't offer you closure, if I can only offer you questions, right? It's what I have.
 
 [01:31:03] Caller 2:  
-Okay, fair enough. Fair enough, Whitley. That's all I was asking. I was just. I don't.
+Okay, fair enough. Fair enough, Whitley. That's all I was asking. I was just.
 
 [01:31:06] Whitley Strieber:  
 I'm not a marketer, believe me.
 
 [01:31:08] Caller 2:  
-Okay. I don't.
+Okay.
 
 [01:31:10] Art Bell:  
 That actually, caller, he's not real good at marketing. I can attest.

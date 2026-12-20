@@ -1038,7 +1038,7 @@ Hi, I'm Anna, and I'm calling from Wilkes-Barre, Pennsylvania. I'm on the east o
 You're right. East of the Rockies.
 
 [02:30:32] Caller 15 (Anna):  
-Thank you. A few days ago, I was paging through a compendium of great scientific advances of the 20th century, and this subject tonight just ties right in with it. In that book, it stated that in 1974, NASA was working on these projects. They had the whole idea of how to do it. They wanted to set up colonies in space at the points where the colonies would be held in a stable orbit by the gravity of the sun, the moon, and the Earth. That they would hold that special place.
+Thank you. A few days ago, I was paging through a compendium of great scientific advances of the 20th century, and this subject tonight just ties right in with it. In that book, it's stated that in 1974, NASA was working on these projects. They had the whole idea of how to do it. They wanted to set up colonies in space at the points where the colonies would be held in a stable orbit by the gravity of the sun, the moon, and the Earth. That they would hold that special place.
 
 [02:31:14] Peter Ward:  
 Lagrange points, they're called.

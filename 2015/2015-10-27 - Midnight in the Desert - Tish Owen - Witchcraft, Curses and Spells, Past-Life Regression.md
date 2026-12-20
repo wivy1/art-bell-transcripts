@@ -1158,7 +1158,7 @@ Right.
 But still, didn't he have to live that through?
 
 [01:10:57] Tish Owen:  
-Yes, I agree. But there was no. He was living it. Oh yeah. He wasn't just observing it. He wasn't just looking at like it was a movie. He hadn't been told nothing there could hurt him. He was standing there in about the you know the third century, and living it, and so that's the difference. That's not how I would have handled it, but I also would have. I would have got him back. I never. I've never had one I couldn't get back.
+Yes, I agree. But there was no. He was living it. Oh yeah. He wasn't just observing it. He wasn't just looking at it like it was a movie. He hadn't been told nothing there could hurt him. He was standing there in about the you know the third century, and living it, and so that's the difference. That's not how I would have handled it, but I also would have. I would have got him back. I never. I've never had one I couldn't get back.
 
 [01:11:27] Art Bell:  
 I'm happy to hear that. I always worry about that possibility.
