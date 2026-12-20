@@ -536,7 +536,7 @@ Through the Eye of the Shaman.
 Through the Eye of the Shaman. I have a copy of it here. By the way, it's beautiful,
 
 [00:35:30] Robert Ghost Wolf:  
-And that's now available. And the new one that's coming, that's going out now, is " Days of Destiny," which " Days of Destiny," which tells about this site and all of these prophecies that have to do with this particular time, and the importance of activating these ancient sites at this time because they were here for a specific purpose, and the purpose was to protect us against what is
+And that's now available. And the new one that's coming, that's going out now, is " Days of Destiny," which " Days of Destiny," which tells about this site and all of these prophecies that have to do with this particular time, and the importance of activating these ancient sites at this time because they were here for a specific purpose, and the purpose was to protect us against what is... may seem like an unbelievable science fiction cataclysmic period that we're headed into.
 
 [00:36:31] Art Bell:  
 We've been through this with the Hopi. Yep, you brought me the Hopi. We talked to them. They seem to have a somewhat different view. They said you might a you might change it a little, but it's underway and you can't stop it. Yeah.
