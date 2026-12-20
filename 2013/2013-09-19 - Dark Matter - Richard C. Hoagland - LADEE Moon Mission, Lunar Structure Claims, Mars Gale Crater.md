@@ -2217,7 +2217,7 @@ No.
 They don't have cylinders coming out of them, looking like pipes. They don't have copper-colored flanges on the ends of some of the cylinders.
 
 [02:20:58] Art Bell:  
-Well, I don't. They might be blue rocks on Mars, white, right?
+Well, I don't know. There might be blue rocks on Mars, white, right?
 
 [02:21:02] Richard C. Hoagland:  
 Yeah, white that have specular metallic sheen reflections on the side facing the sun and the camera.

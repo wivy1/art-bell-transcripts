@@ -790,7 +790,7 @@ Well, in this clip, you're going to hear GIS member Roger say, "It's just a grea
 [01:06:43] Art Bell:  
 All the way. There's no halfway point here. I'm really completely dead. Here we go.
 
-[01:06:44] Roger (recording):  
+[01:06:44] Roger McBeath (recording):  
 It's just a great picture. I'll have to show you guys.
 
 [01:06:47] Unknown Speaker 2 (recording):  
@@ -799,7 +799,7 @@ I'm completely dead. I'm completely dead. I'm completely dead.
 [01:07:04] Art Bell:  
 That's what's being said there. Does that sound like an old woman's voice? Listen again.
 
-[01:07:09] Roger (recording):  
+[01:07:09] Roger McBeath (recording):  
 It's just a great picture. I'll have to show you guys.
 
 [01:07:12] Unknown Speaker 2 (recording):  
@@ -997,7 +997,7 @@ If anything physical happens, that's a plus.
 [01:15:48] Art Bell:  
 All right, here it is.
 
-[01:15:52] Jenny (recording):  
+[01:15:52] Jenny Nielsen (recording):  
 This is where, over here, where Roger got grabbed.
 
 [01:15:54] Art Bell:  
@@ -1009,7 +1009,7 @@ I need to stress. I mean, I'm sure you know I have before, but how the emotions 
 [01:16:33] Art Bell:  
 A man in the first show said, "All the voices that seem to get through are so emotive." They're so emotive. That's the right word. I mean, they're just full of emotion, and they're just pouring. Emotion is just pouring out of them. And if you listen carefully to that young girl's voice, there's emotion just pouring out of it. Listen.
 
-[01:16:55] Jenny (recording):  
+[01:16:55] Jenny Nielsen (recording):  
 This is where, over here, where Roger got grabbed.
 
 [01:17:14] Art Bell:  
@@ -2032,7 +2032,7 @@ This one, you will hear Jenny. She recorded this in a mausoleum, and you will he
 [02:18:42] Art Bell:  
 Will you stay here? Huh? All right. Here we go.
 
-[02:18:45] Jenny (recording):  
+[02:18:45] Jenny Nielsen (recording):  
 Will you please show yourself to us? Will you make a noise?
 
 [02:18:45] Unknown Speaker 9 (recording):  
@@ -2053,7 +2053,7 @@ No, any mausoleum that that we've gone into has it's all marble, you know, and v
 [02:19:27] Art Bell:  
 That's just what it sounds like-a high ceiling marble room.
 
-[02:19:30] Jenny (recording):  
+[02:19:30] Jenny Nielsen (recording):  
 Will you please show yourself to us? Will you make a noise?
 
 [02:19:48] Barbara McBeath:  
@@ -2110,7 +2110,7 @@ All right. This one was recorded by GIS member Jenny, and it was recorded in a c
 [02:21:59] Art Bell:  
 I did, huh? All right, here we go.
 
-[02:22:02] Jenny (recording):  
+[02:22:02] Jenny Nielsen (recording):  
 Did you just pull down the blanket?
 
 [02:22:04] Barbara McBeath (recording):  
@@ -2119,7 +2119,7 @@ No.
 [02:22:04] Unknown Speaker 10 (recording):  
 I did.
 
-[02:22:06] Jenny (recording):  
+[02:22:06] Jenny Nielsen (recording):  
 Did you feel like a tug?
 
 [02:22:08] Barbara McBeath (recording):  
@@ -2131,7 +2131,7 @@ I did. I did.
 [02:22:17] Art Bell:  
 That's that so clear? You can hear a child's voice, obviously again, an unnervingly young child say- Now, bear in mind, again, this is. I think this is really important. This demonstrates the contemporary, timely nature of the responses, which appear to be cognitive and aware and conscious. Listen.
 
-[02:22:45] Jenny (recording):  
+[02:22:45] Jenny Nielsen (recording):  
 Did you just pull on the blanket?
 
 [02:22:47] Barbara McBeath (recording):  
@@ -2140,7 +2140,7 @@ No.
 [02:22:47] Unknown Speaker 10 (recording):  
 I did.
 
-[02:22:49] Jenny (recording):  
+[02:22:49] Jenny Nielsen (recording):  
 Did you feel like a tug?
 
 [02:22:51] Barbara McBeath (recording):  
@@ -2149,7 +2149,7 @@ No.
 [02:22:52] Art Bell:  
 That's the most important part-not to just repeat the "I did," but to hear the flowing nature of the conversation. This is so important. It seems to me to what we're discussing.
 
-[02:23:03] Jenny (recording):  
+[02:23:03] Jenny Nielsen (recording):  
 Did you just pull on the blanket?
 
 [02:23:05] Barbara McBeath (recording):  
@@ -2158,7 +2158,7 @@ No.
 [02:23:05] Unknown Speaker 10 (recording):  
 I did.
 
-[02:23:07] Jenny (recording):  
+[02:23:07] Jenny Nielsen (recording):  
 Did you feel like a tug?
 
 [02:23:09] Barbara McBeath (recording):  

@@ -917,7 +917,7 @@ And he, you'll hear him say, "Time don't mean nothing to them usually," and you'
 [01:16:17] Art Bell:  
 Okay, here we go.
 
-[01:16:22] Roger (recording):  
+[01:16:22] Roger McBeath (recording):  
 Time don't mean nothing to them usually.
 
 [01:16:22] Unknown Speaker 1 (recording):  
@@ -926,7 +926,7 @@ Yeah. Yeah. Yeah.
 [01:16:26] Art Bell:  
 Oh, that could not be more clear and yet eerie at the same time. Listen again, folks. No, wait a minute, wait a minute. Here we go.
 
-[01:16:32] Roger (recording):  
+[01:16:32] Roger McBeath (recording):  
 Time don't mean nothing to them usually.
 
 [01:16:32] Unknown Speaker 1 (recording):  
@@ -1094,7 +1094,7 @@ Yeah, yeah, and we had to rush and make the set list for you so we could get it 
 [01:28:49] Art Bell:  
 All right, all right. So let's all listen very carefully. You're listening for a child's voice after her.
 
-[01:28:54] Jenny (recording):  
+[01:28:54] Jenny Nielsen (recording):  
 Anybody here? Will you please talk to us?
 
 [01:29:09] Art Bell:  
@@ -1730,7 +1730,7 @@ Okay.
 [02:08:24] Barbara McBeath (recording):  
 What was that?
 
-[02:08:25] Roger (recording):  
+[02:08:25] Roger McBeath (recording):  
 I thought it was you.
 
 [02:08:27] EVP recording:  

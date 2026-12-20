@@ -1454,7 +1454,7 @@ One. That's been one of my issues: is that I'm self taught because I'm not a par
 All right, Intel's in all our heads.
 
 [01:31:01] Clif High:  
-There we go. In any event, they the CIA sent us back a nice little letter. I had to prepare a business plan for them, which I did. Really? Boy, this is interesting. But and we'd sure would like to look at it further. But basically, what it came down to was it's a little on the left field kind of thing, and we've already funded seven projects, and we're not even really sure how to categorize this. But it sure is interesting.
+There we go. In any event, they the CIA sent us back a nice little letter. I had to prepare a business plan for them, which I did. And they said, "Boy, this is interesting, and we sure would like to look at it further." But basically, what it came down to was it's a little on the left field kind of thing, and we've already funded seven projects, and we're not even really sure how to categorize this. But it sure is interesting.
 
 [01:31:26] Art Bell:  
 It sure is interesting, and they sure sound like they're interested. Perhaps if you can move to the next level, take it to the next level, get a little more documentation under your belt on this, you'll get more than just passing interest.

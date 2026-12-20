@@ -1110,7 +1110,7 @@ Yes, that's a problem too. If the nerds get the babes too early, they have to ge
 Exactly.
 
 [02:15:31] Michio Kaku:  
-To get them too early, then they lose all interest.
+If they get them too early, then they lose all interest.
 
 [02:15:33] Art Bell:  
 Professor, look, I'm going to bring you back here because I can't help myself. I just feel it's in you to do this. Carl Sagan had a series. If a large television network came to you and wanted you to do a series, like Carl Sagan, in which you explain the kind of things that you talk about on this program and others, is that something that you would do?

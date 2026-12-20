@@ -1852,7 +1852,7 @@ Oh.
 This voice was recorded. It says, "Be careful."
 
 [02:23:59] Brendan Cook:  
-Okay. This is another child.
+Okay. This is another child, I believe.
 
 [02:24:01] Art Bell:  
 Oh, again! All right.

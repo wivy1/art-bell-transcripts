@@ -184,7 +184,7 @@ You know, it's just a pillow. And I had two small boys, and sometimes at night I
 Sure.
 
 [00:19:05] Caller 4 (Herbert):  
-I started shaking her. I almost tossed her out of bed, and just out of the blue, something come over me. I don't know what wielded over me, but I lost all motion, all feeling. I wasn't scared. I wasn't anxious. I wasn't nothing. And something without the feeling of touch just made me lay back down. And as I hit my pillow, I
+I started shaking her. I almost tossed her out of bed, and just out of the blue, something come over me. I don't know what wielded over me, but I lost all motion, all feeling. I wasn't scared. I wasn't anxious. I wasn't nothing. And something without the feeling of touch just made me lay back down. And as I hit my pillow, I was out.
 
 [00:19:31] Art Bell:  
 Were you paralyzed?

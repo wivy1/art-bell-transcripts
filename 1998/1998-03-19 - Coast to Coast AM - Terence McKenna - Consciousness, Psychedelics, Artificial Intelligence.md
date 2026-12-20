@@ -677,7 +677,7 @@ And most amazing to me, what these entities are trying to do is to teach a kind 
 That's what you are describing geometric entities, then.
 
 [01:49:34] Terence McKenna:  
-Yes, of a sort, and they the situation in the DMT flash seems to be of the nature of a language lesson, and they actually say, do what we are doing, attempt to do this, and of course the experience only lasts three to five minutes, and just as you're beginning to experiment with this, it fades away. Now I am, I mean I may not sound like the same and rational person after that description, but I am. But I had this experience, and I've had it repeatedly, so I'm.
+Yes, of a sort, and they the situation in the DMT flash seems to be of the nature of a language lesson, and they actually say, do what we are doing, attempt to do this, and of course the experience only lasts three to five minutes, and just as you're beginning to experiment with this, it fades away. Now I am, I mean I may not sound like a sane and rational person after that description, but I am. But I had this experience, and I've had it repeatedly, so I'm.
 
 [01:50:14] Art Bell:  
 How repeatedly, Terence?

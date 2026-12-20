@@ -56,7 +56,7 @@ Oh, he was wrong.
 Yeah, we measure the we measure this effect in the laboratory all the time. That interactions are in fact non-local. Einstein thought that the universe was local; that is, all effects are transmitted to nearby objects, not objects over a distance instantaneously. But hey, what can I say? You know, we do this in the laboratory every day.
 
 [00:27:29] Art Bell:  
-Okay, but nobody understands. What it comes down to is this, really, folks. If you think of two particles and you get them together and they're flipping and flopping, well, once you've once they've come together, there are flips and flops are going to be exactly the same. It doesn't matter if one's in New York and one's in Moscow. Is that correct, Doctor?
+Okay, but nobody understands. What it comes down to is this, really, folks. If you think of two particles and you get them together and they're flipping and flopping, well, once they've come together, their flips and flops are going to be exactly the same. It doesn't matter if one's in New York and one's in Moscow. Is that correct, Doctor?
 
 [00:27:53] Michio Kaku:  
 That's right. If you take two electrons and bring them together so they vibrate in unison, and then you separate them, an invisible umbilical cord connects them. No matter how far they are separated, you can separate them to the ends of the galaxy, and you vibrate one, and in some sense, the other one is aware of the fact that it's attached to an object on the other side of the galaxy. Amazing. That's
@@ -1028,7 +1028,7 @@ But the upside is that you'll be able to learn calculus without having to crack 
 Or something. Okay, some other things that we might touch on very quickly because we're way out of time, and I really want to get some people on the air. Mars. Will are we ever going to get Astronauts. I know there's a program going on right now to volunteer to go to Mars, one way trip. But I mean, are we ever really going to? Do you think colonize Mars or just pass it by?
 
 [02:11:24] Michio Kaku:  
-Well, first of all, NASA is suffering from identity crisis. People call it the agency to nowhere. You know, they boldly go where everybody has already gone before.
+Well, first of all, NASA is suffering from an identity crisis. People call it the agency to nowhere. You know, they boldly go where everybody has already gone before.
 
 [02:11:33] Art Bell:  
 Right.
@@ -1844,7 +1844,7 @@ Oh, you're doing it. You're doing it, and that was a great gift. That was a grea
 Helium-3, huh? I understand. There's quite a bit of H3 on the moon, isn't there?
 
 [03:17:11] Caller 17:  
-Yeah, that's I've heard. I don't know.
+Yeah, that's what I've heard. I don't know.
 
 [03:17:13] Art Bell:  
 Okay, well, that's one good reason to go to the moon, but apparently we're going to bypass it.

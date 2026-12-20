@@ -1801,7 +1801,7 @@ This was also recorded in the same hotel by Roger. You're going to hear Barry, G
 [01:50:59] Art Bell:  
 Really? All right, let's listen to this.
 
-[01:51:02] Barry (recording):  
+[01:51:02] Barry Boris (recording):  
 That's just a piece of crap my kid let me use.
 
 [01:51:02] Unknown Speaker 4 (recording):  
@@ -1810,7 +1810,7 @@ I'll hurry back. I'll hurry back. I'll hurry back.
 [01:51:18] Art Bell:  
 That's the same man's voice, clearly saying, "Hurry back."
 
-[01:51:22] Barry (recording):  
+[01:51:22] Barry Boris (recording):  
 That's just a piece of crap my kid let me use.
 
 [01:51:22] Unknown Speaker 4 (recording):  
@@ -1858,7 +1858,7 @@ Uh huh. The Masons, huh? The Masons. All right, here we go.
 [01:53:02] Brendan Cook (recording):  
 You record?
 
-[01:53:02] Barry (recording):  
+[01:53:02] Barry Boris (recording):  
 Yep.
 
 [01:53:02] EVP recording:  
@@ -1876,7 +1876,7 @@ Yeah, that's the way it hit me too. An older woman. One more time.
 [01:53:24] Brendan Cook (recording):  
 You record them?
 
-[01:53:25] Barry (recording):  
+[01:53:25] Barry Boris (recording):  
 Yeah.
 
 [01:53:26] Brendan Cook (recording):  
@@ -2362,7 +2362,7 @@ Yeah.
 [02:16:01] Art Bell:  
 All right, let's listen.
 
-[02:16:02] Roger (recording):  
+[02:16:02] Roger McBeath (recording):  
 Are you going to wait a little longer?
 
 [02:16:04] Unknown Speaker 7 (recording):  
@@ -2371,7 +2371,7 @@ Well, yeah. Well, yeah. Well, yeah.
 [02:16:09] Art Bell:  
 That's a pretty good one. Let's hear that one more time. There's some emotion behind that. Well, yes.
 
-[02:16:21] Roger (recording):  
+[02:16:21] Roger McBeath (recording):  
 Are you going to wait a little longer?
 
 [02:16:23] Unknown Speaker 7 (recording):  

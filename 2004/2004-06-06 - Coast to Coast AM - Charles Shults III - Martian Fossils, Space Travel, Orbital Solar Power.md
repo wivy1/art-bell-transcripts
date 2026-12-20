@@ -1677,7 +1677,7 @@ With I'm sorry. With what?
 Rh negative blood, and if you know anything about that in the connection to life on our planet?
 
 [02:25:53] Charles Shults III:  
-Well, I don't know what the connection would be. Basically, Rh negative is it's named for something called the Rh factor, and that's what the Rh stands for. They used to do lab tests on rhesus monkeys. Rh negative blood simply means that you there's a certain protein present or absent in that blood, and I don't know what the connection to alien life would be because we still have no biological samples of alien life to deal with. So I couldn't really say anything meaningful about that.
+Well, I don't know what the connection would be. Basically, Rh negative is it's named for something called the rhesus factor, and that's what the Rh stands for. They used to do lab tests on rhesus monkeys. Rh negative blood simply means that you there's a certain protein present or absent in that blood, and I don't know what the connection to alien life would be because we still have no biological samples of alien life to deal with. So I couldn't really say anything meaningful about that.
 
 [02:26:22] Art Bell:  
 And if we did have such samples, I'm sure you'd be really concerned.

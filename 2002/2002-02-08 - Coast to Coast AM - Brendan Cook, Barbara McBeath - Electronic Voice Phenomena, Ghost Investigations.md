@@ -636,7 +636,7 @@ And we never have children at a place when we're doing it. If they have children
 [00:57:52] Art Bell:  
 Makes sense to me because I wouldn't be there myself. All right, here we go. Listen.
 
-[00:57:55] Jenny (recording):  
+[00:57:55] Jenny Nielsen (recording):  
 Thank you.
 
 [00:57:55] Unknown Speaker 2 (recording):  
@@ -645,7 +645,7 @@ Bye-bye. Bye-bye. Bye-bye.
 [00:58:03] Art Bell:  
 Oh, there it is. Now I'm going to let you hear this again. It is really quite clear. It does. You can hear the thank you, and then you can quite hear clearly hear the bye bye, and it does sound like a child's voice. Listen again.
 
-[00:58:17] Jenny (recording):  
+[00:58:17] Jenny Nielsen (recording):  
 Thank you.
 
 [00:58:17] Unknown Speaker 2 (recording):  
@@ -699,7 +699,7 @@ You know what you just said is really what we've tried to portray to people. We 
 [01:01:12] Art Bell:  
 You got it. Hold it, guys. We're at the bottom of the hour. We'll be right back.
 
-[01:01:15] Jenny (recording):  
+[01:01:15] Jenny Nielsen (recording):  
 Thank you.
 
 [01:01:16] Unknown Speaker 2 (recording):  
@@ -1143,7 +1143,7 @@ I believe they were in the car with us.
 [01:34:06] Art Bell:  
 Oh, great! Here we go.
 
-[01:34:12] Barry (recording):  
+[01:34:12] Barry Boris (recording):  
 Well, no hitchhikers.
 
 [01:34:32] Barbara McBeath:  
@@ -1233,7 +1233,7 @@ This was recorded by Roger in a cemetery. Him and Brendan were walking down one 
 [01:40:23] Art Bell:  
 Really? All right, here we go.
 
-[01:40:25] Roger (recording):  
+[01:40:25] Roger McBeath (recording):  
 Born a year after the other guy.
 
 [01:40:33] Art Bell:  
@@ -1413,13 +1413,13 @@ Yes.
 [01:51:17] Art Bell:  
 And the answer was, "Of course" or "Colette." Let's see what people hear.
 
-[01:51:22] Roger (recording):  
+[01:51:22] Roger McBeath (recording):  
 Are you close to me?
 
 [01:51:29] Art Bell:  
 I'm going to have to listen to that again. I didn't get much out of that one myself. Let's try it again.
 
-[01:51:33] Roger (recording):  
+[01:51:33] Roger McBeath (recording):  
 Are you close to me?
 
 [01:51:39] Art Bell:  
@@ -1497,7 +1497,7 @@ We are told that periodically to get out of a place we're investigating.
 [01:53:58] Art Bell:  
 Really. Mm-hmm. All right. We'll pick up on that in a second. Let's hear this.
 
-[01:54:02] Jenny (recording):  
+[01:54:02] Jenny Nielsen (recording):  
 The window's open.
 
 [01:54:03] Unknown Speaker 5 (recording):  
@@ -1512,7 +1512,7 @@ Yeah, that's clear. All right, and it did come over. Let's listen one more time.
 [01:54:16] Unknown Speaker 5 (recording):  
 Get out.
 
-[01:54:17] Jenny (recording):  
+[01:54:17] Jenny Nielsen (recording):  
 The window's open.
 
 [01:54:19] Unknown Speaker 5 (recording):  

@@ -2065,7 +2065,7 @@ Here we go. Listen for then she comes back.
 [01:56:36] Unknown Speaker 4 (recording):  
 Yes.
 
-[01:56:36] Jenny (recording):  
+[01:56:36] Jenny Nielsen (recording):  
 Right, right there.
 
 [01:56:45] Art Bell:  
@@ -2074,7 +2074,7 @@ Oh, that's at first I had a hard time hearing it, but then one more time.
 [01:56:52] Unknown Speaker 4 (recording):  
 Yes.
 
-[01:56:52] Jenny (recording):  
+[01:56:52] Jenny Nielsen (recording):  
 Right, right there.
 
 [01:56:56] Art Bell:  

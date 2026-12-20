@@ -1410,7 +1410,7 @@ Reasonable, yes. But you know, nature has a way of subverting the reasonable alt
 I seem to recall something with nuclear materials coming down in Canada, wasn't it?
 
 [02:22:10] Michio Kaku:  
-Cosmos 954 plowed into the northern territories of Canada, spewed out 100 pounds of enriched uranium over several hundred miles.
+That's right. Cosmos 954 plowed into the northern territories of Canada, spewed out 100 pounds of enriched uranium over several hundred miles.
 
 [02:22:20] Art Bell:  
 Really?

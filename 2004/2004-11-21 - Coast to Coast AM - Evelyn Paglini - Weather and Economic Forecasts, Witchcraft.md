@@ -2153,85 +2153,85 @@ They'll tell it to you like it is.
 [02:24:41] Art Bell:  
 Oh man, it scared the tar out of me. West of the Rockies, you're on the air with Dr. Evelyn Paglini.
 
-[02:24:46] Caller 18 (Jamie):  
+[02:24:46] Caller 18 (Jeannie):  
 Thank you.
 
 [02:24:48] Art Bell:  
 You're very welcome. What is your first name, dear?
 
-[02:24:50] Caller 18 (Jamie):  
-My name's Jamie.
+[02:24:50] Caller 18 (Jeannie):  
+My name's Jeannie.
 
 [02:24:51] Art Bell:  
 Okay.
 
-[02:24:52] Caller 18 (Jamie):  
+[02:24:52] Caller 18 (Jeannie):  
 And I wanted to say a good song for tonight would be "Everyone's Gone to the Moon."
 
 [02:24:56] Art Bell:  
 Yeah, no kidding.
 
-[02:24:57] Caller 18 (Jamie):  
+[02:24:57] Caller 18 (Jeannie):  
 Yeah.
 
 [02:24:58] Art Bell:  
 Anything else?
 
-[02:25:01] Caller 18 (Jamie):  
+[02:25:01] Caller 18 (Jeannie):  
 Nah, I'll just wait my turn.
 
 [02:25:04] Art Bell:  
 Well, obviously, I- you're not properly grasping everything here. Your turn came when I said you're on the air. You see, you're on the air.
 
-[02:25:15] Caller 18 (Jamie):  
+[02:25:15] Caller 18 (Jeannie):  
 Let me turn off the radio, then.
 
 [02:25:17] Art Bell:  
 That'd be good.
 
-[02:25:19] Caller 18 (Jamie):  
+[02:25:19] Caller 18 (Jeannie):  
 There. Okay.
 
 [02:25:20] Art Bell:  
 Now let me try it again. You're on the air.
 
-[02:25:22] Caller 18 (Jamie):  
+[02:25:22] Caller 18 (Jeannie):  
 Hey, I got it now. I know it's late. I'm sorry it takes so long.
 
 [02:25:26] Art Bell:  
 It's all right. Go ahead.
 
-[02:25:27] Caller 18 (Jamie):  
+[02:25:27] Caller 18 (Jeannie):  
 Oh, two really quick observations. One is, and hi, hello, Evelyn.
 
 [02:25:32] Evelyn Paglini:  
 Hello.
 
-[02:25:32] Caller 18 (Jamie):  
+[02:25:32] Caller 18 (Jeannie):  
 One is that you mentioned the Curse of the Bambino.
 
 [02:25:38] Art Bell:  
 Oh, I did.
 
-[02:25:39] Caller 18 (Jamie):  
+[02:25:39] Caller 18 (Jeannie):  
 And how the bloodletting satisfied or removed that curse?
 
 [02:25:43] Art Bell:  
 Yes.
 
-[02:25:44] Caller 18 (Jamie):  
+[02:25:44] Caller 18 (Jeannie):  
 Would that not remove the curse any time, no matter what?
 
 [02:25:49] Evelyn Paglini:  
 Depending on who was performing it, the curse was from a person who was living where Babe Ruth lived. In other words, there is a link, a connection. In magic, there always has to be a link.
 
-[02:26:03] Caller 18 (Jamie):  
+[02:26:03] Caller 18 (Jeannie):  
 Okay, that makes sense.
 
 [02:26:04] Evelyn Paglini:  
 And so that was the establishment of the link. Just somebody going there and letting some blood would not have done it.
 
-[02:26:10] Caller 18 (Jamie):  
+[02:26:10] Caller 18 (Jeannie):  
 Got it. Okay. And then the second quick observation is you talk about the moon and the effect that it has, and we all know the full moon stories. Well, do you think you know every time there's a full moon, isn't everybody on the whole earth looking up at that, and their mind or their consciousness is saying something? Would that not maybe affect behavior? I mean, it's like a mass consciousness thing because we're all focusing on that at the time.
 
 [02:26:38] Evelyn Paglini:  

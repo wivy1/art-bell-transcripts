@@ -1087,7 +1087,7 @@ This one was recorded by GIS member Barry. We were in a mausoleum, and there was
 [01:18:18] Art Bell:  
 So you didn't get the. So, do you hear? Well, okay. Why ask?
 
-[01:18:26] Barry (recording):  
+[01:18:26] Barry Boris (recording):  
 What was that?
 
 [01:18:33] Art Bell:  
@@ -1213,13 +1213,13 @@ Yeah, the ghost voice is the one saying, "Uh-uh, Big Barry."
 [01:25:40] Art Bell:  
 All right, let's take a listen.
 
-[01:25:41] Barry (recording):  
+[01:25:41] Barry Boris (recording):  
 Little bear, no, Big bear.
 
 [01:25:53] Art Bell:  
 I want to hear the first part again. One more time.
 
-[01:25:55] Barry (recording):  
+[01:25:55] Barry Boris (recording):  
 Little bear, no, Big bear.
 
 [01:25:55] Unknown Speaker 2 (recording):  
@@ -1384,10 +1384,10 @@ Liked it.
 [01:33:48] Art Bell:  
 Okay, let's see what we have.
 
-[01:33:51] Barry (recording):  
+[01:33:51] Barry Boris (recording):  
 What do you think of that?
 
-[01:33:52] Jenny (recording):  
+[01:33:52] Jenny Nielsen (recording):  
 Yeah. One thing. That's good. That's really good.
 
 [01:33:58] Unknown Speaker 3 (recording):  
@@ -1396,10 +1396,10 @@ Liked it. Liked it.
 [01:34:03] Art Bell:  
 Blind it. Liked it. That was very clear. That was very. That was too clear. The clear ones really tend to get me. And it was. Again, it had that. That kind of sound to it. It is that otherworldly, other side sound to it. Let me see if I can do that one more time. Here it is.
 
-[01:34:23] Barry (recording):  
+[01:34:23] Barry Boris (recording):  
 What do you think of that?
 
-[01:34:24] Jenny (recording):  
+[01:34:24] Jenny Nielsen (recording):  
 Yeah. One thing. That's good. That's really good.
 
 [01:34:30] Unknown Speaker 3 (recording):  
@@ -1480,7 +1480,7 @@ Now it's kind of interesting because Barry was wearing his GIS shirt that night,
 [01:38:44] Art Bell:  
 All right, here we go.
 
-[01:38:52] Barry (recording):  
+[01:38:52] Barry Boris (recording):  
 There's no bodies down there.
 
 [01:38:52] Unknown Speaker 4 (recording):  
@@ -1489,7 +1489,7 @@ Talk to the dead. Talk to the dead. Talk to the dead.
 [01:38:55] Art Bell:  
 Oh brother. One more time, "Talk to the dead."
 
-[01:38:57] Barry (recording):  
+[01:38:57] Barry Boris (recording):  
 There's no bodies down there.
 
 [01:38:57] Unknown Speaker 4 (recording):  
@@ -1498,7 +1498,7 @@ Talk to the dead. Talk to the dead. Talk to the dead.
 [01:39:13] Art Bell:  
 Huh? That's just great, absolutely great.
 
-[01:39:19] Barry (recording):  
+[01:39:19] Barry Boris (recording):  
 There's no bodies down there.
 
 [01:39:19] Unknown Speaker 4 (recording):  

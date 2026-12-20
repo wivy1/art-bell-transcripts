@@ -940,7 +940,7 @@ That's what happened in the one I took part in, and then the question is: Well, 
 Yes, and so you believe it to be telepathy.
 
 [01:52:25] Rupert Sheldrake:  
-Well, there are some cases in the psychic spying program where it wasn't. They had people looking at targets based on map references with nobody there. So in that case, it was genuine clairvoyance or remote viewing. But I think most of the experiments that Stephan does and that other people do on remote viewing are ones where telepathy and remote viewing are mixed up together. And I think my own feeling is it's largely telepathic. That doesn't make it any less mysterious, of course. But it's not a clear case where this is totally separate from telepathy. They are going on together.
+Well, there are some cases in the psychic spying program where it wasn't. They had people looking at targets based on map references with nobody there. So in that case, it was genuine clairvoyance or remote viewing. But I think most of the experiments that Stephan does and that other people do on remote viewing are ones where telepathy and remote viewing are mixed up together. And I think my own feeling is it's largely telepathic. That doesn't make it any less mysterious, of course. But it's not a clear case where this is totally separate from telepathy. The two are going on together.
 
 [01:53:03] Art Bell:  
 Yes, but the remote viewers claim an unusually high success rate. Now, of course, they attribute that to the very stiff protocols that they have for doing what they do, but you so you do buy into the fact that they are generally as successful as they claim for the most part.

@@ -116,7 +116,7 @@ Not very many people have actually.
 Oh.
 
 [00:23:33] Jeremy Meador:  
-Let's see where to begin. Well, the Ely UFO crash is kind of a weird sort of event. That I actually when I began researching it I turned from one UFO crash to two UFO crashes and a UFO landing. I guess people actually get the facts all mixed up and they combine it into one big event. So you're in for a pretty interesting story here today, Art. I know most people find this very fascinating. There are stories of men in black. I've actually encountered the men in black in person. There's physical UFO samples that I was given and I picked up from the crash site area. So there, there's plenty to talk about here.
+Let's see where to begin. Well, the Ely UFO crash is kind of a weird sort of event. That I actually when I began researching it I turned from one UFO crash to two UFO crashes and a UFO landing. I guess people actually get the facts all mixed up and they combine it into one big event. So you're in for a pretty interesting story here today, Art. I know most people find this very fascinating. There are stories of men in black. I've actually encountered some of the men in black in person. There's physical UFO samples that I was given and I picked up from the crash site area. So there, there's plenty to talk about here.
 
 [00:24:17] Art Bell:  
 For those who don't know, how big a town is Ely today?
@@ -173,7 +173,7 @@ Well, this is the this is one of the most amazing parts of the story. I don't kn
 My God, these are people that actually reported to you that they saw these creatures.
 
 [00:30:57] Jeremy Meador:  
-Yes, I actually didn't have any reports of the alien bodies, and then until the Daily Times newspaper had broke, they put me in the paper, and I told basically a little bit of my story. And I got probably about between five and ten different callers who didn't know each other who actually told me that they had seen either the dead bodies or the living bodies that are not bodies but living aliens.
+Yes, I actually didn't have any reports of the alien bodies, and then until the Ely Daily Times newspaper had broke, they put me in the paper, and I told basically a little bit of my story. And I got probably about between five and ten different callers who didn't know each other who actually told me that they had seen either the dead bodies or the living bodies that are not bodies but living aliens.
 
 [00:31:20] Art Bell:  
 Did they describe them?

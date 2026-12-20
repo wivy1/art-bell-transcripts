@@ -923,13 +923,13 @@ Oh, exactly. In fact, this next track actually shows that they have a sense of h
 [01:16:35] Art Bell:  
 Oh, that's really troublesome. Let's see if we hear a laugh.
 
-[01:16:37] Barry (recording):  
+[01:16:37] Barry Boris (recording):  
 My mom wears a combination of Chanel No. 5 and Ben-Gay.
 
 [01:16:42] Art Bell:  
 Oh my God! I got to hear that again. What a laugh! Now the joke. Oh no no no no no! We're getting ahead of ourselves here. Here we go.
 
-[01:17:02] Barry (recording):  
+[01:17:02] Barry Boris (recording):  
 My mom wears a combination of Chanel No. 5 and Ben-
 
 [01:17:14] Art Bell:  
@@ -1148,7 +1148,7 @@ On this one, we were at an old pioneer cemetery, and it was quite cold on this p
 [01:40:20] Art Bell:  
 "What a jerk!" Kind of a whispery "What a jerk!" All right, let's see.
 
-[01:40:24] Roger (recording):  
+[01:40:24] Roger McBeath (recording):  
 Go get that coat for you.
 
 [01:40:36] Art Bell:  

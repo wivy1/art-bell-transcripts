@@ -152,7 +152,7 @@ Yes. Hello.
 Yes.
 
 [00:18:11] Caller 3 (Wade):  
-Hi, Art. This is Wade. I'm calling from Louisville, Kentucky. Listening to you on 1100 AM out of Cleveland.
+Hi, Art. This is Wade. I'm calling from Louisa, Kentucky. Listening to you on 1100 AM out of Cleveland.
 
 [00:18:17] Art Bell:  
 Yes, sir. Okay.

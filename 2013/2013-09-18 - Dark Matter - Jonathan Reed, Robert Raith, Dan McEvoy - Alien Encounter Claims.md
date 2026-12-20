@@ -2098,7 +2098,7 @@ Everything he speaks through is imagery. Is either geometry or actual imagery, a
 Dark Matter, you're on the air with Dr. Reed. Hello.
 
 [02:45:19] Caller 4:  
-Yeah. Hey, first, Art, I just want to say Roswell and Dr. Reed. I was wondering. Okay, now if I understand your description correctly, Freddie was an organic being aided by inorganic technology. And I actually have a two-part question. The unfortunate loss of your dog. Do you think that was just a reflexive fear threat reaction? And did use? Do you think he used his own capabilities or the technology?
+Yeah. Hey, first, Art, I just want to say Roswell and Dr. Reed. I was wondering. Okay, now if I understand your description correctly, Freddie was an organic being aided by inorganic technology. And I actually have a two-part question. The unfortunate loss of your dog. Do you think that was just a reflexive fear threat reaction? And did Freddie use, do you think he used his own capabilities or the technology?
 
 [02:45:51] Jonathan Reed:  
 Okay. In regard to this, I believe that Freddie probably was only defending himself when my dog came upon him, and it was like as if we were attacked by a wild animal. You do whatever you have to do to defend yourself, your life. And I believe that's actually what he was doing. But I believe that the technology of his suit, of this black suit that expanded itself around the head of my dog, was a defense mechanism to protect Freddie himself. That's my belief. I have since spent lots of time apologizing to Freddie, telling him I didn't know what I was doing, that I didn't mean to hurt him, and that I now know he was only trying to defend himself. There has been there's been no.

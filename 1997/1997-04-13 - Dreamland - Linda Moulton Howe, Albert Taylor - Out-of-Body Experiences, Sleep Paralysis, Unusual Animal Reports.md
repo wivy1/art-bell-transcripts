@@ -209,13 +209,7 @@ That's really interesting. All right,
 David of Light.
 
 [00:39:18] Art Bell:  
-Let Let us go back to before what I just read. This began for you as it began as it has for so many of us. We're in a kind of a strange state of not quite sleep or light sleep
-
-[00:39:31] Albert Taylor:  
-And
-
-[00:39:32] Art Bell:  
-Wakefulness, and all of a sudden, your body is literally, literally paralyzed, cannot move even a pinky.
+Let Let us go back to before what I just read. This began for you as it began as it has for so many of us. We're in a kind of a strange state of not quite sleep or light sleep and wakefulness, and all of a sudden, your body is literally, literally paralyzed, cannot move even a pinky.
 
 [00:39:41] Albert Taylor:  
 Right.
@@ -286,11 +280,8 @@ Ooh, so in other words, you went down that time instead of up.
 [00:43:20] Albert Taylor:  
 Well, just my legs, because I was pushing them down on purpose.
 
-[00:43:24] Art Bell:  
-And
-
 [00:43:24] Albert Taylor:  
-I even kept going, even down to the carpet.
+And I even kept going, even down to the carpet.
 
 [00:43:27] Art Bell:  
 I sleep also in a water bed.
@@ -334,16 +325,10 @@ These entities.
 Well, in in the beginning, it was very difficult. I'll have to talk about this one. That is the one that I've been having most of my experiences with. This entity presents himself as a male, even though I don't think that gender has anything to do with the spirit body.
 
 [00:45:14] Albert Taylor:  
-In the beginning, it was very very difficult for me to look at this this entity because it was extremely brilliant and bright. After a period of time of exposing myself to this and slowly calming my fear, and it changed, actually changing my life because my whole belief system was totally radically altered. I slowly began to not only be able to look at the entity, which it it doesn't have strong features like we do, like eyebrows. The the thing that is most pronounced that I noticed are the eyes. It is definitely humanoid shaped. Do
+In the beginning, it was very very difficult for me to look at this this entity because it was extremely brilliant and bright. After a period of time of exposing myself to this and slowly calming my fear, and it changed, actually changing my life because my whole belief system was totally radically altered. I slowly began to not only be able to look at the entity, which it it doesn't have strong features like we do, like eyebrows. The the thing that is most pronounced that I noticed are the eyes. It is definitely humanoid shaped.
 
 [00:45:48] Art Bell:  
-You see it as a full
-
-[00:45:50] Albert Taylor:  
-Physical
-
-[00:45:51] Art Bell:  
-Entity?
+Do you see it as a full physical entity?
 
 [00:45:51] Albert Taylor:  
 Definitely. And not only do you see it, I've been able to touch it, and that's what really amazes me is that it feels like a person. And I know that it's a it's a nonphysical entity, but I run my hands constantly up and down the shoulders, feeling the face, the whole thing, and it feels just like a person, and communicates just like a person.
@@ -367,13 +352,7 @@ Physical world? Well, okay. How do you define the difference between seeing an e
 Real person.
 
 [00:46:46] Art Bell:  
-Well, yeah. I mean, if you can see a house, then I presume you can see
-
-[00:46:48] Albert Taylor:  
-A
-
-[00:46:48] Art Bell:  
-Person.
+Well, yeah. I mean, if you can see a house, then I presume you can see a person.
 
 [00:46:49] Albert Taylor:  
 Oh yeah, definitely. You can see people. You can see their bodies. That should say.
@@ -624,17 +603,8 @@ Yes, exactly. She said, "How did you know that?" And I said, "I know what I said
 [01:11:49] Art Bell:  
 All right, another question.
 
-[01:11:51] Albert Taylor:  
-When
-
 [01:11:51] Art Bell:  
-You're traveling out of your body,
-
-[01:11:53] Albert Taylor:  
-You're
-
-[01:11:54] Art Bell:  
-Able, obviously, you've told us to observe things and people and places and things. but you also said you can go through walls, correct? You just pass right through them,
+When you're traveling out of your body, you're able, obviously, you've told us to observe things and people and places and things. but you also said you can go through walls, correct? You just pass right through them,
 
 [01:12:06] Albert Taylor:  
 Right?
@@ -658,13 +628,7 @@ Poltergeist activity.
 Yeah, it does. You know, in some cases, people could have confused the same, the similar occurrence for a poltergeist. But not many people were capable of traveling out of body, even waste time doing little things like that. Usually, you would do that in the beginning, just to see if you could. Well, having a repeat. So if Albert
 
 [01:12:46] Art Bell:  
-If Albert Taylor tries to throw
-
-[01:12:47] Albert Taylor:  
-A
-
-[01:12:47] Art Bell:  
-Light switch, your finger just passes right
+If Albert Taylor tries to throw a light switch, your finger just passes right
 
 [01:12:49] Albert Taylor:  
 Goes right through the switch. Or I can feel it, but I can't move it. I haven't been able to move anything physically yet.
@@ -772,13 +736,7 @@ Yes.
 About 20 minutes after I laid down, I I felt the vibration coming on and I slipped into the paralysis. Uh huh. Left the body and then when I came back because I I was practicing on reconnecting. I want to practice on how to overcome that paralysis.
 
 [01:18:36] Art Bell:  
-I can
-
-[01:18:37] Albert Taylor:  
-Understand
-
-[01:18:37] Art Bell:  
-Wanting to practice
+I can understand wanting to practice
 
 [01:18:38] Albert Taylor:  
 Reconnecting because when you come back, you're gonna you may come back and be paralyzed. So what I did is I practiced connecting and when I connected, I sat up and looked at the clock, and it was three hours later. So I jotted that down.
@@ -811,22 +769,13 @@ Well, I hear that fear all the time, and some people say yes, that will happen. 
 But right, so far so good. But I mean, there are cases of what we call possession. I've heard of that. Oh yes, I interviewed a Catholic priest. He assures me.
 
 [01:19:51] Albert Taylor:  
-Yeah,
-
-[01:19:51] Art Bell:  
-I
-
-[01:19:51] Albert Taylor:  
-Listened to that show.
+Yeah, I listened to that show.
 
 [01:19:52] Art Bell:  
 Well, there you are, Malachi Martin.
 
-[01:19:54] Albert Taylor:  
-And
-
-[01:19:55] Art Bell:  
-There are cases of possession. How do we know, Albert, that those possessed people were not that the body, in effect, was not taken possession of while they were gone?
+[01:19:54] Art Bell:  
+And there are cases of possession. How do we know, Albert, that those possessed people were not that the body, in effect, was not taken possession of while they were gone?
 
 [01:20:08] Albert Taylor:  
 Well, we don't really know when we talk about that. But see, just because one person diagnosis is asked. Well, the priest says it is possession. There could be a host of other reasons of explanations as to what the person may be experiencing. It could be some type of mental illness, you know, or it could be some type of connection with a past life personality, because I believe in reincarnation. So, you know, just because the person is not behaving normally, as we say, or like themselves, doesn't necessarily mean that there is a negative entity or
@@ -849,11 +798,8 @@ You did?
 [01:21:12] Albert Taylor:  
 Oh yeah, I was on my way to Crete. I finally made it to Crete, but anyway, I was on my way there, and I had an out of body, and my body is waiting for me. You know, and this is what I believe.
 
-[01:21:22] Art Bell:  
-This
-
 [01:21:22] Albert Taylor:  
-Is what I believe.
+This is what I believe.
 
 [01:21:23] Art Bell:  
 Albert, look, we're at the bottom of the hour, so we're going to have to continue this, but pun intended. Possession is nine tenths of the law. Sorry, I had to do that. All right, it is the bottom of the hour. My guest is Albert Taylor. When we come back, we will be taking phone calls. I'm Art Bell from an area near Dreamland. This is Dreamland.
@@ -977,11 +923,8 @@ Up getting back?
 [01:36:46] Caller 1:  
 Well, that's what I was just getting ready to mention. I'm, I tend to be rather religious, so I started saying a prayer. It was more in my mind or in my heart because I couldn't say anything. Nothing happened, and so I said it again. I felt as if any minute I was just going to be destroyed or something, and I said a stronger prayer. And I said, Heavenly Father, please help me. And instantly, I was back in my body.
 
-[01:37:07] Albert Taylor:  
-And
-
 [01:37:07] Caller 1:  
-My wife came into the room and she goes, "My gosh, what's wrong?" And she goes, "I heard your body thrashing around or whatever." And for the next day, I was just really weirded out. It felt like I'd been violated. I
+And my wife came into the room and she goes, "My gosh, what's wrong?" And she goes, "I heard your body thrashing around or whatever." And for the next day, I was just really weirded out. It felt like I'd been violated. I
 
 [01:37:18] Art Bell:  
 Hear you, forcefully
@@ -1096,14 +1039,11 @@ It is possible.
 [01:41:53] Caller 3:  
 I mean, an out of body experience is something you're aware of. Dreams happen almost all the time. but you're not aware of it.
 
-[01:42:01] Albert Taylor:  
-So,
-
-[01:42:02] Caller 3:  
-Wouldn't they
+[01:42:01] Caller 3:  
+So, wouldn't they counteract?
 
 [01:42:03] Albert Taylor:  
-Counteract? That's a good question because this is how I I kind of have a little chart that I show in my classes. And when you have a fully consciously controlled out of body experience, generally you are one one hundred percent lucid and aware of what's going on. But not everyone is going to have that capability. Some people are not are going to be semi conscious. Some people will be in a in a light dream state where the dream seems very very vivid, and some people will barely remember their dreams. When you achieve an altered state, sometimes and like I said, when you go on the alt and an altered state or the astral plane, you create things to visualize. So if you're dreaming or thinking about something, it will contaminate. That's what I call it. Contaminate your OBE experience. So yes, you can be in, you can be out of body and create an environment to to perceive and interact with. But it could just be self-created, and you could be-if you're not lucid-you'll be in a dream state and just go along with the flow.
+That's a good question because this is how I I kind of have a little chart that I show in my classes. And when you have a fully consciously controlled out of body experience, generally you are one one hundred percent lucid and aware of what's going on. But not everyone is going to have that capability. Some people are not are going to be semi conscious. Some people will be in a in a light dream state where the dream seems very very vivid, and some people will barely remember their dreams. When you achieve an altered state, sometimes and like I said, when you go on the alt and an altered state or the astral plane, you create things to visualize. So if you're dreaming or thinking about something, it will contaminate. That's what I call it. Contaminate your OBE experience. So yes, you can be in, you can be out of body and create an environment to to perceive and interact with. But it could just be self-created, and you could be-if you're not lucid-you'll be in a dream state and just go along with the flow.
 
 [01:43:01] Caller 3:  
 Because I feel I am very close to that point.
@@ -1392,11 +1332,8 @@ Excellent.
 [02:06:57] Caller 5:  
 So, but I think I was starting to take the first few steps. So I do try to do what you say as to the white light and to protect myself and and do all those things.
 
-[02:07:04] Art Bell:  
-And
-
-[02:07:05] Caller 5:  
-Also, my question is, you mentioned sleepwalking earlier. As a child, I sleepwalked so much my folks had to put locks on the outside doors up high where I couldn't reach them because I was just sleepwalking everywhere. What do you think? Is there a relation to that?
+[02:07:04] Caller 5:  
+And also, my question is, you mentioned sleepwalking earlier. As a child, I sleepwalked so much my folks had to put locks on the outside doors up high where I couldn't reach them because I was just sleepwalking everywhere. What do you think? Is there a relation to that?
 
 [02:07:17] Albert Taylor:  
 You think sleepwalking? I'd say no.
@@ -1551,11 +1488,8 @@ They can see objects and see things remotely. Now, maybe there's something diffe
 [02:14:22] Albert Taylor:  
 Yeah, yeah. You know, there's several ways of perceiving alternate realities or different levels of consciousness. Some people in remote viewing. I've heard. I know a few people who have worked on on the projects, even government projects. And in remote viewing, there's several ways that you can perceive. You can either be a camera in that location, or some people have claimed that they have actually been able to communicate in that location. But you know what? It it may be different stages of the same thing.
 
-[02:14:51] Art Bell:  
-You
-
 [02:14:51] Albert Taylor:  
-Know, you can go from shifting from that to actually projecting there astrally, or or depending on how you how much you're capable of concentrating, you may be able to to actually leave the the the astral form and exist in the etheric body. So I think it all depends on what level you concentrate on and what your primary goal is.
+You know, you can go from shifting from that to actually projecting there astrally, or or depending on how you how much you're capable of concentrating, you may be able to to actually leave the the the astral form and exist in the etheric body. So I think it all depends on what level you concentrate on and what your primary goal is.
 
 [02:15:13] Art Bell:  
 Gotcha. All right, first time caller line, you're on the air with Albert Taylor. Hi.
@@ -1573,13 +1507,7 @@ I'm calling from Grand Rapids, Michigan. Yes, sir. Yeah, Albert, I wanted to rel
 And Timothy Leary.
 
 [02:15:46] Caller 9:  
-Right. Well, explain why
-
-[02:15:49] Art Bell:  
-I
-
-[02:15:49] Caller 9:  
-Look at it that way.
+Right. Well, explain why I look at it that way.
 
 [02:15:50] Art Bell:  
 No, I consider this to be a valid area of investigation. So go ahead, caller.
@@ -1770,11 +1698,8 @@ Wonderful.
 [02:30:50] Caller 11:  
 And basically, what you know, other than the question, I was wondering about the spiritual guides because there's on occasions like a couple weeks ago, I felt like I was being pulled out.
 
-[02:31:00] Albert Taylor:  
-Instead
-
 [02:31:00] Caller 11:  
-Of you know, I can do it at will if I like, you know. But I'm not really. I used to do it when I was younger. Didn't bother me. But it seems to kind of, I don't know. Sometimes it shakes me up a little bit.
+Instead of, you know, I can do it at will if I like, you know. But I'm not really. I used to do it when I was younger. Didn't bother me. But it seems to kind of, I don't know. Sometimes it shakes me up a little bit.
 
 [02:31:13] Art Bell:  
 That's a pretty good question. What what about that?
@@ -1971,11 +1896,8 @@ Like the quickening? No, well I can tell you this: the Akashic Records usually E
 [02:37:28] Art Bell:  
 Like a dream. Now, if you in the morning, everybody knows.
 
-[02:37:32] Albert Taylor:  
-Your
-
-[02:37:33] Art Bell:  
-Dream is very vivid. If you write it down at that moment, you'll get the details.
+[02:37:32] Art Bell:  
+Your dream is very vivid. If you write it down at that moment, you'll get the details.
 
 [02:37:38] Albert Taylor:  
 Exactly.

@@ -1175,7 +1175,7 @@ Hi, Art. It's Mark, truck driver from Canada.
 How you doing?
 
 [01:30:02] Caller 16 (Mark):  
-Good. I called you last week about a blue orb I saw, and I didn't get quite finished speaking about telling you what I saw. And I listened to the show later on that night, and I heard a coincidence of your guest speaking of the same blue orb. I was just wondering how there's no coincidence. I know you don't believe in that.
+Good. I called you last week about a blue orb I saw, and I didn't get quite finished speaking, but I was telling you what I saw. And I listened to the show later on that night, and I heard a coincidence of your guest speaking of the same blue orb. I was just wondering how there's no coincidence. I know you don't believe in that.
 
 [01:30:20] Art Bell:  
 Actually, I do.

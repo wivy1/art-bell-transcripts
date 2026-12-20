@@ -152,7 +152,7 @@ Question: The question is, yes, you had a really good career as an emergency roo
 Well, no, because I had established myself as someone in the community as a you know really good doctor, and had become chairman of the department of emergency medicine, and people knew, even though they were a little perplexed at why I got involved with all this, and as you know, Art, my uncle was a senior project engineer that worked on designing the lunar module that put the first man on the moon at Grumman, which became Northrop Grumman, so I had a knowledge and an interest in this since I was eight or nine years of age. But I think that you know, no, it really didn't hurt. I was worried it might, but luckily, you know, people you know knew me and my skills as a doctor first before. Now, I think, be honest with you, if I had gotten involved in this subject before I had gotten established in medicine, it would have been a major problem. But
 
 [00:43:13] Art Bell:  
-Okay, so it's kind of like your tenure. Hold on, we're going to take a break here very quickly, and we'll come right back.
+Okay, so it's kind of like you had tenure. Hold on, we're going to take a break here very quickly, and we'll come right back.
 
 [00:43:19] Steven Greer:  
 Sure.
@@ -693,7 +693,7 @@ Well, you know, I can't. You know, or when you say we, we who?
 We humans.
 
 [02:11:15] Steven Greer:  
-I suspect yes. I, although not on an official level, what I've learned in studying this and leading teams that attempt to make contact, and is that I think individual humans have had contact experiences. Whether the government at some point had had some liaison that then fell apart, that's possible. Although I don't see a great deal of evidence for it, the closest I get is from you know after meeting with these guys, these French officials, they sent me a letter from a man who was with Eisenhower when apparently he met with some ETs there at Muroc, which is near where Edwards Air Force Base is now. Back, I believe, in 1956, if my memory serves me correctly, and so apparently there were some attempts to make this sort of more open contact, but it became very dysfunctional because you know the motivations for the dialogue were not what they should have been.
+I suspect yes. I, although not on an official level, what I've learned in studying this and leading teams that attempt to make contact, and is that I think individual humans have had contact experiences. Whether the government at some point had had some liaison that then fell apart, that's possible. Although I don't see a great deal of evidence for it, the closest I get is from you know after meeting with these guys, these French officials, they sent me a letter from a man who was with Eisenhower when apparently he met with some ETs there at Muroc, which is near where Edwards Air Force Base is now. Back, I believe, in April of 1956, if my memory serves me correctly, and so apparently there were some attempts to make this sort of more open contact, but it became very dysfunctional because you know the motivations for the dialogue were not what they should have been.
 
 [02:12:18] Art Bell:  
 All right. Well, we'll probably never really hear about that. What do you know, Doctor, about ET contact that has occurred at the macro level that you consider to be legitimate?

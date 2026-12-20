@@ -703,7 +703,7 @@ Yes, we certainly were. I want to mention that you were talking before about why
 Wow.
 
 [01:08:44] Russell Targ:  
-We've now brought it back through a brand new issue of Mind-Reach, talking about the classified stuff that we had done for the CIA for the first time, and it describes the classified applications that you and I were just talking about.
+We've now brought it back. So we have a brand new issue of Mind-Reach, talking about the classified stuff that we had done for the CIA for the first time, and it describes the classified applications that you and I were just talking about.
 
 [01:08:57] Art Bell:  
 But while out of print, that thing went for $150?

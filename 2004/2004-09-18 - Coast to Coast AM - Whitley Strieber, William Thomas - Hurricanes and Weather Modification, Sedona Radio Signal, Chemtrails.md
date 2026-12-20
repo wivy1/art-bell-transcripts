@@ -1206,7 +1206,7 @@ No, this is Will Thomas speaking.
 Oh,
 
 [02:16:39] William Thomas:  
-Because I've done extensive research. I've written in Scorched Earth and other books about electromagnetics, the effects of cell phones, for example. That got me fired from a long-term job with a magazine writing about cell phone effects. Maybe put my cell phone away forever.
+Because I've done extensive research. I've written in Scorched Earth and other books about electromagnetics, the effects of cell phones, for example. That got me fired from a long-term job with a magazine writing about cell phone effects. Made me put my cell phone away forever.
 
 [02:16:54] Art Bell:  
 You wrote about cell phones and got fired.
@@ -1236,7 +1236,7 @@ Oh. Here's a quick one. Study after study after study, Washington Universes, uni
 Do they?
 
 [02:18:26] William Thomas:  
-If you'd like to get into chapter and verse, you know, we can do that when I have it.
+If you'd like to get into chapter and verse, you know, we can do that when I have a chance.
 
 [02:18:30] Art Bell:  
 Well, that's a statement. You mean not one showing they're safe. How many showing they're harmful? Actually, documenting harm. That's fair question.

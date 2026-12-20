@@ -1257,73 +1257,73 @@ No, I think the threat will come through the Russian and China axis, which are c
 [01:51:52] Art Bell:  
 Okay, we're going to go to the phones. First-time caller line. You're on the air with Joel Skousen. Hello.
 
-[01:51:57] Caller 13 (Bill Haley):  
-Hi, Art. My name is Bill Haley. I'm calling from Vancouver.
+[01:51:57] Caller 13 (Billy Haley):  
+Hi, Art. My name is Billy Haley. I'm calling from Vancouver.
 
 [01:52:00] Art Bell:  
 Yes.
 
-[01:52:01] Caller 13 (Bill Haley):  
+[01:52:01] Caller 13 (Billy Haley):  
 I have to say one thing. On the morning of 9/11, I woke up and I was woken up by my girlfriend's relative, and they said, "Go downstairs and watch the television." I went down and I watched that go down live. And Aaron, I'm sure it was Aaron Brown or somebody on CNN said one of the planes had been shot down, and then nothing was ever said ever again. And then I start hearing about it through like the so-called, like you know, people that believe that 9/11 was like, got like done by their government and stuff like that. And the thing is, is that from Canada, what we see here is, you know, the propaganda in that goes on in the United States is almost identical to what goes on in like in the 1930s with the Nazis. You know, it's incredible to see.
 
 [01:52:53] Art Bell:  
 That's how Canadians are looking at the way the U.S. media is propagandizing. They're comparing it to then.
 
-[01:53:02] Caller 13 (Bill Haley):  
+[01:53:02] Caller 13 (Billy Haley):  
 Well, it's complete. It's completely fear based. Like if you give the public an like something to fear, you know, then you can win the public. And everything seems to be so fear based. Like you guys are scared of your own shadow now. Like when we see interviews done in the states by our Canadian press, we see people that are, you know, they're voting simply because they're afraid to go to work. You know, they're afraid to do things. And let's, I mean, let's face it. Like the World Trade Center was, it that was attacking like a monumental symbol. You know, that's a world banking that represents something completely different from like a local mall or a bridge. You know, it represents so much more.
 
 [01:53:46] Art Bell:  
 Well, sure.
 
-[01:53:46] Caller 13 (Bill Haley):  
+[01:53:46] Caller 13 (Billy Haley):  
 And but I don't understand why people are like, or they say you know what? Well, why were we attacked? Well, I don't know. Like, what about in Iraq? Every bomb that's dropped, you know, creates probably ten new terrorists.
 
 [01:54:02] Art Bell:  
 Well, yeah, you can take that point of view, sure. We're not over there making a lot of friends right now, are we?
 
-[01:54:07] Caller 13 (Bill Haley):  
+[01:54:07] Caller 13 (Billy Haley):  
 No, I mean I've traveled there and in the late '90s, and I have to tell you, it was a fantastic place to travel in. Now I'm a little bit PO'ed because of what American foreign policy is doing. As a Canadian, I'm now scared to travel over there simply because I'm viewed as a Westerner, you know. And I traveled with three Americans over there, and I had and we had a fantastic time, and it's just it's scary, you know, the way that like this fear is working on the world, and it seems to be
 
 [01:54:37] Art Bell:  
 It worked on you.
 
-[01:54:39] Caller 13 (Bill Haley):  
+[01:54:39] Caller 13 (Billy Haley):  
 Well,
 
 [01:54:39] Art Bell:  
 In other words, you wouldn't travel any longer?
 
-[01:54:41] Caller 13 (Bill Haley):  
+[01:54:41] Caller 13 (Billy Haley):  
 Exactly. Well, I mean, I'm afraid simply because it's getting a little bit out of control, you know. It's I don't understand how when Americans can be so open-minded towards so many things, how they can be so close-minded towards so many things. And it's like when you have a president doesn't have a passport, you know. Since until he becomes president, he doesn't even convey himself very well. This is a world leader that you know people are supposed to be looking to, and he can't speak properly when he's in front of his own people. And
 
 [01:55:18] Art Bell:  
 All right, well-
 
-[01:55:19] Caller 13 (Bill Haley):  
+[01:55:19] Caller 13 (Billy Haley):  
 He doesn't know anything about any other country.
 
 [01:55:21] Art Bell:  
 All right, do you have anything Joel should comment on or?
 
-[01:55:24] Caller 13 (Bill Haley):  
+[01:55:24] Caller 13 (Billy Haley):  
 Well, Joel, I mean, I'm glad that he's brought this up because you know, frankly, I side with Joel in the sense that, you know, without all the evidence, how can you make a secure judgment on things? And some of the things, you know, he may be a little bit off in left field. I don't know. But the thing is, without all of the evidence, how can you really make a judgment on it when there are so many anomalies? Like, if your government was honest with you, why would it not just be honest?
 
 [01:55:52] Art Bell:  
 Do you think your government is honest with you?
 
-[01:55:56] Caller 13 (Bill Haley):  
+[01:55:56] Caller 13 (Billy Haley):  
 Well, I think that, you know, probably nobody's government is extremely honest. But our government doesn't. Our government doesn't go and wage. We don't act in a violent way towards things. Like we still have diplomacy, you know. And the way your country is going is that it's it. The diplomacy is going out the window, you know. It's like you have this, "you're with us or against us" attitude, and that's like that's not very well thought out.
 
 [01:56:25] Art Bell:  
 I think we do have that attitude. You're exactly right. You're with us or against us. You're our ally or you're our enemy, and there's nothing in between. We've almost said that, really.
 
-[01:56:36] Caller 13 (Bill Haley):  
+[01:56:36] Caller 13 (Billy Haley):  
 Yeah, but that's how fair is that? I mean, can't people agree and disagree on certain things? And or
 
 [01:56:43] Art Bell:  
 Not, not and live.
 
-[01:56:45] Caller 13 (Bill Haley):  
+[01:56:45] Caller 13 (Billy Haley):  
 And live? I don't believe that.
 
 [01:56:48] Art Bell:  

@@ -683,7 +683,7 @@ Well, I would make an effigy of the individual, which is a representation of tha
 Almost like voodoo.
 
 [00:58:07] Evelyn Paglini:  
-Right. Then I would take that which is in sympathy with the body, and I have now established a connection and a link. I have used a black reverse image candle. So what I am doing is reversing everything that he has done on himself, and then I am bringing down a light, a spotlight, so that he will be found out, that he will be caught, and that he will be incarcerated, and I see it in action. See what is above becomes manifested below. So once I created in the astral plane, once I have manifested it there, then it can come down into the physical plane, and it will get its results.
+Right. Then I would take that which is in sympathy with the body, and I have now established a connection and a link. I have used a black reverse image candle. So what I am doing is reversing everything that he has done on himself, and then I am bringing down a light, a spotlight, so that he will be found out, that he will be caught, and that he will be incarcerated, and I see it in action. See what is above becomes manifested below. So once I create it in the astral plane, once I have manifested it there, then it can come down into the physical plane, and it will get its results.
 
 [00:58:47] Art Bell:  
 Where does the power come from that you call upon to to to do this? Where where does that power come from?

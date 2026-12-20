@@ -804,7 +804,7 @@ Oh yeah, yeah. Well, I got that. All right. So silver.
 Silver's no problem.
 
 [00:28:31] Art Bell:  
-There was when there's something about a silver bullet, and that
+Wasn't there something about a silver bullet, and that
 
 [00:28:35] Morgan:  
 Would kill me.

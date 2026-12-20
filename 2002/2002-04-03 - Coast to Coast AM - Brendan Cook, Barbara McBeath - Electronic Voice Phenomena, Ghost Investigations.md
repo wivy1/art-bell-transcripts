@@ -1516,13 +1516,13 @@ This one was recorded by Jenny, and they were conducting an investigation at a o
 [02:00:24] Art Bell:  
 Really, really. All right, here we go.
 
-[02:00:28] Jenny (recording):  
+[02:00:28] Jenny Nielsen (recording):  
 Will you tell us your name?
 
 [02:00:41] Art Bell:  
 Is there any question in your mind that that is what you're hearing, and that that is an absolutely direct interaction. Do you understand how important it is, folks, that they have this delay unit so they can record, and then a few seconds later hear any electronic voice that comes to them that would enable them to engage in an immediate ongoing conversation. If this EVP is real stuff, then that certainly should follow that you would occasionally get an ongoing conversation. There would be perhaps whatever seconds of delay between the record and the playback head, but still that would be basically an ongoing conversation. One more time, listen to the voice answering with his name.
 
-[02:01:26] Jenny (recording):  
+[02:01:26] Jenny Nielsen (recording):  
 Can you tell us your name?
 
 [02:01:37] Art Bell:  
@@ -1561,7 +1561,7 @@ Well, it started out like orb, but it got very small. It got, it shrunk down in 
 [02:03:08] Art Bell:  
 All right. Oh my goodness. So we'll hear Jenny say, "Oh, little light, come on," and then we will hear the EVP, which contains some bad language. Please note that everybody, there's going to be some possibly interpreted as bad language here. I haven't heard it yet. Let's see.
 
-[02:03:35] Jenny (recording):  
+[02:03:35] Jenny Nielsen (recording):  
 Oh, little light, come on.
 
 [02:03:44] Art Bell:  
@@ -1762,13 +1762,13 @@ That's what I believe it's asking about.
 [02:20:20] Art Bell:  
 Oh man! All right, let's see.
 
-[02:20:22] Jenny (recording):  
+[02:20:22] Jenny Nielsen (recording):  
 I mean I saw it, but.
 
 [02:20:29] Art Bell:  
 It you know what I hear? I hear, "Can you see my name?" I really do hear that. "Can you see my name?" Oh, man!
 
-[02:20:42] Jenny (recording):  
+[02:20:42] Jenny Nielsen (recording):  
 I mean I saw it, but.
 
 [02:20:53] Barbara McBeath:  

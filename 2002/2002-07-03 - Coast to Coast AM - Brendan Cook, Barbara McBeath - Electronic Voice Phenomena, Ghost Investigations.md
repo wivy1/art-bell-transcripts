@@ -745,7 +745,7 @@ This was recorded by Jenny, and you will hear Jenny say, we had a person there a
 [00:59:54] Art Bell:  
 Oh, by an old woman yet, huh? All right, here we go.
 
-[00:59:57] Jenny (recording):  
+[00:59:57] Jenny Nielsen (recording):  
 Can we go [unclear: look for that grave]?
 
 [00:59:59] Unknown Speaker 2 (recording):  
@@ -757,7 +757,7 @@ Yeah.
 [01:00:07] Art Bell:  
 Oh God, that does sound like a decrepit old voice. I'm doing these twice. They're doing them three times, and I'm doing them twice just because I want to hear myself. Listen.
 
-[01:00:18] Jenny (recording):  
+[01:00:18] Jenny Nielsen (recording):  
 Can we go [unclear: look for that grave]?
 
 [01:00:20] Unknown Speaker 2 (recording):  
@@ -832,7 +832,7 @@ Okay. She was referring to a mosquito that had just flown into one of the member
 [01:02:37] Art Bell:  
 Oh, that's an interesting side note. Referring to a mosquito that flew into an ear. All right, here we go.
 
-[01:02:44] Jenny (recording):  
+[01:02:44] Jenny Nielsen (recording):  
 Says, "Let me live in there. It's warm in there."
 
 [01:02:47] Unknown Speaker 4 (recording):  
@@ -841,7 +841,7 @@ This is my life. This is my life. This is my life.
 [01:02:54] Art Bell:  
 Oh, without question, "End of my life" is what I'm hearing. Oh, that's weird. Let's let's one more time.
 
-[01:03:01] Jenny (recording):  
+[01:03:01] Jenny Nielsen (recording):  
 Let me live in there. It's warm in there.
 
 [01:03:03] Unknown Speaker 4 (recording):  
@@ -895,7 +895,7 @@ Yes, and then she'll say, "Did you feel like a tug?" And I say, "No," but she ha
 [01:05:27] Art Bell:  
 Yeah, I've had a lot of stories from my my callers and emailers about blankets being yanked off them. So let's listen to this.
 
-[01:05:35] Jenny (recording):  
+[01:05:35] Jenny Nielsen (recording):  
 Did you just pull down the blanket?
 
 [01:05:36] Barbara McBeath (recording):  
@@ -904,7 +904,7 @@ No,
 [01:05:36] Unknown Speaker 5 (recording):  
 I did.
 
-[01:05:39] Jenny (recording):  
+[01:05:39] Jenny Nielsen (recording):  
 Did you feel like a tug?
 
 [01:05:40] Barbara McBeath (recording):  
@@ -916,7 +916,7 @@ I did. I did.
 [01:05:56] Art Bell:  
 That that sounds very directly responsive, and it does sound like a child, and that's totally freaky. Here we go.
 
-[01:06:05] Jenny (recording):  
+[01:06:05] Jenny Nielsen (recording):  
 Did you just pull down the blanket?
 
 [01:06:07] Barbara McBeath (recording):  
@@ -925,7 +925,7 @@ No.
 [01:06:08] Unknown Speaker 5 (recording):  
 I did.
 
-[01:06:09] Jenny (recording):  
+[01:06:09] Jenny Nielsen (recording):  
 Did you feel like a tug?
 
 [01:06:13] Barbara McBeath (recording):  
@@ -1000,7 +1000,7 @@ And then I say wow because I thought I saw the light. And then Jenny says, "What
 [01:09:13] Art Bell:  
 Okay, here it comes.
 
-[01:09:16] Jenny (recording):  
+[01:09:16] Jenny Nielsen (recording):  
 Do you see light?
 
 [01:09:21] Unknown Speaker 2 (recording):  
@@ -1081,13 +1081,13 @@ It sounds like you know how children sound when they're screaming, playing, runn
 [01:12:08] Art Bell:  
 All right, let's take a listen. Here we go.
 
-[01:12:11] Roger (recording):  
+[01:12:11] Roger McBeath (recording):  
 Welcome anyone here to the hospital. We're back.
 
 [01:12:22] Art Bell:  
 Oh boy, that does sound like kids screaming, doesn't it? Particularly in context with, almost more when it's in context with what's being said than when you hear it individually. Let's hear it again.
 
-[01:12:37] Roger (recording):  
+[01:12:37] Roger McBeath (recording):  
 Welcome anyone here to the hospital. We're back.
 
 [01:12:50] Art Bell:  
@@ -1462,13 +1462,13 @@ Yeah.
 [01:34:03] Art Bell:  
 All right. Here we go.
 
-[01:34:08] Roger (recording):  
+[01:34:08] Roger McBeath (recording):  
 Can you give us a name?
 
 [01:34:18] Art Bell:  
 Yes. Yeah. That that definitely sounds like Hazel to me.
 
-[01:34:24] Roger (recording):  
+[01:34:24] Roger McBeath (recording):  
 Can you give us a name?
 
 [01:34:29] Unknown Speaker 11 (recording):  
@@ -1525,7 +1525,7 @@ Hit him in the hide.
 [01:36:31] Art Bell:  
 All right, here it comes.
 
-[01:36:33] Roger (recording):  
+[01:36:33] Roger McBeath (recording):  
 Room for you guys to make claim.
 
 [01:36:41] Art Bell:  
@@ -1639,16 +1639,16 @@ This was recorded by Roger in the prison. Oh, excuse me. This was recorded at th
 [01:41:56] Art Bell:  
 My quarters, as in my place, right? Okay.
 
-[01:41:59] Barry (recording):  
+[01:41:59] Barry Boris (recording):  
 Can we go down can go down there?
 
 [01:42:08] Art Bell:  
 Yeah. Oh yeah, that's a that's very very clear.
 
-[01:42:10] Barry (recording):  
+[01:42:10] Barry Boris (recording):  
 Can we can go down there?
 
-[01:42:20] Roger (recording):  
+[01:42:20] Roger McBeath (recording):  
 Yeah.
 
 [01:42:20] Art Bell:  
