@@ -1151,10 +1151,10 @@ I mean, they thought I must have fallen asleep at the wheel. That was the.
 And of course, we could hypnotic regression could actually elicit exactly what happened if you would want to review that.
 
 [01:07:07] Caller 4 (Maria):  
-Yes, I would. For some reason, I want to know what happened. Okay. Well, are
+Yes, I would. For some reason, I want to know what happened.
 
 [01:07:09] Bruce Goldberg:  
-You in Seattle? You say.
+Okay. Well, are you in Seattle, you say?
 
 [01:07:11] Caller 4 (Maria):  
 Yes. Well, about an hour away from Seattle. All
