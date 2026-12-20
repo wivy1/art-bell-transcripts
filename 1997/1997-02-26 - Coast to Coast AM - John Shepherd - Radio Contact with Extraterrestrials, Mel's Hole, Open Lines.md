@@ -1660,7 +1660,7 @@ The ever-persistent Will. Answer. Hello. Hello.
 Yeah. If you could kindly ask the answer, factually answer. Apparently in Australia, people listening to an AM radio can put an antenna into the ocean offshore and can pick up AM radio signals from America. Has he tried to put an antenna into the Lake Michigan and can he hear anything?
 
 [02:24:00] Art Bell:  
-Well, I would say no. Mel, antennas generally are very efficient when they're operated above water, particularly for reception in lower frequencies like the AM band. And the opposite is true as well, Mel. And that means that if you want to transmit, you will notice that some of the most effective AM transmitters are located near large bodies of water, but they are generally above those large bodies of water, or adjacent to them, to use them as ground reflectors. Putting an antenna underwater would not, it seems to me, be a very efficient way to operate, whether it's in Australia or here. So you've got it close to right, Mel. You want an antenna up above or adjacent to water, and it makes a wonderful reflector. But putting it underwater, not to the best of my knowledge, Mel. I mean Will. This is CBC, and we'll be right back.
+All right. Well, I would say no. Mel, antennas generally are very efficient when they're operated above water, particularly for reception in lower frequencies like the AM band. And the opposite is true as well, Mel. And that means that if you want to transmit, you will notice that some of the most effective AM transmitters are located near large bodies of water, but they are generally above those large bodies of water, or adjacent to them, to use them as ground reflectors. Putting an antenna underwater would not, it seems to me, be a very efficient way to operate, whether it's in Australia or here. So you've got it close to right, Mel. You want an antenna up above or adjacent to water, and it makes a wonderful reflector. But putting it underwater, not to the best of my knowledge, Mel. I mean Will. This is CBC, and we'll be right back.
 
 [02:25:34] Ross Mitchell (recording):  
 This is TRN and CBC, Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
@@ -1930,7 +1930,7 @@ I don't know. I think philosophically speaking, you know, like of course I think
 You think very Eastern? You mean like a New Yorker?
 
 [02:40:26] Caller 26 (J.J.):  
-That too. I'm pretty short with people. I don't mean to be, but I can't. But not in a bad way. I just feel like I'm just getting by or something. I don't know. But I do want to let you know I have started little Art Bell parties all over Austin here.
+That too. I'm pretty short with people. I don't mean to be, but I shouldn't be. But not in a bad way. I just feel like I'm just getting by or something. I don't know. But I do want to let you know I have started little Art Bell parties all over Austin here.
 
 [02:40:48] Art Bell:  
 Really? In that case, you might want to know that modeling myself after the president, I have adjacent to my studio a bedroom where my uplink transmitter is located. We call it the uplink room, and we're going to be auctioning off opportunities to sleep in the uplink room.

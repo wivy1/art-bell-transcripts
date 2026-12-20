@@ -1647,13 +1647,13 @@ Yeah, but there are ways. I mean, for instance, if you can demonstrate real time
 [02:25:28] Art Bell:  
 All right, first-time caller line. You're on the air with Major Dames. Hi,
 
-[02:25:31] Caller 14 (Alan):  
+[02:25:31] Caller 14 (Alan Helsley):  
 Hi, Alan Helsley, Bentonville, Arkansas. I'm selling the life after death thing.
 
 [02:25:35] Art Bell:  
 Yes.
 
-[02:25:36] Caller 14 (Alan):  
+[02:25:36] Caller 14 (Alan Helsley):  
 Have you ever considered auras into that? Like if you take a leaf and you cut part of it off, and they photograph the aura, the whole leaf still appears the outline anyway. Or a hand, you cut a finger off, you photograph the aura.
 
 [02:25:49] Art Bell:  
@@ -1662,7 +1662,7 @@ That's all true.
 [02:25:51] Edward A. Dames:  
 Yeah. Yeah. Kirlian photography, and so what that implies is that what I call a pre quantum field. That's my name for it, a pre quantum field, where you have a pattern that is just prior to light. It's in another, let's say, another dimension, for lack of a better word, and that pattern is there, and then the man it manifests as light. But the pattern is there. I think Rupert Sheldrake would agree with me on this,
 
-[02:26:17] Caller 14 (Alan):  
+[02:26:17] Caller 14 (Alan Helsley):  
 Right? So wouldn't that indicate life after death? Because if you eliminate part or something, that part has died, right?
 
 [02:26:24] Edward A. Dames:  

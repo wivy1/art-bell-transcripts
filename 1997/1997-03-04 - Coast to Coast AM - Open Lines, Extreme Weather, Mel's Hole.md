@@ -2071,49 +2071,49 @@ Art Bell is taking calls on the Wild Card Line at 702-727-1295. That's 702-727-1
 [01:46:00] Art Bell:  
 Well, here we go again. Here's a fax from Tom in Lancaster, California. Art, I heard the radio program you're talking about with respect to the Trilateral Commission. The show was last night, 3/4/97 on KXNT, Las Vegas, on the Lou Epton show, and it was stated as fact, heard directly from your mouth by Lou's guest, a female whose name I cannot remember. However, she claims to be an investigative reporter, formerly with Media Bypass, and now with a Huntington Beach-based magazine called Investigative Reporter. The implication was that you could no longer be trusted, that you were overjoyed at receiving the invitation, and that you would immediately accept or have accepted, and are now an agent of the new world order and the one world government. 73s, Tom, Lancaster. Then I sold out. How much do you think I got? How much do you think they paid me to join? I mean, you've got to you've got to imagine I'm becoming a fairly big media force here, and we all know the Trilateral Commission doesn't mess with the little guys. They only come to the big media outlets, right? And I believe you know if you look at the chart, I think Peter Jennings is a member, isn't he? Tom Brokaw may be the only non-member of a big network. So I mean, what is your guess out there? Did they pay me $1,000? Was I cheap? Did I sell out cheap? Did I get $25,000, $50,000, $100,000? Well, I'm on. Let's see, 332 affiliates now. I ought to be worth quite a bit of money. Five reasons to declare war on Canada aren't one. Now they plan to invade us, and they can't afford to. So we'd win a country. We'd go into debt rebuilding. Two. They're close, so it would be an affordable war. Three. No bugs to deal with. You fight in the winter. Four. We could get France to help out too. Their economy needs a war as badly as we do. And five. More room, plus energy to utilize for HAARP. That's Mike and his five good reasons to declare war on Canada. We do. We need a good war. West of the Rockies, you're on the air. Hello.
 
-[01:48:40] Caller 32:  
-Yeah, this is [unclear: Hopter] in Fairbanks, Alaska.
+[01:48:40] Caller 32 (Hobner):  
+Yeah, this is Hobner in Fairbanks, Alaska.
 
 [01:48:44] Art Bell:  
 Way up north.
 
-[01:48:45] Caller 32:  
+[01:48:45] Caller 32 (Hobner):  
 Yep. That was a good thing you had on about the kids getting messed over because of the economy and the prices of cars being so high.
 
 [01:48:57] Art Bell:  
 I didn't say anything about the price of cars.
 
-[01:48:59] Caller 32:  
+[01:48:59] Caller 32 (Hobner):  
 Well, I know, but I mean that's one of the things that's.
 
 [01:49:02] Art Bell:  
 However, however, I will say, cars are damn expensive these days. I mean, oh
 
-[01:49:08] Caller 32:  
+[01:49:08] Caller 32 (Hobner):  
 Yeah,
 
 [01:49:08] Art Bell:  
 I mean, well, you go and buy a car today, and it's the price of a house when I was younger.
 
-[01:49:12] Caller 32:  
+[01:49:12] Caller 32 (Hobner):  
 Ah, that's right. That's what's getting me to say, yeah.
 
 [01:49:14] Art Bell:  
 Not only that, but they're mostly plastic.
 
-[01:49:17] Caller 32:  
+[01:49:17] Caller 32 (Hobner):  
 That's right, and they also like I had a '77 Chevy van, got 15 to 18 miles a gallon. Yeah. It didn't have a computer in it. Right. But the new ones only get 15 to 18 miles a gallon.
 
 [01:49:29] Art Bell:  
 And they've got computers.
 
-[01:49:30] Caller 32:  
+[01:49:30] Caller 32 (Hobner):  
 And they've got computers,
 
 [01:49:31] Art Bell:  
 And they cost thirty and forty thousand dollars.
 
-[01:49:34] Caller 32:  
+[01:49:34] Caller 32 (Hobner):  
 That's right, and like the what do you call it, the the brakes, the anti-lock brakes. They're saying that they don't work either.
 
 [01:49:45] Art Bell:  

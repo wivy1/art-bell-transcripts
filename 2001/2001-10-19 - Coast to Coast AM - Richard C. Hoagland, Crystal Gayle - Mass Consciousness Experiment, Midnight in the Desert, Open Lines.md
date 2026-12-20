@@ -1534,7 +1534,7 @@ Number one, I remember last night you were talking about how this sort of activi
 Well, Richard, my guest last night, Richard C. Hoagland, was suggesting that activity of this kind might be more effective when it's done in a specific numeric window. Yes.
 
 [01:58:45] Caller 21 (Mark):  
-Okay, and I was wondering-I didn't get a chance to see the graph-and I was wondering that if we had hit one of these windows, you know, as impressive as this was now, what it would look like.
+Okay, and I was wondering, I did get a chance to see the graph, and I was wondering that if we had hit one of these windows, you know, as impressive as this looks now, what it would look like.
 
 [01:58:55] Art Bell:  
 If we hit it in a window, I don't know whether we were in or out of a window. I have no idea. We just did it, but I mean, is this impressive or what?

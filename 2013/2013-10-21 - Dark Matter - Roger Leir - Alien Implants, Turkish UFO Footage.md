@@ -1482,7 +1482,7 @@ I'll ask my question and then take my answer off the air.
 Okay, go ahead. Go ahead and pose the question.
 
 [03:16:35] Caller 12 (Jack):  
-Okay, is Doctor Leir aware that there's this large hexagonally shaped vortex at the north pole of Saturn, rotating at a period of 10 hours and 47 minutes? That's supposedly the same period as some sort of radio emission from the planet.
+Okay, is Doctor Leir aware that there's this large hexagonally shaped vortex at the north pole of Saturn, rotating at a period of 10 hours and 40-some minutes? That's supposedly the same period as some sort of radio emission from the planet.
 
 [03:16:49] Art Bell:  
 Okay, we'll take that. Have you heard of that at all, Doctor?

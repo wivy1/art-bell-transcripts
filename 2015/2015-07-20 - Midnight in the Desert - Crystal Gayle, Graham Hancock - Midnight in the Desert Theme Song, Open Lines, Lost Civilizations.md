@@ -1173,7 +1173,7 @@ Well, most important of all, it's well recognized amongst those who've drunk aya
 That's scary.
 
 [02:26:43] Graham Hancock:  
-And your interactions with other people, not from your own point of view, but from their point of view, and this can show you that you may not have been as kind and welcoming and nurturing and as positive and influential as you imagined you were.
+And your interactions with other people, not from your own point of view, but from their point of view, and this can show you that you may not have been as kind and welcoming and nurturing and as positive an influence as you imagined you were.
 
 [02:26:59] Art Bell:  
 I was going to say, it's a frightening thing to go through as a review of your life.

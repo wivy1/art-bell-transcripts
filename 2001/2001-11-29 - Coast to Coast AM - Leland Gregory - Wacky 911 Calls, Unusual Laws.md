@@ -818,7 +818,7 @@ Oh yeah, I mean I haven't really started work. I mean I've got the research done
 Okay, spew.
 
 [00:44:59] Leland Gregory:  
-Okay. First one was a lady called the police and complained because someone had stolen her purse. So the police showed up. She, I, she gave a description of the person that stole the purse, and the police went on their way. And as they were patrolling, they saw someone that met the description.
+Okay, I haven't heard that in a while. First one was a lady called the police and complained because someone had stolen her purse. So the police showed up. She, I, she gave a description of the person that stole the purse, and the police went on their way. And as they were patrolling, they saw someone that met the description.
 
 [00:45:20] Art Bell:  
 Right.
@@ -923,10 +923,10 @@ You know, you would think that during the period that the body was becoming a sk
 Well, it depends on the kind of restaurant.
 
 [00:49:27] Art Bell:  
-Oh my God. Thought about that. Oh, that's gross. That's really people walk in
+Oh my God. I never thought about that. Oh, that's gross.
 
 [00:49:36] Leland Gregory:  
-Go, "Mmm, chitlins again."
+People walk in and go, "Mmm, chitlins again," you know.
 
 [00:49:41] Art Bell:  
 You know, is that a true story?
@@ -2062,11 +2062,14 @@ When is the next?
 [01:53:29] Leland Gregory:  
 When is the next earthquake? We had one guy that called every five minutes, saying, "When's the next earthquake going to happen?" She said, "Sir, we don't have that kind of information." He'd call back. You guys have got to know. You're the 911 center, right? Yeah. Well, you got to know when's the next earthquake. She said, "Sir, we really don't know. We really can't tell when the next earthquake's going to be." He kept calling back. Finally, the operator said, "He said, ' When's the next earthquake?'" She said, "It's going to be in five minutes. Hold on."
 
-[01:53:57] Art Bell:  
-You a village.
+[01:53:57] Leland Gregory:  
+You know?
+
+[01:54:01] Art Bell:  
+Well, it takes a village.
 
 [01:54:04] Leland Gregory:  
-Yeah, it does. There was one call that I really liked. It's in the book that unfortunately I couldn't get on the audio. There's a lot of them that are in the book. What's the Number for 911 Again? And of course the first one that I never could get the audio for. But there was a call where an elderly lady called 911, and the operator said 911. What's your emergency? She said, you know, honey, I hate to bother you, but I'm an invalid, and my home health care nurse hasn't shown up today, and I can't move. Do you think you could send a man over and help turn me in the bed so I don't get bed sores? And the operator said, well, certainly, ma'am. You know, we understand. We'll send someone out to take care of you. Could you tell me how long you've been bedridden? And the woman got very angry and said, "Excuse me." She said, "I just need to know how long you've been bedridden, ma'am." And the lady said, "Well, if you must know, not in 20 years since my husband was alive." So you think it's going to be a heartwarming story, but not when I'm involved.
+Yeah, it does. There was one call that I really liked that's in the book that, unfortunately, I couldn't get on the audio. There's a lot of them that are in the book. What's the Number for 911 Again? And of course the first one that I never could get the audio for. But there was a call where an elderly lady called 911, and the operator said 911. What's your emergency? She said, you know, honey, I hate to bother you, but I'm an invalid, and my home health care nurse hasn't shown up today, and I can't move. Do you think you could send a man over and help turn me in the bed so I don't get bed sores? And the operator said, well, certainly, ma'am. You know, we understand. We'll send someone out to take care of you. Could you tell me how long you've been bedridden? And the woman got very angry and said, "Excuse me." She said, "I just need to know how long you've been bedridden, ma'am." And the lady said, "Well, if you must know, not in 20 years since my husband was alive." So you think it's going to be a heartwarming story, but not when I'm involved.
 
 [01:55:07] Art Bell:  
 Oh my goodness! You must-I think we said it earlier-but you must have an awful lot of Deep Throat-type people who feed you this stuff, right?
@@ -2148,8 +2151,11 @@ And somehow your phone number always gets out. I have no idea how it happens.
 [02:01:11] Leland Gregory:  
 I've been selling it.
 
-[02:01:13] Art Bell:  
-I've been selling it on eBay. That's probably how it happens, actually. And you get these crank calls, and no matter how you respond to them, they end up on websites.
+[02:01:13] Leland Gregory:  
+I've been selling it on eBay.
+
+[02:01:15] Art Bell:  
+That's probably how it happens, actually. And you get these crank calls, and no matter how you respond to them, they end up on websites.
 
 [02:01:23] Leland Gregory:  
 Right.

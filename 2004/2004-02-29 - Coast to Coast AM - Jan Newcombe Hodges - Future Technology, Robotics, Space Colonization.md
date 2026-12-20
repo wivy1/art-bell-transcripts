@@ -1055,7 +1055,7 @@ We just can't find a label for me yet.
 [01:04:14] Art Bell:  
 Well, I'll work on it during the program here. I'm beginning to get a little bit of a sense of you, so I'm sure we'll come up with something. Nanotubes, robots, the soul of man. We're going to get to that yet too. Can you store the soul? Jan apparently knows. From the high southern Nevada desert, I'm Art Bell and this is Coast to Coast AM, raging its way through the nighttime just for you.
 
-[01:05:14] Heart (recording):  
+[01:05:14] Ann Wilson (recording):  
 Might still get by. Every time I think about it, I want to
 
 [01:06:16] Ross Mitchell (recording):  

@@ -2117,10 +2117,10 @@ Hi, Gracie.
 It's great to talk to you. I want to tell you how much I love the book.
 
 [02:20:58] Sylvia Browne:  
-Oh, thanks.
+Oh, thank you.
 
 [02:20:58] Caller 22 (Gracie):  
-How much I appreciate the work that you're doing for all of us out here on our search.
+And how much I appreciate the work that you're doing for all of us out here on our search.
 
 [02:21:03] Sylvia Browne:  
 Oh, thank you, dear.

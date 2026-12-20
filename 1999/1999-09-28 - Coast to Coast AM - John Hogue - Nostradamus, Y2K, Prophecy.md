@@ -184,7 +184,7 @@ Oh no, it's open lines. Yeah.
 Okay. I'm in a cast, so I called you about a month ago.
 
 [00:29:09] Art Bell:  
-You're in a cast?
+You were in a cast?
 
 [00:29:10] Caller 3 (James):  
 Yeah. If I had to run out of room, you wouldn't hear the radio. I'm sorry.
@@ -1432,7 +1432,7 @@ Yeah, we're toast.
 Yeah, but you know, there's all this finger pointing from all of the prophetic traditions. So in Messiahs, I try to look at how they share hopes and expectations of transformation of the world, and also how they share a lot of religious prejudices. And it's going to be quite a controversial book, and it's going to be in four color, fully illustrated with a lot of cutting edge illustrations.
 
 [02:09:16] Art Bell:  
-Oh, I'm sure it'll get in a lot of trouble.
+Oh, I'm sure it'll get you in a lot of trouble.
 
 [02:09:18] John Hogue:  
 Yes, I'm sure it will.

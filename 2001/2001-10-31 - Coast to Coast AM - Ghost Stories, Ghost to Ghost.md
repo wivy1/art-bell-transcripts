@@ -499,10 +499,13 @@ Sure.
 The manager, we finally got a hold of. This was one o'clock in the morning. We went inside, and she said, "What is the problem up here? I don't understand this." And I said, "Well, the loud thumping." And she says, "Well, no one's lived in here for about six weeks. This is where Colonel Wilson died." Oh. And I, yeah, and I said I had stepped it off from the front of her condominium to the point of the noise right above us.
 
 [00:25:16] Art Bell:  
-So you were standing about where it would have come from, right?
+So you were standing about where it would have come from?
+
+[00:25:18] Caller 5:  
+Right.
 
 [00:25:19] Caller 5:  
-And I also stepped it off from the front of her condominium to the point where the noise would have come from.
+And I also stepped it off from the empty condominium to the point where the noise would have come from.
 
 [00:25:28] Art Bell:  
 Yes.
@@ -856,7 +859,13 @@ All right. Okay.
 Yes.
 
 [00:44:08] Caller 9 (Melanie):  
-So it was so real. I actually thought that there could be an intruder in my apartment. That's how real situations. Okay, so I don't use an alarm clock. I'm very regular. I wake up between twelve and twelve thirty every afternoon. I work in the evenings. As soon as I wake up, I look at my clock on my nightstand to see how much longer I can sleep before it becomes twelve thirty.
+So it was so real. I actually thought that there could be an intruder in my apartment. That's how real the situation is.
+
+[00:44:15] Art Bell:  
+I've got the feeling, right? I understand.
+
+[00:44:17] Caller 9 (Melanie):  
+Okay. So I don't use an alarm clock. I'm very regular. I wake up between twelve and twelve thirty every afternoon. I work in the evenings. As soon as I wake up, I look at my clock on my nightstand to see how much longer I can sleep before it becomes twelve thirty.
 
 [00:44:35] Art Bell:  
 I do it all the time.

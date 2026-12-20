@@ -1682,7 +1682,7 @@ Hi, this is [unclear: the pool] at San Fran.
 Yes, sir.
 
 [02:57:43] Caller 10:  
-I wanted to call to ask a question. How would one go about applying for a bartending position on one of these spaceships?
+I wanted to call to ask a question. How would one go about applying for a bartending position on one of these space stations?
 
 [02:57:53] Gene Meyers:  
 Well, that's going to be necessary. I think that's one of the one of these jobs that nobody connects, you know, with the space program the way it's set up now. But that's going to be one of perhaps one of the crucial ones, especially if you know space sickness gets involved, motion sickness. We have to get this move this thing a little bit further ahead before we can set up a real structure with a sponsorship that can go to this company that is controlling the shuttles for NASA now, the United Space Alliance, and lay a proposal on the table with the you with some initial financing, then they're going to take it seriously, and that's the point where we can start signing up people. And I think that could happen within a year.

@@ -992,7 +992,7 @@ You might use it to go from 3002 back to 3001, but not to 2001 because that's be
 So then, time travel to a time any second before you built that machine might not be possible?
 
 [01:14:02] J. Richard Gott III:  
-Is not? Yes, that's right.
+Yes, that's right.
 
 [01:14:05] Art Bell:  
 That's a good answer to the question.
@@ -1550,7 +1550,7 @@ This is called dark energy. Dark energy. It permeates all of space.
 Yeah.
 
 [01:57:59] J. Richard Gott III:  
-It's not in the. It's not what's holding the clusters of galaxies together. That's dark matter, which is some other particles. Dark energy. But this dark energy just pervades all of space. It's very low density. It's like ten to the minus twenty nine grams per cubic centimeter. It's just very tiny. But it's enough to give a cosmic repulsion and to cause the universe again to start a new epoch of accelerated expansion.
+It's not what's holding the clusters of galaxies together. That's dark matter, which is some other particles. Dark energy. But this dark energy just pervades all of space. It's very low density. It's like ten to the minus twenty nine grams per cubic centimeter. It's just very tiny. But it's enough to give a cosmic repulsion and to cause the universe again to start a new epoch of accelerated expansion.
 
 [01:58:28] Art Bell:  
 So do you believe then that eventually we'll be lonely here. In other words, all other systems, stars, and everything will move away from us, and we'll be essentially by ourselves.

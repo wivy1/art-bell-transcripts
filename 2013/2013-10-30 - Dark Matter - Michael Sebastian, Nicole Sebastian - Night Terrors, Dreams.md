@@ -1283,7 +1283,7 @@ I have a question for the Dream Team, and I have a quick question for you as wel
 Wait, wait, wait, wait, wait, wait. What did your grandma say about the nature of the other side?
 
 [02:19:47] Caller 4 (Tron):  
-It was weird. I was. We were hanging out in her kitchen, which that's kind of where I grew up, and I asked her what the other side was like. And you always like to joke around, and she said that it's great. It's really great over here. Only everybody walks around naked. So, and we laughed about that. That was her sense of humor.
+It was weird. I was. We were hanging out in her kitchen, which that's kind of where I grew up, and I asked her what the other side was like. And she always liked to joke around, and she said that it's great. It's really great over here. Only everybody walks around naked. So, and we laughed about that. That was her sense of humor.
 
 [02:20:12] Art Bell:  
 I don't know if that's something to look forward to or not? Okay. Well, anyway.

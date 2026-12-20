@@ -976,7 +976,7 @@ I'll tell you, I spent many years as a young police officer listening to you on 
 Thank you.
 
 [02:45:09] Caller 3 (Greg):  
-And also, you know, I just you've got me into ham radio, and I appreciate you for that. And I just want to say hats off to from everybody from BellGab and welcome from Big Sky Country as well.
+And also, you know, I just you've got me into ham radio, and I appreciate you for that. And I just want to say hats off here from everybody from BellGab and welcome from Big Sky Country as well.
 
 [02:45:24] Art Bell:  
 Thank you, my friend. Take care. All right. Well, there you have it. What am I going to do about this? Everybody wants to say welcome back. Now, Rush says, "Dittos." Instead of doing all that, I don't know what I can come up with. I'll have to think about it. But let's accept the fact that you all welcome me back. That won't stop you, will it? So I'm not. I'm not really sure what to do about that. Let's continue until I can think about it a little bit.

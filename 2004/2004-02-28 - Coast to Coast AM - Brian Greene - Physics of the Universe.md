@@ -1129,7 +1129,7 @@ Would you pay 15 cents to hear this show in its entirety? That's the daily charg
 [01:27:08] Art Bell:  
 Some people really.
 
-[01:27:45] Unknown Speaker 1 (recording):  
+[01:27:45] Justin Hayward (recording):  
 I wonder if you think about me It's a part of the time, and you're the one I'm most dreaming of.
 
 [01:28:19] Ross Mitchell (recording):  
@@ -2033,7 +2033,7 @@ Well, do you mind if I make it actually something that is actually physically re
 [02:37:44] Art Bell:  
 All right, exactly the speed of light. Let's back off. Yes, past the limit.
 
-[02:37:47] Unknown Speaker 2:  
+[02:37:47] Unknown Speaker 1:  
 Yeah.
 
 [02:37:48] Brian Greene:  

@@ -1278,25 +1278,25 @@ No.
 [02:09:40] Art Bell:  
 West of the Rockies, you're on the air with Whitley Strieber and Art Bell. Top of the morning.
 
-[02:09:44] Caller 10:  
-Yeah, this is [unclear: Hobner] from [unclear: Kuglak], Alaska.
+[02:09:44] Caller 10 (Hobner):  
+Yeah, this is Hobner from [unclear: Kuglak], Alaska.
 
 [02:09:46] Art Bell:  
 Oh, what?
 
-[02:09:49] Caller 10:  
+[02:09:49] Caller 10 (Hobner):  
 Wasn't Elijah abducted by a fiery chariot with 50 prophets watching him in 2 Kings 2:11? What do you say?
 
 [02:09:58] Whitley Strieber:  
 Yes, I think something like that did happen.
 
-[02:10:01] Caller 10:  
+[02:10:01] Caller 10 (Hobner):  
 What did Christians say about that?
 
 [02:10:03] Art Bell:  
 Well, what do you say about it?
 
-[02:10:04] Caller 10:  
+[02:10:04] Caller 10 (Hobner):  
 I believe he was.
 
 [02:10:08] Whitley Strieber:  
@@ -1308,7 +1308,7 @@ Well, Ezekiel is another perfect instance.
 [02:10:19] Whitley Strieber:  
 Oh yeah, yeah, yeah. Something that happened that seemed to be a kind of a close encounter of some sort.
 
-[02:10:28] Caller 10:  
+[02:10:28] Caller 10 (Hobner):  
 Yeah, he was abducted.
 
 So if they're saying that it's Satanism, how come God's prophet was abducted by a Satanist? You know, if they believe you're Satanists?
@@ -1319,13 +1319,13 @@ I think that the assumption is that if it happens to the other guy, it must be S
 [02:10:46] Art Bell:  
 Yeah. Okay.
 
-[02:10:47] Caller 10:  
+[02:10:47] Caller 10 (Hobner):  
 And in Revelation 8, it talks about a fiery mountain coming out of the sky and hitting the earth. Now-
 
 [02:10:55] Whitley Strieber:  
 Well, it says the waters and the ocean.
 
-[02:10:59] Caller 10:  
+[02:10:59] Caller 10 (Hobner):  
 And isn't that going to cause a big tidal wave? And isn't that going to lift the caps off both poles?
 
 [02:11:04] Whitley Strieber:  

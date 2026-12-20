@@ -911,7 +911,7 @@ Oh, I agree too.
 Good.
 
 [01:10:04] Caller 12 (Mike):  
-I just, I kind of think that the whole system that was in the last twenty years, it's been stacked against people in general. And I hate to say it's been aimed at the middle class to kind of tone us back, so we don't have a voice anymore. I think they've taken too many liberties with.
+I just, I kind of think that the whole system, though, is... In the last twenty years, it's been stacked against people in general. And I hate to say it's been aimed at the middle class to kind of tone us back, so we don't have a voice anymore. I think they've taken too many liberties with.
 
 [01:10:27] Art Bell:  
 Okay, so do you have this famous anger, sir? I mean, would you, or maybe your wife? Your wife angry?

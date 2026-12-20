@@ -141,7 +141,7 @@ Oh, hi, Art. Yeah, this is Mike. We're just south of Oklahoma City, there.
 Yes, sir.
 
 [00:21:52] Caller 5 (Mike):  
-Hey, enjoy your show, man. I'm sure glad you got back on. Settled. We get all that out of the way. I've had some very close encounters with UFO craft and the beings.
+Hey, enjoy your show, man. I'm sure glad you got back on, etc., etc. Get all that out of the way. I've had some very close encounters with UFO craft and the beings.
 
 [00:22:08] Art Bell:  
 Okay, well, well, you know what, sir? You're on my "I'm Married to an Alien" line, is what you're on.

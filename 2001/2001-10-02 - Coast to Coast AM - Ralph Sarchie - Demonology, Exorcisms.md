@@ -1189,7 +1189,7 @@ That's for sure.
 Only thing that saves you basically is that you are no longer a threat to the demonic if you're going to look at it from a scientific point of view. The danger comes in is when you become a threat. They would want to eliminate you, but it's God's protection that keeps us safe.
 
 [01:36:57] Art Bell:  
-Well, from my point of view, I don't have. I wish I had the faith you have, and many others have, and are very comfortable within. And I know it comforts you. I wish I had that. I believe in God, but I'm the kind of guy who just has to put his hand on something to really believe it. And therefore, I hope the science continues. You've got to admit, Sergeant, that if science was able to conclusively prove an afterlife, that we survived this life somehow or another, our consciousness survives, then many things would change, probably for the better.
+Well, from my point of view, I wish I had the faith you have and many others have and are very comfortable within, and I know it comforts you. I wish I had that. I believe in God, but I'm the kind of guy who just has to put his hand on something to really believe it. And therefore, I hope the science continues. You've got to admit, Sergeant, that if science was able to conclusively prove an afterlife, that we survived this life somehow or another, our consciousness survives, then many things would change, probably for the better.
 
 [01:37:37] Ralph Sarchie:  
 Well, yeah, I would say that you're correct in that matter. But see, God doesn't want us to come to Him like that.

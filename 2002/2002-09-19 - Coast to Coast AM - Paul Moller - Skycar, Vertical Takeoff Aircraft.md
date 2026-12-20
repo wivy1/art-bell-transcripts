@@ -350,7 +350,7 @@ Yeah, I just want to tell you about a UFO sighting my daughter had.
 That your daughter had?
 
 [00:41:15] Caller 8:  
-Ten-year-old. She showed it to me actually.
+Yeah, she's a ten-year-old. She showed it to me actually.
 
 [00:41:19] Art Bell:  
 She women. She's ten years old.
@@ -893,7 +893,7 @@ Yeah, but not impossible, and then soon, soon, eventually Nasdaq. That's really 
 Anybody that just takes our symbol MLER and goes to the broker can buy stock.
 
 [01:37:00] Art Bell:  
-MLER,
+M-L-E-R?
 
 [01:37:02] Paul Moller:  
 Correct.

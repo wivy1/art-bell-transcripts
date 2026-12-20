@@ -1063,7 +1063,7 @@ Okay. Like I said, when I woke up, I was in another neighborhood, which I did no
 Right.
 
 [01:33:32] Caller 6 (Scott):  
-And when I woke up, I picked my head up. My unit was in drive, and the engine was running. And the first thing I did, as I cleared the fog, I looked to my - and I looked at my partner, and I stared at him for five seconds, and he picked his head up.
+And when I woke up, I picked my head up. My unit was in drive, and the engine was running. And the first thing I did, as I cleared the fog, I looked to my right and I looked at my partner, and I stared at him for five seconds, and he picked his head up.
 
 [01:33:53] Art Bell:  
 So he was gone too.

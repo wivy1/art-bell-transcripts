@@ -55,7 +55,7 @@ Oh yeah, they are. I went up to Fairbanks this fall,
 And I was in Juneau and saw the glacier pulling back.
 
 [00:31:45] Caller 1 (Alexander):  
-Yeah, I imagine did. We went down. We took that 26 Glacier tour this summer too, that's quite the trip. But they pointed out how far these glaciers have receded in just, you know, twenty years, thirty years.
+Yeah, I imagine you did. We went down. We took that 26 Glacier tour this summer too, that's quite the trip. But they pointed out how far these glaciers have receded in just, you know, twenty years, thirty years.
 
 [00:31:57] Art Bell:  
 Well, here's something to bear in mind, and that is the following: glaciers do go through cycles of a growth and retreat. However, the amount of retreat in the last decade or two is unprecedented. They have never ever seen anything like it. Everything is melting. You think about it. Again, as I said yesterday, I think during the program, you visualize our globe as seen from space, and you've got ice on the top, and you've got ice on the bottom, right? And all of that ice is in the process of melting at the top and the bottom. Now, the effect that is going to have on our ocean currents and ultimately our weather is the precise theme of a dramatized, researched bit of fiction called *The Coming Global Superstorm*. I really, really, really suggest that you grab a copy as soon as you can. A Whit and I, Whitley and I, disagree a little bit about the consequences of this. He is hopeful that there can be remediation, that something can be changed to prevent what is going to occur. I am not, but that's me. You know me. I'm a pessimist, and I think the process is not only inevitable, but it's underway right now. So, if you want to read about it, you can get the book at my website, which will take you right over to `Amazon.com`, and you get this wonderful discounted price. Or you can get it in a bookstore, or you can get it for a few more hours, autographed copy of it by calling 1-800-864-7991. I know, shameless book promotion, right? 1-800-864-7991. It's going to be a bestseller, and that's a good thing because there needs to be an immediate, national, really international sit down about what's going on, about what we're doing to ourselves. We better do that, and even if we do, I'm not saying that's going to prevent it. And frankly, if you want to know the truth, I don't think it will. West of the Rockies, you're on the air.
@@ -2709,7 +2709,13 @@ Yeah, hi Art, calling from New York, listening on WPHT out of Philadelphia.
 Yes, sir. The last refuge for the last hour.
 
 [02:50:32] Caller 35:  
-Oh, you better believe it. You know, thinking about frogmen swimming around under your house, I think twice the next time you sit on the toilet bowl. I mean, that's a frightening thought. It is. Was Jim Keith the conspiracy theorist? One of your guests, or was he a Hilly Rose guest?
+Oh, you better believe it. You know, thinking about frogmen swimming around under your house, I think twice the next time you sit on the toilet bowl. I mean, that's a frightening thought.
+
+[02:50:42] Art Bell:  
+It is.
+
+[02:50:45] Caller 35:  
+Was Jim Keith, the conspiracy theorist, one of your guests, or was he a Hilly Rose guest?
 
 [02:50:51] Art Bell:  
 Probably Hilly, because it doesn't strike a bell.

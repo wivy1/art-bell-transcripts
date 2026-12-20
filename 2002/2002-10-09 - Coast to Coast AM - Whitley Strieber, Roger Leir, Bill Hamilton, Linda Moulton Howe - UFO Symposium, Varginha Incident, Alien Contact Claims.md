@@ -1688,7 +1688,7 @@ Just telepathically, that he heard what the being had said, not through his ears
 Did somebody explain why this being was even being kept there?
 
 [02:34:41] Kewper (recording):  
-No, they wouldn't tell us why he was kept there, how long he had been there, anything like that. They would not. I think one of the answers was we cannot talk about that. I believe was kind of the main answer. He did mention that a scientist working specifically with the aliens and to get you know further information from them, but that was not information that he felt that we needed. We just needed to be able to identify the alien if we saw photographs of something came in from overseas.
+No, they wouldn't tell us why he was kept there, how long he had been there, anything like that. They would not. I think one of the answers was we cannot talk about that. I believe was kind of the main answer. He did mention that it was scientists working specifically with the aliens and to get you know further information from them, but that was not information that he felt that we needed. We just needed to be able to identify the alien if we saw photographs of something came in from overseas.
 
 [02:35:18] Linda Moulton Howe (recording):  
 Was there any kind of a threat?

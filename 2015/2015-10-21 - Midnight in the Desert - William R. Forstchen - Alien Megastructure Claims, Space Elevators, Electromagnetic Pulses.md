@@ -440,7 +440,7 @@ Right on the equator.
 Yeah. Okay, so this rocket would, one way or the other, get it all the way to the ground.
 
 [00:52:37] William R. Forstchen:  
-Correct. And the key thing is, you have a locking system there that it is attached to, then assembled, you know, prior to even beginning to send the material up into space.
+Correct. And the key thing is, you have a locking system there that it is attached to. It’s been assembled, you know, prior to even beginning to send the material up into space.
 
 [00:52:49] Art Bell:  
 Right.
