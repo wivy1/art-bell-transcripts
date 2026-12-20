@@ -343,7 +343,7 @@ Well, look, I mean, narcotics trafficking is, I don't know, it's probably one of
 Absolutely.
 
 [00:57:41] Richard Dolan:  
-And just because it's illegal technically, doesn't mean that no one wants it. Everyone wants that. Everyone wants that money.
+And just because it's illegal technically, doesn't mean that no one wants it. Everyone wants that money. Everyone wants that money.
 
 [00:57:47] Art Bell:  
 That's right. That's right.

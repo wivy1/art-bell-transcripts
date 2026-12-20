@@ -301,7 +301,7 @@ Do you know the satellite that took them? Because that might be another way to c
 [00:35:43] George Knapp:  
 It is known to the people who bought the photo. I don't know it offhand, but yes, it is known. So that would be another good way to check.
 
-It's interesting also that the Russians were taking regular photos of that area out there, ongoing basis before any- before May of 1989. They'd do one a month, two a month, something like that. After May of 1989, all of a sudden, the Russians started taking photos like crazy. Now, along with the photos, they will give you a list of all the photos that they have, all the times and dates of when they took snapshots of that area. And before May of 1989, they take one or two here and there. After May of 1989, they were taking them basically every day. That's what happened in May of 1989. Is that was Bob Lazar's first appearance on KLAS-TV. That's- be a coincidence, maybe not.
+It's interesting also that the Russians were taking regular photos of that area out there on an ongoing basis before any- before May of 1989. They'd do one a month, two a month, something like that. After May of 1989, all of a sudden, the Russians started taking photos like crazy. Now, along with the photos, they will give you a list of all the photos that they have, all the times and dates of when they took snapshots of that area. And before May of 1989, they take one or two here and there. After May of 1989, they were taking them basically every day. That's what happened in May of 1989. Is that was Bob Lazar's first appearance on KLAS-TV. That's- be a coincidence, maybe not.
 
 [00:36:29] Art Bell:  
 Maybe they saw that technology flying about and threw up their hands and said, "That's it, we quit."
@@ -447,10 +447,10 @@ Oh, I think that's where the phenomenon is heading. You know, in dealing with pe
 You produced the documentary called Best Evidence. Now, in 1993, if you had to say what you thought best evidence was, what would you say? What is best evidence right now?
 
 [00:51:16] George Knapp:  
-Let me think about it.
+Let me think about it. Come back to that question. Let me think about it.
 
 [00:51:20] Art Bell:  
-Come back to us, brother. Let me think about it. All right, because I know you've looked at an awful lot of evidence.
+All right, because I know you've looked at an awful lot of evidence.
 
 [00:51:22] George Knapp:  
 I'm going to have to think about it before I boil it down.
@@ -499,7 +499,7 @@ Let me give you the relevant telephone numbers in the metropolitan area of Las V
 And now back to George Knapp. George, good. One last area, and then we'll take phone calls. And the last area I want to cover with you is crop circles. How much connection? I asked Linda, of course, about this with respect to crop circles and the animal mutilations. We might as well try and cover both. There seems to be more of a connection to the UFOs than not. Is that an opinion you share, or what is your thinking in this area?
 
 [00:55:58] George Knapp:  
-Yes, it is an opinion I share. I mean, there's far too many witnesses who have seen anomalous aerial phenomena in association with the formation of these things. In addition, the kinds of changes that are occurring in the plants and in the soil are things that I'm not quite sure we have the technology to-
+Yes, it is an opinion I share. I mean, there's far too many witnesses who have seen anomalous aerial phenomena in association with the formation of these things. In addition, the kinds of changes that are occurring in the plants and in the soil are things that I'm not quite sure we have the technology to do.
 
 I also know from speaking with other researchers who are far more involved with this topic than I am, at least as far as crop circles go, that there is intense government intelligence agency interest in this subject. Several of these researchers have been approached, have been offered bribes, have been threatened, in essence, by people who want to be able to control the flow of information about the crop circles.
 
@@ -962,7 +962,7 @@ I do a little bit. The first question, Blue Book, was the name of the third offi
 
 The first two projects, which preceded Blue Book, Project Sign and Project Grudge, were a little bit different. Project Sign was conducted in total secrecy. It concluded that UFOs were real and probably extraterrestrial. That recommendation was rejected by the head of the Air Force. Project Grudge then concluded UFOs weren't worth studying. That was followed by Project Blue Book.
 
-In 1969, Project Blue Book ended when the military, in essence, announced that because the studies it had done, there appeared to be no threat from UFOs, and that further study would be a waste of time.
+In 1969, Project Blue Book ended when the military, in essence, announced that because of studies it had done, there appeared to be no threat from UFOs, and that further study would be a waste of time.
 
 We also know for a fact, because of the Air Force's own internal documents, that there were- there was an ongoing study that was even underway at the time of Project Blue Book. Any cases involving national security, like UFOs over ICBM bases, went somewhere else. That somewhere else is still unknown to us, but it's probably still going on in that way.
 
@@ -1093,10 +1093,10 @@ Are you aware of the sudden misoperation of NASA's photography equipment when it
 Ah, that doesn't ring a bell.
 
 [01:31:55] Art Bell:  
-All right, but your first question, sir, is a good one. And George, what do you hear? Everything is buzzing with rumors and thoughts and attempts to turn the Mars Explorer back on and all the rest of it. What do you hear about that? Is it your judgment that it's a simple malfunction? That's true, or is it some sort of cover-
+All right, but your first question, sir, is a good one. And George, what do you hear? Everything is buzzing with rumors and thoughts and attempts to turn the Mars Explorer back on and all the rest of it. What do you hear about that? Is it your judgment that it's a simple malfunction? That's true, or is it some sort of cover-up?
 
 [01:32:15] George Knapp:  
-Ah, it's a mixed bag, Art. I tried to call Richard Hoagland today because he seems to be tuned into this as much or if not more than anyone, and was unable to get a hold of him to get the latest on that. He has some very high level sources within NASA, and I think I mentioned last week he is convinced that this thing is going to turn itself back on in January or February. That it's still out there. That it's taking back pictures.
+It's a mixed bag, Art. I tried to call Richard Hoagland today because he seems to be tuned into this as much or if not more than anyone, and was unable to get a hold of him to get the latest on that. He has some very high level sources within NASA, and I think I mentioned last week he is convinced that this thing is going to turn itself back on in January or February. That it's still out there. That it's sending back pictures.
 
 The other side of the coin, you've got people like Ed Dames, the guy who had predicted this big event in New Mexico that we talked about several times. Who has- I just received an issue of the New Mexico MUFON News, an extensive interview with Dames, who said that whatever happened up there to the Mars Observer was directly related to the event that he predicted was going to happen that has now been delayed that the Martians or whoever is living up there were directly involved in sabotage.
 

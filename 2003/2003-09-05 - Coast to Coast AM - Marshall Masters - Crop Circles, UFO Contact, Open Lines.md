@@ -749,13 +749,13 @@ All right. Now, don't ask me how, but I know I'm in telepathic contact. And ever
 All right. Well, it's very important to understand.
 
 [00:58:35] Art Bell:  
-Hold it, sir. What did they tell you? If you were in contact, what was? What did
+Hold it, sir. What did they tell you? If you were in contact, what was this?
 
-[00:58:39] Caller 4:  
-They tell me? That's
+[00:58:38] Caller 4:  
+What did they tell me?
 
 [00:58:39] Art Bell:  
-Right.
+That's right.
 
 [00:58:40] Caller 4:  
 Well, I had to make it down to the beach, way, way far away, about four miles towards Pacifica, Daly City, to get far away from people. So I'm walking, exhausted. I took a nap. Right as there were three crafts, you know, following me, and I knew I was going to make contact. So you know, I just wait. Right, and
@@ -1516,7 +1516,7 @@ Put the word God in the in top circle. Put the word you in the bottom.
 Okay.
 
 [01:36:36] Caller 16:  
-Now draw lines and circles, you know, little you know, lines and little circles around you. And I did about six of them. and and the impression was put the word money in one, no one car. No one your boss, no one your job, another one you know. You know the things that you know that are very much concerned in your life.
+Now draw lines and circles, you know, little you know, lines and little circles around you. And I did about six of them. And the impression was, put the word money in one, another one car, another one your boss, another one your job, another one, you know. You know the things that you know that are very much concerned in your life.
 
 [01:37:05] Art Bell:  
 Yeah.
@@ -2723,13 +2723,13 @@ Yes.
 And I want to know how you lost 50 pounds, and where we can see a picture of you.
 
 [02:37:19] Art Bell:  
-How did I lose 50 pounds? I lost 50 pounds by not eating so much. Is the real secret not eating so much diet?
+How did I lose 50 pounds? I lost 50 pounds by not eating so much. It's the real secret not-eating-so-much diet.
 
 [02:37:28] Caller 33 (Diana):  
-Oh, the hard work.
+Oh, the hard one.
 
 [02:37:30] Art Bell:  
-Words, after I retired, of course, obviously I'm not sitting around as much, right? I'm moving more, so that probably helps. But mostly, it's just I decided I was gonna, I stopped eating so much, and when I did, my stomach got smaller, and then I didn't want to eat as much, so then it wasn't hard. No big secret.
+In other words, after I retired, of course, obviously I'm not sitting around as much, right? I'm moving more, so that probably helps. But mostly, it's just I decided I was gonna, I stopped eating so much, and when I did, my stomach got smaller, and then I didn't want to eat as much, so then it wasn't hard. No big secret.
 
 [02:37:48] Caller 33 (Diana):  
 That's really great, but I want to see a picture of you.

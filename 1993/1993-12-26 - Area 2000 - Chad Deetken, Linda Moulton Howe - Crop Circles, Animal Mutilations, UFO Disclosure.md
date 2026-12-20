@@ -31,7 +31,7 @@ Now, another part of this is what did the media start doing as a result of this 
 
 Well, recently in Washington D.C., a story with a full color photograph of two women in Catlett, Virginia, appeared in the newspaper, and the title of this was " Living in the Light on Earth." They are haunted by shadows of UFOs, and in the context of this Canadian report on people who are basically mentally sound, their intelligence is no different from the average population, but that they are reporting some kind of an interaction with something that comes in the form of a disc, has light, and seems in some way to have an interaction with humans.
 
-These two women reported to the Gannett News Service, which made the papers in USA Today and other stories that in their small town of Catlett, Virginia, these two women said that, and this was a quote: Sometimes a spaceship, and they described it as a saucer, touches down at the corner of the farm that they live on in a Virginia horse farm, 50 miles west of Washington D.C., the nation's capital. They said that sometimes, and I'm quoting from the Gannett News Service, the beings, and this is their quote, "materialize out of thin air." That has been one of the patterns in what we would call the UFO human abduction syndrome now for at least 30 years. People say that something that appears to be a being of some sort. We can see, out of the air in front of them. In other cases, people report seeing beings coming down a road, and in some cases, actually coming out of one of these discs. In this case, these women in Virginia, as we speak, during the fall of and winter of 1993, are saying that they are seeing what they call beings that don't resemble humans are materializing out of thin air. Then they describe what we all have heard from Budd and from David and from others on Area 2000 of being taken sometimes to something that is full of light, that they have been poked and prodded, and that they have had excisions taken from their skin, and they describe a trauma. But they are returned. They are returned to their horse farm in Virginia, and they discuss it from the point of view of humans who have had an experience that may be akin to a cat that we might take to a veterinarian. We do it because we want something to happen to perpetuate the life of that cat. And the experience for the veterinarian is frightening and traumatic for the cat, but we, the humans, who take that cat, know that there is a good reason. There may be, as is suggested by several abductees, that as traumatic as these abductions are, there may be in the long run some reason for why this is happening to humans globally. That in the long run we may learn might have something to do with our own survival.
+These two women reported to the Gannett News Service, which made the papers in USA Today and other stories that in their small town of Catlett, Virginia, these two women said that, and this was a quote: Sometimes a spaceship, and they described it as a saucer, touches down at the corner of the farm that they live on in a Virginia horse farm, 50 miles west of Washington D.C., the nation's capital. They said that sometimes, and I'm quoting from the Gannett News Service, the beings, and this is their quote, "materialize out of thin air." That has been one of the patterns in what we would call the UFO human abduction syndrome now for at least 30 years. People say that something that appears to be a being of some sort. We can see, out of the air in front of them. In other cases, people report seeing beings coming down a road, and in some cases, actually coming out of one of these discs. In this case, these women in Virginia, as we speak, during the fall of and winter of 1993, are saying that they are seeing what they call beings that don't resemble humans are materializing out of thin air. Then they describe what we all have heard from Budd and from David and from others on Area 2000 of being taken sometimes to something that is full of light, that they have been poked and prodded, and that they have had excisions taken from their skin, and they describe a trauma. But they are returned. They are returned to their horse farm in Virginia, and they discuss it from the point of view of humans who have had an experience that may be akin to a cat that we might take to a veterinarian. We do it because we want something to happen to perpetuate the life of that cat. And the experience of the veterinarian is frightening and traumatic for the cat, but we, the humans, who take that cat, know that there is a good reason. There may be, as is suggested by several abductees, that as traumatic as these abductions are, there may be in the long run some reason for why this is happening to humans globally. That in the long run we may learn might have something to do with our own survival.
 
 No proof, and this is still a huge unknown. But I think it is very significant for our Area 2000 listeners to realize that psychologists in Canada and maybe other universities are taking this syndrome extremely seriously. They're doing research and reporting on it, and newspapers, at least in the United States, are making the effort to go out and do research and contact people to say that they have had contact with something that they think is beyond at least the reality of the day-to-day Earth weight life that we live here, and if so, the big question is: we end 1993 and we begin 1994. And we are going to make a revolutionary change as a globe as government. We aren't alone in the universe.
 
@@ -553,7 +553,7 @@ Well, getting back to Dr. Levengood, I did a test myself on germination. He did 
 What happens to the seeds of the stalks that he puts into a microwave oven to try to produce a similar effect? Do you get a similar effect with the seeds?
 
 [01:08:04] Chad Deetken:  
-Don't believe he's done a germination test on them yet, although it's obvious that this would be the next step.
+I don't believe he's done a germination test on them yet, although it's obvious that this would be the next step.
 
 [01:08:10] Art Bell:  
 Well, that's a good question, isn't it?
@@ -738,7 +738,7 @@ All right. Well, we'll get further into that. It was kind of a side topic from w
 [01:20:55] Caller 1:  
 Yes, Mr. Deetken, I'm interested in whether in Project Argus, you had more fully explored the Star Wars technology, microwaves or lasers as possibly being a cause of the crop circles, and whether. Now you mentioned that the you determined that excess energy would have to be involved, which would have killed mice and hedgehogs.
 
-But I understand that there is a very finely focused, finely tuned technology involved with the Star Wars technology, which would be able, perhaps, by computerized programs, to create interweaving or multi layer multi layering. And I'm interested in what you you've explored this more deeply, and again, I find interested in what Mr. Bell's reaction is to the first question. And I open let you answer.
+But I understand that there is a very finely focused, finely tuned technology involved with the Star Wars technology, which would be able, perhaps, by computerized programs, to create interweaving or multi layer multi layering. And I'm interested in what you you've explored this more deeply, and again, I'm interested in what Mr. Bell's reaction is to the first question. And I'll hurry up and let you answer.
 
 [01:21:52] Art Bell:  
 All right, thank you. All right, well, that would divert us entirely from where we are to talk about the Bobby Ray Inman business. So let's just focus, Chad, if we can, on his question to you, and that is the Star Wars technology aspect. How hard did you look at that?
@@ -932,10 +932,10 @@ The one.
 Our caller, caller, what did you get?
 
 [01:33:41] Caller 4:  
-Well, the one sentence that we were able to depict was the serpent race returned.
+Well, the one sentence that we were able to depict was the serpent race returns.
 
 [01:33:47] Chad Deetken:  
-The serpent race returned.
+The serpent race returns.
 
 [01:33:48] Caller 4:  
 Yes.
@@ -1005,7 +1005,7 @@ Not really.
 All right. Well, let's hold it there. Thank you. Nevertheless, his comment about a schematic is of some interest. Maybe we're looking at it, Chad, in the wrong way. An electronic schematic. I've not seen the similarities, but who's to say that they're trying to give us a schematic of electronics that we understand?
 
 [01:37:25] Chad Deetken:  
-Well, that leads us to one of our biggest frustrations, or at least my biggest frustration. I, what I say quite often is, if these intelligences are so advanced, why can't they give us language that we can understand? If these indeed are communications or some form of language or schematics of something or rather, why not talk to us on our own level?
+Well, that leads us to one of our biggest frustrations, or at least my biggest frustration. I, what I say quite often is, if these intelligences are so advanced, why can't they give us language that we can understand? If these indeed are communications or some form of language or schematics of something or other, why not talk to us on our own level?
 
 We have put 12 years of research into this, and there's a lot of really good minds working at it, and we haven't been able to come up with anything of significance in the way of language or any kind of meaning like that. Why fool around? Why not just put it in English? Why not even Latin, German, whatever.
 

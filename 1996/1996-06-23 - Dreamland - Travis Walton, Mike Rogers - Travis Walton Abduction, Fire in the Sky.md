@@ -215,7 +215,7 @@ Sure.
 And the other guys, they didn't seem to be looking back. Right at first, I looked back at them, and I was getting looking at these blank faces on these guys. I don't know if they were scared because of the way I was driving, or you know, keeping their eyes glued to the road in front of them, or what.
 
 [00:11:57] Art Bell:  
-All right, in the in the movie Fire in the Sky. They showed a totally frantic drive, bumping up and down, crashing nearly into things, just really applying the pedal to the metal and trying to get the hell out of there as fast.
+All right, in the in the movie Fire in the Sky. They showed a totally frantic drive, bumping up and down, crashing nearly into things, just really applying the pedal to the metal and trying to get the hell out of there as fast as possible.
 
 [00:12:11] Mike Rogers:  
 Well, that is a very accurate scene of all the things that they did in the film to detract a little from the actual reality of what happened. That was something that was almost identical to what really did happen. That's the way it really was. I mean, we-I literally flew down that road, and it was-it was a rougher road than they showed in the film, and there was these humps in the road, and I kept hitting them and flying over them and crashing down on the, you know, on the other side, and and I mean, the UFO had scared the hell out of us. I'm sure this drive was scaring them too. Sure.
@@ -251,7 +251,7 @@ What kind of a boss were you? I mean, were you the absolute word of the group, t
 Well, I'm probably in between there.
 
 [00:15:13] Travis Walton:  
-Yeah, I'd say Mike was, you know, a leader where he needed to be, and and he let things go where it needed to be. You know, it wasn't a bossy boss,
+Yeah, I'd say Mike was, you know, a leader where he needed to be, and and he let things go where it needed to be. You know, he wasn't a bossy boss,
 
 [00:15:22] Mike Rogers:  
 But I was stern but but easygoing.
@@ -881,7 +881,7 @@ Right?
 And a point scale. You know, one was the computer, and one was the examiner. And to
 
 [01:03:39] Mike Rogers:  
-Put it more in perspective, there's actually a 200 point spread, especially on the computer analysis readout, it goes 100 points in the positive and 100 points in the negative, and all three of us passed these tests at 90-something plus 96 to.
+Put it more in perspective, there's actually a 200 point spread, especially on the computer analysis readout, it goes 100 points in the positive and 100 points in the negative, and all three of us passed these tests at 90-something plus, 96 to 90-something.
 
 [01:03:58] Travis Walton:  
 Mine was .964 and .961. Mike's was .99, and Allen's was .993. You know, these are up near the absolute theoretical maximums that you can have.

@@ -179,7 +179,7 @@ Well, thank you for being my webmaster all these years.
 Yes, it's turned out to be over 20. So you keep asking, but I think somewhere in the '94, '95.
 
 [00:12:04] Art Bell:  
-I really didn't want an- actually, I didn't want an answer, Keith.
+I really didn't want an answer. Actually, I didn't want an answer, Keith.
 
 [00:12:07] Keith Rowland:  
 Oh, okay, sorry.

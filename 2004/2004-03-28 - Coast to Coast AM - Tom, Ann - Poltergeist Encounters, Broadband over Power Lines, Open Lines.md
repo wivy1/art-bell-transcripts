@@ -119,10 +119,10 @@ Well, I know I've been getting increasingly kind of panicked emails from you, on
 Yeah, yeah, yeah, absolutely. You know, I started. What I, you know, very few people knew about this. We basically sat on it for two years, but as things got more and more bizarre and a little frightening, we figured we better tell a few more people here. You just never know what's going to happen. You know, the Amityville horror type. You know, thoughts start going through your mind, and so that's when I started CCing you and a couple other friends, family members.
 
 [00:08:45] Art Bell:  
-Well, how did something get written on paper? I mean, okay, what?
+Well, how did something get written on paper? I mean, how did you get it?
 
 [00:08:48] Tom:  
-Plain and simply, I had gone onto your website very recently, and I came across a company called ParanormalInvestigation dot com, and I clicked on that, and it was an interesting site, and I was able to email a gentleman at that organization by the name of Daniel and explain the whole thing to him.
+Okay, plain and simply, I had gone onto your website very recently, and I came across a company called ParanormalInvestigation dot com, and I clicked on that, and it was an interesting site, and I was able to email a gentleman at that organization by the name of Daniel and explain the whole thing to him.
 
 [00:09:09] Art Bell:  
 Good for you. Most people never think of doing something like that. There are organizations that investigate this kind of thing. You found one.
@@ -440,10 +440,10 @@ But still, I mean, you say, "Go ahead and stay up." "Nah, I'm going to bed."
 Boy, this really does sound like the classic, you know, how they define a poltergeist.
 
 [00:19:10] Ann:  
-Right. I mean, it's just really strange. And then, what's so funny is, is you know, he, you know, he's almost 21, and of course, he and his friend go in the room to go to bed, and my son has to go to the bathroom. Well, his friend says, "I'm not staying in this room." He gets up and goes to the bathroom with my
+Right. I mean, it's just really strange. And then, what's so funny is, is you know, he, you know, he's almost 21, and of course, he and his friend go in the room to go to bed, and my son has to go to the bathroom. Well, his friend says, "I'm not staying in this room." He gets up and goes to the bathroom with my son.
 
-[00:19:31] Art Bell:  
-There is nothing though beyond sort of a poltergeist-like activity. In other words, nothing really ominous yet has happened, has it?
+[00:19:30] Art Bell:  
+Really? There is nothing though beyond sort of a poltergeist-like activity. In other words, nothing really ominous yet has happened, has it?
 
 [00:19:42] Ann:  
 No, other than me getting where I couldn't get out of the bathroom.
@@ -839,10 +839,10 @@ That's an incredible story. So you were shot. It was near the heart. What? How d
 Well, I drove. I saw the sign, and I thought, well, hell, that's probably a pretty good place to go right now. And I drove down there, and I parked right in front of the double doors, and went crashing through. And just that was the last thing I remembered till I woke up.
 
 [00:56:56] Art Bell:  
-And so they successfully retrieved the bullet, you're alive. Telling the story.
+And so they successfully retrieved the bullet. You're alive, telling the story.
 
-[00:57:02] Caller 3 (Steve):  
-They said they would have done more damage if they'd have gone in and tried to get it out, but they were able to open me up and suture the.
+[00:57:01] Caller 3 (Steve):  
+No, they left the bullet in. They said it would have done more damage if they'd have gone in and tried to get it out, but they were able to open me up and suture the.
 
 [00:57:11] Art Bell:  
 Okay, what about the masked man that shot you? Did they catch anybody?
@@ -1181,10 +1181,10 @@ I know, but a person with six fingers.
 Oh, I see. Yes. Where's the sixth finger? Well, I guess the sixth finger would be. Well, let's see. Where would it best be? Well, it could be in between the thumb and the first finger. There, there's plenty of space in there. Or it could be off the side of the fifth pinky. You know, I mean, that's harder. No, I'd rather go for the area between the thumb and first finger. I mean, there's a natural area there. What do you think?
 
 [01:14:55] Caller 6:  
-Yeah, I guess I just wanted to comment on that. I just wanted to share that with your
+Yeah, I guess I just wanted to comment on that. I just wanted to share that with your audience.
 
 [01:15:00] Art Bell:  
-Wonder if we can genetically manipulate? We can do things like that. I mean, like even add another arm, another finger.
+Do you ever wonder if we can genetically manipulate? We can do things like that. I mean, like even add another arm, another finger.
 
 [01:15:07] Caller 6:  
 I was just curious about what, why are some people being born? I mean, is this a genetic?

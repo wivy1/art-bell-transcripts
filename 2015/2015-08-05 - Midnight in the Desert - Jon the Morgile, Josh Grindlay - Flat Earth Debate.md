@@ -668,7 +668,7 @@ That trumps the measurable fact that the Earth is flat and stationary. The prett
 Well, it doesn't trump anything, Jon. This is reality. This is the world we live in. It is the world that the Greeks understood 2,000 years ago. You're just
 
 [00:44:14] Jon the Morgile:  
-Well, they theorized it.
+Well, they theorized it 2,000 years ago.
 
 [00:44:15] Josh Grindlay:  
 No, no, no, Jon, they didn't. Do you know the experiment the Greeks did in a well between Syene and northern Egypt and what we would now call Cairo? But they measured the diameter of the Earth and proved it was round by simultaneously, amazing they could do this, measuring the depth of a sunbeam into a well on two different points on a meridian. So just think of it.

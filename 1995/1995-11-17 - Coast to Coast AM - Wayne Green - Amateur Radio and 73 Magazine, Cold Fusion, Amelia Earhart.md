@@ -745,7 +745,7 @@ Yes.
 [00:48:35] Wayne Green:  
 One of the problems is that there is no accepted reason for this to happen. They don't have a good theory to explain it. Therefore, it's impossible, and everybody's made a mistake. This year so far, there have been cold fusion conferences at MIT in Boston, at Bombay, in Monaco, in Sochi in Russia, in Tokyo, and there was a fusion conference at the University of Illinois last month.
 
-Now, they tapped out in Sarasota, Florida. Doctor Patterson, Doctor Jim Patterson, came up with a cold fusion cell, and he got a patent on it, much to the chagrin of the patent office, who had a rule saying we're not going to give any patents on cold fusion because it doesn't exist. But he got one anyway, and he demonstrated his cell at Monaco six months ago. And at that time, he was turning out six times more heat out than the energy required to run the cell. At the University of Illinois last month, he was turning out one hundred times more energy than it took to run the cell.
+Now, a chap down in Sarasota, Florida. Doctor Patterson, Doctor Jim Patterson, came up with a cold fusion cell, and he got a patent on it, much to the chagrin of the patent office, who had a rule saying we're not going to give any patents on cold fusion because it doesn't exist. But he got one anyway, and he demonstrated his cell at Monaco six months ago. And at that time, he was turning out six times more heat out than the energy required to run the cell. At the University of Illinois last month, he was turning out one hundred times more energy than it took to run the cell.
 
 [00:49:52] Art Bell:  
 Wow!
@@ -1570,10 +1570,10 @@ And generally, CB radios are readily convertible to ten meters, right Wayne?
 That's right.
 
 [01:34:45] Art Bell:  
-And they make great little ten meter. Oh sure,
+And they make great little ten-meter radio.
 
 [01:34:47] Wayne Green:  
-You you have a whole networks of thousands of hams up there doing just that.
+Oh sure. You you have a whole networks of thousands of hams up there doing just that.
 
 [01:34:52] Art Bell:  
 All right, so if a CB'er wants to get religion, he might even have the equipment he needs right now. We'll be back with Wayne Green in just a moment of 73 magazine.
@@ -1786,7 +1786,7 @@ Have both of those books. And another question I've got is, what do you think ab
 All right. Have you had any communication with God on any ham bands?
 
 [01:44:11] Wayne Green:  
-No, not directly. But if read any of the books, and there are many of them, about near death experiences, you'll find that most of the people who have near death experiences experience God, and they come back quite much more religious. But they come back not adhering to any of the commercial religions.
+No, not directly. But if you read any of the books, and there are many of them, about near death experiences, you'll find that most of the people who have near death experiences experience God, and they come back quite much more religious. But they come back not adhering to any of the commercial religions.
 
 [01:44:35] Art Bell:  
 There you are, west of the Rockies. You're on the air with Wayne Green. Hi. Do the wild thing at 702-727-1295. Well, I guess that was a comment. Wildcard line. You're on the air with with Wayne Green. Hello.

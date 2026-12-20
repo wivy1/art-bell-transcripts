@@ -329,7 +329,7 @@ Oh yes.
 And so I'm praying and praying and praying, and I ended up not having a heart attack, and so they released me from the hospital. Whatever they put in my system, and I go on about my business. And five days later, I start feeling sick and chest pains again. I go to the hospital. Now, mind you, I hadn't touched alcohol or anything.
 
 [00:39:10] Art Bell:  
-Very quickly, those hours about it.
+Very quickly, this hour's about up.
 
 [00:39:13] Caller 6:  
 Okay, my blood pressure was one eighty to one thirty, and I made it through again. Bottom line, that's the miracle of what I'm telling you. I believe that the Lord stepped in, even though I didn't feel any kind of a miracle situation. I didn't feel anything come through my body or nothing like that.
@@ -458,7 +458,7 @@ Oh, and as the very first time I have ever heard this, professor, I always had h
 It is, it is around us, and okay. The thing is that it's around us because we don't happen to live in one of those empty regions of the universe. Wherever, in fact, there's ordinary matter, there is dark matter as well. They interact via their gravity, which just means that they fall together. So we end up in the same place. And wherever there's ordinary matter, like Earth, for example, there is dark matter as well.
 
 [00:49:10] Art Bell:  
-Oh, okay. So is it fair to say that? And I think you just said it that mass, like planets and whatever other masses out there, attracts dark matter as the Earth attracts the Moon and holds it captive in the same way. So dark matter tends to associate itself with larger masses.
+Oh, okay. So is it fair to say that? And I think you just said it that mass, like planets and whatever other mass is out there, attracts dark matter as the Earth attracts the Moon and holds it captive in the same way. So dark matter tends to associate itself with larger masses.
 
 [00:49:32] Richard Massey:  
 That's exactly right. Yeah, I'd probably say the other way around that dark matter attracts normal matter just because there's more of it. But that's yeah, that's completely true. And in fact, it's very important for us because well, it's very important that it's that way around and that there's a lot of dark matter because this actually formed first into this sort of web of looks like scaffolding, if you like, of crisscrossing strings of dark matter. And this was vital for life to form because the dark matter formed first into this scaffolding, and then later on, when the ordinary matter sort of got its game together, that started falling into the dark matter scaffolding and growing up, started getting closer and closer together. So there was lots of ordinary matter in the same place. They started building galaxies and stars and planets inside this dark matter scaffolding.

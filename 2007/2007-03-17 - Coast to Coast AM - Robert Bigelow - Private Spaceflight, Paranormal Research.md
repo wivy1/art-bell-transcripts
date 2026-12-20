@@ -511,7 +511,7 @@ In one year, we're talking about here.
 One year.
 
 [00:58:40] Robert Bigelow:  
-In one year at the peak of that initiative, it was 5% of the budget at that point in time. Okay. Now, if you fast forward here to this point in time, that 5% would be $150 billion because you now have a $3 trillion budget. Okay. So the $150 billion. Well, NASA's new 2007-08 budget is the same as last year $16.2 billion.
+In one year at the peak of that initiative, it was 5% of the budget at that point in time. Okay. Now, if you fast forward here to this point in time, that 5% would be $150 billion because you now have a $3 trillion budget. Okay. So it would be $150 billion. Well, NASA's new 2007-08 budget is the same as last year $16.2 billion.
 
 [00:59:04] Art Bell:  
 Wow.

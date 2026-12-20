@@ -261,10 +261,10 @@ I've found that half the people in my American lecture audiences have never hear
 Anyway, 18 UFO documents from the NSA. We naturally filed a Freedom of Information request for those. They get back a page and a half letter saying we can't tell you anything under public law. We can't release any information about sources and methods of intelligence work. We don't want those. We just want the UFO stuff. We can't give you anything.
 
 [00:29:59] Art Bell:  
-All right, Mr. Friedman, we're on that subject, the Justice Department apparently has just successfully sealed the records away from public view and away from the Freedom of Information Act with regard to Waco. If they can do that with regard to Waco, it seems to me on a secret basis they can put anything they want away, and I just refuse to believe that this Freedom of Information Act accomplishes anything serious.
+All right, Mr. Friedman, while we're on that subject, the Justice Department apparently has just successfully sealed the records away from public view and away from the Freedom of Information Act with regard to Waco. If they can do that with regard to Waco, it seems to me on a secret basis they can put anything they want away, and I just refuse to believe that this Freedom of Information Act accomplishes anything serious.
 
 [00:30:26] Stanton Friedman:  
-Gives you access to peripheral material. There's a list of exclusions that is a page-long list for each of the agencies, certainly the CIA and the FBI, because I have those lists, which include National Security and Privacy Act and all kinds of other things. Freedom of Information is not the magic key, but it does give you some stuff that proves there's a cover-up. That was the point of my story, which I haven't finished yet.
+It gives you access to peripheral material. There's a list of exclusions that is a page-long list for each of the agencies, certainly the CIA and the FBI, because I have those lists, which include National Security and Privacy Act and all kinds of other things. Freedom of Information is not the magic key, but it does give you some stuff that proves there's a cover-up. That was the point of my story, which I haven't finished yet.
 
 Namely, we then go after the 18 NSA UFO documents. They refuse to release them. We appeal. They deny. We go to court. Judge says do a search. This is first federal judge Gerhard Gesell, was later Oliver North's judge.
 
@@ -576,11 +576,11 @@ Okay, let's recognize that the Air Force Project Blue Book was an unwitting and 
 
 He repeated that two paragraphs later. He said, "If we close Blue Book, the public won't have a place to report UFO sightings. But as previously noted, reports which could affect national security are may will continue to be made in accordance with established procedures."
 
-So the documents. When you get those two documents, you find that Blue Book wasn't even on the distribution list for them. So the Air Force good data on UFOs never was part of the Blue Book scene, and never was made public.
+Those two documents. When you get those two documents, you find that Blue Book wasn't even on the distribution list for them. So the Air Force good data on UFOs never was part of the Blue Book scene, and never was made public.
 
 And people again tend to forget that we have a huge organization, the Air Defense Command, that's gone through various names, but North American Air Defense Command, Aerospace Defense Command. Anyway, all their data about uncorrelated targets is born classified. They don't put out weekly reports on those. They don't say how many times they scrambled jets. That data's always been classified.
 
-So the reason we don't hear about what the government is doing is because what they're doing about flying saucers is classified. And some of it, well, in a Canadian document that was top secret at the time it was written, been declassified I think by mistake, 1950. They said flying saucers most classified subject in the United States, even more so than the H-bomb. So there's an enormous difference between public reports of things in the sky or landings or whatever, and the reports that could affect national security. For example, flights down the runway at a SAC base where nuclear weapons are stored. I would say they could affect national security.
+So the reason we don't hear about what the government is doing is because what they're doing about flying saucers is classified. And some of it, well, in a Canadian document that was top secret at the time it was written, been declassified I think by mistake, 1950. They said flying saucers are the most classified subject in the United States, even more so than the H-bomb. So there's an enormous difference between public reports of things in the sky or landings or whatever, and the reports that could affect national security. For example, flights down the runway at a SAC base where nuclear weapons are stored. I would say they could affect national security.
 
 [01:03:57] Art Bell:  
 You bet. What, Mr. Friedman, does your government in Canada do?
@@ -755,7 +755,7 @@ My question is, where are Bob's records concerning that security clearance? Beca
 Let me ask something.
 
 [01:17:40] George Knapp:  
-Well, let me go on for just a second concerning his high school records. You called this high school, and I thought it was very interesting the comments that they gave to you because if they gave them to you, they were clearly violating all kinds of privacy statutes. I called them after you did. They categorically denied giving you or anyone else the information that you have claimed got from them, and if they did, they broke the law. I've asked Bob to go ahead and request his high school record.
+Well, let me go on for just a second concerning his high school records. You called his high school, and I thought it was very interesting the comments that they gave to you because if they gave them to you, they were clearly violating all kinds of privacy statutes. I called them after you did. They categorically denied giving you or anyone else the information that you have claimed got from them, and if they did, they broke the law. I've asked Bob to go ahead and request his high school record.
 
 [01:18:08] Stanton Friedman:  
 Good.
@@ -902,7 +902,7 @@ Yes, Mr. Friedman claims that the MJ-12 documents are authentic, but you know ar
 [01:28:30] Stanton Friedman:  
 Hardly, hardly. I have responded to those articles. Anybody who sends for a free list of materials of one of the documents on there is a 108-page report. As a matter of fact, I even collected $1,000 from the man who wrote the two articles in the Skeptical Inquirer about MJ-12 for proving him wrong about the type on one of the Majestic 12 documents.
 
-For our readers' information, in 1984 December, a man received a roll of film on which were two sets of eight negatives each of a top-secret MAJIC, M-J-I-C, not G, Eyes Only document, a briefing for President-elect Eisenhower. Quite a dated 18 November 1952. So it was a president elect that was before he was inaugurated, after he was elected, which claims that the government established in 1947, President Truman established a group called Operation Majestic 12 to deal with the crashed flying saucers and recovered near Roswell, New Mexico, and it lists the members of the group. And it's a whole long, involved story, which is this.
+For our readers' information, in 1984 December, a man received a roll of film on which were two sets of eight negatives each of a top-secret MAJIC, M-J-I-C, not G, Eyes Only document, a briefing for President-elect Eisenhower. Quite a dated 18 November 1952. So he was a president-elect. That was before he was inaugurated, after he was elected, which claims that the government established in 1947, President Truman established a group called Operation Majestic 12 to deal with the crashed flying saucers and recovered near Roswell, New Mexico, and it lists the members of the group. And it's a whole long, involved story, which is this.
 
 [01:29:45] Caller 5:  
 So you claim that the alleged memorandum from President Truman to Secretary of Defense Forrestal of September 1947 was not typed on a typewriter model that didn't exist in 1947.

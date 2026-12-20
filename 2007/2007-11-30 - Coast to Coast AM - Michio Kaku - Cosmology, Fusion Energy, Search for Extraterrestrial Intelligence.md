@@ -449,7 +449,7 @@ The projections given by you know the United Nations and other organizations sho
 They were conservative.
 
 [00:48:23] Michio Kaku:  
-One was conservative. Every single one missed the mark by failing to predict the actual change in temperature, the actual slow breakup of the Arctic, and huge chunks of the Antarctic breaking off. You realize that the North Pole is going to be completely free of ice in summertime in the coming decades, and I was just speaking in Switzerland last year, and in the Alps are melting. There was almost no snow. It was a disaster for the ski season, and now the economies are being disrupted because, of course, tourism is a huge business in the Alps. But we may just have to get used to it. You know, droughts, melting of glaciers, recession of the glaciers, and you know, the spreading of disease north. All these dire predictions are coming to pass much faster than anyone expected.
+One was conservative. Every single one missed the mark by failing to predict the actual change in temperature, the actual slow breakup of the Arctic, and huge chunks of the Antarctic breaking off. You realize that the North Pole is going to be completely free of ice in summertime in the coming decades, and I was just speaking in Switzerland last year, and in the Alps, the Alps were melting. There was almost no snow. It was a disaster for the ski season, and now the economies are being disrupted because, of course, tourism is a huge business in the Alps. But we may just have to get used to it. You know, droughts, melting of glaciers, recession of the glaciers, and you know, the spreading of disease north. All these dire predictions are coming to pass much faster than anyone expected.
 
 [00:49:21] Art Bell:  
 Professor, come back to too little, too late. Is it?
@@ -878,7 +878,7 @@ The odds are going to be even better next year when Kepler goes up in orbit. Kep
 And searching for signals, right?
 
 [01:34:28] Michio Kaku:  
-Right. So in other words, we're entering the golden age of SETI. Before it was, you know, a bunch of amateurs, you know, pattering around in their basement. We're entering the golden age, where a) we have the Allen Telescope Array going online, b) Kepler goes up in orbit, we'll know precisely where these Earth-like planets are. We'll look for evidence of liquid water on these planets and amino acids and oxygen. We'll focus the SETI project on precisely these Earth-like twins in outer space, and we could very well hit the jackpot.
+Right. So in other words, we're entering the golden age of SETI. Before it was, you know, a bunch of amateurs, you know, puttering around in their basement. We're entering the golden age, where a) we have the Allen Telescope Array going online, b) Kepler goes up in orbit, we'll know precisely where these Earth-like planets are. We'll look for evidence of liquid water on these planets and amino acids and oxygen. We'll focus the SETI project on precisely these Earth-like twins in outer space, and we could very well hit the jackpot.
 
 [01:35:04] Art Bell:  
 Well, again, I'm going to come right back to this question: What are the odds of detecting relatively incidental transmissions?
@@ -1004,7 +1004,7 @@ Well, you never know if they come if they want to come visit us if they know whe
 Oh, excellent.
 
 [01:44:49] Michio Kaku:  
-You know, chances are they are carnivorous. You know, predators are smarter than prey. You know, foxes are smarter than rabbits. Rabbits are not too smart. All they have to do is know how to run. But predators-tigers, lions, cats, foxes-are all smarter than prey. And chances are, intelligent life in outer space is sent from predators, just like us. Our eyes are to the front, right?
+You know, chances are they are carnivorous. You know, predators are smarter than prey. You know, foxes are smarter than rabbits. Rabbits are not too smart. All they have to do is know how to run. But predators-tigers, lions, cats, foxes-are all smarter than prey. And chances are, intelligent life in outer space descend from predators, just like us. Our eyes are to the front, right?
 
 [01:45:13] Art Bell:  
 Really? You don't imagine that a race of beings millions of years ahead of us would have evolved into peaceful, benevolent, technology-sharing folk?

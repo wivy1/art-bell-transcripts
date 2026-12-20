@@ -856,7 +856,7 @@ Well, even if he was able to see total failure, he still wouldn't admit it.
 Probably goes into a chat room and solicits opinions before making a decision. All right, sir, I appreciate your call. Thank you very much. I think that was indeed a government worker. He sounded just like a government worker, didn't he? DIA. Boy, I bet he could tell some stories. He thinks I can. Wildcard line, you're on the air.
 
 [01:12:23] Caller 8 (Larry):  
-Hello, this is Larry in Fort Lauderdale. How you doing?
+Hello, Art. This is Larry in Fort Lauderdale. How are you doing?
 
 [01:12:25] Art Bell:  
 Okay, Larry.
@@ -922,7 +922,7 @@ Well, that that's scary. If they're waiting to see something that they don't alr
 Huh. Well, they're going to get some really good offers.
 
 [01:16:40] Caller 8 (Larry):  
-Well, well, I hope I'm going to be. I'll tell you that night. I want to listen to your show because, for one thing, you have touch with basically the whole world calling in, and I think that the news will be more real time coming from you and. Oh, it it
+Well, well, I hope I'm going to be. I'll tell you that night. I want to listen to your show because, for one thing, you have touched basically the whole world calling in, and I think that the news will be more real time coming from you and. Oh, it it
 
 [01:16:53] Art Bell:  
 Will, and we're coming on here at seven o'clock Pacific. I'm going to do an eight hour radio.
@@ -952,7 +952,7 @@ My father is, well, you are probably aware that McDonnell Douglas was bought by 
 Propulsion
 
 [01:18:07] Caller 9:  
-They buried, well, they shelved a project that they had been working on out there. That project was it was about a five year project, and they shelved that project due to the fact that they couldn't get it to work. And Boeing decided that McDonnell Douglas had been spending too much money.
+They buried, well, they shelved a project that they had been working on out there. That project was it was about a five year project, and they shelved that project due to the fact that they couldn't get it to work. And Boeing decided that McDonnell Douglas had been spending too much money on it.
 
 [01:18:28] Art Bell:  
 What was the project?
@@ -1540,10 +1540,10 @@ Well, sure. Yeah. Embedded. Now, I understand the the idea because there are emb
 Yes, switching systems. Power company things.
 
 [01:52:58] George Carlin:  
-Now, now the power companies have obviously done what they can about those non-embedded portions of the program. That
+Now, now the power companies have obviously done what they can about those non-embedded portions of the program.
 
 [01:53:05] Art Bell:  
-Was correct. Yeah, sure.
+That's correct. Yeah, sure.
 
 [01:53:06] George Carlin:  
 But you're saying that they're not telling us that there's a lot of stuff they just have to cross their fingers on.
@@ -1678,7 +1678,7 @@ Yes, that's right.
 And that that that planet will come back, and you have to wonder what those who created with us would. I mean, look at California for example. Now this may be a little lighthearted, but when I was young, it was the coolest thing to go to California, and I did. I got up and I left and I went to California, and it was great. Today, when I go to California, I am appalled. I am absolutely appalled. I mean, what has happened to that golden state, that once great place to go to? It is regulated to death, taxed to death. It's a disaster. It's a social disaster. I mean, you can go and spend a little time in a lot of cities in California, and you can count the muzzle flashes. You know.
 
 [02:00:45] George Carlin:  
-Yes, and it's just ugly. It's ugly to the eye, from the air, from the ground. There are too many humans to begin with everywhere. There are certainly too many of them packed into the population centers of California. I live in Southern California. The one thing I can say that I have good about my existence there is I live in Venice, down on those little canals, and I hear the ducks every night or in the middle of the morning. And at least I'm close to the ocean, and I'm a little bit away from the sound of traffic, and it's like a small oasis, but I agree with you, and and I think it's true of most everywhere. Too many people, too much acquisition of goods, too many people hunting money and position and possessions. Everyone wants a salad shooter. Everyone wants a pair of sneakers with lights in them. Everyone wants a a shirt with the number of some foolish basketball player on the back of it. And we've been bought off. We've been bought off with all these gadgets and toys. But two things I think that happened to this species that are irreversible and that destroyed us are the belief in a man in the sky. That's the sky god, as Gore Vidal calls him. The belief in the sky god who who keeps a scorecard on us, and has a burning pit of hell for some of us, and the other is the pursuit of goods, commerce, rampant consumerism. The next HBO show I do is called The Great American Cattle Drive. But the American cattle are not being prepared for market in order to be sold. They're there for buying. They're there to do the buying. Get them to the mall. Get these suckers to the mall. Put them on the internet. Get them buying from e-commerce. Get them in the mall. It's just it's just repulsive and disgusting. And it's one of the reasons I quit this species. It's one of the reasons I backed off and said, wait a minute, that's you over there, folks. This is me over here. I'll go my way, and if it costs me fine. I'll pay whatever price it is.
+Yes, and it's just ugly. It's ugly to the eye, from the air, from the ground. There are too many humans to begin with everywhere. There are certainly too many of them packed into the population centers of California. I live in Southern California. The one thing I can say that I have good about my existence there is I live in Venice, down on those little canals, and I hear the ducks every night or in the middle of the morning. And at least I'm close to the ocean, and I'm a little bit away from the sound of traffic, and it's like a small oasis, but I agree with you, and and I think it's true of most everywhere. Too many people, too much acquisition of goods, too many people hunting money and position and possessions. Everyone wants a salad shooter. Everyone wants a pair of sneakers with lights in them. Everyone wants a a shirt with the number of some foolish basketball player on the back of it. And we've been bought off. We've been bought off with all these gadgets and toys. But two things I think that happened to this species that are irreversible and that destroyed us are the belief in a man in the sky. That's the sky god, as Gore Vidal calls him. The belief in the sky god who who keeps a scorecard on us, and has a burning pit of hell for some of us, and the other is the pursuit of goods, commerce, rampant consumerism. The next HBO show I do is called The Great American Cattle Drive. But the American cattle are not being prepared for market in order to be sold. They're there for buying. They're there to do the buying. Get them to the mall. Get these suckers to the mall. Put them on the internet. Get them buying from e-commerce. Get them in the mall. It's just it's just repulsive and disgusting. And it's one of the reasons I quit this species. It's one of the reasons I backed off and said, wait a minute, that's you over there, folks. This is me over here. I'll go my way, and if it costs me something, fine. I'll pay whatever price it is.
 
 [02:02:49] Art Bell:  
 Well, you're rich. I mean, you could quit now and never work another day in your life, right?
@@ -1696,7 +1696,7 @@ Well, I spent 20 years with the IRS trying to recover from a bad old tax bill th
 Millions and millions, huh?
 
 [02:03:24] George Carlin:  
-But they were they were sufficient that with penalties and interest, I had a lien on my house for 20 years until I sold it about about six months ago, and and paid them off, and that's finally over. So I have I earn well. See, I've always had good earning power. I've been blessed with the ability, with the energy. I had a few heart attacks along the way, but that's the only thing. I've had energy and creativity, and I've grown in my art so that I can earn well, and I can continue to earn now, and I can save a little and keep a little this money now. But I'm not sitting on a big pile somewhere.
+But they were they were sufficient that with penalties and interest, I had a lien on my house for 20 years until I sold it about about six months ago, and and paid them off, and that's finally over. So I have I earn well. See, I've always had good earning power. I've been blessed with the ability, with the energy. I had a few heart attacks along the way, but that's the only thing. I've had energy and creativity, and I've grown in my art so that I can earn well, and I can continue to earn now, and I can save a little and keep a little of this money now. But I'm not sitting on a big pile somewhere.
 
 [02:03:58] Art Bell:  
 So you're telling me you really couldn't quit right now?
@@ -1762,7 +1762,7 @@ Well, okay, fine. Now that I agree to, I agree with. Let me let me point somethi
 All right.
 
 [02:11:13] George Carlin:  
-I have often confronted. Well, originally I confronted it for myself, but I've been confronted with the idea of you know when does one sell out? When have you sold out? Yeah. And I have a problem with people who try to make that a black or white issue. To me, the idea of compromise or adjustment is is on a scale. It's on a continuum. The most the purest person in the world would have to live in the woods and eat bark and make his own clothing to be truly pure. I mean, even Ted Kaczynski, who hated technology, used a typewriter to type his manifesto. Absolutely. And he rode buses, the interstate bus system, to go to a post office to mail the United States government to mail his bombs, which were also a form of crude technology. And certainly, no one would say, "Well, Ted's a sellout." So these things exist on a scale, a sliding scale, and and each person must decide how much of an adjustment or compromise, if you will, they are going to make in order to do the thing that's important to them, in order to to to continue to be the person they they want to be. And I have to sell tickets. I have to sell CDs. I have to be in the commercial world. I talked about my IRS problem not only because I earned big, so I'm not pure. I don't, you know, I don't, I don't say that that's my scene. My scene is that I try to to keep as much of my of my values intact as I can and still exist in this world and not be some sort of a martyr when everyone else is running around taking care of their selves.
+I have often confronted. Well, originally I confronted it for myself, but I've been confronted with the idea of you know when does one sell out? When have you sold out? Yeah. And I have a problem with people who try to make that a black or white issue. To me, the idea of compromise or adjustment is is on a scale. It's on a continuum. The most the purest person in the world would have to live in the woods and eat bark and make his own clothing to be truly pure. I mean, even Ted Kaczynski, who hated technology, used a typewriter to type his manifesto. Absolutely. And he rode buses, the interstate bus system, to go to a post office to mail the United States government to mail his bombs, which were also a form of crude technology. And certainly, no one would say, "Well, Ted's a sellout." So these things exist on a scale, a sliding scale, and and each person must decide how much of an adjustment or compromise, if you will, they are going to make in order to do the thing that's important to them, in order to to to continue to be the person they they want to be. And I have to sell tickets. I have to sell CDs. I have to be in the commercial world. I talked about my IRS problem. That's only because I earned big, so I'm not pure. I don't, you know, I don't, I don't say that that's my scene. My scene is that I try to to keep as much of my of my values intact as I can and still exist in this world and not be some sort of a martyr when everyone else is running around taking care of their selves.
 
 [02:12:58] Art Bell:  
 Did you read? Did you ever read Kaczynski's manifesto?
@@ -1786,7 +1786,7 @@ Yeah.
 So you can imagine how I feel about you.
 
 [02:13:43] George Carlin:  
-Oh wow, yeah, it's very very true. I mean, this culture has degraded all of us to some degree or another, and all you can try to do is to cling to some little portions of yourselves, and I mean self with almost like with a capital S that are important and that define you, and let the rest just fly. That's why I take pleasure in the disasters and in the troubles. And let me say something about this about the millennium thing, the the Y two K, and what you spoke so so directly to before. I think it's kind of wonderful that the arrogance of this species is what will bring it down. If it goes as badly as you say, and if it really sends us back several decades or centuries or whatever to some level of barbarism, I think it's kind of interesting and ironic and poetic and literary that the fact that we have this admiration for triple zero, for round numbers and for a false calculation to start with. Never mind that we're a year off because people are so ignorant that they think the millennium begins with the two and not not ends with the zero.
+Oh wow, yeah, it's very very true. I mean, this culture has degraded all of us to some degree or another, and all you can try to do is to cling to some little portions of yourself, and I mean self with almost like with a capital S that are important and that define you, and let the rest just fly. That's why I take pleasure in the disasters and in the troubles. And let me say something about this about the millennium thing, the Y2K, and what you spoke so so directly to before. I think it's kind of wonderful that the arrogance of this species is what will bring it down. If it goes as badly as you say, and if it really sends us back several decades or centuries or whatever to some level of barbarism, I think it's kind of interesting and ironic and poetic and literary that the fact that we have this admiration for triple zero, for round numbers and for a false calculation to start with. Never mind that we're a year off because people are so ignorant that they think the millennium begins with the two and not not ends with the zero.
 
 [02:15:00] Unknown Speaker 1:  
 Right.
@@ -1801,7 +1801,7 @@ And even though it's wrong,
 Hubris.
 
 [02:16:28] Art Bell:  
-Yeah, that would be something. And and I think we're fully capable of it.
+Hubris. Yeah, that would be something. And and I think we're fully capable of it.
 
 [02:16:34] George Carlin:  
 Oh
@@ -1894,7 +1894,7 @@ Well, that sounds as if as if he doesn't get much joy from the process that he's
 Yes.
 
 [02:22:29] George Carlin:  
-I get to have, even though I was a kind of a lonesome kid, and I love my lonership, and I love being alone in the world, and Sally and I love being a little small unit separated from the rest. But you know something? When I go into an airport or a restaurant or a hotel lobby, I have people who say nice things to me, who say, "I saw you in 1971. I saw you in 1965. Oh, my sister used to. She loved you. She's she passed away last year, and she just had your book next to her." All of these strange stories about how you touched people's lives, and I think of as an extended family, for whom I don't have to buy Christmas gifts. They like me. I like them one at the time as I meet them. But but it's a wonderful gift to have, and and and it's part of that paradox. Like I say, the the cynic is really a disappointed idealist. Well, the loner is longing to belong to something. Somewhere in him there's the need to belong and be accepted. At least in my case, and I get a little of that. I get a lot of it.
+I get to have, even though I was a kind of a lonesome kid, and I love my lonership, and I love being alone in the world, and Sally and I love being a little small unit separated from the rest. But you know something? When I go into an airport or a restaurant or a hotel lobby, I have people who say nice things to me, who say, "I saw you in 1971. I saw you in 1965. Oh, my sister used to. She loved you. She's she passed away last year, and she just had your book next to her." All of these strange stories about how you touched people's lives, and I think of it as an extended family, for whom I don't have to buy Christmas gifts. They like me. I like them one at the time as I meet them. But but it's a wonderful gift to have, and and and it's part of that paradox. Like I say, the the cynic is really a disappointed idealist. Well, the loner is longing to belong to something. Somewhere in him there's the need to belong and be accepted. At least in my case, and I get a little of that. I get a lot of it.
 
 [02:23:30] Art Bell:  
 But kind of afraid too at the same time, right?
@@ -1996,7 +1996,7 @@ And not many comedians have a box set. I'm happy to say. This is all six albums 
 Sure.
 
 [02:29:41] George Carlin:  
-Got to have a free extra added complimentary bonus gift album for no cost to you. this is 70 minutes of things no one has ever heard of mine. So it's like a new album within the box set.
+Got to have a free extra added complimentary bonus gift album for no cost to you. This is 70 minutes of things no one has ever heard of mine. So it's like a new album within the box set.
 
 [02:29:52] Unknown Speaker 3:  
 Oh
@@ -2215,7 +2215,7 @@ You mean the combination of punctuated equilibrium and natural selection is not 
 Well, yeah. The idea of the the process of it being accidental.
 
 [02:37:53] George Carlin:  
-Oh. Well, no, sir. Obviously, I haven't read it, and I admit to being poorly read. I'm usually wasting my time writing rather than reading. But will have a tape of this show, and I will have a reference. I can write it down at another time and look for it. I do enjoy that sort of reading.
+Oh. Well, no, sir. Obviously, I haven't read it, and I admit to being poorly read. I'm usually wasting my time writing rather than reading. But I will have a tape of this show, and I will have a reference. I can write it down at another time and look for it. I do enjoy that sort of reading.
 
 [02:38:11] Art Bell:  
 Well, he just wanted to sort of infect you with the possibility that it's not all random, that there really is the God that you talk about that isn't there.
@@ -2824,10 +2824,10 @@ Well, there's more truth to that than I'd like to think about.
 Uh huh. What agency can you tell us? Were you part of?
 
 [03:18:17] Caller 16:  
-Oh yes, I was recruited by NSA. Why was at Fort Bragg in 1967?
+Oh yes, I was recruited by NSA while I was at Fort Bragg in 1967.
 
 [03:18:26] Art Bell:  
-Okay. And I'm curious. When NSA comes to you, what attributes do they look for in somebody when they come to recruit you? You were at Fort Bragg, so you're in the military, obviously. Well,
+Okay. And I'm curious. When NSA comes to you, what attributes do they look for in somebody when they come to recruit you? You were at Fort Bragg, so you were in the military, obviously. Well,
 
 [03:18:39] Caller 16:  
 Actually, I didn't know exactly why they approached me. I later found out it was because of my uncle who had recommended me. He was a 30-year Marine who was also NSA.
@@ -3012,7 +3012,7 @@ I know
 It's
 
 [03:26:07] Caller 17:  
-Great. Yep, it's something else, and and you know this is one of the things I like about the you know the Solar Max, you know when everything is really going up and everything like that. I have a guess a question. I don't know how you can get in touch with this guy, but I guess if I write you and send you this guy's letter, maybe you could get in touch with him. Send you an address. All right. His name is Allan Weiner. He's with WBCQ of the Planet.
+Great. Yep, it's something else, and and you know this is one of the things I like about the you know the Solar Max, you know when everything is really going up and everything like that. I have a guest suggestion. I don't know how you can get in touch with this guy, but I guess if I write you and send you this guy's letter, maybe you could get in touch with him. Send you an address. All right. His name is Allan Weiner. He's with WBCQ of the Planet.
 
 [03:26:36] Art Bell:  
 Really?
@@ -3045,7 +3045,7 @@ It really is. You're correct. I agree with
 You. I've listened to it actually since I say I've been listening to shortwave since 1972. I think I missed WNYW, your former commercial shortwave station out in New York. I missed them by about a year or two, I think. Yeah, and they were around. They were the old. I think they were the old WRUL, which was out of Boston, Mass, and then they moved it to New York.
 
 [03:28:05] Art Bell:  
-Well, we have contemplated now for years, thank you, putting the show on shortwave, but we just haven't done it. And you know why? Because of what I just talked about. Because we don't want to get mixed up with a lot of what's on there now. That's not to say we will not eventually go on some shortwave station, but there's so much of radical radio that we just don't want to get mixed up in it. So we've had some opportunities and haven't done it. Then, of course, there's been sort of a race of technology that has overtaken shortwave. With satellite delivery, you can you can talk to people all over the world without any fading and the rest of that because so much has changed. Eventually, radio will come to you. Let me bitch about something while I've got the chance. You know these various television services like the Dish Service or DirecTV, I've got both of them here, and they're wonderful, but they've got like a hundred music channels. I mean, you can hear Italian polka channel music 24 hours a day. And so my question is, since talk radio is the number one format in the world, how are these satellite services servicing their customers by not put putting talk having at least one channel, one channel for talk radio? I think it's an abomination. It's ridiculous. Why aren't we on these direct satellite services? Talk radio should be all over it. At least one channel. So if you next time you send in your build a dish or direct or RCA whoever you deal with, raise hell with them. Tell them how come you don't have talk radio on there? What the hell's the matter with you people? Who needs all of that music? I mean, the music is nice. It's fine, but there is this other medium. In fact, the all-consuming talk radio medium, number one right now, and you guys don't even have it. What the hell's the matter with you? Raise hell with them. Lester the Rockies, you're on the air.
+Well, we have contemplated now for years, thank you, putting the show on shortwave, but we just haven't done it. And you know why? Because of what I just talked about. Because we don't want to get mixed up with a lot of what's on there now. That's not to say we will not eventually go on some shortwave station, but there's so much of radical radio that we just don't want to get mixed up in it. So we've had some opportunities and haven't done it. Then, of course, there's been sort of a race of technology that has overtaken shortwave. With satellite delivery, you can you can talk to people all over the world without any fading and the rest of that because so much has changed. Eventually, radio will come to you. Let me bitch about something while I've got the chance. You know these various television services like the Dish Service or DirecTV, I've got both of them here, and they're wonderful, but they've got like a hundred music channels. I mean, you can hear Italian polka channel music 24 hours a day. And so my question is, since talk radio is the number one format in the world, how are these satellite services servicing their customers by not put putting talk having at least one channel, one channel for talk radio? I think it's an abomination. It's ridiculous. Why aren't we on these direct satellite services? Talk radio should be all over it. At least one channel. So if you next time you send in your build a dish or direct or RCA whoever you deal with, raise hell with them. Tell them how come you don't have talk radio on there? What the hell's the matter with you people? Who needs all of that music? I mean, the music is nice. It's fine, but there is this other medium. In fact, the all-consuming talk radio medium, number one right now, and you guys don't even have it. What the hell's the matter with you? Raise hell with them. West of the Rockies, you're on the air.
 
 [03:30:29] Caller 18:  
 Hi Art. You know the the the song you were asking about, mother and child reunion.

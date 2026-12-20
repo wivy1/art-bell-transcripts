@@ -1283,7 +1283,7 @@ Well, it's not just voodoo, Art. You know, I'm going to tell you something. In e
 Right.
 
 [01:39:36] Evelyn Paglini:  
-But it's the other percentage you got to worry about. The other practitioner, like me, that's what you got to worry about.
+But it's the other percentage you got to worry about. The other 40%. And with a practitioner like me, that's what you got to worry about.
 
 [01:39:42] Art Bell:  
 There's no question about that. In other words, I could think you're phony as a two-dollar.
@@ -2053,10 +2053,10 @@ Well,
 Like the home, or is it also on the outside of the home?
 
 [02:20:25] Caller 5 (Tammy):  
-We'll see. My home is very active. Like I see the fairies. I get like I'll come home. I'm a waitress, and I come home from work at night when the apartment's dark, and I can see the little white light bouncing around the apartment because it scares you.
+We'll see. My home is very active. Like I see the fairies. I get like I'll come home. I'm a waitress, and I come home from work at night when the apartment's dark, and I can see the little white light bouncing around the apartment because it scares me.
 
 [02:20:37] Evelyn Paglini:  
-Have any negativity there also?
+Do you have any negativity there also?
 
 [02:20:39] Caller 5 (Tammy):  
 No, see, my my home is very positive. But
@@ -2573,9 +2573,9 @@ I do.
 And you had people who called in who had been abused and had given birth.
 
 [02:45:28] Art Bell:  
-I know. I know. I remember. It seems beyond the pale, beyond all reason, Evelyn. It very difficult to wrap your mind around that kind of horror.
+I know. I know. I remember. It seems beyond the pale, beyond all reason, Evelyn. It's very difficult to wrap your mind around that kind of horror.
 
-But then you hear from these people, and I don't know what else you're going to believe. They they backed it up all the way, so yes. Let's take see if we can take one more. First time caller line, hello. You're on the air with Dr. Evelyn Paglini.
+But then you hear from these people, and I don't know what else you're going to believe. They backed it up all the way, so yes. Let's see if we can take one more. First time caller line, hello. You're on the air with Dr. Evelyn Paglini.
 
 [02:45:56] Caller 12:  
 Yeah, I was just wondering if you could do a love spell on someone you've never met before.

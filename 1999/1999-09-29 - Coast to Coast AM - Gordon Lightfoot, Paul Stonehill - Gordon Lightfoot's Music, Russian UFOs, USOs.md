@@ -266,7 +266,7 @@ Oh, no kidding!
 No kidding! No kidding!" So I want to know a little bit about this song. Now, sundown, you better not come creeping around. What does that mean, please?
 
 [00:22:57] Gordon Lightfoot:  
-You know, I lived through a time when infidelity was a prowel in my life, and it was just there, and it was just that period of time. The marriage had ended, and I was on my own, and I was finding out what it was like to see how the shoe fits on the other foot, and finding out that it could be reciprocal, the part of the woman,
+You know, I lived through a time when infidelity was a prowel in my life, and it was just there, and it was just that period of time. The marriage had ended, and I was on my own, and I was finding out what it was like to see how the shoe fits on the other foot, and finding out that it could be reciprocal on the part of the woman,
 
 [00:23:34] Art Bell:  
 Yeah, well, ah, she looked like a queen in a sailor's dream,
@@ -293,7 +293,7 @@ Well, you were like mixing it up with In Sundown with the rest of it, and so it'
 Oh yeah.
 
 [00:25:04] Art Bell:  
-Oh, then I get.
+Oh, then I get it.
 
 [00:25:04] Gordon Lightfoot:  
 I was living on a farm as well at the time, and every night there was a glorious sunset to the west of the farm. That entered into the picture too,
@@ -580,10 +580,10 @@ Thank you.
 Glad to have you on the program.
 
 [00:44:09] Paul Stonehill:  
-Glad to.
+I'm glad to.
 
 [00:44:10] Art Bell:  
-So I read, you know, I read about you here, and you came out the Soviet Union, immigrating from the Soviet Union then, wasn't so easy, was it?
+So I read, you know, I read about you here, and you came out of the Soviet Union, immigrating from the Soviet Union then, wasn't so easy, was it?
 
 [00:44:23] Paul Stonehill:  
 No, it was quite difficult actually.
@@ -640,7 +640,7 @@ I agree. Unfortunately, I think Russia is falling is. Lost all control over it, 
 When I got to go, a couple of years ago, I was in Moscow, and I got to actually eat lunch in the Kremlin, inside the Kremlin, and I really observed a bunch of wild things about Russia. It seems like the mafia there, the you know the gangsters, are assuming control of your country, of Russia, that is, and I also felt, even though supposedly everything today is so open and so different, that we were watched every single minute we were there.
 
 [00:48:16] Paul Stonehill:  
-I think that under Yeltsin is surrounded by more police agents and bodyguards and so-called Praetorian guard than Brezhnev, let's say, would ever be. The security apparatus has grown tremendously. He has his own private army, so to say, entire troopers in Moscow, who will protect him from any uprising that there can be. Much more severe than during the Soviet times.
+I think that under Yeltsin is surrounded by more police agents and bodyguards and so-called Praetorian guard than Brezhnev, let's say, would ever be. The security apparatus has grown tremendously. He has his own private army, so to say, and paratroopers in Moscow, who will protect him from any uprising that there can be. Much more severe than during the Soviet times.
 
 [00:48:48] Art Bell:  
 Really?
@@ -724,7 +724,7 @@ I would expect that there will be a military dictatorship over Russia, supported
 In other words, bring back the iron fist.
 
 [00:52:32] Paul Stonehill:  
-Absolutely, bring back the control. And of course, to make it easy, there will be threats to the west, and it makes easy because people don't have to work to improve themselves. All they can look forward to is getting things out from the west. Look, it's happening today. Even Ukraine, actually my native land, even Ukraine today gets things out from the west just by simply threatening to turn back the Chernobyl, you know, power station. And it's working out. Russia is doing the same with nuclear weapons. I'm sure they, behind the scenes, they can tell our government. Look, if we don't get this and that IMF loans, we may as well start selling nuclear weapons to such and such state.
+Absolutely, bring back the control. And of course, to make it easy, there will be threats to the west, and it makes it easy because people don't have to work to improve themselves. All they can look forward to is getting things out from the west. Look, it's happening today. Even Ukraine, actually my native land, even Ukraine today gets things out from the west just by simply threatening to turn back the Chernobyl, you know, power station. And it's working out. Russia is doing the same with nuclear weapons. I'm sure they, behind the scenes, they can tell our government. Look, if we don't get this and that IMF loans, we may as well start selling nuclear weapons to such and such state.
 
 [00:53:25] Art Bell:  
 So we're being blackmailed.
@@ -736,7 +736,7 @@ Absolutely. It's my humble opinion, but I think that's what's happening.
 I share your humble opinion because without nuclear weapons, Russia right now would be just down in the basket with other third world nations, wouldn't it?
 
 [00:53:46] Paul Stonehill:  
-Absolutely. But given victory in the Chechen war, Russian military will want to show the world that it's a still a you know a force to with, and so much money is being spent today on the military that they will want war and they will need more victories.
+Absolutely. But given victory in the Chechen war, Russian military will want to show the world that it's a still a you know a force to reckon with, and so much money is being spent today on the military that they will want war and they will need more victories.
 
 [00:54:08] Art Bell:  
 Well, if they're spending so much on the military, how come they're not paying their military members? I mean, they're complaining, they're taking second jobs, they're virtually on welfare and in the black market so they can survive day to day. How do you maintain a military that way?
@@ -1428,7 +1428,7 @@ And you know, this thing about the NASA and the security, I'm beginning to wonde
 Yes.
 
 [02:08:47] Caller 4 (Dave):  
-Wouldn't you try to put it out in kind of a coded way by giving really stupid explanations? And my question, the point is, having come from the Soviet Union, they may be a little more familiar with passive resistance to direct governmental authority. And Paul, if you were going to resist something where you knew you spoke out directly, you could be bodily harmed. Would it seem reasonable to put out explanations through management that might slide through, or some other kind of passive resistance things? And do you know of any other incidents, either in the U.S. or Russia, where really silly explanations come out from very intelligent people that would kind of like make claims that would make you very skeptical of what you just heard?
+Wouldn't you try to put it out in kind of a coded way by giving really stupid explanations? And my question to Paul is, having come from the Soviet Union, they may be a little more familiar with passive resistance to direct governmental authority. And Paul, if you were going to resist something where you knew you spoke out directly, you could be bodily harmed. Would it seem reasonable to put out explanations through management that might slide through, or some other kind of passive resistance things? And do you know of any other incidents, either in the U.S. or Russia, where really silly explanations come out from very intelligent people that would kind of like make claims that would make you very skeptical of what you just heard?
 
 [02:09:30] Paul Stonehill:  
 Excellent. Actually, it's a very good idea. I think it's quite possible there may be people who are fed up and need to find a way to express themselves, and maybe that's the way. I maybe there are other ways. I once met here, a former U.S. top gun flyer, and I hope he's still alive. He had flown a lot of aircraft during the 1950s. He doesn't believe in God and devil and UFOs, but he did tell me that in back in 1955, I think, he was called to chase something that was speeding through the sky at incredible speed. And he said, "Not us, not the Russians. We did not have such technology." And he chased it over two states. Couldn't catch up.
@@ -1455,7 +1455,7 @@ Absolutely. And Salyut 6. The space station was cursed or blessed with so many s
 Yes.
 
 [02:13:12] Paul Stonehill:  
-You can't get it. Others, the two, I know some Hollywood producers are always out for such things. High contacts in Russia were afraid even to talk about it.
+You can't get it. Others did too. I know some Hollywood producers are always out for such things. My contacts in Russia were afraid even to talk about it.
 
 [02:13:21] Art Bell:  
 We have also some unusual footage from our shuttle flights, as you must know, STS-48, STS-80, and now some even newer stuff that is just absolutely amazing. Have you seen any of the shuttle footage?
@@ -1620,7 +1620,7 @@ Ah, ah. All right, Paul, you alluded to something on Mars. What about the moon? 
 I have, I think, about two chapters that deal with the moon. The Soviets had been quite interested in lunar research. Soviet astronomers had seen unusual things and were not hesitant to report such, even in the newspaper, on the surface of the moon. And I think Chinese researchers know quite a lot about Soviet and American research. And what is it that the Americans know?
 
 [02:21:46] Art Bell:  
-Well, yes, very interesting area for us to discuss a little bit about Paul. Thirty years ago, we went to the moon, and we have not yet been back with man since. And a lot of us wonder about that. And there are a lot of you mentioned Mars and the fact that somebody or something might not want us there, and it may well be that something or somebody doesn't want us in space. Period. And maybe would allow us low Earth orbit, which is where we are, but not much beyond. And a lot of us suspect that's why the man space program has not gone beyond.
+Well, yes, very interesting area for us to discuss a little bit about Paul. Thirty years ago, we went to the moon, and we have not yet been back with man since. And a lot of us wonder about that. And there are a lot of you mentioned Mars and the fact that somebody or something might not want us there, and it may well be that something or somebody doesn't want us in space. Period. And maybe would allow us low Earth orbit, which is where we are, but not much beyond. And a lot of us suspect that's why the manned space program has not gone beyond.
 
 [02:22:29] Paul Stonehill:  
 I think so. Even the Soviet attempts to create a so-called super fighting biological machine and send it to the moon have failed. Again, I have quite a lot about it, even about the KGB's attempts to use the Lunokhod to have somebody come along on the Lunokhod. The point is, they had been very much interested in lunar research, but I found, in my opinion, they had not done it together with the Americans, unlike their Martian expeditions. And the Phobos expedition to Mars was definitely a not Soviet expedition in itself. It was a joint operation, and JPL knew minute by minute what had been happening. Much of the equipment of the failed Phobos probes was created in the West, France, Finland, a few other states. It was a very very curious expedition, mounted by many states, and it was one of the tasks of the expedition was to test a new laser on the surface of the moonlet, and I guess whoever is up, you know, next to Mars or on Mars did not like it.
@@ -1662,7 +1662,7 @@ Why would they be in touch with me, a Ukrainian immigrant?
 Well, yeah, I understand. But I was wondering if you had any idea if those files contained any information about ufology or?
 
 [02:25:44] Paul Stonehill:  
-I doubt it. I, from what I had seen of what Mr. Mitrokhin did, they did not. But they contained enough information to get out Soviet agents and traitors. And I hope, by the way, I really hope that we get all of it. We get all of the information from the files because a few people in the United States may feel hit under their feet, and they should, because they were traitors to their own government. And I know that some people in California, from what I had read, should be named, no matter how high a position they hold in a certain political party. I mean, I've for years I've lived in the United States, and I had to fight when I went to college, when I went to you know to receive my education. I had to fight to so-called you know Soviet sympathizers, actually not so-called. And when I would tell them that the Soviet Union is bloody you know prison of nations and a communist concentration camp, they would tell me, No, you are not being honest about it. Huh. Why? And some of these bastards, I know. You know, then they grow up and you know become big shots in several industries, and I remembered them quite well at Cal State Northridge, I attended and a few other places, and they would laugh at me and they were quite uncomfortable with me and people like.
+I doubt it. I, from what I had seen of what Mr. Mitrokhin did, they did not. But they contained enough information to get out Soviet agents and traitors. And I hope, by the way, I really hope that we get all of it. We get all of the information from the files because a few people in the United States may feel heat under their feet, and they should, because they were traitors to their own government. And I know that some people in California, from what I had read, should be named, no matter how high a position they hold in a certain political party. I mean, I've for years I've lived in the United States, and I had to fight when I went to college, when I went to you know to receive my education. I had to fight to so-called you know Soviet sympathizers, actually not so-called. And when I would tell them that the Soviet Union is bloody you know prison of nations and a communist concentration camp, they would tell me, No, you are not being honest about it. Huh. Why? And some of these bastards, I know. You know, then they grow up and you know become big shots in several industries, and I remembered them quite well at Cal State Northridge, I attended and a few other places, and they would laugh at me and they were quite uncomfortable with me and people like.
 
 [02:27:17] Art Bell:  
 I'm sure they were because you were telling them you were telling them a truth that they didn't did not want to hear.
@@ -1755,7 +1755,7 @@ All right, I've got a couple of things I really want to get on the air here. One
 
 Then I've got another article here. The looks like front page, Seattle Post-Intelligencer, and it's entitled "Nuclear Blob Grows at Hanford." That's right, nuclear blob grows at Hanford. So, in a moment, we will get to that report. How would you like to look and feel ten years younger in ten weeks? We already did that. Let's get to the report now.
 
-A giant radioactive-they call it souffle, S-O-U-F-F-L-E, souffle-is rising toward the top of a million-gallon tank of nuclear waste buried near Richland, Washington. Great. Whipped up by unexpectedly an unexpected action, I guess, by a pump that was supposed to instead dissipate pockets of hydrogen gas, the waste has smothered one tube for vapor sampling, threatens other instruments could eventually they say overflow, according to officials of the Department of Energy, and the contractor in charge of that tank. Now that would be a Lockheed Martin Hanford Corporation. They are rushing to pump some of the waste into another tank, possibly within a month. In May, workers stopped the growth at least temporarily by lancing the crust with high-pressure water jets, but the hole they made is beginning to close. This is a fairly worrisome stuff, from my point of view. Very worrisome stuff. A giant bubble. In other words, they put in a pump to ensure this kind of thing wouldn't happen, and instead of relieving it actually caused it. So they've got a blob, a nuclear blob, growing at a million gallon tank in at Hanford. You wonder why I have storeable food report advertisements and such here. First time caller line, you're on the air. Hello.
+A giant radioactive-they call it souffle, S-O-U-F-F-L-E, souffle-is rising toward the top of a million-gallon tank of nuclear waste buried near Richland, Washington. Great. Whipped up by unexpectedly an unexpected action, I guess, by a pump that was supposed to instead dissipate pockets of hydrogen gas, the waste has smothered one tube for vapor sampling, threatens other instruments could eventually they say overflow, according to officials of the Department of Energy, and the contractor in charge of that tank. Now that would be a Lockheed Martin Hanford Corporation. They are rushing to pump some of the waste into another tank, possibly within a month. In May, workers stopped the growth at least temporarily by lancing the crust with high-pressure water jets, but the hole they made is beginning to close. This is a fairly worrisome stuff, from my point of view. Very worrisome stuff. A giant bubble. In other words, they put in a pump to ensure this kind of thing wouldn't happen, and instead of relieving it, it actually caused it. So they've got a blob, a nuclear blob, growing at a million gallon tank in at Hanford. You wonder why I have storeable food report advertisements and such here. First time caller line, you're on the air. Hello.
 
 [02:41:52] Caller 9 (Dave):  
 Yes, this is Dave from Orange Cove, California.
@@ -1839,7 +1839,7 @@ Nuclear souffle.
 Yeah, I just had some yesterday.
 
 [02:44:43] Art Bell:  
-Does it worry you a little? But I mean, to talk about a blob growing in a million gallon tank of nuclear waste is really something to think about if you're up in that area.
+Does it worry you a little bit? I mean, to talk about a blob growing in a million gallon tank of nuclear waste is really something to think about if you're up in that area.
 
 [02:44:55] Caller 11:  
 Highly irregular, I'd say.
@@ -1857,7 +1857,7 @@ Oh yes, I recall.
 And it didn't happen.
 
 [02:45:20] Art Bell:  
-Has not manifested. But on the other hand, he's hit a lot of them here recently.
+It has not manifested. But on the other hand, he's hit a lot of them here recently.
 
 [02:45:25] Caller 11:  
 Yeah, I just think it's important when you know he makes a prediction like that and it goes by and nothing happens. I think you ought to, you know, especially when he's on, you ought to take him to task on it and point it out because I remember that show and when he was making that prediction, you spent a lot of time, you know, talking about it and saying, "Oh, this is going to be, this is frightening," you know, make the get the kids out of the room and all that, and you know, you ought to devote at least some time, you know, when he's wrong, to you know, to talking about that. That well, here's one that he missed. You know,
@@ -2153,7 +2153,7 @@ That's all there was to it.
 And even after they'd rewritten the code, they still died.
 
 [03:01:54] Art Bell:  
-Still died, huh? Well, somebody doesn't have what piece of code where it ought to be, but it's still. Thank you very much. It's possible to get a GPS unit that works. It's not the satellites that went out. It's the units themselves. They were not. They couldn't do it, and they just they did die. All of the units prior to certain manufacture date died. Simple as that. East of the Rockies, you're on the air. Hi.
+Still died, huh? Well, somebody doesn't have a piece of code where it ought to be, but it's still possible. Thank you very much. It's possible to get a GPS unit that works. It's not the satellites that went out. It's the units themselves. They were not. They couldn't do it, and they just they did die. All of the units prior to certain manufacture date died. Simple as that. East of the Rockies, you're on the air. Hi.
 
 [03:02:23] Caller 17:  
 Hi there. Is this Art Bell?

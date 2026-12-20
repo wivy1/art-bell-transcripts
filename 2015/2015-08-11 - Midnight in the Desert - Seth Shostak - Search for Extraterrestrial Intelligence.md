@@ -38,7 +38,7 @@ Well, that's true. You'd have to sort of switch your job description to studying
 Mm-hmm.
 
 [00:07:41] Seth Shostak:  
-You'd have to do that.
+I think you'd have to do that.
 
 [00:07:42] Art Bell:  
 How long has it been since we talked?
@@ -1460,10 +1460,10 @@ We'll go back to the protocols. I'm sorry, it was you know England, so I answere
 Okay, okay. I don't know that they changed direction. I haven't seen that, so I can't speak to that. I really can't. Oh, the videos I saw they were just slowly drifting, which is what you expect because they don't you know unless you give them a big push somehow they're just going to slowly lift off. They're you know in free fall just like everything else at the in orbit there.
 
 [01:39:43] Art Bell:  
-Okay, so if I were to show you a similar thing with objects that actually change direction in the trajectory, would that make you go-?
+Okay, so if I were to show you a similar thing with objects that actually change direction in the trajectory, would that make you go "hmm"?
 
 [01:39:55] Seth Shostak:  
-I would definitely go-
+I would definitely go "hmm."
 
 [01:39:57] Art Bell:  
 Okay, good, good, good, good. All right, look forward to it. I'll get it to you. All right. So back to protocols. Signal comes. Then what?
