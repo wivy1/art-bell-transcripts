@@ -647,7 +647,13 @@ All right. Well, you tell them this radio program is not like that. In other wor
 Well, next week I'm going to be talking to the Hopi elders.
 
 [00:47:36] Art Bell:  
-Well, look, do it then if you want. I'll get to you and- Here's what I'd like to do. I think.
+Well, look, do it then.
+
+[00:47:37] Robert Ghost Wolf:  
+If you want, I'll get to you and...
+
+[00:47:39] Art Bell:  
+Here's what I'd like to do, I think.
 
 [00:47:40] Robert Ghost Wolf:  
 Okay.

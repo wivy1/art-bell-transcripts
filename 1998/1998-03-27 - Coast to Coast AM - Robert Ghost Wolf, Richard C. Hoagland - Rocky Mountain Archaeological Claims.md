@@ -1213,7 +1213,13 @@ All right, because of the really important nature of what's being discussed this
 Sure.
 
 [02:11:58] Art Bell:  
-All right. I'm doing that just so the audience, the larger audience that has not yet, if they listen, if they listen, that's exactly right. So let's give it a try. First time caller line, you're on the air with Robert Ghost Wolf. Hi.
+All right. I'm doing that just so the audience, the larger audience that has not yet...
+
+[02:12:02] Robert Ghost Wolf:  
+If they listen.
+
+[02:12:03] Art Bell:  
+If they listen. That's exactly right. So let's give it a try. First time caller line, you're on the air with Robert Ghost Wolf. Hi.
 
 [02:12:10] Caller 7 (Rick):  
 Hey, how's it going?

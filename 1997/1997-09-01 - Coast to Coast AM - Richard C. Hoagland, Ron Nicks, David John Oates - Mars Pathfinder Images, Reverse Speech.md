@@ -1727,7 +1727,13 @@ That's from the July 31 conference. That was the first ones I placed, and now we
 Forwards. Our assessment done from the stereo images that were available in this image set indicate that there are safe areas on either side of this pedal for the rover to drive.
 
 [02:26:52] David John Oates:  
-Now this reversal here occurs when he's talking about the im the images, and it says simply they're Actually. I mean, oh my, oh my, they're faking it. They're faking it. I mean, it's clear as day. I mean, who was it who said that? I don't actually know.
+Now this reversal here occurs when he's talking about the im the images, and it says simply they're Actually. I mean, oh my, oh my, they're faking it. They're faking it. I mean, it's clear as day. I mean...
+
+[02:27:09] Art Bell:  
+Who was it who said that?
+
+[02:27:11] David John Oates:  
+I don't actually know.
 
 [02:27:12] Richard C. Hoagland:  
 Well, that is the Mars Rover Project Manager. Right. We will have a telephone book, a list of dramatis personae.
