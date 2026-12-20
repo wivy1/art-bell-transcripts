@@ -1507,13 +1507,13 @@ Or yeah. And that's the main thing. Just that, and okay. There, my furnace just 
 Ha!
 
 [01:45:33] Caller 28 (Susan):  
-What are you doing? What, Kent?
+What are you doing? What, Kent? Kent.
 
 [01:45:39] Art Bell:  
-Kent. Well, I heard that.
+Well, I heard that.
 
 [01:45:40] Caller 28 (Susan):  
-Kent, what? What? Speak one more time. Come on. Can't. What are you doing? What? What? So now he's just purring.
+Kent, what? What? Speak one more time. Come on. Kent. What are you doing? What? What? So now he's just purring.
 
 [01:45:53] Art Bell:  
 That's all right. I heard it once.

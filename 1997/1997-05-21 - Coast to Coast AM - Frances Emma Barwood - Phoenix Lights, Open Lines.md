@@ -1948,175 +1948,175 @@ Let her go and be done with it.
 [02:13:45] Art Bell:  
 Yeah. Yeah, I appreciate the call, sir. Thank you. Let her go and be done with it. In other words, let her have an honorable discharge and let her go, and maybe she can work for one of the airlines or something like that. These things, and this is what the Air Force is going to look at, and the other services are going to continue to manifest themselves as long as we have a great mixture of men and women in the armed services, because people are people, civilian life or military, and maybe even a little more so with military, particularly with pilots. Pilots are a different breed, altogether a different breed. Remember the brouhaha in Las Vegas? I mean, these guys have enough adrenaline and male hormones pumping in their bodies to sink a ship, and I would expect, to some degree, the same is true of women who are in that kind of a career field. Pilots, they're a different breed. So I don't know. I don't have any absolute pronouncements on this case. If there wasn't more to it than just adultery, and there does appear to be more to it now, if, for example, she has told a series of lies to the investigators, then there's a there's a problem that goes beyond adultery. First-time caller line, you're on the air. Hi. Hi. Hello.
 
-[02:15:27] Caller 19:  
+[02:15:27] Caller 18:  
 Hello, Art.
 
 [02:15:28] Art Bell:  
 That's me.
 
-[02:15:29] Caller 19:  
+[02:15:29] Caller 18:  
 Yes, I just want to say something about the heroin chic thing.
 
 [02:15:33] Art Bell:  
 Yes.
 
-[02:15:33] Caller 19:  
+[02:15:33] Caller 18:  
 Okay, what the deal is with that?
 
 [02:15:36] Art Bell:  
 The heroin chicks.
 
-[02:15:38] Caller 19:  
+[02:15:38] Caller 18:  
 Yeah, the heroin
 
 [02:15:39] Art Bell:  
 chicks.
 
-[02:15:40] Caller 19:  
+[02:15:40] Caller 18:  
 Well, it's guys too.
 
 [02:15:42] Art Bell:  
 Yeah, I know.
 
-[02:15:43] Caller 19:  
+[02:15:43] Caller 18:  
 The photographers would take the models and dress them up in the clothing, and they would make them up, you know, with smudges under their eyes and that mussed up hair, set them on the floor, lean them against the wall, so they look like they're stoned out.
 
 [02:15:59] Art Bell:  
 Does that strike you as an attractive way to sell a product?
 
-[02:16:04] Caller 19:  
+[02:16:04] Caller 18:  
 No,
 
 [02:16:05] Art Bell:  
 doesn't me either. How many people do you think are attracted by the vision you just described? You know, sort of the stoned out junkie laying on the floor and whatever.
 
-[02:16:17] Caller 19:  
+[02:16:17] Caller 18:  
 Well, the thing is, young people, I think, are. I know when I was young.
 
 [02:16:22] Art Bell:  
 I find I find that unimaginable. I mean,
 
-[02:16:25] Caller 19:  
+[02:16:25] Caller 18:  
 but it's the problem is that's what that's what it is, man. And it led me down a bad road because I thought that kind of stuff was cool, and man, I became an addict because I thought that kind of stuff was cool. And I have dealt with that for years because I thought that kind of thing was
 
 [02:16:48] Art Bell:  
 cool,
 
-[02:16:49] Caller 19:  
+[02:16:49] Caller 18:  
 but
 
 [02:16:50] Art Bell:  
 How, how old are you now?
 
-[02:16:52] Caller 19:  
+[02:16:52] Caller 18:  
 I'm forty-one.
 
 [02:16:53] Art Bell:  
 Forty-one.
 
-[02:16:54] Caller 19:  
+[02:16:54] Caller 18:  
 Mm-hmm.
 
 [02:16:54] Art Bell:  
 Um, yeah, but you're old enough that when you were younger, it wasn't cool. I mean, heroin, my God. When I was a child, a little older than you are, when I was a child, heroin, was about the worst thing anybody could imagine. Being a heroin addict—
 
-[02:17:13] Caller 19:  
+[02:17:13] Caller 18:  
 Yeah.
 
 [02:17:13] Art Bell:  
 It was, it was the bottom of the line all the way around.
 
-[02:17:16] Caller 19:  
+[02:17:16] Caller 18:  
 Yeah.
 
 [02:17:16] Art Bell:  
 nothing chic about it. So I'm sorry that occurred to you, but I just and I guess maybe maybe I'm showing my age. I don't know. I can't imagine that that sells. How does somebody with tracks up their arm, emaciated, sitting down in a corner, droopy eyes, at the edge of death, literally, depending on the next dosage level, how does that appeal in terms of selling clothing? I, I, I just I don't buy it. Wild card line, you're on the air. Hi.
 
-[02:18:07] Caller 20 (Ellen):  
+[02:18:07] Caller 19 (Ellen):  
 Hi. I'm calling from Birmingham. My name is Ellen.
 
 [02:18:10] Art Bell:  
 Hi, Ellen.
 
-[02:18:12] Caller 20 (Ellen):  
+[02:18:12] Caller 19 (Ellen):  
 And I was going to tell you I was watching headline news earlier today.
 
 [02:18:16] Art Bell:  
 Right.
 
-[02:18:16] Caller 20 (Ellen):  
+[02:18:16] Caller 19 (Ellen):  
 Actually, earlier tonight, and they showed a clip on the Arizona sightings, and it was a short clip. But they said that the government said it was a weather balloon.
 
 [02:18:27] Art Bell:  
 So,
 
-[02:18:28] Caller 20 (Ellen):  
+[02:18:28] Caller 19 (Ellen):  
 right?
 
 [02:18:29] Art Bell:  
 No, no, no, no. This is you've got them mixed up. There is another incident that began in or near Albuquerque, and the balloon has been seen widely. That's in the last day or two. The incident that the city councilwoman was talking about was in March.
 
-[02:18:49] Caller 20 (Ellen):  
+[02:18:49] Caller 19 (Ellen):  
 Okay, because I clued in late. So
 
 [02:18:51] Art Bell:  
 yeah, yeah.
 
-[02:18:52] Caller 20 (Ellen):  
+[02:18:52] Caller 19 (Ellen):  
 Okay, but I was going to say they were just they warned people because on they said it would be occurring again this weekend. So
 
 [02:18:59] Art Bell:  
 Exactly right.
 
-[02:19:00] Caller 20 (Ellen):  
+[02:19:00] Caller 19 (Ellen):  
 Keep people from being alarmed.
 
 [02:19:00] Art Bell:  
 Exactly right. There, there is a weather balloon. Thank you. Which could be a cover story for we're going to fly this sucker again. You know, and I know that sounds a little paranoid, but when you get a completely insufficient explanation for one story, I think that basically government officials should not be surprised when the American public does not believe them with regard to story number two or number ten. To eventually doubt after being lied to many times, or dismissed, or worse yet, made mockery of when you ask legitimate questions, causes a person to eventually appear that way, a little paranoid. East of the Rockies, you're on the air. Good morning.
 
-[02:19:52] Caller 21 (Mike):  
+[02:19:52] Caller 20 (Mike):  
 Good morning.
 
 [02:19:53] Art Bell:  
 Yes, sir. Where are you?
 
-[02:19:54] Caller 21 (Mike):  
+[02:19:54] Caller 20 (Mike):  
 This is Mike from Minneapolis.
 
 [02:19:56] Art Bell:  
 Hi, hi, Mike.
 
-[02:19:56] Caller 21 (Mike):  
+[02:19:56] Caller 20 (Mike):  
 I wanted to. This is a topic that I listened to the guy from Australia a couple days ago, Mr. Deyo.
 
 [02:20:02] Art Bell:  
 Stan Deyo, yes.
 
-[02:20:04] Caller 21 (Mike):  
+[02:20:04] Caller 20 (Mike):  
 And I was just noticing that, and within one month, the province of Hong Kong will be turned over to the communist Chinese.
 
 [02:20:11] Art Bell:  
 In July.
 
-[02:20:12] Caller 21 (Mike):  
+[02:20:12] Caller 20 (Mike):  
 Yeah. Now, the last time a British colony was turned over to the Chinese was was Shanghai.
 
 [02:20:18] Art Bell:  
 Yes.
 
-[02:20:19] Caller 21 (Mike):  
+[02:20:19] Caller 20 (Mike):  
 In 1949, which they completely liquidated. Now, with the Japanese banks and the British banks' investments in Hong Kong.
 
 [02:20:30] Art Bell:  
 Yes.
 
-[02:20:30] Caller 21 (Mike):  
+[02:20:30] Caller 20 (Mike):  
 Should Hong Kong become liquidated at this point in time, as fragile as the world economy is, we'd lose maybe twenty trillion dollars in value.
 
 [02:20:41] Art Bell:  
 Well, we would be hurt. The Japanese might be hurt. The world economy, to some degree, might be hurt. The Chinese economy would be decimated. So I think what they're going to do is probably bring it on very slowly. Trying to keep the economic end of it viable, because frankly, sir, they need the money.
 
-[02:21:03] Caller 21 (Mike):  
+[02:21:03] Caller 20 (Mike):  
 If you look at what Chinese or the Chinese government have done in the past, they might be looking at that port as more of a military port rather than as a commerce port.
 
 [02:21:11] Art Bell:  
@@ -2125,133 +2125,133 @@ Well, it is certainly true, but it's not the only port the Chinese have. Thank y
 [02:22:15] Art Bell:  
 certainly is, and I want to be very careful that the public is not fooled. There is a CNN story now running about an identified flying object. In other words, it is a balloon, folks, or at least that's what they're saying. Released from Albuquerque, seen widely in the Albuquerque area now. I think in the Arizona area as well. What we covered earlier with the council lady from Phoenix has nothing to do with that balloon. This was an occurrence in March, totally separate. Do not confuse the issues, the incidents. Back to the lines we go. East of the Rockies, you're on the air. Good morning.
 
-[02:22:59] Caller 23:  
+[02:22:59] Caller 21 (Carl):  
 Good morning, sir. How are you today?
 
 [02:23:01] Art Bell:  
 Quite well, thank you.
 
-[02:23:02] Caller 23:  
+[02:23:02] Caller 21 (Carl):  
 Well, I'm glad to talk to you. I don't I didn't hear anybody mention that I gave you the winner on that last horse race there.
 
 [02:23:09] Art Bell:  
 Oh, that's you. Oh, you sure did.
 
-[02:23:11] Caller 23:  
+[02:23:11] Caller 21 (Carl):  
 That's me. Matter of fact, I picked the exacta.
 
 [02:23:16] Art Bell:  
 You know, I'm beginning to get a lot of email messages about you.
 
-[02:23:20] Caller 23:  
+[02:23:20] Caller 21 (Carl):  
 Oh yeah, what are they saying?
 
 [02:23:22] Art Bell:  
 They say a lot of things about you, sir. Some people think that you're a psychic. Some people think that that you've got an inside track. Some people think that we should employ you.
 
-[02:23:41] Caller 23:  
+[02:23:41] Caller 21 (Carl):  
 Well, hey, I'm not cheap. You got—you got deep pockets. Did you, did you bet that C-note like you said you were gonna?
 
 [02:23:51] Art Bell:  
 No.
 
-[02:23:51] Caller 23:  
+[02:23:51] Caller 21 (Carl):  
 Nope.
 
 [02:23:52] Art Bell:  
 Nope.
 
-[02:23:53] Caller 23:  
+[02:23:53] Caller 21 (Carl):  
 Didn't think so. Well, that's right. I'm getting WebTV thanks to Silver Charm.
 
 [02:23:58] Art Bell:  
 Are you now?
 
-[02:24:00] Caller 23:  
+[02:24:00] Caller 21 (Carl):  
 Yes, I—like I said, I picked the—
 
 [02:24:01] Art Bell:  
 Let me tell you a little secret. We are soon going to be advertising WebTV.
 
-[02:24:06] Caller 23:  
+[02:24:06] Caller 21 (Carl):  
 All right. Maybe I'll wait and get it through you guys.
 
 [02:24:09] Art Bell:  
 Well, why don't you wait and hear the deal? Because it's going to be a good one.
 
-[02:24:12] Caller 23:  
+[02:24:12] Caller 21 (Carl):  
 Okay. Also, I wanted to bring up the fact. I think you might have got a little gun shy last week with that Rosenthal guy, because you were planning last week to have another telephone call to the aliens.
 
 [02:24:27] Art Bell:  
 If you. Oh no no no! I'm not gun shy at all. Hell no.
 
-[02:24:31] Caller 23:  
+[02:24:31] Caller 21 (Carl):  
 Well, you didn't do it. You said you were going to do it. No,
 
 [02:24:32] Art Bell:  
 I know. I said that, and I. I said I put it off, and it has nothing to do with Rosenthal. I could give a damn less about Rosenthal. I'll do what I want when I want. Rosenthal had nothing to do with it. However, the need to take up airtime on the Rosenthal matter loaded me up with you'll recall Richard C. Hoagland and a lot of other things that were going on. So I just didn't get around to it, but I will.
 
-[02:24:58] Caller 23:  
+[02:24:58] Caller 21 (Carl):  
 Well, let me give you the Belmont, then.
 
 [02:25:01] Art Bell:  
 You're going to give us the Belmont. And
 
-[02:25:02] Caller 23:  
+[02:25:02] Caller 21 (Carl):  
 you're going to bet on this one now, right?
 
 [02:25:03] Art Bell:  
 What kind of odds are we talking about here?
 
-[02:25:05] Caller 23:  
+[02:25:05] Caller 21 (Carl):  
 I don't know, but you're going to take you're going to take Silver Charm again.
 
 [02:25:08] Art Bell:  
 You're going to win in the Belmont.
 
-[02:25:10] Caller 23:  
+[02:25:10] Caller 21 (Carl):  
 Did you see that race?
 
 [02:25:11] Art Bell:  
 Ah, no, I didn't.
 
-[02:25:12] Caller 23:  
+[02:25:12] Caller 21 (Carl):  
 Oh, that that horse has got a heart of gold.
 
 [02:25:15] Art Bell:  
 Really?
 
-[02:25:15] Caller 23:  
+[02:25:15] Caller 21 (Carl):  
 He's got. He does not like to lose.
 
 [02:25:17] Art Bell:  
 Ah, when is the Belmont?
 
-[02:25:19] Caller 23:  
+[02:25:19] Caller 21 (Carl):  
 I think it's next Saturday.
 
 [02:25:20] Art Bell:  
 Next Saturday, Silver Charm, huh? By now, the odds are pretty pretty slim, I imagine.
 
-[02:25:26] Caller 23:  
+[02:25:26] Caller 21 (Carl):  
 Well, right, but like I like I did last time, I picked the first three horses and I got them right in order, and I won.
 
 [02:25:31] Art Bell:  
 Yeah, I know.
 
-[02:25:32] Caller 23:  
+[02:25:32] Caller 21 (Carl):  
 Well, it was like a twenty-dollar bet, you know.
 
 [02:25:34] Art Bell:  
 I know. We are all starting to wonder about you, sir.
 
-[02:25:37] Caller 23:  
+[02:25:37] Caller 21 (Carl):  
 Well, you should be wondering about me.
 
 [02:25:40] Art Bell:  
 I am, I am.
 
-[02:25:40] Caller 23:  
+[02:25:40] Caller 21 (Carl):  
 I am listening to you every night, and I know what goes on over there.
 
 [02:25:53] Art Bell:  
@@ -2260,103 +2260,103 @@ Not only no, but hell no. I'm not like that. Haven't you all learned that about 
 [02:27:32] Art Bell:  
 West of the Rockies, you're on the air. Hi.
 
-[02:27:34] Caller 24:  
+[02:27:34] Caller 22:  
 Good morning, Art. This is Maribyrnong, California.
 
 [02:27:38] Art Bell:  
 Yes, sir.
 
-[02:27:39] Caller 24:  
+[02:27:39] Caller 22:  
 Um, I don't know how much you are discussing First Lieutenant Kelly Flinn case or not.
 
 [02:27:44] Art Bell:  
 Quite a bit this morning, actually.
 
-[02:27:46] Caller 24:  
+[02:27:46] Caller 22:  
 Okay, are you fully aware of all— all the charges?
 
 [02:27:49] Art Bell:  
 Well, I know the main one, the one in the press is adultery, of course.
 
-[02:27:53] Caller 24:  
+[02:27:53] Caller 22:  
 Yeah, well.
 
 [02:27:54] Art Bell:  
 There's some indication she lied to investigators. That that would bring a charge, or could bring a charge.
 
-[02:28:00] Caller 24:  
+[02:28:00] Caller 22:  
 Yeah, I'm just getting a little bit tired here of all the media coverage that she's ending up getting, and how they're managing through her attorney to go ahead and get all the free publicity for the upcoming book and movie to be made. But more importantly, I think everybody's missing a number of issues. Number one, we have we have military justice versus civilian justice.
 
 [02:28:23] Art Bell:  
 We also have disobeying an order. That's a you know you cannot disobey a direct order.
 
-[02:28:27] Caller 24:  
+[02:28:27] Caller 22:  
 And well, what's very interesting about this is that prior to this one, she had she had another affair with an enlisted male.
 
 [02:28:36] Art Bell:  
 Okay, Well, I don't know about that one.
 
-[02:28:38] Caller 24:  
+[02:28:38] Caller 22:  
 Prior to this, and then she went ahead and had this adultery case where she's carrying on with the husband of an enlisted officer that's working at her base.
 
 [02:28:52] Art Bell:  
 An enlisted airman, you mean? Not officer.
 
-[02:28:56] Caller 24:  
+[02:28:56] Caller 22:  
 Yes, correct. And then they counseled, they counseled her, and advised her, and then ordered her to go ahead and stop this adultery.
 
 [02:29:09] Art Bell:  
 Well, actually, they ordered her not to come within a hundred, hundred feet or yards or something of the guy.
 
-[02:29:16] Caller 24:  
+[02:29:16] Caller 22:  
 Right. But
 
 [02:29:17] Art Bell:  
 you know, there there was a problem.
 
-[02:29:18] Caller 24:  
+[02:29:18] Caller 22:  
 And she goes ahead and picks him up and drives him over to her house.
 
 [02:29:20] Art Bell:  
 Well, there was. Well, wait a minute. Now there was a problem. I understand at the time he was living in her house, so she, on 60 Minutes anyway, said, "I thought about this. I love the guy." You know, I'm willing to believe that much. "And I, I, I was unwilling to let it end that way. You know, send somebody over and tell him to get out." She said, "I had to go and face the guy and tell him he had to leave."
 
-[02:29:43] Caller 24:  
+[02:29:43] Caller 22:  
 Okay. Well, from a point of military, from a military point of view, let's put it this way: you're giving somebody an order and they disobey it. On top of it, they go ahead and lie. And this person, person in command of nuclear weapons.
 
 [02:29:58] Art Bell:  
 That's not totally accurate. she could not arm and release nuclear weapons on her own. She flies an airplane that carries nuclear weapons, sir.
 
-[02:30:08] Caller 24:  
+[02:30:08] Caller 22:  
 Right.
 
 [02:30:08] Art Bell:  
 For those weapons to be activated requires a code, requires concurrence of another officer. It requires a lot of things beyond her saying, " Let's just go bomb a city somewhere." She can't do that on her own.
 
-[02:30:21] Caller 24:  
+[02:30:21] Caller 22:  
 Well, in the event, another issue.
 
 [02:30:22] Art Bell:  
 That that that that doesn't lessen the tremendous responsibility she has. It it is tremendous. There's no question about it.
 
-[02:30:30] Caller 24:  
+[02:30:30] Caller 22:  
 Right, but taking this one step further, then let's say that she does end up going and getting off on an honorable discharge at taxpayer expense.
 
 [02:30:39] Art Bell:  
 Yeah.
 
-[02:30:40] Caller 24:  
+[02:30:40] Caller 22:  
 What do you do with the other 67 people just last year that were also court-martialed for the same offenses? Some of which were women.
 
 [02:30:48] Art Bell:  
 In most cases, adultery was pursued as a charge along with other significant charges. In other words, it's pretty rare, frankly, that adultery, ah, is the sole charge pursued. Usually, there's an aggravating, serious circumstance to cause them to, you know, go after somebody like that. And frankly, I was in the Air Force, and there's a hell of a lot of adultery that goes on.
 
-[02:31:18] Caller 24:  
+[02:31:18] Caller 22:  
 Well, more so now when you go ahead and have a million and a half people, and I don't know how many of what the ratio is of women to male.
 
 [02:31:23] Art Bell:  
 Yeah, that that that that that does not does not condone adultery, but I'm telling you, there's a lot of it going on. So, if there's not more to it, and here there does seem like there is more to it.
 
-[02:31:34] Caller 24:  
+[02:31:34] Caller 22:  
 Well, my my my point basically is that we're talking about somebody goes ahead and lies and disobeys orders. That's in the military.
 
 [02:31:42] Art Bell:  
@@ -2365,115 +2365,115 @@ That's a very separate problem, and you're absolutely correct, my friend. Thank 
 [02:33:39] Art Bell:  
 I'll tell you, I really like this song. I really like this song, but I guess you can tell, huh? West of the Rockies, you are on the air. Hello.
 
-[02:33:49] Caller 25 (Kathy):  
+[02:33:49] Caller 23 (Kathy):  
 Good morning, Lone Wolf.
 
 [02:33:51] Art Bell:  
 How you doing?
 
-[02:33:52] Caller 25 (Kathy):  
+[02:33:52] Caller 23 (Kathy):  
 Good morning. This is Kathy in Boise. Hi, Art.
 
 [02:33:55] Art Bell:  
 Hi.
 
-[02:33:56] Caller 25 (Kathy):  
+[02:33:56] Caller 23 (Kathy):  
 I missed your show last night. The first couple hours, I have a question and a couple comments. Can you tell me who your guest was and and you know where does she come from? Where does she get her information?
 
 [02:34:07] Art Bell:  
 She well, she's in Eastern Canada, and she acquired her own information through investigation. And I take it you know generally what the subject was.
 
-[02:34:21] Caller 25 (Kathy):  
+[02:34:21] Caller 23 (Kathy):  
 I caught an article a few days ago in a weekly paper here about you know cannibalism, and so I thought maybe that's what you basically were talking about.
 
 [02:34:30] Art Bell:  
 It was called her book is called Food Pets Die For. Rendering. Rendering, and basically it it suggests that that pets are used as pet food.
 
-[02:34:48] Caller 25 (Kathy):  
+[02:34:48] Caller 23 (Kathy):  
 Yeah.
 
 [02:34:49] Art Bell:  
 It doesn't suggest it. It charges it, and I think proves it. And so that's what it was about.
 
-[02:34:55] Caller 25 (Kathy):  
+[02:34:55] Caller 23 (Kathy):  
 You know, I don't have a pet, but if I did, I'd do the same thing I did with my son. I'd make my own baby food for that pet.
 
 [02:35:01] Art Bell:  
 Oh, would you?
 
-[02:35:02] Caller 25 (Kathy):  
+[02:35:02] Caller 23 (Kathy):  
 Because I don't.
 
 [02:35:02] Art Bell:  
 Yeah,
 
-[02:35:03] Caller 25 (Kathy):  
+[02:35:03] Caller 23 (Kathy):  
 You don't trust. You know, there's very little to trust in these days. Anyway, enough of that. I have a request. I know you're gonna call the aliens soon. Do you think maybe you can open up your alien talk line before and see what the aliens want to hear?
 
 [02:36:02] Art Bell:  
 It's been a while, hasn't it?
 
-[02:36:05] Caller 25 (Kathy):  
+[02:36:05] Caller 23 (Kathy):  
 It is. It's a lot of fun. I love your show, Art.
 
 [02:36:08] Art Bell:  
 Thank you. Thanks. Take care. Yeah, sure. We're going to do that again soon too. I do that every now and then. I open up lines. Oh, oh, oh, oh, oh! That reminds me. You know what? Somebody sent me a fax a little while ago who said and said that Sacramento Television ran a piece about me. Now, indeed, two very nice gentlemen from Sacramento Television were here about a week ago, and were in studio, and they interviewed me. They took a lot of video of me doing the program, and they interviewed my wife, and I have no idea, no idea what my wife said. And I got a fax earlier tonight saying, you know, I saw you and your wife on Sacramento TV tonight, Art, and really enjoyed it. But I, I, I had no warning the piece was going to run when it did, and I don't know what it was. So would would you please for a moment cooperate with me and try and let me get a call from Sacramento on one of two lines? I want to talk to somebody who saw the piece and can tell me about it. Would anybody in Sacramento be willing to do that? Let me open two separate lines. No, make it three for Sacramento, and everybody else, hold off for a minute. I would like to know exactly what they had on the air. I would really like to know. You know, it's funny. You do these things, and then you you hear they run, and you you don't know what they did. Would everybody else hold off for just a couple of minutes till I get a call from Sacramento and somebody can tell me exactly what it is they ran? If you happen to catch it in Sacramento, again toll free 1-800-618-8255. West of the Rockies. Oops, you would have been on the air. I see you dumped out when you realized you weren't in Sacramento. Wild card line, you're on the air. Hi.
 
-[02:38:36] Caller 26:  
+[02:38:36] Caller 24:  
 Hi. The only thing I know about the Sacramento thing is my sister took a teddy bear, she threw the thing at me, hit me in the head, and said, "You listen to this guy," and I said, "Yes, I've been telling you about him for over a year," and that's what she did, and I don't understand it. What's wrong with that? So I'm interested to know what ran myself.
 
 [02:38:56] Art Bell:  
 Well, then that makes that makes at least two of us, and you know the TV crew was here for some period of time, and
 
-[02:39:04] Caller 26:  
+[02:39:04] Caller 24:  
 What what did you say to make my sister throw a a teddy bear?
 
 [02:39:09] Art Bell:  
 Ah, just usual stuff. People throw stuff at me all the time, sir.
 
-[02:39:13] Caller 26:  
+[02:39:13] Caller 24:  
 But I listen to you, and I'm honored to listen to you.
 
 [02:39:15] Art Bell:  
 All right. Thank you very much. Take care. West of the Rockies, you are on the air. Good morning. Hello.
 
-[02:39:28] Caller 27 (J.C.):  
+[02:39:28] Caller 25 (J.C.):  
 Yes, I want to say that you should not be on television spreading your horrible corruption.
 
 [02:39:33] Art Bell:  
 Oh, well. Look, first of all, I know who you are, and you know that I know who you are. Turn your radio off.
 
-[02:39:39] Caller 27 (J.C.):  
+[02:39:39] Caller 25 (J.C.):  
 Oh, wait. All right, hold on.
 
 [02:39:41] Art Bell:  
 Even you, even you, have got to turn off your radio. Those are the those are the rules. And well,
 
-[02:39:47] Caller 27 (J.C.):  
+[02:39:47] Caller 25 (J.C.):  
 Quit bossing me around and let me get my word in edgewise.
 
 [02:39:50] Art Bell:  
 All right, let me hear what you can do edgewise.
 
-[02:39:54] Caller 27 (J.C.):  
+[02:39:54] Caller 25 (J.C.):  
 Well, first of all, I just want to say this whole thing about pet foods. It's so what? I mean, it's just meat, and if you're going to throw it in there in the stew, they're just dumb animals anyway. They, especially those evil, filthy cats, they would be cannibalizing humans if they could get their tiger paws on this. If you ever see what happens in the wild, especially with that berserker tiger that killed that trainer in front of all those people, you know that they're filthy, vicious, devil animals, and you-you, they're perfect for you and your show. But as far as I'm concerned, they-they could melt them all down, and I don't really care.
 
 [02:40:26] Art Bell:  
 Did you say evil, filthy cats?
 
-[02:40:29] Caller 27 (J.C.):  
+[02:40:29] Caller 25 (J.C.):  
 That's true. That's true.
 
 [02:40:31] Art Bell:  
 That's the most disgusting thing I've heard from you yet. I mean, this really tops it all.
 
-[02:40:36] Caller 27 (J.C.):  
+[02:40:36] Caller 25 (J.C.):  
 Well, of course they're your familiars. They're-they're used in witchcraft, and what they do is they go out and they enthrall people.
 
 [02:40:42] Art Bell:  
 Oh, so now you're saying that cats are evil? Is that right?
 
-[02:40:45] Caller 27 (J.C.):  
+[02:40:45] Caller 25 (J.C.):  
 Inherently, that's correct.
 
 [02:40:48] Unknown Speaker 2:  
@@ -2482,193 +2482,193 @@ Hello.
 [02:40:48] Art Bell:  
 Meow.
 
-[02:40:50] Caller 27 (J.C.):  
+[02:40:50] Caller 25 (J.C.):  
 All right, now listen. And another thing is about this adultery-that horrible hussy slut going around defaming our military should be should not get out of this should not be able to wiggle out of this her little ways you know she should be tried the way a man is tried and punished like a man if she wants to play like a man if she can't take it then then she should she should be you know it's just another sign of how they're infiltrating and demoralizing our American military.
 
 [02:41:20] Art Bell:  
 Well, what do you say about a man who gets away with it?
 
-[02:41:23] Caller 27 (J.C.):  
+[02:41:23] Caller 25 (J.C.):  
 What's that?
 
 [02:41:25] Art Bell:  
 I said, what do you say about a man who gets away with it?
 
-[02:41:28] Caller 27 (J.C.):  
+[02:41:28] Caller 25 (J.C.):  
 Gets away with what?
 
 [02:41:29] Art Bell:  
 Gets away with adultery and the the good old boys club.
 
-[02:41:32] Caller 27 (J.C.):  
+[02:41:32] Caller 25 (J.C.):  
 This is burning hell. This is how this is how the whole New World Order. What this is all about is breaking down our military with with immoral, evil people.
 
 [02:41:41] Art Bell:  
 Not least, you're consistent there.
 
-[02:41:42] Caller 27 (J.C.):  
+[02:41:42] Caller 25 (J.C.):  
 Well, she she.
 
 [02:41:44] Art Bell:  
 I finally found something I can give you points for. But if you don't like cats, I don't know about you at all.
 
-[02:41:48] Caller 27 (J.C.):  
+[02:41:48] Caller 25 (J.C.):  
 Well, I don't like them. They're filthy animals. You know what? Whenever they come around my yard, I shoot my air gun at them, and I've hit a couple.
 
 [02:41:56] Art Bell:  
 You shoot cats?
 
-[02:41:58] Caller 27 (J.C.):  
+[02:41:58] Caller 25 (J.C.):  
 They go squawling out of there at a million miles an hour. It's the funniest thing I've ever seen in my life.
 
 [02:42:03] Art Bell:  
 Praise the Lord and pass the pellets, huh? Well,
 
-[02:42:05] Caller 27 (J.C.):  
+[02:42:05] Caller 25 (J.C.):  
 When they're the devil's when they're the devil's animals, it's okay to eviscerate and destroy them. The devil's animals. And in yours, you you you and your your guests have just been more subversive, and you're getting you're getting way you're getting crazier than I've even thought that you could be.
 
 [02:42:22] Art Bell:  
 You really do love me, don't you?
 
-[02:42:24] Caller 27 (J.C.):  
+[02:42:24] Caller 25 (J.C.):  
 Well, as far as all your deals of diseases being made up by the government and and and roosted upon the the population. That's just such that that's such idiotic. You you
 
 [02:42:36] Art Bell:  
 Embrace every word I say. You hang on every phrase, don't you?
 
-[02:42:41] Caller 27 (J.C.):  
+[02:42:41] Caller 25 (J.C.):  
 Take away our guns so they can send us in like just like it happened in Tiananmen Square, and they can roll over us with the tanks and just destroy us. And you're just helping facilitate that.
 
 [02:42:50] Art Bell:  
 Anybody who shoots cats with a pellet gun ought to have the gun taken away.
 
-[02:42:54] Caller 27 (J.C.):  
+[02:42:54] Caller 25 (J.C.):  
 No, you see, you're the one who's who's behind the the the defamation of our politicians by saying that they're corrupt and crooked and evil. How can you say that about them?
 
 [02:43:04] Art Bell:  
 They are. I know.
 
-[02:43:06] Caller 27 (J.C.):  
+[02:43:06] Caller 25 (J.C.):  
 Our government is a beautiful thing, and people like you and Tim McVeigh who want to tear down our government should just should just you should not be on the airways.
 
 [02:43:13] Art Bell:  
 Now you're putting me in the same class as Timothy McVeigh. J C. I'm curious. if I were to tell you to walk off a pier, would you do it?
 
-[02:43:17] Caller 27 (J.C.):  
+[02:43:17] Caller 25 (J.C.):  
 You have murdered before thirty-nine people out chasing a comet. I'd say that's a pretty high body count.
 
 [02:43:24] Art Bell:  
 I murdered them?
 
-[02:43:26] Caller 27 (J.C.):  
+[02:43:26] Caller 25 (J.C.):  
 That's right.
 
 [02:43:27] Art Bell:  
 I murdered those people?
 
-[02:43:28] Caller 27 (J.C.):  
+[02:43:28] Caller 25 (J.C.):  
 Yes, you did.
 
 [02:43:29] Art Bell:  
 Oh, really?
 
-[02:43:30] Caller 27 (J.C.):  
+[02:43:30] Caller 25 (J.C.):  
 Well, as far as I'm concerned, you might as well have been there and pulled the trigger on each one of them.
 
 [02:43:35] Art Bell:  
 Is that so, J.C.?
 
-[02:43:41] Caller 27 (J.C.):  
+[02:43:41] Caller 25 (J.C.):  
 I would not because I do not take commands from Satan.
 
 [02:43:45] Art Bell:  
 Uh huh. Walk off a pier, J C.
 
-[02:43:48] Caller 27 (J.C.):  
+[02:43:48] Caller 25 (J.C.):  
 I don't think so.
 
 [02:43:49] Art Bell:  
 Go on, take a long walk off a very short pier, J C.
 
-[02:43:53] Caller 27 (J.C.):  
+[02:43:53] Caller 25 (J.C.):  
 Your your your worship of Satan is so apparent here, using his voice.
 
 [02:43:57] Art Bell:  
 I love you, J C. Mom, Satan, and and I love your voice. I love everything.
 
-[02:44:05] Caller 27 (J.C.):  
+[02:44:05] Caller 25 (J.C.):  
 As far as I'm concerned, the city councilwoman should not be looking into UFOs. She should be trying to balance the budget instead of playing around with spaceships.
 
 [02:44:13] Art Bell:  
 You're cool.
 
-[02:44:14] Caller 27 (J.C.):  
+[02:44:14] Caller 25 (J.C.):  
 You know what? You've seen too much Star Trek.
 
 [02:44:16] Art Bell:  
 You're my kind of guy.
 
-[02:44:18] Caller 27 (J.C.):  
+[02:44:18] Caller 25 (J.C.):  
 You've seen way too much Star Trek, and you're probably smoking reefer, and you're just you're out of your mind with all this craziness, and you're just really going over the edge. Over the edge. You just can't seem to contain yourself anymore.
 
 [02:44:32] Art Bell:  
 Can't. I can't. I'm uncontained, JC. Well,
 
-[02:44:33] Caller 27 (J.C.):  
+[02:44:33] Caller 25 (J.C.):  
 I just want to know why you won't talk straight conversation with me.
 
 [02:44:37] Art Bell:  
 Because you don't do it.
 
-[02:44:38] Caller 27 (J.C.):  
+[02:44:38] Caller 25 (J.C.):  
 Yes, I do. I'm bringing forth the new revelation from the Lord, is anointed onto my forehead through my voice into the airways. I'm trying to save a nation, and you're just trying to tear it down.
 
 [02:44:50] Art Bell:  
 All right, JC, that's it for tonight. It was lovely hearing from you once again. Good night. That's JC. Oh, now there is a revelation. Speaking of revelations, he shoots cats with pellet guns. Praise the Lord and pass the pellets. East of the Rockies, you're on the air. Hello.
 
-[02:45:12] Caller 28 (Don):  
+[02:45:12] Caller 26 (Don):  
 Hello, Art.
 
 [02:45:13] Art Bell:  
 Yes, sir.
 
-[02:45:13] Caller 28 (Don):  
+[02:45:13] Caller 26 (Don):  
 This is Don in Nashville.
 
 [02:45:15] Art Bell:  
 Hi, Don.
 
-[02:45:16] Caller 28 (Don):  
+[02:45:16] Caller 26 (Don):  
 Enjoyed hearing you on the air Tuesday night with John Ziegler.
 
 [02:45:20] Art Bell:  
 That was fun.
 
-[02:45:21] Caller 28 (Don):  
+[02:45:21] Caller 26 (Don):  
 I think you held your own very well.
 
 [02:45:23] Art Bell:  
 I thought I thought John was going to try and get me because I, you know, I had that fax.
 
-[02:45:27] Caller 28 (Don):  
+[02:45:27] Caller 26 (Don):  
 Yes,
 
 [02:45:27] Art Bell:  
 but it was entirely reasonable and a lot of fun.
 
-[02:45:31] Caller 28 (Don):  
+[02:45:31] Caller 26 (Don):  
 Well, John's John's a pretty good guy, but he he he gets a little carried away sometimes with some of his shows. I was the one that called in and mentioned that article that appeared in the Nashville paper Sunday about talk radio.
 
 [02:45:45] Art Bell:  
 Oh, you know, I really, really wanted to get a copy of that.
 
-[02:45:48] Caller 28 (Don):  
+[02:45:48] Caller 26 (Don):  
 Well, I'll tell you what I'll do, Art. I'll get a a copy. Matter of fact, this entire section, and I'll wrap it up and send it to you.
 
 [02:45:55] Art Bell:  
 Oh, bless your heart. Tell everybody basically what this appeared in your Nashville paper, huh?
 
-[02:46:00] Caller 28 (Don):  
+[02:46:00] Caller 26 (Don):  
 Right.
 
 In other words, in one of the sections, it's the title is " Talk Radio Tuning Out," and it says a razor wire political genre seems to be losing its edge. And actually, Art, this was written by a Ronald D. Elving, and this came from Congressional Quarterly.
@@ -2676,229 +2676,229 @@ In other words, in one of the sections, it's the title is " Talk Radio Tuning Ou
 [02:46:22] Art Bell:  
 Oh no, kidding!
 
-[02:46:24] Caller 28 (Don):  
+[02:46:24] Caller 26 (Don):  
 So basically, the gist of the article is that it says that most politically oriented talk radio seems to be losing some of its following.
 
 [02:46:34] Art Bell:  
 Audience share.
 
-[02:46:35] Caller 28 (Don):  
+[02:46:35] Caller 26 (Don):  
 Right, and I wondered if you appreciated the reference to you in the article.
 
 [02:46:41] Art Bell:  
 What exactly did they say?
 
-[02:46:43] Caller 28 (Don):  
+[02:46:43] Caller 26 (Don):  
 Okay, well I'll go down to one of the paragraphs. It says, "Such microphone titans as Rush Limbaugh, Don Imus, and Larry King continue to flourish, but the buzz these days is more likely to be about Dr. Laura's advice on sexual responsibility or Art Bell, a lone wolf broadcasting from the desert outside Las Vegas."
 
 [02:47:10] Art Bell:  
 That's very nice, and it's very it's very correct. It's the buzz inside of talk radio right now as well. There is a new there's a magazine inside the business called Talkers, and I got my new issue of it. I think day before yesterday, and plastered right across the front is “Talk Radio and Politics.” What future do they have together? And everybody inside talk radio is all of a sudden talking about it. I've known about this for a couple of years now.
 
-[02:47:41] Caller 28 (Don):  
+[02:47:41] Caller 26 (Don):  
 Well, this is something I've heard you mention numerous times.
 
 [02:47:44] Art Bell:  
 A zillion times, right? A million times. And and the answer is, politics is part of life, but it's only part of life. It's not all of life. And when you look at talk radio, pretty much, it's treated as though it's the only thing there is in life. You know, by most of the talk show hosts. Right. And I I simply figured out that was no longer true a couple of years ago and stopped doing it.
 
-[02:48:09] Caller 28 (Don):  
+[02:48:09] Caller 26 (Don):  
 Do you ever do any shortwave listening, Art?
 
 [02:48:13] Art Bell:  
 I'm a ham.
 
-[02:48:14] Caller 28 (Don):  
+[02:48:14] Caller 26 (Don):  
 Well, right, but I mean, do you like just as a as a list radio listener flip across the shortwave?
 
 [02:48:21] Art Bell:  
 Every, every day.
 
-[02:48:22] Caller 28 (Don):  
+[02:48:22] Caller 26 (Don):  
 Oh, okay. Well, you know, I've just recently started doing a little bit of that, and it's almost like a subculture.
 
 [02:48:30] Art Bell:  
 Right.
 
-[02:48:30] Caller 28 (Don):  
+[02:48:30] Caller 26 (Don):  
 All of these militia programs on the air.
 
 [02:48:34] Art Bell:  
 That's correct.
 
-[02:48:35] Caller 28 (Don):  
+[02:48:35] Caller 26 (Don):  
 And it's really, you know, not not that I subscribe to any of that, but it's it's really very interesting because that it's like that gives a person with their own ears a chance to hear a lot of the behind the scenes goings on.
 
 [02:48:50] Art Bell:  
 Right. No, you are precisely correct. It is like a subculture, and a lot of it, frankly, is baloney. There's a lot of there's some germs of truth that are in there, but a lot of it's alarmist baloney as well. So it's a great mixture, and it's got its place, and its place is on shortwave. Right.
 
-[02:49:14] Caller 28 (Don):  
+[02:49:14] Caller 26 (Don):  
 One final question: Have you ever seen a motion picture entitled "The Final Countdown"?
 
 [02:49:19] Art Bell:  
 Of course,
 
-[02:49:20] Caller 28 (Don):  
+[02:49:20] Caller 26 (Don):  
 you have.
 
 [02:49:20] Art Bell:  
 I have it on tape.
 
-[02:49:21] Caller 28 (Don):  
+[02:49:21] Caller 26 (Don):  
 Well, just as you were coming on the air, which was one o'clock our time this morning, one of the local TV stations was showing this, and I had you on the radio, and I had to turn you down for a little. I had never seen this movie, and I was fascinated by it. And of course, this is not the first movie ever made about time travel, but I noticed it was made back in 1980, and a very, very well-made motion picture: Kirk Douglas, Martin Sheen, Charles Durning, some major characters, and really, really well made. And I'm sure you remember the premise,
 
 [02:49:57] Art Bell:  
 of course. And I will have Terence McKenna on tomorrow night. We're going to be talking about the nature of time. You don't want to miss that one. Okay. All right.
 
-[02:50:05] Caller 28 (Don):  
+[02:50:05] Caller 26 (Don):  
 Enjoy the show, Art.
 
 [02:50:06] Art Bell:  
 Right, and I'll look forward to getting that article. Thank you.
 
-[02:50:08] Caller 28 (Don):  
+[02:50:08] Caller 26 (Don):  
 I'll send it out to you.
 
 [02:50:09] Art Bell:  
 Take care. There is no great mystery to this. A couple of years ago, I just did a sort of an internal audit and review of what I was interested in, and I thought, God, you know, the only thing all these people are talking about is politics up and down the dial, politics, politics until you're ready to throw up? And I thought, why not try something different? It's not an accurate reflection of life. If talk radio is going to be really interesting for the people to listen to, it's got to be some sort of reflection of real life. And frankly, right now, what they're doing in Washington D.C. is hardly even relevant to everyday life. Hardly even relevant to everyday life. So to sit here and concoct a discussion about a budget that ain't real, politicians that are crooked. And I don't use that term lightly, crooked. politicians who have been fined in the manner in which they will pay that fine, or any of other myriad of things that they talk about, simply not relevant. And if talk radio persists in, I was actually invited to be the keynote speaker at a convention. I, you know, I don't do that kind of thing, so I turned it down, politely turned it down. A big talk radio convention. But had I gone, I'd have been in terrible trouble because I would have lectured them on this subject. Literally lectured them. They're making a mistake. And for all those who want to take shots at me for doing something a little different, fine. Who cares? Take your shots. Be my guest. I've got a good thick skin. It's had a chance to develop over many many years. I don't care. And people take shots at me every single day. But given an opportunity to lecture people in my own field, or to talk to people in my own field. I would have explained this to them, and I know they would not have wanted to hear it. So I thought about it and thought better of it and decided not to. It's just, I mean, think yourself, folks. Other than a few really devoted political junkies, how many people? How many hours every day do you spend talking about politics with your wife, your children, the people you work with, whatever? How many hours? Oh, I bet you can count it in minutes, or maybe not at all. So there's lots of other things in life that are interesting, and whatever they are, we do them when they come up spontaneously. East of the Rockies, you're on the air. Hello.
 
-[02:53:00] Caller 29 (Maria):  
+[02:53:00] Caller 27 (Maria):  
 Hello.
 
 [02:53:00] Art Bell:  
 Hi.
 
-[02:53:01] Caller 29 (Maria):  
+[02:53:01] Caller 27 (Maria):  
 Wait till I turn my radio off.
 
 [02:53:03] Art Bell:  
 Okay.
 
-[02:53:05] Caller 29 (Maria):  
+[02:53:05] Caller 27 (Maria):  
 This is Maria.
 
 [02:53:06] Art Bell:  
 Hi, Maria.
 
-[02:53:07] Caller 29 (Maria):  
+[02:53:07] Caller 27 (Maria):  
 In Sarasota.
 
 [02:53:08] Art Bell:  
 Sarasota, Florida.
 
-[02:53:10] Caller 29 (Maria):  
+[02:53:10] Caller 27 (Maria):  
 That's the country.
 
 [02:53:10] Art Bell:  
 That's down near my dad. Yes.
 
-[02:53:12] Caller 29 (Maria):  
+[02:53:12] Caller 27 (Maria):  
 Yes. Is he still in the Cortez area?
 
 [02:53:15] Art Bell:  
 Ah, he certainly is.
 
-[02:53:16] Caller 29 (Maria):  
+[02:53:16] Caller 27 (Maria):  
 You should come visit.
 
 [02:53:17] Art Bell:  
 I know.
 
-[02:53:18] Caller 29 (Maria):  
+[02:53:18] Caller 27 (Maria):  
 Oh,
 
 [02:53:19] Art Bell:  
 He keeps telling me the same thing.
 
-[02:53:20] Caller 29 (Maria):  
+[02:53:20] Caller 27 (Maria):  
 We have the cultural center of the southeast in this area.
 
 [02:53:24] Art Bell:  
 Ah.
 
-[02:53:26] Caller 29 (Maria):  
+[02:53:26] Caller 27 (Maria):  
 And I'm not kidding. Anyway, I had two things I wanted to tell you. I know where most of my little ones are buried. And
 
 [02:53:37] Art Bell:  
 Most of your little ones?
 
-[02:53:38] Caller 29 (Maria):  
+[02:53:38] Caller 27 (Maria):  
 Yes, I had mostly cocker spaniels.
 
 [02:53:41] Art Bell:  
 Oh, those kind of little ones.
 
-[02:53:43] Caller 29 (Maria):  
+[02:53:43] Caller 27 (Maria):  
 Yes, I had the most beautiful one in the whole world. She was red and white, and she was gorgeous. She had twenty champions in her pedigree, but she's buried in Saint Petersburg in the Happy Hunting Grounds.
 
 [02:53:57] Art Bell:  
 Uh huh.
 
-[02:53:58] Caller 29 (Maria):  
+[02:53:58] Caller 27 (Maria):  
 And they have people should know that they do have lovely pet cemeteries around, and you can put put them there, and then you wouldn't have to worry about the rendering.
 
 [02:54:09] Art Bell:  
 Well, that's exactly right, and you can be you can be sure of one thing: the next time something happens to one of my pets, I am not going to leave it with a vet.
 
-[02:54:21] Caller 29 (Maria):  
+[02:54:21] Caller 27 (Maria):  
 Definitely. And the other thing I wanted to tell you, I I belong to the Unity Church, and it's down in Venice. But we have been adopted by a kitten. He's adopted our church, and he he's.
 
 [02:54:41] Art Bell:  
 Did you hear J.C. there a minute ago, Mr.
 
-[02:54:45] Caller 29 (Maria):  
+[02:54:45] Caller 27 (Maria):  
 Oh God,
 
 [02:54:46] Art Bell:  
 Mr. I represent God.
 
-[02:54:47] Caller 29 (Maria):  
+[02:54:47] Caller 27 (Maria):  
 I couldn't stand him. Oh, but anyway.
 
 [02:54:50] Art Bell:  
 And he's out there shooting cats.
 
-[02:54:52] Caller 29 (Maria):  
+[02:54:52] Caller 27 (Maria):  
 Yes. Well, this little kitten I haven't seen it yet, but it's a gray tiger, and has white feet, and it has its own kitty door to come in and out. And the minister told me the other day that they had been feeding him inside the church, but they had to quit doing that because the coons come in his little kitty door and eat his food. So now the church is kind of out in the country. So now they're feeding him outside too.
 
 [02:55:29] Art Bell:  
 Well, that's wonderful.
 
-[02:55:30] Caller 29 (Maria):  
+[02:55:30] Caller 27 (Maria):  
 But anyway, oh, his his name is Ezekiel.
 
 [02:55:34] Art Bell:  
 Well, J.C. put a pellet through him without thinking about it.
 
-[02:55:39] Caller 29 (Maria):  
+[02:55:39] Caller 27 (Maria):  
 Yeah, he'd have a fat chance of doing that around me.
 
 [02:55:41] Art Bell:  
 Thanks for the call.
 
-[02:55:43] Caller 29 (Maria):  
+[02:55:43] Caller 27 (Maria):  
 Bye bye.
 
 [02:55:44] Art Bell:  
 Take care, Ezekiel. West of the Rockies, you're on the air. Hello.
 
-[02:55:49] Caller 30 (Bob):  
+[02:55:49] Caller 28 (Bob):  
 Hello. This is Bob from Sacramento.
 
 [02:55:51] Art Bell:  
 Hi, Bob. How are you? Oh, Oh, Sacramento, Sacramento. Bob, did you happen to see the piece they ran on me?
 
-[02:55:56] Caller 30 (Bob):  
+[02:55:56] Caller 28 (Bob):  
 Yes, I did.
 
 [02:55:58] Art Bell:  
 I want to hear all about it because I haven't seen it.
 
-[02:56:02] Caller 30 (Bob):  
+[02:56:02] Caller 28 (Bob):  
 Well, yeah. In fact, I even taped it.
 
 [02:56:05] Art Bell:  
 Oh, no kidding.
 
-[02:56:06] Caller 30 (Bob):  
+[02:56:06] Caller 28 (Bob):  
 No. So if you want it, you can give me an address or something, and I can send it to you.
 
 [02:56:10] Art Bell:  
@@ -2907,307 +2907,307 @@ I will absolutely supply you with an address. In the meantime, though, I'm curio
 [02:58:46] Art Bell:  
 Well, I've just got a word. There's been a couple of earthquakes. The Vanuatu Islands. a 6.4, 6.1 in southern India. That might be very serious. That word just in, and we'll have to see how it develops. So a couple of pretty big earthquakes, again coinciding with a very full moon up there, as you know. All right, back now to Sacramento. Thank you for hanging in there, sir.
 
-[02:59:15] Caller 30 (Bob):  
+[02:59:15] Caller 28 (Bob):  
 No problem.
 
 [02:59:16] Art Bell:  
 So they ran a TV thing on me there in Sacramento. What, what was the the angle?
 
-[02:59:25] Caller 30 (Bob):  
+[02:59:25] Caller 28 (Bob):  
 Really, they just kind of talked about you, you know, how you like to take callers and explore, you know, the unknown, you know, Bigfoot and UFOs and stuff. When they also interviewed your wife.
 
 [02:59:37] Art Bell:  
 I know. See, I wasn't around for that. See, I was in here doing the program, and the the guy with the camera and the the producer went into the other room, and I had no idea they were they were doing that. So, what did my wife have to say?
 
-[02:59:53] Caller 30 (Bob):  
+[02:59:53] Caller 28 (Bob):  
 She was just saying that she wishes that you could take a little more time off to relax a little bit, you know, to take a break.
 
 [03:00:00] Art Bell:  
 Yeah, she she tells me that all the time. So, and
 
-[03:00:05] Caller 30 (Bob):  
+[03:00:05] Caller 28 (Bob):  
 They they also ran your story about your UFO.
 
 [03:00:08] Art Bell:  
 Oh, really?
 
-[03:00:09] Caller 30 (Bob):  
+[03:00:09] Caller 28 (Bob):  
 UFO encounter. Yeah.
 
 [03:00:10] Art Bell:  
 Oh, really?
 
-[03:00:10] Caller 30 (Bob):  
+[03:00:10] Caller 28 (Bob):  
 Mm-hmm. They were also showing clips from Close Encounters of the Third Kind.
 
 [03:00:15] Art Bell:  
 Really?
 
-[03:00:16] Caller 30 (Bob):  
+[03:00:16] Caller 28 (Bob):  
 Yeah.
 
 [03:00:17] Art Bell:  
 Wow.
 
-[03:00:18] Caller 30 (Bob):  
+[03:00:18] Caller 28 (Bob):  
 I thought that was kind of funny.
 
 [03:00:19] Art Bell:  
 So it was a pretty good piece then.
 
-[03:00:21] Caller 30 (Bob):  
+[03:00:21] Caller 28 (Bob):  
 Yeah, yeah, it was pretty enjoyable.
 
 [03:00:23] Art Bell:  
 I want to see it.
 
-[03:00:25] Caller 30 (Bob):  
+[03:00:25] Caller 28 (Bob):  
 Well, like I said, I've got that tape, and if you want it, I could send it out to you.
 
 [03:00:28] Art Bell:  
 I would, I would absolutely appreciate it.
 
-[03:01:10] Caller 30 (Bob):  
+[03:01:10] Caller 28 (Bob):  
 Oh, and they also mentioned you're on 650 KSTE.
 
 [03:01:15] Art Bell:  
 You bet I am. Sure.
 
-[03:01:16] Caller 30 (Bob):  
+[03:01:16] Caller 28 (Bob):  
 And they also mentioned how you really raised their ratings up to number one on the AMs on the AM stations.
 
 [03:01:24] Art Bell:  
 Well, that was not only kind but true.
 
-[03:01:27] Caller 30 (Bob):  
+[03:01:27] Caller 28 (Bob):  
 Thank you very much. I figured you'd like that, and all your fans would like that too.
 
 [03:01:30] Art Bell:  
 Yeah, yep, yep. We do like that. Thank you very much.
 
-[03:01:33] Caller 30 (Bob):  
+[03:01:33] Caller 28 (Bob):  
 You're welcome.
 
 [03:01:33] Art Bell:  
 Take care. It is true, and we've done that just about everywhere we've gone. And there's no magic to it. It's just loose, anything goes radio, and it's a little bit of a different diet than what's being served up everywhere else, and apparently that's all it takes. One of these days, the rest of the industry is going to wake up to that. I hope. All right, wild card line, you are on the air. Good morning.
 
-[03:02:01] Caller 31 (Super Dave):  
+[03:02:01] Caller 29 (Super Dave):  
 Hello, Art. Super Dave up here in the HAARP country, Alaska.
 
 [03:02:04] Art Bell:  
 Super Dave. All right, I like that name, Super Dave.
 
-[03:02:08] Caller 31 (Super Dave):  
+[03:02:08] Caller 29 (Super Dave):  
 Right. I just wanted to let you know that well, JC was hilarious. I was rolling.
 
 [03:02:13] Art Bell:  
 That was. I don't know. I you know I don't even know what to make of that guy. I I vacillate between thinking, you know, that he is just a put on, but you know what? I really I really don't think he is because I put him on the air one night for an hour. I said, JC, I'm going to have you. You remember that, do you?
 
-[03:02:33] Caller 31 (Super Dave):  
+[03:02:33] Caller 29 (Super Dave):  
 Oh yeah, I was listening to it totally.
 
 [03:02:35] Art Bell:  
 So
 
-[03:02:35] Caller 31 (Super Dave):  
+[03:02:35] Caller 29 (Super Dave):  
 He points the finger just a little too much.
 
 [03:02:38] Art Bell:  
 Yeah, and you know, like he was really coming after me tonight. He knows how I feel about cats, and so that was really a low blow. I thought.
 
-[03:02:45] Caller 31 (Super Dave):  
+[03:02:45] Caller 29 (Super Dave):  
 Oh, that was oh the voice was hilarious. You know, I wanted to ask you. I was watching a thing on Discovery Channel about stealth bomber and a few of the other planes. They were talking about how they had were flying that triangle shape plane back in '64, and they were hiding it for that long. And then they showed a picture of of an old old plane. you know that was really you know considerably smaller than the real one, you know. It was like the shape of a car or something, you know, and are you know as small as a car. And towards the end of the program, the guy was saying how they had unmanned floating platforms, and they showed this circular disc. And I couldn't believe this show, and I wasn't recording it on VCR nothing at the time. But I have been watching to see if they would repeat it.
 
 [03:03:37] Art Bell:  
 And
 
-[03:03:38] Caller 31 (Super Dave):  
+[03:03:38] Caller 29 (Super Dave):  
 I was just, you know, I was like, you know, it's the government. You know, a lot of these discs people are seeing in Mexico. You know, it's not far from from you know Area 51. You know, I think it's the big scam.
 
 [03:03:52] Art Bell:  
 Well, it's something, sir. I don't know what, but it's definitely something. It's not nothing. There's something really going on, and I, I'm getting a little frustrated with the whole thing. That's why I had this very nice city council member on from Phoenix earlier. People like that are not just doing this for attention. This woman is getting clobbered. She's asking legitimate questions about a craft that hovered above a major U.S. city with two million people in the area for a substantial amount of time, and they're laughing at her. That kind of makes me angry.
 
-[03:04:30] Caller 31 (Super Dave):  
+[03:04:30] Caller 29 (Super Dave):  
 Right.
 
 [03:04:31] Art Bell:  
 I mean,
 
-[03:04:32] Caller 31 (Super Dave):  
+[03:04:32] Caller 29 (Super Dave):  
 It's just like this big form of denial. It's it. I mean, it's there. You know, it's
 
 [03:04:38] Art Bell:  
 It's getting a little worse than that. Thank you very much for the call. But it's getting worse than denial. It's actually beginning to almost get me angry. I mean, I, I, why do we get a response to a legitimate question? I mean, she is one of nine people who are on the city council of Phoenix. Thousands of people, not five, saw this. It was captured on videotape. It ran on national news. It ran in Phoenix. Blah blah blah. It was real. Whatever it was, it was real, a real something, and a request for an investigation of a real something brings derisive laughter, and that makes me angry. So I, you know, frankly, I hope a lot of people call her up and give her support. I really do. I hope a lot of you call her up and give her support, particularly those of you who saw it and also feel that legitimate questions should not be poo-pooed, and that people should not suffer politically simply because they ask questions. If we come to that day and age, well then. Well, what does it say here? What? Why am I the last to find out anything around here? So you're going to advertise WebTV? Yes, we found a very good company, and I've been wanting to advertise WebTV for a long time, and this is a really good company. So you're going to be buddies with Bill Gates, huh? Well, I guess he bought it. This this I've been experimenting with WebTV quietly for the last days, and I've got it here, and it is wonderful. I really, I was really pleasantly surprised with the efficiency of WebTV. You know, for people who don't want to use a computer but they want access to, for example, my website. Yeah, there's no question about it. WebTV is a way to go. I'm a computer nut, and so I do it through computers, and I frankly had a lot of reservations about WebTV, and boy are they gone! It is so easy. I mean, you plug it in, it says hi there, basically, and dials the number automatically, connects you up, and asks you where you want to go. It is the simplest, user-friendly, important thing to happen in a long time. So yes, within the next I don't know week or something, you're going to hear us advertising WebTV, and I think the very best system out there right now. That's all I'll say about it right now. West of the Rockies, you're on the air. Hi.
 
-[03:07:45] Caller 32 (Morris):  
+[03:07:45] Caller 30 (Morris):  
 Hey, Art, how you doing?
 
 [03:07:46] Art Bell:  
 All right, turn your radio off, please.
 
-[03:07:48] Caller 32 (Morris):  
+[03:07:48] Caller 30 (Morris):  
 I'm about to hit it.
 
 [03:07:48] Art Bell:  
 This is good.
 
-[03:07:50] Caller 32 (Morris):  
+[03:07:50] Caller 30 (Morris):  
 Yeah, I clicked on before. Yeah, I keep trying to get through, and I never expected to get through. And I heard you, and boom! All of a sudden, oh, I got to turn my radio off.
 
 [03:07:57] Art Bell:  
 There you go.
 
-[03:07:58] Caller 32 (Morris):  
+[03:07:58] Caller 30 (Morris):  
 Hey, I got a question for you. A while ago, you mentioned if someone had a and an atomic bomb, what would you do with it?
 
 [03:08:04] Art Bell:  
 I remember that. Yes.
 
-[03:08:06] Caller 32 (Morris):  
+[03:08:06] Caller 30 (Morris):  
 I'd make every person who owes money, U.S. wise, to pay up.
 
 [03:08:11] Art Bell:  
 Well, the trouble is that unless you could gather them all, the debtors, that is, in one general area...
 
-[03:08:19] Caller 32 (Morris):  
+[03:08:19] Caller 30 (Morris):  
 Huh, yeah,
 
 [03:08:20] Art Bell:  
 You'd have trouble with one bomb.
 
-[03:08:21] Caller 32 (Morris):  
+[03:08:21] Caller 30 (Morris):  
 Right.
 
 [03:08:22] Art Bell:  
 And and you could only use it once, and then everybody else would laugh at you.
 
-[03:08:25] Caller 32 (Morris):  
+[03:08:25] Caller 30 (Morris):  
 This is true. Now I I got another question for you. The thing that happened in Arizona.
 
 [03:08:30] Art Bell:  
 Yes.
 
-[03:08:31] Caller 32 (Morris):  
+[03:08:31] Caller 30 (Morris):  
 I've never seen. I work graveyards, so I never see any news or anything. How serious was this?
 
 [03:08:37] Art Bell:  
 Very serious.
 
-[03:08:38] Caller 32 (Morris):  
+[03:08:38] Caller 30 (Morris):  
 Really?
 
 [03:08:39] Art Bell:  
 Yes. Very serious. It went on for hours.
 
-[03:08:42] Caller 32 (Morris):  
+[03:08:42] Caller 30 (Morris):  
 Holy cow!
 
 [03:08:43] Art Bell:  
 It was hovering over a major U.S. city. Phoenix is a major U.S. city by any measure, and and this poor city council lady, all she did was go to the city council and ask that there be some sort of investigation, and you know the usual has happened to her.
 
-[03:09:02] Caller 32 (Morris):  
+[03:09:02] Caller 30 (Morris):  
 Right. Huh. So now, see that that that amazes me because if as many people supposedly has seen has seen this, excuse me, and have the proof—
 
 [03:09:13] Art Bell:  
 Mm-hmm. Oh yeah, it's been on.
 
-[03:09:15] Caller 32 (Morris):  
+[03:09:15] Caller 30 (Morris):  
 Why is this so much of a supposed denial, we'll say.
 
 [03:09:20] Art Bell:  
 I'm not sure it's exactly a denial because they can't deny what's captured on film. What they're saying is, the city is saying we don't have the facilities to investigate that. We don't investigate that kind of thing. We can't do it. They're saying the air force ought to do it. The air force is saying we don't investigate that kind of thing. And I'm sitting here thinking, well, if the city fathers of a city that size don't care that something that big is hovering over them, that nobody knows what it is, then what good are they? And if the air force, who is supposed to be protecting our skies and our national security, isn't concerned about something that big hovering over major U.S. cities airspace, then what? Then what good are they?
 
-[03:10:06] Caller 32 (Morris):  
+[03:10:06] Caller 30 (Morris):  
 Well, that depends on what you consider national. Oh, I'm sorry. By the way, I'm calling from Seattle.
 
 [03:10:12] Art Bell:  
 Yes, sir.
 
-[03:10:13] Caller 32 (Morris):  
+[03:10:13] Caller 30 (Morris):  
 From KOMO and KVI.
 
 [03:10:15] Art Bell:  
 Yes, sir.
 
-[03:10:15] Caller 32 (Morris):  
+[03:10:15] Caller 30 (Morris):  
 And I have a friend that him we list you all the time, and we debate this back and forth. And a friend of mine named Brian and I'm Morris from Factoria. And I, the reason why I don't think it's really a national security issue, is because I think they are our own ships that supposedly are so far advanced in technology. I mean, that's the theory that him and I bounce back and forth with the government.
 
 [03:10:40] Art Bell:  
 Well, all right, all right. Let's let's go with that for a second. I'm willing to accept that scenario. If they are that, Then you would think, at the very, very least, right? If they had these ships, they would not hover them over a two million area of population.
 
-[03:10:57] Caller 32 (Morris):  
+[03:10:57] Caller 30 (Morris):  
 Mm.
 
 [03:10:58] Art Bell:  
 They would be somewhat more discreet and go out into the middle of the desert.
 
-[03:11:01] Caller 32 (Morris):  
+[03:11:01] Caller 30 (Morris):  
 Not necessarily. The best kept, the best kept secret sometimes is right in front of your face.
 
 [03:11:08] Art Bell:  
 Hiding in plain sight.
 
-[03:11:09] Caller 32 (Morris):  
+[03:11:09] Caller 30 (Morris):  
 Exactly.
 
 [03:11:12] Art Bell:  
 Well then,
 
-[03:11:12] Caller 32 (Morris):  
+[03:11:12] Caller 30 (Morris):  
 Theory that I have running around.
 
 [03:11:14] Art Bell:  
 Well then, they're playing. They're playing head games with us.
 
-[03:11:17] Caller 32 (Morris):  
+[03:11:17] Caller 30 (Morris):  
 The military play head games.
 
 [03:11:18] Art Bell:  
 Yep.
 
-[03:11:19] Caller 32 (Morris):  
+[03:11:19] Caller 30 (Morris):  
 Oh,
 
 [03:11:24] Art Bell:  
 Pshaw. Goodbye, sir.
 
-[03:11:24] Caller 32 (Morris):  
+[03:11:24] Caller 30 (Morris):  
 All right.
 
 [03:11:27] Art Bell:  
 Here is a statement attributed to Walter Cronkite from the New American, May twelfth, nineteen ninety seven. I don't know if this is true, but supposedly it came from the New American. Walter Cronkite. If we are to avoid a nuclear World War two, quote, a system of world order, preferably a system of world government, is mandatory, declares Walter Cronkite in his recent book, A Reporter’s Life. That proud nations someday will see the light, and for the common good and their own survival, yield up their precious sovereignty, just as America's thirteen colonies did two centuries ago, When we finally come to our senses and establish a world executive and parliament of nations, thanks to the Nuremberg precedent, we will already have in place the fundamentals for the third branch of government, the judiciary. The judiciary. You think Walter Cronkite really said that? He might have. West of the Rockies, you're on the air.
 
-[03:12:47] Caller 33:  
+[03:12:47] Caller 31:  
 Hello.
 
 [03:12:48] Art Bell:  
 Hello.
 
-[03:12:50] Caller 33:  
+[03:12:50] Caller 31:  
 We turn the radio off.
 
 [03:12:51] Art Bell:  
 Good for you.
 
-[03:12:53] Caller 33:  
+[03:12:53] Caller 31:  
 Good evening, Art, or should say good morning. I'm calling from Fairbanks, Alaska.
 
 [03:12:58] Art Bell:  
 Well, even there, I think it's solidly morning now.
 
-[03:13:01] Caller 33:  
+[03:13:01] Caller 31:  
 Yes, it is. I'm so glad I got through. Art, I want to say two things. I listened to you the night that you asked us to meditate or to send our thoughts to whatever intelligences out there.
 
 [03:13:20] Art Bell:  
 Yes.
 
-[03:13:21] Caller 33:  
+[03:13:21] Caller 31:  
 Well, I want to tell you, I did, and I've been meditating for the last 30 years. So I, I honestly, I shut your radio off and I did that. And about a half hour after I did that, the most well for me, it was funny. It was because I love the outdoors and living in Fairbanks, I miss living in the bush. You know what I mean.
 
 [03:13:45] Art Bell:  
 I do.
 
-[03:13:47] Caller 33:  
+[03:13:47] Caller 31:  
 My window, my bedroom window, faces an Alaska willow tree. They're not like the willow trees down south, and so it's big. And guess what flew up on it and started cooing to me.
 
 Cooing, ow, cooing
@@ -3215,103 +3215,103 @@ Cooing, ow, cooing
 [03:14:06] Art Bell:  
 To an owl.
 
-[03:14:07] Caller 33:  
+[03:14:07] Caller 31:  
 An owl.
 
 [03:14:08] Art Bell:  
 Oh, you're kidding!
 
-[03:14:09] Caller 33:  
+[03:14:09] Caller 31:  
 I couldn't believe it, and I kind of kept on trying to meditate, but I couldn't meditate because I started giggling, and I was so because they won't come here that they're not here that much in town. And it was the most beautiful owl. And I went to the window, and I just looked at it, and it just stayed there. It didn't move or anything. Well, about three or four weeks ago, on your show, it surprised me because someone on your radio state on your on the I don't remember who it was popped up about owls.
 
 [03:14:49] Art Bell:  
 Owls, yes.
 
-[03:14:50] Caller 33:  
+[03:14:50] Caller 31:  
 And I thought, are they?
 
 [03:14:51] Art Bell:  
 I don't believe it. Well,
 
-[03:14:55] Caller 33:  
+[03:14:55] Caller 31:  
 I was really surprised, and and that's the first thing I wanted to tell you.
 
 [03:14:59] Art Bell:  
 Well, it was a hoot.
 
-[03:15:01] Caller 33:  
+[03:15:01] Caller 31:  
 It was wonderful. I couldn't believe it, and I was wondering if other people had animal experiences that night.
 
 [03:15:10] Art Bell:  
 Well, you know, I'll probably get put away, but I am firmly convinced that it is possible to communicate with animals?
 
-[03:15:19] Caller 33:  
+[03:15:19] Caller 31:  
 Oh yes, oh yes.
 
 [03:15:20] Art Bell:  
 With telepathy.
 
-[03:15:22] Caller 33:  
+[03:15:22] Caller 31:  
 Mhm.
 
 [03:15:23] Art Bell:  
 And I, I've got this wild cat of mine called Comet, and Comet is still pretty much a wild thing. But I can sit calmly by Comet and meditate and try and communicate with him, and even without touching him, he will start purring.
 
-[03:15:40] Caller 33:  
+[03:15:40] Caller 31:  
 Mhm.
 
 [03:15:41] Art Bell:  
 And I just darn well know that I am in some form of communication. He note I can noticeably see him relax, his ears come forward, his muscles relax. I just know it. I mean, I just know it. People will think I'm crazy, and I don't care.
 
-[03:15:59] Caller 33:  
+[03:15:59] Caller 31:  
 Oh, I I agree 100 percent with you. The other thing I wanted to to be on a more serious note, Art, I haven't been able to listen to you all the time because I, I honestly can't stay awake all night. Has anybody been calling or saying anything about the aura of the planet? I, you know how we have auras and and all plant life has auras.
 
 [03:16:27] Art Bell:  
 Right.
 
-[03:16:28] Caller 33:  
+[03:16:28] Caller 31:  
 Since I was a little girl, I've always been able to see, especially if I go up to the like on a horizon, you can see the aura of the planet.
 
 [03:16:38] Art Bell:  
 I I've not been aware of that, but I would imagine it could be so.
 
-[03:16:42] Caller 33:  
+[03:16:42] Caller 31:  
 Well, it's all it's always been. My father told me that it's just part of the gift we have in our family.
 
 [03:16:49] Art Bell:  
 So I suppose our aura has turned a dark poop brown.
 
-[03:16:55] Caller 33:  
+[03:16:55] Caller 31:  
 No.
 
 [03:16:55] Art Bell:  
 No.
 
-[03:16:56] Caller 33:  
+[03:16:56] Caller 31:  
 No. No. I was what I couldn't. What I can't understand is all my life I was born in 1940. I'm 50. I'm going on 57, and what I couldn't understand is the the wave of the aura is becoming more jagged. And I was wondering if any of your people that you have on have said anything about it.
 
 [03:17:22] Art Bell:  
 No, you're the first one. but I would imagine if the planet had an aura, which I wasn't aware of, that it would be at the very least right now getting a bit jagged.
 
-[03:17:33] Caller 33:  
+[03:17:33] Caller 31:  
 It is. It's not the normal waviness of it. You know how you know how an aurora is, the waviness of the aurora.
 
 [03:17:42] Art Bell:  
 Life on on this planet, my dear, is becoming a little jagged.
 
-[03:17:46] Caller 33:  
+[03:17:46] Caller 31:  
 Wavy.
 
 [03:17:48] Art Bell:  
 Okay. Hey, listen. I'm going to give you the honors because the program is over.
 
-[03:17:53] Caller 33:  
+[03:17:53] Caller 31:  
 Wavy.
 
 [03:17:53] Art Bell:  
 We're out of time. So, from way up north in Fairbanks, Alaska.
 
-[03:18:00] Caller 33:  
+[03:18:00] Caller 31:  
 This is Fairbanks, Alaska, saying God bless you, Art Bell, and good night, the whole world.
 
 [03:18:06] Art Bell:  

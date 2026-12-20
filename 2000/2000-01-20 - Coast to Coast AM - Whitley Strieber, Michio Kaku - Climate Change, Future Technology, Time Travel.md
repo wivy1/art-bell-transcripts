@@ -585,13 +585,10 @@ Now then the question is, what about real cyber sex that you know some scientist
 Complete experience that I'm talking about.
 
 [00:47:03] Michio Kaku:  
-Then we're going to have some problems. If you ever been to a virtual reality emporium, if ever put on those clunky gloves and those clunky glasses, you'll realize that we have decades to go before we can begin to simulate real human interactions? These gloves are simply gigantic mittens with very low resolution. These glasses basically show cartoons to you,
-
-[00:47:29] Art Bell:  
-And
+Then we're going to have some problems. If you ever been to a virtual reality emporium, if ever put on those clunky gloves and those clunky glasses, you'll realize that we have decades to go before we can begin to simulate real human interactions? These gloves are simply gigantic mittens with very low resolution. These glasses basically show cartoons to you.
 
 [00:47:30] Michio Kaku:  
-So the whole sense of touch, I think, is going to take many, many decades. We're talking mid-century before we come to the ability to begin to reproduce touch the way that we feel it. Okay, but remember that cyber, I mean, sex toys have been with us ever since humans left the forest. Okay. Oh, absolutely. That hasn't replaced human interaction because we are social animals. We're social animals. We've had sex toys for millions of years, and we still reproduce. We still fall in love. We still have children. We still search for mates.
+And so the whole sense of touch, I think, is going to take many, many decades. We're talking mid-century before we come to the ability to begin to reproduce touch the way that we feel it. Okay, but remember that cyber, I mean, sex toys have been with us ever since humans left the forest. Okay. Oh, absolutely. That hasn't replaced human interaction because we are social animals. We're social animals. We've had sex toys for millions of years, and we still reproduce. We still fall in love. We still have children. We still search for mates.
 
 [00:48:01] Art Bell:  
 So we'll

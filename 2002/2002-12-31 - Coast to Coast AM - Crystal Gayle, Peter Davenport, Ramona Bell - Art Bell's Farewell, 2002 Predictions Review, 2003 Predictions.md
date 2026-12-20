@@ -86,7 +86,7 @@ Well, you know it's a way of saying thank you to you because I've enjoyed your s
 We do, we do, and you know the old one door closes, another door opens, and believe me, I'm all the way through another door already. So, my life will be busy and full and rich, and I'm looking forward to the next chapter.
 
 [00:27:39] Crystal Gayle:  
-Well, I'm excited for you, and but I, you know, I'm going to miss this part, but I know it'll be rewarding and others. Crystal, but you know, I just you know wanted to wish you a happy new year.
+Well, I'm excited for you, and but I, you know, I'm going to miss this part, but I know it'll be rewarding in others. But, you know, I just wanted to wish you a happy new year.
 
 [00:27:53] Art Bell:  
 And the very same day, it's already new. It's already the new year there, isn't it?

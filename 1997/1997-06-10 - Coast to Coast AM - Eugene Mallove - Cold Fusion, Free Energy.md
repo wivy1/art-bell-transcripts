@@ -1516,43 +1516,43 @@ Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1
 [02:38:12] Art Bell:  
 Open lines just ahead. Good morning, everybody. It's been funny how old songs come back to haunt you. Would you like to take her breath away? I know how. All right, we are going to open line radio now. Anything you want to talk about is fair game. It's up to you. So if you have something on your mind, that is what this hour is going to be devoted to. Tomorrow night, we're going to be talking to Jim Marrs, who has authored a very, very controversial book called *Alien Agenda*. I'm sure that many of you have heard about it. If not, you certainly will tomorrow night. You're not going to want to miss that. Jim Marrs and *Alien Agenda*. East of the Rockies, you're on the air. Good morning.
 
-[02:39:14] Caller 13:  
+[02:39:14] Caller 13 (Carl):  
 Good morning, sir. How are you today?
 
 [02:39:16] Art Bell:  
 I'm fine.
 
-[02:39:17] Caller 13:  
+[02:39:17] Caller 13 (Carl):  
 I have to apologize for my pick of Silver Charm.
 
 [02:39:23] Art Bell:  
 Well, you missed that one, but true to form, I didn't go bet. So, ha ha ha ha ha.
 
-[02:39:31] Caller 13:  
+[02:39:31] Caller 13 (Carl):  
 Well, I think that the other horse cheated anyway. It was illegal drafting.
 
 [02:39:36] Art Bell:  
 What? What was the other horse's name?
 
-[02:39:38] Caller 13:  
+[02:39:38] Caller 13 (Carl):  
 Gold, Touch Gold. Touch Gold. That's it. That was it. He was drafting.
 
 [02:39:43] Art Bell:  
 Yeah,
 
-[02:39:43] Caller 13:  
+[02:39:43] Caller 13 (Carl):  
 Right. Drafting around the corner there.
 
 [02:39:44] Art Bell:  
 You can't win them all.
 
-[02:39:46] Caller 13:  
+[02:39:46] Caller 13 (Carl):  
 But my unofficial prediction that I had on your prediction show, my real prediction is number 71, which hasn't occurred yet, but will. My unofficial prediction. Excuse me, I'm having trouble speaking this morning.
 
 [02:40:01] Art Bell:  
 Uh-huh.
 
-[02:40:01] Caller 13:  
+[02:40:01] Caller 13 (Carl):  
 My unofficial prediction was that you would be simulcast on TV, and na na na na. You are now, because you're old. Well, well, well. Hey, hey, hey! Don't even hot me, Bubba. You know I got you.
 
 [02:40:18] Art Bell:  

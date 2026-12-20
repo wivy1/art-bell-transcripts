@@ -766,10 +766,10 @@ Yeah, that's what I was told. He's not-he's not here now. I want to ask you. Oh,
 Go to the government at all, Terry. What I did was I did exactly the opposite. What I did was I tried to find out the scientific stuff about it. Did it scientifically make any kind of sense? And I also did-I checked naval history and, like, you know, whether the ship existed and all that kind of stuff, but I never try to go to the government itself because of the simple fact that hey, I can't believe anything they tell me because they're going to lie about it. I mean, that's why that's why I laugh at Stan Stanton Freeman and people like that that send in these Freedom of Information Act requests so they get back these papers, right? And they're all and they have all these major sections blacked out. But there is no verify. There's no guarantee that even the stuff that isn't blacked out is real.
 
 [01:07:56] Art Bell:  
-I absolutely agree with that. I really do. I'm going to
+I absolutely agree with that. I really do.
 
 [01:07:58] Marshall Barnes:  
-Know.
+I want to know.
 
 [01:07:59] Art Bell:  
 I've always thought they're damn well Freedom of Information Act or not. If it's really secret, you're not going to get anything back on it. Period.
