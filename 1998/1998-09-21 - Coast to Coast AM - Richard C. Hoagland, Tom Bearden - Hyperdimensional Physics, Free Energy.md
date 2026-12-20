@@ -439,7 +439,7 @@ The speed of light is changing.
 What?
 
 [00:28:21] Richard C. Hoagland:  
-A key prediction of the hyperdimensional model is the speed of light is not constant, and Tom and I will talk next few minutes of a whole host of experiments, from laboratory experiments here to astronomical experiments, that over the last you know century or so have proven that. In fact, there are websites I can point people to, through our website, where there are paper after paper after paper of historical changes in the speed of light, which just don't get reported by interesting coincidence.
+A key prediction of the hyperdimensional model is the speed of light is not constant, and Tom and I will talk in the next few minutes of a whole host of experiments, from laboratory experiments here to astronomical experiments, that over the last you know century or so have proven that. In fact, there are websites I can point people to, through our website, where there are paper after paper after paper of historical changes in the speed of light, which just don't get reported by interesting coincidence.
 
 [00:28:49] Art Bell:  
 Well-

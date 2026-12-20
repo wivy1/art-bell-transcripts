@@ -374,7 +374,7 @@ I don't know. I guess for some reason my brain was attuned to this, and I became
 All right. So there it began. She tossed you the keys. You told her what you knew, and then what?
 
 [00:42:39] Barry Taff:  
-Well, then she said, you know, would they like to run a study on me? Blah blah blah. And then she said, you want to work in the lab as a research assistant, right? Certainly, that you know sounds like it'd be fun, and you know you get to do different. You know, you've already learned some protocol in classes and in laboratories in college, and you know I was just about to enter graduate school. Well, I don't know. This was two years before I entered graduate school, was 1969. So it was, you know, it was a very fortunate opportunity, and I think Dr. Moss looked at me as a psychic pet.
+Well, then she said, you know, would they like to run a study on me? Blah blah blah. And then she said, you want to work in the lab as a research assistant, right? Certainly, that you know sounds like it'd be fun, and you know you get to do different. You know, you've already learned some protocol in classes and in laboratories in college, and you know I was just about to enter graduate school. Well, I don't know. This was two years before I entered graduate school, was 1969. So it was a very fortunate opportunity, and I think Dr. Moss looked at me as a psychic pet.
 
 [00:43:10] Art Bell:  
 A psychic pet.
@@ -848,7 +848,7 @@ Yeah, it was. That's the first time. That's anyway. Question for Doctor Taff. Do
 All right, that's a really good question. So many years, so many cases. Where is the hard data?
 
 [01:39:08] Barry Taff:  
-Well, that's an excellent question, and there is it's there is a multi-faceted answer. One is the phenomenon itself is transient, it's and it's extremely evasive. So that means you have to be in the right place at the right time with your instrumentation to in the attempt to document it. And then, of course, whatever it is must in some way cooperate or be responsive to your attempts. Secondly, up until recently, we didn't have the technology in mass as we do today to document this. So it'd be like the equivalent analogy or a good analogy would be that you know go to an airport, planes crash. How often have we recorded the actual crash?
+Well, that's an excellent question, and there is a multi-faceted answer. One is the phenomenon itself is transient, it's and it's extremely evasive. So that means you have to be in the right place at the right time with your instrumentation to in the attempt to document it. And then, of course, whatever it is must in some way cooperate or be responsive to your attempts. Secondly, up until recently, we didn't have the technology in mass as we do today to document this. So it'd be like the equivalent analogy or a good analogy would be that you know go to an airport, planes crash. How often have we recorded the actual crash?
 
 [01:39:49] Art Bell:  
 Oh, that's right. Almost never. Right. Very occasionally, maybe at an air show where everybody's got a camcorder focused on the- And that's about it. Otherwise, no.

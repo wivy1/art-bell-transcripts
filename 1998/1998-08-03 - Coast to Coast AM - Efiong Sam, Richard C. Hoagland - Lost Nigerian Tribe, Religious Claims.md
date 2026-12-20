@@ -953,7 +953,7 @@ But not so much from the U.S.
 No, not so much from the U.S.
 
 [01:23:35] Art Bell:  
-Well, all I can say to you is that I have listened to what you said, and I don't know that I can believe, and I don't know that I don't believe. I just I'm not. I don't know what to think. Efiong. I'm. I'm being honest with you right now. I don't. I don't know what to think.
+Well, all I can say to you is that I have listened to what you said, and I don't know that I can believe, and I don't know that I don't believe. I just I'm not. I don't know what to think. Efiong. I'm being honest with you right now. I don't know what to think.
 
 [01:23:55] Efiong Sam:  
 The reason I want you to, you know, you can find out, you know, this for yourself. You mentioned that you're going to South Africa in October or something.
