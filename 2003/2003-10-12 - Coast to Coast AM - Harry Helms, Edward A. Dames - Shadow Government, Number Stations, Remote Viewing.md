@@ -912,7 +912,7 @@ And so their anger then was from
 Another problem
 
 [01:03:39] Art Bell:  
-All right hold tight there my guest is Major Ed Dames otherwise affectionately known as Doctor Doom, and he has worked on some pretty exotic things lately. You're going to be hearing about them all night long tonight. So, in the middle of the night, like a freight train, moving through it. This is coast.
+All right hold tight there my guest is Major Ed Dames otherwise affectionately known as Doctor Doom, and he has worked on some pretty exotic things lately. You're going to be hearing about them all night long tonight. So, in the middle of the night, like a freight train, moving through it. This is Coast.
 
 [01:04:01] Ross Mitchell (recording):  
 Subscribe to After Dark. Call toll free 1-888-727-5505.
