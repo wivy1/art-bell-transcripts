@@ -34,7 +34,7 @@ Little Art, I have to say that was a fairly classic Art Bell moment to come out 
 I've seen the previews. Is it as good as it looks?
 
 [00:21:11] Ian Punnett:  
-It was fun, but you should be getting money for this, and it should be called like Indiana Jones and the Raiders of the Lost Art, because it is. It was like so many Art Bell topics rolled into one movie. You lose track of them. How many of the classic Coast to Coast storylines run through this movie?
+It was fun, but you should be getting money for this, and it should be called like Indiana Jones and the Raiders of the Lost Art, because it is like so many Art Bell topics rolled into one movie. You lose track of them. How many of the classic Coast to Coast storylines run through this movie?
 
 [00:21:33] Art Bell:  
 Well, you've seen it, not me. So-

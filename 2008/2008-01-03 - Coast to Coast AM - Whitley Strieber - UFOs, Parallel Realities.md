@@ -844,7 +844,7 @@ But what it seemed to me was happening to me last that night, the seventh, was n
 All right, we okay. We know you were awake at 2:17 because of the emails. Then you went back to bed, And other than your fingers being yanked to keep you awake, what I don't know how to put this. How can you be sure that this wasn't a dream or a nightmare, depending on how you want to describe it?
 
 [01:25:08] Whitley Strieber:  
-Well, I you know I thought about that, and one of the things that makes me think that I was wide awake is that the emails are completely cogent. They are not. There's nothing unusual about them. They're just a group of normal business emails that I would have written the next morning anyway.
+Well, I you know I thought about that, and one of the things that makes me think that I was wide awake is that the emails are completely cogent. There's nothing unusual about them. They're just a group of normal business emails that I would have written the next morning anyway.
 
 [01:25:25] Art Bell:  
 No, I've got that, but you went to bed after the 2:17 emails, right?

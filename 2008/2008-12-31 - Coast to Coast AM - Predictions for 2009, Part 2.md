@@ -286,7 +286,7 @@ Yeah, but I mean, all currency losing value. You look, there's always going to b
 I'm looking at stuff. You know, it's like what happened to all the gold. You ever wonder where all the gold went to?
 
 [00:17:45] Art Bell:  
-No, it's hanging from ears all over the world. Earrings. I don't. I have no idea, sir. The gold's you know kind of scattered around, right?
+No, it's hanging from ears all over the world. Earrings. I have no idea, sir. The gold's you know kind of scattered around, right?
 
 [00:17:55] Caller 5:  
 I think it's pretty centrally located in a few places. I think, like for example, I'd start with the Bank of England. They're at the bottom of the Federal Reserve.
@@ -451,7 +451,7 @@ I am. My name is Jim, and I am calling from Guntersville, Alabama.
 Excellent.
 
 [00:26:20] Caller 9 (Jim):  
-And my prediction is this: there was a guy called in, kind of stole my thunder, but I've got the aftermath for you. The United States will break up into regional-
+And my prediction is this: there was a guy called me and kind of stole my thunder, but I've got the aftermath for you. The United States will break up into regional-
 
 [00:26:32] Art Bell:  
 God.

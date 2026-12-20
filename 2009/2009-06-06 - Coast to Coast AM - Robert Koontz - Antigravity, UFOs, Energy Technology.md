@@ -193,7 +193,7 @@ Many other things. Oh yeah, I work nights. And when I work nights, I listen to y
 Well, you're a relative, I think, of Dean's, aren't you?
 
 [00:43:22] Robert Koontz:  
-Yeah, it's my cousin.
+Yeah, that's my cousin.
 
 [00:43:24] Art Bell:  
 Your cousin. I had the pleasure of interviewing Dean some time ago.
@@ -370,7 +370,7 @@ Yes, sir, I'm here.
 I have a feeling they may have had a power outage or something of that sort in California because you disappeared, as did the connection between this side of the world and California.
 
 [01:01:22] Robert Koontz:  
-Well, all right, I'm still here. I didn't actually disappear, but-
+Well, I'm still here. I didn't actually disappear, but-
 
 [01:01:26] Art Bell:  
 Sometimes you have to wonder. You get into some of these sensitive subjects, Robert, and you have to wonder. I wonder frequently. Anyway,

@@ -230,10 +230,10 @@ That was my fault. I leaned on the button. Forgive me.
 Okay. No no problem.
 
 [00:53:58] Albert Taylor:  
-Yeah. My fault.
+Yeah, that was my fault.
 
 [00:53:59] Art Bell:  
-I don't want to spend the whole show on this. I just kind of wanted to update people. If you're having an experience, folks, like for example Albert described, where you're absolutely paralyzed, that's the beginning. If you're having an experience where you feel this intense, I don't know what you call it, buzzing, kind of a buzzing, I would say. This is the beginning. Now you can go from there and have a full OBE and go out of your body. It'll take a little doing, but you can do it. Am I right, Albert?
+So anyway, I don't want to spend the whole show on this. I just kind of wanted to update people. If you're having an experience, folks, like for example Albert described, where you're absolutely paralyzed, that's the beginning. If you're having an experience where you feel this intense, I don't know what you call it, buzzing, kind of a buzzing, I would say. This is the beginning. Now you can go from there and have a full OBE and go out of your body. It'll take a little doing, but you can do it. Am I right, Albert?
 
 [00:54:40] Albert Taylor:  
 Yes, yes, sir. But I just don't want to leave this loose end, and because a lot of people are already frightened and terrified of this experience, without me even saying anything, and I want to tell them that yes, in the beginning I was afraid, but over a period of time I wasn't, and I and because I began to be not be afraid, I began to explore this, and years and years later, it's the most wonderful thing that has ever happened to me in my life, and not only me, people that I've talked to and taught how to do this. My mother had frightful experiences all her life, and then her seventies and eighties, she had amazing out of body experiences. So I don't want people turned off by this and thinking that it's going to be something horrific and long term, and it's not. It's going to be something wonderful. And yes, you can learn to leave your body, which I didn't know and didn't believe in, by relaxation. And I didn't know anything about meditation and all these exercises that all these shamans and mystics would do. I didn't know anything about that. All I knew is that it would happen to me normally without me trying. And it happened when I was relaxed. And it happened when my breathing was steady and that type of thing. And that's all I tried to do is duplicate that.

@@ -548,10 +548,10 @@ And I said, "Well, let's pretend there's a big red button up here on the lectern
 So I said to the other 99, "Why would you not push the button?" And they said, "We don't want our mutual funds to go down, and we don't want our taxes to go up, and we don't want our government checks to stop." Now that's what I call the red button problem, and if you look at what it's going to take to
 
 [01:15:40] Art Bell:  
-And these were the evolved.
+And these were the evolved?
 
 [01:15:42] Catherine Austin Fitts:  
-These are the evolved people. Believe it or not, that was 2000. In 2007, I was up talking to the Bioneers Conference in Alaska, and asked a group of 200 people dedicated to sustainable economies and localizing and lots of good stuff. The same question, and Art, 50% would push the red button. And for the first time in my life, I was just doing a conference in Hohenwald, Tennessee, where we were talking about reengineering the economy in a community was called financial permaculture. 100% of the audience would push the red button, but that was the first time that I was with a group of people where there was more than an 80% consensus. Now, remember, in politics in America, traditionally, it takes about an 80% consensus to bring about a real shift.
+These were the evolved people. Believe it or not, that was 2000. In 2007, I was up talking to the Bioneers Conference in Alaska, and asked a group of 200 people dedicated to sustainable economies and localizing and lots of good stuff. The same question, and Art, 50% would push the red button. And for the first time in my life, I was just doing a conference in Hohenwald, Tennessee, where we were talking about reengineering the economy in a community was called financial permaculture. 100% of the audience would push the red button, but that was the first time that I was with a group of people where there was more than an 80% consensus. Now, remember, in politics in America, traditionally, it takes about an 80% consensus to bring about a real shift.
 
 [01:16:34] Art Bell:  
 Right.

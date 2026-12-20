@@ -883,7 +883,7 @@ And I kind of went into this sort of hard to breathe, kind of like a trance like
 Were you still plastered? Were you still plastered up against the wall as the girl came by?
 
 [01:46:33] Caller 5 (Chris):  
-Well, yeah, I was, and you know, and what happened was just such a shock to me. I really kind of just forgot about what was going on, and they milled by, and you know, I just I kind of I came out of it, and the feeling went away, and I followed everybody outside the cave. And we get out of the cave, and everybody's going, "Oh, that was pretty cool." And the girls naturally going, "Well, I was so scared, that was creepy." Well, the girl, well, that was going to jump out and grab. She yeah, jumps up and says, "Well, I wasn't scared of anything. I was ready for it." And she was holding a thirty eight caliber revolver.
+Well, yeah, I was, and you know, and what happened was just such a shock to me. I really kind of just forgot about what was going on, and they milled by, and you know, I just I kind of I came out of it, and the feeling went away, and I followed everybody else out of the cave. And we get out of the cave, and everybody's going, "Oh, that was pretty cool." And the girls naturally going, "Well, I was so scared, that was creepy." Well, the girl, well, that was going to jump out and grab. She yeah, jumps up and says, "Well, I wasn't scared of anything. I was ready for it." And she was holding a thirty eight caliber revolver.
 
 [01:47:08] Art Bell:  
 Oh.

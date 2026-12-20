@@ -3215,7 +3215,7 @@ Yeah, it is pretty good. But my question for Richard was: the first plethora of 
 The Russians didn't. Hang on, the Russians didn't. We did.
 
 [03:12:38] Caller 17 (Marge):  
-What kind of problems is that causing long run? I mean, unless they find a biped or a motorcycle, I mean, they're probably going to go with that. We found fossilized microbial life, but is that going to be even remotely valid? Since we've already littered the surface with bacteria.
+What kind of problems does that cause in the long run? I mean, unless they find a biped or a motorcycle, I mean, they're probably going to go with that. We found fossilized microbial life, but is that going to be even remotely valid? Since we've already littered the surface with bacteria.
 
 [03:12:54] Richard C. Hoagland:  
 Well, if we find that any microbes we do ultimately find someday, or bigger life, has our DNA, then the ambiguity will be up there. We won't know. Did we, you know, seed Mars at some early stage in our own space program? If the DNA is different, if, as Art said, what, couple hours ago, think about the junk DNA. If that's expressed in different ways, then we'll be pretty sure that it's an indigenous Martian guy. Now, of course, in the last week or two, or maybe month, there have been a couple of papers claiming that Earth life came from Mars, which I think is more gentle, soft disclosure.
