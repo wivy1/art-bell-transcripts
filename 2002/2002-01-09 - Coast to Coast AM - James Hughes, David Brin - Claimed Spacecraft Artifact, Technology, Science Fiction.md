@@ -2236,7 +2236,7 @@ Ready.
 All right, here they come. East of the Rockies, you're on the air with David Brin. Good morning.
 
 [02:22:06] Caller 4:  
-How you guys tonight?
+How are you guys tonight?
 
 [02:22:07] Art Bell:  
 We're all right, sir. Where are you?

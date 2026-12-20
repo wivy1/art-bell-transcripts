@@ -1969,7 +1969,7 @@ Yeah. Hello, Art. This is Tim. I'm calling from Illinois, listening on WLAC.
 Yes, sir.
 
 [02:15:22] Caller 18 (Tim):  
-On the Chronovisor, you know, you made the statement that you could see anywhere from the present on back into the past with it. Correct or
+On the Chronovisor, you know, you made the statement that you could see anywhere from the present on back into the past with it. Was it correct?
 
 [02:15:31] Art Bell:  
 Actually, it went further than that. From the investigative journalist who wrote the book, we found out they saw into the future as well. Bearing in mind, this is a priest. Bearing in mind, this is a man who was adept at physics and was consulting with others who claimed that he also saw into the future. Just experimentally, they saw a bank robbery. They reported it to the police before it happened, and they stopped it. So, past and future.
