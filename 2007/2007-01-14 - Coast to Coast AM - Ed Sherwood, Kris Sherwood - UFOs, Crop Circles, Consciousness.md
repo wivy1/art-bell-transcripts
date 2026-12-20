@@ -250,7 +250,7 @@ Hello, Art.
 Hi.
 
 [00:33:36] Caller 7 (Joe):  
-There are numerous predictions in the Bible codes about great calamities in the years 2010 and 2012, and I just wanted to just wanted to see if you had talked to anybody about this, or had an opinion on it? Do you think there's something to it?
+There are numerous predictions in the Bible codes about great calamities in the years 2010 and 2012, and I just wanted to see if you had talked to anybody about this, or had an opinion on it? Do you think there's something to it?
 
 [00:33:49] Art Bell:  
 Well, I would say that the Mayans everybody really looks more to Mayans as far as 2012 is concerned. I'm not sure what the Bible says about that time span, but the Mayans certainly stopped making cal. Maybe they got fed up with making calendars. Maybe they just got sick and said, "Look, no one's ever going to get to 2012 anyway, so the hell with it. I'm not making any more calendars." Or it might mean the end of all things, the virtual end of time, and we won't know until 2012. That's all I know. West of the Rockies, Tiffany, you're on the air in Utah.
@@ -598,7 +598,7 @@ More people to do the same.
 I know, I understand that, and it works. My question, Ed and Kris, is why, if these are very advanced beings, either from our future or from some other world, some other star system, why toy around with appearing to people like Ed and Kris Sherwood and others, well-meaning people? what's what's the point of doing this as opposed to real contact? Contact with our government leaders, contact with with our civilization, official contact. What are they doing?
 
 [01:09:46] Ed Sherwood:  
-Well, there's all kinds of contact going on. Plus, multiple extraterrestrial civilizations have been testing our sociological response for decades with sightings over major centers of population. In many cases, they can see how we are. I mean, we're a very aggressive species, and we're full of unresolved issues of our own. I mean, the issue of the subject of contact is an extremely delicate thing. I think, from their perspective, especially since if you're really advanced, then you do not want to offend free will. You do not want to just arrive and start revealing how it all is, or how it is for you, and in such a way that it would make us feel very insignificant. I think that they have demonstrated now for decades, and this is this is something that's accelerating, increasing, and I think that we are all heading towards a global mass externalization of UFOs in our near future. I don't know when; I'm not putting any time on that. But just watching what is happening and looking at what's happened over the last few decades, seeing that UFOs are an increasing phenomenon, increasing over centuries of population, too. I mean, they obviously want to be seen. Some of these intelligences. I mean, how can they do some of the things we would like them to do if we cannot even acknowledge they exist? I mean, you and I and many of the listeners to this show acknowledge they exist, but
+Well, there's all kinds of contact going on. Plus, multiple extraterrestrial civilizations have been testing our sociological response for decades with sightings over major centers of population. In many cases, they can see how we are. I mean, we're a very aggressive species, and we're full of unresolved issues of our own. I mean, the issue of the subject of contact is an extremely delicate thing. I think, from their perspective, especially since if you're really advanced, then you do not want to offend free will. You do not want to just arrive and start revealing how it all is, or how it is for you, and in such a way that it would make us feel very insignificant. I think that they have demonstrated now for decades, and this is something that's accelerating, increasing, and I think that we are all heading towards a global mass externalization of UFOs in our near future. I don't know when; I'm not putting any time on that. But just watching what is happening and looking at what's happened over the last few decades, seeing that UFOs are an increasing phenomenon, increasing over centuries of population, too. I mean, they obviously want to be seen. Some of these intelligences. I mean, how can they do some of the things we would like them to do if we cannot even acknowledge they exist? I mean, you and I and many of the listeners to this show acknowledge they exist, but
 
 [01:11:33] Art Bell:  
 Well, one of the one of the reasons it's hard to acknowledge they exist is because we get fuzzy little pictures, or even even some pretty good video. And I acknowledge that you've got some pretty good video, but that's it's not enough in the modern world, and and you and I both know it. People don't accept what they cannot prove, and we have not yet proven it.
@@ -763,7 +763,7 @@ All right. Well, let's see. Let's field a couple of questions. East of the Rocki
 Yes, Art. This is Frost from Louisville, Kentucky. Twelve year listener, fourth time caller. Hello. I was curious if your guests had ever seen. I seen years ago a video of two, like you talked about that plasma lighter, or you know, if they two of them floated around a field, a wheat field, and floated around a zigzag back and forth, and all at once they stopped, come together, and then the whole entire crop circle lay down in one quick pass.
 
 [01:44:57] Ed Sherwood:  
-We know the video. Unfortunately, in our view, that was a that was a hoax. It was a well exposed hoax. The person who
+We know the video. Unfortunately, in our view, that was a hoax. It was a well exposed hoax. The person who
 
 [01:45:05] Kris Sherwood:  
 Made it, the person who made it, came out publicly.
@@ -964,7 +964,7 @@ Yes, Mister.
 Your your entire life is an insultation.
 
 [02:03:57] Caller 13 (J.C.):  
-Well, you had that man on earlier that that that was claiming to be one of my disciples was not one of my disciples. He was a liar, a Canadian operative, and he was just trying to discredit me. Let me tell you that all of my disciples are well and accounted for, except for Edna, who has been taken away from me by pornography. And that people are talking about talking to plants. That sounds actually, I thought it was a
+Well, you had that man on earlier that was claiming to be one of my disciples was not one of my disciples. He was a liar, a Canadian operative, and he was just trying to discredit me. Let me tell you that all of my disciples are well and accounted for, except for Edna, who has been taken away from me by pornography. And that people are talking about talking to plants. That sounds actually, I thought it was a
 
 [02:04:19] Art Bell:  
 I thought it was a motorcycle that took her away.
@@ -1231,7 +1231,7 @@ All right, welcome back to the Kingdom of Nye. We missed you.
 Thank you.
 
 [02:13:37] Caller 17 (Greg):  
-Basically, I'm around the corner from you over here in Northern Arizona. Back in '97, we had the Phoenix Lights. My wife and I-I would say a couple of days prior to all the hoopla-we were living here in Meadview. She woke me up to that-the sound that goes through your body-and the actual ship took. I had to. I woke up, looked out the window. Sure enough, I just had to let somebody know that has some input to the outside world that they are out there, and I think Chicago might have a little, a little enlightenment to it, along with the folks that you just had on about the crop circles. There's got to be at least fifteen percent of them are real.
+Basically, I'm around the corner from you over here in Northern Arizona. Back in '97, we had the Phoenix Lights. My wife and I-I would say a couple of days prior to all the hoopla-we were living here in Meadview. She woke me up to that-the sound that goes through your body-and the actual ship took. I had to. I woke up, looked out the window. Sure enough, I just had to let somebody know that has some input to the outside world that they are out there, and I think Chicago might have a little enlightenment to it, along with the folks that you just had on about the crop circles. There's got to be at least fifteen percent of them are real.
 
 [02:14:24] Art Bell:  
 You've got to wonder. I wonder if you, Greg. I wonder if you wonder if if some of this is being manifested by the researchers that are looking for it.

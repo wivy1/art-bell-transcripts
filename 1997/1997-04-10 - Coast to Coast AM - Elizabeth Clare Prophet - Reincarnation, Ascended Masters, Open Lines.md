@@ -1691,7 +1691,13 @@ And what what a stress reliever that is when when you know I find the openness t
 Well, I I appreciate that, sir. Thank you. You're right. I I'm leery of people and leaders who say I am the only way. I am the only path. You must follow me, and any other path is going to send you down to shovel and coal into the fire. If you follow me, I'm not so sure there's any single path. I think there are many paths For a person to become spiritual on their own, does that make sense to you? It does to me, and I know a lot of you are sitting out there saying blasphemy. There's only one true path. Well, I'm sorry, I'm not that sure. So burn me. Well, sure, we'd love to. West of the Rockies, you're on the air. Hello,
 
 [02:20:38] Caller 20 (William):  
-Art. Hi. Hey, this is William from Seattle. How you doing?
+Art.
+
+[02:20:39] Art Bell:  
+Hi.
+
+[02:20:39] Caller 20 (William):  
+Hey, this is William from Seattle. How are you doing?
 
 [02:20:41] Art Bell:  
 Fine.

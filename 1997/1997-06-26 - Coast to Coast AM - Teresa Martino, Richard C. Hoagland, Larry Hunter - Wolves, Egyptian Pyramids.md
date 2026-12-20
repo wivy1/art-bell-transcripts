@@ -361,6 +361,9 @@ Okay, is that what a mother does for cubs, or is the male that does it?
 [00:28:02] Teresa Martino:  
 They both do it.
 
+[00:28:03] Art Bell:  
+They both do it?
+
 [00:28:05] Art Bell:  
 Both do it. Okay.
 
@@ -970,8 +973,14 @@ It was sad for me too. It was sad. It's like a family letting go of a family mem
 [01:09:02] Art Bell:  
 And she was doing fine.
 
+[01:09:05] Teresa Martino:  
+Yeah.
+
+[01:09:05] Art Bell:  
+She made it?
+
 [01:09:07] Teresa Martino:  
-Yeah, she made it. Yes, she did.
+Yes, she did.
 
 [01:09:09] Art Bell:  
 How did she react to you when you saw her again after all that time?

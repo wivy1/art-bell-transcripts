@@ -142,7 +142,7 @@ All the research I've done.
 All right. All right. Can't beat that. Not that kind of research. All right. So, ma'am, I'll go right ahead.
 
 [00:11:17] Caller 4 (Sharon):  
-Well, this is Sharon calling from Winnipeg, Canada, and I can't believe the luck I have in getting through to you. But I just, I just want to take a minute and just comment. You know, when you're talking about how people can use the smartphone to download Skype, right?
+Well, this is Sharon calling from Winnipeg, Canada, and I can't believe the luck I have in getting through to you. But I just want to take a minute and just comment. You know, when you're talking about how people can use the smartphone to download Skype, right?
 
 [00:11:32] Art Bell:  
 Sure.
@@ -555,7 +555,7 @@ No.
 No. All right, but yourself and your wife off to a place where you think you might survive this thing. That's how are you going to feel if it doesn't happen?
 
 [00:35:22] Caller 5 (Ronald):  
-Actually, I'll feel happy because I have an after plan too, and we'll and we'll treat it like a nice two week vacation, and maybe we will get into Telos. But at least I know I will give myself the best chance to survive. I'm not tied down to a job. I can. I'm a writer, a movie maker. I write books about this kind of thing and make movies about it.
+Actually, I'll feel happy because I have an after plan too, and we'll treat it like a nice two week vacation, and maybe we will get into Telos. But at least I know I will give myself the best chance to survive. I'm not tied down to a job. I can. I'm a writer, a movie maker. I write books about this kind of thing and make movies about it.
 
 [00:35:40] Caller 7 (Michelle):  
 Okay, let me. Ah, there we go.
@@ -1176,7 +1176,7 @@ I don't know. I see a lot of things coming. I see the financial collapse as a po
 I haven't seen from Alex Jones. I haven't seen any of the elite disappear. Save Rick Perry, who just bailed out today. I mean, the rest of them are prepared to go on CNN here in a few days, right? Have a big debate. So they're still there.
 
 [00:59:35] Caller 16 (Johnny):  
-Yeah, the whole thing seems to kick off really on the 13th. It's a 13th is the beginning of Rosh Hashanah. It's Rosh Hashanah, and it's also a partial solar eclipse. And then it goes to like the 28th, but the the real the real person who kicked all this off was Jonathan Cahn, and he would be a great guest with you. I mean, he's just his his stuff is very prophetic in nature. He's basically saying we are under judgment, and that's where that's where I think Ron he's worried about like one video that says we're going to get by easier.
+Yeah, the whole thing seems to kick off really on the 13th. It's a 13th is the beginning of Rosh Hashanah. It's Rosh Hashanah, and it's also a partial solar eclipse. And then it goes to like the 28th, but the the real the real person who kicked all this off was Jonathan Cahn, and he would be a great guest with you. I mean, he's just his his stuff is very prophetic in nature. He's basically saying we are under judgment, and that's where I think Ron he's worried about like one video that says we're going to get by easier.
 
 [01:00:13] Art Bell:  
 Wait a minute! This would be God's judgment.
@@ -1424,7 +1424,7 @@ Thanks for having me on the air again.
 I'm very welcome.
 
 [01:15:11] Caller 19 (Nathan):  
-It's great to hear your voice. I'm sorry, I get I get so stoked that you answer the phone, I kind of like draw a blank and.
+It's great to hear your voice. I'm sorry, I get so stoked that you answer the phone, I kind of like draw a blank and.
 
 [01:15:17] Art Bell:  
 Well, as anybody looking at Periscope can see, I'm the only one here. Some guy earlier sent me an email saying he wanted to pay me to come and be an intern. I don't know what he would do.
@@ -2059,7 +2059,7 @@ This is the last night.
 All right.
 
 [01:36:42] Caller 24 (Marcy):  
-It's the best one. And well, I went past all the things, sat in the in the stall, did my business, and sure enough, the chute, bang, bang, bang, and here come the steps, the footsteps down the stairs. And this time, I'm going to find out what this is. And as the I heard it go around the corner and down the last set of stairs, I got up and peeked around the corner. There's this fellow dressed in khaki color janitor outfit with a little crushed hat on his hat, just walking down the steps. He is holding a push broom by its neck, letting the handle bang on each step as he went down the steps to the bottom floor. I think this ghost had a sense of humor. I talked to the nuns the next day, and I told them my story, and they looked at me and they said, "Well, you were just dreaming." I said, "No, no, no." And then I got one of those nun looks, like, "No more, not going to ask anymore." And I thought, "Okay." So anyway, that's my little ghost story.
+It's the best one. And well, I went past all the things, sat in the stall, did my business, and sure enough, the chute, bang, bang, bang, and here come the steps, the footsteps down the stairs. And this time, I'm going to find out what this is. And as the I heard it go around the corner and down the last set of stairs, I got up and peeked around the corner. There's this fellow dressed in khaki color janitor outfit with a little crushed hat on his hat, just walking down the steps. He is holding a push broom by its neck, letting the handle bang on each step as he went down the steps to the bottom floor. I think this ghost had a sense of humor. I talked to the nuns the next day, and I told them my story, and they looked at me and they said, "Well, you were just dreaming." I said, "No, no, no." And then I got one of those nun looks, like, "No more, not going to ask anymore." And I thought, "Okay." So anyway, that's my little ghost story.
 
 [01:37:48] Art Bell:  
 That was it, huh?

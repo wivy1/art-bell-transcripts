@@ -820,10 +820,10 @@ I do. I'm wondering if their decision not to come on opposite Richard Hoagland w
 All right. Good. I'm glad. I'm glad you brought that up. I found, and I I asked both these gentlemen, I guess Don actually, if they would be willing to come on with Richard Hoagland or, for that matter, Tom Van Flandern. And their response to me was, I thought, very reasonable, and that is that, well, actually, no, that those gentlemen had been on by themselves, and that they would like to have the opportunity to present their case to the public alone. And I found that a compelling argument, and that's why it is the way it is right now. But I will ask you gentlemen whether you would be willing to appear with anybody who would of of that sort, Richard Hoagland, Tom Van Flandern, or perhaps somebody else who would take a different side and have an adult debate. Would either one of you or both of you consider that?
 
 [01:57:10] Don Savage:  
-Well, let me take that. I think that's a very good question. This is I'm Don Savage from from NASA. I certainly wouldn't rule that out. I am not qualified to debate scientific merits of theories and things of that nature, but I would certainly be happy to talk to to anybody about what our policies are and what our missions are and the kinds of things that we have have done in terms of research and the things we plan to do with space astronomy and and. Okay, that's not. like to engage in debate. I don't know what would be gained by that, but I certainly would would have a good exchange of ideas.
+Well, let me take that. I think that's a very good question. This is I'm Don Savage from from NASA. I certainly wouldn't rule that out. I am not qualified to debate scientific merits of theories and things of that nature, but I would certainly be happy to talk to to anybody about what our policies are and what our missions are and the kinds of things that we have have done in terms of research and the things we plan to do with space astronomy and and. Okay, that's not. like to engage in debate. I don't know what would be gained by that, but I certainly would would have a good exchange of ideas. I wouldn't rule it out.
 
 [01:57:54] Art Bell:  
-I wouldn't rule it out. Okay, that's a maybe at least. East of the Rockies, you're on the air with Don Savage and Ray Villard. Where are you, please? Yeah,
+Okay, that's a maybe at least. East of the Rockies, you're on the air with Don Savage and Ray Villard. Where are you, please? Yeah,
 
 [01:58:02] Caller 3:  
 I'm from Chicago, Illinois.

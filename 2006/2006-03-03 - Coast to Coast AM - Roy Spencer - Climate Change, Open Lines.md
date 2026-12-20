@@ -125,7 +125,7 @@ Huh.
 About forty percent or better. That's incredible. And so you know, many of these countries that you're talking about really are going to contribute very, very heavily. And as you point out, we've we've become a little better. I mean, California's a little cleaner. Some of our lakes and our water is cleaned up a little bit, and things are generally, I would say, admittedly better here. But then you've got Eastern Europe, you've got all of Asia, you've got all these emerging technological nations, and so I guess what we all want to know is if you take that natural cycle and then you're 50 percent a man's hand, and you look at the possibilities, no, the probabilities with with climate modeling or whatever, do you and Dr. Hansen disagree on the on the probable outcome, the effects for mankind if we continue on the same path, which obviously you believe we will?
 
 [00:13:30] Roy Spencer:  
-I think he believes that the the climate system is more sensitive to extra CO2 than I believe it is. Probably by, I'm guessing, but let's say maybe at least a factor of two. And of course, then you've got people who think that there are these tipping points where you know the the system is really sensitive beyond some point and it and it warms uncontrollably. I basically do not believe in in that theory. But then you know this is an area of science that we don't have perfect knowledge of, so it's almost like anything is possible.
+I think he believes that the the climate system is more sensitive to extra CO2 than I believe it is. Probably by, I'm guessing, but let's say maybe at least a factor of two. And of course, then you've got people who think that there are these tipping points where you know the the system is really sensitive beyond some point and it warms uncontrollably. I basically do not believe in in that theory. But then you know this is an area of science that we don't have perfect knowledge of, so it's almost like anything is possible.
 
 [00:14:10] Art Bell:  
 You're talking about a kind of a a feedback loop.
@@ -164,7 +164,7 @@ No, no, no, no. I'm sorry. What I was asking about was the fact that it was so d
 Well, I would be surprised if it was equal everywhere. In fact, if it was equal everywhere, I guess that would look to me more like global warming, uniform everywhere. Whereas if it's more regional, you think of natural cycles because you know natural cycles typically-you know-they cause droughts one place and heat waves another place. You know, you expect to see some, quite a bit of variability geographically. So, to me, that doesn't tell me anything really about whether it's natural or man-made, just to say that it's so much more at the pole. But I guess you're thinking about the feedback we were talking about, right?
 
 [00:19:02] Art Bell:  
-Well, to some degree, but I mean, the fact that it is increasing at a at a faster rate there than, for example, here-if we have one degree, they have what three or four.
+Well, to some degree, but I mean, the fact that it is increasing at a faster rate there than, for example, here-if we have one degree, they have what three or four.
 
 [00:19:13] Roy Spencer:  
 Definitely warmed more towards the pole. Yes, it has.
@@ -209,7 +209,7 @@ Is just so profound, and that means rain systems. And in order to build rain sys
 Well, I know you worked in the oceanic area a little bit, and so while we're on the subject of ocean currents, you know, there is this theory. Actually, it's a bit more than a theory now that this this current, which warms Europe or keeps Europe relatively temperate, is beginning to splinter and slow up. Now, again, this could, of course, be a natural cycle or something. But if it were to stop, then I guess Europe would be about like Labrador. Is that is that accurate or inaccurate?
 
 [00:23:18] Roy Spencer:  
-Well, you know, if if the current were to stop, yeah, there would be there would be huge changes. I'm one of the people that believes that that's simply not possible. Partly because the fluid of the atmosphere and ocean is a gigantic heat engine, and one of the one of the functions of this heat engine is to take excess excess energy that's built up in the tropics from the extra sunlight in the tropics and transport it to the poles. And as long as the Earth keeps turning, and as long as the tropics, you know, keep getting more sunlight than the poles, I just don't see any way to stop that. Now, that's not to say that there can't be changes in all of these currents, you know, all of the little smaller structures that are occurring, you know, like the Labrador Current, right? You know, there's all these different currents that are part of the ocean circulation, and those can meander and change on all kinds of time scales-weeks, months, years, even decades.
+Well, you know, if if the current were to stop, yeah, there would be huge changes. I'm one of the people that believes that that's simply not possible. Partly because the fluid of the atmosphere and ocean is a gigantic heat engine, and one of the one of the functions of this heat engine is to take excess excess energy that's built up in the tropics from the extra sunlight in the tropics and transport it to the poles. And as long as the Earth keeps turning, and as long as the tropics, you know, keep getting more sunlight than the poles, I just don't see any way to stop that. Now, that's not to say that there can't be changes in all of these currents, you know, all of the little smaller structures that are occurring, you know, like the Labrador Current, right? You know, there's all these different currents that are part of the ocean circulation, and those can meander and change on all kinds of time scales-weeks, months, years, even decades.
 
 [00:24:17] Art Bell:  
 To what degree?
@@ -713,7 +713,7 @@ Yeah, yeah. So I dodge, I dodge the question, and then all the senators laugh at
 I see. So well, that is a pressure of a kind, though, isn't it?
 
 [01:05:07] Roy Spencer:  
-Yeah, it is. But I I could understand their position that I'm only speaking on what I'm an expert in and so I I played that game. It was their rules. That's fine with me. But then I decided to leave. Now Jim Hansen is still there, but he has he has political power. I mean, he has he's done more than anybody probably in the world in terms of bringing global warming into the consciousness of humanity. You know, it started with him testifying for Al Gore back in eighty eight or eighty nine, whatever it was. And he's a very good scientist, so he he could take the risk. I mean, I they wouldn't be able to fire him without a huge political backlash.
+Yeah, it is. But I I could understand their position that I'm only speaking on what I'm an expert in and so I I played that game. It was their rules. That's fine with me. But then I decided to leave. Now Jim Hansen is still there, but he has political power. I mean, he has he's done more than anybody probably in the world in terms of bringing global warming into the consciousness of humanity. You know, it started with him testifying for Al Gore back in eighty eight or eighty nine, whatever it was. And he's a very good scientist, so he he could take the risk. I mean, I they wouldn't be able to fire him without a huge political backlash.
 
 [01:05:51] Art Bell:  
 Oh, that would be bad.
@@ -797,7 +797,7 @@ Does it deserve? Do you think it might deserve something along the lines of a Ma
 Well, I think that makes a certain amount of sense. Yes.
 
 [01:11:50] Art Bell:  
-Huh. All right. Have you have you written? You've done a lot of writing for a lot of journals, very prestigious journals. Do you do you write about this sort of thing?
+Huh. All right. Have you have you written? You've done a lot of writing for a lot of journals, very prestigious journals. Do you write about this sort of thing?
 
 [01:12:03] Roy Spencer:  
 On policy, just in generalities. One technology that I've been real interested in, and which is apparently they're going to start construction of it in Australia soon, is called a solar chimney or solar tower.
@@ -973,7 +973,7 @@ I see.
 The magnetic polarity.
 
 [01:25:56] Art Bell:  
-I see. Well, that could come and do one of many many things. I mean, it could be as innocuous as, well, the the compass suddenly points south instead of north. It could be that innocuous, and nothing more would occur, and then others believe that entire continents would shift their locations. Now, of course, there is evidence to point to the fact that entire continents have done that before. In fact, if you take the landmasses of the world and you push them all together, like puzzle pieces, they pretty much fit together real well, telling us that at one time they were they were one, and they're puzzle pieces now. So, who knows? Wildcard line, you're on the air. Good morning.
+I see. Well, that could come and do one of many many things. I mean, it could be as innocuous as, well, the the compass suddenly points south instead of north. It could be that innocuous, and nothing more would occur, and then others believe that entire continents would shift their locations. Now, of course, there is evidence to point to the fact that entire continents have done that before. In fact, if you take the landmasses of the world and you push them all together, like puzzle pieces, they pretty much fit together real well, telling us that at one time they were one, and they're puzzle pieces now. So, who knows? Wildcard line, you're on the air. Good morning.
 
 [01:26:48] Caller 3:  
 Good morning, Art. Nice to hear your voice again.
@@ -985,7 +985,7 @@ Thank you.
 Yeah, great guest yet tonight. Now, there's nothing more important topic than our environment.
 
 [01:26:57] Art Bell:  
-I believe that is true. Now, it is the most important topic. How do how do you feel about it? You know the the question of where do you think all of this is is leading, and when?
+I believe that is true. Now, it is the most important topic. How do you feel about it? You know the the question of where do you think all of this is is leading, and when?
 
 [01:27:10] Caller 3:  
 Yeah, good good good good question. What what I feel is that you have a lot of people who've done a lot of research, a lot of people working for the government, and all of them have the same thing in common. They're all gagged. Okay, now a lot of them can't talk about it. Now, if it was a good thing and we're safe, they'd be talking. But they're all gagged, so that tells you there's something really wrong.
@@ -1129,10 +1129,10 @@ That's an old picture of Abydos.
 That sure is cute.
 
 [01:34:42] Art Bell:  
-I, you know, I've got five. In fact, they're ramming their little heads against my door as we speak. And I, I, I really have a conundrum here because if I let them in, they go behind my console and probably throw me off the air, ripping and chewing and running on wires. And if I don't let them in, all I hear is bang, bang, bang, bang, trying to get in. They don't understand that every now and then I have to disappear in a room and work.
+I, you know, I've got five. In fact, they're ramming their little heads against my door as we speak. And I really have a conundrum here because if I let them in, they go behind my console and probably throw me off the air, ripping and chewing and running on wires. And if I don't let them in, all I hear is bang, bang, bang, bang, trying to get in. They don't understand that every now and then I have to disappear in a room and work.
 
 [01:35:09] Caller 6 (Lewis):  
-Isn't there some way you can you can kind of cat-proof things in the control room to where you can interact with them.
+Isn't there some way you can kind of cat-proof things in the control room to where you can interact with them.
 
 [01:35:18] Art Bell:  
 I don't mean to laugh, but if you've ever seen the wires that trans, that they're going back and forth. Even if something goes wrong, even I have a very difficult time tracing it out, and it's not documented. It's been built up over many years with changes here and changes there. So the answer to your question is...
@@ -1324,7 +1324,7 @@ There was an article in the USA Today where some, and this guy had a string of l
 Yes.
 
 [01:42:44] Caller 8 (John):  
-And he wrote an article stating that they took data on the two days following nine eleven, where basically all airplanes were grounded in the country, and he and he said that those two days after nine eleven, the temperature for those days was a degree below the the average for those same two days of the year over the last two decades.
+And he wrote an article stating that they took data on the two days following nine eleven, where basically all airplanes were grounded in the country, and he said that those two days after nine eleven, the temperature for those days was a degree below the the average for those same two days of the year over the last two decades.
 
 [01:43:06] Art Bell:  
 That's fascinating. It doesn't exactly make sense to me. I would have thought with the number of contrails, and there was a satellite picture taken not long ago of the southeast U.S. and it showed the contrails. I mean, they were laid down, sir, in such a tight grid that it had to be reflecting a high percentage of the sunlight that otherwise would have hit the Earth. I mean, it was actually that serious. Satellite photograph. So you would think the opposite that if there's cloud cover where there would not normally be, that would actually it it would cool, right?
@@ -1387,7 +1387,7 @@ All right, you better do it real quick.
 Okay, we've got coronal mass ejections affecting the solar wind, affecting the ionosphere, affecting electromagnetic capacitance effect that directly interfaces through the work of Michael Persinger from Laurentian University and ongoing studies. Neurological behavior is totally directly interrelated. So to say that by affecting the ionosphere, you don't affect climate, you don't affect like the behavioral circumstances.
 
 [01:47:36] Art Bell:  
-You think that's you think that's all wrong. Okay, I've I've got it, and so that's the bone effect that he's talking about, and I I think that could well be absolutely correct. We all have, I believe, some magnetite in our brains. We all have some magnetite in our brains, and would we be affected by something as basic as a shift in the Schumann frequency, do you do you think we would be that we would collectively kind of have this impending feeling of, you know, something big about to happen, and specifically to do with the climate? Yeah, I I I do agree with that. East of the Rockies, you're on the air. Hi.
+You think that's you think that's all wrong. Okay, I've I've got it, and so that's the bone effect that he's talking about, and I I think that could well be absolutely correct. We all have, I believe, some magnetite in our brains. We all have some magnetite in our brains, and would we be affected by something as basic as a shift in the Schumann frequency, do you think we would be that we would collectively kind of have this impending feeling of, you know, something big about to happen, and specifically to do with the climate? Yeah, I I I do agree with that. East of the Rockies, you're on the air. Hi.
 
 [01:48:25] Caller 10 (Jeffrey):  
 Good morning, Art.
@@ -1402,7 +1402,7 @@ Jeffrey from Nashville.
 Yes, sir.
 
 [01:48:29] Caller 10 (Jeffrey):  
-Wilson, I I'm an amateur meteorologist, and I've been studying a lot of lot of theories in the area, but I have to say that a portion of the global warming is from factories and automobiles and airplanes. Then another position of it is actually coming from natural Earth. We have gone through a standard warm cycle and we're getting warmer and warmer. As we get to a point, on the highest point of the warming cycle, like you put warm water in an ice tray in the freezer to cause it to freeze.
+Wilson, I I'm an amateur meteorologist, and I've been studying a lot of theories in the area, but I have to say that a portion of the global warming is from factories and automobiles and airplanes. Then another position of it is actually coming from natural Earth. We have gone through a standard warm cycle and we're getting warmer and warmer. As we get to a point, on the highest point of the warming cycle, like you put warm water in an ice tray in the freezer to cause it to freeze.
 
 [01:49:10] Art Bell:  
 Yes.
@@ -1474,7 +1474,7 @@ Morning, Art. Hi. It's fabulous to be on the show. I want to thank you very much
 All right.
 
 [01:53:13] Caller 12:  
-And my comment is thus: Why are we even arguing about it? If there's even a five to ten percent chance that human activities have contributed to this, people need to understand that we're playing in a serious end game here. And the people in control, the politicians and the the corporate men at the top of the of the ladder, they understand this, and we need to understand this.
+And my comment is thus: Why are we even arguing about it? If there's even a five to ten percent chance that human activities have contributed to this, people need to understand that we're playing in a serious end game here. And the people in control, the politicians and the the corporate men at the top of the ladder, they understand this, and we need to understand this.
 
 [01:53:34] Art Bell:  
 I agree with you. It's a hell of an end game,
@@ -1546,7 +1546,7 @@ Well, when I was 14 years old, I was abducted with two other my friends in Portl
 Why not?
 
 [01:56:45] Caller 13:  
-Well, because it would be really hard to put it in the emotional human terms. I mean, I could I could explain a little bit of it, but one of them they they gave us a couple warnings.
+Well, because it would be really hard to put it in the emotional human terms. I mean, I could explain a little bit of it, but one of them they they gave us a couple warnings.
 
 [01:56:55] Art Bell:  
 So it wasn't it wasn't just you.
@@ -1908,7 +1908,7 @@ Yeah.
 What do you mean blacked out?
 
 [02:12:55] Caller 20:  
-There used to be a station playing the show, but it was it was taken off the air. And as far as I know,
+There used to be a station playing the show, but it was taken off the air. And as far as I know,
 
 [02:13:01] Art Bell:  
 Oh yeah, those things do happen. Well, well,
@@ -2076,7 +2076,7 @@ But I enjoy the show, and you guys do a great job.
 I I appreciate the comments. Thank you. Well, what we try and do on this program is stuff that other people won't do. Well, that's why we get in trouble, you know, like with the Canadian station or whatever it was, and then there was something else about some political comment and probably got us taken off somewhere else, you know. But that's our job. Our job is to walk on the edge, and when you walk on the edge, you're gonna tick people off every now and then. That's all there is to it. You get them angry. That's life. Doesn't mean we yank back from the edge. We will continue to cover whatever needs, or we feel needs to be covered. You know, without regard to the consequences. West of the Rockies, you're on the air. Hello.
 
 [02:17:36] Caller 22:  
-Hello, Trey. Hi. It's been a long, been a long time listening to you. It's an honor to finally get to speak with you.
+Hello, Trey. Hi. It's been a long time listening to you. It's an honor to finally get to speak with you.
 
 [02:17:41] Art Bell:  
 Glad you're here, sir. Where are you?
@@ -2148,7 +2148,7 @@ Having you on the line is like, geez, what do I want to talk with New World Orde
 Do you what do you think would happen in our world? What different kind of world we would have, sir, if we had no religion?
 
 [02:21:17] Caller 23:  
-Oh, paradise! Paradise for starters is little things, is like respecting a tree, maybe not eating meat. People that eater like eating meat four or five times a week. Like I just think so much comes with so much comes with it. Like it's here for us. This is this. You know, it's normal to eat meat. No, it's not.
+Oh, paradise! Paradise for starters is little things, is like respecting a tree, maybe not eating meat. People that eater like eating meat four or five times a week. Like I just think so much comes with it. Like it's here for us. This is this. You know, it's normal to eat meat. No, it's not.
 
 [02:21:38] Art Bell:  
 Well, I eat meat.
