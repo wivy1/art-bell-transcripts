@@ -1232,7 +1232,7 @@ Well, I'm not sure that I agree with that. I really have problems with that beca
 Yes.
 
 [01:51:47] Seth Shostak:  
-And it's always either there are no pictures when the craft are fairly nearby, or there are pictures but the craft are very far away. Now after sixty years, you got to say, isn't that remarkable? And the radars very seldom pick up the sorts of things that are seen visually.
+And it's always either there are no pictures when the craft are fairly nearby, or there are pictures but the craft are very far away. Now after sixty years, you've got to say, isn't that remarkable? And the radars very seldom pick up the sorts of things that are seen visually.
 
 [01:52:05] Art Bell:  
 Well, but Seth, we already have aircraft that defy radar. If we wanted to,
@@ -1274,7 +1274,7 @@ Well, the ones that come to mind are the ones made from the space shuttle, where
 Actually, I would probably say that the sightings really took off after we exploded the first atomic bomb, and that's about right.
 
 [01:54:11] Seth Shostak:  
-Well, that's okay too. All right, so that's another two years, right? 1945. So, so we've had sixty years of this, a little more than sixty years. Add sixty years to 1492, right? So now we're talking about you know 1552, and start asking the North American natives, "Do you think you're being visited by Europeans?" You know, they probably wouldn't be sitting around debating it and arguing the merits of the case. They knew.
+Well, that's okay too. All right, so that's another two years, right? 1945. So we've had sixty years of this, a little more than sixty years. Add sixty years to 1492, right? So now we're talking about you know 1552, and start asking the North American natives, "Do you think you're being visited by Europeans?" You know, they probably wouldn't be sitting around debating it and arguing the merits of the case. They knew.
 
 [01:54:41] Art Bell:  
 No. Although, actually, you can go right back to the Stone Age, and there were some interesting scrawlings, very interesting scrawlings in stone. So, these sightings may have been going on for as long as we're able to record them.
