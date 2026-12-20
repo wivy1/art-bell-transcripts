@@ -61,7 +61,7 @@ The episode you've got coming up on November 7, which is a very interesting date
 Right.
 
 [00:08:08] Art Bell:  
-Now, a lot of what you do and a lot of what I do parallel in a lot-you know-in a lot of areas, as you're well aware, I'm sure that that probably has something to do with why you had me on a Millennium episode, which we will talk about. But the sixth extinction. There have been rumors running all rampant across the internet of something that may not be so nice that might happen on November 7th. Now they're probably nothing but rotten rumors, but it's interesting that you would pick that date for the first show and call it the sixth extinction. Are you aware of those rumors? Have you heard them?
+Now, a lot of what you do and a lot of what I do parallel in a lot-you know-in a lot of areas, as you're well aware, I'm sure that that probably has something to do with why you had me on a Millennium episode, which we will talk about. But the sixth extinction. There have been rumors running all rampant across the internet of something that may not be so nice. It might happen on November 7th. Now they're probably nothing but rotten rumors, but it's interesting that you would pick that date for the first show and call it the sixth extinction. Are you aware of those rumors? Have you heard them?
 
 [00:08:48] Chris Carter:  
 In fact, you are the first person to tell me of these rumors. I see. Please tell me.
@@ -1462,7 +1462,7 @@ Yeah, well that was the first time that I believed I abused my powers.
 Oh,
 
 [01:58:48] Uri Geller:  
-You see, Art. Once again, I came from a very poor family and had nothing when I was a child. I lived with my mother in a one-room apartment. So when I started traveling the world, I decided one day to walk into a London casino.
+You see, Art. Once again, I came from a very poor family and we had nothing when I was a child. I lived with my mother in a one-room apartment. So when I started traveling the world, I decided one day to walk into a London casino.
 
 [01:59:06] Art Bell:  
 Makes sense to me.

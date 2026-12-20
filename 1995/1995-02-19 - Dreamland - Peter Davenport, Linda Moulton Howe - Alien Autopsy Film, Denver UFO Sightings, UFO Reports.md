@@ -1038,7 +1038,7 @@ Peter Davenport. Peter, are you there?
 I am here.
 
 [01:11:14] Art Bell:  
-All right, lot of calls for you, Peter. Let us begin with our new live station in Hawaii. Where are you calling from? Hello there. Oh, wait a minute. Wait a minute. Let's try it now. Are you there?
+All right, a lot of calls for you, Peter. Let us begin with our new live station in Hawaii. Where are you calling from? Hello there. Oh, wait a minute. Wait a minute. Let's try it now. Are you there?
 
 [01:11:26] Caller 13:  
 Yes, sir, I am.
@@ -1220,7 +1220,7 @@ Well, as an ordinary citizen, I find all of this to be a little scary. And I was
 Well, thank you.
 
 [01:19:29] Caller 16 (Justin):  
-I wish I could do what you are doing,
+I wish I could do what you were doing.
 
 [01:19:31] Peter Davenport:  
 But it's hard work, Justin.

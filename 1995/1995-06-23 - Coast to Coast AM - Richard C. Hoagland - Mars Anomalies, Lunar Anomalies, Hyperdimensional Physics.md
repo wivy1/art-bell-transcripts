@@ -2024,7 +2024,13 @@ Okay.
 The, the bottom line is that there are two space programs. There's the program for the insiders, and then there's the one we get to see. There's the fun and games of going up and visiting the Russians.
 
 [01:52:18] Art Bell:  
-Yeah, I, I can really believe that. I mean, I'm sure. Well, the data is showing us. I'm sure it's true.
+Yeah, I, I can really believe that. I mean, I'm sure.
+
+[01:52:21] Richard C. Hoagland:  
+Well, the data is showing us.
+
+[01:52:22] Art Bell:  
+I'm sure it's true.
 
 [01:52:23] Richard C. Hoagland:  
 You know, and, and the question is, when are we going to get mad enough to take back control of NASA and establish the Space Act, which is an extraordinary important document, which was supposed to guarantee openness and accountability.
@@ -2146,10 +2152,10 @@ Why don't you- Why don't- Why don't you give out your fax number? And, and so yo
 Oh, thanks. Okay. Well, the Mars mission fax is 201-271-1703. That's 201-271-1703.
 
 [01:57:07] Art Bell:  
-And that's, that's active right now. That's-
+And that's, that's active right now.
 
 [01:57:09] Richard C. Hoagland:  
-Twenty-four hours a day.
+That's twenty-four hours a day.
 
 [01:57:10] Art Bell:  
 In other words, you're sitting by it.

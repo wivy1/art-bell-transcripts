@@ -126,7 +126,7 @@ A lifetime.
 In a lifetime 400 times. I'm not sure I could maintain my sanity, which probably is in doubt when you claim abduction. Anyway, I'm actually not sure I could hang on to it. I mean that would be such a disruption of a person's life that how do they live?
 
 [00:20:31] David Jacobs:  
-They don't remember any of them, and the ones that I see or other serious researchers see are the people who have bleed-through memories and remember some events happening to them and don't know what those events were. And I want them. They want to find out. They've been thinking about it for years, and they just need to find out what happened that time when they were driving along the highway and they were in one spot, and then it was they were it was two hours later, and they were in the same spot. And they think about that, and they think about that, and they want to clear it out. They want to find out. Generally speaking, with the questionnaire I have on my website, they've undergone a whole lot of other things that they don't attach to abductions. But abductees answer these kinds of questions in huge percentages, and non-abductees usually just say no. And so, it's a clandestine phenomenon. And the first, and when you're secretive, the first thing that you have to do to maintain secrecy is prevent the person who's being abducted from remembering it. That's why it's so difficult to do, and why you have to have hypnosis, and why more people aren't coming forward. Although there's thousands and thousands and thousands have already come forward, and so getting a message and remembering the message, like I said, it makes no sense.
+They don't remember any of them, and the ones that I see or other serious researchers see are the people who have bleed-through memories and remember some events happening to them and don't know what those events were. And I want them. They want to find out. They've been thinking about it for years, and they just need to find out what happened that time when they were driving along the highway and they were in one spot, and then it was two hours later, and they were in the same spot. And they think about that, and they think about that, and they want to clear it out. They want to find out. Generally speaking, with the questionnaire I have on my website, they've undergone a whole lot of other things that they don't attach to abductions. But abductees answer these kinds of questions in huge percentages, and non-abductees usually just say no. And so, it's a clandestine phenomenon. And the first, and when you're secretive, the first thing that you have to do to maintain secrecy is prevent the person who's being abducted from remembering it. That's why it's so difficult to do, and why you have to have hypnosis, and why more people aren't coming forward. Although there's thousands and thousands and thousands have already come forward, and so getting a message and remembering the message, like I said, it makes no sense.
 
 [00:21:58] Art Bell:  
 Well, all right, then I'm taking it that you generally put a person under hypnosis, and that's the only way they remember what happened, right?
@@ -197,7 +197,7 @@ Wow!
 Which was actually a gift to humanity because nobody could then claim that other guys who said they were taking sperm from me, well, they just picked it up from the Barney and Betty Hill story. They couldn't say that.
 
 [00:32:01] Art Bell:  
-Well, if you look at, for example, Whitley Strieber, something very embarrassing happened there as well. And Whitley is such an honest, straightforward guy that he talks about it, and it's not easy for him, Doctor Jacobs, not easy at all. He's very emotional, very about it, very upset about it. But he's he tells the truth, and he takes a lot of heat, a lot of heat.
+Well, if you look at, for example, Whitley Strieber, something very embarrassing happened there as well. And Whitley is such an honest, straightforward guy that he talks about it, and it's not easy for him, Doctor Jacobs, not easy at all. He's very emotional, very about it, very upset about it. But he tells the truth, and he takes a lot of heat, a lot of heat.
 
 [00:32:28] David Jacobs:  
 Right. Well, but for Barney Hill, it was the Barney Hill story was- Betty and Barney made into a movie in 1975, a TV movie, and a best-selling- Of course, Whitley's book *Communion* was a best-selling book too.
@@ -206,7 +206,7 @@ Right. Well, but for Barney Hill, it was the Barney Hill story was- Betty and Ba
 That's right.
 
 [00:32:44] David Jacobs:  
-But before Whitley, there nobody could blame it on Barney in terms of they their memories were confused because they saw the TV movie or whatever was you know it just wasn't there.
+But before Whitley, there nobody could blame it on Barney in terms of their memories were confused because they saw the TV movie or whatever was you know it just wasn't there.
 
 [00:32:58] Art Bell:  
 I see.
@@ -284,7 +284,7 @@ I don't know, unknown name and an unknown number, and I'm going to pull this thi
 And? That was?
 
 [00:40:32] David Jacobs:  
-That's unusual. And what it was was a guy who I had talked with. I had four sessions with him, I think it was. His name was Bernard, and he told me that he had just remembered that he had a friend, and this was a really good friend of his named Eric, and Eric was it was a great friend of his. It was his best friend, and you know he just never remembered him before. But yeah, Eric, yeah, and he didn't know what Eric's last name was, and he didn't know where Eric was from, or whether he was married, or whether he worked, or anything like that. But he'd known Eric, and Eric was really a good friend of his, and so, which of course makes no sense whatsoever. It's senseless. You can't have your best friend and no, not know his last name,
+That's unusual. And what it was was a guy who I had talked with. I had four sessions with him, I think it was. His name was Bernard, and he told me that he had just remembered that he had a friend, and this was a really good friend of his named Eric, and Eric was a great friend of his. It was his best friend, and you know he just never remembered him before. But yeah, Eric, yeah, and he didn't know what Eric's last name was, and he didn't know where Eric was from, or whether he was married, or whether he worked, or anything like that. But he'd known Eric, and Eric was really a good friend of his, and so, which of course makes no sense whatsoever. It's senseless. You can't have your best friend and no, not know his last name,
 
 [00:41:26] Art Bell:  
 Right.
@@ -394,7 +394,7 @@ You know, all you're going to do is say, "Oh, this is a really good person. I'll
 It's a good point.
 
 [00:49:23] David Jacobs:  
-It's a difficult situation all the way around. And what this book is about is the processes and the pure and the procedures and the bureaucracy involved with settling people down on Earth and letting them blend in and how do they do that and what do they do and how you know how is that accomplished and it's a whole world unto itself.
+It's a difficult situation all the way around. And what this book is about is the processes and the procedures and the bureaucracy involved with settling people down on Earth and letting them blend in and how do they do that and what do they do and how you know how is that accomplished and it's a whole world unto itself.
 
 [00:49:48] Art Bell:  
 Okay, these are amazing, amazing things you're saying, and so I've got to ask you, how do you know that these abilities you speak of are for real? How do you know this?
@@ -406,7 +406,7 @@ Well, like I said, one woman who I've known for who I've been working with since
 That's right,
 
 [00:51:09] David Jacobs:  
-And so therefore, there's no reason whatsoever to come to me at all and take the chance that I myself am some sort of goofball who's going to use their real names and send it right to the New York Times or something like that. So, but they're taking that chance because they desperately will want to know what has been happening to them throughout the course of their entire lives, and they can't figure it out, and they need to have help by a person who can help them figure it out. There's and there's no reason to do that if they're faking it. They never tell anybody afterwards. They never write a letter, an article saying, "See, I faked it. It's great." See, this guy Jacobs, he's a jerk. He fell for it. That just doesn't happen.
+And so therefore, there's no reason whatsoever to come to me at all and take the chance that I myself am some sort of goofball who's going to use their real names and send it right to the New York Times or something like that. So, but they're taking that chance because they desperately will want to know what has been happening to them throughout the course of their entire lives, and they can't figure it out, and they need to have help by a person who can help them figure it out. And there's no reason to do that if they're faking it. They never tell anybody afterwards. They never write a letter, an article saying, "See, I faked it. It's great." See, this guy Jacobs, he's a jerk. He fell for it. That just doesn't happen.
 
 [00:51:58] Art Bell:  
 All right, all right. But let me be again. I want to be straight on this. So you're basing your claims on the fact that you have been told this by person after person after person under hypnosis that has been abducted or complains that they were abducted, right?
@@ -933,7 +933,7 @@ There's another woman sitting next to her. The bus pulls up, the other woman get
 Yes.
 
 [01:50:37] David Jacobs:  
-So the caretaker says to him, "Sit back." So he sits back a little bit, but he's sort of ramrod straight. And the caretaker urges him, "You know what's wrong with you? Just sit back." And he doesn't. He doesn't want to. And then the abductee realizes what's going on, and she says, "No, no, you're not going to fall through the back of it, it's got a backing in inside the upholstery, inside the covers, and you won't fall through." So he gets up and he walks around to the back of the chair and he feels the back of the chair. He says, "Oh, I see. Okay, yeah." And then he gets back on that chair and he slowly, slowly slides back, and then he slowly hits the back, and it's okay.
+So the caretaker says to him, "Sit back." So he sits back a little bit, but he's sort of ramrod straight. And the caretaker urges him, "You know what's wrong with you? Just sit back." And he doesn't. He doesn't want to. And then the abductee realizes what's going on, and she says, "No, no, you're not going to fall through the back of it, it's got a backing inside the upholstery, inside the covers, and you won't fall through." So he gets up and he walks around to the back of the chair and he feels the back of the chair. He says, "Oh, I see. Okay, yeah." And then he gets back on that chair and he slowly, slowly slides back, and then he slowly hits the back, and it's okay.
 
 [01:51:19] Art Bell:  
 So a teaching moment. All right.
