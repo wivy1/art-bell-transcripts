@@ -2705,7 +2705,7 @@ Take care, my friend.
 And good night, America, from the high, high desert.
 
 [03:23:07] Art Bell:  
-Richard, those in the mountains.
+Richard, those are the mountains.
 
 [03:23:10] Richard C. Hoagland:  
 That's true.

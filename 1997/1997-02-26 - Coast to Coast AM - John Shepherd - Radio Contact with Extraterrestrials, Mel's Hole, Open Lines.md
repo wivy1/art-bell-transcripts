@@ -881,13 +881,13 @@ That's it. That's precisely it. There's that one in a million, or one in a thous
 Yeah. Well, maybe. West of the Rockies, you're on the air with John Shepherd. Hello.
 
 [01:17:18] Caller 5 (Abe):  
-Hello. This Abe from Seattle.
+Hello. This is Abe from Seattle.
 
 [01:17:19] Art Bell:  
 Yes, sir.
 
 [01:17:20] Caller 5 (Abe):  
-Had a couple questions for John and one for you, Art.
+I've got a couple questions for John and one for you, Art.
 
 [01:17:22] Art Bell:  
 All right.

@@ -1005,13 +1005,13 @@ Okay.
 I'm just saying you've asked me about Earth changes, and then you can make the comparison yourself.
 
 [02:02:35] Art Bell:  
-Go go
+Go ahead.
 
 [02:02:35] Courtney Brown:  
-However you
+However you want.
 
 [02:02:36] Art Bell:  
-Want. Indeed,
+Indeed.
 
 [02:02:38] Courtney Brown:  
 There definitely are climatic differences changes that are coming. We are, and I write about these in my book Cosmic Voyage in in quite detail. Whether that's involved with a jet stream changing or something else, you know, those are those are things that I'm, you know, those are details that I we've not looked at. All right, I don't know. But the point is that the climatic changes that are coming are not just climate in the terms of global warming, ozone stuff, and things like that. But the fundamental driver of this whole thing is our population on the planet. And in the book Cosmic Voyage, I we have I report remote viewing, extensive remote viewing that goes as far as 400 years out in the future. Yes. And what we do know, this may sound strange, but it's true. The future is not deterministic. It's not set in stone. It's probabilistic. Now, what this exactly means, we're not sure. But we do know that the future can change. That's why we have the future, future beings. Say yourself, you could be looking at a flying saucer and not realize that a future version of yourself is actually the pilot. So how could you be afraid of yourself? But the point is that the future actually can interact with the past, and the timeline can change. All right. So what I'm going to say is, I we have seen some dramatic changes on the planet that are very

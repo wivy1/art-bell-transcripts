@@ -95,10 +95,10 @@ It's the biggest question of all.
 That's right.
 
 [00:10:47] Art Bell:  
-And you're saying there certainly is a continuity of life. Now, is I have a whole bunch of questions about reincarnation. Is it an endless process or
+And you're saying there certainly is a continuity of life. Now, is I have a whole bunch of questions about reincarnation. Is it an endless process?
 
 [00:10:59] Elizabeth Clare Prophet:  
-Not endless?
+No, it's not endless.
 
 [00:11:00] Art Bell:  
 It's not endless.

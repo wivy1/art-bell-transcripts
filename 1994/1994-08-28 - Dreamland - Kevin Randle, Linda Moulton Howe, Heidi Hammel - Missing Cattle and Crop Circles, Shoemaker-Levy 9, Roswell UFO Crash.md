@@ -868,7 +868,7 @@ Bakersfield. All right, KNZR. Kevin, what about it? What about this reluctance? 
 [01:07:18] Kevin Randle:  
 I think that's part of it. I think part of it is the natural inertia of the government to declassify anything that has been classified. I think part of it is studies done by the government that suggest that if we announced that there were alien civilizations, there would be some sort of a reaction by the by the people. 
 
-I know that the Brookings Institution did a study in 1962 where they interviewed representatives of various disciplines such as anthropologist, economist, theologian. What would happen if if there was a confrontation between people of Earth and an alien
+I know that the Brookings Institution did a study in 1962 where they interviewed representatives of various disciplines such as anthropologists, economists, theologians. What would happen if there was a confrontation between people of Earth and an alien
 
 [01:07:53] Art Bell:  
 Race?
