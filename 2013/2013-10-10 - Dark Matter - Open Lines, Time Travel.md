@@ -858,7 +858,7 @@ Well, you get that cold and that-that much snow, they can't move around. They ca
 Where?
 
 [01:02:04] Caller 18:  
-I was in New Mexico, going between Santa Rosa and Las Vegas. I was headed up the hill, and I come up over this hill. I'm a truck driver, and over this hill, and I've got real good bright lights on my truck. But I saw there's a white house on one side and a white barn on the other side, and both of them have these outdoor lights. And I saw a shadow coming across the house there, and I thought, "Man, this headed right for the road," you know. So the hair on the back of my head is standing up right now; it still freaks me out. But I saw this shadow coming across this house, and it got my attention because it was headed for the road. And sure enough, that dude walked right across the road, right in front of me. He's probably 100 yards in front of me when he walked.
+I was in New Mexico, going between Santa Rosa and Las Vegas. I was headed up the hill, and I come up over this hill. I'm a truck driver, and I come up over this hill, and I've got real good bright lights on my truck. But I saw there's a white house on one side and a white barn on the other side, and both of them have these outdoor lights. And I saw a shadow coming across the house there, and I thought, "Man, this headed right for the road," you know. So the hair on the back of my head is standing up right now; it still freaks me out. But I saw this shadow coming across this house, and it got my attention because it was headed for the road. And sure enough, that dude walked right across the road, right in front of me. He's probably 100 yards in front of me when he walked.
 
 [01:02:53] Art Bell:  
 All right. Describe the dude.

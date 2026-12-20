@@ -643,10 +643,10 @@ It really works.
 Oh, they really work, and they're very very lightweight. I mean, it's nothing more than a very thick plastic wrap actually, but it's strong. It's got some strength to it. Well, I had pulled this out, and it was all in a little package, you know, all folded up in a little package, and I, it's kind of a silvery gold color, and I, I'm sitting there with my cameras and putting kind of stuff back in the pack, and I'm thinking, what am I going to do? Now what am I going to do? It's an hour and a half back to my Jeep, from walking comfortably when I arrived. Now I'm crawling on the ground. What am I going to do? So I thought, well, I gotta take this body, and I'm in my mind. I'm thinking I gotta take this body and put it somewhere where the animals won't get to it.
 
 [01:02:57] Art Bell:  
-You know, I think I would have been afraid to touch the.
+You know, I think I would have been afraid to touch it.
 
 [01:02:59] Jonathan Reed:  
-Well, I was afraid to touch it. I was in fear of everything, but my mind logically said, "Cover it up, cover it up," so I don't even have to look at it at this moment.
+Well, I was. I was afraid to touch it. I was in fear of everything, but my mind logically said, "Cover it up, cover it up," so I don't even have to look at it at this moment.
 
 [01:03:13] Art Bell:  
 That I get.

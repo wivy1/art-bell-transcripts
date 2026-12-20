@@ -144,10 +144,10 @@ I guess not.
 Really, it's this black cube-shaped thing that comes out of a cloud-it's pretty amazing. I'm surprised that you would not have seen it.
 
 [00:24:08] Richard Dolan:  
-Well, I mean, I'm doing a lot of different projects right now, so. Is it totally recent or fairly recent?
+Well, I mean, I'm doing a lot of different projects right now, so. Is it totally recent or...
 
 [00:24:15] Art Bell:  
-Yes, it is. Yeah, yeah.
+Fairly recent. Yes, it is. Yeah, yeah.
 
 [00:24:16] Richard Dolan:  
 I'm sure I would have come across it. I don't know. I don't really know what to say about that. I get, you know, people show me UFO videos every, several every week. I mean, I'm constantly being asked to comment, and it's funny to me because I mean, other than the fact that I write about the subject and I've looked at a lot of UFO video. I'm really not any more of an expert on detecting fakes than the next guy out there. There are people who are really skilled at it, and I'm not particularly one of them, but I do get shown these things all the time.
