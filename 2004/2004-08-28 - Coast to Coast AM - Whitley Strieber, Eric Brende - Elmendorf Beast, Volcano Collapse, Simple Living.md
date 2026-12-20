@@ -685,7 +685,7 @@ The train did take her right by Walden Pond, though. I guess that was her idea o
 So you just made sure that she'd die for you before you popped it.
 
 [01:08:45] Eric Brende:  
-Well, I guess it was, you know, it was it just sort of happened that way. Maybe it was conveniently timed.
+Well, I guess it was, you know, it just sort of happened that way. Maybe it was conveniently timed.
 
 [01:08:53] Art Bell:  
 What was her life like prior to your popping this question?
@@ -885,7 +885,7 @@ To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The fir
 [01:28:05] Art Bell:  
 It is and Eric Brende. And by the way, how much more technological can you? I tell you what, I got so interested in what Eric was saying that I blew right through the last break. I mean, I'm just absolutely fascinated with this because I'm struggling, really struggling, to get it, and I don't exactly get it yet. I mean, why would anybody, anybody throw away everything that's modern-the internet, television, radio, even electricity, light? I mean, all the very basic things that we use to live today, just totally toss them and start a completely different lifestyle. And maybe I've got one answer to that myself. Anyway, back to Eric Brende and all of this in a moment. Absolutely fascinating. I really mean that.
 
-And you would have to understand the lifestyle that I lead. I mean, I am absolutely 100% admittedly immersed in technology. In fact, tomorrow night, I just can't wait to tell you about something that's going on in the ham bands. These mysterious, long-delayed echoes that cannot possibly be because radio goes at the speed of light, so you can't have an echo that comes back to you 20 seconds later. It's impossible. But let me tell you, it's happening, and so I'm dying to tell you about that. That you know, that's the kind of thing I'm immersed in, right? And my wife, well, Ramona spends a lot of time these days watching her favorite reality TV series on the net, streaming video, Big Brother, and so we're just so deeply involved in the technological world that you might as well cut off our right arm if you took all that away from us. And so I just, you know, you went into a world that I can't even comprehend, Eric. Listen, would you? What would you say are the three key inventions of the last century that have radically impacted America?
+And you would have to understand the lifestyle that I lead. I mean, I am absolutely 100% admittedly immersed in technology. In fact, tomorrow night, I just can't wait to tell you about something that's going on in the ham bands. These mysterious, long-delayed echoes that cannot possibly be because radio goes at the speed of light, so you can't have an echo that comes back to you 20 seconds later. It's impossible. But let me tell you, it's happening, and so I'm dying to tell you about that. That you know, that's the kind of thing I'm immersed in, right? And my wife, well, Ramona spends a lot of time these days watching her favorite reality TV series on the net, streaming video, Big Brother, and so we're just so deeply involved in the technological world that you might as well cut off our right arm if you took all that away from us. And so I just, you know, you went into a world that I can't even comprehend, Eric. Listen, what would you say are the three key inventions of the last century that have radically impacted America?
 
 [01:30:38] Eric Brende:  
 The automobile, the computer, and the television.
@@ -1769,7 +1769,7 @@ Can I ask another quick one?
 Sure.
 
 [02:28:00] Caller 3 (Sherry):  
-What about the outside people that emerge into that type of setting? Don't you feel that's kind of a regression? And I know I understand that every once in a while we need to step back and you know take a look at the big picture before we can move forward. You know, if we got a certain problem that we need to work through, but to me it almost seems like you're regressing. Is there a specific reason, or was there something that possibly you felt like you missed out on as a child that might have brought you to this curiosity?
+What about the outside people that emerge into that type of setting? Don't you feel that's kind of a regression? And I understand that every once in a while we need to step back and you know take a look at the big picture before we can move forward. You know, if we got a certain problem that we need to work through, but to me it almost seems like you're regressing. Is there a specific reason, or was there something that possibly you felt like you missed out on as a child that might have brought you to this curiosity?
 
 [02:28:44] Eric Brende:  
 Well, I missed out on a lot of things as a child because I was in such a televisionized environment growing up, and my father was so preoccupied with his technology and his profession that yes, I did crave to have real human contact and do something real with my body and not feel cut off. And for that very reason, for me, it was not a regression at all. It was a way to progress and recover things that had been that technology had deprived me of.

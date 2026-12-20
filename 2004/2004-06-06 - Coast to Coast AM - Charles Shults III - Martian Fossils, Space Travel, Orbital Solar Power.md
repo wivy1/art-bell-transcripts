@@ -365,7 +365,7 @@ Thank you. I and I didn't mean that as a compliment to myself. Just by well pres
 The British have a way, don't they?
 
 [00:30:59] Art Bell:  
-They do. And somebody sent me an email and said, you know, it's interesting. Even if you're getting BS, if it comes with a British accent, it adds authenticity to it somehow, credibility. And I thought about it. That's really true. And that's not at all saying that it was BS because I thought it was. It was absolutely fascinating. The whole concept of civilizations eventually coming to an understanding that they're doomed, and then believing in reincarnation, leaving a message for themselves. God, fascinating stuff.
+They do. And somebody sent me an email and said, you know, it's interesting. Even if you're getting BS, if it comes with a British accent, it adds authenticity to it somehow, credibility. And I thought about it. That's really true. And that's not at all saying that it was BS because I thought it was absolutely fascinating. The whole concept of civilizations eventually coming to an understanding that they're doomed, and then believing in reincarnation, leaving a message for themselves. God, fascinating stuff.
 
 [00:31:32] Caller 5 (Michael):  
 Well, I thought it was too, and he is very well researched in what he does. Now there is some criticism that could be offered from a philosophical standpoint. His attempt to kind of blend together Christianity and reincarnation. I mean, just from a neutral position.

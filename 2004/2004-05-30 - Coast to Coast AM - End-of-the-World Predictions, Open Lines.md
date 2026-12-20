@@ -1615,7 +1615,7 @@ Well, I think that there are helpful benign spirits out there watching over us. 
 Do you think then, just before the Russian president, in a moment of madness, presses the button, those benign spirits would grab his arm and stop him?
 
 [01:25:09] Caller 23:  
-Well, well, that's a good question. I think I guess it kind of gets back to what's supposed to be happening with us. If it's meant to be, I guess. That almost sounds like a cop out, but I think that if it's meant to be, it's meant to be. I'm not going to really spend too much time worrying about it. So I don't know. One of the things I wanted to say to you very, very quickly. I'm sorry. Thank you very much for helping me get an A in my computer class. I did a presentation on BPL.
+Well, well, that's a good question. I guess it kind of gets back to what's supposed to be happening with us. If it's meant to be, I guess. That almost sounds like a cop out, but I think that if it's meant to be, it's meant to be. I'm not going to really spend too much time worrying about it. So I don't know. One of the things I wanted to say to you very, very quickly. I'm sorry. Thank you very much for helping me get an A in my computer class. I did a presentation on BPL.
 
 [01:25:40] Art Bell:  
 Oh. Oh, did you really?

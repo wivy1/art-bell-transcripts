@@ -363,7 +363,7 @@ Well, it's empirical right now. It's very, very difficult. We're not yet that ad
 But you believe we will find that correlation when we get.
 
 [00:56:36] Maurice Cotterell:  
-We've got a correlation. I mean, in my books, if you, if readers read any of my books.
+We've got a correlation. I mean, in my books, if readers read any of my books.
 
 [00:56:41] Art Bell:  
 No, I meant we'll find a real verifiable when we get far enough in genetics, we're going to bump into this.

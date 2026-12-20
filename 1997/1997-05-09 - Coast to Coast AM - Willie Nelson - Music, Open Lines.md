@@ -131,10 +131,10 @@ All right, we're a big country, and our country seems like it feeds a lot of the
 First of all, you need someone on the land who loves the land. That's important.
 
 [00:10:35] Art Bell:  
-I believe
+I believe that.
 
 [00:10:36] Willie Nelson:  
-That. If you have someone there who feeds his family from the land, who drinks the water from the well, there's a good chance he will take better care of that soil than some big corporate conglomeration whose owners are somewhere in Spain on a boat or something. They could give a damn less about what's happening to that soil. Every civilization that's gone under in the past has gone under for the inability to feed its people, soil erosion. Now, the state of Iowa, the last hundred years, has lost 50% of its topsoil. So it doesn't take a you know a great mathematician to figure it all out.
+If you have someone there who feeds his family from the land, who drinks the water from the well, there's a good chance he will take better care of that soil than some big corporate conglomeration whose owners are somewhere in Spain on a boat or something. They could give a damn less about what's happening to that soil. Every civilization that's gone under in the past has gone under for the inability to feed its people, soil erosion. Now, the state of Iowa, the last hundred years, has lost 50% of its topsoil. So it doesn't take a you know a great mathematician to figure it all out.
 
 [00:11:18] Art Bell:  
 Ah, you know you're right about that, and I don't know how much you get a chance to hear, but there's some pretty horrible things going on in a lot of our waterways right now because of mass use of pesticides and other things that appeared to be activating organisms that are eventually not going to be real friendly to people at all.
@@ -167,31 +167,31 @@ Well, that's problem they're having down in North Carolina right now. Very sever
 And Missouri and Nebraska. I mean, it's everywhere it's happening. But in North and South Carolina, it's the limelight now. The people down there are fighting it, and there's some great guys down there really working hard to keep it from happening. You know.
 
 [00:15:09] Art Bell:  
-I I gotta presume since you did this song that I love so much, the high one. God, I love that song.
+I gotta presume since you did this song that I love so much, the Highwayman. God, I love that song.
 
 [00:15:15] Willie Nelson:  
 Hi.
 
 [00:15:16] Willie Nelson:  
-Song. Jimmy Webb wrote
+That's the song Jimmy Webb wrote.
 
 [00:15:17] Art Bell:  
-It. Jimmy Webb.
+Jimmy Webb?
 
 [00:15:18] Willie Nelson:  
 Jimmy Webb wrote that song.
 
 [00:15:20] Art Bell:  
-And what got all of you? I mean, that's quite quite a collection of the big names: Waylon Jennings, you, Johnny Cash, Chris Christopherson. What got you all together?
+And what got all of you? I mean, that's quite quite a collection of the big names: Waylon Jennings, you, Johnny Cash, Kris Kristofferson. What got you all together?
 
 [00:15:32] Willie Nelson:  
-Well, it started out that John was doing a Christmas show in Switzerland, and he had asked Waylon and me and Chris to come over and be on the show, and in fact, we were having our pictures made, the photo session, and the photographer asked Waylon, said, "What are y'all going to Switzerland for to do a Christmas show?" And Wayland said, "Because that's where Jesus was born." And the guy said, "Okay."
+Well, it started out that John was doing a Christmas show in Switzerland, and he had asked Waylon and me and Kris to come over and be on the show, and in fact, we were having our pictures made, the photo session, and the photographer asked Waylon, said, "What are y'all going to Switzerland for to do a Christmas show?" And Wayland said, "Because that's where Jesus was born." And the guy said, "Okay."
 
 [00:16:05] Art Bell:  
 Okay.
 
 [00:16:05] Willie Nelson:  
-And went on. You know, he never thought it, but anyway, we went over there to do this Christmas show with John and June, and we had a lot of fun. And we decided maybe when John came back, he was going to do an album, so he wanted me to go in and sing some songs with him. So then we got in there, and Waylon and Chris showed up, Johnny Rodriguez, and we started recording.
+And went on. You know, he never thought it, but anyway, we went over there to do this Christmas show with John and June, and we had a lot of fun. And we decided maybe when John came back, he was going to do an album, so he wanted me to go in and sing some songs with him. So then we got in there, and Waylon and Kris showed up, Johnny Rodriguez, and we started recording.
 
 [00:16:29] Art Bell:  
 The Highwayman, the lead song. That's that's about reincarnation.
@@ -855,7 +855,7 @@ Oh, I hope you do, sir. My second question for your millions of fans: please con
 Oh yeah.
 
 [00:53:39] Willie Nelson:  
-Well, there's a movie now that since you brought it up, there's a movie coming out at the end of this month called "Gone Fishing" with me and Joe Pesci and Danny Glover.
+Well, there's a movie now that since you brought it up, there's a movie coming out at the end of this month called "Gone Fishin'" with me and Joe Pesci and Danny Glover.
 
 [00:53:48] Caller 3 (Robert):  
 Oh, that's great, Willie.
@@ -867,10 +867,10 @@ Oh, no kidding, Willie. Do you like? How do you feel about about about motion pi
 Oh, I enjoy doing it. It's a lot of fun, especially you know if it's something that I think I can do. And if I can't do it, then I'd rather not not even try it.
 
 [00:54:08] Art Bell:  
-What's Gone Fishing about?
+What's Gone Fishin' about?
 
 [00:54:10] Willie Nelson:  
-Gone Fishing is a comedy. Joe Pesci and Danny Glover are grew up together in Connecticut, and they were always getting in trouble. And they grew up fishing; became big fishing fans. And they came to Florida. They won a fishing contest, and they came to Florida. And it's the story of what all the trouble they get into in the Everglades.
+Gone Fishin' is a comedy. Joe Pesci and Danny Glover grew up together in Connecticut, and they were always getting in trouble. And they grew up fishing; became big fishing fans. And they came to Florida. They won a fishing contest, and they came to Florida. And it's the story of what all the trouble they get into in the Everglades.
 
 [00:54:37] Art Bell:  
 You know, I've done a little bit of television, and what I want to ask you is this: It's like when I went and did some TV. I did my part, and I had no idea what the overall picture was until I got to see it on TV myself.
@@ -2070,7 +2070,7 @@ Yes, sir.
 And Mr. Nelson, I think you're the one of the coolest guys to ever walk the face of the earth, and I mean it sincerely. Even if you don't like Willie Nelson, you you know dang well you're the coolest guy. I was just wondering, though. what are some of the newer singer songwriters today that you respect or listen to, and and also I want to know want to know a I one of my guys I like a lot who has a lot of respect for you is Steve Earle and if you could say a few words about him.
 
 [01:43:47] Willie Nelson:  
-Well, first of all, yeah, Steve Earle is is is a great writer and he's one of those younger guys that I would you know say him and Rodney Crowell and of course to me Kristoffson is still a young guy so but but the real young guys I really don't know who they are. I don't know who's writing these songs these days.
+Well, first of all, yeah, Steve Earle is is is a great writer and he's one of those younger guys that I would you know say him and Rodney Crowell and of course to me Kristofferson is still a young guy so but but the real young guys I really don't know who they are. I don't know who's writing these songs these days.
 
 [01:44:10] Caller 19 (Gary):  
 Well, I saw you guys do that on Austin City Limits with Billy Joe Shaver and Kimmy Rhodes, and she was kind of new to me, and I really liked her a lot.
