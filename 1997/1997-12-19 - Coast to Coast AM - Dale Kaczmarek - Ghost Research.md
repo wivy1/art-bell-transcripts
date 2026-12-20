@@ -362,7 +362,7 @@ That strong.
 That strong. This home was only a few years old at the time. It was a brand new home in a brand new subdivision. They tried every possible natural way to find out what was going on, including calling in Commonwealth Edison, the electric company. They called in the gas company. They called in the builders. They called in people from all different areas to try to figure out what was going on. See if there were power surges, subterranean gas that might have been causing this problem. Everything was negative. It was checking out to be perfectly normal.
 
 [01:01:50] Art Bell:  
-All right, we are at the bottom there, and we'll pick this up as we come back. Well, the web page revived itself, so you can go up there and take a look at that photograph now. It is back. I was about a half hour there. I just couldn't get in. Probably net traffic. It's `www.artbell.com`, and it's the studio cam shot you're going to want to look at. Any analysis, opinion is welcome. I'm Art Bell, and this is
+All right, we are at the bottom there, and we'll pick this up as we come back. Well, the web page revived itself, so you can go up there and take a look at that photograph now. It is back. I was about a half hour there. I just couldn't get in. Probably net traffic. It's `www.artbell.com`, and it's the studio cam shot you're going to want to look at. Any analysis, opinion is welcome. I'm Art Bell, and this is Coast to Coast AM.
 
 [01:02:59] Ross Mitchell (recording):  
 New Mexico, dial 1-800-618-8255. That's 1-800-618-8255. Now again, here's Art.
