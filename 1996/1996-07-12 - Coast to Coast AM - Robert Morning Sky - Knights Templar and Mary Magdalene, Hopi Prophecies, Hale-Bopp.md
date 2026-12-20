@@ -502,10 +502,10 @@ Yeah, I love your show. I've been listening to you for a couple of years, and I 
 Yes.
 
 [00:53:03] Caller 5 (Cheryl):  
-With the group, and I really enjoyed it. I got kind of shy and took off real quick afterwards because it was terribly interesting, and I did a lot of reading Zecharia Sitchin's books, and really enjoy your show and really enjoy learning. All
+With the group, and I really enjoyed it. I got kind of shy and took off real quick afterwards because it was terribly interesting, and I did a lot of reading Zecharia Sitchin's books, and really enjoy your show and really enjoy learning.
 
 [00:53:18] Art Bell:  
-Right, well, we'll just take that as a thank you. And there you are, wildcard line. You are on the air with Robert Morning Sky. Hi.
+All right, well, we'll just take that as a thank you. And there you are, wildcard line. You are on the air with Robert Morning Sky. Hi.
 
 [00:53:27] Caller 6 (Richard):  
 Hello.

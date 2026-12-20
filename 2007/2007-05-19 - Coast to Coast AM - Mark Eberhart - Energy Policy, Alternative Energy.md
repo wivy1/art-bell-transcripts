@@ -546,7 +546,7 @@ Yeah, Rich from Arizona.
 Yes.
 
 [00:35:13] Caller 14 (Rich):  
-Yeah. You know, I've seen that movie you're talking about, and I think the name of that movie was The Abyss.
+Yeah. You know, I've seen that movie you're talking about. Am I thinking the name of that movie would be The Abyss?
 
 [00:35:21] Art Bell:  
 No. Wait. Sphere. I think it was called Sphere.

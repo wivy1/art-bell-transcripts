@@ -1755,10 +1755,10 @@ But on the other hand, if you look down the strand of time, John, if you can loo
 [03:39:30] John Hogue:  
 Well, you know, it's in the question. I sense there's a- there's basically- there's always death and rebirth, and, and there are cycles. There are golden ages and dark ages, and we're at pretty much the bottom now of a dark age, and we're going to start rising out of it in the next few centuries, according to the Indian mystic Meher Baba.
 
-By 700 years from now, we will be- the whole world will be an enlightened paradise. It'll peak then, 700 years from now, and then, then we'll- you know, we take for granted the enlightenment. We take for granted how beautiful it is, and then naturally, you start sinking into another cycle, and go into the dark. And it seems, seems that this is the way it is here in this certain plane of existence. It seems to be a classroom that goes up and down, and, and- I
+By 700 years from now, we will be- the whole world will be an enlightened paradise. It'll peak then, 700 years from now, and then, then we'll- you know, we take for granted the enlightenment. We take for granted how beautiful it is, and then naturally, you start sinking into another cycle, and go into the dark. And it seems, seems that this is the way it is here in this certain plane of existence. It seems to be a classroom that goes up and down, and, and-
 
 [03:40:25] Art Bell:  
-See at the bottom of each one of those cycles you're talking about. I see one of those doors.
+I see at the bottom of each one of those cycles you're talking about. I see one of those doors.
 
 [03:40:31] John Hogue:  
 Oh, yes! Oh, absolutely! I mean, there is a choice for extinction or, or to continue. Definitely, it's almost like if it's a person who's like kind of the Peter Pan syndrome. You know, the human race is like a person- can be described as like a person who's never really wanted to grow up, and now is facing the issues of adulthood, and and on some level reaches a crisis where they either go, “I'm going to commit suicide,” or “I'm going to grow up and, and deal with my problems.”

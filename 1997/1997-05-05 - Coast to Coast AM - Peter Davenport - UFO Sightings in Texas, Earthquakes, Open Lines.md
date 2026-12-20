@@ -313,10 +313,10 @@ I have something that is absolutely unbelievable.
 Where are you?
 
 [00:31:22] Caller 5:  
-I am in Ventura, California. All
+I am in Ventura, California.
 
 [00:31:26] Art Bell:  
-Right. Well, this is the home of the unbelievable. So.
+All right. Well, this is the home of the unbelievable. So.
 
 [00:31:31] Caller 5:  
 It was on Channel Four News, NBC.
@@ -1372,10 +1372,10 @@ Hello, Art. Hi. Hi. I wanted to call and just give your listeners some backgroun
 All right, where are you?
 
 [01:35:04] Caller 30:  
-I'm in North Carolina. All
+I'm in North Carolina.
 
 [01:35:07] Art Bell:  
-Right, I'm trying to hold this line open for people listening to Philadelphia.
+All right, I'm trying to hold this line open for people listening to Philadelphia.
 
 [01:35:10] Caller 30:  
 Right. Well, that's what I'm getting you from. I'm getting you on 1210, a very strong signal here, about 10, 10 ten over S nine here in you

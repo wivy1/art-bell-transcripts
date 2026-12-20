@@ -883,7 +883,7 @@ That you think it'll come pretty early in the year?
 Yeah. Mm-hmm.
 
 [00:53:09] Art Bell:  
-And you think it'll be one of the final? Well, let's see. Would that come really early in the year, or do you think it would come before the president leaves office?
+And do you think it'll be one of the final? Well, let's see. Would that come really early in the year, or do you think it would come before the president leaves office?
 
 [00:53:19] Caller 16 (Manny):  
 Yeah, before he leaves office, I think.
