@@ -4242,7 +4242,6 @@ Yeah. I'll see you later. Curtis has really been going berserk lately, but only 
 [03:13:04] Caller 46 (Cindy Lou):  
 Hello.
 
-[03:13:04] Caller 46 (Cindy Lou):  
 Hello. Good morning, Art.
 
 [03:13:06] Art Bell:  

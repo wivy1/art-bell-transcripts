@@ -286,7 +286,6 @@ No, I'm saying I don't think so.
 [00:13:39] Art Bell:  
 Oh, thank you.
 
-[00:13:39] Art Bell:  
 But I mean, a lot of people do. They say that. I get emails, I get faxes, and they are convinced I am the Antichrist.
 
 [00:13:49] Alex Heard:  

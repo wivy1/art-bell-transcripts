@@ -677,7 +677,7 @@ Well, now I said, what the hell? And I really I'd rather not say the entire thin
 I say it. Well, look, listen to me now. Just your repeating it does not constitute doing the deal again, so you don't have to worry about that. You can tell us what you said.
 
 [01:22:49] Caller 15 (Chris):  
-Well, that's a good point. All right, Art. I said, if just you know, if life would pick up, if the misery would stop, I will sell my soul. And I don't. I didn't like I said. I didn't think anything would really happen, but as the days went on and I started to notice things. Things were little things to start that would just suddenly go my way. Like I would - I'm a pretty compulsive gambler, and all of a sudden, started winning very large sums of money, very large sums of money, and I couldn't explain it. I'd never been, I'd never had any sort of luck, and all of a sudden, you know,
+Well, that's a good point. All right, Art. I said, if just you know, if life would pick up, if the misery would stop, I will sell my soul. And I don't, I didn't, like I said, I didn't think anything would really happen, but as the days went on and I started to notice things. Things were little things to start that would just suddenly go my way. Like I would - I'm a pretty compulsive gambler, and all of a sudden, started winning very large sums of money, very large sums of money, and I couldn't explain it. I'd never been, I'd never had any sort of luck, and all of a sudden, you know,
 
 [01:23:46] Art Bell:  
 There it was, just being dumped right in your lap.

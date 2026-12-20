@@ -1323,10 +1323,7 @@ Are you sure of that?
 It was on the news. On it was on KFWB News 98 when they went to the Washington D.C.
 
 [02:06:07] Art Bell:  
-Boy,
-
-[02:06:07] Art Bell:  
-I showed somebody sent me that story. That's I hadn't really actually heard that. Yeah, our government was
+Boy, I showed somebody sent me that story. That's I hadn't really actually heard that. Yeah, our government was
 
 [02:06:12] Caller 7 (Rob):  
 Really serious about not anyone ever taking pictures of that area.

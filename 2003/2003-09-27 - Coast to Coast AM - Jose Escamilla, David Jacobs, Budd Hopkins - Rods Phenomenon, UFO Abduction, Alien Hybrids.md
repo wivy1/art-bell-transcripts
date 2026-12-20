@@ -763,11 +763,10 @@ It's all in the family, right? It's intergenerational, and and that's the one th
 [01:28:39] Art Bell:  
 That may well be.
 
-[01:28:39] Art Bell:  
 Yeah,
 
 [01:28:40] Art Bell:  
-The threat hit me right between the eyes. Yeah, well, I guess that's why I said that. It really hit me between the eyes.
+*The Threat* hit me right between the eyes. Yeah, well, I guess that's why I said that. It really hit me between the eyes.
 
 [01:28:45] David Jacobs:  
 I think it hits everybody right between the eyes, but not in the way that I would want.
