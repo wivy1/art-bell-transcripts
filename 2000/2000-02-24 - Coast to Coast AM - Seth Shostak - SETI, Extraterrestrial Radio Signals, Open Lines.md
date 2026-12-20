@@ -335,10 +335,10 @@ And did you get it?
 Well, I don't know, Mike. I got a lot of faxes about the debate demon. I got to give you some rough idea about 950 emails on it.
 
 [00:28:29] Caller 3 (Mike):  
-Okay. And
+Okay.
 
 [00:28:29] Art Bell:  
-I got faxes until I finally had to turn off the machine to save.
+And I got faxes until I finally had to turn off the machine to save.
 
 [00:28:33] Caller 3 (Mike):  
 Well, I'll tell you what it was about.

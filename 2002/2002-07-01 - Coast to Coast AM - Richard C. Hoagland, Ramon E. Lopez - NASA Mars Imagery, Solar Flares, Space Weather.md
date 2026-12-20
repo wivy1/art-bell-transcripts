@@ -200,10 +200,10 @@ Right?
 Is dumb. They are taking every precaution to ensure that the global surveyor is in orbit, alive and well and healthy, so it can record and relay the telemetry from the landing rovers in January of 2004.
 
 [00:17:26] Art Bell:  
-I take it the reason we've not had telemetry previously is that there was no orbiting mothership, let's say, to relay that data, so that as it entered the atmosphere, well, of course we lose at that point the telemetry. But if you've got something in orbit directly above Mars, you get the telemetry. Well,
+I take it the reason we've not had telemetry previously is that there was no orbiting mothership, let's say, to relay that data, so that as it entered the atmosphere, well, of course we lose at that point the telemetry. But if you've got something in orbit directly above Mars, you get the telemetry.
 
 [00:17:44] Richard C. Hoagland:  
-It's even worse.
+Well, it's even worse.
 
 [00:17:45] Art Bell:  
 But is that about it?

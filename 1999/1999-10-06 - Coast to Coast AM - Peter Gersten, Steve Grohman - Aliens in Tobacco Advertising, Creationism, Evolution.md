@@ -3098,10 +3098,10 @@ It was great. There's a lot of good, good beings that are here to help us.
 Well, I sure hope you're right.
 
 [02:44:01] Caller 17:  
-Yeah. I'm
+Yeah.
 
 [02:44:01] Art Bell:  
-Not so sure about that. I wonder about that whether they're really good or not.
+I'm not so sure about that. I wonder about that whether they're really good or not.
 
 [02:44:05] Caller 17:  
 Well, I mean, there's always, you know, everything is of God. You know, it's all one. But essentially, you know, there are beings that are here to help us, and even what we may conceive as being bad, you know, there are teachers too, and that's the most important lesson that we have to learn.

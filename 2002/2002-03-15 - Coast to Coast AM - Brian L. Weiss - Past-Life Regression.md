@@ -233,10 +233,10 @@ Yeah, and the same thing occurred to me. Somebody, a caller I guess, mentioned l
 Well, I think there are interesting questions surrounding both of these, but particularly the Pentagon. I've had probably 500 pictures so far, and here's the deal: every one of them showed either the impact or the you know where the hole is after the impact. I've got them with the fire plume. I've got a million pictures, but I've only got one photo with a piece of an airplane, or what even appears to be a piece of an airplane, and it's small. So I still think that they were airplanes, hon. I believe that it's true. It's just kind of an interesting thing.
 
 [00:36:33] Caller 4 (Rita):  
-The next thing is, could you tell me us maybe why the announcer never gives the number where tapes can be ordered? Aren't you? Oh,
+The next thing is, could you tell me us maybe why the announcer never gives the number where tapes can be ordered? Aren't you?
 
 [00:36:49] Art Bell:  
-They do.
+Oh, they do.
 
 [00:36:49] Caller 4 (Rita):  
 Are tapes not available anymore?

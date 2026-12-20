@@ -883,10 +883,10 @@ Oh, it is! It's a great effect, and not only in infinity. If you take-if you rol
 Ho ho ho ho ho! My friend, hold on. Have you captured any of these still images and kept them?
 
 [01:09:42] Caller 9 (Mike):  
-Oh yeah, yeah, sure have. Oh,
+Oh yeah, yeah, sure have.
 
 [01:09:44] Art Bell:  
-You just happen to have them, do you?
+Oh, you just happen to have them, do you?
 
 [01:09:46] Caller 9 (Mike):  
 Yeah, sure do.
@@ -1335,10 +1335,10 @@ Hi. Good morning.
 How are you?
 
 [01:35:15] Caller 19:  
-Fine. And
+Fine.
 
 [01:35:16] Art Bell:  
-Where are you?
+And where are you?
 
 [01:35:18] Caller 19:  
 I'm in Chicago.
@@ -2503,10 +2503,10 @@ Obsessive,
 Totally obsessed with it. Because I mean, to him, this was like some kind of real proof, you know, of of you know non physical reality to him. And he never really gave it a passing thought before.
 
 [02:38:29] Art Bell:  
-Yeah, I know. And
+Yeah, I know.
 
 [02:38:30] Caller 28 (Jeremy):  
-Then all of a sudden, it's a personality speaking out to him.
+And then all of a sudden, it's a personality speaking out to him.
 
 [02:38:32] Art Bell:  
 When it happens to you, it's a whole new world. All right, sir. Thank you very, very much. I appreciate the story as well. You know, he may have heard an EVP. We've talked a lot on this program about electronic voice phenomena, and I am convinced it is real. I'm not convinced that I know what it is. I'm convinced it's real, but I sure don't know what it is. And I can see how somebody would get compelled to have a sudden understanding that there is another reality. There's another place, and there are consciousnesses occupying this place. That that could get you pretty involved, pretty quickly, even obsessive. First time caller line, you're on the air. Hello.
@@ -3798,10 +3798,10 @@ That is true.
 So I just wanted to lay that on you because I think that you have to delve deeper, as I'm sure you're going to, into the whole mirror phenomenon.
 
 [03:46:43] Art Bell:  
-It sure looks that way. And
+It sure looks that way.
 
 [03:46:44] Caller 36 (Tom):  
-I'm going to start getting my edited books out for you.
+And I'm going to start getting my edited books out for you.
 
 [03:46:49] Art Bell:  
 All right. Thank you, my friend, and and take care. West of the Rockies, you are on the air. Hello.

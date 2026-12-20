@@ -331,10 +331,10 @@ Yeah, but is Gone with the Wind a cult film?
 Yes.
 
 [00:19:47] Richard C. Hoagland:  
-No. Well,
+No.
 
 [00:19:48] Art Bell:  
-In a way, it is.
+Well, in a way, it is.
 
 [00:19:49] Richard C. Hoagland:  
 It's a major classic.

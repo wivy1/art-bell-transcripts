@@ -206,10 +206,10 @@ You mean physical?
 Physically, yes.
 
 [00:15:50] Art Bell:  
-Oh, Whitley. Oh my goodness. Now,
+Oh, Whitley. Oh my goodness.
 
 [00:15:54] Whitley Strieber:  
-Whether this was videotaped or not, we don't know.
+Now, whether this was videotaped or not, we don't know.
 
 [00:15:57] Art Bell:  
 May I ask? Now, let's stop you. What we're saying is pretty incredible, right?
@@ -1133,10 +1133,10 @@ When I was down there, you know, kind of living under duress in Miami for six mo
 Well, remember, yes,
 
 [01:19:32] Richard C. Hoagland:  
-We spent, we did a couple of trips to Coral Castle, Robin and I and some friends. And
+We spent, we did a couple of trips to Coral Castle, Robin and I and some friends.
 
 [01:19:37] Art Bell:  
-You saw that thing?
+And you saw that thing?
 
 [01:19:39] Richard C. Hoagland:  
 Oh yeah, it's sitting there, covered with dust, in the lower part of his stone, cupola that he built, and where he actually lived with very primitive, accouterments. And I looked at it, and I had that kind of passing impression, but there's so much that's missing.

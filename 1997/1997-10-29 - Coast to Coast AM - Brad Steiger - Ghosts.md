@@ -1148,7 +1148,7 @@ I don't recall that.
 Or a light beam?
 
 [02:13:22] Caller 4 (Jan):  
-Didn't go as far as the light or any of that. Now this time, and it's interesting because I have visited with a woman just by chance out of Arizona has a publishing company there that he had had more than one near death experience. Mm hmm. Because she had called on some business and they said, oh, she died of a cardiac, but you know she came back. So she called up and said, wow, I've been there twice. Mm hmm. She went out of body her first time and she did in her second. She had that same, you know, and the only way she explains, well, maybe just go to the next level of it quicker, or he don't go through that, or I don't know.
+Didn't go as far as the light or any of that. Now this time, and it's interesting because I have visited with a woman just by chance out of Arizona has a publishing company there that he had had more than one near death experience. Mm hmm. Because she had called on some business and they said, oh, she died of a cardiac, but you know she came back. So she called up and said, wow, I've been there twice. Mm hmm. She went out of body her first time and she did in her second. She had that same, you know, and the only way she could explain is, well, maybe just go to the next level of it quicker, or he don't go through that, or I don't know.
 
 [02:13:57] Art Bell:  
 All right, well, this is quite remarkable, and I think you should be communicating this to Brad.

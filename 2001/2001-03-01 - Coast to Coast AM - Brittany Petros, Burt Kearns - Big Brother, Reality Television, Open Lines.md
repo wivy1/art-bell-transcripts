@@ -1888,10 +1888,10 @@ So it's great, and if you're from Nashville and you get a free plane ride to Los
 So it's a win-win. It's a total win-win situation.
 
 [01:58:48] Burt Kearns:  
-Yeah, it definitely is. But-
+Yeah, it definitely is.
 
 [01:58:49] Art Bell:  
-People still walk out of there angry,
+But people still walk out of there angry,
 
 [01:58:51] Burt Kearns:  
 And that's what makes the show successful. Because Peter Brennan, who runs the show, who is featured in the book Tabloid Baby as the man who invented A Current Affair, Peter took, when he started Judge Judy, he made sure that the cases that they picked and the people that they brought on were people who were very adamant about you know the fact that they were right and that they wanted to win their cases, and that's the thing. People do forget they're on television.

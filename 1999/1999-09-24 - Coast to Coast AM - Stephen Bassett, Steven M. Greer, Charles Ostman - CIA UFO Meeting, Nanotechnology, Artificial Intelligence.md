@@ -484,10 +484,10 @@ Yes. All right. Well then, hold on, hold on. We're at the bottom of the hour. Th
 Girl harmony, you gotta love it. Girls, you gotta love them, right? Well, especially blondes, and I know that I have sworn off blonde jokes. Now, by the way, and I have no idea what this really means, but this blonde joke comes from Hawaii, and it says Hakaiki mo, shami liiki toru, whatever that is. He says it means death to mainland scum, but leave your money. I don't know if that's what it means. Anyway, he sends the following: A state trooper pulls a car over on a lonely back road and approaches the blonde lady driver. "Ma'am, ma'am, is there some reason you're weaving all over the road?" Typical, right? Woman says, "Oh, officer, thank goodness you're here. I almost had an accident. I looked up, officer, and there was a tree right in front of me. I swerved to the left, and there was another tree right in front of me. I swerved to the right, and there was another tree right in front of me." Reaching through the side window to the rearview mirror, the officer replied, "Ma'am, that's your air freshener." Now we're going to practice having Charles Ostman say a slow sentence. Now, Charles, you said yes to artificial intelligence. Without going really nuts on the subject, let's first define what artificial intelligence is-the broad definition. What is it?
 
 [01:02:57] Charles Ostman:  
-Yeah, well, this and this is a very difficult question to answer. I'm not being cryptic. I'm just saying that in comparison to maybe previous times, there was a fairly narrow of a basic rule that said if the system was autonomous, that could reason, or in some way demonstrate autonomous behavior, or even just mimic the appearance of autonomous behavior. Well,
+Yeah, well, this and this is a very difficult question to answer. I'm not being cryptic. I'm just saying that in comparison to maybe previous times, there was a fairly narrow of a basic rule that said if the system was autonomous, that could reason, or in some way demonstrate autonomous behavior, or even just mimic the appearance of autonomous behavior.
 
 [01:03:16] Art Bell:  
-What about self-awareness?
+Well, what about self-awareness?
 
 [01:03:18] Charles Ostman:  
 That's kind of where I draw the dividing line myself. I call it synthetic sentience as a process, and there are an amazingly wide and very diverse range of approaches to capture some portion of this process. And let me see if I can just give you a few highlights.

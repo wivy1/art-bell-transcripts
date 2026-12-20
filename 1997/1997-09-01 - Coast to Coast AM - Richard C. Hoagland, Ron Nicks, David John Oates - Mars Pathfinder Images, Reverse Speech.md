@@ -1514,7 +1514,7 @@ And I'm Art Bell. Coming up in just a moment, Richard C. Hoagland, along with Da
 Mm hmm.
 
 [02:08:05] Art Bell:  
-All right, good. We're going to bring David Oates on, and this is sort of a completely different angle. When is your event? He's going to be at your event, correct?
+All right, good. We're going to bring David Oates on, and this is sort of a completely different angle. When is your event? As a matter of fact, he's going to be at your event, correct?
 
 [02:08:17] Richard C. Hoagland:  
 David will be at our event.

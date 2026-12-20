@@ -2375,10 +2375,10 @@ Well, your conclusion is that they are here now, all around us right now.
 Oh, absolutely.
 
 [02:27:18] Art Bell:  
-Why aren't they contacting us?
+Why aren't they contacting us, right?
 
 [02:27:19] Caller 5 (Mike):  
-Right? Yeah, I mean, you know.
+Yeah, I mean, you know.
 
 [02:27:20] Art Bell:  
 All right. Well, yeah, we'll take that argument up. No problem. Seth, a lot of people say this. They say, "Come on, look at all the sightings! Look at all the sightings! I mean, just incredible amounts of sightings, abduction cases, crop circles, evidence of aliens all around us." To which Seth says?
