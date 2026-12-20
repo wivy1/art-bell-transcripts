@@ -1053,7 +1053,7 @@ A little pun there.
 Well, too late for me. If it is, I didn't see a comment.
 
 [01:52:19] Art Bell:  
-Yes, methane, sure, a byproduct of living organisms and volcanoes. No volcanoes. It really does look like there might be life there. It doesn't seem like, though. To be honest with you, Peter, that whatever life we might have put there with our earlier probes could have evolved quickly enough to be producing methane at those levels. Does it, you?
+Yes, methane, sure, a byproduct of living organisms and volcanoes. No volcanoes. It really does look like there might be life there. It doesn't seem like, though. To be honest with you, Peter, that whatever life we might have put there with our earlier probes could have evolved quickly enough to be producing methane at those levels. Does it to you?
 
 [01:52:46] Peter Ward:  
 Viking got there in, what, '76? Yeah. Two Viking probes themselves. What if we have subterranean water and it's just a bacterium after all? You could get bacteria grow pretty darn fast. Not totally far-fetched.
@@ -1092,7 +1092,7 @@ The NASA Astrobiology Institute is made up of 15 consortia. Generally, they're a
 And what was yours?
 
 [01:55:35] Peter Ward:  
-Ours was pretty much with the same conversation and the same outline as in Rare Earth. We at the university are looking for the factors that would allow complex life to arise, and what are the kind of biotic systems of a planet that would keep them alive? What is it about planets?
+Ours was pretty much with the same conversation and the same outline as in Rare Earth. We at the university are looking for the factors that would allow complex life to arise, and what are the kind of biotic systems of a planet that would keep them alive? What is it about planets? Which planet do you look for?
 
 [01:55:53] Art Bell:  
 Have you- this is very interesting. Have you had any feedback from NASA with regard to what you've said to them? I mean, you're really it's kind of like talking to Seth in a way. After all, NASA has every hope that something will develop out there. I presume that's the purpose of NASA. We're going to space to see what's out there, and one of the things would be life. So they'd be over on the positive side of life. NASA would be, or wanting to find it certainly. So how do they take what you tell them?

@@ -915,10 +915,10 @@ Is this something that all vampires eventually get to somehow, or is this just s
 Oh, many do this. Many do this. Yes, I'm not the only one.
 
 [00:30:45] Art Bell:  
-That's amazing. It's really amazing that so there's like this whole world out there that I don't know anything about.
+That's amazing. It's really amazing. So there's like this whole world out there that I don't know anything about.
 
 [00:30:52] Morgan:  
-Well, you're learning now.
+Mm-hmm. Well, you're learning now.
 
 [00:30:55] Art Bell:  
 I guess I am. West of the Rockies, you're on the air with Morgan the Vampire.
@@ -1824,7 +1824,7 @@ Everybody, everybody, Art, has OBEs as they sleep. They just don't remember them
 Really?
 
 [01:09:51] William Buhlman:  
-Absolutely. I have seen it enough during out-of-body experiences. Matter of fact, many people when they sleep, they'll separate and they hover. In other words, it's what many people call their astral body is floating, just out of sync with their physical body. I'm not mean up at the ceiling or anything, but maybe three or four inches, just floating.
+Absolutely. I have seen it enough during out-of-body experiences. Matter of fact, many people when they sleep, they'll separate and they hover. In other words, it's what many people call their astral body is floating, just out of sync with their physical body. I don't mean up at the ceiling or anything, but maybe three or four inches, just floating.
 
 [01:10:14] Art Bell:  
 Well, then, how do you figure what happened? I hate people who tell old stories, and I've told this before, but there's a big audience that's never heard it. I was in Paris, lying in bed. We were on vacation. I was with my wife. Everything was great, spiffy. I was trying to fall asleep or asleep. I don't know which. I can't even remember now. And I, it happened in a flash, William, in an unmeasurable amount of time, or nobody could measure the time. And I was suddenly up out of my body, over the city of Paris, out of my I was, and I was in this instant world of the most pleasurable, ecstatic, all comprehending, wonderful place that I'd ever been in my whole life. It was words just can't describe what I felt. And then, bang! It ended, and I was back in my body, and shocked, and waking my wife up, and driving her nuts, saying, "You wouldn't believe what just happened to me." And that's the only time it's ever happened.
@@ -1953,7 +1953,7 @@ These are very hard concepts for us to grasp. Other dimensions, for example, are
 Absolutely.
 
 [01:21:09] Art Bell:  
-But in another dimension, there may not be time as we understand it-the present, the past, the future-linear time, the way we. So, we're Zovana measuring it here. That may not even exist, and so I can't relate then to what that means in terms of what kind of consciousness could be in that environment.
+But in another dimension, there may not be time as we understand it-the present, the past, the future-linear time, the way we're so fond of measuring it here. That may not even exist, and so I can't relate then to what that means in terms of what kind of consciousness could be in that environment.
 
 [01:21:28] William Buhlman:  
 Well, it actually is not as radical for most people. It's not as radical a change as you may think, because most people will, let's just say, when they make the transition of death, they will find themselves on-and I hate the word astral-but that becomes such a common phrase.
@@ -2866,10 +2866,10 @@ Yeah, I mean that's another whole topic, but it's related to this topic.
 I've always known it was.
 
 [02:23:51] William Buhlman:  
-I mean, the two are like peas in a pod, but it's just a. You know, that's of course for the audience. Information we're speaking of remote viewing.
+I mean, the two are like peas in a pod, but it's just a. You know, that's, of course, for the audience's information. We're speaking of remote viewing.
 
 [02:24:00] Art Bell:  
-I you know I wrote a book. We're connected, William. I wrote a book called The Source because I've always had the feeling that a whole lot of what I talk about on this program is all tied together. It all relates that there's some commonality,
+You know, I wrote a book. The two are connected. William, I wrote a book called The Source because I've always had the feeling that a whole lot of what I talk about on this program is all tied together. It all relates that there's some commonality,
 
 [02:24:16] William Buhlman:  
 Yeah,

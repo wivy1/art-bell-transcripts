@@ -1111,10 +1111,10 @@ Well, we that is where we get it. Uh-huh. All right. I've got you down then. I'm
 Good morning, Art. This is Kevin from Montreal. Listen to you on the internet.
 
 [00:56:19] Art Bell:  
-Montreal. All right, Kevin.
+Montreal. All right, Kevin. Welcome.
 
 [00:56:21] Caller 15 (Kevin):  
-Welcome. Previously a DXer from Cleveland. WATM 1100.
+Previously a DXer from Cleveland. WATM 1100.
 
 [00:56:26] Art Bell:  
 No, it's not WATM. Although those would be cool call letters. It's WTAM actually.
@@ -1354,7 +1354,13 @@ And I'm not sure what the station number is.
 Well, that's KFYI. Okay. Anyway, no doubt you're calling with a prediction.
 
 [01:09:52] Caller 19 (Daryl):  
-Yes. I predict that Saddam Hussein is okay. He might be tried for his crimes. He might be sentenced to death, but he's not going to die from that. He's going to be, I guess you could say, assassinated before he can be executed.
+Yes.
+
+[01:09:53] Art Bell:  
+Let's hear it.
+
+[01:09:54] Caller 19 (Daryl):  
+I predict that Saddam Hussein is... Okay, he might be tried for his crimes. He might be sentenced to death, but he's not going to die from that. He's going to be, I guess you could say, assassinated before he can be executed.
 
 [01:10:17] Art Bell:  
 Yeah. I kind of agree with your prediction. I really do. I'm surprised that he's made it this far alive. So, yeah. And I'll tell you exactly why too. It's because, and this is now the second person who has said this. Saddam potentially has a lot of really embarrassing things that he could say about us. He could get in front of some tribunal, whether it would be in Geneva or ends up being where it ought to be in Iraq. And frankly, he could say, you know, an awful lot of what I did. I did because of what the United States gave me back during the times when I was having a war with Iraq. And I also, by the way, invaded Kuwait only after the United States sent word through a lower-level political person of some sort that it would really be okay that we'd wink and nod should I invade, and so that's why I. I mean, there's a lot of embarrassing things that Saddam Hussein could potentially say in a trial, very embarrassing, and so I'm surprised that his health seems. Of course, now he's with our CIA at the moment, and they're asking him really hard questions, probably with prejudice. So I don't know. We'll just have to wait and see. But I let's suffice to say I too am very surprised. International line, you're on the air. Hello.
@@ -2509,10 +2515,10 @@ Yeah, I think once he get out the way, the Antichrist is going to reveal himself
 That would do it.
 
 [02:01:50] Caller 34 (Louis):  
-When you get into secret societies and all that kind of stuff like that, I believe we're going to see mass people. It's something that's going to is going to be revealed to the world. It's not going to be so much terrorist store what's going on in the world. It's going to be something that's going to. It's almost like the Matrix theory where we see where we're going to see and hear things that we never thought could happen, or we have some out there as far as
+When you get into secret societies and all that kind of stuff like that, I believe we're going to see mass people. It's something that's going to is going to be revealed to the world. It's not going to be so much terrorist store what's going on in the world. It's going to be something that's going to. It's almost like the Matrix theory where we're going to see and hear things that we never thought could happen, or we have some out there as far as UFOs and things like that.
 
 [02:02:19] Art Bell:  
-Got it. Thank you. Something of such a magnitude that it would produce a spiritual awakening in the American people. That certainly could occur, and to some degree, did occur with 9/11. There was a big increase in church attendance. Did you know that after 9/11? But I again am certainly unwilling to go far enough to be with anybody who suggests that our own president, our own country, had something to do with knocking down those buildings. I guess I'm not going to believe that. Perhaps a spiritual awakening in 2004, before what happened in New York happened, I would have said no. But one never knows now, huh? First-time caller line, you're on the air. Hi.
+All right, buddy, I think I've got it. Thank you. Something of such a magnitude that it would produce a spiritual awakening in the American people. That certainly could occur, and to some degree, did occur with 9/11. There was a big increase in church attendance. Did you know that after 9/11? But I again am certainly unwilling to go far enough to be with anybody who suggests that our own president, our own country, had something to do with knocking down those buildings. I guess I'm not going to believe that. Perhaps a spiritual awakening in 2004, before what happened in New York happened, I would have said no. But one never knows now, huh? First-time caller line, you're on the air. Hi.
 
 [02:03:11] Caller 35 (Chad):  
 Yeah, hi. This is Chad in Longview, Washington.
@@ -3337,10 +3343,10 @@ Okay. He predicts that they're going to send a probe to Mars that will be sent t
 Wow. So, well, right. I mean, there's every possibility that there's cellular level life on Mars. There, every possibility. And your husband thinks we're going to send a probe there, and we're going to get some, bring it back here, and it's going to come down like the 1918 flu or worse.
 
 [02:43:06] Caller 45:  
-Worse, yeah. Because he doesn't think that we'll have any defenses against anything. Probably not.
+Worse, yeah. Because he doesn't think that we'll have any defenses against anything.
 
 [02:43:14] Art Bell:  
-Not from Mars.
+Probably not. Not from Mars.
 
 [02:43:16] Caller 45:  
 Right.

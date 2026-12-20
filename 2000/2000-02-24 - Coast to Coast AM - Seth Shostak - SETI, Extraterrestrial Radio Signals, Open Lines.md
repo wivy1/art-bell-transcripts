@@ -614,7 +614,7 @@ I I don't know. We have you know this is done from a series of computers back at
 So, in other words, we might have destroyed what what's in California. Well, it was great for about 10 minutes. I'll tell you that.
 
 [00:49:04] Seth Shostak:  
-Well, it was good. Yeah. Well, just kill us now, worried that all the computers back in California have been brought to their knees.
+Well, it was good. Yeah. Well, Jill is now worried that all the computers back in California have been brought to their knees.
 
 [00:49:10] Art Bell:  
 Oh, oh no! These are not the same servers. I hope that that do other important things for SETI.
@@ -1538,7 +1538,7 @@ Just not to see a Lucy, not to hear Lucy, just to pick up the carrier, so you kn
 Gotcha.
 
 [01:46:35] Seth Shostak:  
-And you'd need a couple of thousand acres covered with yagi antennas if you were sixty light years away. So that's a you know that's a pretty that's a pretty big antenna, of course. But it's not an impossible antenna. I mean, if you're serious about it, or if you've got this antenna in space or something, and you have some way of building really large antennas, you could do it, you could do it, but you would do much better at that distance to try and look through our military radars, which began to appear in the 1950s. They're a lot more conspicuous.
+And you'd need a couple of thousand acres covered with yagi antennas if you were sixty light years away. So that's a you know that's a pretty that's a pretty big antenna, of course. But it's not an impossible antenna. I mean, if you're serious about it, or if you've got this antenna in space or something, and you have some way of building really large antennas, you could do it, you could do it, but you would do much better at that distance to try and look for our military radars, which began to appear in the 1950s. They're a lot more conspicuous.
 
 [01:47:05] Art Bell:  
 So they'd probably notice those at 60 light years.
@@ -2198,7 +2198,7 @@ It'll be the big one.
 But but more than that, more than that, you can check it out for yourself, or anybody with a big antenna can go check it out, and there are a lot of big antennas around. So it isn't one of those things that it's a matter of well, your interpretation versus my interpretation, or you know, it's like a scientific experiment. If you claim success, immediately ten other teams will run out into the field and check it out and prove you're right or wrong.
 
 [02:28:13] Art Bell:  
-But really, really though, some scientists are in the exact same position with respect to ufology as you are with listening for the big one, you know, the signal. There's quite a bit of, or at least some conventional science that's beginning to say, look, these reports cumulatively deserve scientific study. And I'm sure you're aware of that that report out of out of Europe. It was out of Europe some months ago, a year ago, and legitimate study. In other words, there are things that are simply inexplicable, and so science should devote a little of its attention to seeing if there might be something here.
+But really, really though, some scientists are in the exact same position with respect to ufology as you are with listening for the big one, you know, the signal. There's quite a bit of, or at least some conventional science that's beginning to say, look, these reports cumulatively deserve scientific study. And I'm sure you're aware of that that report out of out of Europe. It was out of Europe some months ago or a year ago, and legitimate study. In other words, there are things that are simply inexplicable, and so science should devote a little of its attention to seeing if there might be something here.
 
 [02:28:58] Seth Shostak:  
 Well, in principle, there's nothing wrong with that. Actually, I mean, it would be you know pretty pigheaded to say you know let's let's just ignore it all. That's that's not the way science works either.
@@ -2243,7 +2243,7 @@ Yeah, well, I don't think you'd want to keep it secret. I mean, something like t
 Of course. Oh, Seth. Oh. Oh, Seth. I'm, you know, I'm out here near Area 51, as you know. the valley, right across from me is where Area 51 is, and that is a little naive from my point of view that you'd want to let as many people know about it as possible. Hey, we've got anti-gravitic technology, world. Here you go, Chinese. Here you go, Russians. I don't think we'd do that. I don't think our government would do that. In fact, I know they wouldn't, Seth. They'd keep it secret as long as they possibly could.
 
 [02:32:03] Seth Shostak:  
-Well, I don't know. I'm not sure. I want to take on that that particular point, Art. As far as these big things go, I mean, if they're really there, why is it that I just never seem to see them in these, you know, in the satellite photos from up above? Now, mind you, there are occasionally instances where the military craft will, and I've heard stories like this. You know, just for the fun of it, the pilots will sort of, you know, scare some people by zooming in close and turning on the bright lights and stuff like that. Yes, sure. You know, that that kind of thing. You kind of watch out for that.
+Well, I don't know. I'm not sure. I want to take on that that particular point, Art. As far as these big things go, I mean, if they're really there, why is it that I just never seem to see them in these, you know, in the satellite photos from up above? Now, mind you, there are occasionally instances where the military craft will, and I've heard stories like this. You know, just for the fun of it, the pilots will sort of, you know, scare some people by zooming in close and turning on the bright lights and stuff like that. Yes, sure. You know, that that kind of thing. You've got to watch out for that.
 
 [02:32:40] Art Bell:  
 I know.
@@ -2321,7 +2321,7 @@ Okay, and and so yeah, that could happen, and and maybe that has happened, and m
 All right, that's as far. That's good. That's as far as I've heard you go. Listen, SETI is not funded by our government, as you pointed out, thanks in part to the actions of my senator here in Nevada. So, it it operates, I guess, on donations from what industry, individuals. How do you guys eat?
 
 [02:36:58] Seth Shostak:  
-Right. Well, down here, rather carefully, because a lot of bones in the chicken. But in fact, the Institute SETI activities are funded by indeed private donations, and they're almost all not almost all, are individual donations. In other words, they're not from corporations in general. They're from individuals, people who just think that this is an interesting thing to do. Because after all, you know, a hundred years ago we could be having this conversation about whether there's somebody up there in space looking down on us, but we wouldn't be having it on the radio. We wouldn't have had the technology to do that.
+Right. Well, down here, rather carefully, because a lot of bones in the chicken. But in fact, the Institute SETI activities are funded by indeed private donations, and they're almost all not almost all, are individual donations. In other words, they're not from corporations in general. They're from individuals, people who just think that this is an interesting thing to do. Because after all, you know, a hundred years ago we could have been having this conversation about whether there's somebody up there in space looking down on us, but we wouldn't be having it on the radio. We wouldn't have had the technology to do that.
 
 [02:37:34] Art Bell:  
 That's right.
