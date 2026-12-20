@@ -736,10 +736,10 @@ No, no, wait a minute. You're saying this door was open every night?
 At least twice a week.
 
 [00:52:32] Art Bell:  
-At least twice a week. Oh my! Okay.
+At least twice a week. Oh my!
 
 [00:52:34] Caller 6 (Larry):  
-And, y'all, I'd still have to go up there and to the com room, call the captain, get authorization. Well, by this, after about three or four weeks, John, he's starting to get really curious as to why I keep wanting to go in there.
+Okay. And, y'all, I'd still have to go up there and to the com room, call the captain, get authorization. Well, by this, after about three or four weeks, John, he's starting to get really curious as to why I keep wanting to go in there.
 
 [00:52:52] Art Bell:  
 Sure.
