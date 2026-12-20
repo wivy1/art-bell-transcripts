@@ -1739,7 +1739,7 @@ Yeah, that's what I was going to ask. As we get higher and higher, and as we beg
 But you're not. You're leaving the atmosphere. You're, but the gravity's still there.
 
 [01:29:21] Art Bell:  
-The gravity is still there, at least
+The gravity is still there.
 
 [01:29:23] James Cox:  
 A little bit weaker, but not that much weaker. Well, as you go further from the center of the Earth, it falls off as r squared.

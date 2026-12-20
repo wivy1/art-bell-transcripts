@@ -3915,10 +3915,8 @@ Top of the morning to you, Art, from about 1,200 miles north of the South Pole. 
 [03:07:00] Art Bell:  
 Hi, Mark.
 
-How you
-
 [03:07:02] Caller 52 (Mark):  
-Doing, mate?
+How you doing, mate?
 
 [03:07:03] Art Bell:  
 I'm doing just fine. What do you? Let's see. It ought to be what afternoon there or something?
