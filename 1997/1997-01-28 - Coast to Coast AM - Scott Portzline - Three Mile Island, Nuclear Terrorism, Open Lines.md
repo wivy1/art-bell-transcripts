@@ -1467,25 +1467,25 @@ I believe this is the only warfare that this country has to be alarmed of today.
 [02:11:57] Art Bell:  
 I appreciate your call, sir. Thank you, and that's why I thought this was a very important program. First-time caller line, you're on the air. Hello. No, I think we just missed somebody. Sorry about that. East of the Rockies, you're on the air.
 
-[02:12:14] Caller 26 (Ed):  
+[02:12:14] Caller 22 (Ed):  
 Hi. Hi, how's it going? Fine. I have a question for you. Sure. Actually, a couple quick ones. This is Ed from Rocky again. Yes. I'm wondering, how you like that Super Bowl? I loved it. Packers really took care of business, didn't they? Yes. Okay. yeah, I was wondering if you do that Chupacabra voice.
 
 [02:12:36] Art Bell:  
 Chupacabra? Oh, you mean the, the scream or whatever it was? Ah, no, that isn't a Chupacabra scream, sir. Oh. That's a Bigfoot scream. Oh yeah. I get mixed up. Yeah. Right. Well, I'll try and get it on for you. Yes, I've got it here, but it it causes domestic animals to have bad moments, and I hear about it always when I do it. First time caller line, you're on the air.
 
-[02:13:01] Caller 27:  
+[02:13:01] Caller 26:  
 Hi, this is Chicken over here, the beach Delaware. Yes, sir. I used to live in Wilmington, Delaware, which is not too far from the artificial island plan, which sticks pretty much out into the Delaware River. Right. I always thought it would be so easy for somebody to just go up the Delaware River with, say, a small rocket and blow up Artificial Island. Yeah. Wipe out everything from Philly to, say, Cape May. I know.
 
 [02:13:31] Unknown Speaker 7:  
 Because it wouldn't just be the wind that took the radiation with the water. The
 
-[02:13:35] Caller 27:  
+[02:13:35] Caller 26:  
 Water.
 
 [02:13:36] Art Bell:  
 Yeah, I think this is a very serious, very serious danger, and I think Scott is right on target. And I don't care what anybody has to say. We should examine possibilities and prepare for them, because the alternative is horrible if something would occur. You know, big deal that we thank you would increase budgets later. That we should have the National Guard surrounding nuclear plants. I don't know if we need all that. I don't know. I haven't done thirteen years of research as he has. but I'm thoughtful on the matter, and if you matter, and if you listen to this program, you should be too. First time caller line, you're on the air. Hi. Hello.
 
-[02:14:28] Caller 28 (Dorothy):  
+[02:14:28] Caller 27 (Dorothy):  
 Hello.
 
 [02:14:28] Art Bell:  
@@ -1494,82 +1494,82 @@ Yes,
 [02:14:29] Art Bell:  
 You're on the air.
 
-[02:14:30] Caller 28 (Dorothy):  
+[02:14:30] Caller 27 (Dorothy):  
 Oh, I want to ask you. I tell you, I that this is Dorothy from Cal real real cityville, California. Yes. And the what I see in this here three mile three mile island and the nuclear centers, they have to demand the people enforce to any action done, all state by state, or just just a humongous amount of people. If we started with all your listeners, then that would that would be the first step in getting action.
 
 [02:15:15] Art Bell:  
 Well, that was the idea, dear lady, of the program to try to get action and to try to get an honest examination of what the dangers are, the real dangers, with regard to somebody who would be intent on killing a lot of us. And believe me, there are a lot of people out there who don't like our butts. But I don't really need to tell you that, do I? And we've imagined people constructing from loose bomb grade material, a bomb and sneaking it into the country. Well, if you listen carefully to what Scott said, there could be a radiation release a thousand times worse than a bomb, simply by blowing up or properly sabotaging one of these reactors. Are you with me here? Wildcard line, you're on the air. Hi. Hello. Hello. Hello. Turn your radio off, please. Turn your. Hi there. Hi. Hang on, let me
 
-[02:16:23] Caller 29:  
+[02:16:23] Caller 28:  
 Turn you off.
 
 [02:16:25] Art Bell:  
 I've got something wrong with this phone line. There, I'm going to move on. That's a bad phone line. Wildcard line, you're on the air.
 
-[02:16:34] Caller 30:  
+[02:16:34] Caller 29:  
 KQED, Southern California.
 
 [02:16:35] Art Bell:  
 Well, there she is. Hello.
 
-[02:16:37] Caller 30:  
+[02:16:37] Caller 29:  
 Hey, you know, you're not kidding about that telescope. They don't sneeze.
 
 [02:16:41] Art Bell:  
 That's
 
-[02:16:42] Caller 30:  
+[02:16:42] Caller 29:  
 Right. You're gone. That's
 
 [02:16:43] Art Bell:  
 Right.
 
-[02:16:44] Caller 30:  
+[02:16:44] Caller 29:  
 I really hated that. That's why I gave it up. Really? Well, you know, I kept fumbling around in the dark. I would trip over my tripod, and and it was awful.
 
 [02:16:53] Art Bell:  
 Yeah, there's a lot of that that goes on. But there are also very satisfying moments.
 
-[02:16:58] Caller 30:  
+[02:16:58] Caller 29:  
 Well, I love looking at the moon, and that's the only thing I was looking at, and so I
 
 [02:17:03] Art Bell:  
 Bought binoculars.
 
-[02:17:03] Caller 30:  
+[02:17:03] Caller 29:  
 Well, I'll
 
 [02:17:04] Art Bell:  
 Tell you what, binoculars are good, and particularly for comet hunting, binoculars are actually better.
 
-[02:17:11] Caller 30:  
+[02:17:11] Caller 29:  
 Really?
 
 [02:17:12] Art Bell:  
 Yeah, they really are.
 
-[02:17:14] Caller 30:  
+[02:17:14] Caller 29:  
 Well, listen. When you log onto a chat room, how do people not troll you?
 
 [02:17:19] Art Bell:  
 Well, because I say so.
 
-[02:17:22] Caller 30:  
+[02:17:22] Caller 29:  
 Yeah, but there's people who call themselves that, though, and
 
 [02:17:25] Art Bell:  
 I know. Well, how do you know? Imitators, imitators, imitators.
 
-[02:17:30] Caller 30:  
+[02:17:30] Caller 29:  
 Listen, I have an idea. You know, the EPA is really very ineffective concerning toxic waste. Yes. Well, I thought, why don't we just pay the mafia to dump it properly?
 
-[02:17:41] Caller 30:  
+[02:17:41] Caller 29:  
 We, you know, I because I'm a very big fan of private sector.
 
 [02:17:44] Art Bell:  
 Well, because they can't make money that way.
 
-[02:17:47] Caller 30:  
+[02:17:47] Caller 29:  
 Make up what they can make money.
 
 [02:17:49] Unknown Speaker 8:  
@@ -1578,79 +1578,79 @@ There,
 [02:17:50] Art Bell:  
 There is there. The mafia has really moved in on the toxic waste disposal business, and
 
-[02:17:57] Caller 30:  
+[02:17:57] Caller 29:  
 No, but we need to
 
 [02:17:58] Art Bell:  
 Set something up. You can be, you can be pretty sure that they're not taking care of it the way you would have it done.
 
-[02:18:03] Caller 30:  
+[02:18:03] Caller 29:  
 Pay them to take care of it the way we'd have it done.
 
 [02:18:06] Art Bell:  
 Pretty much midnight dump where you can.
 
-[02:18:09] Caller 30:  
+[02:18:09] Caller 29:  
 Well, they should stop that. You know, we're going to have to start taking care of this now because the Environmental Protection Agency is a big blowout. It didn't work. No. Not only have the mafia dumping radiation in the ocean. In fact, it's kind of a joke. It makes us look really stupid.
 
 [02:18:25] Art Bell:  
 Well, in a lot of respects, we are.
 
-[02:18:29] Caller 30:  
+[02:18:29] Caller 29:  
 I know. We need to start taking care of Earth now, and I want to know what you would do to make the private corporations, you know, take care of the Earth properly. What we could do as a private sector. Well,
 
 [02:18:41] Art Bell:  
 We'd have to start changing a lot of things. Scott Portzline brought up a good point. Consider the morality of generating electricity today and enjoying it at a cheap rate, but at the cost of a hundred thousand years of guarding these materials. We are going to be cursed by our children's children's children.
 
-[02:19:08] Caller 30:  
+[02:19:08] Caller 29:  
 That's exactly right. And we have no place to put our trash.
 
 [02:19:11] Art Bell:  
 Yeah.
 
-[02:19:12] Caller 30:  
+[02:19:12] Caller 29:  
 We should stop making it. You know what are we going to do with all that nuclear waste? We blow it out into space. You know what happened if there really were aliens? We blew our nuclear waste out into space. They would come and bomb us. So there's those piggy trashy Earthlings.
 
 [02:19:27] Art Bell:  
 Maybe they'd simply send it back our way. well,
 
-[02:19:30] Caller 30:  
+[02:19:30] Caller 29:  
 We would deserve it too.
 
 [02:19:32] Art Bell:  
 All right, thanks. Y'all, consider the morality of burdening our children in so many generations-more than all of recorded human history-into the future. We are selfish, aren't we? East of the Rockies, you're on the air. Hi.
 
-[02:19:57] Caller 31 (Mike):  
+[02:19:57] Caller 16 (Mike):  
 Hey, how's it going, right? This is Mike from the Rockies again.
 
 [02:19:59] Art Bell:  
 Hi, Mike. You didn't call earlier, did you?
 
-[02:20:02] Caller 31 (Mike):  
+[02:20:02] Caller 16 (Mike):  
 Oh, yeah, I called
 
 [02:20:03] Art Bell:  
 Him. No, just one call per show. I say again, west of the Rockies, you're on the air. yes,
 
-[02:20:09] Caller 32 (Stu):  
+[02:20:09] Caller 30 (Stu):  
 This is Stu in Phoenix.
 
 [02:20:10] Art Bell:  
 Hi, Stu. Yeah,
 
-[02:20:11] Caller 32 (Stu):  
+[02:20:11] Caller 30 (Stu):  
 Just a step away from the Three Mile Island program for a minute. I tried to call you last night. Somebody had apparently emailed you about TV program dealing with the essence of the soul.
 
 [02:20:25] Art Bell:  
 That's correct. Yes,
 
-[02:20:26] Caller 32 (Stu):  
+[02:20:26] Caller 30 (Stu):  
 I think the program he was questioning or wondering about was an episode of In Search of, which was hosted by Leonard Nimoy.
 
 [02:20:37] Art Bell:  
 Right.
 
-[02:20:37] Caller 32 (Stu):  
+[02:20:37] Caller 30 (Stu):  
 Yes, and on that show they showed an actual photograph that was taken at the moment of death, which showed Daisy something floating
 
 [02:20:48] Art Bell:  
@@ -1662,7 +1662,7 @@ You're
 [02:21:19] Art Bell:  
 Exactly right, and I wonder about a lot of things. I wonder about, for example, in this 1907 medical report. I think there is enough evidence that there should have been more recent experiments trying to either duplicate or knock down this, but there haven't been, not that I know of. Yes, well, that's probably
 
-[02:21:45] Caller 32 (Stu):  
+[02:21:45] Caller 30 (Stu):  
 Due to the fact that, as I've said before, science is a religion, and anything that flies in the face of the high priests of science, what they prefer to believe, they don't want
 
 [02:21:55] Art Bell:  
@@ -1671,103 +1671,103 @@ To mess with. You're exactly right. Thank you very much, sir. Okay, take care. W
 [02:22:30] Art Bell:  
 Tomorrow night, no, actually tonight. This is always very confusing. Tonight, Kathy Kramer will be here, along with her dad. Now, who is Kathy Kramer? Kathy is the sister of the bass player for Iron Butterfly back in the ' 60s and ' 70s. He's missing, missing, and it's a-he's got a very strange story. I mean, this man, a dropped out, left Iron Butterfly. Maybe you remember " In-A-Gadda-Da-Vida," one of the great songs back then. Was part of that. Then dropped out, went back to school, got a 4.0 in electrical engineering. Worked at Northrop Aerospace. Headed the team that designed the inertial guidance system for the MX missile. I said headed the team. His father is a professor emeritus of electrical engineering, currently continuing his research on gravity waves. And at the time he came up missing, he was working on faster-than-light travel, and he suddenly disappeared, gone off the face of the earth. We're going to have both Kathy and her father on tomorrow night, and we are going to discuss this. It is a fascinating case. As a matter of fact, I believe a TV show is due to do something on this shortly. We'll find out about that tomorrow night, but that's coming tonight. Excuse me, tonight. West of the Rockies, you're on the air.
 
-[02:24:20] Caller 33 (PJ):  
+[02:24:20] Caller 31 (PJ):  
 Hi. Hi, Art. It's PJ from Canyon Country.
 
 [02:24:23] Art Bell:  
 Yes, sir.
 
-[02:24:23] Caller 33 (PJ):  
+[02:24:23] Caller 31 (PJ):  
 One thing I'd like to bring up is the fact that in America we have a lot of different types of nuclear power plants. Right. Whereas in France they have like one prototype, so if anything goes wrong, you basically have the same type of people working on the same type of problem, so that so that it can be solved easier.
 
 [02:24:49] Art Bell:  
 So, kind of like with the Apollo 13 disaster, they were able to go to a simulator and precisely duplicate the problem and solve it in that way. Right. Sure, I follow.
 
-[02:25:02] Caller 33 (PJ):  
+[02:25:02] Caller 31 (PJ):  
 Yeah,
 
-[02:25:03] Caller 33 (PJ):  
+[02:25:03] Caller 31 (PJ):  
 I'd just like to see nuclear power be done away with, but I don't know.
 
 [02:25:09] Art Bell:  
 Well, I don't look. I don't know if I take that position. I've always been kind of a friend to nuclear power, but I I absolutely agree with Scott that this possibility of sabotage or worse yet terrorism is horrible, absolutely horrible. I mean, do we want to see a hundred thousand dead. Do we want to see something the size of Pennsylvania uninhabitable for years in this country? Uh huh. Yeah. Is it possible? Yes. Yeah. So should we do something now, or should we have Senate hearings after it occurs? Oh well, I think it's going to happen after it occurs. Yeah. So do I. That's the way it works in this country. I know. I see. See, see, that's exactly what I envisioned. Wildcard line, you're on the air. Hello. Yes.
 
-[02:26:01] Caller 34 (Jerry):  
+[02:26:01] Caller 32 (Jerry):  
 Good
 
-[02:26:02] Caller 34 (Jerry):  
+[02:26:02] Caller 32 (Jerry):  
 Evening.
 
 [02:26:02] Art Bell:  
 Good evening.
 
-[02:26:03] Caller 34 (Jerry):  
+[02:26:03] Caller 32 (Jerry):  
 Yeah, my name is Jerry. I'm calling from Salem.
 
 [02:26:05] Art Bell:  
 Yes, sir.
 
-[02:26:06] Caller 34 (Jerry):  
+[02:26:06] Caller 32 (Jerry):  
 Yeah, some folks from New Zealand was calling about a satellite that they was paying for that was being, I guess, all the information was being sent there. I read in the Oregonian about a week before they was asking about it.
 
 [02:26:22] Art Bell:  
 Sir, I'm not. I don't know what you're talking about.
 
-[02:26:24] Caller 34 (Jerry):  
+[02:26:24] Caller 32 (Jerry):  
 Well, there there was a satellite the United States launched, and the people in New Zealand were complaining and and having riots, I guess, and protesting that they were paying like millions of dollars for this satellite. And what it was was an X-ray satellite. They didn't know what it was doing.
 
 [02:26:42] Art Bell:  
 Brian, there's something about this.
 
-[02:26:43] Caller 34 (Jerry):  
+[02:26:43] Caller 32 (Jerry):  
 Yeah, and it's the one that we it's replacing. This one here is like 100 times more powerful. So you know, I don't I don't know what they want to look like. But anyway, I saw Hale Bopp through my new telescope. You did? Yes, I did. I was watching it with my binoculars for months, and all I could see was like the big halo. But with my new telescope, I could see it is just a beautiful aqua blue color, kind of a green tint to it. And it's not turning or spinning. I couldn't see any other objects behind it. But however, when I was observing it with my binoculars, I could see that it had a pulsating light, kind of like a searchlight they used during the World War II, looking for the bombers, but on a very tight pattern. And also, you were seeing something earlier tonight about the the music they were playing at Waco, Texas. I believe that was contained subliminal messages to the people inside, kind of like a psychological warfare.
 
 [02:27:43] Art Bell:  
 Well, that and the sound dying rabbits and hard metal bands and that kind of stuff. Yeah, I believe
 
-[02:27:50] Caller 34 (Jerry):  
+[02:27:50] Caller 32 (Jerry):  
 They're playing Tibetan music. I was watching that Waco, Texas siege live with a friend of mine who is. Well,
 
 [02:27:57] Art Bell:  
 None of none of that has ever worked. I mean, I've seen them try it again and again and again. It has not flushed out one bad guy yet. No, it hasn't. But I imagine they
 
-[02:28:05] Caller 34 (Jerry):  
+[02:28:05] Caller 32 (Jerry):  
 Get a little stressed out, though. Make it a little hard for them to think that.
 
 [02:28:09] Art Bell:  
 Well, that may be so, but if you if they're in there holding hostages, why would you want to stress them out? It seems to me you would want to reason with them. Is that not what a hostage rescue team does? They go in and try to reason and build a relationship, not cause people who are already hear a trigger. I mean, we've heard how many gunshots down in Peru. Just about every other day, you hear a report of gunshots, and you see the teams outside scrambling around. So, putting people on edge who are already on edge. I don't know how good an idea that is. East of the Rockies, you're on the air. Hi.
 
-[02:28:50] Caller 35 (Steve):  
+[02:28:50] Caller 33 (Steve):  
 Hi, Art. Steve from South Dakota.
 
 [02:28:52] Art Bell:  
 Hi, Steve.
 
-[02:28:52] Caller 35 (Steve):  
+[02:28:52] Caller 33 (Steve):  
 Haven't talked to you for a couple of weeks.
 
 [02:28:54] Art Bell:  
 Yes. How are How are you and your school getting along?
 
-[02:28:58] Caller 35 (Steve):  
+[02:28:58] Caller 33 (Steve):  
 very well. We're finally beginning to get some clear skies here. As a matter of fact, this morning may be my first big opportunity.
 
 [02:29:08] Art Bell:  
 Great.
 
-[02:29:09] Caller 35 (Steve):  
+[02:29:09] Caller 33 (Steve):  
 I was out looking at the moon tonight. It's you know last quarter moon, right? It's three degrees here, and you know here on South Dakota right now. So I was, you know, wasn't out too long. Do you have a pencil? Yes, of course. Okay, write this down. Get yourself a Meade Five thirty-one electric motor drive.
 
 [02:29:30] Art Bell:  
 I I can do
 
-[02:29:31] Caller 35 (Steve):  
+[02:29:31] Caller 33 (Steve):  
 It without that.
 
 [02:29:32] Art Bell:  
 Oh, you can't? Yeah, I I had a chance to get a motor drive and turned it down. I I I don't mind adjusting it. I kind of like that actually. Okay, okay. I don't mind. Have you talked to Richard lately?
 
-[02:29:45] Caller 35 (Steve):  
+[02:29:45] Caller 33 (Steve):  
 Ah, no. Okay. Not the last couple weeks. Well, he's been real busy with his, you know, trying to get his, you know, newsletter in order here.
 
 [02:29:53] Art Bell:  
@@ -1797,7 +1797,7 @@ West of the Rockies,
 [02:31:47] Art Bell:  
 You're on the air. Hello. Hi,
 
-[02:31:48] Caller 36 (Sam):  
+[02:31:48] Caller 34 (Sam):  
 Art.
 
 Hello. Hi, this is Sam from Hawaii again. Yes. I talked to you yesterday. Yes, Sam.
@@ -1809,19 +1809,19 @@ I wanted to discuss some possibilities. since you're very open-minded. Go ahead.
 [02:32:22] Art Bell:  
 B
 
-[02:32:22] Caller 36 (Sam):  
+[02:32:22] Caller 34 (Sam):  
 O P P.
 
 [02:32:24] Art Bell:  
 P P like
 
-[02:32:26] Caller 36 (Sam):  
+[02:32:26] Caller 34 (Sam):  
 Bob.
 
 [02:32:26] Art Bell:  
 Yes. B O P P. Bop. Like a bop on the
 
-[02:32:31] Caller 36 (Sam):  
+[02:32:31] Caller 34 (Sam):  
 Head. Oh, bop. Okay. Yes. Hale Bob. Yes. I know I'm so green. I'm just learning about this stuff. So I was wondering how they all connect and if. As far as I know, they don't. No. Well. Well, if they do, tell me how. Well, well, I was reading this this book. Right. By Daniel Blair Stewart. Right. I think you might find it interesting. It's a nonfiction nonfiction book, and you know how you read a book, and it seems more real than reading something that is fiction. Yes. Well, this book really tickled something inside of me, and something that you were discussing about about Egypt and what they will find in the tomb. Yes. Once they uncover it, well, in this book, it explains some some things and possibilities what they might find. Like what? Like they will probably find like the king still there in meditation.
 
 [02:33:41] Art Bell:  
@@ -1829,185 +1829,185 @@ Well, if you listen very carefully, Richard Hoagland, the last time he was on, s
 
 First time caller line, you're on the air. Hi.
 
-[02:34:12] Caller 37 (BJ):  
+[02:34:12] Caller 35 (BJ):  
 Hi, Art. This is BJ in West Covina, California.
 
 [02:34:14] Art Bell:  
 Good evening.
 
-[02:34:14] Caller 37 (BJ):  
+[02:34:14] Caller 35 (BJ):  
 Good evening. I was listening earlier tonight, and I was going to mention that I had read something about the drummer of Iron Butterfly disappearing. The bass. Exactly when it was. Actually, the bass player. Uh huh. Yes. it a little bit before that that a local broadcaster near area, Billy Goodman, who was UFO reporter, also disappeared? And I was wondering if you know about that. No, he didn't disappear. He's in New England. Oh, he didn't. He's in New England. Oh, is
 
 [02:34:44] Art Bell:  
 He? Yes.
 
-[02:34:45] Caller 37 (BJ):  
+[02:34:45] Caller 35 (BJ):  
 Oh, okay. Has been there now for years. Oh well, great. Great. I had whatever I had read then was obviously misinformation.
 
 [02:34:53] Art Bell:  
 Right.
 
-[02:34:55] Caller 37 (BJ):  
+[02:34:55] Caller 35 (BJ):  
 Your interviewee tonight, he mentioned something about potassium iodide.
 
 [02:35:00] Art Bell:  
 Yes. Yes, as a something you would take if you were exposed to radiation. Yes. Oh, as a barrier to say iodine entering the glandular system. I I don't know the medical side of it, but I've heard that that is correct. Uh huh.
 
-[02:35:17] Caller 37 (BJ):  
+[02:35:17] Caller 35 (BJ):  
 Well, thank you, Art. Have a good night.
 
 [02:35:19] Art Bell:  
 You too. And we will explore the disappearance tomorrow night. East of the Rockies, you're on the air.
 
-[02:35:25] Caller 38 (Doc):  
+[02:35:25] Caller 36 (Doc):  
 Hi, Art. this
 
-[02:35:26] Caller 38 (Doc):  
+[02:35:26] Caller 36 (Doc):  
 Is Doc from Denton, Texas.
 
 [02:35:27] Art Bell:  
 Yes, Sir.
 
-[02:35:28] Caller 38 (Doc):  
+[02:35:28] Caller 36 (Doc):  
 I was wanting to call about the sighting that was seen here in the DFW area. Yes. It was mentioned all over the radio that early morning. but there was a lot of UFO sightings, green lights in the sky.
 
 [02:35:43] Art Bell:  
 I know. I'm hearing a lot about it.
 
-[02:35:46] Caller 38 (Doc):  
+[02:35:46] Caller 36 (Doc):  
 Yeah. It was. It was chaos.
 
 [02:35:48] Art Bell:  
 What is What is going on down there?
 
-[02:35:51] Caller 38 (Doc):  
+[02:35:51] Caller 36 (Doc):  
 I don't know. It's pretty whack. I'll tell you something, man. I said I wouldn't tell anybody. I know somebody whose family member used to be in the military, CIA specifically, the Aurora Project. There are two.
 
 [02:36:05] Art Bell:  
 Ah, sir, would you turn your radio off, please?
 
-[02:36:09] Caller 38 (Doc):  
+[02:36:09] Caller 36 (Doc):  
 Oh yes, sir. Why do I have to? Yeah, I'm sorry. There is two Auroas that are based in Dallas, Navy Dallas, and they're in underwater hangars, and they take off during certain hours of the week, late at night on Tuesdays and Thursdays.
 
 [02:36:26] Art Bell:  
 They do?
 
-[02:36:26] Caller 38 (Doc):  
+[02:36:26] Caller 36 (Doc):  
 Yes.
 
 [02:36:27] Art Bell:  
 You said underwater hangars?
 
-[02:36:28] Caller 38 (Doc):  
+[02:36:28] Caller 36 (Doc):  
 There's a runway that runs into a lake. It stretches, it goes like a hangar, not a hangar, but an aircraft carrier. It's a runway that goes along the lake, and at the end of it is the deepest part of the lake.
 
 [02:36:44] Art Bell:  
 How do you know all this?
 
-[02:36:47] Caller 38 (Doc):  
+[02:36:47] Caller 36 (Doc):  
 Like I said, I I I met somebody who had a relative that was in the CIA, was part of a cleanup crew, and and is now out of the CIA because of all the BS, and you know is willing to spread it out. Also, when they do the testing, the thing is, is the whole area blacks out. Me and some friends went to go watch it, but it was too foggy. Someone else has seen it. They clear out the area around the lake. The lake has been supposedly contaminated as of three years ago when they were brought to the base, and now no one is allowed to fish in it, ski in it, go near it. There's a bike route around it, and that's it. At a certain time, at 3:20 every morning, yes, the lights around the lake, which is a park area, shut off.
 
 [02:37:44] Art Bell:  
 And that's to allow the aurora to rise from the water.
 
-[02:37:48] Caller 38 (Doc):  
+[02:37:48] Caller 36 (Doc):  
 Well, yes, and they have four black, unmarked helicopters that go out and hover into the middle of the lake, which escort it over the city, and then that's when it leaves the city area.
 
 [02:38:01] Art Bell:  
 In the city of Dallas.
 
-[02:38:03] Caller 38 (Doc):  
+[02:38:03] Caller 36 (Doc):  
 Yes, it was the aurora was hovering over the Pink Floyd laser light show the second night in Dallas at the at the Dallas Cowboy Stadium. It was during a major storm because they didn't think anybody would look up, but it was hovering right over it.
 
 [02:38:21] Art Bell:  
 Why would they want to take a chance at hovering in such a public location?
 
-[02:38:26] Caller 38 (Doc):  
+[02:38:26] Caller 36 (Doc):  
 Because they they expected anybody that was going to look up at a Pink Floyd concert who was going to believe them.
 
 [02:38:33] Art Bell:  
 You've got a very good point there.
 
-[02:38:35] Caller 38 (Doc):  
+[02:38:35] Caller 36 (Doc):  
 And I have one question for you. Yes. The man on the time machines. Yes. I sent away for a catalog. Yes. Have you gotten yours yet? I am dying to see this. I want to know more about it.
 
 [02:38:48] Art Bell:  
 Yes, I've got it here.
 
-[02:38:49] Caller 38 (Doc):  
+[02:38:49] Caller 36 (Doc):  
 Okay. And are they? They're not that expensive. Does it look practical?
 
 [02:38:56] Art Bell:  
 Look, I don't have the slightest idea. I just had them on the air, and the catalog is real. I've got one here. I can't tell you about the machine. I don't have a slightest idea. How do I do? Oh,
 
-[02:39:05] Caller 38 (Doc):  
+[02:39:05] Caller 36 (Doc):  
 I thought maybe it had pictures in it or something.
 
 [02:39:08] Art Bell:  
 Oh, it it does. It's got diagrams.
 
-[02:39:10] Caller 38 (Doc):  
+[02:39:10] Caller 36 (Doc):  
 Oh, really?
 
 [02:39:10] Art Bell:  
 Oh, yeah.
 
-[02:39:11] Caller 38 (Doc):  
+[02:39:11] Caller 36 (Doc):  
 And have you ordered one? Are you planning on to?
 
 [02:39:13] Art Bell:  
 No.
 
-[02:39:14] Caller 38 (Doc):  
+[02:39:14] Caller 36 (Doc):  
 No?
 
 [02:39:14] Art Bell:  
 Not me.
 
-[02:39:14] Caller 38 (Doc):  
+[02:39:14] Caller 36 (Doc):  
 No interdimensional travel in your piece?
 
 [02:39:16] Art Bell:  
 Oh well, on the other hand, if I if I get word that a bunch of my listeners seem to have traveled successfully, then you bet I'll order one.
 
-[02:39:24] Caller 38 (Doc):  
+[02:39:24] Caller 36 (Doc):  
 Well, if I get one, I'll be more than happy to be one of those judges for
 
 [02:39:28] Art Bell:  
 You. All right. Thank you. Nobody would ever believe anybody who looks up from a Pink Floyd concert. That was the best part of that call. First time caller line. You're on the air. Hi.
 
-[02:39:41] Caller 39:  
+[02:39:41] Caller 37:  
 Good morning, Art.
 
 [02:39:41] Art Bell:  
 Good morning.
 
-[02:39:41] Caller 39:  
+[02:39:41] Caller 37:  
 Art,
 
-[02:39:42] Caller 39:  
+[02:39:42] Caller 37:  
 I'm a truck driver. Okay. And every time I come home, my sister, my sister-in-law has something new to tell me. And a couple weeks ago, they were looking through Time Magazine or Newsweek, and there was something about a scientist said that in the year 2000, such a date, there was going to be some kind of solar flare that was going to basically shut down everything electrical on the planet.
 
 [02:40:02] Art Bell:  
 Well, now I don't know about that, but there is predicted to be solar activity around the year 2000 that will be threatening to long electric lines, satellites, that sort of thing. Yes.
 
-[02:40:14] Caller 39:  
+[02:40:14] Caller 37:  
 I was just wondering if something like that would occur, be an electromagnetic pulse or something of that nature. What would that do to a nuclear reactor?
 
 [02:40:21] Art Bell:  
 I don't have that answer. I don't know. Just a question. I I wish I had the answer for you. I I don't know. I doubt that there would be a problem. The problem is obvious for satellites; they don't have the protection that we do in the atmosphere. Even with that protection, long electric lines are indeed subject to surges from sun activity, from flare activity. It is very, very interesting. East of the Rockies, you're on the air. Hi.
 
-[02:40:59] Caller 40:  
+[02:40:59] Caller 38:  
 Good morning, Art.
 
 [02:40:59] Art Bell:  
 Good morning to you. Where are you?
 
-[02:41:01] Caller 40:  
+[02:41:01] Caller 38:  
 Joplin, Missouri.
 
 [02:41:02] Art Bell:  
 All right. Joplin, Missouri. Cool. All right. Look, the program. I'm sorry to say, is over. It's over. You get the honors. Say it. Say it.
 
-[02:41:12] Caller 40:  
+[02:41:12] Caller 38:  
 Okay. The Martin Bell, and real quickly, good night, America. Good night, working South America around the world.
