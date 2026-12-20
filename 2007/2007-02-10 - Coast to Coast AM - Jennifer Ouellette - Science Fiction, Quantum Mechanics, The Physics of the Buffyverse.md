@@ -952,7 +952,7 @@ Yes, the Large Hadron Collider.
 Mm-hmm. What do you think will happen?
 
 [01:16:24] Jennifer Ouellette:  
-Well, I actually, you know, I'm not sure they're going to find evidence for extra dimensions and some of the more exotic things they're looking for, but I think there's a very good chance we'll see evidence for the Higgs boson, which is what essentially gives atoms mass, gives things their mass. Why we weigh so much, essentially. And as opposed, you know, yes, we eat a lot of cheeseburgers, but why we have any mass at all basically comes from the Higgs boson. Beyond that, it'll be very interesting to see what happens as they get to higher and higher energies. And certainly, they actually just announced plans for the next generation linear collider, which is intended as kind of a complement to the LHC.
+Well, I actually, you know, I'm not sure they're going to find evidence for extra dimensions and some of the more exotic things they're looking for, but I think there's a very good chance we'll see evidence for the Higgs boson, which is what essentially gives atoms mass, gives things their mass. Why we weigh so much, essentially. And as opposed, you know, yes, we eat a lot of cheeseburgers, but why we have any mass at all basically comes from the Higgs boson. Beyond that, it'll be very interesting to see what happens if they get to higher and higher energies. And certainly, they actually just announced plans for the next generation linear collider, which is intended as kind of a complement to the LHC.
 
 [01:17:03] Art Bell:  
 Oh, really?

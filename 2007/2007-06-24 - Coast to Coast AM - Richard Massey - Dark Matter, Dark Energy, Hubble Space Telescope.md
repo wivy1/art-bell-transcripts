@@ -695,7 +695,7 @@ Right. Yeah. So this is very exciting. I mean, this is the sort of other sexy su
 Sexy, all right.
 
 [01:11:22] Richard Massey:  
-Yeah. And the extrasolar planets are really exciting to find them, obviously. And in fact, there are so many nowadays that just that a discovery of a new planet doesn't make news. It has to be special in some way. And this particular one was very exciting because it happened to be just in the right place in its solar system. It was not too hot. It's not too cold. It's just right, like the Earth, to for water to be in the liquid form. If it were too cold, if it were a bit further away from its sun, the water would freeze, and you'd end up just with ice everywhere. If it were too hot, it would all boil away. But this one is just in the right place, it seems, for water to exist on the surface. And what we certainly know is that all life on Earth, or at least all terrestrial life, needs fresh water to survive. And it was a crucial ingredient in the development of life. So this is one of the big candidates for where we might find some life outside our own planet.
+Yeah. And the extrasolar planets are really exciting to find them, obviously. And in fact, there are so many nowadays that just the discovery of a new planet doesn't make news. It has to be special in some way. And this particular one was very exciting because it happened to be just in the right place in its solar system. It was not too hot. It's not too cold. It's just right, like the Earth, to for water to be in the liquid form. If it were too cold, if it were a bit further away from its sun, the water would freeze, and you'd end up just with ice everywhere. If it were too hot, it would all boil away. But this one is just in the right place, it seems, for water to exist on the surface. And what we certainly know is that all life on Earth, or at least all terrestrial life, needs fresh water to survive. And it was a crucial ingredient in the development of life. So this is one of the big candidates for where we might find some life outside our own planet.
 
 [01:12:22] Art Bell:  
 Yes, well, indeed, and that is very exciting. You could perhaps take a human being, transport them to that planet, and they'd find temperatures in the mid seventies or so. They'd probably find running water, probably find foliage, and perhaps life at some level.
@@ -707,7 +707,7 @@ Yeah, who knows? What probably not? I don't know. I'm skeptical about the idea t
 Oh, are you? Why?
 
 [01:12:52] Richard Massey:  
-So there might be. There might potentially be very primitive life, or there might be very advanced life. I'd suggest, but I'm very skeptical about the idea that there would be anything around our own level of advancement that would be sort of an interesting interaction for us.
+So there might be. There might potentially be very primitive life, or there might be very advanced life. I'd suggest, but I'm very skeptical about the idea that there'll be anything around our own level of advancement that would be sort of an interesting interaction for us.
 
 [01:13:12] Art Bell:  
 Now, are you talking about this particular planet that was discovered?

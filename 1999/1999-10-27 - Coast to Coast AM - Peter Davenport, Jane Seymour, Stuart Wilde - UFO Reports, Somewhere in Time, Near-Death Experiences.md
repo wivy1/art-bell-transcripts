@@ -215,10 +215,10 @@ Of course not.
 So I didn't have any you know any choice really because I have to work when I get the work.
 
 [00:29:19] Art Bell (recording):  
-In my studio, directly behind me right now, I have a picture and have had for a long time of Elise, and I have never in my life, Jane, seen a more beautiful, classic, fall in love with instantly face. Wow. It's just it's absolutely lovely lovely as are you now. Oh, when you did that movie, I talked to Stephen Simon. I've interviewed him a couple of times now, and he told me a really interesting story about your coming in costume. Did you really do that?
+In my studio, directly behind me right now, I have a picture and have had for a long time of Elise, and I have never in my life, Jane, seen a more beautiful, classic, fall in love with instantly face. Wow. It's just it's absolutely lovely lovely as are you now. Oh, when you did that movie, I talked to Stephen Simon. I've interviewed him a couple of times now, and he told me a really interesting story about your coming in, in costume. Did you really do that?
 
 [00:29:55] Jane Seymour (recording):  
-Well, you know what I used to do is people. I used to go in for interviews and things, and people would say, "Well, you know, we can see how you look, but could you play such and such?" And so, long time ago, I thought the smart thing to do would be to show up, not looking like I was in costume, but wearing sorry, wearing clothes that were as close to the character as I could get away with, whilst still pretending to be in street clothes. So that's what I did.
+Well, you know what I used to do is people. I used to go in for interviews and things, and people would say, "Well, you know, we can see how you look, but could you play such and such?" And so, a long time ago, I thought the smart thing to do would be to show up, not looking like I was in costume, but wearing sorry, wearing clothes that were as close to the character as I could get away with, whilst still pretending to be in street clothes. So that's what I did.
 
 [00:30:17] Art Bell (recording):  
 Well, when you walked in the room, Stephen said, everybody looked at everybody and said, "That's the end of that. It's her. She's won." Now, I also believe that love. I've been kind of toying with the idea of time travel all my life. It has fascinated with me, been a fascination with me, and I think love is the one thing that actually might do it if anything ever does, because it's got to be the strongest force on earth.
@@ -251,10 +251,10 @@ Oh, quite right. I keep telling people.
 And I think there's a lot of people who've seen it, you know, hundreds of times that would enjoy the experience of going and watching it. In the same way that, you know, in a different way, people like going to see the Rocky Horror Picture Show or a Star Wars movie or something. But this is the ultimate romantic movie, and people I know watch it 15, 20 times, you know, and they really enjoy the experience of sitting there and taking it in. It's not a question of well, I've seen that, you know, I know the story.
 
 [00:32:49] Art Bell (recording):  
-I have seen it that many times. I really have. What was it like? I've never been to Mackinac Island, nor have I been to the Grand Hotel. What's it like there?
+I have seen it that many times. I really have. What was it like? Now, I've never been to Mackinac Island, nor have I been to the Grand Hotel. What's it like there?
 
 [00:32:58] Jane Seymour (recording):  
-It's quite beautiful. Of course, I haven't been there in 20 years, but I'm told now that it's even more extraordinary than when I was there. Of course, you know Chris and I weren't able to stay at the Grand Hotel because there was no room there. We had to stay in some other, not particularly nice little hotel down the road. So we just got to film there, but it is a spectacular hotel. I'm told it's almost like a shrine to Somewhere in Time now. They have they play the movie there all the time, and they have gift shops with things to do with Somewhere in Time.
+It's quite beautiful. Of course, I haven't been there in 20 years, but I'm told now that it's even more extraordinary than when I was there. Of course, you know Chris and I weren't able to stay at the Grand Hotel because there was no room there. We had to stay in some other, not particularly nice little hotel down the road. So we just got to film there, but it is a spectacular hotel. I'm told that it's almost like a shrine to Somewhere in Time now. They have they play the movie there all the time, and they have gift shops with things to do with Somewhere in Time.
 
 [00:33:28] Art Bell (recording):  
 Oh yes.

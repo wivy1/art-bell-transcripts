@@ -328,7 +328,7 @@ Yes, absolutely. I'm very committed to it. Yeah, I mean, once you get hooked on 
 Have you ever seen anything yourself?
 
 [00:29:11] Leslie Kean:  
-I haven't. No, and you know, and I probably I've been told, and I believe it's probably a good thing that I haven't because it sort of gives me an aura, greater aura of objectivity, if I haven't seen one myself. You know what I mean?
+I haven't. No, and you know, and I probably I've been told, and I believe it's probably a good thing that I haven't because it sort of gives me an aura, greater aura of objectivity, if I haven't seen one myself, if you know what I mean.
 
 [00:29:23] Art Bell:  
 Not only do I know what you mean, but unfortunately, I had a sighting years into doing this program. I had a triangle come directly over me.
