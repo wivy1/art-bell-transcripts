@@ -96,7 +96,7 @@ Barbara will just use smoke signals at some point.
 I just won't use them.
 
 [00:08:08] Art Bell:  
-All right. So anyway, the point is the GIS is a nonprofit. That's very important point for people to know. It's nonprofit. You're not trying to make money from this. You're not writing books. You record the voices of those who have, is it fair to say, passed away? Right.
+All right. So anyway, the point is that GIS is a nonprofit. That's a very important point for people to know. It's nonprofit. You're not trying to make money from this. You're not writing books. You record the voices of those who have, is it fair to say, passed away? Right.
 
 [00:08:28] Barbara McBeath:  
 Yes.
@@ -210,7 +210,7 @@ Barbara, You can't say that.
 Well, sued over what kind of issue? Let me put it that way.
 
 [00:14:04] Brendan Cook:  
-Well, here's the thing. It is a location we had investigated. This is the ownership change Barbara mentioned,
+Well, here's the thing. It is a location we had investigated, and this is the ownership change Barbara mentioned,
 
 [00:14:11] Art Bell:  
 Right?

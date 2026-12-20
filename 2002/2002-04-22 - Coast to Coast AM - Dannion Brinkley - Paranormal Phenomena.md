@@ -438,7 +438,13 @@ Yes, that's correct. We trace our lineage back to Eve. We believe that Eve was t
 Yeah.
 
 [00:25:20] Caller 2 (Deborah) (recording):  
-Along comes the friendly garden snake who enlightens her. And when the omnipotent God of Adam asked, "Who gave him the fruit of the tree of knowledge?" Adam did not hesitate to rat Eve out. Well, it was obvious that it was her. He could have said that the snake gave him the fruit of the tree of knowledge. He didn't have to immediately rat Eve out.
+Along comes the friendly garden snake who enlightens her. And when the omnipotent God of Adam asked, "Who gave him the fruit of the tree of knowledge?" Adam did not hesitate to rat Eve out.
+
+[00:25:31] Art Bell (recording):  
+Well, it was obvious that it was her.
+
+[00:25:33] Caller 2 (Deborah) (recording):  
+He could have said that the snake gave him the fruit of the tree of knowledge. He didn't have to immediately rat Eve out.
 
 [00:25:41] Art Bell (recording):  
 You're saying this for real, huh?
@@ -492,13 +498,13 @@ How many how many of these things do you?
 Oh, I've done thousands.
 
 [00:26:39] Art Bell (recording):  
-That's the best yet.
+That's the best yet. All right, I appreciate it, sir.
 
 [00:26:42] Caller 3 (recording):  
-All right, I appreciate it, sir. All right, thanks, sir. Take care.
+All right, thanks, Art.
 
-[00:26:45] Art Bell:  
-Oh my God. So my mark is in your mouth. Thousands of your mouths. Every time you chomp down on a quarter pounder, you're doing it with my initials.
+[00:26:45] Art Bell (recording):  
+Take care. Oh my God. So my mark is in your mouth. Thousands of your mouths. Every time you chomp down on a quarter pounder, you're doing it with my initials.
 
 Military weather control, the Indiana Hum, Planet X, Earth changes, underground cities, human experiments by the Grays at New Mexico military bases, lizard people under the Denver airport, green children, robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you can believe that, in the April issue of After Dark, subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get 2 free issues, 14 for the price of 12. The number to subscribe is 1-888-727-5505, or log on `artbell.com`, hit the library link to the secure server to order. Call now 1-888-727-5505.
 

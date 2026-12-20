@@ -993,7 +993,7 @@ Is that it, or is there more?
 That's it.
 
 [00:39:53] Art Bell:  
-Okay, no, I can't. I can't turn that one over to the jury. I said, you know, no ghost stories. We need things that can sort of be judged. And you know, I'm not going to ask the jury to judge a little indentation in your bed. I'm sorry. Brock, Let's see if you've got a story. Hello. Hello, Brock.
+Okay, no, I can't turn that one over to the jury. I said, you know, no ghost stories. We need things that can sort of be judged. And you know, I'm not going to ask the jury to judge a little indentation in your bed. I'm sorry. Brock, Let's see if you've got a story. Hello. Hello, Brock.
 
 [00:40:11] Caller 19 (Brock):  
 Hey. Yeah. Let me extinguish my device real quick.

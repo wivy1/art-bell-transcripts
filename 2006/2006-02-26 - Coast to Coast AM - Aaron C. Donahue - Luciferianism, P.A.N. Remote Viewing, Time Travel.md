@@ -734,10 +734,10 @@ Well, look, I'll say this: there was a guy out here in Pahrump, Nevada. He ultim
 I panned it. I looked at it. Channel thirteen. His name was Prophet. Oh, da da da. Prophet Yahweh. Yeah, yeah, yeah. Prophet Yahweh. It was a hoax. He didn't know it. It was played on Prophet Yahweh. He didn't know it. It was a hoax played on him.
 
 [01:02:40] Art Bell:  
-Well, I
+Well, I don't know.
 
 [01:02:40] Aaron C. Donahue:  
-Don't. And I know the people who did that, and I warned them not to ever do it again. I don't know. Funny.
+And I know the people who did that, and I warned them not to ever do it again. I don't know. Funny.
 
 [01:02:45] Art Bell:  
 I don't know about the hoax thing. That thing looked awfully high and awfully.

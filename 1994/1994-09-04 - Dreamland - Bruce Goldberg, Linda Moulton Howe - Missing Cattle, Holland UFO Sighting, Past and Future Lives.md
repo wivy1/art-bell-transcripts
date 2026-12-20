@@ -1031,7 +1031,13 @@ Huh. I wanted to ask the doctor an interesting question. Is it Kirlian photograp
 Yeah, Kirlian photography developed by a Russian physicist in Kirlian in the early '40s.
 
 [01:37:51] Caller 7 (Barbara):  
-They photograph. They photographed the aura, right? Right, right. I was wondering if the test was ever made on a person that was dying, and if they did photograph that, if the aura faded into the body, or did it gather into a mass and rise above the body?
+They photograph. They photographed the aura, right?
+
+[01:37:53] Bruce Goldberg:  
+Right, right.
+
+[01:37:54] Caller 7 (Barbara):  
+I was wondering if the test was ever made on a person that was dying, and if they did photograph that, if the aura faded into the body, or did it gather into a mass and rise above the body?
 
 [01:38:09] Bruce Goldberg:  
 It's a very good question. The problem is that I don't know of any technology where they've had video cameras of Kirlian. It's always it's always still photos, and I don't know of any research of that being done. The only thing I know that's close to that is what I mentioned earlier, the MacDougall research where they weigh the body right when when it was expiring, and there was a three-quarter-of-an-ounce difference.

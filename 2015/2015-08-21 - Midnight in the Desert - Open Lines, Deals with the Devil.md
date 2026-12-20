@@ -2834,7 +2834,7 @@ It was moving fully. It was pretty insane.
 All right. Well, it sounds insane, Michelle. Thank you, and thanks for helping with the interview. And so, my question to you is, how do you feel now about the fact that, well, your fate is sealed in blood, at that?
 
 [01:53:13] Caller 31:  
-Well. I, you know, I just live life. It doesn't. I don't look at all the negative things that happen and think that that's the reason, you know. But I do, you know. It does go through my mind here and there. Of you know, am I cursed? I ended up dating a coworker of mine, and well, his son's name was Damien, and his name was Byron. And the thing about it was, is it was. I didn't know that he was considered a Satanist. He told me he did not believe in, you know, Satan and all this. But I went over to his house, and he had, you know, all sorts of Satanist books and a few other weird.
+Well. I, you know, I just live life. It doesn't. I don't look at all the negative things that happen and think that that's the reason, you know. But I do, you know. It does go through my mind here and there. Of you know, am I cursed? I ended up dating a coworker of mine, and well, his son's name was Damien, and his name was Byron. And the thing about it was, is it was, it was, I didn't know that he was considered a Satanist. He told me he did not believe in, you know, Satan and all this. But I went over to his house, and he had, you know, all sorts of Satanist books and a few other weird.
 
 [01:53:54] Art Bell:  
 All right, listen. I've got a break. I've got a break. I've got a break here.

@@ -577,7 +577,7 @@ Certainly, absolutely, I would. You know, I'd give it to anyone who came to me. 
 Well, you don't have to. The U.S. Supreme Court's doing that for you.
 
 [01:06:20] Jack Ashcraft:  
-Yeah. Yeah. So you know, I that out of you know, I'm not even addressing that. The idea though that it doesn't affect me, which it might be true for someone who isn't, it doesn't have a biblical worldview, or even if you're a moderate Muslim who doesn't have an Islamic worldview, or a Hindu, you know, a traditional Hindu who, you know, also takes the same viewpoint. The point is that it does affect us, and we're seeing that play out in the courts right now, where we're having people who are running marriage chapels who are being forced now, told that they have to perform these ceremonies, despite the fact that they have a religious objection,
+Yeah. Yeah. So you know, I that out of you know, I'm not even addressing that. The idea though that it doesn't affect me, which it might be true for someone who doesn't have a biblical worldview, or even if you're a moderate Muslim who doesn't have an Islamic worldview, or a Hindu, you know, a traditional Hindu who, you know, also takes the same viewpoint. The point is that it does affect us, and we're seeing that play out in the courts right now, where we're having people who are running marriage chapels who are being forced now, told that they have to perform these ceremonies, despite the fact that they have a religious objection,
 
 [01:07:13] Art Bell:  
 Right,
