@@ -458,10 +458,10 @@ You can't.
 But then again, on the other side of the coin, I'm sure because of what you do, you've done a lot of travel. You've probably been all over the world.
 
 [00:33:56] Gordon Lightfoot:  
-Well, not quite, but I've been to a lot of parts of it,
+Well, not quite, but I've been to—
 
 [00:33:59] Art Bell:  
-Right? And you know, in third world countries, they want what we have, and nobody in the world could blame them for that. They want what we've got. They want a couple of cars. They want a nice house. They want to be comfortable and all the rest of that. And yet, if they get it, I'm not sure the planet can sustain it.
+A lot of parts of it, right? And you know, in third world countries, they want what we have, and nobody in the world could blame them for that. They want what we've got. They want a couple of cars. They want a nice house. They want to be comfortable and all the rest of that. And yet, if they get it, I'm not sure the planet can sustain it.
 
 [00:34:20] Gordon Lightfoot:  
 Yeah.

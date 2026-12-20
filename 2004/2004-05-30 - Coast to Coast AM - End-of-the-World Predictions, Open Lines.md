@@ -1330,7 +1330,7 @@ Do you really believe that?
 Oh yeah, without a doubt.
 
 [01:11:52] Art Bell:  
-You really believe that strongly?
+Do you really believe that strongly?
 
 [01:11:54] Caller 18 (Dennis):  
 Sure.

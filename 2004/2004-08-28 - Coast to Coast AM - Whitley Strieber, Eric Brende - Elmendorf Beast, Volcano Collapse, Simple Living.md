@@ -40,7 +40,7 @@ But for millions of tons of water-it's major.
 Yeah,
 
 [00:06:03] Whitley Strieber:  
-It is major. It really means that there is a significant Arctic melt going on. You bet. And you know what that means? It means those ocean currents are going to get weaker. If you look on Unknown Country and you see this, go to the quick watch section and you click on the part about the Gulf Stream. Doesn't even look like a Gulf Stream anymore.
+It is major. It really means that there is a significant Arctic melt going on. You bet. And you know what that means? It means those ocean currents are going to get weaker. If you look on Unknown Country and you see this, go to the quick watch section and you click on the part about the Gulf Stream, it doesn't even look like a Gulf Stream anymore.
 
 [00:06:28] Art Bell:  
 I know.

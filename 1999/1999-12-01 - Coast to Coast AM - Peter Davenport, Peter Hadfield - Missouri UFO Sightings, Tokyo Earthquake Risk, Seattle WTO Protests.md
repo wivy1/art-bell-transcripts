@@ -248,7 +248,7 @@ You know, we're not really for sure yet. Not quite for sure yet. I'll put him on
 All right. Thank you very much.
 
 [00:29:18] Art Bell:  
-Very good. This is Amy's fiance, Mr. David Palmer. You're about to hear from.
+Very good. This is Amy's fiance, Mr. David Palmer, you're about to hear from.
 
 [00:29:23] David Palmer:  
 Hello?

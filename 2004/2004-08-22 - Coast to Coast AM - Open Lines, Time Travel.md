@@ -64,7 +64,7 @@ Look here, I'm in a quandary of buying a high definition television.
 And you're in a quandary about buying it, or what?
 
 [00:33:34] Caller 2 (Stephen):  
-Well, I definitely want to buy one, but nobody seems to know exactly what they're talking about. And I just thought, hey, Art Bell knows. I mean, he's in the business; he-
+Well, I definitely want to buy one, but nobody seems to know exactly what they're talking about. And I just thought, hey, Art Bell knows. I mean, he's in the business. He knows.
 
 [00:33:45] Art Bell:  
 Well, I'm not in the high def business, but I do know more than I did. I now have high definition here, and so how can I help you?

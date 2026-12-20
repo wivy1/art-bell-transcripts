@@ -55,7 +55,7 @@ Yeah. Yeah. Oh no, Nick, you're absolutely correct. We didn't.
 The main thing I wanted to get to, though, was that it's my opinion that until the policymakers, the decision makers, the bankers, all of those people, even the wealthy people, have to feel the effects of their decisions and their actions as most of the rest of America does; it is not going to work. In other words, if they have-
 
 [00:18:05] Art Bell:  
-Well, let me jump in here, Nick. I don't know if you know when Geithner speaks, in general, the market falls. When our Fed officials speak, the market falls. You know, I so when our government, which is the main focus now of all of this, because I mean, they were talking about bank nationalization. That was the big topic over the last few days. Everybody thought they were about to nationalize the banks. Let me tell you, Nick, the banks are effectively already nationalized, and I refer to BOA and Citibank, for example. You know, the biggest of the banks. They've already taken enough money that they're effectively already nationalized. But you know, just Chris Dodd talking about the possibility of nationalization for a short time, and the markets tanked a couple hundred points earlier today on their way down big time. And the administration had to come out and say... they didn't rule it out. They said, "Well, we don't think it's a good idea."
+Well, let me jump in here, Nick. I don't know if you know when Geithner speaks, in general, the market falls. When our Fed officials speak, the market falls. You know, so when our government, which is the main focus now of all of this, because I mean, they were talking about bank nationalization. That was the big topic over the last few days. Everybody thought they were about to nationalize the banks. Let me tell you, Nick, the banks are effectively already nationalized, and I refer to BOA and Citibank, for example. You know, the biggest of the banks. They've already taken enough money that they're effectively already nationalized. But you know, just Chris Dodd talking about the possibility of nationalization for a short time, and the markets tanked a couple hundred points earlier today on their way down big time. And the administration had to come out and say... they didn't rule it out. They said, "Well, we don't think it's a good idea."
 
 [00:19:08] Caller 1 (Nick):  
 Yeah, but they didn't, as you said, they didn't rule it out altogether.
@@ -97,13 +97,13 @@ I am Terry from Connecticut.
 Terry. Okay.
 
 [00:22:56] Caller 2 (Terry):  
-East of the Rockies. Right. When your guest comes on, I've heard there's not too many people who have talked about this. I know. I want to say Forbes, Steve Forbes, had talked about it. Mark-to-market.
+East of the Rockies. Right. When your guest comes on, I've heard there's not too many people who have talked about this. I know. I want to say Forbes, Steve Forbes, has talked about it. Mark-to-market.
 
 [00:23:10] Art Bell:  
 Yeah.
 
 [00:23:10] Caller 2 (Terry):  
-I'm not quite sure how exactly how it works, but there's a few people that said that would make an immediate difference in what's going on with the stock market, especially.
+I'm not quite sure exactly how it works, but there's a few people that said that would make an immediate difference in what's going on with the stock market, especially.
 
 [00:23:21] Art Bell:  
 It might.
@@ -127,13 +127,13 @@ Okay.
 As opposed to what it perhaps was a few months ago. So, you know, they want to get rid of. I don't know myself whether it would really help. There's a lot of controversy about that, and we'll ask Michael Panzner about it.
 
 [00:24:12] Caller 2 (Terry):  
-That'd be great because I because like I said, I've only heard a few people talk about it, and if that's an executive order that I believe the president can just sign an executive order, he doesn't have to go through Congress or anything. That's just something that he could just throw out there. And I've heard a few people say that if he just did it for say six months just to see what happens, and if it doesn't work, then turn around you can put it right back in again because it is an executive order. And then and the second thing is with the taxes, I just don't understand if corporations are what drive this country, then why wouldn't we be trying to help them out the best we can? Not by just shoveling money at them, but allowing them just freeing their hands up a little bit so that they can have a better chance of doing what they've got to do.
+That'd be great because I because like I said, I've only heard a few people talk about it, and if that's an executive order that I believe the president can just sign an executive order, he doesn't have to go through Congress or anything. That's just something that he could just throw out there. And I've heard a few people say that if he just did it for say six months just to see what happens, and if it doesn't work, then turn around and you can put it right back in again because it is an executive order. And then and the second thing is with the taxes, I just don't understand if corporations are what drive this country, then why wouldn't we be trying to help them out the best we can? Not by just shoveling money at them, but allowing them just freeing their hands up a little bit so that they can have a better chance of doing what they've got to do.
 
 [00:24:57] Art Bell:  
 Well, you mean through tax policy?
 
 [00:25:02] Caller 2 (Terry):  
-Right? Say, like some I know some people say a tax holiday or whatever the case would be. For instance, I think it's 35% is the tax rate for corporations in the United States. Comparison to anybody, we're the second highest in the world. So, say if I were to do business in Ireland, if I had a company in Ireland, I'd only be charged like I think it's 12%. So, why wouldn't they just drop it to 10% or even completely just get drop it to zero.
+Right? Say, like some I know some people say a tax holiday or whatever the case would be. For instance, I think it's 35% is the tax rate for corporations in the United States. Comparison to anybody, we're the second highest in the world. So, say if I were to do business in Ireland, if I had a company in Ireland, I'd only be charged like I think it's 12%. So, why wouldn't they just drop it to 10% or even completely just drop it to zero.
 
 [00:25:32] Art Bell:  
 You know that's an idea. I mean, it's certainly worth considering. I don't know. This would be a time when, of course, our government is you know doling out money like water, and so they really need the money. But on the other hand, on a temporary basis, what you're saying might make sense.
@@ -217,7 +217,7 @@ Chris.
 Okay, Chris. What do you think about all this? Where are we headed?
 
 [00:28:49] Caller 4 (Chris):  
-Well, I was going to talk to you about more of an emotional thing. The most, this is more of an emotional depression, as far as the economy goes. You know, the stock market and everything. It's the way people feel about America themselves, which way this is going, and I, you know, you've had Catherine Austin Fitts on many times. I've heard on your show.
+Well, I was going to talk to you about more of an emotional thing. This is more of an emotional depression, as far as the economy goes. You know, the stock market and everything. It's the way people feel about America themselves, which way this is going, and I, you know, you've had Catherine Austin Fitts on many times. I've heard on your show.
 
 [00:29:13] Art Bell:  
 Yes.
@@ -337,7 +337,7 @@ Yes.
 Why? In other words, what is it about overpopulation that has brought us to this point?
 
 [00:35:20] Caller 6:  
-I think that there is just too many people that are. It's going too fast. There's too many people. There's the economy is going too fast. I'm sorry. I have a cold, by the way, so I'm trying.
+I think that there is just too many people that are. It's going too fast. There's too many people. The economy is going too fast. I'm sorry. I have a cold, by the way, so I'm trying.
 
 [00:35:34] Art Bell:  
 No, that's quite all right.
@@ -385,7 +385,7 @@ Hi, Tommy.
 Yeah, you know, you've always been right about your predictions, Art, and I have to agree with you 100% that I believe that we're heading in this horrible direction. And just like when Y2K was around, a bunch of us prepared ourselves, and worst case scenario was that we still won because we had saved money and controlled our spending.
 
 [00:37:51] Art Bell:  
-A lot of people criticized people like Gary North, who had a lot to say about Y2K. Sir, but the truth of the matter is, all of the screeching and screaming about Y2K caused billions of dollars to be spent, which prevented what otherwise would have happened. Something people don't realize they all say, "Oh, you know, we prepared, nothing happened." Well, thank God, nothing happened. I wish we had prepared for what the situation we're currently in economically, as we prepared for Y2K, and we could be celebrating tonight and saying, "Look at this! It rained. It was a rainy day, and we made it through without getting wet."
+A lot of people criticized people like Gary North, who had a lot to say about Y2K. Sir, but the truth of the matter is, all of the screeching and screaming about Y2K caused billions of dollars to be spent, which prevented what otherwise would have happened. Something people don't realize they all say, "Oh, you know, we prepared, and nothing happened." Well, thank God, nothing happened. I wish we had prepared for what the situation we're currently in economically, as we prepared for Y2K, and we could be celebrating tonight and saying, "Look at this! It rained. It was a rainy day, and we made it through without getting wet."
 
 [00:38:30] Caller 7 (Tommy):  
 Yes, the win side is I still have a lot of that from the Y2K, and I still have plenty of money in the account that I've saved for emergencies. Living on the Gulf Coast, preparing for hurricanes, and I feel as though I'm probably two steps ahead of everybody else.
@@ -411,7 +411,7 @@ It is a real honor to have you, Michael. I don't know if you had an opportunity 
 A little bit of it, yeah.
 
 [00:41:59] Art Bell:  
-A little bit. Well. You know, as I mentioned in the first hour, I'm just talk show host. That's all I am, talking head. But I've spent oh god, Michael, virtually every day for months and months and months now watching the financial channels and trying to make sense of what's going on right now. And I've concluded we're headed for a depression. I think we're headed for a depression, Michael, a real depression. Now it's not going to be. Perhaps it won't look like the one in the Great Depression. There'll be some differences, but a depression nevertheless. What do you think?
+A little bit. Well. You know, as I mentioned in the first hour, I'm just a talk show host. That's all I am, talking head. But I've spent oh god, Michael, virtually every day for months and months and months now watching the financial channels and trying to make sense of what's going on right now. And I've concluded we're headed for a depression. I think we're headed for a depression, Michael, a real depression. Now it's not going to be. Perhaps it won't look like the one in the Great Depression. There'll be some differences, but a depression nevertheless. What do you think?
 
 [00:42:38] Michael J. Panzner:  
 Well, chapter seven of my 2007 book is depression, and chapter eight is hyperinflation. So I guess you could say we're on the same wavelength here.

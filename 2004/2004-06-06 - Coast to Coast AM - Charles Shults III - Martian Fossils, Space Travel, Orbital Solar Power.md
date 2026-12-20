@@ -1064,7 +1064,7 @@ Well, first of all, many of us don't even know what a trilobite is.
 I'm one of those people.
 
 [01:39:05] Charles Shults III:  
-I've seen them. They lived typically between about 500 million and 200 million years ago on the Earth, and they became extinct. There are over 10,000 different species of trilobite, and they were a segmented animal with three lobes: a central lobe and a left and a right lobe.
+I've seen them. They lived typically between about 500 million and 200 million years ago on the Earth, and they became extinct. There were over 10,000 different species of trilobite, and they were a segmented animal with three lobes: a central lobe and a left and a right lobe.
 
 [01:39:21] Art Bell:  
 Right.

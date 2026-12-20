@@ -1201,7 +1201,7 @@ That's the idea. Go ahead.
 Okay, I've got this. Is like unbelievable. My great-grandmother, my grandfather, my father, and my father-in-law, were all born on the 21st of December. I know this is child's play to him, but and then that was all four of them on the 21st of December.
 
 [02:48:26] Art Bell:  
-Ma'am, we're almost out of time. What are you suggesting by this?
+Ma'am, we're almost out of time. What were you suggesting by this?
 
 [02:48:29] Caller 6 (Linda):  
 My childhood love, my first husband was December 24th. My childhood love and soulmate was the 25th, and my husband.

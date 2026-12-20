@@ -1148,7 +1148,7 @@ No.
 No, most people hadn't. It was no big deal. 1982, we had the El Nino of the century. It caused those huge floods in South America. It did $8 billion worth of damage. We called it the El Nino of the century. Then in 1997 we had another one, it did $97 billion worth of damage, and that has been renamed the El Nino of the century. I would say to watch El Ninos. I now here I'm guessing, but I the next large El Nino should occur somewhere 2008, 2009, and I would say watch that. And if that is even bigger than the previous El Ninos, I think we're on our way. That's one of the ways that I would say to watch. Another thing that I would watch is what's happening in Europe because if this Gulf Stream shuts down the way that the Woods Hole scientists think it could, then Europe will be affected. I would say first Europe and the far-
 
 [01:51:48] Art Bell:  
-Actually, what scares me about Woods Hole is they say the process is well underway. Yes, well underway, and they say it could intensify. Could happen very quickly.
+Actually, what scares me about Woods Hole is they say the process is well underway. Yes, well underway, and they say it could intensify. It could happen very quickly.
 
 [01:51:57] Robert Felix:  
 Yes, they say it could happen within three years.
