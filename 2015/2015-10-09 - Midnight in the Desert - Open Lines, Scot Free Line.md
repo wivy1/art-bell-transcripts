@@ -689,7 +689,7 @@ Art.
 Yes,
 
 [00:48:34] Caller 9:  
-Art. Well, I'm not sure what I can say, so I'll be cautious here. But okay, I actually have two things. Not sure if I'm doing this right or not. I sent you an email about some new fusion discovery, but in the meantime, you opened up the.
+Art. Well, I'm not sure what I can say, so I'll be cautious here. But okay, I actually have two things. I'm not sure if I'm doing this right or not. I sent you an email about some new fusion discovery, but in the meantime, you opened up the.
 
 [00:48:48] Art Bell:  
 Yes, if you're not calling about something you got away with scot-free, then you're on a wrong line.
@@ -1514,7 +1514,7 @@ Man, what a story!
 What I put together from it.
 
 [01:25:05] Art Bell:  
-Gotcha. Thank you so very much, and take care. Wow. You know, this is why people believe in this sort of thing because it does happen, and it happens again and again and again and again. So, yes, after a while, you begin to believe that there are things beyond our physical, material existence. There are, and that's why we do the show. Those are the big questions-the really, really, really big questions. Don't you think? Let's go to Denver, Colorado, and say hello. You're on the air.
+Gotcha. Thank you so very much, and take care. Wow. You know, this is why people believe in this sort of thing because it does happen, and it happens again and again and again and again. So, yes, after a while, you begin to believe that there are things beyond our physical, material existence. There are, and that's why we do this show. Those are the big questions-the really, really, really big questions. Don't you think? Let's go to Denver, Colorado, and say hello. You're on the air.
 
 [01:25:42] Caller 21 (Matt):  
 Hey, Art.

@@ -1023,7 +1023,7 @@ Yeah, the Nephilim. So here I wrote this book about the Mephisto Club and the Ne
 What, you did?
 
 [01:18:14] Tess Gerritsen:  
-Yes, of course I did. And the general, well, some of them were, I have seen evil. I can recognize them. I know them by their eyes. That's one line of. I got a lot of those, and we'll talk about some of those stories. But the ones that really kind of freaked me out were the ones that said, "You didn't say good things about us, and we're not happy." And let me just say-
+Yes, of course I did. And the general, well, some of them were, I have seen evil. I can recognize them. I know them by their eyes. That's one line of. I got a lot of those, and then we'll talk about some of those stories. But the ones that really kind of freaked me out were the ones that said, "You didn't say good things about us, and we're not happy." And let me just say-
 
 [01:18:39] Art Bell:  
 Was that the worst of it, actually, or?
@@ -2109,7 +2109,7 @@ He could make people turn around.
 Right, but even what you are saying, the connection that you are implying exists, according to Tess, the scientist, can't be.
 
 [02:21:43] Tess Gerritsen:  
-I didn't say it can't be. I just said I have no evidence, except for you know, as you said, anecdotal.
+I didn't say it can't be. I just said I have no evidence, except for, except for, you know, as you said, anecdotal.
 
 [02:21:53] Caller 14 (Heather):  
 I think sometimes though that you're you project. Not that I think that sometimes your bonds with people are so close, and I think certain people can feel that those bonds with other people. I don't think that. I don't think it can't happen,
