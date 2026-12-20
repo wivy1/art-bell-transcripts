@@ -1804,7 +1804,7 @@ Which is the night before I did the show last week, where we talked about NASA a
 [02:27:27] Larry Hunter:  
 All right. What we did, if I'll just try and give you a chronology here, Art,
 
-[02:27:30] Richard C. Hoagland:  
+[02:27:30] Art Bell:  
 As quick as you can, Larry.
 
 [02:27:32] Larry Hunter:  
