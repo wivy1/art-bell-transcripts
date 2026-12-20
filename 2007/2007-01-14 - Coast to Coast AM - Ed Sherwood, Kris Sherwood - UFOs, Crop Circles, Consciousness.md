@@ -107,7 +107,7 @@ Mister Bell.
 Since Ed Edna has left, He needs help.
 
 [00:27:01] Caller 3 (J.C.):  
-Well, right now, currently, he's trying to ask people in the IRS to find out where she is, and I don't want to be part of that. Me personally, I'd like to say on the air that I'd like to quit his organization because his obsession of you and Mr. Noory is doggone pathetic. I remember listening to the show before I was recruited. I mean, one of the very first things he does is making me change my last name.
+Well, right now, currently, he's trying to ask people in the IRS to find out where she is, and I don't want to be part of that. Me personally, I'd like to say on the air that I'd like to quit his organization because his obsession of you and Mr. Noory is doggone pathetic. I remember listening to the show before I was recruited. I mean, one of the very first things that he does is make me change my last name.
 
 [00:27:30] Art Bell:  
 Might I know how how you met the infamous J.C.

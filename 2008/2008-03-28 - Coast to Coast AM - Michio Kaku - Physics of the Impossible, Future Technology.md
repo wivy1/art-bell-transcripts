@@ -1126,7 +1126,7 @@ Yeah. More realistically, I think we would have a few days' warning, in the sens
 Any good news?
 
 [01:42:38] Michio Kaku:  
-The bad news is that it may have already detonated 8,000 years ago, and we don't know it. The good news is that, first of all, if you calculate the angle at which it points, the latest calculation shows that it may just miss us. Okay, we're staring down the gun barrel, but it may be slightly misaligned. Also, some astronomers are saying that maybe it's not spinning fast enough. Gamma-ray bursters spin very, very fast, and they usually occur in small galaxies spinning very fast. Our galaxy is quite large. It does. Our galaxy does not spin so fast, and so maybe this could be a dud. Maybe it may just be a garden variety supernova. Well, okay, we don't know.
+The bad news is that it may have already detonated 8,000 years ago, and we don't know it. The good news is that, first of all, if you calculate the angle at which it points, the latest calculation shows that it may just miss us. Okay, we're staring down the gun barrel, but it may be slightly misaligned. Also, some astronomers are saying that maybe it's not spinning fast enough. Gamma-ray bursters spin very, very fast, and they usually occur in small galaxies spinning very fast. Our galaxy is quite large. It does. Our galaxy does not spin so fast, and so maybe this could be a dud. Maybe it could just be a garden variety supernova. Well, okay, we don't know.
 
 [01:43:21] Art Bell:  
 Suppose we took a grazing hit. What would that amount to?

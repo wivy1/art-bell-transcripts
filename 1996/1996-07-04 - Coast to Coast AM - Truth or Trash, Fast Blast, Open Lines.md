@@ -1526,10 +1526,10 @@ Back now to Truth or Trash and you are on the air. What is your first name, plea
 This is the Reverend from St. Paul.
 
 [01:09:09] Art Bell:  
-The Reverend from St. Paul. All right, you've got a story,
+The Reverend from St. Paul. All right, you've got a story, Reverend?
 
 [01:09:12] Caller 42 (Reverend):  
-Reverend. Yes, I sure do, Art.
+Yes, I sure do, Art.
 
 [01:09:13] Art Bell:  
 Okay.

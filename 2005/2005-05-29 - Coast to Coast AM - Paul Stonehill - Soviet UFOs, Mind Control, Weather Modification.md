@@ -1037,7 +1037,7 @@ Probably not so authentic. One of them, but the one from 1961, nobody could expl
 I don't know. It's it. It looks like it's got a piece missing out of it, doesn't it?
 
 [02:02:46] Paul Stonehill:  
-Yeah. And again, we only work. We work with what we have. We don't. We have a lot more photos in the book, but not all of them are of the best quality. But they cannot be explained away. Very simply, and again, the first one-it's easy to explain.
+Yeah. And again, we only work. We work with what we have. We have a lot more photos in the book, but not all of them are of the best quality. But they cannot be explained away. Very simply, and again, the first one-it's easy to explain.
 
 [02:03:04] Art Bell:  
 After actually, the one-the 1961 photograph-it's reminiscent of a couple of photographs that were taken not long ago. One lady took a photograph of something like this, with just like this, with a piece missing. It's very interesting, actually.

@@ -912,7 +912,7 @@ Absolutely. So there could be, they could be pouring down a hole, down a rabbit 
 Oh yeah, but even in this well organized, well policed society, at least by comparison, people disappear all the time. Never heard from again, Whitley.
 
 [01:32:49] Whitley Strieber:  
-Oh, all the time. All the time. And you know, you think to yourself, in many of these cases, you know, you look at it, and the guy is someone who's up to their ears in debt, or you know, having terrible family problems, and you figure, well, they just walked out on their life.
+Oh, all the time. All the time. And you know, you think to yourself, in many of these cases, you know, you look at it, and the guy is just someone who's up to their ears in debt, or you know, having terrible family problems, and you figure, well, they just walked out on their life.
 
 [01:33:05] Art Bell:  
 Well, I'm sure there is some of that,

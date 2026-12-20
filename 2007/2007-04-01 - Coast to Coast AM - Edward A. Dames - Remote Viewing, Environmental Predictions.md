@@ -1174,7 +1174,7 @@ Right.
 Concerning predestination and the will of man, we are in the fight of our lives for between good and evil. I'm asking the question as far as predestination goes. Don't we have to submit to either the good or the bad in the predestination order of things to choose which side that we'll be on? So therefore, don't they both have to be brought to clarification?
 
 [02:04:55] Edward A. Dames:  
-I don't know. I don't know. I mean, if you deal if you like the concept of a creator, then part of creation is what you call the idea of good, and the other part is evil. So the creator both the creator has allowed for both of those ideas, both of those paradigms. And other than that, I don't. I can't answer your question.
+I don't know. I don't know. I mean, if you deal if you like the concept of a creator, then part of creation is what you call the idea of good, and the other part is evil. So the creator both the creator has allowed for both of those ideas, both of those paradigms. And other than that, I can't answer your question.
 
 [02:05:14] Art Bell:  
 That really has to be, doesn't it, Ed? I mean, you really can't have and can't understand even the concept of evil without good or good without evil, right?

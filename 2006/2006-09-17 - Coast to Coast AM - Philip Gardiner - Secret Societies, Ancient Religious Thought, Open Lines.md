@@ -1594,7 +1594,7 @@ Well, he was looking for this perfect world where there was no aggression, no co
 Yes, but what I'm talking about is the spiritual potential that we each have. That's why I wanted to share this experience.
 
 [02:35:05] Art Bell:  
-Yeah, I think we probably do each have the potential to experience it for at least a short time, but not. It's nothing that really lasts. It's an experience. I guess it did change me in ways, but I don't think, for example, it would cause me to abandon capitalism. And there have been people who have done that-people who have abandoned everything. I mean, they had an experience and they just throw everything away, everything concrete and real in their life, and go off and join a something or another. You know, in other words, it changes them to that degree. How about Andy on the first-time caller line? Let's try that. Andy, you're on the air.
+Yeah, I think we probably do each have the potential to experience it for at least a short time, but it's nothing that really lasts. It's an experience. I guess it did change me in ways, but I don't think, for example, it would cause me to abandon capitalism. And there have been people who have done that-people who have abandoned everything. I mean, they had an experience and they just throw everything away, everything concrete and real in their life, and go off and join a something or another. You know, in other words, it changes them to that degree. How about Andy on the first-time caller line? Let's try that. Andy, you're on the air.
 
 [02:35:51] Caller 25 (Andy):  
 How you doing?

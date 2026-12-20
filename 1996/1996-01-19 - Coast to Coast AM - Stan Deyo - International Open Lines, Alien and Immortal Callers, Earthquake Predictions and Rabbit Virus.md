@@ -3342,7 +3342,7 @@ Well, you know what? I don't think they know. That's what I think. Every time I 
 Yeah, I'm glad I quit eating that stuff.
 
 [02:51:51] Art Bell:  
-So, I mean, how do they know about Hale Bob? Come on.
+So, I mean, how do they know about Hale-Bopp? Come on.
 
 [02:51:54] Caller 31:  
 You know who Duncan Steel is?
@@ -3369,7 +3369,7 @@ Gotta gotta one more thing to say though.
 Yes, sir.
 
 [02:52:17] Caller 31:  
-According to Duncan, oh, he's Aussie, by the way, so Dale can probably help you out. Another Aussie. Yeah, He Duncan wrote this book. I think was '93, but it's got a '95 publish date on it. It was plainly before Hale Bob, but he's saying a doomsday scenario for the world would be if a super comet, which is what they're pretty much classifying Hale-Bopp, is would fly into our solar system, and what would happen there is eventually we would fly through some cometary debris.
+According to Duncan, oh, he's Aussie, by the way, so Dale can probably help you out. Another Aussie. Yeah, He Duncan wrote this book. I think was '93, but it's got a '95 publish date on it. It was plainly before Hale-Bopp, but he's saying a doomsday scenario for the world would be if a super comet, which is what they're pretty much classifying Hale-Bopp, is would fly into our solar system, and what would happen there is eventually we would fly through some cometary debris.
 
 [02:52:44] Art Bell:  
 Right.
