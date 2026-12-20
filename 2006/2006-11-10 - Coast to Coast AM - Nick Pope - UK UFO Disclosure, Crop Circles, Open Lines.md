@@ -1359,10 +1359,10 @@ Yes, exactly. Oh, also I wanted to ask you this too before going to Iraq, Mark. 
 Ah, Air Force. I was. Oh yes. I was a flyboy.
 
 [02:32:43] Caller 15 (Kevin):  
-Well, I know. Okay.
+Well, I know.
 
 [02:32:46] Art Bell:  
-Anyway,
+Okay, anyway,
 
 [02:32:47] Caller 15 (Kevin):  
 You can call me a crazy jarhead if you want.
