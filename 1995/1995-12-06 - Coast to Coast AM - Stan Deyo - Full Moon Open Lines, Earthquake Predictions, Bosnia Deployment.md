@@ -907,16 +907,10 @@ Richard Hoagland and Scallion. You had Richard Hoagland on, and at one point you
 Don't know. You'd have to ask Richard.
 
 [01:18:19] Caller 16:  
-Oh, okay. I don't. But anyway, it's great. You have all these people on, and and Moira too. She was great, and and you're having Brian O'Leary on. That's really cool. I have him
+Oh, okay. I don't. But anyway, it's great. You have all these people on, and and Moira too. She was great, and and you're having Brian O'Leary on. That's really cool. I have him on video.
 
-[01:18:29] Art Bell:  
-On
-
-[01:18:29] Caller 16:  
-The
-
-[01:18:29] Art Bell:  
-Radio. Coming up, coming up this Sunday. Yes. Thank you very much. He is a former astronaut, though he did not make it into space. He was scheduled to go on the Mars mission, the one we canceled. We'll be right back. West of the Rockies, you're on the air.
+[01:18:30] Art Bell:  
+Coming up, coming up this Sunday. Yes. Thank you very much. He is a former astronaut, though he did not make it into space. He was scheduled to go on the Mars mission, the one we canceled. We'll be right back. West of the Rockies, you're on the air.
 
 [01:18:50] Caller 17:  
 Hey, Art, baby, what's happening?

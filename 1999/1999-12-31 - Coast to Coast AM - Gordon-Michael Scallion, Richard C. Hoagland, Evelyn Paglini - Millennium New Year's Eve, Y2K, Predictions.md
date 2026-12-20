@@ -3149,13 +3149,7 @@ Was commuting on that bridge that collapsed and left town right before that happ
 In the bigger earthquake. You were commuting. I'm hearing something. What's all that in the background?
 
 [04:12:32] Caller 24:  
-Oh, it's our little party. I see. I'm in
-
-[04:12:34] Art Bell:  
-The
-
-[04:12:34] Caller 24:  
-Other room now. No, when that when that superstructure collapsed and all those people were trapped in the yes in the highway
+Oh, it's our little party. I see. I'm in the other room now. No, when that when that superstructure collapsed and all those people were trapped in the yes in the highway
 
 [04:12:42] Art Bell:  
 Yes.
@@ -5652,19 +5646,10 @@ And about two months ago, it got attacked by three dogs. So it had it. They took
 Well, I like stories like that. Cats usually lose, and and but boy, I'll tell you, if a cat can get on a dog's back, it's going to be a ride.
 
 [05:47:29] Caller 49 (Chris):  
-Well,
+Well, the vet said this thing is the size of a bobcat, so it gives you an idea of how big it is.
 
-[05:47:29] Art Bell:  
-The
-
-[05:47:29] Caller 49 (Chris):  
-Vet said this thing is the size of a bobcat,
-
-[05:47:32] Art Bell:  
-So it
-
-[05:47:33] Art Bell:  
-Gives you an idea of how big it is. Well, cats rarely win, so it's interesting to hear such a story.
+[05:47:36] Art Bell:  
+Well, cats rarely win, so it's interesting to hear such a story.
 
 [05:47:40] Caller 49 (Chris):  
 Yeah, my dad had to pull him up before he hurt the dog.

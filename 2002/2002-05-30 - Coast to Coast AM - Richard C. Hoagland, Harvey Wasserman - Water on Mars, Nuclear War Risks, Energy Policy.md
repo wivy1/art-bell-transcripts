@@ -1680,13 +1680,7 @@ Yeah, it could be. And of course, the joke about that is that the original Decla
 So, so it's one alternative along with wind. Yes, but again, what is the likelihood, Harvey, that there'd be a big national move to hemp any more than there's going to be a big national move to I don't know wind or solar or anything else. There's not one sign that the government is encouraging this. Not one. Well,
 
 [01:48:50] Harvey Wasserman:  
-This is a pretty retrograde administration here, and I don't think the next one is going
-
-[01:48:55] Art Bell:  
-To
-
-[01:48:55] Harvey Wasserman:  
-Be quite that bad. I mean, the reality is that wind power has a huge political and economic momentum behind it. Now it doesn't seem that quite that way yet, but when you see what's going on in Northern Europe, well, President Clinton,
+This is a pretty retrograde administration here, and I don't think the next one is going to be quite that bad. I mean, the reality is that wind power has a huge political and economic momentum behind it. Now it doesn't seem that quite that way yet, but when you see what's going on in Northern Europe, well, President Clinton,
 
 [01:49:09] Art Bell:  
 President Clinton could have changed all of this. And political thought was that President Clinton would be the one to change all this, but of course he shot himself in the groin.
@@ -2043,13 +2037,7 @@ First of all, I get a dollar a year, so it ain't much of a job. And second of al
 I'm talking about my job.
 
 [02:08:53] Harvey Wasserman:  
-Oh well, you're in the wrong field, man. You got to get in the wind power. As you want to, you want to have a future. Forget about nuclear power. It's over. It's obsolete. That's not true. Why don't you go into? You ought
-
-[02:09:02] Art Bell:  
-To
-
-[02:09:02] Harvey Wasserman:  
-Go into the horse and buggy industry before you go into
+Oh well, you're in the wrong field, man. You got to get in the wind power. As you want to, you want to have a future. Forget about nuclear power. It's over. It's obsolete. That's not true. Why don't you go into? You ought to go into the horse and buggy industry before you go into
 
 [02:09:06] Caller 1 (Brian):  
 Nuclear

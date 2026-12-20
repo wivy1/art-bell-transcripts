@@ -299,7 +299,13 @@ That could be it too. All right, sir. I appreciate it. Thank you. Yeah, that cou
 Hello.
 
 [00:33:03] Art Bell:  
-Hello. It is.
+Hello.
+
+[00:33:03] Caller 6 (Jenny):  
+Is this Art Bell?
+
+[00:33:04] Art Bell:  
+It is.
 
 [00:33:05] Caller 6 (Jenny):  
 Oh gosh, I can't believe I got through to you.
@@ -839,7 +845,13 @@ Okay, let's listen and see what we all think. Here it is. That's very hard to he
 Yeah.
 
 [01:03:26] Art Bell:  
-Hey, let me try that one more time. There's a repeat on there which I missed. Here we go. Uh-huh. She's with her dad. It sounds like she's with her dad.
+Hey, let me try that one more time. There's a repeat on there which I missed. Here we go.
+
+[01:03:30] Barbara McBeath (recording):  
+Can you come and be with us?
+
+[01:03:36] Art Bell:  
+Uh-huh. She's with her dad. It sounds like she's with her dad.
 
 [01:03:41] Brendan Cook:  
 And that's what I hear.

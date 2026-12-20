@@ -1461,13 +1461,7 @@ Why do I believe that?
 Mm-hmm.
 
 [01:32:47] Caller 23 (Douglas):  
-Well, if you first
-
-[01:32:48] Art Bell:  
-Of
-
-[01:32:48] Caller 23 (Douglas):  
-All, the scores for university admissions are a good indicator. Now, if you say, why do I think whites are superior to Asians, even though they get poorer test scores on the average?
+Well, if you- first of all, the scores for university admissions are a good indicator. Now, if you say, why do I think whites are superior to Asians, even though they get poorer test scores on the average?
 
 [01:32:59] Art Bell:  
 Yeah, that's a good one. Why?

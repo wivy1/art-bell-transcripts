@@ -323,7 +323,7 @@ Oh well, I'll lose some sleep tonight. The whole concept is incorrect. I mean, i
 The trouble is that there's not any evidence that even the current administration can seem to muster up that connects the 9/11 incident to Iraq. There really isn't.
 
 [00:34:44] Caller 6:  
-But the point is, terrorists like birds of a feather, and I can't tell you there are Al Qaeda people in Iraq right now, and Syria and Iran are flanks.
+But the point is, terrorists like birds of a feather, and I guarantee you there are Al Qaeda people in Iraq right now, and Syria and Iran are flanks.
 
 [00:34:58] Art Bell:  
 Yes,
@@ -862,7 +862,7 @@ Oh yes.
 What would you say? Would you say, well, that wasn't mine?
 
 [01:10:22] Art Bell:  
-Well, I talked to an expert in this field who said actually the only safe thing to do is to burn your hard drive. We did another program with some kind of expert. Virtually, you'd have to burn your hard drive to make it safe before you sold whatever you wanted to sell of the rest of your computer.
+Well, I talked to an expert in this field who said actually the only safe thing to do is to burn your hard drive. We did another program with some kind of expert. He said virtually you'd have to burn your hard drive to make it safe before you sold whatever you wanted to sell of the rest of your computer.
 
 [01:10:38] Roger Tolces:  
 Now, here's another one. There was another private eye there that had an office up in Van Nuys, which is north of San Diego. He left in his car, sitting in front of his office, a covert video camera. That covert video camera was making real-time video pictures that were being fed to a hard drive. So, in other words, that camera was a surveillance camera.
@@ -1614,7 +1614,7 @@ Boy, there's an awful lot of secrets that are told to breasts.
 Well, that's right. Breast implants. It's like the old olive in the martini. That famous bug. Do you remember that famous bug? That's on my website as well.
 
 [02:01:50] Art Bell:  
-I use it really.
+Is it really?
 
 [02:01:51] Roger Tolces:  
 Yeah, there's pictures of it because that was a, that famous, guy up in San Francisco. That famous PI that put that together.

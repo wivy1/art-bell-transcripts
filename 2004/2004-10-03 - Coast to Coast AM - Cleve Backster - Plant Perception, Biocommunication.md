@@ -1151,7 +1151,7 @@ Federal and state courts.
 So juveniles not having the same rights as full adults.
 
 [01:20:28] Cleve Backster:  
-Well, I'm not sure. I think they're just a little more liberal in allowing it in. Yes. For instance, a judge that has to make a decision that needs help. Yes. A lot of times, judges have even ordered polygraph tests before pre-sentencing polygraph examinations. So you can't just say it's kept out. You know, most of the good that's done by polygraph is done at the level of the district attorney level. In other words, where they have had the suspect examined to see if they should even file charges, and there is extensive use of that throughout the entire-
+Well, I'm not sure. I think they're just a little more liberal in allowing it in. Yes. For instance, a judge that has to make a decision that needs help. Yes. A lot of times, judges have even ordered polygraph tests before pre-sentencing polygraph examinations. So you can't just say it's kept out. You know, most of the good that's done by polygraph is done at the level of the district attorney level. In other words, where they have had the suspect examined to see if they should even file charges, and there is extensive use of that throughout the entire country.
 
 [01:21:00] Art Bell:  
 How frequently might a prosecutor who uses polygraph information dismiss charges or proceed based on the outcome of the polygraph?

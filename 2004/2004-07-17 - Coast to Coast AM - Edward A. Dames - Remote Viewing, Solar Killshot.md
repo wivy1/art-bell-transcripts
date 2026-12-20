@@ -1202,7 +1202,7 @@ Oh, it's easy for us as remote viewers because we can go back to the creation of
 Ah, ah, well, of the remote, yes, of those you have remote viewed, Ed. What percentage are real? As in the students or whatever didn't do them.
 
 [01:45:14] Edward A. Dames:  
-You know, we can sense as a team for which ones are real or not. We just we're not going to waste remote viewing is such hard work.
+You know, we get a sense as a team for which ones are real or not. We just we're not going to waste remote viewing is such hard work.
 
 [01:45:22] Art Bell:  
 Yes.

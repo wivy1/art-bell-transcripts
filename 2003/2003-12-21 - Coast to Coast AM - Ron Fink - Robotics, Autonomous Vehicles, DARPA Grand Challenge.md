@@ -1452,7 +1452,7 @@ Began trimming the field.
 Okay. And how did they do that?
 
 [01:05:49] Ron Fink:  
-Well, a number of ways. The first one was with technical papers, and we survived that cut. It went from and then they decided that they needed to cut the field more. They were going to allow 25 at the QID, which is their qualification run.
+Well, a number of ways. The first one was with technical papers, and we survived that cut. It went from 106 to 45, and then they decided that they needed to cut the field more. They were going to allow 25 at the QID, which is their qualification run.
 
 [01:06:09] Art Bell:  
 Okay,

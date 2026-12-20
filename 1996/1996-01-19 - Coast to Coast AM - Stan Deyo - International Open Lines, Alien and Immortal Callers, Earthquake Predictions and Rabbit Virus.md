@@ -2807,11 +2807,8 @@ Oh, please.
 [02:33:01] Art Bell:  
 Please what?
 
-[02:33:02] Caller 22 (John):  
-In
-
-[02:33:03] Art Bell:  
-Other words, you you thought that was a big fake, but you're the real thing.
+[02:33:02] Art Bell:  
+In other words, you thought that was a big fake, but you're the real thing.
 
 [02:33:06] Caller 22 (John):  
 Yeah.

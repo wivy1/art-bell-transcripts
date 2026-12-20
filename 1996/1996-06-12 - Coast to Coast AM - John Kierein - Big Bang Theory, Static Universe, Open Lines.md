@@ -170,13 +170,7 @@ He had some tough explaining to do to explain where this came from. And then he 
 Would a static universe embrace the theory that things go on forever?
 
 [00:27:03] John Kierein:  
-Well, it turns out that before Hubble discovered this red shift, there had been many theories of the static universe that had been undertaken. Probably the most famous and one of the very best ones, indeed, is the Einstein static universe, which was a description of what the universe was like. And what Einstein did was he he began to think about what would happen to a what he called a test mass. He say just take a small test mass, and he says I'm going to shoot this out at a constant velocity and let just let it go in free fall. Just let it respond to only two forces. Let it respond to gravity and let it respond to radiation pressure
-
-[00:27:48] Art Bell:  
-From
-
-[00:27:48] John Kierein:  
-The stars. And he discovered that in his theory that he came up with that, if you did this, eventually this mass would come back to where it started from, and it would travel a distance that he decided to define as what he called the the radius of the universe. So there was just sort of a finite size to to a static universe like this. That
+Well, it turns out that before Hubble discovered this red shift, there had been many theories of the static universe that had been undertaken. Probably the most famous and one of the very best ones, indeed, is the Einstein static universe, which was a description of what the universe was like. And what Einstein did was he he began to think about what would happen to a what he called a test mass. He say just take a small test mass, and he says I'm going to shoot this out at a constant velocity and let just let it go in free fall. Just let it respond to only two forces. Let it respond to gravity and let it respond to radiation pressure from the stars. And he discovered that in his theory that he came up with that, if you did this, eventually this mass would come back to where it started from, and it would travel a distance that he decided to define as what he called the the radius of the universe. So there was just sort of a finite size to to a static universe like this. That
 
 [00:28:17] Art Bell:  
 So, if you travel, in other words, I've got to constantly trying to get bring you back to Earth here. Sure. If you traveled and traveled and traveled, it says you would come back to your point of origin. A circle.

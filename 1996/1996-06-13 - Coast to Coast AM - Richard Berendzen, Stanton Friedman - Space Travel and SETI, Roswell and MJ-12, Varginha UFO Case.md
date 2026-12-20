@@ -578,13 +578,7 @@ Like like the comet that they just found. They didn't know where it came from, o
 Well, that's an interesting idea. In other words, hitch a ride along on a long period comet. I think one of our problems on that, though, Jerry, is is just the orbital mechanics of achieving it. You have such a very short lead time. You don't know when the those long period comets are going to come. You have absolutely zero warning. You don't know that it's going to come two years and three days from now. The shorter period guys are all tabulated in books, and we really know their orbits really quite well. And in order for us to send a probe so that it could go into the right kind of trajectory and latch onto it or travel with it, we'd really have to plan that many many months in advance. And for example, the comet that came by just a few months ago, we had a lead time of all of about a month or so.
 
 [01:12:45] Art Bell:  
-By the way, surprise of the detection
-
-[01:12:47] Caller 3 (Jerry):  
-Of
-
-[01:12:48] Art Bell:  
-X rays being emitted by a high altitude.
+By the way, surprise of the detection of X-rays being emitted by Hyakutake?
 
 [01:12:51] Richard Berendzen:  
 Absolutely, I mean nobody expected anything like that, and moreover, you know this is a very bizarre comet. Its its chemistry is now suggesting to us that either it's of a class of comets that we know virtually nothing about, or even more interesting, it's maybe not a part of our solar system. Maybe this is a comet that got captured by our solar system and was not originally a part of our own.
@@ -1007,13 +1001,7 @@ Exactly.
 And so it takes a lot of digging to come up with something. And also, there's a complication. I worked on classified nuclear programs. We often used exotic materials, things like lithium hydride, boron carbide, beryllium oxide, a tungsten, rhenium. I mean, weird stuff. Now, it may well be that there are special alloys created, special structures for various military programs that the average good scientist in the lab knows nothing about. And so you have to be very careful before you say this is odd. Therefore, extraterrestrial. You got to get somebody who can say, well, no, we didn't use that in our latest laser weapons device, stuff like that. So it's a long, difficult process.
 
 [01:51:05] Art Bell:  
-Yes, it is, and it's been underway for a while. I spoke with Linda Moulton Howe earlier today, and she has been looking very carefully into the bismuth industry, such as it is, and has yet found no application. And she's talked to some fairly, you know, heavyweights
-
-[01:51:23] Stanton Friedman:  
-In
-
-[01:51:23] Art Bell:  
-The area. Has found nobody who has said there is application, or we ever know of anybody who has put or layered this bismuth magnesium in this way. And so, how would you classify this in terms of interest levels, say, compared to what they've found down or has been turned over to the museum in Roswell?
+Yes, it is, and it's been underway for a while. I spoke with Linda Moulton Howe earlier today, and she has been looking very carefully into the bismuth industry, such as it is, and has yet found no application. And she's talked to some fairly, you know, heavyweights in the area. Has found nobody who has said there is application, or we ever know of anybody who has put or layered this bismuth magnesium in this way. And so, how would you classify this in terms of interest levels, say, compared to what they've found down or has been turned over to the museum in Roswell?
 
 [01:51:44] Stanton Friedman:  
 Well, this stuff is no no doubt. This as opposed to the aluminum pieces, which is another matter entirely. This stuff is undoubtedly curiouser and curiouser. It's weird. It's strange. It's different. That doesn't yet make it extraterrestrial, but certainly puts it at center stage to say what in the world is this? In other words, nobody running to the junkyard could come up with this, as far as I know.

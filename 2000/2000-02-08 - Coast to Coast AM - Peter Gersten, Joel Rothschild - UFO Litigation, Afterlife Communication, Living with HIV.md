@@ -933,13 +933,7 @@ Exactly,
 And and there is a signal now. How likely is it that of all the things they bring up would be a mason's ring, which which would not float, obviously.
 
 [01:27:09] Joel Rothschild:  
-Right. No, and these are the things that happen
-
-[01:27:12] Art Bell:  
-To
-
-[01:27:12] Joel Rothschild:  
-Me, and that's the nice thing about my book. Signals is that forget about all the hatred and and the the crap like that. Faxes. I'm getting people coming forward and telling me that they were embarrassed to tell these stories. This guy at the book signing said he he never told anyone the story. He did, and it's amazing how many people I'm getting twenty thirty emails a day. People telling me similar things that have happened.
+Right. No, and these are the things that happen to me, and that's the nice thing about my book. Signals is that forget about all the hatred and and the the crap like that. Faxes. I'm getting people coming forward and telling me that they were embarrassed to tell these stories. This guy at the book signing said he he never told anyone the story. He did, and it's amazing how many people I'm getting twenty thirty emails a day. People telling me similar things that have happened.
 
 [01:27:35] Art Bell:  
 Are you willing to accept email? I guess I better ask you that.

@@ -245,7 +245,7 @@ Well, I think there are two steps. Step one would be to interview this gentleman
 Yeah, he'll probably come up saying that he's reluctant to do it because he doesn't want him to steal the design or whatever. Blah blah blah. But well,
 
 [00:25:22] Art Bell:  
-I think I might be too if I had this gun. It's kind of like it's kind of like if you had some really interesting mental power, and you could read people's minds, you would have to think about a hundred times before you ever told somebody that. Why? Because your labels end up on some government table, dissected piece by piece.
+I think I might be too if I had this gun. It's kind of like it's kind of like if you had some really interesting mental power, and you could read people's minds, you would have to think about a hundred times before you ever told somebody that. Why? Because you're liable to end up on some government table, dissected piece by piece.
 
 [00:25:50] Caller 4 (Justine):  
 Yeah, duct taped down and taking pieces off.
@@ -2987,7 +2987,7 @@ Well, that's true.
 That's true.
 
 [03:07:06] Caller 41 (Leonard):  
-But I like talking about this on another program. But about a week or so ago, you had a gentleman on there talking about the military of the old Soviet Union being Russian now, and how their military establishment is still going strong. And now the thing that the thing with these huge mirrors that they are using to create daylight in dark areas. Yeah. And what are the things you use mirrors for? That you can use. Remember the movie?
+But I'd like to talk to you about this on another program. But about a week or so ago, you had a gentleman on there talking about the military of the old Soviet Union being Russian now, and how their military establishment is still going strong. And now the thing that the thing with these huge mirrors that they are using to create daylight in dark areas. Yeah. And what are the things you use mirrors for? That you can use. Remember the movie?
 
 [03:07:41] Art Bell:  
 Well, I. You know what I think. I think that we could use some of our Star Wars technology that I know damn well we have developed and break them and give the Russians seven years of bad luck for each one we knock down.

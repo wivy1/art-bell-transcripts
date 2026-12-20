@@ -1424,13 +1424,25 @@ This, of course, could also be done. It would require a little tricky electronic
 Okay. This next one, we had just entered into the house, and you'll hear the homeowner say, "Oh, let me close this door," and then you'll hear this child say, "Hi," and it sounds like it giggles and then says, "Hi" again.
 
 [01:32:15] Art Bell:  
-Really? All right, here we go. All right, number 1, clearly a child's voice. In this one, I can't so clearly identify that it is a giggle, necessarily.
+Really? All right, here we go.
+
+[01:32:19] Unknown Speaker 1 (recording):  
+Oh, let me close this door.
+
+[01:32:31] Art Bell:  
+All right, number 1, clearly a child's voice. In this one, I can't so clearly identify that it is a giggle, necessarily.
 
 [01:32:39] Barbara McBeath:  
 To me, it sounded like it was saying something, but I can't make out what it says. Brendan thought that it might be a giggle.
 
 [01:32:45] Art Bell:  
-Yeah. Let me. Let's all listen one more time. What is that in between? That could be a giggle. I mean, I as easily as anything else. I it's indiscernible to me what that is.
+Yeah. Let me. Let's all listen one more time. What is that in between?
+
+[01:32:49] Unknown Speaker 1 (recording):  
+Oh, let me close this door.
+
+[01:33:01] Art Bell:  
+That could be a giggle. I mean, I as easily as anything else. I it's indiscernible to me what that is.
 
 [01:33:07] Barbara McBeath:  
 But he says "Hi" at the end.
@@ -1525,11 +1537,20 @@ Ah, and here we go.
 [01:37:37] Unknown Speaker 1 (recording):  
 Oh really?
 
-[01:37:38] EVP recording:  
+[01:37:38] Unknown Speaker 2 (recording):  
 You don't have to tell me.
 
 [01:37:47] Art Bell:  
-I think that's what I heard. You don't have to tell me. Is that what it was? Oh really? You don't have to tell me. That's exactly what it sounds like, isn't it? You don't have to tell me. Some voices are clearer than other voices, aren't they? Correct.
+I think that's what I heard. You don't have to tell me. Is that what it was?
+
+[01:37:50] Unknown Speaker 1 (recording):  
+Oh really?
+
+[01:37:57] Unknown Speaker 2 (recording):  
+You don't have to tell me.
+
+[01:37:59] Art Bell:  
+That's exactly what it sounds like, isn't it? You don't have to tell me. Some voices are clearer than other voices, aren't they? Correct.
 
 [01:38:09] Barbara McBeath:  
 This one sounded like it was a little distance from the microphone to me.

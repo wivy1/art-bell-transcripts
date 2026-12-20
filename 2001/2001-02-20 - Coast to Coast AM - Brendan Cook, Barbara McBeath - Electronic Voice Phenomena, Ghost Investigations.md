@@ -1016,7 +1016,16 @@ Is there something that you need?
 Two of us.
 
 [01:00:39] Art Bell:  
-Oh yeah. Two of us. Is there something you need? Two of us. I wonder what that might mean. How many times, when you get something like this, how many times is it unclear what's trying to be said from the other side? Is it most times, or do you suddenly sometimes go, Wow, look at that headstone. Obviously, that's where it came from.
+Oh yeah. Two of us.
+
+[01:00:45] Barbara McBeath (recording):  
+Is there something you need?
+
+[01:00:47] Unknown Speaker 4 (recording):  
+Two of us.
+
+[01:00:49] Art Bell:  
+I wonder what that might mean. How many times, when you get something like this, how many times is it unclear what's trying to be said from the other side? Is it most times, or do you suddenly sometimes go, Wow, look at that headstone. Obviously, that's where it came from.
 
 [01:01:12] Brendan Cook:  
 You know, a lot of the times it is unclear. I mean, it's something that we just we listen to over and over and over again, and finally, you know, we among the group we come to a common medium of what we think is being said or what we think is being said at the time. But there are times when it's just, I mean, completely clearer. And sometimes they're louder than we are, and clearer than we are.

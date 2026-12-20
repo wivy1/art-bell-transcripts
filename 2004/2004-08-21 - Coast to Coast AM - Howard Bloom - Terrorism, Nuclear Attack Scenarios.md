@@ -65,7 +65,7 @@ I have no idea. I said, "What is this, Miami, short of diesel fuel or something?
 Yeah, right.
 
 [00:28:26] Caller 1 (Jay):  
-Well, when I went down there, I got to the place. It's an electronics place. I said, "How would an electronics place be doing with diesel fuel?" So I walk inside to the receiving part of it, and I said, "Hey guys, I got a five gallon drum of diesel here, diesel fuel for you here." And they said, "Well, we don't have, we don't need diesel fuel. This is electronics place." I said, "Well, it says here on the bill of lading that it's from the Navy Research Lab," and they all looked and they all went, "Oh, oh, oh, yes, yes." Bring it in here, here, here. Bring it in here. We'll sign, and they signed the bills, and it's okay. Thank you very much, and like quickly ushered me out.
+Well, when I went down there, I got to the place. It's an electronics place. I said, "How would an electronics place be doing with diesel fuel?" So I walk inside to the receiving part of it, and I said, "Hey guys, I got a five gallon drum of diesel here, diesel fuel for you here." And they said, "Well, we don't have, we don't need diesel fuel. This is electronics place." I said, "Well, it says here on the bill of lading that it's from the Navy Research Lab," and they all looked and they all went, "Oh, oh, oh, yes, yes." Bring it in here, here, here. Bring it in here. We'll sign, and they signed the bills, and they said, "Okay, thank you very much," and like quickly ushered me out.
 
 [00:29:05] Art Bell:  
 Well, all right. This was how long ago?
@@ -227,7 +227,7 @@ This is an election year, and you, sir, are uniquely qualified to answer a very 
 I am.
 
 [00:35:58] Caller 4 (Mark):  
-You've theoretical physicists and spaced-out wackos, you are uniquely qualified to answer this. If somehow you were elected president of these United States, and even more strangely chose to serve, what would be your top two or three priorities as leader of the free world? How's that for a mouthful?
+You've interviewed theoretical physicists and spaced-out wackos, you are uniquely qualified to answer this. If somehow you were elected president of these United States, and even more strangely chose to serve, what would be your top two or three priorities as leader of the free world? How's that for a mouthful?
 
 [00:36:22] Art Bell:  
 I wouldn't do it. I wouldn't do it. That's simple as that. I wouldn't do it, and I don't understand what drives men to do it in the modern day and age of the way elections run in America. These men or women are shredded. They are shredded, and so you know, not only do they have to raise a whole lot of money for the privilege of being publicly shredded, but then if they achieve office, they continue to get shredded. And so, I've got to be honest with you, I have no idea what motivates a man or woman. It must be incredible patriotism or something to volunteer for such cruel and unusual punishment.

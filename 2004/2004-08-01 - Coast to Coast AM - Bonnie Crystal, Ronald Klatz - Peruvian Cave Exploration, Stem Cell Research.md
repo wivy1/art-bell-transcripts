@@ -1096,7 +1096,7 @@ No, private money is exempt. Is a separate issue.
 Is it totally?
 
 [01:30:59] Ronald Klatz:  
-Totally, the moratorium is against any public funds, government funds, being used for this for embryonic stem cell research. Now, adult stem cells is a different animal, but embryonic stem cells are untouchable. And realize the moratorium is as good as an outright ban. So no researcher is going to even get within 10 feet of it because his entire university could be shut down as far as federal funding.
+Totally, the moratorium is against any public funds, government funds, being used for this for embryonic stem cell research. Now, adult stem cells is a different animal, but embryonic stem cells are untouchable. And realize the moratorium is as good as an outright ban. So no researcher is going to even get within 10 feet of it because his entire university could be shut down as far as federal funding goes.
 
 [01:31:27] Art Bell:  
 All right. Well, again, make your best shot. What's the best or the argument? I hesitate to say best.

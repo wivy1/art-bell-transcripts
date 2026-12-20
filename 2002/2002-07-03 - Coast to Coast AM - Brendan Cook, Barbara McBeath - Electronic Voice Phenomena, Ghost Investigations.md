@@ -1529,7 +1529,13 @@ All right, here it comes.
 Room for you guys to make claim.
 
 [01:36:41] Art Bell:  
-That sounds like a kid's voice. Yeah. Okay. One more time. Listen. Doesn't it sound like a kid's voice? You know, these absolutely are voices. I, I, I don't know what else to say. They can't be anything else. It can't be random tape noise. It can't be random anything. These are. They're definitely voices.
+That sounds like a kid's voice. Yeah. Okay. One more time. Listen. Doesn't it sound like a kid's voice?
+
+[01:36:49] Roger McBeath (recording):  
+Room for you guys to make claim.
+
+[01:36:56] Art Bell:  
+You know, these absolutely are voices. I, I, I don't know what else to say. They can't be anything else. It can't be random tape noise. It can't be random anything. These are. They're definitely voices.
 
 [01:37:10] Barbara McBeath:  
 Listen. Some of the things they say, you couldn't come up with some of the stuff they say.
@@ -2264,7 +2270,7 @@ It was in my garage, and it was the most incredible Dolby surround sound I've ev
 Huh?
 
 [02:07:42] Caller 15 (Randy):  
-I I literally was frozen with fear.
+I literally was frozen with fear. It blew me away.
 
 [02:07:45] Art Bell:  
 Is your name Randy?

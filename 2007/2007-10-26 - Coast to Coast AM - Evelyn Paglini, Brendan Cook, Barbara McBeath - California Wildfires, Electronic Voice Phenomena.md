@@ -1615,8 +1615,17 @@ All right, I'm going to listen again. Everybody, listen along. Is it I broke my 
 [01:33:13] Brendan Cook (recording):  
 Oh, that can't be good.
 
-[01:33:19] Art Bell:  
-Yeah, yeah. It could be he broke my neck. You know, it's disturbing because you tend to hear what it is suggested to you that you're going to hear. Broke my neck was very clear, but he. I guess it. You know what? One more time, folks. One more time. Listen very carefully.
+[01:33:15] Unknown Speaker 7 (recording):  
+[unclear: He] broke my neck. [unclear: He] broke my neck.
+
+[01:33:20] Art Bell:  
+Yeah.
+
+[01:33:21] Unknown Speaker 7 (recording):  
+[unclear: He] broke my neck.
+
+[01:33:23] Art Bell:  
+Yeah. It could be he broke my neck. You know, it's disturbing because you tend to hear what it is suggested to you that you're going to hear. Broke my neck was very clear, but he. I guess it. You know what? One more time, folks. One more time. Listen very carefully.
 
 [01:33:46] Brendan Cook (recording):  
 Oh, that can't be good.
@@ -1828,7 +1837,7 @@ All right. Well, inevitably, you know, during the last hour of the program, we u
 [01:44:41] Brendan Cook (recording):  
 Okay. This is our second recording from the building, and we are now getting ready to leave.
 
-[01:44:50] Unknown Speaker 7 (recording):  
+[01:44:50] Unknown Speaker 8 (recording):  
 He's dead. He's dead. He's dead.
 
 [01:44:59] Art Bell:  
@@ -1851,7 +1860,7 @@ Yeah, very good point. All right, one more time.
 [01:45:33] Brendan Cook (recording):  
 Okay, this is our second recording from the building, and we are now getting ready to leave.
 
-[01:45:41] Unknown Speaker 7 (recording):  
+[01:45:41] Unknown Speaker 8 (recording):  
 It's dead.
 
 [01:45:50] Art Bell:  
@@ -2085,13 +2094,13 @@ You can. There is a deep, low voice in that recording.
 [01:59:38] Art Bell:  
 Yes, I heard it the last time. I'm going to play it again now, and everybody listen very carefully and see if you make of that what those people did.
 
-[01:59:52] Unknown Speaker 8 (recording):  
+[01:59:52] Unknown Speaker 9 (recording):  
 Help me. Help me.
 
 [01:59:55] Art Bell:  
 No, no, no, no, no, no, no, no, no, no, no, no, no. Wrong one, I think. Clearly, that was something awful. I don't know if I make a whether I make that of it or not, but it was something bad.
 
-[02:01:11] Unknown Speaker 9:  
+[02:01:11] Unknown Speaker 10:  
 Yes.
 
 [02:01:14] Art Bell:  
@@ -2118,7 +2127,7 @@ I see. I don't like that. You know, if you're just catching sort of random bits 
 [02:02:51] Brendan Cook (recording):  
 Did you scratch that lady? Why would you do that?
 
-[02:02:59] Unknown Speaker 10 (recording):  
+[02:02:59] Unknown Speaker 11 (recording):  
 [unclear: To cause her pain.] [unclear: To cause her pain.] [unclear: To cause her pain.]
 
 [02:03:04] Art Bell:  
@@ -2145,7 +2154,7 @@ Cut you. All right. Here we go.
 [02:04:19] Barbara McBeath (recording):  
 And what is transpiring here? Is it something that's fearful to you?
 
-[02:04:23] Unknown Speaker 11 (recording):  
+[02:04:23] Unknown Speaker 12 (recording):  
 Yes.
 
 [02:04:34] Art Bell:  
@@ -2160,13 +2169,13 @@ Hey, let me try listening to it that way.
 [02:04:53] Barbara McBeath (recording):  
 And what is transpiring here? Is it something that's fearful to you?
 
-[02:04:58] Unknown Speaker 11 (recording):  
+[02:04:58] Unknown Speaker 12 (recording):  
 Yes.
 
 [02:05:02] Art Bell:  
 Yeah.
 
-[02:05:06] Unknown Speaker 12:  
+[02:05:06] Unknown Speaker 13:  
 Boy,
 
 [02:05:08] Art Bell:  
@@ -2235,7 +2244,7 @@ On this one, this is at a different location. We went on an investigation. We ar
 [02:08:07] Art Bell:  
 Here we go.
 
-[02:08:09] Unknown Speaker 13 (recording):  
+[02:08:09] Unknown Speaker 14 (recording):  
 Do you want to come talk to us? Is there something you'd like us to know?
 
 [02:08:23] Art Bell:  
@@ -2259,7 +2268,7 @@ Yeah, it could be.
 [02:09:15] Art Bell:  
 Could be. All right, here it is again.
 
-[02:09:17] Unknown Speaker 13 (recording):  
+[02:09:17] Unknown Speaker 14 (recording):  
 Do you want to come talk to us? Is there something you'd like us to know?
 
 [02:09:32] Art Bell:  
@@ -2501,7 +2510,7 @@ Oh yeah. Yes, we would, but it's never been offered yet. So.
 [02:19:44] Art Bell:  
 Well, I guess it's as easy for the person to get out a recorder, listen to the program, learn how to do it, and do it themselves, right?
 
-[02:19:51] Unknown Speaker 14:  
+[02:19:51] Unknown Speaker 15:  
 Yep.
 
 [02:19:53] Art Bell:  
@@ -2510,7 +2519,7 @@ Okay. To Weatherford, Texas, and Devon, you're on with the GIS.
 [02:19:57] Caller 12 (Devon):  
 Hi. Well, I guess I'd like to start by saying I can sympathize with the other driver. I drive all night long delivering newspapers, so I kind of know what he's feeling. The recording with the woman with the broken neck. When I was listening to it, it sounded like she was asking, like, who broke her neck, as opposed to accusing.
 
-[02:20:17] Unknown Speaker 15:  
+[02:20:17] Unknown Speaker 16:  
 Oh.
 
 [02:20:21] Art Bell:  
@@ -2525,7 +2534,7 @@ Number 10. Yep. All right. While we've got this caller on the line, let's hit it
 [02:20:32] Brendan Cook (recording):  
 Oh, that can't be good.
 
-[02:20:36] Unknown Speaker 16 (recording):  
+[02:20:36] Unknown Speaker 7 (recording):  
 [unclear: He] broke my neck. [unclear: He] broke my neck. [unclear: He] broke my neck.
 
 [02:20:44] Art Bell:  

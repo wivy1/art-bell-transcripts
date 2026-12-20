@@ -1353,7 +1353,7 @@ And here it is again.
 Oh, that can't be good.
 
 [01:54:05] Unknown Speaker 8 (recording):  
-Good luck. Good luck. Good luck.
+[unclear: He] broke my neck. [unclear: He] broke my neck. [unclear: He] broke my neck.
 
 [01:54:12] Art Bell:  
 That can't be good.

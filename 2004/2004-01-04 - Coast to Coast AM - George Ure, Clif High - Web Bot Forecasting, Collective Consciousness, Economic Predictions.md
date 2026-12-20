@@ -686,13 +686,7 @@ No,
 You're not?
 
 [00:35:38] Caller 9:  
-I have. I have. I am not confirming or denying. In fact, I am very far from
-
-[00:35:44] Art Bell:  
-The
-
-[00:35:45] Caller 9:  
-Pacific right now. All I'm saying is, if you could just have your. If
+I have. I have. I am not confirming or denying. In fact, I am very far from the Pacific right now. All I'm saying is, if you could just have your. If
 
 [00:35:49] Art Bell:  
 It would be true, you don't want it really out, right?

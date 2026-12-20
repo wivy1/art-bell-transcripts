@@ -287,7 +287,7 @@ Now, once again, here's Art Bell.
 Once again, here I am. My guest is Dr. Zahi Hawass. Hawass, director of antiquities at Giza in Egypt. We'll get right back to him, Dr. Zahi Hawass. Dr. Hawass, in 1997, Dr. Schor's expedition used radar at the bottom of the well under the causeway, the one that I got to explore on my recent trip. The results seem to indicate that there is no box under the black granite sarcophagus lid, but the radar did indicate a possible tunnel, two to three meters below the lid. They think that there is a tunnel down there, which might connect the second pyramid with a room or rooms under the Sphinx. Since the soil has already been disturbed in that area, why have they not been allowed excavate?
 
 [00:21:45] Zahi Hawass:  
-I, I first would like to congratulate you because you have what kind of what's your source? You always really have good stronger information. Yes, and I really have this. Can you reveal your source or this is confidential?
+I, I first would like to congratulate you because you have what kind of what's your source? You always really have good, strong information. Yes, and I really have this. Can you reveal your source or this is confidential?
 
 [00:22:03] Art Bell:  
 I better not.
@@ -401,7 +401,7 @@ But no one can stop me on working in anything at the Giza Plateau. I am the dire
 All right, you have said the idea of a Hall of Records under the Sphinx is so much quote New Age fantasy end quote. Further, you have publicly discounted the work of John Anthony West, DuBey, Bauval, Hancock. So the question is this: You've told us what you believe. The Sphinx is an ancient wonder facing the sun, a monument carved during the time of Chephren. It's antiquity's voice in stone, but nothing more. There are no chambers beneath the Sphinx, the paws of the Sphinx. There are no buried records from the people of Atlantis. And I know that's a word that usually gets you going. But what if you're wrong? Is it possible?
 
 [00:29:34] Zahi Hawass:  
-Fine, if I'm wrong, fine. You know, I'm telling everyone I am right until this moment. Until you prove to me that I'm wrong, then what I am trying. I told you that isn't that we did not drill in front of the Sphinx. Oh, it's because of two reasons. Number one, that Stanford Research Institute did the same drilling same location in 1977. And number two, it you have to prove to me, hundred percent that there is something there. You cannot just I told you who a radar will show something. It could be the anomaly, could be a natural crack. Crack. It could be a room. Then that area, especially, it was investigated before. That I told that people many times. I do not want to drill a hole for the sake of a Fox TV movie or a film.
+Fine, if I'm wrong, fine. You know, I'm telling everyone I am right until this moment. Until you prove to me that I'm wrong, then what I am trying. I told you, the reason that we did not drill in front of the Sphinx. Oh, it's because of two reasons. Number one, that Stanford Research Institute did the same drilling same location in 1977. And number two, it you have to prove to me, hundred percent that there is something there. You cannot just I told you who a radar will show something. It could be the anomaly, could be a natural crack. Crack. It could be a room. Then that area, especially, it was investigated before. That I told that people many times. I do not want to drill a hole for the sake of a Fox TV movie or a film.
 
 [00:30:35] Art Bell:  
 Yes.

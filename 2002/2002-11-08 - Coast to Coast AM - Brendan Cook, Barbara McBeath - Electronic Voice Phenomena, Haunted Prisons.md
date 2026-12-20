@@ -445,8 +445,11 @@ You might want to be warned. What you're about to hear is indeed frightening. It
 [00:45:38] Barbara McBeath:  
 Thank you.
 
-[00:45:39] Art Bell:  
-Thanks for being back. You didn't hear the show in the first hour, did you? And I had a couple of comments about you all, and we talked about it a little bit.
+[00:45:39] Brendan Cook:  
+Thanks, Art. It's good to be back.
+
+[00:45:40] Art Bell:  
+You didn't hear the show in the first hour, did you? And I had a couple of comments about you all, and we talked about it a little bit.
 
 [00:45:46] Brendan Cook:  
 No, unfortunately, we didn't.

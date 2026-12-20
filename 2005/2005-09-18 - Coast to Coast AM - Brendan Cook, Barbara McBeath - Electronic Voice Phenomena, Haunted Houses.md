@@ -1648,13 +1648,19 @@ Here it comes.
 [02:00:33] Brendan Cook (recording):  
 Oh, that can't be good.
 
-[02:00:35] Art Bell:  
+[02:00:35] Unknown Speaker 4 (recording):  
+He broke my neck.
+
+[02:00:36] Art Bell:  
 Oh God, that's clear. Too clear. I agree. That is, it is very disturbing. The way he said it, or the way - I'm sorry - the way she said it. Clearly, a woman's voice. It was almost in a. It was almost as if somebody had been interrogating her, and she, in disgust, there was a kind of a disgust in her voice. If you listen carefully, do listen carefully. Kind of a disgust in her voice. Here you go.
 
 [02:01:13] Brendan Cook (recording):  
 Oh, that can't be good.
 
-[02:01:18] Art Bell:  
+[02:01:15] Unknown Speaker 4 (recording):  
+He broke my neck. He broke my neck. He broke my neck.
+
+[02:01:22] Art Bell:  
 You guys get the same thing?
 
 [02:01:23] Barbara McBeath:  
@@ -1879,7 +1885,7 @@ Yes.
 [02:13:41] Art Bell:  
 There we go.
 
-[02:13:43] Unknown Speaker 4 (recording):  
+[02:13:43] Unknown Speaker 5 (recording):  
 It's so cold.
 
 [02:13:46] Brendan Cook (recording):  
@@ -1909,7 +1915,7 @@ Here we go.
 [02:14:54] Brendan Cook (recording):  
 Hey, Roger, can you hand me the flashlight?
 
-[02:14:54] Unknown Speaker 5 (recording):  
+[02:14:54] Unknown Speaker 6 (recording):  
 You're so horrible.
 
 [02:14:59] Brendan Cook (recording):  

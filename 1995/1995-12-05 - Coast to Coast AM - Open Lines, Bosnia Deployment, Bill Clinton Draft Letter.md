@@ -2775,13 +2775,7 @@ Or when when when a camera. It's the same as when a camera comes in here. It thr
 Well, it kind of takes away from it too.
 
 [02:38:45] Art Bell:  
-I'm used to this sort of one-on-one deal that I have here in my quiet little studio, you know, and it's a very special kind of magic. And when I tamper with it,
-
-[02:38:56] Caller 36 (Chris):  
-It
-
-[02:38:57] Art Bell:  
-Kicks me in the butt.
+I'm used to this sort of one-on-one deal that I have here in my quiet little studio, you know, and it's a very special kind of magic. And when I tamper with it, it kicks me in the butt.
 
 [02:38:58] Caller 36 (Chris):  
 Does it? Show doesn't come out of.

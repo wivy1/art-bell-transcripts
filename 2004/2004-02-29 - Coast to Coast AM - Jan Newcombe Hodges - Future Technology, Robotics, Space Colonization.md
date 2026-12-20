@@ -1149,7 +1149,7 @@ Yeah. The problem is, Art, that most of this technology has not been actually in
 That's how a lot of inventions are perfected or discovered. I guess you know with people like yourself in very small labs, that sort of thing. And sometimes maybe in this modern world, it's pretty difficult to get someone to believe and understand that you have something that's real. And I just don't know how you do that. What have you done, Jan? Have you approached people?
 
 [01:10:14] Jan Newcombe Hodges:  
-Yeah, I, I have a number of concerns. Lots of investors and a lot of applications, a lot of companies and in all the areas of my development, the desalination, the medical systems, the power systems, the generators, for the next step in technology to kick this all off. I can't sit around and invent everything, even the test tools. I have to invent. It's a very, very slow process.
+Yeah, I, I have a number of concerns. Lots of investors and a lot of applications, a lot of companies and in all the areas of my development, the desalination, the medical systems, the power systems, the generators, it's waiting for the next step in technology to kick this all off. I can't sit around and invent everything, even the test tools. I have to invent. It's a very, very slow process.
 
 [01:10:48] Art Bell:  
 So let's hit one of the other ones. My gosh! For example, teleportation. I mean, we've all seen it on Star Trek, where you can move something or somebody from point A to point B, boom, like that.
@@ -2049,7 +2049,7 @@ It's called embedded visibility.
 Embedded invisibility.
 
 [01:55:44] Jan Newcombe Hodges:  
-Embedded visibility. So in order to not get this out in the wrong hands, I control anything that even comes close to this.
+Embedded visibility. So in order to not get this out in the wrong hands, I control anything that even comes close to this development.
 
 [01:55:55] Art Bell:  
 Okay, did you say invisibility or visibility?

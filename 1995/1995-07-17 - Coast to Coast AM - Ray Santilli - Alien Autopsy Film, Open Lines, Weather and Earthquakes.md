@@ -1572,16 +1572,10 @@ Yeah.
 And I kind of got that kind of feeling that after this one because of well, you know, the black guy that's on there, he's he's portrayed as a as a racist against white people, and or white people messed up black people.
 
 [01:40:29] Art Bell:  
-Well, now don't tell us the whole plot. I want
+Well, now don't tell us the whole plot.
 
 [01:40:31] Caller 22 (Wayne):  
-To
-
-[01:40:31] Art Bell:  
-Tell
-
-[01:40:31] Caller 22 (Wayne):  
-You the whole plot. Well, anyhow, I just didn't think it was right the way he.
+I want to tell you the whole plot. Well, anyhow, I just didn't think it was right the way he.
 
 [01:40:39] Art Bell:  
 All right, all right, all right. Let's hold it there. Did did people die harder in the movie?

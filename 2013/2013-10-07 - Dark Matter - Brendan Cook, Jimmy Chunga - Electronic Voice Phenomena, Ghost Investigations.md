@@ -2384,6 +2384,9 @@ Okay, here it is. One more time. Listen.
 [02:44:11] Brendan Cook (recording):  
 Oh, that can't be good.
 
+[02:44:13] Unknown Speaker 17 (recording):  
+He broke my neck. He broke my neck. He broke my neck.
+
 [02:44:20] Art Bell:  
 Now, if you want a show for Halloween, you might want to record this one and have sort of a family night in the dark on Halloween. Number twenty.
 

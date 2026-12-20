@@ -386,13 +386,7 @@ Okay. Now I have a question for you. Say, my children get addicted on drugs. Now
 Now? Is it now with the war on drugs?
 
 [00:53:46] Caller 1 (Brett):  
-Well, through
-
-[00:53:46] Harry Browne:  
-The
-
-[00:53:47] Caller 1 (Brett):  
-Welfare system at points.
+Well, through the welfare system at points.
 
 [00:53:49] Harry Browne:  
 No. I I don't believe that the federal government would give you money. Well, of course, it's gotten to the point where you could sue an employer because your children couldn't get a job because they were addicted to drugs, but I know you don't think that's right. The point I'm trying to make is that the whatever it is you fear from ending the war on drugs are just the same things that are existing now already with the war on drugs.

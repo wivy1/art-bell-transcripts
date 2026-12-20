@@ -1935,13 +1935,7 @@ If you get volcanism, run for your life because what that area is is a floodplai
 All right, I want to ask a question, and it is if if there would be a safe area to go to, assuming that somebody wanted to believe all this might occur and they wanted to go away, run away to a safe place, where would be a safe place?
 
 [02:21:33] Dorian Weisel:  
-What did Michael say? Or Gordon say? I'm
-
-[02:21:36] Art Bell:  
-In
-
-[02:21:37] Dorian Weisel:  
-Hawaii. Beni, he said that it was relatively going to be mellow. We'll have an increase in volcanism, and the oceans going to come up and slap our low-lying areas. I live at 4,000 feet on Kilauea,
+What did Michael say? Or Gordon say? I'm in Hawaii. Beni, he said that it was relatively going to be mellow. We'll have an increase in volcanism, and the oceans going to come up and slap our low-lying areas. I live at 4,000 feet on Kilauea,
 
 [02:21:50] Art Bell:  
 So so really you may be in in one of the safer places.

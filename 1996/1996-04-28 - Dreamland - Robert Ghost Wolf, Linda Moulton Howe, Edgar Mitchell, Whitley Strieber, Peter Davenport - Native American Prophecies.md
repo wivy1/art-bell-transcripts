@@ -655,11 +655,8 @@ How do people get hold of you, by the way? And I'd like to give you an opportuni
 [01:11:36] Robert Ghost Wolf:  
 Well, we just went up on the net, so they can get us at RyanNet r y a n n e t dot com slash Wolf Lodge. Huh?
 
-[01:11:49] Art Bell:  
-Or
-
-[01:11:50] Robert Ghost Wolf:  
-They can call us at three six zero three seven six six zero eight one.
+[01:11:49] Robert Ghost Wolf:  
+Or they can call us at three six zero three seven six six zero eight one.
 
 [01:11:58] Art Bell:  
 I'm sorry, give it again, please. Three

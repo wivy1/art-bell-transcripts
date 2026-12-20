@@ -1896,11 +1896,8 @@ You. That's what that guy in California just said. He had been doing. He admitte
 [01:35:09] Caller 15:  
 Exactly. The question is, if it's counted at the precinct level, we still have cards here, the paper. If it's counted, how can they invalidate it when it gets to the county seat and the main election? In other words, how can they invalidate what's already been validated on the precinct level? What does that tell you?
 
-[01:35:30] James Collier:  
-In
-
 [01:35:30] Caller 15:  
-Other words, in other words, if if all of the ballots that go in have been been looked at by three people right here in our precinct, right, and yet they get invalidated later or through a recount,
+In other words, if all of the ballots that go in have been been looked at by three people right here in our precinct, right, and yet they get invalidated later or through a recount,
 
 [01:35:41] James Collier:  
 Oh yes, okay, yes, they go tamper with them, right?
@@ -2662,13 +2659,7 @@ Indeed, I'm listening on WOAI, and they seem to be the only one that really come
 Well, what pray tell are you doing in Germany, within eyeshot of Austria?
 
 [02:21:30] Caller 28:  
-I just got a new job actually
-
-[02:21:33] Art Bell:  
-In
-
-[02:21:34] Caller 28:  
-The international marketing field. I don't know if you want me to mention the product, but
+I just got a new job actually in the international marketing field. I don't know if you want me to mention the product, but
 
 [02:21:39] Art Bell:  
 I don't care. Go ahead.

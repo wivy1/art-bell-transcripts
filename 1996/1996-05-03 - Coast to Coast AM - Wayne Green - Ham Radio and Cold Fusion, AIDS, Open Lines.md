@@ -2899,22 +2899,19 @@ Wayne Green.
 Wayne Green.
 
 [02:22:05] Caller 15:  
-Oh, I thought this was. I've
+Oh, I thought this was-
 
 [02:22:07] Art Bell:  
-Got a guest.
+I've got a guest.
 
-[02:22:08] Caller 15:  
-Are
-
-[02:22:09] Art Bell:  
-You not listening to your radio, sir?
+[02:22:08] Art Bell:  
+Are you not listening to your radio, sir?
 
 [02:22:11] Caller 15:  
-Yes, I
+Yes, I am.
 
 [02:22:12] Art Bell:  
-Am. Well, then you should know.
+Well, then you should know.
 
 [02:22:14] Caller 15:  
 Well, I thought this was the Bell Show.
@@ -2923,10 +2920,10 @@ Well, I thought this was the Bell Show.
 Yes, it is. This is Art Bell.
 
 [02:22:20] Caller 15:  
-Oh, is this you, Art? Yes,
+Oh, is this you, Art?
 
 [02:22:22] Art Bell:  
-But I've got a guest.
+Yes, but I've got a guest.
 
 [02:22:24] Caller 15:  
 No. Oh, never mind the guest.
@@ -2937,10 +2934,10 @@ Oh, I'm. I'm sorry. What I had a. I had the answer for you, Art. for that questi
 I don't.
 
 [02:22:50] Caller 15:  
-Yeah, and so it kind of acts as if you remember, like if you have a glass table and you put metal on it, you put a magnet underneath it. Now, I hate to tell you this, but I happen to be a specialist on the moon. And why
+Yeah, and so it kind of acts as if you remember, like if you have a glass table and you put metal on it, you put a magnet underneath it. Now, I hate to tell you this, but I happen to be a specialist on the moon, and-
 
 [02:23:08] Art Bell:  
-Would you hate to tell me that?
+Why would you hate to tell me that?
 
 [02:23:09] Caller 15:  
 Well, I I'm a little reticent to say what I know about it. like I've been listening to you for months and months, Art on Hoagland, and I guarantee you, there's nothing on the moon.
