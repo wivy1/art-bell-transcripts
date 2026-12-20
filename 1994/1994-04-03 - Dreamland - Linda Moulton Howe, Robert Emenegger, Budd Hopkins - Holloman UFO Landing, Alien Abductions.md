@@ -1236,7 +1236,7 @@ Yeah, that's the glass-like object. We don't know much about. I mean, I've held 
 
 However, this is the big problem: the objects that have been recovered so far, unlike these metallic objects we have not recovered, are made of enough familiar elements, especially, as I said, silicon, carbon, and so forth, that no scientist is going to say there's no way that this object couldn't have originated on Earth. Sure.
 
-Might be a bit of a problem to imagine how an object lodges on the underside of the under the skin on the underside of a man's penis, but nevertheless. it's possible to imagine an alien implant which is made of fairly neutral materials, but which is charged in such a way that it does what they needed to do. We really have no way of knowing what these objects do while they're there, and I always use the example to show how complicated it would be to guess alien motivations.
+Might be a bit of a problem to imagine how an object lodges on the underside of the under the skin on the underside of a man's penis, but nevertheless. it's possible to imagine an alien implant which is made of fairly neutral materials, but which is charged in such a way that it does what they needed to do. We really have no way of knowing what these objects do, why they're there, and I always use the example to show how complicated it would be to guess alien motivations.
 
 [01:34:07] Art Bell:  
 All right. Well, what about this, Budd? In the case of the ones you talked about, where they have it in a portion of the brain, is anybody talking to these people about signing a release for when they die?
@@ -1804,7 +1804,7 @@ I was just wondering if you noticed any significant trends in UFOs, like in the 
 [02:01:07] Budd Hopkins:  
 Trends, changes. Well, yes, in the sense that new things are coming to light all the time, and we don't know whether they're a new trend or whether they've been going on for a long time.
 
-This particular thing I'm going to mention, I think, has been going on a long time, and that is the UFO occupants seem very interested in how we form relationships, and I just dealt with a couple were about to get married, and they're in their 20s. And when they first met, exactly a year ago, they realized that they knew one another. They didn't know how, but they knew a lot about each other, and there were some amazing connections. I mean, for instance, one of them remembered that the other had a birthmark on his chest.
+This particular thing I'm going to mention, I think, has been going on a long time, and that is the UFO occupants seem very interested in how we form relationships, and I just dealt with a couple who are about to get married, and they're in their 20s. And when they first met, exactly a year ago, they realized that they knew one another. They didn't know how, but they knew a lot about each other, and there were some amazing connections. I mean, for instance, one of them remembered that the other had a birthmark on his chest.
 
 [02:01:53] Art Bell:  
 Oh boy!

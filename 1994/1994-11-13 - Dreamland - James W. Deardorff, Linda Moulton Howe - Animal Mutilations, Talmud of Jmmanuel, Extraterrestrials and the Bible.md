@@ -1199,7 +1199,7 @@ Excuse me.
 I have heard of it.
 
 [01:25:50] Caller 9 (Fernando):  
-You have heard of it, and that this knowledge that is coming to humanity is something that has been planned to occur for a long time, and the opposition or this knowledge suppressor, which people call the Antichrist, indeed wouldn't want to have any of this information coming across because it does go against what traditional religion has held to be true, Jesus was a name given to Jmmanuel after his death by Paul of Tarsus.
+You have heard of it, and that this knowledge that is coming to humanity is something that has been planned to occur for a long time, and the opposition or this knowledge suppressor, which people call the Antichrist, indeed wouldn't want to have any of this information coming across because it does go against what traditional religion has held to be true, Jesus was a name given to Jmmanuel after his death by Saul of Tarsus.
 
 [01:26:28] James W. Deardorff:  
 Yes, I agree there.
@@ -1358,7 +1358,7 @@ Hello there.
 Well, Jim, it's time that you came on Dreamland. Dreamland has made a full circle now. You let the cat out of the bag. Fantastic with Jezebel and Belimaya, and let's go a little step further. The books of Abraham, Moses, Mohammed, and Joseph Smith will also be rewritten. That will be a fact. And now, Jim, why don't you tell them the rest of the story about Jmmanuel, that he has already recycled? Are you aware of it?
 
 [01:37:47] James W. Deardorff:  
-I, I'm aware that he has probably had a different past lives and perhaps future lives or two between then and now. Is that what you mean?
+I, I'm aware that he has probably had a different past lives and perhaps a future life or two between then and now. Is that what you mean?
 
 [01:38:00] Art Bell:  
 I assume that is what he means. Yes. All right.

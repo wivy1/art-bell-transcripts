@@ -634,7 +634,7 @@ Yes, there it is. Right. And I'm glad I got into you. I really have been intrigu
 Freaked out
 
 [01:08:37] Caller 10 (Joseph):  
-Yes, yes, sir, yes, sir. And there are some things I guess it's- June is over. I guess we wait until December on whether Japan, Indian Ocean, going with the series of earthquakes which your guest on Dreamland had talked about.
+Yes, yes, sir, yes, sir. And there are some things, I guess since June is over, I guess we wait until December on whether Japan, Indian Ocean, going with the series of earthquakes which your guest on Dreamland had talked about.
 
 [01:08:57] Art Bell:  
 Gordon Michael Scallion.

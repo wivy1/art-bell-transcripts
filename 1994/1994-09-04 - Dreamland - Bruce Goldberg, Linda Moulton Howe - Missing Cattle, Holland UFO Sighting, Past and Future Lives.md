@@ -535,9 +535,9 @@ But basically, what we say we can photograph it. We can weigh it. We can. We can
 For some people, doctor, it is.
 
 [00:50:17] Bruce Goldberg:  
-It is, but not for scientists. Okay. All right. The lay public, you know, there's there's a flat-earth society too. Yeah. I'm not a member. You know, I don't have a card. Anyway, so the so the presence of the soul is important because it does actually show that there is a life after death. And of course, things like the documented cases and other things that we can do just only add to the add data.
+It is, but not for scientists. Okay. All right. The lay public, you know, there's there's a flat-earth society too. Yeah. I'm not a member. You know, I don't have a card. Anyway, so the so the presence of the soul is important because it does actually show that there is a life after death. And of course, things like the documented cases and other things that we can do just only add to the data.
 
-What happens in between life is very interesting. You mentioned a very good, a very dear friend and a very qualified man, Ray Moody, who of course termed the the term near-death experience.
+What happens in between lives is very interesting. You mentioned a very good, a very dear friend and a very qualified man, Ray Moody, who of course termed the the term near-death experience.
 
 [00:50:46] Art Bell:  
 Yes.
@@ -1205,7 +1205,7 @@ Hello. This is Fritz calling.
 Yes, Fritz from Phoenix, I believe.
 
 [01:49:12] Caller 11 (Fritz):  
-That's right. Last Friday night, a young man was killed by lightning here in Phoenix. We had a very heavy thunderstorm. Now he was walking to his car when the lightning hit him. He headed to a ministry of lightning. When a storm was announced, he would park his car very close to the exit or to minimize the distance.
+That's right. Last Friday night, a young man was killed by lightning here in Phoenix. We had a very heavy thunderstorm. Now he was walking to his car when the lightning hit him. He had a tremendous fear of lightning. When a storm was announced, he would park his car very close to the exit or to minimize the distance.
 
 [01:49:31] Art Bell:  
 Yes. Now
