@@ -2113,7 +2113,7 @@ Uh huh. Well, in other words, when somebody says hello, you've got to be relativ
 I understand that. I just I was listening to the show and I thought you were saying hello to somebody else, and I was wondering why they didn't answer.
 
 [01:54:40] Art Bell:  
-I see. Well, did you notice when I answered the line, there was a boing.
+I see. Well, did you notice when I answered the line, there was a boing?
 
 [01:54:48] Caller 28:  
 Yes, I did. I don't remember hearing that the first time.

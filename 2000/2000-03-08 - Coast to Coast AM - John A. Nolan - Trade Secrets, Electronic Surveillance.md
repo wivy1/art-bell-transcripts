@@ -373,7 +373,7 @@ So, so you're onto me, huh?
 Yeah. This is a pre-recorded voice, isn't it?
 
 [00:33:42] Art Bell:  
-Damn! Do you know that you're only like fifth caller to discover that, sir.
+Damn! Do you know that you're only like the fifth caller to discover that, sir?
 
 [00:33:49] Caller 6 (Bill):  
 No, I'm serious.

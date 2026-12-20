@@ -1064,7 +1064,7 @@ You need to read some of Sitchin's books.
 Some of the
 
 [01:39:25] Caller 7 (Mark):  
-And they and with this Hale Bop, it's supposed to be coming between Jupiter and Mars, and so did Neburu.
+And they and with this Hale-Bopp, it's supposed to be coming between Jupiter and Mars, and so did Neburu.
 
 [01:39:34] Art Bell:  
 No, it is now presently out beyond the orbit of Jupiter.

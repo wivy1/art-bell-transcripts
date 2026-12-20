@@ -705,7 +705,7 @@ Yes, there has been there have been innumerable suppression tactics and techniqu
 That's
 
 [01:13:30] Dr. Brian O'Leary:  
-Absolutely. There are a number of other people, Pones and Fleischman, who who developed cold fusion at the University of Utah in 1989. They're now in the south of France doing their research, being funded by a Japanese consortium.
+Absolutely. There are a number of other people, Pons and Fleischmann, who developed cold fusion at the University of Utah in 1989. They're now in the south of France doing their research, being funded by a Japanese consortium.
 
 [01:13:43] Art Bell:  
 Well, that's absolutely depressing. I mean, as an American, I find that depressing.

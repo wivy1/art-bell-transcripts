@@ -79,7 +79,7 @@ Benjamin.
 Benjamin, how you doing?
 
 [00:11:21] Caller 2 (Benjamin):  
-All right. I ain't used to listen to you. I've been catching a few your shows, and I've been kind of get interested in your show lately.
+All right. I ain't used to listen to you. I've been catching a few of your shows, and I've been kind of getting interested in your show lately.
 
 [00:11:30] Art Bell:  
 Me too.

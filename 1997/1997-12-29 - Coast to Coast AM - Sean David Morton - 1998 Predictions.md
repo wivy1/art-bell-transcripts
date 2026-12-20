@@ -473,7 +473,7 @@ Welcome to the program.
 Thank you.
 
 [00:32:13] Art Bell:  
-Do you have for us a prediction for the country.
+Do you have for us a prediction for the country?
 
 [00:32:16] Caller 7:  
 Yes, I do. I think the big one, the big earthquake in California that everybody's been anticipating, is going to happen this year.
