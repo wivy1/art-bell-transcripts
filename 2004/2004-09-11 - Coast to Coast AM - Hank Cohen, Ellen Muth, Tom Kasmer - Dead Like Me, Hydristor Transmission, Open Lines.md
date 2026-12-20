@@ -559,7 +559,7 @@ The actors are doing
 Does it ever
 
 [00:33:37] Ellen Muth:  
-You know I'm sure everyone who's listening has seen the making of a film and they show the rough cut where you don't see the music or you don't hear the music, and it really does affect you emotionally because you find if you take the music away, the scene is completely different. I mean, I've seen director's cut and producer's cut of the show, which is before the special effects and before the music, and you just don't feel as much as you do if there's music in the background.
+You know I'm sure everyone who's listening has seen the making of a film and they show the rough cut where you don't hear the music. And it really does affect you emotionally because you find if you take the music away, the scene is completely different. I mean, I've seen director's cut and producer's cut of the show, which is before the special effects and before the music, and you just don't feel as much as you do if there's music in the background.
 
 [00:34:08] Art Bell:  
 That's right. That's right. Your role, Ellen, is so strong, and the show's becoming so strong, strong. It's a strong, oh strong, strong, yeah, strong role. And in other words, I'm wondering if you are at all concerned if it goes on for years and years, which it looks like it will, that forever you're going to be a reaper, typecast as a reaper.

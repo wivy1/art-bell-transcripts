@@ -1265,7 +1265,7 @@ Yeah.
 And the water will provide you. And they have estimated from the previous probes the U.S. sent orbiting the moon, you could have 6.6 trillion tons of water. That's a lot.
 
 [01:37:44] Art Bell:  
-Lasts a long-
+That's a lot. Lasts a long-
 
 [01:37:45] Robert Zimmerman:  
 Lasts a long time.

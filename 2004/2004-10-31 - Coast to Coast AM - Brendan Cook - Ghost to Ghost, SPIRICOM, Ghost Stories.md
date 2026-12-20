@@ -32,7 +32,7 @@ It was led by George Meek and a man named William O'Neil, and actually, this was
 Actually, some of it back in the 70s, I think, if I remember.
 
 [00:05:42] Brendan Cook:  
-It started in the 70s, but the actual machine was pretty much built and fully functioning in the 80s.
+Yeah, it did start in the 70s, but the actual machine was pretty much built and fully functioning in the 80s.
 
 [00:05:48] Art Bell:  
 And there are schematics, pictorials, the whole business up there of the equipment used. By the way, this whole thing eventually, apparently, became a book, a very famous book called "The Ghost of Twenty Nine Megahertz." It's based on experiments by John G. Fuller. And so, what you're about to hear, at first when you listen to it, the very first part of the recording, you're going to go, "Ah, what a bunch of baloney!" It's very hard to hear, but stick with it. Trust me on this. After the little commercial break we do here, get a recorder if you can, turn your radio up, and pay strict attention to what you're about to hear because I think it is, well, for Halloween, if this one doesn't stand the hair on the back of your head up, nothing will. What do you think, Brendan?
@@ -953,7 +953,7 @@ Yeah.
 Okay, Holly, what's up?
 
 [01:42:55] Caller 11 (Holly):  
-My apartment in Falconer, New York, and the curtains and stuff move.
+I have an apartment in Falconer, New York, and the curtains and stuff move.
 
 [01:43:00] Art Bell:  
 The curtains move.

@@ -2659,5 +2659,8 @@ At least to somebody's design. Peter, thank you.
 [02:54:15] Peter Ward:  
 Thanks a lot, Art.
 
+[02:54:16] Peter Ward:  
+See you again next time.
+
 [02:54:16] Art Bell:  
-See you again next time. Good night, my friend, and to all of you. I return you to the weeknights, and we'll see you again next weekend. Here are the right words from Crystal.
+Good night, my friend, and to all of you. I return you to the weeknights, and we'll see you again next weekend. Here are the right words from Crystal.

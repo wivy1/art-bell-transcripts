@@ -1957,13 +1957,13 @@ Oh no!
 You know, you could tell that this was a person that smoked in life, and the voice almost sounded like a smoker. And it was like they were so disheartened by the fact that they can't smoke anymore.
 
 [02:07:33] Art Bell:  
-I understand. You mean the other side is a no smoking zone? Boy oh boy, it just figures.
+I understand. You mean the other side is a no smoking zone? Boy, oh boy, oh boy. It just figures.
 
 [02:07:43] Barbara McBeath:  
-The world coming to.
+What's the world coming to?
 
 [02:07:46] Art Bell:  
-Yeah, world coming to is right. All right, you guys, hold on. We're at the top of the hour. Yeah, probably be a sign with a burning cigarette, a little circle with a thing through it up there as you go through the pearlys, you know. And they call it heaven, huh? From the high desert in the middle of the night, listening to voices from the other side, maybe the dead. This is Coast to Coast AM, and I'm Art Bell. Stay right where you are. I'll see you next time. Fair warning, ladies and gentlemen, electronic voice phenomena. Listen at your own risk.
+Yeah, what's the world coming to is right. All right, you guys, hold on. We're at the top of the hour. Yeah, probably be a sign with a burning cigarette, a little circle with a thing through it up there as you go through the pearlys, you know. And they call it heaven, huh? From the high desert in the middle of the night, listening to voices from the other side, maybe the dead. This is Coast to Coast AM, and I'm Art Bell. Stay right where you are. I'll see you next time. Fair warning, ladies and gentlemen, electronic voice phenomena. Listen at your own risk.
 
 [02:10:03] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903, from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.

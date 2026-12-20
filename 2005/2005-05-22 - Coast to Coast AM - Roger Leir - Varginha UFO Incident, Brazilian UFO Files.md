@@ -1240,7 +1240,10 @@ Well, even the girls that I interviewed, one was very adamant about this being a
 Yeah, but it scared the hell out of her.
 
 [01:51:17] Roger Leir:  
-It scared the hell out of her because she associated it with the devil. Each one of the three girls had different impressions of what they saw, and I was able to do interviews with two of them. Now there are other individuals that have gone there. Like Dr. John Mack was there. He interviewed the girls.
+It scared the hell out of her because she associated it with the devil. Each one of the three girls had different impressions of what they saw, and I was able to do interviews with two of them. Now there are other individuals that have gone there. Like Dr. John Mack was there.
+
+[01:51:34] Art Bell:  
+He interviewed the girls.
 
 [01:51:36] Art Bell:  
 I recall his trip there. Yes.
