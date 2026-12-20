@@ -41,7 +41,7 @@ Yes.
 But the combination of the evidence that we have, which is enormous and has been growing stronger every year, points directly to human impact on the climate.
 
 [00:03:07] Art Bell:  
-He did acknowledge the evidence does appear to be growing. He's a very, very sincere conservative, but even he had to acknowledge it does seem like the new evidence is certainly pointing toward this warming. I'm sure you've looked at all the models, Noam. Do you tend - Where do you tend to believe as you look at the various models? Are we ahead? Are we moving faster in this course, or has it slowed down, or what?
+He did acknowledge the evidence does appear to be growing. He's a very, very sincere conservative, but even he had to acknowledge it does seem like the new evidence is certainly pointing toward this warming. I'm sure you've looked at all the models, Noam. Where do you tend to believe as you look at the various models? Are we ahead? Are we moving faster in this course, or has it slowed down, or what?
 
 [00:03:36] Noam Mohr:  
 Well, what we're seeing is really unprecedented warming. 2005 was the warmest year on record, and in the last decade, you seen nine of the ten hottest years on record. What we seem to be looking at is the warming faster than many had predicted, and it really underscores the urgent need to do something about it now before it gets worse. Because a lot of the predictions for the results of global warming are already being observed-not just the melting Arctic ice cap, but the rising sea levels, the increases in extreme weather, the spreading disease, and extinctions. And what we're seeing now is only going to be the beginning, because what we've seen worldwide is an increase in one and a half degrees over the past century. But what's predicted is as much as ten degrees over the next century, which might not sound like much, but if you compare to the fact that during the last ice age, temperatures were only five to nine degrees cooler, and ice a mile thick covered New York and St. Louis, we see that these differences can have dramatic effects on our climate.
@@ -191,7 +191,7 @@ It would be your view, I guess, that Dr. Hansen knows what he's talking about. H
 Yes, of course he is, and he's a major figure in the global warming debate and a major scientist who's published a great deal. In fact, the things I was talking about before about how aerosols counteract the effect of carbon dioxide - that was data published by him and publicized by him. So it's information. He's one of the most respected figures in the climate debate, and when he says something, and he's a real bigwig, people need to listen.
 
 [00:16:53] Art Bell:  
-Well, absolutely listen. Well, again, Mr. Zimmerman last week thought that it was all a bunch of to-do about nothing, and some overzealous person at NASA in administration just getting carried away and just blowing this up out of nothing. So it's - you don't think it's nothing?
+Well, absolutely listen. Well, again, Mr. Zimmerman last week thought that it was all a bunch of to-do about nothing, and some overzealous person at NASA in administration just getting carried away and just blowing this up out of nothing. So you don't think it's nothing?
 
 [00:17:13] Noam Mohr:  
 Well, I hope it's just an overzealous person, but if so, then as long as it needs to be addressed, the key is that scientists should be able to look for the truth, and when they find information, they should be able to inform people about it. I mean, that's presumably what your show is about - informing people about what people discover. That's why I'm on the air right now.
@@ -251,10 +251,10 @@ That's remarkable.
 It's an enormous amount of water. I mean, people talk about deforestation, but a main drive of deforestation around the world is to create pastureland for cows to sell beef to the United States and other developed countries. I mean, this is a major cause of a lot of the environmental problems we're facing. So, it's already being targeted by environmental groups, but people haven't made the connection to global warming. And because the effect is so big, bigger than the fossil fuels we're burning, at least in the near term, it's really a shame that we're neglecting this possible strategy.
 
 [00:24:46] Art Bell:  
-Yeah, it's remarkable. Well, with all of these scientists telling us all of this really is happening, why aren't - and you're not going to be able to answer this? I was. I'm going to say, why aren't our political leaders listening to the people who know the science? You must wonder about that all the time.
+Yeah, it's remarkable. Well, with all of these scientists telling us all of this really is happening, why aren't - and you're not going to be able to answer this? I'm going to say, why aren't our political leaders listening to the people who know the science? You must wonder about that all the time.
 
 [00:25:06] Noam Mohr:  
-Well, yeah, I can't tell you. I can't. I can't tell you. I can only theorize that main - There's a lot of money putting into disinformation about this, putting funding a few fringe scientists who believe that this is not happening, creating a lot of information for the media that make it seem like this is really a question of debate that people are just don't know yet, even though in reality there's a virtual consensus of scientists that agree it's really happening. And if you look where the money is coming from, it's coming from the industries that benefit from this: the auto industries, the oil industries, the coal industries. So, you know, they presumably are having an effect on our politicians, which the scientists are struggling against.
+Well, yeah, I can't tell you. I can't. I can't tell you. I can only theorize that main - There's a lot of money putting into disinformation about this, putting funding a few fringe scientists who believe that this is not happening, creating a lot of information for the media that make it seem like this is really a question of debate that people just don't know yet, even though in reality there's a virtual consensus of scientists that agree it's really happening. And if you look where the money is coming from, it's coming from the industries that benefit from this: the auto industries, the oil industries, the coal industries. So, you know, they presumably are having an effect on our politicians, which the scientists are struggling against.
 
 [00:25:52] Art Bell:  
 Well, let's think about that: the automobile industry, agricultural industry, all these different industries, particularly big oil on the one hand, and then you guys, you scientists, on the other hand.
@@ -431,7 +431,7 @@ They, you know, they're just different.
 How did you become interested in science?
 
 [00:40:04] Lisa Randall:  
-Yeah, you know, a lot of people ask me that, and I think a lot of people sort of have a story of some inspiration when they were a kid. I have to say, I just really liked doing math, and I liked games and puzzles. I liked the certainty. You know, when you do science later on, of course, you have lots of questions, and you don't know the answers to many things. But when I was younger, I really liked the fact that, you know, as opposed to say, an English class where you asked a question, it was sort of the opinion of the teacher. The math question just had an answer. I like that a lot, and it sort of just inspired me to just do it. I like games and I like math, and that's really where I got started. And I guess when it came down to really deciding what I was going to do, I just couldn't really see myself as doing something quite as abstract as pure math. You can see the kind of physics I ended up doing is fairly abstract, but at least we believe it has some connection to the world. And I just couldn't see myself as a mathematician, so I ended up doing physics.
+Yeah, you know, a lot of people ask me that, and I think a lot of people sort of have a story of some inspiration when they were a kid. I have to say, I just really liked doing math, and I liked games and puzzles. I liked the certainty. You know, when you do science later on, of course, you have lots of questions, and you don't know the answers to many things. But when I was younger, I really liked the fact that, you know, as opposed to say, an English class where you asked a question, it was sort of the opinion of the teacher. The math question just had an answer. I liked that a lot, and it sort of just inspired me to just do it. I like games and I like math, and that's really where I got started. And I guess when it came down to really deciding what I was going to do, I just couldn't really see myself as doing something quite as abstract as pure math. You can see the kind of physics I ended up doing is fairly abstract, but at least we believe it has some connection to the world. And I just couldn't see myself as a mathematician, so I ended up doing physics.
 
 [00:41:00] Art Bell:  
 And mostly theoretical.
@@ -485,7 +485,7 @@ Well, for us, what the nature of the other dimensions means has to do with a cou
 Do you think that some? Do you think it's possible that life? This is so hard, but life as we know it or imagine it, could exist in these other dimensions?
 
 [00:45:04] Lisa Randall:  
-I think that life could exist. I don't think it's going to be as we know it or as we imagine it. I think one of the likely possibilities is that there are other regions of in extra-dimensional space, other regions that have completely different chemistry than what we have here. Our chemistry could really be associated with our location in space. It could be that the stuff that we're made of, the forces through which that stuff interacts, really is located just where we are. And in other dimensions, there could be completely other stuff obeying different equations of motion, different forces. And if so, if there is life, it's going to be such a different type of life that we couldn't even imagine it right now.
+I think that life could exist. I don't think it's going to be as we know it or as we imagine it. I think one of the likely possibilities is that there are other regions in extra-dimensional space, other regions that have completely different chemistry than what we have here. Our chemistry could really be associated with our location in space. It could be that the stuff that we're made of, the forces through which that stuff interacts, really is located just where we are. And in other dimensions, there could be completely other stuff obeying different equations of motion, different forces. And if so, if there is life, it's going to be such a different type of life that we couldn't even imagine it right now.
 
 [00:45:48] Art Bell:  
 In other words, the physics of another dimension might not be at all the same as they are here.
@@ -569,13 +569,13 @@ And we want to get more sensitive gravitational detectors before we embark on th
 With that which we already have, are we seeing a lot that we don't understand?
 
 [00:50:13] Lisa Randall:  
-We're not seeing very much yet. It's really just turned on. They're not sensitive enough yet. They really have to get increase their sensitivity before we'll see anything. Really, this is new technology. So it's really a new era of technology. I mean, aside from all these speculative applications, it's going to be very important for physics to detect gravitational waves. It could tell us about astronomical objects. It might tell us about cosmological phenomena. It could be just a new window into the universe.
+We're not seeing very much yet. It's really just turned on. They're not sensitive enough yet. They really have to increase their sensitivity before we'll see anything. Really, this is new technology. So it's really a new era of technology. I mean, aside from all these speculative applications, it's going to be very important for physics to detect gravitational waves. It could tell us about astronomical objects. It might tell us about cosmological phenomena. It could be just a new window into the universe.
 
 [00:50:43] Art Bell:  
 Let me ask you what I ask all theoretical physicists, and it's the question really, or at least one of the big ones, and that of course is about the Big Bang. We seem to know an awful lot about. Well, I don't know. Shortly after the Big Bang, we know so much, but in what way would you attempt to explain the inexplicable - the fact that all of this has come from something smaller than a quark, which we still haven't totally detected - and then has become all of this, the Big Bang?
 
 [00:51:14] Lisa Randall:  
-Well, one thing to keep in mind is that we think of small and big in terms of human scale, our scale. If you're in the early universe, your notion of small and big is very different. So, I don't think I can explain it now, and no one can explain it. But maybe we should think about that question and think: Is it really the right question to be asking? In other words, if you were something that was very, really, really tiny, for you it wouldn't seem so small. It's the fact that things have grown into the sizes they are now that makes it seem small then. But back then, it might not have seemed all that small. It's a tough question. We don't know what was happening in the early universe. It goes beyond the laws of physics that we understand.
+Well, one thing to keep in mind is that we think of small and big in terms of human scale, our scale. If you're in the early universe, your notion of small and big is very different. So, I don't think I can explain it now, and no one can explain it. But maybe we should think about that question and think: Is it really the right question to be asking? In other words, if you were something that was really, really tiny, for you it wouldn't seem so small. It's the fact that things have grown into the sizes they are now that makes it seem small then. But back then, it might not have seemed all that small. It's a tough question. We don't know what was happening in the early universe. It goes beyond the laws of physics that we understand.
 
 [00:52:00] Art Bell:  
 Is there another question that we should be asking? If it wasn't a big bang, and that's what you seem to be implying, then -
@@ -602,7 +602,7 @@ Would that be the theory of everything that everybody talks about?
 People sometimes call it a theory of everything, but what they mean is it's the fundamental physical theory from which we can derive other physical phenomena. It doesn't necessarily tell you why you went to the store in the morning. It doesn't tell you everything, but it does tell you a lot about physics if it's right. But we don't yet know how to interpret it, how to make all the predictions. So we're not really sure what it's telling us.
 
 [00:53:14] Art Bell:  
-Well, I would like to know what it conceivably might tell us. Would if we came up with that, would we suddenly know from where we came?
+Well, I would like to know what it conceivably might tell us. If we came up with that, would we suddenly know from where we came?
 
 [00:53:25] Lisa Randall:  
 We would be able to trace back the evolution of the universe to earlier times. We there still is going to there still will be questions about what the makeup of the universe was. Did something collide and then produce it? I mean, there could be other possibilities, but we will at least know if we propose a possibility, how to follow it through, how to evolve it forward in time.
@@ -635,7 +635,7 @@ So far, it is holding up, but it's holding up in part by sort of hiding in the c
 A question for the common guy: Is there any danger at all to a giant collider that will attempt to answer these questions? Could more occur than we expect?
 
 [00:55:34] Lisa Randall:  
-No, we could really… We have, you know, because we basically understand energies very well. We understand how to build up the theories we have and to go to shorter distances, higher energies. So we have a lot of constraints. It's not like anything can happen, even though it's a little bit in energy beyond where we are. We, if something cataclysmic happened there, it would have had consequences already. So we're pretty safe. I wouldn't worry about it too much.
+No, we could really… We have, you know, because we basically understand energies very well. We understand how to build up the theories we have and to go to shorter distances, higher energies. So we have a lot of constraints. It's not like anything can happen, even though it's a little bit in energy beyond where we are. If something cataclysmic happened there, it would have had consequences already. So we're pretty safe. I wouldn't worry about it too much.
 
 [00:55:59] Art Bell:  
 I need to understand that if something cataclysmic had happened, it would have already had consequences. What do you mean?
@@ -677,7 +677,7 @@ Well, pulsars aren't necessarily small, but just the fact that light can - light
 Right. Right. So even light, yes, and it does indeed bend, doesn't it?
 
 [00:59:17] Lisa Randall:  
-It does, and we've seen lots of evidence for it. Now we see multiple images of objects because they, as light goes around a star, it produces different images because it's bending. So we really do see this; it's quite amazing.
+It does, and we've seen lots of evidence for it. Now we see multiple images of objects because, as light goes around a star, it produces different images because it's bending. So we really do see this; it's quite amazing.
 
 [00:59:30] Art Bell:  
 So then, light would have to. Could you say that light would have some gravitational effect of its own?
@@ -737,7 +737,7 @@ I think there has that has been a phenomenon lately, and I don't know all the re
 But, Professor, isn't it possible that it's also dangerous, dangerous to some of the basic principles that many, many, many Christians in America believe in? They have a certain system, a faith-based system that's wrapped around concepts that, frankly, might be in some danger from your work.
 
 [01:03:55] Lisa Randall:  
-Well, the world is what it is, and whether we go and find it out or not, they have to accept the fact that it's a possibility. And if they so faith is about belief, and but science is about the natural world, and we really want to understand the natural world better, and we're going to suffer if we don't, because even if we don't, there will be people in other countries that will figure out what's going on, and so they're going to have to face the consequences, even if it's not Americans who found it, that it's people in China that found it. So just sticking your head in the sand isn't going to solve that problem.
+Well, the world is what it is, and whether we go and find it out or not, they have to accept the fact that it's a possibility. And if they so faith is about belief, but science is about the natural world, and we really want to understand the natural world better, and we're going to suffer if we don't, because even if we don't, there will be people in other countries that will figure out what's going on, and so they're going to have to face the consequences, even if it's not Americans who found it, that it's people in China that found it. So just sticking your head in the sand isn't going to solve that problem.
 
 [01:04:29] Art Bell:  
 Well. Isn't that in effect what we're sort of doing right now? And are you suggesting other countries are rocking on ahead?
@@ -818,7 +818,7 @@ Well, again, can you - is there, for example, some difference in the way a theor
 No one knows how to go back in time, so there's an enormous amount of difficulty. No one has a theory that lets us go back in time.
 
 [01:10:07] Art Bell:  
-And to speed up in faster than we're now moving.
+And to speed up faster than we're now moving.
 
 [01:10:11] Lisa Randall:  
 So when you talk about moving, you're talking about not just time, but you're talking about speed. You're talking about how we move through space as a function of time.
@@ -827,7 +827,7 @@ So when you talk about moving, you're talking about not just time, but you're ta
 Yes.
 
 [01:10:20] Lisa Randall:  
-And so that, so we're moving at the rate we are. We - it could be that that is accelerating. In fact, the expansion of the universe is accelerating. If you're asking, will the speed of light be different? That has to do with phenomena like are the symmetries we think are present really there? But you could imagine the universe accelerating, and indeed, we do seem to see the expansion of the universe is accelerating at this point.
+And so that, so we're moving at the rate we are. It could be that that is accelerating. In fact, the expansion of the universe is accelerating. If you're asking, will the speed of light be different? That has to do with phenomena like are the symmetries we think are present really there? But you could imagine the universe accelerating, and indeed, we do seem to see the expansion of the universe is accelerating at this point.
 
 [01:10:45] Art Bell:  
 Well, in fact, to the degree that I was told by another physicist, Dr. Kaku, that in his view, ultimately for mankind, it's going to be a very dim, dark future.
@@ -974,7 +974,7 @@ Oh.
 And I think that's a big uncontrolled experiment that I don't want to see going on.
 
 [01:22:46] Art Bell:  
-Oh. About that, of course, I can go on and on and on and on. I'm extremely concerned about this giant global experiment, and it's almost - it almost feels like it's to a runaway point.
+Oh. About that, of course, I can go on and on and on and on. I'm extremely concerned about this giant global experiment, and it almost feels like it's to a runaway point.
 
 [01:23:03] Lisa Randall:  
 You know, that's a real question, isn't it? At a runaway point, I mean, what scientists say is that we have 10 years to get our act together. It's not that we'll stop everything, but perhaps we can stop true disasters from happening. Sea level rising to really unacceptably.
@@ -1172,7 +1172,7 @@ What's -
 Can we go back to talking about physics?
 
 [01:36:28] Art Bell:  
-We absolutely can. We certainly can. And I'd like to sort of go back to the extra dimensions question and the other question, which is we really do have an awful lot of things that happen that we just absolutely cannot explain, and I can you really so easily, you know, somebody else wrote about that here. Can you so easily dismiss them all and not imagine that they might be involved in some intermixing of dimensions?
+We absolutely can. We certainly can. And I'd like to sort of go back to the extra dimensions question and the other question, which is we really do have an awful lot of things that happen that we just absolutely cannot explain, and can you really so easily, you know, somebody else wrote about that here. Can you so easily dismiss them all and not imagine that they might be involved in some intermixing of dimensions?
 
 [01:36:58] Lisa Randall:  
 So, I mean, the way we can look at it is, can do some of these phenomena suggest things that might occur if there are extra dimensions?
@@ -1199,7 +1199,7 @@ We can make particles that we would not have seen otherwise. Particles that woul
 Well, but what says that you will not ultimately discover something that leads to an explanation of some phenomena that we just have now and remains unexplained?
 
 [01:39:18] Lisa Randall:  
-It's possible. It's very broad, so you know, we have to boil it down to specifics. But of course, if there are extra dimensions, there will be phenomena that we wouldn't expect to happen if there are only three dimensions. However, the type of dimensions we know about that can exist, we have to make sure, for example, the laws of gravity that we observe don't break down. We've observed how gravity spreads out on different scales. We've observed it down to scales of about a tenth of a millimeter, so it better be that those dimensions are constrained in such a way that it doesn't give effects that look bad. Now, one of the amazing things we discovered was that before people thought the extra dimensions had to be tiny, we did find ways to sneak around that to have warped extra dimensions, dimensions that are curved via Einstein's gravity, his theory of general relativity, in such a way that we can get away with infinite dimensions. But then we'd have to ask, even within that scenario, would you get some of the type of phenomena that are being described? So you really have to look at it in a case by case basis. So you're right; I can't just rule out everything summarily, but I do know there are very general constraints.
+It's possible. It's very broad, so you know, we have to boil it down to specifics. But of course, if there are extra dimensions, there will be phenomena that we wouldn't expect to happen if there are only three dimensions. However, the type of dimensions we know about that can exist, we have to make sure, for example, the laws of gravity that we observe don't break down. We've observed how gravity spreads out on different scales. We've observed it down to scales of about a tenth of a millimeter, so it better be that those dimensions are constrained in such a way that it doesn't give effects that look bad. Now, one of the amazing things we discovered was that before people thought the extra dimensions had to be tiny, we did find ways to sneak around that to have warped extra dimensions, dimensions that are curved via Einstein's gravity, his theory of general relativity, in such a way that we can get away with infinite dimensions. But then we'd have to ask, even within that scenario, would you get some of the type of phenomena that are being described? So you really have to look at it on a case-by-case basis. So you're right; I can't just rule out everything summarily, but I do know there are very general constraints.
 
 [01:40:29] Art Bell:  
 General constraints, yes, I suppose so, but in this large world that you're theorizing about, this, I'm sorry, this extra-dimensional world is not the right word, is it?
@@ -1280,7 +1280,7 @@ We don't really need to do that. What we can look for are just to see how gravit
 When we get instruments capable of measuring gravity waves, is it your expectation that we will find much, Professor, that we do not understand? In other words, gravity fields that we were not prepared to understand should be there.
 
 [01:44:03] Lisa Randall:  
-You know, that's a tough question to ask because that's if I you know if I thought it was there, I'd be prepared for it. We're trying to figure out all the possibilities for what can be there.
+You know, that's a tough question to ask because if I thought it was there, I'd be prepared for it. We're trying to figure out all the possibilities for what can be there.
 
 [01:44:15] Art Bell:  
 Well, I'm setting that up because you seem to be suggesting that you think gravity may be a commonality across these dimensions, and if that's so, that certainly would suggest that lots of work going on elsewhere could be suddenly detected here.
@@ -1346,7 +1346,7 @@ Yeah, hey, I just want to say you have a great guest here. She makes a lot of se
 In other words, could be a good thing.
 
 [01:48:44] Lisa Randall:  
-Well, you know, there's some places. If you live, you'll probably like the fact that it's warmer. You know, I live in Boston. Right now, it's pretty cold. You know, and it's, but it's not as cold as it was before. And you know, in some ways, it'll be very nice that it's warm. Except the fact is, when it's warm in Boston, it's going to be really hot in other places. And there's - there are going to be other effects like drought in some places, excess precipitation in some places, floods, more storms. So yes, there can be places where it will benefit. It's really global climate change. It's not even every place will get warmer, as we were talking about earlier.
+Well, you know, there's some places. If you live, you'll probably like the fact that it's warmer. You know, I live in Boston. Right now, it's pretty cold. You know, and it's, but it's not as cold as it was before. And you know, in some ways, it'll be very nice that it's warm. Except the fact is, when it's warm in Boston, it's going to be really hot in other places. And there are going to be other effects like drought in some places, excess precipitation in some places, floods, more storms. So yes, there can be places where it will benefit. It's really global climate change. It's not even every place will get warmer, as we were talking about earlier.
 
 [01:49:19] Art Bell:  
 Well, you know, I was watching CNN when we had this horrible hurricane season last year.
@@ -1463,7 +1463,7 @@ Really.
 All right. Help me understand dark energy. That's one that I have not heard before.
 
 [01:56:58] Lisa Randall:  
-Yes, the dark energy is hard to understand for everybody because we don't know what it is. But we do know, according to Einstein's theory of general relativity, how that energy matters. That is to say, if there is energy in a region, for example, if there was a large positive energy, we would expect things to sort of curl up. Or, whereas if there was large negative energy, it would have a very different effect. So we know the effects of, sorry, if we have a large positive energy, we could see like an exponential expansion of the universe if there's a large positive energy. So we know that this energy has an effect on how the universe evolves. So even though it's not carried by any particular particle, the vacuum, the state with no matter in it, can nonetheless have energy, and that energy has physical effects.
+Yes, the dark energy is hard to understand for everybody because we don't know what it is. But we do know, according to Einstein's theory of general relativity, how that energy matters. That is to say, if there is energy in a region, for example, if there was a large positive energy, we would expect things to sort of curl up. Whereas if there was large negative energy, it would have a very different effect. So we know the effects of, sorry, if we have a large positive energy, we could see like an exponential expansion of the universe if there's a large positive energy. So we know that this energy has an effect on how the universe evolves. So even though it's not carried by any particular particle, the vacuum, the state with no matter in it, can nonetheless have energy, and that energy has physical effects.
 
 [01:57:45] Art Bell:  
 Well, if there is such thing as dark energy, then conceivably, isn't there a way to harness it, collect it, utilize it?
@@ -1487,7 +1487,7 @@ Pleasure to be on your show. What a privilege to speak to your guest. Hello, Doc
 Hello.
 
 [01:58:29] Caller 4 (Eric):  
-I'd like to ask you a question. I'd love to ask two, if Art would let me. But on the other side of our bubble, called the universe, what's your opinion? Let's. I'd like to establish an edge to it. Some people say, "Well, there's actually no edge." But on the other side of this, you know, 14 billion light year across bubble, what is that void that is capable of containing our universe? Do you have any ideas on that?
+I'd like to ask you a question. I'd love to ask two, if Art would let me. But on the other side of our bubble, called the universe, what's your opinion? I'd like to establish an edge to it. Some people say, "Well, there's actually no edge." But on the other side of this, you know, 14 billion light year across bubble, what is that void that is capable of containing our universe? Do you have any ideas on that?
 
 [01:58:50] Lisa Randall:  
 Yeah, in fact, that's one of the fun things to think about in the context of extra dimensions, because what we discovered was something called localized gravity. That is to say, we could even gravity could be concentrated in a particular region of space, which is to say, there can be lots of regions of space beyond what we see. An even more dramatic possibility that we found was a pocket of a three plus one dimensional universe in a higher dimensional space. That is to say, it could be the region we're in has three spatial dimensions and one of time, but the rest of the universe could actually experience gravity very differently. And so beyond our horizon, it could be there's an extra dimensional universe, and things really act extra dimensional. It could be we really don't know what goes on beyond the horizon. Let me just explain: the horizon is the region beyond which we could not have obtained light signals in the time of the observable universe. We know how long the universe has existed. We know the speed of light. That means that there are regions we just don't get signals from because we haven't lasted long enough. And so the question is, what's out there? And there's many possibilities. We don't know.
@@ -1508,7 +1508,7 @@ So what Einstein taught us is that we can understand the force of gravity throug
 So it's not following bent space; it's a force.
 
 [02:00:50] Lisa Randall:  
-Right. So what Einstein said is that that would be action at a distance, right? That would say that if I change something, you would instantaneously feel it far away. What Einstein said is there's actually a grav. Everyone knew that there's a gravitational field in between. But what happens now is that we know that if you move something in one place, it takes a while for that signal to propagate, and it propagates through the geometry of space time, reflecting it, or through a graviton, a particle, communicating that change from one place to another. So basically, they're really all true. That gravity is encoded in the geometry of space time is true. That's how we can understand gravity. That so an example of that, a classic example given of that, is if you had say a rubber membrane, and imagine you put a mass on that rubber membrane. Of course, it would bend the membrane.
+Right. So what Einstein said is that that would be action at a distance, right? That would say that if I change something, you would instantaneously feel it far away. What Einstein said is there's actually a grav. Everyone knew that there's a gravitational field in between. But what happens now is that we know that if you move something in one place, it takes a while for that signal to propagate, and it propagates through the geometry of space time, reflecting it, or through a graviton, a particle, communicating that change from one place to another. So basically, they're really all true. That gravity is encoded in the geometry of space time is true. That's how we can understand gravity. So an example of that, a classic example given of that, is if you had say a rubber membrane, and imagine you put a mass on that rubber membrane. Of course, it would bend the membrane.
 
 [02:01:40] Art Bell:  
 Yes.
@@ -1523,7 +1523,7 @@ Correct.
 And that's what happens with Einstein's theory of general relativity: masses curve space-time in such a way that what you thought were straight lines are different in curved space-time, and that's how particles would undergo the influence of gravity.
 
 [02:01:58] Art Bell:  
-Professor, what is your view of Einstein? Was he an aberration for the human race? Do we - have we had other people at the level of Einstein since, or was it just a case of the right mind in the right place at the right time?
+Professor, what is your view of Einstein? Was he an aberration for the human race? Have we had other people at the level of Einstein since, or was it just a case of the right mind in the right place at the right time?
 
 [02:02:13] Lisa Randall:  
 That's a tough question.
@@ -1739,7 +1739,7 @@ What does she look at with the Jewish Kabbalah, talking about the ten Sephiroth 
 You know, I think basically that has to do with the fact that we have ten fingers, so ten comes up a lot. But I don't think it has anything to do with that. You know, one is based on string theory, which was really only thought about in the 20th century. It's just a different theory, as far as I know. But I'm not that familiar with the Kabbalah, so I could be wrong.
 
 [02:13:53] Caller 7 (James):  
-And the other question I had for you was with the membranes in string theory. Is a better way to think about them as being interwoven or as being weaved in some manner that it's in making people aware that it's, you know, undulating, and that there's always a possibility of movement. And anyway, that's what I had a question for you on.
+And the other question I had for you was with the membranes in string theory. Is a better way to think about them as being interwoven or as being weaved in some manner that it's making people aware that it's, you know, undulating, and that there's always a possibility of movement. And anyway, that's what I had a question for you on.
 
 [02:14:27] Lisa Randall:  
 Well, you know, the branes. There's many different types of branes that are possible. And again, I haven't really gone into that here, but I do do in the book. It's you know, there could be branes that wiggle. There could be branes that actually are fixed that aren't even allowed to do that. There could be branes that intersect. There could be branes that are parallel. There could be branes of different numbers of dimensions. So you can just think of them as sort of objects in the space. In fact, they're places where stuff can be, where electrons can travel, where photons can travel. So you can think of them as objects, but they are objects in the sense that they do move and carry energy, as you said. But in certain cases, their movement is more restrictive. But they can carry energy and interact with their environment, and that's one of the things that makes them interesting too.
@@ -1793,7 +1793,7 @@ He did mention the folding effect, and there have been many that theorize that o
 Yeah, I guess move through space. You know, some people want shortcuts. You'd need dramatic amounts of energy to do that. So again, it's something we haven't observed. We see no evidence for so far in the cosmological data. But who knows what's out there in those extra dimensions?
 
 [02:17:13] Art Bell:  
-Yes, who knows? And it - certainly we don't have the kind of energy you're talking about. But one could imagine, with another thousand years of technological advance, we might manipulate that kind of energy.
+Yes, who knows? And certainly we don't have the kind of energy you're talking about. But one could imagine, with another thousand years of technological advance, we might manipulate that kind of energy.
 
 [02:17:26] Lisa Randall:  
 Yes, 1,000 years is a long time. So, you're right. Who knows what will happen in 1,000 years?
