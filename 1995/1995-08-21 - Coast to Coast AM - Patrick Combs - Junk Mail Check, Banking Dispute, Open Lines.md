@@ -1276,10 +1276,10 @@ Intelligent, intellectual individuals like yourself have given him two or three 
 All right.
 
 [01:37:53] Caller 11 (Troy):  
-As the owner of a big company with a lot of employees, I tell you what, this guy has screwed himself out of a job because I don't know anybody who owns a company that would ever hire this guy. He's not showing any signs of leadership, any signs of common sense, or any signs of moral and ethics. He's holding a big guy hostage, which means what? It means one day, if he's ever had a bad experience, he's one of those guys who would slip and fall at work and then claim workman's comp and wear a fake neck brace. This guy is is a loser. All
+As the owner of a big company with a lot of employees, I tell you what, this guy has screwed himself out of a job because I don't know anybody who owns a company that would ever hire this guy. He's not showing any signs of leadership, any signs of common sense, or any signs of moral and ethics. He's holding a big guy hostage, which means what? It means one day, if he's ever had a bad experience, he's one of those guys who would slip and fall at work and then claim workman's comp and wear a fake neck brace. This guy is a loser.
 
 [01:38:19] Art Bell:  
-Right, well, that's a pretty big attack, Patrick. How do you respond to it?
+All right, well, that's a pretty big attack, Patrick. How do you respond to it?
 
 [01:38:24] Patrick Combs:  
 Well, you know, mostly when you know when an attack is that big, I feel like there isn't a response because he is his blood is pumping harder than it's ever pumped before. There's nothing in the world that I could say that would make him feel any different about me. The things I like to say to other people, and I don't mind him saying it either. It's just his opinion. The things that I would like to say to other people, if they're you know wondering how I feel about that, is first of all, I have an enormous amount going on for myself. At least that's how I feel about myself. I don't feel like an insecure person who was given ideas by other people. He's right that I surely did not set out on any crusade at the beginning. I'm not a Ralph Nader who said, you know, I'm going to stick this in here because I'm going to stop junk mail checks. Yeah,

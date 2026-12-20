@@ -2591,7 +2591,7 @@ And just like I said, I've been enjoying your ghost stories and everything. And 
 Yes, sir.
 
 [02:38:01] Caller 26:  
-And we've had a I don't know whether to give you the Coast Guard's official version or our official version of some of the stuff we had seen. You
+And we've had a I don't know whether to give you the Coast Guard's official version or our official version of some of the stuff we had seen.
 
 [02:38:11] Art Bell:  
 You tell me what you know.

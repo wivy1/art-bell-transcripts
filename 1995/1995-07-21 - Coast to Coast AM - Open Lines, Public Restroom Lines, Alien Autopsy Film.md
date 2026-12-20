@@ -2579,10 +2579,10 @@ And he died. And my kid-it's my kid's cousin, my ex, my ex's brother, and he's a
 Why was he shot? Was this some random shooting?
 
 [02:59:48] Caller 37 (Helen):  
-Yeah, he came out, and I've been-I've been wondering if anybody was caught or anything on this, and I don't know how to find out. I don't
+Yeah, he came out, and I've been-I've been wondering if anybody was caught or anything on this, and I don't know how to find out.
 
 [02:59:57] Art Bell:  
-Know. I I couldn't tell you either. Other than to call the town in question and inquire about the investigation.
+I don't know. I couldn't tell you either. Other than to call the town in question and inquire about the investigation.
 
 But I do know this: In modern America, it is said it is now more likely. At one time, if you were going to be murdered, the great likelihood was that the murderer would be somebody that you know. It would be a passion murder. It would be somebody in your family, one of your so-called friends, somebody you know.
 
