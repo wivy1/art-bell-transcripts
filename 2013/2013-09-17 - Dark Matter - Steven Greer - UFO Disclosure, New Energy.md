@@ -1522,13 +1522,13 @@ Hi, Art. This is Tom in Lea County, New Mexico.
 Hey, Tom.
 
 [03:22:16] Caller 15 (Tom):  
-And just this past weekend, we had a 40th high school class reunion, and also 40 years ago, this past summer's when I had my first experience with a UFO. We're 100 miles from Roswell,
+And just this past weekend, we had our 40th high school class reunion, and also 40 years ago, this past summer's when I had my first experience with a UFO. We're 100 miles from Roswell,
 
 [03:22:31] Art Bell:  
 Yes, sir.
 
 [03:22:31] Caller 15 (Tom):  
-And there's four of us out driving around in my '72 Monte Carlo, straight out high school. We go out to a cemetery to look at this saying on the tombstone, where I am now, you shall be, was the end of the saying. But anyway, we're driving back to the highway, and we see some stars out in the distance. Where the guys in the car did, I said, "Hey, those stars are moving." And I said, "No, they're not." And I kept driving down the road. I got to looking, and they were. They were sitting up there doing the zigzag thing. So we drove on across the highway, pulled over, and sure enough, one of them stayed out there and started zigzagging. One of them came right up on us, went across the road, went back over, scared the other guys. They all ran back, got in the car. I stood out there. He tilted over. I could see in the cockpit. And now that I've watched a lot of Discovery Channel,
+And there's four of us out driving around in my '72 Monte Carlo, straight out high school. We go out to a cemetery to look at this saying on the tombstone, where I am now, you shall be, was the end of the saying. But anyway, we're driving back to the highway, and we see some stars out in the distance, or the guys in the car did. I said, "Hey, those stars are moving." And I said, "No, they're not." And I kept driving down the road. I got to looking, and they were. They were sitting up there doing the zigzag thing. So we drove on across the highway, pulled over, and sure enough, one of them stayed out there and started zigzagging. One of them came right up on us, went across the road, went back over, scared the other guys. They all ran back, got in the car. I stood out there. He tilted over. I could see in the cockpit. And now that I've watched a lot of Discovery Channel,
 
 [03:23:29] Art Bell:  
 And what did this what was the shape of this thing? You said cockpit. What was the shape?

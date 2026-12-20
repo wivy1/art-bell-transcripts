@@ -1649,10 +1649,10 @@ Right. And I notice, I have noticed there is a dark side, and there is, and I'm 
 Excellent.
 
 [02:14:03] Caller 8:  
-A strong intuition. So some of the things that he said did kind of, you know, like true. Yeah. Yeah. So well, I will do that. Thank you.
+A strong intuition. So some of the things that he said did kind of, you know, like true. Yeah. Yeah. So well, I will do that. Thank you, then.
 
 [02:14:15] Art Bell:  
-Then all right. Thank you very much for the call and take care. Now I have that, Evelyn. I have a very strong intuition, really strong intuition, and I have learned to follow it. You know, to pay attention to it, and inevitably, when I don't, I run right into a brick wall.
+All right. Thank you very much for the call and take care. Now I have that, Evelyn. I have a very strong intuition, really strong intuition, and I have learned to follow it. You know, to pay attention to it, and inevitably, when I don't, I run right into a brick wall.
 
 [02:14:36] Evelyn Paglini:  
 Most people do. They get that second hunch, they get that strong gut feeling, and they go against it. And when they do, they usually pay a very dear price.

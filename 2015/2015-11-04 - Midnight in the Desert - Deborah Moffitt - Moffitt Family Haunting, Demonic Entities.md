@@ -957,7 +957,7 @@ That's what I think it was because he looked frightened. It wasn't like you know
 Okay. This is sounding more serious all the time. Okay, so he tossed the holy water, said the words, split. Now, at this point, I'm sure you're hoping that did the trick, anyway.
 
 [00:57:53] Deborah Moffitt:  
-I was very doubtful that just that was going to affect this, but my and my mother-in-law was crushed because she thought the church would help her. So this really was a blow to her. From this from about this time, the entity started to focus all its negativity towards my mother-in-law.
+I was very doubtful that just that was going to affect this, but my mother-in-law was crushed because she thought the church would help her. So this really was a blow to her. From this from about this time, the entity started to focus all its negativity towards my mother-in-law.
 
 [00:58:10] Art Bell:  
 Right.

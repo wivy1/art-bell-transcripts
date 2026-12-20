@@ -463,7 +463,7 @@ Hi, Art. I was going to say last night they had a replay of your first show of G
 Ah, you're very welcome. We are glad to have put that on, and it was a good show. It was kind of nice to hear Crystal again, huh?
 
 [00:26:44] Caller 4:  
-Oh, wasn't it fun? I that's first time I heard it because I didn't know you were back on the air for. Oh, I guess I caught you maybe in October, early October, and I had no, or maybe September. I had no idea. I missed a couple months there, and this was just a delight. Thank you for doing that.
+Oh, wasn't it fun? That's the first time I heard it because I didn't know you were back on the air for. Oh, I guess I caught you maybe in October, early October, and I had no, or maybe September. I had no idea. I missed a couple months there, and this was just a delight. Thank you for doing that.
 
 [00:27:00] Art Bell:  
 You're most welcome. It now, would you like to comment on any of my weird lines?

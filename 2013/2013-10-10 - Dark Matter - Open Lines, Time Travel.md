@@ -885,7 +885,7 @@ Hi. This is John. But they call me Earthquake.
 Okay, Earthquake. I like that name.
 
 [01:04:47] Caller 19 (John):  
-Well, I got it because my I'm a pilot, and when I was going through flight school, my instructor always told everyone that he could always tell when I was doing my takeoffs and landings because his coffee mug would shake.
+Well, I got it because I'm a pilot, and when I was going through flight school, my instructor always told everyone that he could always tell when I was doing my takeoffs and landings because his coffee mug would shake.
 
 [01:05:00] Art Bell:  
 I don't know if that's good, but okay.
