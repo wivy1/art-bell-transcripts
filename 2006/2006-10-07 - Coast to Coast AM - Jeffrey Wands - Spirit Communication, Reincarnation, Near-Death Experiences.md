@@ -503,7 +503,7 @@ And at is it? Many have described it as a school, one from which you eventually 
 Yes, I would call it a full-time university.
 
 [00:48:40] Art Bell:  
-Full-time university, but graduation is possible?
+A full-time university. But graduation is possible?
 
 [00:48:43] Jeffrey Wands:  
 At one point. Absolutely,
