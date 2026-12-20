@@ -516,7 +516,7 @@ I had the opportunity back in the mid to late 1980s to work with a group of rese
 Bingo. Well, I had occasion to lay in the sarcophagus in the King's Chamber at Giza in Egypt just a month ago.
 
 [00:41:54] Gregg Braden:  
-We talked about this earlier with you.
+We talked about this earlier today.
 
 [00:41:55] Art Bell:  
 We did. That's one of the things we covered, and I told you or I tried to describe what I felt at the time, but I am told those who have done the acoustic studies-this is through Boris and Dr. Dobecki-found that, by God, the resonance in there is at about just above seven hertz of all things.

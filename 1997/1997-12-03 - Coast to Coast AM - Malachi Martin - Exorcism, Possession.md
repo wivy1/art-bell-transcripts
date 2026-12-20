@@ -781,7 +781,7 @@ I have interviewed many New Age types who claim that they have had near death ex
 Ah, yes, a real place in the sense that it is a place that has a. See, every place has a where. You know, if I say if you say Peru, it's a real place. I say where is it? It's got a real location, a real where. We do not know the exact location of hell.
 
 [00:55:27] Art Bell:  
-Oh, I didn't mean a geographic location. Ah, there.
+Oh, I didn't mean a geographic location, Father.
 
 [00:55:30] Malachi Martin:  
 No, it has a real. It's a real place. Yes, it is.

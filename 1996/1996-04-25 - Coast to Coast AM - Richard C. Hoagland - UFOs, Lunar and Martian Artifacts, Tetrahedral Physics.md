@@ -2430,7 +2430,7 @@ And distorted over the way do you see this video? You're not going to believe wh
 Sure.
 
 [02:39:29] Richard C. Hoagland:  
-It shows up as a as a as a as a fine film.
+It shows up as a fine film.
 
 [02:39:33] Art Bell:  
 Of course.
@@ -2810,7 +2810,7 @@ Yeah, I'm getting kind of spry here.
 Well, really, still a mover for a man in his seventies. It's great. You want to tell us how old you are, Richard?
 
 [02:55:32] Richard C. Hoagland:  
-I don't think I'm going to keep that a secret.
+I think I'm going to keep that a secret.
 
 [02:55:35] Art Bell:  
 All right, then it's back to the phones and to our first-time caller line. You're on the air with Richard C. Hoagland. Where are you calling from, please?
