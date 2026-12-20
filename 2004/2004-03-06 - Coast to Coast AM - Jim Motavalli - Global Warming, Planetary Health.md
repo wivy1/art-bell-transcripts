@@ -523,7 +523,7 @@ Well, again, the vast majority of climate scientists are gathered together in th
 You think that's really virtually over? And if you if you want to see it happening, it's all around you. It's beginning to happen now.
 
 [00:50:34] Jim Motavalli:  
-Right. It doesn't matter where you live. That's what we try to get into in our book, Feeling the Heat. We went all over the world, and we're talking about places like New Jersey. We're talking about California and the Pacific Northwest, where I am right now. And these effects have already started, and they're very noticeable. Scientists are writing articles in peer-reviewed journals about these effects, and we're beginning to see animal populations on the move because they're very, very sensitive to minor climatic changes.
+Right. It doesn't matter where you live. That's what we tried to get into in our book, Feeling the Heat. We went all over the world, and we're talking about places like New Jersey. We're talking about California and the Pacific Northwest, where I am right now. And these effects have already started, and they're very noticeable. Scientists are writing articles in peer-reviewed journals about these effects, and we're beginning to see animal populations on the move because they're very, very sensitive to minor climatic changes.
 
 [00:51:05] Art Bell:  
 Yes, very minor ones, even more minor than have already occurred. But if in the NASA article, for example, I've got on the website right now, they show the Arctic, and they show the dramatic, scary lessening of the ice. I mean, there's about I don't know, 40% of the ice gone just very recently. It's just going.

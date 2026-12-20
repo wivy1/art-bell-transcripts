@@ -744,7 +744,7 @@ Definitely not. There are a lot of issues as to whether number one wormholes act
 All right.
 
 [00:57:36] Brian Greene:  
-Number two, even if they do exist, there is a lot of work that has been done indicating that it may be very hard, perhaps impossible, keep a wormhole open long enough for anything, even a radio transmission, to go through it. The problem is, energy can cycle through the wormhole. Sort of like you know when you have feedback when you take a microphone and you put it next to a speaker and the sound cycles through and you get that screeching noise.
+Number two, even if they do exist, there is a lot of work that has been done indicating that it may be very hard, perhaps impossible, keep a wormhole open long enough for anything, even a radio transmission, to go through it. The problem is, energy can cycle through the wormhole. It's sort of like you know when you have feedback when you take a microphone and you put it next to a speaker and the sound cycles through and you get that screeching noise.
 
 [00:58:03] Art Bell:  
 Yes,

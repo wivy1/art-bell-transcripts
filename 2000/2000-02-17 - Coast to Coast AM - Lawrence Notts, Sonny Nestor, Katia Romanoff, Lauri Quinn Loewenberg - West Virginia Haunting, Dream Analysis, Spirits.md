@@ -983,13 +983,13 @@ It didn't.
 All right, what's the worst of what's happened to you? Eyes are gouged like needles being pushed into your eyes. You said your bed, you've got videotape of it coming up off the ground, moving. You've got videotape of this entity which is not quite visible, but you could sort of see the fuzz. You said on the videotape where it was moving. Is that right?
 
 [00:52:54] Lawrence Notts:  
-Like a mirage,
+Like a mirage.
 
 [00:52:55] Art Bell:  
-Like
+Like a mirage.
 
 [00:52:55] Lawrence Notts:  
-A mirage. How heat mirages dance and stuff. You can't get the detail and the focus of it.
+How heat mirages dance and stuff. You can't get the detail and the focus of it.
 
 [00:53:01] Art Bell:  
 Sure.
