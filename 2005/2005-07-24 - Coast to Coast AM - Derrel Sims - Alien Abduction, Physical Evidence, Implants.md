@@ -2342,7 +2342,7 @@ Yeah. So, what I was wondering, I'm a Christian and I believe in Jesus, and He's
 Okay, well, you're kind of like our last caller in a way.
 
 [02:25:38] Derrel Sims:  
-Well, I first of all, I'm a Christian, and I don't see the entities as demonic, and I even from a biblical perspective, it doesn't make sense. A demon, by definition, is a disembodied spirit. Well, these entities are physical. They actually do appear physical. They do leave traces on people. They do physically touch them. They do physically carry them and move them. Do I think they're evil? Yes, I do. I think what they do is evil. I think their intent is evil. I think, and I need to say that about the hierarchy, the entities themselves. I don't think have much of a sense of care one way or the other. What they do, they're just doing their job.
+Well, I first of all, I'm a Christian, and I don't see the entities as demonic, and I even from a biblical perspective, it doesn't make sense. A demon, by definition, is a disembodied spirit. Well, these entities are physical. They actually do appear physical. They do leave traces on people. They do physically touch them. They do physically carry them and move them. Do I think they're evil? Yes, I do. I think what they do is evil. I think their intent is evil. And I need to say that about the hierarchy. The entities themselves, I don't think, have much of a sense of care one way or the other. What they do, they're just doing their job.
 
 [02:26:19] Art Bell:  
 All right. I want to be sure I get this in, Derrel. You've got a website that I'd like be more than happy to promote for you. `www.alienhunter.org`. Correct?

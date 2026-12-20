@@ -194,7 +194,7 @@ It's a complicated one that, in some instances, appears to be extraterrestrial a
 All right. As always, wonderful. Thank you, Linda. If there are any developments during the week, we'll have you on. Otherwise, we'll see you on Dreamland next Sunday.
 
 [00:26:26] Linda Moulton Howe:  
-Great.
+Great, Art.
 
 [00:26:27] Art Bell:  
 All right. Thank you and good night, Linda Moulton Howe, Philadelphia, Pennsylvania. Boy, that was some report. Coming up is Dr. Barry Taff. We're going to be talking about ghosts.
@@ -332,7 +332,7 @@ Right, and so I just from that point on, I had a lot of friends, but they were k
 Sure.
 
 [00:40:10] Barry Taff:  
-That what happened was I was in I think I was in upper division college, and I heard about Dr. Thelma Moss at UCLA and tried to get hold of her. Initially, I couldn't, but I met one of her.
+But what happened was I was in, I think I was in upper division college, and I heard about Dr. Thelma Moss at UCLA and tried to get hold of her. Initially, I couldn't, but I met one of her.
 
 [00:40:23] Art Bell:  
 What age were you then?
@@ -1307,7 +1307,7 @@ Here's somebody who expresses my feelings. "Hello, Art. I hope you're feeling be
 Well, certainly a fresh look and attitude towards this phenomena. That's for sure.
 
 [02:32:48] Art Bell:  
-And then one other. We talked earlier briefly about voice phenomena, and this question. I'm sure Dr. Taff must have some good stories about electronic voice phenomena, and could we hear one? Does he have any? I should have hit you with that in the break when you could have heard it.
+And then one other. We talked earlier briefly about voice phenomena, and this question. I'm sure Dr. Taff must have some good stories about electronic voice phenomena, and could we hear one? Does he have any? I should have hit you with that in the break when you could have prepared it.
 
 [02:33:12] Barry Taff:  
 Not really. I know other people who are doing the work in it. I don't. I haven't followed it that closely. I've read books on the subject. I said I know some of the people doing the work in it. The best I could say is I think last time I was on your show, I played a tape of a man allegedly possessed, and what was unique about the utterances coming forth from his mouth was they were analyzed by several different facilities, and we were told that this was not a human or a an animal; it was a machine because there were pure sound sine waves coming out of his mouth, which are impossible to achieve for anything with the larynx. So that made us wonder what's going on. So that's about as close as I've come to you know unusual sounds.
