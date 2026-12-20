@@ -97,7 +97,7 @@ Oh yeah, we were both fearful for our lives with that night.
 Blame you.
 
 [00:18:43] Caller 1 (Tim):  
-We were driving and this thing chased us. We went down a dirt road, and we're trying to get back to my house. And this thing chased us, airborne.
+We were driving and this thing chased us. We went down a dirt road, and we were trying to get back to my house. And this thing chased us, airborne.
 
 [00:18:52] Art Bell:  
 Oh God! You know, I thought the story was over, and you were out. Now you're saying it's after you, and it's airborne on top of everything else. And now it's-

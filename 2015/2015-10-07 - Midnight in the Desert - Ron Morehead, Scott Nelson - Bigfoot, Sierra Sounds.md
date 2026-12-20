@@ -1952,7 +1952,7 @@ I just think that 1972, from these recordings, Tricky Dick was in office. He was
 Well, good for you. You're judging people, and you know I don't judge you, so you can judge me any time.
 
 [02:26:09] Caller 10 (Kurt):  
-I'm just saying, like I know, my Lord will not allow these hairy beings out there making all those crazy noises, I think it's just a big made-up mess. The man that first came up with Bigfoot admitted before he died that it was a big joke. He made big old footprints out of wood and did it. And then after he did that, my goodness, the Bionic Woman, Six Million Dollar Man came out with Bigfoot things. There are all kind of Bigfoot things all over TV, and now you all doing this. Actually, the Bionic Woman and Big and Six Million Dollar Man came out with that Sasquatch episode right about 1974. When you all say you saw him, I just think it's a big bunch of malarkey. Period.
+I'm just saying, like I know, my Lord would not allow these hairy beings out there making all those crazy noises, I think it's just a big made-up mess. The man that first came up with Bigfoot admitted before he died that it was a big joke. He made big old footprints out of wood and did it. And then after he did that, my goodness, the Bionic Woman, Six Million Dollar Man came out with Bigfoot things. There are all kind of Bigfoot things all over TV, and now you all doing this. Actually, the Bionic Woman and Big and Six Million Dollar Man came out with that Sasquatch episode right about 1974. When you all say you saw him, I just think it's a big bunch of malarkey. Period.
 
 [02:26:52] Art Bell:  
 All right. Well, thank you for the call, and I don't appreciate the you know the analogy to Tricky Dick. I mean that you pulled that one out of somewhere.

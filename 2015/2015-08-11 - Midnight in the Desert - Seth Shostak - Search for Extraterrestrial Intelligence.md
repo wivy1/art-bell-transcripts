@@ -1121,7 +1121,7 @@ Really well, thank you.
 All right. Hey, since we're talking about outer space, and yeah, hopefully this question wasn't asked earlier, but I saw something in the news about a live feed from the ISS, like a golden orange UFO, some type, and of course NASA cut the live feed. And I was just wondering if Seth, or you, had seen that or had any comment on that.
 
 [01:21:17] Art Bell:  
-Let me explain that to Seth. Thank you for the call. Seth, again, this is the truth, or at least here's what I saw. They had a live feed from the ISS. It was just a static feed. You could see part of the little piece of the space station, and then beyond it, clearly, you could see objects leaving our atmosphere and going to space, two or three of them, and by the time about the third one came along, NASA cut the feed like that. Now, for some folks out there, Seth, that makes them really suspicious. Do you like to comment?
+Let me explain that to Seth. Thank you for the call. Seth, again, this is the truth, or at least here's what I saw. They had a live feed from the ISS. It was just a static feed. You could see part of the little piece of the space station, and then beyond it, clearly, you could see objects leaving our atmosphere and going to space, two or three of them, and by the time about the third one came along, NASA cut the feed like that. Now, for some folks out there, Seth, that makes them really suspicious. Would you like to comment?
 
 [01:22:05] Seth Shostak:  
 Well, I think I did see this. I actually looked at the video.
