@@ -476,7 +476,13 @@ Yes.
 Yes. That there's people that they need to contact or work they need to do in those areas that would be most helpful for this time, because they always say with prophecy that the time is now, that we're in the times of changes now. So the things that we do today will create the world that we live in tomorrow. So you never know where your kindness and your service might really make a difference.
 
 [00:43:16] Art Bell:  
-Well, let me put it to you this way, Lori. My audience will testify for me for years and years and years. I have been talking on the air about an asteroid impact, speculating about it, talking about it. I have even gone so far as to say, I would go outside and talk it in. You know, is this thing? I remember that. I've said this on the air for years, Lori, and it's not just a coincidence. In other words, there is something inside me that understands this is going to occur, and understands that I have a reason to be here.
+Well, let me put it to you this way, Lori. My audience will testify for me for years and years and years. I have been talking on the air about an asteroid impact, speculating about it, talking about it. I have even gone so far as to say, I would go outside and talk it in. You know, is this thing?
+
+[00:43:39] Lori Toye:  
+I remember that.
+
+[00:43:40] Art Bell:  
+I've said this on the air for years, Lori, and it's not just a coincidence. In other words, there is something inside me that understands this is going to occur, and understands that I have a reason to be here.
 
 [00:43:54] Lori Toye:  
 Well, sometimes you wonder too, if maybe this is part of us at a genetic level too. Is there some sort of memory that this has happened before, and so we're willing to accept it could happen again because it is true. We've had these types of changes before Atlantis, for instance, and I think that the work of Immanuel Velikovsky, well documented the fact that there have been massive earth changes before that have happened.
