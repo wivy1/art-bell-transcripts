@@ -512,7 +512,7 @@ Documentary.
 Okay.
 
 [00:31:08] Caller 11 (Jeff):  
-And I had a little bit different take on what they said about Roswell. I believe that the way I heard it, and it was I had to think about this. They said, from what I understood, people weren't didn't get out of Roswell what they had hoped to, as far as proof that UFOs exist.
+And I had a little bit different take on what they said about Roswell. I believe that the way I heard it, and it was I had to think about this. They said, from what I understood, people didn't get out of Roswell what they had hoped to, as far as proof that UFOs exist.
 
 [00:31:31] Art Bell:  
 Are you talking about on the program?
@@ -2270,7 +2270,7 @@ Okay, I'm not going to go into trying to give you theory. We were visited, crash
 Details of that?
 
 [02:20:11] Richard Doty:  
-Details of that because I'm not I wasn't in the know, but we had a pact with them that they could come back and they could visit Earth and they could experiment and we would let them do that. And the reason that I was told that we did this was we couldn't stop them in the first place. I mean, if they come all this distance in a short period of time, they had technology that we couldn't understand. We were afraid of them.
+Details of that because I wasn't in the know, but we had a pact with them that they could come back and they could visit Earth and they could experiment and we would let them do that. And the reason that I was told that we did this was we couldn't stop them in the first place. I mean, if they come all this distance in a short period of time, they had technology that we couldn't understand. We were afraid of them.
 
 [02:20:40] Art Bell:  
 But still, you're telling me that our- you believe that our- you’re charging our government made a deal with aliens to come down and occasionally grab specimens and slice and dice as they will?

@@ -424,7 +424,7 @@ Indeed. What I let's say it is not of this origin. Why always Phoenix? I mean,
 Good question.
 
 [00:33:44] Caller 4 (Scott):  
-And then, if it is a United States in coalition with an outside source is running experiments, why Phoenix? Why the same? Even crop circles don't happen the same area, and that's the only thing I don't, I can't figure out.
+And then, if it is a United States in coalition with an outside source is running experiments, why Phoenix? Why the same? Even crop circles don't happen in the same area, and that's the only thing I can't figure out.
 
 [00:34:00] Art Bell:  
 I can't either, but I can tell you this much. Quite obviously, what have you seen the video yet?

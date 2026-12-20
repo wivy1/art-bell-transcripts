@@ -434,7 +434,7 @@ Oh, I certainly do.
 All right, all right, all right, all right. At what pump price would your life not be sustainable at current levels?
 
 [00:47:30] Caller 6 (Brian):  
-I have never owned an automobile, so at this time, I it doesn't concern me. I don't, or maybe I don't know in which ways it concerns me. But I don't actually own a vehicle, so I don't worry about that.
+I have never owned an automobile, so at this time, it doesn't concern me. Or maybe I don't know in which ways it concerns me. But I don't actually own a vehicle, so I don't worry about that.
 
 [00:47:43] Art Bell:  
 Wow.

@@ -776,7 +776,7 @@ And the first thing I saw was one light, and then I felt like I saw maybe three,
 Right.
 
 [00:54:15] Monica Watson:  
-And I knew it was unusual because it was it's not that's not a flight pattern. You would never see a plane an airplane coming over Camelback Mountain heading south like that.
+And I knew it was unusual because that's not a flight pattern. You would never see a plane an airplane coming over Camelback Mountain heading south like that.
 
 [00:54:25] Art Bell:  
 Right.
