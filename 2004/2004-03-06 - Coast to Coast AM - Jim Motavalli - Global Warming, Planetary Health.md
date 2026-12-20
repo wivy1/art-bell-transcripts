@@ -1550,7 +1550,7 @@ Yep. So do I. It's a great life we have, and is it sustainable?
 That's the big question. I mean, grilling on your barbecue in the summer is using charcoal briquettes that produces global warming gas. So in some ways, it isn't.
 
 [02:08:16] Art Bell:  
-Isn't sustainable. So, when do you think the American dream, as we know it, is no longer in practice sustainable? Meaning, the changes will be all around us. You think twenty years?
+It isn't sustainable. So, when do you think the American dream, as we know it, is no longer in practice sustainable? Meaning, the changes will be all around us. You think twenty years?
 
 [02:08:28] Jim Motavalli:  
 Well, I like to I like to stay optimistic, Art, and see that we're going to evolve. We are going to evolve as a species, and we're going to develop sustainability. We're going to be able to figure out ways of preserving some semblance of the American lifestyle without harming the atmosphere, without generating carbon dioxide. I think if you look at the great sweep of human history, you'll end up seeing that the age of oil will be a very short time.

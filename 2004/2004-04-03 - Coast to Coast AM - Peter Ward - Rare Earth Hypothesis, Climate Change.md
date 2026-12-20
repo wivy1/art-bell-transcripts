@@ -56,7 +56,7 @@ Yes. And I'm in Hinesville, Georgia, right off Fort Stewart.
 Okay.
 
 [00:24:00] Caller 1 (Billy Jean):  
-And I was calling about fallen angels, and I don't really know what they are, but I had dreams, and they were recurring, and they were in 1999 for about a month and a half. And I'm married, and I was at that time, and I had these dreams. And in the first one, I'll tell you about the first one. And I this man, and it's the same man each time.
+And I was calling about fallen angels, and I don't really know what they are, but I had dreams, and they were recurring, and they were in 1999 for about a month, a month and a half. And I'm married, and I was at that time, and I had these dreams. And in the first one, I'll tell you about the first one. And I this man, and it's the same man each time.
 
 [00:24:29] Art Bell:  
 Is there a sexual content to it?

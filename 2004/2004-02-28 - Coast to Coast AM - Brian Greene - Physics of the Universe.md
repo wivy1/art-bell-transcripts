@@ -318,7 +318,7 @@ And he was talking to you on the cell phone, and he lost contact with you. Did y
 Absolutely not.
 
 [00:36:38] Caller 7:  
-You remember the show?
+Do you remember the show?
 
 [00:36:39] Art Bell:  
 Well, how could I forget it? Of course, I remember.

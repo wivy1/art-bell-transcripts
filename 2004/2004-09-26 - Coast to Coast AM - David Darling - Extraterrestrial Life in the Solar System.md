@@ -469,7 +469,7 @@ Hi. This is Wanda from North Carolina.
 Hi, Wanda.
 
 [00:33:20] Caller 7 (Wanda):  
-And about several weekends ago, right at the end of the show, I called and I was telling you about the Tesla box that I had.
+And about several weekends ago, right at the end of the show, I was called and I was telling you about the Tesla box that I had.
 
 [00:33:30] Art Bell:  
 Oh, that's right. Yes.
@@ -1081,7 +1081,7 @@ That's right. So you got to wait till the Earth kind of moved it back into posit
 Well, I wonder if they found it yet again, Doctor. Whether then would that be a time to begin jumping up and down?
 
 [01:03:33] David Darling:  
-Then they start to you know yeah then they start to get a little bit excited. I think one more time on that one, that would really be good.
+Then they start to you know yeah then they start to get a little bit excited, I think. I think one more time on that one, that would really be good.
 
 [01:03:41] Art Bell:  
 You know anything of the nature of the signal that had been received at all. Why it was? I mean, was there something about the signal that was particularly interesting?
