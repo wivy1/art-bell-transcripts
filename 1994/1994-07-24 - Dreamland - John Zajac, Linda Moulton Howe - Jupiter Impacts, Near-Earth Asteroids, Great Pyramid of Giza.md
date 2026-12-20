@@ -214,7 +214,7 @@ Actually, the evidence is overwhelming that that's exactly what took place. I wa
 
 It actually came about that a very leading scientist - Nobel laureate, actually, from University of Berkeley - Alvarez, has a son. And Alvarez is in many areas of physics, very diverse by himself, now, now passed away. But he was having Thanksgiving dinner with his son, who was an anthropologist. They sat there, his son was saying that in, in different parts of the world, particularly in Italy, that he could find some very high levels of, of deposits of iridium and other such materials, and that that happened about the time of the extinction of the dinosaurs.
 
-And his father says, "Wow! But do you understand that that's not popular on Earth?" He says, "Yeah, I know it's kind of rare, but what can I say? It's a half-inch-thick layer in, in, in Italy."
+And his father says, "Wow! But do you understand that that's not popular on Earth?" He says, "Yeah, I know it's kind of rare, but what can I say? It's a half-inch-thick layer in Italy."
 
 [00:17:46] Art Bell:  
 Right.

@@ -470,7 +470,7 @@ Yes, there are, and that's that's a very, very superficial comparison because th
 You apparently feel that physics in the modern world is facing a some kind of crisis today. Is that correct?
 
 [01:28:27] Bernard Haisch:  
-Well, it is, in fact. Now I'm looking at this from a slightly a neighborly perspective, not a direct one, because I'm not a physicist. I'm an astrophysicist or astronomer, either one, and they're they're very similar, but they're not the same. They're different communities, different journals, different meetings. But the problem with physics today is that so much of physics has gotten tied up with string theory. There are literally thousands of physicists working on string theory and publishing thousands, if not tens of thousands, of papers a year on string theory. And the problem is, the string theory has absolutely no experimental verification, and not even not even any suggested test that could demonstrate whether it's right or wrong.
+Well, it is, in fact. Now I'm looking at this from a slightly a neighborly perspective, not a direct one, because I'm not a physicist. I'm an astrophysicist or astronomer, either one, and they're they're very similar, but they're not the same. They're different communities, different journals, different meetings. But the problem with physics today is that so much of physics has gotten tied up with string theory. There are literally thousands of physicists working on string theory and publishing thousands, if not tens of thousands, of papers a year on string theory. And the problem is that string theory has absolutely no experimental verification, not even any suggested test that could demonstrate whether it's right or wrong.
 
 [01:29:05] Art Bell:  
 Well, no, wait a minute. There is there is what's going on at CERN, and they have hopes.
@@ -605,7 +605,7 @@ Well, I think that ultimately a kind of morality that a society needs can't real
 Are you beginning to achieve this with the book? Are you getting any feedback that indicates to you you're making some progress?
 
 [01:51:02] Bernard Haisch:  
-Well, it's a little hard to say. The book hasn't been out all that long, and it hasn't gotten the huge amount of promotion. So the book is, you know, it's there, but it's not one of the bestsellers yet. I'm hoping it is because I wrote it not not because I want to make a ton of money on it, but because I think the ideas I'm presenting offer a new perspective for a world that's in deep, deep trouble. And it kind of goes hand in hand actually with what I'm doing professionally as a working on a project called the Digital Universe that we haven't discussed yet, but maybe we can for a few minutes.
+Well, it's a little hard to say. The book hasn't been out all that long, and it hasn't gotten a huge amount of promotion. So the book is, you know, it's there, but it's not one of the bestsellers yet. I'm hoping it is because I wrote it not because I want to make a ton of money on it, but because I think the ideas I'm presenting offer a new perspective for a world that's in deep, deep trouble. And it kind of goes hand in hand actually with what I'm doing professionally as a working on a project called the Digital Universe that we haven't discussed yet, but maybe we can for a few minutes.
 
 [01:51:31] Art Bell:  
 Proceed.

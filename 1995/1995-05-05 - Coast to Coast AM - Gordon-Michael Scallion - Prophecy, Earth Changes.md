@@ -561,7 +561,7 @@ Has that, with regard to the Earth changes that you've seen, how's the batting a
 [00:50:06] Gordon-Michael Scallion:  
 It's changed significantly since actually since '91 when all this all this changed. Part of it is, I think, because I'm totally focused in one area now. Because when other things, the personal healing stopped and focused into the earth, I obviously became more aware.
 
-But I I noticed a big shift in the year 1987 because even in the '80s I would see visions of the earth, but they were scattered visions. They would come now and then, and and I would in 1982 I actually saw what the United States would look like at the turn of the century, and I sketched out and actually made a map in 1982, and and it was so far fetched that even I didn't believe it, and the reaction to people who I shared it with was so negative that I just withdrew it, and I said I said well this this is no place to spend my energy.
+But I I noticed a big shift in the year 1987 because even in the '80s I was seeing visions of the earth, but they were scattered visions. They would come now and then, and and I would in 1982 I actually saw what the United States would look like at the turn of the century, and I sketched out and actually made a map in 1982, and and it was so far fetched that even I didn't believe it, and the reaction to people who I shared it with was so negative that I just withdrew it, and I said I said well this this is no place to spend my energy.
 
 [00:51:00] Art Bell:  
 Is that the map you now call the Earth Changes map?
@@ -1560,7 +1560,7 @@ Yeah, we'll see many of the similar things. The thing, of course, is difference 
 
 I see a a buckling in the middle of the country. Anytime we see activity in the Indian Ocean region, we can expect that we'll see activity, significant activity in Indian Ocean. We'll see significant activity in the in the the middle to the western part of the United States. There's a cycle there that I've seen in my vision, and we will see we'll actually see some water supplies totally just disappear.
 
-I've seen in that vision they just dry away, and I've actually seen land masses in some areas being shifted up where elevations will shift several hundreds of feet in some areas, some hills will actually come down, others will come up. So this is a this is a major land bulge or displacement. It rises. It's like boiling water when you see a bubble come up. It rises above the ground and then it just collapses back down on itself.
+I've seen in that vision they just dry away, and I've actually seen land masses in some areas being shifted up where elevations will shift several hundreds of feet in some areas, some hills will actually come down, others will come up. So this is a this is a major land bulge or displacement. It rises. It's like boiling water when you see a bubble come up. It rises up out of the ground and then it just collapses back down on itself.
 
 [02:28:51] Art Bell:  
 On the wild card line, you're on the air with Gordon-Michael Scallion. Hi.

@@ -93,7 +93,7 @@ The sort of junction we're at right now is trying to collect some better imagery
 [00:12:00] Linda Moulton Howe:  
 And the impact of artificial structures on Mars might, in fact, overwhelm the scientific community. Professor McDaniel pointed out in his analysis that in 1960, 33 years ago, the Brookings Institute was contracted by NASA to prepare a report called, quote: The Implications of a Discovery of Extraterrestrial Life, unquote.
 
-And in that report, it said most significantly that the greatest area of concern might be that of the impact upon scientists themselves. Quoting further, it has been speculated that of all groups, scientists and engineers might be the most devastated by the discovery of relatively superior creatures, that these professions are most clearly associated with the mastery of nature rather than with the understanding and expression of mankind.
+And in that report, it said most significantly that the greatest area of concern might be that of the impact upon scientists themselves. Quoting further, it has been speculated that of all groups, scientists and engineers might be the most devastated by the discovery of relatively superior creatures, since these professions are most clearly associated with the mastery of nature rather than with the understanding and expression of mankind.
 
 As a result of these possibilities, that major social upheaval and psychological devastation of many scientists might occur. The report spoke of the possibility that scientists and other decision makers might interfere with the release of extraterrestrial information, even to the extent of withholding it altogether.
 
@@ -275,7 +275,7 @@ Now the data that comes in from the spacecraft, the Viking photos, is evidence, 
 Let me ask this: If an individual were standing there, virtually in front of the face, is it probable that individual would be able to scientifically come to some determination, or would the scale of the object perhaps, in other words, what evidence could one gather on the ground?
 
 [00:30:15] Stanley McDaniel:  
-It's a question that's often asked. It's hard to say until you're there. If the face happened to be made of some kind of stones that were placed together to form a sculpture, then of course that will be perfectly evident.
+It's a question that's often asked. It's hard to say until you're there. If the face happened to be made of some kind of stones that were placed together to form a sculpture, then of course that would be perfectly evident.
 
 If it was carved, say, in one huge piece by some means unknown and then weathered over a million years, then you'd have to talk about probabilities. I think because even though it may be severely weathered, there may be such detail in it, and in fact we already see detail that's quite remarkable, that there would be no way to conclude other than that it is artificial.
 
@@ -489,7 +489,7 @@ Excellent. Excellent. All right. Well, we're still at NASA, I suppose, and I gue
 [00:55:03] Stanley McDaniel:  
 I don't know the details of that, but I can say that apparently it was to save money because private contractor would develop the experiment, construct the hardware, and place that hardware on the spacecraft.
 
-And of course, the information gathered from these experiments, all that will eventually be made available to the American public, the only problem is that when you're talking about photographing these controversial objects, where NASA has behaved in such a very questionable manner, it raises the specter that during the six-month period in which the public has no idea what's going on with these photos, that changes might be made in them, or that they'd be lost, or for that matter, we don't even know whether they would photograph the objects. So, in particular, the private contractor for the photographs is an especially problematic thing.
+And of course, the information gathered from these experiments, all that will eventually be made available to the American public, the only problem is that when you're talking about photographs of these controversial objects, where NASA has behaved in such a very questionable manner, it raises the specter that during the six-month period in which the public has no idea what's going on with these photos, that changes might be made in them, or that they'd be lost, or for that matter, we don't even know whether they would photograph the objects. So, in particular, the private contractor for the photographs is an especially problematic thing.
 
 Now, I have put in my report a set of recommendations. One of which is that in any future private contractor arrangement, the Martian object would be exempt from what they call the proprietary period. In other words, let the private contractor do what he wants with other images, but every image that comes in from that area where the face is located should be exempt from the proprietary six-month period.
 

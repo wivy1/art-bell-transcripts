@@ -367,7 +367,7 @@ Oh, we well know that.
 Yeah, and our understanding is that there was a special facility created in central Nevada in the mountains for, for the preservation of the bodies and, and a great deal of the debris recovered at, at Roswell.
 
 [00:29:57] Art Bell:  
-Gee, I feel honored. In, in the state with the bodies, huh? Is- would that be some- I'm always looking for some way, Kevin. Rather than reviewing what occurred all those years ago, fascinating as that is, to approach it today and try and prove it today. I mean, everybody wants to do that. That would be one way.
+Gee, I feel honored. In the same state with the bodies, huh? Is- would that be some- I'm always looking for some way, Kevin. Rather than reviewing what occurred all those years ago, fascinating as that is, to approach it today and try and prove it today. I mean, everybody wants to do that. That would be one way.
 
 [00:30:20] Kevin Randle:  
 That certainly would be one way. I think one of the other things we need to do is, and I think Don Schmitt and I have done a fairly good job. And to give credit where credit was due- is due. I think that Stanton Friedman, I think that Bill Moore have pretty well explored what happened at Roswell back in 1947.

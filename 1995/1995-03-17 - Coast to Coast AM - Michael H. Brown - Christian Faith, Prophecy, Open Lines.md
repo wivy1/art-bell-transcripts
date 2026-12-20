@@ -603,7 +603,7 @@ I don't. I don't know what is going on. You know, it's a classic case. Whether i
 Oh.
 
 [00:56:49] Michael H. Brown:  
-You know, and claimed to have picked picked up the hitchhiker who you know says Gabriel the the trumpet is approaching Gabriel's lip or Gabriel lifting the trumpet to his lip, or Christ is coming soon, or whatever, and then, as you know, disappears from the back seat of a car.
+You know, and claimed to have picked picked up the hitchhiker who you know says Gabriel the the trumpet is approaching Gabriel's lip or Gabriel is lifting a trumpet to his lip, or Christ is coming soon, or whatever, and then, as you know, disappears from the back seat of a car.
 
 [00:57:06] Art Bell:  
 Right.
@@ -1177,7 +1177,7 @@ Look, look at their success rate. I mean, I gladly compare the success rate of a
 Well said. West of the Rockies, you're on the air with Michael Brown. Hi. Hello. No, you're not. First-time caller line, you're on the air with Michael Brown. Good morning.
 
 [01:48:46] Caller 10:  
-Michael, I have spoken with Arthur before regarding the enthusiasm the public has, or around the world, for killing its children, its fetuses. Do you suspect that the enthusiasm for this practice might be and something that you've outlined already in the conversations that you've had earlier tonight?
+Michael, I have spoken with Arthur before regarding the enthusiasm the public has, or around the world, for killing its children, its fetuses. Do you suspect that the enthusiasm for this practice might lie in something that you've outlined already in the conversations that you've had earlier tonight?
 
 [01:49:07] Art Bell:  
 Yeah, it's a good question. What is it now? 1.5 or 6 million abortions a year, Michael? Any comment?

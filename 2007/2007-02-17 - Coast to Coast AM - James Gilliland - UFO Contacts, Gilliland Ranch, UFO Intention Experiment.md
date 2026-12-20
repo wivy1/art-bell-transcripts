@@ -447,7 +447,7 @@ James, I'm with you all the way, but buddy, I just don't see it happening, and I
 [00:51:58] James Gilliland:  
 Yeah, I think we're going to get a little push in that direction here because you know we've shot a few things up and they just come right back down to the ground, and you know we've had missile silos totally decommissioned and by the
 
-[00:52:10] Art Bell:  
+[00:52:10] James Gilliland:  
 That is true.
 
 [00:52:11] James Gilliland:  

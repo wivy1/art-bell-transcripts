@@ -620,7 +620,7 @@ Pretty straightforward, I think. If gravity is caused by radiation pressure from
 It must relate to density.
 
 [01:10:11] John Kierein:  
-Yeah, basically it relates to density. All I've done really is is is derive Newton's laws, and and and what this would say is that on a neutron star, the reason the gravity is greater there, even though there's the same amount of of total amount of matter, it's that the radius is smaller, and you're closer to the center. So the closer to the center of the of the mass you are, the the greater the force, the bigger sort of the bigger shadow it casts to you. It's an inverse R squared situation, and and that just follows from that kind of a result, basically. Okay. Does that make sense to you?
+Yeah, basically it relates to density. All I've done really is derive Newton's laws, and what this would say is that on a neutron star, the reason the gravity is greater there, even though there's the same amount of of total amount of matter, it's that the radius is smaller, and you're closer to the center. So the closer to the center of the of the mass you are, the the greater the force, the bigger sort of the bigger shadow it casts to you. It's an inverse R squared situation, and and that just follows from that kind of a result, basically. Okay. Does that make sense to you?
 
 [01:10:52] Caller 8 (Matt):  
 Ah, that well, that sounds a lot like what I learned in physics class. Yeah. As I understood from you, however, gravity was caused, according to your theory, from by radiation pressure from the outside rather than the amount of mass under your feet.

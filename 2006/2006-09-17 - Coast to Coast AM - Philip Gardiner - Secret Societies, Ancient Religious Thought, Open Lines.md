@@ -286,7 +286,7 @@ Art.
 Yes.
 
 [00:38:42] Caller 8:  
-Okay, I've been listening to you for decades and decades. No, no, no. I've been listening since '93, but as from yesterday night, somebody said they'd been saying something like that. But I wanted to come out about you. You were talking about making a trip to Vietnam. I know you were are thinking about it,
+Okay, I've been listening to you for decades and decades. No, no, no. I've been listening since '93, but as from yesterday night, somebody said they'd been saying something like that. But I wanted to comment about you talking about making a trip to Vietnam. I know you were thinking about it,
 
 [00:39:04] Art Bell:  
 Thinking hard about it. Yes,

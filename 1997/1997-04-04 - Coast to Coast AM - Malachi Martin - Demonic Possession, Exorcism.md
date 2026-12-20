@@ -197,7 +197,7 @@ Okay.
 I've been listening, fascinated, because I find what you advertise is absolutely interesting.
 
 [00:23:23] Art Bell:  
-Well, it is. I I I don't know that it would all apply, for example, to Father Malachi Martin's case, but not all. But interesting, nevertheless.
+Well, it is. I don't know that it would all apply, for example, to Father Malachi Martin's case, but not all. But interesting, nevertheless.
 
 [00:23:33] Malachi Martin:  
 It tells me how the other half lives, doesn't it?
@@ -287,7 +287,7 @@ Yes, I have. Did occur there. In fact, that exorcism was the landmark exorcism i
 Yes,
 
 [00:28:11] Malachi Martin:  
-Are over. These two Jesuit priests, unknown to their confreres, their brethren in the same house, had to pursue this this gruesome and awesome task of liberating a young man who was liberated completely, and they brethren, their colleagues, never knew anything about it. They just knew these two men were on special assignment. And the only sign the community had was at the very end, when it was all over. Jesuits at that time used to recite prayers at night, mainly the litany of the saints. And that night, when they finally staggered home for the night prayers and it was all over, inside in the chapel, the community chapel, where they were praying, there was a sudden, light, sudden vision of Michael the Archangel in triumph. Momentary, everybody saw it, and the the the the actual authors, the people who participated in that exodus said that their colleagues were all philosophers, men plunged in in philosophic thought and scientific research. Looked up and saw this magnificent spectacle and couldn't make out what it all meant because they had you know nothing about they had known nothing about what was going on.
+Are over. These two Jesuit priests, unknown to their confreres, their brethren in the same house, had to pursue this this gruesome and awesome task of liberating a young man who was liberated completely, and they brethren, their colleagues, never knew anything about it. They just knew these two men were on special assignment. And the only sign the community had was at the very end, when it was all over. Jesuits at that time used to recite prayers at night, mainly the litany of the saints. And that night, when they finally staggered home for the night prayers and it was all over, inside in the chapel, the community chapel, where they were praying, there was a sudden, light, sudden vision of Michael the Archangel in triumph. Momentary, everybody saw it, and the actual authors, the people who participated in that exodus said that their colleagues were all philosophers, men plunged in in philosophic thought and scientific research. Looked up and saw this magnificent spectacle and couldn't make out what it all meant because they had you know nothing about they had known nothing about what was going on.
 
 [00:29:34] Art Bell:  
 In you know the movie I saw the movie, of course, like everybody else did. Yes,
@@ -704,7 +704,7 @@ The essence is this: you are the possessing demon. I make you give me your name.
 And this confrontation went on for a year and a half.
 
 [01:01:20] Malachi Martin:  
-That's right. That's right, because the demon would disappear. We we we called him Mr. Flash because...
+That's right. That's right, because the demon would disappear. We called him Mr. Flash because...
 
 [01:01:26] Art Bell:  
 So in other words, you could only confront him when you could when he was apparent, when he was there.
@@ -1571,7 +1571,7 @@ I get all sorts of complaints and statements, but when it comes down to brass ta
 It makes me feel so powerless to hear that.
 
 [02:24:49] Malachi Martin:  
-Well, no, it shouldn't, Matt. I, I, I sympathize. I know. I empathize with you. But the point is this: that you know what's happening. Really, the quickening, and the quickening is the process. Is this that finally we're being driven to turn to Christ and say, " Save us! You are our God. You are our Savior. Show us what we do. Solve our problems. Solve our immigration problems. Solve our refugee problems. Solve our population problems. Solve our missile, nuclear missile problems. Solve our inherent hatred of each other. Solve our problems, because we will commit. we will commit global suicide if you don't come and save us. And the quickening I've brought is that men are finally going to rush around looking for solutions and finally raise their hands and say, " Come, save us! Be our savior once again."
+Well, no, it shouldn't, Matt. I sympathize. I know. I empathize with you. But the point is this: that you know what's happening. Really, the quickening, and the quickening is the process. Is this that finally we're being driven to turn to Christ and say, " Save us! You are our God. You are our Savior. Show us what we do. Solve our problems. Solve our immigration problems. Solve our refugee problems. Solve our population problems. Solve our missile, nuclear missile problems. Solve our inherent hatred of each other. Solve our problems, because we will commit. we will commit global suicide if you don't come and save us. And the quickening I've brought is that men are finally going to rush around looking for solutions and finally raise their hands and say, " Come, save us! Be our savior once again."
 
 [02:25:46] Art Bell:  
 Well, I think, yeah, it's the quickening, and I think that it's not the end of the world, Father. But I think there's going to be a change. There's going to be a big event. I don't know when. I don't know what. And I, I don't know from where. I wish I could say I did. I just know it's coming.

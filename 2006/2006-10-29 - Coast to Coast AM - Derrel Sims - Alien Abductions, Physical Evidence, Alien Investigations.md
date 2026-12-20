@@ -484,7 +484,7 @@ My response to everyone that writes me on the UFO phenomena, in a case in point,
 You've been at this 38 years, including this latest Pennsylvania case. What is the best physical evidence that you've found, collected, or even seen?
 
 [01:22:39] Derrel Sims:  
-The best physical evidence that I've enjoyed, and is some of the physical evidence we find on the abductees, or in this case, in the Pennsylvania case, we actually found in their home. Oh. They actually had a print of a large hand, which I put on. It's on your website, as a matter of fact, and under my presentation there tonight, it shows a whole series of handprints on the wall there, and we actually removed the sheetrock because it had a soot material, oily material to the huge handprint. I have very large hands, and those fingers are about nearly four inches longer than mine.
+The best physical evidence that I've enjoyed, and is some of the physical evidence we find on the abductees, or in this case, in the Pennsylvania case, we actually found in their home. Oh. They actually had a print of a large hand, which I put on. It's on your website, as a matter of fact, and under my presentation there tonight, it shows a whole series of handprints on the wall there, and we actually removed the sheetrock because it had a suet material, oily-like material to the huge handprint. Now, I have very large hands, and those fingers are about nearly four inches longer than mine.
 
 [01:23:27] Art Bell:  
 Yeah, I'm looking at it right now. You say four inches larger than yours.

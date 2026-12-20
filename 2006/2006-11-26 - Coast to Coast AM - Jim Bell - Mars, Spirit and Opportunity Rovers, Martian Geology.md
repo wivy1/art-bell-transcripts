@@ -638,7 +638,7 @@ Okay, fascinating. I've just always wondered about that.
 Well, at least that's the theory, you know, and it is a hypothesis, and it's consistent with the data that we have. But you know, someone's going to come along and change it. That's the beauty of science. We'll figure out more as we go along.
 
 [01:14:10] Art Bell:  
-The how much do the temperatures vary on Mars with the seasons.
+How much do the temperatures vary on Mars with the seasons?
 
 [01:14:16] Jim Bell:  
 Well, it depends on where you are, just like on the Earth. If you're near the equator, in the so-called tropics of Mars, which we certainly wouldn't think of as tropical, but nonetheless, you call it the tropics if it's near the equator. The temperatures get up to just you know just above freezing and down to, like I said, minus 120, minus 140 degrees Fahrenheit. If you go up towards the poles, where you actually have ice on the surface, dry ice, CO2 ice, and water ice, H2O ice, the maximum daytime temperatures might only be zero degrees Fahrenheit, minus 10 degrees Fahrenheit, and the lower temperature can get even lower than minus 140. So it's similar to the Earth in that it depends on how far away from the equator you are, and those are the temperature extremes.

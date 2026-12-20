@@ -807,7 +807,7 @@ But it would have to be something recent, Richard, because they've been doing th
 Absolutely, that's where the major clue comes in. So, you know, David and I and a couple other people that we're working with on this started comparing notes, and I said, "You know, it's got to be what I've been saying all along, possibly a change in the physics." So I started doing bee research. I started looking up, you know, websites and looking at people who've been, you know, working with bees all their lives, who've done exquisite literature searches, who have massive databases on their sites going back literally hundreds of years to where bees were domesticated. I mean, you know, the domestic honeybee is not native; it comes from Europe. It was brought over in the 1600s, and it was first domesticated in Europe. And actually, it was domesticated originally in Egypt. You know, we have data going back that far, and the practices have not really changed very much up until the last couple hundred years.
 
 [01:03:45] Art Bell:  
-Couple of hundred years.
+A couple hundred years.
 
 [01:03:46] Richard C. Hoagland:  
 A couple hundred years out of thousands of years that man has lived with bees.
