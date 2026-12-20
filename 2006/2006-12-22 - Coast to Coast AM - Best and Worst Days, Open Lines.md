@@ -1005,7 +1005,7 @@ Of course, you know you're the second person to say that you heard a voice telli
 Yeah, it was very strange, and I've been pretty intuitive since then. Since then
 
 [01:58:51] Art Bell:  
-Is I'm told that these kinds of experience experiences can make you intuitive. Perhaps instead of making you intuitive, they just make you wise up and you start listening to yourself. Do you think that might be true?
+I'm told that these kinds of experiences can make you intuitive. Perhaps instead of making you intuitive, they just make you wise up and you start listening to yourself. Do you think that might be true?
 
 [01:59:04] Caller 21:  
 That yeah, might be true. I'm I've had out of body experiences when I was younger, and clear through to when I was a teenager, and you know, and then I stopped listening as an adult, and then I become more aware and start listening, like you said, when you know something bad or you feel something bad's going to happen, you just follow that voice, that inner voice, and go with it.

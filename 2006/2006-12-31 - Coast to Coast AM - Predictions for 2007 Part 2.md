@@ -987,7 +987,7 @@ Okay, so he's already in office now, right?
 He certainly is.
 
 [01:08:34] Art Bell:  
-So you're telling me a high, highly placed Canadian government official is an alien?
+So you're telling me a highly placed Canadian government official is an alien?
 
 [01:08:41] Caller 23 (Al):  
 Absolutely, he's a Gray, Manley a Gray.

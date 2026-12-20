@@ -383,7 +383,7 @@ Well, it would depend as well. First of all, let's take a look at some of the ev
 Okay.
 
 [00:42:54] Glenn Steckling:  
-And over a period of time, forty members with a with their telescopes were looking at various geometrically shaped light patterns, confirmed sightings, fifty mile long opaque objects, great wide domes, long bridge like structures, and in 1958, the Russian scientists saw as well huge oval glow glowing objects that were unexplained. And this is just one of tens of thousands of reports. I have another document here in front of me that came from NASA. In fact, it's a chronological listings of lunar events. This was put out in 1966 at Goddard Space Flight Center.
+And over a period of time, forty members with a with their telescopes were looking at various geometrically shaped light patterns, confirmed sightings, fifty mile long opaque objects, great wide domes, long bridge like structures, and in 1958, the Russian scientists saw as well huge oval glowing objects that were unexplained. And this is just one of tens of thousands of reports. I have another document here in front of me that came from NASA. In fact, it's a chronological listings of lunar events. This was put out in 1966 at Goddard Space Flight Center.
 
 [00:43:38] Art Bell:  
 Yes.

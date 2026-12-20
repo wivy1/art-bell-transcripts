@@ -1310,7 +1310,7 @@ Well, yes, and other things as well, Art. If I may,
 You may for a bit.
 
 [01:48:08] Caller 2 (Jerry):  
-I, the different terms, I project and different things. I have very good physical experiences with ETs and others, and but most of my and more more recent experiences are by projecting other dimensions, however you want to term it, or by locating or whatever. About three years ago, I was speaking with a Nordic that's aboard the New Jerusalem, and he's a very high highly evolved person, and I mentioned Torellian, and he was very surprised. Jerry, you know Torellian, and just adding to some of the things that Scott is talking about, I know to be true. I can't prove it, but I know it. And I've also I know five lifetimes ago I was a Pashat.
+I, the different terms, I project and different things. I have very good physical experiences with ETs and others, and but most of my and more more recent experiences are by projecting other dimensions, however you want to term it, or by locating or whatever. About three years ago, I was speaking with a Nordic that's aboard the New Jerusalem, and he's a very highly evolved person, and I mentioned Torellian, and he was very surprised. Jerry, you know Torellian, and just adding to some of the things that Scott is talking about, I know to be true. I can't prove it, but I know it. And I've also I know five lifetimes ago I was a Pashat.
 
 [01:49:00] Art Bell:  
 Now, how do you know this? Because supposedly all of this memory of what whatever we were has been wiped.

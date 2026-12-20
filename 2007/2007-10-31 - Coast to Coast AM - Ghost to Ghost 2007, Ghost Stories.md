@@ -760,7 +760,7 @@ This is Wayne from Pennsylvania, and my dad he had sixteen brothers and five sis
 I remember those toys, yes.
 
 [01:04:07] Caller 15 (Wayne):  
-And so I went down and play played outside a little bit. I was like eight, seven, eight years old, and I decided to go up and get it. And then the door was locked. There was no lock on the door. It was like you know I couldn't push it open. So I looked under the door, and I can see these feet look like dog feet, and I pushed and pushed, and all of a sudden it opened. I seen it going out the window. Then my toy was gone.
+And so I went down and played outside a little bit. I was like eight, seven, eight years old, and I decided to go up and get it. And then the door was locked. There was no lock on the door. It was like you know I couldn't push it open. So I looked under the door, and I can see these feet look like dog feet, and I pushed and pushed, and all of a sudden it opened. I seen it going out the window. Then my toy was gone.
 
 [01:04:36] Art Bell:  
 So something like a dog had taken your toy, not let you in the room.

@@ -983,7 +983,7 @@ How far is that from Rome, Georgia?
 Probably about 30 miles or less.
 
 [02:36:30] Tobias McGriff:  
-Yeah, yeah, I'm familiar with what you're talking about. Yeah, not specific specifically where you're talking about, but in Rome, Georgia, which is really close to you. There were some sightings in Northwest as well. It was primarily in Southern Georgia. I don't know about the. You talked about the jacks. I'm not sure about that. But as far as the changing multicolored object, there were some sightings in '73 through '75 up around Rome, Georgia, which is about 30 miles from where you're talking about, as you said.
+Yeah, yeah, I'm familiar with what you're talking about. Yeah, not specifically where you're talking about, but in Rome, Georgia, which is really close to you. There were some sightings in Northwest as well. It was primarily in Southern Georgia. I don't know about the. You talked about the jacks. I'm not sure about that. But as far as the changing multicolored object, there were some sightings in '73 through '75 up around Rome, Georgia, which is about 30 miles from where you're talking about, as you said.
 
 [02:37:00] Art Bell:  
 All right, to South Dakota and Sean. Sean, you're on the air. Sean, going once, going twice. You lost your opportunity, Sean. Let's move on. Let's move on to Nevada, Jerry in Nevada. You're on the air.
