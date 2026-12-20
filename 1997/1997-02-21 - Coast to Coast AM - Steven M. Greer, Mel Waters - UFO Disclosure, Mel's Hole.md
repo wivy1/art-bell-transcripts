@@ -1006,30 +1006,6 @@ All right, you really have to see it.
 [01:22:38] Art Bell:  
 All right, thank you. Yes, you're right. I really have to see it. Look, we're going to Alaska. It's filling fast. If you want to come to Alaska with us, and we're going on the definitive real Alaskan cruise, really going into the interior of Alaska. You want to see the real Alaska? You come along on this one, folks.
 
-[01:23:37] Caller 13:  
-But if the guy has credentials and he did work for NSA and this and that, it warrants further study.
-
-[01:23:43] Art Bell:  
-Well, he did work for the government remote viewing program. He did.
-
-[01:23:47] Caller 13:  
-No, I understand, but I'm not saying I, as a citizen, you know, I listen to you. I don't know what if that's true or not, but I believe it to be true. You know what I'm saying? I don't doubt it. But-
-
-[01:23:58] Art Bell:  
-So obviously, I mean, they're not going to send any sort of enforcement folks over there, based on what you said, right?
-
-[01:24:04] Caller 13:  
-No, but I was going to contact the people at Shea itself.
-
-[01:24:08] Art Bell:  
-Well, look, why not just do as I said and go to Curtis and he and his gang of green hats or whatever they are will go over there and-
-
-[01:24:15] Caller 13:  
-Well, I think he would have a more hostile view than the detective that answers the phone. But anyhow, it's nice to speak with you. I work in midnights and you really make my night go by. So I thank you much for taking the call. And I'm shocked that I'm speaking to you. Really, it's a pleasure.
-
-[01:24:33] Art Bell:  
-Well, I'm glad you called. Thank you, New York City, WABC. I've got those jingles, you know. That was sort of a lifelong dream of mine to get WABC's old jingle package. I grew up with that. I grew up with that. Cousin Brucie, WABC, boy, I grew up with that. And no matter where I moved around the northeast part of the country, the WABC was always there, always there because they've got a signal that's everywhere in the northeast and beyond. All right, this is Coast to Coast AM doing not much of anything, and we'll be right back to do some more of it.
-
 [01:26:44] Art Bell:  
 How long does it take for a piece of a lip to grow back? People writing me saying, "Put acetone on it. Put acetone on." It's an open wound. Putting acetone on it now. Besides, what was there is gone, along with part of my lip, I told you it's in the ashtray, sitting right there, looking as that lady said, quite gross. When it rains, it pours.
 
