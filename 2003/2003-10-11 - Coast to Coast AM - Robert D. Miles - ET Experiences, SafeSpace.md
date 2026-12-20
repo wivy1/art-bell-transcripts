@@ -1068,7 +1068,7 @@ Yeah.
 No, little pouch with an in-flight high. You're on a gray 54 saucer. Please note the exit location. No, no, no, it wasn't. And still, you're calm. So you look, looking back on this, Robert, you had to be, in some way, artificially calm. There's no way that any normal person could go through this experience without dread, some dread.
 
 [01:18:37] Robert D. Miles:  
-Well, the only thing I could say is that if you experienced that energy, that would be the only kind of.
+Well, the only thing I can say is that if you experienced that energy, that would be the only kind of.
 
 [01:18:47] Art Bell:  
 So you think the energy then is part of what put you in the mental state that allowed this to go down without you totally having a heart arrest.

@@ -563,7 +563,7 @@ Yeah.
 Yeah. Did to you? Why would the FBI be on his side coming after you?
 
 [00:37:47] Caller 8:  
-Oh, because the letter I wrote, I sent it out to all his colleagues. It was quite imprudent of me to do it, but
+Oh, because the letter I wrote, I sent it out to all his colleagues. It was probably imprudent of me to do it, but
 
 [00:37:53] Art Bell:  
 I see.

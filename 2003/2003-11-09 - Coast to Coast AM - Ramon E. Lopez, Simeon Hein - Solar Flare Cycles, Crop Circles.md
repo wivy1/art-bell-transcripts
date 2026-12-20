@@ -618,7 +618,7 @@ And that's scary for people. Yeah. If you're an academic in a university, it's g
 But, Doctor, it is measurable, real proof that the energy we're talking about exists. So I can understand treading carefully into this field from a career point of view, but once you actually have results, results you can slam down on somebody's desk and say, "Here it is." Then why would you want to be quiet about it?
 
 [00:53:30] Simeon Hein:  
-I wouldn't want to be quiet about it. In fact, I'm very loud about it, like you and many other people on the show. It's just the reality of the situation is, if you look at the history of science, and anyone who's taken a history of science class will know that science is not always rational. And even with good data, people will turn their mind and not look at the results. Now, now look at what Scientific American said about manned flight with the Wright brothers back, you know, 80 years ago.
+I wouldn't want to be quiet about it. In fact, I'm very loud about it, like you and many other people on the show. It's just the reality of the situation is, if you look at the history of science, and anyone who's taken a history of science class will know that science is not always rational. And even with good data, people will turn their minds and not look at the results. Now, now look at what Scientific American said about manned flight with the Wright brothers back, you know, 80 years ago.
 
 [00:53:57] Art Bell:  
 Yes, yes.
@@ -1653,7 +1653,7 @@ Very good. During the break, I called Michael Glickman in England and told him w
 And Michael Glickman thinks the concept of the big ones, the complex ones, being human-made, he thinks that's rubbish.
 
 [02:13:37] Caller 1:  
-You can get him and you could have a two-way debate. I think I can probably give the gentleman a run for his money, but Michael could do a wonderful job of.
+You could get him and you could have a two-way debate. I think I can probably give the gentleman a run for his money, but Michael could do a wonderful job of.
 
 [02:13:45] Art Bell:  
 Yeah, are you sure? Are you sure Michael's awake?

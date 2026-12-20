@@ -260,7 +260,7 @@ An angel came to you, wrapped her wings around you, and said you were going to l
 You know, I question that myself. You know, because we just lost a 14 year old daughter. She was hit by Amtrak, and I question that, you know. But this is very true, and like I said, I was six years old, and it was on Christmas morning, and it was very real.
 
 [00:27:10] Art Bell:  
-Oh, believe me, I understand. Thank you very much. I just that's the only problem I have with all of that, and of course the answer is always well, there are things that it is not for you to understand, and you have to be satisfied with that answer. Still, it begs a question, doesn't it? East of the Rockies, you're on the air. Good morning.
+Oh, believe me, I understand. Thank you very much. I just that's the only problem I have with all of that, and of course the answer is always well, there are things that it is not for you to understand, and you have to be satisfied with that answer. Still, it begs the question, doesn't it? East of the Rockies, you're on the air. Good morning.
 
 [00:27:29] Caller 5:  
 Hello, Art?
