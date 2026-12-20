@@ -164,7 +164,7 @@ Well, I could give it a shot. I could give it a shot, but I'm not hopeful, but I
 You might.
 
 [00:30:58] Edward A. Dames:  
-I do have a member of my team has a very high IQ.
+I do have a member of my team who has a very high IQ.
 
 [00:31:02] Art Bell:  
 Well, I was about to ask if you were a scientist who studied the sun and you were a remote viewer, would that give you a better chance of understanding the dynamics when they came to you?
@@ -1652,7 +1652,7 @@ Yes,
 Yes, sir.
 
 [02:23:23] Caller 4 (Jason):  
-Hey, I was wondering if you're you were talking earlier about like the universe is static. Now, have you ever considered that the universe might be a holograph? Because, like you know, like you look at a hologram and it captures a three dimensional image on a two dimensional surface, and that image is static. Yet our consciousness perceives that image as three dimensional or motion. Now, what I'm thinking is that I've also come up with this theory earlier about that our consciousness moves through these parallel universes at a certain speed, but that the speed is sort of like you know extraction of the past events are based on future events which flow through our consciousness and that since we occupy space, I hope I'm not sounding too crazy.
+Hey, I was wondering if you're you were talking earlier about like the universe is static. Now, have you ever considered that the universe might be a holograph? Because, like you know, like you look at a hologram and it captures a three dimensional image on a two dimensional surface, and that image is static, but yet our consciousness perceives that image as three dimensional or motion. Now, what I'm thinking is that I've also come up with this theory earlier about that our consciousness moves through these parallel universes at a certain speed, but that the speed is sort of like you know extraction of the past events are based on future events which flow through our consciousness and that since we occupy space, I hope I'm not sounding too crazy.
 
 [02:24:28] Art Bell:  
 I'm not quite getting all this.

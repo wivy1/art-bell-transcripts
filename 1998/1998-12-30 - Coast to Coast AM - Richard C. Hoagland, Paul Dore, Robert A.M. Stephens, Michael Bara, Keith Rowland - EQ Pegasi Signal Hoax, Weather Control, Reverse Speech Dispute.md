@@ -254,7 +254,7 @@ Yes,
 Is that not correct?
 
 [00:14:39] Paul Dore:  
-That's correct.
+No, that's correct.
 
 [00:14:40] Art Bell:  
 That name was not Richard C. Hoagland, was it?

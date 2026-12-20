@@ -992,7 +992,7 @@ Not often, but I've had some universities at one point. I also had private testi
 I would imagine so. Yes.
 
 [00:51:31] James Van Praagh:  
-Sure, because it's a hard thing to believe, not until you've had the experience. And the thing is, Art. Also, I was a skeptic until I started seeing things and hearing things in my early twenties. So, I mean, I was very skeptical this whole thing until it got to the point where I could not, no longer, walk away from it. I had to pay attention to it.
+Sure, because it's a hard thing to believe, not until you've had the experience. And the thing is, Art. Also, I was a skeptic until I started seeing things and hearing things in my early twenties. So, I mean, I was very skeptical of this whole thing until it got to the point where I could not, no longer, walk away from it. I had to pay attention to it.
 
 [00:51:48] Art Bell:  
 Do you remember what embarked you originally on this journey?

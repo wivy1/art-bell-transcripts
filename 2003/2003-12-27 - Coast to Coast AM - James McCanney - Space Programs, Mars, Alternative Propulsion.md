@@ -1352,7 +1352,7 @@ Yeah, and here's what happened. My read on it: 1969, we're about ready to go to 
 I do recall the experiments, the Earth-bound experiments, and they had horrible problem controlling it. But of course, the moon would have what one sixth the gravity of Earth, so I guess they presumed it would be a different control trip, right?
 
 [01:46:22] James McCanney:  
-Well, and you're coming down in unknown terrain. It's not like I mean, just a rock or something, but be that as it may. Read on it was when they got to that point, the word came down. They said, you know, we're in the middle of the Cold War. Was the Kennedy directive to land on the moon before the end of the century? Nixon was in, was the president, and the directive came down. Said we're going to fake this one, but we're going to go on the next one. The next one came, and they weren't ready. And ultimately, they canceled the last three, I believe, missions.
+Well, and you're coming down in unknown terrain. It's not like I mean, just a rock or something, but be that as it may, my read on it was when they got to that point, the word came down. They said, you know, we're in the middle of the Cold War. Was the Kennedy directive to land on the moon before the end of the century? Nixon was in, was the president, and the directive came down. Said we're going to fake this one, but we're going to go on the next one. The next one came, and they weren't ready. And ultimately, they canceled the last three, I believe, missions.
 
 [01:47:00] Art Bell:  
 And so, from your point of view, then it's true we never went to the moon, not in those years, anyway, right?
@@ -1547,7 +1547,7 @@ So the Chinese then will de facto actually claim the moon simply by occupying it
 That's about it.
 
 [02:02:31] Art Bell:  
-And to do this, of course, they're going to have technology that we now don't know about publicly, correct?
+And to do this, of course, they're going to have to have technology that we now don't know about publicly, correct?
 
 [02:02:40] James McCanney:  
 Correct, but very simple technology. The thing that the Russians learned very early, and are still making great use of, is very simple things. When NASA needed some kind of a pen to write in space, they spent a tremendous amount of money, and now they have a ballpoint pen that'll work in outer space. The Russians use a pencil. When we develop a valve, we have triple redundancy. Can be controlled from Houston, from the ground, and all is electronics and computer controlled. And the astronaut types in a command on a keyboard, and the valve opens. The Russians walk up to a valve and turn it.

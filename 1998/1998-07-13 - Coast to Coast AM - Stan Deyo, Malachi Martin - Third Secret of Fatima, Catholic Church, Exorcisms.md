@@ -477,7 +477,7 @@ The following is a transcription of what is possibly the third secret of Fatima,
 A great plague will befall mankind. Nowhere in the world will there be order. Satan will rule the highest places, determining the way of things. He will succeed in seducing the spirits of the great scientists to invent arms with which it will be possible to destroy a large part of humanity in a few minutes. Satan will have his power. The powerful who command the people and who will incite them to produce enormous quantities of arms. God will punish man more thoroughly than with the flood. There will come the time of all times and the end of all ends. The great and powerful will perish together with the small and weak. Even for the church, it will be the time of its greatest trial. Cardinals will oppose cardinals. Bishops will oppose bishops. Satan will walk among them, and in Rome there will be changes. The church will be darkened, and the world will be shaking with terror. One great war will erupt in the second half of the twentieth century. Fire and smoke will fall from the sky. The waters of the oceans will change into steam, and the steam will rise and overflow everything. The waters of the ocean will become mist. Millions and millions of people will die, from hour to hour. Whoever remains alive will envy the dead. Everywhere one turns, one's glance, there will be there is going to be anguish and misery, ruins in every country. The time draws nearer; the abyss widens without hope. The good to perish with the bad, the great with the small, the princes of the church with the faithful, the rulers with their people. There will be death everywhere because of the errors committed by nonbelievers and crazy followers of Satan, which will then and only then take control over the world. At the last, those who survive will, at every chance, newly proclaim God and His glory, and they will serve Him as when the world was not so perverted. That's it, Father Martin.
 
 [01:07:36] Malachi Martin:  
-Yes,
+Yes, Art.
 
 [01:07:37] Art Bell:  
 Any comments on that?
@@ -2007,7 +2007,7 @@ Yeah.
 Bonnie, thank you.
 
 [02:41:21] Caller 17 (Bonnie):  
-Thank you.
+Thank you, Art.
 
 [02:41:22] Art Bell:  
 Bye bye. Take care. Father, is there any circumstance under which you can imagine that you would feel free to reveal the secret?

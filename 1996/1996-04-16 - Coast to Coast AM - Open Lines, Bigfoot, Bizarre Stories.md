@@ -1552,7 +1552,7 @@ Okay, well, we were on our way to Reno. We're up by Mount Shasta, about 25 miles
 Well, what did you think? Oh, you say you didn't hear the story?
 
 [01:34:57] Caller 23:  
-No, I didn't get a chance to hear.
+No, I didn't get a chance to hear that.
 
 [01:34:58] Art Bell:  
 Yeah, that's really a shame. All right. Well, what we may do is we'll pull that half hour in the morning after the program, and prep it and perhaps repeat it for you tomorrow night. somewhere in this hour, so I can be sure that everybody has heard it. I think that what you heard was a significant occurrence. That's my take on it. And if I were a betting man, and I wouldn't-I don't think I would put money on this one way or the other. But if I did, I would bet it was a real thing, and I would bet this man could lead us to those graves. That's what I think. You know, that's just-it's just a-a feeling. I mean, I listened to his story, and I-I thought I was impressed by it. I thought it was real. As I thought the fax was real, I think the rendition we got on the air was added to my impression that what we're hearing is real. West of the Rockies, you're on the air. Hello, hello there. I guess we missed him. First time caller line. You're on the air. Hello.

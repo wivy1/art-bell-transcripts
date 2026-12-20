@@ -1038,10 +1038,10 @@ Okay. What if and the quickening.
 All right.
 
 [01:39:57] Caller 16:  
-First, the quickening. One name says it all.
+First, the quickening. One name says it all. Popularity.
 
 [01:40:01] Art Bell:  
-The president, Vice President Gore.
+President, Vice President Gore?
 
 [01:40:04] Caller 16:  
 No, the popularity of Rush Limbaugh. And I would even have to say, Art, and I don't mean this as a personal attack, sir, but I was kind of surprised and disappointed to hear that you voted for Ross Perot. I vote that as part of the quickening that.
@@ -2818,7 +2818,7 @@ I can't believe I got on again.
 Everybody says that.
 
 [02:57:43] Caller 41:  
-Happens so quickly. I need help finding the Comet.
+It happens so quickly. I need help finding the Comet.
 
 [02:57:48] Art Bell:  
 You weren't on earlier tonight, were you?

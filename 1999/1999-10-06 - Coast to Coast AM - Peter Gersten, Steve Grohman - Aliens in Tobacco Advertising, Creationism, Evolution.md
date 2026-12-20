@@ -323,7 +323,19 @@ Whenever I'm on, you have an unbelievable program, but you always have an unbeli
 Ah, who killed it?
 
 [00:30:56] Peter Gersten:  
-Somebody on the station. Whoever has somebody at the TV station. Yeah, Channel Three decided after going through two hours on camera. Yeah,
+Somebody on the station. Whoever has...
+
+[00:30:58] Art Bell:  
+Somebody at the TV station?
+
+[00:30:59] Peter Gersten:  
+Yeah, Channel Three decided.
+
+[00:31:01] Art Bell:  
+After going through two hours on camera?
+
+[00:31:03] Peter Gersten:  
+Yeah.
 
 [00:31:03] Art Bell:  
 I'd go strangle the guy.
@@ -1481,7 +1493,13 @@ All right. Well, you've been wonderful. Thank you very much for coming on the pr
 Well, thank you, sir, for having me.
 
 [01:43:14] Art Bell:  
-And good night. Good night. All right. That's it for now. We've got two hours of open lines directly ahead. I'm Art Bell, and this is Coast to Coast AM. How you doing this morning, love?
+And good night.
+
+[01:43:15] Steve Grohman:  
+Good night.
+
+[01:43:16] Art Bell:  
+All right. That's it for now. We've got two hours of open lines directly ahead. I'm Art Bell, and this is Coast to Coast AM. How you doing this morning, love?
 
 [01:44:13] Art Bell:  
 All right, here we go. Anything goes, you name it, we'll talk about it. There's a lot of news to talk. Well, by the way, I was talking to Linda Moulton Howe earlier in the evening, and this next Tuesday she's going to do a show with me. And you know what she mentioned? She mentioned the coming effort to drill down into the Antarctic, or maybe the Arctic, but I think the Antarctic, and come up with organisms that existed some 30 to 40 million years ago. My guests' previous guests' views aside on this issue, and go get those organisms. And Linda's a pretty straight shooter, you know, she's science all the way. And I said, "God, Linda, you've got to be kidding!" I said. I was talking about this on the air the other night, and I think it's the dumbest damn idea I've ever heard of. And she laughed. You don't get a laugh from Linda all that frequently, but she laughed. And so I think she's working very hard on that story. And I think we're all going to find that a particularly interesting program that will be next week on Tuesday evening. Linda Moulton Howe, this idea of drilling down to get organisms, and she's also going to do a rather extensive report on the encephalitis situation. And it's worse than you think. We'll have a complete report for you on Tuesday with Linda Moulton Howe. Now tomorrow night on the program, it's going to be Stan and Holly Deyo. Stan Deyo, and this time with his lady in hand on the phone. Stan and Holly Deyo are going to be here, and they've got quite a bit to say. They'll be here there. We call Australia to do this one. First hour, Colm Kelleher from NIDS, the Bigelow organization, and a sponsored organization, I guess I got to say. And then following that tomorrow night will be Stan and Holly Deyo. You don't want to miss that from Australia live. Assuming we can get a good connection. East of the Rockies, you're on the air, Charlie Ho.

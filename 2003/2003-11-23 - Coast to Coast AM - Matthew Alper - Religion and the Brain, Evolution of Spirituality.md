@@ -1741,7 +1741,7 @@ I'll put it this way, Matthew: if mankind by choice has to put all his money on 
 All right, thank you. All right, thank you. First-time caller line, you're on the air with Matthew Alper. Hello.
 
 [02:40:20] Caller 14:  
-You know, I think everybody, you know, in this discussion right now, we need to have a little bit more humility and a little bit understanding that you know we really can't know everything, and we need to understand, like have an acceptance that to be able to live and comfortable with the feeling that I don't know that we don't know who God is, and I just think like the arguments against God or like with atheism are just semantics. I mean, doesn't the existence of a material world prove that there is a God?
+You know, I think everybody, you know, in this discussion right now, we need to have a little bit more humility and a little bit of understanding that you know we really can't know everything, and we need to understand, like have an acceptance that to be able to live and comfortable with the feeling that I don't know that we don't know who God is, and I just think like the arguments against God or like with atheism are just semantics. I mean, doesn't the existence of a material world prove that there is a God?
 
 [02:40:51] Art Bell:  
 Not how
