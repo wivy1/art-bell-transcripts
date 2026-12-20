@@ -553,7 +553,7 @@ Right.
 What do you generally subscribe to? I mean, or that they've been here all along is obviously number three and most likely, I suppose.
 
 [00:40:04] Loren Coleman:  
-Yeah, I mean, I have a real. I mean, I think when I was younger and just getting into this, I looked into the psychic projection of the collective unconscious. In other words, were these animals projections of us and were they related to that? And I've really rejected that over the year because it's sort of using one unknown to explain another.
+Yeah, I mean, I have a real. I mean, I think when I was younger and just getting into this, I looked into the psychic projection of the collective unconscious. In other words, were these animals projections of us and were they related to that? And I've really rejected that over the years because it's sort of using one unknown to explain another.
 
 [00:40:24] Art Bell:  
 Yeah.
@@ -1346,7 +1346,7 @@ All right, hold it, hold it right there. We'll be right back with you. We're at 
 Loren, any idea what that might be?
 
 [01:29:53] Loren Coleman:  
-Is this recording of a Bigfoot? Is it? Is it from Washington State?
+Somebody's recording of a Bigfoot. Is it from Washington State?
 
 [01:29:58] Art Bell:  
 I really, at this point, couldn't tell you. I have collected these as people have sent them to me, but that's a pretty terrifying sound.

@@ -701,7 +701,7 @@ Right, right. Yeah, and all that is true. I'm just making a comment, you know. A
 In the past few weeks, they've both been eulogized. Tonight, I think we should begin by sending a message to their families and their friends that we celebrate their lives and give thanks for their service to our nation.
 
 [00:44:50] David John Oates:  
-And back as he says, now friends, you're my friends. Our friends in Laffritz. Our friends in Laffritz. And again.
+And backwards he says, now friends, you're my friends. Our friends in Laffritz. Our friends in Laffritz. And again.
 
 [00:44:59] Art Bell:  
 Now, wow, very clear. But what does it mean?
@@ -1334,7 +1334,7 @@ David, David, David, hold on a second. I just realized I didn't do my commercial
 David, go ahead.
 
 [01:17:25] David John Oates:  
-Okay, so this is what happened. My kids were outside and they rushed in to the house and said, "Dad, Dad, there's a UFO outside." And I'm going, "Yeah, right." You know, strange lights in the sky is what I was thinking. And so I went outside, and I will never forget this ever. Most incredible thing, right on the horizon, across the top of the mountain ranges, was this massive, massive light. It was glowing. It was well. It wasn't glowing because the edges were very defined. It was a golden color, yellow color. There was planes. I can watch the airplanes flying into the airport on the approach path, and there was I can see the planes flying in, and they were pinpricks of light against this thing. It had to be hundred, two hundred times at least larger than a plane. I've had people come up to the house, and we've tried to determine the distance, and some people are saying it was a couple of miles wide. It was like two saucer shaped, right on top of each other.
+Okay, so this is what happened. My kids were outside and they rushed in to the house and said, "Dad, Dad, there's a UFO outside." And I'm going, "Yeah, right." You know, strange lights in the sky is what I was thinking. And so I went outside, and I will never forget this ever. Most incredible thing, right on the horizon, across the top of the mountain ranges, was this massive, massive light. It was glowing. It was well. It wasn't glowing because the edges were very defined. It was a golden color, yellow color. There was planes. I can watch the airplanes flying into the airport on the approach path, and there was I can see the planes flying in, and they were pinpricks of light against this thing. It had to be hundred, two hundred times at least larger than a plane. I've had people come up to the house, and we've tried to determine the distance, and some people are saying it was a couple of miles wide. It was like two saucer shapes right on top of each other.
 
 [01:18:37] Art Bell:  
 Talking Phoenix-sized here?
@@ -2174,7 +2174,7 @@ Quite amazing.
 Deja vu.
 
 [01:59:06] David John Oates:  
-Yeah. Right. This is just incredible stuff. And actually, well, looking we're looking at some of the odder Deja reverse speech. Let's do another one of like that. Here we have a reversal backwards before it said forwards. I mean, a session with a client. Once again, I'm pulling out some stereotypical examples here, and I play these type of reversals on my latches, which I don't tend to play on the radio. And she's telling me about a career. Well, we'll just play it.
+Yeah. Right. This is just incredible stuff. And actually, well, looking we're looking at some of the oddities of reverse speech. Let's do another one of like that. Here we have a reversal backwards before it said forwards. I mean, a session with a client. Once again, I'm pulling out therapeutic examples here, and I play these type of reversals on my lectures, which I don't tend to play on the radio. And she's telling me about a career. Well, we'll just play it.
 
 [01:59:37] Unknown Speaker 6 (recording):  
 Don't laugh, but when you said that word, it reminded me of my first business.

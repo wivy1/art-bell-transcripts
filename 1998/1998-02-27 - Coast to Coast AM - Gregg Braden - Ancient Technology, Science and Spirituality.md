@@ -404,7 +404,7 @@ Yes.
 Which was a modeling of scenarios between the U.S. and the Soviets in the event of a nuclear war. And when I hired on with in the aerospace industry, I believed I was going to work on space programs. And what happens, Art, if you ever worked around these before they hire you, and then you wait four, five, or six months for your clearance before you ever know what projects you're assigned to.
 
 [00:34:13] Art Bell:  
-Well, you did work on space programs, just that your craft came down pretty quick.
+Well, you did work on a space program. It's just that your craft came down pretty quick.
 
 [00:34:18] Gregg Braden:  
 No, I worked on others. I worked on the Magellan probes.
@@ -692,7 +692,7 @@ I interviewed him, I think, two or three days ago. He has a theory that I want y
 All right.
 
 [00:51:49] Art Bell:  
-That there are various levels of civilizations scattered throughout the galaxy, the universe. That there are type zero civilizations. That would be us, the type that burn coal and oil, and use raw materials to achieve their energy needs. Okay. Then there would be a type one civilization, which would have harnessed the power of the planet which it lives. The kind of thing that you were talking about a little while ago.
+That there are various levels of civilizations scattered throughout the galaxy, the universe. That there are type zero civilizations. That would be us, the type that burn coal and oil, and use raw materials to achieve their energy needs. Okay. Then there would be a type one civilization, which would have harnessed the power of the planet on which it lives. The kind of thing that you were talking about a little while ago.
 
 [00:52:21] Gregg Braden:  
 All right.

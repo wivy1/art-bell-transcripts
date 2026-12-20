@@ -400,7 +400,7 @@ So he came back and asked me. I was captain, and I had more experience, and mayb
 A shoal?
 
 [00:27:45] Caller 5 (Phil):  
-Hey, not between. Once you leave the West Coast and get to Hawaii, we're getting close. There's nothing out here. I thought maybe it's a shoal that wasn't on the charts, and that low tide would come up and take up return.
+Hey, not between. Once you leave the West Coast and get to Hawaii, you're getting close. There's nothing out here. I thought maybe it's a shoal that wasn't on the charts, and that low tide would come up and take up return.
 
 [00:27:59] Art Bell:  
 Yeah.
@@ -925,7 +925,7 @@ Oh yes.
 And people who don't ask questions probably don't care about either the question or the answer. And so, therefore, what's happening in that situation, is that the theologian or whoever it is that's teaching you, is defending themselves against being brought up against their own doubts and ignorance. And their refusal to answer, or to be questioned, is a sign that they don't know what they're talking about, and you, as a child, knew that, of course.
 
 [00:54:07] Art Bell:  
-Had you expressed these beliefs when you were active and you had a parish and so on and so on, would you have been removed?
+Had you expressed these beliefs when you were active and you had a parish and so forth and so on, would you have been removed?
 
 [00:54:20] Charles L. Moore:  
 No. I went to a friend of mine who went through the seminary with me, who is now bishop in a Northern California diocese, and actually he's my best friend in the seminary. And I sat down with him and explained a good deal of this. And afterwards, he rocked back in his chair and said, "Wow," said, "Charlie, you've really been doing your homework, haven't you?"
@@ -2891,7 +2891,7 @@ But of course.
 And I understand you're coming up here. You mentioned that last night.
 
 [03:02:22] Art Bell:  
-I am going to do a segment of Millennium, in which I'm going to get to play myself, which I think is going to be fun. And they do their taping there in your fair city, and it is a fair city. God, it's a beautiful-
+I am going to do a segment of Millennium, in which I'm going to get to play myself, which I think is going to be fun. And they do their taping there in your fair city, and it is a fair city. God, it's a beautiful city.
 
 [03:02:34] Caller 23 (Wayne):  
 Thank you. Well, if I can be of any service to you when you're here, be glad to help out. So, in, you know, picking up the airport, whatever.

@@ -1072,10 +1072,10 @@ I don't remember the exact date, but well,
 I believe it was eighty six, and '89 is when you know, frankly, the Soviet Union, the Iron Curtain, came down. And having studied that in college, if anything, that you know, thousands of nuclear, you know, at the moment's notice, hair trigger nukes. That I'm not saying we're in a safer time with the loose nukes, but we're certainly back down away from that. And so I think there's possible linkage there. And in terms of focused intention, I definitely had personal success with creative visualization, super high end, you know, exact matching numbers, dollar amounts, things wished for, and so on. And the only explanation of all the psychic phenomena I've experienced, lifetime, all sorts of different things, is that quantum level that I don't think I've heard you guys talk about tonight, where you know the holographic universe concept, where every electron is ultimately entangled at a subatomic level, thus allowing for you know everything from precognitives through all the other sorts of phenomena that
 
 [02:28:30] Art Bell:  
-Actually, Oh, we opened the show with that, so we did talk about it. Whitley made any number of comments about that, and I think it all is entangled. It's all entangled.
+Actually, Oh, we opened the show with that, so we did talk about it. Whitley made any number of comments about that, and I think it all is entangled.
 
 [02:28:43] Starfire Tor:  
-All entangled.
+It's all entangled. All entangled.
 
 [02:28:44] Art Bell:  
 All right. He made a good point, though, didn't he? About you remember that?

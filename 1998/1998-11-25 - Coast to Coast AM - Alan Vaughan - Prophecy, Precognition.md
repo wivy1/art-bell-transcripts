@@ -766,7 +766,7 @@ Well, for me, in the beginning, things came spontaneously.
 How though?
 
 [00:56:37] Alan Vaughan:  
-Oh, feelings, impressions. Often somebody would say something, or I'd read something in the newspaper, and it would trigger a feeling of something's going to happen. And so there had. Now of course I, and also with dreams. You know, for thirty years I've studied dreams to see what prophetic elements they might contain, especially about my own life. And I've gotten really used to doing that. But now I find it's just a matter of focus. I tune into a person's energy, and I can sense things in their future. But I have to say, as possible futures,
+Oh, feelings, impressions. Often somebody would say something, or I'd read something in the newspaper, and it would trigger a feeling of something's going to happen. And so there had. Now of course I, and also with dreams. You know, for thirty years I've studied dreams to see what prophetic elements they might contain, especially about my own life. And I've gotten really used to doing that. But now I find it's just a matter of focus. I tune into a person's energy, and I can sense things in their future. But I have to say, it's possible futures.
 
 [00:57:17] Art Bell:  
 Ah,
@@ -1387,7 +1387,7 @@ Oh, that's a remarkable story. Hold on, Doctor. Doctor Alan Vaughan is my guest.
 You know when you think about it, to be documented by an organization to be 54% accurate with regard to very specific predictions is way beyond any possibility of chance, and that is exactly the case with my guest, Dr. Alan Vaughan. We're going to ask him about a few other areas like our economy, our ecology, and war-all things that would seem to be a predictive targets. You know, big things that occur, and I'm told by many who are prophets that the biggest things are really the easiest to predict. Although I must say, the story he just told me about that lady who keeled over dead on the day she had predicted an earthquake takes me back a little. Back is what will be in a moment.
 
 [01:51:39] Art Bell:  
-Dr. Vaughan, welcome back. We are going to go to the phones in a bit here, but I want to ask you about several areas. One of obvious interest to everybody is our economy. The stock market fell a couple thousand points through the summer, has now come back, hit a new record high. Any thoughts on our economy? Looking into the.
+Dr. Vaughan, welcome back. We are going to go to the phones in a bit here, but I want to ask you about several areas. One of obvious interest to everybody is our economy. The stock market fell a couple thousand points through the summer, has now come back, hit a new record high. Any thoughts on our economy looking into the future?
 
 [01:52:02] Alan Vaughan:  
 Oh yeah, well, in January, a client of mine asked me about the market, and I said that that the Dow Jones would finish the year at over 9,100, but that there would be a decline in the middle of the year. I thought around August.
@@ -1648,7 +1648,7 @@ Well, I can recall I once I gave a lecture at a school in the Bay Area high scho
 Yes.
 
 [02:09:20] Alan Vaughan:  
-And after the lecture, it was late, and my wife and I were she was driving. I don't drive. It was after midnight. We're going back to our hotel, and for no particular reason, I said, "Oh, let's turn left here," although the light was green. And suddenly, through that intersection, a car came about 50 miles an hour. And if we'd been in that intersection, we I wouldn't be talking to you. I was sense of relief. I said, "Oh, there was my accident, and it happened in the you know about ten minutes after."
+And after the lecture, it was late, and my wife and I were she was driving. I don't drive. It was after midnight. We're going back to our hotel, and for no particular reason, I said, "Oh, let's turn left here," although the light was green. And suddenly, through that intersection, a car came about 50 miles an hour. And if we'd been in that intersection, I wouldn't be talking to you. I had a sense of relief. I said, "Oh, there was my accident, and it happened in the you know about ten minutes after."
 
 [02:09:53] Art Bell:  
 Again, that brings up an awful lot of questions about the nature of time. Very quickly, time travel will it be possible eventually? Yes or no?
@@ -1870,7 +1870,7 @@ That's related,
 Yeah, yeah. So, I have a great deal of respect for what our living brains can do, but I have not yet made the extension to be able to accept a life following this one in existence of reincarnation, a whatever may lie over on the other side. I have not yet made that connection. How have you?
 
 [02:28:20] Alan Vaughan:  
-Well, by experiencing entities on the other side. Now, when I first began doing research on this in England in 1967, there were three mediums that told me that one day I would channel an entity, a Chinese entity named Li Sung. I said over my dead body. I mean, I was scared to death of the whole idea. Then 15 years later, it happens spontaneously while I was teaching a psychic seminar, or actually afterward. And he became. It was a wonderful feeling, though it was a feeling of shared consciousness.
+Well, by experiencing entities on the other side. Now, when I first began doing research on this question in England in 1967, there were three mediums that told me that one day I would channel an entity, a Chinese entity named Li Sung. I said over my dead body. I mean, I was scared to death of the whole idea. Then 15 years later, it happens spontaneously while I was teaching a psychic seminar, or actually afterward. And he became. It was a wonderful feeling, though it was a feeling of shared consciousness.
 
 [02:28:55] Art Bell:  
 I must tell you, I've always been a great skeptic when it comes to channeling.
