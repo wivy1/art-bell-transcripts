@@ -1502,7 +1502,7 @@ Well, if by virtual you mean that we are inside some kind of artificial simulacr
 Yes, yes, yes.
 
 [04:20:42] Terence McKenna:  
-Software being run.
+That this is a piece of software being run.
 
 [04:20:44] Art Bell:  
 Yes.
@@ -1625,7 +1625,7 @@ Yes. Well, I eventually want to get to. I have a physical condition known as car
 Well, this is-we were talking earlier about this, about yoga as a chemical factor.
 
 [04:39:31] Caller 16:  
-I have not. I listened to the full two hours now. I have not disagreed with a single word I've heard, except perhaps what you said in the introduction, Art. It was Tom Wolfe's Electric Kool-Aid Acid Test, Ken Kesey and the others on the bus. It's 10,000 hits of original Purple Owsley that's buried out near Winnemucca. 50,000 hits of Blue Sandoz. But you know, my experience analytically takes me. You mentioned you know probability theory, and really that comes down to quantum mechanics now, and you begin to understand nonlocality. And when you look at it from the, I'll say Mircea Eliade's Shamanism: Archaic Techniques of Ecstasy. Dennett's book, Consciousness Explained, where you look at the AI parallel computing back through von Neumann us believe, all right, that we have individual identities, just another belief system. All of this, you know, really does take us, I think, to the geometrical structures that you talk about.
+I have not. I listened to the full two hours now. I have not disagreed with a single word I've heard, except perhaps what you said in the introduction, Art. It was Tom Wolfe's Electric Kool-Aid Acid Test, Ken Kesey and the others on the bus. It's 10,000 hits of original Purple Owsley that's buried out near Winnemucca. 50,000 hits of Blue Sandoz. But you know, my experience analytically takes me. You mentioned you know probability theory, and really that comes down to quantum mechanics now, and you begin to understand nonlocality. And when you look at it from the, I'll say Mircea Eliade's Shamanism: Archaic Techniques of Ecstasy. Dennett's book, Consciousness Explained, where you look at the AI parallel computing back through von Neumann machine, making us believe, all right, that we have individual identities, just another belief system. All of this, you know, really does take us, I think, to the geometrical structures that you talk about.
 
 [04:40:51] Terence McKenna:  
 Yeah, I. But when you look at the something that what we're going to have to understand is that psychedelic experience and quantum mechanical theories actually come together. The brain is the perfect instrument for exploring these microphysical low energy states, and yoga and shamanism and psychedelics. This has been going on for a long time, not using metaphors drawn out of the evolution of modern science, but using equally powerful metaphors created in different contexts. But the big news is the future prosecution of science into new areas is going to involve using the brain as an instrument and giving up the idea of scientific objectivity as a naive positivist notion. And let's just get down and explore being with all the means at our disposal, chief of which are pharmacological and chemical.

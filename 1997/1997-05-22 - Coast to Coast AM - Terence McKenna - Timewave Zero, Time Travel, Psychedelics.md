@@ -41,7 +41,7 @@ Well, it's very exciting, actually. I don't know if you've ever been out to the 
 Is there any possibility that that volcano will actually blow?
 
 [00:04:08] Terence McKenna:  
-Well, it's been in continuous eruption for the past 13 years, but over on the other side, about 70 miles away, on the what's called the Hilo or the west side, so we sort of feel pretty safe out here. There is some talk. They had a meeting of the International Geophysical Congress. A couple of years out here, there is large-scale destabilization that goes on periodically in these islands. Big undersea landslides that produce local tsunamis. But in an effort to escape human-created catastrophe and confusion, I'm betting that I can eke out fifty years on this island and slide through in good shape.
+Well, it's been in continuous eruption for the past 13 years, but over on the other side, about 70 miles away, on what's called the Hilo or the wet side, so we sort of feel pretty safe out here. There is some talk. They had a meeting of the International Geophysical Congress. A couple of years out here, there is large-scale destabilization that goes on periodically in these islands. Big undersea landslides that produce local tsunamis. But in an effort to escape human-created catastrophe and confusion, I'm betting that I can eke out fifty years on this island and slide through in good shape.
 
 [00:04:57] Art Bell:  
 Well, it's probably a pretty good bet, actually, in the long scheme of things.
@@ -313,8 +313,8 @@ Where there are no roads. Well, of course, you nearly do that when you go home f
 [00:37:42] Terence McKenna:  
 And you haven't even been up to see me.
 
-[00:37:44] Art Bell:  
-Your sidekick car.
+[00:37:44] Terence McKenna:  
+You're psychic.
 
 [00:37:46] Terence McKenna:  
 We're very proud of our bad roads.

@@ -136,7 +136,7 @@ No, tell me where you are and your first name.
 Yeah, Avi. This is Arizona, down in the Great Southwest Desert.
 
 [00:11:34] Art Bell:  
-Okay, we're going to spend nights together. We need to, you know, at least be on a first name basis here.
+Okay, we're also going to spend nights together. We need to, you know, at least be on a first name basis here.
 
 [00:11:38] Caller 3 (Avi):  
 Oh, absolutely, Art, absolutely. You know, you definitely keep us awake out here when we have to go around in circles and do everything else that we're doing. But I've got a an idea that Obama is going to play a major part in bringing peace to the Middle East, and it's going to be through his unique association with the Islamic Mahdi, or Mahdi, guy with the blue turban.

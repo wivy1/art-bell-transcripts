@@ -701,7 +701,7 @@ This is Joe. In in my response, I'm going to be probably a little bit more speci
 Yes. Very. However, all of you agree there is certainly something out there other than us.
 
 [01:21:02] Joseph McMoneagle:  
-Well, this is Joe again. this isn't a new issue. Art. This is. This has been around for 2,000 years that we know of, and it will continue to be around because those are simply experiences that that people are having. And while we may not be able to say specific, very much specifically about it, other than they are experiences, doesn't mean that it should not be properly investigated or or looked at. What happens, unfortunately, is that a lot of the data is is mixed with misinformation, or it's collected improperly or poorly, and and we wind up with some very interesting concepts about it, but we we don't get any closer to the truth.
+Well, this is Joe again. this isn't a new issue. Art. This is. This has been around for 2,000 years that we know of, and it will continue to be around because those are simply experiences that that people are having. And while we may not be able to say specific, very much specifically about it, other than they are experiences, doesn't mean that it should not be properly investigated or or looked at. What happens, unfortunately, is that a lot of the data is is mixed with disinformation, or it's collected improperly or poorly, and and we wind up with some very interesting concepts about it, but we we don't get any closer to the truth.
 
 [01:21:45] Art Bell:  
 All right. Are there are there aspects of Stargate that the three of you are still unable to discuss publicly.
@@ -2182,7 +2182,7 @@ Do you know anything about Jane Roberts?
 Oh, vaguely,
 
 [03:19:11] Caller 14 (John):  
-And also another question: Frank Herbert wrote a book called Dune, and the threads that Muad’Dib was seen as far as the future was concerned.
+And also another question: Frank Herbert wrote a book called Dune, and the threads that Muad’Dib was seeing as far as the future was concerned.
 
 [03:19:23] Lyn Buchanan:  
 Right.
@@ -2194,10 +2194,10 @@ Is our future in threads, as he kind of alluded to?
 That's a good question.
 
 [03:19:31] Lyn Buchanan:  
-Let me refresh my memory on this. It's been a long time since I read Dune. The threads mean there is
+Let me refresh my memory on this. It's been a long time since I read Dune. The threads mean... there is another science fiction-
 
 [03:19:42] Caller 14 (John):  
-Another science fiction. There are many, many multifaceted, interconnected future tracks. I was getting that
+There are many, many multifaceted, interconnected future tracks. I was getting that
 
 [03:19:50] Art Bell:  
 Many possibilities.
