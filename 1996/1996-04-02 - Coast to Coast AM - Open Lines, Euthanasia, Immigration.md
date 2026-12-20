@@ -1858,7 +1858,6 @@ I'm not so thrilled about this fax that I just got, and I want you to hear it be
 [02:11:39] Caller 24:  
 Hi.
 
-[02:11:39] Caller 24:  
 Hello. Yes. Hello, Mr. Bell.
 
 [02:11:40] Art Bell:  

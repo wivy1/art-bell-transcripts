@@ -448,10 +448,7 @@ You had a reason.
 Yes, I did. I wanted to talk about the invasion of a 26-unit apartment building consisting of mostly illegal aliens.
 
 [00:39:41] Art Bell:  
-The
-
-[00:39:41] Art Bell:  
-Invasion of it.
+The invasion of it.
 
 [00:39:43] Caller 8:  
 What's that other word?
