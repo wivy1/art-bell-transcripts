@@ -2048,7 +2048,7 @@ Remember those, sir?
 No problem.
 
 [02:33:47] Caller 5:  
-So anyways, the lights are going on and off, on and off.
+Right, yeah. So anyways, the lights are going on and off, on and off.
 
 [02:34:09] Caller 5:  
 Everything stopped immediately.

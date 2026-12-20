@@ -482,7 +482,7 @@ And so I go into this terrifying apparition, and and I did I did kind of want to
 Right.
 
 [00:28:57] Caller 4 (Jeff):  
-And the light got very bright. Now, I have a background in in my college education of a minor in classical Greek and Latin, and I started speaking Latin. Now, the unusual thing about this is I've never spoken Latin. I can translate it, written barely now these days. But by that time, my wife, I probably couldn't even do that that well. And here I was speaking it, and I do remember the what some of the words were. Basically, I remember saying "Spiritus Sanctus," which is Holy Holy Ghost, and and Deus.
+And the light got very bright. Now, I have a background in in my college education of a minor in classical Greek and Latin, and I started speaking Latin. Now, the unusual thing about this is I've never spoken Latin. I can translate it, written barely now these days. But by that time in my life, I probably couldn't even do that that well. And here I was speaking it, and I do remember the what some of the words were. Basically, I remember saying "Spiritus Sanctus," which is Holy Holy Ghost, and and Deus.
 
 [00:29:33] Art Bell:  
 Okay, we've got to wrap this up. Yeah.
@@ -883,7 +883,7 @@ Well, let me give you another component of its unusual behavior. Landers is loca
 Okay.
 
 [01:01:24] Dorian Weisel:  
-And during the earthquake, at the instant of the earthquake, the earth ruptured for an area approximately miles long, in a track running north from Lander, rather than along the San Andreas Fault, the the Earth cracked open in in a line opposing that strike. And the interesting thing about this is it's that that crack has been interpreted as the beginning of the next segment of the continent being sections off. In all our lives, we've known that the San Andreas Fault is a line of demarcation between a transient piece of rock of the Earth being the land on the west side of the San Andreas Fault, as opposed to what we believe has been the stable land on the east side of the San Andreas Fault. Well, scientists are believing now that this line represents the next section of the continent being sectioned off. Now the interesting thing about that is that that line is in line with the backside of the Sierra Nevada range.
+And during the earthquake, at the instant of the earthquake, the earth ruptured for an area approximately 18 miles long, in a track running north from Landers, rather than along the San Andreas Fault, the the Earth cracked open in in a line opposing that strike. And the interesting thing about this is it's that that crack has been interpreted as the beginning of the next segment of the continent being sections off. In all our lives, we've known that the San Andreas Fault is a line of demarcation between a transient piece of rock of the Earth being the land on the west side of the San Andreas Fault, as opposed to what we believe has been the stable land on the east side of the San Andreas Fault. Well, scientists are believing now that this line represents the next section of the continent being sectioned off. Now the interesting thing about that is that that line is in line with the backside of the Sierra Nevada range.
 
 [01:02:29] Art Bell:  
 You're really a quarter mile from the crater, huh?
@@ -1521,7 +1521,7 @@ Yes, hi. This is so exciting! I can hardly contain myself. I wanted to say three
 Oh, gee!
 
 [01:58:37] Caller 13 (Dorothy):  
-And then I saw in the paper about ten, twelve years ago a diagonal line that they had discovered by satellite from Missouri to Spokane. And then the final thing is, does he have any history on Popocatapella?
+And then I saw in the paper about ten, twelve years ago a diagonal line that they had discovered by satellite from Missouri to Spokane. And then the final thing is, does he have any history on Popocatépetl?
 
 [01:58:53] Art Bell:  
 Oh, you can pronounce it. Cool.
@@ -1731,7 +1731,7 @@ Then I'll tell you what: if you've got a fax machine, you can fax me a question 
 I have no idea. I don't watch movies.
 
 [02:13:06] Art Bell:  
-You don't watch?
+You don't watch movies?
 
 [02:13:06] Dorian Weisel:  
 I don't have a TV.

@@ -134,7 +134,7 @@ And did you were you able to read any of this documentation to see any of these 
 If that happened, I can't talk about it openly.
 
 [00:13:25] Linda Moulton Howe (recording):  
-Okay. Can you describe from your conversations with people, your impressions of what was on those photographs.
+Okay. Can you describe from your conversations with other people your impressions of what was on those photographs?
 
 [00:13:34] Clifford Stone (recording):  
 Oh, I definitely believe that they had photographs of even the entities, and also know that the tape recording that has been around within the UFO circles that that is a very condensed version of a much longer conversation.
