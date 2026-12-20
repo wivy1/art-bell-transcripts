@@ -395,13 +395,10 @@ No, no, no.
 And this is what happened to my left eye first, and within a matter of seconds, my my left eye, then my right eye, and I was and and it hurt at that time when it when it felt like it pricked my eye.
 
 [00:16:33] Art Bell:  
-Like somebody was putting a pin.
+Like somebody was putting a pin in your eye.
 
 [00:16:35] Sonny Nestor:  
-Yes.
-
-[00:16:35] Sonny Nestor:  
-And then it then it just quit. You know, it wasn't something that stayed there because everybody has pains in their eyes on occasion.
+Yes, and then it just quit. You know, it wasn't something that stayed there because everybody has pains in their eyes on occasion.
 
 [00:16:42] Art Bell:  
 Yeah,
@@ -2756,7 +2753,7 @@ Well, that does help.
 Let's consider that. Pass on then. I think sage wisdom is a good idea too, and the wisdom might be to get the hell out. It is really easy advice to dispense, as you know. We dispassionately, to some degree at least, sit here and we're not in his shoes, in his house, on his land. And so it's easy to say, and for him, understandably, I mean, after all, his mother left, his fiance left, and he's lost a lot of the people, friends that he knew, who will not come round anymore. So I don't know. People make their choices, I guess. You know, wild card line. You're on the air. Hi.
 
 [02:55:10] Caller 8 (Missing Learjet Tim):  
-Hey, Art. It’s I'm Missing Learjet Tim from Cold Lake, Alberta, Canada.
+Hey, Art. I'm Missing Learjet Tim from Cold Lake, Alberta, Canada. How are you?
 
 [02:55:13] Art Bell:  
 Yes, sir. I'm fine.

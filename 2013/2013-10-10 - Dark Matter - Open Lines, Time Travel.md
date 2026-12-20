@@ -412,7 +412,7 @@ Got it. All right. So, so the whole thing. Gee, I hate to think that. You know, 
 Hi, Art. Yeah, my name's Paul. I'm a truck driver from the Northwest, from the Seattle area. I happened to be in Portland today, but later, earlier this afternoon, I was near Mountain Home, Idaho, and I happened to witness what appeared to me to be an ICBM launch. Oh my! It just, I came up over the horizon, shot up sky, accelerated like nothing I'd ever seen before, and shot across the sky to the east.
 
 [00:36:32] Art Bell:  
-I suppose you got any photography? Did you?
+I don't suppose you got any photography, did you?
 
 [00:36:36] Caller 9 (Paul):  
 Oh no! Oh Lord, I wish I did. But I called a Boise television station to see if they had any information, and of course he was as shocked to hear about it as I was to see it. So, so as far as he was concerned, he had no idea about any kind of planned launch. Of course, you know, I had my fingers crossed for a while there, wondering if I was going to hear on the news about something on the other side of the world disintegrating. Fortunately, never heard anything like that. So, as far as I know, it was probably just a test launch. But you'd think that you know that they'd informed the local TV station they were going to do something like that.
@@ -975,7 +975,13 @@ And if you push the button, you became a millionaire. But then someone else in t
 Died. That's right.
 
 [01:09:37] Caller 19 (John):  
-I would not. I would do that. Not on a hot bet. Nope. Okay. Absolutely not. But then again, you know, know, nice guys don't get the airplane finished.
+I would not.
+
+[01:09:38] Art Bell:  
+You wouldn't do that?
+
+[01:09:40] Caller 19 (John):  
+I would not on a hot bet. Nope. Okay. Absolutely not. But then again, you know, know, nice guys don't get the airplane finished.
 
 [01:09:47] Art Bell:  
 That's right. Look, a lot of people would say, you know, I really don't believe in all of that anyway. Sure, I'll sign here. You go.
@@ -2494,7 +2500,7 @@ I've got a story for you. I don't know what it is. Time travel, space travel. I 
 Whoa!
 
 [02:57:36] Caller 54:  
-And I said, "What are you talking about?" She says, "Well, you were here last night, remember?" And I go, "What?" She said, "I was sitting in my kitchen crying because her and her boyfriend she had told me had broken up, and you spent the night comforting me." And I said, "Rhonda, I'm at home. I'm 400 miles away." Right. No, no, no, no, no. You're pulling my leg. She said. Now I'm mad at you because now you're telling me you know you don't believe me and you were here. Anyway, she moved back to my home city.
+And I said, "What are you talking about?" She says, "Well, you were here last night, remember?" And I go, "What?" She said, "I was sitting in my kitchen crying because her and her boyfriend she had told me had broken up, and you spent the night comforting me." And I said, "Rhonda, I'm at home. I'm 400 miles away." Right. She said, "No, no, no, no, no. You're pulling my leg." She said, "No, I'm mad at you because now you're telling me, you know, you don't believe me, and you were here." Anyway, she moved back to my home city.
 
 [02:58:12] Art Bell:  
 Yes.

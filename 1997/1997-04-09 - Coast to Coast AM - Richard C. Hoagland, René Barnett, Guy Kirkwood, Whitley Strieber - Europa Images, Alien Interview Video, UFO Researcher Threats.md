@@ -196,13 +196,7 @@ That's correct. We gathered together four people who have had firsthand experien
 All right. Who else? You got Whitley.
 
 [00:14:57] René Barnett:  
-Whitley Strieber. We had Alice Levy, who is co-director of the Ventura County, California, Mutual UFO Network, MUFON,
-
-[00:15:08] Art Bell:  
-Also an
-
-[00:15:09] René Barnett:  
-Experiencer. We had Jesse Long, who's an abductee, who's also had an implant removed at one point from his body through surgery, and we had Steve Neal, who is an experiencer. Plus, he's also a Hollywood special effects artist in his own right. Worked on many wonderful feature films as well as a lot of very popular television shows like Star Trek.
+Whitley Strieber. We had Alice Levy, who is co-director of the Ventura County, California, Mutual UFO Network, MUFON, also an experiencer. We had Jesse Long, who's an abductee, who's also had an implant removed at one point from his body through surgery, and we had Steve Neal, who is an experiencer. Plus, he's also a Hollywood special effects artist in his own right. Worked on many wonderful feature films as well as a lot of very popular television shows like Star Trek.
 
 [00:15:36] Art Bell:  
 Right.
@@ -472,25 +466,13 @@ Know. Yes,
 It's anything but a conductor.
 
 [00:28:33] Whitley Strieber:  
-I know. It's
-
-[00:28:34] Art Bell:  
-A
-
-[00:28:34] Whitley Strieber:  
-Remarkable object. We've studied it twice, in fact, and looked at it quite carefully under a number of different instruments. And at the present time, there is absolutely no idea of why it might be a conductor. There's some thought that the the cobbling on the surface of this of this object, which is when you look at it under the electron microscope, its surface has a very unusual structure, not very much like ordinary glass. And that something about the surface of the thing may make it a conductor, but what that would be, we just don't know. In any case, Long is a remarkable man because he's had this object taken out of him, and it has been studied and proved to be, at the moment at least, a true scientific anomaly. He's had extensive close encounter experiences.
+I know. It's a remarkable object. We've studied it twice, in fact, and looked at it quite carefully under a number of different instruments. And at the present time, there is absolutely no idea of why it might be a conductor. There's some thought that the the cobbling on the surface of this of this object, which is when you look at it under the electron microscope, its surface has a very unusual structure, not very much like ordinary glass. And that something about the surface of the thing may make it a conductor, but what that would be, we just don't know. In any case, Long is a remarkable man because he's had this object taken out of him, and it has been studied and proved to be, at the moment at least, a true scientific anomaly. He's had extensive close encounter experiences.
 
 [00:29:31] Art Bell:  
 Can you relate, in in a nutshell, some of his experiences?
 
 [00:29:37] Whitley Strieber:  
-Well, I won't speak for Jesse.
-
-[00:29:40] Art Bell:  
-He
-
-[00:29:40] Whitley Strieber:  
-Could certainly speak, I think, very eloquently for himself.
+Well, I won't speak for Jesse. He could certainly speak, I think, very eloquently for himself.
 
 [00:29:43] Art Bell:  
 Sure.
@@ -796,13 +778,7 @@ Please go right ahead.
 Well, I have a couple of things to say. First, if we look at this carefully, we find in both cases, or rather, in all three cases. I refer to Sherry Damat, David Oates, and the caller, the gentleman we just talked to.
 
 [00:51:11] Art Bell:  
-Yes.
-
-[00:51:11] Whitley Strieber:  
-That
-
-[00:51:12] Art Bell:  
-Would be Guy Kirkwood.
+Yes. That would be Guy Kirkwood.
 
 [00:51:14] Whitley Strieber:  
 Guy Kirkwood. That's correct. In Sherry's case, they missed. They went to the wrong place.

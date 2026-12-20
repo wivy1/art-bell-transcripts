@@ -674,7 +674,7 @@ Sure. Well, I ask myself that question as we begin to share what this code is sa
 That's right.
 
 [00:57:08] Gregg Braden:  
-And the chances were 0.00042% that this the message that we're going to discuss tonight happened as an accident, or as a fluke of nature, which is about one in two hundred and 256,000 are the odds that it's a fluke.
+And the chances were 0.00042% that this the message that we're going to discuss tonight happened as an accident, or as a fluke of nature, which is about one in 256,000 are the odds that it's a fluke.
 
 [00:57:25] Art Bell:  
 So you, to be clear, you collected this message or deciphered this message from our structured DNA, right?

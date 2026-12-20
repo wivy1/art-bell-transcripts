@@ -910,7 +910,7 @@ And I'm saying, oh my God! Then I knew what had happened. My mother was a real d
 Yes.
 
 [00:50:10] Caller 9 (Sharon):  
-And so she was a fernery. She had started the leatherleaf fern business. And so anyway, I have her fern here, and so I think is what she was trying to let me know that it was her that was here with me during the storm.
+And so she was a fernery. She had started the leatherleaf fern business. And so anyway, I have her fern here, and so I think is what she was trying to let me know that it was her that was here with me during the storm. You know what I'm saying?
 
 [00:50:23] Art Bell:  
 I've got it. Yes.

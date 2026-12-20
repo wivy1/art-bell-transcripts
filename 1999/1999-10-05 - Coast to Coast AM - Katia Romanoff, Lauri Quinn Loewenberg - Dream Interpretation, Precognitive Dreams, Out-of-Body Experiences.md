@@ -2213,10 +2213,10 @@ Was it guilty? Were you feeling guilt or fear?
 No, no, no. That that that I damaged my brain in some way by doing this. That and really, that kind of deprivation probably is harmful. Now I have no idea whether it really
 
 [02:49:45] Katia Romanoff:  
-Shamans have been doing that
+Shamans have been doing that for thousands...
 
-[02:49:46] Lauri Quinn Loewenberg:  
-For brain cells by doing that.
+[02:49:47] Lauri Quinn Loewenberg:  
+What, do you think you can kill brain cells by doing that?
 
 [02:49:48] Art Bell:  
 Say, burned out brain cells?

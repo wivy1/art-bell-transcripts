@@ -2501,10 +2501,10 @@ $750, and I was able to buy it right from the Canadian Tire, which is my equival
 And so this is - it's solar panels plus what?
 
 [02:26:22] Caller 11:  
-Well, the solar panels come individually. The solar panels actually, this setup comes with conventional plugins, well as plugins that cigarette lighter.
+Well, the solar panels come individually. The solar panels actually, this setup comes with conventional plug-ins, as well as plug-ins—
 
 [02:26:32] Art Bell:  
-Hold it. Slow down. Stop. The solar panels plus what device?
+Okay, okay. What is it? Hold it. Slow down. Stop. The solar panels plus what device?
 
 [02:26:36] Caller 11:  
 Well, they're separate units, sir. So what you do is you can buy a solar panel that'll either plug into the wall or plug into a cigarette lighter, conventional. So you can either do car batteries with these things, or plug them into the power pack with its cigarette lighter and charge the unit.

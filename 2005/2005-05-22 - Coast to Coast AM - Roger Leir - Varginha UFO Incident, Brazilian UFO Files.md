@@ -694,7 +694,7 @@ Well, I haven't seen them, but from what I heard, you don't have to be a scholar
 And I guess another question is: this is pretty big news. Do you think they really are releasing everything, or do you think they're doing a measured release and saying they're releasing everything? A question like that always has to be asked.
 
 [00:53:55] Roger Leir:  
-Well, it's speculative, but I know of the three cases and the three flaps that they're releasing information on, and they are the three biggest ones that were ever investigated by the Brazilian researchers. That's almost like saying, "Art, well, let's take you know the crash at Roswell and the Trent photos and a couple other things, and we're going to release that to the public here in the U.S. and tell everybody all about it." So, if you make that comparison, I think that you know these are three major things. Certainly, it's not everything.
+Well, it's speculative, but I know of the three cases and the three flaps that they're releasing information on, and they are the three biggest ones that were ever investigated by the Brazilian researchers. That's almost like saying, "Art, well, let's take you know the crash at Roswell and the Trent photos and a couple other things, and we're going to release that to the public here in the U.S. and tell everybody all about it." So, if you make that comparison, I think that you know these are three major things. It certainly is not everything.
 
 [00:54:34] Art Bell:  
 Certainly, it's not everything. So then it is measured.

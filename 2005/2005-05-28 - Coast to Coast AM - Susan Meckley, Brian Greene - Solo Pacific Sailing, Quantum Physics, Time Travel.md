@@ -459,10 +459,10 @@ Some Texas station.
 W- I'll help you out here. WOAI 1200.
 
 [00:39:57] Caller 8:  
-That's it.
+That's it. That's it.
 
 [00:39:58] Art Bell:  
-That's San Antonio. Yes.
+San Antonio. Yes.
 
 [00:39:59] Caller 8:  
 Right. And I met this woman Susan.
@@ -507,7 +507,7 @@ Yeah, yeah, I actually heard her when she left port. I was out at sea and I coul
 I do not.
 
 [00:41:38] Caller 8:  
-You do not. He's an incredible person. Also, he's in his seventies, and he's a cruisers' angel because he gives weather reports and everything else. He's based out of Oxnard, and you could probably pick him up in Oxnard. You know, speaking to the ham nets and the single sideband nets.
+You do not? He's an incredible person also. He's in his seventies, and he's a cruisers' angel because he gives weather reports and everything else. He's based out of Oxnard, and you could probably pick him up in Oxnard. You know, speaking to the ham nets and the single sideband nets.
 
 [00:42:02] Art Bell:  
 Well, I just can't believe she's out there in that tiny craft alone. I just I'm not that much of a sailor. I guess I would take my own path of something like that spectacular to do, but it wouldn't be that.

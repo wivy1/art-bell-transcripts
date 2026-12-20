@@ -1408,10 +1408,10 @@ That means a lot to me, Art. I mean, I've been. I mean, I don't want this turn i
 Hey Dale, you're like where are you? You're-
 
 [01:42:28] Dale Brown:  
-I'm in up in Lake Tahoe.
+I'm up in Lake Tahoe.
 
 [01:42:30] Art Bell:  
-Lake- I knew we're close by the area code. You write a lot, you know. I'm in Pahrump, and I'm not far from Area 51. Ah, and you write a great deal about Dreamland, huh?
+Lake Tahoe. I knew you were close by the area code. You write a lot, you know. I'm in Pahrump, and I'm not far from Area 51. Ah, and you write a great deal about Dreamland, huh?
 
 [01:42:42] Dale Brown:  
 Yes.

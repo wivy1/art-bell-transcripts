@@ -1214,7 +1214,7 @@ Right. Well, we're going to be sharing a little bit about a primordial sacred. I
 And that word is?
 
 [01:44:07] R. Scott Lemriel:  
-H U.
+HU, H-U.
 
 [01:44:09] Art Bell:  
 Oh, I've heard that before.
@@ -1313,7 +1313,7 @@ Well, yes, and other things as well, Art. If I may,
 You may for a bit.
 
 [01:48:08] Caller 2 (Jerry):  
-I, the different terms, I project and different things. I have very good physical experiences with ETs and others, and but most of my and more more recent experiences are by projecting other dimensions, how you want to term it, or by locating or whatever. About three years ago, I was speaking with a Nordic as I board the New Jerusalem, and he's a very high highly evolved person, and I mentioned Torellian, and he was very surprised. Jerry, you know Torellian, and just adding to some of the things that Scott is talking about, I know to be true. I can't prove it, but I know it. And I've also I know five lifetimes ago I was a Pashat.
+I, the different terms, I project and different things. I have very good physical experiences with ETs and others, and but most of my and more more recent experiences are by projecting other dimensions, how you want to term it, or by locating or whatever. About three years ago, I was speaking with a Nordic that's aboard the New Jerusalem, and he's a very high highly evolved person, and I mentioned Torellian, and he was very surprised. Jerry, you know Torellian, and just adding to some of the things that Scott is talking about, I know to be true. I can't prove it, but I know it. And I've also I know five lifetimes ago I was a Pashat.
 
 [01:49:00] Art Bell:  
 Now, how do you know this? Because supposedly all of this memory of what whatever we were has been wiped.
@@ -1376,7 +1376,7 @@ Good evening, Art. Hello, Scott. Hi. Yeah, I'm calling up from a little hamlet i
 Yeah, here's what I say to that, and it's a very good question. And I know how to deal with that because I'm very honest about it. The book I wrote, The Seres Agenda, has this final fourth edition has a very special, extensive technique section in the back that is designed so that when you read the story, you go through the book of the adventures of Car to go through to wake up on Earth to who they were and once they what they once knew that they were suppressed from knowing and how that was done, which is done off world. You find out that their journey. Well, let's see. I guess the best way to put it is what I'm going to share a little later on the program. If you stay listening, I will share with Art and everybody what I use and how I do it.
 
 [01:54:06] Art Bell:  
-Scott, what he asked for is proof.
+Scott, what do you ask for as proof?
 
 [01:54:10] R. Scott Lemriel:  
 Well, that's what I'm getting to.
@@ -1631,7 +1631,7 @@ Well, I can.
 Okay, go ahead.
 
 [02:08:36] R. Scott Lemriel:  
-I want to supply you with something and show you how to do it.
+In fact, I want to supply you with something and show you how to do it.
 
 [02:08:39] Art Bell:  
 Rather than yeah, but rather than covering my personal situation, please just give us some proof.

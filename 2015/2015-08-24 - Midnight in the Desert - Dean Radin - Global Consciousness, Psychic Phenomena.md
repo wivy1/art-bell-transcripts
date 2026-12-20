@@ -1486,7 +1486,7 @@ Dark Matter News. I'm Leo Ashcraft. Two scientists say they've discovered Atlant
 
 You never know what you're going to get when you open up a container of butter. Jan Castellano of Wildwood, Missouri, told TV station KSDK that she saw the image of Trump in her fresh tub of Earth Origins organic spread, and there is definitely a face there. It looks a little bit like SpongeBob, but possibly Trump. Take a look at the photos yourself at `DarkMatterNews.com`, and let us know if you see Trump in this tub of butter.
 
-[01:59:41] Unknown Speaker 1:  
+[01:59:41] Unknown Speaker 1 (recording):  
 Eins, zwo, drei, vier, fünf.
 
 [01:59:45] Leo Ashcraft:  

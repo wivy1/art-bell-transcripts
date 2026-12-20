@@ -509,16 +509,10 @@ And what are you willing to say? What kind of aircraft you fly now?
 Mm-hmm.
 
 [00:45:50] Art Bell:  
-Ooh, those are the new ones. Nice aircraft. So nice,
+Ooh, those are the new ones. Nice aircraft.
 
 [00:45:54] Captain Carl:  
-As a matter
-
-[00:45:54] Art Bell:  
-Of fact.
-
-[00:45:56] Captain Carl:  
-Loaded with all kinds of goodies.
+So nice, as a matter of fact. Loaded with all kinds of goodies.
 
 [00:45:58] Art Bell:  
 In that, in in what we just heard, Captain, you said at altitude, but you didn't say what altitude. What altitude, roughly, were you at?

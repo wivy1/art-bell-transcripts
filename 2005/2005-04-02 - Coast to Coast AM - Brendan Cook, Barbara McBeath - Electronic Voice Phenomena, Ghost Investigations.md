@@ -1752,6 +1752,15 @@ He's been cut open. All right.
 [02:18:44] Unknown Speaker 14 (recording):  
 You're in the bank right now. You're in customer service.
 
+[02:18:49] Unknown Speaker 15 (recording):  
+You didn't grab anything.
+
+[02:18:53] Unknown Speaker 15 (recording):  
+You didn't grab anything.
+
+[02:18:56] Unknown Speaker 15 (recording):  
+You didn't grab anything.
+
 [02:18:57] Art Bell:  
 Wait a minute. That's a woman's voice, isn't it?
 
@@ -1759,13 +1768,19 @@ Wait a minute. That's a woman's voice, isn't it?
 Yes.
 
 [02:19:02] Art Bell:  
-Oh, okay. You agree with that? I thought you were saying it was a man's voice. No, it's a woman's voice. He's cut off. Let's one more time.
+Oh, okay. You agree with that? I thought you were saying it was a man's voice. No, it's a woman's voice. He's been cut open. Let's—one more time.
 
 [02:19:09] Unknown Speaker 14 (recording):  
 You're in the bank right now. You're in customer service.
 
 [02:19:15] Unknown Speaker 15 (recording):  
-You enter. You enter. You enter.
+You didn't grab anything.
+
+[02:19:19] Unknown Speaker 15 (recording):  
+You didn't grab anything.
+
+[02:19:22] Unknown Speaker 15 (recording):  
+You didn't grab anything.
 
 [02:19:24] Art Bell:  
 Again, no relationship to anything around you that you knew of, right?

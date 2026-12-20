@@ -913,10 +913,22 @@ And you hear me say, "Is anyone down here?" And then this makes no sense, really
 [01:19:51] Art Bell:  
 I want to feed bugs. Ah, okay.
 
-[01:19:56] Brendan Cook (recording):  
+[01:19:56] Art Bell:  
+Oh, that's not—
+
+[01:19:57] Brendan Cook (recording):  
 Is anyone down here?
 
-[01:19:59] Art Bell:  
+[01:19:59] Unknown Speaker (recording):  
+No, it's a bug.
+
+[01:20:04] Unknown Speaker (recording):  
+No, it's a bug.
+
+[01:20:06] Unknown Speaker (recording):  
+No, it's a bug.
+
+[01:20:08] Art Bell:  
 Well, that's one of those that I'm not sure that's what I hear, and I don't know if it's as clear to me as that. One more time.
 
 [01:20:19] Brendan Cook (recording):  

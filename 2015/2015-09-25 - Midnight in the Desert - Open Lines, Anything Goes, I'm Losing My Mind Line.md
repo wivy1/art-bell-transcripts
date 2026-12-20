@@ -339,7 +339,7 @@ Ah, sure. But I mean, even before you tell it, I can tell you that you don't hav
 Well, that's yeah. That's kind of the gist of the story. I'm afraid.
 
 [00:32:16] Art Bell:  
-Yeah, I read minds, and that may make me a hybrid. But go ahead.
+Yeah, I read minds, and that may make me a hubrid. But go ahead.
 
 [00:32:21] Caller 6 (Craig):  
 Okay. So, and it is so nice to have you back on the air. And that was a very very scary show last night.

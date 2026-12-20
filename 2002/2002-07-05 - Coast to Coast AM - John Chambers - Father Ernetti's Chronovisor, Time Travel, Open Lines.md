@@ -807,7 +807,7 @@ There is no time,
 You travel then to what event?
 
 [01:15:03] Caller 3:  
-There, I've not traveled to any specific event. I would. It's not that kind of discipline. You don't go. Well, I'm going to go to, for instance, a starburst in the constellation Lyra.
+There, I've not traveled to any specific event. I wouldn't. It's not that kind of discipline. You don't go. Well, I'm going to go to, for instance, a starburst in the constellation Lyra.
 
 [01:15:15] Art Bell:  
 All right, then. All right, fine. Describe to me then what you felt, saw, or sensed when you did what you're talking about.

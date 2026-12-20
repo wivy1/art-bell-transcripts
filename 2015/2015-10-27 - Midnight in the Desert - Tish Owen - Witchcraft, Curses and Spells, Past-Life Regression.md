@@ -1508,7 +1508,13 @@ All right, so then you're not above if somebody comes to you and tells you, I do
 Well, I'm going to warn them though, and I'm going to tell them, yeah, you might want to think about this. I'm not going to do it for them. I will sell them the component, the components with which to do it, and I will send them away with a warning. And then their karma is in their own hands.
 
 [01:30:44] Art Bell:  
-I feel the same way. I warn people about shows like this, and if they don't want to listen, then they can go away. No problem.
+I feel the same way. I warn people about shows like this, and if they don't want to listen, then they can go away.
+
+[01:30:49] Tish Owen:  
+That's right.
+
+[01:30:50] Art Bell:  
+No problem.
 
 [01:30:50] Tish Owen:  
 That's right.

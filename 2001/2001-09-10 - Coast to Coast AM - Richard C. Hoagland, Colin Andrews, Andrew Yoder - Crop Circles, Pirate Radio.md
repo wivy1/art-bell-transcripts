@@ -204,7 +204,7 @@ Yeah, and the more we looked with the help of a lot of interesting people, I mea
 Well, I said at the top of the hour, and I say it again. I think it's the biggest story of the year for the following reason. A, I believe this could not have been made on the ground; that it was made from the air, and I think many have come to that same conclusion.
 
 [00:16:13] Richard C. Hoagland:  
-Well, Colin, of course, is you know did field work here. He spent like five days last week, literally in this field and a couple of others, looking in great detail, and he's got photographs and he has measurements and he's got you know ground truth and he's done interviews and he's going to have some real first.
+Well, Colin, of course, is you know did field work here. He spent like five days last week, literally in this field and a couple of others, looking in great detail, and he's got photographs and he has measurements and he's got you know ground truth and he's done interviews and he's going to have some real first-in information.
 
 [00:16:28] Art Bell:  
 Okay, that's coming up. But what I'm saying, Richard, and I wonder if you agree, is the following: if it was made from the air, then either it's them, or it's us. And when I say us, I mean as in U.S. military or British military or
@@ -1099,7 +1099,7 @@ This is from the Voice of Laryngitis, and this is a pirate that broadcasted thro
 They did this all on their own. Very creative stuff, folks. Listen very carefully. This is pretty wild stuff. Let's see, it's number five. Okay, here we go. You can tell they love the FCC.
 
 [01:24:23] Unknown Speaker 3 (recording):  
-Now, Piratebusters presents the case of the radio pusher who destroys young American lives for his own gain. Piratebusters presented in cooperation with Federal Communication Commission field offices in every city of the United States of America, the land of the free, home of the brave. Piratebusters, the only national program to bring you authentic FCC case histories. Piratebusters, an American crusade against criminal radio communications. Local FCC field office in Anytown, USA, where Tommy, the kid next door, is discussing a matter of life and death with FCC field office director J. Eager Heaver.
+Now, Pirate Busters presents the case of the radio pusher who destroys young American lives for his own gain. Pirate Busters presented in cooperation with Federal Communication Commission field offices in every city of the United States of America, the land of the free, home of the brave. Pirate Busters, the only national program to bring you authentic FCC case histories. Pirate Busters, an American crusade against criminal radio communications. Our story opens in the local FCC field office in Anytown, USA, where Tommy, the kid next door, is discussing a matter of life and death with FCC field office director J. Eager Heaver.
 
 [01:25:53] Tommy (recording):  
 Gee, Mister Heaver, I don't know where to begin.

@@ -209,7 +209,7 @@ Let's say that we went the electrical route here in this country.
 Right.
 
 [00:31:23] Gordon-Michael Scallion:  
-If we had gone, let's say, one of the technologies that Nikola Tesla had had our technology would have went in a different direction. We would have achieved very similar things. Just as just as is, we can use oil, or we can use coal, or nuclear. There are different ways of producing electricity. So, in this particular case, they went a different route technologically. The let me just read. I'll read you one paragraph from my book, which I think will answer that question. Sure. This is from page 260 and notes from the cosmos. The question that I had asked my dream guide was, " Who built the Great Pyramid?" The response was, " Atlanteans, in conjunction with Egyptians and Dariens. Adarians were a group of people that occupied portions of Russia and China, and they had moved into that land somewhere around twelve thousand six hundred years ago. Egyptians were already there as as a culture, and the Atlanteans began coming into that land because their own lands were were being destroyed slowly by earth changes, and so they had already been some some migrations into Egypt. And one of their prime spiritual leaders actually left Atlantis or Poseidia, specifically, which was one of the the islands, and he came and he to Egypt and acted as the the engineer for the site, and his name was Hermes. And Ra was one of the Dariens, and then there were the Egyptians, and so the combination of labor and engineering and technology came together to create this monument. The monument took a little less than a hundred years to to construct. And then my next question was, how does this machine work? The machine's purpose, as constructed, was multiple in design, bending was its focus.
+If we had gone, let's say, one of the technologies that Nikola Tesla had had our technology would have went in a different direction. We would have achieved very similar things. Just as just as is, we can use oil, or we can use coal, or nuclear. There are different ways of producing electricity. So, in this particular case, they went a different route technologically. The let me just read. I'll read you one paragraph from my book, which I think will answer that question. Sure. This is from page 260 and notes from the cosmos. The question that I had asked my dream guide was, " Who built the Great Pyramid?" The response was, " Atlanteans, in conjunction with Egyptians and Dariens. Adarians were a group of people that occupied portions of Russia and China, and they had moved into that land somewhere around twelve thousand six hundred years ago. Egyptians were already there as as a culture, and the Atlanteans began coming into that land because their own lands were were being destroyed slowly by earth changes, and so they had already been some some migrations into Egypt. And one of their prime spiritual leaders actually left Atlantis or Poseidia, specifically, which was one of the the islands, and he came and he to Egypt and acted as the the engineer for the site, and his name was Hermes. And Ra was one of the Dariens, and then there were the Egyptians, and so the combination of labor and engineering and technology came together to create this monument. The monument took a little less than a hundred years to to construct. And then my next question was, how does this machine work? The machine's purpose, as constructed, was multiple in design, bending time was its focus.
 
 [00:33:47] Art Bell:  
 Bending time,
@@ -221,7 +221,7 @@ So as to provide a process for initiation. However, the manner in which this was
 Destroyed Atlantis? All right, you said Earth changes. I mean, did it virtually sink beneath the sea? What happened?
 
 [00:35:17] Gordon-Michael Scallion:  
-Several levels of changes. The time period that of the of its sinking is from my dream voyages and my inner work closely resembles what Plato says in his his book The Critias, where he talks about the sinking of Atlantis in a day. What I did, I did a lot of work in trying to figure out exactly where it was. Originally, it was a very large landmass that kind of straddled the Americas on the west, Africa on the east, extending you know Easter Island not Easter Island but the Canaries, and then moving all the way up into where the Med would be.
+They went through several levels of changes. The time period that of the of its sinking is from my dream voyages and my inner work closely resembles what Plato says in his his book The Critias, where he talks about the sinking of Atlantis in a day. What I did, I did a lot of work in trying to figure out exactly where it was. Originally, it was a very large landmass that kind of straddled the Americas on the west, Africa on the east, extending you know Easter Island not Easter Island but the Canaries, and then moving all the way up into where the Med would be.
 
 [00:36:04] Art Bell:  
 That's a lot of land.
@@ -248,7 +248,7 @@ It all. That
 Man knew it then. What that? The man at the Coral Castle knew and utilized the same technology.
 
 [00:37:50] Gordon-Michael Scallion:  
-Yeah. And he was you know a spindly man. Ed was all of 95 pounds, and yet he he constructed 80, 100, 120 ton structures, you know, by himself. But he discovered that same the same secret, the same technology, and Tesla did too. And I have no doubt that that Tesla knew exactly how the how the energy system of the worked, and unfortunately, he didn't figure how to put a meter on it to charge. He saw he saw it as a gift to humanity. Westenhous, you know, who was backing him, needed some way of making it a profitable. And that's really where the division was. That's where his technology stopped. In other words, if we
+Yeah. And he was you know a spindly man. Ed was all of 95 pounds, and yet he he constructed 80, 100, 120 ton structures, you know, by himself. But he discovered that same the same secret, the same technology, and Tesla did too. And I have no doubt that that Tesla knew exactly how the energy system of the Earth worked, and unfortunately, he didn't figure how to put a meter on it to charge. He saw he saw it as a gift to humanity. Westenhous, you know, who was backing him, needed some way of making it a profitable. And that's really where the division was. That's where his technology stopped. In other words, if we
 
 [00:38:37] Art Bell:  
 Can't get a meter on it, we don't want it.
@@ -329,7 +329,7 @@ That's what I was about to say.
 And so they they wanted to construct a this temple of initiation where individuals could come and through training learn how to develop their what we would call today our our higher intuitive skills. The device itself would enable communications with other worlds, not only other physical worlds such as in the Sirius sun system or the Pleiades, but other worlds in the in the Earth, and so an initiate would be one who would who have perfected these seven levels of consciousness. And so there were various schools of training, various temples of training, and then when you were ready, you would go with one of the priests and you would enter into this chamber. And the chamber was not in the king's chamber or the queen's chamber; those were the operating rooms where the controls were, functions and and the and the the ascending and descending passageways and the grand hall. All of those were part of the machinery that was in there. But beneath the Great Pyramid were the control rooms for the operators, and when the machine functioned, and this would function at certain key times, as recorded in the Queen's Chamber. The Queen's Chamber has a has a niche in the wall, which they have not been able to figure out what it's all about. It's a it's a it's carved into the wall, and looks like it was sawed into it. It's one of those enigmas. What was this for? What it was for was to indicate the times when communications was possible. So the machine was charged with a gas, and the gas would would fill these chambers, the instrument and the Grand hall would function and tune itself, and it would then connect somebody down below, underneath the pyramid. And if you were able to achieve the right vibration, right meditative state, you would be able to enter in this time stream. And in the time stream, you would be able to know who you really were, who you were in the past life, glimpses of the future. so that was one mode of of this. There were several other modes that it was used for as well. One of those was was what Carl Jung calls the collective consciousness, the universal mind.
 
 [00:45:40] Art Bell:  
-Your impression, though, is that all of this was created by I guess the word is indigenous to Earth without outside help, or was there outside help?
+Your impression, though, is that all of this was created by beings, I guess the word is indigenous to Earth without outside help, or was there outside help?
 
 [00:45:51] Gordon-Michael Scallion:  
 The the outside help that came came before the the technology, which was being able to facet crystals in such a fashion, and to focus it in such a fashion, and align it in such a way that it would create incredible amounts of energy. Now that was given to them some thirty five thousand years ago by visitors who came from the Pleiades. So you know this reads like a UFO science fiction novel, but I just pass the information through as I receive it, and and in time eventually will you know will lead to whether there's any fact to this. But many of the things that I receive from those sessions have proven out so far. As more and more discoveries are coming to the surface, we begin to see it. You
@@ -863,8 +863,8 @@ Yes.
 [01:53:00] Art Bell:  
 That, in other words, are there wars in our future? Are they going to be over oil, water? What will we fight about if we fight, or will it all stop?
 
-[01:53:15] Gordon-Michael Scallion:  
-I would wish that this new millennium would mean that we would never have another war, we would never have another terrorist, we would never, we wouldn't see shootings in schools of our children, by children. However, I know that the speed that the planet is running right now, going faster and faster, that we're heading for some place in destiny where there'll be great changes, and wars have been have been part of our lifestyle forever. Right. In the future, however, if I look past the year 2012, I don't see that. I see a time period where there isn't this kind of wars, but I do, I still see a war. There's a screen of that war, and it's still there, and it doesn't go away. And it, you know, it starts off in Turkey and and goes to the Middle East. I don't know when. I just see it. I see it as one of those middle screens, which means that it hasn't gone away. But that could disrupt oil. But the next technology that will come after the fuel cell will be magnetic in nature. Magnetically, devices that are magnetically driven, but they're induced by an energy system contained within the Earth. It's like riding on the Earth's magnetic field. Right. Right. And so, since the magnetic field is all over the Earth, it's a simple matter of riding it and coupling to that energy.
+[01:53:13] Gordon-Michael Scallion:  
+You know, as an idealist, I would wish that this new millennium would mean that we would never have another war, we would never have another terrorist, we would never, we wouldn't see shootings in schools of our children, by children. However, I know that the speed that the planet is running right now, going faster and faster, that we're heading for some place in destiny where there'll be great changes, and wars have been have been part of our lifestyle forever. Right. In the future, however, if I look past the year 2012, I don't see that. I see a time period where there isn't this kind of wars, but I do, I still see a war. There's a screen of that war, and it's still there, and it doesn't go away. And it, you know, it starts off in Turkey and and goes to the Middle East. I don't know when. I just see it. I see it as one of those middle screens, which means that it hasn't gone away. But that could disrupt oil. But the next technology that will come after the fuel cell will be magnetic in nature. Magnetically, devices that are magnetically driven, but they're induced by an energy system contained within the Earth. It's like riding on the Earth's magnetic field. Right. Right. And so, since the magnetic field is all over the Earth, it's a simple matter of riding it and coupling to that energy.
 
 [01:54:52] Art Bell:  
 Okay, well that begins to move toward what we began with tonight-Tesla technology.
@@ -1005,7 +1005,7 @@ I'll tell you what, there's a big party going on out there. You got to see New Y
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [02:06:36] Art Bell:  
-It is, and we're all on a ride right now. Can't you feel it? It's everywhere around you. You can feel it. It's electric. by the way, the electricity is still on out there. We'll get back to Gordon Michael Scallion going to the phones next. How's your internet provider? Now I'm not talking about Y2K problems. I'm talking about normal times, which, by the way, they are right now. And even in normal times, an awful lot of Y2K, Y2K, awful lot of internet providers out there serve up something less than ideal. Actually, totally foul connections, slow speeds, non-connectivity, people who won't help you when you call and tell tell you generally tell you it's your fault. Call us when you've got it fixed. that kind of thing. Mindspring is such a better place to be. If you would like to email me, that's where you're going to find me, Art Bell. That's me, A R T B E L L at mindspring. dot com. And you ought to be there too. They've got the fast connections, reliable connections, good people. They've got the Spaminator. Now, the Spaminator is something that will eliminate all the crap from your email box. All the unsolicited ads and x-rated stuff, all gone. You want your kids seeing that anyway? Do you? So please listen to me when I tell you it's a better place. And if you buy one month from them, when you mention my name, Art Bell, they'll give you two months free. And the only way they can do that is if you're absolutely sure you're going to stick around, and they are. So call them, even now at 1-888-677-7464. That's 1-888-677-7464.
+It is, and we're all on a ride right now. Can't you feel it? It's everywhere around you. You can feel it. It's electric. by the way, the electricity is still on out there. We'll get back to Gordon Michael Scallion going to the phones next. How's your internet provider? Now I'm not talking about Y2K problems. I'm talking about normal times, which, by the way, they are right now. And even in normal times, an awful lot of Y2K, Y2K, awful lot of internet providers out there serve up something less than ideal. Actually, totally foul connections, slow speeds, non-connectivity, people who won't help you when you call and tell tell you generally tell you it's your fault. Call us when you've got it fixed. that kind of thing. Mindspring is such a better place to be. If you would like to email me, that's where you're going to find me, Art Bell. That's me, A R T B E L L at mindspring. dot com. And you ought to be there too. They've got the fast connections, reliable connections, good people. They've got the Spaminator. Now, the Spaminator is something that will eliminate all the crap from your email box. All the unsolicited ads and x-rated stuff, all gone. You don't want your kids seeing that anyway, do you? So please listen to me when I tell you it's a better place. And if you buy one month from them, when you mention my name, Art Bell, they'll give you two months free. And the only way they can do that is if you're absolutely sure you're going to stick around, and they are. So call them, even now at 1-888-677-7464. That's 1-888-677-7464.
 
 [02:09:11] Art Bell:  
 By the way, everybody, Gordon Michael Scallion's book, Notes from the Cosmos, is available. I would assume in stores and `Amazon.com` and all the usual places. Is that still true, Gordon?
@@ -1256,7 +1256,7 @@ Interesting time to be alive, isn't it? It's here, and it's coming to where I am
 Me see if I can decipher my own handwriting, and we'll look at a few of the other predictions made. Let's see, number thirty made in 1998 for 1999 was terrorism from Iraq in 99. I'm going to put a question mark because that is a question mark. We never know, do we? Number thirty one is Hillary runs for president, bonk, but close, close but no cigar. Sorry about that. I couldn't resist. Close but no cigar. She's running for the Senate. Number thirty two, we will all finally receive pay for our widgets, our money back for our widgets. Remember the widget guy? Well, Bonk, we have not. Although he tried to contact me recently, and I said, "Well, have you followed through on your promise?" And I get nothing in return. On number thirty-three, Area 51 is found to be nothing but a smokescreen. Bonk, it's still there, and it's still doing its thing. Number thirty. In fact, if anything, we kind of dug up a little piece of proof here recently with the telephone outage we had. Remember that? We've got that document up there. Go look yourself. It says Area 51, along with a little of Las Vegas. On number thirty-four was invasion of the Middle East by the USA. Bonk, we did not do that. That things are looking rather peaceful over there at the moment. Number thirty-five, an entire family of Bigfoot. Or would it be big feet, or Bigfoots would be discovered? Well, either way, bonk. Wrong. Number thirty-six, the air war with Iraq continues all year long. Ding, ding, ding, ding, ding, ding. A big ding on that one. Number thirty-seven, our blessed Constitution to be done away with. Bonk. That one's made every year, and sure enough, the Constitution remains in full force. Number thirty-eight, A general fizzle.
 
 [02:39:48] Art Bell:  
-Ding, ding, ding, ding. So far, all right. Somebody caught that one. I think we'll know more about that next week. Now, number thirty-nine, Air Force One will crash. Bonk! It did not crash, although it had a close encounter, a very close encounter. Number forty, a major city destroyed by a weapon of mass destruction. Well, we've got a little time to go yet, but so far, bonk, and we're going to leave that as a hopeful bonk. Now, let me see. Number forty-one is Harley Davidson. Somebody's going to buy Harley Davidson now. I'm going to have to put a question mark by that. I don't think anybody's bought Harley, but I heard something about Harley. I can't recall what it was. A number forty two Star Trek, the final year for Star Trek. Bonk. Star Trek is never going to end. Star Trek will go on all our lives. Number forty three, a change in our constitution. Bonk. No change that I know of, unless you consider the continued erosion of it, perhaps. A number forty four, Y two K, the media event of the year. Well, now that's a different story. Even if the ding I gave as the general fizzle is true. Was it the story of the year? At the beginning of the year, it certainly was. Later on, not. So I'm giving that a ding and a bonk. It was. It was kind of both. And then forty-five, and I'll stop here for a while. The prophecy, or a prophecy, now a single prophecy of Edgar Cayce comes true.
+Ding, ding, ding, ding. So far, all right. Somebody caught that one. I think we'll know more about that next week. Now, number thirty-nine, Air Force One will crash. Bonk! It did not crash, although it had a close encounter, a very close encounter. Number forty, a major city destroyed by a weapon of mass destruction. Well, we've got a little time to go yet, but so far, bonk, and we're going to leave that as a hopeful bonk. Now, let me see. Number forty-one is Harley Davidson. Somebody's going to buy Harley Davidson now. I'm going to have to put a question mark by that. I don't think anybody's bought Harley, but I heard something about Harley. I can't recall what it was. A number forty two Star Trek, the final year for Star Trek. Bonk. Star Trek is never going to end. Star Trek will go on all our lives. Number forty three, a change in our constitution. Bonk. No change that I know of, unless you consider the continued erosion of it, perhaps. A number forty four, Y two K, the media event of the year. Well, now that's a different story. Even if the ding I gave as the general fizzle is true. Was it the story of the year? At the beginning of the year, it certainly was. Later on, not. So I'm giving that a ding and a bonk. It was. It was kind of both. And then forty-five, and I'll stop here for a while. The prophecy, or a prophecy, no, a single prophecy of Edgar Cayce comes true.
 
 [02:41:45] Art Bell:  
 I think that's a bonk, but I don't know. I would have to talk to the Cayce Foundation. I'm putting a question mark by that one. Maybe some of you can help me out. So there you have it, and we will continue to go through list from last year shortly, but I will now commence to take new predictions, and I will resume that at number forty-four. So, if you have a prediction to make when you call, with whatever you want to say, I will record it, assign it a number. Remember, you can make only one prediction. It can only be made on the phones, not by email, not by fax, not by carrier pigeon. You've got to make it here on the phones, so everybody can hear it. On my international line, you're on the air. Hi. Hello.
@@ -1450,10 +1450,10 @@ I wanted to talk to Art.
 Well, this is Art.
 
 [02:48:55] Caller 6:  
-It
+It is Art?
 
 [02:48:56] Art Bell:  
-Is Art. Yes. A little harried, but Art. Turn off the radio.
+Yes. A little harried, but Art. Turn off the radio.
 
 [02:49:01] Caller 6:  
 Please turn off the radio. Yeah,
@@ -1468,19 +1468,28 @@ Yeah. Do you know him?
 Bad Ken Sander. Bad, bad, bad. Anyway, listen, we don't have a lot of time. So what's on your mind?
 
 [02:49:18] Caller 6:  
-He
+He keeps yelling it. Okay. Well, Ken wanted me to ask you if you know him.
 
-[02:49:18] Caller 6:  
-Keeps yelling it. Okay. Well, Ken wanted me to ask you if you know him. No. You don't. No. He doesn't know you. was it,
+[02:49:25] Art Bell:  
+No.
 
-[02:49:32] Art Bell:  
-Huh?
+[02:49:26] Caller 6:  
+You don't?
+
+[02:49:27] Art Bell:  
+No.
+
+[02:49:28] Caller 6:  
+He says he doesn't know you.
+
+[02:49:30] Art Bell:  
+Okay, that was it, huh?
 
 [02:49:33] Caller 6:  
-Well, pretty much. All right.
+Well, pretty much.
 
 [02:49:35] Art Bell:  
-Well, I appreciate your call. Thank you. Do I know somebody? Ken Sander, not that I know of. I'm still kind of thinking that in New York, where the ball came down, it was kind of Americana. I mean, the ball came down with all these tetrahedral swirling things, and when it came down, it looked like it came down right over the Discover Card sign. And I thought, yeah, that's us. West of the Rockies, you're on the air. Hello.
+All right. Well, I appreciate your call. Thank you. Do I know somebody? Ken Sander, not that I know of. I'm still kind of thinking that in New York, where the ball came down, it was kind of Americana. I mean, the ball came down with all these tetrahedral swirling things, and when it came down, it looked like it came down right over the Discover Card sign. And I thought, yeah, that's us. West of the Rockies, you're on the air. Hello.
 
 [02:50:12] Caller 7 (Ron):  
 Hello, Art.
@@ -1501,7 +1510,19 @@ And excuse me, I got to pull my headphone out.
 Yes, you do. Same radio thing. No feedback, but definitely brain confusing here. Okay. Well, thank you very much. Happy New Year. And you.
 
 [02:50:31] Caller 7 (Ron):  
-And I want to really praise you for hanging in there and giving us the truth as you see it throughout these times, or at least giving the people the opportunity present what they see. And it's just a big open forum. That's it. Yeah, and that's the only way we're going to find out the truth is if we're given the information to figure it all out with. You want to make a prediction? Yes, I do. All right. Number four now. Has to do with a part of your problem of being a media and presenting the truth, people are going to take potshots at you, so to speak, with propaganda and such. I think the whole Heaven's Gate hailbop thing was a perfect example of that.
+And I want to really praise you for hanging in there and giving us the truth as you see it throughout these times, or at least giving the people the opportunity present what they see. And it's just a big open forum. That's it. Yeah, and that's the only way we're going to find out the truth is if we're given the information to figure it all out with.
+
+[02:50:51] Art Bell:  
+Do you want to make a prediction?
+
+[02:50:53] Caller 7 (Ron):  
+Yes, I do.
+
+[02:50:54] Art Bell:  
+All right. Number four now.
+
+[02:50:56] Caller 7 (Ron):  
+It has to do with a part of your problem of being a media person and presenting the truth, people are going to take potshots at you, so to speak, with propaganda and such. I think the whole Heaven's Gate hailbop thing was a perfect example of that.
 
 [02:51:12] Art Bell:  
 I know
@@ -1729,7 +1750,7 @@ Off. All right, Richard. True, even down your prediction, you're incredible. Tha
 Happy New Year, everybody.
 
 [03:09:51] Art Bell:  
-Take care, my friend. And he is now about as you are in the Mountain Time Zones, nine to about seven and one half minutes away from the Millennium as it continues to flash across our continent. Not not just America, but Canada and the Americas generally. It is a very exciting time, boy. I'll tell you, just nothing but good news so far. Lots of partying, no lights going out, no crashing, no terrorist actions that I can see. Absolutely nothing. I mean, a really thing is happening, and let us all cross our fingers and see that it continues to happen. On the international line, you're on the air. Hi, hi, Art. Yes,
+Take care, my friend. And he is now about as you are in the Mountain Time Zones, nine to about seven and one half minutes away from the Millennium as it continues to flash across our continent. Not not just America, but Canada and the Americas generally. It is a very exciting time, boy. I'll tell you, just nothing but good news so far. Lots of partying, no lights going out, no crashing, no terrorist actions that I can see. Absolutely nothing. I mean, a really good thing is happening, and let us all cross our fingers and see that it continues to happen. On the international line, you're on the air. Hi, hi, Art. Yes,
 
 [03:10:41] Caller 8 (David):  
 My name is David. I'm in Osaka right now, Osaka, Japan. Yes.
@@ -1845,7 +1866,7 @@ You must have bought that before you left.
 I bought that in Florida. I was in West Palm Beach visiting family for Christmas, and it's an excellent book. Very interesting reading. Thank you very much. It
 
 [03:14:16] Art Bell:  
-Is, and then take care. From from Japan. All right. Well, listen here, everybody in the in the Mountain Time Zone. You got about I don't know about three minutes, and the new millennium is going to come roaring across the Rockies. That's my wife, and I I think she's getting in the picture. In a minute, let me ensure that she gets into the picture. There you are. All right, we just took one. That's Ramona. Kansas City? Are you kidding? Kansas City. I mean, I I could. St. Louis, yes. Kansas City, maybe. But Kansas City prevailing. luck, everybody out there following that one.
+Is, and then take care. From from Japan. All right. Well, listen here, everybody in the in the Mountain Time Zone. You got about I don't know about three minutes, and the new millennium is going to come roaring across the Rockies. That's my wife, and I I think she's getting in the picture. In a minute, let me ensure that she gets into the picture. There you are. All right, we just took one. That's Ramona. Kansas City? Are you kidding? Kansas City. I mean, I I could. St. Louis, yes. Kansas City, maybe. But Kansas City prevailing. Good luck, everybody out there following that one.
 
 [03:15:03] Unknown Speaker 19:  
 There's a storm on it though.
@@ -1860,13 +1881,10 @@ AM 840 KXNT.
 Your local goodwill needs to be North Las Vegas, where we not only bring you the best local news, we bring you the world.
 
 [03:15:35] Unknown Speaker 18:  
-Six, five, four, three, two. And
+Six, five, four, three, two.
 
 [03:15:45] Rick Lindsay:  
-Here the fireworks. Utah took its loss in 1999 with the Olympic scandal, and a lot of people are hoping to put that behind them and move ahead. But mostly right now, just a great big
-
-[03:15:54] Unknown Speaker 20:  
-Party in downtown Salt Lake City. Now back to CBS News correspondent Dan Raviv in Times Square.
+And here are the fireworks. Utah took its lumps in 1999 with the Olympic scandal, and a lot of people are hoping to put that behind them and move ahead. But mostly right now, just a great big party in downtown Salt Lake City. Now back to CBS News correspondent Dan Raviv in Times Square.
 
 [03:16:00] Dan Raviv:  
 Rick Lindsay live in Salt Lake City. Now to NORAD, the Air Defense Command, not normally open to visitors. There in Colorado, CBS News reporter Lee Frank with a live report.
@@ -1874,13 +1892,13 @@ Rick Lindsay live in Salt Lake City. Now to NORAD, the Air Defense Command, not 
 [03:16:09] Lee Frank:  
 American and Russian military officers who ten hours ago shared celebrating midnight Moscow time now together commemorate midnight U.S. Mountain time. Former superpower enemies are sitting side by side, sharing information about any long-range missile launches to avoid any millennium misunderstanding. The U.S. Air Force checking more than 60 bases worldwide has found four minor problems. The most critical time for military systems was seven hours ago, zero hours Greenwich Mean Time. But concerns will continue through the rest of the time zone rollovers and for days to come in the new year 2000. Live at Peterson Air Force Base, Colorado, Lee Frank, CBS News.
 
-[03:16:48] Unknown Speaker 21:  
+[03:16:48] Dan Raviv:  
 President Clinton led the celebrations in Washington.
 
 [03:16:51] Bill Clinton (recording):  
 If we want the story of the 21st century to be the triumph of peace and harmony, we must embrace our common humanity and our shared destiny.
 
-[03:17:02] Unknown Speaker 21:  
+[03:17:02] Dan Raviv:  
 There on the Mall, CBS News White House correspondent Peter Maer took it all in.
 
 [03:17:09] Peter Maer:  
@@ -2921,10 +2939,10 @@ Ah, I don't know. Quite a bit. I don't know. It's kind of seems like they're jus
 Oh, no, no. We we we love truck drivers. I live I live out here in the middle of the desert. If it wasn't for truck drivers, I wouldn't have a damn thing out here. Even toilet paper. We need you. Yes.
 
 [03:59:54] Caller 22 (Todd):  
-Well, I mean, there's, you know, just like there's a few bad truck drivers.
+Well, I mean, there's, you know, just like there's a few bad truck drivers. There's, you know, you only hear the words of the ones that are...
 
 [04:00:03] Art Bell:  
-Bad truck drivers are the truck drivers that, when there's only two lanes, there's two trucks and they they go side by side. Those are bad truck drivers. With about a million cars behind them, and I know that they're talking on the CB, going. You've never done that, have you?
+The only bad truck drivers are the truck drivers that, when there's only two lanes, there's two trucks and they they go side by side. Those are bad truck drivers. With about a million cars behind them, and I know that they're talking on the CB, going. You've never done that, have you?
 
 [04:00:23] Caller 22 (Todd):  
 Ah. Yeah. I can't really tell you if I have or not.
@@ -3029,13 +3047,16 @@ We bring you the best local news. We bring you...
 Hollywood sign is lit up in multiple colors.
 
 [04:02:48] Unknown Speaker 29:  
-It is the Hollywood sign as never seen before in this city, lit up by lasers and lights, and the cheering of people here at the Paramount Studios in Hollywood and across the city at civic celebrations all over this far-flung city, Hollywood in Technicolor, lit up, dotted with color and lasers, as this city has never seen it before. The new millennium has reached Hollywood with New Year's festivities on the Las Vegas Strip. Here's Steve Futterman in Las Vegas.
+It is the Hollywood sign as never seen before in this city, lit up by lasers and lights, and the cheering of people here at the Paramount Studios in Hollywood and across the city at civic celebrations all over this far-flung city, Hollywood in Technicolor, lit up, dotted with color and lasers, as this city has never seen it before. The new millennium has reached Hollywood.
+
+[04:03:26] Unknown Speaker 30:  
+With New Year's festivities on the Las Vegas Strip, here's Steve Futterman in Las Vegas.
 
 [04:03:33] Steve Futterman:  
-While they're celebrating here as well on the Las Vegas Strip, you may hear the crowd in the background. The Las Vegas Strip has been shut down for several hours as tens of thousands of people gathered here, and one of the final seconds were being counted down, you could hear the crowd chanting five, four, three, two, one. Some fireworks went off, but just a celebration going on here in Las Vegas. Now, last year there were some disturbances after the new year began. So far, though, police say there have been no problems. There have also been no computer problems, major computer problems that is, anywhere throughout the world.
+While they're celebrating here as well on the Las Vegas Strip, you may hear the crowd in the background. The Las Vegas Strip has been shut down for several hours as tens of thousands of people gathered here, and one of the final seconds were being counted down, you could hear the crowd chanting five, four, three, two, one. Some fireworks went off, but just a celebration going on here in Las Vegas. Now, last year there were some disturbances after the new year began. So far, though, police say there have been no problems.
 
-[04:04:07] Unknown Speaker 30:  
-Let's get the latest from the Y2K desk and CBS News correspondent Barry Bagnato.
+[04:04:02] Unknown Speaker 30:  
+There have also been no computer problems, major computer problems, that is, anywhere throughout the world. Let's get the latest from the Y2K desk and CBS News correspondent Barry Bagnato.
 
 [04:04:12] Barry Bagnato:  
 The crisis that wasn't. That's what Y2K has turned out to be, at least so far. Some power plants experienced glitches, but nothing major. In fact, no American utility has reported an outage. Trains and planes are operating normally. ATMs are dispensing money. White House Y2K coordinator John Koskinen warns developing countries may not yet be out of the woods.
@@ -3791,7 +3812,7 @@ Two K. Of course it didn't. That's a lot of power failures that have nothing to 
 That's what I said.
 
 [04:32:13] Art Bell:  
-Well, would they lie
+Well, would they lie to us?
 
 [04:32:16] Caller 31 (Jeff):  
 You want to know the truth?

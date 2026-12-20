@@ -3413,7 +3413,13 @@ Yeah.
 And that's actually my book. I'm really excited. I wrote a book.
 
 [02:17:35] Art Bell:  
-Yeah. Oh, you did. Oh, you wrote a book.
+Yeah. Oh, you did?
+
+[02:17:35] Dallas Thompson:  
+It's not just about Hollow Earth.
+
+[02:17:36] Art Bell:  
+Oh, you wrote a book?
 
 [02:17:37] Dallas Thompson:  
 Yes, I wrote a bestseller, by the way.

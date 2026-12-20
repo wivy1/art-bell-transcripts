@@ -36,10 +36,10 @@ It's the one thing we all fear the most.
 It may not, Mark, resonate with the general public. But if you're a radio guy, Dead Air has more than a ring to it. It sends a chill down your spine, right?
 
 [00:16:26] Caller 1 (Mark):  
-Yes. A couple of things, Art. I'd like to recommend for if you do open lines next week, a special line for hybrids. Maybe there's a hybrid gone rogue that would be willing to speak to us.
+Yes. A couple of things, Art. I'd like to recommend for if you do open lines next week, a special line for hubrids. Maybe there's a hubrid gone rogue that would be willing to speak to us.
 
 [00:16:40] Art Bell:  
-Oh, you can be sure of it, Mark. There are probably legions of hybrids out there, just probably dying to call in.
+Oh, you can be sure of it, Mark. There are probably legions of hubrids out there, just probably dying to call in.
 
 [00:16:50] Caller 1 (Mark):  
 Great. And about 30 years from now, I think there'll be a fifty-kilometer no-man zone along any land bordering with the northern Pacific Ocean due to Fukushima.

@@ -217,7 +217,7 @@ Okay, I just want to tell you about a story that a friend and I, I guess I was a
 An arm.
 
 [00:24:42] Caller 6 (Steve):  
-And she starts dancing around and swinging this thing, then she pulled, puts that back in. She put, puts in, pulls out like a leg, and she's doing the same thing. And so we were sure it wasn't like a mannequin or anything because I don't think it was like flexible like that. It was like really crazy. And my friend said, "Well, you want to go check her out?" So absolutely not because I, you know, I swear it was like a body this woman had cut up and she was like swinging and dancing around. And she, I don't know how long she did this for, but we just sat there and watched it. First of all, my friend said, "You ain't gonna believe what."
+And she starts dancing around and swinging this thing, then she pulled, puts that back in. She put, puts in, pulls out like a leg, and she's doing the same thing. And so we were sure it wasn't like a mannequin or anything because I don't think it was like flexible like that. It was like really crazy. And my friend said, "Well, you want to go check her out?" So absolutely not because I, you know, I swear it was like a body this woman had cut up and she was like swinging and dancing around. And she, I don't know how long she did this for, but we just sat there and watched it. First of all, my friend said, "Man, you ain't gonna believe what I'm seeing."
 
 [00:25:17] Art Bell:  
 Anybody consider calling 911? I mean, when you're waving arms and legs around in the air, this usually means something.

@@ -2220,7 +2220,7 @@ This is coast to coast with Art Bell
 [02:18:01] Unknown Speaker 4 (recording):  
 Afternoons at three. It's the Dan Yorke Show on WPRO. Give him a week and you'll be hooked on AM six thirty WPRO.
 
-[02:18:09] Unknown Speaker 5 (recording):  
+[02:18:09] Ross Mitchell (recording):  
 This is coast to coast AM with Art Bell on the Premiere Radio Network.
 
 [02:18:35] Art Bell:  
@@ -2400,7 +2400,7 @@ Caller, anything else?
 [02:31:50] Caller 5 (Steve):  
 Well, yes. If I may ask one more question, it's regarding the I believe the mummy's name was Harvey. Oh, the
 
-[02:31:58] Unknown Speaker 6:  
+[02:31:58] Unknown Speaker 5:  
 Herbie.
 
 [02:31:59] David Brin:  

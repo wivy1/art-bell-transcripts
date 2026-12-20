@@ -631,16 +631,10 @@ All right, thank you. Well, any technology that we don't understand is as magic 
 Yeah, I mean, you know, that's the typical response to it. You know, so I'm
 
 [00:59:09] Art Bell:  
-Sure some of the optical cloaking that you talked about earlier, if somebody were to observe it, to them, it would be, as you said, a ghost ship
-
-[00:59:17] Marshall Barnes:  
-Or
-
-[00:59:18] Art Bell:  
-Magic. It would appear as magic. Well,
+Sure some of the optical cloaking that you talked about earlier, if somebody were to observe it, to them, it would be, as you said, a ghost ship or magic. It would appear as magic.
 
 [00:59:19] Marshall Barnes:  
-Actually, I'll tell you a little quick, funny story about that. When we first started messing around with this invisibility stuff, we actually start to we could when we would see things start to look transparent that we knew were there and we knew were solid. We actually start to feel like you know get a sick feeling in our stomach. You know, it was strange. It actually had a physical effect on us.
+Well, actually, I'll tell you a little quick, funny story about that. When we first started messing around with this invisibility stuff, we actually start to we could when we would see things start to look transparent that we knew were there and we knew were solid. We actually start to feel like you know get a sick feeling in our stomach. You know, it was strange. It actually had a physical effect on us.
 
 [00:59:40] Art Bell:  
 Disorienting. Yeah, I'm
@@ -796,19 +790,10 @@ Hi, Brian.
 I was in the Navy for some time, and I had a lot of friends that were in the intelligence community in the Navy, and spent a lot of time on aircraft carriers. And I had a lot of them tell me that there was ways of pumping RF through the ship. I don't know; they had a a maze of tubes that were kind of square, gray tubes they had on the ship that they said could actually change the configuration of the ship as it would appear on radar. Not, you know, not we didn't disappear or anything like that, of course. But, but they said that they had ways that they could pump RF through the ship to where it would change the configuration, where it would end up looking like four or five different boats, or it would look like a trawler or a cargo ship.
 
 [01:09:38] Art Bell:  
-When
-
-[01:09:38] Marshall Barnes:  
-Was
-
-[01:09:38] Caller 10 (Brian):  
-This?
-
-[01:09:38] Art Bell:  
-When was
+When was this? When was this?
 
 [01:09:39] Caller 10 (Brian):  
-This? This was eighty-one through eighty-five.
+This was eighty-one through eighty-five.
 
 [01:09:42] Marshall Barnes:  
 Now, see, that's that that is an outgrowth of what allegedly they were trying to do at the Philadelphia experiment in terms of the radar stuff, right? Because they were trying, they were going for both optical and radar visibility, and because radar was big in World War II, I mean that's when all the developments in radar really start to take off,

@@ -685,7 +685,7 @@ Good night.
 [00:36:57] Art Bell:  
 Good night. We'll be right back.
 
-[00:37:31] Unknown Speaker 1 (recording):  
+[00:37:31] Ross Mitchell (recording):  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies may call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at 775-727-1222, and the wild card line is 775-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is Premiere Radio Networks.
 
 [00:39:26] Ross Mitchell (recording):  
@@ -1216,7 +1216,7 @@ Yeah. But that doesn't give anything away. We're in the West, and it's a ranch.
 [01:16:03] Art Bell:  
 Well, hold it, hold it right there. That'll do. That'll more than do. Well, this is going to be an interesting night, if we really do all want to know who they are, why they're here, and why, in God's name, I hope that's not a pun, they have a right to be doing what they're doing to us. Major Dames is my guest. PSI TECH Dames. And by the way, if you'll get out a pencil and a paper, the PSI TECH Corporation has released videotapes that will allow you - that's right, you - to remote view if you wish to. Something you might want to think about very hard. Get out paper and pencil. I'll tell you how to get them.
 
-[01:17:12] Unknown Speaker 1 (recording):  
+[01:17:12] Ross Mitchell (recording):  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies may call Art toll-free by dialing 1-800-618-8255. If you're east of the Rockies, the toll-free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at 775-727-1222, and the wildcard line is 775-727-1295. When you get through, let it ring and Art will answer your call in order on the air. This is Premiere Radio Networks.
 
 [01:18:41] Ross Mitchell (recording):  
@@ -1717,7 +1717,7 @@ Choose the spot.
 [01:57:53] Art Bell:  
 I've got you. Hold on. Now I wouldn't guess that one in a million years. And yet, as you listen to it, maybe a part of you knows that Ed's right. The bait, the understanding, the demonstration. The bait. I'm Art Bell, and this is Coast to Coast AM. We're not done. We'll go to the phone shortly. Ed Dames is my guest. Don't touch that dial.
 
-[01:58:43] Unknown Speaker 1 (recording):  
+[01:58:43] Ross Mitchell (recording):  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies may call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at 775-727-1222, and the wild card line is 775-727-1295. When you get through, let it ring and Art will answer your call in order on the air. This is Premiere Radio Networks.
 
 [02:00:04] Ross Mitchell (recording):  
@@ -2326,7 +2326,7 @@ I haven't really given that that much thought. However, you'd have to sit down w
 [02:37:23] Art Bell:  
 Well, thank you very much. Ed, hold on. I thought it was pretty much right on the mark. Because it prompted John Alexander, who works for NIDS at a high level, to call. And so I thought, that's it. And I think that is it. And I think a lot of you out there right now know that that's it, or may well be it. And I've never heard that before, never, ever, before tonight. Always something new, and something to think really hard about. By the way, if you've never seen it, pick up a copy of The Seventh Sign, and then let me know what you think. I'm Art Bell, and this is Coast to Coast AM.
 
-[02:38:14] Unknown Speaker 1 (recording):  
+[02:38:14] Ross Mitchell (recording):  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies may call Art toll free by dialing 1-800-618-8255. If you are east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at 775-727-1222, and the wild card line is 775-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is Premiere Radio Networks.
 
 [02:39:50] Ross Mitchell (recording):  

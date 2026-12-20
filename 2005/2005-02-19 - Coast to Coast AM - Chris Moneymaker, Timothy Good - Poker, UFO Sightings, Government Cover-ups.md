@@ -775,7 +775,7 @@ Being used, yeah.
 In fact, I have the last chapter of my last book, and I'm going to send you my last book, Unearthly Disclosure. Art, I don't know if you have it, but I-
 
 [01:09:12] Art Bell:  
-I do not, and I would love it. And moreover, if you could sign it, I would.
+I do not, and I would love it. And moreover, if you could sign it, I would love it.
 
 [01:09:15] Timothy Good:  
 Oh, absolutely.

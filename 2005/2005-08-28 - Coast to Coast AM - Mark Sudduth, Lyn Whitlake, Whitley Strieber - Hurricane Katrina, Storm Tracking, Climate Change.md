@@ -92,7 +92,7 @@ Exactly. Well, that's just one of those things, you know, that you have to deal 
 Yeah, I know. I know. There's a lot of gridlock out there, but there's a reason to do it.
 
 [00:13:52] Caller 1 (Scott):  
-I'm thinking maybe safer in the house than in the car. Well, we got the boat in the front yard. Right, and we got a boat moored. So just in case, we you know, we got
+I'm thinking maybe safer in the house than in the car. Well, we got the boat in the front yard. Right, and we got a boat moored. So just in case, we, you know, we got a boat.
 
 [00:14:00] Art Bell:  
 A good idea.

@@ -37,7 +37,7 @@ We'd been there a couple of days. We were staying in a beach house, and I decide
 I always did that.
 
 [00:04:48] Caller 1 (Virginia):  
-Uh huh. And the low, low tide was at midnight, so we walked down to the shore, and we just had one little regular flashlight. And the moon was about a quarter moon coming up in the east, and it was really sort of surreal, even at the beginning. We had walked east for a long ways, really finding anything. And you know how kids are. He was real jumpy, and you know, thought the crabs were going to bite his toes off or something.
+Uh huh. And the low, low tide was at midnight, so we walked down to the shore, and we just had one little regular flashlight. And the moon was about a quarter moon coming up in the east, and it was really sort of surreal, even at the beginning. We had walked east for a long ways and weren’t really finding anything. And you know how kids are. He was real jumpy, and you know, thought the crabs were going to bite his toes off or something.
 
 [00:05:24] Art Bell:  
 You know what I think, Virginia? I think when something is about to happen, you said it was surreal. It felt surreal.
@@ -3463,7 +3463,7 @@ Well, yeah, inside of there. Well, we figured it. Well, since it's dawn, it shou
 Okay, well, cut to the chase. What happened?
 
 [03:17:57] Caller 33 (Michael):  
-Well, that's about it. It is, again, but it was a very intense experience.
+Well, that's about it. It never bothered us again, but it was a very intense experience.
 
 [03:18:04] Art Bell:  
 Yes, well, intensely, in my opinion, no reflection on you, sir. Idiotic. I mean, something that evil, that bad, something growling at you, growling at you, and keeps you there all night long, and you go back and go down into the basement. Please, maybe at nineteen. Wildcard line, you're on the air. Hello.

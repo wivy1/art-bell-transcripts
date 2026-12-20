@@ -116,10 +116,10 @@ Okay. your dad then must have sort of told you the story about what he found. di
 No. Yeah. The only thing he mentioned was the debris. Said he had picked a portion of this material up with another gentleman out there, and actually it was a friend of our family. I think his name was Cabot at that time.
 
 [00:08:04] Art Bell:  
-Mm-hmm. And
+Mm-hmm.
 
 [00:08:06] Jesse Marcel Jr.:  
-They were heading into the airbase with the material, and since our house was on the way to the airbase, he swung by the house to show it to my mother myself as that he considered it to be so unusual.
+And they were heading into the airbase with the material, and since our house was on the way to the airbase, he swung by the house to show it to my mother myself as that he considered it to be so unusual.
 
 [00:08:19] Art Bell:  
 Did he want us to look at it?
@@ -232,11 +232,8 @@ Okay. In the years that passed until your father died, did you have conversation
 [00:13:31] Jesse Marcel Jr.:  
 We had often known talks about this. I knew that he'd gone to Roswell a few times to be interviewed, and people begrudgingly he didn't really seek any attention to this thing. But people came to him, and I remember one of the last times I talked to him on the telephone about this. That he'd just come back from Roswell and was out at the crash site, or supposedly out at the crash site. And I asked him, well, jokingly, was there any of that debris out there? And he said, oh no, no, they vacuumed all that up. So obviously there was no scrap of it left.
 
-[00:14:07] Art Bell:  
-And
-
 [00:14:08] Jesse Marcel Jr.:  
-I did try to confirm that we saw the same things. We remember the same thing, and I, I said, what was the color of the writing on that on that beam? And he said, oh, it was a violet purple, and that's exactly what I recall too. So we recall the same type of physical characteristic.
+And I did try to confirm that we saw the same things. We remember the same thing, and I, I said, what was the color of the writing on that on that beam? And he said, oh, it was a violet purple, and that's exactly what I recall too. So we recall the same type of physical characteristic.
 
 [00:14:26] Art Bell:  
 Whatever it was, it was not English.
@@ -383,13 +380,7 @@ Yeah, November, December, 1980.
 Did he ever tell you how many had had been involved in that cleanup?
 
 [00:20:44] Jesse Marcel Jr.:  
-No, I'm not sure
-
-[00:20:45] Art Bell:  
-He
-
-[00:20:46] Jesse Marcel Jr.:  
-Knew.
+No, I'm not sure he knew.
 
 [00:20:46] Art Bell:  
 You know, the movie showed looked like 100 GIs out there crawling across the the land.
@@ -1523,13 +1514,10 @@ Supposedly, yes.
 Supposedly dead or disappeared.
 
 [01:33:05] Stu:  
-Yeah, I think he's passed
-
-[01:33:06] Art Bell:  
-On.
+Yeah, I think he's passed on.
 
 [01:33:08] Stu:  
-Passed On. But It's the tourist attraction down in South Miami in the Homestead area.
+Passed on. But it's the tourist attraction down in South Miami in the Homestead area.
 
 [01:33:12] Art Bell:  
 Pretty selfish to, you know, leave the world with such incredible secrets.

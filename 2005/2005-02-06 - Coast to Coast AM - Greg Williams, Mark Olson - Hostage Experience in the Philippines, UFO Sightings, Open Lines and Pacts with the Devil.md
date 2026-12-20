@@ -2130,7 +2130,7 @@ That's right. The blowtorch.
 Yes, sir.
 
 [02:19:54] Caller 12 (Beach):  
-Yeah. Anyway, I wanted to relate something about a story that one of your earlier callers called in about. She was, from Central California, and talking about running into this bear-like creature with green fur.
+Yeah. Anyway, I wanted to relate something about a story that one of your earlier callers called in about. She was, I believe, from Central California and talking about running into this bear-like creature with green fur.
 
 [02:20:06] Art Bell:  
 That's right.
@@ -2631,7 +2631,7 @@ Yes, it. Okay. Like I said, I was out in Phoenix, Arizona. I had a knock on my f
 And so.
 
 [02:38:44] Caller 16:  
-Anyways, I see through the peephole, so I open the door. I'm like, Hey, what's up, man? You know, how you been? You know, what are you doing here? You know. And he just looks at me and he goes, "I'm okay." You know, he's like, "I'm fine." And I'm like, "What are you talking about? You're okay. You're fine." And I, and as I was looking at him, his clothes were like ripped up, and it wasn't like it was. It was really him. He was there, standing right in front of me.
+Anyways, I see through the peephole, so I open the door. I'm like, Hey, what's up, man? You know, how you been? You know, what are you doing here? You know. And he just looks at me and he goes, "I'm okay." You know, he's like, "I'm fine." And I'm like, "What are you talking about? You're okay. You're fine." And I, and as I was looking at him, his clothes were like ripped up, and it wasn't like it was—it was really him. He was there, standing right in front of me.
 
 [02:39:09] Art Bell:  
 Yes.

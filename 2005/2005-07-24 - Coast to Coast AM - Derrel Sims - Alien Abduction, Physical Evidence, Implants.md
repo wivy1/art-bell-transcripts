@@ -875,10 +875,10 @@ Well, they weren't there at that point.
 And he says-
 
 [01:02:53] Art Bell:  
-Wouldn't that be a good answer? In other words, the implant had come and was now curing the anger, not the cause of-
+Wouldn't that be a good answer? In other words, the implant had come and was now curing the anger, not the cause of it.
 
 [01:03:00] Derrel Sims:  
-Well, agreed. In other words, you created the problem and now you're eliminating it. In the eyes of the abductee, you're his savior.
+Well, agreed. In other words, if you created the problem and now you're eliminating it, in the eyes of the abductee, you're his savior.
 
 [01:03:09] Art Bell:  
 Or did the anger begin with the implant? Thank you. I just want to be clear here.
