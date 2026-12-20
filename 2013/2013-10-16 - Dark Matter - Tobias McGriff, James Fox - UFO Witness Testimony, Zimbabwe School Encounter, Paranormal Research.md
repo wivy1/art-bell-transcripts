@@ -879,7 +879,13 @@ Oh, they had so many eyewitnesses. I mean,
 No, no, no, no. You said you had a. You don't know. You said you had a general.
 
 [02:20:40] James Fox:  
-Oh yeah, yeah. General McPeak. General McPeak just said on the record, on camera, a couple of days ago, that all the files were there. Yep, thousands of them. Thousands is what he said. Thousands.
+Oh yeah, yeah. General McPeak. General McPeak just said on the record, on camera, a couple of days ago, that all the files were there. And there were thousands of them. Thousands is what he said.
+
+[02:20:51] Art Bell:  
+Liars.
+
+[02:20:51] James Fox:  
+Thousands.
 
 [02:20:52] Art Bell:  
 What liars!

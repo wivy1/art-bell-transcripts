@@ -1438,7 +1438,7 @@ Maybe.
 Anyway, what's up?
 
 [01:15:37] Caller 19 (Nathan):  
-Oh well, Art. I mean, I think it's one thing I think is interesting is the lat your last caller when it got down to it, it seemed like. convinced there's some kind of retribution from from God coming down on us.
+Oh well, Art. I mean, I think it's one thing I think is interesting is the lat your last caller when it got down to it, it seemed like he was convinced there was some kind of retribution from God coming down on us.
 
 [01:15:52] Art Bell:  
 That's right.

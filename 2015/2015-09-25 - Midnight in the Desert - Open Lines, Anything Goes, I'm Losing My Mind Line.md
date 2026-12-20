@@ -1753,7 +1753,7 @@ Yeah,
 Anxiety. And he tried to give anxiety pills.
 
 [01:32:33] Art Bell:  
-Ativan again. Okay. Well, I don't know what to say about that. There seems to be a tremendous amount of anxiety about deja vu, and a lot of pills given out. They give out pills now for everything. Have you noticed? There is a pill. I'm not go back into that rant again, but I am so sick of those commercials. Hello, there. You're on the Hello, on Skype.
+Ativan again. Okay. Well, I don't know what to say about that. There seems to be a tremendous amount of anxiety about deja vu, and a lot of pills given out. They give out pills now for everything. Have you noticed? There is a pill. I'm not going to go back into that rant again, but I am so sick of those commercials. Hello, there. You're on the air. Hello, on Skype.
 
 [01:33:04] Caller 21:  
 Oh, is this me?

@@ -254,7 +254,7 @@ That's a showstopper. So I remember maybe you can tell me why doctors do this, D
 Well, that's not right because you're supposed to have that list all done and signed before you ever plunk your fanny in the bed.
 
 [00:48:12] Art Bell:  
-Well, she might have done that. She might have signed and not exactly known. You know, I mean, a lot of papers you have to sign.
+Well, she might have done that. She might have signed and not exactly known. You know what I mean? You get a lot of papers you have to sign.
 
 [00:48:17] Roger Leir:  
 Really not too good bedside manner. To I suppose I went to an ophthalmologist and I was going to have a cataract done, and I signed all the stuff. And at the last moment, he says, "Well, this procedure is just an ordinary procedure. We've done thousands of them, but you could wind up blind."

@@ -582,7 +582,13 @@ Nobody.
 Nobody.
 
 [00:45:33] Art Bell:  
-But nevertheless, you did call my special time traveler line, so you are a time traveler, right? Yes. Yes. All right. All right. So, what shall we call you?
+But nevertheless, you did call my special time traveler line, so you are a time traveler, right?
+
+[00:45:38] Caller 6 (Nunnehi):  
+Yes.
+
+[00:45:39] Art Bell:  
+All right. All right. So, what shall we call you?
 
 [00:45:43] Caller 6 (Nunnehi):  
 I don't think you could call me a time traveler, because I don't have-I don't know how to time travel. I don't have a machine, you know.
@@ -1124,10 +1130,10 @@ Oh, sorry.
 Well, it's all right. I mean, you're on the air.
 
 [01:16:20] Caller 12:  
-Well, I'm a first time caller, and I've been waiting so.
+Well, I'm a first-time caller, and I've been waiting, so I don't want to...
 
 [01:16:22] Art Bell:  
-Well, I don't want to. Here you are. You're on the air. So now's the time.
+Here you are. You're on the air. So now's the time.
 
 [01:16:26] Caller 12:  
 Okay. Well, I want to address the question that you posed to the guest that was on last night. You asked him, "Did time exist before the Big Bang?"
@@ -1367,7 +1373,7 @@ Mm-hmm.
 It was the strangest thing. It just sent chills up my spine.
 
 [01:32:55] Art Bell:  
-Well, Barbara, it's thank you. It's really cool that you saw one of them. It's not. I never, for one second, a doubt in my mind that animals see these beings. I don't, for one second, doubt that whatever the heck they are, they are there. These shadow beings. And if you don't know what a shadow being is, it's something. It's a creature or an entity or something that we're all able to see at times, perhaps only fleetingly from the corner of our eyes, almost as a flicker. In fact, some have suggested that looking at monitors and slaving in front of a computer every day, you're subjected to a certain flicker rate by that monitor. You can actually check the operating system, see what it is that you're getting, and that that will eventually morph human beings' ability to see at a different rate, and by that I mean that these creatures, these entities, are at a slightly different vibrational rate. So when you get adjusted by a flicker to a different rate yourself, you begin to see these things sort of out of the corner of your eye, quick movements that you know you sort of shake your head and say, no, no, there's nothing really there. It was just you know sort of a no, it wasn't. You really saw something. And I think that animals, cats in particular, and perhaps dogs and even horses, Barbara, see these things as well. And then one day you were lucky enough or unlucky enough, depending on your point of view, to see one yourself. East of the Rockies, you're on the air. Good morning.
+Well, Barbara, thank you. It's really cool that you saw one of them. I never for one second doubt in my mind that animals see these beings. I don't, for one second, doubt that whatever the heck they are, they are there. These shadow beings. And if you don't know what a shadow being is, it's something. It's a creature or an entity or something that we're all able to see at times, perhaps only fleetingly from the corner of our eyes, almost as a flicker. In fact, some have suggested that looking at monitors and slaving in front of a computer every day, you're subjected to a certain flicker rate by that monitor. You can actually check the operating system, see what it is that you're getting, and that that will eventually morph human beings' ability to see at a different rate, and by that I mean that these creatures, these entities, are at a slightly different vibrational rate. So when you get adjusted by a flicker to a different rate yourself, you begin to see these things sort of out of the corner of your eye, quick movements that you know you sort of shake your head and say, no, no, there's nothing really there. It was just you know sort of a no, it wasn't. You really saw something. And I think that animals, cats in particular, and perhaps dogs and even horses, Barbara, see these things as well. And then one day you were lucky enough or unlucky enough, depending on your point of view, to see one yourself. East of the Rockies, you're on the air. Good morning.
 
 [01:34:33] Caller 16 (Ed):  
 Good morning, Art.

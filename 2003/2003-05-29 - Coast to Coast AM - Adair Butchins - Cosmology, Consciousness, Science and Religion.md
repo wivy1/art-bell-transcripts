@@ -415,10 +415,10 @@ I buy that as one possibility.
 It is sometimes known as the principle of mediocrity. It was first postulated in the 16th century by a gentleman called Giordano Bruno.
 
 [00:50:29] Art Bell:  
-You mean so? So we're here as, as a matter of mediocrity, just simply occurring.
+You mean, so we're here as a matter of mediocrity, just simply occurring?
 
 [00:50:37] Adair Butchins:  
-Yes, we're absolutely, we're typical. We're not special.
+Yes, we're absolutely typical. We're not special.
 
 [00:50:43] Adair Butchins:  
 Huh. That is the Copernican principle.
@@ -511,7 +511,7 @@ Well, that's an extremely interesting theory. But you see, we are now accelerati
 Yeah.
 
 [00:56:03] Art Bell:  
-Then everything is blown outwards, and like any explosion, the acceleration of particles or us would begin to be less, not more. And yet, scientists now, cosmologists, are finding that things are accelerating away from each other to the degree that we'll be all alone someday. I mean, virtually all alone. At least that's what I've been hearing of late. That we could be sort of out here by ourselves, and wouldn't even-virtually wouldn't even see many stars in the sky because they'll all be gone.
+Then everything is blown outwards, and like any explosion, the acceleration of particles or us would begin to be less, not more. And yet, scientists now, cosmologists, are finding that things are accelerating away from each other to the degree that we'll be all alone someday. I mean, virtually all alone. At least that's what I've been hearing of late. That we could be sort of out here by ourselves and virtually wouldn't even see many stars in the sky because they'll all be gone.
 
 [00:56:34] Adair Butchins:  
 Yes. Well, now to do that, you have to do quite a lot of observing and find out which, whether the universe had enough matter or not. What we have to do is plot the magnitudes of galaxies of the same brightness against their distance, and the resultant curve can tell us the shape of space. But the problem is, it was almost impossible to find galaxies of similar intrinsic brightness. How do you know? But these latest observations that you've just mentioned used supernovas, which are calculated to have the same brightness. And as you say, the results seem to show that the expansion of the universe is speeding up.

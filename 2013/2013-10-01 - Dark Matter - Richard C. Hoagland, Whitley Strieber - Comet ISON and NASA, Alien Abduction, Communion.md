@@ -1644,7 +1644,7 @@ Thank you.
 I was wondering if you've heard of Riley Martin. He does another talk show on Sirius, on 101 on Tuesdays, and he's wrote a book, The Coming of Tan. He said he was abducted as a child, and been years, and they finally gave him his memories back, and now he remembers everything, and man, he's got a long story to tell. Have you heard of him?
 
 [02:49:30] Whitley Strieber:  
-I have not.
+No, I have not.
 
 [02:49:32] Caller 5:  
 Yeah, no.

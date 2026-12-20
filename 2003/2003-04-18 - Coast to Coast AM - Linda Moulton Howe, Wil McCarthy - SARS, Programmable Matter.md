@@ -360,7 +360,7 @@ Well, a quantum dot is an electronic device. It's similar to a transistor, only 
 Oh, oh, oh!
 
 [00:52:41] Wil McCarthy:  
-And the unlike with an ordinary transistor, the electrons that are trapped inside a quantum dot will actually form into these atom-like patterns, which is called an artificial atom. When you get this electron cloud that's trapped in a small enough space, it behaves it behaves like an atom, and it's called in that case an artificial atom.
+And unlike with an ordinary transistor, the electrons that are trapped inside a quantum dot will actually form into these atom-like patterns, which is called an artificial atom. When you get this electron cloud that's trapped in a small enough space, it behaves like an atom, and it's called in that case an artificial atom.
 
 [00:53:04] Art Bell:  
 Huh?
