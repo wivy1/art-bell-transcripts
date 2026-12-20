@@ -259,7 +259,7 @@ Merry Christmas. Merry Christmas. You know what? I'm gonna be getting told it. I
 Well, you can use your first name. How's that?
 
 [00:11:55] Caller 5 (Dorothy):  
-It could be trouble. Okay. Well then, I said, well, my name's Dorothy, and how do you do?
+It could be trouble. Okay. Well then, I didn't know. My name's Dorothy, and how do you do?
 
 [00:11:59] Ramona Bell:  
 How do you do?

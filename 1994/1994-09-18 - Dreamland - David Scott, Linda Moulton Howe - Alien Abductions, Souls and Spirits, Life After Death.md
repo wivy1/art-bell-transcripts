@@ -973,7 +973,7 @@ Yeah. Hi. I'm Bob in Vegas. I have a bad signal on 780, but at least I can barel
 Well, glad you're hearing it, Bob.
 
 [01:19:00] Caller 8 (Bob):  
-And you know, I had a very strong experience when I was 12. I later found I had the experience of the white light, which was really a spiritual experience. I had to go through finding, finding, finding later in life. Then I found through Guruji and then to a thing called Subud. David, have you ever heard of Subud? S-U-B-U-D.
+And you know, I had a very strong experience when I was 12. I later found out I had the experience of the white light, which was really a spiritual experience. I had to go through finding, finding, finding later in life. Then I found through Guruji and then to a thing called Subud. David, have you ever heard of Subud? S-U-B-U-D.
 
 [01:19:19] David Scott:  
 Can you repeat your question, please?

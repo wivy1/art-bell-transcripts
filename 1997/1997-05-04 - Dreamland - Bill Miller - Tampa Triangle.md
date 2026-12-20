@@ -1219,7 +1219,7 @@ Okay. Well, my dad was-he was kind of high up in Secret Service, so I can't say 
 Yes.
 
 [01:16:41] Caller 11:  
-And I can't begin to tell you the strange going on out there.
+And I can't begin to tell you the strange goings-on out there.
 
 [01:16:48] Art Bell:  
 Well, you can begin.
