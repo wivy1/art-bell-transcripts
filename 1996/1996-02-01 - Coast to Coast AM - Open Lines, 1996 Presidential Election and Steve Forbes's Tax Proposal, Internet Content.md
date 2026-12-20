@@ -1155,10 +1155,10 @@ Is just phenomenal. Some of the things that I heard you speaking about, or some 
 Well, some of the, it's true. Some of the guests I bring on talk of those kinds of things. I'm going to have a guest like that tomorrow night.
 
 [01:11:24] Caller 12 (Glenn):  
-Yeah, I heard about the Mayan
+Yeah, I heard about the Mayan calendar.
 
 [01:11:26] Art Bell:  
-Mayan calendar. Uh huh. And some biblical scholars get angry when I have that kind of a guest. Others find commonality in what my guests say with what they see in the Bible.
+The Mayan calendar. Uh huh. And some biblical scholars get angry when I have that kind of a guest. Others find commonality in what my guests say with what they see in the Bible.
 
 [01:11:38] Caller 12 (Glenn):  
 Right.
@@ -1285,7 +1285,7 @@ What's your opinion on that?
 It's a really good question. I. I mean,
 
 [01:19:09] Caller 13 (Marie):  
-I'm not saying it's right or wrong. I just want to know why you don't think
+I'm not saying it's right or wrong. I just want to know why you don't think it's right.
 
 [01:19:12] Art Bell:  
 Because I feel it's unnatural.
@@ -3598,10 +3598,10 @@ And and it causes a big problem with us on the internet because the majority of 
 That's right.
 
 [02:58:56] Caller 42 (Mark):  
-Almost on every place that I've
+Almost on every place that I've been on.
 
 [02:59:00] Art Bell:  
-These responsible net citizens will have nothing to fear from a law that prevents the passage of porn to children.
+Well, these responsible net citizens will have nothing to fear from a law that prevents the passage of porn to children.
 
 [02:59:07] Caller 42 (Mark):  
 Yeah, I agree with that, and and the thing about it though is the

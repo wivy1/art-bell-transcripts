@@ -2392,10 +2392,10 @@ All right. Okay.
 Thank you.
 
 [03:06:14] Art Bell:  
-Right. Thank you, caller, and take care. Wildcard line, you're on the air with Major Ed Dames. Good
+Right. Thank you, caller, and take care. Wildcard line, you're on the air with Major Ed Dames.
 
 [03:06:19] Caller 25:  
-Morning, Art, and good morning, Major Ed Dames. How are you?
+Good morning, Art, and good morning, Major Ed Dames. How are you?
 
 [03:06:23] Ed Dames:  
 Fine, thank you.
