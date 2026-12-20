@@ -2172,7 +2172,7 @@ Yeah, sure. Why were you worried?
 In other words, I'm confident tonight. I'm not making an absolute ass of myself on the radio in front of a lot of people because the numbers say we have to be right, and this is going to be a very interesting test.
 
 [02:59:05] Art Bell:  
-It certainly is. It's going to be an interesting week. West of the Rockies, you're on the air with the interesting Richard C. Hoagland.
+It certainly is. It's going to be an interesting week. I have consecutively interesting weeks. West of the Rockies, you're on the air with the interesting Richard C. Hoagland.
 
 [02:59:25] Caller 11:  
 Hi.
