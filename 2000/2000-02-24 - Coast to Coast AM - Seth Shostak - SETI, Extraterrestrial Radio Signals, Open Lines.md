@@ -1661,7 +1661,7 @@ That's where we are. We burn coal, we burn gasoline. We use the resources of our
 Yes,
 
 [01:54:22] Seth Shostak:  
-Those hundred million billion watts of energy that the sun's pumping out, instead of just going out into the night sky to make a small pinpoint of light in somebody else's star system, try and harness that energy.
+Those hundred million billion watts of energy that the sun's pumping out, instead of just going out into the night sky to make a small pinpoint of light in somebody else's star system, we try and harness that energy.
 
 [01:54:35] Art Bell:  
 Right.

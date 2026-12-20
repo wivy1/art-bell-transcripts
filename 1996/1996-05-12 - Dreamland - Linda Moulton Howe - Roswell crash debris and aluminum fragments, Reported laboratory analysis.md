@@ -74,7 +74,7 @@ Yeah, the five. And out of the ten pieces that you sent, eight of the ten had a 
 And
 
 [00:06:26] Linda Moulton Howe:  
-The last piece is the approximately two and three eighths inches by one and fifteen sixteenths inches, not square, almost square. We'll call it the vent. It is a this small, very very thin object with very thin slit throughout it.
+The last piece is the approximately two and three eighths inches by one and fifteen sixteenths inches, not square, almost square. We'll call it the vent. It is this small, very, very thin object with very thin slits throughout it.
 
 [00:06:47] Art Bell:  
 Yes.
@@ -86,7 +86,7 @@ Now I'm going to have some other detailed remarks to make about the. We'll call 
 Well,
 
 [00:08:10] Linda Moulton Howe:  
-Over and over and over again, in every one of these, it was, and this is the phrase that is correct to use. Greater than 99 percent aluminum and could not detect any other element, because scientists are reluctant to say that anything is 100 percent anything, because even putting your fingerprints or brushing it on soil can add something which might be picked up at 100ths of a percent. If you understand what I mean.
+Over and over and over again, in every one of these, it was, and this is the phrase that is correct to use. Greater than 99 percent aluminum and could not detect any other element, because scientists are reluctant to say that anything is 100 percent anything, because even putting your fingerprints or brushing it on soil can add something which might be picked up at one hundredth of a percent, if you understand what I mean.
 
 [00:08:40] Art Bell:  
 I do. Now, what does that mean? Now, for example, is there much terrestrial production done in pure aluminum, or is it usually for strength an alloy?
