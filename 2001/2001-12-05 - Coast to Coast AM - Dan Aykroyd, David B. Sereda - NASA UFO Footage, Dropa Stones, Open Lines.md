@@ -562,7 +562,7 @@ It's really wonderful. I've had people with me, and we've been rapt and just gri
 Okay, you're going to be doing a program kind of like this, aren't you?
 
 [00:47:54] Dan Aykroyd:  
-Well, one can never do a program of the scope and quality of the Art Bell show in any medium, I don't- I don't think.
+Well, one can never do a program of the scope and quality of the Art Bell show in any medium, I don't think.
 
 [00:48:01] Art Bell:  
 Very kind.

@@ -1698,7 +1698,13 @@ That's absolutely correct.
 They don't they are not as effective as we are because we can tell it like it is. They have to tell it like CBS and NBC tell the truth.
 
 [02:19:25] Art Bell:  
-That's absolutely right. All right, listen. Let's do one more segment. Okay, hold on. Stay right where you are, and we'll be right back. All right. All right. We'll talk a little bit about responsibility. Jack Anderson is my guest. Have you ever heard him before? Well, tonight's your chance if you haven't.
+That's absolutely right. All right, listen. Let's do one more segment.
+
+[02:19:29] Jack Anderson:  
+Okay.
+
+[02:19:30] Art Bell:  
+Hold on. Stay right where you are, and we'll be right back. All right. All right. We'll talk a little bit about responsibility. Jack Anderson is my guest. Have you ever heard him before? Well, tonight's your chance if you haven't.
 
 [02:21:17] Art Bell:  
 Good morning, everybody. Jack Anderson is my guest, and in a moment he'll be back. And I've got two pretty big questions, as one of those CNN shows says they always have big questions coming up. Isn't that pretty sax? I love that. All right, back to Jack Anderson. Let's stay with the " If Only I Was Thirty Again" thing for just a second. Jack, recently in our history, and now the reason for a lot of domestic terrorism are two things that people consider, many people consider to be atrocities, and they wave the flag when they commit some terrible act like blowing up a building or something.

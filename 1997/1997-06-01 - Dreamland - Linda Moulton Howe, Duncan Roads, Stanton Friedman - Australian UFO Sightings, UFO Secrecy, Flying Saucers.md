@@ -227,7 +227,7 @@ It's just the compilation. People are always looking for the single best piece. 
 All right, nonsense. Of course, it's nonsense. Mogul, the whole Mogul explanation was really an attempt, wasn't it, to explain the hemorrhaging that was going on because it was so obvious that they had told a lie that it was time to retell the lie in effect saying here's why we lied because it really was a secret project at that time so here's the new lie
 
 [00:49:49] Stanton Friedman:  
-Yeah, and you know what's strange here is that the Air Force has gotten away with lying about flying saucers without the media digging into it since at least '47, and then strongly in '55, in '69 when they closed Project Blue Book, and are coming back to the same lies in Top Secret/MAJIC. I have a letter from an air force colonel to United States one-page letter, and I've seen similar letters to 25 other Congress people, both senators and congressmen, and it's chock full of lies, and they're getting away with it. It took me five pages plus attachments to respond to these lies, and so you know it's really distressing that some people will buy into MOGUL. Now, for your listeners who may not be fully aware, MOGUL was a project that had a secret objective. They wanted to be able to determine when and if the Soviets would explode a nuclear weapon. This is in the late 40s, and they didn't know how long it would take before they would, you know, catch up with us, if you will, and it was hard to venture over the Soviet Union back then. We didn't have U2s or anything or satellites, so they had a project to set up a string of balloons, about 600 feet long. They varied, 23 balloons at 20 foot intervals. Plus, they would have sonobuoys, devices for listening to sound waves. The idea was, if the Russians exploded an atomic bomb, it would send sound waves all the way around the world, just like certain things sounds travel underwater for thousands of miles.
+Yeah, and you know what's strange here is that the Air Force has gotten away with lying about flying saucers without the media digging into it since at least '47, and then strongly in '55, in '69 when they closed Project Blue Book, and are coming back to the same lies in Top Secret/MAJIC. I have a letter from an Air Force colonel to a United States senator, a one-page letter, and I've seen similar letters to 25 other Congress people, both senators and congressmen, and it's chock full of lies, and they're getting away with it. It took me five pages plus attachments to respond to these lies, and so you know it's really distressing that some people will buy into MOGUL. Now, for your listeners who may not be fully aware, MOGUL was a project that had a secret objective. They wanted to be able to determine when and if the Soviets would explode a nuclear weapon. This is in the late 40s, and they didn't know how long it would take before they would, you know, catch up with us, if you will, and it was hard to venture over the Soviet Union back then. We didn't have U2s or anything or satellites, so they had a project to set up a string of balloons, about 600 feet long. They varied, 23 balloons at 20 foot intervals. Plus, they would have sonobuoys, devices for listening to sound waves. The idea was, if the Russians exploded an atomic bomb, it would send sound waves all the way around the world, just like certain things sounds travel underwater for thousands of miles.
 
 [00:51:35] Art Bell:  
 Sure.
@@ -443,7 +443,7 @@ All right, Stan. Here we go. So now let me bring you back to the biz mag stuff.
 Yep.
 
 [01:16:05] Art Bell:  
-Again, electrogravitics, and that's where most of the high-powered people that have looked at this have said it was probably intended. If it was part of the skin of a craft, it could easily have been electrogravitic in nature. And so again, I say to you, let us meet or try to meet at some point if it becomes convenient privately. And I want to get you some of this another avenue of investigation. You said you've got a lab ready.
+Again, electrogravitics, and that's where most of the high-powered people that have looked at this have said it was probably intended. If it was part of the skin of a craft, it could easily have been electrogravitic in nature. And so again, I say to you, let us meet or try to meet at some point if it becomes convenient privately. And I want to get you some of this and start another avenue of investigation. You said you've got a lab ready.
 
 [01:16:33] Stanton Friedman:  
 Yeah.
@@ -485,7 +485,7 @@ Sure, look that way.
 Yeah, it does.
 
 [01:21:21] Art Bell:  
-And I must tell you that Richard C. Hoagland came to visit me within the last week, and Stanton, he brought with him STS-50 video that I think nobody's seen. And I must tell you, the STS 50 video makes the 48 video look like kindergarten stuff. So I will have show you as well.
+And I must tell you that Richard C. Hoagland came to visit me within the last week, and Stanton, he brought with him STS-50 video that I think nobody's seen. And I must tell you, the STS 50 video makes the 48 video look like kindergarten stuff. So I will have that to show you as well.
 
 [01:21:45] Stanton Friedman:  
 Okay. I think we got to go out west.
@@ -650,7 +650,13 @@ And so my feeling, and he admitted that if he did have the highest level clearan
 All right, well, all right. Back to Carl for a second. The reason for the question, because Mr. Sagan indeed seemed to have done a 180-degree turn during his career with regard to the entire ET issue. To what then would you attribute such turnaround?
 
 [01:37:05] Stanton Friedman:  
-I don't think there was a turnaround. He's always maintained that there's life out there. That some of it's more advanced than we are. In his very early days in the '60s, he suggested there might have been a visit here during Sumerian times. You know, once every ten thousand years. He's always been pro-ET and anti-UFO. As a matter of fact, there's a chapter in Top Secret/MAJIC when I deal with some of the in his comments, the unscientificness, if I can create a word, in his last book, The Demon-Haunted World, where he attacks UFOs, but never by referencing data. His major source of information seemed to be articles in the Weekly World News of all things. Doesn't reference the very conference proceedings that he participated in, and one case edited. I would say he was trying to show that he was being rational and defending the radio astronomy stuff. You know, SETI, SETI. I call it silly effort to investigate. The cult of SETI, and I go into that in the book to some extent. What is a cult? It's got charismatic leadership, a strong dogma, strong resistance to outside ideas, and a strong notion of its own importance. If that doesn't describe study, and no evidence, that's the worst part.
+I don't think there was a turnaround. He's always maintained that there's life out there. That some of it's more advanced than we are. In his very early days in the '60s, he suggested there might have been a visit here during Sumerian times. You know, once every ten thousand years. He's always been pro-ET and anti-UFO. As a matter of fact, there's a chapter in Top Secret/MAJIC when I deal with some of the in his comments, the unscientificness, if I can create a word, in his last book, The Demon-Haunted World, where he attacks UFOs, but never by referencing data. His major source of information seemed to be articles in the Weekly World News of all things. Doesn't reference the very conference proceedings that he participated in, and one case edited. I would say he was trying to show that he was being rational and defending the radio astronomy stuff. You know, SETI, SETI. I call it silly effort to investigate. The cult of SETI, and I go into that in the book to some extent.
+
+[01:38:13] Art Bell:  
+The cult of SETI.
+
+[01:38:15] Stanton Friedman:  
+Well, what is a cult? It's got charismatic leadership, a strong dogma, strong resistance to outside ideas, and a strong notion of its own importance. If that doesn't describe SETI, and no evidence, that's the worst part.
 
 [01:38:27] Art Bell:  
 All right. Look, if I don't go to the phones, I'm going to be in trouble. So the ever persistent voice from Arizona, I think you're on the air with Stanton Friedman. Good, good evening.

@@ -3136,7 +3136,7 @@ You're quite correct, and in that speck is all the DNA.
 Well, the ghost is stuck there. See, now you're laughing.
 
 [02:38:09] Art Bell:  
-I'm not. I'm not really laughing. That's sort of a considered laugh. I'm laughing because it's possible. Thank you.
+I'm not really laughing. That's sort of a considered laugh. I'm laughing because it's possible. Thank you.
 
 [02:38:16] Caller 36:  
 Okay.

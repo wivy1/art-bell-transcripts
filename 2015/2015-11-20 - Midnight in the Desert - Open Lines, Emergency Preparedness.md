@@ -1369,10 +1369,10 @@ That's okay.
 You know, I wanted to have a little adventure. My last thirty years of productivity or
 
 [01:32:15] Art Bell:  
-It? Okay, yes. What's it like living in China? Can you tell me? And everybody? It
+It? Okay, yes. What's it like living in China? Can you tell me? And everybody?
 
 [01:32:19] Caller 17 (Tom):  
-Is. It is constant. And oh, well, let me tell you, it's constant. People. There's so many people wherever you go. I mean, of course, it's just so crowded. The buses and the subways. You know, if you hit it a bad time, you know, you've seen the probably seen the YouTube videos. They're packed like sardines. The food is very good. I mean, if you like Chinese, of course. So I get my chow mein and chow fun, whatever you know, when I can. And but what it's like, it's you know, I'm sort of an oddity because I'm a Westerner, and the section that I live in is far. It's far west of like Tiananmen Square downtown. So even though where I live, it still looks like a big giant megapolis. But it's actually considered like the suburb of Beijing. And so where I live is, I'm one of probably about eight, I don't know, four or five Westerners living in this area. So when I walk out, you know, you get the stares and you get, you know, people are constantly looking at you. But I mean, for the most part, what it's like, it's been a bit of a culture shock. I got to tell you, I kind of missed the blue skies of Pennsylvania where I'm from, and I missed the pretty gardens and you know the slow traffic. The traffic is horrible. Oh,
+It is constant. Oh, well, let me tell you, it's constant people. There's so many people wherever you go. I mean, of course, it's just so crowded. The buses and the subways. You know, if you hit it a bad time, you know, you've seen the probably seen the YouTube videos. They're packed like sardines. The food is very good. I mean, if you like Chinese, of course. So I get my chow mein and chow fun, whatever you know, when I can. And but what it's like, it's you know, I'm sort of an oddity because I'm a Westerner, and the section that I live in is far. It's far west of like Tiananmen Square downtown. So even though where I live, it still looks like a big giant megapolis. But it's actually considered like the suburb of Beijing. And so where I live is, I'm one of probably about eight, I don't know, four or five Westerners living in this area. So when I walk out, you know, you get the stares and you get, you know, people are constantly looking at you. But I mean, for the most part, what it's like, it's been a bit of a culture shock. I got to tell you, I kind of missed the blue skies of Pennsylvania where I'm from, and I missed the pretty gardens and you know the slow traffic. The traffic is horrible. Oh,
 
 [01:33:43] Art Bell:  
 I know
@@ -1390,10 +1390,10 @@ I get you without my VPN, so I go into my time traveler, I download,
 And
 
 [01:34:10] Caller 17 (Tom):  
-I don't use a VPN. So, Dark Matter, I forget your address. Dark Matter is is free to go. So, all
+I don't use a VPN. So, Dark Matter, I forget your address. Dark Matter is free to go. So,
 
 [01:34:19] Art Bell:  
-Right, and you also, please, you also get the live show.
+All right, and you also, please, you also get the live show?
 
 [01:34:23] Caller 17 (Tom):  
 Yeah, in fact, I was listening to it live on the bus. I was using my data on my cell phone, and I just got home because I went. I did some grocery shopping, and I thought I'd call in. I just had I had one query for you. You know, I've been thinking about time traveling. Yes. And I just want to pose this question: if I could, I you know, I just wonder if I could time travel back to myself somehow mentally and give myself advice back when I was twenty. Or

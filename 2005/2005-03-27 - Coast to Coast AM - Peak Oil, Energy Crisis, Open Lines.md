@@ -1629,10 +1629,10 @@ Yes. That is a fact.
 Yes.
 
 [01:52:09] Caller 20:  
-Now, not to sugarcoat things, but with being the most powerful nation on earth comes tremendous responsibility. Okay. Not just from your government, but also from citizens, and we are at a crucial point now. We are approaching you know the end times, and when you and I don't want to kind of lay this all on you, but I did happen to respond to that little you know our Canadian caller, I
+Now, not to sugarcoat things, but with being the most powerful nation on earth comes tremendous responsibility. Okay. Not just from your government, but also from citizens, and we are at a crucial point now. We are approaching you know the end times, and when you and I don't want to kind of lay this all on you, but I did happen to respond to that little you know our Canadian caller.
 
 [01:52:31] Art Bell:  
-Don't mind,
+I don't mind.
 
 [01:52:32] Caller 20:  
 And it's exactly that kind of, and I'm not touchy not at all, but that kind of attitude for too long has been prevalent in the United States, and that's exactly what's getting you into the trouble that you are in now, and that you have been in in the past.

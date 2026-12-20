@@ -1119,7 +1119,7 @@ Absolutely a child's voice. I, you know, we've talked about this on lots of prev
 Yes.
 
 [01:29:48] Art Bell:  
-And that would indicate, I mean, a child's voice, a child's voice. So then, if you die as an old man or an old woman, you are an old voice, and if you die as a child, you are a child's voice. Or can't can we not come to those conclusions from hearing these?
+And that would indicate, I mean, a child's voice, a child's voice. So then, if you die as an old man or an old woman, you are an old voice, and if you die as a child, you are a child's voice. Or can we not come to those conclusions from hearing these?
 
 [01:30:06] Brendan Cook:  
 Well, you know the thing with this is we just don't know. I mean, there's no way of really telling.
@@ -1134,7 +1134,7 @@ That is a child's voice, and I have heard of cases where people have a ghost has
 Right.
 
 [01:30:40] Barbara McBeath:  
-And I don't know if that's something that we have control over, if or if that's residual, and maybe, I mean, this is just throwing out a theory, but maybe some of these so many children's voices-they are reverting back to when as a child. I mean, I don't know. I can't. I can't explain why we record so many children's voices because we never have children with us.
+And I don't know if that's something that we have control over, if or if that's residual, and maybe, I mean, this is just throwing out a theory, but maybe some of these so many children's voices-they are reverting back to when as a child. I mean, I don't know. I can't explain why we record so many children's voices because we never have children with us.
 
 [01:31:09] Art Bell:  
 Have you two made a deal with each other? In other words, if one of you goes before the other,

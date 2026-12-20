@@ -1511,7 +1511,7 @@ Yeah, well, they generally lead us on a different direction.
 I believe.
 
 [01:57:34] Art Bell:  
-Why did you call your book? It's a good title. It's a great title, of course. "Don't Let Me Be Misunderstood." But why? Why that title? What? How'd you decide on that?
+Why did you call your book? It's a good title. It's a great title, of course. "Don't Let Me Be Misunderstood." But why that title? How did you decide on that?
 
 [01:57:42] Eric Burdon:  
 I didn't. The book company.

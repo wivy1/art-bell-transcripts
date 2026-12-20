@@ -667,8 +667,17 @@ Yes, it is. Since they've officially sent it to me, I can certainly post that up
 [00:49:03] Art Bell:  
 That's true, isn't it?
 
-[00:49:04] Keith Rowland:  
-Now the real logo is up there. Now the real logo is up there. That's right. By the way, I need to say hi to the people in the chat room here that I'm with. They don't believe it's me, so.
+[00:49:04] Art Bell:  
+Now the real logo is up there.
+
+[00:49:05] Keith Rowland:  
+Now the real logo is up there.
+
+[00:49:06] Art Bell:  
+That's right.
+
+[00:49:08] Keith Rowland:  
+By the way, I need to say hi to the people in the chat room here that I'm with. They don't believe it's me, so.
 
 [00:49:12] Art Bell:  
 Okay, well, it's really. I have that problem all the time. I go in chat rooms and nobody ever believes it's me. So.

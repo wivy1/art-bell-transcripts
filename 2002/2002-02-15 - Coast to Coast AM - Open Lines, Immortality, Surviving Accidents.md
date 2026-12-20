@@ -451,7 +451,7 @@ Well, I don't know. You know, I mean, it might start its own new set of you know
 Oh, it definitely would do that.
 
 [00:42:18] Caller 5:  
-Side effects, or you know, something. It can't. It has to be with something.
+Side effects, or you know, something. It has to be with something.
 
 [00:42:22] Art Bell:  
 It would definitely do that. Trust me. After last night's guest saying that if you can hang for the next twenty years, ten or twenty years, they will deliver with genetics. They will deliver immortality unto us. So it may be on the way anyway. But it just may be that those of us who make it will join the others who already have it.
@@ -2311,7 +2311,7 @@ Monster. Back in October, I believe it was, hit a tree going 72 miles an hour in
 Gee, you ought to be dead.
 
 [02:21:43] Caller 29 (Greg):  
-Yeah, and I didn't-I didn't have my seatbelt on.
+Yeah, and I didn't have my seatbelt on.
 
 [02:21:47] Art Bell:  
 You didn't?

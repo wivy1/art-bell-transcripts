@@ -101,7 +101,7 @@ Now see, right away when it's one person, you can imagine they had a bad dream a
 Yes, it had the shape of a like a outline of a like a body, but you couldn't see form to it like you would, you know, skin or anything. It was black and it was energy. You could feel the energy coming from it.
 
 [00:08:11] Art Bell:  
-So after screaming for a while, it running, or I mean, what did you? What do you do?
+So after screaming for a while, was it running? Or, I mean, what did you? What do you do?
 
 [00:08:17] Caller 1 (Diane):  
 Well, we were both in the hallway. I was holding my son. I we both. This happened in just seconds. I'd say at the most fifteen to twenty seconds.
@@ -1826,7 +1826,7 @@ Go to church, pray, pray and pray. It's going to take that because there's going
 Endlessly.
 
 [01:42:01] Kathleen Keating:  
-Endlessly, but then it got to the point that it was so ingrained with you could do it in your sleep or upside down or whatever.
+Endlessly, but then it got to the point that it was so ingrained with you, you could do it in your sleep or upside down or whatever.
 
 [01:42:08] Art Bell:  
 Right.

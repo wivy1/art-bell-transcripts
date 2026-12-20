@@ -871,13 +871,13 @@ Huh. So one would have to consider that at least a possible risk of this kind of
 Yes, and I kind of expect it to happen now and then. Which doesn't bother me.
 
 [01:15:38] Art Bell:  
-It doesn't. It doesn't bother you.
+It doesn't bother you?
 
 [01:15:40] Barbara McBeath:  
 No.
 
 [01:15:40] Art Bell:  
-No. Are the two- You know, I don't even know if I've ever asked. You have different last names. Are you boyfriend, girlfriend? Do you live together? Do you live separately? Are you just friends?
+No? Are the two- You know, I don't even know if I've ever asked. You have different last names. Are you boyfriend, girlfriend? Do you live together? Do you live separately? Are you just friends?
 
 [01:15:52] Barbara McBeath:  
 Well, I consider Brendan my son.

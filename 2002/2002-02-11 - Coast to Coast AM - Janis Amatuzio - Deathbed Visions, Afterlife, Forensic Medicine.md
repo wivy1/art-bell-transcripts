@@ -179,7 +179,7 @@ Wow, I don't know. There's another story I haven't heard a thing about.
 Right, but it won't get in the paper. And I've wondered to myself how many times each week is this happening across the country in different cities.
 
 [00:26:43] Art Bell:  
-I don't know, but I'll give the FBI this. If they, thank you very much, they weren't on it before. They sure seem to be now. And boy, it's like we're almost in lockdown. In some ways, the Olympics, pretty much in lockdown. They certainly aren't coming off well. I've been watching a little bit of the Olympics. It's. I particularly love women's figure skating or figure skating in general. Actually, both sexes, you know, couples. I like figure skating. There's a very beautiful thing about well-executed figure skating, and so I enjoy that. But oh, it's a lockdown, and it's pretty much locked down across the country for most things. West of the Rockies, you're on the air. Hello.
+I don't know, but I'll give the FBI this. If they, thank you very much, they weren't on it before. They sure seem to be now. And boy, it's like we're almost in lockdown. In some ways, the Olympics, pretty much in lockdown. They certainly are coming off well. I've been watching a little bit of the Olympics. It's. I particularly love women's figure skating or figure skating in general. Actually, both sexes, you know, couples. I like figure skating. There's a very beautiful thing about well-executed figure skating, and so I enjoy that. But oh, it's a lockdown, and it's pretty much locked down across the country for most things. West of the Rockies, you're on the air. Hello.
 
 [00:27:26] Caller 3 (Morgan):  
 Hello, Art.
@@ -367,7 +367,7 @@ All right.
 How about instead of thinking about actually affecting something, why don't we all, as listeners, decide on creating an event?
 
 [00:38:17] Art Bell:  
-Well, all right. Because it's a Steve, the same thing. Now you've got your radio on in the background. I've got to go anyway because we're about to do a break at the top of the hour, and then speaker for the dead. But I don't. I don't see the difference whether we create an event or we attempt to manipulate the weather or we do any other mass mind experiment. I really feel like we are. We're tampering with things that we don't even begin to understand. I certainly don't. From the High Desert, this is Coast to Coast AM.
+Well, all right. Because it's a Steve, the same thing. Now you've got your radio on in the background. I've got to go anyway because we're about to do a break at the top of the hour, and then speaker for the dead. But I don't see the difference whether we create an event or we attempt to manipulate the weather or we do any other mass mind experiment. I really feel like we are. We're tampering with things that we don't even begin to understand. I certainly don't. From the High Desert, this is Coast to Coast AM.
 
 [00:39:27] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wild card line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903 This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.

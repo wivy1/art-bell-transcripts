@@ -611,7 +611,7 @@ Yeah, yes, it is. No question about it. We have though, and you do know somethin
 There have been several incidents like that, and there have been a number of incidents where this country has been very, very close to war, closer than the public knows. And that happens. It's a very scary place, this planet, and the Cold War was scary, and things are scarier now.
 
 [01:12:55] Art Bell:  
-Are we going to are we going to make it through it? I remember the last program you said finally you understood the nature of the discontinuity that that you saw.
+Are we going to make it through it? I remember the last program you said finally you understood the nature of the discontinuity that that you saw.
 
 [01:13:08] Ed Dames:  
 That was the solar event that we're perceiving in the future that that annihilates a lot of life on Earth.

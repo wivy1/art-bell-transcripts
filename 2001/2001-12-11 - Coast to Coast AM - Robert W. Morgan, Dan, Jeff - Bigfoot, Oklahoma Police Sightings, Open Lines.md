@@ -1259,7 +1259,7 @@ Yeah, there's something that sounded to me like you're not welcome. They actuall
 Do you or do you not believe there is anything paranormal about them? Now that they're you know they're said to appear and disappear. Sure enough, we don't have a body yet. Nobody's killed one, and there could be reasons for that that wouldn't be easily digestible. Do you buy into that or not?
 
 [01:59:24] Robert W. Morgan:  
-No, not at. I have seen nothing, nothing whatsoever that was. Well, if we have to define paranormal, it's a subjective term in the sense that if we lift above the normal, indeed they are. But do they go into other dimensions and play Puff the Magic Dragon?
+No. I have seen nothing, nothing whatsoever that was. Well, if we have to define paranormal, it's a subjective term in the sense that if we lift above the normal, indeed they are. But do they go into other dimensions and play Puff the Magic Dragon?
 
 [01:59:42] Art Bell:  
 That's right. Yeah.

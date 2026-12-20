@@ -375,7 +375,7 @@ I know.
 And they're serious, and they're real. They're as real as anything you can imagine. that would seem to indicate that's that's one area of investigation that you can make that would seem to indicate that there is some sort of survival after physical death.
 
 [00:46:41] Larry Dossey:  
-And I would emphasize also that people who see ghosts aren't mentally imbalanced. I've made quite a study of the data on what what we call visitations following the death of a spouse.
+And I would emphasize also, Art, that people who see ghosts aren't mentally imbalanced. I've made quite a study of the data on what what we call visitations following the death of a spouse.
 
 [00:46:55] Art Bell:  
 That's right.
@@ -974,7 +974,7 @@ Thank you.
 Biofeedback. You said that was pretty important to your career. How so?
 
 [01:39:49] Larry Dossey:  
-Since grade school, I had a terrible physical illness, classical migraine headache that was associated with incapacitating pain and nausea, vomiting, and the worst thing was blindness. This got worse when I was in medical school, and it began to be such a problem that I was convinced that sooner or later I was going to either harm or kill a patient during surgery or something like that with an attack of blindness.
+Since grade school, Art, I had a terrible physical illness, classical migraine headache that was associated with incapacitating pain and nausea, vomiting, and the worst thing was blindness. This got worse when I was in medical school, and it began to be such a problem that I was convinced that sooner or later I was going to either harm or kill a patient during surgery or something like that with an attack of blindness.
 
 [01:40:15] Art Bell:  
 Oh my!
@@ -1087,7 +1087,7 @@ Yes, it's published by Harper San Francisco, major publisher, and it's available
 All right. Everybody always likes their latest book best, I suppose. But you've got an awful lot of other books here. What would be the next recommendation?
 
 [01:47:06] Larry Dossey:  
-If I had to pick a second choice, it would be Healing Words: The Power of Prayer and the Practice of Medicine. Healing Words was published in '93. It wound up on the New York Times list because it really, for the very first time, came forward with a whole bunch of evidence showing that prayer actually works when put to the test in medicine, and that was a new idea and it created quite a sensation. So that would be my second choice.
+If I had to pick a second choice, it would be Healing Words: The Power of Prayer and the Practice of Medicine. Healing Words was published in '93. It wound up on the New York Times list because it really, for the very first time, came forward with a whole bunch of evidence showing that prayer actually works when put to the test in medicine, and that was a new idea and it created quite a sensation. So that would be my second choice, Art.
 
 [01:47:35] Art Bell:  
 Tomorrow night I'm going to have a theologian on, Dr. Hugh Ross, and he has an institute called Reasons to Believe, very serious theologian, and he would say, of course, that yes, prayer works. Of course, prayer works, but I wonder how he would. In fact, I guess I'll find out tomorrow night because I'll ask him why prayer would work for Hindus? Why prayer would work for various religious groups other than Christians? How do you think he would answer that?
@@ -1985,7 +1985,7 @@ No, no, no, no. I said like Drano cleans your. Oh, like clean your sink.
 You're giving me a parallel.
 
 [02:31:26] Caller 21:  
-Yeah, vegetables clean your system and all that. I know. What I'm trying to get at is okay. The people who's been talking about things about a year ago, I had a dream, and my I was in a big house with my family as children again. It was it was beautiful, and I went to the left, and there's a white door, and I opened it and walked up the stairs, and there's people up there in this room. They they were young again, and I asked him. I said, "Where we at?"
+Yeah, vegetables clean your system and all that. I know. What I'm trying to get at is okay. The people who's been talking about things about a year ago, I had a dream, and my I was in a big house with my family as children again. It was it was beautiful, and I went to the left, and there's a white door, and I opened it and walked up the stairs, and there's people up there in this room. They were young again, and I asked them. I said, "Where were you at?"
 
 [02:31:56] Art Bell:  
 Yeah, I've always wondered about that.

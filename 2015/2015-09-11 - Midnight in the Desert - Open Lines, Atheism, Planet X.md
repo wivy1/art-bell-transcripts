@@ -1492,10 +1492,10 @@ Terrifying. You know, yeah,
 That's right. But you could defend against those people, right?
 
 [01:17:58] Caller 19 (Nathan):  
-I yeah, I would hope so. You know, I do my damn best, and I got I got a crew, people ready to help me out if need be. You know, I
+I yeah, I would hope so. You know, I do my damn best, and I got I got a crew, people ready to help me out if need be. You know.
 
 [01:18:05] Art Bell:  
-Think you're.
+I think you're...
 
 [01:18:06] Caller 19 (Nathan):  
 Yeah, I mean, I'm really hoping it doesn't come to that. Obviously,
@@ -1702,10 +1702,10 @@ Yeah, I'm shocked. I guess I'm running into more and more people like yourself t
 And this is from the basis of pure rationality. I mean, I'm not a kook.
 
 [01:25:52] Art Bell:  
-No, you don't sound like you
+No, you don't sound like it.
 
 [01:25:53] Caller 22 (Stephen):  
-Know that wonderful line from from Goodfellas. Why take a chance?
+You know that wonderful line from Goodfellas. Why take a chance?
 
 [01:25:58] Art Bell:  
 Well, sure.

@@ -1105,10 +1105,10 @@ But that's still not what I'm talking about. I'm talking about a much larger cli
 Yeah, like like it's going to be drastic, and I don't think we're going to be able to handle it unless the powers that be get a grip on what they're doing. And I do believe that carbon monoxide. Sorry, but I believe it. All the stuff we're making, are Is ruining our oceans, our water, the atmosphere, and then to go to your aliens, I do believe we've been visited for probably eons.
 
 [01:33:15] Art Bell:  
-I wonder how they. I
+I wonder how they...
 
 [01:33:16] Caller 5 (Laurie):  
-Believe in the Indians.
+I believe in the Indians.
 
 [01:33:18] Art Bell:  
 I wonder how they regard us.

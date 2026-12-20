@@ -140,7 +140,7 @@ Yes, I heard this at first. I heard this sound, this harmonic sound through the 
 Gotcha.
 
 [00:11:44] Jonathan Reed:  
-And its consistency was that of like granite or marble, hard as stone, shiny with a- almost a fibrous look underneath the shiny surface, but absolutely solid, though.
+And its consistency was that of like granite or marble, hard as stone, shiny with a- almost a fibrous look underneath the shiny surface, but absolutely solid, as I first thought.
 
 [00:12:02] Art Bell:  
 And you took photographs not only of this alien with the we thought fatal wound, but of the obelisk as well. Yeah, we have those photographs on the website tonight, as we have had them before, and you can see this creature, folks, and you can see the obelisk. At any rate, you remained there for a period of time. Finally, you decided to take this creature with you. Why did you do that, by the way?

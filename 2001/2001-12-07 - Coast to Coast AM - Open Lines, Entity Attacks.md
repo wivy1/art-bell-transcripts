@@ -1159,7 +1159,7 @@ Bill from Hartford. He's an atheist.
 Oh,
 
 [01:07:08] Art Bell:  
-He says he is anyway. I don't. Although he sounded really frantic tonight.
+He says he is, anyway, although he sounded really frantic tonight.
 
 [01:07:12] Caller 11:  
 I'm not sure. I wasn't. I just listened the last like five minutes. My friend just called me.
@@ -2845,7 +2845,7 @@ Oh yeah, everything, the whole nine.
 And how did he react?
 
 [02:19:24] Caller 26 (Rick):  
-He said, well, he wasn't. He was. He was not surprised at all.
+He said, well, he was not surprised at all.
 
 [02:19:28] Art Bell:  
 Really?
