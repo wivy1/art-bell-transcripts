@@ -146,7 +146,7 @@ Email me a chair.
 Not not not. No. Email.
 
 [00:32:03] Art Bell:  
-Wait a minute. Are you calling from South Africa? You got a deal for me? No.
+Wait a minute. Are you calling from South Africa? You got a deal for me? No, okay.
 
 [00:32:07] Caller 1:  
 A description or plans.

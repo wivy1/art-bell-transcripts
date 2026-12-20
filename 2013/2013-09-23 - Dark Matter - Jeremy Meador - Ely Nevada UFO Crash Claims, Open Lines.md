@@ -230,7 +230,7 @@ Right.
 And apparently, they called the police, and the police went out to the house, and they never found whatever the thing was. I guess it had went back into the forest. But here's where the story gets more interesting.
 
 [00:35:35] Art Bell:  
-It's already interesting. Hold on a second. It's already interesting enough now. Yeah. You said the police became involved, right?
+It's already interesting enough. Hold on a second. It's already interesting enough now. Yeah. You said the police became involved, right?
 
 [00:35:43] Jeremy Meador:  
 Yeah, the police showed up on the property.
@@ -428,7 +428,7 @@ Well,
 That's good. That's good to know. My, I had no idea it was documented at all, and here you are coming with all this information. People having sighted the descending objects. Wow!
 
 [00:50:24] Jeremy Meador:  
-Well, here's what happened. So there was a B-17 that's flying around Hill Air Force Base doing maneuvers. I guess training of some sort doesn't really say, but this B-17 was doing training maneuvers, and the tower told them to go chase after this object. Well, they were going 300 miles per hour, and they said they came nowhere near this thing. They flew through that gaseous blue cloud I was telling you about, but they never catch up to it. Well, people over in Montello, Nevada, which is in the top right corner, almost in Idaho and Utah, they reported a giant explosion, and this thing had came down and actually smashed into the ground outside of the town of Montello. It's an area called the Dairy Valley.
+Well, here's what happened. So there was a B-17 that's flying around Hill Air Force Base doing maneuvers. I guess training of some sort doesn't really say, but this B-17 was doing training maneuvers, and the tower told them to go chase after this object. Well, they were going 300 miles per hour, and they said they came nowhere near this thing. They flew through that gaseous blue cloud I was telling you about, but they could never catch up to it. Well, people over in Montello, Nevada, which is in the top right corner, almost in Idaho and Utah, they reported a giant explosion, and this thing had came down and actually smashed into the ground outside of the town of Montello. It's an area called the Dairy Valley.
 
 [00:51:09] Art Bell:  
 Okay.
@@ -500,7 +500,7 @@ He actually has the 1970s and the 1952 crashes or the UFO incidents combined int
 All right.
 
 [00:58:39] Jeremy Meador:  
-So it took me probably about three or four trips before they opened up to me and started telling me because the first couple times I went up there, I was told there was no stories available that no one had seen anything. But once I started telling them about my grandmother lived up there and I visit there all the time and showed them I was serious about the whole incident, they started opening up to me about all this.
+So it took me probably about three or four trips before they opened up to me and started telling me because the first couple of times I went up there, I was told there was no stories available that no one had seen anything. But once I started telling them about my grandmother lived up there and I visit there all the time and showed them I was serious about the whole incident, they started opening up to me about all this.
 
 [00:59:00] Art Bell:  
 That's remarkable. Remarkable.
@@ -737,7 +737,7 @@ I talked to Harry Drew on the Kingman UFO crash. He said that there was radar tr
 Do you have any idea why they would have it set in their minds that if UFO had crashed once, it would likely there be another.
 
 [01:15:05] Jeremy Meador:  
-Well, I guess in the past they thought that if one UFO had been there had been another, or there would be another. They were thinking this because I guess in the past I don't know if it was Roswell or something. They were getting heavy UFO activity in the area where another you have UFO had crashed in the past. I think they were saying it came from. I think Kecksburg was what the guy was saying, but these radar towers they built them on three mountains overlooking Ely. Squaw Peak, ironically, is where the main station was put, where they were seeing those aliens on the mountain, and it's overlooking the crash site of the southern crash site, so I don't know if that's just a coincidence. I kind of think not, but
+Well, I guess in the past they thought that if one UFO had been there, there had been another, or there would be another. They were thinking this because I guess in the past I don't know if it was Roswell or something. They were getting heavy UFO activity in the area where another you have UFO had crashed in the past. I think they were saying it came from. I think Kecksburg was what the guy was saying, but these radar towers they built them on three mountains overlooking Ely. Squaw Peak, ironically, is where the main station was put, where they were seeing those aliens on the mountain, and it's overlooking the crash site of the southern crash site, so I don't know if that's just a coincidence. I kind of think not, but
 
 [01:15:53] Art Bell:  
 Okay. Anyway, you you've said that you have had run-ins with Men in Black while you were doing research on this crash.
@@ -1199,7 +1199,7 @@ Yeah, not.
 Wait a minute, wait, wait, wait. Human or non-human, or non-human?
 
 [01:58:11] Caller 1 (Teresa Freilicher):  
-They were too far away, but they appeared to be somewhat human. They had heads, necks, shoulders, arms, and the one thing that Mary said was they don't have five fingers. And see, I wasn't looking at the fingers, and we were waving to them, saying goodbye, and they waved back to us. The thing that's interesting is, ever since that episode, I've been intuitive. I'm an intuitive.
+They were too far away, but they appeared to be somewhat human. They had heads, necks, shoulders, arms, and the one thing that Mary said was they don't have five fingers. And see, I wasn't looking at the fingers, and we were waving to them, saying goodbye, goodbye, and they waved back to us. The thing that's interesting is, ever since that episode, I've been intuitive. I'm an intuitive.
 
 [01:58:40] Art Bell:  
 Well, it obviously then affected you in some manner, and may have set that off. I don't know. That's fascinating. There you have a first-hand account of what I would call close encounter of the third kind. Right? When you're that close, when you can put your hand on a craft, and when you can wave to the whatever they are is in there, I would say that's a close encounter of the third kind or whatever. Wow, Dark Matter, you're on the air. Hello.

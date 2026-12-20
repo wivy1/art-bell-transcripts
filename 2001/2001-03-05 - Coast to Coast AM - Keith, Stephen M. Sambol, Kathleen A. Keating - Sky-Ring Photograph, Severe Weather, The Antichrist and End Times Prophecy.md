@@ -3098,10 +3098,10 @@ Well, no, you don't have to, but it'll probably be equally difficult doing it ei
 Okay, I don't have my own computer, so I have to figure out how to do this. Art, I heard over the news a few days ago something that something is going on outside of California City. Have you heard anything about that?
 
 [02:53:15] Art Bell:  
-What do you mean by something? No.
+What do you mean by something?
 
 [02:53:16] Caller 17 (Marlene):  
-Well, some somebody is channeling some somebody over there. I mean, I kind of just got just a little bit of it, and I mean something is going on, quote outside, unquote, California City.
+No. Well, some somebody is channeling some somebody over there. I mean, I kind of just got just a little bit of it, and I mean something is going on, quote outside, unquote, California City.
 
 [02:53:29] Art Bell:  
 No, I had not heard that, Kathleen. Have you?
