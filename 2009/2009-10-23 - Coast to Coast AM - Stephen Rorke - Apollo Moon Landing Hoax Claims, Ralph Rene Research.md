@@ -997,7 +997,7 @@ Hey, Art. Good to talk to you again. I missed half the show, so I have to apolog
 Yeah, and answers is just what it's about. You cite the "Did We Land on the Moon?" program. That was an interesting program because astronaut Brian O'Leary on that show said, and I quote: "I can't say" - and this is Brian O'Leary saying this, astronaut Brian O'Leary. "I can't say 100 percent for sure whether these men walked on the moon. It's possible that NASA could have covered it up to cut corners and to be the first to allegedly go to the moon." Now we have that on record. That's actually cut 2 in the clips, but I stay. I just I precisely quoted it. It's exactly what he said.
 
 [02:18:44] Art Bell:  
-Since that- Well, yeah, but since that's an astronaut, let's play the clip. You say it's cut 2.
+Since that- Well, yeah, but since that's an astronaut, let's play the clip. You say it's cut 2?
 
 [02:18:49] Stephen Rorke:  
 Cut 2. You're correct.

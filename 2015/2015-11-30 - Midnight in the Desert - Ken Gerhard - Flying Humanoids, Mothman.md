@@ -204,7 +204,7 @@ Yeah, I don't like that. I really, really. I'm. There are a few things in life t
 Red eyes, and some people have claimed that you know when they were looking into these eyes that they basically lost you know all control, fell into a hypnotic trance-like state. But the really frightening thing is that Mothman's behavior. There have been many accounts of Mothman chasing cars at speeds approaching 100 miles an hour. His sole purpose seems to be to absolutely terrify human beings. And you know, obviously, the story is that there were literally dozens, or according to researcher John Keel, hundreds of sightings of the Mothman beginning in November of 1966 with the Scarberry-Mallette sighting, and then over the course of that next year, there were literally you know dozens or hundreds of sightings of this Mothman creature in and around the sleepy little town of Point Pleasant, West Virginia.
 
 [00:36:39] Art Bell:  
-If you have any, if you have any specific stories you can tell about the appearance of Mothman. I'd love to hear them.
+If you have any specific stories you can tell about the appearance of Mothman, I'd love to hear them.
 
 [00:36:48] Ken Gerhard:  
 Well, the seminal sighting involved two young couples, Roger and Linda Scarberry, and Steve and Mary Mallette. They were cruising around outside Point Pleasant in an area known as the TNT area, and the reason it's called that, Art, is that back during World War II, they were using. There was actually a factory there that was manufacturing TNT for the war effort and other chemicals.
@@ -783,7 +783,7 @@ I get your point. You have the story of Stalin's ape men, you know. Of course, y
 Okay,
 
 [01:45:02] Ken Gerhard:  
-So you know, again, it's a question of how long ago whatever Sasquatch or Bigfoot is. You know how close how closely related are we to it? Is it more of like a Neanderthal type of creature, or are we talking about something that split off from the human lineage? You know, hundreds of thousands or millions of years ago.
+So you know, again, it's a question of how long ago whatever Sasquatch or Bigfoot is. You know, how closely related are we to it? Is it more of like a Neanderthal type of creature, or are we talking about something that split off from the human lineage? You know, hundreds of thousands or millions of years ago.
 
 [01:45:22] Art Bell:  
 Okay, well, that brings another question in mind. Caller, hold on one second. I'll bring you back. I know that they found hair. I know that they found other, you know, leavings from Bigfoot. Have they ever done a DNA analysis?

@@ -489,7 +489,7 @@ That you don't need a Hollywood studio. In the 1950s, there were two wonderful m
 So then, in this modern day and age that you and I just documented, what in the world can we do to separate the wheat from the chaff anymore? You know, even in terms of pictures, stories, whatever.
 
 [00:53:27] Kevin D. Randle:  
-Well, it's the same. It's the same investigative problem that we've always had. It comes back to the credibility of the witness who took the pictures. You know, is it a teenage boy? Well, there's a credibility problem right there. But if you understand the background of it, if there's more than a single witness, if there's independent witnesses, what would be ideal is people in three separate locations photographing the same thing, and that way you could triangulate on it. You could get an idea of distance.
+Well, it's the same investigative problem that we've always had. It comes back to the credibility of the witness who took the pictures. You know, is it a teenage boy? Well, there's a credibility problem right there. But if you understand the background of it, if there's more than a single witness, if there's independent witnesses, what would be ideal is people in three separate locations photographing the same thing, and that way you could triangulate on it. You could get an idea of distance.
 
 [00:53:55] Art Bell:  
 Okay. Well, there's been some of that. Look at Phoenix and the lights in Phoenix. How about that one?
