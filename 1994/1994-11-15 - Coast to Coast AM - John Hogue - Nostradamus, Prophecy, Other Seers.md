@@ -38,7 +38,7 @@ Yes, I want to thank her too. This will be fun.
 John, I guess you're an old hand at radio. You know about radio. The first question I guess I want to ask you is, can we really know the future?
 
 [00:06:44] John Hogue:  
-Well, the- it is difficult to know something that has not happened yet.
+Well, it is difficult to know something that has not happened yet.
 
 [00:06:50] Art Bell:  
 That's right.
@@ -590,7 +590,7 @@ I could live a million years-
 Right, John? Did you have time to think you were going to die?
 
 [01:23:01] John Hogue:  
-Well, well, we can- we can follow that.
+Well, we can follow that.
 
 [01:23:06] Art Bell:  
 Yeah, we're going to have to follow that. We're going to have to break here. We'll follow. We'll be right back. My guest, the world's expert on Nostradamus, John Hogue.

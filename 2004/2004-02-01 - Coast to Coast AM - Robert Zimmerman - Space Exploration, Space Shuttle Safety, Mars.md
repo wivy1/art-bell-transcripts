@@ -1181,10 +1181,10 @@ Yeah.
 Unfortunately, no. And I say unfortunately, I am speaking for every scientist at JPL, Jet Propulsion Laboratory, and every scientist at NASA who's involved in the project, and every scientist who dreams of winning a Nobel Prize, because if they saw any artificial evidence at all, they would. If you thought they jumped up and down in joy when the thing landed, they would hit the ceiling in joy. This is they would.
 
 [01:10:40] Art Bell:  
-I have to agree with that.
+I have to agree with that. I think they would too.
 
 [01:10:42] Robert Zimmerman:  
-I think they would too. Do you know how much money that would bring to them too? I mean, the enthusiasm. If we saw artificial evidence, artificial structures there, if they could get a picture of that, my God, they'd be so happy beyond words, and I would be too. We all would. But unfortunately, no, they're not seeing anything like that. It's we're seeing geological formations. They're interesting, and there's some mysteries going on that are not explainable by Earth geology.
+Do you know how much money that would bring to them too? I mean, the enthusiasm. If we saw artificial evidence, artificial structures there, if they could get a picture of that, my God, they'd be so happy beyond words, and I would be too. We all would. But unfortunately, no, they're not seeing anything like that. It's we're seeing geological formations. They're interesting, and there's some mysteries going on that are not explainable by Earth geology.
 
 [01:11:05] Art Bell:  
 But nothing yet to suggest ever intelligent life, machines, tools.

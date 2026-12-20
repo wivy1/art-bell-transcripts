@@ -1914,7 +1914,7 @@ Actually, Letterman has made a kind of a star out of his mom, hasn't he?
 He sure has.
 
 [02:09:20] Jane Bell:  
-I don't think I'm in that category. Category.
+I don't think I'm in that category.
 
 [02:09:23] Caller 16 (Tim):  
 Well, Anyway, it's great to hear you. I'm glad that you get to listen to your son. I wish you a long life and happiness.
@@ -2034,7 +2034,7 @@ Oh yes, when he was about three years old, maybe even younger, he
 Really began early, huh?
 
 [02:11:42] Jane Bell:  
-He cut he cuts the cord off my the plug off my toaster.
+He cut the cord off my, the plug off my toaster.
 
 [02:11:47] Art Bell:  
 I needed it
@@ -2725,7 +2725,7 @@ Who knows?
 Coming of a just a change. Coming of something.
 
 [02:33:56] Jane Bell:  
-Yes, something big and, and scary, frightening.
+Yes, something big and scary, frightening.
 
 [02:34:00] Art Bell:  
 Big footsteps in the background.

@@ -1728,10 +1728,10 @@ Oh no. The reason I'm asking this, and now I guess I'm forced into it in a way, 
 
 So I went back over to the window. I looked out the window. Everything was fine, but a guy was walking down the sidewalk, and he got into the car in front of mine, started his engine, and put it in reverse and slammed into my car. That's when I fell to my knees. I mean, it just. But then I got my senses back enough to yell at him before he got away. Hey, I've got your license number. He said, "Okay, okay, I'm stopping," and we took care of business.
 
-You know, but I wonder, Dean, could I have yelled at that guy who was going down the sidewalk if it ever happened again like that and say, "Hey, buddy, drive carefully," or something?
+You know, but I wonder, Dean, could I have yelled at that guy who was going down the sidewalk if it ever happened again like that and say, "Hey, buddy, drive carefully," or something? I don't know.
 
 [01:58:54] Dean Radin:  
-I don't know. Your precognition just wasn't complete. What you got was something's going to happen to your car,
+Your precognition just wasn't complete. What you got was something's going to happen to your car,
 
 [01:59:00] Art Bell:  
 Yeah,

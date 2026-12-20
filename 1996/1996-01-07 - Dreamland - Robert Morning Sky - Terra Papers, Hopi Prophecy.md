@@ -242,7 +242,7 @@ Phoenix, Arizona.
 Yes, sir.
 
 [00:20:16] Art Bell:  
-I guess you're on a lecture circuit, so you're you're flying around, huh?
+I guess you're on a lecture circuit, so you're flying around, huh?
 
 [00:20:19] Robert Morning Sky:  
 Yes, I am. Thank you. It's been quite a hectic year. I'm on the the last leg, as you mentioned earlier, and I look forward to retiring.
@@ -902,7 +902,7 @@ Close in planets, all right, Robert.
 Yes, our research and the materials that we have collected essentially support the idea that there was life on other planets. The two most obvious candidates, and I believe that time will show that there is or was life on these planets, are those that we call Venus and Mars. Certainly, the face on Mars has to be a very very strong argument for the existence of some sort of civilization on that planet.
 
 [01:32:57] Art Bell:  
-I take it you have followed Richard C. Hoagland's work work closely.
+I take it you have followed Richard C. Hoagland's work closely.
 
 [01:33:00] Robert Morning Sky:  
 I have only just recently been introduced to it, and I'm going to suggest that the same kind of phenomena will be witnessed on Venus.

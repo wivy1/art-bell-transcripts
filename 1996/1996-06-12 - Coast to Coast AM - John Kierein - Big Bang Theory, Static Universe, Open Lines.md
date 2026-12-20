@@ -1798,7 +1798,7 @@ We will be beggars. The world will have to feed us.
 I advise you listen Friday night, Saturday morning, when I have Major Dames on.
 
 [02:26:54] Caller 29 (Katie):  
-I I heard it.
+I heard it.
 
 [02:26:55] Art Bell:  
 Well, no, you heard it when he was on last time.
@@ -2622,7 +2622,7 @@ So it's just it's like Reno, very much the same in a lot of ways. It's an artifi
 That's right. I lived in Reno for five years, and I got out of there. I picked up my stick, like you said.
 
 [03:08:25] Art Bell:  
-Where are, where are you now?
+Where are you now?
 
 [03:08:26] Caller 41 (Andrew):  
 Right now, I'm Andrew from Ashland.

@@ -80,7 +80,7 @@ Yes.
 All right. Daystar. That's interesting.
 
 [00:12:22] Larry Wilson:  
-Kind of, kind of ironic, isn't it?
+Kind of ironic, isn't it?
 
 [00:12:27] Art Bell:  
 Well, I've had a lot of people on, Larry, of varying cuts. One of them, the one that has impressed me the most to date, was Gordon Michael Scallion.
@@ -583,7 +583,7 @@ Are you actually worried about this? Because you talked about the book of Luke e
 Yes.
 
 [00:49:27] Caller 1 (John):  
-You you agree with that?
+You agree with that?
 
 [00:49:28] Larry Wilson:  
 Yes.

@@ -526,7 +526,7 @@ Well, then, what do you make of his statement?
 Let me let me let me get back to David in a minute. Let me let me complete this thought. What is really important is that this film, Pinpoint for Science, was an official release document from NASA. It's all over the world. It's in libraries, you know, in every country, every NASA center, every major city should have this film.
 
 [00:50:08] Art Bell:  
-All right, that that underscores my question.
+All right, that underscores my question.
 
 [00:50:10] Richard C. Hoagland:  
 Which means people should be able to get access to it and do the same thing with it that we've done with it. So now this now we come back to Alan Bean. All right, Alan Bean is claiming to ABC tonight that he didn't see anything, and as far as he knows, there's nothing there. Now, what I need to see is the exact wording of his statement. Remember, the art of politics is the exact language. It's true. The State Department spends a fortune writing, you know, draft language for relations between countries because a word or a comma legally has a whole different meaning. What is very clear here, because we've got the evidence, all right, is a situation very similar to Hillary Clinton. Hillary Clinton got a document out of her library the other day that she wasn't supposed to have. We don't know how it got into her library. She claims she doesn't know how it got to her library on the third floor of the White House, but the document exists. We have photographs of Alan Bean standing in front of ruins on the lunar surface.
@@ -1332,7 +1332,7 @@ He has the hammer.
 Yeah. Uh huh. He's the he's the one that put all this stuff together. I've got a bunch of his tapes and stuff at home.
 
 [02:06:06] Art Bell:  
-He probably got it from Trini Trini Lopez.
+He probably got it from Trini Lopez.
 
 [02:06:09] Caller 5 (Frank):  
 No, but this is not what I called you about.
@@ -2066,7 +2066,7 @@ In into the news program.
 They showed pictures of what?
 
 [02:46:54] Caller 19 (Jean):  
-Of the some of the structures that was on the moon.
+Of some of the structures that was on the moon.
 
 [02:46:58] Art Bell:  
 Oh, they did.
@@ -2186,7 +2186,7 @@ Yeah, it's kind of scary what they're doing to our food. You can't eat anything 
 Well,
 
 [02:51:23] Caller 21 (Don):  
-All the food is it's just crap.
+All the food is just crap.
 
 [02:51:25] Art Bell:  
 Are you a vegetarian?
