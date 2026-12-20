@@ -1191,7 +1191,7 @@ That he fed these reports to the director, and we know. I know from other source
 Maybe you have an answer.
 
 [01:24:02] Robert Collins:  
-Believe it's in the it's in a section called Group C at NSA.
+I believe it's in the it's in a section called Group C at NSA.
 
 [01:24:07] Art Bell:  
 Okay, maybe you have an answer for this, Robert. But if we had all of this reverse engineered technology, some of it, no doubt, applicable to weaponry, we'd be using it to protect our young men and women in in Iraq. And if we're not, why not?

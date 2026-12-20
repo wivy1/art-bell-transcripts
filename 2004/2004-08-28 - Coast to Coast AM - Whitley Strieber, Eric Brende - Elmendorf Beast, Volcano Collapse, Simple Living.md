@@ -1158,10 +1158,10 @@ You do?
 Oh yeah.
 
 [01:45:38] Art Bell:  
-Okay. And
+Okay.
 
 [01:45:39] Eric Brende:  
-I don't think that's bad. I mean, it's an occasional form of entertainment.
+And I don't think that's bad. I mean, it's an occasional form of entertainment.
 
 [01:45:43] Art Bell:  
 No, you're an besides, you weren't ever really a Minimite. You had Minimite sympathies, maybe, but that's about it, right?

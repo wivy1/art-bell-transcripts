@@ -1516,10 +1516,10 @@ No, no, I'm not talking about free will. I'm talking about specific saying this 
 Yeah, she's talking about exactly the same thing I was talking about earlier, Adair. That is,
 
 [02:28:56] Adair Butchins:  
-Oh yes,
+Oh, yes, yes.
 
 [02:28:56] Art Bell:  
-Yes, yes. The projection, the projection of, and you can mix it up with prayer if you want to.
+The projection of it. And you can mix it up with prayer if you want to.
 
 [02:29:03] Caller 7:  
 Okay, you know that's what I call it.

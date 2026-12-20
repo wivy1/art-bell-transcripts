@@ -1055,7 +1055,7 @@ No, just it's mainly you know I can't wear watches on my wrist. I can wear them 
 Mm-hmm.
 
 [01:10:26] Art Bell:  
-Well, I don't know what to say to you except stay the heck away from me. I just dearly love all my electronics, and to see somebody walk into the room and then snap, crackle, and pop, that'd be heartbreaking for everybody concerned. Anybody else out there with that kind of an aura? There are. There really are people like that. You know, there really are people like that. They-they break things. They really do break things. That's not a joke. They seem to have some effect on electronic circuitry, and I don't have the faintest clue what it could be, but I know that it is true. These people get around things that otherwise work well. But give them a couple of minutes in the area of your DVD, and that's all she wrote. On my time traveler line, You're on the air. Hello.
+Well, I don't know what to say to you except stay the heck away from me. I just dearly love all my electronics, and to see somebody walk into the room and then snap, crackle, and pop, that'd be heartbreaking for everybody concerned. Anybody else out there with that kind of an aura? There really are people like that. There really are people like that. They break things. They really do break things. That's not a joke. They seem to have some effect on electronic circuitry, and I don't have the faintest clue what it could be, but I know that it is true. These people get around things that otherwise work well. But give them a couple of minutes in the area of your DVD, and that's all she wrote. On my time traveler line, You're on the air. Hello.
 
 [01:11:18] Caller 11:  
 Hello.

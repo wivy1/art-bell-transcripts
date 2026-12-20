@@ -900,10 +900,10 @@ Okay. Now this will be a good demonstration. We've done this before.
 I think the phone will be better. Bristol is actually one of my favorite towns in the UK. I've had a lot of fun there, and so yeah, it's good to hear somebody from Bristol.
 
 [01:49:49] Art Bell:  
-It is. I wish we could hear. Marty?
+It is. I wish we could hear them. Marty?
 
 [01:49:53] Caller 8 (Marty):  
-Any better, Art?
+Is that any better, Art?
 
 [01:49:54] Art Bell:  
 Oh my God, Marty! It's like day and night. Don't ever call me with Bluetooth. Okay. So go ahead. Talk into the phone and speak.

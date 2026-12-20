@@ -2268,8 +2268,11 @@ I do.
 [01:58:25] Caller 21 (Joy):  
 I do. And this rose up out of the bay very, very slowly, and was hovering over the bay, and then started moving slowly all the way to Moss Landing, until it was about parallel to the top of the power of-
 
-[01:58:43] Art Bell:  
-The big power lines that come over. Yeah, yeah, I know.
+[01:58:43] Caller 21 (Joy):  
+The big power lines that come over.
+
+[01:58:45] Art Bell:  
+Yeah, yeah, I know.
 
 [01:58:46] Caller 21 (Joy):  
 Where the smokestacks are.

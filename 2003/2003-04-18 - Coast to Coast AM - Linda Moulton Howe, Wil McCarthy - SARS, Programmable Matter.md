@@ -303,7 +303,7 @@ That's interesting. I mean, I always did picture it as sort of little pieces of 
 Yeah, but in practice, the electron is more diffuse than that, and that's actually very important in determining the properties of matter. The electrons surrounding an atom form really sort of a cloud, and all the properties that we associate with matter, the color, the electrical conductivity, the way that it conducts heat, so you know the way that it feels when you touch it. All these things are really controlled by the electrons, the pattern of electrons in these clouds.
 
 [00:50:13] Art Bell:  
-And are the are the atoms in everything different? I mean, are the atoms in plastic of my telephone and the wood of my desk and the glass of my window are they all the same thing?
+And are the atoms in everything different? I mean, are the atoms in the plastic of my telephone and the wood of my desk and the glass of my window? Are they all the same thing?
 
 [00:50:25] Wil McCarthy:  
 Yeah, absolutely. There are only 92 different kinds of atoms that are stable. There are more atoms than that on the periodic table, but they're radioactive, so we don't tend to use them for things.
@@ -834,7 +834,7 @@ Yeah, well, I think that's true.
 Yeah.
 
 [01:31:56] Wil McCarthy:  
-In the same way that we have things right now on TV screens that aren't quite real, we have the images of things on our TV, and we never never can really tell quite what we're looking at or quite how it was generated. In the future, in the same way that we create images on a screen now, we'll be able to create materials on a surface. I like to talk. Your window example leads into one of my favorite ways to discuss programmable matter.
+In the same way that we have things right now on TV screens that aren't quite real, we have the images of things on our TV, and we never can really tell quite what we're looking at or quite how it was generated. In the future, in the same way that we create images on a screen now, we'll be able to create materials on a surface. I like to talk. Your window example leads into one of my favorite ways to discuss programmable matter.
 
 [01:32:25] Art Bell:  
 Let it rip.
