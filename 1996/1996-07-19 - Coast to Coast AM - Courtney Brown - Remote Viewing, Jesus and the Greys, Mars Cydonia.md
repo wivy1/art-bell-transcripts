@@ -753,10 +753,10 @@ Well, they haven't gone after the homepage again for that particular for that gr
 Doctor, two fast questions, if I might. Sure. One, could ghosts or what we think of as ghosts actually be remote viewers?
 
 [01:42:28] Courtney Brown:  
-Actually, actually, that you could they could be misperceived as remote viewers. The point is that ghosts are just people without physical bodies, and you know a remote viewer, their the consciousness, the presence of the remote viewer, can be perceived by a very sensitive person. No, normally humans, ninety-nine percent of the time plus, are not aware that you're remote viewing them. No, that is not the same with ETs. Most ETs, like Greys and others, they know from the get-go that you're going. All right, we're just before you're even going
+Actually, actually, that you could they could be misperceived as remote viewers. The point is that ghosts are just people without physical bodies, and you know a remote viewer, their the consciousness, the presence of the remote viewer, can be perceived by a very sensitive person. No, normally humans, ninety-nine percent of the time plus, are not aware that you're remote viewing them. No, that is not the same with ETs. Most ETs, like Greys and others, they know from the get-go that you're going. You're coming before you're even going there.
 
 [01:43:07] Art Bell:  
-There. All right, we're just about to get to the ETs, but before we do, one last question: that is, what would happen, Doctor, if during a remote viewing session you died?
+All right, we're just about to get to the ETs, but before we do, one last question: that is, what would happen, Doctor, if during a remote viewing session you died?
 
 [01:43:22] Courtney Brown:  
 Well, what would happen if, like, you had a heart attack or something like that?

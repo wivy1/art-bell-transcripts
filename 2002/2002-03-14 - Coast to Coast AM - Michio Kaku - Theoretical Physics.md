@@ -50,8 +50,12 @@ Yeah, they measured the neutron radiation coming out, and neutrons are the the t
 Well, they're over in Europe still working. Over in Europe still working on that.
 
 [00:03:57] Michio Kaku:  
-Yeah, and maybe they did, maybe they didn't. But the the question is, it has to be reproducible on demand. If you have a Toyota or a Chevy and you turn on the ignition switch, you want to make damn sure that that engine turns on with your cold fusion device inside your engine. That's right.
+Yeah, and maybe they did, maybe they didn't. But the the question is, it has to be reproducible on demand. If you have a Toyota or a Chevy and you turn on the ignition switch, you want to make damn sure that that engine turns on with your cold fusion device inside your engine.
 
+[00:04:11] Art Bell:  
+That's right.
+
+[00:04:12] Michio Kaku:  
 So far, it's iffy. Sometimes it seems to work, sometimes it doesn't work, and it's not reliable. And there's a lot of controversy about it. However, here there's no doubt the sun's luminousness can attain a few hundred thousand degrees. There's no doubt about that. That's been done in the laboratory, far beyond what the Nazis envisioned during World War II, the question is, can you attain perhaps 10 to 100 times that, or perhaps 10 million degrees, at which point hydrogen will then turn to fusion, and that's what makes the sun shine by E equals MC squared.
 
 [00:04:46] Art Bell:  

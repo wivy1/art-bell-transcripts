@@ -1394,7 +1394,7 @@ Thank you, thank you, Mike. I had a question for Ed.
 Okay, I think he's back. Ed, are you there?
 
 [02:31:59] Edward A. Dames:  
-I'm on my emergency number, and it looks like they didn't. Somebody didn't like that conspiracy theory stuff that I was going to tell you about.
+I'm on my emergency number, and it looks like somebody didn't like that conspiracy theory stuff that I was going to tell you about.
 
 [02:32:06] Art Bell:  
 All right, let's caller. Hang on for just a second. You were saying you didn't want to believe it was a conspiracy, but and that's when you went off.

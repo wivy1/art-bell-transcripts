@@ -355,7 +355,7 @@ Now, from what we can see, my co-author and I, Richard Thompson, and drawing on 
 Now, from, from that creationist account, which is the second main explanation, we would put a - some kind of God or supreme intelligence and designer at the top of the whole system, but he's not popping everything into existence at once. He's using a process, which may involve extraterrestrial contacts as part of it, and the whole thing has been going on for hundreds of millions of years. So that if we want to untangle our history, we may have to be dealing with all three of these.
 
 [00:30:29] Art Bell:  
-Isn't, isn't there some danger, though, in drawing from each one of the separate hypotheses that you will almost surely then get some part of it wrong?
+Isn't there some danger, though, in drawing from each one of the separate hypotheses that you will almost surely then get some part of it wrong?
 
 [00:30:41] Michael Cremo:  
 Well, we want to look at what the evidence actually suggests, and of course that's we could discuss that. But-

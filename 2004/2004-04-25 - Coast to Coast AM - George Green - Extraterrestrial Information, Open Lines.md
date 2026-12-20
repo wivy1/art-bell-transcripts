@@ -863,10 +863,10 @@ How do you know? I mean, did you see the extraterrestrials?
 Oh, I. Well, let's put it this way: it's just like you and I. Just like being with another human being. We saw their spacecraft. Let's put it that way.
 
 [00:58:22] Art Bell:  
-All right. Well, I want to start. There's a few things I want to get here. If you were in the presence of the extraterrestrials, did they look to be as humans?
+All right. Well, I want to start. There's a few things I want to get here. If you were in the presence of the extraterrestrials, did they look to be as humans otherwise?
 
 [00:58:32] George Green:  
-Otherwise, yes, they are just like humans, just like-
+Yes, they are just like humans.
 
 [00:58:34] Art Bell:  
 Just like humans. Then how do you know they were ETs?
@@ -878,7 +878,13 @@ Well, I don't know. I guess you could just say they're just humans communicating
 Okay, you saw the spacecraft then.
 
 [00:58:51] George Green:  
-Yeah, I have pictures at Billy's. Yeah,
+Yeah, I have pictures.
+
+[00:58:52] Art Bell:  
+At Billy's?
+
+[00:58:53] George Green:  
+Yeah.
 
 [00:58:56] Art Bell:  
 Where have you? Excuse me, where have you published these?

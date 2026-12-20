@@ -999,7 +999,7 @@ I would say, you know, about 70% of the time it is in response to something that
 And what do you think it is the rest of the time?
 
 [01:19:13] Brendan Cook:  
-It almost it's almost like they're interacting with each other. We've received voices where they actually talk to each other.
+It's almost like they're interacting with each other. We've received voices where they actually talk to each other.
 
 [01:19:21] Barbara McBeath:  
 This next one that we're going to be playing sounds like two different voices.

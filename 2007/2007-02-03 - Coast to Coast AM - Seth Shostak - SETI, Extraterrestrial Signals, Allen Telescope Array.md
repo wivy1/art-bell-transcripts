@@ -30,7 +30,7 @@ All right. Well, I'm calling in regards to Edgar Cayce. I don't know if you're f
 I have heard of him, yes.
 
 [00:15:11] Caller 1 (David):  
-Okay. Well, if people have not heard of before, he's probably the most well-known American clairvoyant ever. Really, he's got what do they say? Thousands and thousands of known things that he's written down and like being in meditative state and.
+Okay. Well, if people have not heard of him before, he's probably the most well-known American clairvoyant ever. Really, he's got what do they say? Thousands and thousands of known things that he's written down and like being in meditative state and.
 
 [00:15:28] Art Bell:  
 Yeah, I would say Edgar Cayce is probably the most well-known.

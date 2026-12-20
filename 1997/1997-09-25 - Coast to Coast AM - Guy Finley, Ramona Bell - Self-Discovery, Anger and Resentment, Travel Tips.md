@@ -1454,7 +1454,7 @@ Oh well, yes, of course it would be. But what wouldn't be constructive, what is 
 So Guy would not have a moment when he said to himself, "Ha ha ha, look at that! My book's selling like crazy. That guy over there was out of his mind."
 
 [01:49:51] Guy Finley:  
-I would. If he wanted that moment, I wouldn't give it to him, Art.
+I wouldn't. If he wanted that moment, I wouldn't give it to him, Art.
 
 [01:49:55] Art Bell:  
 Well, I forget what he wants. I'm saying you.

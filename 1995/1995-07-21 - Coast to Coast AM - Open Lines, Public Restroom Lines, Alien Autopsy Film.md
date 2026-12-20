@@ -900,7 +900,7 @@ Oh, you betcha! Look, whoever gets the Republican nomination needs California.
 Yeah.
 
 [01:22:34] Art Bell:  
-And so that that's got to put him right up there at top the list. Now, given a choice, let's say Dole got the the nod. Given a choice between Governor Wilson and Colin Powell,
+And so that's got to put him right up there at the top of the list. Now, given a choice, let's say Dole got the nod. Given a choice between Governor Wilson and Colin Powell,
 
 [01:22:47] Caller 15 (Rick):  
 Yeah,
@@ -2178,12 +2178,12 @@ Yeah. All right. Thank you very much for the call. Yeah, there was some guy thou
 
 Can you imagine? One day, you know, your hairline starts receding. And, and you see a little something there, you know, a little number, and you part of a number, you know, and you pull a little more of your hair back. There it is. Three sixes, on your receding forehead. Well, actually, your scalp.
 
-But you don't learn until you get, say, into your mid-40s or early 50s, where your hairline is. My hair has not receded, by the way. I've got more hair. God, my hair grows so fast. But I mean, a lot of men have receding hairlines, and all of a sudden it recedes to the point where you begin to see the number. Ooh, would that be something?
+But you don't learn until you get, say, into your mid-40s or early 50s, where your hairline is. My hair has not receded, by the way. I've got more hair. God, my hair grows so fast. But I mean, a lot of men have receding hairlines, and all of a sudden it recedes to the point where you begin to see the number. Ooh, wouldn't that be something?
 
 East of the Rockies, you're on the air.
 
 [02:36:23] Caller 31:  
-Hi, Art. First of all, that young man that called sounds very encouraging, and I like seeing young people like that in Washington. You know, after they did some heavy reading on, like the CFR and the, you know, trilaterals and that. I like-
+Hi, Art. First of all, that young man that called sounds very encouraging, and I'd like to see young people like that in Washington. You know, after they did some heavy reading on, like the CFR and the, you know, trilaterals and that. I like-
 
 [02:36:39] Art Bell:  
 You want- you actually like to see him go and join the CFR?
@@ -2288,7 +2288,7 @@ One thing, you've got a very bad line.
 I know. In the bathrooms, there's only so many booths, and it takes a long time for women to move through the line that way.
 
 [02:39:18] Art Bell:  
-Yes. All right. Well, I'm going to leave the line because it's really awful. It's crackling and crunching, and you need to call the phone company and tell them to get out there. The sound you just heard-that kind of a whining sound-is usually produced by some sort of resistance, frequently water. So a lot of times, the sound you just heard means you've got water in your lines, and need to have the phone company out. They need to come take a look at it.
+Yes. All right. Well, I'm going to leave the line because it's really awful. It's crackling and crunching, and you need to call the phone company and tell them to get out there. The sound you just heard-that kind of a whining sound-is usually produced by some sort of resistance, frequently water. So a lot of times, the sound you just heard means you've got water in your lines, and you need to have the phone company out, and they need to come take a look at it.
 
 Anyway, so she was an individual denied pairing with other women. But we all know, most men know that most women do it. So, what do I get the exceptions? Anybody out there want to admit it and tell why?
 
@@ -2627,7 +2627,7 @@ Never.
 Okay. Another question I got.
 
 [03:04:47] Art Bell:  
-Well, that, that, that, that, that one even didn't, didn't even really need an answer. I mean, you know the answer.
+Well, that one didn't even really need an answer. I mean, you know the answer.
 
 [03:04:51] Caller 38 (Carol):  
 I need the answer. I was just wanting to make sure for myself. And another question. They said that there was a methamphetamine lab inside there.
@@ -2639,7 +2639,7 @@ I never saw any evidence of that.
 I I never did either.
 
 [03:05:04] Art Bell:  
-And that is the only thing that allowed the involvement of the military. And why isn't that a big issue? Well, you know, so you know these hearings are being orchestrated. Cooperation of the media, totally away from headed toward the truth, which is really sad. And I thought, you know, Doc Democrat did it up really well this morning. What a great PR move he said.
+And that is the only thing that allowed the involvement of the military. And why isn't that a big issue? Well, you know, so you know these hearings are being orchestrated with the cooperation of the media, totally away from headed toward the truth, which is really sad. And I thought, you know, Doc Democrat did it up really well this morning. What a great PR move he said.
 
 [03:05:28] Caller 38 (Carol):  
 Yeah.

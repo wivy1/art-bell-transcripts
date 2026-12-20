@@ -747,10 +747,10 @@ And you got about 50 feet in and found what?
 Well, as I was going in, I was scared, to be honest with you. But I just, you know, I never suspected two of them. I got in, and the sound that this thing made as it come up at me.
 
 [00:55:38] Art Bell:  
-What was that sound? You've heard me play, I assume. Nothing
+What was that sound? You've heard me play, I assume.
 
 [00:55:41] Caller 11 (Bugs):  
-Like nothing like what you play.
+Nothing like what you play.
 
 [00:55:42] Art Bell:  
 Nothing like what I play.

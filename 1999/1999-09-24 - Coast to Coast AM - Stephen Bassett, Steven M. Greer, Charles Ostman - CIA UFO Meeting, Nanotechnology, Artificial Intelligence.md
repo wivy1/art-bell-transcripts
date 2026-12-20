@@ -526,7 +526,7 @@ That this is just in the world of autonomous agents in a synthetic environment f
 In other words, it learns.
 
 [01:05:34] Charles Ostman:  
-Yes, precisely so. In fact, at the at UCLA there's actually a department of evolutionary intelligence, and I'm fairly familiar with the folks there. I visit there sometimes. But what I'm hoping to get to now is that it's not just a matter of taking a bunch of Pentiums and hooking them together, making a giant supercomputer, and then can't think. That's not the way it is at all, really. What is happening, though, is that as I was trying to allude to before the break, it's a systems approach, and part of what makes a systems approach possible are and I promise I won't get too complicated here. Well,
+Yes, precisely so. In fact, at the at UCLA there's actually a department of evolutionary intelligence, and I'm fairly familiar with the folks there. I visit there sometimes. But what I'm hoping to get to now is that it's not just a matter of taking a bunch of Pentiums and hooking them together, making a giant supercomputer, and then can it think? That's not the way it is at all, really. What is happening, though, is that as I was trying to allude to before the break, it's a systems approach, and part of what makes a systems approach possible are and I promise I won't get too complicated here. Well,
 
 [01:06:03] Art Bell:  
 You already are. I don't know what you mean by a systems approach.

@@ -2101,7 +2101,7 @@ Yeah.
 Do you know what that might have been?
 
 [01:55:45] Art Bell:  
-No. I'm sorry. I don't have a clue. You can't call me with something like that. There was something beside me. It's like it went back, you know, like was laying back. What was that, Art? I don't. I have no idea. I'm sorry. I'm really sorry. It was a great story, but if you were depending on me for information about what it was, you're definitely barking up the wrong tree. All right, let me try real quickly. Cynthia on Skype. Hello, Cynthia.
+No. I'm sorry. I don't have a clue. You can't call me with something like that. There was something beside me. It's like it went back, you know, like was laying back. What was that, Art? I have no idea. I'm sorry. I'm really sorry. It was a great story, but if you were depending on me for information about what it was, you're definitely barking up the wrong tree. All right, let me try real quickly. Cynthia on Skype. Hello, Cynthia.
 
 [01:56:23] Caller 23 (Cynthia):  
 Hi. I have an experience with out of world being. I guess you could call it.

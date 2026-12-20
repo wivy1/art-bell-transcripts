@@ -303,7 +303,7 @@ You know, you know. The here's the way I feel about it. I have have actually alw
 Well, you tried, didn't you?
 
 [00:49:13] Patrick Combs:  
-Yeah, I did try. You know, I was I was sitting there. I you. Another question you asked was, you wonder if I took it to a different bank and put in different safety deposit box.
+Yeah, I did try. You know, I was I was sitting there. I you. Another question you asked was, you wonder if I took it to a different bank and put it in a different safety deposit box.
 
 [00:49:21] Art Bell:  
 Yeah, that's right.

@@ -4217,7 +4217,13 @@ Well, how about John? The Book of John, right at the very beginning,
 Genesis. Let's begin with Genesis.
 
 [04:39:52] Caller 24:  
-Genesis isn't the beginning of time. Well, the Book of John starts with the beginning of time, not Genesis. Genesis starts with the recreation, because what it says is in the beginning, in Genesis, in the beginning, God created the heaven and the earth. That's right. And the earth became, the word there that it could be translated either became or was, and everybody likes to use was, but you have to go with became. Tohu and bohu, which means desolate and in confusion, and God said, I am not the creator of confusion. Therefore, you have to since He did not create confusion. You have to go with the translation of the word that it became desolate.
+Genesis isn't the beginning of time. Well, the Book of John starts with the beginning of time, not Genesis. Genesis starts with the recreation, because what it says is in the beginning, in Genesis, in the beginning, God created the heaven and the earth.
+
+[04:40:07] Art Bell:  
+That's right.
+
+[04:40:08] Caller 24:  
+And the earth became, the word there that it could be translated either became or was, and everybody likes to use was, but you have to go with became. Tohu and bohu, which means desolate and in confusion, and God said, I am not the creator of confusion. Therefore, you have to since He did not create confusion. You have to go with the translation of the word that it became desolate.
 
 [04:40:36] Art Bell:  
 All right, but where do you find where do you find a description of what was prior to the creation of all that is the Book of John? And what does it say in there that that

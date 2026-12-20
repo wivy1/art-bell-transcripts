@@ -1163,7 +1163,7 @@ Well, that's pretty much true. We had a lot of CIA types down there.
 That's it. But no, no, no fighting there. I would never compare it in a million years to ten years of of fighting communism in Southeast Asia.
 
 [02:12:25] Art Bell:  
-How do you feel about Mr. Dole going along with the president on what we're about doing Bosnia?
+How do you feel about Mr. Dole going along with the president on what we're about to do in Bosnia?
 
 [02:12:31] Caller 11:  
 Well, he's compromising. He's he's a lot of the Republicans you see are very liberal. They they pretend to be conservative, but they hit out always at the Democrat conservatives. But way back, like even in the '60s, you had very powerful liberal Republicans like Mr. Rockefeller and Jacob Javits, and look at Earl Warren

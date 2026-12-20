@@ -1381,7 +1381,19 @@ Forty-four. It shall be. Ah, the Pope will expire, unfortunately. I fear you may
 I think that was fantastic. Just willpower.
 
 [02:47:56] Art Bell:  
-Yep. I mean, you could see the man is as frail as a man can be and still be alive, and it's a testament to the willpower of man. Oh yes, sir. I I put your prediction down. Thank you, sir. Thank you, and take care. East of the Rockies, you're on the air. Hi.
+Yep. I mean, you could see the man is as frail as a man can be and still be alive, and it's a testament to the willpower of man.
+
+[02:48:06] Caller 5:  
+Oh, yes, sir.
+
+[02:48:08] Art Bell:  
+I put your prediction down.
+
+[02:48:10] Caller 5:  
+Thank you, sir.
+
+[02:48:11] Art Bell:  
+Thank you, and take care. East of the Rockies, you're on the air. Hi.
 
 [02:48:16] Art Bell:  
 Thanks. Hello. Hello.

@@ -694,16 +694,19 @@ We did.
 The whole no. See, see, you can't.
 
 [00:37:10] Art Bell:  
-Yes, I can. Oh, yeah, no, sir, I can. Oh, you
+Yes, I can. Oh, yeah, no, sir, I can.
 
-[00:37:12] Unknown Speaker 3:  
-Can't
+[00:37:12] Caller 8 (Robert):  
+Oh, you can't disconnect that.
 
 [00:37:12] Art Bell:  
-Disconnect that. This war is not. No, no, no, no. You know, you
+This war is not. No, no, no, no.
+
+[00:37:15] Caller 8 (Robert):  
+You're afraid of the truth.
 
 [00:37:17] Caller 8 (Robert):  
-Want to go out of.
+You know, you want to go out of.
 
 [00:37:17] Art Bell:  
 Sir, sir, sir, sir, you are the one bending history here, brother. We we had our war. We left.
@@ -1005,7 +1008,7 @@ I was as close as you can get to one.
 [01:01:03] Nick Pope:  
 Well, well, the meteorological officer he said this thing was about 200 feet above the ground and maybe another 200 feet to the side, so it didn't come directly over his head. And a really interesting feature of this case is he said how slow this craft was going.
 
-[01:01:22] Unknown Speaker 4:  
+[01:01:22] Unknown Speaker 3:  
 There you
 
 [01:01:22] Nick Pope:  
@@ -1017,7 +1020,7 @@ That I didn't see.
 [01:01:55] Nick Pope:  
 Well, he said it was almost as if the thing was looking for something.
 
-[01:01:58] Unknown Speaker 5:  
+[01:01:58] Unknown Speaker 4:  
 Huh.
 
 [01:01:59] Nick Pope:  
@@ -1061,7 +1064,7 @@ We have that. We have that too, Nick.
 [01:04:22] Nick Pope:  
 Okay.
 
-[01:04:22] Unknown Speaker 6:  
+[01:04:22] Unknown Speaker 5:  
 Yes.
 
 [01:04:23] Nick Pope:  
@@ -1157,13 +1160,13 @@ Was there ever any indication from your military or from intelligence people in 
 [01:10:59] Nick Pope:  
 Well, Britain, like America, of course, has prototype aircraft and UAVs being developed and being test flown. But the bottom line is, we know where we fly our own bits of kit. But there is an interesting postscript to the story, which I think will answer your question. Oh! Part of my investigation into these 1993 sightings did involve our contacting the American government through the embassies, and we put the question to them. Look, we've had this sighting.
 
-[01:11:37] Unknown Speaker 7:  
+[01:11:37] Unknown Speaker 6:  
 Yes.
 
 [01:11:37] Nick Pope:  
 Do you have a vast triangular-shaped hypersonic craft that can do these things?
 
-[01:11:43] Unknown Speaker 7:  
+[01:11:43] Unknown Speaker 6:  
 Huh.
 
 [01:11:43] Nick Pope:  
@@ -1202,7 +1205,7 @@ I'm that's paraphrasing it, but that's certainly what was relayed to me.
 [01:12:59] Art Bell:  
 I don't think so. Having seen it personally, I do believe that the odds are very heavily that it was an extraterrestrial craft. And and by the way, the newspaper reports with regard to the object that I saw, Nick, came out. Oh, I don't know, about a week later in our newspaper. Many people, not just myself and my wife, had seen this, but many people here in the valley, and they contacted the military. And and the military's response was really funny. They the newspaper article said, " yes. The military said there had been a secret mission which may have overflown the Pahrump Valley where I live here, and that the aircraft involved was a C-130.
 
-[01:13:39] Unknown Speaker 8:  
+[01:13:39] Unknown Speaker 7:  
 Yeah.
 
 [01:13:41] Art Bell:  
@@ -1989,7 +1992,7 @@ And it has affected me. There's no way not to be affected once you've actually s
 [02:08:25] Nick Pope:  
 That's certainly what I understand from my dealings with witnesses. But I'm conscious I haven't answered your caller's original question, which is about the lights and the potential engines, power source, or whatever.
 
-[02:08:39] Unknown Speaker 9:  
+[02:08:39] Unknown Speaker 8:  
 Right.
 
 [02:08:39] Nick Pope:  

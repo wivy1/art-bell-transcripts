@@ -890,7 +890,7 @@ All right, I'm getting messages here. Very dangerous person out there, I guess. 
 Everything was shut off. I remember last time you and I chatted, and you were describing your fascination with ham radio operation and the rig you have and everything else. So, you know the threat of a major static buildup hitting your antenna and your radio system.
 
 [01:22:51] Art Bell:  
-I don't mean to laugh, professor. Not. Let me tell you how much I understand the threat of it. I have what's called a double loop antenna, which extends around five acres of five acres.
+I don't mean to laugh, professor. Let me tell you how much I understand the threat of it. I have what's called a double loop antenna, which extends around five acres of five acres.
 
 [01:23:04] William R. Forstchen:  
 I envy it. Yes.

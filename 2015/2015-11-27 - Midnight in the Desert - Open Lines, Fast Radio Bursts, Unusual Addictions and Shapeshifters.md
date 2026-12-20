@@ -1671,7 +1671,7 @@ I feel like they would put me down if I tried, so I haven't.
 Put you down. That's the way to put it, I guess. Yes. Well, How about food?
 
 [01:26:09] Caller 16:  
-I mean, they sometimes leave out table scraps, but I usually have to eat the gross dog food, and I'm not-I don't like it.
+I mean, they sometimes leave out table scraps, but I usually have to eat the gross dog food, and I don't like it.
 
 [01:26:17] Art Bell:  
 So even as a dog, it's gross.

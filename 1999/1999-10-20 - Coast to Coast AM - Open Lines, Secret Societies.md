@@ -3065,7 +3065,13 @@ Yes, and he would have already. It sounds like he's been discommunicated from th
 Well, then how could he know what he knew?
 
 [02:15:26] Caller 22:  
-Well, he knows that that that the Chiru is definitely a society or a smaller society that is put in place to protect the Vatican and its knowledge. That's true. The serpent and the snake are two different societies. The snake, yes, did originate from the Sumerian Babylonian times.
+Well, he knows that that that the Chiru is definitely a society or a smaller society that is put in place to protect the Vatican and its knowledge.
+
+[02:15:35] Art Bell:  
+That's true.
+
+[02:15:37] Caller 22:  
+The serpent and the snake are two different societies. The snake, yes, did originate from the Sumerian Babylonian times.
 
 [02:15:46] Art Bell:  
 Chiru is a subset of the serpent, right?

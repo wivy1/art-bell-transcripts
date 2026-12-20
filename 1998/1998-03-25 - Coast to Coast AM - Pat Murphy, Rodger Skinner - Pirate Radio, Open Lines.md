@@ -122,7 +122,7 @@ He was. He was the same way in person as he was on the air.
 He was a character.
 
 [00:05:55] Art Bell:  
-Yes, he. A character is putting it mildly. Thank you. Yeah, sure. Yeah, Wolf. Well, I did a. I was honored to do a show with Wolfman many years ago up in Anchorage. He he did a short little stint where he was going into syndication, and KENI was going to pick up his syndicated show. So he flew up to Alaska, and we did a show together. Together, it was a it was a riot, absolutely a riot. Wolfman did have something about as thick as a big city, New York City phone book or LA phone book, and it had all his favorite expressions in it. And so when he'd enter the studio, he'd come in with this mass of stuff and these phone book sized renditions of his favorite sayings, and sit down and God, the guy was a blast.
+Yes, he. A character is putting it mildly. Thank you. Yeah, sure. Yeah, Wolf. Well, I did a. I was honored to do a show with Wolfman many years ago up in Anchorage. He he did a short little stint where he was going into syndication, and KENI was going to pick up his syndicated show. So he flew up to Alaska, and we did a show together. Together, it was a riot, absolutely a riot. Wolfman did have something about as thick as a big city, New York City phone book or LA phone book, and it had all his favorite expressions in it. And so when he'd enter the studio, he'd come in with this mass of stuff and these phone book sized renditions of his favorite sayings, and sit down and God, the guy was a blast.
 
 All right, back now to Rodger. Are you there, Rodger?
 
@@ -801,7 +801,7 @@ Let me say this real quick before I could pick her up for the next night. I had 
 [00:36:14] Art Bell:  
 I'm certain of it. I'm I really appreciate your call, sir. Thank you. Yeah, I've done some of the same sort of stuff. Heathkit, Heathkit. For those of you who don't know, is now, as far as I know, not in business. But in the early years, they manufactured kits for ham operators, and of course, frequently, very frequently, people who would buy Heathkit had never built anything electronic in their life, and some of the kits that were built were absolutely beyond belief. I mean, it just people did horrible things, and then as a last ditch opportunity, the Heathkit company would allow you to send your Heathkit back to them, and they would straighten it out for you.
 
-And to me, it's unimaginable to have been a technician at the Heathkit company, and they would be on a daily basis laying these kits in front of you that had been built by people who had no idea what they were doing, and you would have to make it right. I can't imagine that job. It would be it would be a nightmare.
+And to me, it's unimaginable to have been a technician at the Heathkit company, and they would be on a daily basis laying these kits in front of you that had been built by people who had no idea what they were doing, and you would have to make it right. I can't imagine that job. It would be a nightmare.
 
 West of the Rockies, you're on the air. Hi.
 
@@ -875,7 +875,7 @@ Well, I'm still on that. I'm still on KSTE.
 Yes, that's cool. I mean, I that is a really cool station up there. They're not as powerful as some, but they do a pretty good job because you could pick them up.
 
 [00:40:37] Art Bell:  
-As of course, well, I can only I can only hope that all of my commercial broadcast affiliates, and there are many, have a good sense of humor with regard to this morning's program.
+As of course, well, I can only hope that all of my commercial broadcast affiliates, and there are many, have a good sense of humor with regard to this morning's program.
 
 [00:40:49] Caller 5 (Hurricane Frank):  
 Well, you keep up the good work, Art Bell, and I, we all love you.

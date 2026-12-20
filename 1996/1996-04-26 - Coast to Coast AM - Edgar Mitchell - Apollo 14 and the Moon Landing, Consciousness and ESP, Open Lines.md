@@ -2756,7 +2756,7 @@ I'm in Galveston County, not too far from NASA down here.
 Oh.
 
 [03:37:03] Caller 35:  
-I didn't know till the night that that you and I walked on the same ground. I was a Air Force medic at Lackland Air Force Base for four years.
+I didn't know till the night that you and I walked on the same ground. I was an Air Force medic at Lackland Air Force Base for four years.
 
 [03:37:11] Art Bell:  
 Well, all they did to me at Lackland was give me eight weeks of hell.

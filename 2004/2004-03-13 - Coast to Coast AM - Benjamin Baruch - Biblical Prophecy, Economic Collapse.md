@@ -1484,10 +1484,10 @@ Unfortunately,
 And we are the pawns, more or less. And the prizes in the war?
 
 [01:35:31] Benjamin Baruch:  
-Well, I think the prize is truth. I wouldn't say we're pawns. Aren't?
+Well, I think the prize is truth. I wouldn't say we're pawns, Art.
 
 [01:35:34] Art Bell:  
-No.
+No?
 
 [01:35:35] Benjamin Baruch:  
 No.
@@ -2709,7 +2709,7 @@ They stayed up all night and finished it at eight in the morning. And they're in
 Well, that's pretty unusual, all right. I assume that it's available then through your website, right?
 
 [02:43:37] Benjamin Baruch:  
-Well, it is carried by or was carried, I should say, by a number of bookstores around the country. It's being republished. It may be on Amazon at the moment. It's not, but it will be available through the website, and it's available both in electronic form as well as a hard copy.
+Well, it is carried by or was carried, I should say, by a number of bookstores around the country. It's being republished. It may be on Amazon. At the moment, it's not, but it will be available through the website, and it's available both in electronic form as well as a hard copy.
 
 [02:43:57] Art Bell:  
 All right, excellent. First time caller line. You're on the air with Benjamin Baruch.

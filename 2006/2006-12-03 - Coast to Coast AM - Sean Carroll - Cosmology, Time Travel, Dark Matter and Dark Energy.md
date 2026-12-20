@@ -474,7 +474,7 @@ Rules,
 Loves rules. Well, okay. There's a couple things. One is that I, I mean, the good news is that your first statement, that according to the current laws of physics, time travel is impossible, is actually a bit too strong. I think according to the current laws of physics, it's an open question. It might not be possible, but but we can get into the details of that without worrying about spooky quantum mechanics, if you like. But as far as the spooky entanglements are concerned, I really think that there we're simply being misled by the fact that the English language and all the other languages in the world were not developed in order to talk about quantum mechanics, and we're being misled by words, even though what's going on is not that spooky at all. In particular, phenomenon of entanglement of two particles that are separated by large distances doesn't violate any rules at all, but it makes us nervous. But making us nervous is not one of the laws of physics.
 
 [01:03:59] Art Bell:  
-Well, wait a minute. That's that's getting nervous is not does not properly explain. There has to be a communication. There has to be.
+Well, wait a minute. Getting nervous does not properly explain. There has to be a communication. There has to be.
 
 [01:04:09] Sean Carroll:  
 See, that's next.

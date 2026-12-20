@@ -406,7 +406,7 @@ Does it surprise you that the Roswell records-that one would think would be very
 I don't think they're lost. I think they. I think they have them. I think the problem was the questions were poorly phrased, and it went to specific places where the records wouldn't be kept anymore, so that they could say, "Well, we have no records that are responsive to your request." Which is not to say that the records don't exist. It's just that the way you phrased your question might have been wrong.
 
 [00:42:39] Art Bell:  
-Actually, it seems to me a U.S. representative got that answer, and that they actually came back and said they're they can not be located. Lost.
+Actually, it seems to me a U.S. representative got that answer, and that they actually came back and said they cannot be located. Lost.
 
 [00:42:46] Kevin D. Randle:  
 Steven Schiff.

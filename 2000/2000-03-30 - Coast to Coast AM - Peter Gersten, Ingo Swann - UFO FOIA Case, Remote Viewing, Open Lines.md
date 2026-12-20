@@ -1517,7 +1517,13 @@ Pheromones.
 Pheromones. Thank you.
 
 [01:54:24] Ingo Swann:  
-Well, I mean, for many years the conventional scientific establishment denied the existence of human pheromones. That's true. That's true. And it's only right now that I'm beginning to see articles. You know, I subscribe to science periodicals and things. Now it seems okay to think that humans do have pheromones, and especially in the armpits. The armpits produce these things.
+Well, I mean, for many years the conventional scientific establishment denied the existence of human pheromones.
+
+[01:54:32] Art Bell:  
+That's true.
+
+[01:54:33] Ingo Swann:  
+That's true. And it's only right now that I'm beginning to see articles. You know, I subscribe to science periodicals and things. Now it seems okay to think that humans do have pheromones, and especially in the armpits. The armpits produce these things.
 
 [01:54:48] Art Bell:  
 Really?

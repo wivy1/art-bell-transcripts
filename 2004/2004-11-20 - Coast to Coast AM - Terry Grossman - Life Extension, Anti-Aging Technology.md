@@ -128,6 +128,12 @@ That would be great. I'd love to hear some more about that. I mean, you know, I 
 [00:27:09] Art Bell:  
 All right, sir. I appreciate the call. And if you didn't hear it, what to a lot of people amounted to an hour and 20 minutes of just unbearable noise and weirdness was, in a lot of ways, I consider it to be one of the most important stories I ever put on the air. I mean, we're look, we're not here to do what everybody else does on talk shows, and so sometimes that results in something really weird. SPIRICOM was one of those times. This man, George Meeks, for years, for his whole life, adult life, worked on technical ways, and they were described in great detail on the website to talk to the other side. And in my mind, he proved he was doing it. It was one of the most incredible. If you had the patience, and I begged people to have the patience to sit through it as I played that, I received hundreds, no, thousands of emails about SPIRICOM, and the people who really did strain and listen and understood what they were hearing just were totally blown away. I think it's the real McCoy. East of the Rockies, you're on the air. Hi. Hello.
 
+[00:28:21] Caller 4:  
+Hi.
+
+[00:28:23] Art Bell:  
+Hello?
+
 [00:28:23] Caller 4:  
 Yeah. Hi.
 
@@ -2102,4 +2108,16 @@ Doctor, have a good night and thank you for being on the program.
 It's been my sincere pleasure, Art. Thanks so much.
 
 [02:53:20] Art Bell:  
-Good night. Good night, everybody.
+Good night.
+
+[02:53:20] Art Bell (recording):  
+First-time caller line, you are on the air.
+
+[02:53:24] Art Bell (recording):  
+As it passed overhead, the stars and the nearly full moon at the time went away.
+
+[02:53:31] Art Bell (recording):  
+This is going to be something.
+
+[02:53:35] Art Bell:  
+Good night, everybody.

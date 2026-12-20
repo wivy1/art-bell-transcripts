@@ -483,15 +483,24 @@ You should have read the damn contract in the first place.
 I just warn people that please make sure that when you do have people in an R- in the CC&Rs, to make sure that they're people that will follow the rules and not make up their own rules.
 
 [00:40:45] Art Bell:  
-All right. Well, I would also caution people to read the CC&Rs. Look, you're signing a private contract, and yeah, you may think it violates this or that, and you can't. They won't let you put up an antenna, or you know, your grass has to be cut at a certain level, or whatever. These are CC&Rs. These are things that you sign, and it's your fault if you don't read it. Make sure that you read it. All the fine little print. I know when you go to a closing on something, it's very easy to be in a hurry, and just you know they throw documents in front of you here, sign this, sign this, sign this, and you're signing along, right? And you're not paying attention to what you're signing. Well, that will come back and bite you, probably in the rear end. So pay attention to what you're reading. I listen to a lot of people like that man complaining about some new regulation or rule or something in the CC&Rs that they just got in trouble for, and they didn't even know that they had agreed to. Well, you did agree to it, and that's all on you, people. You're in the fast lane and you're in a hurry, and I know you just keep signing those papers, right? And then later you find out that you have agreed to some totally egregious Nazi-like something or another that some of these places have. Well, again, really, it's on you. Coming up in a moment, we've got a very interesting program ahead. Professor Bart Kosko is going to be here. He's quite something. So stay right where you are. First-time caller line, you are on the air. As it passed overhead, the stars and the nearly full moon at the time went away. This is going to be something.
+All right. Well, I would also caution people to read the CC&Rs. Look, you're signing a private contract, and yeah, you may think it violates this or that, and you can't. They won't let you put up an antenna, or you know, your grass has to be cut at a certain level, or whatever. These are CC&Rs. These are things that you sign, and it's your fault if you don't read it. Make sure that you read it. All the fine little print. I know when you go to a closing on something, it's very easy to be in a hurry, and just you know they throw documents in front of you here, sign this, sign this, sign this, and you're signing along, right? And you're not paying attention to what you're signing. Well, that will come back and bite you, probably in the rear end. So pay attention to what you're reading. I listen to a lot of people like that man complaining about some new regulation or rule or something in the CC&Rs that they just got in trouble for, and they didn't even know that they had agreed to. Well, you did agree to it, and that's all on you, people. You're in the fast lane and you're in a hurry, and I know you just keep signing those papers, right? And then later you find out that you have agreed to some totally egregious Nazi-like something or another that some of these places have. Well, again, really, it's on you. Coming up in a moment, we've got a very interesting program ahead. Professor Bart Kosko is going to be here. He's quite something. So stay right where you are.
 
-[00:42:35] Ross Mitchell:  
+[00:42:23] Art Bell (recording):  
+First-time caller line, you are on the air.
+
+[00:42:27] Art Bell (recording):  
+As it passed overhead, the stars and the nearly full moon at the time went away.
+
+[00:42:34] Art Bell (recording):  
+This is going to be something.
+
+[00:42:35] Ross Mitchell (recording):  
 Want to time travel?
 
 [00:42:37] Art Bell:  
 It's pretty cool. Coast to Coast AM.
 
-[00:42:37] Ross Mitchell:  
+[00:42:37] Ross Mitchell (recording):  
 Go back to past shows on Streamlink. Sign up online at `coasttocoastam.com`.
 
 [00:44:22] Ross Mitchell (recording):  

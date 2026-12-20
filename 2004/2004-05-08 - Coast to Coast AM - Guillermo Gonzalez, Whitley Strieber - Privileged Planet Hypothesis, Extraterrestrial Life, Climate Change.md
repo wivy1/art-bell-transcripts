@@ -23,7 +23,7 @@ Yeah, 20 days in the film, and you know, there's so much else, so much going on.
 Isn't that awesome? You know, I guess there was a day some years ago when I would have been quite shocked. But I mean, the discovery of water. The discovery of the basic building blocks for life, and I assume they're talking about small life, microscopic.
 
 [00:06:07] Whitley Strieber:  
-Well, they don't. They don't actually know what they're talking about. They're talking about. They're talking about.
+Well, they don't actually know what they're talking about. They're talking about. They're talking about.
 
 [00:06:14] Art Bell:  
 You want to just let that stand right there, or
@@ -1488,7 +1488,7 @@ Compared to the duration of civilization so far, a civilized society, yes, techn
 I'm not sure that I can grasp that, but okay. East of the Rockies, you're on the air with Professor Gonzalez. Hello. Hello.
 
 [02:05:36] Caller 3 (Clyde):  
-Yes. That's Clyde. You know, Robinson Landing, Oklahoma. I was wondering if, according to the Big Bang Theory, the ever-expanding universe, and astronomers said they've seen the edge of the universe. If there's going to be life out there, wouldn't it be really close to us? Because everything's expanding away from us. Aren't they? Aren't they behind us? And any type of evolution or anything like that, since they're younger than we are, and we've been around longer. How does that work?
+Yes. That's Clyde. You know, Robinson Landing, Oklahoma. I was wondering if, according to the Big Bang Theory, the ever-expanding universe, and astronomers said they've seen the edge of the universe. If there's going to be life out there, wouldn't it be really close to us? Because everything's expanding away from us, aren't they behind us in any type of evolution or anything like that, since they're younger than we are and we've been around longer? How does that work?
 
 [02:06:04] Art Bell:  
 All right, in the Big Bang, kaboom, from something smaller than a quark into all that now is, and the things that would be closer to the middle of that bang would be younger than we are. He's suggesting, and the things further out, older than we are.

@@ -395,7 +395,7 @@ Quite, quite right, and that's where I too would have to say, look, if I really 
 A one word of tribute on the 500th program of our good friend. I thought that was really well done. The way you all came out and supported him, and you know, we do owe him a great debt of gratitude. Because if this program would have gone under in your absence, there would be a great intellectual hole in the universe right now.
 
 [00:34:49] Art Bell:  
-I thank you for that. Thank you very much. Well, that's right. This program is a voice that otherwise does not exist. It is a voice that looks into anything without, I hope, fear of any sort. It expresses opinions without cringing, and it makes you think. And there's very little of that in the national media these days, you know, as an earlier caller mentioned, you've got to sift through an awful lot to try and get to the truth. And we just give you another piece here to sift. To sift. West of the Rockies, you're on the air. Hello.
+I thank you for that. Thank you very much. Well, that's right. This program is a voice that otherwise does not exist. It is a voice that looks into anything without, I hope, fear of any sort. It expresses opinions without cringing, and it makes you think. And there's very little of that in the national media these days, you know, as an earlier caller mentioned, you've got to sift through an awful lot to try and get to the truth. And we just give you another piece here to sift. West of the Rockies, you're on the air. Hello.
 
 [00:35:32] Caller 6:  
 Hello. Turn down the radio.

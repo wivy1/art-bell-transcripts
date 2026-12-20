@@ -1456,7 +1456,7 @@ Yeah.
 People do almost anything.
 
 [01:52:04] Cody Lundin:  
-You're absolutely right, and that's why I love to read survival stories. People do almost anything, and I understand that psychology. Survival is 90% psychology, and I get that because part of my courses are taking people. We're not. We don't want to break through the envelope, but we're pushing.
+You're absolutely right, and that's why I love to read survival stories. People do almost anything, and I understand that psychology. Survival is 90% psychology, and I get that because part of my courses are taking people. We don't want to break through the envelope, but we're pushing.
 
 [01:52:22] Art Bell:  
 Right, right.

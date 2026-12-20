@@ -2003,7 +2003,7 @@ Yes.
 And we're going to continue to see that. But when you look at what production has come forth in the last five years, as far as silver production, we're first starting to see these mines now really produce. And I think the reason for that, Art, quite frankly, is silver had been down for so many years, and we're finally now seeing silver. The 200-day moving average is $5.13 an ounce. The 50-day moving average is only $5.87. Silver closed yesterday at $6.05. So I think silver will consolidate between $5 and $6 an ounce. But I think the next time we go up, we did get to $8.50. I think we're going right to $10 in silver.
 
 [02:45:03] Art Bell:  
-Wow! What, sort of a layman's question, but it's one that someone asked, and I haven't. I don't think I'm going to get to him. What makes gold so valuable and such a long last? I mean, virtually since the time of Christ, gold has been the valued, sought after thing. And what keeps it that way? Why hasn't it been replaced by some other rare commodity?
+Wow! What, sort of a layman's question, but it's one that someone asked, and I don't think I'm going to get to him. What makes gold so valuable and such a long last? I mean, virtually since the time of Christ, gold has been the valued, sought after thing. And what keeps it that way? Why hasn't it been replaced by some other rare commodity?
 
 [02:45:31] Joseph Meyer:  
 Because only gold, Art, is real money.
