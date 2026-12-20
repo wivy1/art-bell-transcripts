@@ -298,7 +298,7 @@ Carbon dioxide.
 And it's very very thin, but it is enough to support winds and weather.
 
 [00:31:40] Art Bell:  
-And it would be, I presume, corrosive nature. The wind certainly would be.
+And it would be, I presume, corrosive in nature. The wind certainly would be.
 
 [00:31:44] Stanley McDaniel:  
 Well, yes, especially gaseous. By the way, yes.

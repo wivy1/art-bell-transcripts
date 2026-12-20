@@ -1067,10 +1067,10 @@ I would say not. I would say Howard's better doing his show than he would be in 
 You don't like Baba Booey as lieutenant governor?
 
 [01:40:53] Art Bell:  
-No. Robin Robin Robin as press secretary, maybe. That's
+No. Robin as a press secretary, maybe?
 
 [01:40:58] Caller 16:  
-Right. Art, have you read Miss America yet?
+That's right. Art, have you read Miss America yet?
 
 [01:41:00] Art Bell:  
 I know.
@@ -1589,7 +1589,7 @@ Yeah.
 You know there were a lot of people like you at the book signing in Portland. Your age.
 
 [02:06:50] Caller 24 (Mike):  
-Oh, I wish I could have been there.
+Oh, man, I wish I could have been there.
 
 [02:06:51] Art Bell:  
 And I kept asking, as I'm going to ask you now, what are you doing listening to me at 2:23 in the morning? That's the kind of answer I got too.
