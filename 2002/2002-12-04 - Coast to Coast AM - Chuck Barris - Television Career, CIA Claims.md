@@ -1166,7 +1166,7 @@ Well, you know, when I wrote the book, Confessions, which I think is, I kind of 
 Were you surprised that at the time? I mean, are you surprised now? It'd be a better question that at the time it didn't do as much as it's doing now. I mean, here it is roaring back to be a movie and all the rest of it. This is wild. How do why do you think that's occurring?
 
 [01:13:01] Chuck Barris:  
-There was a review in Publishers Weekly that said twenty years later it's a classic. It also said in that same review that it wasn't the right time and that I was enmeshed in all. Well, I'll tell you this, Art. One of the reviews back then, twenty years ago, was what can you expect talking about the book? What can you expect from the guy who gave us the Dating Game and the Newlywed Game?
+There was a review in Publishers Weekly that said twenty years later it's a classic. But it also said in that same review that it wasn't the right time and that I was enmeshed in all. Well, I'll tell you this, Art. One of the reviews back then, twenty years ago, was what can you expect talking about the book? What can you expect from the guy who gave us the Dating Game and the Newlywed Game?
 
 [01:13:25] Art Bell:  
 Yeah.
@@ -1526,7 +1526,7 @@ From hosting shows to whatever, whatever. It would scare you to death.
 I'm sure it would. Where were you when the whole thing with Dick Clark and the ABC scandals and the payola and all of that occurred?
 
 [01:34:46] Chuck Barris:  
-I was out of work and I was really unemployed. I was out of work for about six months. It was a long stretch for me to be you know out of work. And I got a job. I kept going around the networks because I had been in a management training program at NBC and I went around. I had a kind of a background that I could try to sell, but I couldn't get a job. So I went to ABC one day and just when the scandals hit and they needed somebody to go down and bird-dog Dick, they needed ABC's solution to the problem of payola and all that. Was though Dick wasn't you know accused of anything? They just wanted to make sure he was protected, so that they could say they had done something. And I was the guy they hired to send down to him.
+I was out of work and I was really unemployed. I was out of work for about six months. It was a long stretch for me to be you know out of work. And I got a job. I kept going around the networks because I had been in a management training program at NBC and I went around. I had a kind of a background that I could try to sell, but I couldn't get a job. So I went to ABC one day and that's just when the scandals hit and they needed somebody to go down and bird-dog Dick, they needed ABC's solution to the problem of payola and all that. Was though Dick wasn't you know accused of anything? They just wanted to make sure he was protected, so that they could say they had done something. And I was the guy they hired to send down to him.
 
 [01:35:31] Art Bell:  
 What was your job? I mean,

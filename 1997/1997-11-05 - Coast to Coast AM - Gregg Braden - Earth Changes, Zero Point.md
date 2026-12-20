@@ -208,7 +208,7 @@ Yes.
 Now I'm getting too many faxes and too many emails from people, not casual people, but people who are monitoring this very carefully. That I know damn well it's true. What would be causing our magnetic field to begin to shift like that?
 
 [00:18:49] Gregg Braden:  
-Well, this is where it gets really interesting. All right, the geologists have, or Earth scientists have, a name for this phenomenon. They essentially called a hiccup in the Earth's magnetic field.
+Well, this is where it gets really interesting. All right, the geologists have, or Earth scientists have, a name for this phenomenon. They essentially call it a hiccup in the Earth's magnetic field.
 
 [00:19:01] Art Bell:  
 A hiccup.
@@ -504,7 +504,7 @@ Yes.
 But rather, this convergence between the frequency of the Earth and the decline in the magnetic field, where they converge, is what you refer to as the zero point.
 
 [00:40:13] Gregg Braden:  
-Among other things, that's correct. That is, as the magnetic falls to zero, the frequency moves to a threshold resonance. In traditional physics, zero point refers to a place. It theoretically, in traditional physics, it's a point where all matter comes to rest. Quantum physics says that at that point, matter's not in rest; that it's reorganizing, and that is also the way I'm referring to zero point. I believe we're moving toward this convergence point of magnetics and frequency that allow this opportunity of reorganization of systems. I'd like to say one more thing about this, Art, and it'll lay the foundation for what we'll do for the rest of the evening.
+Among other things, that's correct. That is, as the magnetics fall to zero, the frequency moves to a threshold resonance. In traditional physics, zero point refers to a place. It theoretically, in traditional physics, it's a point where all matter comes to rest. Quantum physics says that at that point, matter's not in rest; that it's reorganizing, and that is also the way I'm referring to zero point. I believe we're moving toward this convergence point of magnetics and frequency that allow this opportunity of reorganization of systems. I'd like to say one more thing about this, Art, and it'll lay the foundation for what we'll do for the rest of the evening.
 
 [00:41:00] Art Bell:  
 Sure.
@@ -1658,7 +1658,7 @@ And it'll hold it and then it'll fluctuate it back up, and then it'll pull it ba
 So is the question what might be the cause of that?
 
 [02:22:20] Caller 7 (Lady of Knik):  
-Yeah, what is causing this? I mean, I've had this for like seven years. I can see the ammeter needle doing that, you know, the clouds going from the sun, but not where you got your batteries got flat.
+Yeah, what is causing this? I mean, I've had this for like seven years. I can see the ammeter needle doing that, you know, the clouds going in front of the sun, but not where you got your batteries got flat.
 
 [02:22:30] Art Bell:  
 Are you using lead acid batteries?

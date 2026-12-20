@@ -1444,7 +1444,7 @@ I have to say that disclaimer. And you can get training through the grottos of t
 Okay, so you get down further, and here's this giant Art Bell Chamber.
 
 [01:51:44] Bonnie Crystal:  
-It's an amazing chamber underneath there, 50 or 60 feet across and high, and it was shaped like a bell. And I thought, this-what a coincidence! What an amazing thing! So I thought, okay, I'm going to call this the Bell Chamber. Maybe we'll call it the Art Bell Chamber.
+It's an amazing chamber underneath there, 50 or 60 feet across and high, and it was shaped like a bell. And I thought, this-what a coincidence! What an amazing thing! So I thought, okay, I'm going to call this the Bell Chamber. Maybe I'll call it the Art Bell Chamber.
 
 [01:52:01] Art Bell:  
 Okay, so it is labeled.

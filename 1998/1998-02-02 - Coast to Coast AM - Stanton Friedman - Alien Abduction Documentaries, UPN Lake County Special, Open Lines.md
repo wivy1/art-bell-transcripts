@@ -1991,7 +1991,7 @@ And it's one of those frustrating experiences. I consider Phil one of the top pr
 Here's somebody who sounds like they're coming at you as one would come at Phil. It says, "Our it's simply one listener's opinion concerning Stan Friedman. If it doesn't have the word government stamped on it ain't true. But who the hell can believe the government these days? And he said so himself. What a perfect disinformationist this guy is!
 
 [03:13:06] Stanton Friedman:  
-I don't understand that. When did I ever say if it doesn't have the government stamped on it ain't true? It makes no sense to me. I've spent time at 18 archives. I'm you know I'm certainly up as much as anybody is on government documents. But the government, I've been talking about a cosmic Watergate for an awful lot of years, and I prove it. Ago when I was on, I gave your people who sent their envelope 900 word article on the cosmic Watergate. No question.
+I don't understand that. When did I ever say if it doesn't have the government stamped on it ain't true? It makes no sense to me. I've spent time at 18 archives. I'm you know I'm certainly up as much as anybody is on government documents. But the government, I've been talking about a cosmic Watergate for an awful lot of years, and I prove it. You know, a year ago when I was on, I gave your people who sent their envelope a 900-word article on the cosmic Watergate. No question.
 
 [03:13:37] Art Bell:  
 Do you still send that out?

@@ -911,7 +911,7 @@ I couldn't believe my eyes. I said this couldn't possibly be real, and luckily I
 Oh.
 
 [01:17:24] Pamela Stonebrooke:  
-And I said, "Well, and a Cadillac, but I mean, these are weird."
+And I said, "Well, it ain't a Cadillac, but I mean, these are weird."
 
 [01:17:31] Art Bell:  
 This is a horrid thing to contemplate, Pamela. But has it occurred to you that those men, obviously, on to you, right?

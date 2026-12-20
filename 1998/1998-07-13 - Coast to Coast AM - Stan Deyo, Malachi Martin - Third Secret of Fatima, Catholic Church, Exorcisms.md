@@ -804,7 +804,7 @@ Well, but when it does, that's from God. All good things come from above, come f
 All right. I'm bouncing back for a second to the third secret. Here's a fax from Bob in Eau Claire, Wisconsin. It's kind of rough. It says, "Art, why would God give this prophecy, referring, of course, to the third secret, to a select few, and instruct them not to give it to his people. It sounds to me that it is man who has decided to keep it a secret from the people, and not God. Can there be any greater sin than this?
 
 [01:35:32] Malachi Martin:  
-Well, whoever this man is, he's on target. The secret was meant to was meant for the people, not for the Pope, not for the bishops, not for the Holy Office. It was meant to be published in 1960 by explicit order, by the mandate of heaven, John the Twenty Third. God bless him and rest him, because he's with God now, in whatever form that is. He decided not to. He had his own reasons. We think, with all due respect and veneration, etc., etc., etc., that he made a very bad mistake. And indeed, what probably your correspondent from Wisconsin doesn't realize, or perhaps he does. Let me remind him that in 1963, there was a second appearance. This time in Spain, in Garabandal, and the opening words of that revelation were, "Because my sons have not listened to my orders, my mandate. Here's what's going to happen," and the message was very dire. Repetition of the third secret in brief form. So it wasn't the will of God. The will of God has been frustrated. But see, let me remind you, and that the particular man, that the will of God is frustrated continuously, and that doesn't mean it wasn't his will, and his will not work out finally. So it's a pity, and eventually the secret will be revealed, and will work its way out, but this time painfully. Painfully.
+Well, whoever this man is, he's on target. The secret was meant to was meant for the people, not for the Pope, not for the bishops, not for the Holy Office. It was meant to be published in 1960 by explicit order, by the mandate of heaven, John the Twenty Third. God bless him and rest him, because he's with God now, in whatever form that is. He decided not to. He had his own reasons. We think, with all due respect and veneration, etc., etc., etc., that he made a very bad mistake. And indeed, what probably your correspondent from Wisconsin doesn't realize, or perhaps he does. Let me remind him that in 1963, there was a second appearance. This time in Spain, in Garabandal, and the opening words of that revelation were, "Because my sons have not listened to my orders, my mandate. Here's what's going to happen," and the message was very dire. Repetition of the third secret in brief form. So it wasn't the will of God. The will of God has been frustrated. But see, let me remind you, and that the particular man, that the will of God is frustrated continuously, and that doesn't mean it wasn't his will, and his will will not work out finally. So it's a pity, and eventually the secret will be revealed, and will work its way out, but this time painfully. Painfully.
 
 [01:37:24] Art Bell:  
 All right, Father. Wildcard line, you're on the air with Father Malachi Martin. Good morning.
@@ -1290,7 +1290,7 @@ Exactly.
 For it to be revealed, is that correct?
 
 [02:07:18] Malachi Martin:  
-I see his argument. It's very plausible argument, and many people would agree with him.
+I see his arguments as very forcible arguments, and many people would agree with him.
 
 [02:07:24] Caller 6 (Joseph):  
 And with all due respect, Father, if you don't reveal the secret, and if the secret is held, wouldn't the members of the Catholic Church be perpetuating the suppression of the secret of the truth?
@@ -1563,7 +1563,7 @@ Right.
 Well, that's the common perception, all right. But he should cultivate his angel. How do you cultivate him? You pray to him and ask his intercession, and you do something in his honor. You say a prayer in his honor, or you visit a church in his honor. Cultivate him, and he will talk.
 
 [02:19:04] Art Bell:  
-That's remarkable, remarkable advice. I had a guest on Sunday. Brad Steiger is his name. Ah, well-known author. Yes. And he believes firmly in guardian angels, but the one caution that he gave out is never pray to your guardian angel.
+That's remarkable, remarkable advice. I had a guest on Sunday. Brad Steiger is his name. He's a well-known author. Yes. And he believes firmly in guardian angels, but the one caution that he gave out is never pray to your guardian angel.
 
 [02:19:19] Malachi Martin:  
 I know. Well, there are those of us who pray continually to our angels. I don't know why Rod really forbids that? It's against all the practice in the Catholic Church. You don't pray to them as God. You pray to them as an angel, especially consigned to take care of you. But I'd love to hear Rod's reason for that. I really would. Ah,

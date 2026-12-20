@@ -47,10 +47,10 @@ I couldn't believe it. I couldn't believe it. I was so amazed that I had Ramona 
 Well, actually, Art, it's a historical fact that several popes over several centuries always kept an astrologer.
 
 [00:02:16] Art Bell:  
-Yes,
+Really?
 
 [00:02:16] Malachi Martin:  
-And the astrologer was noted for his Catholicism. It was always a man, and they consulted him about the affairs of state. Whether it was advisable to do this, to that, to the other, really, for years, for hundreds of years.
+Oh, yes. And the astrologer was noted for his Catholicism. It was always a man, and they consulted him about the affairs of state. Whether it was advisable to do this, to that, to the other, really, for years, for hundreds of years.
 
 [00:02:34] Art Bell:  
 Now, somehow, I'm a little lost here, Father, because I always thought that the only person a pope would consult with would be God in prayer, and that influence of the planets wouldn't enter into it.
@@ -691,7 +691,7 @@ It is. That is. That is that for me is that's the telling point that sure somebo
 Obsession would be a good word. I'm obsessed with well what I do. I love it.
 
 [00:44:43] Malachi Martin:  
-Yeah, I know. Well, obsession. Yeah. Since we're talking in the context of exorcism, obsession is a professional word with us. I wouldn't use it at all. At all. I say you're utterly devoted, utterly devoted, and is something else.
+Yeah, I know. Well, obsession. Yeah. Since we're talking in the context of exorcism, obsession is a professional word with us. I wouldn't use it at all. At all. I say you're utterly devoted, utterly devoted, because obsessed is something else.
 
 [00:45:01] Art Bell:  
 Close to possessed, huh?
@@ -2605,7 +2605,7 @@ I thought it was Nephilim.
 Well, it depends on where you look. I guess if you read Sitchin,
 
 [02:16:59] Malachi Martin:  
-It does. It depends on where you look, and depends how you interpret where you look. I only know one thing: that the Nephilim, and the Gibborim, and all that motley horde, the domination of our Lord and Savior Jesus, and we have nothing to fear, provided we remain faithful.
+It does. It depends on where you look, and depends how you interpret where you look. I only know one thing: that the Nephilim, and the Gibborim, and all that motley horde are under the domination of our Lord and Savior Jesus, and we have nothing to fear, provided we remain faithful.
 
 [02:17:22] Art Bell:  
 Was the earth not once cleansed with flood to correct all that?

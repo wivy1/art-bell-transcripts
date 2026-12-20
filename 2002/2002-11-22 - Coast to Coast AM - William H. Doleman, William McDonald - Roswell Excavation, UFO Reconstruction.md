@@ -617,7 +617,7 @@ Right. I'm going to give you a little magic term. It's an acronym.
 Okay.
 
 [00:52:18] William H. Doleman:  
-The HMUO, and it was used in the show some, and it was an acronym for a phrase that we came up with because the question arose. Okay, we're going to go out there and look for debris. We're not exactly sure what it's going to look like. What we think it's going to be pretty strange.
+The HMUO, and it was used in the show some, and it was an acronym for a phrase that we came up with because the question arose. Okay, we're going to go out there and look for debris. We're not exactly sure what it's going to look like, but we think it's going to be pretty strange.
 
 [00:52:34] Art Bell:  
 Gotcha.

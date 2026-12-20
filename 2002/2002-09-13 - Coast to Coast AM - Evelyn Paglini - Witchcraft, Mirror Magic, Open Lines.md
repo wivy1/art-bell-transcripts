@@ -407,7 +407,7 @@ Exactly.
 You would never know what you were looking back at, right? And unless you were at that first same image looking at yourself, you couldn't step back through. You'd be stuck forever, and oh my.
 
 [00:39:42] Caller 7 (Darlene):  
-Well, it was really strange because in this life, I started finding shiny things everywhere. All of a sudden, and it didn't make any sense to me. And I was born psychic, so I'm used to dealing with paranormal things. But this was out of the ordinary, and this is what led me to the alchemical regression. Is that these shiny things kept appearing, and I could not.
+Well, it was really strange because I started having- in this life, I started finding shiny things everywhere. All of a sudden, and it didn't make any sense to me. And I was born psychic, so I'm used to dealing with paranormal things. But this was out of the ordinary, and this is what led me to the alchemical regression. Is that these shiny things kept appearing, and I could not.
 
 [00:40:14] Art Bell:  
 You mean you had somebody give you drugs?

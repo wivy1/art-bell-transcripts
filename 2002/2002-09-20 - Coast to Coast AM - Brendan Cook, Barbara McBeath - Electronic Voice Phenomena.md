@@ -899,7 +899,7 @@ So, you two, I take it, assume that that meant whoever it was wanted to speak wi
 Yes. And actually, I think you'll see that farther down the line as we play more of these voices from this house, that this child is almost longing for parents, maybe.
 
 [00:59:17] Art Bell:  
-Boy, that brings us right back to that place we always get to in this program, and yes, that is that. You know, we all try and imagine what happens to us when we pass on, and there are terrible tragedies where children pass on, of course. You know, at a very young age, and if what you all pick up on these tapes is real and it's the truth, then that would seem to indicate that on the other side you are what you are when you pass. If you are a child, you are a child. If you are a grumpy old man, then you're a grumpy old man on the other side, and that just doesn't fit in with a lot of people's image of what heaven would be?
+Boy, that brings us right back to that place we always get to in this program, and yes, that is that. You know, we all try and imagine what happens to us when we pass on, and there are terrible tragedies where children pass on, of course. You know, at a very young age, and if what you all pick up on these tapes is real and it's the truth, then that would seem to indicate, it would seem to indicate that on the other side you are what you are when you pass. If you are a child, you are a child. If you are a grumpy old man, then you're a grumpy old man on the other side, and that just doesn't fit in with a lot of people's image of what heaven would be?
 
 [01:00:00] Brendan Cook:  
 That's correct. I mean, we don't believe that you change at all once you've passed on.

@@ -1063,13 +1063,13 @@ And it questioned the role of several groups in society.
 Okay, so it's
 
 [01:52:03] Richard C. Hoagland (recording):  
-Religiously minded people.
+Such as religiously minded people.
 
 [01:52:06] Art Bell (recording):  
 It set a kind of a policy baseline, right?
 
 [01:52:09] Richard C. Hoagland (recording):  
-Yeah. And it recommended further study, which we can't find.
+And it recommended further studies, which we can't find.
 
 [01:52:11] Richard C. Hoagland (recording):  
 But if you look at the shape of what's happened on the Cydonia question for the last 20, 30 years since 1976, it has all the hallmarks of a Brookings response, namely: keep it covered, keep it secret, keep it dissembled, keep it deflected. Don't deal with it seriously, so the culture never has to grapple with the fundamental question.

@@ -758,7 +758,7 @@ No, you haven't.
 Yes, we have.
 
 [00:34:14] Paul Dore:  
-You've put it unquoted subsequent to a certain date, but prior to that, you've got on your website Paul Dore is the hoaxer; you've got on your website? There's a message from Paul Dore without quotes. I suggest you update it.
+You've put it in quotes subsequent to a certain date, but prior to that, you've got on your website Paul Dore is the hoaxer; you've got on your website? There's a message from Paul Dore without quotes. I suggest you update it.
 
 [00:34:29] Richard C. Hoagland:  
 That's in terms of the IP codes, remember?
@@ -3015,7 +3015,7 @@ Well, I'm not going there. But thank you very much, Keith.
 Okay, see you later.
 
 [02:34:52] Art Bell:  
-Appreciated. Take care. That's Keith Rowland, my webmaster. And now let me see if I can properly reconnect everybody. Let's see, Richard should be there. Richard,
+Appreciate it. Take care. That's Keith Rowland, my webmaster. And now let me see if I can properly reconnect everybody. Let's see, Richard should be there. Richard,
 
 [02:35:03] Richard C. Hoagland:  
 I am here.
