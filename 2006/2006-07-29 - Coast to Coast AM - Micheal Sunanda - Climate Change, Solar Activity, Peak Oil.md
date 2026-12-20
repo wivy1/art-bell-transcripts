@@ -142,7 +142,7 @@ Whatever it is, hey, from the Kingdom of Nye to the Isles of PI, coast to coast 
 I'm pretty well, sir. That's long, but usable.
 
 [00:28:19] Caller 3:  
-Well, you can plagiarize any of that. It wouldn't be plagiarism because I'm giving it to you, and the whole world just heard it. So there you go. All right. I wanted to ask you a couple questions about your cats. First, Abydos, is Abydos a tribute to Abbey?
+Well, you can plagiarize any of that. It wouldn't be plagiarism because I'm giving it to you, and the whole world just heard it. So there you go. All right. I wanted to ask you a couple questions about your cats. First, Abydos, is Abydos a tribute to Abby?
 
 [00:28:35] Art Bell:  
 Oh, absolutely, sure. Abydos as in two. Two.
@@ -151,7 +151,7 @@ Oh, absolutely, sure. Abydos as in two. Two.
 And also Abydos as in Egypt?
 
 [00:28:42] Art Bell:  
-Oh well, no, Abydos as in tribute to Abbey.
+Oh well, no, Abydos as in tribute to Abby.
 
 [00:28:44] Caller 3:  
 Well, that's really cool. It - wasn't that one Abby Normal?
@@ -160,7 +160,7 @@ Well, that's really cool. It - wasn't that one Abby Normal?
 Funny.
 
 [00:28:51] Caller 3:  
-Well, I just wondered because you had used that name a few times, and I thought maybe you had a cat as crazy and enjoyable as some of the ones that I've had. But I'll tell you, I remember the night that you told us about losing Abbey, and I was outside like I like to watch or listen to Coast to Coast, watching the stars. And I tell you, those tears melted that sky for me too because I really love cats. And I wanted to ask you about cats as onboards. I have had basically clans of cats from rescues and friends of mine that we've observed this, and at first they thought I was whacked, but I said, you know, look at this cat. It's picked up some traits of our cat that we just lost that it never exhibited before, ever. And it didn't happen just once, Art. It's probably happened about 15 times, noticeably, sometimes more subtle than others. But there's been no doubt in my mind that, like a passenger getting in the car, there's the driver spirit, and then there's the onboard spirit that seems to say, oh, turn left here, or whatever that specific trait that's so unique to the cat that passed, part of the nine lives syndrome, maybe.
+Well, I just wondered because you had used that name a few times, and I thought maybe you had a cat as crazy and enjoyable as some of the ones that I've had. But I'll tell you, I remember the night that you told us about losing Abby, and I was outside like I like to watch or listen to Coast to Coast, watching the stars. And I tell you, those tears melted that sky for me too because I really love cats. And I wanted to ask you about cats as onboards. I have had basically clans of cats from rescues and friends of mine that we've observed this, and at first they thought I was whacked, but I said, you know, look at this cat. It's picked up some traits of our cat that we just lost that it never exhibited before, ever. And it didn't happen just once, Art. It's probably happened about 15 times, noticeably, sometimes more subtle than others. But there's been no doubt in my mind that, like a passenger getting in the car, there's the driver spirit, and then there's the onboard spirit that seems to say, oh, turn left here, or whatever that specific trait that's so unique to the cat that passed, part of the nine lives syndrome, maybe.
 
 [00:29:59] Art Bell:  
 All right. Well, look, first of all, I know exactly what you're talking about. The moment you get a new cat and you name it for the old one, you begin to see characteristics of the old one. Now, either a that may be true, and there may be some kind of cross spirit movement, or b, and probably more likely, it's something that we as human beings do ourselves. In other words, our own brain looks for similarities. We are staggered by the loss that we feel, and so we look for similarities, and we immediately, our brain immediately makes that attachment. Our brains do that; they try to make sense out of the inscrutable. Our brains reach out and try to make sense out of things that we don't understand. So when we see a similarity, we want to see a similarity. We want to believe that that terrible loss we just went through, you know, has something to do with that cat. And so I'm not sure which it is. It could be one of either one. I think most likely the latter, though. I hate to be that way, but I suspect that's true. Or maybe there a little there is a little bit of what you lost that has come back, and maybe it has more to do with you than anything heaven does. Let's see. A first-time caller line. You're on the air. Hello.
