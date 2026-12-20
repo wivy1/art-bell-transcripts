@@ -4488,7 +4488,7 @@ I'm sure they would. They'd come
 Up with something along those lines.
 
 [03:12:10] Art Bell (recording):  
-I got a question for you. All right. Does Crystal Gale live in Nashville?
+I got a question for you. All right. Does Crystal Gayle live in Nashville?
 
 [03:12:14] Caller 63 (Mike) (recording):  
 Yes. She does. Yeah, she has a she has a business here. Other than you know her music business now, she's got a shop out on the other side of town from where I'm at, and it's called Crystal's, and she sells all kinds of imported crystal knickknacks and

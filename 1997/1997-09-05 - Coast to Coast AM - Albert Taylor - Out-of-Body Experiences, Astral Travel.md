@@ -1490,7 +1490,7 @@ How you doing? I have a question. I experienced sleep paralysis for one period o
 Did you use that as an excuse?
 
 [02:21:54] Caller 5 (Chris):  
-Nobody believed me. I tried it a few times, but the thing is, it only happened then. I figured that every time that happened, I was lying on my back. Normally, when I sleep on my side or on my stomach. Is that a possible reason?
+Nobody believed me. I tried it a few times, but the thing is, it only happened then. I figured that every time that happened, I was lying on my back. Normally, when I sleep, I sleep on my side or on my stomach. Is that a possible reason?
 
 [02:22:13] Albert Taylor:  
 Well, well, sleeping on the back is one of the best ways to leave the body. When I sleep on my side or on my stomach or something like that, I generally don't have an out of body experience. I think I'm not exactly sure why. I just know that it's very easy for people to leave or the physical body in what's called the earth position, and that's when you're flat on your back.
@@ -1781,7 +1781,7 @@ Again.
 Good. First time caller line. You're on the air with Albert Taylor. Hi.
 
 [02:47:25] Caller 10:  
-How you doing, Albert?
+How you doing, Art?
 
 [02:47:27] Art Bell:  
 Okay, where are you?

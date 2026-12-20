@@ -2240,7 +2240,7 @@ Really?
 Do you have a basement?
 
 [02:34:38] Caller 24 (Hans):  
-Do I have a base? Yes, I do, as a matter of fact.
+Do I have a basement? Yes, I do, as a matter of fact.
 
 [02:34:40] Art Bell:  
 You do.
@@ -3146,7 +3146,7 @@ I well, I spent many hours, up to 40 or 50, with a well-known libertarian talkin
 Yes, there is. It simply relies on the on churches, on volunteer organizations, instead of the government. So, what are you talking about?
 
 [03:12:19] Caller 32:  
-All right, bear with me, sir. You mean most polite, and I am very respectful of you and your, you know, your endeavors. I understand that Churchill had to make a decision during World War II, finding out that a village of 800 people were about to be bombed. Now, had he taken in his own country, if he had taken a defense to trigger that, he would have triggered the to the Germans that the code had been broken, therefore jeopardizing many, many instances, even D-Day, that would have cost thousands, hundreds of thousands of lives. So
+All right, bear with me, sir. You're being most polite, and I am very respectful of you and your, you know, your endeavors. I understand that Churchill had to make a decision during World War II, finding out that a village of 800 people were about to be bombed. Now, had he taken in his own country, if he had taken a defense to trigger that, he would have triggered the to the Germans that the code had been broken, therefore jeopardizing many, many instances, even D-Day, that would have cost thousands, hundreds of thousands of lives. So
 
 [03:12:52] Art Bell:  
 He made the decision for the greater good.

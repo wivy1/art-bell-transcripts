@@ -2210,7 +2210,7 @@ Yeah. Well, I was talking to someone today who, the other day who know has some 
 Sedona.
 
 [02:58:22] Caller 20 (Mikhail):  
-Over Sedona, yes. To see if how it affects people's sinuses and stuff, and so they can monitor the hospitals and doctors and things like that, because it's kind of a closed area where they can confine it to this area. And it's just funny if you've heard anything about that.
+Over Sedona, yes. To see if how it affects people's sinuses and stuff, and so they can monitor the hospitals and doctors and things like that, because it's kind of a closed area where they can confine it to this area. And I was just wondering if you've heard anything about that.
 
 [02:58:38] Art Bell:  
 No, I have not. No. Now, is it impossible? No. Black helicopters could be dispensing sinus irritating stuff, but I have not heard about it until now. Are your sinuses adversely affected?

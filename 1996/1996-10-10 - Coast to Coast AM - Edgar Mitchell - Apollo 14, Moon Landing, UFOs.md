@@ -2606,7 +2606,7 @@ WTN. All right, Scott.
 How you doing?
 
 [03:03:57] Art Bell:  
-Gee whiz, put a little crystal gale on, and the people from
+Gee whiz, put a little Crystal Gayle on, and the people from
 
 [03:04:01] Caller 26 (Scott):  
 Yeah, I heard that. That was beautiful.
