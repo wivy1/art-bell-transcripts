@@ -1745,7 +1745,7 @@ Hi. Is this Coast to Coast or the Phil Hendrie show?
 Well, I don't know. Phil's a great guy. I have no problem with Phil. He does me very well. So
 
 [02:16:49] Caller 19:  
-I love Phil's show. I think it's hilarious. It's a pleasure talking to you. Hey, listen. There's so many things I want to say, but let me just say this one thing. I'll consider the caterpillar. It's a furry little creature with a hundred legs and with a brain the size of a grain of salt that's able to coordinate and control these hundred legs and that thing builds a cocoon for itself and crawls in there and emerges as this beautiful butterfly and flies away. And it's not that evolution isn't hasn't been demonstrated. I mean, look at the statues in Rome when the man wore open toed shoes and
+I love Phil's show. I think it's hilarious. It's a pleasure talking to you. Hey, listen. There's so many things I want to say, but let me just say this one thing. I'll consider the caterpillar. It's a furry little creature with a hundred legs and with a brain the size of a grain of salt that's able to coordinate and control these hundred legs and that thing builds a cocoon for itself and crawls in there and emerges as this beautiful butterfly and flies away. And it's not that evolution hasn't been demonstrated. I mean, look at the statues in Rome when the man wore open toed shoes and
 
 [02:17:33] Art Bell:  
 Yeah, but the butterfly is still flying away with the brain the size of the end of your pencil. You know,

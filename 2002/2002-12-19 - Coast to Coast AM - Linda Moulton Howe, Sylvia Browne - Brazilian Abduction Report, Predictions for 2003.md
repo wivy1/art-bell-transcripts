@@ -605,7 +605,13 @@ You know, you're right about. How old are you, Sylvia?
 Sixty-six.
 
 [00:55:58] Art Bell:  
-Sixty-six. You're right. I'm not as old as you are. But so you're right. I mean, lupus, fibromyalgia, all of that. Not even a word about those things uttered when I was.
+Sixty-six. You're right. I'm not as old as you are.
+
+[00:56:01] Sylvia Browne:  
+Well, that's what I said.
+
+[00:56:02] Art Bell:  
+So you're right. I mean, lupus, fibromyalgia, all of that. Not even a word about those things uttered when I was.
 
 [00:56:09] Sylvia Browne:  
 Yeah, we have non-Hodgkin's lymphoma, and we have just the an ALS is on the rise, MS is on the rise. I mean, I talk to twenty people a day. I mean, I have a large, large group of sort of having my finger on the pulse of people, and they have got illnesses that doctors are just throwing up their hands and saying, "We don't know what the hell's wrong with you."
@@ -1061,10 +1067,10 @@ So you had a hard childhood.
 Very. But my grandmother, thank God, was a wonderful because she was psychic and she was a wonderful mother figure to me. So I had my father who I adored and I had my grandmother. So I can't complain about that.
 
 [01:33:04] Art Bell:  
-It says here toward the end of things, the veil that separates our world from the other side is
+It says here toward the end of things, the veil that separates our world from the other side.
 
 [01:33:13] Sylvia Browne:  
-Thinning.
+Right, it's thinning.
 
 [01:33:14] Art Bell:  
 I've been saying that one for a while now. The veil is thinning, and you're saying it will get toward the very end. It'll get so thin.

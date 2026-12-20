@@ -1952,7 +1952,7 @@ Yeah.
 From ground level, and it would dissipate at the very end. And I don't know when it was. I guess it was like in the late '80s. They leave those big contrails all the way across the sky now.
 
 [01:54:32] Art Bell:  
-Yes, I know. I'm well aware. I mean, I've seen this stuff myself, and I don't know whether I'm a victim of some sort of mass psychological suggestion that's been laid down as a result of all this, or whether we're seeing a real phenomenon, and if we are, what it is-I don't-I don't know. Do you?
+Yes, I know. I'm well aware. I mean, I've seen this stuff myself, and I don't know whether I'm a victim of some sort of mass psychological suggestion that's been laid down as a result of all this, or whether we're seeing a real phenomenon, and if we are, what it is. I don't know. Do you?
 
 [01:54:50] Caller 19 (Steve):  
 Well, something strange happened Saturday. Is I saw the way they used to leave contrails on a military plane. I mean, the only ones I see now, or I've seen for over a decade, are the big long ones that go completely across the sky. But Saturday, I saw one that left a normal one, and it was a military plane. Well, I olive green.

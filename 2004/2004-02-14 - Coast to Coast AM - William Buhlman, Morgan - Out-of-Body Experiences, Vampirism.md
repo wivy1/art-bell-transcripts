@@ -1581,7 +1581,7 @@ Is. It's really about 20 years or 20 to 30 years old that it's in. Really, in th
 Do you really?
 
 [00:55:01] William Buhlman:  
-Oh yeah, they're out there. It's kind of surprising. I was in Vegas doing a workshop, and somebody had a you know, don't bother me. They were sitting at the casino playing cards. I couldn't believe it. At the on the T-shirt on the back, it said, "Don't don't bug me. I'm having an OBE. I'll be back in a few minutes."
+Oh yeah, they're out there. It's kind of surprising. I was in Vegas doing a workshop, and somebody had a you know, don't bother me. They were sitting at the casino playing cards. I couldn't believe it. On the T-shirt on the back, it said, "Don't bug me. I'm having an OBE. I'll be back in a few minutes."
 
 [00:55:26] Art Bell:  
 Yeah. Well, a lot of people leave the bodies temporarily in Las Vegas.

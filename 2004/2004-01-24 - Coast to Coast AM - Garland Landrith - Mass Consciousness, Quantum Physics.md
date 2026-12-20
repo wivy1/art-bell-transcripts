@@ -1956,7 +1956,7 @@ You know, I think the people in it's so hard for us to even get conservative sci
 What do you think the Defense Department, for example, would do with something like this?
 
 [02:08:21] Garland Landrith:  
-They would. They don't believe it.
+They don't believe it.
 
 [02:08:24] Art Bell:  
 They don't believe it. You think they don't believe it?
