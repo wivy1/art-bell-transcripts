@@ -1307,7 +1307,7 @@ I wonder if that's what we've done, you know, break the chain. Cynthia in Newbur
 Well, I can understand why presidents are worried about the economic effect of global warming.
 
 [01:52:03] Jim Motavalli:  
-Certainly, it it has the potential to be catastrophic. But it has the potential to be catastrophic, whether we do something about it or even if we don't. And I think the long-term effects, if we don't do anything, are much greater than the economic disruption if we start taking action now. And people like Lester Brown of the Worldwatch Institute have outlined how many of the sustainable changes we could make actually have net economic positives. I think we should be looking at solar power. I think we should be looking at wind power. I think we should be looking at a hydrogen energy economy fueled by these technologies.
+Certainly, it has the potential to be catastrophic. But it has the potential to be catastrophic whether we do something about it or even if we don't. And I think the long-term effects, if we don't do anything, are much greater than the economic disruption if we start taking action now. And people like Lester Brown of the Worldwatch Institute have outlined how many of the sustainable changes we could make actually have net economic positives. I think we should be looking at solar power. I think we should be looking at wind power. I think we should be looking at a hydrogen energy economy fueled by these technologies.
 
 [01:52:46] Art Bell:  
 But we're not.
@@ -2177,10 +2177,10 @@ And that's where it's headed, Jim. Buddy, thank you for being on the program. It
 Yeah, it was great.
 
 [02:52:26] Art Bell:  
-All right, you have a good night. What's left of it, and and a great weekend.
+All right, you have a good night, what's left of it, and a great weekend.
 
 [02:52:30] Jim Motavalli:  
-Thank you. I I love to be on again sometime.
+Thank you. I'd love to be on again sometime.
 
 [02:52:32] Art Bell:  
 All right. Take care. All right, folks. That's it. That's all we've got for the night. Tomorrow night, the official spokesperson for Billy Meier in Switzerland. The official spokesperson is going to be here. For that, I will see you tomorrow. Good night.

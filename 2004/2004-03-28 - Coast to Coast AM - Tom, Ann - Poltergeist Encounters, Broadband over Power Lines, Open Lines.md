@@ -1145,7 +1145,7 @@ Okay, I have too. I knew someone.
 Are you one of them?
 
 [01:13:43] Caller 6:  
-No. No, I'm not. I'm not. But I knew someone who knew a person. He's passed away since then. But I don't know about the person. I think the person with six fingers has as well. He was a giant. He was. He said he was huge. And I never, when I heard the story on the radio, I remembered the story that my friend had told me. He was a giant, and he had six fingers, and he had a very bad temper,
+No. No, I'm not. I'm not. But I knew someone who knew a person. He's passed away since then. But I don't know about the person. I think the person with six fingers has as well. He said he was huge. And when I heard the story on the radio, I remembered the story that my friend had told me. He was a giant, and he had six fingers, and he had a very bad temper,
 
 [01:14:08] Art Bell:  
 And hell of a fist.

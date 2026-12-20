@@ -1036,7 +1036,7 @@ Yep. You've lived out in the Far East.
 Yeah. Trust me, Asian accents- Asian accents are nothing like Scottish accents. Not even close.
 
 [01:04:14] Caller 16 (Artie):  
-Really? So you've not come across many Scotch people then?
+Really? So you've not come across many Scots people?
 
 [01:04:17] Art Bell:  
 Not that many, but I'm glad to know you're out there. I don't think we've ever heard from you before, have we?
@@ -2443,7 +2443,7 @@ Clouds. Make them rain, or-
 Now that's quite a talent. Now, how do you? What do you say to a cloud?
 
 [02:12:35] Caller 33:  
-It's a way of communication through my head, through my mind, and basically being part of it. And it's sort of like I'm not really asking. I'm sort of telling them, okay, this is what I like to do. This is what's going to happen. So, at first, you know, when I was a teenager, when my parents had to ask me to do some gardening and things like that outside, and I didn't want to, I would talk to the rain to have them to have it rain, for example, and I didn't have to do it at bedtime or something like that. It was kind of fun, but then later on, I kind of realized and then also start listening to you, and I'm like, you know what? I really don't know if I want to be changing and playing with Mother Nature. So I kind of, yeah, I kind of don't want to do that.
+It's a way of communication through my head, through my mind, and basically being part of it. And it's sort of like I'm not really asking. I'm sort of telling them, okay, this is what I like to do. This is what's going to happen. So, at first, you know, when I was a teenager, when my parents had to ask me to do some gardening and things like that outside, and I didn't want to, I would talk to the rain to have them to have it rain, for example, and I didn't have to do it at that time or something like that. So it was kind of fun, but then later on, I kind of realized and then also started listening to you, and I'm like, you know what? I really don't know if I want to be changing and playing with Mother Nature. So I kind of, yeah, I kind of don't want to do that.
 
 [02:13:24] Art Bell:  
 So you followed my example.

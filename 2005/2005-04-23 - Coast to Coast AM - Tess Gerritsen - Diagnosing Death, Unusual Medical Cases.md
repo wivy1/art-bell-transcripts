@@ -2141,7 +2141,7 @@ Hello. Yes, I think that God and evolution are not incompatible, and so my versi
 To science.
 
 [02:25:03] Tess Gerritsen:  
-Oh, that's a wonderful way of saying it. You know, I don't I agree with you. I don't think they're incompatible.
+Oh, that's a wonderful way of saying it. You know, I agree with you. I don't think they're incompatible.
 
 [02:25:10] Caller 11:  
 Yeah.

@@ -2025,10 +2025,10 @@ That's right.
 Well, so then how can you be against it?
 
 [01:55:10] Jan Newcombe Hodges:  
-Who has... Who's the gatekeeper of this technology now?
+Who's the gatekeeper of this technology now?
 
 [01:55:15] Art Bell:  
-Well, I'm I don't know because I don't know if it exists.
+Well, I don't know because I don't know if it exists.
 
 [01:55:20] Jan Newcombe Hodges:  
 I have the patents. I have all the rights. I'm totally opposed to using this on people.

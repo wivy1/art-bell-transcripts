@@ -69,7 +69,7 @@ Okay. Well, I guess I would like to make it clear. And the Drudge story it says 
 It's not what the movie says either. I've read the script, as you know, in writing The Day After Tomorrow book.
 
 [00:13:53] Art Bell:  
-I know, but my point is, and I really want to make this clear. This could be a normal cyclical, however many thousand years event. It could be aided or sped up by the man of hand, the hand of man, or it could be indeed the hand of man that is bringing this one on. I wouldn't have the slightest idea. I've been trying to get past that argument.
+I know, but my point is, and I really want to make this clear. This could be a normal cyclical, however many thousand years event. It could be aided or sped up by the hand of man, or it could be, indeed, the hand of man that is bringing this one on. I wouldn't have the slightest idea. I've been trying to get past that argument.
 
 [00:14:14] Whitley Strieber:  
 Yeah, me too. Because it's not relevant.

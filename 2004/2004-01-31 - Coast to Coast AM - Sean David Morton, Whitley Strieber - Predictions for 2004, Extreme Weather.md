@@ -784,13 +784,13 @@ A lot of it's just going to be the complete collapse of the dollar. I think that
 Well, on the currency markets, if we did that, which one would get traded?
 
 [01:19:07] Sean David Morton:  
-Well, it would allow them to stabilize the redbacks, and I think the redbacks would be traded in the foreign nature because it would allow them to stabilize redbacks and stabilize the U.S. foreign currency and hyperinflate the U.S. currency here. And I don't see any other choice with the way things are going. I mean, literally, you have this current administration spending money like there's no tomorrow because there's no tomorrow. Literally, never. I've just never seen anything like it.
+Well, it would allow them to stabilize the redbacks, and I think the redbacks would be traded in the foreign nature because it would allow them to stabilize redbacks and stabilize the U.S. foreign currency and hyperinflate the U.S. currency here. And I don't see any other choice with the way things are going. I mean, literally, you have this current administration spending money like there's no tomorrow because there's no tomorrow. Literally. I've just never seen anything like it.
 
 [01:19:35] Art Bell:  
 I haven't heard it put it that way before. Spending like there's no tomorrow because there is no tomorrow. So what the hell? Isn't that what you just said?
 
 [01:19:44] Sean David Morton:  
-So this is the weird makeup of this with gold up with the stock market rising. I think there's a lot of money to be made now. A lot of money to be made now in currency trading, and I think the new wave is using. There's a piece of software that's based on the Fibonacci curve that I've been and many other people have been very successful in doing. You know what used to be called arbitrage, but it's currency trading as opposed to trading the Dow or whatever else.
+Yep. So this is the weird makeup of this with gold up with the stock market rising. I think there's a lot of money to be made now. A lot of money to be made now in currency trading, and I think the new wave is using. There's a piece of software that's based on the Fibonacci curve that I've been and many other people have been very successful in doing. You know what used to be called arbitrage, but it's currency trading as opposed to trading the Dow or whatever else.
 
 [01:20:16] Art Bell:  
 What about the Nasdaq? We haven't mentioned that. We've been looking at the Dow. Where in all of this will the Nasdaq? How will it move during all of this?

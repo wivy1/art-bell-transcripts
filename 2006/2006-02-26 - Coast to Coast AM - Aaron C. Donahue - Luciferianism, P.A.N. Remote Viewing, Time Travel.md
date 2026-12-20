@@ -1154,7 +1154,7 @@ Well, again, we are in the age of this right now, and expect it very, very soon.
 Well, I mean, you work-you work with numbers, right? So you ought to know when that one's.
 
 [01:29:10] Aaron C. Donahue:  
-I do, Art. I do, and I know dates, and I don't want to give them out right now. That's for a future show, a future time, not now. Right now, I'm instructed to tell this, not, not that. That's, and you'll understand why after the show. In the next few months, you understand why, because you see, if you know a good thing, the ethics of being a psychic or as an ethics of being a prophet, is thus: if you know a good thing, you stay quiet.
+I do, Art. I do, and I know dates, and I don't want to give them out right now. That's for a future show, a future time, not now. Right now, I'm instructed to tell this, not that. And you'll understand why after the show. In the next few months, you understand why, because you see, if you know a good thing, the ethics of being a psychic or as an ethics of being a prophet, is thus: if you know a good thing, you stay quiet.
 
 [01:29:38] Art Bell:  
 Good thing.
