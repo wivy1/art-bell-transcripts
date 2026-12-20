@@ -1229,7 +1229,7 @@ Okay. All right, Professor. Comets. That's an interesting question. We had Hale-
 I have to confess, there's not any that I mean. I don't. I don't work on comets. They're all a bit too nearby for me. They're all very close to home. The one that came recently was tremendous in January, and yeah, I have to say, I don't know which, I don't know when what's coming next. Halley obviously isn't going to be back for another 60 years or so.
 
 [02:01:37] Art Bell:  
-All right. Well, we, I guess, we can always get surprised, right?
+All right. Well, I guess we can always get surprised, right?
 
 [02:01:41] Richard Massey:  
 Yeah, I mean, it was a surprise that this one in January was quite as bright as it ended up being. That these things, particularly if they've never been seen before, quite close to the sun, when they get there, when they get close to the sun and get their tail, that then they often are surprises to exactly how bright they're going to appear. And this one, this most recent one, wasn't at all expected to be very astonishing or very very bright at all. It was really good to see it though.

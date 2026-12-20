@@ -2924,7 +2924,7 @@ Okay, let me kill this radio here.
 Yes, oh yes, do that.
 
 [02:25:36] Caller 62 (Robert):  
-It is really annoying. Anyway, this Robert from California.
+It is really annoying. Anyway, this is Robert from California.
 
 [02:25:42] Art Bell:  
 Huh.

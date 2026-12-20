@@ -155,7 +155,7 @@ But if so, if you suddenly found out that it was not God, but, in fact, an alien
 No, that would be a little shocking.
 
 [00:18:43] Art Bell:  
-Little shocking.
+A little shocking.
 
 [00:18:44] Caller 4 (Terry):  
 Yeah, but I think I swear I think they had something to do with the pyramids, because I just can't, I cannot seem to believe that humans could build something like that back then with nothing modern, and yet modern technology can't build nothing like that.

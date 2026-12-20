@@ -793,7 +793,7 @@ Well, it is discouraging to me. Once again, the IPCC doesn't make policy recomme
 This, but Professor, perhaps you could move a little. We're just losing your cell phone connection.
 
 [01:59:27] Richard Somerville:  
-Ah, sorry about that. Because you're clear to me. Is this better?
+Ah, sorry about that, because you're clear to me. Is this better?
 
 [01:59:30] Art Bell:  
 Momentarily. We'll see how it goes.
