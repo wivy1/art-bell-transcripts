@@ -137,10 +137,10 @@ So out of 220 honeycombs, there are no mistakes that can be seen that are obviou
 Gosh, Colm, I agree with you. It would have to suggest a machine of some sort. This kind of accuracy, it just could not be achieved in the dark. We know they were done overnight. By I don't care who's on the ground.
 
 [00:12:27] Colm Kelleher:  
-Yeah, that's all there is to it.
+Yeah.
 
 [00:12:29] Art Bell:  
-Yeah, and so this is a really really big story. And I guess obviously the people you associate with are at least treating it that way as well. Because even if it means our government did it from the air, that's a big big story.
+That's all there is to it. Yeah, and so this is a really really big story. And I guess obviously the people you associate with are at least treating it that way as well. Because even if it means our government did it from the air, that's a big big story.
 
 [00:12:45] Colm Kelleher:  
 It is. It is a big story. Now, the other part of the discussion that has been raging with within NIDS is the naysayers who are, you know, they're technically adept physicists as well and engineering backgrounds, and they're saying that it couldn't be done. So, you know, there's a group saying yes, it can be done, and then there's another equally expert group saying no, it can't be done. So, it's certainly not a anyway resolve. It's just been a really, really intense and intensive discussion.

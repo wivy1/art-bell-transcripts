@@ -966,7 +966,7 @@ But he had no trace of the samples or anything.
 None that he's been willing to turn over. I mean, he claimed. Obviously, he claimed he had hair. You'll recall and blood. He's either unwilling to turn them over or doesn't really have them. You can imagine either, I suppose.
 
 [02:02:23] Caller 4:  
-That's too bad. Well, thanks for your time. Hope you're feeling better.
+That's too bad. Well, thanks for your time. Hope you're feeling better, Art.
 
 [02:02:27] Art Bell:  
 All right, thank you very much. Take care. West of the Rockies, you're on the air. Good morning.

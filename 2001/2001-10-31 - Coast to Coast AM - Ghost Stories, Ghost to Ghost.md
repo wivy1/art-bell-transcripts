@@ -1738,10 +1738,10 @@ You mean help? You mean help written on the window?
 Yes. And there's steam coming from it. As I turn around, me and my buddy saw this. We saw a light orb come towards us, shoot back, and just went right around the corner. Me and my buddy ran out, and we've just never been to that place again.
 
 [01:27:24] Art Bell:  
-Not bad, sir.
+Not bad, sir. All right, thank you very much.
 
 [01:27:25] Caller 17:  
-All right, thank you very much. I have one question out there for the lost people. There's it's told that there's supposed to be a dragon with a green orb. My girlfriend has shown me this picture of this of a giant dragon with about four navy soldiers holding it. I'd like to have information on that if anybody could tell me.
+I have one question out there for the lost people. There's it's told that there's supposed to be a dragon with a green orb. My girlfriend has shown me this picture of this of a giant dragon with about four navy soldiers holding it. I'd like to have information on that if anybody could tell me.
 
 [01:27:42] Art Bell:  
 All right, we'll see what we get. East of the Rockies. You're on the air. Good morning.
