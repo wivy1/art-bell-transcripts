@@ -1012,13 +1012,7 @@ Well, that's what I'm saying. Ouija boards, all that might be the same stuff. Bu
 Stuff. Oh yes, yes,
 
 [01:14:15] Caller 10:  
-Yeah. You know, in the book of Revelation, when the fifth trumpet, when the fifth angel blows his trumpet,
-
-[01:14:21] Art Bell:  
-A
-
-[01:14:22] Caller 10:  
-Hole opens in the ground,
+Yeah. You know, in the book of Revelation, when the fifth trumpet, when the fifth angel blows his trumpet, a hole opens in the ground.
 
 [01:14:24] Art Bell:  
 From which

@@ -765,19 +765,19 @@ I was about fourteen, and we were at a friend's house, and he was into car model
 Sure,
 
 [00:58:51] Caller 6 (Tony):  
-Lifted it up, looked under there, saw where the car was, stuck my hand under to reach for the car, right in front of the car, where the car was, was a foot, a foot,
+Lifted it up, looked under there, saw where the car was, stuck my hand under to reach for the car, right in front of the car, where the car was, was a foot.
 
 [00:59:05] Art Bell:  
-A
+A foot?
 
 [00:59:06] Caller 6 (Tony):  
-Foot,
+A foot.
 
 [00:59:07] Art Bell:  
-Under the couch,
+Under the couch?
 
 [00:59:08] Caller 6 (Tony):  
-Under the couch,
+Under the couch.
 
 [00:59:09] Art Bell:  
 A human foot, not not a boot, not a not a

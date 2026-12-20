@@ -361,13 +361,7 @@ Not yet. I guess what about an hour?
 All right. Your first name?
 
 [00:18:50] Caller 6 (Debbie):  
-I'm Debbie, and I'm calling from Denver.
-
-[00:18:52] Art Bell:  
-Hey, Debbie.
-
-[00:18:54] Caller 6 (Debbie):  
-My prediction is that this is a little bit vague, but this is all I got. They're going to find a cure. I don't know what for. I don't know who they are, but it feels like a big medical breakthrough.
+I'm Debbie, and I'm calling from Denver. And my prediction is that this is a little bit vague, but this is all I got. They're going to find a cure. I don't know what for. I don't know who they are, but it feels like a big medical breakthrough.
 
 [00:19:07] Art Bell:  
 How did you come upon this?
@@ -624,7 +618,7 @@ And he's probably listening right now. I just want to say hi to Kenny J. and man
 Ah, Fred Bell, Doctor Fred Bell, been a long time.
 
 [00:31:49] Caller 11 (Andrew):  
-Right out of, I think he's out of California somewhere, but he was just a real wild guy, and I really enjoyed listening to him.
+Right. I think he's out of California somewhere, but he was just a real wild guy, and I really enjoyed listening to him.
 
 [00:31:56] Art Bell:  
 He was a wild guy.
@@ -1533,10 +1527,10 @@ Okay, I must admit, I've missed about 40 minutes over the last two nights, so I 
 Well, wait a minute. You say you missed 40 minutes?
 
 [01:20:49] Caller 32 (Sean):  
-About 40 minutes.
+About 40 minutes, yeah.
 
 [01:20:50] Art Bell:  
-Yeah. So you didn't hear about the landing?
+So you didn't hear about the landing?
 
 [01:20:54] Caller 32 (Sean):  
 Oh, jeez. I thought they were.

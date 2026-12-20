@@ -17,10 +17,10 @@ Indeed, here I am filling in this night for George Noory taking a well-deserved 
 Hey, Art, how you doing?
 
 [00:21:20] Art Bell:  
-I'm going to have to begin this way. Turn your radio off, please. Okay.
+I'm going to have to begin this way. Turn your radio off, please.
 
 [00:21:23] Caller 1 (Danny):  
-Good morning, Art. How you doing?
+Okay, good morning, Art. How are you doing?
 
 [00:21:25] Art Bell:  
 I'm doing great, sir.

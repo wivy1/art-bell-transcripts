@@ -954,7 +954,7 @@ And there was just one other thing that I think is funny to comment on that ther
 All right, Marty in Indianapolis, your turn with Doctor Levin.
 
 [02:07:32] Caller 14 (Marty):  
-Hi, Art. It's a real thrill to talk to you. This is I'm listening on 1070, and I must say that I love the doctor's laugh.
+Hi, Art. It's a real thrill to talk to you. I'm listening on 1070, and I must say that I love the doctor's laugh.
 
 [02:07:40] Janna Levin:  
 Thank you. Sometimes I laugh too much when I'm on the radio. I have to admit.

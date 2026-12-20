@@ -929,7 +929,7 @@ I understand, but you, without question, Tiffany, you spoke to him. You know wha
 Exactly.
 
 [00:35:14] Art Bell:  
-So you know, doggone well he's not a put on. He's not he's a real employee, is what I'm saying.
+So you know, doggone well he's not a put on. He's a real employee, is what I'm saying.
 
 [00:35:19] Tiffany Brendt:  
 He's a real employee, absolutely.

@@ -1558,11 +1558,8 @@ I understand that completely,
 [02:48:10] Stephen Bassett:  
 But they exist. These witnesses exist. Believe me, I run into people all the time. I'll be out doing something, and I'll run into somebody working a camera crew, and we'll get to chatting, and not next thing I know, he's talking about a radar sighting he had when he was working for the Air Force. There's so many witnesses out there with evidence. It's not even funny.
 
-[02:48:24] Caller 3 (Rick):  
-But
-
 [02:48:24] Stephen Bassett:  
-They're all isolated, aren't they? Kind of individualized, and they don't have a venue. And why should they mess up their life when probably it won't do any good?
+But they're all isolated. They're kind of individualized, and they don't have a venue. And why should they mess up their life when probably it won't do any good?
 
 [02:48:34] Caller 3 (Rick):  
 Just one more question. In the people you've talked to, are there any UFO ET related events that you've been told about that have happened in recent times? You alone all the stuff that's happened in you know Roswell and all that like that's happened in the last few years.
@@ -1601,7 +1598,7 @@ Yes, good morning, Art. Good morning, Stephen. This is John in Scottsdale. Good 
 Okay.
 
 [02:50:47] Caller 4 (John):  
-We had Peter Davenport, and we had Colin Andrews, and we also had Travis Walton and Mike Rogers, all impeccable people, very nice people. Certainly, your characterizations of them are very good. Question I'd like to ask you is because people, when I inevitably when I come up to people and present them with some bit of evidence, like say Hoagland's pictures or something, they say, "Was it on CNN?" meaning, of course, that until and unless people see this on the major news media, we saw the cat box photo. Where are the other shoes that are going to drop? Where are the other pictures?
+We had Peter Davenport, and we had Colin Andrews, and we also had Travis Walton and Mike Rogers, all impeccable people, very nice people. Certainly, your characterizations of them are very good. Question I'd like to ask you is because people, when I inevitably when I come up to people and present them with some bit of evidence, like say Hoagland's pictures or something, they say, "Why isn't this on CNN?" meaning, of course, that until and unless people see this on the major news media, we saw the cat box photo. Where are the other shoes that are going to drop? Where are the other pictures?
 
 [02:51:24] Stephen Bassett:  
 You've opened up an interesting question. Let me tell you, I have some restraints here, constraints, but let me say this: for those who haven't been paying attention for the last couple of weeks, we've got some photographs from Mars that are brand new.

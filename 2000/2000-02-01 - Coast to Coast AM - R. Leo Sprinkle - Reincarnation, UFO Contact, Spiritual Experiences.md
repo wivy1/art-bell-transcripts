@@ -1995,13 +1995,10 @@ You know. No, I've been no. Actually, I don't. It was really dusty and camels-th
 Yeah, I know. I've rode them before.
 
 [02:34:31] Art Bell:  
-Then they don't let you down until until you pay the guy.
-
-[02:34:33] Caller 21 (Stan):  
-You're
+Then they don't let you down until you pay the guy.
 
 [02:34:34] Art Bell:  
-Like 15 feet in the air, you know.
+You're like 15 feet in the air, you know.
 
 [02:34:36] Caller 21 (Stan):  
 And

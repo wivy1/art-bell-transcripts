@@ -2184,7 +2184,7 @@ I'm here in Portland, sitting just a few tens of feet above sea level, while you
 Yeah, I I tried to think that out, and I you know, is what is it, forty to one or something? When we're talking about it's above below water level and above, and and like all I could come up with was these numbers that these people are talking about has to equate to that above sea level issue, and but I still haven't thought it out entirely. There is, if for those who who at the same time want to conjure this up and think about it and and justify it with scientific data, you know, I I really suggest going on the net because because there's an awful lot of stuff out there about that that is just people's published material, etcetera, rather than my my off the wall thoughts. But is for those who want to follow this and maybe find another puzzle to what they've been exposed to through Gordon, I would suggest that there's a man named Hank Wesselman who wrote a book called Spiritwalker that is just segues into it incredibly, and it's about experiences five thousand years hence from now, and it is incredibly tied to the Hawaiian people in an odd sense. But the the the what this man by being able to go forward in time and have an experience through another life, another person alive five thousand years ago, came back with just segues perfectly all into all of this.
 
 [02:41:39] Art Bell:  
-All right, here's another one. Art didn't? Did you happen to hear Stan Deyo on my show?
+All right, here's another one. Did you happen to hear Stan Deyo on my show?
 
 [02:41:45] Dorian Weisel:  
 No.
@@ -2416,7 +2416,7 @@ Yes, sir.
 Hey, listen, I'm trying to figure out why. We got to turn this into a question. Why does everybody think that just because man has learned to build fires that that evolution has stopped? You know. Hey, right on. You know, it's like I'm not surprised that you know part of the Antarctic is falling into the ocean. I mean, that's just what the Earth does. You know, it's part of God's plan.
 
 [02:52:29] Dorian Weisel:  
-Yeah, all we're actually all I would say I was trying to do by by sitting here talking on the phone with all of you is is just to you know help people understand what is happening. It's not it's not a matter of our significance in it. It's just a matter, and we all you know we all have to iron that out ourselves. It really is a matter of the fact that the Earth is an alive thing, and we are living in concert with it. You know, and we can all reconcile whether or not we're participating in its undoing or not. But the fact is, it is an alive thing, and to build a house somewhere, that's a good building it on an alive thing.
+Yeah, all we're actually all I would say I was trying to do by by sitting here talking on the phone with all of you is is just to you know help people understand what is happening. It's not a matter of our significance in it. It's just a matter, and we all you know we all have to iron that out ourselves. It really is a matter of the fact that the Earth is an alive thing, and we are living in concert with it. You know, and we can all reconcile whether or not we're participating in its undoing or not. But the fact is, it is an alive thing, and to build a house somewhere, that's a good building it on an alive thing.
 
 [02:53:05] Art Bell:  
 Right. All right. Well, that's you mean kind of like where you live?

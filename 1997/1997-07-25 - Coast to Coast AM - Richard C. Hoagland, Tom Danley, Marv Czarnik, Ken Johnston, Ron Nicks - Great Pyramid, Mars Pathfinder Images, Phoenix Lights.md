@@ -2498,7 +2498,7 @@ It's a pleasure to talk to you, Art, and your friend there. I've been listening 
 Good question.
 
 [03:11:42] Caller 10:  
-The question is, is how come nobody didn't inquire about that flat rock?
+The question is, how come nobody did inquire about that flat rock?
 
 [03:11:49] Art Bell:  
 Richard, how could there be a flat rock if that was this incredible floodplain they're talking about? How do you end up with a flat rock?

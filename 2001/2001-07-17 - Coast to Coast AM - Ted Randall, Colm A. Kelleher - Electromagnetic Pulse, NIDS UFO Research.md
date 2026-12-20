@@ -257,7 +257,10 @@ Can I play? Let me, if it's all right. Can I play the lady from the newspaper?
 Play the lady from the newspaper.
 
 [00:21:51] Ted Randall:  
-She's now. You understand? You know, she's a non technical individual sitting in this place, minding her own business, and let her. This description, I mean, this may say something. What is your name? I'm sorry,
+She's now. You understand? You know, she's a non technical individual sitting in this place, minding her own business, and let her. This description, I mean, this may say something.
+
+[00:22:01] Ted Randall (recording):  
+What is your name? I'm sorry,
 
 [00:22:02] Julie (recording):  
 Julie.

@@ -172,7 +172,7 @@ I was in the I was in the military, stationed on in Mayport, Florida. Lived on b
 With what kind of pajamas?
 
 [00:18:06] Caller 4 (Herbert):  
-It we call them footy pajamas. It's got the feet. Oh,
+We call them footy pajamas. It's got the feet.
 
 [00:18:10] Art Bell:  
 Oh, sure, okay, I know.
@@ -592,19 +592,13 @@ Well, I got married. My husband put the doll out at the trash, and they picked i
 It's probably out, just walking around the trash yard somewhere.
 
 [00:47:00] Caller 10 (Judy):  
-I don't know, but this is the truth. I mean, I'm a nurse. I'm not a
-
-[00:47:05] Art Bell:  
-Oh, I believe you
-
-[00:47:05] Caller 10 (Judy):  
-Person given to delusions or hallucinating or anything like that. But
+I don't know, but this is the truth. I mean, I'm a nurse. I'm not a person given to delusions or hallucinating or anything like that.
 
 [00:47:10] Art Bell:  
 Trust me, I believe you.
 
 [00:47:12] Caller 10 (Judy):  
-There, I don't like dolls.
+I don't like dolls.
 
 [00:47:14] Art Bell:  
 That's why we do these programs. Thank you very much. We do them because these things really do happen. I've had, and I won't go into details, but I've had a few cursed things like dolls sent to me, and some pretty strange stuff happened. People come into the possession of something like what she was just talking about-that doll-and they don't know what to do with it, and so they end up. In the old days, when I was doing a five-day, six-day a week show, they'd send them to me, and they would tell me this, whatever it is, I won't go into what it was, is cursed. Well, mistakenly, I did keep something for a few days, and what a mistake that was. Good morning, West of the Rockies. You're on the air.

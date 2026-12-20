@@ -68,7 +68,7 @@ I think that's exactly correct. We exercise a great deal of control over our con
 So the nature of the human condition. I just you know as you were talking about that, I just happened to think about that. That people will say, well, I always say things I don't mean when I really get angry. It's really not that way at all. Really, things start flying. They do mean, and they come out unintentionally.
 
 [00:10:18] David John Oates:  
-Yeah, exactly correct. You know, we've kind of we've grown up as a society to be to keep our true feelings down. We've been and suppression of the truth is the acceptable manner in which we must communicate, and our whole society has evolved that way. Politicians, for example, I mean, the classic thing is, you know, they will tell what the public wants them to hear.
+Yeah, exactly correct. You know, we've kind of we've grown up as a society to be to keep our true feelings down. We've been taught since birth that white lies and suppression of the truth is the acceptable manner in which we must communicate, and our whole society has evolved that way. Politicians, for example, I mean, the classic thing is, you know, they will tell what the public wants them to hear.
 
 [00:10:49] Art Bell:  
 Now, ah, stop. An accomplished politician equals, most cases, in my opinion, an accomplished liar.
@@ -77,7 +77,7 @@ Now, ah, stop. An accomplished politician equals, most cases, in my opinion, an 
 I think you're exactly correct.
 
 [00:10:58] Art Bell:  
-I don't pull any punches. So when they give speeches, and I don't refer just to our president or any particular politician, although our president is particularly good at it, they are many times, and is that so easily discernible by the process of reverse speech?
+I don't pull any punches. So when they give speeches, and I don't refer just to our president or any particular politician, although our president is particularly good at it, they are smoothly and slickly lying to us many times, and is that so easily discernible by the process of reverse speech?
 
 [00:11:26] David John Oates:  
 Well, there's two answers to that question. Yes, it is. I've got some classics on politicians lying. However, you have the disadvantage of the fact that they are frequently reading from a script and are very left brain in their approach, and so consequently the reversals drop off. If you know, I would love to get some of these politicians off camera when the lights aren't on them, and then, man, you could have a field day, you know. But what we hear on the media is a slick, a smooth presentation, which by its very nature reduces the number of reversals that you will find, and particularly recently, for some reason, Bill Clinton's been producing far fewer reversals than what he did in his early years.
@@ -317,10 +317,10 @@ I have always heard in that David help me something David. Again, I hear a secon
 Well, you know what? I actually cut it off before I go that far. Let's have a listen again. Well, where did you hear that?
 
 [00:37:24] Art Bell:  
-Right at the end. Ah, right at the end. It wasn't a full David, but it sounded like another
+Right at the end. Ah, right at the end. It wasn't a full David, but it sounded like another David to me.
 
 [00:37:29] David John Oates:  
-I can hear what you're hearing. Yeah, see, I wouldn't. Okay, see, I wouldn't document that. I have very strict pro to goals for what is a genuine reversal and what is not. In my classes, I tell all my students to make sure that every letter is there, every syllable there, every vowel sound is there.
+Okay, I can hear what you're hearing. Yeah, see, I wouldn't. Okay, see, I wouldn't document that. I have very strict pro to goals for what is a genuine reversal and what is not. In my classes, I tell all my students to make sure that every letter is there, every syllable there, every vowel sound is there.
 
 [00:37:50] Art Bell:  
 Okay.
@@ -332,7 +332,7 @@ One of the criticisms thrown at reverse speech is that well, you're just imagini
 Well, when we get into adult reverse speech, though, that theory gets blown away because consistently, and everybody's got to think about this, the reversals trailing along with the content of what is being said forward. In other words, they are revealing either of the truth or a lie, or but in some way it relates to what's being said forward. That cannot be an accident.
 
 [00:38:35] David John Oates:  
-That is correct. There's just no way. You know, I'm communicating with a chap by email right now, and this man's been studying reverse phonology. Would you believe for quite some time? And one of the arguments he's throwing back at me is this is coincidence. And then I say to that, well, what are the odds on this? I mean, you look at this. You've got intelligent, grammatically correct sentences occurring relationship to the forward dialogue. I mean, you know, I think they just there's no way you can say that's a coincidence.
+That is correct. There's just no way. You know, I'm communicating with a chap by email right now, and this man's been studying reverse phonology. Would you believe for quite some time? And one of the arguments he's throwing back at me is this is coincidence. And then I say to that, well, what are the odds on this? I mean, you look at this. You've got intelligent, grammatically correct sentences occurring every 10 seconds of speech that have direct relationship to the forward dialogue. I mean, you know, I think they just there's no way you can say that's a coincidence.
 
 [00:39:10] Art Bell:  
 All right, David, hang tough. We're going to come back to you after the top of the hour. You've got a good portion of time to relax. I've got a little bit of work to do here, and then when we come back, look out because there's some pretty heavy stuff coming. NASA, Victor, and more. Have you seen the video of that horrible little twister off the coast of Miami? Twisters in Denver, floods in the Northwest, floods everywhere. Weather weird, increasingly violent, a bad hurricane season coming. Any of that, civil unrest, any reason you can imagine, is a good reason to have food on hand. And I'm not talking about just any food, not your grandfather's C rations, but a full year of stored food from Golden Eagle Enterprises, and we're talking about wholesome canned grains and veggies, tasty gourmet entrees, soups, fruits, all oxygen absorbed, packed in strong enameled metal cans to ensure a 10 year plus shelf life, probably much longer. Nothing can get inside. Once you've got it, you'll feel safe. You'll feel safe for your family, and you should put it, of course, in a place where others will not take it away from you. Golden Eagle is the company you want to call. The number is 1-800-447-7911. That's 1-800-447-7911. And now arthritis, if you have it, you know you are in deep.
@@ -2207,7 +2207,7 @@ Yeah,
 And now I guess the question in all this is is where it leads. Are there other areas that this could be useful in? I mean, the price of truth in this case is $225 at the max.
 
 [03:13:51] David John Oates:  
-Oh, correct. Well, that's just to get the equipment. There's a lot of training involved too. You know, the examples I play on the air have been prepared. You know, I mean by prepared, I mean the gibberish has been taken out, hired aside, and so they are easy to hear. But finding them is the tough part, and that takes training. It takes me probably. Well, my course is twelve takes me 12 months to train someone to the point where I'm happy with their proficiency. It's like learning another language. It's got its own unique accent that and takes. As I'm sure you've heard with these reversals, they sound different, and it takes a while to get trained to that. But sure, you can get started on $225. I've got people who have emailed me some amazing reversals that they've found just by buying the machines. But to become very proficient to find the type of reversals I'm finding and playing on the air, it's not as easy as just running a tape backwards.
+Oh, correct. Well, that's just to get the equipment. There's a lot of training involved too. You know, the examples I play on the air have been prepared. You know, I mean by prepared, I mean the gibberish has been taken out, hired aside, and so they are easy to hear. But finding them is the tough part, and that takes training. It takes me probably. Well, my course is 12 months long. It takes me 12 months to train someone to the point where I'm happy with their proficiency. It's like learning another language. It's got its own unique accent that and takes. As I'm sure you've heard with these reversals, they sound different, and it takes a while to get trained to that. But sure, you can get started on $225. I've got people who have emailed me some amazing reversals that they've found just by buying the machines. But to become very proficient to find the type of reversals I'm finding and playing on the air, it's not as easy as just running a tape backwards.
 
 [03:14:47] Caller 12 (Ken):  
 Now, are you using a computer processor to help you with this?

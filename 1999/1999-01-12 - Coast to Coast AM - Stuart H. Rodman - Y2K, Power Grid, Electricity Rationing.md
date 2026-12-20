@@ -695,7 +695,7 @@ Your current daytime or your typical daytime temperature is about what?
 I would say that normally we would have a high this day probably in the upper 60s, and typically at night it might get down into the 50s.
 
 [00:37:41] Art Bell:  
-Slightly on the cool side. It's a little cooler here, but not. But daytime temperatures are about the same. That's interesting. Okay. Well, anyway, you have written. I guess if I understand what I'm reading here correctly, you've got a hell of an education. You've then you began doing some writing about the Y2K business coming up and ran into some sort of brick wall regarding publication because of the nature of the material.
+Slightly on the cool side. It's a little cooler here, but daytime temperatures are about the same. That's interesting. Okay. Well, anyway, you have written. I guess if I understand what I'm reading here correctly, you've got a hell of an education. You've then you began doing some writing about the Y2K business coming up and ran into some sort of brick wall regarding publication because of the nature of the material.
 
 [00:38:10] Stuart H. Rodman:  
 I'm not sure if I would characterize it exactly as a brick wall. Some of the pieces that I relatively new. I started doing my writing as such in response to a report which I saw, which really motivated me to put the pencil to the paper. And that report was released by the United States Department of Energy on or about September 17 of 1998. And so many of the articles that I've written really deal specifically with the content of that report. And I've tried, in fact, to maintain a very narrow focus. The report that I'm referring to.

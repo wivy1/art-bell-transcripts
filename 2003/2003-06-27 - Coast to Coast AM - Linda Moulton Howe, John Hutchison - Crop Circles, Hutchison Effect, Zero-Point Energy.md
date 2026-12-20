@@ -178,37 +178,37 @@ Not this year, but in previous years we have had reports. Now the Sompting forma
 [00:32:20] Linda Moulton Howe:  
 And not only ridicule, but a lot of people are actually afraid of the lights or the sounds that they hear coming from some of the fields. And this would take us now to Belgium, and the very interesting conversation that I had today with Chris Osterlink. He is a researcher there, and he went out to see the farmer, and is the only person I know who did and went to this particular beautiful formation that is so similar to the Gog Magog from England. And now let's hear what Chris Osterlink learned about this Belgium formation.
 
-[00:33:05] Chris (recording):  
+[00:33:05] Chris Osterlink (recording):  
 I talked to the farmer who owns the field and who went as one of the first people, of course, into the field after the report came from the person driving by, and he testified that when he first arrived, the crop was laid down, but a little bit higher as it is now. What he first saw, I could say, he saw two things. The first thing he saw, well, actually, was quite amazed. But the first thing he saw was that the crop was laid very neatly, and it was laid a bit off ground. It was not flat close to the ground. It was a bit off ground. The second thing he told me that got his attention was the absolute perfection of the lines of the rays. He said it was very perfect.
 
 [00:33:58] Linda Moulton Howe (recording):  
 Did the farmer hear any of the strange humming sounds?
 
-[00:34:03] Chris (recording):  
+[00:34:03] Chris Osterlink (recording):  
 No, the farmer himself he didn't hear any of that. But people from the neighborhood, what the neighbors heard was during the nights of Saturday upon Sunday, was at the least to say a strange sound, a continuous sound. It was, as they explained, a sound that frightened them. They were not used to it, and a few of the neighbors, actually the ones that journalists talked to, they didn't want to come out of their houses. They were so afraid of the sound, and that was quite unfortunate. But because if they went out, they might have seen something that could have helped us out about the origin of the crop circle. But it was a very unusual sound, and it lasted for quite a while. And it was quite a mechanical sound, as they described it. So, but it remains a mystery what the origin of that sound was, because no one did actually go out to see.
 
 [00:35:03] Linda Moulton Howe (recording):  
 And when they described this mechanical sound that scared them, did anybody demonstrate for you what the sound was like?
 
-[00:35:12] Chris (recording):  
+[00:35:12] Chris Osterlink (recording):  
 Well, they didn't demonstrate me, but they demonstrated to the journalist, and he wrote it down. But I cannot recall at the moment. I should look it up. But it was some kind of murmur, like humming. I cannot describe. Yeah. Too hard for me.
 
 [00:35:31] Linda Moulton Howe (recording):  
 A humming sound is what the reporter says.
 
-[00:35:34] Chris (recording):  
+[00:35:34] Chris Osterlink (recording):  
 Yeah, it's like a humming sound. Yes, the neighbors around the field is still one kilometer from the field actually, so it was a very natural setting. When the crops circle was.
 
 [00:35:46] Linda Moulton Howe (recording):  
 So do I understand that the nearest people were one kilometer from the pattern?
 
-[00:35:52] Chris (recording):  
+[00:35:52] Chris Osterlink (recording):  
 Yeah.
 
 [00:35:52] Linda Moulton Howe (recording):  
 And that means that whatever the sound was, it was very loud.
 
-[00:35:57] Chris (recording):  
+[00:35:57] Chris Osterlink (recording):  
 It was. It must have been quite loud. Yeah.
 
 [00:36:01] Linda Moulton Howe:  

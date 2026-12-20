@@ -844,7 +844,7 @@ Well, hi, Art. I have a question for Nick. Nick, you were in British intelligenc
 Well, the British Ministry of Defence, so not specifically in the intelligence part of it, though I worked with the Defence Intelligence Staff.
 
 [02:09:25] Caller 2 (Gary):  
-And how long did you study UFOs under that?
+And how long did you study UFOs under that time?
 
 [02:09:28] Nick Pope:  
 That was actually from 1991 to 1994. I've had all sorts of other jobs. I mean, like most people in the Ministry of Defence, you get posted every few years. I've won several promotions. My last job was in a security-related area and was nothing to do with UFOs. So I've done a whole range of things.

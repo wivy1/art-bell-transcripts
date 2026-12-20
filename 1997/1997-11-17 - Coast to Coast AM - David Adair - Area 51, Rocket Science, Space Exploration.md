@@ -1880,7 +1880,7 @@ No, I have to say it was not a happy moment. It's interesting. It's an age thing
 Well, it's no wonder Steven Greer brought you to Washington.
 
 [02:02:21] David Adair:  
-Yeah, it's no wonder. Steve said I was a lit in a test and I turned pink. Actually, I turned red. I was actually, I got into the testifying. I actually got angry. I really vented on him. And one one senator asked me, "You don't, you're intimidated by all this power, are you?" And I said, "Power." And I said, "When you die, you're going to meet power, pal, on the other side. This is man's world. This is not power."
+Yeah, it's no wonder. Steve said I was a lit in a test and I turned pink. Actually, I turned red. I was actually, I got into the testifying. I actually got angry. I really vented on him. And one one senator asked me, "You're not intimidated by all this power, are you?" And I said, "Power." And I said, "When you die, you're going to meet power, pal, on the other side. This is man's world. This is not power."
 
 [02:02:49] Art Bell:  
 Well, listen, I wasn't privy to how all of the testimony. I know that you and many others testified in Washington behind closed doors. Right. What was the net effect of that? Do you think?
@@ -2141,7 +2141,7 @@ Oh yes.
 I've interviewed him several times. I heard you say, oh yes. And he introduced, he says, a lot of technology from a crash at Roswell into American private sector industry that accounts for a lot of what we have now, fiber optics and the transistor and all a whole bunch of things.
 
 [02:18:48] Caller 5:  
-I just have to ask you, Art, are you familiar with a woman? She was a channeler, and she has been channeling messages similar to what your guest the other night was talking about, the intuitive communication process. I believe that's definitely going on with mass numbers in our population around the globe, so that when we do more than likely reach that electromagnetic zero that Gregg Braden was talking the other day, so that they can't facilitate this change.
+I just have to ask you, Art, are you familiar with a woman? She was a channeler, and she has been channeling messages similar to what your guest the other night was talking about, the intuitive communication process. I believe that's definitely going on with mass numbers in our population around the globe, so that when we do more than likely reach that electromagnetic zero that Gregg Braden was talking the other day, so that they can facilitate this change.
 
 [02:19:19] Art Bell:  
 Let me ask David about that. David, I had Gregg Braden on, brilliant guy, and he contends, and tomorrow night's guest is going to wind right into what he was talking about, that the Earth's magnetic field, and he can document it, is less by a factor of well, if it was a ten, a few thousand years ago, it's 1.5 now, and that we're approaching a zero point, a center point, and that eventually will simply stop. There will not be any gravity whatsoever, and then there will be a pole reversal. Are you familiar with that? Right. And that the Schumann frequency, the actual vibratory frequency of the Earth, has been increasing.
@@ -3419,7 +3419,7 @@ Yeah.
 The material that it looked like it was made of, it was strange. Some parts of it was so rigid that you know I could stand on. There was no give of any kind, like any alloyed steel. There were other parts that were interwoven with the hard parts that had a soft, pliable texture, very similar to like a. I don't know if you know how a dolphin feels, but it felt like a dolphin. It was real slick and smooth like that.
 
 [03:19:19] Art Bell:  
-Never, never felt a dolphin, but I can imagine that.
+I never felt a dolphin, but I can imagine that.
 
 [03:19:21] David Adair:  
 So, but you look at their bodies, you know, it's kind of firm but still soft. And but what was interesting is that the way they were coupled together, it would just you couldn't hardly see a dividing line between it, where you'd have a hard part and a soft part.

@@ -620,7 +620,7 @@ Oh, it is.
 Great. I'd like to tell you a pretty crazy story that happened to me a couple years ago.
 
 [00:42:44] Art Bell:  
-Tough to top the last one, but go ahead.
+Well, you're going to have to top the last one, but go ahead.
 
 [00:42:48] Caller 8 (Maple):  
 Okay, I live in Kingston, Ontario. It's a rather old Canada's first capital city here, so it is a rather old city. And when I was 19, I think one of my very first apartments was part of an old house. And I invited my cousin and her friend over to just kind of hang out for the night, and we decided to play Ouija. Well, or Ouija. Well, we didn't.

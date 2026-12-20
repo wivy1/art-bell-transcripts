@@ -1828,7 +1828,7 @@ All right. We're going to hear from Dean Harrison now, and we're going to follow
 [02:37:31] Dean Harrison (recording):  
 The favorite means of death of animals by the Yowie: decapitation, a quick break of the neck, and bodily dismemberment. All those things don't sit very well with me.
 
-[02:37:42] O'Connor (recording):  
+[02:37:42] Jerry O'Connor (recording):  
 I was told we have kangaroos, wallabies, wombats, everything, but what I heard behind that bush is something I have never heard, and nor could I describe that roar to anybody. It was so menacing, so savage, and it was directed at me. It made the hair on my neck literally stand up. I break out into goose pimples every time I think about it.
 
 [02:38:09] Art Bell:  

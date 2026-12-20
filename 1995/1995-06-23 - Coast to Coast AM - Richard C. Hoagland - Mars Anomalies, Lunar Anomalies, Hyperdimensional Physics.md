@@ -3202,7 +3202,7 @@ Do you ever?
 And I think people have paid the price for this deception, and I think that more will pay the price unless enough of us stand up and say enough.
 
 [02:54:06] Art Bell:  
-All right, Richard, I want to ask you a question. Do you ever have quiet moments where you wonder whether you're right? In other words, could you be more-
+All right, Richard, I want to ask you a question. Do you ever have quiet moments where you wonder whether you're right? In other words, could you be…
 
 [02:54:15] Richard C. Hoagland:  
 No,
@@ -3259,7 +3259,7 @@ And it was broadcast over C-SPAN and CNN, and I've got tapes. Armstrong delivere
 That's right.
 
 [02:56:08] Richard C. Hoagland:  
-This has been a man, not only without a country, but a man without without without a past and future. He has literally disappeared and lives on a 300-acre farm in a little place in Ohio, and rarely goes out in public and rarely talks to anybody and only comes out on some anniversary where he says about ten words and then goes back into seclusion.
+This has been a man, not only without a country, but a man without a past and future. He has literally disappeared and lives on a 300-acre farm in a little place in Ohio, and rarely goes out in public and rarely talks to anybody and only comes out on some anniversary where he says about ten words and then goes back into seclusion.
 
 [02:56:26] Art Bell:  
 Ah, but what words?

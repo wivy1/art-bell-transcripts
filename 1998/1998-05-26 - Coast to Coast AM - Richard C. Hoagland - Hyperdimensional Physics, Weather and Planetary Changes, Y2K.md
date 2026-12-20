@@ -308,7 +308,7 @@ All right, fine. And they're claiming that El Nino is the cause. Well, that pale
 All right, I'm timing you. Begin now.
 
 [00:22:04] Richard C. Hoagland:  
-Okay. When we tripped over the stuff at Cydonia, the thing that struck me was its geometric regularity. When Torun from Defense Mapping came on board this project in '88, he found by measuring the internal geometry of one of the objects, the D&M Pyramid, that five sided big guy down there, that there was a specific geometry. And then we both kind of checked each other's findings, and I calculated or measured was operative all over the complex. This is the geometry that Greenberg doesn't like me for. Okay, that mathematician in University Washington, and that wonder of wonders, the geometry was not only specific, but it was specific in the literature. In other words, we were able to go to papers going back a hundred years to the work of people like Maxwell and Ampere and Kelvin and other physicists and mathematicians, and find this Cydonia geometry, the geometry of the monuments of Mars, replicated in the origins of the science of physics here on Earth.
+Okay. When we tripped over the stuff at Cydonia, the thing that struck me was its geometric regularity. When Torun from Defense Mapping came on board this project in '88, he found by measuring the internal geometry of one of the objects, the D&M Pyramid, that five sided big guy down there, that there was a specific geometry. And then we both kind of checked each other's findings, and I calculated or measured that this geometry was operative all over the complex. This is the geometry that Greenberg doesn't like me for. Okay, that mathematician in University Washington, and that wonder of wonders, the geometry was not only specific, but it was specific in the literature. In other words, we were able to go to papers going back a hundred years to the work of people like Maxwell and Ampere and Kelvin and other physicists and mathematicians, and find this Cydonia geometry, the geometry of the monuments of Mars, replicated in the origins of the science of physics here on Earth.
 
 [00:23:05] Art Bell:  
 Time's up.
@@ -785,7 +785,7 @@ Mercury goes around every 88 days around the sun. Pluto takes 248 years.
 Right.
 
 [00:56:11] Richard C. Hoagland:  
-And there's four billion miles between the two. Right. Well, the model of gravity said that if you extrapolate that to galaxies of billions of stars, the inner stars should go around very fast around the nucleus of the galaxy, the center of the galaxy, and the outer stars are very slowly. So then they put spectroscopes on these galaxies. They measure the rotation, and they find that it's like an LP record. The outer parts of the galaxy are rotating and around in the same time frame, like typically a quarter of a billion years, two hundred fifty million years, as the inner part, which is impossible according to the standard idea of gravity. So this is when people like Virginia Trimble and some others came up with the idea that maybe you needed a dark matter, like a sphere, a little thing, something invisible but massive, englobing a galaxy, almost like a plastic ball, which would be massive and would kind of surround the visible galaxy. And they could then model that the gravity interference of that sphere of dark matter, invisible stuff, could have could modify the rotation such that the outer parts of the galaxy rotate around in almost the same time as the inner part.
+And there's four billion miles between the two. Right. Well, the model of gravity said that if you extrapolate that to galaxies of billions of stars, the inner stars should go around very fast around the nucleus of the galaxy, the center of the galaxy, and the outer stars are very slowly. So then they put spectroscopes on these galaxies. They measure the rotation, and they find that it's like an LP record. The outer parts of the galaxy are rotating and around in the same time frame, like typically a quarter of a billion years, two hundred fifty million years, as the inner part, which is impossible according to the standard idea of gravity. So this is when people like Virginia Trimble and some others came up with the idea that maybe you needed a mass of dark matter, like a sphere, a little thing, something invisible but massive, englobing a galaxy, almost like a plastic ball, which would be massive and would kind of surround the visible galaxy. And they could then model that the gravity interference of that sphere of dark matter, invisible stuff, could have could modify the rotation such that the outer parts of the galaxy rotate around in almost the same time as the inner part.
 
 [00:57:31] Art Bell:  
 All right, draw it together for us, Richard. I'm not exactly certain.
@@ -947,7 +947,7 @@ Well, there is, and that's what we're correlating. What's going to appear in the
 Planet X, right? Yeah, yeah. Richard, I want to understand something here before we move on. This is important. We're saying that these sun cycles account for the activity in earthquakes, volcanism, ocean temperatures, that sort of thing. We're coupling it, right?
 
 [01:13:13] Richard C. Hoagland:  
-Yeah, well, that's what we're trying to do here. There are short term cycles and there are long term cycles. There was a gentleman named Dewey who was a he was an economist. He was picked by Hoover in the basically figure out why the American economy was going to hell in a handbasket, and eventually Dewey went on to found an institute associated with the University of Pittsburgh called the Foundation for the Study of Cycles. And his work, a tremendous body of work, was donated to Enterprise a few years ago by his descendants, who have now moved. I forget they were at the University of. They were in Irvine, associated with the University of Southern California, and I think now they're back east, associated with Princeton.
+Yeah, well, that's what we're trying to do here. There are short term cycles and there are long term cycles. There was a gentleman named Dewey who was a he was an economist. He was picked by Hoover in the 1930s to basically figure out why the American economy was going to hell in a handbasket, and eventually Dewey went on to found an institute associated with the University of Pittsburgh called the Foundation for the Study of Cycles. And his work, a tremendous body of work, was donated to Enterprise a few years ago by his descendants, who have now moved. I forget they were at the University of. They were in Irvine, associated with the University of Southern California, and I think now they're back east, associated with Princeton.
 
 [01:14:04] Art Bell:  
 Well, if you are suggesting there are cycles within cycles, then we do not have enough recorded history to prove it either way.
@@ -1157,7 +1157,7 @@ Which is the hyperdimensional gating mechanism, the way information energy come 
 Okay, I'm willing to concede this, Richard.
 
 [01:29:26] Richard C. Hoagland:  
-So it gets consciousness.
+So it gets back to consciousness.
 
 [01:29:28] Art Bell:  
 The question, my question. Oh, please, my question. It is simply: what do we have if everything that you're saying is so, then what do we have to look forward to in terms of the cycle that we're in right now?
@@ -1343,10 +1343,13 @@ I know.
 I understand what it is you
 
 [01:39:25] Richard C. Hoagland:  
-Control these forces, and the model predicts how we can do it,
+Control these forces, and the model predicts how we can do it.
 
-[01:39:28] Art Bell:  
-And how much time have we got in this segment? Enough for me to ask you that question again, and the question is: at present rates of change, assuming that the curve continues for another say thousand years, yep. At what point in between now thousand years from now, will there be enough change that we will no longer be able to environmentally exist?
+[01:39:28] Richard C. Hoagland:  
+And how much time have we got in this segment?
+
+[01:39:31] Art Bell:  
+Enough for me to ask you that question again, and the question is: at present rates of change, assuming that the curve continues for another say thousand years, yep. At what point in between now thousand years from now, will there be enough change that we will no longer be able to environmentally exist?
 
 [01:39:53] Richard C. Hoagland:  
 Unknown at the moment. I do believe that the change is specific. It's not planetary. In other words, everything is not bad all over. There are regions. What this will force is migrations from those regions where conditions are not conducive to normal existence to regions which are more stable. That's part of the planetary grid.
@@ -1748,7 +1751,7 @@ Hi, Art. This is Tim from Phoenix.
 Hi, Tim.
 
 [02:08:48] Caller 2 (Tim):  
-Yeah, I sent you faxes a couple of times. That I was during the daytime when your show was running. I don't know how that, how it piles up. I'm sure you get millions, but you have no idea. At any rate, sent in some Xeroxes from Carl Sagan's hardback version of his Cosmos series. Yes, does that ring a bell?
+Yeah, I sent you faxes a couple of times, and it was during the daytime when your show wasn't running. I don't know how that, how it piles up. I'm sure you get millions, but you have no idea. At any rate, sent in some Xeroxes from Carl Sagan's hardback version of his Cosmos series. Yes, does that ring a bell?
 
 [02:09:09] Art Bell:  
 Vaguely.

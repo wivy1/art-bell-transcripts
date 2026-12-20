@@ -827,13 +827,7 @@ Yes.
 Maybe maybe it's the thousand-year change that makes them feel that way only, or maybe something really is coming. Which is it?
 
 [01:09:49] Unknown Speaker 7:  
-Well, we don't predict the Armageddon that so many have. Although we feel that the next several years are going to be full of disasters and all of that. Definitely, many natural disasters coming next year. But we also see very positive things like an AIDS cure in 2002, and
-
-[01:10:13] Caller 8 (Andy):  
-A
-
-[01:10:14] Unknown Speaker 7:  
-Cancer cure, especially for breast cancer by 2007, for example, a breast cancer drug breakthrough in 2003. So many positive things as well.
+Well, we don't predict the Armageddon that so many have. Although we feel that the next several years are going to be full of disasters and all of that. Definitely, many natural disasters coming next year. But we also see very positive things like an AIDS cure in 2002, and a cancer cure, especially for breast cancer by 2007, for example, a breast cancer drug breakthrough in 2003. So many positive things as well.
 
 [01:10:25] Art Bell:  
 Wait a minute now, cancer when?

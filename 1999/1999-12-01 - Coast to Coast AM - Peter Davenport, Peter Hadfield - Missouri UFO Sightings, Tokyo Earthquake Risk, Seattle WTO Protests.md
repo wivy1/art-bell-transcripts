@@ -759,17 +759,14 @@ We live anyway in a very strange time where weather patterns appear to be changi
 [01:22:36] Peter Hadfield:  
 They were worried about it because the Japanese were very late in catching up to this Y2K problem. One of the problems is here: we have a different dating system in Japan. The dates run according to the year of the emperor's reign. So actually, we are in year 11, Heisei 11, which is the 11th year of the emperor's current reign. And I was born, for example, in Showa 29, the 29th year of Emperor Hirohito's reign. And a lot of lawmakers, you know, the people that supposedly run this country and are supposed to know these things, said, " Well, we handled the transition from Showa to Heisei when the old emperor died, so it shouldn't be a problem, you know, handling this transition into the year 2000. They really don't have much of an idea. But Japan, late in the day, caught up to it, and earlier this year, late last year, earlier this year, they really started tackling the problem. They believe they've got it under control, but there is no, as I've mentioned before, no sort of tradition of openness as there is in the US. So it's difficult to know. I can tell you that the trains are planning to stop running just before midnight and pull into the nearest station just in case there is a problem.
 
-[01:23:45] Art Bell:  
-The
-
 [01:23:45] Peter Hadfield:  
-Airlines are not flying, and they're taking all kinds of.
+The airlines are not flying, and they're taking all kinds of...
 
 [01:23:49] Art Bell:  
-Excuse me. You said the airlines are not going to fly. Yes,
+Excuse me. You said the airlines are not going to fly?
 
 [01:23:52] Peter Hadfield:  
-Three of Japan's major airlines are not going to be flying on on on that day, just as a precaution, not because they believe that they have problems, but because they just want to be absolutely sure there are not going to be any problems.
+Yeah, three of Japan's major airlines are not going to be flying on that day, just as a precaution, not because they believe that they have problems, but because they just want to be absolutely sure there are not going to be any problems.
 
 [01:24:06] Art Bell:  
 Have you heard the method they're using in in mainland China?
@@ -960,13 +957,10 @@ Riding a bicycle.
 Yeah, that's right. But they don't they don't really directly trigger each other. And yet, Peter, we watch the Ring of Fire. I played that song earlier, and it does seem as though it travels around in a circle. You know, we yeah.
 
 [01:45:43] Peter Hadfield:  
-Let me put put a few minds at rest on this. There is there is a certain linkage now. One of the interesting things, if you look at the Turkish earthquakes, for example, they have noted the way that the earthquakes have been travelling westwards along this particular fault, and you can see, you know, that they are closely linked. And the same thing happens here in Japan, where we have the east coast. One earthquake, which basically shifts a part of the earth crust, earth crust forward, will then put stress on the next fault zone, and then that will break, and then that will put stress on the next one. We're talking a period of years here, perhaps, as one earthquake triggers another. And of course, as I mentioned earlier, the possibility that a major earthquake in Suruga Bay could then trigger earthquakes beneath Tokyo. Now this is a well-established theory. This is not just people whistling in the wind. They've made correlations between this. Now the problem is where you get so far away as Japan and California are, that relationship gets so diluted that it really doesn't work. There is a ring of fire, basically because we have one very large crust called the Pacific Ocean crust, which is taking up most of the Pacific Ocean plate. Sorry, Pacific Ocean area. And yeah, you know, parts of northeast Japan are on this boundary just as California is. But I have to say that because they're so far apart, there isn't the same sort of stress effect as you get when you've got neighbouring fault zones. It's
-
-[01:47:19] Art Bell:  
-A
+Let me put put a few minds at rest on this. There is there is a certain linkage now. One of the interesting things, if you look at the Turkish earthquakes, for example, they have noted the way that the earthquakes have been travelling westwards along this particular fault, and you can see, you know, that they are closely linked. And the same thing happens here in Japan, where we have the east coast. One earthquake, which basically shifts a part of the earth crust, earth crust forward, will then put stress on the next fault zone, and then that will break, and then that will put stress on the next one. We're talking a period of years here, perhaps, as one earthquake triggers another. And of course, as I mentioned earlier, the possibility that a major earthquake in Suruga Bay could then trigger earthquakes beneath Tokyo. Now this is a well-established theory. This is not just people whistling in the wind. They've made correlations between this. Now the problem is where you get so far away as Japan and California are, that relationship gets so diluted that it really doesn't work. There is a ring of fire, basically because we have one very large crust called the Pacific Ocean crust, which is taking up most of the Pacific Ocean plate. Sorry, Pacific Ocean area. And yeah, you know, parts of northeast Japan are on this boundary just as California is. But I have to say that because they're so far apart, there isn't the same sort of stress effect as you get when you've got neighbouring fault zones.
 
 [01:47:20] Peter Hadfield:  
-Good question, but but there is no linkage.
+It's a good question, but there is no linkage.
 
 [01:47:22] Art Bell:  
 I have a very good friend. Let's see if you subscribe to this. I have a good friend in Fortuna, California, and of course everybody has various ways of trying to predict when an earthquake is going to occur. But he begins to get really worried when he doesn't have small earthquakes. The Fortuna area is subject to a lot of small quakes that occur offshore, and if a long period of time goes by without small quakes, he gets worried about a big one. Is there some reason to believe that's a good way to think?

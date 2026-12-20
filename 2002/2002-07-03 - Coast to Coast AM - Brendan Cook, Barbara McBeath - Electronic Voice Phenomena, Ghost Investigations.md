@@ -176,7 +176,7 @@ No, no, no, no, no. What do you mean? How do I? I play them. In other words, my 
 Does that mean you're recording it at KNYE for later?
 
 [00:29:16] Art Bell:  
-No, no, not we're not. We're just playing it live. It comes down from satellite in a flash, and we just air it live, sir. That's all.
+No, no, we're not. We're just playing it live. It comes down from satellite in a flash, and we just air it live, sir. That's all.
 
 [00:29:24] Caller 3 (Joe):  
 Oh, I thought you were archiving it for your own.

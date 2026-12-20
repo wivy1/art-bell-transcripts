@@ -320,11 +320,8 @@ Color?
 [00:22:05] Peter Davenport:  
 I don't remember any color. For some reason, brownish, grayish, nothing, no bright colors on it.
 
-[00:22:11] Art Bell:  
-The
-
 [00:22:12] Peter Davenport:  
-Object came out of the clouds, coming directly at me. It was coursing generally to the southwest.
+The object came out of the clouds, coming directly at me. It was coursing generally to the southwest.
 
 [00:22:17] Art Bell:  
 Sound?

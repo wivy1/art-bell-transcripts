@@ -416,7 +416,7 @@ No, I don't do things off the air.
 He did not want me to do it on the air.
 
 [00:35:25] Art Bell:  
-No, see that's the whole thing. I don't do that kind of thing off the air, and then come on the air and tell the audience the story. I let it all hang out here on the air, whichever way it goes. I always have. That's my way, and that's what I guess somebody out there simply doesn't understand. I don't care what goes on the air as long as it's interesting, as long as it pursues ultimately the truth. I don't care. I don't care, and I just didn't have him on here trying to defend himself to see if there's any possible substance or reason he would like to offer up for what he did, and if the entire goal was to get to me, it was sure a poor attempt. If it was to get to you, it was a poor attempt because we're not about to accept it face value. I certainly am not anything anybody says. Allowing it on the air is one thing; believing it and adding weight to it by saying I believe it is another.
+No, see that's the whole thing. I don't do that kind of thing off the air, and then come on the air and tell the audience the story. I let it all hang out here on the air, whichever way it goes. I always have. That's my way, and that's what I guess somebody out there simply doesn't understand. I don't care what goes on the air as long as it's interesting, as long as it pursues ultimately the truth. I don't care. I don't care, and I'd just soon have him on here trying to defend himself to see if there's any possible substance or reason he would like to offer up for what he did, and if the entire goal was to get to me, it was sure a poor attempt. If it was to get to you, it was a poor attempt because we're not about to accept it face value. I certainly am not anything anybody says. Allowing it on the air is one thing; believing it and adding weight to it by saying I believe it is another.
 
 [00:36:29] Richard C. Hoagland:  
 Well, you know how process-oriented I am, sometimes to the point of pain. And what I find heartening about this whole process is we've been able to lay out for the country, for your audience, the beginning of the story, the middle of the story, and now I don't think this is the end of the story.
@@ -593,7 +593,13 @@ Yeah, okay.
 It shall I? Clever, clever, right?
 
 [00:46:02] David John Oates:  
-Yeah, exactly correct. And it immediately raised a question in my mind because it was clearly another agenda. It wasn't related to what he was saying. Right. Wasn't that always raises warning bells in my mind when I see that type of thing? Don't you? So then we moved on to the next reversal, and here's the forward dialogue here.
+Yeah, exactly correct. And it immediately raised a question in my mind because it was clearly another agenda. It wasn't related to what he was saying. Right. And that always raises warning bells in my mind when I see that type of thing.
+
+[00:46:22] Art Bell:  
+Gotcha.
+
+[00:46:23] David John Oates:  
+So then we moved on to the next reversal, and here's the forward dialogue here.
 
 [00:46:30] Kent (recording):  
 She had said, "Okay, that the courier would bring them by," and so then I didn't have much to do until Federal Express got there.
@@ -1223,7 +1229,7 @@ There you have it, folks. There is the unraveling of Kent. When we come back, we
 Well, how about that? During the break, my phone rang. There was a message on my machine which said, "I think you know who this is," and then gave me a phone number. And yes, I thought I recognized that voice. And indeed, it is that man that we thought we knew as and here is that man we thought we knew as Kent. Kent, are you? I'll call you Kent for lack of a better name. Lack of a better name because I don't have one.
 
 [01:21:55] Kent:  
-Oh, that. Oh, I can't give it to you.
+No, I can't give it to you.
 
 [01:21:56] Art Bell:  
 All right, but obviously Kent was not your real name.

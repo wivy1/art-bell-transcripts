@@ -1308,7 +1308,7 @@ Okay, take a look on the web. It'll tell you all about it. Pat in Arkansas, you'
 Yeah. Hi. I used to lucid dream all the time, and when I was real young, I would even plan what I wanted to dream. But anymore, I sleep very heavily. And do you have any techniques for raising your wave pattern? Because mine goes so deep that when it comes back up, it doesn't get back up to REM.
 
 [02:28:34] Dominick Attisani:  
-Well, what do you do for work? Are you lead a busy life?
+Well, what do you do for work? Do you lead a busy life?
 
 [02:28:41] Caller 6 (Pat):  
 Well, no, actually, I'm retired, so I don't have a busy life.

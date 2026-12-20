@@ -152,7 +152,7 @@ Yeah.
 No, I haven't. Do you have a story on that, Mike?
 
 [00:22:34] Caller 4 (Mike):  
-I believe was on the Drudge Report.
+I believe it was on the Drudge Report.
 
 [00:22:36] Art Bell:  
 Drudge, okay, I'll check Drudge. That's amazing.

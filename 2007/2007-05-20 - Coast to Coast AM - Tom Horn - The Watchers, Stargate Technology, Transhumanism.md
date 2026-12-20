@@ -392,10 +392,10 @@ Okay. Thank you for turning off your radio. And what is your first name, and whe
 My name is John, and I'm in Victorville.
 
 [00:28:28] Art Bell:  
-Victorville. Gee, near, not all that far from Barstow. Okay.
+Victorville. Gee, not all that far from Barstow. Okay?
 
 [00:28:33] Caller 7 (John):  
-Yeah, yeah, I was. I'm wondering if you heard about the planes out up in towards Helendale, up in the desert area up there. I've worked up there a lot, and I've seen the graveyard shift, and I've seen planes that come up, and then all of a sudden they disappear, and then the next thing you know, they're flying out again. And I
+Yes. Yeah, I was wondering if you heard about the planes out up in towards Helendale, up in the desert area up there. I've worked up there a lot, and I've seen the graveyard shift, and I've seen planes that come up, and then all of a sudden they disappear, and then the next thing you know, they're flying out again. And I
 
 [00:29:02] Art Bell:  
 Well, the answer is yes. I mean, this whole area, this whole desert area, sir, is infested with all kinds of secret stuff. So, you know, if you sit out here, if you're as you are probably a driver through the night sky in this area, you're going to see a lot of weird things, a lot of unidentifiable things. Some of them probably are secret military craft being tested. Just over the hill from me is the infamous Area 51. So we see a lot of things in the sky out here that are unusual. Every now and then you're treated, or maybe that's the wrong word. Every now and then you get to see something close up and really personal, and that's the kind of thing you don't forget for the rest of your life. Wildcard line, you're on the air. Hi.

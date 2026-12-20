@@ -1894,7 +1894,7 @@ Right? It's the chase that's interesting,
 Right?
 
 [02:32:23] Harold Levison:  
-Not I mean the answers are interesting, but it's actually the process and the challenge of figuring these things out, which is what I love and why I do this.
+I mean, the answers are interesting, but it's actually the process and the challenge of figuring these things out, which is what I love and why I do this.
 
 [02:32:31] Art Bell:  
 So astronomy, in other words, is a lot like women.

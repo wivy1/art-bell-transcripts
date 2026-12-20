@@ -629,14 +629,11 @@ Our species. But you don't you don't you don't believe in a in in in a higher po
 [01:06:22] Matthew Alper:  
 Well, what I'm suggesting is that we really have no verifiable evidence to believe in anything other than the fact that our brains are compelling us, and there is now hard evidence, which I will discuss as the show goes on, that there are parts of our brain, parts of our physiology, that do compel us to feel these sensations that we can we call we refer to as spiritual this sense of bliss of peace of tranquility often combined with complemented by another sensation we define as sort of a dissolution of our ego boundaries a sense of losing ourselves to a cosmic self
 
-[01:07:02] Art Bell:  
-A
-
 [01:07:02] Matthew Alper:  
-Sense of what we call cosmic or God consciousness yes
+A sense of what we call cosmic or God consciousness.
 
 [01:07:05] Art Bell:  
-Sir
+Yes, sir.
 
 [01:07:06] Matthew Alper:  
 And so it's a combination of these belief systems which actually they find is located in one part of the brain and the sensations that are located in another part of the brain.
@@ -645,19 +642,13 @@ And so it's a combination of these belief systems which actually they find is lo
 How much actual scientific hard evidence is there?
 
 [01:07:22] Matthew Alper:  
-Well, it's growing. As a matter of fact, I keep re-editing this book. In
+Well, it's growing. As a matter of fact, I keep re-editing this book.
 
 [01:07:27] Art Bell:  
-Other words, can they wire
-
-[01:07:28] Matthew Alper:  
-A
-
-[01:07:28] Art Bell:  
-Person wire a person's brain, and then the person would go and begin to pray or contemplate something very spiritual. Well,
+In other words, can they wire a person, wire a person's brain, and then the person would go and begin to pray or contemplate something very spiritual?
 
 [01:07:38] Matthew Alper:  
-It's not like they've ever done a spiritual function transplant. They've never taken like the spiritual function, that site in the brain, out of like a priest and stuck it in an atheist.
+Well, it's not like they've ever done a spiritual function transplant. They've never taken like the spiritual function, that site in the brain, out of like a priest and stuck it in an atheist.
 
 [01:07:47] Art Bell:  
 No, I didn't mean anything. Although that's an idea. It is an idea. What I meant was, what I meant was, can they wire the brain so that they can actually identify the specific part of the brain that begins to get active as you consider spiritual things? Okay, what
@@ -1329,19 +1320,13 @@ People like after all, people like me. Even people like me, you've done me damag
 Well,
 
 [01:53:59] Art Bell:  
-Or no, let me rephrase that. You challenged me intellectually
-
-[01:54:03] Matthew Alper:  
-To
-
-[01:54:04] Art Bell:  
-The point where I've been compelled to bring you back on the air. So, again and again.
+Or no, let me rephrase that. You've challenged me intellectually to the point where I've been compelled to bring you back on the air. So, again and again.
 
 [01:54:08] Matthew Alper:  
-Well, anything that gets me back
+Well, anything that gets me back on works for me.
 
-[01:54:09] Art Bell:  
-On works for me. But there are others, and surely you're going to have a dramatic effect on many of them. So, as you as you said, you must have had a bit of a struggle with yourself. All other issues aside, about the impact of your book.
+[01:54:11] Art Bell:  
+But there are others, and surely you're going to have a dramatic effect on many of them. So, as you as you said, you must have had a bit of a struggle with yourself. All other issues aside, about the impact of your book.
 
 [01:54:26] Matthew Alper:  
 Well, I believe that what could be done is that we could we can maximize on this impulses more productive aspects, like a sense of brotherhood, a sense of actually even just the euphoria. The the the the why why

@@ -395,19 +395,19 @@ And this exactly, and this thing was hovering more than it was. It was like hove
 [00:33:53] Art Bell:  
 All right, I appreciate the call. There you go. That's the kind of thing that I got thousands of emails about now. Coincidence? I think not. Our intent produced something, and I would look for it tonight as well. You might want to take a very careful look at your skies tonight, with the amount of intent flashing out there. I'm going to try it one more time here at the top of the hour. All we're trying to do is send a blast outward, asking whoever it is to go ahead and show themselves. Nothing more than dramatic. Nothing more dramatic than that. Just a showing, and if it's like last night, then I have got to begin to declare this a success. This is amazing. What intent and what mass minds can do together is absolutely amazing. I'm still very hesitant to explore other areas, but damn it, every time I've tried it, every time I've tried this with all of you, it has worked. Simple as that. Wildcard line, you're on the air. Good morning.
 
-[00:35:01] Caller 9 (Casey):  
-Hello, Art. Good to talk to you again. This is Casey from Cleveland.
+[00:35:01] Caller 9 (Stacy):  
+Hello, Art. Good to talk to you again. This is Stacy from Cleveland.
 
 [00:35:05] Art Bell:  
-Yes, Casey.
+Yes, Stacy.
 
-[00:35:05] Caller 9 (Casey):  
+[00:35:05] Caller 9 (Stacy):  
 I just wanted that. I just wanted to ask you, what are we going to do about climate change? And why don't we get some action going? I don't understand why there's not more people calling in with some concrete steps or something to make something happen.
 
 [00:35:17] Art Bell:  
-Well, here you are, Casey. What ideas do you have?
+Well, here you are, Stacy. What ideas do you have?
 
-[00:35:20] Caller 9 (Casey):  
+[00:35:20] Caller 9 (Stacy):  
 Well, you know, it seems to me every time that we have some sort of storm come through, it knocks down the power lines, and you know, then they have to go back through and restore everybody's power one by one or area by area. You know, it looks like the people in Congress would realize that we've got to get together and we got to do some sort of effort to move the devices that are out there, you know, hunting pack here and there, and get them move forward with some sort of way to put distributed power in people's homes, where that they're generating their the basic power needs right there at their own home, so that when the storms come through, that we don't have to worry about the power lines failing. If they do fail, then people will still have power for heat and for you know the basic needs.
 
 [00:36:11] Art Bell:  

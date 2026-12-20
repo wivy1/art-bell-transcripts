@@ -1121,31 +1121,31 @@ Absolutely, and I just think that that's the way it's going. And several of thes
 [01:08:13] Art Bell:  
 Well, I appreciate the call, sir. And it does have to be kept in mind that Rome managed to rule the world - or what the world was at that time - for an awfully long time. England really managed to, well, the sun never set for quite a number of years, eh? And the U.S. has really not been at it that long. So it is possible that if we make the wrong choices, and at the moment I can't say we're making the right ones, we're not going to be the world leaders that we have become accustomed to being. And that's kind of sad when you think about it. But we have not been ruling the world for that long, we really haven't. If you look at other, ah, civilizations that have ah come and then gone or just sort of faded away, they were at it a great deal longer than we've been at it so far. So, I don't know. A first-time caller line, you're on the air.
 
-[01:09:21] Caller 22 (Jeff):  
-Hi, this is Jeff calling you from Pittsburgh. I have a prediction. If no one else has made it,
+[01:09:21] Caller 22 (Joe):  
+Hi, this is Joe calling you from Pittsburgh. I have a prediction. If no one else has made it,
 
 [01:09:26] Art Bell:  
 Ah, well, even if they have, you can still go ahead and make it.
 
-[01:09:30] Caller 22 (Jeff):  
+[01:09:30] Caller 22 (Joe):  
 Okay, I think that sometime in mid-2008, that the United States economy is going to hit a major wall that is going to affect everywhere. And
 
 [01:09:43] Art Bell:  
 How much of a wall? In other words, describe to me what you think will happen.
 
-[01:09:47] Caller 22 (Jeff):  
+[01:09:47] Caller 22 (Joe):  
 I think it has to do with our reliance on oil and the fact that the United States could not handle an oil crisis right now, and that would be the weakest thing that, other than the United States currency, to really bring our country and the world to its knees.
 
 [01:10:07] Art Bell:  
 All right. I guess I want a little more. If what you're suggesting occurs, and it could, how far to our knees does it bring us? I mean, is there massive unemployment? Are we into another depression? What do you see?
 
-[01:10:25] Caller 22 (Jeff):  
+[01:10:25] Caller 22 (Joe):  
 To put it this way, my grandmother lived through the Great Depression, and she always said, "You know what? I am glad that I am at the end of my life, and that regardless of what's going to happen, that it is not going to really affect me." However, she's like, "I really do see my family having tough times coming up," and you know, she was the middle of what would have been twelve, ended up being ten because, you know, look at our healthcare. I think this is also just another sign of the times. Is you know, beyond the dollar, just our healthcare, the way the healthcare is, and diseases in the first rate, you know, nation of the world are just you know killing millions and millions of people that shouldn't be happening. So it's almost as if it's you know meant to happen for some reason, you know the powers that be, but and I also I with the rules that you had I don't know I don't want to say until I have your permission who I think will become president because of it.
 
 [01:11:29] Art Bell:  
 Well, you can say if you want, but I can't record it as an official prediction.
 
-[01:11:34] Caller 22 (Jeff):  
+[01:11:34] Caller 22 (Joe):  
 Okay, okay, and I don't want to have it recorded as an official prediction. You know, being a political moderate, I really do think that this is something that Hillary Clinton can point to and say, hey, you know, this is what I've been running for, you know, and this is finally what's happened. And I really do think that a cause of a recession is if she gets the nomination, what will give her the presidency.
 
 [01:12:02] Art Bell:  
@@ -1500,7 +1500,7 @@ Okay.
 Good. Yep. Okay. Your name, first name only, and where you are.
 
 [01:30:08] Caller 30 (Mike):  
-Matt Mike, Manhattan, Kansas.
+Mike, Manhattan, Kansas.
 
 [01:30:11] Art Bell:  
 Okay, Mike. You're on the air.

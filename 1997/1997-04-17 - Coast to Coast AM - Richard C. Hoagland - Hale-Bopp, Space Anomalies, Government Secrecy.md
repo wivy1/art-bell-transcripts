@@ -589,7 +589,7 @@ It's a possible hypothesis. I'm not saying that's what happened. I'm saying that
 [01:15:13] Art Bell:  
 And and you believe on purpose, Richard. Hold tight. We're at the top of the hour. Rest. We will be back. My guest is Richard C. Hoagland. This is CBC.
 
-[01:15:30] Unknown Speaker 2:  
+[01:15:30] Joe:  
 Hi, this is Joe Garri.
 
 [01:15:31] Ross Mitchell (recording):  
@@ -799,7 +799,7 @@ That's right. But although extensive analyses by myself, Dr. Mark Carlotto, and 
 [01:31:10] Art Bell:  
 Right.
 
-[01:31:10] Unknown Speaker 3:  
+[01:31:10] Unknown Speaker 2:  
 Okay.
 
 [01:31:11] Richard C. Hoagland:  
@@ -937,7 +937,7 @@ I agree.
 [01:38:26] Richard C. Hoagland:  
 It's an order of magnitude or more beyond what we had with STS-48. And let me start with what we can absolutely say in terms of the video.
 
-[01:38:35] Unknown Speaker 4:  
+[01:38:35] Unknown Speaker 3:  
 All right.
 
 [01:38:36] Richard C. Hoagland:  
@@ -967,7 +967,7 @@ Of course, yes.
 [01:41:04] Richard C. Hoagland:  
 Three times farther away, I'm one ninth as bright. Five times, one twenty-fifth is bright, and so on. When these objects move away, they maintain constant brightness, even though it's demonstrable, because they're moving with the ground speed of the clouds below the shuttle, that they're getting five miles further away each second. So we're seeing several laws of physics just casually, rather frivolously violated by what these things are doing. And the most interesting and the most hilarious, and that's why I'm really smiling about this, is when the camera operator on the ground, through the Teeter satellite remote control, sends up the signals to frantically zoom in on one set of objects, kind of cavorting at the edge of the atmosphere above the airglow. You can see before he starts the zoom that this object is blinking at a certain rate. You can time it: blink, blink, blink, blink. zooms in, the blink rate suddenly goes blink, blink, blink, blink, blink, blink, blink, blink.
 
-[01:42:07] Unknown Speaker 5:  
+[01:42:07] Unknown Speaker 4:  
 Right.
 
 [01:42:08] Richard C. Hoagland:  
@@ -1216,7 +1216,7 @@ Richard. Let's try this approach. If you're new to Richard C. Hoagland and all t
 [01:57:45] Richard C. Hoagland:  
 If you want to go historically and chronologically, I would order the temperature. I started in nineteen. When did I start? Nineteen eighty-three, which has now gone through four editions. We recently revised it just at the end of last year, January, and it's now in its fourth edition.
 
-[01:58:03] Unknown Speaker 6:  
+[01:58:03] Unknown Speaker 5:  
 Okay.
 
 [01:58:04] Richard C. Hoagland:  
@@ -1333,7 +1333,7 @@ Well, I want the audience who's not seen this to get very clearly in mind that w
 [02:07:21] Richard C. Hoagland:  
 Who knows what's going on upstairs? Who knows why the shuttle that went up on a 16-day mission a few days ago suddenly came down? I mean, we discussed at that time that maybe there were other reasons than broken fuel cells, and I still think that it was rather interesting that they came down so quickly, but not as quickly as one would imagine in terms of an emergency. They came down within four days when the solar flare that was predicted was going to hit.
 
-[02:07:53] Unknown Speaker 7:  
+[02:07:53] Unknown Speaker 6:  
 Okay.
 
 [02:07:54] Art Bell:  
@@ -1387,7 +1387,7 @@ Because it's the key to our past.
 [02:13:22] Art Bell:  
 All right, hold it right there. To get Richard's materials or to get my book, The Quickening, Richard has a whole bunch of materials. Monuments of Mars would be a good place to start. In my book, The Quickening. You can call now. 1-800-864-7991. That's 1-800-864-7991. Hale-Bopp, just ahead.
 
-[02:13:53] Unknown Speaker 6:  
+[02:13:53] Unknown Speaker 5:  
 Parents.
 
 [02:14:15] Ross Mitchell (recording):  
@@ -1408,7 +1408,7 @@ Then via the calculable properties of a discipline called celestial mechanics, w
 [02:17:35] Art Bell:  
 What does that mean for us?
 
-[02:17:37] Unknown Speaker 8:  
+[02:17:37] Unknown Speaker 7:  
 Well,
 
 [02:17:37] Art Bell:  
@@ -1534,7 +1534,7 @@ Where on the one side of the line things were going along, and then suddenly the
 [02:25:58] Art Bell:  
 All right, Richard. If Van Flandern is correct, and there was a planet that blew up, blew to smithereens, blown up, blown up. All
 
-[02:26:07] Unknown Speaker 9:  
+[02:26:07] Unknown Speaker 8:  
 Right, blown
 
 [02:26:07] Richard C. Hoagland:  
@@ -1663,7 +1663,7 @@ If that's true, what else might also be a blind alley?
 [02:34:40] Art Bell:  
 All right. We will consider that. Stay right where you are. To get my book, The Quickening, or Richard's materials, including the Monuments of Mars, call 1-800-864-7991. I'm Art Bell, and this is CBC.
 
-[02:34:59] Unknown Speaker 10:  
+[02:34:59] Unknown Speaker 9:  
 Five
 
 [02:35:11] Art Bell:  
@@ -1708,7 +1708,7 @@ Well, yes.
 [02:38:09] Richard C. Hoagland:  
 This reminds me of that old joke about from my grandmother during the Depression when there wasn't a lot of food, and they were having guests over, and one of the young guys, one of the young kids, was trying to help with setting up the table, and my grandmother said to him, "Now look, there really isn't enough. I want our guests to have seconds. So if I pass you the potatoes, and I say, 'Will you have some more?' Then you can have some more. If I pass them and I say, 'Won't you have some more?' That means there's not enough to go around. You're supposed to, you know, pass them."
 
-[02:38:43] Unknown Speaker 11:  
+[02:38:43] Unknown Speaker 10:  
 Decline,
 
 [02:38:43] Richard C. Hoagland:  
@@ -1858,7 +1858,7 @@ Well, actually, I have new data. There's another data point.
 [02:51:06] Art Bell:  
 All right, another data point we shall get to shortly. If you would like Richard C. Hoagland's material, and a good starting point, I think would be The Monuments of Mars, or you would like a signed first edition? That is an autographed copy, first edition of my book, which is now only going to be available for a few more days. That's how fast it's, and the whole first printing is going to be gone. Either way, for Richard's materials or my new book, The Quickening, you can call 24 hours a day 1-800-864-7991. That's 1-800-864-7991. From the High Desert, this is CBC.
 
-[02:52:05] Unknown Speaker 12 (recording):  
+[02:52:05] Unknown Speaker 11 (recording):  
 The talk station, AM 1500 KSTP.
 
 [02:52:46] Ross Mitchell (recording):  
@@ -2122,7 +2122,7 @@ Yes.
 [03:08:08] Caller 5:  
 Okay. There's a super mall here that has the Old Navy store here.
 
-[03:08:18] Unknown Speaker 13:  
+[03:08:18] Unknown Speaker 12:  
 Okay. Okay.
 
 [03:08:21] Caller 5:  
@@ -2146,7 +2146,7 @@ Exactly.
 [03:09:37] Caller 5:  
 You know what I'm talking about? Yeah. You know, and so it was just weird because I went in. She never looked up at me once, not even once. No eye contact. But I, I just decided to leave. But I, I said, well, can you tell me where the nearest bathroom is? Because I'm four months along, pregnant, you know, first I had to go to the bathroom at the wrong time. But she goes, yes. She goes, the closest one is right outside the doorway, down the hall, and to the right. So before, which is stupid, what I did is I did exactly what she said. But I went down this hallway in the mall, thinking you know it's just a hallway in the mall, never looking up to see what the hallway sign said above where I was going, right? I went down this hallway. I swear to you, this is a hundred percent true story. I have no reason to lie. I went down this hallway, which had cameras, you know, like cameras when you see in the malls, in the hallways. But then I took a left because then it did say down there that there was a bathroom, and I saw two huge rooms with cast iron like steel doors, and they said that there was there showers, shower rooms which I don't know why they have in the mall, but I'm just trying to everything I saw down there. Then I saw someone opening a door. I was a man dressed like she was, but it was a man. I mean he had this head set on too.
 
-[03:10:52] Unknown Speaker 13:  
+[03:10:52] Unknown Speaker 12:  
 Mm-hmm.
 
 [03:10:53] Caller 5:  

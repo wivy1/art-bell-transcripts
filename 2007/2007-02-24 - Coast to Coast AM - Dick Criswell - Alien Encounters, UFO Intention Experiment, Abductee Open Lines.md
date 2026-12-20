@@ -1370,7 +1370,7 @@ Well, yeah, that-that's okay. And bear in mind, my question to you was, you know
 How authentic do I feel? What is you? Well, your story?
 
 [01:40:48] Caller 20:  
-No, no, no. These,
+No, no, no.
 
 [01:40:52] Art Bell:  
 These people who call and report these things?

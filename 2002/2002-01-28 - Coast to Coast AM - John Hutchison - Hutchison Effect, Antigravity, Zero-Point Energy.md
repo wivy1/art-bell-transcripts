@@ -457,13 +457,7 @@ Oh, they're highly humorous, and they wondered because there are all these UFO b
 Huh. So, and made their own comments in the newspaper.
 
 [00:24:19] Art Bell:  
-So
-
-[00:24:19] John Hutchison:  
-It
-
-[00:24:19] Art Bell:  
-Was you, and they no doubt used that. Yeah, I see.
+So it was you, and they no doubt used that. Yeah, I see.
 
 [00:24:22] John Hutchison:  
 Okay, that was kind of an interesting adventure.

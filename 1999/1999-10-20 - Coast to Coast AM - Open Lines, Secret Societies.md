@@ -244,22 +244,16 @@ Okay, I am a master mason, and being a master mason that allows me to join, say,
 Feathers.
 
 [00:31:57] Caller 2:  
-They also have the burnhoffs.
+They also have the burn hospital.
 
 [00:31:59] Art Bell:  
 What do the feathers mean?
 
 [00:32:02] Caller 2:  
-The
-
-[00:32:03] Art Bell:  
-Feathers.
-
-[00:32:04] Caller 2:  
-Yeah,
+The feathers?
 
 [00:32:04] Art Bell:  
-Feathers.
+Yeah, feathers.
 
 [00:32:05] Caller 2:  
 What feathers?
