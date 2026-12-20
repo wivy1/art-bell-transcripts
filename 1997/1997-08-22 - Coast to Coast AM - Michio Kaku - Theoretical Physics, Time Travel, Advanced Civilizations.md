@@ -101,7 +101,7 @@ That's right, I did.
 Did you enjoy it?
 
 [00:22:15] Michio Kaku:  
-Well, I thought it was a little bit on the slow side. However, I think for a kid that is first being getting interested in science and how science progresses and how it performed and all the blind alleys and the jealousies and the triumphs of science, I think it's good for a kid. As Hollywood entertainment, I thought it was not quite as good as Men in Black, which I also saw.
+Well, I thought it was a little bit on the slow side. However, I think for a kid that is first being getting interested in science and how science progresses and how it performs and all the blind alleys and the jealousies and the triumphs of science, I think it's good for a kid. As Hollywood entertainment, I thought it was not quite as good as Men in Black, which I also saw.
 
 [00:22:36] Art Bell:  
 Really?
@@ -440,7 +440,7 @@ And it kind of, you know, whizzes around the atom and exists in parallel states 
 But they really cannot you cannot exist in both at the same time. That's
 
 [00:58:35] Michio Kaku:  
-Right. That's the catch. The catch is to go between parallel universes requires a wormhole, and like thing of soap bubbles, bubbling soap bubbles. In each bubble is a is an expanding universe.
+Right. That's the catch. The catch is to go between parallel universes requires a wormhole, and like, think of soap bubbles, bubbling soap bubbles. In each bubble is a is an expanding universe.
 
 [00:58:46] Art Bell:  
 So you're saying, if I understand this correctly, it would be possible to travel between them, but not exist in both at the same time.
@@ -488,7 +488,7 @@ That's right. You see, Einstein said that time is like a river. Newton thought t
 Yes.
 
 [01:03:00] Michio Kaku:  
-And that his fathers and mothers says, "Well, we never had any children. Who are you?" You know, and you say, "Well, wait a minute. How can my father and mother say I was never born? Obviously, I exist." Well, that is possible in some sense if you could drill a wormhole to one of these other bubbles out there. And in fact, the physicists at MIT, several friends of mine at MIT, had done these calculations. In fact, and of course, are very careful to say that it's not for us to drill a hole between our bubble and another bubble would require energies of a Type II or Type III civilization. So, so don't believe it if some a high school kid in the basement claims that they can open up a wormhole in their garage. It's not going to happen. Okay. However, for a Type II or Type III civilization. This could be child's play, and in fact, I do believe they exist in outer space, and we've looked for them. Okay, and they may have the ability to alter the fabric of time.
+And that his father and mother says, "Well, we never had any children. Who are you?" You know, and you say, "Well, wait a minute. How can my father and mother say I was never born? Obviously, I exist." Well, that is possible in some sense if you could drill a wormhole to one of these other bubbles out there. And in fact, the physicists at MIT, several friends of mine at MIT, had done these calculations. In fact, and of course, are very careful to say that it's not for us to drill a hole between our bubble and another bubble would require energies of a Type II or Type III civilization. So, so don't believe it if some a high school kid in the basement claims that they can open up a wormhole in their garage. It's not going to happen. Okay. However, for a Type II or Type III civilization. This could be child's play, and in fact, I do believe they exist in outer space, and we've looked for them. Okay, and they may have the ability to alter the fabric of time.
 
 [01:04:13] Ross Mitchell:  
 Now, from the kingdom of Nye, more coast to coast AM with Art Bell. Here again is Art.
@@ -515,7 +515,7 @@ Well, apparently, what they found was a vein of exotic matter or negative matter
 Two weeks.
 
 [01:06:31] Michio Kaku:  
-Yeah, September fifteenth is the pub date for my book, Visions: How Science Will Illuminate the Twenty-First Century. I talk about science of the twenty-second century and twenty-third century also, when we will become a Type One civilization. Okay, and a Type One civilization will have energies, you know, maybe a million times more than what we have on Earth, and they will be able to dream. You know, within about 200 years, we'll be able to dream about this kind of technology. We may not have it, but within about 200 years, when we approach Type One status on the Earth now, not far out of space, but on the Earth, as we approach Type One status, we'll be able to change our own DNA. We'll be able to, you know, create cyborg-type life forms and merge with computers if we feel like, and we'll be able to harness energy on the scale of opening up perhaps holes in space. Okay, but not in the 21st century. We're still primitive, too primitive. We're Type Zero at the present time.
+Yeah, September fifteenth is the pub date for my book, Visions: How Science Will Revolutionize the 21st Century. I talk about science of the twenty-second century and twenty-third century also, when we will become a Type One civilization. Okay, and a Type One civilization will have energies, you know, maybe a million times more than what we have on Earth, and they will be able to dream. You know, within about 200 years, we'll be able to dream about this kind of technology. We may not have it, but within about 200 years, when we approach Type One status on the Earth now, not far out of space, but on the Earth, as we approach Type One status, we'll be able to change our own DNA. We'll be able to, you know, create cyborg-type life forms and merge with computers if we feel like, and we'll be able to harness energy on the scale of opening up perhaps holes in space. Okay, but not in the 21st century. We're still primitive, too primitive. We're Type Zero at the present time.
 
 [01:07:26] Art Bell:  
 Yes, but I'm still remembering the odds against becoming a Type One. Now, as you look around the planet right now, with a lot of things that are going on that are rather strange: depletion of ozone, the beginning of changes in genetic structure of simple-celled organisms in the Antarctic, possible global warming, big argument, right? And weather changes and all the rest of it. How are we doing at the present moment in our movement toward one day becoming a Type One?
@@ -661,13 +661,13 @@ That what they would do is send small robot probes. They would use nanotechnolog
 Wouldn't that be the biological equivalent of a virus, like a computer virus, self-replicating?
 
 [01:26:03] Michio Kaku:  
-In some sense, yeah, but they're benign. They're just listening devices that you throw thousands of them around just to listen in on what's happening, and they're self-replicating. They're what I call von Neumann probes. They are artificially intelligent. They can create copies of themselves using moon material and living off the land. And they would then colonize vast solar systems without touching and interfering with life on these systems. So it's sort of like if you have a bunch of ant colonies around there, just setting up sensors with video cameras and monitoring them, because there's so many of them, so many places that have no ant colonies at all, and just benignly observing what's out there in the forest. Okay, that's the correct way that a Type II or a Type III civilization would make contact with our solar system. And there's a lot of debate within physicists as to whether or not we've been probed. We would be probed not by flying saucers, but we would be probed by these palm-sized nanotechnological devices planted on the moon, because escape velocity is so low on the moon, and they can observe quite a bit from our moon. And until we establish a colony on the moon, we'll never interact with these probes. Just like in the movie 2001, right when they met the monolith.
+In some sense, yeah, but they're benign. They're just listening devices that you throw thousands of them around just to listen in on what's happening, and they're self-replicating. They're what I call von Neumann probes. They are artificially intelligent. They can create copies of themselves using moon material and living off the land. And they would then colonize vast solar systems without touching and interfering with life on these systems. So it's sort of like if you have a bunch of ant colonies around there, just setting up sensors with video cameras and monitoring them, because there's so many of them, so many places that have no ant colonies at all, and just benignly observing what's out there in the forest. Okay, that's the correct way that a Type II or a Type III civilization would make contact with our solar system. And there's a lot of debate within physicists as to whether or not we've been probed. We would be probed not by flying saucers, but we would be probed by these palm-sized nanotechnological devices planted on the moon, because escape velocity is so low on the moon, and they could observe quite a bit from our moon. And until we establish a colony on the moon, we'll never interact with these probes. Just like in the movie 2001, right when they met the monolith.
 
 [01:27:17] Art Bell:  
 Sure.
 
 [01:27:17] Michio Kaku:  
-That monolith is the probe. You know, in the movie, by the way, 2001, a Princeton physicist was supposed to introduce the movie, and he was supposed to explain this: that you don't need Captain Kirk to explore outer space; you need these self-replicating probes by the size of a rock or so, and they would replicate. However, Kubrick at the last minute cut the beginning of his own movie.
+That monolith is the probe. You know, in the movie, by the way, 2001, a Princeton physicist was supposed to introduce the movie, and he was supposed to explain this: that you don't need Captain Kirk to explore outer space; you need these self-replicating probes about the size of a rock or so, and they would replicate. However, Kubrick at the last minute cut the beginning of his own movie.
 
 [01:27:41] Art Bell:  
 Really.
@@ -942,7 +942,7 @@ Well, she said her answer surprised me because she's a scientist like myself, an
 Okay, that's you know that's an absolutely fair comment. But on the other hand, look at where they have gone and what we have thus far discovered. We have found rocks. Now, why is the area where they presently have gone, which by the way is nineteen point five degrees, why is that more interesting than something that would potentially be shown to be from some previous civilization, which would change, of course, everything?
 
 [01:54:42] Michio Kaku:  
-Well, the Mars landers have landed in Utopia Plain, Planitia Plain, and Mars Valley, mainly because they're flat and there's no gigantic craters and valleys and stuff like that to interfere with. They're also in the middle of flood plains where you can actually pick up perhaps debris from water. So that's one reason why they focused on the rock formation. But let me say that if that face on Mars looked like a lobster or an octopus, I would really be quite startled. But it looks too much like a human. And like I said before, the human face is largely an accident because all you have to have is stereo eyes to create intelligence with an opposable thumb. Right.
+Well, the Mars landers have landed in Utopia Plain, Planitia Plain, and Mars Valley, mainly because they're flat and there's no gigantic craters and valleys and stuff like that to interfere with. They're also in the middle of flood plains where you can actually pick up perhaps debris from water. So that's one reason why they focused on these rock formations. But let me say that if that face on Mars looked like a lobster or an octopus, I would really be quite startled. But it looks too much like a human. And like I said before, the human face is largely an accident because all you have to have is stereo eyes to create intelligence with an opposable thumb. Right.
 
 [01:55:26] Art Bell:  
 Yes.
@@ -1527,7 +1527,7 @@ Everyone I've ever talked to thinks that warp drive is impossible, but the trans
 I've heard IBM is working on such as
 
 [02:48:45] Michio Kaku:  
-Well, it's actually the reverse. Warp drive. There's a theory of warp drive, believe it or not. Where does the word warp come from? It comes from Einstein's theory of general relativity. We have a theory of warp drives. We do not have a theory of transporters. Okay, the idea of dissolving the body into atoms and then radiating these atoms to another place and then reassembling the atoms, atom for atom, is beyond anything that we physicists can conceive of. Okay, now that doesn't mean that the Q can't do it with energy beyond comprehension. It just means that within the next several centuries, within the realm of a Type II civilization, I don't see it happening anytime soon.
+Well, it's actually the reverse. Warp drive. There's a theory of warp drive, believe it or not. Where does the word warp come from? It comes from Einstein's theory of general relativity. We have a theory of warp drives. We do not have a theory of transporters. Okay, the idea of dissolving the body into atoms and then radioing these atoms to another place and then reassembling the atoms, atom for atom, is beyond anything that we physicists can conceive of. Okay, now that doesn't mean that the Q can't do it with energy beyond comprehension. It just means that within the next several centuries, within the realm of a Type II civilization, I don't see it happening anytime soon.
 
 [02:49:29] Art Bell:  
 Well, there are great rumors that IBM is doing some sort of work in that arena.
