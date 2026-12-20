@@ -1867,7 +1867,7 @@ Were you alone in the room?
 At the time, I was alone in the room. My two daughters were in their bedroom.
 
 [02:24:45] Uri Geller:  
-Words did you utter when that happened? Did you say something out loud?
+What words did you utter when that happened? Did you say something out loud?
 
 [02:24:51] Art Bell:  
 And be sure we can air this on the radio now. Yes.

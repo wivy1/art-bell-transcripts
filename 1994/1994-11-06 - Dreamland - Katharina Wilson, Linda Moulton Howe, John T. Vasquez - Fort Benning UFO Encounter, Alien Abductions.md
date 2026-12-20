@@ -1137,10 +1137,7 @@ And my mother just out of the blue blurted out, "Well, your father was an alien.
 You know,
 
 [01:31:54] Katharina Wilson:  
-Oh,
-
-[01:31:54] Katharina Wilson:  
-I guess 30 seconds went by before either one of us said anything, and it was just like I was thinking, why the hell did you say alien? And alien is not in her vocabulary. I mean, she has never said that word in her life. And I don't know. I have, I have since that time wondered what on earth they could be interested in me for, and that's something you know when you're looking at genetics and the unusual pregnancy my mother had with me, and, you know, I wonder if-
+Oh, I guess 30 seconds went by before either one of us said anything, and it was just like I was thinking, why the hell did you say alien? And alien is not in her vocabulary. I mean, she has never said that word in her life. And I don't know. I have, I have since that time wondered what on earth they could be interested in me for, and that's something you know when you're looking at genetics and the unusual pregnancy my mother had with me, and, you know, I wonder if-
 
 [01:32:26] Art Bell:  
 Unusual, Katharina, in what way?

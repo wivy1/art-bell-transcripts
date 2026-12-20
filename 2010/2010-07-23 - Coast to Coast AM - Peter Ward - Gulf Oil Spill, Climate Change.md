@@ -1074,10 +1074,10 @@ Good grief! What a beautiful evening for back and forth. I have a comment, a que
 All right, caller, we are just out of time. Simply, simply out of time. So, professor, if you have a quick comment on that, running on water.
 
 [02:35:44] Peter Ward:  
-Well, the Stanley Steamer, I'm not quite sure. Isn't what made that steam? Isn't it coal? Was that a coal car? I mean, you're right back to square one on it. I don't understand how Humvees run on water. Water would only work if you really had a hydrogen car.
+Well, the Stanley Steamer, I'm not quite sure. What made it steam? Isn't it coal? Was that a coal car? I mean, you're right back to square one on it. I don't understand how Humvees run on water. Water would only work if you really had a hydrogen car.
 
 [02:35:56] Art Bell:  
-I'm not aware of that either. I mean, we've got to heat the water as you point out, to make the steam.
+I'm not aware of that either. I mean, you've got to heat the water, as you point out, to make the steam.
 
 [02:35:59] Peter Ward:  
 Exactly, and you're back to square one. But hydrogen technology-I mean, hopefully it'll work. I just-I don't know enough about it.

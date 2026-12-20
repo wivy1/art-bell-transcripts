@@ -597,10 +597,7 @@ Really.
 And she was the most, I would have to say, the most real thing that I had ever. I've ever seen, and you know when she materialized there, it absolutely, the energy intensified, and it would. The only thing I could describe is people are familiar, like with one ten, if they stick a finger in the socket where they shouldn't.
 
 [00:57:20] Art Bell:  
-Yes,
-
-[00:57:20] Art Bell:  
-I am.
+Yes, I am.
 
 [00:57:21] Robert D. Miles:  
 But this was like building from like one ten to two twenty to four forty to the point that I, my whole body was vibrating.

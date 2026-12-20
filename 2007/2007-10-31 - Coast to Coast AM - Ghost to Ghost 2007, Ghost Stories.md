@@ -1537,7 +1537,7 @@ Okay. Good. Stay right there. We'll be right back. Do you feel that hand? Ghost 
 Well, all right. As promised, back to the first-time caller line. Catch us up and go right ahead.
 
 [02:16:32] Caller 34:  
-That me?
+Is that me?
 
 [02:16:33] Art Bell:  
 That's you.

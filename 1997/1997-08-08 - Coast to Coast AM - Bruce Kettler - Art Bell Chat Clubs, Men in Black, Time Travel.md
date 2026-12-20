@@ -696,7 +696,7 @@ Yes, and then they got the idea. The
 Men in black.
 
 [00:47:41] Caller 5:  
-Well, we want to recreate the Roman Empire in the modern world on Earth, but we need it to be precisely correct. And then somebody got the thinking. I got the great idea. Why don't we scratch Rome, redo Atlantis? Atlantis had technology, so why don't we just make America like Atlantis then? And that's what they've been doing very hard, and one humorous note and was what Teddy Roosevelt did in 1898. You'll recall Teddy Roosevelt and the Rough Riders going to Cuba in 1898.
+Well, we want to recreate the Roman Empire in the modern world on Earth, but we need it to be precisely correct. And then somebody got to thinking. They got the great idea. Why don't we scratch Rome, redo Atlantis? Atlantis had technology, so why don't we just make America like Atlantis then? And that's what they've been doing very hard, and one humorous note and was what Teddy Roosevelt did in 1898. You'll recall Teddy Roosevelt and the Rough Riders going to Cuba in 1898.
 
 [00:48:18] Art Bell:  
 Yes.
@@ -4052,7 +4052,7 @@ And I don't mean to be pessimistic. I'm just telling you it's happening. I'm not
 And what about this plant pathogen? Wouldn't that burn up in the Earth's atmosphere? He was talking about that the other night.
 
 [03:11:47] Art Bell:  
-Well, no. He has seen. Is like the man who saw the future. In other words, he has remotely what is going to occur, and he said it is going to make it to land or disperse in the atmosphere over Africa. And it will begin in Africa. It's not what I'm saying. It's what Ed Dames has said, and will then spread to the rest of the world. I know.
+Well, no. He has seen. Is like the man who saw the future. In other words, he has remote-viewed what is going to occur, and he said it is going to make it to land or disperse in the atmosphere over Africa. And it will begin in Africa. It's not what I'm saying. It's what Ed Dames has said, and will then spread to the rest of the world. I know.
 
 [03:12:16] Caller 33:  
 Yeah, we had a friend of ours discover some crop circles up in Smithfield, and this was the day after the Fourth of July. And they were on Strange Universe the other night, and you know, to me was, I don't know, I have a hard time believing that that it's not aliens. And I think all you know, I went to Cooper, Bill Cooper's seminar five years ago in '92 in San Diego, and that's when I really, really, really woke up. And I don't want to sound like I'm a goof because five years ago I told people about UFOs and they looked at me as if I was nuts. But now that the government has come out and they've lied about it and they've told the truth. I mean, it's just all these lies are accelerating so fast that the people can't they can't comprehend what's going on.

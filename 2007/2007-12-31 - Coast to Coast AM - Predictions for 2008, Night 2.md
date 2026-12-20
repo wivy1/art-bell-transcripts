@@ -2322,10 +2322,10 @@ And if one ignites the other, or if there's a whole bunch of them going to be ex
 Burn the world up. All right. Well, I'm not going to record that as a prediction since it was dispensed as sort of a thought, not a prediction. It would have been 102, but instead, 102 will go to a wild card line. You're on the air,
 
 [01:59:33] Caller 48 (Chris):  
-Hi. Yes, all right. So this is a fun prediction for you, Chris, Columbus, Ohio, also known as Chautauqua, Turkey. Okay.
+Hi. Yes, all right. So this is a fun prediction for you. Chris from Columbus, Ohio, also known as Chautauqua, Turkey.
 
 [01:59:39] Art Bell:  
-Well, I can use a fun prediction.
+Okay, well, I can use a fun prediction.
 
 [01:59:41] Caller 48 (Chris):  
 Okay. Mad Man Marcum will appear on Coast to Coast again sometime this year, and he will also have an encounter in his travels in time with John Titor a little bit. And we'll be looking forward to that. We hope he's listening tonight because we're looking for him to come in.

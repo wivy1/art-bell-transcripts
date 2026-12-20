@@ -1286,8 +1286,7 @@ Good morning, everybody. I'm Art Bell. Good to be here. Great to be here. Actual
 [02:08:11] Art Bell:  
 Oh my!
 
-[02:08:11] Art Bell:  
-Sometimes believe myself. I'm actually most times willing to do about anything on the radio, anything that's different. I like difference, and the ratings of this program, and the reach of this program, and the interest in this program prove that the audience does as well. Unscreened, basically uncensored calls, with the exception, of course, of last names and things that could be litigated and stuff like that. We don't put on the air, but otherwise uncensored, unscreened, just open lines. When will the world learn? That is the most interesting kind of talk radio. I don't know. I did a whole chapter of it in my new book, and I bet I bet Sandy down in Sandy down in San Diego is going to be one of the first to order Sandy. I'll send y'all personally autographed version. There you go, Sandy. You've got your response. Back to the lines, wild card lines. You're on the air.
+Sometimes I don't believe myself. I'm actually most times willing to do about anything on the radio, anything that's different. I like difference, and the ratings of this program, and the reach of this program, and the interest in this program prove that the audience does as well. Unscreened, basically uncensored calls, with the exception, of course, of last names and things that could be litigated and stuff like that. We don't put on the air, but otherwise uncensored, unscreened, just open lines. When will the world learn? That is the most interesting kind of talk radio. I don't know. I did a whole chapter of it in my new book, and I bet I bet Sandy down in Sandy down in San Diego is going to be one of the first to order Sandy. I'll send y'all personally autographed version. There you go, Sandy. You've got your response. Back to the lines, wild card lines. You're on the air.
 
 [02:09:19] Caller 17 (Charlie):  
 Hi,

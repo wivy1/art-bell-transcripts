@@ -407,7 +407,7 @@ That sure makes sense to me.
 Things overlap.
 
 [00:50:07] Art Bell:  
-Yeah, makes a lot of sense to me, Paul. You know, in here it says, "Why are we so fascinated with paranormal?" Oh, that's so easy. I mean, isn't it the biggest question of all?
+Yeah, it makes a lot of sense to me, Paul. You know, in here it says, "Why are we so fascinated with paranormal?" Oh, that's so easy. I mean, isn't it the biggest question of all?
 
 [00:50:19] Paul F. Eno:  
 It is. The paranormal is the mother of science, and it's the mother of religion. You know, I laugh almost when science and religion come to grips, you know, or don't come to grips with this stuff, just because it is-they're both the children of the paranormal. Had there been no questions to be answered, had there been nothing unexplained, we would never have asked the questions that started science or religion.
@@ -671,7 +671,7 @@ Or whatever. It was neutral. It was neutral.
 Neutral.
 
 [01:16:30] Paul F. Eno:  
-It was. It was. I've seen. I've seen. I think there are a number of species of these things, and I've seen them neutral. I've seen them very hostile, and I've seen them almost not friendly, but but not. We'll say non-hostile. They seem to be. They seem to have a culture. They seem to have at times clear leaders. I've seen them hunting in packs, as in the Bridgeport case. I wouldn't call it that then, but I certainly would now. So we're dealing with another form of life here that that is a is a threat to us, if only to the peace and serenity of our families, perhaps even to our our governments.
+It was. It was. I've seen. I've seen. I think there are a number of species of these things, and I've seen them neutral. I've seen them very hostile, and I've seen them almost not friendly, but but not. We'll say non-hostile. They seem to be. They seem to have a culture. They seem to have at times clear leaders. I've seen them hunting in packs, as in the Bridgeport case. I wouldn't have called it that then, but I certainly would now. So we're dealing with another form of life here that that is a is a threat to us, if only to the peace and serenity of our families, perhaps even to our our governments.
 
 [01:17:07] Art Bell:  
 Can you describe to whatever physical vision you had of these things when they were sort of halfway there. What were you seeing?

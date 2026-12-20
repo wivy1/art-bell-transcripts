@@ -248,7 +248,7 @@ Thank you. Glad to be with you.
 Gosh, it's been a while. I think last time I was in the Philippines.
 
 [00:41:41] Steven M. Greer:  
-Yes, and congratulations on your birth of your daughter.
+Yes, and congratulations on the birth of your daughter.
 
 [00:41:44] Art Bell:  
 Thank you. She's really something, Doctor. When we last spoke, you did speak of being aware of a SETI signal that had been received and held secret. Now, several weeks ago, there was a really interesting story that broke on CNN. That's where I happened to catch it, but it didn't last very long. Right, it talked about a signal that had been received, and I'm paraphrasing now because I don't have it in front of me. But they said it was extremely. It was a burst-type thing and very complex, and it might take years. They said to perhaps learn or you know decipher it in some way. And then the signal. Well, the story just went away. You know anything about that?

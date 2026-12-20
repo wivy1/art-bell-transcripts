@@ -869,7 +869,7 @@ That is a force. You're quite correct. If you take something heavy and swing it 
 Well, I do is I build something called a mechanical oscillator, which is just a practical device that implements what I just described. It consists of two counter-rotating unbalanced masses that produces a reciprocation or oscillation back and forth.
 
 [00:44:15] Art Bell:  
-Big is this physically?
+How big is this physically?
 
 [00:44:17] James Cox:  
 The one that I'm using for my backpack testing is molded lead masses about one and a half pounds each. Oh, they have a ninety degree pie shape arc pie shape about ninety degrees of width and a radius of about three inches.

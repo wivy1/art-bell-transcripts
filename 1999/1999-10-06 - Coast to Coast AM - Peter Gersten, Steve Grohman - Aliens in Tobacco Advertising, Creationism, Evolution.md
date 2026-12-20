@@ -3239,7 +3239,7 @@ Yeah, I heard that.
 Okay, and she rides around in a helicopter a lot.
 
 [02:48:45] Art Bell:  
-Is your daughter's name?
+What is your daughter's name?
 
 [02:48:47] Caller 19:  
 I can't tell you her name, but evidently there was an incident.

@@ -1301,7 +1301,7 @@ Right.
 This child, if you want to call it that, has practically no inion. So it suggests. I mean, we can learn a lot from muscle attachments, even though the muscles are no longer there. And you would have to say that this creature had a very, very slender neck.
 
 [01:42:01] Art Bell:  
-Kind of feeling are you left with, or were you left with, when you first began examining this? What did you think you were looking at?
+What kind of feeling are you left with, or were you left with, when you first began examining this? What did you think you were looking at?
 
 [01:42:11] Ted Robinson:  
 Well, it's difficult to relate it to anything that I've seen previously. I cannot rule out the possibility of some as yet and previously unknown

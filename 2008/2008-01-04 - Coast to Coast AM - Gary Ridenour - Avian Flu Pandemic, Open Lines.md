@@ -1757,7 +1757,7 @@ That was an interesting situation in England. They, to prevent the virus, they p
 I tell you, not since I've quit smoking and 46 years smoker, I've been away from them for a month now, and I've never heard so many positive things about tar and nicotine my whole life. Wildcard line three. New York City.
 
 [02:27:46] Caller 28:  
-Good morning, gentlemen. Good morning. Interesting show. I wanted to give you a little information from the holistic realm. You said you weren't aware of what was really going on there. Have you heard of Sambucol? That's the brand name for basically an elderberry extract. It's been tested. It there's a proprietary university in Israel that has done a lot of testing with it, and it's been effective against killing the avian flu in cultures. And it's widely well known for you know being great against respiratory illnesses. So that's something to explore.
+Hey, good morning, gentlemen. Thank you for an interesting show. I wanted to give you a little information from the holistic realm. You said you weren't aware of what was really going on there. Have you heard of Sambucol? That's the brand name for basically an elderberry extract. It's been tested. It there's a proprietary university in Israel that has done a lot of testing with it, and it's been effective against killing the avian flu in cultures. And it's widely well known for you know being great against respiratory illnesses. So that's something to explore.
 
 [02:28:32] Art Bell:  
 Doctor,

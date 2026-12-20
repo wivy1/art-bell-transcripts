@@ -1295,7 +1295,7 @@ Did the guards kill you, or did you kill yourself?
 That's awfully clear. Very, very, very clear. All right. On to the next. Taken in the same place, right?
 
 [01:22:13] Barbara McBeath:  
-Yes. I don't. I'm not sure where Barry was when he recorded this, but you're going to hear him opening a cell door, and a voice says, "Help! I'm in here." And then you'll hear Barry say, "Anybody in here?"
+Yes. I'm not sure where Barry was when he recorded this, but you're going to hear him opening a cell door, and a voice says, "Help! I'm in here." And then you'll hear Barry say, "Anybody in here?"
 
 [01:22:29] Art Bell:  
 Oh, so he said that. So, in other words, you never know if you're going to get a reaction to something you say, or if the EVP is going to come prior to what you say, which is what happened in this case.
@@ -2481,7 +2481,7 @@ No, I actually had to stop and get off the road and kind of get out and compose 
 Uh huh. Yes, it would definitely do that in the middle of the night out there driving under nearly a full moon. Mmm. Anyway, any questions?
 
 [02:18:46] Caller 11 (Corey):  
-Yes, I wanted to ask the GIS crew: Have they ever been to a hotel in Monterey that's supposedly haunted? Can't think, can't quite recall the name. I could probably find it out.
+Yes, I wanted to ask the GIS crew: Have they ever been to a hotel in Monterey that's supposedly haunted? Can't quite recall the name. I could probably find it out.
 
 [02:19:00] Art Bell:  
 That's right.

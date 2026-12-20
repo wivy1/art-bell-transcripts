@@ -677,7 +677,7 @@ God. In other words, he he knew he was going to die.
 Well, that he wouldn't get back to where he came from. That he was more or less stuck, and but that he accepted it and not to worry.
 
 [01:17:16] Art Bell:  
-How much credence do you give to this report?
+How much, how much credence do you give to this report?
 
 [01:17:22] Tom Carey:  
 Well, it was told by a public official in Roswell, who was at the site, and we got it. He was he was gone by the time that the investigators came around, and we got it from a family member, and whom we believe. So, we think the credibility of the story is high. He had no reason to make this up. He didn't make any money off of it, and it was told to the family at the time, not not after the books came out. But it was told in 1947. The family was severely threatened with their lives, never to speak of this. And we got the story in the 90s, few years ago.

@@ -853,7 +853,7 @@ Now that's hardly able to breathe.
 [01:24:13] Art Bell:  
 Hard to believe.
 
-[01:24:14] James McCanney:  
+[01:24:14] Art Bell:  
 That's hard to believe.
 
 [01:24:14] James McCanney:  
