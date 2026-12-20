@@ -880,7 +880,7 @@ There are two great hypernovas at plus 63 declination. One of them is the great 
 I have no idea what you're talking about. There was no nuclear detonation at the Arctic Circle that I'm aware of.
 
 [01:16:38] Caller 6:  
-Well, if you project that line outward into space, you hit two great-
+Well, if you project that line outward into space, you hit two great stars.
 
 [01:16:43] Art Bell:  
 Well, they didn't say projected out into space.

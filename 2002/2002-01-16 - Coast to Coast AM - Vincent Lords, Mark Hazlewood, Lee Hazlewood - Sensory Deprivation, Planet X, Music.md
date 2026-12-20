@@ -323,7 +323,7 @@ Absolutely.
 Who have you reported all of this stuff to? I mean, you're now seeing light beings. You're doing all kinds of things you ought not be doing. You're in a different world since this has happened. So who have you talked to since?
 
 [00:23:19] Vincent Lords:  
-You. That's me. Because I'll be honest, I'm scared to tell my physician. I'm scared to tell people, for fear that they're going to lock me up. But now I'm at the point I feel like if I don't tell somebody, I'm going to lock myself up. I'm scared. I don't. This isn't for publicity. I'm not. People say you know write a book. I mean the guy with the camera said you know you got to write a book about this buried alive. This is deep and it's beyond that. I'm not doing this for publicity. I'm not doing this for attention.
+You. That's me. Because I'll be honest, I'm scared to tell my physician. I'm scared to tell people, for fear that they're going to lock me up. But now I'm at the point I feel like if I don't tell somebody, I'm going to lock myself up. I'm scared. I don't. This isn't for publicity. I'm not. People say you know write a book. I mean the guy with the camera said, you know, you ought to write a book about this buried alive. This is deep and it's beyond that. I'm not doing this for publicity. I'm not doing this for attention.
 
 [00:23:47] Art Bell:  
 How did you get this photograph? I mean, in what way were you intending to do this for the camera or

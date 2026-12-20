@@ -1327,7 +1327,7 @@ It's not Art Bell.
 Nobody else talks to you this way, do they?
 
 [01:47:08] Caller 18 (JC):  
-Well, the last time I was on hold, the foul-mouthed, flea-bitten mongrel that spoke to me was putting me on hold me like I was a second-rate nobody.
+Well, the last time I was on hold, the foul-mouthed, flea-bitten mongrel that spoke to me was putting me on hold and treating me like I was a second-rate nobody.
 
 [01:47:18] Art Bell:  
 They were foul-mouthed.

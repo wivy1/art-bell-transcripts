@@ -869,7 +869,7 @@ Then there's a very clear message, and that is we are intelligent.
 Oh yeah,
 
 [01:19:52] Eltjo Haselhoff:  
-Sort of a universal language to express intelligence, right? If you have these circles that enclosed triangles, squares, pentagons, that's like basic shapes out of geometry that are hidden in the pictogram. It's not drawn on the field; it's hidden inside. So obviously, these things have been designed by an intelligent entity. So they are intelligent, and that message is we are intelligent. We know what a triangle is. We know what a square is. We know what a pentagon is, and so on. Doesn't mean it cannot be man-made, of course, because man is also intelligent, right? But that's the message in those cases.
+Sort of a universal language to express intelligence, right? If you have these circles that enclosed triangles, squares, pentagons, that's like basic shapes out of geometry that are hidden in the pictogram. It's not drawn on the field; it's hidden inside. So obviously, these things have been designed by an intelligent entity. So they are intelligent, and that message is we are intelligent. We know what a triangle is. We know what a square is. We know what a pentagon is, and so on. It doesn't mean it cannot be man-made, of course, because man is also intelligent, right? But that's the message in those cases.
 
 [01:20:24] Art Bell:  
 Yes, but that appears to be such an obscure message, Professor, that only somebody of your caliber would find it. Not exactly the sort of thing that you do for great public relations or a great public reaction.

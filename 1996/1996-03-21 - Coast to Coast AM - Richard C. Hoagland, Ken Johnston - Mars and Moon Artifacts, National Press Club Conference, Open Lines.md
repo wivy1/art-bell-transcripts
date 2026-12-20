@@ -103,7 +103,7 @@ Well, that's that's rather interesting story in itself. About almost a year ago,
 Sure.
 
 [00:09:48] Ken Johnston:  
-So I wrote up a letter of introduction and kind of told him a little bit about myself, that what I'd done and been involved in, and the photographic portion of that mission. And showed up a little bit early in hopes I could get him to autograph my book. One of his associates, Rhonda Exon, read the the letter and said, "Oh, don't move." He said, "You're the guy we've been looking for." And I kind of stood there a little bit concerned, but she went in the back, and next thing I know, I'm being ushered in the back and introduced to Richard. And long story short, after the after the seminar, we made arrangements for them to come over to my house the next day and take a look at some of the data that I'd maintained on about about five hundred to a thousand photographs in my own personal collection, and I'd explained to him that I had a complete set of all of the photographic data from the Apollo missions at my college alma mater back in Oklahoma City, Oklahoma City University.
+So I wrote up a letter of introduction and kind of told him a little bit about myself, that what I'd done and been involved in, and the photographic portion of that mission. And showed up a little bit early in hopes I could get him to autograph my book. One of his associates, Rhonda Exon, read the the letter and said, "Oh, don't move." He said, "You're the guy we've been looking for." And I kind of stood there a little bit concerned, but she went in the back, and next thing I know, I'm being ushered in the back and introduced to Richard. And long story short, after the after the seminar, we made arrangements for them to come over to my house the next day and take a look at some of the data that I'd maintained on about about five hundred to a thousand photographs in my own personal collection, and I'd explained to them that I had put a complete set of all of the photographic data from the Apollo missions at my college alma mater back in Oklahoma City, Oklahoma City University.
 
 [00:10:45] Richard C. Hoagland:  
 Now
@@ -160,7 +160,7 @@ And I had one member of our team literally drive 10,000 miles coast to coast wit
 That's amazing.
 
 [00:14:38] Richard C. Hoagland:  
-Particularly that panorama, the one where you can see the intense geometric haze above the horizon, three sixty degrees around. That was misfiled, and they looked and they looked and they looked, and it was only because the head of the lab had remembered seeing that somewhere else, his own memory, that he was able to go and put his hands on it, and it was one of those puzzles. Like, well, God, how did this get in here? This shouldn't be in here. This is misfiled. So we put it in order, very complex order, months ago, to get comparison photographs so we could look at them side by side. Propriate to you know this morning's briefing.
+Particularly that panorama, the one where you can see the intense geometric haze above the horizon, three sixty degrees around. That was misfiled, and they looked and they looked and they looked, and it was only because the head of the lab had remembered seeing that somewhere else, his own memory, that he was able to go and put his hands on it, and it was one of those puzzles. Like, well, God, how did this get in here? This shouldn't be in here. This is misfiled. So we put it in order, very complex order, months ago, to get comparison photographs so we could look at them side by side prior to, you know, this morning's briefing.
 
 [00:15:19] Art Bell:  
 Sure.
@@ -202,7 +202,7 @@ Well, we have held two press conferences before at the National Press Club on th
 Yes.
 
 [00:18:01] Richard C. Hoagland:  
-So and we had a hundred show up. All right. We had a hundred show up this time. We had eighteen cameras. You know, and we specifically did not reveal Ken's name or Marvin Czarnik's name or the other participants, specifically protect them from undue pressure prior to laying out the data. The fact that everybody else showed up and didn't, you know, claim that we hadn't revealed their names and that we had a track record of of providing a good news story. We had promised them, you know, responsible people formerly with NASA. You know, we we did go to the extent of saying that we did go to the extent of saying it was specifically in terms of photographs that were going to be discussed from inside NASA and what was on them. The idea that you don't provide a name. I mean, in Washington, sources are commonly withheld until the last minute at a press conference. This is not unusual at all. Sure. That, frankly, is an excuse that will not stand the light of day.
+So and we had a hundred show up. All right. We had a hundred show up this time. We had eighteen cameras. You know, and we specifically did not reveal Ken's name or Marvin Czarnik's name or the other participants, to simply protect them from undue pressure prior to laying out the data. The fact that everybody else showed up and didn't, you know, claim that we hadn't revealed their names and that we had a track record of of providing a good news story. We had promised them, you know, responsible people formerly with NASA. You know, we we did go to the extent of saying that we did go to the extent of saying it was specifically in terms of photographs that were going to be discussed from inside NASA and what was on them. The idea that you don't provide a name. I mean, in Washington, sources are commonly withheld until the last minute at a press conference. This is not unusual at all. Sure. That, frankly, is an excuse that will not stand the light of day.
 
 [00:18:56] Art Bell:  
 All right. Well, I had to run it by you, Ken. You've looked at these photographs. Do you see the same anomalies? Do you see the same things that Richard C. Hoagland sees?
@@ -244,7 +244,7 @@ Absolutely. All right. This is very important because a lot of people don't unde
 That's right.
 
 [00:25:17] Richard C. Hoagland:  
-And Ken's own experience, which is what I wanted him to relate to the National Press Club this morning, is of an honest guy doing a job that was an eighteen twenty hour day, demanding Chinese fire drill of getting astronauts to and from the moon safely, as rapidly, rapid fire, bang bang bang as possible. Nobody had time in the system to look at and question details and photographs when the official, you know, interpreters were telling them this is what you're seeing. And it's that process of expecting to see what you expect to see, which I think accounts for the fact that you only require a tiny handful of people at the top to manipulate the system. So everybody else, as honest as they are and as hardworking as motivated as they are, they just don't see it because it's not blatantly obvious. It requires an educated eye to understand how to look at these photographs to start with.
+And Ken's own experience, which is what I wanted him to relate to the national press corps this morning, is of an honest guy doing a job that was an eighteen twenty hour day, demanding Chinese fire drill of getting astronauts to and from the moon safely, as rapidly, rapid fire, bang bang bang as possible. Nobody had time in the system to look at and question details and photographs when the official, you know, interpreters were telling them this is what you're seeing. And it's that process of expecting to see what you expect to see, which I think accounts for the fact that you only require a tiny handful of people at the top to manipulate the system. So everybody else, as honest as they are and as hardworking as motivated as they are, they just don't see it because it's not blatantly obvious. It requires an educated eye to understand how to look at these photographs to start with.
 
 [00:26:15] Art Bell:  
 All right. Would you please give us a rundown, since the rundown was not given ahead of time, who was- about who was there? We know that Ken certainly was there, and who else did you have at the press conference, and what kind of reception did they get?
@@ -523,7 +523,7 @@ And I had him send it to me, and I put it through our computer process, which is
 Well, then, what do you make of his statement?
 
 [00:49:45] Richard C. Hoagland:  
-Let me let me let me get back to David in a minute. Let me let me complete this thought. What is really important is that this film, Pinpoint for Science, was an official release document from NASA. It's all over the world. It's in libraries, you know, in every country, every NASA center, every major city should have this film.
+Let me get back to the statement in a minute. Let me complete this thought. What is really important is that this film, Pinpoint for Science, was an official release document from NASA. It's all over the world. It's in libraries, you know, in every country, every NASA center, every major city should have this film.
 
 [00:50:08] Art Bell:  
 All right, that underscores my question.
@@ -946,7 +946,7 @@ Which is rapidly becoming the Enterprise Mission, you know, Starbase One. we're 
 There you are,
 
 [01:19:13] Richard C. Hoagland:  
-And we very much appreciate what you have done, and what Ken Keith Rowland has done.
+And we very much appreciate what you have done, and what Keith Rowland has done.
 
 [01:19:18] Art Bell:  
 Yes, yes. All right. The obviously the transcript of the press conference exists. I've got it in my hand. I expect if it's not up there, it will be shortly. Well,

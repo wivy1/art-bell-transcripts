@@ -1880,7 +1880,7 @@ But wouldn't the temperature differential affect that mass?
 Nevertheless, the temperature of what? A vacuum has no temperature, and a vacuum will not conduct heat,
 
 [02:26:13] Art Bell:  
-Professor.
+Professor?
 
 [02:26:14] Caller 15:  
 So the heat builds up. A sixth grade physics book will disprove.

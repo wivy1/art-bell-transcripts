@@ -2374,7 +2374,7 @@ Well, I appreciate it. Thank you. Information. I've definitely appreciated, sir.
 And you know, I just wanted to say I tried to get a hold of you like a couple weeks ago, and I got through, and you asked me if I had a question. I don't remember the guest, but then all of a sudden got cut off. I wonder how that if that had anything to do with like you being slammed with the with that
 
 [02:53:49] Art Bell:  
-Phone company.
+Phone company?
 
 [02:53:50] Caller 24 (John):  
 Yeah.

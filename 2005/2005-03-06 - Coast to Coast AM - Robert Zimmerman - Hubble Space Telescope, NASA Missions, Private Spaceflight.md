@@ -587,7 +587,7 @@ Uh huh.
 All the pictures of things that I had found, and I like to find out if I'm really right in what I have found that alien dead body in the city square, or if it's a statue. It could be a statue that has fallen over.
 
 [00:38:41] Art Bell:  
-Well, okay, sir. I wouldn't have any way of confirming for you, of course, what it is or isn't. That would be up to Richard C. Hoagland. So you're going to have to await a reply from him. But I can assure you that if what you sent Richard actually looked like an alien dead body, he'd be hot on the case, would be my guess. First-time caller line, you're on the air. Hello. In a minute, I didn't push the button. Now you're on the air. Hello. Hello there.
+Well, okay, sir. I wouldn't have any way of confirming for you, of course, what it is or isn't. That would be up to Richard C. Hoagland. So you're going to have to await a reply from him. But I can assure you that if what you sent Richard actually looked like an alien dead body, he'd be hot on the case, would be my guess. First-time caller line, you're on the air. Hello. Wait a minute. I didn't push the button. Now you're on the air. Hello. Hello there.
 
 [00:39:10] Caller 14 (John):  
 John from Boise, Idaho.
@@ -680,7 +680,7 @@ Yeah, I was thinking.
 Always good.
 
 [00:41:30] Caller 17:  
-Yeah, a good thing to do. People with these conspiracy theories, I think one of the problem is they believe the United States is all powerful, and when we were hit, it made them fearful because suddenly they realized we weren't all powerful unless we did it to ourselves.
+Yeah, a good thing to do. People with these conspiracy theories, I think one of the problems is they believe the United States is all powerful, and when we were hit, it made them fearful because suddenly they realized we weren't all powerful unless we did it to ourselves.
 
 [00:41:52] Art Bell:  
 Well, I guess I'm getting a little sick of the bash America first mentality out there.
@@ -758,13 +758,13 @@ Oh, there are definitely consequences. I mean, I talk about that at great length
 Or come up with artificial gravity.
 
 [00:50:05] Robert Zimmerman:  
-Yeah, but they're not going to go for that initially. They when they built Mir, Mir was basically an interplanetary spaceship that could get you to on a flyby to Mars. It was built with that in mind, and the only thing it lacked was the engines and the av and the navigational, well the engines mostly to get it on a flyby mission. Now they were planning to build what they called Mir II, and they wanted originally the Soviet Union planned to launch it in the early '90s. They ran out of money. The Soviet Union fell apart, but Mir II is in orbit right now because they got the United States to pay them for their half of most of their half of the space International Space Station.
+Yeah, but they're not going to go for that initially. When they built Mir, Mir was basically an interplanetary spaceship that could get you to on a flyby to Mars. It was built with that in mind, and the only thing it lacked was the engines and the av and the navigational, well the engines mostly to get it on a flyby mission. Now they were planning to build what they called Mir II, and they wanted originally the Soviet Union planned to launch it in the early '90s. They ran out of money. The Soviet Union fell apart, but Mir II is in orbit right now because they got the United States to pay them for their half of most of their half of the space International Space Station.
 
 [00:50:41] Art Bell:  
 Yeah, they're good.
 
 [00:50:42] Robert Zimmerman:  
-And the actual hull of Mir II is what they used for the habitation modules, Zvezda, that's in orbit right now. And their half of the International Space Station is going to be Mir II. And the original plans with Mir II, and they haven't changed from those plans, was to upgrade Mir II to a level where you could add the engines and use it as an interplanetary spaceship. That's their plan, and they have said they are going to complete their half of the International Space Station by 2010, and they are making it self-contained. Their half, they could detach it from our half, and it would still function. So, 2014 for them to do a flyby, it's possible. It might not happen, but it is definitely a possibility. And in that grand picture of this great, the larger picture of the grand adventure, there that's exciting. Plus, you have Japan is reassessing its space program because it wants to compete with China. You have the Indian India is aggressively in the last year decided it wants to have its own very successful space program, and they have a good space program right now.
+And the actual hull of Mir II is what they used for the habitation modules, Zvezda, that's in orbit right now. And their half of the International Space Station is going to be Mir II. And the original plans with Mir II, and they haven't changed from those plans, was to upgrade Mir II to a level where you could add the engines and use it as an interplanetary spaceship. That's their plan, and they have said they are going to complete their half of the International Space Station by 2010, and they are making it self-contained. Their half, they could detach it from our half, and it would still function. So, 2014 for them to do a flyby, it's possible. It might not happen, but it is definitely a possibility. And in that grand picture of this great, the larger picture of the grand adventure, that's exciting. Plus, you have Japan is reassessing its space program because it wants to compete with China. You have the Indian India is aggressively in the last year decided it wants to have its own very successful space program, and they have a good space program right now.
 
 [00:51:43] Art Bell:  
 You know, upgrading that seems to get us to do things in space is competitiveness. That got us to the moon. We were competitive then, and now maybe there's a little more competition building, as you just articulated, and maybe that'll get someone somewhere. Otherwise, we don't seem to go unless it's like we're going to beat the other guy.
@@ -776,7 +776,7 @@ It's the only way it works. Cooperation doesn't do anything. It slows things dow
 Oh, that was cool.
 
 [00:52:33] Robert Zimmerman:  
-Oh, it was so cool, and it was exactly the right thing, and it's being followed up now with the Bigelow's America's Prize, which is going to demand an orbital mission by the end of this decade.
+Oh, it was so cool, and it was exactly the right thing, and it's being followed up now with Bigelow's America's Prize, which is going to demand an orbital mission by the end of this decade.
 
 [00:52:43] Art Bell:  
 Do you know what else Bigelow's doing, by the way?
@@ -788,7 +788,7 @@ You mean his space habitat?
 Yes. Well, Bigelow Aerospace.
 
 [00:52:49] Robert Zimmerman:  
-Well, I mean he's got lots of stuff. He's very he doesn't want to be the man to put people in orbit. I mean to launch them into orbit. He's looking for someone else to do that. But he absolutely wants to have hotels.
+Well, I mean he's got lots of stuff. He doesn't want to be the man to put people in orbit. I mean to launch them into orbit. He's looking for someone else to do that. But he absolutely wants to have hotels.
 
 [00:53:01] Art Bell:  
 Oh yes.
@@ -818,7 +818,7 @@ It's that's the private end. I hadn't, you know, I was giving you the other nati
 Well, I was fortunate to have lived during the years when we had the promise that we were going to go to the moon, and it brought America together in a way that I haven't seen America together since. Perhaps in the days immediately following 9/11, in a way, we were together, and now look at us. But really, we need that large national goal. We need something bigger than ourselves to pursue, and you're very optimistic as a historian. For me, I look at it and I think, gee, we did that, and then we sort of stopped.
 
 [00:54:54] Robert Zimmerman:  
-Now, if you're talking about the actual program that Kennedy did, and the how it makes from experience, it would make you skeptical of whether Bush's proposal can accomplish anything long term. I respect that skepticism. In fact, I've written in my UPI column extensively about how I have there are doubts about whether NASA can pull this off. However, I do repeat, it has his proposal is unusual in that it unlike Kennedy's or any other president, it is the first thoughtful, long-term, open-ended proposal that is carefully worked out, that is incremental in growth, that doesn't have any particular one-stunt achievement that then ends things. It's open-ended, as Bush said, this is not a goal but a journey, and he that's the right idea. So from that respect, it's a good thing. And I'm being, you know, I sound like I'm a NASA lover here, and people who read my stuff, I have a lot of problems with NASA, and I have a great deal of doubts of whether NASA can pull this off. I think it's very likely the private American industry, come 2010, will be in a position to kind of like wave goodbye to NASA as they head off to the moon. I hope that's the case. But I, once again, this is just that longer vision. And your first question on it, if you look at all these factors, I wrote a column in which I compared the response. George Bush Sr. in 1989 made an almost identical proposal to his son, and his proposal hit the ground like a lead balloon. In fact, it just vanished in less than a month from any discussion. Never even got anywhere.
+Now, if you're talking about the actual program that Kennedy did, and the how it makes from experience, it would make you skeptical of whether Bush's proposal can accomplish anything long term. I respect that skepticism. In fact, I've written in my UPI column extensively about how I have there are doubts about whether NASA can pull this off. However, I do repeat, his proposal is unusual in that it unlike Kennedy's or any other president, it is the first thoughtful, long-term, open-ended proposal that is carefully worked out, that is incremental in growth, that doesn't have any particular one-stunt achievement that then ends things. It's open-ended, as Bush said, this is not a goal but a journey, and that's the right idea. So from that respect, it's a good thing. And I'm being, you know, I sound like I'm a NASA lover here, and people who read my stuff, I have a lot of problems with NASA, and I have a great deal of doubts of whether NASA can pull this off. I think it's very likely the private American industry, come 2010, will be in a position to kind of like wave goodbye to NASA as they head off to the moon. I hope that's the case. But I, once again, this is just that longer vision. And your first question on it, if you look at all these factors, I wrote a column in which I compared the response. George Bush Sr. in 1989 made an almost identical proposal to his son, and his proposal hit the ground like a lead balloon. In fact, it just vanished in less than a month from any discussion. Never even got anywhere.
 
 [00:56:44] Art Bell:  
 Why do you think that occurred?
@@ -848,7 +848,7 @@ They can't. That's true. They cannot.
 Give me your best argument.
 
 [00:57:45] Robert Zimmerman:  
-Well, I can give you a hundred arguments. The first of all, they don't do it more cheaply. They have they're efficient and good scouts. But the bottom line is, why should they have all the fun?
+Well, I can give you a hundred arguments. First of all, they don't do it more cheaply. They have they're efficient and good scouts. But the bottom line is, why should they have all the fun?
 
 [00:57:56] Art Bell:  
 The machines.
@@ -914,7 +914,7 @@ What most Americans do not know is that flag is not standing there and hasn't be
 You're an excited guy, kind of like the Tony Robbins of space. You know, maybe we need to get you testifying in front of some senator somewhere, and I can almost picture the senator saying, "Well, Mr. Zimmerman, look, we've got people in America playing devil's advocate here. They're hungry, and we've got five, six percent of people or better out of jobs, and you want to spend money to send men back to the moon or to Mars for what?"
 
 [01:02:44] Robert Zimmerman:  
-Well, I'll tell you this: they don't put the cash in a capsule and launch it into space to burn up. Every penny spent on Earth. So a person who is starving but has ambitions to dream greater dreams has a potential to work in that industry and create great things. So rather than whine about their starvation, we can give them a dream that will make them great. That's my that would be my short answer, and I could go on now, as you know, for many hours.
+Well, I'll tell you this: they don't put the cash in a capsule and launch it into space to burn up. Every penny spent on Earth. So a person who is starving but has ambitions to dream greater dreams has a potential to work in that industry and create great things. So rather than whine about their starvation, we can give them a dream that will make them great. That would be my short answer, and I could go on now, as you know, for many hours.
 
 [01:03:12] Art Bell:  
 Mr. Zimmerman, senators do not whine; they orate.
@@ -1190,7 +1190,7 @@ In this case, maybe it's possible. But there's a change in the air, and I look a
 I hope you're right.
 
 [01:32:07] Robert Zimmerman:  
-You ask me how much I get of that kind of negative statement, and I oh yeah, I don't get it as much. What you get instead is excitement and enthusiasm, and I'm talking about from people who, in the past, I would have expected negative comments from. I don't get it as much, so I'm much more optimistic. That's I can't help it. That's who I am. What can I say?
+You ask me how much I get of that kind of negative statement, and I oh yeah, I don't get it as much. What you get instead is excitement and enthusiasm, and I'm talking about from people who, in the past, I would have expected negative comments from. I don't get it as much, so I'm much more optimistic. I can't help it. That's who I am. What can I say?
 
 [01:32:25] Art Bell:  
 Oh no, that's fine. All right. When do you think we might have the first private passenger into space? You know, a private firm taking somebody up to somebody's hotel, or for a few days' ride, or whatever. Of course, we've already sort of done that.
@@ -1244,7 +1244,7 @@ That hasn't happened yet. That's the bottom line. Someone's going to have to hav
 So all in all, though, you think we're likely to end up with some sort of space tourist industry long before we tackle the long flights.
 
 [01:36:05] Robert Zimmerman:  
-Oh yeah, without question. You see, now that's the interesting about the space tourism industry. These private companies-they're doing it to make money, but they're also visionaries. They love space exploration. So what they're going to want to do is they're going to want to make a lot of money, but they're also going to plow that money back in to improve their capabilities, not only to make more money, but to be able to do more in space. And before you know it, they'll go to the moon because they can set up tourism. You know, I did a column a few weeks ago about the moon itself, where we go when we first go back, and we're likely to go back to some southern craters, and there are going to be robot missions over the next few years to actually study the moon very closely to pinpoint landing sites. There are craters on the south part of the moon. It's a very unique place. There is evidence that there's hydrogen locked in some chemical in the bottoms of those craters in the south pole that never see sunlight. Probably that hydrogen is locked in water ice because there's no light that reaches those craters bottom of those craters. But what's interesting about the place is that the rim of the craters are mountains that are eternal in eternal sunlight because they're once again the high pole and the sun never sets.
+Oh yeah, without question. You see, now the interesting thing about the space tourism industry. These private companies-they're doing it to make money, but they're also visionaries. They love space exploration. So what they're going to want to do is they're going to want to make a lot of money, but they're also going to plow that money back in to improve their capabilities, not only to make more money, but to be able to do more in space. And before you know it, they'll go to the moon because they can set up tourism. You know, I did a column a few weeks ago about the moon itself, where we go when we first go back, and we're likely to go back to some southern craters, and there are going to be robot missions over the next few years to actually study the moon very closely to pinpoint landing sites. There are craters on the south part of the moon. It's a very unique place. There is evidence that there's hydrogen locked in some chemical in the bottoms of those craters in the south pole that never see sunlight. Probably that hydrogen is locked in water ice because there's no light that reaches those craters bottom of those craters. But what's interesting about the place is that the rim of the craters are mountains that are in eternal sunlight because they're once again the high pole and the sun never sets.
 
 [01:37:21] Art Bell:  
 Right.
@@ -1274,7 +1274,7 @@ Lasts a long time.
 That's right.
 
 [01:37:46] Robert Zimmerman:  
-And so you've got oxygen, you've got hydrogen for power, and you've got solar power. It's some of the basics. Now you're going to need, of course, to supplement it. This is not a simple thing. I don't want to make it sound like you could just be there tomorrow. But that's the basics. Once you get setting that base up, well, then you can start exploring the moon and start going to some really spectacular places that tourists are going to want to go to. One of my favorite examples is the rim of Copernicus, the crater. It's just spectacular. Looking at those lunar orbit pictures from the past. It just takes your breath away.
+And so you've got oxygen, you've got hydrogen for power, and you've got solar power. It's some of the basics. Now you're going to need, of course, to supplement it. This is not a simple thing. I don't want to make it sound like you could just be there tomorrow. But that's the basics. Once you get setting that base up, well, then you can start exploring the moon and start going to some really spectacular places that tourists are going to want to go to. One of my favorite examples is the rim of Copernicus, the crater. It's just spectacular. Looking at those Lunar Orbiter pictures from the past. It just takes your breath away.
 
 [01:38:18] Art Bell:  
 All right. You know, I'm kind of willing to buy that. I mean, I think tourism to the moon-that's really something. But for a second, let's talk about what's very likely in the near future. That's, you know, low orbit hotels. Now, if there were a brochure for a low orbit hotel or some time in space, what would be the high points? What would it advertise to people? Yes, going to space is unique, but what would your stay be like?
@@ -1286,7 +1286,7 @@ Well, you know, what they're going to do is they're going to tell you all the ba
 That's inviting.
 
 [01:39:00] Robert Zimmerman:  
-That's exciting. I'm going to go down the list. You know, there have been actually there was an actual study done of the tourism industry in which the company that did it, Futron, at told decided let's go to likely people with high incomes and tell them all the bad things that could happen.
+That's exciting. I'm going to go down the list. You know, there have been actually there was an actual study done of the tourism industry in which the company that did it, Futron, decided let's go to likely people with high incomes and tell them all the bad things that could happen.
 
 [01:39:17] Art Bell:  
 Okay, but like all the TV ads I've ever seen, Robert, they say that at the bottom, you know, very quickly they'd add slight nausea and bone loss is one of the possible.
@@ -1325,7 +1325,7 @@ It's I guess relative. It's not nearly so much as people have already paid to do
 Right, $20 million.
 
 [01:41:08] Art Bell:  
-That's right. So a couple hundred thousand, and after you'd written the "here's what you got to worry about" parts, The good parts would be you're going to get to see the Earth as you have never seen it before, with memories that will last your entire life. Your, in fact, your entire world view may change. That kind of thing, right?
+That's right. So a couple hundred thousand, and after you'd written the "here's what you got to worry about" parts, The good parts would be you're going to get to see the Earth as you have never seen it before, with memories that will last your entire life. In fact, your entire world view may change. That kind of thing, right?
 
 [01:41:30] Robert Zimmerman:  
 Right.
@@ -1358,7 +1358,7 @@ Wave as they go by.
 Wave as they go by.
 
 [01:42:50] Robert Zimmerman:  
-I mean, this is why it is happening. That's why there are companies investing millions right now to build these ships to do at least a suborbital flights. Now, suborbital flights could be significantly cheaper, and as a starting point, and there's no, in fact, there's no doubt about they could be significantly cheaper. So, as a starting point, you start to get that, you know, those suborbital planes can very easily be turned into transportation vehicles of highly sophisticated nature.
+I mean, this is why it is happening. That's why there are companies investing millions right now to build these ships to do at least a suborbital flights. Now, suborbital flights could be significantly cheaper, and as a starting point, and in fact, there's no doubt about they could be significantly cheaper. So, as a starting point, you start to get that, you know, those suborbital planes can very easily be turned into transportation vehicles of highly sophisticated nature.
 
 [01:43:13] Art Bell:  
 That's right. One continent, one half of the world to the other half of the world in startling times. All right, I want to go back for a second. I don't know that I ever got sort of a final answer. I really want to know the status of Hubble. Is it about to die?
@@ -1400,7 +1400,7 @@ We've taken that for granted.
 All right, so how much better is Hubble, given its date of birth and technological improvements since? How much better is Hubble than ground telescopes?
 
 [01:47:28] Robert Zimmerman:  
-There's no comparison. First of all, Hubble is not the instrument that was fixed in 1993 because of the manned servicing missions. They have now replaced all the almost every instrument on that telescope has been replaced in the ensuing years and made each time ten times better. And there's been several multiple replacements, so the actual optical camera is ten times ten times ten better than the first camera they put in.
+There's no comparison. First of all, Hubble is not the instrument that was fixed in 1993 because of the manned servicing missions. They have now replaced almost every instrument on that telescope has been replaced in the ensuing years and made each time ten times better. And there's been several multiple replacements, so the actual optical camera is ten times ten times ten better than the first camera they put in.
 
 [01:47:52] Art Bell:  
 And the mirror?
@@ -1436,7 +1436,7 @@ To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The fir
 Not necessarily a NASA guy, but definitely a very strong space advocate. My guest is Robert Zimmerman, and we'll get back to him in a moment. Don't go anywhere. All right, let's take a moment and catch up on the rovers. It's certainly a recent, tremendous success of NASA, no question about it. Where are we now, Robert, with the rovers?
 
 [01:52:07] Robert Zimmerman:  
-Well, you know they sent two rovers to Mars, and they were had a goal to be working for 90 days each. We're now over a year in both cases. One's at 409, the other's at like 488 days, something like that, operating over a year. Pretty incredible. They were originally never supposed to go more than what is it, 600 feet from their landing site,
+Well, you know they sent two rovers to Mars, and they had a goal to be working for 90 days each. We're now over a year in both cases. One's at 409, the other's at like 488 days, something like that, operating over a year. Pretty incredible. They were originally never supposed to go more than what is it, 600 feet from their landing site,
 
 [01:52:33] Art Bell:  
 Right?
@@ -1454,7 +1454,7 @@ Absolutely.
 What have we learned?
 
 [01:52:43] Robert Zimmerman:  
-Well, they have confirmed without question that Mars is a place that had water, significant liquid water on its surface in the past, and that's a fundamentally important discovery because it means that geologically the planet has changed over time. It also means that it very likely, well, how can I phrase this properly in terms of science? Because we don't know yet. It very possibly had life once, and almost possibly has life now. The Europeans have an orbiter right now called Mars Express, which recently took these incredible pictures of an area in on Mars called Elysium, and it's in the northern lowlands of Mars. If Mars is half of its planet is very low and smooth and flat, and the north the southern hemisphere is kind of higher and rough. And the theory by many scientists is that there might have once been an ocean on the northern hemisphere. Well, Elysium is kind of off the coast, but in the ocean section of the northern hemisphere, about five degrees north of the equator, and they took photos and they saw what looked like a field of frozen icebergs trapped in frozen, a frozen lake, a frozen sea, that's now kind of coated with volcanic ash, which kind of protects it from sublimating away. Now, what's important about this? The reason I bring it up is because there was a recent conference about Mars Express's discoveries, and they polled the scientists at this conference.
+Well, they have confirmed without question that Mars is a place that had water, significant liquid water on its surface in the past, and that's a fundamentally important discovery because it means that geologically the planet has changed over time. It also means that it very likely, well, how can I phrase this properly in terms of science? Because we don't know yet. It very possibly had life once, and almost possibly has life now. The Europeans have an orbiter right now called Mars Express, which recently took these incredible pictures of an area on Mars called Elysium, and it's in the northern lowlands of Mars. If Mars is half of its planet is very low and smooth and flat, and the north the southern hemisphere is kind of higher and rough. And the theory by many scientists is that there might have once been an ocean on the northern hemisphere. Well, Elysium is kind of off the coast, but in the ocean section of the northern hemisphere, about five degrees north of the equator, and they took photos and they saw what looked like a field of frozen icebergs trapped in frozen, a frozen lake, a frozen sea, that's now kind of coated with volcanic ash, which kind of protects it from sublimating away. Now, what's important about this? The reason I bring it up is because there was a recent conference about Mars Express's discoveries, and they polled the scientists at this conference.
 
 [01:54:17] Art Bell:  
 Yes.
@@ -1769,7 +1769,7 @@ I think the United States has the capability of absolutely dominating the future
 All right, plug your book. You told us about where you're going to be. Tell us about your book.
 
 [02:18:32] Robert Zimmerman:  
-Leaving Earth is essentially a history of manned space exploration since the post Apollo. It doesn't really talk about the Apollo missions because a lot of Americans don't really know what happened since then, and it's very important to understand that. And I've mentioned this already about space stations and interplanetary spaceships. But it's one of the premises of the book, and that's why I call it Space Stations, Rival Superpowers, and the Quest for Interplanetary Travel. Space stations are not scientific laboratories, at least not at this time. When you call them that, you confuse the situation. You make them boring. You also make them less useful. What a space station is and has been for the last thirty, forty years, and the Russians have known this, and Wernher von Braun, when he built Skylab, knew this. They are prototype interplanetary spaceships. If you're going to put humans in orbit for a long period of time, at this stage, it's to learn how to build a vessel that can carry them to the planets. That's what they're for. If you put it in that context, suddenly, everything being done on International Space Station can make sense because you're starting to build a vessel that people can live in for a long enough time to get to other planets. So, I wanted to tell the history of the work that's been done for the last 30 years in secret, almost not intentional secret, and sometimes for political reasons in secret, to learn how to do that. Most of that history has been the Russians because they have had an extensive space station program now since the since like 1970. But it did include some American stuff, and in the process, not only am I talking about the engineering and the problems that we're facing to do this and how they many of them have been solved. I also talk about how the politics interfered with that effort because you have this interweave between the United States and Russia that is really fascinating.
+Leaving Earth is essentially a history of manned space exploration since the post Apollo. It doesn't really talk about the Apollo missions because a lot of Americans don't really know what happened since then, and it's very important to understand that. And I've mentioned this already about space stations and interplanetary spaceships. But it's one of the premises of the book, and that's why I call it Space Stations, Rival Superpowers, and the Quest for Interplanetary Travel. Space stations are not scientific laboratories, at least not at this time. When you call them that, you confuse the situation. You make them boring. You also make them less useful. What a space station is and has been for the last thirty, forty years, and the Russians have known this, and Wernher von Braun, when he built Skylab, knew this. They are prototype interplanetary spaceships. If you're going to put humans in orbit for a long period of time, at this stage, it's to learn how to build a vessel that can carry them to the planets. That's what they're for. If you put it in that context, suddenly, everything being done on International Space Station can make sense because you're starting to build a vessel that people can live in for a long enough time to get to other planets. So, I wanted to tell the history of the work that's been done for the last 30 years in secret, almost not intentional secret, and sometimes for political reasons in secret, to learn how to do that. Most of that history has been the Russians because they have had an extensive space station program now since the since like 1970. But it did include some American stuff, and in the process, not only am I talking about the engineering and the problems that we're facing to do this and how many of them have been solved. I also talk about how the politics interfered with that effort because you have this interweave between the United States and Russia that is really fascinating.
 
 [02:20:16] Art Bell:  
 Yeah, for example, I would like to know how much I understand that Russia learned a great deal because they spent so much time in orbit compared to us. But how much of that has been legitimately shared with America?
@@ -1805,7 +1805,7 @@ Hi there. I wanted to bring up some points that you're. I didn't hear the beginn
 Right.
 
 [02:22:46] Caller 18:  
-And it seems like if we limit the potentials of this, even in the short term, moving beyond the practical issue of getting there immediately, to sort of our existing political and social realities and concepts, that we may be limiting the possibilities of our vision for this. And I refer specifically to you know I see a sort of like with this X Prize business and which was I was really excited about, but a kind of almost market fundamentalism that suggested the alternative is between government and business only, and my concern comes because I'm calling from North Florida, and this is a part of the world where we're seeing on a daily basis in both our human and our natural environments the effects of negative effects of untrammeled private enterprise, and you know my concern is sort of am I going to see a McDonald's sign staring down at me from the moon someday? And some might not necessarily call that a bad thing.
+And it seems like if we limit the potentials of this, even in the short term, moving beyond the practical issue of getting there immediately, to sort of our existing political and social realities and concepts, that we may be limiting the possibilities of our vision for this. And I refer specifically to you know I see a sort of like with this X Prize business and which I was really excited about, but a kind of almost market fundamentalism that suggested the alternative is between government and business only, and my concern comes because I'm calling from North Florida, and this is a part of the world where we're seeing on a daily basis in both our human and our natural environments the effects of negative effects of untrammeled private enterprise, and you know my concern is sort of am I going to see a McDonald's sign staring down at me from the moon someday? And some might not necessarily call that a bad thing.
 
 [02:23:48] Art Bell:  
 All right, well we've got to hold it there. He brought up that point: commercialization.
@@ -1829,7 +1829,7 @@ Yeah.
 That'd be all right?
 
 [02:26:02] Robert Zimmerman:  
-Well, it might be all right with me, except in this case, it I don't have a say in a matter, and no one else does. Congress passed a law a few years ago that makes it illegal for Americans to do that.
+Well, it might be all right with me, except in this case, I don't have a say in a matter, and no one else does. Congress passed a law a few years ago that makes it illegal for Americans to do that.
 
 [02:26:11] Art Bell:  
 Oh.

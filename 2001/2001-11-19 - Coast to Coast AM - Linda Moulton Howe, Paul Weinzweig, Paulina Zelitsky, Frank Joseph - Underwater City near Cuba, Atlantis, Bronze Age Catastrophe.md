@@ -878,7 +878,7 @@ If it happens once, it could happen twice.
 Yes. And in this absolutely important 1997 gathering at Cambridge in England, one of the things that is underscored as you look through the titles and the abstracts on these papers is they are saying that there were maybe five major events in a period going back maybe between even 2300 and 1200 BC, but that we're talking about things coming in some sort of a cosmic nature cycles, perhaps this collision. Think about this: a collision of comets that rained down around a band of the Earth. And as Frank was pointing out, depending upon the velocity and the size, you we already today have all of these warnings and concerns about any kind of incoming asteroid. And it's measured that the impact is measured the way we would measure atomic bombs or hydrogen bombs.
 
 [01:30:32] Art Bell:  
-Because people feel this, Linda. Have you ever listened to Native Americans? They talk about comets. Comets having deep meaning for all of humanity, and a lot of what the Native Americans say would fit right in, piece for piece, with what you're telling me right now.
+Because people feel this, Linda. Have you ever listened to Native Americans? They talk about comets. Comets having deep meaning for all of humanity, and a lot of what the Native Americans say would fit right in, piece for piece for piece, with what you're telling me right now.
 
 [01:30:52] Linda Moulton Howe:  
 Yeah, and when our government back in, gosh, I think it was like around 1990, 89, 90, somewhere in there, for the very first time, you started seeing those very first headlines about we need some kind of defense against asteroids.

@@ -790,7 +790,7 @@ No, not yet on the 18 files. Matter of fact, they're in a bind. When they admitt
 Down the road.
 
 [01:11:13] John Burroughs:  
-Down the road. Yeah, they haven't. They, I think, they finally got a date of sometime in '16. Now, my inquiry started in '13, and in '14, they admitted it. So they're holding files that they didn't have in the first place for two more years minimum. And when they come out, yeah, Condign had a bunch of redacted stuff, and that's what led me to the redacted stuff, which I held in my hand, and I started asking questions about that, and I slipped in a couple of questions, and the guy slipped up and admitted within the redacted stuff there were still files being held from Condign.
+Down the road. Yeah, I think they finally got a date of sometime in '16. Now, my inquiry started in '13, and in '14, they admitted it. So they're holding files that they didn't have in the first place for two more years minimum. And when they come out, yeah, Condign had a bunch of redacted stuff, and that's what led me to the redacted stuff, which I held in my hand, and I started asking questions about that, and I slipped in a couple of questions, and the guy slipped up and admitted within the redacted stuff there were still files being held from Condign.
 
 [01:11:47] Art Bell:  
 Remarkable.

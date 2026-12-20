@@ -1868,7 +1868,7 @@ Great character. Well, you know, he was-he was. Gene was ultimate white trash, y
 Really?
 
 [02:19:08] Eric Burdon:  
-And I remember there was a session. He was record. He was signed to Reprise, which was owned by Frank Sinatra. And Frank walked in the middle of a one of Gene's sessions, and promptly I just ordered them out of his studio. "I don't want this lowlife rock and roll music in my studio." He threw them out.
+And I remember there was a session. He was record. He was signed to Reprise, which was owned by Frank Sinatra. And Frank walked in, in the middle of one of Gene's sessions, and promptly I just ordered them out, out of his studio. "I don't want this lowlife rock and roll music in my studio." He threw them out.
 
 [02:19:33] Caller 13 (Randy):  
 I understand he could party pretty good, though, huh?

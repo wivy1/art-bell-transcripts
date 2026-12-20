@@ -591,7 +591,7 @@ Oh.
 It's not just merely a hobby. There's a real dedication and research that goes into this.
 
 [00:56:52] Art Bell:  
-And well, what do you want to know? What did the two of you want to know? I sort of articulated what I want to know. I want to know the nature of the other side. You two, at this point, as deep into it as you are, what are the questions that you're wanting to answer from your research?
+And well, what do you want to know? What do the two of you want to know? I sort of articulated what I want to know. I want to know the nature of the other side. You two, at this point, as deep into it as you are, what are the questions that you're wanting to answer from your research?
 
 [00:57:07] Brendan Cook:  
 Yeah, you know what we want to know is almost exactly what you just said. We want to understand the nature of what the other side is, as far as we can understand it. That's why we ask questions of what is it like on your side? Sure. Where are you at? You know, what do you see? That kind of thing.
