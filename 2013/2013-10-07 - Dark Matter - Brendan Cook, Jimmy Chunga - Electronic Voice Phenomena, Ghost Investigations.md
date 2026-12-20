@@ -533,7 +533,7 @@ And you know, this hasn't helped. Which is bad.
 I would even argue that we actually know less now than we did before. We're more confused now.
 
 [00:53:18] Art Bell:  
-All right. Well, then here comes a big one, and maybe the last one before we get going. But I would like to know your opinion. Having done this for years and years and years and years, about whether these are people that we're hearing from that are in heaven, or these are people that we're hearing from that are have died but are on Earth, stuck on Earth for some period of time, or in some cases, are we hearing from people that are burning?
+All right. Well, then here comes a big one, and maybe the last one before we get going. But I would like to know your opinion. Having done this for years and years and years and years, about whether these are people that we're hearing from that are in heaven, or these are people that we're hearing from that have died but are on Earth, stuck on Earth for some period of time, or in some cases, are we hearing from people that are burning?
 
 [00:53:49] Brendan Cook:  
 You know, I hate to answer it this way, but honestly, I think it's everything. I think judging by some of the voices, and again, context is the biggest part of this. Context is everything.
