@@ -146,7 +146,7 @@ Well, I don't know about ripping off. That might be a little unfair. I mean, the
 It is.
 
 [00:29:00] Art Bell:  
-The insurance companies took such. Hold on, sir. Hold on, please. The insurance companies took such big hits in the last few years that some of them went belly up. So, take it easy on
+The insurance companies took such. Hold on, sir. Hold on, please. The insurance companies took such big hits in the last few years that some of them went belly up. So, take it easy on them.
 
 [00:29:15] Caller 4 (Mike):  
 Hello.

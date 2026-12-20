@@ -124,7 +124,7 @@ Well, we will. We all know the North Pole is well into melting. It's, I forget, 
 Going, going, gone.
 
 [00:30:45] Art Bell:  
-That's right, right. What is the state of Greenland in terms of melt?
+That's right, right. What is the state of Greenland in terms of melts?
 
 [00:30:51] Peter Ward:  
 Greenland is going very fast. Greenland itself, if all of it melts, all of its ice cover, it- sea level goes up to 20 to 24 feet. Since I've talked to you, Art, I've become even in my old age. I've become an Antarctic explorer. I've been down there twice now in the last year and a half. I was able on two cruises, and I had to live in this tent of mine for 40 days on the ice, which was a very interesting experience. But what was just shocking is how fast the glaciers are retreating there, and how quickly green Antarctica is becoming, and essentially Greenland. We were watching the colonization of Antarctica by green plants in the Antarctic Peninsula. The role of the science I'm doing down there is to really try to discover at what level of CO2 can there still be ice? You know, we if sea level rises even three feet, three feet is a catastrophe for world agriculture. Three feet also changes every dock, every wharf, every single airport that is at sea level. And Manila Airport, I think, is really right down by the ocean, as is Hong Kong, and as is Sydney, as is L.A., as is San Francisco. On and on and on. The money it will take for a two- or three-foot sea level change is going to make what happened in the housing market just look like a pittance. I mean, we are really looking at a major catastrophe just from sea level change, and you're absolutely right. Hottest June on record. Come on! I mean, how can you say this isn't happening?

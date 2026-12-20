@@ -1305,7 +1305,7 @@ The drawings in the book are official drawings from Wright-Patt. Okay. They are 
 All right, and you're really certain of that?
 
 [01:30:19] Robert Collins:  
-Yeah, because I have the drawings here with the labels on with the Air Force labels on.
+Yeah, because I have the drawings here with the labels on, with the Air Force labels on them.
 
 [01:30:24] Art Bell:  
 But you did destroy the originals.

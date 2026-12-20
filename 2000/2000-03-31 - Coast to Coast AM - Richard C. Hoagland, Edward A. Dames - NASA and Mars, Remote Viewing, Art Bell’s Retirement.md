@@ -1051,7 +1051,7 @@ Major Ames. I mean Dames. I'd like to ask you a question. On your, oh, what you 
 You mean his website?
 
 [02:17:15] Caller 4:  
-There information on how to get books on distant viewing, remote viewing?
+Yeah. Is there information on how to get books on distant viewing, remote viewing?
 
 [02:17:21] Art Bell:  
 Yeah. All right. So, in other words, are there literary references, Ed?

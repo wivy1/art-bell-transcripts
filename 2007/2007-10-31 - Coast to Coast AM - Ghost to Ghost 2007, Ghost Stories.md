@@ -901,7 +901,7 @@ Hi, Mike.
 And I am just calling. I had a story when I lived in Kentucky in 1993, and it's very interesting. It involves some pretty famous landmarks there in Kentucky. To begin with, I had I was a teenager, a senior in high school, and I had missed my bus for school. And seeing as I really had to graduate, and I didn't want to get the, you know, get in trouble from my father, I decided I better get to school as fast as I can.
 
 [01:12:45] Art Bell:  
-Me, that was usually a reason to stay home. Missed the bus, mom.
+For me, that was usually a reason to stay home. Missed the bus, mom.
 
 [01:12:49] Caller 19 (Mike):  
 Yeah, yeah.

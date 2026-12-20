@@ -2255,7 +2255,10 @@ Hi. My name is Marble. I'm calling from Milwaukee, Wisconsin.
 Welcome.
 
 [02:11:11] Caller 6 (Marble):  
-Thank you. First of all, I want to say that Kathleen's a very brave woman. I don't know about that.
+Thank you. First of all, I want to say that Kathleen's a very brave woman.
+
+[02:11:16] Kathleen A. Keating:  
+I don't know about that.
 
 [02:11:18] Art Bell:  
 Yeah, I think so too. I've seen the movies. As I said earlier, you know, people like Kathleen end up with two-by-fours through them usually, or giant church steeple things falling on them and piercing them into the ground.
@@ -2287,7 +2290,7 @@ It would seem worth it, wouldn't it, Art? But what if that?
 [02:13:25] Art Bell:  
 No, it would seem real to me. In other words, I'm a believe it, touch it, see it kind of guy. Right. I have trouble with religion, period, Kathleen. That's the truth, and it's just because I can't muster together this leap of faith it takes to believe all of this. I just can't do it. Even though I see the signs right in front of me, Kathleen. Even though I see the weather deteriorating, I see earthquakes increasing, I see children killing children. I see all of these signs that I believe are leading to something. I can't make that leap of faith to believe that it's leading to everything you're describing. I just can't do it.
 
-[02:14:05] Caller 6 (Marble):  
+[02:14:05] Kathleen A. Keating:  
 I think that you'll reach a moment that you can, one way or the other. You'll know. And until that time,
 
 [02:14:10] Art Bell:  

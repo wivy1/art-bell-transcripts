@@ -883,7 +883,7 @@ In other words, you didn't begin calling it predictive until after the event, or
 I said it would happen two weeks before it happened, every day for two weeks, up until the day that it happened. I was warning everybody, and everybody thought that I was crazy. And I used to have different visions like that.
 
 [01:41:13] Art Bell:  
-And well, what I would is stay in touch with me, will you? And as you get visions, email them off to me, and I'll pass them on.
+And well, what I would say to you is stay in touch with me, will you? And as you get visions, email them off to me, and I'll pass them on.
 
 [01:41:23] Caller 11:  
 Okay. All right.
@@ -1165,10 +1165,10 @@ If you miss the big Nostradamus issue of After Dark in November, you can still g
 Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach us at area code 775-727-1222, or call the Wildcard line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [02:03:31] Art Bell:  
-There really are some rides you might rather not take, and tonight we're talking about some of those. We have a clinical death line. That's all we're taking on that line. On that line, normally called the first-time caller line, it's area code 775-727-1222. Only thing we're taking is stories of actual full clinical deaths. It is fascinating and so much more. Otherwise, actually, it's kind of turning into that kind of a program, which is also okay. That's what we're doing, and if you'll stay right there, it is bound to be a-
+There really are some rides you might rather not take, and tonight we're talking about some of those. We have a clinical death line. That's all we're taking on that line. On that line, normally called the first-time caller line, it's area code 775-727-1222. Only thing we're taking is stories of actual full clinical deaths. It is fascinating and so much more. Otherwise, actually, it's kind of turning into that kind of a program, which is also okay. That's what we're doing, and if you'll stay right there, it is bound to be a ride.
 
 [02:07:38] Art Bell:  
-All right, she hung on all this time. Please proceed, honey.
+Well, all right, she hung on all this time. Please proceed, honey.
 
 [02:07:45] Caller 13:  
 Okay, here's kind of the clincher to this story. Last night, after the shadow orb flew at me and scared the book out of my hands, I felt this or felt like my cat walking on my bed.
@@ -2310,7 +2310,7 @@ You can't remember.
 No.
 
 [03:36:43] Art Bell:  
-But remember information coming at you from these beings of lights.
+But you remember information coming at you from these beings of lights?
 
 [03:36:48] Caller 25 (Barbara):  
 Yes, I remember that they told me I couldn't stay. It was like a very light room.

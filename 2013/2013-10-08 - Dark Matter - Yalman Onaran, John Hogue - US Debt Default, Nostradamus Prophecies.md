@@ -254,7 +254,7 @@ And the Iranian culture, even the Iranian conditioning, is not like those other 
 All right. Well, I'm sure you've seen all the overtures from Iran. I mean, they're sounding like our best buddies lately, and there was even a phone call and all the rest of it. But my question is, looking at the patterns of the past, is it BS?
 
 [01:04:03] John Hogue:  
-I don't think it is. It's not. It's not that cut and dry. See, here's the problem: we in the West are programmed. It's this or that. It's not rhetorical. You're talking to a culture which is lived on a very complicated Oriental rhetoricalness.
+I don't think it is. It's not that cut and dry. See, here's the problem: we in the West are programmed. It's this or that. It's not rhetorical. You're talking to a culture which is lived on a very complicated Oriental rhetoricalness.
 
 [01:04:20] Art Bell:  
 So it's like you're saying it could go either way.

@@ -601,7 +601,7 @@ So, but with regards to the sarcophagus around Chernobyl, if that's being built 
 Actually, both those things are really good questions in view of the economic condition of Russia.
 
 [01:04:44] Andrew Karam:  
-Yeah, and again, they have a record of not doing a tremendously good job with some of these complicated projects, or even with some simple projects. If they're building it, I don't know that I would feel as comfortable with it as if, you know, say, a European company were building it or an American company. You know, but there, I don't really know enough about the construction or the design or anything. I don't know who's doing the contract. I can't really tell you how comfortable I feel with it because I don't know enough about
+Yeah, and again, they have a record of not doing a tremendously good job with some of these complicated projects, or even with some simple projects. If they're building it, I don't know that I would feel as comfortable with it as if, you know, say, a European company were building it or an American company. You know, but there, I don't really know enough about the construction or the design or anything. I don't know who's doing the contract. I can't really tell you how comfortable I feel with it because I don't know enough about it.
 
 [01:05:16] Art Bell:  
 Somebody in Canada is asking about one of their nuclear plants up there, and I would you say that, and I'll extend it down to the U.S. that our nuclear reactors and that the Canadian nuclear reactors-they're the main group listening to us right now-Canada and the U.S. would be safe from a what was it, 9.0 earthquakes?

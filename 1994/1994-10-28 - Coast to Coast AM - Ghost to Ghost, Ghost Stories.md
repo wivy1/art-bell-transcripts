@@ -1238,7 +1238,7 @@ A.P. in San Diego, and this.
 
 Art, in January of 1976, I was busy cleaning the kitchen after dinner. The kids were in the living room watching TV, and my husband, a cop at the time, had returned to work. Suddenly, I heard a voice calling my name, 'Carol Ann.' It sounded like my grandfather, who lived in Indiana. I was in Mesa, Arizona. Regardless of how old I am, he always called me by both my first and middle name. About 15 minutes after this episode, the telephone rang. It was my sister in California. She was calling to tell me that my grandfather had passed away about an hour before. Since I had always been very close to my grandfather, I just figured he'd passed through to see me before he went on. It had been a couple of years since I'd seen him.
 
-In July of '80, I had a dream about both my grandparents, and they were in their wedding clothes, young and dancing and laughing and having a wonderful time. The next morning, my mom called me to inform me that Grandma had just passed away during the night. Think she came to me, let me know she was glad, and was with Granddad again, and both were very happy.
+In July of '80, I had a dream about both my grandparents, and they were in their wedding clothes, young and dancing and laughing and having a wonderful time. The next morning, my mom called me to inform me that Grandma had just passed away during the night. I think she came to me to let me know she was glad, and was with Granddad again, and both were very happy.
 
 Back to the phones on the toll-free line. You're on the air. Good morning.
 

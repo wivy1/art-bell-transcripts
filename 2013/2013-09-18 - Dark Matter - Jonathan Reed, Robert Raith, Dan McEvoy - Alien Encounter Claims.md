@@ -514,7 +514,7 @@ Well, I had to take the camera out to get to the water.
 Right.
 
 [00:50:34] Jonathan Reed:  
-It wasn't clear thinking. It was just the process of elimination. And at that moment, Art, in my head was none of this is real. I was actually thinking to myself, "This has to be all an illusion. I have you know somehow, you know, hurt myself or fell down or had some kind of massive stroke, and I am now living in this illusion." That's what my mind was telling me, because none of it felt real. So when I saw my camera, I thought, "Well, I'm going to take a picture of this, and none of it will come out, and then it'll prove to me that this nightmare is not going on." That was my thinking.
+It wasn't clear thinking. It was just the process of elimination. And at that moment, at that moment, Art, in my head was none of this is real. I was actually thinking to myself, "This has to be all an illusion. I have you know somehow, you know, hurt myself or fell down or had some kind of massive stroke, and I am now living in this illusion." That's what my mind was telling me, because none of it felt real. So when I saw my camera, I thought, "Well, I'm going to take a picture of this, and none of it will come out, and then it'll prove to me that this nightmare is not going on." That was my thinking.
 
 [00:51:23] Art Bell:  
 I completely understand. Yeah.

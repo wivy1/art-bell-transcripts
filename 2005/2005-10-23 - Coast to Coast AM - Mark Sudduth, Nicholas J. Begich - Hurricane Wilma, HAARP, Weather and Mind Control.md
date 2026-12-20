@@ -581,7 +581,7 @@ And the thing about that is, it's interesting. You know, to be on that subject i
 And Tony Tether.
 
 [01:02:08] Nicholas J. Begich:  
-Yeah, he's a director of DARPA, and he was the first person after the Assistant Secretary of Defense that Bernard Eastlund presented his concepts on HAARP to in the very.
+Yeah, he's a director of DARPA, and he was the first person after the Assistant Secretary of Defense that Bernard Eastlund presented his concepts on HAARP to in the very beginning.
 
 [01:02:19] Art Bell:  
 Remind everybody of what DARPA stands for.

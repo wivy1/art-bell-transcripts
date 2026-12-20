@@ -386,7 +386,7 @@ But
 Go ahead.
 
 [00:48:20] Jeremy Meador:  
-Oh, I was going to say, would you want me to talk a little bit about the general story before we get deep into specific parts of?
+Oh, I was going to say, do you want me to talk a little bit about the general story before we get deep into specific parts of the story?
 
 [00:48:27] Art Bell:  
 I do, yes, I do. Go ahead.
@@ -584,7 +584,7 @@ Well, originally I had gone to the town of Ruth because that's where I thought t
 Right.
 
 [01:02:50] Jeremy Meador:  
-I was given a rock. It looks almost I don't know if you know what hematite is, but it looks similar to this rock called hematite. Holding this in my hands, I'm telling you, and this rock, It's dark colored, almost like a dark brown or a black. Almost looks like a lava rock. It's almost like the color of a lava rock. It's smooth and it's magnetized. Like if you put a magnet near it, it'll stick to the magnet.
+I was given a rock. It looks almost I don't know if you know what hematite is, but it looks similar to this rock called hematite. I'm holding this in my hands, I'm telling you, and this rock, it's dark, dark colored, almost like a dark brown or a black. Almost looks like a lava rock. It's almost like the color of a lava rock. It's smooth and it's magnetized. Like if you put a magnet near it, it'll stick to the magnet.
 
 [01:03:15] Art Bell:  
 Okay.

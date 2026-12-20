@@ -155,7 +155,7 @@ Such thing never occurs when you're older. You know, when you sort of wish out l
 I guess from the heart of a child, right?
 
 [00:19:21] Art Bell:  
-The heart of a child, indeed. So, that's a wonderful story. Thank you very much.
+The heart of a child. Indeed so. Oh, that's a wonderful story. Thank you very much.
 
 [00:19:26] Caller 2 (Crystal):  
 You're welcome.
@@ -829,8 +829,11 @@ Oh no, no, no! No! I was so tickled. In fact, I could tell you it got. I hate to
 [01:37:00] Art Bell:  
 We're way short on time, so we've got to scoot.
 
-[01:37:03] Caller 19 (Catherine):  
-That's all right. Oh no, I'm not afraid of her at all. She's with me, and I'll see her again, and I'll get to see the rest of the family. But what's fun is, Carl sees them.
+[01:37:03] Art Bell:  
+That's all right.
+
+[01:37:05] Caller 19 (Catherine):  
+Oh no, I'm not afraid of her at all. She's with me, and I'll see her again, and I'll get to see the rest of the family. But what's fun is, Carl sees them.
 
 [01:37:14] Art Bell:  
 All right, I've got to hold it right there. I'm sorry, I just can't continue. We're out of time. From the other side of the world, this is Ghost to Ghost AM. Ghost to Ghost AM, actually.

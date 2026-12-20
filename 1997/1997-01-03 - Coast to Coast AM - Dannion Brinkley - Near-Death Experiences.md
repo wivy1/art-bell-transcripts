@@ -2107,7 +2107,7 @@ As beings of light.
 Continuously emanating fields of energy. Every single one of us who are listening and who are not listening, we are in a physical body, but we are light beings. We exist in multi-dimensional colors that are so beautiful and so wondrous that when I first when I saw him the first time, I was so amazed at the wonderment and the beauty of who we are, as opposed to how we deal with ourselves in a physical form. Over there, we continuously emanate. We're radiant. We're wondrous in colors and pastels and hues and patterns, and it's our natural selves. Whereas here, we deal with a physical, simple body. I think that the nature of energy medicines like qigong and the things that are happening in interactive auric field and that stuff really gives us a better perspective on who we are really, as opposed to physically.
 
 [03:03:52] Art Bell:  
-So there was no sense of the physical.
+So there was no sense of the physical?
 
 [03:03:56] Dannion Brinkley:  
 Yes, there was a sense of the physical, but it's a minute. Think of this as physical, Art. The basic physical component of the universe is an atom. An atom is basically hollow. If you look at an atom under a microscope,

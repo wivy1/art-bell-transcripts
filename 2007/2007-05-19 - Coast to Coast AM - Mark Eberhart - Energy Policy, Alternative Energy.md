@@ -684,10 +684,10 @@ Well, simply build these gigantic crafts that are about five to ten kilometers a
 UFOs.
 
 [00:39:30] Caller 17:  
-You know, the-
+You know, the round—
 
 [00:39:31] Art Bell:  
-Flying saucers.
+Flying saucers?
 
 [00:39:33] Caller 17:  
 Flying saucers, yeah.

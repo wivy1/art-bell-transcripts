@@ -99,7 +99,7 @@ That's what's happening.
 Oh, I know. I know. Have you made that?
 
 [00:15:58] Brendan Cook:  
-Ultimately, really, that's why we do this. I mean, we do this to try and prove to ourselves, you know, there is something on the other side. You know, I'd like nothing more than to record the voice of one of my lost relatives, just to say, oh, you know, everything's going to be okay. And we still haven't done anything like that. But I think that's what keeps pushing us. Is you know, I mean, because I'll be completely honest, I still haven't proven to myself that there is something else on the other side.
+Well, ultimately, really, that's why we do this. I mean, we do this to try and prove to ourselves, you know, there is something on the other side. You know, I'd like nothing more than to record the voice of one of my lost relatives, just to say, oh, you know, everything's going to be okay. And we still haven't done anything like that. But I think that's what keeps pushing us. Is you know, I mean, because I'll be completely honest, I still haven't proven to myself that there is something else on the other side.
 
 [00:16:30] Art Bell:  
 Okay. Well, then here you haven't recorded the voice of one of your lost relatives, but have you ever recorded the voice of anybody that you've dealt with? You know, who said, "Come on over here and record. We've got something going on." Have you ever played a tape for somebody who said, "Oh my God, that's Uncle Fred"?

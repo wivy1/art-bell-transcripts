@@ -908,10 +908,10 @@ Oh, I got a question. I want to know something about apparition. This was about,
 Yeah.
 
 [01:06:38] Caller 1:  
-And when I looked back, he was gone. But I saw him, plain as day. All right. Is that possible?
+And when I looked back, he was gone. But I saw him, plain as day. All right. How is that possible?
 
 [01:06:42] Art Bell:  
-Well, right. It is actually it leads us into an interesting area. Apparitions, generally, Doctor. I have several photographs that I believe to be photographs of of real ghosts. Yeah. And I solicit and I want those photographs. And anybody who sends them to me is rewarded somehow or another. They'll get it in my book or whatever. But are there apparitions? Are there ghosts? And can they be indeed photographed? And what do you think that lady saw?
+Well, all right. It is. Actually, it leads us into an interesting area. Apparitions, generally, Doctor. I have several photographs that I believe to be photographs of of real ghosts. Yeah. And I solicit and I want those photographs. And anybody who sends them to me is rewarded somehow or another. They'll get it in my book or whatever. But are there apparitions? Are there ghosts? And can they be indeed photographed? And what do you think that lady saw?
 
 [01:07:15] James R. Lewis:  
 Well, it's hard to tell what she saw because she was coming directly out of a dream state. And when you're in a dream state, you're already in an altered state of consciousness. And as you know, when you first wake up, you're still sort of back in a dream, and so I think that that her consciousness was much more open when she woke up, so that perhaps she could see something on the other side. Perhaps she saw, you know, something that was more mentally produced, like a dream image.

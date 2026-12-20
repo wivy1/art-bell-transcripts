@@ -395,7 +395,7 @@ Right.
 One in a hundred. So we certainly made progress, but I don't know. I mean, on a good day, I'm with you, 50-50. On a bad day, no way.
 
 [01:05:19] Michio Kaku:  
-Yeah, but you know, look at the spread of democracy. I mean, you know, when I open the newspaper, I can't believe what's happening. People taking to the streets. I mean, people taking control over their own future. You know, I mean, this was unheard of during the Cold War. During the Cold War, the world was frozen solid. During the Cold War, right?
+Yeah, but you know, look at the spread of democracy. I mean, you know, when I open the newspaper, I can't believe, I can't believe what's happening. People taking to the streets. I mean, people taking control over their own future. You know, I mean, this was unheard of during the Cold War. During the Cold War, the world was frozen solid. During the Cold War, right?
 
 [01:05:39] Art Bell:  
 It's true. We're a solid notch above that.
@@ -536,7 +536,7 @@ How big?
 Well, it's going to be miles long. We have a linear collider outside San Francisco at Stanford. It's two miles long, and this is going to be many multiples of that. So it's going to be miles and miles long, a linear collider that slams electrons into anti-electrons, and we hope to find, you know, particles beyond the Higgs. That is,
 
 [01:22:57] Art Bell:  
-So for people who are not collider familiar, most of this, what's the deal? The bigger the collider, miles and miles long, the faster the acceleration, the bigger the collision. What's the deal?
+So for people who are not collider familiar, most of us, what's the deal? The bigger the collider, miles and miles and miles and miles long, the faster the acceleration, the bigger the collision. What's the deal?
 
 [01:23:14] Michio Kaku:  
 Yeah, exactly right. You got it. The bigger they are, the faster they go, the more energy you get in the collision, and then you're going backwards in time. It's a time machine because you're recreating matter that didn't exist since 13.7 billion years, since the beginning of the universe. That was the Big Bang. So we're recreating on a tiny, microscopic scale matter that didn't exist for 13.7 billion years since the beginning of the universe. So what we want to do is to figure out, you know, why the universe banged. What set off the universe? What was the match that set off the Big Bang?

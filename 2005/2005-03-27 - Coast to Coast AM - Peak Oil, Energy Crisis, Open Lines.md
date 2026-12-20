@@ -225,7 +225,7 @@ How are you?
 I'm fine.
 
 [00:35:54] Caller 5:  
-Great. Thank you for allowing me to answer the questions, Mr. Bell. First of all, I'd like to.
+Great. Thank you for allowing me to answer the questions, Mr. Bell. First of all, I'd like to say—
 
 [00:35:59] Art Bell:  
 Okay, this is Art. There's no one else here. I'm the only one, so.

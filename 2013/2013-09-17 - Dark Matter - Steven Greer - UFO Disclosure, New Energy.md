@@ -1297,7 +1297,7 @@ Well, you know what? I've been trying like for 15 years to get a hold of you, an
 15 years of effort.
 
 [03:09:43] Caller 11:  
-Yeah, and then now you come back and guess what? I got like six XMs that I was gonna cancel up that I listened Coast to Coast on. And man, it's really cool talking to you now. I can't believe it.
+Yeah, and then now you come back and guess what? I got like six XMs that I was gonna cancel out that I listened Coast to Coast on. And man, it's really cool talking to you now. I can't believe it.
 
 [03:09:56] Art Bell:  
 I'm glad you're here. What's up?

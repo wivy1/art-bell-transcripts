@@ -4276,7 +4276,7 @@ I just got through reading Courtney Brown's book the night before your show aire
 Uh huh.
 
 [03:19:32] Caller 60 (Ron):  
-And I was wondering when I was listening to him, he might have a higher reason for himself. But what about the Federation? The whole point of his writing the book and the Federation telling him was to get out the truth to people. Now, what if people don't believe him? How's he going to do that?
+And I was wondering when I was listening to him, he might have a higher reason for himself. But what about the Federation? The whole point of his writing the book and the Federation telling him was so he could get out the truth to people. Now, what if people don't believe him? How's he going to do that?
 
 [03:19:49] Art Bell:  
 I don't know. I think it's going to be a very difficult mission indeed. He's made it very difficult, and he can't tell us why. So.
