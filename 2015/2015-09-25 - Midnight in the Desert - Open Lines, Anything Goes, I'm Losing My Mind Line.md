@@ -2603,7 +2603,7 @@ This is Millie. Hi, I'm Millie, and I'm in Central Arkansas.
 Okay.
 
 [02:09:42] Caller 33 (Millie):  
-And I got two quick stories for you tonight. We're talking about the shadow people.
+And I've got two quick stories for you tonight. We're talking about the shadow people.
 
 [02:09:49] Art Bell:  
 Yes.

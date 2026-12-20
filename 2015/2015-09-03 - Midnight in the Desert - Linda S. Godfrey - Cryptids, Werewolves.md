@@ -380,7 +380,7 @@ Well, they-they could definitely, you know, and there may be something to that. 
 True.
 
 [00:50:31] Linda S. Godfrey:  
-See animals and creatures and things that might be lurking around that normally would just be part of the darkness to them. So, is it that animals are doing more, or just that we're out there and able to see more? You know, that that's another possibility.
+They can see animals and creatures and things that might be lurking around that normally would just be part of the darkness to them. So, is it that animals are doing more, or just that we're out there and able to see more? You know, that that's another possibility.
 
 [00:50:48] Art Bell:  
 It's a possibility, but I don't know. I really don't know. I think the full moon has an effect on behavior of mammals. I believe that.

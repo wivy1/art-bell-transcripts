@@ -1526,7 +1526,7 @@ Yeah.
 Well, no doubt, no doubt there could be chemicals released at that time, but that's not why that happens, and it's not why you have a vivid recall of everything that was going on when you were supposed to be out cold. So, yeah, I agree.
 
 [02:08:01] Ronnie Rennae Foster:  
-Yeah, we
+Yeah, we know.
 
 [02:08:01] Art Bell:  
 There have been stories. There have been stories, ladies, of people clinically dead for an hour who have come back to life. Now, I'm sorry, but even for me, clinically dead for an hour, that's dead.

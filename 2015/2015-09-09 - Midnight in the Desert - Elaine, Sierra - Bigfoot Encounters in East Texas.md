@@ -128,7 +128,7 @@ That was in '07, and so he's been here since then.
 So, this is a regular thing.
 
 [00:15:51] Elaine:  
-Yeah, it is. And I've been so disappointed. Sometimes I wanted to move, but it's not. We're not able to move, and we just figure out ways to live with it. You know, it's.
+Yeah, it is. And I've been so disappointed. Sometimes I wanted to move, but we're not able to move, and we just figure out ways to live with it. You know, it's.
 
 [00:16:04] Art Bell:  
 And how do you do that?
@@ -1298,7 +1298,7 @@ I have, and I was insulted. You know, these people are supposed to be out there,
 In what way?
 
 [01:44:10] Elaine:  
-I don't know. I've got the emails. I ended up sending the copy of the email to the president of the research thing, but it was several years ago, and it just you know it just got to me. I don't I don't deserve to be insulted. Just you know you know it was just stupid. I don't know what I told them, but I probably told them the story about me and the bigfoot here and some of the stuff that goes on. And they were questioning me. And then I had a group up north. I think it's a national one, and I don't know what they. I just they. I don't know. They said, well, we can help you, and I don't. I don't know. It just they don't. They're not. I don't need their help. I don't need them to come here and research. This is my story, my life. I have to live with it, and that's about the bottom line, you know.
+I don't know. I've got the emails. I ended up sending the copy of the email to the president of the research thing, but it was several years ago, and it just you know it just got to me. I don't deserve to be insulted. Just you know you know it was just stupid. I don't know what I told them, but I probably told them the story about me and the bigfoot here and some of the stuff that goes on. And they were questioning me. And then I had a group up north. I think it's a national one, and I don't know what they. I just they. I don't know. They said, well, we can help you, and I don't. I don't know. It just they don't. They're not. I don't need their help. I don't need them to come here and research. This is my story, my life. I have to live with it, and that's about the bottom line, you know.
 
 [01:45:06] Art Bell:  
 Okay.

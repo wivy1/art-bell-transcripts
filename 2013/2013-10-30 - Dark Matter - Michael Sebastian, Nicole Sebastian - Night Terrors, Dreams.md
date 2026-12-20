@@ -1328,7 +1328,7 @@ Just fine.
 Hey, a few weeks ago, I'm a truck driver. A few weeks ago, I was in my bunk sleeping. My co driver was driving, and I had a dream nightmare that I was on the top bunk. We were heading towards an overpass. The overpass was really low.
 
 [02:23:49] Art Bell:  
-Oh my!
+Oh my god!
 
 [02:23:50] Caller 5 (Dave):  
 And it was going to squish me.

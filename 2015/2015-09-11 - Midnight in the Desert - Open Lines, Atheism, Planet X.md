@@ -987,7 +987,7 @@ Oh, it was just you know the whole entire new movie.
 I'm sorry. Next
 
 [00:50:41] Caller 12 (Ian):  
-Thing, it's the whole entire planet. Next thing, it was just it's stupid. I mean, because what's this planet X?
+Thing, it's the whole entire Planet X thing, it was just it's stupid. I mean, because what's this planet X?
 
 [00:50:49] Art Bell:  
 Okay. Well, all right, but see, this is now my atheist line, Ian. So you'll you'll have to call it. I know it's stupid. It seems stupid to me too. But one day, one day, it may not be. One day, one of these things may happen. Of course, none of these people would be around to say "I told you so," or anything like that. No, unless they had the right manhole cover, I guess. Hello there, you're on the air.

@@ -1162,7 +1162,7 @@ Yeah, you can. It's a it's an energy thing.
 Oh man, I'm jealous.
 
 [01:53:32] Albert Taylor:  
-More intense than a physical experience.
+It's more intense than a physical experience.
 
 [01:53:36] Art Bell:  
 Really?

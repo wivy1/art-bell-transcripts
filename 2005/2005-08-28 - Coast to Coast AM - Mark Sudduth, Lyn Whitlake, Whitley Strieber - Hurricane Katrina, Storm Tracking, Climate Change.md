@@ -446,7 +446,7 @@ It could bring that core right over Lake Pontchartrain, where they will have nor
 Well, it's got a little bit of. I believe it's got a little bit of west component.
 
 [00:48:13] Mark Sudduth:  
-Correct, northwest.
+Correct, north-northwest.
 
 [00:48:14] Art Bell:  
 North-northwest.

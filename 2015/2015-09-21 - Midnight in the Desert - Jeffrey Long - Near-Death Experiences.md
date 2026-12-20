@@ -672,10 +672,10 @@ Right. Thank you very much. Thank you. And take care. To the phone. Hello there.
 Hey, Art, it's Tom from Florida.
 
 [01:36:03] Art Bell:  
-Yes.
+Yes, hello.
 
 [01:36:04] Caller 4 (Tom):  
-Hello, Doctor Long. Hey, how you doing, Doctor Long? Yeah, my question actually, my question was kind of answered maybe a little bit earlier with the gentleman who started to appear to his aunt. I was going to ask if how often is it counted that you know living people actually during the time of the NDE living people encounter that relative appearing to them as a spirit. But the other question I have is, I'm sorry, go ahead.
+Doctor Long. Hey, how are you doing, Doctor Long? Yeah, my question actually, my question was kind of answered maybe a little bit earlier with the gentleman who started to appear to his aunt. I was going to ask if how often is it counted that you know living people actually during the time of the NDE living people encounter that relative appearing to them as a spirit. But the other question I have is, I'm sorry, go ahead.
 
 [01:36:34] Jeffrey Long:  
 Yeah, that's an interesting thing. One thing that makes me think about this are what's called shared near-death experiences, and that's analogous to this. And I think an important point to make here: I have a series. I'm up to 14 now, where there were two or more people that had simultaneous life-threatening events, and remarkably, these two individuals are aware of each other, interact with each other. Both of them seem to be having a near-death experience. For example, one of the very first of the experiences that are shared near-death experiences I ever got was a guy and his fiancee involved in a very bad car wreck, and they went up in an out-of-body experience, hand in hand, and they went up and met some spiritual beings who they felt great love and compassion. But they told the two of them that the gentleman was going to return to earthly life. He wasn't really fully dead, but his fiancee had died and would not be able to return to earthly life, and these spiritual beings reached out and separated the handhold that they had, and led his fiancee down toward the light. And then this guy-I mean, the guy-vividly describes waking up in the car, returning to consciousness, and even with his eyes closed, even with not being aware of anything else going on, he knew immediately that his fiancee right beside him was dead because he had experienced that.

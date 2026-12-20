@@ -727,7 +727,7 @@ I don't. I don't think that we'll be welcoming them if they come at our doorstep
 Well, Marian, unless they have control of your mind, and then you'll say, "Come on in." Thank you very much for the call. Let's go to Roseburg, Oregon. Hello.
 
 [02:00:07] Caller 10:  
-Hey, how you guys doing tonight?
+Hey, how are you guys doing tonight?
 
 [02:00:09] Art Bell:  
 Very well, thank you.
@@ -969,7 +969,7 @@ Hi, Art.
 Yes.
 
 [02:19:46] Caller 17:  
-Hi. I'm so glad to talk to you. I talked to you years ago, and I love your program. It's so happy it's back. I wanted to ask two things. I wanted to ask if there's a reference or any reports of how dogs, particularly, or cats, act to these. And also, years ago, I heard something about Howard Hughes that he became terrified of something like this, and it caused him to become such a recluse.
+Hi. I'm so glad to talk to you. I talked to you years ago, and I love your program. I'm so happy it's back. I wanted to ask two things. I wanted to ask if there's a reference or any reports of how dogs, particularly, or cats, act to these. And also, years ago, I heard something about Howard Hughes that he became terrified of something like this, and it caused him to become such a recluse.
 
 [02:20:15] Nick Redfern:  
 Yeah, actually, that's an interesting question. I'm not personally aware of any responses from cats, but I do know that dogs have responded either with sort of terror or quite violently towards man in black. There's a couple of cases where you know they sort of very aggressively barked as if the dogs were sort of not under the control of the man in black when the door was opened. And there are other cases, and there's also a famous black-eyed children case where the dogs acted in a very frightened fashion, and just when the door was opened and they saw them, they just charged under the bed, you know, and just wouldn't come out. So animals definitely have a reaction to the men in black, there's no doubt about that at all, and to the black-eyed children. Now, what was the other part of the question?

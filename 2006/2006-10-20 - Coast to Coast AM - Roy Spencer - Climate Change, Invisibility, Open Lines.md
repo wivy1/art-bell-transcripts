@@ -1799,7 +1799,7 @@ It could, and you know, I guess another element of that would be, you know, if y
 Dress it down.
 
 [02:09:39] Caller 24 (Jim):  
-A '77 Impala with you know five shades of rust.
+Make it look like a '77 Impala with you know five shades of rust.
 
 [02:09:42] Art Bell:  
 There you go. Can you imagine how much fun you could have with invisibility on Halloween?

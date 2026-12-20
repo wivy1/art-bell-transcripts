@@ -77,7 +77,7 @@ I mean, it's easy to get caught on little things, but I mean, end of the world s
 Right. Right.
 
 [00:13:24] Art Bell:  
-Okay. In fact, yeah, I called Loyd about this, and I said, "Hey, you know, we're going to be asking, talking about this tonight, and you need to be prepared to comment on it." So that's why I called him, and he checked into it, and we both found out about same time that it was,
+Okay. In fact, yeah, I called Loyd about this, and I said, "Hey, you know, we're going to be asking, talking about this tonight, and you need to be prepared to comment on it." So that's why I called him, and he checked into it, and we both found out about the same time that it was,
 
 [00:13:39] Loyd Auerbach:  
 Yeah.

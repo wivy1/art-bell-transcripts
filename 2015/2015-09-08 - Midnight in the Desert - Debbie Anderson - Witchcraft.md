@@ -1085,7 +1085,7 @@ All right, but here's here's the problem with reincarnation. Since nobody has se
 I would say that I disagree with you on not remembering a previous life, at least parts of it. When I met Fred, as far as I knew, that was the first time I'd ever laid eyes on him in this lifetime. But I knew him, and I there is no question in my mind, but that we have been together for many, many lifetimes.
 
 [01:19:37] Art Bell:  
-I I don't I shouldn't laugh at that. I just recently saw a movie and I can't remember the name. I can't remember that it was about eyes and reincarnation. And if you haven't seen it, the name will occur to me, or I will look it up. But it was absolutely an astounding, astounding movie. So I'll get you the name, and and I think you'd be very interested. In the meantime, somebody named Maple is here on Skype. Hello,
+I shouldn't laugh at that. I just recently saw a movie and I can't remember the name. I can't remember that it was about eyes and reincarnation. And if you haven't seen it, the name will occur to me, or I will look it up. But it was absolutely an astounding, astounding movie. So I'll get you the name, and and I think you'd be very interested. In the meantime, somebody named Maple is here on Skype. Hello,
 
 [01:20:10] Caller 5 (Maple):  
 Hello, Art. Can you hear me?
@@ -1157,7 +1157,7 @@ No.
 No, I worship Bast. She's the Egyptian goddess of pleasure, and she manifests as a black cat.
 
 [01:22:26] Caller 6 (Larry):  
-Okay, I'm having a problem with the duality between your masonry and and witchcraft, I don't I don't get how those two go together. Really,
+Okay, I'm having a problem with the duality between your masonry and and witchcraft, I don't get how those two go together. Really,
 
 [01:22:37] Debbie Anderson:  
 I apologize. I don't have a problem with them. As a matter of fact, I have quite a few witches who are also Masons.
