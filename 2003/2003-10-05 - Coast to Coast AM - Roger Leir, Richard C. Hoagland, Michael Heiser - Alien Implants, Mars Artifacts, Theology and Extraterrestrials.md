@@ -2308,10 +2308,25 @@ Absolutely, Mike. You want to tell them why?
 The the Koran of all the three major book religions, Judaism, Christianity, and Islam, the Koran is is probably the clearest in allowing for other worlds.
 
 [02:17:13] Richard C. Hoagland:  
-It allows for ETs, Art,
+It allows for ETs, Art, right in the Koran.
 
-[02:18:00] Art Bell:  
-To meet your whole life, and you can't trivial, you can't marginalize these people. I'm telling you right now.
+[02:17:16] Art Bell:  
+All right. Well, then Lou's wrong.
+
+[02:17:18] Richard C. Hoagland:  
+Well, he's looking at the terrorist spin-doctoring of a tiny, tiny percentage of the Muslims of the world.
+
+[02:17:26] Art Bell:  
+Well, again...
+
+[02:17:27] Richard C. Hoagland:  
+That would be like taking out a tiny percentage of fundamentalist Christians and making them the problem.
+
+[02:17:32] Unknown Speaker 5:  
+Right.
+
+[02:17:33] Art Bell:  
+Well, you're saying, you keep saying of every religion that the only problems are going to be a tiny, tiny percentage. But gosh darn it, you guys. I'm telling you right now, this tiny percentage, first of all, I'm not so sure it's so tiny. And secondly, they're definitely not quiet. They are the most aggressive, verbose, active people that you're ever going to want to meet your whole life. And you can't trivial— you can't marginalize these people. I'm telling you right now.
 
 [02:18:06] Richard C. Hoagland:  
 We're not marginalizing; we're talking to them.
@@ -2328,7 +2343,7 @@ Well, a lot of this, though, gentlemen, is going to depend on how this occurs. A
 [02:20:51] Michael Heiser:  
 Well, the first, the first question of thinking Christian is going to ask is, how do we know that? How do you prove that? And what I usually get is, oh, well, there's the genetic similarity. Oh well, there's a visual similarity. Oh well, there's this. Oh well, there's well. Hey, we got that on the planet Earth. And again, there's a logical disconnect to it. So even if there's a genetic, if there's a genetic similarity, that doesn't mean that that one species created another.
 
-[02:21:17] Unknown Speaker 5:  
+[02:21:17] Unknown Speaker 6:  
 Let me read.
 
 [02:21:17] Michael Heiser:  

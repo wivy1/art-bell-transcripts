@@ -647,25 +647,13 @@ Can we ever get to a point that we could artificially control weather systems of
 All right, we'll hold
 
 [01:16:51] Art Bell:  
-It right there. Now that that's interesting, interesting place to leave it. That in response we could somehow artificially perhaps control the weather, the climate, to compensate for what otherwise will occur. Now I, you're listening to a climatologist with whom I obviously agree. Not much we can do about
-
-[01:17:12] Art Bell:  
-It.
+It right there. Now that that's interesting, interesting place to leave it. That in response we could somehow artificially perhaps control the weather, the climate, to compensate for what otherwise will occur. Now I, you're listening to a climatologist with whom I obviously agree. Not much we can do about it.
 
 [01:17:13] Art Bell:  
 Be right back.
 
 [01:19:21] Art Bell:  
-Well, I may not be a meteorologist, but I've talked
-
-[01:19:24] Art Bell:  
-To them. I may not be
-
-[01:19:25] Art Bell:  
-A climatologist, but I've talked
-
-[01:19:27] Art Bell:  
-To them.
+Well, I may not be a meteorologist, but I've talked to them. I may not be a climatologist, but I've talked to them.
 
 And actually, tonight we've got the top U.S. meteorologist already interviewed, and one of the top climatologists in the middle of being interviewed. All about climate change. Don't touch that dial.
 
@@ -1089,10 +1077,7 @@ Through the isthmus of Panama,
 Okay,
 
 [01:52:46] Caller 8:  
-Or anywhere in that region where it would be effective. And we would not only enrich those people, which would only decrease their population growth. But we'd enrich people in our own continents that need an economic base where they're at. And it's a type of thing where you could put tracers on that water and see if it was effective in suppressing
-
-[01:53:06] Caller 8:  
-The specific change.
+Or anywhere in that region where it would be effective. And we would not only enrich those people, which would only decrease their population growth. But we'd enrich people in our own continents that need an economic base where they're at. And it's a type of thing where you could put tracers on that water and see if it was effective in suppressing the specific change.
 
 [01:53:08] Art Bell:  
 Linda, would there be any Amelia? Would we ameliorate anything? Would anything change if we were to open up some sort of slice in an area in Central America, so the oceans could commingle at that point rather than?

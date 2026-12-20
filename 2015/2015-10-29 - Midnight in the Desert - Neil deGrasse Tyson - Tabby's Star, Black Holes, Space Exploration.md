@@ -1304,7 +1304,7 @@ Well, we have to be careful about other universes because the same concepts that
 Well, maybe you just flip that coin into an antimatter universe.
 
 [02:17:58] Neil deGrasse Tyson:  
-Oh, that as well. You always got to carry. If an alien lands, don't shake his hand until you toss it a coin. If the alien spontaneously annihilates, then you say, "Oop, that was an antimatter alien." They probably would have annihilated by coming in contact with Earth's atmospheric molecules to begin with. But this is what led to the idea that the Tunguska explosion might have been an antimatter chunk that exploded in midair. But you don't need antimatter to make that explosion; an ordinary asteroid or comet will do. So yeah, you want to make sure they're not antimatter. That would be a bad situation.
+Oh, that as well. You always got to carry some. If an alien lands, don't shake his hand until you toss it a coin. If the alien spontaneously annihilates, then you say, "Oop, that was an antimatter alien." They probably would have annihilated by coming in contact with Earth's atmospheric molecules to begin with. But this is what led to the idea that the Tunguska explosion might have been an antimatter chunk that exploded in midair. But you don't need antimatter to make that explosion; an ordinary asteroid or comet will do. So yeah, you want to make sure they're not antimatter. That would be a bad situation.
 
 [02:18:37] Art Bell:  
 Certainly would. You'd have to apologize, because there'd be nobody left to apologize to.

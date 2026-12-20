@@ -904,7 +904,7 @@ Infrared, high definition, black and white, set at the proper frequency to see t
 Okay,
 
 [01:15:03] Michael Lynch:  
-Now we go along. Now I see this entity again, so I get really curious, and so it seems to be around one particular individual. I go up to that individual and I said, "You have a relative that died recently," and she said, "My father died." And I said, "I think he's with you right now."
+Now we go along. Now I see this entity again, so I get really curious, and so it seems to be around one particular individual. I go up to that individual and I said, "Did you have a relative that died recently?" and she said, "My father died." And I said, "I think he's with you right now."
 
 [01:15:26] Art Bell:  
 Really?
@@ -1082,7 +1082,7 @@ Yeah, we've tried that, and the expense and the time and the coaxing became prob
 So you're saying you can actually suck a soul into a capacitor, which of course holds a charge,
 
 [01:33:22] Michael Lynch:  
-Which would hold a charge. So what we're doing is we're bleeding off. We could virtually bleed off a lot of it, a lot of that energy. Now we couldn't really maintain it, but we could bleed it off. So an entity like this gentleman who was scratched, that would been preventable with the with a proper suit. He could have worn it. We actually came up with a halo.
+Which would hold a charge. So what we're doing is we're bleeding off. We could virtually bleed off a lot of it, a lot of that energy. Now we couldn't really maintain it, but we could bleed it off. So an entity like this gentleman who was scratched, that would have been preventable with a proper suit. He could have worn it. We actually came up with a halo.
 
 [01:33:47] Art Bell:  
 In essence, you're grounding them out, right?
@@ -1178,7 +1178,7 @@ All right. Well, here's another one for you, doctor. It has to do with reincarna
 Yes, I've heard variations of stories. I've heard that sometimes it's every hundred years a person gets reincarnated, and I've heard it being within a few years. And in India, there was a little girl not too long ago who came out and said she was one of the astronauts who died in the space shuttle incident. She actually knew her father's name. She knew the village where she lived, and she was, you know, less than five or six years old.
 
 [01:45:49] Art Bell:  
-Yes, that matches up so well with a recent movie called I Origins. You see that?
+Yes, that matches up so well with a recent movie called I Origins. Did you see that?
 
 [01:45:54] Michael Lynch:  
 No, I haven't seen that yet.
@@ -1373,7 +1373,7 @@ Yes.
 Probably a matter of forgiveness.
 
 [02:02:35] Michael Lynch:  
-Yeah, the odd thing is that there's a lot of things that we talk about, like angels and miracles, and the Vatican has a whole room of these things. We look at them very lightly, but at the same time, the energy to do this is out there, and it's a medium, it's a matrix of energy that's fueling not only this reality, it's fueling this reality in a way that our conscious mind is looking at it, and then we can alter it if we so desire. So, to have psychoanalysis on the other side with angels or superior beings or guides, I say absolutely. I say why not, you know? And we may be totally embarrassed when we get on the other side of you know our lifestyle or our lives or whatever. But at the same time, if we can forgive ourselves, accept this next life, then we are reimmersed in that energy, and we are reconnected on the same level, so my energy is absorbed back in, and all my memories come back. I can go back to all my past lives, all my future lives, if I so desire. It becomes infinite, infinite, infinite time, infinite space because you're nothing but energy. If we look at the process, even Einstein said if you're the speed of light, time stops. Well, if you're just pure energy, electricity, if you're just pure electricity, you have no time, zero time. It's when you drop out of that is when linear time.
+Yeah, the odd thing is that there's a lot of things that we talk about, like angels and miracles, and the Vatican has a whole room of these things. We look at them very lightly, but at the same time, the energy to do this is out there, and it's a medium, it's a matrix of energy that's fueling not only this reality, it's fueling this reality in a way that our conscious mind is looking at it, and then we can alter it if we so desire. So, to have psychoanalysis on the other side with angels or superior beings or guides, I say absolutely. I say why not, you know? And we may be totally embarrassed when we get on the other side of you know our lifestyle or our lives or whatever. But at the same time, if we can forgive ourselves, accept this next life, then we are reimmersed in that energy, and we are reconnected on the same level, so my energy is absorbed back in, and all my memories come back. I can go back to all my past lives, all my future lives, if I so desire. It becomes infinite, infinite, infinite time, infinite space because you're nothing but energy. If we look at the process, even Einstein said if you go to the speed of light, time stops. Well, if you're just pure energy, electricity, if you're just pure electricity, you have no time, zero time. It's when you drop out of that is when linear time.
 
 [02:04:16] Art Bell:  
 Okay, that makes sense. I mean, earlier you were saying zillion, and that doesn't work. But I mean, you're talking about infinity, basically, or you-

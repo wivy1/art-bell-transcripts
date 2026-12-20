@@ -32,7 +32,7 @@ Now that, and I must say that I'm very pleased that we teamed up in April and Ma
 This is what I asked tonight. I specifically asked Boris and and through him, Joe Schor, what it is that I can say regarding our conversations, and they basically gave me carte blanche to say anything I want. So let me try to, you know, work through this and bring everyone up to speed at the same time.
 
 [00:09:06] Robert Bauval:  
-Yeah.
+Yes. We've been all ears here, Richard.
 
 [00:09:07] Richard C. Hoagland:  
 Well, as as I as I told you when I talked to you after my five hour meeting, what impressed me about Joe Schor is he was a scientist. He had yellow pads. He took copious notes. I shared a lot with him freely. In fact, I opened my conversation with him by saying, I'm not here to get anything. I am here to provide you with information that there has been a high level, how should I use the term, interest on the part of the United States government in what is under the plateau and in the pyramids at Egypt, and I can prove it from our NASA investigation, and I laid out for him with the you know portable laptop computer that I have with me the same kind of evidence that I have shared with you, Graham, when I sent you those FedEx packets in Washington several weeks ago, and a similar packet to you, Robert, in England several weeks ago. And that evidence was so compelling that Joe Schor immediately set in motion certain discussions involving how we can calibrate the accuracy of what is found under these rooms and in these chambers under the plateau.
@@ -116,7 +116,7 @@ Well, Dr. El-Baz, I was able to demonstrate to Joe Schor is a pivotal figure con
 I would like to state immediately in response to that, Richard, that we cannot be party to anything about which the public is not fully informed. That may be naive; it may not be geopolitical, but we think that absolute honesty and openness and public accountability are essential in this matter.
 
 [00:19:26] Art Bell:  
-All right, gentlemen, let's hold it right there. It's obvious where we're going from there, at least it is to me. And so we'll pick up on that exact point when we come back. I'm Art Bell. This is the CBC Radio Network. Don't forget, we're going to Egypt next year. If you want to be part of it and come along, you're on the East Coast. Call 800-624-7779. Midwest 800-633-2732. In the West 800-848-7120 nine a.m. Sunday or eight a.m. Monday morning. We'll be right back.
+All right, gentlemen, let's hold it right there. It's obvious where we're going from there, at least it is to me. And so we'll pick up on that exact point when we come back. I'm Art Bell. This is the CBC Radio Network. Don't forget, we're going to Egypt next year. If you want to be part of it and come along, if you're on the East Coast, call 800-624-7779. Midwest 800-633-2732. In the West 800-848-7120 nine a.m. Sunday or eight a.m. Monday morning. We'll be right back.
 
 [00:20:47] Ross Mitchell (recording):  
 This is the CBC Radio Network.
@@ -170,7 +170,7 @@ Just you you you're going to make an opinion. Please state it.
 Well, John tends to rub people the wrong way. Sometimes he is extremely direct. Some point, sometimes to the point of being overly direct, and at times he is extraordinarily undiplomatic. Well, I know from personal knowledge
 
 [00:27:07] Graham Hancock:  
-The traits that we actually like about. Yeah, we really admire that in John the open the openness and the honesty and the fearlessness in defending principle and truth.
+The traits that we actually like about John. Yeah, we really admire that in John the open the openness and the honesty and the fearlessness in defending principle and truth.
 
 [00:27:16] Richard C. Hoagland:  
 Well, but in this case, what John did was not defend principle and truth. He took a very direct personal shot at Zahi Hawass when Doctor Hawass was down, and without going into great detail, Zahi Hawass because of this developed an extraordinary personal animosity. This is at the level of a of a of a food fight at you know some level between John West and Zahi Hawass

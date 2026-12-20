@@ -1579,7 +1579,9 @@ Well, there you are.
 Okay.
 
 [01:57:16] Art Bell:  
-See you later. And sometimes that's the way it's going to be. It's hell. I've gone an hour without taking a caller. Just depends. People are going to have to learn this show is never the same night to night. It's a different program every night. So if I've got a lot to say, yeah, I might not take caller. Normally, I do though.It's Bill again, Art. Doing my best to keep warm here in Nashville. Single-digit temps with minus 25 degree windchills. Oh man! And more of the same in the forecast for the rest of the weekend. Know of any openings at stations in Hawaii? Anyway, you said you're going to have your mom on the air later tonight. Do we refer to her as Ma Bell? Sure. Why not? She is Ma Bell. Legitimately, she is Ma Bell. So, sure, you can call her that. I guess you can ask her.
+See you later. And sometimes that's the way it's going to be. It's hell. I've gone an hour without taking a caller. Just depends. People are going to have to learn this show is never the same night to night. It's a different program every night. So if I've got a lot to say, yeah, I might not take caller. Normally, I do though.
+
+It's Bill again, Art. Doing my best to keep warm here in Nashville. Single-digit temps with minus 25 degree windchills. Oh man! And more of the same in the forecast for the rest of the weekend. Know of any openings at stations in Hawaii? Anyway, you said you're going to have your mom on the air later tonight. Do we refer to her as Ma Bell? Sure. Why not? She is Ma Bell. Legitimately, she is Ma Bell. So, sure, you can call her that. I guess you can ask her.
 
 [01:58:06] Caller 11:  
 Hello, Art Bell.

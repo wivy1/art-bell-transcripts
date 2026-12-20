@@ -1141,6 +1141,27 @@ Oh, no question about it, and a young woman's voice at that. Listen very careful
 [01:38:59] Unknown Speaker 5 (recording):  
 Brendan.
 
+[01:39:00] Brendan Cook:  
+Hold on a second, Barbara.
+
+[01:39:06] Unknown Speaker 5 (recording):  
+Brendan.
+
+[01:39:10] Art Bell:  
+Well, that's no radio voice, that's for sure.
+
+[01:39:15] Barbara McBeath:  
+No, that's no radio voice. And there were women in this prison that were prisoners there.
+
+[01:39:20] Unknown Speaker 6:  
+There were?
+
+[01:39:21] Barbara McBeath:  
+Yes. They were kept separate from the men. They were above, they were kind of attached in an area.
+
+[01:39:31] Art Bell:  
+Well, you know what? Maybe the bad ones are not out wandering around. I mean, what if you die in prison? Maybe the larger cosmos keeps you in prison.
+
 [01:39:45] Brendan Cook:  
 Well, you know, I kind of have a theory that hell is repetition, and what worse place to be than prison and keep repeating that over and over and over again.
 

@@ -29,10 +29,7 @@ D.C.
 Okay, and Ray?
 
 [00:06:30] Ray Villard:  
-Oh, I'm up in
-
-[00:06:32] Ray Villard:  
-Maryland, outside of Baltimore.
+Oh, I'm up in maryland, outside of Baltimore.
 
 [00:06:32] Art Bell:  
 Okay, excellent. Gentlemen, first of all, welcome to the program. Glad to have you both on. You both. Let me be straight about this. You both are employees, or are you not, of NASA?
@@ -47,25 +44,16 @@ First. Thanks for having us on this morning. I'm Don Savage, and I am an employe
 Okay, Ray.
 
 [00:07:14] Ray Villard:  
-Art, I'm a news manager at the Space Telescope Science Institute. We're run by a consortium of universities, and we're based at Johns Hopkins University. And the primary goal of my office is to put out the latest findings from Hubble that are of public interest, and we work with the worldwide astronomy community in translating those findings for
-
-[00:07:40] Ray Villard:  
-Use by news media.
+Art, I'm a news manager at the Space Telescope Science Institute. We're run by a consortium of universities, and we're based at Johns Hopkins University. And the primary goal of my office is to put out the latest findings from Hubble that are of public interest, and we work with the worldwide astronomy community in translating those findings for use by news media.
 
 [00:07:40] Art Bell:  
 All right, Ray, let me begin with you and ask you how Hubble's time is apportioned. What what sort of criterion and decision making process goes into deciding what Hubble looks at and what it doesn't?
 
 [00:07:53] Ray Villard:  
-Astronomers around the world are invited to submit proposals for using Hubble. It's a very unique observatory, and competition is open worldwide. The demand for using Hubble is so great that typically we're oversubscribed four to one or five to one. The selection on who gets to use Hubble is made by committees, peer review committees of other astronomers who come to Baltimore, meet at the institute. They sort through the proposals, make their recommendations to our director, and then he picks the programs. What's interesting is that Hubble is a truly international project. We have astronomers from more than thirty-five countries involved in it. And if you count the astronomers and their teams, we have per year more than a thousand astronomers conducting about one hundred and fifty observing programs with Hubble. Again, using the telescope is based on the scientific merit
-
-[00:08:48] Ray Villard:  
-Of the proposals.
+Astronomers around the world are invited to submit proposals for using Hubble. It's a very unique observatory, and competition is open worldwide. The demand for using Hubble is so great that typically we're oversubscribed four to one or five to one. The selection on who gets to use Hubble is made by committees, peer review committees of other astronomers who come to Baltimore, meet at the institute. They sort through the proposals, make their recommendations to our director, and then he picks the programs. What's interesting is that Hubble is a truly international project. We have astronomers from more than thirty-five countries involved in it. And if you count the astronomers and their teams, we have per year more than a thousand astronomers conducting about one hundred and fifty observing programs with Hubble. Again, using the telescope is based on the scientific merit of the proposals.
 
 [00:08:48] Art Bell:  
-Okay, and that is by decided by committee. That is as you pointed
-
-[00:08:53] Art Bell:  
-Out, decided by
+Okay, and that is by decided by committee. That is as you pointed out, decided by
 
 [00:08:53] Ray Villard:  
 Astronomy peer review committees.
@@ -104,10 +92,7 @@ Even there, your pieces would be within a certain radius, and still not resolvab
 They're easily broken up into pieces. Okay, but there's there's nothing that would that you've observed so far that would rule out the Van Flandern model.
 
 [00:12:14] Ray Villard:  
-No, again, that would not be even if they were little pieces. Hubble
-
-[00:12:20] Ray Villard:  
-Cannot resolve that.
+No, again, that would not be even if they were little pieces. Hubble cannot resolve that.
 
 [00:12:20] Art Bell:  
 All right, one of the one of the questions that Mr. Van Flandern has had, Doctor Van Flandern, is with respect to Hale-Bopp's now leaving, and there is this apparent five minute window when Earth's shadow would allow some photography of Comet Hale-Bopp, and he felt might be able to resolve this question once and for all. Of course, very important to him, it's his model. Now, is it absolutely true that there would be no way to get the Hubble Telescope oriented and taking pictures, and then safely back out of the way as we as the shadow
@@ -191,10 +176,7 @@ Ah,
 Those are things they suggested were you know that that we do other studies and follow up. I don't know if that any studies like that were done, but that was an interesting discussion.
 
 [00:18:39] Art Bell:  
-It was and is. Do you do you know of any other? You just said you don't really know of any other studies done since Brookings that would tend to confirm or refute those
-
-[00:18:52] Art Bell:  
-Findings.
+It was and is. Do you do you know of any other? You just said you don't really know of any other studies done since Brookings that would tend to confirm or refute those findings.
 
 [00:18:52] Don Savage:  
 No, other than I think that if you look at the intervening years, we've had a number of opportunities to study people, I guess, in a in a kind of a general way. And if you look back in popular culture, you know, in the 1950s, extraterrestrials were viewed at kind of with fear. They were going to come to the Earth and you know take over and burn and destroy and so forth. And that was that was a very big fear expressed in you know sci-fi movies and so
@@ -236,10 +218,7 @@ Now here again, Art Bell.
 Good morning, NASA is here in the personages of Don Savage and Ray Villard. get back to them in a moment. K-R-C, or in numbers, 1-888-465-3572. Back now to Don Savage and Ray Villard, gentlemen. Good
 
 [00:22:00] Art Bell:  
-Morning. Good morning again. All right. Back for a second to the Brookings report. I can say his name, though you might not. His name is Richard Hoagland. He's been a guest here a bunch of times. He's one of the first people who've been saying things that no doubt have brought you to the program. Now, I have one great disagreement with Richard, and I've had it for a long time regarding the Brookings report and its conclusions about how our institutions all sorts would react to announcement of life, and I'm here referring now to more than microbial life found in a rock from Mars. I happen to believe that the Brookings report is probably right, and you know I sit here and do talk radio, and I talk to people of all stripes and sorts. I've done it for years, and I can tell you that a lot of fundamentalist religious folks out there would find the discovery of life extremely disturbing to their belief systems, and that it would cause quite a bit of social disruption. I believe that Richard Hoagland does not, and are you suggesting to me that you, in effect, agree with Richard that those findings with regard to Brookings are not true
-
-[00:23:25] Art Bell:  
-Anymore?
+Morning. Good morning again. All right. Back for a second to the Brookings report. I can say his name, though you might not. His name is Richard Hoagland. He's been a guest here a bunch of times. He's one of the first people who've been saying things that no doubt have brought you to the program. Now, I have one great disagreement with Richard, and I've had it for a long time regarding the Brookings report and its conclusions about how our institutions all sorts would react to announcement of life, and I'm here referring now to more than microbial life found in a rock from Mars. I happen to believe that the Brookings report is probably right, and you know I sit here and do talk radio, and I talk to people of all stripes and sorts. I've done it for years, and I can tell you that a lot of fundamentalist religious folks out there would find the discovery of life extremely disturbing to their belief systems, and that it would cause quite a bit of social disruption. I believe that Richard Hoagland does not, and are you suggesting to me that you, in effect, agree with Richard that those findings with regard to Brookings are not true anymore?
 
 [00:23:25] Don Savage:  
 Well, again, I don't call them findings exactly. Conclusions. They were, I guess, suggestions of the kinds of reactions that might occur, and they ran the gamut from you know disruptions and certainly in some societies and cultures would react more strongly than than others, and then at the other end of the scale, it could possibly you know bring the world together in a new unity. So it just was all over the place in terms of what they said are possibilities, and we need to study it more. And that was really their bottom line: was this really needs to be studied by sociologists before we really understand.
@@ -317,10 +296,7 @@ Yes,
 To study a particular problem.
 
 [00:33:20] Art Bell:  
-Yes, oh, I do
-
-[00:33:21] Art Bell:  
-Understand.
+Yes, oh, I do understand.
 
 [00:33:21] Don Savage:  
 To have the first crack at looking at this data and publishing a paper before someone else can just can can grab the stuff and publish something that they have toiled their entire life to to do. That in other words, it's a brief period of time, and then all of that that data is is available to to the scientific community worldwide, and the raw data. Anyone, it's in the data archives for anyone that you know has an interest in that
@@ -332,10 +308,7 @@ To to go research it. Okay, but Don, from a public relations point of view, do y
 Well, I think that by and large, most members of the public don't have a lot of concern about that. I think there that there are you know there there have been a few people that have expressed some concern about that. But if you look at at the rewards of the science that you get from from this and the cost savings, what what you have primarily is a system of science that we have had in place in this country for a number of years. It's that is working extremely well and returning some. As Ray said, we're in a golden age of discovery in in astronomy. This this kind of system works very well for for us to get the the most for the money out of these missions to to immediately provide data from these these particular scientists who who in many cases have put together an instrument that is a brilliant instrument. It's patentable. It's got you know their own special design to to answer these very difficult questions. I mean we've done most of the easy work in in astronomy. We're now at the stage where some of these questions just cannot be answered by by inexpensive means. It's a very big challenge for us to try to put together a mission for a very modest amount of money that's going to do anything useful. And to do that, we rely on the ingenuity of scientists and engineers and these teams of in many cases grad students that work with these these brilliant scientists to to to build these instruments for us for a very modest cost is is going to unlock the secrets of the universe and to then just say okay we want you just to give that to us and you know then just stand back and and maybe your competitor and some other institution will publish a paper before you get a chance to to even you know have a a reasonable amount of time to look at your own you know not I wouldn't say your own data but look at this data and and have a good shot at it to to write a paper publish a paper and get some credit for all the work and years of of efforts that you put into this you know those kinds of things do happen, unfortunately, and and it is.
 
 [00:36:49] Art Bell:  
-But again, do you understand the public's suspicion when it's all public money involved? I appreciate the deference to the scientists' work. You know everything they put into it, but the public sits back and says, " Wait a minute, this is public money that went to the scientists. This is public money going to the spacecraft that was launched, and NASA is itself, you said, public. So it's all public, and yet there is this period of time when we don't have access to the images, and that arouses a natural suspicion that a public affairs officer ought to be well aware
-
-[00:37:29] Art Bell:  
-Of.
+But again, do you understand the public's suspicion when it's all public money involved? I appreciate the deference to the scientists' work. You know everything they put into it, but the public sits back and says, " Wait a minute, this is public money that went to the scientists. This is public money going to the spacecraft that was launched, and NASA is itself, you said, public. So it's all public, and yet there is this period of time when we don't have access to the images, and that arouses a natural suspicion that a public affairs officer ought to be well aware of.
 
 [00:37:29] Ray Villard:  
 Art, let me jump in with a couple comments on this. A lot of the pictures and results we put out from Hubble, in fact, have come out before the end of this one-year proprietary period. Sometimes there are discoveries that are so exciting, we put them out even before a peer-reviewed paper has gone out. Another interesting thing with Hubble is that our our institute director, in his wisdom, has used some of his time to make observations which are so important that they have been shared almost immediately with the public and the worldwide community. The biggest of those was the Hubble Deep Field. This was mankind's deepest look ever at the universe. This picture went out two weeks after the data were taken, and it was given to astronomers around the world and the public, I recall that it was an incredible photograph,
@@ -407,25 +380,13 @@ You know, we we never really know what what discoveries are going to be made by 
 Again, though, my question was: Do any of the missions that you mentioned have as much possibility of discovery of life as would a mission to Europa with the proper configuration? Well,
 
 [00:51:35] Don Savage:  
-Specifically, I don't think that any of these missions were designed to look for life, and I and I don't really know whether the two Europa missions were I really don't know enough about those particular Europa missions, so I guess I can't answer that exactly. But let me tell you what we are doing with Europa. We have just extended the Galileo mission that is already at Jupiter to make eight more close flybys of Europa. We we have done this thirty million dollars study to to make these flybys. What they have done is is find savings from other parts of that program and to to fund these studies of eight more flybys. That's going to give us a huge amount of information. We also have requested ten million dollars in funding for FY98, that's fiscal year 98 funding for technology research on future missions to planets, including you know Europa, and that'll be a major topic of discussion at workshops this summer to determine how we can adequately follow up on the discoveries that we've made at Europa. There's a number of really interesting proposals that have come up, and to be able to do these successfully and spend the tax dollar wisely, so that we would have a the very best chance of finding life or signs of life or conditions that would be conducive for life. That's the kind of thing that that we would want to ensure that we would be able to do. And as a taxpayer, certainly would want to have a mission that would have
-
-[00:53:17] Don Savage:  
-The best chance
-
-[00:53:18] Don Savage:  
-Of of doing
-
-[00:53:19] Don Savage:  
-That.
+Specifically, I don't think that any of these missions were designed to look for life, and I and I don't really know whether the two Europa missions were I really don't know enough about those particular Europa missions, so I guess I can't answer that exactly. But let me tell you what we are doing with Europa. We have just extended the Galileo mission that is already at Jupiter to make eight more close flybys of Europa. We we have done this thirty million dollars study to to make these flybys. What they have done is is find savings from other parts of that program and to to fund these studies of eight more flybys. That's going to give us a huge amount of information. We also have requested ten million dollars in funding for FY98, that's fiscal year 98 funding for technology research on future missions to planets, including you know Europa, and that'll be a major topic of discussion at workshops this summer to determine how we can adequately follow up on the discoveries that we've made at Europa. There's a number of really interesting proposals that have come up, and to be able to do these successfully and spend the tax dollar wisely, so that we would have a the very best chance of finding life or signs of life or conditions that would be conducive for life. That's the kind of thing that that we would want to ensure that we would be able to do. And as a taxpayer, certainly would want to have a mission that would have the best chance of doing that.
 
 [00:53:19] Art Bell:  
 You understand why the public is mystified and somewhat upset to first hear about the great possibility of life and then to hear a mission is not going to go there. I mean, again, from a public relations point of view, it seems all wrong.
 
 [00:53:35] Don Savage:  
-Well, we we certainly don't make mission selections based on public relations. I understand that's you know we we are a public agency as you said before, and we enjoy a lot of of public support, and and we open ourselves up to to both criticism and and people that that enjoy what we do fully support us because we are so open. And then these kinds of misunderstandings do occur. I think if you know if there had not been a finding from Europa like this, you know, probably no one would have given it any any passing thought. But the fact that you know we did have it again, and I'm in NASA, I really don't know what these two Europa missions were supposed to do. The proposals that is, if they were actually capable of following up on the search for life or not. So that's something that I really can't comment on whether or not they would have been the right missions or not. But we are looking at what what missions would be the right missions to send to Europa, and we we want to do that in the right way. These missions that would be selected out of the five, this that were selected in this go round, they would be ready for launch after the turn of the century. And you know, it's a possibility at this point that you know it takes several years to put together a good a good mission to follow up on a finding. But we've got some very bright people looking at it, and hopefully they'll be able to to propose a mission that we could do that will be both cost effective and will have the greatest chance of bringing back the kind of information that would be the most valuable and bearing on this question of whether Europa does in fact have the right conditions for life, or maybe even discover
-
-[00:55:39] Don Savage:  
-Something.
+Well, we we certainly don't make mission selections based on public relations. I understand that's you know we we are a public agency as you said before, and we enjoy a lot of of public support, and and we open ourselves up to to both criticism and and people that that enjoy what we do fully support us because we are so open. And then these kinds of misunderstandings do occur. I think if you know if there had not been a finding from Europa like this, you know, probably no one would have given it any any passing thought. But the fact that you know we did have it again, and I'm in NASA, I really don't know what these two Europa missions were supposed to do. The proposals that is, if they were actually capable of following up on the search for life or not. So that's something that I really can't comment on whether or not they would have been the right missions or not. But we are looking at what what missions would be the right missions to send to Europa, and we we want to do that in the right way. These missions that would be selected out of the five, this that were selected in this go round, they would be ready for launch after the turn of the century. And you know, it's a possibility at this point that you know it takes several years to put together a good a good mission to follow up on a finding. But we've got some very bright people looking at it, and hopefully they'll be able to to propose a mission that we could do that will be both cost effective and will have the greatest chance of bringing back the kind of information that would be the most valuable and bearing on this question of whether Europa does in fact have the right conditions for life, or maybe even discover something.
 
 [00:55:39] Art Bell:  
 All right, I think I've got Ray back. Ray, are you there?
@@ -529,10 +490,7 @@ Particularly if if you blow the pictures up to a great deal, the original pictur
 Well, a lot of people have done a lot. People have done a lot of work with enhancement. Dr. Malin, for example, and they find features that are very striking and even suggest more detail. And at at the very least, it's got to arouse an awful lot of scientific curiosity.
 
 [01:08:13] Don Savage:  
-Well, yeah, you mentioned Dr. Malin. He, in fact, is the principal investigator for the the Mars Global Surveyor camera, which is actually going to have three cameras on on their various resolutions. And he's interested in that. He's got a website which I would encourage everybody to go check out. Which I think he's done a very exhaustive research on what we know about it, what we can tell given the limited dataset that we have now, and what we hope to do, of course, is to to get more images and whatever other kinds of measurements can be made of that area, make them available for any anyone to look at and make their own research into it and investigate it and determine the best they can. What's there? You know, nobody really knows whether pictures alone will be enough ever to to resolve that. But we'll certainly get the best pictures. We'll make every effort to get the best pictures we can and
-
-[01:09:16] Don Savage:  
-Put those out.
+Well, yeah, you mentioned Dr. Malin. He, in fact, is the principal investigator for the the Mars Global Surveyor camera, which is actually going to have three cameras on on their various resolutions. And he's interested in that. He's got a website which I would encourage everybody to go check out. Which I think he's done a very exhaustive research on what we know about it, what we can tell given the limited dataset that we have now, and what we hope to do, of course, is to to get more images and whatever other kinds of measurements can be made of that area, make them available for any anyone to look at and make their own research into it and investigate it and determine the best they can. What's there? You know, nobody really knows whether pictures alone will be enough ever to to resolve that. But we'll certainly get the best pictures. We'll make every effort to get the best pictures we can and put those out.
 
 [01:09:17] Art Bell:  
 Okay. You seemed early on after the original images not to be at all interested, actively almost disinterested in re-imaging that area, talking about the shadows and so forth. And today's statements seem markedly different. Is that a result of scientific discovery in playing with the images, the old images we have, or is it a result of public pressure, Don?
@@ -541,10 +499,7 @@ Okay. You seemed early on after the original images not to be at all interested,
 I think that we're.
 
 [01:09:44] Don Savage:  
-Interested in the Cydonia region. This is a fairly extensive region of what they call fretted terrain on Mars, of which the the the face formation and some other formations around there or in that area. It's a that that region is very scientifically interesting, and they have always included that on the list of of images that they want to get to try to understand the terrain better and how the the features may have been geologically formed and affected and evolved over time, which may tell us a lot about the water and the atmospheric conditions and the geology of Mars early in its history, so those kinds of things have always been very interesting. The face itself, to to the degree that you know, people have enhanced the pictures. I don't think that the scientists that and planetary geologists that I've talked to feel that there's there's just not enough there to convince them that this is anything but a natural formation or that could have been formed by natural means. They can they can think of any number of explanations until we get better pictures that maybe would say something else. You know, it's a wait and see attitude. They they they feel that you know certainly worth going back and taking pictures. We know that the public is interested in it, and and it's a you know when we first released the pictures back in 1976, we got a little bit of interest at that point, and you know, we we acknowledge that, and we certainly want to let the public know when we're
-
-[01:11:29] Don Savage:  
-Going to to image that area.
+Interested in the Cydonia region. This is a fairly extensive region of what they call fretted terrain on Mars, of which the the the face formation and some other formations around there or in that area. It's a that that region is very scientifically interesting, and they have always included that on the list of of images that they want to get to try to understand the terrain better and how the the features may have been geologically formed and affected and evolved over time, which may tell us a lot about the water and the atmospheric conditions and the geology of Mars early in its history, so those kinds of things have always been very interesting. The face itself, to to the degree that you know, people have enhanced the pictures. I don't think that the scientists that and planetary geologists that I've talked to feel that there's there's just not enough there to convince them that this is anything but a natural formation or that could have been formed by natural means. They can they can think of any number of explanations until we get better pictures that maybe would say something else. You know, it's a wait and see attitude. They they they feel that you know certainly worth going back and taking pictures. We know that the public is interested in it, and and it's a you know when we first released the pictures back in 1976, we got a little bit of interest at that point, and you know, we we acknowledge that, and we certainly want to let the public know when we're going to image that area.
 
 [01:11:29] Art Bell:  
 All right, let me address this to Ray. Ray, if there were not a civilization on Earth, cities and other signs of civilization, and we had an orbiting spacecraft or the the equivalent of Hubble in Mars orbit, and we looked at Earth, what would we probably conclude about the Giza area of Egypt and the the pyramids there? Would we conclude that this is a trick of light and shadow?
@@ -562,10 +517,7 @@ In other words, for Mars, you sent
 A probe to orbit her. That's right, and we we looked down at Giza and saw these pyramidal type things. What do you think we might conclude? Sure. About the same thing, huh?
 
 [01:12:37] Ray Villard:  
-Well, they well, it's funny because pyramids are kind of shaped like mountains, and they cast the same sort of pointed shadow. I've noted with the Mars face, it it casts a pointed shadow too. Yes, frankly tells me it's a mountain. And and for the record, I think it's interesting that if you look at some Mars pictures, you find Kermit the Frog and and a couple smiley faces on Mars. So, personally, I've never been convinced with this
-
-[01:13:05] Ray Villard:  
-Particular feature.
+Well, they well, it's funny because pyramids are kind of shaped like mountains, and they cast the same sort of pointed shadow. I've noted with the Mars face, it it casts a pointed shadow too. Yes, frankly tells me it's a mountain. And and for the record, I think it's interesting that if you look at some Mars pictures, you find Kermit the Frog and and a couple smiley faces on Mars. So, personally, I've never been convinced with this particular feature.
 
 [01:13:06] Art Bell:  
 All right, gentlemen, because we have such limited time, I've got to keep moving on here. The STS 48 mission. I know you both are well aware of the controversy surrounding the footage that came from the STS 48 mission. NASA characterizes what we see as ice crystals. Other people absolutely argue that argue that ice crystals could not do the kind of gyrations that we see in that footage. Moreover, it was at about that point that NASA quit allowing live coverage and went to delayed coverage of what comes from the shuttle. Anybody have comments
@@ -577,19 +529,13 @@ On that? I I don't know if any delayed coverage. No delayed coverage. It comes d
 Sure.
 
 [01:14:20] Don Savage:  
-Sure. Sure. But that's to my to my knowledge about the the ice crystals. That's what they say they were, and the astronauts that were there say that's what they were. And I don't see any you know any hard evidence to suggest they were anything
-
-[01:14:39] Don Savage:  
-Else.
+Sure. Sure. But that's to my to my knowledge about the the ice crystals. That's what they say they were, and the astronauts that were there say that's what they were. And I don't see any you know any hard evidence to suggest they were anything else.
 
 [01:14:42] Art Bell:  
 How is does one account for the right angle turns and the apparent interceptions and that sort of thing that one observes in that footage? And now there's an is it STS 80, I think, or 82? I'm not sure, that has provided some even more intriguing footage, very much like STS 48.
 
 [01:15:06] Don Savage:  
-I'm not aware of anything from STS 80. This, I mean, I you know, hate to say I can't answer that, but I really don't know
-
-[01:15:17] Don Savage:  
-Anything about that.
+I'm not aware of anything from STS 80. This, I mean, I you know, hate to say I can't answer that, but I really don't know anything about that.
 
 [01:15:17] Art Bell:  
 All right, all right, try try this one then. One of the Discovery missions. This is from a listener in Portland that were selected to study the moons of Mars by sending projectiles onto them and collecting samples in a slow flyby. What in the world is more interesting about the moons of Mars over a moon which seems to contain all the elements for life? Again, of course, Europa.
@@ -610,10 +556,7 @@ All right. Well, that's that's a good straight answer. All right. This is going 
 Oh boy, I want to say that. I don't think there's any official NASA theories. The the astronomy community, of course, is using Hubble to help pursue evidence favoring or or disfavoring the Big Bang. I can say unequivocally, everything Hubble has come up with has nicely supported the notion of the Big Bang, which basically says we've lived in an expanding and an evolving universe.
 
 [01:19:00] Art Bell:  
-How far out is Hubble able to look? Is it is it about fifteen billion light years? Is that about
-
-[01:19:05] Art Bell:  
-Right?
+How far out is Hubble able to look? Is it is it about fifteen billion light years? Is that about right?
 
 [01:19:05] Ray Villard:  
 Well, we can look. We can look back almost to what one would call the beginning of time, which would be oh god, back to almost a half billion years after the Big Bang itself. We're looking for the very earliest structures that formed in the universe, the very earliest galaxies. Get it up.
@@ -631,10 +574,7 @@ And there is some controversy, I might add, about just how old the universe is, 
 All right, my question continues in this way. What is NASA doing to test challenges to the Big Bang? For example, Markarian two hundred five is a high redshift quasar with an apparent luminous bridge to a low redshift galaxy, and has the potential to falsely even the basic expanding. Why is that luminous bridge not yet inspected with the Hubble telescope to determine?
 
 [01:20:21] Ray Villard:  
-Oh, I've got that, Art. We in fact now, you know, I think we got a question like this on email. Let me tell you what I understand about it. In fact, we had an amateur astronomy program a few years ago, and and and one of these bridges was a target picked by the amateurs, and and they they they imaged one of these things that may have been Markarian 205 or another one. They never saw the bridge in the Hubble pictures. More fundamentally, Hubble has shown really unequivocally what quasars really are, and quasars really are these very active, explosive cores of galaxies that existed long ago, and that has sort of put to bed this this much older theory that the quasars somehow challenge the expanding universe, or they're shot out of galaxies like cannon. That was an old idea. Hubble has really helped put that to rest. We we show they they are truly cosmological
-
-[01:21:22] Ray Villard:  
-Things that existed long ago.
+Oh, I've got that, Art. We in fact now, you know, I think we got a question like this on email. Let me tell you what I understand about it. In fact, we had an amateur astronomy program a few years ago, and and and one of these bridges was a target picked by the amateurs, and and they they they imaged one of these things that may have been Markarian 205 or another one. They never saw the bridge in the Hubble pictures. More fundamentally, Hubble has shown really unequivocally what quasars really are, and quasars really are these very active, explosive cores of galaxies that existed long ago, and that has sort of put to bed this this much older theory that the quasars somehow challenge the expanding universe, or they're shot out of galaxies like cannon. That was an old idea. Hubble has really helped put that to rest. We we show they they are truly cosmological things that existed long ago.
 
 [01:21:22] Art Bell:  
 All right, you are both public affairs officers for NASA, and I would I would ask you to try and give me as honest an answer to this as you can. If there was a major discovery made by any aspect of NASA's research regarding life, do you believe a that you both would be told about it immediately? and B that we the public then would be told about it immediately. I'm asking first on your own part. In other words, would they even come to you immediately, or would there be a process that...
@@ -697,10 +637,7 @@ Had been working on it for quite some time. At the point where they decided they
 So they told you at the last minute?
 
 [01:27:34] Don Savage:  
-No, not at the last minute at all. It was submitted for publication, meaning it would go through peer review. In the peer review process, it takes quite some time, time, and a number of scientists, in fact, in this case, considerably more than than the normal, were reviewing the paper to to look for any obvious flaws or any flaws in their reasoning and research. Not necessarily to disprove it, but to find something that would stick out and and you know maybe not make a very strong case. At that point, we we were in a wait and see mode. When the paper was accepted for publication, we began our planning. That was some weeks before the paper was to be published in Science, and the magazine itself had an embargo. That is, you know, in the news business, not to go public with it. However, at that point, not a not a large number of people knew about it. People at Science Magazine, some people within NASA, people within some of the institutions involved. But the number of people, of course, a big story like that is very difficult to to keep it quiet. So the numbers of people involved in in this or knew about it grew with each
-
-[01:28:52] Don Savage:  
-Passing day.
+No, not at the last minute at all. It was submitted for publication, meaning it would go through peer review. In the peer review process, it takes quite some time, time, and a number of scientists, in fact, in this case, considerably more than than the normal, were reviewing the paper to to look for any obvious flaws or any flaws in their reasoning and research. Not necessarily to disprove it, but to find something that would stick out and and you know maybe not make a very strong case. At that point, we we were in a wait and see mode. When the paper was accepted for publication, we began our planning. That was some weeks before the paper was to be published in Science, and the magazine itself had an embargo. That is, you know, in the news business, not to go public with it. However, at that point, not a not a large number of people knew about it. People at Science Magazine, some people within NASA, people within some of the institutions involved. But the number of people, of course, a big story like that is very difficult to to keep it quiet. So the numbers of people involved in in this or knew about it grew with each passing day.
 
 [01:28:53] Art Bell:  
 Well, the Mars Rock Don was interesting but controversial. Suppose there was something very unambiguous. Suppose one of your probes took pictures of some sort of craft that came along and blew it to smithereens, and you knew darn well, or NASA knew darn well, that it was something extraterrestrial. Just for the sake of the discussion here, How quickly would that information reach you, in in your honest opinion?
@@ -709,10 +646,7 @@ Well, the Mars Rock Don was interesting but controversial. Suppose there was som
 Okay. Well, I was giving you the the previous example because that is something that you know that actually happened, and you know it's a it's a benchmark to go by. We we are a very open agency. We do have certain protocols we have to follow, and in this case, of course, Science Magazine said that you know since this was being submitted for publication, here are the rules, and we will follow that. We also because we are you know publicly funded agency on an announcement of of this magnitude, and even other announcements, we would certainly let the the White House and the Congress know before we make an announcement, so they could be you know prepared.
 
 [01:30:03] Art Bell:  
-Okay, so there there would be a there would be a period of time when the government would consider how to deal with all this and how to deal it out
-
-[01:30:12] Art Bell:  
-To the public.
+Okay, so there there would be a there would be a period of time when the government would consider how to deal with all this and how to deal it out to the public.
 
 [01:30:12] Don Savage:  
 Well, depending on how this how the the the information came to light. Let's say in your example, the you know an alien space. Okay, here's here's a good example. We've got a spacecraft going to fly by next month an asteroid Mathilde. Right. The near spacecraft will be able to get some pictures. They they will be they won't be the the highest quality. They'll have to work on them a little bit, but we'll have those coming back on the the day of that that it is passing by there late in June and the reporters will be, you know, we we certainly hope will be interested and will be there. We'll be watching them come in. Let's say that there's, you know, there's a an alien spacecraft on the the surface there, and the aliens are, you know, down there waving at at the NEAR spacecraft as it flies by. There
@@ -721,10 +655,7 @@ Well, depending on how this how the the the information came to light. Let's say
 You go. Good example.
 
 [01:31:05] Don Savage:  
-Okay. Well, this is going to be flashed on the TV screen for for all to see, you know. And there you
-
-[01:31:12] Don Savage:  
-Go.
+Okay. Well, this is going to be flashed on the TV screen for for all to see, you know. And there you go.
 
 [01:31:13] Art Bell:  
 All right. Earlier we talked about. I asked you about cameras being delayed. I would like to again revisit that just shortly to be sure that the answer covers all bases here. There are two cameras in the shuttle, or two types of cameras. One camera is inside the shuttle, and is sometimes pointed out a window. Then there are outside cameras on the shuttle as well. You would say unambiguously that both of these cameras are not, or the output from them is not delayed. Is that correct?
@@ -736,10 +667,7 @@ That's my understanding. I certainly, again, I'm not involved in the space shutt
 Immediately
 
 [01:32:08] Don Savage:  
-On the feed, and they go out on our satellite to whoever wants to pick them up. I mean, we make it available when the feed comes down, and and you know, I I know of
-
-[01:32:25] Don Savage:  
-No delay.
+On the feed, and they go out on our satellite to whoever wants to pick them up. I mean, we make it available when the feed comes down, and you know, I know of no delay in the pictures.
 
 [01:32:25] Art Bell:  
 All right. All right. The internet is a wonderful tool, really, truly a wonderful tool in this day and age. When you begin getting images back from one of your probes, wherever it might go, I think I I've got a whole pile of angry faxes here regarding our earlier conversation about a proprietary period, anywhere from six months to the outside of a year, when a scientist the scientist who proposes the mission has an opportunity to pour over the data before we get to see it. Everything is public. the money the scientist uses is grant money, public money, your money is public money, NASA money. actually, a analog to digital or digital to analog conversion in this modern day and age is very possible. it's possible to be done very quickly indeed. And you were talking about the time it takes to convert the data that you get to image data. So, are you saying that? Do you still maintain that it could not be converted and dumped real time into the internet or whatever other resource to be distributed to the public?
@@ -748,10 +676,7 @@ All right. All right. The internet is a wonderful tool, really, truly a wonderfu
 Boy, that that's a good question, Art.
 
 [01:33:43] Ray Villard:  
-Again, I think a basic problem is it would not be worth scientists, certainly people using Hubble, it would not be worth them to use their research time if they didn't have some amount of time to work with this. I know in the case of the Hubble images, there's a lot of image processing that needs to take place to clean up the image. Basically, the image is impacted with cosmic rays and such, so there's a technical problem. But again, this whole issue of how long does somebody have or deserve time to figure out what they've got-that that's a trickier
-
-[01:34:19] Ray Villard:  
-Issue.
+Again, I think a basic problem is it would not be worth scientists, certainly people using Hubble, it would not be worth them to use their research time if they didn't have some amount of time to work with this. I know in the case of the Hubble images, there's a lot of image processing that needs to take place to clean up the image. Basically, the image is impacted with cosmic rays and such, so there's a technical problem. But again, this whole issue of how long does somebody have or deserve time to figure out what they've got-that that's a trickier issue.
 
 [01:34:19] Art Bell:  
 But is it as though if the information were relatively or instantly given to the public, and there were a great, there was some sort of great discovery, one would have to imagine that the scientists who had proposed the mission would still receive credit for that for that discovery, since he had proposed the mission. So it's just confusing a lot of people in the public. This this proprietary time they they just and I'm not even sure I quite understand it.
@@ -841,10 +766,7 @@ All right, if I might, let me quickly turn to Ray. Ray, this one comes from Tom 
 Oh boy. Okay, Art. Let's see. The the conclusion that this could be done safely again is at odds with the people who control Hubble. This was taken under consideration. The investigator, Hal Weaver, had requested time to do this, and and all I can say, on balance, balance, it was not the the reward was not deemed to be worth the risks for the telescope. The telescope has a large plate of research it has to do. Many of the questions it addresses are cosmological. Many people are looking, and we're looking at the comet, and and and that science balanced with the risks simply was not deemed to be worth that that that important to face the risks. And and when you when you know going within 50 degrees of the sun violates a fundamental constraint. And and frankly, I think if we did that and and damaged the telescope, the taxpayers would have a lot to be angry about.
 
 [01:53:12] Art Bell:  
-Yeah, a lot of people would be in front of congressional committees trying explain it. Why did
-
-[01:53:16] Art Bell:  
-You do that?
+Yeah, a lot of people would be in front of congressional committees trying explain it. Why did you do that?
 
 [01:53:16] Ray Villard:  
 Now, this other, I, without getting into a lot of detail with the other science, we had released a picture, I believe in '95 that showed spiral shape of plumes coming off the nucleus. Yes. You expect that the nucleus is rotating. The nucleus is is eruptive. It's explosive, and those things are happening. We did monitor this nucleus for for more than a year before it went into solar avoidance. There was a lot of research from that that was published in Science magazine, and I I think we we've made a very meaningful contribution. And again, it's unfortunate, but because comets do go around the sun, they get close to the sun, and we can't we can't follow them.
@@ -1036,28 +958,19 @@ And he clearly said that he saw nothing untoward.
 Yeah.
 
 [02:20:21] Art Bell:  
-So I would imagine that the answer from NASA would be confirming what what he
-
-[02:20:28] Art Bell:  
-Said.
+So I would imagine that the answer from NASA would be confirming what he said.
 
 [02:20:28] Caller 5 (Martin):  
 But he is on video stating that pretty strongly, like on the Today Show, that he knows of people who he believes are high up, firsthand, who have firsthand
 
 [02:20:40] Art Bell:  
-Knowledge. Absolutely, he has said that. But I don't think there would have been any productivity in asking these two NASA gentlemen about something
-
-[02:20:48] Art Bell:  
-That he should answer.
+Knowledge. Absolutely, he has said that. But I don't think there would have been any productivity in asking these two NASA gentlemen about something that he should answer.
 
 [02:20:49] Caller 5 (Martin):  
 Careful with them because they they're in there, they're in the jobs, and you did a great job, though.
 
 [02:20:55] Art Bell:  
-Well, I appreciate
-
-[02:20:56] Art Bell:  
-That.
+Well, I appreciate that.
 
 [02:20:57] Caller 5 (Martin):  
 I appreciate it.
@@ -1135,10 +1048,7 @@ You have any comments on that? This is Mike.
 Well, yes,
 
 [02:25:05] Art Bell:  
-Mike, I do. I can tell you two things. One, I have read Doctor Walji's book on DHEA and other literature on DHEA, and there is controversy about it. But it also appears that DHEA does as advertised, and I am taking it myself. Uh huh. So I weighed in my own mind what I read on both sides and decided to take it, and I
-
-[02:25:32] Art Bell:  
-Am.
+Mike, I do. I can tell you two things. One, I have read Doctor Walji's book on DHEA and other literature on DHEA, and there is controversy about it. But it also appears that DHEA does as advertised, and I am taking it myself. Uh huh. So I weighed in my own mind what I read on both sides and decided to take it, and I am.
 
 [02:25:32] Caller 8 (Mike):  
 Yeah, I was just, I was just wondering if you, you know, if you, if you notice all the the hoopla over it. Sure. You know, yeah. Also, I was wondering, do you think? Which I would have liked to ask these NASA guys. Say you have a couple billionaires that get together and they want to colonize the moon or colonize a planet or something. Do you think that how much government? What's the right word? Interference or whatever, you know.
@@ -1246,19 +1156,13 @@ Right.
 Most of the object. You
 
 [02:32:26] Art Bell:  
-Could you could absolutely see substance to the object. There was a great debate about whether people actually saw substance in the object or whether they were lights separated by apparently
-
-[02:32:37] Art Bell:  
-Nothing.
+Could you could absolutely see substance to the object. There was a great debate about whether people actually saw substance in the object or whether they were lights separated by apparently nothing.
 
 [02:32:37] Caller 10 (Jeff):  
 No, there was definitely it was definitely solid. I mean, you couldn't see stars through it or anything like that. Uh huh. I was just you know kind of wondering why they don't look at the UFO phenomenon more seriously. Yeah, exactly. Because here they're going out in space looking for extraterrestrial life and all that, when the extraterrestrials are here.
 
 [02:32:59] Art Bell:  
-Well, it may well. You're right. It may well be the answer to it. May be that they know the answer to it. And in effect, if you listen between the lines to the interview with these gentlemen, when they were really pressed, they suggested that well, it would be hard to hide. They said because it's public. But yes, there are lots of procedures and people that would have to be notified in the White House and all the rest of it. So would we hear right away, or even very soon? I think the answer is not. Indeed, not. And if they're here now, as evidenced, for example, by what was seen over Phoenix, I think the answer is the same. That if they were aware of it, we might well not be. Now listen, if you would like a copy of that very rare interview with NASA, you can get it. As usual, let me give you the number. Any guest appearance we have here, or any Dreamland program, can be retrieved in its entirety. On they do a very good job now on the audio tapes. They remove commercials and they remove the news and all of that, and you get a wonderfully prepared tape of these interviews. By calling one eight hundred nine one seven four two seven That's 1-800-917-4278. So if there is a particular interview you want, you probably need to know either the date of that interview, or the person interviewed and about when it was, and call that number and they will they will provide it for you. Not without cost. There is some cost, but they do have an archive of all our guest programs, and all the Dreamland programs. That number one more time is 1-800-917-4278. East of the Rockies, you're on
-
-[02:35:11] Art Bell:  
-The air. Hi.
+Well, it may well. You're right. It may well be the answer to it. May be that they know the answer to it. And in effect, if you listen between the lines to the interview with these gentlemen, when they were really pressed, they suggested that well, it would be hard to hide. They said because it's public. But yes, there are lots of procedures and people that would have to be notified in the White House and all the rest of it. So would we hear right away, or even very soon? I think the answer is not. Indeed, not. And if they're here now, as evidenced, for example, by what was seen over Phoenix, I think the answer is the same. That if they were aware of it, we might well not be. Now listen, if you would like a copy of that very rare interview with NASA, you can get it. As usual, let me give you the number. Any guest appearance we have here, or any Dreamland program, can be retrieved in its entirety. On they do a very good job now on the audio tapes. They remove commercials and they remove the news and all of that, and you get a wonderfully prepared tape of these interviews. By calling one eight hundred nine one seven four two seven That's 1-800-917-4278. So if there is a particular interview you want, you probably need to know either the date of that interview, or the person interviewed and about when it was, and call that number and they will they will provide it for you. Not without cost. There is some cost, but they do have an archive of all our guest programs, and all the Dreamland programs. That number one more time is 1-800-917-4278. East of the Rockies, you're on the air. Hi.
 
 [02:35:11] Caller 11 (Jerry):  
 Hi, Art. This Jerry in St. Louis.
@@ -1297,13 +1201,7 @@ All right. If you will spell Pahrump, try to spell Pahrump, Nevada. I will. I wi
 Yeah, it sounds like P R U
 
 [02:35:58] Art Bell:  
-All right. Are you are you ready
-
-[02:36:05] Art Bell:  
-For
-
-[02:36:06] Art Bell:  
-Reality?
+All right. Are you ready for reality?
 
 [02:36:06] Caller 11 (Jerry):  
 Yeah.
@@ -1387,10 +1285,7 @@ Sound. Oh yeah, it's called a noise canceling mic.
 There's no question about it. Right, his radio was off. His girlfriend had called you and told you to keep a line open. Well, she. Oh no,
 
 [02:37:44] Art Bell:  
-Wait a minute. Let's get it straight. She sent a fax and asked me to keep a line
-
-[02:37:50] Art Bell:  
-Open.
+Wait a minute. Let's get it straight. She sent a fax and asked me to keep a line open.
 
 [02:37:50] Caller 12 (Dennis):  
 Right. Would there be a noise reducer for a cellular phone?
@@ -1405,16 +1300,10 @@ Well, I I just figured it was it was a batter day April Fool's joke.
 It may have been. It may have been.
 
 [02:38:42] Caller 12 (Dennis):  
-All right. God bless you and God
-
-[02:38:45] Caller 12 (Dennis):  
-Bless America.
+All right. God bless you and God bless America.
 
 [02:38:45] Art Bell:  
-Thank you very much for the call. East of the Rockies, you are upon the air. Good
-
-[02:38:50] Art Bell:  
-Morning.
+Thank you very much for the call. East of the Rockies, you are upon the air. Good morning.
 
 [02:38:51] Caller 13:  
 Well, pleasant good morning to you from Oklahoma.
@@ -1435,10 +1324,7 @@ Oklahoma City, all right.
 Previous caller was mentioning about the fly into Area 51.
 
 [02:39:05] Art Bell:  
-Yes. You don't have a very good phone, sir. You're kind of hard
-
-[02:39:09] Art Bell:  
-To hear.
+Yes. You don't have a very good phone, sir. You're kind of hard to hear.
 
 [02:39:09] Caller 13:  
 Okay, it's on a payphone. I'll try to do the best I can.
@@ -1531,19 +1417,13 @@ Well, I've always had an interest in ufology, and I did interviews many years pr
 Yes.
 
 [02:41:02] Art Bell:  
-And the answer is absolutely yes. Hell
-
-[02:41:05] Art Bell:  
-Yes.
+And the answer is absolutely yes. Hell yes.
 
 [02:41:05] Caller 14 (Claudia):  
 Yes.
 
 [02:41:06] Art Bell:  
-Sure it did. And had you been with me, you too would have been changed. Believe me. That does not mean that I suddenly embrace little green guys or any other colored guys from anywhere else, but I saw something that I guarantee you, I don't believe we have the technology to do right now. Now maybe we're that far ahead and we're not being told. If that's true, and it was ours, then it's a big story. If it wasn't ours, that's even a bigger story. But either way, what I
-
-[02:41:45] Art Bell:  
-Saw changed me.
+Sure it did. And had you been with me, you too would have been changed. Believe me. That does not mean that I suddenly embrace little green guys or any other colored guys from anywhere else, but I saw something that I guarantee you, I don't believe we have the technology to do right now. Now maybe we're that far ahead and we're not being told. If that's true, and it was ours, then it's a big story. If it wasn't ours, that's even a bigger story. But either way, what I saw changed me.
 
 [02:41:45] Caller 14 (Claudia):  
 Of course.
@@ -1652,10 +1532,7 @@ Well, no, I don't have that yet.
 Oh, okay.
 
 [02:45:08] Art Bell:  
-I would definitely know about a perpetual motion machine
-
-[02:45:12] Art Bell:  
-When I got here.
+I would definitely know about a perpetual motion machine when I got here.
 
 [02:45:13] Caller 16 (Chris):  
 Yeah, I'm sending you another package. It has a lot of schematics in there about how to build a remote control UFO with a video camera hookup.
@@ -1774,10 +1651,7 @@ Roaring Fork Valley?
 Glenwood Springs to Aspen.
 
 [02:47:17] Art Bell:  
-All right. Oh, oh yes, that's where the elite go
-
-[02:47:20] Art Bell:  
-To sleep.
+All right. Oh, oh yes, that's where the elite go to sleep.
 
 [02:47:22] Caller 17 (Kevin):  
 Yeah, well, that's where the the non-elite live to serve the elite, I guess. Hey, I got a just a couple of a few things to say here.
@@ -1831,10 +1705,7 @@ Where do you think this is going? I mean, we're more and more now. We've got peo
 Well, I'll tell you where it's all where it's all going in my mind is to ultimately what what'll happen is we're going to see the federal government, the U.S. government, declare martial law and it's going to be involving a lot of foreign forces who are will be under the jurisdiction of basically the UN.
 
 [02:49:11] Art Bell:  
-Well, who's really promoting this? In other words, I I know that the groups believe that the government is doing this and they have this great fear that our government is going to clamp down and we'll be in a police state and all the rest of it. Well, if this kind of thing keeps happening, they're going to create that reality. In other words, yeah, you bet it's going to happen, and it's going to be a cycle that I have no idea how we're going to get
-
-[02:49:37] Art Bell:  
-Stopped.
+Well, who's really promoting this? In other words, I I know that the groups believe that the government is doing this and they have this great fear that our government is going to clamp down and we'll be in a police state and all the rest of it. Well, if this kind of thing keeps happening, they're going to create that reality. In other words, yeah, you bet it's going to happen, and it's going to be a cycle that I have no idea how we're going to get stopped.
 
 [02:49:38] Caller 17 (Kevin):  
 Well, we're not going to be able to stop it. It's already actually the wheels have been well set in motion.

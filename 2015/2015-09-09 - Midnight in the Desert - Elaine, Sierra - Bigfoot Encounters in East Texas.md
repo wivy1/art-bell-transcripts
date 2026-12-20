@@ -305,7 +305,7 @@ Now I know that you have caught him on audio, at least, right?
 Mm-hmm. Yeah.
 
 [00:26:51] Art Bell:  
-Yeah, I have a short clip here that I'm going to play, and I had to edit it because your son, I believe, uttered a word that we shouldn't be using on radio the encounter, but so this is just here you are dealing with this now for years and years, right?
+Yeah, I have a short clip here that I'm going to play, and I had to edit it because your son, I believe, uttered a word that we shouldn't be using on radio during the encounter, but so this is just here you are dealing with this now for years and years, right?
 
 [00:27:10] Elaine:  
 Yes.
@@ -1427,7 +1427,7 @@ All right, caller, thank you.
 Thanks.
 
 [01:52:28] Art Bell:  
-So more people than not appeared be believing you, Elaine, and and I do too. Not for really strange reasons, I believe you. You're obviously a real person with a real life, really encountering this creature. And again, I'm going to say this again because that's what I think. If you're going to make this up, you could have done a far better job of making it up than what you've told us. You could have come across with a picture. There's a million of them out there, and you could have come across with all kinds of stuff. So I tend to buy what you're saying. I really do. I'm going to play this audio one more time. I want. I promised I would do that, and so I'm going to do it. Here it comes.
+So more people than not appear to be believing you, Elaine, and I do too. Not for really strange reasons, I believe you. You're obviously a real person with a real life, really encountering this creature. And again, I'm going to say this again because that's what I think. If you're going to make this up, you could have done a far better job of making it up than what you've told us. You could have come across with a picture. There's a million of them out there, and you could have come across with all kinds of stuff. So I tend to buy what you're saying. I really do. I'm going to play this audio one more time. I want. I promised I would do that, and so I'm going to do it. Here it comes.
 
 [01:53:14] Elaine (recording):  
 Oh, Sierra, something's out here.

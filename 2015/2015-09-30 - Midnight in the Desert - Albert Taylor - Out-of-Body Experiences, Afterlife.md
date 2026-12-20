@@ -1180,7 +1180,7 @@ When her respirator her regulator failed while she was deep down, and so she tri
 Yes,
 
 [01:54:12] Albert Taylor:  
-And eventually at the end of the tunnel, there was a light that she merged with and had a panoramic past life review, like Dannion has- Dannion Brinkley has talked about. During that merging process, the way she describes it, and she still describes it all these years later as being orgasmic. So there, for her to have that sensation during that non sexual situation and describe it the same way, I think is a hint to what's what that really is about, and it may not necessarily be all about what we think it is in the physical.
+And eventually at the end of the tunnel, there was a light that she merged with and had a panoramic past life review, like Dannion has- Dannion Brinkley has talked about. During that merging process, the way she describes it, and she still describes it all these years later as being orgasmic. So there, for her to have that sensation during that non sexual situation and describe it the same way, I think is a hint to what's what that really is about, and it may not necessarily be all about what we think it is in the physical world.
 
 [01:54:50] Art Bell:  
 Well, she must have led a really good life.
