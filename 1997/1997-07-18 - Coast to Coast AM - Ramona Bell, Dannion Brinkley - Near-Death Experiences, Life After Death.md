@@ -1889,10 +1889,10 @@ Actual amount of the delay will be determined next Monday. They have their own f
 Power on the craft is back on. A U.S. airman will go to prison for running off with a teenage girl he met through the internet. Senior Airman Brooker Maltese pleaded guilty to charges of statutory rape, sodomy, and several other charges before a military judge. You're listening to USA Radio News.
 
 [03:56:24] Jennifer Kinsey:  
-House Republican leaders are trying to bring the public's focus back to issues that brought them to leadership in the first place, after a power struggle among top GOP leaders. USA's John Decker explains.
+House Republican leaders are trying to bring the public's focus back to issues that brought them to leadership in the first place, after a power struggle among top GOP leaders. USA's Jon Decker explains.
 
-[03:56:37] John Decker:  
-With most of the House gone for the weekend, the fallout from Thursday's surprise resignation of one of Newt Gingrich's handpicked deputies over a failed attempt to oust him from the speakership does not expect to be felt until the Congress members return in force on Tuesday. Republican leaders will hold their first formal meeting on Tuesday, and all House Republicans will gather on Wednesday. Republican Majority Leader Dick Armey said he felt no other members of the Republican leadership team would resign. John Decker, USA Radio News, Washington.
+[03:56:37] Jon Decker:  
+With most of the House gone for the weekend, the fallout from Thursday's surprise resignation of one of Newt Gingrich's handpicked deputies over a failed attempt to oust him from the speakership does not expect to be felt until the Congress members return in force on Tuesday. Republican leaders will hold their first formal meeting on Tuesday, and all House Republicans will gather on Wednesday. Republican Majority Leader Dick Armey said he felt no other members of the Republican leadership team would resign. Jon Decker, USA Radio News, Washington.
 
 [03:57:06] Jennifer Kinsey:  
 Former tobacco industry leaders who blew the whistle on the industry are questioning the proposed settlement between Big Tobacco and the states. The employees who helped reveal industry secrets say the $368 billion deal isn't tough enough. USA Radio News.

@@ -836,7 +836,7 @@ Well, it's important. They made arrangements about ten years ago to be there, an
 No, I. We did a conference five years ago in Denver, Colorado, with other scholars from South America and Mexico to prove any connection. But we did not really find any connection between the Egyptian and those people. But this idea that you are telling me, I never heard of it. This is the first time that I hear about it.
 
 [01:11:11] Art Bell:  
-You have never recovered from pyramids, have you any bodies?
+You have never recovered from any of the pyramids, have you, any bodies?
 
 [01:11:18] Zahi Hawass:  
 Oh, from the pyramids, there's only from the third pyramid. There is remains of the mummy of Menkaure has been found in the last century, and it was departed with the coffin to England, and it was drowned by the seashore of Spain.

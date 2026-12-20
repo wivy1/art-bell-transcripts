@@ -637,7 +637,7 @@ But the American Lung Association says the action by the tobacco giant nothing m
 A key endorsement for Vice President Al Gore. USA's Dale Courdier reports.
 
 [00:50:37] Dale Cordier (recording):  
-The big expected endorsement from the AFL-CIO is considered a turning point in the Gore campaign for the presidency, providing potentially millions of dollars in financial support, along with some key organizers. And while the endorsement is a victory for Gore in light of his recent drop in the polls, it's not an assurance that some unions won't go their own way. The Teamsters Union has indicated it's too early in the political process to endorse anyone. Dale Cordia, USA Radio News, Los Angeles.
+The big expected endorsement from the AFL-CIO is considered a turning point in the Gore campaign for the presidency, providing potentially millions of dollars in financial support, along with some key organizers. And while the endorsement is a victory for Gore in light of his recent drop in the polls, it's not an assurance that some unions won't go their own way. The Teamsters Union has indicated it's too early in the political process to endorse anyone. Dale Cordier, USA Radio News, Los Angeles.
 
 [00:51:06] Jason Walker:  
 Five more guilty pleas in connection with an interstate prostitution ring, which allegedly used teenage girls. Eight of the 15 people named in the indictment have now admitted involvement in the case out of Minnesota. National League Championship Series, Atlanta over the Mets, four to three. They lead two games to none. In the American League Championship Series, the Yankees beat Boston four to three. That was the first game. This is USA Radio News.
@@ -3192,10 +3192,10 @@ The big expected endorsement from the AFL-CIO is considered a turning point in t
 Controversy in a Florida school district. Officials there have mandated that sports bras should be hidden. Hillsborough County School Sports Program has told female athletes they must wear a shirt or a jersey over the sports bras. The school district said that displaying a sports bra, like soccer player Brandi Chastain did, is inappropriate. This is USA Radio News.
 
 [03:52:01] Jason Walker:  
-Congress approving a bailout plan for farmers whose crops were destroyed by Hurricane Floyd. USA's John Decker reports.
+Congress approving a bailout plan for farmers whose crops were destroyed by Hurricane Floyd. USA's Jon Decker reports.
 
-[03:52:08] John Decker:  
-The bill is the second big bailout in as many years for producers clobbered by low commodity prices, drought, and flooding. The size of this year's bailout is nearly three billion dollars more than what Congress approved a year ago. And congressional leaders are considering additional assistance for producers whose farms were washed out last month by Hurricane Floyd. The package now goes to President Clinton for his expected signature. John Decker, USA Radio News, Washington.
+[03:52:08] Jon Decker:  
+The bill is the second big bailout in as many years for producers clobbered by low commodity prices, drought, and flooding. The size of this year's bailout is nearly three billion dollars more than what Congress approved a year ago. And congressional leaders are considering additional assistance for producers whose farms were washed out last month by Hurricane Floyd. The package now goes to President Clinton for his expected signature. Jon Decker, USA Radio News, Washington.
 
 [03:52:34] Jason Walker:  
 Well, troubling news from Uncle Sam. The Agriculture Department says at least ten percent of the households in eighteen states and the District of Columbia are going hungry. On Wall Street yesterday, Dow Industrials lost 185 points, closing at 10,232. The Nasdaq was off 71 points for the session at 2,801. Jason Walker with news on the USA Radio Network.

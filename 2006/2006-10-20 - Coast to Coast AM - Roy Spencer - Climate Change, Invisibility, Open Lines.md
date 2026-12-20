@@ -140,7 +140,7 @@ That's very true. Most people don't realize we don't have a source of hydrogen. 
 Well, that's certainly true. But you know, the politics of nuclear energy development are just really pathetic, and I and I'm sure you don't think we're going to have very many new plants begin construction anytime soon.
 
 [00:32:52] Roy Spencer:  
-Well, now, but we do have existing plants that can be brought back online. And where I live, part of our power is nuclear. Of course, you know if we look to the French, you know, the 70 to 80 percent of their electricity is nuclear. I think nuclear has gotten a really undeserved black eye. You know, coal kills a lot of people. You know, black lung disease, mining disasters. There were no nuclear power plant deaths until Chernobyl.
+Well, no, but we do have existing plants that can be brought back online. And where I live, part of our power is nuclear. Of course, you know if we look to the French, you know, the 70 to 80 percent of their electricity is nuclear. I think nuclear has gotten a really undeserved black eye. You know, coal kills a lot of people. You know, black lung disease, mining disasters. There were no nuclear power plant deaths until Chernobyl.
 
 [00:33:27] Art Bell:  
 Well, that's certainly true. Now, the only sort of kink in the whole idea of nuclear power plants sprouting up all over the place would be this damn terrorism business. I think nuclear plants, particularly as we make them in the United States and the Western world, are just fine, unless you consider somebody who actually wants to damage one, and has the means to do so. In other words, willful damage.
@@ -363,7 +363,7 @@ You could have Coast to Coast Most Wanted and have people call in. But you know,
 It is so unprofessional.
 
 [00:58:47] Caller 4 (John):  
-Yes, and you could write a book. With the first time I heard Art Bell, you know, everybody has their own story. You know, the first time I heard you was probably in 1998, and somebody had called in and said the Mormons were aliens. And the thing I heard when I was going through the radio, he said, "Oh no, not the Mormons too," and that caught me from that line.
+Yes, and you could write a book. With the first time I heard Art Bell, you know, everybody has their own story. You know, the first time I heard you was probably in 1998, and somebody had called in and said the Mormons were aliens. And the thing I heard when I was going through the radio, you said, "Oh no, not the Mormons too," and that caught me from that line.
 
 [00:59:07] Art Bell:  
 Well, they may be aliens.
@@ -1556,7 +1556,7 @@ A black phone.
 What is that?
 
 [01:56:54] Caller 20 (Andrew):  
-My phone is black.
+My cell phone is black.
 
 [01:56:55] Art Bell:  
 Oh, oh! You have a black cell phone. Well, if J.C. he were still here. He would tell you that that's evil.

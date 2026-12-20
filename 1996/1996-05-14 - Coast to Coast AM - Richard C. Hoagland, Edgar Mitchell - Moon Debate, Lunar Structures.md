@@ -8,7 +8,7 @@
 Now, let me bring these two gentlemen on the air and see if we can properly connect. First, from Florida, Doctor Edgar Mitchell. Doctor, are you there?
 
 [00:00:10] Edgar Mitchell:  
-Up here, Art.
+I'm here, Art.
 
 [00:00:11] Art Bell:  
 Excellent. All right, and let me see if I can bring Richard on the air as well. From New York City, I think, isn't that where you are, Richard?
@@ -152,25 +152,25 @@ Think Bucky Fuller. Okay,
 Think
 
 [00:16:59] Richard C. Hoagland:  
-Shattered Bucky Fuller.
+Shattered Bucky Fuller, nested inside.
 
 [00:17:01] Edgar Mitchell:  
-All right. No. Somehow we had to get inside of it. That's right. How did we possibly get inside of
+All right. Somehow we had to get inside of it.
+
+[00:17:04] Richard C. Hoagland:  
+That's right.
+
+[00:17:05] Edgar Mitchell:  
+How did we possibly get inside of it without destroying it?
 
 [00:17:07] Richard C. Hoagland:  
-It without? I presume that it's got tremendous amounts of holes, and you safely came down through, you know, know, pretty open structure. In other words, the reason that this is apparent at all is when you look parallel to the horizon, you're looking a long way away, tens of miles, and the optical depth gets sufficient where you can see it.
+I presume that it's got tremendous amounts of holes, and you safely came down through, you know, know, pretty open structure. In other words, the reason that this is apparent at all is when you look parallel to the horizon, you're looking a long way away, tens of miles, and the optical depth gets sufficient where you can see it.
 
 [00:17:29] Art Bell:  
 All right, gentlemen, I've got a break in here. We've got a break at the bottom of the hour. Everybody, take a deep breath, and we'll be right back. My guests, Richard C. Hoagland and Dr. Edgar Mitchell, the Apollo 14 astronaut. Back in a moment. This is CBC. Now back to Richard C. Hoagland near New York and Dr. Edgar Mitchell in Florida. Gentlemen, you're back on the air.
 
 [00:17:56] Edgar Mitchell:  
-Okay,
-
-[00:17:57] Art Bell:  
-Go
-
-[00:17:57] Edgar Mitchell:  
-Ahead, Dick.
+Okay, go ahead, Dick.
 
 [00:17:59] Richard C. Hoagland:  
 While you were in the middle of of responding to what I was laying out as the model that we can explain what we think we're seeing in these pictures, and you said something about should this not be in every picture? And we have we have dozens and dozens of pictures from Apollo 14 that we've been able to compare now against the current versions at NSSDC, which is the National Space Science Data Center outside Washington, and we were in Houston the other day at the Lunar Planetary Institute, and we have begun to look at versions of the images in in that database. And I can say that some of the same things that we are seeing in Ken Johnston's 30 year old frames, we are seeing on the modern version of the same frame, particularly 9301. And when I put out numbers, these are actual NASA official frame numbers in the archive, not the not the NASA headquarters numbers, but the Johnson numbers out of out of Johnson Space Center.
@@ -188,16 +188,10 @@ Science. I can't agree with that. I agree that it is physics of something. I'm n
 Okay, well let me let me stop you there. We are in the process of going through these photos, and what I did because of the very limited resources and manpower we have is I did spot checking. I randomly took sets of the pictures that Johnston had given us and started looking at them. We must go systematically and do exactly as you're saying. Look at every single frame, and there's lots of frames in. You know that's where we're really data rich, and we're in the process of putting a lab facility together, which will be ready by the summer, where we will have the the analog photographic laboratory facilities and the digital imaging facilities to do precisely that. And most important, the key manpower. Ultimately, by the end of the summer, we will have been able to do exactly what you're saying. I am heartened at the moment that the spot checking of some of these frames, looking in the same direction from different vantage points, shows the same structure.
 
 [00:23:08] Edgar Mitchell:  
-Okay, let me ask another question. What is the presumed density of such a structure? and I'm holding in my mind here the the geodesic dome structure, the Buckminster Fuller dome structure, as kind of a basic model we're talking about. What is its density? You
+Okay, let me ask another question. What is the presumed density of such a structure? and I'm holding in my mind here the the geodesic dome structure, the Buckminster Fuller dome structure, as kind of a basic model we're talking about. What is its density?
 
 [00:23:28] Richard C. Hoagland:  
-Mean the physical density,
-
-[00:23:29] Edgar Mitchell:  
-The optical
-
-[00:23:30] Richard C. Hoagland:  
-Density?
+You mean the physical density as opposed to the optical density?
 
 [00:23:31] Edgar Mitchell:  
 Well, they're related to each other. Okay, go ahead.
@@ -380,10 +374,10 @@ Wait a minute, wait a minute. You're you're misleading here. Let's keep our data
 The surface. Well, it's consistent with proposed models, but the models were created to explain the data. It's like you know, it's like you're explaining. Let's not push our data too far, which is what I accuse you of doing here. On the Earth, when you have seismic impacts, I had lots of discussions with Laytham on this. You have a very short time before the Earth crust attenuates the wave and the ringing goes away. The major anomaly on the moon is the moon is struck by some kind of impacting object, meteor, rocket stage, whatever. The lunar module ascent stages were used to probe this. When you when they were deorbited from Houston, you know, as you guys were coming home, and what was instantly apparent is that the moon seismically is radically different than the Earth and rings, regardless of what hits it, for hours and hours and hours. Okay, and the
 
 [00:46:14] Edgar Mitchell:  
-Moon also is has no liquid on it to to speak of. That's a lot. It's virtually
+Moon also has no liquid on it to speak of. It has a very tiny core. It's virtually a solid substance.
 
 [00:46:24] Richard C. Hoagland:  
-A solid substance. Yep, and the explanation, the conventional explanation was that you have this regolith, this this mass of debris going down hundreds of of meters, if not maybe a kilometer, which without water in a vacuum did not provide the attenuation that you get on Earth, and so the seismic waves, the sound waves, the ringing would persist.
+Yep, and the explanation, the conventional explanation was that you have this regolith, this this mass of debris going down hundreds of of meters, if not maybe a kilometer, which without water in a vacuum did not provide the attenuation that you get on Earth, and so the seismic waves, the sound waves, the ringing would persist.
 
 [00:46:49] Unknown Speaker 1:  
 Okay,
@@ -566,7 +560,7 @@ All right.
 And what I would like is Ed's commitment on the air tonight to help us. And there's a lot of us out here: geologists, chemists, optical physicists, a wide range of experts, to which his expertise would be invaluable if he would offer to be a kind of a grounding. Sounds ironic for an astronaut to be a grounding for us to bounce ideas and data off as we pursue the search for what it is that's showing up in this wide variety of pictures. I think we have made some significant progress tonight.
 
 [01:02:57] Edgar Mitchell:  
-Well, Richard, I and never loathe anomalous phenomenon. Phenomenon. Sometimes I don't have enough time to investigate all the ones I want to look at. And if you have indeed really turned up a very strange and bizarre set of events that are not explainable, sure, I'm intrigued. I'm always intrigued by that. What I am turned off by is jumping to conclusion that when there's there's a more obvious way to go.
+Well, Richard, I am never loath to investigate anomalous phenomena. Sometimes I don't have enough time to investigate all the ones I want to look at. And if you have indeed really turned up a very strange and bizarre set of events that are not explainable, sure, I'm intrigued. I'm always intrigued by that. What I am turned off by is jumping to conclusion that when there's there's a more obvious way to go.
 
 [01:03:29] Art Bell:  
 All right, gentlemen, I want to jump in and ask a question, Richard. In the facts that you sent to me earlier today, you said Dr. Mitchell on his previous appearance emphatically claimed there that he was not precluded by NASA from discussing anything that he either saw or experienced during his Apollo 14 flight, you in fact did say that, Doctor Mitchell, correct? Correct. All right. Richard says the NASA Space Act itself, in light of Brooking's strong recommendation, says otherwise that you were in fact barred from discussing many things that you would have seen and done. Is that correct, Richard?
@@ -587,7 +581,7 @@ Which
 Is a several hundred-page document with a section related specifically to the implications of NASA's confirmation of extraterrestrial intelligence, either by means of radio or artifacts. And they they claim that you might find them, NASA might find them someday from the perspective '59 on the Moon, Mars, or Venus. There then is another section of Brookings related to the recommendation that consideration be given to withholding such a discovery from the American people for reason of fear of social dislocation or social disturbance.
 
 [01:09:44] Edgar Mitchell:  
-That may that may be true, Richard. We have been told with the fact that it's written in a record.
+That may be true, Richard. I don't have any problem with the fact that it's written in a record.
 
 [01:09:49] Richard C. Hoagland:  
 What I'm saying is that the act itself provides, in law, the mechanism for the administrator, for whom you work, for whom you sign documents. All right, to restrict dissemination of this information if it ever came to pass. Now, the the problem I'm having is that you know we're all lawful individuals. We all presume we operate under the law. If this, in fact, was a a a a reality, then sitting on the radio this morning, you could not, in conscience with what you had signed, admit to the presence of remarkable anomalies there, in consonance with the administrator's classification. Well, he is
@@ -752,19 +746,10 @@ All right, let me jump in here. Roswell is likely, and Gordon Cooper, who went o
 Well, I don't disagree with the process you're using to to compare these things. The the answer though comes in what is the probability number that you're using? In my opinion, the probability number for the explanation of Richard's anomalous photographic event as being constructed by some other civilization, I think the probability of that being the right explanation is very low. That is my personal opinion. I think the probability that the Roswell incident representing an extraterrestrial event is taking on the proportions of very high probability because of the accumulation of evidence over the years.
 
 [01:22:27] Richard C. Hoagland:  
-Yeah, but what?
-
-[01:22:27] Edgar Mitchell:  
-What?
-
-[01:22:28] Unknown Speaker 2:  
-What?
-
-[01:22:28] Richard C. Hoagland:  
-What?
+Yeah, but what-
 
 [01:22:30] Edgar Mitchell:  
-Of what Gordon Cooper presented as a valid piece of evidence, I can't evaluate it yet. Although I was just with Gordon and a number of the astronauts over the weekend, and we discussed these very things we're talking about.
+The probability of what Gordon Cooper presented as a valid piece of evidence, I can't evaluate it yet. Although I was just with Gordon and a number of the astronauts over the weekend, and we discussed these very things we're talking about.
 
 [01:22:44] Richard C. Hoagland:  
 Art,

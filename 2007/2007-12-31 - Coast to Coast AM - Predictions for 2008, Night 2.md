@@ -319,7 +319,7 @@ Sure is. I do have a prediction for you, as a political prediction.
 Number 63. It shall be.
 
 [00:17:25] Caller 5:  
-You got it. I believe the Democratic nominee there will be another Clinton sex scandal. This will involve Hillary and a female staffer, in the fact that will hand over the presidency to Mitt Romney.
+You got it. I believe the Democratic nominee there will be another Clinton sex scandal. This will involve Hillary and a female staffer. In effect, it will hand over the presidency to Mitt Romney.
 
 [00:17:41] Art Bell:  
 Really?

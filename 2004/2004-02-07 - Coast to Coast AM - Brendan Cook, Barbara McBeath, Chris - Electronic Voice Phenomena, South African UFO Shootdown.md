@@ -1207,7 +1207,7 @@ And after this, it sounds like almost a younger voice saying, "It's Daddy's car.
 [01:13:41] Art Bell:  
 Oh. All right, here we go.
 
-[01:13:43] Jenny (recording):  
+[01:13:43] Jenny Nielsen (recording):  
 No one told me we came here. There's trucks parked up there. He just had his car on the whole time.
 
 [01:14:04] Art Bell:  
@@ -1231,7 +1231,7 @@ If it is his child, he would obviously the child would be staying there because 
 [01:14:58] Art Bell:  
 Yeah, well, it's a good point. Listen one more time.
 
-[01:15:01] Jenny (recording):  
+[01:15:01] Jenny Nielsen (recording):  
 One time I truck parked up there, and he just had his car on the whole time.
 
 [01:15:15] Art Bell:  
@@ -1387,13 +1387,13 @@ Do you know what? We have no idea what it says. And here's another one. If anyon
 [01:23:11] Art Bell:  
 Okay, here we go.
 
-[01:23:12] Jenny (recording):  
+[01:23:12] Jenny Nielsen (recording):  
 Here comes somebody else.
 
 [01:23:34] Art Bell:  
 That's going to be very very hard for somebody. But perhaps some sort of Indian language.
 
-[01:23:42] Jenny (recording):  
+[01:23:42] Jenny Nielsen (recording):  
 Well, here comes somebody else.
 
 [01:23:44] Art Bell:  
@@ -2239,7 +2239,7 @@ All right. Well, once again, this was recorded in the mausoleum, and you're goin
 [02:16:30] Art Bell:  
 A man's voice. All right.
 
-[02:16:37] Jenny (recording):  
+[02:16:37] Jenny Nielsen (recording):  
 What was that? What was that? Sounds like a kid.
 
 [02:16:37] Unknown Speaker 5 (recording):  
@@ -2254,7 +2254,7 @@ Really?
 [02:16:55] Art Bell:  
 Yes. Yeah, it does sound like very painful. I get that, but it sounds like a woman's voice. Here you go.
 
-[02:17:03] Jenny (recording):  
+[02:17:03] Jenny Nielsen (recording):  
 What was that? What was that? Sounds like a kid.
 
 [02:17:03] Unknown Speaker 5 (recording):  
@@ -2542,7 +2542,7 @@ That had worked there, and she says he probably did what they deserved. He proba
 [02:36:43] Art Bell:  
 Oh, here we go.
 
-[02:36:45] Jenny (recording):  
+[02:36:45] Jenny Nielsen (recording):  
 He probably did what they deserved, I gave what they deserved.
 
 [02:37:04] Art Bell:  
@@ -2563,7 +2563,7 @@ And I think especially in the solitary confinement area, in the maximum security
 [02:37:25] Art Bell:  
 Ah, once again.
 
-[02:37:27] Jenny (recording):  
+[02:37:27] Jenny Nielsen (recording):  
 He probably did what they deserved. I gave what they deserved.
 
 [02:37:46] Art Bell:  

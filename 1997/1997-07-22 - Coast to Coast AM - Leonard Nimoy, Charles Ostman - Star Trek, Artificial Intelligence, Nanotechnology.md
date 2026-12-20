@@ -713,7 +713,7 @@ Yes, sir.
 I've done both, and so I know.
 
 [00:55:49] Caller 6:  
-Well, your great interview and Merle has a great interview and is highly intelligent and has been interested in these sort of things for years and years. All right.
+Well, you're a great interview, and Merle has a great interview and is highly intelligent and has been interested in these sort of things for years and years. All right.
 
 [00:55:58] Art Bell:  
 Well, look, no sweat. Tell Merle it's on the way.
@@ -1265,7 +1265,7 @@ Oh, certainly, I was there, and in fact, this is something that I'm personally i
 All right, so you'll be in Switzerland. What have they? What have they done here, Charles? What have they done? I mean, what have they turned on?
 
 [01:28:21] Charles Ostman:  
-Well, once again, this will take a bit of background, and forgive me for those that have heard me talk in the past. I realize I tend to go over a lot of background detail, but in order to make sense of this and to really make it understandable, I will have to provide a little bit of a background. So it goes as follows: GA and GP, which means genetic algorithms and genetic programming, of which GA is a subset. These concepts have been around for years and years, quite you know a couple of decades really. And oddly enough, where you find the most prolific use of this traditionally has been, strangely enough, in the financial forecasting world, where people use evolvable entities, if you will, residing what looks like or has the behavioral equivalent of a synthetic ecosystem. Why? Because in that kind of a domain, if the target design goal is to look at something very, very, let's say, obscure in terms of a statistical trend buried in a very noisier, chaotic environment where the noise generation might be say a thousand to one or worse.
+Well, once again, this will take a bit of background, and forgive me for those that have heard me talk in the past. I realize I tend to go over a lot of background detail, but in order to make sense of this and to really make it understandable, I will have to provide a little bit of a background. So it goes as follows: GA and GP, which means genetic algorithms and genetic programming, of which GA is a subset. These concepts have been around for years and years, quite you know a couple of decades really. And oddly enough, where you find the most prolific use of this traditionally has been, strangely enough, in the financial forecasting world, where people use evolvable entities, if you will, residing what looks like or has the behavioral equivalent of a synthetic ecosystem. Why? Because in that kind of a domain, if the target design goal is to look at something very, very, let's say, obscure in terms of a statistical trend buried in a very noisy or chaotic environment where the noise generation might be say a thousand to one or worse.
 
 [01:29:17] Art Bell:  
 You're going to get ahead of people.

@@ -1368,13 +1368,13 @@ On this one, you're going to hear Jenny say, "Why did they call it the Brewery L
 [01:30:06] Art Bell:  
 Really? All right. Let's see what we get from the tone of voice here.
 
-[01:30:10] Jenny (recording):  
+[01:30:10] Jenny Nielsen (recording):  
 Why do they call it the Brewery Lodge? Did they brew beer in here?
 
 [01:30:19] Art Bell:  
 Yeah. What kind of attitude is that? I mean, really, what kind of attitude is that? One more time.
 
-[01:30:29] Jenny (recording):  
+[01:30:29] Jenny Nielsen (recording):  
 Why do they call it the Brewery Lodge? Did they brew beer in here?
 
 [01:30:41] Art Bell:  
@@ -1479,7 +1479,7 @@ And then you're going to hear this man say they sat back to back.
 [01:36:18] Art Bell:  
 They sat back to back. All right, here we go.
 
-[01:36:22] Jenny (recording):  
+[01:36:22] Jenny Nielsen (recording):  
 He probably did what they deserved. I gave what they deserved.
 
 [01:36:35] Art Bell:  
@@ -1497,7 +1497,7 @@ You know, because obviously we can't come on the radio and say here's a voice th
 [01:37:24] Art Bell:  
 Yeah, I'm with you. All right. Now listen, everybody. Listen to this again. And as you listen to this, see if you pick up something different. I don't know if you can blank your mind of the suggestion already implanted in it by us, but they sat back to back, and it does indeed sound like that. Could it be anything else?
 
-[01:37:45] Jenny (recording):  
+[01:37:45] Jenny Nielsen (recording):  
 He probably did what they deserved. Probably gave what they deserved.
 
 [01:37:57] Art Bell:  
@@ -1719,13 +1719,13 @@ All right. Now, this one, this was also recorded in Deer Lodge Prison. This was 
 [01:54:32] Art Bell:  
 Ah, oh, here we go.
 
-[01:54:34] Barry (recording):  
+[01:54:34] Barry Boris (recording):  
 Is anybody in here?
 
 [01:54:53] Art Bell:  
 Oh. Oh my God! I do hear it. I hear it too clearly. I hear it so clearly, and boy, the creak of that door. Listen, folks, we're gonna play this one again. Obviously, we do it with most of them. This one's, I think, particularly creepy. But yes, I hear it. Help! I'm in here. Isn't it quite clear? Listen yourself. Listen again. Listen very carefully, if you dare.
 
-[01:55:15] Barry (recording):  
+[01:55:15] Barry Boris (recording):  
 Is anybody in here?
 
 [01:55:39] Art Bell:  
@@ -1758,7 +1758,7 @@ On this one, you're going to hear. Well, I think it was Brendan that recorded th
 [01:57:45] Art Bell:  
 Oh really? All right, here we go.
 
-[01:57:49] Barry (recording):  
+[01:57:49] Barry Boris (recording):  
 Did the guards kill you, or did you kill yourself?
 
 [01:57:55] Unknown Speaker 1 (recording):  
@@ -1773,7 +1773,7 @@ I agree.
 [01:58:17] Art Bell:  
 Okay, here it is again, folks. Listen carefully.
 
-[01:58:19] Barry (recording):  
+[01:58:19] Barry Boris (recording):  
 Did the guards kill you, or did you kill yourself?
 
 [01:58:25] Unknown Speaker 1 (recording):  

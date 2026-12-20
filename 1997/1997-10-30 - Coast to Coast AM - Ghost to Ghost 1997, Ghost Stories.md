@@ -1516,10 +1516,10 @@ After five weeks, a jury has finally been selected in the Oklahoma City bombing 
 Mr. Nichols feels very good about this process, and we're all working together to open to this jury on Monday morning. So that's when you'll hear about the case.
 
 [02:56:58] Jason Walker:  
-It's the first congressional challenge to President Clinton's line-item veto. The Senate has voted to override the president's veto of 34 military construction projects. Six people have been killed in a crash of a small aircraft in Illinois. The dead include the pilot and five workers from a St. Louis construction firm. This is USA Radio News. The White House reportedly kept documents away from Congress that said President Clinton wanted a computer database built with federal money to include his contributors and to be integrated within the Democratic Party. USA's John Decker explains.
+It's the first congressional challenge to President Clinton's line-item veto. The Senate has voted to override the president's veto of 34 military construction projects. Six people have been killed in a crash of a small aircraft in Illinois. The dead include the pilot and five workers from a St. Louis construction firm. This is USA Radio News. The White House reportedly kept documents away from Congress that said President Clinton wanted a computer database built with federal money to include his contributors and to be integrated within the Democratic Party. USA's Jon Decker explains.
 
-[02:58:34] John Decker:  
-The withheld documents also included typed notes from a high-level White House meeting suggesting some aides did not think putting donor information in a government database was appropriate. White House officials say those notes were written by one of the aides who helped build the database, and they say that even though donor names were put in the database built with at least $600 of federal money, it was never misused. But the chairman of the House subcommittee that has investigated the issue angrily accused the White House of obstructing justice. John Decker, USA Radio News, Washington.
+[02:58:34] Jon Decker:  
+The withheld documents also included typed notes from a high-level White House meeting suggesting some aides did not think putting donor information in a government database was appropriate. White House officials say those notes were written by one of the aides who helped build the database, and they say that even though donor names were put in the database built with at least $600 of federal money, it was never misused. But the chairman of the House subcommittee that has investigated the issue angrily accused the White House of obstructing justice. Jon Decker, USA Radio News, Washington.
 
 [02:59:03] Jason Walker:  
 The former Philippine first lady, Imelda Marcos, has been released from a Manila hospital. She was admitted 24 hours earlier, suffering from high blood pressure. Her doctors now say she's doing just fine. This is USA Radio News. A Consumer Product Safety Commission has filed a complaint against Black and Decker because of the SpaceMaker Optima toaster.
@@ -2002,10 +2002,10 @@ The Pentagon says military action against Iraq remains a definite possibility be
 No, we will not have any options at this stage. And the message to Iraq, and in particular the seventh December, takes these decisions, is that the rest of the world cannot sit by idly while Iraq develops its weapons of mass destruction.
 
 [03:57:12] Jason Walker:  
-British Foreign Office Minister Derek Fatchett. This is USA Radio News. The Senate yesterday voted to overturn President Clinton's use of the line item veto on thirty four military construction projects. That story from USA's John Decker.
+British Foreign Office Minister Derek Fatchett. This is USA Radio News. The Senate yesterday voted to overturn President Clinton's use of the line item veto on thirty four military construction projects. That story from USA's Jon Decker.
 
-[03:58:29] John Decker:  
-The vote was 69 to 30, and it's more than the two-thirds that would be needed to reinstate the projects. But the matter now goes to the House, where overturning the president's action is less certain. House Republicans don't want to be seen as opposing the power they just granted the president. The president's vetoes affect facilities in 24 states and would save $287 million. John Decker, USA Radio News, Washington.
+[03:58:29] Jon Decker:  
+The vote was 69 to 30, and it's more than the two-thirds that would be needed to reinstate the projects. But the matter now goes to the House, where overturning the president's action is less certain. House Republicans don't want to be seen as opposing the power they just granted the president. The president's vetoes affect facilities in 24 states and would save $287 million. Jon Decker, USA Radio News, Washington.
 
 [03:58:53] Jason Walker:  
 The Centers for Disease Control says nearly 800,000 new cases of diabetes are diagnosed each year in America. This will say 15.7 million people now have that disease. A consumer group says customers in California being overcharged in stores because of mistakes by those checkout scanners. The ripoff in California alone could amount to $250 million each year. This is USA Radio News. In Britain, an elderly man being tried for crimes allegedly committed during the Second World War. The story from USA's Dominic Waghorn.

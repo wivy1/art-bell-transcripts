@@ -1727,10 +1727,10 @@ The best way to battle an economic slowdown is to give people your own money bac
 This is USA News.
 
 [01:56:32] LP Phillips:  
-USA's John Decker now reports Democrats and Republicans are accusing each other of injecting politics into the war on terrorism.
+USA's Jon Decker now reports Democrats and Republicans are accusing each other of injecting politics into the war on terrorism.
 
-[01:56:39] John Decker:  
-Republicans said it was Tom Daschle, the Senate's majority leader, who was plunging into politics. The dust up began when, in response to questions by reporters, Daschle said that while the fight against terrorism has been successful so far, the continued success is still somewhat in doubt. The president did not respond to Daschle's criticism of the war effort, but other Republicans were direct in criticizing Daschle, including Senate Minority Leader Trent Lott and House Majority Whip Tom DeLay, who called it disgusting. John Decker, USA Radio News, Washington.
+[01:56:39] Jon Decker:  
+Republicans said it was Tom Daschle, the Senate's majority leader, who was plunging into politics. The dust up began when, in response to questions by reporters, Daschle said that while the fight against terrorism has been successful so far, the continued success is still somewhat in doubt. The president did not respond to Daschle's criticism of the war effort, but other Republicans were direct in criticizing Daschle, including Senate Minority Leader Trent Lott and House Majority Whip Tom DeLay, who called it disgusting. Jon Decker, USA Radio News, Washington.
 
 [01:57:11] LP Phillips:  
 March roars in like a lion. A storm that's already left half a foot of snow around Denver is now heading east across the Great Plains. Few flakes are already falling over the Dakotas and Nebraska, but meteorologists say the heaviest snow is scheduled for the Milwaukee and Chicago areas, where they are under winter storm advisories. This is USA News.
@@ -2714,10 +2714,10 @@ It is absolute common sense. It is absolutely appropriate that the government sh
 A videotape showing a gaunt Andrea Yates explaining why she drowned her five children gave the first visual proof of her mental illness to a Houston jury. This is USA Radio News.
 
 [02:56:32] LP Phillips:  
-The Pentagon says the Taliban and Al Qaeda troops are gathering in Afghanistan to possibly mount another effort against the U.S. troops, as we hear in this report from USA's John Decker.
+The Pentagon says the Taliban and Al Qaeda troops are gathering in Afghanistan to possibly mount another effort against the U.S. troops, as we hear in this report from USA's Jon Decker.
 
-[02:56:42] John Decker:  
-The Pentagon is gathering intelligence on pockets of hundreds of suspected Al Qaeda and Taliban fighters regrouping near the city of Gardez in eastern Afghanistan. The Pentagon said no action has been taken yet, but it could be a focus of upcoming operations in the mountainous area near Pakistan. It would be up to Army General Tommy Franks, the head of the U.S. Central Command, with responsibility for the war, to decide if and when to move against the pocket. John Decker, USA Radio News, Washington.
+[02:56:42] Jon Decker:  
+The Pentagon is gathering intelligence on pockets of hundreds of suspected Al Qaeda and Taliban fighters regrouping near the city of Gardez in eastern Afghanistan. The Pentagon said no action has been taken yet, but it could be a focus of upcoming operations in the mountainous area near Pakistan. It would be up to Army General Tommy Franks, the head of the U.S. Central Command, with responsibility for the war, to decide if and when to move against the pocket. Jon Decker, USA Radio News, Washington.
 
 [02:57:12] LP Phillips:  
 Linda Tripp, the woman who brought us Monica Lewinsky, now has a new problem of her own. The former Pentagon worker has breast cancer. She made the revelation through her lawyers, who say she is showing great courage and good dignity, and is encouraging people to pray for her. This is USA Radio News.

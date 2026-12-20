@@ -3441,8 +3441,8 @@ There was also major damage on Illinois Route 15 at the what is known as the Sim
 [03:54:26] Jason Walker:  
 One person was killed. The man accused of conspiracy in the September 11th attacks making a court appearance in Virginia.
 
-[03:54:33] Unknown Speaker 22:  
-Al-Qaeda's Moussaoui's hatred for the United States has become more vocal during a hearing in Alexandria, Virginia. Moussaoui says he prays for the destruction of the United States each day. The 33-year-old Moussaoui wants better jail conditions and the use of a computer. He is kept in isolation and not allowed contact with John Walker Lindh or any of the other accused prisoners. Moussaoui is accused of plotting with the September 11th homicide attackers. County Law, USA Radio News, Washington.
+[03:54:33] Connie Lawn:  
+Al-Qaeda's Moussaoui's hatred for the United States has become more vocal during a hearing in Alexandria, Virginia. Moussaoui says he prays for the destruction of the United States each day. The 33-year-old Moussaoui wants better jail conditions and the use of a computer. He is kept in isolation and not allowed contact with John Walker Lindh or any of the other accused prisoners. Moussaoui is accused of plotting with the September 11th homicide attackers. Connie Lawn, USA Radio News, Washington.
 
 [03:55:03] Jason Walker:  
 James Traficant says he'll still battle the government, and the Ohio congressman says he'll be vindicated when his convictions are overturned. He was recently found guilty of bribery and extortion. An admitted mob murderer has testified who did testify against reputed mob boss Joey Merlino, catching a break. Gaetano Scafidi has been sentenced to 30 years, but with time served, could be out in December. This is USA Radio News.

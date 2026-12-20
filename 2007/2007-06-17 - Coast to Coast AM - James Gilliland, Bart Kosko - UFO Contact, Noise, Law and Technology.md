@@ -26,7 +26,7 @@ Yeah, I know why this area. Basically, there's a lot of massive bases around on 
 So, okay, so you think they're inner Earth dwellers? I guess is the right word. I don't know.
 
 [00:04:22] James Gilliland:  
-It's a combination. A lot of our ancient ancestors, and some of them went inward during the cataclysms and continued with their technologies and there's some that left and escaped the cataclysms and went on, and you know the Earth is being colonized for thousands of years, and that's the history we don't hear about. A lot of people are digging up the relics right now and starting to put the pieces together.
+It's a combination. A lot of them are ancient ancestors, and some of them went inward during the cataclysms and continued with their technologies and there's some that left and escaped the cataclysms and went on, and you know the Earth is being colonized for thousands of years, and that's the history we don't hear about. A lot of people are digging up the relics right now and starting to put the pieces together.
 
 [00:04:45] Art Bell:  
 All right, what kind of other than your NDE, other than your NDE, what contacts? And I know they're in your skies, damn near every night, but other than that, what close contact have you had, James?
@@ -800,7 +800,7 @@ Right.
 Is anybody raising any legal noise about what's going to occur near Australia near the Great Reef?
 
 [01:25:16] Bart Kosko:  
-You know, I don't know if there has been specific action. That's tough to do because of jurisdictional issues. Usually go to federal court and ask for an injunction. There's been a lot of those. Asking the Navy's agreed quite reasonably, I think, to study it more closely. At the same time, you know, they do have to test their submarines. The International Whaling Commission, backed by 200 top whale experts and scientists from around the world, have have come down opposed to it. You know, Europe has the European Union; it hasn't banned the use of that kind of sonar, but it has recommended it be avoided. I don't know if this particular action, Art, but everyone's watching it. It's a very big deal in the noise world because it's just about to have starts Tuesday and it goes on for about two weeks. There'll be up to, I think, seventeen thousand or so troops from the U.S. over there, and the exercise, including nuclear U.S. submarines.
+You know, I don't know if there has been specific action. That's tough to do because of jurisdictional issues. Usually go to federal court and ask for an injunction. There's been a lot of those. Asking the Navy's agreed quite reasonably, I think, to study it more closely. At the same time, you know, they do have to test their submarines. The International Whaling Commission, backed by 200 top whale experts and scientists from around the world, have have come down opposed to it. You know, Europe has the European Union; it hasn't banned the use of that kind of sonar, but it has recommended it be avoided. I don't know if this particular action, Art, but everyone's watching it. It's a very big deal in the noise world because it's just about to happen. It starts Tuesday and it goes on for about two weeks. There'll be up to, I think, seventeen thousand or so troops from the U.S. over there, and the exercise, including nuclear U.S. submarines.
 
 [01:26:04] Art Bell:  
 I must admit, I haven't thought a lot about the noise except from the stories emanating from Hawaii,
@@ -979,7 +979,7 @@ I think quite radically. I think it changes how we manipulate the basic elements
 Yeah, it's going over a lot of heads out there. What is this going to mean?
 
 [01:42:22] Bart Kosko:  
-It means that you can implement or test at least the elements of a lot of quantum computers. Remember, computers still are a bunch of ones and zeros, and the neat thing about quantum computers is they work in parallel. And instead of one or two registers computing yes or no answers, you have a whole bunch of them, and they and they can suddenly crack problems that you just couldn't do combinatorially otherwise. The trouble is making those things. It's going to take a long time to have viable quantum computers. We have little experiments going on, so my colleagues have done that. But we don't. We we need to be able to test that and to have in effect switches, on off switches. So the electron gun is a big step in that direction.
+It means that you can implement or test at least the elements of a lot of quantum computers. Remember, computers still are a bunch of ones and zeros, and the neat thing about quantum computers is they work in parallel. And instead of one or two registers computing yes or no answers, you have a whole bunch of them, and they and they can suddenly crack problems that you just couldn't do combinatorially otherwise. The trouble is making those things. It's going to take a long time to have viable quantum computers. We have little experiments going on. Some of my colleagues have done that. But we don't. We we need to be able to test that and to have in effect switches, on off switches. So the electron gun is a big step in that direction.
 
 [01:43:01] Art Bell:  
 Okay. Well, let's look ahead and say.

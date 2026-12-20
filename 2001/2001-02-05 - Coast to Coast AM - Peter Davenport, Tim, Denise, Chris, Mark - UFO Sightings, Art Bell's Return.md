@@ -322,44 +322,50 @@ The audio clip that I would like to kick off our program with tonight, out of re
 [00:53:22] Art Bell:  
 Wow, long time.
 
-[00:53:23] Mr. Berg (recording):  
+[00:53:23] Holger Berg (recording):  
 Fall of 1936, at 27 miles out of Anchorage, at a place called Eklutna, and another fellow and I were hitchhiking to town. Uh huh. Kind of stupid, since the temperature was below 20. Uh huh. However, we were six miles at least away from the camp. We saw this light, and we said, "Oh boy, a truck's coming." Well, anyway, all of a sudden we realized this thing was up in the air, and we couldn't figure out what it was. And before we knew it, it was right above us, and it had kind of a blue-green light in it, and it made a sound, and I never heard that sound again until I heard the first jet engine shut down, kind of a low whining sound. And this fellow, his name was Peterson. Him and I dove into a snowbank, and we watched it. It passed overhead, and it looked like it was going to run right into the mountain to our right. Uh huh. When it got to the mountain, this thing went over the top and down the other side, and we said that does it. We're going back. We don't know what it was, but we thought it was something secret the government was doing. It was. It looked like it was cigar shaped. However, as it got away from us, it looked more like a iron.
 
 [00:54:46] Peter Davenport (recording):  
 Uh huh.
 
-[00:54:47] Mr. Berg (recording):  
+[00:54:47] Holger Berg (recording):  
 You know, it was wider at the back than it was at the front.
 
 [00:54:50] Peter Davenport (recording):  
 Okay. Could you?
 
-[00:54:51] Mr. Berg (recording):  
+[00:54:51] Holger Berg (recording):  
 Oh, I'm sure that we had that in our sights over three minutes.
 
 [00:54:56] Peter Davenport (recording):  
 Okay.
 
-[00:54:57] Mr. Berg (recording):  
+[00:54:57] Holger Berg (recording):  
 Because it was not moving very fast, and it was less than a thousand feet. And this is the part that really frightened us.
 
 [00:55:04] Peter Davenport (recording):  
 Yeah.
 
-[00:55:05] Mr. Berg (recording):  
+[00:55:05] Holger Berg (recording):  
 Absolutely. When I think about it, there may have been more than one light, but it was one blue-green light, or maybe a couple of them, either on the sides or on the top. Like I was too rattled to really, you know.
 
 [00:55:19] Peter Davenport (recording):  
 Yeah.
 
-[00:55:20] Mr. Berg (recording):  
+[00:55:20] Holger Berg (recording):  
 And my response was to Peterson was, "God, dive into the snow! I think it's going to crash."
 
 [00:55:26] Peter Davenport (recording):  
 Uh huh.
 
-[00:55:27] Mr. Berg (recording):  
-It looked at the. We were looking at the side of it, and as it passed, it as it got away, it looked wider at the back than it did at the front. It was a sound that came from it was nothing like they had in those days. Those were all piston engines, and like I said, the sound reminded me of when the pilot shuts down a turbine; it has a kind of a oh, a kind of a whining, warbling sound that finally peters out, and that's the sound that I heard, and I'm sure Peterson heard it too.
+[00:55:27] Holger Berg (recording):  
+We were looking at the side of it.
+
+[00:55:31] Peter Davenport (recording):  
+Uh-huh.
+
+[00:55:32] Holger Berg (recording):  
+And as it passed, as it got away, it looked wider at the back than it did at the front. It was a sound that came from it was nothing like they had in those days. Those were all piston engines, and like I said, the sound reminded me of when the pilot shuts down a turbine; it has a kind of a oh, a kind of a whining, warbling sound that finally peters out, and that's the sound that I heard, and I'm sure Peterson heard it too.
 
 [00:56:06] Peter Davenport:  
 Yeah. If anybody thinks that this is a new phenomenon, this phenomenon of ufology has another thing, another thought coming because these things have been with us. It sounds for quite a while.
@@ -964,7 +970,7 @@ That was the first authority or facility to call us about this report. They had 
 All right. Well, very close to the bottom of the hour, but we have two guests, Chris and Mark. I think they're probably not both on the phone at the same time. Who have I got here?
 
 [01:43:28] Chris:  
-You've got Chris, but we can both hear you.
+You've got Chris, but we can both hear you at the same time.
 
 [01:43:32] Art Bell:  
 Hi, Chris. Mark, are you also there?
@@ -1634,31 +1640,31 @@ Sure.
 [02:41:31] Peter Davenport:  
 Let me share with our audience tonight the first really serious, really intriguing report that we got in the year 2001. It comes from about 50 miles north of Sydney, Australia. A physicist down there saw a satellite stop and rendezvous with another one. Let me just go to it. Here we are. This is Brisbane on the second of January, year 2001. Here we are.
 
-[02:41:55] Australian physicist (recording):  
+[02:41:55] Unknown Speaker 2 (recording):  
 January the second at about 21:20. Perfectly clear conditions, full night sky. This is about 50 miles north of Sydney. Well, now I'm quite familiar with sky watching and so on, and I saw what I first thought was a simply a satellite. You know, you often see satellites moving overhead, or perhaps a space station.
 
 [02:42:16] Peter Davenport (recording):  
 Sure.
 
-[02:42:17] Australian physicist (recording):  
+[02:42:17] Unknown Speaker 2 (recording):  
 Well, I had a glance at it, and I realised it was heading from north to south, rather than a more conventional track. And I figured, you know, wow, I've seen sort of my first polar satellite flying overhead, or whatever.
 
 [02:42:28] Peter Davenport (recording):  
 Yes.
 
-[02:42:29] Australian physicist (recording):  
+[02:42:29] Unknown Speaker 2 (recording):  
 Well, now the object it looked exactly like when you see a typical small satellite moving across, as you often do when you're sky watching. But it was travelling a little faster. I'd say about roughly one and a half times the typical speed of a low-Earth satellite that you see.
 
 [02:42:45] Peter Davenport (recording):  
 Yes.
 
-[02:42:47] Australian physicist (recording):  
+[02:42:47] Unknown Speaker 2 (recording):  
 Well, now I was watching it. There was nothing remarkable about that except that it was heading on a north-south track. But it stopped. It simply stopped, which was, you know, needless to say, probably the most interesting thing I've ever seen. Well, now I looked at it and obviously alerted everyone and looked at it for some about 30 seconds. And intriguingly, I then saw another identical object or light source, in fact, coming in the opposite direction from south to north, about oh two degrees away from it. Well, now as it as the second object sort of passed, if you will, the first one came up to. It was in Orion, by the way. I was looking. It was right in the middle of Orion. From my position, the first one again started moving, and they both headed north at similar speeds. And I kept track of them for oh, maybe 15 seconds, and I simply lost them.
 
 [02:43:45] Peter Davenport (recording):  
 Mm-hmm.
 
-[02:43:45] Australian physicist (recording):  
+[02:43:45] Unknown Speaker 2 (recording):  
 But I thought, my God, perhaps I should call the UFO reporting center.
 
 [02:43:51] Art Bell:  
@@ -1688,7 +1694,7 @@ Thank you, Art. You know, there's a tendency, I think, in most of us, even me, I
 [02:50:43] Art Bell:  
 All right.
 
-[02:50:43] Unknown Speaker 2 (recording):  
+[02:50:43] Unknown Speaker 3 (recording):  
 Eagle Rock area where I live. I have views in my living room. I was looking out at the mountains and saw something extremely unusual. And I'm close to the Pasadena Rose Bowl area. I have views of the San Gabriel Mountains, which is where I saw this object. There was also a helicopter in the area. Could have been a news chopper or a police chopper trying to hover and flash a spotlight in the sky at this oncoming object, which got very close. Looked like it spooked the helicopter. Helicopter fled very quickly in the air. And this object, I got a glimpse of it because it was in front of my house, right near the mountains. Was very elongated, tubular. There were no wings. It was very dark gray color. Very elongated, tubular type. Definitely not a helicopter. Definitely, I saw no wings. It seemed to be bouncing in an up and down position. Approaching the helicopter, the helicopter fled away very quickly, and the object had very long stream of blinking lights from one end to the other, and it seemed to bounce up and down and fly around in front of my house near the mountains, and went away after about five minutes. So,
 
 [02:51:58] Art Bell:  
@@ -1739,13 +1745,13 @@ Oh yes.
 [02:55:15] Peter Davenport:  
 This is a report that came to us just before the program. I had time to transcribe it to a fresh tape. This is what allegedly, while we're on the subject of trans of triangles, allegedly was seen near Pittsboro, North Carolina, tonight. Here we go.
 
-[02:55:33] Unknown Speaker 3 (recording):  
+[02:55:33] Unknown Speaker 4 (recording):  
 I was heading south on Jones Ferry Road from Chapel Hill, North Carolina, toward you know my home. The date is the fifth of February, 2001. What I saw was a triangle-shaped wedge. On the left rear corner was a bright blue light. On the right rear corner of it was a bright white light. There was no other light in the front. This thing was up above about treetop level near my truck, flying next to me, and then it made a hard 90-degree turn just before a church that I come past on Jones Ferry Road, and just disappeared off into the sky. No sound.
 
 [02:56:17] Peter Davenport (recording):  
 How long did you watch it, please?
 
-[02:56:19] Unknown Speaker 3 (recording):  
+[02:56:19] Unknown Speaker 4 (recording):  
 I watched it for almost a minute. The nearest town would be Pittsboro, North Carolina.
 
 [02:56:24] Peter Davenport:  
@@ -1862,19 +1868,19 @@ Oh, we have all sorts of things. Another recent case. This is from the great sta
 [03:05:08] Art Bell:  
 Okay.
 
-[03:05:08] Unknown Speaker 4 (recording):  
+[03:05:08] Unknown Speaker 5 (recording):  
 I was traveling home approximately 4:05 in the afternoon. It was February 1st, 2001. I noticed something in the sky and took quick note of it, noting that it was something very abnormal. It was high, much higher than birds, because I seen a line of birds traveling over the Route 93 from 111 where I was. And as I looked up to get a closer or a more a longer impression of these objects, there was four to five objects darting in and out of clouds. There was a there wasn't a complete cloud cover. It had there was gray ominous clouds floating in a blue sky background, and these objects were darting in and out with the sun brightly shone from them, I would call them luminescent, if not silver. Having flown myself, these things were at least 20,000 to 25,000 feet in the air, and they had to be of good size, even though they were very, very small, darting in and out of clouds and going around the clouds at the speeds they had to have been traveling. They were good-sized objects.
 
 [03:06:24] Peter Davenport (recording):  
 How long did you witness these, please?
 
-[03:06:26] Unknown Speaker 4 (recording):  
+[03:06:26] Unknown Speaker 5 (recording):  
 For a duration of about five minutes. When I finally got to stop, I seen them for another minute following that duration, and then they went behind the clouds. I didn't see them again, and I strained my eyes to see.
 
 [03:06:37] Peter Davenport (recording):  
 And this is what state and town were you in?
 
-[03:06:39] Unknown Speaker 4 (recording):  
+[03:06:39] Unknown Speaker 5 (recording):  
 I was in the state of New Hampshire, Salem, New Hampshire.
 
 [03:06:43] Peter Davenport:  
@@ -1940,13 +1946,13 @@ That's fast.
 [03:12:43] Peter Davenport:  
 It did not generate a sonic boom. What I would like to do is play about a 60-second audio cut of my conversation with one of three young Canadian youth from Aldergrove, British Columbia, who also saw this object. But they saw it when it stopped. Let me just play this audio clip. It's about 60 seconds of what they reported from straight north of Seattle, about 100, 120 miles. Here we are.
 
-[03:13:09] Unknown Speaker 5 (recording):  
+[03:13:09] Unknown Speaker 6 (recording):  
 It was Friday, April 28th, at approximately 10 o'clock p.m. Me and two other friends were driving down 216th and 264th in Aldergrove, BC, and we just were on our way, right almost to the intersection of 264th, when out from the clouds a bright blue object came down. Seemed like it came out of the clouds, and it stopped and it stayed stationary for, I'd say about five or ten seconds, and then it just started shooting across the sky, and there was a long tail with it, and it just ripped right across the sky, and then once again became stationary, and went up and vanished. And that's the last I seen of it. I would say probably a quarter of the moon.
 
 [03:13:57] Peter Davenport (recording):  
 Quarter of the diameter of the full moon?
 
-[03:13:59] Unknown Speaker 5 (recording):  
+[03:13:59] Unknown Speaker 6 (recording):  
 Yes, diameter of full moon. Was bright blue, with a white shade around it, but bright blue, like it was just a light that I seen. Also, like coming out from the blue ball, and that was that's it.
 
 [03:14:10] Art Bell:  
@@ -2060,19 +2066,19 @@ This is from Houston, Texas, the 8th of September. I was speaking down in Housto
 [03:23:08] Art Bell:  
 All right.
 
-[03:23:09] Unknown Speaker 6 (recording):  
+[03:23:09] Unknown Speaker 7 (recording):  
 Yes. It was approximately 6:15 Friday the 8th of September. I was driving to work, and as I approached the interchange over the Sam Houston Tollway West Belt Southbound, I noticed what I thought was an airplane, a large airplane making a pretty low angle left turn over the freeway. And the closer I got to it, I noticed that it was stationary. And as I got closer to it, I saw a dark outline of what appeared to be a metallic, matte black or gray object that had conical ends to it, like a pencil sharpened on both ends. And right past the apex of the point, I saw two very large but not very bright red lights. And then on the what I assumed to be the forward-facing red light, or the one closest to me. I saw a small, dim white light or dome above that. And as I approached the object and saw more of the aft section of it, I noticed what appeared to be a very bright, almost like a halogen spotlight, protruding down and shining down over the houses.
 
 [03:24:18] Peter Davenport (recording):  
 How long do you estimate you witnessed it, please?
 
-[03:24:21] Unknown Speaker 6 (recording):  
+[03:24:21] Unknown Speaker 7 (recording):  
 A minute and a half.
 
 [03:24:24] Peter Davenport (recording):  
 Okay. Did other people appear to take note of the object?
 
-[03:24:29] Unknown Speaker 6 (recording):  
+[03:24:29] Unknown Speaker 7 (recording):  
 I think they did because as I slowed down to watch it through the windshield, I looked around me and I saw other people slowing down.
 
 [03:24:37] Peter Davenport:  

@@ -973,8 +973,8 @@ We also have received what could be bogus or real threats by the Hamas movement 
 [01:56:52] Russ Rothman:  
 Meanwhile, the first round of talks between North and South Korea, the U.S. and China, are set to begin.
 
-[01:56:56] John Decker:  
-The initial round of preparatory talks among the four countries will cover procedural matters for the proposed negotiations, including the dates, venue, and agenda. The U.S. has said it will consider reducing its 37,000 troops in South Korea or redeploying them when and if a permanent peace framework is agreed upon between the two Koreas. North Korea, however, is pressing for action to be taken before a peace treaty is worked out. John Decker, USA Radio News, Washington.
+[01:56:56] Jon Decker:  
+The initial round of preparatory talks among the four countries will cover procedural matters for the proposed negotiations, including the dates, venue, and agenda. The U.S. has said it will consider reducing its 37,000 troops in South Korea or redeploying them when and if a permanent peace framework is agreed upon between the two Koreas. North Korea, however, is pressing for action to be taken before a peace treaty is worked out. Jon Decker, USA Radio News, Washington.
 
 [01:57:22] Russ Rothman:  
 This is USA Radio News. The CIA is investigating another possible source of chemical exposure that might have harmed American troops during the Gulf War. USA's Tony Lawn has more.

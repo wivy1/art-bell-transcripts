@@ -374,10 +374,10 @@ Now this is amazing because if Turing machines are self-replicating, and you cre
 All right, hold it right there, and that's what we will pick up on when we get back. My guest is Professor Michio Kaku from New York University, and he will be back shortly. We're talking about the future, and frankly, in a lot of cases, folks, not the far distant future, but a future that may occur within your lifetimes. I'm Art Bell, and this is Coast to Coast AM.
 
 [00:39:13] Unknown Speaker 2:  
-Southwest bracing for heavy rains thanks to Hurricane Nora. The story from USA's Dale Courtier.
+Southwest bracing for heavy rains thanks to Hurricane Nora. The story from USA's Dale Cordier.
 
-[00:39:19] Dale Courtier:  
-While Nora is still packing hurricane-force winds and lots of rain, it's expected to break up when it makes landfall along the northern Baja Peninsula, possibly by sometime early Thursday. Forecasters say the remnants of Nora will spread over a wide area of the desert Southwest, bringing as much as five inches of rain to parts of Arizona. Dale Courtier, USA Radio News, Los Angeles.
+[00:39:19] Dale Cordier:  
+While Nora is still packing hurricane-force winds and lots of rain, it's expected to break up when it makes landfall along the northern Baja Peninsula, possibly by sometime early Thursday. Forecasters say the remnants of Nora will spread over a wide area of the desert Southwest, bringing as much as five inches of rain to parts of Arizona. Dale Cordier, USA Radio News, Los Angeles.
 
 [00:39:44] Unknown Speaker 2:  
 Federal investigators say they're getting closer to finding the cause of last year's crash of TWA Flight 800 off the coast of New York. CBS News reports the theory focuses on the fuel measuring system and seven tube-like probes inside the fuel tank.

@@ -284,10 +284,10 @@ But a group of black officers disagrees, and their spokesman Michael Graves call
 This officer's not a hero. He saw the law being broke and yet allowed a week to pass, and now maybe to save his own job, he's coming forward before somebody tells on him. That's unacceptable.
 
 [00:57:09] Russ Roth:  
-In Washington, the chairman of the NTSB, Jim Hall, says he is disappointed that the nation's airlines have not installed smoke alarms and sprinklers in cargo holds in the aftermath of the value jet crash last year. This is USA Radio News. The Fed's open market committee meets again this week. Most analysts believe they'll again leave interest rates alone. We get more from USA's John Decker.
+In Washington, the chairman of the NTSB, Jim Hall, says he is disappointed that the nation's airlines have not installed smoke alarms and sprinklers in cargo holds in the aftermath of the value jet crash last year. This is USA Radio News. The Fed's open market committee meets again this week. Most analysts believe they'll again leave interest rates alone. We get more from USA's Jon Decker.
 
-[00:58:05] John Decker:  
-Analysts say attempts to cool off the economy by raising the cost of money may not only be unwarranted but outright dangerous, since financial markets are already on edge. The Dow Jones Industrial Average lost 247 points on Friday. Analysts almost unilaterally say rates will remain steady until at least later in the year, when growth is expected to pick up steam. The central bank last changed interest rates on March 25th. John Decker, USA Radio News, Washington.
+[00:58:05] Jon Decker:  
+Analysts say attempts to cool off the economy by raising the cost of money may not only be unwarranted but outright dangerous, since financial markets are already on edge. The Dow Jones Industrial Average lost 247 points on Friday. Analysts almost unilaterally say rates will remain steady until at least later in the year, when growth is expected to pick up steam. The central bank last changed interest rates on March 25th. Jon Decker, USA Radio News, Washington.
 
 [00:58:31] Russ Roth:  
 Agriculture Secretary Dan Glickman says he's sending a special SWAT team of investigators to Hudson Foods Incorporated in Columbus, Nebraska, in an effort to help find the source of E. coli bacteria in the company's frozen ground beef. Over one million pounds of the hamburger had to be recalled just last week. This is Russ Rossman on the USA Radio Network.
@@ -629,10 +629,10 @@ Those talks between UPS and Teamsters have been steady since Thursday night, wit
 If you can imagine a bowl with the ridge line being the perimeter of the bowl, and the fire is actually burning down in the middle of the bowl, and the strategy is to put the fire line along the perimeter because the sides of the bowl are just too steep to get crews or equipment down to the edge of the fire.
 
 [01:55:18] Russ Roth:  
-Forest Service spokeswoman Ann Westling. You're listening to USA Radio News. Palestinian leader Yasser Arafat plans to boycott Israeli products in retaliation for travel bans and economic sanctions imposed on the Palestinians. USA John Decker reports.
+Forest Service spokeswoman Ann Westling. You're listening to USA Radio News. Palestinian leader Yasser Arafat plans to boycott Israeli products in retaliation for travel bans and economic sanctions imposed on the Palestinians. USA Jon Decker reports.
 
-[01:56:37] John Decker:  
-The Palestinian Authority said it would contact Israeli business leaders, including the local makers of Pepsi and Coca Cola. A Palestinian official said they would face a boycott if they did not help put pressure on Israel. The Palestinian Authority said about nine million dollars worth of Israeli goods are imported into the West Bank and Gaza Strip every day. Israeli officials accused Arafat of trying to divert attention from Israel's security concerns and failing to crack down on Islamic militants, John Decker, USA Radio News, Washington.
+[01:56:37] Jon Decker:  
+The Palestinian Authority said it would contact Israeli business leaders, including the local makers of Pepsi and Coca Cola. A Palestinian official said they would face a boycott if they did not help put pressure on Israel. The Palestinian Authority said about nine million dollars worth of Israeli goods are imported into the West Bank and Gaza Strip every day. Israeli officials accused Arafat of trying to divert attention from Israel's security concerns and failing to crack down on Islamic militants, Jon Decker, USA Radio News, Washington.
 
 [01:57:06] Russ Roth:  
 China is asking the U.S. to lift sanctions against it on the sales of nuclear equipment and high technology. The Beijing government claims it'll help reduce the U.S. trade deficit. No response yet from the White House, except to say they are considering the request. You're listening to USA Radio News. Kids in Texas schools aren't allowed to take pagers within the class. In fact, it is against state law in Corpus Christi school district. They have even imposed a fee on parents trying to get the pagers back-a fifteen-dollar fee. Al Ortez heads up security for Corpus Christi schools.

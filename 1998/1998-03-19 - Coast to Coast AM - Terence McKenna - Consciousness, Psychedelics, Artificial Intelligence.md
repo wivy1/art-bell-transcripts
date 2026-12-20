@@ -424,10 +424,10 @@ Because this is an environmental tobacco passive lawsuit, smoking lawsuit, I thi
 But anti-smoking groups say this is only a minor setback. This is USA Radio News.
 
 [00:57:29] Jason Walker:  
-An independent counsel has been named to investigate whether a Clinton cabinet member lied to Congress about his role in rejecting a casino proposal for an Indian tribe in Wisconsin. That story from USA's John Decker.
+An independent counsel has been named to investigate whether a Clinton cabinet member lied to Congress about his role in rejecting a casino proposal for an Indian tribe in Wisconsin. That story from USA's Jon Decker.
 
-[00:57:42] John Decker:  
-Bruce Babbitt is accused of misleading a Senate committee about the casino decision. The casino was opposed by the local community as well as other Indian tribes that later contributed $286,000 to the Democratic National Committee. Republicans have questioned whether contributions to the Democrats played a role in Babbitt's decision to reject the casino proposal. Babbitt and other Interior Department employees have denied that political influence played any role in denial of the casino license. John Decker, USA Radio News, Washington.
+[00:57:42] Jon Decker:  
+Bruce Babbitt is accused of misleading a Senate committee about the casino decision. The casino was opposed by the local community as well as other Indian tribes that later contributed $286,000 to the Democratic National Committee. Republicans have questioned whether contributions to the Democrats played a role in Babbitt's decision to reject the casino proposal. Babbitt and other Interior Department employees have denied that political influence played any role in denial of the casino license. Jon Decker, USA Radio News, Washington.
 
 [00:58:12] Jason Walker:  
 Well, federal health officials say the suicide rate among black teenagers has more than doubled in this country since 1980. Centers for Disease Control says handguns account for virtually all of the rise in those figures. This is USA Radio News.
@@ -1004,10 +1004,10 @@ All the central basic elements of our policy are going to remain in place. That,
 Some GOP lawmakers, though, blasting the president's decision. A new study shows cigar smokers face nearly double the risk of dying from all forms of cancer combined, and from various cardiovascular ailments, it's estimated 12 million Americans have taken up cigar smoking. This is USA Radio News.
 
 [02:57:25] Jason Walker:  
-A World Court will submit a U.S. counterclaim against Iran, filed in a dispute over the U.S. Navy's destruction of three Persian Gulf oil platforms during the Iran-Iraq War in the '80s. That story from USA's John Decker.
+A World Court will submit a U.S. counterclaim against Iran, filed in a dispute over the U.S. Navy's destruction of three Persian Gulf oil platforms during the Iran-Iraq War in the '80s. That story from USA's Jon Decker.
 
-[02:57:39] John Decker:  
-The U.S. filed the counterclaim in the World Court last June after Iran sought reparations for oil platforms destroyed in 1987 and 1988, U.S. authorities won unspecified damages for U.S. flag ships allegedly attacked by Iran. Despite objections from Iran, the 15-judge panel ruled the U.S. counterclaim falls within its jurisdiction because the alleged attacks may have violated the freedoms guaranteed by a 1955 treaty which regulates commerce and navigation. John Decker, USA Radio News, Washington.
+[02:57:39] Jon Decker:  
+The U.S. filed the counterclaim in the World Court last June after Iran sought reparations for oil platforms destroyed in 1987 and 1988, U.S. authorities won unspecified damages for U.S. flag ships allegedly attacked by Iran. Despite objections from Iran, the 15-judge panel ruled the U.S. counterclaim falls within its jurisdiction because the alleged attacks may have violated the freedoms guaranteed by a 1955 treaty which regulates commerce and navigation. Jon Decker, USA Radio News, Washington.
 
 [02:58:10] Jason Walker:  
 Interior Secretary Bruce Babbitt, promising to cooperate with an independent counsel appointed to investigate whether he made false statements to a Senate committee in reference to his decision to reject an Indian casino license. This is USA Radio News.
