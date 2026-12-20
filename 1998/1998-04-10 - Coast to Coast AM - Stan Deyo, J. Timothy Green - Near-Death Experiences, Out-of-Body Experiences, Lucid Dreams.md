@@ -1700,7 +1700,7 @@ Listening to KOMO 1000 from Seattle.
 Right.
 
 [02:39:00] Caller 9:  
-Last couple questions for Dr. Green. First one is: Have you met Dannion Brinkley like in person?
+I have a couple questions for Dr. Green. First one is: Have you met Dannion Brinkley like in person?
 
 [02:39:07] J. Timothy Green:  
 You know, I know of Dannion and I've spoken to him on the phone. I've read his book and of course I'm very familiar with his story. But I don't think we've ever met personally.

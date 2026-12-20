@@ -1812,7 +1812,7 @@ Well, thank you very much, guys.
 Caller, thank you. Well observed, Richard. It certainly could throw a kink in the carbon dating. Boy oh boy oh boy. Well, that'll make a lot of people happy, by the way.
 
 [01:58:33] Richard C. Hoagland:  
-Well, it simply means, Art, that we should be a little humble. You know, this science today is a process. It's a journey. It's not an end. We haven't arrived. And the sooner that we get off our pedestal and think that we know everything, the sooner we start saving people's lives, property, their future, their children's future. Whereas the sooner we start acting like adults instead of kids having tantrums.
+Well, it simply means, Art, that we should be a little humble. You know, this science today is a process. It's a journey. It's not an end. We haven't arrived. And the sooner that we get off our pedestal and think that we know everything, the sooner we start saving people's lives, property, their future, their children's future. In other words, the sooner we start acting like adults instead of kids having tantrums.
 
 [01:58:59] Art Bell:  
 Well, there's not a lot of humble, Richard, in science. There's more ego than humble.

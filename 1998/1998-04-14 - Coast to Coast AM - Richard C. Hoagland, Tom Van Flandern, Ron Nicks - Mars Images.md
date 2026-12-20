@@ -1442,7 +1442,7 @@ That's a much more complicated subject, and we're going to do a whole show or tw
 Okay. Remember the Library of Alexandria?
 
 [02:31:09] Richard C. Hoagland:  
-Of course. Well, I don't remember it, but I've heard.
+Of course. Well, I don't remember it, but I've heard about it.
 
 [02:31:12] Art Bell:  
 Not quite that old, guys.

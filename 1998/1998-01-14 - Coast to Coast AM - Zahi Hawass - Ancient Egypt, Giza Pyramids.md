@@ -158,7 +158,7 @@ The people are very nice, and they're very helpful. That if you have six people 
 Well, I hope it doesn't. When I was there, there was a great deal of construction around the Sphinx, and you were restoring the Sphinx. Yeah. Now, it's my understanding that the restoration is complete. In fact, CNN and other networks here in America are reporting and showing photographs of the completed work on the Sphinx. So,
 
 [00:12:18] Zahi Hawass:  
-For the last month, just one week before I came here, I did not. You know, I'm working every day from seven in the morning until ten in the evening. On the morning of the day of the 25th of December, it was the first time that the Sphinx was smiling. You know when this Luxor happened, massacre happened. I did an interview for the CBS. I Sphinx is sad.
+For the last month, just one week before I came here, I did not. You know, I'm working every day from seven in the morning until ten in the evening. On the morning of the day of the 25th of December, it was the first time that the Sphinx was smiling. You know when this Luxor happened, massacre happened. I said in an interview for the CBS, I said the Sphinx is sad.
 
 [00:12:46] Art Bell:  
 Yes.
