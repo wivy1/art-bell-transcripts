@@ -344,10 +344,10 @@ I think I'm beginning to think like Richard C. Hoagland.
 Okay. If I can have the computer on here, fellas. All right. Towns and cities. We'll start out with Atlanta. We have 142 kilometers to the centimeter. We'll look at sites. And where are we here? Running down the list. Okay. It's south.
 
 [00:50:15] Art Bell:  
-I know, just north of Atlanta, Richard.
+No, just north of Atlanta, Richard.
 
 [00:50:18] Richard C. Hoagland:  
-North of Atlanta. Okay. I'm hearing from places here the south of Atlanta.
+North of Atlanta. Okay. I'm hearing from places here that it's south of Atlanta.
 
 [00:50:24] Art Bell:  
 Well, okay, north or south. I'm sorry, I don't. I also do not have a map. I know that it is within miles of Atlanta.
