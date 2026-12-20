@@ -464,7 +464,7 @@ I think the reason we're getting a really important response here, and I, the pr
 Yes.
 
 [00:28:10] Richard C. Hoagland:  
-I think the only reason we're getting responses because of the copying to Senator McCain.
+I think the only reason we're getting a response is because of the copying to Senator McCain.
 
 [00:28:15] Art Bell:  
 Right.

@@ -124,7 +124,7 @@ Really? Well, that's very flattering, but worrisome.
 It's all right. It's all right. It's a ministry type thing. Hey, I have.
 
 [00:11:23] Art Bell:  
-Where are?
+Where are you?
 
 [00:11:25] Caller 3 (Avi):  
 Go ahead.
@@ -484,7 +484,13 @@ Yikes! That's some prediction. What about California? I mean, California is what
 Well, California can't manage its books. I see California eventually, as has been talked about on the show, becoming part of Mexico again. That's why you have the exodus of Caucasian people, which you know about in Nevada.
 
 [00:28:12] Art Bell:  
-See. Yep. Okay, that's a hell of a pick. It's number 54.
+See. Yep. Okay, that's a hell of a pick.
+
+[00:28:16] Caller 9 (Jim):  
+What's my number?
+
+[00:28:16] Art Bell:  
+It's number 54.
 
 [00:28:18] Caller 9 (Jim):  
 Number 54. Thank you.

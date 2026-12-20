@@ -1007,7 +1007,7 @@ Yeah, there you go.
 And so those are super. And so subdivide the heating and cooling. Then next item is simply select high efficiency models of all your appliances.
 
 [01:27:57] Art Bell:  
-Okay, that's. I understand you can really make a big difference that way. I mean, a refrigerator like the one I have made ten years ago, as compared to what is available today, how much differences are in energy?
+Okay, that's. I understand you can really make a big difference that way. I mean, a refrigerator like the one I have made ten years ago, as compared to what is available today, how much difference is there in energy?
 
 [01:28:09] Donald Wulfinghoff:  
 Let's not say. Let's not compare it to a ten year ago refrigerator. Let's compare it to a thirty year ago refrigerator. Maybe a third as much.

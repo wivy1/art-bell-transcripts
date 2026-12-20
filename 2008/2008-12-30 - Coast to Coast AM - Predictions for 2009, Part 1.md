@@ -2197,7 +2197,7 @@ Wonder what could do that? What could do that?
 Any number of things. Probably the Book of Daniel and Revelation coming to fruition.
 
 [02:08:15] Art Bell:  
-Here I was thinking about fuel and stuff like that. And you're
+Oh, here I was thinking about fuel and stuff like that. And you're
 
 [02:08:18] Caller 40 (Greg):  
 Well. Well, I mean, I'm just saying. I think that whatever fits into those prophecies, we don't know what that is.
@@ -2722,7 +2722,7 @@ Seeing as we only get eight inches a year on the average, that's going to be som
 All right. Well, I've got it, and it's number 44. Thank you very much. We're very nearly out of time. Wildcard line, you're on the air. Hello.
 
 [02:30:44] Caller 51 (Robert):  
-Hey, Art. Hear me?
+Hey, Art. How do you hear me?
 
 [02:30:46] Art Bell:  
 I hear you fine, sir.

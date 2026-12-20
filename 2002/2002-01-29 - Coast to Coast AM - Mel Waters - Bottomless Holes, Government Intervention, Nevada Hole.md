@@ -1772,7 +1772,7 @@ So there we are, and the only a few things I will add to this, just to get us cu
 Yes, yes.
 
 [01:31:53] Mel Waters:  
-Is that I had reports from some of my trucker buddies, ones that he delivered a huge quantity of fiber optic cable.
+Is that I had reports from some of my trucker buddies who once said he delivered a huge quantity of fiber optic cable.
 
 [01:32:04] Art Bell:  
 Really?

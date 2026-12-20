@@ -1235,7 +1235,7 @@ This sir is just you're just starting you're within the iceberg but still on the
 When people say to you that you're nuts, what do you tell them?
 
 [02:17:10] Red Elk:  
-I just kind of you know look at them in the eye and put my lips and go. That's well.
+I just kind of you know look at them in the eye and put my finger to my lips and go. That's well.
 
 [02:17:16] Art Bell:  
 I don't know if that's a big improvement.
