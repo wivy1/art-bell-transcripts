@@ -793,7 +793,7 @@ Well, what I did with the materials that I got is they are geographically scatte
 Well, that's good.
 
 [01:10:50] Art Bell:  
-Where do you think, where do you think, just speculatively, Dan, that this is going to lead?
+Where do you think, just speculatively, Dan, that this is going to lead?
 
 [01:10:59] Dan:  
 The search.
@@ -2008,7 +2008,7 @@ Of course.
 All right, sir. That's all I want to say tonight. But if I sent you a fax on UFOs and sent you my number, would you return the call?
 
 [02:12:57] Art Bell:  
-Well, I might. It depends on it depends on the nature of the fax.
+Well, I might. It depends on the nature of the fax.
 
 [02:13:00] Caller 26 (Bruce):  
 Depends on the nature of the fax and the information I offer because it's to do with that area and the San Diego area down there. If you know what I mean.
@@ -2318,7 +2318,7 @@ The wreckage, he had a young fella riding with him. They were they were checking
 Do you possess any of those parts?
 
 [02:27:01] Caller 30 (Dave):  
-I wish I did, but I've been hearing about it since I was since I was a kid.
+I wish I did, but I've been hearing about it since I was a kid.
 
 [02:27:04] Art Bell:  
 Well, I think it's clear and obvious that there were a lot of people involved in the cleanup, and it's reasonable to assume that a bunch of people did exactly what I think occurred and put some of the parts in their pocket.

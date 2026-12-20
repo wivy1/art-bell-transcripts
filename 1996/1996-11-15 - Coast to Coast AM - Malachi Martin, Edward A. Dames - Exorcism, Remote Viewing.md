@@ -32,7 +32,7 @@ Yeah,
 I I don't want to say all hell broke loose. Uh huh. I guess
 
 [00:04:24] Malachi Martin:  
-That would be that would be in context all right. But I know what you mean. It's give the wrong impression.
+That would be in context all right. But I know what you mean. It's give the wrong impression.
 
 [00:04:32] Art Bell:  
 It may. Might we have you for the audience describe your own background?
@@ -164,7 +164,7 @@ If I have the the occasion and the time and the convenience, it's all a matter o
 Yes.
 
 [00:17:45] Malachi Martin:  
-But depending on those ordinary human factors, which sometimes determine our fate, depending on those, there is a spiritual treatment, spiritual, not therapy. it's the wrong word to use. It's a spiritual treatment, which can resolve peacefully and successfully the struggle one has with one's sexuality-homosexuality or heterosexuality or transsexuality, for that matter. But that's a very delicate spiritual operation that must be done with authority and skill. But it can be done. It is not an irreparable and unchangeable situation. No, it's possible. But the one thing-the one thing that the person involved must get in their mind is: it's not a therapy. It's not the work of a therapist as such. It doesn't rely on psychological or psychophysical factors, although it treats those factors because they're involved in all sexuality.
+But depending on those ordinary human factors, which sometimes determine our fate, depending on those, there is a spiritual treatment, spiritual, not therapy. it's the wrong word to use. It's a spiritual treatment, which can resolve peacefully and successfully the struggle one has with one's sexuality-homosexuality or heterosexuality or transsexuality, for that matter. But that's a very delicate spiritual operation that must be done with authority and skill. But it can be done. It is not an irreparable and unchangeable situation. No, it's possible. But the one thing that the person involved must get in their mind is: it's not a therapy. It's not the work of a therapist as such. It doesn't rely on psychological or psychophysical factors, although it treats those factors because they're involved in all sexuality.
 
 [00:18:51] Art Bell:  
 Oh, isn't that interesting? So it's not psychotherapy, and it's not an exorcism.
@@ -224,7 +224,7 @@ That's right. We can't go back. There's no going back, and we know that. And tha
 Yes.
 
 [00:24:50] Malachi Martin:  
-But one of the most disturbing things is to be is to be persuaded that there's an alien being you don't know now in your presence or in your area.
+But one of the most disturbing things is to be persuaded that there's an alien being you don't know now in your presence or in your area.
 
 [00:25:02] Art Bell:  
 I would do it.
@@ -251,7 +251,7 @@ Well, I I certainly believe that. I wonder if I can ask you a sensitive question
 Sure.
 
 [00:26:46] Art Bell:  
-Being a man of God, have you ever have you ever, Father, doubted yourself?
+Being a man of God, have you ever, Father, doubted yourself?
 
 [00:26:55] Malachi Martin:  
 First of all, I'm a man of God in the sense that I'm supposed to be devoted to God's glory. I am a sinner like everybody else, but I do belong to God by vocation, by formal profession.
@@ -547,7 +547,7 @@ As Paul would call them.
 What did Saint Paul said that Lucifer can transform himself into an angel of light in order to deceive the believer?
 
 [00:48:43] Edward A. Dames:  
-I see, and with the angel of light. In fact, when in the early days when I researched many ways that we could use occult, formerly here for the Appalachian was the occult, occult techniques as intelligence collection tools. When I looked directly into the eyes of someone who was channeling something, you could see you could see certain things, and I could see that I was being lied to. I could see that I was being told everything I wanted to be told. And in subsequent years, it was so accurate. Yes, and in subsequent years, after learning these techniques, I was able to really gain a complete appreciation for what these attachments were, the nature of them, and that became quite fascinating, and they are desperate to maintain that attachment, as you already know. Absolutely, absolutely. I found that out as attempting to to research them, research these phenomena, various occult phenomena, as intelligence collection tools of all things.
+I see, and with the angel of light. In fact, when in the early days when I researched many ways that we could use occult, formerly here for the Appalachian was the occult, occult techniques as intelligence collection tools. When I looked directly into the eyes of someone who was channeling something, you could see certain things, and I could see that I was being lied to. I could see that I was being told everything I wanted to be told. And in subsequent years, it was so accurate. Yes, and in subsequent years, after learning these techniques, I was able to really gain a complete appreciation for what these attachments were, the nature of them, and that became quite fascinating, and they are desperate to maintain that attachment, as you already know. Absolutely, absolutely. I found that out as attempting to to research them, research these phenomena, various occult phenomena, as intelligence collection tools of all things.
 
 [00:49:49] Malachi Martin:  
 No, no, no. The connection is an obvious one to make. I can see it immediately. It's useful in the field of intelligence.

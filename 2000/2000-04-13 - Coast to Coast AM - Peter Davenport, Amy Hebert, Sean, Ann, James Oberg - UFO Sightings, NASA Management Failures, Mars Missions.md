@@ -1394,7 +1394,7 @@ I had a hard time even seeing that because I originally people because I have se
 Yes,
 
 [01:54:30] James Oberg:  
-And he had he plotted out these crisscross grids very precisely, and he even had the Tunguska impact 1908 in the center. One was grid points. Well, that was the first edition of his book. Someone wrote to him and said that he actually got in the location of the Tunguska impact wrong by 2,000 miles, and he looked at it and said, "By gosh, you're right." And he put the new location in. He said it fit his grid pattern even better.
+And he had he plotted out these crisscross grids very precisely, and he even had the Tunguska impact in 1908 in the center of one of his grid points. Well, that was the first edition of his book. Someone wrote to him and said that he actually got in the location of the Tunguska impact wrong by 2,000 miles, and he looked at it and said, "By gosh, you're right." And he put the new location in. He said it fit his grid pattern even better.
 
 [01:54:56] Art Bell:  
 But you do agree?
@@ -1535,7 +1535,7 @@ No, I think there's always ways out. There's a question of saving your skin vers
 All right, let me run this one by you. Gene Meyers, I have interviewed a number of times. You may have heard them, perhaps not. He's in charge of something called the Space Island Project, and he contends that the boosters used with the shuttle now could be used to construct a gigantic space station at very little cost. That they could be converted with some changes on the ground and then joined in space to create an incredible tourist attraction. Have you heard about that?
 
 [02:11:25] James Oberg:  
-Yeah, lots of folks have tried to find some way to make use of this external fuel tank. Exactly. This is a tank that goes up into orbit, almost into orbit. It's loaded with cryogenic liquid hydrogen and oxygen. We call it in the space program. We call it the world's largest throwaway cold drink can. And it's ninety thousand pounds of aluminum, and there should be some way of making use of it. You can't get it back because it's going so fast that it just disintegrates on reentry. There are problems in using them in space as well, and it's not nearly as simple and easy to do as some of the promoters have. But I've seen very serious plans as well, and the more the merrier. It's well, but NASA could use some new ideas, and NASA could use some reminder that it's not, it doesn't monopolize innovation.
+Yeah, lots of folks have tried to find some way to make use of this external fuel tank. Exactly. This is a tank that goes up into orbit, almost into orbit. It's loaded with cryogenic liquid hydrogen and oxygen. We call it in the space program. We call it the world's largest throwaway cold drink can. And it's ninety thousand pounds of aluminum, and there should be some way of making use of it. You can't get it back because it's going so fast that it just disintegrates on reentry. There are problems in using them in space as well, and it's not nearly as simple and easy to do as some of the promoters have. But I've seen very serious plans as well, and the more the merrier. It's well, but NASA could use some new ideas, and NASA could use a reminder that it doesn't monopolize innovation.
 
 [02:12:14] Art Bell:  
 So, in other words, they should be looking at some of this stuff.

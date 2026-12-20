@@ -1448,7 +1448,7 @@ Oh, that's one of the best ones too, man. That one shows the camera angle that w
 That's what I was going to say. It looks like the rod in this case is pretty doggone close to the camera.
 
 [01:35:43] Jose Escamilla:  
-It's in focus, man, and I'm telling you can see detail.
+It's in focus, man, and I'm telling you, you can see detail.
 
 [01:35:46] Art Bell:  
 Exactly, you can see a great deal of detail.

@@ -170,7 +170,7 @@ Charlie Liberal, California.
 Wow.
 
 [00:26:11] Caller 3 (Charlie Liberal):  
-Yeah. Before I get before I get to Dole, I have to say something about this Independence Day crap, yeah, it was a good movie, no question about that. But did you see? Wait a minute!
+Yeah. Before I get to Dole, I have to say something about this Independence Day crap, yeah, it was a good movie, no question about that. But did you see? Wait a minute!
 
 [00:26:20] Art Bell:  
 Wait a minute! Have you seen it?
@@ -244,7 +244,7 @@ Well, I've thought about this point a bit. I have a few few observations. The th
 Yes,
 
 [00:31:27] Caller 4:  
-And it's always been my thought that what's happening is that the technology is moving so quickly that our culture just doesn't have time to adjust, and what needs to occur is some sort of cultural transformation. We need to we need to be able to have a culture that can that can adjust itself.
+And it's always been my thought that what's happening is that the technology is moving so quickly that our culture just doesn't have time to adjust, and what needs to occur is some sort of cultural transformation. We need to be able to have a culture that can that can adjust itself.
 
 [00:31:53] Art Bell:  
 I don't think this vehicle has reverse.

@@ -100,7 +100,7 @@ Well, tell me what it says then.
 Well, I'll let you read it for yourself.
 
 [00:19:48] Art Bell:  
-All right. If you have if you have a choice on your fax machine, make sure you put it on light, because newspaper stories a lot of times don't come out too well.
+All right. If you have a choice on your fax machine, make sure you put it on light, because newspaper stories a lot of times don't come out too well.
 
 [00:19:56] Caller 2 (Tim):  
 Right. I usually darken it up before I send it out.
@@ -1672,7 +1672,7 @@ Say before it's going to get a lot of accolades, it's going to have to have clin
 Right.
 
 [01:33:53] Art Bell:  
-And there's a lot of there's a lot of evidence of people saying, "Gee, it worked," or " It works," but there have to be scientific clinical trials to prove that it works, and then people will begin to get excited.
+And there's a lot of evidence of people saying, "Gee, it worked," or " It works," but there have to be scientific clinical trials to prove that it works, and then people will begin to get excited.
 
 [01:34:07] Caller 26 (Chris):  
 But you know, it's very hard to do this without spending millions of dollars, and there is very little incentive to do that, considering the fact that Bob Beck has essentially given the plans on how to build those two units, literally at home, if you're so inclined.

@@ -166,7 +166,7 @@ Even I don't know about that one.
 Nobody does. Well, I'm saying nobody. Nobody in the public domain knows about it. That's another satellite that's taking some very interesting pictures out there of of Hale-Bopp and some other things.
 
 [00:09:05] Art Bell:  
-Well, let me tell you something else to add to the the mystery. As you know, the shuttle is up right now, and they have extended the shuttle's mission by one day. Now they've done this at a moment when the shuttle door won't even open. In other words, they're very worried about that. They don't want anybody going outside. They have nevertheless, they have nevertheless extended the mission one day with a satellite outside, and from the sources, I'm getting from a lot of sources that the reason they're doing this is get this to get more images of guess what, Hale-Bopp.
+Well, let me tell you something else to add to the the mystery. As you know, the shuttle is up right now, and they have extended the shuttle's mission by one day. Now they've done this at a moment when the shuttle door won't even open. In other words, they're very worried about that. They don't want anybody going outside. They have nevertheless extended the mission one day with a satellite outside, and from the sources, I'm getting from a lot of sources that the reason they're doing this is get this to get more images of guess what, Hale-Bopp.
 
 [00:09:40] Lee Shargel:  
 Yeah, isn't it interesting that the door doesn't open? It's always open before.

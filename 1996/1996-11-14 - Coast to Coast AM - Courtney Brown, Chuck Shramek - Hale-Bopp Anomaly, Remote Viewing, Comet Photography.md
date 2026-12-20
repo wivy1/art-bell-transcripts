@@ -11,7 +11,7 @@ From the high desert and the great American Southwest, I bid you all good evenin
 Art, as always, it is a great honor to be on your show.
 
 [00:11:29] Art Bell:  
-Thank you. I am excited to get to the news, and I know you are too. But we have a lot of new listeners all over the country, including Chicago, the mighty WLS, and a new station up in Detroit, and stations all over the place. So we have got to take a moment, hard and painful as it may be, to tell people, describe to people, what it is that you do. What is remote viewing? If you were to if you were to sit down and explain remote viewing to somebody who had never heard of it, they might not know what a psychic is, but for all they know, they think you're a psychic. It's not the same thing, or if it is, it's it isn't the same thing, is it?
+Thank you. I am excited to get to the news, and I know you are too. But we have a lot of new listeners all over the country, including Chicago, the mighty WLS, and a new station up in Detroit, and stations all over the place. So we have got to take a moment, hard and painful as it may be, to tell people, describe to people, what it is that you do. What is remote viewing? If you were to sit down and explain remote viewing to somebody who had never heard of it, they might not know what a psychic is, but for all they know, they think you're a psychic. It's not the same thing, or if it is, it's it isn't the same thing, is it?
 
 [00:12:12] Courtney Brown:  
 Well, it's remotely similar in, but it's not really the same thing. But it is, there is a we're distant cousins.
@@ -224,7 +224,7 @@ So, when when remote viewing then is used to advance the physical, it is in effe
 Because you're using the soul for a parlor trick, you're using the soul to do something to advance something in the physical.
 
 [00:38:38] Art Bell:  
-Well, all right, let me give you an let me give you an example. If you use remote viewing, for example, to detect the presence of, for example, chemical weapons canisters that would be used against our troops, yes, that's in the physical.
+Well, all right, let me give you an example. If you use remote viewing, for example, to detect the presence of, for example, chemical weapons canisters that would be used against our troops, yes, that's in the physical.
 
 [00:38:54] Courtney Brown:  
 That's right, and
@@ -419,7 +419,7 @@ Thanks, Art.
 Take care. So there you go. That's Chuck in Houston, working for the FM side of our affiliate there, KTRH. That photograph, ladies and gentlemen, is now on our website. We're going to ask Courtney Brown here in a few moments what it's all about. Maybe he can help. I suspect he can. In addition, up on the website, something very exciting from the good people at Strange Universe through their auspices, and those of a listener out there someplace or another. There are four totally remarkable photographs of what is said to be a dead chupacabra. And if it is not, then you tell me what it is. They are quite sharp, taken from video. I talked to the people at Strange Universe earlier today, and they were going to bring me a video, but somebody ahead of time sent some still photographs, and we've got them. And they're up there. You tell me what that creature is. I have no idea. So to see the new Chupacabra photographs, the photograph of Hale-Bopp that we're about to talk about, the UFO in Central California that is absolutely remarkable. The demon seeds all on my web page right now, `www.artbell.com`. You will find a link up there to the Farsight Institute. That is Professor Brown's web page. You'll find a link there, and you will see his remarkable announcement. Announcement, I should say, with respect to Mars. And right now, back to Professor Courtney Brown. Professor, did you hear Chuck?
 
 [00:48:37] Courtney Brown:  
-I heard it, and I was actually delighted. He was a delightful guest and had lots of information from an astronomical from an astronomical point of view.
+I heard it, and I was actually delighted. He was a delightful guest and had lots of information from an astronomical point of view.
 
 [00:48:45] Art Bell:  
 Well, Professor, what the hell is that?
@@ -449,7 +449,7 @@ A set of random numbers that were generated from a random number table or a comp
 Well, I guess I I'm whatever you're going to say. I'm not going to consider it that incredible. You don't suddenly see objects four times the size of Earth or even twice the size of Earth appearing like that.
 
 [00:52:36] Courtney Brown:  
-I should, I should, I also, I should also add, Art, that when we heard about this object, we have friends. I'm a PhD. My webmaster's got a PhD in physics. We, we, we're all of an academic academic orientation, and we called up one of our people. Called up a professor of astronomy at one of the one of the nation's leading, absolute top top ten leading universities, a close personal friend, a professor in astronomy, and asked what's going on. And this professor of astronomy corroborated everything that Mr. Shramek just said. All right,
+I should, I should, I also, I should also add, Art, that when we heard about this object, we have friends. I'm a PhD. My webmaster's got a PhD in physics. We, we, we're all of an academic academic orientation, and we called up one of our people. Called up a professor of astronomy at one of the nation's leading, absolute top top ten leading universities, a close personal friend, a professor in astronomy, and asked what's going on. And this professor of astronomy corroborated everything that Mr. Shramek just said. All right,
 
 [00:53:13] Art Bell:  
 Well then that's another source because he contacted Richard Hoagland, a guest I've had frequently,
@@ -485,7 +485,7 @@ And this person perceived that this galactic council or some higher order was wa
 Well, well, I'm not sure. I want to omit that.
 
 [00:54:48] Courtney Brown:  
-Well, they're coming. They're more accurate as they're coming. All right. I'm on page 11, and it's a and it's a 40 page session, so I want to make sure I cover the the most important stuff.
+Well, they're coming. They're more accurate as they're coming. All right. I'm on page 11, and it's a 40 page session, so I want to make sure I cover the the most important stuff.
 
 [00:54:58] Art Bell:  
 All right.

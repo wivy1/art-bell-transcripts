@@ -1890,7 +1890,7 @@ Oh, I see.
 And
 
 [01:43:25] Art Bell:  
-What were you, what were you watching for? Foreign airplanes and
+What were you watching for? Foreign airplanes and
 
 [01:43:28] Caller 33 (Gloria):  
 Yeah,
@@ -2160,7 +2160,7 @@ From Charleston, South Carolina. Okay. Do you do you think in any way, shape, or
 Yes.
 
 [01:56:18] Caller 37:  
-Okay. And something else that I was that I was wondering too. if if you look at all the major events that we had, like the earthquakes we had in Hong Kong a couple years back, here and stuff like that. every time, for some reason, every time something like that happens, there's always been sightings in the sky of a cluster of approximately ten lights. They keep showing up.
+Okay. And something else that I was wondering too. if if you look at all the major events that we had, like the earthquakes we had in Hong Kong a couple years back, here and stuff like that. every time, for some reason, every time something like that happens, there's always been sightings in the sky of a cluster of approximately ten lights. They keep showing up.
 
 [01:56:39] Unknown Speaker 8:  
 Yeah. And
@@ -3346,7 +3346,7 @@ Yes, sir.
 The way I feel, I mean, reason Colin Powell won't run. He don't want to run. He don't want to run with a loser. You know, and the way I feel, you know, everything that's being said about Clinton and Hillary is that people are just, just, and the Republican Party is just trying to destroy them so bad that they're destroying themselves.
 
 [02:36:15] Art Bell:  
-Let's slow down for slow down for just a moment. Colin Powell had the opportunity to run as president. He outpolled Bob Dole and Bill Clinton.
+Let's slow down for just a moment. Colin Powell had the opportunity to run as president. He outpolled Bob Dole and Bill Clinton.
 
 [02:36:24] Caller 59 (Jim):  
 Yeah.

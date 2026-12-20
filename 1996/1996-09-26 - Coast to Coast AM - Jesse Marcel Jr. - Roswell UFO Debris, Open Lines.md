@@ -2969,7 +2969,7 @@ No, that's not going to happen. And the Palestinians and the Syrians and others,
 And I kind of see that as for as also what's going on in Bosnia. You know,
 
 [02:35:54] Art Bell:  
-As soon as as soon as we leave,
+As soon as we leave,
 
 [02:35:55] Caller 30 (Russell):  
 As soon as we leave, it's an all-out massacre. You know,
@@ -3140,7 +3140,7 @@ Other thing is, I have a big dish, and I was doing some surfing yesterday, and y
 Feeds are called
 
 [02:45:46] Caller 32:  
-Right. And there was a there was a show that I watched yesterday afternoon that was kind of interesting. And I wish I could remember the fellow's name that they were doing the show on. On English fellow that is studying, you know, like the the underground, oh, caverns and or the you know all the tunnels and stuff underneath the pyramids.
+Right. And there was a show that I watched yesterday afternoon that was kind of interesting. And I wish I could remember the fellow's name that they were doing the show on. On English fellow that is studying, you know, like the the underground, oh, caverns and or the you know all the tunnels and stuff underneath the pyramids.
 
 [02:46:12] Art Bell:  
 Yes,

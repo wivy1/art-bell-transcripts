@@ -449,7 +449,7 @@ Say goodbye.
 I don't even know if I hear a goodbye. I'm not sure what I hear there, but it doesn't sound pleasant.
 
 [00:50:00] Brendan Cook:  
-No, not at all.
+No, not at all. And again, I don't know if we mentioned this already tonight, but EVP, I mean, it is extremely subjective in that, you know, obviously we're telling you what we think the voice is going to say.
 
 [00:50:14] Brendan Cook:  
 And so your brain is obviously going to listen for that.

@@ -854,7 +854,7 @@ You get to the speed of the brain,
 Yeah,
 
 [01:16:57] Wayne Green:  
-And you can't go any faster than that, where you're listening on one side and sending the information over to the other side of the brain to decipher it and then sending it back to write. So you have eliminate that by teaching one side of the brain to listen and write without translating.
+And you can't go any faster than that, where you're listening on one side and sending the information over to the other side of the brain to decipher it and then sending it back to write. So you have to eliminate that by teaching one side of the brain to listen and write without translating.
 
 [01:17:19] Art Bell:  
 All right. Well, anyway,

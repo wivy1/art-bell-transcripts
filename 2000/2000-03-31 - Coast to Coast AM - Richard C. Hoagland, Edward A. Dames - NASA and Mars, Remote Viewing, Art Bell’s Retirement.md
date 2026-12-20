@@ -871,7 +871,7 @@ I like you are very interested in UFOs and the idea of extraterrestrials. Sure. 
 Reasonable, yes.
 
 [01:58:23] Ed Dames:  
-I pursued that as a project, but I got a few surprises when I did that because take me long to realize that I was on to something, and I began to sketch this something. And this something was not a an artificial object. It was a valley, very big, broad valley. But when you go in remote viewing, the search terms are literal: extraterrestrial artifacts, present time. And I'm sketching a valley in response to that that particular search term. The valley happens to be the Great Rift Valley in Africa. The center of mass of my sketches was Tanzania, and that it was just the valley itself. So I did some more work. And to make a long story short, we don't have a lot of time. Do you know what the artifact is? This great extraterrestrial artifact.
+I pursued that as a project, but I got a few surprises when I did that because it didn't take me long to realize that I was on to something, and I began to sketch this something. And this something was not a an artificial object. It was a valley, very big, broad valley. But when you go in remote viewing, the search terms are literal: extraterrestrial artifacts, present time. And I'm sketching a valley in response to that that particular search term. The valley happens to be the Great Rift Valley in Africa. The center of mass of my sketches was Tanzania, and that it was just the valley itself. So I did some more work. And to make a long story short, we don't have a lot of time. Do you know what the artifact is? This great extraterrestrial artifact.
 
 [01:59:26] Art Bell:  
 No.

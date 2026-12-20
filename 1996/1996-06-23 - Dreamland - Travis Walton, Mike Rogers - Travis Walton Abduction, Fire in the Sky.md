@@ -293,7 +293,7 @@ Yeah, Hollywood.
 You know, some of the things they did in the film I can excuse. You know,
 
 [00:17:34] Art Bell:  
-Yeah, but weren't you guys weren't you guys advisors to the film in some? Travis
+Yeah, but weren't you guys advisors to the film in some? Travis
 
 [00:17:38] Travis Walton:  
 Was. Well, you know, in the early going, that was the case, and and the script was already a script in its earliest form. It was much more accurate, and then as time went on, as more and more people bought the script and it changed hands and was sold to another person, another studio, and another producer. More and more people started pulling it this way and that way.
@@ -371,7 +371,7 @@ Well, I can imagine. Now, there there might have been some reason for it. In oth
 Well, well, there had been a number of incidents over the previous months. You know, we weren't all close buddies. We were just coworkers.
 
 [00:26:54] Mike Rogers:  
-Right, and Allen Dalis was very much like they showed him in the movie. In fact, they got all the characters in the movie pretty accurate, but Allen Dalis was definitely a bad boy. He had a chip on his shoulder. He was against the authorities. He was against everybody, and at one time or another, in fact, I'd even had a fist fight with him earlier that year over some over a problem. But you know, the the concept of us killing Travis was was understandable. I mean, I can understand. I mean, my head was in that frame of mind before this happened. If I would have been one of the sheriffs or or anybody else looking on at this thing from the outside and not knowing what I knew at the time, I would have treated it pretty much the same way. And so I understood that from these people, but it was still it was still hard, and and we didn't know what to make of it. I mean, Travis is gone. We don't we can't prove where he went. We only know what we what we think happened, but we had no way of proving it. And so, by the time this search, which lasted four days, was concluded, the concept of lie detector tests had already come up. And every time it did, we were you know more than willing. You know, yeah, we'll take lie detector tests, sodium pentothal, whatever you want. You know, we'll we'll do it. And the following Monday, the after the fourth day of searching was concluded, that was on a Sunday. And then the following Monday, they had already set it up, and they had a guy come up from Phoenix, Cy Gilson, who was the Department Department of Public Safety State Police polygraph expert. And he was right there, and we all came, and we weren't late, like in the movie showed us, we were late. We weren't late. We were we were early, and unlike the film, also where they make it look as though the lie detector tests weren't conclusive, there was a problem with them. There was no problem with them. Allen Dalis was was labeled. His test was labeled inconclusive only because he didn't complete his full testing series because of the type of guy he was, and he walked out.
+Right, and Allen Dalis was very much like they showed him in the movie. In fact, they got all the characters in the movie pretty accurate, but Allen Dalis was definitely a bad boy. He had a chip on his shoulder. He was against the authorities. He was against everybody, and at one time or another, in fact, I'd even had a fist fight with him earlier that year over some over a problem. But you know, the the concept of us killing Travis was was understandable. I mean, I can understand. I mean, my head was in that frame of mind before this happened. If I would have been one of the sheriffs or or anybody else looking on at this thing from the outside and not knowing what I knew at the time, I would have treated it pretty much the same way. And so I understood that from these people, but it was still hard, and and we didn't know what to make of it. I mean, Travis is gone. We don't we can't prove where he went. We only know what we what we think happened, but we had no way of proving it. And so, by the time this search, which lasted four days, was concluded, the concept of lie detector tests had already come up. And every time it did, we were you know more than willing. You know, yeah, we'll take lie detector tests, sodium pentothal, whatever you want. You know, we'll we'll do it. And the following Monday, the after the fourth day of searching was concluded, that was on a Sunday. And then the following Monday, they had already set it up, and they had a guy come up from Phoenix, Cy Gilson, who was the Department Department of Public Safety State Police polygraph expert. And he was right there, and we all came, and we weren't late, like in the movie showed us, we were late. We weren't late. We were we were early, and unlike the film, also where they make it look as though the lie detector tests weren't conclusive, there was a problem with them. There was no problem with them. Allen Dalis was was labeled. His test was labeled inconclusive only because he didn't complete his full testing series because of the type of guy he was, and he walked out.
 
 [00:28:52] Art Bell:  
 Well, also they said what they did get was so full of spikes that you couldn't tell whether he was he he would would not register the truth or a lie. It was just all over the place, so they they couldn't figure out.
@@ -938,7 +938,7 @@ I remember the last time, in fact, we did an interview with you. You could barel
 Yeah, you know, the longer it goes, the easier it is, that you know. But this has taken many years. I mean, it's it still is is not easy to talk about.
 
 [01:06:41] Mike Rogers:  
-I sound quite a bit more relaxed and a little a little more able to talk about it as time goes by. I can see, I can see that growing.
+I sound quite a bit more relaxed and a little a little more able to talk about it as time goes by. I can see that growing.
 
 [01:06:48] Art Bell:  
 So can I. So can I. So anyway, they took you in and they put you under. Are you an easy or a hard subject?
@@ -1076,7 +1076,7 @@ Pine trees grow extremely slow. To give you an example of that, see, I went back
 Mm-hmm.
 
 [01:12:25] Mike Rogers:  
-And this tree was almost 40 feet tall, and when I cut it down, I could immediately see very something very unusual there, and so I took some slabs like that, and I took them home and I polished them and whatnot and made some samples out of it. But what we have there is a tree that in 1975, at the time At the time of the incident, was you know, and you you notice by counting the growth rings, you got a dark ring for winter and a white ring for the growing season. You know, summer growing season.
+And this tree was almost 40 feet tall, and when I cut it down, I could immediately see very something very unusual there, and so I took some slabs like that, and I took them home and I polished them and whatnot and made some samples out of it. But what we have there is a tree that in 1975, at the time of the incident, was you know, and you you notice by counting the growth rings, you got a dark ring for winter and a white ring for the growing season. You know, summer growing season.
 
 [01:12:53] Art Bell:  
 Sure.

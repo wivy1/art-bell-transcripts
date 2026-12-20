@@ -806,13 +806,13 @@ So, and now this year, after I'm 40 now, so this year, I talked to my next door 
 Yes.
 
 [01:04:58] Caller 1:  
-Oh, okay,
+Oh, okay, fine.
 
 [01:04:58] Art Bell:  
-Fine. It's 1995. It's
+It's 1995.
 
 [01:05:00] Caller 1:  
-Fine, huh? It's 1995, and of course I can see the other side. It's very easy, but it's very difficult sometimes. Just like a television set, you turn it on and off. You turn the loudness. Sometimes it's too loud. Sometimes it's too less.
+It's fine, huh? It's 1995, and of course I can see the other side. It's very easy, but it's very difficult sometimes. Just like a television set, you turn it on and off. You turn the loudness. Sometimes it's too loud. Sometimes it's too less.
 
 But my uncle died three days ago. That's why I came back. And in Germany, he came to visit me, and he said to me, “Goodbye,” and he talked about my aunt, and then he left. And I had another miracle story. My nephew was also beaten with a baseball bat here in Texas, and anyway, the priest came in and said he was not going to live. I mean, the doctor said he wasn't going to live, and the priest said goodbye and so forth.
 

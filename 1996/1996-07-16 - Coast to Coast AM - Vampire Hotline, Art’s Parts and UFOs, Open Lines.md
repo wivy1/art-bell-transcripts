@@ -679,7 +679,7 @@ Are you in what you would call a cult?
 I'm not in a cult. But I will say this: there are certain projections from my existence, that do affect on a cosmic level sometimes different events that unfold as a direct result of situations that have been imposed on me in a negative manner. Negative energy feeds on negative energy, and the darker and the deeper the negative energy is, the more power that comes out of that negative energy.
 
 [01:10:19] Art Bell:  
-What when a vampire takes from another is a vampire taking the soul of the soul of that, or what we know to be, or think of us as a soul.
+What when a vampire takes from another is a vampire taking the soul of that, or what we know to be, or think of us as a soul.
 
 [01:10:32] Caller 12:  
 As a vampire, I can define for you the actual definition of a soul. Every living thing on the planet is surrounded by an electromagnetic field.
@@ -1219,7 +1219,7 @@ I suppose that all depends on which part of it you take. If you actually take a 
 The and if you feed on their emotions, if you feed on their being, that is not evil.
 
 [01:35:40] Caller 16:  
-I suppose it could be considered evil, but you leave them you leave them whole,
+I suppose it could be considered evil, but you leave them whole,
 
 [01:35:46] Art Bell:  
 Also. All right. Back on June eighth, nineteen sixty six, did this woman tell you what she was doing?
@@ -2116,7 +2116,7 @@ you know, it's just you don't you don't get that sound that this person is savvy
 Well, yes, I know, but what's to suggest that ignorance or even a lack of the ability to spell or read does not survive the ages? I'm sure that it does.
 
 [02:18:04] Caller 29 (Rex):  
-Well, all right, I would just I would just think that they would learn learn to speak a little better.
+Well, all right, I would just think that they would learn learn to speak a little better.
 
 [02:18:10] Art Bell:  
 Well, not everybody is a public speaker. Oh, yeah,

@@ -130,7 +130,7 @@ Listening to you on KOMO.
 Yes, sir.
 
 [00:26:36] Caller 2:  
-I just wanted to say something on one of your one of your encore presentations that you had Richard Hoagland on there.
+I just wanted to say something on one of your encore presentations that you had Richard Hoagland on there.
 
 [00:26:44] Art Bell:  
 Yes, he'll be here tomorrow night. You know.
@@ -1276,13 +1276,13 @@ I sure hope you didn't turn over any United States secrets when you were on vaca
 I was in the Kremlin, you know.
 
 [01:47:44] Caller 19 (Charlie):  
-I know. Anyway, let me just let me just say on this Bill Clinton thing on welfare.
+I know. Anyway, let me just say on this Bill Clinton thing on welfare.
 
 [01:47:50] Art Bell:  
 By the way, you know when I was there, you know there's a photograph of me right in front of the Kremlin wall. And I. That's right. And the only the only graffiti that I saw on that entire wall said something like "Charlie was here."
 
 [01:48:05] Caller 19 (Charlie):  
-Yeah, right. Anyway, let me just let me just say on this Clinton thing on on the on the welfare thing, it goes to show you that Bill Clinton is a guy with a backbone who will stand up to his own party, as opposed to Bob Dole, who couldn't even stand up to his own party on abortion. It goes to show you that. Well, I'm
+Yeah, right. Anyway, let me just say on this Clinton thing on on the on the welfare thing, it goes to show you that Bill Clinton is a guy with a backbone who will stand up to his own party, as opposed to Bob Dole, who couldn't even stand up to his own party on abortion. It goes to show you that. Well, I'm
 
 [01:48:26] Art Bell:  
 Glad that you feel that way, but I'm going to ask you just like last time we talked about this subject. Do you agree with the president's decision to sign that welfare bill?

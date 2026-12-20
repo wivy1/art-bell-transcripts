@@ -518,16 +518,16 @@ Yes.
 I don't get it.
 
 [00:28:04] Art Bell:  
-Six. Are you saying
+Six.
 
 [00:28:05] Caller 6 (Michael):  
-Like six, six, six, and
+Are you saying like six, six, six himself?
 
 [00:28:06] Art Bell:  
-Six? I mean, look, Ronald, R O N A L D, six. Wilson, W I L S O N, six. Reagan, six. Check it out, sir. Think about it.
+Six. I mean, look, Ronald, R O N A L D, six. Wilson, W I L S O N, six. Reagan, six. Check it out, sir. Think about it.
 
 [00:28:18] Caller 6 (Michael):  
-That doesn't art. Please, don't toy with me. Take me serious.
+That doesn't- Art, please, don't toy with me. Take me serious.
 
 [00:28:24] Art Bell:  
 No, no, thank you. I will take you as seriously as you take me. You know, some people see triple sixes everywhere. End of the world, apocalypse, one world government, the end of all, and they find and where they find their sixes, it's cool. Where I might find my sixes, which I don't really, I just got told that so many times I happen to remember it. Then I'm toying with him. Hey, six six six is six six six. West of the Rockies, you're on the air. Hi.
@@ -2947,19 +2947,19 @@ Yes, sir. How warm does it get out there at this time of year?
 Well, what time? You got to specify a time of day.
 
 [02:16:49] Caller 45:  
-Oh, the afternoon, two. That might get up to seventy. Oh, that's not too bad. That's plus
+Oh, the afternoon, two.
+
+[02:16:54] Art Bell:  
+It might get up to seventy.
+
+[02:16:55] Caller 45:  
+Oh, that's not too bad.
 
 [02:16:57] Art Bell:  
-Seventy for you.
+That's plus seventy for you.
 
 [02:16:59] Caller 45:  
-Oh yeah,
-
-[02:17:00] Art Bell:  
-Plus
-
-[02:17:01] Caller 45:  
-Seventy Fahrenheit. Well, well, in Fahrenheit temperature, we've taken a big dip. We're down to about minus two now. And
+Oh yeah, plus seventy Fahrenheit. Well, in Fahrenheit temperature, we've taken a big dip. We're down to about minus two now. And
 
 [02:17:08] Art Bell:  
 You're minus two Fahrenheit?

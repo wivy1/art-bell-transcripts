@@ -82,7 +82,7 @@ Well, you know, the book is is really a chronicle of that, of that tragedy. In m
 All right. There was a videotape out that I know you're familiar with called the Clinton Chronicles. Now, I didn't buy a lot of it. I didn't buy the allegations of murder. I didn't necessarily buy those of drug dealing. I thought they were unsubstantiated. But the Clinton Chronicles did chronicle the cronyism in the Clinton administration when, as governor, certainly as governor, and then continuing into the White House. I thought it did that very well indeed. There was nothing but, wasn't there, cronyism constantly in Arkansas.
 
 [00:17:32] Roger Morris:  
-Well, I would agree with you. I think much of much of that tape was unsubstantiated. It, of course, was was sponsored by Clinton opponents on the right. It was a very partisan document in in that sense. But but much of it was quite true. It was an accurate depiction of the politics in Arkansas. There was a Clinton machine. By the end of his tenure there, twelve years in the governorship, he had appointed over two thousand officials to various boards and commissions. They they were administering in in different ways a budget of over two billion dollars, special fixes and favors for for all sorts of Clinton backers, lots of state business for bond brokerage houses and for law firms like Hillary Rodham Clinton's Rose firm. It was a it was a closed system of cronyism and of special interest favors that was among the worst in the country.
+Well, I would agree with you. I think much of much of that tape was unsubstantiated. It, of course, was was sponsored by Clinton opponents on the right. It was a very partisan document in in that sense. But but much of it was quite true. It was an accurate depiction of the politics in Arkansas. There was a Clinton machine. By the end of his tenure there, twelve years in the governorship, he had appointed over two thousand officials to various boards and commissions. They they were administering in in different ways a budget of over two billion dollars, special fixes and favors for for all sorts of Clinton backers, lots of state business for bond brokerage houses and for law firms like Hillary Rodham Clinton's Rose firm. It was a closed system of cronyism and of special interest favors that was among the worst in the country.
 
 [00:18:23] Art Bell:  
 All right, let me ask you this. It's kind of a fun tough question. I've been saying for the last year and a half that I thought all of this was going to land pretty much squarely on the first lady's doorstep, and that she could be in big trouble, even obstruction of justice somewhere down the line. And were that to occur, if that occurred, despite their best efforts. What would President Clinton do?
@@ -255,7 +255,7 @@ Something I've always wondered about, Roger, at the beginning of his administrat
 [00:44:40] Roger Morris:  
 Well, I think that was part of a general ineptness, a disarray in the administration, which was very much the pattern of Arkansas. I think if you had known really what happened in the twelve years in the governorship in Little Rock, as my book tells the story, you could have predicted much of the of the disarray and and really, the the failure of the administration in that first year, and they did squander their capital on a on an issue which might have been handled very differently. They they came up against some of the most powerful forces in Washington in the Armed Services Committee and the Pentagon and so forth. And what was supposed to have been a masterful politician here, the president Bill Clinton, turned out to be a manifest incompetent. 
 
-And of course, that wasn't the only issue. There were all the appointments, Zoe Baird, and all the others that that languished for so long. It was a it was a very very incompetent presidency.
+And of course, that wasn't the only issue. There were all the appointments, Zoe Baird, and all the others that that languished for so long. It was a very very incompetent presidency.
 
 [00:45:34] Art Bell:  
 And then the irony of the president's going to San Francisco facing a mayor who said you better not come, and then when he did, demonstrations against him by the homosexuals.
@@ -310,7 +310,7 @@ Well, that's true, but I've seen a lot of elections. I've been following electio
 [00:48:56] Roger Morris:  
 Well, I think I think you're right about being in big trouble. You know, we've been talking this evening about how resilient he is and and how bulletproof this administration has been. 
 
-On the other hand, there are a lot of people in Washington who feel that that just what you're saying that there could be a climactic event before the convention. I know people who believe that that Vice President Al Gore has been trying to work behind the scenes to get Clinton to resign to go quietly before there was any scandal that would jeopardize their re-election campaign. I think there are a lot of machinations going on now that we don't know about in Washington. I think this is going to be an extraordinary election year. But I still have to disagree with you. I still think he's going to he's going to make it.
+On the other hand, there are a lot of people in Washington who feel that that just what you're saying that there could be a climactic event before the convention. I know people who believe that that Vice President Al Gore has been trying to work behind the scenes to get Clinton to resign to go quietly before there was any scandal that would jeopardize their re-election campaign. I think there are a lot of machinations going on now that we don't know about in Washington. I think this is going to be an extraordinary election year. But I still have to disagree with you. I still think he's going to make it.
 
 [00:49:42] Art Bell:  
 Roger, he has not officially yet said he's the candidate, has he?
@@ -412,7 +412,7 @@ He's been very lucky, and and really, in the absence of any concerted internatio
 I'm told that he doesn't even like foreign policy.
 
 [01:00:13] Roger Morris:  
-Doesn't like it, you know. Old joke: foreign policy in Arkansas is what happens in Tennessee. And this is not this is not a president, despite his training, despite his his Rhodes scholarship and all the rest, who knows very much about the world. He hasn't had time to learn very much. Again, because of what we're talking about here, he's been fending off the scandals of his own history, and that that doesn't allow you to be a statesman.
+Doesn't like it, you know. Old joke: foreign policy in Arkansas is what happens in Tennessee. And this is not a president, despite his training, despite his his Rhodes scholarship and all the rest, who knows very much about the world. He hasn't had time to learn very much. Again, because of what we're talking about here, he's been fending off the scandals of his own history, and that that doesn't allow you to be a statesman.
 
 [01:00:37] Art Bell:  
 Mm-hmm. First-time caller line. You're on the air with Roger Morris. Hi.
@@ -541,7 +541,7 @@ You say he has no foreign policy. It seems to me the Russians just went through 
 Well, I'm not sure. I'm not sure you... All right, I'm not sure you want to include Somalia. You're doing pretty well here, but there were problems certainly in Somalia that are traceable to this administration. But with respect to the other foreign policy matters you're talking about, yes, basically they have not been abysmal failures. Roger, have they? But is that luck? Is that because what he has done or what he has not done?
 
 [01:09:06] Roger Morris:  
-Well, I think those have been very conventional foreign policy issues that you're discussing. I don't think he's done anything out of the ordinary there, but but continue the policies of previous administrations, and and none of those none of those problems have gone away. The North Koreans have still got a proliferation problem with nuclear weapons. Chinese are still abusing human rights, and and the Taiwan issue has not been settled. Bosnia, as you well know, is still in turmoil, and Somalia still is. There's still starving people all over Africa. The larger economic problems in the in the world have not been solved at all. The the dollar is still in a very weak condition. I think that the the condition of the American economy is is precarious, despite all the upward trends here. I don't know any serious economist who who thinks that in the long run we're in good shape. 
+Well, I think those have been very conventional foreign policy issues that you're discussing. I don't think he's done anything out of the ordinary there, but but continue the policies of previous administrations, and and none of those problems have gone away. The North Koreans have still got a proliferation problem with nuclear weapons. Chinese are still abusing human rights, and and the Taiwan issue has not been settled. Bosnia, as you well know, is still in turmoil, and Somalia still is. There's still starving people all over Africa. The larger economic problems in the in the world have not been solved at all. The the dollar is still in a very weak condition. I think that the the condition of the American economy is is precarious, despite all the upward trends here. I don't know any serious economist who who thinks that in the long run we're in good shape. 
 
 So I, you know, we we can debate Bill Clinton's policies as president. My my point really was was very simple, which is that he hasn't had much time for better or for worse to devote to either domestic or foreign policy, because so much of the energy of this administration has been consumed by by Whitewater and by Paula Jones and by scandals of the Arkansas past. He would have had a lot more time and a lot more energy to devote if he hadn't had such a corrupt record in Arkansas.
 
@@ -581,7 +581,7 @@ But we don't have. But we don't have this history that we have in just four year
 Yes, but we have, sir, we have some history. In other words, Bob Dole as majority leader and before that minority leader, his job literally was compromised.
 
 [01:14:25] Caller 9:  
-Sure, but that's not, but that's not criminal. And we have things that are that are being looked at as as has signs of crime attached to them with the with the Clinton administration.
+Sure, but that's not criminal. And we have things that are that are being looked at as as has signs of crime attached to them with the with the Clinton administration.
 
 [01:14:37] Roger Morris:  
 Right.
@@ -677,7 +677,7 @@ Yeah, there's there's a new war on drugs, which is I think our our thirtieth or 
 All right, Roger, your book is bestseller, so I assume people can go into their favorite bookstore and ask for Roger Morris's Partners in Power. Do you have any numbers or anything you want to give out?
 
 [01:22:00] Roger Morris:  
-No, it's a Henry Holt and Company. It should be available in every bookstore. It's available on the internet. You can order it from the publisher. If you can't find it at your local bookstore, the Partners in Power, The Clintons and Their America. It's a it's a thoroughly documented book. We've been saying a lot of a lot of things tonight about sensational charges and sensational news. It's a it's a thoroughly documented dual biography of the two of them with thirty pages, single space pages, of footnotes. This is this is a serious history of the making of a president, and I think ought to be read by every thinking American.
+No, it's a Henry Holt and Company. It should be available in every bookstore. It's available on the internet. You can order it from the publisher. If you can't find it at your local bookstore, the Partners in Power, The Clintons and Their America. It's a it's a thoroughly documented book. We've been saying a lot of things tonight about sensational charges and sensational news. It's a it's a thoroughly documented dual biography of the two of them with thirty pages, single space pages, of footnotes. This is this is a serious history of the making of a president, and I think ought to be read by every thinking American.
 
 [01:22:36] Art Bell:  
 All right. Having said all that, I want to thank you for being here tonight, and remind everybody you said you were a fun-loving, life-loving guy with no suicidal tendencies.

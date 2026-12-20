@@ -2945,7 +2945,7 @@ Yeah, that was one of those. You get done with it, and you keep thinking about i
 Yeah, I've been wanting my husband to listen to the show, but. He's kind of afraid to. To listen to that kind of stuff,
 
 [02:31:52] Art Bell:  
-So. A lot of people are.
+Not a lot of people are.
 
 [02:31:54] Caller 20 (Julie):  
 Yeah. That's all I wanted to tell you.

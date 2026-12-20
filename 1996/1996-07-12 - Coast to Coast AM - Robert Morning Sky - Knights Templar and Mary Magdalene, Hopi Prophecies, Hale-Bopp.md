@@ -290,7 +290,7 @@ You know, like you need your neck any further out than it is.
 You know, somebody who came over this afternoon asked, "Are you really going to do this?" And I said, "You know, if there's any forum where I'm going to get a fair chance, it's with Art Bell." And so if perhaps what I can do is portray myself as so far out that it's not worth listening to me, save for the handful of you know truly dedicated researchers and people who want to know. Maybe that's what I need to do: is is to you know really sound like I'm so far out that they'll leave me alone. And perhaps I'm grasping at straws here, but the one thing that I I want to do in in the the remaining time that I have with my research is is to simply present the material and let people take a look at it and let them decide for themselves. I I have no problems with anyone who examines it and rejects it or sets it aside. I obviously have a problem when people won't even look at it or label it before they even examine it. All, all I hope to do is to present some material and then let the world run with it from there. I, I frankly, am extremely proud of the response we've had from the public. As I said in the letter that you read, I think the general public is a lot smarter than our world leaders and supposed messiahs would have us believe. I mean, we are much smarter than that.
 
 [00:41:43] Art Bell:  
-All right. Stay good and close to the phone, Robert. We're going to we're going to take a few calls here, and they are unscreened calls. Let's see what we get. First time caller line. You're on the air with Robert Morning Sky. Hello.
+All right. Stay good and close to the phone, Robert. We're going to take a few calls here, and they are unscreened calls. Let's see what we get. First time caller line. You're on the air with Robert Morning Sky. Hello.
 
 [00:42:00] Caller 1:  
 Hello.
@@ -715,7 +715,7 @@ Yes, hold on here while we get out the sharper instruments here.
 I I am not persuaded that Jesus, the persona in the Bible or excuse me in the New Testament, existed. I do believe that there was an individual who the Athenians referred to as the teacher of righteousness. I do believe there was a figure at that time, but one of the the difficulties with contemporary scholars in their research is that they will often take a name as Mary or a name like Joshua or even Moses and consider it to be in fact a name when in fact it's a title. It it is appropriate to a priestess or a priest or a teacher. And so I'm going to suggest that Joshua or the figure that we call Jesus that is in fact a title and not a name. It refers to a teacher.
 
 [01:11:05] Art Bell:  
-Robert, we're about bottom of the hour, but I I want to try this one out. I had you on the rack right now, and I had a nice sharp instrument. I was beginning to slice open your belly and expose your innards so that you might see them yourself, and telling you, either you embrace Jesus now and renounce everything you have said that you believe you have discovered and apparently believe, or we're going to start pulling out the pieces here until you either decide or expire. One of the two. Would you be would you be busily renouncing, or would you be busily holding on till the till the very end?
+Robert, we're about bottom of the hour, but I I want to try this one out. I had you on the rack right now, and I had a nice sharp instrument. I was beginning to slice open your belly and expose your innards so that you might see them yourself, and telling you, either you embrace Jesus now and renounce everything you have said that you believe you have discovered and apparently believe, or we're going to start pulling out the pieces here until you either decide or expire. One of the two. Would you be busily renouncing, or would you be busily holding on till the till the very end?
 
 [01:11:51] Robert Morning Sky:  
 I I suggest that my response would be that Jesus, the teacher, was righteous. Christianity sucks.
@@ -844,7 +844,7 @@ Okay, that's a Sony. Aster, it's an expensive Sony that I
 Have. my comment stands, sir. Okay. Sorry, everybody can hear it, not just me.
 
 [01:19:02] Caller 10:  
-By the way, by the way, another point is, Muslims believe that there will be an Antichrist in the near in the near future. Okay, this was predicted 1,416 years ago, and I'm a Muslim. We believe that a physical description that nobody nobody else has is that he will be one-eyed in his right eye. Okay, and that he will lead the Jews as the Messiah, and we also believe, believe it or not, that Jesus, the true Jesus, son of Mary, will come down and kill him. And we, as well as Mr. Morning Sky, believe that he was not crucified on the cross. But we and we do revere him as a as a prophet, him and his mother, and we believe in his virgin birth. Okay. A lot of people don't know this stuff.
+By the way, by the way, another point is, Muslims believe that there will be an Antichrist in the near future. Okay, this was predicted 1,416 years ago, and I'm a Muslim. We believe that a physical description that nobody nobody else has is that he will be one-eyed in his right eye. Okay, and that he will lead the Jews as the Messiah, and we also believe, believe it or not, that Jesus, the true Jesus, son of Mary, will come down and kill him. And we, as well as Mr. Morning Sky, believe that he was not crucified on the cross. But we and we do revere him as a as a prophet, him and his mother, and we believe in his virgin birth. Okay. A lot of people don't know this stuff.
 
 [01:19:46] Art Bell:  
 All right. Let's let him respond.
@@ -895,7 +895,7 @@ Right, and that would probably, I'm sure, that would elicit a more emotional res
 Just a higher octave.
 
 [01:21:54] Caller 11 (Joe):  
-It would be, it would be easier for us to be tolerant if you didn't have to say things like Christianity sucks.
+It would be easier for us to be tolerant if you didn't have to say things like Christianity sucks.
 
 [01:22:03] Art Bell:  
 Well, that would be at a very extreme moment of stress.
@@ -1200,7 +1200,7 @@ Houston, yes.
 Yeah, just I was wondering. I was wondering what the comments mean about
 
 [01:50:45] Art Bell:  
-Him ending his career. Well, if you've been if you've been listening for the past several hours, the ending of what was his career should be should be obvious. We shouldn't need to explain that to you. First-time caller line, you're on the air with Robert Morning Sky. Hello. Hello. Hi. Hi.
+Him ending his career. Well, if you've been listening for the past several hours, the ending of what was his career should be should be obvious. We shouldn't need to explain that to you. First-time caller line, you're on the air with Robert Morning Sky. Hello. Hello. Hi. Hi.
 
 [01:51:08] Caller 20 (Kurt):  
 Yes,
@@ -1577,7 +1577,7 @@ I'd like to say something to Robert, please.
 You are
 
 [02:16:07] Caller 29 (Bob):  
-Okay, Robert. I'm aware that you say you're a Native American. Well, I am also. I'm east of the east of the Mississippi, but anyway, all Native Americans don't believe such things as that. See, the white man's book from heaven is the way we accepted the Bible. I'm talking about back in years ago, many years ago. Now there's a lot of us that have that belief that we have the Bible, 66 books, you know, and it's from God. Now a man that does not believe in God, he could not believe that the Bible is from God.
+Okay, Robert. I'm aware that you say you're a Native American. Well, I am also. I'm east of the Mississippi, but anyway, all Native Americans don't believe such things as that. See, the white man's book from heaven is the way we accepted the Bible. I'm talking about back in years ago, many years ago. Now there's a lot of us that have that belief that we have the Bible, 66 books, you know, and it's from God. Now a man that does not believe in God, he could not believe that the Bible is from God.
 
 [02:16:51] Art Bell:  
 I think that's what you've been hearing,

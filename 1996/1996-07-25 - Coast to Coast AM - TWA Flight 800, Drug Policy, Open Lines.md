@@ -418,7 +418,7 @@ The whole thing is, is that Bill Clinton is doing the best that he can do with t
 Minute! Wait a minute! Mr. Clinton could save his soul by vetoing this cold, awful, child-destroying bill.
 
 [00:38:15] Caller 5 (Charlie Liberal):  
-Yeah, but then you would then you would get that monster Bob Dole in there who would sign something even worse than that, and then and then you're talking about mass poverty, and we don't need that. We don't need that in this country. So it's about. It's about progression. That's what it's about. But it's a sad situation that this country has come down to that that the conservatives have taken over, who obviously don't care about the elderly. They don't care about kids. Fortunately, have Bill Clinton in there who does care about the elderly.
+Yeah, but then you would get that monster Bob Dole in there who would sign something even worse than that, and then and then you're talking about mass poverty, and we don't need that. We don't need that in this country. So it's about. It's about progression. That's what it's about. But it's a sad situation that this country has come down to that that the conservatives have taken over, who obviously don't care about the elderly. They don't care about kids. Fortunately, have Bill Clinton in there who does care about the elderly.
 
 [00:38:42] Art Bell:  
 Well, then why is he going to sign this bill? I mean, there are going to be children dropping dead on our sidewalks, Charlie. It's
@@ -583,7 +583,7 @@ I really wouldn't have any idea. I mean, if someone doesn't, you know, stops cal
 Oh no.
 
 [00:48:13] Art Bell:  
-He's he thought we had a story one night about somebody who hung a cat from a tree and let it and let a dog rip its guts out, you know, for entertainment. Ooh. And Leonard called up and said, Who cares? A cat is a cat. A cat is a cat has nothing to do with a human being, so there's nothing wrong with that. And a lot of people who had been followers of Leonard, you know, because of his religious proclivities, I think stopped at that point. And I think that I think that Leonard got very discouraged, or maybe he realized he said the wrong thing, maybe he was sorry for what he said, maybe he was disgusted with the reaction. I'm not exactly sure, but that was the last call we got from Leonard, and there hasn't been one since. So that's just a guess.
+He's he thought we had a story one night about somebody who hung a cat from a tree and let it and let a dog rip its guts out, you know, for entertainment. Ooh. And Leonard called up and said, Who cares? A cat is a cat. A cat is a cat has nothing to do with a human being, so there's nothing wrong with that. And a lot of people who had been followers of Leonard, you know, because of his religious proclivities, I think stopped at that point. And I think that Leonard got very discouraged, or maybe he realized he said the wrong thing, maybe he was sorry for what he said, maybe he was disgusted with the reaction. I'm not exactly sure, but that was the last call we got from Leonard, and there hasn't been one since. So that's just a guess.
 
 [00:49:06] Caller 8 (Marty):  
 Sure. Well, whoever would do something like that, that's one of the first signs of some other pretty bad things following.
@@ -1728,7 +1728,7 @@ And then I'm going to get off there. You know, you're talking about president. Y
 I'd say, break them. Why don't you be kind? Yeah, bend their values.
 
 [01:45:33] Caller 24:  
-Let me sugarcoat it, but you know, you've got to have values before you can bend them, and I think that I think that at least Dole has values to bend. And I won't say any more on that. No,
+Let me sugarcoat it, but you know, you've got to have values before you can bend them, and I think that at least Dole has values to bend. And I won't say any more on that. No,
 
 [01:45:43] Art Bell:  
 That's well said.

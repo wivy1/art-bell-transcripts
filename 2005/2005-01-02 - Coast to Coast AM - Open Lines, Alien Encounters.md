@@ -710,7 +710,7 @@ That's all it would take.
 That book.
 
 [00:50:44] Art Bell:  
-All right, buddy. Listen, thank you very much for the call, but I'm going to ring that one up as possibly suggestive influence, even if all you read was the introduction. Believe me, that would be enough to put it on your mind. So I don't know about that one. I believe that he believes what certainly what he experienced. I'm just saying that there's a distinct possibility that it was on his mind. Wildcard line, you're on the air. Good evening, morning, or whatever.
+All right, buddy. Listen, thank you very much for the call, but I'm going to bring that one up as possibly suggestive influence, even if all you read was the introduction. Believe me, that would be enough to put it on your mind. So I don't know about that one. I believe that he believes what certainly what he experienced. I'm just saying that there's a distinct possibility that it was on his mind. Wildcard line, you're on the air. Good evening, morning, or whatever.
 
 [00:51:13] Caller 6 (Mike):  
 Good morning to you, Art. Mike calling from Galloway Township, New Jersey. Listening to you on 77 WABC out in New York.

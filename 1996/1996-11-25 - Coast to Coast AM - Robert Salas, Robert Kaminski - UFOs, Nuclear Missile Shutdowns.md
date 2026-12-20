@@ -736,7 +736,7 @@ And with that, we were we were just put on hold and put on stop. Now I cover thi
 *Lying Wonders*.
 
 [00:44:59] Robert Kaminski:  
-*Lying Wonders*. Yeah, it has a it has a Christian flavor to it. But I went to a lot of things, and I mention this report because I actually was involved in it.
+*Lying Wonders*. Yeah, it has a Christian flavor to it. But I went to a lot of things, and I mention this report because I actually was involved in it.
 
 [00:45:11] Art Bell:  
 Well, you know, it sounds, Bob, as though you ought to talk to Robert Salas.

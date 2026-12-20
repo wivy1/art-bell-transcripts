@@ -559,10 +559,16 @@ I didn't say that.
 Well, I don't really have that real strong feeling, but I got a feeling something's going to happen, and it doesn't seem like it has like anything to do with 9/11 terrorist. But I think it's something from outside. How do I explain it? Like a comet or meteor or something coming towards us, or something. As I keep having this reoccurring dream of, it's been coming on for the last three or four years, and it keeps refining itself. You know, getting more.
 
 [00:37:36] Art Bell:  
-Well, you are aware, of course, of the close call that we had. Earth had a very close call last Monday with something that would have ruined our day. You knew about that.
+Well, you are aware, of course, of the close call that we had. Earth had a very close call last Monday with something that would have ruined our day. You knew about that?
 
 [00:37:45] Caller 11 (Don):  
-No, I didn't. We didn't. No.
+No, I didn't.
+
+[00:37:46] Art Bell:  
+Well, you didn't?
+
+[00:37:47] Caller 11 (Don):  
+No.
 
 [00:37:48] Art Bell:  
 Oh yeah, big old. Oh well, big old rock whizzed by Earth, sir, and it did so at about I don't know, less than the distance to the moon, or something like that, or maybe twice the distance. I forget. Very close, though.

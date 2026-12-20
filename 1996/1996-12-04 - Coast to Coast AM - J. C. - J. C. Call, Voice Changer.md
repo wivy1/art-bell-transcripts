@@ -11,7 +11,7 @@ Turn down my radio, cause I have a few comments about your show tonight. You hav
 But it's what she wants. It's what- it's what she wants.
 
 [00:00:19] Caller 1 (J. C.):  
-And I know this because of the perverted acts that is done not only to women but to men. And God has revealed to me in the New Revelation that now in the end times, the demons will descend upon our women and men, and and in the night and and do horrible things to them. And you are promoting this. How can you How can you sit there and allow this to go on the airwaves of our nation? This is this is this is why I am totally against you. And you have gone too far tonight, and your programs have like have just gone over the edge. You are too far.
+And I know this because of the perverted acts that is done not only to women but to men. And God has revealed to me in the New Revelation that now in the end times, the demons will descend upon our women and men, and and in the night and and do horrible things to them. And you are promoting this. How can you sit there and allow this to go on the airwaves of our nation? This is this is this is why I am totally against you. And you have gone too far tonight, and your programs have like have just gone over the edge. You are too far.
 
 [00:00:49] Art Bell:  
 I knew this would get to you. I knew it would get to you.

@@ -644,7 +644,7 @@ Do.
 No, I don't.
 
 [01:05:09] Art Bell:  
-You you don't say anything like you said on that other talk show about me to my face. So do you get my- do you get my request?
+You you don't say anything like you said on that other talk show about me to my face. So do you get my request?
 
 [01:05:17] Caller 10 (Radio Free America):  
 Like frankly, you you've taken a number of shots throughout the years at me, Art. You know when we've gotten off our conversation.
@@ -715,7 +715,7 @@ So I'll
 Keep true to my word.
 
 [01:07:31] Art Bell:  
-All right, deal. Let's see you. You see, I don't just I don't just do a talk show. I'm a talk show listener. I listen to talk shows, lots of talk shows, and there are some fairly frequent callers like this caller. And and I don't frankly mind being slammed. And and and to fill you in, he called me a big sellout. Is what he did. Went on another station, said, "A sellout like Ding Dong, or I forget how he referred to me, Tinker Bell, I think, something like that." Then I'm a sellout because I come on here and tell you what I really believe, as opposed to being some sort of cheerleader. And you know, it's free country, and I'm a public person, and he's welcome to take a shot at me. It's just that I just didn't have him do it face to face. So that was what that was all about. I listen to talk radio too. West of the Rockies, you're on the air.
+All right, deal. Let's see you. You see, I don't just do a talk show. I'm a talk show listener. I listen to talk shows, lots of talk shows, and there are some fairly frequent callers like this caller. And and I don't frankly mind being slammed. And and and to fill you in, he called me a big sellout. Is what he did. Went on another station, said, "A sellout like Ding Dong, or I forget how he referred to me, Tinker Bell, I think, something like that." Then I'm a sellout because I come on here and tell you what I really believe, as opposed to being some sort of cheerleader. And you know, it's free country, and I'm a public person, and he's welcome to take a shot at me. It's just that I just didn't have him do it face to face. So that was what that was all about. I listen to talk radio too. West of the Rockies, you're on the air.
 
 [01:08:40] Caller 11 (Pablo):  
 Hey, Art.
@@ -931,7 +931,7 @@ You know, you make an awfully good point. So no matter what the cause would be, 
 That's
 
 [01:16:43] Art Bell:  
-Right. Well, I think that's well thought out, sir, and I appreciate it because in the city, it would be it would be awful, wouldn't it? Now I don't expect that to occur, and as I said, I'm not asking this question because I have some knowledge that one of these days she's not going to come around the horn anymore. I don't. I just kind of wonder what you would conclude in your own mind, as you sat there, or sat in your car on the way to work, or whatever it was you did. What would be your initial conclusion? East of the Rockies, you're on the air. Hello.
+Right. Well, I think that's well thought out, sir, and I appreciate it because in the city, it would be awful, wouldn't it? Now I don't expect that to occur, and as I said, I'm not asking this question because I have some knowledge that one of these days she's not going to come around the horn anymore. I don't. I just kind of wonder what you would conclude in your own mind, as you sat there, or sat in your car on the way to work, or whatever it was you did. What would be your initial conclusion? East of the Rockies, you're on the air. Hello.
 
 [01:17:18] Caller 14:  
 Oh hi.
@@ -2521,7 +2521,7 @@ Gore won. It's impossible. But but Gore one, and and I'll tell you something of 
 I I have a prophecy that from a psychic friend who had some other psychic friend tell her that that the Clinton would be elected, but then he would be impeached, and I hate to hear that. So I hope we'll all try to do some prayers and not to have our country face that.
 
 [02:41:22] Art Bell:  
-Well, I I agree with you. Thank you. I think that I think that Mr. Clinton is going to be reelected, and I hope to hell he's not impeached. I mean, I've already faced this re-election business. I know that's going to occur. America going through an impeachment. You see, I I went through the Richard Nixon years. Believe me, as many of you did. It is so horrible for a country that even with Mr. Clinton, it is the last thing you should ever want or ever hope for or wish for. An impeachment or even a threatened impeachment producing resignation is so terrible that it takes a nation thirty years Or a generation to recover from it. No, you don't want that. Wildcard line, you're on the air. Hi.
+Well, I I agree with you. Thank you. I think that Mr. Clinton is going to be reelected, and I hope to hell he's not impeached. I mean, I've already faced this re-election business. I know that's going to occur. America going through an impeachment. You see, I I went through the Richard Nixon years. Believe me, as many of you did. It is so horrible for a country that even with Mr. Clinton, it is the last thing you should ever want or ever hope for or wish for. An impeachment or even a threatened impeachment producing resignation is so terrible that it takes a nation thirty years Or a generation to recover from it. No, you don't want that. Wildcard line, you're on the air. Hi.
 
 [02:42:14] Caller 28:  
 Yeah, I've been listening to you for a while, and I'm surprised how rude you are to your callers and and your speech and how you talk to them. Just Goes to show what kind of a smoker face you really are.

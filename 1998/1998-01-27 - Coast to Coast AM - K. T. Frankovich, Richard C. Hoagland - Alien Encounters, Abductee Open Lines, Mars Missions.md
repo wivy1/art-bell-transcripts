@@ -650,7 +650,7 @@ Of course. Okay. What fascinated me immediately was in your apes and your primat
 Yes.
 
 [00:31:19] K. T. Frankovich:  
-This thumb, however, wasn't exactly the correct position as the human hand, even though there were a total of six digits on this hand. Thumb was placed exactly where ours is.
+This thumb, however, was in exactly the correct position as the human hand, even though there were a total of six digits on this hand. Thumb was placed exactly where ours is.
 
 [00:31:33] Art Bell:  
 An obvious question is: Did you see the alien autopsy?

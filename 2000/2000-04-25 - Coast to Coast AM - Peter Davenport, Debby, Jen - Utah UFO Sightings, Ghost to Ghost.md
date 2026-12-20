@@ -2537,7 +2537,7 @@ Right.
 And it's. I mean, it's serene down there. Probably the prettiest place I've ever been. But we went down there, and you know, at night it's a pretty creepy place to be. And all of a sudden, you know, I was talking to my friend. There's a giant fountain there, and we were sitting by the fountain. My friend says, you know, look over there. Do you see that? And I said, what? And she says, it looks like a horse. And of course, there's no horses in the park. So I turned to look, and about that time, whatever it was seemed to change into a lot of people that seemed to be at the park at that time.
 
 [02:29:59] Art Bell:  
-A lot of people.
+A lot of people?
 
 [02:30:00] Caller 20 (India):  
 Yeah, a lot of people, like twenty-five people, walking straight towards us, and that about.
@@ -3008,7 +3008,7 @@ Well, she thought. Well, she passed it off as it was just a nightmare or a dream
 Naturally.
 
 [03:04:19] Caller 25 (James):  
-And of course, to this day, I swear that it happened, that it was real, and for days I could not sleep. Matter of fact, I wouldn't. I didn't sleep in that room for a while.
+And of course, to this day, I swear that it happened, that it was real, and for days I could not sleep. Matter of fact, I didn't sleep in that room for a while.
 
 [03:04:31] Art Bell:  
 I understand.

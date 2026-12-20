@@ -1742,7 +1742,7 @@ The mere presence poses a threat. Otherwise, they wouldn't have scrambled jets. 
 What do you think we'll hear when we wake up tomorrow about what happened tonight?
 
 [01:46:03] Peter Gersten:  
-I don't know what the universe has planned for us. Possibly, you know, something pretty interesting. You have to remember the Phoenix Lights. Even though that occurred on March 13th of '97, it really didn't get full publicity until what three, four, five months later, when USA Today did a story, a front-page story on it. Then all of a sudden, you would think it happened yesterday.
+I don't know. I don't know what the universe has planned for us. Possibly, you know, something pretty interesting. You have to remember the Phoenix Lights. Even though that occurred on March 13th of '97, it really didn't get full publicity until what three, four, five months later, when USA Today did a story, a front-page story on it. Then all of a sudden, you would think it happened yesterday.
 
 [01:46:23] Art Bell:  
 That's right.

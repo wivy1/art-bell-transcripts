@@ -620,7 +620,7 @@ Houston,
 Yes, sir. Yes, you are the scariest, coolest, scariest person I ever heard. You open up the show saying you could care less that your phone was tapped, and then you said, " No,
 
 [00:45:59] Art Bell:  
-No, I from a personal from a personal point of view, I I don't give a rat's patootie, right? I really don't. But however, there is this thing about our Constitution and Bill of Rights, and you know the Fourth Amendment kind of that Fourth Amendment thing, First Amendment, and rest of them. So from that point of view, it's important, I think. Personally, I don't care.
+No, I from a personal point of view, I I don't give a rat's patootie, right? I really don't. But however, there is this thing about our Constitution and Bill of Rights, and you know the Fourth Amendment kind of that Fourth Amendment thing, First Amendment, and rest of them. So from that point of view, it's important, I think. Personally, I don't care.
 
 [00:46:21] Caller 9:  
 Right about the the aliens, the the aliens visiting our planet are basically the the way I'm not going to say you, but how Christians are offended about aliens.
@@ -1204,13 +1204,13 @@ It's a terrible idea. Why? Gold, because gold, for example, needs to be stored. 
 Yes, but yes, but the stock market has been going up, and when that is the case, and everything is relatively hunky-dory. That's right. Gold either hangs around just below four hundred dollars, or even drops. But let a hint of trouble come along, and believe me, sir, you look down a road a few years, and it's a common.
 
 [01:08:29] Caller 17:  
-I disagree with you completely. Even if it is, even if it is, gold is an inappropriate investment for for the individual investor. It's just there's just so many things out there that are better.
+I disagree with you completely. Even if it is, gold is an inappropriate investment for for the individual investor. It's just there's just so many things out there that are better.
 
 [01:08:42] Art Bell:  
 It is inappropriate to put all of your money in, but so is any investment.
 
 [01:08:47] Caller 17:  
-Well, that's true. If you want to have if you want to have a few gold coins to to carry around in your pocket to make you feel good, that's fine. But to to even put more than about five percent of any individual's portfolio in precious metals is just simply not a good idea.
+Well, that's true. If you want to have a few gold coins to to carry around in your pocket to make you feel good, that's fine. But to to even put more than about five percent of any individual's portfolio in precious metals is just simply not a good idea.
 
 [01:09:03] Art Bell:  
 I don't. I don't disagree with you. Five, ten percent, somewhere in there. That's about it. Just sort of a hedge. It doesn't hurt.
@@ -1830,7 +1830,7 @@ Okay.
 All right. Good.
 
 [01:28:07] Art Bell:  
-Open line talk radio all night long. Anything you want to talk about. We do have one special line set aside for paranoid people. It is area code 702-727-1222, and every terrible thing that you can imagine that might happen when you call that line might. So if you can if you can muster up the whatever to call it, we'll be talking to you. If you're a paranoid, I don't have to tell you what's going on in telecommunications, do I? It's going nuts, and SMR is right in the middle of the revolution. And you can grab a piece of it. You see, Microtech was smart enough to get the licenses to SMR, 220 megahertz. Actually, I've moaned the fact. If you want to know the truth, that they took it from the hams, but it's a done deal long since. Nothing we can do about that. And now to the secrets of anti gravity, up to Canada. You're back on the air again, sir.
+Open line talk radio all night long. Anything you want to talk about. We do have one special line set aside for paranoid people. It is area code 702-727-1222, and every terrible thing that you can imagine that might happen when you call that line might. So if you can muster up the whatever to call it, we'll be talking to you. If you're a paranoid, I don't have to tell you what's going on in telecommunications, do I? It's going nuts, and SMR is right in the middle of the revolution. And you can grab a piece of it. You see, Microtech was smart enough to get the licenses to SMR, 220 megahertz. Actually, I've moaned the fact. If you want to know the truth, that they took it from the hams, but it's a done deal long since. Nothing we can do about that. And now to the secrets of anti gravity, up to Canada. You're back on the air again, sir.
 
 [01:30:09] Caller 25:  
 Yes. Good morning, Harry.

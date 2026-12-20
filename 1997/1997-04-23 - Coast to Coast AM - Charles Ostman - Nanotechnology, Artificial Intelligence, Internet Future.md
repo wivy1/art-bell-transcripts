@@ -107,13 +107,7 @@ In a sense, that is one of the possible options, and that's why this is a test. 
 You you see it, you hear it, you feel it.
 
 [00:15:05] Charles Ostman:  
-Right,
-
-[00:15:06] Art Bell:  
-You sense
-
-[00:15:06] Charles Ostman:  
-It, you experience it.
+Right. You sense it, you experience it.
 
 [00:15:07] Art Bell:  
 However, what I sense that you're talking about is a step beyond that. In other words, that that's only delivering in a very indirect way to your senses. What we're talking about, what you seem to be talking about, is something a direct connection to the neural.
@@ -631,16 +625,10 @@ In a sense, yes. In other words, you buy the material, prefabricated. It comes i
 We are so far out for me. I'm losing this. What is it you're saying? This is
 
 [01:04:26] Charles Ostman:  
-What I'm saying is that using nanotechnology, one can invent a material to respond to an engineering requirement. And I'll give you an example. There is a new class of material called fullerenes. Fullerenes are cages of carbon. They look like little balls, little soccer balls. Although they come in tubes now and other configurations and so on. It was invented by Dr. Smalley at Rice University. But now there's a whole bunch of companies actually producing these as a commercial product. Why would you want to do this? Because once you have these little cages of carbon, you can then put elements and/or molecules and other materials inside the cages of carbon, and then you can bind these cages together and invent a new matrix, a material that would never form under natural conditions, or with traditional solutions. Which would
+What I'm saying is that using nanotechnology, one can invent a material to respond to an engineering requirement. And I'll give you an example. There is a new class of material called fullerenes. Fullerenes are cages of carbon. They look like little balls, little soccer balls. Although they come in tubes now and other configurations and so on. It was invented by Dr. Smalley at Rice University. But now there's a whole bunch of companies actually producing these as a commercial product. Why would you want to do this? Because once you have these little cages of carbon, you can then put elements and/or molecules and other materials inside the cages of carbon, and then you can bind these cages together and invent a new matrix, a material that would never form under natural conditions, or with traditional solutions.
 
 [01:05:21] Art Bell:  
-Which
-
-[01:05:22] Charles Ostman:  
-Would
-
-[01:05:22] Art Bell:  
-Do, for example, what?
+Which would do, for example, what?
 
 [01:05:24] Charles Ostman:  
 Well, I want to fabricate a superconductor that can operate at the temperature range of my choosing.

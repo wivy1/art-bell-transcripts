@@ -139,7 +139,7 @@ How did you avoid that? With your uncle being who he was.
 I never was welcome in the in the party because I was the kind of dissident. I was rebellious person, and I was in big conflict with KGB and with with my uncle.
 
 [00:19:31] Art Bell:  
-But still, the name is the same, and they must have they must have tried to treat you with some deference. But you say not. They treated you instead with interrogations and beatings, and your your uncle never had a word to say about that.
+But still, the name is the same, and they must have tried to treat you with some deference. But you say not. They treated you instead with interrogations and beatings, and your your uncle never had a word to say about that.
 
 [00:19:55] Luba Brezhneva:  
 He promised to help me, and at least because first of all he didn't know anything about beating.
@@ -253,7 +253,7 @@ Yes, its country is dying, and probably because of this, we can explain why some
 Yes,
 
 [00:30:47] Luba Brezhneva:  
-The people have the choice between hate and between fear. The people really hate the so-called democrats, and they are and they are afraid of communists. They are in despair just right now. And you know the threat of return of a return of communist rule is still present, and it's possibly, it's absolutely possible that the communists will rise to power. Ironically, this threat was called by the so-called democrats through their failed policies. And I I hope that even Americans understand that perestroika and democracy are failed in Russia. And what is the worst that if the communists will rise to power, it seems to me that the Russian, the Russia, will will give up on the democracy for many many years.
+The people have the choice between hate and between fear. The people really hate the so-called democrats, and they are afraid of communists. They are in despair just right now. And you know the threat of return of a return of communist rule is still present, and it's possibly, it's absolutely possible that the communists will rise to power. Ironically, this threat was called by the so-called democrats through their failed policies. And I I hope that even Americans understand that perestroika and democracy are failed in Russia. And what is the worst that if the communists will rise to power, it seems to me that the Russian, the Russia, will will give up on the democracy for many many years.
 
 [00:31:40] Art Bell:  
 Well, they must give up because if the communists come back, the only way communism ever did survive was to expand, to take other countries and to take wealth from other countries as it expanded. When it could no longer expand, that is when it collapsed.
@@ -618,7 +618,7 @@ Yes, hi. I grew up in a in a very author author excuse me first time caller auth
 All right, it's good. It's very good question.
 
 [01:05:25] Luba Brezhneva:  
-Yeah, we are absolutely right. That it seems to me that some people, most of people, unfortunately, they don't know what's exactly to do with this freedom, and this this kind of freedom can be freedom can be very dangerous if the people don't understand this. Freedom, first of all, is the very high responsibility.
+Yeah, we are absolutely right. That it seems to me that some people, most of people, unfortunately, they don't know what's exactly to do with this freedom, and this this kind of freedom can be very dangerous if the people don't understand this. Freedom, first of all, is the very high responsibility.
 
 [01:05:48] Art Bell:  
 But will they come back around on their own? We get reports, Luba, that now in Russia, the mafia controls much of what goes on. So much so the police cannot begin to control it.
@@ -1144,7 +1144,7 @@ Yes.
 If that were to happen here, if if things were to get so bad that a lot of the American people were were going hungry, we would we would take any solution that was handed to us. I know it. To hear these people talk and to just you know watch people how they support Clinton after all of his. I know. Blows me away. American people walk around, you know.
 
 [01:53:30] Art Bell:  
-If you listen, if you listen carefully to Luba Brezhnev in that interview, it's not really going to much matter how the election turns out because that country is split down the middle, and that is the prescription in the shape they're in for a civil war, and that's what's going to come.
+If you listen carefully to Luba Brezhnev in that interview, it's not really going to much matter how the election turns out because that country is split down the middle, and that is the prescription in the shape they're in for a civil war, and that's what's going to come.
 
 [01:53:49] Caller 16 (Nonpartisan Tim):  
 That's right, and the same thing would happen here. And I get so tired of people walking around saying that it will never happen here. It will never happen here. You just take a little bit of somebody's food or toys away, you know the American people are nothing but a bunch of grazing cattle, and and when it comes down to it, they would they would trade their freedom for comfort in a heartbeat.
@@ -1231,7 +1231,7 @@ Morning, Art. Hey, JD from Missouri.
 Hi, JD.
 
 [01:58:33] Caller 19 (JD):  
-I wouldn't get too I wouldn't get too crazy over these polls, and I'll and I'll tell you why. I think even though the polls are very accurate as far as what they reflect from the respondents, you cannot. There's no way to tell what the people who refuse to participate in the poll think, and I think from my experience, there's a large number of conservatives that will not participate in polls because they feel they're going to be manipulated to you know say whatever they want. You know, the pollster wants them to say, and I think they just opt out of the of the polling process.
+I wouldn't get too crazy over these polls, and I'll and I'll tell you why. I think even though the polls are very accurate as far as what they reflect from the respondents, you cannot. There's no way to tell what the people who refuse to participate in the poll think, and I think from my experience, there's a large number of conservatives that will not participate in polls because they feel they're going to be manipulated to you know say whatever they want. You know, the pollster wants them to say, and I think they just opt out of the of the polling process.
 
 [01:59:08] Art Bell:  
 Well, I still think it's wishful thinking because the pollsters scientifically are sure that they get a representative sample. That's how you get a scientific poll.

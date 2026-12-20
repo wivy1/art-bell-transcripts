@@ -1343,7 +1343,7 @@ If you'll take me off the air, I'll be glad to give you his number.
 All right. Why don't we do this, Tom? You want to provide? Do you have an email address, Tom?
 
 [02:08:54] Tom Carey:  
-Yes, my you you can reach me at T Carey. That's T C A R E followed by the numerals one nine four seven at aol dot com.
+Yes, my you you can reach me at T Carey. That's T C A R E Y followed by the numerals one nine four seven at aol dot com.
 
 [02:09:09] Art Bell:  
 Did you get that caller?

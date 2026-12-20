@@ -62,7 +62,7 @@ And I kind of got into that TV journalism thing, did local news in Oregon and Ar
 No kidding.
 
 [00:11:02] Bryce Zabel:  
-Yeah, that was kind of a kind of a kick because at the time I gave up an anchor job in Arizona where it was kind of an insecure thing to give it all up and move to LA for this this CNN, which nobody knew even knew what it stood for. They called us the Chicken Noodle Network when we first got here.
+Yeah, that was kind of a kick because at the time I gave up an anchor job in Arizona where it was kind of an insecure thing to give it all up and move to LA for this this CNN, which nobody knew even knew what it stood for. They called us the Chicken Noodle Network when we first got here.
 
 [00:11:19] Art Bell:  
 That's right.
@@ -212,7 +212,7 @@ No.
 You know, the the thing that made me wonder about it is describing that it left at an alarming rate. If if written by a journalist, a journalist, that's kind of a loaded word, alarming rate. It's alarming to whom?
 
 [00:23:50] Art Bell:  
-Well, it would be it would be kind of thing you'd write. Yeah. Alarming rate. All right, Bryce, stand by because here is what we ran for so long here on the network, actually, I think it was about a three-week run in advertising the beginning of Dark Skies. Listen,
+Well, it would be kind of thing you'd write. Yeah. Alarming rate. All right, Bryce, stand by because here is what we ran for so long here on the network, actually, I think it was about a three-week run in advertising the beginning of Dark Skies. Listen,
 
 [00:24:06] Mark Hamill (recording):  
 Okay, you want to know the truth, not the lies the government's been feeding us. I know this is gonna sound crazy, but look, I've said too much. Who knows who's listening in? We need to talk. All right, we're on a secured line. Now, 50 years ago, a UFO crashed in the desert of New Mexico, and since that day, every major moment in human history has been influenced. It sounds crazy. Look around you. They're walking among us everywhere. Call them aliens. Call them anything you like. Just don't ignore this warning. On Saturday, September 21st, NBC will expose the world to the truth with its new series, Dark Skies. I know you think it's just a TV show, but it's the only way to get the word out. The government's tried to suppress this, but on Saturday, September 21st, NBC opens this top-secret file on Dark Skies. It's the truth, disguised as a television program. Okay, that's Dark Skies. Saturday, September 21st, NBC. Oh yeah, there's one more thing. Hey, I thought this was a secure.
@@ -596,7 +596,7 @@ I yeah, I don't know. Nonetheless, I'm wondering: is it possible that they're go
 Yeah, let me answer those first. First, I think that they will re air probably not only the pilot but the first episode because they're really kind of linked episodes. I believe that that will be one of the first things NBC would want to do is to re air those when they can to kind of give people who missed them a chance to see them, so I think you'll get a chance to see them on the air. If you want tapes, I don't actually have anything to offer there. However, I will say the internet has a lot of news groups that have got people who have made tapes who might help you out there.
 
 [00:48:13] Caller 2:  
-Okay, so basically just watch trailers and that kind of thing at the end of at the end of the episodes to make sure I don't miss it and that kind of thing.
+Okay, so basically just watch trailers and that kind of thing at the end of the episodes to make sure I don't miss it and that kind of thing.
 
 [00:48:19] Bryce Zabel:  
 Yeah, you know, yeah, you we do something in the TV business at the beginning of an episode called a saga sell, which is to sort of bring you up to date on what's happened in the series. So when you see the next episode of Dark Skies, you'll see one of those forty-five second blurbs previously on Dark Skies, and they'll kind of bring you up to date. So yeah, it's a it's a very user friendly show. If you miss an episode, don't feel shut out. You can always come back.
@@ -1613,7 +1613,7 @@ Hi, Bryce.
 Hi.
 
 [01:47:56] Caller 15 (Al):  
-Got one question and two comments. Sure. I apologize if it's been if it's been answered before, but Katie, you only joined the show this hour. My question is: What is the main character John found in the crop circle in the first episode? And the two comments, and I guess I'm sorry.
+Got one question and two comments. Sure. I apologize if it's been answered before, but Katie, you only joined the show this hour. My question is: What is the main character John found in the crop circle in the first episode? And the two comments, and I guess I'm sorry.
 
 [01:48:13] Bryce Zabel:  
 What did John find in the crop circle?

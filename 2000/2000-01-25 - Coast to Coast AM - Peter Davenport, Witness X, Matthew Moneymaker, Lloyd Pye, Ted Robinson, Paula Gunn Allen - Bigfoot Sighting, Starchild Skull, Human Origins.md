@@ -308,7 +308,7 @@ If he does come back? I hope that I, I don't panic like I did this time. I've go
 Have you ever seen that commercial running on television? Where do you have TV?
 
 [00:16:59] Witness X:  
-No, Art.
+No, I don't.
 
 [00:16:59] Art Bell:  
 You don't have TV. Well, then you probably haven't seen it. It's a joke. It's where this this lady is being confronted with this giant black bear, and there's this guy giving advice, and he says, you know, all else fails, listen to me very quietly. Don't move. Walk up to the bear very quietly and box both his ears. Bad, bad advice. And I'm not telling you what to do, but I would be disinclined to pop off a flash bulb, for example, in front of a creature like that. But you do what you need to do.
@@ -413,13 +413,7 @@ Correct.
 How did that happen, and when?
 
 [00:26:48] Matthew Moneymaker:  
-Well, I founded the organization
-
-[00:26:50] Art Bell:  
-Back
-
-[00:26:50] Matthew Moneymaker:  
-In 1995, and pulled in the the best and most active field researchers and scientists who are concerned with with this subject and concerned that it's not being documented adequately, so we set up an organization to do that and to coordinate field activities where there seem to be good potential to get documentation.
+Well, I founded the organization back in 1995, and pulled in the the best and most active field researchers and scientists who are concerned with with this subject and concerned that it's not being documented adequately, so we set up an organization to do that and to coordinate field activities where there seem to be good potential to get documentation.
 
 [00:27:15] Art Bell:  
 Have you seen a Bigfoot yourself?

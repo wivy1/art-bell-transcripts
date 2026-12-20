@@ -2027,9 +2027,10 @@ Sure.
 [02:51:09] Art Bell:  
 Okay, then we'll consider that a done deal. Stay right where you are. When we get back, we will open the lines and let you ask. Or who knows? Maybe some of you have sightings of some of these things. They are obviously they're out there. But what are they to us? And have they always been there, or do they sort of come and go? From the high desert, I'm going to go now, and then we'll come back. I'm Art Bell.
 
-[02:51:51] Art Bell:  
+[02:51:51] Art Bell (recording):  
 Now to reserve your copy of the April issue of the one and only After Dark newsletter. Don't miss out on important information about Planet X. Could it be the harbinger of massive Earth changes in 2003? Is the Earth hollow? Why did Admiral Byrd call for military backup at the North Pole? What is going on beneath the new Denver airport? It's all in the April issue of After Dark. Call now 1-888-727-5505 and you'll get 14 issues for the price of 12. That's 2 free, free. The number again 1-888-727-5505 or subscribe online at artbell.com. Just hit the yellow library link on the left menu, the secure server where you can order the one and only After Dark newsletter. Call right now, toll free 1-888-727-5505.
 
+[02:52:47] Unknown Speaker 12 (recording):  
 Coast to Coast AM with Art Bell. If it's important to you, it's important to him.
 
 [02:52:51] Art Bell (recording):  
@@ -2490,7 +2491,7 @@ Yes, and check your local listings. And June 25th at ten o'clock.
 [03:23:17] Art Bell:  
 All right. See if you can email that to me, and we'll get those times on again for the show, and we'll be right back with Peter.
 
-[03:23:59] Unknown Speaker 12 (recording):  
+[03:23:59] Unknown Speaker 13 (recording):  
 Art and special guest George Carlin.
 
 [03:24:03] George Carlin (recording):  
@@ -2502,7 +2503,7 @@ George, a twenty-five would turn entire continents over.
 [03:24:23] George Carlin (recording):  
 Ah, now you're talking, Art.
 
-[03:24:27] Unknown Speaker 12 (recording):  
+[03:24:27] Unknown Speaker 13 (recording):  
 Coast to Coast AM with Art Bell, weeknights on this station.
 
 [03:25:31] Art Bell (recording):  

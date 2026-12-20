@@ -955,7 +955,7 @@ Yes. You kind of addressed this earlier, but I have another question about it. M
 I understand what you're saying. I think that there's a better, more direct way, and that's simply to have a runoff, to have a popular vote, and then decide the popular vote by a runoff if if somebody doesn't get a majority the first time around. That way, if you voted for me and Clinton wound up with 48 percent and Dole got whatever 38 percent and I got 14 percent or or however it played out, you would have your chance to vote for Dole the second time around. I would feel sorry for you having to vote for somebody you disagreed with so much, but that's another question. I haven't had a lot of time to think about electoral reform because I've been focused on the system the way it is now and what I need to do to get elected, but I I think that a runoff is probably the best way to to end once and for all the idea of the spoiler, the wasted vote, and all of these other things.
 
 [02:08:30] Caller 9 (Tim):  
-Why would that Why would that be better than what I just suggested? It seems well because it's
+Why would that be better than what I just suggested? It seems well because it's
 
 [02:08:33] Harry Browne:  
 Less complicated for one thing. It's hard for people to understand a scoring system in which you give a second choice, a third choice, and so on. Okay, I think it's more simple the other way, but either way is better than what we have now. I understand what you're saying, and and I'm certainly not going to argue the point with you.
@@ -1000,7 +1000,7 @@ I really like asking hard questions and getting straight answers. That's what Ha
 Art, you said you like to ask hard questions and get straight answers, but you didn't ask the question that you said at the beginning of the broadcast you were going to ask about what's going to happen to the stock market.
 
 [02:16:56] Art Bell:  
-Well, I tried it for a long time and gave up. It's a big mystery to me, but I will indeed ask you. A lot of a lot of churning and moving about. It's generally gone up. It almost had a tragedy the other day, and so what do you think?
+Well, I tried it for a long time and gave up. It's a big mystery to me, but I will indeed ask you. A lot of churning and moving about. It's generally gone up. It almost had a tragedy the other day, and so what do you think?
 
 [02:17:13] Harry Browne:  
 I don't know. Next question.
@@ -1857,7 +1857,7 @@ Well, in the sense that, yes, sir. I would like to know how likely it is, with t
 Next door to impossible.
 
 [03:28:13] Art Bell:  
-That's kind of that's kind of what I thought.
+That's kind of what I thought.
 
 [03:28:15] Caller 25:  
 Yeah, that that really is all there is to it. There've been more than just the one case where engines dropped off, etc., and it's just there's no real, no real reason to believe it is possible. But you can't you can't rule out things you don't know.

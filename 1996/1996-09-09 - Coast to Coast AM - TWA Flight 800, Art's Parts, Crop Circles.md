@@ -49,7 +49,7 @@ Only to me.
 Yes, and.
 
 [00:22:59] Art Bell:  
-Last I saw, last I saw, it was over you. It was over. It looked like it looked like St. Croix might be getting a bigger beating than you are. Yes,
+Last I saw, it was over you. It was over. It looked like St. Croix might be getting a bigger beating than you are. Yes,
 
 [00:23:10] Caller 1:  
 They they did say that St. Croix was going to pass to the south of St. Croix, but it seems as though it's. I I wouldn't say it's a hurricane, but the winds are high and we're having lots of rain.
@@ -469,7 +469,7 @@ I already did. I gave him a call last Tuesday, matter of fact.
 Excellent. Thank you.
 
 [00:44:45] Caller 7 (Bruce):  
-That's all I want to let you know. keep up the good keep up the good work, and looking forward to getting on another station down here.
+That's all I want to let you know. keep up the good work, and looking forward to getting on another station down here.
 
 [00:44:50] Art Bell:  
 All right, my friend. Thank you. It's coming in the next few days. we don't know who it'll be just yet. It'll be one of them down there. That's for sure. This is interesting too, and I thought I would get it out to you, just because it makes you think. If we could shrink the Earth's population to a village of precisely 100 people, now think about that for a moment. Shrink the entire Earth's population to a village of 100 people, with all existing human ratios remaining the same, the village, Hillary's no doubt, would look like this. There'd be 57 Asians, 21 Europeans, 14 from the Western Hemisphere, North and South, and eight Africans. That's it. 57 Asians, 21 Europeans, 14 from the West, and eight Africans. 51 would be female, 49 male. 70 would be non-white, 30 would be white. 70 would be non-Christian, 30 would be Christian. 50% of the entire world's wealth would be in the hands of six people, and all six would be citizens of the USA. 80 would live in substandard housing. 70 would be unable to read. 50 would suffer from malnutrition. One would be near death. One would be near birth. Only one would have a college education. No one would own a computer. Wow. When one considers our world from such an incredibly compressed perspective, the need for both tolerance and understanding becomes glaringly apparent. I thought that was priceless, and I want to thank Jerry, who's a good friend of mine, for sending it along. Thank you, Jerry. First-time caller line, you're on the air.
@@ -991,7 +991,7 @@ Well, the thing is that I have you know a very large collection, and I have made
 Oh, you're going to sell them away for profit?
 
 [01:09:01] Caller 12 (Al):  
-Well, the thing is, I have so I have so many pieces, and they're just sitting here. And I was wondering, maybe some of your callers might know, because what's really interesting, Art, is that the gentleman you had on there discussing the the the Sphinx.
+Well, the thing is, I have so many pieces, and they're just sitting here. And I was wondering, maybe some of your callers might know, because what's really interesting, Art, is that the gentleman you had on there discussing the the the Sphinx.
 
 [01:09:15] Art Bell:  
 Yeah.
@@ -1329,7 +1329,7 @@ For what?
 This is the mystery. I believe they create an artificial electrostatic grid, and the waveguide warps the grid. Well,
 
 [01:18:40] Art Bell:  
-That's as good a theory as any. I appreciate your call. I will tell. I'll give the audience a little bit of a tease. Next year, I'm going to Egypt. Next year, I'm going to Giza. Next year, I'm going to the pyramids. Next year, I'm going to the Sphinx. That's one one of the places that we're going to go on the next cruise. Is we're going to go into Alexandria, Egypt in North Africa. Then we're going to travel to Cairo, and we're going to go to the pyramids. It's kind of a secret. It's not even it's not even official yet. It's going to be, and I actually I have the itinerary of the next trip. The countries we're going to visit. We're going to go to every terror capital in the world, including Athens and Greece, I'll go and grab that thing, and after the top of the hour, tell you where we're going. But the one place that we're going that I really, really, really want to get to is the pyramids. I have become convinced. I really have with regard to the pyramids, and something I want to get done in my life is to personally, personally see and walk into a pyramid. So I'm going to do that next year. Doesn't that sound cool? East of the Rockies, you're on the air. Good morning.
+That's as good a theory as any. I appreciate your call. I will tell. I'll give the audience a little bit of a tease. Next year, I'm going to Egypt. Next year, I'm going to Giza. Next year, I'm going to the pyramids. Next year, I'm going to the Sphinx. That's one one of the places that we're going to go on the next cruise. Is we're going to go into Alexandria, Egypt in North Africa. Then we're going to travel to Cairo, and we're going to go to the pyramids. It's kind of a secret. It's not even official yet. It's going to be, and I actually I have the itinerary of the next trip. The countries we're going to visit. We're going to go to every terror capital in the world, including Athens and Greece, I'll go and grab that thing, and after the top of the hour, tell you where we're going. But the one place that we're going that I really, really, really want to get to is the pyramids. I have become convinced. I really have with regard to the pyramids, and something I want to get done in my life is to personally, personally see and walk into a pyramid. So I'm going to do that next year. Doesn't that sound cool? East of the Rockies, you're on the air. Good morning.
 
 [01:20:08] Caller 17:  
 Good morning. Hi. Hello.
@@ -1647,7 +1647,7 @@ Well, we listen to your pro. Well, she listens to your program more than I becau
 Well, I mean that's what you say. Insanity is a matter of perspective, and maybe she isn't actually crazy.
 
 [01:43:31] Caller 22 (Cletus):  
-Well, I know she's not crazy. She's wonderful, but she's a little she's a little out of touch sometimes.
+Well, I know she's not crazy. She's wonderful, but she's a little out of touch sometimes.
 
 [01:43:36] Art Bell:  
 Well, now she

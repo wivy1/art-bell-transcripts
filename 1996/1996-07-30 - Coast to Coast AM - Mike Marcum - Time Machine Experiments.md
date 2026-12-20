@@ -2587,7 +2587,7 @@ Yeah.
 Well, in that one year time, in real reality, he has died. What happens? Is he dead then, or is he? Where is he then? Can't come back. See.
 
 [01:34:32] Mike Marcum:  
-Well, that goes back to that goes back to that. It's called the multiverse. There is what it is. Like a okay, like in Timecop, that guy ran into himself and basically disaster happened.
+Well, that goes back to that. It's called the multiverse. There is what it is. Like a okay, like in Timecop, that guy ran into himself and basically disaster happened.
 
 [01:34:45] Caller 15 (Rick):  
 Yeah.

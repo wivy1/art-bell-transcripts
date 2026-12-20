@@ -110,7 +110,7 @@ That distinctive. It is so distinctively different from something that would be 
 That's right.
 
 [00:11:38] Art Bell:  
-Okay. How many samples do we have that from different planets? Do we have just Mars, or do we have Mars? And I know we've been to the Moon. Or do we have—do we have to have physical samples to get these signatures, or can it be done with satellites? Or
+Okay. How many samples do we have that from different planets? Do we have just Mars, or do we have Mars? And I know we've been to the Moon. Or do we have to have physical samples to get these signatures, or can it be done with satellites? Or
 
 [00:11:56] Harold Levison:  
 Well, we have to go and actually sniff the atmosphere and dig into the rocks. So the only places we really have this information for are the Earth, the Moon, and Mars.
@@ -697,7 +697,7 @@ And one photograph does not convince me, especially since you see things like th
 I certainly agree with you, but there are many people who are saying that NASA, for some reason, seems very disinclined, almost amazingly disinclined, to want to go back and rephotograph it at all.
 
 [01:03:01] Harold Levison:  
-It's in the plan to rephotograph. I think NASA really needs to. Right, I'm not a representative of NASA in any way. Right, so you have to take that into account when I'm going to say they have a very fine line they need to balance. Right, that they have to give the they have to give the impression, which and it's a true impression that their interest is the scientific interest.
+It's in the plan to rephotograph. I think NASA really needs to. Right, I'm not a representative of NASA in any way. Right, so you have to take that into account when I'm going to say they have a very fine line they need to balance. Right, that they have to give the impression, which and it's a true impression that their interest is the scientific interest.
 
 [01:03:26] Art Bell:  
 Right.
@@ -1993,7 +1993,7 @@ I was just going to ask the Doctor if if he if he himself actually had a chance 
 I'm not a meteoriticist, so I have seen and I've held Martian meteorites because at at meetings, but I have not seen this particular Martian meteorite, and I have not done any work on it.
 
 [02:40:51] Caller 17 (Scott):  
-Now, okay, and Art, you do have a picture of it up on your up on your web page, do it.
+Now, okay, and Art, you do have a picture of it up on your web page, do it.
 
 [02:40:55] Art Bell:  
 I do.
@@ -2422,7 +2422,7 @@ Well, all right, slow up. What about the theory that tax cuts stimulate the econ
 Well, that you have the tax cuts up front, and you have the deficit reduction on the end, and that's a very dicey type of a proposition. It depends on how it's done, and you know, and unless it's the deficit reduction, because the deficit really represents.
 
 [03:15:46] Art Bell:  
-Okay, but wait a minute. Go back to the Reagan era. Now I know a lot of spending on defense, a lot of spending domestically, but if you separate that from the tax cut that Reagan did give, and you look at the income it produced, you've got a you've got a model to work from.
+Okay, but wait a minute. Go back to the Reagan era. Now I know a lot of spending on defense, a lot of spending domestically, but if you separate that from the tax cut that Reagan did give, and you look at the income it produced, you've got a model to work from.
 
 [03:16:04] Caller 23 (Mike):  
 Well, you know, deficits for defense spending, clearly people can say, " Well, you know, that's important. That's an important thing if it's a necessity."

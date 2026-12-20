@@ -218,13 +218,7 @@ Weird.
 And he tried to get various people at Harvard and MIT to take a look at this, and everyone basically would not look. It's the classic example of the Galilean experience, where the cardinals would not look through the telescope at Jupiter and its moons.
 
 [00:15:37] Art Bell:  
-We
-
-[00:15:37] Richard C. Hoagland:  
-We
-
-[00:15:37] Art Bell:  
-Must not see this.
+We must not see this.
 
 [00:15:38] Richard C. Hoagland:  
 That's right. Anyway, and some of the people who would not look, or who took him aside and said, you know, Bruce, you really want to not do this. You want to be doing something that will make you money and keep you happy. Were people like Edwin Land, who Bruce worked for, who is now no longer with us, the founder and chief executive officer of the Polaroid Land Camera Company,
@@ -551,19 +545,7 @@ Yeah, the idea here is that we will have a series of replication of this work. A
 Exactly. When do you think? Here for example is a fax, Richard. Brilliant idea for Richard. As a homeschool-as a homeschooling parent, I'm very eager to teach my children real science based on honest inquiry, unbiased notions, and research, not profit motivated. And so, when do you think you might have some of these suggested experiments at your web page?
 
 [00:38:50] Richard C. Hoagland:  
-Ah, that's a
-
-[00:38:51] Art Bell:  
-Good
-
-[00:38:51] Richard C. Hoagland:  
-Question.
-
-[00:38:51] Art Bell:  
-This
-
-[00:38:53] Richard C. Hoagland:  
-Is getting staff intensive. All right.
+Oh, that's a good question. This is getting staff-intensive, all right?
 
 [00:38:55] Art Bell:  
 I understand.

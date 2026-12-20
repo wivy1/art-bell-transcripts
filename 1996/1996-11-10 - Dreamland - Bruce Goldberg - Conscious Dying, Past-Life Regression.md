@@ -837,7 +837,7 @@ You were doing remote viewing, and actually in the old days, in those days, ther
 Oh.
 
 [00:55:13] Bruce Goldberg:  
-Did you do Did you do any purposeful traveling, ma'am? Did you purposely want to go somewhere? And
+Did you do any purposeful traveling, ma'am? Did you purposely want to go somewhere? And
 
 [00:55:17] Caller 2:  
 Yeah, one time I went out to see a nephew I hadn't been able. Oh, okay. And
@@ -1337,7 +1337,7 @@ All right.
 So to be fair here, if there's anybody out there with a negative OBE, I would like to know about it. Be sure to contact me or
 
 [01:16:21] Bruce Goldberg:  
-Email me or send your or send your mouse to the to the discussion. But what I'm saying is that when you see this, you'll see people who, of course, will respond to fear of the unknown, but no one's going to really report. And I'll be happy. Listen, I'm willing to believe you. I'm willing to talk to them. But unless you're getting some demonic entity, which is possible, very, very rare and unlikely. When you talk to people who are the the priests who do exorcisms, when you ask them about the percentage of people they have to do that to, it's really the proverbial drop in the bucket, the pebble on Santa Monica Beach, as we say. So basically, these out of body experiences are safe. The only reason I I recommend white lights and using more conscious out of body experience techniques is because they're far more controllable. You don't have the physical discomforts of the paralysis or the numbness. You can maintain. You can be a lot more efficient in what you want to do with it, as well as obviously prepare yourself so that you don't have to reincarnate and ascend spiritually.
+Email me or send your mouse to the to the discussion. But what I'm saying is that when you see this, you'll see people who, of course, will respond to fear of the unknown, but no one's going to really report. And I'll be happy. Listen, I'm willing to believe you. I'm willing to talk to them. But unless you're getting some demonic entity, which is possible, very, very rare and unlikely. When you talk to people who are the the priests who do exorcisms, when you ask them about the percentage of people they have to do that to, it's really the proverbial drop in the bucket, the pebble on Santa Monica Beach, as we say. So basically, these out of body experiences are safe. The only reason I I recommend white lights and using more conscious out of body experience techniques is because they're far more controllable. You don't have the physical discomforts of the paralysis or the numbness. You can maintain. You can be a lot more efficient in what you want to do with it, as well as obviously prepare yourself so that you don't have to reincarnate and ascend spiritually.
 
 [01:17:13] Art Bell:  
 Do you think that you should devise a name that is more attractive than conscious dying.
@@ -1472,7 +1472,7 @@ Answer. Okay, that's also true. That's Ray's case.
 All right.
 
 [01:20:32] Bruce Goldberg:  
-But let's talk about the let's talk about the Helen Keller syndrome here, okay?
+But let's talk about the Helen Keller syndrome here, okay?
 
 [01:20:36] Art Bell:  
 All right.

@@ -324,7 +324,7 @@ Interesting. I'd like to see.
 I'll see what I can do.
 
 [00:32:03] Don Berliner:  
-Okay. But back to this idea of comparing the early days with today. I don't see much in the way of similarity, frankly. There was far more public interest in the subject many many years ago. It was on the front pages. It was on the radio, on television when television became common.
+Okay. But back to this idea of comparing the early days with today. I don't see much in the way of similarity, frankly. There was far more public interest in the subject many, many years ago. They say it was on the front pages. It was on the radio, on television when television became common.
 
 Today, most of the coverage we see is unfortunately under the heading of entertainment, because there is not all that much breaking news on the subject. Gradual trends, gradual development, but hardly any spectacular sightings that produce news coverage, that warrant news coverage. And so with abductions, they're so complicated, and they are so emotional and so personal that they're very difficult to cover, and so the public isn't aware of a tremendous detail on these. And so,
 
@@ -1125,7 +1125,7 @@ I don't know anything about paintings inside the pyramids of Egypt. That's somet
 We have in this area, Don, an area called the Valley of Fire, which I've been to, and there are some drawings on side of some rock canyon areas there that really do look like. I mean, we're talking about stick people here with what appear to be helmets and all the rest of it, and if you were to press to say what they were, it's a man in a helmet.
 
 [01:31:36] Don Berliner:  
-Oh yeah, a lot of things like that that look very much like they could have been ancient man's interpretation of some strange things he'd seen. But how do you check it out? That's the problem.
+Oh yeah, there are a lot of things like that that look very much like they could have been ancient man's interpretation of some strange things he'd seen. But how do you check it out? That's the problem.
 
 [01:31:51] Art Bell:  
 It sure is.

@@ -79,7 +79,7 @@ Well, she's made the comment. I guess I've got another man in the bed with us. S
 Pillow speaker. Yes.
 
 [00:17:32] Caller 1 (Michael):  
-And over the course of the weeks now, I catch her leaning over to my pillow. Listen to you, so you're gaining another fan.
+And over the course of the weeks now, I catch her leaning over to my pillow, listening to you. So you're gaining another fan.
 
 [00:17:44] Art Bell:  
 So I'm actually bringing you closer.

@@ -1207,7 +1207,7 @@ About. I just you know if you if you want to think conspiracy, think the reason 
 Yeah. Well, I'm not trying to think of a conspiracy. I think it just seems almost the more obvious.
 
 [01:15:48] Art Bell:  
-I I appreciate your call, ma'am, and it is a possibility. Though you would think that had we fired a missile, a the missile would no longer be there, and somebody would say, "Gee, look, a missing missile." Now, we have to investigate that. On the other hand, maybe not. I I wouldn't think that the Navy or the military on on Long Island would be firing missiles at all. But I could be wrong about that too. What do I know? Others have speculated about a submarine. Could have been a submarine. Could have been a terrorist in a rowboat. Could have been a bomb on board. At this point, we don't know. What I am objecting to is the apparent confusion of information regarding the investigation itself. Now that ticks me off. We ought to we ought to know the truth. And why don't we? First time caller line, you're on the air. Hi.
+I I appreciate your call, ma'am, and it is a possibility. Though you would think that had we fired a missile, a the missile would no longer be there, and somebody would say, "Gee, look, a missing missile." Now, we have to investigate that. On the other hand, maybe not. I I wouldn't think that the Navy or the military on on Long Island would be firing missiles at all. But I could be wrong about that too. What do I know? Others have speculated about a submarine. Could have been a submarine. Could have been a terrorist in a rowboat. Could have been a bomb on board. At this point, we don't know. What I am objecting to is the apparent confusion of information regarding the investigation itself. Now that ticks me off. We ought to know the truth. And why don't we? First time caller line, you're on the air. Hi.
 
 [01:16:49] Caller 17:  
 Hi, Art. How you doing today? I'm calling from Reno.
@@ -1826,7 +1826,7 @@ Well, maybe it is a difference that we are unable to detect. It's hard to say. I
 Want to fly. There's one more thing, though. I'd like to share with you. When you get over here, you have to check out their cellular phones. Really, you'll be just amazed at their technology that they have in their cellular phones.
 
 [01:41:54] Art Bell:  
-Should I bring Should I bring my cellular phone? Would it work over there? I mean, that's a big Rome.
+Should I bring my cellular phone? Would it work over there? I mean, that's a big Rome.
 
 [01:41:59] Caller 24:  
 No, unfortunately, I tried that with mine. In fact, mine's a Nokia, which is made over here in Finland, and it's-I mean-it doesn't even compare with what they have. Their phones are on what's called a GSM system, and it's just so impressive. If you have your phone off and say you're not available to answer it, you know, on my phone it'll just say someone that called. Well, on their phones it will store up to like five different numbers. It actually tells you the number that is coming in, and you could read it on the on the menu screen, the actual display.
@@ -2712,7 +2712,7 @@ Do I think I can what?
 Post the the listing when you're on vacation. Oh,
 
 [02:17:59] Art Bell:  
-You mean a listing of what what there's going to be? Yep. No, you know I thought about that and I could do it, but I'm not gonna. No. Because I want because I want you guys to be surprised.
+You mean a listing of what what there's going to be? Yep. No, you know I thought about that and I could do it, but I'm not gonna. No. Because I want you guys to be surprised.
 
 [02:18:10] Caller 38:  
 Oh, okay.
@@ -3054,7 +3054,7 @@ But and and so we got there, and it was deserted. But this was in late November,
 Really.
 
 [02:27:34] Caller 42 (Mike):  
-And photographed the buildings as they were as they were shown in his book. And if you'd like, I could send you those.
+And photographed the buildings as they were shown in his book. And if you'd like, I could send you those.
 
 [02:27:42] Art Bell:  
 I would. I would appreciate that. They're kind of interesting.

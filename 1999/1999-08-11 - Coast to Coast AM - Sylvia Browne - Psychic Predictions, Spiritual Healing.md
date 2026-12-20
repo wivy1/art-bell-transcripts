@@ -83,10 +83,10 @@ Mm-hmm. Oh yeah. And in many ways, some of it can be a little bit frightening. I
 Yes.
 
 [00:09:52] Sylvia Browne:  
-I said, "I don't see anything." Now that could be two things because even with being psychic, I have to be practical and I have to try to be somewhat researching and scientific. Either I can't see that far, or-
+I said, "I don't see anything." Now that could be two things because even with being psychic, I have to be practical and I have to try to be somewhat researching and scientific. Either I can't see that far, or there's nothing to see.
 
 [00:10:06] Art Bell:  
-Or there's nothing to see. Or there's nothing to see.
+Or there's nothing to see.
 
 [00:10:09] Sylvia Browne:  
 There's nothing to see. It just turned black on me. I mean, that was the end of it. And I was so amazed. First of all, not that he asked the question, but that it went blank on me. I mean, I've never had anything go blank like that.

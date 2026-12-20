@@ -313,7 +313,7 @@ Well, it'll depend on the box office. A lot of the critics that I've talked to, 
 Could it turn into a cult film?
 
 [00:19:16] Richard C. Hoagland:  
-It may. It may. How does one define art? A cult film. I mean, two thousand one, which started out being a bomb in the eyes of the critic, is a cult film. But how do you define a cult? This is a film.
+It may. It may. How does one define a cult film? I mean, 2001, which started out being a bomb in the eyes of the critic, is a cult film. But how do you define a cult? This is a film.
 
 [00:19:28] Art Bell:  
 Well, that's just a phrase. mean, you know. No,

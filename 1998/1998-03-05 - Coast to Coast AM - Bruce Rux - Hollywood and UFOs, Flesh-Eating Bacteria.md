@@ -626,7 +626,7 @@ More or less, we're handed an invitation, right?
 Yeah, that's right.
 
 [00:39:57] Bruce Rux:  
-And it's a friendly contact. What happens now? Mind you, I haven't seen the movie of that one yet. I haven't read the book.
+And it's a friendly contact. What happens now? Mind you, I haven't seen the movie of that one yet. I have read the book.
 
 [00:40:03] Art Bell:  
 You haven't seen Contact?

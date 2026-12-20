@@ -35,7 +35,7 @@ Well, it quite a simple story, really. I was running a halfway house for street 
 Backmasking.
 
 [00:07:06] David John Oates:  
-Backmasking, that's correct. And I had some of my kids were playing these records backwards, and they came in my office claiming that they could hear demons speaking to them. I was my initial reaction was anger. I was really upset at this evangelist for preaching such rubbish to the kids, and I went home that night to rewire a tape player to prove that all this was a load of rubbish. I mean, how can you how can you play speech backwards or music backwards and hear stuff?
+Backmasking, that's correct. And I had some of my kids were playing these records backwards, and they came in my office claiming that they could hear demons speaking to them. I was my initial reaction was anger. I was really upset at this evangelist for preaching such rubbish to the kids, and I went home that night to rewire a tape player to prove that all this was a load of rubbish. I mean, how can you play speech backwards or music backwards and hear stuff?
 
 [00:07:34] Art Bell:  
 Sure.
@@ -295,7 +295,7 @@ It is interesting. Well, for tonight, tonight's visit, we're going to concentrat
 That is correct. It was one of my very first questions when I wrote my theory back in 1987. Was if this is a natural function of language? When does it begin? Are we born with it, or does it develop Naturally?
 
 [00:27:23] David John Oates:  
-And since then, I've done quite quite a lot of tests on children, and it would and it would appear as the reverse language begins between three and four months of age. It progresses in the normal forward fashion, like well, forward language will commence twelve, thirteen, fourteen months, depending on the child. But in reverse, it starts with things with single words first, mummy, daddy, hungry, help, and then between six and seven months of age, they begin to put two words, two or three words together in a sentence. And by the time forward speech begins with a simple word, the reverse language has become quite quite complex.
+And since then, I've done quite quite a lot of tests on children, and it would appear as the reverse language begins between three and four months of age. It progresses in the normal forward fashion, like well, forward language will commence twelve, thirteen, fourteen months, depending on the child. But in reverse, it starts with things with single words first, mummy, daddy, hungry, help, and then between six and seven months of age, they begin to put two words, two or three words together in a sentence. And by the time forward speech begins with a simple word, the reverse language has become quite quite complex.
 
 [00:28:05] Art Bell:  
 Well, tell the story now of your two little ones.
@@ -412,7 +412,7 @@ Oh
 Man, that's eerie. Spooky stuff. That is. It's actually ethereal sounding. It's almost ghost-like, David.
 
 [00:33:37] David John Oates:  
-Right. It does have that sense to it. It really does, especially when you look at normal, just regular conversations. I've been playing a lot of political stuff on the on the air, and that's being processed sound, so you lose the real magic of the way reversal sound in regular conversation. And yeah, they've got this ghost-like quality to it, which is why which is why it's been given this satanic, occultic label to it. And it's just a different sound, and it almost sounds like an echo sometimes.
+Right. It does have that sense to it. It really does, especially when you look at normal, just regular conversations. I've been playing a lot of political stuff on the on the air, and that's being processed sound, so you lose the real magic of the way reversal sound in regular conversation. And yeah, they've got this ghost-like quality to it, which is why it's been given this satanic, occultic label to it. And it's just a different sound, and it almost sounds like an echo sometimes.
 
 [00:34:10] David John Oates:  
 That's right. It is because it's not just one voice speaking; it is the totality of the human mind speaking.

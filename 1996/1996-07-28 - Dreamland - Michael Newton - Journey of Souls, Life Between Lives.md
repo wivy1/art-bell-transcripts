@@ -191,7 +191,7 @@ Yeah.
 Would it would would you then conclude that they knew they were going to die?
 
 [00:18:46] Michael Newton:  
-That would be that would be very presumptuous of me to say. I may have suspicions that some of them did. Others felt, though, from the history that I've read of this era, that in fact, if they were complaisant, the Germans would treat them with mercy. But if they resisted, they would be immediately killed. So it's another variable, Art, that would be difficult for us to to analyze unless unless we knew the circumstances of the commandants of the camps or the individuals went to time and place and those kinds of things.
+That would be very presumptuous of me to say. I may have suspicions that some of them did. Others felt, though, from the history that I've read of this era, that in fact, if they were complaisant, the Germans would treat them with mercy. But if they resisted, they would be immediately killed. So it's another variable, Art, that would be difficult for us to to analyze unless unless we knew the circumstances of the commandants of the camps or the individuals went to time and place and those kinds of things.
 
 [00:19:17] Art Bell:  
 All right, doctor, hold it right there. We are indeed in a very difficult area. But then again, that's why we're here. Break at the top of the hour. This is Dreamland. We'll be right back. All right, he's not the one with the apple, but here he is again, Doctor Michael Newton. Doctor Newton, welcome back.

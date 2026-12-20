@@ -1485,7 +1485,7 @@ Could I just ask you a question? I hate to sound dumb, but I've heard two explan
 This was for world peace.
 
 [01:44:14] Stan Deyo:  
-What does a Sundance do? What is its What is its function? What I'm trying to ask, I guess.
+What does a Sundance do? What is its function? What I'm trying to ask, I guess.
 
 [01:44:20] Caller 21:  
 Well, the dancers and the people that support the dancers go there and they dance literally in the sun for about four days and and pray.
@@ -1803,7 +1803,7 @@ Wow.
 Stan, what is what what could occur with that volcano? I mean, this man obviously wants to know.
 
 [01:55:55] Stan Deyo:  
-Well, gosh, I don't even I don't even know what's happening there, other than the earthquakes. Normally, before any volcano, you will get tremors as the the magma moves up and starts to push on the plug to release. you can have a nice, gentle magma-not eruption, but like flow, you know, just a pyroclastic flow come up and build higher and higher mountains, and that's a nice way for the pressure to leak. If, however, some water leaks in, or there's a there's a cavity of water down near the the pyroclastic flow, you could have have an explosive volcano, which would then make this sudden wave that they're worried about, and could wet a few feet or more.
+Well, gosh, I don't even know what's happening there, other than the earthquakes. Normally, before any volcano, you will get tremors as the the magma moves up and starts to push on the plug to release. you can have a nice, gentle magma-not eruption, but like flow, you know, just a pyroclastic flow come up and build higher and higher mountains, and that's a nice way for the pressure to leak. If, however, some water leaks in, or there's a there's a cavity of water down near the the pyroclastic flow, you could have have an explosive volcano, which would then make this sudden wave that they're worried about, and could wet a few feet or more.
 
 [01:56:41] Art Bell:  
 All right, caller. Well, the best thing to hope for is a new Hawaiian island. Yeah. Thank you very much for the call, and good luck. East of the Rockies, you're on the air with Stan Deyo in Perth, Australia. Hello.

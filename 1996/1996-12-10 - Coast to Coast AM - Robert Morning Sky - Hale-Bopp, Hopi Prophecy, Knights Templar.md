@@ -107,7 +107,7 @@ Back now, it is indeed an honor to have with us this morning Native American Rob
 Yes, sir. Thank you, and thank you very much, Mister Shramek. I mean, I know what it's like to be on the receiving end, and so I just thank you very much for opening the door.
 
 [00:18:35] Art Bell:  
-Very kind. How may I inquire, Robert? How Hopi prophecy is divined? A lot of a lot of the rest of us out here don't know.
+Very kind. How may I inquire, Robert? How Hopi prophecy is divined? A lot of the rest of us out here don't know.
 
 [00:18:46] Robert Morning Sky:  
 Well, that is one of the misnomers that, or at least one of the misconceptions. I'm sorry that that people have about particularly Hopi prophecy. It is truly not based on a divining prophecy. Excuse me, prediction, psychic ability, paranormal ability. In fact, what we have discovered, and this is generally true for the prophecies of most of the ancients, is that prophecy is based on recognizing a pattern. For example, if we were to present you with the pattern two, four, six, eight, you should be able to predict the number ten, and that's because you've seen a pattern.
@@ -338,7 +338,7 @@ Exactly.
 Clearly, other photographs, many now, have shown something else there. So it's dueling photographs. That's what it's come down to.
 
 [00:48:19] Robert Morning Sky:  
-Let me, if I may, I'm going to I'm going to interrupt the progression here of the Hopi prophecies, and I want to present to you very briefly a scenario, a model that has been presented to us by a gentleman who, at the moment, will remain unnamed, but presented a model to us that suggests how several of the possible anomalies and mysteries around Hale-Bopp are are being handled by this model, they answer it very clearly.
+Let me, if I may, I'm going to interrupt the progression here of the Hopi prophecies, and I want to present to you very briefly a scenario, a model that has been presented to us by a gentleman who, at the moment, will remain unnamed, but presented a model to us that suggests how several of the possible anomalies and mysteries around Hale-Bopp are are being handled by this model, they answer it very clearly.
 
 [00:48:47] Art Bell:  
 All right.

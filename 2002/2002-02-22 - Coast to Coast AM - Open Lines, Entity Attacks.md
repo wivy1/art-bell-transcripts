@@ -1405,7 +1405,10 @@ I mean, they-they. I mean, it's unreal how clear and how nice it is to be able t
 Well, there's nothing between you and the satellite delivering it to you, sir. So.
 
 [01:30:34] Caller 18:  
-That's right. I mean, it's great, and I think they're wonderful, and I'm. Some day you'll be able to get them just by going down and buying one, but now you have to search and wait and somebody.
+That's right. I mean, it's great, and I think they're wonderful, and I'm. Some day you'll be able to get them just by going down and buying one, but now you have to search and wait and wait and wait. It was a nightmare, but anyway.
+
+[01:30:47] Art Bell:  
+It's almost like you've got to know somebody.
 
 [01:30:49] Art Bell:  
 Anyway, what's up?

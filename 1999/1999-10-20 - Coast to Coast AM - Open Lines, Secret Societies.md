@@ -3233,7 +3233,7 @@ Oh, are you really?
 Yeah.
 
 [02:25:39] Caller 22:  
-A very enlightened individual. I enjoy his work. Half of the things on there are far fetched, but some of the things on there are nowadays. And well, I'll tell you, he deals.
+A very enlightened individual. I enjoy his work. Half of the things on there are far fetched, but some of the things on there are nowadays.
 
 [02:25:53] Art Bell:  
 Chris Carter deals with the edge of reality. In other words, I've been on a couple of his programs, and let me tell you that I think I said this once before on the air. In the show that I was on, I was privileged to be on. It was about somebody who had a disease from the Gulf War, and in the original script they called it what it really is called Mycoplasma incognitus, and that was in the original script they sent me. And when I got up to Canada to do the shoot, they had changed the name of the disease.

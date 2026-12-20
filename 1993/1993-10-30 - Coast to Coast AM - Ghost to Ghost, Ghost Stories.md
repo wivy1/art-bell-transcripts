@@ -1454,7 +1454,7 @@ Yeah. Okay. And about that time, the dogs shut up, and the whole neighborhood we
 Yes.
 
 [01:50:53] Caller 24 (Alan):  
-And all of a sudden, it transformed into man. He was Egyptian, said his name was Ptolemy, which I found out was a real-he's an Egyptian astrologer, mathematician named Ptolemy lived back in 300 AD or something like that. And he told us that what he was, who he was, and everything, and that things like this would happen, and sooner or later he would tell us why and show us why. And ever since then, we like have dreams about him and everything, and it's real weird because we like be dreaming.
+And all of a sudden, it transformed into man. He was Egyptian, and he said his name was Ptolemy, which I found out was a real-he's an Egyptian astrologer, mathematician named Ptolemy lived back in 300 AD or something like that. And he told us that what he was, who he was, and everything, and that things like this would happen, and sooner or later he would tell us why and show us why. And ever since then, we like have dreams about him and everything, and it's real weird because we like be dreaming.
 
 [01:51:36] Art Bell:  
 So, in other words, he's never really left you,
@@ -1661,7 +1661,7 @@ Anyway, my husband had had commando training. I knew he was going into battle in
 Sure
 
 [02:06:20] Caller 28 (Margaret):  
-I went with a friend of mine down to Alfarra Street, and I didn't I don't believe in fortune telling or anything. Well, maybe I do a little bit now. But anyway, then we went into this fortune teller, and she was listening to a young girl who was there with a sailor, she was through, I said, "Well, I didn't want to rush her or anything, you know." And she says, "Well, that's okay. She all she wanted was find out whether the boy liked her or something like that, you know."
+I went with a friend of mine down to Alfarra Street, and I didn't I don't believe in fortune telling or anything. Well, maybe I do a little bit now. But anyway, then we went into this fortune teller, and she was listening to a young girl who was there with a sailor. And after she was through, I said, "Well, I didn't want to rush her or anything, you know." And she says, "Well, that's okay. She all she wanted was find out whether the boy liked her or something like that, you know."
 
 [02:06:57] Art Bell:  
 Sure.

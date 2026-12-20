@@ -440,7 +440,7 @@ I know your book is out, and I want to thank you for the autographed copy.
 The book is doing unbelievably well. We're getting thousands of supportive emails.
 
 [00:23:50] Art Bell:  
-And the title? The title of the book?
+And the title of the book?
 
 [00:23:52] Jonathan Reed:  
 Is Link: An Extraterrestrial Odyssey.
@@ -449,7 +449,7 @@ Is Link: An Extraterrestrial Odyssey.
 Link: An Extraterrestrial Odyssey. All right.
 
 [00:23:58] Jonathan Reed:  
-But I didn't come on here to sell the book. That's right. Came on to say is that you know my encounter did change my life, as I'm sure it does many many people who walk through these doors, and you can never again go back because once you've seen this, it changes you forever.
+But I didn't come on here to sell the book. That's right. What I came on to say is that, you know, my encounter did change my life, as I'm sure it does many many people who walk through these doors, and you can never again go back because once you've seen this, it changes you forever.
 
 [00:24:19] Art Bell:  
 Forever, of course, it does.

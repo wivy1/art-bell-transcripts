@@ -1375,7 +1375,7 @@ In a moment, it will begin.
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll-free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:13:19] Art Bell:  
-Indeed, so Bob in Nipomo in a moment in his fast blast definitely demonstrates the delusional influence the Archons are obviously having your dog, and now the example I spoke of from Bob in Nipomo. Bob says, "Oh, now, now I get it, Art. You put down Christianity because you want to convert people to Winka. That's W W-I-N-K-A. Your wife's religion and your own question mark, and you attack your listeners like with me. You wanted me to date a woman, a Wicca, whose daughter looked just like her." You see, we have obvious archon influence there.
+Indeed, so Bob in Nipomo in a moment in his fast blast definitely demonstrates the delusional influence the Archons are obviously having your dog, and now the example I spoke of from Bob in Nipomo. Bob says, "Oh, now, now I get it, Art. You put down Christianity because you want to convert people to Winka. That's W-I-N-K-A. Your wife's religion and your own question mark, and you attack your listeners like with me. You wanted me to date a woman, a Wicca, whose daughter looked just like her." You see, we have obvious archon influence there.
 
 [02:14:18] John Lash:  
 There's some archon interference is always with us.
