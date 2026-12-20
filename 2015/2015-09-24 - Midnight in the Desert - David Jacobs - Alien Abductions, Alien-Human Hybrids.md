@@ -748,7 +748,7 @@ Right. Well, it's an invasion. I'm not sure if we could actually reject it or pu
 Holy.
 
 [01:28:56] David Jacobs:  
-So I don't know if it's a war. Now there's a guy named Mike Menkin. Mike Menkin is a really good good man, and what he does is he's figured out that if they're going to control us telepathically on board a UFO or to abduct us or whatever, which they do, of course, why not put the head in a person's head in a helmet or something, or try to stop whatever energy is going into whatever going out of our brains and into their brains and vice versa, and see if you can interrupt that. And so he makes these what look like World War II aviation pilot hats, although he's got some sort of baseball type hats now and other hats that have that are that have a certain kind of filling in them, a plastic type of thing or whatever it is that abductees say actually does prevent abductions. The problem is is that you can't wear them 24/7, there's plenty of opportunities to be abducted anyway, but it gives people comfort and relief at least for a certain time. Now here's the situation. Mike is a good guy, is a great guy, and I like him a lot. But what we need is a group of heavy duty scientists who put their heads together and try to figure this thing out and try to see what kind of countermeasures we can come up with.
+So I don't know if it's a war. Now there's a guy named Mike Menkin. Mike Menkin is a really good good man, and what he does is he's figured out that if they're going to control us telepathically on board a UFO or to abduct us or whatever, which they do, of course, why not put the head in a person's head in a helmet or something, or try to stop whatever energy is going into whatever going out of our brains and into their brains and vice versa, and see if you can interrupt that. And so he makes these what look like World War II aviation pilot hats, although he's got some sort of baseball type hats now and other hats that have that are that have a certain kind of filling in them, a plastic type of thing or whatever it is that abductees say actually does prevent abductions. The problem is is that you can't wear them 24/7, there's plenty of opportunities to be abducted anyway, but it gives people comfort and relief at least for a certain time. Now here's the situation. Mike is a good guy, he's a great guy, and I like him a lot. But what we need is a group of heavy duty scientists who put their heads together and try to figure this thing out and try to see what kind of countermeasures we can come up with.
 
 [01:30:23] Art Bell:  
 Professor, Tina in Oregon says, "Well, we're screwed. What a brilliant way to take over a planet! I wonder how many in power are hubrids."
@@ -829,7 +829,7 @@ It'd be Professor Jacobs, actually.
 Oh, I'm sorry, Professor Jacobs. Did you ever run into any of your abductees that were able to maybe stop the phenomenon by invoking Christ?
 
 [01:39:35] David Jacobs:  
-No, that question comes up every once in a while. Nobody has been able to stop it by invoking any religious figure, and of course, this cuts across all religions and all races and all everybody's. But invoking the name of a religious person is has meant nothing so far.
+No, that question comes up every once in a while. Nobody has been able to stop it by invoking any religious figure, and of course, this cuts across all religions and all races and all everybody's. But invoking the name of a religious person has meant nothing so far.
 
 [01:39:54] Art Bell:  
 Doesn't work. Okay,

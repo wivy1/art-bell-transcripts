@@ -148,7 +148,7 @@ He says it was entirely his idea, and that nobody pressured him, nobody influenc
 Leslie, this is just asking for your opinion as a reporter. But you know the reason he gave is he didn't want to panic the populace. Okay, fair enough. And I, you know, I think that something like that could panic the populace if the government had hardcore evidence that something from somewhere else was in our skies at any given time. Is it your opinion that for the very same reason they would probably make the very same decision?
 
 [00:18:09] Leslie Kean:  
-Yes, Art. It actually. I. And I don't know if that's your opinion, but yes, it is my opinion. It is. And there may be even be some wisdom in that opinion. You know, I don't know.
+Yes, Art. It actually. I. And I don't know if that's your opinion, but yes, it is my opinion. It is. And there may even be some wisdom in that opinion. You know, I don't know.
 
 [00:18:19] Art Bell:  
 There may be. There may be.
@@ -166,7 +166,7 @@ And so he I don't think he felt that you know saying he'd seen a UFO would help 
 Well, times certainly are changing, but not that much. And I really feel, and I've said this again and again, despite other people's protests on the subject, that they just wouldn't make it public. Leslie, the Brookings Institution did a big study on this, and they kind of said the same thing that if we had hard evidence of aliens being here, it would probably better be kept secret.
 
 [00:19:47] Leslie Kean:  
-Right, especially if they would have to say that they're here, and we have we can't do anything about it, and we have no power, and they have better technology than we do. And that's it. Good night. You know, end of story. Don't think any government wants to admit something like that.
+Right, especially if they would have to say that they're here, and we can't do anything about it, and we have no power, and they have better technology than we do. And that's it. Good night. You know, end of story. Don't think any government wants to admit something like that.
 
 [00:20:05] Art Bell:  
 How did he imagine that his now admitting this would affect the whole story?
@@ -343,7 +343,7 @@ And my wife and I thought about it, Leslie, really, really, really hard before I
 Was that as big as the one in Phoenix?
 
 [00:29:59] Art Bell:  
-That's subjective, but it was monstrous. And when it went over, the moon went away, the stars went away, and then I watched it cross the entire valley. It was deadly - it - absolutely silent, about 150 feet above me, no sound whatsoever, no propulsion system of any kind. It wasn't flying; could have been doing more than about 30 miles an hour, so it was floating, or if you wish, defying gravity, whichever.
+That's subjective, but it was monstrous. And when it went over, the moon went away, the stars went away, and then I watched it cross the entire valley. It was deadly, absolutely silent, about 150 feet above me, no sound whatsoever, no propulsion system of any kind. It wasn't flying; could have been doing more than about 30 miles an hour, so it was floating, or if you wish, defying gravity, whichever.
 
 [00:30:26] Leslie Kean:  
 Sounds just like what they described. In fact, when I talked to Symington, he kept emphasizing the silent part of it. How absolutely phenomenal that the dead silence was, and how that made him feel that it could not possibly be one of ours. We just don't have technology like that.

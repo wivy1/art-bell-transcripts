@@ -2622,7 +2622,13 @@ And I just looked at the clock. I know it's coming up break time, and
 You've got enough time.
 
 [03:14:23] Caller 10:  
-It's going to take me a few minutes because, well, condense it. Well, I'll try. What I experienced was, and maybe Ellen can help me with this. I don't know if it was an abduction experience or if it was actually a dream, or actually was a sequence of dreams. Within one night, I had what I thought was a dream that I would wake up, go back to sleep, pick up exactly where I left off. This happened four times in a row, within the same night, and I've never talked to anybody that's had that happen before. I used to try to make it happen, you know, and that was unsuccessful. But it had to do with, you know, actually some government technology and UFOs and stuff. I'm trying to condense this here. There's an acronym that I want to tell you, and if anybody knows what this means or has experienced it, I think.
+It's going to take me a few minutes because...
+
+[03:14:27] Art Bell:  
+Well, condense it for us.
+
+[03:14:29] Caller 10:  
+Well, I'll try. What I experienced was, and maybe Ellen can help me with this. I don't know if it was an abduction experience or if it was actually a dream, or actually was a sequence of dreams. Within one night, I had what I thought was a dream that I would wake up, go back to sleep, pick up exactly where I left off. This happened four times in a row, within the same night, and I've never talked to anybody that's had that happen before. I used to try to make it happen, you know, and that was unsuccessful. But it had to do with, you know, actually some government technology and UFOs and stuff. I'm trying to condense this here. There's an acronym that I want to tell you, and if anybody knows what this means or has experienced it, I think.
 
 [03:15:42] Art Bell:  
 What is it?
