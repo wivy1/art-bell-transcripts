@@ -82,10 +82,10 @@ Okay, buddy, it's recorded number 56.
 56\. Thank you, sir. Art, pleasure talking to you, and you have a great new year.
 
 [00:16:08] Art Bell:  
-You too. Take care. Yes, that new year is rapidly approaching, and let's see. First-time caller line. You're on the air. Good morning.
+You too. Take care. Yes, that new year is rapidly approaching, and let's see. First-time caller line. You're on the air.
 
 [00:16:18] Caller 2 (Dan):  
-I thought this was the wild card line.
+Good morning. I thought this was the wild card line.
 
 [00:16:21] Art Bell:  
 Oh, you're absolutely right. I'm sorry. It is, of course.
