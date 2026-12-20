@@ -1388,7 +1388,7 @@ My question here tonight is: earlier we had talked about this idea that informat
 Ooh, interesting.
 
 [02:23:14] Nassim Haramein:  
-Very good. Absolutely, it does do that. It does predict that this kind of stuff can happen, and it has been somewhat achieved by various experiments, some in Australia, the Sydney universities, where they were able to teleport photons of a laser beam and so on. So it actually is in the works as well. This beam me up, Scotty thing could be a possibility. Absolutely, and as well, you know what, Art? You know, some callers were talking about psychic phenomena and so on. It, you know, this new view of the universe where there's this field of information that connects us all, all of a sudden, like starts to explain phenomena that have been in the folklore all, you know, for hundreds of years about people being able to remote view places they've never been at,
+Very good. Absolutely, it does do that. It does predict that this kind of stuff can happen, and it has been somewhat achieved by various experiments, some in Australia, the Sydney universities, where they were able to teleport photons of a laser beam and so on. So it actually is in the works as well. This beam me up, Scotty thing could be a possibility. Absolutely, and as well, you know what, Art? You know, some caller earlier, we were talking about psychic phenomena and so on. It, you know, this new view of the universe where there's this field of information that connects us all, all of a sudden, like starts to explain phenomena that have been in the folklore all, you know, for hundreds of years about people being able to remote view places they've never been at,
 
 [02:24:15] Art Bell:  
 Yes,

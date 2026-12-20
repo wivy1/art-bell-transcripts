@@ -850,7 +850,7 @@ Thank you, Art. It's an honor to be able to talk to you tonight, and also Profes
 Barbara.
 
 [02:10:01] Caller 19 (Barbara):  
-And put-
+We let them put the unit-
 
 [02:10:02] Art Bell:  
 Barbara. Barbara, do you know what it was?

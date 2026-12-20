@@ -260,7 +260,10 @@ Sure.
 There, there might be some some hair that somebody's analyzed. There might be this or that. But, you know, we by now it seems to me in the hunt for Bigfoot, we ought to have, we ought to have a dead Bigfoot,
 
 [00:47:31] Peter von Puttkamer:  
-Right? Well, of course,
+Right.
+
+[00:47:32] Art Bell:  
+Well, of course.
 
 [00:47:33] Art Bell:  
 Unless unless Peter, they're not fully in. I how would I put it? Fully in this dimension is that a way to put it?

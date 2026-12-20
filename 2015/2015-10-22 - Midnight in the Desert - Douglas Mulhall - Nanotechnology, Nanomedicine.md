@@ -1474,7 +1474,7 @@ Have your doctors talked to you about retinal replacement with synthetic retina?
 Not really, no.
 
 [02:11:58] Douglas Mulhall:  
-Well, you should talk to somebody because there are retinal replacements, it's all been done with the FDA. There have been clinical trials done on it, and that's one of the solutions for glaucoma sufferers.
+Well, you should talk to them about it because there are retinal replacements, it's all been done with the FDA. There have been clinical trials done on it, and that's one of the solutions for glaucoma sufferers.
 
 [02:12:09] Caller 9 (George):  
 And you think that would help bring vision back?

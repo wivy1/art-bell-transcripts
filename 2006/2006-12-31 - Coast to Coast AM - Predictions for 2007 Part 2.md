@@ -1302,7 +1302,13 @@ Thank you, sir.
 But I'm telling you right now, there are people researching, and if it turns out that Adrienne Shelly was an unknown, wasn't an actress, you know, it's going back to a bonk.
 
 [01:33:28] Caller 32 (Keith):  
-I hear you. I hear you. All right. All right. I like the thing right now. Eight for eight. Anyway.
+I hear you. I hear you.
+
+[01:33:30] Art Bell:  
+All right, all right.
+
+[01:33:31] Caller 32 (Keith):  
+I like to think right now I'm eight for eight anyway.
 
 [01:33:33] Art Bell:  
 All right.

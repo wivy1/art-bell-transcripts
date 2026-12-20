@@ -67,7 +67,7 @@ No, no, not that I know of.
 Do you hate me?
 
 [00:14:24] Caller 1:  
-Absolutely not. I've enjoyed listening to you a little bit streaming on the internet from Los Angeles over the weekend. And
+Absolutely not. I've enjoyed listening to you. I listened to you a little bit streaming on the internet from Los Angeles over the weekend. And
 
 [00:14:33] Art Bell:  
 Oh man, did you hear from L.A.? Huh?

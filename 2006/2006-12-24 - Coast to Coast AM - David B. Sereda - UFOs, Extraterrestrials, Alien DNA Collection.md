@@ -551,7 +551,10 @@ Yeah, I know
 An absolute state of shock, and I can tell you it was enough that the moon and the stars above me disappeared. But it wasn't just that. I saw the craft close enough so that I could see what appeared to be a metallic skin to it. So I don't know. I guess they appear in different sizes, different forms, different shapes. Although certainly in recent years the triangle has been very prolific.
 
 [01:17:15] David B. Sereda:  
-The triangle has been very prolific, and I wonder. I once again, when you think of you know trigonometry, Pythagorean triangles, and the great pyramids and the triangular sides of the pyramids, if this is a sign of who they are. I mean, that's one good guess.
+The triangle has been very prolific, and I wonder. I once again, when you think of you know trigonometry, Pythagorean triangles, and the great pyramids and the triangular sides of the pyramids, if this is a sign of who they are. I mean -
+
+[01:17:31] Art Bell:  
+That's one good guess.
 
 [01:17:32] David B. Sereda:  
 Well, some people say that the cornerstone, the chief capstone on the great pyramid, is going to return upon their arrival, and that capstone is not only a symbol, but it may even be the shape of their some of their craft themselves, and that's where they would land. And

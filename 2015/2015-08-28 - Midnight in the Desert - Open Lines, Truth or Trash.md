@@ -981,7 +981,13 @@ It is, yes, actually. Okay. You have a story.
 All right, my story is about five years ago. I had real bad insomnia problem, and I was laying on my bed trying to go to sleep. It was about two thirty in the morning, and all of a sudden, I felt like this presence in the room. I just I felt like someone was watching me, and then the next thing I know, at the end of my bed, right next to my feet, I looked down right as I felt pressure at the end of the bed, and the bed actually had an indentation in it where it looked like someone was sitting on the bed, but there was I couldn't see anybody at all. It freaked me out. I mean, I was believe me, I didn't go to sleep for the rest of the night. I got up, I looked around all the house. There was nobody there.
 
 [00:39:47] Art Bell:  
-Okay. Is that it, or is there more?
+Okay.
+
+[00:39:48] Caller 18 (James):  
+But I swear to God.
+
+[00:39:49] Art Bell:  
+Is that it, or is there more?
 
 [00:39:52] Caller 18 (James):  
 That's it.

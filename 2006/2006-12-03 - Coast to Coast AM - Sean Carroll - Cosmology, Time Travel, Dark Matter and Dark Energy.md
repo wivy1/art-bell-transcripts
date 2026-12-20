@@ -27,7 +27,10 @@ That's good. I've been listening to you for a long time, and I'm really happy to
 I'm not. Well, actually, I have heard the title somewhere. But go ahead.
 
 [00:25:47] Caller 1 (Jamie):  
-Okay. Well, it was really compelling to me that I just never really looked at this before, but I mean, there was some crazy things in there that just made me think, and think about what.
+Okay. Well, it was really compelling to me that I just never really looked at this before, but I mean, there was some crazy things in there that just made me think.
+
+[00:26:00] Art Bell:  
+Think about what?
 
 [00:26:01] Art Bell:  
 Well, what did you think about?
