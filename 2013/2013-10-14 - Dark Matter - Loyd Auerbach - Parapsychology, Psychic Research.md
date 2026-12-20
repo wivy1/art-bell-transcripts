@@ -388,7 +388,7 @@ Yeah, yeah, yeah. Ever since the very beginning of my career, yeah, and even bef
 I would think on what, a consultation basis?
 
 [00:40:28] Loyd Auerbach:  
-I've consulted with a bunch of shows. I very often get interviewed for new shows and some of the other you know. I just did a Japanese public broadcasting show on ghosts a couple weeks ago. So we did a segment at a location, haunted location here. So you know, I often go to the locations and kind of talk about the places and even do a little investigation sometimes for the show. But I have consulted with shows behind the scene and not just you know there have been a few non reality shows that I've consulted with. Consulted on an episode of L.A. Law many many years ago.
+I've consulted with a bunch of shows. I very often get interviewed for news shows and some of the other you know. I just did a Japanese public broadcasting show on ghosts a couple weeks ago. So we did a segment at a location, haunted location here. So you know, I often go to the locations and kind of talk about the places and even do a little investigation sometimes for the show. But I have consulted with shows behind the scene and not just you know there have been a few non reality shows that I've consulted with. Consulted on an episode of L.A. Law many many years ago.
 
 [00:41:02] Art Bell:  
 Oh no kidding.

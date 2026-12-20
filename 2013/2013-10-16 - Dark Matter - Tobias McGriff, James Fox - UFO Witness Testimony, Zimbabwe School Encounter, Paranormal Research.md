@@ -69,7 +69,7 @@ Yeah, actually, you know, another part of the story is I was originally schedule
 Oh, yeah, that's correct. Oh, right. This is even more important, folks. He was originally scheduled for the 22nd, and they called your publicist and really quickly switched you into just the day before we were going to have you. Is that accurate?
 
 [00:24:15] Tobias McGriff:  
-That's accurate. Yeah, it's and it's when I was listening to the show last night, I caught the first the intro that you did, and when you used the word coincidence over and over again, the thing that kept coming to my mind was a you know coincidence is what you have left over when you apply a bad theory.
+That's accurate. Yeah, it's and it's when I was listening to the show last night, I caught the first the intro that you did, and when you used the word coincidence over and over again, the thing that kept coming to my mind was, you know, a coincidence is what you have left over when you apply a bad theory.
 
 [00:24:34] Art Bell:  
 Yeah, that's right. That's right. So you know, over there, I'm told there are no coincidences, and yet I'm sure that's how this would be explained or attempted to be explained. Anyway, I thought it was a lame move, and the fact of matter is, you had nothing to do with it. None of this should be directed toward you at all. If they want to poach guests, then I guess they're going to do it. But when they do, they're going to hear from me.

@@ -1481,7 +1481,7 @@ Yes, but there was this one thing.
 What's that?
 
 [01:49:42] Caller 19 (Marianne):  
-I felt all of a sudden like I was flying, and there was this-I felt like I was being held along, and there was this beautiful face with this great big smile with all these beautiful white teeth, which I will never forget.
+I felt all of a sudden like I was flying, and there was this-I felt like I was being helped along, and there was this beautiful face with this great big smile with all these beautiful white teeth, which I will never forget.
 
 [01:50:02] Albert Taylor:  
 That is wonderful.

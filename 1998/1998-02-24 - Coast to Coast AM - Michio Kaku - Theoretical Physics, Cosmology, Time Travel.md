@@ -242,7 +242,7 @@ That's the rate at which they spin. And we think that at the very center, the ey
 Yes.
 
 [00:25:50] Michio Kaku:  
-We think that's where the wormhole may be. And there's some debate about how stable they are. Some physicists believe that they open up, but they're not stable, so you can't use them to go across space and time, like in Contact. Right. Others believe they can be stabilized. Okay. And physicists are inventing different mechanisms, I wish, to stabilize these things so that a human may be able to fall right through these things in the same way that Alice went through the looking glass.
+We think that's where the wormhole may be. And there's some debate about how stable they are. Some physicists believe that they open up, but they're not stable, so you can't use them to go across space and time, like in Contact. Right. Others believe they can be stabilized. Okay. And physicists are inventing different mechanisms by which to stabilize these things so that a human may be able to fall right through these things in the same way that Alice went through the looking glass.
 
 [00:26:19] Art Bell:  
 Oh, wait a minute now! You're working on ways to stabilize wormholes within black holes, or to create actually a black hole with a wormhole.

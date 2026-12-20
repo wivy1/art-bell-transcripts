@@ -905,7 +905,7 @@ Yes, I mean, again, again, there's a chapter in my book about animals, and I can
 Very strong.
 
 [00:59:44] James Van Praagh:  
-I had a demonstration once with 400, 500 people, and I went to this girl in the second row of the auditorium, and I said, "There's a lady standing here." And I said, "She's a grandmother," and she's from the mother side of the family. And I said, "This is a very odd thing," but she's giving you a cat, and it's a black and white cat, and she's handing this cat to you, and the girl broke down. I mean, completely broke down in tears. And I said, "What is the matter?" And she said, "When I was standing in line to come in here, I concentrated on my little cat. The cat got died last week. I had to put the cat down, and I just wanted to communicate with her."
+I had a demonstration once with 400, 500 people, and I went to this girl in the second row of the auditorium, and I said, "There's a lady standing here." And I said, "She's a grandmother," and she's from the mother side of the family. And I said, "This is a very odd thing," but she's giving you a cat, and it's a black and white cat, and she's handing this cat to you, and the girl broke down. I mean, completely broke down in tears. And I said, "What is the matter?" And she said, "When I was standing in line to come in here, I concentrated on my little cat. The cat that died last week. I had to put the cat down, and I just wanted to communicate with her."
 
 [01:00:22] Art Bell:  
 Yeah, I absolutely understand that. Boy, do I understand that.
@@ -1337,7 +1337,7 @@ Thank you.
 And James, I think what you do is so wonderful. I have a question. I lost someone several years ago. Suddenly, they died in their sleep. They weren't ill. There was no indication. I've always wondered about the consciousness or the effect of that suddenness when they died in moving on to the other world.
 
 [01:22:51] James Van Praagh:  
-It depends always on the type of death that happens and how the current takes place. You see, the type of death it is. If it's a death like a sudden death, it's very different than someone who's been ill for a long period of time. In this situation, where this person died in their sleep, more than likely they would kind of have a. They'd wake up, and around them would be most relatives or friends who they knew on the earth, who they had a strong love bond with, a love you know very connected with, and they will greet them and bring them over. Many times it happens when people pass in their sleep.
+It depends always on the type of death that happens, how the occurrence takes place. You see, the type of death it is. If it's a death like a sudden death, it's very different than someone who's been ill for a long period of time. In this situation, where this person died in their sleep, more than likely they would kind of have a. They'd wake up, and around them would be most relatives or friends who they knew on the earth, who they had a strong love bond with, a love you know very connected with, and they will greet them and bring them over. Many times it happens when people pass in their sleep.
 
 [01:23:25] Caller 2 (Trish):  
 It just seems like the adjustment period. Even though being ill would be hard, the adjustment period would help you.
@@ -1610,7 +1610,7 @@ Yeah, that's why being a broadcaster has the responsibility.
 Like being a psychic, huh?
 
 [01:33:30] James Van Praagh:  
-Exactly, because what you put out there, you know, you know, you'll put out into the consciousness of people, and that's you know, it will get out there. I mean, that's why even movies that are shown, like these horrible, violent movies, that stuff exists. Thoughts have been created, you know, to create that picture, that image. Thought went into it, and that thought remains somewhere. That thought, the energy remains somewhere. That negative stuff, but it's around the earth.
+Exactly, because what you put out there, you know, you know, you'll put out into the consciousness of people, and that's you know, it will get out there. I mean, that's why even movies that are shown, like these horrible, violent movies, that stuff exists. Thoughts have been created, you know, to create that picture, that image. Thought went into it, and that thought remains somewhere. That force, that energy remains somewhere. That negative stuff, but it's around the earth.
 
 [01:33:56] Art Bell:  
 Have you, as a psychic, as a medium, spiritual medium, have you ever had a glimpse yourself into the apparent future of the globe, of the world, where we're headed?

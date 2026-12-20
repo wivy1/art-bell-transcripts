@@ -296,7 +296,7 @@ It's by far the largest radio antenna in the world, radio telescope.
 That's astounding. In fact, it's so big that if I understood what I saw correctly, the dish itself does not move, but the feed horn moves.
 
 [00:25:39] Seth Shostak:  
-That's what happens. Indeed, it sits there, and the receivers move back and forth at the focus.
+That's what happens, indeed. The dish sits there, and the receivers move back and forth at the focus.
 
 [00:25:44] Art Bell:  
 That's remarkable. Now, I suppose there's a slight sacrifice because you're not always at the center of the parabolic point. Is that correct?
@@ -1022,13 +1022,13 @@ Pioneer. One of them had a CD on it, I think, or maybe not a CD, but no, a recor
 Yeah.
 
 [01:18:00] Art Bell:  
-Think that was a wise idea?
+Do you think that was a wise idea?
 
 [01:18:01] Seth Shostak:  
-Oh, I think it was a very interesting thing to do, and you know it didn't cost much money or anything. The Pioneer 10 and 11 plaques were the first to go out, and they had these you know these sort of license plates glued onto the side, sort of a greeting card. Yes. To any aliens, you know, hey, look, this is what we look like. There's a picture of a couple of nudie cuties on there, and so forth. But
+Well, I think it was a very interesting thing to do, and you know it didn't cost much money or anything. The Pioneer 10 and 11 plaques were the first to go out, and they had these you know these sort of license plates glued onto the side, sort of a greeting card. Yes. To any aliens, you know, hey, look, this is what we look like. There's a picture of a couple of nudie cuties on there, and so forth. But
 
 [01:18:21] Art Bell:  
-Wouldn't it, in effect, I guess we have to back up a little bit. In the movie Contact, you may recall that there was a debate raging about whether anybody with technology sufficiently advanced to make us look like we're an ant hill would be, by definition, a friend foe? Is it fair to conclude that with scientific advancement far beyond ours, there would be social advancement in what we would consider a positive direction? Is that reasonable to conclude, or is that unsafe to conclude?
+Wouldn't it, in effect, I guess we have to back up a little bit. In the movie Contact, you may recall that there was a debate raging about whether anybody with technology sufficiently advanced to make us look like we're an ant hill would be, by definition, a friend or foe? Is it fair to conclude that with scientific advancement far beyond ours, there would be social advancement in what we would consider a positive direction? Is that reasonable to conclude, or is that unsafe to conclude?
 
 [01:19:08] Seth Shostak:  
 Yeah, that I don't know. A lot of people have said that. Carl Sagan himself has said that, but it may just be whistling in the dark. I mean, I think that a lot of people of the 19th century, for example, if you could suddenly transport them to the end of the 20th century, you know, contemporary times, they might be amazed by our technology, but they would probably think that our manners and general cultural behavior, where we're considerably inferior to their own. Yeah, yes, indeed. Yeah,
@@ -1049,7 +1049,7 @@ Well, I think that there's probably a range. I'm sure there are aggressive peopl
 Understood.
 
 [01:20:13] Seth Shostak:  
-But in the movies, know, the aliens always come here, and of course, a lot of folks think that they have as well. The ones you tend to meet are usually the aggressive ones. I mean, think of the Incas in 1532 when they met their first Spaniards. They didn't meet your average friendly Spaniard selling fish on the streets. They met the very aggressive guys who got into ships to come over and you know check out their gold supplies. So, I think that you have to keep in mind that the aliens that might come to you probably aren't the typical aliens. So there's that, but we're not in that business, and we're just trying to pick up radio signals. And I think that signals which have to be deliberately sent for you to hear are more likely to come from a sort of an enlightened
+But in the movies, know, the aliens always come here, and of course, a lot of folks think that they have as well. The ones you tend to meet are usually the aggressive ones. I mean, think of the Incas in 1532 when they met their first Spaniards. They didn't meet your average friendly Spaniard selling fish on the streets. They met the very aggressive guys who got into ships to come over and you know check out their gold supplies. So, I think that you have to keep in mind that the aliens that might come to you probably aren't the typical aliens. So there's that, but we're not in that business, and we're just trying to pick up radio signals. And I think that signals which have to be deliberately sent for you to hear are more likely to come from a sort of an enlightened society.
 
 [01:20:59] Art Bell:  
 Boy, one would hope so, but if you look at all of our world's history, every time a very advanced civilization has encountered a very much less advanced civilization, they have either killed them, enslaved them, or in some other way done harm to them, or ruined their culture, or absorbed them, or, in other words, not much good historically has occurred in that arena.
@@ -1238,7 +1238,7 @@ All right, that's good. All right, so it's not a lot of money, and you know ther
 Right. Well, I mean, I've already said that I don't think they are here, and I think perhaps more to the point, the people that are supporting SETI kind of concur with that, and so you know they're voting with their checkbooks, as it were. They think that this is a better bet, but you know there are other people who believe that. Gosh, you know, we just have to look in the backyard or someplace like that, and they're free to do their thing as well, of course.
 
 [01:33:44] Art Bell:  
-Right. And I would say: that you are an incredibly important portion of the bet, and without you, it wouldn't be much of a bet at all, in my opinion. In other words, SETI is very, very important, and I don't think we can conclude that contact will occur in any specific way. And listening for contact seems to me to be a no-brainer. I mean, whatever else you do, optically looking for things, even assuming they might be here, looking for them here, you still listen. Why would you do only one thing, to the exclusion of others? Wouldn't make sense, would it?
+Right. And here's what I would say: that you are an incredibly important portion of the bet, and without you, it wouldn't be much of a bet at all, in my opinion. In other words, SETI is very, very important, and I don't think we can conclude that contact will occur in any specific way. And listening for contact seems to me to be a no-brainer. I mean, whatever else you do, optically looking for things, even assuming they might be here, looking for them here, you still listen. Why would you do only one thing, to the exclusion of others? Wouldn't make sense, would it?
 
 [01:34:26] Seth Shostak:  
 Nope. I agree with you 100.
@@ -1373,7 +1373,7 @@ Okay. So my question is, if you had a budget and you were going to try and uncov
 Geez, that's a good question. I first think I would like to investigate more thoroughly the government and its cover-ups. If I was going to use something like SETI, I think I would tilt it more towards the Earth.
 
 [01:40:28] Art Bell:  
-Well, all you would hear is a bunch of noise, man generated noise.
+Well, all you would hear is a bunch of Earth noise, man-generated noise.
 
 [01:40:33] Caller 3 (Scott):  
 I thought about that. I didn't know if there was a way to separate all the mumbo jumbo because there sure is a lot of noise here on Earth.
@@ -1472,7 +1472,7 @@ One and three.
 You're right in the middle.
 
 [01:44:09] Art Bell:  
-Huh. All right. Very quickly, maybe we've got for one more before the bottom. They are east of the Rockies. You're on the air with Seth and Art.
+Huh. All right. Very quickly, maybe we've got time for one more before the bottom of the hour. East of the Rockies, you're on the air with Seth and Art.
 
 [01:44:19] Caller 5:  
 Hi. Hi.
@@ -1730,7 +1730,7 @@ Yeah, you know that name?
 I don't.
 
 [02:04:27] Art Bell:  
-He examines at the level, crop circle. In other words, the actual crops themselves, and the only way he can duplicate in what appears to be a real crop circle is by microwave, and even that doesn't quite duplicate the molecular changes that occur in this wheat that's laid flat.
+He examines at the molecular level, crop circle. In other words, the actual crops themselves, and the only way he can duplicate in what appears to be a real crop circle is by microwave, and even that doesn't quite duplicate the molecular changes that occur in this wheat that's laid flat.
 
 [02:04:48] Caller 8 (Richard):  
 Yeah.
@@ -1769,7 +1769,7 @@ The talk station.
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [02:07:07] Art Bell:  
-Yes, indeed, my guest is Dr. Seth Shostak, and he's a scientist at SETI in Mountain View, California. The search for extraterrestrial intelligence is indeed a rare opportunity and very much of an honor for me to speak to him. And now you can speak to him. We've got the lines though they are utterly jammed. If you can get in, we'd love to hear from you, and we'll get right back to him.   If you are fascinated by what you are hearing, intrigued, then go on up to my website right now. Make it on up there. It's `www.artbell.com`. Scroll down the list until you get to the guest area. You will see the name Seth Shostak there. Click on it. Go ahead and click on it, and you will go whizzing over to SETI website, and there you can read about and learn much more about what SETI is doing. It is certainly a fascinating endeavor, and as I said earlier, if I wasn't doing this, I would-that would be my definitely would be my second choice. So you've got a good job, Seth. You said that we just looked back about 95% of lookback time. That means 95% of the way to about fifteen billion years, roughly. Yeah. If we were able to look back past the first or the excuse me, well, I guess the first object, which—or you could think of it as the last object that could be seen. What would be there?
+Yes, indeed, my guest is Dr. Seth Shostak, and he's a scientist at SETI in Mountain View, California. The search for extraterrestrial intelligence is indeed a rare opportunity and very much of an honor for me to speak to him. And now you can speak to him. We've got the lines open, though they are utterly jammed. If you can get in, we'd love to hear from you, and we'll get right back to him.   If you are fascinated by what you are hearing, intrigued, then go on up to my website right now. Make it on up there. It's `www.artbell.com`. Scroll down the list until you get to the guest area. You will see the name Seth Shostak there. Click on it. Go ahead and click on it, and you will go whizzing over to SETI website, and there you can read about and learn much more about what SETI is doing. It is certainly a fascinating endeavor, and as I said earlier, if I wasn't doing this, I would-that would be my definitely would be my second choice. So you've got a good job, Seth. You said that we just looked back about 95% of lookback time. That means 95% of the way to about fifteen billion years, roughly. Yeah. If we were able to look back past the first or the excuse me, well, I guess the first object, which—or you could think of it as the last object that could be seen. What would be there?
 
 [02:09:05] Seth Shostak:  
 Well, we can see farther back than that galaxy that was reported in the news today, yesterday, whenever. We can look back to the glow left over from the Big Bang. You know about that? That was found in the 1960s. And when you're looking at that, you're looking at the universe when it was only 300,000 years old. And given the fact that it's you know on the order of 15 billion years old now, that's a lot more than 95 percent of the way back.
@@ -2168,7 +2168,7 @@ I don't mind. I'm Jewish.
 Oh, I see. Okay, okay. Next. I was wondering, has there been any? Has there ever been any kind of attempt to send a radio signal, a beam out into space using like a tachyon, you know, a tachyon pulse type source?
 
 [02:38:50] Seth Shostak:  
-Well, Dave, you know, tachyons were sort of hypothesized. Tachyons, for those who don't know, is a kind of particle that would go faster than light. So they would be great if you could find those guys and somehow harness them for transmitting messages, the trouble with tachyons is, as I know, nobody's ever found a tachyon. So,
+Well, Dave, you know, tachyons were sort of hypothesized. Tachyons, for those who don't know, is a kind of particle that would go faster than light. So they would be great if you could find those guys and somehow harness them for transmitting messages, the trouble with tachyons is, as far as I know, nobody's ever found a tachyon. So,
 
 [02:39:07] Art Bell:  
 And they stopped the accelerator that might have.

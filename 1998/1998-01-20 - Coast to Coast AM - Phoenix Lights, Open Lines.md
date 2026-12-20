@@ -7,7 +7,7 @@
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. First time callers may reach Art at area code 702-727-1222, 702-727-1222. Now, here again is Art.
 
 [00:00:48] Art Bell:  
-Once again, here I am. Good morning. Trying to get my radio legs again. I'm back from the flu, which is almost like being back from the dead. I had nigh on to a week and a half worth of fever every single day. Oh, it was bad. It was bad. It was the Australian version of the flu, and I'll tell you more about that. But it's all done. Pretty much all done. Went to the doctor, got antiviral stuff and Cillin stuff, and I'm pretty much better. Anyway, coming up in a moment, David, and we'll ask him before we use his last name, who works for a regional airline that feeds America West? He's a commercial pilot, and he saw something in Phoenix. The whole thing in Phoenix seems to be coming alive again. Anyway, one of the first things that I should do here is take care of my commercial load because I blew it off last. Last half hour shows you how my radio legs have gone. All right. Let us go now to actually, where is it? We're going to. I don't think Phoenix. Dave, welcome to the program.
+Once again, here I am. Good morning. Trying to get my radio legs again. I'm back from the flu, which is almost like being back from the dead. I had nigh on to a week and a half worth of fever every single day. Oh, it was bad. It was bad. It was the Australian version of the flu, and I'll tell you more about that. But it's all done. Pretty much all done. Went to the doctor, got antiviral stuff and Cillin stuff, and I'm pretty much better. Anyway, coming up in a moment, David, and we'll ask him before we use his last name, who works for a regional airline that feeds America West? He's a commercial pilot, and he saw something in Phoenix. The whole thing in Phoenix seems to be coming alive again. Anyway, one of the first things that I should do here is take care of my commercial load because I blew it off last half hour. It shows you how my radio legs have gone. All right. Let us go now to actually, where is it? We're going to. I don't think Phoenix. Dave, welcome to the program.
 
 [00:04:14] Caller 1 (David Johnson):  
 Hi, Art.
@@ -275,7 +275,7 @@ Oh, please! Look at California and Arizona. The people voted what they wanted th
 Yeah, but like one of your callers said, or somebody said, leaders follow; they don't really lead.
 
 [00:17:34] Art Bell:  
-Well, whoever said that is exactly right. Thank you. They-that's right. Most of the time, they do not lead. They put their finger and they put it up into the air, and they sort of test public sentiment. We have a president who definitely does that, matter of fact. And if public sentiment says do this, why generally then is driven toward doing that. It's not a totally bad trait, but it is not traditionally what the American people have known as leadership.
+Well, whoever said that is exactly right. Thank you. They-that's right. Most of the time, they do not lead. They wet their finger and they put it up into the air, and they sort of test public sentiment. We have a president who definitely does that, matter of fact. And if public sentiment says do this, why generally then is driven toward doing that. It's not a totally bad trait, but it is not traditionally what the American people have known as leadership.
 
 [00:21:44] Caller 3:  
 Hello, Art.
