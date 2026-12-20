@@ -267,7 +267,7 @@ Yeah, and then he was put to the test. He had done some very interesting things,
 [00:14:32] Art Bell:  
 Well, what can really be done, Beverly,
 
-[00:14:36] Art Bell:  
+[00:14:36] Beverly Jaegers:  
 In that field?
 
 [00:14:38] Art Bell:  
