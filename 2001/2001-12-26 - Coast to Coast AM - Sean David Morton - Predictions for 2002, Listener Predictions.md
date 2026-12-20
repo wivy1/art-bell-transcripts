@@ -1853,7 +1853,7 @@ And who are going to turn away from material civilizations we know it.
 Yeah, I see the walls coming down now,
 
 [02:27:30] Sean David Morton:  
-And that's going to be the biggest. That's going to be the biggest change that brings humanity together.
+And that's going to be the biggest change that brings humanity together.
 
 [02:27:34] Art Bell:  
 I'm kind of at the forefront of noting that change because of the kind of program I do.

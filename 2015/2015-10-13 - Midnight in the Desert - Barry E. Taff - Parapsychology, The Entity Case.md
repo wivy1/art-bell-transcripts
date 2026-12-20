@@ -776,7 +776,7 @@ This is 1970. I was dating a girl in college, upper division college. Named Shar
 Yes.
 
 [01:34:07] Barry E. Taff:  
-And the dream happened once and twice and over and over, and I'm going, this isn't good. So I said, look, I'm going to have to tell Sharon. I told her, and she was angry at me, you know, when I told her I can't see her anymore. Not for the reasons I would suspect that it scared her. She thought I was making it up because I didn't want to drive all the way out to see her. I said, look, the whole purpose is if we're dead, we're not doing anyone any good. She got very angry. I don't blame her, and she did. Relationship ended, and then time went by. She started dating someone else. Well, everything happened that I saw, except he was killed. She was badly injured. I just put myself, my ego, put me in the driver's seat. I didn't change damn thing.
+And the dream happened once and twice and over and over, and I'm going, this isn't good. So I said, look, I'm going to have to tell Sharon. I told her, and she was angry at me, you know, when I told her I can't see her anymore. Not for the reasons I would suspect that it scared her. She thought I was making it up because I didn't want to drive all the way out to see her. I said, look, the whole purpose is if we're dead, we're not doing anyone any good. She got very angry. I don't blame her, and she did. Relationship ended, and then time went by. She started dating someone else. Well, everything happened that I saw, except he was killed. She was badly injured. I just put myself, my ego, put me in the driver's seat. I didn't change a damn thing.
 
 [01:34:46] Art Bell:  
 Good lord.

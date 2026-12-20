@@ -866,7 +866,7 @@ Yeah.
 How did that interaction take place?
 
 [01:38:24] Michael Drosnin:  
-I tracked down the men who had led the burglary team, and as I told you, I gave him a very simple choice: it was either going to be a book about him and his cohorts, or a book about Howard Hughes.
+I tracked down the man who had led the burglary team, and as I told you, I gave him a very simple choice: it was either going to be a book about him and his cohorts, or a book about Howard Hughes.
 
 [01:38:41] Art Bell:  
 And did they hold that over your head and say, "Look, we wanna be the book"?

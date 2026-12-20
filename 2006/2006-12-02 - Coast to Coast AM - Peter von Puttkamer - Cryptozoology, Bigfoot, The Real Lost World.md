@@ -467,7 +467,7 @@ They did,
 And we went there and we filmed for our film, The Real Lost World. We filmed in this park, which is untouched. These these are life sized dinosaurs standing outdoors in a very you know exotic environment with trees and grasses and bushes, and it they're amazing. And so people demanded, and there are newspaper editorials from the time saying, "Why have we not gone to the top of Roraima? What secrets lie up there?" And they virtually demanded the Royal Geographical Society send explorers to discover what awaits at the top, and they believe dinosaurs might be there. And the RGS Royal Geographical Society sent two explorers, Everard im Thurn and Harry Perkins, in 1884. And our film. We take a modern team of scientists, and they follow in the footsteps of these two explorers to get across the swamps, down the rivers, across the savanna, and up the 9,200 foot mountain, and then into a new cave system, which has only just been discovered two or three years ago. And we take a biologist along to see a cave biologist to see what lies inside the caves.
 
 [01:14:41] Art Bell:  
-Brave men. So across swamps, rivers, savanna, mountains, then finally caves that nobody's probably ever set foot in or hasn't for a very long time.
+Brave man. So across swamps, rivers, savanna, mountains, then finally caves that nobody's probably ever set foot in or hasn't for a very long time.
 
 [01:14:52] Art Bell:  
 Boy, oh boy, oh boy, and and you filmed in there.

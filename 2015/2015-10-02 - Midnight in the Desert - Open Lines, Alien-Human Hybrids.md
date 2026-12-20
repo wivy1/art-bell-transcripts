@@ -2493,7 +2493,7 @@ Hello, Art Bell.
 Yes, sir.
 
 [02:02:06] Caller 32 (Steve):  
-This is Steve from Syracuse. I love listening to you. Know what I thought? I haven't written it, but I was going to write Art Bell, Mister Freedom of Speech incarnate.
+This is Steve from Syracuse. I love listening to you. You know what I thought? I haven't written it, but I was going to write Art Bell, Mister Freedom of Speech incarnate.
 
 [02:02:17] Art Bell:  
 I hope so.

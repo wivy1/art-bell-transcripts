@@ -2025,7 +2025,7 @@ I anticipate as a possibility, Art. I can't. You know, I can't predict, but I an
 Father Martin, as always, it has been tremendous, absolutely tremendous. Would you give your personal address after one more time, quickly.
 
 [02:42:01] Malachi Martin:  
-I wouldn't. It is 217, 217, East 66th Street, 66th, New York, New York, 10021.
+I would indeed. It is 217, 217, East 66th Street, 66th, New York, New York, 10021.
 
 [02:42:15] Art Bell:  
 All right.

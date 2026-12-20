@@ -967,7 +967,7 @@ It should be possible, though, shouldn't it?
 Well, we think that it may be possible under the laws of physics, and so some super civilization, if it's possible under the laws of physics, then some super civilization, maybe not us, but maybe some intelligent civilization in the universe will be lucky enough to survive and become powerful enough. I mean, just to give you an idea, the sort of wormhole solution that Kip Thorne and his associates talked about involves a mass of 200 million solar masses, so 200 million times the mass of the sun. So we're talking about really vast engineering projects here.
 
 [01:12:27] Art Bell:  
-I know, but look how far we've come. So let's assume, for the sake of let's assume, for the sake of the discussion, that we have arrived there. It's a million years in the future, and we now have time traveled to the past.
+I know, but look how far we've come. So let's assume, for the sake of the discussion, that we have arrived there. It's a million years in the future, and we now have time traveled to the past.
 
 [01:12:38] J. Richard Gott III:  
 Right.

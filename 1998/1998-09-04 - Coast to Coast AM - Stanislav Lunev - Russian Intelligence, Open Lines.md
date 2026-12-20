@@ -350,10 +350,10 @@ I mean, it was really
 Sure they did, Robert. Come on.
 
 [00:32:02] Caller 5 (Robert):  
-Oh, you got to see that. Oh, I'm doing it again.
+Oh, you got to see that. Oh, I'm doing it again, aren't I?
 
 [00:32:06] Art Bell:  
-Are they? Yeah. Come on now. We got into a discussion based on this last night about what would be the most difficult car to kill. You know, just in case they did like come alive and come after us.
+Yeah. Come on now. We got into a discussion based on this last night about what would be the most difficult car to kill. You know, just in case they did like come alive and come after us.
 
 [00:32:19] Caller 5 (Robert):  
 Right.

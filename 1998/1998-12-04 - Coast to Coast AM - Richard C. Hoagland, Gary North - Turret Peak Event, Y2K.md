@@ -87,7 +87,7 @@ With a- No, two seconds, Art. It was an incredibly tiny error and they stopped. 
 Sure.
 
 [00:09:06] Richard C. Hoagland:  
-I mean, did anybody ever hear of fuel reserves? The whole reason for the tight window was to do something called a plane maneuver to get in plane. There are reserves. They could have launched. They did not. The reason they didn't is the stars weren't right. The symbology pattern.
+I mean, didn't anybody ever hear of fuel reserves? The whole reason for the tight window was to do something called a plane maneuver to get in plane. There are reserves. They could have launched. They did not. The reason they didn't is the stars weren't right. The symbology pattern.
 
 [00:09:21] Art Bell:  
 Well, let me tell you what NASA said. NASA didn't say that. NASA said that the item they were carrying to connect with the Russian item was so heavy that they had a small window with regard to fuel weight ratio.

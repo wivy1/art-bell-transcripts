@@ -2276,7 +2276,7 @@ It got real clear for me real quick. If that story is true, and there are severa
 All right, west of the Rockies, you're on the air with Derrel Sims. Good morning.
 
 [02:22:32] Caller 11:  
-Good morning. I'm out in the west, Derrel. I've been involved with this for seventy years. I've been given the responsibility of opening the door on every bit of the cover-up in all ways. My father lives on the planet Maropia. Like you said, you're part Native American. Most of the Native Americans have implants in their brain for the end times. There has been a white buffalo born in Kentucky and one in B.C. Are you familiar with the Indian history that when the white buffalo comes, the white father will come back?
+Good morning. I'm out in the west, Derrel. I've been involved with this for seventy years. I've been given the responsibility of opening the door on every bit of the cover-up in all ways. My father lives on the planet Maropia. Like you said, you're part Native American. Most of the Native Americans have implants in their brain for the end times. There has been a white buffalo born in Kentucky and one in B.C. Are you familiar with the Indian history that when the white buffalo comes, the white brother will come back?
 
 [02:23:12] Art Bell:  
 I am also familiar with it. I'm also familiar with the stories that have aired recently regarding the birth of more white buffalo.

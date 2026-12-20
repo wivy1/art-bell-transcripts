@@ -2192,7 +2192,7 @@ Requirements, though, for like the Catholic Church.
 Sure. In the U.S., they would use primarily; it would be the Bible, would be the book they would use in their ritual.
 
 [01:42:34] Art Bell:  
-Well, then they might as well be then they might as well be a religion.
+Well, then they might as well be a religion.
 
 [01:42:38] Caller 17:  
 I don't think so.

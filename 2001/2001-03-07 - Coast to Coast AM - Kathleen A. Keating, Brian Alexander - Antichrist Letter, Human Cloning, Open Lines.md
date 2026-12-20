@@ -1406,7 +1406,7 @@ Yes, but not. Gosh, it's so hard to explain now. He was a spiritual guy. He knew
 Sorry, then you're actually a trigger for all this sort of.
 
 [01:32:44] Caller 15 (Christie):  
-Nah, I'm not saying that I'm a trigger. I'm not even claiming any kind of. I'm not even claiming any kind of divinity here. I'm just saying that I'm looking for someone to help me understand what he was talking about. Do you understand what I'm saying? It's hard to explain.
+Nah, I'm not saying that I'm a trigger. I'm not even claiming any kind of divinity here. I'm just saying that I'm looking for someone to help me understand what he was talking about. Do you understand what I'm saying? It's hard to explain.
 
 [01:33:02] Art Bell:  
 No, no, I don't. Because of course, nobody but he who told you, and perhaps your mom, who's now gone, you say, would be able to tell us what it's all about.
