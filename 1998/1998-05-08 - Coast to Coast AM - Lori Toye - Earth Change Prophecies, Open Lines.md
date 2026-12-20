@@ -359,7 +359,7 @@ Very serious.
 A large chunk of the Antarctic. I don't know if you followed that story about the Larsen B ice shelf.
 
 [00:34:27] Lori Toye:  
-Yes, I did. It's a size that it's a piece I guess the size of the state of Connecticut.
+Yes, I did. It's a piece, I guess, the size of the state of Connecticut.
 
 [00:34:33] Art Bell:  
 Yes, it is, and it's gone. And the scientists now say the entire ice shelf is unstable. Now the Larsen ice shelf would not really add a great deal of sea level because it's already there. However, if the land-based ice shelf follows suit, the Ross shelf, then we've got really, really serious problems on the coastlines. There would be very serious changes in the coastlines. No question about

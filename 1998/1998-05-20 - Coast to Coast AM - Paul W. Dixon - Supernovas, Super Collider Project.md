@@ -836,7 +836,7 @@ You've got to be kidding!
 If you feel you have reached,
 
 [01:24:15] Art Bell:  
-You have got to be kidding. Now that number was working five minutes ago, folks. I repeat, that number was working five minutes ago. Now, how do you figure? A very, very, very interesting interview with Professor Paul Dixon, and he's just suddenly-he's just suddenly gone. I just don't understand that at all. I guess we can try it one more time and see if we can reach him. This just can't be. The phone company has got something kind of screwed up. Let's see. Boy, I'm telling you, this is really something. This has happened to me over the years. I don't know a good dozen times. And let's see if we can get the professor. Hi, Professor Dixon. Stand by a second. I think that I've got him back. Really odd stuff. All right, Professor Dixon, are you there?
+You have got to be kidding. Now that number was working five minutes ago, folks. I repeat, that number was working five minutes ago. Now, how do you figure? A very, very, very interesting interview with Professor Paul Dixon, and he's just suddenly gone. I just don't understand that at all. I guess we can try it one more time and see if we can reach him. This just can't be. The phone company has got something kind of screwed up. Let's see. Boy, I'm telling you, this is really something. This has happened to me over the years. I don't know a good dozen times. And let's see if we can get the professor. Hi, Professor Dixon. Stand by a second. I think that I've got him back. Really odd stuff. All right, Professor Dixon, are you there?
 
 [01:25:24] Paul W. Dixon:  
 I am here.

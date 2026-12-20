@@ -47,7 +47,7 @@ Oh, we do. Yep. Oh, all right. In that case, great, folks. You can go up, click 
 That's a long time.
 
 [00:04:30] Art Bell:  
-Yes, it is. They had doctors and nurses checking me over and that sort of thing, from Monday through Saturday, and the only way I was allowed to keep myself awake was to either drink coffee until the doctor said my heart was racing too quick, or to I got cold, you know, cans from frozen orange juice and I would hold those up to my carotid artery like I was going to sleep. But the bottom line here is that about three quarters of the way through this stupid stunt, I began to be elsewhere for periods of time, and I and when I say I was elsewhere, I mean was as real as everything that's around me right now. I could touch things, feel things, talk to people, and it was in a completely different place. I was gone. I was in a-I don't know where I was. I was in a different. It was like a different time.
+Yes, it is. They had doctors and nurses checking me over and that sort of thing, from Monday through Saturday, and the only way I was allowed to keep myself awake was to either drink coffee until the doctor said my heart was racing too quick, or to I got cold, you know, cans from frozen orange juice and I would hold those up to my carotid artery like I was going to sleep. But the bottom line here is that about three quarters of the way through this stupid stunt, I began to be elsewhere for periods of time, and when I say I was elsewhere, I mean it was as real as everything that's around me right now. I could touch things, feel things, talk to people, and it was in a completely different place. I was gone. I was in a-I don't know where I was. I was in a different. It was like a different time.
 
 [00:05:31] Charles T. Tart:  
 Yeah.

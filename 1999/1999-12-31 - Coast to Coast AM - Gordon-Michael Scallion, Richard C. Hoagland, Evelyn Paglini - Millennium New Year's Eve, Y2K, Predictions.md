@@ -1747,13 +1747,13 @@ One, and that you have a watch, and you discover somewhere, some week, some day,
 Hours. I see.
 
 [03:08:42] Richard C. Hoagland:  
-Well, that's what the Russians think has gone on, and what's interesting is the weekend of the same conclusion from a totally different route. Last year, we were quietly looking at this in terms of our good old you know computer program Redshift, and we discovered that the clock, the absolute clock, had to do with the positioning of the star Sirius, critical in the Egyptian mythology, on the meridian at Eze at midnight as the century changed. And
+Well, that's what the Russians think has gone on, and what's interesting is the weekend of the same conclusion from a totally different route. Last year, we were quietly looking at this in terms of our good old you know computer program Redshift, and we discovered that the clock, the absolute clock, had to do with the positioning of the star Sirius, critical in the Egyptian mythology, on the meridian at Eze at midnight as the century changed.
 
 [03:09:11] Art Bell:  
-So that I don't break into
+And so that I don't break into
 
-[03:09:13] Richard C. Hoagland:  
-Tears,
+[03:09:13] Art Bell:  
+tears,
 
 [03:09:14] Art Bell:  
 Your prediction is?

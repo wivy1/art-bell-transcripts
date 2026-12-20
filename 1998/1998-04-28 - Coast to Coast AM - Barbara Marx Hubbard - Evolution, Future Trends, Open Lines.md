@@ -674,7 +674,7 @@ So that we had all the five-star generals of the Second World War are basically 
 Wow!
 
 [01:03:42] Barbara Marx Hubbard:  
-And that's when it-that's when, as a young woman, it occurred to me: Well, we better find out, because we have all this power, and we don't have an attractive goal, an attractive vision. And where there is no vision, people perish. And I think a lot of the perishing you're talking about, Art, is because of the lack of an evolutionary vision that could show us the meaning of our power. Is really the evolution and transformation of humanity.
+And that's when, as a young woman, it occurred to me: Well, we better find out, because we have all this power, and we don't have an attractive goal, an attractive vision. And where there is no vision, people perish. And I think a lot of the perishing you're talking about, Art, is because of the lack of an evolutionary vision that could show us the meaning of our power. Is really the evolution and transformation of humanity.
 
 [01:04:08] Art Bell:  
 Well, that shows the difference. You see, I, as a child, also shook hands with Dwight Eisenhower. My dad was an all director for the Waldorf Astoria in New York.
