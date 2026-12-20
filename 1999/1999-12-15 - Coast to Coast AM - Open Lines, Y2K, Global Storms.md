@@ -2487,7 +2487,7 @@ Yeah, by Walker Lake there.
 Now maybe there's secret frogmen underneath me right now. We've got the second largest aquifer in the U.S. beneath my feet, and maybe there's guys down there.
 
 [02:41:59] Caller 30:  
-Yeah, because when I was a truck driver, I used to deliver dummy rounds up to the Navajo, just west of Flagstaff, Army Depot. And when I went and when I went to through California, I mean through Nevada for a different family and up by Sacramento, we came through Hawthorne and it was a submarine warfare base, not really a base, but something like that facility. And it was in the middle of this Hawthorne Army Depot. I was like trying to put two and two together, like with your show's format, and that sounds really scary.
+Yeah, because when I was a truck driver, I used to deliver dummy rounds up to the Navajo, just west of Flagstaff, Army Depot. And when I went through California, I mean through Nevada for a different family and up by Sacramento, we came through Hawthorne and it was a submarine warfare base, not really a base, but something like that facility. And it was in the middle of this Hawthorne Army Depot. I was like trying to put two and two together, like with your show's format, and that sounds really scary.
 
 [02:42:43] Art Bell:  
 Well, Nevada is a pretty strange place to be honest with you, and there are a lot of things going on here that are hard to explain. There are sounds and kabooms and vibrations in the ground and all kinds of things that go on in Nevada that you have to wonder about. Things that you see in the sky. It's a very unusual place. East of the Rockies, you're on the air. Good morning.

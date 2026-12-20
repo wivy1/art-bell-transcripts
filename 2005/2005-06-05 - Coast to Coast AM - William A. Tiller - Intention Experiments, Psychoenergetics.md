@@ -1166,7 +1166,7 @@ Oh, I think so. Now, and I need to add one other thing, because at least in this
 How did you determine that with the device?
 
 [01:05:35] William A. Tiller:  
-Okay, now the way we determine it is a second group of experiments. We noticed that there were three characteristics of what we call a conditioned space. That is, we saw the experimental data. It didn't really change much for about the first two months, and then it started to rise and rise and rise, and then taper off and plateau at the level of change intended by the particular experiment, and then once it was at that plateau level, that upper plateau level, you could take the device away, put it in a Faraday cage, and things would stay at that level. So we decided that the space had been conditioned somehow by this little device, and there were remarkable things happening. So let me talk about the remarkable things that happened.
+Okay, now the way we determine it is a second group of experiments. We noticed that there were three characteristics of what we call a conditioned space. That is, we saw the experimental data. It didn't really change much for about the first two months, and then it started to rise and rise and rise, and then taper off and plateau at the level of change intended by the particular experiment, and then once it was at that plateau level, that upper plateau level, you could take the device away, put it in a Faraday cage, and things would stay at that level. So we decided that the space had been conditioned somehow by this little device, and there were remarkable things happening. So let me talk about the remarkable things that happened then.
 
 [01:06:27] Art Bell:  
 Please.
@@ -2161,7 +2161,7 @@ Life and death.
 Yes.
 
 [02:14:01] Art Bell:  
-Doesn't get any more important than that.
+It doesn't get any more important than that.
 
 [02:14:03] William A. Tiller:  
 Right? And so I think indeed that if you begin to look at these kinds of considerations and these kinds of concepts, then you may be able to revisit that in a real practical way. Certainly, as people develop within what you're talking about is just a natural consequence of moving from a normal individual to an adept.

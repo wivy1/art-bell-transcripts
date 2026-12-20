@@ -638,7 +638,7 @@ Witness the turtle. It only makes progress by sticking its neck out.
 Yeah, that's right.
 
 [00:54:49] Edward A. Dames:  
-Yeah, and I'm a risk taker too, as you.
+Yeah, and I'm a risk taker too, as you know.
 
 [00:54:51] Art Bell:  
 Okay, so extend.

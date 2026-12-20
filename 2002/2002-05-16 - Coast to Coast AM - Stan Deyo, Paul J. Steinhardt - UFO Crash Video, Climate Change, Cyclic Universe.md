@@ -1253,7 +1253,7 @@ Yeah, I'm familiar with what you're talking about, and it's been an interesting.
 Matter equaling resistance.
 
 [02:00:23] Paul J. Steinhardt:  
-Right. So there was if there was more matter, if there was more matter, say in the form of dust or ice or something between us and the satellites, and they pass beyond it, that they would feel a stronger force drawing them backwards than we anticipated. That's one possibility, and I think the other possibility is that there are other physical effects having to do with the satellites themselves that are mimicking this effect, and I think the subject is still controversial.
+Right. So if there was more matter, say in the form of dust or ice or something between us and the satellites, and they pass beyond it, that they would feel a stronger force drawing them backwards than we anticipated. That's one possibility, and I think the other possibility is that there are other physical effects having to do with the satellites themselves that are mimicking this effect, and I think the subject is still controversial.
 
 [02:00:52] Art Bell:  
 Oh, very controversial. I was just wondering if in your theory of everything, which it almost is, there would be an answer somewhere for that phenomenon.

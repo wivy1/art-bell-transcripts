@@ -1076,7 +1076,7 @@ Yes. He's not demanding.
 Right.
 
 [01:10:05] Barbara McBeath:  
-More like he's asking us to go.
+It's more like he's asking us to go.
 
 [01:10:07] Art Bell:  
 Yes. All right. I'd be going, but not you all. You go back. So you will typically take these recordings from, for example, the mausoleum and take them home. And do you usually listen right away, or do days go by and then you get together and listen to them, or what?
@@ -1712,7 +1712,7 @@ No, I wouldn't go back, and you guys did, right?
 Oh yes.
 
 [01:36:45] Art Bell:  
-You worried that one day that's going to come to bite you right in the butt?
+Aren't you worried that one day that's going to come to bite you right in the butt?
 
 [01:36:49] Brendan Cook:  
 Well,

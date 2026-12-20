@@ -407,7 +407,7 @@ Okay, now you're telling me the stuff he didn't do.
 Yeah, these are the goofs. He said it would happen. Well, that didn't happen.
 
 [01:27:12] Art Bell:  
-All right. Well, I did ask for the stuff he did predict first, but if you want,
+All right. Well, I did ask for the stuff he did predict first, but if you want to—
 
 [01:27:17] John Hogue:  
 Well, there's so much more that I thought I'd.
@@ -772,7 +772,7 @@ Feel free to bite back. Just as I mentioned, and this goes for the audience too.
 Hi there. First of all, Art, you sound great. It's great to have you back. Thanks for coming back. Really appreciate it.
 
 [02:11:37] Art Bell:  
-Great to be here. Thank you.
+It's great to be here. Thank you.
 
 [02:11:39] Caller 1:  
 You guys were talking about last Pope just briefly. That book is just for the biographies on the popes. It's still worth it today. I think nobody could have predicted what would have happened after 1999 2000. That may Skew the prediction there, but the book for the history of the popes is really worth it.

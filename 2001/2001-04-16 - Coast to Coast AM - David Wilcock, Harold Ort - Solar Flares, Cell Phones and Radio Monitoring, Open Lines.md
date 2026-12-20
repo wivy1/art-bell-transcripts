@@ -3284,7 +3284,7 @@ Yes, I just thought you may have been interested in that since it was very simil
 Yep. What? Yes. Oh, I know. I know all about it. Anyway, what did you see?
 
 [03:06:39] Caller 15 (Glenn):  
-Well, it was really interesting. I was 14 at the time. I was in the back of a ranchero, and right on the edge of town. It wasn't even. It was. It was just dusk. It wasn't even dark.
+Well, it was really interesting. I was 14 at the time. I was in the back of a ranchero, and right on the edge of town. It was just dusk. It wasn't even dark.
 
 [03:06:54] Art Bell:  
 Right.

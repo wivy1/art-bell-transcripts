@@ -1153,7 +1153,7 @@ And if I was the devil, I think the number one thing I would try to do is intere
 And wait, that sounds like God's work, you know, not the devil.
 
 [01:39:37] Caller 15 (Dave):  
-No, no, no, no, no. I want you to be. I want you to be concerned about what the fellow next door is doing. I want that to consume you.
+No, no, no, no, no. I want you to be concerned about what the fellow next door is doing. I want that to consume you.
 
 [01:39:44] Art Bell:  
 Oh, oh! I see. You mean like you mean spy him and want to know everything he does and all that? I see. Be jealous. Create nosy neighbors. That's right.

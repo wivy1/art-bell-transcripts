@@ -874,7 +874,7 @@ Well, you have to remember, Big Brother was quite different. It really was like 
 Sure.
 
 [00:53:45] Burt Kearns:  
-One thing that Big Brother did show is that reality is often boring. It's not a thrill a minute. It's not action packed all the time. And that's that was one of the things. One of the things that they think about now is they're going into a second season of Big Brother.
+One thing that Big Brother did show is that reality is often boring. It's not a thrill a minute. It's not action packed all the time. And that was one of the things that they think about now is they're going into a second season of Big Brother.
 
 [00:54:01] Art Bell:  
 Well, as you considered possibly producing that TV show, what were your thoughts about how you would have produced it? Would it have been different than what we saw on TV?

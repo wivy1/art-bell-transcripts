@@ -1663,7 +1663,7 @@ You're not hearing it on hold?
 No.
 
 [02:43:03] Art Bell:  
-The hell is the matter with this machine?
+What the hell is the matter with this machine?
 
 [02:43:05] Caller 13:  
 Well, I'm sure you'll figure.

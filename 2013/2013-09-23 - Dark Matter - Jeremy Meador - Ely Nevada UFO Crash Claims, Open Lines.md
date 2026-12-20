@@ -1460,7 +1460,7 @@ Give me.
 We're going to do it. Yeah, I'm waiting. I'll wait. We will do a show on EVP, electronic voice phenomena. And this man went. This man went to a graveyard, and apparently somebody had a recorder going on a phone, and captured what you're about to hear.
 
 [02:18:50] Caller 7 (Tony):  
-Right here it is. Right here. Let me just go ahead and skip over to the last minute because it's a 3-minute and 39-second EVP. But let me go and skip over to the last minute of it because you could definitely hear it. Look for something that that says something whispering, "Come out and play." Here it is.
+All right, here it is. Right here. Let me just go ahead and skip over to the last minute because it's a 3-minute and 39-second EVP. But let me go and skip over to the last minute of it because you could definitely hear it. Look for something that that says something whispering, "Come out and play." Here it is.
 
 [02:19:11] Art Bell:  
 All right.

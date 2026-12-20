@@ -1646,7 +1646,7 @@ It's not going to happen. He's going to eventually become the director of the Su
 Yes.
 
 [02:15:03] Sean David Morton:  
-But Gantenbrink, in exchange for just allowing him to send his little robot up a shaft, he had to then make a trade with the Egyptians and kind of do a little camel trading with them, and say, "Well, I'll put a whole new, I'll put a whole new air conditioning system in, or new vents, or new whatever." So it's you know, it's just a. First off, it's a question of money. Second off, it's a question of research. Third off, it's a question of the legitimacy of the research. And third off, if you go and mention Atlantis or if you mention the Hall of Records or anything else, they pretty much just boot you out of the country.
+But Gantenbrink, in exchange for just allowing him to send his little robot up a shaft, he had to then make a trade with the Egyptians and kind of do a little camel trading with them, and say, "Well, I'll put a whole new air conditioning system in, or new vents, or new whatever." So it's you know, it's just a. First off, it's a question of money. Second off, it's a question of research. Third off, it's a question of the legitimacy of the research. And third off, if you go and mention Atlantis or if you mention the Hall of Records or anything else, they pretty much just boot you out of the country.
 
 [02:15:30] Art Bell:  
 Oh, that's right.

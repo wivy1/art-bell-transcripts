@@ -445,7 +445,7 @@ It could mean a number of things. One, you know, it could be that people are try
 Of course.
 
 [00:24:39] David Giammarco:  
-And they, you know, they've devoted a lot of their their their life to this film, you know, two, three, four years, and they will defend it. They will talk about it if it's getting a bad reaction.
+And they, you know, they've devoted a lot of their life to this film, you know, two, three, four years, and they will defend it. They will talk about it if it's getting a bad reaction.
 
 [00:24:46] Art Bell:  
 Even if it's to get a one weekend gigantic pop.
@@ -517,7 +517,7 @@ Yes.
 Okay. Well, the folks at the Other Side, who really are creative geniuses, a whole bunch of ex-fighter jocks, and they've turned their you know time and attention to creating some amazing 3D simulations. What they did is they worked on with us a three-dimensional simulation of going to Cydonia, and we worked out the interiors. I mean, these guys came up with some amazing things with some input from me and some science and whatever. Well, lo and behold, in one of the major scenes on the film, David, as I gleaned from the trailer this evening, that recreation that the folks at the Other Side and I did of what's inside the the structures on Mars appears in Mission to Mars, and on and on and on. So what I'd like to do is to make a little pact. We will not discuss any more content of the film, but we urge everyone between now and next Tuesday, you better go out and see this, because if you don't, by next week we're going to come back with some more surprises and discuss all the little points and relationship between the fiction and the reality, and NASA's weird reaction, and Disney turning around and you know giving the finger to its former best Washington friend, etc. etc. So if you want to be unsurprised, you better see a film this weekend.
 
 [00:30:40] Art Bell:  
-Yeah, and you better listen to the trailer we've got up on the on your website right now now, too, David. Richard had a really serious brush with the Grim Reaper. He had a heart attack. I guess you know about that, right?
+Yeah, and you better listen to the trailer we've got up on your website right now, too, David. Richard had a really serious brush with the Grim Reaper. He had a heart attack. I guess you know about that, right?
 
 [00:30:52] David Giammarco:  
 Yeah, yeah. I told you about that.

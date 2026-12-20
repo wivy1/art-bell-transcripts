@@ -2687,7 +2687,7 @@ A haunted hotel. This thing is about the building's about. It was built in the 1
 What kind of haunting?
 
 [02:45:56] Caller 22 (Trevor):  
-You name it. I got thumps. I got. I've had. I'll give you an example of the history of the place first. Be the best way to describe it. Going about from the 40s all the way to almost present day, except for about six years ago when the company that I work with, Teco, took over the place. This building sat like dead for five years. But before that, in the pool area and the old theater area, which is a very it's about three stories high, like huge pool area, it's old big water slide, that used to be a double layer bar, and that place had hippies, bikers, natives, every class. So you can just imagine the fights. I guess the police used to keep the paddy wagon back there, toss the drunks and those who were fighting into the back, drive it over to the police station, and come back.
+You name it. I got thumps. I got. I've had. I'll give you an example of the history of the place first. Be the best way to describe it. Going about from the 40s all the way to almost present day, except for about six years ago when the company that I work with, Teco, took over the place. This building sat like dead for five years. But before that, in the pool area and the old theater area, which is about three stories high, like huge pool area, it's old big water slide, that used to be a double layer bar, and that place had hippies, bikers, natives, every class. So you can just imagine the fights. I guess the police used to keep the paddy wagon back there, toss the drunks and those who were fighting into the back, drive it over to the police station, and come back.
 
 [02:46:45] Art Bell:  
 Sure.

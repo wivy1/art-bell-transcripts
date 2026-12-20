@@ -1699,7 +1699,7 @@ So the weekend went by. The husbands didn't come home. So Monday and Tuesday -
 Back away a little from your phone. You're crackling on me.
 
 [02:26:43] Roger Leir:  
-That better?
+Is that better?
 
 [02:26:44] Art Bell:  
 Yes.

@@ -1601,7 +1601,7 @@ Yeah, it's a form of insulation.
 Yeah, it's supposed to block out 99 of radiant heat. How do you use it? Have you ever used it before?
 
 [02:08:12] Donald Wulfinghoff:  
-Sure, it's a very common form of insulation, heat is really transferred in two ways by radiation and by conduction. We also say convection, but that's a derivative process. And what that insulation is really a composite that protects both against radiant heat transfer and the bubble wrap is just a form of is just a form of conductive insulation.
+Sure, it's a very common form of insulation, heat is really transferred in two ways by radiation and by conduction. We also say convection, but that's a derivative process. And what that insulation is really a composite that protects both against radiant heat transfer and the bubble wrap is just a form of conductive insulation.
 
 [02:08:41] Caller 10:  
 How would you use it? Would you put it like on the roof or on the ceiling of the building, on the inside of the attic, on the upper part or the lower part?

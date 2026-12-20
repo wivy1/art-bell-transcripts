@@ -1096,7 +1096,7 @@ Far away, indeed.
 Absolutely. Just a couple of things I wanted to ask, and I will hang up and listen to the question, Major Dames. I wanted to ask you if you could please comment on that unusual alignment of the planets.
 
 [02:19:28] Ed Dames:  
-I can tell you right now, it just is-it's-it's another non-event like Y2K, as far as I'm concerned. Another non-event. Okay, and it's pretty in the sky. That's all.
+I can tell you right now, it's another non-event like Y2K, as far as I'm concerned. Another non-event. Okay, and it's pretty in the sky. That's all.
 
 [02:19:40] Caller 5:  
 Oh, okay. And I wanted to ask you also if you had any information or comment on, like the western part of United States, you know, going underwater.

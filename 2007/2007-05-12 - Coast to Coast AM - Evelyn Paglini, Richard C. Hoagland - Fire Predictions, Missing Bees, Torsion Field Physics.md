@@ -960,7 +960,7 @@ But the one question you have not asked or answered yet is what has changed this
 I think it is a frequency of the tone of the background physics that the combs, in fact, are amplifying. And I go back to what I said a moment ago about the Great Pyramid. Remember, some years ago, I mean, you had a dozen people on talking about the Great Pyramid, and the one thing about the pyramid that everybody kind of agrees on is that you know, 100 years ago, 200 years ago, somebody discovered dead cats were not decomposing in the pyramid.
 
 [01:17:09] Art Bell:  
-I remember something about
+I remember something about that.
 
 [01:17:11] Richard C. Hoagland:  
 They were getting in there. They were dying because they can't find their way out, and they have no food and water and all that, but they weren't decomposing. The reason back engineering this is that the frequency of the torsion field of the pyramid is such that it does not permit bacteria to live. It basically is a place where those life forms do not resonate. They are dissonant with the background field of the pyramid in the torsion model.

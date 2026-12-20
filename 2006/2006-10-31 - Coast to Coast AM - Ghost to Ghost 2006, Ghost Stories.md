@@ -205,7 +205,7 @@ Thank you.
 And you take care. Yes. The good and the bad, the good and the evil, they do seem to come together, don't they? I guess they're here, and they're well on the other side as well. Let's go all the way to Nebraska and say, James, you're on the air, Ghost to Ghost AM.
 
 [00:32:39] Caller 4 (James):  
-How are you?
+How are you, Art?
 
 [00:32:41] Art Bell:  
 I'm very well, sir.

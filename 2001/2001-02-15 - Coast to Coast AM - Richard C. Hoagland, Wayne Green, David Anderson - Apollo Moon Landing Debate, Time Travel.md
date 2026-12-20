@@ -278,7 +278,7 @@ Yeah, we're just with the stars. I mean, do you generally agree with that assess
 Well, the testimony that I've heard from the astronauts in near space say that the stars are incredibly bright once you're outside of our atmosphere.
 
 [00:12:38] Art Bell:  
-Yeah, that's too right though, and they certainly would be. But if you included an object, if you included an object like the moon, which would be very bright, then you wouldn't see the stars.
+Yeah, that's too right though, and they certainly would be. But if you included an object like the moon, which would be very bright, then you wouldn't see the stars.
 
 [00:12:49] Richard C. Hoagland:  
 You know, if you're on a bright sun-drenched surface, even though it's the moon, and the fact that there's a black sky is what fools all of these amateurs who have never taken a picture into not understanding the simple physics that you cannot take with a small latitude film, which the color film was. You cannot take a picture simultaneously of a very very very dim object, a star, and a very bright object, a sun-drenched landscape. All right, have the two come out?
