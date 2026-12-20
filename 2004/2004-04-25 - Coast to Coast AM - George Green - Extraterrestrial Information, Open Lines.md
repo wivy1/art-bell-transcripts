@@ -545,7 +545,7 @@ I understand that.
 See, Antichrists are you know well.
 
 [00:39:33] Caller 8 (Carl):  
-The whole world has been deceived, Art. The whole world. Yes. And we come to extinction cycles that are going to converge in 2012.
+The whole world has been deceived, Art. The whole world. Yes. And we come to two extinction cycles that are going to converge in 2012.
 
 [00:39:43] Art Bell:  
 Uh-huh.

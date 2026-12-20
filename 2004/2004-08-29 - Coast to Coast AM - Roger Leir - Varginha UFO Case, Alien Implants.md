@@ -842,7 +842,7 @@ Yeah, I would remember that it would stay on one frequency for a fixed short amo
 Do you how were you looking at that, doctor? I mean, did somebody have a spectrum analyzer of some?
 
 [01:11:19] Roger Leir:  
-Yeah, we had a spectrum analyzer and a frequency detector, and we took the patient out in an empty field and drew a circle, and then took the instrument and placed one of the members of the team out in the middle of the circle, and we walked 360 degrees, pointing the antenna horizontally to see what frequency would lock on.
+Yeah, we had a spectrum analyzer and a radio frequency detector, and we took the patient out in an empty field and drew a circle, and then took the instrument and placed one of the members of the team out in the middle of the circle, and we walked 360 degrees, pointing the antenna horizontally to see what frequency would lock on.
 
 [01:11:40] Art Bell:  
 When did you do this? When?
@@ -1976,7 +1976,7 @@ Well, he asked me once. He said, "Can you guarantee? You know, I'm not going to 
 None of them croaked.
 
 [02:41:04] Roger Leir:  
-Not none of them croaked, and everybody is.
+Not none of them croaked, and everybody is happy.
 
 [02:41:06] Art Bell:  
 But I mean, it is a reasonable fear. I mean, you just finished telling us about a man who croaked after having one of these things on his lap.

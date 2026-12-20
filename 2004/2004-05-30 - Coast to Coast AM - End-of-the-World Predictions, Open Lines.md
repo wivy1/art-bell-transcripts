@@ -3574,7 +3574,7 @@ They haven't.
 That they have not yet done it doesn't mean they won't. I mean, we're getting regular demonstrations, sir, every day now, in Iraq of people willing to blow themselves.
 
 [02:50:09] Caller 50 (Joe):  
-That's true. But I think about the India-Pakistan war, and believe me, Pakistan is Muslim. They wouldn't hesitate for a second.
+That's true. But I think about the India-Kashmir-Pakistan war, and believe me, Pakistan is Muslim. They wouldn't hesitate for a second.
 
 [02:50:18] Art Bell:  
 That's right. They wouldn't.

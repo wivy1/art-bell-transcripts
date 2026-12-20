@@ -155,7 +155,7 @@ I was looking down the side of the house.
 Down the side of the house. All right. As you came out,
 
 [00:10:38] Witness X:  
-His right side.
+I had a view of his right side.
 
 [00:10:39] Art Bell:  
 I oh my god! So you walked out the front door and down, looking down the side of your house.
@@ -251,10 +251,10 @@ I wouldn't have either.
 I have two dogs, Art.
 
 [00:13:29] Art Bell:  
-Did you know?
+Did you notice?
 
 [00:13:29] Witness X:  
-Laying there on the floor asleep?
+And they were laying there on the floor asleep.
 
 [00:13:32] Art Bell:  
 Now previous to this, oh that's great for guard dog, huh?
@@ -884,7 +884,7 @@ Starchildproject.
 Okay.
 
 [01:02:13] Lloyd Pye:  
-Dot com to anybody who doesn't have it, but `www.starchildprojectalloneword.com`. Right, and when you go there, anybody that does, click your cursor on any of the photographs, and what you'll get is an immediate full screen blow up. And if you go, if you scroll down to the three skulls that sit above the X rays, when you see the X rays, the three skulls that are sitting above the X rays, click on those, any of those skulls, and you'll get a side by side comparison between the human and the Starchild. And there you can see, I think, the best view of the startling differences between the two.
+Dot com to anybody who doesn't have it, but www.starchildproject, all one word, dot com. Right, and when you go there, anybody that does, click your cursor on any of the photographs, and what you'll get is an immediate full screen blow up. And if you go, if you scroll down to the three skulls that sit above the X rays, when you see the X rays, the three skulls that are sitting above the X rays, click on those, any of those skulls, and you'll get a side by side comparison between the human and the Starchild. And there you can see, I think, the best view of the startling differences between the two.
 
 [01:02:54] Art Bell:  
 All right, you know the website we've got up is `www.lloyd`. Right.
@@ -1130,7 +1130,7 @@ So there's no other avenue. There's no other organization you can go to that wou
 Well, one of the problems we have with money with this thing is we have to be extremely careful not to commercialize it in any way. Make it sort of a deal where somebody stands to make money.
 
 [01:22:13] Art Bell:  
-No, but I mean, if you walk into the front door of the Smithsonian or I don't know some other large organization that would have the the kind of money...
+No, but I mean, if you walk into the front door of the Smithsonian or I don't know some other large organization that would have the kind of money to look into this.
 
 [01:22:22] Lloyd Pye:  
 I wouldn't put it in the hands of the Smithsonian, Art. I don't think I'd ever see it again. I think it would be disappeared. I wouldn't. I wouldn't trust them with anything, frankly. You know, I hate to say that, but there are so many stories out there about them disappearing artifacts that didn't fit the paradigm. I wouldn't, I wouldn't dare do that. I would, I would really have to go with people that would would be more open to doing this thing on a on a open and above board basis. And I, I don't think they would do that. I really don't.
@@ -1160,13 +1160,13 @@ Follow with it
 Now, if you know, if in fact, and we're going to talk later to Dr. Paula Gunn Allen about these these star child. I mean, the star being legends. There are a number of legends throughout the Americas of gray alien or alien types gods coming down into primitive areas, and this goes back for hundreds and hundreds of years. These legends coming down, picking isolated rural villages like the one apparently that this one was in, and finding women who were generally childless and impregnating them with these hybrid offspring, allowing them to raise those offspring up to the age of five or six or seven or eight, and then they come back and get them and take them away to wherever they go. If that is true, and if that happened in this case, one could imagine one of two scenarios: the child died under her tutelage, and it's the gods. It's a child of the gods. She is responsible for this enormous thing. They're out picking berries. Some day, the kid eats a mushroom, falls over dead. She says, "Oh my God," you know, and she just takes the child, hides it, buries it, and kills herself for fear that the gods were going to do that to her anyway. Or perhaps she gets the word that they're coming in some way to pick up her child, and for whatever reason, she decides she doesn't want it to go, and she kills it and buries it. Yeah,
 
 [01:25:27] Art Bell:  
-We're way on on a hypothetical.
+We're way on a hypothetical ledge here.
 
 [01:25:28] Lloyd Pye:  
-We're way on a hypothetical. We've also got
+We're way on a hypothetical ledge.
 
-[01:25:31] Art Bell:  
-A Dr. Ted Robinson coming on here shortly. Who's he?
+[01:25:30] Art Bell:  
+We've also got a Dr. Ted Robinson coming on here shortly. Who's he?
 
 [01:25:34] Lloyd Pye:  
 Dr. Ted Robinson is a craniofacial plastic surgeon in Vancouver, British Columbia, who really is one of the few open-minded professionals that I ran into in my nearly a year out on the road with this. He looked at it, and being a craniofacial plastic surgeon, he knows skulls. If anybody does, he felt it was absolutely unlike anything he'd ever heard about or seen for sure. So he did what most of the others did not do. He went to the books in the same way I did, as he will tell you, and he found out that it was true. There was nothing like it, and so he then became a champion of this thing in the Vancouver area, he got us connected with the DNA lab that did the work for us ultimately, and he was agreed. All right,
@@ -1232,7 +1232,7 @@ Yes.
 Okay. Would there be any measurable difference between a human of 900 years ago and a human of today?
 
 [01:35:11] Ted Robinson:  
-Absolutely none. In fact, for the last 50 thousand years, the only two types of so-called humans that have existed have been the Neanderthal and the Homo sapiens, both of which had a similar brain size. Although the the skull of the Neanderthal was much more robust, robust, a very large brows and a very heavy bones compared to ours. But the brain size was the same, and the face was roughly the same. Here we have a skull which is very large in terms of the brain size.
+Absolutely none. In fact, for the last 50,000 to 100,000 years, the only two types of so-called humans that have existed have been the Neanderthal and the Homo sapiens, both of which had a similar brain size. Although the the skull of the Neanderthal was much more robust, robust, a very large brows and a very heavy bones compared to ours. But the brain size was the same, and the face was roughly the same. Here we have a skull which is very large in terms of the brain size.
 
 [01:35:54] Art Bell:  
 Yeah, we've got really good good photographs. What you can see of the face is very small.

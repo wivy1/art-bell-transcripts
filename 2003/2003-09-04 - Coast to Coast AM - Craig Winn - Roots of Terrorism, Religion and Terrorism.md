@@ -656,10 +656,10 @@ Well, we do. Well, we know we have them.
 So the second group of terrorists had a had an entirely different agenda. Now this group of terrorists were all religious terrorists. They belong to Al Qaeda, which means the foundation, and the foundation is a religious foundation. Interesting enough, Al Qaeda was actually founded by a Palestinian, Palestinian academician. Hamas, Hezbollah, and Islamic Jihad, and there really isn't any difference between any of these groups. In fact, one of the great travesties that we have in reporting in America is that we want to identify Al Qaeda as our principal villain, and we then try to take organizations like this Indonesian organization, Islamia, and we want to say they are they are the Al Qaeda wing in Indonesia. That's nonsense.
 
 [01:12:50] Art Bell:  
-Well, there there must be some difference because for Al Qaeda, the United States wasn't is a target for these other groups. Frequently, it's just the Israelis. So, Al Qaeda's branched out a bit.
+Well, there there must be some difference because for Al Qaeda, the United States was and is a target. For these other groups, frequently it's just the Israelis. So, Al Qaeda's branched out a bit.
 
 [01:13:03] Craig Winn:  
-I, yes, clearly they they have different differing fields of interest, but they aren't they are all seeking from the same Himal.
+I, yes, clearly they they have different differing fields of interest, but they aren't... they are all singing from the same hymnal.
 
 [01:13:15] Art Bell:  
 All right, and then with respect to Al Qaeda, why do they want us dead? It's religiously based. Idea.

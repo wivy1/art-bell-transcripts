@@ -902,10 +902,10 @@ Well, then all right. Consider this: if the government came to you as the expert
 No.
 
 [01:53:59] Art Bell:  
-You would not.
+You would not?
 
 [01:54:00] Bart Kosko:  
-I would.
+No, I wouldn't.
 
 [01:54:01] Art Bell:  
 And yet, when I read your bio, it does seem as though you've had some related type work. Let's see, you worked on smart weapons systems like the Tomahawk.
@@ -1088,7 +1088,7 @@ Several things here. I think you're right in this sense. If you could pick it, y
 Oh, my.
 
 [02:13:04] Bart Kosko:  
-So at the last moments, when you're wasting away from brain cancer, for example, you probably should have backed that up. As some people have apparently tried to do, and the courts won't let them do. On the other hand, Art, I think that we're so far from achieving this that the difference between whether you freeze at age 40 or 60 won't make a substantial difference when this becomes really viable, and whether it's 50 or 100 or 200 years. Again, the crucial point that so often missed in dismissing this is that once you're frozen, whatever harm is done to the tissue-and it's considerable-once you're frozen, it just doesn't matter. You're not decaying anymore, and you can simply wait out science. So it's a gamble about technology and information doubling as fast as it is. And chips. On the other hand, think also about the number of people who would have said, once you take a hard drive of a computer and hit it with a sledgehammer or throw it away, you can't get any information out of it. As you know, there are companies. You pay enough money, they will get an awful lot of your prior data out of that. And that's a rough analogy, but I'd be very careful, even in the case of the severely damaged patient, of saying there isn't enough structure in the redundant encoding of the synapses of the brain, that we couldn't restore a substantial part. It may be, given the kind of mathematical algorithms around, for what's called interpolation, that even between the damaged components we can fill in with pretty good estimates, and maybe get something better than before.
+So at the last moments, when you're wasting away from brain cancer, for example, you probably should have backed that up. As some people have apparently tried to do, and the courts won't let them do. On the other hand, Art, I think that we're so far from achieving this that the difference between whether you freeze at age 40 or 60 won't make a substantial difference when this becomes really viable, and whether it's 50 or 100 or 200 years. Again, the crucial point that so often missed in dismissing this is that once you're frozen, whatever harm is done to the tissue-and it's considerable-once you're frozen, it just doesn't matter. You're not decaying anymore, and you can simply wait out science. So it's a gamble about technology and information doubling as fast as it is. And chips. On the other hand, think also about the number of people who would have said, once you take a hard drive of a computer and hit it with a sledgehammer or throw it away, you can't get any information out of it. As you know, there are companies, if you pay them enough money, they will get an awful lot of your prior data out of that. And that's a rough analogy, but I'd be very careful, even in the case of the severely damaged patient, of saying there isn't enough structure in the redundant encoding of the synapses of the brain, that we couldn't restore a substantial part. It may be, given the kind of mathematical algorithms around, for what's called interpolation, that even between the damaged components we can fill in with pretty good estimates, and maybe get something better than before.
 
 [02:14:32] Art Bell:  
 Wow. Do you think that? Well, let me rephrase this. Are you displeased that the courts in the United States and politicians, frankly, at the highest level, take a very dim view of a great deal of this area of science? I mean, a very dim view to the point where they make it illegal to use fetuses in certain ways. They stop stem cell research, even though some of it is going on. I mean, they really are putting the clamps on a lot of this.

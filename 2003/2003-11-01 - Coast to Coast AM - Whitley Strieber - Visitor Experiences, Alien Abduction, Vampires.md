@@ -452,7 +452,7 @@ Well, it's by Hiroshi Nakamura.
 No, don't tell me who it's by. What does the article conclude about the analysis?
 
 [00:38:11] Caller 6 (Gordon):  
-Well, he concludes that has. There's some other film that was taken at the same time that NASA apparently fiddled with.
+Well, he concludes that NASA has... There's some other film that was taken at the same time that NASA apparently fiddled with.
 
 [00:38:22] Art Bell:  
 So he concludes they fiddled with it.

@@ -49,7 +49,13 @@ Now, how do you know that?
 Because we have been in a prophecy group for the last three years, receiving messages.
 
 [00:06:39] Art Bell:  
-I see, but Nostradamus- If that was so, excuse me, sir. But if that was true, just out of curiosity, why would Nostradamus have not told us of this immense event since he was probably the greatest predictor of events in the world?
+I see, but Nostradamus- If that was so-
+
+[00:06:41] Caller 2:  
+It's the Feast of the Holy Cross.
+
+[00:06:43] Art Bell:  
+Excuse me, sir. But if that was true, just out of curiosity, why would Nostradamus have not told us of this immense event since he was probably the greatest predictor of events in the world?
 
 [00:07:00] Caller 2:  
 Good question. I don't know. You'd have to ask him in the later life.
@@ -316,7 +322,7 @@ Yeah, no, I just thought of it the other day, and I thought I got to tell Art.
 Okay, well that's fine.
 
 [00:13:19] Caller 5 (Ben):  
-In and out, Art, and I'll just sit back and listen to you talk.
+My lines are in and out, Art, and I'll just sit back and listen to you talk.
 
 [00:13:21] Art Bell:  
 All right, take care. It's as good a, you know, shot as anybody. He refers to the - what we loosely call the Area 51 caller who was screaming and crying when our satellite, actually our satellite, the satellite we're on here, lost Earth lock, an event that has occurred since, but not prior, certainly never to my radio program. And I went in and I looked at the lights on my uplink, and they were all dark. They were all dark, and I thought obviously our uplink had failed. But what I never thought of was those lights don't come on if there is no satellite where you're pointed. So it was, you know, I looked for smoke. I couldn't see any smoke curling up behind the thing, but I thought it had failed, and it did so at one of the wildest moments on this program or in this program's history. I mean, here was this guy crying and screaming and telling me that he knew that our government was in the process of concocting some terrible thing that was going to wipe out a large segment of the population, and that's when we went off the air. Later to be told that our satellite had lost Earth lock. Yeah, right. First-time caller line, you're on the air. Hi.
@@ -1948,7 +1954,7 @@ Sasquatch goes again back to Native American. I've gotten two general definition
 So to go back to my original question: If a Bigfoot was moving toward you with obvious intent to do harm, your reaction would be to simply stand your ground and say, "Good Bigfoot, good Bigfoot." I mean, you said you wouldn't run, so what other alternatives are there?
 
 [02:21:23] James McMullen:  
-Well, here's my problem: I can't think of anything in the food chain in the Everglades itself, any animal, poisonous or not, reptile, name it, that I have any fear of. However-
+Well, here's my problem: I can't think of anything in the food chain in the Everglades itself, any animal, poisonous or not, reptile, name it, that I have any fear of. However, I'm very cautious.
 
 [02:21:41] Art Bell:  
 There are man-killing bears, aren't there?

@@ -805,7 +805,7 @@ Okay.
 Antimatter can be made quite easily, and some of it is made in the course of normal reactions. For instance, there's a process known as beta decay, where certain radioisotopes break down in a manner that produces either electrons or antimatter electrons, called positrons. So that's a natural source of anti-electrons right there. We can make antiprotons by using a linear accelerator, for instance, or a ring accelerator, and smashing normal protons into a block of dense matter such as tungsten, and then some antiprotons will emerge from the other side. Now there are sure to be much more efficient ways of making antimatter, and they have even made anti-hydrogen by putting antiprotons and anti-electrons together and done some small experiments on them.
 
 [01:34:20] Art Bell:  
-We have, all right. Well, it's not, Sir Charles. I'm sorry to interrupt. That matter and antimatter, when they come together, annihilate one another with a very large kaboom.
+We have, all right. Well, it's thought, Sir Charles, I'm sorry to interrupt, that matter and antimatter, when they come together, annihilate one another with a very large kaboom.
 
 [01:34:31] Charles Shults III:  
 Yes, they do, and it's more like a whoosh than a kaboom. What happens

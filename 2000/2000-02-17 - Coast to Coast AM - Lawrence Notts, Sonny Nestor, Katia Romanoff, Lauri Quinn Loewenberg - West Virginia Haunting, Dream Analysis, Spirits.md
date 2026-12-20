@@ -1529,13 +1529,10 @@ You're not happy?
 No, I'm not. I'm not happy. No.
 
 [01:33:28] Lauri Quinn Loewenberg:  
-Are they literal or
-
-[01:33:29] Unknown Speaker 3:  
-On
+Are they literal?
 
 [01:33:29] Art Bell:  
-The? They're as they're so literal. They're literal down to furnishings in the house. my mom, my dad, my relatives, my brothers, and I don't have brothers, by the way, in real life. I have sisters. I mean, I could go on and on and on and on. So literal that it's got me sitting here jabbering about it to you. That literal, and and and so I've opened up to it. Huh? Well, I don't know if that's a good thing. I don't know that I like dropping into somebody else's life like that. I felt all their, you know, some of their happiness and a lot of their pain. And sure,
+They're so literal. They're literal down to furnishings in the house. My mom, my dad, my relatives, my brothers, and I don't have brothers, by the way, in real life. I have sisters. I mean, I could go on and on and on and on. So literal that it's got me sitting here jabbering about it to you. That literal, and and and so I've opened up to it. Huh? Well, I don't know if that's a good thing. I don't know that I like dropping into somebody else's life like that. I felt all their, you know, some of their happiness and a lot of their pain. And sure,
 
 [01:34:12] Katia Romanoff:  
 Yeah, you were you were touching all the emotional highs and lows.
@@ -1877,13 +1874,13 @@ Skeletal skeletal muscles.
 Your skeletal muscles are paralyzed when you go into REM sleep. Otherwise, you would get up and act it out.
 
 [01:54:38] Katia Romanoff:  
-Right. So we go into the the brain is bathed in certain chemicals that keep you frozen During dream state, or like
+Right. So we go into the the brain is bathed in certain chemicals that keep you frozen during dream state.
 
 [01:54:46] Art Bell:  
-You said, you'd get
+Oh, is that so? Is that so?
 
 [01:54:48] Katia Romanoff:  
-Up walking around the room, acting out this dream.
+You'd get up walking around the room, acting out this dream.
 
 [01:54:55] Art Bell:  
 So then laughing is a physical activity that falls outside the realm, right?
@@ -1961,7 +1958,13 @@ It needs to. That's what recharges your batteries, and I don't mean your physica
 Yes.
 
 [01:57:59] Katia Romanoff:  
-Usually those are just as we're emerging. The the sleep state that's most akin to meditative states. you know the gurus of India, though they meditate and they have visions. Well, they've measured their brainwaves when they do this, and other mystics of other traditions.
+Usually those are just as we're emerging. The the sleep state that's most akin to meditative states. you know the gurus of India, though they meditate and they have visions. Well, they've measured their brainwaves
+
+[01:58:19] Art Bell:  
+Yes.
+
+[01:58:20] Katia Romanoff:  
+when they do this, and other mystics of other traditions.
 
 [01:58:22] Art Bell:  
 Yes.

@@ -2174,13 +2174,13 @@ Mhm. Well, I'm not a big movie fan anyway, so I don't like most movies. But well
 Well, then there are coincidences.
 
 [02:42:55] Caller 14:  
-Mhm. And the other thing is I want to thank you because a couple of weeks ago I called you up and I asked you what your opinion was on storing nuclear waste at Yucca Mountain, as unit for a science report.
+Mhm. And the other thing is I want to thank you because a couple of weeks ago I called you up and I asked you what your opinion was on storing nuclear waste at Yucca Mountain. I was doing it for a science report.
 
 [02:43:07] Art Bell:  
 Uh-huh.
 
 [02:43:07] Caller 14:  
-And so I mentioned you in my essay, and then I wrote a transcript of a phone call, and I gave it to the teacher, and he laughed when he read it because you had asked me if I would be willing to have the stuff stored near where I was in the Albany area, and I said yes, and that threw you off, and he cracked up when he read that part.
+And so I mentioned you in my essay, and then I wrote a transcript of our phone call, and I gave it to the teacher, and he laughed when he read it because you had asked me if I would be willing to have the stuff stored near where I was in the Albany area, and I said yes, and that threw you off, and he cracked up when he read that part.
 
 [02:43:26] Art Bell:  
 Mm.

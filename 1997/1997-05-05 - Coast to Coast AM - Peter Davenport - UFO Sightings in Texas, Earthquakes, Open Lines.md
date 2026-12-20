@@ -498,11 +498,8 @@ That was last night.
 [00:41:20] Art Bell:  
 Yes. Okay.
 
-[00:41:21] Caller 10:  
-Are
-
 [00:41:21] Art Bell:  
-You referring to the gentleman from NASA?
+Are you referring to the gentleman from NASA?
 
 [00:41:24] Caller 10:  
 No, no. This is the gentleman that was talking about manipulation of microorganisms and such.

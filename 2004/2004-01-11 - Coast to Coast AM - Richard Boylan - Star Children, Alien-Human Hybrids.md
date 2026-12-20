@@ -1445,7 +1445,7 @@ Okay.
 Any comment, Doctor? Anything on that?
 
 [02:18:23] Richard Boylan:  
-Well, the sort of the rogue operator could obviously be unhelpful, and you know, with things like telepathic communication, a person might be caught off guard to having somebody jar them when they're not even sure where it's coming from. These, you know, the trouble, the reason I hate to talk about this is first there's such an infinitesimal, tiny sliver of a fraction of a percent of the whole phenomenon, and the disinformation boys run with this theme as though that was most of who's in play with us, and that is a total misrepresentation of what's going on.
+Well, the sort of the rogue operator could obviously be unhelpful, and you know, with things like telepathic communication, a person might be caught off guard to having somebody jar them when they're not even sure where it's coming from. These, you know, the trouble, the reason I hate to talk about this is first there's such an infinitesimal, tiny sliver of a fraction of a percent of the whole phenomenon, and the disinformation boys run with this theme as though that was most of who's in play with Earth, and that is a total misrepresentation of what's going on.
 
 [02:19:09] Art Bell:  
 Fair enough, and you've represented what I think you believe quite well, young lady. Anything else?

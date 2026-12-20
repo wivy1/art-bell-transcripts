@@ -821,7 +821,7 @@ That's correct. And that's you know that really brings up a good point that we d
 There are, however, certain ways to ensure purity. For example, when you were using tapes, you used only brand new tapes. Unwrap the wrapping. There couldn't have been a prior recording on it. Brand new tapes, right?
 
 [00:51:38] Brendan Cook:  
-Of course.
+That's correct.
 
 [00:51:39] Art Bell:  
 Or conversely, you made sure that you were not near a radio station that might have somehow had RF getting into your equipment, producing what seemed to be voices or anything of that kind. In other words, every external influence has been dealt with and ruled out. Correct.
@@ -1862,10 +1862,10 @@ That exact thing.
 Yes, I would. Well, yeah, actually, yeah, you probably would. I get the emails, and that's what people have to understand that they're not listening to a sideshow, a freak show here. This is something you can do and prove to yourself.
 
 [01:51:26] Barbara McBeath:  
-And you don't have to do it at nighttime by yourself. You some of our best EVPs have been picked up in broad daylight. So people that are leery about doing it in the dark, you know, by themselves out in a cemetery, they can take a stroll through a cemetery at noon and.
+And you don't have to do it at nighttime by yourself. You some of our best EVPs have been picked up in broad daylight. So people that are leery about doing it in the dark, you know, by themselves out in a cemetery, they can take a stroll through a cemetery at noon.
 
 [01:51:45] Art Bell:  
-See, I'm going to be honest with you. I'm one of those people. I really wouldn't go strolling into a cemetery late at night in the dark by myself. No.
+See, I've got to be honest with you. I'm one of those people. I really wouldn't go strolling into a cemetery late at night in the dark by myself. No.
 
 [01:51:53] Barbara McBeath:  
 And you really shouldn't go by yourself. You should have at least another person with you, because the conversation between the two will likely generate EVP if there is a presence there.
@@ -2687,7 +2687,7 @@ Yes.
 And well, we tried doing that, but got no response. But I think the problem is down here is that nobody alive really wants to talk to you.
 
 [02:42:25] Art Bell:  
-So I was. I never thought of it that way. All right, thank you very much. East of the Rockies, you're on the air with GIS. Good evening.
+So I was. I never thought of it that way. All right, thank you very much. East of the Rockies, you're on the air with GIS. Good morning.
 
 [02:42:34] Caller 3 (Joe):  
 Hi, this is Joe in Nashville.
@@ -2756,7 +2756,7 @@ Actually, I'm up on Harrison. I'm up on Washington Boulevard, North Washington. 
 Yes, we've done many investigations there.
 
 [02:45:37] Caller 4:  
-Have you? And I was wondering. I was wondering what turned up. But if I myself, I've never seen anything weird. But they've actually they've denied publicly. I don't know if you've noticed this, but they've denied publicly that it is haunted, they've denied publicly that there are things actually underneath the hotel, like passageways, tunnels, and whatnot. I myself have been down there, and I was wondering if you guys have and what your findings were.
+Have you? And I was wondering. I was wondering what turned up, because I myself, I've never seen anything weird. But they've actually they've denied publicly. I don't know if you've noticed this, but they've denied publicly that it is haunted, they've denied publicly that there are things actually underneath the hotel, like passageways, tunnels, and whatnot. I myself have been down there, and I was wondering if you guys have and what your findings were.
 
 [02:45:58] Brendan Cook:  
 Well, if you go to our website, we do have EVP posted on our site from that hotel. Some of them have the original name of the hotel. Some of them are posted with the original name, and this was back when the owner had allowed us to do it before it was taken over by someone else. And other ones just refer to an old historic hotel.

@@ -346,16 +346,10 @@ So I guess he has some concerns as to you know possible prosecution for what he'
 Yes, there's a lot of strange things going on out there in the community right now with regard to threats and people have been burned out, threatening people to be burned out, and we're going to get into that a little bit next hour. All right, Renee, it should be a hell of a show. It's going to be Monday. It'd be a strange universe, the 14th at whatever time your local TV guide says it's on. Is that about right?
 
 [00:24:26] René Barnett:  
-That's right. I want to watch the following Monday also when we'll finally be showing our segment on Mel's Hole. Oh, oh, it's
+That's right. I want to watch the following Monday also when we'll finally be showing our segment on Mel's Hole. Oh.
 
 [00:24:35] Art Bell:  
-Going
-
-[00:24:35] René Barnett:  
-To
-
-[00:24:35] Art Bell:  
-Be on.
+Oh, it's going to be on.
 
 [00:24:35] René Barnett:  
 I thought you'd ask me about that, so I was prepared this time.
@@ -430,22 +424,13 @@ I I kind of remember you're telling me you were going to go to California to see
 Video. Yes, and some others did, I believe, who are now going to be in the documentary that they that they have made. I followed their various attempts to, or heard stories of their various attempts to get a TV special organized around this film.
 
 [00:26:29] Art Bell:  
-So, in other words, they they went and shopped
-
-[00:26:30] Whitley Strieber:  
-The
-
-[00:26:30] Art Bell:  
-Networks and that sort of thing.
+So, in other words, they went and shopped the networks and that sort of thing?
 
 [00:26:32] Whitley Strieber:  
 Yeah, I think they probably did. In any case, that that was not to be. Whether for what reason, I have no idea. I think it would have probably been a very successful special. But and anyone who tries to get television films and books and so forth out in this area knows that it it gets special treatment. So goodness only knows why they didn't succeed.
 
-[00:26:56] Art Bell:  
-In
-
-[00:26:59] Whitley Strieber:  
-Any case, I would also like to talk a little bit about the poor people who were there because two of them were quite unique people in the world. It wasn't just an ordinary sort of garden variety group of witnesses like like me. I mean, I I don't have any. There's no physical evidence connected with my case, at least not yet. But with the case of Alice Levy and Jesse Long, they are unique people because their cases are substantiated by remarkable physical evidence.
+[00:26:56] Whitley Strieber:  
+In any case, I would also like to talk a little bit about the poor people who were there because two of them were quite unique people in the world. It wasn't just an ordinary sort of garden variety group of witnesses like like me. I mean, I I don't have any. There's no physical evidence connected with my case, at least not yet. But with the case of Alice Levy and Jesse Long, they are unique people because their cases are substantiated by remarkable physical evidence.
 
 [00:27:35] Art Bell:  
 What kind of physical evidence?
@@ -1252,13 +1237,7 @@ I would agree with that, Art.
 Yeah, kind of angry.
 
 [01:22:35] Whitley Strieber:  
-It made me kind of happy. I thought
-
-[01:22:36] Art Bell:  
-It
-
-[01:22:37] Whitley Strieber:  
-Was great.
+It made me kind of happy. I thought it was great.
 
 [01:22:38] Art Bell:  
 Well, I know, but you've got a good open mind. Well,

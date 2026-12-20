@@ -1383,13 +1383,7 @@ Yeah. You only, I guess, become worried if you're attached to the physical reali
 I think we're already beginning to feel kind of advance of Texas. Right. What happened when I
 
 [02:29:07] Paul LaViolette:  
-say a few hundred years? I mean that doesn't rule out it might happen
-
-[02:29:11] Art Bell:  
-in
-
-[02:29:11] Paul LaViolette:  
-five years from now.
+say a few hundred years? I mean that doesn't rule out it might happen in five years from now.
 
 [02:29:12] Caller 4 (Quinton):  
 Okay. Well, thank you. That's that's what I wanted to say.

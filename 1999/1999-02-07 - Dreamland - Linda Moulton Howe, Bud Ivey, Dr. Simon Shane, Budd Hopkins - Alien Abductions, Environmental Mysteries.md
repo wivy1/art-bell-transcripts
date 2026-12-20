@@ -22,60 +22,60 @@ All right.
 [00:02:57] Linda Moulton Howe:  
 To the fact that there are so many different environmental assaults around us now. Tonight, I have some answers to recent environmental mysteries, including the strange white stuff found in water near Whiskeytown, California, and the die-off of birds in Louisiana. But first, there is unsettling news this week from New England about a rare virus attacking salmon there. When the first boats from Europe arrived at American shores, there were millions of wild salmon in rivers from Maine to Connecticut. But now there are only a couple of thousand left, and that is why this recent outbreak of what's called swim bladder sarcoma virus, seen only twice before in salmon, is especially tragic. All the virus-infected fish came from Maine's Pleasant River. Biologists have quarantined hatcheries there, and have had to kill hundreds of diseased salmon. Some scientists speculate that the virus has spread from commercial salmon farms along Maine's coast, where every year thousands of fish escape from their crowded holding pens. Just as humans crowded together can spread disease more easily, those commercial fish carry diseases to wild salmon that have no immunity. Another disease has been destroying birds on the west coast. One of the worst outbreaks of avian cholera in memory has killed more than 50,000 water birds in northern and central California, including the rare and beautiful Aleutian Canada geese that are already on the federal threatened species list. Fortunately, bird cholera is not typically transmitted to humans or other mammals. Scientists speculate that last month's cold weather caused birds to flock together in tight spaces of open water, which may have spread the disease. Just like the salmon crowded in those Maine commercial fisheries.
 
-Also in California, Associated Press reported recently that a mysterious substance was discovered in two natural springs in the Whiskeytown National Recreation Area, about six miles west of Redding. One of the men who discovered the strange stuff is Bud Ivey, chief of natural resource management at the Whiskeytown National Recreation Area. I ask him to describe this stuff.
+Also in California, Associated Press reported recently that a mysterious substance was discovered in two natural springs in the Whiskeytown National Recreation Area, about six miles west of Redding. One of the men who discovered the strange stuff is Bud Ivey, chief of natural resource management at the Whiskeytown National Recreation Area. I asked him to describe this stuff.
 
 [00:05:25] Art Bell:  
 World is getting to be a strange place.
 
-[00:05:29] Bud Ivey:  
+[00:05:29] Bud Ivey (recording):  
 You're looking at a mass of stuff, and if you think of hair on a dog's back, and expand the size of that hair to almost like a sixteenth of an inch, and one and a half inches long, white, whitish, eggshell white in color. These are attached, look like into the bottom of this soil, and they're filamentous, and they're in the stream of flowing water.
 
-[00:06:00] Linda Moulton Howe:  
+[00:06:00] Linda Moulton Howe (recording):  
 And when you put your hand in the water and touched it, what did it feel like?
 
-[00:06:06] Bud Ivey:  
+[00:06:06] Bud Ivey (recording):  
 Well, like a little slime, or barely perceptible to touch. It's very fragile.
 
-[00:06:12] Linda Moulton Howe:  
+[00:06:12] Linda Moulton Howe (recording):  
 And then, did it disappear where you tried to touch it?
 
-[00:06:15] Bud Ivey:  
+[00:06:15] Bud Ivey (recording):  
 Well, you could actually lift it out and pick it out with your fingers and see something, but then it looked kind of like cotton, or you know, real fine.
 
-[00:06:29] Linda Moulton Howe:  
+[00:06:29] Linda Moulton Howe (recording):  
 Mm-hmm. And in the water, did it make the stream for five or six feet look almost pure white?
 
-[00:06:35] Bud Ivey:  
+[00:06:35] Bud Ivey (recording):  
 In some areas, it was real thick and it you know covered the surface. In other areas, it didn't attach, and you could see the soil beneath it, beneath the flow.
 
-[00:06:50] Linda Moulton Howe:  
+[00:06:50] Linda Moulton Howe (recording):  
 And had you ever seen anything like that before?
 
-[00:06:52] Bud Ivey:  
+[00:06:52] Bud Ivey (recording):  
 No.
 
 [00:06:53] Linda Moulton Howe:  
 What is the weird stuff? Three different labs determined it's a bacterium that gets its energy by taking electrons from hydrogen sulfide, and it can only grow in water that has no oxygen. The Whiskeytown Springs have so much hydrogen sulfide you can smell it where the springs come out of the ground, and the water is so ancient it's called fossil water, dating back to the last ice age. But why did the bacterium show up now?
 
-[00:07:21] Bud Ivey:  
+[00:07:21] Bud Ivey (recording):  
 We had a fair-sized earthquake on Thanksgiving Day.
 
-[00:07:26] Linda Moulton Howe:  
+[00:07:26] Linda Moulton Howe (recording):  
 Mm-hmm.
 
-[00:07:27] Bud Ivey:  
+[00:07:27] Bud Ivey (recording):  
 And their question was, is this organism, do you think, the result of earthquake activity, and could it be related to volcanic activity? There's a lot of talk about those items in our regional area. So they thought it might be a- there might be a link there.
 
-[00:07:53] Linda Moulton Howe:  
+[00:07:53] Linda Moulton Howe (recording):  
 But hydrogen sulfide might be really related to some kind of volcanic activity that could have been set off by the earthquake.
 
-[00:08:00] Bud Ivey:  
+[00:08:00] Bud Ivey (recording):  
 Well, that's possible, or it could have been existent there all the time. I think this site that we found this stuff lies on a naturally occurring and known fault called the Hoadley Fault. We have other areas where we smell that hydrogen sulfide also along the fault. We have some other spring flows.
 
-[00:08:27] Linda Moulton Howe:  
+[00:08:27] Linda Moulton Howe (recording):  
 So this could be related to the fact that the earthquake might have jostled something that released some hydrogen sulfide more into the spring than had been before, and that may be why you found it.
 
-[00:08:38] Bud Ivey:  
+[00:08:38] Bud Ivey (recording):  
 Could be, could be. Or it's been there for a long time. We just didn't see it. I really don't know.
 
 [00:08:45] Linda Moulton Howe:  
@@ -84,46 +84,46 @@ In other news, recently there were Louisiana newspaper headlines such as quote, 
 [00:09:49] Art Bell:  
 Should be interesting.
 
-[00:09:51] Dr. Simon Shane:  
+[00:09:51] Dr. Simon Shane (recording):  
 There was no consistent bacterial infection. The microscopic examinations failed to show any signs which could be consistent with either a bacterial or a viral disease.
 
 [00:10:04] Art Bell:  
 Oh boy.
 
-[00:10:04] Dr. Simon Shane:  
+[00:10:04] Dr. Simon Shane (recording):  
 And again, subsequent tox screens and examination of liver, kidney, muscle, tissue, failed to reveal the presence of any toxin. So I came to the conclusion that what we were looking at here, and in view of the fact that only a small percentage of the flock was involved, we were actually looking at birds that were dying of hypoglycemia, low blood sugar, and the sequence would be that these are immature birds that are making their first migration. If you remember, about 10 to 12 days ago, there was a very serious weather disturbance involving the southeast and extending northeastwards with very, very high wind and rain. In fact, I think the storm spawned some tornadoes which caused serious damage.
 
-[00:10:56] Linda Moulton Howe:  
+[00:10:56] Linda Moulton Howe (recording):  
 Right.
 
-[00:10:56] Dr. Simon Shane:  
+[00:10:56] Dr. Simon Shane (recording):  
 I believe that the birds that are affected were the outliers in the migration, the later birds. They were very severely buffeted, stressed and strained by the weather, and when they came in, they were devoid of any fat, devoid of energy reserves, went down onto the ground. They did not eat, and they died. And in any migration, there will be a percentage of birds that die. In view of the fact, this is only approximately 400 to 500 out of, shall we say, 20,000 to 30,000 birds. That's not an excessive amount. What I think may have happened is that we may have had a clustering effect of these birds. Instead of these 400 or 500 that died being spread out over a large area of uninhabited land, we may have had a few coming down or clustering in areas where people would see them and pick them up. But I personally do not regard this as either a disease problem or a toxicity, based on the small numbers of birds involved. Based on the complete absence of any lesions, the absence of any infective organism, and the absence of any toxin that we could find in them.
 
-[00:12:10] Linda Moulton Howe:  
+[00:12:10] Linda Moulton Howe (recording):  
 Now how often have you in your work in veterinary medicine, heard of cases where a bird would suffer these kinds of deaths from low blood sugar?
 
-[00:12:22] Dr. Simon Shane:  
+[00:12:22] Dr. Simon Shane (recording):  
 Well, there are parallels in poultry where chickens with low blood sugar will show pretty much the same nervous clinical changes.
 
-[00:12:33] Linda Moulton Howe:  
+[00:12:33] Linda Moulton Howe (recording):  
 Now, were you able to make any analysis of the blood in these birds to determine if, in fact, they were hypoglycemic?
 
-[00:12:42] Dr. Simon Shane:  
+[00:12:42] Dr. Simon Shane (recording):  
 No, unfortunately, because all the birds that I have looked at, or that have come in, have been dead birds.
 
-[00:12:48] Linda Moulton Howe:  
+[00:12:48] Linda Moulton Howe (recording):  
 And in your practice, have you ever seen grackles suffer this kind of die-off before from a low blood sugar?
 
-[00:12:58] Dr. Simon Shane:  
+[00:12:58] Dr. Simon Shane (recording):  
 No, this particular connection has never been made. But I do know grackles die off as well as many other birds die off during migration. It's the weak ones which die.
 
-[00:13:09] Linda Moulton Howe:  
+[00:13:09] Linda Moulton Howe (recording):  
 And it is right now a hypothesis that it was low blood sugar, but you're not absolutely certain.
 
-[00:13:15] Dr. Simon Shane:  
+[00:13:15] Dr. Simon Shane (recording):  
 I do know that when birds suffer low blood sugar, they will show clinical signs consistent with the descriptions which have been provided, and that is definite.
 
-[00:13:23] Linda Moulton Howe:  
+[00:13:26] Linda Moulton Howe:  
 So that might be the answer to the Louisiana problem, Art.
 
 [00:13:30] Art Bell:  

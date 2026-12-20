@@ -2053,8 +2053,8 @@ Yes, step by step by step, methodically and systematically. Yes, they have burps
 [02:36:28] Art Bell:  
 The answer makes sense. First time caller line, you're on the air with Major Ed Dames. Hello.
 
-[02:36:32] Caller 5 (Shambi):  
-Hi. Yes. Yeah, I'm a big fan of the show. I'm Shambi up here in Seattle, and I was wondering. I actually I had a question about from a few years ago when I tuned in on a program where you had a Dr. Dames, Dr. Doom on the show. It was that you were he actually remote. It was right after a plane crash, and he actually I think it was the spring of 2001, and you were talking about how you remote viewed a inside a cockpit of an airplane, and someone was saying a prayer in Arabic. And I guess I was just curious as to whether or not that was actually a remote view of the September 11th events.
+[02:36:32] Caller 5 (Sean B.):  
+Hi. Yes. Yeah, I'm a big fan of the show. I'm Sean B. up here in Seattle, and I was wondering. I actually I had a question about from a few years ago when I tuned in on a program where you had a Dr. Dames, Dr. Doom on the show. It was that you were he actually remote. It was right after a plane crash, and he actually I think it was the spring of 2001, and you were talking about how you remote viewed a inside a cockpit of an airplane, and someone was saying a prayer in Arabic. And I guess I was just curious as to whether or not that was actually a remote view of the September 11th events.
 
 [02:37:09] Edward A. Dames:  
 No, you're talking about EgyptAir Flight 990 when it went down. I happened to do an Art Bell coast to coast show.

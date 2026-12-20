@@ -56,7 +56,7 @@ Trespassing was added. The original charge was resisting the reasonable instruct
 Huh. So it's like you walked across a line. I take it they had a what?
 
 [00:09:34] Michael Badnarik:  
-They did. They had phalanx of you know riot gear there and police officers and who were moderately hostile the least. I wanted to make sure that I didn't do anything that might be misconstrued as a threatening gesture. And eventually, they just opened up the ranks and let me walk through, and then they put the handcuffs on. David Cobb was also there. He's the presidential candidate for the Green Party.
+They did. They had phalanx of you know riot gear there and police officers and who were moderately hostile, to say the least. I wanted to make sure that I didn't do anything that might be misconstrued as a threatening gesture. And eventually, they just opened up the ranks and let me walk through, and then they put the handcuffs on. David Cobb was also there. He's the presidential candidate for the Green Party.
 
 [00:10:04] Art Bell:  
 For the Green Party, yeah.

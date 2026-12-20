@@ -257,7 +257,7 @@ Yeah. Well, well, all right.
 I be-
 
 [00:35:53] Art Bell:  
-Sure. I suppose if all the demons were exorcised, then there'd be nobody left to do the evil that is so rampant out there right now. And Father Martin did say that the speed with which evil is increasing in the world is frightening indeed. And that was some time ago. He was referring to about an 800 percent increase in New York alone, and it seems to be on the increase everywhere. So, Philo might have something. First time caller line, you are on the air. Hello.
+Sure. I suppose if all the demons were exorcised, then there'd be nobody left to do the evil that is so rampant out there right now. And Father Martin did say that the speed with which evil is increasing in the world is frightening indeed. And that was some time ago. He was referring to about an 800 percent increase in New York alone, and it seems to be on the increase everywhere. So, hmm, that fellow might have something. First time caller line, you are on the air. Hello.
 
 [00:36:29] Caller 5 (Garrett):  
 Hey, how's it going?

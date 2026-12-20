@@ -374,7 +374,13 @@ You left the Playboy Mansion to come and do the show.
 I was there doing an interview with Hugh Hefner in order to do some more digging and do the show. So, well, so you owe me big.
 
 [00:29:37] Art Bell:  
-You're crazy as a loon. I wouldn't have done that. You bet. I wouldn't have stayed, but I'm glad you didn't.
+You're crazy as a loon. I wouldn't have done that.
+
+[00:29:41] David Giammarco:  
+Would you like us to have stayed?
+
+[00:29:42] Art Bell:  
+You bet. I would have stayed, but I'm glad you didn't.
 
 [00:29:45] Richard C. Hoagland:  
 If you go down on Art's site on `theartbell.com` and under David Giammarco's name under tonight's guest,
@@ -665,9 +671,9 @@ What did they expect?
 Some guy from the Yonkers to have stowed on board and give computer commands or something?
 
 [00:49:09] Richard C. Hoagland:  
-But remember, what De Palma was doing here was a mirror image of key aspects of 2001, where we discovered that HAL went berserk because of the inanities of the overwhelming security. Remember, 2001, thirty some years ago, done by Kubrick and Clarke, was the first film about space and extraterrestrial life that basically said in 1968, just before that amazing Christmas mission that I wound up being a part of, because that was my first stint with Cronkite during that Christmas whirl around the moon. Kubrick and Clarke said, if they find it, they will hide it because you can't take it. And we all-
+But remember, what De Palma was doing here was a mirror image of key aspects of 2001, where we discovered that HAL went berserk because of the inanities of the overwhelming security. Remember, 2001, thirty some years ago, done by Kubrick and Clarke, was the first film about space and extraterrestrial life that basically said in 1968, just before that amazing Christmas mission that I wound up being a part of, because that was my first stint with Cronkite during that Christmas whirl around the moon. Kubrick and Clarke said, if they find it, they will hide it because you can't take it. And we all said, "Oh, come on."
 
-[00:49:48] Art Bell:  
+[00:49:50] Art Bell:  
 The obvious implication in a mission that's already secret is that there was somebody on that mission or somebodies who had a level of knowledge above the rest of the crew.
 
 [00:50:02] Richard C. Hoagland:  

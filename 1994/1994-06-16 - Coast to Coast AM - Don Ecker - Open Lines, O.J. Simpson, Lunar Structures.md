@@ -1758,85 +1758,85 @@ Thank you. And incidentally, you have a great show, Art, and have a very happy b
 [01:31:18] Art Bell:  
 Ah, thank you. Ah, yes. Ah, yes, it is my birthday. Toll free line, you're on the air. Hello.
 
-[01:31:25] Caller 21:  
+[01:31:25] Caller 21 (Mark):  
 Hi. Who's this?
 
 [01:31:26] Art Bell:  
 Art Bell. Who were you expecting?
 
-[01:31:27] Caller 21:  
+[01:31:27] Caller 21 (Mark):  
 Well, I guess I'm listening to the wrong show or the different show because I'm in KOH. Oh, maybe
 
 [01:31:34] Art Bell:  
 it's a delay. It's a six second delay, sir. Okay,
 
-[01:31:36] Caller 21:  
+[01:31:36] Caller 21 (Mark):  
 I didn't understand what was going on there. I'd like to just—I'm kind of distressed here because of the caller from Kentucky that you had before the break.
 
 [01:31:44] Art Bell:  
 Yes,
 
-[01:31:45] Caller 21:  
+[01:31:45] Caller 21 (Mark):  
 delivering the news about the murder weapon.
 
 [01:31:49] Art Bell:  
 Yes,
 
-[01:31:50] Caller 21:  
+[01:31:50] Caller 21 (Mark):  
 I just watched CNN, a local news here in Reno, and then I listened to the ABC update between the break and your and now, and they're not saying anything about anything like that.
 
 [01:32:02] Art Bell:  
 Well, maybe it's not true. I mean, you know, listen, don't believe everything you hear on talk radio. We get reports all the time. People say things sometimes for their own reasons. They're not always true.
 
-[01:32:14] Caller 21:  
+[01:32:14] Caller 21 (Mark):  
 Oh, okay. Well, I just I just want to let people out there know that any of the news sources that I've been in touch with say that there is no murder weapon that people.
 
 [01:32:22] Art Bell:  
 Yeah, that's right. the The report from the the guy in Kentucky was that he had heard they had found a murder weapon in Chicago, I believe.
 
-[01:32:29] Caller 21:  
+[01:32:29] Caller 21 (Mark):  
 Right, but they haven't even. They're still pretty quiet about what's going on in Chicago.
 
 [01:32:34] Art Bell:  
 How do you listen? Let me ask you. It sounds like you're distressed at this whole thing. And are you a fan of O.J.'s?
 
-[01:32:43] Caller 21:  
+[01:32:43] Caller 21 (Mark):  
 Oh yeah, just like everybody else. Yeah, my only one comment on would be that, I mean, just because you're a celebrity, you can crack up too, just like any normal human being. That
 
 [01:32:52] Art Bell:  
 sounds like you're starting to feel like he did it.
 
-[01:32:57] Caller 21:  
+[01:32:57] Caller 21 (Mark):  
 I'm I'm bent in that way because of the reports about how he had beat her up pretty good the first time.
 
 [01:33:07] Art Bell:  
 Yeah, that that's that's a problem. I agree, and the the evidence does The reported evidence that we know about does seem to be leading in a very convincing direction.
 
-[01:33:17] Caller 21:  
+[01:33:17] Caller 21 (Mark):  
 A little more distressing news here in Reno. We're in the middle of a massive child search. We lost a three and a half year old girl out of her home.
 
 [01:33:27] Art Bell:  
 Oh, out of her out of out of her home.
 
-[01:33:28] Caller 21:  
+[01:33:28] Caller 21 (Mark):  
 Her mother went to take a shower and she was gone. When she got back, they decided to to look around for about 24 hours before calling police. Now it's it's been about 36 hours. Three and a half years old. They think she's been kidnapped. So when the when dawn breaks here in Reno, we're me and a bunch of people are going to go out and volunteer and try to find this girl. Hopefully, she hasn't been kidnapped.
 
 [01:33:53] Art Bell:  
 Good good luck. Good luck.
 
-[01:33:55] Caller 21:  
+[01:33:55] Caller 21 (Mark):  
 Right out of her home again.
 
 [01:33:58] Art Bell:  
 thank you for the call. We'll stay on top of that one.
 
-[01:34:00] Caller 21:  
+[01:34:00] Caller 21 (Mark):  
 It'll be on national. I think it's they've got somebody from ABC coming in. It’s gonna get—
 
 [01:34:05] Art Bell:  
 I’m sure they will. I’m sure they will.
 
-[01:34:07] Caller 21:  
+[01:34:07] Caller 21 (Mark):  
 Gonna be a big one … we don’t find her.
 
 [01:34:08] Art Bell:  
@@ -3835,19 +3835,19 @@ All right, but that- okay, bye. I'm taking calls from Reno, and I'm learning wha
 
 And on the toll-free line, you're on the air.
 
-[03:06:27] Caller 45 (Mark):  
+[03:06:27] Caller 21 (Mark):  
 Hi, Art. This is Mark in Reno. I was the guy that broke the news the first time.
 
 [03:06:31] Art Bell:  
 Yes, Mark. And-
 
-[03:06:32] Caller 45 (Mark):  
+[03:06:32] Caller 21 (Mark):  
 I talked- as soon as I saw it hit the 11 o'clock local news. Sir, they gave the police number to call if he had any information. I called the detectives and told them I would volunteer in the morning, and they're taking numbers for what they call a group, you know, combing-
 
 [03:06:52] Art Bell:  
 Through. Sure, to go out and spread out, and yes, I understand. Listen, I really can't let you call back.
 
-[03:06:58] Caller 45 (Mark):  
+[03:06:58] Caller 21 (Mark):  
 Okay, well, I just thought you'd like- the update is that they still have 80 police officers at that site that that gentleman was talking about.
 
 [03:07:05] Art Bell:  
@@ -3857,91 +3857,91 @@ Yup, I'm telling you, if it was me and it was my child and I thought there was f
 
 On the wild card line, you're on the air. Hello. Hello.
 
-[03:08:01] Caller 46:  
+[03:08:01] Caller 45:  
 Mr. Bell.
 
 [03:08:02] Art Bell:  
 Yes, hello.
 
-[03:08:02] Caller 46:  
+[03:08:02] Caller 45:  
 I had a couple of things. I watched that story on Paula, and the thing that fascinated me the most about it was when she brought up the American Spectator story.
 
 [03:08:15] Art Bell:  
 Oh, yes.
 
-[03:08:16] Caller 46:  
+[03:08:16] Caller 45:  
 Was what caused her to have to come forward because it had destroyed most of her credibility.
 
 [03:08:20] Art Bell:  
 Well, yeah, I really thought that that too made sense. In other words, she was depicted as somebody who who had sex with a guy, and so you can imagine if you were Paula and you had said all this to your family and friends, they knew the story, right?
 
-[03:08:37] Caller 46:  
+[03:08:37] Caller 45:  
 Right.
 
 [03:08:37] Art Bell:  
 So had it been just her and completely private, she'd never told anybody, maybe she'd kept her mouth shut. But as it was, it besmirched her reputation.
 
-[03:08:45] Caller 46:  
+[03:08:45] Caller 45:  
 Right. That's- I thought she was really credible.
 
 [03:08:49] Art Bell:  
 Yeah. And-
 
-[03:08:49] Caller 46:  
+[03:08:49] Caller 45:  
 And I had thought that before.
 
 [03:08:51] Art Bell:  
 Mister- Mister-
 
-[03:08:52] Caller 46:  
+[03:08:52] Caller 45:  
 That I'd heard that.
 
 [03:08:53] Art Bell:  
 "Mr. Donaldson, what's a conservative?"
 
-[03:08:56] Caller 46:  
+[03:08:56] Caller 45:  
 I had another question I wanted to ask you about, too, if you might be able to explain to me. We went to the trouble of amending the Constitution so that we could elect our senators rather than have them appointed by state legislators.
 
 [03:09:11] Art Bell:  
 Yes.
 
-[03:09:13] Caller 46:  
+[03:09:13] Caller 45:  
 Why would we give up our right to elect judges?
 
 [03:09:19] Art Bell:  
 Oh, I wouldn't.
 
-[03:09:22] Caller 46:  
+[03:09:22] Caller 45:  
 Now, in almost every state, it's now been set up so that they're appointed.
 
 [03:09:28] Art Bell:  
 Ah, right. Well, wherever possible, I would try and retain the right to have a vote.
 
-[03:09:34] Caller 46:  
+[03:09:34] Caller 45:  
 That's the thing I've been advocating here. That's- which, by the way, I'm in Denver, and KNUS is where I listen to you.
 
 [03:09:40] Art Bell:  
 Oh, yes, sir. Well, anything that makes our judiciary responsive to the will and, in essence, of the community with regard to crime, I think it would be a good thing. And the more you have them appointed and not elected, the less responsive they're liable to be.
 
-[03:10:00] Caller 46:  
+[03:10:00] Caller 45:  
 That's the thing I've been finding, because I know it's almost like we've only got one government branch now, and it's all ran by the judicial system. The rest of them get elected, but they don't seem to be doing much unless a judge approves.
 
 [03:10:15] Art Bell:  
 Well, I'll tell you, in some categories, the judicial system had better get off its duff and start getting some things done, or people are going to be feeling in very revolting mood.
 
-[03:10:31] Caller 46:  
+[03:10:31] Caller 45:  
 Now, did Arizona appoint their lower court judges also, or are they still elected?
 
 [03:10:36] Art Bell:  
 I'm not sure. We'll ask somebody in Arizona. How's that?
 
-[03:10:40] Caller 46:  
+[03:10:40] Caller 45:  
 I was going to say Arizona is one state I hadn't checked on, but-
 
 [03:10:43] Art Bell:  
 Well, all right.
 
-[03:10:44] Caller 46:  
+[03:10:44] Caller 45:  
 I know they had a lot of political problems down there a couple of times, so I'm thinking that they're still elected.
 
 [03:10:48] Art Bell:  
@@ -3949,61 +3949,61 @@ All right, let's find out. Thank you. If there's anybody in Arizona can tell us,
 
 On the toll-free line, you're on the air.
 
-[03:10:56] Caller 47 (Rick):  
+[03:10:56] Caller 46 (Rick):  
 Yes, Art?
 
 [03:10:56] Art Bell:  
 Yes, sir.
 
-[03:10:57] Caller 47 (Rick):  
+[03:10:57] Caller 46 (Rick):  
 This is Rick from Reno area. I want to know if you want some more particulars on that girl.
 
 [03:11:01] Art Bell:  
 Yes, Rick, I do.
 
-[03:11:02] Caller 47 (Rick):  
+[03:11:02] Caller 46 (Rick):  
 Okay, it's Mailin Stafford. She's three and a half years old, Asian female. She looks Spanish. Thirty-three pounds, very thin, brown hair, brown eyes, a gap in the bottom teeth. Excuse me, wearing blue shirt with cartoon characters and pink pajama bottoms.
 
 [03:11:25] Art Bell:  
 Okay. And then the description of her mother being in the shower at the time is accurate?
 
-[03:11:30] Caller 47 (Rick):  
+[03:11:30] Caller 46 (Rick):  
 Yes. So if there's anybody out there listening that, you know, might spot this child-
 
 [03:11:36] Art Bell:  
 Call the police.
 
-[03:11:37] Caller 47 (Rick):  
+[03:11:37] Caller 46 (Rick):  
 Oh, immediately.
 
 [03:11:40] Art Bell:  
 What is the speculation now in Reno, or are they just holding off from any speculation? Do they seem to feel that she wandered off?
 
-[03:11:50] Caller 47 (Rick):  
+[03:11:50] Caller 46 (Rick):  
 As of now, they're still holding off on any determination on if somebody grabbed her or she just walked off.
 
 [03:11:58] Art Bell:  
 Were there any signs at all of entry? Or in other words, you could kind of, it seems to me, look at the scene and determine if there was an adult there, or you might be able to- whether a door was ajar or, you know, anything like that.
 
-[03:12:14] Caller 47 (Rick):  
+[03:12:14] Caller 46 (Rick):  
 Well, as far as I know, they haven't released any information like that, and I'm pretty sure if they had any leads like that to go on, they would be, you know, pursuing them right now.
 
 [03:12:25] Art Bell:  
 I'll bet you a lot of parents are holding their kids close in Reno today.
 
-[03:12:28] Caller 47 (Rick):  
+[03:12:28] Caller 46 (Rick):  
 Yeah, and what's spooky is, as your previous caller said on Monica DaSilva, this sure is a-
 
 [03:12:34] Art Bell:  
 Reminiscent?
 
-[03:12:35] Caller 47 (Rick):  
+[03:12:35] Caller 46 (Rick):  
 Yeah, and it's awful close to the same thing. So it's going to really make people start wondering around here.
 
 [03:12:42] Art Bell:  
 Well, I wish you all luck at daylight in Reno.
 
-[03:12:45] Caller 47 (Rick):  
+[03:12:45] Caller 46 (Rick):  
 Yep, we're going to find her, hopefully one way or another.
 
 [03:12:48] Art Bell:  
@@ -4011,67 +4011,67 @@ Thank you, my friend. Huh. Bye-bye. I sincerely wish you all luck. I hope she's 
 
 Wild card line, you're on the air. Good morning.
 
-[03:13:22] Caller 48 (Tad):  
+[03:13:22] Caller 47 (Tad):  
 Oh, hi.
 
 [03:13:23] Art Bell:  
 Hello, hello.
 
-[03:13:23] Caller 48 (Tad):  
+[03:13:23] Caller 47 (Tad):  
 This is Tad in Seattle.
 
 [03:13:24] Art Bell:  
 Yes, Tad.
 
-[03:13:25] Caller 48 (Tad):  
+[03:13:25] Caller 47 (Tad):  
 And on the last news break, I heard some more about the O.J. Simpson thing.
 
 [03:13:30] Art Bell:  
 Yes.
 
-[03:13:31] Caller 48 (Tad):  
+[03:13:31] Caller 47 (Tad):  
 And I heard something. I wasn't paying close attention until I heard something about the murder weapon being found in Chicago in a field that someone had seen him near.
 
 [03:13:45] Art Bell:  
 Boy.
 
-[03:13:46] Caller 48 (Tad):  
+[03:13:46] Caller 47 (Tad):  
 And-
 
 [03:13:47] Art Bell:  
 Is there any part of this that there wasn't a witness for?
 
-[03:13:51] Caller 48 (Tad):  
+[03:13:51] Caller 47 (Tad):  
 Yeah, you know, and-
 
 [03:13:52] Art Bell:  
 They're beginning every single little step of the way. It's like, blood's here, blood's there, types right. Here we go. Somebody saw the car. Yes, he was there. The dogs were barking at this time. Yes. Oh, boy, it's like they've got this whole thing nailed down if you listen to the press.
 
-[03:14:06] Caller 48 (Tad):  
+[03:14:06] Caller 47 (Tad):  
 Right, and the thing that really gets me is, you know, I'm a big football fan and I'm a fan of O.J. Simpson, and you know, you get the feeling that you know these public personalities. But I'm really starting to think, like, this guy probably did it, and it's hard for me to believe based on the image I've built in my mind.
 
 [03:14:25] Art Bell:  
 Yes, I understand that, and a lot of people just are not accepting it. His persona on television was sort of a gentle giant, you know.
 
-[03:14:33] Caller 48 (Tad):  
+[03:14:33] Caller 47 (Tad):  
 Yeah, and also he doesn't seem like a stupid man at all. He seems very intelligent, and yet you hear about a glove right outside the door.
 
 [03:14:41] Art Bell:  
 Well, if it- if it did occur, let's- for the sake of the conversation, if it did occur, it would have been an absolute crime of passion.
 
-[03:14:48] Caller 48 (Tad):  
+[03:14:48] Caller 47 (Tad):  
 Yeah.
 
 [03:14:49] Art Bell:  
 It would have been maybe a tragic mistake. Maybe he thought he was seeing something that he really wasn't seeing, or maybe he was seeing it. Who knows? Either way, crimes of passion of that sort, I guess, tend to be stupid.
 
-[03:15:03] Caller 48 (Tad):  
+[03:15:03] Caller 47 (Tad):  
 Yeah, I mean, jeez, I mean, with all the evidence, the way it's coming out, you know, it's really, like I say, strange. You know, in the beginning, I was trying to think of- you know, I didn't want to believe it at all that he would do something like that. You know, I was kind of like you. You know, maybe he's being framed, because this is just coming down so, you know, so perfectly to- To corner him. But, you know, if this last piece of information is true, then, jeez, you know, tomorrow might be a big day with this story, too.
 
 [03:15:39] Art Bell:  
 Yeah, it's going to be a big story, not just today, but it's going to be a big story. I mean, imagine the trial.
 
-[03:15:47] Caller 48 (Tad):  
+[03:15:47] Caller 47 (Tad):  
 Yeah.
 
 [03:15:48] Art Bell:  
@@ -4080,19 +4080,19 @@ Imagine-
 [03:15:48] Unknown Speaker 2:  
 It's-
 
-[03:15:49] Caller 48 (Tad):  
+[03:15:49] Caller 47 (Tad):  
 It's- it's incredible. And like the other caller mentioned, you know, the Goldman that was killed was a very fit individual, and, you know, I keep reading that he put up a fierce fight. And I can't imagine too many people, you know, that probably could have killed him other than someone really big and strong like O.J. I mean, because, you know, it was hand to hand. It wasn't like a gun.
 
 [03:16:16] Art Bell:  
 Yeah. Well, I, you know, we've still got to reserve judgment, innocent until proven guilty. But, boy, I'll tell you, it's piling. It's piling up.
 
-[03:16:25] Caller 48 (Tad):  
+[03:16:25] Caller 47 (Tad):  
 Yeah, well, and we- like you've been-
 
 [03:16:28] Art Bell:  
 The only, the only- my only reservation here is, remember, we're hearing all this stuff from the press. Now, it may turn out to be true, but I've been in this business long enough to be cautious, and a lot of it may not be.
 
-[03:16:42] Caller 48 (Tad):  
+[03:16:42] Caller 47 (Tad):  
 Right.
 
 [03:16:43] Art Bell:  
@@ -4104,31 +4104,31 @@ Still, the toll-free line, you're on the air. Hello. Hello there. No, you're not
 
 On the wild card line, you are on the air. Good morning.
 
-[03:17:27] Caller 49 (Charlie):  
+[03:17:27] Caller 48 (Charlie):  
 This is Charlie in California.
 
 [03:17:30] Art Bell:  
 Yes.
 
-[03:17:31] Caller 49 (Charlie):  
+[03:17:31] Caller 48 (Charlie):  
 Speaking of O.J. Simpson, here's- here's the problem that I have in this case. This is not a heat-of-passion homicide. If the evidence is accurate, you're talking about- because I heard on the news just the last hour, you're talking about ski mask found, gloves found. This is a lying-in-wait- a lying-in-wait double homicide.
 
 [03:17:55] Art Bell:  
 That doesn't mean it's not a crime of passion, Charlie. I think you're dead wrong. I think it absolutely- if it is, if it is his crime, then it is going to turn out to be one of passion. I guarantee it.
 
-[03:18:05] Caller 49 (Charlie):  
+[03:18:05] Caller 48 (Charlie):  
 If, if you find your wife in bed with someone, maybe. But if you actually go to a store, get some gloves so no one can, so no one will find your fingerprints. Get the weapon. Get a ski mask. But-
 
 [03:18:18] Art Bell:  
 Charlie, Charlie, Charlie, look. There's no indication- I haven't heard the ski mask business.
 
-[03:18:24] Caller 49 (Charlie):  
+[03:18:24] Caller 48 (Charlie):  
 Well, I did.
 
 [03:18:25] Art Bell:  
 All right. Well, maybe it's true, maybe not. But I- if you were going to plan this out, Charlie, you wouldn't have traces of blood all over the place. You wouldn't have bloody gloves in your residence as evidence, if these reports are true.
 
-[03:18:40] Caller 49 (Charlie):  
+[03:18:40] Caller 48 (Charlie):  
 Well, the criminal might have gotten afraid and so forth and so on. But if he waited outside, that's lying in wait.
 
 But the point being is that under no circumstances will you see them throw special circumstances at O.J. Simpson. The reason being is because O.J. Simpson is a native son of California, and California will not put O.J. Simpson to death under any circumstances. And that's one of the problems that I have with the death penalty, is that there's always that political tinge in it that you really can't get rid of.
@@ -4138,13 +4138,13 @@ California will never put O.J. Simpson to death, even though I consider this to 
 [03:19:27] Art Bell:  
 Charlie, don't you think you really are rushing to judgment here?
 
-[03:19:30] Caller 49 (Charlie):  
+[03:19:30] Caller 48 (Charlie):  
 No, I'm just saying, if the evidence is correct, if he did wait outside with a knife like that, nearly cut someone's head off, killed- murder- viciously murdered two people, and then try to cover it up.
 
 [03:19:43] Art Bell:  
 All I'm saying is that if it was a premeditated crime, Charlie, it was the poorest planned premeditated crime I've ever seen my whole life. There's evidence and witnesses everywhere.
 
-[03:19:54] Caller 49 (Charlie):  
+[03:19:54] Caller 48 (Charlie):  
 Oh, no question about that. But if you get a- if you get- if you get the knife and get the ski mask and get whatever, that's premeditated all day long, and it should- it should carry the death penalty, but it won't because it's political.
 
 Last, let me say, on Jimmy Carter, there's no question. Out of all the former presidents, I believe that Jimmy Carter is the most respected around the world.
@@ -4152,19 +4152,19 @@ Last, let me say, on Jimmy Carter, there's no question. Out of all the former pr
 [03:20:18] Art Bell:  
 And how much- how much respect- how much respect you have for Warren Christopher?
 
-[03:20:23] Caller 49 (Charlie):  
+[03:20:23] Caller 48 (Charlie):  
 Warren Chris- Warren Christopher is a good- is a good man, too. But the point- the point is this. You guys-
 
 [03:20:28] Art Bell:  
 Why is Jimmy Carter having to do his job then?
 
-[03:20:30] Caller 49 (Charlie):  
+[03:20:30] Caller 48 (Charlie):  
 Let me make my point here. You guys- well-
 
 [03:20:32] Art Bell:  
 Now answer that question. Why is Jimmy Carter having to do Christopher's job?
 
-[03:20:35] Caller 49 (Charlie):  
+[03:20:35] Caller 48 (Charlie):  
 Because Jimmy- Jimmy Carter has more rapport with North Korea than- but let me- let me say this. I really- let me say this real fast. Let me say this real fast. I can get it in. I know you- know you- I know you might not let me.
 
 But let me just say that it's amazing you guys can talk about foreign policy being out of control because we're- under Ronald Reagan, if you'll remember, you had a guy named Poindexter and North who ran foreign policy without the president's knowledge, unless Ronald Reagan's a liar, which I assume he's not. And you guys had no problem with that, but why do you have a problem with this?

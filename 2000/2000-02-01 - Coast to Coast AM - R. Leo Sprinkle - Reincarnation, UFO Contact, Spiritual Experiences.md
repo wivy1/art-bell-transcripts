@@ -316,9 +316,6 @@ Yes, yes.
 [00:38:31] Art Bell:  
 Doctor, hold on. We'll be right back. We're going to break here at the top of the hour. Professor Leo Sprinkle is my guest. I'm Art Bell, and from the High Desert, this is Coast to Coast AM.
 
-[00:39:03] Unknown Speaker 1:  
-Our.
-
 [00:39:45] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
@@ -656,12 +653,6 @@ Oh yes. That don't have our best interests in mind. Oh yeah, there are. But you 
 [01:16:58] Art Bell:  
 We're at the top of this hour. Do you want to stick around, answer a few phone questions, or okay, good, stay right where you are then. Dr. Leo Sprinkle is my guest. We'll be right back. Now these are powerful words. Words of love. It's probably the most powerful thing in the universe, I suspect. Oh, my God.
 
-[01:17:59] Unknown Speaker 1:  
-Got
-
-[01:18:42] Unknown Speaker 2:  
-A heartache.
-
 [01:18:45] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
@@ -973,8 +964,8 @@ Now, as you know, they do pretty serious research.
 [01:35:16] R. Leo Sprinkle:  
 Lot of people have described the notion of the window. That seems to be a portal or a doorway between what we think of as reality and another dimensional reality.
 
-[01:35:27] Unknown Speaker 3:  
-Yeah,
+[01:35:27] Art Bell:  
+Yeah.
 
 [01:35:27] R. Leo Sprinkle:  
 That seems to be an example of that kind of experience.
@@ -1036,7 +1027,7 @@ Yes, Mike.
 [01:45:09] Caller 4 (Mike):  
 And I had an experience happen to where I basically made contact with a being that was completely humanoid-looking, shape everything.
 
-[01:45:18] Unknown Speaker 4:  
+[01:45:18] Unknown Speaker 1:  
 Yes.
 
 [01:45:18] Caller 4 (Mike):  

@@ -530,7 +530,7 @@ Limbaugh had, right? And these things-they don't just amplify noise like the old
 I'm very- I love computers. I've got to say that right off the bat. However, I really do see the possibility for I mean once you're how can I put this right? Yeah, once you are connected to a computer, you're you have neural connections to a computer. Then I understand that to a certain point we control it, but at some point, wouldn't there be the possibility of a bidirectional beginning of a communication? In other words, at some point, couldn't we really totally begin to integrate with a computer, either using it or it using us? I don't know which way it would go.
 
 [00:51:44] Michael Fumento:  
-Well, I've got to tell you, on my desktop, my two-year-old desktop computer, I've got a name for it. I've it up there on top. HAL 9000.
+Well, I've got to tell you, on my desktop, my two-year-old desktop computer, I've got a name for it. I've posted it up there on top. HAL 9000.
 
 [00:51:56] Art Bell:  
 HAL 9000, great.

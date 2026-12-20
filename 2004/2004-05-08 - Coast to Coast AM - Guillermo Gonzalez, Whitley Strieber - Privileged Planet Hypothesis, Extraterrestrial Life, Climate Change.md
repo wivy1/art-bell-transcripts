@@ -1113,7 +1113,7 @@ So you just don't think they're there?
 Not at least not in the galaxy. Like I said.
 
 [01:36:30] Art Bell:  
-Okay. Well, David in Portland, Oregon writes: If your guest is a Christian, and if I read correctly, the probability of life in the universe increases with the theory of a creator, then how is it that you came to the conclusion that we are alone?
+Okay. Well, David in Portland, Oregon writes: If your guest is a Christian, and if I heard correctly, the probability of life in the universe increases with the theory of a creator, then how is it that you came to the conclusion that we are alone?
 
 [01:36:46] Guillermo Gonzalez:  
 Yeah, well, it's just based on the probabilities. Now, I say, I didn't say we in the book that we are alone.
@@ -1158,7 +1158,7 @@ And for example, one of them is that it's just a selection effect. No matter wha
 Okay, Amy in California says, "How can you be so sure your guest isn't biased in his findings due to his biblical beliefs? I'm kind of troubled by this."
 
 [01:40:39] Guillermo Gonzalez:  
-There's always a possibility, and that's true, of course. And in fact, every scientist, no matter what their beliefs are, is biased. Every scientist has a metaphysical or philosophical set of
+There's always a possibility, and that's true, of course. And in fact, every scientist, no matter what their beliefs are, is biased. Every scientist has a metaphysical or philosophical set of beliefs.
 
 [01:40:52] Art Bell:  
 Including the atheists,

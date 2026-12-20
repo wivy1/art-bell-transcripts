@@ -846,13 +846,7 @@ Yes, sir. I hear you. Same
 To you. My first question, out here in California, Fresno, you know, we had Garth Brooks here. We would sure love to see you here again.
 
 [00:53:26] Willie Nelson:  
-Well, I'd like
-
-[00:53:27] Caller 3 (Robert):  
-To
-
-[00:53:27] Willie Nelson:  
-Come through there.
+Well, I'd like to come through there.
 
 [00:53:27] Caller 3 (Robert):  
 Oh, I hope you do, sir. My second question for your millions of fans: please consider being up on the big screen again. We'd love to see you on the screen.

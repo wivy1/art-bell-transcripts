@@ -179,13 +179,7 @@ And you did that.
 Well, it's kind of it's been happening to me since I was five years old, you know, and I really didn't know what it was. And once I figured it out, I have to tell you, it is the most incredible gift you could ever receive in this lifetime. It's wonderful.
 
 [00:37:43] Art Bell:  
-Okay, you called
-
-[00:37:44] Albert Taylor:  
-The
-
-[00:37:44] Art Bell:  
-Book Soul Traveler. Is that have you really made up your mind, Albert? That that is what's happening. That your what we call your soul is
+Okay, you called the book Soul Traveler. Is that have you really made up your mind, Albert? That that is what's happening. That your what we call your soul is
 
 [00:37:54] Albert Taylor:  
 Really
@@ -439,13 +433,7 @@ You are familiar, are you not, with the ascended masters business,
 Somewhat, yes.
 
 [00:50:16] Art Bell:  
-Is this the kind
-
-[00:50:17] Albert Taylor:  
-Of
-
-[00:50:17] Art Bell:  
-Thing we're talking about?
+Is this the kind of thing we're talking about?
 
 [00:50:18] Albert Taylor:  
 I I would say so, yes, yes, and and I would say that each one of us are are in in the process of becoming this particular type of guide and and even more. Some of us, all of us, will experience this type of thing
@@ -622,13 +610,7 @@ Yes,
 I had no idea that I knew she was married, but I had no idea that her and her husband slept in separate beds. I also had no idea that she slept with a heating pad wrapped around her leg. Really? When I came back to the yeah, I thought it was a cast or something because you you don't perceive things exactly. I mean, you see images, but if you start thinking and trying to guess what it is, you'll see whatever you want.
 
 [01:10:53] Art Bell:  
-So you're telling me that when you got back, you went to see your doctor,
-
-[01:10:57] Albert Taylor:  
-The
-
-[01:10:58] Art Bell:  
-One who had examined you and everything.
+So you're telling me that when you got back, you went to see your doctor, the one who had examined you and everything.
 
 [01:10:59] Albert Taylor:  
 No, it wasn't. No, not that doctor. It was more of the metaphysical teacher. The one
@@ -709,13 +691,7 @@ I have done that, yes, and you know I have no name for it. I call it the name me
 How, pray tell, what in other words, what's the difference between the traveling we've been talking about and the traveling you're now talking about?
 
 [01:14:32] Albert Taylor:  
-Okay, you mean
-
-[01:14:33] Art Bell:  
-The
-
-[01:14:33] Albert Taylor:  
-Physical traveling?
+Okay, you mean the physical traveling?
 
 [01:14:34] Art Bell:  
 No, no, I mean traveling to the realm where spirits reside. Okay, you call it heaven. I don't know.
@@ -975,16 +951,10 @@ Yeah, because our show seems to fit their type of you know market.
 All right, to the public we go. On the first-time caller line, you're on the air with Albert Taylor. Hi.
 
 [01:35:22] Caller 1:  
-Hello. How
-
-[01:35:23] Art Bell:  
-Are
-
-[01:35:23] Caller 1:  
-You? I'm
+Hello. How are you?
 
 [01:35:24] Art Bell:  
-Fine.
+I'm fine.
 
 [01:35:25] Caller 1:  
 The comment I had was it wasn't necessarily toward Albert or toward you. I just thought I would throw this out. I've been intrigued by this this subject for years, and for most of my life had never had an experience. I've had friends that have done it, and I've kind of looked at it tongue in cheek and thought, yeah, right. About three oh, probably four years ago, I was laying in my bed in that state you two have been talking about, kind of asleep, kind of awake. My wife was in the front room nursing a baby, our baby. Anyway, I suddenly noticed that I was I was I was floating out of my body, and my first thought was, wow, this is cool. I finally done it. At that instant, some force hit me. It was like a linebacker or a train or something, and just slammed me. I flew through two walls into another room and landed on the floor, sitting against the wall. Wow! And as I was sitting there, I kind of looked up and I noticed two very malevolent feeling beings descending from the ceiling.
@@ -1978,19 +1948,7 @@ All right.
 That's what they're there for. They're they they call them guides for a good reason.
 
 [02:35:40] Art Bell:  
-Yeah. There you are. East
-
-[02:35:41] Albert Taylor:  
-Of
-
-[02:35:41] Art Bell:  
-The Rockies. You're on the
-
-[02:35:42] Albert Taylor:  
-Air
-
-[02:35:42] Art Bell:  
-With Albert Taylor. Hi.
+Yeah. There you are. East of the Rockies, you're on the air with Albert Taylor. Hi.
 
 [02:35:44] Unknown Speaker 16:  
 Hello.

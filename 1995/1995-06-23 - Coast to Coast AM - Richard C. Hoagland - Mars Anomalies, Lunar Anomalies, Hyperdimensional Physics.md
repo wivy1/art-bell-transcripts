@@ -1131,10 +1131,10 @@ Sure. All right. So then, I guess that theory extends across from the the remain
 Well, we haven't finished with Mars Observer.
 
 [01:08:03] Art Bell:  
-No, that's true. So, but the theory is linear. That's
+No, that's true. So, but the theory is linear, isn't it?
 
 [01:08:07] Richard C. Hoagland:  
-Exactly. In other words, this this plan, this fear, this control by a few, at the recommendation of a few academics. Remember, you got to remember back to how government worked in the 1950s. It doesn't work this way anymore. You can basically, you know, bought, buy and pay for scientists depending upon how much money you got. Remember the nuclear power issue, back in the '70s, where you had nuclear scientists basically saying there was nothing wrong with nuclear power and you know build more reactors.
+That's exactly. In other words, this plan, this fear, this control by a few, at the recommendation of a few academics. Remember, you got to remember back to how government worked in the 1950s. It doesn't work this way anymore. You can basically, you know, bought, buy and pay for scientists depending upon how much money you got. Remember the nuclear power issue, back in the '70s, where you had nuclear scientists basically saying there was nothing wrong with nuclear power and you know build more reactors.
 
 [01:08:35] Art Bell:  
 Yes.
@@ -2406,10 +2406,10 @@ Well, it's true that the common person wouldn't pay a lot of attention. The moon
 Astronomy buffs, scientists, physicists,
 
 [02:10:51] Art Bell:  
-Geologists. Yeah, that's right. These people would begin to notice the same five photographs. Well,
+Geologists. Yeah, that's right. These people would begin to notice the same five photographs, wouldn't they?
 
 [02:10:55] Richard C. Hoagland:  
-But they have- but they haven't really noticed it because they think it's all the same. So I started thinking about this, and then of course because of the physics, we began discussing in our group, particularly me and Erol Torun, who is my colleague at Defense Mapping in Washington, the the physics impact of the moon.
+Well, but they have- but they haven't really noticed it because they think it's all the same. So I started thinking about this, and then of course because of the physics, we began discussing in our group, particularly me and Erol Torun, who is my colleague at Defense Mapping in Washington, the the physics impact of the moon.
 
 Without digressing too much, this hyperdimensional physics, you know, really is a very powerful tool. Once you start assessing the idea of a unified approach to the physics of the universe, and you look at all the various things it should affect, you begin to realize that it should have effects all the way from astrophysics, what makes the sun shine, to geophysics, what makes earthquakes, to biology and biophysics, you know, and we as biological creatures who are conscious are the epitome of that last discipline.
 

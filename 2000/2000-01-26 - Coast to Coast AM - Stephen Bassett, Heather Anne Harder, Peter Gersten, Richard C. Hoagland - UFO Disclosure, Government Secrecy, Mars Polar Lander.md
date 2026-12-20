@@ -280,10 +280,10 @@ Stephen, anything before the top of the hour?
 [00:31:52] Stephen Bassett:  
 Hit the nail on the head. We have, in spite of our great wealth and enormous political and military power, we've got a serious dysfunctional situation going on, almost like a cancer, an imbalance between the the three main branches of government and this vast intelligence complex. The Constitution was not written with that in mind. It was written with checks and balances to adjust between those three branches: judiciary, and executive and legislature.
 
-They didn't envision this huge military-industrial complex with huge intelligence segments. The balance of power shifted so significantly in certain areas that major issues, not the least of which is an extraterrestrial issue, are considered off limits for certain presidents. Some, if they are deemed worthy, we think are briefed. Others are not. This is about as bad a thing that could happen to a a nation otherwise healthy as you can imagine. And if we don't get people up on the stage with these standard candidates bringing up those kinds of ideas, and there's many others that Dr. Harder has on her on her website, which you are not going to see in the campaign, we can talk about those later. Unless those kind of ideas get up on those stages, this game is going to keep going on and going on until maybe
+They didn't envision this huge military-industrial complex with huge intelligence segments. The balance of power shifted so significantly in certain areas that major issues, not the least of which is an extraterrestrial issue, are considered off limits for certain presidents. Some, if they are deemed worthy, we think are briefed. Others are not. This is about as bad a thing that could happen to a a nation otherwise healthy as you can imagine. And if we don't get people up on the stage with these standard candidates bringing up those kinds of ideas, and there's many others that Dr. Harder has on her on her website, which you are not going to see in the campaign, we can talk about those later. Unless those kind of ideas get up on those stages, this game is going to keep going on and going on until maybe something very unpleasant happens.
 
-[00:33:00] Art Bell:  
-Doctor Harder, that some presidents have been briefed on things that others have not?
+[00:33:02] Art Bell:  
+Do you agree, Doctor Harder, that some presidents have been briefed on things that others have not?
 
 [00:33:07] Heather Anne Harder:  
 I think it seems that way, but again, I'm not inside that loop, so I can't say absolutely yea or nay. But we certainly know that Jimmy Carter, when he was running for president, talked about his UFO contacts. He talked about his experience, and he vowed that when he became president, he was going to make the truth be known.
@@ -448,8 +448,8 @@ It's been my joy.
 [00:52:45] Art Bell:  
 You take care, and we'll be back with Stephen Bassett and Richard C. Hoagland and more shortly.
 
-[00:52:53] Unknown Speaker 2:  
-You're listening to the Twin Cities Talk Station, AM fifteen hundred KSTP. When the wind blows.
+[00:52:57] Unknown Speaker 1 (recording):  
+You're listening to the Twin Cities Talk Station, AM 1500 KSTP.
 
 [00:53:02] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
@@ -844,7 +844,7 @@ All right, with all due respect to Joe, and it's a very good response to what we
 Sure.
 
 [01:34:08] Richard C. Hoagland:  
-Sure. The fact of the matter is that there is a trend, and the press are going to say, "Hey, wait a minute. These are things the American people really give a damn about. And it's novel. It's new. It's not taxes. It's not Social Security. It's not education."
+Sure. The fact of the matter is that there is a trend, and the press are going to say, "Hey, wait a minute. These are things the American people really give a damn about. And it's novel. It's new. It's not taxes. It's not Social Security. It's not education. It's not health care."
 
 [01:34:20] Art Bell:  
 It's even entertaining, and they'll like that.
@@ -913,11 +913,8 @@ It disappears too.
 [01:37:55] Richard C. Hoagland:  
 No.
 
-[01:37:56] Unknown Speaker 3:  
-All help.
-
-[01:37:57] Art Bell:  
-So so in other words, something changes.
+[01:37:56] Art Bell:  
+So in other words, something changes.
 
 [01:37:59] Richard C. Hoagland:  
 Something radically changes because the crew on the second mission undergo an extraordinary series of events and occurrences and bizarre things, and apparently a lot of the $120 million is being spent on special effects, the likes of which has never been seen on the screen before.

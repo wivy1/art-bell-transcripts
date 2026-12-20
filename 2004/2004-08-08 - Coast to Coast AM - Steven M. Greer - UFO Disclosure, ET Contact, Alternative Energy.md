@@ -281,7 +281,7 @@ Okay, so all in all, what do you think you saw?
 I have no idea. I flashed the light at it three times. My flashlight.
 
 [00:17:06] Art Bell:  
-That's a Dr. Greer move to me.
+That sounds like a Dr. Greer move to me.
 
 [00:17:08] Caller 3 (Carl):  
 To let it know that I had seen it.
@@ -1112,7 +1112,7 @@ Yeah, I'm not. Well, only in the sense that we are not the kind of people who ge
 Right.
 
 [00:52:10] Steven M. Greer:  
-So my view of it is that you know we have a responsibility to step up and do the right thing to get this information out. And I have to remind people that as recently as a couple months ago, I was meeting with a member of Congress who's very good friends with John Kerry and discussing this whole matter and particularly the energy issue, as it relates to it, and they were there is enormous interest within Congress. There was enormous interest in the Clinton administration, as you know. I met with very senior people in the Clinton.
+So my view of it is that you know we have a responsibility to step up and do the right thing to get this information out. And I have to remind people that as recently as a couple months ago, I was meeting with a member of Congress who's very good friends with John Kerry and discussing this whole matter and particularly the energy issue, as it relates to it, and they were there is enormous interest within Congress. There was enormous interest in the Clinton administration, as you know. I met with very senior people in the Clinton administration.
 
 [00:52:40] Art Bell:  
 I'm well aware.
