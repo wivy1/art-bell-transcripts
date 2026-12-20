@@ -883,7 +883,7 @@ Yeah. Well, of course, you can never be 100% sure, but being now 70 years old, h
 Sure.
 
 [01:09:13] Michael Rugg:  
-Always back to Bigfoot reading and whatever. And then the last 10 years now, all I have been doing is Bigfoot. So I think about this when I go to bed. I'm still thinking about it when I get up in the morning. I go to my computer. I check in and see what everybody else is doing. Then we have people come in here from 11 to 6 all day long. They come in here and they want an education. They want to know facts, and they come in here wanting to share experiences. Quite often those people come in and they won't even talk to me until everybody leaves. Then they'll come in and say, "I've been wanting to talk to you about this, but I was afraid I couldn't do it with other people around." And then they'll spill their guts, some kind of outrageous story that would make most people just, you know, roll their eyes and invoke woo.
+Always back to Bigfoot, reading or whatever. And then the last 10 years now, all I have been doing is Bigfoot. So I think about this when I go to bed. I'm still thinking about it when I get up in the morning. I go to my computer. I check in and see what everybody else is doing. Then we have people come in here from 11 to 6 all day long. They come in here and they want an education. They want to know facts, and they come in here wanting to share experiences. Quite often those people come in and they won't even talk to me until everybody leaves. Then they'll come in and say, "I've been wanting to talk to you about this, but I was afraid I couldn't do it with other people around." And then they'll spill their guts, some kind of outrageous story that would make most people just, you know, roll their eyes and invoke woo.
 
 [01:09:56] Art Bell:  
 Right. So.
@@ -1591,7 +1591,7 @@ Okay. Okay. The night that I observed it, it was late night, and I was right in 
 Oh yes.
 
 [01:56:34] Caller 9 (John):  
-I had a flashlight go from side to side because I was scared to death was going to run into it. And this thing took one step sideways, and it was in the middle of that road, and it was about fifteen feet from me. And
+I had a flashlight going from side to side because I was scared to death was going to run into it. And this thing took one step sideways, and it was in the middle of that road, and it was about fifteen feet from me. And
 
 [01:56:49] Art Bell:  
 Oh, that's close!

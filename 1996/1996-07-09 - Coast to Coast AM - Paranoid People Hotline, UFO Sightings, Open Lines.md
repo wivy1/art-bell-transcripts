@@ -2880,7 +2880,7 @@ Ah, yeah. A couple of things. First, you once mentioned that you got Ray Briem, 
 I did shortly after I came on KABC, which has now been quite a while. I said on the air I wanted to talk to Ray. I'd love to talk to him, interview him, and by gosh, we did it. He came on and we did a couple hours, I think.
 
 [02:09:19] Caller 37 (Ed):  
-Yeah. Well, if I could recommend a guest, if you get him, there was a gentleman a few years ago also on KABC, Bill Jenkins. Have you ever heard of him?
+Yeah. Well, if I could recommend a guest, if you could get him, there was a gentleman a few years ago also on KABC, Bill Jenkins. Have you ever heard of him?
 
 [02:09:28] Art Bell:  
 Ah, yes, I've heard the name.
@@ -3766,7 +3766,7 @@ It is not. It's meant to go up and help build the space station. It's not meant 
 My friend that works it.
 
 [02:41:01] Art Bell:  
-Well, then I have now lost all confidence in your friend. It's not meant to evacuate mankind from from the Earth. Where does he get this kind of thing? It's meant to provide easy reusable access to relatively low Earth orbit and to service the space station. I don't know if people get these things. West of the Rockies, you're on the air.
+Well, then I have now lost all confidence in your friend. It's not meant to evacuate mankind from from the Earth. Where does he get this kind of thing? It's meant to provide easy reusable access to relatively low Earth orbit and to service the space station. I don't know where people get these things. West of the Rockies, you're on the air.
 
 [02:41:25] Caller 49 (John):  
 Yeah, Art. This is John in Penelope, California.

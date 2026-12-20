@@ -295,7 +295,7 @@ Yes, it's it. The spin of the Earth is the whole frame of reference.
 It's the whole frame of reference. But doctor, doctor, objects moving in opposite directions have a much higher relative difference in speed than objects moving in the same direction. So an eastbound flight should be a much longer flight than a westbound flight, shouldn't it, doctor? Since the world is supposedly spinning towards the east.
 
 [00:21:31] Josh Grindlay:  
-That's correct. But there is something that you may have noticed. It's called wind and weather, which is what makes the difference between eastbound and westbound flights. It's the circulation of the atmosphere that the plane is flying through.
+That's correct. But there is something that you may have noticed that's called wind and weather, which is what makes the difference between eastbound and westbound flights. It's the circulation of the atmosphere that the plane is flying through.
 
 [00:21:46] Art Bell:  
 Jet stream too.

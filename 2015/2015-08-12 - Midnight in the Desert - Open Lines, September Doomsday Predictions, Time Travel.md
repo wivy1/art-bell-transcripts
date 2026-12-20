@@ -2290,7 +2290,7 @@ Yes, I was 15 years old at the time, and I had to disguise myself as a boy in or
 Oh, that's true. They were pretty. Women were pretty much repressed then, huh?
 
 [01:49:56] Caller 20 (April):  
-Yes. Well, yeah, and I can tell you what I remember of what happened. I'm not sure if all of what happened.
+Yes. Well, yeah, and I can tell you what I remember of what happened. I'm not sure if it's all of what happened.
 
 [01:50:04] Art Bell:  
 Oh no, go ahead.

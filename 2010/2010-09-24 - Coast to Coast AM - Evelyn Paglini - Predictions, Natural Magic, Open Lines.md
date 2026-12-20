@@ -602,10 +602,10 @@ Let's talk about magic for a moment. A lot of listeners are quite Christian, of 
 Well, magic has always been; it's on in every culture, across every continent, throughout the ages. And yes, it's real, and every person has the ability to tap into nature and the elements and to use its vibration and its forces to influence, to manipulate, and sometimes to change or to bring into the physical plane of existence a desired goal.
 
 [01:14:28] Art Bell:  
-What is the source of magic, Evelyn? I mean, is it God?
+What is the source of magic, Evelyn? I mean, is it God? It's God?
 
 [01:14:34] Evelyn Paglini:  
-It's God. Yeah, God is the one that has provided us with nature and the elements, and
+Yeah, God is the one that has provided us with nature and the elements, and
 
 [01:14:41] Art Bell:  
 So it's nature through God. God's at the one end, but it's nature because I know that in witchcraft you call on-

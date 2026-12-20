@@ -978,7 +978,7 @@ Okay. Well, don't forget "To Serve Man".
 Yes. You don't remember "To Serve Man"?
 
 [01:36:08] Grant Cameron:  
-No, I don't know what you're talking. I have no idea.
+No, I don't know what you're talking about. I have no idea.
 
 [01:36:10] Art Bell:  
 Okay, all right. I'll explain. There was a, I believe it was a Twilight Zone episode, in which the aliens came down, and they made a great speech and a great deal out of how they were going to serve man. And then at the very end, Grant, it turned out that "To Serve Man" was actually a cookbook.

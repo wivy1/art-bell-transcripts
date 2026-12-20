@@ -85,7 +85,7 @@ I think that that came from the early movies, science fiction movies that we had
 Right. It's interesting because Kenneth Arnold, you know, he didn't actually see saucers, and apparently the Roswell craft wasn't, you know, technically a saucer.
 
 [00:16:02] Art Bell:  
-There you go. Right. You're absolutely right. Okay. Well, anyway, I really wanted to call attention to that. I wanted people to look at it. It is, to me, as much, if not more, of a mystery than well stuff that's like a saucer.
+There you go. Right. You're absolutely right. Okay. Well, anyway, I really wanted to call attention to that. I want people to look at it. It is, to me, as much, if not more, of a mystery than well stuff that's like a saucer.
 
 [00:16:18] Preston Dennett:  
 Yeah. You know what I like about the photograph actually is you can see this thing before it's fully formed.

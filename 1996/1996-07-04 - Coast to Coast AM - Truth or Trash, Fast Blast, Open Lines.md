@@ -953,7 +953,7 @@ Thank you.
 Take care. Now, see that? That tells you the kind of story that I want here. Boy, that was amazing! Amazing. Never heard of such a thing. It's a first time, and I've heard a lot of World War II stories. You know, it's first time I ever heard anything anything like that.
 
 [00:48:29] Art Bell:  
-I'm the judge of those stories that gets admitted to a panel. That's how it works. All other numbers are panel renderings, truth or trash renderings. And remember, you can ask the storyteller a question if you wish. Here comes our next. What is your first name, please?
+I'm the judge of those stories that get submitted to a panel. That's how it works. All other numbers are panel renderings, truth or trash renderings. And remember, you can ask the storyteller a question if you wish. Here comes our next. What is your first name, please?
 
 [00:48:47] Caller 24 (Eugene):  
 My first name's Eugene.
@@ -2546,7 +2546,7 @@ Oh man!
 The fish had literally eaten his way out.
 
 [01:50:29] Art Bell:  
-The little fish ate the big. Oh man, that is an incredible story.
+The little fish ate the big fish. Oh man, that is an incredible story.
 
 [01:50:33] Caller 71 (Angel Eyes):  
 Yeah, and this little fish was no bigger than four inches. He was about three to four inches.
@@ -4808,7 +4808,7 @@ Thank God for the His Son Jesus Christ.
 Thank you. A nice little religiousism. East of the Rockies, you're on the air.
 
 [03:14:25] Caller 224:  
-Art, how can you be two places at once when you really know where at all?
+Art, how can you be two places at once when you're really nowhere at all?
 
 [03:14:29] Art Bell:  
 Oh, I can do that easily. I've done it for years. Demonstrated it right here. West of the Rockies, you're on the air.
