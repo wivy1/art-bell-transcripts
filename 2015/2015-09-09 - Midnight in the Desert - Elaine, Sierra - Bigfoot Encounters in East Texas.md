@@ -1784,7 +1784,13 @@ It does
 It's like really does yeah it's like it's a scream. All of a, I mean, we all opened our eyes. We're staring. Took, I mean, we couldn't move. And I had a drum next to me, and I go and I was thinking, well, the only thing I could do is drum, you know, because we're so scared, we didn't know what to do, and I start drumming, and they did start becoming quieter when I started drumming. But I'm telling you, there had to been like four out there, and when you hear that sound, it's. But anyway, my nephew had told me so many times they encountered them out there, they saw them, they saw them run everything. But you know, I understand why people have a hard time because you really either if you just hear the sound one time, you know, there's no denying that sound, and if you see them for you know, then you know. But in the beginning, Elaine, did he ever follow you or anything?
 
 [02:18:44] Elaine:  
-Well, no, I never felt him following me. I just felt his presence, you know. And like I said, he'd come out at sunset and at night. If I felt his presence, I'd I'd maybe go out on the front porch or something, but I didn't really go out. I I you know I don't you know. Yeah. My bloodhound always tells me when he's close by. You know how you can understand a dog by the way they bark. Yes. My bloodhound will cry. He'll go oh when when he's close by. You know, and so I can always tell pretty much. And he will not track him. He will not track Bigfoot. He won't. Oh, he doesn't. No, and he won't bother the food. If I put the food out there next to the scat, none of the animals will bother the food.
+Well, no, I never felt him following me. I just felt his presence, you know. And like I said, he'd come out at sunset and at night. If I felt his presence, I'd I'd maybe go out on the front porch or something, but I didn't really go out. I I you know I don't you know. Yeah. My bloodhound always tells me when he's close by. You know how you can understand a dog by the way they bark. Yes. My bloodhound will cry. He'll go oh when when he's close by. You know, and so I can always tell pretty much. And he will not track him. He will not track Bigfoot. He won't.
+
+[02:19:29] Caller 20:  
+Oh, he doesn't?
+
+[02:19:30] Elaine:  
+No, and he won't bother the food. If I put the food out there next to the scat, none of the animals will bother the food.
 
 [02:19:39] Caller 20:  
 Have you ever seen him eat in front of you?

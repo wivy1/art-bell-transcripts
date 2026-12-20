@@ -99,10 +99,16 @@ I did. Oh, what was the one? The last about the nuclear? I didn't get a chance t
 Oh well, that'll cure you right up.
 
 [00:17:31] Caller 3 (Stephen):  
-That was a very interesting show, to say the least. And I actually had one quick question to you because I know a lot of people want to talk to you, but I had an interesting question for you that I don't think I've ever heard you mention. And the question is: now that you're back on the air, and I kind of want to ask you, how does it make you feel? Kind of talk about your legacy. Like, how does it make you feel to know that so many people are impacted by your voice alone? And just how does that feel? Like, what have you ever described that before?
+That was a very interesting show, to say the least. And I actually had one quick question to you because I know a lot of people want to talk to you, but I had an interesting question for you that I don't think I've ever heard you mention. And the question is: now that you're back on the air, and I kind of want to ask you, how does it make you feel? Kind of talk about your legacy. Like, how does it make you feel to know that so many people are impacted by your voice alone? And just how does that feel? Like, have you ever described that before?
 
 [00:17:59] Art Bell:  
-No, I haven't, but I'll try, Stephen. Thank you. Yeah, I guess I'm at the age where people begin talking about legacies, right? You're a legend, and all this stuff. I hate it. Actually, I hate that stuff. I really do. I am still creating, so I guess that would be my answer. My legacy is not to be written yet because I am still creating, and I guess I'll be doing that all my life. So I speak not of my legacy at this point, nor the legendary stuff. I appreciate it all; it's very nice, but I am still creating. Let's go back to the phones and say hello there. You are on the air.
+No, I haven't, but I'll try, Stephen.
+
+[00:18:01] Caller 3 (Stephen):  
+Thank you.
+
+[00:18:04] Art Bell:  
+Yeah, I guess I'm at the age where people begin talking about legacies, right? You're a legend, and all this stuff. I hate it. Actually, I hate that stuff. I really do. I am still creating, so I guess that would be my answer. My legacy is not to be written yet because I am still creating, and I guess I'll be doing that all my life. So I speak not of my legacy at this point, nor the legendary stuff. I appreciate it all; it's very nice, but I am still creating. Let's go back to the phones and say hello there. You are on the air.
 
 [00:18:50] Caller 4 (Plasmon Polariton):  
 Hi, Art. This is Plasmon Polariton. I'm listening to shortwave, WTWW, on 5085 kHz. Great signal comes most of the nights, but you know it is nice to get on the computer a couple nights. And when I did that, the sound quality was audio stereo, very nice. And I wish I could do it all the time, but I just don't have internet connection. Where I spend a lot of my time on the Continental Divide doing astronomy, and because of the dark skies and the proximity to the VLA, we don't have very good internet connectivity there. But I have been exploring this Martian cliff dwelling creature, which was photographed by photographs.
