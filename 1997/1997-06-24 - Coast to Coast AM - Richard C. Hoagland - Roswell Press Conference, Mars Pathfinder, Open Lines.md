@@ -2418,7 +2418,7 @@ I had gotten Admiral Byrd's a copy of Admiral Byrd's diaries. It's still possibl
 Yes.
 
 [02:40:46] Caller 34 (Shane):  
-And when everything was going on with John Hoag and about Phoenix, about the lights and the V ships, right? There's a lot of different correlations there between the stuff that Admiral Byrd talks about in his diaries.
+And when everything was going on with John Hogue and about Phoenix, about the lights and the V ships, right? There's a lot of different correlations there between the stuff that Admiral Byrd talks about in his diaries.
 
 [02:41:00] Art Bell:  
 I'd like to read them.
