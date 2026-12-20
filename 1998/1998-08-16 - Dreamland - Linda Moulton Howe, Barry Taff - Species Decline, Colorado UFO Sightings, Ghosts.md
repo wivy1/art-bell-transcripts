@@ -725,10 +725,10 @@ Really?
 Really. And it was the most. I mean, just standing there, watch it raining pennies.
 
 [01:21:15] Art Bell:  
-Was pennies from heaven? Right.
+Was pennies from heaven?
 
 [01:21:17] Barry Taff:  
-Exactly.
+Right, exactly.
 
 [01:21:18] Art Bell:  
 Was this? My God, I can barely imagine that. Was this your first official investigation of this kind?
@@ -1172,7 +1172,7 @@ That makes life more difficult.
 All right. Let's go east of the Rockies. You're on the air with Dr. Barry Taff. Hi.
 
 [02:12:43] Caller 4 (Mike):  
-Hello, Art. This is Mike in Edison, New Jersey. Usually, listen to you over WCTC in New Brunswick. First time on `broadcast.com`. We'd love to speak with you.
+Hello, Art. This is Mike in Edison, New Jersey. Usually, listen to you over WCTC in New Brunswick. First time on `broadcast.com`. Pleasure to speak with you.
 
 [02:12:51] Art Bell:  
 Glad to have you,
