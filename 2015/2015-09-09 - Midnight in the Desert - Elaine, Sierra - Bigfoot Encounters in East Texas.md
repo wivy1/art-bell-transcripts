@@ -104,7 +104,7 @@ Well, he was about ten or twelve feet away from me, and he was so big that when 
 Over eight feet. Can you describe him beyond that? Did you have the million candle power on him?
 
 [00:14:19] Elaine:  
-No, my son had took that, but there was a moon out, and he's light colored, and I could see him from the moon reflecting on him. And he had a big head, and didn't seem to have much of a neck. He just went from his big head down to his wide shoulders, and he stood there with his arms hanging down, and he just stood there and looked at me for a while. It was a few seconds, you know, probably ten or fifteen seconds, and then he turned and sprinted off towards the darkness, towards the north, and the dogs started barking. The horses across the way started running.
+No, my son had took that, but there was a moon out, and he's light colored, and I could see him from the moon reflecting on him. And he had a big head, and it didn't seem to have much of a neck. He just went from his big head down to his wide shoulders, and he stood there with his arms hanging down, and he just stood there and looked at me for a while. It was a few seconds, you know, probably ten or fifteen seconds, and then he turned and sprinted off towards the darkness, towards the north, and the dogs started barking. The horses across the way started running.
 
 [00:15:06] Art Bell:  
 All right, can you describe anything about this creature? Did what have hair?
@@ -518,7 +518,7 @@ Oh yeah, and on top of her story, I've had, you know, my own encounters separate
 Boy, for me, I… it ruined the moment.
 
 [00:42:45] Sierra:  
-I'm telling you, I only got out there fast. It was my bathroom, so right. So we had this, we had this back bedroom, and I was sleeping back there for some reason. And and I was laying with my head by the window, and this only happened like once. And it was like a snort next to the glass, and I didn't even move. I thought to myself, I'm not even gonna look because it sounded like a horse, and there's no horses anywhere close. And that that really scared me. And that was a while back. And then the million candle power was just like she said. Walked out, lit it right up, straight across the road, right through the sidewalk, right across the road to the hay bales, and there he was. And he just looked right at me and just went right. I thought, no, it had to be a cat, and I thought that was no cat.
+I'm telling you, I only got out there fast. It was my bathroom, so right. So we had this, we had this back bedroom, and I was sleeping back there for some reason. And and I was laying with my head by the window, and this only happened like once. And it was like a snort next to the glass, and I didn't even move. I thought to myself, I'm not even gonna look because it sounded like a horse, and there's no horses anywhere close. And that that really scared me. And that was a while back. And then the million candle power was just like she said. Walked out, lit it right up, straight across the road, right through the sidewalk, right across the road to the hay bales, and there he was. And he just looked right at me and just went right down. I thought, no, it had to be a cat, and I thought that was no cat.
 
 [00:43:32] Art Bell:  
 All right, if you were to describe what you saw, would it come out any differently? I mean, what did you see? Describe what you saw.
@@ -563,7 +563,7 @@ And apparently, according to your according to your mom, pie.
 Yeah, and of course, over the years, yeah, what he takes without a trace, there's nothing ever left.
 
 [00:46:25] Art Bell:  
-I guess if you leave something like that food, would have to almost almost any animal would interpret that as a friendly gesture, I would think.
+I guess if you leave something like that food, it would have to almost almost any animal would interpret that as a friendly gesture, I would think.
 
 [00:46:38] Sierra:  
 Mm-hmm. And animals like possums or coons, they're going to shred up the plastic and leave it trashed. Or a dog, the neighbor's dog, get in your trash and leave it strewn everywhere. These are either perfectly delicately undone and removed from the packaging, like a person would remove a sandwich, or gone completely.
@@ -1046,7 +1046,7 @@ Hey, Elaine. I have a question. I think I saw something a lot like what you're d
 Well, it was at night, and I he just stood there and looked at me. You know, I really didn't get a chance to see him looking around or nothing. The other time I seen him, my bloodhound showed and looked over towards the drive going by the house. He was him and the other, the young one, were there, and they just stood there like, "Oh, I'm caught." And they were very still and didn't move. And then the one across the road, the same guy, he just went very slowly, slowly down behind the hay. So I really haven't seen them do much moving around, really, with their heads.
 
 [01:25:57] Caller 6:  
-Okay, and then another question I have is, when you hear them running through the woods, they sound like they're very like nimble, very careful where they step as they're running quite fast.
+Okay, and then another question I have is, when you hear them running through the woods, do they sound like they're very like nimble, very careful where they step as they're running quite fast?
 
 [01:26:11] Elaine:  
 You know, in the beginning, he was very more open, and he was around a lot, moving in the woods, and you could hear him stepping on limbs and crackling in the bushes and stuff. But Ken, he don't do that too much anymore. But in the beginning, when we first moved here, there was he was very active, and you could hear him walking through the woods, and it was pretty scary.
@@ -1685,7 +1685,7 @@ All right, my friend. Thanks, Aaron.
 You have a good one.
 
 [02:11:13] Art Bell:  
-Take care. How about that? All right, let's go to. Well, don't advertise your call on a cell phone. Says cell phone BC. Cell phone BC. Hello.
+Take care. How about that? All right, let's go to. Well, don't advertise your call on a cell phone. It says cell phone BC. Cell phone BC. Hello.
 
 [02:11:24] Caller 17:  
 Hey, how's it going?
@@ -1781,7 +1781,7 @@ Yes. Hi, Elaine. Hi. I believe you totally, and it's because my nephew lives on 
 It does
 
 [02:17:42] Caller 20:  
-It's like really does yeah it's like it's a scream. All of a, I mean, we all opened our eyes. We're staring. Took, I mean, we couldn't move. And I had a drum next to me, and I go and I was thinking, well, the only thing I could do is drum, you know, because we're so scared, we didn't know what to do, and I start drumming, and they did start becoming quieter when I started drumming. But I'm telling you, there had to been like four out there, and when you hear that sound, it's. But anyway, my nephew had told me so many times they encountered them out there, they saw them, they saw them run everything. But you know, I understand why people have a hard time because you really either if you just hear the sound one time, you know, there's no denying that sound, and if you see them for you know, then you know. But in the beginning, Elaine, did he ever follow you or anything?
+It's like really does yeah it's like it's a scream. All of a, I mean, we all opened our eyes. We're staring. Took, I mean, we couldn't move. And I had a drum next to me, and I go and I was thinking, well, the only thing I could do is drum, you know, because we're so scared, we didn't know what to do, and I start drumming, and they did start becoming quieter when I started drumming. But I'm telling you, there had to have been like four out there, and when you hear that sound, it's. But anyway, my nephew had told me so many times they encountered them out there, they saw them, they saw them run everything. But you know, I understand why people have a hard time because you really either if you just hear the sound one time, you know, there's no denying that sound, and if you see them for you know, then you know. But in the beginning, Elaine, did he ever follow you or anything?
 
 [02:18:44] Elaine:  
 Well, no, I never felt him following me. I just felt his presence, you know. And like I said, he'd come out at sunset and at night. If I felt his presence, I'd I'd maybe go out on the front porch or something, but I didn't really go out. I I you know I don't you know. Yeah. My bloodhound always tells me when he's close by. You know how you can understand a dog by the way they bark. Yes. My bloodhound will cry. He'll go oh when when he's close by. You know, and so I can always tell pretty much. And he will not track him. He will not track Bigfoot. He won't.

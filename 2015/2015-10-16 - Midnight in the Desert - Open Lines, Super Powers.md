@@ -145,7 +145,7 @@ All-night radio. Hey, congratulations for getting them back on the air. All we'r
 Well, I was feeling the same way. I mean, I had already just about destroyed his education, his marriage life. Well, that's a little much.
 
 [00:20:31] Caller 3 (Mark DM Shark):  
-Well, let's hope you know. If nothing else, you're getting him on the right wavelength, and everything will work out just groovy. But anyway, further kudos there on your re-emergence, and you're doing everything just right. I can tell you are the shrewd master of the radio, and you're scooping your competition left and right.
+Well, let's hope. You know what? If nothing else, you're getting him on the right wavelength, and everything will work out just groovy. But anyway, further kudos there on your re-emergence, and you're doing everything just right. I can tell you are the shrewd master of the radio, and you're scooping your competition left and right.
 
 [00:20:49] Art Bell:  
 Well, again, tell everybody what station you're listening to, please.
@@ -1378,7 +1378,7 @@ They try real hard.
 I've been wondering about that.
 
 [01:21:38] Caller 21 (Mario):  
-I've noticed the difference in her voice. I'd say definitely with the new updates and the new software, but the recognition is a lot better than what it used to be. Sometimes I put on like an American accent as well, so didn't always work. But you know, you try what you can.
+I've noticed the difference in her voice. I'd say definitely with the new updates and the new software, but the recognition is a lot better than what it used to be. Sometimes I put on like an American accent as well, so it didn't always work. But you know, you try what you can.
 
 [01:21:54] Art Bell:  
 If you had an opportunity, sir, if let's say you're dying, you've got a diagnosis really bad, something awful, and you're offered the opportunity to hook up your brain to a computer and to continue to live as long as you wish in the computer, would you accept that instead of the obvious alternative?

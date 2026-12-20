@@ -1540,7 +1540,7 @@ Hi, Art. My name's Phil. I'm calling from Staten Island.
 Staten Island. All right.
 
 [01:29:10] Caller 19 (Phil):  
-Yeah. I'm actually a recent, you know, listener of your show, I haven't listened to it for too much. It's kind of hard to get a hold of you because I have a newborn child and everything, so practically impossible to listen to you and take care of at the same time. But I basically just wanted to let you know that your show is amazing. I love it. I mean, it doesn't get any better than this. I've been looking for stuff like this for years. I've you know I've researched, you know, read books, documentaries, and all sorts. And I can't find a feeding ground as good as what you provide for me on a nightly basis.
+Yeah. I'm actually a recent, you know, listener of your show, I haven't listened to it for too much. It's kind of hard to get a hold of you because I have a newborn child and everything, so it's practically impossible to listen to you and take care of at the same time. But I basically just wanted to let you know that your show is amazing. I love it. I mean, it doesn't get any better than this. I've been looking for stuff like this for years. I've you know I've researched, you know, read books, documentaries, and all sorts. And I can't find a feeding ground as good as what you provide for me on a nightly basis.
 
 [01:29:51] Art Bell:  
 Well, we try and go all over the place. I mean, we do science, we do paranormal, we do all kinds of different stuff, and it's true. It's fun.

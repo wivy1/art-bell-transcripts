@@ -1551,7 +1551,7 @@ Hello. Okay. Art, I can totally relate to your frustration dreams. The one that 
 Oh, oh, oh. The sexual aspect. Yes. Yes.
 
 [01:47:02] Caller 11 (Richard):  
-Yeah. Yeah. I could totally relate to that. Happens every time. Like a curse.
+Yeah. Yeah. I could totally relate to that. It happens every time. Like a curse.
 
 [01:47:08] Art Bell:  
 It is like a curse, actually.

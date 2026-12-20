@@ -944,7 +944,7 @@ Yeah, there was no doubt in my mind. I had to make a lot of money, you know, in 
 Of all time, number really.
 
 [01:40:32] Merle Haggard:  
-Yeah, Eddie Arnold, George Jones, Johnny Cash, Merle Haggard.
+Yeah, Eddy Arnold, George Jones, Johnny Cash, and Merle Haggard.
 
 [01:40:37] Art Bell:  
 Wow.
@@ -1655,7 +1655,7 @@ Oh. Okay. I'm on the air.
 Yes, you are.
 
 [02:28:27] Caller 6:  
-Yes. Well, it's a pleasure. Show art. Thank you. Show, I'm a musician also. I've been since I was 14. I'm 41 now, and if anyone doesn't realize what a would be to Merle Haggard is got the most pure and original voice I've ever heard. Incredible. And my question for you, Merle, is: Do you have a couple of Telecasters? Were they made special for you? Before there was a Fender Custom Shop, the pearl or have an inlay on the headstock?
+Yes. Well, it's a pleasure. Show art. Thank you. Show, I'm a musician also. I've been since I was 14. I'm 41 now, and if anyone doesn't realize what a would be to Merle Haggard is got the most pure and original voice I've ever heard. Incredible. And my question for you, Merle, is: Do you have a couple of Telecasters? Were they made special for you before there was a Fender Custom Shop? They're pearl or they have an inlay on the headstock.
 
 [02:29:02] Merle Haggard:  
 You're talking about. They're doing a new kind of guitars with Fender. Fender out of my special guitar, and that's called a Dog Tele.
