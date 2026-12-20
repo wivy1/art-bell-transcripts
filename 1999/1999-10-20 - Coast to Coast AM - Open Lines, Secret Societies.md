@@ -3143,7 +3143,7 @@ Okay. I did speak about the Order of the Quest and the Jason Society. Now those 
 Now I never have heard of the Group.
 
 [02:21:06] Caller 22:  
-Have you ever seen? Well, I'm not going to go into that. That's. I mean, you might really be able to find me then. Brotherhood of the Dragon, the Royal Commission, the Royal Institute of International Affairs, the Tripartite Commission, which everybody's ever heard of, the Bilderberg Group, which was originally started out this socialist totalitarianism that they're trying to get to, the Open Friendly Secret Society, which is the Vatican, the Russell Trust.
+Have you ever seen? Well, I'm not going to go into that. That's. I mean, you might really be able to find me then. Brotherhood of the Dragon, the Rosicrucians, the Royal Institute of International Affairs, the Tripartite Commission, which everybody's ever heard of, the Bilderberg Group, which was originally started out this socialist totalitarianism that they're trying to get to, the Open Friendly Secret Society, which is the Vatican, the Russell Trust.
 
 [02:21:32] Art Bell:  
 Let me read you. I want to read you something and see if you agree with it. What I'm going to read to you is from the BBC News. All right.

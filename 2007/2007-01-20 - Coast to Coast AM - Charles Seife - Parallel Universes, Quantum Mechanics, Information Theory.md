@@ -914,7 +914,7 @@ Oh, I'd love to do it.
 All right. No guarantees because it might be booked, but I'm going to hope not, and I'm going to send off an email to my producer. Zero. What is so dangerous about zero?
 
 [02:17:50] Charles Seife:  
-Well, we actually touched upon it earlier when you were talking about the fear of death. Zero is the void, and throughout history, humans have had a lot of trouble dealing with the void. Zero is a number that has the power of infinity. Zero and infinity are actually very similar numbers, and so you've got the infinite and the void wrapped up in the same creature. And the Greeks refused to believe that zero was a number. The Italians banned it in the Renaissance. People nowadays-I mean-you'll still see people think that zero is not a number. It's-we don't know how to deal with it. It destroys computers. The book open-
+Well, we actually touched upon it earlier when you were talking about the fear of death. Zero is the void, and throughout history, humans have had a lot of trouble dealing with the void. Zero is a number that has the power of infinity. Zero and infinity are actually very similar numbers, and so you've got the infinite and the void wrapped up in the same creature. And the Greeks refused to believe that zero was a number. The Italians banned it in the Renaissance. People nowadays-I mean-you'll still see people think that zero is not a number. It's-we don't know how to deal with it. It destroys computers. The book opens-
 
 [02:18:39] Art Bell:  
 Is that-is that kind of like black is not a color?

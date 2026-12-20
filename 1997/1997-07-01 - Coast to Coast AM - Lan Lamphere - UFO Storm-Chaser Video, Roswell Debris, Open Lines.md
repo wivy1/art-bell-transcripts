@@ -1048,10 +1048,10 @@ Yes.
 Mentioning the speeds could be at 300 miles an hour.
 
 [01:16:24] Art Bell:  
-You're taking to it. Well, what I said was Richard Hoagland just called me last hour and said storms can reach 300 miles
+You're taking to it. Well, what I said was Richard Hoagland just called me last hour and said speeds in those storms can reach 300 miles per hour.
 
 [01:16:34] Caller 20:  
-Per hour. Yes, it's possible. One thing that he failed to mention is the Martian atmosphere density is one 100th that of the Earth. Therefore, that wind speed would equal about 30 miles an hour. 30 mile an hour wind on the Earth, and the lander can easily sustain that. And the airbags-they're going to automatically deflate in 11 minutes. So it's not going to go rolling around the whole Martian landscape for an eternity. And another thing was about this. Why?
+Yes, it's possible. One thing that he failed to mention is the Martian atmosphere density is one 100th that of the Earth. Therefore, that wind speed would equal about 30 miles an hour. 30 mile an hour wind on the Earth, and the lander can easily sustain that. And the airbags-they're going to automatically deflate in 11 minutes. So it's not going to go rolling around the whole Martian landscape for an eternity. And another thing was about this. Why?
 
 [01:17:00] Art Bell:  
 Why then do you think they would write stories now, breaking all over the mainstream press, suggesting that the dust storm may menace the Mars probe landing site?

@@ -115,7 +115,7 @@ Yes, I have. Very few and far between over the years, but the first one was 1963
 Okay, so you personally observed this, right?
 
 [00:23:51] Timothy Good:  
-Yes, I did for about an hour.
+Yes, I did, for about an hour and a half.
 
 [00:23:53] Art Bell:  
 So an hour and a half. That's really really a long sighting.

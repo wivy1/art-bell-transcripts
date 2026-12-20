@@ -1040,7 +1040,7 @@ I'll I'll tell you what I believe, and
 Okay,
 
 [01:16:23] Debbie Anderson:  
-We witches don't agree on a whole lot. There are a lot of different traditions, so different traditions believe different things. What I believe is that there are there are new souls being created, but not every soul has to be reincarnated on this planet at all times.
+We witches don't agree on a whole lot. There are a lot of different traditions, so different traditions believe different things. What I believe is that there are new souls being created, but not every soul has to be reincarnated on this planet at all times.
 
 [01:16:48] Art Bell:  
 Oh,
@@ -1522,7 +1522,7 @@ I'm also been referred to as the snarky pagan. Do you find that using a bit of h
 All right, that's where we're going to have to hold it. Go ahead.
 
 [01:38:02] Debbie Anderson:  
-Absolutely, that is the working of a coven together is to find something that needs fixing or people ask for help, and you or and you get those energies together and make it happen. I think one of the prime one of the prime examples of this, and this is a story that I love, and it's part of our our folklore. And I believe it happened. I was I believe in 1940 when the Germans were threatening to invade Britain. Several covens met in New Forest and all brought up cones of power and pushed the Nazis back, pushed the the Germans back. There's incredible power in working together in groups that work together over a long period of time and know how to work together, and you know you can't beat those sorts of energies. But yes, you certainly do start gathering them from the time you cast a circle.
+Absolutely, that is the working of a coven together is to find something that needs fixing or people ask for help, and you or and you get those energies together and make it happen. I think one of the prime examples of this, and this is a story that I love, and it's part of our our folklore. And I believe it happened. I was I believe in 1940 when the Germans were threatening to invade Britain. Several covens met in New Forest and all brought up cones of power and pushed the Nazis back, pushed the the Germans back. There's incredible power in working together in groups that work together over a long period of time and know how to work together, and you know you can't beat those sorts of energies. But yes, you certainly do start gathering them from the time you cast a circle.
 
 [01:39:14] Art Bell:  
 Let's go back to the ethics question. I want to explore that a little bit. It seems to me that from what I've heard from you, you have more ethics as a witch. And maybe that's a wrong way to put it, but you have a stricter set of ethics as a witch than than you may have as an attorney. I mean, many many times as an attorney, you realize you are representing somebody who did something very bad? Your job is to the best, the very best of your ability, and to zealously defend that person. But that's that's not a defense you would make as a witch, is it?
@@ -2140,7 +2140,7 @@ Okay, so the answer is you're trying to reach your sister. Sister,
 Bless your heart, sweetheart. I am. I am so very sorry that you've had such a painful loss. I would definitely try to find someone in the area. There, there are metaphysical stores everywhere, and generally, there is a person within a metaphysical store who knows someone who is working that way and will help you. But I certainly understand the need to.
 
 [02:10:08] Art Bell:  
-Okay, well then I have I have a question. How do you separate the wheat and the chaff, and how do you find somebody who's real?
+Okay, well then I have a question. How do you separate the wheat and the chaff, and how do you find somebody who's real?
 
 [02:10:18] Debbie Anderson:  
 You have to go on your instinct, and you, you know, don't be taken in by the first person who comes down the pike. I understand that your need is great, and that this is a pain that you want to you know put to rest. But use some discrimination. Talk to several people. Something that you might try that might help you that would not involve reaching out is I I'm a Cancer sign, so I'm very involved with water. Get yourself a little dark colored cup of water or a bowl, something that you find particularly appealing. Fill it with water and just kind of try to look into it and see what you find. Don't expect anything particularly. Don't push for anything. Just be very passive and very open to what comes about, and that might bring you some peace if you get some answers that way. But otherwise, I would certainly go and look for somebody at through a metaphysical store.

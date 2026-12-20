@@ -2423,7 +2423,7 @@ It's N D E R F.
 Okay.
 
 [02:55:27] Art Bell:  
-That's Near what it stands for. N D. Right, E R F. Thank you. P.O. Box 36543.
+That's Near Death Research Foundation, actually, is what it stands for. N D. Right, E R F. Thank you. P.O. Box 36543.
 
 [02:55:42] Caller 5 (Sharon):  
 36543\.

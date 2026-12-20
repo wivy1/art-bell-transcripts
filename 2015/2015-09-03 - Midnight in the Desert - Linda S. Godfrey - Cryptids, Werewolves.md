@@ -302,7 +302,7 @@ Yes, yes, in many cases. That happens both with a dog man and with the Bigfoot. 
 And these footprints begin in the middle of a pristine field.
 
 [00:43:04] Linda S. Godfrey:  
-They begin. They begin in the middle of the field, and then and then they walk out. The alternative is that is that it walked backwards bipedally from the forest, and then turned around, and then somehow, but then it doesn't show you where it goes from there. That's
+They begin. They begin in the middle of the field, and then they walk out. The alternative is that it walked backwards bipedally from the forest, and then turned around, and then somehow, but then it doesn't show you where it goes from there. That's
 
 [00:43:21] Art Bell:  
 It's a mystery either way.

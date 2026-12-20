@@ -2386,8 +2386,8 @@ I'm sure you're probably correct, and that's an accent type of thing, you know.
 [02:46:52] Art Bell:  
 David, could I mess you up using something like this? Would this mess you up, David, or would you be able to deal with it?
 
-[02:47:03] David John Oates:  
-I suppose I wouldn't feel away.
+[02:47:03] Art Bell:  
+I suppose I ran it the other way.
 
 [02:47:07] Art Bell:  
 Suppose I got even deeper and deeper. In other words, could you deal with that?

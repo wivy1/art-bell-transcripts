@@ -389,7 +389,7 @@ It did not.
 And as the same when it was standing still as when it was moving.
 
 [01:12:43] Art Bell:  
-That's correct. The sighting. But you know, and one might say, well, the jet let off a flare. No, it didn't. Not one that followed it, then took off to the south and gained an altitude to the point where it was no longer resolvable. It was an amazing daytime sighting, and we're still sort of stunned by it.
+That's correct. That's it. That's the total description of the sighting. But you know, and one might say, well, the jet let off a flare. No, it didn't. Not one that followed it, then took off to the south and gained an altitude to the point where it was no longer resolvable. It was an amazing daytime sighting, and we're still sort of stunned by it.
 
 [01:13:04] Stanton Friedman:  
 Any idea the relative size compared to the jet?
@@ -560,7 +560,7 @@ Yeah, over the last few years than is normal at all. And obviously the question 
 Yeah, even the National Weather Service just came out with a warning yesterday. Look out for the hurricane season this year. They now expect it to be worse than ever.
 
 [01:28:41] Stanton Friedman:  
-Yeah, and the thing is, you don't know how much of this is new communications, satellite observations. You're much more aware of things. Look at all the video cameras out there. The pictures the other day of that terrible twister that hit the town down south. You know, 20 years ago, they may not have known about it, and certainly you wouldn't get pictures while it was happening. I worry about it because the history of the planet. You know, it used to be thought that everything was gradual. That was the notion in other things. Yes. Now we know that hey, strange things happen suddenly. Whether it's a comet hitting the planet, you know, or a change that is going to lead to massive changes in temperature, like if a big hunk of ice breaks off, that could affect water levels over a big chunk of the world.
+Yeah, and the thing is, you don't know how much of this is new communications, satellite observations. You're much more aware of things. Look at all the video cameras out there. The pictures the other day of that terrible twister that hit the town down south. You know, 20 years ago, they may not have known about it, and certainly you wouldn't get pictures while it was happening. I worry about it because the history of the planet. You know, it used to be thought that everything was gradual. That was the notion in geology and all the other things. Yes. Now we know that hey, strange things happen suddenly. Whether it's a comet hitting the planet, you know, or a change that is going to lead to massive changes in temperature, like if a big hunk of ice breaks off, that could affect water levels over a big chunk of the world.
 
 [01:29:36] Art Bell:  
 Oh yes.
@@ -596,7 +596,7 @@ I've been involved with Bigelow.
 So is Linda. And is there anything there, Stanton, that you would care to comment on?
 
 [01:32:04] Stanton Friedman:  
-Well, all I can say is yes. I had some research funding from Bob, and found is that everything he said he would do, he did, and when he said he would do it, he's a hard want theoretical claptrap going on forever as a way to keep researchers occupied.
+Well, all I can say is yes. I had some research funding from Bob, and found is that everything he said he would do, he did, and when he said he would do it. He's a hard-nosed businessman who wants results. He doesn't want theoretical claptrap going on forever as a way to keep researchers occupied.
 
 [01:32:24] Art Bell:  
 Yes,
@@ -608,7 +608,7 @@ And I can respect him for that. Remember, I worked in industry, not academia. I 
 Yes,
 
 [01:32:59] Stanton Friedman:  
-And was not surprised when he pulled the money from the conglomeration of the UFO groups because I felt they were not respecting his interests, not recognizing that he wasn't interested in hobby pursuits. You know, Bob is exceptional in one way. The UFO groups don't believe in paying anybody for their time. They'll pay expenses. Awful hard to feed your family on expenses only.
+And I respect that interest. I was not surprised when he pulled the money from the conglomeration of the UFO groups because I felt they were not respecting his interests, not recognizing that he wasn't interested in hobby pursuits. You know, Bob is exceptional in one way. The UFO groups don't believe in paying anybody for their time. They'll pay expenses. Awful hard to feed your family on expenses only.
 
 [01:33:28] Art Bell:  
 To be accurate, he funded a program called Area 2000 that preceded this one years ago.

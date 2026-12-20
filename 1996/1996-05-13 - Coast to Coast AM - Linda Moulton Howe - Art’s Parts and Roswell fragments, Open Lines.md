@@ -32,7 +32,7 @@ I didn't vote for him the first time. I didn't vote for any of them the first ti
 Yeah, I think your response is typical, and I think it's what people have concluded, and they're just not engaged.
 
 [00:23:57] Caller 1:  
-Yeah, I I argue with people all the time. I plan on going and voting for Mr. Dole, but I, I think it's probably a futile effort.
+Yeah, I argue with people all the time. I plan on going and voting for Mr. Dole, but I think it's probably a futile effort.
 
 [00:24:05] Art Bell:  
 All right. Thank you very much for the call, sir. You heard that voice. It's probably a futile effort. Well, a lot of people have concluded that Mr. Dole has not yet made it a race. In fact, he's hardly even. You know, I really, really would like to interview Bob Dole. I have this feeling that the American people don't know Bob Dole, and if they did, they would feel differently about him. I'll tell you something. There has got to be an effort to humanize Bob. he's got to spend some time with the American people in a forum like this, not Meet the Press, where it's just one rapid-fire political question after another, but rather where the people get to know Bob Dole. That's what he has got to do to begin to close the gap. And I would love to do it. I've got a request in to Dole headquarters, and we'll see. First-time caller line, you're on the air. Hi.
@@ -53,7 +53,7 @@ Yes, sir.
 KSTP. Yeah. I guess part of the reason why I think people become disenchanted with politics, is they both Republicans and Democrats have become one and the same, and people just envision them as both crooks.
 
 [00:25:42] Art Bell:  
-And there is something to that, and there's right now not a lot of difference between Dole and Clinton. For example, Dole and Clinton both endorse the idea of continuing most favored trading status for China. Not, not even a difference there. Right. So I, I think we're going to end up with a status quo, and I think jeer's voice. Listen to the voices. They are not engaged. Well, I just don't see a lot of difference. Well, I just just-I'm not engaged. I-I'm not interested. I don't think Bob Dole can beat Bill Clinton. I could go on and on. All the things you're going to hear said. The Republicans squandered the best opportunity they've ever had. That was first caller. And all of that is true. So somehow the American people are just unengaged politically. They don't care. And I-I understand that feeling. West of the Rockies, you're on the air. Good evening,
+And there is something to that, and there's right now not a lot of difference between Dole and Clinton. For example, Dole and Clinton both endorse the idea of continuing most favored trading status for China. Not, not even a difference there. Right. So I think we're going to end up with a status quo, and I think jeer's voice. Listen to the voices. They are not engaged. Well, I just don't see a lot of difference. Well, I just just-I'm not engaged. I-I'm not interested. I don't think Bob Dole can beat Bill Clinton. I could go on and on. All the things you're going to hear said. The Republicans squandered the best opportunity they've ever had. That was first caller. And all of that is true. So somehow the American people are just unengaged politically. They don't care. And I-I understand that feeling. West of the Rockies, you're on the air. Good evening,
 
 [00:26:45] Caller 3:  
 Art.
@@ -308,7 +308,7 @@ Oh.
 And so, of course, by then I was sound asleep, so it was too late. They faked a phone number and they sent it off anyway. They do have the address. So here's the deal. We hope Dr. Mitchell will have the Apollo 14 photographs Richard is sending.
 
 [00:34:33] Caller 7 (Mike):  
-Well, I hope so. That'd be very interesting. I've seen some of the photographs, not all of them, but some are very compelling, very interesting. I mean, I I couldn't say what's there, but it's interesting.
+Well, I hope so. That'd be very interesting. I've seen some of the photographs, not all of them, but some are very compelling, very interesting. I mean, I couldn't say what's there, but it's interesting.
 
 [00:34:47] Art Bell:  
 Well, I make no predictions about the interview, none whatsoever.
@@ -398,7 +398,7 @@ Mm.
 Everybody knew it wouldn't pass.
 
 [00:38:39] Caller 9 (David):  
-Well, okay, that was that was just an example. Maybe it wasn't a very good one or not, but I just kind of tend to think that the people who, you know, the the small group of families with with the most money are kind of controlling what's going on, and that they control the Senate, they control the White House, and and who gets in there and so forth. You know that's just an opinion, but
+Well, okay, that was just an example. Maybe it wasn't a very good one or not, but I just kind of tend to think that the people who, you know, the the small group of families with with the most money are kind of controlling what's going on, and that they control the Senate, they control the White House, and and who gets in there and so forth. You know that's just an opinion, but
 
 [00:39:04] Art Bell:  
 Will this keep you from voting?
@@ -977,7 +977,7 @@ That's right.
 And it'll entertain you pretty much. I would suggest that you wouldn't watch it. Make sure you watch it at a movie while it's there at a movie house to watch on a big screen because it's amazing.
 
 [01:14:32] Art Bell:  
-All right, I I probably will take your advice. You're about fourth or fifth person to say that. Thank you very much. My board op up in Oregon is a movie critic. He does, as a matter of fact, during some of the breaks, movie reviews, and he didn't like it. He said, "Now wait, it's not that good. Can't hear the audio. Special effects were okay, but the movie." And I heard a weatherman on CNN allude to the same thing. He didn't quite say all those things, but he said, "I'm sorry, I spent my money, or I should have gone to see one of the other ones." So I don't know. I might be disappointed. I really did chase those damn things, you know, for real, with Lyn in a stupid Volkswagen. We did that for a long time. Crazy, and so having done it for real, I might be disappointed, or maybe not. I don't know. I'm trying to make up my mind. To go or not to go-that is the question. Wildcard line, you're on the air.
+All right, I probably will take your advice. You're about fourth or fifth person to say that. Thank you very much. My board op up in Oregon is a movie critic. He does, as a matter of fact, during some of the breaks, movie reviews, and he didn't like it. He said, "Now wait, it's not that good. Can't hear the audio. Special effects were okay, but the movie." And I heard a weatherman on CNN allude to the same thing. He didn't quite say all those things, but he said, "I'm sorry, I spent my money, or I should have gone to see one of the other ones." So I don't know. I might be disappointed. I really did chase those damn things, you know, for real, with Lyn in a stupid Volkswagen. We did that for a long time. Crazy, and so having done it for real, I might be disappointed, or maybe not. I don't know. I'm trying to make up my mind. To go or not to go-that is the question. Wildcard line, you're on the air.
 
 [01:15:35] Caller 25 (Bill):  
 Morning, Art. Bill from Youngstown, Ohio.
@@ -1244,7 +1244,7 @@ Indeed, but we we have more questions than we have answers. But we at least have
 Yes, he did. So who knows? Well, I guess I just go on suffering the unknown. But at least we've got a preliminary report.
 
 [01:41:35] Art Bell:  
-Well, I promised you that report. There it is. As many questions, more questions than answers, and still I have this stuff. So we'll see. We'll see what the follow-up report produces. All right, everybody. A couple of items. One is I was I was wrong. There are not two new photographs on the web page from Richard Hoagland. There are five new photographs, and these are the ones that are going to be sent, or actually have already been sent, to Dr. Mitchell as of late today. We hope they'll make it in time. So, if you would like to see the new Richard Hoagland photographs, you go to my web page and jump over to his. Now, my web page is very, very busy. It's taking on the order of I was just told about a hundred thousand hits a day. A hundred thousand hits a day, and I can almost hear it slowing as we speak. But I would recommend sometime between now and airtime tomorrow night, you get up there if you're able and download the new photographs. They are the ones that Richard C. Hoagland will have, and hopefully Dr. Mitchell will have as well. So there you are. There is the report on the materials, preliminary, and there is the information on the debate for tomorrow night and the new photographs. Linda's report, the one you just heard, is on my webpage as an audio file, a real audio file, along with the report on the chupacabras. So if you want to go up to my webpage, it's Art Bell, www.artbell.com, www.artbell.com. Otherwise, I am now in the chat room on AOL. It's the I'll tell you how to get there. There's a new, easier way to get there. You go on AOL, go to Keyword, and just put in Art Bell, and it'll take you right over there. It's so now I'm a Keyword on AOL. You just go in and check Keyword and type in Art Bell without a space, A R T B E L L, and it will take you right into the Periscope room, and you'll see the chat box right there. So it's easier than ever, folks. And I'm online right now. West of the Rockies, you're on the air. Hello.
+Well, I promised you that report. There it is. As many questions, more questions than answers, and still I have this stuff. So we'll see. We'll see what the follow-up report produces. All right, everybody. A couple of items. One is I was wrong. There are not two new photographs on the web page from Richard Hoagland. There are five new photographs, and these are the ones that are going to be sent, or actually have already been sent, to Dr. Mitchell as of late today. We hope they'll make it in time. So, if you would like to see the new Richard Hoagland photographs, you go to my web page and jump over to his. Now, my web page is very, very busy. It's taking on the order of I was just told about a hundred thousand hits a day. A hundred thousand hits a day, and I can almost hear it slowing as we speak. But I would recommend sometime between now and airtime tomorrow night, you get up there if you're able and download the new photographs. They are the ones that Richard C. Hoagland will have, and hopefully Dr. Mitchell will have as well. So there you are. There is the report on the materials, preliminary, and there is the information on the debate for tomorrow night and the new photographs. Linda's report, the one you just heard, is on my webpage as an audio file, a real audio file, along with the report on the chupacabras. So if you want to go up to my webpage, it's Art Bell, www.artbell.com, www.artbell.com. Otherwise, I am now in the chat room on AOL. It's the I'll tell you how to get there. There's a new, easier way to get there. You go on AOL, go to Keyword, and just put in Art Bell, and it'll take you right over there. It's so now I'm a Keyword on AOL. You just go in and check Keyword and type in Art Bell without a space, A R T B E L L, and it will take you right into the Periscope room, and you'll see the chat box right there. So it's easier than ever, folks. And I'm online right now. West of the Rockies, you're on the air. Hello.
 
 [01:44:00] Caller 28 (Don):  
 Hello. Art, I heard that... Well, from my past, I'm from New Jersey originally. My name's Don. I live in Boise, Idaho.
@@ -1421,7 +1421,7 @@ Okay. I called the other night, and I want to apologize for not saying who I was
 Well, just give it your best shot, sir. Go ahead and say what you want to say.
 
 [01:48:52] Caller 31 (Loren):  
-Okay, as far as the UFOs and and the Roswell incident and stuff, I've I've watched stuff on the radio or on the on the TV and and I I believe that there are UFOs that that have come to visit us and that I don't want them to land.
+Okay, as far as the UFOs and and the Roswell incident and stuff, I've I've watched stuff on the radio or on the on the TV and and I believe that there are UFOs that that have come to visit us and that I don't want them to land.
 
 [01:49:16] Art Bell:  
 Why Why do you believe that?
@@ -2059,7 +2059,7 @@ Well, I... The thing about the contract with America, I'd kind of like your inpu
 Well, if that's the standard, then Bill Clinton should not be paid attention to because I believe he won with forty three percent, didn't he?
 
 [02:21:15] Caller 44 (Andy):  
-Right. Right, right. But I'm just saying in regards to this contract with America and this this idea of having a a a what do you call it? Starts with an M, a mandate. I don't really know that that the Republicans really had the mandate that they thought they had.
+Right. Right, right. But I'm just saying in regards to this contract with America and this this idea of having a what do you call it? Starts with an M, a mandate. I don't really know that that the Republicans really had the mandate that they thought they had.
 
 [02:21:31] Art Bell:  
 Well, if Bill Clinton can claim a mandate, then the Republicans in the elections of ninety four can claim and did claim, rightfully so, a mandate. Just because an election is swung with less than half of the vote doesn't mean there's no mandate. The number of House and Senate seats that were gained could be argued to be a mandate. All right, we're going to break here at the bottom of the hour. Don't forget tomorrow night at 1:00 a.m. Pacific time, 4:00 a.m. Eastern time, the Hoagland-Mitchell debate. That should be something.
@@ -2184,7 +2184,7 @@ There you go with James Brolin.
 Yes.
 
 [02:26:51] Caller 47 (Chris):  
-Doesn't that kind of that's strange? Every time something like that happens, it seems like there's been a book written about it. You know, you know something of this nature, and seems like somebody has already like stumbled upon it.
+Doesn't that kind of that's strange? Every time something like that happens, it seems like there's been a book written about it. You know something of this nature, and seems like somebody has already like stumbled upon it.
 
 [02:27:04] Art Bell:  
 Well, we will forever, sir, argue about mankind's great achievements, and there will always be those. I mean, there are still people today who say the Earth is flat.

@@ -49,7 +49,7 @@ Well, now there's three. It's going to be three.
 Unfortunately, they only let me have one here. That's all that's allowed.
 
 [00:25:12] Art Bell:  
-I I wouldn't necessarily want to have three. I thought I thought two was fine.
+I wouldn't necessarily want to have three. I thought I thought two was fine.
 
 [00:25:18] Caller 1 (Tamara):  
 Well, you know what they say. They I know three is a perfect crowd, but you never know it can be really nice.
@@ -100,7 +100,7 @@ You get the video?
 I've got it. I don't know if you can get it. I've got one.
 
 [00:27:18] Caller 2:  
-It's we we we were about four of us listening to the video. We were just looking at each other and we were, and then when you compared it to the WOCA, less than half, but we just lost it. We laughed hysterically.
+It's we were about four of us listening to the video. We were just looking at each other and we were, and then when you compared it to the WOCA, less than half, but we just lost it. We laughed hysterically.
 
 [00:27:28] Caller 2:  
 I just called. It's I don't know. It's more frustrating the political campaign or trying to get through to you on the phone. I was at the gym tonight working out, and I had C-SPAN2 on, and they were doing the immigration law, and they were all up there, up there showboating and you know giving their time and conceding their time and getting up and arguing, and we were all just looking at them. And one of the people in the gym said, "Whatever happened to the committee on un-American activities?" And Hefes had never didn't know what he was talking about. And he said that when he was younger, during the Truman years, there was a governor, I think, I mean, a Senator McCarran from the state of Nevada, who had a lot to do with starting the committee for un-American activities. And he said that they rooted up and got rid of a lot of people in politics who were actually harming this country. Do you know anything about that?
@@ -241,10 +241,10 @@ Yes, sir.
 Let me turn down the radio here. That's good. Yeah, I'm gonna. I'm calling about Richard Hoagland. Yes. In that whole, whole situation going on there, and I think the world has a right to know about what's going on and about NASA and everything. And well,
 
 [00:33:29] Art Bell:  
-I I would I would say the world, you know, I don't know. Look, I don't know that Richard Hoagland is right. I don't know that there are structures on the moon. I know there's the face on Mars structures, but I'm not sure all of this is right. I think the world should have a right to make up its own mind.
+I would I would say the world, you know, I don't know. Look, I don't know that Richard Hoagland is right. I don't know that there are structures on the moon. I know there's the face on Mars structures, but I'm not sure all of this is right. I think the world should have a right to make up its own mind.
 
 [00:33:51] Caller 5 (Brian):  
-Well, you're right. At the same time, I believe that there should be something in writing that allows the world to have the information at hand. Meaning, if I was to ask you, you you were saying that the that the world might become unraveled with this kind of knowledge. I I just think. Oh, I do.
+Well, you're right. At the same time, I believe that there should be something in writing that allows the world to have the information at hand. Meaning, if I was to ask you were saying that the that the world might become unraveled with this kind of knowledge. I just think. Oh, I do.
 
 [00:34:13] Art Bell:  
 Yeah.
@@ -433,7 +433,7 @@ Well, if you did, it would be pretty boring.
 It really would, and it shows. I think the the overall audience type of feelings they have towards the show that they listen to you not because of your opinion or how that matters to them. They listen to you because of the way you present everything, and the regular guy type of attitude with extraordinary talents and an extraordinary condition, which I think you are being able to speak to so many people in a vast audience night after night. It means a lot. And
 
 [00:47:52] Art Bell:  
-Well, thank you, and again for the Streisand beautiful picture. I I really thank you.
+Well, thank you, and again for the Streisand beautiful picture. I really thank you.
 
 [00:47:57] Caller 8 (Tim):  
 Well, thanks for having in Portland and made my vacation. It was a great week.
@@ -445,7 +445,7 @@ Take care, my friend.
 Yeah, thanks, Art.
 
 [00:48:02] Art Bell:  
-Right. Yeah, the Portland thing was unbelievable, absolutely unbelievable. You know, it's still settling in on me, and I was awed by it. And I thank you all. It was amazing. I mean, it was just amazing. Thousands of people. Thousands of people. I'll tell you a cute story. My wife was blown away by it too. She came up there. She was a real trooper. I had her, you know, on the air yesterday. You recall, and she was talking to Alan, who is the president of our network. She came home. She said she was on the phone with Alan. She said, "Does this mean he's a star?" I'm not a star, but you know, you you certainly could get that feeling, and I'm sure that does too much to people's heads to have that kind of turnout. I I really I'm not just awed by it. I'm kind of freaked out by it. To be honest with you, I was freaked out, and so that was my one big book signing. I'm really kind of a not a hermit exactly. That's what my local chamber of commerce thinks. But you know, I don't get out a lot. I try not to get out a lot on purpose. I've got the world here, as much of the world as I wish. "Okay, Art, the cat's out of the bag now." Yeah, I've got a new cat. "You might as well go ahead and introduce us to your newest sponsor, Absolutely Fresh Cats. It's obvious you've been testing their delivery and customer service." Yes, well, there's nothing you can do. A cat shows up under your house. You can't let the little son of a gun live under there. It's too horrible. Gets very hot here in the summer, and I just wouldn't do it. So now I've got another cat. As of tomorrow morning, when I go collect my little modified cat, I've got the third cat, and I don't know what happens when you get three cats together. The dynamics change, I'm sure, and it'll be fun to watch. East of the Rockies, you're on the air.
+Right. Yeah, the Portland thing was unbelievable, absolutely unbelievable. You know, it's still settling in on me, and I was awed by it. And I thank you all. It was amazing. I mean, it was just amazing. Thousands of people. Thousands of people. I'll tell you a cute story. My wife was blown away by it too. She came up there. She was a real trooper. I had her, you know, on the air yesterday. You recall, and she was talking to Alan, who is the president of our network. She came home. She said she was on the phone with Alan. She said, "Does this mean he's a star?" I'm not a star, but you know, you you certainly could get that feeling, and I'm sure that does too much to people's heads to have that kind of turnout. I really I'm not just awed by it. I'm kind of freaked out by it. To be honest with you, I was freaked out, and so that was my one big book signing. I'm really kind of a not a hermit exactly. That's what my local chamber of commerce thinks. But you know, I don't get out a lot. I try not to get out a lot on purpose. I've got the world here, as much of the world as I wish. "Okay, Art, the cat's out of the bag now." Yeah, I've got a new cat. "You might as well go ahead and introduce us to your newest sponsor, Absolutely Fresh Cats. It's obvious you've been testing their delivery and customer service." Yes, well, there's nothing you can do. A cat shows up under your house. You can't let the little son of a gun live under there. It's too horrible. Gets very hot here in the summer, and I just wouldn't do it. So now I've got another cat. As of tomorrow morning, when I go collect my little modified cat, I've got the third cat, and I don't know what happens when you get three cats together. The dynamics change, I'm sure, and it'll be fun to watch. East of the Rockies, you're on the air.
 
 [00:50:26] Unknown Speaker 1:  
 Call us toll free at 1-800-618-8255.
@@ -511,7 +511,7 @@ I want to ask you a question.
 Yes, sir.
 
 [00:51:33] Caller 9 (Tim):  
-About two years ago, I first heard your program. I believe when I was I was on a road trip, driving to Iowa.
+About two years ago, I first heard your program. I believe when I was on a road trip, driving to Iowa.
 
 [00:51:40] Art Bell:  
 Oh yes.
@@ -648,7 +648,7 @@ So it took me six months to get out of California, and I finally got down to Ala
 Well, I appreciate that. Those are good words, and we just try to have an open program, and whatever occurs here occurs. It is that simple.
 
 [00:56:48] Caller 11 (Rich):  
-Oh, absolutely. Yeah, and the weirdest thing was is that I was I was doing two houses to get out of California, and I was restoring old Forty Woody in the garage, and. every day I kept you on the on the radio and in May they had an early out on the 25th. I applied on the first. They accepted on June 1st or June the last month, last day of June. I got out and I'm here now. So I just want to thank you for having a great program. Well,
+Oh, absolutely. Yeah, and the weirdest thing was is that I was doing two houses to get out of California, and I was restoring old Forty Woody in the garage, and. every day I kept you on the on the radio and in May they had an early out on the 25th. I applied on the first. They accepted on June 1st or June the last month, last day of June. I got out and I'm here now. So I just want to thank you for having a great program. Well,
 
 [00:57:24] Art Bell:  
 I'm glad you could take us with you.
@@ -837,7 +837,7 @@ I am. Yes. It's on almost all the time. Actually.
 What what would be your favorite CNN show?
 
 [01:07:10] Art Bell:  
-I don't know. I watch frankly almost all of them. Favorite. You know, I like the new news team in the morning. The young Oriental gal and the blonde gal do a great job. In fact, CNN's anchors I think have matured tremendously. I appreciate your call, sir. Thank you. That's an interesting question. I thought the the blonde icy one and the young Oriental cute one were a good mix. Then I like Bobbie Battista, and I really like her style with the anchor that she works with, and I can't think of his name either. But I think they're very good together, and they have really matured well. CNN presents on Sunday is consistently a good on the edge program. The political commentary they have is good. I'm yeah, I'm a CNN junkie, and when I can stand it, C-SPAN. But I I get angry watching C-SPAN when I watch our political process in action, I get angry. I don't know about you, but it raises the hackles on my back to watch, and I actually end up getting angry. East of the Rockies, you're on the air. Hello.
+I don't know. I watch frankly almost all of them. Favorite. You know, I like the new news team in the morning. The young Oriental gal and the blonde gal do a great job. In fact, CNN's anchors I think have matured tremendously. I appreciate your call, sir. Thank you. That's an interesting question. I thought the the blonde icy one and the young Oriental cute one were a good mix. Then I like Bobbie Battista, and I really like her style with the anchor that she works with, and I can't think of his name either. But I think they're very good together, and they have really matured well. CNN presents on Sunday is consistently a good on the edge program. The political commentary they have is good. I'm yeah, I'm a CNN junkie, and when I can stand it, C-SPAN. But I get angry watching C-SPAN when I watch our political process in action, I get angry. I don't know about you, but it raises the hackles on my back to watch, and I actually end up getting angry. East of the Rockies, you're on the air. Hello.
 
 [01:08:29] Caller 14:  
 Hi there.
@@ -927,7 +927,7 @@ So why don't they make him the vice president? I think that'd be a great idea.
 Well, that is being considered. The Buchanan camp has the handout now, saying he'd be a valuable part of the Dole administration. The decision is going to be Bob Dole's, and it is not an easy one to make.
 
 [01:09:58] Caller 15 (Joe):  
-I I hope they make that one. That'd be a good one. Okay, I have a kind of a funny question for you.
+I hope they make that one. That'd be a good one. Okay, I have a kind of a funny question for you.
 
 [01:10:04] Art Bell:  
 Sure.
@@ -948,7 +948,7 @@ Well, I guess a lot of people get to make a lot of money.
 Well, I just thought tonight it looked kind of interesting. I just kind of kind of curious what you thought.
 
 [01:10:28] Art Bell:  
-I've never sold it, so I I can't I can't tell you, and I I can wish you luck. I guess it has worked for a lot of people. That's one thing I've never done. About the only thing I can think I've never done is direct sales, and actually going up and knocking on doors, that kind of thing. But just about everything else. So that's one thing I've never done. I don't know. What do you think? Cusco or Comet? Anyway, lots to talk about, and what do what would if you were Bob Dole, what would you do? At this point, would you choose Buchanan? Thinking a vice president is a good attractor for lightning. Would you choose him because you would bring back this twenty-five or well? In fact, there is a good question. If Buchanan was the vice presidential running mate of Bob Dole, would that bring you into the Dole camp? Because I've had people call this program saying, "I don't care what happens, I'd no more vote for Bob Dole than the man in the moon." Well, what if the man in the moon's running mate was Buchanan? Then what? Anybody want to answer that one? First time caller line, you're on the air. Hi.
+I've never sold it, so I can't I can't tell you, and I can wish you luck. I guess it has worked for a lot of people. That's one thing I've never done. About the only thing I can think I've never done is direct sales, and actually going up and knocking on doors, that kind of thing. But just about everything else. So that's one thing I've never done. I don't know. What do you think? Cusco or Comet? Anyway, lots to talk about, and what do what would if you were Bob Dole, what would you do? At this point, would you choose Buchanan? Thinking a vice president is a good attractor for lightning. Would you choose him because you would bring back this twenty-five or well? In fact, there is a good question. If Buchanan was the vice presidential running mate of Bob Dole, would that bring you into the Dole camp? Because I've had people call this program saying, "I don't care what happens, I'd no more vote for Bob Dole than the man in the moon." Well, what if the man in the moon's running mate was Buchanan? Then what? Anybody want to answer that one? First time caller line, you're on the air. Hi.
 
 [01:11:51] Caller 16 (Rich):  
 Hello, Art. How you doing? This is Rich from Spokane.
@@ -974,7 +974,7 @@ Yes.
 If they was make a plan and just go up there and blow it up, what would that happen to all the people that write about it?
 
 [01:12:23] Art Bell:  
-Well, I I just don't think it'd be a good idea for them to blow up anything.
+Well, I just don't think it'd be a good idea for them to blow up anything.
 
 [01:12:29] Caller 16 (Rich):  
 I don't think it would either. But I was just wondering what would happen if anybody would blow it up since people since the way people talk about it, they don't like it.
@@ -1238,7 +1238,7 @@ Cool.
 Really, a neat thing, and I wish I could have got down there to Portland to visit you with you and meet you in person, but just couldn't do it. You know, we had to work. So.
 
 [01:20:07] Art Bell:  
-All right. Well, listen. I thank you for the call, and that's very interesting. I do not rule out such things. Max the crystal skull is 13,000 years old, allegedly, and is owned by Joanne Parks. And I interviewed her. And it is it is interesting. Everybody like this man who has been in the presence and you know has touched the skull. Even people who have seen the photograph. And that photograph, by the way, is available on our bulletin board service. So download at your own risk. I'll put that sort of little vocal disclaimer up right now. Download at your own risk. All right. We will continue to try to get our international line cranked up and working. And when we do, we'll let you know. The same goes for our other lines. Apparently we've got a little little work, we've little fine tuning we've got to do there. I mean if you're in Michigan you're definitely way east and ought to be able to call it. So we'll go to work on all of that. And in the meantime, we'll take a break and check out the latest news. Earthquakes this morning are rumbling in Mexico, in China, and in Southern California. We'll be right back.
+All right. Well, listen. I thank you for the call, and that's very interesting. I do not rule out such things. Max the crystal skull is 13,000 years old, allegedly, and is owned by Joanne Parks. And I interviewed her. And it is interesting. Everybody like this man who has been in the presence and you know has touched the skull. Even people who have seen the photograph. And that photograph, by the way, is available on our bulletin board service. So download at your own risk. I'll put that sort of little vocal disclaimer up right now. Download at your own risk. All right. We will continue to try to get our international line cranked up and working. And when we do, we'll let you know. The same goes for our other lines. Apparently we've got a little little work, we've little fine tuning we've got to do there. I mean if you're in Michigan you're definitely way east and ought to be able to call it. So we'll go to work on all of that. And in the meantime, we'll take a break and check out the latest news. Earthquakes this morning are rumbling in Mexico, in China, and in Southern California. We'll be right back.
 
 [01:22:08] Art Bell:  
 Good morning, everybody. It's good to be here. I am Art Bell, and there's plenty to talk about, and I'll update you on a lot of it in just a moment. We are going through a great a phone number modification this morning, and things are not quite right. We have a new international line. and I'm going to tell you how it's supposed to work, just in case anybody can get through. But they tell me it is not yet working internationally. It's going to be a lot of fun. They will get it working. They will. I trust they will. They're doing this specially for us, and people internationally are going to be able to call their country code for the USA, your AT&T country code for the USA, whatever that is, and then 1-800-893-0903. So if you're out there, keep trying. The AT&T country code for the USA, and then 1-800-893-0903, and at some point when they get this little block removed or whatever it is, you'll be able to get through. So that's number one. Number two, the east and west of the Rockies line are being split by the phone company, and it may be they don't quite have it right yet, because people in Michigan cannot seem to call the east line. People in Pennsylvania can't seem to call the east line. We have found out. So be patient. If you cannot get through, report to us that you cannot get through. And if you can't get through on one line, try the other. West of the Rockies, it's 1-800-618-8255. East of the Rockies, it's 1-800-825-5033. Well, we'll struggle through, and I'm sure they'll get it all straightened out. Cat name ID. I've got a new cat. Trapped a new cat under my house. Little orange fur ball with golden eyes, and I think that somebody, I think the name ought to be Comet. Somebody just sent me another fax. Said what has what's orange and has a long tail? Comet. That's a pretty good name, and I like it best so far. Here's somebody who writes and says, in from Auburn, Washington. Name the cat Steve. WJR got us back. They did indeed have a feed problem in Detroit and slipped a tape on, and then got us back on. So there you are. That is not an unusual thing to occur with 255 affiliates out there. Stuff happens, and so I guess they were scrambling to get it back. Hey Art, you mentioned alien contact, which reminded me of a quote. I'm not sure who said this. I believe he was a UFO expert of some kind. When asked why UFOs don't make contact with us, the response was, "Well, I go walking in the forest, but I don't stop to talk to the squirrels." That is enough to make a party feel insignificant. Well, I go walking in the forest, but I don't stop to talk to the squirrels. And that about ought to do it for you, I suppose. By the way, do not call our wild card line tonight because it is non-functional. So we have a very dysfunctional telephone system this morning, and we'll just kind of it'll be catch as catch can. Another fax. As you know, there have been earthquakes: a big one in China, a moderately strong one in Mexico, and now KABC, my affiliate in Los Angeles, reporting that it was 4.0. Newhall, just a little ways from Newhall, where it was epicentered, and it was quite palpable. Good word. That's from Joan in Thousand Oaks. So there you have it. Then this. Oh, I see. WJR. WJR has indeed been having problems with its satellite feed, apparently due to the weather. They're having a lot of snow. Oh, that's what it is. That's what it is. Now listening to you from Ypsilanti, Michigan, on WJR 760. What happens is it snows, and the snow fills up the satellite dish, and when it does, the parabola or the curvature of the satellite dish, is artificially changed by the snow, and it promptly stops working. And so, usually, what's got to happen is they've got to go out there with a broom and sweep the dish off to keep the parabola so that the focus of the signal being picked up is put back into the LNB or LNC or the focal point of the dish. Technically, west of the Rockies, you're on the air. Hi.
@@ -1399,7 +1399,7 @@ Right. All right. Thank you.
 Thank you.
 
 [01:34:40] Art Bell:  
-Take care. It has been a pretty rough winter back east. My mom is on Long Island, and she's getting about fed up with the snow. I mean, it just keeps coming. Ridiculous. As a breeder, art with thirteen cats in the house. Ha ha ha ha ha ha. That will never happen to me. I can tell you on good authority. Even assuming all neutered, number three is definitely going to change the socio-political dynamics of your feline family. In physics, it it could be said, you have reached critical mass. Yeah, I bet that's exactly right. Critical mass, I'm sure. It will be fun to watch, though, and we've been talking about that because there is a definite pecking order. I cannot, for the life of me, understand how the pecking order that we have right now is the way it is. I have Abby. Abby is a good 17 pounds. I mean, we're talking major cat here. We're talking lap shredder. Abby can. Oh, Abby is a very large, cantankerous cat. Cantankerous since the appearance of this little bitty thing we've got called Shadow. Shadow is or was a female, but she is incredibly smart, and she absolutely pushes Abby around. It's embarrassing. It's like watching the male bashing TV commercials, you know. I I don't understand how she can push him around. Why he puts up with it? I mean, Abby could sit on her and crush her, and yet she's able to push him around all over the house. It is embarrassing, for the maleness of my cat twisted around her little paw, so to speak, and she's so small. I mean, just how can that be? And yet there is that pecking order, and it really ticks off Abby. I mean, he doesn't like it, and so it puts him in a foul mood. When she's around, he's in a foul mood. And now there is going to be a third cat, and I have no idea what that is going to do to the little world of. There's a definite, absolute, obvious pecking order, and bringing a third in is going to scramble the whole thing. And who knows what's going to happen?
+Take care. It has been a pretty rough winter back east. My mom is on Long Island, and she's getting about fed up with the snow. I mean, it just keeps coming. Ridiculous. As a breeder, art with thirteen cats in the house. Ha ha ha ha ha ha. That will never happen to me. I can tell you on good authority. Even assuming all neutered, number three is definitely going to change the socio-political dynamics of your feline family. In physics, it it could be said, you have reached critical mass. Yeah, I bet that's exactly right. Critical mass, I'm sure. It will be fun to watch, though, and we've been talking about that because there is a definite pecking order. I cannot, for the life of me, understand how the pecking order that we have right now is the way it is. I have Abby. Abby is a good 17 pounds. I mean, we're talking major cat here. We're talking lap shredder. Abby can. Oh, Abby is a very large, cantankerous cat. Cantankerous since the appearance of this little bitty thing we've got called Shadow. Shadow is or was a female, but she is incredibly smart, and she absolutely pushes Abby around. It's embarrassing. It's like watching the male bashing TV commercials, you know. I don't understand how she can push him around. Why he puts up with it? I mean, Abby could sit on her and crush her, and yet she's able to push him around all over the house. It is embarrassing, for the maleness of my cat twisted around her little paw, so to speak, and she's so small. I mean, just how can that be? And yet there is that pecking order, and it really ticks off Abby. I mean, he doesn't like it, and so it puts him in a foul mood. When she's around, he's in a foul mood. And now there is going to be a third cat, and I have no idea what that is going to do to the little world of. There's a definite, absolute, obvious pecking order, and bringing a third in is going to scramble the whole thing. And who knows what's going to happen?
 
 [01:37:34] Art Bell:  
 West of the Rockies, you're on the air. Good morning.
@@ -1636,7 +1636,7 @@ Well, okay. I I'm kind of liking Comet, but but I'll take that under considerati
 All right.
 
 [01:46:57] Art Bell:  
-Thank you very much. I like Comet. I I like Comet. It's appropriate. It is the week of the Comet.
+Thank you very much. I like Comet. I like Comet. It's appropriate. It is the week of the Comet.
 
 Boy, are we going to get some comets? Wouldn't you love to see something streaking a quarter of the way across? Then I'm going to go out this morning when I get off the air and try. Maybe even during my next break I'll go give it a shot. I do have a pair of binoculars, and I'd love to see it. They say we may all be seeing it very shortly, very brightly, naked eye. Should be something east of the Rockies. You're on the air. Hi.
 
@@ -1695,7 +1695,7 @@ Okay.
 Would you agree?
 
 [01:49:24] Caller 28 (Travis):  
-Well, I agree with that. I I don't necessarily agree that that's the way it should be, but that's the way it is. Yes.
+Well, I agree with that. I don't necessarily agree that that's the way it should be, but that's the way it is. Yes.
 
 [01:49:29] Art Bell:  
 Exactly right. It's not necessarily the way it ought to be, but it is in fact the way it is.
@@ -1758,7 +1758,7 @@ It is absolutely as good a theory as any other out there, and maybe one with mor
 Mm hmm. They won't let let ideas like that out there. They don't want.
 
 [01:52:53] Art Bell:  
-Well, it's like saying the Earth is round. You know, way back when I I really believe that.
+Well, it's like saying the Earth is round. You know, way back when I really believe that.
 
 [01:52:58] Caller 29 (Jeff):  
 It's just it's people are so afraid of change.
@@ -1824,7 +1824,7 @@ But anyway, to me, he's a little iffy. He's iffy.
 Yeah.
 
 [01:55:22] Caller 30:  
-Okay. That's what I I was kind of debating on throwing around. I know that I'm going to. I'm weighing towards the Republican side, but I just don't know quite about Dole yet. You know, I haven't heard enough on him other than what he's done in the Senate and stuff like that.
+Okay. That's what I was kind of debating on throwing around. I know that I'm going to. I'm weighing towards the Republican side, but I just don't know quite about Dole yet. You know, I haven't heard enough on him other than what he's done in the Senate and stuff like that.
 
 [01:55:43] Art Bell:  
 So, well, that makes two of us. The campaign will tell us. Now, here's another very good question for you. I believe Bob Dole avoided debates toward the latter part of the primaries for many good reasons. One, he did not need to debate. People were generally afraid of Pat Buchanan. The others were beginning to stumble, and his numbers continually were growing. he was really the beneficiary, in my opinion, of the fact that people were afraid of Pat Buchanan. So he's going to be the nominee.
@@ -2096,7 +2096,7 @@ That's horrible, sir. Horrible. You have a twisted mind.
 Well, thank you very much, Art. You make me happy so many other times. That makes me happy to hear that too.
 
 [02:09:16] Art Bell:  
-Yeah. Okay. Okay. Well, that that is truly twisted, and I I appreciate your call. Keep calling.
+Yeah. Okay. Okay. Well, that that is truly twisted, and I appreciate your call. Keep calling.
 
 [02:09:22] Caller 34 (Doug):  
 I will.
@@ -2290,10 +2290,10 @@ Yeah, but again, no matter what, sir, my only point is, and he proved my point, 
 Right.
 
 [02:14:23] Art Bell:  
-Richard C. Hoagland says no, we're ready. I say no, we're not, and I I do that from having talked to a lot of people like that man, and I just know I'm right.
+Richard C. Hoagland says no, we're ready. I say no, we're not, and I do that from having talked to a lot of people like that man, and I just know I'm right.
 
 [02:14:34] Caller 36 (Scott):  
-Right. Well, I I believe that too. I know a lot of people in my circles would be very confounded, and they they would dismiss it as a hoax because of like you said, the the world, the paradigm shift that would take place, like when going from a flat world to a round world, or from the Earth being the center of the universe to it revolving around a sun.
+Right. Well, I believe that too. I know a lot of people in my circles would be very confounded, and they they would dismiss it as a hoax because of like you said, the the world, the paradigm shift that would take place, like when going from a flat world to a round world, or from the Earth being the center of the universe to it revolving around a sun.
 
 [02:14:53] Art Bell:  
 To us being more like a just one one grain of sand on the beach.
@@ -2343,7 +2343,7 @@ Yeah, and I was thinking that Crystal Skull might be part of the HAARP project.
 Ah. Yeah. Well, it might, but it's been around longer than HAARP.
 
 [02:19:14] Caller 37 (Russell):  
-Ah. Anyway, I I don't know if you read the American Spectator, just a little more serious. But you know the situation over in China. They got a couple of articles.
+Ah. Anyway, I don't know if you read the American Spectator, just a little more serious. But you know the situation over in China. They got a couple of articles.
 
 [02:19:29] Art Bell:  
 Yes.
@@ -2403,7 +2403,7 @@ Anyway, I have to agree with you on these huge changes in our consciousness, and
 Yes, I do.
 
 [02:21:47] Caller 38 (Elizabeth):  
-And I I think that Hoagland's new physics is going to be even more influential than the history issue. You know, the moon ruins issue.
+And I think that Hoagland's new physics is going to be even more influential than the history issue. You know, the moon ruins issue.
 
 [02:21:57] Art Bell:  
 Well, that's entirely more potent. Yes, although they really tie together.

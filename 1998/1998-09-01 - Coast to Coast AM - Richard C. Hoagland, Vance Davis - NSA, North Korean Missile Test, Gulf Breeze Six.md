@@ -1333,7 +1333,7 @@ Okay. As far as the Ouija stuff, that's interesting. You brought it up because w
 And that is a danger.
 
 [01:19:26] Caller 1:  
-Yeah. Yeah, I mean it was a lot of fun goofing around with spirits and stuff and weird stuff really started happening, and so we just said no, we're not continuing.
+Yeah. Yeah, I mean it was a lot of fun goofing around with spirits and stuff and weird stuff really started happening, and so we just said no, we're not going to do that.
 
 [01:19:34] Vance Davis:  
 I will tell you this, caller. I don't necessarily agree with channeling because I believe the same danger lies there.

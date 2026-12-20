@@ -437,7 +437,7 @@ Oh.
 And I remember that because in my mind I think that he waited for me to come home before he let go.
 
 [00:35:09] Art Bell:  
-Clearly, yeah. I I'll tell you our pets. It's the toughest part of this whole thing. Everything else is just stuff, as I said a little earlier. It's just stuff, but my cats have been part of my life as children, so I'm trying to do the right thing. And in the case of my wild guy, Comet, he would not stand up. It looks like there may be a thirty-day quarantine. He wouldn't stand up to that. It, he just wouldn't. It would be so wrong to try and take him. And Dusty, you know, I I think I'm at a kind of a limit. I'm going to take my. I'm two two of my cats. That would be about the best I can do in the kind of setting I'm going to be in, but Yeti and Abby doze have no idea what's coming up for them. Perhaps quarantine, perhaps not. As I said, research on the web shows about half the time there is no quarantine. The other half of the time, it looks like there is quarantine. And I have their shot records all set and ready to go. We'll see. That's about in the condo kind of environment I'm going to be in. That's about the most I can manage is two wild card line. You're on the air. Hi.
+Clearly, yeah. I I'll tell you our pets. It's the toughest part of this whole thing. Everything else is just stuff, as I said a little earlier. It's just stuff, but my cats have been part of my life as children, so I'm trying to do the right thing. And in the case of my wild guy, Comet, he would not stand up. It looks like there may be a thirty-day quarantine. He wouldn't stand up to that. It, he just wouldn't. It would be so wrong to try and take him. And Dusty, you know, I think I'm at a kind of a limit. I'm going to take my. I'm two two of my cats. That would be about the best I can do in the kind of setting I'm going to be in, but Yeti and Abby doze have no idea what's coming up for them. Perhaps quarantine, perhaps not. As I said, research on the web shows about half the time there is no quarantine. The other half of the time, it looks like there is quarantine. And I have their shot records all set and ready to go. We'll see. That's about in the condo kind of environment I'm going to be in. That's about the most I can manage is two wild card line. You're on the air. Hi.
 
 [00:36:26] Caller 9:  
 Hello, Art.
@@ -554,7 +554,7 @@ A terrible failure. We we've had very very few successes on that, and that that'
 Dare I ask how
 
 [00:45:24] Edward A. Dames:  
-We are able to? We we looked at what was working in terms of the the search problem. What we didn't have in the military unit. I mean, this would have been a dream in the military unit days 25 years ago to have something like this, and we didn't. It took all this time to develop it. We use a terrain index reference system that's still it's still proprietary, but we we and we have to teach our students, of course, how to find things, and it's technical in nature. But the breakthrough is very very elegant and simple, and it takes us an individual probably about a professional two days minimally to to precisely within a few meters locate a target. But without without understanding remote viewing and how and how it works, it would be difficult to explain to you how we actually do it. We run through a series of about oh eighty sixty to eighty remote viewing sessions that last not your your regular forty five minute to two hour sessions, but perhaps minutes, and we compile the information and we use some some mathematical some mathematics techniques, and out from that falls pinpoint locations. And we used it this week to to actually locate a child.
+We are able to? We looked at what was working in terms of the the search problem. What we didn't have in the military unit. I mean, this would have been a dream in the military unit days 25 years ago to have something like this, and we didn't. It took all this time to develop it. We use a terrain index reference system that's still it's still proprietary, but we we and we have to teach our students, of course, how to find things, and it's technical in nature. But the breakthrough is very very elegant and simple, and it takes us an individual probably about a professional two days minimally to to precisely within a few meters locate a target. But without without understanding remote viewing and how and how it works, it would be difficult to explain to you how we actually do it. We run through a series of about oh eighty sixty to eighty remote viewing sessions that last not your your regular forty five minute to two hour sessions, but perhaps minutes, and we compile the information and we use some some mathematical some mathematics techniques, and out from that falls pinpoint locations. And we used it this week to to actually locate a child.
 
 [00:46:43] Art Bell:  
 Well, it's wonderful to hear that. I guess remote viewing really would you call it a science?
@@ -620,7 +620,7 @@ Okay. The again, you were talking. You were mentioning what I consider my failur
 What can you tell us about her?
 
 [00:54:10] Edward A. Dames:  
-I took the I took the project on. I'm going to tell you something better. I took the project on only because my heart went out to Dave Holloway, her father. After reading after I read an excerpt from his book on the web, I couldn't help but put myself in his place. Usually, I only go after younger children because they're innocent. They're totally innocent, and evil's got got them. And we we feel drawn to those those cases more than others. But it was just pretty heartrending to to read that to read that.
+I took the I took the project on. I'm going to tell you something better. I took the project on only because my heart went out to Dave Holloway, her father. After reading after I read an excerpt from his book on the web, I couldn't help but put myself in his place. Usually, I only go after younger children because they're innocent. They're totally innocent, and evil's got got them. And we feel drawn to those those cases more than others. But it was just pretty heartrending to to read that to read that.
 
 [00:54:41] Art Bell:  
 Well, if you want to stick your neck out on Holloway, go ahead.
@@ -866,10 +866,10 @@ The gold actually, the gold search is scheduled for the first week in June.
 No kidding.
 
 [01:09:02] Edward A. Dames:  
-Yeah, that's when our team is going in. We we don't have access to the area until Memorial Day, and so we can't get in there until then. So we we we're scheduled the first week of June to go in.
+Yeah, that's when our team is going in. We don't have access to the area until Memorial Day, and so we can't get in there until then. So we we we're scheduled the first week of June to go in.
 
 [01:09:14] Art Bell:  
-All right. where to now? We've got so much to to talk about.
+All right. where to now? We've got so much to talk about.
 
 [01:09:20] Edward A. Dames:  
 I'd like to talk about L'Oiseau blanc, and of course, this a very very important project about the next crop circle. But L'Oiseau blanc is our flagship project, and I know I'd like to say a few words about that.
@@ -878,7 +878,7 @@ I'd like to talk about L'Oiseau blanc, and of course, this a very very important
 Please do.
 
 [01:09:35] Edward A. Dames:  
-Yeah, and I'd also like to to remind people that this the skill I'm talking about is a skill. We're not we're not psychics. We this is this is a trained ability. That's what I do. I teach people how to do this. So, at some juncture in your show, I'd like to plug my my teaching stuff.
+Yeah, and I'd also like to remind people that this the skill I'm talking about is a skill. We're not we're not psychics. We this is this is a trained ability. That's what I do. I teach people how to do this. So, at some juncture in your show, I'd like to plug my teaching stuff.
 
 [01:09:51] Art Bell:  
 You certainly may. I mean, we can do that here in a moment. Now, now wait a minute. There is a difference you just delineated between psychics and remote viewers. I've had, I guess, what I would call some psychics on the program recently who have done some pretty incredible things. For example, well, actually, she doesn't call herself a psychic; instead, a witch. She's made some pretty remarkable predictions. Evelyn Paglini has been pretty dead on. So, some psychics, Ed, seem very gifted.
@@ -914,7 +914,7 @@ I am. It's just beyond belief. 22 years. I've never seen anything. We could not 
 All right. Well, look, an honest, straightforward question. Again, with respect to the dire things, the children, the milk, the sun's activities. How many people are going to die? Do you want to do you want to express any caution right now with respect to how quickly these things are going to happen? That you could be perhaps wrong. Do you want to correct any of the dire predictions that you've made?
 
 [01:13:03] Edward A. Dames:  
-No, no, I wouldn't have said them unless I. You know, the timelines. Of course, I agree with you. Timelines are really shaky, but at least to get the the predictions, get people looking that way, looking at the sun, looking at cows being infected with mad cow disease, and and perhaps dairy cows, which has has now happened. So these things these things are important. What are you going to do when you don't have milk for your baby? How are you going to feed it? Those kinds of things. Get ready. Be ready.
+No, no, I wouldn't have said them unless I. You know, the timelines. Of course, I agree with you. Timelines are really shaky, but at least to get the predictions, get people looking that way, looking at the sun, looking at cows being infected with mad cow disease, and and perhaps dairy cows, which has has now happened. So these things these things are important. What are you going to do when you don't have milk for your baby? How are you going to feed it? Those kinds of things. Get ready. Be ready.
 
 [01:13:36] Art Bell:  
 Soy comes to mind.
@@ -938,7 +938,7 @@ Well, it's not going to be a generation; it's going to be within the next five y
 My hat. Okay, all right. Hanging your hat on that. Fine.
 
 [01:14:28] Edward A. Dames:  
-Hanging my hat. There's one thing. I don't want to interrupt you for one thing. I I I have a bone to pick with your your with the Bugsport cartoonist Ted Bastien. His last week's Bugsport, which is still on your website on remote viewing, he's got me remote viewing a gray, and then the gray uses me my my ectoplasm as a not only a coat rack but a hat rack too.
+Hanging my hat. There's one thing. I don't want to interrupt you for one thing. I have a bone to pick with your your with the Bugsport cartoonist Ted Bastien. His last week's Bugsport, which is still on your website on remote viewing, he's got me remote viewing a gray, and then the gray uses me my my ectoplasm as a not only a coat rack but a hat rack too.
 
 [01:14:51] Art Bell:  
 Really?
@@ -947,7 +947,7 @@ Really?
 I mean, I get no respect.
 
 [01:14:53] Art Bell:  
-I I know, I know. It's not an easy job that you do. You know, it's interesting that you mentioned grays, because I had a a person who emailed me and wanted you to take the time, if you could again, to tell us everything you know about Grays, to describe them, to tell us what you believe they're all about, what they really are, all of that. Are you willing to do that? By the way, I I want to take a second now to again really thank Premiere Radio Networks. They're my company, as you know. Kraig Kitchin, who runs it, he's president, and then of course the parent company, Clear Channel Radio. They've all been so incredibly supportive. I mean, what I've done is certainly a big shock to many people, I'm sure, including no doubt them. But they stepped right forward and said, "No, you know, let's do the show from the Philippines." Now, that's not like an everyday idea. So I want to thank them for being as supportive as they've been. And so one of these days soon, I expect to be able to send some webcam shots to you of downtown Metro Manila at night, which should be a pretty interesting viewing, to say the least. And of course, a lot of other things. Checking the webcam tonight, you will find, well, some of the typical geography to be found over there. So go to coast to coast AM and click on Art's webcam. Take a look. See. In the meantime, it's back to Ed Dames, Major Ed Dames, and Major. If I'd like you to go ahead and do your plug now, if you would, I love to allow any guest to plug what they're doing and what you do is remote viewing. So what do you want to plug?
+I know, I know. It's not an easy job that you do. You know, it's interesting that you mentioned grays, because I had a person who emailed me and wanted you to take the time, if you could again, to tell us everything you know about Grays, to describe them, to tell us what you believe they're all about, what they really are, all of that. Are you willing to do that? By the way, I want to take a second now to again really thank Premiere Radio Networks. They're my company, as you know. Kraig Kitchin, who runs it, he's president, and then of course the parent company, Clear Channel Radio. They've all been so incredibly supportive. I mean, what I've done is certainly a big shock to many people, I'm sure, including no doubt them. But they stepped right forward and said, "No, you know, let's do the show from the Philippines." Now, that's not like an everyday idea. So I want to thank them for being as supportive as they've been. And so one of these days soon, I expect to be able to send some webcam shots to you of downtown Metro Manila at night, which should be a pretty interesting viewing, to say the least. And of course, a lot of other things. Checking the webcam tonight, you will find, well, some of the typical geography to be found over there. So go to coast to coast AM and click on Art's webcam. Take a look. See. In the meantime, it's back to Ed Dames, Major Ed Dames, and Major. If I'd like you to go ahead and do your plug now, if you would, I love to allow any guest to plug what they're doing and what you do is remote viewing. So what do you want to plug?
 
 [01:16:48] Edward A. Dames:  
 I want to plug my teaching products and my workshop.
@@ -1196,7 +1196,7 @@ And anything beyond that, I honestly don't know
 Motivations. I mean, are they are for example, are they individually intellectual creatures? Are they a hive mind? Are they a creation of others?
 
 [01:28:28] Edward A. Dames:  
-There, the only other thing I understand, but I don't. I don't know. They could just as easily be bionic creatures created by others. We haven't researched it. We have not looked really into that. I think it would be what we wanted to do was actually have a tête-à-tête with them, meet them, and have them tell us what they are. Because I would rather do that than try to research remote viewing. is difficult. It's hard work. It's a lot easier to sit down, you know, and tap them on the shoulder and say, "Okay, we could see that you would land here or you'd be here." Tell us about yourself. So here's what one thing we do know, however, their their brain structure is extremely different than ours, to the point where, and I think I've mentioned this before. Remember in Whitley Strieber's original book, Communion, where he says that he was in a sort of a catatonic state, and this bug-eyed creature was looking at him. He perceived it to be possibly female, and he was frozen in terror. Yes. And the question was, he asked some questions. Well, these things are not necessarily masochistic. The way their brain is structured, they don't have a bicameral brain. It's a solid unit, and their emotional system is very, very different. It takes them approximately six seconds to process our emotions to see that they're frightening us. So while you you think you're getting this blank stare, actually I don't think they have eyelids. That you're getting this stare, and you think that their purpose, they don't care about you.
+There, the only other thing I understand, but I don't. I don't know. They could just as easily be bionic creatures created by others. We haven't researched it. We have not looked really into that. I think it would be what we wanted to do was actually have a tête-à-tête with them, meet them, and have them tell us what they are. Because I would rather do that than try to research remote viewing. is difficult. It's hard work. It's a lot easier to sit down, you know, and tap them on the shoulder and say, "Okay, we could see that you would land here or you'd be here." Tell us about yourself. So here's what one thing we do know, however, their their brain structure is extremely different than ours, to the point where, and I think I've mentioned this before. Remember in Whitley Strieber's original book, Communion, where he says that he was in a sort of a catatonic state, and this bug-eyed creature was looking at him. He perceived it to be possibly female, and he was frozen in terror. Yes. And the question was, he asked some questions. Well, these things are not necessarily masochistic. The way their brain is structured, they don't have a bicameral brain. It's a solid unit, and their emotional system is very, very different. It takes them approximately six seconds to process our emotions to see that they're frightening us. So while you think you're getting this blank stare, actually I don't think they have eyelids. That you're getting this stare, and you think that their purpose, they don't care about you.
 
 [01:29:58] Art Bell:  
 Instead, they've not yet digested what it is that's coming from you. Okay, that's interesting.
@@ -1220,7 +1220,7 @@ I call them controllers. Yeah, they appear to be running things at least in this
 That starts to answer the question about whether they're puppets or
 
 [01:31:01] Edward A. Dames:  
-No. It really doesn't because I don't. There's no chain of custody between that we've established between the controllers and and the greys. Are they just observing what the greys are doing as as well as observing or
+No. It really doesn't because I don't. There's no chain of custody between that we've established between the controllers and and the greys. Are they just observing what the greys are doing as well as observing or
 
 [01:31:11] Art Bell:  
 Orchestrating it?
@@ -1232,13 +1232,13 @@ Yes, I don't know if that's the case. So I don't know who the progenitors of the
 Well, to many that will make them our gods, our creators.
 
 [01:31:52] Edward A. Dames:  
-Well, and harking back to my my my point about Whitley, one of the things that he he tried in his mind to say, if you remember from the book, to this bug eyed Gray was, "You have no right." I quote, unquote, "You have no right."
+Well, and harking back to my point about Whitley, one of the things that he he tried in his mind to say, if you remember from the book, to this bug eyed Gray was, "You have no right." I quote, unquote, "You have no right."
 
 [01:32:09] Art Bell:  
 Yes.
 
 [01:32:10] Edward A. Dames:  
-And the transmission back was, "We do." And my my my premise is that there's only two people that have the right to do that to you: your parents and your Creator.
+And the transmission back was, "We do." And my premise is that there's only two people that have the right to do that to you: your parents and your Creator.
 
 [01:32:20] Art Bell:  
 There you go. So, you tend toward believing the latter.
@@ -1262,7 +1262,7 @@ Thank you.
 All right, listen. What else would you like to cover before we do that? Before we open lines, I'd love to give the audience a shot at you.
 
 [01:34:32] Edward A. Dames:  
-Oh, great! Well, they can give me their best shot, but before they do, I'd like to briefly discuss what we're doing with our international flagship project, the recovery of L'Oiseau blanc, the White Bird aircraft. This is our flagship project because it it is of interest, a great deal of interest to the Europeans, particularly the French, who lost two heroic, heroic airmen when they tried to beat Charles Lindbergh's transatlantic flight and win the Orteig Prize. Mr. Raymond Orteig, in 1927, actually 1926, I believe, offered $25,000 to the first person or crew that could make a Paris New York flight or vice versa,
+Oh, great! Well, they can give me their best shot, but before they do, I'd like to briefly discuss what we're doing with our international flagship project, the recovery of L'Oiseau blanc, the White Bird aircraft. This is our flagship project because it is of interest, a great deal of interest to the Europeans, particularly the French, who lost two heroic, heroic airmen when they tried to beat Charles Lindbergh's transatlantic flight and win the Orteig Prize. Mr. Raymond Orteig, in 1927, actually 1926, I believe, offered $25,000 to the first person or crew that could make a Paris New York flight or vice versa,
 
 [01:35:18] Art Bell:  
 Right?
@@ -1286,7 +1286,7 @@ Oh, exactly. And that operation is scheduled for September.
 Well, see, you can close the deal with something of this magnitude. You know what I mean by close the deal?
 
 [01:36:53] Edward A. Dames:  
-Yes, I do. But it isn't just. This is not just the solution to a mystery. For instance, like like finding Amelia Earhart's remains or her aircraft, that that brings closure to something. This changes the pages of history, because it proves that the French beat Lindbergh by twelve days, and that and even though they would not have been eligible for the Orteig Prize, they really did accomplish a transatlantic mission, and we also recover by recovering the aircraft. We may be lucky enough, depending on the location and and degree of degradation, the remains of of the crew as well, and return them to the French. So it's a big thing for us. It's our flagship project, and it's a whole lot more fun than finding dead kids.
+Yes, I do. But it isn't just. This is not just the solution to a mystery. For instance, like like finding Amelia Earhart's remains or her aircraft, that that brings closure to something. This changes the pages of history, because it proves that the French beat Lindbergh by twelve days, and that and even though they would not have been eligible for the Orteig Prize, they really did accomplish a transatlantic mission, and we also recover by recovering the aircraft. We may be lucky enough, depending on the location and and degree of degradation, the remains of the crew as well, and return them to the French. So it's a big thing for us. It's our flagship project, and it's a whole lot more fun than finding dead kids.
 
 [01:37:35] Art Bell:  
 Yeah, I suppose so. I certainly hope that you nail one of these soon, Ed. You really need it.
@@ -1745,7 +1745,7 @@ If the question could be more discreet and concise, then I'd be able to answer i
 All right, it's pretty concise when he says, "Do you use finding children as a means to?" Well, I, you know, it means money. If you find children, you're going to make money.
 
 [02:00:42] Edward A. Dames:  
-There's an easy way to answer that. I my time would be much better spent economically to find treasure and to go bounty hunting. I have a member of my team who's armed. He wants, he's jumping at the bit to go after a few of the big names with big money. And my team is not always happy. By we don't make any money by going after kids. We we use our own funds, mostly my funds. My team members are volunteers. This the fact that we do that, and well, it's just like John Walsh. Does John Walsh make money by using America's Most Wanted to do what he does? Yes, he does. Yeah, I suppose. Why did he start it? Well, he started it because Adam, his child, was killed, murdered, and decapitated.
+There's an easy way to answer that. I my time would be much better spent economically to find treasure and to go bounty hunting. I have a member of my team who's armed. He wants, he's jumping at the bit to go after a few of the big names with big money. And my team is not always happy. By we don't make any money by going after kids. We use our own funds, mostly my funds. My team members are volunteers. This the fact that we do that, and well, it's just like John Walsh. Does John Walsh make money by using America's Most Wanted to do what he does? Yes, he does. Yeah, I suppose. Why did he start it? Well, he started it because Adam, his child, was killed, murdered, and decapitated.
 
 [02:01:23] Art Bell:  
 That's right.
@@ -1811,7 +1811,7 @@ I'd have to study exactly the species and what's going on there to match it with
 Okay. Do you do you keep records, careful records of hits versus now known misses or what?
 
 [02:03:46] Edward A. Dames:  
-No, I keep archives of all the projects, and then we we my team and I, especially my my partner Brent Brent Miller, sit down and brainstorm and go over what we did right, what we did wrong, and how to improve things. That's why we do that.
+No, I keep archives of all the projects, and then we we my team and I, especially my partner Brent Brent Miller, sit down and brainstorm and go over what we did right, what we did wrong, and how to improve things. That's why we do that.
 
 [02:04:01] Art Bell:  
 All right, first time caller line, you're on the air with Major Ed Dames. Good morning.
@@ -1901,7 +1901,7 @@ It's a - the caller brings up a really important point, regardless of other thin
 But I'm not sure, and I challenged this earlier, and I do again that there's not that you're not rubbing up right against the spiritual aspect of our spirituality.
 
 [02:06:52] Edward A. Dames:  
-Maybe you're right. Maybe you're right. I don't know. I've been in this business for 22 years, and I I do not know. I'm a mechanic. I'm a technician. I'm an app. I don't write books. I go out in the field and put this to use where the rubber meets the road. I don't talk about the philosophy of remote viewing, all of that.
+Maybe you're right. Maybe you're right. I don't know. I've been in this business for 22 years, and I do not know. I'm a mechanic. I'm a technician. I'm an app. I don't write books. I go out in the field and put this to use where the rubber meets the road. I don't talk about the philosophy of remote viewing, all of that.
 
 [02:07:11] Art Bell:  
 All right.
@@ -1946,7 +1946,7 @@ It's very hard to swallow.
 So, okay, east of the Rockies. Good morning. You're on the air with Major Ed Dames. Hello. Hello. I can barely hear you, dear. So you're going to have to yell at us.
 
 [02:08:31] Caller 22 (Michelle):  
-Okay. Hi, Art. Good morning, Art. Good morning, Major Dames. Morning. This is Michelle in Chicago, and I had a quick question, actually, too, if I could. But the question I was really wondering about is during, or or maybe before, after the kill shot event, are there going to be like you know people describe sacred cities forming or people coming together during?
+Okay. Hi, Art. Good morning, Art. Good morning, Major Dames. Morning. This is Michelle in Chicago, and I had a quick question, actually, too, if I could. But the question I was really wondering about is during, or maybe before, after the kill shot event, are there going to be like you know people describe sacred cities forming or people coming together during?
 
 [02:08:56] Edward A. Dames:  
 No, no. That's going after a series of these these kill shots, these solar flares, there's going to be a Mad Max scenario first for quite a while.
@@ -2047,7 +2047,7 @@ You said you expect to know where who is
 Bin Laden tomorrow obviously he can pinpoint things to he can pinpoint things now okay tomorrow he should call the authorities and say okay Bin Laden is here and then they'll go get him
 
 [02:14:05] Art Bell:  
-Okay well I I don't disagree with that at all Ed
+Okay well I don't disagree with that at all Ed
 
 [02:14:08] Edward A. Dames:  
 Well what do I do with this child murderer leave him on the streets you want to to kill again
@@ -2062,7 +2062,7 @@ What would the caller?
 I mean, the caller is right. I mean, if you called the government, someone in the government said Osama bin Laden is here, and you hit it, that'd be a good one.
 
 [02:14:24] Edward A. Dames:  
-How how do how do we how do they know I'm going to hit it? The last time I I have a direct line to to MacDill Air Force Base to Special Operations Command. Forty eight hours. Forty eight hours after nine eleven, we delivered extremely detailed maps of the command post where that particular attack was planned. I wanted to know who funded, who paid for that attack, and where the command post was.
+How how do how do we how do they know I'm going to hit it? The last time I have a direct line to to MacDill Air Force Base to Special Operations Command. Forty eight hours. Forty eight hours after nine eleven, we delivered extremely detailed maps of the command post where that particular attack was planned. I wanted to know who funded, who paid for that attack, and where the command post was.
 
 [02:14:50] Art Bell:  
 Right.
@@ -2074,7 +2074,7 @@ Special Forces was in that underground bunker complex two weeks later because th
 And to be fair, look, remote viewers are not like psychics. They don't just have things arbitrarily come to them. And so yes, you do have to target, which is what Ed started to say. You do have to target something specific, like an airplane or an act, or somebody would have something to do with what was about to happen. It's not a psychic kind of epiphany thing that Ed does. Is that fair, Ed?
 
 [02:15:29] Edward A. Dames:  
-You have to tune your your mental radio to a specific station. You have to know which the next catastrophe or next catastrophic terrorist attack with massive loss of life, let's say in in Indonesia or something like that. You have to actually focus on a specific area or topic, a information, a pattern of information, and then pull pull that out. We're not psychics that stick our antenna up in the air and receive a zillion different radio signals at once and pick.
+You have to tune your your mental radio to a specific station. You have to know which the next catastrophe or next catastrophic terrorist attack with massive loss of life, let's say in Indonesia or something like that. You have to actually focus on a specific area or topic, a information, a pattern of information, and then pull pull that out. We're not psychics that stick our antenna up in the air and receive a zillion different radio signals at once and pick.
 
 [02:15:56] Art Bell:  
 Yes, but a lot of people confuse you with psychics.
@@ -2142,7 +2142,7 @@ I remember everybody laughed at me, and even you said, " Ed, you're sticking you
 Yeah, I remember.
 
 [02:18:10] Edward A. Dames:  
-I said, "When that voice recorder is is found at the bottom of the ocean, that's where it'll be."
+I said, "When that voice recorder is found at the bottom of the ocean, that's where it'll be."
 
 [02:18:13] Art Bell:  
 Yeah. Yep. Okay, I remember. Wildcard line, you're on the air with Major Ed Dames.
@@ -2184,7 +2184,7 @@ Okay. If let's say I wanted to show you where something is, but I couldn't point
 All right, all right, we get it. Ed, how would you answer that?
 
 [02:21:19] Edward A. Dames:  
-I would set the problem. We take the question, the problem set, and what we do is we all and all remote viewers and students know this. We have to engineer a cue, a matrix search term, just like you would engineer an internet database search. So we take that problem set, and we turn that into a search term that that collective unconscious can recognize. And sometimes it's several different search terms. We turn this into a problem set, and we research how that particular communication is being affected. But it's important that the caller realize that we do not use preconceived notions. In in this case, he was talking about visuals because after all, it's an unknown. We're solving for an unknown, so we go into a problem set like this clean. We want to first reestablish, recreate how one insect is communicating with one or more, and we do, and it may or may not be visuals, or maybe a complex of things. So that's what we have to do first, and then by doing that, we produce what's called a site template or an idea template, and this is a sketch, a schematic diagram of all the essential elements of information in the problem and in the solution. And the next step is analysis. We have to be able to identify each one of those things in the diagram and know what's going on. I'll give you another example too. Let's say that we want to know how telepathy works, or let's say healing. Suppose there's a healer who heals a bunch of people in a room. While a remote viewer might be interested in the mechanics and the dynamics of how that process happened, the healer, he his or herself may not understand how they're doing it.
+I would set the problem. We take the question, the problem set, and what we do is we all and all remote viewers and students know this. We have to engineer a cue, a matrix search term, just like you would engineer an internet database search. So we take that problem set, and we turn that into a search term that that collective unconscious can recognize. And sometimes it's several different search terms. We turn this into a problem set, and we research how that particular communication is being affected. But it's important that the caller realize that we do not use preconceived notions. In this case, he was talking about visuals because after all, it's an unknown. We're solving for an unknown, so we go into a problem set like this clean. We want to first reestablish, recreate how one insect is communicating with one or more, and we do, and it may or may not be visuals, or maybe a complex of things. So that's what we have to do first, and then by doing that, we produce what's called a site template or an idea template, and this is a sketch, a schematic diagram of all the essential elements of information in the problem and in the solution. And the next step is analysis. We have to be able to identify each one of those things in the diagram and know what's going on. I'll give you another example too. Let's say that we want to know how telepathy works, or let's say healing. Suppose there's a healer who heals a bunch of people in a room. While a remote viewer might be interested in the mechanics and the dynamics of how that process happened, the healer, he his or herself may not understand how they're doing it.
 
 [02:23:05] Art Bell:  
 Or even care.

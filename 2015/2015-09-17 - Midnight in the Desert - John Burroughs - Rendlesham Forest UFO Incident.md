@@ -1496,7 +1496,7 @@ No, I didn't.
 Actually, the pole is drifting towards Siberia. The magnetic north is drifting. We know that.
 
 [02:10:21] Caller 9:  
-Yeah, yeah. What happened in this documentary? They showed it. They taught it, but there was a chunk the size of Manhattan Island. It slipped. It had broke off, and it slipped. But they showed, comparatively speaking, it was the size of Manhattan Island.
+Yeah, yeah. What happened in this documentary? They showed it. They caught it, but there was a chunk the size of Manhattan Island. It slipped. It had broke off, and it slipped. But they showed, comparatively speaking, it was the size of Manhattan Island.
 
 [02:10:39] Art Bell:  
 You know, I wonder. There are a lot of people right now feeling a sort of a mass. What's right word for it? There's been this building thing, for example, about this month, September, John. And masses of people are worried about extinction level events and all kinds of things. I wonder if somehow it's all related. We go through these cycles every now and then when a lot of people seem to get disturbed about something they feel is coming. This is one of those times. We're certainly in it right now. There really are. I know people, John, packing their wives and their children up in cars and taking off to areas that they feel are safe.

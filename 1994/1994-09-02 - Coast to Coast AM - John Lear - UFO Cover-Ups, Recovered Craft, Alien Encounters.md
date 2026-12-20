@@ -40,7 +40,7 @@ Yes, involuntarily, I might add.
 Involuntarily. Well, look, we'll get to that. You've done something kind of interesting. You've given me this timeline, and I do appreciate it. I would like to go back over the history a little bit with you, John, and pick your brain about what you know about the incidents that you have listed for me. Did modern UFO ufology really begin about 1947?
 
 [00:06:58] John Lear:  
-Yeah, it really did with the Ken Arnold sighting. But now there's been a lot that happened before that. There was a recovery, I think, in 1941. I think in Arizona, and there was a lot of activity during World War II. But really, modern ufology started in 1947 with the recovery. Well, first with Ken Arnold's sighting up in Seattle, I think it was, and then and then the recovery of the of the craft in Roswell, New Mexico.
+Yeah, it really did with the Ken Arnold sighting. But now there's been a lot that happened before that. There was a recovery, I think, in 1941. I think in Arizona, and there was a lot of activity during World War II. But really, modern ufology started in 1947 with the recovery. Well, first with Ken Arnold's sighting up in Seattle, I think it was, and then the recovery of the of the craft in Roswell, New Mexico.
 
 [00:07:31] Art Bell:  
 Well, I'm not familiar with the Arnold sighting.
@@ -870,7 +870,7 @@ I lost another job that I really would have liked to have had that involved the 
 So there's been plenty of effect, then.
 
 [01:18:49] John Lear:  
-Yeah, I don't I don't give lectures anymore. I never wrote a book. I don't intend to. This is really the only only thing that I ever do is whenever you call because you've been really fair with me and over the years and it's just kind of nice to come on and chat once in a while.
+Yeah, I don't give lectures anymore. I never wrote a book. I don't intend to. This is really the only only thing that I ever do is whenever you call because you've been really fair with me and over the years and it's just kind of nice to come on and chat once in a while.
 
 [01:19:08] Art Bell:  
 Yeah, it has been a lot of years now. All right, so that's a pretty complete history of your involvement and of UFOs in general. I've got a fax here, and anybody else who wants to fax us with a question, by the way, you're welcome to do it at area code 702-727-8499, and I'll get I'll give that number again, but here's a question for you, John. It's a classic.
@@ -925,7 +925,7 @@ Here's the second question: If the government couldn't cover up Watergate, how c
 Well, the Watergate episode was an inside job to get Nixon out of office, just as the assassination of President Kennedy was, but with a little more, but not much more, tact. Now that doesn't mean I agree with Nixon, but but that was an inside job. The fact is, the government can cover up anything they want to if it's important enough, and I can sure assure you that if you are reasonably well informed, that you only know about five percent of what there is to know.
 
 [01:21:28] Art Bell:  
-I used to wonder about that, John, myself, but I I too have joined the club of "you bet they can keep it secret." So now let's see if, if what you have to say is really true, John Lear, then why doesn't the government stop you?
+I used to wonder about that, John, myself, but I too have joined the club of "you bet they can keep it secret." So now let's see if, if what you have to say is really true, John Lear, then why doesn't the government stop you?
 
 [01:21:35] John Lear:  
 Number one, it would only add credibility to my story, and number two, I don't reach enough people for it to make any difference. The belief systems are too well locked in for me to be of any great threat at all. Without hardware, there is simply no proof, regardless of the number of eyewitnesses.
@@ -1518,7 +1518,7 @@ Settled or fatalistic?
 All right, fatalistic.
 
 [01:54:15] John Lear:  
-Yeah, I I never in my wildest dreams when I started getting into this had any remotest hope of finding out as much as I did, and and when I found out as much as I did, it was just-it was, it was very interesting, and it was it was in one way extremely satisfying, but I didn't think that I'd find out much more than I did. So you know, I continued on my life, and like I say, there's a lot of guys that that just keep plugging along.
+Yeah, I never in my wildest dreams when I started getting into this had any remotest hope of finding out as much as I did, and and when I found out as much as I did, it was just-it was, it was very interesting, and it was it was in one way extremely satisfying, but I didn't think that I'd find out much more than I did. So you know, I continued on my life, and like I say, there's a lot of guys that that just keep plugging along.
 
 [01:54:44] Art Bell:  
 I know.
@@ -2279,7 +2279,7 @@ Yeah, it is true, John. A few quick ones for you by fax from Alaska. A quick que
 I don't know enough about- I know that's a quote, but I just can't put it together in time to give a decent-
 
 [02:29:30] Art Bell:  
-Well, I I can I can wonder though, or I can, I guess, try and help him out here. The sheep, us, know the voice of their master. Will we know when that voice comes that it is that they are our master? I guess is the question.
+Well, I can I can wonder though, or I can, I guess, try and help him out here. The sheep, us, know the voice of their master. Will we know when that voice comes that it is that they are our master? I guess is the question.
 
 [02:29:46] John Lear:  
 Yeah. No-
@@ -2441,7 +2441,7 @@ Well, I'm sure you can go forward, but I doubt doubt very seriously you'll be ab
 Yeah. Well.
 
 [02:36:29] Caller 29 (Juan):  
-Okay. Well, we disagree on that. It's just on common sense, though. I mean, I don't I don't understand how you think you can come back to a time that you can go forward, unless you're talking about this gravitational thing where you hold off and you're just you're thinking you go in forward in time and you're you're never leaving the time that you're let- you know, your time stands still while you're gone.
+Okay. Well, we disagree on that. It's just on common sense, though. I mean, I don't understand how you think you can come back to a time that you can go forward, unless you're talking about this gravitational thing where you hold off and you're just you're thinking you go in forward in time and you're you're never leaving the time that you're let- you know, your time stands still while you're gone.
 
 [02:36:48] Art Bell:  
 Where are you calling from, please?
@@ -2869,7 +2869,7 @@ Thanks.
 All right, thank you. That's an interesting comment. I hope it's not too wild card line. You're on the air with John Lear. Good morning.
 
 [02:57:51] Caller 38:  
-Yeah, I'd like to ask John Lear a question, but I I really doubt that he can do anything but deny it. John, how long have you been involved in the occult?
+Yeah, I'd like to ask John Lear a question, but I really doubt that he can do anything but deny it. John, how long have you been involved in the occult?
 
 [02:58:01] John Lear:  
 I never, as far as I know.
@@ -3511,7 +3511,7 @@ Ah, yeah, this is Rich in Anchorage, Alaska.
 Hello, Rich.
 
 [03:25:12] Caller 51 (Rich):  
-I, I guess you could call me one of them fat, dumb, and lazy Americans because I just got turned on to your program a little while ago, so I'm learning. But I was wondering if you could explain to me what MJ-12 actually is.
+I guess you could call me one of them fat, dumb, and lazy Americans because I just got turned on to your program a little while ago, so I'm learning. But I was wondering if you could explain to me what MJ-12 actually is.
 
 [03:25:24] Art Bell:  
 All right. Well, we did earlier, but we will again, John.

@@ -806,7 +806,7 @@ Well, I know that Constantine and the jackbooted involvement of the Roman Empire
 And there was this one man that people remembered, but not Christ. They didn't remember Christ, but they really did remember him. He really is in history, Apollinist. I don't know what to say. This,
 
 [01:35:24] Graham Hancock:  
-This, this, that, that, that, does not ring a bell with me.
+That does not ring a bell with me.
 
 [01:35:27] Art Bell:  
 All right,
@@ -982,7 +982,7 @@ And for Graham, I've been to the pyramids in Chichen Itza, and I was about 15. T
 Let me see.
 
 [01:54:46] Graham Hancock:  
-No, you're absolutely you're absolutely correct. These when you go to these monuments with an open mind, as you clearly did, It becomes immediately apparent that you are looking at works of transcendent skill and beauty and spiritual power. The principal pyramid at Chichen Itza, which is a stepped pyramid and it stands in the middle of the of of of of the great grassy area in the center of Chichen Itza, is called the pyramid or the temple of Kukulcan. And Kukulcan was the Mayan name for the civilizing deity Quetzalcoatl, who's a very similar figure to the ancient Egyptian god Osiris, god of resurrection and rebirth. And that pyramid of Quetzalcoatl at Chichen Itza is so perfectly situated in relation to the rising of the sun, so perfectly designed in its positioning on the Earth, that on the spring equinox, an amazing effect is observed on the northern staircase. For three hours and twenty-two minutes exactly, an illusion of light and shadow creates the figure of a gigantic feathered serpent, and that was the emblem of Quetzalcoatl, undulating up and down that staircase. Now, to position the monument so precisely in relation to the rising of the sun on that particular day requires an amazing geodetic and astronomical knowledge, and yet this is just totally overlooked by our orthodox scholars.
+No, you're absolutely you're absolutely correct. These when you go to these monuments with an open mind, as you clearly did, It becomes immediately apparent that you are looking at works of transcendent skill and beauty and spiritual power. The principal pyramid at Chichen Itza, which is a stepped pyramid and it stands in the middle of the great grassy area in the center of Chichen Itza, is called the pyramid or the temple of Kukulcan. And Kukulcan was the Mayan name for the civilizing deity Quetzalcoatl, who's a very similar figure to the ancient Egyptian god Osiris, god of resurrection and rebirth. And that pyramid of Quetzalcoatl at Chichen Itza is so perfectly situated in relation to the rising of the sun, so perfectly designed in its positioning on the Earth, that on the spring equinox, an amazing effect is observed on the northern staircase. For three hours and twenty-two minutes exactly, an illusion of light and shadow creates the figure of a gigantic feathered serpent, and that was the emblem of Quetzalcoatl, undulating up and down that staircase. Now, to position the monument so precisely in relation to the rising of the sun on that particular day requires an amazing geodetic and astronomical knowledge, and yet this is just totally overlooked by our orthodox scholars.
 
 [01:56:12] Art Bell:  
 I have this horrible feeling, Graham, that when we and if we ever do learn the secrets held within the Sphinx, within the pyramids, we're going to discover that we've been doing it all the wrong way.

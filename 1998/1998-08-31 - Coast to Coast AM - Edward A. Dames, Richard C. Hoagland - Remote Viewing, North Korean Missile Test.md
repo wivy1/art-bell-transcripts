@@ -1810,7 +1810,7 @@ I can tell you this: that it appears to involve the. Well, well, who knows? Shor
 Right.
 
 [01:59:20] Ed Dames:  
-This site is not. It is a contact site, but the contact thing that we know best about it involves teleportation, the beaming up Scotty type of teleportation.
+This site is not. It is a contact site, but the contact thing that we know best about it involves teleportation, the “beam me up, Scotty” type of teleportation.
 
 [01:59:33] Art Bell:  
 Really.

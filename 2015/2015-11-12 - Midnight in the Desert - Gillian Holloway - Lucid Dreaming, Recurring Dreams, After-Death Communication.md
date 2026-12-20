@@ -769,13 +769,7 @@ Okay, cool. I'm going to just play a little bit of it just because I want to hea
 Okay, sure.
 
 [00:55:34] Art Bell:  
-I've never done this. There's no danger, I assume, in my playing it on the air, right? I'm not going to suddenly flip somebody into
-
-[00:55:43] Gillian Holloway:  
-Flip out of your body.
-
-[00:55:44] Art Bell:  
-Some sort of state.
+I've never done this. There's no danger, I assume, in my playing it on the air, right? I'm not going to suddenly flip somebody into some sort of state.
 
 [00:55:45] Gillian Holloway:  
 I'll just keep chatting, if you do.

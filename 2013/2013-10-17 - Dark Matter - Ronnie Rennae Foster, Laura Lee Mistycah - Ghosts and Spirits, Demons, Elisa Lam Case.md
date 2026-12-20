@@ -22,10 +22,10 @@ My guests consist of Ronnie Rennae Foster and Laura Lee Mistycah. Hope I got tha
 Hello, Art.
 
 [00:12:33] Laura Lee Mistycah:  
-Hey, Art. Thank you for that very interesting.
+Hey, Art. Thank you for that. Very interesting.
 
 [00:12:37] Art Bell:  
-Let me see if I can the introduction. Let me see if I can identify you by voice. That's going to be important. Ronnie, say something.
+Let me see if I can—the introduction. Let me see if I can identify you by voice. That's going to be important. Ronnie, say something.
 
 [00:12:46] Ronnie Rennae Foster:  
 Something.
@@ -76,7 +76,7 @@ I've heard of it. When on what date were you booked on Coast? Out of curiosity.
 We were booked for October 29th.
 
 [00:14:24] Art Bell:  
-Oh, the way out to the 29th. Okay.
+Oh, way out to the 29th.
 
 [00:14:25] Ronnie Rennae Foster:  
 Way out to the 29th, and their producer had called to see if we could do two hours instead of one because the last four years they gave us one hour, and now they were going to, yeah, they were going to increase us to two hours, and we were pretty happy about that.

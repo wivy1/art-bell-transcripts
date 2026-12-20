@@ -137,7 +137,7 @@ Yes, sir. As
 As rotten as it is.
 
 [00:06:43] Art Bell:  
-Yes, sir. Yes, sir. I I agree with you again. All right. So now let me take you down rest of this path. Then we'll get back to ham radio. The path is, you believe in obeying the FCC regulations as they relate to ham radio, and you don't just go operate on military frequencies or whatever. There's got to be some order. In other words.
+Yes, sir. Yes, sir. I agree with you again. All right. So now let me take you down rest of this path. Then we'll get back to ham radio. The path is, you believe in obeying the FCC regulations as they relate to ham radio, and you don't just go operate on military frequencies or whatever. There's got to be some order. In other words.
 
 [00:07:02] Wayne Green:  
 Oh, absolutely.
@@ -218,7 +218,7 @@ Oh, so have I.
 Yeah.
 
 [00:10:12] Wayne Green:  
-I I got to be the oh, let's see, the secretary of the Music Research Foundation in New York as a result of that, because the research foundation was run by the head of a large electric company, and the vice president of that was Graham Claytor, who was a radio teletype ham.
+I got to be the oh, let's see, the secretary of the Music Research Foundation in New York as a result of that, because the research foundation was run by the head of a large electric company, and the vice president of that was Graham Claytor, who was a radio teletype ham.
 
 [00:10:38] Art Bell:  
 There you are,
@@ -831,7 +831,7 @@ And wonderful book. Matter of fact, I just put together a list of 49 books that 
 Unpublished editorials by Wayne Green. That's almost like Beatles music never heard.
 
 [00:56:54] Wayne Green:  
-Well, I I run I run about four pages of very small type each month of my editorials, and I cover all kinds of things. I notice one here in this booklet on poisoning yourself, and of course I point out that we are poisoning ourselves regularly. We do it not only with nicotine and with drugs, but we do it with aspartame and, or otherwise known as NutraSweet. We do it with amalgam fillings in our teeth, which put mercury into our systems, which is a deadly poison. And we've had so many cases of multiple sclerosis and Alzheimer's that have been reversed by taking amalgam fillings out of teeth. We do it with.
+Well, I run I run about four pages of very small type each month of my editorials, and I cover all kinds of things. I notice one here in this booklet on poisoning yourself, and of course I point out that we are poisoning ourselves regularly. We do it not only with nicotine and with drugs, but we do it with aspartame and, or otherwise known as NutraSweet. We do it with amalgam fillings in our teeth, which put mercury into our systems, which is a deadly poison. And we've had so many cases of multiple sclerosis and Alzheimer's that have been reversed by taking amalgam fillings out of teeth. We do it with.
 
 [00:57:40] Art Bell:  
 You know, let me tell you something, Wayne.
@@ -964,7 +964,7 @@ You know, let's give it a real try. But as I say, there are clinics now in Mexic
 So,
 
 [01:07:37] Wayne Green:  
-Good heavens, let's give it an honest try. Oh, one of the things that I I was starting to talk about was this communication
+Good heavens, let's give it an honest try. Oh, one of the things that I was starting to talk about was this communication
 
 [01:07:46] Art Bell:  
 With animals.
@@ -1096,7 +1096,7 @@ I was going to ask Wayne a couple questions or an opinion. What does he think of
 That's a good question.
 
 [01:14:39] Wayne Green:  
-Yes, I I think that is that sucks. Let's put it that way. Is that easy in one word?
+Yes, I think that is that sucks. Let's put it that way. Is that easy in one word?
 
 [01:14:44] Art Bell:  
 Is that direct enough for you, caller?
@@ -1162,7 +1162,7 @@ All right, hold it right there. Where's the top of the hour? We'll be right back
 Call Art Bell, toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [01:19:06] Art Bell:  
-It is that. I'm Art Bell. My guest is Wayne Green, editor in chief of 73 magazine and a lot more magazines and periodicals and general entrepreneur, an out front guy, years ahead of his time. The kind of guy I like to have as a guest. Yeah, he's a rebel. I, I want to devote this hour to moving through as many questions as we can, and I've got some faxes here for you. Are you there? Uh-oh. Ooh, Wayne's not there. Ah well, the phone company. I didn't do it. The phone company did it to me. Well, let's see. How can we cure this? There is where there's a will, there's a way. Wayne Green, are you there? Hello. No, wait a minute. Hold on. Let me put you over here. Wayne, are you there?
+It is that. I'm Art Bell. My guest is Wayne Green, editor in chief of 73 magazine and a lot more magazines and periodicals and general entrepreneur, an out front guy, years ahead of his time. The kind of guy I like to have as a guest. Yeah, he's a rebel. I want to devote this hour to moving through as many questions as we can, and I've got some faxes here for you. Are you there? Uh-oh. Ooh, Wayne's not there. Ah well, the phone company. I didn't do it. The phone company did it to me. Well, let's see. How can we cure this? There is where there's a will, there's a way. Wayne Green, are you there? Hello. No, wait a minute. Hold on. Let me put you over here. Wayne, are you there?
 
 [01:20:17] Caller 2 (John):  
 Hi, Art.
@@ -1174,7 +1174,7 @@ Oh, good. I'm sorry. The the good old fashioned phone company. Thank you very mu
 Indeed.
 
 [01:20:24] Art Bell:  
-They did us in. Well, that that's not the first time it's ever happened to me. Suddenly, it's a weird thing, Wayne. Have you ever noticed that lately something's been going on with the phone company, and I've been getting an awful lot of I'm sorry, all circuits are busy, type of thing. Very hard to dial out. Maybe it's just a local phenomenon. I I don't know, but it's been deteriorating. What I what I was saying is I want to move through in this hour a bunch of quick questions. Somebody sent me an urgent fax to you. Did you mention the book Kinship with All Life when you were talking about communication with animals? This is something this poor person has been looking for all their life. Is that the title of your book?
+They did us in. Well, that that's not the first time it's ever happened to me. Suddenly, it's a weird thing, Wayne. Have you ever noticed that lately something's been going on with the phone company, and I've been getting an awful lot of I'm sorry, all circuits are busy, type of thing. Very hard to dial out. Maybe it's just a local phenomenon. I don't know, but it's been deteriorating. What I what I was saying is I want to move through in this hour a bunch of quick questions. Somebody sent me an urgent fax to you. Did you mention the book Kinship with All Life when you were talking about communication with animals? This is something this poor person has been looking for all their life. Is that the title of your book?
 
 [01:21:07] Caller 2 (John):  
 Art, I'd like to say something to you.
@@ -2026,7 +2026,7 @@ San Diego. Yes.
 Yeah, I was wondering what are the penalties for broadcasting without a license.
 
 [01:52:30] Wayne Green:  
-Well, that's a very a very complex situation. We've got a fellow out in California that has been broadcasting without a license and been fighting the FCC in court. They have a a a rule which says that it costs you five hundred dollars, I believe, a day for doing that. But this fellow has been successfully fighting the FCC on that, so we'll see what happens.
+Well, that's a very a very complex situation. We've got a fellow out in California that has been broadcasting without a license and been fighting the FCC in court. They have a rule which says that it costs you five hundred dollars, I believe, a day for doing that. But this fellow has been successfully fighting the FCC on that, so we'll see what happens.
 
 [01:52:59] Art Bell:  
 Well, wouldn't it lead if if he should win ultimately? And I know he's had some victories in lower courts. I know what you're talking about, and it would lead it would lead certainly to anarchy, wouldn't it, Wayne? It

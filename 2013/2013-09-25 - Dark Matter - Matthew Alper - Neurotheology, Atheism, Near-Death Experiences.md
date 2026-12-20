@@ -1674,7 +1674,7 @@ Okay. Okay. Well, I do have a question for Matthew, but first off, I wanted to I
 All right, tell us about that, please. But please don't quote from the Bible. But please go ahead and tell us about your experience.
 
 [02:38:07] Caller 6:  
-Well, his argument is basically against the Bible, so I'm wondering why.
+Well, his argument is basically against the Bible, so I'm wondering why I can't—
 
 [02:38:11] Matthew Alper:  
 Well, it's against every Bible. It's not just the Christian Bible.

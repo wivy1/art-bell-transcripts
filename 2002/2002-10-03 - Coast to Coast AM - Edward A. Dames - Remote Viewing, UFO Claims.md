@@ -40,154 +40,154 @@ Boy, those were the days. Radio.
 [00:24:37] Unknown Speaker 1 (recording):  
 Welcome to the Hall of Fantasy. Welcome to the series of radio dramas dedicated to the supernatural, the unusual, and the unknown. Come with me, my friends. We shall descend to the world of the unknown and forbidden, down to the depths where the veil of time is lifted and the supernatural reigns as king. Come with me, and this is the tale of the shadow people.
 
-[00:25:07] David (radio drama recording):  
+[00:25:07] David Drake (radio drama recording):  
 Elaine, have you been? I mean, have you seen anything else since you spoke to me last?
 
-[00:25:12] Elaine (radio drama recording):  
+[00:25:12] Elaine Davis (radio drama recording):  
 No, I haven't. Ever since mother died, nothing's happened.
 
-[00:25:16] David (radio drama recording):  
+[00:25:16] David Drake (radio drama recording):  
 Well, I only hope. Came from upstairs. Come on.
 
-[00:25:21] Elaine (radio drama recording):  
+[00:25:21] Elaine Davis (radio drama recording):  
 You don't.
 
-[00:25:22] David (radio drama recording):  
+[00:25:22] David Drake (radio drama recording):  
 I don't know anything. I only hope.
 
-[00:25:25] Elaine (radio drama recording):  
+[00:25:25] Elaine Davis (radio drama recording):  
 Even if anything happened to him.
 
-[00:25:27] David (radio drama recording):  
+[00:25:27] David Drake (radio drama recording):  
 We'll see in a moment.
 
-[00:25:27] Elaine (radio drama recording):  
+[00:25:27] Elaine Davis (radio drama recording):  
 There's no light in this room.
 
-[00:25:29] David (radio drama recording):  
+[00:25:29] David Drake (radio drama recording):  
 You wait here, Elaine. Where's the light?
 
-[00:25:32] Elaine (radio drama recording):  
+[00:25:32] Elaine Davis (radio drama recording):  
 Over to your left. David, what's wrong? Why didn't you leave the light on?
 
-[00:25:44] David (radio drama recording):  
+[00:25:44] David Drake (radio drama recording):  
 Your father's dead, Elaine.
 
 [00:25:53] Unknown Speaker 1 (recording):  
 In just a moment, the Hall of Fantasy will present the Shadow People. And now for our story, an original tale of fantasy by Richard Thorne entitled "The Shadow People."
 
-[00:26:08] David (radio drama recording):  
+[00:26:08] David Drake (radio drama recording):  
 Somewhere along the line of your life, you've met them. You have come in contact with the shadow people. When did we first discuss it? Oh yes, Brian and Elaine and I. It was in my apartment. There was only one light on in the entire place.
 
 [00:26:35] Brian (radio drama recording):  
 What's wrong?
 
-[00:26:35] David (radio drama recording):  
+[00:26:35] David Drake (radio drama recording):  
 Elaine, what's the matter?
 
-[00:26:38] Elaine (radio drama recording):  
+[00:26:38] Elaine Davis (radio drama recording):  
 It's silly, I know, but I've I thought I saw something in that doorway over there.
 
-[00:26:42] David (radio drama recording):  
+[00:26:42] David Drake (radio drama recording):  
 Where?
 
-[00:26:42] Elaine (radio drama recording):  
+[00:26:42] Elaine Davis (radio drama recording):  
 Over there, right over there. Where are you going, David?
 
-[00:26:45] David (radio drama recording):  
+[00:26:45] David Drake (radio drama recording):  
 Over to that archway, just to let you know that nothing's here.
 
 [00:26:48] Brian (radio drama recording):  
 You see, Elaine, nothing's wrong, nothing at all.
 
-[00:26:51] David (radio drama recording):  
+[00:26:51] David Drake (radio drama recording):  
 Are you satisfied that there's no one else here but us?
 
-[00:26:54] Elaine (radio drama recording):  
+[00:26:54] Elaine Davis (radio drama recording):  
 Yes. Oh, I'm sorry. I just thought that I- Leave the overhead lights on!
 
-[00:26:58] David (radio drama recording):  
+[00:26:58] David Drake (radio drama recording):  
 I'm sorry. I thought.
 
-[00:26:59] Elaine (radio drama recording):  
+[00:26:59] Elaine Davis (radio drama recording):  
 Put them back on, David, please.
 
-[00:27:01] David (radio drama recording):  
+[00:27:01] David Drake (radio drama recording):  
 All right, Elaine.
 
 [00:27:03] Brian (radio drama recording):  
 Look, what's bothering you, sis?
 
-[00:27:05] Elaine (radio drama recording):  
+[00:27:05] Elaine Davis (radio drama recording):  
 I don't know. It's just that I don't know.
 
-[00:27:09] David (radio drama recording):  
+[00:27:09] David Drake (radio drama recording):  
 Tell us about it, Elaine. Tell us what's bothering you.
 
-[00:27:12] Elaine (radio drama recording):  
+[00:27:12] Elaine Davis (radio drama recording):  
 You promise that you won't laugh at me?
 
-[00:27:15] David (radio drama recording):  
+[00:27:15] David Drake (radio drama recording):  
 Of course not,
 
-[00:27:16] Elaine (radio drama recording):  
+[00:27:16] Elaine Davis (radio drama recording):  
 Brian.
 
 [00:27:17] Brian (radio drama recording):  
 Elaine, I'm your brother. If something's troubling you, I'd like to know about it.
 
-[00:27:21] Elaine (radio drama recording):  
+[00:27:21] Elaine Davis (radio drama recording):  
 All right then. The reason I was so upset was the fact that I saw someone or something standing in that archway.
 
 [00:27:30] Brian (radio drama recording):  
 But Elaine, David showed you that there was no one else in here. When the lights were put on, you saw for yourself that we were alone.
 
-[00:27:36] Elaine (radio drama recording):  
+[00:27:36] Elaine Davis (radio drama recording):  
 I'm not talking about something you can see in the light, Brian. I'm not talking about a human being.
 
 [00:27:42] Brian (radio drama recording):  
 Then what's it all about, Elaine?
 
-[00:27:44] Elaine (radio drama recording):  
+[00:27:44] Elaine Davis (radio drama recording):  
 In darkness, I saw something that can't be seen in a lighted area, and I've seen it several times before.
 
 [00:27:52] Brian (radio drama recording):  
 You sure you're not imagining this, Elaine?
 
-[00:27:54] Elaine (radio drama recording):  
+[00:27:54] Elaine Davis (radio drama recording):  
 Oh, I don't have that good an imagination, Brian.
 
-[00:27:56] David (radio drama recording):  
+[00:27:56] David Drake (radio drama recording):  
 How long have you seen this thing, Elaine?
 
-[00:27:58] Elaine (radio drama recording):  
+[00:27:58] Elaine Davis (radio drama recording):  
 Well, it started about six weeks ago. You were in Detroit on business, Brian. Mom and Dad were on vacation. I was in the house by myself in the library. There was only one light on. I sat in the chair beneath it reading. Several times I thought that something was watching me. I felt there was someone in the room with me, standing right in back of me. Every so often I'd glance back over my shoulder, but there seemed to be nothing there. And then, then I thought I heard someone whispering. I wasn't sure, but when I heard it again, I got up and I looked all over the house. Oh, I'm not easily frightened, you know that. But, but out in the hallway, it was almost entirely black. Luckily, I was near a light switch. I looked back over my shoulder, and I saw this huge, hulking shape for the first time. And I heard a voice, or rather the whisper of a voice. I couldn't distinguish the words, but that dark shape seemed to be moving towards me. My hand was on the light switch, and I turned it on. And the minute the light flooded the hallway, the shape was gone. There was nothing there. I was alone again. As long as there's light, I know it can't hurt me. I know it can't reach me.
 
 [00:29:35] Brian (radio drama recording):  
 You might have imagined it, you know.
 
-[00:29:37] Elaine (radio drama recording):  
+[00:29:37] Elaine Davis (radio drama recording):  
 Of course, that's possible, but I'm sure I didn't. It was so real, so real that shape in the darkness. It was the very essence of evil itself.
 
-[00:29:51] David (radio drama recording):  
+[00:29:51] David Drake (radio drama recording):  
 There was an old man I knew of, a doctor Hesselius. I'd heard that he knew quite a good deal about the supposed supernatural manifestations which had taken place in the world. I went to him to see if he knew anything that might explain the events of the story Elaine had told us. It'll love us.
 
 [00:30:18] Unknown Speaker 2 (recording):  
 Yes, my good sir. What do you wish?
 
-[00:30:21] David (radio drama recording):  
+[00:30:21] David Drake (radio drama recording):  
 I have an appointment with Doctor Hesselius.
 
 [00:30:23] Unknown Speaker 2 (recording):  
 Oh yes, if he mentioned something about it, you are Mr. Drake.
 
-[00:30:27] David (radio drama recording):  
+[00:30:27] David Drake (radio drama recording):  
 Yes.
 
 [00:30:27] Unknown Speaker 2 (recording):  
 If you'll come inside.
 
-[00:30:29] David (radio drama recording):  
+[00:30:29] David Drake (radio drama recording):  
 Thank you.
 
 [00:30:32] Unknown Speaker 2 (recording):  
@@ -202,43 +202,43 @@ Yes, Doctor.
 [00:30:49] Dr. Hesselius (radio drama recording):  
 Mr. Drake.
 
-[00:30:50] David (radio drama recording):  
+[00:30:50] David Drake (radio drama recording):  
 Yes.
 
 [00:30:50] Dr. Hesselius (radio drama recording):  
 Sit down, please, in that chair over there.
 
-[00:30:54] David (radio drama recording):  
+[00:30:54] David Drake (radio drama recording):  
 Thank you, sir.
 
 [00:30:55] Dr. Hesselius (radio drama recording):  
 Now, what is the nature of your visit to me?
 
-[00:30:58] David (radio drama recording):  
+[00:30:58] David Drake (radio drama recording):  
 I understand, Doctor Hesselius, that you have a great knowledge of the supernatural manifestations which have occurred on the earth.
 
 [00:31:04] Dr. Hesselius (radio drama recording):  
 Great knowledge, Mr. Drake? No, hardly that. I have only scratched the surface in my years of study. Perhaps I can help you, and again, perhaps I cannot.
 
-[00:31:14] David (radio drama recording):  
+[00:31:14] David Drake (radio drama recording):  
 Well, may I tell you the story?
 
 [00:31:15] Dr. Hesselius (radio drama recording):  
 By all means, my good sir.
 
-[00:31:17] David (radio drama recording):  
+[00:31:17] David Drake (radio drama recording):  
 All right. Now, this didn't happen to me, Doctor, but to my fiancée. It seems that about six weeks ago, when she was alone, when the light was on, the dark form disappeared. That's the story, sir. As much of it as I can remember.
 
 [00:31:36] Dr. Hesselius (radio drama recording):  
 I see. It's a strange tale to tell.
 
-[00:31:39] David (radio drama recording):  
+[00:31:39] David Drake (radio drama recording):  
 I'm fully aware of that, Doctor Hesselius.
 
 [00:31:41] Dr. Hesselius (radio drama recording):  
 You say she seemed to hear whispered voices?
 
-[00:31:44] David (radio drama recording):  
+[00:31:44] David Drake (radio drama recording):  
 Yes, that's what she says.
 
 [00:31:45] Dr. Hesselius (radio drama recording):  

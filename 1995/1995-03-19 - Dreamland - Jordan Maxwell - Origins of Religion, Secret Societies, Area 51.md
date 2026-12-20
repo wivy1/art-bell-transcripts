@@ -128,7 +128,7 @@ I'll tell you what I feel. My gut feeling about Area 51 and that area where we c
 All right.
 
 [00:13:03] Jordan Maxwell:  
-And so I'm, I'm fascinated by that place, and what you know, and I really don't know what, what to say about the military part of it. That was one of the things that was frightening me, really and legitimately scaring me, is I, I wasn't really too worried about what we were seeing in the sky as much as I was what maybe the military was going to come down on our heads, and we were out in the middle of nowhere, and they could take us away, and we'd never be found.
+And so I'm, I'm fascinated by that place, and what you know, and I really don't know what, what to say about the military part of it. That was one of the things that was frightening me, really and legitimately scaring me, is I wasn't really too worried about what we were seeing in the sky as much as I was what maybe the military was going to come down on our heads, and we were out in the middle of nowhere, and they could take us away, and we'd never be found.
 
 [00:13:32] Art Bell:  
 Actually, I think they have a civilian security service up there.
@@ -176,13 +176,13 @@ Well, let me, let me explain how I got into this. My mother had an uncle. When I
 
 I had two uncles who are retired federal judges. My great-grandfather was a senator from the state of Florida, so Senator Claude Pepper was a good friend of our family.
 
-So I grew up listening to politics and religion from behind the scenes, and I became aware at a very early age that there's just not too much difference between politics and religion. As my, one of my uncles used to say that there's never been a political movement in the world that wasn't a little religious, and there's never been a religious movement that wasn't a little political. So I, I have come to understand since then. I started my research into this quite legitimately because I was fascinated listening to these people talk, and, and I began back in '59.
+So I grew up listening to politics and religion from behind the scenes, and I became aware at a very early age that there's just not too much difference between politics and religion. As my, one of my uncles used to say that there's never been a political movement in the world that wasn't a little religious, and there's never been a religious movement that wasn't a little political. So I have come to understand since then. I started my research into this quite legitimately because I was fascinated listening to these people talk, and, and I began back in '59.
 
 [00:16:11] Art Bell:  
 Jordan, what were you trying to determine? I understand the fascination with religion and politics, but as you went back, what were you trying to figure out? What was the basis of the beginning of the search?
 
 [00:16:23] Jordan Maxwell:  
-Well, yes, good question. I, I, I got the idea somehow or another, the idea got across to me that the whole story behind religion and politics and the ancient world is a story that has been systematically kept from view by the powers that be in almost all civilizations and in all nations, that there has always existed- and I'm just grabbing for generally thoughts which led me to do my research.
+Well, yes, good question. I got the idea somehow or another, the idea got across to me that the whole story behind religion and politics and the ancient world is a story that has been systematically kept from view by the powers that be in almost all civilizations and in all nations, that there has always existed- and I'm just grabbing for generally thoughts which led me to do my research.
 
 [00:16:58] Art Bell:  
 Well, the obvious question is, what were they trying to hide from you?
@@ -235,7 +235,7 @@ It does.
 But-
 
 [00:22:20] Art Bell:  
-Secret of the bell or something. And then, and then I would, I would even further speculate that somehow all of this world source-
+Secret of the bell or something. And then I would, I would even further speculate that somehow all of this world source-
 
 [00:22:30] Jordan Maxwell:  
 Well, I, no, that's, that is one of the things which I totally believe. I think that there is some sort of a connection between the world government, if you please, some sort of an overstate over the world. And most, I have heard politicians and I've heard knowledgeable people in that the United Nations is based on some sort of a world system of government.
@@ -331,7 +331,7 @@ Well, I think that they have various motives at different times in history. We k
 However, if you don't pay your income taxes, they will find why they allow murderers back on the streets is because there is a very small percentage of one percent in the population killers.
 
 [00:34:13] Art Bell:  
-Well, as a matter of fact, I, I think, Jordan, the statistics show that about 7 percent of the criminals commit some incredible percentage of the the violent crime that goes on. In other words, it's a very small nucleus of very recidivistic criminals.
+Well, as a matter of fact, I think, Jordan, the statistics show that about 7 percent of the criminals commit some incredible percentage of the the violent crime that goes on. In other words, it's a very small nucleus of very recidivistic criminals.
 
 [00:34:29] Jordan Maxwell:  
 Yes, yes, and if you were to take them out of society, and of course the powers that be-we're talking about law enforcement and government-pretty well know with the high technology we have today, they pretty well know who they are, and most usually know where they are. Now, if they wanted to take them out of society and therefore take out this threat of violence and rape
@@ -375,7 +375,7 @@ And they were the great brick builders, and so consequently, today when you go t
 The presumption being that mankind could not have, with technology at the time, built the pyramids. Hence, it was extraterrestrial technology that gave the otherwise earthly Masons the ability to put all this together. Is that about right?
 
 [00:38:35] Jordan Maxwell:  
-I, I tend to find that that's probably about right in my opinion. I think that the people who built the pyramid, the people who built that pyramid, if they were people at all, had cosmic companionship in their in their work. I mean, they said they did.
+I tend to find that that's probably about right in my opinion. I think that the people who built the pyramid, the people who built that pyramid, if they were people at all, had cosmic companionship in their in their work. I mean, they said they did.
 
 All of the ancient cults and societies go all the way back to Babylon, I have always talked about the influence of the gods on their, you know, on their work.
 
@@ -562,7 +562,7 @@ But I'm also very- I'm, I'm, I'm very suspicious that there could be other life 
 Is that what you think you saw at Area 51?
 
 [00:51:03] Jordan Maxwell:  
-Well, that I don't know. I, I, I really don't know what it was I saw at Area 51.
+Well, that I don't know. I really don't know what it was I saw at Area 51.
 
 But I'll tell you, if what I actually, if what we, the three of us, saw at Area 51, was real, if it was not a holograph bounced down on on our atmosphere by a satellite, if it was a real thing we were seeing, then one of two things is true: either our technology, and I mean human technology, is far, far surpassed anything that we normally would think that we have, or there is in fact an extraterrestrial presence here.
 
@@ -834,7 +834,7 @@ Ah, fine.
 Mr. Maxwell, I've been listening to your conversations tonight with great interest. I was wondering, in, in my readings of all this, and I've been reading about this for a number of years, not as many as you. It seems to me, and I've never really been able to put my finger on it, but it seems to be that there's an interlocking between these organizations, not necessarily one all-encompassing organization as Art would like to put his finger on, but that individuals from one group belong to organization, another group belong to another group, and that the ideas and the personnel kind of interlock in a network.
 
 [01:10:02] Jordan Maxwell:  
-Oh yes, yes, I, I have seen the same thing, and that's been known and commented on by many authors and writers and researchers in the field, that many of the names of prominent members that were known to be members of certain secret societies in Europe, their names keep turning up in American societies, and and we can trace that kind of thing for for at least those records that we do have of these societies. So you're right, yes, there is a - connections can be made between individuals.
+Oh yes, yes, I have seen the same thing, and that's been known and commented on by many authors and writers and researchers in the field, that many of the names of prominent members that were known to be members of certain secret societies in Europe, their names keep turning up in American societies, and and we can trace that kind of thing for for at least those records that we do have of these societies. So you're right, yes, there is a - connections can be made between individuals.
 
 For instance, the CFR, the the Council on Foreign Relations in our country, it's not a secret society as such, but it is a semi-secret order in that we don't know and we're not privy to know all of its all of its workings behind the scenes.
 

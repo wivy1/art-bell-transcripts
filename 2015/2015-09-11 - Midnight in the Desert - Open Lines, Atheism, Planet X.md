@@ -465,7 +465,7 @@ That's right, and I'm not going to be standing underneath that thing. I'll be wa
 Yeah,
 
 [00:30:56] Caller 5 (Ronald):  
-Yeah. My numbers from North Hollywood. That's where I started. Then I lived in the Valley a little bit. I lived in Hollywood. I lived in I lived in East LA, which if you're a Gringo, do not do. And now I'm in Northridge.
+Yeah. My numbers from North Hollywood. That's where I started. Then I lived in the Valley a little bit. I lived in Hollywood. I lived in East LA, which if you're a Gringo, do not do. And now I'm in Northridge.
 
 [00:31:06] Art Bell:  
 You know, okay. Well, I mean, you're dead anyway. You know, on the 23rd.
@@ -540,7 +540,7 @@ That's not evidence of something coming. That's something already that came.
 I do not have firsthand evidence from an ast you know an astrology point of view where I've looked in a telescope and seen this body moving at me.
 
 [00:34:56] Art Bell:  
-All right, so Michelle, I'm sorry, I can't stop myself. Michelle, listen to me, Ronald. If you if you have firsthand evidence of anything, or if you don't have it, I I'm sorry to say, if you don't have it, then you should not be packing your car and getting ready to haul your wife. And do you have children?
+All right, so Michelle, I'm sorry, I can't stop myself. Michelle, listen to me, Ronald. If you have firsthand evidence of anything, or if you don't have it, I I'm sorry to say, if you don't have it, then you should not be packing your car and getting ready to haul your wife. And do you have children?
 
 [00:35:11] Caller 5 (Ronald):  
 No.
@@ -783,7 +783,7 @@ I'm ready.
 So we're in the path of Planet X, and we're all going to die.
 
 [00:42:36] Caller 10 (Cody):  
-Ah, we're all going to die if we do not take cover or have some kind of protection, especially if there's not some kind of a metal shelter or storm drain that you can get into in a in a hurry. That's for sure.
+Ah, we're all going to die if we do not take cover or have some kind of protection, especially if there's not some kind of a metal shelter or storm drain that you can get into in a hurry. That's for sure.
 
 [00:42:48] Art Bell:  
 So a storm storm drain would would protect you
@@ -882,7 +882,7 @@ Tons and
 Just give me some of it.
 
 [00:45:28] Caller 10 (Cody):  
-You've you've given me evidence yesterday on your talk show through talk telling me about these Inuits that are living up in the north who have noticed for the last three years that the sun has changed positions. We've got the Vatican, the Pope, and Obama are claiming that climate change are is what's causing all these events to happen on the planet. Why would I'm not going to trust Obama who's standing there looking like it's a PR campaign on a on a glacier, telling me that global warming is being caused by humanity? When the Vatican has a telescope in Arizona
+You've you've given me evidence yesterday on your talk show through talk telling me about these Inuits that are living up in the north who have noticed for the last three years that the sun has changed positions. We've got the Vatican, the Pope, and Obama are claiming that climate change are is what's causing all these events to happen on the planet. Why would I'm not going to trust Obama who's standing there looking like it's a PR campaign on a glacier, telling me that global warming is being caused by humanity? When the Vatican has a telescope in Arizona
 
 [00:46:12] Art Bell:  
 Named Lucifer,
@@ -1077,7 +1077,7 @@ I was curious that have you ever been shown anything or been told a story that t
 Yeah, the one I told you about the craft I saw. I mean, honestly, how? What else? You know, otherwise, it's stories on the phone, right? Whether it's from guests or callers or it's any secondhand knowledge is exactly that secondhand or thirdhand knowledge. When you see something and experience it yourself, then hundred percent.
 
 [00:53:52] Caller 14 (Disconnected Seventy Six):  
-Well, you know, I can I can relate to that a bit because we, my wife and I, recently moved up into we're we're in Minneapolis and we moved up into a high rise apartment.
+Well, you know, I can relate to that a bit because we, my wife and I, recently moved up into we're we're in Minneapolis and we moved up into a high rise apartment.
 
 [00:54:03] Art Bell:  
 Okay.
@@ -1143,7 +1143,7 @@ Oh, are you familiar with the name Jonathan Jonathan Cahn?
 No.
 
 [00:57:38] Caller 16 (Johnny):  
-Okay, Jonathan Cahn is an author. He's a he's a messianic Jew out of New York, and he is a very very intelligent man. He's written two books. One called *The Harbinger*, which talks about the relationship between Isaiah 9:10 and what happened on 9/11, 2001. Okay. The second book is called *The Shemitah*, and we are in a year where the Shemitah becomes very, very important.
+Okay, Jonathan Cahn is an author. He's a messianic Jew out of New York, and he is a very very intelligent man. He's written two books. One called *The Harbinger*, which talks about the relationship between Isaiah 9:10 and what happened on 9/11, 2001. Okay. The second book is called *The Shemitah*, and we are in a year where the Shemitah becomes very, very important.
 
 [00:58:00] Art Bell:  
 Okay.
@@ -1170,7 +1170,7 @@ Well, Jonathan Cahn is talking about a massive global, a massive.
 I am asking what you believe.
 
 [00:58:51] Caller 16 (Johnny):  
-I don't know. I see a lot of things coming. I see the financial collapse as a possibility. There is there is some talk about a meteor strike, but because the the meteor strike thing comes from people, the government building these underground the dumbs they keep underground military bases, and and and the the elite right now disappearing like they're all just for the hills. This is a lot of this stuff comes from from Alex.
+I don't know. I see a lot of things coming. I see the financial collapse as a possibility. There is some talk about a meteor strike, but because the the meteor strike thing comes from people, the government building these underground the dumbs they keep underground military bases, and and and the the elite right now disappearing like they're all just for the hills. This is a lot of this stuff comes from from Alex.
 
 [00:59:20] Art Bell:  
 I haven't seen from Alex Jones. I haven't seen any of the elite disappear. Save Rick Perry, who just bailed out today. I mean, the rest of them are prepared to go on CNN here in a few days, right? Have a big debate. So they're still there.
@@ -1200,7 +1200,7 @@ Well, where he goes with that is that when you take something holy and you desec
 Okay, but why would people of the same sex who get married be desecrating anything because they're actually in love? They want to be married.
 
 [01:01:03] Caller 16 (Johnny):  
-Well, well, I have I have kind of mixed feelings about it because constitutionally I don't see a problem with it, but from from a biblical perspective, it's just it's totally not what God taught. I mean, it's not marriage supposed to be between man and woman, and
+Well, well, I have kind of mixed feelings about it because constitutionally I don't see a problem with it, but from from a biblical perspective, it's just it's totally not what God taught. I mean, it's not marriage supposed to be between man and woman, and
 
 [01:01:19] Art Bell:  
 Okay, so you think we've turned away from all of that, and that is sin, and we are about to be judged somewhere between now and what the twenty eighth,
@@ -1600,7 +1600,7 @@ And then there is the born again, not sorry, these New Age people that are getti
 No, wait a minute. Earlier, you said you were confused.
 
 [01:23:11] Caller 21 (Michael):  
-Now he doesn't want to go anywhere. I can't see that. Any human being with an ounce of sense has got to be able to share that commonality that is there for all of us, and it's a it's a big thing. That but but
+Now he doesn't want to go anywhere. I can't see that. Any human being with an ounce of sense has got to be able to share that commonality that is there for all of us, and it's a big thing. That but but
 
 [01:23:30] Art Bell:  
 The question is, is that commonality God, or is it just you know living here on Earth? I think that's a fair question to ask. All right, let's continue. See where we go. Actually, we've got somebody else overseas, so let's try that. Looks like Stephen. Hello, Stephen.
@@ -1948,7 +1948,7 @@ Oh, okay. Well, what do you essentially believe in then?
 None of the darkness, sir.
 
 [01:32:16] Caller 15 (Matt):  
-None of the darkness. Are you are you a firm believer in Jesus Christ, sir?
+None of the darkness. Are you a firm believer in Jesus Christ, sir?
 
 [01:32:20] Caller 23 (His Holiness Junior):  
 I do not put labels on my higher power.

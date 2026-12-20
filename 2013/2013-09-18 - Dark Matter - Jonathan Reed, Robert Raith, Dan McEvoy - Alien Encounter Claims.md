@@ -145,13 +145,10 @@ Or maybe had found some kind of animal that was backed up against a tree or some
 It's not too hard to hear when a dog is in distress because the bark kind of is a little whine comes with it.
 
 [00:22:17] Jonathan Reed:  
-Right, and at this point, it started to change almost to a yelp. So I knew something had happened. Something was different. You get to know your dog's you know voice. And I just knew something had changed. So at that point, I increased my speed and hurried along, and I still couldn't find her because the underbrush in this area is very dense, and there's a very heavy tree canopy, and I could not see her, but I could hear her, and I was getting closer and closer to where she was. So at that point, I figured, okay, she's probably either treed a raccoon, or maybe even a small wildcat, because we have those in the area, and if that were the case,
-
-[00:23:08] Art Bell:  
-She'd be in trouble.
+Right, and at this point, it started to change almost to a yelp. So I knew something had happened. Something was different. You get to know your dog's you know voice. And I just knew something had changed. So at that point, I increased my speed and hurried along, and I still couldn't find her because the underbrush in this area is very dense, and there's a very heavy tree canopy, and I could not see her, but I could hear her, and I was getting closer and closer to where she was. So at that point, I figured, okay, she's probably either treed a raccoon, or maybe even a small wildcat, because we have those in the area, and if that were the case, she could be very, very seriously in trouble.
 
 [00:23:09] Jonathan Reed:  
-She could be very very seriously in trouble. So I set my backpack down, I grabbed a branch that was laying on the side of the path that was the size of a long baseball bat, you know. And so I just picked it up and I figured, okay, I'm going to go and probably untangle her from a skunk or a raccoon or something. And I ran forward, and still listening to her sound of her yelping now.
+So I set my backpack down, I grabbed a branch that was laying on the side of the path that was the size of a long baseball bat, you know. And so I just picked it up and I figured, okay, I'm going to go and probably untangle her from a skunk or a raccoon or something. And I ran forward, and still listening to her sound of her yelping now.
 
 [00:23:42] Art Bell:  
 Sure.
@@ -1162,10 +1159,10 @@ We're now, excuse me, doctor. We're now how far from the incident itself? How ma
 This was two days.
 
 [01:42:34] Art Bell:  
-Two days.
+Two days. Okay.
 
 [01:42:35] Jonathan Reed:  
-Okay. Two days in.
+Two days in.
 
 [01:42:36] Art Bell:  
 All right.

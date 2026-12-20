@@ -1226,10 +1226,16 @@ Yes. Good morning, Art. Good morning, Scott.
 Good morning.
 
 [01:44:07] Caller 9:  
-Let me just say first of all, Art, you have some very interesting topics, and I drive truck at night. You definitely keep me looking over my shoulder with
+Let me just say first of all, Art, you have some very interesting topics, and I drive truck at night. You definitely keep me looking over my shoulder for some of your topics.
 
 [01:44:16] Art Bell:  
-Do it. Yes. Where are you, by the way?
+This ought to do it.
+
+[01:44:17] Caller 9:  
+Yes.
+
+[01:44:17] Art Bell:  
+Where are you, by the way?
 
 [01:44:18] Caller 9:  
 I'm in Mendota, Illinois. Currently making a stop in the town here.

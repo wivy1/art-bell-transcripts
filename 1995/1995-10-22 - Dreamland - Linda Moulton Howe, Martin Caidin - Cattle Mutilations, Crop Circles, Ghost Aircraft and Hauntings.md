@@ -301,7 +301,7 @@ And the, but this goes on. This is how Ghosts of the Air was written. I've been 
 I'm surprised they would even give you that permission now.
 
 [00:29:09] Martin Caidin:  
-They do for one. They only did for one reason because I went on the I went on the hook also by by explaining some of the things that had happened to me in the air, and with or without other people around, because I put my name on a line, I put my neck on a line, and they have been reading my stuff for years, and I've flown with many of them, so that that that decided them right there on spot. There was enough to let them go ahead.
+They do for one. They only did for one reason because I went on the I went on the hook also by by explaining some of the things that had happened to me in the air, and with or without other people around, because I put my name on a line, I put my neck on a line, and they have been reading my stuff for years, and I've flown with many of them, so that decided them right there on spot. There was enough to let them go ahead.
 
 [00:29:33] Art Bell:  
 Very good friend of mine, also here in Las Vegas, John Lear, son of you know Bill Lear, Learjet fame.
@@ -319,7 +319,7 @@ Many many of the detailed stories that John Lear had, he had pretty well on his 
 That's right.
 
 [00:30:13] Martin Caidin:  
-Because I I knew his father very well, Bill Lear, and and I go way way back when I used to write for Air News and Air Tech magazines, and I was a war correspondent, and we got to know each other quite well, and so we told each other stories. Little by little, these things began to come out. And John,
+Because I knew his father very well, Bill Lear, and and I go way way back when I used to write for Air News and Air Tech magazines, and I was a war correspondent, and we got to know each other quite well, and so we told each other stories. Little by little, these things began to come out. And John,
 
 [00:30:32] Art Bell:  
 Some of the highlights of your current book, Ghosts of the Air. What what are pilots seeing? What are the majority of the sightings? Are they seeing UFOs? Are they seeing entities, or what do you think they're seeing?
@@ -751,7 +751,7 @@ Go right ahead.
 They already are flying anti-matter propulsion out of that area. They go very high with aircraft that can take them high, with either ramjets or rockets, and then they ignite the type of fuel that is antimatter getting from men, and it's about that's about three hundred thousand times as powerful as a chemical fuel. The Air Force let it slip at a meeting, and I have a quote from the Air Force personnel who were shut up very quickly right after this. So that's one thing like that that takes place. There are also ways of getting different weapons to work that can reduce people to just about jelly without killing them, and they come back and and revive to their normal physical status at a later date. That's only two two out of a much larger number.
 
 [01:12:37] Art Bell:  
-Well, we do see things rise vertically behind these mountains and dance about. Now, that's all I can tell you. I had one very close encounter out here, Martin. That I still, I don't like relating with a triangular object about 150 feet above me that was not flying, Martin. It was floating, and I was in the Air Force, and I flew enough to know what it takes to, you know, aerodynamically fly versus float. And I was very close. It's the only one I've ever had like it close up like that, and and I I don't know that I liked it.
+Well, we do see things rise vertically behind these mountains and dance about. Now, that's all I can tell you. I had one very close encounter out here, Martin. That I still, I don't like relating with a triangular object about 150 feet above me that was not flying, Martin. It was floating, and I was in the Air Force, and I flew enough to know what it takes to, you know, aerodynamically fly versus float. And I was very close. It's the only one I've ever had like it close up like that, and and I don't know that I liked it.
 
 [01:13:14] Martin Caidin:  
 It could be an anti-magnetic levitator. We've had these for years. It could be with fans that are placed within the wing or the body of the vehicle, because right now there's somewhere in the order of 120 vertical flying unmanned craft that are being used for reconnaissance and weapons delivery.
@@ -946,7 +946,7 @@ So the story you got from the man with that fax is 100 true.
 All right. I didn't expect that answer, but there you go. All right. I will skip and make this little short. It's from Paul, who flew Boeing 737s, a thousand hours in the air all around the country. He says, " I'm sure you are well aware there are very few reports from airlines regarding flying saucers and such UFOs, anything we cannot identify. If there's so much of this activity out there, why is it that we professional pilots see so darn little of it and report even less?
 
 [01:23:14] Martin Caidin:  
-Because I don't, I don't believe for a moment that there is that much activity. I I spend a hell of a lot of time in the air. Most of which I never saw anything that we either couldn't identify, or that was too far away to identify. The word UFO means unidentified flying object. How people can claim to identify an unidentified object is beyond me. So now you have all these people who have little experience, and they're very honest, and they're very active, but they don't have the experience of studying an object in the air, judging its height, its altitude, and other factors about its performance. And right away they say UFO, which is the only thing they know to say.
+Because I don't believe for a moment that there is that much activity. I spend a hell of a lot of time in the air. Most of which I never saw anything that we either couldn't identify, or that was too far away to identify. The word UFO means unidentified flying object. How people can claim to identify an unidentified object is beyond me. So now you have all these people who have little experience, and they're very honest, and they're very active, but they don't have the experience of studying an object in the air, judging its height, its altitude, and other factors about its performance. And right away they say UFO, which is the only thing they know to say.
 
 [01:23:56] Art Bell:  
 All right, let's try this approach then, Martin. This is reasonable. In those cases where pilots have gone out on a limb and reported something, how frequently has there been corroborating evidence from radar?
@@ -1360,7 +1360,7 @@ Ought to be a big boom.
 It knocked down a building.
 
 [02:01:59] Art Bell:  
-Well, I'll tell you a little secret, Martin. I I took a very special Concorde. They're going to hate me for telling this story. I took a very special Concorde flight from Las Vegas. The Concorde does not frequently come west.
+Well, I'll tell you a little secret, Martin. I took a very special Concorde. They're going to hate me for telling this story. I took a very special Concorde flight from Las Vegas. The Concorde does not frequently come west.
 
 [02:02:14] Martin Caidin:  
 Right.

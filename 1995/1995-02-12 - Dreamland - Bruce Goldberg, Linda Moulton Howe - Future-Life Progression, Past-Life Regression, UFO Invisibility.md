@@ -510,7 +510,7 @@ Yes.
 The man. Do you know the book Abduction by John Mack?
 
 [00:51:33] Art Bell:  
-I I talked to Dr. Mack not long ago here on the air. So yes, I know all about that.
+I talked to Dr. Mack not long ago here on the air. So yes, I know all about that.
 
 [00:51:38] Bruce Goldberg:  
 Yes. Well, there was a case that apparently got by him, and I don't know the details of that of that particular situation, but I have never run into that. I mean, I've been on so many television shows with patients of mine, radio and TV shows, that if anybody was trying to dupe me, or whether it be one of these organizations, like a certain one in Buffalo, New York, that we both, I'm sure, know very well, who like to plant people in places like that or research laboratories to try to say, oh, guess what, this is a magician and the whole thing's a scam, you know.
@@ -698,7 +698,7 @@ I'm calling from Kenosha, Wisconsin. My name is Rensel.
 Yes, sir.
 
 [01:03:46] Caller 3 (Rensel):  
-I was wondering. Well, I have these dreams, but I wake up. I feel like I slept. I, I sleepwalked. Mhm. That's how vivid it is,
+I was wondering. Well, I have these dreams, but I wake up. I feel like I slept. I sleepwalked. Mhm. That's how vivid it is,
 
 [01:03:58] Bruce Goldberg:  
 Right? Do you- do you find yourself actually in different physical positions, like in a different room, when you come out of these dreams?
@@ -836,21 +836,21 @@ Hi, this is Dr. Goldberg. Can I help you?
 Oh yes, I was wondering. Oh, you know how all science fact has proven that the Bible basically is wrong.
 
 [01:10:37] Bruce Goldberg:  
-Well, when you say the Bible is wrong, I I don't know what you specifically mean. I
+Well, when you say the Bible is wrong, I don't know what you specifically mean. I
 
 [01:10:41] Caller 5 (Saul):  
 Mean, what do you mean, Colby? Yeah. Well, you people would listen to this show and think that you that you're evil. They don't in church. They say that aliens aren't evil, real. They're etc. etc. You know.
 
 [01:10:55] Bruce Goldberg:  
-Well, you have to understand. You know, to me, I I don't like the word wrong here. I prefer that everybody's entitled to their belief system. And the Bible, of course, has made certain predictions which are supposed to occur in the next four or five years, and those will be either right or wrong. I can tell you that, and and I can tell you that they're not going to happen. 
+Well, you have to understand. You know, to me, I don't like the word wrong here. I prefer that everybody's entitled to their belief system. And the Bible, of course, has made certain predictions which are supposed to occur in the next four or five years, and those will be either right or wrong. I can tell you that, and and I can tell you that they're not going to happen. 
 
-But but basically, you know, you have you have to determine your own faith. See, the the spiritual aspects of metaphysics really fits very nicely in any form of religion, if if you want to call it that, if you will. But to me, the point is not what you believe in, not whether you're Jewish, Christian, Buddhist, Islamic, or whatever it is, is what you do with it. And and the do unto others is really a karmic principle, not just a Christian principle. So I I don't think it's incompatible.
+But but basically, you know, you have to determine your own faith. See, the the spiritual aspects of metaphysics really fits very nicely in any form of religion, if if you want to call it that, if you will. But to me, the point is not what you believe in, not whether you're Jewish, Christian, Buddhist, Islamic, or whatever it is, is what you do with it. And and the do unto others is really a karmic principle, not just a Christian principle. So I don't think it's incompatible.
 
 [01:11:39] Art Bell:  
 Yes, but doctor, a lot of Christians out there would say the things you deal with regressions, progressions, you talk of spirits, you talk of spirit levels, and all of that to the average Christian is evil stuff.
 
 [01:11:53] Bruce Goldberg:  
-Well, but so did Jesus talk about that, and so did the apostles. I mean, spirits have been around forever, and the idea of of Easter coming up, you know, if you will, is is nothing but reincarnation. So I mean, it's a question of I think the names that we give it, and maybe the I I come across you know me very well. I come across from this from a very scientific perspective.
+Well, but so did Jesus talk about that, and so did the apostles. I mean, spirits have been around forever, and the idea of of Easter coming up, you know, if you will, is is nothing but reincarnation. So I mean, it's a question of I think the names that we give it, and maybe the I come across you know me very well. I come across from this from a very scientific perspective.
 
 [01:12:10] Art Bell:  
 Yes.
@@ -949,7 +949,7 @@ Wow. All right. Before we get back to the lines, which we're going to do, I don'
 [01:18:24] Bruce Goldberg:  
 Now the light people. Remember, evolutionary-wise, the ultimate evolution of our species or of our being is really pure energy. The physical body is gorky on its best day. So you know, they say in a couple of hundred years we won't have fingers and toes because of the clothes that we wear and things like that.
 
-Well, the the light people represent going back literally a couple of million years ago, in regressions that I've done, I've had these light people come up over various periods of time from places like Alpha Centauri and other systems of the galaxies. And what these people were, they were they were pure energy beings, extraterrestrials, if you will, who had no physical body. They came to the Earth and have been coming many, many times apparently. And what they did was they decided to play and say, you know, it would be kind of nice to occupy that nice physical body of a human being just to see what it's like to feel the emotions, to to to almost like just like just like anything else.
+Well, the the light people represent going back literally a couple of million years ago, in regressions that I've done, I've had these light people come up over various periods of time from places like Alpha Centauri and other systems of the galaxies. And what these people were, they were they were pure energy beings, extraterrestrials, if you will, who had no physical body. They came to the Earth and have been coming many, many times apparently. And what they did was they decided to play and say, you know, it would be kind of nice to occupy that nice physical body of a human being just to see what it's like to feel the emotions, to almost like just like just like anything else.
 
 And and that is apparently one of the theories that I that I put forth in Past Lives, Future Lives, my older book, because I've had a lot of clinical evidence to support that that these people they they came here and they took over the body and instead of just playing with it, just you know experiencing it, they misused the physical body. And that originally is how the karmic cycle was created, apparently. And I've done literally hundreds and hundreds of these light people regressions over the years since I've done over thirty thousand of them. And this matter, this parent, this material comes up over and over again. The chapter in Past Lives, Future Lives called Bob and the Light People, is a perfect example of how that manifested and how this man's energy frequency vibrational rate was reduced when he entered the physical body and how he had to work his way out of it in order to perfect himself, which of course he wasn't when he saw me.
 
@@ -1464,7 +1464,7 @@ Because of news reports and that though. I mean, from what I understand, she die
 Oh, this is a famous person or a person.
 
 [01:48:46] Bruce Goldberg:  
-Okay, I follow you. All right. Well, this person apparently is trying to communicate with you. Why I don't I don't know yet. But is there is there some sort of an ending to this where something has happened recently that has changed this or completed this dream?
+Okay, I follow you. All right. Well, this person apparently is trying to communicate with you. Why I don't know yet. But is there is there some sort of an ending to this where something has happened recently that has changed this or completed this dream?
 
 [01:48:59] Caller 14 (Todd):  
 Well, the only thing I know is that something compelled me later that day to play to have played on a local radio station that is nearby where I live though to a song though that was by this group.

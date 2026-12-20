@@ -155,9 +155,6 @@ At this point, yeah, definitely. I was stunned. I was not particularly feeling l
 [00:15:38] Art Bell:  
 So you were conscious.
 
-[00:15:39] Adam Ambrose:  
-It's just that I wasn't- I was conscious.
-
 [00:15:40] Art Bell:  
 Your consciousness was working just fine. Okay.
 

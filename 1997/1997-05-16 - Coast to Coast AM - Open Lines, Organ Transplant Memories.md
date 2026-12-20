@@ -151,7 +151,7 @@ That's true.
 Yeah.
 
 [00:18:41] Art Bell:  
-I I did a little thing on that one time where we we ruminated about what was called the Canadian invasion plan.
+I did a little thing on that one time where we we ruminated about what was called the Canadian invasion plan.
 
 [00:18:48] Caller 2:  
 Remember that.
@@ -166,7 +166,7 @@ All in the syrup.
 Thanks for the call, sir. You have a good morning. That was the best Canadian invasion plan I heard. All right, folks, that's it. Bottom of the hour. We'll be right back with the unexpected.
 
 [00:21:19] Art Bell:  
-Hey, I've got something really wild coming up for you in a moment. And I mean really wild. Anybody happen to catch 20/20 tonight? Unbelievable! Tell you all about it in a moment. The following from Lewis in San Diego: “Art, are you still looking for the source of the soul?” Yeah, of course I am. ABC's 20/20 did a fascinating report tonight about a woman in her fifties who had received, get this, a heart-lung transplant, heart and lung, lungs, from a teenage boy, and suddenly had the cravings of a teenage boy. The bottom line seemed to be that, as ABC said, the heart may be more than just a pump. There could be something here, and it might be interesting to hear what other people who saw 20/20 tonight think about this. Ooh, you bet that's interesting. I I don't know how I could have missed it. It is the one time in I don't know how long that I've missed 20/20, and they run something like this. Could it be true? You know what I would like to ask some of you. Heart transplants are fairly common now, aren't they? Fairly regular procedure. No, it isn't. Not regular, but done more frequently. And other organs certainly have been transplanted. But could it be that what we think of, you know, of as our soul, is at least partially contained in the various organs that make us up. I mean, nobody exactly ever told me where the soul is. Now, some will say the soul is esoteric and not physical, has nothing to do with the physical. But who said that's true? Who said that's true? And if a woman in her fifties begins to feel like a teenage boy after getting the parts of a teenage boy, it's going to make you stop and scratch your head a little bit and wonder again and again about the nature of the soul. Did part of him, more than just physical thumping, pumping organs, transfer to her? God, that's interesting. What do you think? East of the Rockies, you're on the air. Good morning.
+Hey, I've got something really wild coming up for you in a moment. And I mean really wild. Anybody happen to catch 20/20 tonight? Unbelievable! Tell you all about it in a moment. The following from Lewis in San Diego: “Art, are you still looking for the source of the soul?” Yeah, of course I am. ABC's 20/20 did a fascinating report tonight about a woman in her fifties who had received, get this, a heart-lung transplant, heart and lung, lungs, from a teenage boy, and suddenly had the cravings of a teenage boy. The bottom line seemed to be that, as ABC said, the heart may be more than just a pump. There could be something here, and it might be interesting to hear what other people who saw 20/20 tonight think about this. Ooh, you bet that's interesting. I don't know how I could have missed it. It is the one time in I don't know how long that I've missed 20/20, and they run something like this. Could it be true? You know what I would like to ask some of you. Heart transplants are fairly common now, aren't they? Fairly regular procedure. No, it isn't. Not regular, but done more frequently. And other organs certainly have been transplanted. But could it be that what we think of, you know, of as our soul, is at least partially contained in the various organs that make us up. I mean, nobody exactly ever told me where the soul is. Now, some will say the soul is esoteric and not physical, has nothing to do with the physical. But who said that's true? Who said that's true? And if a woman in her fifties begins to feel like a teenage boy after getting the parts of a teenage boy, it's going to make you stop and scratch your head a little bit and wonder again and again about the nature of the soul. Did part of him, more than just physical thumping, pumping organs, transfer to her? God, that's interesting. What do you think? East of the Rockies, you're on the air. Good morning.
 
 [00:24:19] Caller 3 (Dennis):  
 Good morning, Art.
@@ -196,7 +196,7 @@ Yes.
 If that woman there, if you could ever get a hold of her in one way and ask, they've been heading that that space station after for how many years now? And I was just wondering if
 
 [00:24:57] Art Bell:  
-There is no way, sir. I repeat, no. I I know exactly where you're going, and I would love to go there, and I appreciate the call. But that man is saying, invite a current astronaut on the program to try and tell what he or she has seen. And you're particularly correct when you would pick on somebody who's been up there for say a half year. That's a lot of window gazing, half year, isn't it? So very likely she would have seen something, but the odds of her being able to talk about it, are slim and none. In other words, she remains on active duty in the astronaut corps, and there is no way in hell that even if she did see anything, she's going to talk about it. Not until retirement, don't you know? First-time caller line, you're on the air.
+There is no way, sir. I repeat, no. I know exactly where you're going, and I would love to go there, and I appreciate the call. But that man is saying, invite a current astronaut on the program to try and tell what he or she has seen. And you're particularly correct when you would pick on somebody who's been up there for say a half year. That's a lot of window gazing, half year, isn't it? So very likely she would have seen something, but the odds of her being able to talk about it, are slim and none. In other words, she remains on active duty in the astronaut corps, and there is no way in hell that even if she did see anything, she's going to talk about it. Not until retirement, don't you know? First-time caller line, you're on the air.
 
 [00:25:48] Caller 4:  
 Hello,
@@ -250,7 +250,7 @@ Could feel it,
 Could experience the same hallucination or the same emotion at the same time.
 
 [00:27:08] Art Bell:  
-I I wouldn't rule it out.
+I wouldn't rule it out.
 
 [00:27:09] Caller 4:  
 And I was just amazed that they would put this on on TV because I've heard people talking about things like that.
@@ -367,7 +367,7 @@ It's a real pleasure to talk to you. I enjoyed the show. I listened to it for a 
 Well, it's different.
 
 [00:33:35] Caller 6 (Wes):  
-It is certainly different. I'm just definitely glad that exists. I I had the pleasure of listening last night. It was one of the greatest. I just the time flew by. Richard Hoagland is just incredible.
+It is certainly different. I'm just definitely glad that exists. I had the pleasure of listening last night. It was one of the greatest. I just the time flew by. Richard Hoagland is just incredible.
 
 [00:33:44] Art Bell:  
 He is. Yes.
@@ -439,7 +439,7 @@ Is what?
 This story that I'm reading tonight about what 20/20 did.
 
 [00:35:47] Caller 6 (Wes):  
-I I hadn't heard about it.
+I hadn't heard about it.
 
 [00:35:48] Art Bell:  
 Oh, really?
@@ -493,7 +493,7 @@ But basically, from from what a lot of these stuff that I've read, at least, and
 No, what what you're saying generally sounds correct. Yeah, I believe it.
 
 [00:38:06] Caller 6 (Wes):  
-Yeah, and I was just kind of I I don't know I'm just not really I don't know if our heart and lungs could have it would be interesting if they did that would certainly be interesting, but that that would be my take.
+Yeah, and I was just kind of I don't know I'm just not really I don't know if our heart and lungs could have it would be interesting if they did that would certainly be interesting, but that that would be my take.
 
 [00:38:15] Art Bell:  
 Well, okay, thank you very much. What you said makes some sense, a lot of sense, actually. But what is particularly intriguing here is that we're dealing with a woman in her fifties who suddenly developed the cravings of a teenage boy. Boy, I mean, you you could not find a bigger difference to talk about. To point out the prospect of this possibility being true. So, what does this mean if true? Could it just have been some sort of hallucination or a subliminal Suggestion made to her psychologically. Sure, it could have been, or there could be really something to it. They apparently thought there was. West of the Rockies, you're on the air. Hi.
@@ -768,7 +768,7 @@ The that red tide, you know, it's something, you know.
 The red tide now reported not just in North Carolina, but many many parts of the world. Fish kills, yeah.
 
 [00:58:32] Caller 10:  
-Uh huh. That is something else. Tell you, I don't, I don't. I'm just, I'm just, I just love your show, and I think it's real, real, real, real cool.
+Uh huh. That is something else. Tell you, I don't. I'm just, I'm just, I just love your show, and I think it's real, real, real, real cool.
 
 [00:58:47] Art Bell:  
 Okay. Cool.
@@ -834,7 +834,7 @@ Scientifically, the moment they that cell becomes an individual.
 All right. Well, listen to me for a second. I'm going to have to put you on hold because we're at the bottom of the hour. All right. This is definitely going to provoke a conversation. What a story on 20/20.
 
 [01:02:32] Art Bell:  
-Lynn in San Francisco said, “The 20/20 program on the 57-year-old woman with the teenage boy's heart, apparently lung as well. Her name is Claire Sylvia, and along with the cravings, she also dreamt the name of her donor.” Oh my God! And this: “Hello, Art, concerning the transplant recipient. Have you ever thought about a hologram where every individual part of the whole has all the elements of the whole? Maybe the heart and lungs of the teenager contained all the elements of the whole teenager. Some say it's how the brain works. Why not the heart and lungs?” Ah, that's Martin in West Linn, Oregon. Thank you, Martin. Yeah, I I don't dismiss it, Martin, not at all. And incidentally, from Gene in Minneapolis: “Art, there are a whole bunch of new crop circle formations. They're coming in fast now. Since you first reported them this year, you can access them from your website.” Yes, the crop circle website. It is true, and they're coming in fast and furiously now, as I predicted they would. Here is our young lady who was raised as a Catholic. You're back on, ma'am.
+Lynn in San Francisco said, “The 20/20 program on the 57-year-old woman with the teenage boy's heart, apparently lung as well. Her name is Claire Sylvia, and along with the cravings, she also dreamt the name of her donor.” Oh my God! And this: “Hello, Art, concerning the transplant recipient. Have you ever thought about a hologram where every individual part of the whole has all the elements of the whole? Maybe the heart and lungs of the teenager contained all the elements of the whole teenager. Some say it's how the brain works. Why not the heart and lungs?” Ah, that's Martin in West Linn, Oregon. Thank you, Martin. Yeah, I don't dismiss it, Martin, not at all. And incidentally, from Gene in Minneapolis: “Art, there are a whole bunch of new crop circle formations. They're coming in fast now. Since you first reported them this year, you can access them from your website.” Yes, the crop circle website. It is true, and they're coming in fast and furiously now, as I predicted they would. Here is our young lady who was raised as a Catholic. You're back on, ma'am.
 
 [01:04:01] Caller 11:  
 Thank you for waiting.
@@ -900,7 +900,7 @@ Well, hopefully, this teenage boy is now not stuck inside this fifty-seven-year-
 Well, I don't know. She has his energy. That's a plus.
 
 [01:07:42] Art Bell:  
-Thank you very much for the call. Hopefully, you know he's not sort of in there bouncing around somehow or another. And as long as that's not the case, I guess it's all right. I don't know. It it really goes to these very deep questions about the nature of who we are. But it is it is certainly intriguing, isn't it? East of the Rockies, you're on the air. Hi.
+Thank you very much for the call. Hopefully, you know he's not sort of in there bouncing around somehow or another. And as long as that's not the case, I guess it's all right. I don't know. It it really goes to these very deep questions about the nature of who we are. But it is certainly intriguing, isn't it? East of the Rockies, you're on the air. Hi.
 
 [01:08:07] Caller 13 (Stephen):  
 Oh,
@@ -978,7 +978,7 @@ In other words, I take it to mean then that you would do it.
 Oh well, if it was my own little world, I guess.
 
 [01:10:00] Art Bell:  
-Yeah, but see, you know, you know what would happen?
+Yeah, but see, you know what would happen?
 
 [01:10:02] Caller 13 (Stephen):  
 Yeah.
@@ -1044,7 +1044,7 @@ Ah, see, I'm right. What do they know? I mean, what if it is not distinct in eve
 Yeah, well, you know, and and you're asking if is is it moral, you know, to take parts from one body and give to the other?
 
 [01:11:50] Art Bell:  
-And I think my answer is if they're harvested after death, that's really important. And lately, I've been hearing some disturbing news about harvesting prior to death, assuming that it's done after brain death, then I think there is-I think I think there is a moral stand you could take that would say that if part of me saved the life and continued the life of somebody else, that's a good thing, not a bad thing.
+And I think my answer is if they're harvested after death, that's really important. And lately, I've been hearing some disturbing news about harvesting prior to death, assuming that it's done after brain death, then I think there is-I think there is a moral stand you could take that would say that if part of me saved the life and continued the life of somebody else, that's a good thing, not a bad thing.
 
 [01:12:18] Caller 14:  
 Uh huh.
@@ -1515,7 +1515,7 @@ Well, as I got out the first time, I started saying to myself, "Out of body." I 
 Yeah.
 
 [01:33:16] Caller 20 (Randy):  
-I I could walk through all of the things that are made of wood, but I couldn't seem to go through like the solid brick walls or doors.
+I could walk through all of the things that are made of wood, but I couldn't seem to go through like the solid brick walls or doors.
 
 [01:33:25] Art Bell:  
 No kidding.
@@ -1536,7 +1536,7 @@ Really.
 Yeah, and I was telling him that I'm an aspiring actor and I loved his movies and I'm really into comedies. And he said, " Well, why don't you go upstairs and talk to? Why don't you go upstairs and talk to Laurel and Hardy? Maybe they can help you out. I'm going over here to a party at the at the Barrymores,” and I started coming back and I'm like, what the, you know, what the world, you know, something like this, right? Well, anyhow, I mentioned that to some of the people that live here in the building, some of the older people, and they mentioned it, I guess, to a manager or somehow another. They went through the archives. This was like two weeks ago, and Tuesday of this week, they they found out that in this building, James Cagney had in fact lived here. And
 
 [01:34:21] Art Bell:  
-You're serious, aren't you? I was I was sitting here, thinking there's a punchline coming to this, but there isn't. You're serious, huh?
+You're serious, aren't you? I was sitting here, thinking there's a punchline coming to this, but there isn't. You're serious, huh?
 
 [01:34:27] Caller 20 (Randy):  
 No, no. This isn't. This is a residential hotel building, and
@@ -1683,7 +1683,7 @@ All right, stay right there. we've had a lot of questions like that about New Yo
 we are. Good morning, everybody. I'm going to tell you a big secret here in a minute. I know I'm not supposed to say this, but ah, who cares? I'll say it anyway. Since we're talking about New York and I'm holding this caller over, I'll tell you exactly what's happening in New York. All right. Well, I'm gonna I'm gonna blow a big secret here and tell you about what's been going on with New York. Naturally, New York is for. Again, because we began in the West, the last bastion. When we acquire New York, we will have then acquired the top ten markets in the U.S., which is a goal of any syndicated program. I am told. About about a month and a half ago, we got a call from the program director of WABC in New York City, and he said, " Would you mind if we put the program, you know, Coast to Coast, Art’s Coast to Coast, on for a while? Try it out." So of course we said, "Well, we wouldn't mind." Kidding! We were jumping up and down. So, it was about to occur, and at the last moment, WABC in New York, very much like KABC in Los Angeles, has had a tradition of all locally originated programming that they were loath to break. So, at the very last moment, instead, they decided to try some local talent on WABC in New York in the all-night slot instead, and that's exactly what they did. So, we were that close to it. Now, I know, and millions of you know, that it would work just fine in New York City, as it has worked in every other major market across America. I mean, my God, we're pulling 13 shares, ah, in the other ABC markets like Los Angeles and San Francisco, and so forth and so on. Ah, so it is probably only a matter of time, and the place where we really want to be in New York, and we are holding out for it, is WABC. And I must tell you, as a child, of course, like many of you in the Northeast, I listened to Cousin Brucie and Company on WABC in New York. So, WABC is where we want to be, and we understand they may be considering it once again. Therefore, if you live in the environs of New York City, ah, you could do us a great favor by simply calling or dropping a line to the program director of WABC in New York, and letting him know you would enjoy having the show because they are indeed considering it now. KABC was the same way in Los Angeles. Now we've been on there for how long? Three years, something like that. I don't know. At any rate, until we came along, KABC had never taken a syndicated radio program of any kind, and they too were loath to do it in the beginning, and very very pleased as we all are that it worked out, and that's putting it mildly. So well. Also, I think that WABC in New York is very close to making the same decision. It is a break with tradition, but you know traditions are sometimes made to be broken. And so, if you would enjoy hearing us in New York City or the signal that comes from WABC, give him a call, drop him a line, let him know. That's the name of that tune. And so, I just told you a lot of stuff that probably inside stuff I should not have told you. There you are, caller. I held you over. You're back on the air.
 
 [01:44:29] Caller 21 (Ken):  
-Yeah, thank you very much. You know, you know, as a as a investigative journalist and a born again Christian, I am I am a Christian. I believe in Jesus Christ, my Lord and Savior. I do like your show, although you have some, you know, you have a lot of highly suspect material.
+Yeah, thank you very much. You know, as a as a investigative journalist and a born again Christian, I am I am a Christian. I believe in Jesus Christ, my Lord and Savior. I do like your show, although you have some, you know, you have a lot of highly suspect material.
 
 [01:44:46] Art Bell:  
 I absolutely do.
@@ -1920,7 +1920,7 @@ Well, Gordon is in retreat, and he has been for some time. Gordon began to be af
 Oh, okay. Because I know there's still the Ring of Fire in the Pacific is still pretty active.
 
 [02:00:38] Art Bell:  
-You better believe it. I I know. If I could have Gordon on, I would do so. And when he becomes public again, I will.
+You better believe it. I know. If I could have Gordon on, I would do so. And when he becomes public again, I will.
 
 [02:00:47] Caller 25 (David):  
 Okay. Yeah, I was just really interested because I hadn't heard him in a while, and I guess it's been a couple years since I talked to him. That's why. He's he's a very interesting person.

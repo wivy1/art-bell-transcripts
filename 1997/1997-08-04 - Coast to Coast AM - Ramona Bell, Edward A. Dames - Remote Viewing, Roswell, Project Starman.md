@@ -1244,7 +1244,7 @@ You're interested, if you possess the ability, a capability to move in time, and
 Now, pulsar, for example, would be a wonderful time standard.
 
 [02:02:30] Ed Dames:  
-Pulsar, quasar.
+A pulsar or a quasar.
 
 [02:02:32] Art Bell:  
 Yeah,
@@ -2432,13 +2432,13 @@ Take care. Ed, what about remote viewing for profit? Now he just sort of touched
 Absolutely, you can do all of that. And in fact, I've often joked with my sons about collectibles. Who knows what the collectible is going to be? You know, ten years from now, remote view that and you know find out what's collectible-coffee cups or telephones or whatever.
 
 [03:09:03] Art Bell:  
-So this is not wrong. I mean, it is not sort of cosmically or karmically profit by it.
+So this is not wrong. I mean, it is not sort of cosmically or karmically wrong to profit by it?
 
 [03:09:10] Ed Dames:  
 I don't have the answer to that, Art. I don't know.
 
 [03:09:15] Art Bell:  
-Well, that's a good answer in itself. East of the Rockies, you're on the air with Major Ed Dames. Hello. I don't know. Hello. Hello. Turn your radio off, please. East of the Rockies, you're on the air with Major. Or we're going to have to clear the line.
+Well, that's a good answer in itself. East of the Rockies, you're on the air with Major Ed Dames. Hello. I don't know. Hello. Hello. Turn your radio off, please. East of the Rockies, you're on the air with Major Ed Dames. Or we're going to have to clear the line.
 
 [03:09:27] Caller 19:  
 Okay.

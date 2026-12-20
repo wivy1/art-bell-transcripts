@@ -1010,7 +1010,7 @@ Well, that was a comment.
 That was quite a serving. That was a comment. You do agree with that, doctor? She agrees.
 
 [01:07:43] Caller 6:  
-Okay. And my question is: Do you believe that there is only one form under the ground, and that the installation they work in is a robot warehouse? And let's not fear.
+Okay. And my question is: Do you believe that there is only one form under the ground, and that the installation they work in is a robot warehouse? And listen off the air.
 
 [01:07:56] Wendy Lockwood:  
 No, there are multi forms down there. There are many many beings down there of different varied races, and those races vary far more than we here on the surface do in their appearance. They don't get along too well either. We get along just fine compared to them and the variations of our races. In fact, we look just alike compared to the differences they have. There are many, many, very, very extreme-looking races down there. There's someone that have several arms and several legs and.

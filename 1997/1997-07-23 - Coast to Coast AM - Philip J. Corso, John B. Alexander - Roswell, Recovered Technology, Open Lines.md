@@ -1547,7 +1547,7 @@ Yeah, there's one thing Dornan has. It's that kind of tenacity.
 Yeah, and so it needs that kind of tenacity and somebody that will take it in spite of criticism, because it's very simple. A newspaper reporter will say, "Well, this congressman is getting into kooky subject." All right, some people maybe in his area where he gets votes will believe that. So why should they take the chance? I wish they would, but I doubt it. I know nothing.
 
 [01:54:38] John B. Alexander:  
-Remember, Art, there's a huge political downside. While Phil says he has not had lot of overt criticism. That's because the book, I think, is fairly new, and people aren't not directly threatened. If you elevate this to congressional hearings, you're now a direct threat. You know,
+Remember, Art, there's a huge political downside. While Phil says he has not had lot of overt criticism. That's because the book, I think, is fairly new, and people are not directly threatened. If you elevate this to congressional hearings, you're now a direct threat. You know,
 
 [01:55:01] Art Bell:  
 Well that's what I was hoping for, John. Some sort of direct threat to a lie by omission. I mean, it's about time. If what the colonel says is true, then he's our best connection to what really has occurred. And here's an interesting question for you, Colonel. If all of the technology that was gleaned from Roswell and any other crashes that have occurred, alien technology, had not been interwoven with American industry, where would we be today?
@@ -1646,7 +1646,7 @@ Well, sadness. I can't conceive what they're thinking. I can't conceive why they
 All right, gentlemen.
 
 [02:00:15] Philip J. Corso:  
-I can understand that, Art.
+I can't understand that, Art.
 
 [02:00:17] Art Bell:  
 We are at the top of the hour. I have more time. If you can stay, fine. If you feel like you've got to get to bed, fine. It's up to you.
@@ -1743,7 +1743,7 @@ This show definitely deserves a Saturday repeat, if not, you know, it needs to b
 Well, look, as I just said, after the gentleman probably wouldn't hit the pillow, when you heard all of this, how do you react? I mean, do you believe what you heard?
 
 [02:07:00] Caller 1:  
-Oh, I definitely do. I mean, after hearing the Dreamland show, I've been telling you how I just I feel emotional. I don't know which emotions they are. I don't know if I'm. You know, how do you react to something like this?
+Oh, I definitely do. I mean, after hearing the Dreamland show, I sent you an email telling you how I just feel emotional. I don't know which emotions they are. I don't know if I'm. You know, how do you react to something like this?
 
 [02:07:10] Art Bell:  
 I don't know.
@@ -1797,7 +1797,7 @@ Well, yes, it does.
 Ah, or else you've got to believe that it's a total fabrication, and I don't believe that.
 
 [02:09:51] Caller 2 (Jack):  
-And the question becomes, why would we have been kept in the dark? I lived not too far from Roswell as a kid, isn't it, young kid?
+And the question becomes, why would we have been kept in the dark? I lived not too far from Roswell as a kid, as a young kid.
 
 [02:09:59] Art Bell:  
 Yes, sir.

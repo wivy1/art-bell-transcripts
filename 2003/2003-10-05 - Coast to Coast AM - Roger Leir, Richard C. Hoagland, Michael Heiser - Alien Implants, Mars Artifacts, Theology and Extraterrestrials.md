@@ -701,7 +701,7 @@ Yes.
 Damaged, right? In other words, the face.
 
 [00:52:58] Richard C. Hoagland:  
-Well, no, that was that was the general consensus. Remember.
+Well, no, that was the general consensus. Remember.
 
 [00:53:00] Art Bell:  
 Well, I mean, just kind of a general consensus. If if you imagined the face to be whole and complete, then you would look at the areas that we're now looking at as kind of damaged areas. Who knows, meteorites, whatever it is that did damage to the face originally, if you buy the fact that it was a full face at one time, these were then the damaged areas.
@@ -794,7 +794,7 @@ Seven to fifteen.
 A really bright area is twenty percent.
 
 [00:57:12] Art Bell:  
-Twenty percent, and and and yet what we have on the eastern face here of the face is ninety one over
+Twenty percent, and yet what we have on the eastern face here of the face is ninety one over
 
 [00:57:19] Richard C. Hoagland:  
 Ninety nine percent.
@@ -962,7 +962,7 @@ Well, I, you know, I think a lot of people are up on the Mars face, and I think 
 In a sequence of shock, how many times can you be shocked, Art? In other words, how many times do you have to have observations of this object on the northern Martian desert?
 
 [01:01:53] Art Bell:  
-I'll be honest with you, Richard. I was done with the face, as you know. I had been pretty much done. I, I was concentrating on the underground cities. Yes. Totally blew my toast away.
+I'll be honest with you, Richard. I was done with the face, as you know. I had been pretty much done. I was concentrating on the underground cities. Yes. Totally blew my toast away.
 
 [01:02:03] Richard C. Hoagland:  
 Yes.
@@ -1127,7 +1127,7 @@ Which, of course, is all we're asking anybody to do. Just look when you can get 
 Well, in two seconds, I can. I okay. Before the show, as you pointed out, yeah, I'm sure I did.
 
 [01:10:20] Richard C. Hoagland:  
-Yeah, I was between rooms and I didn't do that, so I've had to wait like everybody else. But I, but I have these images stored in memory, so I know exactly what we're looking at. I can see it.
+Yeah, I was between rooms and I didn't do that, so I've had to wait like everybody else. But I have these images stored in memory, so I know exactly what we're looking at. I can see it.
 
 [01:10:30] Art Bell:  
 Uh huh.
@@ -1265,7 +1265,7 @@ They're pretty jazzed, and a lot of people are resisting. You know what I found 
 Well, that'll be the subject for next hour. That's the next hour we get into stuff with Mike and and the and the God ET conference.
 
 [01:13:43] Art Bell:  
-I I did think, for example, when you showed me the cities buried just beneath the surface of Mars, that blew my mind, Richard.
+I did think, for example, when you showed me the cities buried just beneath the surface of Mars, that blew my mind, Richard.
 
 [01:13:52] Richard C. Hoagland:  
 Oh, the howls of people claiming we made it up in Photoshop.
@@ -1463,7 +1463,7 @@ Program.
 Sure.
 
 [01:21:53] Richard C. Hoagland:  
-Remember what the what's his oh what's his name? Steve. Come on, help me. Oh, your friend from North Carolina, the the the doctor.
+Remember what the what's his oh what's his name? Steve. Come on, help me. Oh, your friend from North Carolina, the doctor.
 
 [01:22:03] Art Bell:  
 Ah, oh, Doctor Steven Greer.
@@ -1688,7 +1688,7 @@ If we're all related. Mm-hmm.
 And
 
 [01:38:51] Michael Heiser:  
-Again, I don't I don't see a theological problem with that either. If we're all related,
+Again, I don't see a theological problem with that either. If we're all related,
 
 [01:38:55] Art Bell:  
 Hold on now, hold on, you guys, one at a time.
@@ -1811,7 +1811,7 @@ Okay, but fine. But did you really talk about the possibility that everything th
 All right. How well do you know me? What do you think?
 
 [01:44:58] Art Bell:  
-I I don't really know.
+I don't really know.
 
 [01:44:59] Richard C. Hoagland:  
 Would I pull? Would I pull my punches if I could support it?
@@ -1835,7 +1835,7 @@ You hit him right in the nose with, "Look, everything you believe may be incorre
 Incorrectly interpreted. That was my out. That we're not talking about there not being God, and there not being a plan. We're just talking that we're not smart enough to really have figured it out yet, and we need more data, and that data is on Mars.
 
 [01:45:32] Michael Heiser:  
-See, Art, Art, the purpose of the conference is to do just what Richard described. Okay, in front of people, it is it is to confront the church with, you know, what I think is good work that needs to be pursued and followed, and we all know that you know Richard's work is going to get criticized. It's been criticized; people don't like it, whatever. But it's something that I think should be looked at. And on the other hand, just as Richard's trying to you know educate, we'll just say the the lay naturalist or materialist public, even though his audience is much wider than that, as he just described. I'm what I'm saying to to the church side of this is look, you know, you need to think more broadly than this because scripture.
+See, Art, Art, the purpose of the conference is to do just what Richard described. Okay, in front of people, it is to confront the church with, you know, what I think is good work that needs to be pursued and followed, and we all know that you know Richard's work is going to get criticized. It's been criticized; people don't like it, whatever. But it's something that I think should be looked at. And on the other hand, just as Richard's trying to you know educate, we'll just say the the lay naturalist or materialist public, even though his audience is much wider than that, as he just described. I'm what I'm saying to to the church side of this is look, you know, you need to think more broadly than this because scripture.
 
 [01:46:20] Art Bell:  
 I tell you what, Mike, I'm going to have to ask you. I'm going to have to ask you to hold on. We're here at the bottom there. We'll come back and we'll resume with God, Man, and ET. From the high desert in the middle of the night, this is Coast to Coast AM.
@@ -1853,7 +1853,7 @@ Skies
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:48:54] Art Bell:  
-Want to take a ride? Maybe go where somewhere else. Someone else has actually gone before. I wonder if that's the kind of ride it would be if we went to Mars. God, man, and ET. Richard C. Hoagland and Mike Heiser are here. By the way, Mike, I don't mean to to cut you short on your interpretations of why the you know what's written in Genesis may have an alternative meaning. I I simply think if this panel God, Man, and E.T. is to be effective, it has to deal with what people believe, and probably won't have a chance to teach them something else. And Richard R.G. in Rockville, Maryland says, " Why is C.B.N. receptive to Richard H. Because they put a human face on God and Satan. Why not Mars too? In other words, it's still they're still just saying, sure, God could do something of that magnitude. That's Man, you know, and they're pretty pretty.
+Want to take a ride? Maybe go where somewhere else. Someone else has actually gone before. I wonder if that's the kind of ride it would be if we went to Mars. God, man, and ET. Richard C. Hoagland and Mike Heiser are here. By the way, Mike, I don't mean to to cut you short on your interpretations of why the you know what's written in Genesis may have an alternative meaning. I simply think if this panel God, Man, and E.T. is to be effective, it has to deal with what people believe, and probably won't have a chance to teach them something else. And Richard R.G. in Rockville, Maryland says, " Why is C.B.N. receptive to Richard H. Because they put a human face on God and Satan. Why not Mars too? In other words, it's still they're still just saying, sure, God could do something of that magnitude. That's Man, you know, and they're pretty pretty.
 
 [01:50:06] Richard C. Hoagland:  
 But isn't that what we've been saying for a while now that the data indicates that Cydonia and Mars is somehow part of the family, the human family, and this is what with all this evidence. See, look, when Mike and I met and actually did this panel at Roswell, it was clear to me from the discussions we had with the religious and theological people that we met there, some pretty neat people, that this is an issue whose whose time has come. In fact, it's well overdue. We have now assembled a body of evidence, apart from the whole E.T. UFO question, which stands still. We've got official government imagery, which even blows Art Bell's mind.
@@ -1898,7 +1898,7 @@ Two five nine five two two zero zero. And you should call during business hours,
 Now, for those who are not going to make it because they're going to delay and dally and put it off and procrastinate, we've arranged to have this videotaped art, and we're going to be very quickly after the conference, within four to six weeks, we will have the tapes of the entire day available. And there's a pre-order form on Mike's site for that. And what we're going to do with these tapes, and this is very important, we're going to send them to other departments, university departments all over the country, so people can see how this plays in Peoria. Okay. It's actually not that far from Peoria. No thanks. And it's basically a grassroots campaign to put this question front and center. Whose time has come? If this is real, what the heck does it mean?
 
 [01:53:46] Art Bell:  
-Well, all right, I can play a part here, Richard, very easily. You say I I look at this. You put all of this in front of me, and as a fundamentalist, what do I think? I think it's the devil's work. I think you're being led down the path. You're being lied to because that is what Lucifer does. That's what he does, and you're going to be led down the path into worshiping false gods. You're led away from God's path. It's the devil's work.
+Well, all right, I can play a part here, Richard, very easily. You say I look at this. You put all of this in front of me, and as a fundamentalist, what do I think? I think it's the devil's work. I think you're being led down the path. You're being lied to because that is what Lucifer does. That's what he does, and you're going to be led down the path into worshiping false gods. You're led away from God's path. It's the devil's work.
 
 [01:54:11] Michael Heiser:  
 You know what, Art? When we when you came back on the air, you were expressed a little concern about us using the conference time to teach people something different. That isn't actually what what's going to take place at the conference.
@@ -1928,7 +1928,7 @@ Boy, talk about having your cake and eating it too.
 No, it.
 
 [01:54:54] Art Bell:  
-Ah, yeah, yeah. In other words, we were we were here with the dinosaurs, Mike. We were here with the dinosaurs. Create it, boom, just down there like that.
+Ah, yeah, yeah. In other words, we were here with the dinosaurs, Mike. We were here with the dinosaurs. Create it, boom, just down there like that.
 
 [01:55:01] Michael Heiser:  
 No.
@@ -1997,7 +1997,7 @@ Damn right, very little. And so, what would be changing?
 I think you're overestimating the percentage of the Christian world that is fundamentalist. I mean,
 
 [01:57:15] Art Bell:  
-I I live. You're underestimating them.
+I live. You're underestimating them.
 
 [01:57:17] Michael Heiser:  
 No, I live in this world, and even within even within Christianity, fundamentalism. I mean, if it's defined historically, is a very small percentage of the of the evangelical, the believing Christian world.

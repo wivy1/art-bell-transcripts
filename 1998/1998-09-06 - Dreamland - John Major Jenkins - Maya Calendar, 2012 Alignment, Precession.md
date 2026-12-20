@@ -206,7 +206,7 @@ No, no, that's basically right.
 Correct.
 
 [00:26:31] John Major Jenkins:  
-The Olmecs were fading in the first century BC, and the Maya were on the rise. In my research into the academic literature on this question of who invented the Long Count calendar and where was it invented and when, I identified the first century BC. What I would more specifically call the Izapan culture. The Izapans were related to the Olmecs, of southern Mesoamerica that the Olmec culture occupied.
+The Olmecs were fading in the first century BC, and the Maya were on the rise. In my research into the academic literature on this question of who invented the Long Count calendar and where was it invented and when, I identified the first century BC. What I would more specifically call the Izapan culture. The Izapans were related to the Olmecs, of southern Mesoamerica that the Izapan culture occupied.
 
 [00:27:12] Art Bell:  
 All right. Again, now let's go back to where we were before the top of the hour, and that is, most people listening tonight are going to want to know what the Mayan calendar means for them.

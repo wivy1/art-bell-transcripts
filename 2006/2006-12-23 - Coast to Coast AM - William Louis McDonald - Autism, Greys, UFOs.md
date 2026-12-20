@@ -348,7 +348,7 @@ But it wasn't me. It was my genetic history. There are people going back along m
 But that man was unable to function in a family environment, and he turned to alcohol. And the history of domestic abuse, you know, the generation past my father was just horrendous.
 
 [00:56:44] Art Bell:  
-Ah, actually, Bill, my wife's brother's child, who frequently comes here to visit us, is in that category. Not necessarily autistic, although you know, very young, and we don't know yet. But this child is unable to keep still. I feel so sorry for the parents. I'm telling you right now, this child just runs, will do anything, cannot for one second sit still. It's a it's a very sad situation, and I'm trying to I'm trying to get my wife's brother to take the child to a doctor here and see what can be done.
+Ah, actually, Bill, my wife's brother's child, who frequently comes here to visit us, is in that category. Not necessarily autistic, although you know, very young, and we don't know yet. But this child is unable to keep still. I feel so sorry for the parents. I'm telling you right now, this child just runs, will do anything, cannot for one second sit still. It's a very sad situation, and I'm trying to I'm trying to get my wife's brother to take the child to a doctor here and see what can be done.
 
 [00:57:23] William Louis McDonald:  
 He needs to see a a pediatric neurophys a neuro physician. We have one, Dr. Amnon Kahani in Arizona, who is very respected. He's actually from Israel, and he has four separate degrees out of Harvard University. He's in his 70s, and he still practices. And he helped me to realize what was going on. You know, very quickly. He he took you know one look at Michael and and you know assessed the description of the behaviors at the time, and you know immediately we had a diagnosis that fit every one of his behaviors. And there's times when Michael's like that. And the state of Arizona has actually come up with funds to get us respite and habilitation, but there are no providers. There's just nobody that wants to take this on. They it doesn't pay them enough money. They're usually 18 years old and just using it as a stepping stone between jobs while they're in college. And you know we were actually faced with the idea of moving to Birmingham, Alabama, where we might find better care, in association with the University of Alabama at Birmingham, and we just took the house off the market because the market, the real estate market, is so bad.
@@ -751,7 +751,7 @@ So
 You know
 
 [01:59:58] Art Bell:  
-This is all incredibly alarming, and and too much of this is making sense to me. It's going to be it's going to be very interesting, Bill, to see what the audience has to say about this. We've covered a lot of the potential ground for what this could be. so that's exactly what we're going to do. If it's okay with you, Bill, when we come back as we normally do,
+This is all incredibly alarming, and and too much of this is making sense to me. It's going to be very interesting, Bill, to see what the audience has to say about this. We've covered a lot of the potential ground for what this could be. so that's exactly what we're going to do. If it's okay with you, Bill, when we come back as we normally do,
 
 [02:00:20] William Louis McDonald:  
 But I also want to announce tonight about the big black triangle sighting. Are you willing to do that as well?

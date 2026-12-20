@@ -414,7 +414,7 @@ I can even give an example. There was a Russian bomber had disappeared over Cent
 Sure,
 
 [00:36:05] Joseph McMoneagle:  
-And nobody could find it for over a year, and they brought it to they brought it to three of the units that had used psychics, and to include us, there were two other units that had played with the remote viewing for a while, and they even took it to them as well, and all three units produced what I would call interlocking circles on a map, and we were able to locate the bomber in a matter of literal, literally days, if not hours.
+And nobody could find it for over a year, and they brought it to three of the units that had used psychics, and to include us, there were two other units that had played with the remote viewing for a while, and they even took it to them as well, and all three units produced what I would call interlocking circles on a map, and we were able to locate the bomber in a matter of literal, literally days, if not hours.
 
 [00:36:39] Art Bell:  
 All right, don't say anything classified. I'm you're getting.

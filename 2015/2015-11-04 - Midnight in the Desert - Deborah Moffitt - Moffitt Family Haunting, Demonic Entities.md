@@ -203,9 +203,6 @@ You know what? There's so many things about this to this day that I still don't 
 [00:23:26] Art Bell:  
 I'm glad you're saying I don't know. Listen, I really worry when somebody comes on the show with me, Deborah, and gives me an answer to everything I ask. When I hear somebody finally say, "I don't know," I love it.
 
-[00:23:42] Deborah Moffitt:  
-No, well, I just don't know.
-
 [00:23:42] Art Bell:  
 It gives credibility to the story. You know, usually you ask, you push hard enough, and somebody says, "Well, the demon told me one night when I had a deep sleep, you know, or something like that." In other words, they try to provide an answer to every single question you ask. And as an interviewer, I've learned that's not a good sign. So stand by, Debbie, and we'll get back to you.
 

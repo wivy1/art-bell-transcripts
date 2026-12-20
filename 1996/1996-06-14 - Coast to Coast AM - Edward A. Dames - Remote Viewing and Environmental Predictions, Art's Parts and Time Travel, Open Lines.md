@@ -358,7 +358,7 @@ Thank you.
 From PSI TECH, Major Ed Dames is my guest. We'll be right back.
 
 [00:41:27] Art Bell:  
-My guest is Major Ed Dames, PSI TECH Ed Dames. And this hour, it's going to begin to get a little heavy. So get ready, hold on to your hat, as Major Dames says. Back to him in a moment. We've spent the last hour establishing what remote viewing was, what it is today, what it has done, what the major has done. This hour, we're going to talk about some things the major knows. And I think a good place to begin is I got a piece of email from the major. I can't recall when it was, some weeks ago actually. You know, I got something. I have something called Art's Parts. What sent that were sent to me ostensibly pieces of the crashed Roswell saucer, and we've been putting them through rigorous scientific testing. As a matter of fact, the results very anomalous results of that testing are available to be seen on my web page now, and it's remarkable material bismuth and magnesium layered in a way that has a lot of people jumping. I I don't want to get too far out of the game right now, and some of the aluminum parts and the spectography and the scanning microscope pictures are all up on the internet. It's `www.artbell.com`, `www.artbell.com`, and I suspect if not already, and I I know Keith, so he's probably got a link to the major's web page already as well up there. So you'd be well to visit my web page and take a look. The complete scientific report is there, but I I got a piece of email from the major not long ago, a couple weeks, three weeks ago, and you just mentioned in an offhand way, major, that you had had your team for practice or for fun or for whatever reason working on my Roswell parts.
+My guest is Major Ed Dames, PSI TECH Ed Dames. And this hour, it's going to begin to get a little heavy. So get ready, hold on to your hat, as Major Dames says. Back to him in a moment. We've spent the last hour establishing what remote viewing was, what it is today, what it has done, what the major has done. This hour, we're going to talk about some things the major knows. And I think a good place to begin is I got a piece of email from the major. I can't recall when it was, some weeks ago actually. You know, I got something. I have something called Art's Parts. What sent that were sent to me ostensibly pieces of the crashed Roswell saucer, and we've been putting them through rigorous scientific testing. As a matter of fact, the results very anomalous results of that testing are available to be seen on my web page now, and it's remarkable material bismuth and magnesium layered in a way that has a lot of people jumping. I don't want to get too far out of the game right now, and some of the aluminum parts and the spectography and the scanning microscope pictures are all up on the internet. It's `www.artbell.com`, `www.artbell.com`, and I suspect if not already, and I know Keith, so he's probably got a link to the major's web page already as well up there. So you'd be well to visit my web page and take a look. The complete scientific report is there, but I got a piece of email from the major not long ago, a couple weeks, three weeks ago, and you just mentioned in an offhand way, major, that you had had your team for practice or for fun or for whatever reason working on my Roswell parts.
 
 [00:43:47] Edward A. Dames:  
 Yes, we actually do that. My trainees, I train twenty people a year in this in-between contract work that we do, and I used your your your metallic object, metallic pieces, as training targets.
@@ -634,7 +634,7 @@ You Know, unknown quantity, and water is going to be a real problem. So, and the
 Yeah, it's very close to what the Native Americans believe that Earth is almost a living entity, and that we have insulted Earth and continue to insult Earth, and in fact, you're saying we have insulted Earth to the degree that it's too late.
 
 [01:13:42] Edward A. Dames:  
-I think yes, that's correct. I remember once years ago, I found a pelican on the beach with it sitting very still, and a brown pelican. And I I picked it up and it bit me a few times. I put it in the trunk of my car. I was felt really bad for it because it was covered with ants, small ants. Oh. And I took it to a vet, and the vet called me up and said, Hey, we dusted the pelican with it was just with a a powder, an antibiotic powder, and it's fine now. It was just sick, and all of a sudden I realized that it it knew to land and have those ants eat these lice that were attacking it, these mites that were attacking the the bird.
+I think yes, that's correct. I remember once years ago, I found a pelican on the beach with it sitting very still, and a brown pelican. And I picked it up and it bit me a few times. I put it in the trunk of my car. I was felt really bad for it because it was covered with ants, small ants. Oh. And I took it to a vet, and the vet called me up and said, Hey, we dusted the pelican with it was just with a a powder, an antibiotic powder, and it's fine now. It was just sick, and all of a sudden I realized that it it knew to land and have those ants eat these lice that were attacking it, these mites that were attacking the the bird.
 
 [01:14:25] Art Bell:  
 Yes.
@@ -915,7 +915,7 @@ Mars. That's
 All I can say. Watch Mars.
 
 [01:39:27] Art Bell:  
-We'll watch Mars. All right. I I do have some really interesting questions for somebody like you. One of them is, do you have anything to say about the nature of our soul? He who looks at the kinds of things you look at might be able to answer that question. Do we, as humans, have a soul? Do we have something that lives past the physical life? Do you believe?
+We'll watch Mars. All right. I do have some really interesting questions for somebody like you. One of them is, do you have anything to say about the nature of our soul? He who looks at the kinds of things you look at might be able to answer that question. Do we, as humans, have a soul? Do we have something that lives past the physical life? Do you believe?
 
 [01:39:51] Edward A. Dames:  
 Yes, that that field these days, the buzzword is is continuity of consciousness.
@@ -1158,7 +1158,7 @@ Yes, yes, I would.
 So you have hope.
 
 [01:54:39] Edward A. Dames:  
-I have. Oh, I I never said I did not have hope. I just said that we're going to be running a gauntlet here, and it's going. It's a really. It's an adventurous time to be alive. It really is. It's. It's like I say. There's some real character building opportunities ahead for us. I mean, the big things are the ones that really build character. That's a personal opinion.
+I have. Oh, I never said I did not have hope. I just said that we're going to be running a gauntlet here, and it's going. It's a really. It's an adventurous time to be alive. It really is. It's. It's like I say. There's some real character building opportunities ahead for us. I mean, the big things are the ones that really build character. That's a personal opinion.
 
 [01:54:59] Art Bell:  
 Earth changes, major earthquakes, that sort of thing. What do you see?
@@ -1308,7 +1308,7 @@ Yeah.
 There's just changes coming, so humanity will survive. He may have to crawl underground or something. Who knows? But oh no, humanity will survive. I think I'm pretty sure. It's just that there's going to be some big changes.
 
 [02:07:56] Caller 1 (Dan):  
-Yeah, I I believe that there's probably going to be big changes, but I believe there's always I mean constant change.
+Yeah, I believe that there's probably going to be big changes, but I believe there's always I mean constant change.
 
 [02:08:03] Art Bell:  
 We may be just entering a period of time that which I call the quickening that will bring faster changes, bigger changes, and we may have been through these cycles before.
@@ -1512,7 +1512,7 @@ It's all about nothing. You
 Know, an egregious, egregious is the word that Free used. Egregious violation of personal privacy.
 
 [02:16:51] Caller 3 (Charlie):  
-Well, I think I think the thing is is that you know these were some these were some things that you might call them some mistakes that were made in this first two years. There were a few mistakes made in the first two years.
+Well, I think the thing is is that you know these were some these were some things that you might call them some mistakes that were made in this first two years. There were a few mistakes made in the first two years.
 
 [02:17:02] Art Bell:  
 Errors.

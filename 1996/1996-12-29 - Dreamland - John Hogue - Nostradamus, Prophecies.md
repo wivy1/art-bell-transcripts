@@ -467,13 +467,13 @@ Time. Time ends every moment. It is time is a. Sometimes I think time is a proje
 I've thought of time mostly as our invention. Something that we really had to create so that we would know when to do this or to do that or to be able to observe the passage of time and events. But it seems to me to be really our invention. At any rate, what about? And I see you write in here about the four horsemen of the apocalypse.
 
 [00:58:21] John Hogue:  
-Yes, it's time for an update. The four hell riders of doomsday? Yes, I I thought it would be fair to have the person of the apocalypse, be two men and two women, to give fairness to all allegories. I guess. And so I change them. And if people go out and buy the book, they can still see the special artwork. We even recreated the Dürer wood prints, made them in color. And the first Hell Rider, the trailblazer, if you will, is a what I call overpopulation. And she is riding a starving horse, and her weapon is a empty begging bowl, and she has an enormous pregnancy, and she is the the population birthing urge run amuck. You know, if we dealt just with the overpopulation issues, so many of the problems we have in the world could be eradicated. It's just too many of us and too little to go around. She is followed by the second hell writer, who is a ravaged Earth goddess called Earth Trauma, and this is Mother Earth's reaction to us overburdening her world with ecological disasters and and disruption. She is followed by a knight with a hamster's head and a huge syringe as a lance, and he is the Lemming Syndrome, and he is the the repressed collective desire for for unlovingness and self-destruction that breeds itself in our physical world into diseases. We've talked at length about that chapter. The final hell rider is a an a dark angel descending on the Middle East from space with a borrowed Russian nuclear weapon as his lance, and he has a he looks like a terrorist, and on his breast is a happy face button, and he is called the Third World War.
+Yes, it's time for an update. The four hell riders of doomsday? Yes, I thought it would be fair to have the person of the apocalypse, be two men and two women, to give fairness to all allegories. I guess. And so I change them. And if people go out and buy the book, they can still see the special artwork. We even recreated the Dürer wood prints, made them in color. And the first Hell Rider, the trailblazer, if you will, is a what I call overpopulation. And she is riding a starving horse, and her weapon is a empty begging bowl, and she has an enormous pregnancy, and she is the the population birthing urge run amuck. You know, if we dealt just with the overpopulation issues, so many of the problems we have in the world could be eradicated. It's just too many of us and too little to go around. She is followed by the second hell writer, who is a ravaged Earth goddess called Earth Trauma, and this is Mother Earth's reaction to us overburdening her world with ecological disasters and and disruption. She is followed by a knight with a hamster's head and a huge syringe as a lance, and he is the Lemming Syndrome, and he is the the repressed collective desire for for unlovingness and self-destruction that breeds itself in our physical world into diseases. We've talked at length about that chapter. The final hell rider is a an a dark angel descending on the Middle East from space with a borrowed Russian nuclear weapon as his lance, and he has a he looks like a terrorist, and on his breast is a happy face button, and he is called the Third World War.
 
 [01:00:35] Art Bell:  
 You know, all of those four horses are either at a full gallop right now, or the riders are saddling up.
 
 [01:00:44] John Hogue:  
-Yes, and then the most important issue is the horse they all ride, the motive force that makes these four dimensions of prophetic unconsciousness, prophetic antichrist, if you will, come into our world. And that breed of horse that they ride is what I call a nightmare unconscious, and that is the lack of humanity in us. You know, we sometimes seem to be, as we said before, machines, animals that talk, as the Suleiman Dede, the Sufi mystic, used to call it. And the thing to understand is is is this unconsciousness. To understand why we are unconscious? Why this runs our lives? I mean, to go back to your idea of time, you know, we of course need language and and we need labels to function in this world. We always will, right? But the way we're trained is we start identifying with these labels to the point that we're ready to go to war for little pieces of cloth on sticks, you know, your religion versus someone else's religion. And it's just amazing how how over time we have allowed ourselves to be completely identified with our labels rather than use them.
+Yes, and then the most important issue is the horse they all ride, the motive force that makes these four dimensions of prophetic unconsciousness, prophetic antichrist, if you will, come into our world. And that breed of horse that they ride is what I call a nightmare unconscious, and that is the lack of humanity in us. You know, we sometimes seem to be, as we said before, machines, animals that talk, as the Suleiman Dede, the Sufi mystic, used to call it. And the thing to understand is this unconsciousness. To understand why we are unconscious? Why this runs our lives? I mean, to go back to your idea of time, you know, we of course need language and and we need labels to function in this world. We always will, right? But the way we're trained is we start identifying with these labels to the point that we're ready to go to war for little pieces of cloth on sticks, you know, your religion versus someone else's religion. And it's just amazing how how over time we have allowed ourselves to be completely identified with our labels rather than use them.
 
 [01:02:12] Art Bell:  
 Here's here's Larry in Abilene, Kansas. Larry writes, it may disturb and/or surprise you to know just how many people out there now would support, even look forward to, a civil war in this country. I fit into this category, but let me make it clear, I'm not a war monger or an insurrectionist by nature. Everything's out of control. Our government, our citizenry. I'm ready. Let's go to war.
@@ -566,7 +566,7 @@ Okay.
 So the problem with channeling is there are very few channelers that I that really measure up to their own press clippings.
 
 [01:06:25] Art Bell:  
-I I couldn't agree more. It is my one great area of skepticism, and it's not because channeling may not exist, just because there's so much room for fraud.
+I couldn't agree more. It is my one great area of skepticism, and it's not because channeling may not exist, just because there's so much room for fraud.
 
 [01:06:35] John Hogue:  
 I mean, Edgar Cayce's one of the few that I that that I don't have that feeling with. He he was sincerely a great medium because he has the proof. You know, he he documented all of his readings, and you can check them against events.
@@ -671,7 +671,7 @@ Yeah. Uh huh. Yeah, and I was just curious as to notice the avoidance of people 
 All right, Gordon Michael Scallion, Native American prophecy, that sort of thing. Do you look at that, John, along with everything else?
 
 [01:14:44] John Hogue:  
-Oh yes, I look at everything that's going on and study it and see its accuracy. I I don't actually put a lot of credibility to a lot of Gordon Michael Scallion's predictions, because actually lately he's had a lot of them not be correct. And the I just I just think the map of of the altered America
+Oh yes, I look at everything that's going on and study it and see its accuracy. I don't actually put a lot of credibility to a lot of Gordon Michael Scallion's predictions, because actually lately he's had a lot of them not be correct. And the I just I just think the map of of the altered America
 
 [01:15:13] Art Bell:  
 Future map, yeah,
@@ -683,7 +683,7 @@ Yeah, it's actually a very old map. It's Edgar Cayce and long decades afterwards
 Well, I'm not wild about it because where I am is more or less underwater,
 
 [01:15:35] John Hogue:  
-And I I I think I would stake my reputation as a scholar that it will not happen that way.
+And I think I would stake my reputation as a scholar that it will not happen that way.
 
 [01:15:43] Art Bell:  
 All right, east of the Rockies, you're on the air with John Hogue. Hi.

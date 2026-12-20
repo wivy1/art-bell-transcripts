@@ -62,7 +62,7 @@ That's why I don't really think that that's actually a tax they're proposing.
 We would have to have the ISS, the Internal Sexual Service.
 
 [00:17:34] Art Bell:  
-The whole thing's nuts. I appreciate the call, sir. I look. I don't know. I I say again, and I will read it again. But this is according to this faxer, Jeremy in Bakersfield. ABC did report. This is Jeremy now saying that ABC reported the Clinton administration is thinking of levying a sin tax on unmarried couples who live together. Now, I too find it a little hard to believe. A syn-they would call it a syntax, really. East of the Rockies, you're on the air. Good morning.
+The whole thing's nuts. I appreciate the call, sir. I look. I don't know. I say again, and I will read it again. But this is according to this faxer, Jeremy in Bakersfield. ABC did report. This is Jeremy now saying that ABC reported the Clinton administration is thinking of levying a sin tax on unmarried couples who live together. Now, I too find it a little hard to believe. A syn-they would call it a syntax, really. East of the Rockies, you're on the air. Good morning.
 
 [00:18:14] Caller 2:  
 Ah hi, Art. This is I'm calling from Peoria, Illinois.
@@ -197,7 +197,7 @@ Well, this is the problem we've got. Certainly, there is a sunken portion of the
 You bet.
 
 [00:27:02] Stan Deyo:  
-But the real archaeological treasure and technical treasure, I think, is all in the the the empty quarter, the Rub’ al Khali of southern Saudi Arabia, which is all desert and petrified forests and ancient ancient stone buildings and mine shafts and that kind of stuff. That's where it is, and there's heaps of treasure there. Just just digging, you know, in the sand.
+But the real archaeological treasure and technical treasure, I think, is all in the empty quarter, the Rub’ al Khali of southern Saudi Arabia, which is all desert and petrified forests and ancient ancient stone buildings and mine shafts and that kind of stuff. That's where it is, and there's heaps of treasure there. Just just digging, you know, in the sand.
 
 [00:27:22] Art Bell:  
 Do you want to go over and dig a bit?
@@ -209,7 +209,7 @@ Oh, hey, I was talking to Cousteau’s people on board the Alcyone with the Capt
 Well, that's right. Yes, I recall. So, but now things well, I won't say they're calm, but they're calmer. So, is there a real chance you might get over there?
 
 [00:27:50] Stan Deyo:  
-Well, we're certainly trying to push it that way. Raising, if we do it with Cousteau’s people, they reckon it'll take three million dollars a week to support the diving crew and take them back to Europe. You know, on a five-day rotation. Wow. We'd have to dredge some areas to do that. The underwater one's very expensive, but failing that, if we can just get you know the the official ruling bodies of of at least Saudi Arabia to say, yeah, look, we'll give you you know a king's ex to come in here and talk about these things, even though they're kind of threatening our religion or whatever, and come on in and and and we'll carry you around. We did get close a couple years back to getting the ruling family there to to to sponsor us in, but it kind of fell in the heat for some reason, and we haven't renewed it until this year. So we're trying.
+Well, we're certainly trying to push it that way. Raising, if we do it with Cousteau’s people, they reckon it'll take three million dollars a week to support the diving crew and take them back to Europe. You know, on a five-day rotation. Wow. We'd have to dredge some areas to do that. The underwater one's very expensive, but failing that, if we can just get you know the the official ruling bodies of of at least Saudi Arabia to say, yeah, look, we'll give you you know a king's ex to come in here and talk about these things, even though they're kind of threatening our religion or whatever, and come on in and we'll carry you around. We did get close a couple years back to getting the ruling family there to sponsor us in, but it kind of fell in the heat for some reason, and we haven't renewed it until this year. So we're trying.
 
 [00:28:35] Art Bell:  
 All right. Well, keep us updated on that. And Stan, what do you note thermally? Where are the hot spots? Stan looks at naval satellite imagery, thermal imagery of the ocean and the Earth, and with it predicts earthquakes. So what's going on?
@@ -553,7 +553,7 @@ And the question is, when the comet Hyakutake was coming overhead. I was looking
 Wow, Stan!
 
 [00:49:07] Stan Deyo:  
-Wow. Well, all I can say is that I I firmly believe that we have the ability to transmit and receive telepathically. How far? I I have no idea. I can't even control it in myself. It's only sporadically that I've ever had this this thing happen. But so I do believe that it is it is possible. As far as the the other cultures you're speaking of, I'm still undecided as to whether that is a hoax or by some other beings, or whether it is real. Certainly, there's there's something happening that is out of the human sphere. Whether it's our own governments, whether it is truly extraterrestrials or extra dimensionals or whatever you want to call them, I don't know. I think they exist, but whether this particular group is, I don't know.
+Wow. Well, all I can say is that I firmly believe that we have the ability to transmit and receive telepathically. How far? I have no idea. I can't even control it in myself. It's only sporadically that I've ever had this this thing happen. But so I do believe that it is possible. As far as the the other cultures you're speaking of, I'm still undecided as to whether that is a hoax or by some other beings, or whether it is real. Certainly, there's there's something happening that is out of the human sphere. Whether it's our own governments, whether it is truly extraterrestrials or extra dimensionals or whatever you want to call them, I don't know. I think they exist, but whether this particular group is, I don't know.
 
 [00:49:56] Art Bell:  
 All right, east of the Rockies, you're on the air with Stan Deyo in Perth, Australia. Where are you, please?
@@ -709,7 +709,7 @@ The Townsend Brown effect, the Biefeld-Brown effect.
 That's right. And so I thought I would read you that part of the report, fairly striking from Carnegie, and see if you agreed with that assessment.
 
 [01:03:48] Stan Deyo:  
-Well, the assessment I can't argue with because I I haven't had anything to like any testing to do myself. But I I will go later after we get off the air. I've got Townsend Brown's lab notes from the time when he was in the Bonson Corporation in Salem, just after the the French experiments. And I do remember they were playing with a number of metals in their devices there. And I have the film, the 51-minute 16-millimeter color film from the lab day by day during that period of 1958 to 59, late 59. So I will try to see what I can dig up off the blackboards there and off of the notebooks.
+Well, the assessment I can't argue with because I haven't had anything to like any testing to do myself. But I will go later after we get off the air. I've got Townsend Brown's lab notes from the time when he was in the Bonson Corporation in Salem, just after the the French experiments. And I do remember they were playing with a number of metals in their devices there. And I have the film, the 51-minute 16-millimeter color film from the lab day by day during that period of 1958 to 59, late 59. So I will try to see what I can dig up off the blackboards there and off of the notebooks.
 
 [01:04:27] Art Bell:  
 Okay, well this this coincides, Stan, with everything we've been hearing from people who know about such things and have been writing to us, they all say what you've got is a diamagnetic material.

@@ -205,7 +205,7 @@ I'll do that.
 Government interference.
 
 [00:30:08] Art Bell:  
-All right, take care. Yeah, just leave it to me. Parts from outer space, demon seeds. I I keep telling people I expect to go to the post office, and and find some special cage with iron bars, waiting for me, thrashing around, no doubt, in the back of the post office, and the guy will rush forward and hand it to me, and inside there is going to be you know what, a chupacabra. So if one shows up, if one's captured. I'm sure some demented person will send it to me. East of the Rockies, you're on the air. Hello,
+All right, take care. Yeah, just leave it to me. Parts from outer space, demon seeds. I keep telling people I expect to go to the post office, and and find some special cage with iron bars, waiting for me, thrashing around, no doubt, in the back of the post office, and the guy will rush forward and hand it to me, and inside there is going to be you know what, a chupacabra. So if one shows up, if one's captured. I'm sure some demented person will send it to me. East of the Rockies, you're on the air. Hello,
 
 [00:30:52] Caller 4 (Steve):  
 Art. Steve from South Dakota.
@@ -270,7 +270,7 @@ Yes.
 [00:31:42] Caller 4 (Steve):  
 And and he was mentioning about the duot. Yes. The two constellations of Leo and and Orion. Well, that's the lion man, and that's what the Sphinx is. And Mr. Hoagland, in his video, the terrestrial connection mentions the feline hominid for the Sphinx.
 
-Sort of interesting, you know. You know, sort of like an interesting, you know, you know, little comparison there. I thought they'd be fun to have on together, wouldn't they?
+Sort of interesting, you know. You know, sort of like an interesting, you know, little comparison there. I thought they'd be fun to have on together, wouldn't they?
 
 [00:32:13] Art Bell:  
 Yes.
@@ -670,7 +670,7 @@ Is this Art?
 Yes, it is.
 
 [00:56:46] Caller 9:  
-Oh, I I want to. I'm calling from Las Vegas.
+Oh, I want to. I'm calling from Las Vegas.
 
 [00:56:50] Art Bell:  
 Yes.
@@ -1113,7 +1113,7 @@ Is this Art Bell?
 Yes, it is.
 
 [01:14:27] Caller 19:  
-Yes, I I really like your show, and what I really wanted to talk about was shortwave radio.
+Yes, I really like your show, and what I really wanted to talk about was shortwave radio.
 
 [01:14:34] Art Bell:  
 All right.
@@ -1286,7 +1286,7 @@ Yes.
 Do you still have that cat?
 
 [01:20:02] Art Bell:  
-Oh yes. Well, actually, the cat that we got immediately after ghost is named Shadow, and Shadow is doing just great. The newest cat. I've got a good photograph of Comet, and it's right in character. And I I don't know what I'm going to do with it. I'll tell you what. Maybe I'll put it on my web page tomorrow for those of you who would like to see the progress of that little waif known as comet. That streaking orange tabby.
+Oh yes. Well, actually, the cat that we got immediately after ghost is named Shadow, and Shadow is doing just great. The newest cat. I've got a good photograph of Comet, and it's right in character. And I don't know what I'm going to do with it. I'll tell you what. Maybe I'll put it on my web page tomorrow for those of you who would like to see the progress of that little waif known as comet. That streaking orange tabby.
 
 [01:21:16] Art Bell:  
 Good morning, everybody. Good to be here. You know, when you think about it a little bit, the First Lady would have been better off talking to Richard Nixon. Actually, he'd have been able to give her advice that would be much more applicable to her current situation than Eleanor Roosevelt or Mahatma Gandhi. Oh well. Anyway, welcome in. We're going to have nothing but open lines all night long, and we'll begin again in a moment.  East of the Rockies, you're on the air,
@@ -1516,7 +1516,7 @@ And maybe you know you'd like to. Maybe we could get Walter Winchell on the show
 Or, you know, I don't know. It would be we call it Hillary's Dead People Hotline.
 
 [01:30:24] Art Bell:  
-Hillary's Dead People Hotline. Well, as I said, I I think more appropriate would have been Richard Nixon because he could advise her, in in this particular moment in time, what not to do.
+Hillary's Dead People Hotline. Well, as I said, I think more appropriate would have been Richard Nixon because he could advise her, in in this particular moment in time, what not to do.
 
 [01:30:36] Caller 28 (Russell):  
 Yeah.
@@ -1677,7 +1677,7 @@ Well, we would have to go back and conduct a a genuinely massive breeding progra
 Yeah, exactly. Just somehow mass, massively produced.
 
 [01:37:38] Art Bell:  
-I I like it.
+I like it.
 
 [01:37:40] Caller 30 (Jay):  
 And you know, I mean, it could be humans. It could be subplant the rainforest that is so important to them that they would come back in time to get it.
@@ -1994,7 +1994,7 @@ Many, many. The the other point about the drugs in America. I am a very anti-dru
 [01:47:10] Art Bell:  
 All right. All right. Now let's talk about that a little bit.
 
-I'm fully prepared to admit that the drug war is and has been an abject failure. Does that mean that we should declare the war over? We lose, run the white flag up at the White House, and just legalize all drugs? No. Not my opinion. In my opinion, if we're going to wage war on drugs, then we should really do it. We should go after every aspect of the drug problem. We should have people in South America laying waste to the fields that produce the crops that produce the drugs. It's a national security issue. We should be interdicting in a way we've never done before. We should be careful. We don't want to shoot down Dennis, but anybody else, we should take out at the street level. We should do everything within our power. Perhaps not attacking the users because there are too many of them, but attacking the supply lines, attacking the manufacturer. We should be interdicting like crazy. There's all kinds of things we could really be doing to continue and prosecute a real war on drugs. Now I know, as long as there is a demand, there will be a supply, and they'll figure out how to get some sort of supply here. But if we ever made a serious effort, which I don't expect we're going to do under this president, to do something about drugs, we really could get it done. That's my opinion. Run up the white flag, and just make all drugs available. No more laws. No, thank you. I can imagine the kind of America we would have, and I don't, I don't want that.
+I'm fully prepared to admit that the drug war is and has been an abject failure. Does that mean that we should declare the war over? We lose, run the white flag up at the White House, and just legalize all drugs? No. Not my opinion. In my opinion, if we're going to wage war on drugs, then we should really do it. We should go after every aspect of the drug problem. We should have people in South America laying waste to the fields that produce the crops that produce the drugs. It's a national security issue. We should be interdicting in a way we've never done before. We should be careful. We don't want to shoot down Dennis, but anybody else, we should take out at the street level. We should do everything within our power. Perhaps not attacking the users because there are too many of them, but attacking the supply lines, attacking the manufacturer. We should be interdicting like crazy. There's all kinds of things we could really be doing to continue and prosecute a real war on drugs. Now I know, as long as there is a demand, there will be a supply, and they'll figure out how to get some sort of supply here. But if we ever made a serious effort, which I don't expect we're going to do under this president, to do something about drugs, we really could get it done. That's my opinion. Run up the white flag, and just make all drugs available. No more laws. No, thank you. I can imagine the kind of America we would have, and I don't want that.
 
 West of the Rockies, you're on the air. Hello.
 
@@ -2447,7 +2447,7 @@ David in Port Townsend.
 Yes, sir.
 
 [02:05:58] Caller 43 (David):  
-I'm you know, I I actually had the radio off for a bit, so I don't really know what you've been talking about recently. But I want to say that I think the television is the most dangerous drug out there.
+I'm you know, I actually had the radio off for a bit, so I don't really know what you've been talking about recently. But I want to say that I think the television is the most dangerous drug out there.
 
 [02:06:08] Art Bell:  
 You do?
@@ -2596,7 +2596,7 @@ It's different.
 Yeah, I respect the person.
 
 [02:14:05] Art Bell:  
-Different. If they want it, look. If they want to worship Yahweh, or a hundred dollar bill, or God, the God that I understand is is there, or whatever? I don't care, and I'm tired of hearing people bash other people's religious preference. I don't, I don't care what people worship.
+Different. If they want it, look. If they want to worship Yahweh, or a hundred dollar bill, or God, the God that I understand is is there, or whatever? I don't care, and I'm tired of hearing people bash other people's religious preference. I don't care what people worship.
 
 [02:14:22] Caller 47:  
 And to me, it's not just religious preferences; it's life preferences.
@@ -2943,7 +2943,7 @@ Don't you think it might do some good?
 I don't know. A lot of things might, you know. Wishing to hope, you got Dole, you got Clinton. That's what's going to be.
 
 [02:22:42] Caller 52 (Jim):  
-Yeah, I think I think Powell. I there's too much. It seems to me, you know, division here, and you know, one one party playing itself off against the other. Nothing's getting done.
+Yeah, I think Powell. I there's too much. It seems to me, you know, division here, and you know, one one party playing itself off against the other. Nothing's getting done.
 
 [02:22:53] Art Bell:  
 Mm-hmm. And I don't disagree with that.
@@ -3042,7 +3042,7 @@ I will do so.
 I doubt that he'll say anything negative of her because he he said in his discussion with Richard Hoagland that he she was a close personal friend, and I think that he has a very high opinion of her.
 
 [02:25:55] Art Bell:  
-I am not that upset about it. I I don't care who the first lady talks to.
+I am not that upset about it. I don't care who the first lady talks to.
 
 [02:26:00] Caller 54 (Sandy):  
 Uh huh.
@@ -3096,7 +3096,7 @@ I know. I'm beginning to conclude the same thing.
 Right. They're more worried about what's going on in their own neighborhood rather than lying Republicans or lying Democrats having their files seen by the.
 
 [02:28:00] Art Bell:  
-Maybe that's absolutely correct. Thank you. You may be absolutely right. I mean, it just may be that it's the people have reached saturation or something. I don't know. It is it is very interesting to observe. Now in Washington, the pundits, the political shows on TV are absolutely going bananas over it, but the American public has either not engaged yet, or this is very interesting. Actually, very interesting.
+Maybe that's absolutely correct. Thank you. You may be absolutely right. I mean, it just may be that it's the people have reached saturation or something. I don't know. It is very interesting to observe. Now in Washington, the pundits, the political shows on TV are absolutely going bananas over it, but the American public has either not engaged yet, or this is very interesting. Actually, very interesting.
 
 Dear Art, Believe it or not, I have a cat that wakes me up in the morning by pulling wads of hair from my head. Then after that, he jumps up and down on my stomach, runs into the living room, and gets his leash and dangles it over my face. I have never had a cat that was so much like a dog. He loves it when I clip on the leash and take him for a walk. He even heels. East of the Rockies, you're on the air.
 
@@ -3397,7 +3397,7 @@ I recorded about one half an hour of it and ran out of tape, and I play it back 
 Yes.
 
 [02:38:10] Caller 60 (Alan):  
-What this gentleman was mentioning about the winds touching down and taking the dust and dirt off the face of the earth, I I kind of agree with you. I don't think it's going to be a very rational or feasible thing. This is Alan, Honolulu, by the way.
+What this gentleman was mentioning about the winds touching down and taking the dust and dirt off the face of the earth, I kind of agree with you. I don't think it's going to be a very rational or feasible thing. This is Alan, Honolulu, by the way.
 
 [02:38:24] Art Bell:  
 Yes.

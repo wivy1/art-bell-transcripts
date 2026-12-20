@@ -915,7 +915,7 @@ It's something like that. Would be, I would say, I mean, this off the top of my 
 That's a really big rock.
 
 [01:52:33] Seth Shostak:  
-Well, the one that did the one that did the dinos in was roughly five miles in diameter.
+Well, the one that did the dinos in was roughly five miles in diameter.
 
 [01:52:39] Art Bell:  
 That's a big rock.

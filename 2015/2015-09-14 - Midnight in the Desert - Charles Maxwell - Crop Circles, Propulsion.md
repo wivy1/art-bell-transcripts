@@ -242,7 +242,7 @@ On being on confirming it because they were on site and they were told to shut d
 That would do it.
 
 [00:33:15] Charles Maxwell:  
-So so and that's a fact. That happened. Okay. Now, why a D-notice was issued? I'm not sure. I'm not going to pretend, but I can certainly guess that they that they saw either a circle or an orb or something they couldn't account for, and so they wanted to really you know there's all kinds of protocols that they have to follow.
+So so and that's a fact. That happened. Okay. Now, why a D-notice was issued? I'm not sure. I'm not going to pretend, but I can certainly guess that they saw either a circle or an orb or something they couldn't account for, and so they wanted to really you know there's all kinds of protocols that they have to follow.
 
 [00:33:35] Art Bell:  
 All right. Now you claim there is a hidden science of crop circles. What do you mean?
@@ -419,7 +419,7 @@ Yeah.
 So anyway, I guess, and so this specific design came from, I believe you said three.
 
 [00:48:28] Charles Maxwell:  
-Yeah, three crop circles. So there were two in England, and there was one actually by Serpent Mound in Ohio. That that when we articulated them, they didn't require any additional tinkering. It was you're just staring at a blueprint, and so, one of them, for instance, would describe boundary conditions for the field. Another one, like I said, would have kind of the klystron, and the majority of the machine would be described there. But there's part. I'm not going to lie here. There was stuff that we really looked at, and we said, "Well, what on earth is that?" And it was up to Nikki, really Nikola, to try and figure that out. Now, traditionally, let's say NASA is building a new vehicle. One guy or a few guys have an idea. Then you then you hand it off to 400 other engineers and scientists, and then they will outsource. But instead, we put this all in Nikola's lap. So it was between Nikola and I and my producer, Dax Phelan, to try and figure out how do we do what we well? At least we have never done before, and we don't think anyone else has. And right as it was all falling to pieces, I discovered that this man, Nassim Haramein, was doing essentially the exact same thing.
+Yeah, three crop circles. So there were two in England, and there was one actually by Serpent Mound in Ohio. That that when we articulated them, they didn't require any additional tinkering. It was you're just staring at a blueprint, and so, one of them, for instance, would describe boundary conditions for the field. Another one, like I said, would have kind of the klystron, and the majority of the machine would be described there. But there's part. I'm not going to lie here. There was stuff that we really looked at, and we said, "Well, what on earth is that?" And it was up to Nikki, really Nikola, to try and figure that out. Now, traditionally, let's say NASA is building a new vehicle. One guy or a few guys have an idea. Then you hand it off to 400 other engineers and scientists, and then they will outsource. But instead, we put this all in Nikola's lap. So it was between Nikola and I and my producer, Dax Phelan, to try and figure out how do we do what we well? At least we have never done before, and we don't think anyone else has. And right as it was all falling to pieces, I discovered that this man, Nassim Haramein, was doing essentially the exact same thing.
 
 [00:49:43] Art Bell:  
 Okay, so you went to Nassim with the plans you had, and when he saw them, he said, " What?
@@ -923,7 +923,7 @@ That's right.
 Yes.
 
 [01:24:55] Charles Maxwell:  
-Yeah. Yeah. That was really interesting. Unfortunately, because it was in this, that's a Chilbolton formation as well, or that part of the of the world. So I'm afraid to say I don't I don't have a lot of data on that one. It did come down, I think, about ten years ago. And so rather than put my foot in it, I'm just going to. I don't have enough kind of empirical data about what the layer that crop circle was. But off the top of my head, based on the ASCII disc, I have I have serious questions as to the legitimacy of that circle. I'm afraid.
+Yeah. Yeah. That was really interesting. Unfortunately, because it was in this, that's a Chilbolton formation as well, or that part of the of the world. So I'm afraid to say I don't have a lot of data on that one. It did come down, I think, about ten years ago. And so rather than put my foot in it, I'm just going to. I don't have enough kind of empirical data about what the layer that crop circle was. But off the top of my head, based on the ASCII disc, I have I have serious questions as to the legitimacy of that circle. I'm afraid.
 
 [01:25:32] Art Bell:  
 All right, all right. You're on the air with Charles Maxwell. Hello.
@@ -1063,7 +1063,7 @@ Not that. That's a lot of money.
 I know it is a lot of money, but it's not that hard. If you start building something like he was talking about, trust me, you can in a blink of an eye you can go through one hundred and fifty grand.
 
 [01:33:01] Caller 8:  
-I mean, just I'll just speak on on behalf of the majority, and the whole thing is that it just seems like it's a it's a circle, and the only crop circle that's been created is the one that he's created, and he's probably running around in it because I mean, it just come on, Art. I mean, there's you know real stuff out there, but this guy's blowing smoke. I just I can't. Maybe
+I mean, just I'll just speak on on behalf of the majority, and the whole thing is that it just seems like it's a circle, and the only crop circle that's been created is the one that he's created, and he's probably running around in it because I mean, it just come on, Art. I mean, there's you know real stuff out there, but this guy's blowing smoke. I just I can't. Maybe
 
 [01:33:26] Art Bell:  
 I mean he blew a hundred and fifty grand of his own smoke.
@@ -1297,7 +1297,7 @@ G'day, Art. Can you hear me well?
 Good day. I do indeed.
 
 [01:44:16] Caller 13 (Peter):  
-Oh, great! I've got a story about, possibly alternate timelines that happened to me about seven years ago. I was in the car with my children and I was going to the heated pool, and I asked my children to put their valuables in the glove compartment, and which they did. And then we went to the pool. We were travelling home, and we got home, and I decided I would go inside, and I didn't. I forgot to remind my children to get their stuff out of the glove compartment. A day went by. I still hadn't reminded my son to get his watch from the glove compartment, and then the next day go by, I'd forget again. For about three days, I forgot. And then on the third day, third or fourth day, we were going to go to the pool again. And we got into the car, and I said to my son, "Oh, Kyle, I forgot to tell you to get your watch from the glove compartment." And there was dead silence from the back of the car, and I couldn't work out what was going on, why why there was such silence, because he normally would respond straight away. And I turned around, and he was white in the face, and he said to me, "That's funny, Dad, because I've been wearing my watch all day, and it's and I've been showing my friend at school." And at that point, I reached over to the glove box and I took the watch out of the out of the glove compartment and I gave it to him. And we can't really work out what happened.
+Oh, great! I've got a story about, possibly alternate timelines that happened to me about seven years ago. I was in the car with my children and I was going to the heated pool, and I asked my children to put their valuables in the glove compartment, and which they did. And then we went to the pool. We were travelling home, and we got home, and I decided I would go inside, and I didn't. I forgot to remind my children to get their stuff out of the glove compartment. A day went by. I still hadn't reminded my son to get his watch from the glove compartment, and then the next day go by, I'd forget again. For about three days, I forgot. And then on the third day, third or fourth day, we were going to go to the pool again. And we got into the car, and I said to my son, "Oh, Kyle, I forgot to tell you to get your watch from the glove compartment." And there was dead silence from the back of the car, and I couldn't work out what was going on, why why there was such silence, because he normally would respond straight away. And I turned around, and he was white in the face, and he said to me, "That's funny, Dad, because I've been wearing my watch all day, and it's and I've been showing my friend at school." And at that point, I reached over to the glove box and I took the watch out of the glove compartment and I gave it to him. And we can't really work out what happened.
 
 [01:45:54] Art Bell:  
 Are you telling me that was an identical watch?
@@ -1459,7 +1459,7 @@ Even the Bible.
 Exactly, that's relying on others. Any religious text. I mean, you know, and the thing is that if you're going to rely on another human for information, I think, especially when you yourself have never examined any of these things, it's a little hypocritical to me to call someone out on their faith, whatever it may be.
 
 [01:52:43] Art Bell:  
-Well, I think thank you. I think an atheist is interesting because it's just you don't believe anything, you don't believe any of it. It's just all fairy tales. So it would have if we had ever come up with an you know a good debater, it would have been it would have been very interesting. But you know, I tried I tried really hard.
+Well, I think thank you. I think an atheist is interesting because it's just you don't believe anything, you don't believe any of it. It's just all fairy tales. So it would have if we had ever come up with an you know a good debater, it would have been very interesting. But you know, I tried I tried really hard.
 
 [01:53:07] Art Bell:  
 You're on the air on the phone. Hi.
@@ -1753,7 +1753,7 @@ Would have been interesting. Would have been interesting to compare the two MRIs
 [02:11:15] Caller 20:  
 Well, yes, and I don't know what the hospital did. I mean, we just kind of let it go with that. But I I've been thinking about it. It's this happened in two thousand, and I have just been wondering about it ever since, and always wanting to approach you with it.
 
-My experience that was in Nebraska, and my experience happened in Sedona, Arizona. And he he was waiting out front. He wasn't with me when that happened. I we had got into there, and I had never set my foot on the ground in that state. But we were hungry. It was late at night. We stopped in at a hamburger joint that was very crowded. There was there was a whole row of registers and lines of people, and the room was very crowded. I walk into that room, and a lot of people turn around and look at me and say, "Well, you're back already. You were just here." Yes. And and that could have been like somebody who looked like me or was dressed like me or whatever. So I mean, I didn't give as much credence to that as I did. You can't be giving people one MRI after another one, and that that's what really stuck with me.
+My experience that was in Nebraska, and my experience happened in Sedona, Arizona. And he he was waiting out front. He wasn't with me when that happened. I we had got into there, and I had never set my foot on the ground in that state. But we were hungry. It was late at night. We stopped in at a hamburger joint that was very crowded. There was a whole row of registers and lines of people, and the room was very crowded. I walk into that room, and a lot of people turn around and look at me and say, "Well, you're back already. You were just here." Yes. And and that could have been like somebody who looked like me or was dressed like me or whatever. So I mean, I didn't give as much credence to that as I did. You can't be giving people one MRI after another one, and that that's what really stuck with me.
 
 And I know you've touched on a lot of different subjects, but I've often wondered if there aren't really multiple universes, and oftentimes people can slip from one to another without without actually realizing it.
 

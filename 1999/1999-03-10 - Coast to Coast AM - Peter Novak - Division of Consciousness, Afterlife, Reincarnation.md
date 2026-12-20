@@ -2384,109 +2384,109 @@ That's what I mean. Keep on talking, you know.
 [02:46:59] Art Bell:  
 All right, I understand what you're saying, but I've done that. Come on, don't think I haven't. Haven't you all done that? Haven't you ever said things like you know the reborn do? You know the reborn people out there is a lot of them. Jesus, if you're there, God, come into my life, give me a sign, that kind of thing, right? We all ask ourselves those personal things. So don't think I haven't done that. So far, nothing apparent. No particular answer, or maybe at least one that I would understand. I sure I've done that. Of course, I think everybody has done that. Some people seem to get answers and confirmations, and others just keep asking. West of the Rockies, you're on the air. Hi.
 
-[02:47:54] Caller 26 (Jim):  
+[02:47:54] Caller 26 (Tim):  
 Hey, what's going on?
 
 [02:47:55] Art Bell:  
 You right now, so turn your radio off.
 
-[02:47:57] Caller 26 (Jim):  
+[02:47:57] Caller 26 (Tim):  
 I got it.
 
 [02:47:58] Art Bell:  
 That's good.
 
-[02:47:59] Caller 26 (Jim):  
+[02:47:59] Caller 26 (Tim):  
 I was listening to your program.
 
 [02:48:01] Art Bell:  
 Wait a minute. Where are you?
 
-[02:48:01] Caller 26 (Jim):  
+[02:48:01] Caller 26 (Tim):  
 I am in Phoenix.
 
 [02:48:02] Art Bell:  
 And your first name is?
 
-[02:48:04] Caller 26 (Jim):  
-Jim.
+[02:48:04] Caller 26 (Tim):  
+Tim.
 
 [02:48:04] Art Bell:  
-Jim. Okay.
+Tim. Okay.
 
-[02:48:06] Caller 26 (Jim):  
+[02:48:06] Caller 26 (Tim):  
 And I was listening to your program last night.
 
 [02:48:08] Art Bell:  
 Yes.
 
-[02:48:08] Caller 26 (Jim):  
+[02:48:08] Caller 26 (Tim):  
 And I was extremely distraught by the information.
 
 [02:48:12] Art Bell:  
 Yeah, me too.
 
-[02:48:13] Caller 26 (Jim):  
+[02:48:13] Caller 26 (Tim):  
 Portrayed there, and my girlfriend's like sort of forbidden me from listening to you, but here I am again.
 
 [02:48:21] Art Bell:  
 Man, you're really breaking that one. You're not just listening. I mean, you're calling, participating in the madness.
 
-[02:48:28] Caller 26 (Jim):  
+[02:48:28] Caller 26 (Tim):  
 Well, you know, it's the first time for me and everything.
 
 [02:48:30] Art Bell:  
 But how did she say that? I mean, how did she forbid you? Didn't you bring up the Bill of Rights and didn't you say, "Woman, I'm king of my house. Damn it! If I want to listen to this, I'll listen to it. Get away from me, woman. Bring me a beer."
 
-[02:48:43] Caller 26 (Jim):  
+[02:48:43] Caller 26 (Tim):  
 It's not that.
 
 [02:48:44] Art Bell:  
 What then?
 
-[02:48:45] Caller 26 (Jim):  
+[02:48:45] Caller 26 (Tim):  
 She just said that she didn't like me listen to it because, like, I'm a bit of a skeptic myself and don't want to believe everything that you portray in your program.
 
 [02:48:54] Art Bell:  
 Well, I don't believe it either. I don't believe everything,
 
-[02:48:57] Caller 26 (Jim):  
+[02:48:57] Caller 26 (Tim):  
 But I think that the press as a whole isn't addressing the issue of like a solar flare the extent that it should be.
 
 [02:49:07] Art Bell:  
 Yeah. Shall I go over my McCartney quote again?
 
-[02:49:10] Caller 26 (Jim):  
+[02:49:10] Caller 26 (Tim):  
 Yeah, Yeah, go for it.
 
 [02:49:11] Art Bell:  
 Tomorrow may rain, so I'll follow the sun. I mean that it took several scientists at the Jet Propulsion Lab there to come up with that in an answer. Tomorrow may rain, so I'll follow the sun. McCartney quote.
 
-[02:49:28] Caller 26 (Jim):  
+[02:49:28] Caller 26 (Tim):  
 Well, that's what we pay the scientists all that government money for.
 
 [02:49:32] Art Bell:  
 You've got to at least, I guess, say they've got a sense of humor, or not? I don't know. No kidding.
 
-[02:49:46] Caller 26 (Jim):  
+[02:49:46] Caller 26 (Tim):  
 Well, hey, I really enjoy the program.
 
 [02:49:49] Art Bell:  
 All right,
 
-[02:49:50] Caller 26 (Jim):  
+[02:49:50] Caller 26 (Tim):  
 And I did meditate.
 
 [02:49:52] Art Bell:  
 Look, remember, next time, show a little pride. I mean, say, look, I'm king of this household. Away from me, all right?
 
-[02:50:02] Caller 26 (Jim):  
+[02:50:02] Caller 26 (Tim):  
 All right.
 
 [02:50:03] Art Bell:  
 And call me from the hospital.
 
-[02:50:06] Caller 26 (Jim):  
+[02:50:06] Caller 26 (Tim):  
 Will do.
 
 [02:50:07] Art Bell:  

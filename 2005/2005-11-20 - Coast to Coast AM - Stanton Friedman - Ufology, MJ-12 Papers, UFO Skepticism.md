@@ -1504,7 +1504,7 @@ And so I'm looking for those people to get in touch with me. Witness names won't
 Back to abduction. Abductions.
 
 [02:16:13] Stanton Friedman:  
-Yeah, there is a new book. The author, Susan, Doctor Susan Clancy, was on that Peter Jennings special. We could spend the whole program talking about that, but I won't. But there's a write-up on my website at `www.stantonfriedman.com`. She was also in the Larry King special, and she's you know pushing always toward sleep paralysis, totally ignoring as they did on the air the multiple witness cases. You know, like we got a new contagious disease, sleep paralysis, which is pretty silly.
+Yeah, there is a new book. The author, Doctor Susan Clancy, was on that Peter Jennings special. We could spend the whole program talking about that, but I won't. But there's a write-up on my website at `www.stantonfriedman.com`. She was also in the Larry King special, and she's you know pushing always toward sleep paralysis, totally ignoring as they did on the air the multiple witness cases. You know, like we got a new contagious disease, sleep paralysis, which is pretty silly.
 
 [02:16:45] Art Bell:  
 Well, all right, but let's back up a little bit and let me get over on her side, play devil's advocate, whatever you want to say. I mean, look, I take a lot of calls here on the air about people who claim to have been abducted, with varying stories to go with them. Some of them, yes, sound very, very convincing. Others, I just know there's an underlying problem. So...

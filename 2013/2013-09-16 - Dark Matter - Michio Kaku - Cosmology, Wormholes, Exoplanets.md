@@ -164,7 +164,7 @@ Quick question: Do you think that in a hundred years, English will still be part
 Probably be the dominant language everywhere I go around the world. People speak English to each other. I could go to Vietnam and see Chinese, Vietnamese, and Laotian physicists, and they all speak English to each other because there's no common language in Asia other than English. And the same thing in Europe. You can go to a conference in Europe among scientists, and they all speak English. Business, finance, arts, everyone speaks English.
 
 [00:40:25] Art Bell:  
-Okay, that's comforting. We'll be here, or at least our language. Well,
+Okay, that's comforting. We'll be here, or at least our language will.
 
 [00:40:30] Michio Kaku:  
 That's right, and the question is whether or not we're going to be here. That's the big question mark.

@@ -1735,7 +1735,7 @@ Red eyes.
 I don't like red eyes.
 
 [02:40:43] Caller 16 (Melody):  
-I don't like red eyes either. But I, I really, really, really wanted to investigate.
+I don't like red eyes either. But I really, really, really wanted to investigate.
 
 [02:40:48] Art Bell:  
 Oh, so.

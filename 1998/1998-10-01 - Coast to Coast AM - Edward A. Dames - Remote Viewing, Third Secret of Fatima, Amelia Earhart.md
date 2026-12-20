@@ -875,7 +875,13 @@ Well-
 We're talking about war. We're talking about tremendous earthquakes and volcanism, and we're talking about the events being accompanied by a lot of meteors falling from the sky.
 
 [01:05:12] Art Bell:  
-Well, we all know the Leonid showers coming up. Is that particular timing that causes you to say next month?
+Well, we all know the Leonid shower's coming up next month.
+
+[01:05:16] Edward A. Dames:  
+That is why I think that this is imminent, that the sixth seal events are imminent.
+
+[01:05:24] Art Bell:  
+It is that particular timing that causes you to say next month?
 
 [01:05:30] Edward A. Dames:  
 Yes.

@@ -2546,7 +2546,7 @@ Hi, Richard.
 Yes, sir.
 
 [03:14:11] Caller 11:  
-First of all, I just wanted to of a coincidental date, July 26th. Today is the first day of our Mystic Brothers, the Mayans, their New Year.
+First of all, I just wanted to mention to you it's kind of a coincidental day, July 26th. Today is the first day of our Mystic Brothers, the Mayans, their New Year.
 
 [03:14:22] Richard C. Hoagland:  
 Oh, really?

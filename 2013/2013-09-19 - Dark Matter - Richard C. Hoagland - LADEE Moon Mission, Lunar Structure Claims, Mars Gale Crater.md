@@ -2897,11 +2897,8 @@ Okay, so why didn't they give it artificial gravity as well?
 [02:53:59] Richard C. Hoagland:  
 Because maybe on a scale like that you can't. Maybe you can do it in pockets, in local regions, and that's where the domes are. In other words, there's so much about this that we don't know because we don't have the physics. Because the physics we're currently using, and I got a whole bunch of graphs on our site tonight about the physics that we're not going to obviously get to. So I guess we'll have to do that the next time. But I've been able to prove using actual field measurements with our torsion field technology that the kinds of physics that would be used to terraform and modify the solar system is actually measurable with current techniques, and I've been using them for 10 years since the Venus transit back in 2004. That's what those other three diagrams are on the bottom of our image page here, so yeah, they could have maybe terraformed the moon, but we don't know whether there are limitations to where it's easier and more efficient and has a much longer life to do it in a way that it will last thousands or maybe even millions of years. In which case, you build yourself artificial environments. I mean, what? What's the biggest thing about the moon that makes it a cool, cool place to hang out?
 
-[02:55:17] Art Bell:  
-Who are you asking?
-
 [02:55:19] Richard C. Hoagland:  
-A view of the Earth, and if you want a view of the Earth, you need lots and lots and lots of windows, I.e., a glass dome. Can you imagine living in Sinus Medii and looking up every night and seeing the clouds swirling and the planet twirling around and it's four times the size of a full moon and it goes through phases and you get eclipses and rainbows and stunning visual drama.
+A view of the Earth. And if you want a view of the Earth, you need lots and lots and lots of windows, I.e., a glass dome. Can you imagine living in Sinus Medii and looking up every night and seeing the clouds swirling and the planet twirling around and it's four times the size of a full moon and it goes through phases and you get eclipses and rainbows and stunning visual drama.
 
 [02:55:44] Art Bell:  
 Gotcha. Yeah, it'd be gorgeous, absolutely gorgeous. Okay, Richard, we're going to pause here and this one's for you, all the way. And number nine, definitely for number nine. In the nighttime, you're listening to Dark Matter. I'm Art Bell, and this is Extra Terrestrial Radio.

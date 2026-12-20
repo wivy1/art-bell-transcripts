@@ -1589,9 +1589,15 @@ Oh, how interesting!
 And, um-
 
 [01:39:23] Art Bell:  
-Theory being, I bet that a lot of electromagnetic activity in the compass spins off north. Yeah, it does. And it does.
+Theory being, I bet that a lot of electromagnetic activity in the compass spins off north.
 
-[01:39:31] Caller 8:  
+[01:39:30] Barbara McBeath:  
+Yeah, it does.
+
+[01:39:31] Art Bell:  
+And it does?
+
+[01:39:31] Barbara McBeath:  
 Mm-hmm.
 
 [01:39:36] Art Bell:  

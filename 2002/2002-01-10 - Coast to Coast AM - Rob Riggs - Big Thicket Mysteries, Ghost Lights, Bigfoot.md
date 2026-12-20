@@ -1304,7 +1304,7 @@ Yeah, I think you're right. I think that is a possibility. And you know, people 
 And how do you answer that?
 
 [01:22:04] Rob Riggs:  
-Well, aren't I think that the world is out of balance. And if you'll go back and study the traditional cultures that understood these energies and these connections with other worlds and so on, you'll find that they had this concept of balance, of the need of maintaining balance, and of the human beings as conscious entities participating in making that balance happen. And if you'll talk to the Hopi Indians,
+Well, Art, I think that the world is out of balance. And if you'll go back and study the traditional cultures that understood these energies and these connections with other worlds and so on, you'll find that they had this concept of balance, of the need of maintaining balance, and of the human beings as conscious entities participating in making that balance happen. And if you'll talk to the Hopi Indians,
 
 [01:22:47] Art Bell:  
 I have.

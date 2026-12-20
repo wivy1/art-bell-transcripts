@@ -537,7 +537,7 @@ Excuse me.
 Ed Dames remote viewed the antichrist.
 
 [01:00:42] Caller 4:  
-Well, aren't actually-
+Well, Art, actually-
 
 [01:00:43] Art Bell:  
 Before you go on, okay. What he said was the antichrist is TV.

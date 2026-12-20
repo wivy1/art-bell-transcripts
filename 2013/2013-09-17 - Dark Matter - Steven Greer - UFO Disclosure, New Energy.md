@@ -829,7 +829,7 @@ How are you?
 Turn your radio off, please.
 
 [02:38:48] Caller 1 (Tyrone):  
-You got it. I wanted to make a comment that
+You got it. I wanted to make a comment.
 
 [02:38:51] Art Bell:  
 That goes for everybody. Turn your radios off if you're calling.

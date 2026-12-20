@@ -2103,7 +2103,7 @@ The MetroLink train, in fact, would have been diverted onto a different track ha
 [02:56:51] Richard Santiago:  
 What they now want to know is why.
 
-[02:56:53] Marion Blakey:  
+[02:56:53] Marion Blakey (recording):  
 If the signal was functioning properly, the Burlington Northern train would have had a red signal at that point.
 
 [02:57:00] Richard Santiago:  
