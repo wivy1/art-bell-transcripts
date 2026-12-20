@@ -318,7 +318,7 @@ Oh, come on, you should have one more nice thing to say.
 Okay, I do have one more.
 
 [00:41:56] Art Bell:  
-I'm kidding, sir. Thank you very much for the call. Have great night. Anyway, good. I'm glad to hear you guys are jumping on it. It is interesting. Love him, hate him, with unmitigated hate, whatever. It's interesting. It is the most interesting political season I think I'll ever see in my life. It's even better than House of Cards, and I love House of Cards. Binge watch it whenever I can. But anybody out there, Mister and Missus Trump, for by acclamation, right? Some of you will know what that means. Hello there, Myrtle Beach, I think.
+I'm kidding, sir. Thank you very much for the call. Have a great night. Anyway, good. I'm glad to hear you guys are jumping on it. It is interesting. Love him, hate him, with unmitigated hate, whatever. It's interesting. It is the most interesting political season I think I'll ever see in my life. It's even better than House of Cards, and I love House of Cards. Binge watch it whenever I can. But anybody out there, Mister and Missus Trump, for by acclamation, right? Some of you will know what that means. Hello there, Myrtle Beach, I think.
 
 [00:42:45] Caller 5 (Jason):  
 Yes. Hey, Art. This is Jason. Yeah. About the ref- in reference to the drones that you were talking about.
@@ -1219,10 +1219,10 @@ Yes, I explained to Heather one night that I had listened to you for years and y
 Okay. Well, well.
 
 [01:29:24] Caller 17:  
-And she said I should have. So I'm finally calling in. Yes, to say nice to hear you on the radio again.
+And she said I should have. So I'm finally calling in. Yes, just to say, nice to hear you on the radio again.
 
 [01:29:33] Art Bell:  
-You waited years for that.
+You waited years for that?
 
 [01:29:36] Caller 17:  
 Yes, I waited years for that.
@@ -1868,10 +1868,10 @@ Thank you. I'm fine.
 How's the family Bell?
 
 [02:06:08] Art Bell:  
-The family Bell's, the ABs, are thriving. Thank you.
+The family Bells, the ABs, are thriving.
 
 [02:06:11] Caller 27:  
-I only have two points, and this is all political. One, the best thing that could happen is Cruz. Cruz takes a powder. I mean, the only introduction he's given us at this particular point is hair oil, supply side Jesus, and head lice.
+Thank you. I only have two points, and this is all political. One, the best thing that could happen is Cruz. Cruz takes a powder. I mean, the only introduction he's given us at this particular point is hair oil, supply side Jesus, and head lice.
 
 [02:06:28] Art Bell:  
 Yeah, but if Cruz takes a powder, I mean, he's the only one who's delegate close at all to Trump, right?

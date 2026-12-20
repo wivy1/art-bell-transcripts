@@ -617,7 +617,7 @@ Eventually, it will probably go up.
 I'm not going to take. We can't take credit for it.
 
 [00:42:22] Art Bell:  
-I know. I get it. I get it. But you must worry that it will go up because then you would have to take blame.
+No, I get it. I get it. But you must worry that it will go up because then you would have to take blame.
 
 [00:42:29] Sally Vander Veer:  
 Exactly. So I don't know if it is related to marijuana at all. If it's related to you know the tides, I don't know what it's related to. You know, speculating if people are substituting marijuana for alcohol, right? Then perhaps some of these issues could be going in the right direction.

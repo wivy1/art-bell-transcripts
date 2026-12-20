@@ -295,7 +295,7 @@ It's great to have you back. I read something which I understand, sort of the wa
 I've had contact. There's kind of a tenuous. tenuous link that's kind of opened up. It's not really. I'm not really dealing directly with them, but I I do have a. I am receiving information from them, although it's not as I say. It's a tenuous link, so I'm not actually in direct communication. But I am. I have received some information, and I'm not pushing it because I don't know how quickly it'll close down. That's.
 
 [00:25:16] Art Bell:  
-Do you do you regard this information as a? We have it here to be probably accurate.
+Do you regard this information, as we have it here, to be probably accurate?
 
 [00:25:21] Phillip H. Krapf:  
 Oh, I think it's authorized. Yeah.
