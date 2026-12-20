@@ -1625,10 +1625,10 @@ Well, that's always kind of an up time then.
 Yeah, it is. Yeah, I'm very happy about the current situation in my world. I didn't think it would happen to me in my 60th year,
 
 [02:04:03] Art Bell:  
-She understand the life you've led?
+Does she understand the life you've led?
 
 [02:04:08] Eric Burdon:  
-She's trying to deal with it. Yeah, she. Yeah, yeah, I'm training. What can I do? But it's tough.
+She's trying to deal with it. Yeah, she. Yeah, yeah, I'm training. What can I tell you? But it's tough.
 
 [02:04:21] Art Bell:  
 It's tough. Yeah, I know. I, you know, I would love. Listen, I come to the part of the show where, I always ask my guests, or I try to. And I know you got a cold, and I know you're not used to staying up real late necessarily. But I'd love to let the audience ask you some questions, and I'm sure they would love to ask you some questions. It's just a matter whether you're up for it and whether you're feeling all right.
@@ -1976,7 +1976,7 @@ So, yeah, the Animals' money, I believe, was used to seed Jimi Hendrix's career.
 Oh my God! It's incredible.
 
 [02:26:10] Eric Burdon:  
-It's murder. It's all it's highway robbery and murder, all over the place. As bodies left, right, and center. Research it. Incredible.
+It's murder. It's all it's highway robbery and murder, all over the place. There's bodies left, right, and center. If you research it, it's incredible.
 
 [02:26:23] Art Bell:  
 And how does that happen? I mean, how does it happen?

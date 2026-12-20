@@ -1913,10 +1913,10 @@ This is Art Bell.
 Oh, hello, Mr. Bell.
 
 [02:54:12] Art Bell:  
-Turn your radio off, please. I
+Turn your radio off, please.
 
 [02:54:13] Caller 35:  
-will turn my radio off.
+I will turn my radio off.
 
 [02:54:14] Art Bell:  
 Yes, we'll stand by for that.
@@ -2237,7 +2237,7 @@ Yeah. Well, it's not me. My hair starting to turn gray.
 Well, it just came to mind that this week has been something on your show. It's really something.
 
 [03:10:14] Art Bell:  
-Yeah, I know. It's actually worn me down. I I appreciate your call, sir. Thank you. Richard Hoagland may be here tomorrow night. He may be here tomorrow night. Depends. He's got news that he's trying to confirm about Egypt. So his presence depends on that confirmation.All right, here comes " P.S. I Love You," and it's a little sugary, I admit. But you know, if you want to give something different for Christmas that really does have an emotional impact, and you know anything at all about the female mind, then you should know this is going to go down very well. " P.S. I Love You" will create a song for her, using her her name and information that only you know about her, sung by professional vocalists with a very lush orchestration in the background. It is a very emotional, very powerful gift, and this is what it sounds like. An exact
+Yeah, I know. It's actually worn me down. I I appreciate your call, sir. Thank you. Richard Hoagland may be here tomorrow night. He may be here tomorrow night. Depends. He's got news that he's trying to confirm about Egypt. So his presence depends on that confirmation. All right, here comes " P.S. I Love You," and it's a little sugary, I admit. But you know, if you want to give something different for Christmas that really does have an emotional impact, and you know anything at all about the female mind, then you should know this is going to go down very well. " P.S. I Love You" will create a song for her, using her her name and information that only you know about her, sung by professional vocalists with a very lush orchestration in the background. It is a very emotional, very powerful gift, and this is what it sounds like. An exact
 
 [03:11:49] Art Bell:  
 example of what you can get. Not precise, in other words, it will differ, but it's just twenty nine dollars and ninety five cents. And you get the cassette and you get the lyric sheet with it. P.S. I love you is the name of the company. The number to call is one eight hundred seven two five S O N G. That's one eight hundred seven two five song S O N G. One eight hundred seven two five S O N G. West of the Rockies, you're on the air. Good morning.
@@ -2588,7 +2588,7 @@ Well, and it's not even an infection because a couple of people that I know had 
 Well, usually when you get a cold or the flu, it starts in the throat and the eyes and the nose and goes to your chest, right?
 
 [03:29:26] Caller 49:  
-Right. Well, this is just the reverse. It starts in the chest. It does not go to the nose or the eyes. And this happened well during the last two weeks of November up here. I mean, I know a number of people who had it. I've never seen anything quite like it. I knew a couple of people who got it. I left town. I was gone for a week. I came back. Both of them had been in the hospital, and one day they just woke up and they couldn't breathe, and they went to the hospital. And neither one of them ever got a cold with it. And it's not just two people. There's several other people I know who had it in Seattle. And this was immediately after that the goo was found in Grace Harbor again.So that's one point I wanted to make.
+Right. Well, this is just the reverse. It starts in the chest. It does not go to the nose or the eyes. And this happened well during the last two weeks of November up here. I mean, I know a number of people who had it. I've never seen anything quite like it. I knew a couple of people who got it. I left town. I was gone for a week. I came back. Both of them had been in the hospital, and one day they just woke up and they couldn't breathe, and they went to the hospital. And neither one of them ever got a cold with it. And it's not just two people. There's several other people I know who had it in Seattle. And this was immediately after that the goo was found in Grace Harbor again. So that's one point I wanted to make.
 
 [03:30:13] Art Bell:  
 Well, I'm glad you did. That's horrible. Horrible. Yeah, sure. If you're going to normally, if you're going to get a chest cold, it makes its way there. After you've had a stuffy nose and you've had your sneezing and probably a sore throat and a headache, then it finally makes its way to your chest, where it generally resides until you think you're going to die. First time caller line, you're on the air. Hi. Hello. Now there's something wrong with your phone, sir. Boy, that's like a no exit. All right. Hello. Yeah, whatever it was, you were on. Throw it away.

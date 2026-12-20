@@ -475,7 +475,7 @@ All right, hold it hold it right there. We're at a break point, and we'll be rig
 To reach Midnight in the Desert via Skype worldwide. If on a computer, please be sure to use a headphone mic and call MITD51. That's MITD51.
 
 [01:03:45] Art Bell:  
-This just seemed the exact right time for this song. I fell in love with this song, and somehow discussions of the Bible, having and all of it with Graham Hancock, and it seemed just the right time for that song. Graham, welcome back.
+This just seemed the exact right time for this song. I fell in love with this song, and somehow discussions of the Bible, the Lost Ark of the Covenant and all of it with Graham Hancock, and it seemed just the right time for that song. Graham, welcome back.
 
 [01:04:03] Graham Hancock:  
 Thank you.
@@ -1116,7 +1116,7 @@ Now, I was not aware that you could do that legally.
 Well, you have to, at least in token, join one of these churches. When I say churches, they're rather typical syncretic Brazilian spiritual traditions that mix together the aspects of many different religions. But both the União do Vegetal, the UDV, and the Santo Daime have chapters in the United States. They have got Supreme Court exemption for their members to drink ayahuasca because, again, this is one of the great things about the United States. You know, is that there is this recognition that we do have certain rights, and those rights include the right to sacred space.
 
 [02:18:02] Art Bell:  
-Okay, hold it right there. We're gonna bypass. So in other words, praise the Lord. Pass the ayahuasca. All right, hold it right there. Graham Hancock is my guest. Good morning. Whatever it is, wherever you are, this is Midnight in the Desert.
+Okay, hold it right there. We're going to break. So in other words, praise the Lord. Pass the ayahuasca. All right, hold it right there. Graham Hancock is my guest. Good morning. Whatever it is, wherever you are, this is Midnight in the Desert.
 
 [02:21:49] Ross Mitchell (recording):  
 To initiate a dialogue sequence with Art Bell, please coordinate your phalanges and call 1-952-225-5278. That's 1-952-CALL-ART.

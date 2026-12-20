@@ -36,7 +36,7 @@ Good morning. Hi. What you're saying about the gay marriage is well. What happen
 Don't you suppose we're going to get a rock pretty soon anyway?
 
 [00:25:01] Caller 1:  
-Well, we have a president that's from the house of David, and don't you think that he needs to follow what?
+Well, we have a president that's from the house of David, and don't you think that he needs to follow what God wants?
 
 [00:25:06] Art Bell:  
 Of course, I cannot possibly take issue, nor would I try to take issue with your religious beliefs. I mean, I know that you're going to say normal, natural, of God, and I have no argument for that. I'm just, you know, I'm saying, who's threatened by it? Well, I guess from your point of view, you know, if it's if it's God's will that's offended, then the rock's coming for sure.
@@ -45,7 +45,10 @@ Of course, I cannot possibly take issue, nor would I try to take issue with your
 Yeah, and then you were talking about the little fellows, the little people from another place. My husband was trucking, and he went to a military base near Area 51, and he was delivering ice cream. And they said these little fellows love strawberry ice cream.
 
 [00:25:46] Art Bell:  
-Aliens. huh.
+Aliens?
+
+[00:25:47] Caller 1:  
+Uh-huh.
 
 [00:25:49] Art Bell:  
 I'll bear that in mind if I should I run into one that they like strawberry ice cream. It's funny. Actually, this whole thing with Edgar is is. I had a chance, you know, with hours of talk radio, this open forum kind of thing that we have. We have not just soundbite opportunities, but you can take somebody like Edgar who's been to the moon, and you can really talk. And one of the strangest things that he said in the hours of interviewing and actually debating that he was in. And one of the most interesting things was that he had a funny, funny kind of psychological place that he was in when he was on the moon. And he remembers so little of his emotional thinking and whether he thought about what he was seeing and doing. It was kind of a strange moment for him on the moon. Well, of course, it'd be strange on the moon, but he didn't remember too much of the intense emotions that you would expect. Wasn't really odd. Wildcard line, you're on the air.
@@ -1451,7 +1454,7 @@ Well, why without a wormhole or some something else that you, as a physicist, co
 Ah, well, quantum mechanics tells us that there can be so-called quantum entanglement.
 
 [01:57:52] Art Bell:  
-Yes. Oh, there it is. There it is.
+Yes, that's it. Oh, there it is. There it is.
 
 [01:57:55] Brian Greene:  
 Okay, good.

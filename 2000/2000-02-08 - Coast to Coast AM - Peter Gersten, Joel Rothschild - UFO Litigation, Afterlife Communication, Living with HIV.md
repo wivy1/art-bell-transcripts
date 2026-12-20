@@ -1080,10 +1080,10 @@ Hope and improved medicines, no doubt. But I mean, you at this
 Point, yes,
 
 [01:35:42] Art Bell:  
-You really should not have made it this far. I
+You really should not have made it this far.
 
 [01:35:45] Joel Rothschild:  
-Shouldn't be here. All right, I've gone through I've gone through four bouts of pneumocystis pneumonia before there was treatment for it, and and know that was at that time you know a fatal infection, so I shouldn't be here.
+I shouldn't be here. All right, I've gone through I've gone through four bouts of pneumocystis pneumonia before there was treatment for it, and and know that was at that time you know a fatal infection, so I shouldn't be here.
 
 [01:35:57] Art Bell:  
 How close did you get to taking your own life? How close did you actually get?
@@ -1607,10 +1607,10 @@ Yeah,
 I mean, it just I was always at the right place at the right time, and I wasn't asking for it. You know, what reminded me of it is that other caller that said that he won the lottery afterwards. I don't know. You know, it was the easiest time of my life those years afterwards, especially economically.
 
 [02:13:35] Art Bell:  
-That's really interesting. I that's really interesting and and yet so many people not only ask for it but beg for it and pray for it and never get it and and yet there it was for you. It
+That's really interesting. I that's really interesting and and yet so many people not only ask for it but beg for it and pray for it and never get it and and yet there it was for you.
 
 [02:13:48] Joel Rothschild:  
-Was handed to me.
+It was handed to me.
 
 [02:13:49] Art Bell:  
 Yeah. Yeah, I know. I hear you.
@@ -1757,10 +1757,10 @@ I mean, that sounds like it to me. I mean, I think the one thing that's happened
 Yeah. Exactly.
 
 [02:19:21] Joel Rothschild:  
-It's been a catalyst for a lot of people writing me letters and sharing stories that are fairly miraculous that I never would have believed until I lived through it firsthand. What
+It's been a catalyst for a lot of people writing me letters and sharing stories that are fairly miraculous that I never would have believed until I lived through it firsthand.
 
 [02:19:30] Art Bell:  
-Do you think you're going to get as a result of tonight's program? You think you're going to get a lot of hate mail?
+What do you think you're going to get as a result of tonight's program? You think you're going to get a lot of hate mail?
 
 [02:19:34] Joel Rothschild:  
 I I got a feeling I'll get fifty fifty. You know, I think there's a lot of great people out there, a lot of really good, kind people, and I think that there's a lot of people with a lot of hate out there too. Probably, probably go both ways.

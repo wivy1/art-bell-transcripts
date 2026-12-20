@@ -10,7 +10,7 @@ Well, I see that former Surgeon General Bearded One, Doctor Koop, and President 
 
 And here's a little note from Seattle, Washington, that I thought was appropriate under the circumstances. Art, I hear you on KVI, Hot Talk Seattle. Love it. Call, but can't get through. Thought they can have my cigarettes when they pry them from my cold, dead lips. Keep it up, says Mike Number Eleven. Mike Number Eleven in Seattle. At any rate, there it is. Koop and Carter, the C brothers, want us to have a two dollar per pack tax on cigarettes.
 
-Also, down in Phoenix, Doc Berry, longtime caller, talk radio pro, I guess you'd call him, Doc Berry, quite liberal, but we've always had a lot of fun sparring back and forth. And I know we can hear me down in Phoenix now on KFYI. Sent me a little box with two rolls of fax paper included, which I thought was very nice of Doc Berry to do. Thank you, Doc. And it says, " Hope the enclosed fax paper fits your machine." Yes, Doc, it does. P.S. If not, please donate to the NRA. Doc, it fits, so I won't do that. But thanks for the paper.
+Also, down in Phoenix, Doc Berry, longtime caller, talk radio pro, I guess you'd call him, Doc Berry, quite liberal, but we've always had a lot of fun sparring back and forth. And I know he can hear me down in Phoenix now on KFYI. Sent me a little box with two rolls of fax paper included, which I thought was very nice of Doc Berry to do. Thank you, Doc. And it says, " Hope the enclosed fax paper fits your machine." Yes, Doc, it does. P.S. If not, please donate to the NRA. Doc, it fits, so I won't do that. But thanks for the paper.
 
 Now, the news of the day. Denny's, Denny's. It was supposed to be in America's past, but here it is now. Thirty years ago, they wrote the Civil Rights Law, and in it, they provided great big penalties, financial ones, for companies that discriminate. At any rate, Denny's will pay millions-forty-six of them-that's a big, big suit to victims of racial discrimination. It will be distributed to black customers of Denny's. It is the largest settlement in history, so that's not a trivial matter. The biggest settlement in history, the government says it sends a message, and it does. Six black Secret Service agents in Maryland, on their way to provide security for the president, stopped in at Denny's, and had to sit there, and sit there, and sit there while others were served. They will each individually receive $35,000 from the settlement. One thousand others apparently have filed complaints that range from having to pay for food in advance, which is certainly an insult, or having to wait for a table, or having to pay some kind of cover charge to get in in the first place. Well, I'll tell you, Denny's will take many corrective steps. They're going to provide all kinds of sensitivity training and such for their employees. And you have to wonder whether racial prejudice ever really is going to end in America. Indeed, the world. It is obviously still there, and it's pretty ugly stuff.
 
@@ -178,7 +178,7 @@ Yes, and lowered gently to the ground.
 And your father witnessed that?
 
 [00:25:14] Caller 2:  
-He did not. He saw me get hit, and I'm not sure if he he noticed how far I flew or anything like that. And he didn't see, you know, any any physical being at all. But after I was laying on the ground on my back, then this, and I'll call him a guy. I mean, you know, but I held my head in his lap.
+He did not. He saw me get hit, and I'm not sure if he he noticed how far I flew or anything like that. And he didn't see, you know, any any physical being at all. But after I was laying on the ground on my back, then this, and I'll call him a guy. I mean, you know, but he held my head in his lap.
 
 [00:25:39] Art Bell:  
 It was a guy angel.
@@ -574,7 +574,7 @@ I don't know. There's nothing to dislike about people than their skin color.
 It's such a waste, a god-awful waste of energy and time and productivity-and even arguing about things that really matter. It's just a waste.
 
 [00:48:09] Caller 6:  
-You bet. I wanted to ask you also. What was your take on the Angels program? How does it make you feel? Because I just tuned in at twelve, and I noticed your.
+You bet. I wanted to ask you also. What was your take on the Angels program? How does it make you feel? Because I just tuned in at twelve, and I noticed you were talking about it.
 
 [00:48:17] Art Bell:  
 Yeah, my. I guess my answer would be it left me hopeful. I'm. You know, I'm a terrible doubter. I. I hate to say it, but I am. It left me hopeful. It left me. It scared me a couple of times. It not scared me. Put a chill up my spine. Whatever it is, it does that. It put a big one right up my spine.
@@ -2310,7 +2310,7 @@ I was wondering if you had ever carried. I very rarely get an opportunity to lis
 Well, yes, I've had a number of people on in that category. Quite a number, actually.
 
 [02:14:34] Caller 27:  
-I see. Is there anybody particular names that come to mind? Anybody that
+I see. Is there anybody particular names that come to mind? Anybody that puts these materials out there?
 
 [02:14:37] Art Bell:  
 Well, yeah, sure. There was the talk host down in Dallas that I had on not long ago. He was on for several hours, and you know,

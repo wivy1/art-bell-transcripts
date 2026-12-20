@@ -503,10 +503,10 @@ Well, you know, there's not a gazillion of these satellites around. They're you 
 Nor are they looking for mammals.
 
 [00:33:20] Matthew Moneymaker:  
-Exactly. They're not. I mean, they've got better things to do. I mean, at least in their opinion, national security. In their opinion, do that. And they, you know, and that's that's just with the satellites. But then you say you have the helicopters and all those things. You know, the systems that are on helicopters that could be employed are you know hundred thousand dollar you know FLIR systems that you know are typically found either in military choppers, or police helicopters, and occasionally a news chopper across the country. But you know, it'd be a hard sell trying to convince a police agency to use their very expensive helicopters to go out looking for a Bigfoot. I
+Exactly. They're not. I mean, they've got better things to do. I mean, at least in their opinion, national security. In their opinion, do that. And they, you know, and that's that's just with the satellites. But then you say you have the helicopters and all those things. You know, the systems that are on helicopters that could be employed are you know hundred thousand dollar you know FLIR systems that you know are typically found either in military choppers, or police helicopters, and occasionally a news chopper across the country. But you know, it'd be a hard sell trying to convince a police agency to use their very expensive helicopters to go out looking for a Bigfoot.
 
 [00:34:01] Art Bell:  
-Mean, I would try. Let me give you an example. For example, in in Alaska, I was invited by the National Guard there to go for a ride in Black Hawk. And in the Black Hawk, they've got a heat signature kind of radar. It's the damnedest thing you ever saw. It can look down on an area, and if there is a heat signature above ambient temperature, it will produce an actual picture of what it is: human. It doesn't matter airplane, whatever would, you know, it kind of paints a picture based on the temperature differential. They have that ability in Black Hawk because I sat there and played with it. I know.
+I mean, I would try. Let me give you an example. For example, in in Alaska, I was invited by the National Guard there to go for a ride in Black Hawk. And in the Black Hawk, they've got a heat signature kind of radar. It's the damnedest thing you ever saw. It can look down on an area, and if there is a heat signature above ambient temperature, it will produce an actual picture of what it is: human. It doesn't matter airplane, whatever would, you know, it kind of paints a picture based on the temperature differential. They have that ability in Black Hawk because I sat there and played with it. I know.
 
 [00:34:41] Matthew Moneymaker:  
 Wow.
@@ -680,10 +680,10 @@ Well, the skull had been given to them by a gentleman who had received it from t
 Right.
 
 [00:53:56] Lloyd Pye:  
-They took her there to to visit. The first thing they tell her when she hits the ground, is do not go into the caves and the mine tunnels in this area. That's taboo. We don't go there. How
+They took her there to to visit. The first thing they tell her when she hits the ground, is do not go into the caves and the mine tunnels in this area. That's taboo. We don't go there.
 
 [00:54:05] Art Bell:  
-Old was she?
+How old was she?
 
 [00:54:05] Lloyd Pye:  
 At fifteen, sixteen, seventeen. So
@@ -1981,10 +1981,10 @@ Yes, it was female, and it was you know obviously clearly human, and from its fe
 Do you know what NIDS is?
 
 [02:39:14] Lloyd Pye:  
-Yes, I do. You
+Yes, I do.
 
 [02:39:15] Art Bell:  
-Do?
+You do?
 
 [02:39:15] Lloyd Pye:  
 Yes.
