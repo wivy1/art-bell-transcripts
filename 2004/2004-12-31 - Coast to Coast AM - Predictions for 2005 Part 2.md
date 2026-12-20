@@ -2476,7 +2476,7 @@ Hello.
 I'm going to have to go if you don't turn off the radio.
 
 [02:08:07] Caller 37 (Norma):  
-I'm turning off my-
+I'm turning off my phone.
 
 [02:08:12] Art Bell:  
 Yes.
