@@ -99,7 +99,7 @@ What phase of the moon are we in right now?
 We're in the third phase of the moon. 24/7, actually.
 
 [00:16:40] Art Bell:  
-No, I know you are and your group. I meant what real phase of the moon we in actually right now? Well, tell me what Thirdphaseofmoon means.
+No, I know you are and your group. I meant what real phase of the moon we in actually right now? Well, tell them what Thirdphaseofmoon means.
 
 [00:16:50] Caller 1:  
 Well, Thirdphaseofmoon. Yeah, I'm not quite sure if we could tell you the phase of the moon at the moment. We don't keep an eye on that, but it does. It does arrive.

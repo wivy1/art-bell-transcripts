@@ -1756,7 +1756,7 @@ No, absolutely not.
 No, no, no, not proven, not proven. Now you're on the wrong side of it, caller. Not proven, Seth.
 
 [02:03:38] Seth Shostak:  
-Yeah, no, no. The fact that you haven't found a signal doesn't prove that they are they're not doing that. It means you haven't found a signal. Right? Maybe you've been listening to the wrong part of the radio dial. Maybe you don't have enough sensitivity. Maybe you're pointing the antennas in the wrong direction. That's just to name three things you could be doing wrong, and there are many more. So the fact that you haven't found them yet, I you know, I wouldn't lose hope. Don't if this is something you hope for, I wouldn't give up just because you've looked at the you know one. This is what it comes down to. You've looked at one acre of Africa and decided, well, no megafauna in Africa because you didn't see any elephants in that one acre.
+Yeah, no, no. The fact that you haven't found a signal doesn't prove that they are they're not doing that. It means you haven't found a signal. Right? Maybe you've been listening to the wrong part of the radio dial. Maybe you don't have enough sensitivity. Maybe you're pointing the antennas in the wrong direction. That's just to name three things you could be doing wrong, and there are many more. So the fact that you haven't found them yet, I you know, I wouldn't lose hope if this is something you hope for. I wouldn't give up just because you've looked at the you know one. This is what it comes down to. You've looked at one acre of Africa and decided, well, no megafauna in Africa because you didn't see any elephants in that one acre.
 
 [02:04:11] Art Bell:  
 I had more of a feeling that he was hoping you wouldn't find anything.

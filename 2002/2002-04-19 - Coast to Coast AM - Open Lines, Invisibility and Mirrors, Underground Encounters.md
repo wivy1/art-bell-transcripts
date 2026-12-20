@@ -150,7 +150,7 @@ Yes, that's correct. We trace our lineage back to Eve. We believe that Eve was t
 Yes.
 
 [00:25:19] Caller 3 (Deborah) (recording):  
-Along comes the friendly garden snake who enlightens her, and when the omnipotent God of Adam asked who gave him the fruit of the tree of knowledge, Adam did not hesitate to rat Eve
+Along comes the friendly garden snake who enlightens her, and when the omnipotent God of Adam asked who gave him the fruit of the tree of knowledge, Adam did not hesitate to rat Eve out.
 
 [00:25:30] Art Bell (recording):  
 Well, it was obvious that it was her.
@@ -2340,10 +2340,10 @@ Yes, that's correct. We trace our lineage back to Eve. We believe that Eve was t
 Yes.
 
 [02:25:19] Caller 3 (Deborah) (recording):  
-Along comes the friendly garden snake who enlightens her, and when the omnipotent God of Adam asked who gave him the fruit of the tree of knowledge, Adam did not hesitate to rat Eve out. Well, it
+Along comes the friendly garden snake who enlightens her, and when the omnipotent God of Adam asked who gave him the fruit of the tree of knowledge, Adam did not hesitate to rat Eve out.
 
 [02:25:31] Art Bell (recording):  
-Was obvious that it was her.
+Well, it was obvious that it was her.
 
 [02:25:32] Caller 3 (Deborah) (recording):  
 Could have said that the snake gave him the fruit of the tree of knowledge. He didn't have to immediately rat Eve out.
@@ -2369,7 +2369,13 @@ Hello. The satanic feminist. You know, there's a lot of people say, "Well, they'
 Coast to coast AM with Art Bell. Anyone for a dentist? East of the Rockies, you're on the air.
 
 [02:26:05] Caller 4 (recording):  
-Hi, Art. I'd like to thank you for your show. It's kept me going. I do crown and bridge work. I own a crown and bridge dental laboratory. Oh. And there are many, many crowns with a little Art Bell twist on them.
+Hi, Art. I'd like to thank you for your show. It's kept me going. I do crown and bridge work. I own a crown and bridge dental laboratory.
+
+[02:26:12] Art Bell (recording):  
+Oh.
+
+[02:26:13] Caller 4 (recording):  
+And there are many, many crowns with a little Art Bell twist on them.
 
 [02:26:18] Art Bell (recording):  
 Are you Are you serious?
@@ -2853,10 +2859,10 @@ Yes, that's correct. We trace our lineage back to Eve. We believe that Eve was t
 Yes.
 
 [02:53:08] Caller 3 (Deborah) (recording):  
-Along comes the friendly garden snake who enlightens her, and when the omnipotent God of Adam asked, " Who gave him the fruit of the tree of knowledge, Adam did not hesitate to rat Eve out. Well,
+Along comes the friendly garden snake who enlightens her, and when the omnipotent God of Adam asked who gave him the fruit of the tree of knowledge, Adam did not hesitate to rat Eve out.
 
 [02:53:19] Art Bell (recording):  
-It was obvious that it was her.
+Well, it was obvious that it was her.
 
 [02:53:21] Caller 3 (Deborah) (recording):  
 Could have said that the snake gave him the fruit of the tree of knowledge. He didn't have to immediately rat Eve out.

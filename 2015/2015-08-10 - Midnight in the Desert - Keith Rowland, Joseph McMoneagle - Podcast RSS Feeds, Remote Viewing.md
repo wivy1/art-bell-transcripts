@@ -354,7 +354,7 @@ Over a week's period, and described four of them about as accurately as you coul
 That's incredible. No wonder they grabbed you.
 
 [00:30:55] Joseph McMoneagle:  
-Well, it surprised me as much as does anyone else, and I have to admit that when I got back, we went into a year, we began a year of training, and I had 24 straight failures.
+Well, it surprised me as much as it did as anyone else, and I have to admit that when I got back, we went into a year, we began a year of training, and I had 24 straight failures.
 
 [00:31:09] Art Bell:  
 Oh, all right. Now, to be clear, was this already the CIA Stargate program? Is that what you were in at that point?
