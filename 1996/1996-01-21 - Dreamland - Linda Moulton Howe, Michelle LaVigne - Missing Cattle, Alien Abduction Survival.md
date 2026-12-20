@@ -1246,7 +1246,7 @@ Okay, it's the same beginning. Mickey M I C K K E E at t i a c dot n e T T X dot
 Well, that's hard.
 
 [01:23:19] Michelle LaVigne:  
-Yeah, the A O L one is the one that gets picked up the most often.
+Yeah, the AOL one is the one that gets picked up the most often.
 
 [01:23:22] Art Bell:  
 Yeah.

@@ -221,7 +221,7 @@ I have a comment and a couple quick questions. First, during the first hour, Doc
 Yes.
 
 [00:39:27] Caller 3 (Jack):  
-And my question: Have you had any contact with Representative Stephen Schiff from New Mexico?
+And my question: Have you had any contact with Representative Steven Schiff from New Mexico?
 
 [00:39:33] Art Bell:  
 Good question.

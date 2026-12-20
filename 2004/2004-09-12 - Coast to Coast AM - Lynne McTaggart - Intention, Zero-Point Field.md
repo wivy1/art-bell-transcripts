@@ -1672,7 +1672,13 @@ Gotcha.
 It's hard to get our minds around, but that's possibly the way it works. And also the idea of thinking that you were dead and you weren't, or picking up information-it's like kids who have reincarnation views.
 
 [02:52:26] Art Bell:  
-Lynne, I think it's lighter bandwidth. I've got to stop you. We're out of time. Show's over. We gotta go. It's been a joy having you on the air.
+Lynne.
+
+[02:52:26] Lynne McTaggart:  
+I think it's lighter bandwidth.
+
+[02:52:28] Art Bell:  
+I've got to stop you. We're out of time. Show's over. We gotta go. It's been a joy having you on the air.
 
 [02:52:34] Lynne McTaggart:  
 Well, thank you very much, Art. It's been great to be here.
