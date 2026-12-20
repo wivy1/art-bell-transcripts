@@ -1442,10 +1442,10 @@ Well, either am I. So let me hear it. How? What? What is it in that book that co
 Well, several things. He had about thirty gotchas, as he calls them.
 
 [01:31:53] Art Bell:  
-All right, let's hear a few. For
+All right, let's hear a few.
 
 [01:31:54] Wayne Green:  
-Instance, you take the footprints on the moon. We've all seen the pictures with the footprints on the moon and the tire tracks of the
+For instance, you take the footprints on the moon. We've all seen the pictures with the footprints on the moon and the tire tracks of the
 
 [01:32:01] Art Bell:  
 Yes
@@ -2845,10 +2845,10 @@ Well, I'm gonna, I'm gonna send off for his things and everything. I've got his 
 All right. Well, I'm, I'm glad you're enjoying high entertainment at very least, Wayne. All right, time for one more at the bottom of the hour here. You're on the air with Wayne Green on the first-time caller line. Where are you, please?
 
 [02:18:47] Caller 14:  
-I'm in
+I'm in Salt Lake City.
 
 [02:18:48] Art Bell:  
-Salt Lake City. Salt Lake City. All right.
+Salt Lake City. All right.
 
 [02:18:51] Caller 14:  
 I was just curious. They, you used to advertise a an air filter that used ozone, I believe, or

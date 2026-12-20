@@ -29,10 +29,10 @@ So it was a forward to that that got him going, got him to respond, and you're s
 Happened as I said. It happened exactly. In fact, one of the things that I point out is that my account of this meeting is so incredibly understated because it went on for over two and a half hours.
 
 [00:07:45] Art Bell:  
-Well, would you like to state now, if it's understated, then go ahead and state it the way it really occurred. To
+Well, would you like to state now, if it's understated, then go ahead and state it the way it really occurred.
 
 [00:07:53] Steven M. Greer:  
-Give you an idea of the significance of it, I want to quote from a letter from the person who set it up, who heads up a national security think tank.
+To give you an idea of the significance of it, I want to quote from a letter from the person who set it up, who heads up a national security think tank.
 
 [00:08:02] Art Bell:  
 All right, go right ahead.

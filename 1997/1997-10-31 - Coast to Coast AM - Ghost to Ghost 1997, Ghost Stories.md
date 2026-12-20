@@ -1681,7 +1681,7 @@ And my story starts in Flint, Michigan. Uh huh. I worked at a place called the C
 Right.
 
 [02:47:50] Caller 20 (Tom):  
-And they ran a bar in the lobby. And it was known to be haunted. Back there, one person that I didn't believe it, but everybody told me that there was three ghosts that haunted the place, and supposedly was built by the masons several years ago. And lad, the architecture seemed to add up to sixes and threes. It kind of had an eerie place to begin with.
+And they ran a bar in the lobby. And it was known to be haunted. In fact, there was one person that I didn't believe it, but everybody told me that there was three ghosts that haunted the place, and supposedly was built by the masons several years ago. And lad, the architecture seemed to add up to sixes and threes. It kind of had an eerie place to begin with.
 
 [02:48:12] Art Bell:  
 The poor masons. The masons have everything leveled at them now. Ghosts.
@@ -1717,7 +1717,7 @@ I thought, okay, you know, one of the other guys are stalking me from behind.
 Sure.
 
 [02:49:12] Caller 20 (Tom):  
-And well, I was kind of hiding my lights on my laser tag, so he couldn't see me very well. And I could hear footsteps. I could feel breathing. I stopped. It stopped. I was like, okay, he's right close. I looked around. I didn't see his light. I was like, well, he's got to be in here. I started walking again. I could hear the footsteps and then the breathing over my shoulder again. Now I'm getting a little spooky because I can't tell anybody, so I stopped real quick. Not the person running to me. Yep. Nope. Nothing hit me. Except it all stopped again. So I thought, okay, I'm getting a little scared now, and I had a flashlight with me, but the rules of the game was you don't use it unless you're caught in a bad situation.
+And well, I was kind of hiding my lights on my laser tag, so he couldn't see me very well. And I could hear footsteps. I could feel breathing. I stopped. It stopped. I was like, okay, he's right close. I looked around. I didn't see his light. I was like, well, he's got to be in here. I started walking again. I could hear the footsteps and then the breathing over my shoulder again. Now I'm getting a little spooky because I can't tell anybody, so I stopped real quick. Thought the person would run into me. Yep. Nope. Nothing hit me. Except it all stopped again. So I thought, okay, I'm getting a little scared now, and I had a flashlight with me, but the rules of the game was you don't use it unless you're caught in a bad situation.
 
 [02:49:54] Art Bell:  
 Yes.
@@ -2884,7 +2884,7 @@ That's what we were hoping.
 Maybe you had helped one or two on.
 
 [04:50:48] Caller 36 (John):  
-That's what we were hoping, but that was sort of interesting. You were talking about the proactive thing, whether it was a loop or proactive. Yes. I think that some of the spirits are in a loop until something gets them out. I had another experience I wanted to include, of course, that seems to indicate the same sort of thing, and that acting that my friend and I did also seems to.
+That's what we were hoping, but that was sort of interesting. You were talking about the proactive thing, whether it was a loop or proactive. Yes. I think that some of the spirits are in a loop until something gets them out. I've had another experience I won't get to, of course, that seems to indicate the same sort of thing, and that acting that my friend and I did also seems to.
 
 [04:51:10] Art Bell:  
 Yeah, the big question is, are these soul spirits actually caught in a loop in a truly a damned loop to repeat an endless horrible death, or is it simply sort of a an echo of what did occur? Not truly a trapped soul, but just an echo. It's a very very important question.
