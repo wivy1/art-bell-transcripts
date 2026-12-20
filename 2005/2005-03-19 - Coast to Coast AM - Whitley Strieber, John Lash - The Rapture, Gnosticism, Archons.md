@@ -1164,7 +1164,7 @@ Lord, and I've been waiting
 [01:49:21] Unknown Speaker 1 (recording):  
 For this
 
-[01:49:23] Unknown Speaker 8:  
+[01:49:23] Unknown Speaker 8 (recording):  
 Moment. And what
 
 [01:49:27] Unknown Speaker 1 (recording):  
