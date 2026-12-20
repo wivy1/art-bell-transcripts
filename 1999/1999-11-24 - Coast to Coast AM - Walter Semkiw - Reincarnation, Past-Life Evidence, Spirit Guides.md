@@ -558,10 +558,10 @@ Oh, that's a little hard to believe.
 [00:41:14] Caller 6 (Joe):  
 No,
 
-I'm not kidding you. I'll promise you. I'll pay part of your bill. Forty nine dollars a
+I'm not kidding you. I'll promise you. I'll pay part of your bill.
 
 [00:41:17] Art Bell:  
-Month?
+Forty-nine dollars a month?
 
 [00:41:18] Caller 6 (Joe):  
 Yes, I'm on the service right now.

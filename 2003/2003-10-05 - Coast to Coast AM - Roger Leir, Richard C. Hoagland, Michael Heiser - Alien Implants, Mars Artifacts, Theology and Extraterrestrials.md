@@ -2269,7 +2269,7 @@ This is a government document, circa 1959. Let me emphasize that. Here's the her
 Yeah.
 
 [02:14:21] Richard C. Hoagland:  
-Additionally, we're not get to the good part.
+Additionally, we're not getting to the good part.
 
 [02:14:24] Art Bell:  
 Okay.
