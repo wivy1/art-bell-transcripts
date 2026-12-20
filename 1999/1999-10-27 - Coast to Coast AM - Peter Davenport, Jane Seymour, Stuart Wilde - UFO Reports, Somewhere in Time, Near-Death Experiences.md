@@ -2087,4 +2087,4 @@ Crowne Plaza, six o'clock tomorrow night. Stuart, thank you.
 God bless you, sir.
 
 [02:54:49] Art Bell:  
-Good night. That's Stuart Wilde, folks, author of a book also called The Quickening. Well, as you know, we're going to gather with my house sitters in the morning, and then we are going to get on an airplane.
+Good night. That's Stuart Wilde, folks, author of a book also called The Quickening. Well, as you know, we're going to gather with my house sitters in the morning, and then we are going to get on an airplane and go to Mackinac Island and the Grand Hotel. And you'll hear about that in this next hour. This next hour is very important. That's why we're going to repeat it. From the high desert, I'm Art Bell.
