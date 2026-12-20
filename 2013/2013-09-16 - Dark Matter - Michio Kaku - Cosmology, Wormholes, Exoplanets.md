@@ -167,10 +167,10 @@ Probably be the dominant language everywhere I go around the world. People speak
 Okay, that's comforting. We'll be here, or at least our language will.
 
 [00:40:30] Michio Kaku:  
-That's right, and the question is whether or not we're going to be here. That's the big question mark.
+That's right, and the question is whether or not we're going to be here.
 
 [00:40:36] Art Bell:  
-Actually, you know, in the old days when I interviewed you about this, I asked you about the odds of either A being destroyed as a Type Zero or B making it to Type One, and you know, popping the corks on champagne. But I don't know. I've got this feeling that you probably haven't changed your mind. What are the odds that we make it successfully to Type One without destroying ourselves?
+That's the big question mark. Actually, you know, in the old days when I interviewed you about this, I asked you about the odds of either A being destroyed as a Type Zero or B making it to Type One, and you know, popping the corks on champagne. But I don't know. I've got this feeling that you probably haven't changed your mind. What are the odds that we make it successfully to Type One without destroying ourselves?
 
 [00:41:04] Michio Kaku:  
 Well, this is the most historic transition in the history of our civilization: the transition from Type Zero to Type One, and it's not guaranteed that we're going to make it, because we have global warming, nuclear proliferation, the spread of bio germs. We have threats we create ourselves, and so it's not clear. However, I'd say fifty now. I'm a little bit more optimistic than I was when I first talked to you.

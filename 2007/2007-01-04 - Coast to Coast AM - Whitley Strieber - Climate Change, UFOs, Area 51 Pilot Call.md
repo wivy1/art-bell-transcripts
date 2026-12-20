@@ -554,10 +554,10 @@ Ten,
 Ten of them stopped.
 
 [01:05:20] Whitley Strieber:  
-Ten of them. Only
+Ten of them.
 
 [01:05:21] Art Bell:  
-Two continue.
+Only two continue.
 
 [01:05:24] Whitley Strieber:  
 Only two, and the Gulf Stream is much weaker than it used to be. It is weaker, and it it's not going to stop suddenly. It's a massive, massive flow of water, but it will stop. The way things are going now, and when it does, we are going to be in a situation where, if the these areas like Europe where it is so warm now, is they are going to be experiencing an extreme example example of what just happened yesterday, or is happening today in Louisiana, of a very, very intense weather systems developing and complex weather systems developing of a kind we really haven't seen before, but we do know exist. They happen. I'll tell you a little bit about when they have happened in the past. Okay. The Byrd Polar Research Institute has been examining glaciers in Peru, and they found a glacier. And this is true of a lot of the Peruvian glaciers. When you you drill down to the bedrock below the glacier, what you find there is so astonishing. You find plants, temperate zone plants, like that might be in your own backyard-not yours in the desert, but most of us.
