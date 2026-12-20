@@ -857,13 +857,13 @@ I'll tell you, Art, what I think. It's not that you've asked a personal opinion 
 Sure,
 
 [01:15:07] Malachi Martin:  
-Anglican clergymen, Episcopal clergymen, Greek Orthodox clergymen, Russian Orthodox clergymen, and some Methodists. I'm talking of from experience of people, but mainly evangelicals. I have seen such miracles of cure and restitution,
+Anglican clergymen, Episcopal clergymen, Greek Orthodox clergymen, Russian Orthodox clergymen, and some Methodists. I'm talking now from experience of people, but mainly evangelicals. I have seen such miracles of cure and restitution,
 
 [01:15:31] Art Bell:  
 Yes,
 
 [01:15:32] Malachi Martin:  
-And depoession worked by these people, including Native Americans,
+And depossession worked by these people, including Native Americans,
 
 [01:15:37] Art Bell:  
 Yes,
@@ -1196,7 +1196,7 @@ And that therefore obfuscates the moral issues at stake, and it involves vested 
 And then is this where the church and the state should be separate?
 
 [01:42:05] Malachi Martin:  
-Of course, totally separate, and they should be. They should have their own Baileywick. They should have their own territory to deal with. And if the church cannot persuade people to accept its message, then the church cannot impose that by government means. That's no way.
+Of course, totally separate, and they should be. They should have their own bailiwick. They should have their own territory to deal with. And if the church cannot persuade people to accept its message, then the church cannot impose that by government means. That's no way.
 
 [01:42:27] Art Bell:  
 Then why, Father, is the church trying so desperately to do so?

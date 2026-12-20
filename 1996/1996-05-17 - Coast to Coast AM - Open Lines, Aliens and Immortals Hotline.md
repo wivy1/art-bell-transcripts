@@ -253,10 +253,10 @@ Well, coming up this Sunday, Brad and Sherry Steiger.
 And who are they?
 
 [00:31:31] Art Bell:  
-Well, you don't know who Brad Stiger is.
+Well, you don't know who Brad Steiger is.
 
 [00:31:33] Caller 4:  
-Movie actor.
+Movie actor?
 
 [00:31:34] Art Bell:  
 No, author. He's written over 200 books. one of the most recent was the awful thing in the attic.
