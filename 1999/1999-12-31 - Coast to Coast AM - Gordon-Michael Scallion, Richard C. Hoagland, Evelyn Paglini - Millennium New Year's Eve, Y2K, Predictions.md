@@ -254,10 +254,10 @@ It all. That
 Man knew it then. What that? The man at the Coral Castle knew and utilized the same technology.
 
 [00:37:50] Gordon-Michael Scallion:  
-Yeah. And he was you know a spindly man. Ed was all of 95 pounds, and yet he he constructed 80, 100, 120 ton structures, you know, by himself. But he discovered that same the same secret, the same technology, and Tesla did too. And I have no doubt that that Tesla knew exactly how the energy system of the Earth worked, and unfortunately, he didn't figure how to put a meter on it to charge. He saw he saw it as a gift to humanity. Westenhous, you know, who was backing him, needed some way of making it a profitable. And that's really where the division was. That's where his technology stopped. In other words, if we
+Yeah. And he was you know a spindly man. Ed was all of 95 pounds, and yet he he constructed 80, 100, 120 ton structures, you know, by himself. But he discovered that same the same secret, the same technology, and Tesla did too. And I have no doubt that that Tesla knew exactly how the energy system of the Earth worked, and unfortunately, he didn't figure how to put a meter on it to charge. He saw he saw it as a gift to humanity. Westenhous, you know, who was backing him, needed some way of making it a profitable. And that's really where the division was. That's where his technology stopped.
 
 [00:38:37] Art Bell:  
-Can't get a meter on it, we don't want it.
+In other words, if we can't get a meter on it, we don't want it.
 
 [00:38:40] Gordon-Michael Scallion:  
 Right.
@@ -3176,10 +3176,10 @@ That's where I used to commute to work on a daily basis, right around that time 
 But you got out of there before that occurred.
 
 [04:12:51] Caller 24:  
-Yeah, I moved out of town, and I just have a bad feeling now
+Yeah, I moved out of town, and I just have a bad feeling now about the Bay Area.
 
 [04:12:57] Art Bell:  
-About the Bay Area. Well, everybody's always nervous about the Bay Area. Everybody's always nervous, and they have reason to be because there's a big fault line there, and every now and then it hiccups. To make this commercial. Okay, very good. We have got to get our little sound on there, and and then we'll be back underway. Little sound, where are you? That's more like it. All right, west of the Rockies, you are on the air. Hi,
+Well, everybody's always nervous about the Bay Area. Everybody's always nervous, and they have reason to be because there's a big fault line there, and every now and then it hiccups. To make this commercial. Okay, very good. We have got to get our little sound on there, and and then we'll be back underway. Little sound, where are you? That's more like it. All right, west of the Rockies, you are on the air. Hi,
 
 [04:13:39] Caller 25 (Doug):  
 hi, Eric.

@@ -2034,13 +2034,13 @@ Okay, all right.
 Bye-bye. South Carolina. I mean, what's- Why not? There are things that are men only, that should be men only, that men enjoy, that women don't. Is that so wrong? Do we really wish in our society to erase those differences? I don't think so. I mean, there are many that do. I'm not one of them. Viva la différence! I say. Wildcard line, you're on the air.
 
 [01:57:50] Caller 31 (Doug):  
-Yeah, this is Doug from
+Yeah, this is Doug from Cape Girardeau.
 
 [01:57:54] Art Bell:  
-Cape Girardeau.
+Cape Girardeau. Yes, sir.
 
 [01:57:55] Caller 31 (Doug):  
-Ah, Cape- Cape Girardeau. Yes, sir.
+Yes, sir.
 
 Ah, yes, I was calling about your patch you bought for your-
 

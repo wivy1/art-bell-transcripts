@@ -803,10 +803,16 @@ Would I be a grey, or would I be one of the others?
 I don't care. You be any color you want. I might look at
 
 [01:21:05] Moira Timms:  
-Man. I might look at humanity as a parasite. A parasite. Yeah, a plague upon the earth. A
+Man. I might look at humanity as a parasite.
+
+[01:21:09] Art Bell:  
+A parasite.
+
+[01:21:10] Moira Timms:  
+Yeah, a plague upon the earth.
 
 [01:21:12] Art Bell:  
-Plague on the earth.
+A plague on the earth.
 
 [01:21:13] Moira Timms:  
 Or I might see them. I'm just sort of would see that we're gearing up for something that is important to us, and we're about to have a collective experience that will that will improve our situation.

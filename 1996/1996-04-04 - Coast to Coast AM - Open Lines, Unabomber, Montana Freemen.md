@@ -320,10 +320,10 @@ From Shenzhen, China. From Shenzhen? Yes. Hello. From Shenzhen, China.
 Yes.
 
 [00:39:35] Art Bell:  
-Oh my. Welcome. Welcome to the
+Oh my. Welcome. Welcome to the program.
 
 [00:39:38] Caller 6 (Miss Yang):  
-Program. Yeah, I learned this from a friend of mine in Sacramento.
+Yeah, I learned this from a friend of mine in Sacramento.
 
 [00:39:41] Art Bell:  
 Yes.

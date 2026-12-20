@@ -1879,10 +1879,10 @@ During the year.
 Yes.
 
 [01:52:27] Caller 18 (Mark):  
-If that happens, I think right away, as soon as they change over, we'll have contact, unbelievable contact,
+If that happens, I think right away, as soon as they change over, we'll have contact, unbelievable contact, all over the place.
 
 [01:52:36] Art Bell:  
-All over the place. So all of a sudden, when SETI goes optical, you think that's where the signals really are, and they'll get their hit kaboom just like that.
+So all of a sudden, when SETI goes optical, you think that's where the signals really are, and they'll get their hit kaboom just like that.
 
 [01:52:45] Caller 18 (Mark):  
 Yeah, all over the place. I mean, they'll be overwhelmed.

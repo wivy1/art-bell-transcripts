@@ -999,13 +999,13 @@ Well, now we're really we're going down a road with less documentation,
 Understood,
 
 [01:28:25] Joel Rothschild:  
-And less evidence. And I will tell you that when Albert came to me, it did not feel like he was alone. And I now I have to tell you that I had other friends die that year. My three other best friends all died that year. I had no signals from them, no contact, nothing. But
+And less evidence. And I will tell you that when Albert came to me, it did not feel like he was alone. And I now I have to tell you that I had other friends die that year. My three other best friends all died that year. I had no signals from them, no contact, nothing.
 
 [01:28:42] Art Bell:  
-You also had not made
+But you also had not made a pact with them.
 
 [01:28:43] Joel Rothschild:  
-A pact with them. No, that's true. But I still kind of hoped that I would see them or have some sort of contact. My feeling was that when he was with me, he wasn't alone; that there were other spirits with him. And I do think, I do think that when this, since this has happened, I read the Tibetan Book of the Dead. I've read a lot of spiritual books. I get a feeling. What I'm getting a sense of is that after the soul leaves the body, there's a period, very briefly. And I've had this debate with a lot of people. People disagree with me that the soul leaves the body, is alone, and then joins the collective numbers of souls.
+No, that's true. But I still kind of hoped that I would see them or have some sort of contact. My feeling was that when he was with me, he wasn't alone; that there were other spirits with him. And I do think, I do think that when this, since this has happened, I read the Tibetan Book of the Dead. I've read a lot of spiritual books. I get a feeling. What I'm getting a sense of is that after the soul leaves the body, there's a period, very briefly. And I've had this debate with a lot of people. People disagree with me that the soul leaves the body, is alone, and then joins the collective numbers of souls.
 
 [01:29:26] Art Bell:  
 Right.
@@ -1310,10 +1310,10 @@ No, she was shocked. No one knew. The sister had just confessed to the actually 
 So
 
 [01:54:52] Joel Rothschild:  
-Anyway, after that, needless to say, we
+Anyway, after that, needless to say, we were very close friends.
 
 [01:54:54] Art Bell:  
-Were very close friends. Wow, that's an amazing story. And he referenced one other story. I don't
+Wow, that's an amazing story. And he referenced one other story. I don't
 
 [01:55:00] Joel Rothschild:  
 Remember which
