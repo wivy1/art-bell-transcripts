@@ -4410,7 +4410,7 @@ Now, have you had a lot of scientists throughout the United States calling you u
 Not yet. Not yet. We are all awaiting the first delivery of the machines and people's reaction.
 
 [03:23:02] Caller 60:  
-Well, I've known this since January, and I thought maybe a physicist at one of the colleges had took a thorough analysis and done a lot of diagnostic tests to see if this thing is really up to what he claims it is. And I got a suggestion. How about Mister Bell and Steve Gibbs being on the show together and comparing notes? What do you think of that idea?
+Well, I know it's been since January, and I thought maybe a physicist at one of the colleges had took a thorough analysis and done a lot of diagnostic tests to see if this thing is really up to what he claims it is. And I got a suggestion. How about Mister Bell and Steve Gibbs being on the show together and comparing notes? What do you think of that idea?
 
 [03:23:22] Art Bell:  
 Well, maybe we'll have a sort of a, and then we could get Madman Marcum, get all our time people.

@@ -877,7 +877,7 @@ How's it, gentlemen? Good to talk to you, Freddy. Good morning. I have a couple 
 I think the earliest evidence that I have that I can say hand on heart is a pretty good indication that we're dealing with the same phenomenon is 1682, and it's actually written to a large degree, including diagrams of circles within, sorry, squares within circles, found in tall pasture in the county of Staffordshire in England, and it was written by no less than the director of the Ashmolean Museum in Oxford, which is a pretty good seat of learning, and he does describe in very good detail the same ground features and plant features that we find today. There's also mention of circles and witches' rings found in the doctrines of John Whalen, who was Henry VIII's chronicler in the 1500s. And he talks about the origin of Morris dancing and the patterns of the dancers. And it was said that the dancers get the geometric patterns for the dancers from the shapes, the geometric shapes that they find in the tall grass at the first thing in the morning. So the phenomenon's quite old.
 
 [02:26:04] Caller 13:  
-Right, I can see that. I can see it being old. The second question, sir, thanks, is in the ones that you have determined personally to not be man-made. Do you ever discover any mistakes or irregularities among the geometry?
+Right, I could see that. I could see it being old. The second question, sir, thanks, is in the ones that you have determined personally to not be man-made. Do you ever discover any mistakes or irregularities among the geometry?
 
 [02:26:23] Art Bell:  
 Okay, that is very interesting.

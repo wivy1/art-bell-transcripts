@@ -1275,25 +1275,25 @@ And I believe it was either the 3,200 or the 1,600 that we captured an image in 
 [01:31:57] Art Bell:  
 All right, let's go back to the phones. I did want to get that cleared up. East of the Rockies, you're on the air with Dave and Sharon. Hi.
 
-[01:32:03] Caller 5 (Vlad):  
+[01:32:03] Caller 5 (Les):  
 Hey, how's it going?
 
 [01:32:04] Art Bell:  
 Okay, where are you, sir?
 
-[01:32:05] Caller 5 (Vlad):  
-I'm in Willoughby, Ohio. This is Vlad.
+[01:32:05] Caller 5 (Les):  
+I'm in Willoughby, Ohio. This is Les.
 
 [01:32:08] Art Bell:  
 Okay.
 
-[01:32:08] Caller 5 (Vlad):  
+[01:32:08] Caller 5 (Les):  
 And I wanted to say this is really an interesting program.
 
 [01:32:11] Art Bell:  
 Thank you.
 
-[01:32:12] Caller 5 (Vlad):  
+[01:32:12] Caller 5 (Les):  
 I have actually two questions for you, or one question and one story. I would really like to find a ghost. Seriously, I mean, I might be crazy, but I really would like to do that. How do you go about finding someplace that's haunted?
 
 [01:32:32] Sharon Gill:  
@@ -1311,13 +1311,13 @@ I would say just go out and start asking people and friends and neighbors and re
 [01:33:32] Art Bell:  
 All right, there you are, caller. In other words, ask friends.
 
-[01:33:35] Caller 5 (Vlad):  
+[01:33:35] Caller 5 (Les):  
 All right. Well, the only thing that I've ever had that would be, quote-unquote, a paranormal experience is - has happened to me three times when my brother died, when my two - my grandmother died, and my grandfather died, each time when they died and I was asleep, I woke up immediately at the time that they died.
 
 [01:34:02] Art Bell:  
 Knowing something, or?
 
-[01:34:03] Caller 5 (Vlad):  
+[01:34:03] Caller 5 (Les):  
 I didn't know that they were at the time until I found out. You know, usually half an hour to forty five minutes later, someone would call me from the hospital and say, you know, so and so just died, you know, half an hour ago, forty five minutes ago. And so I'd really would like to pursue it.
 
 [01:34:23] Art Bell:  

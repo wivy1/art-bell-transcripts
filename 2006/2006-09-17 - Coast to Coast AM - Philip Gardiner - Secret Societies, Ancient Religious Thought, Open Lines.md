@@ -1363,7 +1363,7 @@ Well, I disagree, but that's not the point that I wanted to make. I don't. I don
 Describe one of them. Where on the world do we have one of those?
 
 [02:20:35] Caller 17 (Kenny):  
-I'm not saying that we do. What I'm saying is to have peace in the world, you have to have a system where you have to have the concepts and philosophies that are based upon peace.
+I'm not saying that we do. What I'm saying is to have peace, to have peace in the world, you have to have a system where you have to have the concepts and philosophies that are based upon peace.
 
 [02:20:49] Art Bell:  
 Well, you mentioned capitalism, so I you know it sounded like you were talking about economic system.

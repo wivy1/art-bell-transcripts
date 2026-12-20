@@ -502,7 +502,7 @@ Down to eventually $50,000 to $60,000 per.
 Right, and we have a very big task to do that in this case because we have 750 horsepower, and so it's a large amount of power, but we still have to get that cost to be about 25, 20 to 25% the cost of the vehicle. Which means if we're going to produce a $50,000 vehicle, we have to produce an engine for around $10,000 that has a reliable 750 horsepower.
 
 [01:03:19] Art Bell:  
-But even so, Paul, if the price were three or four times what you're talking about, you know, for eventual eventually and in you know in mass production or something, I assure you, there's plenty of people with plenty of money who would plunk it down and buy one right now if you had them, even at an inflated price. And I would assume that before you get to the mass production you're talking about there will be models that people can buy at a somewhat inflated price. I guarantee people would pay.
+But even so, Paul, if the price were three or four times what you're talking about, you know, for eventual eventually and in you know in mass production or something, I assure you, there's plenty of people with plenty of money who would plunk it down and buy one right now if you had them, even at an inflated price. And I would assume that before you get to the mass production you're talking about there will be models that people can buy at a somewhat inflated price. I guarantee people would pay it.
 
 [01:03:51] Paul Moller:  
 That's true, and of course, there's a. We've identified a huge military market as well. We're already we've already supplied a number of our vehicles to the military for unmanned applications, prototypes really for their test purposes.

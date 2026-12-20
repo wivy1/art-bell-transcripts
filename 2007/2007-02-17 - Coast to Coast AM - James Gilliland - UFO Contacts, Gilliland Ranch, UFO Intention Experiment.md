@@ -862,7 +862,7 @@ Now I've got that from I can dig that up for me, but it was sent to me by an inv
 Because that would be exactly what I just asked for. That would be proof of intervention. Did they get photographs or anything significant?
 
 [01:25:31] James Gilliland:  
-You know, I don't know. All I know is that the guy interviewed. You know, he took names and he interviewed the people down there, and he interviewed some of the main scientists that were there on site. And I'm sure you could probably Google it and find it, or I could dig it up again.
+No, I don't know. All I know is that the guy interviewed. You know, he took names and he interviewed the people down there, and he interviewed some of the main scientists that were there on site. And I'm sure you could probably Google it and find it, or I could dig it up again.
 
 [01:25:47] Art Bell:  
 Okay, all right, and bring it up. That certainly would qualify as an intervention of sorts. A lot of people are worried about Chernobyl and whether the whether it's actually going to hold. I think there are a lot of predictions it will not.

@@ -1102,7 +1102,7 @@ All right, well, some of the people who are getting through and who might not ge
 Yeah, that's right.
 
 [02:10:52] Art Bell:  
-All right, you have that passage?
+All right, do you have that passage?
 
 [02:10:54] Ryan S. Wood:  
 Yeah,
