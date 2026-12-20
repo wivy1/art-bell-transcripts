@@ -935,10 +935,10 @@ Yes. Yes, yes, yes! I honor.
 Is that how you got this? With the hatred.
 
 [01:30:49] Mary (recording):  
-Deception. Deception. Deception.
+Deception. Deception.
 
 [01:30:52] Bob Larson (recording):  
-What kind of deception? Are you part of a curse?
+Deception? What kind of deception? Are you part of a curse?
 
 [01:30:55] Mary (recording):  
 Yes, hundreds of years, hundreds of years, hundreds. Yeah,
@@ -1022,10 +1022,10 @@ Yes, yes, yes, yes, I had her.
 Is that how you got this with the hatred?
 
 [01:34:50] Mary (recording):  
-Deception, deception, deception.
+Deception, deception.
 
 [01:34:54] Bob Larson (recording):  
-What kind of deception? Are you part of a curse?
+Deception? What kind of deception? Are you part of a curse?
 
 [01:34:56] Mary (recording):  
 Yes, yes, hundreds of years, hundreds of years, hundreds. Yeah,
@@ -1181,10 +1181,13 @@ No.
 Twenty-five generations.
 
 [01:46:20] Brent (recording):  
-Yes. We've been here a long time.
+Yes.
+
+[01:46:21] Bob Larson (recording):  
+Well, you've been there a long time.
 
 [01:46:24] Bob Larson (recording):  
-Must not want to give up this body, huh?
+You must not want to give up this body, huh?
 
 [01:46:25] Brent (recording):  
 No.

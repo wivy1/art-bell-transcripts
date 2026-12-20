@@ -404,7 +404,7 @@ Okay, that was area code 408-723-1706.
 So
 
 [00:25:45] Peter Gersten:  
-That's what I wanted to do at Roswell.
+That's what I want you to do at Roswell.
 
 [00:25:47] Art Bell:  
 You know, what do you think? You know, here's what we ought to do, Peter.
@@ -1553,7 +1553,7 @@ Well, you were listening very carefully, weren't you?
 Yes, to that program I was. Unfortunately, I'm an Art Bell addict, but I've been so busy lately that I haven't had the time to catch a lot of your shows. But I did fortunately catch that one.
 
 [01:45:53] Art Bell:  
-Sure, caught that one.
+You sure caught that one.
 
 [01:45:54] Edward A. Dames:  
 Yeah, and those are good people. They are unimpeachable observers. Robert Bigelow and his staff have put together a superb team of people. Some of them who I know well, and they're the best in the business. So they've got the right people. They're on the right hot spot. They've got a window of opportunity here. And now I'm going to tell them what bait to set out to get these buggers to land like I could not do 10 years ago.
