@@ -1065,7 +1065,7 @@ Yeah, so I wouldn't pay much attention to those dates.
 All right. Good evening, Wildcard Line Three. You're on the air with Marc Davenport.
 
 [01:39:54] Caller 4:  
-Evening, Marc. How you doing, Art?
+Evening, Marc. How are you doing, Art?
 
 [01:39:55] Art Bell:  
 Fine, sir.

@@ -636,7 +636,7 @@ Okay. Well, then.
 Believe me, they listen.
 
 [00:32:37] Richard C. Hoagland:  
-We're making progress. The point is that if this is staged, and I- we use that term very carefully, if this is a crafted approach, a first contact, and we can get into later, you know, who might be behind it.
+We're making progress. The point is that if this is staged, and we use that term very carefully, if this is a crafted approach, a first contact, and we can get into later, you know, who might be behind it.
 
 [00:32:50] Art Bell:  
 We might be behind it.

@@ -633,7 +633,7 @@ Yes, I could even go back. Let us begin at the beginning, the Big Bang, for exam
 Yeah, well, that's the problem with the Big Bang theory, is, you know, what happened before? In fact, it says that space and time came out of this singularity, which is conveniently placed there. But what happened before that? You get ideas that there was not even God before that time. It's just complete non-existence. These are things that have disturbed a lot of people thinking about the Big Bang. You know, just there's problems with it philosophically.
 
 [00:56:59] Art Bell:  
-There are - there should be also problems with it scientifically. I have never heard it properly explained to me how something so small could produce so much matter, and I still don't. Can you explain it?
+There should be also problems with it scientifically. I have never heard it properly explained to me how something so small could produce so much matter, and I still don't. Can you explain it?
 
 [00:57:15] Paul LaViolette:  
 Well, not really. I mean, it's sort of mind-boggling that the assumption that they physicists make, astronomers make, all the energy and matter of the universe to have originated from a point so small. It's what they're saying was 10 to the minus 43 centimeters. I mean -

@@ -611,7 +611,7 @@ And it's a much better station.
 Yes, well KNX doesn't do talk, sir. They do news.
 
 [01:07:26] Caller 6 (Dick):  
-No, I know. We listen to it most of the time, except when you're
+No, I know. We listen to it most of the time, except when you're on.
 
 [01:07:30] Art Bell:  
 I see.

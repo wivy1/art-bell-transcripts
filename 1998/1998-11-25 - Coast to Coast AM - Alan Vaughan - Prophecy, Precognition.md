@@ -760,7 +760,7 @@ Yeah. Well, I published a series of predictions in 1993 in Fate magazine, and ov
 My word. So the first question is, how do these things come to you? I interviewed Edgar Cayce's son, and so I know quite a bit about that.
 
 [00:56:29] Alan Vaughan:  
-Well, for me, it now in the beginning, things came spontaneously.
+Well, for me, in the beginning, things came spontaneously.
 
 [00:56:36] Art Bell:  
 How though?

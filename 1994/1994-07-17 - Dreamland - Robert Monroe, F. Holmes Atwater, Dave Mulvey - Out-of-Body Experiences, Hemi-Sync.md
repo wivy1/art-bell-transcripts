@@ -458,7 +458,7 @@ So there really there was not a problem then.
 Not a problem. It was very interesting, and but what? So we were still very private, as it were, in our work that we were doing up until the mid '70s when Esalen. I don't know if you know about Esalen.
 
 [00:44:22] Art Bell:  
-I do, yes.
+Oh, I do, yes.
 
 [00:44:23] Robert Monroe:  
 Yeah, heard about our work and invited us to conduct a workshop up at Big Sur. And we thought, oh, this will give us a whole bunch of new subjects to test with the material that we have. So we agreed to it, and we went up and did a workshop. And they immediately invited us to go to San Francisco and do another one the next weekend. And we had never thought of doing anything like that. So we originally said, oh, we got to give this a name. So we called it the M-5000 Program.

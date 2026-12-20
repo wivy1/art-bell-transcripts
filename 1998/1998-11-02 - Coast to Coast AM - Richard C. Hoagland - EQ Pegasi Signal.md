@@ -431,7 +431,7 @@ The implications piece lays out the fact that it could be ours, only not ours.
 Well, now when I asked you last week, you said "theirs", and I asked you for that specific reason. Now you're saying it might be ours with a C.
 
 [00:29:59] Richard C. Hoagland:  
-Well, when I say ours, I don't mean- I don't mean the official government. I don't mean the stuff you and I are paying for.
+Well, when I say ours, I don't mean the official government. I don't mean the stuff you and I are paying for.
 
 [00:30:03] Art Bell:  
 I understand. I understand.

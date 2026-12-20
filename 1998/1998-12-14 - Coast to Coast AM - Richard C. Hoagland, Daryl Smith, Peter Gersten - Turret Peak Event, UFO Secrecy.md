@@ -324,7 +324,7 @@ Exactly.
 Where were you - I've got you.
 
 [00:21:59] Daryl Smith:  
-And but the main difference that kind of caught our attention was at first we thought the sound was just a lot of a cow or something rustling in the bushes. The only thing is it was a single sound that was brief and a very large cow with four legs going through a fairly dense forest with lots of leaves and lots of stuff wouldn't make a single sound like that.
+And but the main difference that kind of caught our attention was at first we thought the sound was just a cow or something rustling in the bushes. The only thing is it was a single sound that was brief and a very large cow with four legs going through a fairly dense forest with lots of leaves and lots of stuff wouldn't make a single sound like that.
 
 [00:22:25] Art Bell:  
 Gotcha.
@@ -1064,7 +1064,7 @@ And he's brilliant.
 And he's also very, very hardworking.
 
 [01:04:05] Peter Gersten:  
-So why not listen to him? Even if he's going to be wrong, I'd rather listen to him and at least be aware of what he's saying because it's coming a time. And I think he's been, especially if you speak to him, he's been right many, many, many more times than he's been wrong. And it's the same old story. Even and it doesn't even. I don't think it applies to Richard because I think he's right on in this particular case, at least as far as all Richard does is point you in a direction, and he tells you to go look. And why not look? It's the you know it's the best show in town. He backs it up with evidence.
+So why not listen to him? Even if he's going to be wrong, I'd rather listen to him and at least be aware of what he's saying because it's coming a time. And I think he's been, especially if you speak to him, he's been right many, many, many more times than he's been wrong. And it's the same old story. Even and it doesn't even. I don't think it applies to Richard because I think he's right on in this particular case, at least as far as all Richard does is point you in a direction, and he tells you to go look. And why not look? It's the best show in town. He backs it up with evidence.
 
 [01:04:40] Art Bell:  
 Yeah, and here's what I found. When scientists take him up on his offer, and they have many times, and even laymen who actually take the trouble to go and look at what Richard is talking about and really investigate what he's talking about, 99% of them come back and say, "Hey, I think there's something to it." His critics are the ones that will take a quick look at a photograph and go, "Richard's crazy as a loon," and case closed. They do no homework at all.

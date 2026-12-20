@@ -2136,7 +2136,7 @@ Hey, mega Roswells, Art.
 Thank you.
 
 [03:06:33] Caller 11:  
-Mister Alper. I'd like to thank you for stating your views here tonight. You know, I think are interesting. Some of it I can agree with, but I have a question. The way you described this, and I have experience in psychology, you seem to set this up like this is in our DNA, like it is a reflex.
+Mister Alper. I'd like to thank you for stating your views here tonight. You know, I think are interesting. Some of it I can agree with, but I have a question. The way you described this, and I have a degree in psychology, you seem to set this up like this is in our DNA, like it is a reflex.
 
 [03:06:52] Matthew Alper:  
 Correct.

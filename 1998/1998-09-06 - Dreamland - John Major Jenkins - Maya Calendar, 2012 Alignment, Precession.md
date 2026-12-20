@@ -302,7 +302,7 @@ So yeah, I guess I shouldn't have said metaphor. It's more like how we interpret
 Then you are telling me. I'm trying to grasp this. That in 2012 we will be in that alignment that only occurs once every 26,000 years.
 
 [00:34:50] John Major Jenkins:  
-Yes. Yeah. Yeah. Imagine that there's an etheric wind blowing forth from the galactic center, and the door that opens us to that etheric wind, which can offer the opportunity for growth, is the solstice doorway. So when the December solstice sun comes into convergence with the galactic center, and the Maya, way, were observing this convergence happening in the sky two thousand years ago. They were observing the December solstice sun slowly moving towards the Milky Way, and they were projecting forward to the year we call 2012 and calling it a time of rare alignment.
+Yes. Yeah. Yeah. Imagine that there's an etheric wind blowing forth from the galactic center, and the door that opens us to that etheric wind, which can offer the opportunity for growth, is the solstice doorway. So when the December solstice sun comes into convergence with the galactic center, and the Maya, by the way, were observing this convergence happening in the sky two thousand years ago. They were observing the December solstice sun slowly moving towards the Milky Way, and they were projecting forward to the year we call 2012 and calling it a time of rare alignment.
 
 [00:35:34] Art Bell:  
 But all right, here's a clincher question, not clincher perhaps, but interesting. How the hell would the Maya know? I mean, their calendar is only what 100 100 years BC or something. Uh huh. All right, so we're talking about a 26,000 year cycle of which the Maya only had a very very small portion to observe, cycles within cycles. But how would they know what would occur at the 26,000-year point, or how could they? Yeah. Even they weren't around twenty-six thousand. How could they even have mythology to deal with that?
@@ -422,7 +422,7 @@ This is Laura in Deltona, Florida.
 Hi, Laura.
 
 [00:50:26] Caller 1 (Laura):  
-Hi. Yeah, I was just hearing you talking about it. In Revelation in the Bible, it talks about a new earth and new heaven, and also there's prophecies about the 2,000 years after creation, with Jesus and so on. Every 2,000 years, we're coming up to it again. And just your comment: Is there any prophecies in the Mayans that indicated that there would be a you know a major turnover at our point two thousand years ago and now.
+Hi. Yeah, I was just hearing you talking about it. In Revelation in the Bible, it talks about a new earth and new heaven, and also there's prophecies about the 2,000 years after creation, with Jesus and so on. Every 2,000 years, we're coming up to it again. And just your comment: Is there any prophecies in the Mayans that indicated that there would be a major turnover at our point two thousand years ago and now.
 
 [00:51:04] Art Bell:  
 Yeah. In other words, I as I listen to you, John, one moment it sounds like you're talking about a spiritual awakening change, and then on the other, you're not ruling out a physical, a complete physical change. In other words, life ending and then again beginning.
