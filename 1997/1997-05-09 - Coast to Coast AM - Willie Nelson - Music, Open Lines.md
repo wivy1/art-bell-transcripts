@@ -433,7 +433,7 @@ You you love the road?
 Sure.
 
 [00:33:36] Art Bell:  
-Where is your wife? What part of the world? Texas. Texas. Bigger. She's listening to you.
+Where is your wife? What part of the world? Texas. Texas. Figure she's listening to you?
 
 [00:33:43] Willie Nelson:  
 Probably not. She she runs a Montessori school there in Texas, and and you know she's probably in
@@ -1032,10 +1032,10 @@ You like Amsterdam?
 Yes, beautiful, absolutely beautiful. West of the Rockies, you're on the air with Willie Nelson. How you doing?
 
 [01:01:18] Caller 5 (Daryl):  
-Hello, Willie. My name is Daryl, and I'm calling from Seattle, Washington, about as far across the coast across the United States as we can get apart from each other right now. But I feel so close to you. I feel like you are a father figure to me. got a pioneer spirit, man. You are what freedom is all about, and I really want to thank you for your stance on hemp because I'm a stone cold hempster. I call talk radio shows every day of my life, telling people that marijuana should be legal and that the farmers need this product, and we need to save our forests. And I was wondering, have you ever met with Woody Harrelson? Yeah, I
+Hello, Willie. My name is Daryl, and I'm calling from Seattle, Washington, about as far across the coast across the United States as we can get apart from each other right now. But I feel so close to you. I feel like you are a father figure to me. got a pioneer spirit, man. You are what freedom is all about, and I really want to thank you for your stance on hemp because I'm a stone cold hempster. I call talk radio shows every day of my life, telling people that marijuana should be legal and that the farmers need this product, and we need to save our forests. And I was wondering, have you ever met with Woody Harrelson?
 
 [01:01:54] Willie Nelson:  
-Know Woody. He's a good friend.
+Yeah, I know Woody. He's a good friend.
 
 [01:01:55] Caller 5 (Daryl):  
 Oh man, he is such a great guy too. You know, Woody Harrelson, you, I put you guys right up there with Mark Twain, man. I am so proud of you, and I will. I mean, when I see an eagle, I'm thinking about Willie Nelson.

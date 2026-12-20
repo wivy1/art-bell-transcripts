@@ -260,10 +260,10 @@ We're actually in the galactic suburbs, aren't we?
 Yes, we're about twenty five thousand light years from the core of the Milky Way.
 
 [00:29:13] Art Bell:  
-So we're way out there. I once saw a photograph with an arrow pointing to Earth and showing the rest of everything, and we're sort of way out here, not in the populated area at all. The equivalent, probably, of where I live out in the middle of the desert. All right, is do you both agree that NASA is a public agency? Yes, in
+So we're way out there. I once saw a photograph with an arrow pointing to Earth and showing the rest of everything, and we're sort of way out here, not in the populated area at all. The equivalent, probably, of where I live out in the middle of the desert. All right, do you both agree that NASA is a public agency?
 
 [00:29:35] Don Savage:  
-Fact, we're totally publicly funded.
+Yes, in fact, we're totally publicly funded.
 
 [00:29:39] Ray Villard:  
 I think you know the scientists I deal with. There's a tremendous interest to want to share their results with the public, and I think both Don and I find our jobs just so rewarding. I don't think we trade them for a minute. I mean, we live in such a tremendous time. This is a golden age of discovery, and wondrous things from Hubble and other telescopes are being uncovered daily, weekly almost, and it's wonderful to share this with the public.
@@ -410,10 +410,10 @@ Right. And we at that moment we took pictures, and we could resolve. Well, each 
 Thirteen miles per pixel. All right. Let me ask you both. It's been a long time since a man has walked on the moon. Why?
 
 [00:56:39] Don Savage:  
-Well, that's a question that's I think bigger than both of us certainly. Yeah. Right. We it's definitely not something that that is in the area of space science, which is the area that we work in. But I can tell you that you know we in NASA we we certainly are very very enthusiastic about exploring space and and want to get back out there and certainly look forward to getting the international space station up and running and hope that that could could lead to exploration of of the moon and Mars again and then open up a whole new era. But you know all of those things are are yet to come, yet to be funded and you know the first step in any exploration is to get the international space station up there and getting the kind of research about what we need to to know to exist and to live in in space for long periods
+Well, that's a question that's I think bigger than both of us certainly. Yeah. Right. We it's definitely not something that that is in the area of space science, which is the area that we work in. But I can tell you that you know we in NASA we we certainly are very very enthusiastic about exploring space and and want to get back out there and certainly look forward to getting the international space station up and running and hope that that could could lead to exploration of of the moon and Mars again and then open up a whole new era. But you know all of those things are are yet to come, yet to be funded and you know the first step in any exploration is to get the international space station up there and getting the kind of research about what we need to to know to exist and to live in space for long periods of time.
 
 [00:57:41] Art Bell:  
-Of time. All right, Don. I'm glad you mentioned that because I would like to ask you what you know, if anything, about the present status of Mir. And the American public has been very hearing very little about Mir. And I'm hearing behind the scenes that Mir has been very close to evacuation. That Mir is suffering all kinds of leaks, and I guess is aging, and that may yet have to be evacuated. Do you have any news on that? Well,
+All right, Don. I'm glad you mentioned that because I would like to ask you what you know, if anything, about the present status of Mir. And the American public has been very hearing very little about Mir. And I'm hearing behind the scenes that Mir has been very close to evacuation. That Mir is suffering all kinds of leaks, and I guess is aging, and that may yet have to be evacuated. Do you have any news on that? Well,
 
 [00:58:09] Don Savage:  
 The latest I heard, we have a mission, a space shuttle mission that will be going to to Mir. And let me look up the the date here. May 15th, we plan to dock with Mir, and we'll conduct five days of joint operations with with the the crew of Mir, astronaut Jerry Linenger, who's on board, Mir will he will then get on the space shuttle when they return.

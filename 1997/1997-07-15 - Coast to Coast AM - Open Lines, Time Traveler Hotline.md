@@ -217,10 +217,10 @@ Yes.
 Wonderful, love that song.
 
 [00:29:46] Art Bell:  
-Yeah, me too. Great pick.
+Yeah, me too.
 
 [00:29:47] Caller 3 (Jim):  
-Hey, Art, I was recently back in Austin, Texas, at my brother's house, and there's a I guess a buzz around town back there that there's some sort new type of animal resembling the chupacabra, like a cousin of the chupacabra. Have you by chance had anybody else call in about this particular?
+Great pick. Hey, Art, I was recently back in Austin, Texas, at my brother's house, and there's a I guess a buzz around town back there that there's some sort new type of animal resembling the chupacabra, like a cousin of the chupacabra. Have you by chance had anybody else call in about this particular?
 
 [00:30:12] Art Bell:  
 No, no, you're the first. First it's elves, now cousin of the chupacabra.
