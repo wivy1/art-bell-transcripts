@@ -937,7 +937,7 @@ Make them believe.
 All right, sir. Thank you.
 
 [01:22:38] Caller 10 (Glenn):  
-Good to talk to you.
+It's good to talk to you.
 
 [01:22:39] Art Bell:  
 Yep. Take care. They're not going to want to believe this. Not at all. I understand that. I mean, this is their first time through with us, right? So they're not going to want to believe this. There's going to be prejudice against it, but you know what? I look at this, and I see we did an experiment. One, the big one, was a two-part experiment. And I'll be damned if when you look at this graph, it is not the two parts are so obvious, so obvious. The timing is precise. The chance of just a random occurrence is one in a trillion, as far as I'm concerned. I don't know. This proves it, but it sure does introduce lots and lots of questions. East of the Rockies, you are on the air. Good morning.

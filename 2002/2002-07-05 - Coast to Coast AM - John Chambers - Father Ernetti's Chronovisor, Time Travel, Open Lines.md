@@ -107,7 +107,7 @@ Well, one quote from him was that in his opinion, no matter what else, Father Er
 Yeah, the thing is that that Father François Brune knew Ernetti well. As you know, he encountered him when Brune was very young. He was about twenty-three, and had been doing postgraduate. He was French, but had been doing some graduate studies in Rome, and hitchhiked up to Venice to have a look at the basilicas and bumped into Ernetti seemingly by chance. And they talked. Ernetti told him his story, and Father Brune was of course totally.
 
 [00:29:48] Art Bell:  
-His mind was blown. Why do you think? Why do you think Ernetti told him the story?
+His mind was blown. Why do you think Ernetti told him the story?
 
 [00:29:52] John Chambers:  
 I don't know. I don't know. Maybe he sensed something sympathetic in Brune. I don't know.
@@ -291,7 +291,7 @@ I don't know what to believe, Art. I know that François Brune he got brought ou
 Yes,
 
 [00:45:28] John Chambers:  
-She thought that she thought that maybe this this was not this was this was not genuine that Ernetti could have put it together. And she had offered certain little proofs for not proofs, but certain bits of evidence to suggest, very mildly, suggest that.
+She thought that maybe this was not genuine that Ernetti could have put it together. And she had offered certain little proofs for not proofs, but certain bits of evidence to suggest, very mildly, suggest that.
 
 [00:45:41] Art Bell:  
 All right, in other words, to say that Ernetti lied about all of this is what that would be saying.

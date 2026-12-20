@@ -128,7 +128,7 @@ Yeah, great name.
 Larry Muhoberac.
 
 [00:11:27] Art Bell:  
-You're right. They never go away. In other words, there are a lot of songs from the '50s and '60s, and you play them now, and oh, that sounds old. You know, you just. But your songs, no, they just never they never sound old.
+You're right. They never go away. In other words, there are a lot of songs from the '50s and '60s, and you play them now, and oh, that sounds old. You know, you just. But your songs, no, they just never sound old.
 
 [00:11:42] Nancy Sinatra:  
 Well, I got lucky. I hooked up with two brilliant people, Lee and Billy. And then, of course, in the booth we had an engineer named Eddie Brackett, who was superb. So it was a good team, a very good team. And it happens maybe if you're lucky once in your life.

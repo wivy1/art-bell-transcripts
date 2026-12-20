@@ -2206,7 +2206,7 @@ Hi, this is Bill in San Jose.
 Hi, Bill.
 
 [02:19:24] Caller 34 (Bill):  
-How you doing? I got a take on that NASA moving the Earth. Were they going to tell everybody to lean left so we'll shift our orbit? Move it back, have everybody lean right?
+How are you doing? I got a take on that NASA moving the Earth. Were they going to tell everybody to lean left so we'll shift our orbit? Move it back, have everybody lean right?
 
 [02:19:34] Art Bell:  
 Actually, if I recall properly, the plan is to get a gigantic rock headed toward the Earth, and it wouldn't actually hit the Earth. NASA would arrange to have it just graze our atmosphere. Oh man! In order to nudge us out of our present orbit and move us a little bit further away from the sun.

@@ -779,10 +779,10 @@ Really?
 Yes.
 
 [00:49:29] Art Bell:  
-Why would they propagate such losers? And by the way, looking at the present world situation, they must be profoundly disappointed in our behavior.
+Why would they propagate such losers? And by the way, looking at the present world situation, they must be profoundly disappointed in our behavior. One would think.
 
 [00:49:42] Joshua P. Warren:  
-One would think. One would certainly think. And well, I tell you what makes Lael's story even more peculiar is that he had a little shop in the vicinity called the Outer Space Rock Shop Museum, and he used the funds from this shop in order to do his research. In the back room of his shop, he had a small mummified body, which he claimed.
+One would certainly think. And well, I tell you what makes Lael's story even more peculiar is that he had a little shop in the vicinity called the Outer Space Rock Shop Museum, and he used the funds from this shop in order to do his research. In the back room of his shop, he had a small mummified body, which he claimed.
 
 [00:50:03] Art Bell:  
 What?
@@ -1928,7 +1928,7 @@ Yes.
 Oftentimes, it's negative, and of course, a death would qualify. And so, it's possible that you were visited by some spirit or entity or presence of some kind that manipulated that picture as a sign to you. And obviously, considering there's no conventional explanation, that would certainly be considered paranormal.
 
 [02:30:45] Caller 11:  
-Okay. Thanks very much. Again, like I said, it was I'm 32 years old, and it's the weirdest thing that's ever happened to me. And my girlfriend said she would have never believed it unless she was there. So,
+Okay. Thank you very much. Again, like I said, it was I'm 32 years old, and it's the weirdest thing that's ever happened to me. And my girlfriend said she would have never believed it unless she was there. So,
 
 [02:30:58] Art Bell:  
 Well, welcome to the world, sir. Thank you, and take care. Drive safely. East of the Rockies, you're on the air with Joshua P. Warren. Hi.

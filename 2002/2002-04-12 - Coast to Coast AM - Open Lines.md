@@ -1715,7 +1715,7 @@ Well, the truth is okay. Here's a couple things. People need to understand that 
 Well, but Ariel Sharon, on the other hand, is concerned about these people who keep strapping explosives onto their bodies and blowing themselves and a lot of Israelis up. Yeah, that's that is a problem, you know.
 
 [01:21:34] Caller 14 (John):  
-Yeah, well, we can I can get that, but I just like I just wanted to give you just a comparison. Like the idea there is, if you're Catholic and you live in Israel, you're forbidden to own property, so that's not a democracy, right? Or you have to be the only Jewish people can own property. So if you're not Jewish, you're not going to be owning any property. And as they progress through the confiscation of land, the people who own those houses and the property that is in contained in those houses, and in some cases, the history of the families go as far back as history takes us.
+Yeah, well, we can I can get that, but I just wanted to give you just a comparison. Like the idea there is, if you're Catholic and you live in Israel, you're forbidden to own property, so that's not a democracy, right? Or you have to be the only Jewish people can own property. So if you're not Jewish, you're not going to be owning any property. And as they progress through the confiscation of land, the people who own those houses and the property that is in contained in those houses, and in some cases, the history of the families go as far back as history takes us.
 
 [01:22:08] Art Bell:  
 Well, I'd say that both sides are at fault. I mean, certainly you can't condone blowing people up.
