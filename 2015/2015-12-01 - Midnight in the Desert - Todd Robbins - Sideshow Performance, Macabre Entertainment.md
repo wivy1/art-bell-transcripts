@@ -1802,7 +1802,7 @@ Okay, Todd, I'm curious about something about history that maybe you know. That 
 [02:15:19] Todd Robbins:  
 I've heard about this performer, and I don't know who it was. I'm sorry to say, but I have heard about this. I also heard that they would also do fortune telling-that you would write a question, the bird would go, and then bring back an answer for you know the question that you asked. And there are a number of people who have done trained bird acts like that, and it takes a great deal of patience, but when it's done and done right, I have an old friend who's an English ringmaster named Norman Barrett, who has basically it's like a dog act, which you'd see in a except it's with budgies, it's with parakeets, and it's just amazing what he's gotten them to do just by you know training them and spending endless hours. So I don't know who that was offhand.
 
-[02:16:08] Art Bell:  
+[02:16:08] Caller 8:  
 Do you know what kind of bird it was?
 
 [02:16:10] Todd Robbins:  

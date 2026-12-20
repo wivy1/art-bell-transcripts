@@ -966,7 +966,7 @@ And oh, okay. Let me turn off my radio.
 By all means.
 
 [01:43:02] Caller 18:  
-And this is our bill. I'm on the air right now.
+And this is Art Bell? I'm on the air right now?
 
 [01:43:06] Art Bell:  
 I sure hope so. Otherwise, we're in trouble. Okay,

@@ -1077,7 +1077,7 @@ Got that right.
 [02:19:46] Caller 8 (Ronald):  
 We are all- we are questioned out, and I started thinking about that a while ago, and I decided to write a book. And if I can say the name of the book, I'll say it.
 
-[02:19:54] Art Bell:  
+[02:19:54] Caller 8 (Ronald):  
 It's fine.
 
 [02:19:55] Caller 8 (Ronald):  
