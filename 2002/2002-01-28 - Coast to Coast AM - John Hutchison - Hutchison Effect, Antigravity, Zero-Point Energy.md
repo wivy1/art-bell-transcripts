@@ -131,7 +131,13 @@ Of most broadcast radios. That's right. And playing with these fields, I always 
 Now, I'm just curious. Before we move on, are you aware that the alleged Philadelphia experiment, which used large electromagnetic fields and rotating RF fields, actually actually has a lot of parallels to what you're talking to me about right now?
 
 [00:06:39] John Hutchison:  
-That's what I discovered in 1982 when Dr. Guy Obolensky suggested I fine tune the frequencies, and I'd start to get the same kind of effects as the Philadelphia experiment. Oddly enough, some of these things actually did happen. We had a whole building disappear in 1987 when I was with. What? I'm not kidding. A whole building. I did not see it myself. With my workers there who worked with Boeing, George Lissakis and Alexander Shereshevsky, from Russia, there, an insurance agent was to come down to insure the laboratory. Right. And basically, he came down and found no building, just an empty lot. So we questioned him about, you know, the surrounding area. What did you see when you came here? The address and everything went over and over and over again, and basically he got very upset and angry, saying you guys are trying to play a practical joke on me. I don't get it, and he just backed off and never came around again. No, I didn't see this happen, but my friends, of course, told me the story, and and other times, of course, on analysis of the eight millimeter film, the old style film by the Canadian government, they found that some of these metal samples would turn semi-transparent, and you could actually see through them and see the objects underneath them.
+That's what I discovered in 1982 when Dr. Guy Obolensky suggested I fine tune the frequencies, and I'd start to get the same kind of effects as the Philadelphia experiment. Oddly enough, some of these things actually did happen. We had a whole building disappear in 1987 when I was with. What? I'm not kidding. A whole building. I did not see it myself. With my workers there who worked with Boeing, George Lissakis and Alexander Shereshevsky, from Russia, there, an insurance agent was to come down to insure the laboratory.
+
+[00:07:17] Art Bell:  
+Right.
+
+[00:07:17] John Hutchison:  
+And basically, he came down and found no building, just an empty lot. So we questioned him about, you know, the surrounding area. What did you see when you came here? The address and everything went over and over and over again, and basically he got very upset and angry, saying you guys are trying to play a practical joke on me. I don't get it, and he just backed off and never came around again. No, I didn't see this happen, but my friends, of course, told me the story, and and other times, of course, on analysis of the eight millimeter film, the old style film by the Canadian government, they found that some of these metal samples would turn semi-transparent, and you could actually see through them and see the objects underneath them.
 
 [00:08:03] Art Bell:  
 All right, exactly. If you don't mind telling me, if you're willing to tell me exactly what were you applying when those effects began to occur? You were applying electrostatic voltage. You had a Tesla coil operating. Yes,
@@ -155,7 +161,13 @@ Getting in close to harmonic.
 7.5. Well, close. Yeah, close. I'm sorry, not an exact harmonic. I'm wrong. And what other frequency?
 
 [00:09:30] John Hutchison:  
-Five meg. Five. Five megahertz. Yeah, five megahertz. Now these are very fine, so fine that there's literally no sparks from them. Okay. They're so finely tuned with well with spark gap and also high capacitance and the other one was vacuum tube operated. So you get the high frequency in that.
+Five meg. Five. Five megahertz. Yeah, five megahertz. Now these are very fine, so fine that there's literally no sparks from them.
+
+[00:09:39] Art Bell:  
+Okay.
+
+[00:09:40] John Hutchison:  
+They're so finely tuned with well with spark gap and also high capacitance and the other one was vacuum tube operated. So you get the high frequency in that.
 
 [00:09:52] Art Bell:  
 Right, up at 14 megahertz.
@@ -311,7 +323,13 @@ Quite a bit. I had at least in equipment weight from that time period by the mov
 John, if I might ask, equipment of this magnitude would take some amount of financing to put together.
 
 [00:16:34] John Hutchison:  
-That it would. Now, if you were to to buy these things off the shelf, you'd be running into many many millions. Right. However, in Canada there is many scrap yards, surplus yards, where it seemed the stuff came to me. I'd go to one place called Conboy Electrical Machinery, and there I found almost an exact duplicate of the Colorado Springs Tesla transformer, Westinghouse 56 kva. Right. And basically they didn't want it, and they said they'd deliver it. They wanted to get rid of it. And over and over again, I set up a network where people told me, saying, "Well, we got a Siemens transformer, DC voltage, 200,000 volts." So people liked what you were doing, in other words, and as they heard about it, they made donations. They made donations of stuff. Basically, yeah, they they gave stuff and sometimes we had to purchase stuff, but it was very cheap. We had so much army surplus, so much other types of surplus, and the old wire, even back 100 years ago, let's say, was available in the scrapyards. Nobody wanted it except me. Except
+That it would. Now, if you were to to buy these things off the shelf, you'd be running into many many millions.
+
+[00:16:40] Art Bell:  
+Right.
+
+[00:16:41] John Hutchison:  
+However, in Canada there is many scrap yards, surplus yards, where it seemed the stuff came to me. I'd go to one place called Conboy Electrical Machinery, and there I found almost an exact duplicate of the Colorado Springs Tesla transformer, Westinghouse 56 kva. Right. And basically they didn't want it, and they said they'd deliver it. They wanted to get rid of it. And over and over again, I set up a network where people told me, saying, "Well, we got a Siemens transformer, DC voltage, 200,000 volts." So people liked what you were doing, in other words, and as they heard about it, they made donations. They made donations of stuff. Basically, yeah, they they gave stuff and sometimes we had to purchase stuff, but it was very cheap. We had so much army surplus, so much other types of surplus, and the old wire, even back 100 years ago, let's say, was available in the scrapyards. Nobody wanted it except me. Except
 
 [00:17:40] Art Bell:  
 You. All right, hold on, John, hold it right there. You've got to see this, folks, to my website artbell.com to program tonight's guest info and the videos. Seeing is believing. I'm Art Bell.
@@ -1121,10 +1139,22 @@ Okay. Can you recall the date that that made the front page of the Vancouver Sun
 February 22, 1990, approximately.
 
 [01:01:46] Art Bell:  
-February 22, 1990, about
+February 22, 1990.
 
 [01:01:49] John Hutchison:  
-That time. Okay. I got a copy of it, of course. Okay. I got a copy of it from a journalist when I was in Europe.
+About that time.
+
+[01:01:50] Art Bell:  
+Okay.
+
+[01:01:50] John Hutchison:  
+I got a copy of it, of course.
+
+[01:01:52] Art Bell:  
+Okay.
+
+[01:01:53] John Hutchison:  
+I got a copy of it from a journalist when I was in Europe.
 
 [01:01:56] Art Bell:  
 Do you have a copy of that article handy?
@@ -1993,7 +2023,13 @@ It worked. We did it for four and a half hours, so you ought to be able to.
 All right, John, are you going to take this up again, John, or have you had it?
 
 [01:39:18] John Hutchison:  
-Well, what I want to do is introduce it in the entertainment industry. Now, also a lot of filmmakers are after me to sign a contract for doing my whole life story, and I'm considering that also. By saying I've had it, in a way, I felt I feel a bit burned out, and I like my surplus electronics, and I had a lot of fun working on Navy ships, warships that were just a half a mile from here, and I would go down there and get electronics and study the ships. I was basically third in command of this for artificial reefs, and I was allowed to take anything off the ships. So, it's. I guess you need to get re-inspired. I think it'd be fun. What my main thing I always wanted to do was give a massive demonstration to one of the biggest U.S. networks to show this thing off to maybe ABC or NBC. Right. I got in a bit of a tussle with Triad Entertainment. I mentioned that that I would do that, and they didn't like that, and they started to give me some negative feedback on certain things when they aired the show.
+Well, what I want to do is introduce it in the entertainment industry. Now, also a lot of filmmakers are after me to sign a contract for doing my whole life story, and I'm considering that also. By saying I've had it, in a way, I felt I feel a bit burned out, and I like my surplus electronics, and I had a lot of fun working on Navy ships, warships that were just a half a mile from here, and I would go down there and get electronics and study the ships. I was basically third in command of this for artificial reefs, and I was allowed to take anything off the ships. So, it's. I guess you need to get re-inspired. I think it'd be fun. What my main thing I always wanted to do was give a massive demonstration to one of the biggest U.S. networks to show this thing off to maybe ABC or NBC.
+
+[01:40:23] Art Bell:  
+Right.
+
+[01:40:24] John Hutchison:  
+I got in a bit of a tussle with Triad Entertainment. I mentioned that that I would do that, and they didn't like that, and they started to give me some negative feedback on certain things when they aired the show.
 
 [01:40:38] Art Bell:  
 Okay, wildcard line. You're on the air with John Hutchison. Hello.

@@ -782,7 +782,7 @@ You know, I haven't found a whole lot of people who have a sort of who feel that
 How do you screen them?
 
 [01:33:39] David M. Jacobs:  
-Well, they fill out a questionnaire, and if they ultimately get through to me, I have them jump through all sorts of hoops and hurdles before they get to me. I talk with them usually for a couple of hours before they actually enter into my office, and I normally can tell pretty much whether this is a substantial person or whether this person is is got serious mental problems. I don't I try not to go forward with people like that because I don't we don't know how they can how they're going to handle things that might have happened to them and
+Well, they fill out a questionnaire, and if they ultimately get through to me, I have them jump through all sorts of hoops and hurdles before they get to me. I talk with them usually for a couple of hours before they actually enter into my office, and I normally can tell pretty much whether this is a substantial person or whether this person is is got serious mental problems. I try not to go forward with people like that because we don't know how they're going to handle things that might have happened to them.
 
 [01:34:10] Art Bell:  
 And they don't make the best evidence

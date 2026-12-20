@@ -599,7 +599,7 @@ Okay. And yes, man, there's nothing good about managed care. It's a nightmare. I
 What made you get into this profession anyway? In other words, you were suffering yourself. I mean, how did you transition?
 
 [00:46:38] Patch Adams:  
-I was a science nerd. I was always was going to be a doctor.
+I was a science nerd. I always was going to be a doctor.
 
 [00:46:44] Art Bell:  
 You were always going to be a doctor, even before you got ill. You wanted to be a doctor.
@@ -608,7 +608,7 @@ You were always going to be a doctor, even before you got ill. You wanted to be 
 Okay.
 
 [00:46:51] Art Bell:  
-All right. So that never-that's interesting. That never changed. You've got a lot of passion then.
+All right. So that's interesting. That never changed. You've got a lot of passion then.
 
 [00:46:57] Patch Adams:  
 I do.

@@ -1604,7 +1604,7 @@ Yeah, I really enjoy your show too. Quite entertaining.
 I actually interviewed Chuck a number of years ago.
 
 [02:17:20] Caller 8:  
-Did? Oh, I missed.
+You did? Oh, I missed.
 
 [02:17:22] Art Bell:  
 Didn't know that, huh?

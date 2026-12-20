@@ -533,7 +533,7 @@ I'm just out in the middle of the wilderness.
 Gotcha.
 
 [00:59:00] Caller 3 (Chuck):  
-Trying to know what was going on. I'm looking around. Holy mackerel! At least what's happening here?
+So I didn't know what was going on. I'm looking around. Holy mackerel! At least what's happening here?
 
 [00:59:06] Art Bell:  
 Yes.

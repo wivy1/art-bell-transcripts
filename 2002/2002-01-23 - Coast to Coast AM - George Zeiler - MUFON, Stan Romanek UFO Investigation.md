@@ -1618,7 +1618,13 @@ Hello. This is Dave from Oregon.
 Yes, Dave.
 
 [02:24:42] Caller 15 (Dave):  
-Well, I saw something strange down in Merlin. I'm not sure if it qualifies, but it was like a cloud, but it was sort of like rainbow color, you know. Yeah. It was sort of like, it didn't look three dimensional, like I just looked flat. So, have you ever heard of anything like that?
+Well, I saw something strange down in Merlin. I'm not sure if it qualifies, but it was like a cloud, but it was sort of like rainbow color, you know.
+
+[02:24:52] Art Bell:  
+Yeah.
+
+[02:24:52] Caller 15 (Dave):  
+It was sort of like, it didn't look three dimensional, like I just looked flat. So, have you ever heard of anything like that?
 
 [02:24:59] Art Bell:  
 Well, there are many, many reports, are there not, George, of things that are somewhere in between a UFO and a cloud, or UFOs in clouds, or UFOs that morph from clouds, and all kinds of combinations with clouds. All right.

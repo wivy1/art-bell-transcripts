@@ -2025,7 +2025,7 @@ And it makes me very curious because, like I said, I'm agnostic. Like the Who so
 Well, what little thing? The fact that one minute your father was alive and then he was not alive.
 
 [03:01:06] Caller 10:  
-Well, it's that we could all tell. We could all tell. You know, we're gathered, and then it's like, well, he's not here anymore. Let's go.
+Well, it's that we could all tell. We could all tell. You know, we're gathered around, and then it's like, well, he's not here anymore. Let's go.
 
 [03:01:15] Art Bell:  
 Well, you could tell what though. You could tell that the life force was leaving his body. Did you have some experience?

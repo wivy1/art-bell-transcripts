@@ -1025,7 +1025,13 @@ Well that it actually happened. Oh yeah, it actually on your show. Yeah, because
 Really?
 
 [00:56:52] Neil Slade:  
-He has to have someone else, at least one other person. But if there are more people, it's even better. In order for these abilities, he can't as much as bend a spoon when he's home alone. Okay. Really. However, when there are people around him that are either neutral, in other words, they don't believe or not believe. They're open to it, but you know, it's like they're not convinced. If they're neutral or if they believe that this is a possibility, he can then manifest the telekinetic energy and you know do the spoon bending and the watch bending and the metal bending.
+He has to have someone else, at least one other person. But if there are more people, it's even better. In order for these abilities, he can't as much as bend a spoon when he's home alone. Okay?
+
+[00:57:07] Art Bell:  
+Really?
+
+[00:57:07] Neil Slade:  
+However, when there are people around him that are either neutral, in other words, they don't believe or not believe. They're open to it, but you know, it's like they're not convinced. If they're neutral or if they believe that this is a possibility, he can then manifest the telekinetic energy and you know do the spoon bending and the watch bending and the metal bending.
 
 [00:57:32] Art Bell:  
 Okay, what does that say to you?
@@ -1289,7 +1295,13 @@ Imaginative behavior, creative behavior, right, intuition and logic,
 Right.
 
 [01:14:03] Neil Slade:  
-Now, right in the middle of the brain, there's an organ called the amygdala, and we focus, we visualize on that. And the amygdala is a little walnut-shaped part of the brain. It's about the size of the tip of your thumb, okay, and it's located about one inch inside each temple. You've got one amygdala for your left hemisphere and one amygdala for your right hemisphere. Okay, the amygdala is a gateway of the brain. It's connected to the frontal lobes and it's connected to the more primitive parts of the brain. Now, when you wake up in the morning, your reptile brain turns on. Absolutely. And you're suddenly conscious and awake. When you go to sleep at night, there's a little part in the brain.
+Now, right in the middle of the brain, there's an organ called the amygdala, and we focus, we visualize on that. And the amygdala is a little walnut-shaped part of the brain. It's about the size of the tip of your thumb, okay, and it's located about one inch inside each temple. You've got one amygdala for your left hemisphere and one amygdala for your right hemisphere. Okay, the amygdala is a gateway of the brain. It's connected to the frontal lobes and it's connected to the more primitive parts of the brain. Now, when you wake up in the morning, your reptile brain turns on.
+
+[01:14:41] Art Bell:  
+Absolutely.
+
+[01:14:42] Neil Slade:  
+And you're suddenly conscious and awake. When you go to sleep at night, there's a little part in the brain.
 
 [01:14:47] Art Bell:  
 My reptile brain does not yield forward progress until after at least two cups of coffee. I'm a reptile through two cups of coffee easily.

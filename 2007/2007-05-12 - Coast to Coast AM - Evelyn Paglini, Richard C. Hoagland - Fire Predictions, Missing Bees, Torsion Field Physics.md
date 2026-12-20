@@ -177,7 +177,7 @@ Are you still seeing that sort thing in front of us?
 Yes, I am. Yes, I am.
 
 [00:18:49] Art Bell:  
-I've got millions of people listening to this program, and not all of them, but a many of them, Evelyn, keep very, very careful track of predictions made by people like yourself. And of course, a lot of them are simply dumbfounded and astounded at what you've done to date over and over the last several years. But these last few have been just serious headshakers, Evelyn.
+I've got millions of people listening to this program, and not all of them, but many of them, Evelyn, keep very, very careful track of predictions made by people like yourself. And of course, a lot of them are simply dumbfounded and astounded at what you've done to date over and over the last several years. But these last few have been just serious headshakers, Evelyn.
 
 [00:19:18] Evelyn Paglini:  
 I keep getting it. I called the pet food recall. I said it was bread. I said the E. coli isn't over with. I said meat and poultry would be next, and it has been. I said it would get into the human.

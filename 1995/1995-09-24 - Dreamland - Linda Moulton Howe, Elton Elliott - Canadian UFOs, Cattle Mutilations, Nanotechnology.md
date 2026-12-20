@@ -641,7 +641,7 @@ Curious, you know, do you consider this a devolution or evolution of humanity?
 Mm-hmm. Good question.
 
 [00:48:36] Elton Elliott:  
-Well, that's a that's a very good question. A lot of it's going to depend upon a lot of it's going to depend upon what we do with this technology. Okay. Of I I think I think anything like this, like I said, that's this powerful, has the chance to be to be used by their by their ill gain or good gain.
+Well, that's a that's a very good question. A lot of it's going to depend upon what we do with this technology. Okay. Of I I think I think anything like this, like I said, that's this powerful, has the chance to be to be used by their by their ill gain or good gain.
 
 [00:48:53] Caller 4:  
 Okay,

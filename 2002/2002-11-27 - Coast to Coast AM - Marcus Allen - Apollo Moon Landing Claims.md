@@ -881,7 +881,13 @@ But more importantly, assuming that the astronauts were aware of the dangers, an
 What happened to Laika and what happened to the rodents?
 
 [01:10:01] Marcus Allen:  
-Right, Laika died within a few hours of launch. Oh, though that was not announced at the time. What was said at the time?
+Right, Laika died within a few hours of launch.
+
+[01:10:06] Art Bell:  
+Oh.
+
+[01:10:07] Marcus Allen:  
+Though that was not announced at the time. What was said at the time?
 
 [01:10:11] Art Bell:  
 Gosh, you know, I never heard that.

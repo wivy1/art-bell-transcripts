@@ -2397,7 +2397,13 @@ Hello.
 Going once. Yes. Hello.
 
 [02:43:09] Caller 16 (Mike):  
-Hello, my name is Mike. I'm calling from the Big One, KOGO, here in San Diego, California. Yes, sir. And I'm calling about the rocket man. Yes. Now, if if he could actually put the camera on the rocket so that we could see maybe the UFOs and the other stuff, and I'll listen off the air.
+Hello, my name is Mike. I'm calling from the Big One, KOGO, here in San Diego, California.
+
+[02:43:16] Art Bell:  
+Yes, sir.
+
+[02:43:17] Caller 16 (Mike):  
+And I'm calling about the rocket man. Yes. Now, if if he could actually put the camera on the rocket so that we could see maybe the UFOs and the other stuff, and I'll listen off the air.
 
 [02:43:32] Art Bell:  
 All right about the camera. Well,
