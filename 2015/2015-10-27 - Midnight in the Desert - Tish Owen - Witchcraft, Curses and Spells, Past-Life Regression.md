@@ -1418,7 +1418,7 @@ Yes.
 Okay, that was my thought, and also I had a question. My buddy Garrett wants to know if you can tell us a protection spell in detail.
 
 [01:24:57] Tish Owen:  
-Do I do we have time for that?
+Do I, do we have time for that yet?
 
 [01:24:59] Art Bell:  
 Yeah, okay. Yeah, sure. It's radio.

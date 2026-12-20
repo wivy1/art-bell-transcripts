@@ -634,7 +634,7 @@ No, it's a trick. Yeah, no, it's part of that trick. It's part of the thing. It'
 Seven.
 
 [00:47:11] Caller 11:  
-Ah, see, I knew that's what it was. And I do it again. All right, pick another one. You ready?
+Ah, see, I knew that's what it was. I'm going to do it again. All right, pick another one. You ready?
 
 [00:47:17] Art Bell:  
 I'm not going for something this lame twice.

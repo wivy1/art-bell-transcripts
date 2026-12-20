@@ -2237,7 +2237,7 @@ Hi, Randy.
 Hey, man! It's it is so good to have you back on the air. Thanks for coming back. We really missed you.
 
 [02:00:07] Art Bell:  
-Thanks. Good to be here.
+Thanks. It's good to be here.
 
 [02:00:10] Caller 28 (Randy):  
 Okay. Well, this will prompt the George Bush question.

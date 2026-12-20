@@ -830,7 +830,7 @@ Yeah.
 Honestly, I was here. I could hear you moving in the room. That was really strange. I could. All right, so one last question. Then I've got a million people who want to talk to you. With respect to the Large Collider, I did ask you about the possibility of a miniature black hole, as well as one that could eat us all. But I did not ask you about the possibility of either opening or discovering or communicating with another dimension.
 
 [01:41:53] Neil deGrasse Tyson:  
-Yes, you did ask, and I and we got distracted by the black holes.
+Yes, you did ask, and we got distracted by the black holes.
 
 [01:41:57] Art Bell:  
 Right.

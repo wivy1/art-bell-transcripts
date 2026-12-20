@@ -531,12 +531,21 @@ Right. Right?
 If you pick a stock that you end up predicting is going down, you can't buy it anyway. So,
 
 [00:54:50] Art Bell:  
-No, but actually, you really can make money either way, whether the market's going down or up doesn't matter as long as you know what to pick.
+No, but actually...
 
-[00:55:00] Paul H. Smith:  
-That's true. You can sell short if you've got the guts.
+[00:54:51] Paul H. Smith:  
+You don't lose money.
 
-[00:55:02] Art Bell:  
+[00:54:53] Art Bell:  
+You really can make money either way, whether the market's going down or up doesn't matter as long as you know what to pick.
+
+[00:55:00] Russell Targ:  
+That's true.
+
+[00:55:01] Paul H. Smith:  
+You can sell short if you've got the guts.
+
+[00:55:02] Russell Targ:  
 Sure.
 
 [00:55:03] Russell Targ:  

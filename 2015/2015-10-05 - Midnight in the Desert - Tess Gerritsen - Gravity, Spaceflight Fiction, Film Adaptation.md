@@ -1688,7 +1688,7 @@ Yes. Very quickly, let's go. Well, let's see where we're going. I think to Stock
 Hey, Art. This is Benny. How are you doing?
 
 [02:01:40] Art Bell:  
-Art's doing fine, sir.
+I'm doing fine, sir.
 
 [02:01:41] Caller 7 (Benny):  
 Good, good. Great show tonight.
