@@ -577,7 +577,13 @@ That's right.
 My address is P. O. Box eight one nine, Philomath, Oregon, and that spells P H I L O M A T H, Philomath, Oregon, nine seven three seven zero. I repeat it one more time. P O Box eight one nine, Philomath, Oregon, spelled P H I L O M A T H, Oregon nine seven three seven zero. My phone number is area five zero three nine two nine three five five seven. I'll repeat it one last time. Area five zero three nine two nine three five five seven.
 
 [01:08:55] Art Bell:  
-All right, well that ought to do it. Good luck. I hope you like being on the phone. I hope I can get some sleep. East of the Rockies, you're on the air with Greg Long.
+All right, well that ought to do it. Good luck. I hope you like being on the phone.
+
+[01:09:00] Greg Long:  
+I hope I can get some sleep.
+
+[01:09:01] Art Bell:  
+East of the Rockies, you're on the air with Greg Long.
 
 [01:09:04] Unknown Speaker 2:  
 Hi.
@@ -960,7 +966,10 @@ They are made of matter. That is, they're a form of energy. We can see them. We 
 So indeed, it's real. My conclusion is as far as whether it's a UFO phenomenon or not is that indeed it is a UFO phenomenon and that we don't understand what it is. It remains unidentified and unexplained.
 
 [01:44:03] Art Bell:  
-Good enough. In that case, it is a classic UFO.
+Good enough.
+
+[01:44:04] Greg Long:  
+In that case, it is a classic UFO.
 
 [01:44:06] Art Bell:  
 Good enough. Greg Long, give me your phone number very quickly one time.

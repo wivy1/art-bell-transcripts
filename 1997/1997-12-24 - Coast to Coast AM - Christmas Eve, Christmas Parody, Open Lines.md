@@ -181,7 +181,7 @@ Area 51 caller.
 Okay.
 
 [00:10:08] Caller 4 (Kane):  
-When is he going to be a guest? I was like asked about that.
+When is he going to be a guest? I would like him to ask about that.
 
 [00:10:12] Ramona Bell:  
 Okay.

@@ -1018,10 +1018,10 @@ I would never have made it out of the swimming pool. My, my heart would have sto
 Hello, this is Fritz from Phoenix.
 
 [01:17:30] Art Bell:  
-Hello, Fritz from. Well,
+Hello, Fritz from Phoenix.
 
 [01:17:32] Caller 4 (Fritz):  
-Mine is more like a statement. It's very unfortunate that we, the Western civilization, focus on the other side only on a large scale on Halloween. That's with fun and costumes.
+Well, mine is more like a statement. It's very unfortunate that we, the Western civilization, focus on the other side only on a large scale on Halloween. That's with fun and costumes.
 
 [01:17:44] Art Bell:  
 Ah, but Fritz, you know I do it all the time.

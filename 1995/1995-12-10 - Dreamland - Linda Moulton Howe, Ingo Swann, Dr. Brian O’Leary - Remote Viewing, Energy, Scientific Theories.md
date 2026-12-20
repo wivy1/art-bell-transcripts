@@ -770,7 +770,10 @@ Yes, good evening, Art. This is Rick from Springfield, Illinois, and I have to a
 Thank you.
 
 [01:17:17] Caller 6 (Rick):  
-You've been talking about a paradigm shift, and I think that Richard C. Hoagland is working on an incredible paradigm shift. He's trying to get a privately planned mission to go to the moon, unmanned mission to the moon. Right. And if his theories are about the objects on the moon were to be, you know, in people's living rooms on pay-per-view, that would create a paradigm shift. And I was just wondering what your thoughts are on that. All right, doctor.
+You've been talking about a paradigm shift, and I think that Richard C. Hoagland is working on an incredible paradigm shift. He's trying to get a privately planned mission to go to the moon, unmanned mission to the moon. Right. And if his theories are about the objects on the moon were to be, you know, in people's living rooms on pay-per-view, that would create a paradigm shift. And I was just wondering what your thoughts are on that.
+
+[01:17:44] Art Bell:  
+All right, Doctor?
 
 [01:17:45] Dr. Brian O'Leary:  
 Yeah, I would say that Hoagland's scenario is one of many, many parallel scenarios, any one of which might trigger the others.

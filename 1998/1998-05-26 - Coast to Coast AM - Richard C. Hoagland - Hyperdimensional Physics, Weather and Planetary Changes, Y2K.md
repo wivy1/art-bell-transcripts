@@ -929,7 +929,7 @@ The big guys, Jupiter, Saturn, Uranus, and Neptune, are controlling the show bas
 If this is true, then we should be able to observe geologic and volcanic and be able to match geologic and volcanic activity clearly with the sun cycles. And I don't reject that altogether, but I don't think that has been yet proven. In can you prove that?
 
 [01:11:10] Richard C. Hoagland:  
-Remember, you had a geologist, when Montserrat was about to blow,
+Remember, you had a geologist, a geophysicist on when Montserrat was about to blow?
 
 [01:11:16] Art Bell:  
 Sure.
@@ -983,7 +983,7 @@ The cycles that we, and to some extent we have been looking at, have been modula
 Yes,
 
 [01:17:52] Richard C. Hoagland:  
-Then those are also moving in orbit around the sun. Correct. Much more slowly, right? Much than the inner guys, right? Periods of time, measured in between thousands and perhaps tens of thousands of years, those configurations. Remember, the more mass of the planet and the farther away from the sun, in the angular momentum slash hyperdimensional model, the more influence that body will have on the events of the inner solar system.
+Then those are also moving in orbit around the sun. Correct. Much more slowly, right? Much than the inner guys, right? Which means over very long periods of time, measured in between thousands and perhaps tens of thousands of years, those configurations. Remember, the more mass of the planet and the farther away from the sun, in the angular momentum slash hyperdimensional model, the more influence that body will have on the events of the inner solar system.
 
 [01:18:24] Art Bell:  
 I must say I don't understand that, but okay. In other words, it seems to me the farther away, the less the influence.
@@ -1688,10 +1688,10 @@ Well, I was going to say From the Earth to the Moon. They didn't get as technica
 You know, I actually saw the first one, and then something happened, and I forgot to tape it or look at it every Sunday because you know life goes on.
 
 [02:05:51] Art Bell:  
-Okay, well they give one segment to Apollo thirteen, but they were very light on the technical side of
+Okay, well they give one segment to Apollo thirteen, but they were very light on the technical side of things.
 
 [02:06:00] Richard C. Hoagland:  
-Remember, they've turned everything off, and they've got their trajectory lined up, so they're going to enter the ocean or enter the atmosphere over the Pacific Ocean, and hopefully things work right. Right. They detected a mysterious shallowing of the trajectory. Remember that?
+Okay, on the way home, remember, they've turned everything off, and they've got their trajectory lined up, so they're going to enter the ocean or enter the atmosphere over the Pacific Ocean, and hopefully things work right. Right. They detected a mysterious shallowing of the trajectory. Remember that?
 
 [02:06:15] Art Bell:  
 Yes.
@@ -1811,7 +1811,7 @@ He kind of made right. He strongly urged photography of Cydonia, and he said it'
 Are you going?
 
 [02:13:30] Richard C. Hoagland:  
-Going to be able to go, but there is a group which is kind of spun off of the activists who have been involved in this called the Americans for Open Planetary Research, and they are going to be gathering at the gates of JPL between 10 a.m. and 5 p.m. on Saturday and Sunday, on the 30th and 31st of May. They need as much support as possible. They actually want a photo op at about 1 p.m. on Saturday afternoon, and they asked me if I would plug their rally to a thank NASA for the three photos of Cydonia we have, and to basically push them for as many more pictures between now and we can get to fulfill Dan Goldin's promise to John Holliman that he would continue taking pictures of Cydonia until everyone was satisfied.
+I'm not going to be able to go, but there is a group which is kind of spun off of the activists who have been involved in this called the Americans for Open Planetary Research, and they are going to be gathering at the gates of JPL between 10 a.m. and 5 p.m. on Saturday and Sunday, on the 30th and 31st of May. They need as much support as possible. They actually want a photo op at about 1 p.m. on Saturday afternoon, and they asked me if I would plug their rally to a thank NASA for the three photos of Cydonia we have, and to basically push them for as many more pictures between now and we can get to fulfill Dan Goldin's promise to John Holliman that he would continue taking pictures of Cydonia until everyone was satisfied.
 
 [02:14:25] Art Bell:  
 Well, everybody is not satisfied. There are some who would say Richard C. Hoagland never will be satisfied. Oh, but I'm not satisfied. So that's got to mean there are a lot of other people out there who also are not satisfied. So if he really said that, then they better keep going because the first picture of the face really sucked, as far as I was concerned, and that shaped world opinion. So I want more pictures. I mean, let's really settle it.
