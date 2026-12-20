@@ -14,7 +14,7 @@ Yeah, I am kind of on the northern slope of the Sandias at about sixty five hund
 Indeed, it is.
 
 [00:09:28] Richard C. Hoagland:  
-It is gorgeous. I am sitting here a mile and a half in the sky, looking at this gorgeous view, three sixty degrees, stars that will not quit, a quarter moon about to rise in an hour, and far to the southeast, about a quarter of the way around the world, are as we are starting this program this morning, the heliacal rising of Sirius in the dawn skies over Cairo, Egypt, over the Great Pyramid, the close of this 1,461-year Phoenix Sothic cycle that we discussed last week in Phoenix, Arizona, literally closes and begins. It's the arc or it's the beginning of the end and the end of the beginning.
+It is gorgeous. I am sitting here a mile and a half in the sky, looking at this gorgeous view, 360 degrees, stars that will not quit, a quarter moon about to rise in an hour, and far to the southeast, about a quarter of the way around the world, are as we are starting this program this morning, the heliacal rising of Sirius in the dawn skies over Cairo, Egypt, over the Great Pyramid, the close of this 1,461-year Phoenix Sothic cycle that we discussed last week in Phoenix, Arizona, literally closes and begins. It's the arc or it's the beginning of the end and the end of the beginning.
 
 [00:10:13] Art Bell:  
 So as we launch and before we launch, you heard what I had to say with regard to Phoenix. It's all blown up again, Richard, in the Phoenix newspapers. They're saying it's flares, and I thought we probably ought to get your reaction to that. It's hot in Phoenix.
@@ -530,7 +530,7 @@ I'm glad to say I finally made the connection.
 All right, we are all here. Richard, how do you want to proceed?
 
 [00:52:13] Richard C. Hoagland:  
-Well, let's do a segue here. Let's connect the dots between Egypt and a place about 15 million miles away called Mars. As you know, about a week or so ago, we were in Phoenix, Arizona, presiding over a set of symposia talking about a potential connection between Phoenix, Egypt, and the Pathfinder mission.
+Well, let's do a segue here. Let's connect the dots between Egypt and a place about 50 million miles away called Mars. As you know, about a week or so ago, we were in Phoenix, Arizona, presiding over a set of symposia talking about a potential connection between Phoenix, Egypt, and the Pathfinder mission.
 
 [00:52:34] Art Bell:  
 Yes.

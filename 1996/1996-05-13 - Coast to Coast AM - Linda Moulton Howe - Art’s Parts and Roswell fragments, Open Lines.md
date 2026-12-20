@@ -1031,10 +1031,10 @@ All right, take care. I make no predictions about it. Doctor Mitchell's presenta
 How are you, Art? Fine.
 
 [01:18:26] Art Bell:  
-Turn your radio
+Turn your radio off, sir.
 
 [01:18:26] Caller 26:  
-Off, sir. Yeah, so I turned it the wrong way. I have an idea about where the chupacabra came from.
+Yeah, so I turned it the wrong way. I have an idea about where the chupacabra came from.
 
 [01:18:32] Art Bell:  
 Okay.

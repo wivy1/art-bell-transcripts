@@ -2800,7 +2800,7 @@ All right.
 All right. Thanks.
 
 [03:27:50] Art Bell:  
-Thank you, and good night. I tend to agree with that assessment that there is, if there is a hereafter, that we generally determine our own fate, and that if we go to a hellish or negative place, that we are keeping ourselves there. That we literally determine our own faith. That we become our. That judgment is not so much from God as it is from our own from ourselves. Things that we either can forgive ourselves for or cannot forgive ourselves for. Random thoughts. A wildcard line. You're on the air. Hello.
+Thank you, and good night. I tend to agree with that assessment that there is, if there is a hereafter, that we generally determine our own fate, and that if we go to a hellish or negative place, that we are keeping ourselves there. That we literally determine our own fate. That we become our. That judgment is not so much from God as it is from our own from ourselves. Things that we either can forgive ourselves for or cannot forgive ourselves for. Random thoughts. A wildcard line. You're on the air. Hello.
 
 [03:28:33] Caller 18 (Paul):  
 How you doing, Art Bell?

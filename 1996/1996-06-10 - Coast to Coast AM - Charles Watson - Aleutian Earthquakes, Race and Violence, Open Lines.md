@@ -1909,10 +1909,10 @@ Hello.
 Is this Art?
 
 [01:54:37] Art Bell:  
-Yes. Turn your radio off, please. It's
+Yes. Turn your radio off, please.
 
 [01:54:39] Caller 19 (Paul):  
-Off. Okay. Well, I'm calling from Seattle, and I got a couple questions. One, I wanted to ask about Bill and his demon seeds.
+It's off. Okay. Well, I'm calling from Seattle, and I got a couple questions. One, I wanted to ask about Bill and his demon seeds.
 
 [01:54:51] Art Bell:  
 Well, they're not here yet. The only seeds I received are 500 pound pumpkin seeds.

@@ -287,7 +287,7 @@ Right.
 Are you now alone? Are they still there? Or have they passed on?
 
 [00:32:06] John Shepherd:  
-Yes, they passed on. My grandfather passed on in January of 1980, and my grandmother about eight six to eight years later, if I recall correctly, she passed on. So really, what happened there was my grandmother and I, after my grandfather passed on, decided to put our savings, our life savings, hers and mine, into this addition to the house.
+Yes, they passed on. My grandfather passed on in January of 1980, and my grandmother about six to eight years later, if I recall correctly, she passed on. So really, what happened there was my grandmother and I, after my grandfather passed on, decided to put our savings, our life savings, hers and mine, into this addition to the house.
 
 [00:32:28] Art Bell:  
 I can imagine it would take that.
