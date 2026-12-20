@@ -720,7 +720,7 @@ And that's sometimes why it's so tricky to distinguish that you're frankly in a 
 But all right, how did you gentlemen begin to be able to recognize that you were actually in a dream? Because it seems to me what you're doing is you're mixing your conscious with your unconscious, right?
 
 [01:12:49] Dominick Attisani:  
-Yeah. So for me, my very early experiences back in my teens were usually strikingly different experiences of reality. In those days, I would wake up in my dream, flying, flying over the bay in Long Island, New York, where I grew up.
+Yeah. So for me, my very earliest experiences back in my teens were usually strikingly different experiences of reality. In those days, I would wake up in my dream, flying, flying over the bay in Long Island, New York, where I grew up.
 
 [01:13:06] Art Bell:  
 I love-

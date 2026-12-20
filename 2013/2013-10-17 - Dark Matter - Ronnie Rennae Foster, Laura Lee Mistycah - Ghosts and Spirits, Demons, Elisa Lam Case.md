@@ -61,7 +61,7 @@ Oh, that sounds about right. I don't do dates real well, but that sounds about r
 We looked it up.
 
 [00:13:44] Ronnie Rennae Foster:  
-Okay.
+Okay, good.
 
 [00:13:46] Art Bell:  
 So, if you would please, in your own words, apparently I guess you called my producer last night with some very distressing news, and in your own words, would you tell us what happened, please?

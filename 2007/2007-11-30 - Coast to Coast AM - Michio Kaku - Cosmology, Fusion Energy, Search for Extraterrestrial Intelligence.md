@@ -1022,7 +1022,7 @@ Yeah, and they're not going to come looking for natural resources like in the mo
 So what? What? What evil intent does do you imagine possible?
 
 [01:46:03] Michio Kaku:  
-I think they might come out of curiosity. However, as I said before, we don't know their intentions. They will have been deterred from predators because predators are smarter than prey, and we shouldn't take the chance because you know there's only one Earth. So we shouldn't take the chance. So I think we should listen, and I think Carl Sagan and others who sent a disc containing our location with respect to the quasars in outer space, advertising our existence to alien life forms is premature. I don't think we should do that at all.
+I think they might come out of curiosity. However, as I said before, we don't know their intentions. They will have been descended from predators because predators are smarter than prey, and we shouldn't take the chance because you know there's only one Earth. So we shouldn't take the chance. So I think we should listen, and I think Carl Sagan and others who sent a disc containing our location with respect to the quasars in outer space, advertising our existence to alien life forms is premature. I don't think we should do that at all.
 
 [01:46:35] Art Bell:  
 Even our DNA, I think, was involved.
