@@ -1070,7 +1070,10 @@ And we believe that was a constant up until the mid-'80s is when we began seeing
 But even 7.8 to 9 hertz is a relatively large movement, indeed, in that short period of time.
 
 [01:39:26] Gregg Braden:  
-It is. You know, there's almost, and maybe you found this. I have not read your book, and maybe you found this with the people you were working with. There, almost universally, there seems to be a sense within people that time is speeding up. Have you found that in your?
+It is.
+
+[01:39:26] Art Bell:  
+You know, there's almost, and maybe you found this. I have not read your book, and maybe you found this with the people you were working with. There, almost universally, there seems to be a sense within people that time is speeding up. Have you found that in your?
 
 [01:39:40] Art Bell:  
 I've I found that. You see, every people aren't going to believe this, Gregg, but Gregg has not been a listener to the show. He might have heard a couple of tapes in the past or something. Is that right?

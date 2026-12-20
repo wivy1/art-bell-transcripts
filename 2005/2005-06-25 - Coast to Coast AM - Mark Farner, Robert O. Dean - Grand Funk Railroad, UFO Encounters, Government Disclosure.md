@@ -2324,7 +2324,7 @@ So then you wouldn't discourage them?
 No, I encourage them. As a matter of fact, on the website, my wife's website, which is `beyondzebra.com`, I've got a couple of recommended reading lists, which I've learned over the years and collected, and read, and you know, selected and material that I would recommend for these young people to get a hold of some of this material and read, inform themselves, learn all they can, because this is the greatest story in human history, and they've got to learn about it. They can't just let the government con them and lead them down the primrose path. They've got to inform themselves and research is the only answer.
 
 [02:14:23] Art Bell:  
-That's interesting. It's diametrically very different than what John Lear said to my audience. And he basically said, "Look, there's these things are true. There's nothing you can do. Forget it. Just enjoy life, enjoy your family, and don't worry about it."
+That's interesting. It's diametrically very different than what John Lear has said to my audience. And he basically said, "Look, there's these things are true. There's nothing you can do. Forget it. Just enjoy life, enjoy your family, and don't worry about it."
 
 [02:14:42] Robert O. Dean:  
 Oh, yeah. There's a lot you can do. Art. You can inform yourself. You can become knowledgeable. That knowledge takes away the fear.

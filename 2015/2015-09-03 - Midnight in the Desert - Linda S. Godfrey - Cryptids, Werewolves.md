@@ -821,7 +821,7 @@ It looked like a person, you said?
 Yeah, like out of the corner of my eye. I was really tired, so I don't, you know, I don't know what I saw, but I could have sworn it was on, it was on two legs, and it was probably about six feet tall or taller, and in the corner of my eye, I saw it, and what I thought I saw was a man wearing a gray sweatshirt with a hood on.
 
 [01:29:22] Art Bell:  
-Holy smokes! All right, listen to me. Let's have the rest of the story. I don't want to get. I don't want this hanging. So obviously, you would stop your car, right? I
+Holy smokes! All right, listen to me. Let's have the rest of the story. I don't want to get. I don't want this hanging. So obviously, you would stop your car, right?
 
 [01:29:32] Caller 4 (Abby):  
 I was too scared. I was in the middle of nowhere, and it was pitch black, and I didn't understand why someone would come out of the woods and run straight into my car when there's no traffic or anything. If they needed to cross the street, why would they wait until there was a car coming?

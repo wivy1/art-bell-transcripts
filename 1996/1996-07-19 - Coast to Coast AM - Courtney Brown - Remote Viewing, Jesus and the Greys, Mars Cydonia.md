@@ -960,7 +960,7 @@ Oh, yeah, we could resolve that if we had the manpower to just focus just on tha
 All right. Please ask Mr. Brown if he agrees with Ed Dames. Let me tell you what Ed Dames said. Two major things, Professor. One, that he saw massive numbers of babies dying, and the second, that he saw massive problems for life forms here on Earth due to the jet stream, literally coming down on deck and producing tremendous winds on Earth. These are things that he is he's certain of. Have your viewers seen anything that would suggest the same sort of thing?
 
 [02:00:40] Courtney Brown:  
-Well, let me say one thing. You know, very important for me to differentiate myself and what we're doing here at the Forest Side Institute and with what other people are doing because it's people can only speak for themselves. Understood. And and with regard to what other remote viewers have have done, understand that that our procedures that we have used that we're now using and teaching at the Forest Side Institute have evolved from the original military procedures, and that while the information can be gotten, there was nothing wrong with the military procedures, just that there's been innovation from that, and and I feel it's very important for your listeners to understand that if I say no, we haven't seen something, or something else. That doesn't mean
+Well, let me say one thing. You know, very important for me to differentiate myself and what we're doing here at the Farsight Institute and with what other people are doing because people can only speak for themselves. Understood. And and with regard to what other remote viewers have have done, understand that that our procedures that we have used that we're now using and teaching at the Farsight Institute have evolved from the original military procedures, and that while the information can be gotten, there was nothing wrong with the military procedures, just that there's been innovation from that, and and I feel it's very important for your listeners to understand that if I say no, we haven't seen something, or something else. That doesn't mean
 
 [02:01:34] Art Bell:  
 That it wasn't seen.
@@ -1345,7 +1345,7 @@ I'd like to ask Courtney Brown a question.
 Sure.
 
 [02:44:11] Caller 5:  
-My question is: I know Joe McMoneagle. I was at Monroe Institute. for two two different weeks, I'd like to find out phone numbers on how to get hold of his Parcide Institute.
+My question is: I know Joe McMoneagle. I was at Monroe Institute. for two two different weeks, I'd like to find out phone numbers on how to get hold of his Farsight Institute.
 
 [02:44:24] Art Bell:  
 Do you want to give that out, Doctor?
@@ -1372,13 +1372,13 @@ To
 Rather than leave a voice message. It's much better to actually write us at Farsight Institute, F A R S I G H T, one word. I like seeing far at PO Box four nine two four three four nine two four three. That's PO Box four nine two four three, Atlanta, Georgia three zero three five nine. Now that's zip Atlanta, Georgia three zero three five nine. The address for that is in the back of the book, Cosmic Voyage. And for people who are interested in remote viewing training, the very good first step is often just to get the book and ask us for an information packet, and we send it right out. And those people who do have internet access, of course, you can get immediate satisfaction by just zipping to our homepage.
 
 [02:46:07] Art Bell:  
-So, Doctor, you are right now at the home of the Olympics, which have just started underway. You have not taken a look at whether they're going to be safe, have you?
+So, Doctor, you are right now at the home of the Olympics, which have just gotten underway. You have not taken a look at whether they're going to be safe, have you?
 
 [02:46:17] Courtney Brown:  
-No, we haven't looked at that. You know, there's you have to understand there's so many projects and the things that are sort of current events happening right now. It's very hard, given the number of people we have trained so far to mobilize things for something like that. In the future, when there are literally more remote viewers and more projects going on, then we'll be able to do things like that. But at this current time, I'm just looking like everybody else is looking into television and wondering what's happening. All
+No, we haven't looked at that. You know, there's you have to understand there's so many projects and the things that are sort of current events happening right now. It's very hard, given the number of people we have trained so far to mobilize things for something like that. In the future, when there are literally more remote viewers and more projects going on, then we'll be able to do things like that. But at this current time, I'm just looking like everybody else is looking at the television and wondering what's happening.
 
 [02:46:45] Art Bell:  
-Right, east of the Rockies, you're on the air with Dr. Brown. Hi.
+All right, east of the Rockies, you're on the air with Dr. Brown. Hi.
 
 [02:46:49] Caller 6 (Mike):  
 Yes, hello. This is Mike in Lexington, Kentucky.
