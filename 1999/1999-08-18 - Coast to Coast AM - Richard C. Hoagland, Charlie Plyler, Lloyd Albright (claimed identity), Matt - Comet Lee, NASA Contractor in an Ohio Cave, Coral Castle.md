@@ -691,7 +691,7 @@ All right.
 Mm-hmm.
 
 [00:53:58] Richard C. Hoagland:  
-He sees this object, or folks around him privy to what's going on than he is see these objects. It's a confirmation, and he acts on that information and does what he did. We need to get other people to come forward and to own up to what NASA has known for some time. Apparently, this small group that's sitting on this information.
+He sees this object, or folks around him who are more privy to what's going on than he is see these objects. It's a confirmation, and he acts on that information and does what he did. We need to get other people to come forward and to own up to what NASA has known for some time. Apparently, this small group that's sitting on this information.
 
 [00:54:21] Art Bell:  
 Maybe.
@@ -2392,19 +2392,19 @@ It sure is. I tell you, and I've got to be up at eight in the morning, but I cou
 Sorry about that.
 
 [02:19:43] Caller 1:  
-Oh, no problem. This is fascinating. Some comments on what went on tonight,
+Oh, no problem. This is fascinating. So I do have some comments on what went on tonight.
 
 [02:19:48] Art Bell:  
 Please.
 
 [02:19:49] Caller 1:  
-You now?
+Should I make them to you now?
 
 [02:19:49] Art Bell:  
 Yes. Go.
 
 [02:19:50] Caller 1:  
-Yeah. Oh, I just think it's quite clear that from his conversation that he was throwing out some red herrings, the last ditch effort to sort of obfuscate the story.
+Yeah. Oh, I just think it's quite clear that from his conversation that he was throwing out some red herrings. It seemed like a last-ditch effort to sort of obfuscate the story.
 
 [02:20:04] Art Bell:  
 Yeah, you feel as we do. Apparently, I you know, and I'm sure he's a nice man, but

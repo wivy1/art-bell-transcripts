@@ -1185,10 +1185,10 @@ I think I have one half of it. I'll try and post it on my website.
 Really?
 
 [01:12:24] Nick Pope:  
-It's it. It has been released under freedom of information. I think there's one paper that we're still waiting for, but do
+It's it. It has been released under freedom of information. I think there's one paper that we're still waiting for.
 
 [01:12:31] Art Bell:  
-You know offhand who in the American government responded to that particular? You say it was done at the embassy level.
+Do you know offhand who in the American government responded to that particular? You say it was done at the embassy level.
 
 [01:12:38] Nick Pope:  
 I don't have the names, no. But I can check my own notes and see.

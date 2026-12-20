@@ -1604,10 +1604,10 @@ Yeah, and I think I did. Yeah, I did, or somebody that worked with him or someth
 Yeah, it's actually a question about the soul. Actually.
 
 [01:49:09] Art Bell:  
-Fire away. Go -
+Fire away. Go ahead.
 
 [01:49:10] Caller 15 (Michael):  
-Ahead. Yeah, he did. He did that that experiment with monkeys for about twenty or thirty years. I think he did it probably a total of ten times. And his goal, and he still is working on, even though he's retired from surgery. But his goal is to have that done with humans, because sometimes you have somebody who is brain dead, like Terri Schiavo, you know, the girl in Florida,
+Yeah, he did. He did that that experiment with monkeys for about twenty or thirty years. I think he did it probably a total of ten times. And his goal, and he still is working on, even though he's retired from surgery. But his goal is to have that done with humans, because sometimes you have somebody who is brain dead, like Terri Schiavo, you know, the girl in Florida,
 
 [01:49:30] Caller 15 (Michael):  
 And
@@ -2197,10 +2197,10 @@ Well, the Mass of John the Twenty Third, which is the mass that they use, is if 
 All right, caller.
 
 [02:18:04] Caller 26 (Brian):  
-Well, I'm not myself a member of the society, but the basic question remains: Who, in fact, has the authority to declare that a given pope is not, in fact, the pope? That's the $10 million question, and I
+Well, I'm not myself a member of the society, but the basic question remains: Who, in fact, has the authority to declare that a given pope is not, in fact, the pope? That's the $10 million question.
 
 [02:18:23] Rama P. Coomaraswamy:  
-Think the answer to that is fairly simple. The pope is free to walk away from the church. No one has to declare. If, for instance, I left the priesthood and I left the Catholic Church and became what have you, any one of the new age religions, I would be outside the church, and no one would have to come along and say, "I declare you outside the church." The Pope is a free has free will,
+Well, I think the answer to that is fairly simple. The pope is free to walk away from the church. No one has to declare. If, for instance, I left the priesthood and I left the Catholic Church and became what have you, any one of the new age religions, I would be outside the church, and no one would have to come along and say, "I declare you outside the church." The Pope is a free has free will,
 
 [02:18:55] Art Bell:  
 All right.

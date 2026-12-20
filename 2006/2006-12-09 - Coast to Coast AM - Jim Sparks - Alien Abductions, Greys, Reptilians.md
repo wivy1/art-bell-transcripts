@@ -1214,10 +1214,10 @@ So I stay away from that until it comes to me.
 Yeah, there was never any reference from them telepathically or any other way to indicate that they worshipped anything at all.
 
 [02:46:24] Jim Sparks:  
-Oh well, there was tricks. The you know they're again they're masters of deception as we would define deception, but it's whatever it takes for for them for us not to know they're there, for for their for their for their own reasons. So there there were times that they tried to come across to me to get me to cooperate as if they were some they themselves were angelical or spiritual or of God, and then the reverse they were of darkness or the devil and they were demons and this stuff. Well, I wasn't buying any of it, and that
+Oh well, there was tricks. The you know they're again they're masters of deception as we would define deception, but it's whatever it takes for for them for us not to know they're there, for for their for their for their own reasons. So there there were times that they tried to come across to me to get me to cooperate as if they were some they themselves were angelical or spiritual or of God, and then the reverse they were of darkness or the devil and they were demons and this stuff. Well, I wasn't buying any of it.
 
 [02:47:03] Art Bell:  
-Makes you a very good observer. Right, look, I've got a lot of people who want to ask you questions. Let's see if we can move through them fairly quickly. First time caller line, Annie from Kansas, you're on with Jim Sparks.
+And that makes you a very good observer. All right, look, I've got a lot of people who want to ask you questions. Let's see if we can move through them fairly quickly. First time caller line, Annie from Kansas, you're on with Jim Sparks.
 
 [02:47:17] Caller 7 (Annie):  
 Hi, Jim.

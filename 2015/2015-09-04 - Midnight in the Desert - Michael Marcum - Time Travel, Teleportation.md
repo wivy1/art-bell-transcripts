@@ -503,10 +503,10 @@ So, but I did make a couch disappear. But that's the weird part is basically a c
 Well, I what else could you possibly attribute a missing couch to?
 
 [00:29:41] Michael Marcum:  
-Well, I mean, at the time it disappeared, I had I did have a few friends over, and basically, I mean, we were had like a little party. Yeah, I mean, basically, it's like at first I thought they were playing a prank on me because they knew about at the time before the media caught wind of what I was doing, I only told like four or five, four or five of my closest friends about it. So, all
+Well, I mean, at the time it disappeared, I had I did have a few friends over, and basically, I mean, we were had like a little party. Yeah, I mean, basically, it's like at first I thought they were playing a prank on me because they knew about at the time before the media caught wind of what I was doing, I only told like four or five, four or five of my closest friends about it. So,
 
 [00:30:05] Art Bell:  
-Right. So, how did you get busted? Did they knock on the door suddenly? I mean, how did this happen? Did somebody else give you up?
+All right. So, how did you get busted? Did they knock on the door suddenly? I mean, how did this happen? Did somebody else give you up?
 
 [00:30:11] Michael Marcum:  
 What happened was basically a relative of a friend of mine. He's not exactly the basically a genius. He decided to take a BB gun. A friend of a friend of mine said basically loaned me his BB gun or whatever.
@@ -1025,10 +1025,10 @@ So, what at that point, Mike, you've got to. I'm sure you began to think we're i
 Well, I don't. At first, I didn't know if it was a if it was. See, that's the problem. Basically, when sometimes it took it took hours to find these things, and I don't know if that was because they were gone for hours, and they we just happened to now find them, or they basically we just found them. They were like gone that whole basically they were gone that whole time.
 
 [00:57:54] Art Bell:  
-I understand, right? I
+I understand, right?
 
 [00:57:56] Michael Marcum:  
-Mean the the smaller scale stuff what was happening basically they were basically disappeared and then they reappear again. So
+I mean, the smaller scale stuff what was happening basically they were basically disappeared and then they reappear again. So
 
 [00:58:05] Art Bell:  
 Right, so it's hard to tell if they ran from where they appeared.
@@ -2031,10 +2031,10 @@ More or less, I basically was in the same boat with somebody's house burning dow
 I imagine when you went back to the warehouse, I'm sure it was just a gigantic depressing moment.
 
 [02:09:53] Michael Marcum:  
-Oh yeah, I
+Oh yeah, I mean...
 
 [02:09:54] Art Bell:  
-Mean. Here's what I imagine. I imagine that perhaps either whoever owned the warehouse or perhaps the tenant that came to the warehouse after you disappeared literally had everything just dragged away somewhere and probably put in you know the junkyard. I hate to say that, but
+Here's what I imagine. I imagine that perhaps either whoever owned the warehouse or perhaps the tenant that came to the warehouse after you disappeared literally had everything just dragged away somewhere and probably put in you know the junkyard. I hate to say that, but
 
 [02:10:16] Michael Marcum:  
 Yeah, I mean while those electromagnets were yeah yeah probably they probably sold it for scrap and got quite a bit of money from it because there was a lot of copper in that. So I
@@ -2067,10 +2067,10 @@ Yeah, except for the new stuff. I would say so, and I, as I said, you know, many
 Oh, I don't know,
 
 [02:12:34] Caller 9 (Dimitri):  
-A bunch of transformers sitting around. And I was going to say tracking these people down wouldn't be that hard because obviously at some point, you know, there's someone's name that was attached to the lease or title. Yeah, of
+A bunch of transformers sitting around. And I was going to say tracking these people down wouldn't be that hard because obviously at some point, you know, there's someone's name that was attached to the lease or title.
 
 [02:12:46] Art Bell:  
-Course, of course. You know what else? You know what else is also possible, caller? That that is that somebody did know exactly what happened, and somebody came in who know knew what they were doing and took it all away.
+Yeah, of course. Of course. You know what else? You know what else is also possible, caller? That that is that somebody did know exactly what happened, and somebody came in who know knew what they were doing and took it all away.
 
 [02:13:01] Caller 9 (Dimitri):  
 Right. And then another thing I was going to ask is, whatever happened to the videotapes? I mean, I know obviously, you know, Michael doesn't know how to get a hold of any of these guys, but you know, you'd think that if something like this happened and someone got it on video, it it's bound to make its way to YouTube. I mean, I've checked all over. Okay.

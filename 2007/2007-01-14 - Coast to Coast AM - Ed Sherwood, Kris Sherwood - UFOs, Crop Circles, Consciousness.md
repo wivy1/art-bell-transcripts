@@ -200,10 +200,10 @@ All right, buddy. Have a good evening.
 Yeah, you have a good evening too, and and take care. I wonder. I wonder. I'll have to work on that. I can probably get those sounds on the air. I still have them here. In fact, they spent the eight months that I was in the Philippines here. Wildcard line one, Mike in Kentucky, you're on the air.
 
 [00:30:16] Caller 5 (Mike):  
-Yes, Art. Welcome back. Thank
+Yes, Art. Welcome back.
 
 [00:30:19] Art Bell:  
-You.
+Thank you.
 
 [00:30:20] Caller 5 (Mike):  
 A few months back, I heard something about an explosion on the moon, and I was wondering if you could maybe elaborate a little bit on that.
