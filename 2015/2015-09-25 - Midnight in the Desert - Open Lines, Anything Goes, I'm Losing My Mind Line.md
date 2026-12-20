@@ -1972,7 +1972,7 @@ Ah, well, that makes me feel better. Well, kind of good. And I just have a coupl
 Déjà vu is the sudden, intense feeling that you have been here before, or that you have done something before, or that, for example, you walk into a house and you say to yourself, "I know I've been here. I know." Maybe in a prior life. Maybe so. That's kind of déjà vu.
 
 [01:40:19] Caller 24 (Sharon):  
-Yeah, yeah. I don't. I'm. I don't really like it, but it doesn't happen that often.
+Yeah, yeah. I don't really like it, but it doesn't happen that often.
 
 [01:40:26] Art Bell:  
 But Sharon, you want to have some fun?
@@ -2314,7 +2314,7 @@ Oh. I do have a new. The things you're going to see on that channel, I'm telling
 It's `youtube.com/c/ArtBell51`.
 
 [01:56:17] Art Bell:  
-You think people really going to remember that?
+You think people are really going to remember that?
 
 [01:56:20] Caller 29 (Jazmunda):  
 Probably not.

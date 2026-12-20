@@ -552,7 +552,7 @@ I can only wish.
 Right. There is never a case in that state where you can affect anything physical, right?
 
 [00:53:46] Albert Taylor:  
-No, no, I haven't been able to, and I don't haven't heard or had any reports of anybody else being able to. But during the paranormal, of course, we have heard and seen video of non-physical consciousness moving objects. So let's say it's not impossible, but it doesn't seem to apply for to an astral traveler or an out-of-body experiencer.
+No, no, I haven't been able to, and I haven't heard or had any reports of anybody else being able to. But during the paranormal, of course, we have heard and seen video of non-physical consciousness moving objects. So let's say it's not impossible, but it doesn't seem to apply for to an astral traveler or an out-of-body experiencer.
 
 [00:54:12] Art Bell:  
 Well, when I interviewed Preston Dennett, I asked him what I asked you years ago, and I will ask again now. And that is, can anything go wrong? And is there anything dangerous about it? And his first reaction, like yours, was, "Oh no, nothing can ever go wrong. And if it does, you snap right back into your body like a rubber band that's just been let go of." Right? That's the answer.

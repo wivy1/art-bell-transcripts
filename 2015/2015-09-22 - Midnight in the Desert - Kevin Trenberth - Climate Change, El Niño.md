@@ -297,7 +297,7 @@ Not quite so much to that aspect. Most of them, and especially in the Gulf of Me
 Still scary. I mean, areas of the ocean where life just isn't. And I guess in the long run, we pretty much - man, that is - pretty much depends on the ocean for, well, gee, a lot of things, right?
 
 [01:05:21] Kevin Trenberth:  
-Well, yes. I mean, there are certainly major fisheries, and the health of the oceans - I mean, the oceans are so vast that we often think of them as being infinite and yet increasingly we are beginning to realize that that's not the case.
+Well, yes. I mean, there are certainly, there are major fisheries, and the health of the oceans - I mean, the oceans are so vast that we often think of them as being infinite and yet increasingly we are beginning to realize that that's not the case.
 
 [01:05:38] Art Bell:  
 At the beginning of the program, I asked you, Doctor, if climate change is now settled science. And again, I ask, is it settled science? I mean, yes, some disagree, but if you look across the spectrum of reputable scientists not connected to the fossil fuel industry in some way or another, is there pretty much universal agreement on what you're telling us tonight?
