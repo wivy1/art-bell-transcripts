@@ -502,7 +502,7 @@ Yes.
 I do indeed mean that.
 
 [00:53:35] Loyd Auerbach:  
-Yes, and we have we make a distinction in parapsychology between in locations that have seemingly recorded past events, which people, living people, are capable of replaying in their heads, and the actual discarnate or deceased person who's sticking around and either trying to communicate or just simply hanging out. So we call when we're talking about apparitions or cases with an apparition that would be an interactive person who has died, usually deceased person, versus the place memory. The location itself has memory. So, for example, Gettysburg, Gettysburg battlefield. People have reported, and I've talked to people back in the '80s. I talked to a lot of people who were extras on Ted Turner's Gettysburg miniseries shoot,
+Yes, and we have we make a distinction in parapsychology between in locations that have seemingly recorded past events, which people, living people, are capable of replaying in their heads, and the actual discarnate or deceased person who's sticking around and either trying to communicate or just simply hanging out. So we call when we're talking about apparitions or cases with an apparition that would be an interactive person who has died, usually deceased person, versus the place memory. The location itself has memory. So, for example, Gettysburg, the Gettysburg battlefield. People have reported, and I've talked to people back in the '80s. I talked to a lot of people who were extras on Ted Turner's Gettysburg miniseries shoot,
 
 [00:54:19] Art Bell:  
 Right?

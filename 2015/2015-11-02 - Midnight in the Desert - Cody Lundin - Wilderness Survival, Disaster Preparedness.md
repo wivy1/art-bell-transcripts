@@ -400,7 +400,7 @@ But right. But if someone asks you,
 It's a very personal question, but yeah.
 
 [00:37:02] Cody Lundin:  
-Are you wearing? Why do you wear pants, Art? Well, you know. So that's how I feel about the shoe thing. But if you wanted to train, you'd do it easy. You know, you'd start on you know, your kitchen floor, whatever, and then go out into a lawn. The beauty about Arizona, Nevada, you know, is it's hardcore. I mean, if you can go barefoot in Arizona, I've walked over some nasty stuff. And what fascinates me, even to this day, is I've gone barefoot all over the world, quite literally, and it's doable, you know, because people-
+Are you wearing? Why do you wear pants, Art? Well, you know. So that's how I feel about the shoe thing. But if you wanted to train, you'd do it easy. You know, you'd start on you know, your kitchen floor, whatever, and then go out into a lawn. The beauty about Arizona and Nevada, you know, is it's hardcore. I mean, if you can go barefoot in Arizona, I've walked over some nasty stuff. And what fascinates me, even to this day, is I've gone barefoot all over the world, quite literally, and it's doable, you know, because people-
 
 [00:37:34] Art Bell:  
 Obviously you did it. But again, my question is: for me, if I started out and I wanted to get to the point from where I am now, which is zero, to tough feet, we'll call a ten, how long out there walking in the desert?

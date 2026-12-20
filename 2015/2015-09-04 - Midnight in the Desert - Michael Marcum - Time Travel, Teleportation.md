@@ -1821,7 +1821,7 @@ Reality is a little bit different. So
 That's incredible, Mike. You would think that some government agency, DARPA, somebody.
 
 [01:57:26] Michael Marcum:  
-Yeah, I mean, you'd think. Yeah, you'd think. Yeah, Department Energy or DARPA. Yeah, really, actually, DARPA, because basically, they're. I mean, they fund all sorts of strange things. So yeah, you'd think they would be coming, like knocking on my door, checking hand. But nope, didn't happen.
+Yeah, I mean, you'd think. Yeah, you'd think. Yeah, Department of Energy or DARPA. Yeah, really, actually, DARPA, because basically, they're. I mean, they fund all sorts of strange things. So yeah, you'd think they would be coming, like knocking on my door, checking hand. But nope, didn't happen.
 
 [01:57:42] Art Bell:  
 If they were to come to you now. what would you would you cooperate with them or not?

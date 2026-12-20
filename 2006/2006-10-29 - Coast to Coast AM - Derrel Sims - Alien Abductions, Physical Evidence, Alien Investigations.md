@@ -544,7 +544,7 @@ I agree with you. They there was a CNN called, and they spent two days down here
 Oh no, no, no. Wait a minute. How do you win so easily?
 
 [01:27:38] Derrel Sims:  
-She said, well, what do you mean? I said, well, the problem is, I said you're asking me to debate, or And it was Budd Hopkins and David Jacobs. Myself, you're asking us to debate her viewpoints. I said her premise is incorrect. She's what do you mean? I said, well, she's assuming that everyone's asleep and they're having sleep paralysis. She said, yes. I said, young lady, I said I was abducted when I was hunting in a hot New Mexico desert at 16 years old. What kind of sleep paralysis do you think I was having in broad daylight? Do you know that over 60 percent of abductions occur in daylight or in waking times? I said her premise is incorrect.
+She said, well, what do you mean? I said, well, the problem is, I said you're asking me to debate—and it was Budd Hopkins and David Jacobs and myself—you're asking us to debate her viewpoints. I said her premise is incorrect. She's what do you mean? I said, well, she's assuming that everyone's asleep and they're having sleep paralysis. She said, yes. I said, young lady, I said I was abducted when I was hunting in a hot New Mexico desert at 16 years old. What kind of sleep paralysis do you think I was having in broad daylight? Do you know that over 60 percent of abductions occur in daylight or in waking times? I said her premise is incorrect.
 
 [01:28:22] Art Bell:  
 Okay, but you know, let me play devil's advocate for a moment.

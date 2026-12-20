@@ -1173,7 +1173,7 @@ I disagree. I think if reincarnation was explicit, people would be more mindful 
 Well, some would say it might take some of the sting out of the death penalty. Maurice, listen, I want to give you a quick chance. We're coming to the end of the program too quickly. We could go on and on. Your books, Maurice. If you could plug one and say it's the one I want you to read, which one?
 
 [02:34:42] Maurice Cotterell:  
-All of them. But try Jesus, King Arthur, and the Journey of the Grail. And just a small caution there: six of the color plates have been moved at the publishers. So if you can't see what I'm trying to say in six of the plates, you'll have to buy the hardback, the English version from `amazon.co.uk`, which is The Celtic Chronicles. But each of the books contains all of the information from the previous books, but they're all concerned with different civilizations. For example, the Mayas, Egyptians, the Peruvians, the Chinese, or the Celtic people.
+All of them. But try Jesus, King Arthur, and the Journey of the Grail. And just a small caution there: six of the color plates have been moved at the publishers. So if you can't see what I'm trying to say in six of the plates, you'll have to buy the hardback, the English version from `amazon.co.uk`, which is The Celtic Chronicles. But each of the books contains all of the information from the previous books, but they're all concerned with different civilizations. For example, the Mayas, the Egyptians, the Peruvians, the Chinese, or the Celtic people.
 
 [02:35:17] Art Bell:  
 All right, Maurice, we're out of time. That's it. I have got to go. We have got to go. So, Maurice, thank you for being here. We will obviously do it again, my friend. It's been great.

@@ -1121,7 +1121,7 @@ I tend to believe, Art, that they have replicated it. I get signals and messages
 What do you mean they don't exist?
 
 [01:32:22] John Hutchison:  
-They just-you cannot contact them. They deny they were ever here, and I'm trying to go through the Freedom Information Act to the Canadian government.
+They just-you cannot contact them. They deny they were ever here, and I'm trying to go through the Freedom of Information Act to the Canadian government.
 
 [01:32:31] Art Bell:  
 These would be people who observed your experiments. Suddenly, well, no, we weren't-
