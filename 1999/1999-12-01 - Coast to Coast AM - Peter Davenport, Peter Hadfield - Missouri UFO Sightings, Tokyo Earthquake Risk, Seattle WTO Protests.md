@@ -653,11 +653,9 @@ That's right.
 You know, we now know that, for example, there was no danger of a meltdown of any kind. But that was certainly not the case on that particular evening, there was speculation that you know this could result in a meltdown, that it could be potentially very serious, and I took it as serious because the Japanese had never ever applied for American help in any kind of disaster. They didn't apply for American help in the Kobe earthquake or when a jumbo jet crashed in I think 1985, when they could have asked the Americans to step in and quite easily use their helicopters and other strategic facilities that they had to rescue people. They didn't do that then, and so for them suddenly to do this over this nuclear accident gave it a new perspective, and we were certainly worried when we did see the expression on the president's face.
 
 [01:05:14] Art Bell:  
-Precisely, and and I thought, oh God, you know, if he's saying that now, right out of the box, then it's probably even worse than we think. Fortunately, I guess it did get under control, didn't
+Precisely, and and I thought, oh God, you know, if he's saying that now, right out of the box, then it's probably even worse than we think. Fortunately, I guess it did get under control, didn't it?
 
 [01:05:26] Peter Hadfield:  
-It?
-
 It did eventually, and it was very difficult to know exactly how they were doing it because we were getting reports that they were going to take away the cooling water, and that would stop or slow down the the fission reaction. Now it was very difficult at first to see how that would happen because the danger was, of course, you take away the cooling water, you know, would the thing overheat? But it wasn't until the following day when we had a detailed explanation at a news conference as to how that worked that it became quite obvious. You know, I I write a lot of science, and and so you know, I understand exactly how fission, nuclear fission, works. But at the time, it certainly wasn't clear. And I think one of the troubles is if the government doesn't give you enough information, a lot of stuff is going to fill that vacuum, and a lot of it is going to be wrong.
 
 [01:06:14] Art Bell:  

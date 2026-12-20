@@ -1682,10 +1682,10 @@ Right. And you know, I like the way you put it earlier, which is what caused me 
 Your God can move a bigger rock, right?
 
 [02:40:38] Caller 8 (Dave):  
-He wants me to grow up. He wants me to be. He gave me a brain. He wants me to use it, and he wants me to come become responsible for myself. In essence, what he wants me to be is like him. And you know, the God written in like the Book of Jonah, this bloodthirsty killer, and the Book of Job, and you know, this crazy madman who kills a man's family to win a bet with the devil. You know who can believe in love a being like that? So
+He wants me to grow up. He wants me to be. He gave me a brain. He wants me to use it, and he wants me to come become responsible for myself. In essence, what he wants me to be is like him. And you know, the God written in like the Book of Jonah, this bloodthirsty killer, and the Book of Job, and you know, this crazy madman who kills a man's family to win a bet with the devil. You know who can believe in love a being like that?
 
 [02:41:07] John Hogue:  
-I don't think God's a psychotic. So I can't imagine that's what he really did.
+So I don't think God's a psychotic. So I can't imagine that's what he really did.
 
 [02:41:10] Caller 8 (Dave):  
 Exactly. These are just these are things written by men to control masses. That's what I think.

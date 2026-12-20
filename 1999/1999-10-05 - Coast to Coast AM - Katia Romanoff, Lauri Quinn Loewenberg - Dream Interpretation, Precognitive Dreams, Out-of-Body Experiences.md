@@ -1910,10 +1910,10 @@ I mean, oh, I've had out of body experiences. I've seen objects appear and disap
 Why would somebody call you a mentally ill for that?
 
 [02:25:32] Caller 11 (David):  
-Well, because you're talking to a medical doctor instead of a talk show host. Well, from their standpoint, I mean, and that's another. That's another. In other words,
+Well, because you're talking to a medical doctor instead of a talk show host. Well, from their standpoint, I mean, and that's another. That's another.
 
 [02:25:43] Art Bell:  
-You went in like your family doctor, and he gave you a referral to a psychiatrist.
+In other words, you went in like your family doctor, and he gave you a referral to a psychiatrist.
 
 [02:25:46] Caller 11 (David):  
 Well, I was trying to be a priest, and then they sent me over to be checked out. And anyway, that's just my journey. Okay, that's my little patch in life. Okay, and whatever. Anyway, part of it is that I ended up marrying a woman who is a lot. It's a really seriously troubled woman, and part of what I learned is that a person can ask to take on the burdens of another person. And so, one of my little prayers was to take as much of her pain silently as I was able to handle. And another thing I learned over the years, and that involves dreams, and like to see if this is still the idea, is that a dream that's painful enough to wake you up is in fact a nightmare by definition, and that you only remember the dreams that you wake up during. So you basically only remember your nightmares, ladies. I don't know if that's true or not.

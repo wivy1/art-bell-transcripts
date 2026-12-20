@@ -1011,10 +1011,10 @@ It is reality. And
 But let me go back to the evolutionary path.
 
 [01:51:27] Art Bell:  
-All right. Before we get back into the evolutionary path, here's the difference. Do you remember back in the Carter days? You old enough to remember Jimmy Carter? Oh
+All right. Before we get back into the evolutionary path, here's the difference. Do you remember back in the Carter days? You old enough to remember Jimmy Carter?
 
 [01:51:36] Charles Ostman:  
-Yeah, no, I was actually remember Jimmy Carter. You
+Oh yeah, no, I was actually remember Jimmy Carter. You
 
 [01:51:39] Art Bell:  
 Remember? Yeah, I did. Sure. You remember when we were having all our people kidnapped in Tehran? Oh yeah. We whined and cried, and we had a useless, horrendous operation trying to get them out. Very much. In the end, Ronald Reagan had to get in offices and say, "Look, release them, or we're going to kick you and your friends into next Sunday, and they got cut loose on election night. Remember that?

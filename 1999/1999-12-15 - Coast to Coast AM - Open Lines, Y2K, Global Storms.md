@@ -1821,10 +1821,10 @@ Apparently,
 He was going to, and he's going to hold up signs, calling me the Antichrist, and he's going to, and he's going to make a fool out of me.
 
 [02:06:20] Caller 20:  
-Exactly. Uh huh. Exactly. You know, I get your newsletter, and I, here in Canada, we get a lot of the stuff that's been recycled, like a year or two years down the road, and you know, it's nice to hear a live program once in a while, especially when I'm making donuts every night. I put it on, I hear you. Well, you know,
+Exactly. Uh huh. Exactly. You know, I get your newsletter, and I, here in Canada, we get a lot of the stuff that's been recycled, like a year or two years down the road, and you know, it's nice to hear a live program once in a while, especially when I'm making donuts every night. I put it on, I hear you.
 
 [02:06:41] Art Bell:  
-People are able to judge things for themselves, and they will see me, and then they will see Curtis and his beret bunch holding up signs, calling me the Antichrist, and they'll make their own judgments about who is the idiot.
+Well, you know, people are able to judge things for themselves, and they will see me, and then they will see Curtis and his beret bunch holding up signs, calling me the Antichrist, and they'll make their own judgments about who is the idiot.
 
 [02:06:56] Caller 20:  
 Well, I think so myself because a lot of things that you air on the air is actually a lot of truth there, and you know it's refreshing to hear somebody in the states that actually can come on the air and say exactly what's going on around the world, not only in the states but around the world.
