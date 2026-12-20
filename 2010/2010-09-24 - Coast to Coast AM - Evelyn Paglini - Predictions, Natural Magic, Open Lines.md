@@ -629,7 +629,7 @@ Everything has a vibration.
 I know. For example, you use different colored candles, right?
 
 [01:15:23] Evelyn Paglini:  
-Yes. You will use a specific color in order to get a result. And so, like, say, you wanted to draw or attract love or stimulate, strengthen energy, you'd use the color of red.
+Yes. You will use a specific color in order to get a result. And so, like, say, you wanted to draw or attract love or stimulate strength and energy, you'd use the color of red.
 
 [01:15:38] Art Bell:  
 Yes.

@@ -601,7 +601,7 @@ Yeah. Well, an extrasensory kind of connection. Although we tell people that we 
 [00:52:43] Unknown Speaker 10:  
 Right.
 
-[00:52:44] Unknown Speaker 7:  
+[00:52:44] Linda Jamison:  
 And most twins, they have a connection or a bond with each other. If one of them hurts their ankle, the other is in pain, no matter how far away they are. I know twins that one twin had a baby, and the other one was the one that felt the labor pains.
 
 [00:53:00] Art Bell:  

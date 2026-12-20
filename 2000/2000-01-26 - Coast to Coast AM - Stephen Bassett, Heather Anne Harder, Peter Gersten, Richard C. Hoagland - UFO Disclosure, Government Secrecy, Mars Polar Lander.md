@@ -1925,7 +1925,7 @@ Yeah,
 Go ahead.
 
 [02:37:49] Caller 3 (Larry):  
-Okay, the first question is about the mission Pathfinder, because we doesn't seem to have the result of what what the experiment they made there.
+Okay, the first question is about the mission Pathfinder, because we don't seem to have the result of the experiment they made there.
 
 [02:38:05] Richard C. Hoagland:  
 Well, there were published documents. There's a book written by Golombek of National Geographic on the mission. There are a variety of pictures, overwhelming numbers of pictures on the on the official website. What's peculiar, if you look at the book and you look at the website, is that all the photographs are very peculiarly fuzzy, and they change from the initial images that came down live on the CNN link. And I've done extensive presentations on our website, enterprisemission dot com. There are a lot of pristine images, including some that we got directly from CNN before they mysteriously changed as part of the official NASA website.

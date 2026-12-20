@@ -1010,7 +1010,7 @@ And what project are you going to cut? Well, there we were.
 Well, that seems like a satisfactory answer then, but not now.
 
 [01:10:55] Lyn Buchanan:  
-No, it's not. And in fact, the well, I was in Lower Manhattan on 9/11, on the morning of 9/11. It's four blocks from the building, standing there watching it fall, and when I finally made it back home, about two weeks later. I was still so angry, and I contacted the people that I knew personally who would be handling the task that we're going to be given. I'm picking words here carefully, and
+No, it's not. And in fact, the well, I was in Lower Manhattan on 9/11, on the morning of 9/11. It's four blocks from the building, standing there watching it fall, and when I finally made it back home, about two weeks later. I was still so angry, and I contacted the people that I knew personally who would be handling the tasks that were going to be given. I'm picking words here carefully, and
 
 [01:11:37] Art Bell:  
 You contacted some old friends.
@@ -1547,7 +1547,7 @@ So, I mean, the question's there. How could something so momentous be missed?
 I wish I had an answer. I keep kicking myself, you know. Why didn't I sit down and figure something out? I'm not sure that anybody would have done anything about it if I had. But at the same time, I keep kicking myself, thinking, you know, surely I could have gotten this. Surely I could have found something out.
 
 [01:49:35] Art Bell:  
-No, but there is no question, Lyn, that if you had gone ahead and remote viewed that with an eye toward your trip to New York, and then you had written it down, or you know, had witnesses that you said this was in our immediate future, you'd be well, I don't know what you'd be right now. You'd probably be behind a closed door somewhere in some government building or something. And you probably have been questioned a whole lot. A lot of things would happen to you, I suppose.
+No, but there is no question, Lyn, that if you had gone ahead and remote viewed that with an eye toward your trip to New York, and then you had written it down, or you know, had witnesses that you said this was in our immediate future, you'd be well, I don't know what you'd be right now. You'd probably be behind a closed door somewhere in some government building or something. And you'd probably have been questioned a whole lot. A lot of things would have happened to you, I suppose.
 
 [01:50:11] Lyn Buchanan:  
 However, to be fair about that, there have been other instances where we have been tasked and have come up with information that would show that something was about to happen, and we have turned it in. And as a result of taking action on it, the thing didn't happen. And it gets back to the problem, like you were talking about earlier.
@@ -1682,7 +1682,7 @@ This was many, many, many centuries ago. I mean, this is not recent history.
 I understand. Do you have any sense of what happened to Mars?
 
 [01:58:28] Lyn Buchanan:  
-Basically, the climatic changes cause catastrophic changes in the ecosystem, and it wouldn't support life anymore.
+Basically, the climatic changes caused catastrophic changes in the ecosystem, and it wouldn't support life anymore.
 
 [01:58:38] Art Bell:  
 Yes, one of the reasons that a lot of people don't like that scenario is because you get headlines like I'm looking at right now in Nature came out today. It was on CNN today. The headline is "Climate Change Extinction: A Threat to 25% of Animals." And what they're basically saying is that our climate here on Earth is changing so quickly right now that unless something changes, a quarter of all species on Earth will be extinct, perhaps within our lifetimes.
@@ -1754,7 +1754,7 @@ Those are the relevant phone numbers, and shortly we're going to begin taking ca
 I don't believe it is. I think that was more of a natural thing, but we haven't we really didn't look into causes to find that out.
 
 [02:07:14] Art Bell:  
-Well, I mean, it's such a the atmosphere was virtually stripped away. The water, such as it was above the planet, if it's there, is still there as below the planet, or whatever. I mean, that's extremely radical, and there's no large life walking around anymore, so something pretty traumatic had to have happened.
+Well, I mean, it's such a the atmosphere was virtually stripped away. The water, such as it was above the planet, if it's there, it's still there, it's below the planet, or whatever. I mean, that's extremely radical, and there's no large life walking around anymore, so something pretty traumatic had to have happened.
 
 [02:07:34] Lyn Buchanan:  
 I guess it could have been the same thing that happened, you know, when they think the planet Venus is what stopped the Earth's rotation that one day in biblical history, and that may have stripped an atmosphere away. I don't think there's a way to know scientifically.
@@ -1853,7 +1853,7 @@ Yes, let me give you an illustration. One of my students had been wanting to hav
 Do you believe, had you let it go, do you believe it would have brought physical death?
 
 [02:17:52] Lyn Buchanan:  
-Oh no, he would have passed out completely, and then the fainting would have broken him from the target, and he would regain consciousness.
+Oh no, he would have passed out completely, and then the fainting would have broken him from the target, and he would have regained consciousness.
 
 [02:18:04] Art Bell:  
 Okay.

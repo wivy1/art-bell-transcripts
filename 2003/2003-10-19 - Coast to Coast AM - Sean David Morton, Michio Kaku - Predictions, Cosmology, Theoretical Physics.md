@@ -1607,7 +1607,7 @@ What would what process would have been underway that would make it too late?
 Well, at a certain point, we're going to hit the point of no return. That is, we'll be dumping so much carbon dioxide in the atmosphere that to reverse it, would require a wrenching of the whole economy of the planet Earth. In which case, we would have depressions and riots and things, and I think that right now we're getting to the point where the nations of the earth are beginning to realize how dangerous this is. However, you know, the president of the United States is an oilman, and you know, oil people don't think that this is a crisis at all.
 
 [02:16:45] Art Bell:  
-Oh, I know. What would happen if it became the runaway stage? If greenhouse gases, there is a runaway point.
+Oh, I know. What would happen if it became the runaway stage? If greenhouse gases, there is a runaway point, isn't there?
 
 [02:16:53] Michio Kaku:  
 Well, I think we're talking about the melting of you know Alaska. The Florida coastline will be dramatically different than it is now, with large parts of Florida underwater. New Orleans.

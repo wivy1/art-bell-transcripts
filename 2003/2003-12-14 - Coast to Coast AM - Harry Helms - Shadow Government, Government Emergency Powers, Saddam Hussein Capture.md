@@ -95,7 +95,7 @@ Directly, I mean, did you talk to Richard since the capture of Saddam?
 Not in person, but I heard one of his presentations at-
 
 [00:09:01] Art Bell:  
-Yes, but you could not. All right. Well, that's enough of that. There's no way he could have heard a presentation by Richard Hoagland since Saddam's been captured. So therefore, that couldn't have been. There's just no way. I know for a fact because I talked to Richard, and he will be lucky, and will be lucky if he gets here tomorrow night. He's got the flu, and so he wouldn't have communicated with Richard. Saddam, the alien negotiator. East of the Rockies, you're on the air. Hello.
+Yes, but you could not. All right. Well, that's enough of that. There's no way he could have heard a presentation by Richard Hoagland since Saddam's been captured. So therefore, that couldn't have been said. There's just no way. I know for a fact because I talked to Richard, and he will be lucky, and will be lucky if he gets here tomorrow night. He's got the flu, and so he wouldn't have communicated with Richard. Saddam, the alien negotiator. East of the Rockies, you're on the air. Hello.
 
 [00:09:33] Caller 3 (Wade):  
 Yes. Hello, Art.
@@ -464,7 +464,7 @@ And I think he definitely should be tried in Iraq. He has done so much damage to
 Do you think? And I, and by the way, I certainly agree with you. Do you think that the Bush administration will conclude how important it is that he be tried by his own people in Iraq rather than some international court?
 
 [00:27:35] Caller 11:  
-Yes, I do definitely. Actually, you know, I said to my father, we're talking about a week and a half ago. I said, you know, he's probably somewhere in the basement, lined with lead, hiding so they can't see him. I said I wouldn't be surprised it was under his own house, and I said he's underground somewhere. And it was so. In fact, my dad called me so early this morning. Said they got him. I goes, I know. I've been listening all early in the morning.
+Yes, I do definitely. Actually, you know, I said to my father, we're talking about a week and a half ago. I said, you know, he's probably somewhere in the basement, lined with lead, hiding so they can't see him. I said I wouldn't be surprised if it was under his own house, and I said he's underground somewhere. And it was so. In fact, my dad called me so early this morning. Said they got him. I goes, I know. I've been listening all early in the morning.
 
 [00:28:00] Art Bell:  
 Did he look pathetic or what?
@@ -1451,7 +1451,7 @@ Maybe a catastrophic national event like a magnitude 8 earthquake in California,
 Harry, how close do you think we've been to the invocation of these kind of powers? Have we come that close?
 
 [01:42:35] Harry Helms:  
-It is known that on certain occasions, such as the Los Angeles riots of we were very close to that. In fact, some military units were used in the latter stages of those riots. We it's known that there was a partial activation of shadow government on September 11, 2001, when Vice President Cheney was taken on that day from Washington to Mount Weather, a large underground facility in western Virginia. Which, if the shadow government has a capital, that's it.
+It is known that on certain occasions, such as the Los Angeles riots of 1992, we were very close to that. In fact, some military units were used in the latter stages of those riots. We it's known that there was a partial activation of shadow government on September 11, 2001, when Vice President Cheney was taken on that day from Washington to Mount Weather, a large underground facility in western Virginia. Which, if the shadow government has a capital, that's it.
 
 [01:43:10] Art Bell:  
 That's it, huh? Do you think, Harry, that it's possible that a state of emergency could be declared and that the problem or emergency could be handled, and then we would just simply slide back into constitutional government? Or do you think that there is a substantial chance all of this has grown so dire that once we cross that bridge, we well might not come back.
@@ -1787,7 +1787,7 @@ I'm sorry. Hi.
 Yes, that's you.
 
 [02:04:42] Caller 25:  
-Oh, cool. Hi, Art. Hi, Harry. I have a question. After you know, Executive Order Number Six Six, when President Roosevelt interned more than 120,000 Americans of Japanese ancestry, and then in August 10th, 1988, 1988, excuse me, President Reagan signed H.R. 442, which gave the apologies and the compensation to more than 70,000 Japanese Americans. That like a justification or like an identification to say that what we did to these Japanese American was wrong? They paid them back, even though it was only $20,000.
+Oh, cool. Hi, Art. Hi, Harry. I have a question. After you know, Executive Order Number Six Six, when President Roosevelt interned more than 120,000 Americans of Japanese ancestry, and then in August 10th, 1988, 1988, excuse me, President Reagan signed H.R. 442, which gave the apologies and the compensation to more than 70,000 Japanese Americans. Isn't that like a justification or like an identification to say that what we did to these Japanese American was wrong? They paid them back, even though it was only $20,000.
 
 [02:05:29] Art Bell:  
 Okay.
@@ -2396,7 +2396,7 @@ Yes, Raymond.
 Back in the '60s, the Johnson administration had a special group on counterinsurgency, headed by a Colonel William Corson, and he was commissioned to investigate American Indian Movement and the Black Panthers and so forth, and any possible linkage between them and the student protests against Vietnam. And he concluded that without the students, the extremists cannot mount their revolution, and with them, they may be able to. Have you heard anything about that?
 
 [02:44:39] Harry Helms:  
-Yes, that was one of the conclusions that led to creation of Operation Garden Plot, the operational plan for involvement of the U.S. military in civilian disturbances. And in fact, they were monitoring the 1970 anti-war protests, the ones that culminated in the shooting at Kent State, very carefully.
+Yes, that was one of the conclusions that led to creation of Operation Garden Plot, the operational plan for involvement of the U.S. military in civilian disturbances. And in fact, they were monitoring the 1970 student anti-war protests, the ones that culminated in the shooting at Kent State, very carefully.
 
 [02:45:06] Art Bell:  
 All right. West of the Rockies, you're on the air with Harry Helms. Hello.

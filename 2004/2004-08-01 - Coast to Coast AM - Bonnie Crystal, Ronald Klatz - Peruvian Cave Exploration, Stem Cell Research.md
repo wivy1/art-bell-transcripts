@@ -646,7 +646,7 @@ It's a far forward technology. For example, I mean, if we're really really reall
 Yes.
 
 [00:59:53] Ronald Klatz:  
-Okay, we might be able to we might be able to find some of nanotechnology and stem cells and DNA repair technology that would actually reset the cells of our body, that would eliminate disease cells and aberrant DNA as it's occurring, and keep our cells at a constant state of perpetual youth. Well, that's far forward technology, but you know, far forward technology today ain't 500 years. It ain't even 50 years. It's maybe 30, 35 years. Because look how far we've come in the last 35 years.
+Okay, we might be able to find some combination of nanotechnology and stem cells and DNA repair technology that would actually reset the cells of our body, that would eliminate disease cells and aberrant DNA as it's occurring, and keep our cells at a constant state of perpetual youth. Well, that's far forward technology, but you know, far forward technology today ain't 500 years. It ain't even 50 years. It's maybe 30, 35 years. Because look how far we've come in the last 35 years.
 
 [01:00:34] Art Bell:  
 Yes.
@@ -1669,7 +1669,7 @@ Yes.
 I need to say one thing, and that is that you know earlier we were talking about the pharmaceutical industry, and I'm not trying to give these guys a black eye because I think overall the pharmaceutical company, the pharmaceutical industries, do a lot of good things, but I think there again is something wrong with the system.
 
 [02:12:50] Art Bell:  
-Well, Chuck in Holland, Michigan says, "Hey, pharmacies, one group, but what about health insurance companies?"
+Well, Chuck in Holland, Michigan says, "Hey, pharmacy is one group, but what about health insurance companies?"
 
 [02:12:55] Ronald Klatz:  
 Well, when I say I'm talking about the health industry in America. Sure, we have a system of economies that are driven by finance and not by humanitarianism.

@@ -1424,7 +1424,7 @@ And the reason why that is, Art, is that only those who are born of the light ca
 Are we the modern Babylon?
 
 [01:33:00] Benjamin Baruch:  
-Absolutely part of end-time Babylon.
+Absolutely. We're part of end-time Babylon.
 
 [01:33:02] Art Bell:  
 Yeah, great.

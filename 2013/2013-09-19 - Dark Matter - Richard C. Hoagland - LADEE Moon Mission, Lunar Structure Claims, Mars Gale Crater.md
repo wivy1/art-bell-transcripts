@@ -216,10 +216,10 @@ Your phone, Richard. I'm hearing noise and weirdness on your phone line.
 Shouldn't be.
 
 [00:18:01] Art Bell:  
-Well, there is now
+Well, there is.
 
 [00:18:01] Richard C. Hoagland:  
-On my end.
+Not on my end.
 
 [00:18:03] Art Bell:  
 Yeah, it's kind of a. Well, it's down a little bit. It's a little bit better. It's kind of a weird noise.
@@ -2373,13 +2373,10 @@ Wow, number nine is a wow to me. That's a wow. Maybe some other people looking a
 Well, to be neutral, I'm calling it a shattered sphere. It's bluish. It's round.
 
 [02:27:07] Art Bell:  
-Sure, it is. You know, are you sure that these colors we're seeing?
+Sure, it is. You know, are you sure that these colors we're seeing are not-
 
 [02:27:12] Richard C. Hoagland:  
-Oh, the colors
-
-[02:27:12] Art Bell:  
-Are not accurate.
+Oh, the colors are absolutely accurate.
 
 [02:27:13] Richard C. Hoagland:  
 Nope, they're absolutely accurate.

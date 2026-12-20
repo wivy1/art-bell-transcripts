@@ -1634,7 +1634,7 @@ Gentlemen. Yeah, I have a couple statement and a question.
 All right.
 
 [02:30:45] Caller 12:  
-Classified as possibly being a tomb?
+Is the Sphinx classified as possibly being a tomb?
 
 [02:30:50] Boris Said:  
 No, it's not. I've never heard of it being a tomb. I've heard that it was a. I think the accepted Egyptological view is that it was a monument to glorify the name and memory of the Pharaoh Khafra or of the of Pharaoh Chephren or Khafra.

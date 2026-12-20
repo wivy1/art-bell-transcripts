@@ -249,7 +249,7 @@ I don't believe there are too many ghosts that are very happy. That's my own per
 Huh. Just so we can set the record straight, I these are just personal beliefs you're about to hear. But what is a ghost? In other words, is a ghost somebody who has passed away and for some sad reason, I guess sad - is stuck in this world. Is that what a ghost is? Is that the definition?
 
 [00:25:38] Barbara McBeath:  
-Yes, that's what I would define a ghost as: a person that's lived, has a body, has died, and for some reason they have not moved on. And people that experience a visitation, like from a loved one, and are only you know they only experience this dead loved one or somebody that they know one time. I don't classify that as a ghost. I think that that person is there for a reason. That they when they experience that event, that I don't consider that a ghost. A ghost is somebody that has experienced sometimes over hundreds of years that is witnessed by many people.
+Yes, that's what I would define a ghost as: a person that's lived, has a body, has died, and for some reason they have not moved on. And people that experience a visitation, like from a loved one, and are only you know they only experience this dead loved one or somebody that they know one time. I don't classify that as a ghost. I think that that person is there for a reason. That they when they experience that event, that I don't consider that a ghost. A ghost is somebody that is experienced, sometimes over hundreds of years, that is witnessed by many people.
 
 [00:26:23] Art Bell:  
 Well, as I mentioned earlier, I think the Buddhists are right. I think that for a period of time after death -

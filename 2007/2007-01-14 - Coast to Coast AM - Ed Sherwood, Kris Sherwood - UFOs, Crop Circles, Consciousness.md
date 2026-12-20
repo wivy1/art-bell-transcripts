@@ -14,13 +14,7 @@ How are you doing, Mr. Bell?
 I'm doing well, Chris.
 
 [00:20:53] Caller 1 (Chris):  
-It's 26 below zero here, and oh
-
-[00:20:56] Art Bell:  
-My god,
-
-[00:20:57] Caller 1 (Chris):  
-Windchill.
+It's 26 below zero here, and I have not the wind chill.
 
 [00:20:58] Art Bell:  
 Oh my god, 26 below zero,
@@ -280,7 +274,7 @@ Yeah. Well, no, George Bush Senior.
 Oh, I see.
 
 [00:35:37] Caller 8 (Tiffany):  
-Current Bush President, but yeah, Bill Clinton and Bush Senior, and they do these these these ads, and they're just that says prepare, get make sure your family is prepared, and they tell you to go to a website called `Ready.gov`.
+Not our current Bush president, but yeah, Bill Clinton and Bush Senior, and they do these these these ads, and they're just that says prepare, get make sure your family is prepared, and they tell you to go to a website called `Ready.gov`.
 
 [00:35:53] Art Bell:  
 Have you been there?
@@ -1186,10 +1180,10 @@ That's right.
 And I was wondering what time on Sunday that was.
 
 [02:11:26] Art Bell:  
-Well, they're of course gone now, but I would imagine their website would explain all of that. Carolyn
+Well, they're of course gone now, but I would imagine their website would explain all of that. Carolyn.
 
 [02:11:31] Caller 15 (Carolyn):  
-Have that type of push button stuff.
+I don't have that type of push-button stuff.
 
 [02:11:35] Art Bell:  
 Push button stuff? You mean computers?

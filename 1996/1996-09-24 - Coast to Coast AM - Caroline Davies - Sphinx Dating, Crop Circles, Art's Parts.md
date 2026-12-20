@@ -2291,7 +2291,13 @@ About the way they are proceeding to be shortly opening all of this. Do you shar
 Not with the passion and intensity that he does. Again, you know, things happen in this world that sometimes we don't fully comprehend or fully understand, and that's just a personal belief of mine that steps me sort of sometimes or keeps me sometimes out of impassioned points of view. You know, it's a really it goes. There's so much to this particular argument that we probably you know can't get into right now.
 
 [02:22:16] Art Bell:  
-All right. Well, how about one more half hour? Can you do one more? Yeah, sure. All right, good. Stay right there. Caroline Davies is my guest. We're discussing Egypt, Giza, the Sphinx, the pyramids. This is the American CBC Radio Network.
+All right. Well, how about one more half hour? Can you do one more half hour?
+
+[02:22:19] Caroline Davies:  
+Yeah, sure.
+
+[02:22:20] Art Bell:  
+All right, good. Stay right there. Caroline Davies is my guest. We're discussing Egypt, Giza, the Sphinx, the pyramids. This is the American CBC Radio Network.
 
 [02:23:05] Ross Mitchell (recording):  
 Art Bell is taking calls on the Wildcard Line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.

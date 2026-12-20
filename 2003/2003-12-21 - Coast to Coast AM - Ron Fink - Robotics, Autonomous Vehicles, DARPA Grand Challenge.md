@@ -338,10 +338,10 @@ End quote.
 Maybe you found it, Thomas. I sure wish I knew what those in quotes agencies said about all of this.
 
 [00:13:42] Caller 1 (Thomas):  
-I would be as interested as well. I'm telling you, the
+I would be as interested as well. I'm telling you, the pilot.
 
 [00:13:46] Art Bell:  
-And of course, interviewing the pilot would be a good idea too.
+Of course, interviewing the pilot would be a good idea too.
 
 [00:13:49] Caller 1 (Thomas):  
 Would be very good idea. He was very affable, and
@@ -413,7 +413,7 @@ Now listen to me. On the 28th, I shall be here, filling in for George. Actually,
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 1-800-825-5033. From West of the Rockies, call 1-800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:23:21] Art Bell:  
-You know, it really wouldn't be something. I mean, I'm sure there's a conventional explanation for this apparent flying saucer right in the middle of the desert. There's got to be something, right? But just suppose for a second that there isn't. Suppose that we just found the great giant smoking gun, or in this case saucer, even though it's not smoking. I mean, we found the real McCoy. Just like this, boom! There it is. Wouldn't that be something? The other, of course, possibility is that it is photoshopped in there, but I don't think so. Now I know the pixel people out there will fiendishly go to work on this, and they'll blow it up to the umpteenth pixel, and I'm sure I'll be getting reports shortly. But it doesn't look that way. Shadows look pretty good. Looking at the edges, looks pretty good. So I'll leave it to the pixel people. They do look like tiles on there, as he mentioned, though. All right, first time caller line. You are on the air. Good evening.
+You know, really, wouldn't it be something? I mean, I'm sure there's a conventional explanation for this apparent flying saucer right in the middle of the desert. There's got to be something, right? But just suppose for a second that there isn't. Suppose that we just found the great giant smoking gun, or in this case saucer, even though it's not smoking. I mean, we found the real McCoy. Just like this, boom! There it is. Wouldn't that be something? The other, of course, possibility is that it is photoshopped in there, but I don't think so. Now I know the pixel people out there will fiendishly go to work on this, and they'll blow it up to the umpteenth pixel, and I'm sure I'll be getting reports shortly. But it doesn't look that way. Shadows look pretty good. Looking at the edges, looks pretty good. So I'll leave it to the pixel people. They do look like tiles on there, as he mentioned, though. All right, first time caller line. You are on the air. Good evening.
 
 [00:24:33] Caller 2:  
 Hello.
@@ -2025,7 +2025,7 @@ And the obstacle computer has a very advanced learning algorithm built into it. 
 Uh huh.
 
 [01:30:42] Ron Fink:  
-So for example, it knows for how humans behave, and it knows how certain kinds of animals behave. It knows how rocks don't behave. It understands concepts of trees and bushes and brush. It knows about barbed wire fences and chain link fences. It knows about water and how to tell how deep the water is. And with these kinds of skills, it knows in advance what kind of actions it can take with relation to the other vehicle. For example, in the racing situation, the water navigation rules apply in those cases because you're in an open area, not on roads.
+So for example, it knows for how humans behave, and it knows how certain kinds of animals behave. It knows how rocks don't behave. It understands concepts of trees and bushes and brush. It knows about barbed wire fences and chain link fences. It knows about water and how to tell how deep the water is. And with these kinds of skills, it knows in advance what kind of actions it can take with relation to the other vehicle. For example, in the racing situation, the water navigation rules apply in most cases because you're in an open area, not on roads.
 
 [01:31:25] Art Bell:  
 Right.
@@ -2889,7 +2889,7 @@ Is because I believe
 That your competitors might get this.
 
 [02:15:32] Ron Fink:  
-Well, I just believe that most people have their own concepts about what it would take for sentience to occur. Yes. Or maybe they believe that sentience is not possible in a machine. And for now, I think I would just assume leave it that way.
+Well, I just believe that most people have their own concepts about what it would take for sentience to occur. Yes. Or maybe they believe that sentience is not possible in a machine. And for now, I think I would just as soon leave it that way.
 
 [02:15:49] Art Bell:  
 I think it is possible. What about you?

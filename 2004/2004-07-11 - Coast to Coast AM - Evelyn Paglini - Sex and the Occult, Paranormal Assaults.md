@@ -213,7 +213,7 @@ Okay.
 Because you know they're the test site type people, right? EG&G, and so they're very public on one side and very very dark on the other side.
 
 [00:31:28] Caller 4 (Jim):  
-Okay. Forty years ago, I had a friend stationed at Fort Lewis, not too far from Seattle. His father showed up unannounced to him, and he asked his father, he says, "What are you doing out here?" He says, "I'm headed for Hanford." He says, "What are you doing in Hanford?" He says, "None of your damn business." And he looked at him for a little bit and he said, "Let's just say it's an unconventional flight." And there's absolutely nothing over at Hanford-just mile after mile of desert.
+Okay. Forty years ago, I had a friend stationed at Fort Lewis, not too far from Seattle. His father showed up unbeknownst to him, and he asked his father, he says, "What are you doing out here?" He says, "I'm headed for Hanford." He says, "What are you doing in Hanford?" He says, "None of your damn business." And he looked at him for a little bit and he said, "Let's just say it's an unconventional flight." And there's absolutely nothing over at Hanford-just mile after mile of desert.
 
 [00:32:00] Art Bell:  
 Well, yeah,

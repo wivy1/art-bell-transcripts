@@ -88,10 +88,10 @@ God has told us that He will perform miracles, and He will give a great grace an
 You mean people that are in Trinity Park are going to be cool, and everybody else is going down the drain?
 
 [00:07:49] Caller 2:  
-I'm not going to say that. No, he-
+I'm not going to say that. No, he didn't say that.
 
 [00:07:51] Art Bell:  
-Well, I'm trying to interpret what you're saying here.
+I'm trying to interpret what you're saying here.
 
 [00:07:53] Caller 2:  
 I know.

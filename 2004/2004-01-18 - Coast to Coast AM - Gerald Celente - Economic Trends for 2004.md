@@ -230,7 +230,7 @@ Calling you from Dayton, Ohio. I'm listening to you on the WHIO 1290 on the AM d
 Way to do a promo.
 
 [00:32:42] Caller 3:  
-And they've been doing the show for a very short time, but I hope they keep you for a while.
+And they've been doing your show for a very short time, but I hope they keep you for a while.
 
 [00:32:47] Art Bell:  
 Well, bless their hearts and yours. What's up?

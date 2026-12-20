@@ -294,7 +294,7 @@ I can imagine you were, and you say it was almost immediate. You didn't want to 
 Right, it was a panic situation.
 
 [00:14:11] Art Bell:  
-All right, so then they showed the truck just careening down this road, I don't. How fast were you guys going? Do you remember?
+All right, so then they showed the truck just careening down this road. I don't know. How fast were you guys going? Do you remember?
 
 [00:14:18] Mike Rogers:  
 If they could have actually taken footage of that truck going down the road, it would have looked almost exactly like it did in the movie.
@@ -376,7 +376,7 @@ Well, yeah, there has been a little of that. Well, for all of us, I guess there'
 And one thing that made it easier for us, I think, was kind of the reason why we just went ahead and went back is because as I was rounding the truck to get back in my door on the other side of the truck, and the other guys are getting in, we looked back over in the direction that this thing had been, and a light. This thing never really got above the treetops. It just... you could see the light. I mean, it lifted up and streaked away to the northeast.
 
 [00:20:04] Art Bell:  
-Oh my! Well, now see, they missed that one in the movie too, really.
+Oh my God! Well, now see, they missed that one in the movie too, really.
 
 [00:20:08] Mike Rogers:  
 Huh?
@@ -514,7 +514,13 @@ Yeah. Okay.
 And.
 
 [00:30:45] Art Bell:  
-And Lieutenant Frank Waters also composite exactly.
+And Lieutenant Frank Watters, also composite?
+
+[00:30:47] Mike Rogers:  
+Exactly.
+
+[00:30:48] Art Bell:  
+All right.
 
 [00:30:49] Mike Rogers:  
 See, there were a lot more law authorities all altogether involved, and to get all those people and their real names and their, you know, there was composite characters.
@@ -688,7 +694,7 @@ Well, we nearly come to blows. Yeah, you know, that'd be kind of a situation tha
 So then, if you're so then if you're a cop, if you're a lieutenant or the sheriff or whoever, and and you're getting told this story, you're going to figure this Allen Dalis character might have done in Travis.
 
 [00:41:13] Mike Rogers:  
-Right. You know, of course he had an attitude about police too, Gore.
+Right. You know, of course he had an attitude about police too, of course.
 
 [00:41:17] Art Bell:  
 Yeah, I'm sure he did. Well, then that's exactly the way they showed it. All right, there was a town meeting, Mike, wasn't there?
@@ -697,7 +703,7 @@ Yeah, I'm sure he did. Well, then that's exactly the way they showed it. All rig
 I imagine there were several.
 
 [00:41:28] Art Bell:  
-But so you didn't really walk in on a town meeting the way they.
+But so you didn't really walk in on a town meeting the way they showed it?
 
 [00:41:31] Mike Rogers:  
 No, that was that was again. You know, that's the condensation of a much bigger story. But I had confrontations with a number of groups of individuals in the town there during that time, and they just chose to do it that way in the movie, which summed it all up really.
@@ -1355,7 +1361,7 @@ That's right.
 And in reality, this thing was a media circus. There were there were a whole team of doctors and people there, and they had him bound up for for several days before I was able to to ever get a first glance at him.
 
 [01:23:13] Travis Walton:  
-Couldn't hardly go anywhere. Walking across the parking lot of the hospital: "Hey, there he is!"
+Couldn't hardly go anywhere. Walking across the parking lot of the hospital: "Hey, there he is! There he is!"
 
 [01:23:18] Art Bell:  
 Oh, no.
@@ -1631,10 +1637,10 @@ No, that's right.
 They believe that by the way they did it.
 
 [01:38:08] Art Bell:  
-Yeah, they showed her crying as though she couldn't couldn't say yes, I believe you or something.
+Yeah, they showed her crying as though she couldn't couldn't say yes, I believe you or something like that.
 
 [01:38:12] Mike Rogers:  
-She did have an awful hard time with the community. and she was in a personal crisis as a result of that, and that was instrumental in our divorce.
+Right, but she did have an awful hard time with the community, and she was in a personal crisis as a result of that, and that was instrumental in our divorce.
 
 [01:38:23] Art Bell:  
 Well, I'm sorry. Are you still in touch with your children?
@@ -1912,7 +1918,7 @@ Oh, thank you.
 And it should it shows Travis being struck, his arms outstretched with this beam of whatever it was, and you actually and others actually saw Travis fly through the air.
 
 [01:55:14] Mike Rogers:  
-Yeah, as I turned my my glance back back towards him, he I caught him like just right, barely after this thing hitting because he was still like lit up, and and he and he was blown backwards. It was like a like an explosion going off in front of him, bluing backwards, and he was flying through the air with his arms outstretched. And I could tell that he was unconscious, flying through the air. There, I mean, he he wasn't wiggling his arms like to catch his balance or like that. He was just limp. I mean, he flew through the air like like he wasn't conscious at all. And he and he landed on the ground without breaking his fall at all. He just landed sort of to one side and mostly on his back, and he just bounced off the ground.
+Yeah, as I turned my my glance back back towards him, he I caught him like just right, barely after this thing hitting because he was still like lit up, and and he and he was blown backwards. It was like a like an explosion going off in front of him and blew him backwards, and he was flying through the air with his arms outstretched. And I could tell that he was unconscious, flying through the air. There, I mean, he he wasn't wiggling his arms like to catch his balance or like that. He was just limp. I mean, he flew through the air like like he wasn't conscious at all. And he and he landed on the ground without breaking his fall at all. He just landed sort of to one side and mostly on his back, and he just bounced off the ground.
 
 [01:55:53] Art Bell:  
 All right. Well, at this point, you've probably got the engine going, and you're ready to get the hell out of there, I assume.
@@ -2046,7 +2052,7 @@ And from there on we started looking for footprints and any other thing we could
 In other words, there were no footprints going either back toward the road or in any other
 
 [02:04:57] Mike Rogers:  
-Or in any other direction. And you know it wasn't like there was a dense layer of pine needles there. I mean they had logged there and they'd piled that pile that brush pile up there so years before, and there was a lot of bare ground there.
+Or in any other direction. And you know it wasn't like there was a dense layer of pine needles there. I mean they had logged there and they'd piled that brush pile up there several years before, and there was a lot of bare ground there.
 
 [02:05:09] Art Bell:  
 All right, you would have seen the footprints. You two hold on. We're at the top of the hour. We'll be right back. Travis Walton and Mike Rogers are my guests. Fire in the Sky.
@@ -2244,7 +2250,19 @@ It was-it seemed hot. I was having trouble breathing. I was struggling to catch 
 And what kind of object
 
 [02:20:35] Travis Walton:  
-Across? Well, it was just a. I couldn't see all of it. It was just sort of like four, five inches thick, and it sort of curved in the general curvature of my chest. But as soon as I saw these, these the faces of these things, I just flipped out and I jumped up. Or jumped is kind of an exaggeration. I was so weak. I knocked them back, which was more of a push, and I got to a sitting position. This thing fell off of me, and I, I sort of staggered back, away from them. I was trying to stay facing to them, and they started towards me. And when I bumped up against this this bench behind me, there were a bunch of utensils and things there, and I just grabbed for something to fight to defend myself with.
+Across? Well, it was just a. I couldn't see all of it. It was just sort of like four, five inches thick, and it sort of curved in the general curvature of my chest. But as soon as I saw these, these the faces of these things, I just flipped out and I jumped up. Or jumped is kind of an exaggeration. I was so weak. I knocked them back, which was more of a push, and I got to a sitting position. This thing fell off of me, and I sort of staggered back.
+
+[02:21:09] Art Bell:  
+Uh-huh.
+
+[02:21:10] Travis Walton:  
+Away from them.
+
+[02:21:11] Art Bell:  
+Sure.
+
+[02:21:11] Travis Walton:  
+I was trying to stay facing to them, and they started towards me. And when I bumped up against this this bench behind me, there were a bunch of utensils and things there, and I just grabbed for something to fight to defend myself with.
 
 [02:21:29] Art Bell:  
 Sure.
@@ -2619,7 +2637,7 @@ Right,
 And and and a point scale. You know, one was the computer and one was the examiner. And to
 
 [02:51:26] Mike Rogers:  
-Put it more in perspective, there's actually a 200 point spread, especially on the computer analysis readout. It goes 100 points in the positive and 100 points in the negative, and all three of us passed these tests at 90 something plus to.
+Put it more in perspective, there's actually a 200 point spread, especially on the computer analysis readout. It goes 100 points in the positive and 100 points in the negative, and all three of us passed these tests at 90-something plus, 96 to 90-something.
 
 [02:51:45] Travis Walton:  
 Mine was .964 and .961. Mike's was .99, and Allen's was .993. You know, these are up near the absolute theoretical maximums that you can have.

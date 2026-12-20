@@ -1040,7 +1040,7 @@ Or whatever. We're not sure what the darn thing is, but it's large enough to hav
 Well, one has but to read the New York Times to see they're talking about the magnetic field reversing, about it weakening up to 15% so far. Front page, New York Times. Then the sun. Oh my goodness! The articles, and there has been a recent article about what the scientists calling the most active period in 1,000 years for the sun. Is that correct?
 
 [01:32:01] Edward A. Dames:  
-That's correct. Yeah, that's certainly correct. And I talk about that in this product that we just finished. I want people to know, and I don't care if they call me Dr. Doom or not. You know, there's a possibility that some people act on this information. I'm going up to Edmonton, Canada, to teach a workshop next month, and after the workshop, I'm going to be looking around because our data, our remote viewing data, is indicating that that happens to be one of the most eminently survivable areas. Not to say that it's going to be any walk in the rose garden.
+That's correct. Yeah, that's certainly correct. And I talk about that in this product that we just finished. I want people to know, and I don't care if they call me Dr. Doom or not. You know, there's a possibility that some people will act on this information. I'm going up to Edmonton, Canada, to teach a workshop next month, and after the workshop, I'm going to be looking around because our data, our remote viewing data, is indicating that that happens to be one of the most eminently survivable areas. Not to say that it's going to be any walk in the rose garden.
 
 [01:32:38] Art Bell:  
 I remember once, Ed, you said that time or that crop circles were markers in time. Do you remember that?

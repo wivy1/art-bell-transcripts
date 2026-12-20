@@ -1460,7 +1460,13 @@ And you see them to be a benign or even I'm not well benign. You see them as ben
 Well, yeah, they well they're pretty much our brothers. They look the same. They're a little bit different in terms of features. They look a little bit more sturdier or rugged than we were. That's the way I would describe them. Their features a little bit more chiseled, but for all intents and purposes, they look like us Homo sapiens.
 
 [02:07:14] Art Bell:  
-Fascinating. And then they are going to become a large percentage of our of the totality of our population. They're going to be that much among us, as it were.
+Fascinating.
+
+[02:07:15] Edward A. Dames:  
+And they may be related to us.
+
+[02:07:16] Art Bell:  
+And then they are going to become a large percentage of the totality of our population. They're going to be that much among us, as it were?
 
 [02:07:26] Edward A. Dames:  
 I have no idea. I've never looked that far.
@@ -1949,7 +1955,7 @@ Nobody working on ships to get us out of here?
 No one that I know of, and I probably would not be interested in using my skills and my team to remote view that.
 
 [02:39:00] Caller 16 (Gary):  
-About remote viewing? What our government would do during a period of time like that? Would that be worth pursuing at all, or have you truly had it with this?
+What about remote viewing what our government would do during a period of time like that? Would that be worth pursuing at all, or have you truly had it with this?
 
 [02:39:12] Edward A. Dames:  
 No, I wouldn't look at that either. The way I would handle it would be to look at the event, and then turn my attention at once I lock on to the event or part of the event or the acme of the event, then the lock on to an aspect of our government, whether it be the president or Department of Defense, NORAD, whatever. But I would, I wouldn't. That's something else I wouldn't spend any time on.

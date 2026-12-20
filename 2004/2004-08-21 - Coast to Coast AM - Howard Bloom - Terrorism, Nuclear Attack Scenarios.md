@@ -1688,7 +1688,7 @@ Well, we have to do it by acknowledging that we are all talking about one world 
 I doubt there's going to be a negotiation about this, Howard.
 
 [02:42:40] Howard Bloom:  
-Well, no, the other side doesn't want to negotiate. Michael, I agree with you completely. I was first asked to think out the question of whether we should be making war in Iraq or not, I came to the. I couldn't say whether we should be making war in Iraq specifically, but the one thing I could tell you is we're headed exactly where you said we're either headed in the direction of total extinction, or we're headed in the direction of a Pax Islamica, that is a global caliphate, one world government run by Islam, or a Pax Americana,
+Well, no, the other side doesn't want to negotiate. Michael, I agree with you completely. When I was first asked to think out the question of whether we should be making war in Iraq or not, I couldn't say whether we should be making war in Iraq specifically, but the one thing I could tell you is we're headed exactly where you said we're either headed in the direction of total extinction, or we're headed in the direction of a Pax Islamica, that is a global caliphate, one world government run by Islam, or a Pax Americana,
 
 [02:43:15] Art Bell:  
 Yes,

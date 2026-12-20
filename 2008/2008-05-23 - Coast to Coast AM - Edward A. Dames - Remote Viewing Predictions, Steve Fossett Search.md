@@ -1085,7 +1085,7 @@ Okay. Now, with respect to Evelyn Paglini, she has had a hit rate that is just b
 Yeah, absolutely. We don't have any. We in my business, we don't have any monopoly on what we do. We have a monopoly on being precise and exact. And as my students know, they have to be on target every single time, can't be off. Too, but we're using the same innate faculty that Evelyn was born with. We're using that. We just turn it into a skill. When Evelyn dies, she takes her knowledge with her, right? But what we have is piano music. We have sheet music. So when I die, the sheet music's still there for somebody else to learn and play.
 
 [02:01:07] Caller 5 (Wade):  
-Okay. My second question is Art, is involving you know Ed is a former high ranking intelligence military intelligence official who now lives in the northern Ukraine. I believe he did he I mentioned in the past. I believe he's didn't he get married here recently or was engaged? Married somebody who was Russian or Ukrainian?
+Okay. My second question is Art, is involving you know Ed is a former high ranking intelligence military intelligence official who now lives in the northern Ukraine. I believe he did he I mentioned in the past. I believe he's didn't he get married here recently or was engaged to marry somebody who was Russian or Ukrainian?
 
 [02:01:29] Edward A. Dames:  
 Correct.

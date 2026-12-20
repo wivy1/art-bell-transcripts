@@ -218,7 +218,7 @@ Underground.
 Underground.
 
 [00:35:09] Edward A. Dames:  
-Yeah, for a while, underground for a while. Isn't it? It isn't that you're going to get a blast of heat all of a sudden, it's the winds that will pick up so much as a result of this these coming global superstorms. You'll have storms even in conjunction with this. We fail to forget, and geophysicists do not know the linkage, not understand the linkage between our sun and the weather, but just as you predicted in your book, The Coming Global Superstorm, that we will have those also, and it's these high winds that are even more dangerous in many cases than this heat that evaporates a lot of water. That's why you need to be on the ground.
+Yeah, for a while, underground for a while. Isn't it? It isn't that you're going to get a blast of heat all of a sudden, it's the winds that will pick up so much as a result of this these coming global superstorms. You'll have storms even in conjunction with this. We fail to forget, and geophysicists do not know the linkage, not understand the linkage between our sun and the weather, but just as you predicted in your book, The Coming Global Superstorm, that we will have those also, and it's these high winds that are even more dangerous in many cases than this heat that evaporates a lot of water. That's why you need to be underground.
 
 [00:35:45] Art Bell:  
 Then man has come and gone, and life has come and gone on the earth in endless cycles. Or is there any way to know how long this has actually been going on?
@@ -710,7 +710,7 @@ That is correct.
 Okay.
 
 [01:14:56] M. R. Franks:  
-And they may well be in that universe. Your consciousnesses.
+And they may well be in that universe. Their consciousnesses.
 
 [01:15:03] Art Bell:  
 So, no matter what, your consciousness survives. It survives physical death.
@@ -1532,7 +1532,7 @@ Or not.
 Or not.
 
 [02:14:28] Art Bell:  
-That's the other problem. Other people would be out in that forest, and they would have prayed and prayed and prayed, and they'd be dead as doorknobs, or perhaps off into another dimension.
+That's the other problem. Other people would be out in that forest, and they would have prayed and prayed and prayed, and they'd be dead as doornails, or perhaps off into another dimension.
 
 [02:14:40] M. R. Franks:  
 Or off into another dimension in which they survived.

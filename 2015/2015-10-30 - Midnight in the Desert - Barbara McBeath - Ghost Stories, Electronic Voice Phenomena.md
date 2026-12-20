@@ -464,7 +464,7 @@ All right, this next one, we were investigating Gold Hill Hotel up around Virgin
 Help me! All right, here comes.
 
 [00:36:25] Barbara McBeath (recording):  
-Is there someone here? Will you make your presence known to us?
+If there's someone here, will you make your presence known to us?
 
 [00:36:45] EVP recording:  
 Help me! Help me! Help me!
@@ -530,7 +530,7 @@ They do have some good shows there.
 Kill them both. Kill them both. Kill them both.
 
 [00:39:08] Art Bell:  
-Okay. Well, that's still unfortunately. It's very. It's still through all of that. It's very easy to hear. I'm wondering. Just let me go back very quickly and play number one to see if it has that noise on it. No, you see, that's as it should be. The cell door opening. That is exactly as it should be. So we'll see if we keep getting that noise. I certainly hope not. Perhaps we'll move out of it, but because without it, it would be a lot clearer.
+Okay. Well, that's still unfortunately. It's very. It's still through all of that. It's very easy to hear. I'm wondering. Just let me go back very quickly and play number one to see if it has that noise on it. Now, you see, that's as it should be. The cell door opening. That is exactly as it should be. So we'll see if we keep getting that noise. I certainly hope not. Perhaps we'll move out of it, but because without it, it would be a lot clearer.
 
 [00:39:41] Barbara McBeath:  
 Yeah.
@@ -1270,7 +1270,7 @@ She didn't put it down. She didn't put it down. She didn't put it down.
 So she didn't put it down, but there's no way, no way to know what that means, huh?
 
 [01:21:13] Barbara McBeath:  
-No, I mean it was - it's what it's saying isn't relating to anything that was being said or done at that time.
+No, I mean it wasn't. It's what it's saying isn't relating to anything that was being said or done at that time.
 
 [01:21:23] Art Bell:  
 Barbara, you do this, but how do you sleep at night?
@@ -1351,7 +1351,7 @@ Yes, sir. I live on the Arkansas Louisiana line.
 All right, that explains it.
 
 [01:24:20] Caller 6 (Katie):  
-Yep, and I think that ghost on that EVP was saying she didn't turn the air conditioner down, so why it was so hot in there?
+Yep, and I think that ghost on that EVP was saying she didn't turn the air conditioner down. It was why it was so hot in there.
 
 [01:24:28] Art Bell:  
 I'd have to listen back for it, but God, it's creepy listening to those voices. Anyway, go ahead.
@@ -1429,7 +1429,13 @@ Scary night.
 Scary night indeed.
 
 [01:27:04] Caller 7 (Jazmunda):  
-Yes. So back in '96, my brother was suffering a deep depression, and he hardly ever came out of his room. And one day, I found him unresponsive in his bed with an empty bottle of pills and a note. And the paramedics came. They worked on him for what seemed like hours, and at one stage, they thought they had lost him. And then they were able to revive him and stabilise him enough to get him to the hospital. Long story short, they did get him to the hospital. He did survive. He's since turned his life around. He's no longer in a deep depression, and he's living overseas with a wife and family. So fast forward to earlier this year, and my sister and I were helping out at my parents' house, and she was putting her son to bed in one of the bedrooms. As she exited the room, she was startled because she thought she saw a solid human figure with its back towards her, who she categorically claims was my brother. Because you sort of know the look of someone you've known for all your life when you see them from behind, and she sees him turn and walk into the bedroom, and she knows at that time, like she called out to him, and I heard her actually call out to him, and like she knew full well at the time that it couldn't have been him because he wasn't there. So she walks down the hallway, turns into the bedroom, and there is nobody there, and no way anyone could have gotten out.
+Yes. So back in '96, my brother was suffering a deep depression, and he hardly ever came out of his room. And one day, I found him unresponsive in his bed with an empty bottle of pills and a note. And the paramedics came. They worked on him for what seemed like hours, and at one stage, they thought they had lost him. And then they were able to revive him and stabilise him enough to get him to the hospital. Long story short, they did get him to the hospital. He did survive. He's since turned his life around. He's no longer in a deep depression, and he's living overseas with a wife and family. So fast forward to earlier this year, and my sister and I were helping out at my parents' house, and she was putting her son to bed in one of the bedrooms. As she exited the room, she was startled because she thought she saw a solid human figure with its back towards her, who she categorically claims was my brother. Because you sort of know the look of someone you've known for all your life when you see them from behind.
+
+[01:28:09] Art Bell:  
+Of course.
+
+[01:28:10] Caller 7 (Jazmunda):  
+And she sees him turn and walk into the bedroom, and she knows at that time, like she called out to him, and I heard her actually call out to him, and like she knew full well at the time that it couldn't have been him because he wasn't there. So she walks down the hallway, turns into the bedroom, and there is nobody there, and no way anyone could have gotten out.
 
 So now you and me, Art, would probably leap to some paranormal explanation. But my sister doesn't come from our world that we come from. She didn't graduate from the Art Bell Paranormal Community College, and so she puts it down to sleep deprivation of a new mother. So we go down. Well, she came downstairs to me and my mum with a puzzled look on her face, and I asked her why she called out to Marcus, and she proceeds to tell my mother and I what she just saw. And Art, my mother's face went white as a ghost. Pardon the pun. My sister then asks her what's wrong, and my mum proceeds to tell us that she never told anyone this because she didn't want to seem like she was crazy. But one day she was putting linen away in the closet, and she caught something out of the side of her eyes. And long story short, she sees exactly the same thing that my sister did. And followed, called out to him, followed him, and nobody was there. So I didn't witness this, but my mum's expression and the colour draining from her face when my sister relayed the story was just all the proof that I basically need. Now, is that a ghost?
 

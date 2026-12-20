@@ -500,7 +500,7 @@ But the point is that that nobody I've ever talked to, who's been a tourist, who
 Yeah, I agree.
 
 [00:58:14] Boris Said:  
-Now you know, Zahi Hawass is a friend, and I have utmost respect for him, and I think he's an Egyptologist and an archaeologist and a very bright guy. But I don't think he's correct in this assumption. I think that he is discounting the kind Tom Dobecki and Tom Danley are turning up, which I think speaks to a highly advanced society which created this rational, logical structure.
+Now you know, Zahi Hawass is a friend, and I have utmost respect for him, and I think he's an Egyptologist and an archaeologist and a very bright guy. But I don't think he's correct in this assumption. I think that he is discounting the kind of stuff that Tom Dobecki and Tom Danley are turning up, which I think speaks to a highly advanced society which created this rational, logical structure.
 
 [00:58:43] Art Bell:  
 I couldn't agree more, but that does not have to automatically lead to Atlantis or point to the fact that it was an Atlantis society. It could have been whoever was there before the Egyptians.
@@ -929,7 +929,7 @@ Well, we don't know that he has or he hasn't.
 Oh, this gets a
 
 [01:43:24] Boris Said:  
-Very good point. And there may be nothing there. I mean, look, this is what asking is the chance to dig and have a look. Do I think that they're going to keep it to themselves? Honestly, no. I think that they're going to be so proud of it. I think there's a certainly a question that they'll allow us to open it on worldwide video. I think they may want to see what's in there first. But I think that they've been very proud about everything they've ever excavated. And Zahi firmly believes that if there's anything in that tunnel, he thinks it's an 18th Dynasty tomb. He told me so.
+Very good point. And there may be nothing there. I mean, look, this is what the radar says. All we're asking is the chance to dig and have a look. Do I think that they're going to keep it to themselves? Honestly, no. I think that they're going to be so proud of it. I think there's a certainly a question that they'll allow us to open it on worldwide video. I think they may want to see what's in there first. But I think that they've been very proud about everything they've ever excavated. And Zahi firmly believes that if there's anything in that tunnel, he thinks it's an 18th Dynasty tomb. He told me so.
 
 [01:43:59] Art Bell:  
 You know, they are presently trying to divert tourists from Giza. They've made some new discoveries of tombs in the last couple of weeks, as a matter of fact. And I saw some stories indicating that the crush of tourists at Giza is so heavily heavy right now. They're trying to come up with antiquities to draw tourists away from Giza.
@@ -1064,7 +1064,7 @@ Going back to something a little more solid for a second about the pyramids. Her
 Right. How do you place them? How do you remove whatever it is you lifted them with? How do you get whatever it is out from underneath the stone?
 
 [02:03:37] Art Bell:  
-All right. These are the reasons, or at least some of the reasons, Boris, that I suspect hall of records, and there is an answer that we may not be so comfortable with getting when we get in there. I agree. And so, what you are proposing is extremely exciting, extremely interesting, and you're probably right. We need to know, but I'm not sure what effect it'll have on the world.
+All right. These are the reasons, or at least some of the reasons, Boris, that I suspect there is a Hall of Records, and there is an answer that we may not be so comfortable with getting when we get in there. I agree. And so, what you are proposing is extremely exciting, extremely interesting, and you're probably right. We need to know, but I'm not sure what effect it'll have on the world.
 
 [02:04:12] Boris Said:  
 Well, let me take your supposition a step further, Art. I mean, as long as we're going to get out there, let's get out there. It's the hour for that. If the answer is that some sort of an external civilization from another planet
@@ -1652,7 +1652,7 @@ I did some reading, and this is again very, very interesting topic. And you were
 Those with understanding.
 
 [02:47:48] Caller 10 (John):  
-And it yes, yes, and I think that it's going to take. Even though they go in or they do find it, it's going to be rather interesting on who's going to be able maybe you know get to this Hall of Records because they know that I guess they were well.
+And it yes, yes, and I think that it's going to take. Even though they go in or they do find it, it's going to be rather interesting on who's going to be able to go in and maybe, you know, get to this Hall of Records because they know that I guess they were well.
 
 [02:48:06] Art Bell:  
 Let me ask you this, caller, just for fun, okay? All right. Let us say the tunnel is ready to be explored. Who would you imagine to have the better chance? The pragmatic scientist, the director of antiquities, Doctor Zahi Hawass, or a Boris Said, who is my guest tonight, and would appear to have more of a quote understanding of the meaning of all this.
@@ -2096,7 +2096,7 @@ Well, the word is hermeneutics. Okay, it's a long word, but unto this day means 
 All right. Well, if we take then what she said literally, I would say that we are we're close to that time based on what's going on in the world right now and the way we're headed ecologically. If this is all to be discovered in the last days, then I think that will be pretty soon. That's just my opinion. Wildcard line, you're on the air with Boris Said. Good morning.
 
 [03:22:52] Caller 19:  
-Good morning, Art. I was just wondering, Boris, has anyone ever taken the pyramid? I obviously it's at an angle. Has anyone ever extended the lines out using obviously the Earth's round? And what I'm suggesting is that there's the pyramid as this point, and then taking the lines or the angles of the pyramid and taking them all the way out and see what geometric pattern or word the points would meet. I don't know. Does that make any sense?
+Good morning, Art. I was just wondering, Boris, has anyone ever taken the pyramid? I obviously it's at an angle. Has anyone ever extended the lines out using obviously the Earth's round? And what I'm suggesting is that there's the pyramid as this point, and then taking the lines or the angles of the pyramid and taking them all the way out to the Earth and see what geometric pattern or word the points would meet. I don't know. Does that make any sense?
 
 [03:23:23] Boris Said:  
 It makes sense. I would think if anybody's ever done anything like that, it would be Richard C. Hoagland. I don't know of it because even Art.

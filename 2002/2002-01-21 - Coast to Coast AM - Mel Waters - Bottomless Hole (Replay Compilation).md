@@ -287,7 +287,7 @@ Well, you know, one of the things that we, you know, I thought about later on is
 Well, no person-
 
 [00:12:26] Mel Waters:  
-Checked all the time.
+You have your water checked all the time.
 
 [00:12:27] Art Bell:  
 Well, yeah, no personal offense to you, Mel, but if there was a possible contamination problem, I'm sure you're a clean guy.
@@ -680,7 +680,10 @@ As far as I know, there's no newspaper accounts of it. You know, not in the Dail
 Well, there will be now. There will be now.
 
 [00:22:47] Caller 6 (Barry):  
-Well, as usual, you've heard here first, folks. On our bill, before I get serious, I just wanted to kind of lighten things up here and ask if you'd consider making a contract with the refuse collection department from Yakima County. Try make a killing on that. You know, I read an article in the paper how they wanted to close down our local dump out here, and I almost seriously suggested.
+Well, as usual, you've heard it here first, folks, on Art Bell. Before I get serious, I just wanted to kind of lighten things up here and ask if you'd consider making a contract with the refuse collection department from Yakima County. You could probably make a killing on that.
+
+[00:23:05] Mel Waters:  
+You know, I read an article in the paper how they wanted to close down our local dump out here, and I almost seriously suggested.
 
 [00:23:16] Art Bell:  
 Listen, there's another. Here's another possibility for you. Do you know that I live near an area where it's supposed to be a high-level nuclear dump? Now, if this is really in effect a bottomless pit, whoa! You may have something that the U.S. government wants.
@@ -1465,7 +1468,13 @@ Underground bunkers and tunnels and such.
 Yes, that's right.
 
 [00:59:14] Art Bell:  
-Now, maybe it's looking at your hole. Who knows? Here's a fax for you. The following is a theory regarding Mel's property. One, imagine two naturally occurring iron veins just happening to reach toward the earth's surface around Manastash, Washington. There is a tremendous amount of naturally generated high voltage electricity deep in the earth. What if the bottom of the hole on Mel's property is a naturally occurring focal point, a lot like the device that Mr. Marcum built? The earth could have its own, in effect, time machine. Over the centuries, through various quakes and so forth, all of the soil above the portal would have fallen into the bottom and been launched into some other time. This explains the lack of echoes and the apparent depth of the hole. Tell Mel to lower a clock down there.
+Now, maybe it's looking at your hole. Who knows? Here's a fax for you. The following is a theory regarding Mel's property. One, imagine two naturally occurring iron veins just happening to reach toward the earth's surface around, help me pronounce it, Manastash?
+
+[00:59:30] Mel Waters:  
+Manastash.
+
+[00:59:32] Art Bell:  
+Washington. There is a tremendous amount of naturally generated high voltage electricity deep in the earth. What if the bottom of the hole on Mel's property is a naturally occurring focal point, a lot like the device that Mr. Marcum built? The earth could have its own, in effect, time machine. Over the centuries, through various quakes and so forth, all of the soil above the portal would have fallen into the bottom and been launched into some other time. This explains the lack of echoes and the apparent depth of the hole. Tell Mel to lower a clock down there.
 
 [01:00:07] Mel Waters:  
 Well, let me tell you, I was over at the university library today, and I wanted to find out a little bit more about earth geology. And one of the things I found out is the crust, on average, on the earth is about 20 miles deep.
@@ -1546,13 +1555,13 @@ No. You know, that's why I was curious about the Colville Hole. I did find out t
 So this is way way beyond anything that anybody's ever heard about.
 
 [01:04:19] Mel Waters:  
-Yeah, but that's a mine. That's you know that's a mine structure. Another thing I was curious about was that channel that they built underneath the English Channel between
+Yeah, but that's a mine. That's you know that's a mine structure. Another thing I was curious about was that channel that they built underneath the English Channel between England and France.
 
 [01:04:27] Art Bell:  
-England and
+Oh, yes, yes, yes.
 
 [01:04:28] Mel Waters:  
-France. How deep is not how deep it is, but how long is it? You know, is it several miles or?
+How deep is, not how deep it is, but how long is it? You know, is it several miles or?
 
 [01:04:34] Art Bell:  
 I almost rode on it. It's funny you should mention. I almost rode on it last time I was in London, but I didn't. So I don't exactly know. I saw the entrance to it. I rode right by the entrance to it.
@@ -2652,10 +2661,10 @@ So I must begin by asking you before I go forward any further with you tonight a
 I will not drop any bombshells on you in regards to this being the Blair Witch project. This is not the Blair Witch project.
 
 [01:56:54] Art Bell:  
-Real as a
+Real as a hard…
 
-[01:56:54] Mel Waters:  
-Hard life. This is my property. I may end up telling you things that will maybe I haven't seen. I haven't seen the Blair Witch Project, so I don't know anything about that. But I will say that I can tell you some pretty scary things.
+[01:56:55] Mel Waters:  
+This is my life. This is my property. I may end up telling you things that will maybe I haven't seen. I haven't seen the Blair Witch Project, so I don't know anything about that. But I will say that I can tell you some pretty scary things.
 
 [01:57:13] Art Bell:  
 I know you can. But all right. So anyway, I just wanted to get that out of the way here at the beginning before my face goes.

@@ -647,7 +647,7 @@ I was contacted by Three Mile Island personnel, and they said we have to get in 
 Huh. All right.
 
 [00:50:02] Jan Newcombe Hodges:  
-And the robot itself could be equipped with spotlights, monitoring equipment, hydrolancing to wash down walls. Had a major gripper on there; it could pick up 250 pounds worth of material, things out of the way, going basically it went in where humans couldn't go first. It was the first entry unit.
+And the robot itself could be equipped with spotlights, monitoring equipment, hydrolancing to wash down walls. Had a major gripper on there; it could pick up 250 pounds worth of material, move things out of the way, go in. Basically, it went in where humans couldn't go first. It was the first entry unit.
 
 [00:50:21] Art Bell:  
 Did you operate it when it went in, Jan?
