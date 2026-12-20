@@ -144,13 +144,13 @@ Okay.
 If, if, if in fact this is a hoax, it's a hoax that was done a few years ago.
 
 [00:07:31] Art Bell:  
-I, I- why not ask you? You, you, you have seen, I guess we the audience should now know, you have seen at least 20 minutes of the film that none of the rest of us have yet seen, including apparent scenes of the wreckage. Is that correct?
+I, I- why not ask you? You have seen, I guess we the audience should now know, you have seen at least 20 minutes of the film that none of the rest of us have yet seen, including apparent scenes of the wreckage. Is that correct?
 
 [00:07:48] Bob Shell:  
 Well, it's, it's scenes of debris. There's, there's no scenes that I have seen of of the field where where the thing crashed.
 
 [00:07:57] Art Bell:  
-Right. I I understand.
+Right. I understand.
 
 [00:07:59] Bob Shell:  
 But I've seen films showing pieces of the wreckage on tables, being lifted up and turned around to different angles and displayed for the camera.
@@ -257,7 +257,7 @@ Well, I'd say that there's not too much point in doing the story if you can only
 I see.
 
 [00:12:03] Bob Shell:  
-The impact is somewhat lost. I suspect we will see the, the, the other networks and the other traditional news media catching on to this story at some point and starting to cover it.
+The impact is somewhat lost. I suspect we will see the other networks and the other traditional news media catching on to this story at some point and starting to cover it.
 
 [00:12:15] Art Bell:  
 All right, here's another question for you, and there are going to be many from the audience. And yes, audience, you will be able to talk to Bob here in a bit. Bob, a lot of people have said to me, old film like that- well, let, let me go back even further. People have said that color existed, and so there have been complaints. Well, why, they say, wasn't it in color? They had color then. They had the Wizard of Oz, and so why didn't they use color?
@@ -529,13 +529,13 @@ There's something written under the danger signs, but I haven't been able to rea
 And another question is about the clock. And since this is, I guess supposedly, a military site, why isn't the clock in a 24-hour clock where it goes 24 hours all the way around?
 
 [00:29:29] Art Bell:  
-All right. That's an interesting question. I I wouldn't have the answer.
+All right. That's an interesting question. I wouldn't have the answer.
 
 [00:29:33] Bob Shell:  
 No, I have no answer to that either, except that I have other photos from the same time period taken on military installations that show similar clocks. So that, that doesn't bother me because obviously they were- those clocks were used by the military. They may not have been the only ones used. There may have been 24-hour clocks used also.
 
 [00:29:54] Art Bell:  
-I'm beginning to get the distinct feeling that you feel as I do about this, Bob. And I, I can't be sure, but I lean toward thinking this film is authentic. How about you?
+I'm beginning to get the distinct feeling that you feel as I do about this, Bob. And I can't be sure, but I lean toward thinking this film is authentic. How about you?
 
 [00:30:07] Bob Shell:  
 Well, I'm not, I'm not going to say that, that I'm giving it the thumbs up yet. My, my gut feeling is that it's the real thing, but I have not established that to my own satisfaction yet.
@@ -571,7 +571,7 @@ It is untrue. There are nipples. They're very, very difficult to see, but they a
 It, it seemed like they were there, but very light color.
 
 [00:30:55] Bob Shell:  
-Well, that that, that is still not a resolved question.
+Well, that is still not a resolved question.
 
 [00:30:58] Art Bell:  
 Oh really?
@@ -620,7 +620,7 @@ Oh yeah.
 You know, I- you told me at the beginning of the show you were once CIA for a short time, and that that is not relevant to this at all. But maybe, maybe you can comment on that aspect of it. In other words, having been on the inside, is that something that you would consider likely or not? I
 
 [00:34:29] Bob Shell:  
-I don't consider it likely. I consider it possible. Possible. I'd say it's fairly remote because I think there would be easier ways to scare the Russians and, and in more productive ways. So I don't I don't really know how likely that scenario is. I think it fits pretty low on the likelihood scale at this point.
+I don't consider it likely. I consider it possible. Possible. I'd say it's fairly remote because I think there would be easier ways to scare the Russians and, and in more productive ways. So I don't really know how likely that scenario is. I think it fits pretty low on the likelihood scale at this point.
 
 [00:34:47] Art Bell:  
 Well, I would have to agree because we were at, obviously, the beginning of the nuclear age, and if you wanted to scare the Russians, we had some pretty real things to scare them with.
@@ -671,7 +671,7 @@ Yes. Yes.
 A money-making deal.
 
 [00:35:44] Art Bell:  
-Well, I certainly saw that, but I, I, I did not see that.
+Well, I certainly saw that, but I did not see that.
 
 [00:35:49] Caller 4:  
 There was, it was- there were about three very brief scenes of the film itself.
@@ -942,7 +942,7 @@ But on the other side of the mountains from those plains,
 South about 10 miles southwest of Socorro, in a small dry lake bed, and the dry lake bed has been visited recently, about a month ago, by a colleague of mine who verified that in fact there is a small dry lake bed there, even though it shows up on no maps, not even on USGS maps, and that there's about a 50-foot diameter area where the crash was supposed to be, which has obviously been excavated at some time in the past and filled in with soil from somewhere else.
 
 [00:54:40] Art Bell:  
-Oh. Oh. Gee, you're, you're telling us a lot of new stuff tonight. And again, for the later audience, there were a couple of other things that, that, that you suggested earlier that you knew that are not out publicly yet. You've seen 20 minutes, for example, of the film that nobody else has seen, including pieces of debris. Is that a better word? Debris, wreckage, whatever.
+Oh. Oh. Gee, you're, you're telling us a lot of new stuff tonight. And again, for the later audience, there were a couple of other things that you suggested earlier that you knew that are not out publicly yet. You've seen 20 minutes, for example, of the film that nobody else has seen, including pieces of debris. Is that a better word? Debris, wreckage, whatever.
 
 [00:55:04] Bob Shell:  
 Yeah. Debris, wreckage, whatever. When, when, when the thing came down, first of all, the thing came down possibly not by accident, possibly because we shot it down.
@@ -1128,7 +1128,7 @@ I think his greatest fear is of the IRS because he insisted that the payment for
 I see.
 
 [01:07:04] Bob Shell:  
-And he said that he was passing most of the money to his daughter. I think, I think he doesn't want him- himself or his daughter to be hassled by the IRS.
+And he said that he was passing most of the money to his daughter. I think he doesn't want him- himself or his daughter to be hassled by the IRS.
 
 [01:07:17] Art Bell:  
 All right, good answer. "Art, for those who complain about the quality of the film. Let us not forget, the cameraman said that the reason he held onto the film in the first place was because he knew that he had overexposed it and was going to need- it was going to need to be processed in a particular way." Does that sound right to you, Bob?
@@ -1734,7 +1734,7 @@ Yeah.
 Maybe this man is an abductee and is suffering from the consequence.
 
 [01:42:11] Art Bell:  
-Well, I, you know, I, I, I don't want to be mean to him, but I, I've had a lot of calls like that. I understand where they originate from, and I understand the why of them, and I think, Bob, it explains why the government is hesitant to come out and really admit this because it would just- it would be socially horrendously disruptive. Not for Bob Shell and maybe not for Art Bell and maybe not for a lot of the callers, but the kind of guy who just called us would absolutely come apart.
+Well, I, you know, I don't want to be mean to him, but I, I've had a lot of calls like that. I understand where they originate from, and I understand the why of them, and I think, Bob, it explains why the government is hesitant to come out and really admit this because it would just- it would be socially horrendously disruptive. Not for Bob Shell and maybe not for Art Bell and maybe not for a lot of the callers, but the kind of guy who just called us would absolutely come apart.
 
 [01:42:46] Bob Shell:  
 One, one of the problems and one of the possible reasons for all this cover-up also is that the government doesn't really want to admit to us that there are people flying around out there who can come into our most sensitive areas at will and we can't do a darn thing about it.
@@ -1927,7 +1927,7 @@ Hi. Hi. You know, considering that the way that some of these visitors were sort
 Well, how do you know it hasn't?
 
 [01:56:01] Caller 15:  
-Exactly. One thing, as I was watching the film last night, it did seem kind of- it was a little bit hard to follow the flow of it because there was a lot of editing and, and, and all like that. But I did notice that the, the, the color, or at least the grayscale of the skin, seemed to change. It was sort of a whitish gray in the beginning, and towards the end, the, the, the face, anyway, seemed to be very much darker than that. And it sort of seemed to me that if this was a hoax, that was a real thoughtful touch. It just, it just lent a whole, a whole lot more credibility to the whole thing.
+Exactly. One thing, as I was watching the film last night, it did seem kind of- it was a little bit hard to follow the flow of it because there was a lot of editing and all like that. But I did notice that the, the, the color, or at least the grayscale of the skin, seemed to change. It was sort of a whitish gray in the beginning, and towards the end, the, the, the face, anyway, seemed to be very much darker than that. And it sort of seemed to me that if this was a hoax, that was a real thoughtful touch. It just, it just lent a whole, a whole lot more credibility to the whole thing.
 
 [01:56:40] Art Bell:  
 Caller, where are you?
@@ -1939,7 +1939,7 @@ Culver City, California.
 All right, good. Thank you very much. Did you also notice that, Bob?
 
 [01:56:46] Bob Shell:  
-What that is, is, is what I mentioned earlier- the density variation in the film because it was hand processed.
+What that is what I mentioned earlier- the density variation in the film because it was hand processed.
 
 [01:56:52] Art Bell:  
 You have seen something we have not seen. You have seen the uninterrupted version. Now Fox, of course, cut it up and made it dramatic and did interviews and sort of pieced it out. And a lot of people have complained about that. When you see the film in an uninterrupted version, as you have seen it, does it, does it add credibility or detract credibility? Did Fox take things out that might make people say, "Gee, what a fake"? Or when you see the whole film, are you more impressed?
@@ -2002,7 +2002,7 @@ Well, I've been asking that. I would imagine after the program we're doing this 
 Yeah, but if you think of that big of a story, you think they would they would get the rights?
 
 [01:59:46] Art Bell:  
-I agree. I, I mean I absolutely agree. Their news departments would be pursuing this. I also think, sir, that if there was a major hole that could be shot in this, NBC or ABC or one of the others would, would do it and, and get Fox at the same time. Wouldn't you?
+I agree. I mean I absolutely agree. Their news departments would be pursuing this. I also think, sir, that if there was a major hole that could be shot in this, NBC or ABC or one of the others would, would do it and, and get Fox at the same time. Wouldn't you?
 
 [02:00:07] Caller 16:  
 Yeah, I would. I just- I just seems like you know, the thing looks like a doll when you first look at it. It's kind of hard to believe, you know, because I was reading one of those alien books and I was reading true stories of this guy and his wife that got snatched up by an aircraft and it was unbelievable to read something like that. You can't believe it. It's hard to-
@@ -2026,7 +2026,7 @@ I think healthy skepticism is one thing, and there's nothing wrong with that. Bu
 He just should hang up on him.
 
 [02:00:48] Art Bell:  
-No, it was a frightened person, sir. I, I don't want to- you know, there's- I don't want to be mean to anybody. Here's one for you, Bob. "Can you ask your guest if he knows if any blood or tissue samples were saved so possible DNA test could be done today?"
+No, it was a frightened person, sir. I don't want to- you know, there's- I don't want to be mean to anybody. Here's one for you, Bob. "Can you ask your guest if he knows if any blood or tissue samples were saved so possible DNA test could be done today?"
 
 [02:01:05] Bob Shell:  
 Well, there's no way in the world I could know that. I assume that that was done. I mean, there's no point in going through this elaborate dissection if you're not going to save the stuff that you- that you're detecting, and so I would assume that, that large portions of the four bodies- there were four creatures total.

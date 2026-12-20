@@ -74,7 +74,7 @@ There are photographs in the '70s and early '80s.
 Yes.
 
 [00:11:13] Jim Dilettoso:  
-There are photographs and some of the photographs in the modern era, I am genuinely sus.
+There are photographs in the modern era. And some of the photographs in the modern era, I am genuinely suspect.
 
 [00:11:20] Art Bell:  
 And what we're debating the older photographs. Would you still sort of stand by in saying that you see no evidence of hoax?
@@ -356,7 +356,7 @@ Both of you, relax. Hold it right there. We'll be back for before we. Well, let'
 If you have a fax for Art Bell in the Kingdom of Nye, send it to him at area code 702-727-8499. 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now, here again is Art.
 
 [00:34:21] Art Bell:  
-Good morning, everybody. We are in the middle of a debate. The debaters are Kal Korff. Kal Korff is read from the back of his book. Many regard Kal as a debunker, a UFO debunker. He would probably deny that. The back of his book says he is president and CEO of Total Research, a think tank dedicated to studying humankind's most enduring mysteries and phenomena. He is also a popular author and lecturer on topics ranging from UFOs and space exploration to political and social issues. He's made many TV and radio appearances. In recent years, he has been regarded by many as a debunker. On the other side of the coin, we have Jim Dilettoso, who is a photographic expert, is currently CEO, president Prior to that, he was in the entertainment industry for 15 years. There are three areas of debate. We are still talking about the Billy Meier case. The Billy Meier case, of course, from Switzerland. I would suggest to all of you, provided the clearest photographs of UFOs ever taken. We are debating the early UFO photographs taken by Billy Meier, and of course, Kal Korff's position is they are a latent hoax, his words. And Jim Dilettoso, who thinks they are genuine, neither one of these gentlemen had available to them the negatives of these photographs. We will again pick up on one specific photo we're discussing, so you're caught up in a moment. So all of that continuing in a moment. Have to lose, but the fact. All right, again we are going to agenda wise finish up with the Meier case, then move on to the Phoenix Lights, so called, and then finally the toughest area of all, the allegations, very serious ones, flying back and forth with regard to credentials, and that's where it's probably going to get to be a little rough. But right now, what I would like to do is again invite anybody in the audience to go to my website where we have a very special setup. As you listen to these gentlemen this evening, you're able to vote that you think one or the other is prevailing in the debate. And by the way, I would remind my audience that if you change your mind as the debate goes on, you may change your vote. There are also links to both of these gentlemen's websites. Now, gentlemen, you're both back on the air again. And Kal, I would like to ask you. I've got your book here, Kal. My webmaster is very efficient, and of course, you can go to some of the Meier's sites. I went to chapter four, Kal, and the first photograph I find is of a saucer with behind some trees.
+Good morning, everybody. We are in the middle of a debate. The debaters are Kal Korff. Kal Korff is read from the back of his book. Many regard Kal as a debunker, a UFO debunker. He would probably deny that. The back of his book says he is president and CEO of Total Research, a think tank dedicated to studying humankind's most enduring mysteries and phenomena. He is also a popular author and lecturer on topics ranging from UFOs and space exploration to political and social issues. He's made many TV and radio appearances. In recent years, he has been regarded by many as a debunker. On the other side of the coin, we have Jim Dilettoso, who is a photographic expert, is currently CEO, president of Village Labs, and that's been for 15 years now. Prior to that, he was in the entertainment industry for 15 years. There are three areas of debate. We are still talking about the Billy Meier case. The Billy Meier case, of course, from Switzerland. I would suggest to all of you, provided the clearest photographs of UFOs ever taken. We are debating the early UFO photographs taken by Billy Meier, and of course, Kal Korff's position is they are a latent hoax, his words. And Jim Dilettoso, who thinks they are genuine, neither one of these gentlemen had available to them the negatives of these photographs. We will again pick up on one specific photo we're discussing, so you're caught up in a moment. So all of that continuing in a moment. Have to lose, but the fact. All right, again we are going to agenda wise finish up with the Meier case, then move on to the Phoenix Lights, so called, and then finally the toughest area of all, the allegations, very serious ones, flying back and forth with regard to credentials, and that's where it's probably going to get to be a little rough. But right now, what I would like to do is again invite anybody in the audience to go to my website where we have a very special setup. As you listen to these gentlemen this evening, you're able to vote that you think one or the other is prevailing in the debate. And by the way, I would remind my audience that if you change your mind as the debate goes on, you may change your vote. There are also links to both of these gentlemen's websites. Now, gentlemen, you're both back on the air again. And Kal, I would like to ask you. I've got your book here, Kal. My webmaster is very efficient, and of course, you can go to some of the Meier's sites. I went to chapter four, Kal, and the first photograph I find is of a saucer with behind some trees.
 
 [00:37:23] Kal Korff:  
 I'm looking at it now, Art, and you'll notice the chapter begins with an endorsement of my from Dr. Bruce Maccabee and the endorsement from Bruce Maccabee. Aren't they his formulas? Okay,
@@ -500,7 +500,7 @@ Well, apparently not because you haven't even opened it, Jim.
 All right, but again, we're arguing about we know he hasn't read the book, and you've both seen the same photographs. One believing they're absolutely genuine, the other believing they're absolutely a hoax.
 
 [00:45:33] Jim Dilettoso:  
-And people that are known skeptics, ranging from Michael Malin to Eric Eliason and others, who all signed non-disclosures that we went to understand what we had here, and I don't think that I could get Michael Malin to lie for me. Michael, in the book Light Years, said that he thought I was optimistic, jovial, a believer, but he didn't say anything that he could find to be a hoax in the Meier case, and I find that very revealing. I find that very revealing. And if we were trying to create a hoax, or if Meier was perpetrating a hoax, and we were all naively entrapped by it, what a wild thing we did, Jim.
+And people that are known skeptics, ranging from Michael Malin to Eric Eliason and others, who all signed non-disclosures that we went to in an attempt to understand what we had here, and I don't think that I could get Michael Malin to lie for me. Michael, in the book Light Years, said that he thought I was optimistic, jovial, a believer, but he didn't say anything that he could find to be a hoax in the Meier case, and I find that very revealing. I find that very revealing. And if we were trying to create a hoax, or if Meier was perpetrating a hoax, and we were all naively entrapped by it, what a wild thing we did, Jim.
 
 [00:46:28] Art Bell:  
 There's no question about the credentials of Dr. Malin. Now, did he make a specific statement, as you just suggested, that he found nothing in the Meier photographs to suggest hoaxes?
@@ -1808,7 +1808,7 @@ I don't have an eyewitness here now, Kal. I have you.
 Oh yeah, but I'm not Docc Hilford, okay?
 
 [02:13:29] Jim Dilettoso:  
-But Ortega story.
+But Docc Hilford was not in the Tony Ortega story.
 
 [02:13:30] Kal Korff:  
 No, but he's been on the air talking about you being a con artist, Jim. And you know that. Hey, I'm just quoting the witness, just like when I interviewed people who were there with Meier Holt's photos.
@@ -2171,13 +2171,13 @@ Do you want me to quote them?
 Go ahead.
 
 [02:33:00] Kal Korff:  
-July 1991, we were shown four 8x10 color photos, four 35 millimeter negatives, four 35 millimeter color slides of a UFO and a jet aircraft.
+In late July 1991, we were shown four 8x10 color photos, four 35 millimeter negatives, four 35 millimeter color slides of a UFO and a jet aircraft.
 
 [02:33:09] Jim Dilettoso:  
 You skip the first few sentences.
 
 [02:33:14] Kal Korff:  
-Yeah, but Jim, read them.
+Yeah, but Jim, you just told me to read them.
 
 [02:33:14] Art Bell:  
 But Jim, but Jim, that that dates it as a '91.
@@ -2600,7 +2600,7 @@ Also, the challenge is anybody can explain.
 All right, thank you very much. Can anybody explain it? No, no. Billy Meier, he was there. You would listen to him talk. Bob who claims that he had contact and saw this sports model and others, how would a debunker prove anything? We're dealing with statements people made that cannot be verified. So, what is the challenge to a debunker? I'm sorry, I don't follow that. Wildcard line, you're on the air.
 
 [03:03:22] Caller 5:  
-Yeah, our earlier relative to the photograph they talked about in the first hour, being first entered in photography back in the '40s and '50s when film was real slow. One of the things that was never brought up is the fact that one of the reasons that the truck in the background and things in the far background might be out of focus is most the cameras they weren't on a tripod, the further it was away, the more chance there'd be for jiggling in the picture, and it wouldn't be in focus.
+Yeah, our earlier relative to the photograph they talked about in the first hour, being first entered in photography back in the '40s and '50s when film was real slow. One of the things that was never brought up is the fact that one of the reasons that the truck in the background and things in the far background might be out of focus is most of the cameras were handheld. And if they weren't on a tripod, the further it was away, the more chance there'd be for jiggling in the picture, and it wouldn't be in focus.
 
 [03:03:53] Art Bell:  
 That's certainly a possibility. Where the spaceship goes by would be. Yeah, that's something that Jim Dilettoso could have brought up. Also, that truck-it was it moving or not moving? If it was moving, it'd be out of focus too. That that is additionally a good point, sir. Thank you. Right. The debate stands as it was, and Jim could have brought up any of those things as an answer to Kal Korff, but he did not. West of the Rockies, you're on the air. Hello.
@@ -2714,7 +2714,7 @@ Hi, Art. It's Cal in Oregon.
 Hello. How you doing?
 
 [03:09:39] Caller 8 (Cal):  
-Fine. It was tough. Mister Korff makes it the man that just was talking, I agree with. It's really sad because I always liked Mr. Dilettoso's delivery and his information. I didn't necessarily believe or disbelieve before tonight, but Mr. Korff, I find it fascinating that he can split hairs and tell you anything and everything about Dilettoso's information and books and life and all this. And he doesn't even know his own quotes. He doesn't even know his own books. He couldn't even give you the right page for the right picture that you were looking at. And then you know you said you asked him for photos to be you know put up on your website.
+Fine. It was tough. Mister Korff makes it very tough to listen, but the man that just was talking, I agree with. It's really sad because I always liked Mr. Dilettoso's delivery and his information. I didn't necessarily believe or disbelieve before tonight, but Mr. Korff, I find it fascinating that he can split hairs and tell you anything and everything about Dilettoso's information and books and life and all this. And he doesn't even know his own quotes. He doesn't even know his own books. He couldn't even give you the right page for the right picture that you were looking at. And then you know you said you asked him for photos to be you know put up on your website.
 
 [03:10:30] Art Bell:  
 Yes.

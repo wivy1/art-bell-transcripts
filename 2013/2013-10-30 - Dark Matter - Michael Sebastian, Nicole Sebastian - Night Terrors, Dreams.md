@@ -142,7 +142,7 @@ Really?
 Yeah. And once we do, boom, it goes away.
 
 [00:23:51] Michael Sebastian:  
-And night terrors are usually are they're related to an event of some sort. For example, veterans with PTSD that have been in some dark place in combat, and they bring that back in their consciousness. In many cases, it's people who have been traumatized one way or another, and they go to an extremely dark place. And where they actually go is is an interesting speculation, also. But we have found that it involves, believe it or not, travel in other dimensions, and we get off into a dark area. So what we get from the night terror when we wake up is really a travel log of where we've been, some place extremely dark and threatening.
+And night terrors are usually are they're related to an event of some sort. For example, veterans with PTSD that have been in some dark place in combat, and they bring that back in their consciousness. In many cases, it's people who have been traumatized one way or another, and they go to an extremely dark place. And where they actually go is an interesting speculation, also. But we have found that it involves, believe it or not, travel in other dimensions, and we get off into a dark area. So what we get from the night terror when we wake up is really a travel log of where we've been, some place extremely dark and threatening.
 
 [00:24:42] Art Bell:  
 All right. Well, a moment ago it was said that night terrors come from within ourselves. Correct?
@@ -1066,7 +1066,7 @@ For me, it comes down to going there, experiencing it.
 In other words, going there?
 
 [01:57:21] Michael Sebastian:  
-Yeah, and what is truth, really? Well, truth is is a knowingness that we've experienced. When we experience something at personally at a personal level, it becomes a knowingness, and seven billion people on the planet can say, "Oh, that's not so," and I'll say, "Yes, it is," because I know it to be so. Thereby, when I sleep and I dream and I leave the body or I leave the body soul travel in meditation or contemplation whatever you want to call it, I have experiences in places that I bring back here in full knowingness that allows me to say 110% that I know there's a life after death. I know there is no death that there's just a translation a shifting of energy because and I
+Yeah, and what is truth, really? Well, truth is a knowingness that we've experienced. When we experience something at personally at a personal level, it becomes a knowingness, and seven billion people on the planet can say, "Oh, that's not so," and I'll say, "Yes, it is," because I know it to be so. Thereby, when I sleep and I dream and I leave the body or I leave the body soul travel in meditation or contemplation whatever you want to call it, I have experiences in places that I bring back here in full knowingness that allows me to say 110% that I know there's a life after death. I know there is no death that there's just a translation a shifting of energy because and I
 
 [01:58:18] Art Bell:  
 What is it that makes you know that, Michael?
@@ -1601,7 +1601,7 @@ Yep. But what I wanted to ask your guest there is, I have a reoccurring dream th
 Wow! And you're telling me you have this every birthday of your life?
 
 [02:42:41] Caller 9 (Mark):  
-Every birthday of yes, it did not happen. It did not happen last year, and actually, I don't know why it didn't happen. My only guess is is I just got a dog last year, and she, you know, she's been in my life for a little while now, and I have not had that dream since I've gotten her. But
+Every birthday of yes, it did not happen. It did not happen last year, and actually, I don't know why it didn't happen. My only guess is I just got a dog last year, and she, you know, she's been in my life for a little while now, and I have not had that dream since I've gotten her. But
 
 [02:43:07] Art Bell:  
 Maybe she protected you. All right, you two. That's pretty wild stuff, you know. Except for one year to have the same dream every year on your birthday, that's pretty eerie.

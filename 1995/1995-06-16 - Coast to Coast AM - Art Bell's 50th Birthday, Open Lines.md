@@ -1442,7 +1442,7 @@ Happy birthday, Art! From Sherm Simmons at the flagship station.
 [01:32:01] Christine Wallace (recording):  
 Happy birthday, Art Bell! From Christine Wallace and Kathy's assistant, wishing you all the best.
 
-[01:32:08] Ross (recording):  
+[01:32:08] Ross Mitchell (recording):  
 From a little man with a big heart. This is Ross saying, "Happy birthday, Art!"
 
 [01:32:10] Tim Caswell (recording):  

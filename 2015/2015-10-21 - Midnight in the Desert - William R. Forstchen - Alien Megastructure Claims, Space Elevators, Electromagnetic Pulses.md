@@ -728,7 +728,7 @@ Correct. Yes,
 That's just simply not the case with pillar to the sky.
 
 [01:09:41] William R. Forstchen:  
-Well, there's the beauty of it because you're overcoming gravity when you're building a building that's a thousand to three thousand feet high, but when you have a building going all the way out to geosynchronous orbit, whether it's actually a counterweight that will finally be placed out beyond geosync, the rotation of the Earth imparts centrifugal force, which will keep the thing rigid. If anything, your concern is that it might split and fly up and apart rather than collapse down.
+Well, there's the beauty of it because you're overcoming gravity when you're building a building that's a thousand to three thousand feet high, but when you have a building going all the way out to geosynchronous orbit, where there is actually a counterweight that will finally be placed out beyond geosync, the rotation of the Earth imparts centrifugal force, which will keep the thing rigid. If anything, your concern is that it might split and fly up and apart rather than collapse down.
 
 [01:10:12] Art Bell:  
 Okay. Other than the possibility of being halfway to anywhere, which certainly you would be, what would you tout as the economic benefits of this? What else could you do with it beyond launching elsewhere?
@@ -1130,7 +1130,7 @@ Yes,
 That's what they want. And then we have North Korea, and we don't know what the hell they want, but they're crazy, and they're crazy enough to probably do something like you have described, and of course, if we didn't get into some full-scale war, we would obliterate North Korea. I mean, you know, if we would know who did it. I'm pretty sure, and we would absolutely obliterate that nation. There would be nothing living.
 
 [01:43:04] William R. Forstchen:  
-And yet, as I wrote in the novel, once I get towards the end, the ward comes in from the outside. Well, looks like it might have been North Korea or Iran, and maybe about a thousand years from now to be able to sell souvenirs made of glass once the radioactivity level drops. To which a character says back, " Does that change anything? We're all dead. Does that change anything? And regarding North Korea or even hitting Iran." Who are we killing? The slaves that are on the surface of North Korea, while the monsters who created the madness are in bunkers two to three thousand feet deep. So there's no deterrence to them as mutual assured destruction, as we had with the Russians. And very quickly, let me throw one other thing in. Have you read the article in Atlantic Monthly in March titled " What Does ISIS
+And yet, as I wrote in the novel One Second After, towards the end, the word comes in from the outside. Well, looks like it might have been North Korea or Iran, and maybe about a thousand years from now to be able to sell souvenirs made of glass once the radioactivity level drops. To which a character says back, " Does that change anything? We're all dead. Does that change anything? And regarding North Korea or even hitting Iran." Who are we killing? The slaves that are on the surface of North Korea, while the monsters who created the madness are in bunkers two to three thousand feet deep. So there's no deterrence to them as mutual assured destruction, as we had with the Russians. And very quickly, let me throw one other thing in. Have you read the article in Atlantic Monthly in March titled " What Does ISIS
 
 [01:43:55] Art Bell:  
 Want"? I am I'm aware of the contents of it, and it's pretty much as I described to you.

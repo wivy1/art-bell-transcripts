@@ -923,7 +923,13 @@ They are the main funders of this research. Yep.
 Well, of course. Wow, I learn something on this program all the time. Is it the - do you happen to know who's doing the main funding? Is it CIA, NSA? Who's doing this?
 
 [01:59:34] Dean Radin:  
-You name it. They're all funding it. They're all funding it. Yep.
+You name it. They're all funding it.
+
+[01:59:37] Art Bell:  
+They're all funding it, huh?
+
+[01:59:38] Dean Radin:  
+Yep.
 
 [01:59:39] Art Bell:  
 Are we leading the world? Do you happen to know, Doctor Radin, in this field, or are we playing catch up?

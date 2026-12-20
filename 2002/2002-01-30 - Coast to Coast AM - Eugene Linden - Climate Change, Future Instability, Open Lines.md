@@ -407,7 +407,7 @@ Yes, Mike.
 Yeah, it was interesting hearing Mel's story last night. I have to tell you, it's pretty wild. He's always pretty entertaining when you have him on.
 
 [00:32:30] Art Bell:  
-I'm the one person you don't have to tell that it's wild. I was here all the time. I knew. Yeah, about the weather.
+Yeah, about the weather. I'm the one person you don't have to tell that it's wild. I was here all the time. I know. About the weather.
 
 [00:32:38] Caller 6 (Mike):  
 About the weather, yeah. I was just out in Pennsylvania. I'm a truck driver, and I just out there. We, it's amazing how warm it is out here this time of year.

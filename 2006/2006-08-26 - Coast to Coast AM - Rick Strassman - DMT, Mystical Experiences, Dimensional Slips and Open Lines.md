@@ -981,10 +981,10 @@ Ah, well, thank you. I lived, of course, in Anchorage for three years.
 Oh, did you?
 
 [01:43:03] Art Bell:  
-And I've - oh yes, yes, yes, and I've been to your part of the world.
+Oh, yes, yes, yes, and I've been to your part of the world.
 
 [01:43:06] Caller 19 (Bernard):  
-Yeah, I just recently moved down here to Southeast from Anchorage. Last time I spoke to you, I was in Anchorage, and I just wanted to thank you for the mass consciousness for my or safe return of my dog, and my dog had disappeared, and I was very worried about my dog. It was gone for About two days in the freezing cold in the winter, and after talking with you, the dog returned to where I was temporarily staying at, and the dog was, you know, not familiar with that terrain, and just I don't know how it survived, but it did.
+Yeah, I just recently moved down here to Southeast from Anchorage. Last time I spoke to you, I was in Anchorage, and I just wanted to thank you for the mass consciousness for my safe return of my dog, and my dog had disappeared, and I was very worried about my dog. It was gone for About two days in the freezing cold in the winter, and after talking with you, the dog returned to where I was temporarily staying at, and the dog was, you know, not familiar with that terrain, and just I don't know how it survived, but it did.
 
 [01:43:52] Art Bell:  
 My, I don't. I have no idea, and I don't know where. How does mass consciousness play into that?

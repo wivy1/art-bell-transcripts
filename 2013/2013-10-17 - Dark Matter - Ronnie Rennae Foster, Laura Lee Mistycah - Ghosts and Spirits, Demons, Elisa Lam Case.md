@@ -1067,7 +1067,7 @@ Okay. I guess. I guess. If you'll excuse me, that before we leave the subject of
 Exactly. Exactly. So that should make you feel better.
 
 [01:33:42] Art Bell:  
-Is is that true? By the way, of all death, in other words, you mentioned that there were many levels above and none below.
+Is that true? By the way, of all death, in other words, you mentioned that there were many levels above and none below.
 
 [01:33:53] Ronnie Rennae Foster:  
 Oh, I'm glad you brought that back up because we don't believe in hell, and we don't believe that God sends us to hell. However, we do believe that you have a right to choose, like we have a right to choose here. You have a right to choose on the other side, and if you believe that you are going to go to hell, then you can create a hell for yourself. You can create it. However,
@@ -1112,7 +1112,7 @@ Yes, I have children.
 Okay, and they were at these hauntings were pretty obvious if the children were noticing.
 
 [01:39:17] Laura Lee Mistycah:  
-Yes, they all started having. They all knew that something was wrong with the house, and there was a place in the basement that we called the skeleton closet, and it was creepy. It was like a fruit room, but there was an entity in there, and just really weird things would happen. The clothes in the laundry room would come out as if somebody had wrapped a string around them, and then they're all knotted together and really staticky and just some very very strange things. We would hear things, we would see things. So I didn't know anything about anything. And so what I started doing is is putting psychic auto reverse tape players in all of the rooms, in all of the closets. And every once in a while, I would tune into it, and some of them would be taken out, and I would keep redoing it. And pretty soon, everything started to change. Now this story is in the book, and so I'd like people to read that because it's it helps you understand that you can do something about your own house, and it tells how I did that. And we had a toilet that would flush every night at 10 o'clock, and we called it our potty geist.
+Yes, they all started having. They all knew that something was wrong with the house, and there was a place in the basement that we called the skeleton closet, and it was creepy. It was like a fruit room, but there was an entity in there, and just really weird things would happen. The clothes in the laundry room would come out as if somebody had wrapped a string around them, and then they're all knotted together and really staticky and just some very very strange things. We would hear things, we would see things. So I didn't know anything about anything. And so what I started doing is putting psychic auto reverse tape players in all of the rooms, in all of the closets. And every once in a while, I would tune into it, and some of them would be taken out, and I would keep redoing it. And pretty soon, everything started to change. Now this story is in the book, and so I'd like people to read that because it's it helps you understand that you can do something about your own house, and it tells how I did that. And we had a toilet that would flush every night at 10 o'clock, and we called it our potty geist.
 
 [01:40:51] Art Bell:  
 Potty geist, Laura. Are children more sensitive to? It's my feeling they are to these sorts of things. I think it's the sensitivity they get when they're just months old, frankly, and then they grow out of it, sort of.
@@ -1172,7 +1172,7 @@ It depends on who you asked and which.
 Well, the leaders, and then they would say, we don't have leaders.
 
 [01:43:58] Laura Lee Mistycah:  
-Well, this is true, and because it's an underground movement, and as soon as you have a leader, then they would be a target. And so it was very well organized that way, where there's no leader, everybody is is just following this idea of the banksters ruining everybody's lives. Right.
+Well, this is true, and because it's an underground movement, and as soon as you have a leader, then they would be a target. And so it was very well organized that way, where there's no leader, everybody is just following this idea of the banksters ruining everybody's lives. Right.
 
 [01:44:23] Art Bell:  
 Well, they weren't wrong about that, were they?
@@ -1589,7 +1589,7 @@ Okay.
 Yeah.
 
 [02:10:06] Ronnie Rennae Foster:  
-Well, you know what I was getting, and this is kind of weird, and I guess there's no way to confirm it, but I think your daughter was a twin In the womb, and the one twin didn't make it, but she did, and this girl is is her twin and stays with her even though she doesn't have a physical body. She's there in spirit with her.
+Well, you know what I was getting, and this is kind of weird, and I guess there's no way to confirm it, but I think your daughter was a twin In the womb, and the one twin didn't make it, but she did, and this girl is her twin and stays with her even though she doesn't have a physical body. She's there in spirit with her.
 
 [02:10:31] Art Bell:  
 That'd be weird.
@@ -2048,7 +2048,7 @@ Well, there's interdimensional beings. Is that where you're going to go with thi
 Right.
 
 [02:41:22] Laura Lee Mistycah:  
-What you might be seeing is is beings that can go back and forth into dimensions, and you're just catching them while they're moving.
+What you might be seeing is beings that can go back and forth into dimensions, and you're just catching them while they're moving.
 
 [02:41:32] Art Bell:  
 I would more easily buy that.
@@ -2473,7 +2473,7 @@ Yeah.
 And we're kicking the bucket all the time. Some of us, I suppose, are going on; others linger. That's a bunch.
 
 [03:10:58] Ronnie Rennae Foster:  
-Well, in hundreds and hundreds of years ago, I mean, we've talked to ghosts that have been stuck for that long. They died in the battlefield, or you know, going across country when to settle the country. They passed, and so yeah. There's a lot of ghosts out there. So I don't think you're going to get away from them. The only thing you can do is is get the knowledge. What is it? Why are they? What's going on? You know, I hate to beat the drum about reading the book, but we wrote it for that reason. And then the rocks always help. But as a little crystal kid, because she's seeing them, you know, we work with this one for so long to help him just detach because they're magnets. So educate yourself.
+Well, in hundreds and hundreds of years ago, I mean, we've talked to ghosts that have been stuck for that long. They died in the battlefield, or you know, going across country when to settle the country. They passed, and so yeah. There's a lot of ghosts out there. So I don't think you're going to get away from them. The only thing you can do is get the knowledge. What is it? Why are they? What's going on? You know, I hate to beat the drum about reading the book, but we wrote it for that reason. And then the rocks always help. But as a little crystal kid, because she's seeing them, you know, we work with this one for so long to help him just detach because they're magnets. So educate yourself.
 
 [03:11:53] Art Bell:  
 Okay, you mentioned some of them are there for hundreds of years. You said that right?

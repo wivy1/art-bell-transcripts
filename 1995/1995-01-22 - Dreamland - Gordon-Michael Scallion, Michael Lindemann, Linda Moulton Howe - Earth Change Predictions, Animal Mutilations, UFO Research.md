@@ -57,7 +57,7 @@ Oh my!
 [00:04:33] Gordon-Michael Scallion:  
 And the client thought I was having a stroke. I didn't know what I was having, and so I was then taken to a hospital. I wasn't in pain. It was more of, of a fear and just being very, very frightened, not knowing what was wrong. And while I was in the hospital, they were going to keep me overnight for observations and do tests in the morning.
 
-And so that night, I was watching television and just writing some notes, just trying to pass the time and not think about it. And, and the room filled up with all forms of light, colors, and rainbows, at which time, of course, I thought that indeed there was really something terribly wrong with me, and I reached for the nurse-call button and went to grab it and pulled, and the call button ended up swinging on the end of the bed, and I couldn't reach it. And I had IVs in both of my arms, and the bottle started swinging back and forth. And so I, I looked up and was trying to figure out how I can disconnect these bottles and, and go out into the hallway.
+And so that night, I was watching television and just writing some notes, just trying to pass the time and not think about it. And, and the room filled up with all forms of light, colors, and rainbows, at which time, of course, I thought that indeed there was really something terribly wrong with me, and I reached for the nurse-call button and went to grab it and pulled, and the call button ended up swinging on the end of the bed, and I couldn't reach it. And I had IVs in both of my arms, and the bottle started swinging back and forth. And so I looked up and was trying to figure out how I can disconnect these bottles and, and go out into the hallway.
 
 And then something just came over me, and I calmed down for some strange reason. And, and a person appeared, or at least the, the form of a person, and proceeded to tell me to write down some things. And I don't know if at that time if I was totally terrified or whether I remember at that time I was thinking that maybe it was something in the IVs that I was reacting to, some kind of a hallucinatory experience.
 
@@ -89,7 +89,7 @@ So I went through that test, and then I said, "Well, why don't you look at these
 Well, that's odd, isn't it? Because you would think that he would imagine there would be a clue there to the origins.
 
 [00:08:36] Gordon-Michael Scallion:  
-Yeah. So I, I, I dismissed him, and I had a friend I used to go sailing with who, who was also a Gestalt therapist, and so I called him up and I told him what had happened, and he would-he just loved to sail, so he-anything for an excuse to go sailing, for him to get out of his practice.
+Yeah. So I dismissed him, and I had a friend I used to go sailing with who, who was also a Gestalt therapist, and so I called him up and I told him what had happened, and he would-he just loved to sail, so he-anything for an excuse to go sailing, for him to get out of his practice.
 
 [00:08:54] Art Bell:  
 Sure.
@@ -113,15 +113,15 @@ Yeah. So the next morning he calls me up bright and early. It was like, like sev
 I can imagine.
 
 [00:09:34] Gordon-Michael Scallion:  
-Yeah. So he, he gave me some encouragement, and we, we did a lot of talking for the next week or so, but the phenomena got so strong that I, I just couldn't deal with it.
+Yeah. So he, he gave me some encouragement, and we, we did a lot of talking for the next week or so, but the phenomena got so strong that I just couldn't deal with it.
 
-I had a lot of early-life religious background growing up, very strong religious background, and, and I, I just felt that maybe the problem was that I was having too good a time in life, and, and I-in every guilt feeling in my body started to come out, and I just decided that I just had to leave the area. I just couldn't. I figured if I went-if I moved away, it would-the phenomena would stop, and so I packed up everything and, and, and went back to New England, and it did stop for about two months.
+I had a lot of early-life religious background growing up, very strong religious background, and, and I just felt that maybe the problem was that I was having too good a time in life, and, and I-in every guilt feeling in my body started to come out, and I just decided that I just had to leave the area. I just couldn't. I figured if I went-if I moved away, it would-the phenomena would stop, and so I packed up everything and went back to New England, and it did stop for about two months.
 
 [00:10:16] Art Bell:  
 Your steps are logical, and I think anybody in your position would have done exactly the same thing: change your life, change the phenomenon, and so then it was quiet for a couple of months.
 
 [00:10:26] Gordon-Michael Scallion:  
-A couple of months, very quiet. Nothing really was happening, and then, and then other kinds of phenomena started happening. At first, it was, you know, seeing streaks of light out of the corner of my eye, like my peripheral vision. I would see these streaks of light, and it was almost like seeing a piece of a moving picture, but I couldn't quite pull it into focus.
+A couple of months, very quiet. Nothing really was happening, and then other kinds of phenomena started happening. At first, it was, you know, seeing streaks of light out of the corner of my eye, like my peripheral vision. I would see these streaks of light, and it was almost like seeing a piece of a moving picture, but I couldn't quite pull it into focus.
 
 [00:10:48] Art Bell:  
 Yes.
@@ -132,7 +132,7 @@ And so every time I would do that, I would end up with these severe headaches th
 And so over the period of the next month, I was seeing all kinds of things that I now know are auras. I would see them on everything, and, and then I started noticing a pattern that certain colors seem to indicate certain things.
 
 [00:11:12] Art Bell:  
-Gordon, you may be more of a student than, than I am, but I, I seem to recall that Nostradamus and others also suffered severe headaches.
+Gordon, you may be more of a student than, than I am, but I seem to recall that Nostradamus and others also suffered severe headaches.
 
 [00:11:22] Gordon-Michael Scallion:  
 I think my experience now, after being in this field for 15 years and meeting some very gifted intuitives and healers out there, is that that's a common trait that seems to go through it. Especially if you if you push hard trying to develop the ability, whatever level you're doing it. You know, when the body is not quite ready for it, you push too fast. These headaches, and I have observed that literally with with hundreds of clients of mine and and numerous very gifted people, as I said.
@@ -141,7 +141,7 @@ I think my experience now, after being in this field for 15 years and meeting so
 Gordon, is it your view that the gift that you have is exactly that and relatively unique to you, or do you think that you've somehow simply developed what all of us may have?
 
 [00:12:08] Gordon-Michael Scallion:  
-I think that the - I think the gift was given to all of us by our creator, and I think what happens is is that depending on how you're wired, we have to get in here to to astrology and other belief systems, but in a capsule, I can only explain my rationale from what I've been through, and and it was that each of us come wired a certain way, and and it's like we all have these abilities. Some of us can can do it more easily. I've met people, for example, who are what I would consider extraordinary intuitive. I mean, these people are are so gifted, and yet I know them personally, and they'll never use that that gift because there's there's some part of their their background that just will not let them use that gift. And so I I think it has to do with how we're moving through life, and I think once we recognize that that this is not a negative thing, that that this can be used for good and for service to our to our brothers and sisters, then I think it flourishes. It kind of blossoms.
+I think that the - I think the gift was given to all of us by our creator, and I think what happens is is that depending on how you're wired, we have to get in here to to astrology and other belief systems, but in a capsule, I can only explain my rationale from what I've been through, and and it was that each of us come wired a certain way, and and it's like we all have these abilities. Some of us can can do it more easily. I've met people, for example, who are what I would consider extraordinary intuitive. I mean, these people are are so gifted, and yet I know them personally, and they'll never use that that gift because there's there's some part of their their background that just will not let them use that gift. And so I think it has to do with how we're moving through life, and I think once we recognize that that this is not a negative thing, that that this can be used for good and for service to our to our brothers and sisters, then I think it flourishes. It kind of blossoms.
 
 [00:13:18] Art Bell:  
 When did you turn the corner from being frightened of it, which certainly would have been my reaction, to trying to mull over what was happening to you, to the point where you said, "Aha, I guess I've got a gift," and we're going to start using this positively? What? Where did you turn that corner?
@@ -149,7 +149,7 @@ When did you turn the corner from being frightened of it, which certainly would 
 [00:13:34] Gordon-Michael Scallion:  
 I wish I could say that there was a point where I actually made that conscious decision, based on a whole bunch of, you know, rationale and just the good warm feelings. But what happened was that two men appeared at my door one day. I was living in a very secluded place. No one knew where I was, not even my family, and my family did not know until recently. In fact, after all these years of what I do, the only reason they knew it is because I was on national television, and then they they found out that way.
 
-And so these two men came to the door, and they said they knew who I was. They knew about my experience. They knew about my losing my voice. There were things that I hadn't told anybody. And and one person said, "Look at my friend here is, is ill and he's dying," and he says, "And we don't know what to do about it. But we were told that you could," and I, I, I kept saying, "Well, who told you?" I said, "I, you know, how do you know this?" And I, and I, I said, "I can't do any of these things," and and after about probably a good half an hour of this kind of conversation going back and forth, the man finally said to me, he says, look at, he says, if you just hold on to his hand, he says, and just allow things to flow through you, he says, you'll be able to help him, and finally, I think he literally badgered me into it.
+And so these two men came to the door, and they said they knew who I was. They knew about my experience. They knew about my losing my voice. There were things that I hadn't told anybody. And and one person said, "Look at my friend here is, is ill and he's dying," and he says, "And we don't know what to do about it. But we were told that you could," and I kept saying, "Well, who told you?" I said, "I, you know, how do you know this?" And I, and I said, "I can't do any of these things," and and after about probably a good half an hour of this kind of conversation going back and forth, the man finally said to me, he says, look at, he says, if you just hold on to his hand, he says, and just allow things to flow through you, he says, you'll be able to help him, and finally, I think he literally badgered me into it.
 
 I finally made the statement. I said, "Look at," I said, "I can't help you." I said, "I don't know first thing about any of this." I said, "I'm, I'm really going through a hard time right now." He said, "Well, what do you see? Just what do you see, quick?" And I remember I said, "I see mercury poisoning." And then they both looked at each other, and he said, "Well, tell me what else you see." And then I told him, I said, "Well, I see men in white jackets, kind of working in some kind of a laboratory. And I see, I see that the equipment looks very old, like it was in the '30s and '40s and '50s. It looks like, you know, an old time period." And then I, I said I also see it affecting liver, and and then all of a sudden I started saying medical names that I absolutely did not know. I remember one of the words was the the parasympathetic system, and I just started babbling on.
 
@@ -188,7 +188,7 @@ No, I do not.
 [00:18:43] Art Bell:  
 In other words, okay, good.
 
-I guess everybody out there knows that lately we have had some extreme - the Japan earthquake is just awful. I was talking to you before the show about it, and we both feel the same way. It's horrible. The death toll up now around 5,000 or over. It may be over by now, and just tremendous human misery. And so earthquakes are on many many minds out there. I have your predictions for 1995, and I must say, Gordon, this kind of scares me a little bit, and I, I don't scare that easily. And I guess you would say, "Don't be scared. Be prepared." So we're going to talk a little bit, if if we can, out of the bottom of the hour here, about what you believe is coming, and about how you feel about all of this.
+I guess everybody out there knows that lately we have had some extreme - the Japan earthquake is just awful. I was talking to you before the show about it, and we both feel the same way. It's horrible. The death toll up now around 5,000 or over. It may be over by now, and just tremendous human misery. And so earthquakes are on many many minds out there. I have your predictions for 1995, and I must say, Gordon, this kind of scares me a little bit, and I don't scare that easily. And I guess you would say, "Don't be scared. Be prepared." So we're going to talk a little bit, if if we can, out of the bottom of the hour here, about what you believe is coming, and about how you feel about all of this.
 
 There must be a terrible, weighty feeling of responsibility to to be able to diagnose people's ills, or even more so now, being able to predict earth changes. It must be a crushing responsibility. Have you learned to deal with it?
 
@@ -199,10 +199,10 @@ No, I haven't.
 No.
 
 [00:20:03] Gordon-Michael Scallion:  
-Very selfishly, there isn't a night that goes by when I when I don't say a prayer that I wish that I I would see something different. I mean, there's so many positive things in the world, and and I really, you know, given my druthers, I would I would focus a lot on the positives, on the positive, and and in particular in children, which is a -
+Very selfishly, there isn't a night that goes by when I when I don't say a prayer that I wish that I would see something different. I mean, there's so many positive things in the world, and and I really, you know, given my druthers, I would I would focus a lot on the positives, on the positive, and and in particular in children, which is a -
 
 [00:20:25] Art Bell:  
-Right, Gordon, and I, I understand. We've got a break right here. We'll be right back.
+Right, Gordon, and I understand. We've got a break right here. We'll be right back.
 
 [00:20:52] Ross Mitchell (recording):  
 We continue now with your calls to Dreamland with Art Bell from the Kingdom of Nye.
@@ -220,7 +220,7 @@ Yeah.
 I guess I would like to get into the predictive area now. There are things you would like to warn people about. What's ahead?
 
 [00:21:47] Gordon-Michael Scallion:  
-Okay. Before I I begin, I'd like to preface it by by indicating that one of the jobs of a futurist is to present their visions with the understanding that they're not always correct. They're not a hundred percent. I see my role much as a as a weather person. I see things coming. I can warn. I was a sailor when I was in Florida. I always listened to the, to weather reports because if there was going to be a storm or hurricane blowing or a spout or something, I wanted to know about it so that I could prepare for it.
+Okay. Before I begin, I'd like to preface it by by indicating that one of the jobs of a futurist is to present their visions with the understanding that they're not always correct. They're not a hundred percent. I see my role much as a as a weather person. I see things coming. I can warn. I was a sailor when I was in Florida. I always listened to the, to weather reports because if there was going to be a storm or hurricane blowing or a spout or something, I wanted to know about it so that I could prepare for it.
 
 [00:22:26] Art Bell:  
 Sure.
@@ -229,7 +229,7 @@ Sure.
 And that's kind of the role that I see. Having said that -
 
 [00:22:29] Art Bell:  
-Having - well, let me interrupt you again. Having said what you just said, I'm - I, I have to ask, what is the rough accuracy percentage? I note that you keep careful track of your predictions, so I would assume you you track the accuracy.
+Having - well, let me interrupt you again. Having said what you just said, I'm - I have to ask, what is the rough accuracy percentage? I note that you keep careful track of your predictions, so I would assume you you track the accuracy.
 
 [00:22:46] Gordon-Michael Scallion:  
 We just - yes, we have a staff that does that, and there are other other people who do it as well. We just completed 1994. It was done back last Friday, and I just saw the drafts of it this weekend.
@@ -258,7 +258,7 @@ And I'm not going to read them. I'll I'll allow you to to go ahead and give us t
 [00:23:56] Gordon-Michael Scallion:  
 Okay. Probably would be helpful is to is to get an overview, view of the year first, like a little capsule. 1995 is going to be perhaps the most dynamic year. It's obviously already started that way from a geophysical point of view, but there's a lot more dynamics coming this year.
 
-In the fourteen or fifteen years that I've been seeing visions, the ones that I I saw in December, which is the ones that I published in January, were so vivid, so clear, and, and there's some - it's not all gloom and doom. There's some very positive things that are going to happen this year.
+In the fourteen or fifteen years that I've been seeing visions, the ones that I saw in December, which is the ones that I published in January, were so vivid, so clear, and, and there's some - it's not all gloom and doom. There's some very positive things that are going to happen this year.
 
 The things that are going to happen that people need to know about is that the the weather patterns that we've been seeing - this erratic weather patterns.
 
@@ -318,7 +318,7 @@ I've had to literally train myself to be able to shut them off because after the
 
 So what happens is the visions are still running, and I kind of see through them. It's kind of like I just I fix my eyes and kind of a stare glaze, and I'm able to see right through the vision and then focus on something far, farther away.
 
-Because typically the visions that I'm seeing them, even though they're in my mind's eye, to me they appear to be three or four feet in front of me when I'm looking at them. I I can even see periphery vision of these of these trees. But I've learned to be able to tune around it. But the vision will just keep running, and then if I don't pay attention to it, the vision will come back.
+Because typically the visions that I'm seeing them, even though they're in my mind's eye, to me they appear to be three or four feet in front of me when I'm looking at them. I can even see periphery vision of these of these trees. But I've learned to be able to tune around it. But the vision will just keep running, and then if I don't pay attention to it, the vision will come back.
 
 [00:30:58] Art Bell:  
 As though it's not finished. It's gonna, it's gonna play to you either now or later.
@@ -330,7 +330,7 @@ Right.
 Fascinating. One more question: When you see, for example, flooding, high winds, all the rest of that sort of thing, how are you able to identify when it will be and where it is?
 
 [00:31:18] Gordon-Michael Scallion:  
-That's probably the most difficult thing. But I've I've had some help along the way. Usually, what I do is I I look for some things. I've trained myself to look for details, and that's why I wait three three visions. Like the first detail, I might be able to tell.
+That's probably the most difficult thing. But I've I've had some help along the way. Usually, what I do is I look for some things. I've trained myself to look for details, and that's why I wait three three visions. Like the first detail, I might be able to tell.
 
 I'll give you an example. You know, the recent the Japan quake that occurred in Kobe.
 
@@ -374,7 +374,7 @@ Sure.
 [00:34:32] Gordon-Michael Scallion:  
 And and then and so, for example, at Ground Zero, the the quake may have been greater than seven. Now in Northridge, many of the sensors and I was able to get a printout of the actual recordings off of the seismograph. It hit 9.1. So it went all the way from a low of 6.2 to a high of 9.1, and then then we came out with an average. So I believe we've already seen you know at at key points a nine, but a sustained nine is what I'm talking about now. I'm talking about something where the seismographs, if we were to measure, a fifty- to a hundred-mile radius, we would see that kind of of an impact.
 
-I really believe the we're not talking about the San Andreas fault now flipping. I don't I don't see it as as that at all. What I actually see happening is the the tectonic plate itself bulging, and I think we'll have a few warning signs that people can watch for before that happens.
+I really believe the we're not talking about the San Andreas fault now flipping. I don't see it as as that at all. What I actually see happening is the the tectonic plate itself bulging, and I think we'll have a few warning signs that people can watch for before that happens.
 
 [00:35:40] Art Bell:  
 For example?
@@ -390,7 +390,7 @@ So if this sequence starts now, this sequence may have begun, but my sense is is
 It sure feels as though the sequence is underway now. Are you... You say you're hopeful it'll be later in the year? It would seem to me to be kind of a stretch to say this is not the sequence because it's going to have to roughly repeat itself if it's later, isn't it?
 
 [00:37:53] Gordon-Michael Scallion:  
-Yes, the you know right now there's nothing significant going on in the Indian Ocean, so that would be the next thing to watch for. I have felt that there was going to be a quake this year in Japan greater than eight. So that that that I'm quite certain that that will occur in the region of Honshu this year. That hasn't occurred yet.
+Yes, the you know right now there's nothing significant going on in the Indian Ocean, so that would be the next thing to watch for. I have felt that there was going to be a quake this year in Japan greater than eight. So I'm quite certain that that will occur in the region of Honshu this year. That hasn't occurred yet.
 
 [00:38:17] Art Bell:  
 All right.
@@ -462,7 +462,7 @@ The warning there was that there would be a quake to the south or and southwest 
 Right.
 
 [00:45:03] Gordon-Michael Scallion:  
-My sense is is that I expected that to go off last year, the last quarter of last year. In fact, I had... I, I thought that the visions were getting so bright that I I figured that we were very close. The visions haven't changed, so I still see that there was a small quake there in that region of around in the four range, but the seven has not occurred. So I carried that forward to '95. I still see that as something to watch out for. When that happens, it's going to blow out to the southwest part of the volcano, and it will it will put Seattle under ash.
+My sense is is that I expected that to go off last year, the last quarter of last year. In fact, I had... I thought that the visions were getting so bright that I figured that we were very close. The visions haven't changed, so I still see that there was a small quake there in that region of around in the four range, but the seven has not occurred. So I carried that forward to '95. I still see that as something to watch out for. When that happens, it's going to blow out to the southwest part of the volcano, and it will it will put Seattle under ash.
 
 [00:45:39] Art Bell:  
 Moving east, you have predicted... Brace yourselves, everybody. On the New Madrid fault or New Madrid vault in the '95-'96 span to be hit by a magnitude 9.0 earthquake plus or minus 0.5, yes?
@@ -492,7 +492,7 @@ Circling back for a second to the New Madrid fault, can you tell us what specifi
 [00:48:33] Gordon-Michael Scallion:  
 It'll if you were to take a a pin and put it on on Missouri, just put it in the center of Missouri, and then if you were to take every state around Missouri. Each one of those states will be hard hit as a result of it. So it isn't an isolated area.
 
-This is entirely the quakes that I'm predicting. The first ones occurred. I I had predicted to watch for a a vertical thrust quake. I was on a program called Sightings over a year ago and more than a year ago, and I said watch for a vertical thrust quake that will occur in the Los Angeles area, and that's going to signal a change of the quake. A vertical thrust is when the land is thrust up very sharply, very quickly, rather than a rolling action where a quake kind of rolls like a wave.
+This is entirely the quakes that I'm predicting. The first ones occurred. I had predicted to watch for a a vertical thrust quake. I was on a program called Sightings over a year ago and more than a year ago, and I said watch for a vertical thrust quake that will occur in the Los Angeles area, and that's going to signal a change of the quake. A vertical thrust is when the land is thrust up very sharply, very quickly, rather than a rolling action where a quake kind of rolls like a wave.
 
 What I see happening is that the that the magma of the earth, the earth core itself, is shifting its position. I believe it began its first shift in 1932, and it's accelerating it now. It's kind of sloshing around like water in a bottle that you would move around, and it's going to cause large sections of land to be distorted in one place. So some places you're going to see land thrust upwards, and another part of the world you'll see land that will actually thrust downward.
 
@@ -502,7 +502,7 @@ And this is if we follow any mythical studies such as lost continents like Lemur
 So, really, the world as we know it is about to change.
 
 [00:50:27] Gordon-Michael Scallion:  
-Yeah, and it seems like we have a lot of indications. You know, in 1991, when I I made my first public appearance, and I said these things. You know, I said we're going to see erratic weather, we're going to we're going to see fires, we're going to see quakes, and I mentioned all these things. And at that time, there wasn't a lot going on in the world. But if we look at 1991 to now, we see that the world has really changed.
+Yeah, and it seems like we have a lot of indications. You know, in 1991, when I made my first public appearance, and I said these things. You know, I said we're going to see erratic weather, we're going to we're going to see fires, we're going to see quakes, and I mentioned all these things. And at that time, there wasn't a lot going on in the world. But if we look at 1991 to now, we see that the world has really changed.
 
 We have this electronic media system that immediately focuses on and shows us major things. What we're not seeing every day is what I see on my all of our computers here. We're tied into every news service in the world. Just about.
 
@@ -596,7 +596,7 @@ Yes, they did. It, you know, and the same thing is going to happen in the Bay Ar
 Gordon. Short on time, you have a newsletter. All of these predictions and much more. This sort of thing is in the newsletter. Why don't you tell them how to get it?
 
 [01:00:10] Gordon-Michael Scallion:  
-The the easiest way is that you can you can call our eight hundred number between nine o'clock and five o'clock Eastern time, and that's one eight hundred matrix three one eight hundred six two eight seven four nine three one in a matrix three.
+The the easiest way is that you can call our eight hundred number between nine o'clock and five o'clock Eastern time, and that's one eight hundred matrix three one eight hundred six two eight seven four nine three one in a matrix three.
 
 Or they can write for a free information package from our institute, and they can write to Matrix P. O. Box three three six Chesterfield, New Hampshire, oh three four four three, and either one will will get some information out your way.
 

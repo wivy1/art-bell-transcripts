@@ -287,7 +287,7 @@ They kill people. Simple as that. They they they pay money and they have you
 Killed. Now we we could always there would always be technical remote viewers inside PSI TECH, both in Europe and in America, that could determine how I or or one of my other employees was snuffed. But I prefer to stick with the with the other projects and let the Drug Enforcement Agency handle the cartel.
 
 [00:28:14] Art Bell:  
-I I fully understand. I fully understand. How busy are you, folks? Now
+I fully understand. I fully understand. How busy are you, folks? Now
 
 [00:28:19] Edward A. Dames:  
 We're constantly busy. We're particularly busy after having after having done these Art Bell shows. We've got received thousands of emails, particularly requests for training, and we only have 20 training slots. We only offer 20 training slots to the public per year. Boy, that's not many. No, it's not. But it takes it takes a lot of time and a lot of devotion to instill these skills into other individuals. It can't be done overnight. And
@@ -980,7 +980,7 @@ So it's one of those things where the proof is in the pudding.
 The it's replicable, and that is trained professionals working independent of each other produce similar results against the same target. That is part of the scientific method.
 
 [01:26:47] Art Bell:  
-So in other words, it is it is provable scientifically that it can be done. You've certainly done that, but it is not discernible with regard to the the physics if it is physics behind it.
+So in other words, it is provable scientifically that it can be done. You've certainly done that, but it is not discernible with regard to the the physics if it is physics behind it.
 
 [01:27:00] Edward A. Dames:  
 We do not have a theory. We have working hypotheses. We have models that we've borrowed from many other disciplines, but we do not have a theory.
@@ -1007,7 +1007,7 @@ And and that area subsumed under that are studies on the soul. For our company, 
 Major, are there some things that even with remote viewing capability, this may be an example of one of those things that simply will not be known.
 
 [01:28:31] Edward A. Dames:  
-I I I think that that there probably are. We've run into some some pretty difficult problems. Ideas of of afterlife or prelife being one of them. It may not be that it's inscrutable. It may be that we just don't have the proper software, if you will, the proper paradigms in place to these things. May be beyond our ken presently, and they may not be that remote viewing can't discern them properly. We just may not have the ability to convert them into concepts that we presently are understand.
+I think that that there probably are. We've run into some some pretty difficult problems. Ideas of of afterlife or prelife being one of them. It may not be that it's inscrutable. It may be that we just don't have the proper software, if you will, the proper paradigms in place to these things. May be beyond our ken presently, and they may not be that remote viewing can't discern them properly. We just may not have the ability to convert them into concepts that we presently are understand.
 
 [01:29:10] Art Bell:  
 All right. Do remote viewers have more difficulty, or is there a degree of difficulty greater or lesser in viewing the present, the future, or the past?
@@ -1043,7 +1043,7 @@ With regard to yourself. have you done it?
 I have not. I have not done that
 
 [01:33:05] Art Bell:  
-Consciously. Not in other words, you you you don't want to do it.
+Consciously. Not in other words, you don't want to do it.
 
 [01:33:08] Edward A. Dames:  
 I think I prefer not to know. We know that we can do it. We but but
@@ -1097,7 +1097,7 @@ Yes, we have. We've looked at the next president of the United States.
 Would you care to tell
 
 [01:36:24] Edward A. Dames:  
-Us? Ah, I, I think I'd, I'd rather not. Ah, not only am I a simple man, but I'm a chicken.
+Us? Ah, I think I'd, I'd rather not. Ah, not only am I a simple man, but I'm a chicken.
 
 [01:36:35] Art Bell:  
 Well, I'm not a remote viewer, but I think I know what's going to happen. East of the Rockies, you're on the air with Major Ed Dames. Hi. Hello. Hi, where are you?
@@ -1238,7 +1238,7 @@ Us? Anything? Let me regress to a point just for a moment, and then is we haven'
 All right,
 
 [01:49:56] Edward A. Dames:  
-But Ouija board. Now, I I I want to preface what I'm about to say with a comment that if I answer this question, this is one man. This is Ed Dames' opinion. All right. Not has nothing to do with PSI TECH Incorporated.
+But Ouija board. Now, I want to preface what I'm about to say with a comment that if I answer this question, this is one man. This is Ed Dames' opinion. All right. Not has nothing to do with PSI TECH Incorporated.
 
 [01:50:11] Art Bell:  
 Okay.
@@ -1376,7 +1376,7 @@ That's correct. We're a for profit corporation incorporated under the laws of th
 Would you claim higher purpose as well?
 
 [02:00:55] Edward A. Dames:  
-I love my work, and I I love my job. I don't know if that's a higher purpose
+I love my work, and I love my job. I don't know if that's a higher purpose
 
 [02:01:02] Art Bell:  
 Or not. Oh, that's a good answer. No, that would be my answer too. And if the money comes, fine.
@@ -1775,7 +1775,7 @@ That's right.
 But later on, your conscience can get to you over the years, and you realize, oh my God, this thing is punching holes in the atmosphere, and the holes aren't repairing themselves, and they're big holes.
 
 [02:26:04] Art Bell:  
-All right. Finally, because we're almost out of time, the caller was dead right. Every year, Major, between Christmas and New Year's, I I take predictions for the following year from my audience, and over the years, the accuracy or the hit rate of the audience generally has been going up and up and up. Is there a kind of collective, not remote viewing capability, but a kind of a collective consciousness with regard to what is to come? In other words, are people getting better at this? Are we somehow becoming generally more sensitive to the future?
+All right. Finally, because we're almost out of time, the caller was dead right. Every year, Major, between Christmas and New Year's, I take predictions for the following year from my audience, and over the years, the accuracy or the hit rate of the audience generally has been going up and up and up. Is there a kind of collective, not remote viewing capability, but a kind of a collective consciousness with regard to what is to come? In other words, are people getting better at this? Are we somehow becoming generally more sensitive to the future?
 
 [02:26:45] Edward A. Dames:  
 I think I would have to recommend Rupert Sheldrake's works, the Morphogenic Field, and anyone who is interested in why this may be happening could probably attribute theories,

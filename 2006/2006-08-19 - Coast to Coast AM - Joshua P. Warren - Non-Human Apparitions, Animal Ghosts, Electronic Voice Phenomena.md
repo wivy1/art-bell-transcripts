@@ -430,10 +430,10 @@ And so you can use these charges, and we do it all the time in a laboratory. Cre
 All right, it sounds like you've done a little on the technical side of this. So have you done actual investigation where you've gone into the field and measured an electrostatic charge in an area where there was some sort of manifestation going on at the time?
 
 [00:51:42] Joshua P. Warren:  
-Yeah, time and time again.
+Time and time again, yes.
 
 [00:51:43] Art Bell:  
-Yes, and time and time again.
+Time and time again?
 
 [00:51:45] Joshua P. Warren:  
 Yes.
@@ -559,7 +559,7 @@ Do you see any difference, Joshua, between what we call a ghost, whether it be t
 Well, you know that is a question that I have learned so much more about answering just since last fall because last fall I went to Roswell for a week and did research there for a program the Discovery Channel was planning to air, which oddly enough is in the can and yet they have decided not to air it, even though we had some amazing stuff captured.
 
 [01:17:28] Art Bell:  
-Why? Why are they not going to air it?
+Why are they not going to air it?
 
 [01:17:30] Joshua P. Warren:  
 They have not given any sort of specific explanation for why they won't air it, and in fact, months ago, Jim Marrs, who also was involved with the project, brought it up on Coast to Coast when George Noory was on, and many, many people contacted Discovery and were demanding to see this thing, and it's sort of mysterious why they will not air it because, you know, I have done so much research, I've seen so many images of paranormal phenomena, and we captured something on seven or eight high definition cameras in Roswell that I have never seen in my entire life. The program was called X-Ops, and assuming that you're never going to see this, I may as well go ahead and tell you what it looked like.
@@ -786,7 +786,13 @@ Yeah. I mean, saying anything they could to possibly discredit our work when I h
 Gone.
 
 [01:56:53] Joshua P. Warren:  
-And then you know you go back to Roswell and all the outgoing messages from the Roswell base have mysteriously vanished. Vanished. There is something happening here, and I don't pretend to know what it is. And I can't say directly that it's aliens. I've never seen an alien. I have seen so many people comment upon the fact that you know they have seen organisms from some extraterrestrial or of extraterrestrial origin. That I think that there is probably some credibility there. But whether or not it's extraterrestrial or terrestrial, the moon right now is in a position where it is being used as a tool to control this planet, based upon what I have seen. And why wouldn't it be? I mean, look at how important satellites in general are. The moon is the ultimate satellite, and you know, just recently we not only have you know George Bush saying we're going to go back to the moon, and we have the Russians saying we're going to put a base on the moon, and the Chinese people saying we're going to put a base on the moon. Well, there are also these reports coming out about helium-3, which is this plentiful substance on the moon that aids fusion reactions that could solve the energy crisis for hundreds, if not over a thousand years. And so it may be that it's based solely upon the energy crisis. And I feel like all these big secrets that the government is interested in boils down to energy, and that's why right now, you know, we are in such a dire situation because most people agree that energy needs are a big component of why we are at war right now.
+And then you go back to Roswell, and all the outgoing messages from the Roswell base have mysteriously vanished.
+
+[01:57:01] Art Bell:  
+Vanished.
+
+[01:57:02] Joshua P. Warren:  
+There is something happening here, and I don't pretend to know what it is. And I can't say directly that it's aliens. I've never seen an alien. I have seen so many people comment upon the fact that you know they have seen organisms from some extraterrestrial or of extraterrestrial origin. That I think that there is probably some credibility there. But whether or not it's extraterrestrial or terrestrial, the moon right now is in a position where it is being used as a tool to control this planet, based upon what I have seen. And why wouldn't it be? I mean, look at how important satellites in general are. The moon is the ultimate satellite, and you know, just recently we not only have you know George Bush saying we're going to go back to the moon, and we have the Russians saying we're going to put a base on the moon, and the Chinese people saying we're going to put a base on the moon. Well, there are also these reports coming out about helium-3, which is this plentiful substance on the moon that aids fusion reactions that could solve the energy crisis for hundreds, if not over a thousand years. And so it may be that it's based solely upon the energy crisis. And I feel like all these big secrets that the government is interested in boils down to energy, and that's why right now, you know, we are in such a dire situation because most people agree that energy needs are a big component of why we are at war right now.
 
 [01:58:44] Art Bell:  
 Well, as you know, there are many people who have said there are things on the moon that have been hidden from us, from large glass crystalline structures that Richard C. Hoagland and others have talked about, to many other things. There are those who even suggest the soul that there's some sort of repeater that collects souls on the moon. I mean, there's all kinds of lore about the moon, and there is some evidence that there may be something on the moon that they don't want us to know about. You believe that?

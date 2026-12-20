@@ -5,7 +5,7 @@
 **Topics:** Mission to Mars, Cydonia  
 
 [00:00:00] Art Bell:  
-Richard C. Hoagland, Richard, who was a one-time advisor to NASA to Walter Cronkite during the really exciting space years, won the Angstrom Science Award. He's onto this thing about Mission to Mars, the $120 million movie that is going to be released tomorrow that we've been discussing, and I've had so much input, and so has Richard. There is a raging, raging controversy about what's going on with this movie. Now, I, I have some of my own thoughts on the matter after receiving a lot of messages from those of you who have seen the movie already, but we'll get to that after a while. Let me first, destroy all the bandwidth of my website. We have the trailer. We have the audio of the trailer. Thanks to David Giammarco, who you're going, you will hear shortly. If you go to my website and you scroll down to tonight's guests, Richard Hoagland and David Giammarco, before Georgia Durante later, you will see under related information. Just click on Mission to Mars trailer, and by God, there it is. A NASA cover up for 25 years. You can listen to the actual trailer itself. I almost didn't believe it was real until I heard it for myself about 10 minutes ago. we've got it on the website right now. Don't believe me? Go listen to it.
+Richard C. Hoagland, Richard, who was a one-time advisor to NASA to Walter Cronkite during the really exciting space years, won the Angstrom Science Award. He's onto this thing about Mission to Mars, the $120 million movie that is going to be released tomorrow that we've been discussing, and I've had so much input, and so has Richard. There is a raging, raging controversy about what's going on with this movie. Now, I have some of my own thoughts on the matter after receiving a lot of messages from those of you who have seen the movie already, but we'll get to that after a while. Let me first, destroy all the bandwidth of my website. We have the trailer. We have the audio of the trailer. Thanks to David Giammarco, who you're going, you will hear shortly. If you go to my website and you scroll down to tonight's guests, Richard Hoagland and David Giammarco, before Georgia Durante later, you will see under related information. Just click on Mission to Mars trailer, and by God, there it is. A NASA cover up for 25 years. You can listen to the actual trailer itself. I almost didn't believe it was real until I heard it for myself about 10 minutes ago. we've got it on the website right now. Don't believe me? Go listen to it.
 
 [00:01:36] Art Bell:  
 So, from the mountains of New Mexico, here is Richard C. Hoagland.
@@ -62,7 +62,7 @@ All right, let's do that. Toronto, are you there? Ah, let's try again. David Gia
 Yes, I am. Can you hear me?
 
 [00:05:05] Art Bell:  
-I I can indeed. You are in Toronto.
+I can indeed. You are in Toronto.
 
 [00:05:07] David Giammarco:  
 Yes, I am.
@@ -125,7 +125,7 @@ Exactly, and was one of the you know worst films you know of of the early nineti
 He's Bruce Willis, sorry,
 
 [00:07:44] David Giammarco:  
-And yet he showed up to talk at that junket. So I I don't believe that it could be just the fact that some press people, you know, were were were laughing or giggling. It you know he's been in this business a long time.
+And yet he showed up to talk at that junket. So I don't believe that it could be just the fact that some press people, you know, were were were laughing or giggling. It you know he's been in this business a long time.
 
 [00:07:58] Art Bell:  
 All right, let's look at another aspect of this. Thank God for you, David. We kept hearing, and I kept getting faxes from people who have been saying I saw a trailer where they said, I mean, NASA did consult very heavily in this movie, right?

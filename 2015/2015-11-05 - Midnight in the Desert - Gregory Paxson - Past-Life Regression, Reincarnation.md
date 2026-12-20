@@ -2344,7 +2344,7 @@ Hello.
 Okay, sir. We don't have a lot of time, so if you have a question, go ahead.
 
 [02:20:29] Caller 8:  
-Yeah, real quick. All right. Good. Happy you're back on the air.
+Yeah, real quick. All right. Good to have you back on the air.
 
 [02:20:33] Art Bell:  
 Thank you.

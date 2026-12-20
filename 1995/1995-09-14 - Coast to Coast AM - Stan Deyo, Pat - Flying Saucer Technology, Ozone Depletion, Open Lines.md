@@ -184,7 +184,7 @@ I want to know these things, Stan.
 I appreciate that. I'm I as as I as I said to you, my concern is that the in in kind of good civic duty, some of the things that we might discuss, my might move some of your audience to do things that they shouldn't. I mean, like silly things like stockpiling, hoarding, and dropping out. And I I wouldn't want that to happen. This is it's difficult for me to to figure out how to say it.
 
 [00:31:15] Art Bell:  
-All right, I I let me put your mind at ease. I cannot imagine anything you would say that would be more startling than some of the things John Lear has said or some of the things Gordon Michael Scallion has said regarding Earth changes.
+All right, I let me put your mind at ease. I cannot imagine anything you would say that would be more startling than some of the things John Lear has said or some of the things Gordon Michael Scallion has said regarding Earth changes.
 
 [00:31:30] Stan Deyo:  
 You got Gordon on the program?
@@ -217,7 +217,7 @@ Yes, I'm aware of that. It came across the screen this morning.
 Do you know how that? Can you comment on how that relates to Scallion's latest predictions? You know, the series of quakes he has predicted.
 
 [00:32:32] Stan Deyo:  
-Well, I I got to confess something. I have so much to read that I I glance at these newsletters, hit the high points, and put it in the stack with all the rest, and they kind of run together. Can you remind me of what what particular?
+Well, I got to confess something. I have so much to read that I glance at these newsletters, hit the high points, and put it in the stack with all the rest, and they kind of run together. Can you remind me of what what particular?
 
 [00:32:48] Art Bell:  
 All right. Well, he has predicted a series of four earthquakes that will occur before the end of the year, culminating in a very large earthquake in California. And if this series of quakes completes in the year 1995, he then predicts there will be a major, catastrophic, earth movement that will literally change the western the western map and do a lot more. So when you say that you know things that would cause people to hoard or to drop out, I doubt that you could say anything that would be more shocking or cause people to go in that direction more than he has.
@@ -226,13 +226,13 @@ All right. Well, he has predicted a series of four earthquakes that will occur b
 So. All
 
 [00:33:29] Stan Deyo:  
-Right. No. All right. Well, certainly that is a major part of it. That is that is somewhat natural disasters. Under a lot more of those in the area of asteroids and comets over the next ten to twelve years that are probably equally as threatening, if not more. Certainly, what Gordon is I agree in this respect. I've been analyzing data from the NASA SeaWif satellite sea surface temperature satellites over the last year, and there is a strange, like heat wave or heat pattern underneath the crust of the Earth's surface that has several hot spots. And one of them is off Mexico and Southern California, Baja California. Another off Florida. In fact, on both sides of Florida, near Georgia, and the other on the east coast of Florida, all along the west coast of Europe to the Atlantic Ridge, the Mediterranean, and Japan is absolutely chock-a-block, and in the Philippines, all these areas are suffering intense crustal activity. As to what is causing the the temperature rise, we know that there are magma movements deep down in the surface, but I I can't be positive enough about the cause and effect link to say that that's doing it.
+Right. No. All right. Well, certainly that is a major part of it. That is that is somewhat natural disasters. Under a lot more of those in the area of asteroids and comets over the next ten to twelve years that are probably equally as threatening, if not more. Certainly, what Gordon is I agree in this respect. I've been analyzing data from the NASA SeaWif satellite sea surface temperature satellites over the last year, and there is a strange, like heat wave or heat pattern underneath the crust of the Earth's surface that has several hot spots. And one of them is off Mexico and Southern California, Baja California. Another off Florida. In fact, on both sides of Florida, near Georgia, and the other on the east coast of Florida, all along the west coast of Europe to the Atlantic Ridge, the Mediterranean, and Japan is absolutely chock-a-block, and in the Philippines, all these areas are suffering intense crustal activity. As to what is causing the the temperature rise, we know that there are magma movements deep down in the surface, but I can't be positive enough about the cause and effect link to say that that's doing it.
 
 [00:34:37] Art Bell:  
 All right. Well, that is very that is very similar to what Gordon Michael Scallion has said regarding a plasma displacement deep within the Earth. So you agree on that, I guess.
 
 [00:34:47] Stan Deyo:  
-Yes. Well, I can see it. I mean, I I guess I'm a pragmatist, and I like to see the data, and I trust NASA's data reasonably well at this point, anyway, on this particular subject.
+Yes. Well, I can see it. I mean, I guess I'm a pragmatist, and I like to see the data, and I trust NASA's data reasonably well at this point, anyway, on this particular subject.
 
 [00:35:00] Art Bell:  
 All right. Again, so that we might understand, you're in essence laying out some scientific evidence. You say that backs up what Scallion says he sees. So give it to me again, please. This what are you able to access that tells you that the magma is moving in in this way.
@@ -379,7 +379,7 @@ Yes.
 Is there going to come a point, Stan, when all of this is going to be made public? Is the government, in your view, going to come out and say, " All right, people like Stan Deyo and so many others have blown it wide open. We might as well admit it.” Will there be the equivalent of the Hazel O'Leary coming out and saying, " Yes, we poisoned children" or whatever?
 
 [00:51:14] Stan Deyo:  
-I yes, it will come out, and I'm not sure whether it's purely because of my pushing or Stanton Friedman or John Lear or the rest. Most of us know each other in this game as far as what information we've been releasing, and we're concerned that it will come out in a manner that is not exactly true, but people will believe the lie. I got to tell you, look, I'm a student of the the Bible and Hebrew and things like that. No particular religion. I'm just a student of those and certainly in the Genesis six account, there's a lot of discussion about off-worlders, sons of God, Nephilim, this kind of stuff, coming down to Earth a long time ago and interacting, interbreeding with our our people. There are Sumerian records, there are Vedic records, there are Egyptian records. You just can't really ignore them. So from this particular aspect, I I tend to study the Hebrew and Christian prophecies and Nostradamus and a few others that talk about things that could be happening now that we have scientific proof of, if you wish. And so I tend to start, you know, thinking like maybe these prophecies are correct.
+I yes, it will come out, and I'm not sure whether it's purely because of my pushing or Stanton Friedman or John Lear or the rest. Most of us know each other in this game as far as what information we've been releasing, and we're concerned that it will come out in a manner that is not exactly true, but people will believe the lie. I got to tell you, look, I'm a student of the the Bible and Hebrew and things like that. No particular religion. I'm just a student of those and certainly in the Genesis six account, there's a lot of discussion about off-worlders, sons of God, Nephilim, this kind of stuff, coming down to Earth a long time ago and interacting, interbreeding with our our people. There are Sumerian records, there are Vedic records, there are Egyptian records. You just can't really ignore them. So from this particular aspect, I tend to study the Hebrew and Christian prophecies and Nostradamus and a few others that talk about things that could be happening now that we have scientific proof of, if you wish. And so I tend to start, you know, thinking like maybe these prophecies are correct.
 
 [00:52:29] Art Bell:  
 All right, are way off in Australia, but apparently you are through the internet very well connected. I presume you are familiar with the the story of Bob Lazar.
@@ -481,7 +481,7 @@ All right. Yes, I do. All right. Go ahead.
 Okay. Tremor has dialed in. Could you on the air tell us if these craft have gone into space? Answer: Yes, they they certainly have. Sorry, just know one of those rude questions came across.
 
 [00:59:58] Art Bell:  
-Well, yeah, I I encourage you, even though the internet is fun and all, and chat channels are fun, it will be diverting for you to try to concentrate. So you really ought to sort of not concentrate on that for a while.
+Well, yeah, I encourage you, even though the internet is fun and all, and chat channels are fun, it will be diverting for you to try to concentrate. So you really ought to sort of not concentrate on that for a while.
 
 [01:00:09] Stan Deyo:  
 Okay, I'll turn them off. We'll look at it later. Take your phone calls. We'll go by the phone lines.
@@ -601,7 +601,7 @@ Let Karen.
 Well, are we talking about the same thing now, Stan? Above the thirty-third. Third level. yeah.
 
 [01:09:45] Stan Deyo:  
-I think I think we're discussing it, but go ahead and explain to the audience. Go ahead.
+I think we're discussing it, but go ahead and explain to the audience. Go ahead.
 
 [01:09:49] Caller 2 (Karen):  
 Well, something I read that had your name on it as being the author of it. It was it was a booklet kind of a thing talking about the Masonic Order and those above the thirty third level. And I have talked with a world traveler who has told me that the thirty fourth and thirty fifth are the ones who will come out and will take charge of things.
@@ -1111,7 +1111,7 @@ And one might also argue that volcanism has been going on and was in fact more a
 Really?
 
 [01:43:20] Art Bell:  
-So listen, Pat. I I thank you for joining us. I'm going to run along because I've got a newscast coming up, but I really did want to hear from somebody in the business. You're in the business, and that's your view. And it's funny. I would have thought that somebody in your business would have thought this whole ozone thing was a big conspiracy to cost a lot of people a lot of money, and you know, go to other substances to air condition. And there's a million conspiracy theories out there, but you don't think it's a conspiracy, do you?
+So listen, Pat. I thank you for joining us. I'm going to run along because I've got a newscast coming up, but I really did want to hear from somebody in the business. You're in the business, and that's your view. And it's funny. I would have thought that somebody in your business would have thought this whole ozone thing was a big conspiracy to cost a lot of people a lot of money, and you know, go to other substances to air condition. And there's a million conspiracy theories out there, but you don't think it's a conspiracy, do you?
 
 [01:43:54] Pat:  
 Well, at first, most of us did, but once we learned about it and saw the facts and were presented with all the evidence, a lot of us made the decision that it really was the problem. And I don't want to be a part of destroying ozone layer.
@@ -1168,7 +1168,7 @@ I've I've never asked it the other way around, but it might be fun to do. All ri
 Thank you.
 
 [01:57:58] Art Bell:  
-Take care and good luck. Have a good move. You can take us with you. We'll be there. You know, I I I just I I don't know. I listened to people like Stan from Australia earlier, and I listened to people with respect to the ozone and global warming, and I have this. I know that the temptation for a lot of you is to say it's totally Looney Tunes, and I get faxes saying it is totally Looney Tunes, and I realize that at times a lot of it sounds like it. Or the global warming, the volcanic action, the Earth movement we're getting, the apparent warming of the ocean. Stan made a lot of reference to that. The larger hurricane seasons, the disruptions we're going through, and I must tell you that I don't buy into it totally, but I do have a nagging feeling inside that something's coming. Something evil comes this way. Something is going to happen, and I can't shake it. I just can't shake it. Whether it's Scallion or any of the rest of them, they're all pointing the same way. And there's got to be some sort of collective wisdom in that, or not. But I've got a lousy little feeling the answer is yes. First-time caller line, you're on the air.
+Take care and good luck. Have a good move. You can take us with you. We'll be there. You know, I just I don't know. I listened to people like Stan from Australia earlier, and I listened to people with respect to the ozone and global warming, and I have this. I know that the temptation for a lot of you is to say it's totally Looney Tunes, and I get faxes saying it is totally Looney Tunes, and I realize that at times a lot of it sounds like it. Or the global warming, the volcanic action, the Earth movement we're getting, the apparent warming of the ocean. Stan made a lot of reference to that. The larger hurricane seasons, the disruptions we're going through, and I must tell you that I don't buy into it totally, but I do have a nagging feeling inside that something's coming. Something evil comes this way. Something is going to happen, and I can't shake it. I just can't shake it. Whether it's Scallion or any of the rest of them, they're all pointing the same way. And there's got to be some sort of collective wisdom in that, or not. But I've got a lousy little feeling the answer is yes. First-time caller line, you're on the air.
 
 [01:59:37] Caller 15 (Dave):  
 Well, yes, Art. This is Dave in Sarasota, Florida.
@@ -1344,7 +1344,7 @@ It is absolutely incredible. It is, and I think that in the next century, you ar
 I have a question for you. It is a political question, so you should enjoy it. Is what NATO is doing right now in Bosnia, in your mind, a great thing.
 
 [02:12:00] Caller 17 (Charlie):  
-I I think that that what you're seeing after the Soviet Union collapsed is you're seeing nations finally coming together and realizing. And yeah, NATO NATO's young and it's making a lot of stupid mistakes and it's but it's learning. And I think that 20 30 years from now, no, you're not going to have this conspiracy world government. But I think you're going to have governments around the world realize that that we need that we need at places to work together. And I think that in the long run, countries working together is positive, not negative. And these conspiracy nuts who say that countries should work independently, independently we've tried that. And I think working together is a positive thing.
+I think that that what you're seeing after the Soviet Union collapsed is you're seeing nations finally coming together and realizing. And yeah, NATO NATO's young and it's making a lot of stupid mistakes and it's but it's learning. And I think that 20 30 years from now, no, you're not going to have this conspiracy world government. But I think you're going to have governments around the world realize that that we need that we need at places to work together. And I think that in the long run, countries working together is positive, not negative. And these conspiracy nuts who say that countries should work independently, independently we've tried that. And I think working together is a positive thing.
 
 [02:12:42] Art Bell:  
 Not against working together. I'm asking you whether NATO or sending 18,000 American troops into Bosnia to police an ethnically, geographically separated, enforced peace is a good idea.
@@ -1359,7 +1359,7 @@ All right. Well, of course, we did finally enter the fray, as you well know.
 Yeah, but it took it took a bomb being dropped on us to do that. And I think the philo, I think the world philosophy is changing, and I think that's good.
 
 [02:13:30] Art Bell:  
-Right. Thank you very much for the call. I think what we're about to do in Bosnia is tragically, profoundly wrong. I do think that we are probably capable of bombing them to the table. We've done that. We're probably capable of enforcing a peace, making them all sit down and sign a peace agreement, and then we're going to march eighteen thousand of our people into that country to enforce it, to keep it, and it's going to be the sorriest damn thing we've ever done. It's going to be like, well, I I won't use that analogy. I'm just telling you that it's not going to work, in my opinion. First time caller line, you're on the air. Hello.
+Right. Thank you very much for the call. I think what we're about to do in Bosnia is tragically, profoundly wrong. I do think that we are probably capable of bombing them to the table. We've done that. We're probably capable of enforcing a peace, making them all sit down and sign a peace agreement, and then we're going to march eighteen thousand of our people into that country to enforce it, to keep it, and it's going to be the sorriest damn thing we've ever done. It's going to be like, well, I won't use that analogy. I'm just telling you that it's not going to work, in my opinion. First time caller line, you're on the air. Hello.
 
 [02:14:23] Caller 18 (Bob):  
 Good morning, Art.
@@ -1443,7 +1443,7 @@ Yes.
 And I was thinking, you think maybe that could be something like maybe since they didn't have no like genitalia, you know, noticeable anyway. I mean, think maybe they they had a like a some kind that was some kind of life pod for like a a fetus for like how were they doing like some kind of test tube thing?
 
 [02:16:18] Art Bell:  
-Yeah, I I understand where you're going, but I think you're you're going around the bend there. It could look, it could be anything. What do I know? All I know is this alien autopsy film. For all the screeching and screaming that I've heard about how silly it is, not there has not been one serious hole shot in the whole thing yet, not one. And I think Bob Shell came on here and added a lot of credibility to it. And the photographs that we're about to publish definitely do. You can talk about mutations and genetic mutation and why that poor being who's really just a human being. You can talk about that all you want, but when you see the next photographs that we're going to publish, the ones with the panels from the boxes designed for six fingers. If you don't sit there and give some serious thought to the possibility that what you're seeing is as real as can be, then you're just simply not an open-minded person at all, or you have another agenda. This clearly, clearly, with the evidence we have so far, is either proof of an alien visit, which is not exactly a minor story, or the most involved, complex, long-term hoax that's ever been pulled off. Period. Either way, I calculate it to be a very large story, and I lean toward authenticity. West of the Rockies,
+Yeah, I understand where you're going, but I think you're you're going around the bend there. It could look, it could be anything. What do I know? All I know is this alien autopsy film. For all the screeching and screaming that I've heard about how silly it is, not there has not been one serious hole shot in the whole thing yet, not one. And I think Bob Shell came on here and added a lot of credibility to it. And the photographs that we're about to publish definitely do. You can talk about mutations and genetic mutation and why that poor being who's really just a human being. You can talk about that all you want, but when you see the next photographs that we're going to publish, the ones with the panels from the boxes designed for six fingers. If you don't sit there and give some serious thought to the possibility that what you're seeing is as real as can be, then you're just simply not an open-minded person at all, or you have another agenda. This clearly, clearly, with the evidence we have so far, is either proof of an alien visit, which is not exactly a minor story, or the most involved, complex, long-term hoax that's ever been pulled off. Period. Either way, I calculate it to be a very large story, and I lean toward authenticity. West of the Rockies,
 
 [02:18:01] Caller 19:  
 All right.
@@ -1458,7 +1458,7 @@ Well, listen, will you forgive me? I was supposed to use the new caller line, bu
 Well, that's fine.
 
 [02:18:11] Caller 19:  
-Oh, good. I I just wanted to compliment you. I haven't called a talk show in fifteen, sixteen years, and I I know you hear this a lot, but I really think you're, if I may use an analogy, like actors of which there's only been three or four that are. They call them a man's man, meaning that both female and males like them equally, and they say that's kind of the test. Whether you're, I'm more nervous than I thought I would be here. But I just really think that there's a spirit to your show that is much greater even than the apparent content, which is really good. I really haven't called a talk show in about sixteen years, and I did a little teeny talk show once that was really silly, but you've helped me there too because I've been doing respiratory therapy for about 16 years. This was following Ted Kimble, who built the audience up for me. It was just a fluky little thing in Salt Lake. He was the partner to Herb Jepko, and he built up a huge audience of geriatrics and everybody else. But I maintained that audience for a short while and had a practically a 40 rating. But that sounds like braggadocio. Anyway, I just wanted to tell you that I am listening. I think you're wonderful, and I hope you won't get discouraged because there's nothing like this anywhere. And I listen to it addictively every night, and that's all I wanted to tell you.
+Oh, good. I just wanted to compliment you. I haven't called a talk show in fifteen, sixteen years, and I know you hear this a lot, but I really think you're, if I may use an analogy, like actors of which there's only been three or four that are. They call them a man's man, meaning that both female and males like them equally, and they say that's kind of the test. Whether you're, I'm more nervous than I thought I would be here. But I just really think that there's a spirit to your show that is much greater even than the apparent content, which is really good. I really haven't called a talk show in about sixteen years, and I did a little teeny talk show once that was really silly, but you've helped me there too because I've been doing respiratory therapy for about 16 years. This was following Ted Kimble, who built the audience up for me. It was just a fluky little thing in Salt Lake. He was the partner to Herb Jepko, and he built up a huge audience of geriatrics and everybody else. But I maintained that audience for a short while and had a practically a 40 rating. But that sounds like braggadocio. Anyway, I just wanted to tell you that I am listening. I think you're wonderful, and I hope you won't get discouraged because there's nothing like this anywhere. And I listen to it addictively every night, and that's all I wanted to tell you.
 
 [02:19:16] Art Bell:  
 Thank you, my friend. That's why I'm doing it. That's why I'm doing it because there really is nothing else like it. There's room for all kinds of talk radio in the spectrum, and some nights will probably sound like other talk radio. Last night we did, talked about welfare all night. Tonight we don't. Tomorrow night I have no idea what we do. You know what we might do tomorrow night? We might do truth or trash again. Would you like that? Sure, got an awful lot of requests for it. I don't want to do the same thing. I'm not going to do the same thing, and so inevitably, some nights you're going to really like me, and some nights you're going to hate me because some nights you'll like what I'm doing, and some nights you won't. I'm not going to do the same thing repetitively as so many others are doing. I don't denigrate them for it. I think they're going to be sorry. I think talk radio in general is going to be sorry if it goes marching down a singular path. It needs to be more varied, and so I'll continue to supply that variation. And judging from ratings, judging from the amount of people listening and the growth of the program, it's popular, increasingly popular as more and more people discover it. I'm very thankful for that. We'll be right back. West of the Rockies, you're on the air.
@@ -1518,7 +1518,7 @@ Well, I hope you're right. I really hope you're right.
 Well, I'd like to have somebody prove, come up with some facts instead of I don't
 
 [02:23:15] Art Bell:  
-Know what the problem is, though, sir. The scientists, the people that have sure much more knowledge than I do and study this, are arguing with each other about it. So, you know, I mean, I mean, really, who are you and I?
+Know what the problem is, though, sir. The scientists, the people that have sure much more knowledge than I do and study this, are arguing with each other about it. So, you know, I mean, really, who are you and I?
 
 [02:23:31] Caller 20:  
 Let me drop one thing in here before I leave, Art.
@@ -1605,7 +1605,7 @@ Well, I mean, no, but this is a guy that's in the know.
 And maybe, maybe the guy you know who's in the know is absolutely right. Maybe it is a bunch of bunk.
 
 [02:27:28] Caller 21:  
-Well, I'm beginning to believe it is, and you know, there's too much, there's too much scaring of the masses, and then and then profiting from from that.
+Well, I'm beginning to believe it is, and you know, there's too much, there's too much scaring of the masses, and then profiting from from that.
 
 [02:27:39] Art Bell:  
 All right, all right, sir. I've got to leave it there. We're at the bottom of the hour. I appreciate your call and. don't necessarily disagree with you. I'm just not sure. We'll be right back.

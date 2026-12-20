@@ -2278,8 +2278,14 @@ The more beer you can drink, the more votes you can get. All right.
 [02:27:09] David John Oates:  
 But he actually ran for election this time on the basis that he that he'd given up drinking. So he just won, and someone, a reporter, sarcastically asked him, "Well, how do you plan to celebrate?" And this was his answer.
 
-[02:27:22] Bob Hawke interview (recording):  
-Thank you, then. What is your celebration plan now? Oh, several cups of tea. Several cups of tea,
+[02:27:22] Unknown Speaker 3 (recording):  
+Thank you, then. What is your celebration plan now?
+
+[02:27:24] Bob Hawke (recording):  
+Oh, several cups of tea.
+
+[02:27:28] David John Oates:  
+Several cups of tea,
 
 [02:27:31] David John Oates:  
 And back of these days used to smoke the best marijuana. Yes, the smoke will get her warm. Ha! And again. Yes, the smoke will get her warm. From the similar to reverse on Clinton tonight. They pay for dope, whatever that means, referring to the FDA. Okay, and here's your favorite reversal. I haven't played it for a while now. This is my daughter reaching. I'm chasing her around the room with the tape player.
@@ -2329,7 +2335,7 @@ Oh yeah, that's just a classic reversal. I love that one. Some other classics. W
 [02:29:51] Art Bell:  
 Oh yes.
 
-[02:29:51] Unknown Speaker 3 (recording):  
+[02:29:51] Sam Pate (recording):  
 Just a moment, please. Something has happened in the motorcade. Please stand by. Please. Parkland Hospital. There has been a shooting. Parkland Hospital has been advised stand by for a severe gunshot wound.
 
 [02:30:02] David John Oates:  

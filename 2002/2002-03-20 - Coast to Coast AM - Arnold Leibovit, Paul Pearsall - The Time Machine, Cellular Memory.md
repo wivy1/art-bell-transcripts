@@ -44,13 +44,13 @@ You know, but then when he came into the room, he was this sweet cherub, elfish 
 Elfish? You mean like Wizard of Oz?
 
 [00:06:45] Arnold Leibovit:  
-Like yeah, I mean he's like this little, you know, you know he was just hello, my name is George Pal, you know, and I was like, I was just blown away, and of course sitting on his coffee table was a book, The Films of George Pal, and the sitting and right looking right on my in front of me was the War Machine from War of the Worlds.
+Like yeah, I mean he's like this little, you know he was just hello, my name is George Pal, you know, and I was like, I was just blown away, and of course sitting on his coffee table was a book, The Films of George Pal, and the sitting and right looking right on my in front of me was the War Machine from War of the Worlds.
 
 [00:07:03] Art Bell:  
 Yeah, well this is all to help you relax, you know.
 
 [00:07:06] Arnold Leibovit:  
-Exactly, exactly. I was like, oh my god, I can't believe this, and I was so excited, and I just love the guy. He was a sweet, warm fellow, and and so unpretentious, and you just got to know him right away, and and and very much the old school of filmmaking, you know, the old school of film people you read about like Walt Disney and who he was a good friend of, and and then of course the sad part of it is he passed away a couple of years later, and I was just stricken terribly by it. And I called up Mrs. Pal and I said I want to do this film about your husband's life, a tribute. I said he was one of the greatest influences in my life and probably in the film industry to people like Steven Spielberg and George Lucas and Gene Roddenberry and James Cameron and just about everybody. George Pal was the guru, and so she said, "Oh, fine, sure, sure." She heard that from a lot of people. Well, about two years later, I showed up on her doorstep with my camera crew, and I said, "Making this film," and she she couldn't believe it, and that's how it started.
+Exactly, exactly. I was like, oh my god, I can't believe this, and I was so excited, and I just love the guy. He was a sweet, warm fellow, and and so unpretentious, and you just got to know him right away, and very much the old school of filmmaking, you know, the old school of film people you read about like Walt Disney and who he was a good friend of, and and then of course the sad part of it is he passed away a couple of years later, and I was just stricken terribly by it. And I called up Mrs. Pal and I said I want to do this film about your husband's life, a tribute. I said he was one of the greatest influences in my life and probably in the film industry to people like Steven Spielberg and George Lucas and Gene Roddenberry and James Cameron and just about everybody. George Pal was the guru, and so she said, "Oh, fine, sure, sure." She heard that from a lot of people. Well, about two years later, I showed up on her doorstep with my camera crew, and I said, "Making this film," and she she couldn't believe it, and that's how it started.
 
 [00:08:28] Art Bell:  
 I see. So,
@@ -68,7 +68,7 @@ Right, exactly, and it. One one fellow, the publisher of Starlog magazine, Kerry
 But to remake this, to remake something as classic as this, some decision made. I should tell you, I had an unsolicited call last night during an open line session where somebody said I just got back from seeing the Time Machine. So I asked him, "What do you think?" He said, "Oh, totally excellent." He said, "I said, did it? As you know, I haven't seen it yet. Did it? You know, sort of go true to form of the original movie?" He said, "Yes, but with much better special effects." And so he just really gave it a total thumbs up last night.
 
 [00:10:23] Arnold Leibovit:  
-Well, that's wonderful. It was a tough decision, Art. I actually didn't want to remake the movie? In the very beginning, we had talked about. I talked to Mrs. Pal about this at length. We were, we were. I was very, very aware of the love that the people have for the original movie, and and it really is a classic. Certainly, there's elements today that are flawed when you look at it, but it had a charm and and an innocence in that day, which was quite extraordinary. And Mrs. Pal and I basically said, you know, maybe we shouldn't redo it. She was concerned about revenue that she might lose because she's in her, you know, she was in her 80s at that time. Now she's in her 90s.
+Well, that's wonderful. It was a tough decision, Art. I actually didn't want to remake the movie? In the very beginning, we had talked about. I talked to Mrs. Pal about this at length. We were. I was very, very aware of the love that the people have for the original movie, and and it really is a classic. Certainly, there's elements today that are flawed when you look at it, but it had a charm and and an innocence in that day, which was quite extraordinary. And Mrs. Pal and I basically said, you know, maybe we shouldn't redo it. She was concerned about revenue that she might lose because she's in her, you know, she was in her 80s at that time. Now she's in her 90s.
 
 [00:11:09] Art Bell:  
 Not a time to lose your money.
@@ -107,7 +107,7 @@ Yes, oh yes. If we make it,
 If we make it, well, look, that's what the time machine's about. I mean, that's what the story is about. The story says something happens.
 
 [00:12:55] Art Bell:  
-Now you know, I I did get to see an HBO production of how you know you know the making of The Time Machine. I did see that, and some of the special effects are awesome. But you know, the one thing that I thought really was cool, and since they said it there, we can say it here. They used the dress shop.
+Now you know, I did get to see an HBO production of how you know the making of The Time Machine. I did see that, and some of the special effects are awesome. But you know, the one thing that I thought really was cool, and since they said it there, we can say it here. They used the dress shop.
 
 [00:13:14] Arnold Leibovit:  
 Yes.
@@ -164,7 +164,7 @@ But I would say if the budget of George Pal's movie was around $860,000.
 Uh huh.
 
 [00:17:14] Arnold Leibovit:  
-So I mean, this machine had. I mean, this machine. You really feel like this. You could travel in time with this thing. I I mean, there's a picture of my. I think there's a picture on your website that was put up of me in the machines, the early one in 1960, and then the current one. But there are a lot of interesting pictures of it, and it's a great design. It was Oliver Scholl, the production designer.
+So I mean, this machine had. I mean, this machine. You really feel like this. You could travel in time with this thing. I mean, there's a picture of my. I think there's a picture on your website that was put up of me in the machines, the early one in 1960, and then the current one. But there are a lot of interesting pictures of it, and it's a great design. It was Oliver Scholl, the production designer.
 
 [00:17:41] Art Bell:  
 I see you in it right now. You're right. Everybody, go to my website under a program tonight's guest info. The first link is Arnold sitting in the time machine. It is an excellent looking time machine, and I must tell you that from those people that I've had on that talk about how a time machine might operate. Many of the descriptions include a large spinning wheel and, of course, electromagnetics. But the spinning, the spinning part is integral to a lot of even modern ideas of what a time machine might be. I don't know if you knew that.
@@ -320,7 +320,7 @@ Yes. Well, you you couldn't very well have that, I suppose, without utter chaos.
 Well, that's a pretty neat theory. I mean, I'm happy with that. I'm okay with that because you know I'm just a filmmaker, and that notion makes perfect sense to me because then you can have a thousand different stories.
 
 [00:29:46] Art Bell:  
-Well, you really do think like a filmmaker. A thousand different stories, and you're right. You're absolutely correct. You you you could have a new universe every week,
+Well, you really do think like a filmmaker. A thousand different stories, and you're right. You're absolutely correct. You could have a new universe every week,
 
 [00:30:00] Arnold Leibovit:  
 Right? Exactly, it fits in perfectly. You know, if I could just get those people to archive their their stories and send them to me, you know, maybe they would be fodder for some interesting story film project. There is a movie that I'm working on, which is the next project that I'm doing. It's a sci-fi. You kind of hinted at it. It's a sci-fi romance project that I'm doing. I'm going to direct it, and it has a time travel component to it.
@@ -437,7 +437,7 @@ That's amazing.
 I mean, that's that's just the way it is. But
 
 [00:34:43] Art Bell:  
-But you're right. I I sort of remember the times. So yes.
+But you're right. I sort of remember the times. So yes.
 
 [00:34:47] Arnold Leibovit:  
 You were a kid.
@@ -449,7 +449,7 @@ Did you go see it? Did you see it in the theater as a kid?
 Gosh, you know, I remember seeing it so many times, Arnold, so many times that I don't even I can't even remember the first time that I saw it. I really, honestly can't. I've seen it probably ten, twelve times.
 
 [00:35:04] Arnold Leibovit:  
-Well, see, for me, it was quite indelible. I mean, I was nine years old. I remember going to a theater. See, I've dated myself, but I, you know, I saw the film and it blew me away. I said, "This is amazing," and I think it had that effect on mostly everyone. It had a real amazing effect, and I think it's part of the Pal legacy, really, of all the things that he did. And and now I want to do this remake of 7 Faces of Dr. Lao, which is another classic of his, a film about a Chinaman who comes into a small town and changes the lives of all these people. And it has fantasy and and and humor, but it also teaches important lessons about life.
+Well, see, for me, it was quite indelible. I mean, I was nine years old. I remember going to a theater. See, I've dated myself, but I, you know, I saw the film and it blew me away. I said, "This is amazing," and I think it had that effect on mostly everyone. It had a real amazing effect, and I think it's part of the Pal legacy, really, of all the things that he did. And and now I want to do this remake of 7 Faces of Dr. Lao, which is another classic of his, a film about a Chinaman who comes into a small town and changes the lives of all these people. And it has fantasy and humor, but it also teaches important lessons about life.
 
 [00:35:49] Art Bell:  
 Well, it sounds like a DreamWorks project.
@@ -500,7 +500,7 @@ He might be, but you never know till you.
 It's an obvious question.
 
 [00:38:55] Arnold Leibovit:  
-Yeah, he might be. He might even there might be some contractual things, but I'm not aware of those specifically, but he might, he might very well be. I, I think that a lot of the performers in the picture, they're not big stars, and I think that was smart. One of the things, again, going back to Pal, because this is something I always did, advised on the picture. I always advised them on all these things about Pal and the elements and all that, all that input was given. And one of the things that he did was he usually made his pictures without big names. He made them into big names, but he didn't use big names because when you do a film about the future, you don't want the audience to be thinking, oh, that's Mel Gibson of the present.
+Yeah, he might be. He might even there might be some contractual things, but I'm not aware of those specifically, but he might, he might very well be. I think that a lot of the performers in the picture, they're not big stars, and I think that was smart. One of the things, again, going back to Pal, because this is something I always did, advised on the picture. I always advised them on all these things about Pal and the elements and all that, all that input was given. And one of the things that he did was he usually made his pictures without big names. He made them into big names, but he didn't use big names because when you do a film about the future, you don't want the audience to be thinking, oh, that's Mel Gibson of the present.
 
 [00:39:35] Arnold Leibovit:  
 Right.

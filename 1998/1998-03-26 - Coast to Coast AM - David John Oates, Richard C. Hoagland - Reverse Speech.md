@@ -106,7 +106,7 @@ Man will spacewalk. Man will spacewalk.
 [00:09:55] David John Oates:  
 Yeah, then let's run that forwards and backwards. Here it is forwards. That's one small step for man. And backwards. Man will spacewalk. And very very clear example of reverse speech. Let's look at another classic. This is the second example I ever found in speech. I found this the same day as Neil Armstrong, actually about an hour so later. It's a live commentary the JFK assassination in Dallas, Texas.
 
-[00:10:20] Dallas Radio Announcer (recording):  
+[00:10:20] Sam Pate (recording):  
 Several police officers are rushing up the hill at this time. Stand by. Just a moment, please. Something has happened in the motorcade. Route. Stand by, please. Franklin ...in the motorcade, stand by please. Parkland Hospital, there has been a shooting. Parkland Hospital has been advised to stand by for a severe gunshot wound.
 
 [00:10:35] David John Oates:  

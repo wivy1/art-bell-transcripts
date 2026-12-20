@@ -23,7 +23,7 @@ Okay, Harry, you're you want to be the Libertarian nominee for for president, eh
 That's right. I am running for the Libertarian nomination. The convention will be next July fourth weekend, and I am assuming that I am going to be the nominee. And so, after a year of base building and working with the LP, we are now directing our attention to the general public with the publication of my new book, which is called Why Government Doesn't Work, and is now in the bookstores. It's the campaign platform and the campaign message, and explains what it is I want to do.
 
 [00:05:06] Art Bell:  
-I I have got to ask because I have written one book. I'm never going to do it again. It almost killed me. How have you written so many books?
+I have got to ask because I have written one book. I'm never going to do it again. It almost killed me. How have you written so many books?
 
 [00:05:15] Harry Browne:  
 Well, when you said that nine books, you have to remember that's over 25 years, And I went through the same agony with each one of them that you went through with yours. Oh, when you finish a book, you don't feel like you'll ever do it again.
@@ -149,7 +149,7 @@ Yes, I think in the first place that the drug war is our domestic Vietnam. It's 
 All right, as you mentioned, though Harry, one day, one day in this country, you you could you could go into a drugstore and buy heroin or cocaine, and people did. And it is my understanding of history that people began to more and more, and there began a big addiction problem. Hence, the laws that came to be against drugs. well,
 
 [00:24:46] Harry Browne:  
-There's a lot of literature on that subject, and I I don't pretend to be an authority, but a lot of literature on what it was that prompted these laws. Some people say, for instance, that the laws against opium were passed as an anti-Chinese thing, and that the the laws against heroin were passed as an anti-black thing, and so forth. And I don't know whether that's true, but I don't think that it is necessarily true that the laws were passed simply because more and more people were becoming addicted.
+There's a lot of literature on that subject, and I don't pretend to be an authority, but a lot of literature on what it was that prompted these laws. Some people say, for instance, that the laws against opium were passed as an anti-Chinese thing, and that the the laws against heroin were passed as an anti-black thing, and so forth. And I don't know whether that's true, but I don't think that it is necessarily true that the laws were passed simply because more and more people were becoming addicted.
 
 [00:25:14] Art Bell:  
 So then, in Harry Browne's world, a 14-year-old should be able to go into a drugstore and buy heroin.
@@ -167,7 +167,7 @@ I would never have said that strong, but I once got quite a thrill out of smokin
 But my my question was going to culminate in this: if drugs were readily and readily available, and certainly a lot cheaper than they are now in the black market, what would you expect in this wide open, wild west, get drugs right here atmosphere? How many more addicts would we have?
 
 [00:27:40] Harry Browne:  
-I would say that on the one hand, you would have some more addicts because it would be they would no longer be put off by the danger involved, and they might want to try it. But on the other hand, you would have far fewer addicts because nobody would be pushing the drugs on them anymore. Nobody would be saying at a party, "Here, you ought to be taking this." Nobody would be stock stopping on a street corner or on a schoolyard or other places. So you would have a trade-off. Which way it would go, I I don't know. All I know is it couldn't be worse than it is today. Today we have streets that are unlivable. It wasn't this way in the 1950s. I used to.
+I would say that on the one hand, you would have some more addicts because it would be they would no longer be put off by the danger involved, and they might want to try it. But on the other hand, you would have far fewer addicts because nobody would be pushing the drugs on them anymore. Nobody would be saying at a party, "Here, you ought to be taking this." Nobody would be stock stopping on a street corner or on a schoolyard or other places. So you would have a trade-off. Which way it would go, I don't know. All I know is it couldn't be worse than it is today. Today we have streets that are unlivable. It wasn't this way in the 1950s. I used to.
 
 [00:28:16] Art Bell:  
 How can you be sure that it's drugs that's driving it and not a simple or not so simple sociological change? I mean, we've got youngsters now, Harry, that are almost look. You look at their eyes, and it's almost like there's no soul in there, and the price of life is near zero. There was a day you'd go in, and there was at least some honor among thieves. They'd go into a Seven Eleven, they'd rob the guy, take the money, leave. Now they rob the guy, take the money, and shoot him to see what it feels like to kill somebody.
@@ -257,7 +257,7 @@ He knew in fact that there were no Medicare cuts like the rest of them. But I do
 You would not seek a second term.
 
 [00:38:35] Harry Browne:  
-I I won't say now that I won't seek a second term, but my hope is that I could do it all in four years because I'm 62 years old. I don't want to spend the rest of my life in politics. I don't want to get this thing done and get back and enjoy the last 20, 30 years of my life, maybe 40 years if we get rid of the FDA, and enjoy that without the income tax, without the kind of big government that we have today.
+I won't say now that I won't seek a second term, but my hope is that I could do it all in four years because I'm 62 years old. I don't want to spend the rest of my life in politics. I don't want to get this thing done and get back and enjoy the last 20, 30 years of my life, maybe 40 years if we get rid of the FDA, and enjoy that without the income tax, without the kind of big government that we have today.
 
 [00:38:57] Art Bell:  
 All right. Why is the FDA not a needed agency. In other words, certainly it is possible that drugs get out on the market that make claims that are fraudulent and untrue and/or dangerous. Why is there not some agency needed to protect those who don't have the science to protect themselves?
@@ -389,7 +389,7 @@ Now? Is it now with the war on drugs?
 Well, through the welfare system at points.
 
 [00:53:49] Harry Browne:  
-No. I I don't believe that the federal government would give you money. Well, of course, it's gotten to the point where you could sue an employer because your children couldn't get a job because they were addicted to drugs, but I know you don't think that's right. The point I'm trying to make is that the whatever it is you fear from ending the war on drugs are just the same things that are existing now already with the war on drugs.
+No. I don't believe that the federal government would give you money. Well, of course, it's gotten to the point where you could sue an employer because your children couldn't get a job because they were addicted to drugs, but I know you don't think that's right. The point I'm trying to make is that the whatever it is you fear from ending the war on drugs are just the same things that are existing now already with the war on drugs.
 
 [00:54:11] Art Bell:  
 He's saying your children's addiction, if it should come, is your problem, not the federal government's.
@@ -506,7 +506,7 @@ It was the free market that took the blame for it. When in fact it was governmen
 Scandal. Was indeed. All right, one more and then back to the phones. Somebody who says, "Wow, I've just discovered I'm a dyed-in-the-wool libertarian." So far, I haven't disagreed with one thing. But here's a question: Our government possesses, I believe, and I think it's true, many secrets. The program I do, Mr. Browne, is a very eclectic kind of program. We might talk about UFOs every now and then. In fact, on television, it's almost like we're being prepped to receive some sort of information that the government may have been holding for years. It's not such a far-out concept when one listens to Hazel O'Leary saying, "Yes, we gave plutonium to children," and that kind of thing. The JFK assassination: a lot of secrets in the government over many years. If you were to get to the White House, what would you do with those?
 
 [01:08:09] Harry Browne:  
-I would open up all the doors, all the closets, all the trunks. There is no reason for our government to have any secrets at all, and I would do everything in my power to make all of that information available. Probably most all of it is harmless, but there probably are a number of things that will be turn out to be very scandalous. You cannot give so much power to people without expecting it to be abused, and so I'm sure that there are a lot of crimes that have taken place that have been buried. And if there is any evidence of it, we'll bring them forward. I don't plan to conduct a vendetta against former government officials, but I think that there is no reason for there to be any secrecy in government because government is not there to operate in secrecy. Government is there to do certain specific things that are open and above board. So let's limit it to that, and then we don't need any of these other things. I I appreciate what the person said when he said he hasn't found anything to disagree with so far. I'm sure that a lot of people listening to this have found things that they agree with me on, and then run into something and say, "Well, gee, I never thought about that before," and I'm not so sure I agree with that. And I understand that. I am giving you an awful lot to swallow at one time. But remember this: when when you stop and think, well, I'm not so sure I agree with him on the war on drugs or on some other thing, ask yourself how much do you agree with the Republicans and the direction that they're going in? How much do you agree with the Democrats? If you only agree with me on 80% of what I'm saying, then we're probably far more in agreement than you are with any other politician today.
+I would open up all the doors, all the closets, all the trunks. There is no reason for our government to have any secrets at all, and I would do everything in my power to make all of that information available. Probably most all of it is harmless, but there probably are a number of things that will be turn out to be very scandalous. You cannot give so much power to people without expecting it to be abused, and so I'm sure that there are a lot of crimes that have taken place that have been buried. And if there is any evidence of it, we'll bring them forward. I don't plan to conduct a vendetta against former government officials, but I think that there is no reason for there to be any secrecy in government because government is not there to operate in secrecy. Government is there to do certain specific things that are open and above board. So let's limit it to that, and then we don't need any of these other things. I appreciate what the person said when he said he hasn't found anything to disagree with so far. I'm sure that a lot of people listening to this have found things that they agree with me on, and then run into something and say, "Well, gee, I never thought about that before," and I'm not so sure I agree with that. And I understand that. I am giving you an awful lot to swallow at one time. But remember this: when when you stop and think, well, I'm not so sure I agree with him on the war on drugs or on some other thing, ask yourself how much do you agree with the Republicans and the direction that they're going in? How much do you agree with the Democrats? If you only agree with me on 80% of what I'm saying, then we're probably far more in agreement than you are with any other politician today.
 
 [01:09:38] Art Bell:  
 Good point. East of the Rockies, you're on the air with Harry Browne. Where are you calling from, please?
@@ -599,7 +599,7 @@ Yeah, what I was wondering was his his thinking about the FDA was to fold it up 
 Oh, I would definitely get rid of the FDA because of the enormous cost in human lives that occurs every year by the drugs that the FDA holds off the market. We have numerous sources available to us that we can choose ourselves who we want to be our regulators. But when the federal government does it, everybody is forced to abide by the one regulator, the FDA. We can rely on our doctors. Our doctors can rely on all kinds of sources like insurance companies, magazines, laboratories, investigators, scientists. All kinds of people are going to be offering advice as to to which drugs are safe and which aren't. And if there's ever a problem with drugs, what's going to happen is that nobody will be able to sell a drug then unless it can guarantee the safety and back it up by an insurance policy or something else. So we have nothing to fear from the free market. The free market will do everything possible to make things safe for us. We have everything in the world to fear from the FDA.
 
 [01:17:16] Caller 3 (Tom):  
-Mm-hmm. Okay, I had a one last comment. All right. That was I I like a lot with a lot of what you're saying, but the problem I have is that going to Washington, let's go ahead. If you are about a year here and assume that you you got elected, you must assume that there's going to be a great deal of resistance to some of the ideas that you're espousing, even from a conservative Republican.
+Mm-hmm. Okay, I had a one last comment. All right. That was I like a lot with a lot of what you're saying, but the problem I have is that going to Washington, let's go ahead. If you are about a year here and assume that you you got elected, you must assume that there's going to be a great deal of resistance to some of the ideas that you're espousing, even from a conservative Republican.
 
 [01:17:46] Harry Browne:  
 Sure.
@@ -1082,7 +1082,7 @@ Fit- fitting conclusion to our night.
 Yeah, that's right. All right, Mr. Socialist, do it quick.
 
 [02:02:22] Caller 10 (Socialist):  
-Oh, this guy is all wet. Everything he says, you know, he says he isn't a politician. He sure does blow wind like a politician. And not on-he didn't say he could end death, but my God, he's going to promise us no taxes. You know, this guy.
+Oh, this guy is all wet. Everything he says, you know, he says he isn't a politician. He sure does blow wind like a politician. And he didn't say he could end death, but my God, he's going to promise us no taxes. You know, this guy.
 
 [02:02:36] Harry Browne:  
 No, I didn't promise you no taxes. Let's, let's at least get the record straight.
@@ -1196,7 +1196,7 @@ Hi, George. You finally answer the phone before it ran out of time. Let me get t
 Turned off. Yes, get that turned
 
 [02:14:49] Caller 12:  
-Off. Oh man, long time. I've I've tried the first time caller line one night and I I don't know what happened, but it's been at least a year I've been trying to get you, and now I finally did.
+Off. Oh man, long time. I've I've tried the first time caller line one night and I don't know what happened, but it's been at least a year I've been trying to get you, and now I finally did.
 
 [02:14:59] Art Bell:  
 You did. Where are you?
@@ -1259,7 +1259,7 @@ Well, that that means, sir. What that means is that you agree with him.
 No, no, no. I've I've lived long enough to know what an isolationist means. They they called us an isolationist, and Roosevelt got us involved in World War II. I served my time in that conflict, and I ended up in Nagasaki at the end of the war.
 
 [02:16:59] Art Bell:  
-All right, sir. Well, I I have no problem with the fact that you agree with Pat Buchanan. Well,
+All right, sir. Well, I have no problem with the fact that you agree with Pat Buchanan. Well,
 
 [02:17:03] Caller 12:  
 Okay, I really didn't call you to talk about that. I called you to talk about something. The one time I did talk to you for one minute was right at the end of the show when I reached you and I told you that I had the most important topic in the whole world to discuss with you. I'd like to be your guest some night and talk with you about it, and that is the great lying conspiracy of evil that has embroiled the minds of everyone in the world, especially our country, for the last well since they founded the National Liberal Reform League in eighteen seventy.
@@ -1307,7 +1307,7 @@ You got it.
 Boy, you're hard to reach.
 
 [02:18:49] Art Bell:  
-I, I understand.
+I understand.
 
 [02:18:50] Caller 12:  
 I sure wanted to have it. I sure wanted to talk to you about-
@@ -1391,7 +1391,7 @@ All right. Well, look, you're beginning to wander a little afield,
 far afield. Now, the point I'm getting at here is that Dole has these connections with Yugoslavia. In fact, on D-Day, this hero of World War II did not celebrate it on Normandy. He celebrated it in Sarajevo with his Muslim supporters.
 
 [02:23:27] Art Bell:  
-All right, sir. Thank you. I, I appreciate all of that, but for my taste, you wandered really far afield there, and could have said a lot of things that would have done your cause a whole lot more good than, in my estimation, slandering somebody's aide because of a connection some distant relative had. Well, one can look back in many, many family trees. Besides, it does not necessarily follow that through generations, birds of a feather consistently fly together. So I felt you came at that entirely in the wrong direction. West of the Rockies, you're on the air. Hello.
+All right, sir. Thank you. I appreciate all of that, but for my taste, you wandered really far afield there, and could have said a lot of things that would have done your cause a whole lot more good than, in my estimation, slandering somebody's aide because of a connection some distant relative had. Well, one can look back in many, many family trees. Besides, it does not necessarily follow that through generations, birds of a feather consistently fly together. So I felt you came at that entirely in the wrong direction. West of the Rockies, you're on the air. Hello.
 
 [02:24:10] Caller 14:  
 Hi, I'm number forty-two, and I called in last year with a prediction. My mom is a serologist. I now work with hematology, mostly ELISA, Western blot.
@@ -1463,7 +1463,7 @@ People to the north and to the east reported deviations of a different sort, or 
 Huh.
 
 [02:27:29] Art Bell:  
-Now, is is is what you heard that night all true? Probably not. People were misreading some compasses, but there's something going on.
+Now, is what you heard that night all true? Probably not. People were misreading some compasses, but there's something going on.
 
 [02:27:40] Caller 15:  
 I was. I had to laugh when you were you were saying you were want to make make sure everybody backed Jeff on this. Did anybody call you to the mat there on that?
@@ -1660,13 +1660,13 @@ So would I.
 And anyways, about where I am, and then I've got an odd, eclectic mix of political views. and some of them tend toward libertarianism. But as described by Mr. Browne, it's I don't, you know, it sounds so good, but I don't think that it is practical.
 
 [02:44:18] Caller 18 (Steve):  
-Yeah, I I agree with you too. We do need things like the FDA, the FDC. I do believe we need a CIA and a good national defense.
+Yeah, I agree with you too. We do need things like the FDA, the FDC. I do believe we need a CIA and a good national defense.
 
 [02:44:27] Art Bell:  
 But I wanted the audience to get a good, fair rendition of what it is Mr. Browne has to say. He is arguably one of the better spokesmen for libertarianism, and he delivered the real thing. So the audience got the real thing. Now, if I'd have sat here as a lot of talk show hosts do, and just beating the guy to death over each issue, the audience in the end would not have heard a good rendition of that philosophy, that ideology, and that's why I don't do that.
 
 [02:45:01] Caller 18 (Steve):  
-I know, and I'm really glad about that too. That's that's real good. And anyways, I really appreciate you taking my call. And on that evolution thing, I I would really like to send you a book titled by a doctor of biology who used to teach evolution and then changed to creation. And and.
+I know, and I'm really glad about that too. That's that's real good. And anyways, I really appreciate you taking my call. And on that evolution thing, I would really like to send you a book titled by a doctor of biology who used to teach evolution and then changed to creation. And and.
 
 [02:45:25] Art Bell:  
 You mean he got religion?
@@ -1708,7 +1708,7 @@ I think there was a little Irish boy that gave him a letter over in Belfast, tal
 Well, what would he know? Well,
 
 [02:47:30] Caller 19:  
-I, I believe.
+I believe.
 
 [02:47:31] Art Bell:  
 How would he, how would he know if he's a little Irish boy and has lived in Ireland all his life? What does he know?
@@ -1786,7 +1786,7 @@ Okay, but not twelve years old. I don't think so.
 That's what he said, sir.
 
 [02:49:06] Caller 20:  
-I mean, yes, I I I heard that, but I mean, I disagree with him on that point.
+I mean, yes, I heard that, but I mean, I disagree with him on that point.
 
 [02:49:12] Art Bell:  
 Me too.
@@ -1855,7 +1855,7 @@ Without, you know, blowing the whistle on the book for other people, the drip, d
 Well, of course, things like that are very funny when you look back at them, sir. But at the time they happen, it's not funny at all. Oh, you know,
 
 [02:51:24] Caller 21 (Bud):  
-I I would have been. Oh, I'll tell you, I have no word for it.
+I would have been. Oh, I'll tell you, I have no word for it.
 
 [02:51:29] Art Bell:  
 Well, there is a word for it. We can't. Yeah, you know, the FCC doesn't allow that.
@@ -1963,7 +1963,7 @@ I know the whole sports thing is getting crazy.
 Well, I think we need to start directing our our money towards achievements. Start directing money towards people who are making strides in say medicine or or back into the space program, where which created a lot of technologies such as what I'm speaking on now.
 
 [02:57:02] Art Bell:  
-Well, I just watched Apollo 13, but I'm a big backer of the space program anyway, so I do agree. I I appreciate your call, sir.
+Well, I just watched Apollo 13, but I'm a big backer of the space program anyway, so I do agree. I appreciate your call, sir.
 
 [02:57:11] Caller 22 (Howard):  
 Okay, Art.
@@ -1984,7 +1984,7 @@ Hey, good morning, Art.
 Hello.
 
 [02:59:32] Caller 23:  
-I'm not, uh, don't know much about astronomy, but I, I was just curious. I'm calling, I listen to KABC, and I'm calling from Manhattan Beach in California.
+I'm not, uh, don't know much about astronomy, but I was just curious. I'm calling, I listen to KABC, and I'm calling from Manhattan Beach in California.
 
 [02:59:42] Art Bell:  
 Yes, sir.
@@ -2143,7 +2143,7 @@ Well, keep your chin up.
 I still got a half left, so.
 
 [03:03:39] Art Bell:  
-I I can hear it's there.
+I can hear it's there.
 
 [03:03:41] Caller 24:  
 Right.
@@ -2167,13 +2167,13 @@ Good morning, Art. KEX, Portland. What a pleasure to get through.
 Yes, sir. Boy, I haven't heard your voice in a while.
 
 [03:04:03] Caller 25:  
-Well, I sure hear yours every night, and you're as always just a beacon in the night. Two quick comments. I think so highly of Mister Browne. I read his second book, and it helped me financially many years ago. And I just, I'm with him right up to this point of the drugs, and I just, I have to back off because I have some background in it, and people who who feel the way he does, and I know libertarians up here, and I'm associated with some. They're very well-meaning, but it's a form of idealism, and it's just not realistic. But in any event, it was a very fine show you had with him. My my main comment for calling is about Bob Dole. You know, I am going to vote for Pat Buchanan in the primary, and I was going to vote for Bob Dole in the general. Art, but I tell you, I called you just before the. Well, when Bush and Clinton were running, and I told you that I didn't know that if I I could vote for President Bush again, I I don't think I'd pull the handle for him. And I don't I don't know about Dole. I got the same feeling tonight when I heard Bob Dole say what he did about supporting Clinton on Bosnia. It really it really I felt I felt betrayed.
+Well, I sure hear yours every night, and you're as always just a beacon in the night. Two quick comments. I think so highly of Mister Browne. I read his second book, and it helped me financially many years ago. And I just, I'm with him right up to this point of the drugs, and I just, I have to back off because I have some background in it, and people who who feel the way he does, and I know libertarians up here, and I'm associated with some. They're very well-meaning, but it's a form of idealism, and it's just not realistic. But in any event, it was a very fine show you had with him. My my main comment for calling is about Bob Dole. You know, I am going to vote for Pat Buchanan in the primary, and I was going to vote for Bob Dole in the general. Art, but I tell you, I called you just before the. Well, when Bush and Clinton were running, and I told you that I didn't know that if I could vote for President Bush again, I don't think I'd pull the handle for him. And I don't know about Dole. I got the same feeling tonight when I heard Bob Dole say what he did about supporting Clinton on Bosnia. It really it really I felt I felt betrayed.
 
 [03:05:25] Art Bell:  
 I know, I feel the same.
 
 [03:05:27] Caller 25:  
-I feel very, very bad about it. I'm going to write him a letter, but you know that's not going to mean anything. I, I just, I it's a very discouraging feeling. I have. I don't know where to turn because I I need somebody to stand up and point out to the opposition to it, and not to, not to go along and and kind of waffle and say, well, I'm sort of opposed, but we're going to go along because of the troops' sake. Is basically what he's saying.
+I feel very, very bad about it. I'm going to write him a letter, but you know that's not going to mean anything. I just, I it's a very discouraging feeling. I have. I don't know where to turn because I need somebody to stand up and point out to the opposition to it, and not to, not to go along and and kind of waffle and say, well, I'm sort of opposed, but we're going to go along because of the troops' sake. Is basically what he's saying.
 
 [03:05:53] Art Bell:  
 Yeah, I'm very pragmatic. I think it's going to be a Dole-Clinton race, and in such a situation, I have no idea what I'm going to do.

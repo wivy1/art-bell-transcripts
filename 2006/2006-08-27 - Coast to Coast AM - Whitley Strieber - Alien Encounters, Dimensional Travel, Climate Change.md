@@ -963,13 +963,7 @@ All right, sir.
 This is Dean, Mesa, Arizona. I was a security guard back when Mike Siegel was on the air. I told him this story a few years back. I was sitting in the truck, security truck, and I was looking out over the gate area, waiting for a delivery. And anyway, I guess I dozed off. I don't know. Next thing I know, I'm walking down this hallway of what I think was a spaceship. I could see the moon. We were like so close to the moon. It was like a real thin window, and there was two of these aliens, I guess, who were walking me down this hallway, and they sent me down in this like canvas chair, almost like a hammock type of chair. And I could see like a pinkish-orange background, and I could see these beings. They were like transparent. And they told me, they said, "Well, it's time for you to go back to work. Somebody's waiting on you." And I woke up in front of a truck, and sure enough, the delivery truck was down there at the gates waiting for me. Have you ever heard of transparent beings at all?
 
 [02:35:37] Whitley Strieber:  
-No, certainly translucent. If they were completely transparent, I don't think you'd have been able to see them.
-
-[02:35:43] Caller 15 (Dean):  
-Oh.
-
-[02:35:44] Whitley Strieber:  
-You must have been able to see something.
+Well, certainly translucent. If they were completely transparent, I don't think you'd have been able to see them. You must have been able to see something.
 
 [02:35:46] Caller 15 (Dean):  
 And it was a very pleasant experience, by the way.

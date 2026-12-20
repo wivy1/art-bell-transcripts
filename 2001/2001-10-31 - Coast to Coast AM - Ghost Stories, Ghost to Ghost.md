@@ -1780,10 +1780,10 @@ And then they vanished. And he's told me this story on several occasions.
 You know what I would think if I saw that? I would think it was death coming for me.
 
 [01:29:34] Caller 18 (Scott):  
-Oh, I tell you, you know, of all the apparitions, me personally, of all the apparitions that I could possibly see, somebody with no head is just absolutely the most terrifying. Yeah, headless.
+Oh, I tell you, you know, of all the apparitions, me personally, of all the apparitions that I could possibly see, the idea of somebody with no head is just absolutely the most terrifying.
 
 [01:29:45] Art Bell:  
-Headless is definitely not good.
+Yeah, headless is definitely not good.
 
 [01:29:47] Caller 18 (Scott):  
 Oh yeah, you hear these stories about Anne Boleyn in the Tower of London, walking around without her head. You know, it just gives me the creeps.

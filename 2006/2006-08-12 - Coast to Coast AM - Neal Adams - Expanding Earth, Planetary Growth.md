@@ -468,7 +468,7 @@ There had to be a lot less gravity, and - but there are also other elements when
 So because of the relatively constant, decent temperature, right?
 
 [01:00:08] Neal Adams:  
-Exactly. They also -
+Exactly.
 
 [01:00:10] Art Bell:  
 Hold tight. We're here at the bottom of the hour. Neal Adams is my guest, and he's suggesting to us that the Earth at one time was one quarter the size that it is right now, along with one quarter of the gravity. And I think he's giving us a pretty good explanation about how the dinosaurs were able to survive in that kind of environment, and makes a pretty strong argument they could not have survived in today's environment with today's gravity and, of course, today's weather patterns as well. We'll explore all of this. Lots of time, thank God for long-form talk radio. I'm Art Bell with Neal Adams. We'll be right back. It is from Manila, the Philippines. Good day, everybody. Neal Adams is my guest. He's got a very, very interesting theory. Wasn't there? Wasn't there? Were there some old stories in the Bible, old stories elsewhere, about giants that once roamed the earth? I'm not sure if that's biblical or if I've heard it elsewhere, but I do recall stories of bipeds, giants that once roamed the earth. Now I wonder if those giants - wonder if there's something to it all, and I wonder if those giants perhaps roamed the earth because, as with the dinosaurs, at some point there was considerably less gravity. We'll be right back.

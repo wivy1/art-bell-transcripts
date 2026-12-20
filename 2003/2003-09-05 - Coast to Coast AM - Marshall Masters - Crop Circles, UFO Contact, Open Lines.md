@@ -251,7 +251,7 @@ But crop circles and ufology have been gaining momentum, and this time there's a
 Oh, I know, I'm ever so well aware, as I think most of our audience is, of the the technical work that's been done, and the fact that you know a couple guys with boards and chains haven't done this. It really is a genuine phenomena, whether it's of and from this earth or of and by someone beyond it. It's a genuine phenomena. It's not just guys with boards and chains. It's a serious mystery, and there probably is a message there. The important thing we need to know is whether it's a warning or. I once had someone say it's they're they're markers for time travelers. I mean, they could be a million different things, and we never quite nail it down.
 
 [00:19:47] Marshall Masters:  
-Well, it's whatever you want. You know, people read a lot into it. I I look at these things from a standpoint of you know a WYSIWYG kind of outlook. What you see is what you get. I'm not interested in trying to relate this to some old mythology. I'm saying, look, if you're going to send a message across a galaxy,
+Well, it's whatever you want. You know, people read a lot into it. I look at these things from a standpoint of you know a WYSIWYG kind of outlook. What you see is what you get. I'm not interested in trying to relate this to some old mythology. I'm saying, look, if you're going to send a message across a galaxy,
 
 [00:20:07] Art Bell:  
 Yes,
@@ -323,7 +323,7 @@ There have been studies, as I'm sure you were well aware, with regarding with re
 Well, it's something where you rip the blinders off of people.
 
 [00:29:17] Art Bell:  
-The government still believe that that that it would move them to erase or prevent a message from being being laid down that that would begin that process they're so afraid of.
+The government still believe that it would move them to erase or prevent a message from being being laid down that that would begin that process they're so afraid of.
 
 [00:29:30] Marshall Masters:  
 Well, let me relate to the kind of mail that I'm getting. All right, because this has been generating a ton of email that's come to me, and it's been surprising. Yes, I get the occasional yes. I'm channeling Lord Zuba from the outer reticular or whatever, and I get a few of those. I get the ones I don't ever want to talk to you again. I get the ones that go absolutely crazy, the ones that quote me Bible, and so forth. And I just look at it. You know, they're all just denial and negative messages. But for every one of those I get, I'm getting 11 really great positive messages, and they range from attaboys to very well crafted intellectual messages. I'm getting people from all over the world, from Geneva, Australia, England. These are articulate, intelligent, educated people who have been looking at this and thinking about it, and now they're coming forward and they want to talk about it. And so, is there going to be this huge mass panic when we make contact? No, I don't think it's going to be another *War of the Worlds* kind of situation. I think we're a more sophisticated population.
@@ -371,7 +371,7 @@ Well, all right. Maybe in a way we just said no. I mean, if some government, Bri
 Or I would come back with this: the first contact has been by exploiters, the ones that say, "Take me to your leader," because I want to exploit you through your leadership. And so, really, what's happening is that the parenting or the mentoring race is trying to contact us in a benevolent manner outside of the government, because there's already been contact by the exploiters within the government. That's another equal. You know, it's another way to look at it.
 
 [00:35:09] Art Bell:  
-Yeah, it's a possibility, but I I sort of give equal weight to the we're nice guys, and look out-they might not be such nice guys. I-I've seen nothing so far to absolutely put me on either side of that. I-I just, you know, it seems innocuous on the on the one side, but then again, something that's really good and going to get you and bite you in the butt at the end would sound that way in the beginning, wouldn't it?
+Yeah, it's a possibility, but I sort of give equal weight to the we're nice guys, and look out-they might not be such nice guys. I-I've seen nothing so far to absolutely put me on either side of that. I-I just, you know, it seems innocuous on the on the one side, but then again, something that's really good and going to get you and bite you in the butt at the end would sound that way in the beginning, wouldn't it?
 
 [00:35:36] Marshall Masters:  
 Well,
@@ -725,7 +725,7 @@ Yeah. yeah, yeah. Sure, I'm going to pay eighty bucks for a flashlight. At any r
 All right, so here you are. So here
 
 [00:57:52] Caller 4:  
-I am on the beach. Okay, very busy beach day on a Sunday. Everybody's there. I says, well, you know, I got to get far and away from people if I'm going to make contact. Maybe they'll take me away to a better, better world. Who knows? Because I, I knew there was something benevolent about a circle. You know, life is a circle, circular shape craft. This has got to be good. So I'm signaling, signaling, signaling. Five minutes. There it is. Okay.
+I am on the beach. Okay, very busy beach day on a Sunday. Everybody's there. I says, well, you know, I got to get far and away from people if I'm going to make contact. Maybe they'll take me away to a better, better world. Who knows? Because I knew there was something benevolent about a circle. You know, life is a circle, circular shape craft. This has got to be good. So I'm signaling, signaling, signaling. Five minutes. There it is. Okay.
 
 [00:58:19] Art Bell:  
 What?
@@ -788,7 +788,7 @@ Because I saw, I fully saw their craft. It was huge, triangular, red, glowing li
 But you went down there for this reason. You wanted contact, and now you've got it. Now you're scared.
 
 [00:59:47] Caller 4:  
-But it was not the being I saw. This was not the ship that I saw the night before. This was triangular. The night before it was circular. Understand? Okay. Now a triangle that that that means yield. The circle is life. I I firmly know and believe this. We are visited, being visited by multitudes of race races. They are they are very interested in the goings on of Earth.
+But it was not the being I saw. This was not the ship that I saw the night before. This was triangular. The night before it was circular. Understand? Okay. Now a triangle that that that means yield. The circle is life. I firmly know and believe this. We are visited, being visited by multitudes of race races. They are they are very interested in the goings on of Earth.
 
 [01:00:12] Art Bell:  
 So why did why why didn't you go?
@@ -845,7 +845,7 @@ A woman.
 She had. She had a she she was very zaftig, shapely, you know, like like a bombshell figure. With it was at night, but I could make out her figure, and she was wearing a gown like a Stevie Nicks kind of robe-ish gown. She had dark dark hair, long hair, but I could not see her face, and she was flashing a light like like what was on the ship.
 
 [01:01:53] Art Bell:  
-So you somehow have you have you have even resisted the Stevie Nicks of extraterrestrials and walked away from it, right?
+So you somehow have you have even resisted the Stevie Nicks of extraterrestrials and walked away from it, right?
 
 [01:02:03] Caller 4:  
 I all right. I was running along silently on the beach because I knew that I did not want to embark on this. And all all they heard were my keys, my keys dangling.
@@ -890,7 +890,7 @@ Well, I mean, I do recall. I mean, there was a time I visited Silbury Hill, and 
 Well, since all the messages appear there in Great Britain, maybe the message is about Great Britain. Has that occurred to you?
 
 [01:06:26] Caller 5 (Jeff):  
-Well, I mean, I mean, I have heard the counterclaim. They say that because, like, Linda Moulton Howe was was an Apache helicopter or something in the area. They're saying that the patrolling air wall. That's
+Well, I mean, I have heard the counterclaim. They say that because, like, Linda Moulton Howe was was an Apache helicopter or something in the area. They're saying that the patrolling air wall. That's
 
 [01:06:38] Art Bell:  
 Right.
@@ -905,7 +905,7 @@ Yes, but maybe whatever it is that's going to happen is going to happen in the U
 Could be. I mean, certainly we've got the history and we've got the geography to make it an interesting place to start.
 
 [01:06:54] Art Bell:  
-All right. Well, listen. Thank you very much for the call, all the way from across the ocean there. And it is it is certainly odd that they've all either stopped or been stopped. Either way, there's got to be a pretty good sized message there. A big curiosity, I would say. Maybe you just want to comment on why you think they've either stopped or been stopped. First time caller line, you're on the air. Good morning.
+All right. Well, listen. Thank you very much for the call, all the way from across the ocean there. And it is certainly odd that they've all either stopped or been stopped. Either way, there's got to be a pretty good sized message there. A big curiosity, I would say. Maybe you just want to comment on why you think they've either stopped or been stopped. First time caller line, you're on the air. Good morning.
 
 [01:07:15] Caller 6 (Steve):  
 Good morning, Art. This is Steve from Portland, Oregon.
@@ -956,7 +956,7 @@ I think that I would probably fall in line with one of those individuals who'd p
 In other words, you don't think you're going to make it through the change, whatever it is.
 
 [01:09:18] Caller 7:  
-Like I said, it all depends on where I'm at on planet Earth or whatever. But you know, I I tend to be. I'm coming from the other side of the fence, from the metaphysical New Age, over to the Christian bent, except with a retro twist. You know, I'm. I'm. You know, I.
+Like I said, it all depends on where I'm at on planet Earth or whatever. But you know, I tend to be. I'm coming from the other side of the fence, from the metaphysical New Age, over to the Christian bent, except with a retro twist. You know, I'm. I'm. You know, I.
 
 [01:09:37] Art Bell:  
 You're you're a Christian with a retro twist.
@@ -980,7 +980,7 @@ I would tend to believe that they also have the capability of of manipulating hu
 I could go for that. I hear from a lot of them on these lines.
 
 [01:10:35] Caller 7:  
-It must be difficult to to to be. We're kind of stuck in a certain crooks place where we either have to make a decision or we don't. And what do we face if we don't make a decision and all that? You know, with it all depends on who who's really looking at the whole.
+It must be difficult to be. We're kind of stuck in a certain crooks place where we either have to make a decision or we don't. And what do we face if we don't make a decision and all that? You know, with it all depends on who who's really looking at the whole.
 
 [01:10:52] Art Bell:  
 Well, you know, there's quite a bit of information indicate that our military actually shoots at UFOs. Now, you've got to think about that. Really, I mean, how good of an how good an idea is it to be you know, lighting one off toward one of them?
@@ -998,7 +998,7 @@ I don't know if if what he was saying was true or not, but it sounded what he wa
 Oh, you bet.
 
 [01:11:36] Caller 7:  
-And you know, I I recently saw, I guess you could call it a sighting or whatever, and to me, it made me feel like like something, you know, major is really is like everybody else is saying on the horizon line. You know, it's just.
+And you know, I recently saw, I guess you could call it a sighting or whatever, and to me, it made me feel like like something, you know, major is really is like everybody else is saying on the horizon line. You know, it's just.
 
 [01:12:00] Art Bell:  
 I well all right I'm with you all the way. I once you've seen something, then there are only so many possibilities. I mean once you have seen I saw a triangular craft as everybody well knows with my wife and once you've seen something then there are only so many possibilities. And what I saw wasn't fuzzy distorted or otherwise not visible. It was right there. Could have thrown a rock at the thing, you know that kind of right there. Really close encounters of the some number or another of a kind. And you know once you've been down that road you do cross a threshold. There are then only so many possibilities. And one of the really strong ones is that we are being observed, being worked, being something by somebody. East of the Rockies, you're on the air. Hello.
@@ -2005,7 +2005,7 @@ We have seen two. One was a triangular craft which flew directly over our heads.
 That's what I thought this was, and I was sitting on the hood of my car, and people are driving by, and no one else is stopping, and it's like, okay, you know, I just wish someone else had seen it with me, but but I still don't believe it was a military craft. I've never seen anything move like that, and I've seen Harriers do their vertical lift, and they're not silent. So,
 
 [02:02:17] Art Bell:  
-Well, I I appreciate your call and your comment. I too cannot. Well, I can't discount the possibility that it was a military craft. It could be, but I don't think that's what I saw. I mean, it could be, and that's just it's got to remain an open possibility. After all, I do live in an area where experimental craft are regularly exercised. We get to see them, so it could could be, but I don't know. It was close to nothing that I can even imagine we actually have. Wildcard line, you're on the air. Hello.
+Well, I appreciate your call and your comment. I too cannot. Well, I can't discount the possibility that it was a military craft. It could be, but I don't think that's what I saw. I mean, it could be, and that's just it's got to remain an open possibility. After all, I do live in an area where experimental craft are regularly exercised. We get to see them, so it could could be, but I don't know. It was close to nothing that I can even imagine we actually have. Wildcard line, you're on the air. Hello.
 
 [02:02:50] Caller 23 (Teresa):  
 Yeah. Hi, Art.
@@ -2082,7 +2082,7 @@ And I'm very pleased to be speaking with you because I didn't think I was going 
 I guess.
 
 [02:05:32] Caller 24 (Sean):  
-It was about, I guess, around three years ago, late September, early October of 2000. I was visiting my father in Louisville, Kentucky. It was during a time where my grandfather had had passed away, and I was I was in Ohio for his funeral, and then I decided to you know travel down to see my father. Well, while I was at my father's house one evening, my father was at work, and I was at the house with my brother and stepmother, which they had went out that evening to go run a couple of errands, and then they came back around a half hour later. My brother Derek had told me that on their way out, he had seen this strange object in the sky, not far from where my dad's house was, a little piece out in the neighborhood. And I asked him, "Well, was this object still in the sky when they came back home?" And he said, "Yeah." So we we kind of estimated that it was at least there for a half an hour. So he and I took the notion to walk down through the neighborhood to you know maybe see if this thing was still there.
+It was about, I guess, around three years ago, late September, early October of 2000. I was visiting my father in Louisville, Kentucky. It was during a time where my grandfather had had passed away, and I was in Ohio for his funeral, and then I decided to you know travel down to see my father. Well, while I was at my father's house one evening, my father was at work, and I was at the house with my brother and stepmother, which they had went out that evening to go run a couple of errands, and then they came back around a half hour later. My brother Derek had told me that on their way out, he had seen this strange object in the sky, not far from where my dad's house was, a little piece out in the neighborhood. And I asked him, "Well, was this object still in the sky when they came back home?" And he said, "Yeah." So we we kind of estimated that it was at least there for a half an hour. So he and I took the notion to walk down through the neighborhood to you know maybe see if this thing was still there.
 
 [02:06:36] Art Bell:  
 On on that note, hold it right there. Can you afford to hold on?
@@ -2106,7 +2106,7 @@ Yes, Art. Thank you for letting me hold over during the break.
 You're very welcome. Continue on.
 
 [02:10:01] Caller 24 (Sean):  
-Yes, I'm very anxious to continue with my story. So anyway, my brother and I, we decided to grab our binoculars. We each had a pair, and I wanted to take mine along because I have a visual impairment. I have peripheral vision, but I don't have straight-ahead vision. It's called macular degeneration. I was born with it, but anyway. So we're walking down through the neighborhood, and I'm like, " Well, you know, how far away is this thing?" And he says, " Well, it was it was a good ways down. So I'd say we walked a good four or five blocks down through a fairly nice neighborhood, nice homes and such. Well, we got partway down, and he said, " There it is." And I said, " There, what is?" And I looked up, and I seen this thing, and I said, " What in the world is it?" I mean, it was. I would, if if I was guessing, I would estimate that it was probably about three or four hundred feet up, just hovering. I mean, not making a sound. And I, I looked at my brother, and I said, " Well, you know, describe it to me a little bit better, because you know, with a visual impairment, I wanted to be sure I was seeing what I was seeing." And he's got you know excellent vision, so he could tell me you know what he was seeing you know.
+Yes, I'm very anxious to continue with my story. So anyway, my brother and I, we decided to grab our binoculars. We each had a pair, and I wanted to take mine along because I have a visual impairment. I have peripheral vision, but I don't have straight-ahead vision. It's called macular degeneration. I was born with it, but anyway. So we're walking down through the neighborhood, and I'm like, " Well, you know, how far away is this thing?" And he says, " Well, it was it was a good ways down. So I'd say we walked a good four or five blocks down through a fairly nice neighborhood, nice homes and such. Well, we got partway down, and he said, " There it is." And I said, " There, what is?" And I looked up, and I seen this thing, and I said, " What in the world is it?" I mean, it was. I would, if if I was guessing, I would estimate that it was probably about three or four hundred feet up, just hovering. I mean, not making a sound. And I looked at my brother, and I said, " Well, you know, describe it to me a little bit better, because you know, with a visual impairment, I wanted to be sure I was seeing what I was seeing." And he's got you know excellent vision, so he could tell me you know what he was seeing you know.
 
 [02:11:07] Art Bell:  
 Yes.
@@ -2118,7 +2118,7 @@ And he said he said it's triangular shaped. It has lights on the bottom and a re
 Very similar to many reports.
 
 [02:12:02] Caller 24 (Sean):  
-Yeah, and but here's the crazy thing though. I went home later that night. I went outside. I was at that time a smoker. I went out to smoke a cigarette. I look across the field in the general direction of where we saw this thing earlier in the night, and I'm seeing these these dancing lights going all over the place. I mean, I I don't know what they were. They just looked like flashing orbs or something, just hopping this way and that, and just doing things that you know, no aircraft that you know we could possibly conceive would even you know do anything like that. I mean, could do. I mean, it just
+Yeah, and but here's the crazy thing though. I went home later that night. I went outside. I was at that time a smoker. I went out to smoke a cigarette. I look across the field in the general direction of where we saw this thing earlier in the night, and I'm seeing these these dancing lights going all over the place. I mean, I don't know what they were. They just looked like flashing orbs or something, just hopping this way and that, and just doing things that you know, no aircraft that you know we could possibly conceive would even you know do anything like that. I mean, could do. I mean, it just
 
 [02:12:36] Art Bell:  
 No, sure, obviously. All right, well, you know, this kind of a story is, I don't know, it's a typical contact story. What else can you say? It is a typical contact story. It's happened to millions of people. Now, but what does it mean? We see these things. Are they observing us? They're screwing around with our cows. They're screwing around with our wheat fields. They're purportedly sending messages. I mean, what is this all about? Really, what is it all about? It is substantial. It's real. It's happening. But what is it? If there's a message, what is it? If they're just observing, they're doing it in kind of a haphazard way. The whole thing is very hard to figure out. West of the Rockies, you're on the air. Hello.
@@ -2160,13 +2160,13 @@ How it's kind of a pinpoint, and then it opens up.
 Sure.
 
 [02:14:23] Caller 25 (Mike):  
-It's like that. Okay. Okay. Sure. And it it it starts at a small and opens up, and it's blurred around the edges.
+It's like that. Okay. Okay. Sure. And it starts at a small and opens up, and it's blurred around the edges.
 
 [02:14:31] Art Bell:  
 Is it lighted, or is it of solid, you know, some sort of substance? Obvious substance.
 
 [02:14:38] Caller 25 (Mike):  
-What it's let's just say that there's this world, and then you're looking through an opening into another three-dimensional, very real, solid world. I mean, just it's like you're looking through a window, and I you had a I I know other people have experienced these.
+What it's let's just say that there's this world, and then you're looking through an opening into another three-dimensional, very real, solid world. I mean, just it's like you're looking through a window, and I you had a I know other people have experienced these.
 
 [02:15:00] Art Bell:  
 So you've only seen them, or have you ever tried to step into one?
@@ -2253,7 +2253,7 @@ Well, they should be good,
 But I thought you might like to know since you're out of here.
 
 [02:19:11] Art Bell:  
-I I do appreciate it. Thank you. Yes, Matt. Thank you very much for that rumor. Matt floated a rumor that he said. I think somebody told me he said he had from several sources that I was coming out of retirement and would appear exclusively on XM Radio or something like that, and I got about five million emails. Thanks, Matt. And as I said last night in detail, that rumor is not true. Wildcard line, you're on the air. Hello.
+I do appreciate it. Thank you. Yes, Matt. Thank you very much for that rumor. Matt floated a rumor that he said. I think somebody told me he said he had from several sources that I was coming out of retirement and would appear exclusively on XM Radio or something like that, and I got about five million emails. Thanks, Matt. And as I said last night in detail, that rumor is not true. Wildcard line, you're on the air. Hello.
 
 [02:19:41] Caller 27 (Mark):  
 Good morning.
@@ -2319,7 +2319,7 @@ You mean Zecharia?
 Oh, I'm so sorry, Zecharia. Yes. We were apparently perfectly happy monkeys or something,
 
 [02:20:54] Art Bell:  
-And we were we were we were a bunch of gold diggers.
+And we were a bunch of gold diggers.
 
 [02:20:56] Caller 27 (Mark):  
 Yes, genetically engineered to mine our own gold.
@@ -2331,7 +2331,7 @@ That's right.
 Our own gold.
 
 [02:21:02] Art Bell:  
-Yeah. Well, no. Well, no. We were, we were created. Well, it may be our planet, but they were having us mine gold not for ourselves, but for them. You don't think? Yes,
+Yeah. Well, no. Well, no. We were created. Well, it may be our planet, but they were having us mine gold not for ourselves, but for them. You don't think? Yes,
 
 [02:21:13] Caller 27 (Mark):  
 Exactly. And now, they come back and they want to be our friends.
@@ -2422,7 +2422,7 @@ Yes,
 Yeah, that's what the believers in the crop circles would be.
 
 [02:24:13] Art Bell:  
-Well, maybe, maybe. I I did make note at the time I saw that movie, and I'm sure many of you did too, that there would be people who would go out and welcome them exactly as was depicted in that motion picture. Now, would they be fried and toasted at the top of the building, or would they get the welcome they thought they were in for? I don't know. I think it's a flip of the coin right now. West of the Rockies, you're on the air. Hello.
+Well, maybe, maybe. I did make note at the time I saw that movie, and I'm sure many of you did too, that there would be people who would go out and welcome them exactly as was depicted in that motion picture. Now, would they be fried and toasted at the top of the building, or would they get the welcome they thought they were in for? I don't know. I think it's a flip of the coin right now. West of the Rockies, you're on the air. Hello.
 
 [02:24:45] Caller 29 (Tony):  
 Hi, Mr. Bell.
@@ -2817,7 +2817,7 @@ I would imagine. Yeah, I would imagine.
 Yeah, I'm not going to use the modern term, but it suggests that the father of Jesus committed incest with the grandmother of Jesus.
 
 [02:40:25] Art Bell:  
-Yeah, I I follow the only logical way that could. be seen.
+Yeah, I follow the only logical way that could. be seen.
 
 [02:40:30] Caller 34 (Michael):  
 You understand that. Well, now it also suggests something else. It suggests that there is a being in the world which not only preceded the eternal God, but also had an overarching influence over the eternal God. Now,
@@ -2844,7 +2844,7 @@ Exactly, but this is going to be the beginning of a new initiative that you're g
 Who do you think will bring this forth?
 
 [02:42:23] Caller 34 (Michael):  
-Well, I can't get into that right now, but I I am involved with that.
+Well, I can't get into that right now, but I am involved with that.
 
 [02:42:28] Art Bell:  
 Ah, you're involved.

@@ -1149,7 +1149,7 @@ It's made out of a skull, like a crystal skull. It's nice. You should have him o
 Might be fun. Yeah,
 
 [01:04:05] Caller 13 (Chris):  
-That would be fun. So I just started calling and say, hey, you know, have Dan Aykroyd on. He's a great guest.
+That would be fun. So I just thought I'd call in and say, hey, you know, have Dan Aykroyd on. He's a great guest.
 
 [01:04:11] Art Bell:  
 All right, consider it registered. Dan Aykroyd selling vodka that you drink from a crystal skull. Let's go to. I just can't resist. I'm losing my mind. Line. Hello. Hello. Now, now, what's up with that? That I can't get somebody to say something. Try it now. Are you there?

@@ -512,7 +512,7 @@ I believe that configuration can be reconstructed down to a surprising level of 
 
 It's just that we've tried to interpret that story by reference to our sky today, and none of the story or none of the aspects of the story make any sense in reference to our sky today.
 
-Now, Sitchin is really coming from a completely different vantage point, and I and I really don't have an an opinion other than this. I I do feel that his approach to Mesopotamian gods that I did observe in a and I cannot recall the name of this particular book. I I did feel that he was not representing the context in which those figures are actually presented in historical sources. He was not representing those contexts properly, but but beyond that, I don't have anything anything to observe on that.
+Now, Sitchin is really coming from a completely different vantage point, and I and I really don't have an an opinion other than this. I do feel that his approach to Mesopotamian gods that I did observe in a and I cannot recall the name of this particular book. I did feel that he was not representing the context in which those figures are actually presented in historical sources. He was not representing those contexts properly, but but beyond that, I don't have anything anything to observe on that.
 
 [01:03:08] Caller 3:  
 Well, his his theory is that he got this information by decoding ancient records way way back, maybe 30,000 years ago.
@@ -660,7 +660,7 @@ And it would be so big, it would be visible from the to the north, even from the
 [01:09:35] Dave Talbott:  
 No, no, I'm saying that they wouldn't have seen it from the southern hemisphere. The, the accounts, the mythology, the symbolism would have originated in that hemisphere where it was visible, but there was apparently substantial migration southward of those images and symbols.
 
-For example, at Cusco, in, I think, in Peru, the, the temple to the former superior sun god has an opening to the north, which was noted by Zelia Nuttall in her pioneering work on the origins of civilization, and she claimed that, that that myth of the former polar luminary was carried southward. In other words, the myth originated in the northern hemisphere. That's very interesting. This is why, this is why we, we have such extraordinary parallels in the myths of this ancient sun god, the cultural hero, and so on, from Alaska to Peru.
+For example, at Cusco, in, I think, in Peru, the, the temple to the former superior sun god has an opening to the north, which was noted by Zelia Nuttall in her pioneering work on the origins of civilization, and she claimed that that myth of the former polar luminary was carried southward. In other words, the myth originated in the northern hemisphere. That's very interesting. This is why, this is why we, we have such extraordinary parallels in the myths of this ancient sun god, the cultural hero, and so on, from Alaska to Peru.
 
 [01:10:39] Caller 7 (Andrew):  
 Is this the same then Venus perturbation that Velikovsky talks about in 1500 BC, associated with the Jewish people leaving Egypt and the polar shift that caused the Red Sea to split and the amount of carbon dioxide in the air leading to the creation of manna? Carbon- what he considered to be a reaction between lightning and the carbon in the sky. Could you elaborate?
@@ -676,7 +676,7 @@ And directly associated with Moses in the migration through the desert.
 [01:12:03] Dave Talbott:  
 Yes, and, and he claimed that there was an event remembered as the parting of the Red Sea that was caused by the tidal forces of Venus and, and the, the plagues of Egypt, the great wind and the earthquake and so on, and perhaps even the descent of vermin were related to this Venus cometary catastrophe.
 
-Now I'm in a little bit of an ambiguous position here because my own research led a little in a different direction, and I I tended to reinterpret some of these things on a in a non Velikovskyan way, well Velikovskyan in the fundamental sense, but not Velikovskyan in the specific sense that he was interpreting those stories, so I think, out of respect for Velikovsky, we we need to acknowledge that it was he who claimed that manna had descended from a-
+Now I'm in a little bit of an ambiguous position here because my own research led a little in a different direction, and I tended to reinterpret some of these things on a in a non Velikovskyan way, well Velikovskyan in the fundamental sense, but not Velikovskyan in the specific sense that he was interpreting those stories, so I think, out of respect for Velikovsky, we we need to acknowledge that it was he who claimed that manna had descended from a-
 
 [01:13:03] Art Bell:  
 In other words, what you're saying is-
@@ -762,10 +762,10 @@ That's a good question. What, what vilified him, Dave?
 [01:14:31] Dave Talbott:  
 Well, he claimed certain things that that the scientific community as a whole felt were completely incredible, and they would never believe that only a few thousand years ago planets were moving on such erratic courses. They would never believe that ancient mythology, a completely discredited source, could provide you a a level of evidence on which you could challenge the foundations of modern science.
 
-Science has always assumed in considering the planets that those bodies have moved on the same courses for many, many millions of years. Well, of course. Entire schools of science have, have, have actually been founded on those premises.
+Science has always assumed in considering the planets that those bodies have moved on the same courses for many, many millions of years. Well, of course. Entire schools of science have actually been founded on those premises.
 
 [01:15:20] Art Bell:  
-Yes. Well, it would seem to me to support the biblical version of things, Dave. Yes. And you you you do agree with that? Now, as you know, the Bible claims that creation is not very old; that things were very different, not very long ago, cosmically, just a few thousand years. And this would tend to support that. Isn't that correct?
+Yes. Well, it would seem to me to support the biblical version of things, Dave. Yes. And you do agree with that? Now, as you know, the Bible claims that creation is not very old; that things were very different, not very long ago, cosmically, just a few thousand years. And this would tend to support that. Isn't that correct?
 
 [01:15:42] Dave Talbott:  
 Well, I don't think Velikovsky believed that he was he was supporting that kind of literal interpretation of the Old Testament and so on.
@@ -860,7 +860,7 @@ About what?
 Bode's law.
 
 [01:21:17] Dave Talbott:  
-Well, it's a subject of rather continuous discussion among the physicists and so on involved in the Velikovskian issue, but I, I would not be able to address it myself.
+Well, it's a subject of rather continuous discussion among the physicists and so on involved in the Velikovskian issue, but I would not be able to address it myself.
 
 And incidentally, Art, if it's okay with you, and at the appropriate juncture, I should mention this symposium coming up in just a few days. It's an international symposium in the Portland area with scholars from around the world, and it will include people who can address Bode's law and other major dynamic issues raised by Velikovsky's work.
 
@@ -890,7 +890,7 @@ It's 503-643-5863. And please call between ten o'clock in the morning and four o
 All right, area code 503-643-5863.
 
 [01:23:50] Dave Talbott:  
-Yes, and that's for information on the symposium, 25th to 27th of this month. So it's only days away, but it is going to be an event that will get a great deal of attention, and the scholars are coming to this event with impeccable credentials. And they're not all Velikovskians in any strict sense at all. They, they, they are all, I believe, catastrophists and believe that major catastrophes have occurred in remarkably recent times. And it's a great gathering of scholars.
+Yes, and that's for information on the symposium, 25th to 27th of this month. So it's only days away, but it is going to be an event that will get a great deal of attention, and the scholars are coming to this event with impeccable credentials. And they're not all Velikovskians in any strict sense at all. They are all, I believe, catastrophists and believe that major catastrophes have occurred in remarkably recent times. And it's a great gathering of scholars.
 
 [01:24:19] Art Bell:  
 All right, on the wildcard line, you're on the air with Dave Talbott. Hi.
@@ -943,7 +943,7 @@ Now that age of perfection ended in a sweeping catastrophe, and it's really a my
 I guess right now we're at the bottom of the Iron Age, and if- assuming that- well, there's seven ages that all get wiped out cosmically by the Earth tilting on its axis. And I was wondering if the there's three of them that have been destroyed by comets, they say, and so I was wondering what the other four could have been destroyed by, perhaps Saturn.
 
 [01:28:30] Dave Talbott:  
-Well, I I think you have to be really careful when it comes to these systems and so on that evolve later. What happens with tribal merging is that you get a great number of traditions of catastrophe being assimilated in various chronicles and so on, and then various philosophies and and systems of analysis emerging in which they they pull together the different threads. Well, there's a lot of duplication going on in that, and you don't generally find a coherence from one culture to another when it comes to these elaborated systems of, you know, how many ages have there been, how many catastrophes?
+Well, I think you have to be really careful when it comes to these systems and so on that evolve later. What happens with tribal merging is that you get a great number of traditions of catastrophe being assimilated in various chronicles and so on, and then various philosophies and and systems of analysis emerging in which they they pull together the different threads. Well, there's a lot of duplication going on in that, and you don't generally find a coherence from one culture to another when it comes to these elaborated systems of, you know, how many ages have there been, how many catastrophes?
 
 [01:29:10] Art Bell:  
 Yes, but should there not be, David? Aside from the cultural differences and the stories or the mythology should be very similar.
@@ -1122,7 +1122,7 @@ Well, Art, he just mentioned the the concept of alignment, and and there is an a
 
 There was an alignment or conjunction of planets of a different sort than we see today. Today it's a very tentative and ephemeral alignment, and very remote from us. But the planetary system that I am proposing we experienced so dramatically just a few thousand years ago involved a sustained conjunction of of Saturn and Jupiter. The two bodies were moving on synchronous orbit, so we could not even see Jupiter.
 
-Now, this is why when that planetary system broke down, Jupiter emerged as the sun god reborn, the sun god regenerated. Jupiter is in all of the dominant astronomical traditions the child of Saturn for reasons that make no sense to us today. And when Cronos is overthrown, it is by Zeus who is Jupiter. When Saturn gives way to a successor, that successor is Jupiter. But you can you can pursue that identification throughout the ancient astronomies, and you see essentially the same story of the golden age giving way to catastrophe and a new and a new figure then looming subsequently who is identified with Jupiter. There's no reason looking out at the distant stars and so on or planets why we would conjure these kind of ideas out of nothing about the planets. There's some concrete experience involved in all of this.
+Now, this is why when that planetary system broke down, Jupiter emerged as the sun god reborn, the sun god regenerated. Jupiter is in all of the dominant astronomical traditions the child of Saturn for reasons that make no sense to us today. And when Cronos is overthrown, it is by Zeus who is Jupiter. When Saturn gives way to a successor, that successor is Jupiter. But you can pursue that identification throughout the ancient astronomies, and you see essentially the same story of the golden age giving way to catastrophe and a new and a new figure then looming subsequently who is identified with Jupiter. There's no reason looking out at the distant stars and so on or planets why we would conjure these kind of ideas out of nothing about the planets. There's some concrete experience involved in all of this.
 
 [01:46:06] Art Bell:  
 All right, all right, we've got to continue on the toll-free line on the air with Dave Talbott. Hi.
@@ -1230,7 +1230,7 @@ And my question was, in your research, did you find anything relating to the Sta
 Oh, good question, actually.
 
 [01:52:12] Dave Talbott:  
-That really is a good question, but unfortunately, no. So the answer- I just, I, I just never reached that particular subject, and my suspicion is that most everything that is stated in that regard is speculative. But-
+That really is a good question, but unfortunately, no. So the answer- I just, I just never reached that particular subject, and my suspicion is that most everything that is stated in that regard is speculative. But-
 
 [01:52:28] Art Bell:  
 All right. On the toll-free line, you're on the air with Dave Talbott. Good evening.

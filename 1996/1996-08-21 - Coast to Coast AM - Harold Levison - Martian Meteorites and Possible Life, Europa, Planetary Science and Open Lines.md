@@ -1063,7 +1063,7 @@ One of the pieces of you know, of you know, evidence put forward for the idea th
 Yes.
 
 [01:38:21] Caller 2 (Steve):  
-Mound configuration and the face is unquestionably a distinctive signature. And my question is, if why isn't the geometry of the mounds that are you know proposed by Dr. Horace Crater and the appearance of the face enough of a distinctive signature of possible intelligent origin to raise NASA's you know priorities for in you know investigating those objects?
+The geometry of the mound configuration and the face is unquestionably a distinctive signature. And my question is, if why isn't the geometry of the mounds that are you know proposed by Dr. Horace Crater and the appearance of the face enough of a distinctive signature of possible intelligent origin to raise NASA's you know priorities for in you know investigating those objects?
 
 [01:38:53] Art Bell:  
 All right, let me add to that a little bit before you respond, Doctor, with this fax: "Art, respectively, I think it should be pointed out to the doctor that there are in fact two known NASA Viking photographs showing the face on Mars, frame 07A13, 035A72, taken from differing perspectives and differing sun angles."

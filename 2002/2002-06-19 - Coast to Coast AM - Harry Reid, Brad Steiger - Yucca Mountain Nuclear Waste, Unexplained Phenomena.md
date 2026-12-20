@@ -452,7 +452,7 @@ It's much more than that, and it is getting through. I say, from my perspective,
 Yep.
 
 [00:46:37] Brad Steiger:  
-And and I remain a cockeyed optimist. Now I I you know even even metaphysical writers get the blues, and sometimes I say you know exactly what you're saying, but then I look at the broader picture and I look. We couldn't even have been having this conversation over the radio when I wrote that book.
+And and I remain a cockeyed optimist. Now I you know even even metaphysical writers get the blues, and sometimes I say you know exactly what you're saying, but then I look at the broader picture and I look. We couldn't even have been having this conversation over the radio when I wrote that book.
 
 [00:46:56] Art Bell:  
 I'm sure not.
@@ -665,7 +665,7 @@ Probably a more tropical, probably much more moisture, and as you point out, the
 So I mean, could we really have a Jurassic Park today? Could we have these huge Tyrannosaurus rex and so forth running around in our present atmospheric conditions? Probably not, or they would still be here. Now, again, there is another mystery: what wiped out the dinosaurs? And of course, you can hear endless debate. You know, was it an asteroid shower, was it a comet, or did they just outlive their time on the great stage? These footprints we're talking about, though, of giants predate. They would be in the age of amphibians rather than the giant reptiles. Of course, now they argue there might have been giant mammals. You know, early warm-blooded rather than cold-blooded. So, so many of our great sacred cows that we have cherished are being demolished.
 
 [01:02:01] Art Bell:  
-Maybe all baloney. Speaking of outliving your environment, you know, there have been a couple of interesting stories that I've been covering heavily lately. One of them is the collapse of the Larsen Ice Shelf in in Antarctica, which was incredible. I I don't know if you've seen the photographs from satellite yet of it, but the collapse of Larsen B was astounding. Just all this ice kaboom, shattered in 30 days. Now Larsen C is unstable, and at the North Pole, the Navy just gave us a report saying they expect there will be a full sea. There will be no more ice at the North Pole. It's we've already in the last decade or two eliminated 40 percent of the ice at the North Pole, and they say there will be a new ocean there. That and so things are really changing rapidly, and I wonder if we're not in the process of perhaps outliving our own environmental change.
+Maybe all baloney. Speaking of outliving your environment, you know, there have been a couple of interesting stories that I've been covering heavily lately. One of them is the collapse of the Larsen Ice Shelf in in Antarctica, which was incredible. I don't know if you've seen the photographs from satellite yet of it, but the collapse of Larsen B was astounding. Just all this ice kaboom, shattered in 30 days. Now Larsen C is unstable, and at the North Pole, the Navy just gave us a report saying they expect there will be a full sea. There will be no more ice at the North Pole. It's we've already in the last decade or two eliminated 40 percent of the ice at the North Pole, and they say there will be a new ocean there. That and so things are really changing rapidly, and I wonder if we're not in the process of perhaps outliving our own environmental change.
 
 [01:03:02] Brad Steiger:  
 Well, you know, we have to concede that we are the only species that can self-destruct. I mean, and there's no guarantee that we will not go the way of the dodo bird if we're not careful.
@@ -1112,7 +1112,7 @@ They're not ready yet.
 They're not ready. Exactly. Exactly. Exactly. So maybe he was right, and you have to ask yourself: if you knew that secret, if you had within your grasp that power, considering the present state of our society, could you safely let it loose yourself? Could you?
 
 [01:26:44] Brad Steiger:  
-I I would be exceedingly cautious and very reluctant.
+I would be exceedingly cautious and very reluctant.
 
 [01:26:50] Art Bell:  
 Yeah,
@@ -1884,7 +1884,7 @@ All right, west of the Rockies. You're on the air with Brad Steiger and Art Bell
 Good morning, Art and Steiger. How you doing? This is really an honor. You know, I've been listening to you for almost ten years now. This is Michael in Phoenix. Yes, Michael. And you know the main question that I have right now for both of you, if I could address both of you, is Art and Rod, what influence do you think that these extraterrestrials these these beings that are not of our space and time, what do you think that they're doing? You know, how much are they influencing our destiny, and especially our evolution, our genetic evolution, which which might you know bring to mind the question, why do we have different races of human beings, and where are we going in evolution, and and
 
 [02:03:30] Art Bell:  
-I well, I I mean that's a lot to answer. Yeah. How are they influencing us? In a way, we answered that toward the beginning of the program, or just after the beginning of the program, in that we are more than just physical beings and connected to more, but that's that's a pretty non-specific.
+I well, I mean that's a lot to answer. Yeah. How are they influencing us? In a way, we answered that toward the beginning of the program, or just after the beginning of the program, in that we are more than just physical beings and connected to more, but that's that's a pretty non-specific.
 
 [02:03:49] Brad Steiger:  
 One of my the subtitles of one of my books, *Gods of Aquarius*, is UFOs and the transformation of man. So that kind of says our attitude. Sherry and I again have our research, and that's why it ended up so much in the giants. We've gone to many many foreign countries and been collecting artifacts, which we feel indicates that at least as a thesis, we feel that the influence on our evolution has been considerable, and probably on our destiny is interwoven with our own. I think that there is an incredible, advanced symbiotic relationship between us and the other.
@@ -2148,7 +2148,7 @@ I don't think America is going to build any new nuclear plants. That we haven't 
 But the four of us have called for doing something about the security force that guards all these plants. There should be standardized rules. We might want to, if we believe that it's important that there be federal rules and regulations for the employees that check your baggage, shouldn't there also be federal rules and regulations for people that are watching over nuclear power plants?
 
 [02:33:29] Art Bell:  
-Absolutely. I I had a report from one of our science reporters that one truck driver was able to just drive right onto the property of a nuclear plant while there was nobody at the guard shack. Incredible, but true.
+Absolutely. I had a report from one of our science reporters that one truck driver was able to just drive right onto the property of a nuclear plant while there was nobody at the guard shack. Incredible, but true.
 
 [02:33:43] Harry Reid:  
 Yeah, and for someone to say we've never had a nuclear accident-that's poppycock. We just all we know is just a matter four months ago on the Utah-Nevada border at Wendover, they said, "What is this leaking out of this truck?" And the truck driver said, "Well, I'm hauling low-level nuclear waste, so that's all it can be." So we've had that experience. We had also a few months ago the tunnel outside of Baltimore that caught fire. As you know, that that that tunnel was locked up for one week, almost shut down the city of Baltimore. There could have been a nuclear waste train in there. Luckily, there wasn't. But we cannot haul this stuff. I repeat, a hundred thousand truckloads plus twenty thousand trainloads, it can't happen safely.

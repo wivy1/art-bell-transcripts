@@ -515,7 +515,7 @@ You know what people need to realize is that you and I had some interesting conv
 That's right.
 
 [01:02:00] Richard C. Hoagland:  
-And come at me hard. I said I really want you to take a strong position and question me closely and sharply. And I think people the other night might have gotten a misimpression because I did not feel at all the temper of our discussion, and given the fact of the faxes and the emails and all that that got the points that David and I were trying to make, it's obvious that as part of the discussion there was a lot more light than heat. So I don't want people to take it out on you because I simply asked you
+And come at me hard. I said I really want you to take a strong position and question me closely and sharply. And I think people the other night might have gotten a misimpression because I did not feel at all off-put by the tone and the temper of our discussion, and given the fact of the faxes and the emails and all that that got the points that David and I were trying to make, it's obvious that as part of the discussion there was a lot more light than heat. So I don't want people to take it out on you because I simply asked you
 
 [01:02:33] Art Bell:  
 Again, Richard. I don't care. People take things out on me all the time. I'm used to
@@ -692,7 +692,7 @@ Directed by Roddy McDowall. Yeah, he was in charge of suppressing the.
 No, that was McDowall's boss.
 
 [01:17:05] Art Bell:  
-Yeah, that's right. A professor or somebody or another. Yeah, the head chef. Yeah, that's right. And of course, it finally broke out, what occurred with the movie, but the point is, could there be something? I mean, in order to do what you're suggesting, NASA might do with these photographs, there would have to be something equally a threatening to all of mankind, were it to be known. Is that what you imagine motivates them to do this? And if not, then what?
+Yeah, that's right. A professor or somebody or another. Yeah, the head chef. Yeah, that's right. And of course, it finally broke out, and we all remember what occurred with the movie, but the point is, could there be something? I mean, in order to do what you're suggesting, NASA might do with these photographs, there would have to be something equally a threatening to all of mankind, were it to be known. Is that what you imagine motivates them to do this? And if not, then what?
 
 [01:17:39] Richard C. Hoagland:  
 All right, we have to divide the NASA's here. See, I have been accused by some people of being extreme.
@@ -755,7 +755,7 @@ They well they've done all but one, and this is the one which is the most import
 And that would be,
 
 [01:28:29] Richard C. Hoagland:  
-He interdisciplinary panel of independent scientists and laypersons be appointed to inquire into the circumstances surrounding NASA's questionable behavior with regard to the Cydonia landforms in particular, and NASA's concept of SETI, the search for extraterrestrial intelligence methodology, with respect to the solar system, particularly Mars and the Moon. Among the panel's charges should be the undertaking of an unbiased scientific evaluation of the data gathered by the independent researchers to date, and an oversight committee to monitor NASA's compliance with the additional recommendations set forth below. And then he said, as members of such an oversight committee: independent researchers Vince DiPietro, Dr. Mark J. Carlotto, and Richard C. Hoagland, representing the three main lines of approach. The subject should be included. Now, my name notwithstanding, the critical failure of this entire process is that there is no independent monitoring of what Michael Malin is up to tonight or in the next month. And because of his avowed egregious bias against the whole artificial hypothesis, as testified on your own program a couple weeks ago by McDaniel and Carlotto, remember how they were discussing that he had literally misrepresented several key facts on his website.
+He said that a blue-ribbon interdisciplinary panel of independent scientists and laypersons be appointed to inquire into the circumstances surrounding NASA's questionable behavior with regard to the Cydonia landforms in particular, and NASA's concept of SETI, the search for extraterrestrial intelligence methodology, with respect to the solar system, particularly Mars and the Moon. Among the panel's charges should be the undertaking of an unbiased scientific evaluation of the data gathered by the independent researchers to date, and an oversight committee to monitor NASA's compliance with the additional recommendations set forth below. And then he said, as members of such an oversight committee: independent researchers Vince DiPietro, Dr. Mark J. Carlotto, and Richard C. Hoagland, representing the three main lines of approach. The subject should be included. Now, my name notwithstanding, the critical failure of this entire process is that there is no independent monitoring of what Michael Malin is up to tonight or in the next month. And because of his avowed egregious bias against the whole artificial hypothesis, as testified on your own program a couple weeks ago by McDaniel and Carlotto, remember how they were discussing that he had literally misrepresented several key facts on his website.
 
 [01:29:52] Art Bell:  
 Yes.

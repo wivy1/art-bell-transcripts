@@ -721,13 +721,13 @@ It's actually gone now. What happened was I was actually in the bathtub. It's ki
 And this left a burn mark on you somehow.
 
 [01:34:14] James Gilliland:  
-Yeah, I wanted physical proof, you know, that this is a real time event, that this just isn't an overactive imagination or.
+Yeah, I wanted physical proof, you know, that this is a real time event, that this just isn't an overactive imagination.
 
 [01:34:23] Art Bell:  
 Sure. So did you take photographs?
 
 [01:34:25] James Gilliland:  
-Yes, I took photographs, and they're on the site at, you know, ECETI dot I have photographs of the burn mark, and I had it checked out by a couple doctors looked at it, and they said, you know, I've never seen anything like this. And they said it looks like a radiation burn. And they asked me if I was getting sick or ill, and there were no side effects to it whatsoever. But what was strange about it? It left a kind of a circular burn that kind of morphed into a triangle, and it looked kind of heart shape, and then it just went away, and left kind of a golden film on my chest.
+Yes, I took photographs, and they're on the site at, you know, `eceti.org`. I have photographs of the burn mark, and I had it checked out by a couple doctors looked at it, and they said, you know, I've never seen anything like this. And they said it looks like a radiation burn. And they asked me if I was getting sick or ill, and there were no side effects to it whatsoever. But what was strange about it? It left a kind of a circular burn that kind of morphed into a triangle, and it looked kind of heart shape, and then it just went away, and left kind of a golden film on my chest.
 
 [01:35:00] Art Bell:  
 Boy, that's strange stuff, James. This whole thing is strange. You know, so many witnesses, so many people validating what you say. That that part of it just blows me away. It's apparently really happening. Why? You know, I was going to say why you, James? Which is a very good question. But here's another one for you: If it was just you, I guess we could all say, "Well, James is having visions. James is having a little problem here or there." But it's everybody who comes to your ranch; they all see these things. So it began with you, and perhaps because of your NDE. But now, is visible to anybody who wants to take a look. How come? What changed?
@@ -757,10 +757,10 @@ Well, you know, I agree with that. I understand that there are certain beings ou
 You know, Doctor David Jacobs, right?
 
 [01:39:07] James Gilliland:  
-Yes, I do. I know of his work. I
+Yes, I do. I know of his work.
 
 [01:39:09] Art Bell:  
-Called. He wrote a book called "The Threat," James, and he considers there to be a high probability that we're getting fooled. That you know we're having, and certainly it's got to be possible. I would imagine many times you have asked yourself, at least I hope you have, whether the information you're getting really is accurate or it's just what they want you to believe.
+He wrote a book called "The Threat," James, and he considers there to be a high probability that we're getting fooled. That you know we're having, and certainly it's got to be possible. I would imagine many times you have asked yourself, at least I hope you have, whether the information you're getting really is accurate or it's just what they want you to believe.
 
 [01:39:32] James Gilliland:  
 Well, you know, we have to use logic in this scenario because basically, if they wanted to take us out, you know, these ships have been here since the beginning of time that we know it, and they've been observing and watching us. And you know, why would they wait till now? You know, to come and decide to you know to take over the country and take us out. And you know, a lot of this information. There's so much disinformation out there, and there are people with that are really trying to bring out what they believe to be the truth. But you know, I know a lot of other researchers that have tried to talk to all these other people that have supposedly been abducted and everything else. And you know, they have a whole different story. And so, you know, I've interviewed these people, and I said, well, what is it with all this negative abduction stuff? And basically, what they said was they said that it was the fear of the person during the experience,
@@ -955,7 +955,7 @@ Well, I'm going to have you know Dr. Nick Begich. Yeah, you know him very well.
 I do indeed.
 
 [02:01:30] James Gilliland:  
-And Mícheál Ledwith. He was in What the Bleep. David Sereda, who just released the help release the Dan Aykroyd unplugged video,
+And Mícheál Ledwith. He was in What the Bleep. David Sereda, who just helped release the Dan Aykroyd unplugged video,
 
 [02:01:39] Art Bell:  
 Of course.

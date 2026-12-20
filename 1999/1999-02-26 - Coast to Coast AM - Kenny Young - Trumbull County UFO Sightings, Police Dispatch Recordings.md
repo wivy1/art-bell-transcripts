@@ -2566,8 +2566,8 @@ That's affirmative.
 [01:48:00] Unknown Speaker 16 (recording):  
 Hey, Walter. Chasing back north. I want to see this thing.
 
-[01:48:04] Unknown Speaker 12 (recording):  
-Well, Frank, from how it's glowing and how far it's visible, you should be able to see it.
+[01:48:04] Walter (recording):  
+Well, Frank, from Howland and how far it's visible, you should be able to see it.
 
 [01:48:10] Unknown Speaker 16 (recording):  
 I'm going to head out to 305 and see if I can get a glimpse of it from there.

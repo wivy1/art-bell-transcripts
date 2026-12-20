@@ -257,7 +257,7 @@ I'll tell you right now, people at NAB are not going to like this one bit.
 Absolutely not. They're going to be very upset. A lot of folks will be upset. I will be upset if I cannot hear you.
 
 [00:18:44] Art Bell:  
-I will be upset if you cannot hear me. I I don't. I you know. I had no idea that that it would have this effect. Egad, Zooks!
+I will be upset if you cannot hear me. I don't. I you know. I had no idea that that it would have this effect. Egad, Zooks!
 
 [00:18:53] David Kagan:  
 It is something that is being kept under wraps because it is it's a negative effect.
@@ -281,7 +281,7 @@ Exactly, that's exactly what it is, and it's very, very distressing to people wh
 Can well imagine. It's distressing the hell out of me right now. I'm the sunspot cycle right now is miserable enough for ham operators. Yes. and to heat the ionosphere and foul it up, on they better not. No, I'm
 
 [00:22:26] David Kagan:  
-In total agreement with you there. The it it it may, however, be something we'll have to live with. But let's follow this highly intense microwave beam as it travels through the other regions of our atmosphere. We already see that the effects on the ionosphere will be severe. Now, what will happen when the microwave beam reaches the troposphere, which is where our weather originates?
+In total agreement with you there. The it may, however, be something we'll have to live with. But let's follow this highly intense microwave beam as it travels through the other regions of our atmosphere. We already see that the effects on the ionosphere will be severe. Now, what will happen when the microwave beam reaches the troposphere, which is where our weather originates?
 
 [00:22:56] Art Bell:  
 Right.
@@ -350,7 +350,7 @@ Yes,
 It is very similar to what was done in 1983 at Arecibo, Puerto Rico, and only I understand because of the the lapse of years that the radio frequency technology has increased. It has been developed to a greater degree than it was in 83 with the the radio telescope there, and they may be achieving far higher power levels than they did at Aerocene. But if that's the case, then I would say for sure it sounds like it is a in conjunction with tests for the solar power satellite project.
 
 [00:27:13] Art Bell:  
-Okay, David. Last night, I I don't know if you got a chance to listen late in the show. We began early talking about the man at San Francisco General whose immune system
+Okay, David. Last night, I don't know if you got a chance to listen late in the show. We began early talking about the man at San Francisco General whose immune system
 
 [00:27:25] David Kagan:  
 Yes
@@ -995,7 +995,7 @@ This is a this is not just science fiction. This is a this is
 Absolute yes, this is absolute reality.
 
 [01:20:24] Art Bell:  
-See, that's why I like your kind of the kind of science fiction I I like is based on science reality, or you know, it's just a step or two ahead.
+See, that's why I like your kind of the kind of science fiction I like is based on science reality, or you know, it's just a step or two ahead.
 
 [01:20:34] David Kagan:  
 Right.
@@ -1313,7 +1313,7 @@ Right?
 They'll just randomly be squirting energy all over the place until they until they find their dipole array again.
 
 [01:48:38] Art Bell:  
-Well, one would presume the pilot would, as the scientists say, be failsafe, and would prevent it from fully turning on and focusing until everything was ready. But do we trust that that would occur? Thank you very much, caller. I don't necessarily trust that that will occur. And I guess, David, my complaint last night is like my complaint tonight. I I wish that the American public could debate these things a little bit. These things that could conceivably affect all of mankind.
+Well, one would presume the pilot would, as the scientists say, be failsafe, and would prevent it from fully turning on and focusing until everything was ready. But do we trust that that would occur? Thank you very much, caller. I don't necessarily trust that that will occur. And I guess, David, my complaint last night is like my complaint tonight. I wish that the American public could debate these things a little bit. These things that could conceivably affect all of mankind.
 
 [01:49:18] David Kagan:  
 Yes, ideally it would be best if we had a, for instance, a televised forum where representatives of the the U.S. government would debate the merits of these black projects with the American public, but no, that's not the case right now, anyway. And we'll just have to put up and bear with these projects as they come.
@@ -1673,7 +1673,7 @@ I yeah, it would be a surprise, sir.
 And Clarice would love that. It
 
 [02:19:14] Art Bell:  
-Would. It would be a surprise, and you think I I have no comment about that. Goodbye, sir. Before you get me in any more trouble. Goodbye. There in Oklahoma City. Ah, gee. I go have an operation first.
+Would. It would be a surprise, and you think I have no comment about that. Goodbye, sir. Before you get me in any more trouble. Goodbye. There in Oklahoma City. Ah, gee. I go have an operation first.
 
 [02:19:37] Art Bell:  
 First-time caller line, you're on the air. Hello, hello, hello.
@@ -1823,7 +1823,7 @@ My point is, is this, is that when you have a system of that high power, there t
 I couldn't agree more.
 
 [02:23:03] Art Bell:  
-Oh man, this better be a lie. That's all I can say. You should see the fax I've got in my hand. It better be a lie, but it looks like the real thing. I'm gonna. I guess I'm gonna have to find out. I'm gonna read you this fax. It's from Mike Miller, who says he's my KABC board op down in Los Angeles. Reference the KABC KMPC Christmas party. Down in Los Angeles. Reference the KABC KMPC Christmas party. Now, he says all the brass was here. Great Hollywood party. Blah blah blah. All the higher ups in programming wished you were here. Stop. It's like a telegram, huh? But then he goes on to say Shannen Doherty was distraught over your absence. This had better not be true. Then he goes on to say Shannen Doherty was distraught at my not being there. I am destroyed at not being there. So all I can say is this had better be some kind of board op, kind of joke. That would kill me. That would kill me. That's so. That would do me in. An opportunity to have gone, let's see, to a Hollywood party, mixed it up with the execs at KMPC and KBC, and but more importantly, to have met Shannen Doherty in person. I mean, person could be suicidal over something like that. "Art, the quickening will continue to gather momentum as humankind continues to break the laws of nature. Humans are the only living things that allow their weak to survive." Boy, you know that's true. Human beings are the only things that live that allow their weak to survive. But you can turn that around and suggest we are the only ones with the power and the intellect to decide to allow our weak to survive. The other point may be more powerful, but it's hard to contemplate. It's very interesting. That's from Paul listening to KFAB in Omaha. But but this first one, this K I I I won't be able to take it. It's going to ruin the rest of my weekend if this is a true story. So I intend I I have to find out. Would the board op at KABC, wherever if it is if it is who I think it is, please call my network and leave a hot number, a hotline number, so I can call you up on the air and find out and grind you down and find out if this is really true. This better not be true, especially the part about Shannen Doherty. How could you send me something like this, especially after the fact? Wildcard line, you're on the air. Hello.
+Oh man, this better be a lie. That's all I can say. You should see the fax I've got in my hand. It better be a lie, but it looks like the real thing. I'm gonna. I guess I'm gonna have to find out. I'm gonna read you this fax. It's from Mike Miller, who says he's my KABC board op down in Los Angeles. Reference the KABC KMPC Christmas party. Down in Los Angeles. Reference the KABC KMPC Christmas party. Now, he says all the brass was here. Great Hollywood party. Blah blah blah. All the higher ups in programming wished you were here. Stop. It's like a telegram, huh? But then he goes on to say Shannen Doherty was distraught over your absence. This had better not be true. Then he goes on to say Shannen Doherty was distraught at my not being there. I am destroyed at not being there. So all I can say is this had better be some kind of board op, kind of joke. That would kill me. That would kill me. That's so. That would do me in. An opportunity to have gone, let's see, to a Hollywood party, mixed it up with the execs at KMPC and KBC, and but more importantly, to have met Shannen Doherty in person. I mean, person could be suicidal over something like that. "Art, the quickening will continue to gather momentum as humankind continues to break the laws of nature. Humans are the only living things that allow their weak to survive." Boy, you know that's true. Human beings are the only things that live that allow their weak to survive. But you can turn that around and suggest we are the only ones with the power and the intellect to decide to allow our weak to survive. The other point may be more powerful, but it's hard to contemplate. It's very interesting. That's from Paul listening to KFAB in Omaha. But but this first one, this K I won't be able to take it. It's going to ruin the rest of my weekend if this is a true story. So I intend I have to find out. Would the board op at KABC, wherever if it is if it is who I think it is, please call my network and leave a hot number, a hotline number, so I can call you up on the air and find out and grind you down and find out if this is really true. This better not be true, especially the part about Shannen Doherty. How could you send me something like this, especially after the fact? Wildcard line, you're on the air. Hello.
 
 [02:26:26] Caller 11 (Dave):  
 Yeah,
@@ -1949,7 +1949,7 @@ Okay.
 Why do you have so many liberals that call your show? I mean, you've got Charlie in San Diego, and then you've got the socialist, dark Democrat, and several others.
 
 [02:32:19] Art Bell:  
-I don't know. Magnetic anomaly. What Do I know? It's open line talk radio, sir. I don't control who calls the show. I just give out the numbers. I don't screen the calls. I just so your your your question. I I have no answer for it. You know, whoever calls calls. Are you a liberal?
+I don't know. Magnetic anomaly. What Do I know? It's open line talk radio, sir. I don't control who calls the show. I just give out the numbers. I don't screen the calls. I just so your your your question. I have no answer for it. You know, whoever calls calls. Are you a liberal?
 
 [02:32:42] Caller 13 (Tom):  
 No.
@@ -1979,7 +1979,7 @@ You're libertarian. Well, why do I have so many libertarians to call?
 I have no answer for that.
 
 [02:32:59] Art Bell:  
-Well, I have no answer for your question. I I don't know. Everybody calls. It's an open, it's unscreened, it's whatever it is. Any given night, who knows?
+Well, I have no answer for your question. I don't know. Everybody calls. It's an open, it's unscreened, it's whatever it is. Any given night, who knows?
 
 [02:33:09] Caller 13 (Tom):  
 Okay, one last question.
@@ -2210,7 +2210,7 @@ yes.
 Would we still be calling on the east of the Rockies if we'd be on the west?
 
 [02:45:32] Art Bell:  
-I haven't seen the map. That's an awfully good question. I just like to know. I, I don't know. It's troublesome, huh? Yeah. I, I guess I'd have to shift my phone lines around. Maybe California would be off floating toward Hawaii somewhere, so we'd have to have a special line for that. Maybe an undersea line. I don't know, sir. We'll just have to wait and see how it how it all shakes out.
+I haven't seen the map. That's an awfully good question. I just like to know. I don't know. It's troublesome, huh? Yeah. I guess I'd have to shift my phone lines around. Maybe California would be off floating toward Hawaii somewhere, so we'd have to have a special line for that. Maybe an undersea line. I don't know, sir. We'll just have to wait and see how it how it all shakes out.
 
 [02:46:00] Caller 17:  
 Well, we're off the air here. Got local news.
@@ -2582,7 +2582,7 @@ A gun?
 Well, you know.
 
 [02:58:23] Art Bell:  
-Well, okay, I'll shave. I, I, I don't know how to respond to such a question. I don't even know why you're asking such a question. Why, why are you asking me that?
+Well, okay, I'll shave. I don't know how to respond to such a question. I don't even know why you're asking such a question. Why, why are you asking me that?
 
 [02:58:32] Caller 20:  
 Oh, it's a punchline thing. I'm the wise guy caller down here in Tucson. I got another gag. All right,
@@ -2600,7 +2600,7 @@ Yeah.
 So you wouldn't pick Jennings, and you wouldn't rather lather with Rather. Okay, I'll let you go.
 
 [02:58:48] Art Bell:  
-Oh, I see. All right, that was that was certainly a painful way to get there. Here's another beauty. Her name is Maria.
+Oh, I see. All right, that was certainly a painful way to get there. Here's another beauty. Her name is Maria.
 
 [03:00:53] Art Bell:  
 Mind is fair game for the last half hour, or for that matter, just about any time on this program. It's what makes it so much fun. West of the Rockies, you're on the air. Hi.
@@ -2690,7 +2690,7 @@ You think?
 That is, you really are my kind of woman. You know, I think the ultimate answer, as I said, you must have heard me say it a couple of weeks ago, is simply a toilet seat with a sort of a spring system on it, kind of like on a you know on a screen door, so that it doesn't snap up. But when you want to use it, you just pull it down, and when you're done, ah, natural, it rises slowly up to its proper position.
 
 [03:03:31] Caller 22 (Tamara):  
-Well, I don't know if up is the right position either, but I, I don't know. I was talking about it with my husband a couple weeks ago. I don't know how we got on the subject, but I was saying how I think it's weird that all these women think that it has to be down. You know, who made that up? Just like you were saying,
+Well, I don't know if up is the right position either, but I don't know. I was talking about it with my husband a couple weeks ago. I don't know how we got on the subject, but I was saying how I think it's weird that all these women think that it has to be down. You know, who made that up? Just like you were saying,
 
 [03:03:47] Art Bell:  
 mothers. I was wondering the same thing. Somebody called up and said, " You know, the hand that rocks the cradle, same one that taught trains you. That's the one that made that rule."

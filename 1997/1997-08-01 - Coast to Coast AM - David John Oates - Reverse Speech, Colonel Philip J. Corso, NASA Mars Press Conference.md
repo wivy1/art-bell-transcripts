@@ -2074,7 +2074,10 @@ Oh, we've had people in this country do that.
 Oh, I absolutely know. So he ran on the platform that he'd given up all his illicit life lifestyle. So a reporter comes to him and says, "Well, how do you plan to celebrate now, Mister Hawke?"
 
 [02:29:58] Unknown Speaker 3 (recording):  
-What do you celebrate? What do you celebrate? What is celebration like now? Oh, several cups of tea.
+What do you celebrate? What do you celebrate? What is celebration like now?
+
+[02:30:01] Bob Hawke (recording):  
+Oh, several cups of tea.
 
 [02:30:05] David John Oates:  
 A bit of sarcasm there.
@@ -2085,7 +2088,7 @@ Aussie sarcasm, yes.
 [02:30:12] David John Oates:  
 And he says backwards, "Used to smoke the best marijuana."
 
-[02:30:18] Unknown Speaker 3 (recording):  
+[02:30:18] Bob Hawke (reversed recording):  
 Used to smoke the best marijuana.
 
 [02:30:23] David John Oates:  

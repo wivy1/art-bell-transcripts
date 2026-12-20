@@ -1263,7 +1263,7 @@ Did you catch Heather's interview with?
 I did. I caught part of Heather's interview, and I saw all of the X-Files episodes. There were some people a little disappointed in a couple of the episodes. How do you feel?
 
 [01:31:28] Caller 18 (Josh):  
-I actually thought they did a pretty good job. You know, one thing is the sixth episode made my jaw drop because now I'm thinking, okay, well, are they going to come out with another six episodes? Are they going to?
+I actually thought they did a pretty good job. The only thing is, the sixth episode made my jaw drop because now I'm thinking, okay, well, are they going to come out with another six episodes? Are they going to?
 
 [01:31:40] Art Bell:  
 How can you possibly end it that way and not have more episodes?

@@ -1272,7 +1272,7 @@ Oh, displays! Definitely displays on electronic devices like the iPods or the ot
 International line, you're on the air with Sir Charles. Hi. Hello. International line, you're on the air. At least I think you're on the air. Maybe I didn't push the button right. Let me try it again. International line. Now I think you're on the air. Well, no, you're not.
 
 [02:27:31] Charles Shults III:  
-Because he had other ideas.
+They had other ideas.
 
 [02:27:33] Art Bell:  
 Apparently. International line. One last time. Are you there?

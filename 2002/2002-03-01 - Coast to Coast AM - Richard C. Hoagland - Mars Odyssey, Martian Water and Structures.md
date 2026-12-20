@@ -2786,7 +2786,7 @@ Yeah. Well, but I am worried about, and in fact, this would even give a raison d
 Can you believe they called it the shadow government? Was that really funny?
 
 [03:11:17] Caller 17:  
-I know it's really funny. But you know the thing is, all right, I kind of think that anar- that we don't have to fear anarchy as much as people do, and I think that that that if you talk to the average person, except for the people who were full of bloodlust,
+I know it's really funny. But you know the thing is, all right, I kind of think that anar- that we don't have to fear anarchy as much as people do, and I think that if you talk to the average person, except for the people who were full of bloodlust,
 
 [03:11:38] Art Bell:  
 I'd like to put you on the phone with J.C. for about a half an hour.

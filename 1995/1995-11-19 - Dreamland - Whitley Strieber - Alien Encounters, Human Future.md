@@ -855,7 +855,7 @@ I think that it's that it that that gradually. Right now, we probably live about
 Yes.
 
 [01:16:04] Whitley Strieber:  
-Something I learned from my letters I have not had too much direct experience of this myself. Some is that the there is a big connection between encounter and with aliens and encounter with the dead. The two come together sometimes. I give family is at home. The son is asleep on the second floor. The parents are downstairs with the dog. The dog becomes very nervous. The wife starts to take the dog out. As she steps out onto the porch, she sees a huge ball of light go flying away from the upstairs of the house out across the woods.
+Something I learned from my letters I have not had too much direct experience of this myself. Some is that the there is a big connection between encounter and with aliens and encounter with the dead. The two come together sometimes. I give you an example: a family is at home. The son is asleep on the second floor. The parents are downstairs with the dog. The dog becomes very nervous. The wife starts to take the dog out. As she steps out onto the porch, she sees a huge ball of light go flying away from the upstairs of the house out across the woods.
 
 [01:16:52] Whitley Strieber:  
 Yes. The little boy comes downstairs yelling, "Mommy, Daddy! Little blue men came into my room and they had his older sister with him, with with with them." And she said to tell you that she's okay. She had died recently, just previously, a few weeks previously.
