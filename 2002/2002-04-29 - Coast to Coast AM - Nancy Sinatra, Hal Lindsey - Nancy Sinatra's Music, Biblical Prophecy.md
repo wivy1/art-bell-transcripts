@@ -56,13 +56,13 @@ Yeah. A granddaughter. There you are. Named Phaedra.
 Mm-hmm.
 
 [00:08:56] Art Bell:  
-He said Phaedra was a very unlucky, very unlucky Greek goddess.
+He said Phaedra was a very unlucky, very unlucky Greek goddess, yes?
 
 [00:09:02] Nancy Sinatra:  
-Yes. Yes. Did he tell you what the song means?
+Yes. Did he tell you what the song means?
 
 [00:09:07] Art Bell:  
-Please, no.
+Please, no, please.
 
 [00:09:08] Nancy Sinatra:  
 He never told me. I've never.

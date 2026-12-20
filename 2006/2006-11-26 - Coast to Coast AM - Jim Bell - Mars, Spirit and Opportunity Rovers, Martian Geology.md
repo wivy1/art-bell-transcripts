@@ -1062,13 +1062,13 @@ Okay, I would appreciate some clarification on that. I just wanted to bring that
 It does appear to be a skull. There's no question about that. But again, the human mind really does try and make sense out of nonsense. I mean, you can just sit on Earth on a cloudy day and look at all the faces and shapes you can find in the clouds, or imagine. Our minds just try and make sense of these things. Let's go to New Orleans. First time caller line. I think it's Shane.
 
 [02:15:31] Caller 9 (Shane):  
-Hi, Mr. Bell, Professor Bell. How you gentlemen doing tonight?
+Hi, Mr. Bell, Professor Bell. How are you gentlemen doing tonight?
 
 [02:15:35] Jim Bell:  
 Hello.
 
 [02:15:36] Art Bell:  
-The bells are fine.
+The Bells are fine.
 
 [02:15:37] Caller 9 (Shane):  
 Oh, great! Real quick, two part question. Do any of the rovers have capabilities to record or measure sound in any scientific way, and in your professional opinion, why aren't these billion-dollar machines programmed to record, you know, such basic operations, which, in my novice mind, you know, would be easy to do? I would imagine.

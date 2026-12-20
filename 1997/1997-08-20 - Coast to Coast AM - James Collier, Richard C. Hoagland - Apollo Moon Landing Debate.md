@@ -244,7 +244,7 @@ All right, gentlemen. The issue is, did we or did we not go to the moon? And aga
 All right. Well, first I want to say hello, Richard.
 
 [00:29:09] Richard C. Hoagland:  
-Hi, Jim. All right. We spoke just before I left New York as were moving out here.
+Hi, Jim. All right. We spoke just before I left New York as we were moving out here.
 
 [00:29:16] Art Bell:  
 Okay,

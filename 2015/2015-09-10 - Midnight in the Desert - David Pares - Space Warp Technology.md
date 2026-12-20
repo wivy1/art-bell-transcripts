@@ -447,7 +447,7 @@ Right?
 You've got this stuff as the they call it as the introduction of this plasma, the flux transfer, and it's and it's not the flux capacitor here. We're not back to the future here, but the flux transfer is an actual component of where excess amounts of energy from space get into the upper atmosphere and can alter the atmosphere.
 
 [00:48:37] Art Bell:  
-Got it, Professor. I'm sorry, I've got a break in. We've got a quick break here. Two minutes. We'll be right back, Professor David Pares.
+Got it, Professor. I'm sorry, I've got to break in. We've got a quick break here. Two minutes. We'll be right back, Professor David Pares.
 
 [00:49:35] Ross Mitchell (recording):  
 Coming to you at the speed of light in the darkness. This is Midnight in the Desert with Art Bell. Now, here's Art.
