@@ -275,7 +275,7 @@ I will simply say I don't have enough information on it. Therefore,
 Well, have you ever detected a farmer, for example, charging admission? In other words, whether it was an obvious profit motive.
 
 [00:44:12] Chad Deetken:  
-No, no, and I'd like to address that aspect. There have been very, very few farmers, and they've all been in England, who have charged admission. And I really sympathize with their plight when they get a crop formation in their field. First of all, because it's laying so flat, they literally lose hundreds of dollars in lost harvest because they can't pick it up anymore. Not only that, but people will go charging into their fields from all different angles, trampling through more crop.
+No, no, and I'd like to address that aspect. There have been very, very few farmers, and they've all been in England, who have charged admission. And I really sympathize with their plight when they get a crop formation in their field. First of all, because it's laying so flat, they literally lose hundreds of dollars in lost harvest because they can't pick it up anymore. Not only that, but people will go charging into their fields from all different angles, tromping through more crops.
 
 [00:44:42] Art Bell:  
 Right.
@@ -1127,7 +1127,7 @@ And what year was that?
 In 70, '77.
 
 [01:42:54] Chad Deetken:  
-'77. That is pretty well pre-crop circle time. That they may have been mounds, burial mounds.
+'77. That is pretty well pre-crop circle time. They may have been mounds, burial mounds.
 
 I've been to Stonehenge several times, and all around Stonehenge are very low mounds. They're only about four to ten feet high, and they keep them. They keep. They cover them in grass. They're not crops. In fact, they're grass, and they keep them closely cropped. But I don't really know what you were looking at. But I doubt if it was crop circle.
 

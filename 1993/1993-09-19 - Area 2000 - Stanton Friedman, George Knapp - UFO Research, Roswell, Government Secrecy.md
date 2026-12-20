@@ -713,7 +713,7 @@ Mr. Cooper has claimed he was on the briefing team for the Commander-in-Chief of
 Mr. Friedman, if Yitzhak Rabin and Yasser Arafat can shake hands, shouldn't there come a time when all of you UFO investigators get together for the cause and try and reconcile your information and disagree? Some kind of summit or something.
 
 [01:13:00] Stanton Friedman:  
-Well, I, you know, there ought to be some rules of the game. I agree with that. And often people who have disagreed not only joined the ranks but they've been working in various and non-beings actually caught a course before that and appropriately for sure. But really, UFO abduction experiences were like near-death experiences or like the birth experience. Really, the other end of that system. And Al and I strongly disagreed about that. We never said bad words about each other.
+Well, I, you know, there ought to be some rules of the game. I agree with that. And there have been people who have disagreed not only joined the ranks but they've been working in various and non-beings actually caught a course before that and appropriately for sure. But really, UFO abduction experiences were like near-death experiences or like the birth experience. Really, the other end of that system. And Al and I strongly disagreed about that. We never said bad words about each other.
 
 [01:13:31] Art Bell:  
 All right. While we're on the subject of George, I have him on the line, Mr. Friedman. George, you're on the line with Stan Friedman. Go.
