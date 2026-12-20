@@ -862,7 +862,7 @@ Yes,
 Yes, yes. About the devil.
 
 [00:46:18] Art Bell:  
-It was. But did you have a prediction of your own?
+It was. But do you have a prediction of your own?
 
 [00:46:21] Caller 16:  
 Oh, yeah. No, I do, but it's. I think it's just a little bit too racy for the radio, though. But thanks, anyways, though.

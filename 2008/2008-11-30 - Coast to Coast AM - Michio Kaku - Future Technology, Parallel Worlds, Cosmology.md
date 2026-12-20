@@ -125,7 +125,7 @@ All right.
 Congratulations on being inducted into Hall of Fame.
 
 [00:31:44] Art Bell:  
-Boy, that really is an honor, a gigantic honor. Thank you, and thank thanks to all the people I you know who voted for me and made it happen.
+Boy, that really is an honor, a gigantic honor. Thank you, and thanks to all the people, you know, who voted for me and made it happen.
 
 [00:31:53] Caller 4:  
 I have a question. I want to know your opinion on what do you think about the financial situation possibly being staged for a setup for the rise of the Antichrist?
@@ -878,7 +878,7 @@ It's basically some people go back in time to the prehistoric era, and they do s
 Actually, if I remember correctly, I might have seen it. Were there time quakes? Is that what they were called?
 
 [02:01:24] Caller 8 (Don):  
-Exactly right. I thought that was a very provocative program, and if you get a chance, Doctor Kaku, you know, give it a look-see and see what you think of it. And once again, guys, thank, thank you for letting me talk to you both.
+Exactly right. I thought that was a very provocative program, and if you get a chance, Doctor Kaku, you know, give it a look-see and see what you think of it. And once again, guys, thank you for letting me talk to you both.
 
 [02:01:39] Art Bell:  
 Oh, you're very welcome. Professor, I wonder if that is reasonable. In other words, if you went back in time and you did something disagreeable to the future, that there could be, in essence, a time quake-something that would just sort of roll forward like a tsunami in time.
@@ -935,7 +935,7 @@ Right.
 And we ask them to calculate that number. You would have to wait longer than the lifetime of the universe for your body to disintegrate and rematerialize on the other side of a brick wall, but you can't rule it out. It's a calculable probability.
 
 [02:09:53] Art Bell:  
-But you can't. There's so much you can't really rule out, isn't there?
+But you can't rule. There's so much you can't really rule out, isn't there?
 
 [02:09:57] Michio Kaku:  
 Yeah, but you would have to wait longer than the known lifetime of the universe, which is 13.7 billion years, for such an event to happen. And in the same way, you would wait long enough, then sooner or later you would enter a parallel universe.

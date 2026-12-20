@@ -952,7 +952,7 @@ Not a lot.
 Okay, Gary. I'll try to be quick. It's an honor to speak to both of you, Dr. Greer and Mr. Bell. Yeah. Back in September, I was feeling bored. I spontaneously felt like my consciousness shot up towards the stars, and I experienced a download of information. I took the two key phrases. I did a Google search up at University of Western Ontario, and they both came up as actual SETI signals. And then that was at the exact same time. I saw five different types of UFO craft, including a starship and a smaller surveillance craft. And I heard footsteps in the woods, and they were signaling that they wanted to meet me. But I walked away from them. Now I'm wondering. I don't know what I should do because they might have explained to me better what the nature of the information, what it's for.
 
 [02:36:21] Art Bell:  
-All right, Gus. I'm sorry. We're utterly out of time. Nothing I can do about it, Doctor Greer. I want to thank you for being here this night, and it's been a wonderful program. We will do it again one day, my friend.
+All right, Gus. I'm sorry. We're utterly out of time. Nothing I can do about it. Doctor Greer, I want to thank you for being here this night, and it's been a wonderful program. We will do it again one day, my friend.
 
 [02:36:31] Steven M. Greer:  
 All right.

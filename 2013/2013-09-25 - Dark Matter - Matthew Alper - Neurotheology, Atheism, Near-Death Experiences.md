@@ -682,7 +682,7 @@ Well I'm sorry, it's happened. Absolutely, It's happened in longer than 10 minut
 All right. Well, the medical community would probably disagree, but fine. Regardless, this guy Jansen has found that what happens is if your body is getting, if you are getting a decreased blood flow to the brain, so you suffer a heart attack, your heart starts pumping that blood. You are in an accident. You are gushing blood, so you are not getting the same amount. You have low oxygen levels to your brain. Your brain will secrete a neurotransmitter called glutamate. Glutamate is very similar to the drug ketamine, which is a psychedelic. And basically.
 
 [01:14:52] Art Bell:  
-God for glutamate, right?
+Thank God for glutamate, right?
 
 [01:14:54] Matthew Alper:  
 Huh?
