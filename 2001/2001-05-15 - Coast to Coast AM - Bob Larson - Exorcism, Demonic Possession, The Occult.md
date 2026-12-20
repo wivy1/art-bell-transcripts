@@ -674,7 +674,13 @@ Yes.
 Here it is.
 
 [01:06:24] Bob Larson (recording):  
-Who are you, anger? Who are you? Who are you? Wrath? Are you chief? Are you chief? Are you chief? You're chief. Do any of you hold your tongue? Do any of you have any further legal authority, wrath? Who are Yes or no? Yes. What is it? What is it? What legal authority do you have?
+Who are you, anger? Who are you? Who are you? Wrath? Are you chief? Are you chief? Are you chief? You're chief. Do any of you hold your tongue? Do any of you have any further legal authority, wrath? Do you? Do you? Yes or no?
+
+[01:06:47] Kevin Thornton (recording):  
+Yes.
+
+[01:06:48] Bob Larson (recording):  
+What is it? What is it? What legal authority do you have?
 
 [01:06:54] Kevin Thornton (recording):  
 Mine.
@@ -695,7 +701,13 @@ No, he wasn't. I did not know who he was. He was in the audience of about 1,600 
 One more time, this one I want to hear one more time. This is not a human voice.
 
 [01:07:56] Bob Larson (recording):  
-Who are you, Anger? Who are you? Who are you? Wrath? Are you chief? Are you chief? Are you chief? You're chief. Do any of you hold your tongue? Do any of you have any further legal authority, wrath? Do you? Do you? Yes or no? Yeah. What is it? What is it? What legal authority do you have?
+Who are you, Anger? Who are you? Who are you? Wrath? Are you chief? Are you chief? Are you chief? You're chief. Do any of you hold your tongue? Do any of you have any further legal authority, wrath? Do you? Do you? Yes or no?
+
+[01:08:19] Kevin Thornton (recording):  
+Yeah.
+
+[01:08:20] Bob Larson (recording):  
+What is it? What is it? What legal authority do you have?
 
 [01:08:26] Kevin Thornton (recording):  
 Mine. Mine.

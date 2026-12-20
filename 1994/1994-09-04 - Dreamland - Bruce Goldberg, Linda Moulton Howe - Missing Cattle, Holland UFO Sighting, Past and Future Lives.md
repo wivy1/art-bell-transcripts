@@ -1045,7 +1045,6 @@ It's a very good question. The problem is that I don't know of any technology wh
 [01:38:25] Art Bell:  
 Okay,
 
-[01:38:25] Art Bell:  
 But surely they've done Kirlian photography of dead bodies.
 
 [01:38:29] Bruce Goldberg:  
