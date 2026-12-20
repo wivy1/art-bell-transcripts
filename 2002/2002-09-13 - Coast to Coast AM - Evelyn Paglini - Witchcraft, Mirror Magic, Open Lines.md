@@ -842,7 +842,7 @@ Wow!
 And that's only one aspect of it.
 
 [01:13:18] Art Bell:  
-I'm not sure if I try that or not. Fog, in other words, go into the bathroom, close the windows, turn on the shower, let the mirror fog up. Have with you an article of clothing of a person who's passed on, and expect a message in the mirror from that person.
+I'm not sure if I'd try that or not. Fog, in other words, go into the bathroom, close the windows, turn on the shower, let the mirror fog up. Have with you an article of clothing of a person who's passed on, and expect a message in the mirror from that person.
 
 [01:13:31] Evelyn Paglini:  
 Oh yes, there are colleagues of mine.
@@ -1070,7 +1070,7 @@ Like the shadow people that perhaps we speak of on this program,
 Or like the thought forms and familiars that can be created and sent to you through mirrors.
 
 [01:28:29] Art Bell:  
-So we got into the shadow people thing on my program a year ago or so, and I know I've had Evelyn, I swear to you this is a truth, and everybody else listening too. I've had ten, twenty thousand serious emails from people who have seen these creatures, whatever the hell they are, these shadow beings. I've never seen a response like this on any subject ever in my entire life, in all the years that I've been doing talk radio. It was like a landslide of public, oh my god, I've had this experience, I've seen these creatures, whatever they are, and you really think that the mirrors have something to do with how they perhaps come and go?
+So we got into the shadow people thing on my program a year ago or so, and I know I've had Evelyn, I swear to you this is a truth, and everybody else listening too. I've had ten, twenty thousand serious emails from people who have seen these creatures, whatever in the hell they are, these shadow beings. I've never seen a response like this on any subject ever in my entire life, in all the years that I've been doing talk radio. It was like a landslide of public, oh my god, I've had this experience, I've seen these creatures, whatever they are, and you really think that the mirrors have something to do with how they perhaps come and go?
 
 [01:29:09] Evelyn Paglini:  
 They are also accessibility glass and mirrors and anything that is a reflective surface or polished can be used for a doorway for a portal. Yes, that's why I said you can find out through your audience how many people have seen beings, entities, spirits, and shadow people.
@@ -1427,7 +1427,7 @@ Thousands. Yes, because you have different sects and you have different persuasi
 Most Americans wouldn't believe this.
 
 [01:57:47] Evelyn Paglini:  
-Oh, I think they would now. The last few years, they are seeing the exposure, okay, of natural magic and shamanism, and those pure people that are going to strive for spirituality, making themselves one with nature and the elements.
+Oh, I think they would now. The last few years, they are seeing the exposure, okay, of natural magic and shamanism, and those people that are going to strive for spirituality, making themselves one with nature and the elements.
 
 [01:58:06] Art Bell:  
 Well, Father Malachi Martin, when he was alive and on this program, said that evil was increasing exponentially in the world. He couldn't keep up with it. He used to name the number of exorcisms that went on in his region alone, and it was up like 800%, 800%. And you know, to believe some of it, then maybe you've got to believe all of it. And I wonder, if Father Malachi Martin was talking about covens or some covens, or I don't know.

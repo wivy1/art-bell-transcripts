@@ -2204,7 +2204,7 @@ It's true, and again, referencing the movie Contact, Jodie Foster was using such
 Well, she did. She moved from Puerto Rico actually to a real telescope in New Mexico called the VLA, the Very Large Array, and although that was pictorially a good move, it was in terms of the science not such a good move. Though all those twenty-seven antennas put together would get lost in the Arecibo telescope. So they moved to there mainly because it made pretty pictures.
 
 [02:41:32] Art Bell:  
-I see. Could I can only imagine the problem though with having ten thousand ten-foot dishes trying to coordinate in azimuth and elevation. All those motors trying to operate together would be a nightmare.
+I see. I can only imagine the problem, though, with having ten thousand ten-foot dishes trying to coordinate in azimuth and elevation. All those motors trying to operate together would be a nightmare.
 
 [02:41:49] Seth Shostak:  
 Well, well, yeah, that's probably not even the big problem. You have to lash them all together electronically too, you know, electrically, if you will, to sure add up all the signals. But you know, you could do that. You said unlimited budget, so I didn't make it easy, but you could also build. There are other kinds of antennas that are made out of little tiny pieces, so they're kind of omnidirectional. They're pointing in all directions at once, and you just sort of cover your backyard with these things, and then use computers to connect them all together, and then sort of steer them electronically the way the military sometimes does with radar. And that way, you might be able to look at the whole sky at once, and that would be really very good for SETI.

@@ -1604,7 +1604,7 @@ Yes, I've heard that too. Is that why he wants to outlaw, if he could, or to rem
 Yes. You want to eliminate anyone who has the same kind of knowledge and power that can defeat you or alter your objectives, and that is what the modern Wiccan and the modern people who practice magic are doing. Thank God.
 
 [01:55:40] Art Bell:  
-What is the difference, if there is one, between what we commonly call soul and a spirit? Is there? Are they one and the same?
+What is the difference, if there is one, between what we commonly call a soul and a spirit? Is there? Are they one and the same?
 
 [01:55:49] Evelyn Paglini:  
 They have been interchanged by people of, I would have to say, knowledge, only because they're trying to explain that there is a soul which is eternal, and then there is an essence or a spirit. It's like when you have a haunting. You're not going to have the soul of the person. You're going to have the spirit or the essence of the person that has remained earthbound.
