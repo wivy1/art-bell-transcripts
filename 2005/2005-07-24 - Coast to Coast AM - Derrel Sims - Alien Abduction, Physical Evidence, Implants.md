@@ -1490,7 +1490,7 @@ Your function is not going to show up.
 I see why, yeah, I suppose so.
 
 [01:37:32] Derrel Sims:  
-But it does show where I was at. It shows, but it's not going to say Central Intelligence Agency. But now the records that I have personally that were given to me for my trustworthiness and everything else as a martial arts teacher and so on, and of course the photographs that I have are on the installation and from the installation, and it's definitely the Central Intelligence Agency.
+But it does show where I was at. It shows, but it's not going to say Central Intelligence Agency on it. But now the records that I have personally that were given to me for my trustworthiness and everything else as a martial arts teacher and so on, and of course the photographs that I have are on the installation and from the installation, and it's definitely the Central Intelligence Agency.
 
 [01:37:55] Art Bell:  
 So you're basically an abductee who became an investigator who wanted to know so much what happened to him that he became an investigator. Is that fair?

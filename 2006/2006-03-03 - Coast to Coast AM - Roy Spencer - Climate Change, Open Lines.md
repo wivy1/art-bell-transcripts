@@ -74,10 +74,10 @@ Yes,
 Which causes a cooling, and then now now we don't have so much aerosols anymore, but we have more and more carbon dioxide, which causes warming. And Jim has put together a quantitative explanation for how the global temperature has changed in the last however many decades. That is based mostly on mankind. I think it is one possible explanation. I think that he's ignoring other possible explanations, which includes a combination of natural influences and mankind.
 
 [00:08:54] Art Bell:  
-Okay, well that's got to be possible, doesn't it, Doctor? In other words,
+Okay, well that's got to be possible, doesn't it, Doctor? In other words, we all know that.
 
 [00:08:57] Roy Spencer:  
-Yeah, we all know that. And in fact, I'm probably not phrasing this well enough. He would probably object, object, and say he does have natural influences in there, and he does. What I'm saying is he thinks that the warming effect of extra carbon dioxide in the atmosphere. He thinks that that is a larger effect than I think it is on global temperatures and on global climate.
+Yeah. And in fact, I'm probably not phrasing this well enough. He would probably object and say he does have natural influences in there, and he does. What I'm saying is he thinks that the warming effect of extra carbon dioxide in the atmosphere. He thinks that that is a larger effect than I think it is on global temperatures and on global climate.
 
 [00:09:21] Art Bell:  
 Okay, but you would agree that he does believe that there are, obviously there are natural cycles. It's all very well documented with ice cores and everything.

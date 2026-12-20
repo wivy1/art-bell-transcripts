@@ -1245,10 +1245,10 @@ Oh yes, yes, yes. Do you buy that, wholly? I mean, DARPA is a.
 Yes, they are. They are a war machine. I understand that, but they're also the people who brought the internet.
 
 [00:58:00] Art Bell:  
-War is on their mind, sir. Well, yes, perhaps they did bring us the internet. I don't know. I thought it used to be the
+War is on their mind, sir. Well, yes, perhaps they did bring us the internet. I don't know. I thought...
 
 [00:58:05] Ron Fink:  
-ARPANET, and it was put into the public domain and became the internet.
+Well, it used to be the ARPANET, and it was put into the public domain and became the internet.
 
 [00:58:14] Art Bell:  
 Uh-huh. But surely you must have some reservations since it is DARPA, and you know.
@@ -2502,10 +2502,10 @@ Great gray things, aren't you?
 Well, I don't think this is gray. It's just that when you're in negotiations with somebody,
 
 [01:54:54] Art Bell:  
-Yeah, you know, you don't want to
+Yeah, you know.
 
 [01:54:56] Ron Fink:  
-Tell the world as if it's an accomplished thing.
+You don't want to tell the world as if it's an accomplished thing.
 
 [01:54:59] Art Bell:  
 True enough.

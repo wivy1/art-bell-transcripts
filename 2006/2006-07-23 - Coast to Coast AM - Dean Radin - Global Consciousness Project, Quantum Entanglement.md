@@ -562,7 +562,7 @@ There's a zone in it.
 Even in the work I do, even in the work I do, Dean, I can feel it. There's a certain time when I get in a certain place, and I know I can do no wrong.
 
 [01:18:58] Dean Radin:  
-Right. And if that level of coherence in a group can create magic. In fact, I was interviewed for a documentary a little while ago by people from Boston who are looking into the possibility that the Red Sox won the World Series because of this incredible zone that Red Sox fans got into when they saw the possibility of actually winning the pennant and then winning the World Series. The whole city just became like one giant mind.
+Right. And that level of coherence in a group can create magic. In fact, I was interviewed for a documentary a little while ago by people from Boston who are looking into the possibility that the Red Sox won the World Series because of this incredible zone that Red Sox fans got into when they saw the possibility of actually winning the pennant and then winning the World Series. The whole city just became like one giant mind.
 
 [01:19:29] Art Bell:  
 Hear, hear! What a wonderful example that is. I mean, again, talk about against all odds. It was just impossible, but night after night, the impossible kept happening. And you think it might have been that a whole city in such alignment in their thinking.

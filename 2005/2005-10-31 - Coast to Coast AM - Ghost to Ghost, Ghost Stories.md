@@ -1732,10 +1732,10 @@ To talk to you. I just wanted to say something about the year 2012.
 Yes.
 
 [01:39:16] Caller 19 (Juan):  
-If you look in the Bible in verse 2012.
+Have you looked in the Bible in verse 2012?
 
 [01:39:19] Art Bell:  
-No, I don't. I don't generally allow verse reading.
+No, I don't generally allow verse reading.
 
 [01:39:24] Caller 19 (Juan):  
 On your own time. Read it.
@@ -2437,7 +2437,7 @@ Oh my God!
 So, you be the judge. Thank you for all these wonderful shows. You have a great night.
 
 [02:22:52] Art Bell:  
-Yeah, thank you very much for contributing to it as well. Well, I guess my first reaction would be that you really did not escape the paralysis. That you really didn't fall, obviously, back into a normal sleep after the paralysis, but instead you, in some way, gave in to the paralysis, and voila, what followed. You can fight off this sleep paralysis and wake yourself up, or whatever. But I don't. That's not what happened to you. You immersed yourself into it. You're on the air, Ghost to Ghost AM with Art Bell. Hi.
+Yeah, thank you very much for contributing to it as well. Well, I guess my first reaction would be that you really did not escape the paralysis. That you really didn't fall, obviously, back into a normal sleep after the paralysis, but instead you, in some way, gave in to the paralysis, and voila, what followed. You can fight off this sleep paralysis and wake yourself up, or whatever, but that's not what happened to you. You immersed yourself into it. You're on the air, Ghost to Ghost AM with Art Bell. Hi.
 
 [02:23:36] Caller 31 (Diana):  
 Hi.

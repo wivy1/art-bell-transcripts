@@ -1475,10 +1475,10 @@ Got it. Oh, oh! Now it comes together. In other words, the spirit had in mind wh
 Right, because they wanted this information to be revealed.
 
 [01:55:39] Art Bell:  
-Oh, I've got you. Okay, starting to
+Oh, I've got you. Okay.
 
 [01:55:41] Neal Sibley:  
-Make sense now. This
+It's starting to make sense now. This
 
 [01:55:42] Art Bell:  
 Is the time. Yup, yup, yup. Okay.

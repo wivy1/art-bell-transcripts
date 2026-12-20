@@ -644,7 +644,7 @@ Honest answer. Good answer. I mean, if you can't explain something,
 I mean, there's really no way you could. I mean, all you'd be doing is just really theorizing with nothing to back it up. So.
 
 [01:04:32] Art Bell:  
-All right. You know, it's. I don't. I don't know if I can just. I want to hear the last, just the last part of that. So I'm going to go ahead and cue this up and try and do that one more time. This. See if you think this is clearly a child's voice at the end. That is to say, what you're about to hear, or if it could possibly be a woman's voice. But clearly, it does say it ran away. So here we go.
+All right. You know, I don't know if I can just… I want to hear the last, just the last part of that. So I'm going to go ahead and cue this up and try and do that one more time. This. See if you think this is clearly a child's voice at the end. That is to say, what you're about to hear, or if it could possibly be a woman's voice. But clearly, it does say it ran away. So here we go.
 
 [01:05:07] EVP recording:  
 It ran away.

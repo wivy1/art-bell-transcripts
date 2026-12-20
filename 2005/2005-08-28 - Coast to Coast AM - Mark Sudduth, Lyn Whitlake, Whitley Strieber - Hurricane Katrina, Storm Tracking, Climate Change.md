@@ -1556,7 +1556,7 @@ Oh come on!
 No, no, no, no. That's not the price of gas, I guess, but the price of you know the oil futures that kind of deal. But $3. So.
 
 [02:25:22] Caller 5:  
-Well, what I was trying to say is that all the gasoline, after it's refined, is put in pipelines and sent to regional centers. And if anything happens with that pipeline, or the refinery shuts down for even a day, maybe three days, you don't your gas is going to go up half dollar a gallon.
+Well, what I was trying to say is that all the gasoline, after it's refined, is put in pipelines and sent to regional centers. And if anything happens with that pipeline, or the refinery shuts down for even a day, maybe three days, your gas is going to go up half dollar a gallon.
 
 [02:25:43] Art Bell:  
 A half dollar. Immediate. Yeah, they're saying that about 600,000 barrels is pumped every single day. So holy nitro.

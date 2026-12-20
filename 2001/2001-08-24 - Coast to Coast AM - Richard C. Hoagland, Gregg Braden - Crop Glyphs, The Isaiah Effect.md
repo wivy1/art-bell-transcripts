@@ -728,10 +728,10 @@ Yeah, too cool, too cool. And are we to believe that some hoaxster thought all o
 No, and if people can go and look on this page and slide up a couple of glyphs, you'll see we've got ground truth images of the crop lay in the Arecibo duplicate, and it's as intricate and as, I really think, non-hoaxable as the lay in the face glyph,
 
 [00:35:19] Art Bell:  
-Right, right, and the 409 version, and the
+Right, right, and the 409 version.
 
 [00:35:23] Richard C. Hoagland:  
-Huge Julius that appeared a few weeks, a couple weeks ago.
+And the huge Julia set that appeared a few weeks, a couple weeks ago.
 
 [00:35:26] Art Bell:  
 Sure.
