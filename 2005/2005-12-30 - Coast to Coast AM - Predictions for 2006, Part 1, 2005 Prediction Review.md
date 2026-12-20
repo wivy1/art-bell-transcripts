@@ -1195,7 +1195,7 @@ Oh. We don't want that to happen here in Nevada, buddy. We want to keep Las Vega
 And I have that feeling. Something told me that that's something that's going to happen, and it came to me just as I was drifting off to sleep.
 
 [01:02:34] Art Bell:  
-Well, if that's the case, good health to Castro. All right, buddy. Thank you. Castro dies, and Cuba becomes Las Vegas. I don't know. We got a good deal out here right now. You know, we have no state tax, and that that comes from all the gambling and everything. So stay healthy, Castro. Anyway, recorded, duly recorded as number 23. East of the Rockies, you're on the air. Hello.
+Well, if that's the case, good health to Castro. All right, buddy. Thank you. Castro dies, and Cuba becomes Las Vegas. I don't know. We've got a good deal out here right now. You know, we have no state tax, and that that comes from all the gambling and everything. So stay healthy, Castro. Anyway, recorded, duly recorded as number 23. East of the Rockies, you're on the air. Hello.
 
 [01:03:01] Caller 24 (Dan):  
 Hi, Art. Hi. This is Dan in Indiana.

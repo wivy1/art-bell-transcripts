@@ -233,7 +233,7 @@ Well, yeah, indeed. Listen. It's great to hear from you. What part of Singapore 
 Oh, right now I'm in Kallang area. It's an industrial building. We stay up in the Woodlands near the border to Malaysia. We're about five minutes from there.
 
 [00:31:12] Art Bell:  
-And out of curiosity, how do you get onto the program, and how do you manage to hear it in Singapore?
+And out of curiosity, how did you get onto the program, and how do you manage to hear it in Singapore?
 
 [00:31:19] Caller 1:  
 Well, you know, when I moved from the States, I used to listen to talk radio in Houston, and got over here and you know signed up for Real and searched for talk radio and found this show called Art Bell and listened to it and was - I was really hooked because it's - it has been the strangest journey in a way. Oh, I had two. I went - My wife and I went to a place in Houston that had some soothsayers, and there was two of them: one a palm reader and one a card reader. Went to the one, and she said, "You're going to move overseas in the next six months," and I couldn't possibly think of what that meant. Went over to the other one, and she said the exact same thing. And you know, you kind of look to make sure nobody can see anybody from across the room, and they're completely blocked off.

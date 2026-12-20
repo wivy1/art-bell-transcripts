@@ -547,7 +547,7 @@ And as we got to the cemetery, it was very ominous, and my heart started to race
 Pretty big pile of dirt.
 
 [00:29:44] Caller 5 (Dana):  
-Was a big pile of dirt. Now, if you've ever seen a gopher dig a hole, how it throws the dirt out, you get the fresh dirt, and then it kind of starts to dry.
+It was a big pile of dirt. Now, if you've ever seen a gopher dig a hole, how it throws the dirt out, you get the fresh dirt, and then it kind of starts to dry.
 
 [00:29:51] Art Bell:  
 Yes.

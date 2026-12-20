@@ -704,7 +704,7 @@ Okay, Janice.
 And my prediction for 2006 is that two of our four living former presidents will pass away due to natural causes, and a third one will be diagnosed with dementia.
 
 [00:32:29] Art Bell:  
-Wow. Okay, got it. And it will be assigned number 78. Let me ask you this: How do these visions or thoughts come up?
+Wow. Okay, got it. And it will be assigned number 78. Let me ask you this: How did these visions or thoughts come up?
 
 [00:32:43] Caller 13 (Janice):  
 Well, actually, yesterday when I was listening to the program, I wanted to call in, and my prediction was completely different from this. And then you said that, you know, don't have something that you're all set up with.
@@ -1458,7 +1458,7 @@ And this will happen in '06?
 I'm not sure of that, but I feel like.
 
 [01:04:18] Art Bell:  
-Well, now, now, wait a minute. We're, yes, but we're making predictions for '06. So, you know, I'll be reading this next year, saying British prince becomes king. Well, didn't happen. Bonk.
+Well, now, now, wait a minute. We're, yes, but we're making predictions for '06. So, you know, I'll be reading this next year, saying British prince becomes king. Well, it didn't happen. Bonk.
 
 [01:04:30] Caller 25 (Elizabeth):  
 I'll still let you make the prediction, and I'll get bonked. But I think, yeah, I really believe this-that it was. I'm not a psychic or anything, but sometimes something happens.
