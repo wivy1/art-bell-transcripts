@@ -1256,7 +1256,7 @@ Yeah, yeah. I mean, they were very unique, and this was kind of a little folk ar
 What is the point though?
 
 [01:11:51] Mel Waters:  
-Well, well, the point is, is that I why I kept on thinking why would they take my belt buckle? That was the thing. I mean, this was very personal item there that would you know I had a another belt buckle on my belt. See what I'm saying? Why take a man's belt buckle?
+Well, well, the point is, is that I why I kept on thinking why would they take my belt buckle? That was the thing. I mean, this was very personal item there that would you know I had another belt buckle on my belt. See what I'm saying? Why take a man's belt buckle?
 
 [01:12:11] Art Bell:  
 Makes no sense.
@@ -2228,7 +2228,7 @@ What kind of? What do you mean, black beam?
 From time to time, a black beam. This is contradiction, but a black beam of light. Okay, comes from the hole. It lasts for a very short time, but it just goes directly up into the sky.
 
 [01:48:51] Art Bell:  
-And when you look at it looks like a black beam. In other words, as opposed to a lighted sky.
+And when you look at it, it looks like a black beam. In other words, as opposed to a lighted sky.
 
 [01:48:57] Mel Waters:  
 If you had a flashlight and it was capable of throwing off a black not a black light like we used to have back in the '60s, you know, with all that stuff. But black, solid black.
@@ -3299,7 +3299,7 @@ I cannot promise you know like a whole you know like to maintain a dialogue with
 Well, what do you want?
 
 [02:40:44] Mel Waters:  
-There are other people out there that have any type of understanding of this that can make some sense to me, that knows what's going on. I'm going to listen with fascination to your program on the Hollow Earth business.
+There are other people out there that have had any type of understanding of this that can make some sense to me, that knows what's going on. I'm going to listen with fascination to your program on the Hollow Earth business.
 
 [02:41:01] Art Bell:  
 Yes.
@@ -3383,7 +3383,7 @@ Up there in Nevada, Chinese red envelope, and they said they. And I said, Tom, I
 Do you have it now?
 
 [02:44:27] Mel Waters:  
-I have it. I'm. It's in my hand as we speak.
+I have it. It's in my hand as we speak.
 
 [02:44:31] Art Bell:  
 How about a photograph of that, Mel?
@@ -3413,7 +3413,7 @@ I will do everything I can to do that.
 You know my email address, right?
 
 [02:44:55] Mel Waters:  
-Yes, we can do that. And but that's what he left me with, and he said to me that it was very, very, very important. Or they told me because they finished the rest of it. Told me this is something I had to have. Now I hadn't told them anything. In fact, outside the fellow in Ellensburg, no one else knew about the dimes and the red envelope. He found one out there, and he had it for years. I think he had it since the '40s. To be honest with you, late 1943.
+Yes, we can do that. And but that's what he left me with, and he said to me that it was very, very, very important. Or they told me because they finished the rest of it. Told me this was something I had to have. Now I hadn't told them anything. In fact, outside the fellow in Ellensburg, no one else knew about the dimes and the red envelope. He found one out there, and he had it for years. I think he had it since the '40s. To be honest with you, late 1943.
 
 [02:45:32] Art Bell:  
 Mel, all I can tell you is we are out of time. This was one hell of a story.

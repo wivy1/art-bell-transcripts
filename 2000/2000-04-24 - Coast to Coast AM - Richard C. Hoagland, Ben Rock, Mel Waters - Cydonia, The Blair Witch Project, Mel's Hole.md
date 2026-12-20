@@ -56,7 +56,7 @@ I sent you a fax way back then.
 Is that how it began?
 
 [00:02:34] Mel Waters:  
-And basically, I was just curious about this hole on my property. Is you know, and I knew with your big audience that somebody might be able to return some information to me. You know, I tried to do a little research on the depth, the various holes, and so forth, and mines, and all of those sort of things. And well, all right, and so it's basically picking your audience's brain is what I was doing at the time.
+And basically, I was just curious about this hole on my property. Is you know, and I knew with your big audience that somebody might be able to return some information to me. You know, I tried to do a little research on the depth of various holes, and so forth, and mines, and all of those sort of things. And well, all right, and so it's basically picking your audience's brain is what I was doing at the time.
 
 [00:03:04] Art Bell:  
 Well, we were picking yours. It's the damnedest story I ever heard. Let's radio. You have time. Let's tell. A lot of the audience, you know, would not have been around then, and would not have ever heard this story. And I've never heard one like it in my life. So, if you would.

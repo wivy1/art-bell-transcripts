@@ -1251,7 +1251,7 @@ Okay. Can you describe what you mean by the a grid?
 A grid, such as you know, oh gosh, I don't know how to say it. Actually, you know, like a chart. When you make a chart and there's a grid, just lines that are crossed.
 
 [02:20:57] Art Bell:  
-Okay. Uh huh. All right. So that's what you saw. Very difficult. Then I agree with the doctor. It's going to be hard for us to comment on them. But thank you thank you very much for the question, Doctor. I people see a lot of different things in altered states. I guess would be a way to put it.
+Okay. Uh huh. All right. So that's what you saw. Very difficult. Then I agree with the doctor. It's going to be hard for us to comment, Autumn. But thank you thank you very much for the question, Doctor. I people see a lot of different things in altered states. I guess would be a way to put it.
 
 [02:21:17] T. Lee Baumann:  
 Right.
