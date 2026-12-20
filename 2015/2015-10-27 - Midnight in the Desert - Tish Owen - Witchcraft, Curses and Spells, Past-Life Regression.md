@@ -227,7 +227,7 @@ Okay, so I understand you can't throw fireballs, and if you said you could, then
 That's exactly what we're talking about.
 
 [00:19:33] Art Bell:  
-And when you pray in church, it's intent. I did some experiments, and I'm not gonna. I'm gonna only bore you for a second, audience. Years ago, on another show, in another universe, far, far away, I did some. You know, I got involved with the University of Princeton that's doing this experiment, and they set up an experiment with me. Then Trish, I went far beyond that, and I began to attempt to control the weather in locations, and I did so successfully, time and time again. And these weren't the wussy kind of changes. These were areas that had no prediction of rain and needed it desperately. That kind of thing, and we actually created rain. It was astounding. I was working with millions of minds intent on one thing. I so I don't know anything about how intent works except I did a total of ten or twelve experiments, about ten I think, including one for somebody who was very very ill, couple actually, and those worked as well. So I got to the point where it began to scare me. For one thing, I thought no single person should have that much power, and for another, people were suggesting to me that I try and move a hurricane, which I thought, boy, could that go the wrong way? I'll move it back out to sea; it'll get more strength, and then really hit, and then you know. In other words, unintended consequences, and that's something that can happen with what you do for your work, right?
+And when you pray in church, it's intent. I did some experiments, and I'm not gonna. I'm gonna only bore you for a second, audience. Years ago, on another show, in another universe, far, far away, I did some. You know, I got involved with the University of Princeton that's doing this experiment, and they set up an experiment with me. Then Trish, I went far beyond that, and I began to attempt to control the weather in locations, and I did so successfully, time and time again. And these weren't the wussy kind of changes. These were areas that had no prediction of rain and needed it desperately. That kind of thing, and we actually created rain. It was astounding. I was working with millions of minds intent on one thing. So I don't know anything about how intent works except I did a total of ten or twelve experiments, about ten I think, including one for somebody who was very very ill, couple actually, and those worked as well. So I got to the point where it began to scare me. For one thing, I thought no single person should have that much power, and for another, people were suggesting to me that I try and move a hurricane, which I thought, boy, could that go the wrong way? I'll move it back out to sea; it'll get more strength, and then really hit, and then you know. In other words, unintended consequences, and that's something that can happen with what you do for your work, right?
 
 [00:21:12] Tish Owen:  
 I absolutely agree. And to say, you know, there's a show on ABC. We'll plug them. Once Upon a Time, and the bad guy says all the time, "Magic comes with a price, dearie."
@@ -342,7 +342,7 @@ For so for like a lot of things,
 Practical things,
 
 [00:29:05] Tish Owen:  
-Practical things, and for healing and for you know helping people and the one that we did tonight that we set into motion is to stop religious persecution across the board. Everybody just stop, and so that was that's a spell that we put into motion. A hex can be a very simple thing that you throw energy at someone that you know they'll have a bad day or they'll whatever they'll stop doing what they're doing, and it's a little baneful magic. A curse, I feel like, is a whole big production to make this happen, and you, I think my question would always have to be, why? Why would you put forth the kind of effort and also reap the kind of karma that that is going to come, and it is you know it is or I know it is I think it is.
+Practical things, and for healing and for you know helping people and the one that we did tonight that we set into motion is to stop religious persecution across the board. Everybody just stop, and so that's a spell that we put into motion. A hex can be a very simple thing that you throw energy at someone that you know they'll have a bad day or they'll whatever they'll stop doing what they're doing, and it's a little baneful magic. A curse, I feel like, is a whole big production to make this happen, and you, I think my question would always have to be, why? Why would you put forth the kind of effort and also reap the kind of karma that that is going to come, and it is you know it is or I know it is I think it is.
 
 [00:29:59] Art Bell:  
 Look, look, Tish. We've got people dressed in black right now. You know, over in Syria, lopping off heads and stuff like that.
@@ -525,7 +525,7 @@ And I was told that it was a protective measure.
 Uh-huh.
 
 [00:36:28] Art Bell:  
-Anyway, so I do know a little bit about all of this and I know that you know there's there is a dark side or could can be a dark side to witchcraft. Now, when you want somebody to die a horrible twitching, painful death, you don't go to the Catholic Church usually.
+Anyway, so I do know a little bit about all of this and I know that you know there is a dark side or could can be a dark side to witchcraft. Now, when you want somebody to die a horrible twitching, painful death, you don't go to the Catholic Church usually.
 
 [00:36:49] Tish Owen:  
 No, not usually. You don't even go to the Methodist for that.
@@ -714,7 +714,7 @@ Yeah. Well, it's on the outskirts, but yeah. Now this has been probably ten year
 No.
 
 [00:42:11] Tish Owen:  
-You behave and you do what they tell you. And we did. But I did have a conversation, not really a conversation, but with one of the guys that was really castigating me and us on what we were doing, that we were turning the park, we're turning it into something else other than what it was supposed to be. I'm not really sure. I thought was for the people, but and I said, you know, I tell you what, I'm going to, I'm willing to bet on which of us can get to your boss on Monday morning first, because I'm going to bet it's me. And I wrote a really very hot letter, which ended up on the desk of the commissioner of the parks. And we had a meeting about it. And I ended up teaching a class to the rangers about what we were, what we did, and that we're not devil worshippers. And it was it ended up being very interesting, but really scary. I mean, really, really scary. I was scared.
+You behave and you do what they tell you. And we did. But I did have a conversation, not really a conversation, but with one of the guys that was really castigating me and us on what we were doing, that we were turning the park, we're turning it into something else other than what it was supposed to be. I'm not really sure. I thought it was for the people. And I said, you know, I tell you what, I'm going to, I'm willing to bet on which of us can get to your boss on Monday morning first, because I'm going to bet it's me. And I wrote a really very hot letter, which ended up on the desk of the commissioner of the parks. And we had a meeting about it. And I ended up teaching a class to the rangers about what we were, what we did, and that we're not devil worshippers. And it was it ended up being very interesting, but really scary. I mean, really, really scary. I was scared.
 
 [00:43:09] Art Bell:  
 All of that said, Tish, you do believe in the right of religious freedom.
@@ -741,7 +741,7 @@ The cult of toast. That's pretty good. All right, so it is possible to. We've go
 Hexes.
 
 [00:44:14] Art Bell:  
-Hexes, right? Do are there relative powers attached each one of those that are different?
+Hexes, right? Do are there relative powers attached to each one of those that are different?
 
 [00:44:23] Tish Owen:  
 Well, you have to know what you're doing, and you have to be willing to do it. And the thing about I think too the difference with between a hex and a curse, and a hex is just hoping that something really terrible happens, and curses are more long lived. Like we've got the whole legend of the Bell Witch and the land is cursed, and the descendants are cursed, and so a curse has a whole lot more ramifications of it than. But I mean, people come in because I own a shop, and people come in to me on a regular basis to sit down and say to them to me, I need to know if there's a curse on me,
@@ -1107,7 +1107,7 @@ What caught me about it originally was that some physicians that I talked to and
 Oh my!
 
 [01:08:34] Art Bell:  
-You know, actually took somebody back by mistake. Just went simply went too far, and then began to get this information. And frankly, it scared the hell out of them.
+You know, actually took somebody back by mistake. Just simply went too far, and then began to get this information. And frankly, it scared the hell out of them.
 
 [01:08:44] Tish Owen:  
 I bet it did because they were flipping out.
@@ -1487,7 +1487,7 @@ One would think because it is one of the signs of being insane, right?
 All right. Well, so here's yet another question for you, and it is this: Is it possible to be a Catholic, let's say, a practicing Catholic, and listening to this show realize that something you say does work and give it a try without, you know, having to, gosh, I don't know. Unload in confession the next week.
 
 [01:27:49] Tish Owen:  
-I think that there are. I will quite frankly tell you that the number of people that come into my establishment, they're not all pagans. There's a lot of Baptists and some Catholics and you know whatever else, because they are desperate for an answer, and so they'll burn a candle or they'll do some incense or they'll do a spell, and I don't think that it's. I tell a story. Had a girl that worked for me. Remember, I'm in the south. Had a girl that worked for me, and she was of mixed heritage, and but she had been raised in Kansas, and so she was raised around white people, and so she worked for me on the weekends on Saturdays. Very intelligent girl. Went to as a matter of fact is now in medical school.
+I think that there are. I will quite frankly tell you that the number of people that come into my establishment, they're not all pagans. There's a lot of Baptists and some Catholics and you know whatever else, because they are desperate for an answer, and so they'll burn a candle or they'll do some incense or they'll do a spell, and I don't think that it's. I'll tell you a story. I had a girl that worked for me. Remember, I'm in the south. I had a girl that worked for me, and she was of mixed heritage, but she had been raised in Kansas, and so she was raised around white people, and so she worked for me on the weekends on Saturdays. Very intelligent girl. Went to as a matter of fact is now in medical school.
 
 [01:28:38] Art Bell:  
 Right,
@@ -2234,7 +2234,7 @@ Absolutely. And so, can I? Can I put another little codicil here?
 Sure.
 
 [01:59:36] Tish Owen:  
-There are people and who will tell you, "Oh, I can make your boyfriend, girlfriend, wife, whatever, come back to you. I can do it. I can cast the spells. It will cost you know, twenty gazillion dollars." Here's the thing: when I said that spells were fueled by emotion, no one else can put the kind of emotion into a spell that you can. I will. I'll be happy to sell you candles, and I'll make you a spell kit. Not happy, but I'll be like, yeah, you sure you want to do this? And but I won't do it for you because well, first of all, I'm not going to get mixed up in your karma. A and B, I can't put the kind of energy into it. So yes, so all the people that send me emails tomorrow that want spells about love, you know,
+There are people and who will tell you, "Oh, I can make your boyfriend, girlfriend, wife, whatever, come back to you. I can do it. I can cast the spells. It will cost you, you know, twenty gazillion dollars." Here's the thing: when I said that spells were fueled by emotion, no one else can put the kind of emotion into a spell that you can. I will. I'll be happy to sell you candles, and I'll make you a spell kit. Not happy, but I'll be like, yeah, you sure you want to do this? And but I won't do it for you because well, first of all, I'm not going to get mixed up in your karma. A and B, I can't put the kind of energy into it. So yes, so all the people that send me emails tomorrow that want spells about love, you know,
 
 [02:00:27] Art Bell:  
 There's going to be a bunch of them. So in other words, you're not going to do it for them, but you will provide them with the things and the instructions to put themselves in that position if that is absolutely what they want.
@@ -2358,19 +2358,19 @@ Hi. Am I on the phone on the line?
 You are.
 
 [02:07:51] Caller 11:  
-Oh, I want you to know, I'm one of those people that the church people that came up there to see her. I relocated from Sacramento, and I relocated to Phenix City, Alabama, and just across the river is Columbus, Georgia. And there is a movie called The Phenix City Story, and if you actually see this movie, you will see that when it first come on, and it tell you there are more churches there per capita than any place in the country. And I'm going to tell you have these different statuses, and all of these churches, you're going to have people who are educated and people who are not educated, and the people who are well educated and well entrenched in these churches, and every denomination, and they actually practice. And again, when we look at the Bible, you will see that it is good and evil, and it tells you that that area is the Bible Belt?
+Oh, I want you to know, I'm one of those people that the church people that came up there to see her. I relocated from Sacramento, and I relocated to Phenix City, Alabama, and just across the river is Columbus, Georgia. And there is a movie called The Phenix City Story, and if you actually see this movie, you will see that when it first come on, and it tell you there are more churches there per capita than any place in the country. And I'm going to tell you have these different statuses. In all of these churches, you're going to have people who are educated and people who are not educated, and the people who are well educated and well entrenched in these churches, and every denomination, and they actually practice. And again, when we look at the Bible, you will see that it is good and evil, and it tells you that that area is the Bible Belt?
 
 [02:09:00] Art Bell:  
 It is the Bible Belt. Are you telling us that people in churches are practicing either black magic or witchcraft? Is that what you're saying?
 
 [02:09:09] Caller 11:  
-Without a doubt. And the thing I'm saying is, you know, they actually use the same Bible that the Christian who are really Christians and the people again. Jesus is the God that we're serving, and you will see where in the Bible they said put the blood up on the doorposts, and they actually had where the Passover death actually passed over your house.
+Without a doubt. And the thing I'm saying is, you know, they actually use the same Bible that the Christians who are really Christians and the people again. Jesus is the God that we're serving, and you will see where in the Bible they said put the blood up on the doorposts, and they actually had where the Passover death actually passed over your house.
 
 [02:09:36] Art Bell:  
 Okay, I'm sorry, but we're short on time, so you're going to have to get to the point here.
 
 [02:09:40] Caller 11:  
-Well, the point I'm making is, is very prevalent, and I'm a victim or a survivor of that, but at the same time, all of your listeners, when she was calling about protection, that's 91st Psalm. So when you are, I know. So you're,
+Well, the point I'm making is it's very prevalent, and I'm a victim or a survivor of that, but at the same time, all of your listeners, when she was calling about protection, that's 91st Psalm. So when you are, I know. So you're,
 
 [02:09:55] Art Bell:  
 Excuse me, you're a victim of what?
@@ -2379,7 +2379,7 @@ Excuse me, you're a victim of what?
 Of people constantly using witchcraft, and it's very, very, very prevalent.
 
 [02:10:04] Art Bell:  
-Okay, so you are saying the people in churches representing their Christianity or showing it off are using witchcraft and black magic. That is actually an interesting observation, Tish. A lot of that going on.
+Okay, so you are saying that people in churches representing their Christianity or showing it off are using witchcraft and black magic. That is actually an interesting observation, Tish. A lot of that going on.
 
 [02:10:20] Tish Owen:  
 I don't know. I don't go to church, Art.
@@ -2388,7 +2388,7 @@ I don't know. I don't go to church, Art.
 Well, good answer. Nevertheless.
 
 [02:10:26] Tish Owen:  
-Nevertheless, I don't know. I think that a lot of people use magic that are not, they're not pagans, Wiccans, witches, and again we come back to the karma thing. I mean, people are mean or not mean, or good or bad. No matter what they are, what religion, not a religion, atheist, pagans, and so you're going to have good and bad, and people who are not ethical.
+Nevertheless, I don't know. I think that a lot of people use magic that are not, they're not pagans, Wiccans, witches, and again we come back to the karma thing. I mean, people are mean or not mean, or good or bad. No matter what they are, what religion, not a religion, atheists, pagans, and so you're going to have good and bad, and people who are not ethical.
 
 [02:10:53] Art Bell:  
 Yeah, that's right.
@@ -2412,7 +2412,7 @@ Hi, great show,
 Thank you.
 
 [02:11:33] Caller 12 (Scott):  
-So, talking about the out of body experience thing, ten years or so ago, I had a couple of out of body experiences and kept waking up at night, feeling vibrations and stuff, and it scared the horse poo out of me. And so I, one night when I was having these vibrations and it was disturbing my sleep, I sat up in bed and said, "Just leave me alone!" Out loud, and I never had it since then. But then I started having trouble sleeping, where it feels like I'm, I'll fall asleep and it's like I'm nodding off, and you talked about feeling like you're falling and waking up from that, and I feel like I'll wake up like I've been nodding off and you know falling type of thing over and over and over again to where I have to take sleeping pills for it. So is that related then to the out of body thing? Do you think or if it
+So, talking about the out of body experience thing, ten years or so ago, I had a couple of out of body experiences and kept waking up at night, feeling vibrations and stuff, and it scared the horse poo out of me. And so I, one night when I was having these vibrations and it was disturbing my sleep, I sat up in bed and said, "Just leave me alone!" Out loud, and I never had it since then. But then I started having trouble sleeping, where it feels like I'll fall asleep and it's like I'm nodding off, and you talked about feeling like you're falling and waking up from that, and I feel like I'll wake up like I've been nodding off and you know falling type of thing over and over and over again to where I have to take sleeping pills for it. So is that related then to the out of body thing? Do you think or if it
 
 [02:12:34] Tish Owen:  
 I feel like it is.
@@ -2433,7 +2433,7 @@ God, that is an hour-long question or answer. I think that the sleeping pills th
 That's good.
 
 [02:13:45] Tish Owen:  
-It ain't magic, but you know what? It I think it will work. So
+It ain't magic, but you know what? I think it will work. So
 
 [02:13:49] Caller 12 (Scott):  
 I'll give that a try.
