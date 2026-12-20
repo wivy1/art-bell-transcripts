@@ -809,7 +809,7 @@ Right.
 And at that point we were just awestruck to be honest with you and we just could not figure out what in the world what kind of craft could be that large because it took up so much of the sky and as like you had asked me before you couldn't see through it you couldn't see you couldn't see sky past it like through the lights.
 
 [00:55:26] Art Bell:  
-Sue, do you corroborate that? Would your impression be that it was a craft that there was something solid between the lights.
+Sue, do you corroborate that? Would your impression be that it was a craft that there was something solid between the lights?
 
 [00:55:32] Sue Watson:  
 It was absolutely a craft and something solid because we were. It was right over us and we were looking up. And our two boys, my two younger children that were out there, were actually laying on their backs in the yard and just watching it. And we were just watching it, and it was it was so close. I mean, they were waving, boys. Now it was dark outside, but they were waving. It was so close, like maybe somebody up there can see us.

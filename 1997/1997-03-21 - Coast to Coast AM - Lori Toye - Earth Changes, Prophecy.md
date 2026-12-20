@@ -53,7 +53,7 @@ I just about did back right out.
 Sure.
 
 [00:10:55] Lori Toye:  
-And I was thinking, well, but I need to get this ad and I need to get the lineage for the next next newspapers. So I thought, well, just stay with it, be patient, Lori, you know, and she said, "Come with me," you know, and so I follow her back through all these neatly tiered rows of vitamins, and I go into her office, and right on her wall, she says, "I want you to look at this picture." Right on her wall was this picture of a man, and she said, "This is Master Saint Germain," and he was definitely dressed in another period. He had a white wig on, and it looked like it was around the time of, you know, the French Revolution, around in there.
+And I was thinking, well, but I need to get this ad and I need to get the linage for the next newspaper. So I thought, well, just stay with it, be patient, Lori, you know, and she said, "Come with me," you know, and so I follow her back through all these neatly tiered rows of vitamins, and I go into her office, and right on her wall, she says, "I want you to look at this picture." Right on her wall was this picture of a man, and she said, "This is Master Saint Germain," and he was definitely dressed in another period. He had a white wig on, and it looked like it was around the time of, you know, the French Revolution, around in there.
 
 [00:11:38] Art Bell:  
 Huh.

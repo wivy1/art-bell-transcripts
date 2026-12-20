@@ -878,7 +878,7 @@ And the theme is Velikovsky, Ancient Myth and Modern Science. Now, what I am abl
 
 What really rounds out a discussion such as this is having a physicist, an engineer, an astronomer, a geologist, an archaeologist, an anthropologist, a mythologist, and a historian all sitting together and comparing notes. Because it has really happened that over the past 20 years, some real leaders in the scholarly community, coming from many different types of education and training, are drawing converging conclusions that are supportive of Velikovsky.
 
-This is a breakthrough kind of international event happening in the Portland area, the 25th to 27th of November, and are because of the calendar and this is so imminent at the moment. If it's appropriate, I'd like to give a phone number. Particularly people on the West Coast, I think they can find a way to get here for that event and have an interest in the Velikovsky subject.
+This is a breakthrough kind of international event happening in the Portland area, the 25th to 27th of November. And, Art, because of the calendar, and this is so imminent at the moment, if it's appropriate, I'd like to give a phone number. Particularly people on the West Coast, I think they can find a way to get here for that event and have an interest in the Velikovsky subject.
 
 [01:23:28] Art Bell:  
 All right, go ahead and give the phone number.

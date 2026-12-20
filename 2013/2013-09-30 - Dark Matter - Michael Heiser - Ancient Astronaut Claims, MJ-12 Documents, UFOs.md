@@ -1432,7 +1432,7 @@ Oh, yeah, the old bromide. In answer to your first question, could they these hi
 Well, I'll tell you. My grandma and I both saw it, and she was she was she believed it may have been my grandfather who died before I was born. We both experienced something paranormal. I just experienced something very strange. It was a light, and it had form, and it was a real. It was a thing. She experienced a light, but it had a different appearance to her. So her impression. She's a very religious person, by the way. So I was surprised that she didn't come out of it with a as a religious experience, but she felt that it was her husband Bob, my grandfather. I got no impression from it other than that it was not of. I can't say it was not not of this world because obviously it was of this world, but it was not something that you know performed according to the nine year old physics that I knew at the time and never has. So there's something else out there. I know this. I don't know what it is.
 
 [03:20:00] Michael Heiser:  
-Even though you didn't get an impression, I hope you don't mind the conversation here. I'm just I'm curious. Even though you didn't get an impression, would you? Does that rule out a person, you know, in other words, personhood for this thing or whatever it was to you.
+Even though you didn't get an impression, I hope you don't mind the conversation here. I'm just I'm curious. Even though you didn't get an impression, would you? Does that rule out a person, you know, in other words, personhood for this thing or whatever it was to you?
 
 [03:20:19] Caller 16:  
 No, not at all. In person, in what form? I got the impression that it was intelligent. Absolutely. Did I get the impression that it was human or that it spoke to me in any way? No.

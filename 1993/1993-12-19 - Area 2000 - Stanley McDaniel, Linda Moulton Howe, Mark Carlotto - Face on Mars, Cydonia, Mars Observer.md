@@ -72,7 +72,7 @@ The more I've worked with it, the more I'm convinced there is something there be
 
 What the fractal analysis does is it, if you will, it ranks the image by its degree of artificiality, and it uses fractals as a model for deciding whether something in an image is artificial or natural.
 
-Fractals have been used to model a whole range of natural phenomena. In fact, if I've seen Star Trek II, the Genesis sequence where they create this magnificent planet, all done with computer graphics and fractals.
+Fractals have been used to model a whole range of natural phenomena. In fact, if you've seen the Star Trek II Genesis sequence where they create this magnificent planet, it's all done with computer graphics and fractals.
 
 But essentially what we're doing in fractal analysis is turning it around instead of using fractals to generate images, we're using fractals to analyze it. And when you do this, the face stands out like a sore thumb.
 

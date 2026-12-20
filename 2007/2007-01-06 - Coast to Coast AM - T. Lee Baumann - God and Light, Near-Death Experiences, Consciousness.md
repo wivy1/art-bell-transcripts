@@ -1147,7 +1147,7 @@ Yeah. Good morning, gentlemen. This is a great conversation, Doctor, and Art. Yo
 First of all, Kevin, I think that's an excellent question. The passage about a thousand years, I think, works in so beautifully with what I described earlier about Gerald Schroeder's melding of the days of Genesis with the scientific era of 16 billion years, and I would have to wonder whether that passage isn't a reference to a similar relationship. The fact that the day that is used in Genesis is is and cannot be just the 24-hour Earth day, and is probably indeed much more. In fact, I would argue more than even thousands of years. We would actually be talking billions of years. So so that is how I would address the first question regarding the Nicene Creed. I think again the comment relative to God is God, light is light. I could see that some would argue that they're not the same; that indeed they're separated in that creed. And I think others would take the opposite viewpoint and say, you know, they're right next to one another, and they're implying a relationship. So I don't know what the people who attended the Council of Nicaea what their actual intent was, but certainly you know my viewpoint.
 
 [02:06:38] Art Bell:  
-Wasn't that the very same council where the whole concept of reincarnation was basically dumped.
+Wasn't that the very same council where the whole concept of reincarnation was basically dumped?
 
 [02:06:46] T. Lee Baumann:  
 Yes, I believe that is correct. I think that is the council where they said that any thought of reincarnation was anathema.

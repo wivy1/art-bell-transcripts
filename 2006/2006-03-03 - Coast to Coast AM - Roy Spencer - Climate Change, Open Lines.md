@@ -1132,7 +1132,7 @@ That sure is cute.
 I, you know, I've got five. In fact, they're ramming their little heads against my door as we speak. And I really have a conundrum here because if I let them in, they go behind my console and probably throw me off the air, ripping and chewing and running on wires. And if I don't let them in, all I hear is bang, bang, bang, bang, trying to get in. They don't understand that every now and then I have to disappear in a room and work.
 
 [01:35:09] Caller 6 (Lewis):  
-Isn't there some way you can kind of cat-proof things in the control room to where you can interact with them.
+Isn't there some way you can kind of cat-proof things in the control room to where you can interact with them?
 
 [01:35:18] Art Bell:  
 I don't mean to laugh, but if you've ever seen the wires that trans, that they're going back and forth. Even if something goes wrong, even I have a very difficult time tracing it out, and it's not documented. It's been built up over many years with changes here and changes there. So the answer to your question is...
