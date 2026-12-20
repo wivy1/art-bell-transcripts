@@ -41,7 +41,7 @@ Oh, what year? I'm sorry. You know, I think it was probably '95.
 I was young. Yeah. Okay. All right. So you're really good at this. I know. I guess the first good question is why do we dream?
 
 [00:07:14] Gillian Holloway:  
-Well, there are a couple of things that we assume about dreaming. One is that we dream to prepare ourselves for whatever is coming next in life. There is a there's a developmental aspect, a preparation aspect. That's why there's a lot of skill rehearsal, and a lot of sort of future escapes in our dreams. So that's one thing that's going on.
+Well, there are a couple of things that we assume about dreaming. One is that we dream to prepare ourselves for whatever is coming next in life. There is a there's a developmental aspect, a preparation aspect. That's why there's a lot of skill rehearsal, and a lot of sort of futurescapes in our dreams. So that's one thing that's going on.
 
 [00:07:38] Art Bell:  
 Are you? Excuse me. I'm sorry. Are you alluding to the next life?

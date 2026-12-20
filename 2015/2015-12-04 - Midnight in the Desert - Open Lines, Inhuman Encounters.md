@@ -514,7 +514,7 @@ No?
 They told me the medicine that they had me on, which is painkillers, could not cause hallucinations. They had me whisked in for surgery, and those discs were removed that following November.
 
 [00:37:01] Art Bell:  
-I didn't even have the. Ho ho ho ho ho! So now you're putting the caper on it. You're saying, all right, so those the doctor realized the discs did have something to do with your encounter and had them removed.
+I didn't even have the. Ho ho ho ho ho! So now you're putting the capper on it. You're saying, all right, so the doctor realized the discs did have something to do with your encounter and had them removed.
 
 [00:37:18] Caller 5 (Steve):  
 They took them out and they fused my neck at those two locations. I told the pain management specialist this. It was my spinal surgeon who got the authorization in no time flat for the surgery after I had told them that at pain management.

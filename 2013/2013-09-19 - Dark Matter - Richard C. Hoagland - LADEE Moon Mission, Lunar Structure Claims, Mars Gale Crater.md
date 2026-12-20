@@ -2112,7 +2112,7 @@ Well? It is sitting on a bunch of like flagstones. Very good. That's
 That's what I said.
 
 [02:16:56] Richard C. Hoagland:  
-Terrace are the lowest area of the crater it could reach in the last year. It's going to go to the mountain, you know, in the next year. But they sent it to the lowest place because that's, of course, as you're going to see when you read part one and part two of my Curiosity expose on Enterprise on `enterprisemission.com` called It Only Takes One White Crow. You know this old adage, saying right?
+Terrace are the lowest area of the crater it could reach in the last year. It's going to go to the mountain, you know, in the next year. But they sent it to the lowest place because that's, of course, as you're going to see when you read part one and part two of my Curiosity expose on Enterprise on `enterprisemission.com` called It Only Takes One White Crow. You know this old Apache saying, right?
 
 [02:17:23] Art Bell:  
 Not really.
