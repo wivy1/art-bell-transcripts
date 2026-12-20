@@ -872,7 +872,7 @@ Oh, you know what, gentlemen, gentlemen, doctor, hold tight. We're in a break. I
 The ionosphere disturbs the signal to begin with.
 
 [00:52:44] Art Bell:  
-Hold it right there, gentlemen. I have to break. This is radio. I have to deal with time. This is midnight.
+Hold it right there, gentlemen. I have to break. This is radio. I have to deal with time. This is Midnight.
 
 [00:53:58] Ross Mitchell (recording):  
 Coming to you at the speed of light in the darkness. This is Midnight in the Desert with Art Bell. Now, here's Art.

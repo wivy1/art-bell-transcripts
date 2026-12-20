@@ -1224,7 +1224,7 @@ All right, so you. I'll tell you what. You contact me privately, email something
 Want to take a ride?
 
 [01:13:50] Art Bell:  
-Yes, indeed. All right. Well, listen. Thank you very much for the call. On my time traveler line, they're all ringing. Everything in here is lit up like a Christmas tree. Remember, ArtBell51. That's my Twitter, ArtBell51. Maybe toward the bottom of the hour, I'm going to go on Periscope. So this is midnight.
+Yes, indeed. All right. Well, listen. Thank you very much for the call. On my time traveler line, they're all ringing. Everything in here is lit up like a Christmas tree. Remember, ArtBell51. That's my Twitter, ArtBell51. Maybe toward the bottom of the hour, I'm going to go on Periscope. So this is Midnight.
 
 [01:15:38] Ross Mitchell (recording):  
 Take a walk on the wild side of midnight. From the kingdom of Nye, this is Midnight in the Desert with Art Bell. Please call the show at 1-952-225-5278. That's 1-952-CALL-ART.
