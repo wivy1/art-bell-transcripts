@@ -79,10 +79,10 @@ Right.
 Where is Coulee City, please?
 
 [00:07:49] Caller 1:  
-Coulee City is about halfway between Ellensburg and Spokane, and about 50 miles north of Interstate 90, right above Moses-
+Coulee City is about halfway between Ellensburg and Spokane, and about 50 miles north of Interstate 90, right above Moses Lake.
 
 [00:07:57] Art Bell:  
-No, I'm not great with all this, but Ellensburg is central Washington. 
+Now, I'm not great with all this, but Ellensburg is central Washington. 
 
 [00:08:01] Caller 1:  
 Right.
