@@ -742,7 +742,7 @@ So you've got that sort of thing going on, but it's clear that this investigatio
 All right, based on all your years of research, Kevin, do you think that the aliens or whoever they are are here to, in some way, harm us in the long run, or do you think they are here to help us? There are many who believe they're here to help us.
 
 [01:28:13] Kevin D. Randle:  
-I don't. I don't think it's either. I think they're just here to see what's going on and study the course of our civilization, see where we're going. I see nothing to suggest they're hostile, unless you subscribe to David Jacobs' theory that they're interbreeding with us and creating a race of hybrids for some nefarious purpose.
+I don't think it's either. I think they're just here to see what's going on and study the course of our civilization, see where we're going. I see nothing to suggest they're hostile, unless you subscribe to David Jacobs' theory that they're interbreeding with us and creating a race of hybrids for some nefarious purpose.
 
 [01:28:37] Art Bell:  
 Well, I hate to say it, Kevin, but I think I do.

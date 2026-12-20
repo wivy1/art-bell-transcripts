@@ -713,7 +713,7 @@ Sure.
 Sure. Just because Jeffrey got us there, if you woke up one morning and you turned on the radio and TV and there were those kind of messages and a zombie apocalypse had begun, and no matter what the cause, how would you handle it?
 
 [01:06:19] Caller 1:  
-Well, my TV went in the dumpster a long time ago. We're using the upper and lower sidebands and just being on the road. I do drive a truck. I handle it every day, Art. And the way I handle it is just by the power of love is stronger. Love has never slept. Never love never will sleep. And there's a lot of evil out there, and zombies is part of the evil. So be it.
+Well, my TV went in the dumpster a long time ago. We're using the upper and lower sidebands and just being on the road. I do drive a truck. I handle it every day, Art. And the way I handle it is just by the power of love is stronger. Love has never slept. Love never will sleep. And there's a lot of evil out there, and zombies is part of the evil. So be it.
 
 [01:06:39] Art Bell:  
 Well, okay. So without a television, if you didn't happen to have the sideband radio on, you're going to be one of the first ones to go down, right?

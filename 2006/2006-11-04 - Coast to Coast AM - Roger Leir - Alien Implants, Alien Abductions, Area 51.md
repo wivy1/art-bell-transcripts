@@ -761,7 +761,7 @@ Really?
 Sometimes there's a conscious memory of something being put in by some entity, some intelligence from elsewhere, which is the term that I've been using lately. I don't know.
 
 [01:25:38] Art Bell:  
-And are they normally correct about where? In other words, if somebody comes to you and says, "Look, I think I've got an object that's been I was abducted, or I think I was abducted, and there's an object in my arm or my ear. Let's say I don't know. Are they normally correct about where?
+And are they normally correct about where? In other words, if somebody comes to you and says, "Look, I think I've got an object that's been I was abducted, or I think I was abducted, and there's an object in my arm or my ear," let's say. I don't know. Are they normally correct about where?
 
 [01:25:55] Roger Leir:  
 Well, and again, in order to do this on a scientific basis, you just have to establish a certain set of criteria and protocols. We don't do anything unless they can prove to me satisfactorily that they have an object, which means that they not only have to suspect where it is, but they have to show me where it is on an X-ray, a CAT scan, or an MRI. Otherwise, it's not my bailiwick.

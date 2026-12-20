@@ -655,7 +655,7 @@ So tell me, sir, the world of CB these days has it become more polite, or has it
 If you want to get to the polite, you go over to up above channel forty.
 
 [00:40:30] Art Bell:  
-All right, you know I can't. I can't honestly talk to you in all good faith. My brothers out there are listening.
+All right, you know I can't honestly talk to you in all good faith. My brothers out there are listening.
 
 [00:40:39] Caller 6:  
 I know, but I have a love for both areas of the spectrum. We'll just put it that way.
