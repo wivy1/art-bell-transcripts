@@ -668,7 +668,7 @@ That one we have. How long it lasted or how long it lived is a matter of conject
 Well, either way, if if if this is true, then through various means, including autopsy, and a lot more, we know an awful lot about these beings.
 
 [01:16:15] Tom Carey:  
-Well, we know we know what they looked like. We know where they were taken. In fact, one of the witnesses at the site, this is before it was removed to the hospital. His family asked him, "Well, did it talk to you? Did it speak to you?" And said yes. But in my head, you know, he didn't say anything about mental telepathy or anything like that. He he just said that the being talked to him in his head, and that that it told him not to worry, that it was all right, that there was nothing that he could do, that you know, he was he he was accepting his fate, something like that.
+Well, we know we know what they looked like. We know where they were taken. In fact, one of the witnesses at the site, this is before it was removed to the hospital. His family asked him, "Well, did it talk to you? Did it speak to you?" And he said yes. But in my head, you know, he didn't say anything about mental telepathy or anything like that. He he just said that the being talked to him in his head, and that that it told him not to worry, that it was all right, that there was nothing that he could do, that you know, he was he he was accepting his fate, something like that.
 
 [01:16:54] Art Bell:  
 God. In other words, he he knew he was going to die.
