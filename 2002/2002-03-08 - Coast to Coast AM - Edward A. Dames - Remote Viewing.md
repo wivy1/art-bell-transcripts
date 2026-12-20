@@ -84,49 +84,49 @@ Okay.
 [00:27:44] Art Bell:  
 You never know. Thank you very much. Maybe. Could it be? Could it be a beacon? That was designed to be found. That we have been just putting off to some sort of a natural phenomena, weird, totally weird, but unknown. Well, now they really don't know. All of their words, beacon, ET, all of the words used on the on the NASA website. West of the Rockies, you're on the air. Hello.
 
-[00:28:18] Caller 3 (Marie):  
+[00:28:18] Caller 3 (Maureen):  
 Hi, Art.
 
 [00:28:20] Art Bell:  
 Hello.
 
-[00:28:20] Caller 3 (Marie):  
-Hi, this is Marie from San Diego.
+[00:28:20] Caller 3 (Maureen):  
+Hi, this is Maureen from San Diego.
 
 [00:28:22] Art Bell:  
 Yes.
 
-[00:28:22] Caller 3 (Marie):  
+[00:28:22] Caller 3 (Maureen):  
 Hi again. I I watched the Maury Povich show today, and they were talking about ghosts.
 
 [00:28:28] Art Bell:  
 Oh.
 
-[00:28:28] Caller 3 (Marie):  
+[00:28:28] Caller 3 (Maureen):  
 And I think yes, and and they they did some EVP.
 
 [00:28:33] Art Bell:  
 Oh, did they?
 
-[00:28:34] Caller 3 (Marie):  
+[00:28:34] Caller 3 (Maureen):  
 Yes, and I I I taped the show and I put transferred it onto my cassette tape.
 
 [00:28:40] Art Bell:  
 Right.
 
-[00:28:41] Caller 3 (Marie):  
+[00:28:41] Caller 3 (Maureen):  
 And would you like to hear some of it?
 
 [00:28:43] Art Bell:  
 Oh no, you're not allowed to play it over the air. Those things, dear, are copyrighted, so we we couldn't play it without their permission.
 
-[00:28:50] Caller 3 (Marie):  
+[00:28:50] Caller 3 (Maureen):  
 Oh yeah.
 
 [00:28:51] Art Bell:  
 How was it? Pretty good EVP?
 
-[00:28:53] Caller 3 (Marie):  
+[00:28:53] Caller 3 (Maureen):  
 Yeah.
 
 [00:28:54] Art Bell:  

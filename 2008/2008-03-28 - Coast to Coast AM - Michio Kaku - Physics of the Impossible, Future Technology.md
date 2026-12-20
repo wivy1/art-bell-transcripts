@@ -280,7 +280,7 @@ Dropping down.
 I see.
 
 [00:31:26] Caller 6 (Nick):  
-And you know, ethanol fueling the demand for corn right now. If they drop the subsidies, the ethanol market will drop out on buying corn, and the farmers that are taking out huge loans right now are going to go bankrupt, and that's going to totally shoot the economy.
+And you know, ethanol is fueling the demand for corn right now. If they drop the subsidies, the ethanol market will drop out on buying corn, and the farmers that are taking out huge loans right now are going to go bankrupt, and that's going to totally shoot the economy.
 
 [00:31:43] Art Bell:  
 I see. So first, it's people's homes, and then it's going to be the farms, and then it's going to be our tummies.

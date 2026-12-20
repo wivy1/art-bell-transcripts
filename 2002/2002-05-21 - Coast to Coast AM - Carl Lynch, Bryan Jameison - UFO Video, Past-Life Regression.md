@@ -277,157 +277,157 @@ And the other point I'd like to make is, we're living in a society where there s
 [00:34:16] Art Bell:  
 Well, right now it is, sir. But that's one of the things that we could lose. That's one of the things we could lose if we continue with present policy, which is to give out colors of warnings of you know conditioned green red orange yellow whatever. If we just continue in this on this road, we're going to start to lose our freedoms. And you can argue, you can sit out there all day and all night if you want to, and argue that that's exactly what the government wants. And I know that a lot of people will argue that fine. Doesn't really matter. Fact of the matter is, one way or the other, we will lose our freedoms because we'll be trading it for security. And that means that a large part of the Fourth Amendment, for sure, perhaps even some of the First Amendment and the other amendments and protections that we enjoy are going to dry up and blow away because that's the only way, short of what I'm talking about, that we'll be able to protect ourselves or even try to protect ourselves, but it's cowering down and it's going to be an invasion of the Constitution, and I'm not prepared to see that occur. So I'd much rather blow the hell out of them. We can blow things up much much better than they can, and so we should begin doing that. That's my opinion. West of the Rockies, you're on the air. Hello.
 
-[00:35:41] Caller 2 (Marie):  
+[00:35:41] Caller 2 (Maureen):  
 Hi, Art.
 
 [00:35:42] Art Bell:  
 Hello there.
 
-[00:35:43] Caller 2 (Marie):  
-Hi, it's Marie from San Diego. Yes. Hi, nice to talk to you again.
+[00:35:43] Caller 2 (Maureen):  
+Hi, it's Maureen from San Diego. Yes. Hi, nice to talk to you again.
 
 [00:35:46] Art Bell:  
 I'm glad you're here. What's up?
 
-[00:35:48] Caller 2 (Marie):  
+[00:35:48] Caller 2 (Maureen):  
 Thank you. Tomorrow night they're going to be showing David Blaine's Vertigo tomorrow night at 10 o'clock.
 
 [00:35:54] Art Bell:  
 Really?
 
-[00:35:54] Caller 2 (Marie):  
+[00:35:54] Caller 2 (Maureen):  
 Yeah. Are you going to watch it?
 
 [00:35:56] Art Bell:  
 His levitation.
 
-[00:35:58] Caller 2 (Marie):  
+[00:35:58] Caller 2 (Maureen):  
 Yeah. Well, he's going to be on top of a building. Then I think it's going to somehow fall down.
 
 [00:36:03] Art Bell:  
 He's going to be on top of a building, and what?
 
-[00:36:06] Caller 2 (Marie):  
+[00:36:06] Caller 2 (Maureen):  
 Oh, he's standing on this little thing they showed in the commercial, and I guess he's going to be standing up there for a long. Oh, I don't know. He's going to be standing up there for a long time, and somebody's going to drop down the building. He's going to fall off. No net or anything. He's going to.
 
 [00:36:22] Art Bell:  
 How big a building?
 
-[00:36:26] Caller 2 (Marie):  
+[00:36:26] Caller 2 (Maureen):  
 I don't know. It's like an ordinary office building.
 
 [00:36:31] Art Bell:  
 You mean many, many stories up?
 
-[00:36:33] Caller 2 (Marie):  
+[00:36:33] Caller 2 (Maureen):  
 I think yeah.
 
 [00:36:34] Art Bell:  
 So then he's going to die, huh?
 
-[00:36:36] Caller 2 (Marie):  
+[00:36:36] Caller 2 (Maureen):  
 I don't know.
 
 [00:36:37] Art Bell:  
 Well, I mean, if you, does he have a parachute?
 
-[00:36:41] Caller 2 (Marie):  
+[00:36:41] Caller 2 (Maureen):  
 No.
 
 [00:36:42] Art Bell:  
 So they're saying he's going to somehow safely go from the top of the building, fall off it and not get hurt. Is that the idea?
 
-[00:36:50] Caller 2 (Marie):  
+[00:36:50] Caller 2 (Maureen):  
 Yeah. Have you gotten emails for it?
 
 [00:36:53] Art Bell:  
 No.
 
-[00:36:54] Caller 2 (Marie):  
+[00:36:54] Caller 2 (Maureen):  
 No. No.
 
 [00:36:55] Art Bell:  
 It sounds like he's going to die.
 
-[00:36:57] Caller 2 (Marie):  
+[00:36:57] Caller 2 (Maureen):  
 Because they said in the commercial it's going to be live, except on the West Coast.
 
 [00:37:01] Art Bell:  
 Live. You mean the video is going to be live, or the transmission will be live?
 
-[00:37:07] Caller 2 (Marie):  
+[00:37:07] Caller 2 (Maureen):  
 Yeah.
 
 [00:37:08] Art Bell:  
 And maybe it'll be a video of David Blaine dying.
 
-[00:37:11] Caller 2 (Marie):  
+[00:37:11] Caller 2 (Maureen):  
 Maybe.
 
 [00:37:13] Art Bell:  
 Well, I guess for David's sake, I hope he can do it.
 
-[00:37:17] Caller 2 (Marie):  
+[00:37:17] Caller 2 (Maureen):  
 Yeah.
 
 [00:37:18] Art Bell:  
 If he can, that certainly will be rather impressive, won't it?
 
-[00:37:21] Caller 2 (Marie):  
+[00:37:21] Caller 2 (Maureen):  
 Yeah.
 
 [00:37:22] Art Bell:  
 They say a human body hitting the street at not quite a terminal velocity sounds a little like a watermelon.
 
-[00:37:29] Caller 2 (Marie):  
+[00:37:29] Caller 2 (Maureen):  
 Yeah.
 
 [00:37:30] Art Bell:  
 Getting squished.
 
-[00:37:32] Caller 2 (Marie):  
+[00:37:32] Caller 2 (Maureen):  
 I wonder how he's going to do it tomorrow, huh?
 
 [00:37:34] Art Bell:  
 Ah, me too. Any anything else, hon?
 
-[00:37:36] Caller 2 (Marie):  
+[00:37:36] Caller 2 (Maureen):  
 Yes. And this and the catalog called Things You Never Knew Existed. We, when you had that open lines about invisibility.
 
 [00:37:46] Art Bell:  
 Oh, oh, oh, oh, oh! Let me tell you, let me tell you. You know what's coming up?
 
-[00:37:53] Caller 2 (Marie):  
+[00:37:53] Caller 2 (Maureen):  
 What?
 
 [00:37:53] Art Bell:  
 On Friday.
 
-[00:37:55] Caller 2 (Marie):  
+[00:37:55] Caller 2 (Maureen):  
 Huh.
 
 [00:37:55] Art Bell:  
 Ah, the, ah, the gal who wrote that whole thing that I read, ah, Donna, ah, Donna Good Higbee.
 
-[00:38:03] Caller 2 (Marie):  
+[00:38:03] Caller 2 (Maureen):  
 Uh huh.
 
 [00:38:03] Art Bell:  
 Is going to be on the program. Ah, that's actually coming up Thursday, not Friday. Thursday night, Friday morning. Okay. Donna Good Higbee on human invisibility, spontaneous human invisibility.
 
-[00:38:14] Caller 2 (Marie):  
+[00:38:14] Caller 2 (Maureen):  
 Oh, that's good, because from this catalog, I bought this book called "Invisibility and Levitation."
 
 [00:38:19] Art Bell:  
 We've had a really hard time tracking her down,
 
-[00:38:22] Caller 2 (Marie):  
+[00:38:22] Caller 2 (Maureen):  
 Yeah.
 
 [00:38:23] Art Bell:  
 But we found her. Yeah, she wrote this incredible piece, and she's got a lot more. So she's going to actually tell us the stories that she knows about regarding spontaneous human invisibility.
 
-[00:38:35] Caller 2 (Marie):  
+[00:38:35] Caller 2 (Maureen):  
 Oh, cool! Yeah, because in this book here, there's also has prayers on how to make how to become invisible, and there's people that tells of people who be who has become invisible a long long time ago, and they also include a spell and a section here on how to levitate, and it's a really unique book.
 
 [00:38:58] Art Bell:  

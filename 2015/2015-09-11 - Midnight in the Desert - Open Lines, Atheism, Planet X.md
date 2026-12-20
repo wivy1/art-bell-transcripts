@@ -1594,7 +1594,7 @@ Well, no, but having said that. There is obvious evidence of these satanists get
 Yes, it was Father Malachi Martin who said that he believed that the influence of Satan is up 800% in Europe.
 
 [01:22:05] Caller 21 (Michael):  
-And then there is the born again, not sorry, these New Age people that are getting weird. The more exposure they get. Now I'm confused because I don't know where to stand. I was brought up as a Catholic and left it at fifteen years old when I discovered I was being conditioned, not educated. But over the years, I've learned that there is a spiritual dimension behind us all. Now, what I'd like to say to your guy is a is a is a rabid atheist, and none of us, any anybody over twenty years old, can't turn around and say, "Excuse me, but it isn't something bigger than all of us out there." I I'm an atheist because they can't hang me.
+And then there is these born-again, no, sorry, these New Age people that are getting weird the more exposure they get. Now I'm confused because I don't know where to stand. I was brought up as a Catholic and left it at fifteen years old when I discovered I was being conditioned, not educated. But over the years, I've learned that there is a spiritual dimension behind us all. Now, what I'd like to say to your guy is a is a is a rabid atheist, and none of us, any anybody over twenty years old, can't turn around and say, "Excuse me, but it isn't something bigger than all of us out there." I I'm an atheist because they can't hang me.
 
 [01:23:03] Art Bell:  
 No, wait a minute. Earlier, you said you were confused.

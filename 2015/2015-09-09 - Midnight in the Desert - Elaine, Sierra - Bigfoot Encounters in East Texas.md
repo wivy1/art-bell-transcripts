@@ -1676,7 +1676,7 @@ Food, why move? That's right.
 All right.
 
 [02:10:50] Caller 16 (Aaron):  
-Why move? Well, one thing I want to say before before you drop me here, it's nice having you back on the air, Art. I got a chance to talk to you right after I right after I upgraded from a technician to a to a general. Oh, you're in. It's nice to have you back on the air and hope to hope to catch you over on eighty or forty meters sometime.
+Why move? Well, one thing I wanted to say before you drop me here, it's nice having you back on the air, Art. I got a chance to talk to you right after I upgraded from a Technician to a General. Oh, you're in. It's nice to have you back on the air and hope to catch you over on eighty or forty meters sometime.
 
 [02:11:10] Art Bell:  
 All right, my friend. Thanks, Aaron.

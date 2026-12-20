@@ -107,7 +107,13 @@ That's right. And well, and one thing that's really interesting is that NEAR Sho
 What a great memorial to Dr. Shoemaker, huh?
 
 [00:14:30] Linda Moulton Howe:  
-Oh, she and I, Dr. McFadden and I, were talking about this. I had interviewed him when those 21 objects slammed into Jupiter. I was at the Space Telescope Institute, and he was thrilled with being able to explore in the solar system from a geologist's point of view. And she had known Dr. Shoemaker, and she said that what we accomplished in the last five years, culminating this week on Eros,
+Oh, she and I, Dr. McFadden and I, were talking about this. I had interviewed him when those 21 objects slammed into Jupiter. I was at the Space Telescope Institute, and he was thrilled with being able to explore in the solar system from a geologist's point of view. And she had known Dr. Shoemaker, and she said that what we accomplished in the last five years, culminating this week on Eros, would have thrilled him.
+
+[00:15:10] Art Bell:  
+You said it took photographs right until it impacted, right?
+
+[00:15:14] Linda Moulton Howe:  
+That's right, the very last one.
 
 [00:15:45] Linda Moulton Howe:  
 It would be great if NEAR could get up on little wheels now and roll around, but unfortunately, it is stuck there. There is one interesting thing when you talk about some of these mysterious there's structures. For example, there is two or three photographs. They're also at `earthfiles.com`, in which it looks like squares cut in the asteroid. And she and I talked about it. She said that on our planet there is a square crater, an impact crater from some time in the distant Earth past. And the analysis is that the reason why it's square instead of circular has to do with the crystal structure of hard rock as opposed to soft. If it's something that would go into softer sedimentary, it may look like a circle. But if it goes into hard rock, it's going to fracture in these odd square-like ninety-degree patterns. Well, there's several of these square-like depressions on Eros, and they have a lot of close-up photographic analyses that they're going to do because there's so many photographs.

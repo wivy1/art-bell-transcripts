@@ -1220,10 +1220,10 @@ Where did you get this photograph?
 The photograph was on the Mars Pathfinder website.
 
 [01:52:54] Art Bell:  
-I heard you say that, but you personally pulled it from that
+I heard you say that, but you personally pulled it from that site?
 
 [01:52:57] Richard C. Hoagland:  
-Site, downlinked it, downloaded it to hard drive and to floppy, and its number is 81977_full.jpg. Okay. That was its official catalog number, and we've listed it over and over again on our website at Enterprise, so people have no question this is an official NASA image.
+Downlinked it, downloaded it to hard drive and to floppy, and its number is 81977, underline, full, F-U-L-L, dot J-P-G. Okay. That was its official catalog number, and we've listed it over and over again on our website at Enterprise, so people have no question this is an official NASA image.
 
 [01:53:22] Art Bell:  
 All right, there is no other high resolution photograph or any other photograph that shows what we see in this photograph. Is that correct?

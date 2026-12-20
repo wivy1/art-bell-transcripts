@@ -526,10 +526,10 @@ Yes.
 And part of what we're seeing is not a recession or the beginning of a depression. It's a freeze up where people can't price assets or trade with each other because they can't trust each other and they can't trust each other's accountants and they can't trust each other's lawyers.
 
 [01:11:15] Art Bell:  
-No, that includes the banks, right? The banks are not trusting each other,
+No, that includes the banks, right? The banks are not trusting each other.
 
 [01:11:18] Catherine Austin Fitts:  
-Right? But the reason they're not trusting each other is because they're not trustworthy. And so the freeze up is an example of markets working. The market is saying, unless you behave, you know, because we've gone for decades saying, look, we can maintain the respectability of the system and get away with this fraud, and the fraud grows and grows and grows, and at some point it we hit a tipping point, and it imperils the system. And what the system has said is, okay, we've crossed the Rubicon. You know, we've hit the tipping point, and now we're going to have to figure out how to change.
+Right. But the reason they're not trusting each other is because they're not trustworthy. And so the freeze up is an example of markets working. The market is saying, unless you behave, you know, because we've gone for decades saying, look, we can maintain the respectability of the system and get away with this fraud, and the fraud grows and grows and grows, and at some point it we hit a tipping point, and it imperils the system. And what the system has said is, okay, we've crossed the Rubicon. You know, we've hit the tipping point, and now we're going to have to figure out how to change.
 
 And the opportunity is, in fact, that if you look at the waste and the suboptimization in the economy, in the system, it's huge because we have basically, I mean, we have been carrying around an 800-pound gorilla on our back in every community, in every household, in this country, all over the world. And you know, this is a planet that is being, you know, steadily harvested by organized crime, fraud, and warfare. And the economic loss or drain or tax, if you will, is absolutely enormous. And we've put off facing it.
 

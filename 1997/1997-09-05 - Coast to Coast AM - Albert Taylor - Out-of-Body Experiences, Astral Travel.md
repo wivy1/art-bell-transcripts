@@ -344,7 +344,7 @@ It's supposed to be my son. I wouldn't doubt it.
 Well, but in the movie though.
 
 [00:47:10] Albert Taylor:  
-As long as they don't play the Psycho music, you know. You know what I did is is I did write in some scenes in the screenplay for the person who was looking for that kind of thing.
+As long as they don't play the Psycho music, you know. Yeah, I wouldn't doubt it. You know what I did is I did write in some scenes in the screenplay for the person who was looking for that kind of thing.
 
 [00:47:29] Art Bell:  
 Oh, you did?

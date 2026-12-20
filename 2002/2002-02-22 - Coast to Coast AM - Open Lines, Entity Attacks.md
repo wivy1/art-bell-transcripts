@@ -72,25 +72,25 @@ And at that very moment, I woke up. It was in the same position, you know, in th
 [00:22:35] Art Bell:  
 All right, well you and you now have that is some story, sir. As you know, young teenage girls give off an incredible amount of psychic energy. We've learned that in program after program from expert after expert associated with poltergeist activity and all kinds of things. But that was a new one. East of the Rockies, you are on the air. Good morning.
 
-[00:23:03] Caller 2 (Mike):  
+[00:23:03] Caller 2:  
 Oh, good morning, Art.
 
 [00:23:05] Art Bell:  
 Yes, sir. Where are you?
 
-[00:23:06] Caller 2 (Mike):  
-Mike from Cleveland.
+[00:23:06] Caller 2:  
+I'm from Cleveland.
 
 [00:23:07] Art Bell:  
 Cleveland. All right. Fine. Yes, sir.
 
-[00:23:09] Caller 2 (Mike):  
-I'm going to talk. Let's go talk about global warming.
+[00:23:09] Caller 2:  
+I'm the one who's going to talk about global warming.
 
 [00:23:12] Art Bell:  
 Global warming. Yes.
 
-[00:23:13] Caller 2 (Mike):  
+[00:23:13] Caller 2:  
 It's a half truth because I went through the fifties, the same age as me. I'm going to be fifty-two this year, and it's snowing outside now. I don't understand it, Art, on this planet.
 
 [00:23:27] Art Bell:  

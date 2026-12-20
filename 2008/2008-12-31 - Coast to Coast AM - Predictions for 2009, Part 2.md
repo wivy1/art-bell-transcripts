@@ -2695,7 +2695,7 @@ Okay. Is that going to be a seismic event only, or is it going to be volcanic?
 I think it's going to be a combination of both. I've had a gut feeling for the last week, and I think it's going to be both, especially after all the seismic activity that they've had here lately.
 
 [02:08:56] Art Bell:  
-No, that's not good news. I surely appreciate the call, and I hope you're dead wrong. But you're not the you know you're now about is it the second or third person to be predicting something happening in Yellowstone that of course would not be good. Wild card line. You're on the air. Good morning.
+No, that's not good news. I surely appreciate the call, and I hope you're dead wrong. But you're now about, is it the second or third person to be predicting something happening in Yellowstone that of course would not be good. Wild card line. You're on the air. Good morning.
 
 [02:09:20] Caller 46 (Karen):  
 Good morning, Art. This is Karen in Houston. It's good to hear your voice.

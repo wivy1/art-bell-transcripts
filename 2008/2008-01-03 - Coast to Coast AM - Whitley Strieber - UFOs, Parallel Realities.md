@@ -912,7 +912,7 @@ Absolutely. So there could be, they could be pouring down a hole, down a rabbit 
 Oh yeah, but even in this well organized, well policed society, at least by comparison, people disappear all the time. Never heard from again, Whitley.
 
 [01:32:49] Whitley Strieber:  
-Oh, all the time. And you know, you think to yourself, in many of these cases, you know, you look at it, and the guy is someone who's up to their ears in debt, or you know, having terrible family problems, and you figure, well, they just walked out on their life.
+Oh, all the time. All the time. And you know, you think to yourself, in many of these cases, you know, you look at it, and the guy is someone who's up to their ears in debt, or you know, having terrible family problems, and you figure, well, they just walked out on their life.
 
 [01:33:05] Art Bell:  
 Well, I'm sure there is some of that,
@@ -1472,7 +1472,7 @@ Prior to now?
 Yes.
 
 [02:27:27] Whitley Strieber:  
-Well, there's a very interesting book by Jacques Vallée called Passport to Magonia, where it's out of print now, I think, but if you might be able to find a copy of it, a used bookstore, where he traces instances of apparent of this being present for hundreds, maybe even thousands of years, and he says that the old fairy faith of Northern Europe is a different way of looking at what we now call the Greys.
+Well, there's a very interesting book by Jacques Vallée called Passport to Magonia, where it's out of print now, I think, but if you might be able to find a copy of it at a used bookstore, where he traces instances of apparent of this being present for hundreds, maybe even thousands of years, and he says that the old fairy faith of Northern Europe is a different way of looking at what we now call the Greys.
 
 [02:28:05] Caller 13 (Kevin):  
 Great.
