@@ -1229,10 +1229,16 @@ Butterfly man. Okay, this is a very interesting caller from Utah, and we're not 
 Okay, well, gee, you know, I get any number of calls like that, but let's listen.
 
 [01:01:38] 911 Call (recording):  
-Okay, mostly you people are a bunch of bulls**t, but if you'd like I could do something that's really worthwhile, get it on TV, onto the TV news stations at 6 o'clock and let the public know where in the hell all these butterflies came from today. Is that clear enough? Butterflies? Yes. Where did they come from? Where did they come from? Do you have a problem that police officers can help you with, sir? What's that? You can't do it. Goodbye.
+Okay, mostly you people are a bunch of bulls**t, but if you'd like I could do something that's really worthwhile, get it on TV, onto the TV news stations at 6 o'clock and let the public know where in the hell all these butterflies came from today. Is that clear enough? Butterflies? Yes. Where did they come from? Where did they come from? Do you have a problem that police officers can help you with, sir? What's that?
+
+Hell no. I just want to know, and so does everybody else, where did all the butterflies come from today? Do you know? Little butterflies that fly through the air.
+
+I have no idea, sir.
+
+Well, get on TV news people and tell them they're supposed to know. But try and get in. Try and get into a news station. You can't do it. You can't do it. Goodbye.
 
 [01:02:39] Leland Gregory:  
-Why they don't let someone like that into a TV news station now, don't you argue?
+I wonder why they don't let someone like that into a TV news station now, don't you, Art?
 
 [01:02:55] Art Bell:  
 That guy was obviously at the end of his rope. He'd been seeing butterflies all day. Nobody would talk about it, and he couldn't get through to TV. So, of course, 911. You can always get through to 911.

@@ -1696,7 +1696,7 @@ I. This is the first time I've said this out loud, but I've always known for a l
 You know, I'm not one to give you advice in this area. I think that a lot of us since that time have been losing sleep and have been kind of empaths as well. I perhaps you are to a greater extent. Trust me, sir, when I tell you, I'm no expert in this area, far from it. So I would not endeavor to give you advice.
 
 [02:07:35] Caller 25:  
-Right. Well, being you know being here in the South, as it were, it's kind of you know. Like I said, this is the first time I've even never said this out loud. I mean, I've always it's coming handy in things like going to clubs and things like that and meeting women and all that. But it's always been self-serving, and now it's to a point to where I just you know I just want it to stop, you know, and or at least you know settle down some.
+Right. Well, being you know being here in the South, as it were, it's kind of you know. Like I said, this is the first time I've even ever said this out loud. I mean, I've always it's coming handy in things like going to clubs and things like that and meeting women and all that. But it's always been self-serving, and now it's to a point to where I just you know I just want it to stop, you know, and or at least you know settle down some.
 
 [02:08:00] Art Bell:  
 You have power over women.

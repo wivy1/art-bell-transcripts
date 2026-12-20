@@ -199,7 +199,7 @@ It certainly is. Hi, everybody. I'm Art Bell. Engrossed right up until program t
 Back now to David Scott. And, David, I would say that life after death or the possibility of it has been an abiding, deep interest of mine. It's one of the things that provoked this program, and I would ask you how you know. You, you apparently know. So how do you know? What proof would you cite, the best proof that exists that there is life after death, that there are these planes of existence, that we do come back again?
 
 [00:23:48] David Scott:  
-Well, you know, aside from the fact of the many accounts, for instance, Dr. Raymond Moody's studies in his book "Life After Life" and "More Life After Life," and other credible people such as Dr. George Ritchie, who in his book "Return from Tomorrow." My own personal experiences. Not that I have to say right at the beginning. I myself have never had a near-death experience, but I've had many experiences dealing with the spirit. Personal experiences of the nature of you can't deny them.
+Well, you know, aside from the fact of the many accounts, for instance, Dr. Raymond Moody's in-depth studies in his book "Life After Life" and "More Life After Life," and other credible people such as Dr. George Ritchie, who in his book "Return from Tomorrow." My own personal experiences. Not that I have to say right at the beginning. I myself have never had a near-death experience, but I've had many experiences dealing with the spirit. Personal experiences of the nature of you can't deny them.
 
 And as for myself, I know that there is a life after death. That there is something far more greater waiting for the human being than people can ever possibly imagine in their, in their hearts or minds.
 

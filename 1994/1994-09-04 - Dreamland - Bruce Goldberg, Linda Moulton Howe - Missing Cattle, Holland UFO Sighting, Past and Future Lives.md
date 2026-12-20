@@ -1367,7 +1367,7 @@ If you are to be reincarnated, how come abortion is considered such a big issue 
 [01:56:53] Bruce Goldberg:  
 Abortion is considered a big issue. Has nothing to do with really a reincarnation. It's a issue because it's an issue. As as is gun control as is everything else in the world I can think of.
 
-It's simply an issue that has been based upon society's mentality. Religion has a lot to do with it. You know there is a correlation between this country's belief, which is only 40% reincarnation, and the theological systems, which which do not like the belief in reincarnation, even though it's a part of all religions, because it conflicts with the self interests of if you believe in reincarnation, what do you need a church for? You see, so it's simply a political issue, or it's a- it has nothing to do with the reality of the universe's function.
+It's simply an issue that has been based upon society's mentality. Religion has a lot to do with it. You know there is a correlation between this country's belief, which is only 40% reincarnation, and the theological systems, which do not like to believe in reincarnation, even though it's a part of all religions, because it conflicts with the self interests of if you believe in reincarnation, what do you need a church for? You see, so it's simply a political issue, or it's a- it has nothing to do with the reality of the universe's function.
 
 [01:57:32] Art Bell:  
 It might be interesting, though, to ask: Is abortion then, Doctor, just sort of another karmic another karmic trail, I guess. It's a good question.
@@ -1379,15 +1379,15 @@ It's actually a karmic choice. If you- let's say that you're about to reincarnat
 It's kind of a karmic crap out, really.
 
 [01:58:07] Bruce Goldberg:  
-Yeah, sort of like you know you just go like ace out here, okay? So what happens? Well, the soul's energy will just simply say, "Okay, I can't be with that family now." You could always reincarnate the next time she has a fetus that maybe isn't aborted, or you could just choose a different family and just maybe wait a few years or a few decades. The soul cannot be destroyed once you create energy. You can't either lower it nor can you destroy it. It's there for eternity.
+Yeah, sort of like you know you just go like ace out here, okay? So what happens? Well, the soul is energy. It will just simply say, "Okay, I can't be with that family now." You could always reincarnate the next time she has a fetus that maybe isn't aborted, or you could just choose a different family and just maybe wait a few years or a few decades. The soul cannot be destroyed once you create energy. You can't either lower it nor can you destroy it. It's there for eternity.
 
 [01:58:30] Art Bell:  
 So then, in a lot of ways, if you're trying to give an explanation from your point of view with regard to the legal dilemma on abortion, abortion wouldn't karmically be that great crime that a lot of people-
 
 [01:58:44] Bruce Goldberg:  
-It's not a crime at all from any karmic perspective. What's a crime is when people limit themselves and don't empower themselves or become codependent or become nothing but a follow- a follower rather than a leader. That is the karmic crime because the purpose of being on the Earth plane is to raise the energy of the soul to perfection. Period. Spiritual growth is it. It's not accumulating Porsches. It's not accumulating stocks and bonds or becoming president of a corporation. Is to grow spiritually.
+It's not a crime at all from any karmic perspective. What's a crime is when people limit themselves and don't empower themselves or become codependent or become nothing but a follow- a follower rather than a leader. That is the karmic crime because the purpose of being on the Earth plane is to raise the energy of the soul to perfection. Period. Spiritual growth is it. It's not accumulating Porsches. It's not accumulating stocks and bonds or becoming president of a corporation. It's to grow spiritually.
 
-And if you and the only way I know to grow spiritually associate with a higher energy, which is your superconscious, and to be able to be empowered in all aspects of your life.
+And the only way I know to grow spiritually is to associate with a higher energy, which is your superconscious, and to be able to be empowered in all aspects of your life.
 
 And that is everything we describe when it comes to labels or or philosophies or debates or controversial issues. Those are not empowerment issues. Those are issues of societal mentalities of trying to be controlled or to control others. And that purpose of spiritual growth is simply to be empowered.
 

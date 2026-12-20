@@ -611,7 +611,7 @@ Yes, uh-huh.
 [00:47:30] James W. Deardorff:  
 And then the prophet without a country- without honor in his own country. Well, it's always been a little bit strange to some scholars why just mentions that he went to his own country and taught. The Talmud of Jmmanuel says he went to Nazareth and taught, and this is what every scholar has inferred- inferred must have been meant there because they know that's where he is said to have grown up, his own hometown.
 
-So, just a few verses past there, there's another spot beginning in chapter 14 in Matthew where it mentions that at that time Herod the Tetrarch heard about the fame of Jesus and and then proceeds on with the story of the beheading of John the Baptist. Well, in the Talmud of Jmmanuel, it's a little bit different, saying that at the time that Emmanuel dwelled in Nazareth, this is when that happened. The time he visited Nazareth, visited Nazareth, and by leaving that one word Nazareth out there in Gospel Matthew, it's always been a puzzle to Gospel scholars whether this whole episode is a flashback or not, because it says it occurred at that time, but there wouldn't have been time for this to have occurred if you go over the chronology of the story and the way it's situated there.
+So, just a few verses past there, there's another spot beginning in chapter 14 in Matthew where it mentions that at that time Herod the Tetrarch heard about the fame of Jesus and and then proceeds on with the story of the beheading of John the Baptist. Well, in the Talmud of Jmmanuel, it's a little bit different, saying that at the time that Emmanuel dwelled in Nazareth, this is when that happened. The time he visited Nazareth, visited Nazareth, and by leaving that one word Nazareth out there in the Gospel of Matthew, it's always been a puzzle to Gospel scholars whether this whole episode is a flashback or not, because it says it occurred at that time, but there wouldn't have been time for this to have occurred if you go over the chronology of the story and the way it's situated there.
 
 And in retrospect, now with the Talmud of Jmmanuel explanation here, we can see that they surmise that the word Nazareth was taken out by the man, the scribe who compiled the Gospel of Matthew, because that was to punish Nazareth for not having believed in Jesus' works there that he did, not not having the faith and not permitting him to show his mighty works there, and so this was quite a serious thing to the early church to have an instance when Jesus couldn't perform his healings and miracles, and so to punish Nazareth for doing that to him, when he came this far in the story he just left out the word Nazareth and just replaced it with instance, saying it was in his own country. So this is a very minor thing. Most scholars haven't even known about it. When it was first noted, as far as I can tell, it was by a scholar in 1989, long after the Talmud of Jmmanuel had come out, and so it's nothing that a hoaxer could have thought up by himself unless he was really a clever, original scholar himself.
 
@@ -953,7 +953,7 @@ It would indicate that maybe percent of what Jesus purports to say in the Gospel
 Yes, I think that perhaps bothers me more than anything you've said, Professor, because I-I tend to believe it. In other words, what doesn't fit into mankind's image, or what mankind is not comfortable with, mankind tends to-to change to fit nicely into the little box that makes him comfortable, and so I'm terribly afraid that some early scholars may have done exactly that.
 
 [01:12:09] James W. Deardorff:  
-That's why we have this contradiction, even in the New Testament, some places mentioning God being a spirit, like in the Gospel John, other places, like in Matthew, God is pictured as as a male, you know, on a throne and being a sort of a human and not, not spirit.
+That's why we have this contradiction, even in the New Testament, some places mentioning God being a spirit, like in the Gospel of John, other places, like in Matthew, God is pictured as as a male, you know, on a throne and being a sort of a human and not a spirit.
 
 [01:12:27] Art Bell:  
 Again, more of an image that we would tend to be comfortable with,
@@ -1009,10 +1009,10 @@ And what is your response to that? And I'll hang up and listen.
 All right, Jim. Thank you.
 
 [01:15:22] James W. Deardorff:  
-It doesn't connect with the Talmud of Jmmanuel hardly in any way. Ah, has a lot of interesting stuff about what happened in many centuries after the start of the Christian era, and in like thousand AD and so on in there. But it just doesn't doesn't connect. Not relate.
+It doesn't connect with the Talmud of Jmmanuel hardly in any way. Ah, has a lot of interesting stuff about what happened in many centuries after the start of the Christian era, and in like thousand AD and so on in there. But it just doesn't connect.
 
 [01:15:43] Art Bell:  
-All right, on the toll-free line, you're on the air with Professor Deardorff. Good evening. Hello there. No, you're not. On the wild card line, you're on the air with Jim Deardorff. Hello.
+It does not relate. All right, on the toll-free line, you're on the air with Professor Deardorff. Good evening. Hello there. No, you're not. On the wild card line, you're on the air with Jim Deardorff. Hello.
 
 [01:15:56] Caller 8 (Jim):  
 Hi. Good evening, Arthur. This is Jim in St. Louis.
@@ -1278,7 +1278,7 @@ Okay. I want to say for here. I just turn my radio down. Okay. I want to say the
 All right. Where does the rapture fit into all of this, Professor, or does it not?
 
 [01:32:15] James W. Deardorff:  
-I, from the Talmud of Jmmanuel, I wouldn't know that it does fit in the part in Gospel Matthew as one will be taken and one will be left behind in various circumstances. That has no counterpart in the Talmud of Jmmanuel. It seems to be the idea of the scribe who wrote the Gospel of Matthew.
+I, from the Talmud of Jmmanuel, I wouldn't know that it does fit in. The part in the Gospel of Matthew says one will be taken and one will be left behind in various circumstances. That has no counterpart in the Talmud of Jmmanuel. It seems to be the idea of the scribe who wrote the Gospel of Matthew.
 
 [01:32:30] Art Bell:  
 I see.
