@@ -2812,13 +2812,13 @@ Like with a real sprint in their step.
 Yeah, running.
 
 [02:00:00] Art Bell:  
-Running, eating, all that. God, 114. Thank you.
+Running, eating, all that. God, 114.
 
 [02:00:06] Caller 52 (Jeff):  
-You're very welcome.
+Thank you.
 
 [02:00:07] Art Bell:  
-Thank you. West - I guess west of the Rockies, you're on the air.
+You're very welcome. Thank you. West - I guess west of the Rockies, you're on the air.
 
 [02:00:10] Caller 53:  
 Hi, Art.

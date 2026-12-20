@@ -2426,7 +2426,7 @@ Yes.
 You're a scholar and a gentleman, and it's a privilege to talk to you.
 
 [02:22:37] Art Bell:  
-Privilege and to have you.
+Privilege to have you.
 
 [02:22:38] Caller 10 (Kinte):  
 The Bells are ringing tonight.
