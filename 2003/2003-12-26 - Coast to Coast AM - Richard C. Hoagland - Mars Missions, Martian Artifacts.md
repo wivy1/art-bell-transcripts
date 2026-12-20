@@ -2480,7 +2480,10 @@ Suspicious.
 What makes that? What made that happen? Why the interregnum? And why now can a president be poised to maybe return us there? Is it possible there's a?
 
 [02:28:45] Art Bell:  
-Well, I don't. I don't see how we've improved much. Look what's going on around the world. Buildings are blowing up. We're having a war on terrorism. I mean, it's not looking good in the killing category. Maybe there are other factors we're not aware of.
+Well, I don't. I don't see how we've improved much. Look what's going on around the world. Buildings are blowing up. We're having a war on terrorism. I mean, it's not looking good in the killing category.
+
+[02:28:54] Richard C. Hoagland:  
+Maybe there are other factors we're not aware of.
 
 [02:28:57] Richard C. Hoagland:  
 This is all speculation.
