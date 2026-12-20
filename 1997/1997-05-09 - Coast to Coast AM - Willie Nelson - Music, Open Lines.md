@@ -1356,9 +1356,9 @@ Yeah.
 All right.
 
 [01:12:45] Art Bell:  
-See there, you are, Willie. That's that's what I mean. When I said it's like you're an institution, that's what I meant. People like that. People who go play your music at their funeral, that kind of thing. That's If you stop and think about it, which I think it's better not to do, because it'll get to you after a while. But that's you know, it's like a lot of responsibility, huh?
+See there, you are, Willie. That's that's what I mean. When I said it's like you're an institution, that's what I meant. People like that. People who are going to play your music at their funeral, that kind of thing. That's If you stop and think about it, which I think it's better not to do, because it'll get to you after a while. But that's you know, it's like a lot of responsibility, huh?
 
-[01:13:10] Caller 8 (Tony):  
+[01:13:10] Willie Nelson:  
 Well,
 
 [01:13:11] Willie Nelson:  

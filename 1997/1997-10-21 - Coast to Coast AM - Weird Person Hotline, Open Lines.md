@@ -2005,7 +2005,13 @@ And well, I'm calling from King of Prussia, Pennsylvania.
 Okay.
 
 [01:51:45] Caller 17:  
-Which is a strange name, first of all. It people realize what that is? That is an actual town.
+Which is a strange name, first of all.
+
+[01:51:48] Art Bell:  
+It is.
+
+[01:51:49] Caller 17:  
+Many people realize what that is. That is an actual town.
 
 [01:51:52] Art Bell:  
 It's probably a small town, isn't it?

@@ -716,7 +716,7 @@ Hi, I'm a professional in the market, and I'm a tape watcher. I'd like to ask a 
 Absolutely. You know, it's amazing the timing of that thing, and I'm glad that you brought it up.
 
 [01:10:31] Caller 6 (Jerry):  
-And the other question I had was regarding you put George Soros into the mix going after those currencies in Southeast Asia. Do you see some fingerprints of the IMF involvement as well, and are they in fact in concert working with each other to destroy these smaller countries' currencies?
+And the other question I had was regarding you put George Soros into the mix going after those currencies in Southeast Asia. Do you see some fingerprints of the IMF involved in this as well, and are they in fact in concert working with each other to destroy these smaller countries' currencies?
 
 [01:10:48] Andrew Gause:  
 Yeah, I describe George Soros as the IMF's bulldog. Certainly, the IMF in late June, early July asked them to revalue their currency, and when they refused to do that, then they forced them by means of their bulldog, George Soros, and others like him.
