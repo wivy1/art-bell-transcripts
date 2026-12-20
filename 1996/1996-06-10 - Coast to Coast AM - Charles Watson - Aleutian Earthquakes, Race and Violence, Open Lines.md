@@ -1812,7 +1812,7 @@ Okay.
 Okay. All right. Thank you very much, and know that there are those out there that are suggesting that, and of course the FBI-that was one of the complaints. I think a lot of the pastors were making yesterday in the news conference. Was it the FBI was treating them as though they had been doing it and had been having them take lie detector tests and that sort of thing? Do I think the blacks are burning their own churches? No, I don't. And of those who have been arrested thus far, have any of them been black? No, they're not. So that's my answer. No, I don't think so. I don't think these pastors are torching their own churches nor any of the congregation. I think these things are obviously racially motivated, and those arrested so far have had apparent racial motivation. If it is not a conspiracy, and it's a general trend, then we're really in trouble, really in trouble. I would much rather believe it to be a conspiracy. Sick. Besides, what do people think they're going to do? It's like the guy who sent me the fax. What do people think they're going to achieve with this? What's more likely to tick you off than anything else in the whole world? Somebody burns your church. I don't care what you believe in or what your religion is, whether you're a Jew, whether you're a Christian, whether you're Muslim. I don't care what what religion you are. What's more more likely to get get you up to fight and speed than burning your church or your place of worship? It's ridiculous. It's going to have the exact opposite effect. Of course, it's the very worst thing you could do. Unless your intent, of course, is to create some sort of race war. East of the Rockies, you're on the air. Hello.
 
 [01:48:29] Caller 18:  
-Hey. Surprise to get through to you. Only rang three times this time.
+Hey, surprised to get through to you. You only rang three times this time.
 
 [01:48:33] Art Bell:  
 Well, you can get lucky.
@@ -1921,7 +1921,7 @@ Well, they're not here yet. The only seeds I received are 500 pound pumpkin seed
 500 pound pumpkin seeds.
 
 [01:54:59] Art Bell:  
-Guy, well, no, he claims it.
+That's good. Well, no, he claims it.
 
 [01:55:01] Caller 19 (Paul):  
 Also, your guest you had last week talking about the churches and taxing them.
