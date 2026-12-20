@@ -1145,7 +1145,10 @@ Yeah, we did. I amplified the last two loops on that.
 But you didn't otherwise process them.
 
 [01:15:10] Brendan Cook:  
-No, not at all. You don't need to.
+No, not at all.
+
+[01:15:12] Barbara McBeath:  
+You don't need to.
 
 [01:15:15] Art Bell:  
 Oh boy! All right, number 4.

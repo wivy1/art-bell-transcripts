@@ -548,7 +548,13 @@ How many of us humans do you think there might have been 10,500 years ago?
 Oh, I'm going to really really surprise you with this one. I think there are anywhere from 20 to 60 million human beings running around.
 
 [00:58:20] Art Bell:  
-Really, that's a lot. That is.
+Really?
+
+[00:58:20] John Cogan:  
+That's a lot.
+
+[00:58:21] Art Bell:  
+That is.
 
 [00:58:22] John Cogan:  
 Yeah, yeah, that's a ton. But man had to spread out because North Africa dried up from about 40,000 years ago to 10,500, it was steadily drying up, and it became the Sahara Desert, and that was man's homeland. But he had to leave; he had to get out of there because there wasn't any room to live. People started leaving, and they went north to Europe, which was still in the grip of the ice. Some went east, and a bunch went west to South America. They took off in reed boats, just like Thor Heyerdahl proved, and they were headed for Brazil, the Amazon River, which at that time was semi-arid and a very pleasant place to live. And so they took off from the Sahara at Lixus, up by the up by Gibraltar, and they coasted on the Canary Current to South America. So that was kind of the picture. And just as man is successfully moving around the world at ten five, that's when the asteroid hits.
