@@ -393,7 +393,7 @@ Pretty much.
 What can you tell us?
 
 [00:26:34] Caller 1:  
-Well, I do have some other information for you. We've actually had three earthquakes that began on Saturday, and the first one was six point three, and then one Sunday evening at eight oh three, and then one this morning. And I was just curious if it could be really related to the volcano at Akutan in any way, and just let you guys know that.
+Well, I do have some other information for you. We've actually had three earthquakes that began on Saturday, and the first one was six point three, and then one Sunday evening at eight oh three, and then one this morning. And I was just curious if it could be really related to the volcano at Akutan in any way, and just want to let you guys know that.
 
 [00:26:57] Charles Watson:  
 Yeah. Well, I I haven't heard from my buddies about volcanoes doing anything unusual. I imagine at the end of tomorrow we'll get some information on what's happening with the volcanoes. Because sometimes when you get big quakes, they do like shaking a can of warm soda pop. You know, they just go fizz. And right,

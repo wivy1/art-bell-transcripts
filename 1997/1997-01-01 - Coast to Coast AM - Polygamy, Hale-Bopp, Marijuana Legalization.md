@@ -271,7 +271,7 @@ Well, thanks, Art. All right. We're about ready to wash away here in California.
 All right, I know. How bad is it where you are?
 
 [00:27:47] Caller 5 (Waldron):  
-Oh, I'm in fine shape. I got creeks on both sides. It's about a foot, about two and a half feet down. No problems. The big floodplain beyond us. I'm on a ranch, but we never have floods here. But boy, oh boy, oh boy!
+Oh, I'm in fine shape. I got creeks on both sides. It's about a foot, about two and a half feet down. No problem. There's a big floodplain beyond us. I'm on a ranch, but we never have floods here. But boy, oh boy, oh boy!
 
 [00:27:59] Art Bell:  
 I know.
@@ -1318,7 +1318,7 @@ Yes, sir. It's been about a month or so. You talked about some volcanic activity
 Montserrat, Montserrat is on red alert, getting ready to blow in the Caribbean. There is, in addition, a new Hawaiian island about to be formed. It'll take some time, actually, but there's an underground volcano doing that. Well, so there's a lot going on.
 
 [01:15:03] Caller 21 (Tim):  
-Specific, I'm not too worried about. But has anybody done a study about a tsunami in the Caribbean or in the Gulf?
+Specific, I'm not too worried about. But has anybody done any study about a tsunami in the Caribbean or in the Gulf?
 
 [01:15:12] Art Bell:  
 Well, tsunamis anywhere are bad news, sir.

@@ -3511,7 +3511,7 @@ Viking on a bike.
 Yeah.
 
 [02:34:55] Art Bell:  
-All right, I've got it. Thank you. Good luck to you. I think it's Redding. I'm not certain. It's Redding. East of the Rockies. You're on the air. Hello.
+All right, I've got it. Thank you. Good luck to you. I think it's Redding. I'm not certain. I think it's Redding. East of the Rockies. You're on the air. Hello.
 
 [02:35:05] Caller 52 (Stephen):  
 Yeah, Mr. Bell. I'm out of Kansas City. My name is Stephen.
@@ -5035,10 +5035,10 @@ Hum?
 Hum.
 
 [03:18:14] Caller 71 (Ron):  
-Yeah, that's probably because I'm on a cordless.
+Yeah, that's probably because I'm on a cordless phone.
 
 [03:18:17] Art Bell:  
-What kind of when Don't answer that. It's a lousy one, whatever it is. Do you have a real phone there?
+What kind of cord... No, don't answer that. It's a lousy one, whatever it is. Do you have a real phone there?
 
 [03:18:23] Caller 71 (Ron):  
 No, I sure don't. Maybe if I get a little closer to the actual unit, it might go away.

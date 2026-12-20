@@ -3804,7 +3804,7 @@ Okay. So I have an appointment for next morning, 10 o'clock. In that afternoon, 
 Okay, well, we've got it. We've got to get to the conclusion of this story.
 
 [02:35:49] Caller 55 (Will):  
-The point is that how could that be possible? Nothing prearranged. I accidentally found their coat, their wallet. They're staying overnight. The next morning, I'm be there. There they are. They get their wallet. Everybody's just amazed. I'm mystified. They're mystified. How can something like that happen? Is there more to life than death and strife?
+The point is that how could that be possible? Nothing prearranged. I accidentally found their coat, their wallet. They're staying overnight. The next morning, I'm scheduled to be there. There they are. They get their wallet. Everybody's just amazed. I'm mystified. They're mystified. How can something like that happen? Is there more to life than death and strife?
 
 [02:36:11] Art Bell:  
 Of course there is, Will. Thank you. Of course there is. Is everything a coincidence? No. No, of course not. There are more things than we understand. And anybody who is not, who would not allow for that, is foolish, naive, or just simply doesn't want to know. And there are a lot of people comfortable in ignorance. There are many things we do not understand. Wildcard Line, you're on the air. Hello.
@@ -4032,10 +4032,10 @@ I got John Hogue's book, The Millennium Book of Prophecy.
 Yes.
 
 [02:42:05] Caller 58:  
-Excellent book, highly recommended.
+Excellent book, highly recommend it.
 
 [02:42:07] Art Bell:  
-Great.
+All right.
 
 [02:42:08] Caller 58:  
 And the first question is: Didn't Robert Ghost Wolf, I believe his name is, talk about January 23rd and March 23rd as two big days?

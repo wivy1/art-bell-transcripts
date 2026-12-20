@@ -767,7 +767,7 @@ Well, that the Book of Truth is written by spirit representatives of the Univers
 Was it channel? Or was it channeled?
 
 [01:00:34] Caller 10 (Ed):  
-No, it's including you know Jesus Christ with his blessing, the sevenfold Godhead. But now, how it was produced, there was a human being involved, sort of like the guest you had on the other night. Thing was last night, or the night before that, that talked about you know Writing a book about the angels kind of prodded him to do so.
+No, it's including you know Jesus Christ with his blessing, the sevenfold Godhead. But now, how it was produced, there was a human being involved, sort of like the guest you had on the other night. I think it was last night, or the night before that, that talked about you know Writing a book about the angels kind of prodded him to do so.
 
 [01:00:58] Art Bell:  
 Well, but he had, yeah, he had. Okay, I know you're talking about Nick. I don't know. I'll watch the segment and see what I think tomorrow night. Strange Universe is going to do something on the Urantia Book. It has been around for as long as I have, and probably longer. Long time. West of the Rockies, you're on the air. Good morning.

@@ -2405,7 +2405,7 @@ You shouldn't have a doctor determine the other nine hundred ninety-nine. They'r
 I don't disagree with you.
 
 [02:25:21] Caller 29 (Amos):  
-I'm glad you don't. Now, now that I have you, and it's the first time I've been able to reach you in almost two years, and I dialed some time for an hour and a half in a row, the phone rings and rings, and then the operator cuts it off. I know, I know,
+I'm glad you don't. Now, now that I have you, and it's the first time I've been able to reach you in almost two years. I dial sometimes for an hour and a half in a row, the phone rings and rings, and then the operator cuts it off. I know, I know,
 
 [02:25:34] Art Bell:  
 I know.
