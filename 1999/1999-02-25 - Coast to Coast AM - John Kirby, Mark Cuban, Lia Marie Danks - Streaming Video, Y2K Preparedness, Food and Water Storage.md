@@ -667,7 +667,13 @@ There actually is a salt water filter that can be used on boats.
 Oh, you're kidding?
 
 [00:45:21] Lia Marie Danks:  
-Yeah, it's neat and it's not cheap, but you can get it. It's listed in my book. It's in a catalog. You can get it. You can get it. It's still available.
+Yeah, it's neat and it's not cheap, but you can get it. It's listed in my book. It's in a catalog. You can get it.
+
+[00:45:28] Art Bell:  
+You can get it.
+
+[00:45:28] Lia Marie Danks:  
+It's still available.
 
 [00:45:29] Art Bell:  
 So you can. How much salt water can a person convert to drinking water?

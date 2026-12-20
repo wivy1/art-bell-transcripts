@@ -80,7 +80,7 @@ One thing I got to agree with you, the young lady, Miss Schiavo, there. Seeing t
 It - well, I don't know. Yeah, she seems aware from what you see in the video. She seems aware, but you know, I just agree. I mean, there's no signed document, and minus that, then it doesn't. It doesn't seem like a hard decision. And the only part that gets me is how long it took the Republicans to glom onto it and realize they better get their butts moving on this, or you know, there's going to be trouble. Anyway, go ahead.
 
 [00:25:53] Caller 3 (Charlie):  
-Yeah, I really don't usually agree with the radical right that much, but I think they got onto this. What I wanted to talk to you about was that 40 or 50 years ago, I used to live up in the high mountains of Colorado, about 8,000 feet up there. And then as now, I was a I stayed up all night, and I used to listen to a radio program out of KFI in Los Angeles called the Night Owls.
+Yeah, I really don't usually agree with the radical right that much, but I think they got onto this. What I wanted to talk to you about was that 40 or 50 years ago, I used to live up in the high mountains of Colorado, about 8,000 feet up there. And then as now, I was a I stayed up all night, and I used to listen to a radio program out of KFI in Los Angeles called The Night Owl.
 
 [00:26:18] Art Bell:  
 Oh sure.
@@ -2465,7 +2465,7 @@ Oh yeah, it does an awful lot. Well, it certainly gives us the tides. Tides are 
 So, when everything was new, there were a lot of rogue things whisking about to hit us. But now we're a little bit older, and most of them have either hit or not. Is that fair to say?
 
 [02:47:39] Peter Ward:  
-Oh yes, and the reason we're not being hit is because of Jupiter. And one of the reasons that I think the Earth is so rare is that if you don't do not have a Jupiter-sized planet at the distance of our Jupiter, you're hit a whole lot more. So any planet that does not have a Jupiter in its system that is the right distance gets blasted and blasted and blasted over and over and over.
+Oh yes, and the reason we're not being hit is because of Jupiter. And one of the reasons that I think the Earth is so rare is that if you do not have a Jupiter-sized planet at the distance of our Jupiter, you're hit a whole lot more. So any planet that does not have a Jupiter in its system that is the right distance gets blasted and blasted and blasted over and over and over.
 
 [02:48:02] Art Bell:  
 People may remember the how many objects hit Jupiter just not very long ago. It was what, 13 or something?

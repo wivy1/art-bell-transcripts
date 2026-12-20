@@ -2135,7 +2135,13 @@ Oh yeah, yeah. I mean, it's I'm able to download now full color radar. I'm not g
 So the people in Minnesota, as a general precaution with this sort of thing, should be battening down the hatches, huh?
 
 [02:50:41] Warren Faidley:  
-I would definitely say bring in the lounge chairs and anything loose out there that might fly around tomorrow. And again, it could change. You know, I've seen many days like this when you think all heck's going to break loose, and it doesn't. It doesn't. You know, one element fails to arrive at the right time.
+I would definitely say bring in the lounge chairs and anything loose out there that might fly around tomorrow. And again, it could change. You know, I've seen many days like this when you think all heck's going to break loose.
+
+[02:50:52] Art Bell:  
+And it doesn't.
+
+[02:50:53] Warren Faidley:  
+It doesn't. You know, one element fails to arrive at the right time.
 
 [02:50:57] Art Bell:  
 See, that's the danger of what happened to us. They give us these big wind forecasts a lot, and it never happens. And people get complacent. They think, Oh yeah, right. And then all of a sudden, it exceeds the forecast, and nobody was ready. There was some of that went on in our area today. Warren, hold on. We'll go to the phones when we get back. How about that? Okay. All right. Done deal. We will be right back.

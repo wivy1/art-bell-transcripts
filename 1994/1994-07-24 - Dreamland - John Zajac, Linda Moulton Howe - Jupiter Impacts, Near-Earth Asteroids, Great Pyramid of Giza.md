@@ -586,7 +586,7 @@ Yes, there's, there's, there's some there that's been trying to be, be tucked aw
 Why did you leave New York, John?
 
 [00:53:59] John Zajac:  
-Seriously? You need a long list of reasons?
+Seriously? Do you need a long list of reasons?
 
 [00:54:01] Art Bell:  
 No, no, I don't. I was just wondering if it was connected to prophecy.
@@ -956,7 +956,7 @@ Turns out that in the International Geophysical Year, modern science, in its inf
 A lot better than we could do, John. Hold on, just one moment. We'll be right back to you. [unclear: Do you have hearts?] And I want to ask John. John, we've got about a minute now, and you're leading us down a very careful path. So tease us with what's just ahead a little bit in the path.
 
 [01:22:17] John Zajac:  
-Well, what I'll tease you with is what's directly ahead. So far, we've talked about - whoever designed the Great Pyramid knew an awful lot about planet Earth and had technology greater than we presently possess. However, one could say, "Could that not have been built by a smart Martian?" Perhaps, but so far, all we've looked at is the evidence on the outside of the Great Pyramid. As soon as we come back, we're going to look at what takes place on the inside of the pyramid, which not only excludes humankind, but excludes those Martians and, and Venetians as well.
+Well, what I'm going to tease you with is what's directly ahead. So far, we've talked about - whoever designed the Great Pyramid knew an awful lot about planet Earth and had technology greater than we presently possess. However, one could say, "Could that not have been built by a smart Martian?" Perhaps, but so far, all we've looked at is the evidence on the outside of the Great Pyramid. As soon as we come back, we're going to look at what takes place on the inside of the pyramid, which not only excludes humankind, but excludes those Martians and, and Venetians as well.
 
 [01:22:51] Art Bell:  
 All right, well, I'm going to look forward to that, John Zajac. And next we find out what's inside the pyramids that would exclude us and exclude any greys or greens or whatever they might be. Okay, I'm up for that. Once again, I want to mention my picture.

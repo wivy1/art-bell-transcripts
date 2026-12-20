@@ -720,7 +720,7 @@ Of course, it's the case. Oil, money, money, oil, right, Professor?
 Boy, you're right, partner.
 
 [01:58:31] Art Bell:  
-So you know that's that says it. Money, oil, politicians, decisions affected by oil and money. How do we change that? Beats me.
+So, you know, that says it. Money, oil, politicians, decisions affected by oil and money. How do we change that? Beats me.
 
 [01:58:46] Art Bell:  
 From a country where they turn back time. Good morning. I am Art Bell, filling in for George Noory. Well deserved night off. My guest is Doctor Peter Ward. We're talking about the oil mess. We're talking about the environment, global warming. Yes, global warming, and getting all kinds of keyboard feedback of a negative sort, as well as the other. But come on, folks! Those of you typing, pick up the phone. If you've got an objection to the concept of a global warming, at least in part, by man's hand, then don't be shy. Pick up the phone. I've instructed-I've come to understand her name is Gina-to allow those with a contrary point of view to just get right through. So hopefully, you are-you've got a phone in your hand and you're dialing. We'll be back with hopefully some of you in a moment.

@@ -2432,7 +2432,7 @@ Everything, Scott, that you said - it brought back memories about eight or nine 
 That's a pretty interesting question. Nikola Tesla did some pretty strange things. We don't know all about them because the government, of course, took a great deal of his research. But do you think he was toying with the powers that perhaps are being used now?
 
 [02:40:16] Scott Stevens:  
-Oh, this is his work. This is his work. I mean, it without question is his work. This is how the first caller and scratching the head, wondering where the energy is coming from.
+Oh, this is his work. This is his work. I mean, without question, it's his work. This is how the first caller and scratching the head, wondering where the energy is coming from.
 
 [02:40:28] Art Bell:  
 Yes.

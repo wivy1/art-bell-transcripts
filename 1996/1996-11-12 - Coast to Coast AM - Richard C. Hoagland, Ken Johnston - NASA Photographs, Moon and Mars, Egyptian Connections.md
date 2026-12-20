@@ -388,7 +388,7 @@ Did you meet, and why do you have an association?
 Well, Ken, unbeknownst to me, and me unbeknownst to him, were kind of colleagues in spirit and in fact during the Apollo mission. I was an advisor to Walter Cronkite, as you've said. I was basically in charge of covering, of creating simulations for the for the missions. I wrote a very important addition to the Grumman press book. The Grumman Aircraft Corporation actually built the lunar module, and while I was writing the addition to the lunar section on the Grumman press book, Ken Johnston was one of four Grumman engineers who were basically, how would you call yourselves? Grounded astronauts, Ken.
 
 [00:45:50] Ken Johnston:  
-Well, it's been referred to that we were called consultant pilots, test pilots for National Aeronautics Work for Grumman.
+Well, it's been referred to that. We were called consultant pilots, test pilots for NASA on the lunar module, worked for Grumman.
 
 [00:45:57] Richard C. Hoagland:  
 And he accumulated something like three thousand hours. One of the neat things was I finally got a chance to see some of his old pictures of him in the spacesuits and in the simulators and in the zero gravity aircraft and hanging upside down in the wires testing the MMU, which was the man maneuvering unit. I got to see a Ken Johnston that's a little different than the Ken that I know now. All of it was going on when he was doing his thing with the space program and with Apollo and NASA, and I was doing my thing with Walter Cronkite and CBS. and where we came together literally was 30 years after all this had gone down. Ken and I did not meet until about a year ago. In fact, it would be a year ago, this past March, when he came to a presentation I had done at the Seattle Center in in Seattle, and of course that's where he works now at Boeing, which is Seattle, and basically wanted to have me sign a book.
@@ -405,7 +405,7 @@ All right, you headed the data and photo control department for a period of time
 Well, I it's interesting. Back in those days, when when NASA would complete a mission, they would have a lot of extra copies of pictures made and make them available to the rank and file people working out at the Johnson Space Center.
 
 [00:48:47] Ken Johnston:  
-Huh. In my capacity, I would have to have four complete sets of all the pictures, orbital pictures as well as lunar surface pictures. And needless to say, at one point in time, I was told to destroy all of them, just give them, and just keep one set and what they would keep as a master set. And I just couldn't see doing that.
+Huh. In my capacity, I would have to have four complete sets of all the pictures, orbital pictures as well as lunar surface pictures. And needless to say, at one point in time, I was told to destroy all of them, just get rid of them, and just keep one set and what they would keep as a master set. And I just couldn't see doing that.
 
 [00:49:07] Art Bell:  
 Why would they? Excuse me, Ken. Why would they tell you to destroy them?
@@ -865,10 +865,10 @@ You make my point.
 Now, now wait. Let me say this. This is all conjecture. No, it isn't. It's not conjecture.
 
 [01:40:34] Richard C. Hoagland:  
-You asked me for names. I gave you very specific first person experience,
+You asked me for names. I gave you very specific first-person experience, and you're rejecting it.
 
 [01:40:38] Caller 1:  
-And you're rejecting it. Not because there's no, you have no proof. This is just hearsay.
+No, because you have no proof. This is just hearsay.
 
 [01:40:42] Art Bell:  
 No, it's not hearsay. It's not hearsay.
@@ -1044,7 +1044,19 @@ Tomorrow night, huh? What what actually is going to be up there, Richard?
 We have a very careful narrative linking all of the material up through the first landing, with source documentation, the books, the memos, the flight plans, the emblematic material, the celestial patterns. It will all be there, and there'll be additional material in the libraries, you know, to to back up what's going to be in this one continuous narrative, with a lot of illustrations, because the web is very visual.
 
 [01:51:52] Art Bell:  
-Yes, it is. I would encourage everybody to take a look at the Apollo patch. That is still up there now, isn't it? Yes, it is. All right. They really need to see that. That's a that's an aha moment when you sit and study that patch. And by the way, I got a fax from somebody who said they actually have a physical copy of that patch that they've held onto all these years. Oh my gosh. Oh yes. Very quickly, East of the Rockies, you're on the air with Richard C. Hoagland. Hi.
+Yes, it is. I would like to urge everybody to take a look at the Apollo patch. That is still up there now, isn't it?
+
+[01:51:55] Richard C. Hoagland:  
+Yes, it is.
+
+[01:51:56] Art Bell:  
+All right. They really need to see that. That's an aha moment when you sit and study that patch. And by the way, I got a fax from somebody who said they actually have a physical copy of that patch that they've held onto all these years.
+
+[01:52:09] Richard C. Hoagland:  
+Oh my gosh.
+
+[01:52:10] Art Bell:  
+Oh yes. Very quickly, East of the Rockies, you're on the air with Richard C. Hoagland. Hi.
 
 [01:52:16] Caller 5:  
 Hey, I'm at distance class in Minneapolis.
@@ -1059,7 +1071,13 @@ How are you doing?
 Fine.
 
 [01:52:21] Caller 5:  
-And Mr. Hoagland, it's a pleasure to talk to you. I bought your tape, Evidence of Mars, some time ago with your book. Yes. I'm wondering. You say we went to the Moon to gain knowledge. Are you, by any chance, unwittingly referring to some sort of cache of records? And if I can ask you, also, do you know offhand if Arthur C. Clarke is a Freemason? Some of the things you said remind me eerily of 2001 and the astronauts going to Mars to find that monolith and so on and so on. Oh, that is such a good
+And Mr. Hoagland, it's a pleasure to talk to you. I bought your tape, Monuments of Mars, some time ago with your book.
+
+[01:52:28] Richard C. Hoagland:  
+Yes.
+
+[01:52:29] Caller 5:  
+I'm wondering. You say we went to the Moon to gain knowledge. Are you, by any chance, unwittingly referring to some sort of cache of records? And if I can ask you, also, do you know offhand if Arthur C. Clarke is a Freemason? Some of the things you said remind me eerily of 2001 and the astronauts going to Mars to find that monolith and so on and so on. Oh, that is such a good
 
 [01:52:58] Art Bell:  
 Question, and I'm not going to let Richard answer it until we get back from break. It is really, really a good question. I wonder if Arthur C. Clarke is a Mason. We'll find out. All right, everybody. In some markets, we'll break away now. Other markets will continue. You've been listening to Richard C. Hoagland and earlier Ken Johnston as guests, and this is pretty dramatic stuff.
@@ -1319,10 +1337,10 @@ Okay. If it's a fluid flow, you'll get increased fluidity. Ah, so I got to elect
 Aspects are much more complicated, and it has to do with frequency. It's not a simple rotation; it has to do with frequencies.
 
 [02:08:28] Caller 13 (Chris):  
-Okay, but you're basically looking in the right direction. Okay. Right. Oh, and it's from a right-wing Christian perspective. Not that you say it contradicted the Bible. I don't think so. And it's just going right along with what the Bible says.
+Okay, but you're basically looking in the right direction. Okay. Right. Oh, and from a right-wing Christian perspective, nothing you say has contradicted the Bible. I don't think so. And it's just going right along with what the Bible says.
 
 [02:08:45] Richard C. Hoagland:  
-You've got to re-read your Bible.
+You've got to really read your Bible.
 
 [02:08:46] Caller 13 (Chris):  
 Yeah, I know.
@@ -1370,7 +1388,7 @@ I'll look forward to that.
 It'll be a beta test for you.
 
 [02:09:57] Art Bell:  
-I want to just be able to float to Las Vegas. You know, I'm not even floating that mountain anymore, except in the air.
+I want to just be able to float to Las Vegas. You know, so I don't have to go to that mountain anymore, except in the air.
 
 [02:10:02] Caller 13 (Chris):  
 Well, I don't blame it.

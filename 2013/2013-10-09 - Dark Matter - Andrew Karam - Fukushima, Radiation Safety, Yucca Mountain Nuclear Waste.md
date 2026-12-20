@@ -2010,7 +2010,7 @@ Yeah. And again, I can understand that because we see companies here do that or 
 Well, I was having a difficult time understanding why they invited you over there. I'm clearer on it now. Let's see Arkansas, all the way to Arkansas. Dale, you're on the air. Hi.
 
 [02:41:07] Caller 23 (Dale):  
-Hi, Roswell's hard. Nice to have you back. You and I have done a lot of miles together. Are either of you two gentlemen familiar with Greg Palast, the investigative reporter's book called Vultures' Picnic?
+Hi, Roswells, Art. Nice to have you back. You and I have done a lot of miles together. Are either of you two gentlemen familiar with Greg Palast, the investigative reporter's book called Vultures' Picnic?
 
 [02:41:20] Andrew Karam:  
 No,

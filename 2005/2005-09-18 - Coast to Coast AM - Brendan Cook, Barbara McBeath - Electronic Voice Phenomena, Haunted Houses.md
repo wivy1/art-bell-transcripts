@@ -673,11 +673,14 @@ It's like Brendan had the impression that it was some entity playing a game with
 [01:06:11] Art Bell:  
 And you two both feel that the women who were living there opened this door?
 
-[01:06:19] Barbara McBeath:  
+[01:06:19] Brendan Cook:  
 Without a doubt. Yes.
 
+[01:06:20] Barbara McBeath:  
+Yes.
+
 [01:06:20] Art Bell:  
-Yes. Yes. All right, let's go to number two. Still in this house.
+Yes. All right, let's go to number two. Still in this house.
 
 [01:06:24] Brendan Cook:  
 Okay. Now this one, this I recorded right after we had finished the initial interview with these women, and I had recorded this off the laptop. And you're going to hear me say, "I thought I still had that plugged in there for a second." I'm just referring to the laptop as I'm getting up to walk downstairs.
@@ -2114,7 +2117,10 @@ Oh, yes, it is very worldwide.
 Yes, and in Germany, do the Germans receive the bulk of their EVPs in German? Yes, they do. And so that goes on from country to country. In other words, people seem to geographically remain where they were
 
 [02:19:59] Barbara McBeath:  
-Where they were when they were alive. Yes, what they're familiar with, basically.
+Where they were when they were alive. Yes.
+
+[02:20:02] Brendan Cook:  
+What they're familiar with, basically.
 
 [02:20:03] Art Bell:  
 Got it. West of the Rockies, you're on the air with the GIS. Hi. Good morning.

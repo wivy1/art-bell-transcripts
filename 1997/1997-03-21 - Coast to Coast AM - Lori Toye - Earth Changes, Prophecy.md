@@ -809,10 +809,13 @@ Okay. Well, you're in a place where I guess you will survive. Correct.
 I don't know. I guess guess that's up up to me and the creator.
 
 [01:24:04] Art Bell:  
-Or at least you've got an opportunity. That's right. You're not. That's right.
+Or at least you've got an opportunity.
+
+[01:24:06] Lori Toye:  
+That's right.
 
 [01:24:07] Lori Toye:  
-I I am living in one of those five protected areas.
+That's right. I am living in one of those five protected areas.
 
 [01:24:10] Art Bell:  
 Fine. Let me ask you then, what you have personally done to physically prepare?

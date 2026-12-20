@@ -1096,7 +1096,7 @@ Okay, so you have your two non physical elements going through the upper passage
 Yes.
 
 [01:33:42] Peter Novak:  
-But then the second fork in the road represents the what the binary soul doctrine talks about. It talks about where the mind actually divides apart into two. It goes into two separate sections, which ancient religions used to call the second death. You see the same report about the second death in a lot of different religions. You see it in the ancient Egyptian religion. You see it in ancient Judaism. You see in a lot of different ones, and I believe that the Great Pyramid reflects this in the diagram or in the design of the passageway.
+But then the second fork in the road represents what the binary soul doctrine talks about. It talks about where the mind actually divides apart into two. It goes into two separate sections, which ancient religions used to call the second death. You see the same report about the second death in a lot of different religions. You see it in the ancient Egyptian religion. You see it in ancient Judaism. You see in a lot of different ones, and I believe that the Great Pyramid reflects this in the diagram or in the design of the passageway.
 
 [01:34:20] Art Bell:  
 Well, what it does mean is that that's what the Egyptians may well have believed.

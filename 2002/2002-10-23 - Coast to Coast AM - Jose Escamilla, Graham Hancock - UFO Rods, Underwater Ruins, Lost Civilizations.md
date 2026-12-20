@@ -579,7 +579,13 @@ And after a series of dives on the stone circles at Kerama, Wolf Wichmann had to
 Yes. Did you say 1,200 feet high?
 
 [01:19:11] Graham Hancock:  
-No, 12. 12 feet high. 12 feet high. The uprights are 12 feet high. They're massive stone uprights arranged in a beautiful circle on the seabed with a clear path running between the stones around a central upright, and they are cut out of very very hard rock because we took samples and the work of cutting them in itself would have required an advanced culture.
+No, 12. 12 feet high.
+
+[01:19:13] Art Bell:  
+12 feet high.
+
+[01:19:13] Graham Hancock:  
+The uprights are 12 feet high. They're massive stone uprights arranged in a beautiful circle on the seabed with a clear path running between the stones around a central upright, and they are cut out of very very hard rock because we took samples and the work of cutting them in itself would have required an advanced culture.
 
 [01:19:34] Art Bell:  
 And so you believe religious significance of some sort?

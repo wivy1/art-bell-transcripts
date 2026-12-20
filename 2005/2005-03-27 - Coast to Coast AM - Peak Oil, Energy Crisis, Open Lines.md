@@ -1569,10 +1569,10 @@ No, to be quite honest, it's not exactly that I want to echo what he said becaus
 Yes.
 
 [01:47:13] Caller 20:  
-I understand where he's coming from, and quite frankly, I think that people in your country, you know, miss out on that opportunity to look at the big picture, if you will. I mean, Europeans have that advantage, Asians have that advantage, and Canadians and I guess Mexicans have that advantage. And by
+I understand where he's coming from, and quite frankly, I think that people in your country, you know, miss out on that opportunity to look at the big picture, if you will. I mean, Europeans have that advantage, Asians have that advantage, and Canadians, and I guess Mexicans, have that advantage.
 
 [01:47:34] Art Bell:  
-Why you're so hard to hear, you're going to have to yell, sir, yell at us.
+You're so hard to hear. You're going to have to yell, sir. Yell at us.
 
 [01:47:37] Caller 20:  
 Okay, I'm sorry. I'm saying that that unfortunately, sometimes for citizens of the United States, you don't have the advantage of being able to see the big picture. That's not necessarily your fault. Like I say, the advantage that other Canada, Mexico has, Europeans have, and Asians have. And I'm not calling because I'm anti-American at all. That's not the point. I don't think that's what the other caller was trying to get across, but I do think that that it's a problem for the entire.

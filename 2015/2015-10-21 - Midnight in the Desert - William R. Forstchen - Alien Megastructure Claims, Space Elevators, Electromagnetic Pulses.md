@@ -92,7 +92,7 @@ To reach Midnight in the Desert via Skype worldwide, if on a computer, please be
 Well, all right, here we are back again, and again, I'm not over this announcement, nor what I told you about NASA. It's just, you know, it's one of those things that when you do this kind of program for decades, you know, it is what you've been waiting for. And as Professor Forstchen said, I guess really it's gigantic either way. I suppose it could still turn out to be something else, but when you've got NASA beginning to get sure, and that's the way I'd sort of put this information, NASA beginning to get sure, you get a kind of a chill up the back of your spine, and you realize what this really means, or it could mean, or is seeming more and more like it may mean that we're not alone. Anyway, now we've got lots of time, Professor. Welcome back.
 
 [00:28:02] William R. Forstchen:  
-Pleased to be with you.
+Pleasure to be with you.
 
 [00:28:03] Art Bell:  
 A lot of roads we could go down tonight, but how do you think that the American public, the world, will respond if this news is confirmed by NASA or the president, whoever confirms it?

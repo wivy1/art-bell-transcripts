@@ -406,7 +406,7 @@ Right.
 That's you have to ask a biologist. Really, what happened on Earth? My recollection from college biology, just going back a bit, is that it took billions of years on Earth for single-celled organisms to evolve to multiple-cell organisms, it was a very hard step for life to take.
 
 [00:30:12] Art Bell:  
-Mm-hmm. Yet there were some fast steps also in evolution. Were there some steps that to this day really cannot be fully accounted for? The leap between the very simpler life forms, yes, past microbial to human beings. Nobody still quite understands that particular leap, do they?
+Mm-hmm. Yet there were some fast steps also in evolution, weren't there? Some steps that to this day really cannot be fully accounted for. The leap between the very simpler life forms, yes, past microbial to human beings. Nobody still quite understands that particular leap, do they?
 
 [00:30:33] Harold Levison:  
 Well, we understand. Again, this is not my expertise, but my understanding is that we understand bits and parts of it, and the whole story isn't told. But then again, the study of this field is, you know, less than a century old, right? So people haven't been thinking about it, and the evidence is buried and in under rocks, and we can only really start gleaning what happens when areas are eroding away and we find these fossils. It's a very hard problem. I have no doubt that in the you know the centuries or years to come, we will be able to put the pieces together.
@@ -475,7 +475,7 @@ That's right, in a very similar way, in a very similar place to this particular 
 Oh, that's fascinating.
 
 [00:35:43] Harold Levison:  
-And matter of fact, they studied asteroids of many different ages in order to make sure they're not that there's something special about this particular rock when it landed. And all the rocks of all the ages that they studied all were negative.
+And matter of fact, they studied asteroids of many different ages in order to make sure that there was something special about this particular rock when it landed. And all the rocks of all the ages that they studied all were negative.
 
 [00:35:58] Art Bell:  
 If they go back to the Antarctic, would you expect they would be able to find many, many more rocks that were from Mars?
@@ -631,7 +631,7 @@ Oh, there are pieces of it all over the place.
 I see. All right, what kind of orbital plane would allow rocks ejected from Mars at a non-polar location to strike Earth near a pole, and what implication does this have as to where on Mars to look for such a mark from the original ejection, namely at the Martian poles?
 
 [00:55:34] Harold Levison:  
-Oh well, the tilt, the solar system, the planets in the solar system pretty much lie in a plane, right? But there's small tilts of a few degrees. But that few degrees, since the planets are so far from the sun, actually are huge linear distances. So that the plane that the Earth sits in and the plane that the Mars sits in are slightly different. And the target of the Earth and the target of the Mars of Mars is so small compared to the thickness of that plane that I don't think you can say anything about where the launch points actually were, or anything about the coincidence that it hit the pole. It just happened to be that way.
+Oh well, the tilt, the solar system, the planets in the solar system pretty much lie in a plane, right? But there's small tilts of a few degrees. But that few degrees, since the planets are so far from the sun, actually are huge linear distances. So that the plane that the Earth sits in and the plane that the Mars sits in are slightly different. And the target of the Earth and the target of Mars is so small compared to the thickness of that plane that I don't think you can say anything about where the launch points actually were, or anything about the coincidence that it hit the pole. It just happened to be that way.
 
 [00:56:14] Art Bell:  
 Could this rock millions of years ago, or one like it, have actually seeded life. In other words, the rock hits Earth, breaks open, the microbes are set free and begin to proliferate and multiply, and so forth and so on. Is that the theory?

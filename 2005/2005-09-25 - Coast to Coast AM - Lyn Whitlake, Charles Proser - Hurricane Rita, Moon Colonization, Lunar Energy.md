@@ -1666,7 +1666,7 @@ Yeah, me too. But if you look at the populations, it doesn't seem sustainable no
 [02:12:59] Art Bell:  
 Sure.
 
-[02:13:00] Charles Proser:  
+[02:13:00] Art Bell:  
 So ultimately, people around the world want the same things that we have.
 
 [02:13:05] Art Bell:  

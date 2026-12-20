@@ -1238,7 +1238,13 @@ Rod liquid. Rod. Rod goo, man. Rod. I saw the footage, Art. Otherwise, I wouldn'
 You know, Jose. Unless people go up to my website and follow along with us here, they're going to be laughing us off the face of the planet. They've got to see this with their own eyes to believe it.
 
 [01:22:34] Jose Escamilla:  
-Well, I'll tell you know, Jim Peters and I and a couple other guys in Denver, we're going to this nightclub one night, and it was snowing, man. It was pretty cold outside, and something hit the windshield, and I could have sworn it was a rod, man, but it exploded. It hit the windshield, and it left a film, a liquid film, but it then it evaporated, whatever. But it was cold. It should have left a streak. You know, something hits your windshield, usually leaves a streak.
+Well, I'll tell you know, Jim Peters and I and a couple other guys in Denver, we're going to this nightclub one night, and it was snowing, man. It was pretty cold outside, and something hit the windshield, and I could have sworn it was a rod, man, but it exploded. It hit the windshield, and it left a film, a liquid film, but it then it evaporated, whatever.
+
+[01:22:52] Art Bell:  
+But it was cold.
+
+[01:22:53] Jose Escamilla:  
+It should have left a streak. You know, something hits your windshield, usually leaves a streak.
 
 [01:22:57] Art Bell:  
 Yes.

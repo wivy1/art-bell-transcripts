@@ -377,7 +377,13 @@ Enjoy your own
 Funeral. Yeah, enjoy your own funeral. He he wrote an earlier book called "After What Happens," after after life. Is he after death? What happens or something like that? He has models of the various levels of consciousness and what both religion and science seem to argue for without dogma, in regard to the journey of the soul, and it's the perennial philosophy that is seek the consciousness of God, know oneself, serve others, and step by step we seem to go away and then come back to the original source. So it it seems as if all these lines of evidence not only support the notion of life after death, but also a kind of a progression of the human spirit.
 
 [00:45:31] Art Bell:  
-God, I love the title of that book. Enjoy your own funeral. Enjoy your own funeral. Obviously, it's suggesting you can, in effect, attend attend and actually be there, and really find out what people were thinking. Like those who are truly mourning, and those are really secretly going. I always hated
+God, I love the title of that book. Enjoy your own funeral.
+
+[00:45:33] R. Leo Sprinkle:  
+Enjoy your own funeral.
+
+[00:45:35] Art Bell:  
+Obviously, it's suggesting you can, in effect, attend attend and actually be there, and really find out what people were thinking. Like those who are truly mourning, and those are really secretly going. I always hated
 
 [00:45:48] R. Leo Sprinkle:  
 That a little bit. Yeah, it's a it's a good book, both from evidential standpoint as well as personal information that he gathered from other people who were in communication with him about their experiences. It's a Galde Press out of Minnesota, and shows some photographs that indicate the personality, or the ghost, or whatever you want to call the spirit of a dead person, could be seen. His wife, for example, could be seen at at her funeral.

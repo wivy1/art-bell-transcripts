@@ -44,7 +44,13 @@ They do.
 All right.
 
 [00:02:21] Richard C. Hoagland:  
-So, but you and Whitley have focused on the possibility that this is global warming mandated by too much carbon dioxide being put in the atmosphere from the burning of fossil fuels, or a natural cycle. Well, the natural cycle is what I'm voting on, and the hyperdimensional model predicts, as I said in the paper that I wrote a couple years ago, which is still there on the Enterprise website, that this in fact would be occurring, and it's interesting because the hyperdimensional model can absolutely make the climate turn on a dime with no apparent reason, and we have good previous historical data of both warming and cooling, dramatic coolings that take place in a chillingly brief period of time, to coin a phrase, and someday you and I are going to have to do a show where we bring all that stuff to the fore, get a couple of good meteorologists or climatologists on, and discuss the correlations that go back centuries, if not millennia, because this is going to affect everybody and everything. And of course, what we're all worried about in terms of the Antarctic is that if you have the Ross Ice Shelf break off, then that means that more ice will come down from the interior.
+So, but you and Whitley have focused on the possibility that this is global warming mandated by too much carbon dioxide being put in the atmosphere from the burning of fossil fuels.
+
+[00:02:30] Art Bell:  
+Or a natural cycle.
+
+[00:02:32] Richard C. Hoagland:  
+Well, the natural cycle is what I'm voting on, and the hyperdimensional model predicts, as I said in the paper that I wrote a couple years ago, which is still there on the Enterprise website, that this in fact would be occurring, and it's interesting because the hyperdimensional model can absolutely make the climate turn on a dime with no apparent reason, and we have good previous historical data of both warming and cooling, dramatic coolings that take place in a chillingly brief period of time, to coin a phrase, and someday you and I are going to have to do a show where we bring all that stuff to the fore, get a couple of good meteorologists or climatologists on, and discuss the correlations that go back centuries, if not millennia, because this is going to affect everybody and everything. And of course, what we're all worried about in terms of the Antarctic is that if you have the Ross Ice Shelf break off, then that means that more ice will come down from the interior.
 
 [00:03:27] Art Bell:  
 That's right.

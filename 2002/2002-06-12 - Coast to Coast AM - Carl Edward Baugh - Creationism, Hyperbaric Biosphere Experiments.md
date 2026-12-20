@@ -1200,7 +1200,13 @@ Well, if these were all the data we had, it would be a shorter plank, and you're
 Yes.
 
 [01:44:37] Carl Edward Baugh:  
-Why do men believe evolution against all odds? Because in the past I believed and taught the theory of evolution. When we look at the physical data, now my degrees are not in geology or paleontology, but I do dig dinosaurs in the earth and direct a very scientific program. Obviously, you do the biosphere. So as we explore the earth, we come up with incredible objects.
+Why do men believe evolution against all odds? Because in the past I believed and taught the theory of evolution. When we look at the physical data, now my degrees are not in geology or paleontology, but I do dig dinosaurs in the earth and direct a very scientific program.
+
+[01:44:54] Art Bell:  
+Obviously, you do.
+
+[01:44:55] Carl Edward Baugh:  
+The biosphere. So as we explore the earth, we come up with incredible objects.
 
 [01:45:02] Art Bell:  
 All right, I'm sorry. I've got to hold it here. We're at the bottom of the hour. Doctor Carl Edward Baugh is with me. I'm Art Bell. This, of course, is Coast Roaring Through the Nighttime. And by the way, we're about to call. So if you have questions for Doctor Baugh, and I just bet you do, then bring it on.

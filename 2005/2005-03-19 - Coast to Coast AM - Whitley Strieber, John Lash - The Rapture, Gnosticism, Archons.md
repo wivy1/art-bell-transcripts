@@ -856,7 +856,7 @@ They are still here today, and they've been here for a very, very long time. And
 Presumably, if they wanted us dead or gone, we'd be dead or gone.
 
 [01:23:08] John Lash:  
-Well, have to draw, make a cautionary remark there. The Gnostics are very, very clear in saying that the archons don't are not more powerful than us more powerful than us, nor are they more evolved than us. And this again is a very unique and kind of arresting point that comes from the Gnostic teachings.
+Well, I have to make a cautionary remark there. The Gnostics are very, very clear in saying that the archons are not more powerful than us, nor are they more evolved than us. And this again is a very unique and kind of arresting point that comes from the Gnostic teachings.
 
 [01:23:36] Art Bell:  
 Nor are they evolving with us, or have they evolved as far as they're going to?

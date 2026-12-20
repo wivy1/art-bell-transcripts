@@ -777,7 +777,7 @@ Which would allow us to see what's on the other side of the universe.
 Yes.
 
 [01:16:15] Michio Kaku:  
-And to do this, you have to do what is called boiling space. If I have a microwave oven, for example, and I turn up the microwave oven, I boil water. I turn it up some more, and the water dissolves into hydrogen and electrons and protons. I turn it up some more, and the protons dissolve into quarks. I turn it up some more until I hit what is called the Planck temperature. At the Planck temperature, even space itself begins to boil. Space itself becomes unstable at the Planck temperature, and bubbles begin to form. Except not - these are not bubbles of water; they're bubbles of space. And each bubble is then a gateway to another universe.
+And to do this, you have to do what is called boiling space. If I have a microwave oven, for example, and I turn up the microwave oven, I boil water. I turn it up some more, and the water dissolves into hydrogen and electrons and protons. I turn it up some more, and the protons dissolve into quarks. I turn it up some more until I hit what is called the Planck temperature. At the Planck temperature, even space itself begins to boil. Space itself becomes unstable at the Planck temperature, and bubbles begin to form. Except these are not bubbles of water; they're bubbles of space. And each bubble is then a gateway, a gateway to another universe.
 
 [01:16:57] Art Bell:  
 Holy mackerel! Ah, what is this Planck temperature, by the way?

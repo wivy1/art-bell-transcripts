@@ -164,7 +164,13 @@ Yeah.
 Okay.
 
 [00:11:50] Robert Ghost Wolf:  
-That the world might not be the way we were told it was, and the story goes quest in this was always trying to find the truth behind a particular fable, and that fable had to do with the pale prophet. The pale prophet. The pale prophet. Good stuff, Mark. Known by various names. I just watched him, and here he's known as in here means and in North America he's been known by the names of Jesus, Wakoma that day.
+That the world might not be the way we were told it was, and the story goes quest in this was always trying to find the truth behind a particular fable, and that fable had to do with the pale prophet.
+
+[00:12:12] Art Bell:  
+The pale prophet?
+
+[00:12:13] Robert Ghost Wolf:  
+The pale prophet. Good stuff, Mark. Known by various names. I just watched him, and here he's known as in here means and in North America he's been known by the names of Jesus, Wakoma that day.
 
 [00:12:31] Art Bell:  
 Is this a native tradition? A native nation person?
@@ -575,7 +581,13 @@ Yeah, I mean, we're going to have to go find somebody that's been dead for a tho
 Unless you're willing to speculate about the Atlantean culture or a hoax, then you're lost. I mean, there's no way to explain. There is no way to explain how these things could end up in Middle America. Is there more to be yet excavated, Robert?
 
 [00:39:58] Robert Ghost Wolf:  
-There's a lot more. A lot more. There's a lot more. We've just scratched the surface. But if this one exists, the culture, the history, tradition, myth says there are twelve of them.
+There's a lot more.
+
+[00:39:59] Art Bell:  
+A lot more?
+
+[00:39:59] Robert Ghost Wolf:  
+There's a lot more. We've just scratched the surface. But if this one exists, the culture, the history, tradition, myth says there are twelve of them.
 
 [00:40:10] Art Bell:  
 Twelve sites?

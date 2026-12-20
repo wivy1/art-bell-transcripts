@@ -593,7 +593,7 @@ Well, we know for a fact that there's more than one race that's been visiting Ea
 Hear, hear.
 
 [01:19:59] Barry E. Taff:  
-And this is discussed in depth in my book. Leonard Stringfield, a lot of his, I bought everything he ever wrote, and some really good evidence collected, which I republished in my book, and they all referenced appropriately. And one of my conclusions at this point is that whoever these beings are, they may know something about our future we don't. Meaning, maybe we're not going to survive here, and they do want to replace us, or maybe they want to take our genetic makeup, take it to another star system, and build another race with it.
+And this is discussed in depth in my book. Leonard Stringfield, a lot of his, I bought everything he ever wrote, and it's some really good evidence collected, which I republished in my book, and they all referenced appropriately. And one of my conclusions at this point is that whoever these beings are, they may know something about our future we don't. Meaning, maybe we're not going to survive here, and they do want to replace us, or maybe they want to take our genetic makeup, take it to another star system, and build another race with it.
 
 [01:20:31] Art Bell:  
 Maybe I don't know how. What your, you know, this kind of crosses over into the political realm, and I don't really want to do that. But there is, I think, substantial science showing that our planet is in really, really, really serious trouble, and if we don't modify our behavior, or perhaps it's time for a statement that it's too late to modify our behavior to change what's going to happen, so, for that reason, they might be interfering. Does that touch a nerve?

@@ -597,7 +597,7 @@ Where we're really collaborating, you know, very intensely on what we call these
 Do you want to live forever?
 
 [00:54:50] Ray Kurzweil:  
-Well, I don't want to die, and I don't think I will get to the point where I want to die. But I would say that if everything stayed the same, and if our experiences stayed the same, and we didn't - we're not able to expand our minds and our experiences, all of us, including myself, would ultimately get sort of profoundly bored. We'd develop a profound ennui.
+Well, I don't want to die, and I don't think I will get to the point where I want to die. But I would say that if everything stayed the same, and if our experiences stayed the same, and we're not able to expand our minds and our experiences, all of us, including myself, would ultimately get sort of profoundly bored. We'd develop a profound ennui.
 
 [00:55:16] Art Bell:  
 Profoundly bored. I wonder how long.
