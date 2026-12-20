@@ -767,7 +767,7 @@ All right, doctor. Hold on.
 I would like to say about this shaft that we are going. I hope before May we are going to do it. And you know, there is new techniques has been found now that in five minutes you can find you can take a photograph of what's behind this door.
 
 [01:02:51] Art Bell:  
-Oh yes, I know, doctor. Hold on, we're at the bottom of the hour. We'll be right back. Doctor Zahi Hawass is my guest. This is Coast to
+Oh yes, I know, doctor. Hold on, we're at the bottom of the hour. We'll be right back. Doctor Zahi Hawass is my guest. This is Coast to Coast AM.
 
 [01:03:41] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye From east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. 1-800-618-8255. Now again, here's Art Bell.
