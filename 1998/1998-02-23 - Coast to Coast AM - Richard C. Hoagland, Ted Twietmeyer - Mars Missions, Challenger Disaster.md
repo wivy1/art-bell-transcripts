@@ -1973,10 +1973,10 @@ Oh, I thought I thought you.
 That's all right. Where are you?
 
 [02:39:37] Caller 10:  
-I'm in Toronto, Canada. Toronto.
+I'm in Toronto, Canada.
 
 [02:39:39] Art Bell:  
-All right.
+Toronto. All right.
 
 [02:39:39] Caller 10:  
 Time certainly is nigh, and I would say that the keyword tonight is pressure. I tuned in early into the show, and I unfortunately dozed off for a couple of hours. Woke up again and got you on another station. And what Richard and you are saying, absolute key words being truth, responsibility, integrity. You working in radio, Art? You must have heard of the great Canadian Marshall McLuhan.

@@ -892,10 +892,10 @@ All right. On the toll-free line, you're on the air with Budd Hopkins. Good even
 Hi. I'd like to.
 
 [01:08:38] Art Bell:  
-All right, hold on, sir. Don't do anything yet. Turn off your radio first. That's number one. Okay. All right. Now tell us where you're calling from. All right.
+All right, hold on, sir. Don't do anything yet. Turn off your radio first. That's number one. Okay. All right. Now tell us where you're calling from.
 
 [01:08:44] Caller 6 (Eric):  
-My name is Eric, and I'm calling from Eugene, Oregon.
+All right, my name is Eric, and I'm calling from Eugene, Oregon.
 
 [01:08:48] Art Bell:  
 Eugene, Oregon. All right. Go ahead.
