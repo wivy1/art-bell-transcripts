@@ -589,8 +589,29 @@ She says, "And this one occurred today. This one and that one occurred last nigh
 [01:02:38] Art Bell:  
 Ah, all right. That's what you're listening for, everybody. Here we go.
 
-[01:02:42] EVP recording:  
-And whatever it is down there is not happy with me. He doesn't like me at all. He's-he hurt me twice last night and once this morning. And what's taking place? I've got that there. I see that. And this occurred from last night. This one occurred today. This one and that one occurred last night. Something else. It ran away. It ran away. It ran away.
+[01:02:42] Unknown Speaker 1 (recording):  
+And whatever it is down there is not happy with me. He doesn't like me at all. He hurt me twice last night and once this morning.
+
+[01:02:53] Barbara McBeath (recording):  
+And what's taking place?
+
+[01:02:55] Unknown Speaker 1 (recording):  
+I've got that there.
+
+[01:02:59] Roger (recording):  
+I see that.
+
+[01:03:02] Barbara McBeath (recording):  
+And this occurred from last night?
+
+[01:03:05] Unknown Speaker 1 (recording):  
+This one occurred today. This one and that one occurred last night.
+
+[01:03:11] Barbara McBeath (recording):  
+Something else.
+
+[01:03:13] Unknown Speaker 2 (recording):  
+It ran away. It ran away. It ran away.
 
 [01:03:26] Art Bell:  
 All right. Well, that's clear. That's really clear. I mean, at the end, it says clearly it ran away, and that okay. Number one, always these questions. There were no children present.
@@ -625,7 +646,7 @@ I mean, there's really no way you could. I mean, all you'd be doing is just real
 [01:04:32] Art Bell:  
 All right. You know, it's. I don't. I don't know if I can just. I want to hear the last, just the last part of that. So I'm going to go ahead and cue this up and try and do that one more time. This. See if you think this is clearly a child's voice at the end. That is to say, what you're about to hear, or if it could possibly be a woman's voice. But clearly, it does say it ran away. So here we go.
 
-[01:05:07] Unknown Speaker 1 (recording):  
+[01:05:07] Unknown Speaker 2 (recording):  
 It ran away.
 
 [01:05:15] Art Bell:  
@@ -1282,7 +1303,7 @@ All right. Here we go.
 [01:39:42] Barbara McBeath (recording):  
 And what is transpiring here, is it something that’s fearful to you?
 
-[01:39:46] Unknown Speaker 2 (recording):  
+[01:39:46] Unknown Speaker 1 (recording):  
 Yes.
 
 [01:39:47] Unknown Speaker 3 (recording):  
@@ -1300,7 +1321,7 @@ Oh, isn’t that one an odd one? My goodness. That’s one of the more clear EVP
 [01:40:09] Barbara McBeath (recording):  
 And what is transpiring here, is it something that’s fearful to you?
 
-[01:40:14] Unknown Speaker 2 (recording):  
+[01:40:14] Unknown Speaker 1 (recording):  
 Yes.
 
 [01:40:14] Unknown Speaker 3 (recording):  

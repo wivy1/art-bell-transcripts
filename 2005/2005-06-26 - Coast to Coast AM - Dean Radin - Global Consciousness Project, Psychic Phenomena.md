@@ -74,13 +74,7 @@ I have a problem.
 Okay.
 
 [00:13:41] Caller 2:  
-And perhaps there's someone in your- in the millions of people that listen to you can help me.
-
-[00:13:49] Art Bell:  
-Mm-hmm.
-
-[00:13:50] Caller 2:  
-I live in a swamp. I have- I'm a hunter.
+And perhaps there's someone in the millions of people that listen to you can help me. I live in a swamp. I'm a hunter.
 
 [00:13:55] Art Bell:  
 You live in a swamp?

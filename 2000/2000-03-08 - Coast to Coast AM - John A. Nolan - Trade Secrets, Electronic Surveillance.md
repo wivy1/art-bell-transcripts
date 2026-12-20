@@ -357,8 +357,8 @@ Right. Yes.
 [00:33:22] Art Bell:  
 There's.
 
-[00:33:23] Unknown Speaker 1:  
-This is Nard.
+[00:33:23] Caller 6 (Bill):  
+This isn't Art.
 
 [00:33:25] Art Bell:  
 You don't say so.
@@ -633,7 +633,7 @@ Yeah, effectively. But I guess that the real issue is, are you waiting for the t
 [00:48:37] Art Bell:  
 Yeah, that some people would ask that question.
 
-[00:48:39] Unknown Speaker 2:  
+[00:48:39] Unknown Speaker 1:  
 Yeah,
 
 [00:48:40] John A. Nolan:  
@@ -1321,7 +1321,7 @@ There. I fail. I tear it in as many pieces as I can with my hand, and that's it.
 [01:26:56] John A. Nolan:  
 Well, you know, most people when they go to tear something up that's got some importance. They tear it into quarters and then throw it into the trash can.
 
-[01:27:03] Unknown Speaker 3:  
+[01:27:03] Unknown Speaker 2:  
 Yeah.
 
 [01:27:03] John A. Nolan:  
@@ -1402,7 +1402,7 @@ Yes, but is there any place in the world to equal the intelligence agency with r
 [01:29:48] John A. Nolan:  
 Well, you know that's that's really a tough, very that's a very tough and a very good question, Art. People who do intelligence work. expected on one hand to do some of the most difficult and I won't be dramatic by saying most dangerous stuff, but challenging intellectually challenging and many times physically challenging, spiritually challenging as well in many respects.
 
-[01:30:23] Unknown Speaker 4:  
+[01:30:23] Unknown Speaker 3:  
 Yeah,
 
 [01:30:23] John A. Nolan:  
@@ -1540,7 +1540,7 @@ That's really, really, really interesting because we were talking about the diff
 [01:38:10] John A. Nolan:  
 Well, certainly, and you got to understand that virtually all of the Canadian laws derive from their relationship as a as a British as part of the Great Britain as part of Great Britain. The the whole nature of their their economic structure and the whole nature of their political structure and their legal structure are mirrors of the ways that the that the Brits operate things, even to the to the level of taxation to the much to the great dismay of many of my Canadian friends who hate the
 
-[01:38:48] Unknown Speaker 5:  
+[01:38:48] Unknown Speaker 4:  
 Yeah.
 
 [01:38:48] Art Bell:  
@@ -1636,7 +1636,7 @@ How free is the society if the government is afraid of its own people?
 [01:42:58] Caller 8 (Dago Dave):  
 Right.
 
-[01:42:58] Unknown Speaker 6:  
+[01:42:58] Unknown Speaker 5:  
 Yep. Yep.
 
 [01:42:59] John A. Nolan:  
@@ -2541,13 +2541,7 @@ By creating a cyclone.
 Yes,
 
 [02:21:49] Art Bell:  
-They claim they could create a cyclone. They said they would do it once as a demonstration for free, if if that country wanted it,
-
-[02:21:58] John A. Nolan:  
-And
-
-[02:21:58] Art Bell:  
-Then after that they would charge for the service.
+They claim they could create a cyclone. They said they would do it once as a demonstration for free, if if that country wanted it, and then after that they would charge for the service.
 
 [02:22:01] John A. Nolan:  
 Right.

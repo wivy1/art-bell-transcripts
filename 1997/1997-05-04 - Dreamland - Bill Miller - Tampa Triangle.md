@@ -917,16 +917,16 @@ Perfect.
 Now I got this. There's a guy, PhD, named David Allen Lewis. He wrote a book called UFO. Now he started independent research. He's an archaeologist. When Operation Blue Book started doing its research, the Air Force, but he relates one story in his book, and it talks about an unmanned orbiter that the Russians, the USSR, sent up. It orbited Mars, and he said on the Malta Peace Accords between Gorbachev and President Bush, number two on the agenda was UFO discussions, and the Soviet Union was bringing to the table information that they had made contact on Mars. Their unmanned orbiter somehow was contacted by alien life forms, and after the message was transmitted, the whole system was shut down on their satellite, and they lost communication with the satellite. But they did receive the communication they were supposed to deliver. Have you ever heard anything so extraordinary?
 
 [01:01:04] Bill Miller:  
-Well, it doesn't surprise me. And you know, recently there was a there was talk about sending a mission up to explore one of the frozen oceans on one of the moons of Mars. I think it was up there. And all of a sudden, that got squashed real quick. I mean, they shut that down. I thought it was a good move.
+Well, it doesn't surprise me. And you know, recently there was a there was talk about sending a mission up to explore one of the frozen oceans on one of the moons of Mars. I think it was up there. And all of a sudden, that got squashed real quick. I mean, they shut that down.
 
 [01:01:20] Art Bell:  
-Actually it was Europa.
+I thought it was a good move. Actually it was Europa.
 
 [01:01:22] Bill Miller:  
-Europa,
+Europa, right.
 
-[01:01:22] Art Bell:  
-Right? That's right. A moon of Jupiter.
+[01:01:23] Art Bell:  
+That's right. A moon of Jupiter.
 
 [01:01:25] Bill Miller:  
 Jupiter.

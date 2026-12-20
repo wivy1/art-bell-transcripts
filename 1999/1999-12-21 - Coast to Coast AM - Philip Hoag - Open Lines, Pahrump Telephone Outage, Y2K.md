@@ -11,7 +11,13 @@ From the high desert and the great American Southwest, I bid you all good evenin
 Well, all right. Once again, to you in the blind. I'm Art Bell, and this is Coast to Coast AM. And I think we are indeed coast to coast. But the only people who can call us are here in Pahrump, Nevada. And I'm giving out two phone numbers for that right now: 727-1222 and 727-1295. Now, let's talk to a couple of Pahrumpians. That's all I can do right now. Hello there. First time callers, area code 775-727-1222. We don't want you to give your number on the air.
 
 [00:07:26] Caller 1:  
-No, I'm not going- I was. I'm talking.
+No, I'm not going to give my telephone number on the air.
+
+[00:07:28] Art Bell:  
+Okay.
+
+[00:07:28] Caller 1:  
+No, it's just the station I was talking about.
 
 [00:07:31] Art Bell:  
 Oh, in other words, you're listening to 840.
@@ -53,7 +59,13 @@ Yeah, just sounds just like it. The way the wind comes around the corner. Well, 
 And you've noticed you have no long distance phone service.
 
 [00:08:33] Caller 1:  
-No, and I'm sorry, minute I wouldn't be able to get you. I tried to call you on one old number, but I guess it was the wrong number. Uh huh. But anyway, I sure love your program, and I've got I've ordered your books, and I love your books.
+No, and I thought for a minute I wouldn't be able to get you. I tried to call you on one old number, but I guess it was the wrong number.
+
+[00:08:41] Art Bell:  
+Uh-huh.
+
+[00:08:42] Caller 1:  
+But anyway, I sure love your program, and I've got I've ordered your books, and I love your books.
 
 [00:08:47] Art Bell:  
 Well, thank you. You're really going to love Global Superstorm.
@@ -101,7 +113,7 @@ Oh my God! And she's. I could give a dollar to my mother. Yeah, that was my moth
 Ah ha ha!
 
 [00:09:48] Caller 1:  
-I'll be doggone done. I thought you know, one time I walked up there, not to. I'm not even going to hitch because you know who knows what's going to pick me up. So I says, here comes the car and it stops. I said, well, should I or not? To myself, I'm talking. I always talk to myself. Anyway, it was a woman. She says, "Can I give you a lift?" Sure.
+I'll be doggone done. I thought you know, one time I walked up there, and I said, well, I'm not even going to hitch because you know who knows what's going to pick me up. So I says, here comes the car and it stops. I said, well, should I or not? To myself, I'm talking. I always talk to myself. Anyway, it was a woman. She says, "Can I give you a lift?" Sure.
 
 [00:10:08] Art Bell:  
 Well, you would know it would be her because she's kind of Asian looking. She's part Filipino.
@@ -518,7 +530,7 @@ For Y2K, in case something goes wrong, and I had to put out a message saying, "G
 I hear a phone ringing.
 
 [00:28:38] Caller 6:  
-No, that was I get more mail coming in.
+No, that was more mail coming in.
 
 [00:28:39] Art Bell:  
 Oh, there's mail coming in. I see. For some odd reason, I've got an internet connection. I have no idea how because everything else between here and Las Vegas, hardwire's down. So, I have no idea how I'm achieving an internet connection.

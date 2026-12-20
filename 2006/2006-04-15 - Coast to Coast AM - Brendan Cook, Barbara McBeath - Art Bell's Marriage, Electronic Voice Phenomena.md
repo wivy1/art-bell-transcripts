@@ -861,14 +861,26 @@ All right. This first one, you're going to hear Roger, one of the members of the
 [00:58:30] Art Bell:  
 Okay, let's take a listen.
 
-[00:58:32] Mausoleum recording:  
-What? I
+[00:58:32] Roger (recording):  
+Hey, Brendan.
 
-[00:58:34] Mausoleum recording:  
-Heard so freaky. Huh. Okay.
+[00:58:33] Brendan Cook (recording):  
+Yo.
+
+[00:58:34] Roger (recording):  
+Come here when you can. I'll show you something freaky.
+
+[00:58:37] Brendan Cook (recording):  
+What?
+
+[00:58:38] Roger (recording):  
+I'll show you something freaky.
+
+[00:58:40] Unknown Speaker 2 (recording):  
+Huh.
 
 [00:58:52] Art Bell:  
-The there was obviously a lot of echo because it was inside the mausoleum, so that was a natural echo, right?
+Okay. There was obviously a lot of echo because it was inside the mausoleum, so that was a natural echo, right?
 
 [00:59:00] Brendan Cook:  
 Oh yeah.
@@ -889,6 +901,12 @@ You know, to bring it inside this mausoleum, the big marble ceilings and everyth
 Lots of echo. Yeah. All right. One more time.
 
 [00:59:21] Roger (recording):  
+Hey, Brendan.
+
+[00:59:21] Brendan Cook (recording):  
+Yo.
+
+[00:59:23] Roger (recording):  
 Come here when you can. I'll show you something freaky.
 
 [00:59:25] Brendan Cook (recording):  
@@ -960,7 +978,7 @@ And it almost sounds like the same voice as before, but this time she says, "I'm
 [01:01:12] Art Bell:  
 Huh. All right. Here we go. Listen carefully. You're you're trying to hear. I'm really warm at the end. We'll talk a little bit about that. About trying to hear something. Yeah. War. I'm getting warm. No question about that. I think that was quite clear. Even though the echo was definitely there, that's really weird. The fact that the echo is there is really weird. That does almost nail it down, doesn't it? That it's an actual audible imprint that we're getting. Now they've gone to condenser mics, which are famously more sensitive than other types they have used in the past. So you will hear again. I think they're right. I'm getting warm. Now there is always the question of whether they heard I'm really warm. And you know they just told you essentially what to hear, and so that's what you hear. Your brain, of course, tries to make sense out of something that apparently does not make sense. That's what we do with it. Our brains do that. If I were to show you a picture of some random clouds, if you sat there and looked at it long enough, you would say, "Well, gee, that looks like a rabbit," or " It looks like..." Well, it works the same way with audio. If it is suggested to you that you will hear something, you hear it. Again, see if you hear. I'm getting, or rather, I'm really warm. Listen carefully.
 
-[01:02:59] Unknown Speaker 2 (recording):  
+[01:02:59] Unknown Speaker 3 (recording):  
 Yeah.
 
 [01:03:08] Art Bell:  
@@ -1123,7 +1141,7 @@ We invite you to speak with us. We invite you to tell your name and talk with us
 That sure does sound like a woman laughing to me. And okay, so that's Barbara leaving the mausoleum, closing the door, and then comes the laugh. Is anybody here? No, no, no, no. Let's go back here. Here we go.
 
 [01:12:00] Barbara McBeath (recording):  
-We invite you to speak with us. We invite you to tell your name and talk with us as you introduce yourself. I'm Barbara.
+We invite you to speak with us. And we'd like to tell your name and talk with us as you introduce yourself. I'm Barbara.
 
 [01:12:31] Art Bell:  
 That is clearly a woman's laugh.
@@ -1434,7 +1452,7 @@ All right, here we go.
 [01:24:55] Brendan Cook (recording):  
 See, mainly what I'm doing with the photographs now is just photographs to document the way the place looks.
 
-[01:25:01] Unknown Speaker 3 (recording):  
+[01:25:01] Unknown Speaker 4 (recording):  
 Yeah.
 
 [01:25:03] Art Bell:  
@@ -1449,14 +1467,11 @@ All right, that in mind, here it is again.
 [01:25:36] Brendan Cook (recording):  
 See, mainly what I'm doing with the photographs now is just photographs to document the way the place looks.
 
-[01:25:44] Unknown Speaker 3 (recording):  
+[01:25:44] Unknown Speaker 4 (recording):  
 Yeah.
 
-[01:25:44] Unknown Speaker 4:  
-Yeah, that's
-
 [01:25:51] Art Bell:  
-That's quite clear. Definitely quite clear. I can tell you this: you're going to have a lot of luck if you take some good software and a computer and you filter out what is now become the ambient amplifier noise of the condenser mic. If you filter that out, it's going to get scary clear,
+Yeah, that's quite clear. Definitely quite clear. I can tell you this: you're going to have a lot of luck if you take some good software and a computer and you filter out what is now become the ambient amplifier noise of the condenser mic. If you filter that out, it's going to get scary clear,
 
 [01:26:18] Brendan Cook:  
 And that almost worries me in a way. I mean, as you've noticed listening to these, all EVP seems to have this general sound. A lot of them seem to be devoid of consonants, and I just-I mean-that was the whole reason for starting this condenser mic - is just to hear how clear we could possibly get these.
@@ -1623,8 +1638,14 @@ All right. Now this one, this gives you a comparison. This was actually recorded
 [01:35:24] Art Bell:  
 Okay, let's see.
 
-[01:35:25] Unknown Speaker 5 (recording):  
-No, no,
+[01:35:25] Roger (recording):  
+Hey, Brendan.
+
+[01:35:27] Brendan Cook (recording):  
+Yo.
+
+[01:35:28] Roger (recording):  
+Come here when you can. I'll show you something freaky.
 
 [01:35:32] Art Bell:  
 No, no, no, no, no, again. The operator here is in the wrong place. Let's try it again.
@@ -1731,7 +1752,7 @@ It's a child that it sounds like a child, and he he says either he cut my face o
 [01:39:58] Art Bell:  
 So what you're going to hear is not a looped thing, which we do for clarity, so you can hear it several times normally. But it's going to be just repeated six times.
 
-[01:40:07] Unknown Speaker 4:  
+[01:40:07] Unknown Speaker 5:  
 Yes.
 
 [01:40:08] Art Bell:  
@@ -2088,7 +2109,7 @@ Here we go.
 [01:57:46] Unknown Speaker 6 (recording):  
 Oh.
 
-[01:57:47] Unknown Speaker 3 (recording):  
+[01:57:47] Unknown Speaker 4 (recording):  
 I don't think you can do it while you're still recording that, do you?
 
 [01:57:55] Brendan Cook (recording):  
@@ -2214,7 +2235,7 @@ You're going to die. Really? Does it really say you're going to die?
 [02:04:47] Brendan Cook (recording):  
 Is your thing recording?
 
-[02:04:50] Unknown Speaker 3 (recording):  
+[02:04:50] Unknown Speaker 4 (recording):  
 Not yet.
 
 [02:04:53] Brendan Cook (recording):  
@@ -2241,7 +2262,7 @@ Yeah, Barb. Yeah, I know we're all going to die, but most of us not expecting to
 [02:05:35] Brendan Cook (recording):  
 Is your thing recording?
 
-[02:05:36] Unknown Speaker 3 (recording):  
+[02:05:36] Unknown Speaker 4 (recording):  
 Not yet.
 
 [02:05:37] Brendan Cook (recording):  

@@ -1687,10 +1687,10 @@ Not at all. Not that I'm aware of.
 You know a fellow named Mike Markham?
 
 [02:02:28] Rodney:  
-No, I
+No, I don't.
 
 [02:02:29] Art Bell:  
-Don't. You don't know Mike Markham? All right, just checking. So anyway, you got all this done, and then how did you summon, or how did your wife, I guess, who you had been making fun of, summon this spirit?
+You don't know Mike Markham? All right, just checking. So anyway, you got all this done, and then how did you summon, or how did your wife, I guess, who you had been making fun of, summon this spirit?
 
 [02:02:43] Rodney:  
 Well, she got up on the the platform that I've talked about, sat on the sofa, and she goes into like a trance. I would say for about five minutes, and then she'll start talking and mumbling and. that's what I used to laugh at because I didn't think there was anything there that she was really talking to. But now I'm convinced that there are. I haven't actually seen it with my own eyes. I can tell we have a thermometer outside the area one on the inside of the area.

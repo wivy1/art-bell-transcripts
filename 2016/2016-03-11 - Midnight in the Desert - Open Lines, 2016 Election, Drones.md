@@ -1562,7 +1562,7 @@ My dear friend, if they hadn't robbed the fund, there'd be plenty of money to pa
 Yes, yes, yes. People live now. Now people live longer. But if you were to take the money that you put in Social Security, that money does not pay for the benefits that the average worker eventually.
 
 [01:51:31] Art Bell:  
-Oh, sir, the reason the money isn't there is the reason the money is there is because they stole it. Come on, be real.
+Oh, sir, the reason the money isn't there is because they stole it. Come on, be real.
 
 [01:51:37] Caller 22:  
 No, the reason we have problems is because people do not want to ever either pay more taxes or cut spending. They want to the same people who would say they want a smaller government. If you ask them on specific programs, it would be Social Security or.

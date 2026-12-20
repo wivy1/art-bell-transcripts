@@ -4008,8 +4008,8 @@ That ending's classic. I'm afraid to.
 [02:35:12] Art Bell:  
 Yeah, I like that.
 
-[02:35:17] Art Bell:  
-You know, do you ever get to follow up and find out, for example, what the hell he was talking about?
+[02:35:16] Art Bell:  
+Oh, geez. You know, do you ever get to follow up and find out, for example, what the hell he was talking about?
 
 [02:35:24] Leland Gregory:  
 They, yeah, the police on that one, you know, like they're local. He was, he was on something pretty substantial,

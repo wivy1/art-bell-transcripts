@@ -930,7 +930,7 @@ All right, let's look deeper for a moment. Free energy suddenly creates no more 
 So, what are you telling me that?
 
 [01:31:47] Glenn Steckling:  
-So, what I'm telling you is that we do want - we do not want rapid change until we have managed to incorporate it in such a fashion that we can charge for it.
+So, what I'm telling you is that we don't want... we do not want rapid change until we have managed to incorporate it in such a fashion that we can charge for it.
 
 [01:31:56] Art Bell:  
 So then, free energy would destroy the world as we know it.

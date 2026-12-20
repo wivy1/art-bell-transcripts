@@ -523,7 +523,7 @@ No, and I have not reviewed. That would be something the FBI would do would revi
 Well, they say they have the names.
 
 [00:38:35] Art Bell:  
-You know, they say they have the names.
+Yeah, they say they have the names.
 
 [00:38:37] Caller 9:  
 Well, at least seven have been proven to be still alive and living.

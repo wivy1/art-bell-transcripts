@@ -803,7 +803,7 @@ All right. What is our assuming that Mars Observer is history? What is the next 
 [01:25:26] Stanley McDaniel:  
 I understand that the Clementine that is being launched, I believe, in January to go to the moon, could be diverted and sent to Mars instead with relatively little expense. The Clementine option was one of the ones put forward at the time when NASA was saying they were going to try to get a quick return mission, one as soon as possible. And I believe that the JPL people, for unknown reasons, refused to look at that option.
 
-My understanding now is that NASA has apparently dropped the idea of trying to get a quick return mission and is just going to go for something more elaborate, possibly around 1980, 1996.
+My understanding now is that NASA has apparently dropped the idea of trying to get a quick return mission and is just going to go for something more elaborate, possibly around 1996.
 
 [01:26:14] Art Bell:  
 Well, I'm not a great believer in conspiracies, but it sure does look like NASA doesn't want to go to Mars, and it looks like when they were on their way to Mars, they didn't really want to be, and one can conjecture that they made a choice late not to. And I just something smells fishy with this whole business.

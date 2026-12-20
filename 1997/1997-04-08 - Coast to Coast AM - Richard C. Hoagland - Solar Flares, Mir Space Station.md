@@ -308,7 +308,7 @@ Fields. Yeah.
 And depending upon the strength of the material, how long it takes to go past the Earth, the blob is of course not a point. It's a blob. It takes some time for it to move past the Earth. Well, Telstar. It will cause all kinds of havoc with finely tuned satellite hardware in space. Right.
 
 [00:14:49] Art Bell:  
-Telstar 401 was lost along with, I guess, a couple of military satellites when with a more minor occurrence than this not guess it's anybody's guess, Richard. It could either come and be relatively harmless, or it could be very harmful to satellites. Which well,
+Telstar 401 was lost along with, I guess, a couple of military satellites when with a more minor occurrence than this not long ago. How... I guess it's anybody's guess, Richard. It could either come and be relatively harmless, or it could be very harmful to satellites. Which well,
 
 [00:15:08] Richard C. Hoagland:  
 I think the folks in the know know exactly how harmful, and they're not telling us, and that is bad news. That tells me that they're not being candid, and the fact that WWV four days after this event is not saying a damn thing about it indicates your government is not playing straight with you. If you wanted a more definitive example of how folks, when they get news they don't think we can handle, don't tell us the truth, that's a quintessence example.

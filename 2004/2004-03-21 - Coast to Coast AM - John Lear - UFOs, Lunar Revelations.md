@@ -1181,7 +1181,7 @@ So there were a lot of those guys around there, you know, all the time. I guess 
 Apparently so. Have you had an opportunity to go through his, you know, his things, his belongings, the family heirlooms, all that sort of thing? Any anything ever show up?
 
 [01:51:40] John Lear:  
-No, as you know, we didn't get along, and after he passed away, mom donated everything to the Aviation Museum in Dallas, and then they didn't do with anything, so it was redonated to the Seattle Museum of Flight, and after she passed away, there was a few things left up there, but nothing that you know that would have anything like.
+No, as you know, we didn't get along, and after he passed away, mom donated everything to the Aviation Museum in Dallas, and then they didn't do with anything, so it was redonated to the Seattle Museum of Flight, and after she passed away, there was a few things left up there, but nothing that, you know, that would have anything like that.
 
 [01:52:06] Art Bell:  
 Can I ask? We're going to go to calls here because a lot of people want to talk to you. And the last time you were on, I didn't really give the audience a chance. I hogged you, but it's a personal question, John. Thinking back, you had so much in common in so many ways. I mean, you had aircraft, the love of aviation, even if you didn't know it at the time, your dad's interest. So much in common. Why didn't you get along?

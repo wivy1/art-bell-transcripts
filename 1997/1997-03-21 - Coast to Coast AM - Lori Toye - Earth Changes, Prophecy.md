@@ -644,7 +644,10 @@ No, because you're not rendering good news necessarily, Lori. Hold on, we'll be 
 Well, good morning everybody. I am Art Bell and Lori Toye is my guest. She is one of our nation's great prophets. And we'll get back to her in a moment.
 
 [01:07:22] Art Bell:  
-This is not going to surprise you. There has just been a mild earthquake in eastern Oregon. Seismologist at the University of Washington in Seattle say the quake measured 3.9 in magnitude. It was 128 miles east of Portland, Oregon, in Gilliam County. Seismologists, get this, say the quake was focused about one mile below the Earth's surface. There will be more news of quakes before this night and the next night end. We are in a very specific window for earthquakes. A comet blazes in our night sky tomorrow night during a full moon. There will be a near full eclipse. My guest is Lori Toye, and here she is once again. Lori, here's somebody with a sense of humor. Brian says Lori just doesn't realize the EPA will not put up with this scenario. It'd be a major challenge.
+This is not going to surprise you. There has just been a mild earthquake in eastern Oregon. Seismologist at the University of Washington in Seattle say the quake measured 3.9 in magnitude. It was 128 miles east of Portland, Oregon, in Gilliam County. Seismologists, get this, say the quake was focused about one mile below the Earth's surface. There will be more news of quakes before this night and the next night end. We are in a very specific window for earthquakes. A comet blazes in our night sky tomorrow night during a full moon. There will be a near full eclipse. My guest is Lori Toye, and here she is once again. Lori, here's somebody with a sense of humor. Brian says Lori just doesn't realize the EPA will not put up with this scenario.
+
+[01:08:25] Lori Toye:  
+It'd be a major challenge.
 
 [01:08:28] Art Bell:  
 Yeah. Would you ask Lori? I'm reading you faxes that are pouring in. Would you ask Lori about the thought of how all of the prophecies are connected to a group over soul, sort of an overall consciousness. Consciousness. I'm sorry. In other words, as we are matter and spirit, therefore we as a whole do encompass the earth, and the earth is also matter, so it is spirit. You know the concept of Mother Earth, and we are part of that.

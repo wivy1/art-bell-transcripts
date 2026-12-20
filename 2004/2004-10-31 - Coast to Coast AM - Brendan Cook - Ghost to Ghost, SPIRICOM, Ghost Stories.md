@@ -1697,13 +1697,13 @@ Out of the room,
 Or through something to
 
 [02:30:24] Caller 23:  
-Out of the door. Door was open.
+Out of the door. Door was open. She went out of the door.
 
 [02:30:26] Art Bell:  
-Got it. Got it.
+Got it.
 
 [02:30:27] Caller 23:  
-What makes the story even more bizarre is the fact when he was telling the story, I was kind of like, " Well, okay, whatever." He says, " I was telling my dad about this story," and he says, " What house was that?" And he explained what that house was that. He goes, " Well, his dad used to be a cop. Was my rookie year as a cop. I got a call in that house, and a lady was shot in that house and killed through the window, that front door, that front window there in the house.
+What makes the story even more bizarre is the fact when he was telling me the story, I was kind of like, " Well, okay, whatever." He says, " I was telling my dad about this story," and he says, " What house was that?" And he explained to him where that house was at. He goes, " Well, his dad used to be a cop. Was my rookie year as a cop. I got a call in that house, and a lady was shot in that house and killed through the window, that front door, that front window there in the house.
 
 [02:30:56] Art Bell:  
 Yeah. Well, a lot of this activity seems to circle around those who died. How should I put it? Unexpectedly. I guess we all, most of us, die unexpectedly, but in a violent way. Suicides seem to linger. There's more to this world, this world we live in, than is apparent on the surface. And if tonight's program doesn't prove that, I don't know what does. From the high desert in the darkness, this is Coast to Coast AM on Halloween, or is it now the day of the dead?

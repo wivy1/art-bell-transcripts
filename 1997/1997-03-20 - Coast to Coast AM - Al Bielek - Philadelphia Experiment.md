@@ -1746,7 +1746,7 @@ Hi, Al. Yeah.
 Where are you?
 
 [01:56:16] Caller 4:  
-Julie from KFIR.
+Julie from KFAR.
 
 [01:56:17] Art Bell:  
 Oh, in Fairbanks, Alaska.

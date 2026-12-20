@@ -175,7 +175,7 @@ Hi.
 This is Louise calling from British Columbia.
 
 [00:26:59] Art Bell:  
-Yet another Canadian. What? What are the odds?
+Yet another Canadian. What are the odds?
 
 [00:27:02] Caller 2 (Louise):  
 Fascinating that it hasn't been in our papers or hasn't been talked about on our local radio or TV yet.

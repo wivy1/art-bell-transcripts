@@ -158,7 +158,7 @@ Yeah, well, maybe not widely distributed in, you know, in private areas, but you
 It would be very interesting. I think the nature of work like that would be fantastic enough that just out of just plain interest, I think virtually anybody would want to see what happened.
 
 [00:09:15] Tricia McGill:  
-Yeah, they did a lot with twins.
+Yeah, they did a lot with twins, that kind of thing.
 
 [00:09:17] Art Bell:  
 Oh, the Nazis?

@@ -1316,10 +1316,10 @@ And what happened then?
 I was touched by the creator of creators.
 
 [01:53:21] Art Bell:  
-Really? Well, I'm almost at a loss for words, and that's unusual for me. I'm
+Really? Well, I'm almost at a loss for words, and that's unusual for me.
 
 [01:53:29] Caller 10:  
-I'm the same man that that called you the night that the Hopis were on.
+I'm the same man that called you the night that the Hopis were on.
 
 [01:53:33] Art Bell:  
 No, I remember. Yeah. Okay. I remember, and I think I told you should call back when we're in open lines, and we are now.

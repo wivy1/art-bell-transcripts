@@ -2036,10 +2036,10 @@ You remember what he said about seven to ten days or so, something in the skies?
 And I don't know if that's it because, quite simply, it could have been that part of that flare that we're supposed to go through from the sun.
 
 [02:46:21] Art Bell:  
-Oh, it
+Oh, it probably was.
 
 [02:46:21] Caller 26:  
-Probably was. Because I can tell you right now. Normally, I listen to you either out of Cleveland, Omaha,
+Because I can tell you right now. Normally, I listen to you either out of Cleveland, Omaha,
 
 [02:46:29] Art Bell:  
 Yes,

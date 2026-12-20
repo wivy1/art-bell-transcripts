@@ -935,9 +935,9 @@ The smoking gun. I was up in Missouri last year, and I saw a winged aircraft wit
 When you say winged, that brings to mind more of a bird than a plane.
 
 [00:39:34] Caller 11 (Randy):  
-Well, I had a friend with me at the time. I told her grab her camcorder and take a picture of it. And by the time I said that, I looked over again. That plane was taking off and
+Well, I had a friend with me at the time. I told her to grab her camcorder and take a picture of it. And by the time I said that, I looked over again. That plane was taking off and leaving us.
 
-[00:39:44] Art Bell:  
+[00:39:46] Art Bell:  
 Okay, so it was a plane. It was not a bird.
 
 [00:39:48] Caller 11 (Randy):  

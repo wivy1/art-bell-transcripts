@@ -1907,8 +1907,11 @@ It's already going on.
 [02:04:02] Caller 22:  
 And let me ask you a question. You had a guest on that said the reason that we went into Iraq was because of the the conversion from American dollars to Euro dollars.
 
-[02:04:13] Art Bell:  
-Well, you remember that? Yeah, I remember.
+[02:04:13] Caller 22:  
+Do you remember that?
+
+[02:04:14] Art Bell:  
+Yeah, I remember.
 
 [02:04:16] Caller 22:  
 What do you think of that?

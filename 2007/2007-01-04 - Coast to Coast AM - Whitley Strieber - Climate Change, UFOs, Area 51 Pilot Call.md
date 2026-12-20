@@ -830,13 +830,10 @@ Yes, yes.
 What's so funny? I mean, why is it funny?
 
 [01:47:47] Art Bell:  
-Well, the only reason it's funny to me is is is the irony of the people who say they have no recollection of anything of that sort. Now, now, mind you, these were pilots making these observations. United Airlines pilots,
-
-[01:48:03] Whitley Strieber:  
-And
+Well, the only reason it's funny to me is is is the irony of the people who say they have no recollection of anything of that sort. Now, now, mind you, these were pilots making these observations. United Airlines pilots.
 
 [01:48:03] Art Bell:  
-Yeah, and everybody else was unbelievable.
+That's my point. That's my point. And everybody else was unbelievable.
 
 [01:48:10] Whitley Strieber:  
 Apparently, an intelligently guided craft of non-human or unknown origin was seen by a large number of airline employees and pilots, and everybody's laughing about it.

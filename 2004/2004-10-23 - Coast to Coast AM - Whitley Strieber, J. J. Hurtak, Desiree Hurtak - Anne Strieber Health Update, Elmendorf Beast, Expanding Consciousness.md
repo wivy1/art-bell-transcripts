@@ -1139,7 +1139,7 @@ Okay.
 How many branches or sections of our government, either one of you, are actually aware of the receipt of these messages and the ongoing contact?
 
 [02:23:31] Desiree Hurtak:  
-Well, I think they initially started with the Navy way back when, so you'd have to include the Navy, and then of course the Air Force. That was where the principal ones. Wait, you know.
+Well, I think they initially started with the Navy way back when, so you'd have to include the Navy, and then of course the Air Force. Those were the principal ones way back, you know.
 
 [02:23:40] Art Bell:  
 So you think the Navy and the Air Force are both aware?

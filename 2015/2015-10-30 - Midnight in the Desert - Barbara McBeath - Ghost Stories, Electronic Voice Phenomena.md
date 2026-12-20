@@ -138,7 +138,7 @@ Wow, that was very, very very clear, very clear, and people should understand th
 Yes, it is, and sometimes they're so whispery. We recorded so many that we are not able to use on a radio show just because of how low and soft they are.
 
 [00:18:27] Art Bell:  
-Right. So what we're going through tonight is from years past. Cream of the crop, never most of them never heard on the radio. I would say, huh?
+Right. So what we're going through tonight is from years past. Cream of the crop, most of them never heard on the radio. I would say, huh?
 
 [00:18:35] Barbara McBeath:  
 Yeah, I believe so. Most of these have not been heard.

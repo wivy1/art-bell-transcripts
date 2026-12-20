@@ -1832,7 +1832,13 @@ Okay. Well, he did. He also encountered a lot of what you encountered, but you k
 Yeah, and that's the bad news.
 
 [01:44:20] Art Bell:  
-That's bad. He says it, "Beat me, hurt me, let me die." He says it just like that. He says it exactly like that.
+That's bad.
+
+[01:44:21] Pamela Reynolds:  
+Oh, no. "Beat me, hurt me, let me die."
+
+[01:44:23] Art Bell:  
+He says it just like that. He says it exactly like that.
 
 [01:44:27] Pamela Reynolds:  
 Well.
@@ -2315,10 +2321,10 @@ Precisely.
 So that even
 
 [02:07:19] Pamela Reynolds:  
-Also the timing of the conversation that I heard
+Also, the timing of the conversation that I heard was precise.
 
 [02:07:23] Art Bell:  
-Was precise. Was precise.
+Was precise.
 
 [02:07:26] Pamela Reynolds:  
 Precise with the exiting of the body and the visual. I'm told that they normally do not have to defibrillate patients.

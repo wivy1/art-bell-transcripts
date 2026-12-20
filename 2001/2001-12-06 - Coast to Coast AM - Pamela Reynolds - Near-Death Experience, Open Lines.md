@@ -689,13 +689,13 @@ Oh, sorry to hear that.
 But we'll be okay. We'll get through it.
 
 [00:44:31] Art Bell:  
-Well, after what you've been through. Really, it's a little thing.
+Well, after what you've been through.
 
-[00:44:36] Pamela Reynolds:  
-Yeah.
+[00:44:33] Pamela Reynolds:  
+Really, it's a little thing.
 
 [00:44:36] Art Bell:  
-When I guess I don't even know where to begin here. I guess it would be appropriate to ask you how you discovered that you had an. I mean, how do you know that you have an aneurysm in your brain?
+Yeah. When I guess I don't even know where to begin here. I guess it would be appropriate to ask you how you discovered that you had an. I mean, how do you know that you have an aneurysm in your brain?
 
 [00:44:49] Pamela Reynolds:  
 Well, Art, I was very lucky. Most people don't. They go about their lives
@@ -1070,7 +1070,13 @@ Right in the middle of the brain.
 In the middle of the brain.
 
 [00:55:15] Pamela Reynolds:  
-Right. So if it went, all my functions went with it. Always very, very dangerous procedure, and Doctor Spetzler said that he only did this and as a last-ditch effort to save a life because.
+Right. So if it went, all my functions went with it.
+
+[00:55:20] Art Bell:  
+Holy smokes!
+
+[00:55:21] Pamela Reynolds:  
+It's a very, very dangerous procedure, and Doctor Spetzler said that he only did this and as a last-ditch effort to save a life because.
 
 [00:55:30] Art Bell:  
 He tell you how many times he had performed this previously?
@@ -2825,10 +2831,10 @@ Mm-hmm.
 I think that it's just so incredible. I couldn't get my mind around it.
 
 [02:17:16] Art Bell:  
-And your sense was that there was one other level or one other place beyond where you were, or many places beyond worlds within worlds?
+And your sense was that there was one other level or one other place beyond where you were, or many places beyond where you were?
 
-[02:17:25] Pamela Reynolds:  
-No, I had a sense of vast, huge, different places for different people at different stages of development. I still had that strong sense. Some of us are well. We're all still learning on a level. I don't believe the educational process stops when you die. It certainly didn't for me. It seems to have begun.
+[02:17:24] Pamela Reynolds:  
+Worlds within worlds. No, I had a sense of vast, huge, different places for different people at different stages of development. I still had that strong sense. Some of us are well. We're all still learning on a level. I don't believe the educational process stops when you die. It certainly didn't for me. It seems to have begun.
 
 [02:17:46] Art Bell:  
 There are many people in the world who believe in reincarnation that souls come back to earth for another shot. Any indication that that would or wouldn't be true?

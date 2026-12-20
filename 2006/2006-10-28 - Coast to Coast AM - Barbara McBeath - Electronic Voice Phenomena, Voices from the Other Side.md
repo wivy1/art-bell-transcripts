@@ -673,7 +673,7 @@ We invite you to speak with us. We invite you to tell your name and talk with us
 My God! You certainly can hear it. It's hard to hear. It's kind of, it's pretty far down in the noise. But listen very carefully, folks, and you can hear again to me what sounds like perhaps a child's voice or a young voice because it's very high pitched. Listen.
 
 [01:10:20] Barbara McBeath (recording):  
-We invite you to speak with us. We invite you to tell your name and talk with us as you introduce yourself. I'm Barbara.
+We invite you to speak with us. And we'd like to tell your name and talk with us as you introduce yourself. I'm Barbara.
 
 [01:10:53] Art Bell:  
 Okay, that really again sounds like a young voice to me. Simply because the pitch is so high, Barbara.

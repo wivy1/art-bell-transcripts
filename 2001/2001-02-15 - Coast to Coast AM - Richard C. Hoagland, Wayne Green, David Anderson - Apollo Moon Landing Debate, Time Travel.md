@@ -884,10 +884,10 @@ Yes, I did.
 Where do you come down in all of that? Do you think there is any sort of reasonable evidence that we did not go to the moon? What do you think?
 
 [00:47:44] David Anderson:  
-Oh, you're going to put me on the spot here. Oh yeah, sure.
+Oh, you're going to put me on the spot here.
 
 [00:47:46] Art Bell:  
-That's what I do for a living.
+Oh yeah, sure. That's what I do for a living.
 
 [00:47:48] David Anderson:  
 Well, you know what's interesting. The only way I can answer that question is that it's kind of the same way I look at my life now. Even though my background is in hard science and physics and mathematics, I've learned that by opening up my mind to any possibility that has plausible scientific foundation, that you can learn a lot. So I certainly wouldn't exclude anything your guests are saying, and I think it's worth listening to.

@@ -1581,13 +1581,7 @@ That's the danger of it.
 Hi, you're on the air with Bill Sweet. Good morning.
 
 [02:30:43] Caller 14:  
-Good morning. I just have a quick theory on what I think happened.
-
-[02:30:47] Art Bell:  
-Go ahead.
-
-[02:30:47] Caller 14:  
-I think our two gentlemen here that had this incident were more than likely trespassing in a realm of consciousness, and I think it's a definite possibility that their consciousness were turned against them.
+Good morning. I just have a quick theory on what I think happened. I think our two gentlemen here that had this incident were more than likely trespassing in a realm of consciousness, and I think it's a definite possibility that their consciousness were turned against them.
 
 [02:31:01] Art Bell:  
 They were trespassing. They were trespassing in a realm of consciousness.

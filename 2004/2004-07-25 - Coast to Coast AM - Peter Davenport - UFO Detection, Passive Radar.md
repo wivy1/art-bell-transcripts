@@ -1193,13 +1193,7 @@ No, it makes all the sense in the world. Once you know where the target is, then
 Yep, that's what they did with missiles back in the fifties and sixties. We've all seen those cameras that tilt back very rapidly when the missile is launched from its launch pad.
 
 [02:26:01] Art Bell:  
-Now, where's you know? I mean, this is going to take some money.
-
-[02:26:06] Peter Davenport:  
-Yep.
-
-[02:26:07] Art Bell:  
-As well as organization, and where's that coming from?
+Now where's— you know, I mean, this is going to take some money as well as organization. And where is that coming from?
 
 [02:26:11] Peter Davenport:  
 Yeah, that's part of the problem we have not figured out, Art. You know, let me tell you a little story about that money. I have made this presentation to what we are technically capable of doing to four billionaires. That's B billionaires with a B as in boy.

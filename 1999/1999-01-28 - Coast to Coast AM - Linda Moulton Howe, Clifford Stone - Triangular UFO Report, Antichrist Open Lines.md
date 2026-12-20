@@ -679,7 +679,7 @@ That's me.
 No.
 
 [01:08:03] Caller 4:  
-I just want to make sure that the fact that I've yet to enter the media has. This will be my first media entrance.
+I just want to make sure that the fact that I've yet to enter the media has... It seems strange that this will be my first media entrance.
 
 [01:08:22] Art Bell:  
 You know what? I think I want to know first of all.

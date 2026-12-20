@@ -221,16 +221,16 @@ Oh gee, that is really a stuffed question, if you will, because a lot of my reco
 Yeah, but I'm not after that. I'm after your story.
 
 [00:19:13] Michelle LaVigne:  
-Okay, let me think. On in general, I'm usually picked up from my my home, usually in my bedroom. Generally, I'm woken up somehow. Sometimes they they like to pull my hair or say my name, and I and I wake up and I find that the room has usually there's a bluish, like a almost an electric powder blue. I know it's hard to explain the color light in the room. And are
+Okay, let me think. On in general, I'm usually picked up from my my home, usually in my bedroom. Generally, I'm woken up somehow. Sometimes they they like to pull my hair or say my name, and I and I wake up and I find that the room has usually there's a bluish, like a almost an electric powder blue. I know it's hard to explain the color light in the room.
 
 [00:19:39] Art Bell:  
-You married, Michelle?
+And are you married, Michelle?
 
 [00:19:40] Michelle LaVigne:  
-Yes, I
+Yes, I am.
 
 [00:19:41] Art Bell:  
-Am. I mean, this is a lot to be going on. Where is your husband?
+I mean, this is a lot to be going on. Where is your husband?
 
 [00:19:45] Michelle LaVigne:  
 Well, generally, sometimes, sometimes he he is taking part in this, and but most of the time he's lying there on the bed and he's totally oblivious to what's going on. He's put in a very deep state of sleep, and so and that's very common actually for people who have abduction experiences to have a loved one or a roommate or whatever to be totally oblivious of what's happening to this to the person to the abductee.

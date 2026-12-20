@@ -213,13 +213,7 @@ I tell you what, Cojones is not. I don't know. I don't know seasoned captain.
 Yes.
 
 [00:30:36] Caller 3 (Stephen):  
-I've done a ton of deep-sea fishing, and I have been in 14- and 15-foot swells.
-
-[00:30:43] Art Bell:  
-Uh huh.
-
-[00:30:44] Caller 3 (Stephen):  
-And son, it is not a pleasure.
+I've done a ton of deep-sea fishing, and I have been in 14- and 15-foot swells, and son, it is not a pleasure.
 
 [00:30:47] Art Bell:  
 She told me that she would sleep in 45-minute, you know, snippets, 24 hours a day, 45 minutes of sleep, and then get up, check the radar.

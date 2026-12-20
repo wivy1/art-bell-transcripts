@@ -412,22 +412,10 @@ Longtime listener, first-time caller, and I'm happy to be able to talk to you to
 Yeah.
 
 [00:23:36] Caller 1 (Tammy):  
-Right. And over a period of time, I let him in, and he didn't make me sick. He sleeps on top of me, and I went to the vet to get all the shots, and they told me that all these years I've been probably treated for the dander, but that a lot of people are allergic to cat urine. And this guy would never get used to a litter box, so he goes outside. He goes to the door like the dog and asks to go out and I thought
-
-[00:24:01] Art Bell:  
-Hm.
-
-[00:24:01] Caller 1 (Tammy):  
-People ought to know that who've always wanted a cat that-
-
-[00:24:04] Art Bell:  
-Well-
-
-[00:24:05] Caller 1 (Tammy):  
-You know, it could be the urine.
+Right. And over a period of time, I let him in, and he didn't make me sick. He sleeps on top of me, and I went to the vet to get all the shots, and they told me that all these years I've been probably treated for the dander, but that a lot of people are allergic to cat urine. And this guy would never get used to a litter box, so he goes outside. He goes to the door like the dog and asks to go out. And I thought people ought to know that who've always wanted a cat. But you know, it could be the urine.
 
 [00:24:06] Art Bell:  
-You know, that- Well, maybe. Or maybe you never were allergic to cats, or maybe you simply grew out of it. I mean, it does happen. My wife has asthma, and all her early life her mom told her that she was allergic to cats. And as soon as we got married, first night in fact, we got a cat, and doggone, it hasn't bothered her a bit. And now we have a total of four, heaven help us, and she's not bothered at all, so I don't know.
+Well, maybe. Or maybe you never were allergic to cats, or maybe you simply grew out of it. I mean, it does happen. My wife has asthma, and all her early life her mom told her that she was allergic to cats. And as soon as we got married, first night in fact, we got a cat, and doggone, it hasn't bothered her a bit. And now we have a total of four, heaven help us, and she's not bothered at all, so I don't know.
 
 [00:24:39] Caller 1 (Tammy):  
 Maybe they cure you. Maybe it's one of their magical powers.

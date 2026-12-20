@@ -126,7 +126,7 @@ Yeah, you kind of caught me off guard. There, that was kind of creepy. There, Ar
 I don't think so. I think no. I think you're onto it. You said it yourself. I didn't even have to solicit it from you. Even though something bad happened, you're a positive person. So you positive people will cause positive things to happen, and negative people will cause negative things to happen. That's just the way the world works. Usually, there can be rare cases of astounding bad luck, continuing unrelenting bad luck, but that's really very unusual. For the most part, positive people produce positive things. Negative people produce negative things. So, staying positive, your life turned around. Not a surprise. Nothing paranormal about that. East of the Rockies, you're on the air.
 
 [00:32:36] Caller 3:  
-Yeah, hi.
+Yeah, hi. Art?
 
 [00:32:38] Art Bell:  
 Yes.
@@ -138,7 +138,7 @@ Awesome. I've been listening to you for about ten years. Great.
 I thank you.
 
 [00:32:44] Caller 3:  
-Man, I hit a theory about the global warming.
+Man, I had a theory about the global warming.
 
 [00:32:48] Art Bell:  
 Oh yes.

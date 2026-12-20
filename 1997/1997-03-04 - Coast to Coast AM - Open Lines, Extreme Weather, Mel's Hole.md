@@ -4488,55 +4488,58 @@ Okay, good night.
 [03:02:34] Art Bell:  
 See you later. Perry Harvest, East over the Rockies, you're on the air.
 
-[03:02:39] Caller 65:  
+[03:02:39] Caller 65 (Steven):  
 Morning, Art. How are you there?
 
 [03:02:40] Art Bell:  
 I'm okay.
 
-[03:02:43] Caller 65:  
+[03:02:43] Caller 65 (Steven):  
 That's good. Hey, I had a question for you. I was talking about cloning. I, you know, was thinking about that book, Twelfth Planet by Zecharia Sitchin.
 
 [03:02:51] Art Bell:  
 Sitchin. Yes. Where are you, sir?
 
-[03:02:52] Caller 65:  
+[03:02:52] Caller 65 (Steven):  
 Oh, I'm sorry.
 
-[03:02:53] Art Bell:  
-I'm
-
-[03:02:53] Caller 65:  
-Stevin in Fremont, Nebraska.
+[03:02:53] Caller 65 (Steven):  
+I'm Steven in Fremont, Nebraska.
 
 [03:02:56] Art Bell:  
-Oh, Fremont, Alaska? Nebraska. Nebraska.
+Oh, Fremont, Alaska?
 
-[03:02:58] Caller 65:  
+[03:02:57] Caller 65 (Steven):  
+Nebraska.
+
+[03:02:58] Art Bell:  
+Nebraska.
+
+[03:02:58] Caller 65 (Steven):  
 My brother's in Alaska. I'm in Nebraska.
 
 [03:03:00] Art Bell:  
 Okay. Do
 
-[03:03:03] Caller 65:  
+[03:03:03] Caller 65 (Steven):  
 You know is he still alive? Is he written? I know he's written some other books. Sitchin. Yeah.
 
 [03:03:08] Art Bell:  
 Sure, he's alive. I interviewed him about oh four months ago.
 
-[03:03:11] Caller 65:  
+[03:03:11] Caller 65 (Steven):  
 Well, that's my second question. If you if he had been on your show or not.
 
 [03:03:14] Art Bell:  
 Several times.
 
-[03:03:15] Caller 65:  
+[03:03:15] Caller 65 (Steven):  
 Okay, and I'm sure those are available on tape.
 
 [03:03:18] Art Bell:  
 They are.
 
-[03:03:19] Caller 65:  
+[03:03:19] Caller 65 (Steven):  
 Okay. Well, I guess that's all I had.
 
 [03:03:23] Art Bell:  

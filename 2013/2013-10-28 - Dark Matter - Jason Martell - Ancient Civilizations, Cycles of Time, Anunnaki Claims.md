@@ -1056,7 +1056,7 @@ Yeah, so I mean, who knows? And that's obviously a whole show in itself explorin
 So do I. David, you're on the air on Skype. Hello.
 
 [02:24:51] Caller 4 (David):  
-Yeah. Thank you very much. It sounds really good. Roswells to you, Area 51s. Good to hear your voice. I really believe that we are an expanding Earth, and I know that the fellow who came up with that proposition died, but his proposition was not only was the Earth expanding, but the whole universe is expanding. Our solar system is, and the time frame between cycles between the visit of Nibiru, I believe, is actually shortening, and I don't believe that we have 9,000 years. We're closer.
+Yeah. Thank you very much. It sounds really good. Roswells to you, Area 51s. Good to hear your voice. I really believe that we are an expanding Earth, and I know that the fellow who came up with that proposition died, but his proposition was: Not only was the Earth expanding, but the whole universe is expanding. Our solar system is, and the time frame between cycles between the visit of Nibiru, I believe, is actually shortening, and I don't believe that we have 9,000 years. We're closer.
 
 [02:25:26] Art Bell:  
 Why do you think it's shortening because of the expansion?

@@ -679,7 +679,7 @@ And well, it's kind of like if. Are you familiar with like the Friday the 13th m
 Yes.
 
 [00:37:52] Caller 7 (Mike):  
-So I went over and walked into the bathroom, and you know, got my stuff, and I sensed something like a presence, and I just kind of dismissed it because I was I didn't know I was only 11 years old. I wasn't really thinking about any you know anything bad or anything. And so and then I heard like a giggle, like a little kid, and I start looking underneath the stalls, and not there's nobody there. And I look out the window; I could jump up and look out the window, and everyone's asleep. And so the giggle stopped. And so I proceeded to take a shower, and I sudsed my hair, and then all of a sudden I heard these children laughing, and it started to scare me again.
+So I went over and walked into the bathroom, and you know, got my stuff, and I sensed something like a presence, and I just kind of dismissed it because I was I didn't know I was only 11 years old. I wasn't really thinking about any you know anything bad or anything. And so and then I heard like a giggle, like a little kid, and I started looking underneath the stalls, and there's nobody there. And I look out the window; I could jump up and look out the window, and everyone's asleep. And so the giggle stopped. And so I proceeded to take a shower, and I sudsed my hair, and then all of a sudden I heard these children laughing, and it started to scare me again.
 
 [00:38:38] Art Bell:  
 Children, again, children.
@@ -1876,13 +1876,7 @@ Under the bed, and not a monster though. I just figured it was a kid. You know, 
 You sure, I remember.
 
 [01:46:30] Caller 21 (Donna):  
-And I look to the window, but the window is shut. And I am wearing flannel pajamas, so now I start thinking, "No, it's cold outside, and there's no one there." And before I can even get that thought out of my head, this voice says to me, "Donna, don't be afraid. I just want to talk to you."
-
-[01:46:49] Art Bell:  
-Uh huh.
-
-[01:46:50] Caller 21 (Donna):  
-And with that, I became so afraid. I remember opening my mouth, but no sound came out. I tried to scream so hard, and no sound could come out. I was paralyzed with fear.
+And I look to the window, but the window is shut. And I am wearing flannel pajamas, so now I start thinking, "No, it's cold outside, and there's no one there." And before I can even get that thought out of my head, this voice says to me, "Donna, don't be afraid. I just want to talk to you." And with that, I became so afraid. I remember opening my mouth, but no sound came out. I tried to scream so hard, and no sound could come out. I was paralyzed with fear.
 
 [01:47:03] Art Bell:  
 Well, sure. You know, the moment something tells you don't be afraid, your reaction is going to be, "I've got something to be afraid of."
@@ -2494,13 +2488,7 @@ So I get up and I look out the window, open the window. Okay, nothing out there.
 By now, you probably figure somebody's messing with you.
 
 [02:24:55] Caller 31 (Diana):  
-Yeah, and so then it's like, okay, it's like I gotta get some sleep. I gotta get to school, you know. So I lay down again, start to doze off, and then I hear this voice that goes, "Sleep now, Diana. It's okay."
-
-[02:25:09] Art Bell:  
-Huh.
-
-[02:25:09] Caller 31 (Diana):  
-And I'm like, all right. And the next thing I know, I wake up and my bed starts shaking.
+Yeah, and so then it's like, okay, it's like I gotta get some sleep. I gotta get to school, you know. So I lay down again, start to doze off, and then I hear this voice that goes, "Sleep now, Diana. It's okay." And I'm like, all right. And the next thing I know, I wake up and my bed starts shaking.
 
 [02:25:15] Art Bell:  
 Oh.

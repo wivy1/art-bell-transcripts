@@ -208,8 +208,11 @@ Yes.
 [00:09:42] Art Bell:  
 Hello.
 
-[00:09:43] Caller 2 (Robert):  
-Yes. Yes. yes, yes. We're here. Yes, my name is Robert, and I am not quite a time traveler. I'm from a little bit different dimension than yours.
+[00:09:43] Art Bell:  
+Yes, yes, yes, yes. We're here.
+
+[00:09:45] Caller 2 (Robert):  
+Yes, my name is Robert, and I am not quite a time traveler. I'm from a little bit different dimension than yours.
 
 [00:09:53] Art Bell:  
 Well, that's okay. Okay, listen. I think that may be virtually the same thing. You claim to be from another dimension.
@@ -479,10 +482,16 @@ Yes, as far as we know. I guess one thing. So
 That means Art Bell, the talk show host, and Art Bell, the senator. Do they live to be different ages?
 
 [00:21:01] Caller 2 (Robert):  
-They can. I mean, I know of you at least in one other dimension where you host. You're not going to believe this. You host a talk show on the moon. You are basically broadcast from the moon. From the moon. From the moon.
+They can. I mean, I know of you at least in one other dimension where you host. You're not going to believe this. You host a talk show on the moon. You are basically broadcast from the moon.
+
+[00:21:13] Art Bell:  
+From the moon?
+
+[00:21:14] Caller 2 (Robert):  
+From the moon. Basically,
 
 [00:21:16] Art Bell:  
-Basically, you know, I would entertain that option if it were given to me. Listen, there's somebody who would like to ask you a quick question on my international line. Where are you calling from?
+you know, I would entertain that option if it were given to me. Listen, there's somebody who would like to ask you a quick question on my international line. Where are you calling from?
 
 [00:21:27] Caller 3 (Larry):  
 Hi, my name is Larry. I'm calling from Sudbury, Ontario, 300 miles north of Toronto.
@@ -691,10 +700,10 @@ I'm not exactly sure how you would say that. All I know is that something touche
 Were you actually okay? Let's put it this way: Were you actually seemingly actually there? Yeah. Oh. Yeah. Well, it's good to hear that. Well, no,
 
 [00:27:22] Caller 4:  
-Hold on a second. I know what you're going to say, Art. I know what you're going to say. Hold on, man. No, I mean this is what this is something that that happened in an instant. Well, what
+Hold on a second. I know what you're going to say, Art. I know what you're going to say. Hold on, man. No, I mean this is what this is something that that happened in an instant.
 
 [00:27:31] Art Bell:  
-Happened in a moment? No, I understand that. But but look, there would be critics who would say, "You said you were driving illegal. You were doing a million hours. You shouldn't have done it. You had a brain spasm."
+Well, what happened in a moment? No, I understand that. But but look, there would be critics who would say, "You said you were driving illegal. You were doing a million hours. You shouldn't have done it. You had a brain spasm."
 
 [00:27:44] Caller 4:  
 No, it wasn't a brain a brain spasm.
@@ -787,10 +796,10 @@ Yeah.
 Detroit cars.
 
 [00:30:30] Caller 5:  
-Right. The the main differences.
+Right.
 
-[00:30:33] Art Bell:  
-Ozone depletion, ocean warming, all the problems we've got.
+[00:30:32] Art Bell:  
+The main differences. Ozone depletion, ocean warming, all the problems we've got.
 
 [00:30:35] Caller 5:  
 Basically, yeah.
@@ -1540,10 +1549,10 @@ All right, that was the first experiment. Now I'm going to sidetrack you for jus
 See now that that's that's interesting that you say that because you know you're right. On the surface it sounds like a wild ass story. Now people say our experiment is like the the technical description of the Philadelphia. It's absolutely nothing like it. We're using lasers to create the energy, not the electromagnetic field. We're more similar to a plasma generator than a than a magnetic field, a pure simple magnetic field. But what you're describing that "Mad Man" Marcum did has much more correlation to what we're doing.
 
 [01:31:05] Art Bell:  
-Well, again, interesting. Sounds like
+Well, again, interesting.
 
 [01:31:07] David Anderson:  
-An interesting person.
+Sounds like an interesting person.
 
 [01:31:08] Art Bell:  
 Oh, he was a very interesting person. Why do I say was? Because as I said, he lived 25 miles outside Kansas City. I had all kinds of contact with him. He had rented a warehouse, had purchased a bunch of some of my listeners helped him. He got these giant transformers. He was making this gigantic model, and for a mystery, we've never heard from the guy again. I mean, he's flat gone. It's been years now, and that's exactly what he was working on: these giant magnetic fields modulated by lasers. And I just-I couldn't resist. It just sounded just like what you're doing.
@@ -1756,10 +1765,10 @@ I think I think physically you exist in this time rate, time timeline. But essen
 Would I? Where would I land in three years, assuming that you still had? Assuming you still had the seat there, I guess I'd land in the seat.
 
 [01:47:05] David Anderson:  
-Yeah, but if
+Yeah.
 
 [01:47:07] Art Bell:  
-Your lab got in financial trouble and they put a shopping center in, what would happen to me?
+But if your lab got in financial trouble and they put a shopping center in, what would happen to me?
 
 [01:47:13] David Anderson:  
 Well, well, being that you're still in in the same physical universe. You're just inside a field that is blocking the optical the optical path because of the Dopplering. If if I'll make you a promise, Art, if you jump in the field and we have to sell the lab, we'll make sure we turn the field off and let you step out before we just.
@@ -1864,10 +1873,10 @@ Well,
 Big press conference, that kind of thing.
 
 [01:54:55] David Anderson:  
-Well, the first thing is a lot of our early work is available under Freedom of Information Act. I think many of your listeners know how to find that. Oh, they
+Well, the first thing is a lot of our early work is available under Freedom of Information Act. I think many of your listeners know how to find that.
 
 [01:55:02] Art Bell:  
-Do.
+Oh, they do.
 
 [01:55:04] David Anderson:  
 And they they can look up some of the early work prior to 1988.
@@ -2007,8 +2016,11 @@ I'm a physicist.
 [02:03:15] Art Bell:  
 Great, good answer.
 
-[02:03:17] David Anderson:  
-Great. This is good. It's good. I enjoy these types of conversations. Yeah. Essentially, on every injector sensor array, each of the six, we we are pulling in 43 data points. And one of our biggest challenges is, is that our stability. When we retard time rates inside the field, keeping the field stable is difficult. We we we try to do it with brute force. We read in 43 data points from six injectors. You can do the math. We feed that into into our control system, and then we in turn try to modulate the field real time. And it's one of the biggest challenges we have right now because we cannot keep the field stable. We feel we could modulate it faster, that we'd be able to maintain the stability. So what we've done now is we're trying to, instead of take those forty three data points, we're looking for key characteristics in in that data stream and data signal, and we're trying to use those instead of the entire data stream to modulate the field.
+[02:03:17] Art Bell:  
+Great. This is good. It's good. I enjoy these types of conversations.
+
+[02:03:22] David Anderson:  
+Yeah. Essentially, on every injector sensor array, each of the six, we we are pulling in 43 data points. And one of our biggest challenges is, is that our stability. When we retard time rates inside the field, keeping the field stable is difficult. We we we try to do it with brute force. We read in 43 data points from six injectors. You can do the math. We feed that into into our control system, and then we in turn try to modulate the field real time. And it's one of the biggest challenges we have right now because we cannot keep the field stable. We feel we could modulate it faster, that we'd be able to maintain the stability. So what we've done now is we're trying to, instead of take those forty three data points, we're looking for key characteristics in in that data stream and data signal, and we're trying to use those instead of the entire data stream to modulate the field.
 
 [02:04:14] Caller 7 (Anne):  
 I have two more questions, if that's all right.
@@ -2062,7 +2074,13 @@ Thank you.
 Thank you so much. Take care. Holy mackerel! I like I like that call. I wasn't ready for that one at all. All right, wildcard line. you're on the air with Doctor David Anderson. Hello.
 
 [02:07:33] Caller 8 (the Zen Man):  
-Hello, Art. Doctor Anderson. Yes, hi. Hi, this is the Zen Man calling from Anchorage, Alaska.
+Hello, Art. Doctor Anderson.
+
+[02:07:35] Art Bell:  
+Yes, hi.
+
+[02:07:36] Caller 8 (the Zen Man):  
+Hi, this is the Zen Man calling from Anchorage, Alaska.
 
 [02:07:40] Art Bell:  
 Okay.

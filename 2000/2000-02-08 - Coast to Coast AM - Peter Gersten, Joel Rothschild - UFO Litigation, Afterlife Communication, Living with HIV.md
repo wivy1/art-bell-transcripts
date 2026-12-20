@@ -1520,19 +1520,7 @@ There was a little bit of veiled light in the room above me.
 And so all of a sudden, the dust or whatever it was, particulate matter in the air was illuminated.
 
 [02:08:29] Joel Rothschild:  
-Right.
-
-[02:08:30] Art Bell:  
-And
-
-[02:08:31] Joel Rothschild:  
-And
-
-[02:08:31] Art Bell:  
-And
-
-[02:08:32] Joel Rothschild:  
-Albert's presence was there, and he said, "You know it's me, don't you?" And I was frozen, completely frozen.
+Right. And Albert's presence was there, and he said, "You know it's me, don't you?" And I was frozen, completely frozen.
 
 [02:08:38] Art Bell:  
 With terror?

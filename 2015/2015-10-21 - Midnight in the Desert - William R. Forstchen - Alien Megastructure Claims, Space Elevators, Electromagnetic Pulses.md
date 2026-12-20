@@ -359,10 +359,10 @@ All right, hold it right there. Hold it right there. We're at a two-minute break
 Midnight sweeps across America. You've found an oasis for the mind. To call Midnight in the Desert, please dial 1-952-CALL-ART. That's 1-952-225-5278.
 
 [00:47:02] Art Bell:  
-My guest is Professor William Forstchen, and at the moment we're talking about something he probably didn't expect to be talking about when he came on the program, and that is a space elevator, a pillar, if you will. Title of his book to the sky, and strangely, it's coincidental. You know, I was, I've got a gigantic array of books you just cannot imagine, professor, and so every now and then I'll wander over and I'll just look for something I haven't read to read. Came on your book and said, yeah, baby, this is the one. So as I mentioned, I'm right in the middle of it, so I don't know the whole story, and that's why I kind of wanted to talk about the space elevator. I'm
+My guest is Professor William Forstchen, and at the moment we're talking about something he probably didn't expect to be talking about when he came on the program, and that is a space elevator, a pillar, if you will. Title of his book to the sky, and strangely, it's coincidental. You know, I was, I've got a gigantic array of books you just cannot imagine, professor, and so every now and then I'll wander over and I'll just look for something I haven't read to read. Came on your book and said, yeah, baby, this is the one. So as I mentioned, I'm right in the middle of it, so I don't know the whole story, and that's why I kind of wanted to talk about the space elevator.
 
 [00:47:45] William R. Forstchen:  
-Delighted to be talking about it.
+I'm delighted to be talking about it.
 
 [00:47:47] Art Bell:  
 All right, good. So we were talking about getting the thread from geosync down to Earth, and you were mentioning you'd have a rocket, and I wonder why you need a rocket if you're up at geosync, what gravity would not be enough? I take it to pull my fishing weight down.

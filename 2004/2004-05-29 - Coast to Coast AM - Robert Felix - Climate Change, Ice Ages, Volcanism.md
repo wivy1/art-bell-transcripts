@@ -488,7 +488,7 @@ But here's the big one that you don't hear about in the Arctic Ocean. Now, I did
 Yes,
 
 [00:54:52] Robert Felix:  
-Scientists in the last year have discovered the Gakkel Ridge. It's a gigantic volcanic mountain chain that stretches beneath the Arctic Ocean. It's something like 1,800 kilometers long. It has deep valleys. It has 5,000-meter-high summits. In other words, the mountains underwater volcanoes are three miles high. The Gakkel Ridge is far mightier than the Alps, and we have discovered just within the last year that there is surprisingly, and I'll quote here from the article that was published in the Max Planck Society, "Surprisingly strong magmatic activity in the west and east of the ridge." It's one of the strongest hydrothermal activities ever seen.
+Scientists in the last year have discovered the Gakkel Ridge. It's a gigantic volcanic mountain chain that stretches beneath the Arctic Ocean. It's something like 1,800 kilometers long. It has deep valleys. It has 5,000-meter-high summits. In other words, the mountains underwater volcanoes are three miles high. The Gakkel Ridge is far mightier than the Alps, and we have discovered just within the last year that there is surprisingly, and I'll quote here from the article that was published in the Max Planck Society, "Surprisingly strong magmatic activity in the west and east of the ridge." It's one of the strongest hydrothermal activities.
 
 [00:55:38] Art Bell:  
 Did you say magma or magnetic or magma?

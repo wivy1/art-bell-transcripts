@@ -2171,7 +2171,7 @@ Hi. How are you?
 I am reasonably all right.
 
 [02:43:09] Caller 20:  
-And this is Art.
+And this is Art?
 
 [02:43:10] Art Bell:  
 It is.

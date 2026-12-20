@@ -3604,7 +3604,13 @@ When she kicked first.
 She did.
 
 [02:37:41] Art Bell:  
-Yeah. Kicked her back. Listen. Can you hold on?
+Yeah, but you kicked her back.
+
+[02:37:42] Caller 38 (Ray):  
+Well, I kicked her back.
+
+[02:37:43] Art Bell:  
+Listen, can you hold on?
 
 [02:37:45] Caller 38 (Ray):  
 Yeah, sure.

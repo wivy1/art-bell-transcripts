@@ -2588,16 +2588,16 @@ I played that golf course.
 You have.
 
 [02:01:04] Willie Nelson:  
-I played that golf. In fact, the last time I played that golf course, Benny Binion rode around with
+I played that golf. In fact, the last time I played that golf course, Benny Binion rode around with me.
 
 [02:01:09] Art Bell:  
-Me. No kidding.
+No kidding.
 
 [02:01:10] Willie Nelson:  
-That's
+That's right.
 
 [02:01:11] Art Bell:  
-Right. Well, the next time you get near this golf course, I hope you'll you call me up and we'll get together.
+Well, the next time you get near this golf course, I hope you'll you call me up and we'll get together.
 
 [02:01:16] Willie Nelson:  
 Can we do it?

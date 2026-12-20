@@ -395,11 +395,9 @@ You know their own ghost stories and, you know, I could do that as a show and do
 Yeah, there was one time at a Halloween celebration here in Laramie, a couple who have a family ghost. A couple I've known for many years, they're very trustworthy people, and they described experiences, and then people in the audience began to describe their experiences. As you say, it just it swells up.
 
 [00:47:11] Art Bell:  
-That's right. It it has a close relationship to UFOs because you just sort of don't talk to people about a ghost you saw unless you hear other people talking about it. Unless you think in your mind it's okay to talk about
+That's right. It it has a close relationship to UFOs because you just sort of don't talk to people about a ghost you saw unless you hear other people talking about it. Unless you think in your mind it's okay to talk about it.
 
 [00:47:28] R. Leo Sprinkle:  
-It.
-
 Yes, I've had that experience many times when I started talking about my my own UFO experiences with other researchers. Where they would say, " Oh, Leo, don't talk about that." So because you lose your credibility, and I think, well, which is more important, credibility or integrity? And I think that our whole society is going through that struggle now.
 
 [00:47:49] Art Bell:  
@@ -947,13 +945,7 @@ Have you met Colm Kelleher?
 No, I haven't.
 
 [01:34:28] Art Bell:  
-Okay, well, he works. Not that
-
-[01:34:29] R. Leo Sprinkle:  
-I
-
-[01:34:30] Art Bell:  
-Actually Colm now heads up NIDS, and he came on the program, this program, and talked about the ranch, a ranch they had purchased where some odd things were going on, and we don't disclose where that ranch is. Anyway, one of the things he said is that one of their observers, scientists, on that ranch, using night vision equipment, saw-I know this is going to sound weird-but a misty light-filled hole begin to form while looking across a field. A kind of a swirling hole. Saw a being of some sort come through it, and saw it close up again.
+Okay, well, he works. Not that I... Actually, Colm now heads up NIDS, and he came on the program, this program, and talked about the ranch, a ranch they had purchased where some odd things were going on, and we don't disclose where that ranch is. Anyway, one of the things he said is that one of their observers, scientists, on that ranch, using night vision equipment, saw-I know this is going to sound weird-but a misty light-filled hole begin to form while looking across a field. A kind of a swirling hole. Saw a being of some sort come through it, and saw it close up again.
 
 [01:35:11] R. Leo Sprinkle:  
 Interesting.
