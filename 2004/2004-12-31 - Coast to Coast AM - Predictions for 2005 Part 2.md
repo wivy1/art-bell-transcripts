@@ -2560,6 +2560,9 @@ Number 93 is the one that sticks in my craw and should stick in yours too. I pla
 [02:16:41] Art Bell:  
 Remember, when you make predictions here on the air, they're recorded as if they're chiseled in stone. People around the country recording them, and so if you get one right, as our friend did with the tsunami, particularly since it was sort of a secretive call. I mean, the man was reserved. I can't tell you. I really, I'm calling you with a prediction I can't make, and of course, the word tsunami got out. Weird stuff. First-time caller line. You're on the air. Hi.
 
+[02:17:11] Caller 39 (Bud):  
+Hi.
+
 [02:17:12] Caller 39 (Bud):  
 Hello.
 

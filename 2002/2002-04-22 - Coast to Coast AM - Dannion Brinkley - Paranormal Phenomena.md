@@ -1313,10 +1313,10 @@ I could have probably stayed. I could have probably stayed over there.
 All right, you want to ask me a question? Go ahead.
 
 [01:33:02] Dannion Brinkley:  
-How do you get me to tell my ultimate soul perspectives about my near-death experience when no one can get that off of me? I
+How do you get me to tell my ultimate soul perspectives about my near-death experience when no one can get that off of me?
 
 [01:33:10] Art Bell:  
-Don't know because I'm a control freak. All
+I don't know because I'm a control freak. All
 
 [01:33:12] Dannion Brinkley:  
 Right. Well, how do you do it? I was, you know, I just wanted to say that it's amazing how you do this.

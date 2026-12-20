@@ -499,6 +499,9 @@ You're welcome, sir.
 [00:31:19] Art Bell:  
 Take care. All right, so there it is. Major terror. Well, certainly it's overdue, and you know I've wondered how to look about the - at all of this. The fact that nothing else has happened major since September 11th, since 9/11, and you can look at it many ways. One would be that it's being interdicted. It's you know it's being stopped by those charged with stopping this kind of awful thing, and they are succeeding. We would hope that might be true, because they don't advertise their successes. You know the poor CIA and other lettered agencies only get remembered pretty much for their failures because their successes are never counted. First time caller line, you're on the air. Hello.
 
+[00:32:05] Art Bell:  
+Hello?
+
 [00:32:05] Caller 10:  
 Hello, Art.
 

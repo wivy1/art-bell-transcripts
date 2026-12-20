@@ -71,10 +71,10 @@ One. I got a couple in this small town.
 My town has one.
 
 [00:19:00] Caller 1 (Mike):  
-Where? What do
+Where?
 
 [00:19:01] Art Bell:  
-You mean where?
+What do you mean, where?
 
 [00:19:02] Caller 1 (Mike):  
 Well, on the other side, we only have one.

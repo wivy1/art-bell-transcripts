@@ -1647,6 +1647,9 @@ It's in London, and it's on the ninth and tenth of October. It's in central Lond
 [02:51:00] Art Bell:  
 All right, perhaps one last question. First time caller line, you're on the air. Hi.
 
+[02:51:07] Art Bell:  
+Hi.
+
 [02:51:07] Caller 23:  
 Hi, Art. How you doing?
 
