@@ -948,13 +948,7 @@ Yes, I think the first chapter is something about baby pictures, right? Baby pic
 That's right. We have gorgeous photographs of the infant universe.
 
 [01:47:31] Art Bell:  
-How sure are we that -
-
-[01:47:33] Michio Kaku:  
-Thousands of years of age.
-
-[01:47:33] Art Bell:  
-How sure are we that those are accurate?
+How sure are we? How sure are we that those are accurate?
 
 [01:47:36] Michio Kaku:  
 Well, the radiation that we photograph in the microwave range fits exactly, precisely the predictions made by George Gamow back in 1948 with his students.

@@ -2540,7 +2540,7 @@ You know what's really interesting? The cult symbol of the God of the Old Testam
 I know. I know. Listen, listen. I've got a message here that says you've got a website with some thumbnail photographs of what we've been talking about on it, and I find this out at the end of the show.
 
 [02:08:13] Cynthia L. Turnage:  
-Well, now my it has on there is my book, and it has well it has the face on Mars down there, and oh yeah it does have the covers of some of my books that have UFOs on them.
+Well, now, my website, all it has on there is my book, and it has well it has the face on Mars down there, and oh yeah it does have the covers of some of my books that have UFOs on them.
 
 [02:08:25] Art Bell:  
 Oh Cynthia, why didn't you tell me about this hours ago?

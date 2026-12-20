@@ -181,7 +181,7 @@ That's the one.
 Yeah, I just I just heard about it myself.
 
 [00:33:44] Caller 3 (Jeff):  
-Yeah, they're taking a bit of a sinister twist. I mean, Gillette products are having them built in. They're almost like microdots on the products now. They're so small. Yeah, they're active throughout the lifetime of the product, and they're not just like a normal product would be a barcode, which would be the same throughout the whole range. You know, each item, not not individual item, but each like the range of the thing would have the same number. Here, every single individual item has a different number.
+Yeah, they're taking a bit of a sinister twist. I mean, Gillette products are having them built in. They're almost like microdots on the products now. They're so small. Yeah, they're active throughout the lifetime of the product, and they're not just like a normal product would be a barcode, which would be the same throughout the whole range. You know, each item, not individual item, but each like the range of the thing would have the same number. Here, every single individual item has a different number.
 
 [00:34:12] Art Bell:  
 We we really live in a big brother world now, don't we?
@@ -202,7 +202,7 @@ Wait a minute, better not put that in the bathroom. Okay, all right. Thank you v
 Thank you.
 
 [00:34:47] Art Bell:  
-Right, take care. Now he's right. I just heard about the RF tagging thing. It is it is new, and that's that's kind of worrisome. If misused, that's always the hitch and the gitch with technology, isn't it? There is a powerful new technology, and it can be used for good or evil. Right? That's most technology, and most new powerful technology can be used for good or evil. East of the Rockies, you're on the air, Coast to Coast AM with Art Bell. Hi.
+Right, take care. Now he's right. I just heard about the RF tagging thing. It is new, and that's that's kind of worrisome. If misused, that's always the hitch and the gitch with technology, isn't it? There is a powerful new technology, and it can be used for good or evil. Right? That's most technology, and most new powerful technology can be used for good or evil. East of the Rockies, you're on the air, Coast to Coast AM with Art Bell. Hi.
 
 [00:35:16] Caller 4 (Caleb):  
 Hello, Art.
@@ -279,7 +279,7 @@ I'd love to see her get on the air. I have to force her on the air. We do a litt
 Speaking of your radio station, you don't stream.
 
 [00:39:10] Art Bell:  
-No, we don't stream. Well, you know, there's a good reason for that, and I'm glad you asked the question because I can answer this for everybody. Do you know? And I I don't have the exact figures with me, but you play music like for our audience here in in Pahrump, right? And we pay BMI and ASCAP and whoever that other one is. You know, we pay for that. But if you stream, then you have to pay like 200% or 300% more. It's incredible, and so that stops the streaming. Believe me, it stops it. That's why so many stations stop their streaming because of those charges.
+No, we don't stream. Well, you know, there's a good reason for that, and I'm glad you asked the question because I can answer this for everybody. Do you know? And I don't have the exact figures with me, but you play music like for our audience here in in Pahrump, right? And we pay BMI and ASCAP and whoever that other one is. You know, we pay for that. But if you stream, then you have to pay like 200% or 300% more. It's incredible, and so that stops the streaming. Believe me, it stops it. That's why so many stations stop their streaming because of those charges.
 
 [00:39:48] Caller 5 (Max):  
 Okay.
@@ -309,7 +309,7 @@ I mean, I don't know. I asked the same question before the war. I said, I'm not.
 Well, you know, I hate to say this, but it's almost like America's like becoming a terrorist nation, while the government-I should say, not the people, but the government-well, in a matter of speaking. You
 
 [00:40:49] Art Bell:  
-Know, from from the perspective, perhaps, of somebody in Iraq, that might be true. I'm sure I don't look at it that way. However, I I really do question our motivation. It seems to me the only reason that you risk the life of your citizens, your young men and women, is if your nation is in prime danger. You know, if if somebody's threatening you, somebody has attacked you, and you can't pin nine one one on them, so that one didn't work, and and and it doesn't look like they had weapons of mass destruction. We haven't found them yet, anyway, and even if they do, they weren't poised to use them on us. And so, you know, I'm not clear about why we did it. There wasn't enough of an immediate threat to to toss American lives into the pot.
+Know, from from the perspective, perhaps, of somebody in Iraq, that might be true. I'm sure I don't look at it that way. However, I really do question our motivation. It seems to me the only reason that you risk the life of your citizens, your young men and women, is if your nation is in prime danger. You know, if if somebody's threatening you, somebody has attacked you, and you can't pin nine one one on them, so that one didn't work, and and and it doesn't look like they had weapons of mass destruction. We haven't found them yet, anyway, and even if they do, they weren't poised to use them on us. And so, you know, I'm not clear about why we did it. There wasn't enough of an immediate threat to to toss American lives into the pot.
 
 [00:41:34] Caller 5 (Max):  
 Well, you know, I'm starting to see this, and I hate to say this, but George Bush Jr. is starting to look a little more and more like Hitler.
@@ -471,7 +471,7 @@ Absolutely.
 Now, how do you know this is true?
 
 [00:53:12] James McCanney:  
-Well, my little brain was working overtime, and of course I, I don't know if you knew it, Art, but I did a show with George Noory that night. On I was the first person on, and then again the next Monday night. Oh. The first night we didn't know what was going on. We were eliminating the solar flare theory. We were eliminating the tree falling over the light pole theory, and many other things. And then it wasn't till next next days until it actually came out that that we were narrowing in on where they actually had the tower up, and it was up in that region. But when they finally tunneled through the atmosphere electrically and hit the ionosphere,
+Well, my little brain was working overtime, and of course I don't know if you knew it, Art, but I did a show with George Noory that night. On I was the first person on, and then again the next Monday night. Oh. The first night we didn't know what was going on. We were eliminating the solar flare theory. We were eliminating the tree falling over the light pole theory, and many other things. And then it wasn't till next next days until it actually came out that that we were narrowing in on where they actually had the tower up, and it was up in that region. But when they finally tunneled through the atmosphere electrically and hit the ionosphere,
 
 [00:53:58] Art Bell:  
 Do you know how they're doing that?
@@ -569,7 +569,7 @@ And yeah, poof. And you have to account for the energy once again, just like our
 May I ask you this? Since you seem to know so much about what they were doing, what was their stated goal? In other words, what were they trying to do when they shut down the Northeast?
 
 [00:59:06] James McCanney:  
-Well, there's two ideas. One is that they didn't know what they were doing, and they did it out of out of ignorance, and the other is that they did it on purpose to, to then make all the claims that we have a deficient power grid system and we have to soak the public for all this money. So there's there's two ways of looking at it, and I, I myself, that's more of a political issue, so I can't really determine why someone would do that. But be that as it may.
+Well, there's two ideas. One is that they didn't know what they were doing, and they did it out of out of ignorance, and the other is that they did it on purpose to, to then make all the claims that we have a deficient power grid system and we have to soak the public for all this money. So there's there's two ways of looking at it, and I myself, that's more of a political issue, so I can't really determine why someone would do that. But be that as it may.
 
 [00:59:41] Art Bell:  
 But I mean, you don't. Are you stating you believe that was their intent? That was their motive.
@@ -608,7 +608,7 @@ But how do you pin it on them?
 Well, it's first of all the surge. There again, you look at the initial information that came out. It came from Ottawa, and it came from that area. And they pretty much fried one of the nuclear reactors up there. My understanding, it was smoking. So they got a pretty heavy surge there. By the time it got down to our nine nuclear reactors on the northeast coast of the United States, the surge had dissipated all over the northeastern grid system. So I mean, it had moved all over the place, and very luckily, because if that surge current came down around the wires and into those reactors, it would go wherever it very well liked to go.
 
 [01:01:45] Art Bell:  
-Well, I, you know what, this could all be true, but I, I would find it hard to believe that they would do this to screw up the Northeast for whatever political reason they might have. I don't see that as a.
+Well, I, you know what, this could all be true, but I would find it hard to believe that they would do this to screw up the Northeast for whatever political reason they might have. I don't see that as a.
 
 [01:01:58] James McCanney:  
 I don't myself either, but there are people who
@@ -815,7 +815,7 @@ That's a very good point. I've often wondered about that myself. Doesn't the ene
 Yeah, and just not more than a day later. It wasn't like two weeks later. It was a couple days, but but the simple calculation is that the energy of evaporation, and of course the ocean is slightly cooler when that hurricane passes, and that's because this air is rushing over it, sucking off the warmer water, so it leaves it cooler. But that's not the energy that drives the hurricane. We're talking, you know, as far as energy equation, there's no balance at all. Nowhere near the energy to provide that hurricane with the energy it needs to be a hurricane.
 
 [01:21:35] Art Bell:  
-Does the fact that the physics involved is is as you suggest, and not as traditional meteorologists suggest account for the lack of accuracy of their predictions. In other words, they've never been able to get science right of of of weather. Now I know it's going to irritate the hell out of a lot of people, but I mean they they really haven't. They get it wrong a lot.
+Does the fact that the physics involved is is as you suggest, and not as traditional meteorologists suggest account for the lack of accuracy of their predictions. In other words, they've never been able to get science right of weather. Now I know it's going to irritate the hell out of a lot of people, but I mean they they really haven't. They get it wrong a lot.
 
 [01:22:01] James McCanney:  
 Right.
@@ -884,7 +884,7 @@ Why not give it a shot? Why not try?
 I think so. And also, the idea that trailer courts attract tornadoes is really true, because it's electrical.
 
 [01:25:00] Art Bell:  
-Hold on to that thought. We'll get right back to you. I I knew that had to be true. This is Coast to Coast AM.
+Hold on to that thought. We'll get right back to you. I knew that had to be true. This is Coast to Coast AM.
 
 [01:25:29] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, twenty-two, or use the wildcard line at 1-775-727-1295 to reach Art on the toll-free international line. Call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
@@ -1139,7 +1139,7 @@ Indeed, so. So
 It wasn't a nucleus a half a mile across made of ice causing this.
 
 [01:45:52] Art Bell:  
-But all right, listen, we're at a break point. So hold it right there for a second. I've got a lot of very important things I want to ask you about. Not about another half hour. Do that, then we'll dig into the telephone lines with James McCanney, a physicist who believes that our weather is driven by something very different than most physicists, and he could well be correct.
+But all right, listen, we're at a break point. So hold it right there for a second. I've got a lot of very important things I want to ask you about. We've got about another half hour to do that. Then we'll dig into the telephone lines with James McCanney, a physicist who believes that our weather is driven by something very different than most physicists, and he could well be correct.
 
 [01:46:29] Unknown Speaker 2:  
 All
@@ -1232,7 +1232,7 @@ Yeah
 The tourist industry.
 
 [01:55:59] Art Bell:  
-Well, it might. And now, now also, I note on your materials that I I got to look at. You also apparently have commented. You actually have a pamphlet entitled *Surviving Planet X Passage*. Well, there were some strange folks who thought who gave us dates for the passage of Planet X, and well, it didn't didn't happen. Correct. Basically, it didn't happen. So you've obviously looked into the Planet X phenomena and have some opinion about it. Do you do you have any comment on that or?
+Well, it might. And now, now also, I note on your materials that I got to look at. You also apparently have commented. You actually have a pamphlet entitled *Surviving Planet X Passage*. Well, there were some strange folks who thought who gave us dates for the passage of Planet X, and well, it didn't didn't happen. Correct. Basically, it didn't happen. So you've obviously looked into the Planet X phenomena and have some opinion about it. Do you do you have any comment on that or?
 
 [01:56:36] James McCanney:  
 Yes. Oh, absolutely. Yeah. And and there again, when when I realized even as as we approached that May fifteenth date, and I had said all along, because I do my own observing as an astronomer, amateur astronomer, there was nothing coming in from there, and pictures were coming up on the internet, and I was looking and was well, I don't know what they're seeing, but I'm not seeing it.
@@ -1582,7 +1582,7 @@ Solar environment in the solar system,
 And so it gets what just absorbed
 
 [02:23:07] James McCanney:  
-By it when they are pulled together in the electrical stream of the comet tail. They form. They they they form the hydrocarbons and it forms the oil. It's part of the cometary process and it's being dragged into the main comet. If we pass through this, we are going to encounter that. We have our own. We would become part of that comet, part of the electrical discharge. And the way this works is you get a negative charging on the nucleus. We would do that, and in fact we would start sucking in the material from this comet tail,
+By it when they are pulled together in the electrical stream of the comet tail. They form. They form the hydrocarbons and it forms the oil. It's part of the cometary process and it's being dragged into the main comet. If we pass through this, we are going to encounter that. We have our own. We would become part of that comet, part of the electrical discharge. And the way this works is you get a negative charging on the nucleus. We would do that, and in fact we would start sucking in the material from this comet tail,
 
 [02:23:42] Art Bell:  
 Sucking in the material just like another comet. In other words, virtually absorbed into our atmosphere.
@@ -2153,7 +2153,7 @@ And my question for James is: one of the problems with the ice ages in Earth's h
 Yes, absolutely. And my first book talks about that, but the second book goes into far more detail, where I identify I identify the old North Pole as somewhere north of the state of Michigan, and that would be the center, pretty much, of the Laurentian ice cap, which they call the Laurentian Shield. But at the time, Siberia was very tropical. So basically, what happened was a pole shift. The continent of Antarctica, in fact, was in a tropical climate, and the old South Pole was in the South South Indian Ocean, near an island called McDonald Island.
 
 [02:48:49] Art Bell:  
-I was I was wishing to ask you about the possibility of pole change. I have a story on that here, but we can save that for a future program. We are out of time. Oh no! Oh yes! How does that happen? It just you know when you're having fun, it just happens. Actually, so you know one more time, you've got two books on sale, $28. *Planet X, Comets, and Earth Changes*, as well as *Atlantis to Tesla*, and everybody, here's a phone number. One more time, 1-800-289-2891. That's 1-800-289-2891, and that is even open right now, I guess. And it has been a pleasure having you here, James. Thank you.
+I was wishing to ask you about the possibility of pole change. I have a story on that here, but we can save that for a future program. We are out of time. Oh no! Oh yes! How does that happen? It just you know when you're having fun, it just happens. Actually, so you know one more time, you've got two books on sale, $28. *Planet X, Comets, and Earth Changes*, as well as *Atlantis to Tesla*, and everybody, here's a phone number. One more time, 1-800-289-2891. That's 1-800-289-2891, and that is even open right now, I guess. And it has been a pleasure having you here, James. Thank you.
 
 [02:49:34] James McCanney:  
 All right, welcome back for from everyone.

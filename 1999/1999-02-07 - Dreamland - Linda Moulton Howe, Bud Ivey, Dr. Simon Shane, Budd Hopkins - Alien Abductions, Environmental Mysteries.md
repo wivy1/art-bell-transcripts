@@ -274,7 +274,13 @@ Well, no. Why? Why not? Well, you know, and they sort of looked at each other. W
 Right.
 
 [00:33:33] Budd Hopkins:  
-No, it didn't. I don't know. Well, why didn't you do that? Well, the more they began to examine the fact that their own behavior made no sense whatsoever to them, yeah, and also the fact that I said, you know, isn't it unusual that all the cars would be wrecked and have their lights on? Maybe one car would have lost its electricity or something in the wreck. And I said, was there a lot of traffic there? Because you don't get a six-car pileup unless you've got traffic. No, there was no car around; it was deserted. And every question I asked made them doubt that what they had seen was a six-car pileup. And under hypnosis, separately, both women remembered a landed UFO, and it was actually an abduction. They had stopped. But the point is that the fact that they remember both of them remembered exactly the same image lets you know that this is not a self-generated false memory. What it is essentially is a memory that's imposed upon them from the outside.
+No, it didn't. I don't know. Well, why didn't you do that? Well, the more they began to examine the fact that their own behavior made no sense whatsoever.
+
+[00:33:40] Art Bell:  
+To them.
+
+[00:33:41] Budd Hopkins:  
+To them, yeah. And also the fact that I said, you know, isn't it unusual that all the cars would be wrecked and have their lights on? Maybe one car would have lost its electricity or something in the wreck. And I said, was there a lot of traffic there? Because you don't get a six-car pileup unless you've got traffic. No, there was no car around; it was deserted. And every question I asked made them doubt that what they had seen was a six-car pileup. And under hypnosis, separately, both women remembered a landed UFO, and it was actually an abduction. They had stopped. But the point is that the fact that they remember both of them remembered exactly the same image lets you know that this is not a self-generated false memory. What it is essentially is a memory that's imposed upon them from the outside.
 
 [00:34:24] Art Bell:  
 Right. Let me stop you for a second. You said that each one of them then later under hypnosis recalled seeing a UFO.

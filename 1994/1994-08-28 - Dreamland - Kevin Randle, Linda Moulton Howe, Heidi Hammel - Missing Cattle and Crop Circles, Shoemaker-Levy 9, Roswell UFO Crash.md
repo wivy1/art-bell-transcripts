@@ -120,7 +120,7 @@ Yeah, that's, that's one of the questions. Another question that we're all still
 Right.
 
 [00:13:08] Heidi Hammel (recording):  
-Well, that's something that was very interesting because that tells us a lot about the comet. It tells us a lot about Jupiter, and we really don't know the answer to that yet. We, we, we think it didn't penetrate down to the water cloud layer because we didn't see any Jovian water, just like we saw no comet water.
+Well, that's something that was very interesting because that tells us a lot about the comet. It tells us a lot about Jupiter, and we really don't know the answer to that yet. We think it didn't penetrate down to the water cloud layer because we didn't see any Jovian water, just like we saw no comet water.
 
 At the meeting in Holland, we were talking about the fact that we did not see the bright flashes as these pieces went in, the meteor phase. Most of what we saw was the fireballs blowing out after the pieces had exploded. And the fact that we didn't see them on the way in suggests to many of us that they went relatively deep, above- below the ammonia cloud decks, which is really the top cloud layer that we see at visible wavelengths. But we're not sure about that.
 
@@ -177,7 +177,7 @@ I think the important things to know is I used to be an Army helicopter pilot. I
 Well, we'll certainly get to that. But if you were in intelligence work, and, and you piloted helicopters, I've really got to ask you about something up front here that has been a big matter of contention with our audience. What are these black helicopters that are flying around? Any idea, Kevin?
 
 [00:17:35] Kevin Randle:  
-I, I actually have no, no ideas at all. The stories seem to make no logical sense whatsoever. According to FAA regulations and all other regulations, if you have an aircraft, it has got to have a number on it and has got to be flown in accordance with FAA regulations. And these things seem to violate all those regulations. I just- I don't know what's going on.
+I actually have no, no ideas at all. The stories seem to make no logical sense whatsoever. According to FAA regulations and all other regulations, if you have an aircraft, it has got to have a number on it and has got to be flown in accordance with FAA regulations. And these things seem to violate all those regulations. I just- I don't know what's going on.
 
 [00:17:57] Art Bell:  
 Do you, do you get reports of them? In other words, I'm sure very much like we do here. You, you are in a circle of people that hears about this kind of stuff, and so do you also get reports of these black helicopters?
@@ -233,7 +233,7 @@ Good. Welcome back to the program.
 Thank you.
 
 [00:20:35] Art Bell:  
-All right, Kevin. Just before we get started with regard to your story, recently Showtime had the movie on Roswell, which I I saw, and I don't want to lead you into any review you don't want to give, but I sure would like to find out from you what you think about that movie.
+All right, Kevin. Just before we get started with regard to your story, recently Showtime had the movie on Roswell, which I saw, and I don't want to lead you into any review you don't want to give, but I sure would like to find out from you what you think about that movie.
 
 [00:20:55] Kevin Randle:  
 Well, it was based on the first book that Don Schmitt and I did, The UFO Crash at Roswell. So frankly, we liked it.
@@ -251,7 +251,7 @@ Oh, no kidding! That was you, huh?
 Yes, that was me.
 
 [00:21:24] Art Bell:  
-Yes, I, I do recall. I, I certainly do recall. Is there anything about the film that you found distressing or inaccurate or blown up? You know, for the sake of cinematography.
+Yes, I do recall. I certainly do recall. Is there anything about the film that you found distressing or inaccurate or blown up? You know, for the sake of cinematography.
 
 [00:21:38] Kevin Randle:  
 They did a very good job of trying to stick pretty much to the story, and you know, as the director said a number of times, they were making a film, so you have to keep it in context of them making a film.
@@ -495,7 +495,7 @@ Good. Let's see. I guess everybody missed just a tiny bit of the show because of
 My personal opinion, it was CSICOP doing it.
 
 [00:42:00] Art Bell:  
-I, I do sometimes wonder, I admit, Kevin, whether there is tampering about with this kind of program when you're dealing with the kind of information you're dealing with. But who knows? At any rate, Kevin, if you would review for everybody just a little bit, I believe I believe that it occurred just prior to the hour, which would mean while you were detailing some of the events at Roswell, it went off. Of course,
+I do sometimes wonder, I admit, Kevin, whether there is tampering about with this kind of program when you're dealing with the kind of information you're dealing with. But who knows? At any rate, Kevin, if you would review for everybody just a little bit, I believe I believe that it occurred just prior to the hour, which would mean while you were detailing some of the events at Roswell, it went off. Of course,
 
 [00:42:30] Kevin Randle:  
 Of course, naturally. As I say, the best evidence we have in its eyewitness testimony is that the crash took place between 11:17, 11:27 p.m. on July 4th.
@@ -1129,7 +1129,7 @@ Out of Seattle.
 Seattle. All right.
 
 [01:24:15] Caller 14:  
-Okay. My, my question is, I, I saw the movie and read the book, and in the movie, the Townsend character tells him that one of the occupants lived and passed on information. I want to know how much truth or fiction that they've been able to ascertain to that. And well, let's just go with that.
+Okay. My, my question is, I saw the movie and read the book, and in the movie, the Townsend character tells him that one of the occupants lived and passed on information. I want to know how much truth or fiction that they've been able to ascertain to that. And well, let's just go with that.
 
 [01:24:38] Art Bell:  
 All right, let's just go with that. Good, Kevin.
@@ -1159,7 +1159,7 @@ Right.
 [01:26:54] Kevin Randle:  
 What he said was, and he, and he, and he's made this clear to me since then many, many times.
 
-What he said was there was one mirror they put up because there was a warning light if something happened in the radar room that the operator or somebody flipped the switch and there a warning light would go on to show which screen was active and what was going on and the mirror was set up so that they could see that warning light in case it came on. All right, so that was, that was a mistake that I made and shouldn't be blamed.
+What he said was there was one mirror they put up because there was a warning light if something happened in the radar room that the operator or somebody flipped the switch and there a warning light would go on to show which screen was active and what was going on and the mirror was set up so that they could see that warning light in case it came on. All right, so that was a mistake that I made and shouldn't be blamed.
 
 [01:27:21] Art Bell:  
 All right, very good of you to admit it. This is from John in Portland. And finally, if the crash and cleanup have been going on for two days before the press release, if they wanted to keep it secret, why would they make the whole thing even more visible by issuing a press release that they had captured a flying disc?

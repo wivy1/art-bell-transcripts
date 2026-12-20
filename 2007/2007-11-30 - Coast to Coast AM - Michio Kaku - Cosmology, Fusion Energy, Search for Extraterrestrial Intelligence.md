@@ -1418,7 +1418,7 @@ Well, this is the fuel cell. You take ordinary water. You apply electric current
 Okay, Professor. Just out of idle curiosity, at how many dollars per gallon do you imagine the intersection of those lines.
 
 [02:22:31] Michio Kaku:  
-Okay, well, take a look at Europe. People complain about three dollars a gallon in the United States. You go to Europe, and they say, "Oh my God, that's so cheap!" I mean, how do how come you guys have such free energy in America?
+Okay, well, take a look at Europe. People complain about $3 a gallon in the United States. You go to Europe, and they say, "Oh my God, that's so cheap!" I mean, how do how come you guys have such free energy in America?
 
 [02:22:44] Art Bell:  
 Yes. Yeah. Well, most of that's taxation in Europe, of course.
@@ -1430,7 +1430,7 @@ And also, yeah, a lot of it is taxation, and well, there are other reasons. You 
 Right. Again, though, let me try and rephrase it. At that crossing point, what would you imagine the cost per barrel of oil to be?
 
 [02:23:36] Michio Kaku:  
-Okay, in U.S. dollars, right now. Okay, I would imagine it would have to hit, let's say, maybe seven or eight dollars a gallon, right now. Okay.
+Okay, in U.S. dollars, right now. Okay, I would imagine it would have to hit, let's say, maybe $7 or $8 a gallon, right now. Okay.
 
 [02:23:45] Art Bell:  
 Oh, we're back to the gallon. Okay.

@@ -1251,10 +1251,10 @@ You know, we definitely are. So it's in it is in your book.
 It is in the yeah the percentages and are in my book. But then the other sense, of course, it can be auditory. We hear a voice, a cough. We may hear them singing. The other sense, of course, it can be olfactory. We smell pipe smoke, perfume. One story in the book, which I just love, is a young lady smelled donuts. And what was comical was when she was in high school, her boyfriend worked at a donut shop, and he would stop by her house on the way home, and she just hated it because he smelled like donuts. And she would always say, "Go home, take a shower, don't come back until you get that scent off of you."
 
 [01:43:24] Art Bell:  
-Interesting, but anecdotal. What's the difference between an apparition and a so-called ghost? There is a difference.
+Interesting, but anecdotal. What's the difference between an apparition and a so-called ghost? There is a difference?
 
 [01:43:30] Dianne Arcangel:  
-There is a difference. An apparition is lifelike. An apparition is person oriented. In other words, an apparition is going to attach to or be around a person. One person can see the same apparition in a number of places. They're animated. They're energetic. They have vibrant personality. Some of them can some of them communicate. But on the other hand, a ghost is always oriented with a certain place. One place. Different people witness a ghost in that same place. There's no communication with the witnesses.
+There is a difference. An apparition is lifelike. An apparition is person oriented. In other words, an apparition is going to attach to or be around a person. One person can see the same apparition in a number of places. They're animated. They're energetic. They have vibrant personality. Some of them communicate. But on the other hand, a ghost is always oriented with a certain place. One place. Different people witness a ghost in that same place. There's no communication with the witnesses.
 
 [01:44:14] Art Bell:  
 Yes.

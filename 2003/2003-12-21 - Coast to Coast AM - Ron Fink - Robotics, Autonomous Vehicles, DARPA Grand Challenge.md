@@ -1911,13 +1911,7 @@ Yes,
 Then it is immediately shut down. And in the qualification runs, the black box concept is tested in a variety of ways to make sure that no matter what happens, that vehicle will shut down in a safe manner. And if it does not shut down in a safe manner, it isn't allowed into the race.
 
 [01:23:41] Art Bell:  
-Huh? Well, wouldn't the prospect of somebody who's unaware of the race, for example, I mean, looking over at one of the robots and seeing a car with no driver? Now that's going to cause
-
-[01:23:53] Ron Fink:  
-No
-
-[01:23:54] Art Bell:  
-Societal problems, right there. It would for me if I looked over and good lord, there's no one in there.
+Huh? Well, wouldn't the prospect of somebody who's unaware of the race, for example, I mean, looking over at one of the robots and seeing a car with no driver? Now that's going to cause societal problems right there. It would for me if I looked over and good lord, there's no one in there.
 
 [01:24:00] Ron Fink:  
 The intent is not to have it anywhere near regular drivers.
@@ -2073,7 +2067,7 @@ Yes. So we're mounting camera arrays and driving them and analyzing the results,
 Have you told your insurance company you're doing this?
 
 [01:32:51] Ron Fink:  
-No. The insurance company said that we can't. They won't insure us if we enter one of the vehicles in a race.
+The insurance company said that they won't insure us if we enter one of the vehicles in a race.
 
 [01:32:58] Art Bell:  
 Oh, what a surprise! But I mean, what about testing?

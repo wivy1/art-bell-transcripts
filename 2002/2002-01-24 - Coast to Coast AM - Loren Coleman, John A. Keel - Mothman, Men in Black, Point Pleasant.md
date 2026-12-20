@@ -2447,7 +2447,7 @@ Uh-huh. So, but this is where it gets really freaky. So I start calling this thi
 Right.
 
 [03:07:01] Caller 11:  
-And she's like dropped to her knees, and I'm watching this thing, and it just it hits the top of the stairs there, and it rotates towards us, and I can tell that it's heads down. And it's like I'm thinking to myself, if this flips up and we make eye contact, that's it. We're done. And it starts to come towards the door, and then it just turned to the right and gone, like a blink of an eye. And she just screams, you know, did you see that? I'm like, did you see the size of the head on that thing? And I, there?
+And she's like dropped to her knees, and I'm watching this thing, and it just it hits the top of the stairs there, and it rotates towards us, and I can tell that it's heads down. And it's like I'm thinking to myself, if this flips up and we make eye contact, that's it. We're done. And it starts to come towards the door, and then it just turned to the right and gone, like a blink of an eye. And she just screams, you know, did you see that? I'm like, did you see the size of the head on that thing? And I... Are you there?
 
 [03:07:30] Art Bell:  
 Yeah. Listen, I think that you should be sending me some email, again, and in some way mark it. Yeah, I the you know mark something in the header that'll grab my attention.

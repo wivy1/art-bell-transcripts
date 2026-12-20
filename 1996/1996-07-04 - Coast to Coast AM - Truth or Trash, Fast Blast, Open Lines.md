@@ -424,7 +424,7 @@ Could be.
 Yeah. All right. All right. Thank you very much. All right. Well, they have trashed your story, Vinnie.
 
 [00:30:19] Caller 6 (Vinny):  
-Well, sorry. The thing that bothers me the most is that it's true, and I I wish you would have turned that money over to me. I don't know if I could have been so honest.
+Well, sorry. The thing that bothers me the most is that it's true, and I wish you would have turned that money over to me. I don't know if I could have been so honest.
 
 [00:30:29] Art Bell:  
 I. The part I don't understand is the taxi driver went away happy. This is what blew me away. Out of out of trashed it, Vinnie, because the taxi driver went away happy that he got a reward for turning money over to somebody whose money it wasn't in the first place.
@@ -614,7 +614,7 @@ Yeah, it was the exact noise, and then after the accident, the noise went away. 
 Oh, now that is fairly incredible. And that that went on for a month, Teresa.
 
 [00:36:56] Caller 13 (Teresa):  
-It went on for about a month. I I could be you know going for a walk with my dog or driving. It would just happen randomly. Not every day, but I would hear this this weird noise. And then during impact, I realized, my God, that's what I've been hearing all this.
+It went on for about a month. I could be you know going for a walk with my dog or driving. It would just happen randomly. Not every day, but I would hear this this weird noise. And then during impact, I realized, my God, that's what I've been hearing all this.
 
 [00:37:10] Art Bell:  
 Oh,
@@ -1001,7 +1001,7 @@ And so then you broke. How much money?
 Well, I don't know exactly how much I won. What I did was I told them it was just a mistake, and said to forget the whole thing. And they go, Ramroo buggy money. Like, what does that mean? Something about money? And they said, No, it means good luck in Nepalese.
 
 [00:50:11] Art Bell:  
-Really, that's a it's an interesting story, but I I can't buy it. You know why, Eugene?
+Really, that's a it's an interesting story, but I can't buy it. You know why, Eugene?
 
 [00:50:21] Caller 24 (Eugene):  
 Why?
@@ -1418,7 +1418,7 @@ Yeah.
 All right.
 
 [01:05:04] Caller 37 (Lance):  
-I'll tell you in a minute because I saw this, and telepathically, one guy said to the second guy, "Do you think he saw us?" The second one said, "No, I don't think so." The first one said, "Good, it saved his life." Now you understand. I did. I couldn't hear him doing seventy miles an hour, but I heard him say it. Believe me. Well, I I went back home. I was living in a on the mainland. Next morning, I got- went and bought a newspaper trying to find out what had happened. The the names were kind of sketchy. One of them was named Doctor Valentine. One was named Doctor Jessup. I think, and an article said that Doctor Jessup was taking a manuscript that involved the Philadelphia Project out to out Rickenbacker Causeway to Key Biscayne Island to give him the book, but he never made it. So, and but these two guys were the the last two living doctors that had been involved in in for four days. I walked around in 1959, and it was the scariest. One of the scariest.
+I'll tell you in a minute because I saw this, and telepathically, one guy said to the second guy, "Do you think he saw us?" The second one said, "No, I don't think so." The first one said, "Good, it saved his life." Now you understand. I did. I couldn't hear him doing seventy miles an hour, but I heard him say it. Believe me. Well, I went back home. I was living in a on the mainland. Next morning, I got- went and bought a newspaper trying to find out what had happened. The the names were kind of sketchy. One of them was named Doctor Valentine. One was named Doctor Jessup. I think, and an article said that Doctor Jessup was taking a manuscript that involved the Philadelphia Project out to out Rickenbacker Causeway to Key Biscayne Island to give him the book, but he never made it. So, and but these two guys were the the last two living doctors that had been involved in in for four days. I walked around in 1959, and it was the scariest. One of the scariest.
 
 [01:06:03] Art Bell:  
 And and what was the real date?
@@ -1624,7 +1624,7 @@ Different, we really hold
 On, no, we are just leading
 
 [01:12:49] Art Bell:  
-Into. Yeah, but Pete, Pete, Pete, not everybody knows what a Levitron is. Oh, okay. A Levitron is a little device. There's a flat magnet, and you've got little shims and stuff you can put in it, and then you spin this little thing, and you lift it with a piece of plastic, and this thing spins, hanging in the air as if by magic. It is, it is amazing. That is a Levitron. So, all right, go ahead, Pete.
+Into. Yeah, but Pete, Pete, Pete, not everybody knows what a Levitron is. Oh, okay. A Levitron is a little device. There's a flat magnet, and you've got little shims and stuff you can put in it, and then you spin this little thing, and you lift it with a piece of plastic, and this thing spins, hanging in the air as if by magic. It is amazing. That is a Levitron. So, all right, go ahead, Pete.
 
 [01:13:13] Caller 43 (Pete):  
 Okay, so my friend tells me that he tried doing this for some months with no avail. I told him that I was sometimes lucky at things like this, and that I should give it a try. So I give it a try a couple of times, and all of a sudden, in my mind, something tells me, let him do the spinning and you do the raising with the little plastic thing to raise it up.
@@ -1807,7 +1807,7 @@ Urban myth. Absolute trash.
 Thank God. You you got that out of Playboy, did you?
 
 [01:21:11] Caller 44 (John):  
-No, no, no. Actually, a friend of mine told me that that had happened to some friends of his, and and then I I thought the story was so absolutely hilarious. I told it to a couple of other people, and they said, and everybody knew someone who said that that had happened to them in Tijuana or in Baja, or somebody even told me it had happened to them in Detroit.
+No, no, no. Actually, a friend of mine told me that that had happened to some friends of his, and and then I thought the story was so absolutely hilarious. I told it to a couple of other people, and they said, and everybody knew someone who said that that had happened to them in Tijuana or in Baja, or somebody even told me it had happened to them in Detroit.
 
 [01:21:36] Art Bell:  
 All right, my friend. Thank you. I'm I am not going to get over that toothbrush story for some time to come. I'm afraid. Well, all right. The stories are improving, degenerating, but improving. God, that was awful. absolutely awful. Urban legend, not a good one either, but sort of sickeningly interesting. That's the category I put it in. All right, we're going to break here and we'll do more truth or trash. It is the July Fourth holiday weekend. Anything goes, obviously.
@@ -1869,7 +1869,7 @@ Well, yellow orange, you know, like a fire.
 All right.
 
 [01:27:54] Caller 50 (Cindy):  
-Okay, so I I started thinking back at how everything looked weird, how I couldn't quite place my finger on it. Well, the housing tracts that that were to the east of us there, some of them were there, but not all of them. And the plants, you know, the sagebrush and stuff that grows out there.
+Okay, so I started thinking back at how everything looked weird, how I couldn't quite place my finger on it. Well, the housing tracts that that were to the east of us there, some of them were there, but not all of them. And the plants, you know, the sagebrush and stuff that grows out there.
 
 [01:28:10] Art Bell:  
 Yeah.
@@ -1944,7 +1944,7 @@ It is.
 It is the truth, and when I told my other friends about it, they said, "You know what? This would only happen to you." It is the truth.
 
 [01:30:09] Art Bell:  
-All right, you've stumped the panel. Thank you. The Twilight Zone does exist. All right, thank you. Well, I, you know, I don't, I don't know. It could be. I don't. I wouldn't automatically blow that one off. I liked some of the details in that. I liked the shorter bushes and trees, the homes that had not yet been built that should have been there. I thought that was pretty good. On my truth or trash line, you're on the air. Hello.
+All right, you've stumped the panel. Thank you. The Twilight Zone does exist. All right, thank you. Well, I, you know, I don't know. It could be. I don't. I wouldn't automatically blow that one off. I liked some of the details in that. I liked the shorter bushes and trees, the homes that had not yet been built that should have been there. I thought that was pretty good. On my truth or trash line, you're on the air. Hello.
 
 [01:30:37] Caller 56 (David):  
 Yeah, this is David from Ukiah.
@@ -2240,13 +2240,13 @@ To to you know pass them out around this gated community, so my wife and I can g
 I've got you.
 
 [01:39:32] Caller 65 (Eric):  
-So as I fall into the pool, that's the first time I see Rod Stewart, and he comes out in his spiky red hair, and he says, "How can I say this? I can't really say it on the radio." He he basically says, "I bet you feel like a jerk, mate. I bet you feel like a jerk, mate. You know, something like that." I say yeah, and he he ends up giving me his clothes to wear for the rest of the party, and I wear his clothes, and I serve cotton candy to all the little kids. But the story ends up good because I end up, I I tell Rod and Rachel that I'm you know going to go home and change my clothes, and I'll bring his clothes back. And I brought the flyers back, and I handed them out around the community.
+So as I fall into the pool, that's the first time I see Rod Stewart, and he comes out in his spiky red hair, and he says, "How can I say this? I can't really say it on the radio." He he basically says, "I bet you feel like a jerk, mate. I bet you feel like a jerk, mate. You know, something like that." I say yeah, and he he ends up giving me his clothes to wear for the rest of the party, and I wear his clothes, and I serve cotton candy to all the little kids. But the story ends up good because I end up, I tell Rod and Rachel that I'm you know going to go home and change my clothes, and I'll bring his clothes back. And I brought the flyers back, and I handed them out around the community.
 
 [01:40:16] Art Bell:  
 Did you get anything out of it?
 
 [01:40:18] Caller 65 (Eric):  
-Yeah, actually, the the story doesn't end up great because I I got a call from the housing department saying that it was illegal to hand out flyers in the gated community, and please don't do this again.
+Yeah, actually, the the story doesn't end up great because I got a call from the housing department saying that it was illegal to hand out flyers in the gated community, and please don't do this again.
 
 [01:40:31] Art Bell:  
 And you never ended up getting a guest house.
@@ -2270,7 +2270,7 @@ I think it's trash.
 Do you really?
 
 [01:40:56] Caller 66:  
-Yes, I do. I mean, I mean, I've got one that can top it, but I think that's trash.
+Yes, I do. I mean, I've got one that can top it, but I think that's trash.
 
 [01:41:00] Art Bell:  
 Well, you're all right. Trash it is. You're going to have to call on the other line to tell the story. You know how that goes. Not this line. West of the Rockies. You're on the air. Truth or trash?
@@ -2312,7 +2312,7 @@ You did, huh? So you both swear it's true.
 I swear to God, it's true.
 
 [01:41:49] Art Bell:  
-All right. Thank you very much. You have trashed the panel, but good man, they didn't go for that at all. And yet, it was absolutely true. Sometimes you see, you really, you really can't tell, can you? Now, with a true story like that. It wasn't told too well. You know, he stumbled over a little bit of it, and some of it sounded like it might have been made up or something. But there we had Eric's wife, absolutely certifying that it was true. So I'm going to say, rough one for you, panel. The panel now falls down to about 40 percent. They were doing better, but of late the panel has been not not not making it at all. All right, we are playing something called Truth or Trash, just for fun, weird, bizarre stories. If you have one, the only number in which to tell that story, on which to tell it, is area code 702-727-1222. Everybody, run in and check your toothbrush. We'll be right back.
+All right. Thank you very much. You have trashed the panel, but good man, they didn't go for that at all. And yet, it was absolutely true. Sometimes you see, you really, you really can't tell, can you? Now, with a true story like that. It wasn't told too well. You know, he stumbled over a little bit of it, and some of it sounded like it might have been made up or something. But there we had Eric's wife, absolutely certifying that it was true. So I'm going to say, rough one for you, panel. The panel now falls down to about 40 percent. They were doing better, but of late the panel has been not making it at all. All right, we are playing something called Truth or Trash, just for fun, weird, bizarre stories. If you have one, the only number in which to tell that story, on which to tell it, is area code 702-727-1222. Everybody, run in and check your toothbrush. We'll be right back.
 
 [01:44:23] Art Bell:  
 Top of the morning to you. It's good to be here. We're doing something called Truth or Trash, just for fun. It's a holiday weekend, and I felt like doing it. We may even get to a little fast blast later on. You never know. They seem to go together. But for now, it's Truth or Trash. The object is fool the panel. So far, people are doing a pretty good job. Panel's average down around forty percent for the night so far. I would guess. If you have a Truth or Trash story, the only line you can tell it on is area code 702-727-1222. All other lines are for judgment only, and here comes the next one. You're on the air. What is your first name?
@@ -2584,7 +2584,7 @@ Well, Art, you live in Pahrump.
 I do.
 
 [01:51:47] Caller 75 (Rich):  
-Well, I I took off in a sailplane out of Pahrump one time, and I headed north, and and I was trying to go for a for a distance.
+Well, I took off in a sailplane out of Pahrump one time, and I headed north, and and I was trying to go for a for a distance.
 
 [01:51:59] Art Bell:  
 Now it's one of those things where a prop plane, a little prop plane, takes you up and then releases you.
@@ -3295,7 +3295,7 @@ I'm Martin. From Carmel Valley.
 All right, Martin.
 
 [02:18:15] Caller 92 (Martin):  
-I was living in Missouri in 1991, and I had to go to the hospital. I was I was really sick with something. And while I was in the hospital, I'm like you. I'm kind of a news junkie. I followed the news and couldn't get CNN. So I was watching the local news and. was a bad car accident that was covered. That there was a head-on collision. Three three guys in their thirties were driving their car. They left a bar and were weaving down the highway outside of St. Louis. That's where I was in the hospital.
+I was living in Missouri in 1991, and I had to go to the hospital. I was really sick with something. And while I was in the hospital, I'm like you. I'm kind of a news junkie. I followed the news and couldn't get CNN. So I was watching the local news and. was a bad car accident that was covered. That there was a head-on collision. Three three guys in their thirties were driving their car. They left a bar and were weaving down the highway outside of St. Louis. That's where I was in the hospital.
 
 [02:18:49] Art Bell:  
 Right.

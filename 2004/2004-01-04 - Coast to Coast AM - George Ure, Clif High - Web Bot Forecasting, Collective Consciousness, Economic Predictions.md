@@ -65,7 +65,7 @@ You do?
 Yeah.
 
 [00:10:27] Art Bell:  
-Do you find yourself having? I know, evil thoughts.
+Do you find yourself having, I don't know, evil thoughts?
 
 [00:10:33] Caller 1 (Joseph):  
 Yeah, actually I do a lot of times.
@@ -2186,7 +2186,7 @@ Problem is, we would have to send a human along with it. Bear in mind that reall
 Well, I know, but all you'd need to send is a lesson in evaluating the results. You know, you sent a little videotape of that for twenty nine ninety five. See, I'm trying to help you guys. Sure,
 
 [02:29:39] Clif High:  
-Sure. I understand. I'm not really throwing up an objection so much as is countering with some of the complexities involved in the sense that I have often questioned whether any of the emotive values that I've assigned, while showing some level of meaningfulness, are really meaningful in the broad scheme of things. So just because I've assigned a particular value to a particular word or group doesn't necessarily mean that someone else wouldn't would interpret it that same way. So what we have here at this stage is nine Prolog programs, some C programs, a big IntelliCAD situation that's run by an AutoLISP program, and then I sit down and drill into all of these words with this lexicon. Believe me, no one would ever want to run this as a recreational kind of a product.
+Sure. I understand. I'm not really throwing up an objection so much as is countering with some of the complexities involved in the sense that I have often questioned whether any of the emotive values that I've assigned, while showing some level of meaningfulness, are really meaningful in the broad scheme of things. So just because I've assigned a particular value to a particular word or group doesn't necessarily mean that someone else would interpret it that same way. So what we have here at this stage is nine Prolog programs, some C programs, a big IntelliCAD situation that's run by an AutoLISP program, and then I sit down and drill into all of these words with this lexicon. Believe me, no one would ever want to run this as a recreational kind of a product.
 
 [02:30:27] Art Bell:  
 Well, see what you've got to do is wrap all that up into a program that'll run on Windows XP.

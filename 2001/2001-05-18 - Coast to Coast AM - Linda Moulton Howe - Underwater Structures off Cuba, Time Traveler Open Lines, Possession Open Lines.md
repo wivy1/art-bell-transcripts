@@ -134,7 +134,7 @@ Again, that paragraph assumes that we have a project, and unfortunately, that ha
 But there must be somebody at the National Geographic Society who has even images from this high-resolution sonar that Paulina Zelitsky is describing, on which to base a decision to do this underwater archaeological work.
 
 [00:18:06] Barbara Moffet (recording):  
-I haven't seen anything like that. I think it's mostly just been conversations, but I can find out.
+I haven't asked that. I haven't seen anything like that. I think it's mostly just been conversations, but I can find out.
 
 [00:18:13] Linda Moulton Howe (recording):  
 Now, this also, this Reuters story says that, quoting from Paulina Zelitsky, "Our agenda is much broader. We are very anxious about global environmental changes. Archaeology is providing us with the means to conduct broader scientific ocean exploration." That three other foreign companies, one Canadian, one French, and one South African, operate in shallower waters than ADC under contracts with Cuban state partner Geomar, all the firms have concessions to explore in different swaths of sea and would share profits with the government. Can you make any comment about these other international efforts there off the coast of Cuba?

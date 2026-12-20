@@ -1889,7 +1889,13 @@ And I pulled out before I got too far in. It was very scary. It was rushing by.
 That hole is right at the center of creation, and if you can stand the spookiness, you know, go up to the hole and try to pull what's on the other side of the hole towards you. And if that doesn't work, just fly through it and grab hold of your private parts and hold your nose and go. And don't worry about how scared you get, because you know you could be right at the forefront of the knowledge we're looking for.
 
 [02:48:16] Caller 8:  
-I have gone all the way through just once. This one time I ended up on the other side. It may sound weird, but it was a bar. I landed right in a bar room.
+I have gone all the way through just once. This one time I ended up...
+
+[02:48:20] Stuart Wilde:  
+What was on the other side?
+
+[02:48:22] Caller 8:  
+It may sound weird, but it was a bar. I landed right in a bar room.
 
 [02:48:27] Art Bell:  
 A bar room?

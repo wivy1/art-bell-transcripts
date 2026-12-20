@@ -131,7 +131,7 @@ Yeah, a lot of the prophecy regarding Earth change paralleled exactly what I see
 [00:09:49] Lori Toye:  
 Very detailed, and in fact, later on in 1988, when we worked to compile all the information through the process of meditation and channeling, people were just amazed because they said, "This is the most detailed information we have ever seen brought forth in this manner."
 
-And it surprised me too. In fact, at that time, I was living in a small town in northern Idaho. I I worked locally, had a small graphic design and advertising agency. I was well known in the local region, and I didn't want anyone to know what I was doing because this was something they called "quote unquote" kooky and weird.
+And it surprised me too. In fact, at that time, I was living in a small town in northern Idaho. I worked locally, had a small graphic design and advertising agency. I was well known in the local region, and I didn't want anyone to know what I was doing because this was something they called "quote unquote" kooky and weird.
 
 But it was really funny because it was almost like there was a force supporting this information to be heard, almost like a series of hands like I was walking on, you know, effortlessly leading for this thing. And it had its own energy, is what I'm saying. It was just incredible. Doors opened effortlessly.
 
@@ -276,7 +276,7 @@ So you say it's good and with love, but that's a lot of dead people, Lori.
 [00:19:58] Lori Toye:  
 Certainly is. I've I came to this place, like I said, two years in my journey and working with the map. I struggled with the ethics of even working with it because I felt like this this is something I'm not sure if I want to do. I have to talk about death and destruction, and and I'm a happy person. I love life. I enjoy life, and I feel it's a blessing. And I struggled with that, and that was the time when I started to understand the work I had been given, and that was to understand and comprehend what prophecy is.
 
-And I I came across a fantastic book, and it was the Aramaic prose of Jesus, and it was all the translated work from the original Aramaic verses, the Beatitudes and the Lord's Prayer, and that from Jesus.
+And I came across a fantastic book, and it was the Aramaic prose of Jesus, and it was all the translated work from the original Aramaic verses, the Beatitudes and the Lord's Prayer, and that from Jesus.
 
 And the foreword of this, written by this beautiful author David Kloss, and he talked about how the ancient Hebrew fathers had interpreted prophecies. I thought this is incredible. I've never heard of anyone interpreting prophecies, and of course, prophecy was a big part of their culture and tradition.
 
@@ -357,7 +357,7 @@ All right. Now, when might this happen? Do you have any idea? Does your prophecy
 The one thing that we focus on is not so much when, but what are we going to do with our choices now?
 
 [00:27:27] Art Bell:  
-But but but Lori, when does count a little bit in the sense that if I'm ground zero and Nevada's ground zero for the meteor, when might be important? In other words,
+But Lori, when does count a little bit in the sense that if I'm ground zero and Nevada's ground zero for the meteor, when might be important? In other words,
 
 [00:27:38] Lori Toye:  
 The when is now, and I think we're living in a time of prophecy right now. You know, when you were talking about. this activity that will be happening on Jupiter?
@@ -731,7 +731,7 @@ Yeah, either the best or the worst of it, huh?
 Yeah, yeah. And the thing is, it's interesting about this phase, the prophecy. As we live out this phase of prophecy, this isn't the worst that we've experienced before.
 
 [00:54:35] Art Bell:  
-Well, I'm just a selfish mortal person, but I'm pretty much concerned with what I'm going to be experiencing here, and and less concerned with what's going to come later. I not not entirely because I I have offspring. I have a son. I'd like him to live. His children to live. And so I'm slightly concerned for the future, but selfishly very concerned with the present and the rest of my life.
+Well, I'm just a selfish mortal person, but I'm pretty much concerned with what I'm going to be experiencing here, and and less concerned with what's going to come later. Not entirely, because I have offspring. I have a son. I'd like him to live. His children to live. And so I'm slightly concerned for the future, but selfishly very concerned with the present and the rest of my life.
 
 Lori, let's take a couple of calls and see what people have to say.
 
@@ -902,13 +902,13 @@ No, no, I don't belong to any organization other than just.
 You were talking about Tibetan priests.
 
 [01:01:01] Lori Toye:  
-Yeah, and you know, you know, it's interesting because I have studied a lot of the different world religions, and I was raised a Lutheran, and in fact went to a Lutheran college.
+Yeah, and you know, it's interesting because I have studied a lot of the different world religions, and I was raised a Lutheran, and in fact went to a Lutheran college.
 
 [01:01:13] Art Bell:  
 Very interesting. So was I, Lori.
 
 [01:01:15] Lori Toye:  
-Were you? Great. And and I I love religions. I think they're they're fantastic and beautiful. I love their rituals. But what I have discovered in studying the Eastern religions is is that we're all saying the same thing? We're all saying the same thing.
+Were you? Great. And and I love religions. I think they're they're fantastic and beautiful. I love their rituals. But what I have discovered in studying the Eastern religions is is that we're all saying the same thing? We're all saying the same thing.
 
 [01:01:36] Caller 3:  
 All right. You said that you were a professional woman earlier in the day, earlier in the show. What type of professional woman were you?
@@ -927,7 +927,7 @@ All right, so then at least you were able to apply your natural talent that you 
 [01:02:30] Lori Toye:  
 That's right, and it was interesting. It was almost as if there was a grooming happening, but because by the time that I got into the position to produce the I Am America map and then subsequently our two books, I had all the knowledge to do this, and I did it all myself. And people have always been kind of amazed that that is the type of organization we are, but that's just what we do.
 
-That is one joy that I have, I love doing the graphic design still, so I I try to stick with that as much as possible.
+That is one joy that I have, I love doing the graphic design still, so I try to stick with that as much as possible.
 
 [01:03:06] Art Bell:  
 After after this prophecy, Lori sold her house in order to pursue constructing this map. Roughly correct, Lori?
@@ -1559,7 +1559,7 @@ Why? Let me jump in here. Why is it not possible to believe, sir, that that the 
 Because it says clearly in the Bible that God created everything. It doesn't say over millions of years. It says in days.
 
 [01:37:12] Art Bell:  
-Well, all right. Well, this is an old religious argument about how long a day is. Thank you very much for the call. I I don't know myself. These are very deep questions, Lori. But it seems to me the process of evolution could have been guided by the hand of God. I don't rule out that possibility.
+Well, all right. Well, this is an old religious argument about how long a day is. Thank you very much for the call. I don't know myself. These are very deep questions, Lori. But it seems to me the process of evolution could have been guided by the hand of God. I don't rule out that possibility.
 
 [01:37:28] Lori Toye:  
 I don't rule it out either.
@@ -1574,7 +1574,7 @@ We're all needed.
 All right. On the toll-free line, you're on the air. Hello.
 
 [01:37:53] Caller 16:  
-Yes, I'm calling from KSD, St. Louis. I'm sort of like you are. I think I'm searching for something, but I'm not sure that this was it. For example, when you had Neil Chase on, he would answer a question. You'd ask a question, he had an answer. It was a clear, concise answer that we can understand. Somehow, I'm not really hearing any answers to any of the questions, even the simple one like, "What are these Golden Age cities?" And I, I want something to grasp onto, but I'm not hearing it here. Instead, I think I'm hearing Tammy Faye Bakker, and and I, I think I'm hearing a, you know, I think it's just rhetoric. I think I'm hearing, "Send me your money, and I'll get along fine." But it's not answering my questions.
+Yes, I'm calling from KSD, St. Louis. I'm sort of like you are. I think I'm searching for something, but I'm not sure that this was it. For example, when you had Neil Chase on, he would answer a question. You'd ask a question, he had an answer. It was a clear, concise answer that we can understand. Somehow, I'm not really hearing any answers to any of the questions, even the simple one like, "What are these Golden Age cities?" And I want something to grasp onto, but I'm not hearing it here. Instead, I think I'm hearing Tammy Faye Bakker, and and I think I'm hearing a, you know, I think it's just rhetoric. I think I'm hearing, "Send me your money, and I'll get along fine." But it's not answering my questions.
 
 [01:38:41] Art Bell:  
 All right, let's ask that specific question. What are these Golden Age cities, Lori?
@@ -1582,7 +1582,7 @@ All right, let's ask that specific question. What are these Golden Age cities, L
 [01:38:47] Lori Toye:  
 Okay, I'll be real specific. They are specific outlined areas on the planet. They are 400 miles across and 250 miles In elevation, they are formed on the basis of sacred geometry, and we haven't even spoken about sacred geometry. But they spin in a clockwise motion to take energy in, and in a counterclockwise motion to take energy out.
 
-Now, vortexian energy is a real fascinating energy to be in, and I I haven't I haven't done a complete comprehensive study on it, but I have had experiences of being in several of the different vortices as given in this prophecy. And you really have to go and experience them yourself.
+Now, vortexian energy is a real fascinating energy to be in, and I haven't done a complete comprehensive study on it, but I have had experiences of being in several of the different vortices as given in this prophecy. And you really have to go and experience them yourself.
 
 But what I've noticed is that the energy is always very very high when you're in one. A lot of times, people will hear a real high pitched ring.
 
@@ -1651,7 +1651,7 @@ I think that's a legitimate question. I mean, if if someone sends me a letter in
 I think when you're talking about the stakes that are as high as what you're talking about, I think it's very very important that you please consider the source and question it.
 
 [01:42:21] Lori Toye:  
-And you know, I think you're bringing up something really good because I I do question everything that is received.
+And you know, I think you're bringing up something really good because I do question everything that is received.
 
 [01:42:29] Art Bell:  
 Yeah. In other words, I keep hoping Ed McMahon's going to show up at my door, and I keep sending it in hopefully, but Ed hasn't been there yet.
@@ -1933,7 +1933,7 @@ Yes. Yes, I am.
 Do you work together, or or you just know his work?
 
 [01:55:55] Lori Toye:  
-Well, I I think we do work together.
+Well, I think we do work together.
 
 [01:55:57] Caller 22:  
 Okay, because I haven't received any of his material other than his catalog, and I will be calling for your catalog. But I know that he's doing the same kind of thing.
@@ -1986,7 +1986,7 @@ I think that what with the coming of Christ, though, that was all to bring them 
 I think that there is a certain amount of truth in some of the things that you were saying because that is something I think that at one time all men had was the ability to see different things and know different things and you know we used to frolic with the animals in the Eden, you know, but that ultimately the shift comes away from man needs to go to God, and I think that where you're missing the mark is in going from God. And I chafe every time I hear you say, "Well, we are a divine being. If we're divine, it's only because we have God in us, not that we ourselves are gods." And I guess that's what we're doing. You know
 
 [01:58:55] Lori Toye:  
-I do. I do agree with you there. I really do agree with you there because I I have run into that a lot, and I I feel that we are made in the image and likeness of. And but I never I I do not personally believe as my own code. I don't believe we are greater than what created us.
+I do. I do agree with you there. I really do agree with you there because I have run into that a lot, and I feel that we are made in the image and likeness of. But I do not personally believe as my own code. I don't believe we are greater than what created us.
 
 [01:59:14] Caller 23:  
 Well, but but you're putting us on a level of being of it, and I think it's also by saying that we as the consciousness of all can change things that are to be, is a little bit saying like, well, we're going to put God on a string and make Him do what we want versus what He has deigned for us to do.
@@ -2050,7 +2050,7 @@ Okay. Very good. And and your name is?
 My name is Len.
 
 [02:01:26] Art Bell:  
-Hi, Len. How? I I take it that you've been listening to some of this.
+Hi, Len. How? I take it that you've been listening to some of this.
 
 [02:01:29] Lenard Toye:  
 I have.

@@ -596,13 +596,7 @@ And their position was, it's not a maybe anymore. This is happening. In fact, on
 See, the problem with what that guy said, is very, I find, in a sense, humorous because that's exactly what the pro-global warming people were saying about ten years ago. We now know for sure, and we thank the skeptics for having to check, for forcing us to check. But we now know for sure. But the truth is, they - it's - it's a - you see, you have to separate the information available about what's going on versus those who have, quite honestly, partisan motives for what they're doing.
 
 [00:42:13] Art Bell:  
-Well, that said -
-
-[00:42:15] Robert Zimmerman:  
-Yes.
-
-[00:42:16] Art Bell:  
-You've got them too, right?
+Well, that said, you've got them too, right?
 
 [00:42:17] Robert Zimmerman:  
 Oh yes, without question.
@@ -617,7 +611,7 @@ I try very - Yes, I'm partisan. When it comes to science, the research facts. I'
 Well, you almost were saying that though a couple of years ago. You were virtually saying that.
 
 [00:42:41] Robert Zimmerman:  
-A couple of years ago, what I was saying was that the facts are not in, and there is not consensus. What's happening now is it appears that I don't know if a consensus is the right word, but the skeptical scientists are saying, "Well, if any direction it's leaning, it's towards global warming." But even there, they're willing to say, "Oh, we don't know." I'm open to the facts here, without question. Without question.
+A couple of years ago, what I was saying was that the facts are not in, and there is not consensus. What's happening now is it appears that I don't know if a consensus is the right word, but the skeptical scientists are saying, "Well, if any direction it's leaning, it's towards global warming." But even there, they're willing to say, "Oh, we don't know." I'm open to the facts here, without question.
 
 [00:43:06] Art Bell:  
 All right, without question. Here's a fact for you: They showed two photographs of the North Pole.
@@ -767,7 +761,7 @@ See, but I'm going to take a step back. I want to first ask all of you.
 Well, that's more like a step aside.
 
 [00:53:03] Robert Zimmerman:  
-Well, wait, let me finish. We need to understand the process of global warming, or at least what is happening. Then we have to ask ourselves, well, what is the consequences of that? And if you start to break that down with some thought, you'll get. You can then you can figure out. Well, we need to address this particular problem. But like, if you live in Russia, you might actually be able to have better harvests and grow more food for -
+Well, wait, let me finish. We need to understand the process of global warming, or at least what is happening. Then we have to ask ourselves, well, what is the consequences of that? And if you start to break that down with some thought, then you can figure out, well, we need to address this particular problem. But like, if you live in Russia, you might actually be able to have better harvests and grow more food for -
 
 [00:53:25] Art Bell:  
 It's possible. Yes. What I'm saying is, suppose we know we're going to get a New Orleans after a New Orleans after a New Orleans that indeed one consequence is going to be gigantic, killer, bigger hurricanes.
@@ -1198,12 +1192,6 @@ Sure.
 And scientists do a lot of research, and they come up with theories about what's happening, and quite often they were right.
 
 [01:36:17] Art Bell:  
-Should Hubble?
-
-[01:36:18] Robert Zimmerman:  
-You have to.
-
-[01:36:19] Art Bell:  
 Should Hubble be allowed to die?
 
 [01:36:22] Robert Zimmerman:  

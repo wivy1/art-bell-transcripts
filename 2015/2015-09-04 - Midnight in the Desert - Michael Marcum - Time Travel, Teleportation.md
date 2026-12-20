@@ -449,7 +449,7 @@ Well, that's that's another thing too. Basically, well, what I ended up doing is
 Yeah, they're cheap.
 
 [00:27:37] Michael Marcum:  
-And what I was eventually I was going to do it's like oh here's a CO2 laser tube that this guy had, and I was like I was going to end up eventually save my money and buy that, but they're like a thousand dollars. So I was going to take a take a while. So
+And what I was eventually I was going to do it's like oh here's a CO2 laser tube that this guy had, and I was like I was going to end up eventually save my money and buy that, but they're like $1,000. So I was going to take a take a while. So
 
 [00:27:48] Art Bell:  
 Yeah. So, all right, you fire this one up, and that's the point where you sort of denigrated the grid of the town.

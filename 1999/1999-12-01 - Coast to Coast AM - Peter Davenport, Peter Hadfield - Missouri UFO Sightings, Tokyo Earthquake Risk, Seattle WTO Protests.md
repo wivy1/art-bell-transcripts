@@ -614,7 +614,7 @@ I really would like to take a moment out to discuss that aspect of it because I 
 Yeah, that's right. Unfortunately, there's no such thing as a right to know here. It's one of the big battles that's now taking place in Japan about when citizens want information, do they have a right to, you know, to go to the government and get it? And and now there is a lot of the courts are beginning to say, yeah, we should have, you know, an openness policy and and free flow of information. But it's not a tradition here the same way that it is in the states. In
 
 [01:01:02] Art Bell:  
-Other words, it's not it's not part of their constitution.
+In other words, it's not part of their constitution.
 
 [01:01:05] Peter Hadfield:  
 It's not part of the constitution. There's no Freedom of Information Act, for example. However, unworkable that actually turns out to be in practice, as I've learned from the experience of friends. But in Japan, there there isn't even a starting point on that. So yes, we do have assurances from the government that these plants will be safe. But the public is now getting more and more disillusioned about, you know, assurances that come from the government on nuclear issues, because the government has its own agenda here. It wants to promote nuclear energy as Japan's future power source.
@@ -1377,7 +1377,7 @@ That would be Ed Dames, and what he said was there is something awakening undern
 That's right. Awakening, that's the word. Do you happen to know which one that was, or if it's archived on the site on `broadcast.com`?
 
 [02:24:53] Art Bell:  
-Oh, you bet it is, but I can't give you the date. You'd have to go back and actually, I don't know how the hell you'd find it without.
+Oh, you bet it is, but I can't give you the date. You'd have to go back and actually, I don't know how the hell you'd find it.
 
 [02:25:00] Caller 7:  
 I think I could just do a search on your site and reference it up to the program service.

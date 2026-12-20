@@ -1567,13 +1567,13 @@ That's correct.
 Yeah. And so the repeats are amplified a little bit, but the one that you hear in the first part of the tape is the real one, unamplified. Is that correct?
 
 [01:42:48] Brendan Cook:  
-That's correct. Straight from the tape, unedited.
+That's correct. It's straight from the tape, unedited.
 
 [01:42:50] Art Bell:  
 My, then they're quite a bit above the noise level.
 
 [01:42:54] Brendan Cook:  
-There are quite and you know that's not to say that we don't get some that are so, I mean so low and so buried and static that you really can't make them out because that we do get a lot that are like that but I mean there's certainly no way we can present them like this nobody would be able to hear them.
+There are. There are quite a bit. And, you know, that's not to say that we don't get some that are so, I mean so low and so buried and static that you really can't make them out because that we do get a lot that are like that but I mean there's certainly no way we can present them like this nobody would be able to hear them.
 
 [01:43:11] Art Bell:  
 Question for you, this is so startling, this whole thing as we listen to these voices that why has a university not said, okay we've got money we've got resources we're going to join you or we're going to learn from you and conduct a very serious scientific investigation into this. Have you been approached?

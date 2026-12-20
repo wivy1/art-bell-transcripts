@@ -995,7 +995,7 @@ So, in other words, your first argument is a human spirit argument, right?
 Absolutely.
 
 [00:56:46] Art Bell:  
-And it's not it's a not very non-trivial as far as I think that for a long time we've needed goal and reason, and the space program gives that to us, unlike a lot of other things. So yeah, that's high on my list too. I agree.
+And it's very non-trivial, as far as I think that for a long time we've needed goal and reason, and the space program gives that to us, unlike a lot of other things. So yeah, that's high on my list too. I agree.
 
 [00:57:01] Robert Zimmerman:  
 You know, I'll give you another example. The Soviet Union ended up to be basically a disaster in the end, and it fell. It fell apart. But the one industry that came out of the Soviet Union that is respected worldwide and is the one great achievement that the Soviet Union brought to the world: they make big rockets.
@@ -1592,7 +1592,7 @@ Let's just say. We don't know that. Mission control in Russia. Mission control i
 No, no, no. What ends up happening is that American mission control tends to try to tell the astronauts in space how to do everything, when to do it, the schedule every minute of their time. They keep trying to do that, and the astronauts up there want to tell them, no, go away. I'll decide when to do things. The Russians have learned this. You let the guys in space figure out when to do things at their own pace, and Americans have learned it at Skylab. This is the same lesson that was learned at Skylab. We forgot it. We're trying to relearn it again, and the Russians have been training us again. That you leave the guys in space alone, and it's not a matter of haste.
 
 [01:46:47] Art Bell:  
-All right, we got a break here. We got a break here. Hold on a moment. Sheesh. But it's absolutely fascinating, isn't it? Did you have any idea that this was going on on board the space station? I certainly didn't. Matter of fact, it's a first. It sounds like more than just a friendly rivalry, comradeship perhaps lacking a little bit as they circled. From the high desert in the middle of the night. I'm Art Bell. Good morning.
+All right, all right. We've got a break here. We've got a break here. Hold on a moment. Sheesh. But it's absolutely fascinating, isn't it? Did you have any idea that this was going on on board the space station? I certainly didn't. Matter of fact, it's a first. It sounds like more than just a friendly rivalry, comradeship perhaps lacking a little bit as they circled. From the high desert in the middle of the night. I'm Art Bell. Good morning.
 
 [01:48:01] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.

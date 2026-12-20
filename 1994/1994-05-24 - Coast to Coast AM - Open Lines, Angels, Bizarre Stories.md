@@ -772,7 +772,7 @@ Any more.
 That's true.
 
 [00:57:19] Caller 9:  
-But I was going to say, you had a caller talking about. Oh, first of all, I had a question for you. I I heard. I don't know. I've been taking a break from the headlines, so to speak. About. I heard that Colombia legalized drugs.
+But I was going to say, you had a caller talking about. Oh, first of all, I had a question for you. I heard. I don't know. I've been taking a break from the headlines, so to speak. About. I heard that Colombia legalized drugs.
 
 [00:57:33] Art Bell:  
 It did. Yes.
@@ -996,7 +996,7 @@ I understand. Well, give KTUC a call when you can.
 All right. Have a good night.
 
 [01:09:28] Art Bell:  
-Thank you very much. And good morning. You know, I I know. I wish we were on a little earlier in Tucson as well, but all things in good time. You're on the wild card line. You're on the air. Good morning.
+Thank you very much. And good morning. You know, I know. I wish we were on a little earlier in Tucson as well, but all things in good time. You're on the wild card line. You're on the air. Good morning.
 
 [01:09:44] Caller 12 (Bryce):  
 Good morning, Art.
@@ -1053,7 +1053,7 @@ Well, all this talk about, you know, beings from other planets and yes, and all 
 Right.
 
 [01:12:12] Caller 12 (Bryce):  
-See, I think that human life is a gift. I think it's a miracle. And all the religions all agree on this one thing that the human being is above the angels and above any spiritual beings, and is equal to God as far as within us there's something that's so equal to God, or remarkable, or a spark of God that is so incredible that I don't I don't I don't believe all that stuff. You know, it's just I I think we've we've been given something and that that is you know fantastic. You know.
+See, I think that human life is a gift. I think it's a miracle. And all the religions all agree on this one thing that the human being is above the angels and above any spiritual beings, and is equal to God as far as within us there's something that's so equal to God, or remarkable, or a spark of God that is so incredible that I don't believe all that stuff. You know, it's just I think we've we've been given something and that that is you know fantastic. You know.
 
 [01:12:51] Art Bell:  
 Well, I don't necessarily believe it nor disbelieve it. I'm trying to figure out what the real truth is. I appreciate your call, though. I've got to run. Okay, all right. Take care. I'm just I'm trying to figure it all out, and so many of us are. And I don't see how anybody can come to any firm conclusions, one way or the other. I mean, either absolutely yes or absolutely no. How can you do that without absolute proof? I can't. On the wild card line, you're on the air. Hello.
@@ -1388,7 +1388,7 @@ Right.
 I believe that he's come up with this based on calculations with regard to reflectivity of some object, rather than a good clear picture of a big old seven mile high crystal building. Is that correct?
 
 [01:34:13] Caller 17 (Greg):  
-Well, no, I I take it more he's got photographic proof. He was stating that anybody with the old NASA photos, the ones that they were releasing all over the place like crazy during the moon explorations,
+Well, no, I take it more he's got photographic proof. He was stating that anybody with the old NASA photos, the ones that they were releasing all over the place like crazy during the moon explorations,
 
 [01:34:27] Art Bell:  
 Yes,
@@ -1544,7 +1544,7 @@ Yes, I know.
 And if if it is so, then then they should be treated and treated immediately.
 
 [01:39:48] Art Bell:  
-Well, I I could not agree more. Thank you, and I am going to follow this story closely. I did hear another version of it that U.S. authorities are beginning to conclude that that occurred. And it certainly wouldn't surprise me. Saddam, capable of using a chemical warfare or biological warfare, not only yes, but hell yes. So it is not a surprise to me. We'll find out.
+Well, I could not agree more. Thank you, and I am going to follow this story closely. I did hear another version of it that U.S. authorities are beginning to conclude that that occurred. And it certainly wouldn't surprise me. Saddam, capable of using a chemical warfare or biological warfare, not only yes, but hell yes. So it is not a surprise to me. We'll find out.
 
 [01:40:16] Art Bell:  
 And on the first time caller line, lo and behold, you're on the air.
@@ -1690,7 +1690,7 @@ Well, you know, I agreed with what you were saying with regard to Haiti, I mean 
 Yeah, that's I think that's really stupid. We're going to just ruin another economy that's teetering anyway. If we're going to do this, and we might as well do it. And if we're going to do it, we ought to do it with enough force to do it without getting a lot of people hurt and get it done quickly. Having said that, I'm not in favor of doing it.
 
 [01:46:17] Caller 21 (Tony):  
-Right. Exactly. Exactly. I I am not in favor of it either. But the thing is, is if it's got to be done, then just do it, you know, and get it done and do it right instead of just postponing the inevitable. I mean, but but that's not to say that we should do it. I mean, that's just a different question.
+Right. Exactly. Exactly. I am not in favor of it either. But the thing is, is if it's got to be done, then just do it, you know, and get it done and do it right instead of just postponing the inevitable. I mean, but but that's not to say that we should do it. I mean, that's just a different question.
 
 [01:46:34] Art Bell:  
 It is.
@@ -1732,7 +1732,7 @@ Democrats support the middle class and social involvement of the government. Rep
 I'm not I'm not Charlie Charlie I'm not selfish.
 
 [01:47:50] Caller 22 (Charlie Liberal):  
-Well, I mean, I mean, you personally might not be, but I mean, let's face it, the policy of the Republicans is selfish.
+Well, I mean, you personally might not be, but I mean, let's face it, the policy of the Republicans is selfish.
 
 [01:47:56] Art Bell:  
 No, it's not.
@@ -1780,7 +1780,7 @@ I believe that it should be national, to tell you the truth. But again, we proba
 You mean conversations with the guy who sounds just like Bill Clinton?
 
 [01:50:22] Caller 22 (Charlie Liberal):  
-Yeah, right. But any anyway, let me just say that, and it's kind of familiar because you know I I can't recall this, but there was some other extreme lady who came out with some tapes, selling them for twenty bucks. So, but I can't remember her name right now because it was Thomas or Thompson or something. But anyway, she I think she said something very interesting. She said that Bill Clinton would not sexually harass any female, and I have to I think Gennifer Flowers would know that better than anyone. But there is a rumor out that Jennifer.
+Yeah, right. But any anyway, let me just say that, and it's kind of familiar because you know I can't recall this, but there was some other extreme lady who came out with some tapes, selling them for twenty bucks. So, but I can't remember her name right now because it was Thomas or Thompson or something. But anyway, she I think she said something very interesting. She said that Bill Clinton would not sexually harass any female, and I have to I think Gennifer Flowers would know that better than anyone. But there is a rumor out that Jennifer.
 
 [01:50:53] Art Bell:  
 Oh well, then you mean that you buy into all Jennifer Flowers' story then?
@@ -1831,7 +1831,7 @@ I do. Yes.
 Yeah. You've mentioned a bulletin board system on your program, but I never seem to catch the phone number.
 
 [01:52:25] Art Bell:  
-All right. I I will give it to you.
+All right. I will give it to you.
 
 [01:52:27] Caller 23:  
 Great.
@@ -2063,7 +2063,7 @@ Good.
 And I would like to compliment you. I am a first time caller. You are very patient with your people, and it's that's one of your big selling points. I think on your show is your personality. You're one of those kind of guys that nobody couldn't like.
 
 [01:58:26] Art Bell:  
-Well, I hope that's true, but but but believe me, it is not true. Well, you should see really you should see some of the letters I get.
+Well, I hope that's true, but believe me, it is not true. Well, you should see really you should see some of the letters I get.
 
 [01:58:34] Caller 25 (Ron):  
 Yeah, I can believe it. I guess
@@ -2380,7 +2380,7 @@ Yeah, basically, I agree with that.
 And also on the Denny's thing, I think that that the only way you really can talk to companies like this is to hit them in the pocket, and because the only thing they really look at is the bottom line or the profit, and if you hit them there, then that's that's what they recognize. I wanted to ask you, how does it feel to be a new Democrat?
 
 [02:18:59] Art Bell:  
-Well, I I don't concede that our agreement in those areas makes me one. I I rather would like to believe it makes him a conservative.
+Well, I don't concede that our agreement in those areas makes me one. I rather would like to believe it makes him a conservative.
 
 [02:19:09] Caller 28:  
 Oh, I see. So I guess maybe Charlie's a new liberal.
@@ -2500,7 +2500,7 @@ Well, you're referring to the president's plan. The president's plan is not goin
 Well, what we're going to get is they're going to have an add-on plan that'll just keep adding on and adding on and adding on, and Washington will have the whole thing.
 
 [02:23:48] Art Bell:  
-I I agree, and that's why I said, of course, I'm not for it. But I actually might be for the single payer plan more than I would be for some version of the president's plan. I think it would be a disaster. Thank you very much for the call. That's a good call, Leonard. One of the best call calls you've ever made, actually.
+I agree, and that's why I said, of course, I'm not for it. But I actually might be for the single payer plan more than I would be for some version of the president's plan. I think it would be a disaster. Thank you very much for the call. That's a good call, Leonard. One of the best call calls you've ever made, actually.
 
 [02:24:06] Art Bell:  
 On the toll-free line, you're on the air. Hello.
@@ -2764,7 +2764,7 @@ Well, because I believe I am. I've had too many experiences in my life to prove 
 Like what?
 
 [02:34:51] Caller 32:  
-Like death. Death. I've had a death experience before, and during my death experience, I experienced the word. I mean, this is this. I wasn't religious until this happened, and it's not really religion. It's fact. I was. I know I dropped dead, and I heard my mind, my spirit, or whatever it was, take off at a speed of sound that was unbelievable. I I experienced the word the like thousands of words at one time, like reading the encyclopedia.
+Like death. Death. I've had a death experience before, and during my death experience, I experienced the word. I mean, this is this. I wasn't religious until this happened, and it's not really religion. It's fact. I was. I know I dropped dead, and I heard my mind, my spirit, or whatever it was, take off at a speed of sound that was unbelievable. I experienced the word the like thousands of words at one time, like reading the encyclopedia.
 
 [02:35:34] Art Bell:  
 How did you, sir? Sir, how did you die?

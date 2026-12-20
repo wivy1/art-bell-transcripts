@@ -287,7 +287,7 @@ And if I can prove, then it had to be before 1492. And if it's right, you know, 
 These are impossible. Even some of the ones, even some of the other photographs. That I'm only a layman, but some of the other photographs, number twenty-one. I'm looking at, for example, no way. The you know some people might say, all right, well this is Native American. Obviously, it's not. I trusty and I mean
 
 [00:20:04] Dannion Brinkley:  
-I know a bunch of what those pictures are and their time periods because I love to study that kind of stuff. But art, I watch this discovery, look at all that stuff. Watch Robert change, and all of a sudden, when you look all your life for something, and maybe in a little cynical way, you all of a sudden begin to find there is a basic truth to the native traditions and what they believed and knew over here. What I love about it, the most part, is this discovery is in the United States. All these things are here. Yeah, they can be tested at the universities, controlled and looked at, done step by step, not sensationalized, verified and reported step by step to you.
+I know a bunch of what those pictures are and their time periods because I love to study that kind of stuff. But what's really fun is I watch this discovery, look at all that stuff. Watch Robert change, and all of a sudden, when you look all your life for something, and maybe in a little cynical way, you all of a sudden begin to find there is a basic truth to the native traditions and what they believed and knew over here. What I love about it, the most part, is this discovery is in the United States. All these things are here. Yeah, they can be tested at the universities, controlled and looked at, done step by step, not sensationalized, verified and reported step by step to you.
 
 [00:20:49] Art Bell:  
 All right, Bill, this is the report on it. When may I ask, Robert? When you began this to dig for this, actually physically putting a shovel in the ground and beginning to dig, finding these artifacts? When?
@@ -530,7 +530,13 @@ Which is 1-888-690-3970.
 All right. Actually, through the eyes of the shaman is your third book, and I guess the fourth, a manuscript which is just beautiful. Days of Destiny, both are now available. And Days of Destiny, of course, is going to lay all of this out. This secret you're just letting. I've got a fax here that I want to ask both of you about. From Ohio, is from Ed in Cincinnati, listening to KRC. "Dear Art, I was a student of the Cayce readings for about twenty years, and I distinctly remember a reading which stated that Atlantis existed as far west in the United States as the Mississippi River. Are these remains from the Atlantean culture?"
 
 [00:38:10] Robert Ghost Wolf:  
-Intuitively. There's much more to this find than we have here, but we're not ready to speak about it yet. Because this is going to blow the top.
+Intuitively, yes.
+
+[00:38:18] Art Bell:  
+Yes?
+
+[00:38:19] Robert Ghost Wolf:  
+Yes, intuitively, they are. There's much more to this find than we have here, but we're not ready to speak about it yet. Because this is going to blow the top.
 
 [00:38:30] Art Bell:  
 What you've got right here is going to blow everything up.
@@ -593,7 +599,7 @@ Well, I'm doing a real bad job of that art, because I send those photographs off
 Yes.
 
 [00:42:37] Dannion Brinkley:  
-He's funny. I never tell him where it came from. I just ask him the period of time and written in this tablet, the stone is a typical place of it? And I'm getting ready to go to Ireland because I want to see where this quarry is. And this geologist said since Ireland is so small, he could find the exact location of the quarry.
+He's funny. I never tell him where it came from. I just ask him the period of time and written in this tablet. And they think the stone is a typical place of it. And I'm getting ready to go to Ireland because I want to see where this quarry is. And this geologist said since Ireland is so small, he could find the exact location of the quarry.
 
 [00:42:58] Art Bell:  
 So you are in the midst of uncovering not just this ancient site, but looking for the rest of them too.
@@ -902,10 +908,13 @@ It's been brought up to me several times. I am not at all qualified to be an exp
 What number is that? Can you tell me offhand?
 
 [01:12:50] Robert Ghost Wolf:  
-I have to go down.
+I have to go down and see.
 
-[01:12:51] Art Bell:  
-Give me a. I can make my guess, but I'd rather have you tell me. I've got laser copies of the photographs that are up on the web. We're going to post twenty-three.
+[01:12:51] Robert Ghost Wolf:  
+Just give me a...
+
+[01:12:56] Art Bell:  
+I can make my guess, but I'd rather have you tell me. I've got laser copies of the photographs that are up on the web. We're going to post twenty-three.
 
 [01:13:04] Robert Ghost Wolf:  
 It's the Ark of the Covenant. Twenty-three. I think next to it, I have a on the website, and please put it up on yours. There's a artist image of what the Ark of the Covenant looks like.
@@ -1448,7 +1457,13 @@ I have a tiny question. Sumer and Sumeralized it, and Ennunakiyet, the Anunnaki 
 All right. You know anything about that, Robert?
 
 [01:50:55] Robert Ghost Wolf:  
-Yes. What At great risk to my personal being, there were many of these pale beings here, and I'm going to say, from what I have discovered and talked about with elders, and this is my life. This is what I do, and we seem to see that there's two periods: one about 800 years ago, and one possibly 1,200 years ago, where there was tremendous evidences of genocides that took place here, mass burial grounds, possibly because of the stories which were much more intact than everybody's consciousness then, because the civilizations weren't destroyed, the people weren't destroyed, the consciousness wasn't destroyed. I mean, when Columbus came over, we lost whole races within a matter of a few years as of disease,
+Yes.
+
+[01:50:56] Art Bell:  
+What do you know?
+
+[01:51:00] Robert Ghost Wolf:  
+At great risk to my personal being, there were many of these pale beings here, and I'm going to say, from what I have discovered and talked about with elders, and this is my life. This is what I do, and we seem to see that there's two periods: one about 800 years ago, and one possibly 1,200 years ago, where there was tremendous evidences of genocides that took place here, mass burial grounds, possibly because of the stories which were much more intact than everybody's consciousness then, because the civilizations weren't destroyed, the people weren't destroyed, the consciousness wasn't destroyed. I mean, when Columbus came over, we lost whole races within a matter of a few years as of disease,
 
 [01:51:59] Art Bell:  
 Very quickly.
@@ -1535,7 +1550,7 @@ And also, I was wondering, can you give us a little hint of what else you think 
 Yeah, that's a pretty good question. If you were to speculate, Robert, about what else might be down there, what do you think?
 
 [01:55:33] Robert Ghost Wolf:  
-What I've seen in other locations, it's highly probable. There's some pieces that I'll send you some photographs of that'll explain that. There's certain pieces that I found over there that, well, we found. There's no eye in this, but that we found that the only other place that I've ever seen these markings were on the pieces from Roswell.
+Well, based on what I've seen in other locations, it's highly probable. There's some pieces that I'll send you some photographs of that'll explain that. There's certain pieces that I found over there that, well, we found. There's no eye in this, but that we found that the only other place that I've ever seen these markings were on the pieces from Roswell.
 
 [01:56:02] Caller 11 (William):  
 So you think there's a possible extraterrestrial connection?

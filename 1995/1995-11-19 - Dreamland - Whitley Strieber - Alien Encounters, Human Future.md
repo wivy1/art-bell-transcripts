@@ -518,10 +518,10 @@ How likely is it that we are confusing altogether beings from another place with
 It's of course possible, and since the visitors have have a completely breathtaking command of movement through time, who knows where they come from in terms of time? However, with regard to this Roswell footage, until the the chemicals themselves are not just the film, not just the the type of film is identified, but the chemicals are dated to that to that period. It's not certain that it's genuine. I would say that it's about an eighty percent chance that it's genuine, but the twenty percent is a big twenty percent because there are people out there with the resources and the motivation to go to the trouble of counterfeiting that film on empty celluloid, absolutely counterfeiting it from the get.
 
 [00:49:22] Art Bell:  
-Right. I will give you without question that they have the resources. Let me question you about the motivation. In other words, why would they do that? They would do that to first convince
+Right. I will give you without question that they have the resources. Let me question you about the motivation. In other words, why would they do that?
 
-[00:49:36] Whitley Strieber:  
-The world that put out the the film, the the thing that was put out, which was a hugely rated thing that was incredibly convincing to the public, and then reveal it to be a fraud to pull the rug out from under the whole UFO thing.
+[00:49:33] Whitley Strieber:  
+They would do that to first convince the world that put out the the film, the the thing that was put out, which was a hugely rated thing that was incredibly convincing to the public, and then reveal it to be a fraud to pull the rug out from under the whole UFO thing.
 
 [00:49:50] Art Bell:  
 It would do that, at least in in part, if not full.

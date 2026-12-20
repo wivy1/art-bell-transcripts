@@ -1123,7 +1123,13 @@ I would like people to contact us and let them know what they find. I can't know
 Yeah, I'm going to get a lot of feedback from my audience on all of this, and you're going to get a lot of feedback from my audience on all of this. Let's do it again. For those who have computers, you're in luck. The photographs are free to be seen. Free to be seen. Go to my website. Go to `wolflodge.org` and try to get into either one and take a look. For those who must have photographs, Robert is willing to supply them. You can buy the photographs. How much you charging for the photographs themselves?
 
 [02:05:14] Robert Ghost Wolf:  
-I know. So whatever cost, whatever they figured out, that was something that I sort of just sprung on them this afternoon. So there's a lot of people aren't going to have these, and they're going to want them. And there's a lot of people going to want the photographs to examine them. Yep. To make sure that we didn't do some studio wonderman with computer enhancement.
+I honestly don't know.
+
+[02:05:16] Art Bell:  
+So whatever it costs.
+
+[02:05:17] Robert Ghost Wolf:  
+Whatever they figured out, that was something that I sort of just sprung on them this afternoon. So there's a lot of people aren't going to have these, and they're going to want them. And there's a lot of people going to want the photographs to examine them. Yep. To make sure that we didn't do some studio wonderman with computer enhancement.
 
 [02:05:31] Art Bell:  
 Yeah, I know damn well you didn't.
@@ -1237,7 +1243,7 @@ This is Dan calling from Minneapolis.
 Okay, Dan. Impressions?
 
 [02:14:23] Caller 8 (Dan):  
-I'm looking at the archangel Gabriel. Yes. And I'm just amazed. And I was wondering if, like, well, I know you talked about how big they were, but compared to the other pictures, the archangel Gabriel looks to me like it's a lot bigger than the rest of them. I was wondering if that was kind of true.
+I'm looking at the archangel Gabriel. Yes. And I'm just amazed. And I was wondering if, like, well, I know you talked about how big they were, but compared to the other pictures, the archangel Gabriel looks to me like it's a lot bigger than the rest of them. I was wondering if that was kind of true or not.
 
 [02:14:47] Robert Ghost Wolf:  
 It's pretty big, but it's pretty high up, and I couldn't get to it. Okay. So I can only do a guesstimation, and I could be off by 15 feet, 20 feet, a guesstimation. Looking at it from the angle that we looked at it, the interesting thing to me about the archangel is, if we look really at the face of it, at the face of it, it's like almost identical to the face on Mars. It is. It's very definite too. I mean, it's not an accident.
@@ -1510,7 +1516,7 @@ Okay, okay.
 Please understand.
 
 [02:37:38] Art Bell:  
-And you've got a no caller. If he were to say even roughly where it was, you're right. The world would descend. You and I both know it, right?
+And you've got to know, caller, if he were to say even roughly where it was, you're right. The world would descend. You and I both know it, right?
 
 [02:37:46] Caller 15 (Ian):  
 And this kind of sounds like the movie The Lost Tribe of the Dog Man. Are you guys familiar with that?

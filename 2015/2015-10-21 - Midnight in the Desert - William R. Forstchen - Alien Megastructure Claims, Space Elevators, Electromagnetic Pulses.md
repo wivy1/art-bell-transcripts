@@ -284,16 +284,16 @@ You and I have synchronicity here because that was going to be my answer. Curren
 Okay, that's low Earth orbit. What about geosync?
 
 [00:41:35] William R. Forstchen:  
-Geosynchronous, you can run as high as a hundred thousand dollars a pound.
+Geosynchronous, you can run as high as $100,000 a pound.
 
 [00:41:38] Art Bell:  
-Hundred thousand dollars a pound. Really?
+$100,000 a pound. Really?
 
 [00:41:40] William R. Forstchen:  
-Yeah. I. It's funny because I was eating at my favorite restaurant here in Black Mountain several hours ago with some friends. We were talking about this, and in the novel Pillar to the Sky, one of the people working on deploying the first space elevator has a hankering for some good North Carolina barbecue. Cost of the meal $7.50. Delivery charge $100,000. But once you have that pillar in place, the cost to get from the Earth surface to geosynchronous drops to as little as ten dollars a pound.
+Yeah. I. It's funny because I was eating at my favorite restaurant here in Black Mountain several hours ago with some friends. We were talking about this, and in the novel Pillar to the Sky, one of the people working on deploying the first space elevator has a hankering for some good North Carolina barbecue. Cost of the meal $7.50. Delivery charge $100,000. But once you have that pillar in place, the cost to get from the Earth surface to geosynchronous drops to as little as $10 a pound.
 
 [00:42:17] Art Bell:  
-Ten dollars a pound. All right. Imagine the structure for me, the pillar, if you will, to get to that efficiency and where. How big would it be? We're talking about these nanotubes or C sixty. The final product. How big would it be?
+$10 a pound. All right. Imagine the structure for me, the pillar, if you will, to get to that efficiency and where. How big would it be? We're talking about these nanotubes or C sixty. The final product. How big would it be?
 
 [00:42:38] William R. Forstchen:  
 It could go any size we want. In my novel pillar to the sky, we start off by just laying out some threads of sufficient strength to be hauling additional material from the earth's surface up the geosink, the math works out that laying out that first wire is going to cost into the tens of billions of dollars.

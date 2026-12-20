@@ -502,7 +502,7 @@ Most famous cryptozoologist. We're talking about Bigfoot, Nessie, kangaroos that
 Oh, I think the east is full of stories. You have Eastern Canada has the Wendigo stories.
 
 [00:37:53] Art Bell:  
-What?
+Is it what?
 
 [00:37:55] Loren Coleman:  
 Wendigo.

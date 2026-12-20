@@ -1523,7 +1523,7 @@ Well, that gets back to consciousness,
 And well, it also gets back to politics. In other words, those big companies have a lot of money. They influence the people that are in elected office.
 
 [01:29:03] Jim Bell:  
-Well, one thing I've been in favor of is publicly financed campaigns on you know on all levels. I mean, here there's a group that's promoting it, and I think it's about three or four dollars a year per voter, and you get to run candidates who are beholden to the voters instead of beholden to special interests. I think we need to move more. You know, Common Cause and groups like that are talking about these kinds of things, and you know we have a wonderful constitution, you know, and you know unfortunately people are trying to shout it down in a lot of cases now.
+Well, one thing I've been in favor of is publicly financed campaigns on you know on all levels. I mean, here there's a group that's promoting it, and I think it's about $3 or $4 a year per voter, and you get to run candidates who are beholden to the voters instead of beholden to special interests. I think we need to move more. You know, Common Cause and groups like that are talking about these kinds of things, and you know we have a wonderful constitution, you know, and you know unfortunately people are trying to shout it down in a lot of cases now.
 
 [01:29:36] Art Bell:  
 Yeah, well, I've had a lot of guests on the program, Jim, who recognize the trouble we're in, but they say realistically, our only understood workable savior right now is the nuclear power industry.

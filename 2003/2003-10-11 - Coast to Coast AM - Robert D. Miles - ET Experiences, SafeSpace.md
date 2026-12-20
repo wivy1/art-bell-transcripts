@@ -1299,7 +1299,7 @@ I was at a an actual what I what would would probably be described as a spacepor
 Buildings like our buildings,
 
 [01:33:28] Robert D. Miles:  
-Very architecturally. I would say they they were interesting, but not not unusual in terms of of things that someone would call you know a way out, far out, space scape like you see in in a lot of the science fiction stuff.
+Very architecturally. I would say they were interesting, but not unusual in terms of things that someone would call you know a way out, far out, space scape like you see in in a lot of the science fiction stuff.
 
 [01:33:52] Art Bell:  
 Right. Okay.

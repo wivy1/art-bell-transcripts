@@ -1256,7 +1256,7 @@ Well, now, now look, I'm all for a space program and for goals, but how's that g
 It's, it's not the only factor, but the idea that people don't see mankind as a whole achieving anything; they see mankind as a whole tearing itself apart. If they see mankind doing great things,
 
 [01:06:13] Art Bell:  
-You've got a very good point. I mean, we really are drifting as a, as a planet, as a nation. We're kind of drifting without goal, without, without a perceivable future. I mean, we're just sort of achieving life by the day.
+You've got a very good point. I mean, we really are drifting as a, as a planet, as a nation. We're kind of drifting without goal, without a perceivable future. I mean, we're just sort of achieving life by the day.
 
 [01:06:28] Caller 17 (David):  
 Yeah, who wants to put up communication satellites? I want to live on the moon. I want to live on Mars.

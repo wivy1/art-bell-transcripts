@@ -977,7 +977,7 @@ You do the mathematical process of cross correlation, and it gives you a lag. Th
 No, no. The outside expense of the prototype would be seven hundred and fifty thousand, and it could be as little as a third of that, two hundred and fifty thousand, to build a prototype. If we could partner with somebody who has access to good programmers.
 
 [02:05:40] Caller 1:  
-Yeah. Well, programming with passive radar is extremely important. No two ways about it. Yep. One of the problems you're going to have, and I have a very simple system operating on a, you know, for a thousand dollars.
+Yeah. Well, programming with passive radar is extremely important. No two ways about it. Yep. One of the problems you're going to have, and I have a very simple system operating on a, you know, for $1,000.
 
 [02:05:56] Art Bell:  
 Oh, you're actually doing it.

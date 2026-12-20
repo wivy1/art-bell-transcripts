@@ -587,7 +587,7 @@ And Nassim Haramein brought your spirits up a little bit. So, is there anywhere 
 Yeah, that's a very good question because you then have the problem of trying to bring it to market. and there's all kinds of problems there. Not the least of which is the massive oil industry, which I don't think is in a huge hurry to give up trillions of dollars of revenue a year for something that potentially only needs maintenance. You see, the idea was not just that our machine or any of these drives, because there's many ways to skin a cat, not just that this machine would be potentially a vehicle, but it could also be an energy generator and with very few moving parts. Therefore, your biggest cost is is fixing it when it breaks, but it doesn't require a whole lot of fuel.
 
 [01:02:53] Art Bell:  
-Yeah, well, I guess what I'm saying here is, if let me get rid of that. If what you're saying is holds any water, if and you put 150 thousand bucks into it, so I'm thinking you think it really holds water. You know the design has got to go somewhere else. It's got to be examined by others. It can't be dropped here. You can't just say, "Damn, 150 thousand dollars gone." There has to be more.
+Yeah, well, I guess what I'm saying here is, if let me get rid of that. If what you're saying is holds any water, if and you put 150 thousand bucks into it, so I'm thinking you think it really holds water. You know the design has got to go somewhere else. It's got to be examined by others. It can't be dropped here. You can't just say, "Damn, $150,000 gone." There has to be more.
 
 [01:03:25] Charles Maxwell:  
 I agree, and I think that's what the film is about: is to put is so that we have hit a dead end here. We've gone as far as we could take it, but we do want other people to look at what we've done, to look at other things as well, and say, "Oh, clearly they were wrong. They just needed to do this." We're looking for that. We want to inspire people to pick up the mantle and run with it, you know, and really succeed where we failed. We feel like we're one of these light bulbs, but one of them is going to go up. And in fact, you know, you mentioned these drives that are out there. There's some really interesting work being that's again so simple yet genius related to the universe and what it's actually doing, which is the work of David Lapointe. And again, what we're just looking at is two interacting electric, electromagnetic, or rather one field that's male and female electromagnetic field in a toroidal kind of shape. And this is really exciting because it does confirm kind of what we were onto and what Nassim is trying to do, and it's very elegant and it's simple to understand. You don't need to know how to dismantle a quadratic equation or to even understand relativity to understand that the universe is electric.
@@ -1037,13 +1037,13 @@ Art Bell, you are great.
 No, just me.
 
 [01:31:54] Caller 8:  
-Yeah, well, you know, I just wanted to give a shout out to everybody under the hashtag of DM Talk. This is just alt, and if anybody searches through the tweets, they'll know what I'm talking about. But I just wanted to say that that guy was blowing smoke. It's a sad situation that he's living in Northern Malibu, and he's cut short of one hundred fifty thousand dollars. I don't know what.
+Yeah, well, you know, I just wanted to give a shout out to everybody under the hashtag of DM Talk. This is just alt, and if anybody searches through the tweets, they'll know what I'm talking about. But I just wanted to say that that guy was blowing smoke. It's a sad situation that he's living in Northern Malibu, and he's cut short of $150,000. I don't know what.
 
 [01:32:17] Art Bell:  
 Oh, now you're talking about Ronald.
 
 [01:32:19] Caller 8:  
-Yeah, I really don't know what you can spend one hundred fifty thousand dollars on.
+Yeah, I really don't know what you can spend $150,000 on.
 
 [01:32:26] Art Bell:  
 No, no, no, no. Wait, wait, wait, wait, wait, wait. You're confusing guests here. You're talking about Charles now, Maxwell, not Ronald, right?
@@ -1055,7 +1055,7 @@ Oh, I'm sorry. Yeah, Charles Maxwell. Yes.
 All right.
 
 [01:32:39] Caller 8:  
-Yes. So I really don't understand what you can do to literally dump one hundred fifty thousand dollars.
+Yes. So I really don't understand what you can do to literally dump $150,000.
 
 Not that. That's a lot of money.
 
@@ -1582,7 +1582,7 @@ All right, getting splashed with liquid aluminum is nobody's idea of a good day.
 Either that, or exposure to high intensity microwaves. Either you know, it's like no day ruiners.
 
 [02:02:36] Art Bell:  
-I I do. Thank you very much, Nikola, and I'm glad you you called to kind of back him up. Obviously, the man thought he was really on to something. Apparently, he was, because the number. I mean, the people who have looked at it yourself, Nassim Haramein. I mean, really, I think he was onto something, and he spent a hundred and fifty thousand dollars of his own money. So, you know, God bless people like that. And one day, somebody like that man-if not that man-will invent something that will take us to the stars. Don't doubt it.
+I I do. Thank you very much, Nikola, and I'm glad you you called to kind of back him up. Obviously, the man thought he was really on to something. Apparently, he was, because the number. I mean, the people who have looked at it yourself, Nassim Haramein. I mean, really, I think he was onto something, and he spent $150,000 of his own money. So, you know, God bless people like that. And one day, somebody like that man-if not that man-will invent something that will take us to the stars. Don't doubt it.
 
 [02:03:23] Art Bell:  
 Okay, let's go to the phones, I guess. You're on the air. Hi.

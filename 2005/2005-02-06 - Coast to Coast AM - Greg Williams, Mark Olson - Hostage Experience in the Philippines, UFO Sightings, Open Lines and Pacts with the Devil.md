@@ -414,10 +414,10 @@ Great.
 And me, you know, I've been into UFOs and all sorts of things my entire life, and of course with the cruise missile, Tomahawk and Sidewinder out there, the sightings were incredible, and there are so many stories to that, but I won't bore you to tears with those tonight.
 
 [00:42:13] Art Bell:  
-But no, stay with Roger. I mean, is there more? Do you know what Roger was doing? Did you figure out what Roger was doing?
+But no, stay with Roger. I mean, do you know what Roger was doing? Did you figure out what Roger was doing?
 
 [00:42:20] Caller 1 (Kate):  
-Well, I didn't know what Roger was doing, but he told me what he gave me an idea of what he was doing at Roswell. He said he was 17 years old. He had enlisted early. Back then, they didn't need the required documentation that they do now. So, if you were 14 or 15, you could enlist, and they wouldn't ask any questions. And he told me that he was doing guard duty on something that happened in Roswell, and he looked at me like, "You don't need to know."
+Well, I didn't know what Roger was doing, but he told me what—he gave me an idea of what he was doing at Roswell. He said he was 17 years old. He had enlisted early. Back then, they didn't need the required documentation that they do now. So, if you were 14 or 15, you could enlist, and they wouldn't ask any questions. And he told me that he was doing guard duty on something that happened in Roswell, and he looked at me like, "You don't need to know."
 
 [00:42:54] Art Bell:  
 All right, Kate, hold tight, and we'll finish this up after the break. From the High Desert in the nighttime, this is Coast to Coast AM Weekend Version. I'm Art Bell. Keep it where you've got it.

@@ -104,13 +104,7 @@ Hi.
 Great, you're back on the air. This is Essen, Essen in L.A.
 
 [00:26:59] Art Bell:  
-Well, welcome.
-
-[00:27:00] Caller 2:  
-Hey, the
-
-[00:27:01] Art Bell:  
-Mighty KFI, which, by the way, is responsible for getting me back here.
+Well, welcome. Hey, the mighty KFI, which, by the way, is responsible for getting me back here.
 
 [00:27:06] Caller 2:  
 Okay, that's great. Have you ever heard of the Tesla free energy car?

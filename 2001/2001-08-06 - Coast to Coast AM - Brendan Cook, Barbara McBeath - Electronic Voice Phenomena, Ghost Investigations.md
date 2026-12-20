@@ -95,7 +95,7 @@ Oh, you don't get it, do you? This is Art, and you are on the air. See, when I a
 I'm sorry, Art. It's just so wonderful to talk to you.
 
 [00:18:45] Art Bell:  
-I do for you, sir?
+What can I do for you, sir?
 
 [00:18:46] Caller 2:  
 I first of all, I like to admire your show, and I have many experiences in my lifetime, which is really.

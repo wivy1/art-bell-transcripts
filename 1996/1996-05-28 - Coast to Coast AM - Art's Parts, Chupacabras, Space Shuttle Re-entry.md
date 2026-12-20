@@ -64,7 +64,7 @@ Doctor Pierce using his glossy hate.
 Yeah. Well, this this show, as I said, is all over the map,
 
 [00:24:48] Caller 1 (Charles):  
-And I'm very excited about Art's Parts. I I can't wait to hear what that's going to be.
+And I'm very excited about Art's Parts. I can't wait to hear what that's going to be.
 
 [00:24:52] Art Bell:  
 Oh, these new ones. Ooh, there's something.
@@ -88,7 +88,7 @@ This is Brett calling from Plymouth, Ohio.
 Well, welcome to the program.
 
 [00:26:24] Caller 2 (Brett):  
-I I used to listen to you on WJR. Now I get now I get you better on 3WE.
+I used to listen to you on WJR. Now I get now I get you better on 3WE.
 
 [00:26:30] Art Bell:  
 Well, that's the reason for it.
@@ -112,7 +112,7 @@ I see. Is he is he putting any time on the on the big quake on the west coast?
 We will have him on again, and we will ask. Other than that, I can't tell you.
 
 [00:27:13] Caller 2 (Brett):  
-Uh huh. I I see. Okay. Well, good talking to you.
+Uh huh. I see. Okay. Well, good talking to you.
 
 [00:27:19] Art Bell:  
 Good talking to you, and thank you very much for the call. Yes, I am not a prophet, and so I depend on Michael to tell me what's going to happen. Gordon Michael, west of the Rockies, you're on the air. Hello.
@@ -358,7 +358,7 @@ And it would seem to me that it would behoove those people over in Israel to may
 Benjamin Netanyahu.
 
 [00:37:28] Caller 5:  
-Right, and I I think that's probably a good chance of what's going to happen. And one more thing, I had a chance to listen to Pat Buchanan on. He was up in Boise on Saturday.
+Right, and I think that's probably a good chance of what's going to happen. And one more thing, I had a chance to listen to Pat Buchanan on. He was up in Boise on Saturday.
 
 [00:37:40] Art Bell:  
 Right.
@@ -424,7 +424,7 @@ The second thing I had was the Chupa Pick, the picture. At first, I saw it on my
 Yes.
 
 [00:40:29] Caller 7 (Jamie):  
-And it looked like a joke, and then I I had a I looked on a another computer with two hundred and fifty six colors, and I'm going, okay, this is a little bit more real.
+And it looked like a joke, and then I had a I looked on a another computer with two hundred and fifty six colors, and I'm going, okay, this is a little bit more real.
 
 [00:40:40] Art Bell:  
 Yes,
@@ -699,7 +699,7 @@ I sense you're not active LDS.
 Well, not. I'm just talking about the facts.
 
 [00:51:56] Art Bell:  
-I understand. I I ask again, though. I sense you are not active LDS.
+I understand. I ask again, though. I sense you are not active LDS.
 
 [00:52:00] Caller 11 (Mark):  
 I'm not active LDS.
@@ -849,7 +849,7 @@ Yes.
 Did she do that?
 
 [00:59:40] Art Bell:  
-I I don't know. We'll find out.
+I don't know. We'll find out.
 
 [00:59:43] Caller 15:  
 All right. Thanks, Art.
@@ -1050,10 +1050,10 @@ I know. I'm paying for it tonight.
 Well, I hope you enjoyed your three days.
 
 [01:12:51] Art Bell:  
-I I did, and I'm not sorry about it, except now.
+I did, and I'm not sorry about it, except now.
 
 [01:12:55] Caller 18 (Chris):  
-Now I I work security work, and you know that's always night work, and yeah, you just get used to it. And anytime you have to, you know, be awake during the day, it just throws you all out of it.
+Now I work security work, and you know that's always night work, and yeah, you just get used to it. And anytime you have to, you know, be awake during the day, it just throws you all out of it.
 
 [01:13:07] Art Bell:  
 Does, and there and there are certain there are certain things in your life that must be done during the day. For example, if you've got to deal with an agency like oh I don't know, DMV, Department of Motor Vehicles, or or the tax people, or whoever it would be, you know, something where you must mandatorily be present, say at noon or one o'clock or two o'clock, it's a killer.
@@ -1074,7 +1074,7 @@ Oh, that would do it.
 Yeah, particularly since we weren't sequestered, and I was expected to work at night too.
 
 [01:13:47] Art Bell:  
-All right, my friend, thank you. He's exactly right, and I have done it. Two nights out of the three, I slept all night long. Now I knew I was going to do it. I knew it. But I did it anyway. Big mistake. I mean, I'm fine now. I I caught a you know late afternoon nap, but it's going to be a little strange for a day or two, and then I'll fall right back into the routine. No problem. West of the Rockies, you're on the air. Hi.
+All right, my friend, thank you. He's exactly right, and I have done it. Two nights out of the three, I slept all night long. Now I knew I was going to do it. I knew it. But I did it anyway. Big mistake. I mean, I'm fine now. I caught a you know late afternoon nap, but it's going to be a little strange for a day or two, and then I'll fall right back into the routine. No problem. West of the Rockies, you're on the air. Hi.
 
 [01:14:14] Caller 19 (Clyde):  
 Hi, Art. It's Clyde in Las Vegas.
@@ -1418,7 +1418,7 @@ Technically, no.
 Technically, no. That's an interesting answer. Well,
 
 [01:30:42] Caller 24:  
-I I work out of my home, but I live with my girlfriend.
+I work out of my home, but I live with my girlfriend.
 
 [01:30:46] Art Bell:  
 Does your girlfriend your girlfriend owns a home?
@@ -1535,7 +1535,7 @@ It's THC. It's THC.
 Yeah. Uh huh. Here in Lexington, this Friday they've got a bunch of industrialists who are going to learn about it and stuff like that. And I just want your viewpoint on, like, I think this is what my viewpoint is. I think that the government is really conservative, which they should be, because personally, our society is not ready for for legalization of marijuana, but there to me, there's no reason not to use this industrial hemp.
 
 [01:34:37] Art Bell:  
-Well, I I couldn't agree more, and I reference frequently a Wall Street Journal article about three or four years ago that concluded after a study that the legalization of hemp would add about half a trillion dollars to the U.S. economy per year. That's a lot of money. That's five hundred billion dollars. That's a lot of money. East of the Rockies, you're on the air. Good morning.
+Well, I couldn't agree more, and I reference frequently a Wall Street Journal article about three or four years ago that concluded after a study that the legalization of hemp would add about half a trillion dollars to the U.S. economy per year. That's a lot of money. That's five hundred billion dollars. That's a lot of money. East of the Rockies, you're on the air. Good morning.
 
 [01:35:12] Caller 27:  
 Morning.
@@ -1559,7 +1559,7 @@ Yes.
 Did you happen to catch that?
 
 [01:35:22] Art Bell:  
-Ah, no. I I heard about it, but I didn't catch it.
+Ah, no. I heard about it, but I didn't catch it.
 
 [01:35:25] Caller 27:  
 Because they said that they're going to release information on it in four months, and I was wondering if.
@@ -2019,10 +2019,10 @@ I wonder who lives longer: people who work all night for years and years and yea
 I have a theory. I think that that we look younger and are probably healthier. We're not exposed to the ultraviolet rays.
 
 [01:51:01] Art Bell:  
-I I happen to agree with that,
+I happen to agree with that,
 
 [01:51:03] Caller 33:  
-And I I think I'm a healthier person. I exercise at night. I do everything everybody else would do during the day at night. But I have to tell you, I'm thrilled. I've been listening to you for a long time, and you are my bestest night friend.
+And I think I'm a healthier person. I exercise at night. I do everything everybody else would do during the day at night. But I have to tell you, I'm thrilled. I've been listening to you for a long time, and you are my bestest night friend.
 
 [01:51:17] Art Bell:  
 All right. Well, you're wonderful. Thank you.
@@ -2160,7 +2160,7 @@ Right.
 But but really, this was a document type trial more than it was a David Hale versus President Clinton trial.
 
 [01:56:00] Caller 35 (Chuck):  
-That's exactly right, and you are correct with it. You know, Ken Starr hasn't done the job that I would like to see him do, but I I would think he's going to be a bird dog in the first lady.
+That's exactly right, and you are correct with it. You know, Ken Starr hasn't done the job that I would like to see him do, but I would think he's going to be a bird dog in the first lady.
 
 [01:56:15] Art Bell:  
 Well, I've thought all along that's where this is going to go.
@@ -2193,13 +2193,13 @@ Well now he was beginning to cozy up to the unions a little bit, and that's wher
 Right, but you know the you know so basically you've got you know two two you know political forces that rallied around the Buchanan camp. So it's not just the right wing extremists that
 
 [01:57:41] Art Bell:  
-I I thought by the way that Buchanan did just the right thing with regard to Washington. I can't believe they would say that to Buchanan. You will do the following. You will, without qualification, endorse Bob Dole. You know, I'd have said the same thing to him.
+I thought by the way that Buchanan did just the right thing with regard to Washington. I can't believe they would say that to Buchanan. You will do the following. You will, without qualification, endorse Bob Dole. You know, I'd have said the same thing to him.
 
 [01:57:56] Caller 35 (Chuck):  
 You know, Art. You know, I can't. You know, I've invested a lot of money with Pat. I'm not going to. I'm going to do what he says. You know, but I'm going to wait to hear what he has to say. And if he doesn't support Dole, I'm not going to support Dole.
 
 [01:58:09] Art Bell:  
-All right. Thanks, Chuck. Ah, Chuck. See, I didn't want to disappoint you. I, I happen to agree with what Pat Buchanan just did, and I would have done the same thing. Now, I was not particularly a Buchanan supporter during the primaries, And I thought that some allegations with regard to Pat were on the money. Some he helped the press with. I mean, the press-it was already having a field day. He made it all the easier for them. But I think this move by the Dole campaign-and it is the Dole campaign-you know damn well-that you had to go on high to get that kind of order with regard to what Mr. Buchanan would have to do if he wanted to participate up in Washington. That was wrong, absolutely wrong. I'm really fed up at the moment with politics. I just-I'm fed up. I'm upset with it. I don't like the race coming up. I don't much like the candidate. No, wait a minute. Let me correct that. I don't like the candidates. And I don't know when I'm going to get energized, or even if I am going to this year. And I have been every year. I'm a political animal, I'll tell you. But I'm just, I'm just. I feel disconnected, disenfranchised. Period. Maybe that will change. First time caller line, you're on the air. Hi.
+All right. Thanks, Chuck. Ah, Chuck. See, I didn't want to disappoint you. I happen to agree with what Pat Buchanan just did, and I would have done the same thing. Now, I was not particularly a Buchanan supporter during the primaries, And I thought that some allegations with regard to Pat were on the money. Some he helped the press with. I mean, the press-it was already having a field day. He made it all the easier for them. But I think this move by the Dole campaign-and it is the Dole campaign-you know damn well-that you had to go on high to get that kind of order with regard to what Mr. Buchanan would have to do if he wanted to participate up in Washington. That was wrong, absolutely wrong. I'm really fed up at the moment with politics. I just-I'm fed up. I'm upset with it. I don't like the race coming up. I don't much like the candidate. No, wait a minute. Let me correct that. I don't like the candidates. And I don't know when I'm going to get energized, or even if I am going to this year. And I have been every year. I'm a political animal, I'll tell you. But I'm just, I'm just. I feel disconnected, disenfranchised. Period. Maybe that will change. First time caller line, you're on the air. Hi.
 
 [01:59:52] Caller 36 (Art):  
 Hi. This is Art.
@@ -2307,7 +2307,7 @@ Promoting somebody else's program.
 Well, you said you were the only national weekly radio talk show devoted to the subject of UFOs. This is another one.
 
 [02:03:55] Art Bell:  
-No, I didn't. There's, there's a Laura Lee up in Seattle. She's on every week talking about this kind of material. There are several others. I, I never claimed to be the only one. We are simply the biggest one by a long shot.
+No, I didn't. There's, there's a Laura Lee up in Seattle. She's on every week talking about this kind of material. There are several others. I never claimed to be the only one. We are simply the biggest one by a long shot.
 
 [02:04:11] Caller 37 (Sheldon):  
 Well, I misinterpreted you. I'm sorry.
@@ -2541,7 +2541,7 @@ Oh, still, yeah, we're still number one, but not for long. We got a new governor
 Well, I wish you all luck.
 
 [02:15:02] Caller 40 (Tim):  
-Yeah, I really do, and I just want to say one more thing that I think I think that if the framers of the Constitution were alive today, I think they would keel over and die over the the misuse of the Constitution of the United States and the way all the politicians in in Washington D.C. have practically wrung it out of what it was originally designed for, which was to manage the United States and the people therein, and not used for their own personal agendas. and what they think would be the right thing.
+Yeah, I really do, and I just want to say one more thing that I think that if the framers of the Constitution were alive today, I think they would keel over and die over the the misuse of the Constitution of the United States and the way all the politicians in in Washington D.C. have practically wrung it out of what it was originally designed for, which was to manage the United States and the people therein, and not used for their own personal agendas. and what they think would be the right thing.
 
 [02:15:48] Art Bell:  
 I appreciate your call, sir. Thank you. Anybody else want to nominate the most politically corrupt state? Is it Louisiana? Is it Arkansas? Is it one not yet mentioned? Who knows? On our international line, you're on the air. Top of the morning. Where are you calling from, please?
@@ -2616,7 +2616,7 @@ No. Oh, I. Oh, you listen on the computer there.
 Yeah, I don't have any other choice.
 
 [02:17:47] Art Bell:  
-Oh well, I'm. I'm at least that is a choice. At least we come to New Zealand on on in some way. That's better than no way. All right, my friend. Thank you. Look, Again, going back to I, you know, I don't want to be a politician. I don't want to be a politician. Wouldn't want to be a politician. If I wanted to be doing that, that's what I would be doing. I really, truly, honestly enjoy what I'm doing, and there is no way that I think my tenure as a talk show host, something I I do know how to do marginally, would qualify me to be a politician. Ah, to run this country's affairs. I'm not saying I couldn't do it. I think I could make rational decisions, but I'm not qualified, And there are certain things that that you've got to be a good at to be a good politician. You've got to be, I guess, I qualify in one way. I, you know, I have a way with words at times, but again, that doesn't cross into my making good, solid decisions, national security type decisions, foreign policy type decisions. I don't understand the power structure. And yes, ladies and gentlemen, you've got to understand the power structure. You've got to understand how to get things done, and that only comes from long experience as a politician. Did you know that? The ones who have been most effective have known how to manipulate the system, so when they make decisions, they stick. East of the Rockies, you're on the air. Hi.
+Oh well, I'm. I'm at least that is a choice. At least we come to New Zealand on on in some way. That's better than no way. All right, my friend. Thank you. Look, Again, going back to I, you know, I don't want to be a politician. I don't want to be a politician. Wouldn't want to be a politician. If I wanted to be doing that, that's what I would be doing. I really, truly, honestly enjoy what I'm doing, and there is no way that I think my tenure as a talk show host, something I do know how to do marginally, would qualify me to be a politician. Ah, to run this country's affairs. I'm not saying I couldn't do it. I think I could make rational decisions, but I'm not qualified, And there are certain things that that you've got to be a good at to be a good politician. You've got to be, I guess, I qualify in one way. I, you know, I have a way with words at times, but again, that doesn't cross into my making good, solid decisions, national security type decisions, foreign policy type decisions. I don't understand the power structure. And yes, ladies and gentlemen, you've got to understand the power structure. You've got to understand how to get things done, and that only comes from long experience as a politician. Did you know that? The ones who have been most effective have known how to manipulate the system, so when they make decisions, they stick. East of the Rockies, you're on the air. Hi.
 
 [02:19:42] Caller 42:  
 Hello, Art.
@@ -2808,7 +2808,7 @@ How are you doing? I haven't spoken to you for about six months.
 Wow.
 
 [02:26:21] Caller 44 (Gary):  
-Okay, I came across something that just totally blew my mind. I'm sitting there watching TV, and they have a like a a a commercial for the History Channel.
+Okay, I came across something that just totally blew my mind. I'm sitting there watching TV, and they have a like a commercial for the History Channel.
 
 [02:26:35] Art Bell:  
 Yes.
@@ -3384,7 +3384,7 @@ Yes, mostly at night.
 Yes.
 
 [02:54:20] Caller 52 (Al):  
-And the third question is, I I live in Montana. You said that they had reports of it in Oregon. I was wondering if you know anything about anything in Montana.
+And the third question is, I live in Montana. You said that they had reports of it in Oregon. I was wondering if you know anything about anything in Montana.
 
 [02:54:31] Art Bell:  
 Not yet, but if you're desperate for something, I know a lot of truckers, and if we can catch one, I'm sure we could get one up there for you.

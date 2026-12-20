@@ -857,7 +857,7 @@ Oh, really? Really? How much less protection would there be on Mars than Earth?
 Well, on Mars, you're almost like you were out in space. The Martian atmosphere is very thin, and again, there's essentially no magnetic field on Mars, so you've got very very little protection.
 
 [01:08:21] Art Bell:  
-Why is there no? I thought a magnetic field was a function of mass, and Mars has some mass, not not arguably as much as we do, right? But it does have some mass, so should it not have an equivalent magnetic field?
+Why is there no? I thought a magnetic field was a function of mass, and Mars has some mass, not arguably as much as we do, right? But it does have some mass, so should it not have an equivalent magnetic field?
 
 [01:08:37] Ramon E. Lopez:  
 Mars is about a fourth or so the size of Earth, and or sorry, no, it's bigger than that. But
@@ -1574,7 +1574,7 @@ All right, back to my guest now, Dr. Ramon E. Lopez. We're talking about the sun
 Yeah.
 
 [02:09:48] Art Bell:  
-Really interesting thing that I found when I went out here recently. I can't do without, so I'm putting in a portable internet. I just can't live without it. That's how important it is to me, and I know to a lot of other people. Not not as important to a lot of people, but to me, I've got to have it. Period. Now, you know, for business, I've got to have it. And they say nothing can kill the internet. Nothing can kill it because it's like a big spider web. That you know, if you were to squish one part of it, another part of it would continue, and the internet would never die. Nothing could ever kill the internet. Now, there might be one exception to that rule, if, for example, the Earth's magnetic field, which is, as you told us, is it's lessening right now, and it could even go at some point into neutral. Now, we never know exactly what's going to happen, nor when it's going to happen. Would if that were to happen, and then we got a big old burst from the sun, it seems to me that could be the flash that kills the internet. Could that be true?
+Really interesting thing that I found when I went out here recently. I can't do without, so I'm putting in a portable internet. I just can't live without it. That's how important it is to me, and I know to a lot of other people. Not as important to a lot of people, but to me, I've got to have it. Period. Now, you know, for business, I've got to have it. And they say nothing can kill the internet. Nothing can kill it because it's like a big spider web. That you know, if you were to squish one part of it, another part of it would continue, and the internet would never die. Nothing could ever kill the internet. Now, there might be one exception to that rule, if, for example, the Earth's magnetic field, which is, as you told us, is it's lessening right now, and it could even go at some point into neutral. Now, we never know exactly what's going to happen, nor when it's going to happen. Would if that were to happen, and then we got a big old burst from the sun, it seems to me that could be the flash that kills the internet. Could that be true?
 
 [02:10:55] Ramon E. Lopez:  
 Probably not. The internet was designed originally as a project for communicating during nuclear war. It had to be able to survive multiple nuclear blasts.
@@ -1829,7 +1829,7 @@ Very interesting.
 Were you aware that that you could hear that kind of rise in noise level?
 
 [02:31:14] Ramon E. Lopez:  
-No, but it doesn't doesn't surprise me when something goes off on the sun. The first thing that's going to happen is that the electromagnetic radiation will hit the Earth, X rays and the radio noise.
+No, but it doesn't surprise me when something goes off on the sun. The first thing that's going to happen is that the electromagnetic radiation will hit the Earth, X rays and the radio noise.
 
 [02:31:27] Art Bell:  
 How quickly? How quickly?

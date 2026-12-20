@@ -2056,9 +2056,7 @@ Hi, good afternoon, good morning, I should say.
 Yes. Yes.
 
 [02:30:41] Caller 50 (Craig):  
-My prediction is that the United States will actually officially announce a trade union with Canada and Mexico, making a North American trade group, and that the U.S.
-
-Dollar will become the basis currency for all three nations.
+My prediction is that the United States will actually officially announce a trade union with Canada and Mexico, making a North American trade group, and that the U.S. dollar will become the basis currency for all three nations.
 
 [02:30:59] Art Bell:  
 Well, you know what? I we're eventually probably going to be forced into doing something like that. The rest of the world seems to be getting together in their hemispheres,

@@ -773,10 +773,22 @@ Yeah, if something is speaking to you, some being is speaking to you, and the li
 Right.
 
 [00:54:34] Art Bell:  
-Then there's a fair reason to think that either they're very bright parrots or they're telecommunicating with you telepathically. Or they have very very unusual voice boxes.
+Then there's a fair reason to think that either they're very bright parrots or they're telecommunicating with you telepathically.
 
-[00:54:44] Phillip H. Krapf:  
-That's right. Anything's any of the above. Anything's possible.
+[00:54:43] Phillip H. Krapf:  
+Or they have very, very unusual voice boxes.
+
+[00:54:44] Art Bell:  
+That's right.
+
+[00:54:46] Phillip H. Krapf:  
+Anything's...
+
+[00:54:46] Art Bell:  
+Any of the above.
+
+[00:54:47] Phillip H. Krapf:  
+Anything's possible.
 
 [00:54:48] Art Bell:  
 All right. So, basically, what did they say to you, and what did you ask?
@@ -1484,7 +1496,10 @@ Yes, sir.
 Yes, sir. I had a question. I was wondering if they had revealed that some of our current technology came from them and has been rationed out to us as they feel we're ready for it.
 
 [01:43:57] Art Bell:  
-Well, I just covered that. The Corso story. Did they mention anything about integration of technology without mentioning, of course, the Colonel? That they have already shared with us.
+Well, I just covered that. The Corso story. Did they mention anything about integration of technology without mentioning, of course, the Colonel?
+
+[01:44:08] Phillip H. Krapf:  
+That they have already shared with us?
 
 [01:44:10] Caller 4 (Corey):  
 Yes.

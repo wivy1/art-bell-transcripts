@@ -5,7 +5,7 @@
 **Topics:** Paranormal Experiences, Storm Chasing, Weather Photography  
 
 [00:00:27] Art Bell:  
-From the High Desert in the Great American Southwest, I bid you all good evening, good morning, good afternoon, whatever the case might be, wherever you are in the world, and we cover most of it one way or the other. This, of course, is Coast to Coast AM, and I'm Art Bell. Now, the news round everywhere else is lousy. The wildfire in Colorado today raced across 7,000 acres. By evening, the fire was burned across an estimated 120,000 acres of wooded hills southwest of Denver. Fires burning in Alaska, Arizona, California, Colorado, New Mexico, Wyoming, and Utah have charred nearly one half million acres of tinder-dry forest and brush. Well, that's because the weather is changing. You see, earlier I got an email from a young lady, Stephanie. I won't give her last name right now. In New York, that reads: "I'm 36 years old. I'm the mother of two children, ages 14 and 7. Two nights ago, my seven-year-old daughter awoke horrified. She told me she had seen three aliens, small like children, flying around the room. They were green, had several eyes, and winged, like with big heads. Our cat Boo was in the room, going nuts. He was jumping up and down from the bunk bed to the floor. She said that he was scratching one of these aliens. The cat was. Then, when he scratched it, they all disappeared. There wasn't any blood stains on the bedroom walls. There is, though, a brownish, like something or another, that feels slimy." And it just goes on and on, and she gives her phone number, and so I, this is pretty weird stuff, and I, I thought that I would bring Stephanie on the line tonight and get the rest of the story, as Paul would say. Stephanie, welcome to the program.
+From the High Desert in the Great American Southwest, I bid you all good evening, good morning, good afternoon, whatever the case might be, wherever you are in the world, and we cover most of it one way or the other. This, of course, is Coast to Coast AM, and I'm Art Bell. Now, the news round everywhere else is lousy. The wildfire in Colorado today raced across 7,000 acres. By evening, the fire was burned across an estimated 120,000 acres of wooded hills southwest of Denver. Fires burning in Alaska, Arizona, California, Colorado, New Mexico, Wyoming, and Utah have charred nearly one half million acres of tinder-dry forest and brush. Well, that's because the weather is changing. You see, earlier I got an email from a young lady, Stephanie. I won't give her last name right now. In New York, that reads: "I'm 36 years old. I'm the mother of two children, ages 14 and 7. Two nights ago, my seven-year-old daughter awoke horrified. She told me she had seen three aliens, small like children, flying around the room. They were green, had several eyes, and winged, like with big heads. Our cat Boo was in the room, going nuts. He was jumping up and down from the bunk bed to the floor. She said that he was scratching one of these aliens. The cat was. Then, when he scratched it, they all disappeared. There wasn't any blood stains on the bedroom walls. There is, though, a brownish, like something or another, that feels slimy." And it just goes on and on, and she gives her phone number, and so I, this is pretty weird stuff, and I thought that I would bring Stephanie on the line tonight and get the rest of the story, as Paul would say. Stephanie, welcome to the program.
 
 [00:02:31] Stephanie:  
 Oh, hi, Art. Thank you so much for allowing me to tell my story.
@@ -1031,7 +1031,7 @@ Really?
 It's completely. In some places, it's gotten completely out of control. And as a matter of fact, some people have suggested legislation.
 
 [00:44:14] Art Bell:  
-Yeah, I'm not. I'm not. I can't defend myself because I think I probably did it. You know, I was a young airman. I was stupid, and I did it. I'm sure I did it for the thrill. You know, I'm sure that was a big part of the equation. We were taking footage and we were selling that, and that was good little business for a while. But frankly, it was a thrill. And I, I remember a movie. You remember the movie about the shark and the beach and all the rest of it?
+Yeah, I'm not. I'm not. I can't defend myself because I think I probably did it. You know, I was a young airman. I was stupid, and I did it. I'm sure I did it for the thrill. You know, I'm sure that was a big part of the equation. We were taking footage and we were selling that, and that was good little business for a while. But frankly, it was a thrill. And I remember a movie. You remember the movie about the shark and the beach and all the rest of it?
 
 [00:44:47] Warren Faidley:  
 Yes.
@@ -1079,7 +1079,7 @@ Listeners who have never been in the plains would be amazed. I mean, it's contin
 And you've even got the reports of radar. So if you're chasing, you know right where to go.
 
 [00:49:18] Warren Faidley:  
-Oh, absolutely. People nowadays, of course, have satellites or televisions in their cars, so it's not hard to not hard to find a tornado nowadays.
+Oh, absolutely. People nowadays, of course, have satellites or televisions in their cars, so it's not hard to find a tornado nowadays.
 
 [00:49:25] Art Bell:  
 How do you, in other words when you see a front developing, or something that's obviously going to produce a tornado, or very likely will of an F4 or F5 variety, something really awful in the Midwest, do you get on a plane and move, or what do you do?
@@ -1561,7 +1561,7 @@ Occasionally, if it looks like it's going to be a big day, they'll send up an ex
 Well, I'm going to go to my experience here over the last say month. A lot of times they will forecast 40 mile per hour better winds, perhaps gusts to 60, and it just doesn't happen. And it doesn't happen four or five times. And then suddenly, yesterday, it happened. It didn't just happen. It happened beyond their wildest expectations of the forecast. I mean, we had almost 100 mile an hour winds here, and they were talking about maybe gusts to 60. So they seem to miss it on one side or the other, and that causes people, you know, after you cry wolf about three or four times, people go, ah, yeah, right. You know, we're used to wind here in the desert, no big deal, and then you get the almost 100 mile an hour winds that destroy things.
 
 [01:24:27] Warren Faidley:  
-Well, it's very, it's still, it's very difficult to forecast, and it's not because of negligence with the tools that the forecasters have, and I think the technology they do the, they do the best they can with what they have. But you know, weather is fickle. It's really bizarre. You just never know from one day to the next, what's going to happen? And you know you do the best you can, but there's no foolproof method yet. Within really a few hours to forecast, of course, with Doppler radar, which is one of the greatest, in my opinion, tools that the Weather Service has nowadays. You can you know dissect a storm and tell if it has tornadic potential. Sometimes an hour in advance when the storm first-
+Well, it's very, it's still, it's very difficult to forecast, and it's not because of negligence with the tools that the forecasters have, and I think the technology they do the best they can with what they have. But you know, weather is fickle. It's really bizarre. You just never know from one day to the next, what's going to happen? And you know you do the best you can, but there's no foolproof method yet. Within really a few hours to forecast, of course, with Doppler radar, which is one of the greatest, in my opinion, tools that the Weather Service has nowadays. You can you know dissect a storm and tell if it has tornadic potential. Sometimes an hour in advance when the storm first-
 
 [01:25:10] Art Bell:  
 Okay, listen. I don't want to crash your site, but I'm on your site right now, `stormchaser.com`. We've got a link up under your name on my website right now, `artbell.com`. If people want to follow it, `stormchaser.com` is a website. And I'm looking at a photograph, this month's amazing storm chasing weather picture, courtesy of StormChaser picture of the month homepage. Okay, well, here's this tornado. My God, it looks like it actually looks like. I'm curious. Are you looking at the photograph?
@@ -2263,7 +2263,7 @@ That's a really good question. And I'll tell you something. When I covered Hurri
 Well, I went to Lafayette for that one.
 
 [02:04:44] Warren Faidley:  
-Yeah, you know that was the, in my opinion, the last great uncovered hurricane by the media. Up to that point, the media, you know, as Art pointed out earlier, would send out one guy to stand there in the in the rain.
+Yeah, you know that was the, in my opinion, the last great uncovered hurricane by the media. Up to that point, the media, you know, as Art pointed out earlier, would send out one guy to stand there in the rain.
 
 [02:04:57] Art Bell:  
 Yeah.

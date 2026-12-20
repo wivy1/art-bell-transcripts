@@ -50,7 +50,7 @@ Is that legal,
 Well, yes,
 
 [00:05:20] Art Bell:  
-It is legal. I mean, I mean, there are Republicans talking about impeaching him.
+It is legal. I mean, there are Republicans talking about impeaching him.
 
 [00:05:24] Andrew Gause:  
 Well, they're talking to the wrong guy. See, because as the secretary of his of the Treasury, his actions were proper and prudent. In other words, he acted to save the Treasury of the United States. But as the trustee of the government employees trust fund, to my mind, he breached his fiduciary responsibility as a trustee of that fund. He allowed the fund to be effectively looted, you know, he took an IOU from a deadbeat. Effectively, if if in fact the nation is on the brink of default, and his action was taken simply to avoid default, then wasn't he breaching his fiduciary responsibility as the trustee of the trust fund?
@@ -284,7 +284,7 @@ That is going to produce a very predictable result. We just talked about it.
 Very predictable.
 
 [00:19:35] Art Bell:  
-And eventually, some kind of crash. And what I want to talk to you about is what would occur if it all came apart. And also, of course, the the coming debt ceiling hike, which is not exactly guaranteed. It is not going to be a clean hike. And if it's unclean enough, the president might even choose to to veto it, and then we could be in default. And I I would like to know, when we come back from the break, what would happen if we actually went into default, the unthinkable. Andrew Gause is my guest, and we shall consider the unthinkable after the break. Stay right there.
+And eventually, some kind of crash. And what I want to talk to you about is what would occur if it all came apart. And also, of course, the the coming debt ceiling hike, which is not exactly guaranteed. It is not going to be a clean hike. And if it's unclean enough, the president might even choose to to veto it, and then we could be in default. And I would like to know, when we come back from the break, what would happen if we actually went into default, the unthinkable. Andrew Gause is my guest, and we shall consider the unthinkable after the break. Stay right there.
 
 [00:21:19] Art Bell:  
 This is nice, soothing music for what's about to be a not very soothing topic: the possibility of the U.S. government actually going into default. They call it the unthinkable, and I suppose it is in a way. People began to think it was going to occur, then it'd all come down around our ears right now. We're going to talk about that with Andrew Gause in just a moment. Back now, all the way to the East Coast, and Andrew Gause. Andrew, suppose this is just a what if. I know that we've got a debt ceiling hike coming up, or we face default. Right now, I think both you and I agree that they're not crazy enough, or maybe smart enough. I don't know which would be. I want to think about it. To allow default to occur, There are some who would argue you might as well let it crash and burn and rise from the ashes like the phoenix and come up with a real system. However, they won't do that. I'm sure we agree on that. They'll do what they are going to call the responsible thing.
@@ -547,7 +547,7 @@ You know, you actually make me feel better because you don't seem to understand 
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [00:42:09] Art Bell:  
-What a voice, man! What a voice. That's Ross Mitchell from KOH, my affiliate in Reno. And I'll tell you, if they ever need the voice of the one above, he'd he'd he'd be about first in line for the job, in my opinion. Maybe right after Charlton Heston or something like that, but Ross would be right up there, more ways than one. He's a nice guy. I'm Art Bell. This is Coast to Coast AM, and I we're up against a lot of deadlines, so I've got a couple of quick announcements I've got to make. The nineteen ninety six cruise to Scandinavia and Russia that we're going to take is coming up on deadline. It seems impossible to me, impossible. But we are actually going to stop it at two hundred, and we're at one 150. So we can take 50 more people, and then we're going to stop it. After after that, in other words, let me put it this way to you: we don't want an unmanageable crowd, and it's going to be a premier cruise on the Holland America Line's pride, the MS Maasdam, which has cabins that make other cruise ships' cabins look like closets. This is luxury, oh, like you've never seen. We're going to Finland, Sweden, Norway, Denmark, St. Petersburg in Russia. I'm going on up to Moscow. You can trail along there if you want. See West Berlin. We'll be in London, and all in the luxury of this incredible ship. And I I don't have time to go through all of it with you, but I can tell you this: the deadline to book is February fifteenth. If you book before February fifteenth, you get a copy of my book free, *The Art of Talk*, which I will autograph for you on the ship.
+What a voice, man! What a voice. That's Ross Mitchell from KOH, my affiliate in Reno. And I'll tell you, if they ever need the voice of the one above, he'd he'd he'd be about first in line for the job, in my opinion. Maybe right after Charlton Heston or something like that, but Ross would be right up there, more ways than one. He's a nice guy. I'm Art Bell. This is Coast to Coast AM, and I we're up against a lot of deadlines, so I've got a couple of quick announcements I've got to make. The nineteen ninety six cruise to Scandinavia and Russia that we're going to take is coming up on deadline. It seems impossible to me, impossible. But we are actually going to stop it at two hundred, and we're at one 150. So we can take 50 more people, and then we're going to stop it. After after that, in other words, let me put it this way to you: we don't want an unmanageable crowd, and it's going to be a premier cruise on the Holland America Line's pride, the MS Maasdam, which has cabins that make other cruise ships' cabins look like closets. This is luxury, oh, like you've never seen. We're going to Finland, Sweden, Norway, Denmark, St. Petersburg in Russia. I'm going on up to Moscow. You can trail along there if you want. See West Berlin. We'll be in London, and all in the luxury of this incredible ship. And I don't have time to go through all of it with you, but I can tell you this: the deadline to book is February fifteenth. If you book before February fifteenth, you get a copy of my book free, *The Art of Talk*, which I will autograph for you on the ship.
 
 [00:43:59] Art Bell:  
 Now, back to Andrew Gause, who is Andrew? Are you an economist?
@@ -568,7 +568,7 @@ Okay, how do you delineate between your expertise and that of one who would say 
 Well, an economist, I guess I'd probably quote George Santayana: "Those that fail to study the past are doomed to repeat it." Economists have a habit of overlooking recent history.
 
 [00:44:40] Art Bell:  
-Yes, I suppose so. I would like to take. Obviously, we have generated many questions. I I want to give you this. I've got a lot of faxes coming in for you too. Dear Art, Let me give you a piece of damn good advice. I believe that precious metals have their place in an investment portfolio, but before expendable income is invested in that manner, I believe it's definitely more important to have a one to two year food supply, other usable assets.
+Yes, I suppose so. I would like to take. Obviously, we have generated many questions. I want to give you this. I've got a lot of faxes coming in for you too. Dear Art, Let me give you a piece of damn good advice. I believe that precious metals have their place in an investment portfolio, but before expendable income is invested in that manner, I believe it's definitely more important to have a one to two year food supply, other usable assets.
 
 [00:45:09] Andrew Gause:  
 Yes.
@@ -577,7 +577,7 @@ Yes.
 Should this nation eventually suffer a drastic economic downturn, the people will at least have food to feed their families. Would you agree with that?
 
 [00:45:20] Andrew Gause:  
-One hundred percent. That's the way I was raised. I I thought that almost goes without saying. You know, you you should keep a well-stocked pantry, and figure that, you know, if you have kids and and you know that they're not doing it, figure that you better do it for them, because you know what happens in these tough economic times is that the offspring tend to come running right back home, and if you think you have enough for you and the wife put away, will you add a hungry son and a wife or daughter-in-law and a couple of kids? You know it'll be gone quick.
+One hundred percent. That's the way I was raised. I thought that almost goes without saying. You know, you you should keep a well-stocked pantry, and figure that, you know, if you have kids and and you know that they're not doing it, figure that you better do it for them, because you know what happens in these tough economic times is that the offspring tend to come running right back home, and if you think you have enough for you and the wife put away, will you add a hungry son and a wife or daughter-in-law and a couple of kids? You know it'll be gone quick.
 
 [00:45:47] Art Bell:  
 Sure.
@@ -628,7 +628,7 @@ Okay. There here's another good one for you that points to the same thing, Andre
 Right.
 
 [00:47:03] Art Bell:  
-You saw the guy. You saw the standoff. He had a shotgun taped to the guy's back of some guy's head, shot one fellow, then himself was finally shot by the police. The brother of the perpetrator of that incident said, "You know, my brother didn't have a job, has a child, was down and out. What do you expect?" And I, I just, it blew me away. It's like you should expect that when people get down and out, lose their job, or come on hard times, they're going to take a high-powered rifle and they're going to start killing a bunch of people. And unfortunately, in this day and age, I am becoming starting to believe that that is what we should expect. And if we ever, I mean, what if we had something the size of the Great Depression on us? It'd be a slaughter out there.
+You saw the guy. You saw the standoff. He had a shotgun taped to the guy's back of some guy's head, shot one fellow, then himself was finally shot by the police. The brother of the perpetrator of that incident said, "You know, my brother didn't have a job, has a child, was down and out. What do you expect?" And I just, it blew me away. It's like you should expect that when people get down and out, lose their job, or come on hard times, they're going to take a high-powered rifle and they're going to start killing a bunch of people. And unfortunately, in this day and age, I am becoming starting to believe that that is what we should expect. And if we ever, I mean, what if we had something the size of the Great Depression on us? It'd be a slaughter out there.
 
 [00:47:53] Andrew Gause:  
 Yes, it would. It would be survival of the fittest, and that's all the more reason not to have to venture out of your house to to get a loaf of bread or milk or or a method or currency of exchange. You'd be better off to take these steps in advance, stockpile a little something away, a little tangible asset, a little food to feed your family, some emergency water store. I have a tape that I put out, *How to Survive the Coming Times*, and *A Call to Arms*. Both of them go delve right into that subject because that's something that we need to take responsibility for. This era of instant gratification, Art, where whatever your needs are, they can be filled instantly.
@@ -1279,7 +1279,7 @@ Well, there's a certain amount to be said for that. I certainly would would star
 All right. I'll be talking about it after you're gone in the next hour. But what about Mr. Flat Tax Forbes, I can't let you get away without commenting on his flat tax idea. Is it a good idea?
 
 [01:27:24] Andrew Gause:  
-No, it's not. It's a you know same woman, different gown. A flat tax is no different from a graduated tax. It's still a direct tax. I just I I don't know. I have a problem with the notion of allowing multinational corporations to import products into this country tax-free, and then taxing the wages and the lifeblood of the American people.
+No, it's not. It's a you know same woman, different gown. A flat tax is no different from a graduated tax. It's still a direct tax. I just I don't know. I have a problem with the notion of allowing multinational corporations to import products into this country tax-free, and then taxing the wages and the lifeblood of the American people.
 
 [01:27:48] Art Bell:  
 So you you would rather see it based on consumption?
@@ -1312,7 +1312,7 @@ Well, then the reverse of that. Then let's say instead of that, that you take a 
 American Eagles. They're called Yes.
 
 [01:30:17] Caller 11:  
-Yeah, and you can you can do that with I understand with gold coin one ounce coins or with the silver coin or for bullion I guess too.
+Yeah, and you can do that with I understand with gold coin one ounce coins or with the silver coin or for bullion I guess too.
 
 [01:30:24] Andrew Gause:  
 Yeah, you can do with Silver Eagles, one-ounce Eagles, and Gold Eagles. Those are the two acceptable vehicles in the IRA.
@@ -1383,7 +1383,7 @@ Don't you think that there's signs of foreclosure already with the GATT and NAFT
 Well, that would be the setup for the foreclosure, right?
 
 [01:35:01] Andrew Gause:  
-And I see the Bureau of Land Management running through the United States, perfecting its land patents, and that's another important thing. All of the titles to federal lands, the Bureau of Land Management has been under this mysterious effort to perfect all of their titles, and I wonder about that too. So, yeah, there are signs of a foreclosure out there, but at the same time, an inflationary cycle will do the same thing. So I think I think we have one more inflationary.
+And I see the Bureau of Land Management running through the United States, perfecting its land patents, and that's another important thing. All of the titles to federal lands, the Bureau of Land Management has been under this mysterious effort to perfect all of their titles, and I wonder about that too. So, yeah, there are signs of a foreclosure out there, but at the same time, an inflationary cycle will do the same thing. So I think we have one more inflationary.
 
 [01:35:25] Art Bell:  
 I would like to run this by you. I have a little pet theory that I talk about all the time in the show, as it relates to social, political, economic matters, I call it the Quickening. It seems to me as though we have entered, and that's not a religious- necessarily a religion. Maybe it is, I don't know. It's just a pet phrase of mine. I've noticed doing the show now for what eleven, twelve years that events are accelerating at an ever increasing pace. Now your area is money, monetary matters, and so forth. Would you say that economically we are at the moment quickening?
@@ -1419,7 +1419,7 @@ Is it a nonprofit organization? I assume you mean chartered under the IRS code.
 Exactly.
 
 [01:37:04] Andrew Gause:  
-I don't believe you can buy gold with that, but I I couldn't pretend to give you tax advice. I would urge you to consult an account that 503c I think is what that falls under. And I don't believe you can buy gold, but I could be wrong on that count. Okay.
+I don't believe you can buy gold with that, but I couldn't pretend to give you tax advice. I would urge you to consult an account that 503c I think is what that falls under. And I don't believe you can buy gold, but I could be wrong on that count. Okay.
 
 [01:37:19] Art Bell:  
 All right. Sorry. Thank you very much for the call. What about? I mean, if somebody's sitting with a wad of cash, you want some diversity. Obviously, you're not going to go out and buy all gold. Municipal bonds.
@@ -1431,7 +1431,7 @@ No.
 No, huh?
 
 [01:37:35] Andrew Gause:  
-No. No. No, absolutely not. I mean, that's my opinion, Art. I I could be wrong, but I just think that municipal bonds will suffer the same. You know, unlike stocks, bonds are all tied together with one rope, and the minute that the Treasury bond yield falls, that's it. It's over. All of the other municipal bonds, corporate bonds, everything goes right along with it. Unlike the stock market, where one stock can completely collapse and the others can still continue, if there is any break in the long bond, it will drag municipal bonds, corporate bonds, just all brands of commercial paper right down the tubes with it. So I'm just not a municipal bond fan. I think anyone who buys a municipal bond at this level has to really have their head examined. You know, you're looking at six percent long rates. Thirty year money is six percent. What's inflation? Three or four percent. You know, what's your real gain there? You're almost losing money to inflation. So I would really think carefully before I tied up my money for thirty years at six percent.
+No. No. No, absolutely not. I mean, that's my opinion, Art. I could be wrong, but I just think that municipal bonds will suffer the same. You know, unlike stocks, bonds are all tied together with one rope, and the minute that the Treasury bond yield falls, that's it. It's over. All of the other municipal bonds, corporate bonds, everything goes right along with it. Unlike the stock market, where one stock can completely collapse and the others can still continue, if there is any break in the long bond, it will drag municipal bonds, corporate bonds, just all brands of commercial paper right down the tubes with it. So I'm just not a municipal bond fan. I think anyone who buys a municipal bond at this level has to really have their head examined. You know, you're looking at six percent long rates. Thirty year money is six percent. What's inflation? Three or four percent. You know, what's your real gain there? You're almost losing money to inflation. So I would really think carefully before I tied up my money for thirty years at six percent.
 
 [01:38:35] Art Bell:  
 Well, let's say you had forty or fifty thousand dollars cash.
@@ -1491,7 +1491,7 @@ This is my Economic Doomsday music. Not to say absolutely that it's going to be 
 And we'll be right back with Andrew Gause. Back now to Andrew Gause. Andrew, here is a question for you, which is a good one. It comes from Joanne in Hillsboro, Oregon. "We have no investments, but what we are doing is doubling our mortgage payments to pay off our house. Our ARM, adjustable-rate mortgage, I guess, has a cap under 10%. Should we stop paying extra on our principal and buy gold instead?"
 
 [01:42:44] Andrew Gause:  
-Absolutely. I I can't emphasize that enough. I mean, an ARM is a dangerous thing when it has a much higher cap than that. But if you're capped at under 10%, you're within 3% of current rates. So if the most that your mortgage can go up is three percentage points, you'd be much better off to put the balance of that into gold or silver, and certainly I would look at how much equity I have built up in the house. You know, this notion of having your house paid for free and clear, I think is it's a dinosaur idea. Your house will not go up any faster or slower if you have a big mortgage on it or a small mortgage. It doesn't make much sense to leave all your equity locked up in an asset that could disappear. What are you going to do if interest rates go to 14%? Are you going to then try to borrow the money out of your house? You're much better off to take care of it now while interest rates are low. If you have a lot of equity built up, take some of it and put it into a tangible asset. And instead of doubling those mortgage payments, pick up some survival silver, gold, or silver coins that will protect you a lot better off than an extra mortgage payment.
+Absolutely. I can't emphasize that enough. I mean, an ARM is a dangerous thing when it has a much higher cap than that. But if you're capped at under 10%, you're within 3% of current rates. So if the most that your mortgage can go up is three percentage points, you'd be much better off to put the balance of that into gold or silver, and certainly I would look at how much equity I have built up in the house. You know, this notion of having your house paid for free and clear, I think is it's a dinosaur idea. Your house will not go up any faster or slower if you have a big mortgage on it or a small mortgage. It doesn't make much sense to leave all your equity locked up in an asset that could disappear. What are you going to do if interest rates go to 14%? Are you going to then try to borrow the money out of your house? You're much better off to take care of it now while interest rates are low. If you have a lot of equity built up, take some of it and put it into a tangible asset. And instead of doubling those mortgage payments, pick up some survival silver, gold, or silver coins that will protect you a lot better off than an extra mortgage payment.
 
 [01:43:47] Art Bell:  
 All right, Art. Your guest is great. A great show again. Did the U.S. If the U.S. in fact defaulted on the debt, and if the international authorities tried to enforce sanctions against us, I have to wonder what role our military power would play, or would there be any such confrontation? In other words, would we rebel at international action taken against us? Do you suppose?
@@ -1578,7 +1578,7 @@ Debt. Correct. Correct.
 That's the Republican
 
 [01:49:37] Art Bell:  
-Plan. Yes, I I do understand. Nevertheless, let's stay with the politics for a second.
+Plan. Yes, I do understand. Nevertheless, let's stay with the politics for a second.
 
 [01:49:42] Andrew Gause:  
 Okay.
@@ -1596,7 +1596,7 @@ And he vetoes it. That's certainly a political possibility.
 Yes, it is.
 
 [01:49:54] Art Bell:  
-And that would would would they let that happen? Could they be so irresponsible as to let that occur?
+And that would they let that happen? Could they be so irresponsible as to let that occur?
 
 [01:50:01] Andrew Gause:  
 Well, yes. I mean, Because
@@ -1914,7 +1914,7 @@ Hi, Tim.
 Hi. I have two questions for you. They're not rhetorical. They're legitimate questions. One is concerning the gold. These companies that sell gold, how how do they make money on it if it's a good investment?
 
 [02:03:52] Art Bell:  
-Well, they make money when they sell you the spread, and he he admitted that he was frankly honest, and I I say the same thing. If you buy a coin that is a very low grade coin in terms of collectability, it's very close to the actual price of gold.
+Well, they make money when they sell you the spread, and he he admitted that he was frankly honest, and I say the same thing. If you buy a coin that is a very low grade coin in terms of collectability, it's very close to the actual price of gold.
 
 [02:04:12] Caller 22 (Tim):  
 Okay.
@@ -1974,13 +1974,13 @@ There's there's they're very well established prices and grading systems,
 And
 
 [02:05:52] Art Bell:  
-You can you can go sell it to just about any coin dealer.
+You can go sell it to just about any coin dealer.
 
 [02:05:56] Caller 22 (Tim):  
 Okay, and my second question was-is just this is way off the topic, but somebody was talking about the savings and loan scandal. I don't know anything about it, and I was wondering if you kind of-I'll hang up and just.
 
 [02:06:09] Art Bell:  
-Okay, well that's that's way old news now. Thank you. What happened basically is that the savings and loan institutions were deregulated, so that they could begin to themselves invest money in risky ventures. They did, and a lot of them lost their shirts, and and actually what they lost was the taxpayers' shirts because we the ones had to pony up the money to guarantee, you know, they had they had guarantees. I mean, they were like banks. It shouldn't have been allowed to gamble that way, but they did. And then when it broke down, we, the American public, had to come up with a way to give the American people's money back. The only flaw in the whole system, in the first place, was the guarantee. There shouldn't have been any hundred percent guarantee. When you and I go gamble, our money in the stock market or whatever we're going to do with it, we take a chance, right? You can you can make a lot of money, you can lose a lot of money. That's the way it works, both ways. The S&L scandal occurred because there were guarantees in place, and then we allowed them to go out and gamble this money, and many did, and they lost. And then the American taxpayer lost. So, in a nutshell, that's the scandal. The scandal is that it was all guaranteed. First-time caller line, you're on the air.
+Okay, well that's that's way old news now. Thank you. What happened basically is that the savings and loan institutions were deregulated, so that they could begin to themselves invest money in risky ventures. They did, and a lot of them lost their shirts, and and actually what they lost was the taxpayers' shirts because we the ones had to pony up the money to guarantee, you know, they had they had guarantees. I mean, they were like banks. It shouldn't have been allowed to gamble that way, but they did. And then when it broke down, we, the American public, had to come up with a way to give the American people's money back. The only flaw in the whole system, in the first place, was the guarantee. There shouldn't have been any hundred percent guarantee. When you and I go gamble, our money in the stock market or whatever we're going to do with it, we take a chance, right? You can make a lot of money, you can lose a lot of money. That's the way it works, both ways. The S&L scandal occurred because there were guarantees in place, and then we allowed them to go out and gamble this money, and many did, and they lost. And then the American taxpayer lost. So, in a nutshell, that's the scandal. The scandal is that it was all guaranteed. First-time caller line, you're on the air.
 
 [02:07:47] Caller 23 (Steve):  
 Hi, Art.
@@ -2025,7 +2025,7 @@ No.
 Yeah, and then I saw a movie tonight, and somebody else, Isabella Rossellini. You could really see Ingrid Bergman in her face. It was amazing. Anyway, it's real good to talk to you. I really appreciate your show, and like I say, it kind of created a incurable insomnia here.
 
 [02:08:44] Art Bell:  
-I appreciate the support. Thank you very much. What we do here is nothing regular. As you heard tonight, we had a very serious program about the economy, about money. And then I'm just as likely to go the other way and do something totally silly. It just is, you know, night to night. This program is not the same. It's kind of funny because they'll come to me and ask me to make a promo for the show. How do you promo what we do here? It is not consistent enough to promo, and I don't want it to be. And so inevitably, I end up in promos saying, " Look, you know, tune in. It's live, interactive, unscreened, provocative, funny, sad, scary. You know, it's different every night what we do, and I I wouldn't have it. The only way I could keep going if I had to come on here every day and do do the same damn thing, I couldn't do it. I don't know how Rush does it. I mean, nothing but politics all day. How can he do it? Here are some excerpts from an AP story I saw the other day. Art Bob Kerrey. Oh, I know Bob Kerrey, a Democratic senator from Nebraska, was quoted in the January issue of *Esquire* magazine as saying, "Clinton's an unusually good liar. Unusually good. Do you realize that?" Kerrey said Tuesday he apologized to Clinton in December after learning the quote was made public. It was an unfortunate remark. That once it's in print, it looks a lot worse than it actually is. Kerrey said. But does he think the president is a liar? "I don't really want to comment further," Kerrey replied.
+I appreciate the support. Thank you very much. What we do here is nothing regular. As you heard tonight, we had a very serious program about the economy, about money. And then I'm just as likely to go the other way and do something totally silly. It just is, you know, night to night. This program is not the same. It's kind of funny because they'll come to me and ask me to make a promo for the show. How do you promo what we do here? It is not consistent enough to promo, and I don't want it to be. And so inevitably, I end up in promos saying, " Look, you know, tune in. It's live, interactive, unscreened, provocative, funny, sad, scary. You know, it's different every night what we do, and I wouldn't have it. The only way I could keep going if I had to come on here every day and do do the same damn thing, I couldn't do it. I don't know how Rush does it. I mean, nothing but politics all day. How can he do it? Here are some excerpts from an AP story I saw the other day. Art Bob Kerrey. Oh, I know Bob Kerrey, a Democratic senator from Nebraska, was quoted in the January issue of *Esquire* magazine as saying, "Clinton's an unusually good liar. Unusually good. Do you realize that?" Kerrey said Tuesday he apologized to Clinton in December after learning the quote was made public. It was an unfortunate remark. That once it's in print, it looks a lot worse than it actually is. Kerrey said. But does he think the president is a liar? "I don't really want to comment further," Kerrey replied.
 
 This is from a Russell in L.A. Well, Russell, at least he didn't use the c-word. East of the Rockies, you're on the air.
 
@@ -2057,10 +2057,10 @@ Know. What do you think is going to happen? You're in Iowa. That's right. The ca
 I think Dole will probably come out number one. Unfortunately, Buchanan a good number two. Number three is anybody's guess really right now. And do you think?
 
 [02:11:23] Art Bell:  
-And I I was asking the audience about this earlier. Do you think that the Dole and Buchanan people will talk?
+And I was asking the audience about this earlier. Do you think that the Dole and Buchanan people will talk?
 
 [02:11:31] Caller 24 (Steve):  
-I don't think so at all. No. No. You you might. You know, I was thinking about this all day. Would he talk to even Morry Taylor or Alan Keyes? Alan Keyes might have better luck getting some kind of job with Buchanan, but no, not Dole. And I I think it was wrong for Dole to run for this in the first place. Who do you just stayed in the Senate?
+I don't think so at all. No. No. You you might. You know, I was thinking about this all day. Would he talk to even Morry Taylor or Alan Keyes? Alan Keyes might have better luck getting some kind of job with Buchanan, but no, not Dole. And I think it was wrong for Dole to run for this in the first place. Who do you just stayed in the Senate?
 
 [02:11:54] Art Bell:  
 Who do you think Dole would look to for a VP? That's what I meant when I said talk.
@@ -2204,7 +2204,7 @@ Oh, yeah.
 And you are so right, my friend. You brought joy and sunshine to a very sweet lady's heart, and just wanted to personally thank you for that. It was a wonderful idea, and I'm glad I did it.
 
 [02:18:36] Art Bell:  
-Well, we check out our advertisers. It is it is a good deal.
+Well, we check out our advertisers. It is a good deal.
 
 [02:18:39] Caller 26 (Tom):  
 Yeah. It Was amazing because her feedback was verbatim. I mean, she loved everything about them-the massive quantity, the way they looked-and it was great. I had one question pertaining to tonight's topic, though. All
@@ -2399,7 +2399,7 @@ Not a lot of Buchanan supporters think so, but I'm a pragmatic kind of guy, and 
 Yeah, me too. I mean, I really missed Colin Powell when we lost him. I felt such the leadership that we really needed in this country, or someone that could direct that. Anyway, we we lost it totally.
 
 [02:27:44] Art Bell:  
-You know, you know who I wish had run, Schwartz-Schwarzkopf.
+You know who I wish had run, Schwartz-Schwarzkopf.
 
 [02:27:48] Caller 28:  
 Me too. I love him too.
@@ -2711,7 +2711,7 @@ Okay.
 This might be a tough call.
 
 [02:48:30] Art Bell:  
-Well, I I get a lot of tough calls.
+Well, I get a lot of tough calls.
 
 [02:48:32] Caller 34 (Jim):  
 Well, I hope this is one of them.

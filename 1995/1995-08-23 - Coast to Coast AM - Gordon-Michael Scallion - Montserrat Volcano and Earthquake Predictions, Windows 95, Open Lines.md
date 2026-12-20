@@ -560,7 +560,7 @@ Mm-hmm.
 And that is the only mention of the United States during the last days, which is perceived by a lot of people that the United States isn't going to be around when all the turmoil really starts happening.
 
 [01:13:02] Art Bell:  
-Well, I appreciate your call, sir. I don't want it to be so, and I don't want to see the demise of this country. And I imagine most of you don't either. The signs probably are not really good. The destination is not absolute, but the signs along the way here, along the road, are not not very good presently. I would say that. On our first time caller line, you're on the air. Good morning,
+Well, I appreciate your call, sir. I don't want it to be so, and I don't want to see the demise of this country. And I imagine most of you don't either. The signs probably are not really good. The destination is not absolute, but the signs along the way here, along the road, are not very good presently. I would say that. On our first time caller line, you're on the air. Good morning,
 
 [01:13:30] Caller 10:  
 Good morning, Art. Baker, San Diego, listening on KOGO Country on the road here. I'll make it quick.

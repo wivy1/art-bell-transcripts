@@ -133,7 +133,7 @@ All right. The gal who called, by the way, tells me she has photographs, and she
 Great. Was that [unclear: Iowa's] or Carol Patterson?
 
 [00:12:04] Art Bell:  
-I'm, I'm sorry. Okay. I, I wouldn't have gotten the names, but, but somebody's doing it. All right.
+I'm, I'm sorry. Okay. I wouldn't have gotten the names, but, but somebody's doing it. All right.
 
 [00:12:10] Linda Moulton Howe:  
 Well, that's, that's good. And so even while our attention has been out in the solar system, much has been happening on our own planet in these strange other mysteries.
@@ -254,7 +254,7 @@ Well, the evidence doesn't support that. You'd think that if man was on planet E
 All right, there are those who believe that it's very deeply buried within Earth, but that's probably a pretty long shot. So, what is your view of how all this occurred?
 
 [00:21:23] John Zajac:  
-Well, we, we're talking about a delicate balance here, and there's one underlying theme that I, I keep trying to present to folks is that just because something didn't happen yesterday, last week, or last year, or maybe even for the last thousand years, there's no reason to assume it couldn't happen tomorrow morning or next week. The fact that we have gone through a very, very mild period in our climate and a fairly stable period in geological effects and earthquakes and so forth doesn't mean that we can automatically anticipate that trend to continue. In fact, in many cases we can, can look at history and say there's no reason for it to continue. History has never been this, this consistent and this temperate for a long period.
+Well, we, we're talking about a delicate balance here, and there's one underlying theme that I keep trying to present to folks is that just because something didn't happen yesterday, last week, or last year, or maybe even for the last thousand years, there's no reason to assume it couldn't happen tomorrow morning or next week. The fact that we have gone through a very, very mild period in our climate and a fairly stable period in geological effects and earthquakes and so forth doesn't mean that we can automatically anticipate that trend to continue. In fact, in many cases we can, can look at history and say there's no reason for it to continue. History has never been this, this consistent and this temperate for a long period.
 
 And with relation to that, we were talking about the Oort Belt and the fact that there are 100 billion - that's with the B - pieces of space junk sitting out there in a very delicate balance. We'll use that term a few times through this discussion, I think - where these pieces are as far out at the very edge of our solar system as possible, held in place by the extremely weak forces of the pull of gravity of the rest of the galaxies and the pull of gravity of our Sun. That is, you know, being out there a thousand times out further than Pluto, you've got to know that those forces are extremely weak. Therefore, small forces could indeed cause a disruption in that balance and cause some of that space junk to fall in towards the Sun. And of course, the Earth is in the path of some of that debris heading in towards the Sun.
 
@@ -348,7 +348,7 @@ You know, I remember it very well. I remember the Associated Press reports of it
 [00:32:34] John Zajac:  
 Again. And each time it was found afterwards, and each time it was because people would examine photographs of the night sky and see, "What was that? It wasn't there before," and then make projections for its course and so forth. But because they don't send out big long tails, we don't see them coming from a long distance. They're not being observed. Well, three of them in one year was rather unsettling.
 
-Where we mentioned that there was this delicate balance holding things in the Oort belt out there, and one of the things that happened - significant or maybe insignificant, I, I can't say because science has never figured out what gravity is. All we've got names called the graviton, and we talk about gravity waves, but no one has a clue what it is. We don't know how fast gravity travels. We don't know what it will travel through. We don't know if gravity waves can bend gravity waves. We don't know anything about gravity except Sir Isaac Newton, who we'll talk about later. I was sitting under apple trees, so the story goes, and got hit my head by an apple. I've maintained that if there were no apple trees, we wouldn't have the word gravity. So, I mean, that's how how in the dark we are about gravity.
+Where we mentioned that there was this delicate balance holding things in the Oort belt out there, and one of the things that happened - significant or maybe insignificant, I can't say because science has never figured out what gravity is. All we've got names called the graviton, and we talk about gravity waves, but no one has a clue what it is. We don't know how fast gravity travels. We don't know what it will travel through. We don't know if gravity waves can bend gravity waves. We don't know anything about gravity except Sir Isaac Newton, who we'll talk about later. I was sitting under apple trees, so the story goes, and got hit my head by an apple. I've maintained that if there were no apple trees, we wouldn't have the word gravity. So, I mean, that's how how in the dark we are about gravity.
 
 However, if you would take any significance to the event that in 1986 all of the planets lined up in a perfectly straight line, an event which happens only once every hundred - I'm sorry, once every 286,000 years. You know that that's not a common event.
 
@@ -493,7 +493,7 @@ No.
 No, I've never have. I mean, it may - there may have been one or two that actually went off within a couple of hours of assigned time, but even then, it takes four days just to roll it down to the gantry.
 
 [00:45:06] Art Bell:  
-Well, see, that's exactly it, John. I don't think we could do it either. If something right now was in, in, in, you know, close in, found to be headed toward us, we wouldn't be able to do a thing about it. And if that were the case, then if they knew, why say anything?
+Well, see, that's exactly it, John. I don't think we could do it either. If something right now was in, you know, close in, found to be headed toward us, we wouldn't be able to do a thing about it. And if that were the case, then if they knew, why say anything?
 
 [00:45:23] John Zajac:  
 Well, it depends on who the "they" is. If it's the amateur scientists, they'll be yelling and screaming - anybody who pay attention. If it's the scientific community, they'd probably rush to publish. If it was the government's observatories or paid-for telescopes, they might indeed wish to halt it if they could keep it under wraps. I have a strong suspicion everybody in the know would be making quick phone calls to everybody they cared about, so it might not be able to be kept well under wraps, although it would only be spread about as a rumor.
@@ -1064,7 +1064,7 @@ All... All right. If you - if you can - if, if you can mathematically derive the
 [01:34:00] John Zajac:  
 I can't. There is a date further up where the Grand Gallery, you know, ends, and that's the year 1914, start of World War I, first global war, invention, if you will, or the culmination of modern technology from a medical standpoint, aviation standpoint, technology really started exploding in the beginning of the 20th century.
 
-But no, after that, there are those who will argue that the timeline changes to an inch per month, et cetera, et cetera, looking at making a closer cosmetic look... place. Microscopic look. I don't particularly follow it. Most people making predictions of the future have kind of put the square peg in the round hole in my mind, and usually been proven wrong if the date ever got to pass. So no, I I do not see directly what it's telling us about our future.
+But no, after that, there are those who will argue that the timeline changes to an inch per month, et cetera, et cetera, looking at making a closer cosmetic look... place. Microscopic look. I don't particularly follow it. Most people making predictions of the future have kind of put the square peg in the round hole in my mind, and usually been proven wrong if the date ever got to pass. So no, I do not see directly what it's telling us about our future.
 
 It is really, I think, showing some key points, but that the most significant point was that of the birth and crucifixion of a very significant figure in our history, which most would not argue was the most significant event to happen on planet Earth. You could be Jewish or Muslim or whatever. You don't have to be Christian to say yeah. Belief in Christianity probably affected more the world than anything else.
 
@@ -1242,7 +1242,7 @@ Yeah, we'll answer those when we come back, John. We're at the bottom of the hou
 John?
 
 [01:42:52] John Zajac:  
-Your last caller had asked two questions. First was, if we say that the Great Pyramid is the oldest structure on Earth, what about the Sphinx, which is at least twice over 9,000 years old? The answer to that is, yeah, way over 9,000 years old, in fact, because the Sphinx is made out of a natural outcropping of stone, sandstone, and was carved. The Sphinx is carved, not, not built. Therefore, it's as old as whatever made it, but it wasn't made by mankind either. It's a natural formation that's carved.
+Your last caller had asked two questions. First was, if we say that the Great Pyramid is the oldest structure on Earth, what about the Sphinx, which is at least twice over 9,000 years old? The answer to that is, yeah, way over 9,000 years old, in fact, because the Sphinx is made out of a natural outcropping of stone, sandstone, and was carved. The Sphinx is carved, not built. Therefore, it's as old as whatever made it, but it wasn't made by mankind either. It's a natural formation that's carved.
 
 In regard to the Great Pyramid, saying that the stones were not carved but, but rather a cement that was molded, if you will, I've heard this argument, but [unclear: it blew me] even more impressed because not only was what we call cement [unclear: not bent, but we're not after it]. But think of the control. How would they have made the mold? How would they... How would you prevent shrinkage? How would you prevent the warpage that takes place [unclear: when you pour molded]? None of them, no two are alike. Talk about precision!
 

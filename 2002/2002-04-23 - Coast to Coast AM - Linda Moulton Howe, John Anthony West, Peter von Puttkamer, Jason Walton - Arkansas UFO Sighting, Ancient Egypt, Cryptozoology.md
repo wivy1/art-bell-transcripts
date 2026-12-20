@@ -116,9 +116,9 @@ Stephen Kelbs, maintenance engineer in Wood River, Illinois.
 It was just exhilarating. It's the only way I can put it for myself. It was just very exhilarating at that in that particular moment. I just never felt so alive. I was witness to something special. It was. I had adrenaline flowing through my veins like never before, and I was just so happy to be able to witness that, and I just kept thinking I wanted to see more.
 
 [00:12:50] Linda Moulton Howe:  
-Joanne Scarpellini, retired researcher, assistant in neurology and neurochemistry at Washington University Medical School in St. Louis.
+JoAnne Scarpellini, retired researcher, assistant in neurology and neurochemistry at Washington University Medical School in St. Louis.
 
-[00:13:01] Joanne Scarpellini (recording):  
+[00:13:01] JoAnne Scarpellini (recording):  
 What are they? What kind of mechanics are here? What who has something that we haven't, or at least as far as I know, don't have a clue as to propulsion and so on? Because these things can stop in flight and then continue. And sure wasn't a helicopter, and I think that's about the only thing we have that can do that.
 
 What are they here to do?

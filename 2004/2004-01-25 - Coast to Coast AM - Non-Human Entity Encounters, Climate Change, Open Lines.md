@@ -1382,7 +1382,7 @@ True.
 So if the entire West got in trouble, well, we'd be in trouble.
 
 [01:31:06] Caller 19:  
-No, yeah, we're in trouble already with globalization and jobs being exported overseas and stuff like that, you know. And that's another thing. How would that affect the globalization, the economy?
+Yeah, we're in trouble already with globalization and jobs being exported overseas and stuff like that, you know. And that's another thing. How would that affect the globalization, the economy?
 
 [01:31:18] Art Bell:  
 I toss everything up into the air. I mean, there would be. How would it affect immigration? I would think Europe would come pouring across our borders as fast as they could, Asia would be in trouble.

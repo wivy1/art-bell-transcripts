@@ -2678,7 +2678,7 @@ I didn't say that.
 No.
 
 [02:31:07] Art Bell:  
-Nancy Lieder said it. Mark Hazlewood said it. A lot of people are saying it. Not not me. I'm just having guests on there talking about it, and I am looking at these ABC and BBC articles and saying, gee whiz, you know, what a coincidence, huh? Well,
+Nancy Lieder said it. Mark Hazlewood said it. A lot of people are saying it. Not me. I'm just having guests on there talking about it, and I am looking at these ABC and BBC articles and saying, gee whiz, you know, what a coincidence, huh? Well,
 
 [02:31:24] Caller 36:  
 I've been online looking at them, and the thing I was wondering is, for example, if we send a satellite to, let's say Mars, okay, it takes about six months. Now we gotta see this planet coming from outside the solar system, and and comparing the satellite going to Mars that takes six months.

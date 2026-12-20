@@ -2277,9 +2277,7 @@ Just fine.
 I believe Delta and U.S. Air will merge this year.
 
 [02:29:30] Art Bell:  
-Delta and U.S.
-
-Air merge.
+Delta and U.S. Air merge.
 
 [02:29:34] Caller 55 (Bernard):  
 Right.

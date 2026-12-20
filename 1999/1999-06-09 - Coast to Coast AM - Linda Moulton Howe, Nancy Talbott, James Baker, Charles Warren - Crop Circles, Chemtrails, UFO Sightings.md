@@ -1456,7 +1456,13 @@ Yeah, I'd worry mostly about Washington D.C. If there's none over Washington D.C
 Right.
 
 [01:50:50] Linda Moulton Howe:  
-Remember, Chuck Warren said that he had gotten reports and photographs now from every state in North America except Hawaii.
+Remember, Chuck Warren said that he had gotten reports and photographs now from every state in North America.
+
+[01:50:58] Art Bell:  
+Except Hawaii.
+
+[01:50:59] Linda Moulton Howe:  
+Except Hawaii.
 
 [01:51:00] Caller 11 (Dan):  
 Yeah, well, that would be interesting.

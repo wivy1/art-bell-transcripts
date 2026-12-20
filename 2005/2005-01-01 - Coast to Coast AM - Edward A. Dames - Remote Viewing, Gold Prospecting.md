@@ -2503,13 +2503,7 @@ Yeah, pretty interesting question. Without a home, who's Satan? What's he doing?
 No, no. Satan is. When I perceived that entity, was in just a dark space. That's it. I don't know where that dark space was, what dimension it was in, where it was in terms of the universe or another universe. I have no idea. All I wanted to do was get out, and I didn't. I realized that I think I made a mistake by even being here. And turning, I don't want its attention on me.
 
 [02:45:24] Art Bell:  
-Yep, I remember all that from when-
-
-[02:45:26] Edward A. Dames:  
-And the only other time,
-
-[02:45:27] Art Bell:  
-I remember that you were really shook up about that too.
+Yep, I remember all that from when— I remember that you were really shook up about that too.
 
 [02:45:30] Edward A. Dames:  
 The only other time I felt like that was with a group of about five or seven monks in present day Bhutan that are very, very different. It's almost like they're not human beings. And when I remote viewed them, they I felt the same way. That oh, I don't want these people's attention on me. Don't draw their attention. Because in terms of advanced yoga siddhis or advanced, let's say, spiritual dynamics, these folks were much farther along than me. They could actually do things that I didn't want done to me.

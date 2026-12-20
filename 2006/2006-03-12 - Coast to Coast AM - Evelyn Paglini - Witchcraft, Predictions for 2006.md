@@ -1976,10 +1976,10 @@ Okay, Evelyn.
 Well, I would like to know what he has been doing in meditation. In other words, are you dropping down to your levels and visualizing?
 
 [01:54:04] Art Bell:  
-Okay. Well, he's gone, so I don't. I don't know. The
+Okay. Well, he's gone, so I don't know.
 
 [01:54:06] Evelyn Paglini:  
-Most important thing is visualization. To make it as clear and succinct and minute as possible, you will be able to bring into the physical plane of existence what you desire. Art. That's why we say, "What is above, so be it below." There is nothing that man has created that has not first been a thought form.
+The most important thing is visualization. To make it as clear and succinct and minute as possible, you will be able to bring into the physical plane of existence what you desire. Art, that's why we say, "What is above, so be it below." There is nothing that man has created that has not first been a thought form.
 
 [01:54:34] Art Bell:  
 Is that why a lot of people in the clergy thought that the whole meditation thing has got tinges of evil associated with it?

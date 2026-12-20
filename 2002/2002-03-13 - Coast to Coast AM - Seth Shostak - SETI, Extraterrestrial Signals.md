@@ -993,7 +993,7 @@ I've never seen Jill go berserk. You know, sometimes she gets pretty, pretty act
 I see. Berserk?
 
 [01:31:43] Seth Shostak:  
-No, never, never in that mode.
+Nope, never in that mode.
 
 [01:31:45] Art Bell:  
 Well, from an intellectual point of view.

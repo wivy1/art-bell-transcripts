@@ -1186,13 +1186,7 @@ Which is shocking.
 Well, I'll tell you, Albert. I'm glad we're on the topic because I really have had - I've done shows on people who have been attacked, and man, Albert, I get all these women who have called up, and you know they will just absolutely up and down tell you they were sexually assaulted.
 
 [01:18:20] Albert Taylor:  
-Right. Yeah. We've gotten many, many, many reports, and a lot of people, a lot, especially women, and we've done one with a male too, but a lot of women they won't they haven't they've been suffering in silence because they wouldn't tell anybody because most people wouldn't believe them. But
-
-[01:18:36] Art Bell:  
-Well, of course they wouldn't believe it.
-
-[01:18:37] Albert Taylor:  
-As we gain their confidence, they began to share with us that this happened to them.
+Right. Yeah. We've gotten many, many, many reports, and a lot of people, a lot, especially women, and we've done one with a male too, but a lot of women they won't they haven't they've been suffering in silence because they wouldn't tell anybody because most people wouldn't believe them. But as we gained their confidence, they began to share with us that this happened to them.
 
 [01:18:40] Art Bell:  
 Of course, they would not be believed.

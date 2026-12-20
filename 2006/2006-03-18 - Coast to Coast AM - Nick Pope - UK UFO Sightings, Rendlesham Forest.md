@@ -1804,13 +1804,7 @@ Dating right back to the fifties.
 Is there somebody holding that job now?
 
 [01:57:14] Nick Pope:  
-There is, but the slightly, depending on your view, disheartening thing is that we have been a victim of our own openness, if I can say it that way. I mentioned earlier our Freedom of Information Act,
-
-[01:57:30] Art Bell:  
-Yes.
-
-[01:57:31] Nick Pope:  
-Which only came fully into force just over a year ago. Now, it won't surprise you to learn that, in terms of the requests made under the Freedom of Information Act to the Ministry of Defence. Requests for information about UFOs are right up there in about the top three, alongside things like the Iraq War and various other situations.
+There is, but the slightly, depending on your view, disheartening thing is that we have been a victim of our own openness, if I can say it that way. I mentioned earlier our Freedom of Information Act, which only came fully into force just over a year ago. Now, it won't surprise you to learn that, in terms of the requests made under the Freedom of Information Act to the Ministry of Defence. Requests for information about UFOs are right up there in about the top three, alongside things like the Iraq War and various other situations.
 
 [01:57:59] Art Bell:  
 How about answers? I mean, what kind of answers are people getting?
@@ -2161,19 +2155,13 @@ The the second answer is is as to why the people engaged in really complex patte
 Well, they're doing a damn good job of it. For the most part,
 
 [02:20:48] Nick Pope:  
-I think of these formations as being art, and in a sense, I think to understand it, one has to look at the mindset of the conceptual artist, where for a conceptual artist, the effect of the artwork on the population is as much part of what they're creating as the pattern itself, and part of the conceptual art is, I think, getting these things in the papers, getting them discussed at
-
-[02:21:15] Art Bell:  
-Sure
-
-[02:21:16] Nick Pope:  
-News at news conferences, UFO conferences, and wherever. Now, I know there's a very deep held belief in the minds of many people that there's more to it than that, and I know I'll have just upset a big bunch of people, and I apologise for that.
+I think of these formations as being art, and in a sense, I think to understand it, one has to look at the mindset of the conceptual artist, where for a conceptual artist, the effect of the artwork on the population is as much part of what they're creating as the pattern itself, and part of the conceptual art is, I think, getting these things in the papers, getting them discussed at news conferences, UFO conferences, and wherever. Now, I know there's a very deep held belief in the minds of many people that there's more to it than that, and I know I'll have just upset a big bunch of people, and I apologise for that.
 
 [02:21:34] Art Bell:  
 No, that's all right.
 
 [02:21:36] Nick Pope:  
-I can't I can't not tell you what I think, and that's what I think.
+I can't not tell you what I think, and that's what I think.
 
 [02:21:40] Art Bell:  
 Okay, well, I just you know I'm willing to follow that path with you, but it just seems the size and the quickness with which some of these are laid down, and then of course you mentioned the lights, right? That were captured on video. I mean, there is something. I'm sure that a lot of it is I don't know physics students maybe out having a blast at night, a lot of them, or something, but not all of them. And

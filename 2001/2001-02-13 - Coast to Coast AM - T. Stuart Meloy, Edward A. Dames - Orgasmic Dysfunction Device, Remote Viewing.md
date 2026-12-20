@@ -322,7 +322,7 @@ All right, hold on, Doctor. When we get back, we'll continue and we'll give you 
 [00:21:06] Chuck Sivertsen:  
 Newsroom: A twenty-year-old freshman is arrested for three murders, actually the murders of two fellow students over the past five months at Gallaudet University in Washington.
 
-[00:21:14] Charles Ramsey:  
+[00:21:14] Charles Ramsey (recording):  
 According to our investigation, the motive in both cases was robbery.
 
 [00:21:20] Chuck Sivertsen:  

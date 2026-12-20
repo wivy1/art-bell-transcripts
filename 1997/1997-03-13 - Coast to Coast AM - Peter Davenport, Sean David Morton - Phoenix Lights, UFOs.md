@@ -1427,7 +1427,7 @@ I expect you to be there.
 Oh. I'll try to make it. Thanks. If I don't have to work. Okay, I have two questions for you. As we know, as you know, Seattle sits pretty close to what's been called the most dangerous volcano in the world, Mount Rainier.
 
 [02:57:23] Sean David Morton:  
-Not Rainier, yes.
+Mount Rainier, yes.
 
 [02:57:24] Caller 8 (Eric):  
 And there's lots of seismologists and geologists that they predict that it's about due to erupt at any time. What do you see about that? I

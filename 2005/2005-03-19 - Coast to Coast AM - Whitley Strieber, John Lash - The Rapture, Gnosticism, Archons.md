@@ -26,7 +26,7 @@ Killing each other and themselves. That's correct.
 And where it oh, and themselves, huh? And themselves. That's pretty key. Right. So they don't they don't just reduce the population to a manageable point. They end up killing and then and then committing suicide.
 
 [00:06:39] Whitley Strieber:  
-Well, it's variable. It depends on the colony and the particular study, and the way it was done, and the degree to which the overpopulation was allowed to continue, is just how badly they die back. They also become impotent. They become sexually interested in their own sex. A lot of things happen to them as as they get more and more trapped in this in in this kind of a situation. And we need to think about this because one of the things that happened is happening to us now is a lot of people are getting what is essentially a death wish. I refer, of course, to the rapture, the idea that they would be raptured away, as I say in my journal, by a heartless mythical Jesus that self-deluded people have conjured out of their own ignorance and greed, and that's what it is. It is self-delusion. It it stems from the rapture stems from the work of two people, John Nelson Darby and Cyrus Scofield, who was a disciple of his. Who
+Well, it's variable. It depends on the colony and the particular study, and the way it was done, and the degree to which the overpopulation was allowed to continue, is just how badly they die back. They also become impotent. They become sexually interested in their own sex. A lot of things happen to them as they get more and more trapped in this kind of a situation. And we need to think about this because one of the things that happened is happening to us now is a lot of people are getting what is essentially a death wish. I refer, of course, to the rapture, the idea that they would be raptured away, as I say in my journal, by a heartless mythical Jesus that self-deluded people have conjured out of their own ignorance and greed, and that's what it is. It is self-delusion. It stems from the rapture stems from the work of two people, John Nelson Darby and Cyrus Scofield, who was a disciple of his. Who
 
 [00:07:57] Art Bell:  
 When?
@@ -793,7 +793,7 @@ It certainly is for that time. It sure is.
 Yeah. And to those, you know, people who would doubt, or listeners who may be saying, "Well, how is it possible that they could have known such intimate details of physics and astrophysics?" Ah, which is something that I've asked myself a lot too, because I came to these studies with, I think, a healthy sense of skepticism as well. It's my understanding that yogis and shamans through the ages can develop powers that are equal to the powers of technological instruments. They can see, for instance, Amazonian shamans, as you probably know, who do the ayahuasca rituals and so forth, claim that they can see the molecular structure of nature. And so we're talking about shamans who had developed higher faculties, and I believe that it is from those faculties and from direct observation by those faculties, that they were able to put together this picture.
 
 [01:18:07] Art Bell:  
-Okay, I'm still, I guess, not clear on the archons. Well, and I don't know why I'm not. But in other words, they they were created very early on before the biological thing began to happen.
+Okay, I'm still, I guess, not clear on the archons. Well, and I don't know why I'm not. But in other words, they were created very early on before the biological thing began to happen.
 
 [01:18:22] John Lash:  
 That's right.
@@ -916,7 +916,7 @@ Good question. There, I would say that the principal Gnostic text, which you fin
 Okay, read me one.
 
 [01:32:22] John Lash:  
-Let me give you an example of from the what's called the Gospel of Truth, in which the the writer is describing the archons and the mentality of the archons. He's saying they are ignorant of the source, for the source is something that they cannot see, and so it is through terror and disturbance, through instability, doubt, and division, and many illusions they implant as empty fictions in our minds that they work. And they work at their best when we are sunk in sleep, and find ourselves in disturbing dreams. So this is not like something that you have. This is not symbolic language. This is psychological language,
+Let me give you an example of from the what's called the Gospel of Truth, in which the writer is describing the archons and the mentality of the archons. He's saying they are ignorant of the source, for the source is something that they cannot see, and so it is through terror and disturbance, through instability, doubt, and division, and many illusions they implant as empty fictions in our minds that they work. And they work at their best when we are sunk in sleep, and find ourselves in disturbing dreams. So this is not like something that you have. This is not symbolic language. This is psychological language,
 
 [01:33:14] John Lash:  
 And quite precise. And I would say that I assure you that the great part of the Nag Hammadi material is like that.
@@ -925,7 +925,7 @@ And quite precise. And I would say that I assure you that the great part of the 
 John, were these your expectations when you began researching this material? Is this what you thought you would find, or what were your expectations when you began this research?
 
 [01:33:34] John Lash:  
-Oh, that's a beautiful question, Art. Thank you for that. I had the good fortune of coming across Gnosticism and the subject of the Gnostic teachings and the mysteries, pagan mysteries. When I was quite young, around sixteen or seventeen, I was deeply intrigued, but I didn't really know how to get into it. You know, it seemed like a very remote and strange world. And I did come to Europe for the first time when I was about nineteen or twenty, and I did kind of stumble my way into a number of of ancient sites, and and it it affected me very deeply, but I I couldn't articulate what I was feeling. So when my quest became conscious, there were two moments when my quest in Gnosticism became conscious. The first one was in the late in my late twenties when I realized that the Gnostics had a vision of the cosmos that was different from what I had been taught about from the Bible and from Christianity. They had an alternative cosmology and a whole alternative spiritual practice to go with it. So that really jolted me. And then I can tell you exactly when it was. And I thank a Wiccan friend there for pointing out the fact that this is the spring equinox. On the spring equinox in 1996, I was sitting very close to where I am right now, and suddenly, as as the saying goes, the big penny dropped.
+Oh, that's a beautiful question, Art. Thank you for that. I had the good fortune of coming across Gnosticism and the subject of the Gnostic teachings and the mysteries, pagan mysteries. When I was quite young, around sixteen or seventeen, I was deeply intrigued, but I didn't really know how to get into it. You know, it seemed like a very remote and strange world. And I did come to Europe for the first time when I was about nineteen or twenty, and I did kind of stumble my way into a number of ancient sites, and it it affected me very deeply, but I couldn't articulate what I was feeling. So when my quest became conscious, there were two moments when my quest in Gnosticism became conscious. The first one was in the late in my late twenties when I realized that the Gnostics had a vision of the cosmos that was different from what I had been taught about from the Bible and from Christianity. They had an alternative cosmology and a whole alternative spiritual practice to go with it. So that really jolted me. And then I can tell you exactly when it was. And I thank a Wiccan friend there for pointing out the fact that this is the spring equinox. On the spring equinox in 1996, I was sitting very close to where I am right now, and suddenly, as the saying goes, the big penny dropped.
 
 [01:35:06] Art Bell:  
 Oh, really?
@@ -1324,7 +1324,7 @@ Well, as I said before, I think the best thing to remember, the essential thing 
 Here in America, wouldn't the closest thing to it be perhaps Native American thought? Well, I believe that in the late in the 1800s, a lot of people breaching the new West and pat, you know, killing as they went. American natives referred to them as dirt worshippers.
 
 [02:07:45] John Lash:  
-Right. Well, the pagans were dirt worshippers. You know, you're again. It's an almost telepathic remark there, Art. In my book, that the Gnostic Legacy, which will be coming out from Chelsea Green in in the fall, I open the book with a reference to Dee Brown's book, Bury My Heart at Wounded Knee, and which came out in the 70s. And I use this term Native Americans. Now, you know, everyone now knows what Native Americans are, thanks to Dee Brown and other writers, and they also know what was done to Native Americans.
+Right. Well, the pagans were dirt worshippers. You know, you're again. It's an almost telepathic remark there, Art. In my book, that the Gnostic Legacy, which will be coming out from Chelsea Green in the fall, I open the book with a reference to Dee Brown's book, Bury My Heart at Wounded Knee, and which came out in the 70s. And I use this term Native Americans. Now, you know, everyone now knows what Native Americans are, thanks to Dee Brown and other writers, and they also know what was done to Native Americans.
 
 [02:08:20] Art Bell:  
 Yes.
@@ -1645,7 +1645,7 @@ Well, of course, but this material is very deep, you know, and in order to reall
 Caller, caller, you had a third question.
 
 [02:28:42] Caller 4:  
-Yeah, according to Louis Ginzberg in Legends of the Jews, Satan had sex with Eve in the garden, and they had an offspring named Cain, right? Of course, murdered Abel, and then, are you familiar with Zoroastrianism and their view of the the triune God?
+Yeah, according to Louis Ginzberg in Legends of the Jews, Satan had sex with Eve in the garden, and they had an offspring named Cain, right? Of course, murdered Abel, and then, are you familiar with Zoroastrianism and their view of the triune God?
 
 [02:28:59] John Lash:  
 Indeed, I am. Zoroastrianism plays in the background of biblical mythology. Yeah, what we have to be aware of, I think, and very cautious about when we hear these stories is because just because something is said in a certain ancient text, or written on clay tablets, doesn't necessarily mean that it's true.
@@ -1813,7 +1813,7 @@ My question basically all life as we know it and basically everything above hydr
 I think that's what he's been saying.
 
 [02:40:32] John Lash:  
-That's exactly what I've been saying. And if you read certain passages on in `metahistory.org`, where I make exact parallels, and I think those parallels will stand up to to criticism between the birth of a star in the arms of the galactic disk, the formation of atomic matter, the formation of inorganic life forms previous to the formation of the Earth. It's a very very reasonable cosmology that the Gnostics presented to us, but it's a it it's a it's strange in many ways because we're not conditioned to think along those lines.
+That's exactly what I've been saying. And if you read certain passages on in `metahistory.org`, where I make exact parallels, and I think those parallels will stand up to criticism between the birth of a star in the arms of the galactic disk, the formation of atomic matter, the formation of inorganic life forms previous to the formation of the Earth. It's a very very reasonable cosmology that the Gnostics presented to us, but it's a it it's a it's strange in many ways because we're not conditioned to think along those lines.
 
 [02:41:11] Art Bell:  
 Is there Gnostic talk of the creation of the instant of creation. Do they deal with that?

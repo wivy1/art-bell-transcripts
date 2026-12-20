@@ -213,19 +213,19 @@ Well, here's how they brought me back. I just came back. But let's let's tell th
 Uh huh.
 
 [00:24:24] Dannion Brinkley:  
-You're going to be so amazed at how alive you are and what you're looking at and what you pay attention to that you're not really thinking about that you're dead. And I mean, this is me talking to a lot of people who had near death experience. Okay, this is like
+You're going to be so amazed at how alive you are and what you're looking at and what you pay attention to that you're not really thinking about that you're dead. And I mean, this is me talking to a lot of people who had near death experience.
 
 [00:24:37] Art Bell:  
-A constant thread that I see going through your story: an increased consciousness awareness. Oh yes,
+Okay, this is like a constant thread that I see going through your story: an increased consciousness, awareness of everything.
 
 [00:24:42] Dannion Brinkley:  
-Absolutely.
+Oh yes, absolutely.
 
 [00:24:43] Art Bell:  
-Like everything's brighter and
+Like everything's brighter and greater.
 
 [00:24:44] Dannion Brinkley:  
-Everything is is far more detailed and more comprehensible. Things are as you look at it, you you absorb and understand what it is, and you know very consciously what it is. It's more like you can see things than you think them through. The the ability of the thought processes begin to change. But here I am, never heard any of this stuff. You know, I you know I was never heard of it. I never even thought about it. They wouldn't, and I would have humiliated or probably slugged the guy or shot him to see if he had any evidence. And whoever whoever told me the story, then all of a sudden the guy says he's gone. He's gone. I'm thinking to myself, gone where? Because I'm not paying attention to what he's doing. He begins to move the sheet, and I look over my shoulder at me. The tunnel forms. The tunnel is moving, whether I'm moving or not, and I'm pulled down it. I become more comfortable and more at peace with where I'm going and what I'm doing than ever before. I was not afraid, but it didn't matter where I was, as opposed to that body on fire and burning, and I couldn't walk, and I couldn't see, and I couldn't move, and the pain that I was in. To the place that I was at that moment, I would have never ever thought about going back. Never. I would never, even to this day, if I had a choice, I wouldn't have gone back to that body, and I wouldn't be in this pain now if it was really totally up to me. So I come into this place of the most radiant light. It's really terrific. I mean, it's bright and brilliant, and has this-it's like fog or a mist. I'm looking around in mist. I'm thinking about whether it is. Where am I? Where is this place? What exactly is happening to me? But not quite that way. More in a lighter state. Not quite as worried about it. Sure. All of a sudden, out of the right side to my right, this being appears. And when I say a being, I mean a B E I N G for people west of the Rockies.
+Well, everything is far more detailed and more comprehensible. Things are as you look at it, you you absorb and understand what it is, and you know very consciously what it is. It's more like you can see things than you think them through. The the ability of the thought processes begin to change. But here I am, never heard any of this stuff. You know, I you know I was never heard of it. I never even thought about it. They wouldn't, and I would have humiliated or probably slugged the guy or shot him to see if he had any evidence. And whoever whoever told me the story, then all of a sudden the guy says he's gone. He's gone. I'm thinking to myself, gone where? Because I'm not paying attention to what he's doing. He begins to move the sheet, and I look over my shoulder at me. The tunnel forms. The tunnel is moving, whether I'm moving or not, and I'm pulled down it. I become more comfortable and more at peace with where I'm going and what I'm doing than ever before. I was not afraid, but it didn't matter where I was, as opposed to that body on fire and burning, and I couldn't walk, and I couldn't see, and I couldn't move, and the pain that I was in. To the place that I was at that moment, I would have never ever thought about going back. Never. I would never, even to this day, if I had a choice, I wouldn't have gone back to that body, and I wouldn't be in this pain now if it was really totally up to me. So I come into this place of the most radiant light. It's really terrific. I mean, it's bright and brilliant, and has this-it's like fog or a mist. I'm looking around in mist. I'm thinking about whether it is. Where am I? Where is this place? What exactly is happening to me? But not quite that way. More in a lighter state. Not quite as worried about it. Sure. All of a sudden, out of the right side to my right, this being appears. And when I say a being, I mean a B E I N G for people west of the Rockies.
 
 [00:26:44] Art Bell:  
 Okay, not a being.
@@ -485,7 +485,10 @@ Yeah, our temporal lobe seizures or frontal lobe seizures. I look at all of thos
 So in other words, you would just have to say to that doctor, " Sounds good, but listen, lady,
 
 [01:03:24] Dannion Brinkley:  
-Control freak doctors who become gods themselves, so to speak, because they live in life and death. it's the nature of the profession.
+Control freak doctors who become gods themselves, so to speak, because they live in life and death.
+
+[01:03:45] Art Bell:  
+That's the nature of the profession.
 
 [01:03:46] Art Bell:  
 Dannion, bottom of the hour, rest. We'll be right back to you. My guest is Dannion Brinkley, and we'll both be back, I think, in a moment.
@@ -674,10 +677,13 @@ Oh, I like the Bible.
 Do you?
 
 [01:24:35] Dannion Brinkley:  
-Yeah, it's [unclear: fun]. It, but the Bible is is a is a has a lot of true stuff to it. It has a lot of stuff that doesn't really kind of fit. I don't know. I went to look at where the Bible came from, and it came from the Edict of Nicea in 325 A.D. When King Constant and when King when Justinianer and the King Emperor Justinian wanted to make Christian Christianity the religion of the Holy Roman Empire, and he had a had a meeting, and they had a thousand or so manuscripts, and every day some people would not show up to vote if he voted against what the Bishop of Rome wanted and things like that. So when you look at that, you put it in context. You see that this is a spiritual something that comes through that to a lot of people for the beliefs and ideals, and as they find that religious nature in their spiritual of thank you. All right, caller, thank you. You pose. I'm
+Yeah, it's [unclear: fun]. It, but the Bible is is a is a has a lot of true stuff to it. It has a lot of stuff that doesn't really kind of fit. I don't know. I went to look at where the Bible came from, and it came from the Edict of Nicea in 325 A.D. When King Constant and when King when Justinianer and the King Emperor Justinian wanted to make Christian Christianity the religion of the Holy Roman Empire, and he had a had a meeting, and they had a thousand or so manuscripts, and every day some people would not show up to vote if he voted against what the Bishop of Rome wanted and things like that. So when you look at that, you put it in context. You see that this is a spiritual something that comes through that to a lot of people for the beliefs and ideals, and as they find that religious nature in their spiritual nature.
+
+[01:25:30] Art Bell:  
+All right, caller, thank you. You pose...
 
 [01:25:33] Art Bell:  
-Going to follow up on that caller's question. You mentioned Betty Eadie.
+I'm going to follow up on that caller's question. You mentioned Betty Eadie.
 
 [01:25:37] Dannion Brinkley:  
 Well,
@@ -1020,19 +1026,22 @@ No, I love it.
 And then this is: Have you ever examined your own reason for doing the work with the dying? All this hospice work. Are you certain that you are not trying to confirm what you believe to be true through your true experiences? In other words, the camp of your work is for you.
 
 [01:51:58] Dannion Brinkley:  
-Oh, I would say that all of it's for me. That's not the reason, but it's just as selfish as you can possibly be. I honestly admit, and I write in the book that I miss the other side so much. But the closest when I first started doing hospice work, after the first one or two people, which were friends of my father, I started hospice work. With my father asked me to go see somebody that was a friend of his that was in his eighties, and that I had watched through the years the friendship between my father and this person, and because I had helped a bunch of people, you know, deal with this. Sure, he said, "Would you go and talk to the friends of his?" And I went, and that's how I started hospice. But I got, as I got into it, I realized that I missed that place so much. But that's why I did it. I like to be around that place because I can experience a lot of what I experienced. Must be a great comfort for a lot of people.
+Oh, I would say that all of it's for me. That's not the reason, but it's just as selfish as you can possibly be. I honestly admit, and I write in the book that I miss the other side so much. But the closest when I first started doing hospice work, after the first one or two people, which were friends of my father, I started hospice work. With my father asked me to go see somebody that was a friend of his that was in his eighties, and that I had watched through the years the friendship between my father and this person, and because I had helped a bunch of people, you know, deal with this. Sure, he said, "Would you go and talk to the friends of his?" And I went, and that's how I started hospice. But I got, as I got into it, I realized that I missed that place so much. But that's why I did it. I like to be around that place because I can experience a lot of what I experienced.
+
+[01:52:51] Art Bell:  
+Must be a great comfort for a lot of people.
 
 [01:52:53] Art Bell:  
-Bottom of the hour clock. I have attention to it. Dannion Brinkley is my guest. He'll be right
+Bottom of the hour clock. I have to pay attention to it. Dannion Brinkley is my guest. He'll be right
 
 [01:52:57] Art Bell:  
 Back. I'm Art Bell. And by the way, you can begin calling that number now if you wish, Dannion. This question: Have you ever heard of any NDE near-death experiences where one does not remember seeing anything, but actually has gone through some sort of transformation from a near-death experience.
 
 [01:53:18] Dannion Brinkley:  
-Melvin Morse writes, and Ken Ring write a lot about that. In Melvin Morse's book, *Closer to the Light*, he talks about kids changing and never and never remembering until they're like six and seven years old what happened. And some people changing and going back and doing hypnosis, being realized they had a near-death experience. But a lot of people block it out because dealing with being on the other side makes it really hard to to do the stuff that you came back for. But a lot of people say they've been given a choice on it. You know, it's really systematic and wondrous about how the near-death experience affords such a comfort and understanding that we don't die, so we can get on about living. But a lot of people, a lot of people, when they're dealing with it, they are given a choice whether to come or to stay. No one ever gave me a choice because if someone had given me a choice, we wouldn't be having this conversation. You'd be gone. Oh, you can forget this. That means I wouldn't even think about it. Well, that's the first time. The second time when I, when I was given a choice, but it's not really was a choice. I wanted to come back. I would not miss these times. And with what I go through, I wouldn't miss these times and the chance for to spiritually evolve from what I've seen to all the events that are coming. I wouldn't miss them to go back over there and say this is the greatest time for growth and unfoldment and understanding and the greatest opportunity that we as physical, mental, spiritual beings will ever get. Yeah, these are going to be
+Melvin Morse writes, and Ken Ring write a lot about that. In Melvin Morse's book, *Closer to the Light*, he talks about kids changing and never and never remembering until they're like six and seven years old what happened. And some people changing and going back and doing hypnosis, being realized they had a near-death experience. But a lot of people block it out because dealing with being on the other side makes it really hard to to do the stuff that you came back for. But a lot of people say they've been given a choice on it. You know, it's really systematic and wondrous about how the near-death experience affords such a comfort and understanding that we don't die, so we can get on about living. But a lot of people, a lot of people, when they're dealing with it, they are given a choice whether to come or to stay. No one ever gave me a choice because if someone had given me a choice, we wouldn't be having this conversation. You'd be gone. Oh, you can forget this. That means I wouldn't even think about it. Well, that's the first time. The second time when I, when I was given a choice, but it's not really was a choice. I wanted to come back. I would not miss these times. And with what I go through, I wouldn't miss these times and the chance for to spiritually evolve from what I've seen to all the events that are coming. I wouldn't miss them to go back over there and say this is the greatest time for growth and unfoldment and understanding and the greatest opportunity that we as physical, mental, spiritual beings will ever get.
 
 [01:54:56] Art Bell:  
-Interesting years, aren't they?
+Yeah, these are going to be interesting years, aren't they?
 
 [01:54:57] Dannion Brinkley:  
 These are the most mag. The next ten or twelve years aren't are they going to be the most wondrous, ever evolving, erupting, changing, chaotic, horrendous, marvellous, terrific times that's been? I mean, I don't think that's ever come since the since the

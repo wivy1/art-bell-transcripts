@@ -62,7 +62,7 @@ He was yeah he was the one and it's it it was difficult because he had basically
 Do you think that may be forthcoming?
 
 [00:18:15] Courtney Brown:  
-I, I don't know. We've got a long way to go before all the paradigms fundamentally shift on this planet for us to accept these things. But you know, respect is due where respect is due. I'm an academic. Academics cite people and give yes, indeed all the time. And he's the one who did the original stuff.
+I don't know. We've got a long way to go before all the paradigms fundamentally shift on this planet for us to accept these things. But you know, respect is due where respect is due. I'm an academic. Academics cite people and give yes, indeed all the time. And he's the one who did the original stuff.
 
 [00:18:34] Art Bell:  
 All right, Doctor, I understand to some degree how the military remote viewing worked. In other words, these people, these separate from each other remote viewers, would be given random numbers, which actually were targets that the the team was supposed to view independently, and that's how they would get their accuracy rating. Now, when you do your remote viewing with the scientific remote viewing protocols, and you target something like Mars, like Hale-Bopp, do you use multiple remote viewers?
@@ -89,7 +89,7 @@ Art,
 Yes, sir. All right. You know,
 
 [00:21:49] Courtney Brown:  
-I I might mention for those viewers, for those listeners who are new, for the new affiliates, that the remote viewing process was originally developed for espionage purposes. But we here at the Farsight Institute do not use it for that any longer. We use it for exploration. We use it for learning more about medical procedures, diagnostic procedures, looking into the cosmos. We use our our own modernized version of that. I'm an academic, and and all academics improve and and change things. My graduate students, if they're any good, and if I'm if I'm any good as a teacher, they will always improve what I do and the next generation of thought. Thought always improves and goes on. That doesn't mean anything was wrong with the original military versions at all, but it means that everything changes and modernizes and we when we teach this modern form of remote viewing, we're teaching something that is derived from the military. Four of us in our group were originally trained by different people in the military that started this institute, but none of us were in the military and none of us took place took part in that original project. And for for people who want to know about that original project, it's best to talk directly to various other people, not just one but many people who were involved.
+I might mention for those viewers, for those listeners who are new, for the new affiliates, that the remote viewing process was originally developed for espionage purposes. But we here at the Farsight Institute do not use it for that any longer. We use it for exploration. We use it for learning more about medical procedures, diagnostic procedures, looking into the cosmos. We use our our own modernized version of that. I'm an academic, and and all academics improve and and change things. My graduate students, if they're any good, and if I'm if I'm any good as a teacher, they will always improve what I do and the next generation of thought. Thought always improves and goes on. That doesn't mean anything was wrong with the original military versions at all, but it means that everything changes and modernizes and we when we teach this modern form of remote viewing, we're teaching something that is derived from the military. Four of us in our group were originally trained by different people in the military that started this institute, but none of us were in the military and none of us took place took part in that original project. And for for people who want to know about that original project, it's best to talk directly to various other people, not just one but many people who were involved.
 
 [00:23:13] Art Bell:  
 How how far how far, Professor, have you modified the protocols from the original military protocols?
@@ -134,7 +134,7 @@ They're right. If so, in the case of a natural psychic, what specifically would 
 Well, yes and no. If I was occupied by something else and concentrating on something else, I would just ignore it. But you have to understand, remote viewing is absolute, positive proof. The ability that we can remote view means that we're more than our physical bodies. Otherwise, we couldn't remote view. Developed in laboratory conditions and now operationalized under laboratory conditions with the strictest of controls, remote viewing procedures demonstrate here at the Farsight Institute, as it has done elsewhere, that we have a soul, that we are more than physical beings, because the properties of the soul are what we use when we remote view. Now, this soul that we have, we no longer call it just the soul. We call it the subspace mind or the subspace aspect. And there is a whole realm of life out there that's nonphysical, that we call subspace. And subspace has planets, people, beings. You might every ghost. We're all ghosts. Once we drop off our physical bodies, we're just subspace people, and that's what a ghost is. And the point is that if someone was remote viewing me, and I was calm and settled, I was meditating or or just very settled in my mind, I could perceive that there was a presence there. But there is so much subspace life out there, differentiating between a remote viewer and a subspace being, when there is so much surrounding us all the time, I normally would probably just ignore it.
 
 [00:30:05] Art Bell:  
-I understand. All right, doctor. I don't for a second doubt that we are more than our physical selves. I I firmly believe we have a soul, and that we exist after death. Having said that, somebody I'm going to have on the air tomorrow night, Father Malachi Martin. He's advised popes very high in the Catholic Church.
+I understand. All right, doctor. I don't for a second doubt that we are more than our physical selves. I firmly believe we have a soul, and that we exist after death. Having said that, somebody I'm going to have on the air tomorrow night, Father Malachi Martin. He's advised popes very high in the Catholic Church.
 
 [00:30:27] Courtney Brown:  
 Yeah, yeah.
@@ -491,7 +491,7 @@ Well, they're coming. They're more accurate as they're coming. All right. I'm on
 All right.
 
 [00:54:59] Courtney Brown:  
-Okay, and I I won't omit anything that's that's really important. he immediately he protect he perceived immediately that there was a vortex, something spinning, and then he perceived that there were people on the ground here that were looking up, and there was some structure, and the idea of astronomers and others looking up into the sky, looking at some structure up there, and there was also something going on in subspace. There was an attempt to communicate. This is fundamental. There is a message being sent to someone who is listening but not hearing, it is essential that that this person or persons wake up and listen now. Help will be there when he does.
+Okay, and I won't omit anything that's that's really important. he immediately he protect he perceived immediately that there was a vortex, something spinning, and then he perceived that there were people on the ground here that were looking up, and there was some structure, and the idea of astronomers and others looking up into the sky, looking at some structure up there, and there was also something going on in subspace. There was an attempt to communicate. This is fundamental. There is a message being sent to someone who is listening but not hearing, it is essential that that this person or persons wake up and listen now. Help will be there when he does.
 
 [00:55:43] Art Bell:  
 So somebody here is being sent a message.
@@ -584,13 +584,13 @@ Well, actually, Art, what I want to say is that I am sharing our data. This is t
 And I appreciate that, and I know the audience does. And the photograph is also very, very new. So we're dealing with just you know a breaking story here, and I want to be careful because this is almost War of the Worlds kind of information. Not that anybody out there in New Jersey is being gobbled up right now, but there are some who will react to it that way, Doctor.
 
 [01:01:29] Courtney Brown:  
-And I, I must add that that is a consequence of the ignorance that has literally, literally been caused by the secrecy and the silence that our governments have had for decades on this phenomenon. And the antidote for this type of problem is is absolutely not continuation of the secrecy. It is education. Knowledge is the antidote for fear. We know now we are not being invaded. I have discussed this extensively in Cosmic Voyage, my book. We have all the new announcements that we've had up on our website. But the point is that people will react in a horrific way. I know that is inaccurate, but nonetheless, that's that's a consequence of the way we've been immaturely dealing with this subject matter for decades.
+And I must add that that is a consequence of the ignorance that has literally, literally been caused by the secrecy and the silence that our governments have had for decades on this phenomenon. And the antidote for this type of problem is is absolutely not continuation of the secrecy. It is education. Knowledge is the antidote for fear. We know now we are not being invaded. I have discussed this extensively in Cosmic Voyage, my book. We have all the new announcements that we've had up on our website. But the point is that people will react in a horrific way. I know that is inaccurate, but nonetheless, that's that's a consequence of the way we've been immaturely dealing with this subject matter for decades.
 
 [01:02:13] Art Bell:  
 How long do you think that our government has known that there is more to Hale-Bopp than meets the eye, or where the eye meets the telescope?
 
 [01:02:20] Courtney Brown:  
-Well, I'll tell you this much: when we called up, you know, the professor of astronomy at one of the top ten major universities in the country, he knew all about it, and gave us a list of other astronomers that would be willing to talk about it. And they have been observing it for a long while, and that they are totally aware that the government doesn't want us to know, doesn't want people to talk about it very much. And I must add that the object is emitting light. It is four times the size of the planet Earth. It is emitting light. It is moving in a way that distinctly gives the impression that it's under intelligent control, and it is it is when you look at it, the entire surface is uniform in the light that it's emitting. Meaning, most celestial objects, virtually all, have irregularities in the in the light pattern. Meaning, a little darker here, a little lighter there.
+Well, I'll tell you this much: when we called up, you know, the professor of astronomy at one of the top ten major universities in the country, he knew all about it, and gave us a list of other astronomers that would be willing to talk about it. And they have been observing it for a long while, and that they are totally aware that the government doesn't want us to know, doesn't want people to talk about it very much. And I must add that the object is emitting light. It is four times the size of the planet Earth. It is emitting light. It is moving in a way that distinctly gives the impression that it's under intelligent control, and it is when you look at it, the entire surface is uniform in the light that it's emitting. Meaning, most celestial objects, virtually all, have irregularities in the in the light pattern. Meaning, a little darker here, a little lighter there.
 
 [01:03:18] Art Bell:  
 You bet.
@@ -755,7 +755,7 @@ Here, Art.
 All right, good. Chuck, once again, please describe to everybody to get me out of the middle of this. When you took it, what you've got, what you think it might be.
 
 [01:22:28] Chuck Shramek:  
-Okay, Art. I've been taking pictures of Hale-Bopp for almost two months now. Every night it's clear out here. I mean, the comet has been such an amazing thing. I've been drawn to it since since it was first announced, and I have a 10 inch telescope with a CCD imaging system. It's a fairly sophisticated piece of equipment, and what struck me tonight, and it wasn't even quite dark yet here in Houston. I was just I was just focusing on the comet. The computer in the telescope will will steer the telescope to the comet, and and I was so amazed because I thought, my goodness, I I wasn't expecting to see a bright star next to it. I have a computer program that can generate the the field of view that I'll see when I go out there, so I'll pretty much know ahead of time what I'm going to see, and there were no bright stars predicted to be anywhere around Hale-Bopp. And Art, I ran inside the house, looked at the one computer, the program, the map, the star map, went back outside and looked at the at the telescope picture on the computer monitor, and back and forth, and I checked the date, and I went, "Whoa, there's something real that is there." And as I played with the exposures and got to some longer exposures, and as it got darker, I could see not only was this a round thing and very bright thing, it had what appeared to be I call it ring like things. It reminds me of looking at Saturn when the rings are almost on edge.
+Okay, Art. I've been taking pictures of Hale-Bopp for almost two months now. Every night it's clear out here. I mean, the comet has been such an amazing thing. I've been drawn to it since since it was first announced, and I have a 10 inch telescope with a CCD imaging system. It's a fairly sophisticated piece of equipment, and what struck me tonight, and it wasn't even quite dark yet here in Houston. I was just I was just focusing on the comet. The computer in the telescope will will steer the telescope to the comet, and and I was so amazed because I thought, my goodness, I wasn't expecting to see a bright star next to it. I have a computer program that can generate the the field of view that I'll see when I go out there, so I'll pretty much know ahead of time what I'm going to see, and there were no bright stars predicted to be anywhere around Hale-Bopp. And Art, I ran inside the house, looked at the one computer, the program, the map, the star map, went back outside and looked at the at the telescope picture on the computer monitor, and back and forth, and I checked the date, and I went, "Whoa, there's something real that is there." And as I played with the exposures and got to some longer exposures, and as it got darker, I could see not only was this a round thing and very bright thing, it had what appeared to be I call it ring like things. It reminds me of looking at Saturn when the rings are almost on edge.
 
 [01:24:00] Art Bell:  
 All right, Chuck. Can I stop you there for a second? Yeah. When you look at the photograph and you look at Hale-Bopp in the photograph, very bright, with a corona about it, a gigantic corona that frankly extends almost over to this other object, very nearly anyway.
@@ -773,7 +773,7 @@ Oh, almost none. It's all the gaseous emissions from the comet.
 All right. So then, this this thing that looks like a a ring, almost like a Saturn ring, around the object would not be a camera flare.
 
 [01:24:49] Chuck Shramek:  
-No, I and I, I I thought of that, and I have about a hundred pictures of it. For one thing, I would move it around the field of view and and place it in different spots on on the frame, and it always came came back the same way.
+No, I and I thought of that, and I have about a hundred pictures of it. For one thing, I would move it around the field of view and and place it in different spots on on the frame, and it always came came back the same way.
 
 [01:25:05] Art Bell:  
 I see. All right,
@@ -791,7 +791,7 @@ I've seen flares, and and it's not. Is that's not it.
 All right. You talked to Richard Hoagland in the evening as well.
 
 [01:25:16] Chuck Shramek:  
-No, I I talked to his secretary.
+No, I talked to his secretary.
 
 [01:25:17] Art Bell:  
 His secretary.
@@ -878,13 +878,13 @@ Take care. That's Chuck Shramek in Houston, and so I'm not sure what to make of 
 I'm here, Art.
 
 [01:28:17] Art Bell:  
-All right. I I felt I had to do that, Professor. This is
+All right. I felt I had to do that, Professor. This is
 
 [01:28:20] Courtney Brown:  
 Wonderful. In fact, I really liked Mr. Mr. Shramek. I thought he did a great job.
 
 [01:28:24] Art Bell:  
-Well, this is such rock you back in your seat information that I I had to redo this. I just had to for my own sanity. Now,
+Well, this is such rock you back in your seat information that I had to redo this. I just had to for my own sanity. Now,
 
 [01:28:32] Courtney Brown:  
 Now I'm also a little concerned about the new listeners that have just come in and don't really know the data gathering procedures. But of
@@ -1058,7 +1058,7 @@ Well, actually, we talk about that on the on the announcements that I've had on 
 All right, now that's this is absolutely startling because before you got this photograph, before you got the sessions about what's in this photograph, you were saying that our president, President Clinton, is about to announce what we've all thought was coming. Now,
 
 [01:47:48] Courtney Brown:  
-Now let me say something about time, Art. Time is a measurement. It really does not exist. It honestly does not exist. I I don't know if I have time to go through this, but you may want me to talk about it later. But time is only an illusion of our genetic structure, meaning we cannot see in the past, present, in the future. We cannot see anything but the present unless we use specialized techniques of consciousness, such as scientific remote viewing. But the reality is, everything that happened in the past is still going on. Everything that happens in the future is still there. There is nothing but the here and now. And when we remote view in the past, present, or future, there is no experiential difference. Thus, when we actually remote view into the past or the future, what we are-it's easy to find something in the past on a timeline because we know the nature of the event and we know the timeline that we have traveled on, but when we remote view into the future, timelines are very difficult because time doesn't exist. A measurement does not exist. Only events exist. So we were not able to say in our message, in our announcements, the two announcements that we've had up on the web page.
+Now let me say something about time, Art. Time is a measurement. It really does not exist. It honestly does not exist. I don't know if I have time to go through this, but you may want me to talk about it later. But time is only an illusion of our genetic structure, meaning we cannot see in the past, present, in the future. We cannot see anything but the present unless we use specialized techniques of consciousness, such as scientific remote viewing. But the reality is, everything that happened in the past is still going on. Everything that happens in the future is still there. There is nothing but the here and now. And when we remote view in the past, present, or future, there is no experiential difference. Thus, when we actually remote view into the past or the future, what we are-it's easy to find something in the past on a timeline because we know the nature of the event and we know the timeline that we have traveled on, but when we remote view into the future, timelines are very difficult because time doesn't exist. A measurement does not exist. Only events exist. So we were not able to say in our message, in our announcements, the two announcements that we've had up on the web page.
 
 [01:49:02] Art Bell:  
 Exactly when?
@@ -1424,7 +1424,7 @@ And I don't know what it's going to. Well,
 I had to ask.
 
 [02:31:06] Courtney Brown:  
-Yeah, it's a it's a great question. I I personally am interested in the answer myself. Is it time for me to get into the third viewer? Because they well, no, we'll
+Yeah, it's a it's a great question. I personally am interested in the answer myself. Is it time for me to get into the third viewer? Because they well, no, we'll
 
 [02:31:14] Art Bell:  
 Do that after the top of the hour break. You have given us so much information this morning. You you study social phenomena. You look at politics. That's part of what you do.
@@ -1493,7 +1493,7 @@ The vision is within a few months we'll have a building. Within a few months we'
 Yes, sir.
 
 [02:42:35] Courtney Brown:  
-If we're going to transform the planet as an institute, we have the vision that we have to be transformed as well. Right now we're the biggest remote viewing place ever, but the point is, it's minuscule to what must be to must to what must happen in the future and in the very near future. We can't wait for ten years for this thing to occur. The Farsight Institute will have a facility, a place. It'll be a nonprofit, professional remote viewing institute that'll be serving a planetary educational purpose. And that, that, that is the vision. So never think that what we're currently doing now, as impressive and as interesting as it is on the web and other places, it's just the beginning of what's to come.
+If we're going to transform the planet as an institute, we have the vision that we have to be transformed as well. Right now we're the biggest remote viewing place ever, but the point is, it's minuscule to what must be to must to what must happen in the future and in the very near future. We can't wait for ten years for this thing to occur. The Farsight Institute will have a facility, a place. It'll be a nonprofit, professional remote viewing institute that'll be serving a planetary educational purpose. And that is the vision. So never think that what we're currently doing now, as impressive and as interesting as it is on the web and other places, it's just the beginning of what's to come.
 
 [02:43:16] Art Bell:  
 All right. Now,
@@ -1750,7 +1750,7 @@ Hi, Dr. Brown.
 Hello.
 
 [03:00:15] Caller 2:  
-Yes. Thank you both of you. I I wanted to talk about the consciousness aspect of this subject. And I think that at the core of our having a hard time dealing with this this subject, the subject of our universal brotherhood, is our most abstruse philosophical sciences, our metaphysical paradigms. I I was wondering though, if in in listening to this, I hear a lot of the the themes, some of the same themes that I came across in in reading some of the writings of of a woman in in the 1800s, Mary Baker Eddy. And I was wondering if you were familiar with any of her ontological and epistemological writing. Actually,
+Yes. Thank you both of you. I wanted to talk about the consciousness aspect of this subject. And I think that at the core of our having a hard time dealing with this this subject, the subject of our universal brotherhood, is our most abstruse philosophical sciences, our metaphysical paradigms. I was wondering though, if in in listening to this, I hear a lot of the the themes, some of the same themes that I came across in in reading some of the writings of of a woman in in the 1800s, Mary Baker Eddy. And I was wondering if you were familiar with any of her ontological and epistemological writing. Actually,
 
 [03:01:09] Courtney Brown:  
 I am, but but not well enough to to comment on them in the in the show.
@@ -1909,7 +1909,7 @@ El Nora.
 Oh, El Nora. All right. I'm sorry. Go right ahead.
 
 [03:07:34] Caller 7 (El Nora):  
-Okay. I've been listening to you for quite a while. I I listen to Art Bell quite, you know, a lot at night. Uh huh. And I never know what station I'm on or that because I just switch around in the dark. Uh huh. And I had this on shortwave about oh it might be four months ago or even six.
+Okay. I've been listening to you for quite a while. I listen to Art Bell quite, you know, a lot at night. Uh huh. And I never know what station I'm on or that because I just switch around in the dark. Uh huh. And I had this on shortwave about oh it might be four months ago or even six.
 
 [03:07:52] Unknown Speaker 6:  
 Huh.
