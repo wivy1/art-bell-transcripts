@@ -106,7 +106,7 @@ So in other words, if you record from your DVD recorder high def, you're going t
 Right. Once we get these new blue lasers. Yes.
 
 [00:35:15] Caller 2 (Stephen):  
-Can you? How long is that coming?
+How long is that coming?
 
 [00:35:20] Art Bell:  
 I'm guessing it'll be out in the next few months. Now, let me give you a pretty big shot here because I just went out and purchased a new high definition DVR, and they just hit the market. And the one I have is made by Hughes, and it will allow the recording on satellite of 200 hours of high quality TV or 30 hours of high definition TV. And that just hit the market, and I grabbed one of them up last week and hooked it up, and so now I can record high def.
@@ -665,7 +665,7 @@ At least until the power went out.
 Yeah. So then I my husband asked me strange questions. He said, "What just happened?" And I said, "Did you see that?" And my daughter said, "I'm scared." And I said, "Wait a minute." So we walk out to the driveway, and we're out there, and it's like a good two, three minutes. This is going on. My son-in-law and son come outside and say, "What happened?" Goofy things they said. Well, did the moon just blow up? And I'm like, "No." And I'm standing there in pitch dark blackness. Have you ever been to San Antonio? The Tower of Americas. I can see it.
 
 [01:14:44] Art Bell:  
-My dear, I did basic training at-
+My dear, I did basic training at Lackland.
 
 [01:14:46] Caller 9 (Sharon):  
 Oh, okay. Well, even the Tower of Americas was out because we could see it. We live close to downtown.

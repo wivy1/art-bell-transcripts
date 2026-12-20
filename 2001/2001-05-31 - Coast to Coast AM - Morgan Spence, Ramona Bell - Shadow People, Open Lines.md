@@ -827,7 +827,13 @@ Oh, all right. Yes, that's right. I do believe I did receive an email from him.
 Okay.
 
 [01:11:47] Morgan Spence:  
-But you know, you can give an injection of a certain some chemical to someone and convince them, you know, they become convinced that they're happy and they perceive that they're happy and so forth. Therefore, they are happy for the moment, even if their mother just died and the dog just threw up on the new shoes. You know, that's true. So that doesn't necessarily mean that we've explained what causes people to feel emotions, because certainly we feel emotions when there's a real reason to feel emotions from the outside in, rather than just from the inside out. So I believe what happens is because that sometimes we you know maybe someone has spent 12 years educating themselves medically, they now have this idea that it's a medical thing and everything can be explained in terms of medicine, and so therefore they follow a linear logic line.
+But you know, you can give an injection of a certain some chemical to someone and convince them, you know, they become convinced that they're happy and they perceive that they're happy and so forth. Therefore, they are happy for the moment, even if their mother just died and the dog just threw up on the new shoes, you know.
+
+[01:12:06] Art Bell:  
+That's true.
+
+[01:12:07] Morgan Spence:  
+So that doesn't necessarily mean that we've explained what causes people to feel emotions, because certainly we feel emotions when there's a real reason to feel emotions from the outside in, rather than just from the inside out. So I believe what happens is because that sometimes we you know maybe someone has spent 12 years educating themselves medically, they now have this idea that it's a medical thing and everything can be explained in terms of medicine, and so therefore they follow a linear logic line.
 
 [01:12:37] Art Bell:  
 Oh well, just because put simply, just because they can reproduce it with chemicals or electrical stimulation doesn't negate the possibility that it's absolutely real. They're simply duplicating it. That's all.

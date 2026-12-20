@@ -892,7 +892,7 @@ Or the ancient inch. And that that inch is the significance for breaking the cod
 Yes.
 
 [01:16:29] John Zajac:  
-Newtonian physics. Most of what we learned about physics was all from Newton. What people don't know about Sir Isaac Newton was that he accomplished all of his great works and discoveries, which were enormous, just absolutely enormous. [unclear: I'm going to have time] to go into them all, or even just a part of them. He accomplished by age 28.
+Newtonian physics. Most of what we learned about physics was all from Newton. What people don't know about Sir Isaac Newton was that he accomplished all of his great works and discoveries, which were enormous, just absolutely enormous. I won't have time to go into them all, or even just a part of them. He accomplished by age 28.
 
 At age 28, he was trying to prove his theory of gravity, but he had a problem. Science couldn't accurately measure the size of the Earth for him to prove his theory of gravity. And he needed to know more accurately the size, particularly because he was sure that there'd be a bulge about the equator due to the Earth's rotation. And he had heard that all the history of the world, past, present, and future, was contained within the Great Pyramid, and he went there to find the size of the Earth. P.S., he did not find the size of the Earth. It is there, but he didn't have the means to make the measurement to find it. However, he was so taken by what he found that he dedicated the bulk of the rest of his life to the study of Scripture, and indeed wrote a book about the interpretation of the prophecies in the Bible, published after his death, by the way.
 

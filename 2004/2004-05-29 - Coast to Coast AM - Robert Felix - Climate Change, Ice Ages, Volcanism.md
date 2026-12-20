@@ -929,10 +929,10 @@ All right. What about
 It's going to go into the rivers?
 
 [01:32:21] Art Bell:  
-Yes. Oh, yes. Water supplies are gone. What about the aftermath in other ways? I mean, you talk about a twenty percent, a twenty degree temperature drop for the world. Wouldn't that mean that large parts of the world, including where you're standing right now, might well be totally frozen over?
+Yes. Oh, yes. Water supplies are gone. What about the aftermath in other ways? I mean, you talk about a 20-degree temperature drop for the world. Wouldn't that mean that large parts of the world, including where you're standing right now, might well be totally frozen over?
 
 [01:32:43] Robert Felix:  
-During the eruption of Toba, which was a supervolcano like Yellowstone, all three quarters of all plants in the northern hemisphere were killed.
+During the eruption of Toba, which was a supervolcano like Yellowstone, three-quarters of all plants in the Northern Hemisphere were killed.
 
 [01:32:55] Art Bell:  
 Three out of four.

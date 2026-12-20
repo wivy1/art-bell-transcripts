@@ -260,7 +260,7 @@ We were waiting for a friend of mine who is mobile over in going to Philadelphia
 Yes.
 
 [00:33:37] Caller 6 (Joe):  
-And this was about one o'clock in the morning. No problem here in February. Called him, and all of a sudden I'm hearing very, very weak, down in the noise, exactly what I said.
+And this was about one o'clock in the morning. No problem here. In February, I called him, and all of a sudden I'm hearing very, very weak, down in the noise, exactly what I said.
 
 [00:33:56] Art Bell:  
 Yeah. And how many seconds would you estimate later?

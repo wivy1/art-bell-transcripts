@@ -1058,7 +1058,7 @@ Yes, sir, they do. But whether they send for it or not,
 Are you high enough in the order of the Eastern Star to really be sure that everything is in the Library of Congress?
 
 [01:05:03] Caller 7:  
-Ah, I was told this by my father, who was a third-degree Mason and a Shriner.
+Ah, I was told this by my father, who was a 32nd-degree Mason and a Shriner.
 
 [01:05:10] Art Bell:  
 And you don't think your dad would?
