@@ -1376,7 +1376,7 @@ Hello, Art. Thank you.
 Yes, sir.
 
 [01:51:41] Caller 33 (Ron):  
-I mentioned to your screener many years ago. I was told about '07 and the name Valen going with it in a vision. Well, I was waking up. I was living on Paradise Road at the time in Vegas, and I believe next year '07 is going to be the year that Nostradamus predicted would happen when Asia. My guess is it's going to be North Korea attacks Russia and the United States at the same time with nuclear weapons. I believe that Vladivostok, the Russian naval marine base, or naval submarine base, is going to be attacked at the same time that our Alaskan oil fields and Nome, Alaska, is hit. And I think this will happen sometime in the year ’07.
+I mentioned to your screener many, many years ago. I was told about '07 and the name Valen going with it in a vision. Well, I was waking up. I was living on Paradise Road at the time in Vegas, and I believe next year '07 is going to be the year that Nostradamus predicted would happen when Asia. My guess is it's going to be North Korea attacks Russia and the United States at the same time with nuclear weapons. I believe that Vladivostok, the Russian naval marine base, or naval submarine base, is going to be attacked at the same time that our Alaskan oil fields and Nome, Alaska, is hit. And I think this will happen sometime in the year ’07.
 
 [01:52:31] Art Bell:  
 They would, they'd have to be completely, totally... Sir, they'd have to be out of their minds.

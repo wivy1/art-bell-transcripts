@@ -37,7 +37,7 @@ Well, you've got a very good connection. It does not sound like you're on a cell
 No, I'm not. I have my speakerphone on because I was doing something while I was waiting for you to answer.
 
 [00:14:52] Art Bell:  
-All right. Well, listen. Thank you very much for the call. It's obvious that you are not responsible for killing any bees. I wonder if it really is cell phones, and what if it was cell phones? What if the scientists are correct, and it actually is cell phones killing bees? All right. Well, I'm going to have the cooperation for the moment of the people in California to get these calls on the air. Let's go to our West of the Rockies line and say good evening. You're on the air.
+All right. Well, listen. Thank you very much for the call. It's obvious that you are not responsible for killing any bees. I wonder if it really is cell phones, and what if it was cell phones? What if the scientists are correct, and it actually is cell phones killing bees? All right. Well, I'm going to have to have the cooperation for the moment of the people in California to get these calls on the air. Let's go to our West of the Rockies line and say good evening. You're on the air.
 
 [00:15:27] Caller 2 (Barry):  
 Hi.
@@ -226,7 +226,7 @@ I'm doing quite well, sir.
 Oh, I was just listening in on this bee thing. This is actually quite scary. If they put little chips on them, I don't know. How the manufacturer wise, that fellow just called in. How could they? How soon could they gear up with something like that and get some kind of tracking system going?
 
 [00:28:55] Art Bell:  
-I don't think that quickly. I don't think. Well, to track a bee, I suppose we can do that, and I suppose we could find out where they're going. Yeah, and I would imagine they're working on that already. I don't think we're ready for any artificial bees to be made and be working, pollinating everything. But we can certainly track them, and I suppose find out where they're going.
+I don't think that quickly. I don't think. Well, to track a bee, I suppose we can do that, and I suppose we can find out where they're going. Yeah, and I would imagine they're working on that already. I don't think we're ready for any artificial bees to be made and be working, pollinating everything. But we can certainly track them, and I suppose find out where they're going.
 
 [00:29:16] Caller 8:  
 All right. This is really freaky. It's one of those things that you never would have thought would ever happen.

@@ -362,7 +362,7 @@ Hello, Art.
 Hello,
 
 [00:53:52] Caller 5 (Mark):  
-How you doing? This is Mark from Winona, Minnesota.
+How are you doing? This is Mark from Winona, Minnesota.
 
 [00:53:54] Art Bell:  
 Yes, sir.

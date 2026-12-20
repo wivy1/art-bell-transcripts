@@ -665,7 +665,7 @@ Well, that's you mentioned earlier that it may not be like a contractual deal, b
 No, absolutely. It's just something you can say in your mind. You can say, "Look, well, let's find out what you did say." So, you kind of made a deal in your mind. What's what was your situation when you made the deal?
 
 [01:21:44] Caller 15 (Chris):  
-Well, as you sort of mentioned, I was without going into too much detail. I was sort of down on the way things were going, and it was sort of that. And I was kind of unpleasantly surprised because, as we'll get to in a minute, because I never thought that anything would actually happen, and you know, sort of didn't work out that way. But well, so what happened was, it was a quiet night, and I'm just sitting there, and I started thinking in my head, what if I you know sold my soul and
+Well, as you sort of mentioned, I was without going into too much detail. I was sort of down on the way things were going, and it was sort of that. And I was kind of unpleasantly surprised because, as we'll get to in a minute, because I never thought that anything would actually happen, and you know, it sort of didn't work out that way. But well, so what happened was, it was a quiet night, and I'm just sitting there, and I started thinking in my head, what if I you know sold my soul and
 
 [01:22:21] Art Bell:  
 Yeah.
