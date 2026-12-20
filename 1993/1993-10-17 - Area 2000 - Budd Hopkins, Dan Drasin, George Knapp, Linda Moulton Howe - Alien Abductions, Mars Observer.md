@@ -778,10 +778,10 @@ No animals, no birds, no planes, or anything.
 That's also something commonly reported. Well, I would say if all of this leaves you pretty uneasy, then it's probably worth looking into.
 
 [01:09:50] Art Bell:  
-And by that he probably means finding somebody who can help you out with being regressed and.
+And by that he probably means finding somebody who can help you out with being regressed.
 
 [01:09:55] Caller 2:  
-No, I don't- I'm not really that uncomfortable with it.
+Well, I'm not really that uncomfortable with it.
 
 [01:09:59] Art Bell:  
 Well, then-
