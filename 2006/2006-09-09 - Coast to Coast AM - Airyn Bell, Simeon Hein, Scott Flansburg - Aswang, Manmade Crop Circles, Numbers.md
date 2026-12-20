@@ -279,7 +279,7 @@ No.
 I'm just kidding, Art. Thank you.
 
 [00:25:32] Art Bell:  
-All right, you're kidding, huh? Okay. Well, very good. I certainly appreciate the call. That's pretty strange, y'all. The gals here in the Philippines tend to all have - well, I shouldn't say all, but the majority of them have very long hair. It's the norm here, so there'd be a lot of raw material. But I just - I can't see doing that unless it's some kind of protest or something. I don't know. Wildcard line, you're on the air. Hello.
+All right, you're kidding, huh? Okay. Well, very good. I certainly appreciate the call. That's pretty strange, y'all. The gals here in the Philippines tend to all have - well, I shouldn't say all, but the majority of them have very long hair. It's the norm here, so there'd be a lot of raw material. But I just, I can't see, I can't see doing that unless it's some kind of protest or something. I don't know. Wildcard line, you're on the air. Hello.
 
 [00:26:02] Caller 4:  
 Good evening, Art. It's nice to talk to somebody in the very near future.

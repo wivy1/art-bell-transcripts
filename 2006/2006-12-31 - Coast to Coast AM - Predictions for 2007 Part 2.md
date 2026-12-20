@@ -496,7 +496,7 @@ It's going to be operational in early of two thousand seven. This thing is desig
 I know that's what I just wrote down. I wrote down CERN black hole swallows Earth.
 
 [00:38:15] Caller 12 (Tim):  
-Well, you can. I mean, I don't think it will happen in 2007. I think the chain of events to create it will start in 2007.
+Well, you can. I mean, I don't think it will happen in 2007, but I think the chain of events to create it will start in 2007.
 
 [00:38:24] Art Bell:  
 Well, if you know, they're saying that a small black hole, a miniature black hole, would be benign; that it would disappear virtually instantly, not swallowing anything at all. Now, of course, there's always a margin for error. It could be they would create a black hole and it would absorb everything. That would be horrible.

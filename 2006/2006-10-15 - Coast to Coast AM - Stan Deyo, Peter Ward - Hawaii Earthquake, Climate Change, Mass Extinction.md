@@ -480,7 +480,7 @@ Yeah, probably a little bit. But the cat's home, and the bed is made, and things
 All right, well, Kathy and everybody else, keep your electronics off until you're sure the power is stable. Also, don't let your cat out. Your cat might take off under these conditions.
 
 [00:45:28] Caller 7 (Kathy):  
-The cat was on the screen. I couldn't. I had to let him out.
+The cat was on the screen. I had to let him out.
 
 [00:45:31] Art Bell:  
 All right, thanks, Kathy.

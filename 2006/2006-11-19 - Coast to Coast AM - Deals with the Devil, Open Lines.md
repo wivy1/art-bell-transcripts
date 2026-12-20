@@ -2027,10 +2027,10 @@ Oh man!
 I wanted to tell you. Did he say he was a Vietnam vet?
 
 [02:28:36] Art Bell:  
-Well, he said he was vet.
+Well, he said he was a vet.
 
 [02:28:37] Caller 25 (Tammy):  
-He's a he ought to get a job at the post office. They'd hire him in a Cincinnati second.
+He ought to get a job at the post office. They'd hire him in a Cincinnati second.
 
 [02:28:42] Art Bell:  
 Could be.

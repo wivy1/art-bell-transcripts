@@ -950,7 +950,7 @@ I understand. So I'm following up and asking, what is NASA spending in that depa
 These days, it's substantially less. I don't know the precise number, but it's substantially less. In the Apollo era, NASA spent about 10% of its budget on the farther-term future.
 
 [01:51:45] Art Bell:  
-But so what happened? What happened?
+So what happened? What happened?
 
 [01:51:47] John C. Mankins:  
 Well, it's just a question of having a lot of obligations of for current programs, things like finishing station assembly, and a lot of ongoing science programs, and at the same time wanting to accelerate the development of the shuttle replacement and to move forward on the new launcher, the capsule and the booster.

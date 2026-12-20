@@ -160,10 +160,10 @@ Huh.
 So one night, I was laying in bed, and I woke up in the middle of the night, and over to the right of me were these three. You could call them shadow people, but I could tell that they were trapped within a small circle and they couldn't get out. And I knew they couldn't harm me, but they just bothered me.
 
 [00:29:22] Art Bell:  
-Being- Well, I should say, yeah.
+I should say, yeah.
 
 [00:29:24] Caller 3 (Rose):  
-Yeah, one was a short, fat sort of woman. Another was a medium-sized, thin woman, and the third was a dark, thin man.
+One was a short, fat sort of woman. Another was a medium-sized, thin woman, and the third was a dark, thin man.
 
 [00:29:34] Art Bell:  
 Did they have substance, or were they sort of translucent?

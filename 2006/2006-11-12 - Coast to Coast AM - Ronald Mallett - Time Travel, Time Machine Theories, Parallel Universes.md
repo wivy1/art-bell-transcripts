@@ -972,7 +972,7 @@ Okay. All right, Professor, hold it right there. Professor Ron Mallett is my gue
 Yes, I do. As a matter of fact, and I appreciated it. It's just that I was in the midst of writing, doing the research, actually on the second half of the work, because the first half we had been involved with showing the space twisting, and I was still trying to demonstrate the time twisting, and which I have now succeeded, and it's been published. And also, I was working on this book, which I had wanted to have a chance to reach the public. You know, one thing I'd like to mention, I'm kind of proud of, is that Publishers Weekly mentions that the book is for the general public and aspiring young scientists. So I do hope that you know the general public does you know become interested in reading it.
 
 [02:21:49] Art Bell:  
-How young is this signed? How young are you now?
+How young is this scientist? How young are you now?
 
 [02:21:53] Ronald Mallett:  
 How young am I now? I'm 61 years old.

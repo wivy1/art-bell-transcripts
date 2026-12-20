@@ -874,7 +874,7 @@ Not my kind of place.
 So they're crawling on their hands and their belly, and we filmed all of this, and they find a long lost animal down there, a skeleton of a mammal that likely wandered in there. It could have been ten thousand years ago. I mean, we don't know, but it it was another interesting discovery because no one has ever found the remains of a larger mammal on top of the mountain before.
 
 [01:53:36] Art Bell:  
-Peter, because you because you did not have, I presume you did not have collection permits.
+Peter, because you did not have, I presume you did not have collection permits.
 
 [01:53:43] Peter von Puttkamer:  
 Yeah, yeah.

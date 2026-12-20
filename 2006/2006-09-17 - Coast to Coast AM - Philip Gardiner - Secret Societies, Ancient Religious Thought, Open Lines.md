@@ -1030,7 +1030,7 @@ Okay.
 I said, what are you here for? And they said to help me.
 
 [01:46:21] Art Bell:  
-And have they done? Have they really done that?
+And have they really done that?
 
 [01:46:24] Caller 10 (Ronnie):  
 Yes, they find things for me. They guide me. If I'm lost, I can't get lost.

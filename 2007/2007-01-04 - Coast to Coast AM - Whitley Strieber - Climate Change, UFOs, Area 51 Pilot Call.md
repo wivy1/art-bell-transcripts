@@ -1163,7 +1163,13 @@ Indeed, it is, and I know of another incident that I've done a little bit of res
 All right, again to another part of the world, Joseph in Alexandria, Egypt. Hi there.
 
 [02:29:54] Caller 14 (Joseph):  
-Hi, Bill and Art. Nice to speak to you and to Mr. Whitley. my grandmother, actually my great-grandmother, lived to be 105. She was illiterate, however, she memorized the Bible, the entire Bible, the Old Testament and the New Testament. It was a remarkable woman. She had a prediction. She always said about the end days. It's a cosmic event. Now she was talking also about the 11,000-year cycle. Are you familiar with that? It's a oh sure, absolutely. And that's what it is. And she said the planet Earth goes into rejuvenation, like a woman after a childbirth, in the Egypt Egyptian time, after a woman have a child, they go and dip her in milk. If you're familiar with that, and this is the same thing as planet Earth right now. We're going into a freezing era, and that's rejuvenation in a way. That's going to, to me, it applies because a cold kills a lot of viruses. If you if you if you know that, and maybe that's that's what it is. That's a that's a cycle, and that's a rejuvenation to planet Earth with all the contamination that the human and actually, I don't I don't contribute that entirely on human. You know.
+Hi, Bill and Art. Nice to speak to you and to Mr. Whitley. my grandmother, actually my great-grandmother, lived to be 105. She was illiterate, however, she memorized the Bible, the entire Bible, the Old Testament and the New Testament. It was a remarkable woman. She had a prediction. She always said about the end days. It's a cosmic event. Now she was talking also about the 11,000-year cycle. Are you familiar with that?
+
+[02:30:28] Whitley Strieber:  
+Oh, sure. Absolutely.
+
+[02:30:30] Caller 14 (Joseph):  
+And that's what it is. And she said the planet Earth goes into rejuvenation, like a woman after a childbirth, in the Egypt Egyptian time, after a woman have a child, they go and dip her in milk. If you're familiar with that, and this is the same thing as planet Earth right now. We're going into a freezing era, and that's rejuvenation in a way. That's going to, to me, it applies because a cold kills a lot of viruses. If you if you if you know that, and maybe that's that's what it is. That's a that's a cycle, and that's a rejuvenation to planet Earth with all the contamination that the human and actually, I don't I don't contribute that entirely on human. You know.
 
 [02:31:22] Art Bell:  
 All right. Well, thank thank you for the call all the way from Egypt. Clearly, we are on the cusp, the edge of something. Something big is close.
