@@ -2231,7 +2231,7 @@ Hello.
 Hello.
 
 [02:38:26] Caller 32:  
-This is Art Bell.
+This is Art Bell?
 
 [02:38:28] Art Bell:  
 Probably.

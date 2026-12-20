@@ -289,7 +289,7 @@ Good night, Eric. Good night, sir. Appreciate the call. Very, very, very, very i
 Hello. Hello.
 
 [00:35:30] Caller 5 (Frank):  
-This is Art Bell.
+This is Art Bell?
 
 [00:35:31] Art Bell:  
 That's true. Turn your radio off, please.

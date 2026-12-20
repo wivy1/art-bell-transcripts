@@ -2346,7 +2346,7 @@ This is John from Brandenburg, Kentucky.
 Hello, John. What can I do for you?
 
 [02:17:12] Caller 30 (John):  
-This is Art Bell.
+This is Art Bell?
 
 [02:17:13] Art Bell:  
 Yes, sir.
