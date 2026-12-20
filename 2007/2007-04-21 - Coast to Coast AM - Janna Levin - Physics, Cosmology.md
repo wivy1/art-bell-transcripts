@@ -148,7 +148,7 @@ Okay, I guess I didn't realize that either. I didn't realize it, but it was like
 One of the conspiracies, though, might be the people who think that oil wells refill themselves. That if you leave them and come back some years later, they will have filled themselves up again from some mysterious source.
 
 [00:23:53] Caller 5 (Phil):  
-Okay, maybe that was it. And the other thing, just quick, is they still think the Kennedy thing is like the number one conspiracy. I'll never, ever believe that that was just, you know, one person.
+Okay, maybe that was it. And the other thing, just quick, is I still think the Kennedy thing is like the number one conspiracy. I'll never, ever believe that that was just, you know, one person.
 
 [00:24:06] Art Bell:  
 You don't think that's been supplanted by the 9/11 thing?

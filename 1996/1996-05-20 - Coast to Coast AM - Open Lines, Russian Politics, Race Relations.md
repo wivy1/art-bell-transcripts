@@ -409,7 +409,7 @@ I was looking. I play Dungeons and Dragons quite frequently, and I was reading o
 Yes. Of course.
 
 [00:45:41] Caller 9:  
-Okay. how would I how would I go about getting them to you? Because I don't know if I can fax them or not because it is copyrighted material.
+Okay. how would I go about getting them to you? Because I don't know if I can fax them or not because it is copyrighted material.
 
 [00:45:52] Art Bell:  
 Oh well, you really shouldn't. I can't advise you, sir, to transfer copyrighted material.
@@ -861,7 +861,7 @@ Well, they showed a number of the hospitals in Moscow. They they gave us stats a
 Well,
 
 [01:08:01] Art Bell:  
-How long has how long has it been since you've been home?
+How long has it been since you've been home?
 
 [01:08:04] Caller 16 (Dmitri):  
 I've been living in the United States for a year and a half, but my relatives they all live in Russia, and I talk to them every week, and they actually are very optimistic. My father is a lawyer, and he says the situation is getting better every day. The business life is reviving, and many people are actually better off now than they were during the communism. Especially those people who can work, who are willing to work. Unfortunately, that welfare system that existed during the communism era in in the former Soviet Union, it actually destroyed in people the desire to work hard, to earn hard, like the people in the United States. They
@@ -1083,7 +1083,7 @@ Yes.
 Yeah.
 
 [01:16:15] Art Bell:  
-If you were if you were a journalist
+If you were a journalist
 
 [01:16:17] Caller 20 (Patrick):  
 And
@@ -1173,7 +1173,7 @@ Sir, I read the two statements. Do you agree with those?
 And those were?
 
 [01:24:17] Art Bell:  
-Well, you weren't listening, so we'll just keep we'll just keep screening. This is why I screen for these, because either people aren't listening or paying attention or something. I don't know what. Again, on that line, you're on the air. Hello.
+Well, you weren't listening, so we'll just keep screening. This is why I screen for these, because either people aren't listening or paying attention or something. I don't know what. Again, on that line, you're on the air. Hello.
 
 [01:24:31] Caller 23 (Douglas):  
 Hi. Hi. I agree with them.

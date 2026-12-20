@@ -252,7 +252,7 @@ Yeah, and you know, you figure the American taxpayers paid for it. They gave a l
 No, you're dead right, Mike. The other thing is that the U.S. built its infrastructure a very long time ago, we're basically a copper country. In other words, most of what's letting people communicate from A to B in the U.S. is copper wire. And here in the Philippines, almost everything is at the speed of light. We have everything delivered by light. So, so there you are. I, you know, countries that have done it recently are have done it with the newer infrastructure, and the U.S. is old. It's time to rebuild.
 
 [00:47:49] Caller 7 (Mike):  
-Well, like I said, we gave him the money, and they already said we were going to build it. And this was more than a decade ago. And I think it's about time somebody does something about it. But you know what, Michael Powell of the FCC just is not interested.
+Well, like I said, we gave them the money, and they already said we were going to build it. And this was more than a decade ago. And I think it's about time somebody does something about it. But you know what, Michael Powell of the FCC just is not interested.
 
 [00:48:05] Art Bell:  
 Well, it's going to require an awful lot. It's going to require tearing down a lot of copper and putting in a lot of fiber, which of course is what I meant by light. And that's just not something you can do overnight. It's not just telephones either. I noticed when I was young, Mike, that our roads, our interstate highways, and our roads were in pretty damn good shape. I mean, you could roll along and hardly feel a bump. Well, you take a ride now across I-40 or I-5 or I-10.

@@ -1292,7 +1292,7 @@ Yeah, it was a good one, actually. All right, let's go to Skype and Eric. Hello,
 Hi, Art. I'm from Ottawa, and I was curious. You were talking about the father, how he passed away. Was he pushed or did he fall from his library? I heard the two stories, and then I had to leave the room, so I never did hear the whole.
 
 [01:47:35] Art Bell:  
-Oh, I see. Okay, good, good one. Actually, I don't know the answer to it, Father Malachi Martin. I heard fell down steps. Now, again, go ahead and fill them in, Joel or Bill.
+Oh, I see. Okay, good, good one. Actually, I don't know the answer to it, Father Malachi Martin. I heard fell down steps. Now, again, go ahead and fill him in, Joel or Bill.
 
 [01:47:51] Joel Martin:  
 Yeah, Bill would I guess say what I say. He either fell down steps or was pushed from steps. He either fell off a ladder or was pushed from the ladder. That's the problem. We don't really know because nobody was apparently in that apartment except his lady friend and himself that day, and there was nothing inappropriate about that. And he was looking for a book on a high shelf. Now, did he go off a ladder? Did he go down the stairs? I have heard both versions. It's one or the other. And do I believe that he was working or in you know in league or somehow connected to the government and looking for material for them? Sure, I have no doubt about that at all. That's the other part of it. I don't question that for a moment. Not after talking to him and not after the things I've researched. But as far as his death is concerned, we'll never. Unfortunately, we will never know. I know he is greatly missed.

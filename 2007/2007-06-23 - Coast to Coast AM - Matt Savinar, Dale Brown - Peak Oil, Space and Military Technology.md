@@ -407,7 +407,7 @@ Yeah,
 And
 
 [00:39:03] Matt Savinar:  
-I'll work on it. I mean, there are several. There's places in the U.S. that meet those criteria, you know. But the problem is, ever since that Fortune magazine article, people assume I'm on the phone with the guy plotting out where to move, and I'm not. I've never even talked with them, so I don't have any information that the average Joe doesn't have access to.
+I'll work on it. I mean, there are several. There's places in the U.S. that meet those criteria, you know. But the problem is, ever since that Fortune magazine article, people assume I'm on the phone with the guy plotting out where to move, and I'm not. I've never even talked with him, so I don't have any information that the average Joe doesn't have access to.
 
 [00:39:22] Art Bell:  
 I missed it. What did Fortune write?

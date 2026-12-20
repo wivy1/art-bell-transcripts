@@ -1100,7 +1100,7 @@ That's where our tail. That's why they call that thing a tailbone.
 Yeah.
 
 [01:24:52] Steve Grohman:  
-Well, it does have a very vital function. We met a little girl nine years old just a few months back that was born without a coccyx. And this year her mother had to finally pull her out of school. Only been in school just a few years, and because she just she has to wear the pins for the rest of her life, no matter how old she gets, she can't run and jump and sit and squat, play swing, seesaw, slide. She can't do all that stuff like most kids can't. Now she's alive, yes, but the problem is the textbooks say it's a vestigial organ and it has no function, and that's simply not true. There are a lot of important items that come together back in there.
+Well, it does have a very vital function. We met a little girl nine years old just a few months back that was born without a coccyx. And this year her mother had to finally pull her out of school. Only been in school just a few years, and because she just she has to wear the pins for the rest of her life, no matter how old she gets, she can't run and jump and sit and squat, play swing, seesaw, slide. She can't do all that stuff like most kids can. Now she's alive, yes, but the problem is the textbooks say it's a vestigial organ and it has no function, and that's simply not true. There are a lot of important items that come together back in there.
 
 [01:25:28] Art Bell:  
 Well, but there's an important thing here, as you all are aware, adults cannot reach certain parts of their back to scratch and/or swat a fly or other bug from. Right? There is no matter how hard you try. There's one little whether you go from this direction or this direction. There's one part of your back you can't get to.

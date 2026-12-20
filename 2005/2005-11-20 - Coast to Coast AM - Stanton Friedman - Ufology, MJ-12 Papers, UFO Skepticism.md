@@ -2053,7 +2053,7 @@ The Varginha case is pretty exciting.
 That's right. How closely have you looked into that?
 
 [02:48:07] Stanton Friedman:  
-And I happened to be in Brazil when the first public discussion of that took place, and had the good fortune to talk to one of the investigators. I was with John Carpenter. We filmed them actually, and John put out a video about it. And I was very impressed. And then Dr. Roger Leir has talked with some of the medical people on that one.
+And I happened to be in Brazil when the first public discussion of that took place, and had the good fortune to talk to one of the investigators. I was with John Carpenter. We filmed him actually, and John put out a video about it. And I was very impressed. And then Dr. Roger Leir has talked with some of the medical people on that one.
 
 [02:48:28] Art Bell:  
 That's right.

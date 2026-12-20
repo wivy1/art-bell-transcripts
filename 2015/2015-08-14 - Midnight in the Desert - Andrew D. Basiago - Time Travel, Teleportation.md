@@ -124,7 +124,7 @@ He describes exorcism as the removal of an evil spirit through the use of prayer
 [00:26:25] Dave Huxley (recording):  
 The person who they're exorcising that person's getting the care that they need.
 
-[00:26:29] Leo Ashcraft:  
+[00:26:29] Leo Ashcraft (recording):  
 Police say they were called to the scene, but since it's not illegal to perform an exorcism in a public place, they did not take action. No injuries were reported.
 
 [00:26:38] Art Bell:  
@@ -872,7 +872,7 @@ At this point in our investigation, all of the above is possible. We could have 
 [01:54:49] Art Bell:  
 All right, hold tight. We're at a break.
 
-[01:54:52] Leo Ashcraft:  
+[01:54:52] Leo Ashcraft (recording):  
 For Dark Matter News, I'm Leo Ashcraft. A new online video shows several cases of collisions and near mid-air collisions between UFOs and airplanes. A YouTube video highlights the dangers that airplane pilots face due to frequent encounters with UFOs during flight. One case involved an Aeromexico airplane and a UFO in Mexico. The UFO hit the airplane near Cancun in southeastern Mexico. Another involved a Cessna airplane near Toluca, which was approached by five UFOs. The UFOs approached the Cessna closely and passed by the other way, barely avoiding collision with the airplane. In yet another incident, a UFO sphere flew past a Boeing 747, and in a separate incident, a light orb has a close brush with an airplane. Ufologists say that the incident of mid-air collisions and air collisions between airplanes and UFOs is higher than acknowledged. And Ufologists acknowledge that while most cases in the past involved remote-controlled drones, some cases are more difficult to explain.
 
 [01:55:55] Unknown Speaker 1:  

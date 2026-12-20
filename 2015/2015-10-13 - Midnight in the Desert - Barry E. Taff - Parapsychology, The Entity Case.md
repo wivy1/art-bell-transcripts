@@ -944,7 +944,7 @@ I've seen some stuff written, and I've seen some of the videos linked to him, an
 We go to Anchorage, Alaska, right now. Hi, you're on Midnight.
 
 [01:42:49] Caller 5:  
-Thanks, Art. Again, a great show. The problem I have is that you've gone so many places that I'm confused and nearly crippled. I'm gonna try, okay. First of all, I want to share with you the smoking experience. I smoked for 30 years and quit, and I think I had some kind of intervention. And just for what's worth, I don't think you have a clue why you smoke. But if you saw what happened to me, I think at that time then you'd understand. Moving on, your listening audience, along with the doctor, needs to look at `ecat.com`. They think they discovered a new form of fusion that's breaking the known laws of physics. This is tremendously big, and
+Thanks, Art. Again, a great show. The problem I have is that you've gone so many places that I'm confused and nearly crippled. I'm gonna try, okay. First of all, I want to share with you the smoking experience. I smoked for 30 years and quit, and I think I had some kind of intervention. And just for what's worth, I don't think you have a clue why you smoke. But if you saw what happened to me, I think at that time then you'd understand. Moving on, your listening audience, along with the doctor, needs to look at `ecat.com`. I think they discovered a new form of fusion that's breaking the known laws of physics. This is tremendously big, and
 
 [01:43:29] Art Bell:  
 There are all kinds of people working on fusion engines right now. You're aware of that, right?

@@ -50,7 +50,7 @@ And apparently, in Scandinavia or in- I'm not sure where, You were invited to pa
 And the ones that didn't-
 
 [00:03:31] Art Bell:  
-And see- well, no, we'll get separate and then see if the near-death experience with its reported full life review would change their criminal behavior. That about right?
+And see- well, no, we'll get separate and then see if the near-death experience with its reported full life review would change their criminal behavior. Isn't that about right?
 
 [00:03:47] Tricia McGill:  
 Well, actually, I don't believe there was anything so noble as to try to change their criminal behavior. Although that would be, to me, one of the major interests.
@@ -1010,7 +1010,7 @@ Dead, i.e., not to come back.
 Yeah, that is in not getting to return.
 
 [00:52:10] Art Bell:  
-In other words, you weren't- some people seem to be given choices to go back or to stay, and they weren't. They weren't having that kind of conversation with you, Karen. They were saying, "Yo, you're dead."
+In other words, you weren't- some people seem to be given choices to go back or to stay, and they weren't having that kind of conversation with you, Karen. They were saying, "Yo, you're dead."
 
 [00:52:24] Karen:  
 Right. It was something that had been preplanned before.

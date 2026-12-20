@@ -529,7 +529,7 @@ Okay. Well, yeah, but what it came down to was she was smart enough to know beca
 Right.
 
 [00:47:23] John Burroughs:  
-So what she did was force their hand when they filed disability to have them start admitting to what was going on. Well, they were stalling her because Kyl was going to retire. So I got a letter from her. Well, actually, I met with her first, and she told me that she knows something happened to me. I probably will never find out what happened to me, but that they were going to give me the medical care that I deserved. Well, they stalled them long enough that Kyl retired, so they kicked it over to Senator McCain's office, and that's where it really got interesting as far as the whole thing, even to the point where they alter my DD Form 214. They actually altered my DD Form 214 and said
+So what she did was force their hand when I filed disability to have them start admitting to what was going on. Well, they were stalling her because Kyl was going to retire. So I got a letter from her. Well, actually, I met with her first, and she told me that she knows something happened to me. I probably will never find out what happened to me, but that they were going to give me the medical care that I deserved. Well, they stalled them long enough that Kyl retired, so they kicked it over to Senator McCain's office, and that's where it really got interesting as far as the whole thing, even to the point where they alter my DD Form 214. They actually altered my DD Form 214 and said
 
 [00:48:05] Art Bell:  
 They altered your- really?
@@ -574,7 +574,7 @@ Well, no, she didn't report to McCain. I'll tell you how McCain found out about 
 Yes,
 
 [00:51:54] John Burroughs:  
-And there were no medical records to support my issue either. Okay, McCain's office goes nuts on this. They go, we've got more than enough evidence to show you he was in. They went as far as going to AFRC on this. AFRC told him I wasn't in. We got an email from him saying I couldn't have been in. I wasn't in. Well, I actually got around this by going to retirements because I was retired, and I talked to a girl on the phone and I said, well, I'm calling to confirm I'm not retired. When I explained the whole thing to her, she got into my files and got some stuff out that got back to McCain's office, and finally, finally, after almost two months of going back and forth, they grudgingly then changed my DD Form 214 back to the fact that I joined the service.
+And there were no medical records to support my issue either. Okay, McCain's office goes nuts on this. They go, we've got more than enough evidence to show you he was in. They went as far as going to AFRC on this. AFRC told them I wasn't in. We got an email from them saying I couldn't have been in. I wasn't in. Well, I actually got around this by going to retirements because I was retired, and I talked to a girl on the phone and I said, well, I'm calling to confirm I'm not retired. When I explained the whole thing to her, she got into my files and got some stuff out that got back to McCain's office, and finally, finally, after almost two months of going back and forth, they grudgingly then changed my DD Form 214 back to the fact that I joined the service.
 
 [00:52:40] Art Bell:  
 Good Lord, with or without an explanation?
@@ -784,7 +784,7 @@ There's stuff still classified. Now, when they come back and say, "Well, here's 
 Have you ever actually put your hands on any of these files? In other words, did they release in part something along with a lot of blacked out, redacted stuff?
 
 [01:10:51] John Burroughs:  
-No, not yet on the 18 files. Matter of fact, they're in a bind. When they admitted it to me, I kept quiet for a while, and then they did a press release, and they finally did a short announcement that they were holding more files, and then it got quiet again. Finally, somebody in the House of Lords took it to the MOD twice, and they finally said, "Well, down the road, we're going to release these files."
+No, not yet on the 18 files. Matter of fact, they're in a bind. When they admitted it to me, I kept quiet for a while, and then I did a press release, and they finally did a short announcement that they were holding more files, and then it got quiet again. Finally, somebody in the House of Lords took it to the MOD twice, and they finally said, "Well, down the road, we're going to release these files."
 
 [01:11:12] Art Bell:  
 Down the road.

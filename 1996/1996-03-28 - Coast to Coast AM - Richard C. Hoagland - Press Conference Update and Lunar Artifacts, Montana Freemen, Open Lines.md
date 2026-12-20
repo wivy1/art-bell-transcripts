@@ -240,7 +240,7 @@ All right, hold it right there, Richard. We'll be right back to you.
 [00:20:44] Art Bell:  
 Hi everybody, I'm Art Bell, and it's good to be here. Richard C. Hoagland is with us for an update, and we're going to ask him in a moment about the photographs that are on the internet and how to look at them.
 
-I've received a lot of email, a lot of email regarding the photographs that are up on my website, and I want to preface what I'm going to ask by saying that I received first a piece of email typical of some I have received that have said, " Simply, you've got to be kidding. This is just a bunch of blurry gobbledygook. What can we discern from these photographs? Nothing."
+I've received a lot of email regarding the photographs that are up on my website, and I want to preface what I'm going to ask by saying that I received first a piece of email typical of some I have received that have said, " Simply, you've got to be kidding. This is just a bunch of blurry gobbledygook. What can we discern from these photographs? Nothing."
 
 So what I thought it would be useful to do for all of you is to ask Richard how to look at these photographs, what they are seeing. Take what you consider a couple of the best photos, Richard, and explain to the people, if you would, it'll help a lot what they're seeing.
 
@@ -251,7 +251,7 @@ Well, for one thing, you have to understand that different monitors on different
 That's true
 
 [00:22:11] Richard C. Hoagland:  
-The other night when Keith Rowland and I were comparing notes that when I've been uploading them, I've been uploading them in a certain scale, and because a lot of monitors have much less resolution than the monitors we're using, that they show up on the browser at twice the scale I've been putting them up. So it's like standing up too close; you are literally seeing pixels, and what you have to do is you have to capture them, put them into some kind of photo imaging program, so you can reduce them, demagnify them,
+The other night when Keith Rowland and I were comparing notes that when I've been uploading them in a certain scale, and because a lot of monitors have much less resolution than the monitors we're using, that they show up on the browser at twice the scale I've been putting them up. So it's like standing up too close; you are literally seeing pixels, and what you have to do is you have to capture them, put them into some kind of photo imaging program, so you can reduce them, demagnify them,
 
 [00:22:40] Art Bell:  
 Right,
@@ -513,7 +513,7 @@ That's what you have to do, guys.
 No, it's true. He came back and actually apologized. He wrote a very scathing…
 
 [00:37:15] Richard C. Hoagland:  
-Well, he has nothing to apologize for. It's that if you expect this to be a, you know, a lead-pipe cinch, you're wrong. If you hang with it and understand that you're looking at something that is a ruin, millions of years old, made of glass, photographed by 1960s technology, and that it requires an understanding of how to-you know-you got to be able to transcend the limitations of expecting to see a sign on things. You have to understand rectilinear geometry. You have to understand patterns. You have to understand when things are at right angles again and again and again. That ain't natural. That things sticking up above the lunar surface are not natural. Nothing should be up there. The very fact that there is anything up there-if we can-if we can get past the obvious stupidity of, “It's scratches” or “It's, you know, spots on the window.”
+Well, he has nothing to apologize for. It's that if you expect this to be a, you know, a lead-pipe cinch, you're wrong. If you hang with it and understand that you're looking at something that is a ruin, millions of years old, made of glass, photographed by 1960s technology, and that it requires an understanding of how to-you know-you got to be able to transcend the limitations of expecting to see a sign on things. You have to understand rectilinear geometry. You have to understand patterns. You have to understand when things are at right angles again and again and again. That ain't natural. That things sticking up above the lunar surface are not natural. Nothing should be up there. The very fact that there is anything up there-if we can get past the obvious stupidity of, “It's scratches” or “It's, you know, spots on the window.”
 
 [00:38:08] Art Bell:  
 Well, I think your recent evidence overcomes that one.

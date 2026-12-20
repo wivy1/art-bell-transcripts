@@ -428,13 +428,7 @@ Let me read to you. You know, since we're skipping around, let me read to you fr
 We have links between my web page and yours, right?
 
 [00:31:38] Richard C. Hoagland:  
-And you, yes, and you will find it. We actually uploaded these tonight. We had to go through AOL to your email, but you should be able to.
-
-[00:31:45] Art Bell:  
-I'll get them and
-
-[00:31:45] Richard C. Hoagland:  
-I'll get them.
+And you, yes, and you will find it. We actually uploaded these tonight. We had to go through AOL to your email, but you should be able to put them on the-
 
 [00:31:46] Art Bell:  
 Yeah.

@@ -135,7 +135,7 @@ Well, that's a damn good question. I really, I don't have the answer to that. An
 I have not. I have not. And I watch CNN pretty regularly. And well, my stomach usually turns when I watch Fox News, but I do turn. I do tune into Fox News on occasion, and they did run one story about it last week. But again, you know, nothing compared to what the election is getting, and we're already seeing you know the election being run ad nauseam, and I really do think that this is a problem that we are going to see. It really could destroy the agricultural sector section of our nation, and that would be a very sad thing to see. I think.
 
 [00:23:35] Art Bell:  
-Well, you know what? I don't have an answer for you, and I hadn't thought about it. I hadn't really thought about it until you called. I let's see. Why would they not? They would certainly. You would think they would report it as an unanswered mystery at the very least. Now they don't have answers yet, and I would suggest that is the reason. But that's usually why politicians don't report something because I have no answers. It's not why the media doesn't. So, damned if I know.
+Well, you know what? I don't have an answer for you, and I hadn't thought about it. I hadn't really thought about it until you called. I let's see. Why would they not? They would certainly. You would think they would report it as an unanswered mystery at the very least. Now they don't have answers yet, and I would suggest that is the reason. But that's usually why politicians don't report something because they have no answers. It's not why the media doesn't. So, damned if I know.
 
 [00:24:07] Caller 3 (Spencer):  
 Well, I'm glad that.

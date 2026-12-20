@@ -88,7 +88,7 @@ This is Brett calling from Plymouth, Ohio.
 Well, welcome to the program.
 
 [00:26:24] Caller 2 (Brett):  
-I used to listen to you on WJR. Now I get now I get you better on 3WE.
+I used to listen to you on WJR. Now I get you better on 3WE.
 
 [00:26:30] Art Bell:  
 Well, that's the reason for it.
@@ -711,7 +711,7 @@ I knew that'd be a good guess.
 You know, even like building these temples and stuff that cost millions of dollars, and like 27 million dollars, and they're only available to church members. You know, they're not available to the general society, and they are very expensive and opulent. You know.
 
 [00:52:21] Art Bell:  
-All right. Well, I guess that is worth chewing over. In other words, the churches with this tax benefit build great empires to God, and they are only accessible to members of the church, or is that true? In Colorado, thousands of people have signed a petition to get on the ballot a measure that would cause churches to begin to have to pay, have to pay taxes, property taxes, just like all the rest of us. Now, it would lower my property tax if churches had to pay if they join the crowd. But then again, the other side of the argument is churches do a lot of beneficial work. They feed the homeless, house them. Maybe there are waiting lists to get on or help. I'm sure that is true. But gee, folks, are you sure you want to pass that particular chore on to the government? Because that is what's going to occur if the churches can no longer do it. It's going to go to the government. It's going to be more power in the hands of the government that y'all say you don't like so much. East of the Rockies, you're on the air. Hello.
+All right. Well, I guess that is worth chewing over. In other words, the churches with this tax benefit build great empires to God, and they are only accessible to members of the church, or is that true? In Colorado, thousands of people have signed a petition to get on the ballot a measure that would cause churches to begin to have to pay taxes, property taxes, just like all the rest of us. Now, it would lower my property tax if churches had to pay if they join the crowd. But then again, the other side of the argument is churches do a lot of beneficial work. They feed the homeless, house them. Maybe there are waiting lists to get on or help. I'm sure that is true. But gee, folks, are you sure you want to pass that particular chore on to the government? Because that is what's going to occur if the churches can no longer do it. It's going to go to the government. It's going to be more power in the hands of the government that y'all say you don't like so much. East of the Rockies, you're on the air. Hello.
 
 [00:53:41] Caller 12:  
 Art, I was just wondering what ever happened with the the parts, the space parts.
@@ -1056,7 +1056,7 @@ I did, and I'm not sorry about it, except now.
 Now I work security work, and you know that's always night work, and yeah, you just get used to it. And anytime you have to, you know, be awake during the day, it just throws you all out of it.
 
 [01:13:07] Art Bell:  
-Does, and there and there are certain there are certain things in your life that must be done during the day. For example, if you've got to deal with an agency like oh I don't know, DMV, Department of Motor Vehicles, or or the tax people, or whoever it would be, you know, something where you must mandatorily be present, say at noon or one o'clock or two o'clock, it's a killer.
+Does, and there and there are certain things in your life that must be done during the day. For example, if you've got to deal with an agency like oh I don't know, DMV, Department of Motor Vehicles, or or the tax people, or whoever it would be, you know, something where you must mandatorily be present, say at noon or one o'clock or two o'clock, it's a killer.
 
 [01:13:33] Caller 18 (Chris):  
 Yeah, court will also tear you up too.
@@ -2127,7 +2127,7 @@ See you later.
 All right.
 
 [01:53:49] Art Bell:  
-Bye. I don't know. For some reason, chupacabra has caught everybody's attention. You know that's almost worth asking about. I mean, I'm not saying it's not real, but it might not be. Something is out there. Something is doing all of this, and yet there is an intense, intense, intense interest in this creature. Why do you suppose that is? Why do we, why do we so like our monsters? We like monsters. Comes from our childhood, days when we used sit around campfire telling each other jokes, scaring people. Like to be scared, they actually like to be scared. Think about it. There's no sun out there now, barely a moon, less than half, not enough light. Nobody would hear you scream. Gives you a little chill, doesn't it? A creature, an ugly, awful, evil-looking creature. And if you download the photograph and take a look at it, you'll see how evil and ugly it is. There's a little part of you that likes being scared, isn't there? When you walk outside, when you pass by those bushes, when you hear a little noise off to the left or right, something that might be preparing to leap out at you. Well, it's not fun then, but it gives you kind of an adrenaline rush, doesn't it? People like to be scared. Wildcard line, you're on the air. Hello.
+Bye. I don't know. For some reason, chupacabra has caught everybody's attention. You know that's almost worth asking about. I mean, I'm not saying it's not real, but it might not be. Something is out there. Something is doing all of this, and yet there is an intense, intense, intense interest in this creature. Why do you suppose that is? Why do we so like our monsters? We like monsters. Comes from our childhood, days when we used sit around campfire telling each other jokes, scaring people. Like to be scared, they actually like to be scared. Think about it. There's no sun out there now, barely a moon, less than half, not enough light. Nobody would hear you scream. Gives you a little chill, doesn't it? A creature, an ugly, awful, evil-looking creature. And if you download the photograph and take a look at it, you'll see how evil and ugly it is. There's a little part of you that likes being scared, isn't there? When you walk outside, when you pass by those bushes, when you hear a little noise off to the left or right, something that might be preparing to leap out at you. Well, it's not fun then, but it gives you kind of an adrenaline rush, doesn't it? People like to be scared. Wildcard line, you're on the air. Hello.
 
 [01:55:23] Caller 35 (Chuck):  
 Radio Free America.

@@ -249,7 +249,7 @@ No, it is not.
 And that's that's all my point. I don't I don't agree with them. I think they're too extreme, but by the same token, I can see what they're responding to. It isn't that they're just responding to thin air.
 
 [00:31:56] Art Bell:  
-That's fair. Is it a is it a circumstance that is going to spiral out of control? I guess is the question. In other words, I've said for a long time that the government, the ATF, the IRS, even the FBI, to a lesser degree, have got some hot dogs in their organization that are doing the kinds of things you talked about,
+That's fair. Is it a circumstance that is going to spiral out of control? I guess is the question. In other words, I've said for a long time that the government, the ATF, the IRS, even the FBI, to a lesser degree, have got some hot dogs in their organization that are doing the kinds of things you talked about,
 
 [00:32:19] Caller 4 (Bill):  
 Right?
@@ -926,7 +926,7 @@ He's always been against the military, and I don't know. You know, like I said, 
 So he doesn't express, for example, against the military. Why? No. No.
 
 [01:15:58] Caller 13:  
-He doesn't. He just won't. He's kind of he's kind of distant from us. I think he's got a new family.
+He doesn't. He just won't. He's kind of distant from us. I think he's got a new family.
 
 [01:16:07] Art Bell:  
 Well, look, I really appreciate your input. I'm I I worry with you about their fate and what they're doing and why they're doing it. The only thing I'm trying to do here, thank you very much for the call, is to get a free to get out some information across the country about what this is and what it isn't. I don't want to see a flashpoint where there otherwise should not be one, and I've been fearing this for a long, long time. You know, something else that would come along that would be like or perceived to be like a Waco. God help us, should there be another Waco, but I don't think that's what this is, and I don't want it to be that. And the only thing that will prevent it from being that is if what's expressed in this letter and you know what's flying around by faxes is generally shown to be, frankly, BS. That the U.S. government with the military, in violation of the U.S. Constitution, is closing in. Blah blah blah. That that kind of talk and that kind of thing is going to cause a sympathetic reaction in, admittedly, a large anti-government group that's out there right now. I know it's there. You know it's there. We all know it's there. And I think only a clear understanding of what they're really about and what's really going on will prevent real trouble. West of the Rockies, you're on the air. Hello.
@@ -1082,7 +1082,7 @@ So, in other words, it may it may sort of fall apart given a little bit of time 
 Well, let’s hope so. I sure hope that it it can be solved peacefully.
 
 [01:27:36] Art Bell:  
-Listen, my friend, thank you for the call, and thank you very much for the information. In this particular situation, I really, really think. that getting the truth out is essential to preventing trouble, and I can tell you right now there are faxes, there are stories that are crossing fax machines and across the internet that are making this group out to be heroic anti-government people deserving of protection, with the entire U.S. armed services closing in on them and all the rest of it. And it's a bunch of baloney, folks. Near as I can tell, it's absolute baloney. So you make up your own mind. You continue to listen to the people that are calling that know about this, and you make up your own mind. If there is a time when there's going to be a conflict. I think this should not be it, and that those who would think of coming to the assistance of this group should think twice and three times before they do it. Pick your cause carefully, gentlemen. The I want to say one other thing. The photographs that we had up yesterday on the internet just had were terrible, and there was a problem in the translation of them going up to the going up to the web page. And I refer now to the Richard Hoagland pictures. And here is one sent to me by fax, “Dear Art, This picture, the one above of an astronaut and what's in the background, and certainly the Zond photographs seem to cry out for an explanation from the never-a-straight-answer boys. I admit I was skeptical, but these are beyond interesting. They are fascinating.” This is from Mike. So we've got the photographs up there correctly now for you to download. And again, I do indeed recommend you see the Zond photographs and several of the others that are up there now. And if you tried them yesterday and had no luck, try them again today because today they've been put up there properly. And I want to thank Keith, who worked damn near all night on it to get it done last night. He runs the web page, and so they're there now. Be my guest and go get him. My web page is art. Excuse me, `www.artbell.com`. That's `www.artbell.com`. West of the Rockies, you're on the air. Hello.
+Listen, my friend, thank you for the call, and thank you very much for the information. In this particular situation, I really, really think. that getting the truth out is essential to preventing trouble, and I can tell you right now there are faxes, there are stories that are crossing fax machines and across the internet that are making this group out to be heroic anti-government people deserving of protection, with the entire U.S. armed services closing in on them and all the rest of it. And it's a bunch of baloney, folks. Near as I can tell, it's absolute baloney. So you make up your own mind. You continue to listen to the people that are calling that know about this, and you make up your own mind. If there is a time when there's going to be a conflict. I think this should not be it, and that those who would think of coming to the assistance of this group should think twice and three times before they do it. Pick your cause carefully, gentlemen. The I want to say one other thing. The photographs that we had up yesterday on the internet just had were terrible, and there was a problem in the translation of them going up to the web page. And I refer now to the Richard Hoagland pictures. And here is one sent to me by fax, “Dear Art, This picture, the one above of an astronaut and what's in the background, and certainly the Zond photographs seem to cry out for an explanation from the never-a-straight-answer boys. I admit I was skeptical, but these are beyond interesting. They are fascinating.” This is from Mike. So we've got the photographs up there correctly now for you to download. And again, I do indeed recommend you see the Zond photographs and several of the others that are up there now. And if you tried them yesterday and had no luck, try them again today because today they've been put up there properly. And I want to thank Keith, who worked damn near all night on it to get it done last night. He runs the web page, and so they're there now. Be my guest and go get him. My web page is art. Excuse me, `www.artbell.com`. That's `www.artbell.com`. West of the Rockies, you're on the air. Hello.
 
 [01:30:15] Caller 16 (Anson):  
 Hi, Art. This is Anson from Missoula.
@@ -1211,7 +1211,7 @@ Yes,
 That chance. There's no way. If they're not one of the two major parties,
 
 [01:36:37] Art Bell:  
-What do you what do you base that on? That's baloney. I mean, look, there are two basic big parties, and people choose to belong for the most part to those two big basic parties, and if there was enough sentiment for somebody to start a third, a third would be there and a third would win. But it doesn't, not because some hidden hand is manipulating the vote, but because that's what the majority of the people choose. I
+What do you base that on? That's baloney. I mean, look, there are two basic big parties, and people choose to belong for the most part to those two big basic parties, and if there was enough sentiment for somebody to start a third, a third would be there and a third would win. But it doesn't, not because some hidden hand is manipulating the vote, but because that's what the majority of the people choose. I
 
 [01:37:05] Caller 18 (Wayne):  
 Wish I could say that I had that much faith in the majority of the people, but I don't.
@@ -1774,7 +1774,7 @@ Okay.
 It goes back. I was one of those fools that jumped on the Perot bandwagon.
 
 [02:04:01] Art Bell:  
-Why do you Why do you think you were a fool?
+Why do you think you were a fool?
 
 [02:04:03] Caller 23:  
 Well, if you let me finish, I'll explain.
@@ -2379,7 +2379,7 @@ Correct. But but the point is, when when you work and you buy into the American 
 Agree.
 
 [02:27:46] Caller 25 (Jim):  
-I said this on a radio out here in L.A. I think it's, I think it's our overwhelming emphasis on money and not on the simple. There's a
+I said this on a radio out here in L.A. I think it's our overwhelming emphasis on money and not on the simple. There's a
 
 [02:27:57] Caller 24 (Bob):  
 Leak in the American ship and our wealth. We're the richest nation in the cosmos, and our wealth is going someplace, but it's not going back to the middle class. That we know.

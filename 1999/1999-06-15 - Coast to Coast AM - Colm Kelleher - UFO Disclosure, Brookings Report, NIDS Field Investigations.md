@@ -437,7 +437,7 @@ I think well, neither NIDS or Robert Bigelow has ever been affiliated with a gov
 You understand why I would ask?
 
 [00:32:44] Colm Kelleher:  
-Oh, I can understand that. Yeah, because we've seen obviously rumors to that effect on the internet. But we are a private research organization, and we're fully funded by Robert Bigelow. We don't have any government grants, or we don't have any. We don't have any ties to the U.S. government whatsoever.
+Oh, I can understand that. Yeah, because we've seen obviously rumors to that effect on the internet. But we are a private research organization, and we're fully funded by Robert Bigelow. We don't have any government grants, or we don't have any ties to the U.S. government whatsoever.
 
 [00:33:03] Art Bell:  
 So now, let's finish up a little bit with the survey. The way it breaks down, as far as first contact is concerned. Oh, by the way, regarding first contact, I just ran a commercial, and it was talking about first contact, and they were nasty little creatures. How much do you think the media? What sort of influence does it have with the various movies that always show aliens? Well, actually, there's two classes. One show them as warm, fuzzy little guys, and the other show them, you know, usually eating people or something awful like that, destroying cities and you know Independence Day that kind of movie.

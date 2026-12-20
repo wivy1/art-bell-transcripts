@@ -127,7 +127,7 @@ Well, you're lucky. They're about gone, and they're going to be a single edition
 Another thing I had mentioned is Major Dames, and you had the repeat. Yes. That was very interesting. Yes. One thing I've noticed on the mailing list that you have on the internet was someone told me that he made a prediction about 1994. There'd be a landing of aliens, and how that didn't happen. He said, you know, they'd land and be.
 
 [00:26:50] Art Bell:  
-No. Wait a minute. Wait a minute. How do you how do you know it didn't happen?
+No. Wait a minute. Wait a minute. How do you know it didn't happen?
 
 [00:26:54] Caller 2:  
 Well, he said he'd be advertising, everyone would know, and.
@@ -267,7 +267,7 @@ Well, there are a lot of cars out there that ought to be crushed.
 Well, but should there be a tremendous economic incentive to government to do that?
 
 [00:31:51] Art Bell:  
-I've got a I've got a neighbor who's got a car that ought to be crushed. I I've got to run. Thank you very much. This car ought to be crushed. Anyway, I understand. Well, as long as they're going to pay for him, I mean, as long as they're not coming with high powered rifles to to clear us to be compounds and big loud speakers and dying rapids and stuff until we give up our cars. First time caller line, you're on the air. Hello. Whoa, hey, let me turn the radio down. Well, good idea.
+I've got a neighbor who's got a car that ought to be crushed. I I've got to run. Thank you very much. This car ought to be crushed. Anyway, I understand. Well, as long as they're going to pay for him, I mean, as long as they're not coming with high powered rifles to to clear us to be compounds and big loud speakers and dying rapids and stuff until we give up our cars. First time caller line, you're on the air. Hello. Whoa, hey, let me turn the radio down. Well, good idea.
 
 [00:32:24] Caller 4:  
 Art.
@@ -998,7 +998,7 @@ I'm writing a book called Dreams, Visions, and Nightmares, and I haven't heard D
 You're going to screen dreams?
 
 [00:54:42] Caller 13:  
-Well, I don't want I don't want dreams like symbolic dreams and stuff. I want real, real vision dreams people have had.
+Well, I don't want dreams like symbolic dreams and stuff. I want real, real vision dreams people have had.
 
 [00:54:52] Art Bell:  
 You mean prophetic dreams?
@@ -2717,7 +2717,7 @@ Listen, I got two things to ask you.
 Okay.
 
 [02:08:18] Caller 42 (Terry):  
-And then I and then I think I know what the object is, but I'll say that for last.
+And then I think I know what the object is, but I'll say that for last.
 
 [02:08:22] Art Bell:  
 All right.

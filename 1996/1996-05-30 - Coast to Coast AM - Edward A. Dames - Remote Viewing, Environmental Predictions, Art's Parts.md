@@ -38,7 +38,7 @@ Yes, sir. They have checked. They did all the tests first on the outside of the 
 I realize that. That's the reason why I was asking about.
 
 [00:15:05] Art Bell:  
-So what do you what do you make out of that now? Linda told me earlier today they're now going to do. I authorized a second destructive test. That's all I'm going to do, and they are going to look for at isotopes. Now I'm not familiar enough with what they're looking at to know what they're looking for, but they are totally puzzled, and so am I.
+So what do you make out of that now? Linda told me earlier today they're now going to do. I authorized a second destructive test. That's all I'm going to do, and they are going to look for at isotopes. Now I'm not familiar enough with what they're looking at to know what they're looking for, but they are totally puzzled, and so am I.
 
 [00:15:27] Caller 1 (Jim):  
 I would imagine too. I am too. I know a little bit about chemistry. The other thing I was wanting to comment on was about the chupacabra.
@@ -211,7 +211,7 @@ Yeah. Speak. All right. Well, that's good. Now, now it's time to talk.
 Okay.
 
 [00:32:20] Art Bell:  
-What is your What is your first name?
+What is your first name?
 
 [00:32:22] Caller 4 (Corey):  
 My name's Corey.
@@ -570,7 +570,7 @@ No, no. The answer is no. I wouldn't be talking to you on the phone. When I spea
 God, what what advice do you give to individuals if somebody called you and said, " All right, I believe you. All this is going to happen. I think you're right. What can I do?
 
 [01:12:45] Edward A. Dames:  
-All right, you need to move to a cold climate. Colder the better. Here are the parameters. Cold climates will will stay the introduction of tropical diseases. African equine encephalitis, chickenpox, Ebola, a number of other orphan diseases are are tropical and they can't mutate fast enough to become other than latent in cold weather. So cold climates they are are very will will be of survival value as well as presenting the opportunity for fresh water. Snowpacks have lots of have lots of fresh water. So that's that's one thing. The winds that will be predominant in the mid latitudes of the earth mostly are going to be very high. So if you could build underground or be in extremely solid structures, that that will be necessary. Food will be a real problem, a very very serious problem. And
+All right, you need to move to a cold climate. Colder the better. Here are the parameters. Cold climates will will stay the introduction of tropical diseases. African equine encephalitis, chickenpox, Ebola, a number of other orphan diseases are are tropical and they can't mutate fast enough to become other than latent in cold weather. So cold climates they are are very will will be of survival value as well as presenting the opportunity for fresh water. Snowpacks have lots of fresh water. So that's that's one thing. The winds that will be predominant in the mid latitudes of the earth mostly are going to be very high. So if you could build underground or be in extremely solid structures, that that will be necessary. Food will be a real problem, a very very serious problem. And
 
 [01:13:46] Art Bell:  
 So, in other words, store food.

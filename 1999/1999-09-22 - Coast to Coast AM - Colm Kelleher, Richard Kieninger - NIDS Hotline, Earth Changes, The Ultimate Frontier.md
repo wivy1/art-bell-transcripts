@@ -546,7 +546,7 @@ It's like the kindergarten of the cosmos.
 Right? And human spirits are created in the image of the creators, as to the extent of the mental powers that they have.
 
 [01:04:48] Art Bell:  
-Well, wait a minute. Wait a minute. The creators? That was plural. Who do you believe?
+Well, wait a minute. Wait a minute. The creators? That was plural.
 
 [01:04:53] Richard Kieninger:  
 I said plural.

@@ -1102,7 +1102,7 @@ Right. Right. And that you know there are journals, and so other scientists that
 Right.
 
 [01:15:09] Claude Swanson:  
-And the same subject has been studied by von Reichenbach, who was a German chemist back in the 1850s, who had sensitive looking at some of these things with her eyes after having a couple of hours of dark adaptation, and they could see the light coming from the subtle energy and describes how it flows. And it's just really valuable treasure troves of information from some of these sources. Another one was the famous water wizard, Viktor Schauberger.
+And the same subject has been studied by von Reichenbach, who was a German chemist back in the 1850s, who had sensitives looking at some of these things with their eyes after having a couple of hours of dark adaptation, and they could see the light coming from the subtle energy and describes how it flows. And it's just really valuable treasure troves of information from some of these sources. Another one was the famous water wizard, Viktor Schauberger.
 
 [01:15:57] Art Bell:  
 Okay, Dr. Swanson, welcome back.
@@ -1540,7 +1540,7 @@ Yeah.
 This John of God thing is, and so tell me about it.
 
 [01:44:58] Claude Swanson:  
-Well, I have not been to him myself. I have a couple of good friends who have been down there. One has been down there twice, and you know, but he's a man who basically, you know, he puts all of this paranormal stuff in a way; it becomes like child's play. He actually is taken over. And here I'm speaking not as a scientist, but just by the reports. But again, I find them very credible. It's the sort of thing if you just sort of heard about him and didn't have anything else to go by, you might say this is impossible.
+Well, I have not been to him myself. I have a couple of good friends who have been down there. One has been down there twice, and you know, but he's a man who basically, you know, he puts all of this paranormal stuff in a way; it becomes like child's play. He actually is taken over. And here I'm speaking not as a scientist, but just by the reports. But again, I find him very credible. It's the sort of thing if you just sort of heard about him and didn't have anything else to go by, you might say this is impossible.
 
 [01:45:30] Art Bell:  
 Well, tell me something about this, John of God. What are the claims that are made, and what's proof?

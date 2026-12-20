@@ -356,7 +356,7 @@ The one who you said was hiding out behind the
 Washer.
 
 [00:49:58] Caller 5 (Sean):  
-What you need to do is you need to you need to get a can of tuna and open it up and place it in front of the refrigerator. And you have other cats, right?
+What you need to do is you need to get a can of tuna and open it up and place it in front of the refrigerator. And you have other cats, right?
 
 [00:50:06] Art Bell:  
 Oh, he's eating.
@@ -404,7 +404,7 @@ I just thought I'd bring something to your attention. I can't call on east of th
 Oh well, then you'll be able to call on west of the Rockies.
 
 [00:52:18] Caller 6:  
-Even though I'm even though I'm east of the Rockies.
+Even though I'm east of the Rockies.
 
 [00:52:20] Art Bell:  
 Ah yes.
@@ -602,7 +602,7 @@ Oh yeah, yeah. After traveling around, I just learned how to use it about a mont
 Well, it's finally getting to the point where you don't have to be.
 
 [01:08:54] Caller 9 (Lauren):  
-Yeah, I had a sort of a what if to give you. All right. I've been taking an astronomy course here, and one of the things the teacher mentioned it was sort of a sort of a gut wrenching thing to think about.
+Yeah, I had a sort of a what if to give you. All right. I've been taking an astronomy course here, and one of the things the teacher mentioned it was sort of a gut wrenching thing to think about.
 
 Instead of Hale-Bopp coming by and taking a piece out of us, what if a star nearby went supernova, like within fifty to twenty-five parsec.
 
@@ -1850,7 +1850,7 @@ Well, just the fact that there's been the dearth in the week preceding it, or si
 I believe that.
 
 [02:18:18] Caller 28 (Mitch):  
-And I've got a rage. I'm telling you, it's building up, and I can be a whirlwind. If this is if this is downplayed, I mean, this is momentous stuff. It's big, and if they try to sluff it off, I mean, this I rank this right up there with fire, the wheel. I mean, you know, don't you?
+And I've got a rage. I'm telling you, it's building up, and I can be a whirlwind. If this is downplayed, I mean, this is momentous stuff. It's big, and if they try to sluff it off, I mean, this I rank this right up there with fire, the wheel. I mean, you know, don't you?
 
 [02:18:36] Art Bell:  
 Yes, I do. If in other words, if the information is accurate, and I think there is at least enough substance to demand it be examined, then yes, it is that big a story. I am not. I have no. I'm not a scientist, and I listen as you do to Richard, but he's got an awful lot behind him.

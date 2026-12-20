@@ -1743,7 +1743,7 @@ It's pretty much accepted as common knowledge that the Earth revolves around the
 Yes, it was thought that everything revolved about us.
 
 [01:53:39] Caller 7 (John):  
-And Galileo, I'm sure, if he were alive, would attest to that fact. But that being said, why did not- did that not set a precedent in the scientific community to how little we know about this universe? And from what I've heard Bonnie describe tonight, it just sounds like just yet another frontier that could probably teach us so much, and we have so much to learn about. Why would there- You think the scientific community would be chomping at the bit to go down there and find out and discover and explore?
+And Galileo, I'm sure, if he were alive, would attest to that fact. But that being said, why did that not set a precedent in the scientific community to how little we know about this universe? And from what I've heard Bonnie describe tonight, it just sounds like just yet another frontier that could probably teach us so much, and we have so much to learn about. Why would there- You think the scientific community would be chomping at the bit to go down there and find out and discover and explore?
 
 [01:54:13] Art Bell:  
 I couldn't agree more.

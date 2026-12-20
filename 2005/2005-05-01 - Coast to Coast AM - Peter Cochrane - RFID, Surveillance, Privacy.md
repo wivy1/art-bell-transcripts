@@ -162,7 +162,7 @@ Hi, Art.
 Hi.
 
 [00:29:57] Caller 4:  
-First thing that 12-year-old before he explains it to us, maybe you should explain it to the president. After that, that girl you had on about the, you know, the girl that had was talking about her near-death experience.
+First thing that 12-year-old before he explains it to us, maybe he should explain it to the president. After that, that girl you had on about the, you know, the girl that had was talking about her near-death experience.
 
 [00:30:12] Art Bell:  
 Ah, which one?

@@ -881,7 +881,7 @@ Okay. In its essence, of course, they have dates that they've established. They'
 Right.
 
 [00:50:53] Stuart H. Rodman:  
-Well, if only that were the case, we'd all be a lot happier. Computers are kind machines, but think of a computer. It's sort of big; you can see it. They're put in places where people will see them because they have keyboards, they have monitors. In other words, they're built and designed for access by human operators. Now, the computers. This may be somewhat in controversy. NERC says, though, that in the electric power grid, surprisingly enough, computers play only a very small role, and they're fairly confident that the computer problems-I'm speaking about computer problems specifically-will, in all likelihood, be resolved in advance of the-
+Well, if only that were the case, we'd all be a lot happier. Computers are kind of warm and fuzzy in a way. Granted, they're certainly machines, but think of a computer. It's sort of big; you can see it. They're put in places where people will see them because they have keyboards, they have monitors. In other words, they're built and designed for access by human operators. Now, the computers. This may be somewhat in controversy. NERC says, though, that in the electric power grid, surprisingly enough, computers play only a very small role, and they're fairly confident that the computer problems-I'm speaking about computer problems specifically-will, in all likelihood, be resolved in advance of the-
 
 [00:51:41] Art Bell:  
 Did you hear Kathy from Woodbridge, New Jersey, who called last hour?
@@ -2645,7 +2645,7 @@ Well, either they're thick or they're outright stupid.
 Of course, Australia has suffered in certain portions of Australia gigantic long-term power outages. Wasn't there a big problem in Perth?
 
 [02:29:15] Caller 18 (Ross Dowe):  
-Power outages there, but Australians are used to power outages. We're a fairly versatile sort of population. We come from a descendancy from hard times. We came, our forefathers came to this country, and we had to learn to make our own things. So we're much more apt at making and applying our minds and hands to getting on with life than, say, a more advanced civilization or whatever, such as the United States, who's more reliant upon the infrastructure. Australians really aren't that reliant. We're not that centralised. So we, you probably have a completely different mindset here, and I think you'll probably find a lot of people would clap their hands in great laughter if the system went down.
+Yes, there has been power outages there, but Australians are used to power outages. We're a fairly versatile sort of population. We come from a descendancy from hard times. We came, our forefathers came to this country, and we had to learn to make our own things. So we're much more apt at making and applying our minds and hands to getting on with life than, say, a more advanced civilization or whatever, such as the United States, who's more reliant upon the infrastructure. Australians really aren't that reliant. We're not that centralised. So we, you probably have a completely different mindset here, and I think you'll probably find a lot of people would clap their hands in great laughter if the system went down.
 
 [02:30:06] Art Bell:  
 Really?
@@ -2807,7 +2807,7 @@ Right. To steer clear of that.
 Well, I mean, to have some money around.
 
 [02:38:58] Caller 20 (Troy):  
-Right. Okay. Another for you is, I haven't. I just started listening to your show again, probably about oh, about a month ago. My mother's an avid listener. She's listening right now, as a matter of fact. She's on the computer.
+Right. Okay. Another question for you is, I just started listening to your show again, probably about oh, about a month ago. My mother's an avid listener. She's listening right now, as a matter of fact. She's on the computer.
 
 [02:39:14] Art Bell:  
 Hello, mom.
@@ -3011,10 +3011,10 @@ And doggone it. You know what that's going to do to the internet? Though it's re
 We're going to find out.
 
 [02:47:55] Caller 22:  
-Remove the last barrier to total commercialization TV commercials online.
+If you remove the last barrier to total commercialization of the internet, you're going to have TV commercials online.
 
 [02:48:01] Art Bell:  
-Well, that's what I'm sure they're hoping for. Look, think of the millions of channels that would be available once there's enough bandwidth.
+Well, that's what I'm hoping for. Look, think of the millions of channels that would be available once there's enough bandwidth.
 
 [02:48:11] Caller 22:  
 Well, yeah, I look at it this way. We're just happy that one of the big phone companies up here just got a new fiber optics cable in between Seattle and Anchorage.

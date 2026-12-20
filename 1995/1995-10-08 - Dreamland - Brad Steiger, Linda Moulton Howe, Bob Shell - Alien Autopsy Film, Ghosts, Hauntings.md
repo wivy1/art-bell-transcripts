@@ -603,7 +603,7 @@ Yes, I had. Yes, I had, and I have learned to be circumspect since I was young. 
 There was this one, the house again. Originally, the police asked us to investigate at the time, because so many phenomena. This was a marvelous home, beautiful home in which a former local politician had lived, and when he passed away, his two maiden daughters lived there until their death. But several people had seen every night from the field in which the old stables had been, Papa would materialize, walk across the lawn and into the house, and then you could hear the daughters talking to Papa. I mean, he would come back each night to them who now were getting up in years themselves. I suppose to them they simply went back in time, and it was Papa coming in from checking the horses and having a normal evening with them. So we investigated. The caretaker was very cooperative. The police officer who had put me onto the case, you know, was a good friend. He'd taken crop circle pictures for me. He'd taken from. He was the eye in the sky. Sure. The traffic airplane cop.
 
 [00:46:43] Art Bell:  
-Yes.
+Yes, of course.
 
 [00:46:43] Brad Steiger:  
 The eye in the sky.

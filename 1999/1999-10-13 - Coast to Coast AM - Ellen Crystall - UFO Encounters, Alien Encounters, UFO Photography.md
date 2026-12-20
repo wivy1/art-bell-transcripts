@@ -2337,7 +2337,7 @@ Yeah.
 No, now come on, now you're telling me essentially you've got enough to write another book.
 
 [03:03:14] Ellen Crystall:  
-I have enough, yeah, for enough.
+I have enough, yeah, for another book.
 
 [03:03:16] Art Bell:  
 Well, so then there's got to be, well, then there's got to be a lot more.

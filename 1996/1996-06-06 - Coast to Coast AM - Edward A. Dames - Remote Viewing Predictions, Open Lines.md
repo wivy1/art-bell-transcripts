@@ -560,7 +560,7 @@ Major, as you as all right, as you look ahead, this grim outlook. Can you tell h
 We've looked out in the out years pretty far, and in fact, we did a study for the Institute of for the Human Potential Foundation in Washington D.C. a number of years ago. Psi Tech did this study, and as a result of that, saw that these effects last quite a while. But I'm not ready to put timelines on it yet. I will say, however, that the effect that we're beginning to experience now started about a year ago, and they're going to become catastrophic sooner than we think. In ballpark, I'd say four and a half to six years max. That's when people will spend a lot of time indoors.
 
 [00:54:19] Art Bell (recording):  
-There's a lot of there's a lot of people out there who would say this is just sort of millennium madness. Not so, huh?
+There's a lot of people out there who would say this is just sort of millennium madness. Not so, huh?
 
 [00:54:28] Edward A. Dames (recording):  
 I would like. I mean, it's very attractive for all of us to think that, and I'm not here trying to fuel any paranoia. But it's more than millennial madness. I kind of I think that maybe the Bible pinned it down and that's we're it called it right years ago.
@@ -1463,7 +1463,7 @@ His sources, I'm going to try to find out. But he said the reason that they sent
 I don't. So what do they expect that the chupacabra will eat enough Puerto Ricans of the right ideological bent that nobody will vote for it?
 
 [01:37:13] Caller 19:  
-No, well the whole thing is is that I was telling him that we have it out we have it out here, and I didn't mention anything about it to him. You know, as far as what he knew about it.
+No, well the whole thing is is that I was telling him that we have it out here, and I didn't mention anything about it to him. You know, as far as what he knew about it.
 
 [01:37:24] Art Bell:  
 Now let me ask you this.

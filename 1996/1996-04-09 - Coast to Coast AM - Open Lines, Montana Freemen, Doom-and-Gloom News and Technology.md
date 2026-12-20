@@ -2200,7 +2200,7 @@ Now, now that's a good possibility. That's a good possibility. We are progressin
 I'm not sure the social structure or change is keeping up with the change in technology.
 
 [02:18:04] Caller 37:  
-Well, no, no, I agree with you there. The more I look around, the more I look around at human societies, I'm more and more convinced that we're not as far from the cave dwelling ancestors that we socially spring forth from. Yeah, socially.
+Well, no, no, I agree with you there. The more I look around at human societies, I'm more and more convinced that we're not as far from the cave dwelling ancestors that we socially spring forth from. Yeah, socially.
 
 [02:18:21] Art Bell:  
 All right, sir. Thank you very much for the call, and have a good morning. Again, let me go to my international line. You're on the air. Good morning.
@@ -2571,7 +2571,7 @@ And you know if windows would fog up, you know your mirrors in the bathroom woul
 Sure.
 
 [02:34:59] Caller 42:  
-She would come out of the out of the bathroom out of out of the shower and the window would be. I don't remember exactly how she put it, but it wouldn't be totally fogged over. It would be like there would be sections of it that would be fogged, and they couldn't explain this. They had, know, she would. It was either to the point where it wasn't foggy, and she would go do something and come back, and it would be foggy.
+She would come out of the bathroom out of out of the shower and the window would be. I don't remember exactly how she put it, but it wouldn't be totally fogged over. It would be like there would be sections of it that would be fogged, and they couldn't explain this. They had, know, she would. It was either to the point where it wasn't foggy, and she would go do something and come back, and it would be foggy.
 
 [02:35:22] Art Bell:  
 Yeah.

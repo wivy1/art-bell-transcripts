@@ -579,7 +579,7 @@ Oh yes.
 Yeah. Well, these people-they don't believe that they're Americans, and they haven't given their consent to be governed, and they don't think-they think that they have a right not to be governed until they give their consent. So I think that what we should do is have Congress declare their property to be foreign soil and declare war on them.
 
 [00:49:13] Art Bell:  
-Why would you want to, in effect, cede the sovereignty of this country to a bunch of a bunch of jerks?
+Why would you want to, in effect, cede the sovereignty of this country to a bunch of jerks?
 
 [00:49:26] Caller 8 (Robert):  
 Well, it would be over in a short time. They'd have to.
@@ -1017,7 +1017,7 @@ Hi, Art. This is Tom from Phoenix.
 Hi, Tom.
 
 [01:08:51] Caller 13 (Tom):  
-Yeah, I was calling in regards to the in regards to the acceptance of alien cultures coming into, as far as that's concerned, I think right now you're right as far as people not accepting it.
+Yeah, I was calling in regards to the acceptance of alien cultures coming into, as far as that's concerned, I think right now you're right as far as people not accepting it.
 
 [01:09:12] Art Bell:  
 Well, let's let's test you a little bit. Let's say I'm an alien, the lead-I'm, I'm the leader of the leadership of a large number of ships, and I come to Earth, and I land, and I say, "Well, we've got news for you. We we've figured out. We think you're ready. We are your creators. We created you. We did a lot of DNA work, which we continue to monitor and do today, and we created you. There is not, as you understand it, a god other than us-you know, the gray guys here-we did the work. We are your fathers and mothers." Now, how do you think that news would be greeted?
@@ -1676,7 +1676,7 @@ Well, I'm not aware that Dr. Kevorkian specifically has actually taken anyone's 
 Well, let's not be silly.
 
 [01:57:06] Caller 23 (John):  
-Let's face the fact. And I don't think I don't think my statements are is silly.
+Let's face the fact. And I don't think my statements are is silly.
 
 I think my statement reflects facts. And I think if you will look at the record of trials that have been forced upon Doctor Kevorkian, every jury that has sat in judgment upon this man has agreed with me.
 
@@ -1735,7 +1735,7 @@ Well, when he executes people, he doesn't execute as a people sitting on death r
 It was my understanding, sir, that the founder of your religion admonished people not to sit in judgment on others.
 
 [01:59:41] Caller 22 (Dave):  
-Well, you know, like the people say, these people judge. The word judges. A lot of a lot of energetic energetically believing Christians really choose, and it's already been mentioned on this radio show tonight already, choose to spend their lives pointing fingers. No, the word judges. The word says, "Do not commit murder. Do not commit adultery, so on and so forth." The Ten Commandments, you know, and it says, "Do not murder." And what does murder mean to you? Does that mean, under certain circumstances, it's okay to kill somebody? But according to what you think your philosophy is on it, or how do you feel? You either take it for what it says, or you disregard it altogether.
+Well, you know, like the people say, these people judge. The word judges. A lot of energetic energetically believing Christians really choose, and it's already been mentioned on this radio show tonight already, choose to spend their lives pointing fingers. No, the word judges. The word says, "Do not commit murder. Do not commit adultery, so on and so forth." The Ten Commandments, you know, and it says, "Do not murder." And what does murder mean to you? Does that mean, under certain circumstances, it's okay to kill somebody? But according to what you think your philosophy is on it, or how do you feel? You either take it for what it says, or you disregard it altogether.
 
 [02:00:23] Caller 23 (John):  
 My conscience tells me not to murder, and I and I expect never that I should murder.

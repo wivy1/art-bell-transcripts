@@ -833,7 +833,7 @@ Well, I say yes. It's an issue, but it's not a big one right now. I guess foreig
 How about the free flow of information? Is that a major issue?
 
 [01:07:27] Art Bell:  
-Well, we have it here. Oh yeah, it may be it may be an issue in Canada.
+Well, we have it here. Oh yeah, it may be an issue in Canada.
 
 [01:07:33] Caller 20:  
 Well, I'm talking about a friend of mine a few years ago told me about UFOs and all these various groups like the Bilderbergers and the Masonic Lodge and all that. And he said the information is repressed, basically in referring to the three major networks, a CBS, NBC, and whatever ABC. Do you think there's a lightening up? Not necessarily a free flow of info, but is the valve open, or the three major networks going to be carrying studies of the Chupacabra and stuff like that?
@@ -2256,7 +2256,7 @@ Oh, good. My wife and I picked up a stray kitty where I used to work up at the l
 No, that's the first thing we did, sir, and then he has already begun the shots.
 
 [02:29:04] Caller 48 (Charlie):  
-Oh, good, good, good. Yeah, because I because we picked up a stray kitty and unfortunately she tested positive, but the doctor said she's very healthy and she's putting on weight, so we shouldn't have to worry as long as She gets past her first year. By the way, this is Charlie. I'm in Phoenix, and it was just a couple of things I wanted to I wanted to mention. You mentioned about Bill Clinton being a compromiser, and I agree he is a compromiser. I think 1960 style liberalism is a dead horse. Quite frankly.
+Oh, good, good, good. Yeah, because I because we picked up a stray kitty and unfortunately she tested positive, but the doctor said she's very healthy and she's putting on weight, so we shouldn't have to worry as long as She gets past her first year. By the way, this is Charlie. I'm in Phoenix, and it was just a couple of things I wanted to mention. You mentioned about Bill Clinton being a compromiser, and I agree he is a compromiser. I think 1960 style liberalism is a dead horse. Quite frankly.
 
 [02:29:32] Art Bell:  
 Well, so does he.
@@ -2307,7 +2307,7 @@ Ah, exactly, and that's what we're going to do. We'll pull in the the ship. I'm 
 Oh, wonderful. You'll love it.
 
 [02:31:04] Art Bell:  
-At any rate, so you're over there on you're over there on a combination of business and pleasure. Is that correct?
+At any rate, so you're over there on a combination of business and pleasure. Is that correct?
 
 [02:31:09] Caller 49:  
 Yes.

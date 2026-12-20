@@ -389,7 +389,7 @@ We would try.
 Uh huh. He has been, and I will ask you about yourself, Mr. Sagan, Doctor Sagan has been at times seemingly rather unfriendly to the UFO crowd.
 
 [00:51:35] Richard Berendzen:  
-Oh, I think that's I think that's true. I mean, I don't know whether he's unfriendly, but he certainly is not accepting to of UFOs, and I think that's true of most astronomers, actually. and I don't personally believe in UFOs. I do believe that there are things sighted in the sky which people don't understand.
+Oh, I think that's true. I mean, I don't know whether he's unfriendly, but he certainly is not accepting to of UFOs, and I think that's true of most astronomers, actually. and I don't personally believe in UFOs. I do believe that there are things sighted in the sky which people don't understand.
 
 [00:51:54] Art Bell:  
 Unidentified.
@@ -566,7 +566,7 @@ I'm in Honolulu, Hawaii. My name's Jerry.
 Hi, Jerry.
 
 [01:09:54] Caller 3 (Jerry):  
-Yeah, Doctor, you just hit just about on the question I was going to ask. Why don't we take when we know some of these asteroids and these comets are coming by in our close in our proximity? Why don't we hitch a ride on these asteroids or comets with a beeping device or some type of sensor device that can send back data to the United to the United States to the world to us here on their travels?
+Yeah, Doctor, you just hit just about on the question I was going to ask. Why don't we take when we know some of these asteroids and these comets are coming by in our close in our proximity? Why don't we hitch a ride on these asteroids or comets with a beeping device or some type of sensor device that can send back data to the United States to the world to us here on their travels?
 
 [01:10:21] Richard Berendzen:  
 Actually, that's a that's a really a very good point, Jerry. And indeed, we intend to do that. And one of the things which is on the drawing board to do early in the next century is to send a craft. Think about this; it's really the stuff of romance to fly alongside a comet. A comet, as you know, is this iceberg which is in orbit around the sun. And as it approaches the sun, it begins to defrost and forms this long filamentary tail, which can stretch tens of millions of miles. Well, we flew through Halley's comet in 1986, or rather, the Europeans did. But this would give us a case, a chance, actually, to fly along with it throughout its entire course. We have just not yet studied very well these near Earth passing objects, and we really should because it's a terrific opportunity, and they could be life threatening as well as life giving. Some of the organic material in your body came from comets that fell on Earth, and the next time you get a drink of water, ask yourself where did the water come from, and you say, well, it came from the reservoir. Yeah, and where did it come from? Well, it came from the rain, and where did it come from? What came from volcanoes that blew it out of the center of the Earth? But where did it come from? Well, we think about. You know, like much of it, in fact, came from comets falling on Earth,

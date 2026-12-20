@@ -104,12 +104,27 @@ I'm surprised Zahi didn't do his usual. You know, it's illegal to take things li
 That was how I hooked him. Somebody stole it 3,000 years ago. The Mayraps was in trouble. Yeah, what's your reason for that, dude? Oh yeah, they put it on the website. You know what, Art? I was just, you know how I am about Egypt. Yeah. I saw Zahi, because I have a pushy barrel, I saw Zahi fight in the Congress to put the capstone on. I saw him fight to put it on. There's some big news coming here. Are you going to get it? This is the biggest stuff. Ben is guaranteed they will not put the capstone.
 
 [00:08:06] Art Bell:  
-You're telling us now. Right now. Plan to put the gold capstone on midnight December 31st, Egyptian time. Is now not going to happen. Not going the opposition?
+You're telling us now, right now, the plan to put the gold capstone on midnight December 31st, Egyptian time, is now not going to happen?
 
-[00:08:21] Dannion Brinkley:  
-Zahi was fighting to get it put on.
+[00:08:14] Dannion Brinkley:  
+Not going to happen.
+
+[00:08:16] Art Bell:  
+You know this for sure?
+
+[00:08:17] Dannion Brinkley:  
+Absolutely. They haven't even announced it.
+
+[00:08:21] Art Bell:  
+Oh, my God. What stopped it?
 
 [00:08:46] Art Bell:  
+But what is the opposition?
+
+[00:08:48] Dannion Brinkley:  
+Zahi was fighting to get it put on.
+
+[00:08:50] Art Bell:  
 I know. What is the opposition saying? Why are they not doing it? Why will they not allow it?
 
 [00:08:55] Dannion Brinkley:  
@@ -494,7 +509,7 @@ Speaking of Christmas, this ad that you did, I'd like to ask everybody who liste
 Well, and let's make that.
 
 [00:34:17] Dannion Brinkley:  
-Oh yeah, there's no question about it. The other thing is, I'd like to say this: that absolutely unequivocally, there were existences and civilizations before this that himself. For me, Art, the sheer fact that this is a thousand years, and it is built as a temple site, these rooms, and it has these historical things gathered from everywhere. It's Ruskin, from Ireland, Celtic. The Celtic one appears to be the most modern by looking at the text or the way they design the letters in the language. Yes. But the Hebrew is ancient. And the hieroglyphics are ancient. And then there capstone is a machine, and I know this. And why the capstone was supposed to put on at this particular point is because of the solar storms. It would take that electromagnetic energy, diffuse it back into the world, and let it create a pure energy. So as the shift comes, it would be easier or more balanced and harmony in control the solar storms. That's what it was about. Somebody knows that.
+Oh yeah, there's no question about it. The other thing is, I'd like to say this: that absolutely unequivocally, there were existences and civilizations before this one. And that capstone is a machine, and I know this. And why the capstone was supposed to put on at this particular point is because of the solar storms. It would take that electromagnetic energy, diffuse it back into the world, and let it create a pure energy. So as the shift comes, it would be easier or more balanced and harmony in control the solar storms. That's what it was about. Somebody knows that.
 
 [00:35:01] Art Bell:  
 That could easily be true. I don't discount that thought at all. And the sun has an effect on our weather, which has an effect on the shifts that occur. It all works together. Now, let me turn to Robert for a second. Robert, what are your? You have a late publication, don't you? Two, two. What are they?
@@ -554,7 +569,7 @@ What I think about it, Art, I don't know. Atlantis had to go in this last day, a
 Well, if we were asking our friend in Egypt, he would say, "Of course not."
 
 [00:38:51] Dannion Brinkley:  
-Yeah, I mean, we're going to have to go find somebody that's been dead for a thousand years to lock him up for stealing that artifact. Yeah, and he's going to prove that is one piece that is it's Greek. There's almost Mesopotamian, and the inscription in it is Assyrian.
+Yeah, I mean, we're going to have to go find somebody that's been dead for a thousand years to lock him up for stealing that artifact. Yeah, and he's going to prove that himself. For me, Art, the sheer fact that this is a thousand years, and it is built as a temple site, these rooms, and it has these historical things gathered from everywhere. Etruscan, from Ireland, Celtic. The Celtic one appears to be the most modern by looking at the text or the way they design the letters in the language. Yes. But the Hebrew is ancient. And the hieroglyphics are ancient. And then there is one piece that is it's Greek. There's almost Mesopotamian, and the inscription in it is Assyrian.
 
 [00:39:36] Art Bell:  
 Unless you're willing to speculate about the Atlantean culture or a hoax, then you're lost. I mean, there's no way to explain. There is no way to explain how these things could end up in Middle America. Is there more to be yet excavated, Robert?

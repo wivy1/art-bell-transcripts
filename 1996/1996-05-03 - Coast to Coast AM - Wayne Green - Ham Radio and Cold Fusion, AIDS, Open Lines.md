@@ -2263,7 +2263,7 @@ No, we weren't.
 You were not successful. No one was. Oh no!
 
 [01:57:43] Caller 9:  
-Wait, we need no one. Someone at Los Alamos that claimed they did, but no one was. It's all. Oh, a number of a number of places did succeed. It's all smoke and mirrors. It's all smoke and mirrors. It is all smoke and mirrors. Yes, I know. I've heard that from John Huizinga, broadcaster. No, you would be dead if you had one watt of power from neutrons.
+Wait, we need no one. Someone at Los Alamos that claimed they did, but no one was. It's all. Oh, a number of places did succeed. It's all smoke and mirrors. It's all smoke and mirrors. It is all smoke and mirrors. Yes, I know. I've heard that from John Huizinga, broadcaster. No, you would be dead if you had one watt of power from neutrons.
 
 [01:58:02] Art Bell:  
 All right, all right. Hold it, folks. Let's take this one at a time. He says, if you had one watt, that you would generate a tremendous
@@ -2314,7 +2314,7 @@ Nobody said they were getting nuclear energy.
 Then it's not fusion. Then it's not cold fusion.
 
 [02:00:18] Wayne Green:  
-So why do you want to argue about this coast to coast with me on the telephone? Because you're saying why don't you why don't you at least read the magazine and get the information? I'm not going to buy your magazine because okay, well then you don't want to know. Oh, I
+So why do you want to argue about this coast to coast with me on the telephone? Because you're saying why don't you at least read the magazine and get the information? I'm not going to buy your magazine because okay, well then you don't want to know. Oh, I
 
 [02:00:31] Caller 9:  
 Do know.

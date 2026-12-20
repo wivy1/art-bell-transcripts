@@ -928,7 +928,7 @@ Right.
 But his idea and his idea of hell was tame for me.
 
 [00:55:59] Art Bell:  
-Tame compared to what you saw.
+Tame compared to what you saw?
 
 [00:56:00] Sarah:  
 Tame compared to what I saw, yes.
@@ -1519,7 +1519,7 @@ Oh, let me tell you this, Art. When I was going through this time in my life, I 
 No, I do understand.
 
 [01:34:07] Jeffrey Long:  
-Yeah, I appreciate that. This is what I was going through at this time in my life. Well, I was out at a national meeting, and it was quite away from where I was practicing at that point in time. But at that point, I had this incredible dream. It was the last day of the meeting that I was at, and prior to going to bed that night, I turned the alarm clock ahead by about 15 minutes to time that the clock had never been set at any time prior to that week. So it was fun. This was a sort of a the first time I was going to get up this late in the day, but I thought I needed the rest. I was just so tired and worn out and kind of recovering from the incredible life stress I was going through. So I went ahead and did that, and I fell asleep. Well, I went through this incredible series of dissociative images in the dream. I felt that I had a patient had died as a result of my failure. I felt that I had seen myself in a newspaper ad as someone who had had died, and perhaps as consequence of stress. But the real kicker, if you will, at the end of this dream, I was standing in a living room in my home, looking off towards a wall, and right there I saw a huge glowing one of light. It was the shape of a one, little curly Q at the top. You know what I'm talking about?
+Yeah, I appreciate that. This is what I was going through at this time in my life. Well, I was out at a national meeting, and it was quite away from where I was practicing at that point in time. But at that point, I had this incredible dream. It was the last day of the meeting that I was at, and prior to going to bed that night, I turned the alarm clock ahead by about 15 minutes to time that the clock had never been set at any time prior to that week. So it was fun. This was a sort of a the first time I was going to get up this late in the day, but I thought I needed the rest. I was just so tired and worn out and kind of recovering from the incredible life stress I was going through. So I went ahead and did that, and I fell asleep. Well, I went through this incredible series of dissociative images in the dream. I felt that a patient had died as a result of my failure. I felt that I had seen myself in a newspaper ad as someone who had died, and perhaps as a consequence of stress. But the real kicker, if you will, at the end of this dream, I was standing in a living room in my home, looking off towards a wall, and right there I saw a huge glowing one of light. It was the shape of a one, little curly Q at the top. You know what I'm talking about?
 
 [01:35:20] Art Bell:  
 No, but I'm visualizing.
@@ -1573,7 +1573,7 @@ Yeah.
 Then there's one more thing, and that, of course, is. Sarah went flatlined five times. You had your experience in a dream, or maybe not. I mean, I've. I don't know if you want to call it a dream.
 
 [01:42:31] Jeffrey Long:  
-Maybe we should define what a near-death experience.
+Maybe we should define what a near-death experience is.
 
 [01:42:33] Art Bell:  
 Maybe we should. Yeah.

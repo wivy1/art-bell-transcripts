@@ -656,7 +656,7 @@ Yes. Another witness, we believe Jesse Marcel saw the bodies. That's another new
 Well, if if so, did he describe that to his son? Because I've interviewed on a number of occasions his son, and he never
 
 [01:14:13] Tom Carey:  
-No. We got we got the information from a third party, and the information was that Jesse told them that they reminded him of white rubbery figures. Now, to me, that means something like either the Pillsbury Doughboy or the Michelin Man, but white rubbery figures. And someone else, oh, another witness by the name of Marion Magruder, an Air Force pilot, night fighter pilot in World War II, described them. He saw them at Wright Patterson Air Force Base in late July, 1947, with the Air War College class. He just just described them as squiggly, so those are some of the descriptions. But they three and a half to four feet tall is pretty much described by everybody.
+No. We got we got the information from a third party, and the information was that Jesse told him that they reminded him of white rubbery figures. Now, to me, that means something like either the Pillsbury Doughboy or the Michelin Man, but white rubbery figures. And someone else, oh, another witness by the name of Marion Magruder, an Air Force pilot, night fighter pilot in World War II, described them. He saw them at Wright Patterson Air Force Base in late July, 1947, with the Air War College class. He just just described them as squiggly, so those are some of the descriptions. But they three and a half to four feet tall is pretty much described by everybody.
 
 [01:15:15] Art Bell:  
 Okay, what about the one that was still alive? What do we know about that one, if anything?

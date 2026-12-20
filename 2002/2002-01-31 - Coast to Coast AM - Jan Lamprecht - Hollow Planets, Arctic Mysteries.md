@@ -475,7 +475,7 @@ Okay. In a nutshell, what happened was Admiral Peary, when he was travelling alo
 I see them. I see them. I see. I see the sleds and the dogs pulling, and I see the what appear to be hills or mountains. It's hard to discern in this resolution, but obviously very large things.
 
 [00:56:48] Jan Lamprecht:  
-What he said, based on him walking for 50 miles along its coast, is he estimated that those hills that you see there were 1,800 feet high, and were 14 miles away.
+What he said, based on him walking for 50 miles along its coast, is he estimated that those hills that you see there were 1,800 feet high, and were 40 miles away.
 
 [00:57:02] Art Bell:  
 Oh, really?

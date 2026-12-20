@@ -1981,7 +1981,7 @@ And and it would get rid of the refuse of the animal, and at the same time it wo
 That's amazing.
 
 [02:22:55] Caller 23 (Herr Wilhelm):  
-And there's considerably more that they found out from this ground imaging radar that they dug over the snowbank that was over the ark. Now the most interesting thing of the ark is that it was made of reeds, and the reeds were were basically destroyed humans that got in the area and and by rot, but inside the ark, it was plastered with a concrete substance, and that and that concrete was still intact after all of these centuries.
+And there's considerably more that they found out from this ground imaging radar that they dug over the snowbank that was over the ark. Now the most interesting thing of the ark is that it was made of reeds, and the reeds were basically destroyed by other humans that got in the area and by rot, but inside the ark, it was plastered with a concrete substance, and that and that concrete was still intact after all of these centuries.
 
 [02:23:28] Art Bell:  
 Holy smokes!
@@ -2636,7 +2636,7 @@ Are you a friend of Saddam's?
 Yeah, I'm a friend of Saddam, and I I would like to give some of our old atom bombs to Saddam so he could drop it on Israel, the parasitic Jew leeches that are sucking our life blood out of our country.
 
 [02:49:20] Art Bell:  
-All right. Well, did you did you catch the the slight whiff of anti-Semitism there. That one just whiff. That was that was a full blown blow in the nose, wasn't it?
+All right. Well, did you catch the slight whiff of anti-Semitism there? That wasn't just a whiff. That was a full-blown blow in the nose, wasn't it?
 
 [02:49:41] Caller 30:  
 Want to

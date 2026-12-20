@@ -69,7 +69,7 @@ All right. Thank you very much. All demons, huh? Well, I don't rule that out. Do
 Oh, good. I'm going to give you my reason why I think same-sex marriages should not exist.
 
 [00:27:19] Art Bell:  
-Okay. If you were, if you were the state of Hawaii representing the state of Hawaii, and you were going to go in front of the Supreme Court there, what would you say?
+Okay. If you were the state of Hawaii representing the state of Hawaii, and you were going to go in front of the Supreme Court there, what would you say?
 
 [00:27:32] Caller 2:  
 Well, they seem to be pretty liberal, and I would give them a a very crucial biblical answer, and I would not bat one eye of what they thought. I believe that without that, it is a religious ceremony. It was never created by man. I would go into the detail of how that the man is supposed to leave his parents.
@@ -499,7 +499,7 @@ No, it wasn't that good. I saw it in the movie theater.
 Okay. I like your show. It's a lot of fun to listen to, and it's kind of funny to hear people talking about all the stuff that's going on with the satellites and stuff who have no clue about it.
 
 [00:55:29] Art Bell:  
-Well, it's different, you know. We try and do a different talk show. There's there's plenty of talk shows up there. If you wanna, if you wanna go up there and listen to talk shows that do nothing but talk about politics until your ears bleed. Yeah,
+Well, it's different, you know. We try and do a different talk show. There's there's plenty of talk shows up there. If you wanna go up there and listen to talk shows that do nothing but talk about politics until your ears bleed. Yeah,
 
 [00:55:40] Unknown Speaker 2:  
 Well,
@@ -1074,7 +1074,7 @@ Yeah, you start. I I don't know. You know, I the incest issue. That's I I just d
 All right, then let's, we'll leave that one then.
 
 [01:27:50] Caller 17 (Anson):  
-I do think, I do think we should be out of each other's lives, you know.
+I do think we should be out of each other's lives, you know.
 
 [01:27:52] Art Bell:  
 All right, all right, all right, all right, all right. We'll leave that one. What about three people who want to get married?
@@ -1278,7 +1278,7 @@ Go ahead.
 Well, I kind of forgot what you left.
 
 [01:36:29] Caller 17 (Anson):  
-Well, I was just-I was making the point that-that I guess I was getting angry, but in a roundabout way, I was getting to the idea that that God's going to judge us on our on our life, and that when we, you know, I'm trying to relate to what you believe, you know, to the Bible, to his teachings. I grew up in it very heavily, and and I've come to to get a very different outlook on it now. And if you choose to, if you choose to live your life trying to tell others how to live and trying to judge them, you're wasting your time. That's not your job. You're just here to live. And
+Well, I was just-I was making the point that-that I guess I was getting angry, but in a roundabout way, I was getting to the idea that that God's going to judge us on our on our life, and that when we, you know, I'm trying to relate to what you believe, you know, to the Bible, to his teachings. I grew up in it very heavily, and and I've come to to get a very different outlook on it now. And if you choose to live your life trying to tell others how to live and trying to judge them, you're wasting your time. That's not your job. You're just here to live. And
 
 [01:37:03] Caller 18 (Alice):  
 Wait a minute, Anson. Just a minute, please. I am not trying to tell anybody. I'm calling just to specifically give my viewpoint on this.
@@ -1385,7 +1385,7 @@ The government, but
 The government. The government is my business. I pay the government.
 
 [01:41:30] Caller 17 (Anson):  
-So in other words, you want to you want to use the government to interfere with religious beliefs? You don't believe that there should be freedom of religion.
+So in other words, you want to use the government to interfere with religious beliefs? You don't believe that there should be freedom of religion.
 
 [01:41:39] Caller 18 (Alice):  
 Yes, I do.

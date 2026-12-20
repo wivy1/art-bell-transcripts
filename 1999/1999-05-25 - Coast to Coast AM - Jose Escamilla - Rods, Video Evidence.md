@@ -862,7 +862,7 @@ Her name was Kathy Hernandez, and this was at a haunted house in San Pedro. She 
 And that's why they were taping.
 
 [01:00:46] Jose Escamilla:  
-That's why they were taping. That shot was taken by Barry Conrad and Dr. Barry Taff, who you've had on your show, and they thought they were ghost lights at first. And I said, "Guys, what you filmed were rods, man." You know, so she was seeing these things. I mean, she didn't see them. They were zipping around her face, and she didn't see it.
+That's why they were taping. That shot was taken by Barry Conrad and Dr. Barry Taff, who you've had on your show. And they thought they were ghosts. That was taken by Barry Taff, who you've had on your show. And they thought they were ghost lights at first. And I said, "Guys, what you filmed were rods, man." You know, so she was seeing these things. I mean, she didn't see them. They were zipping around her face, and she didn't see it.
 
 [01:01:21] Art Bell:  
 Yeah.
@@ -1603,7 +1603,7 @@ Yes.
 You do?
 
 [01:36:58] Jose Escamilla:  
-We have objects that look like a dark cloud, and then all of a sudden, out emerges a rod out of nowhere. That I can explain, okay? But these are singular instances where, like I said, it's not a repeated video of the same type of phenomenon behind these things. So I cannot present it as a - okay, This thing emerges from out of nowhere as an invisible thing coming out of nowhere, and now it emerges out of a puff of cloud.
+We have objects that look like a dark cloud, and then all of a sudden, out emerges a rod out of nowhere. That I can't explain, okay? But these are singular instances where, like I said, it's not a repeated video of the same type of phenomenon behind these things. So I cannot present it as a - okay, This thing emerges from out of nowhere as an invisible thing coming out of nowhere, and now it emerges out of a puff of cloud.
 
 [01:37:28] Art Bell:  
 All right. Then here's one for you. This is from David, who is an opera singer in Las Vegas. You will see why he's asking this question. An opera singer, Jose. What would happen if a person, while yawning, or perhaps singing with their mouth wide open, should inhale and swallow a rod?

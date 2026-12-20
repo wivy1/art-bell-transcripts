@@ -452,7 +452,7 @@ Yes, but they're not upsetting to religious belief.
 [00:43:29] Glenn Campbell:  
 Well, I guess the my analogy would be to a distant an island kingdom that has had no contact with, with white gentle white, white people or with outside culture. And this culture, this this new explorers land on the on the shore of this island. It may be a traumatic experience, but the the islanders do adjust, provided they're not overwhelmed by the the invaders.
 
-I don't... Nothing I see indicates that the aliens are in are evil in any way, are are out to take us over. They obviously, if they had that that intention, they would have done that long ago. They're just blowing us out of the solar system.
+I don't... Nothing I see indicates that the aliens are in are evil in any way, are are out to take us over. They obviously, if they had that that intention, they would have done that long ago. They would have blown us out of the solar system.
 
 [00:44:11] Art Bell:  
 Let's center back on Area 51. In your Area 51 Viewer's Guide, right on - I don't know, page one or page two. Page one, I think it says, "Warning: Freedom Ridge and White Sides are now closed." And you warn people you go up into these areas, and you're going to get arrested. Is that right?

@@ -921,7 +921,7 @@ What the heck do you do? I mean, it is a very sad thing that the thirty-day-old 
 I know. I appreciate the call. The father and mother of the baby, who had three other children, get this, folks. According to the Associated Press, were out shopping, grocery shopping, at the time of the beating. They had not taken the young Ignacio along because he had a cough. They worried the chilly evening air would make it worse. So, the parents of this little baby weren't home. They left at home alone. Who the hell would leave a thirty-day-old child at home alone? There's there's one good point now. So the parents of the infant were not even home at the time, and they don't say anybody was left there with the infant. So That's crazy. That's crazy. Never left my son alone for a second. Well, alone maybe in a room. That's what I speculated about earlier, but not alone in the house. Of course not. There could be a fire. Anything could happen. So that's an amazing bit of news, isn't it? West of the Rockies, you're on the air. Hello.
 
 [01:08:06] Caller 20:  
-Yes. All right. I asked you two questions for tonight. Now, what was this thing about this guy calling you a demon?
+Yes. I'd like to ask you two questions for tonight. Now, what was this thing about this guy calling you a demon?
 
 [01:08:15] Art Bell:  
 Oh, you had to hear the call.
@@ -1371,7 +1371,7 @@ Well, both of them went out there a few yards. If we had hadn't been such cumber
 Was there?
 
 [01:33:56] Edgar Mitchell:  
-They went out there.
+They went out there a while.
 
 [01:33:57] Art Bell:  
 Was there any chance that should you fall in one of those, you would catch it on a rock or jag it and tear it?
@@ -1383,7 +1383,7 @@ There's possibility. We were careful with regard to that. Watched each other pre
 If something like that had occurred, would it be automatically fatal, or would there have been time to do a quick patch job, assuming it wasn't a giant tear and you'd live through?
 
 [01:34:36] Edgar Mitchell:  
-We had we had ways to overcome small, small fissures or small holes in the suit, leaks in the suit for short periods of time. We had a buddy system. We had a emergency oxygen supply that could hold up for very small leaks, and that's about all that we really expected to encounter. Were it a massive tear, it'd be it'd be too difficult to to manage.
+We had we had ways to overcome small, small fissures or small holes in the suit, leaks in the suit for short periods of time. We had a buddy system. We had a emergency oxygen supply that could hold up for very small leaks, and that's about all that we really expected to encounter. Were it a massive tear, it would be too difficult to manage.
 
 [01:35:11] Art Bell:  
 Did you ever have any concern, or did you give any thought to what would have occurred if the LM had not been able to lift off from the moon? And I wonder how they could have handled that from a PR point of view at Houston.
@@ -1835,7 +1835,7 @@ Does that overview, seeing the Earth that way, cause you to become an environmen
 It certainly causes you to become far to ask questions in a different way, and most of the people who have been in space, I would say, are now, if not ardent environmentalists, certainly very sensitive to the environmental issues. It's very obvious from the space overview.
 
 [02:19:17] Art Bell:  
-A lot of people have asked this, and I've always wanted to. A lot of people, doctor, who went to space, went to the moon, or even in the early Mercury program, have had terribly troubling lives: broken marriages, drug or alcohol problems, just generally have had trouble. But I would guess, and this is just my guess, that that's true of a lot of test pilots too. People who live on the edge, one way or the other, is that the answer?
+A lot of people have asked this, and I've always wanted to. A lot of people, doctor, who went to space, went to the moon, or even in the early Mercury program, have had terribly troubling lives: broken marriages, drug or alcohol problems, just generally have had trouble. But I would guess, and this is just my guess, that that's true of a lot of test pilots too. People who live on the edge, one way or the other, is that the answer to you?
 
 [02:19:44] Edgar Mitchell:  
 That's largely true. I think the the NASA program itself, in the early days, we had very high family problems just because of the intensity, the dedication. This idea of going to the moon back in the '60s was so exciting, and people were so dedicated that the men and women, mostly men in those days, focused on their jobs, and families came second. And that's just not the way you keep a family together. And as a result, we had our casualties. And I think the timbre of the times, as we see in American society in general these times, that we're undergoing a transition, and it has been very difficult on the families themselves. But it's just a part of the times, I believe, and the intensity of this very marvelous program we were a part of.
@@ -2067,7 +2067,7 @@ Just like a meteor flashes across the sky, and the optic nerve is sensitive enou
 Were there many worries, doctor, that something the size of, you know, a pebble or even a grain of sand would impact a spacecraft at high velocity?
 
 [02:43:13] Edgar Mitchell:  
-That was all. That that was all part of the computation of how thick the spacecraft was and so forth. And sure, during during periods of high solar, of sunspot activity, we shouldn't be in space not because of meteor particles, but because of the high energy that could penetrate and damage our bodies. And there is always a possibility that particle could fracture a spacecraft cabin. Sure, very low probability, but it's there.
+That was all. That that was all part of the computation of how thick the spacecraft was and so forth. And sure, during during periods of high solar, of sunspot activity, we shouldn't be in space not because of meteor particles, but because of the high energy that could penetrate and damage our bodies. And there is always a possibility that a high-velocity particle could fracture a spacecraft cabin. Sure, very low probability, but it's there.
 
 [02:43:50] Art Bell:  
 All right, let's take a few phone calls, if you wouldn't mind.
@@ -2744,7 +2744,7 @@ Yeah, are you talking to me, Art?
 It's you I'm talking to. Yes.
 
 [03:36:54] Caller 35:  
-All right. Good morning. I'm a long time listener. This first time I ever called you.
+All right. Good morning. I'm a long-time listener. This is the first time I ever called you.
 
 [03:36:58] Art Bell:  
 Where are you?

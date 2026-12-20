@@ -326,7 +326,7 @@ Yeah, they don't want to talk about it right now. They don't. They're leery of l
 Well, without naming names, can you tell me what they told you?
 
 [00:36:20] James Gilliland:  
-Well, basically, I didn't talk to him. I got the information from her report, Linda Moulton Howe's report.
+Well, basically, I didn't talk to them. I got the information from her report, Linda Moulton Howe's report.
 
 [00:36:27] Art Bell:  
 Oh, okay.

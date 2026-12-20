@@ -29,7 +29,7 @@ You've been a middle person for me, and I really want to thank you because getti
 It is very difficult, Art, because you now are experiencing what for the last 16 years trying to find anybody with very credible professional credentials who would be willing to look at physical tissue and samples in the unusual animal deaths was difficult, and now having to deal with artifacts that may have come from a craft from someplace else is also difficult. And we are still experiencing the same syndrome that these professionals ask for and must remain anonymous in order to protect their positions in their work.
 
 [00:01:56] Art Bell (recording):  
-All right, how much can you how much can you tell us about the scientist? He's well credentialed.
+All right, how much can you tell us about the scientist? He's well credentialed.
 
 [00:02:02] Linda Moulton Howe (recording):  
 Yes, he is.

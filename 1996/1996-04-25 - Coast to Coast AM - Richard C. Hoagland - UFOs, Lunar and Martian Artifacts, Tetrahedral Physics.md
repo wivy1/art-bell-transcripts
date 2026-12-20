@@ -278,7 +278,7 @@ But they're wrong.
 All they have to do is how are they wrong?
 
 [00:31:41] Richard C. Hoagland:  
-Because the size of the pixels is far below the size of the structures. I mean, this is not this is not even up for debate. This is simple numbers. You know, if these people are claiming we're looking at things at the pixel level, then they haven't looked at these pictures very carefully.
+Because the size of the pixels is far below the size of the structures. I mean, this is not even up for debate. This is simple numbers. You know, if these people are claiming we're looking at things at the pixel level, then they haven't looked at these pictures very carefully.
 
 [00:31:55] Art Bell:  
 No, well, it's up for explanation though, because a lot of people are frankly not used to looking at this. They don't know what they're seeing. Without explanation to them, it's what they come up with.
@@ -1457,7 +1457,7 @@ Thank you.
 Glad to see you. Glad to. I cannot believe that I am directly responsible for making a turning point in this whole thing, for you.
 
 [01:39:01] Richard C. Hoagland:  
-Well, if you read if you read Carl's book, which I recommend to everybody, you know, the Demon-Haunted World, which I think is a remarkable title, given a lot of the things we discussed on your show, Art. There is a section, it's chapter three in his book, where even prior to your question, Carl officially says, at the end of this chapter called The Man in the Moon and the Face on Mars, after taking Cydonia apart, you know, giving every every possible reason why it can't be real, it's idiocy, lunacy, projection, you know, eggplants, you name it. He then pauses in mid-flight, and he says in a stunning line in print, "I could be wrong." And then he goes into all of the criteria, all of the testable criteria that he would expect if we could get new high-resolution imagery of Cydonia, either from Mars Global Surveyor, leaving later this year, or from the Mars Pathfinder mission. He even goes so far as to say, as I have said from the beginning, that unlike the UFO phenomenon, this is objective, testable science. He uses that phraseology.
+Well, if you read Carl's book, which I recommend to everybody, you know, the Demon-Haunted World, which I think is a remarkable title, given a lot of the things we discussed on your show, Art. There is a section, it's chapter three in his book, where even prior to your question, Carl officially says, at the end of this chapter called The Man in the Moon and the Face on Mars, after taking Cydonia apart, you know, giving every every possible reason why it can't be real, it's idiocy, lunacy, projection, you know, eggplants, you name it. He then pauses in mid-flight, and he says in a stunning line in print, "I could be wrong." And then he goes into all of the criteria, all of the testable criteria that he would expect if we could get new high-resolution imagery of Cydonia, either from Mars Global Surveyor, leaving later this year, or from the Mars Pathfinder mission. He even goes so far as to say, as I have said from the beginning, that unlike the UFO phenomenon, this is objective, testable science. He uses that phraseology.
 
 [01:40:17] Art Bell:  
 All right, Aaron.

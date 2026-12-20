@@ -154,7 +154,7 @@ It's the traditional saucer-shaped flying saucer, the one that looks like two sa
 Can you see anything hanging out of where it's ripped?
 
 [00:14:00] Bob Shell (recording):  
-The area where it's smashed in, you can see quite clearly the internal structure, which is a latticework of what look like metal I-beams. The I-beams look like they're probably similar to the I-beams we've seen in Santilli's film in the debris very complex latticework of I-beams and a metal skin stretched tightly over it, is my impression from looking at it. You can't really see inside the saucer because it's quite dark in it. And then again, there's the sequence of this very strange-looking object being hoisted out on the - in the chain hoist. It's not something that looks like anything I've ever seen before.
+The area where it's smashed in, you can see quite clearly the internal structure, which is a latticework of what look like metal I-beams. The I-beams look like they're probably similar to the I-beams we've seen in Santilli's film in the debris sequence. A very complex latticework of I-beams and a metal skin stretched tightly over it, is my impression from looking at it. You can't really see inside the saucer because it's quite dark in it. And then again, there's the sequence of this very strange-looking object being hoisted out on the - in the chain hoist. It's not something that looks like anything I've ever seen before.
 
 [00:14:43] Linda Moulton Howe:  
 And this new tent and UFO footage, Art, might reach the United States in the next few weeks, and I'll keep reporting on this story as it unfolds.
@@ -461,7 +461,7 @@ And there's been some that haven't formed islands yet because they're more the o
 Well,
 
 [00:42:02] Chet Snow:  
-Even having a very distinct effect even on our climate. Even as I sit here - oh no, it's true. It's true. We need to be prepared for a very cold winter across the northern part of the United States this year.
+And these are having a very distinct effect even on our climate. Even as I sit here - oh no, it's true. It's true. We need to be prepared for a very cold winter across the northern part of the United States this year.
 
 [00:42:13] Art Bell:  
 The number of hurricanes this year, Gordon forecasts those. Gordon, unfortunately, from my way of thinking, is hitting it right on the money, disturbingly on the money. The eruption or threatened, excuse me, threatened eruption of Etna, for example, and Vesuvius, for example. I saw CBS report on Vesuvius
@@ -906,7 +906,7 @@ Okay, well that might have. I'm just. I don't want to be off the topic here, but
 Right.
 
 [01:18:04] Caller 5:  
-Well, I've had - I wouldn't say chronic, but I've had many déjà vu experiences. And another thing that I wanted to ask you about, given this in your field, is I've had I guess you would call it like telepathic projection experiences. Okay. All through my life, there's been several occasions with certain people that I seem to have a connection with. Whereas I would be thinking about something, you know, thinking about doing something, or thinking about something, and somebody else would say it or suggest it right after I was thinking about it, although I wasn't, you know, consciously trying to make them say it.
+Well, I've had - I wouldn't say chronic, but I've had many déjà vu experiences. And another thing that I wanted to ask you about, if it's in this, in your field, is I've had I guess you would call it like telepathic projection experiences. Okay. All through my life, there's been several occasions with certain people that I seem to have a connection with. Whereas I would be thinking about something, you know, thinking about doing something, or thinking about something, and somebody else would say it or suggest it right after I was thinking about it, although I wasn't, you know, consciously trying to make them say it.
 
 [01:18:43] Art Bell:  
 All right. That's very interesting. Do you believe it is possible to influence others with the power of the mind?
@@ -1301,7 +1301,7 @@ Correct.
 You want to reaffirm that?
 
 [01:47:19] Chet Snow:  
-Yes, correct. I was not saying that all spirits are simply recordings. I was saying that the ones that we perceive of as being ghosts are those that is, since it's a something that gets stuck. I do not believe, however, that getting stuck then takes the entire life, spiritual energy of the individual and keeps that individual there forever and ever type of thing.
+Yes, correct. I was not saying that all spirits are simply recordings. I was saying that the ones that we perceive of as being ghosts are those that, in a sense, it's something that gets stuck. I do not believe, however, that getting stuck then takes the entire life, spiritual energy of the individual and keeps that individual there forever and ever type of thing.
 
 [01:47:39] Art Bell:  
 Yes.

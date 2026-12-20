@@ -1974,7 +1974,7 @@ You know, I often wondered, sir, if you were out in the middle of essentially no
 Well, I'd probably pull over and get some sleep if I started hearing voices like that.
 
 [01:37:15] Art Bell:  
-All right. Well, listen. Thank you. We're going to have him back around Halloween. We believe so. There you go.
+All right. Well, listen. Thank you. We're going to have them back around Halloween, we believe. So there you go.
 
 [01:37:23] Caller 24 (Ryan):  
 Okay. Well, thank you.

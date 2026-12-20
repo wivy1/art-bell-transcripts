@@ -746,10 +746,7 @@ He created what?
 Fish. Fish. Yeah. Well, why did He also create larger fish to eat these smaller fish, and also not only larger fish but birds, snakes?
 
 [01:27:39] Art Bell:  
-In
-
-[01:27:40] Art Bell:  
-Other words,
+In other words,
 
 [01:27:40] Caller 1 (Mark):  
 The entire second by
@@ -758,7 +755,7 @@ The entire second by
 Parasites. The entire system of predators.
 
 [01:27:45] Caller 1 (Mark):  
-And parasites. Yes, why? Why, if he creates an animal, would he also create an animal to destroy that animal, or be a parasite to that animal?
+Predators and parasites. Yes, why? Why, if he creates an animal, would he also create an animal to destroy that animal, or be a parasite to that animal?
 
 [01:27:59] Hugh Ross:  
 Well, keep in mind that God is creating a planet. His purpose is to maximize the biomass and biodiversity. The planet, so when we human beings come along, we have the maximum wealth at our disposal, the maximum biodeposits, and to make that work, a system of predators and parasites really is the ideal way to go. Now, keep in mind that this is not God's ultimate plan.
@@ -789,10 +786,7 @@ So then, those other gods are evil, or the men who proclaim their names are evil
 Well, I mean, we all are evil. We all our view is that we all are sinners.
 
 [01:32:10] Art Bell:  
-All
-
-[01:32:13] Art Bell:  
-Right, east of the Rockies, you're on the air with Doctor Ross and Doctor Rana. Hi.
+All right, east of the Rockies, you're on the air with Doctor Ross and Doctor Rana. Hi.
 
 [01:32:18] Caller 2:  
 Good evening.

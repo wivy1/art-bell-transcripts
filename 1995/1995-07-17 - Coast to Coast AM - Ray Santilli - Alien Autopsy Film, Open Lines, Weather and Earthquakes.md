@@ -2325,7 +2325,7 @@ Yes, hello, Art Bell.
 Hi.
 
 [02:14:14] Caller 32:  
-I have a couple tidbits here. I'm making as quick as possible. But let me just say, as regards personages that you feel, quote, 'something doesn't feel quite right about them,' it has nothing to do with physical characteristics. If a person is sensitive to it, when people, when you see their presence either in person or on television, they send out a vibration, and if you are sensitive to that, that's what you are feeling. Now, as to the tidbits, this past Sunday,
+I have a couple tidbits here. I'll make them as quick as possible. But let me just say, as regards personages that you feel, quote, 'something doesn't feel quite right about them,' it has nothing to do with physical characteristics. If a person is sensitive to it, when people, when you see their presence either in person or on television, they send out a vibration, and if you are sensitive to that, that's what you are feeling. Now, as to the tidbits, this past Sunday,
 
 [02:14:38] Art Bell:  
 Yeah, just before you continue, even though I was not much in agreement with Pat Buchanan this last weekend, I like him a whole lot more. Pat Buchanan comes across as a sincere person who believes in what he's saying and not afraid to say what he says. That I'm in disagreement with it... That, that aside, he... I'm comfortable with Pat Buchanan.
@@ -2506,7 +2506,7 @@ Yeah, maybe. I mean, you know, it's an interesting thing because you know you lo
 All right, what about the clock in the in the film? There were questions, I believe, about the clock as well.
 
 [02:29:33] Ray Santilli:  
-Yeah, I, you know, to be honest, I can't. I'm not an expert on clocks or or telephones. I can tell you is that the, you know, the footage comes from 1947 as far as as far as we're aware, and therefore everything on it has to be 1947.
+Yeah, I, you know, to be honest, I can't. I'm not an expert on clocks or telephones. The only thing I can tell you is that the, you know, the footage comes from 1947 as far as as far as we're aware, and therefore everything on it has to be 1947.
 
 You know, people say to say to me, well, you know, do we think the film is a hoax? And the only thing I can say is that when we first got this footage and first acquired it here in January of this year, you know we could have sold it a hundred times over, taken some money and walked away in January, and with no further commitment at all. The only reason that we still have the film and that we're working with the film is is just a show of of our confidence in the fact that it's genuine, and you know we will work with it because hopefully we will have something that will last a good few years and that will be of benefit to everyone.
 
@@ -3302,7 +3302,7 @@ Hi, this is Tim from Seattle.
 Yes.
 
 [03:11:56] Caller 45 (Tim):  
-I was - you're talking about the six digits on those aliens. I was wondering if you're aware that you've heard of you know obviously David Goliath.
+You were talking about the six digits on those aliens. I was wondering if you're aware that you've heard of you know obviously David Goliath.
 
 [03:12:06] Art Bell:  
 Yes.

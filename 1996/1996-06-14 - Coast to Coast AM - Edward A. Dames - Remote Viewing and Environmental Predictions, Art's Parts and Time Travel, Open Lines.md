@@ -560,7 +560,7 @@ Well, I worked with those guys, and most of them are virologists. Unfortunately,
 Have we already have we overused antibiotics? Is that the problem, or is there another profound change that's coming, even even beyond that problem? As
 
 [01:06:52] Edward A. Dames:  
-Far as we know in the company, it appears that it appears that it's an environmental problem. That the environment has so stressed the organisms, the bacteria, that they're subject to greater numbers of mutations. Ozone alone, for instance, I mean, ionizing radiation when it hits us may produce skin cancer, melanoma, but a ionizing radiation when it hits a single cell animal, that's metastases at best, and a lot of mutations, lots of mutations, much more than has been the case in in the last few millennia.
+Far as we know in the company, it appears that it's an environmental problem. That the environment has so stressed the organisms, the bacteria, that they're subject to greater numbers of mutations. Ozone alone, for instance, I mean, ionizing radiation when it hits us may produce skin cancer, melanoma, but a ionizing radiation when it hits a single cell animal, that's metastases at best, and a lot of mutations, lots of mutations, much more than has been the case in in the last few millennia.
 
 [01:07:33] Art Bell:  
 So you're saying that what is occurring to our upper stratosphere atmosphere is like a cancer that once begun is going to eat everything alive before it's done.
@@ -682,7 +682,7 @@ Key phrase is survival. We we need to be able to plan for survival. Food growing
 So rather than worrying about storing food up and having a big cache of food, as people would be tempted to do, you're more inclined to advise people to devise devise safe and new ways to grow that food because you're going to have to last a long time.
 
 [01:18:37] Edward A. Dames:  
-Yes, as communities and as governments, responsible governments. Yes, that's what I'm suggesting. But that that's based upon a technology that taxpayers paid for, which is still very, very unknown, and in some circles construed construed to be the occult. So this is a this is a hard sell on my part. It's much easier for us to find Unabombers and things like that and convince people that it's real than it is to try to sell doom and gloom.
+Yes, as communities and as governments, responsible governments. Yes, that's what I'm suggesting. But that that's based upon a technology that taxpayers paid for, which is still very, very unknown, and in some circles construed construed to be the occult. So this is a hard sell on my part. It's much easier for us to find Unabombers and things like that and convince people that it's real than it is to try to sell doom and gloom.
 
 [01:19:08] Art Bell:  
 Well, I would think the people that know your track record, the people that you worked with, listening to this, their eyes must be getting wide and their heart beat must be quickening.
