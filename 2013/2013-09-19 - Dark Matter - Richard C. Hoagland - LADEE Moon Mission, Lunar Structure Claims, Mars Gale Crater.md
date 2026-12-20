@@ -1266,7 +1266,7 @@ Yeah, at the moment, because we don't have the ground truth.
 All right.
 
 [01:18:15] Richard C. Hoagland:  
-It'd be really cool to have a human mission to Mars in our lifetime, where astronauts, multinational, of course, walk in the front door, take, set up TV cameras, send a live transmission, and say, "Good God, look at that!" Is that going to happen? I don't know. I
+It'd be really cool to have a human mission to Mars in our lifetime, where astronauts, multinational, of course, walk in the front door, take, set up TV cameras, send a live transmission, and say, "Good God, look at that!" Is that going to happen? I don't know.
 
 [01:18:34] Art Bell:  
 I don't know. You are getting some support from some of the people that are, you know.
@@ -2106,7 +2106,7 @@ And it's got all kinds of really cool instrumentation. Everything you ever wante
 Looks like it's sitting. Looks like it's sitting on somebody's old terrace. How's that for
 
 [02:16:52] Richard C. Hoagland:  
-Well? It is sitting on a bunch of like flagstones. Very good. That's
+Well? It is sitting on a bunch of like flagstones. Very good.
 
 [02:16:55] Art Bell:  
 That's what I said.

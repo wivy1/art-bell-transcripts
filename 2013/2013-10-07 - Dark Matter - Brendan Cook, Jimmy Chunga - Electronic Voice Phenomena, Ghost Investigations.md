@@ -2794,7 +2794,7 @@ The answer is clearly yes. I mean, we just heard that Brendan had things thrown 
 I've been scratched three times on my side, on my ribs.
 
 [03:10:53] Brendan Cook:  
-Yeah, it's we have had things, and again, this is my rationalization of all this, trying to figure out how things could have happened where I'm physically having things thrown at me, and you know, Jimmy just said the exact same thing that I had something hit me in the head, and I said it was a bat. When I
+Yeah, it's we have had things, and again, this is my rationalization of all this, trying to figure out how things could have happened where I'm physically having things thrown at me, and you know, Jimmy just said the exact same thing that I had something hit me in the head, and I said it was a bat.
 
 [03:11:19] Jimmy Chunga:  
 When I have it on camera, it is a light bulb being thrown at him.

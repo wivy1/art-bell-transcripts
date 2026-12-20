@@ -2206,7 +2206,7 @@ Oh well, you're going to have to call me back on another show and tell me all ab
 Forced immunization. Senate bill just passed a bill making veterans mandatory for forced immunizations. Have you heard of that one?
 
 [02:20:37] Art Bell:  
-Forest immunizations? No, I haven't. Not for vets. Vancouver, you're on the air. Hi. Going once, going twice, gone. Yeah, no. Uh-oh, sorry. You got to be there when I come to the phone. Hello. I'm.
+Forest immunizations? No, I haven't. Not for vets. Vancouver, you're on the air. Hi. Going once, going twice, gone. Yeah, no. Uh-oh, sorry. You got to be there when I come to the phone. Hello.
 
 [02:20:50] Caller 36:  
 I'm trying to be.

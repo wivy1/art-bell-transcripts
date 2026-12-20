@@ -1331,7 +1331,7 @@ I stand in front of it all the time, waiting for my coffee. So -
 Well, there you go. And so that bit of metal is enough to shield you from any effects, and that's a very energetic beam. By comparison, sunlight would be about 96 milliwatts or thousandths of a watt per square centimeter, far less dense, about 50 times less dense than what you're getting from microwaving a piece of meat in the microwave oven, and the microwave power beam from the power satellite would be about 23 milliwatts, one fourth of that level.
 
 [00:48:14] Art Bell:  
-So they're seriously considering launching such a satellite. That would mean, folks, that your cell phones, your PDAs, and other small devices would be powered from space. In other words, no more batteries, no more batteries going dead on you in the middle of a phone call, that kind of thing, because you have no battery. That's
+So they're seriously considering launching such a satellite. That would mean, folks, that your cell phones, your PDAs, and other small devices would be powered from space. In other words, no more batteries, no more batteries going dead on you in the middle of a phone call, that kind of thing, because you have no battery.
 
 [00:48:35] Charles Shults III:  
 That's correct. That's exactly right.

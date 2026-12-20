@@ -976,7 +976,7 @@ At the same moment, and the whole house shook, and we flew up out of bed and ran
 What did you do? Did you remain in that home?
 
 [01:23:47] Caller 20 (Beverly):  
-Well, eventually I did move out, but we got holy water. I threw away my book, The Exorcist. I
+Well, eventually I did move out, but we got holy water. I threw away my book, The Exorcist.
 
 [01:23:56] Art Bell:  
 I don't know what I'd do. I doubt that I'd remain in the home. I'd get buckets of holy water. I'm not sure what I would do.

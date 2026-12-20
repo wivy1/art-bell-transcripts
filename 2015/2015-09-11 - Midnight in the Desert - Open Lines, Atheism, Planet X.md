@@ -2077,7 +2077,7 @@ Certainly.
 Is it true what they say about Catholic girls?
 
 [01:37:57] Caller 24 (Marcy):  
-I don't know. I'm not Catholic. What do they say? I
+I don't know. I'm not Catholic. What do they say?
 
 [01:38:07] Art Bell:  
 I have no idea. I don't know that. I just know they talk a lot about them.

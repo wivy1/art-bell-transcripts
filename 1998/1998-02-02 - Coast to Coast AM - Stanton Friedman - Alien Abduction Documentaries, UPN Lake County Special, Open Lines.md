@@ -449,7 +449,13 @@ Pardon?
 Would you want to have warning of the end of the world?
 
 [00:35:22] Caller 9:  
-Well, what would I really do with that warning? That would be my next question. A warning, and what can you do? You know, depending how the world is going to end, if and if it's going to end by biblical prophecy of fire and brimstone or whatever, what could you do? Where could you hide? I mean, I know as far as the government goes, and this was actually shown televised on TV probably a few months ago. They've got some pretty hefty underground installations built. I mean, way under the earth.
+Well, what would I really do with that warning?
+
+[00:35:24] Art Bell:  
+That would be my next question.
+
+[00:35:27] Caller 9:  
+A warning, and what can you do? You know, depending how the world is going to end, if and if it's going to end by biblical prophecy of fire and brimstone or whatever, what could you do? Where could you hide? I mean, I know as far as the government goes, and this was actually shown televised on TV probably a few months ago. They've got some pretty hefty underground installations built. I mean, way under the earth.
 
 [00:35:51] Art Bell:  
 Well, they do, but you don't think they're for people like you and me, do you?

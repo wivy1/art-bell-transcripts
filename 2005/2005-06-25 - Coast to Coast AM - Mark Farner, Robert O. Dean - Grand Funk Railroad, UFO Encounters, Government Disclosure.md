@@ -926,7 +926,7 @@ Yeah.
 And you reached a conclusion, if I remember, that if everything he had to say was true, then no, you wouldn't let it out either.
 
 [00:57:48] Art Bell:  
-That's right. That's absolutely correct. That's-
+That's right. That's absolutely correct.
 
 [00:57:51] Robert O. Dean:  
 That's the conclusion that I and many others have reached after many years. I've been at this, Art, for 40 years.
