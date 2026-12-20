@@ -556,7 +556,7 @@ That's one of the real burners because we've had cases where we've had vanishing
 Not enough information to even make a guess.
 
 [01:01:38] Colm Kelleher:  
-Right now, I can say that we do not have enough information to make-
+Right now, I can say that we do not have enough information to make a guess.
 
 [01:01:43] Art Bell:  
 All right. Let me try this. In the discussion groups, the same ones that we're talking about the crop circles.
