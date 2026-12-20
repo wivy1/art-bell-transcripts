@@ -3304,7 +3304,7 @@ Sure.
 You know, on these people that you say that they're immortal.
 
 [02:48:42] Art Bell:  
-I don't know. Oh no, no, no, no. I don't say they're immortal. The
+No, no. Oh no, no, no, no. I don't say they're immortal. The
 
 [02:48:46] Caller 42:  
 People that say they're immortal.
@@ -3970,7 +3970,7 @@ My heritage. They want to know about my lineage, so tell them.
 Well, his his.
 
 [03:08:43] Art Bell:  
-Some of my relatives come over on the Mayflower?
+Didn't some of my relatives come over on the Mayflower?
 
 [03:08:47] Jane Bell:  
 Oh,

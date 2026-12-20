@@ -689,7 +689,7 @@ Yes.
 Just if you would please imagine that a model of the universe would would include concentric spheres, and that on each concentric sphere there are positioned various galaxies in a in let's say a pattern a very like crystalline pattern. If we were in the middle, and and let's say that these these concentric spheres are are gradually expanding outwards. If if we were in the middle of near the near the middle of the universe, looking out, would there be any way to to determine whether there is a red shift or a blue shift. If if everything from your perspective is is going away from you,
 
 [01:16:49] John Kierein:  
-No, I'm not. You misunderstand. I don't believe that everything is going away. I believe everything is static. That's not moving, but the light as it travels to us from these distant sources is losing energy to the intervening medium. I believe there are free electrons between galaxies that are picking up energy from distant galaxies, and the more distant galaxy loses more energy than the more nearby galaxy.
+No, no, you misunderstand. I don't believe that everything is going away. I believe everything is static. That's not moving, but the light as it travels to us from these distant sources is losing energy to the intervening medium. I believe there are free electrons between galaxies that are picking up energy from distant galaxies, and the more distant galaxy loses more energy than the more nearby galaxy.
 
 [01:17:12] Caller 10:  
 Well, I

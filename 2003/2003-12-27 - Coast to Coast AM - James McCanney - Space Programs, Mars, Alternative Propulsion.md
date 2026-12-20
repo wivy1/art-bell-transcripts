@@ -1112,10 +1112,10 @@ No, we do not have any written record of Tesla's own work. But it's big, and the
 That's right. Yes,
 
 [01:25:30] James McCanney:  
-And so there's, they're both huge.
+And so there's, they're both huge. Let's say that.
 
 [01:25:32] Art Bell:  
-Let's say that they are both huge. All right, Professor McCanney, hold on. This really is fascinating. You've got to get your computer and take a look.
+They are both huge. All right, Professor McCanney, hold on. This really is fascinating. You've got to get your computer and take a look.
 
 [01:27:28] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.

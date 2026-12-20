@@ -102,7 +102,7 @@ The dream was a very profound experience for me. It reoccurred for three months.
 Oh boy!
 
 [00:08:37] Lori Toye:  
-I remember even talking to a friend about it, and and I said, you know, this is so unusual because I keep on having this dream. And she says, well, you know, a lot of the ancient prophecies spoke about a time when the Earth would change, and I've studied them a little bit. And she says, Lori, don't worry about it. This is a good thing that's happening because this is going to be a not only where the Earth will change, but because of that, people will change, and will have what they call a golden age. And I thought, now that's kind of interesting. But you know how everything is sort of a point of departure in life,
+I remember even talking to a friend about it, and and I said, you know, this is so unusual because I keep on having this dream. And she says, well, you know, a lot of the ancient prophecies spoke about a time when the Earth would change, and I've studied them a little bit. And she says, Lori, don't worry about it. This is a good thing that's happening because this is going to be a time not only where the Earth will change, but because of that, people will change, and will have what they call a golden age. And I thought, now that's kind of interesting. But you know how everything is sort of a point of departure in life,
 
 [00:09:16] Art Bell:  
 Sure.
@@ -1602,7 +1602,7 @@ Hi, Art. Dino in SeaTac.
 SeaTac, Washington. Yes.
 
 [01:40:18] Caller 17 (Dino):  
-That's right. I'm familiar with one of those centers that take energy into the body, and it's called my mouth. But anyway, I think that prophecy and prophetic dreams may be very real. However, there may be a sort of divine disinformation taking place. Please consider the integrity of your source, Lori. And I would like to ask you, how do you know if your source is good or evil?
+That's right. I'm familiar with one of those centers that take energy into the body, and it's called my mouth. But anyway, I think that prophecy and prophetic dreams may be very real. However, there may be a sort of divine disinformation taking place here. Please consider the integrity of your source, Lori. And I would like to ask you, how do you know if your source is good or evil?
 
 [01:40:56] Lori Toye:  
 How would you know if yours is?

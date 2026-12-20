@@ -2886,10 +2886,10 @@ I think it is possible. What about you?
 I do believe it's possible.
 
 [02:15:54] Art Bell:  
-It is a little scary in some respects, certainly.
+It is a little scary in some respects, certainly. Well, I respect it.
 
 [02:15:57] Ron Fink:  
-Well, I respect it. I respect the power of sentience, and look, it's put us at the top of the food chain on our planet, at least. And frankly, that's not a post I want to.
+I respect the power of sentience, and look, it's put us at the top of the food chain on our planet, at least. And frankly, that's not a post I want to.
 
 [02:16:13] Art Bell:  
 All right, how just though for fun of it, how would you get past the Forbin Project syndrome? Do you know what I'm talking about?

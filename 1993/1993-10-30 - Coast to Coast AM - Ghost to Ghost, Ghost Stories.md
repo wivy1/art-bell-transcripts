@@ -529,7 +529,7 @@ I'm in Alaska.
 Alaska. All right.
 
 [00:51:35] Caller 9:  
-I was in the United States Marine Corps, and I was a sniper, and I was state. I went to Grenada, and I got hit in the knee with a bullet, and my from pictures in the family, it was my great grandfather in a Civil War uniform that sat down and froze my leg, and the Grenada is a jungle, and he said everything will be okay, boy, everything will be okay. And this first time I've talked about it, other than to the military psychologist and.
+I was in the United States Marine Corps, and I was a sniper, and I was state. I went to Grenada, and I got hit in the knee with a bullet, and my from pictures in the family, it was my great-great-grandfather in a Civil War uniform that sat down and froze my leg, and the Grenada is a jungle, and he said everything will be okay, boy, everything will be okay. And this first time I've talked about it, other than to the military psychologist and.
 
 [00:52:12] Art Bell:  
 All right, let's. If you don't mind, I want to be sure I understand. You were part of the invasion force. You were a sniper. You were in Grenada.
@@ -1097,7 +1097,7 @@ Okay.
 And now, Pahrump, Nevada.
 
 [01:28:33] Caller 19 (Don):  
-Yeah, I was playing football for him, and I think I was a junior, and we had an away game. So I was on the varsity bus, and my sister was on the junior varsity bus. And for some reason, the junior varsity bus got way behind us, and so we showed up at the high school, and I had the car with me, and so I decided to just stay there and wait for my sister with the car, and after everybody had left, I got in the car and I laid the seat back just to go to sleep, and then next I noticed, the bus, the JV bus came, and I could see people walking out. I could hear the voices. I recognized the voices. Then I woke up and looked out, and nothing was there.
+Yeah, I was playing football for him, and I think I was a junior, and we had an away game. So I was on the varsity bus, and my sister was on the junior varsity bus. And for some reason, the junior varsity bus got way behind us, and so we showed up at the high school, and I had the car with me, and so I decided to just stay there and wait for my sister with the car, and after everybody had left, I got in the car and I laid the seat back just to go to sleep, and then next thing I noticed, the bus, the JV bus came, and I could see people walking out. I could hear the voices. I recognized the voices. Then I woke up and looked out, and nothing was there.
 
 [01:29:28] Art Bell:  
 Oh.
@@ -1498,7 +1498,7 @@ Oh, much better. Yes. Okay.
 [01:53:12] Caller 25:  
 What I'm going to tell you, I've never told anyone before. It started many years ago. I was born 1949 on in April. In April 5, 1952, five days before my third birthday, my older brother died. The only memories I really have of him is him laying in his coffin. He was buried two days before my third birthday, and on my third birthday, he came back and talked to me. I was a very little child, but I remember that very clearly.
 
-That time, and I'm 44 years old now, every April 10, no matter where I have been in this world, he always comes back and talks to me again.
+Since that time, and I'm 44 years old now, every April 10, no matter where I have been in this world, he always comes back and talks to me again.
 
 [01:54:13] Art Bell:  
 How? I mean, what form does he take? How does this happen?
