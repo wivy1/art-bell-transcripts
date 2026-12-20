@@ -2003,7 +2003,7 @@ And Howard said, "I want it done now."
 Well, he had written maybe a bit premature, I believe, right?
 
 [02:46:50] Michael Drosnin:  
-I want it done now. Also, Maheu at first, Howard was trying to make an alliance with the Kennedy group, and Howard wrote a very short memo back to him saying, "Bob, you've misunderstood. I don't want an alliance with the Kennedy group. I want to put them on the payroll." You see, he was very direct. Always.
+I want it done now. Also, Maheu at first, Howard was trying to make an alliance with the Kennedy group, and Howard wrote a very sharp memo back to him saying, "Bob, you've misunderstood. I don't want an alliance with the Kennedy group. I want to put them on the payroll." You see, he was very direct. Always.
 
 [02:47:15] Art Bell:  
 Really direct. Yes, I can only imagine those moments when he was -

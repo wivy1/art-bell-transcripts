@@ -794,7 +794,7 @@ Very good. East of the Rockies, Your turn with Robert Morning Sky. Hello.
 Yes, sir. This is Randy calling from Arkansas.
 
 [01:25:35] Art Bell:  
-How you doing, Randy?
+How are you doing, Randy?
 
 [01:25:36] Caller 7 (Randy):  
 Okay, fine. I love your show, by the way, Art.
@@ -1143,7 +1143,7 @@ It's area code eight one eight three five five nine three three nine. And then o
 Renegade. Well, let's let's get just a couple of more calls. We've got that much time. East of the Rockies, you're on the air with Robert Morning Sky. Where are you, please?
 
 [01:46:50] Caller 16 (Curtis):  
-Ah, Curtis from Lexington, Kentucky.
+Ah, this is Curtis from Lexington, Kentucky.
 
 [01:46:52] Art Bell:  
 Hi, Curtis.
@@ -1269,7 +1269,7 @@ Very simply, three words: pursue your passion, whatever that is, that is fire wi
 It's like saying, follow your gut, follow your instincts. Pursue your passion, yes, sir. Gosh, which so many have said, Robert. It has been a pleasure, and in your public retirement as it comes, I wish you well.
 
 [01:50:53] Robert Morning Sky:  
-Thank you very much, and thank you to your listeners and to you. And you've been very generous.
+Thank you very much, sir, and thank you to your listeners and to you. And you've been very generous.
 
 [01:50:57] Art Bell:  
 Thank you, my friend.

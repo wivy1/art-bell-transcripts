@@ -1265,7 +1265,7 @@ Hello, Art. How are you today?
 I'm okay, sir. You're on the air.
 
 [01:52:20] Caller 2:  
-Yes, sir. Just wanted to let the gentleman know, or I had a question. Right? I saw a full body entity, and I didn't know that that was possible, but it stands over along Interstate 40 in Tennessee, and I'm an amateur radio operator also. And when you drive by this entity, and this has happened many times, I can actually hear the entity on the 20-meter and 80-meter bands. And I've, you know, I knew that they communicate electronically.
+Yes, sir. Just wanted to let the gentleman know, or I had a question. Right? I saw a full-bodied entity, and I didn't know that that was possible, but it stands over along Interstate 40 in Tennessee, and I'm an amateur radio operator also. And when you drive by this entity, and this has happened many times, I can actually hear the entity on the 20-meter and 80-meter bands. And I've, you know, I knew that they communicate electronically.
 
 [01:52:58] Art Bell:  
 You're hearing them on the radio, really?

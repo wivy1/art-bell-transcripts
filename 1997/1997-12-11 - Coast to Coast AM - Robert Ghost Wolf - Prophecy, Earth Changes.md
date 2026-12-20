@@ -1346,7 +1346,7 @@ Hello, my name's Andy from Colorado Springs.
 Hi, Andy.
 
 [02:25:59] Caller 8 (Andy):  
-I sound different over the radio. Okay, I'm calling. I'm just. I guess it's more of a comment than a question. I was some stuff that I was thinking of that kind of, in a way, supports what you're talking about. Are you familiar at all, to some degree, with? Gnosticism.
+I sound different over the radio. Okay, I'm calling. I'm just. I guess it's more of a comment than a question. I was some stuff that I was thinking of that kind of, in a way, supports what you're talking about. Are you familiar at all, to some degree, with movements known as Gnosticism?
 
 [02:26:18] Robert Ghost Wolf:  
 The Gnostic movement.

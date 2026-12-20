@@ -1594,7 +1594,7 @@ But let me ask this: Do you worship the horned god?
 Yes, we. The horned god is a wonderful symbol of regenerative energy and masculine strength, and I love him.
 
 [01:42:13] Caller 11 (Matthew):  
-You worship the horned god, and who insinuates himself into the wicked religion? But it is the devil. You worship the horned god and the triple goddess Hecate. You sell satanic jewelry to call the working man out of his dollar. Yeah.
+You worship the horned god, and who insinuates himself into the Wiccan religion? But it is the devil. You worship the horned god and the triple goddess Hecate. You sell satanic jewelry to call the working man out of his dollar. Yeah.
 
 [01:42:32] Debbie Anderson:  
 Oh dear goddess. Dear goddess. I think I'm probably not quite that bad, Matthew. That's that's all I can really say.

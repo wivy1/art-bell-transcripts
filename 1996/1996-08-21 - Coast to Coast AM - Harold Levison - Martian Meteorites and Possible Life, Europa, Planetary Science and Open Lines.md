@@ -1873,7 +1873,7 @@ And if Dr. Levison had any information on the source of these X-rays, or do all 
 The answer to your question is that now that we're looking in detail, other comets show X-rays.
 
 [02:31:47] Art Bell:  
-Oh, they do.
+Oh, they do?
 
 [02:31:48] Harold Levison:  
 Yes, and there's been a couple measured, and no one has any idea why. So there are speculations floating around, but no one's been able to understand why these things exist.

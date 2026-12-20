@@ -1859,7 +1859,7 @@ I met with the Lord and received the new, the revelation of the blood moon. And 
 You would have been out there during the blood moon. That's true. What? What did the Lord? What? What did the Lord say?
 
 [01:42:19] J.C. Webster:  
-J.C., you have been so kind and tolerant and forgiving up into this point. You have been weak in my presence, and you need to get it together. The spiritual cold war is over, J.C. The spiritual cold war.
+J.C., you have been so kind and tolerant and forgiving up until this point. You have been weak in my presence, and you need to get it together. The spiritual cold war is over, J.C. The spiritual cold war.
 
 [01:42:38] Art Bell:  
 And you are now the anointed one.

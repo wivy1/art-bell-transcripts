@@ -1235,7 +1235,7 @@ Yes.
 Okay, man, that's weird. I wonder. All right.
 
 [01:40:03] Elaine:  
-I know, and my dog, my bloodhound's out there howling. So the creatures out there, passing through, or standing around, or doing something.
+I know, and my dog, my bloodhound's out there howling. So the creature's out there, passing through, or standing around, or doing something.
 
 [01:40:10] Art Bell:  
 Really?

@@ -1470,7 +1470,7 @@ Well, just something to spice it up every now and then. Also, I've had once in m
 Right.
 
 [01:42:17] Caller 9:  
-And of course, this was a few months before 9/11. And since then, I've occasionally had repeating dreams, and every single time, I worried that it's something that's going to come true, and it never happens.
+And of course, this was a few months before 9/11. And since then, I've occasionally had repeating dreams, and every single time, I worry that it's something that's going to come true, and it never happens.
 
 [01:42:36] Art Bell:  
 Very very interesting. All right, let's ask Gillian, or I mean, Doctor Gillian. Dreams that repeat, as he just suggested, could be, or perhaps they're not precognitive. But it would suggest, wouldn't it, if you keep having it that it's some recurring cause?

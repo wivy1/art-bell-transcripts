@@ -776,13 +776,13 @@ Well, it's but they will be coming. You know, it's not going to go down at all. 
 All of that is happening.
 
 [01:07:53] Dannion Brinkley:  
-Yeah, and I mean, this is what this is '98, '99, and the discoveries, the things that will be discovered. I know that either in the jungles of Peru or in Egypt, somewhere in the Yucatan or somewhere in China, and a really something about of Spain and French and the French-Spanish border. Something important is going to happen in that that brings that awareness.
+Yeah, and I mean, this is what this is '98, '99, and the discoveries, the things that will be discovered. I know that either in the jungles of Peru or in Egypt, somewhere in the Yucatan or somewhere in China, and really something about the Basque region of Spain and the French-Spanish border. Something important is going to happen in that that brings that awareness. Does that help?
 
 [01:08:26] Caller 6:  
-Can help?
+Yes, definitely.
 
 [01:08:27] Dannion Brinkley:  
-Yes, that's. And what to make? What it really means, though, is we're on a timeline where we're regaining control of ourselves. We're accepting who we are as spiritual beings, not any of this to be frightened of. I don't talk about the stuff to frighten people, but if you know that this is what's happening, just like the thing that happened today, I ask everybody that the kids who killed today and were killed that all of us take a few moments and surround the families who lost their children with love, and the same way you did for me so many times, and for all those parents whose children did it to also surround them with love.
+And what it really means, though, is we're on a timeline where we're regaining control of ourselves. We're accepting who we are as spiritual beings, not any of this to be frightened of. I don't talk about the stuff to frighten people, but if you know that this is what's happening, just like the thing that happened today, I ask everybody that the kids who killed today and were killed that all of us take a few moments and surround the families who lost their children with love, and the same way you did for me so many times, and for all those parents whose children did it to also surround them with love.
 
 [01:09:08] Art Bell:  
 They're going to need it

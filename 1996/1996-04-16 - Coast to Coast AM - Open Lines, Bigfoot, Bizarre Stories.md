@@ -235,7 +235,7 @@ Okay. And do you have any information on what happened to that tether thing we s
 Yes, it burned up in the atmosphere about what is it now, folks? About three weeks ago. As it came back in, first time caller line, you're on the air. Good morning.
 
 [00:27:39] Caller 4 (Don):  
-Ah, good morning. All right, this is Don in Mount Vernon, Washington, listening to 50 kilowatt KOMO.
+Ah, good morning, Art. This is Don in Mount Vernon, Washington, listening to 50 kilowatt KOMO.
 
 [00:27:45] Art Bell:  
 KOMO. Oh, it's a big one. Hi, Don.

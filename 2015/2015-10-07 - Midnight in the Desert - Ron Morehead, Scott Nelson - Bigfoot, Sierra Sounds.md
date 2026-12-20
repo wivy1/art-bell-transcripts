@@ -67,7 +67,7 @@ Well, it gets under your skin. I, with some other hunters, encountered these cre
 Mm-hmm. Okay. Let me ask this: Were you actually looking for Bigfoot?
 
 [00:12:44] Ron Morehead:  
-No, I wasn't. No, not at all. One of the hunters, original hunters up there, there's six of us involved that had this thing going on, and one of them got scared off the mountain. He wouldn't go back, and that's how I got involved actually, because he, the wives were worried because men hadn't came back, and they heard the story of what was going on up there, and they wanted him to go back and see if the guys were okay, because we didn't know what was dealing. They didn't know what they was dealing with. So he invited me to go with him. I was a friend of the families anyway, so I got up there, and that kind of got me part of the group. That was '71, and so that's when I seen my first huge track, and that's when I got involved.
+No, I wasn't. No, not at all. One of the hunters, original hunters up there, there's six of us involved that had this thing going on, and one of them got scared off the mountain. He wouldn't go back, and that's how I got involved actually, because he, the wives were worried because men hadn't came back, and they heard the story of what was going on up there, and they wanted him to go back and see if the guys were okay, because we didn't know what was dealing. They didn't know what they was dealing with. So he invited me to go with him. I was a friend of the family's anyway, so I got up there, and that kind of got me part of the group. That was '71, and so that's when I seen my first huge track, and that's when I got involved.
 
 [00:13:26] Art Bell:  
 Okay, you've seen a huge track. Have you actually seen a Bigfoot ever?
@@ -938,7 +938,7 @@ This is the sound you hear-the big cracks and rhythmic rock popping, basically-t
 Right. If I hear the sound of cracking rocks, I'm gone real quickly, because whatever can crack rocks can certainly do something like that to skulls. Here we go. Listen carefully. Wow, actively cracking rocks! Holy moly! I don't know what to say about that. Sounded like big rocks too.
 
 [01:17:58] Ron Morehead:  
-You know, I might say this: the man we took up there, Joe Hauser, who is outside, he's a survivalist, he's a wildlife biologist, very qualified, and he found a batch of rocks over behind a huge outcropping that were not indigenous to the area. It was a pile of rocks which I had never noticed before; none of us had, and they were brought from the river way down below, eight miles trek. No one hauls rocks up there, believe me, but they were not from there. And we've often wondered where those rocks that they were piling together that night.
+You know, I might say this: the man we took up there, Joe Hauser, who is outside, he's a survivalist, he's a wildlife biologist, very qualified, and he found a batch of rocks over behind a huge outcropping that were not indigenous to the area. It was a pile of rocks which I had never noticed before; none of us had, and they were brought from the river way down below, eight miles trek. No one hauls rocks up there, believe me, but they were not from there. And we've often wondered, were those rocks that they were piling together that night?
 
 [01:18:33] Art Bell:  
 Yeah, holy moly! I guess, Scott, in that, not a lot for you to decipher, huh?

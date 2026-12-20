@@ -1200,7 +1200,7 @@ Under hypnosis. Yes, it's possible.
 I guess. How do you feel about that? I mean, is that scary to you, or have you come to terms with it, or how do you feel about it?
 
 [01:48:40] John Burroughs:  
-Well, okay. First of all, for it to come out under hypnosis back in '88 was mind blowing and all the stuff around it. Okay, but as years have evolved, it's become more and more clear that what seems so crazy in 1988 now could be possible. The only question I have is what, why would they come back for me? You know, why did they make that so clear?
+Well, okay. First of all, for it to come out under hypnosis back in '88 was mind blowing and all the stuff around it. Okay, but as years have evolved, it's become more and more clear that what seemed so crazy in 1988 now could be possible. The only question I have is what, why would they come back for me? You know, why did they make that so clear?
 
 [01:49:03] Art Bell:  
 Well, they obviously had. Yeah, they obviously had intense interest in you, or you wouldn't have been going back.
