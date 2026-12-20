@@ -1873,10 +1873,10 @@ Yeah, I have you to thank for all my out-of-body experiences I've had over the y
 Really? You heard some of my old shows on them?
 
 [01:58:02] Caller 9:  
-Oh, your first show I listened to was the night Chuck Harder. You were talking about Chuck Harder was missing.
+Oh, your first show I listened to was the night Chuck Harder. You were talking about Chuck Harder was missing. I don't know if you remember that.
 
 [01:58:09] Art Bell:  
-Wow, man, that was a long time ago. Sure, I remember.
+Oh, man, that was a long time ago. Sure, I remember.
 
 [01:58:12] Caller 9:  
 A long time ago, but I had my father had passed away, and my mother was an invalid, and my sister lived with her, and she used to go to work really early in the morning, and I used to get up and drive over to my mother's, and what I found out was it was interrupted sleep was causing it, but I had you had Albert Taylor on one night.

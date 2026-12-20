@@ -152,7 +152,7 @@ And yes, she sees it. I was sleeping, on I was like sleeping, on my bunk bed, an
 Did mommy? Does mommy tell you why she wanted nobody to see her? But you?
 
 [00:18:20] Antoinette (recording):  
-Well, because she thought that she was going to tell everybody that I'm seeing spirits, and she trusts me that I won't tell nobody that I'm seeing spirits except the social worker. And she thinks that you're going to be telling the whole world or something.
+Well, because she thought that she thought that she was going to tell everybody that I'm seeing spirits, and she trusts me that I won't tell nobody that I'm seeing spirits except the social worker. And she thinks that you're going to be telling the whole world or something.
 
 [00:18:39] Russ (recording):  
 Anything else you can remember? You want to say anything?

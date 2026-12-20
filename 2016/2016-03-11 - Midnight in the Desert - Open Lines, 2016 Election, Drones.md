@@ -1045,7 +1045,7 @@ I remember that one of those last shows you had.
 Yes.
 
 [01:17:14] Caller 13 (Crypto Lord):  
-You're on Periscope holding the light bulbs up. I was thinking about that tonight when you came on.
+I remember you were on Periscope holding the light bulbs up. I was thinking about that tonight when you came on.
 
 [01:17:19] Art Bell:  
 I did. I didn't think it did any good to do that, but I did go on Periscope. I held up a real light bulb, and then I well, let me ask. Did you buy it when you heard that crunch? Did you think that I had done it?

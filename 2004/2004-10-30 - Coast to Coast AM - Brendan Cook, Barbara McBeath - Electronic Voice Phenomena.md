@@ -1510,7 +1510,7 @@ Yeah, I'm with you. All right. Now listen, everybody. Listen to this again. And 
 He probably did what they deserved. Probably gave what they deserved.
 
 [01:37:57] Art Bell:  
-That is exactly what it sounds like to me. Now, is that the idea implanted in my mind or not? I don't know. Some of them are so unambiguous that it's clearly what's being said, and other times we've had little arguments about what it is. I'm sure that sitting around the table reviewing these tapes, when you do get one of these, it's how long in sitting there playing it again and again, trying to decide what really is being said.
+That is exactly what it sounds like to me. Now, is that the idea implanted in my mind or not? I don't know. Some of them are so unambiguous that it's clearly what's being said, and other times we've had little arguments about what it is. I'm sure that sitting around the table reviewing these tapes, when you do get one of these, it's how long in sitting there playing it again and again and again and again, trying to decide what really is being said?
 
 [01:38:31] Brendan Cook:  
 You know, some are really quick. I mean, some we can come up with an answer within you know two minutes of hearing it. I mean, especially this they sat back to back one. I think all of us pretty much heard the same thing. One person I think heard we sat back to back, but I mean the majority of it was sat back to back that we heard.

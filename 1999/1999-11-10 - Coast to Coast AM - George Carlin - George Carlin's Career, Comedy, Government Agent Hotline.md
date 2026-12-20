@@ -883,7 +883,7 @@ We've got a really big problem.
 Right, but I think that from what I got from your news report, they were talking about strictly the 911 P.S.A.P.s, the public, you know, safety answering positions. And you're right. If you hit that little button to transfer to a secondary agency, usually it goes on 911 first, which is you know radio control lines, and then if it doesn't do it, it dials a seven-digit number. Now, granted, if that fails, as you know, you use ingenuity. You simply simply pass the call, you know, through other means, relaying it yourself without having to.
 
 [01:14:08] Art Bell:  
-Yeah, but but but but there would be a potential gigantic logjam. Now, the only thing I was saying, the only thing I was saying is for the president to say that our savings and our safety are taken care of, and then while his own committee is saying half, fifty percent are not compliant.
+Yeah, but there would be a potential gigantic logjam. Now, the only thing I was saying, the only thing I was saying is for the president to say that our savings and our safety are taken care of, and then while his own committee is saying half, fifty percent are not compliant.
 
 [01:14:27] Caller 8 (Larry):  
 Well, I think
@@ -1078,7 +1078,7 @@ Oh, sure. I was a class clown.
 Yeah.
 
 [01:27:51] George Carlin:  
-As they say, and in fact, I had an album by that title at one time that that that did very well for me. And yeah, my my attitude in school was that as long as I wasn't going to get an education, why should these other children get one? So
+As they say, and in fact, I had an album by that title at one time that did very well for me. And yeah, my my attitude in school was that as long as I wasn't going to get an education, why should these other children get one? So
 
 [01:28:06] Art Bell:  
 I don't know if that was my attitude, but I did that too. I constantly asked irrelevant questions.
@@ -1162,7 +1162,7 @@ Well, the nine one one thing is great because those that's where the guns are. Y
 You're rooting for disasters.
 
 [01:31:47] George Carlin:  
-I do sort of just for my entertainment. It's a very selfish thing, but I I sort of root that that that I mean I love an earthquake. I love a bigger earthquake. They're never as big as I'd like.
+I do sort of just for my entertainment. It's a very selfish thing, but I I sort of root that... I mean I love an earthquake. I love a bigger earthquake. They're never as big as I'd like.
 
 [01:31:59] Art Bell:  
 Have you have you ever been in one?
@@ -1300,7 +1300,7 @@ And and I love that. I really don't like the entanglements because people are a 
 I know. Well, there's a problem with celebrity, and I've-I've had a real problem dealing with that, George. Sure. You never really exactly know why people want to be your friend, and unfortunately, a lot of times it has to do with your celebrity, and
 
 [01:40:40] George Carlin:  
-So it's tough. It's really tough. Well, well, fortunately, I don't even-I never really. That circle of my radar is very acute, and I don't. There aren't many people who get past that circle. Who, if they're just really trying to suck up or be sycophantic or look for something, I mean, that they don't even get past the first ring. But, but, but there are people who you can tell the difference between a genuine compliment, you can, and an artificial one.
+So it's tough. It's really tough. Well, well, fortunately, I don't even-I never really. That circle of my radar is very acute, and I don't. There aren't many people who get past that circle. Who, if they're just really trying to suck up or be sycophantic or look for something, I mean, that they don't even get past the first ring. But there are people who you can tell the difference between a genuine compliment, you can, and an artificial one.
 
 [01:41:05] Art Bell:  
 Still,
@@ -1393,7 +1393,7 @@ A chemical accident. We crawled, in other words, way back when, out of some mud 
 Some catalytic agent took the ingredients and put them together, and it's probably happened in a million or ten million or ten billion other places in the universe, and it's just it's all just an accident. The interesting thing.
 
 [01:47:58] Art Bell:  
-Well, but but but if man evolved from monkeys and apes,
+Well, but if man evolved from monkeys and apes,
 
 [01:48:01] George Carlin:  
 Yeah,
@@ -1480,7 +1480,7 @@ That's not bad.
 No,
 
 [01:50:32] George Carlin:  
-I, I, I just think it's, it's stimulating to, to entertain these possibilities, and I really don't understand people who run around wringing their hands and saying, oh, wouldn't it be awful? Oh, this is terrible. I think, hey, you're here for the ride. This is an adventure. I call it my entertainment. The file in my computer on all of this stuff is called my entertainment. Philosophers have said for for I don't know millennia they've said why are we here? And I'll tell you why I'm here. I'm here for the show. I want to see a good show while I'm here, and if it includes giving my life for the sake of entertainment, I'll go. I'll go. This is such you know it's such a short term deal.
+I just think it's, it's stimulating to, to entertain these possibilities, and I really don't understand people who run around wringing their hands and saying, oh, wouldn't it be awful? Oh, this is terrible. I think, hey, you're here for the ride. This is an adventure. I call it my entertainment. The file in my computer on all of this stuff is called my entertainment. Philosophers have said for for I don't know millennia they've said why are we here? And I'll tell you why I'm here. I'm here for the show. I want to see a good show while I'm here, and if it includes giving my life for the sake of entertainment, I'll go. I'll go. This is such you know it's such a short term deal.
 
 [01:51:11] Art Bell:  
 Well, then you're about to be really happy, a happy camper, because I think between now and the spring of 2000,
@@ -1582,7 +1582,7 @@ Yeah.
 So, if one little power company can do that, what's going to happen if ten percent of them fail?
 
 [01:54:25] George Carlin:  
-Yeah, it's nice to consider. And I'm not even prepared, Art. You know, I have a few cans of spaghetti. We have a couple of books and matches, and you know, we feel we're going to be okay. But you know, I'm along for the ride, and if I die, hey, it's okay with me. As long as things get really messed up, I just like the idea that that that I can turn. Well, maybe I can't turn on the news. I guess I got one of those wind-up radios you have.
+Yeah, it's nice to consider. And I'm not even prepared, Art. You know, I have a few cans of spaghetti. We have a couple of books and matches, and you know, we feel we're going to be okay. But you know, I'm along for the ride, and if I die, hey, it's okay with me. As long as things get really messed up, I just like the idea that I can turn. Well, maybe I can't turn on the news. I guess I got one of those wind-up radios you have.
 
 [01:54:53] Art Bell:  
 Yeah.
@@ -1597,7 +1597,7 @@ They're going to get hammered.
 Yeah,
 
 [01:55:22] Art Bell:  
-I I I had a guy who called me who said that he's looking around at everything that's happening on Earth right now, environmentally and every other way you can imagine, socially of the kids killing kids, all the rest of it, and he's saying, you know, Mother Earth is mad, and and she's she's going to do something. And I said, no, Mother Earth doesn't get mad; she gets even. And that's that's what I think. I think if things get out of balance,
+I had a guy who called me who said that he's looking around at everything that's happening on Earth right now, environmentally and every other way you can imagine, socially of the kids killing kids, all the rest of it, and he's saying, you know, Mother Earth is mad, and and she's she's going to do something. And I said, no, Mother Earth doesn't get mad; she gets even. And that's that's what I think. I think if things get out of balance,
 
 [01:55:49] George Carlin:  
 Yeah,
@@ -1660,7 +1660,7 @@ Oh no, I would be open to it. At least that's my opinion. Standing here now, I c
 Do you think that it's more likely that we are a product of the God of the Bible we talked about earlier, or perhaps intervention by others?
 
 [01:59:16] George Carlin:  
-Well, I think I think very strongly that that that is that is the probability. I think there's a leap, and and I'm not up to this, I'm not up on this as much as I was at one time when my reading was a little more intense. But I think there's a gap, there's a leap in human intellectual attainment that is unexplained, and I do believe it is probable that we are a hybrid of some kind. The the the book the Sitchin's book of *The 12th Planet*.
+Well, I think very strongly that that is the probability. I think there's a leap, and and I'm not up to this, I'm not up on this as much as I was at one time when my reading was a little more intense. But I think there's a gap, there's a leap in human intellectual attainment that is unexplained, and I do believe it is probable that we are a hybrid of some kind. The book the Sitchin's book of *The 12th Planet*.
 
 [01:59:50] Art Bell:  
 Sitchin, yes.
@@ -1675,7 +1675,7 @@ Well, he postulates we were all a bunch of gold diggers.
 Yes, that's right.
 
 [02:00:00] Art Bell:  
-And that that that planet will come back, and you have to wonder what those who created with us would. I mean, look at California for example. Now this may be a little lighthearted, but when I was young, it was the coolest thing to go to California, and I did. I got up and I left and I went to California, and it was great. Today, when I go to California, I am appalled. I am absolutely appalled. I mean, what has happened to that golden state, that once great place to go to? It is regulated to death, taxed to death. It's a disaster. It's a social disaster. I mean, you can go and spend a little time in a lot of cities in California, and you can count the muzzle flashes. You know.
+And that planet will come back, and you have to wonder what those who created with us would. I mean, look at California for example. Now this may be a little lighthearted, but when I was young, it was the coolest thing to go to California, and I did. I got up and I left and I went to California, and it was great. Today, when I go to California, I am appalled. I am absolutely appalled. I mean, what has happened to that golden state, that once great place to go to? It is regulated to death, taxed to death. It's a disaster. It's a social disaster. I mean, you can go and spend a little time in a lot of cities in California, and you can count the muzzle flashes. You know.
 
 [02:00:45] George Carlin:  
 Yes, and it's just ugly. It's ugly to the eye, from the air, from the ground. There are too many humans to begin with everywhere. There are certainly too many of them packed into the population centers of California. I live in Southern California. The one thing I can say that I have good about my existence there is I live in Venice, down on those little canals, and I hear the ducks every night or in the middle of the morning. And at least I'm close to the ocean, and I'm a little bit away from the sound of traffic, and it's like a small oasis, but I agree with you, and and I think it's true of most everywhere. Too many people, too much acquisition of goods, too many people hunting money and position and possessions. Everyone wants a salad shooter. Everyone wants a pair of sneakers with lights in them. Everyone wants a a shirt with the number of some foolish basketball player on the back of it. And we've been bought off. We've been bought off with all these gadgets and toys. But two things I think that happened to this species that are irreversible and that destroyed us are the belief in a man in the sky. That's the sky god, as Gore Vidal calls him. The belief in the sky god who who keeps a scorecard on us, and has a burning pit of hell for some of us, and the other is the pursuit of goods, commerce, rampant consumerism. The next HBO show I do is called The Great American Cattle Drive. But the American cattle are not being prepared for market in order to be sold. They're there for buying. They're there to do the buying. Get them to the mall. Get these suckers to the mall. Put them on the internet. Get them buying from e-commerce. Get them in the mall. It's just it's just repulsive and disgusting. And it's one of the reasons I quit this species. It's one of the reasons I backed off and said, wait a minute, that's you over there, folks. This is me over here. I'll go my way, and if it costs me something, fine. I'll pay whatever price it is.
@@ -1762,7 +1762,7 @@ Well, okay, fine. Now that I agree to, I agree with. Let me let me point somethi
 All right.
 
 [02:11:13] George Carlin:  
-I have often confronted. Well, originally I confronted it for myself, but I've been confronted with the idea of you know when does one sell out? When have you sold out? Yeah. And I have a problem with people who try to make that a black or white issue. To me, the idea of compromise or adjustment is is on a scale. It's on a continuum. The most the purest person in the world would have to live in the woods and eat bark and make his own clothing to be truly pure. I mean, even Ted Kaczynski, who hated technology, used a typewriter to type his manifesto. Absolutely. And he rode buses, the interstate bus system, to go to a post office to mail the United States government to mail his bombs, which were also a form of crude technology. And certainly, no one would say, "Well, Ted's a sellout." So these things exist on a scale, a sliding scale, and and each person must decide how much of an adjustment or compromise, if you will, they are going to make in order to do the thing that's important to them, in order to to to continue to be the person they they want to be. And I have to sell tickets. I have to sell CDs. I have to be in the commercial world. I talked about my IRS problem. That's only because I earned big, so I'm not pure. I don't, you know, I don't, I don't say that that's my scene. My scene is that I try to to keep as much of my of my values intact as I can and still exist in this world and not be some sort of a martyr when everyone else is running around taking care of their selves.
+I have often confronted. Well, originally I confronted it for myself, but I've been confronted with the idea of you know when does one sell out? When have you sold out? Yeah. And I have a problem with people who try to make that a black or white issue. To me, the idea of compromise or adjustment is is on a scale. It's on a continuum. The most the purest person in the world would have to live in the woods and eat bark and make his own clothing to be truly pure. I mean, even Ted Kaczynski, who hated technology, used a typewriter to type his manifesto. Absolutely. And he rode buses, the interstate bus system, to go to a post office to mail the United States government to mail his bombs, which were also a form of crude technology. And certainly, no one would say, "Well, Ted's a sellout." So these things exist on a scale, a sliding scale, and and each person must decide how much of an adjustment or compromise, if you will, they are going to make in order to do the thing that's important to them, in order to continue to be the person they they want to be. And I have to sell tickets. I have to sell CDs. I have to be in the commercial world. I talked about my IRS problem. That's only because I earned big, so I'm not pure. I don't, you know, I don't say that that's my scene. My scene is that I try to to keep as much of my of my values intact as I can and still exist in this world and not be some sort of a martyr when everyone else is running around taking care of their selves.
 
 [02:12:58] Art Bell:  
 Did you read? Did you ever read Kaczynski's manifesto?
@@ -1894,7 +1894,7 @@ Well, that sounds as if as if he doesn't get much joy from the process that he's
 Yes.
 
 [02:22:29] George Carlin:  
-I get to have, even though I was a kind of a lonesome kid, and I love my lonership, and I love being alone in the world, and Sally and I love being a little small unit separated from the rest. But you know something? When I go into an airport or a restaurant or a hotel lobby, I have people who say nice things to me, who say, "I saw you in 1971. I saw you in 1965. Oh, my sister used to. She loved you. She's she passed away last year, and she just had your book next to her." All of these strange stories about how you touched people's lives, and I think of it as an extended family, for whom I don't have to buy Christmas gifts. They like me. I like them one at the time as I meet them. But but it's a wonderful gift to have, and and and it's part of that paradox. Like I say, the the cynic is really a disappointed idealist. Well, the loner is longing to belong to something. Somewhere in him there's the need to belong and be accepted. At least in my case, and I get a little of that. I get a lot of it.
+I get to have, even though I was a kind of a lonesome kid, and I love my lonership, and I love being alone in the world, and Sally and I love being a little small unit separated from the rest. But you know something? When I go into an airport or a restaurant or a hotel lobby, I have people who say nice things to me, who say, "I saw you in 1971. I saw you in 1965. Oh, my sister used to. She loved you. She's she passed away last year, and she just had your book next to her." All of these strange stories about how you touched people's lives, and I think of it as an extended family, for whom I don't have to buy Christmas gifts. They like me. I like them one at the time as I meet them. But but it's a wonderful gift to have, and it's part of that paradox. Like I say, the the cynic is really a disappointed idealist. Well, the loner is longing to belong to something. Somewhere in him there's the need to belong and be accepted. At least in my case, and I get a little of that. I get a lot of it.
 
 [02:23:30] Art Bell:  
 But kind of afraid too at the same time, right?
@@ -2092,7 +2092,7 @@ I was nineteen years old. It was a daytime station, a thousand watts. It was cal
 That's right.
 
 [02:33:31] George Carlin:  
-So it was a good station, and I had a very lucky childhood. I got to plan my own life and live it out, and I consider myself a very lucky man. And I've worked hard for it too, but that's genetic, you know. Working hard is not something you you you decide. It's something that comes to you because you. I kind of feel like you ought to do it.
+So it was a good station, and I had a very lucky childhood. I got to plan my own life and live it out, and I consider myself a very lucky man. And I've worked hard for it too, but that's genetic, you know. Working hard is not something you decide. It's something that comes to you because you. I kind of feel like you ought to do it.
 
 [02:33:49] Art Bell:  
 I I always knew too exactly what I was going to do. Radio all the way, and it's been that all my life. And but but there are so many people out there who are, I don't know, they're they have no idea what they want to do. Yeah. You talk to the kids, and like I don't know.
@@ -2272,7 +2272,7 @@ Pardon me. Pardon me.
 Tuskegee.
 
 [02:39:46] George Carlin:  
-Yes. Well, you can you can go on and on.
+Yes. Well, you can go on and on.
 
 [02:39:49] Art Bell:  
 Hazel O'Leary, our own energy secretary, walking out incredibly just a couple of years ago and saying we fed plutonium to kids and pregnant women and stuff like
@@ -3045,10 +3045,10 @@ It really is. You're correct. I agree with
 You. I've listened to it actually since I say I've been listening to shortwave since 1972. I think I missed WNYW, your former commercial shortwave station out in New York. I missed them by about a year or two, I think. Yeah, and they were around. They were the old. I think they were the old WRUL, which was out of Boston, Mass, and then they moved it to New York.
 
 [03:28:05] Art Bell:  
-Well, we have contemplated now for years, thank you, putting the show on shortwave, but we just haven't done it. And you know why? Because of what I just talked about. Because we don't want to get mixed up with a lot of what's on there now. That's not to say we will not eventually go on some shortwave station, but there's so much of radical radio that we just don't want to get mixed up in it. So we've had some opportunities and haven't done it. Then, of course, there's been sort of a race of technology that has overtaken shortwave. With satellite delivery, you can you can talk to people all over the world without any fading and the rest of that because so much has changed. Eventually, radio will come to you. Let me bitch about something while I've got the chance. You know these various television services like the Dish Service or DirecTV, I've got both of them here, and they're wonderful, but they've got like a hundred music channels. I mean, you can hear Italian polka channel music 24 hours a day. And so my question is, since talk radio is the number one format in the world, how are these satellite services servicing their customers by not put putting talk having at least one channel, one channel for talk radio? I think it's an abomination. It's ridiculous. Why aren't we on these direct satellite services? Talk radio should be all over it. At least one channel. So if you next time you send in your build a dish or direct or RCA whoever you deal with, raise hell with them. Tell them how come you don't have talk radio on there? What the hell's the matter with you people? Who needs all of that music? I mean, the music is nice. It's fine, but there is this other medium. In fact, the all-consuming talk radio medium, number one right now, and you guys don't even have it. What the hell's the matter with you? Raise hell with them. West of the Rockies, you're on the air.
+Well, we have contemplated now for years, thank you, putting the show on shortwave, but we just haven't done it. And you know why? Because of what I just talked about. Because we don't want to get mixed up with a lot of what's on there now. That's not to say we will not eventually go on some shortwave station, but there's so much of radical radio that we just don't want to get mixed up in it. So we've had some opportunities and haven't done it. Then, of course, there's been sort of a race of technology that has overtaken shortwave. With satellite delivery, you can talk to people all over the world without any fading and the rest of that because so much has changed. Eventually, radio will come to you. Let me bitch about something while I've got the chance. You know these various television services like the Dish Service or DirecTV, I've got both of them here, and they're wonderful, but they've got like a hundred music channels. I mean, you can hear Italian polka channel music 24 hours a day. And so my question is, since talk radio is the number one format in the world, how are these satellite services servicing their customers by not put putting talk having at least one channel, one channel for talk radio? I think it's an abomination. It's ridiculous. Why aren't we on these direct satellite services? Talk radio should be all over it. At least one channel. So if you next time you send in your build a dish or direct or RCA whoever you deal with, raise hell with them. Tell them how come you don't have talk radio on there? What the hell's the matter with you people? Who needs all of that music? I mean, the music is nice. It's fine, but there is this other medium. In fact, the all-consuming talk radio medium, number one right now, and you guys don't even have it. What the hell's the matter with you? Raise hell with them. West of the Rockies, you're on the air.
 
 [03:30:29] Caller 18:  
-Hi Art. You know the the the song you were asking about, mother and child reunion.
+Hi Art. You know the song you were asking about, mother and child reunion.
 
 [03:30:35] Art Bell:  
 Yes.

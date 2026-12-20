@@ -1196,7 +1196,13 @@ Honestly, it hits me that way too. I mean, if these things are intelligent to so
 Oh yeah, yeah. They're. I think these. These. I think they're more intelligent in certain aspects than we are, because they're not destroying the environment. They're. They. They seem like they're. They're friendly when they need to be, or or or maybe they're defensive when they need to be as well. They. They sound like defensive creatures, and and they do small or they do sound very intelligent.
 
 [01:37:12] Art Bell:  
-She also is defensive. Defensive of it. In other words, she's she's worried about it. She doesn't want it hurt. All right. Listen. Thanks, buddy. I appreciate the call and your assessment. Take care.
+She also is defensive. Defensive of it. In other words, she's she's worried about it. She doesn't want it hurt. All right. Listen. Thanks, buddy. I appreciate the call and your assessment.
+
+[01:37:22] Caller 8 (Tom):  
+Thank you, buddy.
+
+[01:37:23] Art Bell:  
+Take care.
 
 [01:37:23] Caller 8 (Tom):  
 Yep.

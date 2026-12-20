@@ -258,9 +258,6 @@ So we're going to talk about him. But they did two other things. They allowed re
 [00:24:09] Gerald Celente:  
 They are putting pension funds in.
 
-[00:24:11] Art Bell:  
-They pumped in over 200.
-
 [00:24:13] Gerald Celente:  
 They pumped in over $200 billion into the equity markets. They're banning short selling, trying to keep the equity markets. Yeah, matter of fact, they may blow your brains out if you short sell because they said that they. I'm serious. They said it would be a violation. The police. They were going to. The police would be after you. They also, when the market started going down in late July,
 

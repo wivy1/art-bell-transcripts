@@ -1054,7 +1054,7 @@ I don't know if they could go that far.
 Well, jump off a cliff.
 
 [01:59:10] David Jacobs:  
-Anything is possible. I don't know if they could go that far, but and I don't want to have that. You know, I don't want to see that happen. But nobody does. They can, in fact, control people very, very well. Very well, indeed.
+Anything is possible. I don't know if they could go that far, but I don't want to know. I don't want to have that. You know, I don't want to see that happen. But nobody does. They can, in fact, control people very, very well. Very well, indeed.
 
 [01:59:29] Art Bell:  
 Okay. All right. First time caller line, real quick. You're on the air. Going once. Yes. Hello.

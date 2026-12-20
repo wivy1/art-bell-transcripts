@@ -1379,7 +1379,7 @@ I'm here to service, and I believe if you do the right thing, the universe takes
 Well, clearly you help people, and even the psychics, perhaps some of the ones you're talking about. They also seem to help the living because the living, get some information that for them is a convincing, and they become totally believers that they just communicated with their relative and they have and they're comforted and it certainly helps the living. There's I don't think any question about that.
 
 [01:24:20] James Van Praagh:  
-Of course, there are mediums that of course are very good, good, excellent mediums out there. You bet there are. Definitely.
+There are mediums out there, of course. There are very good, good, excellent mediums out there. You bet there are. Definitely.
 
 [01:24:26] Art Bell:  
 How frequently are you able to discern? Since time means nothing for those who have passed on, how frequently are you able to discern from them what the future might hold?
@@ -1553,10 +1553,10 @@ Well,
 So to speak.
 
 [01:37:12] James Van Praagh:  
-Well, you know what the problem with that is this, and listen, I remember the first space shuttle. I knew was going to happen. What am I going to do? Call the government and say, you know what, this is going to be someone. The space shuttle is going to blow up. Well, a lot of people are going to say that. They're going to think it's crazy.
+Well, you know what the problem with that is this, and listen, I remember the first space shuttle. I knew was going to happen. What am I going to do? Call the government and say, you know what, this is going to be someone. The space shuttle is going to blow up.
 
-[01:37:24] Art Bell:  
-Well, a lot of people say, okay, put it in an envelope and mail it to someone or and anything, I don't know what you could do. I have no idea. Something that would be pretty solid proof.
+[01:37:22] Art Bell:  
+Well, a lot of people are going to say that. They're going to think it's crazy. Well, a lot of people say, okay, put it in an envelope and mail it to someone or and anything, I don't know what you could do. I have no idea. Something that would be pretty solid proof.
 
 [01:37:37] James Van Praagh:  
 You know, I don't know. Maybe there were some psychics that did know these things more detailed. I know. I can only speak about myself personally. I knew when I received that information, that feeling. It was just a feeling. It wasn't specific enough. I got more of a feeling of it, and I knew there was an East Coast, and I knew there was glass and smoke. What am I going to write? I mean, it's hard. It's hard to you know pin it down per se, because it is such a you know so intangible. Because it's just a sense. It's a different sense.

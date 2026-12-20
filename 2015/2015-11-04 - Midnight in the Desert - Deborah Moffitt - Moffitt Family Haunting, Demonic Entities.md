@@ -1349,11 +1349,8 @@ You know that's very actually a very good point. A very good point. It seems lik
 [01:21:15] Deborah Moffitt:  
 Right.
 
-[01:21:17] Art Bell:  
-Now,
-
 [01:21:17] Deborah Moffitt:  
-Now when they moved down to downstairs with us in the master bedroom, the entity no longer wrote upstairs because no one was up there to see it.
+Now, now when they moved down to downstairs with us in the master bedroom, the entity no longer wrote upstairs because no one was up there to see it.
 
 [01:21:26] Art Bell:  
 Right.

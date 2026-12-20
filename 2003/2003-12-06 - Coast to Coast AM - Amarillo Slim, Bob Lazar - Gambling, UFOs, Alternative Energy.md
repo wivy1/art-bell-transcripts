@@ -230,13 +230,13 @@ Oh, I'd let one of them eat it for about three days, and then go to a dark movie
 Now see, that's pretty close to a swindle.
 
 [00:17:56] Amarillo Slim:  
-What I just tell you,
+What did I just tell you?
 
 [00:17:58] Art Bell:  
 You did.
 
 [00:17:59] Amarillo Slim:  
-Told you, but see, that's a case of using your head instead of your ear. And anyway,
+I told you, but see, that's a case of using your head instead of your ear. And anyway,
 
 [00:18:04] Art Bell:  
 Oh well, that's true.

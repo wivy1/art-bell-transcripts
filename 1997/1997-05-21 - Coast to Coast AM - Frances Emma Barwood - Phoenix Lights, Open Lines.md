@@ -74,7 +74,7 @@ And won.
 I was the only woman.
 
 [00:09:58] Art Bell:  
-And and and Frances, on what issue? In other words, what do you think accounted for your victory? Why Why do you think you won?
+And Frances, on what issue? In other words, what do you think accounted for your victory? Why Why do you think you won?
 
 [00:10:06] Frances Emma Barwood:  
 Well, there were a lot of things. I don't have a problem with telling people when they ask a question exactly where I stand on anything, and I've always been that way. I don't see why not. You know, you either are what you are, or you have to make up so many things to cover up what you pretend to be that you end up really mixed up.
@@ -635,7 +635,7 @@ I'd guess probably about about three thousand feet up in the air.
 Three thousand feet.
 
 [00:47:32] Caller 1:  
-Yeah, from where we were. And you know, you know, this stuff is it's just been weird here, and it's about time somebody in government, I guess, you know, talks about some at least, you know, poses a question to some of the powers that be, because this is obviously something that's really happening, and I don't think it's the military. If it was the military, well,
+Yeah, from where we were. And you know, this stuff is it's just been weird here, and it's about time somebody in government, I guess, you know, talks about some at least, you know, poses a question to some of the powers that be, because this is obviously something that's really happening, and I don't think it's the military. If it was the military, well,
 
 [00:47:59] Art Bell:  
 Then the least they could do is say so. It's a classified project. Yes, it was us.
@@ -692,7 +692,7 @@ Ah, you're going to get a lot of calls, Frances.
 I have gotten a lot of calls, but that's okay because I I really feel that for one thing, people are relieved to talk about it, and it's kind of they've been afraid to say anything to anybody, and I would say most of my calls when they call, they say you know we didn't say anything to anybody because we're just so afraid that somebody would laugh at us and think we're crazy. So just by talking about it, that's one thing. But you know, it helps to get everybody where they were at the time and the angle they saw it at. And the the group skywatchers is doing like kind of a big map where they're marking all where the people were and where they saw it. And
 
 [00:49:58] Art Bell:  
-You should know you're not alone, Frances. There's a congressman named Schiff in New Mexico, who has run into some brick walls trying to ask questions about what occurred at Roswell. So many brick walls that you know he was just doing a casual a request for information, and the brick wall was so hard and so thick that he became suspicious and began digging deeper. And lo and behold, the records of the time in question, unfortunately, were destroyed. Ah, in in in total, it was an amazing story. So you're not the only one, but you are a very brave one because not too many people in government at any level are willing to even open their mouths and ask a question like this.
+You should know you're not alone, Frances. There's a congressman named Schiff in New Mexico, who has run into some brick walls trying to ask questions about what occurred at Roswell. So many brick walls that you know he was just doing a casual a request for information, and the brick wall was so hard and so thick that he became suspicious and began digging deeper. And lo and behold, the records of the time in question, unfortunately, were destroyed. Ah, in total, it was an amazing story. So you're not the only one, but you are a very brave one because not too many people in government at any level are willing to even open their mouths and ask a question like this.
 
 [00:50:45] Frances Emma Barwood:  
 Well, you know, I don't consider myself brave because it to me it's kind of that's the way it should be. But I'm also a Christian, and somebody said, well, how can you you know even think that this could be from somewhere else? And I said, well, I didn't say that, but you know, people are the only ones that limit God to Earth. He's supposed to be the God of the universe.
@@ -836,7 +836,7 @@ Right. The flare story seemed to flare up and then quickly die off.
 Yeah, I think it started the next day because of the video. the only video they had, these things were looked stationary, and somebody said, "Well, the only thing that we know that can do that are the military flares that have the parachutes. They seem to tend to hold their position for a while and then disappear." So, but that was just making an explanation for the video that really has nothing to do with the fact that this thing floated for miles and miles.
 
 [00:59:00] Art Bell:  
-Yes, indeed. How do you feel about the city's reaction? Now, I read the the the piece by the Republic on the air, and the city's reaction seems to be, we don't want to investigate anything like that.
+Yes, indeed. How do you feel about the city's reaction? Now, I read the piece by the Republic on the air, and the city's reaction seems to be, we don't want to investigate anything like that.
 
 [00:59:18] Caller 3 (Scott):  
 It seems to be nervous. It seems to be a nervous reaction. The only thing I've heard from the mayor, any quote that I, it may not even be a real quote, but it seems that he said there are no UFOs over Phoenix. And that's where the terminology of UFO gets confused. People forget it. It doesn't mean it's something from outer space. It just we don't know what it is.
@@ -881,7 +881,7 @@ Oh, I definitely will. I've held off long enough. Thank you.
 All right, thank you very much, caller. Frances, hold on, we'll be right back. Frances Barwood, a Phoenix City Councilwoman who dared to speak up about what's going on in her skies is my guest for the moment. If you're in Phoenix, please give us a call. I'm Art Bell.
 
 [01:02:42] Art Bell:  
-Good morning, everybody. I'm Art Bell. My guest is Phoenix Councilwoman Frances Barwood, who had the nerve to simply ask that this massive, massive, whatever in the hell it was above Phoenix, be investigated. And she more or less hit a political brick wall. Are you surprised? We're sort of holding our lines open as we're able for Phoenix people to call in. So if you saw it, if you're in Phoenix, please pick one of the any of the numbers that you're able to get through on, and give us a call. We'll get back to Frances Barwood for another 30 minutes in a moment. All right, back now to Councilwoman Frances Barwood, Councilwoman for the City of Phoenix, and I'm curious, Frances, how how's the rest of the media, other than the the the Republic, treated you? I mean, have you done radio interviews? Have you talked to people? What's the deal?
+Good morning, everybody. I'm Art Bell. My guest is Phoenix Councilwoman Frances Barwood, who had the nerve to simply ask that this massive, massive, whatever in the hell it was above Phoenix, be investigated. And she more or less hit a political brick wall. Are you surprised? We're sort of holding our lines open as we're able for Phoenix people to call in. So if you saw it, if you're in Phoenix, please pick one of the any of the numbers that you're able to get through on, and give us a call. We'll get back to Frances Barwood for another 30 minutes in a moment. All right, back now to Councilwoman Frances Barwood, Councilwoman for the City of Phoenix, and I'm curious, Frances, how how's the rest of the media, other than the Republic, treated you? I mean, have you done radio interviews? Have you talked to people? What's the deal?
 
 [01:03:51] Frances Emma Barwood:  
 I've done a few. When anybody asks me, I I'll talk to anybody. So it's kind of it's been interesting. When I'm not on a show, I I got blasted. Our attorney general seems to enjoy poking fun, and he has a talk show on Friday afternoons. And he really blasted me. His name is Grant Woods, and he gives out what he calls Woody's to whatever he feels, you know, like he feels like making fun of. And I was nominated by him, and it was interesting.
@@ -976,7 +976,7 @@ And I said, I honestly don't know. Well, some people said it was so you know the
 Really.
 
 [01:09:34] Frances Emma Barwood:  
-Yeah, I mean, they called me paranoid, and and the spokesperson for the mayor said that you know I see conspiracies everywhere, and I I I wonder where the water went when it goes down the drain. And you know, he can be really sarcastic, but you know, it's I really feel that, you know, why don't people ask more questions?
+Yeah, I mean, they called me paranoid, and and the spokesperson for the mayor said that you know I see conspiracies everywhere, and I wonder where the water went when it goes down the drain. And you know, he can be really sarcastic, but you know, it's I really feel that, you know, why don't people ask more questions?
 
 [01:09:58] Art Bell:  
 I don't know. We used to.
@@ -1110,7 +1110,7 @@ Hey. Yeah, we saw some crazy stuff. We saw the same thing. It was pretty crazy, 
 Well, this is amazing. We've already heard from more than five, at least five people. How many of you saw it?
 
 [01:14:20] Caller 7 (John):  
-It was me and four of my friends, and we were we were having this keg party out of my friend Rob's house, and he said, "Look, dude, said look up at the sky." And if you looked up there, and it was just it's like one of the most it it it it kind of looked at first like a formation of some planes.
+It was me and four of my friends, and we were having this keg party out of my friend Rob's house, and he said, "Look, dude, said look up at the sky." And if you looked up there, and it was just it's like one of the most it kind of looked at first like a formation of some planes.
 
 [01:14:40] Art Bell:  
 So people have said,
@@ -1134,7 +1134,7 @@ Yeah, it's just like it.
 Well, do you think it is reasonable that people ask questions about what's above your city?
 
 [01:15:16] Caller 7 (John):  
-Yeah. Well, I mean, the the thing the thing about it is, is I just can't believe that that that the media and the air force and everybody is in total denial about it.
+Yeah. Well, I mean, the the thing the thing about it is, is I just can't believe that the media and the air force and everybody is in total denial about it.
 
 [01:15:26] Art Bell:  
 Exactly.
@@ -1296,7 +1296,7 @@ That's right. I screen when I have a guest so that I know it's relevant. But on 
 Yeah, I know that. And second of all, about the first two hours last night. I'm an avid horror and science fiction film buff, and just this is another thing that leads me to believe that we're just one step closer to Tuesday being a Soylent Green day. You know.
 
 [01:36:00] Art Bell:  
-Yeah. that was a hard program. That was a hard program. It was a hard program to even decide to do. and I, I, I just. I hope a lot of people ordered it and pass it around. Something's got to be done about that.
+Yeah. that was a hard program. That was a hard program. It was a hard program to even decide to do. and I just. I hope a lot of people ordered it and pass it around. Something's got to be done about that.
 
 [01:36:18] Caller 10 (Patrick):  
 Yeah, and just out of curiosity, you're familiar with that, right? Soylent Green.
@@ -1556,7 +1556,7 @@ Oh no, no, it doesn't.
 It has to do with looking thin for the camera.
 
 [01:54:45] Caller 14:  
-Right, right. But I'm just saying there are you know casualties of war, so to speak, being in New York and in the fast lane. That's all I meant. But about Phoenix, I just wanted to say that that that really is pretty amazing to have such a large amount of people see something like that, and you don't hear it in the main news media.
+Right, right. But I'm just saying there are you know casualties of war, so to speak, being in New York and in the fast lane. That's all I meant. But about Phoenix, I just wanted to say that that really is pretty amazing to have such a large amount of people see something like that, and you don't hear it in the main news media.
 
 [01:55:06] Art Bell:  
 Well, or even look. I mean, here we've got one of nine council people. Phoenix is a big city. Being on the city council is a non-trivial matter. There are only nine people below the mayor, and and she's saying, excuse me, but couldn't we have an investigation? And and they're laughing at her, chuckling at her, writing cartoons about her, and slamming her around. Why?
@@ -2336,7 +2336,7 @@ For those weapons to be activated requires a code, requires concurrence of anoth
 Well, in the event, another issue.
 
 [02:30:22] Art Bell:  
-That that that that doesn't lessen the tremendous responsibility she has. It it is tremendous. There's no question about it.
+That doesn't lessen the tremendous responsibility she has. It it is tremendous. There's no question about it.
 
 [02:30:30] Caller 22:  
 Right, but taking this one step further, then let's say that she does end up going and getting off on an honorable discharge at taxpayer expense.
@@ -2354,7 +2354,7 @@ In most cases, adultery was pursued as a charge along with other significant cha
 Well, more so now when you go ahead and have a million and a half people, and I don't know how many of what the ratio is of women to male.
 
 [02:31:23] Art Bell:  
-Yeah, that that that that that does not does not condone adultery, but I'm telling you, there's a lot of it going on. So, if there's not more to it, and here there does seem like there is more to it.
+Yeah, that does not does not condone adultery, but I'm telling you, there's a lot of it going on. So, if there's not more to it, and here there does seem like there is more to it.
 
 [02:31:34] Caller 22:  
 Well, my my my point basically is that we're talking about somebody goes ahead and lies and disobeys orders. That's in the military.
@@ -2417,7 +2417,7 @@ It's been a while, hasn't it?
 It is. It's a lot of fun. I love your show, Art.
 
 [02:36:08] Art Bell:  
-Thank you. Thanks. Take care. Yeah, sure. We're going to do that again soon too. I do that every now and then. I open up lines. Oh, oh, oh, oh, oh! That reminds me. You know what? Somebody sent me a fax a little while ago who said and said that Sacramento Television ran a piece about me. Now, indeed, two very nice gentlemen from Sacramento Television were here about a week ago, and were in studio, and they interviewed me. They took a lot of video of me doing the program, and they interviewed my wife, and I have no idea, no idea what my wife said. And I got a fax earlier tonight saying, you know, I saw you and your wife on Sacramento TV tonight, Art, and really enjoyed it. But I, I, I had no warning the piece was going to run when it did, and I don't know what it was. So would would you please for a moment cooperate with me and try and let me get a call from Sacramento on one of two lines? I want to talk to somebody who saw the piece and can tell me about it. Would anybody in Sacramento be willing to do that? Let me open two separate lines. No, make it three for Sacramento, and everybody else, hold off for a minute. I would like to know exactly what they had on the air. I would really like to know. You know, it's funny. You do these things, and then you you hear they run, and you you don't know what they did. Would everybody else hold off for just a couple of minutes till I get a call from Sacramento and somebody can tell me exactly what it is they ran? If you happen to catch it in Sacramento, again toll free 1-800-618-8255. West of the Rockies. Oops, you would have been on the air. I see you dumped out when you realized you weren't in Sacramento. Wild card line, you're on the air. Hi.
+Thank you. Thanks. Take care. Yeah, sure. We're going to do that again soon too. I do that every now and then. I open up lines. Oh, oh, oh, oh, oh! That reminds me. You know what? Somebody sent me a fax a little while ago who said and said that Sacramento Television ran a piece about me. Now, indeed, two very nice gentlemen from Sacramento Television were here about a week ago, and were in studio, and they interviewed me. They took a lot of video of me doing the program, and they interviewed my wife, and I have no idea, no idea what my wife said. And I got a fax earlier tonight saying, you know, I saw you and your wife on Sacramento TV tonight, Art, and really enjoyed it. But I had no warning the piece was going to run when it did, and I don't know what it was. So would would you please for a moment cooperate with me and try and let me get a call from Sacramento on one of two lines? I want to talk to somebody who saw the piece and can tell me about it. Would anybody in Sacramento be willing to do that? Let me open two separate lines. No, make it three for Sacramento, and everybody else, hold off for a minute. I would like to know exactly what they had on the air. I would really like to know. You know, it's funny. You do these things, and then you you hear they run, and you you don't know what they did. Would everybody else hold off for just a couple of minutes till I get a call from Sacramento and somebody can tell me exactly what it is they ran? If you happen to catch it in Sacramento, again toll free 1-800-618-8255. West of the Rockies. Oops, you would have been on the air. I see you dumped out when you realized you weren't in Sacramento. Wild card line, you're on the air. Hi.
 
 [02:38:36] Caller 24:  
 Hi. The only thing I know about the Sacramento thing is my sister took a teddy bear, she threw the thing at me, hit me in the head, and said, "You listen to this guy," and I said, "Yes, I've been telling you about him for over a year," and that's what she did, and I don't understand it. What's wrong with that? So I'm interested to know what ran myself.
@@ -2543,7 +2543,7 @@ Take away our guns so they can send us in like just like it happened in Tiananme
 Anybody who shoots cats with a pellet gun ought to have the gun taken away.
 
 [02:42:54] Caller 25 (J.C.):  
-No, you see, you're the one who's who's behind the the the defamation of our politicians by saying that they're corrupt and crooked and evil. How can you say that about them?
+No, you see, you're the one who's who's behind the defamation of our politicians by saying that they're corrupt and crooked and evil. How can you say that about them?
 
 [02:43:04] Art Bell:  
 They are. I know.
@@ -2657,7 +2657,7 @@ Yes,
 but it was entirely reasonable and a lot of fun.
 
 [02:45:31] Caller 26 (Don):  
-Well, John's John's a pretty good guy, but he he he gets a little carried away sometimes with some of his shows. I was the one that called in and mentioned that article that appeared in the Nashville paper Sunday about talk radio.
+Well, John's John's a pretty good guy, but he gets a little carried away sometimes with some of his shows. I was the one that called in and mentioned that article that appeared in the Nashville paper Sunday about talk radio.
 
 [02:45:45] Art Bell:  
 Oh, you know, I really, really wanted to get a copy of that.
@@ -3106,7 +3106,7 @@ Holy cow!
 It was hovering over a major U.S. city. Phoenix is a major U.S. city by any measure, and and this poor city council lady, all she did was go to the city council and ask that there be some sort of investigation, and you know the usual has happened to her.
 
 [03:09:02] Caller 30 (Morris):  
-Right. Huh. So now, see that that that amazes me because if as many people supposedly has seen has seen this, excuse me, and have the proof—
+Right. Huh. So now, see that amazes me because if as many people supposedly has seen has seen this, excuse me, and have the proof—
 
 [03:09:13] Art Bell:  
 Mm-hmm. Oh yeah, it's been on.

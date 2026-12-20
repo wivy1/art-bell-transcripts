@@ -575,7 +575,7 @@ Well, see, already then, that makes me a little suspicious that, A, you're promo
 Well, that's what I think is going to happen.
 
 [00:33:12] Art Bell:  
-All right. Thank you very much. All right, that is another. You know what? I'm erasing that. Why? Because it was exactly what I said it just was, and it was not an inspired prediction. Now, please, folks, I know you all have certain political leanings and things you would like to see happen. Don't use this forum and ruin our otherwise stellar performance numbers with predictions that aren't really predictions. I mean, they're political statements. They're hopes, but these are not things that have come from your real psychic center. They're coming from your more shallow political shell. First time caller line, you're on the air. Hello.
+All right. All right. Thank you very much. All right, that is another— You know what? I'm erasing that. Why? Because it was exactly what I said it just was, and it was not an inspired prediction. Now, please, folks, I know you all have certain political leanings and things you would like to see happen. Don't use this forum and ruin our otherwise stellar performance numbers with predictions that aren't really predictions. I mean, they're political statements. They're hopes, but these are not things that have come from your real psychic center. They're coming from your more shallow political shell. First time caller line, you're on the air. Hello.
 
 [00:33:59] Caller 11:  
 Hello.

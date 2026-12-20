@@ -2495,7 +2495,7 @@ I don't think so. A couple other different symptoms I had. I wouldn't ever be ab
 Sure.
 
 [02:29:13] Caller 14 (Mike):  
-And as far as moving goes, I either had a choice I could drift back off into sleep, or I could fight it. You know, and if I really, really concentrated on one body part, I could move that one body part. But it would take everything I had.
+And as far as moving goes, it seemed like I either had a choice I could drift back off into sleep, or I could fight it. You know, and if I really, really concentrated on one body part, I could move that one body part. But it would take everything I had.
 
 [02:29:29] Art Bell:  
 Maybe you just had partial paralysis.

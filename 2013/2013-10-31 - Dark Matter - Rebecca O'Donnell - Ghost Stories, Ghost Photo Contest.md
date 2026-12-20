@@ -310,7 +310,13 @@ Okay.
 This is a story about when my wife and I were newlyweds, and as newlyweds, kind of do around that time, they'll go visit their parents, you know, once a week or so. And my wife said she was going to go visit her mother. I said, "That's fine. I'm going to go ahead and just stay home. I'm in my pajamas." And about 40 minutes later, she came back and she said, "You're not going to believe what happened to me on the ride home," and being the foolish young husband, I said that sounds great, honey. But let me go ahead and just finish up this video game that I'm playing right now, and so that frustrated her.
 
 [00:28:42] Art Bell:  
-You're already like a husband of about ten years. Not a newlywed. A newlywed jumps up and. Yeah, I'm sure.
+You're already like a husband of about ten years. Not a newlywed. A newlywed jumps up.
+
+[00:28:48] Caller 3 (Jason):  
+I was in hot water.
+
+[00:28:50] Art Bell:  
+Yeah, I'm sure.
 
 [00:28:53] Caller 3 (Jason):  
 So she was a little frustrated, and it wasn't until the next day that I was able to get her to tell me what happened. Apparently, on the ride home, she had just left her mom's home, and she got the feeling that you get when you're being watched. And she looked off to her left, and she saw the classic shadow figure staring at her, and followed her.
@@ -445,7 +451,13 @@ But they were armed in "Race with the Devil" too.
 Well. So, what do you guys, you two armed guys, do?
 
 [00:35:21] Caller 4 (Chris):  
-I looked at my partner. He looked at me. I threw it in reverse and I hit the gas. I said, "I don't see any immigration violation happening here." I went backwards with no lights. I made a ninety degree turn, and I didn't slow down until I hit the highway.
+I looked at my partner. He looked at me. I threw it in reverse and I hit the gas.
+
+[00:35:25] Art Bell:  
+Oh, my God.
+
+[00:35:26] Caller 4 (Chris):  
+I said, "I don't see any immigration violation happening here." I went backwards with no lights. I made a ninety degree turn, and I didn't slow down until I hit the highway.
 
 [00:35:42] Art Bell:  
 I'm with you all the way.

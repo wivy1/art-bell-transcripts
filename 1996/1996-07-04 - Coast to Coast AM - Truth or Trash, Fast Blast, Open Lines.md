@@ -4901,7 +4901,7 @@ Well, there's a nice little vision. First time caller line, you're on the air.
 Yeah, Sean in Seattle. Figs and taxes equals butter and Teflon.
 
 [03:16:36] Art Bell:  
-The Rockies, you're on the air.
+East of the Rockies, you're on the air.
 
 [03:16:38] Caller 236:  
 Yeah, who is corrupt, corrupt, and crackers?

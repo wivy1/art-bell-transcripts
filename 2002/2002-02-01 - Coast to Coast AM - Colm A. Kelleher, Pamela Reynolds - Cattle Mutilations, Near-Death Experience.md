@@ -458,7 +458,7 @@ An aneurysm. We should tell people who might not know is what is an aneurysm.
 Well, it's a ballooning of the vein or artery where the wall of the artery becomes very thin, like the wall on a tire, and it'll bubble out and eventually explode. Of course, flooding the vital organ with blood, and that's certain death.
 
 [00:49:21] Art Bell:  
-And you-you virtually die instantly. Almost, I think.
+And you virtually die instantly. Almost, I think.
 
 [00:49:24] Pamela Reynolds:  
 Exactly.
@@ -683,7 +683,7 @@ Oh yes, my middle daughter told me, "Well, Mom, if you die, you'll be back, righ
 Like a cat. Yeah.
 
 [00:54:34] Pamela Reynolds:  
-And I-I think the truth be told, I don't think they accepted it.
+And I think the truth be told, I don't think they accepted it.
 
 [00:54:39] Art Bell:  
 How about your husband?
@@ -1652,7 +1652,7 @@ Physical law, right?
 Belief system being belief systems, and faith being a thing that is unprovable. Physical law has no basis in belief system. You don't have to believe the sun will come up in the morning for the sun to come up, because it's physical law.
 
 [01:36:27] Art Bell:  
-Well, you mentioned you-you were raised as a Christian, a very strict Christian household.
+Well, you mentioned you were raised as a Christian, a very strict Christian household.
 
 [01:36:33] Pamela Reynolds:  
 Pretty much, yes.

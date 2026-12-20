@@ -80,7 +80,7 @@ Right.
 I remember. But I never had to resort to lizards. Cynthia.
 
 [00:03:44] Cynthia L. Turnage:  
-Well, resorting to lizards; they're resorting to humans.
+Well, they're not resorting to lizards; they're resorting to humans.
 
 [00:03:47] Art Bell:  
 Well, I know, but step up, you know. Yeah, but in the case of Pamela, when you interview Pamela and you really drag the truth from her, she preferred lizards.
@@ -164,7 +164,7 @@ And there were things said about the craft that Alvin could not have made up. He
 Right.
 
 [00:08:15] Cynthia L. Turnage:  
-Know how spacecrafts operate, that type thing. That's why I believed him, and he's so sincere and honest about it. I mean,
+He doesn't know how spacecrafts operate, that type thing. That's why I believed him, and he's so sincere and honest about it. I mean,
 
 [00:08:22] Art Bell:  
 All right. With regard to the information that your husband gathers,

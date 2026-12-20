@@ -947,7 +947,7 @@ But I mean, you are the guy who could do it. You could make, you could, you know
 Well, I'm certainly hoping to do something like that. Art, yeah, absolutely.
 
 [01:45:28] Art Bell:  
-That would just it would rock the world. There's no other way to put it. It would rock the whole world. That would change - it would change everything.
+That would just—it would—it would rock the world. There's no other way to put it. It would rock the whole world. That would change—it would change everything.
 
 [01:45:38] Nick Cook:  
 It would change everything. But bear in mind that you know I'm not the first person to write about this stuff. There is plenty of literature out there looking at the zero-point spectrum, the zero-point story.

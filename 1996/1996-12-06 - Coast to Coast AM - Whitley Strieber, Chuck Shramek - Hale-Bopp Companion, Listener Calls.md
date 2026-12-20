@@ -32,19 +32,19 @@ Actually, yeah.
 Chuck. Yeah. I guess it's been a long, tough odyssey for you.
 
 [00:00:36] Chuck Shramek:  
-Well, it has. You know, it was at first. I went through a a week there of nobody believing me, and and and and I was kind of dangling out there alone. But
+Well, it has. You know, it was at first. I went through a a week there of nobody believing me, and I was kind of dangling out there alone. But
 
 [00:00:48] Whitley Strieber:  
 I know the feeling, Chuck. I I was in that position about ten years ago, very unexpectedly, and I did not know it took courage. I I didn't know that would be needed. It was very surprising to me at the time.
 
 [00:01:00] Chuck Shramek:  
-Yeah, and and and and like you, Whitley, I have a I have a son, eighteen years old now, and
+Yeah, and like you, Whitley, I have a I have a son, eighteen years old now, and
 
 [00:01:07] Whitley Strieber:  
 Yeah,
 
 [00:01:08] Chuck Shramek:  
-And I realized, well, Jesus, the whole truth come up comes out, it's going to be strange, because I knew at first that that that I was looking at something very very odd here, and and if the whole truth did come out, I'd have to say, well, it's really really odd. It's something I've never seen before.
+And I realized, well, Jesus, the whole truth come up comes out, it's going to be strange, because I knew at first that I was looking at something very very odd here, and and if the whole truth did come out, I'd have to say, well, it's really really odd. It's something I've never seen before.
 
 [00:01:29] Art Bell:  
 Chuck, how many photographs did you take?
@@ -71,7 +71,7 @@ Yeah, he's he's a good one.
 Okay,
 
 [00:02:08] Whitley Strieber:  
-A real open-minded type of person is not going to be blinded by paradigms that that that he doesn't want to see broken, and what we're interested in is the possibility of assembling a committee of say about five people like that. I know another one in New York who is more of an amateur astrophysicist than astronomer, Dr. John Gliedman, who is the same has the same kind of open mindset. He's going to tell it like he sees it, pretty much. To to look at your photographs and come to independent opinions about what they show, and then to come together maybe on the program and submit reports about what they feel these photographs represent, and then we would have a along with you a substantial group of amateur experts who would not be threatened by the danger of losing their livelihoods if they made statements about this, and would not be blinded by a paradigm that they're afraid to break. What do you say to doing something like that?
+A real open-minded type of person is not going to be blinded by paradigms that he doesn't want to see broken, and what we're interested in is the possibility of assembling a committee of say about five people like that. I know another one in New York who is more of an amateur astrophysicist than astronomer, Dr. John Gliedman, who is the same has the same kind of open mindset. He's going to tell it like he sees it, pretty much. To to look at your photographs and come to independent opinions about what they show, and then to come together maybe on the program and submit reports about what they feel these photographs represent, and then we would have a along with you a substantial group of amateur experts who would not be threatened by the danger of losing their livelihoods if they made statements about this, and would not be blinded by a paradigm that they're afraid to break. What do you say to doing something like that?
 
 [00:03:26] Chuck Shramek:  
 I'd be open to doing something like that.
@@ -115,7 +115,7 @@ With the length of exposure. And and another thing I noticed, this is it's reall
 Yeah. To me, that was incidentally when NASA and JPL got in on it. That was the tip off that I saw the the old the old cover up. We must not let the public know there's anything unusual in the universe coming into play because as soon as I thought to myself, my lord, how must he feel? I mean, here's an here's an amateur astronomer with a very legitimate and straightforward discovery who finds instead that the whole that that that that he's he's they're they're all throwing dynamite at him for no apparent reason? It must be a very weird experience.
 
 [00:06:08] Chuck Shramek:  
-It is. I'm to the point now where I'm just kind of sitting back and enjoying it. At first, I was trying to answer every email, and I was I was answering maybe up to twenty or thirty an hour.
+It is. I'm to the point now where I'm just kind of sitting back and enjoying it. At first, I was trying to answer every email, and I was answering maybe up to twenty or thirty an hour.
 
 [00:06:22] Whitley Strieber:  
 I know from experience that no matter how good your answer, it will never be accepted.
@@ -148,7 +148,7 @@ I've I've thought of that and just done some rough figures in my head. It's it p
 Have you tried to image it again,
 
 [00:07:31] Chuck Shramek:  
-The the the comet?
+The comet?
 
 [00:07:33] Whitley Strieber:  
 Yeah. Oddly,
@@ -169,13 +169,13 @@ And what have. Uh huh. In other words, it's getting pretty low on the horizon.
 Yeah. Well, I can't even see it from now. I'd have to go outside of town and get a good clear western horizon view.
 
 [00:08:16] Art Bell:  
-I see. Well, I I I I think even your photograph is not that easily debunked. But when you're talking to a newspaper, it is easily debunked. They just say, "Oh, it was a star."
+I see. Well, I think even your photograph is not that easily debunked. But when you're talking to a newspaper, it is easily debunked. They just say, "Oh, it was a star."
 
 [00:08:29] Chuck Shramek:  
 Oh,
 
 [00:08:30] Whitley Strieber:  
-Sure. They're not there. They're not there to to to to deliver the facts. They're there to debunk. So if you come up with a with a good explanation for whatever debunking method they've chosen, then they're simply going to choose another.
+Sure. They're not there. They're not there to deliver the facts. They're there to debunk. So if you come up with a with a good explanation for whatever debunking method they've chosen, then they're simply going to choose another.
 
 [00:08:44] Art Bell:  
 And then one other thing, Chuck. There is there's new information that you didn't hear because you didn't hear the first part of the program. But Whitley earlier in the week contacted the British. What what is it? The
@@ -187,7 +187,7 @@ Royal Astronomical Observatory in
 Greenwich. And early in the week, you'll be interested to know, Chuck. They admitted to Whitley on the phone. Yes, the there is an object there.
 
 [00:09:06] Whitley Strieber:  
-Quite cheerfully. Oh, yes, we're aware of that, and we're looking into it. Was the phrase? I guess you could say, at a pinch, that that that the man was simply saying they were aware of the story. But I don't think so. The way the conversation ran, it was clear that they were aware of the object, no matter what they may say in retrospect. At the time I first talked to them, they were aware of the object. In my opinion, that's what I was being told.
+Quite cheerfully. Oh, yes, we're aware of that, and we're looking into it. Was the phrase? I guess you could say, at a pinch, that the man was simply saying they were aware of the story. But I don't think so. The way the conversation ran, it was clear that they were aware of the object, no matter what they may say in retrospect. At the time I first talked to them, they were aware of the object. In my opinion, that's what I was being told.
 
 [00:09:32] Chuck Shramek:  
 It's interesting to to see the backtracking done, and of course I read your comments, Whitley, on the Japanese observatory.
@@ -367,13 +367,13 @@ We'd charcoaled already be, absolutely, we'd be toast. I'd like to get back to t
 Yes,
 
 [00:20:33] Whitley Strieber:  
-This is a real interesting one, and I think it. Here's why I think it may be. back in the arguably they showed up at least they emerged into, in into our more more ordinary world back in the '40s and late '40s and early '50s. There's a certain amount of evidence at that time, judging from what happened in July of 1952, over Washington, that there was some kind of an attempt going on to communicate with the government. Maybe succeeded, maybe failed. In either case, after that, they went underground, and they made a direct appeal to individuals. They began to approach the individual in his most secret, most intimate places-in his home, in his bed, in the middle of the night-penetrating the sexual body of mankind and appealing to the psyche of mankind, as we've discussed earlier, in two totally different ways. Now, here this object comes, and it's a totally different kind of communication, but one that fits that whole pattern, because here it is suddenly appealing for the first time to another kind of social institution, the scientific community, and doing it publicly. And if if they are trying to develop some means of communicating with us and of of not simply not simply simply staring across space at each other like we do with the dolphins and not really know what's going on in the other's mind, but really participating in our lives and thus in theirs, it's a logical next step to attempt. Can they break through the the the paradigm that locks this community into its belief system?
+This is a real interesting one, and I think it. Here's why I think it may be. back in the arguably they showed up at least they emerged into, in into our more more ordinary world back in the '40s and late '40s and early '50s. There's a certain amount of evidence at that time, judging from what happened in July of 1952, over Washington, that there was some kind of an attempt going on to communicate with the government. Maybe succeeded, maybe failed. In either case, after that, they went underground, and they made a direct appeal to individuals. They began to approach the individual in his most secret, most intimate places-in his home, in his bed, in the middle of the night-penetrating the sexual body of mankind and appealing to the psyche of mankind, as we've discussed earlier, in two totally different ways. Now, here this object comes, and it's a totally different kind of communication, but one that fits that whole pattern, because here it is suddenly appealing for the first time to another kind of social institution, the scientific community, and doing it publicly. And if if they are trying to develop some means of communicating with us and of of not simply not simply simply staring across space at each other like we do with the dolphins and not really know what's going on in the other's mind, but really participating in our lives and thus in theirs, it's a logical next step to attempt. Can they break through the paradigm that locks this community into its belief system?
 
 [00:22:28] Art Bell:  
 Well, I think clearly, Whitley, we are more approachable than our government is.
 
 [00:22:33] Whitley Strieber:  
-Well, sure. That that the ordinary individual actually has-I've said it many times-from reading all the letters I've gotten, the the the the the ordinary person who has this experience, whether they have a good experience or a bad experience, they're more, much more capable of dealing with it than the authorities. The authorities are the ones who are scared. We're not actually. We're much less scared than the. I think that that the average man is far less frightened than the average
+Well, sure. That that the ordinary individual actually has-I've said it many times-from reading all the letters I've gotten, the ordinary person who has this experience, whether they have a good experience or a bad experience, they're more, much more capable of dealing with it than the authorities. The authorities are the ones who are scared. We're not actually. We're much less scared than the. I think that that the average man is far less frightened than the average
 
 [00:23:01] Art Bell:  
 General. Well, I think that's right, and you can fold into that the astronomical community based on what we've told the audience tonight, what we know to be true. They're just frightened out of their wits. All right, everybody wants to talk to you. First time caller line. You're on the air with Whitley Strieber and Art Bell. Hi.
@@ -397,7 +397,7 @@ It's amazing how how difficult it has been for me to find like people to to spea
 All right. Well, we'll look forward to that. I guess a lot of people who have these kinds of experiences, as you did, Whitley, feel compelled to relate them. I mean, you yeah, you did it. You wrote a book.
 
 [00:24:42] Whitley Strieber:  
-Absolutely. I I I did it because I just thought it was, you know, it was really a scary experience. But goodness, it was such a fun adventure too. I mean, I, I thought I thought the book would be popular. That's why I wrote it. I mean, I didn't know how popular certainly, but I had no idea that there would be all of this, all the condemnation that and sort of posturing that went on. Actually, was amazing, and I'm so I'm not surprised to see what's happening with the astronomical community. And it's interesting that there's never in that community there's been very little suggestion that this is connected with aliens in any way, at least not overtly. The response is the same because the object is unexpected, and that is the real problem. It's not that they're afraid of aliens; it's that they can't handle what they don't expect.
+Absolutely. I did it because I just thought it was, you know, it was really a scary experience. But goodness, it was such a fun adventure too. I mean, I, I thought I thought the book would be popular. That's why I wrote it. I mean, I didn't know how popular certainly, but I had no idea that there would be all of this, all the condemnation that and sort of posturing that went on. Actually, was amazing, and I'm so I'm not surprised to see what's happening with the astronomical community. And it's interesting that there's never in that community there's been very little suggestion that this is connected with aliens in any way, at least not overtly. The response is the same because the object is unexpected, and that is the real problem. It's not that they're afraid of aliens; it's that they can't handle what they don't expect.
 
 [00:25:34] Art Bell:  
 Well, you know, we're being very hard on them, but with what goes on in the astronomical community, I do understand. In other words, Whitley Strieber can be public about this. You're not going to lose your career. Your career is built on this sort of thing.
@@ -427,7 +427,7 @@ No, but she's more fragile, and I think that that's a that's a whole different
 Situation. Yeah, I I do too. But but the three of us we can speak out without without great fear. Now, if you're inside, if you're an astronomer, and you speak out, you're risking everything.
 
 [00:26:42] Whitley Strieber:  
-You're risking your your career, and a man who has been trained in astronomy, what is he going to do with his life if he can't do astronomy? The answer is he's going to flip hamburgers. I mean, it's really it's a it's a tough call because those guys have a long way to fall if they're pushed out of of of of the nest. Really do they? Really do
+You're risking your your career, and a man who has been trained in astronomy, what is he going to do with his life if he can't do astronomy? The answer is he's going to flip hamburgers. I mean, it's really it's a it's a tough call because those guys have a long way to fall if they're pushed out of the nest. Really do they? Really do
 
 [00:27:04] Art Bell:  
 So they're careful.
@@ -934,7 +934,7 @@ And well, I'd like to first before I continue, I'd like to say, Art, thanks for 
 You bet.
 
 [01:05:50] Caller 12:  
-That was great. I I I think the caller before the break had a lot a lot of very good points.
+That was great. I think the caller before the break had a lot a lot of very good points.
 
 [01:06:00] Whitley Strieber:  
 Yeah, I do too.
@@ -943,7 +943,7 @@ Yeah, I do too.
 But you know, we're living in very different times right now, so I don't think a lot of scientists would get the same respect as back in the in in those days that what what he was talking about. And well,
 
 [01:06:16] Art Bell:  
-History is replete with scientific jumps with discoveries. Yeah, that that that have been made indeed, but it's also replete with crucifixions.
+History is replete with scientific jumps with discoveries. Yeah, that have been made indeed, but it's also replete with crucifixions.
 
 [01:06:28] Whitley Strieber:  
 Yes. Yeah. You're right. That's correct. It's a very mixed bag, and it appears that the communities is right now a lot of different areas of the scientific community are up against data that fundamentally challenge their their their paradigms as Einstein's data, to a degree, did challenge some very fundamental paradigms at that time, but not as completely as as some of this some of the natural observations that appear to be being made now. So it's a it's a slightly different picture right now than it was then.
@@ -1003,7 +1003,7 @@ Hi, Jessica. Hi.
 I was wondering for Whitley more about visitations. So we're we're actually off the comet. I've had them ever since I was little kid, ever since I can remember. Fortunately, I don't remember anything bad about them. But I was wondering more with you, do these things, do these visitations come more on your doing or their doing, because I don't seem to have any control over it.
 
 [01:10:37] Whitley Strieber:  
-Well, it has always been absolutely out of my control until the past about two years and three years, and it's become much more in my control now. And it now they show up in the context of responding to specific needs and questions that are articulated in one way or another by me, and they don't show up at other times in my life, at least very rarely. Like for example, in 1994, I probably had 50 or 60 encounters. in 1996. So far, I've had four, and each one of them has been extremely conscious and has started when I was awake. It's been very, very different from the way it was in the past. It's much less automatic and and it it it it and arbitrary. It's gradually focusing into a relationship, slowly but surely, and and and and it's beginning to be functional as a relationship.
+Well, it has always been absolutely out of my control until the past about two years and three years, and it's become much more in my control now. And it now they show up in the context of responding to specific needs and questions that are articulated in one way or another by me, and they don't show up at other times in my life, at least very rarely. Like for example, in 1994, I probably had 50 or 60 encounters. in 1996. So far, I've had four, and each one of them has been extremely conscious and has started when I was awake. It's been very, very different from the way it was in the past. It's much less automatic and arbitrary. It's gradually focusing into a relationship, slowly but surely, and it's beginning to be functional as a relationship.
 
 [01:11:45] Caller 14 (Jessica):  
 The last one that I had, it seemed to come. It was strange. There were these beings that like the leader or something. I was kind of confused at the time, but seemed to be the leader, and they had me sort of levitated, and they took this metal, like pyramid type, shaped thing, and they took it from like the third eye and went down my body, and then I don't really remember anything after that. But I know that like a week and a half after that, I was like totally high. Yeah. I mean, and I had so much energy, I couldn't believe it. And well,
@@ -1015,7 +1015,7 @@ You know, there's a very specific practice involving opening the third eye, that
 Yeah,
 
 [01:13:11] Whitley Strieber:  
-I've been thinking about it, and I'm getting ready to actually finally, after three or four years of struggling with it, to create a videotape about this whole meditation process that I've learned from them. What you described is very familiar to me, and it's important because the opening of the third eye, which is quite real, it's a very much of an organic part of the body, is a is a incredibly valuable tool. It it it not when you open your third eye, you also open your mind, and it's a you begin to become a completely new kind of person.
+I've been thinking about it, and I'm getting ready to actually finally, after three or four years of struggling with it, to create a videotape about this whole meditation process that I've learned from them. What you described is very familiar to me, and it's important because the opening of the third eye, which is quite real, it's a very much of an organic part of the body, is a is a incredibly valuable tool. When you open your third eye, you also open your mind, and it's a you begin to become a completely new kind of person.
 
 [01:13:51] Art Bell:  
 All right, Wildcard Line, you're on the air with Whitley Strieber and Art Bell. Hi.

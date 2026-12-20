@@ -654,7 +654,7 @@ Yeah, I felt that.
 In what what in what way do you see rudeness there?
 
 [00:34:11] Caller 8:  
-Well, it's your tone and your spirit, Rod. I mean, Mr. Bell, you you you give the impression that somehow an innocent question is a is a is a stupid thing to do.
+Well, it's your tone and your spirit, Rod. I mean, Mr. Bell, you give the impression that somehow an innocent question is a is a is a stupid thing to do.
 
 [00:34:24] Art Bell:  
 Well, I'm sorry you take it that way. I didn't feel that way about it. You took it that way, apparently. I don't feel that
@@ -1206,7 +1206,7 @@ Did he quote from the Gettysburg Address?
 I I forget which line it was. I forget which it was right now. But it's an egregious error. But what more can you expect from somebody who has such an abiding disrespect for the Constitution, such a such an admitted anti-constitutionalist as Bill Clinton? He's against the whole Bill of Rights. I mean, not just the First Amendment, not just the Second Amendment, the Fourth, the Fifth, the Ninth. Really? God knows the Tenth. You know, I mean, this man is poison to America. If he is reelected, you know, Bob Dornan is going to submit 100 articles for impeachment. The road to impeachment will begin if this crook is reelected, and I don't think he will be.
 
 [00:55:09] Art Bell:  
-All right. Thank you. Well, I think he will be. I don't think you can call him a crook until he is convicted of a crime, which he has not been, except in your mind. I believe he is going to be reelected, so I predict that. I predict the House will hold a Republican majority barely, and I'm not as sure of that one. The Senate will remain Republican, in my opinion, and within a year after the re-election of Bill Clinton, he will begin to face serious, very serious legal problems, and what the caller just said about Bob Dornan or others eventually may come true. It is nothing to wish for. An impeachment, the impeachment of a U.S. president, is a horrible, horrible thing to occur to a nation. Horrible, and it is possible down line. It certainly is possible. I was, I was alive and following the Watergate business, and of course, had President Nixon not resigned, there would have been the process of impeachment. It had already begun, if you think we're in a mess now politically, those of you who can remember accurately and memories fade, this nation was right on the edge. Right on the edge. And impeachment is a horrible thing. East of the Rockies, you're on the air. Hello.
+All right. Thank you. Well, I think he will be. I don't think you can call him a crook until he is convicted of a crime, which he has not been, except in your mind. I believe he is going to be reelected, so I predict that. I predict the House will hold a Republican majority barely, and I'm not as sure of that one. The Senate will remain Republican, in my opinion, and within a year after the re-election of Bill Clinton, he will begin to face serious, very serious legal problems, and what the caller just said about Bob Dornan or others eventually may come true. It is nothing to wish for. An impeachment, the impeachment of a U.S. president, is a horrible, horrible thing to occur to a nation. Horrible, and it is possible down line. It certainly is possible. I was alive and following the Watergate business, and of course, had President Nixon not resigned, there would have been the process of impeachment. It had already begun, if you think we're in a mess now politically, those of you who can remember accurately and memories fade, this nation was right on the edge. Right on the edge. And impeachment is a horrible thing. East of the Rockies, you're on the air. Hello.
 
 [00:56:40] Caller 17 (Sean):  
 Hey Art, what's going on, man?
@@ -1386,7 +1386,7 @@ This is a good, clean town.
 Ah, boy! What a horrible idea! Putting a match to your drinking water and seeing it flame.
 
 [01:03:19] Caller 20 (Ed):  
-The guy, I think, I think he's flaming himself.
+The guy, I think he's flaming himself.
 
 [01:03:23] Art Bell:  
 Could be.
@@ -1434,7 +1434,7 @@ Why do I think?
 Yes, sir.
 
 [01:04:24] Caller 20 (Ed):  
-I I I think too many people don't really rely on their instincts and don't look enough into a candidate to really figure out who the man is, and they rely on TV. and network TV, as far as ABC, CBS, and and NBC, I think they have a very big bias. And I know there's there's all kinds of newspapers and there's all all kinds of different media and all that, but most people, I mean, there's all kinds of polls that also say that most people do get their news from TV and they believe what they see on TV.
+I think too many people don't really rely on their instincts and don't look enough into a candidate to really figure out who the man is, and they rely on TV. and network TV, as far as ABC, CBS, and and NBC, I think they have a very big bias. And I know there's there's all kinds of newspapers and there's all all kinds of different media and all that, but most people, I mean, there's all kinds of polls that also say that most people do get their news from TV and they believe what they see on TV.
 
 [01:05:04] Art Bell:  
 That is true,
@@ -2484,7 +2484,7 @@ You take care, dear. Thank you.
 Thank you.
 
 [01:52:04] Art Bell:  
-Bye bye. Bye bye. am I a good salesman? I may have some talent for it, but frankly, I think the reason that I'm able to sell is that I sell products I believe in, and I think any of you, or most any of you, could be a good salesperson if you believe in your products. It makes it easy. I mean, you're telling the truth. So if you really, really like something, it makes it very easy to sell. And I think quote being a good salesman end quote is really nothing more than believing in what you're saying to people who trust you. That's all. And and and you too could be a good salesperson. And and the trick is to not just sell whatever they bring along for you to sell. Ah, you you just you you can't believe how many products, how many people come to us with products that I don't advertise. You never hear about them. Naturally, I'm not going to come on the air and talk about somebody's lousy product. So you never hear about them. I reject them. We only advertise things that we know to be what we say they are. And the minute you start advertising something you don't believe in, then you lose credibility, and then you can't sell anything to anybody. So if you just keep that ethic, then everybody will think you're a good salesperson. East of the Rockies, you're on the air.
+Bye bye. Bye bye. am I a good salesman? I may have some talent for it, but frankly, I think the reason that I'm able to sell is that I sell products I believe in, and I think any of you, or most any of you, could be a good salesperson if you believe in your products. It makes it easy. I mean, you're telling the truth. So if you really, really like something, it makes it very easy to sell. And I think quote being a good salesman end quote is really nothing more than believing in what you're saying to people who trust you. That's all. And you too could be a good salesperson. And and the trick is to not just sell whatever they bring along for you to sell. Ah, you you just you you can't believe how many products, how many people come to us with products that I don't advertise. You never hear about them. Naturally, I'm not going to come on the air and talk about somebody's lousy product. So you never hear about them. I reject them. We only advertise things that we know to be what we say they are. And the minute you start advertising something you don't believe in, then you lose credibility, and then you can't sell anything to anybody. So if you just keep that ethic, then everybody will think you're a good salesperson. East of the Rockies, you're on the air.
 
 [01:53:35] Caller 40 (Nick):  
 Hello, Art.
@@ -2730,7 +2730,7 @@ And you certainly do. I I'm amazed, and especially listening to some of the you 
 Well sir man does not live by politics alone at least I don't and talk radio across America right now is almost you know unless you're doctor so and so helping people out with their emotional problems otherwise talk radio is all politics all the time it's either going to have to change or as the leading format in America it's going to die out
 
 [02:03:38] Caller 42:  
-Well I you know I think I think you've made a really good point there as well and I've been hoping that you know I've been kind of apathetic about it because it's like you know this it's like she just got through saying it what what do we have to choose from I mean what do we have to choose from? There's, I mean,
+Well I you know I think you've made a really good point there as well and I've been hoping that you know I've been kind of apathetic about it because it's like you know this it's like she just got through saying it what what do we have to choose from I mean what do we have to choose from? There's, I mean,
 
 [02:04:03] Art Bell:  
 It is not a good choice this year,
@@ -2844,7 +2844,7 @@ Clinton is approving judges for you know, he's already appointed more judges in 
 You know, I would say that what you're raising is a good and valid point, except for the fact that if you look at the appointments that required congressional approval, ones that were made by Clinton and required approval of the Senate, almost inevitably, just like rubber stamps, they were approved.
 
 [02:07:34] Caller 43 (Kevin):  
-Yes, I realize that. I, I, I would just, for some reason, would think that Dole would have a little bit more conservative thinking on when when he goes to appoint these judges, than what?
+Yes, I realize that. I would just, for some reason, would think that Dole would have a little bit more conservative thinking on when when he goes to appoint these judges, than what?
 
 [02:07:47] Art Bell:  
 Well, I would certainly like to think so, but the record would be that he helped confirm those that were sent to him by President Clinton. So why would you think that his appointments would have would necessarily be? You know, I think both of them are going to be forced if there is a Republican House, as there is now. No matter who would get in, to force people in. Excuse me, to appoint people pretty much in the middle, no matter who gets in.
@@ -3459,10 +3459,10 @@ But the thing about it in politics, unfortunately, those qualities are absolutel
 Ruthless, Charlie. Ruthless and cunning in the tradition, I would say, of Lyndon Johnson.
 
 [02:28:39] Caller 50 (Charlie Liberal):  
-I'd say in the, I'd say in the tradition of Lyndon Johnson. Unfortunately, though, to be an effective politician, you've got to be ruthless. You've got to be cunning because don't forget the other guy's coming after you with all he has too. So you've got, you have got to understand that you can't be a nice guy and survive. Unfortunately, Democrats in the past have not been able to understand that concept. Thank God that we got a Democrat like Bill Clinton who finally understands that you've got to get down in the mud in order to win. And the Republicans are just being out Republican because they've done this in the past, and now you got Bill Clinton doing it, and they can't deal with that. But I think I think it's I think it's terrific.
+I'd say in the, I'd say in the tradition of Lyndon Johnson. Unfortunately, though, to be an effective politician, you've got to be ruthless. You've got to be cunning because don't forget the other guy's coming after you with all he has too. So you've got, you have got to understand that you can't be a nice guy and survive. Unfortunately, Democrats in the past have not been able to understand that concept. Thank God that we got a Democrat like Bill Clinton who finally understands that you've got to get down in the mud in order to win. And the Republicans are just being out Republican because they've done this in the past, and now you got Bill Clinton doing it, and they can't deal with that. But I think it's terrific.
 
 [02:29:22] Art Bell:  
-There is a lot of truth in that, Charlie. Thank you. There is a lot of truth in that. Bill Clinton gets right down in the mud. he is certainly ruthless. He is certainly cunning. He has certainly adopted a lot of tactics that the Republicans have used successfully throughout the years, as well as many of their positions. He's done that. He is, I agree, ruthless and cunning. On the other hand, Bob Dole is a compromiser, an ineffective campaigner, and to a large degree has been hampered by right-wing talk show hosts who have slammed Clinton much harder than he should have been slammed. So hard that the American people have become numb. This this whole scandal business, the American people have simply become numb. When you accuse people of drug dealing, and murder, and every financial scandal and so forth and so on that one can imagine, then when you have a candidate who comes along like Bob Dole, who is not particularly a good campaigner, and he hits Clinton with what he considers to be a reasonable allegation, for example, this campaign finance business, the American people go, I mean that's nothing compared to what he's been hit with before and has basically bounced off him. So I think an awful lot of talk show hosts have done a tremendous disservice to the the the proper the proper political process in America. They have literally made people in this country numb. Numb. Anybody out there really disagree with that? West of the Rockies, you're on the air.
+There is a lot of truth in that, Charlie. Thank you. There is a lot of truth in that. Bill Clinton gets right down in the mud. he is certainly ruthless. He is certainly cunning. He has certainly adopted a lot of tactics that the Republicans have used successfully throughout the years, as well as many of their positions. He's done that. He is, I agree, ruthless and cunning. On the other hand, Bob Dole is a compromiser, an ineffective campaigner, and to a large degree has been hampered by right-wing talk show hosts who have slammed Clinton much harder than he should have been slammed. So hard that the American people have become numb. This this whole scandal business, the American people have simply become numb. When you accuse people of drug dealing, and murder, and every financial scandal and so forth and so on that one can imagine, then when you have a candidate who comes along like Bob Dole, who is not particularly a good campaigner, and he hits Clinton with what he considers to be a reasonable allegation, for example, this campaign finance business, the American people go, I mean that's nothing compared to what he's been hit with before and has basically bounced off him. So I think an awful lot of talk show hosts have done a tremendous disservice to the proper political process in America. They have literally made people in this country numb. Numb. Anybody out there really disagree with that? West of the Rockies, you're on the air.
 
 [02:31:40] Caller 51:  
 Art, I called you one day last week, and I was. the subject of reincarnation, and I got the impression you didn't want to talk about it.
@@ -3621,13 +3621,13 @@ He'll be the one that will present these problems to us, and then maybe show sho
 That's right.
 
 [02:36:43] Caller 52 (Mike):  
-And that was that was scary, but I really enjoyed that interview with him. I you know he did say that he would come back any time, and I'm glad he said that. So I hope you have him back more often.
+And that was scary, but I really enjoyed that interview with him. I you know he did say that he would come back any time, and I'm glad he said that. So I hope you have him back more often.
 
 [02:36:54] Art Bell:  
 Well, I will.
 
 [02:36:55] Caller 52 (Mike):  
-And and the the but but but the parallels there with what I I just can't wait till till Ed Dames comes back after he has spent a month or two with putting all his resources into this next three and a half four years.
+But the parallels there with what I I just can't wait till till Ed Dames comes back after he has spent a month or two with putting all his resources into this next three and a half four years.
 
 [02:37:11] Art Bell:  
 Yeah, well, it was so obvious the things that just went click click click click. Not just Ed Dames, but so many of my other guests.
@@ -3690,7 +3690,7 @@ I mean,
 Like a two or a three. Let me say this real fast. The best executives and a psychologist. Wait, wait a minute! I really
 
 [02:41:20] Art Bell (recording):  
-Want to be clear, Charlie, Charlie, Charlie. I want to be clear on this. Is is is he closer to Richard Nixon or an angelic form?
+Want to be clear, Charlie, Charlie, Charlie. I want to be clear on this. Is he closer to Richard Nixon or an angelic form?
 
 [02:41:28] Charlie (recording):  
 He's probably closer to Richard Nixon. But let me say this real fast. The best executives tend to be sociopaths, people with sociopathic personalities, who actually are actually tend to be great mass murderers. But they, but the thing about is that people who are executives have to, to some extent, be ruthless and be heartless. And so, if you look at some of our best presidents, morality speaking, they haven't been very good people, but they've been very good executives, and that's what I think that actually helps Bill Clinton. Doesn't hurt him; it helps
@@ -4035,7 +4035,7 @@ Yeah, but for to the last three years, the Supreme Court has refused to hear any
 That's what I said. You may, you probably ought to be saying thank you, because that leaves it in a gray area. If it goes to the court, that could be it.
 
 [02:58:50] Caller 57 (recording):  
-Yeah. Hey, on a lighter note, that that conference call you had the other day with with oh two or three people that was that was really fascinating.
+Yeah. Hey, on a lighter note, that that conference call you had the other day with with oh two or three people that was really fascinating.
 
 [02:59:02] Art Bell (recording):  
 What What are you referring to?
@@ -4047,7 +4047,7 @@ Oh, the the conference call with I was trying to think about the pyramids and ev
 Oh yes, yes, yes, yes. Oh, you mean the Graham Hancock, Robert Buvall, Richard C. Hoagland extravaganza?
 
 [02:59:15] Caller 57 (recording):  
-Oh, that was that was fantastic.
+Oh, that was fantastic.
 
 [02:59:19] Art Bell (recording):  
 Well, it was. A lot of people misunderstood. It was such a critical, important thing that was actually being argued. They thought we should have done the show on what might have been under the Sphinx or in the pyramids or whatever. But what was being argued was near-term, extremely important. And so some people were disappointed. They said, "Well, they want to talk about what was in there, not the politics of what was going to be done to get in there." But it's so right on top of us that it was an important argument, very important.

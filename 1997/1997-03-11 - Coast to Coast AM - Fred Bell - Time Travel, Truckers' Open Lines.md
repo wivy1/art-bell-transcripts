@@ -44,7 +44,7 @@ Yeah. You know, if I were to, you were to walk into a room and look at, you know
 Yes.
 
 [00:04:18] Fred Bell:  
-And it's a traditional recognition. It's a thought process. You probably think, oh, it's a wooden chair. Maybe this was built in England or someplace. It was an antique chair a hundred years ago, and chairs have probably been around for five thousand years. You get this whole process going about identity, and that is a that is basically the energy of your consciousness going through a recognition process. And so, all the people on the Earth are in agreement that they're on the Earth. They look up in the sky, they see the sky, they see the stars and things. So they they they all understand. This becomes a mutual thought form everywhere. And different there's different levels of consciousness. There's seven different levels of consciousness. But for the right now's discussion, we'll just we're talking about the physical plane. And when you start to realize the physical plane, you realize that the time that we're experiencing is right at this moment. There's no guarantee that you'll even take your next breath, or even the world will be here.
+And it's a traditional recognition. It's a thought process. You probably think, oh, it's a wooden chair. Maybe this was built in England or someplace. It was an antique chair a hundred years ago, and chairs have probably been around for five thousand years. You get this whole process going about identity, and that is a that is basically the energy of your consciousness going through a recognition process. And so, all the people on the Earth are in agreement that they're on the Earth. They look up in the sky, they see the sky, they see the stars and things. So they all understand. This becomes a mutual thought form everywhere. And different there's different levels of consciousness. There's seven different levels of consciousness. But for the right now's discussion, we'll just we're talking about the physical plane. And when you start to realize the physical plane, you realize that the time that we're experiencing is right at this moment. There's no guarantee that you'll even take your next breath, or even the world will be here.
 
 [00:05:15] Art Bell:  
 That's true.
@@ -666,7 +666,7 @@ You know, after those experiences, you know, first of all, during this time, we 
 I remember
 
 [00:37:52] Fred Bell:  
-This was during that time. Those those three months of solid rain was when we were doing all this, and I remember when we stopped doing it, I was I was very disoriented. I mean, it was it was very disorienting for me. My my intuition seemed to work backwards, and I could drive down the hill knowing that I got to make a left hand turn to go to the grocery store, and I would turn right every time and get about a block and realize what done, so it it really caused me to space out and behave in a strange way for a while.
+This was during that time. Those those three months of solid rain was when we were doing all this, and I remember when we stopped doing it, I was very disoriented. I mean, it was it was very disorienting for me. My my intuition seemed to work backwards, and I could drive down the hill knowing that I got to make a left hand turn to go to the grocery store, and I would turn right every time and get about a block and realize what done, so it it really caused me to space out and behave in a strange way for a while.
 
 [00:38:20] Art Bell:  
 Well, now as you know, in the Philadelphia experiment,
@@ -927,7 +927,7 @@ No, what what they do, what they do is you know they they open the the laser ene
 You're really quite lucky you didn't fry yourself alive
 
 [00:56:35] Fred Bell:  
-You're telling well I I I have some kind of a mission here I don't know what it is yet but I you know I used to race motorcycles and cars and I should have been dead by now by the the things that I did in my life I just had no fear you know I just I had no fear with this thing here until I realized later what I'd done then I was kind of thought about it I mean if I'd ever stepped out of this thing when it was charged up I'd have been fried you know
+You're telling well I have some kind of a mission here I don't know what it is yet but I you know I used to race motorcycles and cars and I should have been dead by now by the the things that I did in my life I just had no fear you know I just I had no fear with this thing here until I realized later what I'd done then I was kind of thought about it I mean if I'd ever stepped out of this thing when it was charged up I'd have been fried you know
 
 [00:56:57] Art Bell:  
 Fried instantly
@@ -999,7 +999,7 @@ Yeah.
 So you're sort of a chip off the old block.
 
 [00:59:34] Fred Bell:  
-Yeah, I was born at the University of Michigan. I took my first breath there. And my dad was the freak, and then and then my great uncle Alexander Graham Bell. He was, you know, I have the family tree and pictures of him and stuff.
+Yeah, I was born at the University of Michigan. I took my first breath there. And my dad was the freak, and then my great uncle Alexander Graham Bell. He was, you know, I have the family tree and pictures of him and stuff.
 
 [00:59:45] Art Bell:  
 Wait a minute, you're a descendant of Alexander?
@@ -1305,7 +1305,7 @@ Exactly, that's where it really started. The CIA picked up on that years ago, an
 Yes. Yes.
 
 [01:16:17] Fred Bell:  
-Okay. So that that that is where you're connecting into the astral energies, the emotional energies, and you're actually able to focus on the being that created the act by using some Article that identifies them with the person that was had the act gone to.
+Okay. So that is where you're connecting into the astral energies, the emotional energies, and you're actually able to focus on the being that created the act by using some Article that identifies them with the person that was had the act gone to.
 
 [01:16:35] Art Bell:  
 All right, Doctor. That's one example.
@@ -1452,7 +1452,7 @@ Yeah, I guess that's what I am. But I didn't really work at it. I just sort of e
 Oh, I think you're a natural.
 
 [01:21:39] Fred Bell:  
-Yeah, I just I'm just a student, and believe me, I don't know anything about what I'm talking about. I know just enough to get myself in trouble every time, you know. But I have had some very good results with experiments and very good results with things I've done. I've been successful, but I've been, you know, frustrated because I don't have enough time, you know, to do more. You can't do it all, you know. So I can only go into areas that that that I have enough time to do.
+Yeah, I just I'm just a student, and believe me, I don't know anything about what I'm talking about. I know just enough to get myself in trouble every time, you know. But I have had some very good results with experiments and very good results with things I've done. I've been successful, but I've been, you know, frustrated because I don't have enough time, you know, to do more. You can't do it all, you know. So I can only go into areas that I have enough time to do.
 
 [01:22:06] Art Bell:  
 Well, there's never enough time, Doctor, and there's never enough money.
@@ -1884,7 +1884,7 @@ Eccentric, yes. He's definitely eccentric.
 Now you know, I think I just like to use that word because I'd like to be polite as the only thing he's touched.
 
 [01:45:17] Art Bell:  
-Well, yeah, maybe, maybe. But but but you know, the people that are touched a bit are the ones, as Darrell said, who tend to make the breakthroughs because they refuse to recognize the impossible.
+Well, yeah, maybe, maybe. But you know, the people that are touched a bit are the ones, as Darrell said, who tend to make the breakthroughs because they refuse to recognize the impossible.
 
 [01:45:35] Caller 10:  
 That's right. You know, we're not talking about time travel. I was reading a I want to say it was a novel or a short story quite a few years back, and it's either by Heinlein or Asimov. I get them both confused. It's talking about the dead past, and in this, I'll give the shortcut of the story. This guy was trying to find an element that would go back to time that would enable him to make a time machine, and the government was trying to keep him from getting this element.
@@ -2734,7 +2734,7 @@ Oh yeah, we were just talking about you tonight at the terminal about all the th
 I hope so. Listen, what is your attitude about these so-called truckers' networks?
 
 [02:27:32] Caller 22:  
-Well, I think I think there is a lot of people who listen to you. A lot of truckers, you know, they they really look for something that piques their interest, and you do a heck of a job. I'm not a conservative, but I'll tell you something. I really respect you because you're pretty darn fair, and that's what I'm looking for. You know, I'm just looking for somebody who piques my interest and someone who is fair because just bashing somebody from the other side is no good. You know.
+Well, I think there is a lot of people who listen to you. A lot of truckers, you know, they they really look for something that piques their interest, and you do a heck of a job. I'm not a conservative, but I'll tell you something. I really respect you because you're pretty darn fair, and that's what I'm looking for. You know, I'm just looking for somebody who piques my interest and someone who is fair because just bashing somebody from the other side is no good. You know.
 
 [02:27:59] Art Bell:  
 I know. I appreciate your call, sir. Thank you. And what I'm trying to prove here is that truckers are not a class unto themselves in the sense that they can be programmed to and they will automatically go to the Truckers Network, whatever it is, west of the Rockies. You're on the air. Hello.
@@ -3373,7 +3373,7 @@ Younger. That'll change you.
 Uh huh. And I'm very open-minded. And one thing I'd like to say to all the people out there who listen to you, man, keep tuned in, Art Bell, because man, you can't go wrong. And for all the people out there who are doubting Thomases, man, you know, hey, just look around you in the world today. What's going on? If you're a doubting Thomas, look with real eyes at the real world. What's going on around you? What you see on ABC, NBC, CBS realize that most of that is just a big blanket, and realize that Art Bell is telling the truth. And if he's getting something strange on the air, hey, just in a few short months, what's coming across the Art Bell show is going to be reality. It's coming or it's here now.
 
 [02:49:04] Art Bell:  
-Thank you. I I I don't know if that's true. Look, some of what I put on the air is BS. You know, who are we kidding? Not all of it is true, and I I appreciate support. It's not all true. What I put on is strange, and it's different, and it's chancy, and it's weird, or it's mainstream. A lot of times I'll go that way too, but it it it it's out there on the edge. Now a lot of it is true, and a lot of it is stuff you don't hear in the mainstream media. But a lot of it's probably BS too. I don't know. I try and stay out on the edge and let you hear things that you don't hear elsewhere. That's the magic to the program. I believe. Wildcard line, no international line. You're on the air. Hi.
+Thank you. I don't know if that's true. Look, some of what I put on the air is BS. You know, who are we kidding? Not all of it is true, and I I appreciate support. It's not all true. What I put on is strange, and it's different, and it's chancy, and it's weird, or it's mainstream. A lot of times I'll go that way too, but it's out there on the edge. Now a lot of it is true, and a lot of it is stuff you don't hear in the mainstream media. But a lot of it's probably BS too. I don't know. I try and stay out on the edge and let you hear things that you don't hear elsewhere. That's the magic to the program. I believe. Wildcard line, no international line. You're on the air. Hi.
 
 [02:49:50] Caller 43 (Clay):  
 Holy smokes! I can't believe it. I finally got through.
@@ -3448,7 +3448,7 @@ Ah, yeah, but it's there's something about this. I think you might want to hear.
 Nineteen hundred and ninety one.
 
 [02:52:02] Caller 43 (Clay):  
-Yeah, so she's a few years off. But it's interesting this this this idea of old world shall die and new be born. The the copy of Mother Shipton I've got carries through, and it predicts it predicts things like the Civil War, Disraeli becoming prime minister in Britain.
+Yeah, so she's a few years off. But it's interesting this idea of old world shall die and new be born. The the copy of Mother Shipton I've got carries through, and it predicts it predicts things like the Civil War, Disraeli becoming prime minister in Britain.
 
 [02:52:19] Art Bell:  
 Yep.
@@ -3619,7 +3619,7 @@ Hello.
 Yeah, Gary from Central California.
 
 [02:59:26] Art Bell:  
-I think I think once we get you truckers started, we can't get you stopped.
+I think once we get you truckers started, we can't get you stopped.
 
 [02:59:31] Caller 50 (Gary):  
 Pardon me.
@@ -3643,7 +3643,7 @@ Isn't it pretty? Oh
 Yeah, I've been watching it for oh, better than a week now, and I got my telescope set up out on the deck of the house. I can look right out there and watch it.
 
 [02:59:55] Art Bell:  
-Well, I I I found that a pair of binoculars or a lower magnification. monocular is better than a telescope, actually.
+Well, I found that a pair of binoculars or a lower magnification. monocular is better than a telescope, actually.
 
 [03:00:04] Caller 50 (Gary):  
 Well, yeah, I do have a pair of binoculars. They're not too powerful. I, I do they, they give a better view of vision. I agree. Yeah, I'm, I'm a trucker. You can tell. I don't listen to a lot of music when I do. It's country music, but I'm, I listen to you probably ninety five percent of the time at night. So.

@@ -221,7 +221,7 @@ Five zero three three. First-time callers may reach Art at 1-775-727-1222, or us
 So let's let's give this a try. If anybody out there has any experience with invisibility, man, is that an interesting topic! Invisibility-there a lot of that going on out there. Actual invisibility. Let's see how many are out there, shall we? Things encountered under the ground in holes, deep holes, caves, whatever. Be very interested to any cavers out there of any stories. Just and of course mirrors and anybody with experience just like Sandy. What an experience with a mirror. We're going to hear more about that in a moment. Stay right where you are.
 
 [00:32:29] Art Bell:  
-Now the more I hear from Sandy, the creepier. This really is creepy. I mean, can you imagine looking at yourself in the mirror and and and seeing yourself frozen? It's like you caught the mirror freezing you, and the moment that your mirror self realized that it wasn't mirroring you, it caught up with you. Which and that it sounds like that's exactly you were just sitting there admiring your extraordinary self, and that's what happened.
+Now the more I hear from Sandy, the creepier. This really is creepy. I mean, can you imagine looking at yourself in the mirror and seeing yourself frozen? It's like you caught the mirror freezing you, and the moment that your mirror self realized that it wasn't mirroring you, it caught up with you. Which and that it sounds like that's exactly you were just sitting there admiring your extraordinary self, and that's what happened.
 
 [00:32:57] Caller 1 (Sandy):  
 Yes, sir.
@@ -496,7 +496,7 @@ You know what my experience is? I'm gonna. I'll give you an honesty. I'll tell y
 Right?
 
 [00:43:59] Art Bell:  
-Mm-hmm. And I, I thought, ah, you know, you. I got in the left-hand lane, and I just slowly, slowly, slowly started passing him. I mean, I couldn't have been doing more than sixty-one or two miles an hour, and I finally got past when I turn the right signal light, and he puts on the bubble lights. Man pulls me over, and and and you know he said, " How stupid is that? Passing a cop doing the speed limit?" I said, " Yeah, but I was just barely, barely, barely passing." He said, " I don't care. I'm an officer of the law, and you passed me here. He gave me a ticket.
+Mm-hmm. And I, I thought, ah, you know, you. I got in the left-hand lane, and I just slowly, slowly, slowly started passing him. I mean, I couldn't have been doing more than sixty-one or two miles an hour, and I finally got past when I turn the right signal light, and he puts on the bubble lights. Man pulls me over, and you know he said, " How stupid is that? Passing a cop doing the speed limit?" I said, " Yeah, but I was just barely, barely, barely passing." He said, " I don't care. I'm an officer of the law, and you passed me here. He gave me a ticket.
 
 [00:44:35] Caller 7 (Mary):  
 That's not fun.
@@ -982,7 +982,7 @@ It might.
 A lot of this stuff sounds like the exact same experiences that people have with Ouija boards. So people might want to think twice. They might bite off a little more than they can chew.
 
 [01:13:31] Art Bell:  
-They might want to think ten times. But but but but boy, it's interesting.
+They might want to think ten times. But boy, it's interesting.
 
 [01:13:35] Caller 10:  
 Well, yeah, but it's just you know people. Be careful.
@@ -1174,7 +1174,7 @@ On.
 Okay. What's
 
 [01:21:21] Caller 11 (Tom):  
-Really amazing is there are times that you could smell. He would wear the the the grease in his hair is more like a Vaseline, and it's just her and I in the house now. It's a very large home, three thousand square feet. Just
+Really amazing is there are times that you could smell. He would wear the grease in his hair is more like a Vaseline, and it's just her and I in the house now. It's a very large home, three thousand square feet. Just
 
 [01:21:38] Art Bell:  
 Her and I. You can also smell it,
@@ -1398,7 +1398,7 @@ In other words, everything was there as it should have been in the photograph: t
 Right.
 
 [01:37:34] Caller 19:  
-The only thing that that we thought it might have been is I collect antiques, and I had purchased a ring, and this ring is I got it from an archaeologist, and it's close to about two thousand years old, and it was dug up in Europe in a place called Moesia at one time. I don't. Somewhere in in in Europe, the ring has unusual symbols on it. It's bronze, and I don't know what these symbols are. We thought maybe it had something to do with the ring. We weren't sure.
+The only thing that that we thought it might have been is I collect antiques, and I had purchased a ring, and this ring is I got it from an archaeologist, and it's close to about two thousand years old, and it was dug up in Europe in a place called Moesia at one time. I don't. Somewhere in Europe, the ring has unusual symbols on it. It's bronze, and I don't know what these symbols are. We thought maybe it had something to do with the ring. We weren't sure.
 
 [01:38:09] Art Bell:  
 Well, have you had any other experiences while wearing that ring?
@@ -1925,7 +1925,7 @@ I'm in South Carolina.
 Okay, South Carolina. Welcome to the program.
 
 [02:11:03] Caller 24 (Laura):  
-Thank you. I just started recently listening to you. My husband got me listening to you. I back when I was eighteen. I'm twenty-four now. I was watching my aunt's child, and it was it was dark. It was late at night. We were we were upstairs, and she's got a a window at the bottom of stairs, and it's high up. It's higher than the trees, you know. At night, when the window makes like a mirror effect.
+Thank you. I just started recently listening to you. My husband got me listening to you. I back when I was eighteen. I'm twenty-four now. I was watching my aunt's child, and it was it was dark. It was late at night. We were upstairs, and she's got a a window at the bottom of stairs, and it's high up. It's higher than the trees, you know. At night, when the window makes like a mirror effect.
 
 [02:11:37] Art Bell:  
 Oh, of course, yes.
@@ -2259,7 +2259,7 @@ It felt like a body on top of me, holding me down and
 Also a great, a great weight, right?
 
 [02:23:06] Caller 27:  
-Great weight. And I was, I was telling him.
+Great weight. And I was telling him.
 
 [02:23:08] Art Bell:  
 All right, that comes under the category of an entity attack, sir. heart.
@@ -2416,7 +2416,7 @@ Hello. Hello. Hi. How you doing? This is Jeremy from St. Louis, listening to you
 Yes. Oh, the monster in the Midwest there.
 
 [02:33:09] Caller 28 (Jeremy):  
-Yes. Old man George Noory. We all love him here. Yes, sir. Anyway, I just had a couple quick stories. One caller brought this memory back to me. I guess I was about 13 or 14. I was at home. I went to the bathroom, and it was it was probably late afternoon. It I had the light off in the bathroom, so it was it's kind of a dark, a dim natural light was coming in. I stopped at the mirror. I was just kind of struck by the look of the light, and I don't know why, but I just stopped and decided to stare at myself in the mirror. I mean, I hadn't heard anything about mirrors before. This was a while back, and and about a minute or two into it, I was, I was literally, just kind of paralyzed-not truly paralyzed, but just really transfixed. And I was looking into my eyes, and I just saw, just like that previous gentleman said, just a whole flurry of just face after face after face. It was.
+Yes. Old man George Noory. We all love him here. Yes, sir. Anyway, I just had a couple quick stories. One caller brought this memory back to me. I guess I was about 13 or 14. I was at home. I went to the bathroom, and it was it was probably late afternoon. It I had the light off in the bathroom, so it was it's kind of a dark, a dim natural light was coming in. I stopped at the mirror. I was just kind of struck by the look of the light, and I don't know why, but I just stopped and decided to stare at myself in the mirror. I mean, I hadn't heard anything about mirrors before. This was a while back, and and about a minute or two into it, I was literally, just kind of paralyzed-not truly paralyzed, but just really transfixed. And I was looking into my eyes, and I just saw, just like that previous gentleman said, just a whole flurry of just face after face after face. It was.
 
 [02:34:05] Art Bell:  
 What faces that you recognized or not?
@@ -2428,7 +2428,7 @@ Definitely did not recognize them, and but they were there was something very, I
 It's a good guess.
 
 [02:34:26] Caller 28 (Jeremy):  
-These faces were very. There's something about them that, I mean, it almost looked there was a kind of an uncivilized look to some of these faces, and it just made me think of like, you know, like some pauper or a peasant from a thousand years ago, or and it would switch from male to female to like a totally uncivilized runt to some like Asian, you know, king or so. I mean, it was just everything totally all across the board, and it was like flip, flip, flip, flip, flip. I was staring into my eyes, and it was like the face around my eyes was just constantly changing, and I was completely, like I said, transfixed. I stopped and when my feet were too tired from standing there, I was I was pretty blown away by it.
+These faces were very. There's something about them that, I mean, it almost looked there was a kind of an uncivilized look to some of these faces, and it just made me think of like, you know, like some pauper or a peasant from a thousand years ago, or and it would switch from male to female to like a totally uncivilized runt to some like Asian, you know, king or so. I mean, it was just everything totally all across the board, and it was like flip, flip, flip, flip, flip. I was staring into my eyes, and it was like the face around my eyes was just constantly changing, and I was completely, like I said, transfixed. I stopped and when my feet were too tired from standing there, I was pretty blown away by it.
 
 [02:35:11] Art Bell:  
 How long do you think you were standing there?
@@ -2656,7 +2656,7 @@ I have a theory about that too. I think I mean all our planets are in alignment.
 Yes.
 
 [02:42:30] Caller 30:  
-And and we're in troubled times. And I the bottom line for me, if there's nothing else to know about this phenomena of leaving the body, of of of leaving time and space, of going backwards or forwards, of disappearing, it's really the bottom line to me is that the body is material, but it's not who we are. And I'm not a religious person. I don't take drugs or drink or anything. But it's whatever. I mean, we are we we are infinite, but not in the mirror sense. I mean, I know the image that that you're talking about, but that is the same image that's just repeated over and over and over. In fact, in our spirit form, we are we are we have so many variables,
+And and we're in troubled times. And I the bottom line for me, if there's nothing else to know about this phenomena of leaving the body, of leaving time and space, of going backwards or forwards, of disappearing, it's really the bottom line to me is that the body is material, but it's not who we are. And I'm not a religious person. I don't take drugs or drink or anything. But it's whatever. I mean, we are we we are infinite, but not in the mirror sense. I mean, I know the image that that you're talking about, but that is the same image that's just repeated over and over and over. In fact, in our spirit form, we are we are we have so many variables,
 
 [02:43:13] Art Bell:  
 But you know, and
@@ -3198,7 +3198,7 @@ You say you say you're still in communication with some of the people who were o
 Right. The one lieutenant commander and I are still very much in communication.
 
 [03:20:13] Art Bell:  
-And and and what does he think? What are his what conclusions? I mean, what is when you're sitting around having a beer or something, and you're talking? What does he think you brought up?
+And what does he think? What are his what conclusions? I mean, what is when you're sitting around having a beer or something, and you're talking? What does he think you brought up?
 
 [03:20:23] Caller 31 (Mark):  
 He believes that it it was something extraterrestrial. He very much firmly believes that it was. And there was one there was one other individual on the original dive. It was a weapons officer. He immediately was of that belief. He's the one that kind of started that conversation with him. Can
@@ -3708,7 +3708,7 @@ I did, Mack, and I made it onto the plane.
 You made it onto the plane.
 
 [03:42:11] Caller 35:  
-Yes. And I was, I was, I couldn't believe what happened. You know, I was just sitting there in the seat. I just picked the seat. You know, and just sat down. Like, whoa! I can't believe I just did that.
+Yes. And I was, I couldn't believe what happened. You know, I was just sitting there in the seat. I just picked the seat. You know, and just sat down. Like, whoa! I can't believe I just did that.
 
 [03:42:22] Art Bell:  
 Boy, that takes that takes real, a real gigantic, monstrous con. He's.
@@ -3846,7 +3846,7 @@ And you're almost 40. So at 20 at 26, you saw yourself. in a dream, in a dream, 
 As forty,
 
 [03:48:04] Art Bell:  
-And then and then later in the mirror,
+And then later in the mirror,
 
 [03:48:06] Caller 37:  
 Right? I saw myself. Well, I looked and I recognized the woman from the dream, and it was me. So the strange thing was, as I reached out to touch the mirror, I was so fascinated by by this realization. And when I touched the mirror, I actually saw the younger me.

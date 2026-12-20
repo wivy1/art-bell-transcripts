@@ -554,7 +554,7 @@ Yeah. Oh, well, actually, I was just curious about something. Your guest had men
 No, I didn't say that. What I said was there are people today who believe that the, the moonshots that are landing on the moon were nothing more than a Hollywood production. It's a very small number of people, but there are people who believe that.
 
 [00:47:09] Caller 1:  
-Oh, okay. I'm sorry, I misunderstood you. Well, anyway, I'll get to my question. Do we know where these aliens came from, at all? Or, or, or, you know, is it basically we're just - the ships crashed and the government got the technology, but they don't care where they came from?
+Oh, okay. I'm sorry, I misunderstood you. Well, anyway, I'll get to my question. Do we know where these aliens came from, at all? Or, you know, is it basically we're just - the ships crashed and the government got the technology, but they don't care where they came from?
 
 [00:47:27] Art Bell:  
 All right. Yeah, it's a good question. Do we have any idea?
@@ -616,7 +616,7 @@ Okay, Kevin, have you looked at all at the work of Richard C. Hoagland with resp
 [00:50:41] Kevin Randle:  
 I've, I've, I've heard, I've heard him on the radio, and I, and I've read his book because I found it fascinating, and I think that the, the face on Mars, for example, I mean, there, there is an, an area where it demands that we take another look at it.
 
-Unfortunately, I, I like to joke about the reason we don't know more about it is because the aliens blew up the, blew up the Mars, Mars Observer, so we wouldn't have the answers and could question it longer. But I think, I think that the, his work is very interesting.
+Unfortunately, I, I like to joke about the reason we don't know more about it is because the aliens blew up the, blew up the Mars, Mars Observer, so we wouldn't have the answers and could question it longer. But I think that the, his work is very interesting.
 
 [00:51:09] Art Bell:  
 Well, it is because it would suggest that either an ancient alien civilization visited here, or in the view of some, Kevin, there was a prior civilization, or even many of them, here on Earth that may have at one time colonized Mars.
@@ -1434,7 +1434,7 @@ First of all, let me just say that I want to thank Bill Clinton for finally comi
 Yeah, really let him have it, didn't he?
 
 [01:47:06] Caller 20 (Charlie Liberal):  
-Well, I think they're finally starting to realize that normal people out there are not going to stand for this, and I think, I think it was the thing, it was the thing with -
+Well, I think they're finally starting to realize that normal people out there are not going to stand for this, and I think it was the thing, it was the thing with -
 
 [01:47:15] Art Bell:  
 You know what he did, Charles? He actually called Falwell - well, he said it was not a very Christian thing of him to do, and sort of saying -
@@ -2343,13 +2343,13 @@ Art, Monarchist in Salt Lake City, Utah.
 Well, hello, KCNR, right?
 
 [02:34:26] Caller 33 (Monarchist):  
-Well, actually, yeah. It was I was I was kind of curious. I used to get you on K Talk.
+Well, actually, yeah. It was I was kind of curious. I used to get you on K Talk.
 
 [02:34:31] Art Bell:  
 Well, see, I wondered
 
 [02:34:32] Caller 33 (Monarchist):  
-what had happened. So I was I was most I can tell you, I was overjoyed to flip over to KCNR, and there you were in thirteen twenty.
+what had happened. So I was most I can tell you, I was overjoyed to flip over to KCNR, and there you were in thirteen twenty.
 
 [02:34:38] Art Bell:  
 Things happen.
@@ -2433,7 +2433,7 @@ Well, I suppose it is fascist. But let me put this this to you: the lie of democ
 Well, be careful what you wish for, because Bill Clinton may figure he's that one man.
 
 [02:38:10] Caller 33 (Monarchist):  
-Oh, sir... let me say one addendum. I think I think you're wasting too much time with Bill. I think the man is a pot-bellied moderate politician. He has very, you know, he's he's typical of his boomer generation. He wants to advance his own career. I don't think he really cares who he steps on. But I don't think he's some sort of sinister, nasty, mannequin-you know, evil politician that you give him credit for being. I don't think he's that smart. I really don't. In fact, if you take what he said about Romulus in Rome the other day, if he's a Rhodes scholar, it certainly says something for Rhodes scholarship.
+Oh, sir... let me say one addendum. I think you're wasting too much time with Bill. I think the man is a pot-bellied moderate politician. He has very, you know, he's he's typical of his boomer generation. He wants to advance his own career. I don't think he really cares who he steps on. But I don't think he's some sort of sinister, nasty, mannequin-you know, evil politician that you give him credit for being. I don't think he's that smart. I really don't. In fact, if you take what he said about Romulus in Rome the other day, if he's a Rhodes scholar, it certainly says something for Rhodes scholarship.
 
 [02:38:39] Art Bell:  
 Thank you very much for the call.
@@ -2568,7 +2568,7 @@ Oh, there he was. Yes, yes, indeed.
 Hey, enjoy your program. Keep up the good work.
 
 [02:45:08] Art Bell:  
-Thanks, thanks for the call. See you later. You know, we really have a lot of people's attention out there. Then there's Larry Nichols. Again, I'm talking to the Nichols people. I still may have Larry Nichols on, but but but I've heard he's made all kinds of statements about this program and about me lately. The last thing I heard, people were calling me up saying Larry Nichols said he couldn't stay up late enough to be on your program. That he couldn't stay up late enough, and I had a whole bunch of people say that. So I presume that was an accurate statement said someplace or another. And that one go back to Nichols too, and so it's just been sort of this private, behind-the-scenes communication, one way and the other, and one way and the other, and a word said here and a word said there. But the offer, the offer still stands. On the toll-free line, you're on the air. Good morning.
+Thanks, thanks for the call. See you later. You know, we really have a lot of people's attention out there. Then there's Larry Nichols. Again, I'm talking to the Nichols people. I still may have Larry Nichols on, but I've heard he's made all kinds of statements about this program and about me lately. The last thing I heard, people were calling me up saying Larry Nichols said he couldn't stay up late enough to be on your program. That he couldn't stay up late enough, and I had a whole bunch of people say that. So I presume that was an accurate statement said someplace or another. And that one go back to Nichols too, and so it's just been sort of this private, behind-the-scenes communication, one way and the other, and one way and the other, and a word said here and a word said there. But the offer, the offer still stands. On the toll-free line, you're on the air. Good morning.
 
 [02:46:03] Caller 36 (Max):  
 Good morning, Art. Max, anti-monarchist calling from California.
@@ -2831,7 +2831,7 @@ Say, isn't this fairness doctrine the censorship part?
 It would depend how it's applied. It could turn out to be that. Yes.
 
 [02:59:06] Caller 39:  
-You know, aren't these the same folks on the left that decry cens- you know, you know, the mention of censorship? You know, they're you know they're appalled at the thought.
+You know, aren't these the same folks on the left that decry cens- you know, the mention of censorship? You know, they're you know they're appalled at the thought.
 
 [02:59:15] Art Bell:  
 Well, by God, they want their right to burn an American flag. You know, that's a- that's your right. Take our flag and burn that sucker, and that's, that's a freedom, that's a freedom of expression of speech.
@@ -3379,7 +3379,7 @@ Let's see. I was listening to your your commercial.
 Yeah.
 
 [03:18:45] Caller 45:  
-Off guard. I'm calling about the, the, the crime bill, which is not much has happened on it in the last...
+Off guard. I'm calling about the crime bill, which is not much has happened on it in the last...
 
 [03:18:58] Art Bell:  
 It's in trouble.

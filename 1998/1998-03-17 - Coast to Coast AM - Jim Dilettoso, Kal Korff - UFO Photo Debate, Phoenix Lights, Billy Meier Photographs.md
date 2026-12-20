@@ -1250,7 +1250,7 @@ Jim, are you going to let me finish?
 Sure.
 
 [01:41:08] Kal Korff:  
-Thank you. When I got that documentation, I was shocked and hurt to find out it's like okay, I need to give Art an apology, and boy, talk about making a really bad blunder. I'd never made a mistake like that before, and not only that, but here comes two letters, one from you and your attorney to KFYI, saying essentially, and it's on the web, that if you if KFYI lets me on the air, you would resort. It says more or less to legal action, and then they replied to you.
+Thank you. When I got that documentation, I was shocked and hurt to find out that, A, it wasn't true, and it's like, okay, I need to give Art an apology, and boy, talk about making a really bad blunder. I'd never made a mistake like that before, and not only that, but here comes two letters, one from you and your attorney to KFYI, saying essentially, and it's on the web, that if you if KFYI lets me on the air, you would resort. It says more or less to legal action, and then they replied to you.
 
 [01:41:45] Jim Dilettoso:  
 Well, you have made up stories earlier. Radio stations may be concerned about that.
@@ -1997,7 +1997,7 @@ No, I'll read you the quote.
 Yeah.
 
 [02:23:55] Kal Korff:  
-Question from Korff. Let me ask you, Jim. You went on record recently as saying you A PhD from McGill University? Is that correct? Dilettoso's answer: Yes. I went on record saying that. Yes.
+Question from Korff. Let me ask you, Jim. You went on record recently as saying you have, what, a PhD from McGill University? Is that correct? Dilettoso's answer: Yes. I went on record saying that. Yes.
 
 [02:24:06] Jim Dilettoso:  
 After I had earlier said that I had a high school diploma and 180 college credits.
@@ -2030,7 +2030,7 @@ Well, when he first asked me that question and it came out of the blue, I need t
 Okay, okay, Kal, that's your answer. In other words, he, in response to your question, he uttered a misrepresentation because it was the best misrepresentation he could think of.
 
 [02:25:11] Jim Dilettoso:  
-Yeah, I invite people listening to the show, and aren't you have 12 million viewers?
+Yeah, I invite people listening to the show, and Art, you have 12 million viewers.
 
 [02:25:16] Art Bell:  
 No, I. Well, they stare sometimes at the speaker grill, but they're mostly listeners. No, they're listeners.
@@ -2072,7 +2072,7 @@ Yes, absolutely aren't. And claims of expertise, which is, if I can be candid fo
 I think you're correct when you say that's not true. I do know stuff about image processing.
 
 [02:29:17] Jim Dilettoso:  
-Yeah, well, I have an unusual circumstance here. When I study all the people that are contentious about me, whether it's Dr. Scowen, who has not yet seen my papers, he reviewed a videotape brought to him by Erskine and Motzer, and perhaps Cornett and Maccabee will review it for the Art Bell show. But when I hear videotapes where you talk about the milestones in image processing, and they are so far regard you as even near the camp of the collaborator.
+Yeah, well, I have an unusual circumstance here. When I study all the people that are contentious about me, whether it's Dr. Scowen, who has not yet seen my papers, he reviewed a videotape brought to him by Erskine and Motzer, and perhaps Cornett and Maccabee will review it for the Art Bell show. But when I hear videotapes where you talk about the milestones in image processing, and they are so far off that I can't even regard you as even near the camp of a collaborator.
 
 [02:30:07] Kal Korff:  
 Well, Jim, with all due respect, I don't care what you think of me, and I just cannot. You know, I'm not the one who's being taken to task by the media for claiming we can get spectral data off of.
@@ -2216,7 +2216,7 @@ I don't mind being held.
 Okay, I'll be happy to stay on.
 
 [02:34:29] Art Bell:  
-Kal, do you have machine?
+Kal, do you have a fax machine?
 
 [02:34:31] Kal Korff:  
 Not here. I'm at this phone.
@@ -2339,10 +2339,10 @@ They would assume because you put Wendell's name on here too that G, a former Ai
 Yeah, I think that was a mistake. I would take issue with it being a con or being a sole issue that.
 
 [02:41:55] Art Bell:  
-Well, we're arguing over words that we ought not be arguing over. It's a terrible misrepresentation,
+Well, we're arguing over words that we ought not be arguing over. It's a terrible misrepresentation, Jim.
 
 [02:42:01] Jim Dilettoso:  
-I will admit to that. But okay, and Art, you know I've got to count probably the sum total of my actions that were apologetic.
+Yes, sir. I will admit to that. But okay, and Art, you know I've got to count probably the sum total of my actions that were apologetic.
 
 [02:42:20] Kal Korff:  
 Okay, Art. Yes. Yeah, I hate to sound like a broken record, but this is just the tip of the iceberg. There's another one, March 11th, where Jim says he was on Fox TV. They claimed he was a special effects designer who worked on the film Titanic.
@@ -2816,7 +2816,7 @@ Well, I think it was probably the way you handled them there at the end, giving 
 Well, I hope you found it instructive to listen to.
 
 [03:14:03] Caller 10 (Mitch):  
-Well, I think both of them misrepresented a lot of stuff, and both of them relied on hearsay and he said she said type stuff, which get to the point at all.
+Well, I think both of them misrepresented a lot of stuff, and both of them relied on hearsay and he said she said type stuff, which doesn't get to the point at all.
 
 [03:14:16] Art Bell:  
 Well, it makes a larger overall point about the state of ufology.

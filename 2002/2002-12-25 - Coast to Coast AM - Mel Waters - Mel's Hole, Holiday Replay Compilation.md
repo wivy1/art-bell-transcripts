@@ -2465,7 +2465,7 @@ Yes.
 You're going to.
 
 [01:45:39] Mel Waters:  
-I will. I, I, I will let you know that we, at first, we decided we thought we would bury the sheep's carcass and the tumor. Yeah. We still had that, and we decided it was just best to take the whole thing and put them in, put everything back into the hole where it all came from.
+I will. I will let you know that we, at first, we decided we thought we would bury the sheep's carcass and the tumor. Yeah. We still had that, and we decided it was just best to take the whole thing and put them in, put everything back into the hole where it all came from.
 
 [01:46:03] Art Bell:  
 Yeah.

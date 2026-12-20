@@ -1259,7 +1259,7 @@ Really?
 Oh, I'm absolutely going to try it. Yes, I have an iPhone 6. I'm ready.
 
 [01:01:48] Barbara McBeath:  
-Yeah, I'm proud of you.
+Yeah, I'm proud of you. I'm proud of you.
 
 [01:01:52] Art Bell:  
 You are? So that means you're going to get an iPhone soon, Barbara.

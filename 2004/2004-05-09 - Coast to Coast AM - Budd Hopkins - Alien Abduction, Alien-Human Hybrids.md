@@ -496,7 +496,7 @@ Can you hear me?
 Yes.
 
 [00:39:00] Caller 9:  
-This is Art, huh?
+Okay, this is Art, huh?
 
 [00:39:01] Art Bell:  
 That would be me. Yes.
@@ -508,7 +508,7 @@ Okay, how are you doing?
 Fine.
 
 [00:39:04] Caller 9:  
-Okay, Art. You know, I've been thinking about, you know, like the situation in Iraq.
+Okay. Hey, Art, you know, I've been thinking about, you know, like the situation in Iraq.
 
 [00:39:10] Art Bell:  
 Yes, and what have you been thinking?

@@ -622,10 +622,10 @@ No, they said that usually they don't really become aware of them until they act
 Well, in other words, the explosion itself we would certainly see, but it would arrive long after the fact.
 
 [01:09:47] Caller 9 (Lauren):  
-Yep. It's interesting because I know that every about twenty or thirty years we get you know solar activity from the sun that really disrupts our telecommunications and
+Yep. It's interesting because I know that every about twenty or thirty years we get you know solar activity from the sun that really disrupts our telecommunications and all.
 
 [01:09:58] Art Bell:  
-Correct.
+That's correct.
 
 [01:09:59] Caller 9 (Lauren):  
 Imagine that from an entire star exploding.
@@ -3070,7 +3070,7 @@ Hi. Hey, Art. This is Dave in Phoenix.
 Hi, Dave.
 
 [03:05:07] Caller 44 (Dave):  
-Listening to another radio program.
+I was listening to another radio program.
 
 [03:05:09] Art Bell:  
 Oh no. Oh no.

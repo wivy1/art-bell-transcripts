@@ -2806,13 +2806,19 @@ What? What?
 You know, I'm 69 years of age.
 
 [02:10:25] Art Bell:  
-So what? I know. Get a computer.
+So what?
+
+[02:10:26] Caller 43 (Dean):  
+I know.
+
+[02:10:26] Art Bell:  
+Get a computer.
 
 [02:10:28] Caller 43 (Dean):  
-And I've gotten this far in know,
+And I've gotten this far in life.
 
 [02:10:30] Art Bell:  
-But look.
+Well, I know, but look.
 
 [02:10:32] Caller 43 (Dean):  
 But you're right.

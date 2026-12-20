@@ -326,7 +326,7 @@ I'm thinking, I'm thinking aircraft. Sure, like a Russian aircraft or anything. 
 So you dispatched a helicopter out to the crash site, which was about how far at this point from you?
 
 [00:16:49] Chris:  
-It was about 1,200 miles away from me where I was standing at the time.
+It took the helicopter about— It was about 1,200 miles away from me, where I'm standing, where I was standing at the time.
 
 [00:16:57] Art Bell:  
 Gotcha.

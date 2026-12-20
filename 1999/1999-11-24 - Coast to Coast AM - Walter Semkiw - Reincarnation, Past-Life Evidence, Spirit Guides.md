@@ -83,7 +83,7 @@ Well, on the other side, we only have one.
 We have one traffic light.
 
 [00:19:06] Caller 1 (Mike):  
-Well, must be a different Montana. There's a couple out here, but I let me tell you, I love it. It is it is great. One thing I used to listen to you in an optical lab for a major wholesale company in Seattle. And there's a number of us probably still working over there now that are listening to us.
+Well, must be a different Montana. There's a couple out here, but I let me tell you, I love it. It is great. One thing I used to listen to you in an optical lab for a major wholesale company in Seattle. And there's a number of us probably still working over there now that are listening to us.
 
 [00:19:23] Art Bell:  
 So say hello.
@@ -360,7 +360,7 @@ But that's not all. The quick thinking of the air traffic control personnel dire
 Yeah,
 
 [00:34:10] Caller 4 (Eric):  
-He couldn't make it, so they had to give him to an alternate site, and all he knew was this abandoned airport airstrip somewhere. Yeah, and there were being used by hot rodders to to you know you know go up and down the strip. They look up in the air and they see this aircraft coming at them, no lights and nothing, no power, no noise. So they all scramble to get out of the way, but they had the presence of mind to line up their cars along the strip, aim the headlights across to light it up.
+He couldn't make it, so they had to give him to an alternate site, and all he knew was this abandoned airport airstrip somewhere. Yeah, and there were being used by hot rodders to to you know go up and down the strip. They look up in the air and they see this aircraft coming at them, no lights and nothing, no power, no noise. So they all scramble to get out of the way, but they had the presence of mind to line up their cars along the strip, aim the headlights across to light it up.
 
 [00:34:32] Art Bell:  
 Oh, did they really?
@@ -865,7 +865,7 @@ And I think basically that's that's the whole process of of incarnating into Ear
 I know, but where is the progression? That's what is missing for me in in the concept of reincarnation. In other words, we still have to begin as babies without an ego, without spirituality specifically, and we progress. We get an ego. We begin to mellow as we age. We become more spiritual until the end, when our ego sort of leaves, and we tend to take earthly possessions and say, "The hell with this! Who needs them?"
 
 [01:16:35] Walter Semkiw:  
-Well, there definitely is a progression, and people. One thing that's also very obvious to me in doing this research, past life research, is people bring in their their level of spiritual progression from before. And the reason that I'm talking you to you today, and the reason that I've done all this research and and and have pursued it, is because I worked on all this stuff before, and I brought it with me. And I remember in another life.
+Well, there definitely is a progression, and people. One thing that's also very obvious to me in doing this research, past life research, is people bring in their their level of spiritual progression from before. And the reason that I'm talking you to you today, and the reason that I've done all this research and have pursued it, is because I worked on all this stuff before, and I brought it with me. And I remember in another life.
 
 [01:17:06] Art Bell:  
 In another life, is that is that what you mean?
@@ -906,7 +906,7 @@ All right. I've heard a lot of people talk about reincarnation, as you are now s
 Yeah, it seems like there's like a spiritual genetic code, and there's like a imprint or fingerprint that our our spirits kind of have. And then when a spirit puts down another body, it has the same traits, and and actually and personality traits are the same too, you know, and it doesn't mean that you're always going to do the same thing and or do the same work. Though there is a tendency towards that, but the way that you approach things
 
 [01:21:14] Art Bell:  
-Yeah, but the physical the physical similarities that have caused you to become a believer beyond any question that to me is amazing. I mean, how did you, other than obviously the research on yourself, you you you began researching others?
+Yeah, but the physical the physical similarities that have caused you to become a believer beyond any question that to me is amazing. I mean, how did you, other than obviously the research on yourself, you began researching others?
 
 [01:21:32] Walter Semkiw:  
 Yeah, oh well, no, it's a group of fifty that that I have, and I have portraits of these people from before and photographs of them now side by side, and the physical resemblances are amazing, and and the family groups. I have whole families that are back together again, and I have four or five families that are back together again. I'll give you one of the more spectacular examples. In the prior lifetime, I knew a fellow who was career military, and he married a widow, and they had a couple kids. Well, in this lifetime, he's career military again. He married his wife when she was young, you know, and and so he married the same woman.
@@ -1005,7 +1005,7 @@ I guess I would agree with that.
 When you watched that movie, let let us talk about that for a moment. What dreams may come with Robin Williams? God, what a movie! there was a momentary-I don't know if you caught it-there was one reference to God, short, sweet, and almost went by. If you blinked, you missed it. I think at one point Robin Williams said something about God, and the answer by the guide was, "He's up there." That was it. In the whole movie, that was the only reference to God. And the storyline, of course, is Robin Williams follows or tries to follow his wife into hell. She commits suicide, and she has, in effect, condemned herself to hell. Do you believe there's a when we pass away? Is there a kind of a staging area for souls? Is is there a traditional heaven? Is there a traditional Hell, or do we have all that messed up?
 
 [01:33:47] Walter Semkiw:  
-Well, first of all, I don't, I don't really want to comment on that because I don't really know. You know, one thing I really want to be clear about is what I have evidence of and what I know from evidence.
+Well, first of all, I don't really want to comment on that because I don't really know. You know, one thing I really want to be clear about is what I have evidence of and what I know from evidence.
 
 [01:33:59] Art Bell:  
 All right, then, then try this one. With respect to the evidence you have, is there an indication that there is a period of time passage between incarnations?
@@ -1699,7 +1699,7 @@ But they're human beings, and they can make mistakes.
 Now, yep. Is there anywhere in the Bible that kind of yep refers to it that they don't touch on or?
 
 [02:24:18] Art Bell:  
-Well, you know, you know what, sir, it's in the Bible if you look for it. Okay. But but what the doctor is talking about is the vote that set the the church on its doctrine course that it remains on today. And and by the way, I understand that the the vote that reincarnation lost by one vote.
+Well, you know what, sir, it's in the Bible if you look for it. Okay. But but what the doctor is talking about is the vote that set the the church on its doctrine course that it remains on today. And and by the way, I understand that the the vote that reincarnation lost by one vote.
 
 [02:24:37] Caller 9 (Steve):  
 Oh Lord.
@@ -1741,13 +1741,13 @@ His name is Simon Warwick Smith.
 Oh, that's that's very interesting. I read those books many years ago, and they pretty much explain to me. They ring true. They explain to me what reincarnation is about. Although I'm not, I would say that I have a pretty good idea of what I think it is. Although I would certainly not say that I know for fact What it is, and quite possibly reincarnation is something altogether different. And I include the possibility that we could come back as animals. Many years ago, I heard a very interesting talk by Alan Watts, and he said something that that fascinated me. He said that to be human is to be the center of an awareness, and to be the center of an awareness, you'll never know what it's like to be anything but the center of that awareness. And so, I'm thinking that possibly you can reincarnate a worm or a bird or any other form of life, including any alien form of life, and possibly evolve in that in that form and be a part of the of the ever and ongoing reincarnation process.
 
 [02:26:20] Walter Semkiw:  
-Well, I don't think I want to be a worm. So I mean, it's like I don't I don't I don't see that I'm going to evolve being a worm.
+Well, I don't think I want to be a worm. So I mean, it's like I don't see that I'm going to evolve being a worm.
 
 [02:26:27] Caller 10 (Byron):  
 Well, the thing is, if you are a worm, you won't you'll only know what it's like to be a worm. And for all we know, I mean, I
 
 [02:26:33] Walter Semkiw:  
-Mean, a lot of that stuff. There's a lot of stuff that's just like intellectual. God, I don't I don't know what the word is, but if you really understand something, you can say it simply. And there's a lot of stuff out there that is just a lot of intellectualism, and that's what it strikes me as.
+Mean, a lot of that stuff. There's a lot of stuff that's just like intellectual. God, I don't know what the word is, but if you really understand something, you can say it simply. And there's a lot of stuff out there that is just a lot of intellectualism, and that's what it strikes me as.
 
 [02:26:53] Art Bell:  
 Well, or we might apply Occam's razor and suggest that the most likely thing is is probably the one, and and reincarnation. When you really just simply think of it and study it as you have, is to me and always has been the simplest, most straightforward answer, and so therefore the most likely one.
@@ -2244,7 +2244,7 @@ Yes, I, I get, I get it now, Packerland.
 Hey, happy Thanksgiving, guy.
 
 [02:50:01] Art Bell:  
-Finally, you know, you know, Brett finally looked like himself this last Sunday.
+Finally, you know, Brett finally looked like himself this last Sunday.
 
 [02:50:05] Caller 19 (Dave):  
 Yeah, but heck, heck, most of the team is in Seattle now, so it doesn't really matter anymore, does it?

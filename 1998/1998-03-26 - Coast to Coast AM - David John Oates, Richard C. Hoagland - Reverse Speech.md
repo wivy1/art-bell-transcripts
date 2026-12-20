@@ -392,10 +392,10 @@ I'm holding it as close. This illustrates.
 David, hold on a moment, please. Ken, again, are you holding the phone near the speaker?
 
 [00:24:13] Caller 1 (Ken):  
-I'm holding it as close as.
+I'm holding it as close as I can.
 
 [00:24:14] Art Bell:  
-Can you turn up the volume?
+Can you turn up the volume, then?
 
 [00:24:15] Caller 1 (Ken):  
 Turn up the volume. I wish I could on his machine on this reverse tape machine. I'll tell you what. Could you call me? I'll see if the other telephone works. Could you call me at the? Well, what's it?

@@ -56,7 +56,7 @@ Yes.
 Between possession by the devil and possession by a demon?
 
 [00:10:54] Malachi Martin:  
-Yes, there is. You see, the the the mythology, or the the the legend, or the doctrine, or the teaching, whichever you want to regard it as, it it holds that there is a major evil spirit called Lucifer, and there is another one called Satan, and they are accompanied by, or they are among, many many smaller demons, and these do attack and possess human beings in their will and their intellect. That's the general sort of picture you get from books and studies and doctrine and teaching about the devil and about evil. And I think what I was saying was that I think at the edge of our consciousness there's always the fear that perhaps indeed there is such a thing. We don't believe it. We Catholics do hold it, and Christians in general do hold it. But there's a consciousness. There's some evil spirit at work. It could be in our world, and we're afraid of it. And that it can, according to the belief in many parts of the world and in many parts of history of man, there is there is possibility of being possessed, of one's body being dominated by such an evil spirit, and used for nefarious ends.
+Yes, there is. You see, the mythology, or the legend, or the doctrine, or the teaching, whichever you want to regard it as, it it holds that there is a major evil spirit called Lucifer, and there is another one called Satan, and they are accompanied by, or they are among, many many smaller demons, and these do attack and possess human beings in their will and their intellect. That's the general sort of picture you get from books and studies and doctrine and teaching about the devil and about evil. And I think what I was saying was that I think at the edge of our consciousness there's always the fear that perhaps indeed there is such a thing. We don't believe it. We Catholics do hold it, and Christians in general do hold it. But there's a consciousness. There's some evil spirit at work. It could be in our world, and we're afraid of it. And that it can, according to the belief in many parts of the world and in many parts of history of man, there is there is possibility of being possessed, of one's body being dominated by such an evil spirit, and used for nefarious ends.
 
 [00:12:22] Art Bell:  
 Doctor, the devil is the devil a fallen angel? Is that correct?
@@ -68,13 +68,13 @@ That's the idea. That they are all fallen angels. The idea is that once upon a t
 What was the purpose of that rebellion, Doctor?
 
 [00:12:43] Malachi Martin:  
-The purpose of the rebellion was simply the ambition of one spirit, Lucifer, the son of the dawn. That's what his name means, the light bearer or the son of the dawn, who said, "I will not serve; I will be equal to God." And he was opposed by one spirit, who said, "Who is like unto God?" And that's the name of Michael, Micael, who is like unto God. And there was this supposedly this huge battle between the spirits, and the demons lost, and Michael and those fighting for God won. And forever, the the the fallen angels, those who rebelled, are condemned to hell and condemned to to be evil and to promote evil amongst human beings.
+The purpose of the rebellion was simply the ambition of one spirit, Lucifer, the son of the dawn. That's what his name means, the light bearer or the son of the dawn, who said, "I will not serve; I will be equal to God." And he was opposed by one spirit, who said, "Who is like unto God?" And that's the name of Michael, Micael, who is like unto God. And there was this supposedly this huge battle between the spirits, and the demons lost, and Michael and those fighting for God won. And forever, the fallen angels, those who rebelled, are condemned to hell and condemned to to be evil and to promote evil amongst human beings.
 
 [00:13:35] Art Bell:  
 How do we human beings fit into the picture? It's almost as though the war is over, human beings.
 
 [00:13:43] Malachi Martin:  
-Yes, it is over human beings. The teaching is that once upon a time God envisaged the world inhabited by men and women and served by angels. But when Lucifer and Satan and the other demons, then angels, were asked to collaborate and cooperate and serve human beings, especially one particular human being who would be God, namely Christ Jesus of Nazareth, they said no. we are angels. We are superior to these material beings. We haven't got their limitations, and we don't die, and we haven't got material bodies. We are pure spirits. So they they they were destined originally to serve human beings, and they refused.
+Yes, it is over human beings. The teaching is that once upon a time God envisaged the world inhabited by men and women and served by angels. But when Lucifer and Satan and the other demons, then angels, were asked to collaborate and cooperate and serve human beings, especially one particular human being who would be God, namely Christ Jesus of Nazareth, they said no. we are angels. We are superior to these material beings. We haven't got their limitations, and we don't die, and we haven't got material bodies. We are pure spirits. So they were destined originally to serve human beings, and they refused.
 
 [00:14:34] Art Bell:  
 Doctor, when did you be? How old were you when you became a priest?
@@ -320,7 +320,7 @@ I'm firmly convinced from the evidence that, and the the evidence by reputable s
 Is it reasonable to ask you what, when a human being is possessed by a demon, what is the purpose of the possession of an individual?
 
 [00:40:43] Malachi Martin:  
-The destruction of that individual's soul to such a point that it must end up in hell. Hell being a place, a location, an existence which is totally separate from God. The the the belief is that everybody was created to be happy forever, and God wants everybody to enjoy heaven, the joys of heaven, the perpetuity of heaven, the peace of heaven, and the ecstasy of heaven. The demons excluded from that and barred from it because of their rebellion want to make sure that as many human beings as possible don't attain it, and that is done by possession. And possession is a funny thing; it's a funny operation. It never starts suddenly. You don't wake up in the morning say, "Gee, who is I possessed?" You know, it doesn't happen like that. It's like any addiction. It's like anything that happens slowly. It's bit by bit, bit by bit. I cede control of my will and my intellect to a demon, and one day the possession is complete.
+The destruction of that individual's soul to such a point that it must end up in hell. Hell being a place, a location, an existence which is totally separate from God. The belief is that everybody was created to be happy forever, and God wants everybody to enjoy heaven, the joys of heaven, the perpetuity of heaven, the peace of heaven, and the ecstasy of heaven. The demons excluded from that and barred from it because of their rebellion want to make sure that as many human beings as possible don't attain it, and that is done by possession. And possession is a funny thing; it's a funny operation. It never starts suddenly. You don't wake up in the morning say, "Gee, who is I possessed?" You know, it doesn't happen like that. It's like any addiction. It's like anything that happens slowly. It's bit by bit, bit by bit. I cede control of my will and my intellect to a demon, and one day the possession is complete.
 
 [00:41:54] Art Bell:  
 Is this a fight, Doctor, between an individual's will and that of the demon.
@@ -1090,7 +1090,7 @@ Well, He was a Jew.
 Eva, Emma, Emma, we are out of time, and we must go. But you, I think the upshot here is seek the advice of the Church of an exorcist.
 
 [02:14:23] Caller 1 (Eva):  
-What I'm saying is that I don't, I don't eschew Yeshu. I, I just don't want to leave it on that note. I, I, I am not. I mean, this much I accept about about Christ the Man and and what a wonderful,
+What I'm saying is that I don't eschew Yeshu. I, I just don't want to leave it on that note. I am not. I mean, this much I accept about about Christ the Man and and what a wonderful,
 
 [02:14:35] Malachi Martin:  
 I know that.
@@ -1138,7 +1138,7 @@ Yes. Yes. Yes. Yes. That's the danger. That if you can't, you can't have any tru
 Do you remember doing exorcisms in which you weakened?
 
 [02:18:21] Malachi Martin:  
-Yes, I do. When I was momentarily shaken. Yes. By the shocking things said to me about God, about the angels, about heaven, about human beings, about human love above all, and the the the the contempt, the contempt, and the despisement, and the ridicule That human love is accorded by the demon when he really talks is something frightening. It's something frightening, and you realize then that all human love is useless unless it mirrors the love of God.
+Yes, I do. When I was momentarily shaken. Yes. By the shocking things said to me about God, about the angels, about heaven, about human beings, about human love above all, and the contempt, the contempt, and the despisement, and the ridicule That human love is accorded by the demon when he really talks is something frightening. It's something frightening, and you realize then that all human love is useless unless it mirrors the love of God.
 
 [02:19:01] Art Bell:  
 So human love by itself is insufficient.
@@ -1201,7 +1201,7 @@ For your subscription to the After Dark newsletter. Call now 1-888-727-5505. Tha
 Back now to Doctor Malachi Martin in Manhattan. Doctor, in your second set of tapes concerning the storm and inside the Vatican, you had pointed out that we are going to be chastised. This is from a gentleman in Beaumont, Texas. That we're going to be chastised. You said it can't be mitigated. There will be catastrophes, calamities, natural disasters. Great sections of humanity will be leveled. This is part of the third secret of Fatima in 1917, July 13th. But you implied this would be more in the distant future than in the deserted vineyard. You said very clearly, this will occur. You believe in the next three or four years. Yes, yes.
 
 [02:31:55] Malachi Martin:  
-The the the the time seems to be foreshortened as regards the what they call the chastisements, these punishments that are going to come upon us, and they indeed are starting in a remote fashion. But I expect them. I expect them. One can always be wrong. In spite of my reputation, I'm not a prophet. Art, but I expect them between now and 2000, but not definitive, not the end of the world, not the coming of Antichrist, not the the final judgment, not the rapture.
+The time seems to be foreshortened as regards the what they call the chastisements, these punishments that are going to come upon us, and they indeed are starting in a remote fashion. But I expect them. I expect them. One can always be wrong. In spite of my reputation, I'm not a prophet. Art, but I expect them between now and 2000, but not definitive, not the end of the world, not the coming of Antichrist, not the the final judgment, not the rapture.
 
 [02:32:29] Art Bell:  
 A great change. A great change, however.
@@ -1291,7 +1291,7 @@ You know, so much of what you're saying this morning, my audience knows. You mig
 Yes, I've heard everything you said tonight.
 
 [02:36:25] Art Bell:  
-Well, tonight, yes. But, Doctor, in just the past week, I, I, I don't know why. I asked the audience if, if one day you arose and the sun did not come up, what would you conclude? Uh huh. I just asked them that general question, and
+Well, tonight, yes. But, Doctor, in just the past week, I don't know why. I asked the audience if, if one day you arose and the sun did not come up, what would you conclude? Uh huh. I just asked them that general question, and
 
 [02:36:47] Malachi Martin:  
 What was the answer?
@@ -1471,7 +1471,7 @@ I do not know that, Art, for sure. I think that where things will be really bad 
 Yes,
 
 [02:46:05] Malachi Martin:  
-With our post-colonial mind, we still say that, Art, you know. And I remember always making my British friends uncomfortable by referring to them as native British, but there was no thing of the native British. Only the natives were only in Africa, but the British at that time, anyway. But the the the the the suffering may be more intense in what we call civilization. Maybe much more intense because we are more dependent. I mean, look, think what would happen to New York if the water supply is cut off and the electricity and the gas.
+With our post-colonial mind, we still say that, Art, you know. And I remember always making my British friends uncomfortable by referring to them as native British, but there was no thing of the native British. Only the natives were only in Africa, but the British at that time, anyway. But the suffering may be more intense in what we call civilization. Maybe much more intense because we are more dependent. I mean, look, think what would happen to New York if the water supply is cut off and the electricity and the gas.
 
 [02:46:37] Art Bell:  
 Oh yes, oh that's that's obvious, very clear. What has been your toughest, your hardest exorcism, as you look back?
@@ -1585,7 +1585,7 @@ Correct.
 I now know the my reading of that is that their lifestyle is disturbed by being told the truth about demonic possession and harassment. To get back to this particular gentleman, I would love to know the result of. He won't tell us this time. Perhaps some other time he will tell us what happened to him subsequently. Everything that's there sounds absolutely genuine. Has happened, is chronicled, is known to have happened to others, and is genuinely the effect of demonic infestation.
 
 [03:08:26] Art Bell:  
-All right. One other, Doctor, could you tell us, please, more about what you believe may be seen in the sky? You said keep your eye in the sky between now and next spring. What should we be looking for? And then, and then, as a matter of fact, before you answer that, also he says, can we obtain Doctor Martin's books?
+All right. One other, Doctor, could you tell us, please, more about what you believe may be seen in the sky? You said keep your eye in the sky between now and next spring. What should we be looking for? And then, as a matter of fact, before you answer that, also he says, can we obtain Doctor Martin's books?
 
 [03:08:48] Malachi Martin:  
 Yes, they can.
@@ -1678,7 +1678,7 @@ The question I have for you, though, is now there's a person up here who is infe
 Who's in touch with what?
 
 [03:12:02] Caller 5:  
-Demons. I mean, you can you can actually see it because some of the stuff he does. Yes. And I was just wondering, as a Christian, should I even attempt to cast them out, or just leave them alone?
+Demons. I mean, you can actually see it because some of the stuff he does. Yes. And I was just wondering, as a Christian, should I even attempt to cast them out, or just leave them alone?
 
 [03:12:12] Art Bell:  
 Oh, that's a good question.
@@ -1972,7 +1972,7 @@ Yes, I am.
 How do you feel? Why? Why do you feel that you have been so blessed?
 
 [03:33:11] Malachi Martin:  
-I, I, I don't. I don't know, Art. I just don't know. I take it as it comes. I didn't expect to live this long. I really didn't.
+I don't. I don't know, Art. I just don't know. I take it as it comes. I didn't expect to live this long. I really didn't.
 
 [03:33:21] Art Bell:  
 Surprised, huh?
@@ -2005,7 +2005,7 @@ Would you be surprised if there is something very ancient found there?
 No, no, no, no. See, the the soil of Egypt and of Palestine in general preserves things because it's dry. And I'm convinced that one of these days we're going to find the most extraordinary things, like, for instance, a copy of the Bible coming from pre-exilic times-that is, before the Babylonian captivity. That's about 580 BC. Which would be tremendous to find.
 
 [03:34:42] Art Bell:  
-And if we if we did, what would you imagine might be within that would would would cast doubt on much of what we believe?
+And if we if we did, what would you imagine might be within that would cast doubt on much of what we believe?
 
 [03:34:50] Malachi Martin:  
 It wouldn't. It would confirm.
@@ -2056,7 +2056,7 @@ No, it would not. Not the slightest way. It would expand my consciousness. For i
 Certainly was.
 
 [03:36:46] Malachi Martin:  
-It was a mind opener. I mean, it it it it it revolutionised the whole of Europe and the whole of the world, and they found it impossible to believe it at the beginning because they believed there were two headed men and giants and misshapen creatures outside Europe. They didn't know anything better. Then they suddenly found out that there were generations of people living outside of Europe that had lived and died for hundreds and hundreds of years. So revolutionised, and they didn't lose their faith. They they on on the contrary, they expanded it. I have an inkling. I don't know, but from the data so far assembled, I've a feeling that there's no there are no terrestrial there's no extraterrestrial life within our galaxy.
+It was a mind opener. I mean, it revolutionised the whole of Europe and the whole of the world, and they found it impossible to believe it at the beginning because they believed there were two headed men and giants and misshapen creatures outside Europe. They didn't know anything better. Then they suddenly found out that there were generations of people living outside of Europe that had lived and died for hundreds and hundreds of years. So revolutionised, and they didn't lose their faith. They they on on the contrary, they expanded it. I have an inkling. I don't know, but from the data so far assembled, I've a feeling that there's no there are no terrestrial there's no extraterrestrial life within our galaxy.
 
 [03:37:33] Art Bell:  
 That may well be.

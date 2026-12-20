@@ -1112,7 +1112,7 @@ Okay, well when I was told that they would look into it to determine what why th
 I hear you.
 
 [01:29:05] Ted Twietmeyer:  
-I said, you know, please let me know. I would very much like to know. He said I will look into it. It took him about a week to get back to me. I received a phone I said, "What happened?" His response was, "An engineer from, again, a certain aerospace company went in to the room where the system was located and began pushing buttons." Direct quotation from him.
+I said, you know, please let me know. I would very much like to know. He said I will look into it. It took him about a week to get back to me. I received a phone call, and I said, "What happened?" His response was, "An engineer from, again, a certain aerospace company went in to the room where the system was located and began pushing buttons." Direct quotation from him.
 
 [01:29:39] Art Bell:  
 Began just pushing buttons.
@@ -1250,10 +1250,10 @@ All right. Well, listen. Back to your story, Ted. What was your position, exact 
 As in, I'm sorry, exact position.
 
 [01:37:21] Art Bell:  
-Your exact position. In other words, what were you in charge of? What was your title with regard to the space program? What were you responsible
+Your exact position. In other words, what were you in charge of? What was your title with regard to the space program? What were you responsible for?
 
 [01:37:30] Ted Twietmeyer:  
-Director of engineering in a company that built switching systems.
+I was director of engineering in a company that built switching systems.
 
 [01:37:34] Art Bell:  
 The specific switching system used that we just talked about.
@@ -1508,7 +1508,7 @@ And the ground out here for years, you know, in various parts of the county, bec
 I know the images I'm seeing on the Weather Channel, which they're showing us from Southern California, you know, with lights and cameras, is just horrific. So yeah, well
 
 [02:00:41] Caller 1 (June):  
-I'm out on my website tonight because my office is next door, but I check your website, and I just want to say before I ask Richard my question, I've been listening to you now about six months. My mom lives in San Francisco. She's in her seventies, and she kind of put me onto your show, and she said you got to listen to this. But you know, being that I work during the day, I don't usually stay up at night. But I'm a regular listener now.
+I'm not on my website tonight because my office is next door, but I check your website, and I just want to say before I ask Richard my question, I've been listening to you now about six months. My mom lives in San Francisco. She's in her seventies, and she kind of put me onto your show, and she said you got to listen to this. But you know, being that I work during the day, I don't usually stay up at night. But I'm a regular listener now.
 
 [02:01:04] Art Bell:  
 All right. Well, if you have a question for Richard,
@@ -1553,7 +1553,7 @@ Okay, I have a comment, and then I have a question that I really want.
 Go ahead, Mister.
 
 [02:02:55] Caller 2 (Kathy):  
-Okay. First of all, if not physically, shoulder to shoulder with you and your efforts and your drive.
+Okay. First of all, if not physically, we stand shoulder to shoulder with you and your efforts and your drive.
 
 [02:03:05] Richard C. Hoagland:  
 Thank you. And believe me, every day the hundreds of faxes that come in and the telephone calls give me the confidence to know that if we just continue, we are going to prevail.
@@ -1787,7 +1787,7 @@ In Minnesota.
 All right, go ahead quickly.
 
 [02:24:39] Caller 7:  
-I was an eyewitness to the Challenger explosion. I was living in the time, and I've researched it quite a bit. And I think I always felt that a lot of times they missed that the Russians were watching most of the launches before. Excuse me, a little nervous, but the Russians had a ship.
+I was an eyewitness to the Challenger explosion. I was living in Florida at the time, and I've researched it quite a bit. And I think I always felt that a lot of times they missed that the Russians were watching most of the launches before. Excuse me, a little nervous, but the Russians had a ship.
 
 [02:25:06] Art Bell:  
 They always did, yes.

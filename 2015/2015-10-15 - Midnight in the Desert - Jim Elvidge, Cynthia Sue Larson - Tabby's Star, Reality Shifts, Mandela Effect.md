@@ -342,11 +342,8 @@ Yes.
 [00:36:34] Jim Elvidge:  
 To almost anybody. Access to those things, access to nukes, and so forth-if that is outpacing our you know conscious evolution, then we're in trouble. The thing that I kind of look at, though, in a big picture way, is every generation we have something like this. In the '60s, there was the nuclear fear. In the '70s, there was overpopulation fear. Back in you know the Industrial Revolution, we thought that that was going to destroy civilization, and somehow it never quite does. You know, we seem to push ourselves to the brink, and something comes along to
 
-[00:37:14] Art Bell:  
-Save us.
-
 [00:37:14] Jim Elvidge:  
-Save us, even us out. And I think that's an interesting effect. I'm not, you know, betting the farm on that that's going to continue, but it does seem to be that there is this evening out effect of society that happens over the years.
+save us, even us out. And I think that's an interesting effect. I'm not, you know, betting the farm on that that's going to continue, but it does seem to be that there is this evening out effect of society that happens over the years.
 
 [00:37:30] Art Bell:  
 Well, there are many scientists who believe, with respect to the environment, Jim, there is a tipping point.

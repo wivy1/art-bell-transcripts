@@ -47,7 +47,7 @@ You've been here since 1757.
 You mean like your family tree?
 
 [00:07:32] Dannion Brinkley:  
-Yeah, this house we we built. This house we bought this land in 1757. Built the house in 1804.
+Yeah, this house we built. This house we bought this land in 1757. Built the house in 1804.
 
 [00:07:38] Art Bell:  
 The whole area is so, I don't know, early America beautiful. I mean, it's just a beautiful place where you live, and so very different than where I am here in the desert.
@@ -62,7 +62,7 @@ It's 80 there. Uh huh. We're getting 40 miles per hour plus. It's screaming. The
 When it's not lightning.
 
 [00:08:02] Art Bell:  
-Yeah. Well, hey, did you like did you like my little or maybe you didn't like? I don't know. When you hear when you hear that sound, does that have a sort of a mental effect on you?
+Yeah. Well, hey, did you like my little or maybe you didn't like? I don't know. When you hear when you hear that sound, does that have a sort of a mental effect on you?
 
 [00:08:14] Dannion Brinkley:  
 Absolutely, it does.
@@ -74,7 +74,7 @@ There's absolutely no way around it.
 No way.
 
 [00:08:19] Art Bell:  
-All right. So anyway, growing up, you grew up in South Carolina. Yep. And by the way, folks, they did a movie. If you can ever get hold of the movie they did on on Dan, you've really got to watch it. Who played you?
+All right. So anyway, growing up, you grew up in South Carolina. Yep. And by the way, folks, they did a movie. If you can ever get hold of the movie they did on Dan, you've really got to watch it. Who played you?
 
 [00:08:36] Dannion Brinkley:  
 Eric Roberts.
@@ -86,7 +86,7 @@ Eric Roberts played you in the movie. Yeah.
 Yeah. And if you see it, if you can get a copy of it in Japanese, this this was on the Fox Television Network, Art, and it went probably into 70 countries. It's seen by 100 million people all over the world. And someone sent me a copy of it dubbed in Japanese, and it is it's really good to watch me speak in Japanese.
 
 [00:08:59] Art Bell:  
-Well, for most people, Dan, the thrill wouldn't be there. They, you know, they'd want to hear the story, and the story is really interesting. I mean, here you are growing up in a real small Southern town, and you were, well, anyway, the the movie certainly made you. Who was
+Well, for most people, Dan, the thrill wouldn't be there. They, you know, they'd want to hear the story, and the story is really interesting. I mean, here you are growing up in a real small Southern town, and you were, well, anyway, the movie certainly made you. Who was
 
 [00:09:18] Dannion Brinkley:  
 I, Art?
@@ -127,7 +127,7 @@ I mean, you grow up in South Carolina. You know, we're rolling back now fifty ye
 Don't be blaming it on South Carolina.
 
 [00:09:44] Dannion Brinkley:  
-Well, but you got it. You roll back fifty years, and in fifty years, you know, you grew up, and down here, fifty years ago, nineteen fifty, I'm fifty years old, and after, and this took place twenty five years, and in the years before that, you know, down here in the Deep South, the Bible Belt, everybody goes to hell down here, Art, and you never really get a religious kind of perspective that opens up a spiritual place. So sometimes you either fall for it and you're an evil sinner, or sometimes you begin to just really look at the aspects of what religion is. And I never could find too much to it. I I tried to understand it earlier, but what I understand is you could talk to them for a few minutes and hope they're going to do right, or you could knock the fire out of them and see it that they did right, and I developed this from the time I was in the third or fourth or fifth grade. You know, I'm six foot four, weigh two hundred forty pounds, and I learned how to fight. And the way I got attention and the way I had people to pay attention to me was that I was a tough guy. You know, I grew up all the way through that. I grew up in. By the time I played fourteen and fifteen, I played sports, and I, I really loved to knock a fire out of people and listen to the radio show the next morning. Yeah, I'm
+Well, but you got it. You roll back fifty years, and in fifty years, you know, you grew up, and down here, fifty years ago, nineteen fifty, I'm fifty years old, and after, and this took place twenty five years, and in the years before that, you know, down here in the Deep South, the Bible Belt, everybody goes to hell down here, Art, and you never really get a religious kind of perspective that opens up a spiritual place. So sometimes you either fall for it and you're an evil sinner, or sometimes you begin to just really look at the aspects of what religion is. And I never could find too much to it. I tried to understand it earlier, but what I understand is you could talk to them for a few minutes and hope they're going to do right, or you could knock the fire out of them and see it that they did right, and I developed this from the time I was in the third or fourth or fifth grade. You know, I'm six foot four, weigh two hundred forty pounds, and I learned how to fight. And the way I got attention and the way I had people to pay attention to me was that I was a tough guy. You know, I grew up all the way through that. I grew up in. By the time I played fourteen and fifteen, I played sports, and I really loved to knock a fire out of people and listen to the radio show the next morning. Yeah, I'm
 
 [00:10:58] Art Bell:  
 Told actually that people in your town will still tell stories about what a lout you were.
@@ -169,10 +169,10 @@ Yeah,
 You know it was a wonderful, wonderful thing when the 700 Remington with a 3.9 scope replaced, especially a Douglas board barrel replaced the M1D, and sometimes you used a 1903 A4 Springfield as a sniper, but the 700 Remington with that 3.9 Redfield scope brought in a whole new era. How much damage you could do at 800 yards.
 
 [00:12:43] Art Bell:  
-At 50 years old, Not that I want to bring us forward very long, just for a moment, though. But at fifty years old, knowing what you did, how often do you reflect, reflect, and do you feel guilt? Do you do you have remorse for all of that now?
+At 50 years old, Not that I want to bring us forward very long, just for a moment, though. But at fifty years old, knowing what you did, how often do you reflect, reflect, and do you feel guilt? Do you have remorse for all of that now?
 
 [00:13:01] Dannion Brinkley:  
-Jesus Christ! Yes, I have to have remorse. You know, my basic personality, all these near-death experiences just tend to tend to to bend it a little. You know, I still have the basic personality, but all right, you couldn't have done what I did. You can't go back and look at it, even without the near-death experiences, as I've matured. You can't go back and not, no matter what you've been through, and see some of the things you did. Because I was a God. Have mercy. I mean, I did some things, knowing when we get through what happened in the near death experience, but I did some stuff that you know, it was horrible, but it it didn't really matter or was not too bad because of my intent, you know what I was really doing it for. I protected, but you know, in the course of doing that, like anything that does with war or just base of aggressive testosterone or anger or frustration with loss of friends or companions, you did some pretty horrible stuff.
+Jesus Christ! Yes, I have to have remorse. You know, my basic personality, all these near-death experiences just tend to tend to to bend it a little. You know, I still have the basic personality, but all right, you couldn't have done what I did. You can't go back and look at it, even without the near-death experiences, as I've matured. You can't go back and not, no matter what you've been through, and see some of the things you did. Because I was a God. Have mercy. I mean, I did some things, knowing when we get through what happened in the near death experience, but I did some stuff that you know, it was horrible, but it didn't really matter or was not too bad because of my intent, you know what I was really doing it for. I protected, but you know, in the course of doing that, like anything that does with war or just base of aggressive testosterone or anger or frustration with loss of friends or companions, you did some pretty horrible stuff.
 
 [00:13:55] Art Bell:  
 Yeah.
@@ -220,7 +220,7 @@ Yeah, came straight, followed the phone line down, and hit me straight just abov
 Welded the nails, nails. Welded the nails right to the floor.
 
 [00:15:38] Dannion Brinkley:  
-Right, and and threw me in the air, suspended me in the air, and slammed me down on the bed.
+Right, and threw me in the air, suspended me in the air, and slammed me down on the bed.
 
 [00:15:45] Art Bell:  
 You you caught fire, right?
@@ -258,10 +258,10 @@ The point was at the after this lightning strike and being suspended in the air 
 Well, somebody who discovered you,
 
 [00:17:57] Dannion Brinkley:  
-My wife Sandy. She was standing in the in the kitchen, preparing dinner, and she heard the lightning bolt, and she stepped in the hallway and yelled that that was a close one. The guy on the other end of the phone, Tommy, which TM, which is my friend for forty years, he came over because he heard the phone go dead and he heard the thunder, and he only lived about maybe a half a mile from me, a quarter mile.
+My wife Sandy. She was standing in the kitchen, preparing dinner, and she heard the lightning bolt, and she stepped in the hallway and yelled that that was a close one. The guy on the other end of the phone, Tommy, which TM, which is my friend for forty years, he came over because he heard the phone go dead and he heard the thunder, and he only lived about maybe a half a mile from me, a quarter mile.
 
 [00:18:20] Art Bell:  
-All right, so you you you you were literally on fire when they found you, were you?
+All right, so you were literally on fire when they found you, were you?
 
 [00:18:26] Dannion Brinkley:  
 Well, the clothes were burned,
@@ -270,7 +270,7 @@ Well, the clothes were burned,
 Yeah,
 
 [00:18:28] Dannion Brinkley:  
-And the hair was burned off of mine, but it was like consuming battery acid. I was burning from the inside and out, not only burning from the inside and out. I could not move. I couldn't see. The lightning had put a ball of fire that went around the went around the room. It burnt my eyes so bad, and here I am.
+And the hair was burned off of mine, but it was like consuming battery acid. I was burning from the inside and out, not only burning from the inside and out. I could not move. I couldn't see. The lightning had put a ball of fire that went around the room. It burnt my eyes so bad, and here I am.
 
 [00:18:46] Art Bell:  
 All right. I've seen this happen to cartoon characters, you know, they come out smoking and singed. Well, for a real human with real lightning, it's not so humorous, and it it stopped you. Oh. In other words, they found you. They called. What they do?
@@ -515,7 +515,7 @@ Try and imagine for a moment being struck directly by lightning, knowing and hav
 Dannion
 
 [00:31:50] Art Bell:  
-Folks. If you've listened to my show during the last few weeks, chances are you've heard me talk about Grease Lightning, right? The ultimate cleaning product works on everything from red clay stains on your child's ball uniform to the toughest caked on kitchen grime. All right now, with spring cleaning at a virtual fever pitch, it's the perfect time to see for yourself just how good, fast, and versatile Grease Lightning really is. Watch an entire winter's worth of hard water stains just melt away from your bathtub. Bring your patio furniture right back to life in seconds. Around the kitchen, in the bathroom, on the carpet, under the stove, on your no wax floors, one bottle of Grease Lightning replaces that entire clutter of cleaners that you've collected under your sink. So, besides making spring cleaning a breeze, it could save you a few bucks. And we could all use a little more these days, right? So, take it from me, Grease Lightning really is the ultimate cleaning product. Better yet, pick up a bottle today at your favorite store. See for yourself, Grease Lightning, super strength power, everyday clean. Me and my big mouth. I started to say that's an inspirational commercial, commercial, and I had forgotten that there were more to come. It actually is though the way they did that is really cute. All right, now away from cute and back to really, really, extremely serious. And so, Dan, you you had several minutes probably to think about. I don't know how conscious you were during that period of pain. That six seven
+Folks. If you've listened to my show during the last few weeks, chances are you've heard me talk about Grease Lightning, right? The ultimate cleaning product works on everything from red clay stains on your child's ball uniform to the toughest caked on kitchen grime. All right now, with spring cleaning at a virtual fever pitch, it's the perfect time to see for yourself just how good, fast, and versatile Grease Lightning really is. Watch an entire winter's worth of hard water stains just melt away from your bathtub. Bring your patio furniture right back to life in seconds. Around the kitchen, in the bathroom, on the carpet, under the stove, on your no wax floors, one bottle of Grease Lightning replaces that entire clutter of cleaners that you've collected under your sink. So, besides making spring cleaning a breeze, it could save you a few bucks. And we could all use a little more these days, right? So, take it from me, Grease Lightning really is the ultimate cleaning product. Better yet, pick up a bottle today at your favorite store. See for yourself, Grease Lightning, super strength power, everyday clean. Me and my big mouth. I started to say that's an inspirational commercial, commercial, and I had forgotten that there were more to come. It actually is though the way they did that is really cute. All right, now away from cute and back to really, really, extremely serious. And so, Dan, you had several minutes probably to think about. I don't know how conscious you were during that period of pain. That six seven
 
 [00:33:22] Dannion Brinkley:  
 Enormous pain, Art, enormous pain.
@@ -548,7 +548,7 @@ Oh yes, absolutely floating. I mean, totally a total different point. Then all o
 Lucky for you.
 
 [00:35:06] Dannion Brinkley:  
-Oh, you know, often there are no accidents, and so she cleared the passages. She's 105 pounds, and when she raised her, I opened my eyes, and I'm back on fire from that from that calm safe place. I'm back on fire. I can't see, and her hands are gripping, and she's coming down to hit me on my chest again. She must have already done it. And when I saw her hands coming, I'm trying to move art. I'm trying to protect. I didn't know what she was doing, and I didn't know what had happened.
+Oh, you know, often there are no accidents, and so she cleared the passages. She's 105 pounds, and when she raised her, I opened my eyes, and I'm back on fire from that calm safe place. I'm back on fire. I can't see, and her hands are gripping, and she's coming down to hit me on my chest again. She must have already done it. And when I saw her hands coming, I'm trying to move art. I'm trying to protect. I didn't know what she was doing, and I didn't know what had happened.
 
 [00:35:35] Art Bell:  
 Again, that makes sense. Who would during a resistance?
@@ -566,7 +566,7 @@ Yep. Yep. Well, when she hit my chest and I didn't feel it, when she hit my ches
 Yeah, I, I want to understand this though. Here you are now, out again of your body after getting whacked, and you didn't feel it so obviously. You were gone again, but yes, were you? You were in the room above the room. You were observing this from what sort of vantage point?
 
 [00:36:30] Dannion Brinkley:  
-I have to say, I was. I mean, when you start to think about it from those points, I was to the to the left where the doorway, the bed. You came in down the hallway, then there was the doorway, and then there was the bed, which was like perpendicular to the doorway, and I was on the floor. Then the doorway was to my right, and to to my dead right, to the person lying there, to his right, and I was from a vantage point above the door, which was my left, the real me,
+I have to say, I was. I mean, when you start to think about it from those points, I was to the left where the doorway, the bed. You came in down the hallway, then there was the doorway, and then there was the bed, which was like perpendicular to the doorway, and I was on the floor. Then the doorway was to my right, and to my dead right, to the person lying there, to his right, and I was from a vantage point above the door, which was my left, the real me,
 
 [00:37:06] Art Bell:  
 Toward the top of the room. Then
@@ -584,7 +584,7 @@ Floating,
 Seeing you. And could you see yourself both lying there, singed and smoking, and the yourself that's up there? Could you see anything of yourself?
 
 [00:37:25] Dannion Brinkley:  
-I can see both of them. I didn't, as I was watching Tommy and Sandy work on me. They had these bodies, these energy bodies. They, they were colors, and they were like you know we now know what auras are. Right. I mean, everybody, the NIH is using using aura studies.
+I can see both of them. I didn't, as I was watching Tommy and Sandy work on me. They had these bodies, these energy bodies. They were colors, and they were like you know we now know what auras are. Right. I mean, everybody, the NIH is using using aura studies.
 
 [00:37:42] Art Bell:  
 Sure.
@@ -605,7 +605,7 @@ No, that's really interesting
 Because everything is connected in an energy field, like we float in this.
 
 [00:38:59] Art Bell:  
-Okay, did you did you at that point have the kind of consciousness that would allow you to say to yourself, " Wow, look at me, look at them. I'm lying there, and look at them. And what's happened? I mean, were you thinking at that? Did you have that kind of rational thought process at that time? Or you were no, just sort of detached, not even thinking
+Okay, did you at that point have the kind of consciousness that would allow you to say to yourself, " Wow, look at me, look at them. I'm lying there, and look at them. And what's happened? I mean, were you thinking at that? Did you have that kind of rational thought process at that time? Or you were no, just sort of detached, not even thinking
 
 [00:39:23] Dannion Brinkley:  
 About it, watching, just detached observation. Where I was, where I was comfortable and safe. And remember, my mindset-if I wasn't on fire and burning
@@ -626,7 +626,7 @@ Yeah. Who cares? I didn't even think about. I was dead until I got to the panora
 All right. So, did you remain there until the emergency crew arrived, or what?
 
 [00:39:53] Dannion Brinkley:  
-Yeah, I stayed. I kept watching them. They had the thing happened so fast because the station, the emergency paramedic station, was not there. wasn't very far from the house. You know, it took them ten minutes, eight minutes. They were on their way there. I watched this, but where I was, the place that I was, the place that I was was what's so amazing. I was comfortable. I knew this place. This place was a part of me, and I was a part of it. When I never, when I looked down at myself, and I didn't have an energy field around me like they did and the plants did. And then when the paramedics got there, and their energy fields, they weren't as brilliant, beautiful colors. They weren't like pastels, and they were calm because it was. Now I realized it was just a job for them. They were doing their job, but they had these three bodies do with these eight different colors, and they were reacting to the emotions and all the all of this. It was only until they started moving me toward the ambulance that I decided to look at me, and I looked down at my hand, my right hand, and spread my right hand out to look at it. And as I looked at it, it was it was energy. It was color. It had form to it. When I like relax my thoughts, that hand would move from a hand as we would look at our hand, like if you put a piece of beautiful silk, dyed beautiful colored silk over your hand, it went from a hand to where it blended into this blue gray place. I never lost consciousness, but I became like a mystical rainbow as opposed to a dense light body, and I took a look at that because I was kind of peeved because I didn't have a body as beautiful as they all had. Well, you know that's that that part that's irritating to you, and so as I looked at that, I was pissed off. I mean, I was angry about it and trying to get a grip on all of this, and it's all brand new to me. But there was a safety factor, Art, a place of comfort and safety. Through all of that, I knew this place. We all know this place. This is the way we leave this world. I mean, I have three of these now, but right now, this is how we leave this world. This is the structure, and these are how the bodies are. Because I'm now two more since that one, over the next 25 years.
+Yeah, I stayed. I kept watching them. They had the thing happened so fast because the station, the emergency paramedic station, was not there. wasn't very far from the house. You know, it took them ten minutes, eight minutes. They were on their way there. I watched this, but where I was, the place that I was, the place that I was was what's so amazing. I was comfortable. I knew this place. This place was a part of me, and I was a part of it. When I never, when I looked down at myself, and I didn't have an energy field around me like they did and the plants did. And then when the paramedics got there, and their energy fields, they weren't as brilliant, beautiful colors. They weren't like pastels, and they were calm because it was. Now I realized it was just a job for them. They were doing their job, but they had these three bodies do with these eight different colors, and they were reacting to the emotions and all the all of this. It was only until they started moving me toward the ambulance that I decided to look at me, and I looked down at my hand, my right hand, and spread my right hand out to look at it. And as I looked at it, it was energy. It was color. It had form to it. When I like relax my thoughts, that hand would move from a hand as we would look at our hand, like if you put a piece of beautiful silk, dyed beautiful colored silk over your hand, it went from a hand to where it blended into this blue gray place. I never lost consciousness, but I became like a mystical rainbow as opposed to a dense light body, and I took a look at that because I was kind of peeved because I didn't have a body as beautiful as they all had. Well, you know that's that that part that's irritating to you, and so as I looked at that, I was pissed off. I mean, I was angry about it and trying to get a grip on all of this, and it's all brand new to me. But there was a safety factor, Art, a place of comfort and safety. Through all of that, I knew this place. We all know this place. This is the way we leave this world. I mean, I have three of these now, but right now, this is how we leave this world. This is the structure, and these are how the bodies are. Because I'm now two more since that one, over the next 25 years.
 
 [00:42:20] Art Bell:  
 I know, but was there, Dan? Was there? Sorry to interrupt. A consciousness. In other words, at that moment that you looked at your hand, your little hand or whatever it was, and you actually did see it, but sort of blended in. I want to try to understand whether you had good conscious, cognitive thoughts, or whether it was still sort of all, I don't know.
@@ -659,7 +659,7 @@ Yeah,
 I could understand what in that physical life it would have taken me three years to figure out what I knew in only minutes about the life of the physical world that we now live in. And over the next 28 minutes, I could comprehend centuries. You know, I could comprehend and understand things and how they developed. And once the boxes of knowledge came into play, you know. Okay,
 
 [00:44:56] Art Bell:  
-Then I want to understand as much as I can about that 28 minutes and and obviously you became more aware and aware and aware as more time went on. Yeah. Which I guess indicates that when you talk to people about NDEs who have just had very short NDEs, maybe they don't collect near the, you know, the depth of knowledge that somebody who was away as long as you were.
+Then I want to understand as much as I can about that 28 minutes and obviously you became more aware and aware and aware as more time went on. Yeah. Which I guess indicates that when you talk to people about NDEs who have just had very short NDEs, maybe they don't collect near the, you know, the depth of knowledge that somebody who was away as long as you were.
 
 [00:45:25] Dannion Brinkley:  
 Right. I mean, you know, it's become what made Daniel the legend is I have a good memory, and I was trying to figure out what the hang this was and how to survive it. You know how to survive it, even on the other side, Art. It was you know it was always to come back and build centers. You know this has always been the mission. Why I keep coming back? You know, it goes. It's not just an event where I come back and I'm lost and I don't know what I'm supposed to do and all that. But it's always been to understand these things.
@@ -704,7 +704,7 @@ Then I'm in a darker place, but it was moving whether I was moving or not. It ha
 But a tunnel couldn't be black. A color there would have to be a perceived color to see a form of a tunnel, right?
 
 [00:49:28] Dannion Brinkley:  
-Well, I perceived it as dark. I, I mean, I didn't look at the color.
+Well, I perceived it as dark. I mean, I didn't look at the color.
 
 [00:49:32] Art Bell:  
 So was it? Sorry to be picky here, but I'm just. I want to understand. Was it dark all around, and then the the tunnel was darker? Or is it dark on dark?
@@ -725,7 +725,7 @@ Sure.
 It began to pull me, and as it began to pull me, it pulled me down this tunnel, and it didn't matter where I wanted to go or not. It was I was now a part of this process of going down this tunnel, but I was comfortable with it. I was not. I mean, I want everybody to know because this is what's going to happen to them.
 
 [00:50:50] Art Bell:  
-It's pretty interesting because you know, based on a lot of a lot of people's beliefs, if they were, you know, they perceived that they might be dead and they were getting pulled down a dark tunnel. They might not think that they were necessarily headed in the right direction, but obviously you were calm and comfortable with what was happening to you. Listen, we're at the top of the hour here already, so hold on, Dan.
+It's pretty interesting because you know, based on a lot of people's beliefs, if they were, you know, they perceived that they might be dead and they were getting pulled down a dark tunnel. They might not think that they were necessarily headed in the right direction, but obviously you were calm and comfortable with what was happening to you. Listen, we're at the top of the hour here already, so hold on, Dan.
 
 [00:51:18] Dannion Brinkley:  
 I'm here.
@@ -857,16 +857,16 @@ Well, look, most of the comments are absolutely positive. I pull out the negativ
 I wanted to compliment on him because he helps me remind me of myself.
 
 [01:06:57] Art Bell:  
-You ought to keep listening because one day, you know, he's going to die. Anyway, point is, you were you were being pulled into this.
+You ought to keep listening because one day, you know, he's going to die. Anyway, point is, you were being pulled into this.
 
 [01:07:05] Dannion Brinkley:  
-Yeah, you come and you, you know. Remember, and I've done this three times now. You you don't let people know that, but I've done this three times.
+Yeah, you come and you, you know. Remember, and I've done this three times now. You don't let people know that, but I've done this three times.
 
 [01:07:12] Art Bell:  
 We'll let people know about. And
 
 [01:07:13] Dannion Brinkley:  
-As I came down this tunnel, it was like peeling away Dannion's the personality that was Dannion Brinkley, and I don't know how to say that, but that there was a greater me moving down this tunnel. Each the more I moved down it, and then when I saw the light at the tunnel, that sense of true safety-the thing that we always say-and like when people say I can see the light at the tunnel, and you think it came from trains. Well, I understand that many a way and many a night people have told this story, and that's where that came from. But when I saw the light and I got to the end of the tunnel, it was-it was as though I was arriving home, and I had never seen this place, but I was home, and I was less Dannion Brinkley. I did not think using his method. I knew Dannion Brinkley really, really well, Art, because he had to be efficient.
+As I came down this tunnel, it was like peeling away Dannion's the personality that was Dannion Brinkley, and I don't know how to say that, but that there was a greater me moving down this tunnel. Each the more I moved down it, and then when I saw the light at the tunnel, that sense of true safety-the thing that we always say-and like when people say I can see the light at the tunnel, and you think it came from trains. Well, I understand that many a way and many a night people have told this story, and that's where that came from. But when I saw the light and I got to the end of the tunnel, it was as though I was arriving home, and I had never seen this place, but I was home, and I was less Dannion Brinkley. I did not think using his method. I knew Dannion Brinkley really, really well, Art, because he had to be efficient.
 
 [01:08:09] Art Bell:  
 Then how do you describe yourself at that point?
@@ -923,7 +923,7 @@ The the light had hue to it. It would be silvery. It had a almost a sky blue hue
 All right, now let me stop you right there. Brian Asks, Art. I beg you, I really do. Please, if Dannion can, please have him describe the physical appearance of the beings that he saw, including the ones that presented the boxes. But this first encounter, Dannion, what did this look like?
 
 [01:11:33] Dannion Brinkley:  
-It it molded itself out of the mist. I mean, out of that area, it it like took shape. And then the feeling that I felt was a place like Judgment, but it wasn't. And I always say this, Art. You know, if you if your dad caught you doing something when you're seven or eight years old,
+It it molded itself out of the mist. I mean, out of that area, it like took shape. And then the feeling that I felt was a place like Judgment, but it wasn't. And I always say this, Art. You know, if you if your dad caught you doing something when you're seven or eight years old,
 
 [01:11:54] Art Bell:  
 I remember that.
@@ -950,7 +950,7 @@ But we can't picture love.
 We but
 
 [01:12:50] Art Bell:  
-You can't. I mean, we we understand the emotion love, but we can't visualize love as as a concept that forms itself out of whatever background you were in. Is there any way to describe it in physical terms?
+You can't. I mean, we we understand the emotion love, but we can't visualize love as a concept that forms itself out of whatever background you were in. Is there any way to describe it in physical terms?
 
 [01:13:04] Dannion Brinkley:  
 Yeah, when you see your baby walk for the first step,
@@ -1013,7 +1013,7 @@ Dreams May Come from with Robin Williams gives a pretty good way. Just pin it. N
 Finally did it. I think I've got it.
 
 [01:14:29] Dannion Brinkley:  
-Okay. But what I realize now is who that being is. People call it God and Krishna and and Jehovah and Jesus and you know everybody that's had one of these experiences has a name for this this being. And what's and
+Okay. But what I realize now is who that being is. People call it God and Krishna and Jehovah and Jesus and you know everybody that's had one of these experiences has a name for this this being. And what's and
 
 [01:14:41] Art Bell:  
 What's yours?
@@ -1037,7 +1037,7 @@ But you always were something else. You know, you were worrying about where you'
 Okay.
 
 [01:15:33] Dannion Brinkley:  
-All right, and it's the fact that we exist over there. We do, and we we send a part of us through some system that lives and functions here. That's it.
+All right, and it's the fact that we exist over there. We do, and we send a part of us through some system that lives and functions here. That's it.
 
 [01:15:43] Art Bell:  
 Okay. No, I can buy
@@ -1052,7 +1052,7 @@ Okay.
 And then I began to feel every feeling that I had ever felt. I mean, every emotion, every feeling, and little things, and then it would build itself into a psychology or a pattern of my behavior. Then all of a sudden, I had a 360 degree panoramic life review, holographic, from the day I was born to the day I died. I did not know I was dead, and had never put that into play through all this experience until I saw the lightning strike, which was the last part of the panoramic life review.
 
 [01:16:41] Art Bell:  
-So you went all the way through your whole life. I I remember you telling me that, and you just said it again that you felt everything, every emotion that you imprinted on others came back, and you
+So you went all the way through your whole life. I remember you telling me that, and you just said it again that you felt everything, every emotion that you imprinted on others came back, and you
 
 [01:16:54] Dannion Brinkley:  
 I watched it from a I felt it 360 degrees. I watched it. I watched it from a second place personality, like we two as friends look at each other, and I can't make you do anything, like you can't make me do anything, but I as a friend can stick by love and support, just like we do each other. You watch it from that second person point of view, and then you literally, at the same time, become every person, every person that you've ever encountered, and you will feel the direct results of those interactions.
@@ -1112,7 +1112,7 @@ What it does is right after you've experienced all that, and it has a way. I alw
 All right, then what?
 
 [01:20:39] Dannion Brinkley:  
-Then I had a chance to forgive myself, and that's where I blew it, Art. You have a chance at that moment to look through because you had seen truly what you had come to serve, or like what your mission that God sends you on, or ever how people want to interpret that. But what you came was sent to do. What you chose, you you choose to come and have chosen to come, but what you chose to come and do had a value equal to what you chose to come and do, and because I turned into such a worthless jerk, I had missed my opportunity. But somewhere in it, I had accomplished a great deal of what I was sent here to do.
+Then I had a chance to forgive myself, and that's where I blew it, Art. You have a chance at that moment to look through because you had seen truly what you had come to serve, or like what your mission that God sends you on, or ever how people want to interpret that. But what you came was sent to do. What you chose, you choose to come and have chosen to come, but what you chose to come and do had a value equal to what you chose to come and do, and because I turned into such a worthless jerk, I had missed my opportunity. But somewhere in it, I had accomplished a great deal of what I was sent here to do.
 
 [01:21:15] Art Bell:  
 So you didn't forgive yourself after the review.
@@ -1334,7 +1334,7 @@ Okay.
 Okay,
 
 [01:34:15] Dannion Brinkley:  
-And they they were moving. What the structure existed. I mean, everything you can see through it and watch it, and it's built of light like bricks, and you're you know, it has all the the things that you would normally want to relate understand it by, but it really wasn't the most important part of the place.
+And they they were moving. What the structure existed. I mean, everything you can see through it and watch it, and it's built of light like bricks, and you're you know, it has all the things that you would normally want to relate understand it by, but it really wasn't the most important part of the place.
 
 [01:34:34] Art Bell:  
 Yeah,
@@ -1364,7 +1364,7 @@ Yeah, then I moved into this cathedral. This worked because I've been in the cat
 Starts to sound a little religious here at cathedral.
 
 [01:35:23] Dannion Brinkley:  
-Yeah, but when when I've been to I did a tour of Europe, and I went into all the cathedrals of Europe.
+Yeah, but when I've been to I did a tour of Europe, and I went into all the cathedrals of Europe.
 
 [01:35:29] Art Bell:  
 Yes, I've been in many of them. I mean, there. When you go into them, you
@@ -1382,7 +1382,7 @@ Yeah, I mean, they will make you in awe of the human consciousness, and they bui
 All right, so then what came to you then?
 
 [01:36:27] Dannion Brinkley:  
-Then these twelve beings appeared, and I always have to start out by saying they are like colors. They were like honor and greatness and everything that you would think of if you could see a being, and they were spaced apart and they were animated, but they were they were beings that were different from the being that was with me. With
+Then these twelve beings appeared, and I always have to start out by saying they are like colors. They were like honor and greatness and everything that you would think of if you could see a being, and they were spaced apart and they were animated, but they were beings that were different from the being that was with me. With
 
 [01:36:48] Art Bell:  
 With or without specific form.
@@ -1445,7 +1445,7 @@ So when these beings appeared, each one of them had their own radiance, and then
 And what were you seeing? What were these boxes showing?
 
 [01:39:24] Dannion Brinkley:  
-They were just you know the twelve boxes of knowledge. What I now know was a future event. You know what a future events that would occur, but it it wasn't the most important part of the the the event. Although I you know that's why I'm doing dannion dot com so I can publish these five hundred pages of this.
+They were just you know the twelve boxes of knowledge. What I now know was a future event. You know what a future events that would occur, but it wasn't the most important part of the the the event. Although I you know that's why I'm doing dannion dot com so I can publish these five hundred pages of this.
 
 [01:39:42] Art Bell:  
 But you were shown the future, weren't you?
@@ -1463,10 +1463,10 @@ Yeah, I've been talking about it for twenty-five years.
 Yeah, my point is that a lot of the predictions, which we won't go through now, I mean, very specific things that you knew were going to happen, or you were shown would happen.
 
 [01:40:10] Dannion Brinkley:  
-Well, I didn't know they were going to happen, but I was shown that they they were happening.
+Well, I didn't know they were going to happen, but I was shown that they were happening.
 
 [01:40:15] Art Bell:  
-Yeah, I guess at the time you you watched it, you couldn't know that you were seeing things that were going to happen.
+Yeah, I guess at the time you watched it, you couldn't know that you were seeing things that were going to happen.
 
 [01:40:19] Dannion Brinkley:  
 I didn't know it till five years later when Raymond called me on the phone.
@@ -1556,7 +1556,7 @@ To what you were viewing or had viewed
 And to know the time frame when things would unfold, either to give me confidence and security, because it just happened to me, Art. I didn't have to ever tell anybody. You know how many people had this same experience that's out there that just that well can't tell it because how crazy everybody will think they are. Well, I don't mind people thinking I'm crazy. I've been through this three times, and I've watched this and I've watched three near-death experiences, three panoramic life reviews, and I've also watched me grow. You know, like us. You know, the relationship. I'm growing too because I reach out to try to understand this stuff like everybody else out there. And if we don't understand death, we can't help our moms and dads and friends. So we got to understand it.
 
 [01:45:41] Art Bell:  
-Ah, all right. I let let us finish up. You you had this knowledge imparted. Were you then instantly back in your body, or...
+Ah, all right. I let let us finish up. You had this knowledge imparted. Were you then instantly back in your body, or...
 
 [01:45:54] Dannion Brinkley:  
 All of a sudden, Art, I'm back in a hallway. I've never seen the hallway before, and I'm floating above this body. You know, I'm looking or I'm looking. I'm really looking for the body. I mean, I know it's in there somewhere, and I.
@@ -1748,7 +1748,7 @@ Starry
 Eight eight two five five. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the wild card line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [02:01:49] Art Bell:  
-Dannion Brinkley has had three, either death or near death experiences. I was with him for the third. I got a call from Georgia and we'll tell you all about it. They said that Dannion's dying and was going to die. Doctor said he was going to die. Dannion himself talked to me and said, "Well, I guess you better come see me because I think this is it." And I did. I went to went to see him, South Carolina, and that's a whole story into itself, which we won't tell in detail. But believe it, I saw it, and I've seen a lot more. I know about Dannion Brinkley. Dannion
+Dannion Brinkley has had three, either death or near death experiences. I was with him for the third. I got a call from Georgia and we'll tell you all about it. They said that Dannion's dying and was going to die. Doctor said he was going to die. Dannion himself talked to me and said, "Well, I guess you better come see me because I think this is it." And I did. I went to see him, South Carolina, and that's a whole story into itself, which we won't tell in detail. But believe it, I saw it, and I've seen a lot more. I know about Dannion Brinkley. Dannion
 
 [02:05:08] Art Bell:  
 Tell you a couple things I know about Dannion Brinkley. All right. In the years that I've known Dan, and that's quite a few now, all he's been doing is hospice work. In other words, Dan has been spending all his time with people who are dying. That's what he's done ever since I've known him. Now, I guess there may have been an interim period. I don't know. We'll find out in a minute. But that's that's what he's done. He spent all his time with the dying. He goes to veterans who are dying. He goes to people who are dying from all walks of life, particularly veterans. But that's what he's done with all of his time. He's ignored a lot of worldly things, like the IRS. Right, Dan.
@@ -1784,7 +1784,7 @@ But a lot of help because, like, photon medicine and auric energy, bioplasmic en
 Yes, I know.
 
 [02:08:42] Dannion Brinkley:  
-I just went over eight thousand hours myself, eight hundred and sixty-one hours in the year two thousand, because I had this vision. I had a near-death experience and had another near-death experience, which committed me to get the job done. And then I had the third one, which really gave me a way to see what it was really all about, but why I'm doing `dannion.com`, Art, is to put this information out without me driving myself crazy, and you know, thanks for putting that stuff up there for me, since I I just got an answering machine, but to put `dannion.com` out there and put the headings, and I will build this site around answering the questions that people are asking and what they want to do. But one of the things about Cayce, Cayce, when you look at prophets and stuff, Edgar Cayce said that there would come a day when there would be a machine that would be created that would link between this world and the other side.
+I just went over eight thousand hours myself, eight hundred and sixty-one hours in the year two thousand, because I had this vision. I had a near-death experience and had another near-death experience, which committed me to get the job done. And then I had the third one, which really gave me a way to see what it was really all about, but why I'm doing `dannion.com`, Art, is to put this information out without me driving myself crazy, and you know, thanks for putting that stuff up there for me, since I just got an answering machine, but to put `dannion.com` out there and put the headings, and I will build this site around answering the questions that people are asking and what they want to do. But one of the things about Cayce, Cayce, when you look at prophets and stuff, Edgar Cayce said that there would come a day when there would be a machine that would be created that would link between this world and the other side.
 
 [02:09:40] Art Bell:  
 Yep. When science meets the metaphysical.
@@ -1943,7 +1943,7 @@ Can they still go get? Say by the the
 Light. Saved by the Light and At Peace in the Light. And for everybody, `dannion.com`. I mean, there is the Twilight Brigade, which is compassion and action. But if you go to `dannion.com`, I'm going to build this website around all of this stuff, Art. I mean, I've been through three of these. I'm 50 years old. I have a lot of opinions about things other than death. I, you know, and you and I were talking about chemtrails.
 
 [02:17:53] Art Bell:  
-Yep, and we'll get to that. Dan, I want to ask you something. I know what you go through with your blood. Yeah. Ever since the original horrible thing, your death, I guess. Absolutely. Ever since then, how are you now? The audience will want to know how are you now. Your blood levels. What is what is it in your? You take.
+Yep, and we'll get to that. Dan, I want to ask you something. I know what you go through with your blood. Yeah. Ever since the original horrible thing, your death, I guess. Absolutely. Ever since then, how are you now? The audience will want to know how are you now. Your blood levels. What is it in your? You take.
 
 [02:18:14] Dannion Brinkley:  
 Coumadin.
@@ -1952,7 +1952,7 @@ Coumadin.
 Coumadin, yeah.
 
 [02:18:16] Dannion Brinkley:  
-Blood thinner, but I have to take so much of it. You know what was going on? I did Mike Siegel, and everybody thought I was an outer space art. But you know, there's nothing I could do about all that. That was a Veterans Day, and I, I have a problem that my blood disappears. One of the things of being struck by lightning, everybody, is you are now a part of a medical paradigm. You are in the office of rare diseases and disorders, considered a disorder, because so many things happen to people that are struck by lightning as opposed to any other form of electrocution, because usually no one ever lives. But the few people that have lived, they develop intuitive powers and psychic powers, and they develop ways of empathic feelings of communication with people, like knowing what's going on around them. They they go through a lot of the stuff that historically have always been related to shamans or lightning.
+Blood thinner, but I have to take so much of it. You know what was going on? I did Mike Siegel, and everybody thought I was an outer space art. But you know, there's nothing I could do about all that. That was a Veterans Day, and I have a problem that my blood disappears. One of the things of being struck by lightning, everybody, is you are now a part of a medical paradigm. You are in the office of rare diseases and disorders, considered a disorder, because so many things happen to people that are struck by lightning as opposed to any other form of electrocution, because usually no one ever lives. But the few people that have lived, they develop intuitive powers and psychic powers, and they develop ways of empathic feelings of communication with people, like knowing what's going on around them. They go through a lot of the stuff that historically have always been related to shamans or lightning.
 
 [02:19:07] Art Bell:  
 Yeah, I happen to know. I'll tell my audience. Rarely do I say things like this, but I know personally of oh I don't know a couple dozen times when I've seen Dannion's psychic power, and it would put you to your knees if you were in my position. I mean, it's really that serious. He really has it. It's interesting though, to some degree. I know that right after it happened, you had so much telepathy ability that you were hearing a cacophony of thoughts all around you. To the degree where you couldn't even stand be near people for a long, long time. Is that true? Absolutely,
@@ -1973,7 +1973,7 @@ How do you how do you think that you can really teach people to do what you do w
 Compassion in action. I mean, you know, just the foundation and the trainings. They really are the mat. They disguise. I want everybody to be Harry Potter. I want everybody to have and feel that place.
 
 [02:21:14] Art Bell:  
-But there's such a difference between describing something in the in the first person as you could do to somebody who'd be lying on a bed and dying, and somebody trying to do it, having been trained by you. Well, maybe there's got to be such a big difference.
+But there's such a difference between describing something in the first person as you could do to somebody who'd be lying on a bed and dying, and somebody trying to do it, having been trained by you. Well, maybe there's got to be such a big difference.
 
 [02:21:34] Dannion Brinkley:  
 Well, it is a big difference. But you, there are times like now with compassion action. There's 4,800 of them, and the stories that they tell me that the things that happen to them, and they have to come and tell Daddy, you know, have to come and run it by me, and these are the people who really get out every day, hundreds of hours, aren't you? You know, twenty-seven thousand hours, my people put in in in VAs and places across America. That's twenty-seven thousand one hundred thirty point three documented hours. There's another thirty-four thousand that can't come under the criteria, you know. But the the basis of what they have achieved and why, because like me, I've always volunteered for twenty-four years because I know that's where I am the closest to that world out there.
@@ -2009,7 +2009,7 @@ Hold on, Dannion. I'm Art Bell. We're going to take calls in a minute for Dannio
 Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The Wildcard line is open at one seven seven seven two seven twelve ninety five, and to reach out on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:29:30] Art Bell:  
-Here's something that a lot of people don't know. When I went to South Carolina, Dannion was dying for the third time. I went to visit him in the hospital, and I took with me, at his request, a camcorder, and I actually recorded. This was the night before Dannion was going into brain surgery, which they didn't think he'd make it out of. In fact, they were going to probably have to crack open his chest thought they were thinking revive his heart. If one of these clots in his brain let go, they had to relieve the pressure, and they drilled holes in his head. It was terrible. But the night before, when nobody thought he'd make it, I recorded what he had to say to the world, and I still have that tape. And you know, I'm going to hold it until the finally is inscribed. That is unless my time comes first. But I, but I do have that for Dannion, and I'm holding that. I want you to understand how true everything you're hearing is. We are about to go to the phone. Stay right where you are. Dannion Brinkley is here.
+Here's something that a lot of people don't know. When I went to South Carolina, Dannion was dying for the third time. I went to visit him in the hospital, and I took with me, at his request, a camcorder, and I actually recorded. This was the night before Dannion was going into brain surgery, which they didn't think he'd make it out of. In fact, they were going to probably have to crack open his chest thought they were thinking revive his heart. If one of these clots in his brain let go, they had to relieve the pressure, and they drilled holes in his head. It was terrible. But the night before, when nobody thought he'd make it, I recorded what he had to say to the world, and I still have that tape. And you know, I'm going to hold it until the finally is inscribed. That is unless my time comes first. But I do have that for Dannion, and I'm holding that. I want you to understand how true everything you're hearing is. We are about to go to the phone. Stay right where you are. Dannion Brinkley is here.
 
 [02:31:45] Unknown Speaker 13:  
 Dannion Brinkley.
@@ -2051,7 +2051,7 @@ Maybe they are biblical.
 You know, there's a greater control to be established if you take away that food source than what you put in to replenish it. You know, I'm like you. I'm pretty cynical about that. Why I have trouble with the IRS and they're really good to me, Art. I just fight things on principle. I don't... I know. I do. I fight the Nationalists. Before we get away, I fight the Veterans Administration. I fight them
 
 [02:35:48] Art Bell:  
-On principle. I know you do. I know you do. Mike said, “P.S. Tell Dannion he was right with his prediction. I'm getting married on on May 19th.”
+On principle. I know you do. I know you do. Mike said, “P.S. Tell Dannion he was right with his prediction. I'm getting married on May 19th.”
 
 [02:35:56] Unknown Speaker 14:  
 That's the east to the Rockies. Calls toll free two five five zero three three.
@@ -2321,7 +2321,7 @@ Thank you.
 And I've got-I mean, just one simple question. I mean, you-you talk about these intuitions and these insights you get, right? And I mean, are they all gloom and doom, or
 
 [02:45:26] Dannion Brinkley:  
-No, no? You get-I get really good stuff. I mean, there's two things. There are the boxes of knowledge, okay? The boxes of knowledge are there. There's nothing I could ever do about them. They-the second part of the the second near-death experience gave me the rest of the centers and how to do it-that is totally, completely different from Dannion Brinkley as an intuitive or as an empath. Totally, completely different. I pick up a lot of stuff about people, but in the boxes of knowledge, there was some pretty horrible stuff, but there was some magnificent stuff. Advances us as advancing as us as spiritual beings. The way medicine will be as our light bodies and energy bodies come into play. The way that we will be able to commune with the other side and not be afraid and know that it's just another dimension because we're coming. I think this planet, this Zecharia Ascension story that he just told me, as it begins to evolve in 453 genes, and, oh God, and it's 3,600 years. It really makes a lot of sense in the total amount of the visions that here comes an age of enlightenment. We are ten or twelve years from a complete new age of enlightenment.
+No, no? You get-I get really good stuff. I mean, there's two things. There are the boxes of knowledge, okay? The boxes of knowledge are there. There's nothing I could ever do about them. They-the second part of the second near-death experience gave me the rest of the centers and how to do it-that is totally, completely different from Dannion Brinkley as an intuitive or as an empath. Totally, completely different. I pick up a lot of stuff about people, but in the boxes of knowledge, there was some pretty horrible stuff, but there was some magnificent stuff. Advances us as advancing as us as spiritual beings. The way medicine will be as our light bodies and energy bodies come into play. The way that we will be able to commune with the other side and not be afraid and know that it's just another dimension because we're coming. I think this planet, this Zecharia Ascension story that he just told me, as it begins to evolve in 453 genes, and, oh God, and it's 3,600 years. It really makes a lot of sense in the total amount of the visions that here comes an age of enlightenment. We are ten or twelve years from a complete new age of enlightenment.
 
 [02:46:38] Art Bell:  
 All right, so caller, the answer is good and bad, just like life.
@@ -2336,7 +2336,7 @@ Okay, all right. Thank you very much.
 You're welcome. Take care. West of the Rockies, you're on the air with Dannion Brinkley. Hi.
 
 [02:46:57] Caller 16:  
-First, I wanted to say how much I appreciate the the people you've had interviewed the last few days. It's been incredible.
+First, I wanted to say how much I appreciate the people you've had interviewed the last few days. It's been incredible.
 
 [02:47:07] Art Bell:  
 Thank you.
@@ -2345,7 +2345,7 @@ Thank you.
 I wonder, Dannion. I I I believe I've been called to do something here, and I heard a little bit of mention about you had a couple of years when first it was very difficult and to even be exposed to others and such. And I'm having difficulty, and I have a pretty clear vision of what to do, but I can't seem to get it done.
 
 [02:47:35] Dannion Brinkley:  
-Well, I feel the same way. I've been at this for 25 years, but you see, remember, I'm living proof in the in the books that I write and the stuff that I do that you can get it done. I want to have a life. I have given. I'm 50 years old. I've given 25 years of my life to fulfill a project. I am within fingertips of accomplishing it, and I have the data in front of me. And I decided that you know I talked to people, and the way I want to do it is to put it out on the web, Dannion dot com, and I'm going to build this and explain everything and put it out there. And if I now heard that you can even talk on the internet,
+Well, I feel the same way. I've been at this for 25 years, but you see, remember, I'm living proof in the books that I write and the stuff that I do that you can get it done. I want to have a life. I have given. I'm 50 years old. I've given 25 years of my life to fulfill a project. I am within fingertips of accomplishing it, and I have the data in front of me. And I decided that you know I talked to people, and the way I want to do it is to put it out on the web, Dannion dot com, and I'm going to build this and explain everything and put it out there. And if I now heard that you can even talk on the internet,
 
 [02:48:10] Art Bell:  
 You can, caller. What's preventing you from?
@@ -2447,10 +2447,10 @@ Let people write. I mean, come send me the stuff. I'll I I have Valerie and Greg
 You manage to get people to write back to you? I mean, did you manage to get people to help you, or do you write back to people, or well,
 
 [02:50:32] Dannion Brinkley:  
-I do the best I can, Art. I'm like you know, it's thousands of stuff that comes in here, thousands of pieces, but I I have my cards and I have people who help. You know, I'm like a cottage industry, like anybody else in this, and I try I just try to get everything out, and I have people who do it and look at it, and they highlight the stuff that I'm supposed to. They know what matters to me, and I get some of the greatest mail in the world, and people report to me all kinds of stuff. You know, from if it's true what shall we do from government agencies I'm like Art Bell in the underworld what I hear but
+I do the best I can, Art. I'm like you know, it's thousands of stuff that comes in here, thousands of pieces, but I have my cards and I have people who help. You know, I'm like a cottage industry, like anybody else in this, and I try I just try to get everything out, and I have people who do it and look at it, and they highlight the stuff that I'm supposed to. They know what matters to me, and I get some of the greatest mail in the world, and people report to me all kinds of stuff. You know, from if it's true what shall we do from government agencies I'm like Art Bell in the underworld what I hear but
 
 [02:51:05] Art Bell:  
-All right, listen to me now. We're coming up on the top of the hour. It's almost five o'clock there in South Carolina, even in Georgia too. So I always, I always give my guests a choice. If you want to head to bed there at around five, you can do that right now, or I have one last hour of the show. Your option all the way.
+All right, listen to me now. We're coming up on the top of the hour. It's almost five o'clock there in South Carolina, even in Georgia too. So I always give my guests a choice. If you want to head to bed there at around five, you can do that right now, or I have one last hour of the show. Your option all the way.
 
 [02:51:23] Dannion Brinkley:  
 I'd like to stay
@@ -2551,7 +2551,7 @@ All right,
 I know who's going to make it worth eight fifty if Zecharia's right.
 
 [03:05:50] Art Bell:  
-There, you know, it's interesting though. There is, there is something about gold, Dan. If you hold a twenty-dollar gold piece in your hand, you know, one of the old double eagles or whatever.
+There, you know, it's interesting though. There is something about gold, Dan. If you hold a twenty-dollar gold piece in your hand, you know, one of the old double eagles or whatever.
 
 [03:06:00] Dannion Brinkley:  
 Right.
@@ -2560,7 +2560,7 @@ Right.
 There's something different about it. It feels different. It's got a different aura about it. There's there is something.
 
 [03:06:09] Dannion Brinkley:  
-It was amazing when when you said it tonight, Art. It was amazing to me the nature of as you were blending your thoughts with it. I could feel that you know how I do when I listen to those things. There is something really true about what Zecharia's saying.
+It was amazing when you said it tonight, Art. It was amazing to me the nature of as you were blending your thoughts with it. I could feel that you know how I do when I listen to those things. There is something really true about what Zecharia's saying.
 
 [03:06:25] Art Bell:  
 Yeah.
@@ -2596,12 +2596,12 @@ Bless you.
 I'd like to commend Dannion for his work with palliative patients. You know, there should be more help with the people who are dying.
 
 [03:07:31] Dannion Brinkley:  
-Well, it's about it's. They're really going to be living, but I thank you. I'm trying to create that buffer. What What can I help you with?
+Well, it's about it's. They're really going to be living, but I thank you. I'm trying to create that buffer. What can I help you with?
 
 [03:07:39] Caller 17 (Rod):  
 Well, my dad died of cancer in May of '97, and my mom had a stroke a year ago, and you know, I kind of looked after my dad when he was going through the dying process and everything through palliative care. The way you're supposed to do it.
 
-And you know, I've been looking after my mom since she had her stroke. You know, with the the health services and stuff nowadays, you don't really get everything that you would hope for.
+And you know, I've been looking after my mom since she had her stroke. You know, with the health services and stuff nowadays, you don't really get everything that you would hope for.
 
 [03:08:07] Dannion Brinkley:  
 Do you play music for her?
@@ -2649,7 +2649,7 @@ And no, we're not doing.
 I can do that for this one, Art. If you do what I tell you, you will. If you go and write this song for your mother, and you know, you'd be amazed at what's going to happen when you get your father to come and help you as you write a song thinking about your father, and you play it for your mother, you'll be amazed.
 
 [03:09:40] Art Bell:  
-All right, now let me let me stop you cold, Dan. I know, and I, a lot of the audience knows you can do psychic readings. We don't do those, and I don't do them on this program. And I know it's irresistible for you.
+All right, now let me stop you cold, Dan. I know, and I, a lot of the audience knows you can do psychic readings. We don't do those, and I don't do them on this program. And I know it's irresistible for you.
 
 [03:09:56] Dannion Brinkley:  
 I know I'm cheating, Art, but I had to get one in.
@@ -2839,7 +2839,7 @@ I've got a I've got a statement and the question for Dannion.
 Sure. What?
 
 [03:14:50] Caller 19 (Eric):  
-First of all, I saw you at the ninety nine Whole Life Expo, the last one to come through Austin, Texas, and when you talked about the entrance to the Crystal City, how it how it basically was vibrant colors and stuff like that. The immediate thing that flashed through my head was a reflection of your aura that I saw in your aura photograph.
+First of all, I saw you at the ninety nine Whole Life Expo, the last one to come through Austin, Texas, and when you talked about the entrance to the Crystal City, how it basically was vibrant colors and stuff like that. The immediate thing that flashed through my head was a reflection of your aura that I saw in your aura photograph.
 
 [03:15:12] Dannion Brinkley:  
 Wow.
@@ -2884,7 +2884,7 @@ But this is who I am. But in my spiritual mission,
 That's what he meant.
 
 [03:16:49] Dannion Brinkley:  
-I couldn't really ask. I mean, you always need money, but you always need expertise and people to volunteer. But I, I am so close, and you know, like, I am so close. If I just stay out of my way and really put put out an effort with compassion, compassionate action is designed to take the centers into the VA and to create a study that I can take World War II veterans. They can go through this program. I believe that I can take a World War Two veteran and been in a German or Japanese prison camp and create a double-blind study and let a certain percentage go through the program and a certain percentage not go through the program. And I believe because this this this center, the center program will leave 17 to 22 percent faster. People who go through it will leave this world. A veteran would be able to let go because of what happens in the course of this program.
+I couldn't really ask. I mean, you always need money, but you always need expertise and people to volunteer. But I am so close, and you know, like, I am so close. If I just stay out of my way and really put put out an effort with compassion, compassionate action is designed to take the centers into the VA and to create a study that I can take World War II veterans. They can go through this program. I believe that I can take a World War Two veteran and been in a German or Japanese prison camp and create a double-blind study and let a certain percentage go through the program and a certain percentage not go through the program. And I believe because this this this center, the center program will leave 17 to 22 percent faster. People who go through it will leave this world. A veteran would be able to let go because of what happens in the course of this program.
 
 [03:17:47] Art Bell:  
 Yeah, if you can prove that, Dan, the funding would would come. So, so that that double-blind test would be a good idea. Listen, I've got another question for you.
@@ -2902,7 +2902,7 @@ We had better be very careful about Quebec. I believe that Canada will hold toge
 That's what I said. It's going to be by the skin of its teeth.
 
 [03:18:35] Dannion Brinkley:  
-But what we better pay attention to is Canada is the true melting pot of the of the northern hemisphere, and these divisions are very very possible to come into existence, but I believe because Canada is the melting pot and it's showing its growth from the Chinese influx into B.C. to the the Quebec, the way Quebec sees itself as a monetary power, even into the eastern in Toronto in that area. These are three complete different sections. There's English and American, I mean English and European in the eastern part. There's Asian in the western part, and in the center is Quebec. This is the real place where you can watch what's going to happen in the world by watching how we integrate Chinese, how the French and the European of the Quebec and of the.
+But what we better pay attention to is Canada is the true melting pot of the northern hemisphere, and these divisions are very very possible to come into existence, but I believe because Canada is the melting pot and it's showing its growth from the Chinese influx into B.C. to the the Quebec, the way Quebec sees itself as a monetary power, even into the eastern in Toronto in that area. These are three complete different sections. There's English and American, I mean English and European in the eastern part. There's Asian in the western part, and in the center is Quebec. This is the real place where you can watch what's going to happen in the world by watching how we integrate Chinese, how the French and the European of the Quebec and of the.
 
 [03:19:24] Art Bell:  
 They're actually doing very well with it in Western Canada. It's worked out very well.
@@ -2983,7 +2983,7 @@ All right. So what you have to do is blend emotional and spiritual. Is she agita
 Yeah, she gets. All she wants to do is try to go home.
 
 [03:21:48] Dannion Brinkley:  
-Well, but what you have to do is make sure you put you restrain her. That's it. Restrain it. Don't don't drive yourself crazy over restraining it. You put up with it, but you begin a series of fragrances, light fragrances, and music, and and you touch her. You give her that hold that your hand is there that she feels the safety of your hand and that it's mom. It's okay. It's okay. It's okay.
+Well, but what you have to do is make sure you put you restrain her. That's it. Restrain it. Don't don't drive yourself crazy over restraining it. You put up with it, but you begin a series of fragrances, light fragrances, and music, and you touch her. You give her that hold that your hand is there that she feels the safety of your hand and that it's mom. It's okay. It's okay. It's okay.
 
 [03:22:14] Dannion Brinkley:  
 Okay. Music music therapies. I like Steven Halpern, but yeah, really a lot of music.
@@ -3267,7 +3267,7 @@ The kids are killing each other and shooting everybody. That responsibility belo
 Yeah, because we all feel it when it happens.
 
 [03:41:13] Dannion Brinkley:  
-Yeah, and when we feel it, it's like Columbine and just all that stuff. But it's a failure on our part. Those kids didn't feel anything. They are not villains or all that stuff. If you under 18 years old, you might be crazy. But whatever's going on in you, there's something about that that we are responsible for. All right. So, but I I watch people in pain so horrendous pain at the end of their life that it would be a mercy. It would be glorious. And I myself just hunt better chemistry to put that self person in a place that they can still deal with it.
+Yeah, and when we feel it, it's like Columbine and just all that stuff. But it's a failure on our part. Those kids didn't feel anything. They are not villains or all that stuff. If you under 18 years old, you might be crazy. But whatever's going on in you, there's something about that that we are responsible for. All right. So, but I watch people in pain so horrendous pain at the end of their life that it would be a mercy. It would be glorious. And I myself just hunt better chemistry to put that self person in a place that they can still deal with it.
 
 [03:41:42] Caller 24 (Dave):  
 I see.
@@ -3387,7 +3387,7 @@ Yeah. Yeah. It's a d-CON.
 Yeah, yeah.
 
 [03:48:01] Dannion Brinkley:  
-And so I research it every which way. What I've really learned to enjoy, Ed, is I have found these two companies who produce this diagnostics machine that does an analysis, and I'm able to reduce the amount of Coumadin because they create this. It's just drops that I take. You know, how I experiment with everything. I know. I will go and find it and sit down and set up as a stricter protocol and study as I can to watch me. And I have seen the the benefit, the side effects of the Coumadin be reduced because of these drops I put under my tongue. And this has been one probably the most amazing thing that I have seen in the last 12 years on this side of earth, so Ed, you, I understand about being careful. Did you have a question about Coumadin or?
+And so I research it every which way. What I've really learned to enjoy, Ed, is I have found these two companies who produce this diagnostics machine that does an analysis, and I'm able to reduce the amount of Coumadin because they create this. It's just drops that I take. You know, how I experiment with everything. I know. I will go and find it and sit down and set up as a stricter protocol and study as I can to watch me. And I have seen the benefit, the side effects of the Coumadin be reduced because of these drops I put under my tongue. And this has been one probably the most amazing thing that I have seen in the last 12 years on this side of earth, so Ed, you, I understand about being careful. Did you have a question about Coumadin or?
 
 [03:48:50] Caller 26 (Ed):  
 No, I just wonder. You know, they won't even give it to my wife anymore because they were giving her as small as she could and as they could, and she was hemorrhaging internally. She like to died.
@@ -3402,7 +3402,7 @@ Yeah.
 In the brain, yet.
 
 [03:49:04] Dannion Brinkley:  
-Yeah, but I, but Art, remember those worlds. What I want to talk about sometime is the worlds that are being created. You know, people look for purgatory in that blue-gray place in the third near-death experience because of prayer, Art. I slowed down. There was a slowing of my vibration, and so as I moved from the from the blue-gray place to the tunnel, I discovered that there are worlds that exist there. Remember, I used to be so frantic trying to figure out how to say this.
+Yeah, but I, but Art, remember those worlds. What I want to talk about sometime is the worlds that are being created. You know, people look for purgatory in that blue-gray place in the third near-death experience because of prayer, Art. I slowed down. There was a slowing of my vibration, and so as I moved from the blue-gray place to the tunnel, I discovered that there are worlds that exist there. Remember, I used to be so frantic trying to figure out how to say this.
 
 [03:49:37] Art Bell:  
 I do.

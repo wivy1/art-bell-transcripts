@@ -1576,7 +1576,7 @@ And the alien?
 Well, on the ninth day, I came back home, drove home from my house after being with Gary for a while, and I drove home in the evening. And I drove up to my house, and I found that there were two vans parked up on my lawn, with men going in and out of my front door with, you know, dollies taking things out of my house. So I didn't want to stop. So I went somewhere else and came back later, and found that my house had been totally ransacked, totally destroyed. They had probed the walls and the floor and the ceiling. They had taken the toilet off of the floor mounts. There was water spewing everywhere. They had probed the grass in the lawn, looking for things with some kind of object. There were holes in the grass. I went to the garage, and the freezer was gone. They had the freezer.
 
 [02:10:27] Art Bell:  
-The whole freezer.
+The freezer, the whole freezer.
 
 [02:10:28] Jonathan Reed:  
 The whole freezer was gone. Also, some other things that didn't make any sense. They had taken a whole cord of wood that was piled in the garage. Okay, they had taken.

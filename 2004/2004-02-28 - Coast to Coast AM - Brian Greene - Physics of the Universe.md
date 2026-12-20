@@ -486,28 +486,28 @@ Yeah.
 Okay.
 
 [00:41:40] Art Bell:  
-They're
+There really are.
 
 [00:41:41] Caller 9:  
-Really well. I mean, I just feel that you know, God or the Supreme Being created man and female, and they complement each other.
+Well, I mean, I just feel that you know, God or the Supreme Being created man and female, and they complement each other.
 
 [00:41:51] Art Bell:  
 Well, yeah, that's the obvious.
 
 [00:41:52] Caller 9:  
-But whatever somebody wants to do, that's fine. You know, I mean, if they want to get together, that's fine too. But I mean, in a marriage, you
+But whatever somebody wants to do, that's fine. You know, I mean, if they want to get together, that's fine too. But I mean, in a marriage, you know?
 
 [00:41:59] Art Bell:  
-I mean. In what way would, if it were legal, would it harm you? Would it harm you?
+Yeah. I mean, in what way would, if it were legal, would it harm you? Would it harm you?
 
 [00:42:06] Caller 9:  
 It doesn't bother me.
 
 [00:42:08] Art Bell:  
-It wouldn't. It wouldn't harm you personally.
+It wouldn't. It wouldn't harm you.
 
 [00:42:09] Caller 9:  
-Don't care.
+I personally don't care.
 
 [00:42:10] Art Bell:  
 I see.

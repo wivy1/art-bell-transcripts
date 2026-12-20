@@ -40,10 +40,19 @@ Yes, Art. Thank you for calling me the bad one. Ronnie's the good one, and I'm t
 Listen, I was married to a Wiccan. There's nothing wrong with being a Wiccan, so I know all about it. You know, it's good. It's like good cop, bad cop a little bit, right?
 
 [00:13:09] Ronnie Rennae Foster:  
-She's not bad. I'm just drawn that way.
+She's not bad.
+
+[00:13:11] Laura Lee Mistycah:  
+I'm just drawn that way.
 
 [00:13:14] Art Bell:  
-It was an endearing term. Trust me, definitely an endearing term. All right, Ronnie. I think that we booked you to the program here officially on September 4th. Actually, I believe my producer Paul began talking to you back on August 29th and booked you solidly on September 4th. Is that about right?
+It was an endearing term. Trust me, definitely an endearing term.
+
+[00:13:18] Laura Lee Mistycah:  
+I'm giving you a hard time.
+
+[00:13:20] Art Bell:  
+All right, Ronnie. I think that we booked you to the program here officially on September 4th. Actually, I believe my producer Paul began talking to you back on August 29th and booked you solidly on September 4th. Is that about right?
 
 [00:13:39] Ronnie Rennae Foster:  
 Oh, that sounds about right. I don't do dates real well, but that sounds about right.

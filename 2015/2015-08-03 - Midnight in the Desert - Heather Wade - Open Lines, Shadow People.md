@@ -220,10 +220,7 @@ Oh, I think about two weeks ago.
 Yeah, that's right. That's right. I told you about two weeks ago. That was actually before we even got on the air, right?
 
 [00:35:08] Heather Wade:  
-Yes.
-
-[00:35:08] Art Bell:  
-It was.
+Yes, it was.
 
 [00:35:09] Heather Wade:  
 It was a few days before you got back on the air before the twentieth, and you were terrified.

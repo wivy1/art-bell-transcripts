@@ -233,7 +233,7 @@ You're going to have an interesting.
 What do you expect he will say? Just a little prediction. What do you expect?
 
 [00:26:38] Richard C. Hoagland:  
-Well, I, I, I don't want to supersede the conversation. I think that this is going to be you appealing to Ed Mitchell's higher nature. Ed Mitchell has a higher nature. Many years ago, when I was setting up one of my ship things, Ed Mitchell was involved in helping me craft it, the voyage beyond Apollo. I learned a great deal in working with Dr. Mitchell. He has become very good friends in recent years of someone that I worked very closely with, Carol Rosin, who was Wernher von Braun's protege when she was at Fairchild Industries. When when Wernher left the space program, he went to private industry before he died of cancer back in the mid seventies, and he developed this this teacher, Carol Rosin, who when when he passed on turned and collaborated on some very interesting projects with Dr. Mitchell. I know that Ed believes that the human species needs to advance. It needs to evolve. It needs to reach and transcend its limits. And all I would say to him, if I were in your shoes, is Ed? You got one hell of an opportunity here. Go for it. The American people are ready. They're past ready for the truth, all the truth. Not spin doctor truth, not leave me out of it. I'm not to blame. Kind of truth, but all the truth. We're adults. We can take it, and we deserve it.
+Well, I don't want to supersede the conversation. I think that this is going to be you appealing to Ed Mitchell's higher nature. Ed Mitchell has a higher nature. Many years ago, when I was setting up one of my ship things, Ed Mitchell was involved in helping me craft it, the voyage beyond Apollo. I learned a great deal in working with Dr. Mitchell. He has become very good friends in recent years of someone that I worked very closely with, Carol Rosin, who was Wernher von Braun's protege when she was at Fairchild Industries. When when Wernher left the space program, he went to private industry before he died of cancer back in the mid seventies, and he developed this this teacher, Carol Rosin, who when when he passed on turned and collaborated on some very interesting projects with Dr. Mitchell. I know that Ed believes that the human species needs to advance. It needs to evolve. It needs to reach and transcend its limits. And all I would say to him, if I were in your shoes, is Ed? You got one hell of an opportunity here. Go for it. The American people are ready. They're past ready for the truth, all the truth. Not spin doctor truth, not leave me out of it. I'm not to blame. Kind of truth, but all the truth. We're adults. We can take it, and we deserve it.
 
 [00:28:04] Art Bell:  
 All right. Let's talk again about the photograph that you've got of Ed Mitchell.
@@ -697,7 +697,7 @@ Oh, they're stunning. Oh, they are. They're absolutely stunning, and we have the
 Sure.
 
 [00:56:52] Richard C. Hoagland:  
-Sure. So you can really see that this is distorted, and what's remarkable, and what I was able to show, is that Bob Fiertek, one of our architects? Who is with us in Washington? Was able to do a mathematical model. In other words, what he did was assume there is a dome over the edge of the moon where the moon is coming, where the Earth is coming up. Yes. Assume the dome is made of x number of layers of glass of a certain refractive index. Then, what would a a a round Earth look like distorted through this dome if the dome was shattered and smashed and degraded by meteor erosion and bombardment from the top down? And with some very basic assumptions, very simple assumptions in the mathematics, he was able to create a slide that I was able to show in Memphis that we will put on the web, showing a synthetic Earth side by side with the real Earth, and showing how he mathematically can model the distortion.
+Sure. So you can really see that this is distorted, and what's remarkable, and what I was able to show, is that Bob Fiertek, one of our architects? Who is with us in Washington? Was able to do a mathematical model. In other words, what he did was assume there is a dome over the edge of the moon where the moon is coming, where the Earth is coming up. Yes. Assume the dome is made of x number of layers of glass of a certain refractive index. Then, what would a round Earth look like distorted through this dome if the dome was shattered and smashed and degraded by meteor erosion and bombardment from the top down? And with some very basic assumptions, very simple assumptions in the mathematics, he was able to create a slide that I was able to show in Memphis that we will put on the web, showing a synthetic Earth side by side with the real Earth, and showing how he mathematically can model the distortion.
 
 [00:57:52] Art Bell:  
 All right, hold it right there, Richard. We'll be right back to you, my guest, of course, Richard C. Hoagland, and he'll be right back, and so will I.
@@ -1752,10 +1752,10 @@ All right, listen. We're coming to the top of the hour. I want to. We've got to 
 Onto it, or woman.
 
 [01:54:58] Art Bell:  
-That that that. So that makes lots of sense to you.
+That. So that makes lots of sense to you.
 
 [01:55:01] Richard C. Hoagland:  
-Well, it well, it not only makes lots of sense; it it it is the sense. All right, the timekeeping system, the angular system. It turns out the fundamental metrology systems, metrology, measuring things that we have grown up with, that go all the way back to Sumer. You know, Kramer at the University of Pennsylvania. It all began with Sumer.
+Well, it well, it not only makes lots of sense; it is the sense. All right, the timekeeping system, the angular system. It turns out the fundamental metrology systems, metrology, measuring things that we have grown up with, that go all the way back to Sumer. You know, Kramer at the University of Pennsylvania. It all began with Sumer.
 
 [01:55:22] Art Bell:  
 Yes.
@@ -2777,7 +2777,7 @@ What happened is that when the when the various objects were hitting the moon an
 So how did they explain the the returns?
 
 [02:53:09] Richard C. Hoagland:  
-Oh, they have been talking about you know regolith and and deep soil and dislocated rocks and fractures and all that, and it makes absolutely no sense at all. Because if I have a a a rock pile, any geologist knows that a rock pile, when I when I hit it with something, all those little bits and pieces like rubble collapse together.
+Oh, they have been talking about you know regolith and and deep soil and dislocated rocks and fractures and all that, and it makes absolutely no sense at all. Because if I have a rock pile, any geologist knows that a rock pile, when I when I hit it with something, all those little bits and pieces like rubble collapse together.
 
 [02:53:30] Art Bell:  
 Sure.
@@ -2945,7 +2945,7 @@ Like the key, the isotropic vector matrix sounds to me like the ether. He he was
 Of course. Of course, he was. And read read his Synergetics one and two if you want a really good encapsulation of hyperdimensional physics from its geometric perspectives.
 
 [03:02:24] Caller 11 (Gary):  
-Oh, Lord, I, I, I absolutely thought so. He himself said that contradictions in quantum physics could be eliminated by casting the equations in his geometry. He thought the fact that you had to multiply equations by constants was real messy, considering there's no that when nature makes a bubble, you don't, you know, nature doesn't use pi. That was his metaphor for that.
+Oh, Lord, I absolutely thought so. He himself said that contradictions in quantum physics could be eliminated by casting the equations in his geometry. He thought the fact that you had to multiply equations by constants was real messy, considering there's no that when nature makes a bubble, you don't, you know, nature doesn't use pi. That was his metaphor for that.
 
 [03:02:50] Richard C. Hoagland:  
 Yes.

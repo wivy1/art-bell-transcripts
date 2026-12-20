@@ -135,7 +135,7 @@ No, I- well, there was a jewel thief from Miami who threatened to hurt me if I p
 That'll do. All right, so let's find out then. How in the world do we get from that sort of secular, serious investigative reporting to something like The Final Hour? How do you make that trip?
 
 [00:13:11] Michael H. Brown:  
-Well, in nineteen- I was, I was born a Catholic. I fell away from the faith, I guess, around late junior high, in junior high school and high school. Certainly in college, even though I went to a Jesuit university in New York City, and for years afterwards, I was in, I guess you'd call it, the- that fast track in the Upper East Side of Manhattan, and with no time certainly for, for Sunday Mass or anything of the sort, which was kind of considered superstition.
+Well, in nineteen- I was born a Catholic. I fell away from the faith, I guess, around late junior high, in junior high school and high school. Certainly in college, even though I went to a Jesuit university in New York City, and for years afterwards, I was in, I guess you'd call it, the- that fast track in the Upper East Side of Manhattan, and with no time certainly for, for Sunday Mass or anything of the sort, which was kind of considered superstition.
 
 But in 1983, in the middle of writing that mafia book, by the way, I had a I had a series of experiences that, to me, indicated that there was actually a a force of evil in the world. Not just- I used to think, I think a lot of us think of evil as a generic term, something that means negative, people who do what's not right, criminals and so forth. But, you know, to think in terms of actual evil force, a devil, real, real evil-
 
@@ -228,7 +228,7 @@ All right. Why? How do you know- how- if I were to ask you how you- what you saw
 [00:21:38] Michael H. Brown:  
 Well, I mean it could be. I just never had a three-part dream before. Haven't had one since. So I guess you had to be there. It was it was it was a feeling that was you know right to the quick. I mean it was right to the heart. You you had no doubt you were encountering something that was extremely unusual and certainly wasn't your standard dream. And that was, as I said, Art- I don't know. I mean, you could say it was subconscious, but that was one in a series of, quite frankly, many other events that began to occur, indicating to me that all of this talk about poltergeist phenomena- Yes. And I had done research earlier as a journalist of writing for for the Atlantic Monthly and and other publications, and as a newspaper reporter, I had done some investigating into people who claimed haunted houses and experiments with with parapsychology and all of that other junk and and so forth.
 
-You know, I, I, I think that all of this tied in that when you that that when you when you really look at things, there is a dimension outside of the body, and you better be careful what you fool around with because it can bring something to your door.
+You know, I think that all of this tied in that when you that that when you when you really look at things, there is a dimension outside of the body, and you better be careful what you fool around with because it can bring something to your door.
 
 [00:22:57] Art Bell:  
 All right, I do a program on that kind of thing, Michael. It's called Dreamland, and it deals with UFOs and it deals with life after death, if there is such thing. It explores those possibilities, and occasionally, of course, it moves into those realms. We talk talk to a lot of people like Dr. Moody and others who believe. Well, I'm sure you're well aware of what they believe, and I take it that your view of that sort of thing is negative.
@@ -264,9 +264,9 @@ I don't know about the six, 6,000-year figure. I think that was devised by by a 
 Well, a lot of people cling to it, Michael.
 
 [00:26:16] Michael H. Brown:  
-I know they do, and I I wouldn't cling to any dates, but I and that goes for any realm. I don't I don't believe too much in radiocarbon dating anymore.
+I know they do, and I I wouldn't cling to any dates, but I and that goes for any realm. I don't believe too much in radiocarbon dating anymore.
 
-I saw a case. I went to interview Richard Leakey, who's probably the foremost fossil hunter in history, and and indeed one of the major scientists on the face of the planet Earth. And he had a famous discovery called Skull 1470 that made the cover of Time magazine. And then a short while later, he said, "Oops, we were off by a few hundred thousand years or or or so." And of course, that didn't make the cover of Time magazine.
+I saw a case. I went to interview Richard Leakey, who's probably the foremost fossil hunter in history, and and indeed one of the major scientists on the face of the planet Earth. And he had a famous discovery called Skull 1470 that made the cover of Time magazine. And then a short while later, he said, "Oops, we were off by a few hundred thousand years or so." And of course, that didn't make the cover of Time magazine.
 
 But I I'm very skeptical when they try to say something is 1,000,000 years old or 200,000 years old.
 
@@ -650,7 +650,7 @@ Dreams, dreams were a big subject in the O.J. Simpson trial. They came up, in fa
 [01:01:59] Michael H. Brown:  
 I, I don't. I'm mainly confused by them. I don't pretend to have a lot of answers that that I wish I did have. I will say that, that the rose petals- There have been cases like in the Philippines where people have have claimed to see the Virgin Mary, and to thousands of people claim to have seen rose petals that fell to the ground with images on them of of Jesus or Mary and and kind of Christian symbols.
 
-So I don't know if that's relevant at all, but I don't I don't try to interpret dreams because it's just it's just never worked for me, and it's something that I don't feel comfortable with.
+So I don't know if that's relevant at all, but I don't try to interpret dreams because it's just it's just never worked for me, and it's something that I don't feel comfortable with.
 
 [01:02:39] Art Bell:  
 All right, let's launch into the world of telephones here. See what we've got. West of the Rockies, you're on the air with Michael Brown. Good morning.
@@ -718,7 +718,7 @@ And I used to live up in Jackson, Wyoming, and I ran into a hitchhiker, and I'm 
 
 But I picked up a gentleman one day north of Jackson. He was- he, he had very Christ-like features as far as his hair and face. He was wearing a white shirt, tan pants, and sandals. And and I gave him a ride up about five miles to the Jackson airport. He didn't tell me any gloom and doom or anything. He was very quiet.
 
-But, but as he- I let him out at the airport, I said, “You know, do you have- you know, what you need to, to, for- you know, you don't have any baggage?” And he looked at me and he had these really piercing blue eyes, and he said, "I have everything I need right here." And in his hand, he was holding a Bible, and that was that was strange. I mean, I'm not-
+But, but as he- I let him out at the airport, I said, “You know, do you have- you know, what you need to, to, for- you know, you don't have any baggage?” And he looked at me and he had these really piercing blue eyes, and he said, "I have everything I need right here." And in his hand, he was holding a Bible, and that was strange. I mean, I'm not-
 
 [01:09:09] Art Bell:  
 Hitchhikers. All right, well, I, I certainly-
@@ -756,13 +756,13 @@ I don't know. I I still would feel a little more comfortable, I guess, with the 
 Well, and, and then there's one other aspect that we haven't touched on yet with the near-death experiences. And they're not told, Michael. They're rarely told, but there are people who have near-death experiences that don't involve the light. They don't involve a good experience. In fact, just the opposite. They involve something very frightening, Michael.
 
 [01:11:58] Michael H. Brown:  
-That's right, that's right. And, and, and what do they see? They, when they have these experiences in that tunnel, instead of seeing an angel of light, they they see demonic faces and beast-like claws heading towards them, and they usually come back and change their lives. Matter of fact, there's- I just read a book that's out now about a woman who had an experience that seemed like very close to hell. So there are positive and negative experiences after life, just like there are during life.
+That's right, that's right. And what do they see? They, when they have these experiences in that tunnel, instead of seeing an angel of light, they they see demonic faces and beast-like claws heading towards them, and they usually come back and change their lives. Matter of fact, there's- I just read a book that's out now about a woman who had an experience that seemed like very close to hell. So there are positive and negative experiences after life, just like there are during life.
 
 [01:12:28] Art Bell:  
 Isn't that a little like the experience you had with that dream?
 
 [01:12:32] Michael H. Brown:  
-Well, in the way of being a conversional experience, I would say yes. I, I, I felt that even though I was my- even though I wasn't involved in any evil in the way of- I was a reporter reporting on the mafia, and I had done some investigating, like I said, into psychic phenomena, which is now now they call it New Age. You know, even though I wasn't involved in that stuff myself, I was, I was close enough that I think that I was- the situation was becoming dangerous for me on a spiritual scale, and I think that's why I talk about it now, even a dozen years later.
+Well, in the way of being a conversional experience, I would say yes. I felt that even though I was my- even though I wasn't involved in any evil in the way of- I was a reporter reporting on the mafia, and I had done some investigating, like I said, into psychic phenomena, which is now now they call it New Age. You know, even though I wasn't involved in that stuff myself, I was close enough that I think that I was- the situation was becoming dangerous for me on a spiritual scale, and I think that's why I talk about it now, even a dozen years later.
 
 [01:13:13] Art Bell:  
 Some of it was rubbing off on you.
@@ -1125,7 +1125,7 @@ It does, but as you mentioned, of course, it takes with it innocence -
 As all chastisement does.
 
 [01:44:15] Art Bell:  
-Here's the fax. My wife has been following the apparitions for some time now. She receives something called the Blue Letter that reports on what Mary has revealed to the visionaries. Right. Since she began appearing, the message has been to pray, pray, pray, especially as a family. Let's see, as a family. I'm sorry. Recently, she revealed to the visionaries that people have been responding to her plea for prayer, praying, fasting, and penance, and have some in in in some way alleviated or decreased the degree of one of the seven secrets which have been revealed to the visionaries. So, I guess suggesting there has been progress.
+Here's the fax. My wife has been following the apparitions for some time now. She receives something called the Blue Letter that reports on what Mary has revealed to the visionaries. Right. Since she began appearing, the message has been to pray, pray, pray, especially as a family. Let's see, as a family. I'm sorry. Recently, she revealed to the visionaries that people have been responding to her plea for prayer, praying, fasting, and penance, and have some in some way alleviated or decreased the degree of one of the seven secrets which have been revealed to the visionaries. So, I guess suggesting there has been progress.
 
 [01:44:57] Michael H. Brown:  
 That's - I think that that's true in some regard. At least things have been postponed. Now that seventh secret at Medjugorje, was it the seventh or eighth that was lessened? There occurred - that's been reported now several years back. So again, pointing out that these can be conditional prophecies.
@@ -1217,7 +1217,7 @@ Yeah. And anyway, what I'm calling about is that I personally I feel that I've h
 
 One was when I was 11 years old. It was in December of '69. It only lasted for a short time, but it was after a church service. By the way, I'm my background is Lutheran. That's not to say to say that I'm a particularly good Lutheran, but you know I've always taken it seriously.
 
-But the the second time that it happened was in January of '93. And earlier in that day, I was I was in my university. I'm a graduate student, and anyhow, I talked. We we were talking in class about the possibility of supernatural events being considered in histories, and anyhow, I I did I mentioned about Medjugorje that this was something that you you had to take seriously. Not that I was any expert on it, but I knew a little bit about it. You know, particularly the fact that there were predictions of a war, and of course this was in Bosnia, and we all know what happened there.
+But the the second time that it happened was in January of '93. And earlier in that day, I was in my university. I'm a graduate student, and anyhow, I talked. We we were talking in class about the possibility of supernatural events being considered in histories, and anyhow, I I did I mentioned about Medjugorje that this was something that you you had to take seriously. Not that I was any expert on it, but I knew a little bit about it. You know, particularly the fact that there were predictions of a war, and of course this was in Bosnia, and we all know what happened there.
 
 So anyhow, I remember at the at the point that I started talking about that, there was a certain feeling of warmth that that I felt within myself. And later on, when I came back home from from class, I felt very I really did feel like there was an angelic presence, incredible feeling of warmth, love, peacefulness, and it stayed with me for, I would say, over an hour, and after that, after that, I actually ended up writing a beautiful poem, which was published in a local publication, which had quite a bit of, what you might call, subtle religious imagery. But at any rate, I just basically wanted to come out of the closet and say that yeah, this is for real.
 
@@ -1229,7 +1229,7 @@ Well, of course, you know, as you know, with a fax machine and telephones and TV
 
 But it certainly it certainly seems as if this much I can tell you with Marian apparitions, apparitions of the Virgin Mary. There, I've spoken in the last two and a half years in 108, last count, 108 cities, and everywhere I go, I run into people who are having experiences like your other caller, or even stronger experiences, visually seeing things, or or hearing hearing prophecy. And so we didn't. I know that I didn't hear this three years ago, or four years ago, or ten years ago, so something is definitely going on.
 
-Like you said, if nothing else, you can sense it. And and if you talk to bishops and priests, they'll tell you that they've been around for a long time and they've never seen anything, anything approaching this. So I think I think there's an objective reason to think that it is increasing tremendously in frequency and intensity. And and I hope we heed the reason for this whole episode.
+Like you said, if nothing else, you can sense it. And and if you talk to bishops and priests, they'll tell you that they've been around for a long time and they've never seen anything, anything approaching this. So I think there's an objective reason to think that it is increasing tremendously in frequency and intensity. And and I hope we heed the reason for this whole episode.
 
 [01:55:11] Art Bell:  
 All right, you don't have to answer this. I'm going to try to pin you to the wall a little bit here. Given no change in course, and I mean no change in course, and I don't think there's going to be one. I guess I'm pessimistic here. How long do you think we have before there is a major event?
@@ -1533,7 +1533,7 @@ Okay, well, listen. I just wanted to, you know, let everyone out there know. You
 well, is that why you're leaving?
 
 [02:25:19] Caller 14:  
-Yeah, and I got to say this: there's one person I really would like to say a special thanks to out here is Rollye James who got pulled off the air. I got the pleasure to meet the lady of the integrity of you, sir. And there's not too many people like you and Rollye out there, and I just like to say, Art, it's been a real privilege to talk to the one person in this in this country that that is still on the air that that that has the integrity that you do, and
+Yeah, and I got to say this: there's one person I really would like to say a special thanks to out here is Rollye James who got pulled off the air. I got the pleasure to meet the lady of the integrity of you, sir. And there's not too many people like you and Rollye out there, and I just like to say, Art, it's been a real privilege to talk to the one person in this in this country that that is still on the air that has the integrity that you do, and
 
 [02:25:54] Art Bell:  
 very kind of you. All right, listen to me now. When you get to Austin, it is indeed KFON. There, 1490 on the dial.

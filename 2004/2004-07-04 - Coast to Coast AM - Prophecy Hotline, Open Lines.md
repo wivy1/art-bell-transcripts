@@ -1753,10 +1753,10 @@ Well, that's certainly possible if the Spratlys don't pan out for them.
 And but I believe the they're going to want to have an occupation or want to get more of Iraq for themselves on, yeah, June 1st, 2005.
 
 [01:52:21] Art Bell:  
-Got it. Well, one thing's for sure: China increasingly needs large amounts of oil. I mean, the trucks and the cars in China now, and this was years ago when I was there, just astounding. So the need for oil is going to go right through the roof now. How do you? How do these things? You know, how do they manifest to you?
+Got it. Well, one thing's for sure: China increasingly needs large amounts of oil. I mean, the trucks and the cars in China now, and this was years ago when I was there, just astounding. So the need for oil is going to go right through the roof. Now, how do these things, you know, how do they manifest to you?
 
 [01:52:45] Caller 26 (Norton):  
-That's an odd question, but well, it's not an odd question, but I have an odd answer. I'm schizophrenic, and I use algorithms using the numbers three, six, and nine and twelve through different things, such as the Bible. I'm glad the gal mentioned it previously, newspapers and things of this nature.
+That's an odd question. Well, it's not an odd question, but I have an odd answer. I'm schizophrenic, and I use algorithms using the numbers three, six, and nine and twelve through different things, such as the Bible. I'm glad the gal mentioned it previously, newspapers and things of this nature.
 
 [01:53:05] Art Bell:  
 Huh. All right. Well, ask and you shall receive. There you go. So, thank you very much.

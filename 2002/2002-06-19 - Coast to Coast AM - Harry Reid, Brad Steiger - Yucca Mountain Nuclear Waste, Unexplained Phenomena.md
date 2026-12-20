@@ -56,13 +56,13 @@ So Time Magazine has gone into a review as to what money President Bush took in 
 What are the options? What else could be done besides sending it out here to us?
 
 [00:09:42] Harry Reid:  
-Let me say two things. First of all, these nuclear utilities, which have spent in the last three years $30 million lobbying Congress, getting campaign contributions, flying people to Las Vegas to take them up to Yucca Mountain for two hours and put them up here for three or four days, what what what we have found is that they say, well, we we have to have it in one spot, so bring it to Nevada. Well, that's so ridiculous. Of the approximately 110 generating facilities we have in America today, you're never going to get rid of the nuclear waste because they continue generating it. So, so to say, there's only going to be one spot is simply illogical. What do you do with it? Leave it where it is. That's what they're doing in various places around America today. Calvert Cliffs outside Boston. They're putting it in what they call dry cask storage containers. The scientists say it would be safe there for a hundred years. It's cheap. It would be easier to secure it there than trying to haul it. Each one of these containers would weigh 135 tons. It would take 100,000 truckloads, 20,000 train loads. That's 120,000 targets of opportunity for terrorists. So leave it where it is. It would be safe. It would be secure, and you wouldn't have to worry about transporting it.
+Let me say two things. First of all, these nuclear utilities, which have spent in the last three years $30 million lobbying Congress, getting campaign contributions, flying people to Las Vegas to take them up to Yucca Mountain for two hours and put them up here for three or four days, what we have found is that they say, well, we we have to have it in one spot, so bring it to Nevada. Well, that's so ridiculous. Of the approximately 110 generating facilities we have in America today, you're never going to get rid of the nuclear waste because they continue generating it. So, so to say, there's only going to be one spot is simply illogical. What do you do with it? Leave it where it is. That's what they're doing in various places around America today. Calvert Cliffs outside Boston. They're putting it in what they call dry cask storage containers. The scientists say it would be safe there for a hundred years. It's cheap. It would be easier to secure it there than trying to haul it. Each one of these containers would weigh 135 tons. It would take 100,000 truckloads, 20,000 train loads. That's 120,000 targets of opportunity for terrorists. So leave it where it is. It would be safe. It would be secure, and you wouldn't have to worry about transporting it.
 
 [00:11:02] Art Bell:  
 And that is a solution for at least the next hundred years. And of course, we're always looking to technology to save our butts somehow. So maybe by then we'd figure something out. Is that the idea?
 
 [00:11:12] Harry Reid:  
-That's absolutely right. We've made progress. Remember, this act that they're trying to put the stuff in Nevada based upon is 20 years old. A lot of things have happened in that 20 years. The only thing that hasn't happened is the Department of Energy, the the bureaucrats down in the bowels, the Department of Energy. There may be administrations change, but the bureaucrats don't, and they have been they have been pell mell toward fulfilling that 1982 act, which by now is antiquated.
+That's absolutely right. We've made progress. Remember, this act that they're trying to put the stuff in Nevada based upon is 20 years old. A lot of things have happened in that 20 years. The only thing that hasn't happened is the Department of Energy, the bureaucrats down in the bowels, the Department of Energy. There may be administrations change, but the bureaucrats don't, and they have been they have been pell mell toward fulfilling that 1982 act, which by now is antiquated.
 
 [00:11:42] Art Bell:  
 All right. Well, let's try this angle, Senator. You know, obviously, a lot of people listening all over the country are saying to themselves, Ah, well, screw Nevada, just like the bill said. Maybe people should understand across the country with regard to this issue how it might be even more unsafe for them than it would be for Nevadans. In other words, the the getting of it, the transportation of it, is the risky part, or at least as risky as getting it here, isn't it?
@@ -185,7 +185,7 @@ Senator, I know that we're right up against a half hour break here. Are you able
 I'll be happy to.
 
 [00:23:25] Art Bell:  
-Good, good. Senator Harry Reid, our senator, my senator here in Nevada, and we're talking about all sorts of things. I guess ethics in government. Maybe we'll even talk a little bit about soft money and whether that signature really, really will go on the bill, and and whether it'll be a smile or a frown as he signs. I'm Art Bell. This is Coast to Coast AM.
+Good, good. Senator Harry Reid, our senator, my senator here in Nevada, and we're talking about all sorts of things. I guess ethics in government. Maybe we'll even talk a little bit about soft money and whether that signature really, really will go on the bill, and whether it'll be a smile or a frown as he signs. I'm Art Bell. This is Coast to Coast AM.
 
 [00:23:47] Art Bell:  
 All right, here from I presume home is the amazing Brad Steiger. Hi, Brad.
@@ -194,10 +194,10 @@ All right, here from I presume home is the amazing Brad Steiger. Hi, Brad.
 Hello, Art. I appreciate that thunderclap every time you mention my name. I feel like I'm in Young Frankenstein.
 
 [00:24:05] Art Bell:  
-Well, in some ways, Brad. On my program, in the last few days, actually, that's that's how current all of this is. I've been getting these remarkable, incredible stories about people who have seen. I had a police officer send me a story that I read on Friday. He and his partner saw this ball of light first-a smaller ball that moved around. But you know, they had responded to an alarm that was going off in a building, and small ball moved around. They they thought how odd, oddest thing they had ever seen in their life, and they were sitting there still conversing, waiting for the alarm to reset, which they do finally, and this giant ball appears with what the officer described as a almost monkey-looking, like simian-looking being inside of it, and this thing was floating, and I read this story on the air, and then all of a sudden I started getting all these calls from people who have seen similar things that that are floating, some of them with what would appear to be something or another inside them. There's the famous story about the ranch in Utah and what they once saw there, you know that that ranch that Bob Bigelow has, right, and you know they had scientists who watched a creature come out of what appeared to be sort of a hole that formed in midair. They did this with night vision equipment. What the what the hell do you suppose all this might be?
+Well, in some ways, Brad. On my program, in the last few days, actually, that's that's how current all of this is. I've been getting these remarkable, incredible stories about people who have seen. I had a police officer send me a story that I read on Friday. He and his partner saw this ball of light first-a smaller ball that moved around. But you know, they had responded to an alarm that was going off in a building, and small ball moved around. They they thought how odd, oddest thing they had ever seen in their life, and they were sitting there still conversing, waiting for the alarm to reset, which they do finally, and this giant ball appears with what the officer described as a almost monkey-looking, like simian-looking being inside of it, and this thing was floating, and I read this story on the air, and then all of a sudden I started getting all these calls from people who have seen similar things that that are floating, some of them with what would appear to be something or another inside them. There's the famous story about the ranch in Utah and what they once saw there, you know that that ranch that Bob Bigelow has, right, and you know they had scientists who watched a creature come out of what appeared to be sort of a hole that formed in midair. They did this with night vision equipment. What the hell do you suppose all this might be?
 
 [00:25:46] Brad Steiger:  
-I don't know, but it certainly, as you say, these things go in waves because I certainly, in the last month or so, have been getting these reports and people, yeah, saying, "What is it? What is it?" I've you know I've had an encounter personally with with these and had well one of my best-selling books is the result of an entity that came out of a greenish ball of light.
+I don't know, but it certainly, as you say, these things go in waves because I certainly, in the last month or so, have been getting these reports and people, yeah, saying, "What is it? What is it?" I've you know I've had an encounter personally with these and had well one of my best-selling books is the result of an entity that came out of a greenish ball of light.
 
 [00:26:20] Art Bell:  
 Yeah, there you are.
@@ -269,7 +269,7 @@ Oh, and the credentials of the people who have been sharing these stories with m
 Well, I know.
 
 [00:28:52] Brad Steiger:  
-I mean, again, you know, not that we're we're slighting anybody. Neither you nor I would do that. But I mean, I'm hearing from highly credentialed people, and and they don't want their names known.
+I mean, again, you know, not that we're we're slighting anybody. Neither you nor I would do that. But I mean, I'm hearing from highly credentialed people, and they don't want their names known.
 
 [00:29:03] Art Bell:  
 I know.
@@ -299,7 +299,7 @@ Well, of course it does.
 You know, it's kind of a lightning point for this. Yeah, it's the catalyst. So you're going to hear about it here first, and then elsewhere. So we both began getting news of this at about the same time.
 
 [00:30:02] Brad Steiger:  
-About the same time, yeah, about the same time. And here again, then this is obviously now another cycle, because these things come in cycles. Whatever we're talking about, it comes in a cycle. I've been getting a lot of reports, and this is strange, you know. Here again, of a ghost in a plaid shirt, blue jeans, and like work boots, showing up in bedrooms, showing up when people are hunting. They get a tap on the shoulder. Here's this fellow. They see it out again, a blond kind of nice-looking guy, and they see him for just a flash, and he's gone. Now again, that has to be some kind of symbol that has to be some kind of archetype that someone call them. I call them the other because I don't know what to call them. But the other is obviously communicating that particular image right now. The the glowing ball. I am convinced is a means of transportation, or maybe the entity itself as the entity really looks.
+About the same time, yeah, about the same time. And here again, then this is obviously now another cycle, because these things come in cycles. Whatever we're talking about, it comes in a cycle. I've been getting a lot of reports, and this is strange, you know. Here again, of a ghost in a plaid shirt, blue jeans, and like work boots, showing up in bedrooms, showing up when people are hunting. They get a tap on the shoulder. Here's this fellow. They see it out again, a blond kind of nice-looking guy, and they see him for just a flash, and he's gone. Now again, that has to be some kind of symbol that has to be some kind of archetype that someone call them. I call them the other because I don't know what to call them. But the other is obviously communicating that particular image right now. The glowing ball. I am convinced is a means of transportation, or maybe the entity itself as the entity really looks.
 
 [00:31:06] Art Bell:  
 All right, well that tears it. Hold on, just one sec. Let me read this to you. Here it comes. Art, you know, I've kicked the idea around for years about telling you my story. I've decided to do so only because I know you will enjoy it and maybe share it with some of your friends. Let me start out by saying that I spent a total of twenty years in law enforcement, nineteen in Washington State and about seven months in Alaska North Slope. I now work for private industry following the September 11 attacks, I've seen many strange things, most of which were explainable, with one major exception. I was patrol sergeant with the Issaquah Police Department. There we are, folks, Issaquah in Washington. At the time of this event, and I do mean an event, because of the impact it had on me and the way that I looked at the supernatural, I can't tell you the exact day. But it was a cool evening back in 1989. I was supervising two other officers on this particular night. A call was received by our dispatcher about 2:00 hours from one of the alarm companies, advising of an intrusion alarm at a store in the Gilman Village complex. This complex is made up of dozens of old homes, which were moved to a central location in Issaquah and turned into exclusive little shops and wood walkways. I used to walk through this complex during my night patrols for exercise. That is until this incident. I responded along with most of the patrolmen, and we checked the exterior of the building, found it to be secure. The alarm reset itself, which is normal. The other officer and myself stood in a parking lot about fifty feet away from the building, talked about various things. Midway through a sentence, I was stopped cold by a very intense white ball of light making its way across the outer wall of the building that we had just checked out. The ball was about the size of a softball and went from left to right just under the eaves of the second-story building. We both looked at each other, puzzled about what we had just seen. The light was too bright and perfectly round for it to be from an artificial source. We talked about what we had observed and looked around for any possible source. We both shrugged it off as a small mystery and continued on with our previous conversation. Within approximately five minutes of the original event, a ball of light, approximately three to four feet in diameter, slowly moved across the bottom of the building. However, inside the ball was what I describe as the monkey man. It truly looked like the shadow of an upright monkey-like creature walking inside the ball. It was another five minutes before either one of us could talk. We never discovered the source of this amazing sight, and I'm not sure that I really wanted to. We did not speak about it for a number of weeks to anyone, but it did become general knowledge within the department, and of course, the Monkey Man became the source of numerous ribbing for years after. And he instructs me to please go ahead and read this on the air. His first name is Randy, and I will omit his last name. That's his story, Brad, and that set off a night of "Hey, I've seen one of those too" type things.
@@ -395,7 +395,7 @@ What the contemporary revelatory experience: how they or whomever, how a higher 
 Well, give me some of it. I mean, what exactly? What are the motivations for not appearing, you know, in the famous White House lawn on the famous White House South Lawn or whatever, but conveying the information rather in the manner in which it is apparently conveyed, you know. So what? Why?
 
 [00:42:15] Brad Steiger:  
-Well, okay, this has a a snapper ending to it.
+Well, okay, this has a snapper ending to it.
 
 [00:42:19] Art Bell:  
 Sure,
@@ -452,13 +452,13 @@ It's much more than that, and it is getting through. I say, from my perspective,
 Yep.
 
 [00:46:37] Brad Steiger:  
-And and I remain a cockeyed optimist. Now I I you know even even metaphysical writers get the blues, and and sometimes I say you know exactly what you're saying, but then I look at the broader picture and I look. We couldn't even have been having this conversation over the radio when I wrote that book.
+And and I remain a cockeyed optimist. Now I I you know even even metaphysical writers get the blues, and sometimes I say you know exactly what you're saying, but then I look at the broader picture and I look. We couldn't even have been having this conversation over the radio when I wrote that book.
 
 [00:46:56] Art Bell:  
 I'm sure not.
 
 [00:46:57] Brad Steiger:  
-See, and I mean, look how far we've come in that. People are out there. You get the emails. I get the emails. I get the letters. You get the letters. It is making a difference. But you know, I've really stopped. I I said to lecture audiences ten years ago, that I had resigned as caretaker of the universe,
+See, and I mean, look how far we've come in that. People are out there. You get the emails. I get the emails. I get the letters. You get the letters. It is making a difference. But you know, I've really stopped. I said to lecture audiences ten years ago, that I had resigned as caretaker of the universe,
 
 [00:47:18] Brad Steiger:  
 And, you know, I see now that it's where each of us-we each have to make that choice-and it's for us as individuals to have that goal.
@@ -470,7 +470,7 @@ And maybe the greater society will always turn a deaf ear. Maybe that's the way 
 Right. But still, that's the central.
 
 [00:47:47] Brad Steiger:  
-Yeah, yeah. I mean, I'm saying that very very simply. You know, that we are just more than physical beings, and that we have a spirit, and that a contact with a higher intelligence. There is someone out there who cares, and and interacts with us.
+Yeah, yeah. I mean, I'm saying that very very simply. You know, that we are just more than physical beings, and that we have a spirit, and that a contact with a higher intelligence. There is someone out there who cares, and interacts with us.
 
 [00:48:03] Art Bell:  
 There is increasing evidence, Brad, with a city about 2,200 feet under the water off the coast of Cuba, and boy, I'll tell you, I could just rattle them off around the world. All these discoveries being made, that civilization may have been here before, and I mean even perhaps some sort of technological civilization, and then even before that and before that, in other words, a man or beings like men could have come and gone on this planet many times. This evidence is roundly pretty much being ignored.
@@ -608,7 +608,7 @@ Yeah, yeah, the possibility that there's some link-up, and that some of these sk
 Did anything like this, Brad, survive the Great Flood? In other words, there were the Nephilim, and God was very upset about all that, and flooded everything. Noah took off of you know what was left that was clean that could reproduce, and you know that whole story. Right. So how would the giants have survived?
 
 [00:57:45] Brad Steiger:  
-Well, there again, I'm glad you brought that up because we have to distinguish the the Nephilim would be the the Godmen or or the demigods. That they again, people have made the association there with extraterrestrials. They saw the daughters of men that they were fair, and and you're familiar, and I think most of our listeners are with that. The Rephaim are the physical giants. Nephilim, when they produced, reproduced with Earth women, they produced men of great renown, which may be you know whether it's psychic abilities or great powers. But the Rephaim then are the Anakim and the Hittite and and those tribes of giants. Now Goliath was a Gittite, and there were five brothers in that family, and they were about nine to ten feet tall. They hired themselves out as mercenaries, and that's why they're fighting with the Philistines at this particular time. And the great encounter when the little shepherd boy comes with his with his sling. So, we show Alex shows in the special what may be the grave of Goliath, and he does a marvelous job of tracing that. In addition to our participation, of course, you've got Zecharia Sitchin and Erich von Däniken, Jim Marrs, and and several other people lending their expertise, and a very fascinating doctor, Dr. Carl Baugh, who has created a biosphere that he believes would simulate atmospheric conditions at the time of the great reptiles or when this giant species could have existed.
+Well, there again, I'm glad you brought that up because we have to distinguish the Nephilim would be the the Godmen or or the demigods. That they again, people have made the association there with extraterrestrials. They saw the daughters of men that they were fair, and you're familiar, and I think most of our listeners are with that. The Rephaim are the physical giants. Nephilim, when they produced, reproduced with Earth women, they produced men of great renown, which may be you know whether it's psychic abilities or great powers. But the Rephaim then are the Anakim and the Hittite and those tribes of giants. Now Goliath was a Gittite, and there were five brothers in that family, and they were about nine to ten feet tall. They hired themselves out as mercenaries, and that's why they're fighting with the Philistines at this particular time. And the great encounter when the little shepherd boy comes with his with his sling. So, we show Alex shows in the special what may be the grave of Goliath, and he does a marvelous job of tracing that. In addition to our participation, of course, you've got Zecharia Sitchin and Erich von Däniken, Jim Marrs, and and several other people lending their expertise, and a very fascinating doctor, Dr. Carl Baugh, who has created a biosphere that he believes would simulate atmospheric conditions at the time of the great reptiles or when this giant species could have existed.
 
 [00:59:38] Art Bell:  
 Right.
@@ -653,7 +653,7 @@ But,
 But I think that's very fascinating. I think it's very intriguing research.
 
 [01:00:54] Art Bell:  
-I do too, and and certainly a richer oxygen mixture would have been needed.
+I do too, and certainly a richer oxygen mixture would have been needed.
 
 [01:00:59] Brad Steiger:  
 Yeah. Mm-hmm.
@@ -665,7 +665,7 @@ Probably a more tropical, probably much more moisture, and as you point out, the
 So I mean, could we really have a Jurassic Park today? Could we have these huge Tyrannosaurus rex and so forth running around in our present atmospheric conditions? Probably not, or they would still be here. Now, again, there is another mystery: what wiped out the dinosaurs? And of course, you can hear endless debate. You know, was it an asteroid shower, was it a comet, or did they just outlive their time on the great stage? These footprints we're talking about, though, of giants predate. They would be in the age of amphibians rather than the giant reptiles. Of course, now they argue there might have been giant mammals. You know, early warm-blooded rather than cold-blooded. So, so many of our great sacred cows that we have cherished are being demolished.
 
 [01:02:01] Art Bell:  
-Maybe all baloney. Speaking of speaking of outliving your environment, you know, there have been a couple of interesting stories that I've been covering heavily lately. One of them is the collapse of the Larsen Ice Shelf in in Antarctica, which was incredible. I I don't know if you've seen the photographs from satellite yet of it, but the collapse of Larsen B was astounding. Just all this ice kaboom, shattered in 30 days. Now Larsen C is unstable, and at the North Pole, the Navy just gave us a report saying they expect there will be a full sea. There will be no more ice at the North Pole. It's we've already in the last decade or two eliminated 40 percent of the ice at the North Pole, and they say there will be a new ocean there. That and so things are really changing rapidly, and I wonder if we're not in the process of perhaps outliving our own environmental change.
+Maybe all baloney. Speaking of outliving your environment, you know, there have been a couple of interesting stories that I've been covering heavily lately. One of them is the collapse of the Larsen Ice Shelf in in Antarctica, which was incredible. I I don't know if you've seen the photographs from satellite yet of it, but the collapse of Larsen B was astounding. Just all this ice kaboom, shattered in 30 days. Now Larsen C is unstable, and at the North Pole, the Navy just gave us a report saying they expect there will be a full sea. There will be no more ice at the North Pole. It's we've already in the last decade or two eliminated 40 percent of the ice at the North Pole, and they say there will be a new ocean there. That and so things are really changing rapidly, and I wonder if we're not in the process of perhaps outliving our own environmental change.
 
 [01:03:02] Brad Steiger:  
 Well, you know, we have to concede that we are the only species that can self-destruct. I mean, and there's no guarantee that we will not go the way of the dodo bird if we're not careful.
@@ -686,7 +686,7 @@ That's right.
 They deny it now. So many things put up on the shelf have just sort of registered as, well, we can't figure it out. Don't know what it is. Doesn't fit into our paradigm. So out, out you go.
 
 [01:03:46] Brad Steiger:  
-Out it goes. It never existed. Well, again, with the giants, I started collecting this material in the 60s, and I'm sitting here now. I have at least 10 pages, single spaced, of where gigantic skeletons, skeletons of giants, have been found. Which, of course, would not make good radio to sit and read it. But again, I'm just continually, and and I know you raised it before. Why don't we know more about these?
+Out it goes. It never existed. Well, again, with the giants, I started collecting this material in the 60s, and I'm sitting here now. I have at least 10 pages, single spaced, of where gigantic skeletons, skeletons of giants, have been found. Which, of course, would not make good radio to sit and read it. But again, I'm just continually, and I know you raised it before. Why don't we know more about these?
 
 [01:04:19] Art Bell:  
 Well, yeah, wouldn't there, for example, no matter how it came down, wouldn't not there, for example, have been probably some period of time where giants met what is now, or was relative of modern man. In other words, where both existed at the same time.
@@ -755,7 +755,7 @@ Well, then would you say that it would be fair to say that to at least shake you
 Well, but again, certainly the creationists, with their discovery of the giant tracks and so forth, they surely recognize, or at least the ones I've corresponded with, the existence of giants. I think the point you're making, Art, is that they're not going to push it back beyond six or seven thousand years.
 
 [01:09:06] Art Bell:  
-That's right, and and here's all the evidence. It goes back.
+That's right, and here's all the evidence. It goes back.
 
 [01:09:09] Brad Steiger:  
 Right, right, right. And there again, a person has to make his choice. You know, can you see a compromise? Can you see a way of rectifying the physical evidence with your spiritual beliefs? Because that's that's what they would be. So you have the physical and the material. You have the spiritual and the non-material. Does it make a difference if if you if you really destroys your faith? You know, then goodness me, you know, from my perspective, it doesn't, and it never has.
@@ -971,7 +971,7 @@ Yeah, that's right. But it's all connected. All connected. And now
 You can't separate it.
 
 [01:19:00] Art Bell:  
-And now, well, you know, I I talk to the remote viewers. I think they probably navigate in a source of non locality. I think that all kinds of things may exist in this non locality, and everything exists in this non locality. So a single source may be absolutely true in the end. Do you think? And I ask you, I've asked you this over many programs, that the veil is lifting or thinning, or that more and more of this appears to be going on, and we're headed some towards some sort of a revelation-like event.
+And now, well, you know, I talk to the remote viewers. I think they probably navigate in a source of non locality. I think that all kinds of things may exist in this non locality, and everything exists in this non locality. So a single source may be absolutely true in the end. Do you think? And I ask you, I've asked you this over many programs, that the veil is lifting or thinning, or that more and more of this appears to be going on, and we're headed some towards some sort of a revelation-like event.
 
 [01:19:38] Brad Steiger:  
 You've asked me that many, many times, as you said, and I think my answer has been a little different each time. This time, I'm going to say, I, to me, the evidence is extraordinarily firm that the veil is becoming exceedingly thin, and I think we are in a cycle where phenomena. People are having such incredible experiences. People who didn't dream of having them, who even scoffed at them, are having profound spiritual, metaphysical experiences. I think the veil is becoming very very thin, and now you're going to ask what I think that means, and I think it's the fact that the seen and unseen world, or the shadow world as I call it, with the shadow people, is becoming more and more visible, and I think it's not just happening. See, before it was happening to people of a certain sensitivity, a certain rapport.
@@ -1124,7 +1124,7 @@ Exceedingly cautious.
 And you'd probably end up getting beaten to death.
 
 [01:26:56] Brad Steiger:  
-Well, I I wouldn't care for that.
+Well, I wouldn't care for that.
 
 [01:27:00] Art Bell:  
 All right. Well, you know, in the coming hour, I'm sure we're going to get some calls on this, on the giants, on the subject of the giants, and perhaps also on these these balls of light and energy and whatever in these openings that continually appear.
@@ -1187,7 +1187,7 @@ Yeah, yeah, yeah. And my, I remember my father explaining to me that you know th
 Not that it was just some abnormal growth, but that it was actually a residual tail. Yeah, yeah, right. Big difference there.
 
 [01:29:45] Brad Steiger:  
-That's that's why when I see these you know giants and and I and we have in our collection a photograph of the skeletons and you know the tail buttons and so forth, I I accept that you know this was part of the evolutionary structure for at least some of the humanid and hominid species, and then the big thing is, did it all just disappear? Did did you know the various hominid species, or some say they couldn't possibly have interbred, and then others say, well, of course they did.
+That's that's why when I see these you know giants and and I and we have in our collection a photograph of the skeletons and you know the tail buttons and so forth, I accept that you know this was part of the evolutionary structure for at least some of the humanid and hominid species, and then the big thing is, did it all just disappear? Did did you know the various hominid species, or some say they couldn't possibly have interbred, and then others say, well, of course they did.
 
 [01:30:20] Art Bell:  
 My guest is Brad Steiger, and as I mentioned a moment ago, if you have any stories in this arena, we want to hear from you tonight. And it's kind of a continuation of last week when we were talking about this and or the Giants. We're open for business. Phone lines next with Brad Steiger. I'm Art Bell. This is Coast to Coast AM.
@@ -1351,7 +1351,7 @@ Absolutely.
 But but that is a strange phenomena that that really can't be replicated in the laboratory that I know of. That scientists have been studying seriously, or at least recently, they used to scoff at it, but now it's happened enough. It's come into airplanes. It does seem to be able to go through windows.
 
 [01:38:57] Art Bell:  
-Oh, here's one for you, Brad. There is a scientist I heard Whitley interviewing the scientist on Dreamland, and he has now proven that what are called plasma balls, which exist in the atmosphere, inexplicably are able to maintain or even increase their strength in the atmosphere. Now, whatever would create something like this, in the normal law of physics stuff, you would explain. You you would imagine would diminish with time, but they have actually proven in the lab that these plasma balls, whatever they are, are able to either maintain their size or increase in size, and there's nothing to explain that.
+Oh, here's one for you, Brad. There is a scientist I heard Whitley interviewing the scientist on Dreamland, and he has now proven that what are called plasma balls, which exist in the atmosphere, inexplicably are able to maintain or even increase their strength in the atmosphere. Now, whatever would create something like this, in the normal law of physics stuff, you would explain. You would imagine would diminish with time, but they have actually proven in the lab that these plasma balls, whatever they are, are able to either maintain their size or increase in size, and there's nothing to explain that.
 
 [01:39:40] Brad Steiger:  
 No. So we have a natural phenomenon which is very difficult to explain at this moment in space and time, and then we have what I think we are believing and conceding is a spiritual phenomena.
@@ -1423,7 +1423,7 @@ Well, the extra nipple thing is quite apart from the other things we're discussi
 Maybe when I was little, I don't remember. But nothing lately. Right.
 
 [01:42:21] Brad Steiger:  
-But but again, this extraordinary, and what it means, the vestigial tail. We know that many evolutionists believe that at one time our evolving species did have tails, but I I don't know of any of the greater apes or monkeys or or any of our hominid cousins who have rows of nipples, other than you know dogs and cats and that type?
+But but again, this extraordinary, and what it means, the vestigial tail. We know that many evolutionists believe that at one time our evolving species did have tails, but I don't know of any of the greater apes or monkeys or any of our hominid cousins who have rows of nipples, other than you know dogs and cats and that type?
 
 [01:42:50] Art Bell:  
 Please, by all means, send the photograph.
@@ -1614,7 +1614,7 @@ Yeah, I will send it again.
 All right. That's probably why I didn't get it before because it didn't come through as an attachment.
 
 [01:49:56] Caller 5 (John):  
-What what's really strange is the way he he made this. It's like he totally constructed it from car parts. He took these batteries and mounted them in like, I can't even describe. You'll know when you see the picture. But like his first experiments was was turning it with a hand crank, and then he went to like compressed air. The structure of the tower had a built-in metal pipe that you could tell that was for compressed air that he disassembled before he died.
+What what's really strange is the way he made this. It's like he totally constructed it from car parts. He took these batteries and mounted them in like, I can't even describe. You'll know when you see the picture. But like his first experiments was was turning it with a hand crank, and then he went to like compressed air. The structure of the tower had a built-in metal pipe that you could tell that was for compressed air that he disassembled before he died.
 
 [01:50:25] Brad Steiger:  
 Fascinating. Really strange.
@@ -1704,7 +1704,7 @@ Yeah, that tower is his main. That's where he did all his stuff.
 Did I say we just saw a documentary? Probably two weeks ago.
 
 [01:52:24] Caller 5 (John):  
-You go there right now. You could go there to homestead. You can go there right now. I mean, you can go and it's there right now. It's sitting right there. Nobody talks about it. I can't believe it. I've been, I've been dying to tell people about it.
+You go there right now. You could go there to homestead. You can go there right now. I mean, you can go and it's there right now. It's sitting right there. Nobody talks about it. I can't believe it. I've been dying to tell people about it.
 
 [01:52:38] Art Bell:  
 All right. Well, I'll tell you what. As we speak, it's winging its way toward my webmaster right now. I just did that as the two of you were chatting.
@@ -1764,7 +1764,7 @@ That's a very interesting question and I can't give a complete answer to that. I
 That would be that would that'd be plenty for DNA, wouldn't it?
 
 [01:56:27] Brad Steiger:  
-Yeah, it would. It would. And I I hope that someone is doing that as we speak. But I certainly will follow through on that.
+Yeah, it would. It would. And I hope that someone is doing that as we speak. But I certainly will follow through on that.
 
 [01:56:36] Art Bell:  
 You know this man who we just talked to, who took the picture at Coral Castle. Yes. Well, we live in an amazing electronic age. Even though I couldn't bring the picture up, I renamed it, brought it up, got it going, and sent it to Keith. And Keith has it on the website right now.
@@ -1815,10 +1815,10 @@ Oh yes.
 Beings.
 
 [01:58:04] Brad Steiger:  
-Well, that's been sort of the basis of the. I've written 22 books on UFOs now, and each one looks at the UFO mystery from a little different angle, because I think that's how complex it is. And what Art and I did in *The Source* was kind of try to tie a lot of things together. But the reptilian, I've said for years now that. we could very well be dealing with an terrestrial or extraterrestrial reptilian species. They could have in their world or even in our planet, because we've had enough time on our planet for more than one evolution of a superior species. So I was really excited when I saw some of the research of of two Canadian scientists who, and I've used this illustration. I had a drawing made of what a reptile or what a dinosaur man would look like, and it's for all the world Spinosaurus, Which had a flexible thumb, for all the world is is what people are describing when they're having UFO encounters with what is euphemistically known as the greys at this time. Yeah, and I've I felt this since the 60s when I participated a number of hypnotic regressions of abductees and contactees.
+Well, that's been sort of the basis of the. I've written 22 books on UFOs now, and each one looks at the UFO mystery from a little different angle, because I think that's how complex it is. And what Art and I did in *The Source* was kind of try to tie a lot of things together. But the reptilian, I've said for years now that. we could very well be dealing with an terrestrial or extraterrestrial reptilian species. They could have in their world or even in our planet, because we've had enough time on our planet for more than one evolution of a superior species. So I was really excited when I saw some of the research of two Canadian scientists who, and I've used this illustration. I had a drawing made of what a reptile or what a dinosaur man would look like, and it's for all the world Spinosaurus, Which had a flexible thumb, for all the world is is what people are describing when they're having UFO encounters with what is euphemistically known as the greys at this time. Yeah, and I've I felt this since the 60s when I participated a number of hypnotic regressions of abductees and contactees.
 
 [01:59:39] Art Bell:  
-You have revised your view of the the relative danger of UFOs and those who inhabit them or pilot them or whatever.
+You have revised your view of the relative danger of UFOs and those who inhabit them or pilot them or whatever.
 
 [01:59:49] Brad Steiger:  
 Well, at that time, again, that was not the title I chose. It was simply indicating that one should be very cautious in approaching UFOs and cautious in dealing with the entire mystery because it could be hazardous to your health.
@@ -1881,7 +1881,7 @@ It should have been.
 All right, west of the Rockies. You're on the air with Brad Steiger and Art Bell. Good morning.
 
 [02:02:36] Caller 8 (Michael):  
-Good morning, Art and Steiger. How you doing? This is really an honor. You know, I've been listening to you for almost ten years now. This is Michael in Phoenix. Yes, Michael. And you know the the the main question that I have right now for both of you, if I could address both of you, is Art and Rod, what influence do you think that these extraterrestrials these these beings that are not of our of our space and time, what do you think that they're doing? You know, how much are they influencing our destiny, and and especially our evolution, our genetic evolution, which which might you know bring to to mind the question, why do we have different races of human beings, and and where are we going in evolution, and and
+Good morning, Art and Steiger. How you doing? This is really an honor. You know, I've been listening to you for almost ten years now. This is Michael in Phoenix. Yes, Michael. And you know the main question that I have right now for both of you, if I could address both of you, is Art and Rod, what influence do you think that these extraterrestrials these these beings that are not of our space and time, what do you think that they're doing? You know, how much are they influencing our destiny, and especially our evolution, our genetic evolution, which which might you know bring to mind the question, why do we have different races of human beings, and where are we going in evolution, and and
 
 [02:03:30] Art Bell:  
 I well, I I mean that's a lot to answer. Yeah. How are they influencing us? In a way, we answered that toward the beginning of the program, or just after the beginning of the program, in that we are more than just physical beings and connected to more, but that's that's a pretty non-specific.
@@ -1978,7 +1978,7 @@ So Time Magazine has gone into a review as to what money President Bush took in 
 What are the options? What else could be done besides sending it out here to us.
 
 [02:12:46] Harry Reid:  
-Let me say two things. First of all, these nuclear utilities, which have spent in the last three years $30 million lobbying Congress, giving campaign contributions, flying people to Las Vegas to take them up to Yucca Mountain for two hours and put them up here for three or four days. What what what we have found is that they say, well, we we have to have it in one spot, so bring it to Nevada. Well, that's so ridiculous. Of the of the approximately 110 generating facilities we have in America today, you're never going to get rid of the nuclear waste because they continue generating it. So so so to say, there's only going to be one spot is simply illogical. What do you do with it? Leave it where it is. That's what they're doing in various places around America today. Calvert Cliffs outside Boston, they're putting it in what they call dry cask storage containers. Scientists say it would be safe there for a hundred years. It's cheap. It would be easier to secure it there than trying to haul it. Each one of these containers would weigh 135 tons. It would take a hundred thousand truckloads, twenty thousand train loads. That's 120,000 targets of opportunity for terrorists. So leave it where it is. It would be safe. It would be secure, and you wouldn't have to worry about transporting it.
+Let me say two things. First of all, these nuclear utilities, which have spent in the last three years $30 million lobbying Congress, giving campaign contributions, flying people to Las Vegas to take them up to Yucca Mountain for two hours and put them up here for three or four days. What we have found is that they say, well, we we have to have it in one spot, so bring it to Nevada. Well, that's so ridiculous. Of the of the approximately 110 generating facilities we have in America today, you're never going to get rid of the nuclear waste because they continue generating it. So so so to say, there's only going to be one spot is simply illogical. What do you do with it? Leave it where it is. That's what they're doing in various places around America today. Calvert Cliffs outside Boston, they're putting it in what they call dry cask storage containers. Scientists say it would be safe there for a hundred years. It's cheap. It would be easier to secure it there than trying to haul it. Each one of these containers would weigh 135 tons. It would take a hundred thousand truckloads, twenty thousand train loads. That's 120,000 targets of opportunity for terrorists. So leave it where it is. It would be safe. It would be secure, and you wouldn't have to worry about transporting it.
 
 [02:14:05] Art Bell:  
 And that is a solution for at least the next hundred years. And of course, we're always looking to technology to save our butts somehow. So maybe by then we'd figure something out. Is that the idea?
@@ -2086,7 +2086,7 @@ I don't think that's asking too much. We're asking who he met with, when he met 
 Senator. We all know what politics is, and you get down to Nevada's votes, and they became, as you pointed out, really important. So they came here and they made a, they told a lie. Have you ever been put in a position yourself, and you know, in a fight for re-election, where it came down to something like that? I mean, just having to tell somebody a bold-faced lie to to get the last few votes.
 
 [02:25:07] Harry Reid:  
-Yeah, you can't do that. Now, there are times when you don't, when when a person doesn't ask the right question, you know, you don't volunteer things, volunteer things that may not be in your interest. But you never lie. You never hide the truth. You know, I think that that people, Ronald Reagan, as an example, there are a lot of things I disagreed with him politically, but I always felt that he was a person who told it the way it was.
+Yeah, you can't do that. Now, there are times when you don't, when a person doesn't ask the right question, you know, you don't volunteer things, volunteer things that may not be in your interest. But you never lie. You never hide the truth. You know, I think that that people, Ronald Reagan, as an example, there are a lot of things I disagreed with him politically, but I always felt that he was a person who told it the way it was.
 
 [02:25:35] Art Bell:  
 He did,
@@ -2139,19 +2139,19 @@ Yes
 There are a number of other programs there's something that from that a number of Russian scientists have developed I met with them and my science advisor last week in Washington they there is a product called thorium there's thorium every place it's like it's almost as as is available as sand on the beach, and they believe through using thorium, you can also get rid of a lot of the bad things in nuclear waste.
 
 [02:31:38] Art Bell:  
-What about power in America, Senator? Our nuclear power plants, which already were sort of on the the line of being financially viable, they really weren't all that financially viable. Now face an additional expense because they're going to have to be guarded. The security of nuclear plants is going to have to go way up because they're obvious targets. So doesn't that make nuclear plants, new ones, for example, all the less viable?
+What about power in America, Senator? Our nuclear power plants, which already were sort of on the line of being financially viable, they really weren't all that financially viable. Now face an additional expense because they're going to have to be guarded. The security of nuclear plants is going to have to go way up because they're obvious targets. So doesn't that make nuclear plants, new ones, for example, all the less viable?
 
 [02:32:03] Harry Reid:  
-I don't think America is going to build any new nuclear plants. That we haven't built one in almost 25 years, and there are none on the drawing boards. The reason for that is Three Mile Island and a number of other problems, not the least of which is the nuclear waste. But the problem with security existed before September 11. We now are focusing on it as we should. As I indicated earlier in your program, Ed Markey, longtime congressman from Massachusetts, is very, very concerned about what the nuclear power plants are doing when they hire people. They do they hire somebody and then run the background check, which takes 30 to 45 days. During that 30 to 45 days, someone could get a complete layout of the plant. They could be a terrorist while they're there and do some bad things. I I have joined with Joe Lieberman and Hillary Clinton, and I think I shouldn't mention another person's name because I may be wrong. We have a Republican working with us. I see all the names. Again, I don't know who it is, and I don't want to embarrass the person.
+I don't think America is going to build any new nuclear plants. That we haven't built one in almost 25 years, and there are none on the drawing boards. The reason for that is Three Mile Island and a number of other problems, not the least of which is the nuclear waste. But the problem with security existed before September 11. We now are focusing on it as we should. As I indicated earlier in your program, Ed Markey, longtime congressman from Massachusetts, is very, very concerned about what the nuclear power plants are doing when they hire people. They do they hire somebody and then run the background check, which takes 30 to 45 days. During that 30 to 45 days, someone could get a complete layout of the plant. They could be a terrorist while they're there and do some bad things. I have joined with Joe Lieberman and Hillary Clinton, and I think I shouldn't mention another person's name because I may be wrong. We have a Republican working with us. I see all the names. Again, I don't know who it is, and I don't want to embarrass the person.
 
 [02:33:06] Harry Reid:  
-But the four of us have called for doing something about the security force that guards all these plants. There should be standardized rules. We might want to, if we if we believe that it's important that there be federal rules and regulations for the employees that check your baggage, shouldn't there also be federal rules and regulations for people that are watching over nuclear power plants?
+But the four of us have called for doing something about the security force that guards all these plants. There should be standardized rules. We might want to, if we believe that it's important that there be federal rules and regulations for the employees that check your baggage, shouldn't there also be federal rules and regulations for people that are watching over nuclear power plants?
 
 [02:33:29] Art Bell:  
 Absolutely. I I had a report from one of our science reporters that one truck driver was able to just drive right onto the property of a nuclear plant while there was nobody at the guard shack. Incredible, but true.
 
 [02:33:43] Harry Reid:  
-Yeah, and and and for someone to say we've never had a nuclear accident-that's poppycock. We just all we know is just a matter four months ago on the Utah-Nevada border at Wendover, they said, "What is this leaking out of this truck?" And the truck driver said, "Well, I'm hauling low-level nuclear waste, so that's all it can be." So we've had that experience. We had also a few months ago the tunnel outside of Baltimore that caught fire. As you know, that that that tunnel was locked up for one week, almost shut down the city of Baltimore. There could have been a nuclear waste train in there. Luckily, there wasn't. But we cannot haul this stuff. I repeat, a hundred thousand truckloads plus twenty thousand trainloads, it can't happen safely.
+Yeah, and for someone to say we've never had a nuclear accident-that's poppycock. We just all we know is just a matter four months ago on the Utah-Nevada border at Wendover, they said, "What is this leaking out of this truck?" And the truck driver said, "Well, I'm hauling low-level nuclear waste, so that's all it can be." So we've had that experience. We had also a few months ago the tunnel outside of Baltimore that caught fire. As you know, that that that tunnel was locked up for one week, almost shut down the city of Baltimore. There could have been a nuclear waste train in there. Luckily, there wasn't. But we cannot haul this stuff. I repeat, a hundred thousand truckloads plus twenty thousand trainloads, it can't happen safely.
 
 [02:34:32] Art Bell:  
 Well, it's all about power. We need power, and that's why they built the nuclear plants. Now, and
@@ -2163,7 +2163,7 @@ I didn't answer your question. I should do a better job of that. First of all, A
 Wow.
 
 [02:34:59] Harry Reid:  
-We can't produce. We America can't produce our way out of it. But what we can do is conserve our way out of it. We can can really do a much better job of producing on the three percent that we do have. We there are many things we can do. We have an energy bill that's on the Senate floor. when we get back, we worked on already 13 days. We can do some things there. We but we we need to make sure that we increase the fuel efficiency of vehicles. We need to make sure that we develop. Nevada is the Saudi Arabia of geothermal.
+We can't produce. We America can't produce our way out of it. But what we can do is conserve our way out of it. We can really do a much better job of producing on the three percent that we do have. We there are many things we can do. We have an energy bill that's on the Senate floor. when we get back, we worked on already 13 days. We can do some things there. We but we we need to make sure that we increase the fuel efficiency of vehicles. We need to make sure that we develop. Nevada is the Saudi Arabia of geothermal.
 
 [02:35:31] Art Bell:  
 It sure is.
@@ -2184,16 +2184,16 @@ Well, I hope we can get there because it is a race, and if we lose it, some awfu
 Well, and not only to our economy, but I think also, I don't think it's just an accident that almost, I shouldn't say all children-that's an exaggeration-but many, many children in America today have respiratory problems. Asthma is so bad now in America, and it's because of the air. What other reason would it be?
 
 [02:37:50] Art Bell:  
-Well, on on many days you live near it. You know, you can drive toward Henderson or Las Vegas, and it's like many other American cities, maybe a little worse, and is just you don't recognize the fact that there should be blue sky up there.
+Well, on many days you live near it. You know, you can drive toward Henderson or Las Vegas, and it's like many other American cities, maybe a little worse, and is just you don't recognize the fact that there should be blue sky up there.
 
 [02:38:02] Harry Reid:  
-Or when I come back to Nevada, you know, I I commute from Searchlight to Vegas, and then of course fly to Reno.
+Or when I come back to Nevada, you know, I commute from Searchlight to Vegas, and then of course fly to Reno.
 
 [02:38:08] Harry Reid:  
 I did want to say, and I'm you know I'm not promoting any of your products, but I'm going to make a call tomorrow to this radio, I need a good radio out here because you know that we depend a lot on radio in Searchlight. So I'm glad glad I listened for no other reason than to get that number for the radio.
 
 [02:38:24] Art Bell:  
-There you go. Well, all right. I I guess everybody. What can we do? I guess the next question is, what can everybody do across country that's worried about what's happening? What can we do?
+There you go. Well, all right. I guess everybody. What can we do? I guess the next question is, what can everybody do across country that's worried about what's happening? What can we do?
 
 [02:38:38] Harry Reid:  
 Art, I'm so glad you asked that question. What people can do, as I said, House of Representatives, we can't. We can't. The lobbyists, they take as far as this issue, they control that. But in the Senate, it's not the case. And people within the sound of our voices, if they would contact the senators in their states and simply with a letter, phone call to their office, they do not allow nuclear waste to be transported across my state. Whether they're calling from Wyoming, whether calling from Colorado, Arizona, wherever it might be, we need help. We need help with senators, and we're very, very close to winning this issue. This would truly be a victory for the American people because we are underdogs. We are being outspent. We, the state of Nevada, finally appropriated the money to allow us to try to respond a little bit, and the businessmen in Nevada also came up with some money so we could hire some lobbyists to help us. You know, I am sorry to report that we had a difficult time finding somebody because the nuclear power industry literally had hired everybody a very, very large sums of money.
@@ -2241,7 +2241,7 @@ What kind of influence is that on you?
 I think it's. I. What else do can we depend on? You know, we're elected to use our best judgment on what we should do, but if people bring to our attention, for example, if if when Chris gives me the mail report every week and I look and I say, "Man, look at the people calling in on nuclear waste," I better take a close look at that. So yes, it does help, and not only that, if there are enough calls coming in, they'll I'll get a message before the week's out. People saying, you know, there's something has to be done about this.
 
 [02:42:08] Art Bell:  
-One last question, switching topics a little bit, the soft money thing. It's going to go to the president. The president is going to sign it. Would you say, with with some hope in the back of his mind, that that it's going to be overturned at the U.S. Supreme Court?
+One last question, switching topics a little bit, the soft money thing. It's going to go to the president. The president is going to sign it. Would you say, with some hope in the back of his mind, that that it's going to be overturned at the U.S. Supreme Court?
 
 [02:42:23] Harry Reid:  
 I think that there are a lot of people who, with reluctance, supported this, voted for it, and certainly the president said that he doesn't like the bill very much, but he's going to sign it. Are hoping that the courts will knock it out. I hope they get a real surprise there. In the early part of last century, Congress passed a law that said you could not use corporate money in federal elections, and that went on until about 12 years ago when the United States Supreme Court said that well, you can't use money in federal elections, but you can give the money to state parties and they can do with that money whatever they want. So take for example the state of Nevada in 1998. There was less than two million people in the state of Nevada. John Ensign spent $10 million. Harry Reid spent $10 million, and there was about $3 million in independent expenditures.
@@ -2253,13 +2253,13 @@ I think that's a little heavy. I think that's a little too much money. I think t
 No, but that is sometimes the way it seems like it works.
 
 [02:43:49] Harry Reid:  
-So I I would hope that this will go through the we we did do a number of things I thought were were pretty good in this legislation we drafted. We said that if one part's knocked out, it's not all knocked out. So if they declare one part of unconstitutional, one small part of it or one big part of it, that doesn't mean it's all unconstitutional.
+So I would hope that this will go through the we we did do a number of things I thought were were pretty good in this legislation we drafted. We said that if one part's knocked out, it's not all knocked out. So if they declare one part of unconstitutional, one small part of it or one big part of it, that doesn't mean it's all unconstitutional.
 
 [02:44:09] Art Bell:  
 Ah, so in other words, it couldn't be struck down across the board.
 
 [02:44:12] Harry Reid:  
-No, we we set it up so that unless they they, unless they struck it all down, and I'm almost positive they won't do that.
+No, we set it up so that unless they they, unless they struck it all down, and I'm almost positive they won't do that.
 
 [02:44:20] Art Bell:  
 So I guess we'll all cross our fingers because that's how the power we were just talking about manifests itself, right?
@@ -2268,7 +2268,7 @@ So I guess we'll all cross our fingers because that's how the power we were just
 Yeah, we need to get back the way when I first started running for federal office in our country, where you went to an individual and said, "Will you help me?" and they either said yes or no, and they were limited what they could give. Their names were published as to what money they gave, what their occupation is, and then pretty soon this corporate money stepped in, and there were all these faceless, nameless people who gave large sums of money to the state Democratic or Republican Party, and that's where all these vicious issue advocacy ads-that's where they came from. That's what the people hate.
 
 [02:45:00] Art Bell:  
-Senator, we're out of time. Thank you, ten million times for coming on, and I hope you get millions of responses to senators on on the issue of the transportation of this stuff because that's where the real danger is.
+Senator, we're out of time. Thank you, ten million times for coming on, and I hope you get millions of responses to senators on the issue of the transportation of this stuff because that's where the real danger is.
 
 [02:45:11] Harry Reid:  
 Thank you very much, Art. I don't get to say this to the rest of the people very often, but we're proud of you in Nevada. Thank you very much.

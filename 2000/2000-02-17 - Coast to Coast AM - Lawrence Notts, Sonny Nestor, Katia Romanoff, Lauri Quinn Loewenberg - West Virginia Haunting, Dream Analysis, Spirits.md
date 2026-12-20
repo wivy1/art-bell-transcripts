@@ -158,7 +158,7 @@ I didn't strike nothing with my right hand.
 Was the pressure still on your left hand?
 
 [00:06:13] Lawrence Notts:  
-It it it released when I grabbed it. It released off my left hand. My left wrist.
+It released when I grabbed it. It released off my left hand. My left wrist.
 
 [00:06:20] Art Bell:  
 All right. It was kind of then. Hello there. I'm here.
@@ -266,7 +266,7 @@ Yes.
 You know Lawrence is telling the truth, don't you?
 
 [00:10:03] Sonny Nestor:  
-Well, yes. Now, at first, I was I was out there with the cracker people. Maybe we traveled together for a while, and he kept talking about it and everything, and I hadn't had any experience, and then and then I did.
+Well, yes. Now, at first, I was out there with the cracker people. Maybe we traveled together for a while, and he kept talking about it and everything, and I hadn't had any experience, and then I did.
 
 [00:10:20] Art Bell:  
 What what happened?
@@ -368,7 +368,7 @@ Well, by the end of it, well, of course I was surprised, but I was also very tir
 Huh.
 
 [00:14:35] Sonny Nestor:  
-Well, but the second time was most recently, probably about two months ago. I was down there, and we we we was watching something. I don't know. I like science fiction. I like action movies, and we was watching something, and I was sitting there, and all of a sudden, in my right nostril, I I jumped up, and Lawrence said, "What's wrong?" And I I I was trying to remove something from my nose, and I know that sounds gross, but do you know those worms? I I guess I don't know if they're in the Western United States or not. They call them a woolly worm. I don't know the scientific name for them, but they often have black on them and different stripes of brown. And they some people say can tell the length of the season.
+Well, but the second time was most recently, probably about two months ago. I was down there, and we was watching something. I don't know. I like science fiction. I like action movies, and we was watching something, and I was sitting there, and all of a sudden, in my right nostril, I I jumped up, and Lawrence said, "What's wrong?" And I I I was trying to remove something from my nose, and I know that sounds gross, but do you know those worms? I I guess I don't know if they're in the Western United States or not. They call them a woolly worm. I don't know the scientific name for them, but they often have black on them and different stripes of brown. And they some people say can tell the length of the season.
 
 [00:15:17] Art Bell:  
 Are you talking about these worms, all little tiny legs, or with no legs at all?
@@ -404,7 +404,7 @@ Yes, and then it just quit. You know, it wasn't something that stayed there beca
 Yeah,
 
 [00:16:43] Sonny Nestor:  
-And this wasn't the normal thing, but that was that was the third occasion, and I, I don't know, and I still wouldn't identify it, and and only last week my girlfriend John she she she wanted to leave early. She got spooked, so we left early, and I I don't know, but
+And this wasn't the normal thing, but that was the third occasion, and I, I don't know, and I still wouldn't identify it, and and only last week my girlfriend John she wanted to leave early. She got spooked, so we left early, and I I don't know, but
 
 [00:17:01] Art Bell:  
 Sounds like Lawrence has lost just about everybody close to him in his life over this thing. Is that? Well,
@@ -512,7 +512,7 @@ Yeah, it messed with her.
 This this gal was living with in the house with you as your
 
 [00:25:24] Lawrence Notts:  
-House. She was she was living here beside me, and and she was over here a lot of the time, but that thing messed with her. She, she, she moved out.
+House. She was she was living here beside me, and and she was over here a lot of the time, but that thing messed with her. She moved out.
 
 [00:25:35] Art Bell:  
 What did she say to you? I mean, with her, was it the same thing? I mean, was it rocking her bed? What?
@@ -971,7 +971,7 @@ That was last winter. I finished it last winter.
 Last winter. And still, it happens to you.
 
 [00:52:24] Lawrence Notts:  
-Yeah, I was I was fairly certain that it would go away when whenever I got that graveyard cleaned up, but I,
+Yeah, I was fairly certain that it would go away when whenever I got that graveyard cleaned up, but I,
 
 [00:52:31] Art Bell:  
 But it didn't,
@@ -1091,7 +1091,7 @@ I'm sure one thing is, if you if you wondered whether the Bible was right or not
 All right, my friend, listen. I'll tell you what. I'm going to I'm going to give your number to somebody who can perhaps help you with your permission. I'll do that. All right. Okay. And you see about getting. Don't ever send me the original, but send me a copy of those videotapes. All right.
 
 [00:58:59] Lawrence Notts:  
-Okay. You have you have to pay attention to particular things on to get to know what what it is and when it's coming up and stuff.
+Okay. You have to pay attention to particular things on to get to know what what it is and when it's coming up and stuff.
 
 [00:59:10] Art Bell:  
 That's fine. I can. Your friend said it was mostly boring until it happened. So.
@@ -1109,7 +1109,7 @@ Okay then.
 Okay. Good night.
 
 [01:01:28] Art Bell:  
-If you've been with us over the last hour and a half. You've heard a hell of a story of a haunting in West Virginia. You know, you know. Normally, I I'm so interested in this sort of thing that I would have offered to get on an airplane and go experience it. But what's going on there sounds so awful that I wouldn't do that. Despite curiosity, I'm not that curious. And what this man is going through, this hell, this man is going through. I just I don't know what to say. But maybe one of my guests coming up a little late does, and late gracefully because I wanted to get Lawrence's entire story out, and so Dr. Katia Romanoff, we'll call her Dr. Katia, holds a PhD in parapsychology, metaphysics, and world religion. So she, along with Lauri, who would normally be here talking about dreams, and yes, we'll get to that. But since she's got a PhD in parapsychology, why, obviously, she no doubt is going to have something to say about what you just heard over the last hour and a half. Appropriately so. So I think that's the way we'll open up with the ladies in a moment. That's coming up next. Well, all right. We're going to move forward now. That was some one hell of an hour and a half, I would say. I'm talking to a number of people about this man's situation, and I'm going to have somebody call him specifically who may be able to help out Evelyn Paglini, and she's in touch with us, and maybe by now with him as well. But that's I mean that's some story. I I I don't know that I would stay there. I could that I could have stayed there. On the other hand, I don't know what you do. You build your own house. You have a lot of land there. You inherited the land, and you don't want to leave. Anyway, fortunately, we've got coming up Dr. Katia and Lauri, who ostensibly were here originally to talk about dreams, and we'll get to that because there's some pretty weird stuff going on now in my life that I want to ask about. Actually, that's why I called them, and we set the show up. But they heard at least the last 30 minutes of the last hour and a half.
+If you've been with us over the last hour and a half. You've heard a hell of a story of a haunting in West Virginia. You know, you know. Normally, I I'm so interested in this sort of thing that I would have offered to get on an airplane and go experience it. But what's going on there sounds so awful that I wouldn't do that. Despite curiosity, I'm not that curious. And what this man is going through, this hell, this man is going through. I just I don't know what to say. But maybe one of my guests coming up a little late does, and late gracefully because I wanted to get Lawrence's entire story out, and so Dr. Katia Romanoff, we'll call her Dr. Katia, holds a PhD in parapsychology, metaphysics, and world religion. So she, along with Lauri, who would normally be here talking about dreams, and yes, we'll get to that. But since she's got a PhD in parapsychology, why, obviously, she no doubt is going to have something to say about what you just heard over the last hour and a half. Appropriately so. So I think that's the way we'll open up with the ladies in a moment. That's coming up next. Well, all right. We're going to move forward now. That was some one hell of an hour and a half, I would say. I'm talking to a number of people about this man's situation, and I'm going to have somebody call him specifically who may be able to help out Evelyn Paglini, and she's in touch with us, and maybe by now with him as well. But that's I mean that's some story. I don't know that I would stay there. I could that I could have stayed there. On the other hand, I don't know what you do. You build your own house. You have a lot of land there. You inherited the land, and you don't want to leave. Anyway, fortunately, we've got coming up Dr. Katia and Lauri, who ostensibly were here originally to talk about dreams, and we'll get to that because there's some pretty weird stuff going on now in my life that I want to ask about. Actually, that's why I called them, and we set the show up. But they heard at least the last 30 minutes of the last hour and a half.
 
 [01:04:24] Art Bell:  
 And Dr. Katia, welcome to the program.
@@ -1529,7 +1529,7 @@ No, I'm not. I'm not happy. No.
 Are they literal?
 
 [01:33:29] Art Bell:  
-They're so literal. They're literal down to furnishings in the house. My mom, my dad, my relatives, my brothers, and I don't have brothers, by the way, in real life. I have sisters. I mean, I could go on and on and on and on. So literal that it's got me sitting here jabbering about it to you. That literal, and and and so I've opened up to it. Huh? Well, I don't know if that's a good thing. I don't know that I like dropping into somebody else's life like that. I felt all their, you know, some of their happiness and a lot of their pain. And sure,
+They're so literal. They're literal down to furnishings in the house. My mom, my dad, my relatives, my brothers, and I don't have brothers, by the way, in real life. I have sisters. I mean, I could go on and on and on and on. So literal that it's got me sitting here jabbering about it to you. That literal, and so I've opened up to it. Huh? Well, I don't know if that's a good thing. I don't know that I like dropping into somebody else's life like that. I felt all their, you know, some of their happiness and a lot of their pain. And sure,
 
 [01:34:12] Katia Romanoff:  
 Yeah, you were you were touching all the emotional highs and lows.
@@ -1613,7 +1613,7 @@ Yes. The reason for that is because it was so shocking to me that, of course, I 
 Right. It's always good to discuss a dream with someone. If you if you're not keeping a dream journal, it's good to discuss even non-paranormal dreams. Your normal, run of the mill dreams aren't run of the mill. Every dream has a message. But in your case, you're dealing with past lives here, the whole reincarnation issue. Have you whatever your spiritual tradition is, Art? Have you believed in reincarnation, or are you a disbeliever? So now perhaps these dreams are coming to you to say, "Hey, this is true." I mean, how personally? You know, I told you personally. I I really struggle with reincarnation.
 
 [01:37:29] Art Bell:  
-You're asking me a really, really hard question because I, I, I lean to answer it as best I can. I lean toward the concept of reincarnation. It seems logical to me that a person would. I'll come back to put it simply again and again until they get it right. You know the old schoolhouse earth thing. All of that seems like it's more logical than not to me. But I don't have conclusive enough evidence to say Art Bell believes in reincarnation. I think it's logical.
+You're asking me a really, really hard question because I lean to answer it as best I can. I lean toward the concept of reincarnation. It seems logical to me that a person would. I'll come back to put it simply again and again until they get it right. You know the old schoolhouse earth thing. All of that seems like it's more logical than not to me. But I don't have conclusive enough evidence to say Art Bell believes in reincarnation. I think it's logical.
 
 [01:38:10] Katia Romanoff:  
 It is. It's very, very logical.
@@ -1976,7 +1976,7 @@ Yeah. Well, I wanted to mention the happy part of it to you, and this is not nec
 Right,
 
 [01:58:37] Art Bell:  
-And that that that she has on a couple of occasions awakened me, you know, from that condition, and obviously didn't mention to me at the time that she woke me up because I was bawling or whatever, crying. What's the best way?
+And that she has on a couple of occasions awakened me, you know, from that condition, and obviously didn't mention to me at the time that she woke me up because I was bawling or whatever, crying. What's the best way?
 
 [01:58:53] Katia Romanoff:  
 How do you feel when she awakens you? Do you remember? Do you do you feel any of the emotion?

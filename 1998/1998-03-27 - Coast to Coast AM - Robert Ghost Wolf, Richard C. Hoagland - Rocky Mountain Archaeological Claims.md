@@ -1768,7 +1768,7 @@ Based on the photographs as you see them, sir.
 Uh huh.
 
 [02:53:56] Art Bell:  
-Can you imagine what would happen if we were to give the actual altitude you imagine what would happen?
+Can you imagine what would happen if we were to give the actual altitude and location? Can you imagine what would happen?
 
 [02:54:02] Caller 18:  
 Well, I think that just because of the questions that I've raised, that's why it's imperative that there needs to be some sort of scientific proof or verification. Because, but
