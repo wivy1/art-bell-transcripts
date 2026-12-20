@@ -1361,7 +1361,7 @@ Exciting. My website is www. The Phoenix Lights. Plural. The Phoenix Lights. One
 Www. The Phoenix Lights. Plural. Dot net. Dot net.
 
 [01:35:07] Lynne Kitei:  
-And they can also take a peek at the two-minute trailer of our documentary as well, which I'll talk about in a sec. But I hope it's really changed my life.
+And they can also take a peek at the two-minute trailer of our documentary as well, which I'll talk about in a sec. But it's really changed my life.
 
 [01:35:17] Art Bell:  
 I hope it will not change your site. We bring many of them down, and there's going to be a lot of people headed there right now. All right. So you investigated for a very long time in terms, not only as a witness and somebody taking photography, but as an investigator. So what have you concluded, doctor?

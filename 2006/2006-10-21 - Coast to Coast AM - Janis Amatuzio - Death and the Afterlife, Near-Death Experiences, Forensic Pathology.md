@@ -165,7 +165,7 @@ All right. Well, hold it at those two, and email me the 17 others, or for that m
 Hi, Art. When I was younger, I would use the cloak of invisibility a few times, walking up on a group of people, and I would be there for several minutes, three to five minutes, and then I would make myself known, and they would say things like, "Where'd you come from?"
 
 [00:18:31] Art Bell:  
-All right, stop now. If you really can do that, like the last caller or the previous caller, tell her. Tell everybody. How do you do it?
+All right, Tim, stop now. If you really can do that, like the last caller or the previous caller, tell her. Tell everybody. How do you do it?
 
 [00:18:40] Caller 4:  
 Well, I would just have a mindset that I wouldn't be able to be seen when I walk up on the group of people, and it just worked, I guess.

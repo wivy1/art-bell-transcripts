@@ -1265,7 +1265,7 @@ Wow, that's why skin cancers are up so high. I mean, children in New Zealand-it'
 Yes, sir. And Ed, as far as a remedy for the bird flu, as well as any other kind of flu that I've ever heard of, as well as colds, sore throats, any type of external, it can be applied topically or internal fungi, such as a yeast infection that women suffer from occasionally. 100% pure oil of oregano, essentially oil of oregano, the essential oil at 100% strength, taken sublingually, underneath the tongue, all the way at the back, going directly into the bloodstream, would probably be a very likely preventative against any type of flu if someone was using it once or twice a day.
 
 [02:11:13] Edward A. Dames:  
-I don't know if it's prophylaxis. I will tell you a personal, my personal story. Last early last year, I had pneumonia. I work out. I'm an athlete, and I work out a lot. And I worked out even with pneumonia. I thought I was going to die, but I took this oil of oregano and I drank it for and mixed it with water for about a week before I couldn't stand it anymore. I said that I rather had the pneumonia. Two days later, I was not only cured, I was completely cured of pneumonia.
+I don't know if it's prophylaxis. I will tell you a personal, my personal story. Last early last year, I had pneumonia. I work out. I'm an athlete, and I work out a lot. And I worked out even with pneumonia. I thought I was going to die, but I took this oil of oregano and I drank it for and mixed it with water for about a week before I couldn't stand it anymore. I said that I’d rather have the pneumonia. Two days later, I was not only cured, I was completely cured of pneumonia.
 
 [02:11:42] Art Bell:  
 Check with your doctor before doing anything that you're hearing about here. But Doctor Doom. Absolutely. All right. Let's go to Ray in Gainesville, Florida, who needs to turn his radio down first. Ray, you're on the air with Major Ed Dames.
@@ -1298,7 +1298,7 @@ Well, personal observations. I've been tracking it, measuring it, and also.
 You mean you've been watching the moon, and it just seems to be getting bigger?
 
 [02:13:23] Caller 10 (Ray):  
-Yeah, I know it has an elliptic orbit. Certain times a year, it gets larger. But I've been tracking it for like about five or six years. The planet lined up in 2000. You know, every few thousand years the planets line up, and that's had an effect on it.
+Yeah, I know it has an elliptical orbit. Certain times a year, it gets larger. But I've been tracking it for like about five or six years. The planet lined up in 2000. You know, every few thousand years the planets line up, and that's had an effect on it.
 
 [02:13:36] Edward A. Dames:  
 But also the apparition, of course, changes in size the year to year and month to month. But I don't know about the mass. I think scientists would have detected that. And had the mass changed, our Clementine mission would have been bye bye. The Air Force's NASA's Clementine mission mapping the Moon and spacecraft would be in big trouble. They're very sensitive to gravitational changes.

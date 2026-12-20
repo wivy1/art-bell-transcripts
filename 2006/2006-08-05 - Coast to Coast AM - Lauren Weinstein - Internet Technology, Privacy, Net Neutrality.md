@@ -593,7 +593,7 @@ Well, I think where we are is is that due to various leaks, and people can argue
 Well, that's the way it was.
 
 [01:29:46] Lauren Weinstein:  
-That's the way it was, and the courts are sort of key to that. What's really of concern in these surveillance situations, whether it's this AT&T NSA one, whatever the truth is behind that, there's been another controversy recently where USA Today, you probably remember, put out a story saying that several of the large regional phone companies were providing vast amounts of call record data. Now that's different than the actual contents of calls,
+Yeah, that's the way it was, and the courts are sort of key to that. What's really of concern in these surveillance situations, whether it's this AT&T NSA one, whatever the truth is behind that, there's been another controversy recently where USA Today, you probably remember, put out a story saying that several of the large regional phone companies were providing vast amounts of call record data. Now that's different than the actual contents of calls,
 
 [01:30:17] Art Bell:  
 Right?

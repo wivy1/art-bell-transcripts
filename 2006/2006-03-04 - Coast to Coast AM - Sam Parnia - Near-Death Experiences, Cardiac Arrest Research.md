@@ -1004,10 +1004,10 @@ That's also a good point. Yes, absolutely.
 So it could be a higher percentage, and I would bet that it's a higher percentage than we think. What? Just give us the very brief rundown of what one can expect with an NDE. What is? What are the most widely reported observations of those having an NDE?
 
 [01:27:45] Sam Parnia:  
-So yes, people who come close to death for whatever reason will typically then describe feeling very peaceful, feeling joyous, seeing a bright light, sometimes seeing a tunnel and going through a tunnel towards the light. They may also describe seeing deceased relatives, perhaps a mother or a father, and may also describe seeing a being of light, a being that they describe as being full of compassion, full of love, that sometimes accompanies this person. Sometimes they may describe having a period where they have a flashback, a review of their entire life in a moment, where they sometimes judge their own actions. They see what they had done. They may feel any pain they may have caused other people, and they may experience that at the same
+So yes, people who come close to death for whatever reason will typically then describe feeling very peaceful, feeling joyous, seeing a bright light, sometimes seeing a tunnel and going through a tunnel towards the light. They may also describe seeing deceased relatives, perhaps a mother or a father, and may also describe seeing a being of light, a being that they describe as being full of compassion, full of love, that sometimes accompanies this person. Sometimes they may describe having a period where they have a flashback, a review of their entire life in a moment, where they sometimes judge their own actions. They see what they had done. They may feel any pain they may have caused other people, and they may experience that at the same time.
 
 [01:28:29] Art Bell:  
-One scares me.
+That one scares me.
 
 [01:28:31] Sam Parnia:  
 Yes, yes. Those who've had it say that there was one lady in particular who told me that because of that experience, she's now very aware and very careful because she knows that when she dies, that's what she will experience. If she causes pain unto others, she will experience it herself.

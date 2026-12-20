@@ -381,8 +381,11 @@ Well, okay, Jon. If we don't want to talk about relative motion, because I think
 [00:25:56] Jon the Morgile:  
 Exactly.
 
-[00:25:57] Josh Grindlay:  
-I've heard an argument that you've made. No, I'd love to hear more about your model for the sun. That's very interesting. So what? So the sun is this magical thing that is circling around the Earth. What powers this thing? It's not obviously something that we normally think of as the sun and a star.
+[00:25:57] Jon the Morgile:  
+I've heard an argument that you've made.
+
+[00:25:59] Josh Grindlay:  
+No, I'd love to hear more about your model for the sun. That's very interesting. So what? So the sun is this magical thing that is circling around the Earth. What powers this thing? It's not obviously something that we normally think of as the sun and a star.
 
 [00:26:14] Jon the Morgile:  
 That's a good question, but it's obviously so.
@@ -803,7 +806,7 @@ Sure.
 When you fly,
 
 [00:50:25] Josh Grindlay:  
-Running out of time here, Art, but let's have a few more questions.
+I'm running out of time here, Art, but let's have a few more questions, I guess.
 
 [00:50:27] Art Bell:  
 All right. Well, this is my question. When you fly from Los Angeles to, let us say, Hong Kong, and you measure the distance, that we can do scientifically. I hope Jon believes we can do that scientifically. Do you, Jon?
@@ -1214,7 +1217,7 @@ North Pole.
 It's all something that is very simple physics. I guess I just can't say it to you because you've obviously never taken any basic science.
 
 [01:11:36] Art Bell:  
-Jon also asked why don't we have equal 12-hour days and nights all year round?
+Jon also asks, why don't we have equal 12-hour days and nights all year round?
 
 [01:11:45] Josh Grindlay:  
 And the answer is because we're living on a spinning globe, and we have the Earth's axis. This thing that Jon doesn't seem to understand that we're pointed fixed in space on the celestial sphere, pointing just happened by pure happenstance to be pointing close to, but not precisely at, the direction of a star that we call Polaris. So, because the Earth's axis is tilted with respect to our orbit around the sun, the days and nights, length of the day and the length of the night, change. This is all basic sixth-grade general science that Jon should have learned. I hope you didn't.

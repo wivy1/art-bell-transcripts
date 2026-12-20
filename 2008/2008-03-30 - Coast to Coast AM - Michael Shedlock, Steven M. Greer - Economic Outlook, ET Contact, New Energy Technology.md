@@ -925,7 +925,7 @@ We lost him. Well, actually, I don't overlook that at all. I'm not a particularl
 Well, there is. You know, there is, and I too, I'm about where you are, Doctor. Though I wasn't raised as an atheist, he was about to say, "There's nothing we can do; that God is going to take care of it all." And I would take exception to that. I think-
 
 [02:33:42] Steven M. Greer:  
-Well, I take exception too. You know, I think God works through us, and I think that, you know, as Ben Rich said before he died of cancer, he was head of Lockheed Skunk Works, and he said to members of my team, he said, "You know, there are all these wonders, technologies, and they're locked away in a black box at Lockheed Skunk Works, and it would take an act of God to get them out to benefit humanity before it's too late." And to that, I say, we collectively have to be that act of God.
+Well, I take exception too. You know, I think God works through us, and I think that, you know, as Ben Rich said before he died of cancer, he was head of Lockheed Skunk Works, and he said to members of my team, he said, "You know, there are all these wondrous technologies, and they're locked away in a black box at Lockheed Skunk Works, and it would take an act of God to get them out to benefit humanity before it's too late." And to that, I say, we collectively have to be that act of God.
 
 [02:34:10] Art Bell:  
 Very quickly, Jimmy in Brooklyn, New York.
