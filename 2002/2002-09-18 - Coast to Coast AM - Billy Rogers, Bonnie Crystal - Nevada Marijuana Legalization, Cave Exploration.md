@@ -1285,7 +1285,7 @@ Oh yes.
 And they're drilling a hole, and they've gone down 7.5 miles. But the deepest caves, the deepest natural caves are not quite that deep. They're only a little over a mile deep.
 
 [01:39:52] Art Bell:  
-Mile deep.
+A mile deep.
 
 [01:39:53] Bonnie Crystal:  
 But the nature of the way that caves are formed, there's several different types of cave formations. There's caves that are formed in volcanic rock by volcanoes, and actually, sometimes right in the center of the volcano, you have these giant pits that go down very, very deep. And I've rappelled down into these volcanic pits, and they go real, real deep. And then there are side fissures in the rock where the lava flows down the mountain, and those form what's called lava tubes, and the lava tubes, eventually the lava flows out of them. It's molten, and forms a shell. And some islands in the Pacific, such as Hawaii, and various other volcanic islands, have been totally formed by caves. They are the Hawaiian Islands themselves are totally honeycombed with caves. The lava tubes are what have formed the islands, and you can go through these caves. There's a couple of caves.
