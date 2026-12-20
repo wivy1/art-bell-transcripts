@@ -236,7 +236,7 @@ Yeah, I know. I didn't miss it.
 And what the worst part about the whole thing was the way the governor handled that Francis situation.
 
 [00:35:26] Art Bell:  
-Francis Barwood
+Frances Barwood
 
 [00:35:27] Caller 5:  
 And how many? I mean, it made me sick. I mean, that was so undistinguished. This man should not be a governor. I mean, who got to him?
