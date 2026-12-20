@@ -113,7 +113,7 @@ Oh no, no, a new home can be a new location, a recently built building can be ev
 Okay. All right. Very very interesting. Now, in the past, I've been able to say, "Look, you guys, including at that time, Barbara, don't make money from this." It's an important point, and that always, in the past, was the case. Is it still the case that your organization is not in this for the money?
 
 [00:28:06] Brendan Cook:  
-Never. I mean, we've never done this for money. We still haven't written a book. I mean, we've brought this up in the past. There are so many publishers that have asked us to write a book about, and we just say no.
+Never. I mean, we've never done this for money. We still haven't written a book. I mean, we've brought this up in the past. There are so many publishers that have asked us to write a book about it, and we just say no.
 
 [00:28:22] Art Bell:  
 Remember, guys, we're on Sirius XM, 27 million subscribers. A lot of new listeners are listening right now, so I've got to cover a lot of the basics with you, and this is very important that you're not, you know, gleaning in the bucks from this, shoveling in the money.
@@ -2319,7 +2319,7 @@ It's the boy. There is no tactful way to say this. It is the drowning of a littl
 There it is. I'm not going to play that one again. I, you know, the hearing the voices was very difficult. There was hum in that recording, yeah, which is too bad. Clearly, though, the water that was easy to hear.
 
 [02:41:01] Jimmy Chunga:  
-You know, when we first found that, we listened to it as a group, and not one there wasn't a dry eye in the room.
+You know, when we first found that, we listened to it as a group, and there wasn't a dry eye in the room.
 
 [02:41:10] Brendan Cook:  
 Yeah,
@@ -2651,7 +2651,7 @@ Yeah.
 Have you two heard of out loud EVPs before?
 
 [03:02:32] Jimmy Chunga:  
-Yeah. Oh, yeah. Yeah. A lot of not that rare. We've got well, they're not common. I don't. I wouldn't call them extremely rare, but you know, we've gotten a lot of activity where you can visibly, or I guess audibly, I should say, hear screams or yells or footsteps or investigated a an old hospital out kind of in a small town called Tooele out here in Utah it had just shrieks, a woman just shrieking as though she was being attacked, and it was recorded on audio, but it was also audible to our ear as it was happening.
+Yeah. Oh, yeah. Yeah. A lot of not that rare. We've got well, they're not common. I wouldn't call them extremely rare, but you know, we've gotten a lot of activity where you can visibly, or I guess audibly, I should say, hear screams or yells or footsteps or investigated a an old hospital out kind of in a small town called Tooele out here in Utah it had just shrieks, a woman just shrieking as though she was being attacked, and it was recorded on audio, but it was also audible to our ear as it was happening.
 
 [03:03:15] Art Bell:  
 Okay, Dark Matter, you're on the air with GIS. Hi.

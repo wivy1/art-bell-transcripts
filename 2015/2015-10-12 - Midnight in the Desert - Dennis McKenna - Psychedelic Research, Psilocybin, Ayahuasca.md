@@ -1220,7 +1220,7 @@ It's all about your sensitivity to these things.
 I guess so.
 
 [01:57:39] Dennis McKenna:  
-Right. Like I was a long term smoker for a long time. I smoked a pipe, so maybe I wasn't so prone to it, but one day I just basically quit, and I never really smoked it regularly. But the thing is, for me, when I get into a situation where people are smoking, you know, I'll bum a cigarette, I'll smoke cigarettes. But when I walk away from that, I don't have any cravings. So I'm one of these people that I can do it, but i don't get hooked. You know, knock on wood, right? I mean, hopefully this will continue. But I seem to be not really. I can enjoy it, and yet I'm not dependent.
+Right. Like I was a long term smoker for a long time. I smoked a pipe, so maybe I wasn't so prone to it, but one day I just basically quit, and I never really smoked it regularly. But the thing is, for me, when I get into a situation where people are smoking, you know, I'll bum a cigarette, I'll smoke cigarettes. But when I walk away from that, I don't have any cravings. So I'm one of these people that I can do it, but i don't get hooked. You know, knock on wood, right? I mean, hopefully this will continue. But I seem to be not really. I can enjoy it, and yet I'm not dependent on it.
 
 [01:58:17] Art Bell:  
 To me, that just describes how different we really are.

@@ -1121,7 +1121,7 @@ Sure, I had to show it to others to validate or confirm what was happening. And 
 All right. I guess what I'm asking is, was the methodology affirmed as solid?
 
 [01:39:46] Gregg Braden:  
-Yes, the methodology is solid. The what has never been done, and where the controversy comes from, is we've never mixed science and spirituality or ancient languages and the periodic table of elements together before. That is a very different way of looking.
+Yes, the methodology is solid. The what has never been done, and where the controversy comes from, is we've never mixed science and spirituality or ancient languages and the periodic table of elements together before. That is a very different way of looking at it.
 
 [01:40:06] Art Bell:  
 But from what I understand, you've told me so far, you don't really need the spirituality to come to this conclusion. You come to this scientifically, yes?

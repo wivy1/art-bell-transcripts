@@ -92,7 +92,7 @@ I just wanted to touch on, well, basically a few weeks ago you had a rebroadcast
 That's right.
 
 [00:12:44] Caller 2 (Rob):  
-And if the audience doesn't know what I'm talking about, I urge them to go check.
+And if the audience doesn't know what I'm talking about, I urge them to go check it out.
 
 [00:12:49] Art Bell:  
 I would think the majority of them would. The impact of that was gigantic.

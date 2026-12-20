@@ -70,7 +70,7 @@ Yeah, some of the data as far as a factor of what's going on is the source of th
 Okay. What is the source, Carl?
 
 [00:18:00] Caller 2 (Carl):  
-Energy that reaches the Earth is about 75 trillion watts of energy from the Sun.
+The total energy that reaches the Earth is about 75 trillion watts of energy from the Sun.
 
 [00:18:10] Art Bell:  
 Okay, so you say you're saying the source of global warming is the Sun.

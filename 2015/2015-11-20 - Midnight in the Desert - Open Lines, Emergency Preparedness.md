@@ -154,7 +154,7 @@ Well, kind of sort of. If you Walmart spelled backwards is tram law, and there's
 That, but you carry genetic shame because of it, sir.
 
 [00:21:50] Caller 2:  
-Well, I don't think genetic
+Well, I don't think genetic shame.
 
 [00:21:51] Art Bell:  
 Genetic shame.

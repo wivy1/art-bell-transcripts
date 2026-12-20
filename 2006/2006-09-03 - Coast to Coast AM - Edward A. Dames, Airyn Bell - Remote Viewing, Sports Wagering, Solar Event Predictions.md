@@ -1220,7 +1220,7 @@ Wish I could have. I'm not online.
 It's too. It would be too much to cover. Other than
 
 [02:22:36] Art Bell:  
-Find a library, it'll get you.
+Find a library, it'll get you online.
 
 [02:22:39] Caller 16:  
 Okay, and my other question would be: Is I have a great subject to remote view, and that would be the outcome of this unfortunate war that we're involved in against all these people that want to hurt us. The you know the

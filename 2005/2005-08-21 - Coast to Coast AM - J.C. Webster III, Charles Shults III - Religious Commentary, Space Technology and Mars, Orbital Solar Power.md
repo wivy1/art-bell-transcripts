@@ -1472,7 +1472,7 @@ And other possibilities would be.
 Wouldn't it turn? Wouldn't it turn the landfill into J.C.'s steaming pit of sewage? Actually, heating it up or something.
 
 [00:54:45] Charles Shults III:  
-Funny thought, but actually it wouldn't. Remember, the receiving antenna for this thing would operate in the same way that the shield in the door of your microwave oven does. The signal can't get through it; it's absorbed.
+That's a funny thought, but actually it wouldn't. Remember, the receiving antenna for this thing would operate in the same way that the shield in the door of your microwave oven does. The signal can't get through it; it's absorbed.
 
 [00:54:56] Art Bell:  
 So it would not affect.

@@ -936,7 +936,7 @@ Well, we didn't get them all worked out, and remember that Nixon unilaterally st
 Yeah, yeah, I know, and our ICBMs are pointed into the ocean and stuff. I, you know, maybe we stopped, maybe not. You know, have you seen the size of the black budget?
 
 [01:07:01] Edward A. Dames:  
-Yeah, well, I was part of many black.
+Yeah, well, I was part of many black budgets.
 
 [01:07:04] Art Bell:  
 Well, right, right, a very miniature part considering the billions and billions and billions and tens of billions actually that that go into the black budget. An amazing amount of money.

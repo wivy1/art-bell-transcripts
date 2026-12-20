@@ -1596,7 +1596,7 @@ Yeah. Yeah. Well, that's happened too, but so far
 It wouldn't surprise me as many times as you've experienced that somebody would see you in transport.
 
 [02:47:40] Whitley Strieber:  
-I think that we are all involved in this. I don't think it's. I don't think it's just certain people. I think certain people remember it or are allowed to remember it, but I think it's part of human life. I'm not, you know, the idea that aliens came here recently and started in on us. It doesn't wash with me. I think this is part of what we are,
+I think that we are all involved in this. I don't think it's just certain people. I think certain people remember it or are allowed to remember it, but I think it's part of human life. I'm not, you know, the idea that aliens came here recently and started in on us. It doesn't wash with me. I think this is part of what we are,
 
 [02:48:04] Art Bell:  
 And I think I think so. And I think it goes back since well, when people were writing on rocks, carving on rocks,

@@ -132,7 +132,7 @@ I know. I know. All right, thank you. But you see, I read the forecast for KNYE 
 Yes. Hi. Just wanted to say I call it daylight wasting time.
 
 [00:28:06] Art Bell:  
-Daylight wasting.
+Daylight wasting time.
 
 [00:28:08] Caller 4:  
 I spoke with you a few weeks ago when the GIS was on and was referred to someone that Brendan knows who worked with George Meek.

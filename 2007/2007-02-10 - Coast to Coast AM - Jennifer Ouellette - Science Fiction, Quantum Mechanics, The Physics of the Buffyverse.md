@@ -1237,7 +1237,7 @@ Jennifer, hold it right there. We're at a break. I have to break here. We'll be 
 Here I am. Let me set this up a little. I'm well aware that we're all traveling in time. We're all moving along at exactly the speed of time, right? So we're traveling in time from the present into the future. We're constantly doing that. I'm also aware that if we fire ourselves off in a rocket and go light years out and come back, we have essentially traveled in time. But I'm eternally curious whether, save those two possibilities, time travel will ever be possible. I speak now of a machine with levers and knobs, and probably lots of energy that'll take us backward in time, or into the future. In a moment, we'll ask. Okay, Jennifer, a time machine.
 
 [01:39:55] Jennifer Ouellette:  
-Ah, well, you know I'm as fascinated by time travel as you are, but we're not going to get Doctor Who's TARDIS anytime soon. But I actually do love the idea of being able to travel, you know, back in time. You had talked about, you know, special relativity and how if you travel faster and faster, you can actually travel into the future. Traveling.
+Ah, well, you know I'm as fascinated by time travel as you are, but we're not going to get Doctor Who's TARDIS anytime soon. But I actually do love the idea of being able to travel, you know, back in time. You had talked about, you know, special relativity and how if you travel faster and faster, you can actually travel into the future. Traveling back—
 
 [01:40:19] Art Bell:  
 Do you have a cell phone?
