@@ -1730,10 +1730,10 @@ Well, there was because he was able to describe the minute details of the blood,
 But he saw it all.
 
 [02:17:48] Roger Leir:  
-He saw it all. But you know, again, my quest for going there was the hope of bringing back physical evidence. Right. But just almost as important as physical evidence itself sometimes is reliable eyewitness testimony, so this is a jewel.
+He saw it all. But you know, again, my quest for going there was the hope of bringing back physical evidence. Right. But just almost as important as physical evidence itself sometimes is reliable eyewitness testimony.
 
 [02:18:04] Art Bell:  
-Yeah, first person stuff like this, you betcha. So anyway, he saw the being leave the facility in good condition or in okay condition, satisfactory.
+So this is a jewel. Yeah, first person stuff like this, you betcha. So anyway, he saw the being leave the facility in good condition or in okay condition, satisfactory.
 
 [02:18:15] Roger Leir:  
 Right, with a military contingent. Now we have eyewitness testimony again that says that this being was taken with several adjoining vehicles immediately to another hospital called Humanitas Hospital. Was taken in that hospital, and the following day, three trucks pulled up to the back of the hospital, each looking like the other military trucks, flatbed with a canvas cover and a box, something like a casket, was loaded onto the back of one of these trucks, and this being was placed in it and taken away. So within 24 hours,

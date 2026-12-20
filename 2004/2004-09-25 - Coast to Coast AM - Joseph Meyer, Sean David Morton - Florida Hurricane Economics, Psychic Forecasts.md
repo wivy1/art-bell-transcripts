@@ -978,7 +978,7 @@ There was a rumor on the net. I bet you saw it. The Tortuga, you know, the islan
 
 Any truth to that at all?
 
-[01:10:00] Sean David Morton:  
+[01:10:00] Art Bell:  
 No, they found the island, and apparently things are fairly well. I mean, just fairly well.
 
 [01:10:07] Art Bell:  
