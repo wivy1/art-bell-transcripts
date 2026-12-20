@@ -606,7 +606,7 @@ But the thing is, when if you watch the news conference, which of course I did,
 I did too.
 
 [01:05:49] Kevin D. Randle:  
-You can see the reporters laughing at them.
+You could see the reporters laughing at them.
 
 [01:05:51] Art Bell:  
 I know.

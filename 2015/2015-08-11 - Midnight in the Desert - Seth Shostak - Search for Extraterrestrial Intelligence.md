@@ -478,7 +478,7 @@ Right.
 Right. Think of this carrier, this signal.
 
 [00:43:05] Seth Shostak:  
-You can look at the carrier as it's like a whistle. It's a single tone.
+You could look at the carrier as it's like a whistle. It's a single tone.
 
 [00:43:09] Art Bell:  
 Yes.

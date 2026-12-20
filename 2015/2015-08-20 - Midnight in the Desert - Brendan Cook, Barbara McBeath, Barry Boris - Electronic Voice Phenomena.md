@@ -764,7 +764,7 @@ I know. There was one night we were out in a cemetery, and Brendan fell in an op
 Lovely. An open grave, just great.
 
 [00:39:30] Brendan Cook:  
-Did you said you know stories that you have, even if you don't see a ghost?
+Like I said, you know, the stories that you have, even if you don't see a ghost.
 
 [00:39:34] Art Bell:  
 You really fell in an open grave?

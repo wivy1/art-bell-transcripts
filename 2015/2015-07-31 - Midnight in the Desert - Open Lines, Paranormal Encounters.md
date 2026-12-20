@@ -169,7 +169,7 @@ Right. Well, this was '67, so I don't think the Roswell story came out till '70s
 Oh no, no, it was out in '45.
 
 [00:18:33] Caller 1 (Robert):  
-Oh, okay. Anyway, he told me the story, and he said there were beings involved who were, and these were his exact words: they were four foot, roughly four foot eight inches high, with very thin vertebrae, which suggested they came from somewhere with a gravity less than ours.
+Oh, okay. Anyway, he told me the story, and he said there were beings involved who were, and these are his exact words: they were four foot, roughly four foot eight inches high, with very thin vertebrae, which suggested they came from somewhere with a gravity less than ours.
 
 [00:18:50] Art Bell:  
 Sure.

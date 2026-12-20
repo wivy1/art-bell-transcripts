@@ -1576,7 +1576,7 @@ Oh yes.
 Just to tell you that there's really nothing there that can harm you, other than what you bring along with you to freak you out.
 
 [01:43:09] Art Bell:  
-All right. Well, thank you very much for the call. I really appreciate it. Right. Take care. Let's see. Okay. Let's Well, now let me talk about that fear. A million times I've tried to tell myself, don't be afraid when these things happen. But going back to my most recent experience, you know the shadow guy, didn't work at all. Absolutely didn't work at all. From the first second I saw him, I was absolutely terrified. So somebody's going to have to teach me how, when these things occur, how when a giant triangle appears over you or a shadow guy next to you, you don't be afraid. Instead, you relax and you sort of white light yourself. I think people say, and you know all the rest of it. Let me go overseas somewhere. Will, you're on the air. Hello.
+All right. Well, thank you very much for the call. I really appreciate it. Right. Take care. Let's see. Okay. Let's Well, no, let me talk about that fear. A million times I've tried to tell myself, don't be afraid when these things happen. But going back to my most recent experience, you know the shadow guy, didn't work at all. Absolutely didn't work at all. From the first second I saw him, I was absolutely terrified. So somebody's going to have to teach me how, when these things occur, how when a giant triangle appears over you or a shadow guy next to you, you don't be afraid. Instead, you relax and you sort of white light yourself. I think people say, and you know all the rest of it. Let me go overseas somewhere. Will, you're on the air. Hello.
 
 [01:44:07] Caller 4 (Will):  
 Art Bell.

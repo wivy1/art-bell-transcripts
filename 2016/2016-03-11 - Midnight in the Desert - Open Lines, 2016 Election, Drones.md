@@ -129,7 +129,7 @@ Yes, of course, from the left wing, of course. But it's just, I don't know. I ha
 You see Putin. You see Putin and Trump.
 
 [00:27:47] Caller 2 (Sharky):  
-I do. I really do. Well, I mean, if you think about it, who is the most American of the candidates? Who's the person that matches the most stereotypical idea of an American? About of all the candidates right now, I would say it's Trump, and just in the way that one of the most stereotypical Russians you can think of is Putin. He's the perfect image of Russia. He has massive respect of his people. He unites them all under one cause. And Trump, he seems like he's a bit of a revival of that in America.
+I do. I really do. Well, I mean, if you think about it, who is the most American of the candidates? Who's the person that matches the most stereotypical idea of an American out of all the candidates right now? I would say it's Trump, and just in the way that one of the most stereotypical Russians you can think of is Putin. He's the perfect image of Russia. He has massive respect of his people. He unites them all under one cause. And Trump, he seems like he's a bit of a revival of that in America.
 
 [00:28:16] Art Bell:  
 What about the charge that many are making, that it's a quick trip to another Hitler?

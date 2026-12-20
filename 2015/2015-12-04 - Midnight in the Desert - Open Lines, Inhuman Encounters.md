@@ -823,7 +823,7 @@ Really?
 Oh yeah. The priest. I went with the priest. This was my first time where I actually participated in the exorcism. So I still do. I actually went with the priest, and he taught me how to do it. I was asking him how to do it as we went through. So I learned how to do this. Self. So I've done it for many people since then, and kids can sleep at night after I do my thing.
 
 [00:53:19] Art Bell:  
-No, there you have it. You watch, you learn, you do.
+Well, there you have it. You watch, you learn, you do.
 
 [00:53:23] Caller 9 (Wolfman Mike):  
 Okay, but the real story and everyone wants to hear is about the fireflies. And one time when I was at the farm, it's a tobacco farm on Fort on Lake Erie, and I was walking. Excuse me, I was walking down the path towards an old graveyard. I went past it. I was these fireflies are following me around, and this has happened to me before. And I bring a staff with me out there because there is woods and stuff. So I was walking with a staff, and kind of like Moses, I noticed the fireflies were really building up in one area, so I went over there, and I banged staff on the ground. I said, "Show yourself, spirit of nature."
