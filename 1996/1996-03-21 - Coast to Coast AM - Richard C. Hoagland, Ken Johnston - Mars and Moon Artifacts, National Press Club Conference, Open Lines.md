@@ -232,7 +232,7 @@ And the answer is yes, we did. You have to understand that I had these pictures,
 All right, a fax. “Please ask Ken, and I think you just answered it. If he knew there were artifacts and/or structures or anything anomalous in the photos he possessed before he met Richard?”
 
 [00:24:07] Ken Johnston:  
-Well, the answer I just gave is no. I really didn't have a chance to pay that much attention to it. I guess when when they came over and we started looking at them and they started pointing out some of the features, I was taken back because here I had had them in my possession for well eighteen, twenty some odd years, and really never seriously set out and looked at them. They were just great pictures of the lunar surface as well as orbital shots and the astronauts in them. These were men that I had worked with and knew quite well when I was one of the consultant test pilots with Grumman on the lunar module, and I never considered it there might be something there that I wasn't told to see.
+Well, the answer I just gave is no. I really didn't have a chance to pay that much attention to it. I guess when when they came over and we started looking at them and they started pointing out some of the features, I was taken aback because here I had had them in my possession for well eighteen, twenty some odd years, and really never seriously set out and looked at them. They were just great pictures of the lunar surface as well as orbital shots and the astronauts in them. These were men that I had worked with and knew quite well when I was one of the consultant test pilots with Grumman on the lunar module, and I never considered it there might be something there that I wasn't told to see.
 
 [00:24:45] Art Bell:  
 Hiding in plain sight.
@@ -280,10 +280,10 @@ Well, fair enough, and this is good information, Richard, because a lot of peopl
 Which is crucial, and that's what I've been asking for from the start. Ken mentioned Alex Cook. Alex Cook was there representing, you know, basically Mr. Joe Average. Although I don't think that Alex could be called Average. Would you say, Ken?
 
 [00:28:49] Ken Johnston:  
-No, not at all. He is certainly just a private individual.
+No, not at all. He is certainly just a private individual. He rents his own darkroom.
 
 [00:28:52] Richard C. Hoagland:  
-He represents the best, the brightest of ordinary folk who are properly motivated. Alex is a is a young man. He's going to school, going to university in up north of Seattle. He's married. He has a child, I believe. He attended one of my presentations at the at the University of Washington a couple, three years ago, and he saw this data for the first time. In fact, I think I did that right after Ohio State, and he was so taken with the photographs that he followed my recommendation. He called up NASA. He started ordering frames on a student's budget, and you remember I told you Art that they've now gone up eight hundred percent in price.
+He represents the best and the brightest of ordinary folk who are properly motivated. Alex is a is a young man. He's going to school, going to university in up north of Seattle. He's married. He has a child, I believe. He attended one of my presentations at the at the University of Washington a couple, three years ago, and he saw this data for the first time. In fact, I think I did that right after Ohio State, and he was so taken with the photographs that he followed my recommendation. He called up NASA. He started ordering frames on a student's budget, and you remember I told you Art that they've now gone up eight hundred percent in price.
 
 [00:29:31] Art Bell:  
 Yes, correct.
@@ -295,7 +295,7 @@ So this represented a significant investment of student personal resources. When
 Yes,
 
 [00:30:03] Richard C. Hoagland:  
-And he admitted. I mean, he found it, and he was quite excited because this represented the first confirmation outside of my Goddard source that he provided to me initially that an average person ordering the photograph through NASA could get this frame with this structure. He then proceeded to send me the original negative after he made duplicates and prints and all that. And when we got it and compared it to our own data, we then realized that Alex Cook had made a major step forward in the investigation at that point because his frame, the Cook 4822, contained the first stereo pair of the castle, an image taken a few minutes later showing it had changed the angle and position over the surface, so we can get a 3D stereo comparison with actually how big it is and how far away it is.
+And he admitted. I mean, he found it, and he was quite excited because this represented the first confirmation outside of my Goddard source that had been provided to me initially, that an average person ordering the photograph through NASA could get this frame with this structure. He then proceeded to send me the original negative after he made duplicates and prints and all that. And when we got it and compared it to our own data, we then realized that Alex Cook had made a major step forward in the investigation at that point because his frame, the Cook 4822, contained the first stereo pair of the castle, an image taken a few minutes later showing it had changed the angle and position over the surface, so we can get a 3D stereo comparison with actually how big it is and how far away it is.
 
 [00:30:54] Art Bell:  
 Ken, would you agree with that assessment?
@@ -307,13 +307,10 @@ Oh, absolutely. That was one of the things that the crew did: is they would take
 All right. Since you're the great expert in this area, Ken, how how can one photograph? Or I assumed wrong thing to do, of course, that one photograph would be assigned one number.
 
 [00:31:23] Ken Johnston:  
-Well, that that came as a surprise to me because when we would be looking for specific views of the surface, as well as where lunar rocks and things were located, even stereo pairs had sequential numbering back whenever we were getting the original data. So that was a surprise
-
-[00:31:41] Art Bell:  
-To
+Well, that that came as a surprise to me because when we would be looking for specific views of the surface, as well as where lunar rocks and things were located, even stereo pairs had sequential numbering back whenever we were getting the original data. So that was a surprise to me.
 
 [00:31:41] Richard C. Hoagland:  
-Me. We now have ten different versions of this one crucial frame, and they're all masquerading art under the same frame number. And for that reason alone, there should be a major inquiry. If I have an X amount of dollars in my bank account, and the IRS comes to me and they say, "Wait a minute, Mr. Hoagland, you have X dollars times ten."
+We now have ten different versions of this one crucial frame, and they're all masquerading art under the same frame number. And for that reason alone, there should be a major inquiry. If I have an X amount of dollars in my bank account, and the IRS comes to me and they say, "Wait a minute, Mr. Hoagland, you have X dollars times ten."
 
 [00:32:03] Art Bell:  
 Right.
@@ -553,10 +550,10 @@ Exactly.
 And
 
 [00:51:17] Richard C. Hoagland:  
-Until he is confronted face to face with this photo and asked, "How can you say it's not there when it's there on official release prints that NASA sent all over the world?" And all we've done is go back to the original NASA film and simply turn up the contrast.
+Until he is confronted face to face with this photo and asked, "How can you say it's not there when it's there on official release prints that NASA sent all over the world?" And all we've done is go back to the original NASA film and simply turn up the contrast. That's all we did.
 
 [00:51:34] Art Bell:  
-All right. So we did. Listen to me for a second, Richard. A serious question. This is from me.
+All right. Listen to me for a second, Richard. A serious question. This is from me.
 
 [00:51:40] Richard C. Hoagland:  
 Okay.
@@ -565,10 +562,7 @@ Okay.
 You've been talking about what could and could not be seen according to certain filtering. What do we know about the astronauts' visors?
 
 [00:51:51] Richard C. Hoagland:  
-Good question. Excellent
-
-[00:51:53] Art Bell:  
-Question.
+Good question. Excellent question.
 
 [00:51:54] Richard C. Hoagland:  
 The astronauts' visors were gold, and Ken, correct me at any point where if I'm wrong here. Okay. They were gold-plated, multiple layer of Lexan, which is a very hard plastic, and they had a pull-down gold Lexan covering so that they could filter out ultraviolet light. Now, the first thing I thought of when we got these photographs is, oh my God! I mean, here's the greatest tragedy in history: we send human beings to the moon to explore the moon to find, you know, what no one has found before, and because of the the basic equipment they had, which was a filter that cut out ultraviolet. They missed seeing the most stunning, obvious thing they should have seen, which is these tiered ruins around them made of glass, shining brightly in the ultraviolet.
@@ -817,7 +811,7 @@ Well, on that particular case, this was Apollo 14, and after we had received the
 Yes, sir.
 
 [01:09:03] Ken Johnston:  
-Where the next day I was to check it back out and show it to the rank and file engineers and scientists at at Johnson Space Center. While we were viewing it the second time, and several of my friends sitting next to me, I tell me was telling them, " You can't believe what we saw on the backside of it. Where you see the viewers were approaching the same crater, and we went past the crater. There was nothing there. I stopped the the camera, took the film out to examine it if if anything had been cut out, and there was no evidence of anything being cut out. I told the audience that we were having technical difficulties, put it back in, and finished that afternoon. I ran to Dr. Page at the Lunar Receiving Laboratory and asked him what had happened to the lights and the the outgassing steam we saw, and he kind of grinned, gave a little twinkle in the chuckle. He says there were no lights. There's nothing there, and he walked away. And we were so busy, I didn't get a chance to question him again.
+Where the next day I was to check it back out and show it to the rank and file engineers and scientists at at Johnson Space Center. While we were viewing it the second time, and several of my friends were sitting next to me, I was telling them, "You can't believe what we saw on the backside of the Moon. Wait until you see this view." And as we were approaching the same crater, and we went past the crater. There was nothing there. I stopped the camera, took the film out to examine it, to see if anything had been cut out, and there was no evidence of anything being cut out. I told the audience that we were having technical difficulties, put it back in, and finished that afternoon. I ran to Dr. Page at the Lunar Receiving Laboratory and asked him what had happened to the lights and the the outgassing steam we saw, and he kind of grinned, gave a little twinkle in the chuckle. He says there were no lights. There's nothing there, and he walked away. And we were so busy, I didn't get a chance to question him again.
 
 [01:09:52] Art Bell:  
 See, this is the kind of thing that it seems to me they cannot ignore. Now, during the news conference, Sarah McClendon, I'm well familiar with Sarah, White House reporter, apparently was there, and she asked who constructed these artifacts. Another journalist is wondering why the SETI program appears to be searching for extraterrestrial life, yet ignores this data. That's a damn good question. Spending what, a hundred million dollars? Was SETI or something?

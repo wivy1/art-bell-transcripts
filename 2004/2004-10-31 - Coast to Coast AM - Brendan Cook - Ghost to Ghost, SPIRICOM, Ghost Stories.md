@@ -1046,7 +1046,7 @@ You're absolutely well. There might be some problems. In other words, if you yea
 Yeah, but there's an imprint left behind, especially if you use computers. There's an imprint left behind that can be enhanced.
 
 [01:47:14] Art Bell:  
-Well, I have absolute faith that if somebody were to review the work that produced what we heard in the first hour and twenty minutes or so of the show, and use modern technology, which is what you're talking about, computers and so forth, to enhance it, what we would get would be clear, two-way, real-time communication with the dead. That that that would be awesome. From the high desert in the middle of the night, I'm Art Bell.
+Well, I have absolute faith that if somebody were to review the work that produced what we heard in the first hour and twenty minutes or so of the show, and use modern technology, which is what you're talking about, computers and so forth, to enhance it, what we would get would be clear, two-way, real-time communication with the dead. That would be awesome. From the high desert in the middle of the night, I'm Art Bell.
 
 [01:47:47] Ross Mitchell (recording):  
 Would you pay fifteen cents to hear this show in its entirety? That's the daily charge for StreamLink. Sign up at www.coasttocoastam.com. To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
@@ -1544,7 +1544,13 @@ Oh, that's cold.
 But right now it's around in the 50s. So and we have a lot of rain. You know, we're a rainforest.
 
 [02:24:42] Art Bell:  
-Oh, I know. I know. Most people think Alaska's all eagles. Well, Juneau's you know way down there, the capital and all that.
+Oh, I know. I know. Most people think Alaska's all eagles. Well, Juneau's, you know, way down there.
+
+[02:24:48] Caller 19 (Sandy):  
+Yeah.
+
+[02:24:49] Art Bell:  
+It's the capital and all that.
 
 [02:24:50] Caller 19 (Sandy):  
 And it's right on the ocean, and we get a lot of warm currents.

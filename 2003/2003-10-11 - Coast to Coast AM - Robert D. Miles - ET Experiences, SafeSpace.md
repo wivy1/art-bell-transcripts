@@ -295,7 +295,7 @@ Good evening.
 I was wondering what you would think of organizing a mass thinking on Rush's behalf, like you have done before for other people or things. I know. I'm not sure what you called it, but I remember you doing it.
 
 [00:38:56] Art Bell:  
-Yeah. Okay. I. I'll comment on that. I think that Rush is in good hands with regard to his recovery from narcotic addiction. He's probably going through hell right now, but I think he's in good hands. Professionals, probably the best. You know, Diamolli can afford the best, so that's where he is now. With regard to the use of mass consciousness, I have great reservations about it. And but for the the most very urgent of reasons, I would not do it. And I was rather cavalier early on with my use and experimentation of that that incredible power. And I I I think it may be a power greater than nuclear power. And what we have discovered thus far, the the mass concentration capabilities, I believe, can change the weather, can change the world. But we don't know much, if anything, about the power. You all know about the experiments going on at Princeton. And by the way, I want to have some guests back on that project, which tries to keep a very low profile, so they don't really like to talk about it on the radio or television. But it's an incredibly important subject, one that I have great, great, great reservations and cautions about using. I guess part of the reason for that is because I proved to myself, along with those of you who are here to hear the experiments. That it works. There's no maybes. There's no questions about it. But mass concentration can create rain. Mass concentration can change the weather. Mass concentration can probably do anything. And so its direction is something that I'm I've become extremely cautious about. East of the Rockies, you're on the air. Hi. Hello. Going once. Going twice. Gone. West of the Rockies, you're on the air. Good morning.
+Yeah. Okay. I. I'll comment on that. I think that Rush is in good hands with regard to his recovery from narcotic addiction. He's probably going through hell right now, but I think he's in good hands. Professionals, probably the best. You know, Diamolli can afford the best, so that's where he is now. With regard to the use of mass consciousness, I have great reservations about it. And but for the the most very urgent of reasons, I would not do it. And I was rather cavalier early on with my use and experimentation of that that incredible power. And I think it may be a power greater than nuclear power. And what we have discovered thus far, the the mass concentration capabilities, I believe, can change the weather, can change the world. But we don't know much, if anything, about the power. You all know about the experiments going on at Princeton. And by the way, I want to have some guests back on that project, which tries to keep a very low profile, so they don't really like to talk about it on the radio or television. But it's an incredibly important subject, one that I have great, great, great reservations and cautions about using. I guess part of the reason for that is because I proved to myself, along with those of you who are here to hear the experiments. That it works. There's no maybes. There's no questions about it. But mass concentration can create rain. Mass concentration can change the weather. Mass concentration can probably do anything. And so its direction is something that I'm I've become extremely cautious about. East of the Rockies, you're on the air. Hi. Hello. Going once. Going twice. Gone. West of the Rockies, you're on the air. Good morning.
 
 [00:41:04] Caller 6 (Brian):  
 Hi, it's Brian.
@@ -885,7 +885,7 @@ Like *The Matrix*.
 Yeah, and you know I was there. I think James Redfield in *The Celestine Prophecy* describes different kinds of experiences, and people do describe these things. So I don't think my experience is unique to you know to the planet. So so
 
 [01:12:43] Art Bell:  
-Far it's pretty unique to me. So so so let's get on with this. You went you went to the counter.
+Far it's pretty unique to me. So let's get on with this. You went you went to the counter.
 
 [01:12:49] Robert D. Miles:  
 I went to the counter and I asked and I did what I was told to do. I asked for a ticket on the Jupiter flight.
@@ -1794,7 +1794,7 @@ Now I think I see why they got you because you're a shipbuilder. Makes sense.
 Makes sense.
 
 [02:05:49] Art Bell:  
-So you had experience in the field. So you have more or less been directed to, or would it be the right word, enlisted to build this ship for them, really for us, but but but by their direction,
+So you had experience in the field. So you have more or less been directed to, or would it be the right word, enlisted to build this ship for them, really for us, but by their direction,
 
 [02:06:10] Robert D. Miles:  
 And not only to build it, but during the process of building it, to communicate the information, the knowledge, and the message, which is that people can do this. You know, people can you know can prepare for better times. I mean, I'm not saying that people shouldn't prepare for
@@ -2159,7 +2159,7 @@ And that is human, the human basic need to be curious and to know about things a
 Yeah, yeah, yeah. And none of that. All no, all of that. Just hold it right there. Your point is rock solid, really rock solid. He's right. I said the same kind of thing. I mean, I kept asking you if you were in your, you know, what you would consider to be a fully conscious condition, to which you many times replied, yes. A fully conscious condition would almost demand conversations and questions and intense curiosity and burning curiosity about what was happening to you.
 
 [02:34:56] Robert D. Miles:  
-Well, there's certainly a valid position there, and and and I understand that. You know, sitting back here now after all these years, looking back on it. But what I would invite you to do is to have a similar experience, to be in the presence of this kind of energy and these kind of beings.
+Well, there's certainly a valid position there, and I understand that. You know, sitting back here now after all these years, looking back on it. But what I would invite you to do is to have a similar experience, to be in the presence of this kind of energy and these kind of beings.
 
 [02:35:14] Art Bell:  
 That's a fair answer. In other words, you're saying, but but see, you said that you were so fully conscious. Well, maybe in a way you were, but you had to have been, in order for you to not have the natural curiosity that he was talking about and I I talk about too, you'd have to be under the influence, which I guess you were in a way of this energy. So were you?
@@ -2557,7 +2557,7 @@ You should turn it off. It'll confuse you. You believe you met him, and we don't
 Okay, I met him 20 years ago, and I want to approach the issue about your cynicism about his oh socialism and well,
 
 [02:48:08] Art Bell:  
-The lady called and and and reflected on the fact that it sounded socialist.
+The lady called and reflected on the fact that it sounded socialist.
 
 [02:48:12] Caller 13 (Bruce):  
 That's right. But anyway, I met him in San Diego, and I was living on a boat. I'm also a sailor, and he was a very warm person. And he actually influenced my life by making me a little less cynical about possibilities. And I can fully appreciate his. I don't know about his experience, his extraterrestrial experience, but I do know that he was a very positive person and gave me a vision of hope.

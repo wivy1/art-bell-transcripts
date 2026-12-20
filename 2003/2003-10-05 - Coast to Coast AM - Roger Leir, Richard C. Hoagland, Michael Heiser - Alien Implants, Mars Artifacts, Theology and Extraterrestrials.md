@@ -281,7 +281,7 @@ You'd look like slugs.
 You'd look like slugs.
 
 [00:24:37] Art Bell:  
-So there you have it, ladies and gentlemen. There's the story of of what somebody has to go through to investigate something of this possible magnitude, not a story of one that came out to be extraterrestrial, but nevertheless, that's the kind of thing you've got to go through. So if you've got a sort of a little anomalous something, don't be afraid to get hold of somebody like Dr. Leir or the Bigelow Foundation or somebody who can do the right kind of research, because baby, that's what it takes. Dr. Leir, you have removed implants from people who have been abducted and had things put in them. Are you convinced, doctor? After all, who better to ask than someone who's taken them out? Are you convinced that that that there really are abductions and that things really are being implanted in people? That's that's a straight out question.
+So there you have it, ladies and gentlemen. There's the story of of what somebody has to go through to investigate something of this possible magnitude, not a story of one that came out to be extraterrestrial, but nevertheless, that's the kind of thing you've got to go through. So if you've got a sort of a little anomalous something, don't be afraid to get hold of somebody like Dr. Leir or the Bigelow Foundation or somebody who can do the right kind of research, because baby, that's what it takes. Dr. Leir, you have removed implants from people who have been abducted and had things put in them. Are you convinced, doctor? After all, who better to ask than someone who's taken them out? Are you convinced that there really are abductions and that things really are being implanted in people? That's that's a straight out question.
 
 [00:25:29] Roger Leir:  
 Well, let's take part one. Am I convinced personally there is such a thing as an abduction? Yes, I am. I've been all over the world, and I've talked to people in many, many countries, and the things that they talk about here in the U.S. are the same as what they talk about in South America, or in Israel, or Czechoslovakia. And by the way,
@@ -317,7 +317,7 @@ New Zealand
 And a ninety-four percent match to a sea slug. How did either one of those get into Gary?
 
 [00:27:39] Art Bell:  
-Well, maybe whoever it was who had been conducting the abductions had a sense of humor, and and and you mentioned that it had recognized apparently the towel with the aluminum foil for the footprints. So maybe it just said to its little alien self, "Hey, let's have some fun. Let's drop one of these New Zealand slug claws."
+Well, maybe whoever it was who had been conducting the abductions had a sense of humor, and you mentioned that it had recognized apparently the towel with the aluminum foil for the footprints. So maybe it just said to its little alien self, "Hey, let's have some fun. Let's drop one of these New Zealand slug claws."
 
 [00:28:01] Roger Leir:  
 Or was it something that was on somebody's foot and fell off? I know I discussed this with Whitley, and he verified the fact that a number of different physical evidence cases showed things that were mysteriously there from the sea.
@@ -845,7 +845,7 @@ Now you add some dust, so maybe it's only fifty times, all right? But it's damn 
 Right?
 
 [00:58:38] Richard C. Hoagland:  
-Now if you take a picture, you know, a time exposure, you can obviously make anything look brighter or or or dim depending upon how long you expose it.
+Now if you take a picture, you know, a time exposure, you can obviously make anything look brighter or dim depending upon how long you expose it.
 
 [00:58:47] Art Bell:  
 Can I ask a question?
@@ -2063,7 +2063,7 @@ Yeah, don't worry, they'll show up.
 But if if if people show up and and the tapes sell out and we can get other institutions like Georgetown, I would love to hold this in Washington at Georgetown, because among the people that we could get in the audience would be congressional people and congressional staff people to listen to other real people responding and debating and discussing this third rail of this issue, which is the theological implications of man created only here.
 
 [02:00:59] Art Bell:  
-Well, it may be the first tier, really, because until this gets settled or dealt with in some way or another, it it it potentially is stopping everything. Richard, missions to Mars and a lot other things that I can think about.
+Well, it may be the first tier, really, because until this gets settled or dealt with in some way or another, it potentially is stopping everything. Richard, missions to Mars and a lot other things that I can think about.
 
 [02:01:16] Michael Heiser:  
 I think you know another thing we're trying to offer, just from my perspective, is that look, we're not we don't want to create the impression that Richard and I or anybody else on the panel agree in toto. We we do agree. I think in principle that hey, we want to know. We want the truth to be known. The people do have a right to know. From my side, it's I'm thinking. Look, you know this can theism can bear the weight of this. All right. It's on the one hand, you're correct, Art, that there will be a lot of people who will not bother to think. Well, welcome to the world of theology. I mean, this is this is just the way it is. You know, Richard's accustomed to uphill battles, trying to get people to think about these things. You know, in in his line of
@@ -2081,7 +2081,7 @@ Most people would prefer not to think. What makes this audience and Art differen
 Yes, yes, and many of them. Many of them, when I take the positions I'm taking, and I am taking a position here because I want you guys to know what you're up against. So I'm taking a pretty rough position, but a lot of people just go berserk out there and they say, "Oh no, I'm as Christian as you can get. I have no problem with this at all." Well, I do have a very open-minded audience, Richard. You're right, but it's atypical. It's not the general population, and it's sure as heck not the Bible Belt.
 
 [02:02:52] Richard C. Hoagland:  
-Look, given my proclivities for the political side of this, which I came into the hard way because initially I thought it would just be science, it would just be data, it would just be testing it, and I found there's this huge impediment, the the the elephant in the room, the eight hundred pound elephant that nobody wants to talk about. Although I think elephants weigh a bit more than that, it's this whatever the agenda is to keep it down on the farm. I think it goes back to Brookings. The difference between me and Mike is that Mike, I think, believes that Brookings was an honest effort to assess the state of the country in the fifties on these issues.
+Look, given my proclivities for the political side of this, which I came into the hard way because initially I thought it would just be science, it would just be data, it would just be testing it, and I found there's this huge impediment, the elephant in the room, the eight hundred pound elephant that nobody wants to talk about. Although I think elephants weigh a bit more than that, it's this whatever the agenda is to keep it down on the farm. I think it goes back to Brookings. The difference between me and Mike is that Mike, I think, believes that Brookings was an honest effort to assess the state of the country in the fifties on these issues.
 
 [02:03:31] Art Bell:  
 You don't, and you don't think so.

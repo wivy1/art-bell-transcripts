@@ -703,7 +703,7 @@ Well, we don't know that.
 I understand. I'm just asking if that.
 
 [00:54:21] Robert A. Fairfax:  
-It's one of the possibilities. The other possibility, other than natural death, or would be that perhaps radiation from the craft could have affected another elk that was nearby. This wasn't the only dead elk found. There was another one, a yearling, which we didn't get a chance to examine at another spot.
+It's one of the possibilities. The other possibility, other than natural death, or would be that perhaps radiation from the craft could have affected another elk that was nearby. This wasn't the only dead elk found. There was another one, a yearling, which we didn't get a chance to examine at another spot. So we don't know.
 
 [00:54:44] Art Bell:  
 Did either one of you come away from the interview of these three with any doubts about the story?
@@ -1060,7 +1060,7 @@ Sure.
 This is from a young gal who was out driving with a young friend of hers, a male friend. They saw the object coming from the west or the northwest, which is exactly where it would have been coming from after Chicago, and this is just a few minutes after the Chicago sighting. Here we go. This is Sandusky, Ohio.
 
 [01:16:37] Unknown Speaker 4 (recording):  
-First, we seen a really bright light, and we followed it. We went up. We got up to 85 miles per hour. Got up right underneath it, and it was up in the sky. And we thought it was a big bright star. And we're like, no, that is not a star. That's huge. So we got up right underneath it. And back pyramid with three circular lights. And we got underneath it, and it was there for about a good few minutes. And it shot up into the sky, like you see a shooting star fall down. It was like a shooting star going up into the sky. I mean, it was crazy.
+First, we seen a really bright light, and we followed it. We went up. We got up to 85 miles per hour. Got up right underneath it, and it was up in the sky. And we thought it was a big bright star. And we're like, no, that is not a star. That's huge. So we got up right underneath it, and it was like a pyramid with three circular lights. And we got underneath it, and it was there for about a good few minutes. And it shot up into the sky, like you see a shooting star fall down. It was like a shooting star going up into the sky. I mean, it was crazy.
 
 [01:17:07] Peter Davenport (recording):  
 And what time did you see it? And where were you located in Ohio at the time, please?
@@ -1812,7 +1812,7 @@ Well, I've had about a week. I've known others around here. Seems like every thi
 Yes, I'm very, very aware.
 
 [02:12:20] Caller 8:  
-The only thing I hear that seems to knock it loose is colloidal silver or what they're calling oxygen therapy. One thing I wanted to pass out to people: there's an awful lot of talk here lately about Russians possibly preparing for a first strike, and I just thought I'd share with people that there has been a warning by a group, Prophecy Club, that says that when there's internal fighting here, sort of an internal revolution, like when Ed Dames indicated they may be coming for our guns, that that's the time that they're going to take advantage of and do the first strike. So, if people want to check that out, they are on the web by that name. So, I think it'd be a good idea since things are getting kind of weird. You do know about the military down in Andrews and pre-positioning in the ten FEMA regions, and here in the Bloomington, Indiana area, we're getting FEMA public service ads like you just wouldn't believe. National Guard
+The only thing I hear that seems to knock it loose is colloidal silver or what they're calling oxygen therapy. One thing I wanted to pass out to people: there's an awful lot of talk here lately about Russians possibly preparing for a first strike, and I just thought I'd share with people that there has been a warning by a group, Prophecy Club, that says that when there's internal fighting here, sort of an internal revolution, like when Ed Dames indicated they may be coming for our guns, that that's the time that they're going to take advantage of and do the first strike. So, if people want to check that out, they are on the web by that name. So, I think it'd be a good idea since things are getting kind of weird. You do know about the military down in Andrews and pre-positioning in the ten FEMA regions, and here in the Bloomington, Indiana area, we're getting FEMA public service ads like you just wouldn't believe. National Guard ads like you just wouldn't believe.
 
 [02:13:17] Art Bell:  
 Of- what sort? What is FEMA advertising? What kind of ads?

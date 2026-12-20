@@ -1967,13 +1967,19 @@ I was wondering if maybe that has an effect on the current, or the current may h
 Yep, I don't know.
 
 [01:56:39] Caller 26 (Mitzi):  
-Symptom or something.
+A symptom or something.
 
 [01:56:40] Art Bell:  
 I do not know.
 
 [01:56:42] Caller 26 (Mitzi):  
-Also, I have an incubus story. Oh. Yeah. It. It's true, and I know it's true because my friend had the same experience the day after I did. I woke up with this Max Schreck thing on my back. I didn't actually see it, but I knew it was there.
+Also, I have an incubus story.
+
+[01:56:43] Art Bell:  
+Oh?
+
+[01:56:44] Caller 26 (Mitzi):  
+Yeah, it's true, and I know it's true because my friend had the same experience the day after I did. I woke up with this Max Schreck thing on my back. I didn't actually see it, but I knew it was there.
 
 [01:56:59] Art Bell:  
 This what thing?

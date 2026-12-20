@@ -383,13 +383,13 @@ How about anecdotal?
 I mean, do we have anything at all?
 
 [00:49:50] Ronald Klatz:  
-No. About the oldest living people that we can put our fingers on right now, that are well documented, are in their hundred, hundred and fifteen, hundred and twenty, maybe a couple that are over one hundred and you know twenty one, twenty two. There are reports, not well documented, of people in their hundred and thirties, and there was one interesting report of a fellow who lived to be almost 150. But the the the reports that are well documented and well accepted don't really go past 120. But you know that's interesting too because after the flood, the patriarchs were only living to 120.
+No. About the oldest living people that we can put our fingers on right now, that are well documented, are in their hundred, hundred and fifteen, hundred and twenty, maybe a couple that are over one hundred and you know twenty one, twenty two. There are reports, not well documented, of people in their hundred and thirties, and there was one interesting report of a fellow who lived to be almost 150. But the reports that are well documented and well accepted don't really go past 120. But you know that's interesting too because after the flood, the patriarchs were only living to 120.
 
 [00:50:31] Art Bell:  
 Yes.
 
 [00:50:32] Ronald Klatz:  
-So maybe there is something to that after all, and maybe before the flood there was an environment in the earth that was so pristine and and and so healthy and so rejuvenative.
+So maybe there is something to that after all, and maybe before the flood there was an environment in the earth that was so pristine and so healthy and so rejuvenative.
 
 [00:50:45] Art Bell:  
 Well, here's a problem that I have. I mean, I hear you saying that, but if anything, there is more pollution in the world now. The ecology of the world has degraded. The polar caps are melting. All kinds of you know big ozone hole. All hole, all kinds of it. Bad stuff is happening, but the average age that people are living to actually through this has really, in recent measurable years, actually gone up, hasn't it?
@@ -759,7 +759,7 @@ I have.
 And what did you think?
 
 [01:17:17] Art Bell:  
-Well, I, you know, I just, of course, got it at the last minute yesterday, actually. But all I can do is leaf through it. It looks incredible to me. I, I, I hope everybody goes out and grabs it. And you also wrote "Stopping the Clock," right?
+Well, I, you know, I just, of course, got it at the last minute yesterday, actually. But all I can do is leaf through it. It looks incredible to me. I hope everybody goes out and grabs it. And you also wrote "Stopping the Clock," right?
 
 [01:17:32] Ronald Klatz:  
 Yes, I did.
@@ -786,7 +786,7 @@ First year, probably twenty-five, thirty thousand dollars. Second year, ten thou
 Now,
 
 [01:18:40] Ronald Klatz:  
-If you took out the the the plastic surgery and the expensive hormones. You could do a program for as low as two thousand dollars a year.
+If you took out the plastic surgery and the expensive hormones. You could do a program for as low as two thousand dollars a year.
 
 [01:18:49] Art Bell:  
 No, but I wanted the the whole works.
@@ -810,7 +810,7 @@ You're right, but a lot of people don't. A lot of people are more concerned with
 So at least at the present time, that would be part of the whole McGilla.
 
 [01:20:06] Ronald Klatz:  
-Well, we have a lot of plastic surgeons involved in anti-aging, and the reason for it is is that once people start looking better on the outside, then they suddenly become concerned about how they look on the inside. That's probably the the you know a bass ackwards way of looking at it. Yeah. But that's just human nature, and that's okay with me. I don't care how people get to anti aging as long as they get to it, because it's really a new paradigm of healthcare for this new millennium. This has the anti aging medicine truly has the potential to solve the healthcare crisis that this country is in, the entire Western world is in, because we look at at at disease from you know I believe the correct perspective, which is the prevention of disease and the amelioration of disease before it presents itself clinically and it's incurable.
+Well, we have a lot of plastic surgeons involved in anti-aging, and the reason for it is is that once people start looking better on the outside, then they suddenly become concerned about how they look on the inside. That's probably the the you know a bass ackwards way of looking at it. Yeah. But that's just human nature, and that's okay with me. I don't care how people get to anti aging as long as they get to it, because it's really a new paradigm of healthcare for this new millennium. This has the anti aging medicine truly has the potential to solve the healthcare crisis that this country is in, the entire Western world is in, because we look at disease from you know I believe the correct perspective, which is the prevention of disease and the amelioration of disease before it presents itself clinically and it's incurable.
 
 [01:20:52] Art Bell:  
 In my hot little paw, I have the new anti aging revolution, the book, and is it hyperbole or does it really? say? It says stopping the clock right here.
@@ -1863,7 +1863,7 @@ And it has among its other whatever all it does, it is an anti-inflammatory.
 Yes, it is.
 
 [02:22:57] Art Bell:  
-And I guess I've been aware of aspirin most of my life too, but I've always kind of wondered. The Celebrex really helped my back. That losing fifty pounds really helped my back, and I've often wondered if the anti-inflammatory aspect of it would be perhaps beneficial in in in other ways too.
+And I guess I've been aware of aspirin most of my life too, but I've always kind of wondered. The Celebrex really helped my back. That losing fifty pounds really helped my back, and I've often wondered if the anti-inflammatory aspect of it would be perhaps beneficial in other ways too.
 
 [02:23:17] Ronald Klatz:  
 Well, they're reporting now that people who have been on ibuprofen, which is another anti-inflammatory,
@@ -2115,7 +2115,7 @@ Hello. Hello. Hi. I have a question about if people can live so long. What about
 Well, you see that that that's one I asked already, too. Yeah, let's tackle that for a second, Doctor. Yeah. I mean, he's right. If you achieve your goals, even say out to 300 years. Oh my God! At 300 years.
 
 [02:37:27] Ronald Klatz:  
-Well, the planet will, you know, the the the carrying capacity of the planet we don't know what it is you know some of the better thinkers have said ten twelve fifteen billion people
+Well, the planet will, you know, the carrying capacity of the planet we don't know what it is you know some of the better thinkers have said ten twelve fifteen billion people
 
 [02:37:36] Art Bell:  
 Yeah
@@ -2325,7 +2325,7 @@ But the evidence is starting to show that with stem cell technology, we can repa
 Yes.
 
 [02:46:15] Ronald Klatz:  
-Okay. And some people, you know, used to be, you know, the Hayflick constant used to, you know, stop a lot of researchers from exploring anti-aging because they thought that there was an absolute limit. We now know that there is not. That's been debunked. But let's say that there is some other limit that we come up against. Well, there's other ways of achieving, you know, practical immortality. There is technology afoot right now for being able to collect your thoughts, your feelings, your your your data, your knowledge of your life, and maybe create an artificial computer-based intelligence of your life experience, which would become its own personality and its own mirror image of you.
+Okay. And some people, you know, used to be, you know, the Hayflick constant used to, you know, stop a lot of researchers from exploring anti-aging because they thought that there was an absolute limit. We now know that there is not. That's been debunked. But let's say that there is some other limit that we come up against. Well, there's other ways of achieving, you know, practical immortality. There is technology afoot right now for being able to collect your thoughts, your feelings, your data, your knowledge of your life, and maybe create an artificial computer-based intelligence of your life experience, which would become its own personality and its own mirror image of you.
 
 [02:47:01] Art Bell:  
 Basically, ghost in the machine, so to speak.

@@ -1152,7 +1152,13 @@ It's possible.
 For the reason to explain, do you believe in the rapture? I don't mean to make this into a religious show.
 
 [01:35:11] Art Bell:  
-Yeah, please, please don't. Okay. Please don't. In other words, John believes there is a connection between religion and UFOs.
+Yeah, please, please don't.
+
+[01:35:13] Caller 3:  
+Okay.
+
+[01:35:14] Art Bell:  
+Please don't. In other words, John believes there is a connection between religion and UFOs.
 
 [01:35:21] Caller 3:  
 Can you please expound on that?
@@ -1536,10 +1542,7 @@ Yeah, I wanted to ask John a question on the time travel deal. I heard that you 
 No, I think you can go both ways as long as you want. And to the answer of the paradox, if you go back in time and kill your father, will you still be here? The answer is yes, you will still be here because time is compartmentalized. Okay. You can go back and kill your father, but you'll still be here. Okay.
 
 [01:55:36] Caller 11 (Kevin):  
-That's all I wanted to know.
-
-[01:55:37] John Lear:  
-I was curious about that.
+That's all I wanted to know. I was curious about that.
 
 [01:55:38] Art Bell:  
 Right. Thank you very much. In other words, you will affect the local. All time is local. Is that right?
@@ -2607,10 +2610,10 @@ Oh, hello. I was wondering, Mr. Lear, has ever read people such as Charles Fort 
 I'm sorry, what's the name?
 
 [02:45:03] Caller 33:  
-Charles
+Charles Fort.
 
 [02:45:05] Art Bell:  
-Fort. Yeah. Charles Fort and Lovecraft.
+Yeah. Charles Fort and Lovecraft.
 
 [02:45:07] Caller 33:  
 Yeah. No. Oh, Charles Fort. Charles Fort, yeah.

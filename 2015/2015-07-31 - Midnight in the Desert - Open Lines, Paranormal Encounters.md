@@ -193,7 +193,7 @@ And that they sort of moved into almost a replica of their own house there on th
 Well, did you stay in touch with this guy?
 
 [00:19:38] Caller 1 (Robert):  
-He did write to us, but I then split up with the lady I was with at that time, and I have had no contact now. His name was Mac. That's all I recall.
+He did write to us, but I then split up with the lady I was with at that time, and I have had no contact, no. His name was Mac. That's all I recall.
 
 [00:19:47] Art Bell:  
 Mac. Well, that'll make it easy. Mac that you met in a bar. What makes you think that it was just more than two guys sitting around drinking, talking, talk?
@@ -1748,7 +1748,7 @@ I'm sorry.
 She wiped you.
 
 [01:33:24] Caller 15:  
-No idea. I have no idea, but I do not remember anything from my childhood at all.
+I have no idea. I have no idea, but I do not remember anything from my childhood at all.
 
 [01:33:33] Art Bell:  
 How about the rest of the people in the room?

@@ -117,7 +117,7 @@ Oh.
 Otherwise, we reincarnate.
 
 [00:07:27] Art Bell:  
-Do you know how many people may have driven in stakes over the years and forgotten the head part? Because I, I had not heard that. So the head has to go too, huh? All right. Well, is, is, is being a vampire, is it just something that you have adopted, it sounds like, from the culture? I was going to ask you if it was genetic, but it sounds like you decided in this life to be a vampire.
+Do you know how many people may have driven in stakes over the years and forgotten the head part? Because I, I had not heard that. So the head has to go too, huh? All right. Well, is being a vampire, is it just something that you have adopted, it sounds like, from the culture? I was going to ask you if it was genetic, but it sounds like you decided in this life to be a vampire.
 
 [00:07:53] Morgan:  
 Well, pretty much so. But I was born with the bloodlust, and when you have the bloodlust, the first time you taste human blood, it unlocks the higher senses.
@@ -1318,7 +1318,7 @@ And we screen the blood.
 Okay, and this is a common thing, Art. It's been going on for centuries. I mean, vampirism is bigger than you think. Just go on the internet and you'll see what I mean.
 
 [00:39:11] Art Bell:  
-Well, I did. I went and hit Google with vampire, and it was just unending. So I, I, I do admit. I'm actually admitting. I, I'm blown away. And were you, were you the one who said you had a friend who's a werewolf? Well, really?
+Well, I did. I went and hit Google with vampire, and it was just unending. So I do admit. I'm actually admitting. I, I'm blown away. And were you, were you the one who said you had a friend who's a werewolf? Well, really?
 
 [00:39:25] Caller 9:  
 Yeah, they have what they call. Well, they have role playing groups all over the country, but a lot of these guys in the role playing groups are actually vampires and werewolves. They actually are. They're not just pretending. They really are.
@@ -2620,7 +2620,7 @@ Yes,
 These are these are beings that not only are we shifted our brain waves and our ability to perceive a little bit, but there are beings that can lower their vibration rate enough to be at least seen, just for a brief period of time. The same is true for poltergeist activity. Same, same. This same principle applies. Poltergeists are nothing more than astral beings who can lower their vibration temporarily enough to interfere or affect matter, and it's generally for a very brief period of time. And it's like as research has been has proven, it's generally children, astral children, who are playing pranks on adults. And but this is the same principle.
 
 [02:08:11] Art Bell:  
-As I listen to you and I hear you talk about children, I I, I reflect on the EVP shows that we've done recently, the electronic voice phenomena.
+As I listen to you and I hear you talk about children, I reflect on the EVP shows that we've done recently, the electronic voice phenomena.
 
 [02:08:20] William Buhlman:  
 Oh yeah,

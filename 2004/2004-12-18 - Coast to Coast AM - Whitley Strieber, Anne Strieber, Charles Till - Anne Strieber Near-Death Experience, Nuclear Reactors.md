@@ -749,7 +749,7 @@ What is the difference in safety when you talk about the Canadian design versus 
 I would guess not a lot when you added it all up. But I don't think in this country, do you, that we will ever build reactors without heavy containment?
 
 [00:59:08] Art Bell:  
-No, I don't think. In fact, I'm not even sure about continuing to build reactors. Period, with any kind of containment.
+No, I don't think. In fact, I'm not even sure about continuing to build reactors, period, without any kind of containment.
 
 [00:59:16] Charles Till:  
 Yeah, well, the point is, if you don't, then what alternatives do you have? I guess, and that was the point you were making earlier. But it does depend on what kind of reactors that one builds, obviously. As well, the Russian reactors were of two types and are of two types. One is very similar to our water reactor. The other is a graphite reactor that was Chernobyl, and that was one of the most primitive early forms of a reactor. It would work, but in my view, it should never been built as a power producing reactor.

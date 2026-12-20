@@ -1015,7 +1015,7 @@ That's right.
 And also Jimmy Carter spoke of it and reported it to NICAP. You know, you have many, many people, many, many people claiming that this is part.
 
 [01:22:59] Art Bell:  
-Well, if they're really there, NASA would certainly have plenty of experience with them. And when we come back, I want to talk to you too about things that I know you've seen NASA footage, you've seen, and NASA footage I've seen for which there is no logical explanation. Both of you, hold on. We'll be right back. Dan Aykroyd, David Sereda are here, and we're talking about the stuff we usually talk about here because of its real. And I tell you it is because I've seen it with my eyes, as has Dan Aykroyd and David. Its importance. We'll be right back.
+Well, if they're really there, NASA would certainly have plenty of experience with them. And when we come back, I want to talk to you too about things that I know you've seen NASA footage, you've seen, and NASA footage I've seen for which there is no logical explanation. Both of you, hold on. We'll be right back. Dan Aykroyd, David Sereda are here, and we're talking about the stuff we usually talk about here because of its real. And I tell you it is because I've seen it with my eyes, as has Dan Aykroyd and David. It's important. We'll be right back.
 
 [01:24:44] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.

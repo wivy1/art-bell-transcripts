@@ -800,7 +800,7 @@ Oh, there's no doubt about that. But here, you know, when you take the example o
 Well, that's that's comforting, I think.
 
 [01:22:46] Douglas Mulhall:  
-Well, it was very comforting because, and they almost found out by accident. What happened was they they they poured a chemical known as EDTA, which people who are familiar with chelation therapy, for example, have heard of.
+Well, it was very comforting because, and they almost found out by accident. What happened was they poured a chemical known as EDTA, which people who are familiar with chelation therapy, for example, have heard of.
 
 [01:23:01] Art Bell:  
 Yeah.
@@ -1199,10 +1199,10 @@ Well, all I can say is God help Baker and Barstow. That's incredible. That's inc
 Gray goo comes from a machine thinking that carbon-based life forms are food.
 
 [01:55:40] Art Bell:  
-Well, or now, now, well, maybe not. It it it comes from creating a machine, doesn't it? For example, a little nano machine with a very simple, very simple instruction, and that is to replicate yourself using whatever material you encounter. Now, that's what I heard about gray goo. Now, if that if that was true, Douglas, this somebody would drop something in a lab somewhere. Oops, and this stuff would begin to spread. And and maybe I've got this wrong. And if I do, you knock me right down. But as it spread, it would eat everything. It would eat dirt, rocks, carpeting, houses, people, animals, trees. Every single thing it encountered, it would turn into this damned gray goo. That's the way it was once explained to me, and it would spread at an alarming rate. Now, if I've got it wrong, lay it on me.
+Well, or now, now, well, maybe not. It comes from creating a machine, doesn't it? For example, a little nano machine with a very simple, very simple instruction, and that is to replicate yourself using whatever material you encounter. Now, that's what I heard about gray goo. Now, if that if that was true, Douglas, this somebody would drop something in a lab somewhere. Oops, and this stuff would begin to spread. And and maybe I've got this wrong. And if I do, you knock me right down. But as it spread, it would eat everything. It would eat dirt, rocks, carpeting, houses, people, animals, trees. Every single thing it encountered, it would turn into this damned gray goo. That's the way it was once explained to me, and it would spread at an alarming rate. Now, if I've got it wrong, lay it on me.
 
 [01:56:36] Douglas Mulhall:  
-No, that's generally the idea. And as I said before, Art, the the the thing behind that, the food for this self-replicating monster, would be carbon, carbon-based life forms that that provide the energy and the materials for these things to grow. But there's a couple of cranks in this idea.
+No, that's generally the idea. And as I said before, Art, the thing behind that, the food for this self-replicating monster, would be carbon, carbon-based life forms that that provide the energy and the materials for these things to grow. But there's a couple of cranks in this idea.
 
 [01:56:58] Art Bell:  
 Yes,
@@ -1211,7 +1211,7 @@ Yes,
 And I need to emphasize that as many scientists have come up with this idea of gray goo, scientists on the other side have said, " Wait a minute, you're forgetting a small detail: something called ecosystems. Because in real life, in in the real world, for every potential monster that comes up to take over the planet and destroy everything, there is actually a counterbalance. Call it antibodies. Call it anything you want.
 
 [01:57:31] Art Bell:  
-Yes, but you're talking about a natural occurrence versus a natural occurrence. You're not talking about the intervention of the hand of man modifying something to be specifically and totally destructive. In other words, to turn everything into goo. And and and so I understand that within nature, if you have a monster, then nature tends to come with a counterbalance. But we haven't yet put man's hand into this. For example,
+Yes, but you're talking about a natural occurrence versus a natural occurrence. You're not talking about the intervention of the hand of man modifying something to be specifically and totally destructive. In other words, to turn everything into goo. And so I understand that within nature, if you have a monster, then nature tends to come with a counterbalance. But we haven't yet put man's hand into this. For example,
 
 [01:58:00] Douglas Mulhall:  
 You know Ray Kurzweil, who you've heard of, and a lot of other people have heard of, because he invented the desktop scanner, for example, and a couple of other things along the way, has I think given us a very profound insight into this potential risk and why we're going to be able to deal with it. And that is, he has basically said that technology is evolution by other means. Now, what he's basically saying when he says that is that our technologies are going to start to become indistinguishable from the ecology, and they're going to develop their own ecology. And that is to say, that for every potential monster that springs up that has the capacity to do this, other counterbalancing technologies will spring up that act as balances to them, just as we have balances in nature. Now, that's not to say that there aren't going to be big accidents. I mean, after all, we have had a few nuclear accidents along the way.
@@ -1232,7 +1232,7 @@ Art, you're absolutely right, and the reply that is given to that by people who 
 There's absolutely no question about it. I mean, this is an incredibly powerful future we're talking about. I just, I guess, I fully understand that that power it can be wielded in in any way at all.
 
 [02:01:42] Douglas Mulhall:  
-There's no question that that that human beings' power to make a big mess is going to exponentially increase. But the missing part of the argument that we won't be able to handle it is that our intelligence is somehow going to stay the same. And it's it what these people are arguing, and I tend to agree with them, is that human intelligence is going to start to evolve as quickly as these technologies do. And this means, as you said at the top of the program, Art, It's not going to transform just what we do, but also what we are.
+There's no question that human beings' power to make a big mess is going to exponentially increase. But the missing part of the argument that we won't be able to handle it is that our intelligence is somehow going to stay the same. And it's it what these people are arguing, and I tend to agree with them, is that human intelligence is going to start to evolve as quickly as these technologies do. And this means, as you said at the top of the program, Art, It's not going to transform just what we do, but also what we are.
 
 [02:02:22] Art Bell:  
 Oh yes.
@@ -1630,10 +1630,10 @@ With overunity and motor generators, they're they're just doing miracles.
 All right. Well, let's ask Douglas about that. I have great suspicion about what he just said. There have been spectacular claims in this country, Douglas, of overunity devices existing, you know, more output than input, that kind of thing, right? And inevitably, you can't break the black box open. They don't want you to see what they're doing, and so you can't exactly verify it. And I've certainly never seen one example of an over unity? Anything? Is there anything in nanotechnology that promises more out than in? In essence,
 
 [02:33:10] Douglas Mulhall:  
-If I said I knew something about it, I'd be lying. But I can say that one of the possibilities that nanotechnology is giving us and will give us more of is to transmit power from one place to another in vast quantities. And these diamondoid structures that we're talking about are a beautiful example of that. You know, you've got this this exponential increase in computing capability because they aren't affected as much by heat. And so these transmission capabilities can give you the illusion of more out than in because you're getting it from somewhere else, and I think that's going to be one of the the the really important developments is is when you combine computing with energy transmission at very high speeds with very low heat generation.
+If I said I knew something about it, I'd be lying. But I can say that one of the possibilities that nanotechnology is giving us and will give us more of is to transmit power from one place to another in vast quantities. And these diamondoid structures that we're talking about are a beautiful example of that. You know, you've got this this exponential increase in computing capability because they aren't affected as much by heat. And so these transmission capabilities can give you the illusion of more out than in because you're getting it from somewhere else, and I think that's going to be one of the really important developments is is when you combine computing with energy transmission at very high speeds with very low heat generation.
 
 [02:34:03] Art Bell:  
-Okay, fine. It gets very good, but it doesn't really get to and the illusion of more out than in is not what we need. We need the actual fact of it. But but but I see what you're saying. It's going to get that.
+Okay, fine. It gets very good, but it doesn't really get to and the illusion of more out than in is not what we need. We need the actual fact of it. But I see what you're saying. It's going to get that.
 
 [02:34:14] Douglas Mulhall:  
 That I don't profess to know anything about.
@@ -1726,7 +1726,7 @@ That would be rather.
 I guess you would have to design. Well, I guess you would have to design it with safeguards. I mean, you wouldn't make unlimited gray goo. I would hope you wouldn't, anyway. Douglas, it's a very good question. How would you contain something that would eat everything? Answer: You couldn't.
 
 [02:39:40] Douglas Mulhall:  
-Well, but that's the thing. Or, first of all, these things won't necessarily eat everything. The gray goo argument came around in the beginning-the idea of carbon-based substances and life forms being consumables by these little monsters. But, for example, glass is, you know, not carbon-based, so it wouldn't be able to be eaten. That's just an example of what I'm talking about. So, the idea that gray, this, this, this nanobot would eat everything is not really correct. It's, it's, it's a bit of an exaggeration.
+Well, but that's the thing. Or, first of all, these things won't necessarily eat everything. The gray goo argument came around in the beginning-the idea of carbon-based substances and life forms being consumables by these little monsters. But, for example, glass is, you know, not carbon-based, so it wouldn't be able to be eaten. That's just an example of what I'm talking about. So, the idea that gray, this, this, this nanobot would eat everything is not really correct. It's a bit of an exaggeration.
 
 [02:40:20] Art Bell:  
 Okay, I hope so. Wildcard line, you're on the air with Douglas Mulhall. Hi.

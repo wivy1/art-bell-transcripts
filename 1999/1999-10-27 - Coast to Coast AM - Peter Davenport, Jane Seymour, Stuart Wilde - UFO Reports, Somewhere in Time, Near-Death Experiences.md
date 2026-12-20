@@ -581,7 +581,13 @@ And I was in the hotel, this beautiful hotel, and it was one o'clock in the morn
 Sorry.
 
 [01:11:26] Stuart Wilde:  
-But it ends with off anyway. Yeah, I'm really tired, you know.
+But it ends with off anyway.
+
+[01:11:28] Art Bell:  
+Yeah, I can imagine.
+
+[01:11:28] Stuart Wilde:  
+And I'm really tired, you know.
 
 [01:11:30] Art Bell:  
 Yes.
@@ -803,7 +809,7 @@ Well, I would follow his I would follow his theory completely.
 Oh, really?
 
 [01:22:50] Stuart Wilde:  
-Yeah. And what I did was that when I on one occasion when there was this Gray near my bed, I like I noticed something incredibly strange, but it's the truth. I kind of went through its eye, and I was looking for its mind behind its eye, and it was blank. I mean, there was nothing.
+Yeah. And what I did was that when I on one occasion when there was this Gray near my bed, I, like, I know this might sound incredibly strange, but it's the truth. I kind of went through its eye, and I was looking for its mind behind its eye, and it was blank. I mean, there was nothing.
 
 [01:23:07] Art Bell:  
 Now, how did you do that? Did you mentally reach out or physically reach out?
@@ -1127,7 +1133,7 @@ Well, I think Jacobs is right when he says that it's a DNA, you know, genetic ha
 Yeah.
 
 [01:55:28] Stuart Wilde:  
-Because they can move quicker than any of our planes, and they can do what they want. If they wanted the people, let's say they wanted to kill everybody off, well, they could probably do that as well. So they don't want the people, and they don't want the real estate, and the Shoreselves don't want the money. So what else do they want? Well, maybe they want the genetic material, or the genetic memory that we have.
+Because they can move quicker than any of our planes, and they can do what they want. If they wanted the people, let's say they wanted to kill everybody off, well, they could probably do that as well. So they don't want the people, and they don't want the real estate, and they sure as hell don't want the money. So what else do they want? Well, maybe they want the genetic material, or the genetic memory that we have.
 
 [01:55:49] Art Bell:  
 Well, the only thing I'm not sure about is the real estate. Now, they may have one timetable, and we may have another. They may see that if they just hang loose and wait for a while, they'll have the real estate.

@@ -664,7 +664,7 @@ Well, there are.
 Well, there you are,
 
 [00:59:54] Zeph Daniel:  
-And you know, and that's the temptation. It's the temptation. It's the lust for this life, but beyond that, it's in a way ignorance because most of the people that I know that are there, they yearn to be out of it, but they don't know how to get out of it. Well, and so there is the battle, and that's where that that that spiritual battle comes in, and it's every individual's battle.
+And you know, and that's the temptation. It's the temptation. It's the lust for this life, but beyond that, it's in a way ignorance because most of the people that I know that are there, they yearn to be out of it, but they don't know how to get out of it. Well, and so there is the battle, and that's where that spiritual battle comes in, and it's every individual's battle.
 
 [01:00:22] Art Bell:  
 Well, I'll tell you, the Satanists I've talked to, and I've talked to a few Zeph, they didn't want out at all. You know, in fact, they were laughing at religion, laughing at God, laughing at that whole trip. They no, Zeph, I didn't get that feeling at all that they

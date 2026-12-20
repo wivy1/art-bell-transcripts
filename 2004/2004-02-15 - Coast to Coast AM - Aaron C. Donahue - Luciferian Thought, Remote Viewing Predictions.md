@@ -680,7 +680,7 @@ Uh huh.
 Extreme.
 
 [00:50:27] Art Bell:  
-Yeah, extreme. Ed's done some pretty extreme things himself. That's why I thought anybody who Ed thought was strange would really be fun to interview. So, all right. So let's jump into this. Remote viewing. You you you say you're a trained remote viewer, and you also are claiming that remote viewing is dead. What's up with that?
+Yeah, extreme. Ed's done some pretty extreme things himself. That's why I thought anybody who Ed thought was strange would really be fun to interview. So, all right. So let's jump into this. Remote viewing. You say you're a trained remote viewer, and you also are claiming that remote viewing is dead. What's up with that?
 
 [00:50:52] Aaron C. Donahue:  
 Yes, it is dead. It's been replaced. Now I don't.
@@ -986,7 +986,7 @@ Gone. The human being is on a pathway of extinction now, and there's no way to t
 If nothing changed, when would this extinction be complete?
 
 [01:20:59] Aaron C. Donahue:  
-I see. Well, I've looked at this, and there are two. There, and we need to get into this because when we go down these these timelines, we get into more complex probabilities. But I see humans alive on the planet, the last human alive on the planet, 300 years from now. And that's if we're very, very careful. We develop cyborg. We develop a cyborg through chip technology, liquid chip technology, trans neuro genetics, and so on, genetic engineering involving integrating your nervous system into a computer matrix like the internet. Everybody's linked up, and eventually you'll be you'll be able to transfer your consciousness through understanding and being in in the matrix itself. Most of the time, you'll be able to transfer your your your essence into it in terms of, of your conscious awareness and your consciousness, your life, and so on. You'll be able to holographically project your life, in the matrix, and that's the slippery slope. That's where we lose ourselves.
+I see. Well, I've looked at this, and there are two. There, and we need to get into this because when we go down these these timelines, we get into more complex probabilities. But I see humans alive on the planet, the last human alive on the planet, 300 years from now. And that's if we're very, very careful. We develop cyborg. We develop a cyborg through chip technology, liquid chip technology, trans neuro genetics, and so on, genetic engineering involving integrating your nervous system into a computer matrix like the internet. Everybody's linked up, and eventually you'll be you'll be able to transfer your consciousness through understanding and being in in the matrix itself. Most of the time, you'll be able to transfer your essence into it in terms of, of your conscious awareness and your consciousness, your life, and so on. You'll be able to holographically project your life, in the matrix, and that's the slippery slope. That's where we lose ourselves.
 
 [01:21:59] Art Bell:  
 And how soon might that aspect of it begin?

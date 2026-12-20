@@ -1381,10 +1381,10 @@ A lightning bolt. It just suddenly I saw it all. I even saw the way it worked.
 Oh, care to enlighten us about that at all?
 
 [01:32:06] Caller 19:  
-Oh, sure. Schedule me for a program sometime, and I'd be happy to do it. Even well,
+Oh, sure. Schedule me for a program sometime, and I'd be happy to do it, even...
 
 [01:32:11] Art Bell:  
-Just give me a brief idea. It's some sort of, what, over-unity device?
+Well, just give me a brief idea. It's some sort of, what, over-unity device?
 
 [01:32:16] Caller 19:  
 Fusion energy.

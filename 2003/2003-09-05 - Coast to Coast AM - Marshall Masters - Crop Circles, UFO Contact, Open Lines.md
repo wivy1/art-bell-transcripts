@@ -218,7 +218,7 @@ Well, why go to a lot of trouble, no matter who you are, to erase a benign messa
 Well, it's something where this this particular message. What was curious about it is that the circumstances of everything happening at the same time.
 
 [00:16:05] Art Bell:  
-I mean, you you say here in the final final analysis, I believe that we've been denied another important crop circle message, as the early season trends in England were showing a buildup to something significant. So here you you think it's going to be significant, not benign, or or or I guess it could be benign and significant, huh?
+I mean, you you say here in the final final analysis, I believe that we've been denied another important crop circle message, as the early season trends in England were showing a buildup to something significant. So here you you think it's going to be significant, not benign, or I guess it could be benign and significant, huh?
 
 [00:16:26] Marshall Masters:  
 Well, it was, and I think that the August ninth article that I did with the crop circle key was probably a triggering event in this whole sequence, and the reason why was that I just put it up on the site a day and a half ago, and we are declaring it a contact event. That reoccurring glyph that I told you about earlier, it caught the attention of a fellow by the name of Matt Rock, who is a Canadian crop circle researcher, and he started analyzing it, and he found that that reoccurring glyph that appeared four times and on the fourth time was the header of a large message, was actually a formation of stars in the constellation Pisces, and we have published that on the site. So the August ninth interpretation that I put up, while I didn't know it at the time, basically I had found that part of the header message that said this is where the signal is going to be coming from, or where the formation, whatever's whoever the sender of the message is.
@@ -992,7 +992,7 @@ Yeah, there's no telling what the what the end result could be about that. You k
 Yes.
 
 [01:11:28] Caller 7:  
-I don't know if if what he was saying was true or not, but it it it sounded what he was saying. It sounded like he had great conviction in his voice.
+I don't know if if what he was saying was true or not, but it sounded what he was saying. It sounded like he had great conviction in his voice.
 
 [01:11:35] Art Bell:  
 Oh, you bet.
@@ -2652,7 +2652,7 @@ Boy, I tell you, that's a scary sound. I tell you.
 It is, yes.
 
 [02:34:42] Caller 32 (Frank):  
-Well, I tell you, I got a story about I was I was visited by aliens. Last summer, I was out that in the backyard, and and I got there's just lights. It was late at night. There's lights going all around, and and and pretty soon, what happened is is they started to converge right in right in the middle, and they came down and it was like a ship, and landed right in my field. I got about ten acres out there.
+Well, I tell you, I got a story about I was I was visited by aliens. Last summer, I was out that in the backyard, and and I got there's just lights. It was late at night. There's lights going all around, and pretty soon, what happened is is they started to converge right in right in the middle, and they came down and it was like a ship, and landed right in my field. I got about ten acres out there.
 
 [02:35:11] Art Bell:  
 Yes, sir.

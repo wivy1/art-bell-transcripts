@@ -92,7 +92,13 @@ Good evening, sir. Mr. Hoagland.
 Yes, sir.
 
 [00:20:54] Caller 1 (Robert):  
-It's a pleasure to speak to you again, sir. Thank you. I would like to say quickly first before my two long gone and forgotten, the tens of millions of people that respect you, sir, that admire you, you will go on. And as Mister Bell would agree, even on the show, many people are referring to you as the Galileo of the century.
+It's a pleasure to speak to you again, sir.
+
+[00:20:55] Richard C. Hoagland:  
+Thank you.
+
+[00:20:56] Caller 1 (Robert):  
+I would like to say quickly first before my two questions that long after these mudslingers are long gone and forgotten, the tens of millions of people that respect you, sir, that admire you, you will go on. And as Mister Bell would agree, even on the show, many people are referring to you as the Galileo of the century.
 
 [00:21:16] Richard C. Hoagland:  
 Well, thanks. You know what really struck me about last night, and I must admit that I did stay up and listen because I'm working on the follow-up Halebot paper that I'm going to try to post on the web in the next week or so. What struck me is the democratic spirit is alive and well in America. I am I'm really very heartened by this whole experience because I don't take Harry Rosenthal all that serious. Harry Rosenthal doesn't speak for me, and he doesn't obviously speak for a Americans who are wanting to find out. They really want to know. And the thing that struck me, because you don't screen calls, Art. That's right. And last night it was even more difficult. Even if you'd wanted to, you had those television cameras looking over your shoulder. That's right. What we got to hear last night was a cross section of real people expressing their real opinions and their real curiosity. And they're not going to let Harry Rosenthal and people like him simply cut off their access to the search.
@@ -636,10 +642,10 @@ Yes, sir.
 With our eight experts that we had in addition to myself, and if I if I am hearing you correctly, is extremely negative impression of me, his name calling, Hoagland's a charlatan, etc., stemmed from his not being able to see the data we laid out in that two hour press conference with our eight other experts. Is that correct?
 
 [01:07:04] Lindsey Tackett:  
-Not even wanting to see it. I mean, the man, you know, maybe you, maybe I'm just, maybe I'm just special or something, or maybe I don't know what it is, but but he he was just so down upon upon all of your work and and all sorts of things. He he doesn't believe that there's anything wrong with NASA. There's no conspiracy. There's no UFOs. There's no this. There's no that. And and yet when I was throwing evidence
+Not even wanting to see it. I mean, the man, you know, maybe you, maybe I'm just, maybe I'm just special or something, or maybe I don't know what it is, but but he he was just so down upon upon all of your work and and all sorts of things. He he doesn't believe that there's anything wrong with NASA. There's no conspiracy. There's no UFOs. There's no this. There's no that. And yet when I was throwing evidence to him, or even-
 
 [01:07:31] Richard C. Hoagland:  
-Bee in his bonnet about me personally? This is what I'm very intrigued with because I've never done anything to Harry Rosenthal. In fact, I've never singled out any individual by name in NASA or have I? Have you ever heard me ever mention anyone by name?
+Why does he have a bee in his bonnet about me personally? This is what I'm very intrigued with because I've never done anything to Harry Rosenthal. In fact, I've never singled out any individual by name in NASA or have I? Have you ever heard me ever mention anyone by name?
 
 [01:07:49] Art Bell:  
 Dan Goldin.

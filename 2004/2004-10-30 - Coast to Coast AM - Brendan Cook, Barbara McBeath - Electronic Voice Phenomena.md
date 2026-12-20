@@ -1483,7 +1483,7 @@ They sat back to back. All right, here we go.
 He probably did what they deserved. I gave what they deserved.
 
 [01:36:35] Art Bell:  
-My God, that's clear. Either that, or it's my mind, our minds. I always try and figure it out. Everybody does, and I always get fast blast about it. They're telling us what we're going to hear, and so that's what we hear. How much of that is is is true? Quite a bit, I imagine, isn't it?
+My God, that's clear. Either that, or it's my mind, our minds. I always try and figure it out. Everybody does, and I always get fast blast about it. They're telling us what we're going to hear, and so that's what we hear. How much of that is true? Quite a bit, I imagine, isn't it?
 
 [01:36:59] Brendan Cook:  
 Oh yeah, yeah. It's like I said before. It is. It's definitely subjective. I mean, the fact of me or Barbara saying this is what you're going to hear in this clip definitely plays a factor in what you think you're going to hear. And you know, this comes from us sitting around a table debating for hours what we think these voices are saying.

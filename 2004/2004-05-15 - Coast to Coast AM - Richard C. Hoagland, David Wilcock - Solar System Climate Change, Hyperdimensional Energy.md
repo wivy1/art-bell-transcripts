@@ -1865,10 +1865,10 @@ Probably this, it's probably the same one that Doctor Eugene Mallove was talking
 No, it's not. Well, this one works.
 
 [02:37:33] David Wilcock:  
-Well, that's the thing. I just wanted to say that I saw a film, and this is-
+Well, that's the thing. I just wanted to say that I saw a film of a guy.
 
 [02:37:37] Richard C. Hoagland:  
-Not just a device. It is a physics of a multiple series of devices, including, Art, one that produces anti-gravitational effects.
+And this is not just a device. It is a physics of a multiple series of devices, including, Art, one that produces anti-gravitational effects.
 
 [02:37:49] Art Bell:  
 Are you two talking about the same device?

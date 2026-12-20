@@ -881,7 +881,7 @@ Well, of course, it sounds terribly cliche, doesn't it? That the Nazis may have 
 Oh, indeed.
 
 [01:30:57] Nick Cook:  
-And unfortunately, what we have in this period is a a a very unpleasant intertwined story between what the SS were doing, funding what they would have looked upon as novel science, science that perhaps might have led to some breakthrough technologies that might have helped win them the war, and at the and at the same time their ghastly involvement in the concentration camps and the Holocaust. And as a result, these stories that the the the story of their scientific work has become blurred and to a large degree lost by the the the horrors of their crimes.
+And unfortunately, what we have in this period is a very unpleasant intertwined story between what the SS were doing, funding what they would have looked upon as novel science, science that perhaps might have led to some breakthrough technologies that might have helped win them the war, and at the and at the same time their ghastly involvement in the concentration camps and the Holocaust. And as a result, these stories that the the the story of their scientific work has become blurred and to a large degree lost by the horrors of their crimes.
 
 [01:31:41] Art Bell:  
 Who's Kammler? Is it Kammler?

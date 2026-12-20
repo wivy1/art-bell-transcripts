@@ -512,7 +512,7 @@ Yeah.
 How low was this thing?
 
 [00:27:57] Sean:  
-It was getting closer to us. So initially, I'd say it was about 30 degrees above the horizon, and it started to get closer and closer. It wasn't. But I mean is plenty of time.
+It was getting closer to us. So initially, I'd say it was about 30 degrees above the horizon, and it started to get closer and closer. It wasn't- but, I mean, we had plenty of time.
 
 [00:28:09] Art Bell:  
 Right. What I mean is in altitude, how low do you think it was?

@@ -775,16 +775,16 @@ Nothing,
 Dead stars.
 
 [01:21:43] Art Bell:  
-No, virtually nothing, though. I mean,
+No, virtually nothing, though. I mean, at all.
 
 [01:21:45] Adair Butchins:  
-All that is called the heat death.
-
-[01:21:49] Art Bell:  
 That is called the heat death.
 
+[01:21:49] Art Bell:  
+That is called the heat death?
+
 [01:21:52] Adair Butchins:  
-Yes, that's what it. And that doesn't. It sounds like the cold death.
+Yes, that's what it is. It sounds like the cold death.
 
 [01:21:56] Art Bell:  
 Yeah, why not the cold death?

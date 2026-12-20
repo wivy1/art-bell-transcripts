@@ -1320,11 +1320,23 @@ Let me go? Okay, here we go.
 [01:42:10] Barbara McBeath (recording):  
 We were out for a long time.
 
+[01:42:13] Unknown Speaker 11 (recording):  
+Let me go.
+
 [01:42:14] Art Bell:  
-Oh yeah. That's very clear. Let me go is very clear, and the implications of it are a little scary. I think. Let me go. Let me go.
+Oh yeah.
+
+[01:42:16] Unknown Speaker 11 (recording):  
+Let me go. Let me go.
+
+[01:42:21] Art Bell:  
+That's very clear. Let me go is very clear, and the implications of it are a little scary. I think. Let me go. Let me go.
 
 [01:42:31] Barbara McBeath (recording):  
 We were out for a long time.
+
+[01:42:34] Unknown Speaker 11 (recording):  
+Let me go. Let me go. Let me go.
 
 [01:42:41] Art Bell:  
 All right, that wouldn't seem to be related to what you were, what you were saying. I mean, it just seemed to be. In fact, if you listen to the intonation of what was said, it was like begging. Let me go. Let me let me go. Right.
@@ -1510,7 +1522,7 @@ Really?
 There was absolutely no water in this building. The water, I mean, this building hasn't had water for over twenty years. I mean, it doesn't have water running to it. Period.
 
 [01:58:01] Art Bell:  
-All right, let's let everybody decide for themselves. Here it Can't breathe. Can't breathe. God. All right. I want to go over exactly what they just heard. I've got the transcription here, and it says rough translation. Kid, help me! Can't breathe. I couldn't breathe. Deep man's voice. Murder, kid. I can't breathe. Very low man's voice. I couldn't breathe. Kid's voice continues. Not sure what's being said. Woman's voice. I couldn't breathe. Just after this, you begin hearing the water thrashing sounds for around fifteen or twenty seconds, followed by a big thud. I heard that, and then silence again. Now, again, folks, this was recorded in a completely empty room, so there should have been nothing at all. Of course, they broke down the voices. What I'm going to do is I'm going to replay this, but I'm not going to play the the bit at the end where they just repeat the voices again and again. You will hear again this, and it's pretty hard to hear in the beginning. But boy, when that water starts, so I'm going to play the first part only again. Here we go. You have never, ever had anything like this, and brought us anything like this ever in the past, have you?
+All right, let's let everybody decide for themselves. Here it Can't breathe. Can't breathe. God. All right. I want to go over exactly what they just heard. I've got the transcription here, and it says, "Rough translation: Kid: 'Help me! Can't breathe. I couldn't breathe.' Deep man's voice: 'Murder.' Kid: 'I can't breathe.' Very low man's voice: 'I couldn't breathe.' Kid's voice continues, not sure what's being said. Woman's voice: 'I couldn't breathe.'" Just after this, you begin hearing the water thrashing sounds for around fifteen or twenty seconds, followed by a big thud. I heard that, and then silence again. Now, again, folks, this was recorded in a completely empty room, so there should have been nothing at all. Of course, they broke down the voices. What I'm going to do is I'm going to replay this, but I'm not going to play the the bit at the end where they just repeat the voices again and again. You will hear again this, and it's pretty hard to hear in the beginning. But boy, when that water starts, so I'm going to play the first part only again. Here we go. You have never, ever had anything like this, and brought us anything like this ever in the past, have you?
 
 [02:02:14] Barbara McBeath:  
 We have never heard anything like this that we've recorded. I mean, this or anybody else that's recorded anything like this.
@@ -1677,10 +1689,10 @@ To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The fir
 [02:13:36] Art Bell:  
 Good morning, everybody. Some songs just have so much power in them, don't they? Brendan Cook, Barbara McBeath, members of the GIS, the Ghost Investigation Society or Investigators Society, are my guests. They have a website. You can follow what you're hearing tonight on that website. We've got a link up. You can also investigate a great deal of what they've done in the past. In the past, we've had some pretty chilling stuff. Although I must admit, this last cut that we had to deal with maybe topped it all. I don't know. That that was quite some cut. Once again, Brendan and Barbara from Utah. All right, you two, we're back, and what I'd like to do is cover the remaining clips we have between now and the bottom of the hour, and then be able to take some calls for about a half hour at least. Can we do that?
 
-[02:14:41] Unknown Speaker 11:  
+[02:14:41] Unknown Speaker 12:  
 Yeah,
 
-[02:14:42] Unknown Speaker 12:  
+[02:14:42] Unknown Speaker 13:  
 Yeah,
 
 [02:14:42] Art Bell:  
@@ -1737,7 +1749,7 @@ Then this voice was recorded. It says, "He's been cut open."
 [02:18:40] Art Bell:  
 He's been cut open. All right.
 
-[02:18:44] Unknown Speaker 13 (recording):  
+[02:18:44] Unknown Speaker 14 (recording):  
 You're in the bank right now. You're in customer service.
 
 [02:18:57] Art Bell:  
@@ -1749,10 +1761,10 @@ Yes.
 [02:19:02] Art Bell:  
 Oh, okay. You agree with that? I thought you were saying it was a man's voice. No, it's a woman's voice. He's cut off. Let's one more time.
 
-[02:19:09] Unknown Speaker 13 (recording):  
+[02:19:09] Unknown Speaker 14 (recording):  
 You're in the bank right now. You're in customer service.
 
-[02:19:15] Unknown Speaker 14 (recording):  
+[02:19:15] Unknown Speaker 15 (recording):  
 You enter. You enter. You enter.
 
 [02:19:24] Art Bell:  
@@ -1860,16 +1872,16 @@ Oh, again! All right.
 [02:24:04] Barbara McBeath (recording):  
 Please come and talk with us.
 
-[02:24:10] Unknown Speaker 15 (recording):  
+[02:24:10] Unknown Speaker 16 (recording):  
 Be careful. Be careful. Be careful.
 
-[02:24:13] Unknown Speaker 16:  
+[02:24:13] Unknown Speaker 17:  
 Again.
 
 [02:24:19] Barbara McBeath (recording):  
 Please come and talk with us.
 
-[02:24:23] Unknown Speaker 15 (recording):  
+[02:24:23] Unknown Speaker 16 (recording):  
 Be careful. Be careful. Be careful.
 
 [02:24:34] Art Bell:  
@@ -1914,7 +1926,7 @@ And to me, this child sounds like the same child in track seven.
 [02:26:24] Art Bell:  
 All right. Oh, really? Okay. Here we go.
 
-[02:26:36] Unknown Speaker 17 (recording):  
+[02:26:36] Unknown Speaker 18 (recording):  
 Hey, Lee. Wait.
 
 [02:26:44] Art Bell:  
@@ -1965,7 +1977,7 @@ You think that'll be all right?
 [02:28:34] Brendan Cook (recording):  
 Yep.
 
-[02:28:34] Unknown Speaker 18 (recording):  
+[02:28:34] Unknown Speaker 19 (recording):  
 Walls.
 
 [02:28:46] Art Bell:  
@@ -2031,21 +2043,21 @@ Hello.
 [02:30:21] Brendan Cook (recording):  
 Okay.
 
-[02:30:21] Unknown Speaker 19 (recording):  
+[02:30:21] Unknown Speaker 20 (recording):  
 I was working.
 
-[02:30:22] Unknown Speaker 19 (recording):  
+[02:30:22] Unknown Speaker 20 (recording):  
 Uh huh.
 
 [02:30:22] Brendan Cook (recording):  
 Thank you.
 
-[02:30:23] Unknown Speaker 19 (recording):  
+[02:30:23] Unknown Speaker 20 (recording):  
 Huh.
 
 I was working.
 
-[02:30:25] Unknown Speaker 19 (recording):  
+[02:30:25] Unknown Speaker 20 (recording):  
 I was working.
 
 [02:30:29] Art Bell:  
@@ -2072,13 +2084,13 @@ Hello.
 [02:30:42] Brendan Cook (recording):  
 Okay.
 
-[02:30:43] Unknown Speaker 19 (recording):  
+[02:30:43] Unknown Speaker 20 (recording):  
 I was working.
 
 [02:30:46] Brendan Cook (recording):  
 Thank you.
 
-[02:30:48] Unknown Speaker 19 (recording):  
+[02:30:48] Unknown Speaker 20 (recording):  
 I was working. I was working.
 
 [02:30:54] Art Bell:  
@@ -2120,7 +2132,7 @@ To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The fir
 [02:35:35] Art Bell:  
 It is. Good morning, everybody. Brendan Cook and Barbara McBeath are my guests, two of the five GIS members. They record voices from the other side. I think I'm convinced there really is something to this. More questions about it all than answers, to be sure. But there's something to it. All right, folks. Brendan Cook, Barbara McBeath, GIS-they're all yours now. Are you two ready to take some calls?
 
-[02:36:19] Unknown Speaker 20:  
+[02:36:19] Unknown Speaker 21:  
 Oh, yeah.
 
 [02:36:20] Art Bell:  
@@ -2144,7 +2156,7 @@ Well, no, they can go, and they don't have to do it at nighttime. They can go du
 [02:38:26] Art Bell:  
 Also, so you do recommend cemeteries and those kinds of places.
 
-[02:38:30] Unknown Speaker 11:  
+[02:38:30] Unknown Speaker 12:  
 Yes.
 
 [02:38:32] Art Bell:  
@@ -2458,7 +2470,7 @@ Okay.
 [02:48:09] Brendan Cook (recording):  
 Thank you.
 
-[02:48:09] Unknown Speaker 19 (recording):  
+[02:48:09] Unknown Speaker 20 (recording):  
 Okay. Okay.
 
 [02:48:18] Caller 12 (Laurie):  

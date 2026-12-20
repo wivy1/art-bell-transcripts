@@ -1588,7 +1588,7 @@ Good. Okay. We'll try. So, can you try the wall again and let us know?
 I'll do that.
 
 [01:37:19] Art Bell:  
-Walk, don't run. That's the only advice I could give. Walk, don't run. It's going to hurt if you. But on the other hand, maybe that would show your determination. You just go way back and take a big run at the wall.
+Walk, don't run. That would be the only advice I could give. Walk, don't run. It's going to hurt if you. But on the other hand, maybe that would show your determination. You just go way back and take a big run at the wall.
 
 [01:37:35] Preston Dennett:  
 Yeah, I've done it, and I bounced right off.
@@ -1969,7 +1969,7 @@ But then the other thing that helps also for me is thinking about where you. I t
 It's easy to say. It's easy to say, but it's not so easy to actually do if you're afraid.
 
 [02:03:34] Caller 9:  
-Well, now I was afraid, and that was the thing. But Albert, you know, was saying oh, you just got to go with it, and I just got to the point where I you did I wasn't enjoying having the vibration thing all the time.
+Well, no, I was afraid, and that was the thing. But Albert, you know, was saying oh, you just got to go with it, and I just got to the point where I you did I wasn't enjoying having the vibration thing all the time.
 
 [02:03:45] Art Bell:  
 Oh no!

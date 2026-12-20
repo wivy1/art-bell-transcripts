@@ -279,7 +279,7 @@ I'd love to see her get on the air. I have to force her on the air. We do a litt
 Speaking of your radio station, you don't stream.
 
 [00:39:10] Art Bell:  
-No, we don't stream. Well, you know, there's a good reason for that, and and and I'm glad you asked the question because I can answer this for everybody. Do you know? And I I don't have the exact figures with me, but you play music like for our audience here in in Pahrump, right? And we pay BMI and ASCAP and whoever that other one is. You know, we pay for that. But if you stream, then you have to pay like 200% or 300% more. It's incredible, and so that stops the streaming. Believe me, it stops it. That's why so many stations stop their streaming because of those charges.
+No, we don't stream. Well, you know, there's a good reason for that, and I'm glad you asked the question because I can answer this for everybody. Do you know? And I I don't have the exact figures with me, but you play music like for our audience here in in Pahrump, right? And we pay BMI and ASCAP and whoever that other one is. You know, we pay for that. But if you stream, then you have to pay like 200% or 300% more. It's incredible, and so that stops the streaming. Believe me, it stops it. That's why so many stations stop their streaming because of those charges.
 
 [00:39:48] Caller 5 (Max):  
 Okay.
@@ -303,7 +303,7 @@ I don't know.
 You know,
 
 [00:40:25] Art Bell:  
-I mean, I don't know. I I I asked the same question before the war. I said, I'm not. I don't know why we're going to war, and I still don't know why we went to war. I honestly don't.
+I mean, I don't know. I asked the same question before the war. I said, I'm not. I don't know why we're going to war, and I still don't know why we went to war. I honestly don't.
 
 [00:40:39] Caller 5 (Max):  
 Well, you know, I hate to say this, but it's almost like America's like becoming a terrorist nation, while the government-I should say, not the people, but the government-well, in a matter of speaking. You
@@ -414,7 +414,7 @@ Okay. You know, I'm a ham operator, so I have an antenna, big in my case, a mons
 Right.
 
 [00:49:53] Art Bell:  
-It's a thousand feet around, and then I follow that up by putting another thousand-foot wire. The first one is fed; they're both fed in in in parallel and in phase at a hundred feet, and then the top antenna goes a thousand feet all the way around the property at 75 feet in altitude, past its feed point, and then there's another one that goes all the way around at 68 feet directly below it, and then I put in a ground system, one inch under the ground, below all of that. And anyway, the net result is between the ground system and between the antenna leads, if I take them off this protective device I have outside my window, I'm telling you, James, I've got almost 400 volts.
+It's a thousand feet around, and then I follow that up by putting another thousand-foot wire. The first one is fed; they're both fed in parallel and in phase at a hundred feet, and then the top antenna goes a thousand feet all the way around the property at 75 feet in altitude, past its feed point, and then there's another one that goes all the way around at 68 feet directly below it, and then I put in a ground system, one inch under the ground, below all of that. And anyway, the net result is between the ground system and between the antenna leads, if I take them off this protective device I have outside my window, I'm telling you, James, I've got almost 400 volts.
 
 [00:50:39] James McCanney:  
 Yes.
@@ -827,7 +827,7 @@ They get a lot of things about it wrong, and of course if they're operating with
 Right. And if you that's one of my the things I use in weather prediction. For example, last spring I did my annual hurricane prediction. I said that on June 27th there was a very minor energy contribution, and we had the hurricane Claudette. And I said there won't be any hurricanes until August 27th, and I said at that point the Earth is going to explode, and it did. And exactly, and then I said the other date is September 10th. Well, Hurricane Isabel. So all these dates are predictable. I
 
 [01:22:45] Art Bell:  
-Didn't know you had said all that. I mean, the audience, I'm sure, will hold your feet to the fire on that, and and and obviously you did say it, or you wouldn't make that claim. So congratulations, you made those predictions based on what you believe you know about the real physics of what drives our weather.
+Didn't know you had said all that. I mean, the audience, I'm sure, will hold your feet to the fire on that, and obviously you did say it, or you wouldn't make that claim. So congratulations, you made those predictions based on what you believe you know about the real physics of what drives our weather.
 
 [01:22:59] James McCanney:  
 Right, and and you cannot say, well, there's going to be hurricane right here at latitude, longitude, such and such, but you can say on such and such a date there's a high probability of tremendous energy flux, and these are the conditions that are right for hurricanes and typhoons. and we have most of the people don't know about all the typhoons in the Pacific this year. We've had a tremendous number. In fact, there's one right now called Marty.
@@ -881,7 +881,7 @@ Right.
 Why not give it a shot? Why not try?
 
 [01:24:50] James McCanney:  
-I think so. And also, the the the idea that trailer courts attract tornadoes is really true, because it's electrical.
+I think so. And also, the idea that trailer courts attract tornadoes is really true, because it's electrical.
 
 [01:25:00] Art Bell:  
 Hold on to that thought. We'll get right back to you. I I knew that had to be true. This is Coast to Coast AM.
@@ -1079,7 +1079,7 @@ The World Meteorological Association, something like that, a normally very staid
 Right, right.
 
 [01:40:11] Art Bell:  
-And and so what are they basing that on? Because they're using traditional meteorological knowledge and physics to explain. Well, they can't explain it, but but but that's what they'd be using versus what you believe to be true, right?
+And and so what are they basing that on? Because they're using traditional meteorological knowledge and physics to explain. Well, they can't explain it, but that's what they'd be using versus what you believe to be true, right?
 
 [01:40:27] James McCanney:  
 Right, right. But it's interesting that this past spring, in April, someone-and I'm not sure if it was defense or if it was NASA or who exactly-put these satellites up. But it came out as an announcement: two large, much bigger than SOHO, much more sophisticated satellites. A pair of them were sent up to monitor. Their sole purpose was to monitor the solar energy in every aspect, and they wanted two of them because they wanted a pair of eyes, so to speak. To, to when flares came out, that was one of the problems with SOHO, is that when a flare came out, you couldn't-you had one point of view, so you couldn't tell if it was coming at us or going away or whatever. But with the new pair, they would be able to tell this and much with better instruments, modern instruments measure the solar conditions, and we have not heard anything out of these two satellites. But they obviously sent them up there because they believe the solar energy is way above normal.
@@ -1947,13 +1947,7 @@ And I'm just wondering. Well, it mentioned about it was causing eight DS3 circui
 Right?
 
 [02:38:17] Caller 10 (Frank):  
-And I just wonder if it might be related to what was going on in the Northeast
-
-[02:38:21] Art Bell:  
-As well,
-
-[02:38:22] Caller 10 (Frank):  
-And without any type of connection.
+And I just wonder if it might be related to what was going on in the Northeast as well, and if that's any type of connection.
 
 [02:38:24] Art Bell:  
 Okay, it's certainly. Thank you. It's a very reasonable question. We had a a very notorious power failure, James, as he just noted. He also noted the areas affected: Las Vegas, the adjacent military bases from Nevada here, where I live, in Area 51, or the test site area, whatever you want to call it. I don't think they like Area 51. The test site will say, and he's saying, could this have been some sort of experiment? Obviously, implying it would have been at Area 51, similar to the one that you talked about in Canada.
@@ -2001,7 +1995,7 @@ Oh yes, am I?
 You are indeed.
 
 [02:40:04] Caller 11:  
-Yeah, I want to make a comment about the the the oil fields. That's that's a mis misnamed fact. There, that's dinosaurs and ferns and stuff like that. That they're responsible for the coal. They're not responsible for most of the oil. The oil is from plankton and from organic sediments that have settled down to the depths of the ocean in an anaerobic environment. Where
+Yeah, I want to make a comment about the oil fields. That's that's a mis misnamed fact. There, that's dinosaurs and ferns and stuff like that. That they're responsible for the coal. They're not responsible for most of the oil. The oil is from plankton and from organic sediments that have settled down to the depths of the ocean in an anaerobic environment. Where
 
 [02:40:28] Art Bell:  
 All right, James, what about that as an alternative, you don't buy that, do you?
@@ -2081,7 +2075,7 @@ Yes, sir.
 And I have a couple of points. I've got a better solution for James McCanney, but I'm also going to point out to you that I was at Carswell in Roswell, '46-'48. I was a top secret cryptographic technician, and I'd like to get on your program sometimes.
 
 [02:46:13] Art Bell:  
-Well, then you you you send me an email. Art Bell at `mindspring.com`. You send me an email, Art Bell at.
+Well, then you send me an email. Art Bell at `mindspring.com`. You send me an email, Art Bell at.
 
 [02:46:21] Caller 13 (Jim):  
 Any chance of sending you some mail?

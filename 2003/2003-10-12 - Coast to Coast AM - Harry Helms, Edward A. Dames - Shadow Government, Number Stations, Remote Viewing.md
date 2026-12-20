@@ -661,7 +661,7 @@ It's magic waves radio. It's magic.
 Yes.
 
 [00:39:10] Art Bell:  
-And I guess maybe that could that be why the Federal Communications Commission, when they you know stumble on a youngster who's just sort of off on the trip you just described, they they they don't really get them too hard.
+And I guess maybe that could that be why the Federal Communications Commission, when they you know stumble on a youngster who's just sort of off on the trip you just described, they don't really get them too hard.
 
 [00:39:25] Harry Helms:  
 For most youngsters, particularly the ones under say 18, it's a warning. Usually they say stop it, and then if it persists, it's when they bring in the heavy guns.
@@ -924,7 +924,7 @@ To reach Art Bell in the Kingdom of Nye, from West of the Rockies, dial 1-800-61
 You know, come to think of it, over the years I've interviewed every single remote viewer out there. Any note or distinction, and there is one thing that I note about all of them that I'll ask Ed about in a moment. No doubt about it. Over the years, I have interviewed the inner circle of the very best of the remote viewers in all the world, and when I bring up Ed, some of the topics that you and I have discussed in the fields we will plow tonight, they don't put you down. They don't say anything bad. In fact, Ed, they won't say anything at all. They actually refuse. If you bring up topics like the existence of God or the devil or Lucifer or extraterrestrials or anything of that venue, anything of that sort, they don't want to talk about it. Why is that?
 
 [01:07:14] Edward A. Dames:  
-Well, it's I when I started out when I broke the news of the existence of this project to the public in 1990, I started it out as a business. My first few years, it was as a consulting firm, scientific consulting firm to business, Fortune 500 companies, and it's pretty hard. You're going to get the business thrown out, the baby with the bathwater. If you start instead of talking about deep space propulsion projects and which of your hydrogen-based automobile power plant projects are going to fail, that kind of thing, that's one thing. But to all of a sudden start talking to your your your client about angels, extraterrestrials, and other dimensional intelligences and those kinds of things, you're going to lose some work and you're going to lose some credibility because you you pushed beyond the envelope.
+Well, it's I when I started out when I broke the news of the existence of this project to the public in 1990, I started it out as a business. My first few years, it was as a consulting firm, scientific consulting firm to business, Fortune 500 companies, and it's pretty hard. You're going to get the business thrown out, the baby with the bathwater. If you start instead of talking about deep space propulsion projects and which of your hydrogen-based automobile power plant projects are going to fail, that kind of thing, that's one thing. But to all of a sudden start talking to your client about angels, extraterrestrials, and other dimensional intelligences and those kinds of things, you're going to lose some work and you're going to lose some credibility because you you pushed beyond the envelope.
 
 [01:08:14] Art Bell:  
 That's true. I mean, so you're really not stepping on any toes other than your own when you do that, right?
@@ -1116,7 +1116,7 @@ Really, really, there wouldn't be that. Oh, it's just that again. The novelty, t
 All right, Ed, I'm still not sure that you answered my question fully. You you talk to me about the gathering of materials and that you've monitored that, but how do you project that it's an extraterrestrial agency that's absolutely responsible for doing the collecting. How do you know that part?
 
 [01:23:18] Edward A. Dames:  
-Here's what we know. They are capable of of at least transdimensional movement. They can move into another dimension. I won't get into all the technicalities that allow us to know that, but they can move into another dimension, in and out that way. That could be time. It could be a space dimension, but they can do that. Number two, the agency is directly connected, directly connected with an underground area on the planet Mars, and that underground area is a real operation center that has been responsible for an untold number of so-called UFO close encounters of the second kind and sometimes third kind, and we know a lot about that underground post. There's most of the things that are moving around in there and are creating these spheres that cut crop circles and and and project other things down here in terra firma are sentient machines. They are not carbon-based life forms. They they're machines that are extremely intelligent.
+Here's what we know. They are capable of of at least transdimensional movement. They can move into another dimension. I won't get into all the technicalities that allow us to know that, but they can move into another dimension, in and out that way. That could be time. It could be a space dimension, but they can do that. Number two, the agency is directly connected, directly connected with an underground area on the planet Mars, and that underground area is a real operation center that has been responsible for an untold number of so-called UFO close encounters of the second kind and sometimes third kind, and we know a lot about that underground post. There's most of the things that are moving around in there and are creating these spheres that cut crop circles and project other things down here in terra firma are sentient machines. They are not carbon-based life forms. They they're machines that are extremely intelligent.
 
 [01:24:27] Art Bell:  
 I remember a number of years ago, Ed, when you said one night something is alive, or something is coming alive,
@@ -1418,7 +1418,7 @@ Economically or in terms of militarily,
 Both.
 
 [01:42:55] Edward A. Dames:  
-If we knew economically, it would be the end of our country, perhaps Canada's economy as well, because right now we we we have to use we don't have sustainable farming to begin with.
+If we knew economically, it would be the end of our country, perhaps Canada's economy as well, because right now we have to use we don't have sustainable farming to begin with.
 
 [01:43:12] Art Bell:  
 It's I can only assume a weapon of this sort could not be a chemical agent that would have to be sprayed everywhere. This would have to be some sort of bioengineered item that would perpetuate its own existence, like some sort of horrible virus that would sweep across all of our wheat.
@@ -2146,7 +2146,7 @@ The loss of, in terms of biblical revelation, a third of the fishes in the sea, 
 That's a lot. Yeah, I guess in a way, then it doesn't matter. No. Except except for two thirds of the people that are that are left.
 
 [02:41:08] Edward A. Dames:  
-Well, eventually it'll matter when you when when you have to put when when you have to rebuild. Of course, it'll matter. So I'm you know I'm not being curt purposely. I'm just saying that that that we'll worry about that then.
+Well, eventually it'll matter when you when when you have to put when when you have to rebuild. Of course, it'll matter. So I'm you know I'm not being curt purposely. I'm just saying that we'll worry about that then.
 
 [02:41:21] Art Bell:  
 All right. West of the Rockies, you're on the air with Major Ed Dames. Hello.

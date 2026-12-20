@@ -1892,7 +1892,7 @@ Hi.
 Hello there.
 
 [02:44:01] Caller 10 (Whispering Oak):  
-Hello. Hi. This is Whispering Oak in a camp, Colorado, and I have been approached, or a friend of mine was approached, by a man called Caligastia, and he says that the truth has not come out about the Sacred Valley, and I would like to know what do you think about what he says, Ghost Wolf.
+Hello. Hi. This is Whispering Oak in a camp, Colorado, and I have been approached, or a friend of mine was approached, by a man called C-A-L-I-G-A-S-T-I-A, and he says that the truth has not come out about the Sacred Valley, and I would like to know what do you think about what he says, Ghost Wolf.
 
 [02:44:26] Robert Ghost Wolf:  
 What I think about that is that there's much too much negativity and the perceptions that the person is putting upon what the truth is, and that's all I really want to say about it. The truth hasn't come out only because it hasn't been thoroughly investigated, which is an ongoing situation, and there are more places that reflect to that. I can't help people who want to hold on to doom and gloom because that's not necessarily the picture.
