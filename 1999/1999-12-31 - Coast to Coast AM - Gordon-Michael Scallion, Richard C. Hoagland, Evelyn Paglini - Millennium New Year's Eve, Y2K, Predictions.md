@@ -5743,12 +5743,13 @@ Yeah, well, they got up to fifty above in North Pole. A friend of mine likes
 Fifty below, so he was kind of actually fifty above at North Pole is pretty scary. Yeah, I appreciate your call, sir. All right, thank you. Thank you, and that was prediction number seventy-one. East of the Rockies, you're on the air. Hi.
 
 [05:50:17] Caller 50:  
-Who are? Hello. How are you? Oh, quite well.
+Who are? Hello. How are you?
 
-Okay. First of
+[05:50:19] Art Bell:  
+Oh, quite well.
 
 [05:50:22] Caller 50:  
-All,
+Okay. First of all,
 
 [05:50:23] Caller 50:  
 I've got to tell you of some kind of freaky thing that happened here in Portland, Maine. White whales came into the harbor, and that's the first time in like. Are you saying this occurred when? This occurred the day before the time, time changeover to the new millennium. Really? White whales came into the harbor, and just at that same time, the whole street, this is towards the waterfront in Portland, Maine, dogs were barking.

@@ -1302,7 +1302,7 @@ Yes, but your motive is not to just let them have fun guessing about stuff. You 
 Well, that's a slightly different question. In fact, we are looking for talent.
 
 [01:30:48] Art Bell:  
-Oh, I'm sure you are. I'm sure that's the exact reason for this, isn't it? So, how many people got PSI?
+Oh, I'm sure you are. I'm sure that's the exact reason for this. So, how many people got PSI?
 
 [01:30:54] Dean Radin:  
 Well, we think that the previous estimates were something like a tenth of a percent of the population, and for this kind of game, it's more difficult. This is not the way that psi typically manifests in the real world.

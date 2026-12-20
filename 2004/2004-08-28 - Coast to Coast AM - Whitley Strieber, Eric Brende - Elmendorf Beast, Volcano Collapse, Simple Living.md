@@ -2009,7 +2009,7 @@ And then one of the benefits of it is that it is environmentally responsible, an
 Yes, but again, are the Minimites aware of the state of our environment?
 
 [02:46:06] Eric Brende:  
-Well, I think that they are aware, and some are more aware than others. You have degrees of that, and there are some who take it very seriously, but they're not keeping. They're not members of the Sierra Club.
+Well, I think that they are aware, and some are more aware than others. You have degrees of that, and there are some who take it very seriously, but they're not members of the Sierra Club.
 
 [02:46:17] Art Bell:  
 Right, they're members of their own club. No, I've got that. I was just wondering if they, you know, how do they get an awareness of the world? If you don't mind, in other words, some news in some way of what's going on in the world, must reach them, or does it not?

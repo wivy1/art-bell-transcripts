@@ -1312,7 +1312,10 @@ When it comes down to individuals, when we're dealing with an individual, whethe
 Well, I do know that people get very emotional about things. I get the emails from the listeners, and you know that they do say some of that. So,
 
 [01:33:30] Edward A. Dames:  
-Yeah, the gold and the predictions-they're very glamorous, and the people are watching those closely. But they're watching the missing children cases that we do for the wrong reason. And I don't care about taking hits in other arenas, but this is a very, as you know, missing children is a very, very important thing to me, and I just don't feel comfortable any longer talking about that publicly. We'll let whatever the press does with it; they can do that. Yes, we're bringing closure to a missing child's case in March when the snow melts in a particular area. Yes, we're going to roll up the BTK killer in Wichita, Kansas, and we will. I'm personally flying in to handle that one, but I'm not going to talk about it. I'm going. I'll just let you see the results. Okay, you'll see them.
+Yeah, the gold and the predictions-they're very glamorous, and the people are watching those closely. But they're watching the missing children cases that we do for the wrong reason. And I don't care about taking hits in other arenas, but this is a very, as you know, missing children is a very, very important thing to me, and I just don't feel comfortable any longer talking about that publicly. We'll let whatever the press does with it; they can do that. Yes, we're bringing closure to a missing child's case in March when the snow melts in a particular area. Yes, we're going to roll up the BTK killer in Wichita, Kansas, and we will. I'm personally flying in to handle that one, but I'm not going to talk about it. I'm going. I'll just let you see the results. Okay.
+
+[01:34:24] Art Bell:  
+You'll see them.
 
 [01:34:25] Art Bell:  
 All right. Hey, your movie. What's the status of your movie?

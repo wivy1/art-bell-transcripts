@@ -340,7 +340,7 @@ Nobody.
 I mean, yeah, no, me neither.
 
 [00:58:47] Art Bell:  
-I don't mean to be coming- I don't mean to be coming at you as a skeptic, doctor. I'm just trying to challenge you.
+I don't mean to be coming at you as a skeptic, doctor. I'm just trying to challenge you.
 
 [00:58:54] Jeffrey Long:  
 Oh yeah.

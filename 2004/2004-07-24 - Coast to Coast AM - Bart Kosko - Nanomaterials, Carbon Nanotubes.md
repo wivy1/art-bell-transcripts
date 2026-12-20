@@ -950,7 +950,7 @@ And since we have things happening at nano speeds, in principle, this I don't th
 Wow, that's a big issue. So you have your limits too.
 
 [01:39:43] Bart Kosko:  
-Sure, I don't. I think you know. Government serves a purpose for certain kinds of public goods, like public safety here or national defense. And you're really talking about something like that at that point.
+Sure. I think government serves a purpose for certain kinds of public goods, like public safety here or national defense. And you're really talking about something like that at that point.
 
 [01:39:58] Art Bell:  
 Well, true. Of course, it would be irresistible for our government. It would be irresistible, I suppose, for any government. But here's something I worry about. You know, what that would be true, truly, the ability to instantly, more or less, destroy ourselves as though we never were here. Right. And you know, they've been looking for alien civilizations for a long time now with SETI, and they're getting a little nervous, and they're beginning to say, "Well, you know, what if we don't find one in about fifty years, we're going to have to make some harsh remarks about the possibility of there being any life out there." And isn't it possible? I mean, just possible that any life form will eventually achieve perhaps the gray goo breakthrough point, and that's it for them. I mean, so no wonder we're not hearing from anybody. They all destroy themselves.

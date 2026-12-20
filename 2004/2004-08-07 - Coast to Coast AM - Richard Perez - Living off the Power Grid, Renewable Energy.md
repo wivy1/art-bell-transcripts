@@ -2463,7 +2463,7 @@ Hello.
 I'm proud of you two fellows and what you've done so much better than myself. Two quick statements and a question. One, the question is: Do these LEDs that run off 120 volt AC make noise and interfere with my radio reception of Art Bell?
 
 [02:49:33] Art Bell:  
-The answer to that's no. I run them here, sir. They don't. They don't bother anything. Next question.
+The answer to that's no. I run them here, sir. They don't bother anything. Next question.
 
 [02:49:37] Caller 20:  
 The next question is: These are statements where you use that foam on the outside the house where you get cold up in Canada. Don't make it more than about one and five eighths inch thick. Otherwise, it becomes a vapor barrier, and you'll get ice out there on the wall.

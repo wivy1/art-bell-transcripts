@@ -670,7 +670,7 @@ Absolutely, absolutely. And CTV took it and augmented it and brightened it right
 Now I really want to see it. I can't get on. It's all busy.
 
 [00:42:41] Todd Standing:  
-I'm sorry. Actually, it's all your fault. Actually, you guys put up my link, Coast to Coast, and my site's being. But it's been pretty since I got my petition. Has actually been certified by the Canadian Clerk of Petitions, and the House of Commons in Canada is going to vote on the law in the next 30 days or so. I've been getting some media, and what not, have been a few newspapers. So
+I'm sorry. Actually, it's all your fault. Actually, you guys put up my link, Coast to Coast, and my site's been... It's been pretty... Since I got my petition, it's actually been certified by the Canadian Clerk of Petitions, and the House of Commons in Canada is going to vote on the law in the next 30 days or so. I've been getting some media and whatnot. I've been in a few newspapers. So
 
 [00:43:01] Art Bell:  
 I see. All right, what? How did all of this begin for you? I've talked to a lot of Bigfoot investigators in my life, and I'm curious how it began for you.

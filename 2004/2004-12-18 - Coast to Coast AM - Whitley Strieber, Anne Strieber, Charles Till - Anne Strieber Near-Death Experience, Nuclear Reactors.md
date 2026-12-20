@@ -782,7 +782,10 @@ Yes, I don't know the answer to that, but
 A lot.
 
 [01:01:34] Charles Till:  
-But what you had, yes, a lot. But what you had was the worst possible reactor accident. You had the thing wide open to the sky and burning for days on end. It was just revolting.
+But what you had, yes, a lot. But what you had was the worst possible reactor accident. You had the thing wide open to the sky and burning for days on end.
+
+[01:01:50] Art Bell:  
+It was just revolting.
 
 [01:01:52] Art Bell:  
 And well, a lot of the world thought no such thing could really ever happen until that moment. I mean, I suppose it was you know there was some science fiction talk about it, but
