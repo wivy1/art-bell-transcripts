@@ -472,7 +472,7 @@ How about fire in the hole or something like that?
 Yeah, they should have
 
 [00:34:31] Art Bell:  
-Of the Rockies, you're on the air with Walt Umenhofer. Hi,
+East of the Rockies, you're on the air with Walt Umenhofer. Hi,
 
 [00:34:34] Caller 5:  
 Hey Art, how you doing, Walt?
