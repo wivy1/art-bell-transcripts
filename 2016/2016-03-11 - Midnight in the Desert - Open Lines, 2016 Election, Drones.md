@@ -714,7 +714,7 @@ Okay, you're going to the general.
 I've voted twice since I've gotten.
 
 [00:57:33] Art Bell:  
-You're going to the. You are going to the general, though, right?
+You are going to the general, though, right?
 
 [00:57:37] Caller 9:  
 Going to? Oh yeah, yes. Oh, absolutely.

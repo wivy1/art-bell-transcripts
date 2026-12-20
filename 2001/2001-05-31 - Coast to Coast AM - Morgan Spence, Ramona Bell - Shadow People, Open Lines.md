@@ -71,7 +71,7 @@ Yeah. The one that's perfect for it is the, I can't really describe the one, but
 All right. Maybe we can get Keith for tonight to bring the drawings back since we're going to be talking about this. Keith, if you would under what's new just for tonight, it's probably under what's older.
 
 [00:27:44] Caller 1:  
-Well, the exact one that I saw. It just it ran right through the door and went in through the crack. It ran through.
+Well, it was the exact one that I saw. It just it ran right through the door and went in through the crack. It ran through.
 
 [00:27:52] Art Bell:  
 Excuse me.
@@ -956,7 +956,7 @@ Right.
 Also, there could be ghosts. We need to expand. We have very narrow definitions of things as humans. We need to expand. I believe ghosts to include ghosts of other beings, because certainly, I don't believe that humans are the only beings that have souls.
 
 [01:17:05] Art Bell:  
-Oh, by the way, may I add that we've had photographs of ghost cats and ghost dogs, or shadow dogs and cats, depending on what you want to call them, maybe it's going to be interchangeable by the time the night is over. I don't know, but we've had many reports of shadow animals. Now, that's pretty interesting, since biblically they don't exactly have souls, not supposed to anyway, right?
+Oh, by the way, may I add that we've had photographs of ghost cats and ghost dogs, or shadow dogs and shadow cats, depending on what you want to call them, maybe it's going to be interchangeable by the time the night is over. I don't know, but we've had many reports of shadow animals. Now, that's pretty interesting, since biblically they don't exactly have souls, not supposed to anyway, right?
 
 [01:17:32] Morgan Spence:  
 Right, exactly, and that's why I don't place too much value on previous belief systems. I think that we need to gain some wisdom to go along with our knowledge and recognize that things do indeed change in the physical world, anyway, and that indeed they may change in the what I call the light energy world. The energy of a soul, I believe, when and I do believe it's a matter of when, not if, we are able to identify soul energy and measure it and detect its existence, we will find that it is so light and travels so quickly that it is just probably unfathomable by human brains.

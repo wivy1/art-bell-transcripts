@@ -306,7 +306,7 @@ Oh sure.
 Well, it's kind of something like that. And it was just pitch. The whole bottom of it was pitch black until it took off. And then the multicolored lights at the bottom.
 
 [00:30:32] Art Bell:  
-Multicolored lights at the bottom. So it isn't like it was. It not like it was on a rainbow, firing itself off on a rainbow or something.
+Multicolored lights at the bottom. So it isn't like it was, not like it was on a rainbow, firing itself off on a rainbow or something.
 
 [00:30:39] Caller 1 (Rose):  
 No, it was like when the thing powered up and took off. There were like these multicolored lights, and my daughter speechless. I grabbed her and I was shaking her, trying to snap her out of it because she was terrified. Oh God! She was famous, pointing at it.

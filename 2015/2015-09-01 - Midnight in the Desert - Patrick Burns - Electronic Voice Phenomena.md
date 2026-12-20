@@ -70,7 +70,7 @@ Absolutely, Charleston, Savannah, St. Augustine, Key West, New Orleans. It's lik
 Why?
 
 [00:13:14] Patrick Burns:  
-I've definitely noticed that. I'm not sure. I don't know if it's because people in the South are more open-minded to this sort of thing than they are elsewhere in the United States. Ghost stories are part of Southern folklore here. They always have been, and I think Southerners maybe embrace their haunted heritage a little bit more than other places. You know, and in Savannah, you know, we lay claim, we call ourselves America's most haunted city. It's believed to be just the amazing things that have happened here. You know, a lot there's a lot of history that took place in Savannah over its almost 300 years of existence. Some good things happened here. A lot of not so good things happened. But Savannah, in particular, is known throughout the paranormal circles as the city built on its dead. And
+I've definitely noticed that. I'm not sure. I don't know if it's because people in the South are more open-minded to this sort of thing than they are elsewhere in the United States. Ghost stories are part of Southern folklore here. They always have been, and I think Southerners maybe embrace their haunted heritage a little bit more than other places. You know, and in Savannah, you know, we lay claim, we call ourselves America's most haunted city. It's believed to be just the amazing things that have happened here. You know, a lot there's a lot of history that took place in Savannah over its almost 300 years of existence. Some good things happened here. A lot of not so good things happened. But Savannah, in particular, is known throughout the paranormal circles as the city built on its dead.
 
 [00:14:02] Art Bell:  
 City built on its dead?

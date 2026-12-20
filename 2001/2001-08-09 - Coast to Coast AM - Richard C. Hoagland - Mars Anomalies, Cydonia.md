@@ -2192,7 +2192,7 @@ No way, no way, no way. And the sun tidal force, by the way, goes as the inverse
 Okay.
 
 [01:44:40] Richard C. Hoagland:  
-So by the time I mean we have small solar tides on Earth. They're about half the height of the lunar tides. But by the time you get out to Mars, any solar tide is insignificant. Plus, Mars is rotating 24 hours, 37 minutes, half an hour longer than it takes the Earth to spin.
+So by the time I mean we have small solar tides on Earth. They're about half the height of the lunar tides. But by the time you get out to Mars, any solar tide is insignificant. Plus, Mars is rotating 24 hours, 37 minutes, half an hour longer than it takes for the Earth to spin.
 
 [01:44:59] Art Bell:  
 Okay.
@@ -3449,7 +3449,7 @@ About ten years ago, he published a book called The Snows of Olympus. That's bac
 Right.
 
 [02:35:46] Richard C. Hoagland:  
-And he chose Mars, and he did scene after scene, and he was entranced by Olympus Mons. Olympus Mons is this huge volcano, the size of Arizona or Kansas, Dorothy, sitting on the top of the Tharsis Bulge, at 19.5 degrees, by the way, that's also in this model.
+And he chose Mars, and he did scene after scene after scene, and he was entranced by Olympus Mons. Olympus Mons is this huge volcano, the size of Arizona or Kansas, Dorothy, sitting on the top of the Tharsis Bulge, at 19.5 degrees, by the way, that's also in this model.
 
 [02:36:05] Art Bell:  
 Right.

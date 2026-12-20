@@ -2062,7 +2062,7 @@ Yes, I am, Art. There are going to be two new world parks.
 World parks?
 
 [01:52:02] Caller 27:  
-There are going to be a world parks. There's going to be Jurassic Park 2050, and there is going to be another world park. It's going to be the second crater in Arizona, and it'll be called the Art Bell Memorial Meteor Crater.
+World parks. There's going to be Jurassic Park 2050, and there is going to be another world park. It's going to be the second crater in Arizona, and it'll be called the Art Bell Memorial Meteor Crater.
 
 [01:52:26] Art Bell:  
 Ah, yes. Well, I kind of envision the Art Bell Memorial Meteor Crater to be here.
