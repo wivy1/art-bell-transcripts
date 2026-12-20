@@ -2029,7 +2029,13 @@ Actually, it was pills.
 Pills.
 
 [02:02:53] Caller 27:  
-Yeah. And I assume that one group was the placebo group, and one group was yeah control, and that's the way it works. Yeah, right. Because I work in the department. So yes, and so what? What? What do you think happened? Nothing happened for I'd say a week, and then it started happening.
+Yeah. And I assume that one group was the placebo group, and one group was yeah control, and that's the way it works. Yeah, right. Because I work in the department.
+
+[02:03:04] Art Bell:  
+Yes, and so what do you think happened?
+
+[02:03:07] Caller 27:  
+Nothing happened for, I'd say, a week, and then it started happening.
 
 [02:03:13] Art Bell:  
 Is that every?

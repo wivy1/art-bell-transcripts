@@ -352,7 +352,7 @@ All right. You predicted the shuttle disaster, didn't you?
 Yes.
 
 [00:17:37] Art Bell:  
-How did that happen? What? When did you know? And what did you do?
+How did that happen? When did you know, and what did you do?
 
 [00:17:43] Beverly Jaegers:  
 Ah, you want some more stories? Okay. Everything I tell you can be checked to the max.

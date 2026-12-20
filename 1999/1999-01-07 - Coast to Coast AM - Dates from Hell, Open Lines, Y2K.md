@@ -271,7 +271,7 @@ I see. So it would be a manned affair.
 Yeah.
 
 [00:27:45] Art Bell:  
-Actually, that's kind of an intriguing idea. Thank you. At first blush, it sounds crazy, but why, really? Think about what the man said. He said, "You get a spacecraft out there, far enough, just the right distance between the Earth and the Sun, some number of moon lengths from the Earth, and you literally, at that point, filter all light that would be moving toward the Earth in the way you desired, and that that really actually might work." What do I know? I'm just a talk show host, but it might work. It's just one of those things that I don't think I would trust. Really don't think I would trust it. Could that be done? Is there any physicist in the audience who could tell me if that would actually be possible? It does seem like it would be possible. On the date from hell line, you're on the air.
+Actually, that's kind of an intriguing idea. Thank you. At first blush, it sounds crazy, but why, really? Think about what the man said. He said, "You get a spacecraft out there, far enough, just the right distance between the Earth and the Sun, some number of moon lengths from the Earth, and you literally, at that point, filter all light that would be moving toward the Earth in the way you desired, and that that really actually might work." What do I know? I'm just a talk show host, but it might work. It's just one of those things that I don't think I would trust. I really don't think I would trust it. Could that be done? Is there any physicist in the audience who could tell me if that would actually be possible? It does seem like it would be possible. On the date from hell line, you're on the air.
 
 [00:28:46] Caller 4:  
 Hello, is this Art Bell?
