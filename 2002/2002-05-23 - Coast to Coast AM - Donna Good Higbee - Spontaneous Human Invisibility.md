@@ -1688,10 +1688,10 @@ I think that's what it is. I really do. I don't think there's anything missing. 
 Good soulful people you would call them.
 
 [02:32:22] Donna Good Higbee:  
-Yeah, I guess so.
+Yeah, I guess so. I think so.
 
 [02:32:25] Art Bell:  
-I think so. That was a wild one.
+That was a wild one.
 
 [02:32:28] Donna Good Higbee:  
 That really was. Do you remember when I mentioned earlier about the one coming out of Africa?
