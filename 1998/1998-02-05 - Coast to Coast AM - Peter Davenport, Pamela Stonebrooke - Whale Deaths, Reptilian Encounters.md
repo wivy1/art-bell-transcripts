@@ -1106,7 +1106,7 @@ Yeah, and Strange Universe and the whole nine.
 So in other words, anything that I would pry out of you now about these two things would be utterly new.
 
 [01:28:57] Pamela Stonebrooke:  
-Oh yeah. I've done a lot of new things, but like I say, I don't want to disclose everything because I'm also writing a book and my co-author's in Hong Kong and I didn't have a chance to call him and say what because I talked about.
+Oh yeah. I've done a lot of new things, but like I say, I don't want to disclose everything because I'm also writing a book and my co-author's in Hong Kong and I didn't have a chance to call him and say, "What could I talk about?"
 
 [01:29:10] Art Bell:  
 Believe me when I tell you that anything that you would say now.

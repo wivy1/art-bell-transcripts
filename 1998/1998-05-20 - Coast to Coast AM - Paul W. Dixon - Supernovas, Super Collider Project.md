@@ -1265,7 +1265,7 @@ They were then criticized in the scientific literature for holding it back by 10
 Okay. Well, when I said debate, I was considering getting somebody from Fermilab in view of the fact that they seem to be pressing ahead, and getting them on there at some point with you.
 
 [01:58:58] Paul W. Dixon:  
-Well, I'd like to debate this with Doctor John Peoples. I have a great deal of respect for him. He's now the director of Fermilab, so he would be my choice. Okay. Very serious man, and I think he understands the kinds of dimensional physics that I'm talking about.
+Well, I'd like to debate this with Doctor John Peoples. I have a great deal of respect for him. He's now the director of Fermilab, so he would be my choice. Okay. He's a very serious man, and I think he understands the kinds of dimensional physics that I'm talking about.
 
 [01:59:18] Art Bell:  
 All right, I will indeed make an attempt to get Dr. John Peoples get hold of him and see if he would be interested in doing exactly that.

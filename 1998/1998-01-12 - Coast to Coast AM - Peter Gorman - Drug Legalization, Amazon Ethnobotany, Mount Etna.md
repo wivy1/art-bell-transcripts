@@ -119,7 +119,7 @@ At the risk of getting ordered tomorrow, what a gutless bum on this issue. You k
 You're absolutely right. The person who could really do it would probably be Gingrich or somebody on the far right. It would take somebody like that because anybody on the left is going to be immediately crucified by the right.
 
 [00:18:35] Peter Gorman:  
-Yes, and if Al Gore ends up being the presidential timber for 2000, even though he's admitted that he did it and admitted that he enjoyed it for years, mean either frequently, but you know, over a period of time, he can't have any credibility on the issue. It's too late, so I think we're going to be stuck. And you know, Gingrich's latest proclamation is either legalize it or let's make a rule that says if you import drugs, sell drugs, buy drugs, use drugs, we're going to cut your head off.
+Yes, and if Al Gore ends up being the presidential timber for 2000, even though he's admitted that he did it and admitted that he enjoyed it for years, which doesn't mean he did it frequently, but over a period of time, he can't have any credibility on the issue. It's too late, so I think we're going to be stuck. And you know, Gingrich's latest proclamation is either legalize it or let's make a rule that says if you import drugs, sell drugs, buy drugs, use drugs, we're going to cut your head off.
 
 [00:19:06] Art Bell:  
 Yeah.

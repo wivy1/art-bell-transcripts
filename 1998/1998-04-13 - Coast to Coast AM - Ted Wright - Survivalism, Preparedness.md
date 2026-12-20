@@ -1295,7 +1295,7 @@ The best way to store large amounts of drinking water is to have a good, clean c
 That's true.
 
 [01:36:45] Ted Wright:  
-Put in good, clean water. If your faucet water is not to your liking, then filter the water. There are many inexpensive filters now. Filter the water, and remember, the enemy of water is light and heat. So store the water in a cool, dark place. I like to store mine in the ground, but cool, dark place. Now we're talking about hurricanes. We're talking about tornadoes, etc. You're in earthquake country. There, you need your water in the ground. I have a pallet root cellar in my book, using pallets that are thrown away by the stores. Put your water in the ground, away from the house, because if your house comes down on top of your supplies,
+Put in good, clean water. If your faucet water is not to your liking, then filter the water. There are many inexpensive filters now. Filter the water, and remember, the enemy of water is light and heat. So store the water in a cool, dark place. I like to store mine in the ground, but cool, dark place. Now we're talking about hurricanes. We're talking about tornadoes, etc. You're in earthquake country. There, you need your water in the ground. I have a pallet root cellar in my book, using pallets that are thrown away by the stores. Put your water in the ground, away from the house, because if your house comes down on top of your supplies, then you're just as badly off as if you didn't have any at all.
 
 [01:37:36] Art Bell:  
 Very good point. Yeah, that's a very good point. All right, you mention in things that we might have talked about. HAARP. Now, the weather, as we know, is changing.

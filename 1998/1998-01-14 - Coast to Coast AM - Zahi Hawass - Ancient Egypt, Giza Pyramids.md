@@ -818,7 +818,7 @@ You know, I don't think really that she's killed at all, or she was intended to 
 All right, Doctor. Wildcard Line, you're on the air with Doctor Zahi Hawass. Where are you, please? Oh, Honolulu, Hawaii, KHVH. Yes, sir.
 
 [01:09:28] Caller 3 (Howard):  
-Yeah, this is Howard. Doctor Hawass, are you aware that I have three general points? Are you aware that George Bush and Barbara Bush will be at the pyramids of Egypt, December 31st, 1999? And then this was reported in 1989 Arizona Daily Star, do you know if he's going to be there?
+Yeah, this is Howard. Doctor Hawass, are you aware that I have three general points? Are you aware that George Bush and Barbara Bush will be at the pyramids of Egypt, December 31st, 1999? And then this was reported in 1989 in the Arizona Daily Star. Do you know if she's going to be there?
 
 [01:09:48] Zahi Hawass:  
 I met the whole family two months ago. The whole family of President of Mr. Bush, they came. Barbara Bush and her daughters, and the wives and the sons, all of them. And I have really a beautiful photograph with them.

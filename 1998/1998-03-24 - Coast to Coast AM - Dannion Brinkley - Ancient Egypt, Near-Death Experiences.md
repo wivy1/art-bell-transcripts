@@ -539,7 +539,7 @@ Hi, Scott.
 I have three questions. One quick question: When you have the debate, do you plan on taping it and playing it back on your on later shows?
 
 [00:46:49] Art Bell:  
-I can't answer that right now. I imagine certainly we will in one manner or another. Do you play back on the air? Not. I don't know.
+I can't answer that right now. I imagine certainly we will in one manner or another. Whether it would be a playback on the air or not, I don't know.
 
 [00:46:55] Caller 2 (Scott):  
 Okay.

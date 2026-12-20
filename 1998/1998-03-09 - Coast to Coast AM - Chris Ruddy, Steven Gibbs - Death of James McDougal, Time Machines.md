@@ -1901,7 +1901,7 @@ I can't believe I actually made it through. I'm sitting here dumbfounded. I've t
 Well, you're on, so there's not a lot of time here.
 
 [01:56:43] Caller 6 (Matt):  
-Okay. Okay. I'm a teacher, so I can't wasn't often. I got hit by the El Nino thing here, so we've got no school tomorrow. So, at any rate, maybe nothing happens by accident, and that's why I'm listening here tonight. I'm here pretty close. I've just got two questions.
+Okay. Okay. I'm a teacher, so I can't listen often. I got hit by the El Nino thing here, so we've got no school tomorrow. So, at any rate, maybe nothing happens by accident, and that's why I'm listening here tonight. I'm here pretty close. I've just got two questions.
 
 [01:56:57] Art Bell:  
 Okay.

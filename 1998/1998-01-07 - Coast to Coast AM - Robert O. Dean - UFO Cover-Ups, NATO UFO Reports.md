@@ -1574,7 +1574,7 @@ Well, I would like to remind the American people while I've got a little bit of 
 I guess that is the sixty-four billion dollar question.
 
 [01:26:38] Robert O. Dean:  
-Exactly, who makes those decisions? Who's sending all that black money?
+Exactly, who makes those decisions? Who's spending all that black money?
 
 [01:26:41] Art Bell:  
 Oh, Robert, hold on. We're at the bottom of the hour, and when we get back, we've got to really dive into the phones. All right, all right, all right. Stay right there, Robert O. Dean. It's been a couple of items. All right, from Portland, Oregon. Dear Art, ask Robert to please expand on what he read in the NATO documents on UFOs called the assessment.
