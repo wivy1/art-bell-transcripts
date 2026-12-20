@@ -392,7 +392,7 @@ Well, boy, let me tell you about the wind. I'm serious. We've been getting near 
 And we're getting the same thing up here. You are getting a heck of a lot of wind. I mean, I went golfing on Sunday, and you know, I mean, the ball was flying all over the place because of the wind. I mean, because of my golfing ability, obviously.
 
 [00:42:02] Art Bell:  
-Well, what I was- listen, we're almost out of time. But what I was going to suggest is, if it would be, you could say, good for us, more rain, and/or good for Russia if they were involved, then it would have to be bad for some people in third-world nations who would be expecting either rain or dry, depending on what was "quote" normal for them.
+Well, listen, we're almost out of time. But what I was going to suggest is, if it would be, you could say, good for us, more rain, and/or good for Russia if they were involved, then it would have to be bad for some people in third-world nations who would be expecting either rain or dry, depending on what was "quote" normal for them.
 
 [00:42:25] Caller 5 (John):  
 Well, you know the one thing you said before about the scientists. You know, like you know, you don't have the trust in them. I don't know if they know what they're doing when they're playing. Do you? Do you trust them?

@@ -899,7 +899,13 @@ Hi, this is Shara. I'm from Minneapolis, and I just wanted - nice to talk to you
 All right.
 
 [01:57:35] Caller 14 (Shara):  
-And good to hear you, Michael. Have you ever heard of the book *Black Gold Stranglehold*?
+And good to hear you, Michael.
+
+[01:57:38] Micheal Sunanda:  
+Thank you.
+
+[01:57:39] Caller 14 (Shara):  
+Have you ever heard of the book *Black Gold Stranglehold*?
 
 [01:57:43] Micheal Sunanda:  
 Yes, I've. I've heard of it, and it's probably more bad news about this than I really want to go into. I've been more focusing on learning teaching permaculture and then and bicycling and so on. Then, and I would guess that it's a expose of the horrible things that the oil industry and the military have been doing.

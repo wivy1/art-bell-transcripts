@@ -1956,7 +1956,7 @@ But this it's real mundane. He just walks through the place and doesn't bother a
 Sure.
 
 [02:25:13] Caller 33:  
-Very old, very impressive building. everyone I know who lived there was terrified. I mean, literally terrified to go downstairs when it was dark. And you know, it just it was my job, for instance, to go turn on the lights in the morning, Sunday morning. I had to go turn. My dad, many years later, said, "Well, I didn't want your sisters doing that. You know, why do I have to?"
+Very old, very oppressive building. Everyone I know who lived there was terrified. I mean, literally terrified to go downstairs when it was dark. And you know, it just it was my job, for instance, to go turn on the lights in the morning, Sunday morning. I had to go turn. My dad, many years later, said, "Well, I didn't want your sisters doing that. You know, why do I have to?"
 
 [02:25:39] Art Bell:  
 Well, right, lucky you.

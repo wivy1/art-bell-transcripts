@@ -224,7 +224,7 @@ Well, I don't care. You know, in this country, no matter where you are, we're on
 Well, I'm clear out by Death Valley. I'm on the other side. You know where Trona is?
 
 [00:30:38] Art Bell:  
-Yeah. You should be able to. You should be able to get several stations out there. I would say offhand, KDWN, Las Vegas, 720. I would say KFI, the Mighty 640 in Los Angeles. I would say 1000 from Seattle. I would. There's a whole bunch.
+Yeah. You should be able to get several stations out there. I would say offhand, KDWN, Las Vegas, 720. I would say KFI, the Mighty 640 in Los Angeles. I would say 1000 from Seattle. I would. There's a whole bunch.
 
 [00:30:56] Caller 4:  
 Oh yeah, I know, but they fade in and out, and I've got.

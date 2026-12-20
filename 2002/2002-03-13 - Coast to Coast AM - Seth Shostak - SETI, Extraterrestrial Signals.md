@@ -2110,7 +2110,7 @@ Not enough proof. And the second thing to keep in mind is that people have looke
 All right. A couple of very quick things. We're running out of time. Isn't it possible that extraterrestrials, despite the way we think about them, might have absolutely no interest whatsoever in communicating with either other life or specifically with us?
 
 [02:51:40] Seth Shostak:  
-It's quite possible, but we'll never we'll never hear from those guys. Simple bottom line. You're only going to hear from the guys who've got big transmitters turned on for whatever reason, and one reason they might do it is to avoid incoming rocks. You know, they might need some big radars to look for that.
+It's quite possible, but we'll never hear from those guys. Simple bottom line. You're only going to hear from the guys who've got big transmitters turned on for whatever reason, and one reason they might do it is to avoid incoming rocks. You know, they might need some big radars to look for that.
 
 [02:51:55] Art Bell:  
 It's true. And on behalf of Stanton Friedman, I really should ask you: At some point, when you get back from Arecibo and you're relaxed at home, would you consider debating Stanton? Would you like to do that?

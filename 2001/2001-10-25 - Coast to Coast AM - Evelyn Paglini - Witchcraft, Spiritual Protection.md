@@ -1352,10 +1352,10 @@ I'm kind of curious what you did to them.
 Well, don't want to talk about it.
 
 [01:27:23] Art Bell:  
-Don't want to talk about it.
+Don't want to talk about it. Okay.
 
 [01:27:28] Evelyn Paglini:  
-Okay. Let's just say that they certainly paid very, very dearly. And unfortunately, first I took every person around them, and then them. I made them watch.
+Let's just say that they certainly paid very, very dearly. And unfortunately, first I took every person around them, and then them. I made them watch.
 
 [01:27:38] Art Bell:  
 Oh, you were angry. You were really angry.

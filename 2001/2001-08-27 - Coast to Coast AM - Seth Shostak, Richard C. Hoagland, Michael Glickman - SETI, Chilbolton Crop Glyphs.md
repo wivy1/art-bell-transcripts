@@ -245,7 +245,7 @@ Oh, FM stations too, I bet.
 Also, FM radio stations. So turn them all off. We'll be okay.
 
 [00:12:52] Art Bell:  
-So, conceptually, then, I just wanted to flesh out your position on it. You were- you would do it again today.
+So, conceptually, then, I just wanted to flesh out your position on it. You would do it again today.
 
 [00:12:58] Seth Shostak:  
 Yeah, I think that a three-minute demonstration- I tell you what was interesting about this, not so much the transmission per se, because that was just a very simple technical exercise. I think that the really interesting thing was, as you point out, coming up with this message. What would you say to the aliens? You know, I'm sure that that was the subject of lots of discussion, and we've talked a little bit about it tonight. I mean, it's just not entirely clear what you would tell.

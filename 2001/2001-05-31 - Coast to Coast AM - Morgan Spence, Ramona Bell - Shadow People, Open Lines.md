@@ -65,7 +65,7 @@ Yeah. Well, actually, I want to compare that to one of the drawings that you hav
 Oh, and we have a lot of drawings. Yeah.
 
 [00:27:22] Caller 1:  
-Yeah. The one that's perfect for it is the I'm not I can't really describe the one, but it's I can't really describe it like a little child, but it's just an image.
+Yeah. The one that's perfect for it is the, I can't really describe the one, but it's I can't really describe it like a little child, but it's just an image.
 
 [00:27:33] Art Bell:  
 All right. Maybe we can get Keith for tonight to bring the drawings back since we're going to be talking about this. Keith, if you would under what's new just for tonight, it's probably under what's older.
@@ -770,7 +770,7 @@ Really.
 So I freed it and let it go outside, but it was indeed a mouse, and so this was a very real thing that I was seeing. But had I not put the trap out, I probably would have never known. I would have continued to think that it was something I was seeing out of the corner of my eye that was my imagination. And so it's the same thing with shadow people. Just because it's out of the corner of your eye, just because you can't see it dead on, doesn't mean it's not there. Because of course the parallel is that we have many things that we know are real that we still can only see out of our peripheral vision.
 
 [01:03:00] Art Bell:  
-Well, when I wrote those words that were that really went to the core of what the program was to be about, I think I instinctually understood that I was seeing some real phenomena, something I really couldn't identify, but I felt strongly enough about it to put it to words.
+Well, when I wrote those words that really went to the core of what the program was to be about, I think I instinctually understood that I was seeing some real phenomena, something I really couldn't identify, but I felt strongly enough about it to put it to words.
 
 [01:03:17] Morgan Spence:  
 Exactly.

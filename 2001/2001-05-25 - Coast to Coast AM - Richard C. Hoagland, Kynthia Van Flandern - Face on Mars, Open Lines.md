@@ -386,7 +386,7 @@ And the more I looked at it, and the more I, you know, in those days we didn't h
 Right.
 
 [00:38:10] Richard C. Hoagland:  
-And I said, you know, Mark, this is the best we've ever seen this, but I had to physically cut them apart and paste them together, and when I did that, it would just it just leaped out at me. And of course, everybody said I was crazy. They all said, "Oh, come on, there's not enough data." Well, tonight we got enough data, and when you see the emails that have come into Enterprise, right? It's about nine to one of the people who see it, and the most amazing thing is Gary Posner's reaction. I mean, the Skeptical Inquirer can never be considered a prejudiced source in favor of our model, right?
+And I said, you know, Mark, this is the best we've ever seen this, but I had to physically cut them apart and paste them together, and when I did that, it just leaped out at me. And of course, everybody said I was crazy. They all said, "Oh, come on, there's not enough data." Well, tonight we got enough data, and when you see the emails that have come into Enterprise, right? It's about nine to one of the people who see it, and the most amazing thing is Gary Posner's reaction. I mean, the Skeptical Inquirer can never be considered a prejudiced source in favor of our model, right?
 
 [00:38:43] Art Bell:  
 Right.

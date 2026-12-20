@@ -1922,7 +1922,7 @@ It's going to depend on where they feel morally they should accept the money fro
 I've heard rumors, Sir Charles, that the environment in China right now-maybe you can confirm this-is much like it was during the '70s oil shortage in the U.S., and that was a pretty severe climate. Is it that bad in China now?
 
 [01:17:22] Charles Shults III:  
-From what I understand, yes, it is, and there are desperate needs of sources of energy because they are a huge economic growth point at this time in history. Their biggest burst of growth they've ever had, and also look at this from another standpoint. It looks like the Chinese are going to have somebody on the moon in just a very few years. Perhaps this is the sort of thing we need to get our government to get moving on space travel.
+From what I understand, yes, it is, and there are desperate needs of sources of energy because they are a huge economic growth point at this time in history. They're at their biggest burst of growth they've ever had, and also look at this from another standpoint. It looks like the Chinese are going to have somebody on the moon in just a very few years. Perhaps this is the sort of thing we need to get our government to get moving on space travel.
 
 [01:17:48] Art Bell:  
 Why do you think the Chinese want back or want to get to the moon?

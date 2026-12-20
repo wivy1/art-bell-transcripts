@@ -55,7 +55,7 @@ The Last Vampire.
 The Last Vampire.
 
 [00:07:05] Whitley Strieber:  
-It's going to be made into a movie. We're talking about and thinking about actors and actresses for it now, and it's exciting. It's it got amazing good reviews. The pre, the in the publishing industry has certain reviewers. There's a company called Kirkus Reviews that alerts the industry to what they think is good and what isn't. And normally I get just savaged because my subject matter. They punish me because I'm my subject matter is a little weird.
+It's going to be made into a movie. We're talking about and thinking about actors and actresses for it now, and it's exciting. It's it got amazing good reviews. The publishing industry has certain reviewers. There's a company called Kirkus Reviews that alerts the industry to what they think is good and what isn't. And normally I get just savaged because my subject matter. They punish me because I'm my subject matter is a little weird.
 
 [00:07:36] Art Bell:  
 Well, I know we got pretty punished after Superstorm.

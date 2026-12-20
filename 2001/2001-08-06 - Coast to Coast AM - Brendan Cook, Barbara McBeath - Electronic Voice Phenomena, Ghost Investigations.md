@@ -2675,7 +2675,7 @@ What's going on, man? My name's Scott. I'm from Houston, Texas.
 Okay, Scott.
 
 [02:34:05] Caller 18 (Scott):  
-I just have I just want to ask when y'all play the samples of the ghost, it's weird how it has this microphone feedback. Is that from the ghost or whatever the you know whatever's on tape?
+I just want to ask when y'all play the samples of the ghost, it's weird how it has this microphone feedback. Is that from the ghost or whatever the you know whatever's on tape?
 
 [02:34:19] Art Bell:  
 I'm not sure what you mean.

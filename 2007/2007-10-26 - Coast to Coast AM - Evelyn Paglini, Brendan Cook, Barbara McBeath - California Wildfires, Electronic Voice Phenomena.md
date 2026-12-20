@@ -779,7 +779,7 @@ Correct. Yes.
 Okay. With all of that in mind, let's do one. Let's let's do. Let's give him a little taste here. Number 1 is.
 
 [00:57:18] Brendan Cook:  
-All right. This first one is from Virginia City in Nevada. I'm sure you know where that's at.
+All right. This first one is from Virginia City in Nevada, which I'm sure you know where that's at.
 
 [00:57:25] Art Bell:  
 Oh yes.
@@ -1223,7 +1223,7 @@ It's not
 It's so low.
 
 [01:17:05] Art Bell:  
-It's not. I suppose somebody might suggest, oh well, it's Barbara or somebody with you, asking if you're okay. Obviously, following now that was quite a tumble. You come out of that all right?
+It's not. I suppose somebody might suggest, oh well, it's Barbara or somebody with you, asking if you're okay. Obviously, following now that was quite a tumble. Did you come out of that all right?
 
 [01:17:19] Brendan Cook:  
 I felt it for a few days after that. I can be honest.

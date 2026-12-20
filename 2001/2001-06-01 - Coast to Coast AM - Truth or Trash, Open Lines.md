@@ -1777,7 +1777,7 @@ You believed he did sound sincere, didn't he?
 I've heard some fish stories, and this one sounds believable.
 
 [01:21:53] Art Bell:  
-It does indeed. But that's a long-that's a very long way.
+It does indeed. But that's a very long way.
 
 [01:21:56] Caller 34 (David):  
 Yeah, I agree.

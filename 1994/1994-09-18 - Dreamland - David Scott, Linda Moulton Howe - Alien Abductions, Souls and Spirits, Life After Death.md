@@ -293,10 +293,10 @@ Yes.
 Yes, it is. There were some very early studies that I just can't shake from my mind, David, regarding people who died and were actually measured with regard to weight, and actually were measured to have had their weight change at the at the very moment of death. Right? And there was no other explanation anybody could give other than you know that it was the soul.
 
 [00:32:20] David Scott:  
-Yes, the spirit. Yeah, people have. It's essential to understand that spirit is matter. It's a refined form of matter, but matter nonetheless.
+Yes, the spirit. Yeah, people have. It's essential to understand that spirit is matter. It's a refined form of matter, but matter nevertheless.
 
 [00:32:31] Art Bell:  
-Is matter in the sense it is energy?
+Is it matter in the sense it is energy?
 
 [00:32:34] David Scott:  
 Well, energy is matter. Matter is energy. You know, but the thing is that the soul, the spirit, is actually a refined- is refined matter, and it vibrates at a higher frequency than your physical body. If you consider everything around you is one huge vibration, everything in the universe vibrates at some sort of level, and as I've discovered, and as are related in Life in the World Unseen and Heavenly Ways of Earth's Graduates, they- they talk a great deal about the vibrational level of an individual. And so, yes, when a spirit leaves the body, you're actually losing matter from the body. So, yes, I would say it could be measured.
@@ -1149,7 +1149,7 @@ Yeah.
 [01:24:05] Caller 12 (Robin):  
 All right. I said this is something that happened to me and my brothers about 15 years ago, back when we were about 13 years old. But in two separate instances, my two younger brothers were sleeping in the same room together, and me and my older brother, we had a room together. And on both occasions, something appeared in a room. And like I said, only one of us in each room seen it, and the other one that was there sleeping, more or less couldn't be woken up at the time.
 
-And the two that did see it said that this thing was as tall as the room, probably eight and a half feet tall. They said that it was a huge, muscular- that it was so much darker than the regular, what you would consider, you know, dark, you know, a night, say two in the morning, that you could see it, you know, like, you know, plain as day. And both- and my two brothers said that it was a, you know, huge, muscular, and it was, you know, pitch black, and the only thing on it that wasn't incredibly dark was the eyes. They said that the eyes were glowing red, you know, and it, you know, had a big black bald head. It didn't have any horns or anything like that. But they both assumed, you know, obviously, that it was some kind of demon, and that it stood there, you know, like the foot of the bed staring at them for probably an hour or two.
+And the two that did see it said that this thing was as tall as the room, probably eight and a half feet tall. They said that it was a huge, muscular- that it was so much darker than the regular, what you would consider, you know, dark, you know, at night, say two in the morning, that you could see it, you know, like, you know, plain as day. And both- and my two brothers said that it was a, you know, huge, muscular, and it was, you know, pitch black, and the only thing on it that wasn't incredibly dark was the eyes. They said that the eyes were glowing red, you know, and it, you know, had a big black bald head. It didn't have any horns or anything like that. But they both assumed, you know, obviously, that it was some kind of demon, and that it stood there, you know, like the foot of the bed staring at them for probably an hour or two.
 
 And I said I was in the room at, you know, in one instance, and I remember my brother pushing me, you know, to wake me up, and as soon as I woke up and went to, like, you know, roll over and look, it's like I fell out dead asleep.
 
@@ -1740,7 +1740,7 @@ It has. It has tremendously.
 All right. Thank you very much.
 
 [02:04:15] David Scott:  
-You are. That's a fascinating story, and there's thousands, if not millions, of people all over the world who have had these kind of experiences.
+You know, Art, that's a fascinating story, and there's thousands, if not millions, of people all over the world who have had these kind of experiences.
 
 At the end of the program, if it's okay, I'd like to give out an address for people with these kind of stories to contact me with, because I would love to hear from them.
 

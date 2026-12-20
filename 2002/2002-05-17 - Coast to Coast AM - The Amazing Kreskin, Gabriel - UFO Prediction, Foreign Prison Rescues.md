@@ -428,7 +428,7 @@ I'm dealing with the mind, the power of suggestion, thought reading. Now, Johnny
 I remember watching you on.
 
 [00:41:49] The Amazing Kreskin:  
-Yes, and he'd say to me, "You know, Kreskin, I do sleight of hand." Meaning Carson, he says, "But what you do with the mind with cards?" And obviously, if you saw me tonight at the Silverton, by the way, a lot of people, UFO people, are coming to ask me questions after the show. But if you see what happens with cards on stage, and they're not, it's not sleight of hand. I mean, I had someone leave the set, go into the back of the theater, and just take a set of cards and concentrate on them. And I read in the order that they were looking at them. The this is why I can't play poker anywhere on the face of the earth. I mean, I'd be you'd be interviewing me in concrete tomorrow.
+Yes, and he'd say to me, "You know, Kreskin, I do sleight of hand." Meaning Carson, he says, "But what you do with the mind with cards?" And obviously, if you saw me tonight at the Silverton, by the way, a lot of people, UFO people, are coming to ask me questions after the show. But if you see what happens with cards on stage, and it's not sleight of hand. I mean, I had someone leave the set, go into the back of the theater, and just take a set of cards and concentrate on them. And I read in the order that they were looking at them. The this is why I can't play poker anywhere on the face of the earth. I mean, I'd be you'd be interviewing me in concrete tomorrow.
 
 [00:42:25] Art Bell:  
 So,
@@ -2924,7 +2924,7 @@ All right. Well, let me look. Let me modify.
 You know, I know what you mean by that.
 
 [02:42:23] Art Bell:  
-Let me, but sure, but let me take his question, change it a little bit. There are many, many Americans who believe, even though we've got the best government, and I'm, boy, I'm totally behind that. We do, but there aren't many Americans, Gabriel, who believe that there's a power structure beneath and aside from and separate from the elected officials, we know that operate outside, totally outside the bounds, even within this country, of every civil right you think you have. A total underground government that exercises its own justice for its own goals, whatever you know people believe those to be. Do you think there is such an operational reality in this country?
+Let me, but sure, but let me take his question, change it a little bit. There are many, many Americans who believe, even though we've got the best government, and I'm, boy, I'm totally behind that. We do, but there are many Americans, Gabriel, who believe that there's a power structure beneath and aside from and separate from the elected officials, we know that operate outside, totally outside the bounds, even within this country, of every civil right you think you have. A total underground government that exercises its own justice for its own goals, whatever you know people believe those to be. Do you think there is such an operational reality in this country?
 
 [02:43:15] Gabriel:  
 Yes.

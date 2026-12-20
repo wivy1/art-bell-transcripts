@@ -1607,7 +1607,7 @@ Through a force. And we're saying why? Because the magnet is no longer there.
 That's right. Well, I was just trying to come up with a parallel.
 
 [01:59:11] Gregg Braden:  
-Well, that that would be that would be an analogy. There is obviously something going on in mail that we understand, but with the DNA now, now for them to even think, to even suspect that physical DNA would have an effect on the non-physical matter.
+Well, that would be an analogy. There is obviously something going on in mail that we understand, but with the DNA now, now for them to even think, to even suspect that physical DNA would have an effect on the non-physical matter.
 
 [01:59:25] Art Bell:  
 Well, it documents the force that we're trying to talk about here.
