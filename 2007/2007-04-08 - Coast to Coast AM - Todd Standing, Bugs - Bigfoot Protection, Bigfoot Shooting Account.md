@@ -157,7 +157,7 @@ And let's have your social security number. Come on, think about it for a moment
 Yeah.
 
 [00:20:03] Art Bell:  
-What kind of answer do you expect? Give me a break.
+So what kind of answer do you expect? Give me a break.
 
 [00:20:06] Caller 2:  
 Well, you don't have to get upset about it.

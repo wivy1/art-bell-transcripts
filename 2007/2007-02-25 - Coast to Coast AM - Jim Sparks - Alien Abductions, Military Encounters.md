@@ -722,7 +722,7 @@ Yes, yeah, exactly. Have you been contacted at all by anybody who didn't pull yo
 I worked with a guy. This well, now you know, telling you yourself, and the many people with your show, and I won't mention names, and I won't mention what company, and I won't mention any of that. That I'll be - still - because I promised not to share this. But I worked with for six months a rather large defense contractor regarding these experiences and these guys. Oh, yeah, these guys were not related to any of the interactions that I've had with human beings that I've seen or any of the military people that I've seen. And so for half a year, I worked with a particular company, which you know I wasn't. I'm sorry.
 
 [01:54:01] Art Bell:  
-They came to you.
+They came to you?
 
 [01:54:02] Jim Sparks:  
 Yeah, yeah. As a matter of fact, I was speaking at a conference, and the individual who played a big part in that company came to me and talked to me. And so he was extremely interested in what I had to say and the experiences that I go went through and a lot of the details. And so worked closely with this guy for about right at six months. This was several years ago, and so now you like a person, me like a person. You notice I don't hold back on a lot of things that I experience. Right. But if someone that specifically says, "Promise me you won't." I don't care if you say what I'm saying now, and really, do I even talk about this? And I said, "Yeah, I agreed to do that." So, but that has happened that way,
