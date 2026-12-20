@@ -1641,7 +1641,7 @@ Okay.
 I was told that it used to be an old mill, an old lumber mill that used to sit there at that property, in back in the Old West days. And I don't know there could have been deaths at that location at one time. But it's pretty active in that store.
 
 [02:00:25] Art Bell:  
-You two. Do you think? Do you think that it's the actual physical place that you're in, as in a mausoleum or a graveyard, or I don't know, a theater or wherever it is you are, or it's the area itself? In other words, if you were to suddenly remove the theater, would the spirits still be haunting the same physical place?
+You two. Do you think that it's the actual physical place that you're in, as in a mausoleum or a graveyard, or I don't know, a theater or wherever it is you are, or it's the area itself? In other words, if you were to suddenly remove the theater, would the spirits still be haunting the same physical place?
 
 [02:00:49] Barbara McBeath:  
 I believe so. This town, this particular town, it used to be quite a big railroad town in its heyday.

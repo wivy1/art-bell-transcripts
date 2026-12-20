@@ -842,7 +842,7 @@ While you're contemplating what would happen if Yellowstone let go, and lava was
 Once again, Robert Felix, and ladies and gentlemen, his book is Not by Fire but by Ice, and that book has been out how long now?
 
 [01:28:44] Robert Felix:  
-It's been out since 1997. It's I did upgrade it last year, and it's on its I think it's fourth printing, something like that.
+It's been out since 1997. I did upgrade it last year, and I think it's fourth printing, something like that.
 
 [01:28:53] Art Bell:  
 That's a good one, then.

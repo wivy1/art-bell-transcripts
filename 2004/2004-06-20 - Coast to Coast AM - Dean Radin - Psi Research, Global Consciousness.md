@@ -1613,7 +1613,7 @@ That doesn't mean that we don't see effects on terrorist acts, because we do.
 Right.
 
 [01:46:19] Dean Radin:  
-But they're just not anywhere near as big as the beneficial thoughts, which is a kind of a sigh of relief. You know, again, it was surprise. It was surprising. We didn't know what we were going to get beforehand, but that's what the data is pointing to. But that, but the person who wrote the email is correct. That I do think actually that if you have essentially in psychic space competing wishes,
+But they're just not anywhere near as big as the beneficial thoughts, which is a kind of a sigh of relief. You know, again, it was surprising. We didn't know what we were going to get beforehand, but that's what the data is pointing to. But that, but the person who wrote the email is correct. That I do think actually that if you have essentially in psychic space competing wishes,
 
 [01:46:46] Art Bell:  
 Yes,

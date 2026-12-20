@@ -868,7 +868,7 @@ Well, I okay. Yeah. How can it not faze you if the sirens are going off? This me
 I think I was at McDonald's.
 
 [00:50:01] Art Bell:  
-Uh huh. And so it's just quarter mac as you quarter pounder or whatever as usual, huh?
+Uh huh. And so it's just quarter pounder or whatever as usual, huh?
 
 [00:50:07] Caller 11 (Jude):  
 Yeah, it's just you know I think you get kind of used to it.
@@ -2488,7 +2488,7 @@ Sounds like a good thing to think about. Somebody mentioned earlier about the un
 Right.
 
 [02:02:24] Caller 32:  
-You think it's a possibility that maybe the galaxy expands to a point and then it all sucks back in. Is that have you is that a theory?
+You think it's a possibility that maybe the galaxy expands to a point and then it all sucks back in. Is that a theory?
 
 [02:02:33] Art Bell:  
 Oh yes. Well, it was a long certainly a theory for a very long time. It's kind of being discarded now, and that would be the universe that expands and expands and then, like a rubber band, reaches the point where it begins to snap back. And for some reason, cosmologists have been abandoning that theory in favor of the ever expanding universe. That appears to be the most popular right now. Others believe it's a static universe. We argue about the very nature of things that are around us. In other words, we are not sure. There are just good theories out there. Some better than others. Wildcard line, you're on the air. Hi.
