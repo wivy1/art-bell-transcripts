@@ -201,7 +201,7 @@ But I know, but you used that word imparted. I like that word because that's how
 Okay, there you go.
 
 [00:19:09] Adam Ambrose:  
-Remember that. And so I was aware of what was happening. I was very calm, and like I said, it had gotten silent, and the other children were very spaced out at that point.
+I remember that. And so I was aware of what was happening. I was very calm, and like I said, it had gotten silent, and the other children were very spaced out at that point.
 
 [00:19:24] Art Bell:  
 So did you? We've got to keep this short. Did you go with them?

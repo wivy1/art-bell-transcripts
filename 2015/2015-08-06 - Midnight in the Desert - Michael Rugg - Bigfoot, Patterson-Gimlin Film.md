@@ -1898,7 +1898,7 @@ No, nothing worth talking about that I've heard of. But that's not my area of co
 All right, Daisy. Any anything named Daisy that you know about?
 
 [02:18:36] Michael Rugg:  
-Daisy. That doesn't ring a bell. There must be some other name that he's not getting because I don't. I can't think of anything with the name Daisy. What was the context again of the question about Daisy?
+Daisy. That doesn't ring a bell. There must be some other name that he's not getting because I can't think of anything with the name Daisy. What was the context again of the question about Daisy?
 
 [02:18:51] Art Bell:  
 Well, something about living with Daisy.

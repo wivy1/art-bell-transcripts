@@ -2915,7 +2915,7 @@ Which you described and she identified. Wow.
 Oh yeah, she identified it, and yeah, it was just- she said, "Oh yeah, it's probably just- that's just my mom checking up on you." And I said, "Well, you know, can you tell your mom not to do that? Because she scares the living hell out of one of my roommates."
 
 [02:30:49] Art Bell:  
-Well, that's a good one. That's really a good one. You know, frequently people see loved ones who have passed on, but for somebody else to have seen a loved one who passed on, and to be sharing that experience now, that is strange. Somebody called classified. Classified has tempted me to answer. That's an interesting. Plus, there's a big picture of the gray on this guy's person's Skype. So, classified, classified.
+Well, that's a good one. That's really a good one. You know, frequently people see loved ones who have passed on, but for somebody else to have seen a loved one who passed on, and to be sharing that experience, now that, that is strange. Somebody called classified. Classified has tempted me to answer. That's an interesting. Plus, there's a big picture of the gray on this guy's person's Skype. So, classified, classified.
 
 [02:31:22] Caller 27 (Classified):  
 Hello, Mr. Bell. Can you hear me?

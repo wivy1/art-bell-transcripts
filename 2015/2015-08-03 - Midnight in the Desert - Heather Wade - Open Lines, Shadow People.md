@@ -553,7 +553,7 @@ But a little bit of pressure,
 Yes.
 
 [00:51:07] Caller 5 (Rob):  
-Now, you know, I'm thinking, well, I'm not going to look back, you know, like I'm thinking now, there's no way I'm going to look back, and I figured, okay, if this thing doesn't touch me, I'm not going to look back, and I just let it go, and I fell asleep, you know, but there was definitely pressure at the end of my bed as well. Now, I have a reservation.
+Now, you know, I'm thinking, well, I'm not going to look back, you know, like I'm thinking now, there's no way I'm going to look back, and I figured, okay, if this thing doesn't touch me, I'm not going to look back, and I'll just let it go. And I fell asleep, you know, but there was definitely pressure at the end of my bed as well. Now, I have a reservation.
 
 [00:51:26] Art Bell:  
 How did you fall asleep? Yeah, wait, how did you fall asleep? That'd be the last thing in the world I could do after that.

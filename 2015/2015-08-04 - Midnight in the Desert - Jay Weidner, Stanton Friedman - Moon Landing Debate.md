@@ -1480,7 +1480,7 @@ Yep.
 All right.
 
 [02:24:00] Jay Weidner:  
-It's a good movie. I hope I think people would like it. I think you'd like it, Art. I'll send you a free link, and you can watch it in your spare time.
+It's a good movie. I think people would like it. I think you'd like it, Art. I'm going to send you a free link, and you can watch it in your spare time.
 
 [02:24:06] Art Bell:  
 All right. Montreal, Quebec. You're on the air.

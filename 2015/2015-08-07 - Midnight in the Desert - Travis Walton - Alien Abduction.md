@@ -1463,7 +1463,7 @@ Oh, Oklahoma.
 Oklahoma. All right. So, yes, as best you can describe, I guess the shape. You've sort of already done that, but for him, if you would.
 
 [02:07:41] Travis Walton:  
-Well, a metallic disc with a dome on top, glowing areas with non-glowing areas that are more like some kind of a more rigid part of the structure. I don't know the nature of why some of it was glowing. It didn't feel hot. I didn't. I was close enough that I think that if it was glowing because of a high temperature, that I would have been able to feel the heat, and I didn't feel heat.
+Well, a metallic disc with a dome on top, glowing areas with non-glowing areas that are more like some kind of a more rigid part of the structure. I don't know the nature of why some of it was glowing. It didn't feel hot. I was close enough that I think that if it was glowing because of a high temperature, that I would have been able to feel the heat, and I didn't feel heat.
 
 [02:08:18] Art Bell:  
 Would you roughly describe it as a flying saucer?

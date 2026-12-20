@@ -2330,7 +2330,7 @@ Ah, not yet. I'm going to. I'll have a website come up in about a month, because
 What is the name of your next book?
 
 [02:35:24] John Dvorak:  
-It's I think. My next book is called The Last Volcano. It's about the man who started the study of volcanoes.
+My next book is called The Last Volcano. It's about the man who started the study of volcanoes.
 
 [02:35:31] Art Bell:  
 That sounds ominous. The last.
