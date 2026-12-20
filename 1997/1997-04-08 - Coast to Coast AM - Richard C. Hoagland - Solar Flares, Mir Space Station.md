@@ -110,7 +110,7 @@ The so-called solar cycle.
 Right.
 
 [00:05:47] Richard C. Hoagland:  
-The spottedness increases, comes to a peak, and then fades away. And you can actually draw almost a sine curve where where the curve goes up and down, up and down, in a very regular fashion. Except it isn't absolutely and that's the detail we don't need to get into tonight. Then, in the nineteen early 1900s, when people like Hale established observatories out west, the Palomar Observatory, Mount Wilson Observatory, whatever, they invented devices to actually measure the magnetic fields of the sun by remote sensing. And Hale discovered that the sunspots waxed and waned, you know, grew and receded in frequency, in the same period as the magnetic field of the sun changed. Except it was half the period, so the full period is not 11 years; it's 22 years.
+The spottedness increases, comes to a peak, and then fades away. And you can actually draw almost a sine curve where where the curve goes up and down, up and down, in a very regular fashion. Except it isn't absolutely regular, and that's the detail we don't need to get into tonight. Then, in the nineteen early 1900s, when people like Hale established observatories out west, the Palomar Observatory, Mount Wilson Observatory, whatever, they invented devices to actually measure the magnetic fields of the sun by remote sensing. And Hale discovered that the sunspots waxed and waned, you know, grew and receded in frequency, in the same period as the magnetic field of the sun changed. Except it was half the period, so the full period is not 11 years; it's 22 years.
 
 [00:06:36] Art Bell:  
 Right.
@@ -617,7 +617,7 @@ No,
 Couldn't have. So
 
 [00:29:02] Richard C. Hoagland:  
-They have to come up with an excuse. So they came up with this fuel cell. I mean, give me a break. They really think we're dumb. If there was a fuel cell problem, mission rules say you come home right away. They from Saturday until Tuesday.
+They have to come up with an excuse. So they came up with this fuel cell. I mean, give me a break. They really think we're dumb. If there was a fuel cell problem, mission rules say you come home right away. They waited from Saturday until Tuesday.
 
 [00:29:18] Art Bell:  
 They did. It's true.
@@ -737,7 +737,7 @@ And
 To brief him on our investigation. Jaroff subsequently wrote the most incredible hit piece on me in Time Magazine. This is like ten years ago, something like that. That's when I knew that the deck was stacked when it was not an honest level playing field that somebody had it in for even asking the wrong question.
 
 [00:33:38] Art Bell:  
-Well, Richard, I've learned something over the past two or three weeks, and it is that the American the large media, the networks, Time, the major newspapers, LA Times, New York Times, they have a story the way they want to tell it, and be damned the facts. The facts don't really matter. If they want to put a certain spin on a story, they simply, absolutely, without question, do it. I just watched it happen.
+Well, Richard, I've learned something over the past two or three weeks, and it is that the American media, the large media, the networks, Time, the major newspapers, LA Times, New York Times, they have a story the way they want to tell it, and be damned the facts. The facts don't really matter. If they want to put a certain spin on a story, they simply, absolutely, without question, do it. I just watched it happen.
 
 [00:34:08] Richard C. Hoagland:  
 Go on and read the next sentence right after where you where you concluded.

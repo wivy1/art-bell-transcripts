@@ -145,7 +145,7 @@ I don't know why he doesn't respond to me. I don't even know why he answers the 
 He doesn't. He doesn't answer.
 
 [00:32:42] Caller 3 (K. Calcoli):  
-Yeah, but I want to talk to me or something. I'm giving him information. I offer him a UFO free of charge. I got one right here. I give it to you if you want it. I'll mail it out to you.
+Yeah, but I want to talk to me or something. I'm giving him information. I offer him a UFO free of charge. I've got one right here. I give it to you if you want it. I'll mail it out to you.
 
 [00:32:54] Art Bell:  
 A UFO free of charge?
@@ -754,7 +754,7 @@ No, I think it's just a matter of impatience. That there, you know, there really
 Okay. In the interest of time, moving on. There's something about the link between Alec Guinness, who played the Jedi Knight Obi-Wan Kenobi in Star Wars, and the actor James Dean, and James in his death, Dean's death. What about that?
 
 [01:45:50] Dean Radin:  
-Well, this is I ran across this as part of my research on presentiment, which is an unconscious form of precognition. There are many, many stories about premonitions, and I thought this was a particularly delicious one because the actor Alec Guinness, who played the Jedi Knight who has special abilities, actually did have a real life Jedi Knight type of experience many years before he played Obi-Wan Kenobi. And so on YouTube, you can actually search for this. Just look up James Dean Alec Guinness, and you'll probably get it. But the anecdote was he was being interviewed by someone who said that he had. I heard you had a premonition of the death of James Dean, and the story was that this is back in the 1950s that by coincidence he ended up having dinner with James Dean. And James Dean had just gotten a present of a fancy foreign sports car, and so he showed it to Alec Guinness and it was still wrapped up and had a bow on it and stuff. And at that moment Alec Guinness had this strange experience and he said - he just said in a far-off way that, you know, "I advise you not to get into this sports car because if you do, one week later you will be dead in the sports car." And he-
+Well, this is I ran across this as part of my research on presentiment, which is an unconscious form of precognition. There are many, many stories about premonitions, and I thought this was a particularly delicious one because the actor Alec Guinness, who played the Jedi Knight who has special abilities, actually did have a real life Jedi Knight type of experience many years before he played Obi-Wan Kenobi. And so on YouTube, you can actually search for this. Just look up James Dean Alec Guinness, and you'll probably get it. But the anecdote was he was being interviewed by someone who said that he had. I heard you had a premonition of the death of James Dean, and the story was that this was back in the 1950s that by coincidence he ended up having dinner with James Dean. And James Dean had just gotten a present of a fancy foreign sports car, and so he showed it to Alec Guinness and it was still wrapped up and had a bow on it and stuff. And at that moment Alec Guinness had this strange experience and he said - he just said in a far-off way that, you know, "I advise you not to get into this sports car because if you do, one week later you will be dead in the sports car." And he-
 
 [01:47:07] Art Bell:  
 Actually, wait. He actually said that aloud?

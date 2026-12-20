@@ -938,7 +938,7 @@ Holy mackerel.
 That was it. That was it. You know, and they. It was. It was really. You know, I love God, country, and in the case of Door County, Wisconsin, cherry pie, and my mom and dad. But something is peculiar. Something very peculiar about this kind of.
 
 [01:01:36] Art Bell:  
-Well, and here may come the answer. The station then came back on the after four days
+Well, and here may come the answer. The station then came back on the air after four days
 
 [01:01:41] John McKinnon:  
 And ran church services, and that's it.
@@ -2847,7 +2847,7 @@ For 330 some odd pages, you're a fast reader.
 I think it was 375, something like that.
 
 [02:33:48] Art Bell:  
-Well, it's in the other room. It's three. I think it's- it's three. Well, I'll go look.
+Well, it's sitting in the other room. It's three. I think it's- it's three. Well, I'll go look.
 
 [02:33:54] Caller 41 (Mark):  
 It's, but it was a great book. I enjoyed it tremendously. I have three friends at work that want to borrow it from me, and I told them, 'Buy your own.' I'm afraid I won't get it back. Number two, I told my father about you. By the way, my name is Mark, and I'm in West Hollywood.

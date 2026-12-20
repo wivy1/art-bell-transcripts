@@ -2321,7 +2321,7 @@ Well, it is generally believed we do go through a pole shift. Yes.
 Sure. No. Yeah. And that's- but during that period of time, see, there's- that's the whole record of the Atlantic Ocean opening up in the last, you know, geologically 200 million years. And so there's two schools of thought on this, and the popular school of thought today has to do with subduction. And if you got a chance to take a look at Carey's book, I mean he's a well known, he's a professor emeritus at University of Tasmania in Hobart. He's a, you know, fairly old fellow right now. He's in his 80s, mid-80s, but he's sharp as a tack. He's- he did his field work down in Borneo, you know, and-
 
 [02:38:57] Art Bell:  
-All right. Well, I will say this: that area known as the Bermuda Triangle, which has had many, many, many severe magnetic anomalies that have caused aircraft and boats within it to lose navigational capability with spinning compasses and that sort of thing, has been said to be no longer there. That that area has moved, and there are some who speculate it may be now near Long Island, New York. Leave the rest to your imagination. First time caller line, you're on the air. Hi.
+All right. Well, I will say this: that area known as the Bermuda Triangle, which has had many, many, many severe magnetic anomalies that have caused aircraft and boats within it to lose navigational capability with spinning compasses and that sort of thing, has been said to be no longer there. That that area has moved, and there are some who speculate it may be now near Long Island, New York. I'll leave the rest to your imagination. First time caller line, you're on the air. Hi.
 
 [02:39:39] Caller 31 (Ron):  
 Art.

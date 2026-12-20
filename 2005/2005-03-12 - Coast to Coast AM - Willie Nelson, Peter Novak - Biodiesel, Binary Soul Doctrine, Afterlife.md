@@ -160,7 +160,7 @@ I would love to do that, Art.
 In the meantime, buddy, take care in the night.
 
 [00:21:10] Willie Nelson:  
-Ah, you do the same. We'll be listening.
+All right, you do the same. We'll be listening.
 
 [00:21:12] Art Bell:  
 All right, see you later. Willie Nelson, folks, and biodiesel. He's using it, and you can too. And I'm going to give it a try. I'll find one of these sites, fill up, and French fry my way down the road. As I said, it's self-perpetuating. Everybody's going to get hungry behind you or something. Pretty cool stuff from the high desert in the middle of the night. Open lines directly ahead.
