@@ -448,7 +448,7 @@ I believe I willed it because each time I would, in my mind, say I, I don't want
 God,
 
 [00:42:52] Art Bell:  
-That's weird. And it may be it may be that and how old were you at the time? Do you recall?
+That's weird. And it may be that and how old were you at the time? Do you recall?
 
 [00:42:58] Caller 7 (Mary):  
 Probably about three or four.
@@ -958,7 +958,7 @@ Something. Send me your best examples. I'll get them on my website quickly.
 Okay, I sure will.
 
 [01:12:17] Art Bell:  
-Just put in the put in the header so that I know. You know, I get so much email. Right. Put in put in the header. Infinity images.
+Just put in the header so that I know. You know, I get so much email. Right. Put in put in the header. Infinity images.
 
 [01:12:29] Caller 9 (Mike):  
 Okay.
@@ -1443,7 +1443,7 @@ Holy mackerel! And
 My phone was missing, and my alarm clock was missing, and I was so scared.
 
 [01:40:29] Art Bell:  
-In other words, in other words, all the things, all the modern things were gone,
+In other words, all the things, all the modern things were gone,
 
 [01:40:34] Caller 20 (Lisa):  
 And she had slipped back into time, and she didn't know how to get out of that that little loop she was in, and so she she just got back under the covers and cried herself back to sleep, and and then she woke up a couple of times, still heard it, and then the third time she woke up, the noises were the ambient noise was different, and so she right away reached up and the phone was there, and she grabbed it and she called me. Now this happened one other time with her. Oh, that's incredible! And so I said, "You've got to get out of the old house. You're slipping back into that timeline, and you mustn't do that. You've got to get into a new house where there are there's nothing there, no doors to open." And she knew about the doors and that because we had talked about there's an elderly Indian friend of ours, relative that is keeper of some doors up here in this area, and has had to shut a few because every once in a while some people fooling around with mirrors and stuff they open a door, and then these other dimensional things can come out and they they mess with the other elementals that are supposed to be where they are like the little people and that so he has to get them back and shut the door so she knew about stuff like that and she did move and didn't have the problem again and and so

@@ -1282,7 +1282,7 @@ This voice, this sounds like two different voices to me. I recorded this in a ce
 [01:04:39] Art Bell:  
 Oh wow! Here we go.
 
-[01:04:48] Unknown Speaker 1 (recording):  
+[01:04:48] EVP recording:  
 I'm walking. I'm walking.
 
 [01:04:56] Art Bell:  
@@ -1396,7 +1396,7 @@ This next one was recorded by Roger. He had mentioned to one of the people there
 [01:14:30] Art Bell:  
 Right now. All right. Let's see if it is saying right now.
 
-[01:14:33] Unknown Speaker 2 (recording):  
+[01:14:33] EVP recording:  
 Right now.
 
 [01:14:35] Art Bell:  
@@ -1612,13 +1612,13 @@ All right, let's see if that's what we get.
 [01:25:23] Barbara McBeath (recording):  
 We must observe strict silence.
 
-[01:25:26] Unknown Speaker 3 (recording):  
+[01:25:26] EVP recording:  
 Or is marching?
 
 [01:25:28] Barbara McBeath (recording):  
 No conversation allowed except by permission of the officer in charge.
 
-[01:25:36] Unknown Speaker 3 (recording):  
+[01:25:36] EVP recording:  
 Or is marching? Or is marching?
 
 [01:25:40] Art Bell:  
@@ -2062,7 +2062,7 @@ Yes.
 [01:56:34] Art Bell:  
 Here we go. Listen for then she comes back.
 
-[01:56:36] Unknown Speaker 4 (recording):  
+[01:56:36] Unknown Speaker 1 (recording):  
 Yes.
 
 [01:56:36] Jenny Nielsen (recording):  
@@ -2071,7 +2071,7 @@ Right, right there.
 [01:56:45] Art Bell:  
 Oh, that's at first I had a hard time hearing it, but then one more time.
 
-[01:56:52] Unknown Speaker 4 (recording):  
+[01:56:52] Unknown Speaker 1 (recording):  
 Yes.
 
 [01:56:52] Jenny Nielsen (recording):  
@@ -2233,7 +2233,7 @@ This one was really a continuation of "Do you expect to again?" This voice conti
 [02:03:38] Art Bell:  
 Okay, all right, that in itself is kind of interesting, actually. As I examine this phenomenon, here we go.
 
-[02:03:44] Unknown Speaker 5 (recording):  
+[02:03:44] EVP recording:  
 Hope he's got.
 
 [02:03:49] Art Bell:  
@@ -2320,13 +2320,13 @@ All right. Well, this one was recorded by Barbara in a... It's called the Union 
 [02:09:05] Art Bell:  
 All right. Let's see if we can hear it. What are you doing in here? Here we go.
 
-[02:09:09] Unknown Speaker 6 (recording):  
+[02:09:09] EVP recording:  
 What are you doing in here?
 
 [02:09:12] Art Bell:  
 What are you doing in here? Yes, very clear. What are you doing in here? What are you doing in here? Let's try it one more time. See how did I get way up there? All right, here it is one more time.
 
-[02:09:26] Unknown Speaker 6 (recording):  
+[02:09:26] EVP recording:  
 What are you doing?
 
 [02:09:30] Art Bell:  
@@ -2512,16 +2512,16 @@ This one was recorded in a cemetery, and we were discussing ghosts and ghost pic
 [02:22:18] Art Bell:  
 She was dead. All right, let's hear the tone. Here we go.
 
-[02:22:21] Unknown Speaker 7 (recording):  
+[02:22:21] EVP recording:  
 I'm completely dead.
 
 [02:22:23] Art Bell:  
 Oh my god.
 
-[02:22:24] Unknown Speaker 7 (recording):  
+[02:22:24] EVP recording:  
 I'm completely dead.
 
-[02:22:26] Unknown Speaker 7 (recording):  
+[02:22:26] EVP recording:  
 I'm completely dead.
 
 [02:22:30] Art Bell:  
@@ -2557,7 +2557,7 @@ This one was recorded by Barbara, and it was in that same cemetery as the last v
 [02:25:28] Art Bell:  
 Really? All right. Here we go.
 
-[02:25:34] Unknown Speaker 8 (recording):  
+[02:25:34] EVP recording:  
 Destroyer.
 
 [02:25:36] Art Bell:  
@@ -2776,7 +2776,7 @@ I don't right now. I
 [02:39:04] Art Bell:  
 let's let's try it the other way around. I know you guys have an email address, right?
 
-[02:39:08] Unknown Speaker 9:  
+[02:39:08] Unknown Speaker 2:  
 Yes.
 
 [02:39:08] Art Bell:  
@@ -2842,7 +2842,7 @@ All right, uh…
 [02:40:56] Brendan Cook:  
 That's—that's eerie. That—that does make a lot of sense now that you brought that up.
 
-[02:40:58] Unknown Speaker 10:  
+[02:40:58] Unknown Speaker 3:  
 Haunting.
 
 [02:41:01] Caller 17:  
@@ -2884,7 +2884,7 @@ Amazing. As a matter of fact, arm yourselves, folks. Here it is. There you go.
 [02:41:58] Caller 18:  
 Just something.
 
-[02:42:00] Unknown Speaker 11:  
+[02:42:00] Unknown Speaker 4:  
 That's interesting that so many people's animals are reacting that way.
 
 [02:42:04] Caller 18:  

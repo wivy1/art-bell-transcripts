@@ -2028,7 +2028,7 @@ If you call now in the middle, it's the middle of the night in Los Angeles.
 In LA, right? It is. So the number is 1-800-949-8039. Again, just so you get it, so you're sure you've got it. It's 1-800-949-8039. And again, I want to thank you for coming on the program.
 
 [02:44:31] Laurie Jacobson:  
-Oh, all right. It's always so much fun.
+Oh, Art, it's always so much fun.
 
 [02:44:33] Art Bell:  
 All right. We will have you back again. You take care.

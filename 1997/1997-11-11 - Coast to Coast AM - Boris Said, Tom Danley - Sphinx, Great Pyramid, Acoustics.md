@@ -926,10 +926,10 @@ Mm-hmm. And but he didn't.
 Well, we don't know that he has or he hasn't.
 
 [01:43:23] Art Bell:  
-Oh, this gets a
+Oh, yes, that's a very good point.
 
 [01:43:24] Boris Said:  
-Very good point. And there may be nothing there. I mean, look, this is what the radar says. All we're asking is the chance to dig and have a look. Do I think that they're going to keep it to themselves? Honestly, no. I think that they're going to be so proud of it. I think there's a certainly a question that they'll allow us to open it on worldwide video. I think they may want to see what's in there first. But I think that they've been very proud about everything they've ever excavated. And Zahi firmly believes that if there's anything in that tunnel, he thinks it's an 18th Dynasty tomb. He told me so.
+And there may be nothing there. I mean, look, this is what the radar says. All we're asking is the chance to dig and have a look. Do I think that they're going to keep it to themselves? Honestly, no. I think that they're going to be so proud of it. I think there's a certainly a question that they'll allow us to open it on worldwide video. I think they may want to see what's in there first. But I think that they've been very proud about everything they've ever excavated. And Zahi firmly believes that if there's anything in that tunnel, he thinks it's an 18th Dynasty tomb. He told me so.
 
 [01:43:59] Art Bell:  
 You know, they are presently trying to divert tourists from Giza. They've made some new discoveries of tombs in the last couple of weeks, as a matter of fact. And I saw some stories indicating that the crush of tourists at Giza is so heavily heavy right now. They're trying to come up with antiquities to draw tourists away from Giza.

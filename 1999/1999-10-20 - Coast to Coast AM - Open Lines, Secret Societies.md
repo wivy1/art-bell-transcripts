@@ -2939,7 +2939,7 @@ The Order of the Quest and the Jason Society are the new societies that were dev
 And what what? Order of the Quest. What and Jason? What are the goals of these organizations?
 
 [02:11:05] Caller 22:  
-They are leading us into the new Armageddon. They're leading us into the an artificial Armageddon, the new world order, the distrust of the people. So their goal is to initiate Armageddon. They're doing it right now, Mark.
+They are leading us into the new Armageddon. They're leading us into the an artificial Armageddon, the new world order, the distrust of the people. So their goal is to initiate Armageddon. They're doing it right now, Art.
 
 [02:11:22] Art Bell:  
 Why would they want to bring on Armageddon? That's a central question. I mean,

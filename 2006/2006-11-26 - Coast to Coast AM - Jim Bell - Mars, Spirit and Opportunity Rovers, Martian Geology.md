@@ -421,7 +421,7 @@ It was. It's almost unimaginable, Professor, that New York hotel would not have 
 I agree. It was. I felt like it was ironic that we were you know we're going to have this conversation about 21st century technology and we were thwarted by the technology of the 19th century.
 
 [00:43:49] Art Bell:  
-Yes. Anyway, you are quite the catch to have on the program. Now, I'm curious. First, if you would give us a status on these machines that really should not still be operating. I don't think they should. Aren't we way past the usable life of these things?
+Yes. Anyway, you are quite the catch to have on the program. Now, I'm curious. First, if you would give us a status on these machines that really should not still be operating. I don't think they should still. Aren't we way past the usable life of these things?
 
 [00:44:11] Jim Bell:  
 Art, they are way beyond the manufacturer's warranty. Today is- you know, we're talking about the Spirit and Opportunity rovers that are on Mars, the little robots, little robot cars that have been driving around Mars for almost three years now. Today is day 1,031 on Spirit's mission and day 1,010 is just about ending on Opportunity's mission on the other side of the planet. So we thought they'd last we were hoping they would last three months 90 Mars days and you know if you probably have friends or know people who are engineers, and they design and build things and they put in a little bit of margin of error and you we figured oh maybe they'll last a hundred days maybe they'll last 120 days but no one not even the people who built them figured that they would last more than 1,000, and they're still going strong.

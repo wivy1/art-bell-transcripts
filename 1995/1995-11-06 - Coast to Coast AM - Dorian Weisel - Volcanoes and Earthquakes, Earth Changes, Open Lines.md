@@ -175,7 +175,7 @@ And I, I'm not. So you're right. Wishful thinking. It is a comment on the field 
 Mm-hmm.
 
 [00:14:59] Art Bell:  
-And, and I think Mr. Buchanan. I I love Pat. I've had him on as a guest. I agree with him more than any other candidate. But the realistic political side of me knows, if you say people would be scared of Dole, they would be scared to death of Pat Buchanan.
+And, and I think Mr. Buchanan. I love Pat. I've had him on as a guest. I agree with him more than any other candidate. But the realistic political side of me knows, if you say people would be scared of Dole, they would be scared to death of Pat Buchanan.
 
 [00:15:17] Caller 2:  
 Oh, of course.
@@ -190,7 +190,7 @@ Oh yeah.
 He he doesn't stand a snowball's chance in hell.
 
 [00:15:21] Art Bell:  
-No, I know him. I I know.
+No, I know him. I know.
 
 [00:15:22] Caller 2:  
 You know, I mean, he may be a nice guy and a smart guy and all that, but just he ain't going to do it.
@@ -763,7 +763,7 @@ Yeah.
 Are you a an original Hawaiian resident?
 
 [00:50:48] Dorian Weisel:  
-No, I I was born in Los Angeles and spent most of my growing up in Humboldt County, in Northern California before I moved to Hawaii.
+No, I was born in Los Angeles and spent most of my growing up in Humboldt County, in Northern California before I moved to Hawaii.
 
 [00:50:56] Art Bell:  
 Which was when?
@@ -793,7 +793,7 @@ No.
 You live a quarter mile from the summit?
 
 [00:51:34] Dorian Weisel:  
-Yeah. I I live in a very small little village called Volcano. Actually. Volcano, Hawaii.
+Yeah. I live in a very small little village called Volcano. Actually. Volcano, Hawaii.
 
 [00:51:42] Art Bell:  
 What a nice address to have.
@@ -826,7 +826,7 @@ All right, I've got late news that there was a 4.7 tremor or earthquake, whateve
 Yeah, that could be in either one of those categories, but it was obviously volcanic in nature, but was a piece of a volcanic edifice slipping and causing an earthquake, or was magma intruding and causing the the mountain to move aside to allow for this new material to enter into the mountain itself.
 
 [00:54:44] Art Bell:  
-Good question. All right, I I take it you are a listener to the program, correct?
+Good question. All right, I take it you are a listener to the program, correct?
 
 [00:54:49] Dorian Weisel:  
 Yes.
@@ -921,7 +921,7 @@ You're thinking of what we refer to as stratovolcanoes, or or what you would und
 All right, I've got you. Now we're very short on time. We're at the bottom of the hour here. Vesuvius, many many earthquakes under Vesuvius. I saw a CBS piece about Sunday a week ago that said, and they showed an Italian geologist who said she thinks Vesuvius is getting ready to blow. Now, when we come back, I want to ask you about that. Stay right there, Dorian.
 
 [01:06:25] Art Bell:  
-Here I am. My guest is Dorian Weisel, and he is about a quarter mile from the Kilauea crater, active crater on Kilauea on the Big Island in Hawaii, and he'll be back here in just one second. You know, he says he doesn't mind living a quarter mile from the crater, but somehow I, I don't think I could do it. I'd have dreams about waking up in the middle of the night to a sort of a sizzling sound, looking down and seeing hot lava all around my bed, filling up my house like water would fill a house during a during a rainstorm, slowly rising higher and higher. The bed catching flames. You get the picture. But I guess it's not that way. 
+Here I am. My guest is Dorian Weisel, and he is about a quarter mile from the Kilauea crater, active crater on Kilauea on the Big Island in Hawaii, and he'll be back here in just one second. You know, he says he doesn't mind living a quarter mile from the crater, but somehow I don't think I could do it. I'd have dreams about waking up in the middle of the night to a sort of a sizzling sound, looking down and seeing hot lava all around my bed, filling up my house like water would fill a house during a during a rainstorm, slowly rising higher and higher. The bed catching flames. You get the picture. But I guess it's not that way. 
 
 Just one little brief fax from Bryn Marie in San Francisco, who says, "If the picture-on-a-vase people can somehow glaze my ex-husband's picture onto the inside of a chamber pot, then sign me up." Good sense of humor, Bryn. All right, back now to within a quarter mile of the Kilauea spit point. This is Dorian Weisel. Dorian, all right, we were. I was asking you about Vesuvius. Now, Gordon Michael Scallion, warning severely about Vesuvius and Etna. Last time I had a message from him. He said, "Watch Vesuvius, watch Etna. If there's any activity, it's meaningful and it will mean the beginning of a cycle." What do you think?
 
@@ -1054,7 +1054,7 @@ That's what Gordon suggests.
 That's what he suggests, and that
 
 [01:17:57] Dorian Weisel:  
-And that is what drives the plate. And he's right about that. That force is the core of why everything's moving around on the surface the way it does. So if it shifts slightly, it it will cause a rapid change in the direction of all the plates on the surface of the Earth, and the the associated changes in the climate, changes in the weather, and we we we like I said, science. Go to school, become a geologist. They teach you that geologic changes come dramatically.
+And that is what drives the plate. And he's right about that. That force is the core of why everything's moving around on the surface the way it does. So if it shifts slightly, it it will cause a rapid change in the direction of all the plates on the surface of the Earth, and the the associated changes in the climate, changes in the weather, and we like I said, science. Go to school, become a geologist. They teach you that geologic changes come dramatically.
 
 [01:18:30] Art Bell:  
 Now I would like I'm trying to this is a theater of the mind radio, and so here we've got this iron core, and if it shifts to one side, then it puts pressure on the magma universally or specifically.
@@ -1075,7 +1075,7 @@ I do, and I feel it.
 Yes,
 
 [01:19:36] Art Bell:  
-And a lot of a lot of my listeners feel it.
+And a lot of my listeners feel it.
 
 [01:19:38] Dorian Weisel:  
 I apologize for just stumbling out there and continuing to hold it up without.
@@ -1153,7 +1153,7 @@ Is that we're all here to go through this together, and that I'm astounded that 
 Boy, you sound like Chet Snow on Sunday.
 
 [01:25:15] Dorian Weisel:  
-I I don't I I can't get your Sunday show.
+I can't get your Sunday show.
 
 [01:25:17] Art Bell:  
 Well,
@@ -1243,7 +1243,7 @@ Hi. We've been hearing a lot about seismic activity on the west coast, and recen
 All right, Dorian, he is right. I've had a lot of callers from South Dakota, a lot of listeners up in Sioux Falls in that area, suddenly phoned in and said, "My God, we're beginning to have earthquakes." And normally, the Dakotas and Wisconsin; these are not earthquake-prone areas.
 
 [01:36:08] Dorian Weisel:  
-No, they actually, I believe, they are. It's just that we're talking about time scale, and that in the longer in the longer range picture, that there's a there's a massive amount of earthquakes that we know about having have occurred over time back there, and it's just a matter of what's the mechanism involved in that. Because they aren't as frequent, the amount of study, I believe, hasn't been the same as we see in California. Going back to if the core of the Earth shifts, everything has to be has to reflect that change. One of another clues that I would suggest everyone be attentive to is that for the last couple months, Yellowstone National Park has shown signs of potential renewed volcanic activity. That's right, and that's another key of something further east. I really don't have a larger view of that whole part of the world. It's just that these are unusual events in themselves, and they they fall in line as pieces of the puzzle, if you will.
+No, they actually, I believe, they are. It's just that we're talking about time scale, and that in the longer range picture, that there's a there's a massive amount of earthquakes that we know about having have occurred over time back there, and it's just a matter of what's the mechanism involved in that. Because they aren't as frequent, the amount of study, I believe, hasn't been the same as we see in California. Going back to if the core of the Earth shifts, everything has to be has to reflect that change. One of another clues that I would suggest everyone be attentive to is that for the last couple months, Yellowstone National Park has shown signs of potential renewed volcanic activity. That's right, and that's another key of something further east. I really don't have a larger view of that whole part of the world. It's just that these are unusual events in themselves, and they they fall in line as pieces of the puzzle, if you will.
 
 [01:37:18] Art Bell:  
 Well, again, I know that you feel safe where you are, a quarter mile from the crater. Yeah, but if there was this giant shift of the core and magma shift along with it. Is it not likely that Kilauea would, when this all begins, Kilauea would react as well.
@@ -1405,7 +1405,7 @@ I don't know of any that are. No. I don't know of any that that cross over in su
 Then don't forget the twelve planet conjunction coming up after two thousand. So no, they generally don't, sir. What what is your next question?
 
 [01:46:44] Caller 11 (Greg):  
-Well, I guess I I was wondering with regard to that, astrologers are kind of looking at this as the possibly the cause of a major shift in human consciousness, and I guess that if some of these events did start to occur, we would certainly see a major shift in human consciousness.
+Well, I guess I was wondering with regard to that, astrologers are kind of looking at this as the possibly the cause of a major shift in human consciousness, and I guess that if some of these events did start to occur, we would certainly see a major shift in human consciousness.
 
 [01:47:06] Dorian Weisel:  
 If we had to care for each other instead of care for our own desires, we would call that a major shift in consciousness here. And if we had a number of disruptions in our current economic system, where we became more isolated and we became more confronted by our own survival, we would love each other or kill each other, but get over with it. And right now, all all that we do is just to what's the worth of sitting around watching TV for the rest of our lives, especially when we don't love our neighbors.
@@ -1455,7 +1455,7 @@ Or or Nevada?
 Yeah, it depends which way those those waves come from. But we are in a very very volatile environment relative to the ocean just leaping up and flapping us around. Even in our own cells here, we have the islands fall apart catastrophically when they do give up and have like we we have evidence of of tidal waves that have white washed up onto Molokai, up to twelve hundred, fifteen hundred feet in elevation from catastrophic collapses of the Big Island in the last hundred thousand years. But as far as the the idea of California falling into the water, I think you might consider that the water is going to come up a considerable amount, as well as these changes relative to the geologic structure, the breaking off of. But at the same time, we have this other phenomenon that's occurring right now, and it is very very dramatic, and that is that the ice shelves in in the Antarctic are breaking off. The Larsen ice shelf is breaking up.
 
 [01:54:39] Art Bell:  
-True, it's true. I I tell you, it's true. I saw an Associated Press article that backs up exactly what you just said.
+True, it's true. I tell you, it's true. I saw an Associated Press article that backs up exactly what you just said.
 
 [01:54:46] Dorian Weisel:  
 They're equating the amount of ice that's now free-floating into many tens of feet in ocean sea level rise, and we're not talking about something that happens after we all die. We're talking about something that's happening in a very short period of time, and this is just scientific fact. Go on the net. There's an amazing amount of information on on Antarctica on the net, and they're scared. We're talking about.
@@ -1497,7 +1497,7 @@ Yes.
 Two hundred feet.
 
 [01:57:28] Dorian Weisel:  
-It is just built into the plan, not in your lifetime necessarily, but built in the plan. But scientists now say, when they look at what is the mechanism that releases that water, how fast does it happen? They're saying, wow, we we we we see evidence of hundred foot, two hundred foot changes in sea level in five years, and when the scientists that have came out with their thought their theories about the ozone depletion, what was seventy five somewhere in that region, they said if our theories are correct, the very first real tangible absolute sign we will see is when the ice shelves in Antarctica start to break up.
+It is just built into the plan, not in your lifetime necessarily, but built in the plan. But scientists now say, when they look at what is the mechanism that releases that water, how fast does it happen? They're saying, wow, we see evidence of hundred foot, two hundred foot changes in sea level in five years, and when the scientists that have came out with their thought their theories about the ozone depletion, what was seventy five somewhere in that region, they said if our theories are correct, the very first real tangible absolute sign we will see is when the ice shelves in Antarctica start to break up.
 
 [01:58:10] Art Bell:  
 West of the Rockies, you're on the air with Dorian Weisel. Hi.
@@ -1542,7 +1542,7 @@ What I know about it, or what I remember about it, it was that a, I think was a 
 I do believe that's the way it was created. As a matter of fact, now I recall that story as well. It's one of the things that Scallion apparently is watching. And as you know, Dorian, I think they've had some pretty big quakes down on the coast of Mexico.
 
 [01:59:38] Dorian Weisel:  
-I believe they had quakes straddling both the eastern and western side of Mexico. I, I would, when we started this conversation, you read Gordon's most recent release, and I would concur. There is something very dramatic in a large area happening under Mexico. This is an incredibly volcanic area. I mean, what is Mexico City built in other than a volcanic caldera? It's destined to blow up. It's insanity that it's there. Okay, it's a volcano, and the Earth is venting heat. The Earth is a cooling object, and it has to release heat somehow. And that's what volcanoes are. They're simple, and it's just this incredible acceleration in the human population that makes it even a significant issue.
+I believe they had quakes straddling both the eastern and western side of Mexico. I would, when we started this conversation, you read Gordon's most recent release, and I would concur. There is something very dramatic in a large area happening under Mexico. This is an incredibly volcanic area. I mean, what is Mexico City built in other than a volcanic caldera? It's destined to blow up. It's insanity that it's there. Okay, it's a volcano, and the Earth is venting heat. The Earth is a cooling object, and it has to release heat somehow. And that's what volcanoes are. They're simple, and it's just this incredible acceleration in the human population that makes it even a significant issue.
 
 [02:00:30] Art Bell:  
 Right. Well, the phones are burning up, so let's go back to a wildcard line. You're on the air with Dorian Weisel. Hi. Hi. Turn your radio off, sir.
@@ -1599,7 +1599,7 @@ Theory of uniformity is a geologic theory that states that processes that form t
 All right. Well, I think yeah, in the sense that Dorian and Gordon and others believe that something uniformly has occurred in the shifting of the core, and then with the shifting of the magma, uniformity in that sense. Would you agree, Dorian?
 
 [02:02:25] Dorian Weisel:  
-Yeah, but I believe that all systems one system, so it acts in in some sense. But I I wouldn't go attributing our our interpretation of the way it acts as as necessarily the right thing. So if it doesn't fit uniformly in our interpretation, it doesn't mean it's wrong. I mean, it's happening. We're just here watching. It's true. We're just. I mean, I mean, I one of my books, called Aloha O Kalapana, is about a town being destroyed, the town of Kalapana, and I walk through three months of lava slowly creeping from one end of a town to another, and when it was done, the entire town was gone, and all the beach was gone. It was just a barren landscape. The the whole process was agonizing to every single individual who was involved in it, with their homes being destroyed, etc. And the the the my take on it was they came and lived on a volcano.
+Yeah, but I believe that all systems one system, so it acts in in some sense. But I wouldn't go attributing our our interpretation of the way it acts as as necessarily the right thing. So if it doesn't fit uniformly in our interpretation, it doesn't mean it's wrong. I mean, it's happening. We're just here watching. It's true. We're just. I mean, I one of my books, called Aloha O Kalapana, is about a town being destroyed, the town of Kalapana, and I walk through three months of lava slowly creeping from one end of a town to another, and when it was done, the entire town was gone, and all the beach was gone. It was just a barren landscape. The the whole process was agonizing to every single individual who was involved in it, with their homes being destroyed, etc. And the my take on it was they came and lived on a volcano.
 
 [02:03:26] Art Bell:  
 Well, so do you?
@@ -1617,7 +1617,7 @@ That it is a it is is their choice. And so, if we tell everyone in Southern Cali
 And that would be you.
 
 [02:04:34] Dorian Weisel:  
-I I live like that. Yeah.
+I live like that. Yeah.
 
 [02:04:36] Art Bell:  
 All right. East of the Rockies, you're on the air with Dorian Weisel on the Big Island of Hawaii.
@@ -1701,7 +1701,7 @@ I listen to your show enough to know that one. Okay. Well, hi, Steve. Thanks for
 What is your general response? I mean-
 
 [02:08:43] Dorian Weisel:  
-My general response is I I appreciate the quality of my life as opposed to the quantity of my life.
+My general response is I appreciate the quality of my life as opposed to the quantity of my life.
 
 [02:08:51] Art Bell:  
 All right. And then this. Hi, Art. Great show as always. I live in Medford, Oregon. Listen on the mighty Kope, of course. Short while ago, your guest mentioned something about magma being on the move in the Southern Oregon area, and that was rather unusual. A year or two ago, we had a couple of pretty good-sized earthquakes, which were centered in the Klamath Falls area, about 60 miles east of here. Needless to say, since we're not exactly a hot spot of earthquake activity, it really shook people up. No pun intended. Would you please ask your guest to go into a little more detail about the goings on in our neck of the woods?
@@ -1803,7 +1803,7 @@ Well, what happened was in 1983, Kilauea began to erupt, and that eruption has c
 Okay, but then did you get involved with tectonic?
 
 [02:14:11] Dorian Weisel:  
-I what what I have done is I began by volunteering for the U.S. Geological Survey and offering my time, and worked two days a week for a number of years in their offices and in the field, and gained a considerable education by endlessly bugging them. Why? And I, I would recommend anyone who wants to educate themselves to go volunteer for the active participation, and you know, in what really
+I what what I have done is I began by volunteering for the U.S. Geological Survey and offering my time, and worked two days a week for a number of years in their offices and in the field, and gained a considerable education by endlessly bugging them. Why? And I would recommend anyone who wants to educate themselves to go volunteer for the active participation, and you know, in what really
 
 [02:14:38] Caller 16:  
 Now what what background do you really have in tectonic?
@@ -1872,7 +1872,7 @@ My network person, who is in Medford during the break, I talked to him, and he s
 And that that seems. Yeah, is that going? Is that nationwide? Excuse me, worldwide. In other words, are there enough signs worldwide to basically say this, or there is a commonality that there has been a shift? Is that a safe scientific assumption?
 
 [02:17:51] Dorian Weisel:  
-A safe scientific thing to say would be there's there's obviously an increase in the tectonic aspects of the and and and tectonics and and volcanism are one and the same, realistically.
+A safe scientific thing to say would be there's there's obviously an increase in the tectonic aspects of the and tectonics and and volcanism are one and the same, realistically.
 
 [02:18:08] Art Bell:  
 All right,
@@ -1956,7 +1956,7 @@ Yeah, that's right. A little while ago, you seemed to be in effect embracing the
 Kilauea will erupt and will erupt in different forms. And Mauna Loa, which is also adjacent to me, right out my window, which is the largest landform on our planet, will erupt and and has erupted in recent past. And the type of eruptions here are such that I they're not they're not like you blow the whole mountain up. They right. They really they really are more contained in.
 
 [02:22:32] Art Bell:  
-Well, maybe so, but I I too watched the news of that town disappear as the lava went through it.
+Well, maybe so, but I too watched the news of that town disappear as the lava went through it.
 
 [02:22:38] Dorian Weisel:  
 Yes. So nobody got hurt during that.
@@ -2136,7 +2136,7 @@ Myself, no.
 No.
 
 [02:38:06] Dorian Weisel:  
-I I imagine that all sorts of people would consider all sorts of things. A lot of people take it personally, so they get themselves personally involved, but but realistically, you know, this is probably one of the most monitored volcanoes in the world, and there are potential for very very very large changes. And a lot of the places on this volcano that those changes are expected to occur are have large amounts of of community type developments, as well as we have a geothermal development that was put into right down the middle of our most active rift zone on the island. And the activity currently is maybe ten miles away, but uprift. And the long term historic record says that the vents migrate over time downrift. And I mean, these people, the government still has allowed us to become dependent upon electricity that's generated from that environment.
+I imagine that all sorts of people would consider all sorts of things. A lot of people take it personally, so they get themselves personally involved, but but realistically, you know, this is probably one of the most monitored volcanoes in the world, and there are potential for very very very large changes. And a lot of the places on this volcano that those changes are expected to occur are have large amounts of of community type developments, as well as we have a geothermal development that was put into right down the middle of our most active rift zone on the island. And the activity currently is maybe ten miles away, but uprift. And the long term historic record says that the vents migrate over time downrift. And I mean, these people, the government still has allowed us to become dependent upon electricity that's generated from that environment.
 
 [02:39:04] Art Bell:  
 So, in other words, with regard then to virgins, you are in favor of retention of our national resources.
@@ -2181,7 +2181,7 @@ Hi.
 I'm here in Portland, sitting just a few tens of feet above sea level, while you're comfortably at 4,000 feet. Got it. With the melting icebergs. Yep. From a little while back. Now, actually, with the melting icebergs, that doesn't cause concern to me here at a few tens of feet above sea level, as the as the icebergs melt, that's not going to change sea level. They're already displacing the mass of water equal to their weight.
 
 [02:40:17] Dorian Weisel:  
-Yeah, I I tried to think that out, and I you know, is what is it, forty to one or something? When we're talking about it's above below water level and above, and and like all I could come up with was these numbers that these people are talking about has to equate to that above sea level issue, and but I still haven't thought it out entirely. There is, if for those who who at the same time want to conjure this up and think about it and and justify it with scientific data, you know, I I really suggest going on the net because because there's an awful lot of stuff out there about that that is just people's published material, etcetera, rather than my my off the wall thoughts. But is for those who want to follow this and maybe find another puzzle to what they've been exposed to through Gordon, I would suggest that there's a man named Hank Wesselman who wrote a book called Spiritwalker that is just segues into it incredibly, and it's about experiences five thousand years hence from now, and it is incredibly tied to the Hawaiian people in an odd sense. But the the the what this man by being able to go forward in time and have an experience through another life, another person alive five thousand years ago, came back with just segues perfectly all into all of this.
+Yeah, I tried to think that out, and I you know, is what is it, forty to one or something? When we're talking about it's above below water level and above, and and like all I could come up with was these numbers that these people are talking about has to equate to that above sea level issue, and but I still haven't thought it out entirely. There is, if for those who who at the same time want to conjure this up and think about it and and justify it with scientific data, you know, I really suggest going on the net because because there's an awful lot of stuff out there about that that is just people's published material, etcetera, rather than my my off the wall thoughts. But is for those who want to follow this and maybe find another puzzle to what they've been exposed to through Gordon, I would suggest that there's a man named Hank Wesselman who wrote a book called Spiritwalker that is just segues into it incredibly, and it's about experiences five thousand years hence from now, and it is incredibly tied to the Hawaiian people in an odd sense. But the the the what this man by being able to go forward in time and have an experience through another life, another person alive five thousand years ago, came back with just segues perfectly all into all of this.
 
 [02:41:39] Art Bell:  
 All right, here's another one. Did you happen to hear Stan Deyo on my show?
@@ -2322,7 +2322,7 @@ Dorian, the question I really wanted to ask you was: Do you believe that there's
 Oh, that's a damn good question. And so answer that one, and then tell me the truth-the absolute unvarnished, volcanic truth-about USGS. Are there things that USGS knows now that they have shared with you privately that you can't say?
 
 [02:46:00] Dorian Weisel:  
-No, not really. I I think what you have is a whole bunch of facets of something, and each facet in itself is very sincere, but its point, its focus is pointed very, very, very specific and very minute, and brings back a whole lot of information. In in and it's not their business, and they don't make it their business to collate that information and draw big pictures from it.
+No, not really. I think what you have is a whole bunch of facets of something, and each facet in itself is very sincere, but its point, its focus is pointed very, very, very specific and very minute, and brings back a whole lot of information. In in and it's not their business, and they don't make it their business to collate that information and draw big pictures from it.
 
 Their motivation has not been in the long term these these earth sciences that we're talking about this this discipline they they weren't formed I don't believe for that they were formed to map the mineralogy the the resources of our country to define what we can do and can't do where the oil is specifically where the gold is these these are things that our government was participating in and subsidized and since we've had such things as Mount St. Helens I mean we have a thing called CVO or Cascades Volcano Observatory that came into existence money was released by our government to fund such a thing because Mount St. Helens blew up that isn't a long term overview of how to run a government that's that's a reactionary thing but it got them into the groove of running observatories.
 
@@ -2362,7 +2362,7 @@ Some people are seeing some changes in visions, like saying that here in Decembe
 Well, let's stick with the science. He said the water is getting hotter in that area. Hot springs are getting hotter.
 
 [02:49:30] Dorian Weisel:  
-Well, that makes sense. I I told you that it is understood that there is an increase in volcanism underneath Yellowstone. So, I mean, what what I basically have been trying to say is look at all these pieces as as symptoms of one thing, as as something. So, if you're reporting the same type of behavior somewhere in between point A and point B, but are both behaving the same, just consider that you know somehow it fits in there. I don't know about your area specifically.
+Well, that makes sense. I told you that it is understood that there is an increase in volcanism underneath Yellowstone. So, I mean, what what I basically have been trying to say is look at all these pieces as as symptoms of one thing, as as something. So, if you're reporting the same type of behavior somewhere in between point A and point B, but are both behaving the same, just consider that you know somehow it fits in there. I don't know about your area specifically.
 
 [02:50:01] Art Bell:  
 All right, interesting. First time caller line, you're on the air with Dorian Weisel. Hi.

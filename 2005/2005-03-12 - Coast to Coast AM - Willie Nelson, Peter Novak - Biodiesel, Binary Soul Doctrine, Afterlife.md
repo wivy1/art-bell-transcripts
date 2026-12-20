@@ -2140,7 +2140,7 @@ And because of this, I think that after his near death experience, his mind snap
 Well, he's still working on it, Peter.
 
 [02:48:26] Peter Novak:  
-Well, we are.
+Well, we all are.
 
 [02:48:27] Art Bell:  
 East of the Rockies. You're on the air with Peter Novak. Hello.

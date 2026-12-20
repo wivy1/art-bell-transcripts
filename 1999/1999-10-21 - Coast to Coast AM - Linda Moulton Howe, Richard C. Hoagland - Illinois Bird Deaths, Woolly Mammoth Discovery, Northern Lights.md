@@ -280,7 +280,7 @@ Then maybe, maybe, maybe this is just foreshadowing more interesting things to c
 [00:16:50] Art Bell:  
 Well, I've seen all the Japanese monster movies, and all right, Richard. Listen, what I want you to do is hold on. When we come back, we're going to talk about the recent interesting behavior of our president, if we can. All right. Okay. Stay right where you are. Good morning, everybody. I'm Art Bell. Richard C. Hoagland is my guest. A lot to get in this hour. T-Rex. Wouldn't that be something? Don't touch that dial. We'll be right back.
 
-[00:17:47] Unknown Speaker 1:  
+[00:17:47] Unknown Speaker 1 (recording):  
 You're listening to the Twin Cities Talk Station, AM 1500 KSTP.
 
 [00:18:44] Ross Mitchell (recording):  

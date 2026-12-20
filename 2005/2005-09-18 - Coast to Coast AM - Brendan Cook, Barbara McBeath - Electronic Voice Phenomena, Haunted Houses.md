@@ -610,7 +610,7 @@ This one occurred today. This one and that one occurred last night.
 [01:03:11] Barbara McBeath (recording):  
 Something else.
 
-[01:03:13] Unknown Speaker 2 (recording):  
+[01:03:13] EVP recording:  
 It ran away. It ran away. It ran away.
 
 [01:03:26] Art Bell:  
@@ -646,7 +646,7 @@ I mean, there's really no way you could. I mean, all you'd be doing is just real
 [01:04:32] Art Bell:  
 All right. You know, it's. I don't. I don't know if I can just. I want to hear the last, just the last part of that. So I'm going to go ahead and cue this up and try and do that one more time. This. See if you think this is clearly a child's voice at the end. That is to say, what you're about to hear, or if it could possibly be a woman's voice. But clearly, it does say it ran away. So here we go.
 
-[01:05:07] Unknown Speaker 2 (recording):  
+[01:05:07] EVP recording:  
 It ran away.
 
 [01:05:15] Art Bell:  
@@ -940,13 +940,13 @@ Oh, that's not—
 [01:19:57] Brendan Cook (recording):  
 Is anyone down here?
 
-[01:19:59] Unknown Speaker (recording):  
+[01:19:59] EVP recording:  
 No, it's a bug.
 
-[01:20:04] Unknown Speaker (recording):  
+[01:20:04] EVP recording:  
 No, it's a bug.
 
-[01:20:06] Unknown Speaker (recording):  
+[01:20:06] EVP recording:  
 No, it's a bug.
 
 [01:20:08] Art Bell:  
@@ -1306,13 +1306,13 @@ And what is transpiring here, is it something that’s fearful to you?
 [01:39:46] Unknown Speaker 1 (recording):  
 Yes.
 
-[01:39:47] Unknown Speaker 3 (recording):  
+[01:39:47] EVP recording:  
 Who kissed you?
 
 [01:39:50] Art Bell:  
 Ha!
 
-[01:39:52] Unknown Speaker 3 (recording):  
+[01:39:52] EVP recording:  
 Who kissed you? Who kissed you?
 
 [01:39:57] Art Bell:  
@@ -1324,13 +1324,13 @@ And what is transpiring here, is it something that’s fearful to you?
 [01:40:14] Unknown Speaker 1 (recording):  
 Yes.
 
-[01:40:14] Unknown Speaker 3 (recording):  
+[01:40:14] EVP recording:  
 Who kissed you?
 
 [01:40:17] Art Bell:  
 Huh.
 
-[01:40:19] Unknown Speaker 3 (recording):  
+[01:40:19] EVP recording:  
 Who kissed you? Who kissed you?
 
 [01:40:24] Art Bell:  
@@ -1681,7 +1681,7 @@ Here it comes.
 [02:00:33] Brendan Cook (recording):  
 Oh, that can't be good.
 
-[02:00:35] Unknown Speaker 4 (recording):  
+[02:00:35] EVP recording:  
 He broke my neck.
 
 [02:00:36] Art Bell:  
@@ -1690,7 +1690,7 @@ Oh God, that's clear. Too clear. I agree. That is, it is very disturbing. The wa
 [02:01:13] Brendan Cook (recording):  
 Oh, that can't be good.
 
-[02:01:15] Unknown Speaker 4 (recording):  
+[02:01:15] EVP recording:  
 He broke my neck. He broke my neck. He broke my neck.
 
 [02:01:22] Art Bell:  
@@ -1918,7 +1918,7 @@ Yes.
 [02:13:41] Art Bell:  
 There we go.
 
-[02:13:43] Unknown Speaker 5 (recording):  
+[02:13:43] EVP recording:  
 It's so cold.
 
 [02:13:46] Brendan Cook (recording):  
@@ -1948,7 +1948,7 @@ Here we go.
 [02:14:54] Brendan Cook (recording):  
 Hey, Roger, can you hand me the flashlight?
 
-[02:14:54] Unknown Speaker 6 (recording):  
+[02:14:54] EVP recording:  
 You're so horrible.
 
 [02:14:59] Brendan Cook (recording):  

@@ -328,7 +328,7 @@ Well, now the Boston TV station is is denying that they ever made that report. B
 And what did it say?
 
 [00:35:34] Caller 3 (Vince):  
-Well, they didn't say what John F. Kennedy said to the airport. But it's funny that the Boston TV station not denies that they ever even made the report.
+Well, they didn't say what John F. Kennedy said to the airport. But it's funny that the Boston TV station now denies that they ever even made the report.
 
 [00:35:43] Art Bell:  
 Come on, don't make me beg here. What was the essence of the tape? What did what did you hear?
@@ -1724,7 +1724,7 @@ They're saying you hallucinated, right?
 What's that?
 
 [02:10:53] Art Bell:  
-Is that what they're saying that you hallucinated?
+Isn't that what they're saying, that you hallucinated?
 
 [02:10:55] Ellen Crystall:  
 Well, that's delusions of fantasy or some nonsense they come up with some psychological.
@@ -2436,7 +2436,7 @@ You know, was it did it track a lot to the left and right or more up and down?
 Oh yeah, I well, I didn't see it long enough to you know make that kind of determination.
 
 [03:07:13] Caller 8 (Al):  
-All right, let me tell you why I'm asking this. I'm a chiropractor, and as part of my professional training, we had an awful lot of anatomy, very specific anatomy about all the little bumps, the bumpsies on bones where the muscles attached, and what I learned from listening to your program are, was that in the orbits of the Starchild, there were very few bumpsies that which you normally would expect to see the extraocular muscles attached. And what I read in the New Orleans newspaper about the Starchild, and from what I heard in your program, the type of eye that Ellen is describing, is the type of eye you would expect to see on an anatomically complete Starchild, if the osteological information is correct.
+All right, let me tell you why I'm asking this. I'm a chiropractor, and as part of my professional training, we had an awful lot of anatomy, very specific anatomy about all the little bumps, the bumpsies on bones where the muscles attached, and what I learned from listening to your program, Art, was that in the orbits of the Starchild, there were very few bumpsies that which you normally would expect to see the extraocular muscles attached. And what I read in the New Orleans newspaper about the Starchild, and from what I heard in your program, the type of eye that Ellen is describing, is the type of eye you would expect to see on an anatomically complete Starchild, if the osteological information is correct.
 
 [03:07:58] Ellen Crystall:  
 What's a Starchild?
@@ -3036,7 +3036,7 @@ Okay. I first took a picture in 1984. We saw the craft. I took the picture. I go
 Mm-hmm.
 
 [03:39:43] Ellen Crystall:  
-I walked around the photo for about six months until I talk about this in Silent Invasion. I had two people who had worked with the government, Jason Kraft in Colorado, and they looked at the photo and said, "That's a Tesla field." And I said, "What's that?" And they said, "Well, the scientist Nikola Tesla had these, had created these energy fields that was supposed to be theoretical." Blah blah blah. Since then, I've also taken thousands of pictures of Tesla fields. They seem to come as small as tennis balls and as large as about three, three hundred feet or so, like a dome. I have them over houses, over trees, over fields. We're walking in them. Everybody who's taken pictures of UFOs gets Tesla fields at some point. There's a fog, also that that falls in line with these Tesla globes. It's some kind of energy field. It's supposed to protect something inside of it, whether it's a piece of equipment or a craft. Or a Tesla's idea was to put a dome over a city so that it would protect the city from any incoming missiles. There's always that that military destructive slant to it. But apparently the aliens, for whatever reason, use these Tesla globes. And Tesla, supposedly, at one point in his life, was in touch with aliens. You figure it out.
+I walked around with the photo for about six months until, and I talk about this in Silent Invasion, I met two people who had worked with the government chasing craft in Colorado, and they looked at the photo and said, "That's a Tesla field." And I said, "What's that?" And they said, "Well, the scientist Nikola Tesla had these, had created these energy fields that was supposed to be theoretical." Blah blah blah. Since then, I've also taken thousands of pictures of Tesla fields. They seem to come as small as tennis balls and as large as about three, three hundred feet or so, like a dome. I have them over houses, over trees, over fields. We're walking in them. Everybody who's taken pictures of UFOs gets Tesla fields at some point. There's a fog, also that that falls in line with these Tesla globes. It's some kind of energy field. It's supposed to protect something inside of it, whether it's a piece of equipment or a craft. Or a Tesla's idea was to put a dome over a city so that it would protect the city from any incoming missiles. There's always that that military destructive slant to it. But apparently the aliens, for whatever reason, use these Tesla globes. And Tesla, supposedly, at one point in his life, was in touch with aliens. You figure it out.
 
 [03:41:15] Art Bell:  
 Actually, I have never heard that.
@@ -3558,7 +3558,7 @@ Okay.
 All right. Thank you very much for the call and take care. They send them to me in droves. I have books and yes, I can see the photographs and yes, I can see the globes. She calls them Tesla globes and they may be who knows. Scattered Teslas, Pine Bush, New York. It says June 14, 1988. When there are lots of lights flying, there seems to be much more going on than we can see, as on this night and obviously the camera caught what the eye did not. West of the Rockies, you're on the air.
 
 [04:09:50] Caller 18 (Icos):  
-Yes, sir. This is Icos.
+Yes, Art. This is Icos.
 
 [04:09:52] Art Bell:  
 Icos.
@@ -4163,7 +4163,13 @@ That's not what it says, though.
 Literally.
 
 [04:39:06] Caller 24:  
-But that's not really what. I know, but that's what they. What you have here is perjuration through perjuration. Okay. The Bible has been, in essence.
+But that's not really what it says.
+
+[04:39:07] Art Bell:  
+Well, I know, but that's what they...
+
+[04:39:08] Caller 24:  
+What you have here is perjuration through purgation. Okay. The Bible has been, in essence.
 
 [04:39:15] Art Bell:  
 Look, you're preaching to the choir here. I mean, I'm with you. I think that it's a bunch of baloney, and if there is saving to be going on, it's good for everybody. So I'm with you.

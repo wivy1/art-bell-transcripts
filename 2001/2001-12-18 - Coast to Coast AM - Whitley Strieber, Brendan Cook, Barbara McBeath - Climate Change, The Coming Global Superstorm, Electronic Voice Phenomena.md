@@ -920,7 +920,7 @@ Okay, here we go.
 [01:16:22] Roger McBeath (recording):  
 Time don't mean nothing to them usually.
 
-[01:16:22] Unknown Speaker 1 (recording):  
+[01:16:22] EVP recording:  
 Yeah. Yeah. Yeah.
 
 [01:16:26] Art Bell:  
@@ -929,7 +929,7 @@ Oh, that could not be more clear and yet eerie at the same time. Listen again, f
 [01:16:32] Roger McBeath (recording):  
 Time don't mean nothing to them usually.
 
-[01:16:32] Unknown Speaker 1 (recording):  
+[01:16:32] EVP recording:  
 Yes, yes, yes.
 
 [01:16:38] Art Bell:  
@@ -1106,7 +1106,7 @@ I believe it says, " Do they talk good?
 [01:29:15] Art Bell:  
 Do they talk good? All right, let me listen to that one more time.
 
-[01:29:19] Unknown Speaker 2 (recording):  
+[01:29:19] EVP recording:  
 Doctor.
 
 [01:29:24] Art Bell:  
@@ -1301,13 +1301,13 @@ Yes.
 [01:37:32] Art Bell:  
 It happened again. Okay, here we go, folks.
 
-[01:37:35] Unknown Speaker 3 (recording):  
+[01:37:35] Unknown Speaker 1 (recording):  
 It happened again.
 
 [01:37:45] Art Bell:  
 Wow, is that weird? But I'm not sure what was said. All right, here it is again, folks. Somebody send me some quick, fast blasts about what you think is being said here.
 
-[01:37:57] Unknown Speaker 3 (recording):  
+[01:37:57] Unknown Speaker 1 (recording):  
 It happened again.
 
 [01:38:03] Art Bell:  
@@ -1337,7 +1337,7 @@ Yes.
 [01:39:18] Art Bell:  
 All right. With all of that in mind, one more time with feeling, folks. Here we go.
 
-[01:39:24] Unknown Speaker 3 (recording):  
+[01:39:24] Unknown Speaker 1 (recording):  
 Happened again.
 
 [01:39:34] Art Bell:  

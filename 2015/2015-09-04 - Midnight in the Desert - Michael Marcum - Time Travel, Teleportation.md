@@ -485,7 +485,7 @@ Yeah, if they were doing any heavy welding or whatever. So
 The power company would know sort of the general area from which this problem was emanating.
 
 [00:28:47] Michael Marcum:  
-Yeah, well, I mean, Stanberry is a small town at the time. If I if I remember, it only had like twelve, maybe a thousand, not even a thousand people in it. So it's yeah, I don't even think they had a stoplight. So
+Yeah, well, I mean, Stanberry is a small town at the time. If I remember right, it only had like twelve, maybe a thousand, not even a thousand people in it. So it's yeah, I don't even think they had a stoplight. So
 
 [00:29:00] Art Bell:  
 Certainly not after that experiment, anyway. All right, so Mike, what happened with this bigger ladder?

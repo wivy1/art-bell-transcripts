@@ -705,7 +705,7 @@ Yes, I am.
 All right.
 
 [00:59:19] Jordan Maxwell:  
-I have a- I have a quote I'd like to quote in relation to our economic situation.
+I have a quote I'd like to quote in relation to our economic situation.
 
 [00:59:24] Art Bell:  
 Yes, go right ahead.

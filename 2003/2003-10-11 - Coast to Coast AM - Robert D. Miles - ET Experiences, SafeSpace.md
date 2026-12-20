@@ -226,7 +226,7 @@ Yes.
 In what form? In what way? And you know, is is this in your mind or is it?
 
 [00:34:56] Caller 3 (Walter):  
-Well, I don't know, but in the actual physical, in the actual form of a spirit appearing to me, it's the same kind of thing as like I can see it and nobody else can, like just like the kids at Fatima supposedly had the same experience, and it's kind of hard for me to, you know. I don't even know if it's real or not myself, you know, because how can I, how can I prove something that no one else can see?
+Well, I don't know, but in the actual physical, in the actual form of a spirit appearing to me, it's the same kind of thing as like I can see it and nobody else can, like just like the kids at Fatima supposedly had the same experience, and it's kind of hard for me to, you know. I don't even know if it's real or not myself, you know, because how can I prove something that no one else can see?
 
 [00:35:21] Art Bell:  
 You can't.
@@ -1806,7 +1806,7 @@ The worst,
 The worst, but they can also prepare for the better. I mean, what people out there have a feeling that there's more to to being on this planet, art, And to being a part of something greater, there's like a resonant chord that reverberates when we're told truth, and when we're given hope, and we're given the opportunity to employ our skills and our worth to be to do something that's valuable. And throughout the world, people know that this is not the way it's supposed to be. There's got to be answers, not just problems. You know, we we just can't continue as a civilization to rehash the same old problems over and over. There are answers, and the answers are out there.
 
 [02:07:26] Art Bell:  
-Well, maybe, Maybe you have not you have not yet convinced me that you have the answers. You sort of like a politician, Robert, who I don't know has it's like you know the promises, a chicken in every basket, and it sounds so good. The world will get together and we'll all live together and make you know food that is grown in just the right way and eat right and do all the rest of this sort of stuff. But I don't know. I just don't know. We'll be back.
+Well, maybe, Maybe you have not yet convinced me that you have the answers. You sort of like a politician, Robert, who I don't know has it's like you know the promises, a chicken in every basket, and it sounds so good. The world will get together and we'll all live together and make you know food that is grown in just the right way and eat right and do all the rest of this sort of stuff. But I don't know. I just don't know. We'll be back.
 
 [02:08:14] Unknown Speaker 1:  
 Find
@@ -1928,7 +1928,7 @@ Huh. Yeah. And but I also know that that words are very very powerful and they u
 So you think the basic goodness is something we recognize in ourselves deep down.
 
 [02:14:39] Robert D. Miles:  
-Absolutely, and in others. And I also think we we recognize it in our planet and in all of the all of the things that work. I mean, we spend a lot of time talking about things that don't work, but isn't it wonderful when something does work, Art? And there's amazing things that are are happening every day, and there's amazing benefits. Like, ask yourself this question. Like, you're familiar with Zecharia Sitchin. In fact, as I'm sure you've interviewed him.
+Absolutely, and in others. And I also think we we recognize it in our planet and in all of the things that work. I mean, we spend a lot of time talking about things that don't work, but isn't it wonderful when something does work, Art? And there's amazing things that are are happening every day, and there's amazing benefits. Like, ask yourself this question. Like, you're familiar with Zecharia Sitchin. In fact, as I'm sure you've interviewed him.
 
 [02:15:09] Art Bell:  
 Indeed, so, and basically, his story is about as, to some, would appear as whack as what you've been saying. I mean, Zecharia Sitchin says that there's a planet that comes by every now and then, on which there, which is peopled by a race that, well, frankly, created us human beings on this planet, this prison planet you talk about, to mine gold for aliens. Now, that's not any bit wilder than what you're suggesting, and perhaps the two are related. I mean, you're suggesting Sitchin is correct to some degree, or what?
@@ -2021,7 +2021,7 @@ Uh huh.
 And as far as
 
 [02:23:50] Art Bell:  
-Well, I I hate I I hate to appear cynical, Robert, but boy, I don't see it. I don't see this new reality that you're talking about. I see what is going around the world, you know, on around the world. I read about it every night, as you suggested earlier, or at least, you know, twice a week. I can read about everything that's going on, and the world is headed in a disastrous direction right now. I haven't seen it turn from that. I haven't seen it deviate from that. I see us going squarely down a real rough road, Robert.
+Well, I hate to appear cynical, Robert, but boy, I don't see it. I don't see this new reality that you're talking about. I see what is going around the world, you know, on around the world. I read about it every night, as you suggested earlier, or at least, you know, twice a week. I can read about everything that's going on, and the world is headed in a disastrous direction right now. I haven't seen it turn from that. I haven't seen it deviate from that. I see us going squarely down a real rough road, Robert.
 
 [02:24:25] Robert D. Miles:  
 Well, I agree with you completely, and and I think that's why there's the urgency of getting the word out now, and the urgency of coming together through the digital network and through shows like you have, and through examples of things that are working and things that can improve the planet,

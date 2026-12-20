@@ -1471,7 +1471,7 @@ All right. It's back to Michael Theroux now, and Michael, we were talking about 
 I tried to say, well, line of sight communications we know about with radio and television. We know about ducting that can occur and cause signals to go further because of weather inversions, and we know about skip, which occurs when you get to various levels of the ionosphere. How does that differ from the ether?
 
 [01:56:19] Michael Theroux:  
-Well, everything you're talking about there are is Hertzian propagation.
+Well, everything you're talking about there, Art, is Hertzian propagation.
 
 [01:56:23] Art Bell:  
 Yes, sir.

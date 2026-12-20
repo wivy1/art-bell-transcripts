@@ -290,7 +290,7 @@ Yeah, you can't. I
 Have no problem with that. So you you got you armed yourself.
 
 [00:12:08] Sonny Nestor:  
-I armed myself. I went back, got my hat. That was the that was the first experience that that I figured out later that that had to do something because they can play mind games, and I found that out.
+I armed myself. I went back, got my hat. That was the first experience that that I figured out later that that had to do something because they can play mind games, and I found that out.
 
 [00:12:21] Art Bell:  
 Did you ever observe any of the goings on of the sort that that Lawrence is telling us about?
@@ -626,7 +626,7 @@ Yeah, but when it started to mess with other people, doing things to my daughter
 Pulling your hair.
 
 [00:31:17] Lawrence Notts:  
-Yeah, he had pulled my hair above my right ear, let me know he was there. That was his that was his trademark. Before he'd start, the heavy But the thing of it is, they've got so much static electricity that I I took a compass. That girl took the one out here, said that there's a possibility I might present this much activity here that she wouldn't come back and work on it anymore because she said it caused her problems. But
+Yeah, he had pulled my hair above my right ear, let me know he was there. That was his trademark. Before he'd start, the heavy But the thing of it is, they've got so much static electricity that I I took a compass. That girl took the one out here, said that there's a possibility I might present this much activity here that she wouldn't come back and work on it anymore because she said it caused her problems. But
 
 [00:31:51] Art Bell:  
 You took a compass in there like an electromagnetic compass,
@@ -995,7 +995,7 @@ A mirage. How heat mirages dance and stuff. You can't get the detail and the foc
 Sure.
 
 [00:53:02] Lawrence Notts:  
-Everything else in the room was everything else in the room was in perfect focus, but where that thing was at, it the picture the camera recorder couldn't take no picture of details where it was at.
+Everything else in the room was in perfect focus, but where that thing was at, it the picture the camera recorder couldn't take no picture of details where it was at.
 
 [00:53:13] Art Bell:  
 And is that essentially the same thing that you see with your eyes when you see it, or do you see more?
@@ -1487,7 +1487,7 @@ Oh yes, absolutely. But look, I guess I should put it this way. Without going in
 Well, it's a classic case of tapping into the collective unconscious. If your dreams were all in contemporary settings, which they're not, they would still be valid experiences where you're touching the minds or the life, the lives, the life experiences of other beings, other human beings, but since some of them are historical in a historical context, they could be genetic memory, triggering something, something one of your grandparents, great grandparents went through. Reincarnation, of course, past lives is a whole kettle of worms. I've been grappling with reincarnation for years, and I, I'm not sure I believe in it, but I do believe in genetic memory. In other words, anything that your ancestors did, felt, experienced, you can access through your DNA. Every cell in your body has that same DNA code. The same DNA code is in your hair, that's in the cells that make up your heart muscle.
 
 [01:31:32] Art Bell:  
-Okay, but what? Just out of curiosity, do you imagine might cause a man my age to, who's dreamt just like everybody dreams? I I think, which is a foolish statement because I don't know how everybody dreams, but you know I've had your run of the mill anything from terror to romance to funny stuff to sad stuff to scary stuff, but always just dreams. I know that if I make the trip, I'm going to find what I lived, and when I tell you I lived it, I mean I lived it. I'm going to find that it's there, and I I don't know if I I don't know if I want to know.
+Okay, but what? Just out of curiosity, do you imagine might cause a man my age to, who's dreamt just like everybody dreams? I I think, which is a foolish statement because I don't know how everybody dreams, but you know I've had your run of the mill anything from terror to romance to funny stuff to sad stuff to scary stuff, but always just dreams. I know that if I make the trip, I'm going to find what I lived, and when I tell you I lived it, I mean I lived it. I'm going to find that it's there, and I don't know if I want to know.
 
 [01:32:13] Katia Romanoff:  
 Well, we want to know.
@@ -1736,7 +1736,7 @@ Right?
 Is it going to exist? I I often think that it's going to be stirred into the pool of souls. You sort of get stirred in and mixed up. So I think your dreams, your you're touching on memories of other lives, not necessarily lives that you lived, even, but yes, it could be. It could be reincarnation, but it could
 
 [01:48:07] Art Bell:  
-Be some of these lives that I've been in, or even the majority of them, have been lives that would have been parallel to my own. In other words, would have been going on when I was when I was alive.
+Be some of these lives that I've been in, or even the majority of them, have been lives that would have been parallel to my own. In other words, would have been going on when I was alive.
 
 [01:48:23] Katia Romanoff:  
 Yes. See, so there you are. You are touching, tapping into the pool of souls. We can reach out and touch. Computers can be connected. All the computers in in one office building can be connected. So why can't all the minds

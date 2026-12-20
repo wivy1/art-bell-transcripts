@@ -38,7 +38,7 @@ Well, it has. You know, it was at first. I went through a a week there of nobody
 I know the feeling, Chuck. I I was in that position about ten years ago, very unexpectedly, and I did not know it took courage. I I didn't know that would be needed. It was very surprising to me at the time.
 
 [00:01:00] Chuck Shramek:  
-Yeah, and like you, Whitley, I have a I have a son, eighteen years old now, and
+Yeah, and like you, Whitley, I have a son, eighteen years old now, and
 
 [00:01:07] Whitley Strieber:  
 Yeah,
@@ -253,13 +253,13 @@ And the scale on my picture is similar, about the same type of distance there.
 It's hard for the casual observer or the layman to know because some of them are are closer zoomed in, some are farther away. Now we can talk about though we can't yet post the photograph from the top ten university astronomer, but it shows the anomalous object almost, damn near, meshed with Hale-Bopp. It's actually overlaps a little bit. It's quite remarkable. And Whitley, you've got that.
 
 [00:12:54] Whitley Strieber:  
-Yeah, right. It's right behind Hale-Bopp, inside the corona of the comet. It couldn't be very far away at all. Even probably within a hundred thousand miles of the of the of the of the coma.
+Yeah, right. It's right behind Hale-Bopp, inside the corona of the comet. It couldn't be very far away at all. Even probably within a hundred thousand miles of the coma.
 
 [00:13:05] Art Bell:  
 So it's getting to the point where we've got photographs from at least half a dozen sources, all showing this anomalous object. To me, that adds up to evidence that demands some kind of verdict,
 
 [00:13:19] Whitley Strieber:  
-Some kind of some kind of sane response from the astronomical community, rather than what we've gotten so far, which is is not been adequate.
+Some kind of sane response from the astronomical community, rather than what we've gotten so far, which is is not been adequate.
 
 [00:13:30] Chuck Shramek:  
 I think combined. You know, in my mind, the the other major factor. I smelled a cover up before any of this started, and was was wondering and wondering aloud, where are the good pictures?
@@ -307,10 +307,10 @@ That's good. Very smart guy. Thank you very much, Chuck.
 Thank you, Art, and Whitley. Pleasure to talk to both of you. Pleasure to meet you.
 
 [00:15:13] Art Bell:  
-All right, there's the man who started it all, Chuck Shramek, and it sounds as though he's doing okay and back to work and so forth and so on. But I thought a lot of what he just said was rather quite revealing, and I think the people who say it was just a star really have got to examine his photographs of the same area taken under the same conditions, re-imaged where there is just a star and nothing even remotely like what he originally imaged. And then they've got if they can answer that, then they've got to answer at least five more photographs from various locations that seem to show the same thing. At any rate, at any rate, there we are.
+All right, there's the man who started it all, Chuck Shramek, and it sounds as though he's doing okay and back to work and so forth and so on. But I thought a lot of what he just said was rather quite revealing, and I think the people who say it was just a star really have got to examine his photographs of the same area taken under the same conditions, re-imaged where there is just a star and nothing even remotely like what he originally imaged. And then they've got if they can answer that, then they've got to answer at least five more photographs from various locations that seem to show the same thing. At any rate, there we are.
 
 [00:15:56] Whitley Strieber:  
-Well, he has a he has a very ample supply of photographic evidence, and I'm quite sure that a lot of of a lot can be derived from the photographs that he can offer.
+Well, he has a very ample supply of photographic evidence, and I'm quite sure that a lot of of a lot can be derived from the photographs that he can offer.
 
 [00:16:09] Art Bell:  
 All right, we'll
@@ -637,7 +637,7 @@ Whitley, somebody just sent me another photograph. This is a very, very good app
 Yeah.
 
 [00:43:05] Art Bell:  
-Whitley, do you have do you have the ability to receive a photograph by computer?
+Whitley, do you have the ability to receive a photograph by computer?
 
 [00:43:11] Whitley Strieber:  
 Oh sure. You do absolutely. You can it can be sent to my AOL address, which is all of my addresses are publicly known. So it's simply wstreber at `aol.com`. I might add to listeners that I get about two or three hundred pieces of email a day, and I respond to as much as I can.
@@ -685,7 +685,7 @@ Well, thank you.
 Okay, Mr. Strieber, with your experiences of of abduction and knowledge of ETs, if this comes to first contact, in your opinion, how do you think that we we will be approached?
 
 [00:44:35] Whitley Strieber:  
-It's going to be a very stressful experience, and it will be devised that way because, as I've said earlier, this experience is in in its overall structure, it's evolutionary. I think we should be very cautious about the experience, just in general. I always advise that this is how it appears to me, but evolution-remember-to the to the creatures that are experiencing it-is is a difficulty. Is difficult. It's only afterwards when you look at the results that you think, "Oh, what a wonderful thing has happened!" But while it's happening, it isn't easy. When I saw Independence Day come out last summer, I thought to myself, "It's quite possible that the visitors are getting closer, and that this has something to do with it." The reason being that they come when they come into the individual's life, they come on a tide of fear. The first thing that that happens to you when when when they usually they're in your life when you're a child, and it's wonderful. Then they go away and they come back again when you're an adult, and it's terrible. And you you are then in a position of you have to overcome your fear, and you do that not by convincing yourself that they're not dangerous because they won't let you do that. The more you try to convince yourself of that, as it happened to me and many other people, the more dangerous they seem. You have to just surrender to the situation completely. Okay, I think it's going to be tough, but I can guarantee you one thing: we'll get through it. The individual always gets through this thing. You don't. You just don't find people who are destroyed by the contact experience. A few probably, but the great majority of people who have it get through it. It seems impossible, but they do, and they grow from it. Most of them, I think, as a species and as a and as a society, we certainly will.
+It's going to be a very stressful experience, and it will be devised that way because, as I've said earlier, this experience is in in its overall structure, it's evolutionary. I think we should be very cautious about the experience, just in general. I always advise that this is how it appears to me, but evolution-remember-to the to the creatures that are experiencing it-is is a difficulty. Is difficult. It's only afterwards when you look at the results that you think, "Oh, what a wonderful thing has happened!" But while it's happening, it isn't easy. When I saw Independence Day come out last summer, I thought to myself, "It's quite possible that the visitors are getting closer, and that this has something to do with it." The reason being that they come when they come into the individual's life, they come on a tide of fear. The first thing that that happens to you when when when they usually they're in your life when you're a child, and it's wonderful. Then they go away and they come back again when you're an adult, and it's terrible. And you you are then in a position of you have to overcome your fear, and you do that not by convincing yourself that they're not dangerous because they won't let you do that. The more you try to convince yourself of that, as it happened to me and many other people, the more dangerous they seem. You have to just surrender to the situation completely. Okay, I think it's going to be tough, but I can guarantee you one thing: we'll get through it. The individual always gets through this thing. You don't. You just don't find people who are destroyed by the contact experience. A few probably, but the great majority of people who have it get through it. It seems impossible, but they do, and they grow from it. Most of them, I think, as a species and as a society, we certainly will.
 
 [00:46:41] Caller 7 (Doug):  
 Do you feel positive about this situation?

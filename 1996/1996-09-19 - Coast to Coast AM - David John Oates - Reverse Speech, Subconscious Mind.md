@@ -17,7 +17,7 @@ Thank you very much for having me, Art. I really appreciate it.
 Well, David, how in the world does somebody begin the study of something like reverse speech?
 
 [00:06:23] David John Oates:  
-Well, it was a series of coincidences, really, culminating in one single event. I was the I was the director of a halfway house for street kids in Aus in Australia, and we had an evangelist from the United States traveling through, and he was claiming that rock and roll was the devil's music, and if you played recordings backwards, you could hear the voice of Satan. Being a typical Aussie, this was rather strange. I went home that night and I just happened to have a tape player that played in reverse. And so I took a couple of my favourite my favourite tapes and ran them back. And much to my surprise, I heard at the time what I thought were fairly clear and precise phrases. I've been in amateur radio for many years, and so I've got a fairly good ear tuned to sounds, and I know and I know electronics fairly fairly well.
+Well, it was a series of coincidences, really, culminating in one single event. I was the director of a halfway house for street kids in Aus in Australia, and we had an evangelist from the United States traveling through, and he was claiming that rock and roll was the devil's music, and if you played recordings backwards, you could hear the voice of Satan. Being a typical Aussie, this was rather strange. I went home that night and I just happened to have a tape player that played in reverse. And so I took a couple of my favourite my favourite tapes and ran them back. And much to my surprise, I heard at the time what I thought were fairly clear and precise phrases. I've been in amateur radio for many years, and so I've got a fairly good ear tuned to sounds, and I know electronics fairly fairly well.
 
 [00:07:24] Art Bell:  
 Oh, you're a ham, are you?
@@ -35,7 +35,7 @@ VK5ADO.
 Well, I'm W6OBB. Glad to meet you. Ah,
 
 [00:07:32] David John Oates:  
-Well there you go. Well, I well well quite seriously, Reverse Beach was born in in my ham shack, and that's where it and that's where it began. Yeah.
+Well there you go. Well, I well well quite seriously, Reverse Beach was born in in my ham shack, and that's where it began. Yeah.
 
 [00:07:44] Art Bell:  
 I see.
@@ -65,7 +65,7 @@ And it was fairly obvious that there was no superimposed soundtracks.
 Another, another word, something inserted backwards.
 
 [00:08:42] David John Oates:  
-Correct. Yeah, and some groups do do that at the recording studio level. You know, that's been a gimmick now for many years. You know, and the next thing I checked was for imagine imagination. You know, obviously, you know, it's like throwing an it's like throwing an ink blot against the wall. You know, you can see anything, anything, anything.
+Correct. Yeah, and some groups do do that at the recording studio level. You know, that's been a gimmick now for many years. You know, and the next thing I checked was for imagine imagination. You know, obviously, you know, it's like throwing an ink blot against the wall. You know, you can see anything, anything, anything.
 
 [00:09:04] Art Bell:  
 What do you see in that? What do you hear in that? Same kind of thing.

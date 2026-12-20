@@ -1569,7 +1569,7 @@ That's for sure.
 And it seemed like that kind of a strong police force might do it because it'd be less resentment, especially if they hired Arabs, than there is for us being in there, which just irritates them.
 
 [01:46:12] Art Bell:  
-Yeah, it certainly does. Thank you very much. I, you know, it's a it's a good thought, but I think that our objective, in fact, that's a question worth asking. What do you think our objective is now with Iraq? Huh? What do you think our long term objective is with Iraq? I believe it's to have military bases there, to have a geopolitical presence in the Middle East, to have bases from which we can launch attacks if we have to against Iran or Syria. And I believe that's the big picture. Is oil part of it? Sure. Are we close to stabilizing our objective? Not at the moment. East of the Rockies, you're on the air. Going once.
+Yeah, it certainly does. Thank you very much. I, you know, it's a good thought, but I think that our objective, in fact, that's a question worth asking. What do you think our objective is now with Iraq? Huh? What do you think our long term objective is with Iraq? I believe it's to have military bases there, to have a geopolitical presence in the Middle East, to have bases from which we can launch attacks if we have to against Iran or Syria. And I believe that's the big picture. Is oil part of it? Sure. Are we close to stabilizing our objective? Not at the moment. East of the Rockies, you're on the air. Going once.
 
 [01:47:01] Caller 19:  
 Okay.
@@ -2151,7 +2151,7 @@ Well, I'd like to talk about possibly, you know, once we get climate control und
 Well, I'm not sure we're at all ready to change or affect the climate of Mars, but the concept of terraforming Mars is something that absolutely fascinates me. There are certain things we could do, certain launches we could make, programs we could do that would begin to terraform Mars. Now, it would take a very long time to do, but there's no no reason to imagine that if we wanted to, we could not begin a program, or we could begin a program if we wished to initiate eventually an atmosphere on Mars to put things that would become green, you know, release some of the water, start an atmosphere on Mars. Wouldn't that be something? I'm Art Bell. Tim in Denton, Texas, also enjoyed the Lord of War movie. That really was good, good movie. And he reminds me of a quote, and it was, "Where there's a will, there's a weapon." Where there's a will, there's a weapon. We'll be right back.
 
 [02:17:41] Art Bell:  
-Tamara in LA asks, "Which election was scary to you? The presidential election in two two thousand four, or the congressional election?" Of course, the presidential election is what I was referring to. That was just downright scary, and I would I would think that an awful lot of you would agree with me. It was disputed. It was recounted. It was kind of unsure, and it was just well. It was in this democracy, downright scary. Wildcard line, you are on the air. Hello.
+Tamara in LA asks, "Which election was scary to you? The presidential election in two two thousand four, or the congressional election?" Of course, the presidential election is what I was referring to. That was just downright scary, and I would think that an awful lot of you would agree with me. It was disputed. It was recounted. It was kind of unsure, and it was just well. It was in this democracy, downright scary. Wildcard line, you are on the air. Hello.
 
 [02:18:11] Caller 34 (Dave):  
 Hello.

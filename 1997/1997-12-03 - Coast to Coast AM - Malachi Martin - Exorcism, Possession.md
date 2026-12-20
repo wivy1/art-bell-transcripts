@@ -436,10 +436,10 @@ Well, once upon a time, when churchmen, bishops, in other words, and the prelate
 So the church took care of them for the rest of their lives.
 
 [00:26:39] Malachi Martin:  
-Yes, it did. Very mild and compassionate with them. And today, well, today, first of all, there are few exorcisms ever before. In a lot of dioceses, for instance, in Detroit, in the diocese of Detroit, there is no formal exorcism at all. So if you want to have an exorcism in that area, you have to go to the cardinal is the cardinal in charge, and say, listen, Bishop so and so of such and such a diocese has an exorcist. May he come in and do it because he can't do it in somebody else's diocese unless he has authority and permission. And it becomes very awkward then. Sometimes the bishop says no. Sometimes the bishop says yes. Sometimes the answer is very peculiar. Sometimes a bishop who is not respected very much for his catholicity is quite willing to experiment. Say honey, you never know what's going to happen.
+Yes, it did. Very mild and compassionate with them. And today, well, today, first of all, there are few exorcisms ever before. In a lot of dioceses, for instance, in Detroit, in the diocese of Detroit, there is no formal exorcism at all. So if you want to have an exorcism in that area, you have to go to the cardinal is the cardinal in charge, and say, listen, Bishop so and so of such and such a diocese has an exorcist. May he come in and do it because he can't do it in somebody else's diocese unless he has authority and permission. And it becomes very awkward then. Sometimes the bishop says no. Sometimes the bishop says yes. Sometimes the answer is very peculiar. Sometimes a bishop who is not respected very much for his catholicity is quite willing to experiment. It's very funny. You never know what's going to happen.
 
 [00:27:37] Art Bell:  
-So it would be in this day and age, Father, that a priest who would perform an exorcism and would come out of it basically a vegetable would be would not be taken care of by the church.
+So it could be in this day and age, Father, that a priest who would perform an exorcism and would come out of it basically a vegetable would not be taken care of by the church?
 
 [00:27:48] Malachi Martin:  
 No, would not be taken care of. His family takes care of him, or he goes to a home, or I know one or two who ended up in state farms. It's a grim affair. It's a grim affair nowadays.

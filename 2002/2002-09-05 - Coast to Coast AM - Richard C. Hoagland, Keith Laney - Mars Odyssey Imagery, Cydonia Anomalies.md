@@ -2951,7 +2951,7 @@ So that means that for the first time, I had a totally independent tool, separat
 Yeah.
 
 [02:12:52] Richard C. Hoagland:  
-Now, why do you have poof dirt in Nevada? It's very simple. I'm sure you know it. All it takes is lots of dust and no water.
+Now, why do you have poof dirt in Nevada? It's very simple. I'm sure you know, Art. All it takes is lots of dust and no water.
 
 [02:13:00] Art Bell:  
 Yeah.

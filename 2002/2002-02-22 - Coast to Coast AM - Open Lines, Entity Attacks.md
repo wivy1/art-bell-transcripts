@@ -358,7 +358,7 @@ Yeah, it'll do it. It was in a vision. It'll do it.
 Do you the toughest things with visions, with remote viewing, with prophecy of the Scallion kind, with Ed Dames, all of them? It's timelines. That's the toughest part of it. Not that it's going to happen, but when will it happen? Seems to be the toughest of all.
 
 [00:44:21] Dannion Brinkley (recording):  
-Well, because we have so much free will and we have movement and we are really powerful. We collectively, as a consciousness, you know. But the spiritual beings that we all are down here, we have power. We can affect things and change and shift things. But you know, mine is watching. It's been pretty tight, aren't? You know, I missed them, but it was only my ability to interpret it in 1975 because it only happened once.
+Well, because we have so much free will and we have movement and we are really powerful. We collectively, as a consciousness, you know. But the spiritual beings that we all are down here, we have power. We can affect things and change and shift things. But you know, mine is watching. It's been pretty tight, Art. You know, I missed them, but it was only my ability to interpret it in 1975 because it only happened once.
 
 [00:44:45] Art Bell (recording):  
 Is there any way that you know of, Dannion, to get information on progress being made in Germany or South America or wherever somebody's working on something?

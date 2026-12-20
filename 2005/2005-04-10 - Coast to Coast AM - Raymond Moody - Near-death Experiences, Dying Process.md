@@ -200,7 +200,7 @@ Oh, Prometheus and Bob tapes are 900,000-year-old tapes made by an alien trying 
 No, I wasn't around for that.
 
 [00:32:36] Caller 5:  
-They're cartoons.
+They're all cartoons.
 
 [00:32:37] Art Bell:  
 Oh.

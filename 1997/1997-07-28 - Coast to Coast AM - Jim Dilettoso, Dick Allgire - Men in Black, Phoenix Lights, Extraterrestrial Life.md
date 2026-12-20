@@ -1523,7 +1523,7 @@ All right.
 It takes him a little while to get warm up. Can you hear that? Okay.
 
 [01:24:59] Art Bell:  
-Well, yeah, I hear it sort of. I don't hear any dog. You're listening to the Pozo Truckers Network. Hear not a dog. Oh, hell is that? I didn't hear any dog.
+Well, yeah, I hear it sort of. I don't hear any dog. You're listening to the Bozo Truckers Network. But I hear not a dog. Oh, hell is that? I didn't hear any dog.
 
 [01:25:56] Caller 28:  
 Oh, you didn't? No. Well, he's on there

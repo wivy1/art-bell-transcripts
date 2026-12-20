@@ -539,7 +539,7 @@ Hey, I can assure you that you have a full time tracker, maybe more than one.
 Oh, listening to me, I know. That's okay.
 
 [00:39:51] Caller 4 (Fritz):  
-But anyhow, the reason I called you, we the people in Phoenix can be so proud of it to have a man among a man among us by the name of Peter Gersten. He's doing such a remarkable job breaking through the list of silence of the greatest mystery of our time.
+But anyhow, the reason I called you, we the people in Phoenix can be so proud of it to have a man among us by the name of Peter Gersten. He's doing such a remarkable job breaking through the list of silence of the greatest mystery of our time.
 
 [00:40:07] Art Bell:  
 I know.
@@ -572,7 +572,7 @@ I'm with you all the way, buddy.
 Okay.
 
 [00:40:45] Art Bell:  
-All right. Thanks. And we'll we'll find a way to, you know, have that happen. A lot of cause members out there could consider what Fritz just said. You know, they would have a way to contact him right away. Thousands of cause members out there. So yeah, he's right. He really does deserve some help. And you know, doing what he does pro bono, with his own money, whatever he can scratch up as an attorney, that's quite a thing to do. Because otherwise, as an attorney, you could be-you know-as you well know, if you know attorneys, you could be making a lot of money. You could sure be making a lot of money. That's something he's doing, and he's doing it really for you. So I agree with Fritz that we should be supporting Peter Gersten and rock and roll. Let's let's see what happens. They're going to come back with something that's going to put them in the hole. You mark my words. They're going to have to come back, and they're going to say national security. Sorry. Or they're going to have to come back and say, " Ooh, we found a file. There does seem to be a file. Sorry about that. I don't. I can't wait to see what they come back with myself. So anyway, that's the end of the first hour, and in the next hour, coming up just in a moment, is going to be is going to be the man who will tell you about going outside your body and more. Albert Taylor of Soul Traveler fame is up next, and he's got a new book coming out called Soul Traveler Two: To Hell and Back. I have questions about that.
+All right. Thanks. And we'll we'll find a way to, you know, have that happen. A lot of cause members out there could consider what Fritz just said. You know, they would have a way to contact him right away. Thousands of cause members out there. So yeah, he's right. He really does deserve some help. And you know, doing what he does pro bono, with his own money, whatever he can scratch up as an attorney, that's quite a thing to do. Because otherwise, as an attorney, you could be-you know-as you well know, if you know attorneys, you could be making a lot of money. You could sure be making a lot of money. That's something he's doing, and he's doing it really for you. So I agree with Fritz that we should be supporting Peter Gersten and rock and roll. Let's let's see what happens. They're going to come back with something that's going to put them in the hole. You mark my words. They're going to have to come back, and they're going to say national security. Sorry. Or they're going to have to come back and say, " Ooh, we found a file. There does seem to be a file. Sorry about that. I don't. I can't wait to see what they come back with myself. So anyway, that's the end of the first hour, and in the next hour, coming up just in a moment, is going to be the man who will tell you about going outside your body and more. Albert Taylor of Soul Traveler fame is up next, and he's got a new book coming out called Soul Traveler Two: To Hell and Back. I have questions about that.
 
 [00:45:37] Art Bell:  
 We're about to talk a little bit about getting out of your body, and I know it sounds crazy on the face of it, but it absolutely can be done. You really can do it. Will you believe it or not? You can do it. The reason I know that is I've done it once, briefly, shockingly, and suddenly, but I've done it myself. So it can be done. I know it can be done. The guy who wrote the book on it is Albert Taylor, Doctor Albert Taylor, and he'll be here in a minute. By the way, he's written a new book that's going to be a source of some discussion tonight. It's not out yet. Can't get it until 2001. I like that year, 2001. Soul Traveler II is going to be entitled, shockingly, to Hell and Back. To Hell and Back. Albert Taylor always maintained there is no such address. So I am shocked at the title of his new book. We'll ask about that and a lot more.
@@ -808,7 +808,7 @@ and security. Yes, exactly. Something, especially being here in Southern Califor
 That's right.
 
 [00:58:14] Albert Taylor:  
-We had all the great projects came out of California, and a lot of a lot of them still do. You know, the shuttle was here. You know, the space station was being built here, the stealth fighters and the bombers and
+We had all the great projects came out of California, and a lot of them still do. You know, the shuttle was here. You know, the space station was being built here, the stealth fighters and the bombers and
 
 [00:58:25] Art Bell:  
 still, I mean, you were working on pretty sexy stuff.
@@ -1159,7 +1159,7 @@ and it's forty years old. I am thinking about it. So
 Kelly Johnson helped design that aircraft along with a lot of other stealth or Skunk Works vehicles.
 
 [01:13:05] Art Bell:  
-Well, I know they took the SR-71 out of service for a while, the Blackbird they called it, and then they put it back into service, indicating that there was a there was a need and there was a gap. Right, right.
+Well, I know they took the SR-71 out of service for a while, the Blackbird they called it, and then they put it back into service, indicating that there was a need and there was a gap. Right, right.
 
 [01:13:19] Albert Taylor:  
 Yeah, but you know the only thing I think one of the main reasons not because it couldn't provide a service it was an economical reason because the U-2 migrated into a TR one model and it was more economically feasible to use the U the TR one to do the same mission that the SR-71 was doing. The SR-71 had a tremendous amount of support needed a tremendous amount of support just to complete one mission. We're talking not only about tankers available because it couldn't it it couldn't take off with a full load of fuel so you had to have tankers lined up to where it was going to go massive ground support equipment and that type of thing, and a U-2 or a TR one, virtually, could is one of the few spy vehicles or reconnaissance vehicles that we have that gets miles to the gallon. Gets three miles to the gallon,
@@ -1444,7 +1444,7 @@ But the subtitle is because of our conversations and how so many people believe 
 Why has it dragged you to a physical hell?
 
 [01:31:16] Albert Taylor:  
-Oh God! First of all, first of all, when I first wrote this book. I self-published it, and I self-published it. I got a distributor.
+Oh God! First of all, when I first wrote this book. I self-published it, and I self-published it. I got a distributor.
 
 [01:31:29] Art Bell:  
 Having all that experience, having all that experience in previous stealth work,

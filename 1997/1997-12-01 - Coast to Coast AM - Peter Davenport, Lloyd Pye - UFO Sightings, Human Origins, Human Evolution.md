@@ -149,7 +149,7 @@ To talk with Art Bell from west of the Rockies, including Montana, Wyoming, Colo
 Well, once again, here I am, and again, we just heard a story about a pilot, who saw at about eighteen thirty two hours central near Chicago, Route forty three, and apparently witnessed a large red fireball descend through solid overcast, continue to descend slowly to the ground in about twenty to thirty seconds time, and that, and a similar report in Kansas City. If you know anything about those, or you can report a magnetic anomaly, then we would like you to talk to Peter Davenport. Peter, how do they best contact you?
 
 [00:22:59] Peter Davenport:  
-Yeah, the best way to reach us is on the UFO hotline in Seattle. The telephone number is area code 206-722-3000. We'd be grateful if people treat it as they would a 911 number. We are members of the 911 organization. If we're very busy when you call, and all we're interested in is the information, not a lot of conversation.
+Yeah, the best way to reach us is on the UFO hotline in Seattle. The telephone number is area code 206-722-3000. We'd be grateful if people treat it as they would a 911 number. We are members of the 911 organization. Don't be surprised if we're very busy when you call, and all we're interested in is the information, not a lot of conversation.
 
 [00:23:22] Art Bell:  
 Sure.
@@ -254,7 +254,13 @@ All right, I'll see you there.
 Thank you very much.
 
 [00:33:09] Art Bell:  
-Take care. All right, yeah, that'll be interesting. All right, can you imagine, Dr. Zahi Hawass, who is like, is a really nice guy, but he's kind of like a human time bomb, with a very short fuse as well. Dannion Brinkley, Graham Hancock, Robert Bauval, Dr. Ed Krupp, maybe others, and I will, haha, I'm going to try to arbitrate all of this. That should be very interesting. East of the Rockies, you're on the air. Good- West of the Rockies. You're on the air. Good morning.
+Take care. All right, yeah, that'll be interesting. All right, can you imagine, Dr. Zahi Hawass, who is like, is a really nice guy, but he's kind of like a human time bomb, with a very short fuse as well. Dannion Brinkley, Graham Hancock, Robert Bauval, Dr. Ed Krupp, maybe others, and I will, haha, I'm going to try to arbitrate all of this. That should be very interesting. East of the Rockies, you're on the air. Good morning.
+
+[00:33:44] Unknown Speaker 1:  
+Hello.
+
+[00:33:45] Art Bell:  
+Goodbye. West of the Rockies, you're on the air. Good morning.
 
 [00:33:48] Caller 3:  
 Well, hello there, Art. How are you?
@@ -476,7 +482,13 @@ So I don't know. We would have to ask him.
 All right. Yeah. Sure. Are you going to have him back so you can ask him that or sometime?
 
 [00:42:40] Art Bell:  
-Well, he promises to do one more show. One more show, one more show, and that's that'll be it. That's what he says.
+Well, he promises to do one more show.
+
+[00:42:44] Caller 6 (John):  
+One more show, huh?
+
+[00:42:46] Art Bell:  
+One more show. And that'll be it. That's what he says.
 
 [00:42:50] Caller 6 (John):  
 I heard he's already got his bags packed.
@@ -1448,7 +1460,13 @@ I'm in Sheboygan, Wisconsin.
 All right.
 
 [02:44:54] Caller 14 (Stephen):  
-My name is Stephen. I'm a pastor at Research Universal Life things I'd like to talk about. The first one's for you, Art, and it has to do with remote viewing that you discussed with a rebroadcast yesterday. Yes. With Major Ed Dames.
+My name is Stephen. I'm a pastor at Research Universal Life Church.
+
+[02:44:58] Unknown Speaker 2:  
+Uh-huh.
+
+[02:45:01] Caller 14 (Stephen):  
+I have two quick things I'd like to talk about. The first one's for you, Art, and it has to do with remote viewing that you discussed with a rebroadcast yesterday. Yes. With Major Ed Dames.
 
 [02:45:12] Art Bell:  
 Dames, D- A-M-E-S.

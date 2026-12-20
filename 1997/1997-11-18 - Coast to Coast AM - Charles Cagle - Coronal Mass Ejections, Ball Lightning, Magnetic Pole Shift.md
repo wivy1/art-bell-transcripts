@@ -110,7 +110,7 @@ Sometimes portions of that channel can become constricted, and but the process o
 Okay, you're losing me a little.
 
 [00:12:22] Charles Cagle:  
-Okay, I don't lose you.
+Okay, I'm going to lose you.
 
 [00:12:24] Art Bell:  
 Okay, so does ball lightning form, for all intents and purposes, in midair?
@@ -605,7 +605,7 @@ And that's a very common signature of ball lightning. The hums, and as it was os
 Generates neutrons. All right, now be careful. We're not scientists here, but I guess my question would be, does that mean some sort of fusion process is underway?
 
 [00:49:14] Charles Cagle:  
-No, I. In fact, fusion. We can get to that a little bit, but that's not that wasn't the source of the neutrons. In fact, fusion can occur in ball lightning, and of course that was probably the big interest in ball lightning, because here was a stable plasma. You know, here we build these. We spent $40 billion over 40 years building these tokamaks and whatnot at Princeton and.
+No. In fact, fusion—we can get to that in a little bit, but that wasn't the source of the neutrons. In fact, fusion can occur in ball lightning, and of course that was probably the big interest in ball lightning, because here was a stable plasma. You know, here we build these. We spent $40 billion over 40 years building these tokamaks and whatnot at Princeton and.
 
 [00:49:39] Art Bell:  
 Right. We want fusion. We want to figure out fusion. We want to understand. I'm sorry, fusion. Yeah. And we want to figure out how to create it, then how to contain it, and how to sustain it.

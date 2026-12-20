@@ -475,13 +475,13 @@ Yeah. Yeah.
 Is that roughly the state?
 
 [00:29:09] James R. Lewis:  
-Yes, I would say that that's a good that's a good parallel.
+Yes, I would say that that's a good parallel.
 
 [00:29:13] Art Bell:  
 Mm-hmm. Well, then that's not as much as I had hoped for. In other words, I viewed the afterlife as perhaps containing something more than dead cyberspace.
 
 [00:29:27] James R. Lewis:  
-Oh, well, I mean, I think even people who believe in reincarnation feel that there is another realm beyond the physical where the soul remains for a greater or lesser lesser period of time. That there is a that there is a heaven world beyond this one too, and you know that's - it's clear in a lot of the Indian traditions, I mean South Asian traditions, where we get most of us get our reincarnation notions, the idea that you eventually reach reach a point where you don't reincarnate anymore, and then you're presumably hanging out in some heaven world or or something like that, that not unlike Western notions of heaven world.
+Oh, well, I mean, I think even people who believe in reincarnation feel that there is another realm beyond the physical where the soul remains for a greater or lesser lesser period of time. That there is a heaven world beyond this one too, and you know that's - it's clear in a lot of the Indian traditions, I mean South Asian traditions, where we get most of us get our reincarnation notions, the idea that you eventually reach reach a point where you don't reincarnate anymore, and then you're presumably hanging out in some heaven world or or something like that, that not unlike Western notions of heaven world.
 
 [00:30:14] Art Bell:  
 Okay, well, let's talk about NDEs then, because they they too seem to sort of in a way clash with all of this. In other words, people that have been to death's door or across it, or I don't know if you ever get across it unless you're dead. Maybe you just get to the door, but the classic experience: the white tunnel, the white light, and the tunnel, and the other people who have died, your relatives, people you have loved.
@@ -531,7 +531,7 @@ Yeah.
 And back. Have you looked into that at all?
 
 [00:33:58] James R. Lewis:  
-Well, to tell you the truth, I've never personally talked to anybody who's had that experience. And a number- a couple of years ago, I asked Ray Moody about it, and he said, he said, you know, I've never in all my years ever talked to anybody who's had that experience. And and he also said, what's that psychologist at the University of Connecticut? Who's also done a lot of a lot of this kind of research, and he had never spoken to anybody, and so it's difficult for me to comment on that.
+Well, to tell you the truth, I've never personally talked to anybody who's had that experience. And a number- a couple of years ago, I asked Ray Moody about it, and he said, he said, you know, I've never in all my years ever talked to anybody who's had that experience. And and he also said, what's that psychologist at the University of Connecticut? Who's also done a lot of this kind of research, and he had never spoken to anybody, and so it's difficult for me to comment on that.
 
 [00:34:40] Art Bell:  
 All right. You wrote a chapter in this book on exorcism.
@@ -566,7 +566,7 @@ Yeah. Well, I think that even if even if we say that in all those cases it's a c
 So that whether whether one whether one wants to believe in in a devil doing that or not, interesting question.
 
 [00:36:43] Art Bell:  
-The ethics of somebody else, one would think that everybody would strive for life, and that holding, grabbing, and holding life, even if it happened to be in somebody else's body, might be argued as might be argued as ethical. I don't know.
+The ethics of somebody else, one would think that everybody would strive for life, and that holding, grabbing, and holding life, even if it happened to be in somebody else's body, might be argued as ethical. I don't know.
 
 [00:37:04] James R. Lewis:  
 Well, I mean, if if you were starving and there was a little child next to you and you took their food away, you know, so that you could live, you might say that that there's a higher ethic that requires you to do that. But I don't think that our ordinary-
@@ -697,7 +697,7 @@ There were so many hoaxes involving mediums that it kind of as clouded it all up
 Yes.
 
 [00:48:00] James R. Lewis:  
-That it made, that it made the general public look skeptically on on all mediums, mediums, even the ones who were at least attempting to be serious.
+That it made the general public look skeptically on on all mediums, mediums, even the ones who were at least attempting to be serious.
 
 [00:48:12] Art Bell:  
 I look very skeptically at the channeling business. My very own sister, doctor, has been a channel. And and I've told her just as I'm going to tell you right now, I'm sorry, but I think it's a bunch of baloney. Now maybe maybe not, but and maybe there's some seed of reality behind the whole concept of channeling.

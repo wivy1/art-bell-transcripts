@@ -2155,7 +2155,7 @@ No, no, no, no! You hung up on me earlier because my connection was bad.
 Oh, over on Skype. That's right.
 
 [01:58:24] Caller 18 (Larry):  
-What? Why did you hang up on me?
+Boy, I'm glad you didn't hang up on me.
 
 [01:58:27] Art Bell:  
 Okay, go ahead.

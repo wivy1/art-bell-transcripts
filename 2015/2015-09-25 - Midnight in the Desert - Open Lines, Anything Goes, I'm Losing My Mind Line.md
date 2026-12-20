@@ -2876,7 +2876,7 @@ Well, see, this line is not really for you, sir.
 Oh, I'm so sorry.
 
 [02:23:53] Art Bell:  
-You're that's quite right. You're in. You're. I've got to adhere to the rules. You're in North America, and so actually, you want to call MITD51. Those outside North America call MITD55. Hello, Joe. On Skype, Joe. Going once.
+You're- that's quite all right. You're in. You're. I've got to adhere to the rules. You're in North America, and so actually, you want to call MITD51. Those outside North America call MITD55. Hello, Joe. On Skype, Joe. Going once.
 
 [02:24:14] Caller 37 (Joe):  
 No, hello.

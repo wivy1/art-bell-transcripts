@@ -62,7 +62,7 @@ It's scary. It's scaremongering.
 Yeah, it is. And I've fallen for a few things myself, but this one actually for a little while scared me because I was seeing it in so many places. Anyway, I'll be curious.
 
 [00:12:50] Loyd Auerbach:  
-You know, the Huffington Post every week does something. I think it's the Huffington Post does something about you know the false things, or maybe it's the Washington Post about false things on the internet this week. And they kind of cover the top five stories in the internet that seem to be taken as real by some. And usually it's celebrities, but sometimes it's news related stuff. I'd be kind of curious to see if they cover that.
+You know, the Huffington Post every week does something. I think it's the Huffington Post does something about you know the false things, or maybe it's the Washington Post about false things on the internet this week. And they kind of cover the top five stories on the internet that seem to be taken as real by some people. And usually it's celebrities, but sometimes it's news related stuff. I'd be kind of curious to see if they cover that.
 
 [00:13:09] Art Bell:  
 Yeah, but this was so serious. I mean, somebody would research this a little before they printed it. You would think.

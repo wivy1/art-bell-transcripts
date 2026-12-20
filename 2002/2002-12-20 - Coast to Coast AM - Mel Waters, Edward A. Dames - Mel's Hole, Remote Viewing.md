@@ -2548,7 +2548,7 @@ I'm not denigrating the terrible them.
 No, no, no, of course not. No, of course not. I mean, you're right. A continent dying and that is occurring would be a larger spike in the larger scheme of things. No question about it. East of the Rockies, you're on the air without a lot of time. And Major Ed Dames, hello.
 
 [02:44:00] Caller 12 (Brad):  
-Yeah. Good evening, Art. Good evening, Major Dames. All right, I just need to say that I was here with you the last time you were saying goodbye, and once again, the voice in the night will be gone. It's no disrespect intended to any of the people that have taken over for you, but it will not be the same.
+Yeah. Good evening, Art. Good evening, Major Dames. Art, I just need to say that I was here with you the last time you were saying goodbye, and once again, the voice in the night will be gone. It's no disrespect intended to any of the people that have taken over for you, but it will not be the same.
 
 [02:44:16] Art Bell:  
 That's very kind, thank you. Do you have a question, Brad?

@@ -352,7 +352,7 @@ Well, I hope that doesn't come true. All right, your prediction is now is now re
 Thank you very much. All right.
 
 [00:37:09] Art Bell:  
-Thank you very much, and I certainly hope that one does not come true. By the way, I think I mentioned to you on the air from the Philippines that Airyn and I got these new Sony phones, which are really cool. If you have G three, you can actually see, you know, they're picture phones. You can see them, but there is no G three here. It's coming. We'll have G three in the next year or so. They're beginning to they're beginning to build it out right now, so it's coming. Karen, in Arizona, you're on the air. Hi,
+Thank you very much, and I certainly hope that one does not come true. By the way, I think I mentioned to you on the air from the Philippines that Airyn and I got these new Sony phones, which are really cool. If you have G three, you can actually see, you know, they're picture phones. You can see them, but there is no G three here. It's coming. We'll have G three in the next year or so. They're beginning to build it out right now, so it's coming. Karen, in Arizona, you're on the air. Hi,
 
 [00:37:39] Caller 10 (Karen):  
 Hi, Art. How are you?
@@ -528,7 +528,7 @@ Surprise to hear that. Definitely a surprise. but my prediction, and I don't pre
 The reason I predict this is because I predicted that one night several years ago that you would write another book along the lines of The Quickening, and I got it right.
 
 [00:53:43] Art Bell:  
-Interesting prediction. all right, my friend, thank you very very much. That one could come true. Now I've of course hung on to despite some financial offers the `artbell.com`, and and the reason for that, of course, is because it's my name, and I'm a little, you know, I've become a little suspicious of people offering me money for that domain. It's like, what are you going to do with it? It's my name now. Obviously, some people want domains that get a lot of traffic just because they get a lot of traffic. But I've learned very carefully that you have to be very cautious what you what you allow to be done with your name because people will do bad things. And I'm not saying that's what would have occurred, but experience has taught me to become very careful. Now that that one could come true, I've sort of had, you know, some few some thoughts about reactivating that domain, I'm very careful to keep it registered to my name. So we shall see. We shall see. Interesting prediction because I've actually been giving it some thought. East of the Rockies, it's Donnie in Missouri.
+Interesting prediction. all right, my friend, thank you very very much. That one could come true. Now I've of course hung on to despite some financial offers the `artbell.com`, and and the reason for that, of course, is because it's my name, and I'm a little, you know, I've become a little suspicious of people offering me money for that domain. It's like, what are you going to do with it? It's my name now. Obviously, some people want domains that get a lot of traffic just because they get a lot of traffic. But I've learned very carefully that you have to be very cautious what you allow to be done with your name because people will do bad things. And I'm not saying that's what would have occurred, but experience has taught me to become very careful. Now that that one could come true, I've sort of had, you know, some few some thoughts about reactivating that domain, I'm very careful to keep it registered to my name. So we shall see. We shall see. Interesting prediction because I've actually been giving it some thought. East of the Rockies, it's Donnie in Missouri.
 
 [00:55:00] Caller 15 (Donnie):  
 Yes, hi Art.
@@ -1126,7 +1126,7 @@ Now I've heard when you had Ben Chertoff on the show, and I think that, I mean, 
 But Alex Jones has been on many times.
 
 [01:31:57] Caller 27 (Rob):  
-Yeah, with with George, who's more sympathetic to his views. I mean, I'd like to see what even on even say Jim Marrs, who wrote a great book, The Terror Conspiracy. I mean, have somebody on that knows what they're talking about in that subject. That I mean, you could kind of see eye to eye on, even if you disagree, and have an open air debate, you know, and then see what happens. Because I mean, there's so much out there. I mean, a lot of it is garbage, obviously. Like the Larry Silverstein comment was taken way out of context, I believe. But I mean, there's so much information and questions out there. I think it should at least be talked about. Yeah, with you, do you know what I'm saying? It's a it's a different show than you do than what George does.
+Yeah, with with George, who's more sympathetic to his views. I mean, I'd like to see what even on even say Jim Marrs, who wrote a great book, The Terror Conspiracy. I mean, have somebody on that knows what they're talking about in that subject. That I mean, you could kind of see eye to eye on, even if you disagree, and have an open air debate, you know, and then see what happens. Because I mean, there's so much out there. I mean, a lot of it is garbage, obviously. Like the Larry Silverstein comment was taken way out of context, I believe. But I mean, there's so much information and questions out there. I think it should at least be talked about. Yeah, with you, do you know what I'm saying? It's a different show than you do than what George does.
 
 [01:32:35] Art Bell:  
 Yeah, we do different programs. All right, Rob. I look. I'll say this: if I I don't for one second think that the United States orchestrated its own demise with regard to 9/11. And if I really believed that it did, I couldn't live in this country. If I thought the United States killed its own citizens in a terror attack on itself, and I don't, for one second, believe this. I don't know that I could be an American anymore. And frankly, I wonder how a lot of the people who who do firmly believe that can feel that way. I, I just-it's so out in total left field for me. I mean, I saw the planes. Yes, I know the controversy about not so much near the Pentagon, but it was near total disintegration, and there were plenty of plane parts found. We know it was a plane. If it didn't hit that, where the hell did that plane go? Now I'm not-I don't want to get into a big debate tonight about the nine eleven so called truth movement. I think the truth of nine eleven is self evident. However, I'm not against looking into it further in one way or another. I don't know the appropriate way to do that. It actually, to be honest with you, it makes me angry. Not as angry as I would be if if they would turn out in some way, any way at all. Even if it was nothing more than the United States government in any way at all being complicit complicit in an action that action that it would just it would tear my heart out. Literally, it would tear my heart out. So, I guess for now that's all I'll say about that. Let's go east of the Rockies to Pete in Cleveland. You're on the air.
@@ -1301,7 +1301,7 @@ Well, it's not specifically. The name of the book is The Mysterious North Shore,
 Okay.
 
 [01:44:17] Caller 31 (Bill):  
-But anyway, it's not the it's not the only thing. I'm covering all kinds of phenomenon, but this one is so big, and and and the more that we go into it, there's so much information here, and so many sightings up here, and so many reports. And we talked to a deputy sheriff tonight that was willing to go on the record, give his name, as seeing something as big as a jet airliner, you know, right over his head back in the '70s, and that changed his life, you know.
+But anyway, it's not the only thing. I'm covering all kinds of phenomenon, but this one is so big, and and and the more that we go into it, there's so much information here, and so many sightings up here, and so many reports. And we talked to a deputy sheriff tonight that was willing to go on the record, give his name, as seeing something as big as a jet airliner, you know, right over his head back in the '70s, and that changed his life, you know.
 
 [01:44:43] Art Bell:  
 Yeah, it's been pretty. It's been pretty quiet, with the exception of South America, where there's been all kinds of things going on. Your area has been a hotspot for quite a while now. No question about it.
@@ -1595,7 +1595,7 @@ Keep her away from those baked potatoes with.
 There is no way to do that. I can assure you. It's like she has discovered a food that she has fallen in love with, and I cannot take her to a restaurant without the first item being, "Can I get a baked potato here?"
 
 [02:02:06] Caller 36 (Dottie):  
-The first time I was in the Philippines, I made potato salad for everyone, and it was a real hit. So you might you might try her on potato salad too.
+The first time I was in the Philippines, I made potato salad for everyone, and it was a real hit. So you might try her on potato salad too.
 
 [02:02:18] Art Bell:  
 I might I might try her, but this baked potato with you know with sour cream and butter is just got her.
@@ -1682,7 +1682,7 @@ Hey.
 How's everything?
 
 [02:05:27] Art Bell:  
-Pretty well, thank you. I'm still I'm still adjusting from you know a trip around the world here.
+Pretty well, thank you. I'm still adjusting from you know a trip around the world here.
 
 [02:05:33] Caller 38 (Jack):  
 Well, it doesn't really matter to me where you are. I just I'm just glad you're enjoying life.
@@ -1750,7 +1750,7 @@ Very very interesting prediction, and it sort of goes with the last one. So mayb
 Yes, buy proofs. Don't buy usual silver. It's not silver. You got to get proofs.
 
 [02:08:53] Art Bell:  
-Got it. Thanks, Richard. You know, in the Philippines, they have, of course, pesos, and then the smallest denomination, I believe, is 25 centavos, and 25 centavos is a quarter of a peso. Bearing in mind that there are roughly 50, 49, 50 pesos to the dollar, a centavo, even as poor as the Philippines is, and it's a very poor country, with very happy people, a conundrum. People might not reach down and pick up 25 centavos, which is again a quarter of a peso. So you can you can kind of work that value out in your mind. Paula in Kansas, you're on the air.
+Got it. Thanks, Richard. You know, in the Philippines, they have, of course, pesos, and then the smallest denomination, I believe, is 25 centavos, and 25 centavos is a quarter of a peso. Bearing in mind that there are roughly 50, 49, 50 pesos to the dollar, a centavo, even as poor as the Philippines is, and it's a very poor country, with very happy people, a conundrum. People might not reach down and pick up 25 centavos, which is again a quarter of a peso. So you can kind of work that value out in your mind. Paula in Kansas, you're on the air.
 
 [02:09:41] Caller 40 (Paula):  
 Hi, Art. Welcome back.
@@ -1771,7 +1771,7 @@ Yes.
 God, that's a what a wonderful horror movie that would make.
 
 [02:10:17] Caller 40 (Paula):  
-Because the dream that I had, I was being cradled as a child would cradle a doll, and I was being told that it won't be much longer. You will be back with us, and then the following night, I had another reptilian dream that I was on a cruise ship at a at a fantastic party, great seafood buffet. And once the party started dwindling down, the one guy that was the most popular said, "Okay, I'm ready to go home. Come on, let's go." And just shed his skin and his reptilian standing there, and showed me how to do the same thing, and we went off the side of the ship.
+Because the dream that I had, I was being cradled as a child would cradle a doll, and I was being told that it won't be much longer. You will be back with us, and then the following night, I had another reptilian dream that I was on a cruise ship at a fantastic party, great seafood buffet. And once the party started dwindling down, the one guy that was the most popular said, "Okay, I'm ready to go home. Come on, let's go." And just shed his skin and his reptilian standing there, and showed me how to do the same thing, and we went off the side of the ship.
 
 [02:11:02] Art Bell:  
 Oh, brother! That's really something. All right, it is officially recorded as prediction number forty, and I certainly hope you're wrong. The last thing I would want to see. You ever watched those undead movies? You know when people are suddenly coming alive, and they're making a lot of undead movies. They're actually sort of in a weird, bizarre way enjoyable to watch. But I don't want any of the either the undead nor reptilians crawling up from under the earth. Thank you very much. Yuck! Let's go to Gary in Connecticut, east of the Rockies. You're on the air.
@@ -2068,7 +2068,7 @@ Yeah.
 And I think we're going to have to too.
 
 [02:31:14] Caller 50 (Craig):  
-Yeah, I know there's been some rumors that it's been going on in the in the background, but I think they'll have to come out and announce it as official.
+Yeah, I know there's been some rumors that it's been going on in the background, but I think they'll have to come out and announce it as official.
 
 [02:31:24] Art Bell:  
 It wouldn't. It honestly wouldn't surprise me. We've got to remain competitive, and in order to do that, we've got to be as big as the other guy.

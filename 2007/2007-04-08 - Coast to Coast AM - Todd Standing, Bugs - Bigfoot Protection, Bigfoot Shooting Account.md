@@ -1676,7 +1676,7 @@ Hello.
 I'm getting an echo back from my phone. I'm sorry.
 
 [02:21:19] Art Bell:  
-That's quite right. There's nothing we can do about it, so we'll just have to bear with it and go ahead and say what you want to say.
+That's quite all right. There's nothing we can do about it, so we'll just have to bear with it and go ahead and say what you want to say.
 
 [02:21:25] Caller 18 (Patty):  
 Okay. I worked for the railroad for 30 years, and I was on a train going through the mountains. I was coming through a tunnel, and I was looking forward, and I saw a Bigfoot walk across the mouth of the tunnel in my path. And I absolutely know that that's where it was.

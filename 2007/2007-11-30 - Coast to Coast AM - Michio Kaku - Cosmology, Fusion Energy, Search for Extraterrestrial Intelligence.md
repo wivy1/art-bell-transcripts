@@ -992,7 +992,7 @@ Five million.
 Yes.
 
 [01:43:58] Michio Kaku:  
-The government is putting up a lot, and other private donors are putting up a lot. They're going to have they're going to have some say in this matter, and you know, all sorts of things could happen. Plus, you know, unscrupulous private individuals will probably want to jump in on it, and they want to make contact with intelligent life, and for their own private gain, and you know the aliens are not going to know who these humans are, and they can get all sorts of signals from entrepreneurs trying to make a quick buck out of being the first to make contact. You know, make a dialogue with these aliens from outer space.
+The government is putting up a lot, and other private donors are putting up a lot. They're going to have some say in this matter, and you know, all sorts of things could happen. Plus, you know, unscrupulous private individuals will probably want to jump in on it, and they want to make contact with intelligent life, and for their own private gain, and you know the aliens are not going to know who these humans are, and they can get all sorts of signals from entrepreneurs trying to make a quick buck out of being the first to make contact. You know, make a dialogue with these aliens from outer space.
 
 [01:44:32] Art Bell:  
 Dialogue is a little difficult considering the distances probably involved.

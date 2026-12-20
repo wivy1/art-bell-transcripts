@@ -1527,7 +1527,7 @@ Oh, I'm fine. I'm calling from Sacramento.
 Yes, sir. Yes.
 
 [01:34:17] Caller 12 (Mike):  
-I was privileged to live in a house that my grandfather purchased, got in the '30s. He bought the land and he built it up. He built it by hand and basically by cement. He was a cement mason. And over the years, he traveled during the war. My grandmother-they traveled around, you know, doing contracts for the government, building, you know, air bases and stuff. Well, they finally planted themselves on this piece of property, and my grandmother wouldn't move. Well, my grandfather passed away in the late '70s, and I came home on leave and saw him. And the night he passed away, we talked. Then my grandmother passed away in the late '80s, and me and my girlfriend decided, well, we'll move into the house. Now this house was built by a bunch of drunken masons, so there was add-on, add-on, add-on.
+I was privileged to live in a house that my grandfather purchased, got in the '30s. He bought the land and he built it up. He built it by hand and basically by cement. He was a cement mason. And over the years, he traveled during the war. My grandmother-they traveled around, you know, doing contracts for the government, building, you know, air bases and stuff. Well, they finally planted themselves on this piece of property, and my grandmother wouldn't move. Well, my grandfather passed away in the late '70s, and I came home on leave and saw him. And the night he passed away, we talked. Then my grandmother passed away in the late '80s, and me and my girlfriend decided, well, we'll move into the house. Now this house was built by a bunch of drunken cement masons, so there was add-on, add-on, add-on.
 
 [01:35:06] Art Bell:  
 A bunch of drunken masons?
@@ -1839,7 +1839,7 @@ On Talk Radio 1260 AM.
 Yes, sir.
 
 [01:51:14] Caller 14 (Steve):  
-A station that played a very instrumental role in getting you on.
+A station I played a very instrumental role in getting you on.
 
 [01:51:17] Art Bell:  
 Well, a gold star for you.

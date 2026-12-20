@@ -606,7 +606,7 @@ You might think, with the vast reach of the Western world, there's no longer rem
 The clock strikes twelve, and Midnight in the Desert is pounding packets your way on the Dark Matter Digital Network. To call the show, please direct your finger digits to dial 1-952-225-5278. That's 1-952-CALL-ART.
 
 [02:16:17] Art Bell:  
-Or in North America, MITD51 is the way to call us on Skype, MITD51. Or if you're overseas, outside of North America, MITD55, MITD55. And Linda, we are- we got so many people, we're going to have to try and bring them on quickly and answer quickly, if possible.
+Or in North America, MITD51 is the way to call us on Skype, MITD51. Or if you're overseas, outside of North America, MITD55, MITD55. And Linda, we've got so many people, we're going to have to try and bring them on quickly and answer quickly, if possible.
 
 [02:16:41] Linda Moulton Howe:  
 Okay.

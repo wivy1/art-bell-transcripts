@@ -625,7 +625,7 @@ Yeah, and you know you could take a scenario where something seriously, some sor
 Oh no, I've heard of this. Oh no, I'm very aware. Can you do the equivalent of calling? I mean, if you're in the astral plane, can you call 911?
 
 [01:16:49] Michael Sebastian:  
-I would call HU, HU, HU, and you can use that vibration. Really, it's like changing the channel on your remote because in a place of fear and darkness, if you, it's on a frequency. Really, everything's a vibration or a frequency, as we know from quantum. That's all there is in all the universes. That's it, period. And when we HU, we change the frequency to one of a higher vibration. Consequently, the focus shifts immediately, and we're taken out of that taken out of that dark place.
+I would call HU, HU, HU, and you can use that vibration. Really, it's like changing the channel on your remote because in a place of fear and darkness, if you, it's on a frequency. Really, everything's a vibration or a frequency, as we know from quantum. That's all there is in all the universes. That's it, period. And when we HU, we change the frequency to one of a higher vibration. Consequently, the focus shifts immediately, and we're taken out of that dark place.
 
 [01:17:28] Nicole Sebastian:  
 Here, I've got it. Here we go, Art. Something that happened to me years ago just came to mind. I'm going to share it right now because it's germane to what we're talking about. Oh, about 15 years ago, I had a procedure, and so they gave me Percocet, right? Percocet, opiate narcotic. Okay.
@@ -868,7 +868,7 @@ And I think we create our hells here on a daily basis. I mean, there, you know, 
 Because you know, it seems to me though, you two, and maybe you can comment on this, that those people who are deranged, who are crazy as loons, and do these horrible things that we read about in the news all the time. Well, frankly, they're crazy. I think we execute a lot of crazy people, and I've always struggled with this because it does seem to me that if you're mentally impaired to the degree that you do the things we read about, that you don't exactly deserve hell because you're not really making this conscious decision to do evil. You're driven to do it by some mental defect.
 
 [01:41:11] Nicole Sebastian:  
-That's a good point. I think that's why Michael used the word remedial. Yeah, it's as abrasive as it sounds.
+That's a good point. I think that's why Michael used the word remedial. Yeah, it's not as abrasive as it sounds.
 
 [01:41:17] Michael Sebastian:  
 And I would agree with you, Art. I mean, I think that these people, and a lot of people would disagree with this, but sociologically, it's like their acts themselves-the act defines them. So many standard deviations from the norm that defines them as crazy, and as such, they're really they have diminished responsibility. You know, under the spiritual law and under the physical law, so we you know maybe we take retribution as a society on them, but they are not totally responsible for themselves in that sense.

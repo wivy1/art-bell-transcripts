@@ -167,13 +167,13 @@ And isn't the bottom line on everything that we have been living a short-term en
 That's right. Human beings have very short-term sort of attention spans. You know, I think the entire human race sometimes has attention deficit disorder. If you look at the rate at which species are going extinct on the Earth, one estimate, if you assume, let's say, now using the high estimate of 40 million species on Earth, that's both plants and animals, 40 million species. One estimate is that we're losing species at a rate of 25,000 a year. And the only time in the history of planet Earth that this kind of extinction rate has occurred is 65 million years ago when a giant asteroid hit the Earth.
 
 [00:28:28] Linda Moulton Howe (recording):  
-And the dinosaurs were wiped
+And the dinosaurs were wiped out.
 
 [00:28:30] James Porter (recording):  
-Right, the dinosaurs were wiped out, and it's awful to think that the impact of human beings on the earth is that of an asteroid smashing into the planet.
+And that's right. The dinosaurs were wiped out, and it's awful to think that the impact of human beings on the earth is that of an asteroid smashing into the planet.
 
 [00:28:41] Linda Moulton Howe (recording):  
-If you see another 270 percent increase in the destruction of the coral as they in '98 to '99, what is the worst case that you can see over the next three, four, five years for the keys in Florida?
+If you see another 270 percent increase in the destruction of the coral, let's say in '98 to '99, what is the worst case that you can see over the next three, four, five years for the keys in Florida?
 
 [00:28:55] James Porter (recording):  
 I'm very concerned about this. We you know we need to know the other thing we need to know is what has what conditions have created the fact that so many new diseases have become so virulent at this point in time. So in addition to the environmental surveys that we're doing, we've initiated a host of water quality assessments that should help us understand whether it's something about the water column that is promoting this disease increase.

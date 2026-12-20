@@ -1079,7 +1079,7 @@ That's right. And every 11 years, we get hit with the sunspot cycle when its mag
 That's right.
 
 [02:17:20] Michio Kaku:  
-And so the flipping of the sun's magnetic field and the wobbling of our magnetic poles could create problems, and we may have to temporarily live underground or in safe structures, live indoors because of the ultraviolet radiation from the sun. Our ozone layer helps to protect us, and our magnetic field protects us. But when the magnetic field drops to zero, it's going to be it's going to be rough for us for a while.
+And so the flipping of the sun's magnetic field and the wobbling of our magnetic poles could create problems, and we may have to temporarily live underground or in safe structures, live indoors because of the ultraviolet radiation from the sun. Our ozone layer helps to protect us, and our magnetic field protects us. But when the magnetic field drops to zero, it's going to be rough for us for a while.
 
 [02:17:46] Art Bell:  
 I know when we get hit with a big sunspot blast, it depresses the magnetic field, and if the field on top of that is weakening or going to zero, then you're right. The only way to survive it, and it would be survivable, I guess, would be in a cave or underground or maybe in a bank vault somewhere.

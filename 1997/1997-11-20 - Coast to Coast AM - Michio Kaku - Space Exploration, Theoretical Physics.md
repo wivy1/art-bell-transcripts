@@ -476,7 +476,7 @@ That's a number one. Now sooner or later a type one civilization exhausts the en
 The civilization is immortal, or those within it are, or both.
 
 [00:52:10] Michio Kaku:  
-Probably both, in the sense that, for example, meteors, comets cannot; they can be deflected by a Type Two civilization. Even a Type One can do that. Earthquakes, ice ages can be thwarted. Even a passing supernova, which could destroy many, many planetary systems, even a supernova can be controlled, okay, and even they themselves may become immortal. In my book, Visions, that I just completed a book tour with, I take us to the next 100 years in science and DNA and computer technology.
+Probably both, in the sense that, for example, meteors, comets, they can be deflected by a Type Two civilization. Even a Type One can do that. Earthquakes, ice ages can be thwarted. Even a passing supernova, which could destroy many, many planetary systems, even a supernova can be controlled, okay, and even they themselves may become immortal. In my book, Visions, that I just completed a book tour with, I take us to the next 100 years in science and DNA and computer technology.
 
 [00:52:44] Art Bell:  
 Oh yes.

@@ -1307,7 +1307,7 @@ Life is short. Which two, and what was the outcome?
 Marilyn Monroe's demise we have not looked at as a team or individuals, but JFK. I did not want to believe that there was a conspiracy. Everything.
 
 [02:27:23] Art Bell:  
-Okay, we lost you for a second. You didn't want to believe there was a conspiracy, but there was. We may have lost Ed. I'm not really sure. Ed, are you there? Now he's apparently not. Okay, we'll check on Ed. In the meantime, east of the Rockies, you're on the air.
+Okay, we lost you for a second. You didn't want to believe there was a conspiracy, but there was. We may have lost Ed. I'm not really sure. Ed, are you there? No, he's apparently not. Okay, we'll check on Ed. In the meantime, east of the Rockies, you're on the air.
 
 [02:27:43] Caller 20:  
 Yes, I had a question for Ed if he's going to come back.

@@ -2885,7 +2885,7 @@ And actually, Confirmation somewhat took that out of context and out of sequence
 Okay.
 
 [02:05:17] Kenny Young:  
-The part where he went to the tower, we actually had already heard, and he didn't make references to that he was in the tower. So we're going to hear the part that they presented, but he was I think in his patrol cruiser at the time, not in the tower.
+The part where he went to the tower, we actually had already heard, and he did make references to that. He was in the tower. So we're going to hear the part that they presented, but he was I think in his patrol cruiser at the time, not in the tower.
 
 [02:05:33] Art Bell:  
 All right.

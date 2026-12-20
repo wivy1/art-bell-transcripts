@@ -815,7 +815,7 @@ Oh, absolutely! You know, this knowledge had to come from sometime in the past, 
 That's right, and in all these ancient cultures, you know, when you ask the question, "Well, where did they learn all this?" Almost without exception, they say, "Well, the gods from the sky came down and gave us this information."
 
 [01:37:26] Caller 1 (Dan):  
-What about the one down around Austin? And then I think they saw it in Dallas. Oh, probably about three or four weeks ago. Oh, anybody?
+What about the one down around Austin? And then I think they saw it in Dallas. Oh, probably about three or four weeks ago. Had you talked to anybody?
 
 [01:37:35] Art Bell:  
 Yeah. Oh yes, yes, yes, yes. Thank you, caller. Yeah, something that apparently went from Austin toward Dallas. I had a lot of reports about that.
@@ -1085,7 +1085,7 @@ Not to interfere. It's just not right to interfere with the natural evolution of
 Yep.
 
 [01:59:26] Jim Marrs:  
-The worlds and the oceans are dying. The Mediterranean's practically already dead. We got some real problems here, and so I think they're being pressed to try to push us on up this evolutionary little bit quicker in an effort to try to now they're not going to step in and they're not going to thwart our free will and they're not going to stop what we're doing but they're I think they're trying to through various things by letting us by these sightings by these abductions by all these stories that are all flowing around the periphery of our day to day consciousness they are impinging themselves into our reality and trying to get us to come get up to speed on our evolutionary progress so that we will make the decisions necessary to save ourselves and save our planet.
+The worlds and the oceans are dying. The Mediterranean's practically already dead. We got some real problems here, and so I think they're being pressed to try to push us on up this evolutionary ladder a little bit quicker in an effort to try to now they're not going to step in and they're not going to thwart our free will and they're not going to stop what we're doing but they're I think they're trying to through various things by letting us by these sightings by these abductions by all these stories that are all flowing around the periphery of our day to day consciousness they are impinging themselves into our reality and trying to get us to come get up to speed on our evolutionary progress so that we will make the decisions necessary to save ourselves and save our planet.
 
 [02:00:21] Art Bell:  
 Okay, if that's what they're doing, then one would conclude as conditions worsen, they will make their presence more and more known. In other words, there will be more sightings, more abductions.
@@ -1649,7 +1649,7 @@ And then at the same time, while that was happening, I had I flew to Atlanta, an
 Not him. You know, we've got this wonderful free press in America, supposedly.
 
 [02:40:43] Jim Marrs:  
-Yeah, blows the guy that owns the press.
+Yeah, it belongs to the guy that owns the press.
 
 [02:40:45] Art Bell:  
 Yeah, but still, in all, I'm set loose. I mean, nobody's come after me yet.

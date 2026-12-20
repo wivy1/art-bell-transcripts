@@ -602,7 +602,7 @@ There, people are divided up as Richard said in different camps. Those that that
 Yes, I know
 
 [01:14:08] Ken Johnston:  
-That. I know. So I think we would see a bit more of of a conflict going on with going on with that. Although there was a book that was just recently published, but I wanted to get into later on in the program that that might challenge a lot of the established Judeo-Christian belief.
+That. I know. So I think we would see a bit more of of a conflict going on with that. Although there was a book that was just recently published, but I wanted to get into later on in the program that that might challenge a lot of the established Judeo-Christian belief.
 
 [01:14:26] Art Bell:  
 All right. Well, if you want to stay on, I'm perfectly happy to keep you on. I just thought you sounded kind of tired, and so I was going to give you an opportunity to bail if you want to. If you want to stay around, we're going to be here, and you're welcome to stick around.

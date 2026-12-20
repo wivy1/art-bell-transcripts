@@ -1169,7 +1169,7 @@ Well, no, because we didn't feel threatened. I mean, I actually touched it, and 
 Well, we don't have a lot of time here. So, what happened? Did it take off? Did you take off, or what?
 
 [01:56:33] Caller 1 (Teresa Freilicher):  
-No, we did not take off. And Mary saying, "Hello, did you want to talk to us? I'm not afraid." And I said, "I'm not afraid either."
+No, we did not take off. And Mary saying, "Hello, did you want to talk to us? I'm not afraid." And I said, "No, I'm not afraid either."
 
 [01:56:42] Art Bell:  
 Really?

@@ -636,7 +636,7 @@ Makes sense to me because I wouldn't be there myself. All right, here we go. Lis
 [00:57:55] Jenny Nielsen (recording):  
 Thank you.
 
-[00:57:55] Unknown Speaker 2 (recording):  
+[00:57:55] EVP recording:  
 Bye-bye. Bye-bye. Bye-bye.
 
 [00:58:03] Art Bell:  
@@ -645,7 +645,7 @@ Oh, there it is. Now I'm going to let you hear this again. It is really quite cl
 [00:58:17] Jenny Nielsen (recording):  
 Thank you.
 
-[00:58:17] Unknown Speaker 2 (recording):  
+[00:58:17] EVP recording:  
 Bye-bye. Bye-bye. Bye-bye.
 
 [00:58:25] Art Bell:  
@@ -699,7 +699,7 @@ You got it. Hold it, guys. We're at the bottom of the hour. We'll be right back.
 [01:01:15] Jenny Nielsen (recording):  
 Thank you.
 
-[01:01:16] Unknown Speaker 2 (recording):  
+[01:01:16] EVP recording:  
 Bye-bye. Bye-bye. Bye-bye. Bye-bye.
 
 [01:01:22] Art Bell:  
@@ -849,13 +849,13 @@ And you'll hear Jenny say, "Will you please show yourself to us? Will you make a
 [01:14:15] Art Bell:  
 Old woman. All right, here we go.
 
-[01:14:34] Unknown Speaker 3 (recording):  
+[01:14:34] EVP recording:  
 Will you stay here? Will you stay here? Will you stay here?
 
 [01:14:35] Art Bell:  
 Oh God, that's clearly what it says. Moreover, a mausoleum. You can hear the echo in the mausoleum. Oh man, listen to this.
 
-[01:14:43] Unknown Speaker 3 (recording):  
+[01:14:43] EVP recording:  
 Will you stay here? Will you stay here? Will you stay here?
 
 [01:14:59] Art Bell:  
@@ -918,7 +918,7 @@ What? Really? All right, let's listen to this.
 [01:16:53] Barbara McBeath (recording):  
 Take a little cat nap for a little while.
 
-[01:16:53] Unknown Speaker 4 (recording):  
+[01:16:53] EVP recording:  
 Now, Calvin. Now, Calvin. Now, Calvin.
 
 [01:17:08] Art Bell:  
@@ -1497,22 +1497,22 @@ Really. Mm-hmm. All right. We'll pick up on that in a second. Let's hear this.
 [01:54:02] Jenny Nielsen (recording):  
 The window's open.
 
-[01:54:03] Unknown Speaker 5 (recording):  
+[01:54:03] EVP recording:  
 Get out.
 
-[01:54:06] Unknown Speaker 5 (recording):  
+[01:54:06] EVP recording:  
 Get out.
 
 [01:54:10] Art Bell:  
 Yeah, that's clear. All right, and it did come over. Let's listen one more time. That voice definitely said "get out."
 
-[01:54:16] Unknown Speaker 5 (recording):  
+[01:54:16] EVP recording:  
 Get out.
 
 [01:54:17] Jenny Nielsen (recording):  
 The window's open.
 
-[01:54:19] Unknown Speaker 5 (recording):  
+[01:54:19] EVP recording:  
 Get out.
 
 [01:54:22] Art Bell:  

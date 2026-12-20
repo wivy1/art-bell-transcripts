@@ -776,7 +776,7 @@ That's crystals, and you cut it in half, and they seem to be growing outward. A 
 And by the way, science just recently, Neal, decided that it was 15 billion years as opposed to 13 billion years.
 
 [01:55:00] Neal Adams:  
-Oh yeah, there you go. You know, next year it's going to be 60 years.
+Oh yeah, there you go. You know, next year it's going to be 60 billion years.
 
 [01:55:04] Art Bell:  
 I don't know. Here's another question for you. With this continuous creation process, obviously, our climate is changing. Now we argue about man's hand and we argue about natural cycles. Would the process of continuous creation account for the changes that we're beginning to notice accelerating, Neal, in our climate?

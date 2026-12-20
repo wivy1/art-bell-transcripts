@@ -597,7 +597,7 @@ Goes to send other people off the war.
 This is beginning to sound like Primary Colors.
 
 [00:42:16] Caller 5 (Ben):  
-Well, I'm going to tell you. Well, what do you what do you what do you what do you call it when someone has an attitude? You go, I wouldn't go. I was too good to go. Don't do as I do. Do as I tell you. Now, isn't that the ultimate in a welfare recipient?
+Well, I'm going to tell you. Well, what do you call it when someone has an attitude? You go, I wouldn't go. I was too good to go. Don't do as I do. Do as I tell you. Now, isn't that the ultimate in a welfare recipient?
 
 [00:42:35] Art Bell:  
 Well, I'm not sure welfare recipient is the right word. Other people would use other words. Some of them quite mean. I'll tell you my attitude about it. I don't condone at all Clinton's behavior. Well, for anybody who doesn't know, that's who. Well, I did, and you and I both know that's who we're talking about. But so I don't condone it. He was wrong, but on the other hand, he he's the president, and he was duly elected, properly elected, and he's the president, and he actually is nauseating as it may be, the commander in chief, and when he gives an order, it is a military's job to follow it.
@@ -900,7 +900,7 @@ Yes,
 I've got all those notes, and I've heard your conversation about it.
 
 [00:57:38] Art Bell:  
-Yeah, well, I've got I've got a little article here. Ken Goddard was saying that rabbits are not closely related to primates, and the day and the day after he said that, an article came out saying, "Guess what? Rabbits are closely related to primates."
+Yeah, well, I've got I've got a little article here. Ken Goddard was saying that rabbits are not closely related to primates, and the day after he said that, an article came out saying, "Guess what? Rabbits are closely related to primates."
 
 [00:57:54] Caller 9 (Mike):  
 Yes, they are. I saw that article as well.
@@ -1201,7 +1201,7 @@ Here again I am, and the big story, of course, is Bob Dole sinking fast, down ni
 
 “Art Bell, Steve Forbes. He's saying exactly what people want to hear. Doesn't that remind you of someone else? Wake up and smell the coffee. He would never be able to follow through with any of his idle promises. I'm going to vote for Dole in the primary, and if Forbes wins the Republican nomination, I will vote for Clinton. Love your program,” he says.
 
-Now let me get this straight: you're going for Dole, but if Forbes wins, you're going to vote for Clinton. That's remarkable, absolutely remarkable. What a what a what a what a choice! Shush.
+Now let me get this straight: you're going for Dole, but if Forbes wins, you're going to vote for Clinton. That's remarkable, absolutely remarkable. What a choice! Shush.
 
 Let's see. I left a file called Wash Zip on the BBS. What it is is a trial brief for proving driving is a constitutional right. Well, I'll read that. A lot of people think driving on the roads is a constitutional right. You don't need a license. You don't need insurance. You don't need or any of the stuff they tell you you need. You can just do it. Then this,
 

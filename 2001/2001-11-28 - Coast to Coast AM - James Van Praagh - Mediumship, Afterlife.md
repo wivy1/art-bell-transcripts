@@ -836,10 +836,7 @@ Yeah,
 But and that's why they would do that. They would, but there have been people who, or also they've done that where there are other spirits looming around who would not come into that body. They've done it for that reason.
 
 [00:48:56] Art Bell:  
-But so many in graveyards. It really suggests that there are an awful high percentage of people who
-
-[00:49:02] James Van Praagh:  
-Aren't aware that they've passed over.
+But so many in graveyards. It really suggests that there are an awful high percentage of people who aren't aware that they've passed over.
 
 [00:49:04] Art Bell:  
 Is that what it is?

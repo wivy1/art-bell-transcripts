@@ -323,7 +323,7 @@ Well, I have something to tell you. My husband was taken up in Virginia back in 
 They?
 
 [00:19:53] Caller 8:  
-Yes, there were two. I mean, this was like 12:30 at night. I had just gotten on the bed, and I had my back towards the door. You know that feeling that you have that somebody's behind you?
+Yes, there were two people. I mean, this was like 12:30 at night. I had just gotten on the bed, and I had my back towards the door. You know that feeling that you have that somebody's behind you?
 
 [00:20:02] Art Bell:  
 Oh yes.

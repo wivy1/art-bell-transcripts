@@ -125,7 +125,7 @@ But the bottom line, sir, is this would be one they couldn't do anything about. 
 Well, you're very correct, sir. I'll end it by saying that as the bunker doors close, like the one caller said, I'm sure they'll wave at us, and those who will find God, perhaps maybe they will. You know, this will be the great, the end times, as they call it.
 
 [00:30:08] Art Bell:  
-Yeah, they probably shout out the door. You know, we'll be back to help you. You know, those of you that are left, we'll be back to help you. Well, we'll let's see. We'll announce a new tax structure. Then, see ya. Boom. You know, about some things today, you got to chuckle a little bit. I mean, the condition of the world right now is so bad, so upside down, so messed up that you have to you have to have a little bit of a sort of a a black sense of humor about it all-that's what makes it such a good topic, I think, tonight. Oh, east of the Rockies, you are on the air. Hello.
+Yeah, they probably shout out the door. You know, we'll be back to help you. You know, those of you that are left, we'll be back to help you. Well, we'll let's see. We'll announce a new tax structure. Then, see ya. Boom. You know, about some things today, you got to chuckle a little bit. I mean, the condition of the world right now is so bad, so upside down, so messed up that you have to have a little bit of a sort of a a black sense of humor about it all-that's what makes it such a good topic, I think, tonight. Oh, east of the Rockies, you are on the air. Hello.
 
 [00:30:50] Caller 3 (Kathy):  
 Hi, Art. I love that one about them waving out the bunker doors. That's hilarious.
@@ -215,7 +215,7 @@ Then who cares,
 Right? Belly up, you know, they're not going to care at that point
 
 [00:34:18] Art Bell:  
-Because but you want to you want to make that last dollar.
+Because but you want to make that last dollar.
 
 [00:34:23] Caller 4 (Kathleen):  
 Yeah, but the last week, who's going to care? You know, like they said, they'll all be waving as as they go down into their bunkers.

@@ -86,7 +86,7 @@ Yes, I wish, I sure, John would have known what to ask.
 Maybe, maybe John would have come to you.
 
 [00:07:49] Richard C. Hoagland:  
-Well, he would have, and that's unfortunately one of those incredible ironies of history that just after we had talked really seriously about Cydonia, and I'd sent him data on Pathfinder, that's when John had his mysterious accident a couple of years ago. I cannot prove there's any connection, but it haunts me that I sent him and talked to him, perhaps last of any of the people doing what we do before he was no longer with us, and Miles is a nice guy. He's a good reporter, but he doesn't have, he doesn't have what we call institutional memory. Right,
+Well, he would have, and that's unfortunately one of those incredible ironies of history that just after we had talked really seriously about Cydonia, and I'd sent him data on Pathfinder, that's when John had his mysterious accident a couple of years ago. I cannot prove there's any connection, but it haunts me that I sent him and talked to him, perhaps last of any of the people doing what we do before he was no longer with us, and Miles is a nice guy. He's a good reporter, but he doesn't have what we call institutional memory. Right,
 
 [00:08:22] Art Bell:  
 Right.
@@ -406,7 +406,7 @@ I know what a spokesperson would say. So let me give you their spiel. Sure, they
 All right. Once again, back to Richard C. Hoagland on the loss of the latest Mars probe. We have lost so many, Richard. That's what I want to ask. In other words, assuming the first part of our discussion tonight to be fact, for the sake of this conversation. Then the obvious question is: if there was a civilization on Mars that had some connection to us, why would they not want us to know this? Why would this be held in secret, particularly if in some way it bore on our own future?
 
 [00:37:53] Richard C. Hoagland:  
-Well, the simplest answer, and I'm going to I'm going to give you a very detailed answer because it's an exclusive question, and we now really for the first time we've got real data. We can really answer this question. The simplest answer is that knowledge is power, and this is the ultimate knowledge of who we are, what we're all doing in this place, where we came from, etc. and that knowledge is not meant for anybody but a few elite insiders, self chosen, self proclaimed, and they would die or make others die before they would allow this knowledge to be widely and freely promulgated, because of the enormous set of implications that come with that knowledge, ranging from biblical studies to economics to technology to racial aspects to to you know who's who has a right to be here, who is the interloper. I mean, there are all kinds of implications of us not being the first on this planet and tracing at least some of us our heritage to another planet, namely Mars. Now, let me get to the actual data because that's speculative. That's that's in the realm of what might be valuable.
+Well, the simplest answer, and I'm going to give you a very detailed answer because it's an exclusive question, and we now really for the first time we've got real data. We can really answer this question. The simplest answer is that knowledge is power, and this is the ultimate knowledge of who we are, what we're all doing in this place, where we came from, etc. and that knowledge is not meant for anybody but a few elite insiders, self chosen, self proclaimed, and they would die or make others die before they would allow this knowledge to be widely and freely promulgated, because of the enormous set of implications that come with that knowledge, ranging from biblical studies to economics to technology to racial aspects to to you know who's who has a right to be here, who is the interloper. I mean, there are all kinds of implications of us not being the first on this planet and tracing at least some of us our heritage to another planet, namely Mars. Now, let me get to the actual data because that's speculative. That's that's in the realm of what might be valuable.
 
 [00:39:05] Art Bell:  
 Sure.
@@ -737,7 +737,7 @@ They don't know where to start to unravel what it is. So hopefully they will tak
 All right, let let us suppose that there are some of those people out there, and they would like to be in touch with you, no doubt, anonymously. They've got jobs and families to be concerned about, but they want to be in touch with you. How do they get in touch with you?
 
 [01:06:49] Richard C. Hoagland:  
-Okay, there are two there are two ways. Primarily two ways. One is they can fax Enterprise directly, which is area code five zero five
+Okay, there are two ways. Primarily two ways. One is they can fax Enterprise directly, which is area code five zero five
 
 [01:06:58] Art Bell:  
 Five zero five

@@ -158,10 +158,13 @@ It's because it's something that we done as a modern society or a modern man.
 I beg your pardon.
 
 [00:29:08] Caller 3 (Ed):  
-It's something we done way in the past. As modern man, we did did it.
+It's something we've done way in the past as modern man. We did it.
+
+[00:29:14] Unknown Speaker:  
+Yes.
 
 [00:29:15] Art Bell:  
-Now wait a minute. I thought the Bible was the word of God.
+We did it. Now wait a minute. I thought the Bible was the word of God.
 
 [00:29:25] Caller 3 (Ed):  
 If you get in there and read my book, you'll find out that there are other influences along with

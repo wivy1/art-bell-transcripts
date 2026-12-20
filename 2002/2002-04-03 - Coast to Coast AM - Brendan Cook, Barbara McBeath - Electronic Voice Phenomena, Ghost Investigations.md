@@ -850,8 +850,11 @@ Data entry.
 [01:14:52] Art Bell:  
 Oh, data entry. Okay, yeah, I've got it. All right, and so then we'll have. I'll tell you what. We'll have everybody listen for what it is, it said that is apparently non-English, and I'll watch my fast blast, and somebody will blast it to me, no doubt. Here we go. Listen.
 
-[01:15:08] Unknown Speaker 3 (recording):  
-Just sitting there having a key. No about the how. No about the about the. No about the.
+[01:15:08] Barbara McBeath (recording):  
+Just sitting there having a key.
+
+[01:15:10] EVP recording:  
+No about the how. No about the about the. No about the.
 
 [01:15:19] Art Bell:  
 I'm not. I'm not sure about that. One more time.

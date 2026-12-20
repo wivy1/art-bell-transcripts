@@ -2315,7 +2315,7 @@ No, it only filters out the electrical, but not the magnetic. It filters out the
 Well, electromagnetic energy, for example, in the form of a radio wave, would be filtered out.
 
 [03:01:25] Gary E. Schwartz:  
-Yeah, the electrical part, but not the magnetic part. Let me repeat this. Let me tell you the story. All right, this is very important.
+Yeah, the electrical part, but not the magnetic part. Let me repeat this. Let me tell you the story, Art. This is very important.
 
 [03:01:31] Art Bell:  
 Yeah, go ahead.

@@ -1729,7 +1729,7 @@ Yeah, I absolutely agree. I mean, you certainly are disappointed with him, and
 Of course,
 
 [01:27:06] Art Bell:  
-Of course, it's a tragedy and all the rest of that. But gee, you know, just unlove them all of a sudden, or if you do, I don't know how you do. Wildcard line, you're on the air with Art Bell and Ma Bell.
+Of course, it's a tragedy and all the rest of that. But gee, you don't just unlove them all of a sudden, or if you do, I don't know how you do. Wildcard line, you're on the air with Art Bell and Ma Bell.
 
 [01:27:15] Caller 25:  
 Hi, Mrs. Bell. It's really a pleasure to hear you on the radio.
@@ -5148,7 +5148,7 @@ Well, a few years ago, they what was going on was the squawfish was eating all t
 Oh.
 
 [03:25:50] Caller 81 (Italian Stallion):  
-And we have plenty of salmon up here and steelhead, which is plentiful, and they're eating and destroying all the habitats. So we that they're actually a predator fish, and that's why they were given at least I think a couple summers ago they were given about five bucks a for a fish for a squawfish.
+And we have plenty of salmon up here and steelhead, which is plentiful, and they were eating and destroying all the habitats. So they were actually a predator fish, and that's why they were given at least I think a couple summers ago they were given about five bucks a for a fish for a squawfish.
 
 [03:26:10] Art Bell:  
 Boy, what a racket! You just go out there where they've got the fish ladder to save the squawfish.

@@ -221,7 +221,7 @@ All right, consider this: us people, us entities. It used to be until not too lo
 Right.
 
 [00:25:06] Charles Ostman:  
-In the old days, it was glyphs on pieces of paper, you know, called writing. You'd surrender yourself into a book. Well, what's about to come around the corner? Instead of the monodirectional broadcast, what's called push technology, where you have a north-south story board structured, punctuated by advertising slots, and if the advertisers are lucky, they might get three percent hit rate on the return on their investment for how many people watch the show versus what kind of response they get to selling their product. Imagine a bidirectional immersive environment where instead of watching Cheers, you become part of Cheers.
+In the old days, it was glyphs on pieces of paper, you know, called writing. You'd surrender yourself into a book. Well, what's about to come around the corner? Instead of the monodirectional broadcast, what's called push technology, where you have an orthogonal storyboard structure punctuated by advertising slots, and if the advertisers are lucky, they might get three percent hit rate on the return on their investment for how many people watch the show versus what kind of response they get to selling their product. Imagine a bidirectional immersive environment where instead of watching Cheers, you become part of Cheers.
 
 [00:25:41] Art Bell:  
 Of Cheers.
@@ -316,7 +316,7 @@ The net, it's probably happening now, but very quietly. In terms of, if you go t
 World, yes.
 
 [00:33:53] Charles Ostman:  
-Physical world, but that's still we still have some very specific engineering limitations. Which, by the way, nanotechnology solves. I mean, that's that's the segue I'm going to go to next. But as far as where we're at now and how to engineer this kind of stuff, I wrote a paper about a year and a half ago where I recited their requiredness like a like a laundry list. I said if I had such and such, we could build a sentient thing with these behavioral qualities. Over the course of about eighteen months, sure enough, different individuals or groups would appear magically out of the fabric of the of the outer realm and say, Charles, you read this paper. Guess what we have. And so over these course of these months, we've been able to assemble, in my belief, the pieces of the puzzle. And we're not alone. There's a whole collection of those out there.
+Physical world, but that's still we still have some very specific engineering limitations. Which, by the way, nanotechnology solves. I mean, that's that's the segue I'm going to go to next. But as far as where we're at now and how to engineer this kind of stuff, I wrote a paper about a year and a half ago where I recited the requirements like a laundry list. I said if I had such and such, we could build a sentient thing with these behavioral qualities. Over the course of about eighteen months, sure enough, different individuals or groups would appear magically out of the fabric of the of the outer realm and say, Charles, you read this paper. Guess what we have. And so over these course of these months, we've been able to assemble, in my belief, the pieces of the puzzle. And we're not alone. There's a whole collection of those out there.
 
 [00:34:39] Art Bell:  
 All right, here's a question for you.
@@ -352,7 +352,7 @@ It's not going to be a bomb that blows, a breach in a biohazard, or some other p
 Kaboom.
 
 [00:35:52] Charles Ostman:  
-It kaboom. I mean, eight, ten days max. It would be free for all. It'd be wild panic. All of your electronic currency would have no value, and we're still using coins and pieces of paper, which is about to go away. By the way, e-cash is right around the corner. It's a whole other agenda about that, which probably I shouldn't get into with the EBT complex at the moment. But kind of get it is you have this convergent, as I say, of all these different forces-social, economic, political, even as well as technology-in a big way, all focusing on a common target and the timeline of that target. Here's where your clickingity comes in. Like I said, it's a matter of a very small handful of years, and it will be fed to the outside world, to the general public, in layers that will be ever more temporarily compressed together. And what will happen is people will be sort of indoctrinated into accepting these things as the norm of their world. So right now, which is why I'm teaching a course, I'm teaching at SSU. This is the moment in try to at least gain some sense of awareness of how these things are happening, and what form will they be presented to you? Most likely as an entertainment product per se at first,
+It kaboom. I mean, eight, ten days max. It would be free for all. It'd be wild panic. All of your electronic currency would have no value, and we're still using coins and pieces of paper, which is about to go away. By the way, e-cash is right around the corner. It's a whole other agenda about that, which probably I shouldn't get into because it would be too complex for the moment. But kind of get it is you have this convergent, as I say, of all these different forces-social, economic, political, even as well as technology-in a big way, all focusing on a common target and the timeline of that target. Here's where your clickingity comes in. Like I said, it's a matter of a very small handful of years, and it will be fed to the outside world, to the general public, in layers that will be ever more temporarily compressed together. And what will happen is people will be sort of indoctrinated into accepting these things as the norm of their world. So right now, which is why I'm teaching a course, I'm teaching at SSU. This is the moment in try to at least gain some sense of awareness of how these things are happening, and what form will they be presented to you? Most likely as an entertainment product per se at first,
 
 [00:36:54] Art Bell:  
 And
@@ -715,7 +715,7 @@ Then the Finches engine, which is vastly smarter than we are right now, sort of 
 But how far from that to these sentient beings you're talking about deciding on their own to create?
 
 [01:09:54] Charles Ostman:  
-Well, this this doesn't work. It's fuzzy. I know what you're getting at. I understand completely. And my friend Dr. Davis always said we can just pull out the plug. Well, eventually there will be no no plug to pull out, and I know this. Absolutely. I saw The Forbin Project when I was quite young, and it was actually filmed right here at Berkeley at the Lawrence Hall of Science. I have a personal connection to the whole thing. The point I'm trying to get at is these are different types of implementations coming from the same common strata. They don't have to go that way, but yes, there is that potential.
+Well, this is where it gets fuzzy. I know what you're getting at. I understand completely. And my friend Dr. Davis always said we can just pull out the plug. Well, eventually there will be no no plug to pull out, and I know this. Absolutely. I saw The Forbin Project when I was quite young, and it was actually filmed right here at Berkeley at the Lawrence Hall of Science. I have a personal connection to the whole thing. The point I'm trying to get at is these are different types of implementations coming from the same common strata. They don't have to go that way, but yes, there is that potential.
 
 [01:10:22] Art Bell:  
 Well, I think we're actually already past the plug pulling point with the internet. We're way past.
@@ -1447,7 +1447,7 @@ Wasn't G with we discovered some new protein or something. No, it was what are t
 I'm not. I'm not sure that you guys are the right ones to answer that question. I mean, in a sense, I might look at you as the military of science, and I might suggest that there needs to be a civilian, ethical, moral control over you. How do How do you respond to that? That that you are not the right ones to be the judge of the ethical.
 
 [01:52:14] Charles Ostman:  
-Yeah. No, I understand. As a matter of fact, the course I'm teaching at SFA was starting about a month or not a couple months actually. It sort of looks at this. It as I said before, I'm writing this book called Age of Convergence, and this is part of that whole scenario. In other words, if we do not match a social, philosophical, and even spiritual growth and empowerment grid, if you want to call it, or fabric that matches the rate at which the technology is growing, then yes, that represents in and of itself a failure point of this evolutionary test.
+Yeah. No, I understand. As a matter of fact, the course I'm teaching at SF State, which starts in about a month, or in a couple months, actually. It sort of looks at this. It as I said before, I'm writing this book called Age of Convergence, and this is part of that whole scenario. In other words, if we do not match a social, philosophical, and even spiritual growth and empowerment grid, if you want to call it, or fabric that matches the rate at which the technology is growing, then yes, that represents in and of itself a failure point of this evolutionary test.
 
 [01:52:50] Art Bell:  
 Yeah, but see, I guess I'm suggesting again that you are not the right guys to do it because you guys, for the most part, if it can be done, you're going to do it.
@@ -1849,7 +1849,7 @@ I'm sorry, but the the general idea is that certain types of cues can get your a
 Here's where I am. Here's what's going on.
 
 [02:19:16] Charles Ostman:  
-Right. When you go into an immersive environment, you go in there willingly, already sort of predetermined to want to sort of engage yourself with this other stuff that's out there. And depending upon how well that environment was designed, it doesn't be photorealistic or anything like this. It just depends on how your attention is drawn to a particular event. And I suggest, I mean, even though the majority of interactive entertainment products up until recently have all been more or less for the adolescent male, whose primary interest in life was can I blow something up or can I drive the fast car or can I fly my airplane, the reward participation was based upon some kind of score-driven, very rapid, very biochemically oriented strategy with a sort of military overtones to it. You know, can I kill them before they kill me? That kind of thing.
+Right. When you go into an immersive environment, you go in there willingly, already sort of predetermined to want to sort of engage yourself with this other stuff that's out there. And depending upon how well that environment was designed, it doesn't have to be photorealistic or anything like this. It just depends on how your attention is drawn to a particular event. And I suggest, I mean, even though the majority of interactive entertainment products up until recently have all been more or less for the adolescent male, whose primary interest in life was can I blow something up or can I drive the fast car or can I fly my airplane, the reward participation was based upon some kind of score-driven, very rapid, very biochemically oriented strategy with a sort of military overtones to it. You know, can I kill them before they kill me? That kind of thing.
 
 [02:20:05] Art Bell:  
 That's right.
@@ -2422,7 +2422,7 @@ That's my personal take on it.
 What about treaties? Useless, huh? They're talking about a chemical ban. Oh come on! Right now, it's ridiculous.
 
 [02:54:56] Charles Ostman:  
-It's so ridiculous. All I mean, it's not only ridiculous, but it kind of. How am I going to phrase this carefully? It shows how inept we are at even understanding what it takes.
+It's so ridiculous. All I mean, it's not only ridiculous, but it kind of. How am I going to phrase this carefully? It shows how inept we are at even understanding what's at stake.
 
 [02:55:08] Art Bell:  
 Yeah, you're exactly right. First time caller line, you're on the air with Charles Ostman. Hi.

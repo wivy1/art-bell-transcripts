@@ -1613,7 +1613,7 @@ Art, this is Tom at KSFO 560 Hot Talk in San Francisco.
 San Francisco, yes, sir.
 
 [02:01:18] Caller 10 (Tom):  
-All right, I've got to say for all the callers, maybe they won't repeat it, but talking to you, sir, is like the sun coming up tomorrow morning. It is so good to hear you.
+Art, I've got to say for all the callers, maybe they won't repeat it, but talking to you, sir, is like the sun coming up tomorrow morning. It is so good to hear you.
 
 [02:01:27] Art Bell:  
 That's very kind. Thank you. Do you have a question for the professor, or something?

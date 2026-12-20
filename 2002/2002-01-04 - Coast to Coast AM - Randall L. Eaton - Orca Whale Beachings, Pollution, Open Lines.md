@@ -1051,7 +1051,7 @@ Well, let's go back then and let's burn Ron Howard's fantastic movie Willow. Wel
 Do you have a favorite in that category?
 
 [01:33:49] Caller 11 (Paul Reddy):  
-Well, no, not really. But here's the deal. All right. Your fundamentalist Christians are like kindergartners, okay? Christianity is based on the teachings of Christ. He also said in his scripture, you know, things like "Not all who call me Lord will enter into the kingdom." He was speaking primarily of fundamentalist Christians who are so busy.
+Well, no, not really. But here's the deal, Art. Your fundamentalist Christians are like kindergartners, okay? Christianity is based on the teachings of Christ. He also said in his scripture, you know, things like "Not all who call me Lord will enter into the kingdom." He was speaking primarily of fundamentalist Christians who are so busy.
 
 [01:34:16] Art Bell:  
 That's somewhat of an interpretation. That's a bit of. That's a bit of. Wait a minute. That's kind of an interpretation on your part. You know, if I was in court, I'd say you don't have firsthand knowledge here. That that testimony will not stand. You're presuming the mind of God.

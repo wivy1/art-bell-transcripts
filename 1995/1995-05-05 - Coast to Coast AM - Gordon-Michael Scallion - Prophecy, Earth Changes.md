@@ -367,7 +367,7 @@ Yeah, for for the the very next day was probably my my first experience with, wi
 So that was the first first kind of you know thing that indicated to me that there was something else. And I learned a couple years later that when that that ability was was there all the time, it wasn't there now and then. Like the visions would come and go, but the but the ability to see auras happened at that time and just stayed. And after a period of time, I I learned what that was about, and and that my very first experience with all of the phenomena that was going on was with healing.
 
 [00:31:03] Art Bell:  
-How did you- How did you begin to relate auras that you would see or things that you were able to diagnose? In other words, that ability that now apparently existed in you. How other than what you know at the hospital? How did you start to put it all together?
+How did you begin to relate auras that you would see or things that you were able to diagnose? In other words, that ability that now apparently existed in you. How other than what you know at the hospital? How did you start to put it all together?
 
 [00:31:19] Gordon-Michael Scallion:  
 It took about two years for me to to really begin to to explore it because up to that time, I was spending most of my time with with therapists trying to figure out what was wrong with me, and I wasn't. And and in most therapy tends to keep you going for a long time period.

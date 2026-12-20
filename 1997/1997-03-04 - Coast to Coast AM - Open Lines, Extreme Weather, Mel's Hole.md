@@ -12,7 +12,7 @@ There is going to be soon a new Hawaiian island, and it's apparently going to be
 
 So tonight we're going to pretty much do open lines. There was a big newspaper article about me in the Las Vegas Sun this afternoon. I wonder if any of you in Las Vegas happen to see that. And then this: "Art, last Friday, our local newspaper had a story about a lady who saw a van-sized, a van-sized triangular glowing thing hovering in the sky. She supposedly got one minute and 15 seconds of video of it. I'll send you the newspaper article. It's on the front page of the Eugene Springfield Register-Guard." Really? I would also like to get my hands, as you can imagine, my hot little paws on that video. So if anybody out there can arrange that, you know me. I'll get it right up there. 
 
-A lot of people get on my case because, as you well know, I specialize in the weird, the bizarre, the unexplainable, sometimes the tragic, strange stories. Right? But I hereby accuse the media, the mainstream media, of not doing their homework, or at least appearing, in my opinion, everybody's inconsistent. As some of the things you will hear on this show, designed for the strange. One of the big stories this morning, and I'm sure you've heard it on the networks, is breast exams may not save lives. Say what? All these years, all these years, we have been subjected to commercials on television. Some of them really heart-tugging commercials or PSAs showing women in our lives, our wives, our sisters, our mothers, our grandmothers, women and the important place they play in our lives, and how one out of so and so will get breast cancer, and how they should be checking their own breasts. Right now, this breast self-exams do not appear to prevent cancer deaths, detect any more cancers, or even lead earlier diagnosis, according to early results of a large-scale study involving nearly three hundred thousand Chinese women. That'll go for another five years, but basically, it is suggesting that breast self-examination does no good whatsoever. Now, I could go through an endless litany of things that science or the news media mainstream has told us one day are good for us, and the next day may be killing us. Have any of you noticed that trend? I mean, one day it's, or even for years, we think one thing, and then all of a sudden, it's the exact opposite. Butter is good for you. Butter is bad for you. Milk is good for everybody. Milk is not good for you at all. Sugar, no, it's killing you. And on and on and on, you know, the litany could go on forever. Any of the rest of you notice that? West of the Rockies, you're on the air. Good morning.
+A lot of people get on my case because, as you well know, I specialize in the weird, the bizarre, the unexplainable, sometimes the tragic, strange stories. Right? But I hereby accuse the media, the mainstream media, of not doing their homework, or at least appearing, in my opinion, every bit as inconsistent as some of the things you will hear on this show, designed for the strange. One of the big stories this morning, and I'm sure you've heard it on the networks, is breast exams may not save lives. Say what? All these years, all these years, we have been subjected to commercials on television. Some of them really heart-tugging commercials or PSAs showing women in our lives, our wives, our sisters, our mothers, our grandmothers, women and the important place they play in our lives, and how one out of so and so will get breast cancer, and how they should be checking their own breasts. Right now, this breast self-exams do not appear to prevent cancer deaths, detect any more cancers, or even lead earlier diagnosis, according to early results of a large-scale study involving nearly three hundred thousand Chinese women. That'll go for another five years, but basically, it is suggesting that breast self-examination does no good whatsoever. Now, I could go through an endless litany of things that science or the news media mainstream has told us one day are good for us, and the next day may be killing us. Have any of you noticed that trend? I mean, one day it's, or even for years, we think one thing, and then all of a sudden, it's the exact opposite. Butter is good for you. Butter is bad for you. Milk is good for everybody. Milk is not good for you at all. Sugar, no, it's killing you. And on and on and on, you know, the litany could go on forever. Any of the rest of you notice that? West of the Rockies, you're on the air. Good morning.
 
 [00:12:55] Caller 1 (Jim):  
 Hi, Art. Hello. Hey, this is Jim in Farmington.
@@ -2263,79 +2263,79 @@ I thought they were full of baloney. They said that their leader came from a spa
 [01:55:05] Art Bell:  
 Well, I used to be able to comment on this kind of stuff, but now that I'm a member of the CFR Trilateral Commission and and well, I shouldn't let it slip, the CFR too. I just can't comment on this kind of stuff anymore. But I appreciate the call. West of the Rockies, you're on the air. Hello.
 
-[01:55:20] Caller 35 (Garland):  
+[01:55:20] Caller 35 (Barbara):  
 Hello.
 
 [01:55:21] Art Bell:  
 Hi there.
 
-[01:55:22] Caller 35 (Garland):  
-Hi. It's Garland from Everett.
+[01:55:22] Caller 35 (Barbara):  
+Hi. This is Barbara from Everett.
 
 [01:55:24] Art Bell:  
 Everett, Washington.
 
-[01:55:25] Caller 35 (Garland):  
-Everett, Washington.
+[01:55:25] Caller 35 (Barbara):  
+No, Everett, Washington.
 
 [01:55:26] Art Bell:  
 Okay. Turn your radio off up there,
 
-[01:55:29] Caller 35 (Garland):  
+[01:55:29] Caller 35 (Barbara):  
 Got the television on.
 
 [01:55:31] Art Bell:  
 They turn the TV off.
 
-[01:55:33] Caller 35 (Garland):  
+[01:55:33] Caller 35 (Barbara):  
 Oh, there you go.
 
 [01:55:35] Art Bell:  
 Stereo. Any other noise-making devices? Turn them off.
 
-[01:55:38] Caller 35 (Garland):  
+[01:55:38] Caller 35 (Barbara):  
 That's all I got.
 
 [01:55:39] Art Bell:  
 All right.
 
-[01:55:41] Caller 35 (Garland):  
+[01:55:41] Caller 35 (Barbara):  
 Yeah, about that comet.
 
 [01:55:44] Art Bell:  
 The comet Hale-Bopp. Yes.
 
-[01:55:47] Caller 35 (Garland):  
+[01:55:47] Caller 35 (Barbara):  
 Yeah. Do you think it'll hit Earth?
 
 [01:55:50] Art Bell:  
 Do I think it'll hit Earth?
 
-[01:55:52] Caller 35 (Garland):  
+[01:55:52] Caller 35 (Barbara):  
 Yes.
 
 [01:55:53] Art Bell:  
 Probably.
 
-[01:55:54] Caller 35 (Garland):  
+[01:55:54] Caller 35 (Barbara):  
 Oh boy. What time? I mean, what date?
 
 [01:56:00] Art Bell:  
 April first.
 
-[01:56:01] Caller 35 (Garland):  
+[01:56:01] Caller 35 (Barbara):  
 April first. Two days from my girl's birthday.
 
 [01:56:05] Art Bell:  
 No, dear. It's not going to hit Earth. Its closest approach will be 123 million miles away.
 
-[01:56:11] Caller 35 (Garland):  
+[01:56:11] Caller 35 (Barbara):  
 Oh.
 
 [01:56:11] Art Bell:  
 Okay.
 
-[01:56:12] Caller 35 (Garland):  
+[01:56:12] Caller 35 (Barbara):  
 Okay.
 
 [01:56:13] Art Bell:  

@@ -142,7 +142,7 @@ Malachi. Malachi used to be a professor at the University of Santa Clara, and ye
 That's correct.
 
 [00:24:15] Sean David Morton:  
-And there were just accusations that were made that were glossed over by most of the most of the American and the European press by a black cardinal who was from the churches in South Africa who actually made the accusation that there were satanic rites and rituals actually being performed by very very high up members of the of the Holy See, the high church of cardinals. And it was something that was just kind of glossed over. And hopefully something that you'll ask Malachi Malachi when he's on the show very soon because it I don't know I mean this should send shockwaves through the Catholic community that cardinals are performing black masses in St Peter's Basilica of course but
+And there were just accusations that were made that were glossed over by most of the American and the European press by a black cardinal who was from the churches in South Africa who actually made the accusation that there were satanic rites and rituals actually being performed by very very high up members of the of the Holy See, the high church of cardinals. And it was something that was just kind of glossed over. And hopefully something that you'll ask Malachi Malachi when he's on the show very soon because it I don't know I mean this should send shockwaves through the Catholic community that cardinals are performing black masses in St Peter's Basilica of course but
 
 [00:24:58] Art Bell:  
 But anyway he apparently wants to say something about our skies this spring so something's in the works so
@@ -160,7 +160,7 @@ No unfortunately
 And but we've sure got one and you sent me some photographs earlier tonight and along with those photographs the text you sent me about each one is on the website. Having said that, let us most people, you know, don't have computers. So let's begin by telling the audience about each picture. Picture number one is of apparently a UFO. It says a taken from another UFO.
 
 [00:25:55] Sean David Morton:  
-Right. The well, one of the one of the greatest UFO contact contacty cases that's just about to hit. We've sort of been standing on it for a couple of months now because we want the case investigated. Right. We don't want the case to sort of to sort of collapse and go off in a bunch of different directions, kind of like the Billy Meier case did between seventy five and nineteen eighty one.
+Right. The well, one of the greatest UFO contact contacty cases that's just about to hit. We've sort of been standing on it for a couple of months now because we want the case investigated. Right. We don't want the case to sort of collapse and go off in a bunch of different directions, kind of like the Billy Meier case did between seventy five and nineteen eighty one.
 
 [00:26:18] Art Bell:  
 Yes.

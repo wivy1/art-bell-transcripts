@@ -3952,7 +3952,7 @@ Right.
 And so I really have no way at all to get hold of her now.
 
 [03:11:03] Caller 54 (Craig):  
-Because if you could, you would need to ask her why she resigned rather than simply take maternity leave without them.
+Because if you could, you would need to ask her why she resigned rather than simply take maternity leave of absence.
 
 [03:11:11] Art Bell:  
 Mm-hmm. Well, if I could, I would. But as I just explained to you, my contact for her was through Farsight. So if she's not there anymore, I have no way to talk to her.
