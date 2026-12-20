@@ -574,7 +574,7 @@ However, I am. I am attempting to catalog on video on the Sci-Fi Channel and tre
 Yes,
 
 [00:48:48] Dan Aykroyd:  
-As folkloric inquirers. I'm not a scientist, and I'll never say I am. But I am an entertainer, and it is entertaining. And it- and I am a folkloric researcher, and so under that sort of umbrella, I think I'm going to be able to make some very interesting inquiries and have really fascinating guests on, and hopefully open up to get some answers and maybe look where we're going in the future as a species, as a body of spirits, and point to maybe the fact that there will be some positive revelation that will affect mankind in a good sense, and God knows we need it today.
+As folkloric inquirers. I'm not a scientist, and I'll never say I am. But I am an entertainer, and it is entertaining. And I am a folkloric researcher, and so under that sort of umbrella, I think I'm going to be able to make some very interesting inquiries and have really fascinating guests on, and hopefully open up to get some answers and maybe look where we're going in the future as a species, as a body of spirits, and point to maybe the fact that there will be some positive revelation that will affect mankind in a good sense, and God knows we need it today.
 
 [00:49:28] Art Bell:  
 So you'll probably touch base with a number of guests I've had on the program.
@@ -1125,7 +1125,7 @@ Oh, that's incredible.
 Yeah,
 
 [01:37:02] Dan Aykroyd:  
-That's. You have the shuttle. It releases the satellite, a tethered satellite, hopefully to go up and get into the trajectory that they wanted to achieve. But there was a mistake, and that and the tether broke. Correct, David?
+That's. You have the shuttle. It releases the satellite, a tethered satellite, hopefully to go up and get into the trajectory that they wanted to achieve. But there was a mistake, and the tether broke. Correct, David?
 
 [01:37:15] David B. Sereda:  
 That's correct.
@@ -1248,7 +1248,7 @@ So, there's a lot more energy in the zero of space, in what's now called the qua
 Well, maybe they're not ready for us to tap into it just yet.
 
 [01:42:27] Dan Aykroyd:  
-Maybe not. Maybe that could be part of it. But also, there seems to be a benevolent intervention here, David. And in your book, you go on to postulate a theory as to why these crafts are visiting our outer atmospheres, our ionosphere, stratosphere, and that would be why are why is this particular species with this particular craft? What are they doing with these huge? Are they just observing or are they acting on a benevolent impulse here?
+Maybe not. Maybe that could be part of it. But also, there seems to be a benevolent intervention here, David. And in your book, you go on to postulate a theory as to why these crafts are visiting our outer atmospheres, our ionosphere, stratosphere, and that would be why? Why is this particular species with this particular craft? What are they doing with these huge? Are they just observing or are they acting on a benevolent impulse here?
 
 [01:43:04] David B. Sereda:  
 Well, well, the first thing I'd have to backtrack a bit to answer the question. My original investigation at NASA started with Dr. Nuth, the head of Astrochemistry at NASA, talking about a discovery NASA had made in space of something they couldn't explain: giant 40-ton balls of water doing 35,000 miles an hour, or entering our atmosphere at a rate of 10 to 20 million impacts a year, and

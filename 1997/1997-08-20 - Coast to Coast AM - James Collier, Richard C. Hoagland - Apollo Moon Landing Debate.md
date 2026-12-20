@@ -949,7 +949,7 @@ Damn bit of difference of laws.
 Means that the dust was picked up between the surface of the wheel and the axle. All the way down to the axle.
 
 [01:15:40] James Collier:  
-Don't go look in the mirror tonight. Your nose is going to hit it. The when comes up from the wheel,
+Don't go look in the mirror tonight. Your nose is going to hit it. When the dust comes up from the wheel,
 
 [01:15:46] Richard C. Hoagland:  
 I don't think that kind of comment is appropriate in this discussion.
@@ -1663,7 +1663,7 @@ All right, well then we agree on that point.
 NASA video. The question, James, please let me.
 
 [01:52:10] Art Bell:  
-The question is whether or not we were on the moon and toured that. And please, both of you, listen to this from Brett, Austin, Texas. As much as I distrust and generally dislike NASA or whatever it's become, there can be no doubt we went to the moon. There is actual physical proof that men were there because we left something there. Well, several somethings, but one thing in particular that can be verified easily and has been verified-that something was a hexagonal-shaped mirror designed so it bounces light back exactly in the direction from which it came. The McDonald Observatory in Texas bounced a laser off the mirror on the moon, which we left there in order to measure extremely precisely the distance from here to there. I forget the details which Apollo mission left it, but it's there.
+The question is whether or not we were on the moon, and toward that end, please, both of you, listen to this from Brett, Austin, Texas. As much as I distrust and generally dislike NASA or whatever it's become, there can be no doubt we went to the moon. There is actual physical proof that men were there because we left something there. Well, several somethings, but one thing in particular that can be verified easily and has been verified-that something was a hexagonal-shaped mirror designed so it bounces light back exactly in the direction from which it came. The McDonald Observatory in Texas bounced a laser off the mirror on the moon, which we left there in order to measure extremely precisely the distance from here to there. I forget the details which Apollo mission left it, but it's there.
 
 [01:52:57] James Collier:  
 All right, now I've dealt with that. In guy who did the moon thing. Oh, why do I draw a blank? Anyway, they should have put a reflector on there. Yes. They should have put it where any astronomer could have seen it. Instead, what they're doing is saying that you need a laser beam to do it, and you've got to be in the government to prove it. They could have put it there. The Hubble telescope has never photographed all of that garbage we supposedly left on the moon, and I don't know why that is. Why is that,
@@ -2064,7 +2064,7 @@ Well, what do you think? Did we go to the moon? James Collier says, uh-uh. Astro
 That's exactly right. The reason the Russians didn't go and didn't try is they understood the Van Allen radiation belt would kill them. That's exactly correct. And even if they did print it in what the communist paper, do you think that the American press was going to copy it and translate it from Russian and tell us? Give me a break.
 
 [02:27:25] Art Bell:  
-All right, you said Richard was part of the cover up. Here's Rob down in Phoenix who says, " Hey Art, if Richard was part of the cover up, then why would he put the photos under a microscope and tell everybody about inconsistencies to prove his claims about the artifacts that are there? This proves he's on the quote outside and quote anyone involved in hoaxing landings would not be asking the world to look so closely at the pictures and videos for mistakes, in quotes, proving a cover up of what they saw when they were there.
+All right, you said Richard was part of the cover up. Here's Rob down in Phoenix who says, " Hey Art, if Richard was part of the cover up, then why would he put the photos under a microscope and tell everybody about inconsistencies to prove his claims about the artifacts that are there? This proves he's on the, quote, outside, end quote. Anyone involved in hoaxing landings would not be asking the world to look so closely at the pictures and videos for mistakes, in quotes, proving a cover up of what they saw when they were there.
 
 [02:27:56] James Collier:  
 I agree. What Richard is, I haven't really been able to determine, except he's damn smart. I know that, and he knows his stuff. But there's a lot of holes in what he's trying to say.
@@ -2718,7 +2718,7 @@ There's a lot of money in it, and you can fool the American people like glass do
 Wait, wait! There is so much more money to be made on black projects where there is no accountability. There is no congressional oversight. There aren't any Jim Colliers asking pesky questions. Nobody asked. We sweep it under the rug, and it amounts to ten times the Apollo budget.
 
 [03:15:10] James Collier:  
-You were there, Richard C. Hoagland, when they had the limb in that time, and you never asked once how that limb fit into the side. And I'm saying that all the science writers from the Washington Post, the New York Times, and everybody else, nobody asked. And I'm telling you, it didn't fit. And if it didn't fit, all of you were derelict, or you knew. And I don't know what your particular thing is here, but I'm telling you right now that the American public has been stolen from and cheated by NASA. Out for money.
+You were there, Richard C. Hoagland, when they had the LEM in that time, and you never asked once how that LEM fit into the side. And I'm saying that all the science writers from the Washington Post, the New York Times, and everybody else, nobody asked. And I'm telling you, it didn't fit. And if it didn't fit, all of you were derelict, or you knew. And I don't know what your particular thing is here, but I'm telling you right now that the American public has been stolen from and cheated by NASA. Out for money.
 
 [03:15:43] Richard C. Hoagland:  
 You sound a bit like Simon Newcomb. Oh well. Who proved the Wright brothers could not fly?

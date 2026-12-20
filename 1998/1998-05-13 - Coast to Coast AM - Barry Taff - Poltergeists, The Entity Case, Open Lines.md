@@ -1376,7 +1376,7 @@ Hi. This is Hal Beard. I'm in along the California, I mean the Carolina coast, a
 And you believe we are at the end of it.
 
 [02:20:20] Caller 8 (Hal Beard):  
-We're at the end of intellectual reasoning, and intuition has to take over. There is that heartfelt, instinctual, if you want to call it, but it's actually intuition. It's a higher level of consciousness, and it's truer than our minds.
+We're at the end of intellectual reasoning, and intuition has to take over. In other words, that heartfelt, instinctual, if you want to call it, but it's actually intuition. It's a higher level of consciousness, and it's truer than our minds.
 
 [02:20:35] Art Bell:  
 Do you think, doctor, there is a movement in that direction? Do you see that?
@@ -1694,7 +1694,7 @@ Yes. Okay, I haven't personally heard it. I think somebody had mentioned it to m
 Now it does and doesn't relate to what my guest is talking about. You're talking about an out-of-body experience, which begins with a paralyzed feeling. It probably all winds into the same thing, but it wasn't specifically what the good doctor is here talking about. But go ahead.
 
 [02:47:27] Caller 13 (Kimberly):  
-Well, I don't, not exactly sure what you mean by out-of-body experience, but this is definitely some sort of altered state of mind, and it had happened a few times in the past, about a year ago, and it just happened a few weeks ago. But this time, I heard a sort of a voice, quite like those that were played on the tapes earlier in the show.
+Well, I'm not exactly sure what you mean by out-of-body experience, but this is definitely some sort of altered state of mind, and it had happened a few times in the past, about a year ago, and it just happened a few weeks ago. But this time, I heard a sort of a voice, quite like those that were played on the tapes earlier in the show.
 
 [02:47:48] Art Bell:  
 Oh.
