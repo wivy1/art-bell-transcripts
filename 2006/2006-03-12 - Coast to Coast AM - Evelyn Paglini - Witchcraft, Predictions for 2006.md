@@ -752,7 +752,7 @@ Yes, I know.
 That they harm none.
 
 [00:44:25] Art Bell:  
-I know, I know. I talk to them all the time, and by the way, they're really after somebody like you all the time. They don't believe. Well, I'm not saying they don't believe you. You're real, but they say look, that's Wicca is where it's at, and we inevitably get Wiccans calling up saying this is all baloney, and it can only be used for good. I tend not to believe that myself. If the power is real, then like any other power, it can be wielded with the intent of the user.
+I know, I know. I talk to them all the time, and by the way, they're really after somebody like you all the time. They don't believe. Well, I'm not saying they don't believe you're real, but they say look, that's Wicca is where it's at, and we inevitably get Wiccans calling up saying this is all baloney, and it can only be used for good. I tend not to believe that myself. If the power is real, then like any other power, it can be wielded with the intent of the user.
 
 [00:44:55] Evelyn Paglini:  
 That is correct, and I don't blame them. They're trying to, because witchcraft has had such a negative influence on people and the media, when a person that is a practitioner says that they are only practicing white magic, it's trying to avail those individuals so that there is no fear. But like you said, Art, if you know magic, magic is a power, and that power is neutral. And so, therefore, if I'm going to use it to help you, I'm still using the same magic. If I want to destroy you,

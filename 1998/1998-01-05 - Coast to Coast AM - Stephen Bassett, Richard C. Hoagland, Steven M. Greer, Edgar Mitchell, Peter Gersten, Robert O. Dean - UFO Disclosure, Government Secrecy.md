@@ -929,7 +929,7 @@ Exactly.
 Of course, many people wish he would, but he could go to the moon just out of the money he spends on his utility bills.
 
 [02:33:25] Art Bell:  
-I want to clear something up, Peter. You sort of took a shot, I thought, at Stephen Greer.
+I want to clear something up, Peter. You sort of took a shot, I thought, at Steven Greer.
 
 [02:33:30] Peter Gersten:  
 Oh, more than a shot.

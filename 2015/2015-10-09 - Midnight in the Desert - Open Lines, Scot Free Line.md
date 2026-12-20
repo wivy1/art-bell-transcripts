@@ -1613,7 +1613,7 @@ I was sitting there, and I heard something say in a whispering, deep kind of whi
 Yes. Yes, we can all relate.
 
 [01:29:13] Caller 21 (Matt):  
-You're that scared. The person next to me said to me, "Oh my God, what was that?" And then they said back to me. They said, "I heard some something scared," and I said, "Yeah, I was like, I'm sitting here. They kind of heard it as well."
+You're that scared. The person next to me said to me, "Oh my God, what was that?" And then they said back to me. They said, "I heard something scared," and I said, "Yeah, I was like, I'm sitting here. They kind of heard it as well."
 
 [01:29:34] Art Bell:  
 Okay, that's your story.

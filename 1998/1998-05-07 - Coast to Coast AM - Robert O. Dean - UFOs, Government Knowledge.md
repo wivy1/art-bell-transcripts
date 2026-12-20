@@ -986,7 +986,7 @@ But I don't believe our government is involved with it.
 You don't?
 
 [01:04:45] Robert O. Dean:  
-No. You see, I was listening one day. You had I think you had Stephen Greer on, right? And you had a few other people, and I must say I agree with Stephen in a sense that he's just about given up hope that Congress is ever going to do anything worthwhile.
+No. You see, I was listening one day. You had I think you had Steven Greer on, right? And you had a few other people, and I must say I agree with Stephen in a sense that he's just about given up hope that Congress is ever going to do anything worthwhile.
 
 [01:05:03] Art Bell:  
 So have I.
@@ -1616,7 +1616,7 @@ So I'm proud of it, and people can buy that. And I would be pleased because it t
 When will The Greatest Story Never Told become the story that is told?
 
 [01:46:19] Robert O. Dean:  
-You know, that's a good question, and I'm glad you brought it up because I wanted to talk to you about it. Many of us, like Stephen Greer, myself, and a few others, have been waiting desperately and raising hell and arguing and complaining, trying to get Congress to get off its duff and do something. You know, I've almost reached a conclusion, Art, that the disclosure is underway. Incredible things are happening all over the world, and just to give you one example, you had some time back a retired journalist by the name of Phillip Krapf.
+You know, that's a good question, and I'm glad you brought it up because I wanted to talk to you about it. Many of us, like Steven Greer, myself, and a few others, have been waiting desperately and raising hell and arguing and complaining, trying to get Congress to get off its duff and do something. You know, I've almost reached a conclusion, Art, that the disclosure is underway. Incredible things are happening all over the world, and just to give you one example, you had some time back a retired journalist by the name of Phillip Krapf.
 
 [01:46:53] Art Bell:  
 That's correct.

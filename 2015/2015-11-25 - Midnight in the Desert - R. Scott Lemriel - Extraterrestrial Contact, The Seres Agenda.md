@@ -1313,7 +1313,7 @@ You may for a bit.
 I, the different terms, I project and different things. I have very good physical experiences with ETs and others, and but most of my and more more recent experiences are by projecting other dimensions, however you want to term it, or by locating or whatever. About three years ago, I was speaking with a Nordic that's aboard the New Jerusalem, and he's a very highly evolved person, and I mentioned Torellian, and he was very surprised. Jerry, you know Torellian, and just adding to some of the things that Scott is talking about, I know to be true. I can't prove it, but I know it. And I've also I know five lifetimes ago I was a Pashat.
 
 [01:49:00] Art Bell:  
-Now, how do you know this? Because supposedly all of this memory of what whatever we were has been wiped.
+Now, how do you know this? Because supposedly all of this memory of whatever we were has been wiped.
 
 [01:49:09] Caller 2 (Jerry):  
 Anyway, I was on Nibiru, and my friends there still visit me today. The only reason I say this thing is not for glorification. I don't need any accolade. I'm just saying it's true. A lot of this stuff I don't talk about it usually because people think I'm nuts. Huh. They have no idea what I'm talking about. But I am telling you in my from my heart.
@@ -1394,7 +1394,7 @@ They wouldn't do anybody any good because number one, you couldn't prove they we
 Okay, I appreciate the answer. I have to say, you would make an absolutely fantastic lawyer or politician. Thank you, Art, for having me on. God bless.
 
 [01:54:45] Art Bell:  
-Yeah, okay, take care. See, that's you know, that's not an answer that pleased anybody, Scott. Look, I understand this information has been, I guess, imparted to you, and you're imparting it to all of us. But you know, when people ask for proof, you would think that if the Seres want us to know that all of this is true, and they're using you as either an ambassador, as you once were apparently, or a present time messenger, they would give you, I don't know, some something that you could lay out so that what you was you know say would really take with people, you know? Proof,
+Yeah, okay, take care. See, that's you know, that's not an answer that pleased anybody, Scott. Look, I understand this information has been, I guess, imparted to you, and you're imparting it to all of us. But you know, when people ask for proof, you would think that if the Seres want us to know that all of this is true, and they're using you as either an ambassador, as you once were apparently, or a present time messenger, they would give you, I don't know, something that you could lay out so that what you, you know, say would really take with people, you know? Proof,
 
 [01:55:32] R. Scott Lemriel:  
 Proof. We're getting to that. I hope. And he got off. He got a little anxious and got off before I could.

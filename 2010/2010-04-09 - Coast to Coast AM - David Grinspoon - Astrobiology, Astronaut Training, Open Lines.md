@@ -191,7 +191,7 @@ Yes, of course, of course, yes.
 I am too.
 
 [00:33:45] David Grinspoon:  
-We have to listen. I mean, we're curious creatures. We can't turn our backs on the universe if we have the possibility of detecting our brethren out there. You know, whether they're friendly or not, we how could we? We can't turn our backs on that possibility. We have to search it. It's our nature. And of course, I'm a fan. We need to keep listening. And you know, I just hope I hope very much to be alive when we succeed and learn who's out there.
+We have to listen. I mean, we're curious creatures. We can't turn our backs on the universe if we have the possibility of detecting our brethren out there. You know, whether they're friendly or not, we how could we? We can't turn our backs on that possibility. We have to search. It's our nature. And of course, I'm a fan. We need to keep listening. And you know, I just hope I hope very much to be alive when we succeed and learn who's out there.
 
 [00:34:14] Art Bell:  
 You know, I've had the honor of interviewing Seth Shostak a number of times, who's running SETI, and now there's a—As a matter of fact, I think this weekend, Dr. Grinspoon, the Arecibo dish has been turned over to ham radio operators, who are going to put a transmitter out there at the end of the feed point and bounce stuff off the moon and elsewhere. Now that leads into something called active SETI, which instead of listening would transmit a very high-powered signal, unlike the 450 megahertz ham signal, to who knows where, to virtually anywhere that the dish is pointed. And there's a lot of controversy surrounding active SETI. Instead of listening, we transmit, and we sort of let everybody know, "Hey, here we are." Are you an advocate of active SETI?

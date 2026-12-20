@@ -815,7 +815,7 @@ Oh, yeah, we know. Maybe I'll tell them about WR one hundred and four. See how t
 Yeah, well, like I said, you have to tell people the reality that you know there are things which are which can end life as we know it.
 
 [01:48:01] Art Bell:  
-Yes. Speaking of life as we know it, I want to promo this for you. You're they say, what is it, publish or perish? Well, you're nowhere near perishing. You sure do publish. You've got a new book coming out, right?
+Yes. Speaking of life as we know it, I want to promo this for you. They say, what is it, publish or perish? Well, you're nowhere near perishing. You sure do publish. You've got a new book coming out, right?
 
 [01:48:14] Michio Kaku:  
 Yeah, that's right. In February, I've always been fascinated by the mind ever since I was a child reading science fiction. You know, telepathy, telekinesis, uploading memories and stuff. We can begin to do these things now. It's absolutely stunning progress in neuroscience. So the new book is called "Future of the Mind," coming out in February. Doubleday is the publisher, and I get a chance to you know interview these people, talk to them, go to their laboratories and stuff, and it's just staggering what we can do when you connect the mind to a computer. The mind connected to a computer can now move objects around, like telekinesis. Oh, on move wheelchairs, household appliances. We can move the cursor on a computer screen. Anything you can do on a computer can be done by the brain connected to a laptop computer. And so we can now even read certain thoughts. Certain thoughts can be transmitted from brain to brain. So telepathy is not totally out of the question.

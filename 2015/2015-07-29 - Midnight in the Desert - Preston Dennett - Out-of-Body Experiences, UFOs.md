@@ -502,7 +502,7 @@ Sure. The whole thing is just so astounding to me. How many times, Preston, have
 Well, I probably could count it, but it's got to be in the thousands there, consciously. I think again that's a trick question.
 
 [00:36:49] Art Bell:  
-Yeah, I don't mean it to be. I'm. I don't mean it to be. I really don't. I. I'm so curious about this. And of course, people are going to come forward and they're going to say, "I want to do this so badly. How do I do it?"
+Yeah, I don't mean it to be. I'm. I don't mean it to be. I really don't. I'm so curious about this. And of course, people are going to come forward and they're going to say, "I want to do this so badly. How do I do it?"
 
 [00:37:04] Preston Dennett:  
 Right. Well, you know, for one thing, there's no real qualifications. All you need is the desire and the time to do it. You need to be open-minded enough to do it. You know, put in the discipline. I don't think there's any link to physical health because some people who are really good at this have ill health, and others are very healthy. And as you know, there's no real dangers, as I was talking about earlier. And the only real obstacles, I think, are that people are skeptical about it, or they're scared, or they're

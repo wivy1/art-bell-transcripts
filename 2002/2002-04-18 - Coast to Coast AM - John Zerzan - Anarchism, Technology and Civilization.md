@@ -230,7 +230,7 @@ If I'm not mistaken, he said that in the last ten years, I believe there's been 
 You know what I've come to the point where I don't. I just to me, I don't care anymore. We're not going to be able to stop what man is doing. There are countries all over the world, sir, that want what we have. Basically, you know, a couple cars in every garage. Now, this excepts my guest coming up in the next hour. But a couple cars in every garage and washers and dryers and all the wonderful conveniences of life. The rest of the world wants all of this, and when they get it, I don't think that the world can sustain that kind of demand. Period.
 
 [00:40:59] Caller 3 (John):  
-So, well, I agree with what Stephen Greer, in part, had to say last night about technology definitely being suppressed, and we definitely need to really put pressure on any area we can to try to get this to come to the front. I mean, this technology and to move in that direction. But
+So, well, I agree with what Steven Greer, in part, had to say last night about technology definitely being suppressed, and we definitely need to really put pressure on any area we can to try to get this to come to the front. I mean, this technology and to move in that direction. But
 
 [00:41:19] Art Bell:  
 Well, how much money would you like to lay on a table right now? I would be willing to bet you, when the time comes, when we really begin running out of oil, and or read that as oil becomes too expensive, and the nation goes into crisis. At about that point, the oil companies will come forth with whatever it is that's going to be next. Want to bet?

@@ -830,7 +830,7 @@ Yes, I am, Art. I'm glad to be back.
 Yeah, I'm glad to be back, too. All right. I listen. Before we get back into where you were headed, you were in the Apollo program, so there had to have been times when you and Buzz Aldrin, or you and any other astronaut who did make it into space. Got to sit down and have a few martinis or ten together. Did they ever?
 
 [01:22:36] Dr. Brian O'Leary:  
-Well, that didn't happen to me. I wish it had, of course. And but in a way, maybe it's good because it means I'm being just totally honest. That there really is nothing that I know that they told me. And I did. It's interesting because you know I mentioned just before the break that this group called the Starlight Coalition, which was convened by Lawrence Rockefeller and Stephen Greer,
+Well, that didn't happen to me. I wish it had, of course. And but in a way, maybe it's good because it means I'm being just totally honest. That there really is nothing that I know that they told me. And I did. It's interesting because you know I mentioned just before the break that this group called the Starlight Coalition, which was convened by Laurance Rockefeller and Steven Greer,
 
 [01:22:59] Art Bell:  
 Apollo

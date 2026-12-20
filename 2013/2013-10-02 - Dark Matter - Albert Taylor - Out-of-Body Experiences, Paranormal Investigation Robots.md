@@ -158,7 +158,7 @@ Well, I have two different perspectives. One is my own personal experience, and 
 Sure,
 
 [00:48:45] Albert Taylor:  
-Those white sparklers and shards of it were going off in all directions, and it was brilliant. And I have to say, if I had physical eyes, I would have thought they probably would have been just burned away because it was that brilliant. And the thing about it, though, is that I could sense that it was wasn't just an object. And this is the thing that has never ever happened in any other experience except for this. Is I felt emotionally naked, and what I mean by that is everything that I have ever thought about inside my head, my secrets, any everything throughout my entire life was out on the table in front of this for examination, not for judgment, but for examination and reassessment. So,
+Those white sparklers and shards of it were going off in all directions, and it was brilliant. And I have to say, if I had physical eyes, I would have thought they probably would have been just burned away because it was that brilliant. And the thing about it, though, is that I could sense that it wasn't just an object. And this is the thing that has never ever happened in any other experience except for this. Is I felt emotionally naked, and what I mean by that is everything that I have ever thought about inside my head, my secrets, any everything throughout my entire life was out on the table in front of this for examination, not for judgment, but for examination and reassessment. So,
 
 [00:49:31] Art Bell:  
 So I guess through all this, what you? By the way, we picked up a hum on the phone now. I have no idea why.
