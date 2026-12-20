@@ -512,7 +512,7 @@ Oh yeah, and so we, you know, but it's fairly easy to determine that it's a comp
 Okay, but not clear enough to positively say it's a drone.
 
 [00:45:29] Whitley Strieber:  
-Well, it's something similar to what was photographed over northern California and a few years ago over Alabama. Yeah, it is definitely similar, but we can't say it's exactly the same thing because it's not. It's not clear enough.
+Well, it's something similar to what was photographed over northern California and a few years ago over Alabama. Yeah, it is definitely similar, but we can't say it's exactly the same thing because it's not clear enough.
 
 [00:45:49] Art Bell:  
 All right, we've been dealing with UFO reports in the modern era for 60 years now, abduction reports for 30.
@@ -614,7 +614,7 @@ They're large, complex, weird-looking things. I mean, weird. They don't seem to 
 Could you make a guess at speed?
 
 [00:54:55] Whitley Strieber:  
-No, not fast. 20, 30 miles an hour at most. It was moving very slowly. It was a- it was not in any hurry. It was not in any trouble. It was just moving slowly along. And after that, I thought to myself, "My God, my God, what has gone on in this house over the past few hours?" In some way, I think has to do with that thing and the way it was affecting my mind, and it was simply extraordinary, Art. I want to before I go on. I want to read to you a. This is from the September 23 press release from `breitbart.com` and it's also repeated in the New Scientist magazine. "Parallel universes really do exist, according to a mathematical discovery by Oxford scientists, described by one expert as 'one of the most important developments in the history of science.'"
+No, not fast. 20, 30 miles an hour at most. It was moving very slowly. It was not in any hurry. It was not in any trouble. It was just moving slowly along. And after that, I thought to myself, "My God, my God, what has gone on in this house over the past few hours?" In some way, I think has to do with that thing and the way it was affecting my mind, and it was simply extraordinary, Art. I want to before I go on. I want to read to you a. This is from the September 23 press release from `breitbart.com` and it's also repeated in the New Scientist magazine. "Parallel universes really do exist, according to a mathematical discovery by Oxford scientists, described by one expert as 'one of the most important developments in the history of science.'"
 
 Now this is because this has been a theory, but these mathematicians have narrowed it down to the point they have nailed it down, and they believe that actual physical parallel universes are here now, all around us.
 

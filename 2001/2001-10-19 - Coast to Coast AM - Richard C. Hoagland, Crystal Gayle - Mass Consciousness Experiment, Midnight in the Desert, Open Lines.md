@@ -2319,67 +2319,67 @@ Okay.
 [02:43:08] Art Bell:  
 All right. Right. Thank you very much, and take care. Yeah, it's very much on my mind, and will surely be on my mind and haunt me for a long, long time now. Man, this is going to haunt me. East of the Rockies, you're on the air. Hello.
 
-[02:43:23] Caller 34 (Sunny):  
+[02:43:23] Caller 34 (Tony):  
 Hi, Art.
 
 [02:43:23] Art Bell:  
 Hi,
 
-[02:43:24] Caller 34 (Sunny):  
-Sunny, out in Cincinnati.
+[02:43:24] Caller 34 (Tony):  
+This is Tony out in Cincinnati.
 
 [02:43:25] Art Bell:  
 Yes, sir.
 
-[02:43:26] Caller 34 (Sunny):  
+[02:43:26] Caller 34 (Tony):  
 You're a little cautious. I can understand that. I want to throw something out. Most of the things that happen, if not everything in the universe, can be explained by physics. Correct? For the most part, not everything.
 
 [02:43:37] Art Bell:  
 Supposedly, exactly. Pretty much of everything out there is, according to scientists, can be explained in physics. Yeah.
 
-[02:43:43] Caller 34 (Sunny):  
+[02:43:43] Caller 34 (Tony):  
 Okay. Well, if there is an equal and opposite reaction to every action, if it's a good action, isn't there an equal and opposite negative reaction?
 
 [02:43:52] Art Bell:  
 Well, that's a possibility as well as what you're afraid of. Sir, I had a physicist on from Princeton a couple nights ago.
 
-[02:43:58] Caller 34 (Sunny):  
+[02:43:58] Caller 34 (Tony):  
 Right. I was listening,
 
 [02:44:00] Art Bell:  
 And we discussed. You know, I put it to him about whether he thought the mind could exert influence beyond the boundaries of the physical skin. Right.
 
-[02:44:12] Caller 34 (Sunny):  
+[02:44:12] Caller 34 (Tony):  
 Right.
 
 [02:44:12] Art Bell:  
 And he sort of politely said, "No way. Not only no, but hell no."
 
-[02:44:17] Caller 34 (Sunny):  
+[02:44:17] Caller 34 (Tony):  
 Right, but if it does and this does work, that's a possibility. And I know that that's part of what you're thinking that you know, it can also be a negative as well as a positive. And if there's a positive, you know, I believe a caller said something about there was an earthquake last night.
 
 [02:44:32] Art Bell:  
 Oh yeah, thanks for that.
 
-[02:44:34] Caller 34 (Sunny):  
+[02:44:34] Caller 34 (Tony):  
 Well, yeah, that's what got me on this train of thought that if maybe we got Rush's hearing back, that maybe there was a negative that happened because of this. And I can understand where you're coming from about possibly being afraid.
 
 [02:44:46] Art Bell:  
 Maybe some five-year-old in Bangladesh went deaf. I mean, you know, you can imagine a million different things. I'm just cautious because I don't know. I honestly, bless the god, I don't know. I don't know what this is, what it means, what it can be used for, whether it can be used negatively as well as positively-I suspect it can. What it would mean if we proved this scientifically to the world, and what the world would do with it, and what the consequences of that would be-I am troubled.
 
-[02:45:18] Caller 34 (Sunny):  
+[02:45:18] Caller 34 (Tony):  
 Same here a little bit.
 
 [02:45:19] Art Bell:  
 But I'm also riveted and fascinated at the same time.
 
-[02:45:24] Caller 34 (Sunny):  
+[02:45:24] Caller 34 (Tony):  
 Right. So I just thought I'd throw that out there and see what you thought about that theory.
 
 [02:45:28] Art Bell:  
 I-I appreciate it.
 
-[02:45:30] Caller 34 (Sunny):  
+[02:45:30] Caller 34 (Tony):  
 Okay.
 
 [02:45:30] Art Bell:  

@@ -32,7 +32,7 @@ It was a mutual lies. Everyone knew that there were lies going on, and in some i
 And had they, it would have been all right, perhaps.
 
 [00:07:11] Michael Shedlock:  
-Well, had they, there would have been another problem called hyperinflation or something. But-
+Well, had they, had they, there would have been another problem called hyperinflation or something. But-
 
 [00:07:18] Art Bell:  
 Nothing is forever.

@@ -644,7 +644,13 @@ Bloomington. That's right. Pretty modern town, right?
 It's a pretty modern town. Now there are a couple of people there who are doing things with native people and who are now raising buffalo.
 
 [01:39:53] Art Bell:  
-Yeah, but still, they're not running herds of buffalo. It's not a regular thing.
+Yeah, but still not.
+
+[01:39:54] Caller 3 (Sparrow):  
+They're not running.
+
+[01:39:56] Art Bell:  
+Not herds of buffalo. It's not a regular thing.
 
 [01:39:58] Caller 3 (Sparrow):  
 No, and they were running and they were headed west. So now what in the world?
@@ -1532,7 +1538,7 @@ Four or five hours.
 Four or five hours.
 
 [02:36:42] Art Bell:  
-And you suddenly wake up from this stark, crippling fear and things flashing and going on and off all right, and outside the house, and four or five hours are gone, and you wake up.
+And you suddenly wake up from this stark, crippling fear and things flashing and going on and off all around you and outside the house, and four or five hours are gone, and you wake up.
 
 [02:36:51] Caller 10:  
 Yeah.

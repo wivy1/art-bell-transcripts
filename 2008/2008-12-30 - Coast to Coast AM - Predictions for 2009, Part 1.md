@@ -504,7 +504,7 @@ Yes, yes, you.
 Oh wow! Sorry, I was expecting to get answered.
 
 [00:44:48] Art Bell:  
-No, we're not. During this time, we're not. We're not going to screen any calls. There's no point.
+No, we're not. During this time, we're not going to screen any calls. There's no point.
 
 [00:44:54] Caller 11 (Brian):  
 Oh okay. Well, this is Brian. I'm in the Portland, Oregon area.
