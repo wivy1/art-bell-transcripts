@@ -875,7 +875,7 @@ Now they want to hammer him. It's good point. It's good point. Well, there is a 
 Okay, well, thanks, Art. I just want to let you know that I'm John calling from Milwaukee. On what station is this?
 
 [01:03:35] Art Bell:  
-What station?
+What station is this?
 
 [01:03:36] Caller 3 (John):  
 WTMJ.

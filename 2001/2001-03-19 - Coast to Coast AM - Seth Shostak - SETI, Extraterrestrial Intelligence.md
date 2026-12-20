@@ -2034,7 +2034,7 @@ Well, it's you know 500 megahertz down and you know like 1,500 megahertz up. Yep
 You said something earlier that was obviously very important. You said that we may actually get to the point, and we've progressed toward it, where it's too noisy on Earth to continue the project.
 
 [02:09:30] Seth Shostak:  
-Yeah, that's a possibility. That would you know this is kind of like the battle between offensive and defensive weaponry in the sense that you know every day they throw up a you know almost every day they throw up another satellite so that people will be able to use their cell phones or whatever, and of course that makes the interference environment for us worse. When we were down in the Arecibo, you know, there were certain bands there where we would just see all these signals due to these Iridium satellites. You know, this constellation of satellites that was put up to give everybody worldwide cell-
+Yeah, that's a possibility. That would you know this is kind of like the battle between offensive and defensive weaponry in the sense that you know every day they throw up a you know almost every day they throw up another satellite so that people will be able to use their cell phones or whatever, and of course that makes the interference environment for us worse. When we were down in the Arecibo, you know, there were certain bands there where we would just see all these signals due to these Iridium satellites. You know, there's this constellation of satellites that was put up to give everybody worldwide cell-
 
 [02:10:02] Art Bell:  
 So I suppose you're clapping since the Iridiums are crashing down to Earth.

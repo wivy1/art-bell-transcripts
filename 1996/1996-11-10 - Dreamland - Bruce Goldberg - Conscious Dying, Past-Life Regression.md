@@ -903,10 +903,10 @@ So this this is an example of this wasn't exactly conscious dying, but it's on t
 Only been dead for 12 years.
 
 [00:56:53] Bruce Goldberg:  
-I mean,
+I mean, but up until then?
 
 [00:56:54] Caller 2:  
-But up until then, he didn't. After he seen his father had been his father had been dead for five years.
+He didn't. After he seen his father had been his father had been dead for five years.
 
 [00:57:00] Bruce Goldberg:  
 Yeah,

@@ -608,7 +608,7 @@ That's right, and with more possibilities. You see, a miracle is something which
 Right.
 
 [00:39:16] Ian Xel Lungold:  
-As more and more happens in every given moment, what were once called miracles are more and more probable. Like, for instance, some Japanese scientists just recently accelerated particles past the speed of light. They actually received the particles before they were sent.
+As more and more and more happens in every given moment, what were once called miracles are more and more probable. Like, for instance, some Japanese scientists just recently accelerated particles past the speed of light. They actually received the particles before they were sent.
 
 [00:39:36] Art Bell:  
 Right. That's a miracle. It's a miracle. That's a miracle. Right.
