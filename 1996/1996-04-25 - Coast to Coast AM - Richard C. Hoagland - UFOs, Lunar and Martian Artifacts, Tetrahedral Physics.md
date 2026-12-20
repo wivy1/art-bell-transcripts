@@ -82,7 +82,7 @@ So it's very proactive. We're in the driver's seat. We can control. Remember the
 Sure.
 
 [00:07:45] Richard C. Hoagland:  
-We control all that you see in here. We control the information. Well, we, meaning whoever went with these spacecraft and found it on behalf of the American people, could control the flow of information. And we always thought those of us who'd given this a lot of care and thinking over the years that the most non-threatening way to unveil that the human species is not alone would be to start with a bunch of dead ancient ruins where there isn't a living soul. Nothing can harm only thing that can come back is information.
+We control all that you see in here. We control the information. Well, we, meaning whoever went with these spacecraft and found it on behalf of the American people, could control the flow of information. And we always thought those of us who'd given this a lot of care and thinking over the years that the most non-threatening way to unveil that the human species is not alone would be to start with a bunch of dead ancient ruins where there isn't a living soul. Nothing can harm us. The only thing that can come back is information.
 
 [00:08:18] Art Bell:  
 Just one little kink in that scheme.
@@ -2897,7 +2897,7 @@ Good morning, Art. Good morning, Doctor Hoagland. This is Gary.
 It's not Doctor, but thanks anyway.
 
 [03:01:36] Caller 11 (Gary):  
-Oh, the.
+Oh, good.
 
 [03:01:37] Art Bell:  
 Okay, where are you, sir?

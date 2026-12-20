@@ -1426,7 +1426,7 @@ We're going to see. We're actually going to see ice and snow as far south as Per
 That that certainly will change many patterns, including what can grow and a lot more. Wouldn't it? That that certainly would be a profound change. So that really is a question we're asking tonight. All of this taken into consideration, the ocean currents, the changes in our atmosphere, clearly the changes in our weather. Where do you think it's all leading, and when do you think that it's going to get there? West of the Rockies, you're on the air. Good morning.
 
 [01:50:35] Caller 11:  
-Hi, Art. How you doing?
+Hi, Art. How are you doing?
 
 [01:50:35] Art Bell:  
 I'm doing all right, sir. Welcome.
@@ -1779,7 +1779,7 @@ Hello.
 Yes, sir.
 
 [02:09:09] Caller 18:  
-How you doing this evening, Mister Bell?
+How are you doing this evening, Mister Bell?
 
 [02:09:11] Art Bell:  
 I'm doing all right.

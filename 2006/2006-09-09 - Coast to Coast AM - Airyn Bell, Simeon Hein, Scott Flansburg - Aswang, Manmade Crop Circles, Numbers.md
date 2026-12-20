@@ -1414,7 +1414,7 @@ Did he show you that?
 No. What he would do was percentages. He would take, like, let's say 13% of 100, and that's just a real simple one. He'd just take 10% of 100, that'd be 10% plus a 3. You get the 1% of 100, which would be 1, and then times 3, that'd be 3. So he had that 10 plus a 3, that'd be the 13%. And that was his formula. He taught me to always use 10 as a base, and then if it was an odd one like a 17% or 18%, you can just multiply that times 7 or times 8 or whatever it may be, and you can get the answer that way. And this worked out really easy.
 
 [02:28:20] Scott Flansburg:  
-Yes, and I do division and fractions and percentages and all that, and it's just a reverse multiplication problem for me. I just flip the numbers around and do the math. So it's just in how you ask the question, really, that makes it easier to figure out the percentages. And I know the proper strategies and approaches to a percentage problem that maximize my efficiency.
+Yes, and I do. I do division and fractions and percentages and all that, and it's just a reverse multiplication problem for me. I just flip the numbers around and do the math. So it's just in how you ask the question, really, that makes it easier to figure out the percentages. And I know the proper strategies and approaches to a percentage problem that maximize my efficiency.
 
 [02:28:45] Caller 19:  
 Okay.

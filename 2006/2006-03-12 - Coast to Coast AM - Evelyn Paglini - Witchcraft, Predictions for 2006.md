@@ -2702,7 +2702,7 @@ It is you.
 Yes. Just to save time, I'm 87 years old, and since I was nine, my father died, and I've had death, death, death, including four of my children, my husband, my brother, my uncle, everybody. Why?
 
 [02:24:59] Art Bell:  
-Why, I boy, Evelyn.
+Why? Boy, Evelyn?
 
 [02:25:03] Evelyn Paglini:  
 I would have to talk to her personally, get into her energy. It sounds as if a cycle has been placed upon them. It seems to be generational. It sounds like it's probably more than seventy-five years old, and so therefore.

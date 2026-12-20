@@ -184,7 +184,7 @@ And they recorded the last forty-five minutes. Well, of course, the big question
 Sarah's apartment.
 
 [00:14:42] Richard C. Hoagland:  
-Sarah's apartment. I just kind of naively said, "Sarah, do you know Brian Lamb?" And she says, "Well, of course, he's one of my best friends." And I said, "Why don't you give him a call and find out when he's going to run the press conference?" And I gave her this whole story. So while we're sitting there, Carrie Clark and myself and my cameraman who had come down to photograph last night's event, Sarah McClendon picks up the telephone and calls Brian Lamb, and dictates to his assistant. He was at some meeting, a very lengthy memo. The bottom line was, please call me back. This is important. I want to find out when you're going to run the Hoagland press conference.
+Sarah's apartment. I just kind of naively said, "Sarah, do you know Brian Lamb?" And she says, "Well, of course, he's one of my best friends." And I said, "Why don't you give him a call and find out when he's going to run the press conference?" And I gave her this whole story. So while we're sitting there, Kerry Clark and myself and my cameraman who had come down to photograph last night's event, Sarah McClendon picks up the telephone and calls Brian Lamb, and dictates to his assistant. He was at some meeting, a very lengthy memo. The bottom line was, please call me back. This is important. I want to find out when you're going to run the Hoagland press conference.
 
 [00:15:15] Art Bell:  
 Sure.

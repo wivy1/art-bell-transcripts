@@ -74,7 +74,7 @@ Exactly, and you know we look at this third dimension here, and all of the life 
 Yeah, I'd say that's fair too.
 
 [00:06:51] James Gilliland:  
-Yeah. So anyway, when you understand the superstring theory, what I like the vibrational continuum theory better. But what we do is there's all of these different frequencies, and there's worlds within worlds existing right alongside of us. And the latest physics has, you know, turned us on to this. And you know those frequencies or those beings have bodies, and they have a world that's physical to their frequency. That's just like ours. It's just of a different frequency.
+Yeah. So anyway, when you understand the superstring theory, what I like the vibrational continuum theory better. But what we do is there's all of these different frequencies, and there's worlds within worlds within worlds existing right alongside of us. And the latest physics has, you know, turned us on to this. And you know those frequencies or those beings have bodies, and they have a world that's physical to their frequency. That's just like ours. It's just of a different frequency.
 
 [00:07:26] Art Bell:  
 And it's your contention that you are able to become in tune somehow with this frequency?
@@ -881,7 +881,7 @@ Well, thank you. My approach always is to look at the facts. If the facts start 
 Yes.
 
 [01:04:15] Robert Zimmerman:  
-Yes. Yes. And so I, you know, tonight because we're going to be on the show, I did a little bit of research and I pulled up those reports and I also pulled up the actual data, not the press releases and not the CBS reports, but the actual data.
+Yes. Yes. And so I, you know, tonight because we're going to be on the show, I did a little bit of research and I pulled up those reports and I also pulled up the actual data, the actual data, not the press releases and not the CBS reports, but the actual data.
 
 [01:04:29] Art Bell:  
 Yes.
