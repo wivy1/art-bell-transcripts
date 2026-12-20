@@ -3306,7 +3306,7 @@ Okay. Well, yes, because that that would be the topic for a couple of hours. The
 All right, good Wayne. I'm glad you got to get to that. East of the Rockies, you're on the air with Wayne Green. Hi.
 
 [02:37:13] Caller 24:  
-Hi. Yes. International Radio.
+Hi. Yes. Let me turn off my radio.
 
 [02:37:15] Art Bell:  
 Thank you. And tell us where you're calling from.

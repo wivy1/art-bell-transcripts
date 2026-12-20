@@ -1648,7 +1648,7 @@ No, you know, I'm a little disappointed in in what we'll call the the world of t
 Are you really open to these things, though, or, or are you more of a control freak?
 
 [01:58:12] George Carlin:  
-I'd have to I'd have to say I don't know the answer to that.
+I'd have to say I don't know the answer to that.
 
 [01:58:15] Art Bell:  
 In other words, if something happened, are you more likely to mentally reject it or embrace it?
@@ -1690,7 +1690,7 @@ Well, there's a there's a caveat there.
 Oh, really?
 
 [02:02:57] George Carlin:  
-Well, I spent 20 years with the IRS trying to recover from a bad old tax bill that I had that got worse and worse with penalties and interest, and a little bit worse at the beginning of this cycle with adding. They they disallowed a few other things that I had that I had tried to claim, which weren't horrendously, you know, they weren't really out of line. They were they were invested.
+Well, I spent 20 years with the IRS trying to recover from a bad old tax bill that I had that got worse and worse with penalties and interest, and a little bit worse at the beginning of this cycle with adding. They they disallowed a few other things that I had tried to claim, which weren't horrendously, you know, they weren't really out of line. They were they were invested.
 
 [02:03:22] Art Bell:  
 Millions and millions, huh?
@@ -1882,7 +1882,7 @@ Only time I ever had anything written was when I would be on a variety show in t
 Oh yeah.
 
 [02:21:27] George Carlin:  
-That I've that I've written everything, and that I don't need help. This is a this is a self-contained unit.
+That I've that I've written everything, and that I don't need help. This is a self-contained unit.
 
 [02:21:33] Art Bell:  
 Do you ever wonder? And I ask a lot of famous people about this because Ted Turner once said on a Pinnacle show I saw, and he said, you know, having all this money, having everything, the CNN, the whole thing that I've got, he said at the end of the day, it's all kind of an empty bag. That's what he said. It's kind of an empty bag. He's got so much money, so much everything, it doesn't mean much to him anymore. It's an empty bag.
@@ -1975,7 +1975,7 @@ And that's for good reason, because well, I'll tell you why. Hold on. We'll do a
 Call Art Bell in the Kingdom of Nye from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:28:54] Art Bell:  
-And right now George Carlin is my guest. He'll be back in a moment, and we're going to we're going to do the big payoff here, the plug. So you don't want to miss that. Stay right where you are. All right, here we go again. And George, I know you do have something coming out, something new, something people can get soon. What is it?
+And right now George Carlin is my guest. He'll be back in a moment, and we're going to do the big payoff here, the plug. So you don't want to miss that. Stay right where you are. All right, here we go again. And George, I know you do have something coming out, something new, something people can get soon. What is it?
 
 [02:29:18] George Carlin:  
 Yeah, and by the way, this makes a wonderful First Communion gift.
@@ -2497,7 +2497,7 @@ So, I had a brief history with the NSA, and I was assigned to a detachment calle
 Griffith Force One?
 
 [02:54:59] Caller 14:  
-Yes. There's a there's two of these units, and there's northern, south, and I served in the northern northern group, which is comprised of about 17 people, and a third of them are involved in logistics and communications, and and the others are just basically not even necessarily all comprised of Americans. Some of it is international. There's a lot of a lot of Europeans, especially a lot of Germans. Out of as you know, probably the Germans have an air force base.
+Yes. There's a there's two of these units, and there's northern, south, and I served in the northern northern group, which is comprised of about 17 people, and a third of them are involved in logistics and communications, and and the others are just basically not even necessarily all comprised of Americans. Some of it is international. There's a lot of Europeans, especially a lot of Germans. Out of as you know, probably the Germans have an air force base.
 
 [02:55:35] Art Bell:  
 Well, I know

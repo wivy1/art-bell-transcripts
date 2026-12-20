@@ -405,16 +405,16 @@ Very conservative.
 And and in that sense, Harvard is very conservative, and they're really not the the bastion of creativity and innovation as much as they are the defense of the orthodoxy, and they have a prestige to defend. And you know, the harder they come, the higher they come. The taller they taller they are. They call it. They come. The harder they fall. That's right.
 
 [01:09:09] Art Bell:  
-All right.
+All right. Well, what about Emory?
 
-[01:09:09] Courtney Brown:  
-Well, with Harvard, it's a little like that.
+[01:09:10] Courtney Brown:  
+Harvard, it's a little like that.
 
 [01:09:11] Art Bell:  
-What about Emory? Have you run into any? I run
+What about Emory? Have you run into any?
 
 [01:09:13] Courtney Brown:  
-Into no problems with Emory. I don't know how much of it is because of Emory's long-standing commitment to academic freedom, which really is there, or and and how much of it is due to the fact that my book came out after right after John Mack forced Harvard to make that decision. Plow, Plow, Brown. So it was helped by a variety of different.
+I've run into no problems with Emory. I don't know how much of it is because of Emory's long-standing commitment to academic freedom, which really is there, or and and how much of it is due to the fact that my book came out after right after John Mack forced Harvard to make that decision. Plow, Plow, Brown. So it was helped by a variety of different.
 
 [01:09:33] Art Bell:  
 All right. Let us return now to remote viewing. You were telling us that in order to ensure that there's not a lot of false information flying about in the brains of these viewers, they are are assigned targets by numbers. Now, I can't understand that. Okay. How how would a series so make me understand?
@@ -1050,13 +1050,7 @@ Yeah, the population comes apart. The political systems fall apart. There are ro
 Ahead. Excuse me if I say, "Holy smokes, Doctor!" Hold on, we need to get to the phones, and we'll do that next hour if you're up for it.
 
 [02:06:35] Courtney Brown:  
-I'm up for it, and we should also get to the E.T.s. The book Cosmic Voyage is all about those.
-
-[02:06:39] Art Bell:  
-And believe me, we will.
-
-[02:06:40] Courtney Brown:  
-Bottom line of the whole thing.
+I'm up for it, and we should also get to the E.T.s. The book Cosmic Voyage is all about those, and that's the bottom line of the whole thing.
 
 [02:06:41] Art Bell:  
 Believe me, we will. And if you knew how much what you just said sounds like what Major Dames said. I guess you'd probably start digging.
@@ -1071,7 +1065,7 @@ Well, once again, here I am. My guest is Professor Courtney Brown, and oh my, wh
 Back now to Professor Brown. Professor, suppose somebody were to go to New Mexico with big digging equipment and explosives and test your your your your theory.
 
 [02:09:48] Courtney Brown:  
-Well, let's hope that doesn't happen. You know, if there was actually an attempt to physically extract the Martian base, hopefully the government would get involved. Besides, it is a national park, so that wouldn't be allowed. You see, a national park is a perfect place for such a situation. That's true. There's not many people. It's a low density state. The national park. The only thing they have to worry about is backpackers. Understand that the Martians have a technological ability that's not very far away for us, even figuring out the ETs. Both graves. By the way, we've gone four hours and we haven't even begun to talk about the graves. You won't believe their story. It's extraordinary. The interesting story.
+Well, let's hope that doesn't happen. You know, if there was actually an attempt to physically extract the Martian base, hopefully the government would get involved. Besides, it is a national park, so that wouldn't be allowed. You see, a national park is a perfect place for such a situation. That's true. There's not many people. It's a low density state. The national park. The only thing they have to worry about is backpackers. Understand that the Martians have a technological ability that's not very far away for us, even figuring out the ETs. Both Greys. By the way, we've gone four hours and we haven't even begun to talk about the Greys. You won't believe their story. They have an extraordinary, interesting story.
 
 [02:10:27] Art Bell:  
 It's right on my list.
@@ -1169,7 +1163,13 @@ To suggest nothing. Nothing ever stays constant. So when, so in that sense,
 Yes.
 
 [02:33:00] Courtney Brown:  
-Everything is doomed. The point is, evolution is the only name of the game in town. There is no other game. The reason that the grays are different from humans is that some beings prefer the gray experience to existence over the human experience to existence. And we choose to enter the human realm and to participate in this human realm for a while, till we get tired of it, move on. But the difference is that there is endless variation to existence, and some experiences are different than others. And the grays experience life differently than us. Now, Art, before we run out of time, I just have to say one thing. I'm a very controlled remote viewer in the sense that I'm fully professional. I run a school. Actually, there's a number of people, or a whole bunch of us, running it now. But the point is that in a remote viewing session, I never lose it in the sense of you know any emotions that I get are clearly put in the right spot, and I don't. They don't. They don't affect what I'm doing. But twice I almost lost it. Let me tell you those two experiences. The first was when I remote viewed the future Greys, the result of this genetic project. The Greys found they needed a new experience, a different experience. They didn't want their old genetics. They wanted something brand new. They wanted parts of our genes. They don't want the whole thing. They consider us a dysfunctional species in some regards. No, we are. We're aggressive. We're territorial. We fight. Look at our divorce rate. Look at the way we treat kids. A lot of times, all the homeless people. Well, they don't want our aggression, our hate, our anger, our fear, our territoriality. They don't want that. But they do want the love, the nurturing, the caring, all the good things. And so those are the genes that produce those type of electrochemical responses for love, caring, nurturing, things like that. That they're splicing in slowly but surely into their own genetic framework. And when we have remote viewed the future, the first time I did this, the future of the Grays. When you go to their planet, yes, they have a planet, a future planet. When you go to the planet where they take this race, that literally is our grandchildren. They are our offspring. They're half us.
+Everything is doomed. The point is, evolution is the only name of the game in town. There is no other game. The reason that the grays are different from humans is that some beings prefer the gray experience to existence over the human experience to existence. And we choose to enter the human realm and to participate in this human realm for a while, till we get tired of it, move on. But the difference is that there is endless variation to existence, and some experiences are different than others. And the grays experience life differently than us. Now, Art, before we run out of time, I just have to say one thing. I'm a very controlled remote viewer in the sense that I'm fully professional. I run a school. Actually, there's a number of people, or a whole bunch of us, running it now. But the point is that in a remote viewing session, I never lose it in the sense of you know any emotions that I get are clearly put in the right spot, and I don't. They don't. They don't affect what I'm doing. But twice I almost lost it. Let me tell you those two experiences. The first was when I remote viewed the future Greys, the result of this genetic project. The Greys found they needed a new experience, a different experience. They didn't want their old genetics. They wanted something brand new. They wanted parts of our genes. They don't want the whole thing. They consider us a dysfunctional species in some regards.
+
+[02:34:34] Art Bell:  
+No, we aren't.
+
+[02:34:34] Courtney Brown:  
+We're aggressive. We're territorial. We fight. Look at our divorce rate. Look at the way we treat kids. A lot of times, all the homeless people. Well, they don't want our aggression, our hate, our anger, our fear, our territoriality. They don't want that. But they do want the love, the nurturing, the caring, all the good things. And so those are the genes that produce those type of electrochemical responses for love, caring, nurturing, things like that. That they're splicing in slowly but surely into their own genetic framework. And when we have remote viewed the future, the first time I did this, the future of the Grays. When you go to their planet, yes, they have a planet, a future planet. When you go to the planet where they take this race, that literally is our grandchildren. They are our offspring. They're half us.
 
 [02:35:25] Art Bell:  
 I understand.

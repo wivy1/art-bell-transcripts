@@ -564,7 +564,7 @@ It. I'm not certain. I'm not certain if the two are correlated. All I'm saying i
 Major, what what probability do you assign to this all occurring, as you have suggested it will occur? In other words, is there some probability that a different path can be?
 
 [01:11:56] Edward A. Dames:  
-No, no. The answer is no. I wouldn't be talking on the phone when I speak about PSI TECH studies. I put my company's reputation on the line. Here we just have general and cursory results, and there's no. My signature is not on a report to the public yet, but it's the confidence factors are high enough to tell you that this is what is going to occur. As far as we're concerned in the company, the timelines have not been established. But as far as we're concerned, and we have double checked this, it's too late. There's there is no remedial action.
+No, no. The answer is no. I wouldn't be talking to you on the phone. When I speak about PSI TECH studies, I put my company's reputation on the line. Here we just have general and cursory results, and there's no. My signature is not on a report to the public yet, but it's the confidence factors are high enough to tell you that this is what is going to occur. As far as we're concerned in the company, the timelines have not been established. But as far as we're concerned, and we have double checked this, it's too late. There's there is no remedial action.
 
 [01:12:32] Art Bell:  
 God, what what advice do you give to individuals if somebody called you and said, " All right, I believe you. All this is going to happen. I think you're right. What can I do?

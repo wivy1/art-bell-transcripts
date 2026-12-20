@@ -1761,16 +1761,13 @@ Go ahead.
 Yes, but if they if your family was starving to death?
 
 [01:59:17] Caller 21 (Nick):  
-Yes, I would. You know that-that's the truth. Because I would have to protect my children,
-
-[01:59:22] Art Bell:  
-And
+Yes, I would. You know, that's the truth, because I would have to protect my children.
 
 [01:59:22] Caller 21 (Nick):  
-I'm sure that every father out there would do the same
+And I'm sure that every father out there would do the same for their children.
 
 [01:59:25] Art Bell:  
-For their children. I'm pretty sure too. I've been getting a lot of really good, honest answers like yours this morning, and I appreciate it because it means something. Now, what about the bigger picture? Would you support the United States in a war to obtain energy if we were on our knees?
+I'm pretty sure, too. I've been getting a lot of really good, honest answers like yours this morning, and I appreciate it because it means something. Now, what about the bigger picture? Would you support the United States in a war to obtain energy if we were on our knees?
 
 [01:59:43] Caller 21 (Nick):  
 You know, I have to be honest with this one and say yes too.

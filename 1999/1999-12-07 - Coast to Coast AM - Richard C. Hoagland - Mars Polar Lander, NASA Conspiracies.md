@@ -26,10 +26,10 @@ The good old Travelers Insurance Company station.
 Yeah,
 
 [00:04:55] Richard C. Hoagland:  
-And I mean, I you know whet my whistle and you know cut my teeth early on in this, and I got had a lot of friends in NASA helping at every stage until I began to open doors that you were not supposed to open, such as was there possibly ancient ruins of stuff left on Mars by either us or somebody else, and at that point, an awful lot of those doors-ninety-nine percent of them-closed because we are not supposed to know. In that huge, I mean, I've been at this now twenty, thirty years. I'm beginning to feel a little ancient, and I've seen the best, and I've seen the worst, and this is the worst. Not because we don't know what we're doing technically, but because something is wrong politically. Somebody does not want us to know. Period. End of discussion. Now we're going to discuss for the next four hours details and.
+And I mean, I you know whet my whistle and you know cut my teeth early on in this, and I got had a lot of friends in NASA helping at every stage until I began to open doors that you were not supposed to open, such as was there possibly ancient ruins of stuff left on Mars by either us or somebody else, and at that point, an awful lot of those doors-ninety-nine percent of them-closed because we are not supposed to know. In that huge, I mean, I've been at this now twenty, thirty years. I'm beginning to feel a little ancient, and I've seen the best, and I've seen the worst, and this is the worst. Not because we don't know what we're doing technically, but because something is wrong politically. Somebody does not want us to know. Period. End of discussion.
 
-[00:05:49] Art Bell:  
-I got to tell you that a lot of people, Richard, who have in the past criticized you, have written to me begging to have you on tonight, begging to have you on because they're now saying I give up. Richard must have something. This is just not mathematically coherent.
+[00:05:45] Art Bell:  
+Now we're going to discuss for the next four hours details, and I've got to tell you that a lot of people, Richard, who have in the past criticized you, have written to me begging to have you on tonight, begging to have you on because they're now saying I give up. Richard must have something. This is just not mathematically coherent.
 
 [00:06:09] Richard C. Hoagland:  
 Well, it's also at the wrong end of the curve. Remember, we have something in technology called a learning curve. You know, you go back to the Wright brothers. When you were learning to fly, you fall out of the air a lot because you don't know about aerodynamics, you don't know about wires, you don't know about center of gravity.

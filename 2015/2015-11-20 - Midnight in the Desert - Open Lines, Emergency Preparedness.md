@@ -202,10 +202,10 @@ Wonderful. Ryan in Washington State, by the way. I'm getting your signal good up
 Yes,
 
 [00:23:43] Caller 3 (Ryan):  
-You had an interesting show with Dr. Roger Leir, and I wanted to see if you can comment about. Well, first of
+You had an interesting show with Dr. Roger Leir, and I wanted to see if you can comment about, well, first of all-
 
 [00:23:50] Art Bell:  
-All, I tell you what, sir. I tell you what, we're at a break. I'm going to ask you to hold over, and I'll bring you right back. Okay.
+Sir, I'll tell you what. We're at a break. I'm going to ask you to hold over, and I'll bring you right back. Okay.
 
 [00:23:56] Caller 3 (Ryan):  
 Sounds good.
@@ -244,7 +244,7 @@ Right.
 Yes, he's passed away. You know.
 
 [00:27:26] Caller 3 (Ryan):  
-Yeah, I know. Okay. And, but at the time there wasn't. There it was pretty hectic when you was when you were over there and didn't have much time for follow up. And I was just wondering if you could talk a little bit about Roger Leir and some of the things that he discussed on that show that were some of the things that he discussed on that show included a really incredible UFO sighting that he had shortly before he passed and
+Yeah, I know. Okay. But at the time, it was pretty hectic when you were over there and didn't have much time for follow-up. And I was just wondering if you could talk a little bit about Roger Leir and some of the things that he discussed on that show. Some of the things that he discussed on that show included a really incredible UFO sighting that he had shortly before he passed and
 
 [00:27:58] Art Bell:  
 Well rather than me trying to reconstruct that show you know those were copied by the pirates every single one of them went up there so you can find that and listen to it yourself

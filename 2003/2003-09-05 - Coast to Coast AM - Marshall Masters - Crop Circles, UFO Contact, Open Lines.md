@@ -809,7 +809,7 @@ Oh shit! You felt you would have been probably you you might have been cut up, m
 Exactly, exactly. But I know, I know deep in my heart that there is there is a good, there are good, benevolent races out there which I will make which I will make contact with, which I will go with. But
 
 [01:01:03] Art Bell:  
-Well, the truth of the matter, sir, is when you when you when you when you flash that flashlight, you don't know what's going to come.
+Well, the truth of the matter, sir, is when you flash that flashlight, you don't know what's going to come.
 
 [01:01:10] Caller 4:  
 No, no. But I know how to identify them, and I know I have perception and intuition.

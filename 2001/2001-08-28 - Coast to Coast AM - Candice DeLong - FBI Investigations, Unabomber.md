@@ -310,7 +310,7 @@ Stay right there. We'll be right back. From the high desert. This is Coast to Co
 [00:21:17] Art Bell:  
 This song absolutely haunts me, and I don't know why. But it haunts me in a very pleasant kind of way. So different than anything else he did. Good morning, everybody. This is Coast to Coast AM.
 
-[00:21:32] Maggie:  
+[00:21:32] Maggie (recording):  
 Hello, everybody. From the desert of the sea, this is Maggie. Do you want to take a ride?
 
 [00:21:43] Art Bell:  

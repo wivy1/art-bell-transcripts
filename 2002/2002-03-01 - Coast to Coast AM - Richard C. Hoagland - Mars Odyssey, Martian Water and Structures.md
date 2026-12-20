@@ -1205,7 +1205,7 @@ Right.
 The whole point is that if Mars had this incredible environment that this tidal model now says it had, then the evolution of complex life was almost inevitable. Particularly when you take into account factors that you know we're working on that we haven't published yet, having to do with the hyperdimensional model, which gets to the question of why.
 
 [01:36:21] Art Bell:  
-Sorry, if evolution is an absolute, that it has to occur given certain conditions, which you claim were present on Mars, it would had to, there would definitely would have been life, perhaps intelligent life on Mars. There would have been there would have been enough time.
+Sorry, if evolution is an absolute, that it has to occur given certain conditions, which you claim were present on Mars, it would had to, there would definitely would have been life, perhaps intelligent life on Mars. There would have been enough time.
 
 [01:36:38] Richard C. Hoagland:  
 Yeah, half a billion years, exactly the same amount of time as here. Now, in the paper, we go through the ways that we know they had about that much time, and obviously tonight we can't do this on the air, but it's there if you want to read the paper is available in our latest post, which by the way Mike put a really cute title. He decided to call our post tonight "When We're Right, We're Right."

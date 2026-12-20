@@ -449,7 +449,7 @@ Yes.
 And I went through my generator and refueled it and lubricated it, it was all ready when the power went off from the earthquake. I got lots of reports like that that really gratify me.
 
 [00:29:09] Art Bell:  
-What is what do you what do you see coming? If would you care to make? Is there a prediction that you would make within the window that we're just about to move into? Oh
+What do you see coming? If would you care to make? Is there a prediction that you would make within the window that we're just about to move into? Oh
 
 [00:29:17] Jim Berkland:  
 Sure, Yes. But every window, I have a prediction or one or more.
@@ -1597,7 +1597,7 @@ Oh, I would in fact probably want to visit someplace else for a while.
 Little vacation.
 
 [01:50:49] Jim Berkland:  
-If I lived if I lived a hundred feet away, it wouldn't bother me except I wouldn't want to go up and work on the chimney or something, you know.
+If I lived a hundred feet away, it wouldn't bother me except I wouldn't want to go up and work on the chimney or something, you know.
 
 [01:50:55] Unknown Speaker 7:  
 Mmm.

@@ -101,7 +101,7 @@ Yeah.
 Oh yeah. Now there's actually been some very special research to calibrate the time even more precisely. There's another altered state of consciousness called lucid dreaming. When I describe it, I bet a lot of listeners will realize it.
 
 [00:09:39] Art Bell:  
-Okay, before we leave the actual measurement of this REM state, how are you able to discern that a person is actually dreaming during the entire measured REM period?
+Okay, before we leave, though, before we leave the actual measurement of this REM state, how are you able to discern that a person is actually dreaming during the entire measured REM period?
 
 [00:09:53] Charles T. Tart:  
 You can only make a sort of probabilistic connection here. What it comes down to is you measure a person's brainwaves all through the night. You find a certain brainwave state. It's called stage one. Is also accompanied by rapid eye movements. If you wake people up during that stage one rapid eye movement period, you get reports. I was dreaming eighty, ninety percent of the time.

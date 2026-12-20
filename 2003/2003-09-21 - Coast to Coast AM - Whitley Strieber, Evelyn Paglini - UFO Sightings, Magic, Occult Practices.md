@@ -254,7 +254,7 @@ No,
 And he was wondering if it was, you know, similar here, and and so that was kind of interesting, and in a sort of a blind way, he just put a stamp on a lot of what you just said. It's going nuts down there.
 
 [00:24:58] Whitley Strieber:  
-Ern, before we go on, I want to. People are writing me emails asking where to find this on my website. You know, the news changes every day on the site, and this is not today's news. They need to put British Columbia into the search engine, and the and the the helicopter, the the helicopter we're going to talk about, they need to put the word Brighton into the search engine, and they'll get all of those stories that way. But you know, I did not know until this moment that it's going so big down in Mexico. I knew about the UK. It's big in Canada, in the UK. It's happening across the US. There was even, as I said or alluded to earlier, a police helicopter taping a UFO in in the UK. The jury is in on this stuff, and yet the American media is dead silent. I think it's a I think it's a controlled media. I don't think it's really free anymore in any sense that we used to be. And one of the things that they they don't like to talk about is this. And it could be, of course, that they don't want to talk about it because it's now obvious that they've been laughing about it for years and blowing it off, and that's wrong. They've made a mistake.
+Ern, before we go on, I want to. People are writing me emails asking where to find this on my website. You know, the news changes every day on the site, and this is not today's news. They need to put British Columbia into the search engine, and the and the the helicopter, the the helicopter we're going to talk about, they need to put the word Brighton into the search engine, and they'll get all of those stories that way. But you know, I did not know until this moment that it's going so big down in Mexico. I knew about the UK. It's big in Canada, in the UK. It's happening across the US. There was even, as I said or alluded to earlier, a police helicopter taping a UFO in in the UK. The jury is in on this stuff, and yet the American media is dead silent. I think it's a controlled media. I don't think it's really free anymore in any sense that we used to be. And one of the things that they they don't like to talk about is this. And it could be, of course, that they don't want to talk about it because it's now obvious that they've been laughing about it for years and blowing it off, and that's wrong. They've made a mistake.
 
 [00:26:10] Art Bell:  
 Well, but see, that's the way all news departments treat it, Whitley, if a story like this comes in, it's used as a kicker. I don't care how serious it is. You know, somebody got abducted. They'll forget the burns and the marks and all the rest of it. It's just a kicker story. You know, something to make people laugh at the end of a newscast. That's all.
@@ -354,7 +354,7 @@ I don't know. I mean-
 That, um-
 
 [00:33:47] Whitley Strieber:  
-Maybe it's a, maybe it's a fake. Maybe it's deception.
+Maybe it's a fake. Maybe it's deception.
 
 [00:33:51] Art Bell:  
 Well, now there's a big one.
@@ -2014,7 +2014,7 @@ My name's Tammy, and I'm calling from California.
 Tammy, okay.
 
 [02:17:56] Caller 5 (Tammy):  
-And I have a I have a question, but it kind of has a little bit of a story behind it. Do you want? Would you like me to tell you?
+And I have a question, but it kind of has a little bit of a story behind it. Do you want? Would you like me to tell you?
 
 [02:18:03] Art Bell:  
 Go ahead.
@@ -2430,7 +2430,7 @@ Right. I'm a Reiki master, and I've been I've gotten away from that. Are you fam
 Yes, I am.
 
 [02:40:07] Art Bell:  
-So in other so in other words, it's the it's a play. It's not the place at all. And so that if he lost it when he left that other place, then he lost it because of something that he believed that wasn't necessarily true, and he just lost faith or what?
+So in other words, it's the it's a play. It's not the place at all. And so that if he lost it when he left that other place, then he lost it because of something that he believed that wasn't necessarily true, and he just lost faith or what?
 
 [02:40:21] Evelyn Paglini:  
 He shut down. And so what he has to do is to reconnect. He has to reinforce himself. re-empower himself. Something must have gone on in his life that has made him question himself, and therefore he has shut down his abilities. But he can recap them. That's why I asked if he was proficient in meditation.

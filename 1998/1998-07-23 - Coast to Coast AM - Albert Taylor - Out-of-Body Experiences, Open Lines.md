@@ -1664,7 +1664,7 @@ Hey, I just need to know has your new car been burping lately?
 Has it been what?
 
 [02:16:27] Caller 23:  
-Burping. Did you get a new Trans Am?
+Burping. Didn't you get a new Trans Am?
 
 [02:16:31] Art Bell:  
 Yeah, I have a Firebird, a Trans Am. Yes.
@@ -2636,7 +2636,7 @@ Well, of course not. I mean, you're here on the phone. But when they do, that's 
 But if they let me keep it, I'll take a picture of it.
 
 [02:53:44] Art Bell:  
-Well, you better do. You better do it quick, then. I'll look for it now. When you say you're going to send a photograph, you better do it. Tablet disappeared. Better send it before you disappear. East of the Rockies, you're on the air. Hi.
+Well, you better do it quick, then. I'll look for it now. When you say you're going to send a photograph, you better do it. Tablet disappeared. Better send it before you disappear. East of the Rockies, you're on the air. Hi.
 
 [02:54:00] Caller 35 (John):  
 Yeah, Art.

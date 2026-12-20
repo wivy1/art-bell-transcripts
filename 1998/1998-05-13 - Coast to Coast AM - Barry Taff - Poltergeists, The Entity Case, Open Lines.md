@@ -1469,7 +1469,7 @@ I've seen them. I've seen them. I've seen them open, and I've seen them close, a
 And it just tried to document any of this with video or film, or
 
 [02:28:16] Caller 10:  
-Well, it's happened in times when you weren't prepared. We weren't really prepared for it. Like this is going to sound so crazy. I come from a long line of people with heightened sensibilities, I guess you might call it. And I have seen things, and heard things, and felt things that have just, you know, like that tape that you had with the voice and the fire and everything. It's like I'm shaking thinking about it. Yep. But I've seen things like that.
+Well, it's happened in times when we weren't really prepared for it. Like this is going to sound so crazy. I come from a long line of people with heightened sensibilities, I guess you might call it. And I have seen things, and heard things, and felt things that have just, you know, like that tape that you had with the voice and the fire and everything. It's like I'm shaking thinking about it. Yep. But I've seen things like that.
 
 [02:28:55] Art Bell:  
 All right. Well, thank you, ma'am. Should we proceed to try and scientifically get a grasp on all of this, Doctor Taff? Do you believe?

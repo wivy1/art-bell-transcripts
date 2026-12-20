@@ -2447,7 +2447,7 @@ Oh, well. Look, first of all, I know who you are, and you know that I know who y
 Oh, wait. All right, hold on.
 
 [02:39:41] Art Bell:  
-Even you, even you, have got to turn off your radio. Those are the those are the rules. And well,
+Even you, even you, have got to turn off your radio. Those are the rules. And well,
 
 [02:39:47] Caller 25 (J.C.):  
 Quit bossing me around and let me get my word in edgewise.
@@ -2836,7 +2836,7 @@ Uh huh.
 And they have people should know that they do have lovely pet cemeteries around, and you can put put them there, and then you wouldn't have to worry about the rendering.
 
 [02:54:09] Art Bell:  
-Well, that's exactly right, and you can be you can be sure of one thing: the next time something happens to one of my pets, I am not going to leave it with a vet.
+Well, that's exactly right, and you can be sure of one thing: the next time something happens to one of my pets, I am not going to leave it with a vet.
 
 [02:54:21] Caller 27 (Maria):  
 Definitely. And the other thing I wanted to tell you, I I belong to the Unity Church, and it's down in Venice. But we have been adopted by a kitten. He's adopted our church, and he he's.
@@ -3142,7 +3142,7 @@ Mm.
 They would be somewhat more discreet and go out into the middle of the desert.
 
 [03:11:01] Caller 30 (Morris):  
-Not necessarily. The best kept, the best kept secret sometimes is right in front of your face.
+Not necessarily. The best kept secret sometimes is right in front of your face.
 
 [03:11:08] Art Bell:  
 Hiding in plain sight.
@@ -3294,7 +3294,7 @@ No. No. I was what I couldn't. What I can't understand is all my life I was born
 No, you're the first one. but I would imagine if the planet had an aura, which I wasn't aware of, that it would be at the very least right now getting a bit jagged.
 
 [03:17:33] Caller 31:  
-It is. It's not the normal waviness of it. You know how you know how an aurora is, the waviness of the aurora.
+It is. It's not the normal waviness of it. You know how an aurora is, the waviness of the aurora.
 
 [03:17:42] Art Bell:  
 Life on on this planet, my dear, is becoming a little jagged.

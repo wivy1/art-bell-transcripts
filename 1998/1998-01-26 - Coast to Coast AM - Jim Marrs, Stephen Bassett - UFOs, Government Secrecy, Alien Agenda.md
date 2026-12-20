@@ -857,7 +857,7 @@ All right, back now to Jim Marrs, and you looked, you studied President Kennedy 
 It's in my book, Alien Agenda. Yes, sir. I got a little section called JFK, Marilyn, and the UFOs. Marilyn and the UFOs. Yep, I have in my possession a copy of what appears to be a CIA report in the summer of 1962, and it was a telephone wiretap between the famous reporter Dorothy Kilgallen and a friend of hers in Hollywood. And the friend of hers was telling her that Marilyn Monroe was causing quite a stink, and felt like she'd been jilted by the Kennedys, and was threatening to hold a press conference and go public with some secrets. And the very first secret listed was the fact that she said Kennedy had told her he had been taken to a secret base and shown things from space.
 
 [01:47:14] Art Bell:  
-So
+So he knew a lot.
 
 [01:47:15] Jim Marrs:  
 He knew a lot. I also quote in there a man by the name of Bill Holden, who was a steward aboard Air Force One, and he quotes Kennedy as saying, "In the summer of 1963, they were in Europe. You know, remember when he made his trip over there and made the famous 'Ich bin ein Berliner' speech? Of course. And they said there was a UFO conference taking place in Bonn, Germany, and so there was something about it in the newspapers. And he said Kennedy was pretty approachable, and he said, 'Mr. President,' he said, 'Yeah, what do you think about UFOs?' Something to that effect. And he said Kennedy got serious, thought a minute, and said, and this was his quote, and this is intriguing to me, and I'm sure it will be to you. Kennedy said, 'I would like to tell the people about the alien situation, but my hands are tied.'"

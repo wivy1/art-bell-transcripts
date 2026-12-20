@@ -979,7 +979,7 @@ Yeah, and one moral ethic different from our own. Well, it sounds to me like you
 Well, that's interesting. I was actually talking about that with somebody today, and so the result was that for the first time in my life, the concept of the Borg came into my mind. And for the listeners who don't know what that is, it's something in Star Trek. The Borg is a is essentially a creature with many different bodies, and it seeks to assimilate other species into its system and to make them all part of it, so that everybody loses their individuality and it all becomes part of the Borg. However, in this particular case, what I think we're dealing with is something that is not aggressive in that particular way. Again, if it was aggressive in that way, we would be part of the Borg now. The way in which it's been aggressive has been in apparently going after the physical and genetic material that we possess. That's where it's been much more aggressive than going after us.
 
 [01:09:35] Art Bell:  
-A lot of a lot of our mainstream media is rather Borg-like now.
+A lot of our mainstream media is rather Borg-like now.
 
 [01:09:39] Whitley Strieber:  
 Yeah, maybe they've been Borged, but they're getting a little Borging. In fact. I'm gonna get shot for that.

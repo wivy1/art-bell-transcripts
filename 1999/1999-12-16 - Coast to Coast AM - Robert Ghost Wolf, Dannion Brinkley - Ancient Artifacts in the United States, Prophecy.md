@@ -65,7 +65,13 @@ I hate it when you tell me that kind of stuff. And you got I hate it when you're
 Well, I've given up on trying to change you, Dan. There's no way. No way. You're unchangeable.
 
 [00:04:18] Dannion Brinkley:  
-Same thing they say about you, aren't I? I know. I bet you this. There's a bunch of unchanging going to happen to both of us with this stuff, Robert Stewart.
+Same thing they say about you, Art.
+
+[00:04:21] Art Bell:  
+I know.
+
+[00:04:22] Dannion Brinkley:  
+I bet you this. There's a bunch of unchanging going to happen to both of us with this stuff Robert's doing.
 
 [00:04:28] Art Bell:  
 All right, let's get down to it. My God, Robert, what have you found?

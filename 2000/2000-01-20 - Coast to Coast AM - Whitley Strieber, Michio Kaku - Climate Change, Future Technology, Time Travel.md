@@ -273,7 +273,7 @@ Right. Well, I think there's going to be a shakeout, and I think certain people 
 You don't think we'll go through another cycle where we take people like yourself, intellectuals, and put them up on pieces of wood and burn them? Do you?
 
 [00:26:09] Michio Kaku:  
-No, I don't think so. Because I think with cyberspace creates wealth, and I think every nation knows this. I was in I was in Beijing just two months ago.
+No, I don't think so. Because I think with cyberspace creates wealth, and I think every nation knows this. I was in Beijing just two months ago.
 
 [00:26:19] Art Bell:  
 Yes.
@@ -483,7 +483,7 @@ Then, then will you? Is do you believe it will be possible one day to have? And 
 I think that eventually we will have silicon consciousness, and this is of course on a timescale now, maybe seventy to one hundred years.
 
 [00:37:55] Michio Kaku:  
-Huh. But we won't have human consciousness. We will have some kind of silicon molecular consciousness that will be different from ours, but it will be very close. They probably will be self-aware, and I think we should be very careful to have one of our hands on their plug when this happens, so that we can unplug them if they get too, if they get too arrogant.
+Huh. But we won't have human consciousness. We will have some kind of silicon molecular consciousness that will be different from ours, but it will be very close. They probably will be self-aware, and I think we should be very careful to have one of our hands on their plug when this happens, so that we can unplug them if they get too arrogant.
 
 [00:38:16] Art Bell:  
 Well, I wouldn't I wouldn't place any bets on that one because you know what you can't unplug the internet.
@@ -692,7 +692,7 @@ This would be just like one little pea, just one little. No,
 What you described as planets being tossed hither and yon, and the Earth doing this and that, basically, it would if it got close enough, it would simply, it would simply extinguish all life, wouldn't it?
 
 [00:53:01] Michio Kaku:  
-That's right. The Earth would be incompatible with life because of the fact that it would put stresses on the crust of the Earth. The oceans would some of the some of the water would literally fly into the air.
+That's right. The Earth would be incompatible with life because of the fact that it would put stresses on the crust of the Earth. The oceans would some of the water would literally fly into the air.
 
 [00:53:11] Art Bell:  
 Ah.
@@ -798,7 +798,7 @@ Intelligent life? Okay, I think that yes, I think that we'll probably have a few
 Yes.
 
 [00:59:26] Michio Kaku:  
-And if just one, if just one type two civilization were to emerge, it eventually would become type three, and populate the galaxy. And the sad thing is that we're probably too primitive to even know the fact that there's a type three civilization in our backyard.
+And if just one type two civilization were to emerge, it eventually would become type three, and populate the galaxy. And the sad thing is that we're probably too primitive to even know the fact that there's a type three civilization in our backyard.
 
 [00:59:41] Art Bell:  
 Well, how how would a type two, for example, which could travel to us, though I don't know that we've seen them yet, how would they perceive us? Would they even consider us beyond as we consider an ant? Would they be that far ahead, or would we have? Do you think we would be of some intellectual interest to them?
@@ -1408,7 +1408,7 @@ Right. So that was not a very flattering portrayal of scientists in that
 Movie. All right. Here's something that should concern us today. We all talk about the weather, apparent climate change that's underway right now. Obviously, there would be thinking about efforts to remediate the change or even control the weather. Do you suppose that's going on right now, or will be shortly?
 
 [01:50:05] Michio Kaku:  
-Well, a Type One civilization, by definition, could control or manipulate the weather because they control planetary forces. But we are maybe a hundred years away from attaining Type One status. You can you can just do the math on a sheet on a sheet of paper. We don't have the energy output to do that, which means that we're going to be at the mercy we're going to be at the mercy of a lot of climate change into the next decade without the ability to change it.
+Well, a Type One civilization, by definition, could control or manipulate the weather because they control planetary forces. But we are maybe a hundred years away from attaining Type One status. You can just do the math on a sheet of paper. We don't have the energy output to do that, which means that we're going to be at the mercy of a lot of climate change into the next decade without the ability to change it.
 
 [01:50:34] Art Bell:  
 There's an interesting Air Force website where they actually claim we will own the weather.

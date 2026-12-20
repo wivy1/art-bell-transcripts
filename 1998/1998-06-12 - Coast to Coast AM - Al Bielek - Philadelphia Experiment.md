@@ -902,10 +902,16 @@ So what did they do?
 They could see through binoculars that there were serious problems. They sent a boarding party. First, they tried to raise someone on the radio. They got no one. Then they sent a boarding party to literally board the ship, and they did, and they found the two sailors buried in the steel deck, nearly dead. They found two more in the bulkhead as they had described, and of course the fifth man with his hand and wrist buried in the steel. And in you, they left the dead and dying there. The man was still alive. They cut his hand off, and he lived. The others were milling around on the deck, wound up in the funny forms. They had another problem, of course, where some of them were fading in and out of our reality, which created a very serious problem. Nothing like this had ever happened before. How do you handle it? And this gave rise to some of the stories about the sailors who were still intact and at least partially sane, laying on of hands to try and stabilize their shipmates. This resulted in the design and development of special hardware to stabilize these guys in this reality. A project which involved several well-known scientists, which took about six months to solve. But they did finally stabilize those guys. The others, there were some that disappeared by jumping overboard, and of course some who were just essentially dead.
 
 [01:09:25] Art Bell:  
-Now there were some who went overboard, were simply never heard from again anywhere, anytime.
+Now there were some who went overboard, who were simply never heard from again anywhere, anytime?
 
 [01:09:31] Al Bielek:  
-Up to my knowledge, there were rumors. I knew a two that jumped overboard and he disintegrated and disappeared. There were actually four who jumped overboard, other than Duncan and myself, and nothing has ever been heard I presume that. What do you do? Why do you presume that? Because when you jumped overboard, this is even a paradox. We do not understand why we survived, and the others did not. This is an unknown we've never solved.
+Not to our knowledge. There were rumors. I knew of two that jumped overboard, and they disintegrated and disappeared. There were actually four who jumped overboard, other than Duncan and myself, and nothing has ever been heard of them. I presume that—
+
+[01:09:47] Art Bell:  
+What do you—why do you presume that?
+
+[01:09:48] Al Bielek:  
+Because when you jumped overboard—this is even a paradox. We do not understand why we survived, and the others did not. This is an unknown we've never solved.
 
 [01:10:00] Art Bell:  
 And we had. I had heard from many sources that there were many who ended up in psychiatric institutions.

@@ -1850,7 +1850,7 @@ Yeah, I mean, you know, you remember the Exorcist. Remember how the thing sort o
 I remember very well. Thank you.
 
 [02:20:40] Neal Sibley:  
-Yeah, so you know, I you know I was what you know you can understand where I'm coming from.
+Yeah, so you know, I was what you know you can understand where I'm coming from.
 
 [02:20:45] Art Bell:  
 Yes.

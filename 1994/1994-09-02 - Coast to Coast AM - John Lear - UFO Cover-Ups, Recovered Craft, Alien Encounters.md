@@ -46,7 +46,7 @@ Yeah, it really did with the Ken Arnold sighting. But now there's been a lot tha
 Well, I'm not familiar with the Arnold sighting.
 
 [00:07:34] John Lear:  
-Well, the Ken Arnold sightings was when he saw those nine discs flying through the air. He was out on a search and rescue mission, and he saw these discs. And when he landed, the reporters wanted to know what he saw, and he said, "Well, they looked kind of like saucers." And that was the that was the first coining of the term flying saucers.
+Well, the Ken Arnold sightings was when he saw those nine discs flying through the air. He was out on a search and rescue mission, and he saw these discs. And when he landed, the reporters wanted to know what he saw, and he said, "Well, they looked kind of like saucers." And that was the first coining of the term flying saucers.
 
 [00:07:55] Art Bell:  
 Ah.
@@ -174,7 +174,7 @@ One of the interesting things here is in 1972, the only civilian that I know tha
 No, I didn't. I didn't know that.
 
 [00:19:51] John Lear:  
-In upstate New York, his house was built in the shape in the shape of a saucer, and he called it the mothership. Anyway, a conversation with Nixon. He said, "You know, was any chance of getting to see the bodies?" And Nixon said, "Yeah, sure." They finished their golf game. They went over and got in the presidential helicopter, and they went to Homestead Air Force Base, which was right near the where they were playing and golf and he was shown the bodies.
+In upstate New York, his house was built in the shape of a saucer, and he called it the mothership. Anyway, a conversation with Nixon. He said, "You know, was any chance of getting to see the bodies?" And Nixon said, "Yeah, sure." They finished their golf game. They went over and got in the presidential helicopter, and they went to Homestead Air Force Base, which was right near the where they were playing and golf and he was shown the bodies.
 
 [00:20:20] John Lear:  
 The reason we know this story is
@@ -319,7 +319,7 @@ The captain, who was petrified, ran, got back in his jeep and went back to the b
 No. In 1957, John, you say there was the prohibition of the word "space" in the media
 
 [00:30:08] John Lear:  
-For about ten months. The media was not allowed to use the word "space" in any of their in any of their stories. Why? And that was they were just where they didn't want the public to be thinking or be aware about anything in space. This was before Sputnik had gone up, and they were- You have to understand at that time the government was just petrified about this whole thing with human mutilations and saucers crashing all over the place, and they didn't want the public thinking about the possibility of anything other than terrestrial stuff,
+For about ten months. The media was not allowed to use the word "space" in any of their stories. Why? And that was they were just where they didn't want the public to be thinking or be aware about anything in space. This was before Sputnik had gone up, and they were- You have to understand at that time the government was just petrified about this whole thing with human mutilations and saucers crashing all over the place, and they didn't want the public thinking about the possibility of anything other than terrestrial stuff,
 
 [00:30:47] Art Bell:  
 John. While we're on the subject of mutilations, Linda Moulton Howe, who does this show with me on Sunday called Dreamland, concentrates a lot on animal mutilations.

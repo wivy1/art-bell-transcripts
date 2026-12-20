@@ -137,7 +137,7 @@ That'll do. All right, so let's find out then. How in the world do we get from t
 [00:13:11] Michael H. Brown:  
 Well, in nineteen- I was born a Catholic. I fell away from the faith, I guess, around late junior high, in junior high school and high school. Certainly in college, even though I went to a Jesuit university in New York City, and for years afterwards, I was in, I guess you'd call it, the- that fast track in the Upper East Side of Manhattan, and with no time certainly for, for Sunday Mass or anything of the sort, which was kind of considered superstition.
 
-But in 1983, in the middle of writing that mafia book, by the way, I had a I had a series of experiences that, to me, indicated that there was actually a a force of evil in the world. Not just- I used to think, I think a lot of us think of evil as a generic term, something that means negative, people who do what's not right, criminals and so forth. But, you know, to think in terms of actual evil force, a devil, real, real evil-
+But in 1983, in the middle of writing that mafia book, by the way, I had a series of experiences that, to me, indicated that there was actually a a force of evil in the world. Not just- I used to think, I think a lot of us think of evil as a generic term, something that means negative, people who do what's not right, criminals and so forth. But, you know, to think in terms of actual evil force, a devil, real, real evil-
 
 [00:14:15] Art Bell:  
 The devil.
@@ -236,7 +236,7 @@ All right, I do a program on that kind of thing, Michael. It's called Dreamland,
 [00:23:28] Michael H. Brown:  
 Well, not all of it. I mean, for for instance, you take the near-death experiences that you just alluded to, without relating to any one researcher. I think there are some cases that are extremely interesting and very valid and very uplifting and very true.
 
-We have to be careful, Art. I mean, I I know I know parapsychology inside out. I mean, I I was to Mind Science Foundation. I I interviewed J. B. Rhine, who coined the expression ESP. You know, I mean, I I used to investigate scientific experiments with this stuff and wrote a book about it. And I, I understand that a lot of a lot of it is valid, but a lot of it can get into occultism, and that degenerates very quickly into New Age and witchcraft and all of these other things that you have to be very careful about.
+We have to be careful, Art. I mean, I I know I know parapsychology inside out. I mean, I I was to Mind Science Foundation. I I interviewed J. B. Rhine, who coined the expression ESP. You know, I mean, I I used to investigate scientific experiments with this stuff and wrote a book about it. And I, I understand that a lot of it is valid, but a lot of it can get into occultism, and that degenerates very quickly into New Age and witchcraft and all of these other things that you have to be very careful about.
 
 [00:24:21] Art Bell:  
 Here's a very good- we'll get to that. A very good question for you. If I were to ask you, what is the best evidence that there really, really is a God? What would you say?
@@ -312,7 +312,7 @@ Last night, for example, on this program, Michael, we had caller after caller fr
 [00:30:30] Michael H. Brown:  
 Mm-hmm. Sure. And of course, New Orleans is also a great center of voodoo.
 
-There's these manifestations. I even look at things like the what we're seeing with the legal system and the O.J. Simpson case, that sounds nearly trite, but it's not trite. It's a very, it's a very major thing going on right now.
+There's these manifestations. I even look at things like the what we're seeing with the legal system and the O.J. Simpson case, that sounds nearly trite, but it's not trite. It's a very major thing going on right now.
 
 We're starting to see just how wayward our society has become, and I think, quite frankly, that that when people say, "Well, what what are these prophecies about? What's going to come?" I say that first of all, they're starting to materialize before our eyes. We are already seeing the precursors of events that will probably occur, and I think California right now is the center of of this activity.
 
@@ -423,7 +423,7 @@ A disc?
 [00:39:41] Michael H. Brown:  
 Like a disc that, not a UFO or anything, but just something that seemed to be shielding shielding the sunlight, so you could stare at the sun for ten minutes without blinking, and without seeing sunspots. And and instead of sunspots, at one point in association with Medjugorje, I saw these reddish, purplish hearts floating across my field of vision. And and just the we I saw other aerial phenomena while I was there, not UFOs, but rather more like the signs and wonders described in the New Testament.
 
-And I think really the most impressive the most impressive thing was just this feeling in your heart of of peace. Here you are in the stony hinterlands of of Yugoslavia, with nothing around, with no pools, with no TV, with no air conditioning. A lot of times, with no heat if you're there during a cold month, and you didn't want to leave. And a peasant village that's right out of pre-World War II. And I mean, where people still used horse and buggy or horses to cart around their firewood.
+And I think really the most impressive thing was just this feeling in your heart of of peace. Here you are in the stony hinterlands of of Yugoslavia, with nothing around, with no pools, with no TV, with no air conditioning. A lot of times, with no heat if you're there during a cold month, and you didn't want to leave. And a peasant village that's right out of pre-World War II. And I mean, where people still used horse and buggy or horses to cart around their firewood.
 
 [00:40:50] Art Bell:  
 When you ask yourself, "Did I really see this, or did I see what I wanted to see?" How do you how do you answer it?

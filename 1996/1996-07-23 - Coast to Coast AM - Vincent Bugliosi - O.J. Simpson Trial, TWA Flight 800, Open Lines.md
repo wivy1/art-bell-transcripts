@@ -454,7 +454,7 @@ I'm trying. I'm doing my best, by the way, in the book, not not intentionally, b
 Preempt.
 
 [00:56:51] Vincent Bugliosi:  
-You preempt. That's the exact word. You put it on yourself. You put it behind you. It becomes a dead issue. The Fuhrman tapes don't even surface. If they did, they wouldn't have even been admissible because they wouldn't be impeaching anything. Not only didn't the prosecutors do that art, but then they compounded the problem when the defense brought in all of this evidence. Instead of trying to mitigate the damage, they joined in the vilification of Fuhrman. Here's Marcia Clark talking to the jury in final summation. He said, "Do we wish this man did not exist on the face of this planet?" Answer: Yes.
+You preempt. That's the exact word. You put it on yourself. You put it behind you. It becomes a dead issue. The Fuhrman tapes don't even surface. If they did, they wouldn't have even been admissible because they wouldn't be impeaching anything. Not only did the prosecutors do that, Art, but then they compounded the problem when the defense brought in all of this evidence. Instead of trying to mitigate the damage, they joined in the vilification of Fuhrman. Here's Marcia Clark talking to the jury in final summation. He said, "Do we wish this man did not exist on the face of this planet?" Answer: Yes.
 
 [00:57:20] Art Bell:  
 Yes.
@@ -2471,7 +2471,7 @@ Actually, yeah. I'm sorry.
 We don't screen calls.
 
 [02:53:22] Caller 30 (Sean):  
-Oh wow! I did not know that. That's the first time I've talked to you. Actually, I've listened to your show before, but I've
+Oh wow! I did not know that. That's the first time I've talked to you. Actually, I've listened to your show before, but I've never-
 
 [02:53:26] Art Bell:  
 No. You're on the air. I mean, everybody goes directly on the air. If I answer the phone, that's it, baby. You're on.

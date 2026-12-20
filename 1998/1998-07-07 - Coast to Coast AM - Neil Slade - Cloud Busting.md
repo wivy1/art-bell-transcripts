@@ -326,7 +326,7 @@ And what does he say is going to happen?
 Oh, he says a lot of things. Actually, he keeps like a daily diary, and he has these books out in these volumes.
 
 [00:24:48] Art Bell:  
-Why? May I give me an example?
+Why don't you give me an example?
 
 [00:24:50] Caller 5 (Bob):  
 Okay. Well, he talks about like the stock market crash to come in the future. He talks about famine that's going to be coming soon. He talks about weather problems. He talks about hurricanes, tornadoes, earthquakes, etc., etc.

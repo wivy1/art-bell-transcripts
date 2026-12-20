@@ -1063,7 +1063,7 @@ This is the only reason you know we can really rationalize why you would hear a 
 [01:35:06] Art Bell:  
 Okay, here we go.
 
-[01:35:08] EVP recording:  
+[01:35:08] Unknown Speaker 1 (recording):  
 And we all know that I was complaining it was cold, and I looked into me about one.
 
 [01:35:24] Art Bell:  

@@ -322,7 +322,7 @@ It is. It's a mystery to me, Art. The media is looking for the 10-second sound b
 They are.
 
 [00:26:33] Ronald Klatz:  
-But the U.S. media, it's- They- I think they assume that the American public really just can't- doesn't have the mental horsepower for it, and I disagree very strongly. I know you do as well.
+But the U.S. media, it's- They- I think they assume that the American public really just doesn't have the mental horsepower for it, and I disagree very strongly. I know you do as well.
 
 [00:26:45] Art Bell:  
 It would also be possible to produce, as Dr. Seed is intent on doing, an actual clone of yourself. Now, if you were to do that, and if we were to- able to, in effect, download the information in one brain to another brain, then you have one form of immortality, and you also have a terrible problem ethically and moral- with morals.

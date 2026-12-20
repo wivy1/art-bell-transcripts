@@ -207,7 +207,7 @@ Ho ho! No kidding.
 And it is by Element Books, and it will be distributed by Penguin. And tomorrow I embark on a five-city tour to introduce this book, and it is something I've wanted to do for these seven years because about 60% of my original manuscript, which I wrote in 1986 for Nostradamus and the Revelations, was was considered basically too hot to handle by the publisher at that time. And since that time, a lot of what I said that didn't get into that book has been more pertinent to the mid-'90s than it was in the mid-'80s. And so I have reissued all of that.
 
 [00:32:53] Art Bell:  
-Give us give us a give us a little preview. That sounds too good to let go. Too hot to handle. What was too hot to handle, and what's in there that we should know about?
+Give us a little preview. That sounds too good to let go. Too hot to handle. What was too hot to handle, and what's in there that we should know about?
 
 [00:33:01] John Hogue:  
 Nuclear terrorism as a major threat to a civilian reactor in southwestern Europe around April of 1996 and July of 1999.
@@ -900,7 +900,7 @@ Simi Valley, California.
 Okay.
 
 [02:09:38] Caller 3:  
-I've got a- I've got a problem with Nostradamus' claim of the Antichrist and Armageddon. I'd like to comment on.
+I've got a problem with Nostradamus' claim of the Antichrist and Armageddon. I'd like to comment on.
 
 [02:09:48] Art Bell:  
 Go ahead.

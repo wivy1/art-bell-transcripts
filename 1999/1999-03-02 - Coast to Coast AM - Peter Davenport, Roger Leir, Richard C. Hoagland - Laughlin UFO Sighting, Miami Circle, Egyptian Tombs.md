@@ -42,7 +42,7 @@ In Laughlin, Nevada. Now, the last place one would expect to have a UFO sighting
 We certainly did, Art, and it was more than just an ordinary UFO sighting to me. As you know, I probably came aboard this subject as sort of the consummate scientific skeptic. Did a couple of things, wrote a few articles, medical researcher, and then started doing surgery for the removal of implants. Wound up writing a book, The Aliens and the Scalpel: Scientific Proof of Extraterrestrial Implants in Humans. And I had a couple of sightings, which you know about previously. And incidentally, those sightings were pretty exciting in themselves. But what we learned afterwards sort of indicated that they may be craft that you know belongs to us in some sort or black budget developed secret craft. I think you got that opinion too, didn't you, Art?
 
 [00:07:31] Art Bell:  
-You mean what you saw in Los Angeles?
+You mean what you saw in Laughlin?
 
 [00:07:34] Roger Leir:  
 No, what we saw, what I've seen previous, like the fireball that we saw over the freeway and the disc over Rocketdyne.

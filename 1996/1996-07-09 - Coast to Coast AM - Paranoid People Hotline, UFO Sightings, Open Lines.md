@@ -123,7 +123,7 @@ Pardon me.
 You saw what happened in the White House in ID four, right?
 
 [00:27:25] Caller 1 (Jim):  
-I haven't seen it yet, but I want to see it.
+I haven't seen it yet, but I don't want to see it.
 
 [00:27:27] Art Bell:  
 Well, I know, but you've seen the trailers on TV where the White House blows up.
@@ -3093,7 +3093,7 @@ Turn off your radio.
 Turn off your radio. Yeah.
 
 [02:16:18] Caller 40:  
-What is your sponsor for you more?
+What is your sense of humor?
 
 [02:16:21] Art Bell:  
 Well, on that subject, I don't have one.

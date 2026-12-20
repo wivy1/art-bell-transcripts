@@ -1910,11 +1910,8 @@ Yes,
 [02:32:36] Caller 20:  
 Well then you should be able to remote view the winner of the Super Bowl right now because there's no way you can make any money on it. That would be a very good question for Ingo Swann.
 
-[02:32:45] Art Bell:  
-Remote
-
-[02:32:46] Caller 20:  
-View the Super Bowl, the winner of the Super Bowl, like right now.
+[02:32:45] Caller 20:  
+Remote view the Super Bowl, the winner of the Super Bowl, like right now.
 
 [02:32:50] Art Bell:  
 Which one for for next year?

@@ -950,10 +950,10 @@ Oh no, sir, I'm admiring that you're carrying on.
 Yes. So anyway, I'm monitoring texts that I'm getting on the event on a regular basis here. So, you think that there would be nations capable of this kind of attack, specifically, say, North Korea? You know, there was a wonderful. The old days were wonderful when there was us, there was a Soviet Union, there was mutual assured destruction, and that kept us all safe and alive and well, right?
 
 [01:26:22] William R. Forstchen:  
-One of the greatest acronyms ever: mutual assured destruction. Mad. If you nuke us, we nuke you. Nobody wins, so why bother? But we're facing opponents today that have an apocalyptic vision. If we EMP you, even if we trigger a global war, we will have fulfilled prophecies that we believe in, that will bring about the end times, the return of the Twelfth Imam, or in the case of ISIS, bizarrely their belief that Jesus Christ will appear on their side for the final battle, or a psychotic nut job running a third-rate country, North Korea, who might do it for the hell of it simply because he can have boasting rights, I took America down. That's a bizarre world to be in compared to the face-off with the Soviets in the 50s, 60s,
+One of the greatest acronyms ever: mutual assured destruction. Mad. If you nuke us, we nuke you. Nobody wins, so why bother? But we're facing opponents today that have an apocalyptic vision. If we EMP you, even if we trigger a global war, we will have fulfilled prophecies that we believe in, that will bring about the end times, the return of the Twelfth Imam, or in the case of ISIS, bizarrely their belief that Jesus Christ will appear on their side for the final battle, or a psychotic nut job running a third-rate country, North Korea, who might do it for the hell of it simply because he can have boasting rights, I took America down. That's a bizarre world to be in compared to the face-off with the Soviets in the 50s, 60s, and 70s and 80s.
 
 [01:27:19] Art Bell:  
-And 70s and 80s. Professor, I'm going to have to ask you to stand by for a moment again. I'm really sorry about this.
+Professor, I'm going to have to ask you to stand by for a moment again. I'm really sorry about this.
 
 [01:27:29] William R. Forstchen:  
 No, I want you to be safe and your family.

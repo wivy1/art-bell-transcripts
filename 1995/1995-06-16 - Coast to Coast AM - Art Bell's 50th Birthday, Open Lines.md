@@ -2167,7 +2167,7 @@ Oh yes, you ought to ask him about it.
 It was an awfully nice message from Ross.
 
 [02:08:07] Caller 29:  
-Well, I want to put in a plug in. I got one of the last of the Mohikan XLTs Ute Dem Bearcat, and I'll tell you what, I it was one of the last of the last scanners. They're gone.
+Well, I want to put in a plug in. I got one of the last of the Mohikan XLTs Ute Dem Bearcat, and I'll tell you what, I it was one of the last scanners. They're gone.
 
 [02:08:20] Art Bell:  
 Yeah, I know it. I know it.

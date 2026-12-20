@@ -970,7 +970,7 @@ Absolutely, referring to Dr. Steven Greer.
 And yeah, I've been complaining about that all week.
 
 [01:48:39] Robert Ghost Wolf:  
-This is an intelligent attempt by people to say, let's look at what's going on, you know. And I'm going to I'm going to quote my friend Whitley Strieber here, where he said, you know, folks, eventually they're going to recognize the truth because we're just not going to go away. We're going to keep coming out with the truth.
+This is an intelligent attempt by people to say, let's look at what's going on, you know. And I'm going to quote my friend Whitley Strieber here, where he said, you know, folks, eventually they're going to recognize the truth because we're just not going to go away. We're going to keep coming out with the truth.
 
 We're going to keep coming out with what we know, and that's part of the reasons why I decided to disclose the stones. And there's other things behind that. It's time now for us to look at the facts, and the facts are indisputable. They're all here. They're still here. We still have them.
 
@@ -1095,7 +1095,7 @@ From my observation and and from my explanation, I'm going to give. I have to gi
 And what would that commonality suggest in terms of prophecy? that lies ahead.
 
 [02:16:18] Robert Ghost Wolf:  
-We have reached a point where, to use a Hopi term, we have reached the point of koyaanisqatsi. We have reached the point of the world is out of balance, and we are out of balance with it. We no longer understand the ways of the earth. In in our in our reference to her as a rock, as a thing, as an object, we we've forgotten her language. We've forgotten how to speak with her. When a shaman does something, or they don't necessarily command the elements. It's more or less an agreement. It's a it's an agreement between the elements and the elements and the energy of the shaman. It's a state of consciousness. We have reached a point with the earth where we have now so put her out of balance, where we have urbanized everything without any regard for the importance of the sound of the songs of birds.
+We have reached a point where, to use a Hopi term, we have reached the point of koyaanisqatsi. We have reached the point of the world is out of balance, and we are out of balance with it. We no longer understand the ways of the earth. In in our in our reference to her as a rock, as a thing, as an object, we we've forgotten her language. We've forgotten how to speak with her. When a shaman does something, or they don't necessarily command the elements. It's more or less an agreement. It's a it's an agreement between the elements and the energy of the shaman. It's a state of consciousness. We have reached a point with the earth where we have now so put her out of balance, where we have urbanized everything without any regard for the importance of the sound of the songs of birds.
 
 [02:17:14] Art Bell:  
 Yes.

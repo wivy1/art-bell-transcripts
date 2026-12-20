@@ -51,7 +51,7 @@ Well, the question is, the challenger here is whether you think, and I've really
 Well, I think naturally, morphine's there to help, you know, alleviate suffering, and people are able to utilize what is here for that purpose.
 
 [00:29:15] Art Bell:  
-You - I think that you should run for office because you answered a question with the skill of, well, Newt Gingrich.
+I think it's wonderful. I think that you should run for office because you answered a question with the skill of, well, Newt Gingrich.
 
 [00:29:26] Caller 1:  
 No, no.
@@ -156,7 +156,7 @@ Eh? What? No, I've never heard this radio program.
 Then how did you get this phone number?
 
 [00:31:19] Caller 2 (Kumi):  
-I said I said this. I had this guy from my friend. He maybe he this radio program.
+I said I said this. I had this guy from my friend. Maybe he is hearing this radio program.
 
 [00:31:33] Art Bell:  
 Yes.
@@ -1073,7 +1073,7 @@ Have you ever been in that area?
 That's one area I have actually never been in.
 
 [01:12:34] Caller 14:  
-I'll tell you, it's a beautiful, beautiful area. I've been all around the United States. I've been to Hawaii, and I keep coming back. It's, it's gorgeous.
+I'll tell you, it's a beautiful, beautiful area. I've been all around the United States. I haven't been to Hawaii, and I keep coming back. It's, it's gorgeous.
 
 [01:12:41] Art Bell:  
 Still kind of cold up there now, isn't it?

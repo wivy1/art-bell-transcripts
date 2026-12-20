@@ -811,7 +811,7 @@ The computer has spawned a new medium that blends text, sound, pictures, and vid
 [00:58:51] James R. Lewis:  
 You're right. You're right. Right, and so that would make you much more careful, careful, much more fearful, much more anxious. Yes. And so, certainly, that is that is that is a major factor in in traditional societies.
 
-I don't know. I mean, I guess where I tend to believe in magic is not in not in what we normally think of as magic, but more in terms of creative visualization. I mean, I think that the studies I've seen of people who are sick, for example, have something wrong with their foot, and if they visualize their foot being well, it gets better. Or if they, you know, are sending healing thoughts to somebody, they that's much more that's much more difficult to measure. I think that those that somehow those thoughts have an impact. It's as if thoughts or ideations- it's almost like you send out an energy. hard for me to.
+I don't know. I mean, I guess where I tend to believe in magic is not in not in what we normally think of as magic, but more in terms of creative visualization. I mean, I think that the studies I've seen of people who are sick, for example, have something wrong with their foot, and if they visualize their foot being well, it gets better. Or if they, you know, are sending healing thoughts to somebody, they that's much more difficult to measure. I think that those that somehow those thoughts have an impact. It's as if thoughts or ideations- it's almost like you send out an energy. hard for me to.
 
 [01:00:03] Art Bell:  
 But you are saying it's real.
@@ -820,7 +820,7 @@ But you are saying it's real.
 I am saying that I believe, yes, that it's real. I don't think that you're going to have a magician whose will is powerful enough to imagine a train going off track and being be able to affect a train. Maybe I'm wrong.
 
 [01:00:24] Art Bell:  
-Okay, let us. You'll like this. Let us imagine for a moment a future in which much of what you write about has been, in effect, proven. Yeah. Okay. Now comes a fax from a fax from Aaron in Carson City. Speaking of ethics, he says, as our technology advances to the point where mind, spirit, intellect, time, and space are more understood, may we face some real dilemmas? In other words, what happens when we discover the point in time when a human has an actual spirit beginning intellect? What if possessions are aborted spirits trying with anger or confusion to get back to the corporeal world? Will there be class action suits on behalf of spirits that a new technology might allow us to communicate with that were deprived of a chance of life by an uncaring mother, doctor, and/or society?
+Okay, let us. You'll like this. Let us imagine for a moment a future in which much of what you write about has been, in effect, proven. Yeah. Okay. Now comes a fax from Aaron in Carson City. Speaking of ethics, he says, as our technology advances to the point where mind, spirit, intellect, time, and space are more understood, may we face some real dilemmas? In other words, what happens when we discover the point in time when a human has an actual spirit beginning intellect? What if possessions are aborted spirits trying with anger or confusion to get back to the corporeal world? Will there be class action suits on behalf of spirits that a new technology might allow us to communicate with that were deprived of a chance of life by an uncaring mother, doctor, and/or society?
 
 There may be cosmic rules and regulations that we have violated. We may have to send all lawyers to the other side, beyond etc., before we go much farther. That's from Aaron.
 
@@ -843,7 +843,7 @@ And I mean, that raises all kinds all kinds of very strange questions.
 Well, you may recall in the O.J. Simpson trial there was testimony about a dream that O.J. supposedly described to somebody that was supposed to be evidence in helping to convict him of those murders.
 
 [01:02:17] James R. Lewis:  
-Yeah, yes. I mean, when we start blurring these boundaries, it does raise all kinds. It makes the whole system much more complicated when we start admitting these kinds of realities. And as you say, maybe this is maybe this is a new pioneer area for lawyers. Maybe we should-
+Yeah, yes. I mean, when we start blurring these boundaries, it does raise all kinds. It makes the whole system much more complicated when we start admitting these kinds of realities. And as you say, maybe this is a new pioneer area for lawyers. Maybe we should-
 
 [01:02:40] Art Bell:  
 All right.
@@ -1113,7 +1113,7 @@ Great show, Art, Mr. Lewis, as usual. For what it's worth, the events in The Exo
 Oh,
 
 [01:22:44] Caller 4:  
-It was a- it was a teenage boy instead of a teenage girl.
+It was a teenage boy instead of a teenage girl.
 
 [01:22:49] Art Bell:  
 Uh-huh. I'll be darned.
@@ -1125,7 +1125,7 @@ So let's throw that out just for information.
 Where would one look up look up the particulars on that? Is there like a book?
 
 [01:22:56] Caller 4:  
-Well, I'll tell you what. I thought I'm one of the afternoon tabloid shows. Oh, copy or one of those one of those deals. But St. Louis University has a a well-respected Catholic theology seminary there, so I might just go to the, the theology department and ask around about it.
+Well, I'll tell you what. I thought I'm one of the afternoon tabloid shows. Oh, copy or one of those deals. But St. Louis University has a a well-respected Catholic theology seminary there, so I might just go to the, the theology department and ask around about it.
 
 [01:23:16] Art Bell:  
 Boy, that's a good start. That's that's something. Thank you very much, St. Louis, Missouri.
@@ -1135,7 +1135,7 @@ Art Bell and guest. This is a fax. Dave from Redwood City says, Robert Monroe wa
 And doctor, it sounds to me like that's about the same place or belief system you've developed as a result of all of this. Is that correct?
 
 [01:23:55] James R. Lewis:  
-Well, it depends on what. You said a whole lot of things there, but but well, that the will that the will can guide the consciousness into other dimensions, if you will, and that's I think that that's what the out-of-body experience people have found that that's that's the power that drive- that, that allows you to have access to other realm.
+Well, it depends on what. You said a whole lot of things there, but but well, that the will can guide the consciousness into other dimensions, if you will, and that's I think that that's what the out-of-body experience people have found that that's that's the power that drive- that, that allows you to have access to other realm.
 
 [01:24:22] Art Bell:  
 But again, pretty close to the Monroe Doctrine, we'll say.
@@ -1227,13 +1227,13 @@ Something real. I mean, that's again talking about my personal belief system ton
 Well, that's fine because you're you're a guy who's studied all this more than we have.
 
 [01:28:33] James R. Lewis:  
-And, and I think that, you know, the- what you were, what you were saying is that when you see something that doesn't meet your expectations, it reinforces the sense that it that it may actually be a real experience.
+And, and I think that, you know, the- what you were saying is that when you see something that doesn't meet your expectations, it reinforces the sense that it that it may actually be a real experience.
 
 [01:28:49] Art Bell:  
 You're darn right.
 
 [01:28:50] James R. Lewis:  
-If you don't- if you don't see Casper the Friendly Ghost,
+If you don't see Casper the Friendly Ghost,
 
 [01:28:53] Art Bell:  
 Yeah.

@@ -1648,7 +1648,7 @@ All right, thank you. West of the Rockies. You're on the air with Brad Steiger a
 Hello, Art. You held me over from the bottom of the hour.
 
 [02:27:01] Art Bell:  
-Oops. That's right. I was supposed to come back to you. What I?
+Oops. That's right. I was supposed to come back to you, wasn't I?
 
 [02:27:04] Caller 10:  
 Yeah, you were. You know what? The battery on my phone is probably going to die. So unless you want me to go on speakerphone, we should do this real fast.

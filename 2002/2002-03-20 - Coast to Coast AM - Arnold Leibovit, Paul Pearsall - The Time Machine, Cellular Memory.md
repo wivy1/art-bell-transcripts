@@ -98,7 +98,7 @@ The Eloi and the Morlock need further explanation, and the travails and travels 
 You're absolutely right. I mean, it could go literally on and on. It could be Star Wars, really.
 
 [00:12:25] Arnold Leibovit:  
-Yeah, exactly. It could be it could be infinite possibilities. I have some notions of what I think it could be. I don't want to give it all away, but I think there's a definite level of possibilities for the evolution of our planet, 8,000 centuries from now.
+Yeah, exactly. It could be infinite possibilities. I have some notions of what I think it could be. I don't want to give it all away, but I think there's a definite level of possibilities for the evolution of our planet, 8,000 centuries from now.
 
 [00:12:42] Art Bell:  
 Yes, oh yes. If we make it,
@@ -128,7 +128,7 @@ And and for one reason or another, it didn't work out. You know the way the busi
 Right at that point, you go, wow.
 
 [00:15:36] Arnold Leibovit:  
-You know, I went. Now you know, I started out like with this idea, and then 15, 20 years later, you know, suddenly it's a grand production, and that to me, I think, is the triumph for me. And I think it's also a word of encouragement to some of your listeners, in a way, that never to give never to give up, because if you believe in something and you think it's something that will have value, because I had a lot of disappointments, a lot of disappointments along the way. The film business is not an easy business.
+You know, I went. Now you know, I started out like with this idea, and then 15, 20 years later, you know, suddenly it's a grand production, and that to me, I think, is the triumph for me. And I think it's also a word of encouragement to some of your listeners, in a way, that never to give up, because if you believe in something and you think it's something that will have value, because I had a lot of disappointments, a lot of disappointments along the way. The film business is not an easy business.
 
 [00:16:11] Art Bell:  
 No.
@@ -194,7 +194,7 @@ You mean at the end of the day?
 Yeah, at the end of the day, for real, yes. Who gets it?
 
 [00:19:38] Arnold Leibovit:  
-Well, that that is not an answered question. I mean, my hope is that that my hope is that that time machine is going to end up being used for a sequel or for a television series or for some ongoing adventure.
+Well, that that is not an answered question. I mean, my hope is that that time machine is going to end up being used for a sequel or for a television series or for some ongoing adventure.
 
 [00:19:52] Art Bell:  
 I was going to ask you about TV. You wouldn't rule out sort of a Star Trek version on TV, huh?

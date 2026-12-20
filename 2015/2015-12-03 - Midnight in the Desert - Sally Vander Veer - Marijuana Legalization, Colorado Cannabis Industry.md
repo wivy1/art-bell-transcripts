@@ -1724,10 +1724,10 @@ Good. Go ahead.
 Okay, so I have a question for you, Sally. I have sickle cell anemia, and which means I'm in pain most of the time, if not every day. And so, but I'm also religious, so I don't smoke, and I've never used an illegal drug, or and I don't drink. But I've been growing more curious about the benefits medicinally of marijuana. So I'm ignorant on the subject. How? What are the ways can you take it other than smoking it or putting it in a brownie that would benefit someone in chronic pain without getting high?
 
 [01:53:31] Art Bell:  
-Okay.
+Okay. Oh, without getting high?
 
 [01:53:32] Sally Vander Veer:  
-Oh, without getting high? Without getting high, that's difficult to avoid that piece of it because the active component most the majority of the active component in cannabis is psychoactive. For pain, the CBD, which is the cannabidiol, is not psychoactive, and that does work with pain. But again, there has to be not has to be, but it's better with a little bit of THC to sort of activate or to make you feel the best that you can, so there are pills you can take, right? So there's oil that you can ingest that would, so you wouldn't have to smoke it or eat it, but you still might feel high. You can function; it would be you can achieve a functional high, but you would still be high.
+Without getting high, that's difficult to avoid that piece of it because the active component most the majority of the active component in cannabis is psychoactive. For pain, the CBD, which is the cannabidiol, is not psychoactive, and that does work with pain. But again, there has to be not has to be, but it's better with a little bit of THC to sort of activate or to make you feel the best that you can, so there are pills you can take, right? So there's oil that you can ingest that would, so you wouldn't have to smoke it or eat it, but you still might feel high. You can function; it would be you can achieve a functional high, but you would still be high.
 
 [01:54:23] Caller 12:  
 Interesting.

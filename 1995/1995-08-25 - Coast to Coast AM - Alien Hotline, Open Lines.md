@@ -2356,9 +2356,9 @@ No, that's what the problem is. It's not abnormal. It's part of human nature to 
 Yes, I think so, Charlie. I actually agree with that. But, but on the other hand, I, I understand. What about that part of the brain that deals with justice? Huh?
 
 [01:47:53] Caller 29 (Charlie Liberal):  
-Yeah, but see, that's where we confuse things. Justice and revenge are two separate things. And you want to know something? The strange thing is that you'll see people who get horrible things done to them. You know, their family, somebody kills their family, or rapes their kid, or something like that. And they actually get so engulfed in it that they become victims in a way themselves. I'm certainly not saying that you shouldn't feel hatred for someone who does something horrible to you, but I think it can reach such a point that, that you become a victim. That it's almost like it becomes a, a poison. Once, once it becomes a poison, it doesn't. It not only attacks the person that you're going after, but all it starts eating at you too. And I think that's what I think that's what the problem is with a lot of people. And certainly, if it can happen to an individual, it can happen to a society. And I think that's what we need to try to avoid.
+Yeah, but see, that's where we confuse things. Justice and revenge are two separate things. And you want to know something? The strange thing is that you'll see people who get horrible things done to them. You know, their family, somebody kills their family, or rapes their kid, or something like that. And they actually get so engulfed in it that they become victims in a way themselves. I'm certainly not saying that you shouldn't feel hatred for someone who does something horrible to you, but I think it can reach such a point that, that you become a victim. That it's almost like it becomes a, a poison. Once, once it becomes a poison, it doesn't. It not only attacks the person that you're going after, but all it starts eating at you too. And I think that's what the problem is with a lot of people. And certainly, if it can happen to an individual, it can happen to a society. And I think that's what we need to try to avoid.
 
-As far as this guy, you had an alien call in a few minutes ago. Actually, this is why I think there, there might be a lot- there might be a lot of civilizations out there who actually are searching for, searching for other places to live. Because the thing about it, every, every solar system eventually will become too dangerous to live in. The star will start expanding. The thing about it is that those solar systems are very old. A medium sized star is generally about 10 billion years old,
+As far as this guy, you had an alien call in a few minutes ago. Actually, this is why I think there, there might be a lot of civilizations out there who actually are searching for, searching for other places to live. Because the thing about it, every, every solar system eventually will become too dangerous to live in. The star will start expanding. The thing about it is that those solar systems are very old. A medium sized star is generally about 10 billion years old,
 
 [01:49:31] Art Bell:  
 Right?
@@ -2394,7 +2394,7 @@ Yeah, and some of these people call in say, "You know what? I, I hate Bill Clint
 Again, you're right in the same sense that the the devil balances the positive God for us.
 
 [01:51:17] Caller 29 (Charlie Liberal):  
-Well, liberalism, conservatism isn't evil, and liberalism isn't evil. It's just, you have a different political- you have a different political philosophy as far as what government should be doing. I think government should be proactive. You think government should kind of stay back a little bit.
+Well, liberalism, conservatism isn't evil, and liberalism isn't evil. It's just, you have a different political philosophy as far as what government should be doing. I think government should be proactive. You think government should kind of stay back a little bit.
 
 [01:51:34] Art Bell:  
 That's right.
@@ -2531,7 +2531,7 @@ Well, that's like why he's here. I mean, he doesn't have a mission. He's not her
 Well, actually, I'm not quite sure the thickness of the Earth, but somebody suggested. Can you hear me?
 
 [01:54:09] Caller 30:  
-Well, yes, I can hear you. I'm at a truck- I'm at a truck stop.
+Well, yes, I can hear you. I'm at a truck stop.
 
 [01:54:12] Art Bell:  
 I see. Somebody suggested that instead of drilling 3,000 miles, you just take your spaceship to the other side of the, the world and drill in about 25 or 30 miles. That's

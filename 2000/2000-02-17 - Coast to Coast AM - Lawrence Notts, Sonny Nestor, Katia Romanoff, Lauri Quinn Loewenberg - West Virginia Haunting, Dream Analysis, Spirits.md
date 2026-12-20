@@ -2030,7 +2030,7 @@ And no one's listening. So he feels like someone in his life, part of this relat
 what I would expect to hear in standard dream interpretation. But you know, one of the dreams that you've listed here as at least a possibility is a precognitive dream. Can you rule that out?
 
 [02:07:18] Lauri Quinn Loewenberg:  
-No, but the requirement for a precognitive dream, of course, is that it occurs. So we have to then have it occur similar. It has to be almost exactly like the dream that he's having. He would have to see the same images, not just any tornado anywhere. It would have to be very similar to his dream situation. And of course, the other criteria is that he will have written this dream down, which he did, and dated it, and told someone else. And then it needs to occur. For instance, if he sees a tornado striking a certain town and the buildings, he needs to describe them. And then, if it, and then if it does hit that town, he sees the news coverage and it matches up. Then we have a nice, cut and dry case of a precognitive dream. Otherwise, it's not.
+No, but the requirement for a precognitive dream, of course, is that it occurs. So we have to then have it occur similar. It has to be almost exactly like the dream that he's having. He would have to see the same images, not just any tornado anywhere. It would have to be very similar to his dream situation. And of course, the other criteria is that he will have written this dream down, which he did, and dated it, and told someone else. And then it needs to occur. For instance, if he sees a tornado striking a certain town and the buildings, he needs to describe them. And then, if it does hit that town, he sees the news coverage and it matches up. Then we have a nice, cut and dry case of a precognitive dream. Otherwise, it's not.
 
 [02:08:09] Art Bell:  
 Well, I just hope it doesn't relate to these changing climate, climactic conditions that we're seeing.
@@ -3065,7 +3065,7 @@ Yes.
 So I relate this whole story to my buddy, and I tell him all the traffic I saw and the farmhouses and you know.
 
 [03:11:45] Art Bell:  
-Can I make a Can I make a guess?
+Can I make a guess?
 
 [03:11:47] Caller 9 (Wolfe):  
 Shoot.

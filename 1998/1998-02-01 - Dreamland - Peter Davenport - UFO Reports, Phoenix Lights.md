@@ -825,73 +825,73 @@ Jen fill you in on the weather service at all, Jim?
 [00:51:03] Jack Bushong (recording):  
 Hello.
 
-[00:51:04] Unknown Speaker 15 (recording):  
+[00:51:04] Jim (recording):  
 Hi.
 
 [00:51:06] Jack Bushong (recording):  
 Yeah. Okay. So, what were these things look? What do they look like?
 
-[00:51:13] Unknown Speaker 15 (recording):  
+[00:51:13] Jim (recording):  
 I don't know. We've got a report of something going through the air with lights on it horizontally, three to four lights going at a high rate of speed up and down and all over the sky. Now that we've had five or six calls, and they've all been in the South Holland area.
 
 [00:51:33] Jack Bushong (recording):  
 South Holland?
 
-[00:51:34] Unknown Speaker 15 (recording):  
+[00:51:34] Jim (recording):  
 Yep, from South Holland down to Overisel, down in that area.
 
 [00:51:38] Jack Bushong (recording):  
 Overisel I hear. And what color the lights?
 
-[00:51:43] Unknown Speaker 15 (recording):  
+[00:51:43] Jim (recording):  
 I didn't really get what color they were.
 
 [00:51:45] Jack Bushong (recording):  
 Okay. Yeah. Well, I did pick up. I picked up about three to four blips, and they were big. They were. They were. They weren't planes because planes usually show up like a little, little pinpoint that moves through the on the scope. But these were. These were bigger. These were about the size of half a thumbnail on the scope, and they were up about between 5,000 and 12,000 feet, and they had really strong returns with them. And there were three of them. They just bounced all over the place, but the general movement of about three of them were towards Chicago. They. I pretty much kind of gave up looking at them when it reached just southern Lake Michigan. I didn't, I did see something, and I've never seen anything like that before. I don't know if it's some kind of an atmospheric phenomenon. I hear they have, I hear the northern lights are going on. I got a call from Manson saying that the northern lights are really dancing around, really bright.
 
-[00:53:03] Unknown Speaker 15 (recording):  
+[00:53:03] Jim (recording):  
 Oh, really?
 
 [00:53:04] Jack Bushong (recording):  
 Yeah.
 
-[00:53:05] Unknown Speaker 15 (recording):  
+[00:53:05] Jim (recording):  
 Okay.
 
 [00:53:06] Jack Bushong (recording):  
 Well, they're stating, I think...
 
-[00:53:07] Unknown Speaker 15 (recording):  
+[00:53:07] Jim (recording):  
 It seems to me like the last one's sort of moving like to the southeast from Holland towards Allegan County.
 
 [00:53:13] Jack Bushong (recording):  
 To the southeast?
 
-[00:53:15] Unknown Speaker 15 (recording):  
+[00:53:15] Jim (recording):  
 Southwest, I'm sorry.
 
 [00:53:17] Jack Bushong (recording):  
 Southwest towards Chicago?
 
-[00:53:19] Unknown Speaker 15 (recording):  
+[00:53:19] Jim (recording):  
 Towards Chicago.
 
 [00:53:20] Jack Bushong (recording):  
 That's what I was seeing move towards Chicago. Wish I had. I wish we had a recording of what I could see. Yeah. Well, you know, actually, there's they are there's some blips showing up on the computer part, and this is being recorded.
 
-[00:53:35] Unknown Speaker 15 (recording):  
+[00:53:35] Jim (recording):  
 Oh, good.
 
 [00:53:36] Jack Bushong (recording):  
 So there is going to be a recording of this. So if they can, you might be able to see a you know a movement on this if we can play this back.
 
-[00:53:48] Unknown Speaker 15 (recording):  
+[00:53:48] Jim (recording):  
 All right. Well, if we get any more, we'll let you know also.
 
 [00:53:50] Jack Bushong (recording):  
 Okay. Yeah. Please do. Okay. Thank you.
 
-[00:53:53] Unknown Speaker 15 (recording):  
+[00:53:53] Jim (recording):  
 Bye.
 
 [00:53:54] Art Bell:  
@@ -994,25 +994,25 @@ Okay.
 [01:09:44] Peter Davenport (recording):  
 What'd you see?
 
-[01:09:45] Unknown Speaker 16 (recording):  
+[01:09:45] Unknown Speaker 15 (recording):  
 Well, we were between layers of clouds. There was a layer at about 3,500 feet, which pops and put any lights from any city. We went through Cleveland and Detroit. You couldn't see anything. We were in the clear at 16,000 feet. There was another layer, I'd say, about 20,000 feet above us. You couldn't see the moon. So we were definitely. You couldn't see any light. Nothing else. I'd say now Cleveland would have this better than I would. I'd reckon we were about ninety miles out of Saginaw, Michigan, and out of nowhere, it just appeared this big, bright white light right in front of us.
 
 [01:10:35] Peter Davenport (recording):  
 Uh huh.
 
-[01:10:35] Unknown Speaker 16 (recording):  
+[01:10:35] Unknown Speaker 15 (recording):  
 And you know, I was concerned that it was going to hit us. You know, I just figured it was another airplane, and we just all of a sudden turned its lights, and there it was. It was airborne because we asked for lower because I mean, this was at the same altitude as we were, so I wanted to get lower. So we started to go lower.
 
 [01:10:56] Peter Davenport (recording):  
 Uh huh.
 
-[01:10:57] Unknown Speaker 16 (recording):  
+[01:10:57] Unknown Speaker 15 (recording):  
 I descended through 9,500 feet, and I was looking at it, and it was above us. Cleveland was trying to get an altitude and location report, and I said, I believe something on the tape said I said it was about 10,000 feet, and I said I will guarantee you it is airborne.
 
 [01:11:13] Peter Davenport (recording):  
 Mm hmm.
 
-[01:11:14] Unknown Speaker 16 (recording):  
+[01:11:14] Unknown Speaker 15 (recording):  
 Well, we were cleared down to 4,000 feet at that time, and I started to level off, and I looked up and it was right in our window again. And when it would jump, it was a matter of less than a second. It was over there, but you could see like a I don't know flash. I don't it just a little trail of the path it took. That you know, if it was just myself and my first officer that saw it, to be honest with you, I probably wouldn't have said nothing. I told I probably would have told him to keep his mouth shut because I'm not getting into all this stuff. But other aircraft saw it at the same time. Like there was a Northwest commuter that saw and another fighter plane was a softball, and then around it, like the ring of. And the first officer I was flying with, we couldn't even depict the color. It was just fluorescent swirl of bright light, bright different light. It wasn't like a red or green, nothing.
 
 [01:12:29] Art Bell:  
@@ -1108,13 +1108,13 @@ Why don't I play a short one? A lot of people think that these UFOs do not appea
 [01:21:42] Art Bell:  
 All right.
 
-[01:21:43] Unknown Speaker 17 (recording):  
+[01:21:43] Unknown Speaker 16 (recording):  
 Okay, sure. I was on my roof with my telescope, looking at the moon, and I was just gazing up in the sky. And there was an airplane that was kind of crossing the moon, and of course I was just staring at it. And right across where the airplane was flying, of course the airplane was at a higher altitude than this object. And I'm staring in the sky, and it was this huge-looking, almost boomerang-looking shaped object with about I would say 50 to 70 lights.
 
 [01:22:14] Peter Davenport (recording):  
 Uh-huh.
 
-[01:22:14] Unknown Speaker 17 (recording):  
+[01:22:14] Unknown Speaker 16 (recording):  
 And they were dull lights. They were about maybe orange, yellow, but very dull, almost like a rust color. And they weren't flashing, and it was just kind of going, moving very slow across the sky. And it was going towards, I would say, maybe not east. Well, well, I would say east. It was just kind of moving really slow, and then it kind of went over this golf course that was just built around my area, and it's a really well, very illuminated golf course. And when it got to the lights, it just kind of disappeared. I couldn't see the lights anymore.
 
 [01:22:49] Peter Davenport:  
@@ -1182,73 +1182,73 @@ All right.
 [01:29:14] Peter Davenport (recording):  
 What happened?
 
-[01:29:16] Unknown Speaker 18 (recording):  
+[01:29:16] Unknown Speaker 17 (recording):  
 Well. Okay. Best I can describe it. I was driving my van east on route. I wrote it all down.
 
 [01:29:26] Peter Davenport (recording):  
 Mhm.
 
-[01:29:26] Unknown Speaker 18 (recording):  
+[01:29:26] Unknown Speaker 17 (recording):  
 I was driving my van east on route 313 in Bedminster Township, Pennsylvania.
 
 [01:29:32] Peter Davenport (recording):  
 Mhm. Where is that roughly, east or west?
 
-[01:29:35] Unknown Speaker 18 (recording):  
+[01:29:35] Unknown Speaker 17 (recording):  
 It's south southeast Pennsylvania. Okay. Doyle. It's near Doylestown, Pennsylvania. Okay. And it was approximately 2:30 a.m.
 
 [01:29:45] Peter Davenport (recording):  
 Yeah.
 
-[01:29:46] Unknown Speaker 18 (recording):  
+[01:29:46] Unknown Speaker 17 (recording):  
 First thing I saw was three shooting stars. One right after the other. They were very very bright.
 
 [01:29:53] Peter Davenport (recording):  
 Mhm.
 
-[01:29:53] Unknown Speaker 18 (recording):  
+[01:29:53] Unknown Speaker 17 (recording):  
 Like the brightest I'd seen.
 
 [01:29:55] Peter Davenport (recording):  
 Mhm.
 
-[01:29:56] Unknown Speaker 18 (recording):  
+[01:29:56] Unknown Speaker 17 (recording):  
 They were right in front of me. They were off in the sky in the distance. So I just thought, cool, you know, shooting stars. Yeah. Didn't think a whole lot of it.
 
 [01:30:03] Peter Davenport (recording):  
 Mm-hmm.
 
-[01:30:06] Unknown Speaker 18 (recording):  
+[01:30:06] Unknown Speaker 17 (recording):  
 I was driving down the road. A couple, it was like two or three minutes after that, they were bluish green in color. I was driving my truck. When all of a sudden the engine of my truck turned off. Mm-hmm. The lights went out in my truck. I was going down a hill, a steep hill. Mm-hmm. And the truck stopped. Mm-hmm. It stopped kind of abruptly, but my body wasn't thrown forward into the windshield or anything. I, everything just stopped. Mm-hmm. I don't know how else to describe this except I felt something move through my truck.
 
 [01:30:46] Peter Davenport (recording):  
 Really?
 
-[01:30:46] Unknown Speaker 18 (recording):  
+[01:30:46] Unknown Speaker 17 (recording):  
 You ever go to a rock and roll concert?
 
 [01:30:50] Peter Davenport (recording):  
 Years ago, yes.
 
-[01:30:51] Unknown Speaker 18 (recording):  
+[01:30:51] Unknown Speaker 17 (recording):  
 Okay. You ever see one of these laser beams that shoot out across the?
 
 [01:30:57] Peter Davenport (recording):  
 Oh yeah, sure.
 
-[01:30:59] Unknown Speaker 18 (recording):  
+[01:30:59] Unknown Speaker 17 (recording):  
 Okay. It kind of it felt like that, but only it wasn't something. I may seem a little hysterical right now. Sorry.
 
 [01:31:07] Peter Davenport (recording):  
 I'm sure I know they're upsetting. It can be upsetting experiences.
 
-[01:31:11] Unknown Speaker 18 (recording):  
+[01:31:11] Unknown Speaker 17 (recording):  
 Well, what freaks me out was after that happened, after I felt something pass through the truck and move my body, I reached up and I turned my ignition key and nothing of it. Didn't break. It didn't anything. The truck was on me, and all it was stopped up. Then I felt this thing that I can only describe that way. There's no color to it. It just that's the only way I can describe it. And I couldn't move my hand. I went to turn the key, and I couldn't move my hand. I wasn't scared or anything at the time. I was perfectly calm.
 
 [01:31:56] Peter Davenport (recording):  
 Yeah.
 
-[01:31:58] Unknown Speaker 18 (recording):  
+[01:31:58] Unknown Speaker 17 (recording):  
 I don't know. I guess maybe I was in shock or something.
 
 [01:32:03] Peter Davenport:  

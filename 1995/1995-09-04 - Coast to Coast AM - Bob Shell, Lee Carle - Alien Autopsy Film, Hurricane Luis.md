@@ -1137,7 +1137,7 @@ All right, good answer. "Art, for those who complain about the quality of the fi
 Well, he kept back these 22 rolls of film because they had problems of one sort or another and required hand processing. They were not overexposed. I don't know where that came from.
 
 [01:07:51] Art Bell:  
-Some of the, some of the scenes though do seem in video terms. I'm, you know, not much into photography, but I certainly am into video, and they seem white, whited out to me.
+Some of the scenes though do seem in video terms. I'm, you know, not much into photography, but I certainly am into video, and they seem white, whited out to me.
 
 [01:08:02] Bob Shell:  
 Well, the, the thing is that, that some of these rolls of film, the photographer intentionally exposed the film at a higher-than-normal rating and processed it specially to push the film speed.
@@ -1591,7 +1591,7 @@ Quite a few private conversations, and
 Without naming names, can you give us any idea of the content of those conversations? Their reaction? What they said?
 
 [01:35:34] Bob Shell:  
-Well, there's a tremendous amount of interest in this because a lot of the- a lot of the people in, in various government agencies and government contracting agencies know that something is there. They've heard enough through the pipeline to know that there's something really going on, but they've been kept out of the loop, and they see this as a chance to find out what has been going on all this time.
+Well, there's a tremendous amount of interest in this because a lot of the people in, in various government agencies and government contracting agencies know that something is there. They've heard enough through the pipeline to know that there's something really going on, but they've been kept out of the loop, and they see this as a chance to find out what has been going on all this time.
 
 I'm hoping- if, if the person doesn't get too frightened, I'm hoping to talk to somebody this week who may have actually had hands-on experience with these boxes that were taken from the alien- by aliens.
 
@@ -2143,7 +2143,7 @@ A lot of people don't know about the geography in the, in the Caribbean, you say
 Antigua is from us probably a hundred miles or more. When I check the, the coordinate, when they started receiving rains early- yes, I mean late yesterday afternoon, which would I say give the storm I think about twelve to sixteen hours away from Saint Thomas Virgin Islands itself. So they are in the more east southeastern Caribbean from us. We are about seventy miles from Puerto Rico, and if you remember Saint Croix, who was hit so hard last time with the storm, they are forty miles to the south from us. I understand they are receiving a little more stronger winds than we are at this present time. However, like I said, is
 
 [02:11:09] Art Bell:  
-If the hurricane, if the hurricane continues on its present track, how far will it pass from Saint Thomas?
+If the hurricane continues on its present track, how far will it pass from Saint Thomas?
 
 [02:11:15] Caller 17 (Roy):  
 We, we going to be in the midst of it.
@@ -2161,7 +2161,7 @@ Why?
 And I can give you a number of one of the radio stations that is doing a very good job, which is WSTA, and he can probably give you some of the other numbers of some of the other stations.
 
 [02:11:50] Art Bell:  
-That is our- that is our affiliate there.
+That is our affiliate there.
 
 [02:11:51] Caller 17 (Roy):  
 Yes, that's why I was listening to you on WSTA.
@@ -2295,7 +2295,7 @@ Saint Thomas, all right.
 The, the wind is kind of heavy. It's blowing the trees. You could tell that the weather is coming. The last time I spoke to someone in Antigua, they say it was raining cats and dogs.
 
 [02:18:05] Art Bell:  
-What are you- what are you going to do? Are you going to stay in your home or leave?
+What are you going to do? Are you going to stay in your home or leave?
 
 [02:18:09] Caller 18:  
 No, I'm going to stay here. I wasn't here for Hugo because my daughter born the day before Hugo. I wasn't here for Hugo.
@@ -2369,7 +2369,7 @@ Yes. Good morning, sir. Welcome.
 Could you put on- put- Let me put you on hold while I let you speak to- oh, wow.
 
 [02:20:07] Art Bell:  
-Are you actually- are you actually at WSTA?
+Are you actually at WSTA?
 
 [02:20:10] Caller 19:  
 Yes. Could you hold a minute? Let me transfer you to our news director.

@@ -649,10 +649,16 @@ Not just one. I've had several.
 Now you're implying that your dog would understand what that salute means.
 
 [01:10:24] Caller 13:  
-Well, she sure got it across. Not just one. I've got several beagles they all give you the same salute.
+Well, she sure got it across. Not just one. I've got several beagles.
 
-[01:10:32] Art Bell:  
-Yes. All right. Well, I'm not going there. But you might want to, I don't know, improve your animal communication skills. I mean, it's obviously it's something you're doing wrong if they're really doing that. Graham Hancock. Next, maybe.
+[01:10:30] Art Bell:  
+Do they all give you the same salute?
+
+[01:10:32] Caller 13:  
+Yes.
+
+[01:10:34] Art Bell:  
+All right. Well, I'm not going there. But you might want to, I don't know, improve your animal communication skills. I mean, it's obviously it's something you're doing wrong if they're really doing that. Graham Hancock. Next, maybe.
 
 [01:11:35] Art Bell (recording):  
 Anomalous line, I guess we'll call it possessed or timeline, whatever. You're on the air.
@@ -1649,10 +1655,10 @@ That's right. That was one of the worst earthquakes that have occurred for a ver
 Yeah.
 
 [02:44:55] Graham Hancock:  
-And
+And where they're regular, but in southeast India they're not.
 
-[02:44:55] Caller 21 (Mike):  
-Where they're regular, but in southeast India they're not. Yeah. Well, since with this new information, I guess they can be expected now there also. It would seem that two of these civilizations that are underwater may actually be an earthquake zone. So I thought that might be interesting.
+[02:44:58] Caller 21 (Mike):  
+Yeah. Well, since with this new information, I guess they can be expected now there also. It would seem that two of these civilizations that are underwater may actually be an earthquake zone. So I thought that might be interesting.
 
 [02:45:09] Graham Hancock:  
 It's a very interesting point and one worth developing, because the scientists who are studying the end of the ice age have found a very curious link between periods of rapid meltdown of the ice and periods of increased earthquake and volcanic activity around the world.

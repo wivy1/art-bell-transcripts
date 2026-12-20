@@ -124,7 +124,7 @@ Well, well, I have a hope. I have a hope for the future, and it kind of goes wit
 All of a sudden I'm tired. Tired. Yeah, I'm tired of it.
 
 [00:26:20] Caller 2:  
-Well, you know, I have I want to cast a positive reinforcement for Steve Forbes. He's you know he started off low and now he's big. But I've always been a follower of Forbes, and I'm 25. And I mean, what he's what he's wanting to do with Social Security and what he's wanting to do with I mean, he's he's an outsider, and he makes me he makes me excited. I'm scared of Buchanan. I don't want.
+Well, you know, I have I want to cast a positive reinforcement for Steve Forbes. He's you know he started off low and now he's big. But I've always been a follower of Forbes, and I'm 25. And I mean, what he's what he's wanting to do with Social Security and what he's wanting to do with I mean, he's he's an outsider, and he makes me excited. I'm scared of Buchanan. I don't want.
 
 [00:26:45] Art Bell:  
 You know, the only thing. Let me. You're right. I mean, Forbes does talk about Social Security, changing the system, all the rest of it. But I feel when I listen to Mr. Forbes that I'm listening to such a packaged presentation. Do you know what? I beg your pardon.
@@ -292,7 +292,7 @@ It could be, Art. I wrote a book called the Official Clinton Bashing Limerick Bo
 You know what? I think I've seen your book. Yeah, I may have. All right, my—
 
 [00:34:54] Caller 6:  
-It has a, it has a caricature of Bill on the cover, dropping his pants to Paula Jones.
+It has a caricature of Bill on the cover, dropping his pants to Paula Jones.
 
 [00:35:00] Art Bell:  
 Well, then it it looks like it's aptly titled. All right, are you ready?

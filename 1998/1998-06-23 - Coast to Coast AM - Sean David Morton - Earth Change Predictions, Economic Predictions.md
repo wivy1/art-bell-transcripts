@@ -158,7 +158,7 @@ Hold that thought. Listen, we're coming up on a break. Did you have an opportuni
 Yeah, I did. I saw them this afternoon. They were the ones with the contrails, right? Yeah. They were amazing. Absolutely amazing.
 
 [00:12:14] Art Bell:  
-That's what I reacted to. Even if you had not seen what I saw, believe me, folks, when I tell you, these pictures, taken obviously a second or so apart, are astounding. If any of you can figure out a way to explain them to me, and I'm sure you will try, be my guest. But they're some of the best I've seen. From the high desert, this is Coast to Coast to Sean David Morton, the guy with more hits than the Russian mafia. If that's the way I had a promo, you are not probably not.
+That's what I reacted to. Even if you had not seen what I saw, believe me, folks, when I tell you, these pictures, taken obviously a second or so apart, are astounding. If any of you can figure out a way to explain them to me, and I'm sure you will try, be my guest. But they're some of the best I've seen. From the high desert, this is Coast to Coast to Sean David Morton, the guy with more hits than the Russian mafia. I don't know if that's the way I ought to promo you or not. Probably not.
 
 [00:12:44] Sean David Morton:  
 It sounds pretty sinister, doesn't it?

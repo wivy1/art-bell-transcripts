@@ -1063,7 +1063,7 @@ Baton Rouge.
 Okay.
 
 [01:44:00] Caller 10:  
-I hear a lot of a lot of these guys that call in and sound like they're a lot of experts. Sound like they really know what they're talking about. I'm no expert. I'm I was in chemical. I'm a fifth year general study student at LSU, but this I mean I've got a prediction for your sample. Sure, you take a little bit of it, melt it down, and let it cool down, and let it form into a solid again. It's going to have normal density.
+I hear a lot of these guys that call in and sound like they're a lot of experts. Sound like they really know what they're talking about. I'm no expert. I'm I was in chemical. I'm a fifth year general study student at LSU, but this I mean I've got a prediction for your sample. Sure, you take a little bit of it, melt it down, and let it cool down, and let it form into a solid again. It's going to have normal density.
 
 [01:44:29] Linda Moulton Howe:  
 Yeah, well, that's one of the things we're going to look at. But it wouldn't explain why all of these pieces have a weight that is and a density that is one point six times what it should be. That's the part we're trying to understand. If it does return to normal, then we have also another part of the story. But we haven't done that yet.
@@ -2009,7 +2009,7 @@ Okay. I just I just mean that the the young lady that was in the storyline over 
 Well, let us ask.
 
 [02:53:07] Caller 32 (Matt):  
-But yeah, who would you say who would you say your top five are? You think as far as actresses and things like that. Who else do do you like?
+But yeah, who would you say your top five are? You think as far as actresses and things like that. Who else do do you like?
 
 [02:53:17] Art Bell:  
 Jeanne Tripplehorn has my attention lately. Did you see her in Waterworld?

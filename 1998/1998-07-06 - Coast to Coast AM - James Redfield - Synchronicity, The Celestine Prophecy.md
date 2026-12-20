@@ -833,7 +833,13 @@ But I do think that the evidence from experience, and I think the great masters 
 You believe there's life following, or an existence following this physical life?
 
 [01:24:59] James Redfield:  
-Oh, absolutely, absolutely. I think that the, you know, again, there's a lot of evidence about that, and you know, the naysayers say that well, it's just random firings of dying neurons, but
+Oh, absolutely.
+
+[01:25:00] Art Bell:  
+Absolutely.
+
+[01:25:01] James Redfield:  
+I think that the, you know, again, there's a lot of evidence about that, and you know, the naysayers say that well, it's just random firings of dying neurons, but
 
 [01:25:10] Art Bell:  
 Yes,

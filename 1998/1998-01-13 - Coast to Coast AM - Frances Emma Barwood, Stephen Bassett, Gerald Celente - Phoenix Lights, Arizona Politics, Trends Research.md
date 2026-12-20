@@ -755,7 +755,7 @@ Well, the first reaction would be again, you know, let's crack down on those ter
 We're heard in every single one of those cities. So let's say they all went off. What would happen to American society?
 
 [01:34:17] Gerald Celente:  
-Panic? Let's look at the reality.
+Don't panic. Let's look at the reality.
 
 [01:34:20] Art Bell:  
 Would our republics withstand it?
