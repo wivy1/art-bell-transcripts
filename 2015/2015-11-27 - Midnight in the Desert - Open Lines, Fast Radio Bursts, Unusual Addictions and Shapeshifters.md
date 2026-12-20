@@ -958,7 +958,7 @@ Well, don't you find it odd that a thousand people would just kill themselves li
 Well, if you study cults, you're going to find out why.
 
 [00:51:48] Caller 10 (Brandon):  
-Well, yeah, I mean, I don't know. I just think, okay. Well, first off, the whole Jonestown experience was so basically in Guatemala, a thousand people drank cyanide poison and killed themselves, and you know, it just, I don't know. The experience, sorry, the whole situation just it's very fishy. Like the senator Ryan, or there's a senator went down to investigate it,
+Well, yeah, I mean, I don't know. I just think, okay. Well, first off, the whole Jonestown experience was so basically in Guatemala, a thousand people drank cyanide poison and killed themselves, and you know, it just, I don't know. The experience, sorry, the whole situation just it's very fishy. Like the senator Ryan, or there's a senator who went down to investigate it,
 
 [00:52:19] Art Bell:  
 Congressman, I think, yes.

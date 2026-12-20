@@ -733,7 +733,7 @@ DM Talkers, okay.
 I'm shout out to them.
 
 [00:50:48] Art Bell:  
-Yeah, they're a good group. Some nights they're just rotten to the core.
+Yeah, they're a good group. Some nights, some nights they're just rotten to the core.
 
 [00:50:53] Caller 9 (Wolfman Mike):  
 Oh, I know, but we're good at heart. It's just all fun. It's all fun.

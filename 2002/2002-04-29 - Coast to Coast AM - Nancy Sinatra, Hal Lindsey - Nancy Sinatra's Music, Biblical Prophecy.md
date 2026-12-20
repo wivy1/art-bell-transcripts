@@ -113,7 +113,7 @@ Yeah, the Irish, wonderful Irish musicians.
 Incredible. So it's obviously recognized as something incredibly classic. In fact, in a lot of ways now, Some Velvet Morning, as I've played it, has received more attention than when it actually was released. In fact, all of your music just comes back, so it's like you fall in love all over again.
 
 [00:11:00] Nancy Sinatra:  
-Thank you. You know what? Part of it is that the arrangements were classic. They just never go out of style.
+Thank you. You know, what part of it is, is that the arrangements were classic. They just never go out of style.
 
 [00:11:09] Art Bell:  
 That's right.

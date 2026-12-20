@@ -215,7 +215,7 @@ It wouldn't have been a good thing.
 No.
 
 [00:31:26] R. Scott Lemriel:  
-And I somehow had the wisdom, and I don't say I earned it. Let's just say it was imparted to me to be quiet about this. I never had any terrorizing dreams or the typical symptoms that an abduction adopted person from a little gray or something has had.
+And I somehow had the wisdom, and I don't say I earned it, but let's just say it was imparted to me to be quiet about this. I never had any terrorizing dreams or the typical symptoms that an abduction adopted person from a little gray or something has had.
 
 [00:31:41] Art Bell:  
 Sure.
@@ -722,7 +722,7 @@ They are very tall human beings, 18, 25 feet tall.
 Oh.
 
 [01:07:48] R. Scott Lemriel:  
-They're huge compared to us but we really were brought into existence because of them these forms that the atma soul gets into they help develop to this level and they brought a lot of races up to spacefaring capability all over a billion years ago and then vanished to leave everybody on their own to work stuff out that was kind of a mistake because look what's happened some people chose to be tyrants. Some people went this way. There are influences that came from other parallel dimensions that invaded this territory. It is all kinds of stuff that happened. The Seres recently went through a consciousness transformation of their own. I don't know if you're familiar with the primary energy rays of creation: different wisdom ray and the love ray and the construction ray. They're different things like that. People call them by different names, but they are energies that are used to build planets and build galaxies and that kind of thing, and to build portals or doorways between.
+They're huge compared to us but we really were brought into existence because of them these forms that the atma soul gets into they help develop to this level and they brought a lot of races up to spacefaring capability all over a billion years ago and then vanished to leave everybody on their own to work stuff out that was kind of a mistake because look what's happened some people chose to be tyrants. Some people went this way. There are influences that came here from other parallel dimensions that invaded this territory. It is all kinds of stuff that happened. The Seres recently went through a consciousness transformation of their own. I don't know if you're familiar with the primary energy rays of creation: different wisdom ray and the love ray and the construction ray. They're different things like that. People call them by different names, but they are energies that are used to build planets and build galaxies and that kind of thing, and to build portals or doorways between.
 
 [01:08:50] Art Bell:  
 Vaguely, is that vaguely what we call the Big Bang?
