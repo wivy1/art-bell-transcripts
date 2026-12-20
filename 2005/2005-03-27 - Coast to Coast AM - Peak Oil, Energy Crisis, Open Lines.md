@@ -2331,7 +2331,7 @@ Maybe so. Do you think that a president today could go on television and say, "I
 [02:27:38] Caller 26 (Ron):  
 I think, yes, I think we could take it. But more of the problem is we don't want to take it.
 
-[02:27:46] Unknown Speaker 9:  
+[02:27:46] Unknown Speaker 8:  
 Yeah.
 
 [02:27:47] Caller 26 (Ron):  
@@ -2524,7 +2524,7 @@ It's incredible. I agree with you, but look again. All of this said, we're runni
 [02:38:15] Caller 30:  
 May I interrupt you for one moment? Yes, it's important. If I may, I understand you have a lot of listeners. We and I'm speaking generally in Europe. We have very specific R and D going into number one, minimizing the use of gas in terms of consumption. It hasn't, as you know, the lifestyle in Europe is on par with America, at least. We basically are going into alternative energy research and development. We're doing biodiesel. We're doing a mix of electrical. In fact, I just did a photo shoot this weekend for EDF, which is Electricity of France, is very interesting. All of their service vehicles are electric. Now, I'm not saying that that's the solution. In fact, we're drawing obviously. Where do we draw our power?
 
-[02:39:10] Unknown Speaker 10:  
+[02:39:10] Unknown Speaker 9:  
 Energy.
 
 [02:39:10] Caller 30:  
@@ -2536,7 +2536,7 @@ Yes.
 [02:39:14] Caller 30:  
 And as you know that, and of course the nuclear refine. In fact, we're building more and more. But we are looking into, and this is going to cause a major controversy on the air. We are looking at zero point energy possibilities.
 
-[02:39:28] Unknown Speaker 11:  
+[02:39:28] Unknown Speaker 10:  
 Oh
 
 [02:39:28] Caller 30:  

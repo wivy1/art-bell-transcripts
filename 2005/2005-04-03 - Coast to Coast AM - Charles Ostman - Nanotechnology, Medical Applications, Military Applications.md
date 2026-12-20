@@ -1541,7 +1541,7 @@ A really big blast. I mean, this would this would make a hydrogen bomb look smal
 [01:55:14] Art Bell:  
 Without making it unusable for countless years.
 
-[01:55:18] Unknown Speaker 2:  
+[01:55:18] Unknown Speaker 1:  
 Correct. That's right.
 
 [01:55:18] Charles Ostman:  
@@ -1682,7 +1682,7 @@ Chemomechanical-that's a good, good way to put it, I suppose. But so in countrie
 [02:03:17] Charles Ostman:  
 And Taiwan is a good example as
 
-[02:03:18] Unknown Speaker 3:  
+[02:03:18] Unknown Speaker 2:  
 Well.
 
 [02:03:18] Art Bell:  
@@ -1718,7 +1718,7 @@ Good morning, Art. Good morning to your guest and good morning to the to the lis
 [02:04:26] Art Bell:  
 I'm not going to allow you to put it on the air, but okay.
 
-[02:04:29] Unknown Speaker 4:  
+[02:04:29] Unknown Speaker 3:  
 Okay,
 
 [02:04:29] Caller 15:  
@@ -1763,7 +1763,7 @@ Where? essentially, to be honest with you, AIDS was discussed. They didn't call 
 [02:06:10] Charles Ostman:  
 Yes, they wanted to be able to, in a control way, suppress the immune system. Yeah. And should they have found the virus available in a monkey with a little bit of modification to see if it could be spread to the human population, it's certainly a possibility. I won't deny that's not possible. I don't have any specific evidence, but I wouldn't rule it out. I couldn't, in good conscience, rule it out.
 
-[02:06:30] Unknown Speaker 5:  
+[02:06:30] Unknown Speaker 4:  
 God.
 
 [02:06:31] Charles Ostman:  
@@ -1942,7 +1942,7 @@ Either that, or you don't put a pilot in there at all.
 [02:19:41] Charles Ostman:  
 Thank you. Well, that's where. Thank you. That's kind of where we're going with this.
 
-[02:19:43] Unknown Speaker 6:  
+[02:19:43] Unknown Speaker 5:  
 Yeah,
 
 [02:19:43] Art Bell:  
@@ -2104,7 +2104,7 @@ Well, one of her questions, if I heard it correctly, was could we use, for examp
 [02:29:12] Charles Ostman:  
 Well, in a sense, yes, because even though the amount of current involved is very tiny, if you're working at the nano scale, the amount of current required is also very tiny.
 
-[02:29:19] Unknown Speaker 7:  
+[02:29:19] Unknown Speaker 6:  
 Very tiny.
 
 [02:29:20] Charles Ostman:  
@@ -2131,7 +2131,7 @@ Good morning.
 [02:29:33] Art Bell:  
 Hi.
 
-[02:29:34] Unknown Speaker 8:  
+[02:29:34] Unknown Speaker 7:  
 Oh,
 
 [02:29:34] Caller 21:  
@@ -2200,7 +2200,7 @@ We'll be back in a moment.
 [02:32:13] Art Bell:  
 In the middle of the night, in the darkness. This is Coast to Coast AM. Charles Ostman is here, and we're talking about nanotechnology.
 
-[02:33:13] Unknown Speaker 5:  
+[02:33:13] Unknown Speaker 4:  
 Talk
 
 [02:34:15] Ross Mitchell (recording):  
@@ -2472,7 +2472,7 @@ I'm talking to you.
 [02:46:27] Caller 17:  
 Okay. I was the one. I didn't know I wasn't allowed to put my brother's name out there. I brought up the Nikola Tesla thing.
 
-[02:46:37] Unknown Speaker 9:  
+[02:46:37] Unknown Speaker 8:  
 Huh.
 
 [02:46:37] Caller 17:  

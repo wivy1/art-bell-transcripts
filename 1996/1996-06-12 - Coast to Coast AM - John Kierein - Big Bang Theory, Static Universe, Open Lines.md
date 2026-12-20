@@ -590,7 +590,7 @@ Well, you know, a lot of what you say there doesn't make a whole lot of sense to
 Yes.
 
 [01:09:03] John Kierein:  
-And if you ionized anti-hydrogen, you'd get the same effect because it turns out that the the Compton effect is independent of what the charge is of the particle that it's interacting with. It only depends on the fact that it needs to be a a lightweight free particle, doesn't have any not bound together as a an electron or a molecule.
+And if you ionized anti-hydrogen, you'd get the same effect because it turns out that the the Compton effect is independent of what the charge is of the particle that it's interacting with. It only depends on the fact that it needs to be a lightweight free particle. It doesn't have any, it's not bound together as an electron or a molecule.
 
 [01:09:25] Art Bell:  
 What about the concept of side by side universes?

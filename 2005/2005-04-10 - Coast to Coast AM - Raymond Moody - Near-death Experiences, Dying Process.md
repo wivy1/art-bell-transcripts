@@ -1214,7 +1214,7 @@ To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The fir
 [02:35:31] Art Bell:  
 Another very interesting thing that I note, just with the few people that I talk to, who say they've had NDEs, more than not, they've had several, not just one, but several. I wonder if that's common. We'll ask.
 
-[02:35:51] Unknown Speaker 4:  
+[02:35:51] Unknown Speaker 3:  
 You're done.
 
 [02:36:02] Art Bell:  

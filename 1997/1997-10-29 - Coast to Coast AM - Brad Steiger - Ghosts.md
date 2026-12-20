@@ -1130,7 +1130,7 @@ I am not pulling your leg.
 Interesting. Did you have any memory? Did you?
 
 [02:11:49] Caller 4 (Jan):  
-No. Now the things that I did recall, I had a near death experience when I was 27. I was anesthetized for and last time, I had an allergic reaction to anesthesia. That time, I went out of body and I watched them do the code blue, and which was pretty interesting when they put the paddles on, your body flops around.
+No. Now the things that I did recall, I had a near death experience when I was 27. I was anesthetized for the first and last time. I had an allergic reaction to anesthesia. That time, I went out of body and I watched them do the code blue, and which was pretty interesting when they put the paddles on, your body flops around.
 
 [02:12:13] Brad Steiger:  
 So you were like in a corner of the room looking down.

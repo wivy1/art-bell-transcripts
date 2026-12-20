@@ -80,7 +80,7 @@ Oh, that would be very painful to the human ear, wouldn't it?
 Well, if you stuck your ear directly in the sound field, yeah, it would be extremely loud. The high frequency like that, though, your ears are already not very sensitive to it. Where if say it were an octave or two octaves lower, it would be yes, extremely uncomfortable.
 
 [00:08:56] Art Bell:  
-From a technical perspective, why frequency versus something very low, which you would think would carry more oomph with it in terms of levitation ability?
+From a technical perspective, why a high frequency versus something very low, which you would think would carry more oomph with it in terms of levitation ability?
 
 [00:09:13] Tom Danley:  
 Well, the size of the object that you're trying to levitate is pretty much governs the frequency that you need to use.
@@ -1727,7 +1727,7 @@ It could be that simple.
 I mean, I like to stay away from this sort of hierarchical approach. To I'm more enlightened than you are. You know, I mean, I think you get a lot of trouble that way.
 
 [02:53:55] Art Bell:  
-Well, maybe the tunnel will find out who is and not enlightened?
+Well, maybe the tunnel will find out who is and who is not enlightened?
 
 [02:54:00] Boris Said:  
 Well, that that is certainly a possibility. I can tell you this: that if somebody says we're going to open the tunnel, I'm going.
