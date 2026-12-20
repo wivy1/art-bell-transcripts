@@ -1448,7 +1448,7 @@ Yeah, if people would be kind enough to-I have two books. Your Thoughts Are Not 
 Yeah, I was going to ask you. Better check-you may or may not still be on Facebook.
 
 [02:25:12] Neil Sanders:  
-Yeah, kind of. I don't tend to go on there all the time, but you could, you know, I'll answer a question if you send me one or whatever. And yeah, you can also get in touch with me via the website, and the website's got like sort of previous interviews that I've done on there and such like that as well.
+Yeah, kind of. I don't tend to go on there all the time, but I'll answer a question if you send me one or whatever. And yeah, you can also get in touch with me via the website, and the website's got like sort of previous interviews that I've done on there and such like that as well.
 
 [02:25:27] Art Bell:  
 All right, buddy. It's been a pleasure, and we'll do it again.

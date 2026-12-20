@@ -601,7 +601,7 @@ I don't think it differs at all.
 Well,
 
 [00:43:55] Lori Toye:  
-I think it's the only way it differs are is that it's another language presented for that group of people to hear the same material.
+I think it's the only way it differs, Art, is that it's another language presented for that group of people to hear the same material.
 
 Everyone's saying the same thing. It's just how it's said.
 

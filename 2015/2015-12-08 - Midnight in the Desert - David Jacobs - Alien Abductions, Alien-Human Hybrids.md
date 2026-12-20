@@ -623,7 +623,7 @@ Exactly right. Now there have been disturbing things about this that that I've h
 Right.
 
 [01:22:12] David Jacobs:  
-Just keep moving in this direction. And in one of these accounts that I heard, they were all moving towards a flying saucer, a UFO, a space traveling vehicle, and that was one of the more disturbing ones that I heard. But that was that's one of the most common things that I hear from people, and it's such a it's such an odd thing to say. You know, if you're trying to make something up, that would just wouldn't be. I wouldn't. How would you even think of something like that? That that would be your job later on. You know, you think a job would be something like protecting, or something like protecting aliens, or helping the aliens out with their procedures, or whatever it is.
+Just keep moving in this direction. And in one of these accounts that I heard, they were all moving towards a flying saucer, a UFO, a space traveling vehicle, and that was one of the more disturbing ones that I heard. But that was that's one of the most common things that I hear from people, and it's such an odd thing to say. You know, if you're trying to make something up, that would just wouldn't be. I wouldn't. How would you even think of something like that? That that would be your job later on. You know, you think a job would be something like protecting, or something like protecting aliens, or helping the aliens out with their procedures, or whatever it is.
 
 [01:23:00] Art Bell:  
 Yeah, doctor, I really, really, really want to go to the phones. But one more question for you, and then we will. And that it that is is there among aliens? A lot of people wonder this. Is there a pecking order? Is there a hierarchy?

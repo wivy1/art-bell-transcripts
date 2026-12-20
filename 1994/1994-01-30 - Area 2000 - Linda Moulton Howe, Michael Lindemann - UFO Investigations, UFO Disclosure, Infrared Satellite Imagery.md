@@ -1108,7 +1108,7 @@ But one thing's for sure: when when Linda Moulton Howe says other realities, she
 No, we're really dealing at a realm where the human mind is challenged to rethink itself entirely, and all bets are off as to just exactly what the limits of reality may be. This is the thing that's the hardest of all. We're very used to, you know, thinking in terms of physical stuff.
 
 [01:34:17] Caller 1:  
-Yeah, I agree. I agree. I mean, I experienced something this fall when the Howe was talking about green balls of light flashing across the sky in January in I guess Colorado, and there was a large sighting in Salt Lake City. I'm surprised it didn't make the news back this September.
+Yeah, I agree. I agree. I mean, I experienced something this fall. Linda Howe was talking about green balls of light flashing across the sky in January in I guess Colorado, and there was a large sighting in Salt Lake City. I'm surprised it didn't make the news back this September.
 
 And I was up in Park City, Utah, and they saw it for miles coming across the mountains, and it was sighted by numerous people and also by the planetarium in Salt Lake City. And I felt, you know, it was just a weird feeling after seeing it because it didn't look like anything that was of a meteor or anything of that nature.
 

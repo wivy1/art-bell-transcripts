@@ -557,7 +557,7 @@ Yeah, but you have to realize that when the universe was set off, it was a prett
 You're absolutely sure, professor, that it wasn't some 0.9 civilization pushing the button on the big new shiny toy, really big collider, and then you know I mean what if that's how come we're here?
 
 [01:25:10] Michio Kaku:  
-Well, like I said before, Mother Nature is the biggest accelerator of particles that we know of. The Mother Nature has created an accelerator much bigger than the Large Hadron Collider, and it's called the Big Bang. The Big Bang is the biggest accelerator known to science, created by Mother Nature.
+Well, like I said before, Mother Nature is the biggest accelerator of particles that we know of. Mother Nature has created an accelerator much bigger than the Large Hadron Collider, and it's called the Big Bang. The Big Bang is the biggest accelerator known to science, created by Mother Nature.
 
 [01:25:30] Art Bell:  
 Yeah, but look what happened.

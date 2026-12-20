@@ -610,7 +610,7 @@ Oh, embrace the unknown!
 Yeah, right, right, right. There's other ways to get flushes. You know, you don't have to lie on a bed of nails. Ay yi yi yi.
 
 [00:59:23] Todd Robbins:  
-You know the funny thing about is I worked for the I worked for a number of circuses and there was the Russian acrobats who were you know doing these things. This one guy would have you know two, three people stand on top of him you know on his shoulders and do a two high or three high in part of the thing. And he had a bad back and he brought out this thing and it was a little portable bed of nails that he would lie down on and just rub his back into that to get the circulation going to help sprained muscles and muscle spasms and things like that.
+You know, the funny thing about it is, I worked for a number of circuses and there was the Russian acrobats who were you know doing these things. This one guy would have you know two, three people stand on top of him you know on his shoulders and do a two high or three high in part of the thing. And he had a bad back and he brought out this thing and it was a little portable bed of nails that he would lie down on and just rub his back into that to get the circulation going to help sprained muscles and muscle spasms and things like that.
 
 [00:59:59] Art Bell:  
 I don't know. Carrying around a little portable bed of nails, good conversation starter.

@@ -374,7 +374,7 @@ It is. Sunday evening means Dreamland. My guest is Doctor Richard J. Boylan, PhD
 Down to Doctor Richard Boylan. And Doctor, are you there?
 
 [00:43:34] Richard Boylan:  
-That's me.
+Yes, indeed.
 
 [00:43:35] Art Bell:  
 Good. Of all these 130 now cases that you've studied, is there any case that you would like to take the time to relay to us? You know, to give us some details on one that you find particularly intriguing.
@@ -641,7 +641,7 @@ Yeah, or plasma field just right off the skin.
 Yeah.
 
 [01:07:28] Richard Boylan:  
-Yeah, that some of what, what I've seen at Area 51 and, and at the Northrop Aerospace plant near Lancaster, where the U.S. manufactures its own copycat saucers,
+Yeah, that's similar to what I've seen at Area 51 and at the Northrop Aerospace plant near Lancaster, where the U.S. manufactures its own copycat saucers,
 
 I I was up at a national forest fire lookout station with binoculars up by Bowman Lake, looking at Beale. Oh, last must been six months ago, and I saw several lighted vehicles in the sky hovering near Beale, lit up like Christmas tree with different-colored lights, and drifting ever so slowly up towards those slightly rising hills to the east of Beale's main tarmac, but hovering there mostly. I don't know if this matches up to anything with what you saw.
 

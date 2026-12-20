@@ -1808,7 +1808,7 @@ Right?
 And a trucker called in and said, "What a how great it was to hear her songs when he was driving on the long, lonely highways, and you could really hear in his voice that he meant it."
 
 [02:04:41] Art Bell:  
-I just know. I don't remember interviewing Reba.
+I don't remember interviewing Reba.
 
 [02:04:43] Caller 26 (Bruce):  
 It was a long time ago.

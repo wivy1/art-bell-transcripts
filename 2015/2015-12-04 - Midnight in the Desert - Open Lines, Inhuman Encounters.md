@@ -1207,7 +1207,7 @@ Oh, really?
 Yes.
 
 [01:10:55] Caller 13 (Larry):  
-Wow, that was an that's an incredible story. I can't believe it. I don't know what you would call that.
+Wow, that's an incredible story. I can't believe it. I don't know what you would call that.
 
 [01:11:02] Art Bell:  
 I'm not sure either, and so I don't call it anything except really strange.
