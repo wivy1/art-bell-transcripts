@@ -826,7 +826,10 @@ Several. Well, more than one reason, but one of them is we feel because it has b
 That's quite all right. I'm waiting.
 
 [01:50:27] Kris Sherwood:  
-Yes, I'd like to say one of the reasons too is that this is inherently a profoundly spiritual phenomenon, very spiritual, having to do with our higher consciousness, our collective consciousness, and once it was so overrun with hoaxing and so much confusion, so much merchandising, so many you know infighting, different factions of completely not what the phenomenon is about.
+Yes, I'd like to say one of the reasons too is that this is inherently a profoundly spiritual phenomenon, very spiritual, having to do with our higher consciousness, our collective consciousness, and once it was so overrun with hoaxing and so much confusion, so much merchandising, so many you know infighting, different factions of...
+
+[01:50:49] Ed Sherwood:  
+Completely not what the phenomenon is about.
 
 [01:50:51] Kris Sherwood:  
 Yeah, it it it's like the spiritual part of it kind of shrunk back and just left the human element
