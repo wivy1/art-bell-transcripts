@@ -2343,10 +2343,13 @@ Correct. Because now look, here's what they had to do. They had to go to their w
 She probably asked me what was the pay, Jim. Jim,
 
 [02:50:31] James Collier:  
-That's exactly what they did
+That's exactly what they did say.
 
-[02:50:33] Richard C. Hoagland:  
-Say. What's the pay, Jim? Do you remember Apollo Nine?
+[02:50:33] Art Bell:  
+What's the pay?
+
+[02:50:34] Richard C. Hoagland:  
+Jim, do you remember Apollo Nine?
 
 [02:50:36] James Collier:  
 Yeah.
