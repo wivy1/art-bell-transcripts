@@ -499,7 +499,7 @@ That, it just seems impossible that this could have happened, and I realize wher
 Well, it does, it does happen, and it's still happening today. We shouldn't be so surprised that evidence can be kept secret. For example, we find that governments have- they can keep secrets.
 
 [00:47:56] Art Bell:  
-Well, you know, I know that's true, Michael, but the origins of the human being, it's such an important question that you would think that even scientists with egos regarding previously established theories would not be blind to really significant evidence like a skeleton in coal. No, no, no. How are they able to just dismiss? And how can they call themselves scientists if they do?
+Well, you know, I know that's true, Michael, but the origins of the human being, it's such an important question that you would think that even scientists with egos regarding previously established theories would not be blind to really significant evidence like a skeleton in coal. Now, how are they able to just dismiss? And how can they call themselves scientists if they do?
 
 [00:48:22] Michael Cremo:  
 Well, I just gave you the example of this William Holmes of the Smithsonian Institution, just saying, just bluntly dismissing a huge body of evidence: human skeletons, tools, all kinds of things, you know, from, from California, just because it went against the idea of human evolution.
@@ -576,7 +576,7 @@ I know Sightings, of course.
 [00:53:08] Michael Cremo:  
 Right, and and she's trying to get that message out. Now, this, this is one example of some very direct suppression that's going on.
 
-In another field, this Dr. John Mack, who's a psychiatrist at Harvard.
+In another field, this Dr. John Mack, who's a psychiatrist at Harvard University.
 
 [00:53:24] Art Bell:  
 He's been a guest on the program.
@@ -774,7 +774,7 @@ What were you saying about him?
 Well, okay. I hate to have to go over it again, but basically, Harvard is challenging Dr. Mack's credentials and area of investigation. And there's going to be some hearings or something. Is that- is that about right, Michael?
 
 [01:04:30] Michael Cremo:  
-That's right. Yeah, he's- he's- he's- the, the charges is that he's been acting irresponsibly as a scholar in, in suggesting that there may be actual- some actual truth behind these stories of alien abductions.
+That's right. Yeah, the charge is that he's been acting irresponsibly as a scholar in suggesting that there may be actual- some actual truth behind these stories of alien abductions.
 
 [01:04:49] Art Bell:  
 So there you are. Wildcard line. You're on the air with Michael Cremo. Good evening.
