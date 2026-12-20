@@ -1427,10 +1427,7 @@ Pretty small world, huh?
 I got to add something very personal. My fiancé and I are getting married in Gaither Chapel next May, and we were taking some friends through there just yesterday. And I flash back to 9/11. I'm choking up because the entire student body gathered in the chapel and we prayed together. I'll never forget that moment.
 
 [02:06:04] Art Bell:  
-Yeah, I don't think any
-
-[02:06:06] Art Bell:  
-Of us will ever forget.
+Yeah, I don't think any of us will ever forget.
 
 [02:06:07] Art Bell:  
 Yeah, what a night!

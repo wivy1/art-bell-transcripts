@@ -411,10 +411,7 @@ Photographs. They're very controversial. There are some folks that definitely de
 So.
 
 [00:41:03] Art Bell:  
-All right. Let's let's skip then and jump and
-
-[00:41:09] Art Bell:  
-Shift the gears.
+All right. Let's skip then and jump and shift the gears.
 
 [00:41:10] Dr. Brian O'Leary:  
 Yes. Well, that's that's really been my love over the last three years. About three years ago, I I began to investigate this concept. I couldn't ignore it anymore. There were too many people reminding me of Nikola Tesla and various concepts, T. Henry Moray, and these other people in history that came up with devices that evidently produced more electricity than went into it.

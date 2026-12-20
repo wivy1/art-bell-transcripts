@@ -411,10 +411,7 @@ KMJ in Fresno, yes.
 KMJ. You know that brought to mind an incident that we had reported to us just about oh ten or twelve days ago. This was a very very bizarre sighting over northeastern Fresno, California, about 9:30 p.m. on Friday night, I guess it was the 21st of January this year. Woman went out to have last smoke for the evening. She is a medical professional, a no nonsense woman, and she looked up to the north and saw two intensely bright lights, apparently pointed at her from the north, and moving towards her. She assumed it was an airliner with its landing lights on, setting up for landing in Fresno. But it turned out to be something different, quite different, and it turned out to be below the clouds. What I would like to do is allow this woman on this audio cut to describe in her own words what she saw. It's about a seventy-second cut.
 
 [00:27:24] Art Bell:  
-Go for
-
-[00:27:25] Art Bell:  
-It.
+Go for it.
 
 [00:27:25] Peter Davenport:  
 Here we go.
@@ -506,16 +503,13 @@ Next week sounds good to me, Art.
 Really? All right. Done deal. I'll call you with the details. Meanwhile, UFOs are going to court, folks. Monday with Peter Gersten. You really you ought to be on top of that one. The National UFO Reporting Center operates on donations, and if you'd like to make one, you can do so. Make a check out to the National UFO Reporting Center, PO Box 45623, University Station, two words, Seattle, Washington, zip code 98145. And there is a hotline. If something's going on right now, you know, for current reports, it's area code 206-722-3000, 24 hours a day. That's 206-722-3000. Please don't call unless you've got something going on right now. And there's also a website. What is it, Peter?
 
 [00:35:15] Peter Davenport:  
-The website is www. ufocenter. dot com. That's nine letters, one word: UFO C E N T E R.
+The website is www.ufocenter.com. That's nine letters, one word: UFO C E N T E R.
 
 [00:35:24] Art Bell:  
 Dot com.
 
 [00:35:25] Peter Davenport:  
-Dot
-
-[00:35:26] Peter Davenport:  
-Com.
+Dot com.
 
 [00:35:26] Art Bell:  
 Peter, thank you.
@@ -791,10 +785,7 @@ Russia also targets the Vatican.
 Yes, they intend to wipe the Vatican off the map. But first, they're going into the infrastructure of the church, which will in turn end up being a universal church, as Gorbachev has talked about, and as one world religion, which is really an oxymoron. Can you ever imagine an atheist professing to have religion?
 
 [00:53:50] Art Bell:  
-Yeah, I've always wondered about
-
-[00:53:52] Art Bell:  
-That.
+Yeah, I've always wondered about that.
 
 [00:53:52] Kathleen A. Keating:  
 Yeah, it's kind of it's incredible, but
@@ -1290,10 +1281,7 @@ How does it feel? Isn't that a scary feeling?
 Yeah, it is. Yeah. Because I'm not, I'm not even a Catholic.
 
 [01:19:55] Kathleen A. Keating:  
-I
-
-[01:19:56] Kathleen A. Keating:  
-Don't think you have to be.
+I don't think you have to be.
 
 [01:19:57] Art Bell:  
 I'm not even a very religious person.
@@ -1481,10 +1469,7 @@ Yes. Did you know that it has been said that he said one of his last words was t
 No, ma'am, I had not heard that.
 
 [01:31:01] Kathleen A. Keating:  
-Yeah, he couldn't see it, but something something came up behind him and pushed
-
-[01:31:06] Kathleen A. Keating:  
-Him.
+Yeah, he couldn't see it, but something something came up behind him and pushed him.
 
 [01:31:06] Art Bell:  
 He was pushed.
@@ -1759,10 +1744,7 @@ In other words, he who administers hell would have been particularly angry at Hi
 Right.
 
 [01:48:01] Art Bell:  
-I'm putting it simply here, but I'm trying to get
-
-[01:48:03] Art Bell:  
-It.
+I'm putting it simply here, but I'm trying to get it.
 
 [01:48:03] Kathleen A. Keating:  
 He created martyrs, and that was wrong as far as Lucifer was concerned. A lot of people went to heaven because they believed in God.
@@ -1935,19 +1917,16 @@ All right. How are you?
 [01:57:11] Caller 1 (Chris):  
 Fine, thank you. My name is Chris, and I'm in Long Beach, California. And I'm someone that has traveled the world. I have lived a very fortunate life as the son of a very wealthy man, and I attribute most of my knowledge about life because of my travels. And I've concentrated when I traveled to study people and the way we live, and and to study our relationship with the earth. And something unique about my life, which has been increasing over the past year, are clairvoyant experiences that I've never shared with anyone except Linda Moulton Howe, outside of my own family, and this includes also healing animals, pets in the neighborhood, freeing them from disease, and it's nothing that I can control. It's something that something happens to me. I know it's something I should do, and I see an injured animal and I do it, or I'll have these visions just shortly before I wake up of something that will happen that day, and I'm able to give exact details of an incident and tell someone in my family something that will happen to them that has prevented injury, and even fires. in automobiles and car accidents that happen later on in the day. I've told about it first thing in the morning. 
 
-But the vision that is coming up constantly, very frequently, as a matter of fact, in the past two months, is I'm standing in front of masses of people who are running in fear. I don't know what it is they're running from, but the first time I had this vision, I saw the face of Jesus in the sky, or of God. That's what I related it to, and people were just in fear, but I was standing there calm and relaxed and content. And I myself have. tried the best that I can to prepare myself for whatever it is that's going to happen that I feel is coming. I don't know how I know about it, or it's just these. It's like something's being put into my body spiritually. I feel I'm transforming at a very rapid rate lately, and it scares myself. That's I just don't share it with many people, but I think the audience that you have on the on the radio tonight might be able to appreciate it,
+But the vision that is coming up constantly, very frequently, as a matter of fact, in the past two months, is I'm standing in front of masses of people who are running in fear. I don't know what it is they're running from, but the first time I had this vision, I saw the face of Jesus in the sky, or of God. That's what I related it to, and people were just in fear, but I was standing there calm and relaxed and content. And I myself have. tried the best that I can to prepare myself for whatever it is that's going to happen that I feel is coming. I don't know how I know about it, or it's just these. It's like something's being put into my body spiritually. I feel I'm transforming at a very rapid rate lately, and it scares myself. That's I just don't share it with many people, but I think the audience that you have on the on the radio tonight might be able to appreciate it, especially since-
 
 [01:59:43] Art Bell:  
-Especially since you're
-
-[01:59:44] Art Bell:  
-Having these visions now frequently,
+You're having these visions now frequently?
 
 [01:59:46] Caller 1 (Chris):  
-Very frequently, at least once a week. This is visions happen to me maybe two or three times a year. Now it's weekly.
+Very frequently, at least once a week. Visions happen to me maybe two or three times a year. Now it's weekly.
 
 [01:59:53] Art Bell:  
-Okay, Kathleen, will there be increasing numbers of people like this with visions like this as the time approaches.
+Okay, Kathleen, will there be increasing numbers of people like this with visions like this as the time approaches?
 
 [02:00:01] Kathleen A. Keating:  
 As we get closer to the warning, more and more people are going to be having these. And the Bible said that our children will dream dreams, and you will see things that will happen. There'll be a lot more prophets, good and bad. But I think what Chris is experiencing is something that is the norm. That he's getting closer and closer to God. He certainly has gifts from God that help the animals and mankind around him. He's very in tune to what's happening, and I think God uses people with these blessings to get the word out. It's sort of like pack your spiritual bags. We're getting ready.
@@ -1968,10 +1947,7 @@ That's a disconcerting thought, isn't it?
 That's an honest thought.
 
 [02:01:04] Kathleen A. Keating:  
-But see, Art, that's the whole thing of this. You've got the chance to send yourself to purgatory or
-
-[02:01:12] Kathleen A. Keating:  
-Heaven.
+But see, Art, that's the whole thing of this. You've got the chance to send yourself to purgatory or heaven.
 
 [02:01:12] Art Bell:  
 Huh.
@@ -2249,10 +2225,7 @@ Sweating bullets, if not swallowing them. Listen, Russia.
 Yes.
 
 [02:14:14] Art Bell:  
-We have to have that discussion. Russia somehow plays a part in the way all this unfolds, doesn't
-
-[02:14:21] Art Bell:  
-It?
+We have to have that discussion. Russia somehow plays a part in the way all this unfolds, doesn't it?
 
 [02:14:21] Kathleen A. Keating:  
 It does, and you can go back to Fatima, where it's mentioned in prophecy, and even before that, into the 14, 1500s. Russia is going to be the main problem. It still is the problem. The Cold War is not over. It's a ruse. Gorbachev said so himself in a speech in 1984.
@@ -2660,16 +2633,10 @@ Oh, it frightened me to death at first.
 But but you don't you don't regard that as a demonic encounter?
 
 [02:38:14] Caller 9 (Julia):  
-Well, no. It frightened me because it was unusual, and I think we question anything that is
-
-[02:38:19] Caller 9 (Julia):  
-Unusual.
+Well, no. It frightened me because it was unusual, and I think we question anything that is unusual.
 
 [02:38:20] Art Bell:  
-Yeah, but if you hadn't gone under the covers, you might have a totally different point of view, right
-
-[02:38:23] Art Bell:  
-Now.
+Yeah, but if you hadn't gone under the covers, you might have a totally different point of view, right now.
 
 [02:38:23] Caller 9 (Julia):  
 But I, but I brought the covers back over my head and opened my eyes, and witnessed the pink light, and a peace came over me, and I saw the pink light. At this point, was pink. It went out of the house.
@@ -2797,10 +2764,7 @@ I'm listening to you on the internet.
 Yes, hi Steve.
 
 [02:42:46] Caller 11 (Steve):  
-Yeah, I don't mean to. I mean, I'm not trying to discredit her or
-
-[02:42:49] Caller 11 (Steve):  
-Anything.
+Yeah, I don't mean to. I mean, I'm not trying to discredit her or anything.
 
 [02:42:50] Art Bell:  
 But say what you want to say.
@@ -2809,10 +2773,7 @@ But say what you want to say.
 I have to ask about Adam and Eve. The strange thing is, is that you know, in seven days or whatever, God created everything, or was it five?
 
 [02:42:59] Art Bell:  
-Well, I think it was six, and he rested
-
-[02:43:02] Art Bell:  
-On the seventh day.
+Well, I think it was six, and he rested on the seventh day.
 
 [02:43:02] Caller 11 (Steve):  
 He rested. Yes, but in those days, he after doing after creating the trees and the earth and everything else around it, then he created man with these animals. But the strange thing is, is that in fact you have fossils of dinosaurs and things that lived millions and perhaps billions of years before us.
@@ -3151,10 +3112,7 @@ All right, west of the Rockies, you're on the air with Kathleen Keating. Hi.
 Good morning. This is Bill in Burbank again. Art, how are you?
 
 [02:56:38] Art Bell:  
-Okay, Bill, you're going to have to yell at us. You're
-
-[02:56:40] Art Bell:  
-Not very loud.
+Okay, Bill, you're going to have to yell at us. You're not very loud.
 
 [02:56:40] Caller 16 (Bill):  
 Oh, I'm sorry. I'll talk a little bit louder. I've been listening with to this show with much interest, but I'm confused about the Antichrist and what Jesus the Christ might have had to say about him, because I I have a problem with all of the the fear and and awesomeness of the the whole topic tonight because I don't remember anything attributed to Jesus that was of that flavor, that tone, that left that message. If you know what I mean. In all of your years of researching this and speaking with various theologians and and biblical biblical scholars, has anyone ever brought anything to your attention that could be attributed to Jesus?
@@ -3198,10 +3156,7 @@ It is. It is. I I don't think that this Pope is the Antichrist at all, but I do 
 You sound so much like Father Malachi.
 
 [03:00:36] Kathleen A. Keating:  
-We agreed on this particular
-
-[03:00:39] Kathleen A. Keating:  
-Subject.
+We agreed on this particular subject.
 
 [03:00:40] Art Bell:  
 Obviously, obviously, first time calling a line. You're on the air with Kathleen Keating. Hi.

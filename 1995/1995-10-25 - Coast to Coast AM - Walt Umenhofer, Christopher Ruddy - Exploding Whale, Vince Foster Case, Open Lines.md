@@ -1787,10 +1787,7 @@ Well, it'd have to be. Clinton with the FBI. The FBI is protecting Clinton becau
 Doc, doc, doc. It is not gossip. Well, you know,
 
 [02:22:55] Caller 20 (Doctor Democrat):  
-I don't trust these foreigners, anyways. I mean, they're all in it for big bucks. As
-
-[02:23:02] Caller 20 (Doctor Democrat):  
-Far as this Rudy guy,
+I don't trust these foreigners, anyways. I mean, they're all in it for big bucks. As far as this Rudy guy,
 
 [02:23:03] Art Bell:  
 As far as who?
@@ -1811,10 +1808,7 @@ Has absolutely... He's just a young punk trying to make money, that's all. He th
 Wait a minute. He was totally discredited on sixty minutes. You know what I thought? I thought sixty minutes was discredited when you start pulling things out of the middle of somebody's sentence in the edit room. Don't you don't you think there's a few ethical problems with that, Doc?
 
 [02:23:40] Caller 20 (Doctor Democrat):  
-Hey, Mike Wallace has more credibility than anybody. Mike Wallace has been doing this since the beginning of sixty
-
-[02:23:47] Caller 20 (Doctor Democrat):  
-Minutes.
+Hey, Mike Wallace has more credibility than anybody. Mike Wallace has been doing this since the beginning of 60 Minutes.
 
 [02:23:47] Art Bell:  
 And haven't you seen sixty minutes change over the years, Doc?
@@ -1979,10 +1973,7 @@ Is it Art Bell?
 Yes.
 
 [02:30:03] Caller 23 (Elwood):  
-Yes, this is Elwood from KTA, Country up
-
-[02:30:07] Caller 23 (Elwood):  
-In Spokane.
+Yes, this is Elwood from KTA, Country up in Spokane.
 
 [02:30:08] Art Bell:  
 Spokane, okay. Get close to your phone and yell at us.
@@ -2186,10 +2177,7 @@ Yeah, how's it going, Art?
 Okay.
 
 [02:52:28] Caller 26 (Mike):  
-This
-
-[02:52:29] Caller 26 (Mike):  
-Is Mike from California.
+This is Mike from California.
 
 [02:52:31] Art Bell:  
 Yes, Mike.

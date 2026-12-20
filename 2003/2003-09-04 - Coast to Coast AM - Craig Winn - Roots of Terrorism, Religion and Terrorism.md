@@ -1475,7 +1475,13 @@ I think he did say that.
 Well, I, my, my text that I have of it was it was a little bit more on
 
 [02:15:00] Art Bell:  
-More more or less. More more or less, he said that. What what would you have recommended as a remedy? Is what I'm trying to get to here. Versus to
+More or less.
+
+[02:15:02] Caller 8:  
+“We’re going to get those guys”?
+
+[02:15:03] Art Bell:  
+More or less, he said that. What would you have recommended as a remedy? Is what I'm trying to get to here. Versus to
 
 [02:15:09] Caller 8:  
 Admit the reason for the reason it happened. Now to get back to what your guest was saying, Osama bin Laden was a member of the CIA. He's also very close to the Bush family. Salam.

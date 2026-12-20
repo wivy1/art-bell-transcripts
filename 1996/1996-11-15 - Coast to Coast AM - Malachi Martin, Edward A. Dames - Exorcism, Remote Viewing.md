@@ -2393,10 +2393,7 @@ What about it? What it says that they forbidding the the priests to get married.
 Ah, West of the Rockies. You're on the air with Dr. Martin. Hi.
 
 [02:42:00] Caller 13 (Joe):  
-Oh, good. I'm glad I got
-
-[02:42:02] Caller 13 (Joe):  
-Through. How you doing, Art?
+Oh, good. I'm glad I got through. How you doing, Art?
 
 [02:42:03] Art Bell:  
 Fine, sir. Where are you?

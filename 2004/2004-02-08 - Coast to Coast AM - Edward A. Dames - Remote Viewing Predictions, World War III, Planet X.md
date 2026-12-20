@@ -620,10 +620,16 @@ It's quality of life issues and a sense of well-being. I have all the money I ne
 No, no, no, no, no.
 
 [00:57:35] Edward A. Dames:  
-Well, I get the point. The same.
+Well, I could apply the same...
 
 [00:57:37] Art Bell:  
-No, no, no, no. Similar logic. No, no, no. No, yeah, it gets hot, but no, this is one of the most beautiful spots on earth. It depends on how you think about. Yeah, it's true. People come from New York and they come to where I'm and they go, "Whoa, barren land! I can't handle it. Get me back to the buildings." Well, to me, this is stark, beautiful, unobtainium.
+No, no, no, no.
+
+[00:57:38] Edward A. Dames:  
+Similar logic.
+
+[00:57:39] Art Bell:  
+No, no, no. No, yeah, it gets hot, but no, this is one of the most beautiful spots on earth. It depends on how you think about it. Yeah, it's true. People come from New York and they come to where I'm and they go, "Whoa, barren land! I can't handle it. Get me back to the buildings." Well, to me, this is stark, beautiful, unobtainium.
 
 [00:58:02] Edward A. Dames:  
 I used to do a lot of work for Fortune 500 companies, and what I'm doing now is what I want to do.

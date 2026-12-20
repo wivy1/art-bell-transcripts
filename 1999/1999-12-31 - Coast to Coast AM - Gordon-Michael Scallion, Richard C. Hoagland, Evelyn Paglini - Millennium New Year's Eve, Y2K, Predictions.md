@@ -1289,10 +1289,7 @@ And that would be on Saturday. Saturday morning, right?
 Saturday morning.
 
 [02:43:00] Art Bell:  
-Okay, so what do you think is going to happen though when we get
-
-[02:43:05] Art Bell:  
-To the business day?
+Okay, so what do you think is going to happen though when we get to the business day?
 
 [02:43:08] Caller 4:  
 Well, that's interesting you bring that up because Israel has the work week that starts with Monday and ends with Friday. We have our weekend on Friday and Saturday, not Saturday and Sunday.
@@ -6057,22 +6054,7 @@ Yeah, just turn it off. I'm in. My name's Sean. I'm in Delaware.
 Yes, sir.
 
 [06:09:20] Caller 56 (Sean):  
-And I'm also ham opera. When Skye
-
-[06:09:25] Caller 56 (Sean):  
-Was
-
-[06:09:27] Caller 56 (Sean):  
-On,
-
-[06:09:28] Art Bell:  
-Talking about
-
-[06:09:29] Art Bell:  
-The
-
-[06:09:29] Caller 56 (Sean):  
-Sunspots.
+And I'm also a ham operator. When Scallion was on, talking about the sunspots?
 
 [06:09:30] Art Bell:  
 Yeah, he was right. By the way, there is a storm going on right now.

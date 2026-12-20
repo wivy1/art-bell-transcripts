@@ -2228,7 +2228,7 @@ Christmas.
 Okay. Well, okay. You know, you talk about the power of prayer and those kind of things. Well, my girlfriend's riding with me, and she prayed, and boom, got on.
 
 [02:15:45] Art Bell:  
-Power. Maybe there's something going on there. All right. Anyway, here you are. So.
+Power of prayer. Maybe there's something going on there. All right. Anyway, here you are. So.
 
 [02:15:48] Caller 2:  
 Okay. Well, I have a question. I'd like to say first of all that I too am a Christian fundamentalist, and this is probably one of my favorite radio programs.

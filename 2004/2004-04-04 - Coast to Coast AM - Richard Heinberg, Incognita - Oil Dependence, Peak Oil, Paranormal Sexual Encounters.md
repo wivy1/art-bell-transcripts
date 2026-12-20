@@ -1091,7 +1091,7 @@ Yes.
 In all the things, that's very interesting, actually. In all the things that Tesla did patent, nowhere did you see a free source of energy. Nowhere did you see a patent that describes a tower that rises into the air and plucks from the atmosphere power that would drive our cities and our vehicles.
 
 [01:53:45] Richard Heinberg:  
-Right. His broadcast energy system relied on conventional energy sources to produce the power. In other words, hydroelectricity and-
+Right. His broadcast energy system relied on conventional energy sources to produce the power. In other words, hydroelectricity and so on.
 
 [01:53:58] Art Bell:  
 All right. Very good. Wildcard line, you're on the air with Richard Heinberg. Hi, or Heinberg. I'm sorry.

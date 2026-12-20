@@ -697,7 +697,7 @@ Our friend was so startled that he turned around and started to run the timber o
 Sure, sure."
 
 [01:02:38] Caller 12:  
-Several years later, some mining engineers were looking at the maps of the old mines, and they were examining the ward, and it has all the details. And said, " My goodness, there was a fatal cave-in the tunnel number so and so. That was the one.
+Several years later, some mining engineers were looking at the maps of the old mines, and they were examining the ward, and it has all the details. And said, " My goodness, there was a fatal cave-in in the tunnel number so and so. That was the one.
 
 [01:02:57] Art Bell:  
 That is really eerie.
@@ -838,13 +838,13 @@ Doing Las Vegas?
 Yes, sir.
 
 [01:13:03] Caller 15:  
-I'd like to relate an experience I had, but first I'd like to see if I can jog your memory. The last time I called in was a year or so ago, and I'd put out a question over the air, and I think the somewhat apropos tonight also. The question that you put out was that night was, "What do you think the purpose of life is?"
+I'd like to relate an experience I had, but first I'd like to see if I can jog your memory. The last time I called in was a year or so ago, and I'd put out a question over the air, and I think it's somewhat apropos tonight also. The question that you put out was that night was, "What do you think the purpose of life is?"
 
 [01:13:23] Art Bell:  
 That's right.
 
 [01:13:24] Caller 15:  
-And I my call to you was a story that was related to me, and I told you at the time I wasn't sure. I believe they accepted it, as that we were. This is where I want to see if I can jog your memory. We were all gods and goddesses, and we had everything and could do everything. And so we decided to play a game, and the game was called Life. And part of the rules of the game.
+And I my call to you was a story that was related to me, and I told you at the time I wasn't sure I believed or accepted it, is that we were. This is where I want to see if I can jog your memory. We were all gods and goddesses, and we had everything and could do everything. And so we decided to play a game, and the game was called Life. And part of the rules of the game.
 
 [01:13:45] Art Bell:  
 I remember.
@@ -864,7 +864,7 @@ And in our dealings, they asked that I would I sell the poster for them. I agree
 Oh, I remember the time.
 
 [01:14:35] Caller 15:  
-Uh huh. And so I agreed to make the trip, and I went up there. And the evening that I arrived in San Francisco, I before I decided to get a hotel, I decided to eat in a restaurant. Then after that, I went to a piano bar. Thought I'd kind of rest for a while and listen to some music. And a fellow sitting next to me at the piano bar and I got to talking, and I let him know was up from L.A. and he said, " Well, you don't have to get a hotel. There's a house that I know of that isn't being occupied right now, and I've got the key, and you're welcome to use it."
+Uh huh. And so I agreed to make the trip, and I went up there. And the evening that I arrived in San Francisco, I before I decided to get a hotel, I decided to eat in a restaurant. Then after that, I went to a piano bar. Thought I'd kind of rest for a while and listen to some music. And a fellow sitting next to me at the piano bar and I got to talking, and I let him know that I was up from L.A. and he said, " Well, you don't have to get a hotel. There's a house that I know of that isn't being occupied right now, and I've got the key, and you're welcome to use it."
 
 I went to the house, and it was on a street of the old Victorian homes that are so frequent in San Francisco. This was about a middle of a block, and it was the only one in a whole row of Victorian homes on that block that was set in from the others. I thought that was interesting. I went up the porch and unlocked the door and turned on a light and went inside.
 
@@ -1251,7 +1251,7 @@ Just like the old window shades. It just went straight up and vanished, and that
 I know what you mean,
 
 [01:36:58] Caller 21 (John):  
-And I'll never forget it. That we had other interesting happenings in that house too. At clocks that would mysteriously just slide off the shelf and drop onto the floor for no reason at all.
+And I'll never forget it. That we had other interesting happenings in that house too. We had clocks that would mysteriously just slide off the shelf and drop onto the floor for no reason at all.
 
 [01:37:13] Art Bell:  
 Well, this has been sphincter tightening enough for me.
@@ -1293,7 +1293,7 @@ He was, and we were joking about a local casino. There were, I like, and he didn
 Yeah.
 
 [01:38:22] Caller 22 (Chris):  
-And it was very sudden. Nobody was expecting it. He died very quickly, and in his rocking chair, eating a candy bar. And about six months later, my brother was taking a nap. He worked graveyard, and he had to sleep during the day. And he had somebody watch him and his children in the in the other room. Well, in his dream, he heard a phone ring. Now he has no phone in his bedroom. In his dream, he heard the phone ring, and he picks up the phone, and it's my father on the other end of the line. Now, my father was a compulsive gambler, and I think one of the things that killed him was the stress of having gambled away everything that he and my mom had.
+And it was very sudden. Nobody was expecting it. He died very quickly, and in his rocking chair, eating a candy bar. And about six months later, my brother was taking a nap. He worked graveyard, and he had to sleep during the day. And he had somebody watching his children in the in the other room. Well, in his dream, he heard a phone ring. Now he has no phone in his bedroom. In his dream, he heard the phone ring, and he picks up the phone, and it's my father on the other end of the line. Now, my father was a compulsive gambler, and I think one of the things that killed him was the stress of having gambled away everything that he and my mom had.
 
 [01:39:02] Art Bell:  
 Guilt.

@@ -218,24 +218,24 @@ I see the pile right there.
 Yeah, that's right. The pile's been growing for years, so basically, it's going to be mostly the same bumper music with a couple of additions, and I'll keep adding, you know, as long as I'm around.
 
 [00:12:54] Keith Rowland:  
-Great, great. Well, any particular guest that you're anxious to have on? I mean, it's been a while since you've been able to interview them. You got some guests that are favorites of yours that you want to bring up the first few weeks? Can you tell us a little bit about...
+Great, great. Well, any particular guests that you're anxious to have on? I mean, it's been a while since you've been able to interview them. You've got some guests that are favorites of yours that you want to bring up the first few weeks? Can you tell us a little bit about...
 
 [00:13:05] Art Bell:  
 Mmm. I haven't thought a lot about it. I'm going to have Peter Davenport on probably the first night.
 
 [00:13:11] Keith Rowland:  
-Well, people have been missing Peter. He's been... was a very important part of the show. So...
+Well, people have been missing Peter. He was a very important part of the show. So...
 
 [00:13:15] Art Bell:  
 Back he will be, and that'll probably be on the first night. And then who knows from there? I mean, we're... As I said, we're going to mix it up. I'll have new guests, guests I've not had before. I'll have a lot more open lines, and I don't know. That's a hard question, Keith. We'll take it as it comes.
 
 [00:13:31] Keith Rowland:  
-Okay, we'll have those weird open lines. Time travelers ought to start tuning into our time frame here.
+Okay, we're going to have those weird open lines. Time travelers ought to start tuning into our time frame here.
 
 [00:13:36] Art Bell:  
-Absolutely, that's one of my favorites.
+Absolutely, that's one of my favorites. I love time travel.
 
-[00:13:38] Keith Rowland:  
+[00:13:39] Keith Rowland:  
 Absolutely.
 
 [00:13:40] Art Bell:  
@@ -284,7 +284,7 @@ I'm sure. It's still good to have you back, though.
 Thank you.
 
 [00:15:48] Keith Rowland:  
-Well, let's clear up a few other things that... Questions have come up along the ways as part of your leaving the airwaves.
+Well, let's clear up a few other things that... Questions have come up along the way as part of your leaving the airwaves.
 
 [00:15:53] Art Bell:  
 Sure.
@@ -338,7 +338,7 @@ A moot point.
 Yeah.
 
 [00:17:53] Art Bell:  
-I think so. So in other words, they felt, well, the contract changed; they're not there. It's not easy to get them. It wouldn't be; it'd be very expensive to put them back up again, so I guess they decided. So, and everybody should remember: I don't own those; Premiere owns those.
+I think so. So in other words, they felt, well, the contract changed; they're not there. It's not easy to get them. It would be very expensive to put them back up again, so I guess they decided. So, and everybody should remember: I don't own those; Premiere owns those.
 
 [00:18:06] Keith Rowland:  
 And so, to clarify, just the fact that you're coming back on the air doesn't mean those files are going to magically appear now.
@@ -371,7 +371,7 @@ That kind of brings us up to date on what's been happening during this time off.
 Right.
 
 [00:19:50] Keith Rowland:  
-As you know, the UFO research still goes on, and there's a lot of people out there and a lot of groups out there still doing the work. But we haven't heard a lot of it. You haven't been there to bring us up to date, and we've been missing Peter's reports and so on. And what do you think the status of UFO research area is, and how are you going to still handle that area?
+As you know, the UFO research still goes on, and there's a lot of people out there and a lot of groups out there still doing the work. But we haven't heard a lot of it. You haven't been there to bring us up to date, and we've been missing Peter's reports and so on. And what do you think the status of the UFO research area is, and how are you going to still handle that area?
 
 [00:20:09] Art Bell:  
 Well, I think the information, incoming information, is as hot as ever. Now there's internecine warfare and always has been in the UFO community, and I expect that to continue, much as the Israelis and Palestinians continue to kill each other on a regular basis. The ufologists continue to do that, but that's not really a lot different than any other area like it, where there are researchers with very differing opinions on very controversial subjects. So this kind of warfare will continue.
@@ -425,7 +425,7 @@ So what's your take on kind of the hottest issues, the things that the people of
 I think the big questions in life are whether there's anything after life, because life, after all, is a very, very, very short affair, cosmic plan of things. So that's the biggest question for me. That... And so you explore many areas and you look for evidence of a life after this life, and then of course there are all sorts of paranormal phenomena, many of which are absolutely real, in my opinion, because I've experienced many myself. So these are really important questions, and that's I guess the center of what this show pursues and will continue to.
 
 [00:24:00] Keith Rowland:  
-That has been a characteristic of your show is you'll pursue things that nobody else will, and that's the surprise of the show. And you can't really put a label on the show and say, “Well, it's just this or it's just that,” because you just never know what might come.
+Well, that has been a characteristic of your show is you'll pursue things that nobody else will, and that's the surprise of the show. And you can't really put a label on the show and say, “Well, it's just this or it's just that,” because you just never know what might come.
 
 [00:24:11] Art Bell:  
 People do that though; they assign labels. And with me, it is the paranormal. But you know, I've interviewed mafia wives. I've interviewed people who are in phone booths in the desert. I've interviewed, you know, show-type people and actors and actresses and gosh, all kinds of people. So you know, those who have listened for a long time know that is true. Expect that of me in the future and more. I mean, basically, who the hell knows?
@@ -434,7 +434,7 @@ People do that though; they assign labels. And with me, it is the paranormal. Bu
 Yeah. Well, speaking of weird, interesting things, you just showed me today. You've got a picture that's come in from some anomaly out in the desert.
 
 [00:24:50] Art Bell:  
-Well, you were here. You were here. I think when my friend came and my friend, another ham operator here in town, found a circle out in the desert among probably hundreds of square miles of shrubbery - an area, perfect circle, nearly about 200 feet in diameter - with nothing in it, nothing growing. I mean, the growth everywhere else, but in this circle, nothing grows. And so he brought back a soil sample. He tested it for alkaline content, and it was okay for that. He brought it over to me. I happen to have a device to test for radiation, and we did, and it was far above background, and so today he came over and borrowed the device, went back, measured the circle, and it is... I'll be damned if it's not radioactive. So something out there, and we have a satellite pic. We actually went back to the TerraServer and looked at a satellite picture about 15 years old, and that circle was there. It's been there for 15 years and nothing grows. Nothing grows. So something was there, Keith, and the background radiation above background level is very apparent.
+Well, you were here. You were here. I think when my friend came and my friend, another ham operator here in town, found a circle out in the desert among probably hundreds of square miles of shrubbery - an area, perfect circle, nearly about 200 feet in diameter - with nothing in it, nothing growing. I mean, the growth everywhere else, but in this circle, nothing grows. And so he brought back a soil sample. He tested it for alkaline content, and it was okay for that. He brought it over to me. I happen to have a device to test for radiation, and we did, and it was far above background, and so today he came over and borrowed the device, went back, measured the circle, and it is... I'll be damned if it's not radioactive. So something out there, and we have a satellite picture. We actually went back to the TerraServer and looked at a satellite picture about 15 years old, and that circle was there. It's been there for 15 years and nothing grows. Nothing grows. So something was there, Keith, and the background radiation above background level is very apparent.
 
 [00:26:05] Keith Rowland:  
 Well, I hope it's something we'll pursue and bring on the air and talk about, and we'll have some pictures on the website, huh?

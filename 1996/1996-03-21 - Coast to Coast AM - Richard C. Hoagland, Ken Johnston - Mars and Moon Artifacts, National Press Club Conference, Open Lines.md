@@ -817,13 +817,7 @@ Well, on that particular case, this was Apollo 14, and after we had received the
 Yes, sir.
 
 [01:09:03] Ken Johnston:  
-Where the next day I was to check it back out and show it to the rank and file engineers and scientists at at Johnson Space Center. While we were viewing it the second time, and several of my friends sitting next to me, I tell me was telling them, " You can't believe what we saw on the backside of it. Where you see the viewers were approaching the same crater, and we went past the crater. There was nothing there. I stopped the the camera, took the film out to examine it if if anything had been cut out, and there was no evidence of anything being cut out. I told the audience that we were having technical difficulties, put it back in, and finished that afternoon. I ran to Dr. Page at the Lunar Receiving Laboratory and asked him what had happened to the lights and the the outgassing steam we saw, and he kind of grinned, gave a little twinkle in the chuckle. He says there were no lights. There's nothing there, and he walked away. And we were so busy, I didn't get
-
-[01:09:50] Ken Johnston:  
-a chance to question
-
-[01:09:51] Ken Johnston:  
-him again.
+Where the next day I was to check it back out and show it to the rank and file engineers and scientists at at Johnson Space Center. While we were viewing it the second time, and several of my friends sitting next to me, I tell me was telling them, " You can't believe what we saw on the backside of it. Where you see the viewers were approaching the same crater, and we went past the crater. There was nothing there. I stopped the the camera, took the film out to examine it if if anything had been cut out, and there was no evidence of anything being cut out. I told the audience that we were having technical difficulties, put it back in, and finished that afternoon. I ran to Dr. Page at the Lunar Receiving Laboratory and asked him what had happened to the lights and the the outgassing steam we saw, and he kind of grinned, gave a little twinkle in the chuckle. He says there were no lights. There's nothing there, and he walked away. And we were so busy, I didn't get a chance to question him again.
 
 [01:09:52] Art Bell:  
 See, this is the kind of thing that it seems to me they cannot ignore. Now, during the news conference, Sarah McClendon, I'm well familiar with Sarah, White House reporter, apparently was there, and she asked who constructed these artifacts. Another journalist is wondering why the SETI program appears to be searching for extraterrestrial life, yet ignores this data. That's a damn good question. Spending what, a hundred million dollars? Was SETI or something?

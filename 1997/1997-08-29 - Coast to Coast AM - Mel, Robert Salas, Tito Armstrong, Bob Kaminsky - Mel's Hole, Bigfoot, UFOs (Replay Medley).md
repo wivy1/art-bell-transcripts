@@ -554,7 +554,13 @@ Yeah.
 But radar would definitely work.
 
 [00:22:29] Art Bell:  
-In other words, I'm just curious if we'd call a government agency to come out. But wouldn't radar return a hit from the sides of the hole and melt around down there?
+In other words-
+
+[00:22:29] Caller 5:  
+I'm just curious if he'd call a government agency to come out.
+
+[00:22:32] Art Bell:  
+But wouldn't radar return a hit from the sides of the hole and bounce around down there?
 
 [00:22:37] Caller 5:  
 No, no, no. Early directional radar. What do you use when you're driving down the highway?
@@ -611,9 +617,12 @@ That's right.
 Before I get serious, I just wanted to kind of lighten things up here and ask if you'd consider making a contract with the refuse collection department from Yakima County. You could probably make a killing on that. You know, I read an article in the paper how they wanted to close down our local dump out here, and I almost seriously suggested.
 
 [00:24:17] Art Bell:  
-Listen, there's another. Here's another possibility for you. Do you know that I live near an area where it's supposed to be a high level nuclear dump? Now, if this is really in effect a bottomless pit, whoa! You may have something that the U.S. government wants. So I could like rent this thing out.
+Listen, there's another. Here's another possibility for you. Do you know that I live near an area where it's supposed to be a high level nuclear dump? Now, if this is really in effect a bottomless pit, whoa! You may have something that the U.S. government wants.
 
-[00:24:37] Mel:  
+[00:24:35] Mel:  
+So I could like rent this thing out.
+
+[00:24:37] Art Bell:  
 You're damn right.
 
 [00:24:39] Art Bell:  
@@ -1043,7 +1052,10 @@ To throw junk into.
 Yeah, yeah, it's always been done.
 
 [00:39:42] Art Bell:  
-Well, I remember when I was a kid, I used to like to throw you know, throw stuff off bridges and stuff like that, and into holes just to hear it hit bottom. Ain't never, never heard anything hit.
+Well, I remember when I was a kid, I used to like to throw you know, throw stuff off bridges and stuff like that, and into holes just to hear it hit bottom.
+
+[00:39:52] Mel:  
+Never, never heard anything hit.
 
 [00:39:54] Mel:  
 I mean, if you hit the side, of course, but if you just drop it straight down,
@@ -1052,7 +1064,13 @@ I mean, if you hit the side, of course, but if you just drop it straight down,
 Straight down, yeah, nine and a half feet. It goes straight. Nine and a half feet is certainly large enough so that if you got in the center and dropped it straight down, it would go straight down, right?
 
 [00:40:05] Mel:  
-Yeah, you, you can, you can just, you know, lean right over there and get it going straight down. You know, and as far as anything I can see, you know, visually, you know, with a, you know, halogens and flashlights, the light just what fades away into blackness. You've got nothing after a while. You know, I mean, you can see as far as the beam will go, and that's it.
+Yeah, you, you can, you can just, you know, lean right over there and get it going straight down. You know, and as far as anything I can see, you know, visually, you know, with a, you know, halogens and flashlights,
+
+[00:40:18] Art Bell:  
+The light just, what, fades away into blackness?
+
+[00:40:21] Mel:  
+You've got nothing after a while. You know, I mean, you can see as far as the beam will go, and that's it.
 
 [00:40:26] Art Bell:  
 Does anybody have any theories about? You said a dog was thrown into the hole.

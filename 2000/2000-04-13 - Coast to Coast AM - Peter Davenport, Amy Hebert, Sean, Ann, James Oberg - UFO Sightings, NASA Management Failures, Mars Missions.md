@@ -8,7 +8,7 @@
 From the High Desert and the Great American Southwest, I bid you all good evening and or good morning wherever you may be across this great land of ours, commercially heard from the Tahitian and Hawaiian Islands eastward to the Caribbean and the U.S. Virgin Islands, south into South America, north all the way to the pole, and of course worldwide on the internet. This is Coast to Coast AM, and I'm Art Bell. Hour number one, Peter Davenport. Two great reports directly ahead. Hour number two, James Oberg, who worked at NASA's Mission Control in Houston for 20 years. 20 years, and we're going to talk about NASA and what's going on with Mars and a lot of things with James, and he has a lot of things to say, actually. So it's going to be a very very interesting night. All of that gets underway after a brief pause. Here comes my old friend Peter Davenport from the National UFO Reporting Center in Seattle, where it's always busy, and you know when something is really happening, when it's happening in the now. Peter Davenport is the guy who usually gets a call. He's got a hotline up there. He's got a website up for you to give reports. It's a kind of a place that concentrates the kind of reports that we want to hear about here. And he's done it once again. From Seattle, Washington, here is Peter Davenport. Hi, Peter.
 
 [00:02:00] Peter Davenport:  
-Good evening, Art. I think we have a couple of interesting programs for our listeners tonight. One during the first half hour, a case that happened actually about four and a half years ago that we're going to revisit tonight. I hope because we have a very interesting guest who's done some wonderful investigation, UFO investigator from Texas, and I think we have some neat, fresh, new information about a really dramatic case that happened about four and a half years ago. The second half hour, of course, some more recent information sighting that occurred over Oregon just about two nights ago. So, I think we have some interesting material for our listeners. This first half hour, you know, one of the frustrating things of the programs we do is we touch on a case and then because of how fast these cases oftentimes come in,
+Good evening, Art. I think we have a couple of interesting programs for our listeners tonight. One during the first half hour, a case that happened actually about four and a half years ago that we're going to revisit tonight. I hope because we have a very interesting guest who's done some wonderful investigation, UFO investigator from Texas, and I think we have some neat, fresh, new information about a really dramatic case that happened about four and a half years ago. The second half hour, of course, some more recent information, a sighting that occurred over Oregon just about two nights ago. So, I think we have some interesting material for our listeners. This first half hour, you know, one of the frustrating things of the programs we do is we touch on a case and then because of how fast these cases oftentimes come in,
 
 [00:02:56] Art Bell:  
 It's on to the next thing.
@@ -29,7 +29,7 @@ That's right.
 That's what I'd like to do too. But to set the stage tonight, I know we have a guest standing by from Texas here. It's pretty late out there. What I'd like to do to set the stage is replay a short, 40-second audio cut. This came into us five minutes after the incident occurred over western Pennsylvania, Adamsville, Pennsylvania, up in the northwestern corner of Pennsylvania. This is a report that came to us, one of many from Pennsylvania, from a young woman who just stepped out of her car and she saw this blue, flickering, perfectly circular ball of light go streaking across the sky. Let me play this, and then we'll go to our guest out in The Colony, Texas, and let her give us the rest of the story. Here we are, Adamsville. This is the early morning hours of the 25th of August, 1995. The same day that Windows 95 was being released out here in Seattle. Here we go. This is what happened over Pennsylvania four and a half years ago.
 
 [00:04:51] Unknown Speaker 1 (recording):  
-My car and we were getting ready to pull out of the driveway, and all of a sudden I heard my mom say, "Look at that!" And I looked up in the sky, and the entire sky was like a light blue, like daytime.
+We were in the car and we were getting ready to pull out of the driveway, and all of a sudden I heard my mom say, "Look at that!" And I looked up in the sky, and the entire sky was like a light blue, like daytime.
 
 [00:04:59] Peter Davenport (recording):  
 Yeah.
@@ -857,13 +857,13 @@ That's a curious thing because first, the people coming to work for it are just 
 Sure.
 
 [00:43:33] James Oberg:  
-In fact, that's something that NASA and the management that NASA realizes that it can get the brightest, the most dedicated people, who will work for inadequate salaries and put up with poor management and bad leadership because they're all devoted to this idea of space flight.
+In fact, that's something that NASA and the management that NASA realizes that it can get the brightest and most dedicated people, who will work for inadequate salaries and put up with poor management and bad leadership because they're all devoted to this idea of space flight.
 
 [00:43:49] Art Bell:  
 It's just like radio, James. People love the job so much they'll come work for pennies.
 
 [00:43:55] James Oberg:  
-Well, a lot of folks in the space business catch on though after a while and realize how much their friends are making outside in the real world, and so there's this hemorrhage of talent, especially the kind of talent of people who are realistic that you want to have around. That's why I think we're having these problems at Mars and elsewhere is that after a while enthusiasm can wear out, and the people you want to keep, the people they're losing.
+Well, a lot of folks in the space business catch on though after a while and realize how much their friends are making outside in the real world, and so there's this hemorrhage of talent, especially the kind of talent of people who are realistic that you want to have around. That's why I think we're having these problems at Mars and elsewhere is that after a while enthusiasm can wear out, and the people you want to keep are the people they're losing.
 
 [00:44:24] Art Bell:  
 Well, I do remember the spirit of NASA, and what you're saying is that's kind of waned. That's with a hemorrhaging of talent.
@@ -986,7 +986,7 @@ Yeah, I've been told that there were officials who were aware that there were fa
 I've heard the phrase about killing the messenger too.
 
 [01:01:50] James Oberg:  
-And that's what happened. That's one of the other reasons people have been leaving, and are the reason that I had been leaving several years ago is that there wasn't a vigorous treatment of contrary opinions. There was, I thought, a movement toward a groupthink of happy talk, where people would have to be enthusiastic and all wish very strongly together, and if necessary, paper over unpleasant realities. And I had information I had suggested this had happened with the Mars probe. Now there's more information that's come out. I think we have a better understanding of what happened there. And I'm ready to modify some of the things that I had reported at his hearing. But it's still a very damning result, is that the information that should have gotten to the management didn't. People who are on these review panels and who have talked to me said that they personally thought there was a zero chance of it working after they discovered some of these design flaws. But that just to keep their managers happy, they said they agreed to say it was a 50% chance of working. They agreed basically to tell the managers that there was a higher chance of working than they believed. And so by the time it got to the top, I think that the NASA folks did think it was going to work, and they were deluded. And I think that's far worse. Lying to the public is one thing. What's the phrase about from Lawrence of Arabia that for that a person is simply a liar who lies to other people is has hidden away the truth, but a person who lies to himself has forgotten where he put it.
+And that's what happened. That's one of the other reasons people have been leaving, and are the reason that I had been leaving several years ago is that there wasn't a vigorous treatment of contrary opinions. There was, I thought, a movement toward a groupthink of happy talk, where people would have to be enthusiastic and all wish very strongly together, and if necessary, paper over unpleasant realities. And I had information I had suggested this had happened with the Mars probe. Now there's more information that's come out. I think we have a better understanding of what happened there. And I'm ready to modify some of the things that I had reported at his hearing. But it's still a very damning result, is that the information that should have gotten to the management didn't. People who were on these review panels and who have talked to me said that they personally thought there was a zero chance of it working after they discovered some of these design flaws. But that just to keep their managers happy, they said they agreed to say it was a 50% chance of working. They agreed basically to tell the managers that there was a higher chance of working than they believed. And so by the time it got to the top, I think that the NASA folks did think it was going to work, and they were deluded. And I think that's far worse. Lying to the public is one thing. What's the phrase about from Lawrence of Arabia that for that a person is simply a liar who lies to other people is has hidden away the truth, but a person who lies to himself has forgotten where he put it.
 
 [01:03:20] Art Bell:  
 Well, what allowed a culture of that kind to develop in such what had been such an open?
@@ -998,7 +998,7 @@ Oh, Art, this is a serious problem. It's one that still has to be worked out bec
 Sure.
 
 [01:03:52] James Oberg:  
-And there's this dynamic tension. And Mr. Goldin is a terrific inspirer, and he speaks. He really talks the right talk and sets great challenges. And there's nothing wrong. In fact, it's just admirable the way he's been doing that. The problem comes in is when you get feedback from people in the real world to say, "Wait, that's too much. You're asking too much. We've got to back off on that." Well, experienced engineers will say that. I know that, but younger people are hired who have enthusiasm and education, but not the intuition. Will march off the cliff exactly as they did on these probes, when the experienced people were saying, "Well, I'm going to retire." You remember that Pathfinder, that probe that landed and bounced on the surface, and a little rover came out.
+And there's this dynamic tension. And Mr. Goldin is a terrific inspirer, and he speaks. He really talks the right talk and sets great challenges. And there's nothing wrong. In fact, it's just admirable the way he's been doing that. The problem comes in is when you get feedback from people in the real world who say, "Wait, that's too much. You're asking too much. We've got to back off on that." Well, experienced engineers will say that. I know that, but younger people are hired who have enthusiasm and education, but not the intuition. Will march off the cliff exactly as they did on these probes, when the experienced people were saying, "Well, I'm going to retire." You remember that Pathfinder, that probe that landed and bounced on the surface, and a little rover came out.
 
 [01:04:41] Art Bell:  
 Oh yes,
@@ -1016,7 +1016,7 @@ Well, she's not talking about it now, and she's been- people been saying those k
 A lot of people right now are talking about a division between NASA and JPL, almost a almost an open warfare between the two. Do you believe there to be anything to that?
 
 [01:06:17] James Oberg:  
-I don't know if that's the boundary where the division where the lines are. There certainly is recriminations going on, and there are people at JPL who know how to do things right. But this was a that's a question that someone asked. In fact, Miles O'Brien from CNN asked that at the press conference a few weeks ago when the results were given out. Yes. People at NASA kept saying we've learned so much about you know from these mistakes, and Miles was basically said, wait a minute now? Oh, these are stupid mistakes. Why did it take these kind of disasters to learn these things? And Dr. Young, who was the committee chairman, said he agreed. He said, yeah, yeah, I know we used to do these right. We used to this wasn't things that NASA didn't know. It's things they had known and forgotten.
+I don't know if that's the boundary where the division where the lines are. There certainly is recriminations going on, and there are people at JPL who know how to do things right. But this was a that's a question that someone asked. In fact, Miles O'Brien from CNN asked that at the press conference a few weeks ago when the results were given out. Yes. People at NASA kept saying we've learned so much about you know from these mistakes, and Miles was basically said, wait a minute now? Oh, these are stupid mistakes. Why did it take these kind of disasters to learn these things? And Dr. Young, who was the committee chairman, said he agreed. He said, yeah, yeah, I know we used to do these right. We used to this wasn't things that NASA didn't know. It was things they had known and forgotten.
 
 [01:07:07] Art Bell:  
 Well, you mean like converting meters to feet?
@@ -1094,7 +1094,7 @@ You've probably described me sufficiently enough. The major points I wanted to b
 Do you wish to not give your last name?
 
 [01:21:57] Caller 1 (Philip):  
-Yeah, I prefer not to.
+Yeah, I'd prefer not to.
 
 [01:21:58] Art Bell:  
 All right, fine. Well, you are on air with James Oberg.
@@ -1199,7 +1199,7 @@ Well, it wasn't always that way, and you can read when how when it wasn't in Gen
 Sure, as you are, and NASA does not react well to criticism, does it?
 
 [01:29:03] James Oberg:  
-No, it does not. And no, but that's currently that's an ego thing with some of the people there. In the past, criticism was not only welcomed, it was encouraged. That the people had got to criticize. And debate at every level, and they said and certainly decisions have to be made. You weren't paralyzed by this, but you would document the criticisms and make sure that they would be around so that if things change, you go back and find out why decisions were made. Nowadays, decisions have to be unanimous, and there's a sense of the meeting and there's groupthink that has taken hold. That we're seeing the lamentable fruits of that failed leadership, and in my personal opinion,
+No, it does not. And no, but that's currently that's an ego thing with some of the people there. In the past, criticism was not only welcomed, it was encouraged. That the people had got to criticize. And debate at every level, and they said and certainly decisions have to be made. You weren't paralyzed by this, but you would document the criticisms and make sure that they would be around so that if things change, you could go back and find out why decisions were made. Nowadays, decisions have to be unanimous, and there's a sense of the meeting and there's groupthink that has taken hold. That we're seeing the lamentable fruits of that failed leadership, and in my personal opinion,
 
 [01:29:50] Art Bell:  
 Were you tempted and did you go see the movie Mission to Mars?
@@ -1211,13 +1211,13 @@ Yes, I did, and in fact, I thought it was a delightful movie.
 Were you at all surprised, James, that the place that they landed was Cydonia?
 
 [01:30:09] James Oberg:  
-Oh no! If Cydonia didn't exist, it would have to be invented. And in fact, I think it has mostly been invented because it's the kind of thing that people have looked for exploring. It's so traditional. It's so in keeping with human culture of exploration that they would you be finding strange and wonderful artifacts and these things out there. It's the Seven Cities of Gold. It's mermaids. It's Prester John and the hidden kingdoms of Central Asia.
+Oh no! If Cydonia didn't exist, it would have to be invented. And in fact, I think it has mostly been invented because it's the kind of thing that people have looked for exploring. It's so traditional. It's so in keeping with human culture of exploration that you'd be finding strange and wonderful artifacts and these things out there. It's the Seven Cities of Gold. It's mermaids. It's Prester John and the hidden kingdoms of Central Asia.
 
 [01:30:38] Art Bell:  
 Yeah.
 
 [01:30:39] James Oberg:  
-Whenever we go to a frontier, physical or mental frontier, people see things on the edge of their vision and the edge of their perception, and they fill in the gaps with marvelous imaginations. And so we have things on the moon, with bridges on the moon and flashes of light, and even now ring makers out by Saturn, according to some books. And no, I'd only be surprised.
+Whenever we go to a frontier, a physical or mental frontier, people see things on the edge of their vision and the edge of their perception, and they fill in the gaps with marvelous imaginations. And so we have things on the moon, with bridges on the moon and flashes of light, and even now ring makers out by Saturn, according to some books. And no, I'd only be surprised.
 
 [01:31:08] Art Bell:  
 All right, well, here's what surprised me about it.
@@ -1241,7 +1241,7 @@ Yeah.
 And NASA's reaction to that over the years has been balderdash, light trick of light and shadows. What a bunch of baloney!
 
 [01:31:46] James Oberg:  
-But their also reaction has been to cooperate with all information flow and give him all the pictures that he's requested. And he said that. So. Hey, well, but here's they sort of grit their teeth and they pass the stuff out because after all, does belong to us.
+But their also reaction has been to cooperate with all information flow and give him all the pictures that he's requested. And he said that. So. Hey, well, but here's they sort of grit their teeth and they pass the stuff out because after all, it does belong to us.
 
 [01:32:03] Art Bell:  
 Okay, but the thing is, here's what got me. Here's what I had a hard time grasping. For all the criticism that was fired at Richard, NASA consulted on the film. I mean, they were all over it. I mean, NASA was everywhere. They were a direct consultant on that film. And after so much criticism about Cydonia being a bunch of bunk, don't you think they winced a little when they figured out that it was going to be Cydonia the mission was going to be to?
@@ -1313,7 +1313,7 @@ Yes.
 And a couple of scientists in Alabama noticed that they're watching a lot of lightning, and so they said, you know, we're trying to figure out how this vertical lightning, these sprites, blue sprites, and all these previously unknown lightning phenomena, which are being noticed. They said, why don't you put the camera on the horizon when the crew's asleep or not doing it, and as you fly along through space, just watch the horizon for thunderstorms. We're looking for these jets and sprites and things, and sure enough, they began seeing them, and it became a regular experiment that whenever the cameras weren't being used or the satellite relay wasn't being used, you'd point the camera back along the way you came toward the horizon to get a vertical cross-sectional view of lightning storms. Well, there's other stuff up there and stuff all around the shuttle. And people who look at the shuttle and the streamlining, they figure you're flying along at 18,000 miles an hour and with space or air or streaming past you, you don't realize that once you're in space, you can point anyway, and it's just your speed that's keeping up there, not your jet engines, your rockets. Anything else near you gets let off and hangs around and or drifts away and can fill the space around you with snowflakes and all sorts of other stuff. Shuttle dandruff pieces come off. Story Musgrave has seen several strips of insulation that come lazily swinging by, and there are plenty of pictures of those. You have to look at the kind of video and say, Well, what's the lighting conditions? Where is the sunlight? What these are sunlit objects? Yeah, how close are they? Well, are they in focus? Do they move? Well, what are the jets firing? I spent a lot of time looking at this famous STS-48 case.
 
 [01:44:38] Art Bell:  
-Right, you know what? On 48, I agree with you. I really do. I think it could have been what they said, and not what the UFO community.
+Right, you know what? On 48, I agree with you. I really do. I think it could have been what they said, and not what the UFO community said.
 
 [01:44:46] James Oberg:  
 I think that NASA folks looked at it pretty superficially, and then said, Well, it looks pretty ordinary, and they left it at that. They didn't really go into it further. I would like to see people in government and NASA, especially, spend a little more effort into trying to bridge this very very serious gap in terms of public trust, and it's a gap that's created both by government actions and by also by people in the public and people in the publishing industry who know that it's a good sale to create these kinds of stories, and the government has set them up by feeding these kinds of stories. So, I think that the secrecy culture needs to be eliminated largely by government people spending more time explaining some of these mysteries. And NASA has not adequately done its research, and I've done the research privately and satisfied myself that these are prosaic these are ordinary features on spaceflight.
@@ -1325,7 +1325,7 @@ Well, let me jump ahead,
 But it's not. This is not obvious that they are because there's lots of information you have to dig out that would prove that.
 
 [01:45:51] Art Bell:  
-Let me jump ahead from 48. I think it's very 48 is controversial. I think that, as you point out, more conventional explanation, Occam's razor, and all that is more likely. But if you jump ahead, STS-80.
+Let me jump ahead from 48. I think it's very 48 is controversial. I think that, as you point out, a more conventional explanation, Occam's razor, and all that is more likely. But if you jump ahead, STS-80.
 
 [01:46:05] James Oberg:  
 Yeah.

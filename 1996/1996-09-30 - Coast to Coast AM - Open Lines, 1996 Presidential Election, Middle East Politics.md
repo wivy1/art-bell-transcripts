@@ -967,10 +967,7 @@ Look into that one. Well, it would, and I'm sure that it's on his list. But ther
 Yeah, it's interesting. I'm still kind of just wondering about that one.
 
 [01:11:07] Art Bell:  
-Aren't we
-
-[01:11:08] Art Bell:  
-All?
+Aren't we all?
 
 [01:11:08] Caller 15:  
 So many different conflicting opinions, but we

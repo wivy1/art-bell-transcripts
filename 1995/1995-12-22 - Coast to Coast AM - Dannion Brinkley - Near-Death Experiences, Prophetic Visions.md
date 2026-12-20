@@ -340,10 +340,7 @@ Of a series of events that will, you know, not end the world, but it's going to 
 The great part. To remember the difference between cataclysm and natural disasters, and what we perpetrate on each other as we live in this human existence, one of the main things that when you have to see your life pass before you twice, when you see it happen twice, fourteen years apart, you learn a system of how to look at your everyday life. That's what a tape is about.
 
 [00:42:58] Art Bell:  
-Look, we're at the top of the hour. One quick question: were both experiences pretty
-
-[00:43:03] Art Bell:  
-Much the same?
+Look, we're at the top of the hour. One quick question: were both experiences pretty much the same?
 
 [00:43:04] Dannion Brinkley:  
 Yes. And so will everyone else. The way I'm describing is the way it happened. Okay.
@@ -910,10 +907,7 @@ Happens to a lot of us, honey. It took
 180,000 volts to get me there.
 
 [01:41:28] Caller 3 (Barbara):  
-Mine wasn't
-
-[01:41:29] Caller 3 (Barbara):  
-As drastic as yours.
+Mine wasn't as drastic as yours.
 
 [01:41:30] Dannion Brinkley:  
 Yeah, thank God. Shows you're a lot smarter than me. Well,

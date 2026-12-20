@@ -2487,10 +2487,7 @@ I really don't know. I can't remember the talk show, but evidently it wasn't too
 asked—
 
 [03:25:59] Caller 22:  
-Excuse me, I asked him if I could talk about aliens, and they said, "No, call Art Bell up," and they hung up on me. I can't believe how rude
-
-[03:26:07] Caller 22:  
-some people can be.
+Excuse me, I asked him if I could talk about aliens, and they said, "No, call Art Bell up," and they hung up on me. I can't believe how rude some people can be.
 
 [03:26:11] Caller 22:  
 Well, I just really appreciate your show.

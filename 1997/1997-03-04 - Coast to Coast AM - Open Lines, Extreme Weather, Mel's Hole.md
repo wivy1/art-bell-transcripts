@@ -3153,30 +3153,13 @@ All right. I understand that the goddess is searching for a consort.
 Well, that's what she said. Now, I'm no matchmaker.
 
 [02:22:51] Caller 47:  
-I understand. I
-
-[02:22:52] Caller 47:  
-Understand.
-
-Actually, I'm employed at
-
-[02:22:54] Caller 47:  
-Your Austin
-
-[02:22:55] Caller 47:  
-Affiliate.
+I understand. I understand. Actually, I'm employed at your Austin affiliate.
 
 [02:22:56] Art Bell:  
 Oh yes, yes, yes. Oh, I'm getting a lot of calls from Austin.
 
 [02:22:59] Caller 47:  
-I know. She's been going
-
-[02:23:00] Caller 47:  
-Through
-
-[02:23:01] Caller 47:  
-The roof.
+I know. It's just been going through the roof.
 
 [02:23:03] Caller 47:  
 I'm really impressed. But well, actually, I'm not really searching myself necessarily. But she sounded very tempting. I had to. I had to at least call and try.

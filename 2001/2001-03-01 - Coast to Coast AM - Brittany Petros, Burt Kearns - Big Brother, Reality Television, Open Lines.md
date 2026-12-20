@@ -55,7 +55,7 @@ Yeah, and I thought, you know, I could do that, and I was kind of at the point i
 Sure.
 
 [00:07:32] Brittany Petros:  
-And I get a phone call from a lady, and she says, "Hi, this is Jill from Big Brother. We want to have you, you know, come in." And I said, "You know, Big Brother, Big Brother." And I was thinking of a charity or something, and I thought that I had missed an appointment. And I'm like, "Oh my God!" I'm like, "I'm so sorry. I have, I don't remember you. I'm, I was so embarrassed." And she goes, "No, for the TV show." I'm like, "The TV show? What are you talking about?" And then all of a sudden, it dawns on me, and I'm like, "Oh my God!" Then I got really excited. And then they call me back for another interview. And actually, when I got called back for the semifinal interviews, I was out of town. I was at a work conference. My company had merged with another company, and I was learning a new drug called Celebrex. And I was in Arizona, and I needed to come home for my Big Brother interview. And I was supposed to be in Minneapolis at ten. Well, I couldn't. I couldn't do it because my flight wasn't coming home until midnight, and I didn't want to leave my job and risk that for just a semifinal interview. It wasn't even final.
+And I get a phone call from a lady, and she says, "Hi, this is Jill from Big Brother. We want to have you, you know, come in." And I said, "You know, Big Brother, Big Brother." And I was thinking of a charity or something, and I thought that I had missed an appointment. And I'm like, "Oh my God!" I'm like, "I'm so sorry. I have, I don't remember you. I'm, I was so embarrassed." And she goes, "No, for the TV show." I'm like, "The TV show? What are you talking about?" And then all of a sudden, it dawns on me, and I'm like, "Oh my God!" Then I got really excited. And then they called me back for another interview. And actually, when I got called back for the semifinal interviews, I was out of town. I was at a work conference. My company had merged with another company, and I was learning a new drug called Celebrex. And I was in Arizona, and I needed to come home for my Big Brother interview. And I was supposed to be in Minneapolis at ten. Well, I couldn't. I couldn't do it because my flight wasn't coming home until midnight, and I didn't want to leave my job and risk that for just a semifinal interview. It wasn't even final.
 
 [00:08:36] Art Bell:  
 So you were gonna miss it.
@@ -133,7 +133,7 @@ Yeah, I mean, I own a duplex in Minnesota, and so I had to, you know, prepay bil
 Did you go to your company and say, can I just have a leave of absence and come back?
 
 [00:12:15] Brittany Petros:  
-No, I didn't, because there was really high security. With Survivor had just started, and it was so big that they were thinking that Big Brother was going to be like that, and so we had private investigator that actually, you know, called people at our work, and a private investigator came to my duplex and was asking my tenants all these questions. We were told that if we told anyone we were going on the show, we'd be disqualified.
+No, I didn't, because there was really high security. With Survivor had just started, and it was so big that they were thinking that Big Brother was going to be like that, and so we had a private investigator that actually, you know, called people at our work, and a private investigator came to my duplex and was asking my tenants all these questions. We were told that if we told anyone we were going on the show, we'd be disqualified.
 
 [00:12:39] Art Bell:  
 Really?
@@ -238,7 +238,7 @@ Oh yes. Do you remember the conversations going on about what CBS was going to t
 Kind of. Yeah. Animal rights things.
 
 [00:17:14] Art Bell:  
-There was some fairly cruel things said about CBS, and that's when they began to edit. They switched the camera off, you guys, and took us to the chicken cam.
+There were some fairly cruel things said about CBS, and that's when they began to edit. They switched the camera off, you guys, and took us to the chicken cam.
 
 [00:17:25] Brittany Petros:  
 Oh, that's right. Yeah, I was really mad because they took forever to take that chicken.
@@ -406,7 +406,7 @@ Okay, so they didn't pick you because of that.
 No, I mean, where are you going to put it on an application? First of all, you know, extracurricular activities. I don't have intercourse. I mean, you know, I, what, you know, I didn't put that down anywhere. And really, like I said, it wasn't. It was just something offhanded that I did, and then what happened is when I got to the finals, they said that they were going to do an extensive physical exam and drug test, and you know, with have the private investigators and such, and they were very clear. They said, "Anything that you haven't told us, we're going to find out, and if we find out and you haven't told us, you're going to be disqualified."
 
 [00:25:21] Art Bell:  
-I wonder how many people at that point turned around, walked away.
+I wonder how many people at that point turned around and walked away.
 
 [00:25:24] Brittany Petros:  
 Yeah, oh, I'm sure a lot of people did, and so I, it was funny because I turned off the camera. I got up to leave, and I was like, "Oh God," she said five times an extensive physical, and I turned around and I said to the interviewer, "I said, okay, there's something that I haven't told you. I haven't exactly had sex yet."
@@ -664,7 +664,7 @@ Uh-huh. Pretty strong message, actually.
 Yeah, and it was- I was in a very difficult position because I had not yet seen the tapes. I hadn't had the benefit of being able to watch the live feeds. I mean, I left the show, went to New York, did a big press tour. I hadn't even seen the show being out. I have all my friends and family, everyone giving me their two cents, and for everybody you know that liked one house guest, somebody else hated them, and I couldn't get any information out of the behind the scenes people because they were all still working and they were supposed to be neutral. And it wasn't until the whole show was over and done, and all these freelance people went on to another job, then they started spilling the beans of stuff that they saw. So the general gist that I got was pretty much everybody thought Curtis and Eddie were trustworthy. And then I had, of course, my connection with Josh. So I was like, okay, those three.
 
 [00:39:07] Art Bell:  
-Were you upset with George? I know when you came out of the house, your mom said you were the most popular. George had you voted out, and described a little what was going on in his hometown. That got to you for a while because in the AOL interview, you were obviously pretty upset about that.
+Were you upset with George? I know when you came out of the house, your mom said you were the most popular. George had you voted out, and described a little of what was going on in his hometown. That got to you for a while because in the AOL interview, you were obviously pretty upset about that.
 
 [00:39:25] Brittany Petros:  
 Yeah. Okay, I'm going to spill the beans about something.
@@ -769,7 +769,7 @@ Oh dear.
 No, but I mean, otherwise, what would you like to do? Do you want to do a talk show, for example?
 
 [00:46:15] Brittany Petros:  
-Oh, I would love to. Yeah, I mean, I have a agent. I'm with Amsel, Eisenstadt & Frazier, and a manager, Hines and Hunt. And I've done a few little hosting things here and there, and I've started taking acting classes, and I have a few things coming up. There's this thing called the Seminar Center, out in New York, that's coming up March 12. Actually, they're getting a bunch of the Big Brother people together. There's six of us that are going to be out there to answer questions.
+Oh, I would love to. Yeah, I mean, I have an agent. I'm with Amsel, Eisenstadt & Frazier, and a manager, Hines and Hunt. And I've done a few little hosting things here and there, and I've started taking acting classes, and I have a few things coming up. There's this thing called the Seminar Center, out in New York, that's coming up March 12. Actually, they're getting a bunch of the Big Brother people together. There's six of us that are going to be out there to answer questions.
 
 [00:46:38] Art Bell:  
 So, so there might be something ahead for you.
@@ -832,7 +832,7 @@ Sounds like I can't hold a job after hearing all those credentials.
 Yeah, and I didn't. I just made it through half of them, if that. I mean, you did a lot of stuff.
 
 [00:51:40] Burt Kearns:  
-It's been a long, strange trip the last 15 years or so. Well, television, yeah.
+It's been a long, strange trip the last 15 years or so on television, yeah.
 
 [00:51:44] Art Bell:  
 We've got a lot of time on radio, unlike TV, where everything's pinned down to the second. So we can just sort of relax and do it. I interviewed Brittany Petros from Big Brother, as I'm sure you heard in the last hour. I think you heard it.
@@ -1075,7 +1075,7 @@ Did you ever worry that you were misrepresenting the story in some way? Kinder w
 I worried about it when I worked for the so-called mainstream news, because, and to be quite honest, because when you work in mainstream news on television, all you are trying to do is do the same story everyone else is doing, and making sure you get the same story everyone else is getting. And most of the time, the stories that you're seeing on television news are stories that have already appeared in a newspaper somewhere, because they only want to do what's tried and true. Tabloid television was the first time in television where we were coming up with our own stories, and if someone else was doing that story, we weren't interested in it.
 
 [01:11:41] Art Bell:  
-What about people's privacy? Now I know that you've got to get the story, and I know there's a lot of paparazzi running around out there and getting in people's faces, and sometimes getting their nose broken for the effort. How much of that sort of thing have you seen? You know, go get the go get me a good picture, and I don't care what you got to do, just get it.
+What about people's privacy? Now I know that you've got to get the story, and I know there's a lot of paparazzi running around out there and getting in people's faces, and sometimes getting their nose broken for the effort. How much of that sort of thing have you seen? You know, go get the go get me a good picture, and I don't care what you've got to do, just get it.
 
 [01:12:05] Burt Kearns:  
 That was the name of the game in the heyday of reality television when there were ten shows competing for the same story, a lot of money being thrown around to get those stories. Yes, it was no holds barred, and sometimes it did get ugly. Witnesses in criminal cases would be harassed. Witnesses in criminal cases would be paid. Going back to the William Kennedy Smith case, the star witness in the case sold her story to A Current Affair for $40,000, and her testimony proved to be worthless. Her testimony was thrown out of court, and the defendant was found not guilty.
@@ -1150,7 +1150,7 @@ When I was offered the job for Big Brother, I got the call on a cell phone. I wa
 Right.
 
 [01:17:08] Burt Kearns:  
-Where the great police scandal of 2000 had broken out. The story of Rafael Perez, the rogue cop, Rafael Perez, you know, behind bars selling his, he's he basically you know trading testimony for his freedom, was also at the same time working you know on who he's going to sell his book rights to, and who's going to play him in a movie. That's what lawyers do now, and you deal with lawyers, they are interested in you know they'll let you talk to their client if they can get a good deal for it. They're looking down the line for that movie of the week,
+Where the great police scandal of 2000 had broken out. The story of Rafael Perez, the rogue cop, Rafael Perez, you know, behind bars selling his, he's he basically you know trading testimony for his freedom, was also at the same time working you know on who he's going to sell his book rights to, and who's going to play him in a movie. That's what lawyers do now. When you deal with lawyers, they are interested in you know they'll let you talk to their client if they can get a good deal for it. They're looking down the line for that movie of the week,
 
 [01:17:43] Art Bell:  
 Brother.
@@ -1168,7 +1168,7 @@ It's a strange place that we've gotten to now.
 It is. Could the average person with average ethics and morality, average being the key word here, walk into the kind of work environment you had in tabloid TV and survive a day?
 
 [01:18:06] Burt Kearns:  
-If that person had a very strong liver. This is an Australian culture we were dealing with, and it was a there was a lot of drinking going on. It was like the old front page atmosphere. It was a chance for young people to go as far as they could on their own moxie and their own skills. The people got a lot of chances to do a lot of things. One thing that the early days of tabloid TV and reality TV did was change the face of the people who were allowed to bring you stories. The reporters on the tabloid TV shows were not your blow dried anchor people or you know reporters that were off that assembly line, there were real people telling stories, because yes, average people did have a chance to get in there and tell stories. Yeah.
+If that person had a very strong liver. This is an Australian culture we were dealing with, and it was a there was a lot of drinking going on. It was like the old front page atmosphere. It was a chance for young people to go as far as they could on their own moxie and their own skills. The people got a lot of chances to do a lot of things. One thing that the early days of tabloid TV and reality TV did was change the face of the people who were allowed to bring you stories. The reporters on the tabloid TV shows were not your blow dried anchor people or you know reporters that were off that assembly line, they were real people telling stories, because yes, average people did have a chance to get in there and tell stories. Yeah.
 
 [01:18:56] Art Bell:  
 You worked on When Good Pets Go Bad, part two, I guess.
@@ -1408,7 +1408,7 @@ And the folks inside the house read it, and I remember Chicken George read the r
 Uh-huh. And he was ready to leave the show.
 
 [01:32:51] Burt Kearns:  
-Right. They had to bring in, they had to bring people in, counselors in. They let him talk to his wife, I believe, to assure him that wasn't what happened.
+Right. They had to bring in, they had to bring people in, counselors in. They let him talk to his wife, I believe, to assure him that it wasn't what happened.
 
 [01:32:58] Art Bell:  
 That's right.
@@ -1692,11 +1692,8 @@ Yeah, it's done so well. Yeah, yeah. I guess that's it. First-time caller line, 
 [01:49:39] Caller 2 (Ryan):  
 Hey, how's it going, Art?
 
-[01:49:40] Art Bell:  
-All right,
-
 [01:49:40] Caller 2 (Ryan):  
-Ryan in Tampa.
+This is Ryan in Tampa.
 
 [01:49:41] Art Bell:  
 Hi, Ryan.
@@ -1849,7 +1846,7 @@ No, no. Now, in Strange Universe, and these kind of programs like yours are, I l
 Yes, I'm wanting to get Dan on the air.
 
 [01:55:54] Caller 4 (Panther Guy):  
-Oh, great! Yeah, that would be great. But the thing of it is, you know, I have too much reality, too much drama in my life every day to have to you know to have to watch someone else, someone else's reality. I just yearn for the days of you know the old hokey Elvis movies where you went the movies for two hours and didn't have to think of anything. You were entertained, or you know, no one was Boyz n the Hood, and you know these different kind of movies that bring the streets into your living room.
+Oh, great! Yeah, that would be great. But the thing of it is, you know, I have too much reality, too much drama in my life every day to have to you know to have to watch someone else, someone else's reality. I just yearn for the days of you know the old hokey Elvis movies where you went to the movies for two hours and didn't have to think of anything. You were entertained, or you know, no one was Boyz n the Hood, and you know these different kind of movies that bring the streets into your living room.
 
 [01:56:25] Art Bell:  
 Yeah, you're talking about pure escapism, right?

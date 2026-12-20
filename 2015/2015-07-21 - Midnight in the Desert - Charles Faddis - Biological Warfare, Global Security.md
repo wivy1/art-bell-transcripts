@@ -29,10 +29,7 @@ I'm Michael.
 Yes, Michael, I've got that.
 
 [00:17:02] Caller 1 (Michael):  
-I can barely
-
-[00:17:03] Caller 1 (Michael):  
-Hear you. It's getting better.
+I can barely hear you. It's getting better.
 
 [00:17:04] Art Bell:  
 I hear you just fine.

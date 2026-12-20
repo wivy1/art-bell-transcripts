@@ -606,7 +606,7 @@ And of course, I, you know I didn't believe in ghosts, and I certainly there was
 Oh,
 
 [01:02:42] T. Lee Baumann:  
-And in the bed next to me, she screams, which honestly she does on occasion when she's sleeping. She has nightmares, but anyway, she woke up, and I said, "Brenda, are you all right?" And she said, "Yes, I was being chased by a white apparition."
+She's in the bed next to me. She screams, which honestly she does on occasion when she's sleeping. She has nightmares, but anyway, she woke up, and I said, "Brenda, are you all right?" And she said, "Yes, I was being chased by a white apparition."
 
 [01:03:01] Art Bell:  
 Wow!
@@ -800,7 +800,7 @@ Yes. Well, evolution, for me personally, and I'm sure for many other scientists,
 Sure.
 
 [01:24:42] T. Lee Baumann:  
-But but there's a period during that Cambrian known as the Cambrian explosion, and that's actually if you go to look it up on the internet, that's that's what you would that's the search term you would use, Cambrian explosion,
+But but there's a period during that Cambrian era known as the Cambrian explosion, and that's actually if you go to look it up on the internet, that's that's what you would that's the search term you would use, Cambrian explosion,
 
 [01:24:56] Art Bell:  
 And

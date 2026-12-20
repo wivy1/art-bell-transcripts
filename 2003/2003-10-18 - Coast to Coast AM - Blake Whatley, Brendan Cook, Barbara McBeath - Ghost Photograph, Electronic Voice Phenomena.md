@@ -902,10 +902,7 @@ Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255, 
 Which at the moment is doing nothing more or less than listening to the voices of the dead. That's right. I know the voices of the dead, but what else? We'll be right back. Like to remind everybody that you can email me. Yes, that wonderful electronic method of getting from here to there. You may email me at `artbell@mindspring.com`. That's A-R-T-B-E-L-L, all lowercase, at `mindspring.com`. Or you can also email me `artbell@aol.com`. Two methods. You may also fast blast me, and that's available on the website up near the webcam somewhere or another. You hit fast blast, and you can type a question to me during the course of the show. It's a very interesting way to get immediate input from the audience. And here is one from Chris in Monticello, Iowa, and it is: Hey, you two, have you ever encountered something that was truly dark, evil, and just plain bad all around?
 
 [01:28:08] Barbara McBeath:  
-I really cannot say that we have. We've been into locations where there's a an oppressive, heavy feeling. I have never experienced anything that
-
-[01:28:26] Barbara McBeath:  
-fit that description.
+I really cannot say that we have. We've been into locations where there's a an oppressive, heavy feeling. I have never experienced anything that fit that description.
 
 [01:28:27] Barbara McBeath:  
 No.

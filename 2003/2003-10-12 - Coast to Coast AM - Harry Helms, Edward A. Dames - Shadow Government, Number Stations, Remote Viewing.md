@@ -1298,6 +1298,9 @@ I would agree with that. I agree.
 [01:36:58] Edward A. Dames:  
 Okay, that did not go unnoticed by the People's Republic of China leaders, did it?
 
+[01:37:01] Art Bell:  
+No.
+
 [01:37:02] Edward A. Dames:  
 Nothing goes unnoticed.
 

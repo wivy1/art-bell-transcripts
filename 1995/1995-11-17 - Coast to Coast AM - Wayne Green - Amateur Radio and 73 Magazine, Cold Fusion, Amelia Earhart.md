@@ -1699,10 +1699,7 @@ Well, I was looking for the address for W6 Oscar Bravo Bravo, and I couldn't fin
 That's me.
 
 [01:41:02] Caller 10 (Dave):  
-Why do Why do you think some hams don't want to reveal their addresses for QSL reports and such? That's that's
-
-[01:41:09] Caller 10 (Dave):  
-Arisphone address.
+Why do you think some hams don't want to reveal their addresses for QSL reports and such? That's Art's phone address.
 
 [01:41:11] Wayne Green:  
 I looked it up too, and it wasn't there.

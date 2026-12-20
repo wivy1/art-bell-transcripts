@@ -688,7 +688,7 @@ Showed up at our house one day and asked my father to take care of his wife and 
 Well, did a truck hit him?
 
 [00:37:38] Caller 11:  
-No, nothing. He died, just died. So we asked his relatives we could have an autopsy done. There was no reason at all for this man to die. He was a perfectly healthy, possibly 32-year-old.
+No, nothing. He died, just died. So we asked his relatives if we could have an autopsy done. There was no reason at all for this man to die. He was a perfectly healthy, possibly 32-year-old.
 
 [00:37:49] Art Bell:  
 All right, thank you very much. Indeed, Mr. Templar, there are many times when people die without discernible cause, many times even despite an autopsy, they are simply unable to discover the cause of death. Have a lot of those people been killed by magic?
@@ -1201,7 +1201,7 @@ No, I think that you summed it up perfectly. I mean, that's exactly pretty much 
 Well, you're right. The world is a mess. Lots of weapons, despite the disarmament talk and all the rest of it. Mr. Templar could. That's what I was. Could magic, could sorcery, could witchcraft, could all of these things, if properly taken up by enough, save the world?
 
 [01:09:15] James S. Templar:  
-Yes, and that's pretty much our message. Our message is to do something. The regular sciences and everything we've used as at this point two thousand years of Christianity have brought us to the mess we're in right now. We need to look at alternativism. Combine the best of everything into something to save this planet. We're more diseased than we have ever been. The food chain is dying. The planet is dying. So we better do something and do it now.
+Yes, and that's pretty much our message. Our message is to do something. The regular sciences and everything we've used as at this point two thousand years of Christianity have brought us to the mess we're in right now. We need to look at alternatives and combine the best of everything into something to save this planet. We're more diseased than we have ever been. The food chain is dying. The planet is dying. So we better do something and do it now.
 
 [01:09:38] Art Bell:  
 Are you an ecologist?
@@ -1336,7 +1336,7 @@ You mean the unamazing Randi?
 Yeah.
 
 [01:16:23] James S. Templar:  
-The unamazing. Generally, I've not talked with him personally, but you know, there's it's amazing that there's a whole society of debunkers out there. It's been their entire life trying to disprove something. Maybe they go off their butt and prove something for once and change something instead of just standing out there pointing fingers.
+The unamazing. Generally, I've not talked with him personally, but you know, there's it's amazing that there's a whole society of debunkers out there who spend their entire life trying to disprove something. Maybe they go off their butt and prove something for once and change something instead of just standing out there pointing fingers.
 
 [01:16:37] Caller 25 (Shane):  
 Okay, James. He will give you $100,000 if you can prove what you're saying.
@@ -1836,7 +1836,7 @@ He wrote what's called the Modern Human Comp courses.
 I'm not familiar with those.
 
 [01:41:16] Caller 34 (TD):  
-Well, I've got a lot of videos. I'm and this is some type of philosophy that hardly anyone has heard of, but it's one that after 30 years of study, I find it's the most plausible.
+Well, I've got a lot of videos on him, and this is some type of philosophy that hardly anyone has heard of, but it's one that after 30 years of study, I find it's the most plausible.
 
 [01:41:33] Art Bell:  
 Since we haven't heard of it, what is the philosophy basically?

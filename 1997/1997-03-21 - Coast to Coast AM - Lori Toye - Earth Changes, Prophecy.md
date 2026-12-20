@@ -2159,10 +2159,7 @@ All right, we'll squeeze one more in, I guess. East of the Rockies, you're on th
 Hi, Art. This is Cindy in Kansas City.
 
 [02:50:37] Art Bell:  
-Hi. Oh, magical Kansas
-
-[02:50:39] Art Bell:  
-City.
+Hi. Oh, magical Kansas City.
 
 [02:50:40] Caller 24 (Cindy):  
 Yeah, that's exactly why I was calling about New Jerusalem.

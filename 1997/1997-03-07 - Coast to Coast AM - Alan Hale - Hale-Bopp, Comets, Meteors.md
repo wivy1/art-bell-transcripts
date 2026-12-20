@@ -35,7 +35,7 @@ Ah. Well, it was an ordinary old night, really. Although it was a very gorgeous 
 Oh well, of course we have our problems for a while in the Southwest, but most of the year it's good.
 
 [00:06:28] Alan Hale:  
-Yeah, most of the year it's pretty good, but that time of the year we get a lot of rain in this part of the country. And it was the first clear night we'd had in about a week and a half because of all the rain. And anyway, I'd gone out to look at the two comets, and I had finished with the first one and realized I had about an hour to wait before the other comet rose above my house, so I have an hour to kill. And I-it was a gorgeous night. It can be very beautiful in this part of the country. And there's-I thought I'd just pass the time by looking at some star clusters, gas clouds, various objects like that in the Milky Way, including in Sagittarius. And I turned a telescope towards one star cluster in Sagittarius and looked the eyepiece, and I happened to see a little fuzzy thing nearby.
+Yeah, most of the year it's pretty good, but that time of the year we get a lot of rain in this part of the country. And it was the first clear night we'd had in about a week and a half because of all the rain. And anyway, I'd gone out to look at the two comets, and I had finished with the first one and realized I had about an hour to wait before the other comet rose above my house, so I have an hour to kill. And I-it was a gorgeous night. It can be very beautiful in this part of the country. And there's-I thought I'd just pass the time by looking at some star clusters, gas clouds, various objects like that in the Milky Way, including in Sagittarius. And I turned a telescope towards one star cluster in Sagittarius and looked at the eyepiece, and I happened to see a little fuzzy thing nearby.
 
 [00:07:12] Art Bell:  
 A little fuzzy thing nearby.
@@ -98,7 +98,7 @@ I bet.
 I've got I've got an object. It doesn't seem to be anything listed at that position either-galaxies or or comets or anything. I actually did send a tentative email to the Central Bureau telling them I had a possible comet at that point, and then I went outside and looked through the eyepiece of the telescope, and I saw beyond all doubt that the thing had moved. So I knew I had a comet at this point.
 
 [00:09:36] Art Bell:  
-So now you know you've got a comet. At this point, one question would be: Why does Alan Hale get to discover comet when there's all these great big university telescopes out there, I mean gigantic telescopes, and yet Alan Hale in his backyard is finding this comet, and they're not. How come?
+So now you know you've got a comet. At this point, one question would be: Why does Alan Hale get to discover a comet when there's all these great big university telescopes out there, I mean gigantic telescopes, and yet Alan Hale in his backyard is finding this comet, and they're not. How come?
 
 [00:09:58] Alan Hale:  
 Usually, the large telescopes at the observatories like Kitt Peak, Palomar, Mauna Kea, and all these places around the world-they're very large instruments with very small fields, and they're dedicated to looking at very specific objects, and they're not engaged in survey work. You know, covering large areas of the sky. Somebody has research projects where they're looking at very specific objects.
@@ -125,7 +125,7 @@ I was surprised that there was only one other report.
 Oh, so was that report lodged roughly at the same time prior to you, just after you, or how does that work?
 
 [00:11:13] Alan Hale:  
-It was after me, Tom Bopp actually saw the object right around the same time I did. We were certainly within a few minutes of each other. And be truthful, neither one of us really knows who was first because no, neither of us bothered to check our watches at that particular point in time.
+It was after me, Tom Bopp actually saw the object right around the same time I did. We were certainly within a few minutes of each other. And to be truthful, neither one of us really knows who was first because no, neither of us bothered to check our watches at that particular point in time.
 
 [00:11:26] Art Bell:  
 Okay.
@@ -185,7 +185,7 @@ We had a handle within a month or so. That yeah, the the activity we're seeing i
 How big is Hale-Bopp?
 
 [00:15:30] Alan Hale:  
-Good question. We really don't know. We see we can't really see the nucleus in this thing. The cloud of material around it is just so thick that we really just can't see the nucleus. If we could do like we did with Halley 11 years ago, it's in a spacecraft bite, take images. It's very easy to get a nucleus size that way. Comet Hyakutake, a year ago, came by close enough to the Earth where actually people out at JPL were able to bounce radar beams off the nucleus and get a return signal and get a size estimate that way. But we can't do that with Hale-Bopp. It's we're not sending any spacecraft out to it, unfortunately, and it's not coming close enough to the Earth to do a radar experiment, unfortunately.
+Good question. We really don't know. We see we can't really see the nucleus in this thing. The cloud of material around it is just so thick that we really just can't see the nucleus. If we could do like we did with Halley 11 years ago, send a spacecraft by to take images, it's very easy to get a nucleus size that way. Comet Hyakutake, a year ago, came by close enough to the Earth where actually people out at JPL were able to bounce radar beams off the nucleus and get a return signal and get a size estimate that way. But we can't do that with Hale-Bopp. It's we're not sending any spacecraft out to it, unfortunately, and it's not coming close enough to the Earth to do a radar experiment, unfortunately.
 
 [00:16:08] Art Bell:  
 How about a best guess?
@@ -3294,10 +3294,7 @@ Yes.
 All right. What? What's a hybrid soul?
 
 [03:02:33] Caller 30:  
-Well, recently, less than a month ago, I was talking with someone, and they mentioned to me that ever since man started roaming the earth and started taking sentience, the souls would come into the beings of the people, but there were certain oversoul types that would choose specific people to come down to Earth to act as mediators and teachers for everyone else. Basically, people with a higher purpose, and they would actually join where you would have a normal human soul and one of these
-
-[03:03:19] Caller 30:  
-Ascended ascended master types.
+Well, recently, less than a month ago, I was talking with someone, and they mentioned to me that ever since man started roaming the earth and started taking sentience, the souls would come into the beings of the people, but there were certain oversoul types that would choose specific people to come down to Earth to act as mediators and teachers for everyone else. Basically, people with a higher purpose, and they would actually join where you would have a normal human soul and one of these ascended master types.
 
 [03:03:23] Art Bell:  
 Ascended master types. Yes. Uh huh.

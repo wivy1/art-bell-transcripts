@@ -1468,10 +1468,10 @@ I think very few people. And remember, the Vatican is very much like the U.S. go
 I didn't say that.
 
 [01:38:29] Steven M. Greer:  
-Okay, I did, and it's true, and particularly when it comes to this stuff. But the Vatican is a highly compartmented operation as well. Yes. Now, are there compartmented operations within, for example, Opus Dei that is sitting on this? Yes. Does that mean the Pope has full knowledge or access? No. I mean, this is the myth that the media has propelled out to the public, even about the U.S. president. If you're the U.S. president, it doesn't mean that you know all things as some omniscient ruler. You only know what people are willing to tell you, and if you're dealing with an unacknowledged special access project, which is the proper term for these super secret black projects, they're not going to tell the president if they don't want to.
+Okay, I did, and it's true, and particularly when it comes to this stuff. But the Vatican is a highly compartmented operation as well. Yes. Now, are there compartmented operations within, for example, Opus Dei that is sitting on this? Yes. Does that mean the Pope has full knowledge or access? No. I mean, this is the myth that the media has propelled out to the public, even about the U.S. president. If you're the U.S. president, it doesn't mean that you know all things as some omniscient ruler. You only know what people are willing to tell you, and if you're dealing with an unacknowledged special access project, which is the proper term for these super secret black projects, they're not going to tell the president if they don't want to. They're not going to tell the Secretary of Defense.
 
-[01:39:09] Art Bell:  
-Well, that really. Okay, so that sounds just like the Vatican is structured exactly the way our government is.
+[01:39:11] Art Bell:  
+Well, that really... Okay, so that sounds just like the Vatican is structured exactly the way our government is.
 
 [01:39:16] Steven M. Greer:  
 Correct.

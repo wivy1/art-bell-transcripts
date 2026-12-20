@@ -852,10 +852,7 @@ So I just, I'm, I'm so upset over this Bosnian situation. I'm an 80-year-old wom
 Oh yes, Martha.
 
 [01:06:47] Caller 11 (Martha):  
-And I'm so upset over it because I know I have two brothers that fought over there with the Partisans during the World War
-
-[01:06:57] Caller 11 (Martha):  
-II.
+And I'm so upset over it because I know I have two brothers that fought over there with the Partisans during the World War II.
 
 [01:06:58] Caller 11 (Martha):  
 I lost track of them for fifty-two years because my mother and dad got a divorce. He took the boys back to Serbia, so the Red Cross helped me find them after the war. I went back in 1977, and I listened to Tito talk in the town square at Belgrade.
@@ -1023,10 +1020,7 @@ Well, he just did it, and in my opinion, if I'm interpreting this thing correctl
 No.
 
 [01:19:53] Caller 16:  
-It was on the wire
-
-[01:19:54] Caller 16:  
-Service.
+It was on the wire service.
 
 [01:19:54] Art Bell:  
 Uh huh. No, I didn't, and I really cannot imagine that's what it would mean because it would be contradictory to everything we just tried to accomplish and just did accomplish with GATT with regard to intellectual rights. So it makes no sense.

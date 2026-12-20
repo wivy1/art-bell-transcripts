@@ -708,10 +708,7 @@ Let's see. I've got a ghost story. I well, sort of a ghost story. Sort of. Almos
 Almost a ghost story. Look, that's like being almost pregnant. Either you're a spirit or you're a physical entity. It's one or the other.
 
 [00:57:17] Caller 7 (Dennis):  
-Well, let me. I'll explain it, and
-
-[00:57:21] Caller 7 (Dennis):  
-I'll go from there.
+Well, let me. I'll explain it, and I'll go from there.
 
 [00:57:22] Art Bell:  
 All right. Then maybe I can tell you.

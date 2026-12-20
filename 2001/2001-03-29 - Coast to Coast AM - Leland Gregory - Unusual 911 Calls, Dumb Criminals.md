@@ -979,8 +979,122 @@ Yeah, please. Homework helper.
 [00:58:08] Art Bell:  
 Here we go.
 
-[00:58:09] 911 Call (recording):  
-Yeah, I need some help. What's the matter? With my math. With your math? No, with my math. I have to do it. Will you help me? Sure. Where do you live? No, it's my math. Yeah, I know it. Where do you live, though? No, I want you to talk to me on the phone. No, I can't do that. I can call someone else to help you. Okay. What kind of math do you have that you need help with? I have takeaways. Oh, you got to do the takeaways? Yeah. All right. What's the problem? You have to help me with my math. Okay. Tell me what the math is. Okay. 16. Yeah. Take away 8. Uh-huh. Is what? You tell me. How much do you think it is? I don't know, one? No. How old are you? I'm only four. Four? Yeah. Yeah. What's another problem? That was a tough one. Oh, here's one. 5 take away 5. 5 take away 5. And how much do you think that is? 5. Charlie, what are you doing? The policeman is helping me with my math. What did I tell you about going on the phone? It's the mother. You said if I need help to call somebody. I didn't mean the police.
+[00:58:09] Unknown Speaker 1 (recording):  
+Yeah, I need some help.
+
+[00:58:11] Unknown Speaker 2 (recording):  
+What's the matter?
+
+[00:58:12] Unknown Speaker 1 (recording):  
+With my math.
+
+[00:58:14] Unknown Speaker 2 (recording):  
+With your mouth?
+
+[00:58:15] Unknown Speaker 1 (recording):  
+No, with my math. I have to do it. Will you help me?
+
+[00:58:20] Unknown Speaker 2 (recording):  
+Sure. Where do you live?
+
+[00:58:22] Unknown Speaker 1 (recording):  
+No, it's my math.
+
+[00:58:25] Unknown Speaker 2 (recording):  
+Yeah, I know it. Where do you live, though?
+
+[00:58:27] Unknown Speaker 1 (recording):  
+No, I want you to talk to me on the phone.
+
+[00:58:30] Unknown Speaker 2 (recording):  
+No, I can't do that. I can call someone else to help you.
+
+[00:58:33] Unknown Speaker 1 (recording):  
+Okay.
+
+[00:58:35] Unknown Speaker 2 (recording):  
+What kind of math do you have that you need help with?
+
+[00:58:39] Unknown Speaker 1 (recording):  
+I have takeaways.
+
+[00:58:42] Unknown Speaker 2 (recording):  
+Oh, you got to do the takeaways?
+
+[00:58:43] Unknown Speaker 1 (recording):  
+Yeah.
+
+[00:58:44] Unknown Speaker 2 (recording):  
+All right. What's the problem?
+
+[00:58:46] Unknown Speaker 1 (recording):  
+You have to help me with my math.
+
+[00:58:50] Unknown Speaker 2 (recording):  
+Okay. Tell me what the math is.
+
+[00:58:52] Unknown Speaker 1 (recording):  
+Okay. 16.
+
+[00:58:56] Unknown Speaker 2 (recording):  
+Yeah.
+
+[00:58:56] Unknown Speaker 1 (recording):  
+Take away 8.
+
+[00:58:58] Unknown Speaker 2 (recording):  
+Uh-huh.
+
+[00:58:59] Unknown Speaker 1 (recording):  
+Is what?
+
+[00:59:00] Unknown Speaker 2 (recording):  
+You tell me. How much do you think it is?
+
+[00:59:02] Unknown Speaker 1 (recording):  
+I don't know, one?
+
+[00:59:04] Unknown Speaker 2 (recording):  
+No. How old are you?
+
+[00:59:07] Unknown Speaker 1 (recording):  
+I'm only four.
+
+[00:59:09] Unknown Speaker 2 (recording):  
+Four?
+
+[00:59:09] Unknown Speaker 1 (recording):  
+Yeah.
+
+[00:59:10] Unknown Speaker 2 (recording):  
+Yeah. What's another problem? That was a tough one.
+
+[00:59:16] Unknown Speaker 1 (recording):  
+Oh, here's one. 5 take away 5.
+
+[00:59:23] Unknown Speaker 2 (recording):  
+5 take away 5. And how much do you think that is?
+
+[00:59:26] Unknown Speaker 1 (recording):  
+5.
+
+[00:59:28] Unknown Speaker 3 (recording):  
+Charlie, what are you doing?
+
+[00:59:31] Unknown Speaker 1 (recording):  
+The policeman is helping me with my math.
+
+[00:59:34] Unknown Speaker 3 (recording):  
+What did I tell you about going on the phone?
+
+[00:59:37] Unknown Speaker 2 (recording):  
+It's the mother.
+
+[00:59:38] Unknown Speaker 1 (recording):  
+You said if I need help to call somebody.
+
+[00:59:40] Unknown Speaker 3 (recording):  
+I didn't mean the police.
 
 [00:59:46] Leland Gregory:  
 Another case of a very nice 911 dispatch.

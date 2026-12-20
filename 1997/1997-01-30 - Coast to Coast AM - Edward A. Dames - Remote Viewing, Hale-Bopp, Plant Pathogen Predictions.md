@@ -158,10 +158,7 @@ Yes.
 It's a fuel tank on a on a satellite.
 
 [00:25:55] Art Bell:  
-It's a fuel tank on
-
-[00:25:56] Art Bell:  
-A satellite.
+It's a fuel tank on a satellite.
 
 [00:25:57] Ed Dames:  
 Really cut and dried. Telstar 401. The loss of Telstar 401.
@@ -515,10 +512,7 @@ Right, now let's get down to the harder aspect of it, the one that I have addres
 We'd be perfectly willing to do that, but you have to you have to make a decision what you would like first, Mr. Kramer, or or the perpetrator.
 
 [00:55:18] Ed Dames:  
-Again, we we are capacity constrained, and we do have an in-house project in addition to training scientists and engineers. And I'll tell you about that if you're
-
-[00:55:27] Ed Dames:  
-Interested.
+Again, we we are capacity constrained, and we do have an in-house project in addition to training scientists and engineers. And I'll tell you about that if you're interested.
 
 [00:55:27] Art Bell:  
 Well, I'll let you decide on the priority.
@@ -2621,10 +2615,7 @@ Don't worry about the mortgage. Worry about eating,
 And don't worry about your instinct. You know, use use these training courses, specifically to to to research the idea of a sanctuary and those kinds of survival conditions, effective survival conditions for yourself and your family.
 
 [03:17:22] Caller 27:  
-Well, it's been real strange because over the past few years, my family's been telling me I'm crazy because I have had a picture in my mind of where I needed to be, where we needed to be to survive. I didn't know survive what, but I've had a very distinct picture, and I've spent the last many years creating that place. I want you to know, though, I did order your tapes as soon as I heard the as soon as I heard the announcement
-
-[03:17:53] Caller 27:  
-Tonight.
+Well, it's been real strange because over the past few years, my family's been telling me I'm crazy because I have had a picture in my mind of where I needed to be, where we needed to be to survive. I didn't know survive what, but I've had a very distinct picture, and I've spent the last many years creating that place. I want you to know, though, I did order your tapes as soon as I heard the as soon as I heard the announcement tonight.
 
 [03:17:53] Ed Dames:  
 I said, you know, I hear a lot of times people we know as remote viewers what we should do, but many people will say, I know I should move or I know I should go here, but and they give all these reasons why they shouldn't. And many times it's a move that the universe supports. It's kind of like it's a groove that is supported by the cosmos. I won't go into. I won't wax long and and draw on about that. But but there's excuses for not doing it all the time.
@@ -2636,10 +2627,7 @@ Well,
 Mostly fear.
 
 [03:18:21] Caller 27:  
-Well, yeah, there's there's a lot of fear. There's a there's definitely going to be a lot of fear. But I'm one of those crazy people that has a lot of hope, and I plan on surviving, and I plan on making sure my family
-
-[03:18:34] Caller 27:  
-Survives.
+Well, yeah, there's there's a lot of fear. There's a there's definitely going to be a lot of fear. But I'm one of those crazy people that has a lot of hope, and I plan on surviving, and I plan on making sure my family survives.
 
 [03:18:35] Art Bell:  
 I would guess that would be most of my audience. I want to confirm something, Art. This is email. Missed the first few minutes of program tonight, so don't know if you are aware of the latest from JPL, another source here, folks, heard on the Los Angeles NBC eleven o'clock news, they have found a new asteroid in Earth orbit with a nine and one half month return rate. They say they'll need a few more passes to know if it's going to be a problem. They said it was about the same size as the one that caused the meteor crater in Arizona. That should it hit L.A., it would make Northridge look like an inconvenience. Just thought you'd want to know. Unbelievable. East of the Rockies, you're on the air with Major Ed Dames. Hello. Radio,
@@ -2657,10 +2645,7 @@ I'm in Tennessee. This is part in Tennessee again. How are you, sir?
 Fine.
 
 [03:19:25] Caller 28:  
-And
-
-[03:19:26] Caller 28:  
-Good morning, Major.
+And good morning, Major.
 
 [03:19:27] Ed Dames:  
 Good morning.

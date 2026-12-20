@@ -8,7 +8,7 @@
 Okay, geography scholars, Minnesota is east of the Rockies, and you're listening to AM 1500 KSTP.
 
 [00:00:30] Art Bell:  
-From the high desert in the great American Southwest, I want to bid you good evening and good morning, and
+From the high desert in the great American Southwest, I want to bid you good evening and good morning, and welcome.
 
 [00:00:45] Art Bell:  
 From Jupiter's.

@@ -1711,10 +1711,7 @@ A State Department phone call came April 11th, and it led to the postponement of
 I don't think it's a cave to to to respond to a request by the State Department that we help the Secretary Powell try to bring a resolution to the to the conflict in in Israel.
 
 [01:58:31] Glenn Schuck:  
-Mayor Bloomberg has gone on record saying he would not support closing the mission. Glenn Schuck at City Hall in New
-
-[01:58:37] Glenn Schuck:  
-York.
+Mayor Bloomberg has gone on record saying he would not support closing the mission. Glenn Schuck at City Hall in New York.
 
 [01:58:37] Jason Walker:  
 Linda Boreman has died after suffering major injuries in a car accident earlier this month. She was known as Linda Lovelace and starred in the 1972 porn movie Deep Throat. She later became an outspoken opponent to porn. Linda Boreman was 53. Jason Walker with news on the USA Radio Network.

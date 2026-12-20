@@ -1184,10 +1184,7 @@ Good morning, Art. Hello, Mr. Said. This is Kathy in Reno. Sir, your efforts are
 Thank you.
 
 [02:08:19] Caller 3 (Kathy):  
-Alrighty, I have two question comments. Here we go. In understanding the nature of your experience in the pyramid on that rainy night, yes. In essence, you physically bilocated. Okay. Possibly, their access to eternal life was this bilocation process, holding the life energy or soul in the secondary position long enough for the physical body in the pyramid to cease its life function and die. The soul now physically bilocated would no longer be subject to the aging process, theoretically. I think. Okay. My last thing, and thank you, Art, for the time. The process of the pyramids' construction, specifically the method used to transport that many stones of such enormous size, has got to be a method unknown to us because we
-
-[02:09:18] Caller 3 (Kathy):  
-can't duplicate it.
+Alrighty, I have two question comments. Here we go. In understanding the nature of your experience in the pyramid on that rainy night, yes. In essence, you physically bilocated. Okay. Possibly, their access to eternal life was this bilocation process, holding the life energy or soul in the secondary position long enough for the physical body in the pyramid to cease its life function and die. The soul now physically bilocated would no longer be subject to the aging process, theoretically. I think. Okay. My last thing, and thank you, Art, for the time. The process of the pyramids' construction, specifically the method used to transport that many stones of such enormous size, has got to be a method unknown to us because we can't duplicate it.
 
 [02:09:19] Caller 3 (Kathy):  
 Well, well. Also, during their transport, they would have made. Had they been transported across land, they would have made grooves and roads that would still be visible to us to this day. I would think.

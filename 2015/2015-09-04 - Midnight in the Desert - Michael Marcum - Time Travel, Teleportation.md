@@ -590,10 +590,10 @@ Well, I mean, if it's a Class C felony, what's just cause the value of them? So.
 Yeah, yeah, yeah. Well, anyway, you somehow I remember your parole officer actually called my show.
 
 [00:41:41] Michael Marcum:  
-Yeah, that was it. Was actually the arresting officer Tom. What is his name? I can't remember. This is
+Yeah, that was it. Was actually the arresting officer Tom. What is his name? I can't remember.
 
 [00:41:47] Art Bell:  
-Actually a good guy.
+He's actually a good guy.
 
 [00:41:49] Michael Marcum:  
 So yeah, yeah. I mean, well, yeah. I mean, it's a small town. Everybody knew everybody long before all this went down.
@@ -1418,7 +1418,7 @@ Yeah, I mean, it's not 100, but I would say probably between 90 and 95. So, the 
 Do
 
 [01:29:02] Michael Marcum:  
-You think right now is I mean, keep in mind this thing probably cost several million dollars. So, if I have cash, I had to pay cash for everything.
+You think right now is I mean, keep in mind this thing probably cost several million dollars. So, if I actually had to pay cash for everything.
 
 [01:29:10] Art Bell:  
 Right.
@@ -2172,7 +2172,7 @@ Yeah, I mean, like I said, basically I had to go to the library and catch up on 
 Was there anything that surprised you in in technological progress?
 
 [02:23:18] Michael Marcum:  
-Well, yeah. I mean, somewhat. I mean, 1998, basically 1998. The main thing I would think I was using first generation IGBTs in my time machine. Right. Well, they had by 2000 they had the second generation ones, so I'm thinking up to like six or seven now. But wow. But yeah, silicon technology was the thing that totally blew, mostly blew my mind. So oh yeah, they were making a big deal about gigahertz processors. Well, in 1998 they've only had 233 megahertz, so that was a big leap.
+Well, yeah. I mean, somewhat. I mean, 1998, basically 1998. The main thing I would think I was using first generation IGBTs in my time machine. Right. Well, they had by 2000 they had the second generation ones, so I think they're up to like six or seven now. But wow. But yeah, silicon technology was the thing that totally blew, mostly blew my mind. So oh yeah, they were making a big deal about gigahertz processors. Well, in 1998 they've only had 233 megahertz, so that was a big leap.
 
 [02:23:51] Art Bell:  
 It sure has been. All right, Madman Marcum and somebody in Colorado Springs, I think.
