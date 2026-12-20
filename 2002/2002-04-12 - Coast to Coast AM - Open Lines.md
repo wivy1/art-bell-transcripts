@@ -2519,7 +2519,7 @@ That is correct. At least my perception is that I have videotaped myself in thes
 What have you done during these periods of time when you've stopped time?
 
 [01:57:59] Caller 21 (Brian):  
-Well, I need to reiterate that I don't do it. I have been able to do it on a couple occasions, but and
+Well, I need to reiterate that I don't actually do it. I have been able to do it on a couple occasions, but and
 
 [01:58:08] Art Bell:  
 On those occasions, sir, what did you do during that period?

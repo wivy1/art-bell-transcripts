@@ -404,7 +404,7 @@ If I can step in and bail Tom out, there's an interesting thing that's brought o
 Why would they do that? I mean, is it just a sound that we would recognize and immediately identify with at a level we wouldn't even consciously understand?
 
 [00:43:25] Boris Said:  
-Well, probably. I mean, certainly the shaman knew. I mean, they that's what them shamans. They corresponded with the earth. They made flutes originally to serenade the earth, and then they were used to serenade their ladies and so forth. But they presumably knew what they were doing.
+Well, probably. I mean, certainly the shaman knew. I mean, that's what made them shaman. They corresponded with the earth. They made flutes originally to serenade the earth, and then they were used to serenade their ladies and so forth. But they presumably knew what they were doing.
 
 [00:43:40] Art Bell:  
 All right. Somehow, mystically. All right. Boris Said and Tom Danley are my guests, and they will be back following the news at the top of the hour. And we are discussing sonics for now. We are going to get to the secret chamber, so stay right where you
@@ -1079,7 +1079,7 @@ Came and made all this
 Yes
 
 [02:04:30] Boris Said:  
-Of getting down on our knees and praying to them with our hands clasped, or instead of facing Mecca or whatever one does in whatever religion one prays, maybe it's 99.5 megacycles or something, and we can just send them a simple help in a language which we discover down there, and they come and move the rocks for us.
+Maybe instead of getting down on our knees and praying to them with our hands clasped, or instead of facing Mecca or whatever one does in whatever religion one prays, maybe it's 99.5 megacycles or something, and we can just send them a simple help in a language which we discover down there, and they come and move the rocks for us.
 
 [02:04:53] Art Bell:  
 Well, you remember they talked about in 2001, the monolith. As a matter of fact, it's something that Professor Kaku talks about quite a bit.
@@ -2003,7 +2003,7 @@ Okay, one thing that I ran into in when I was in Egypt that I'm hard pressed to 
 Okay. I agree.
 
 [03:16:28] Art Bell:  
-He admits that. Yeah, but we don't know how they did it, and so that would indicate to me that maybe they were directed and assisted. Just my little theory.
+He admits that. He says, yeah, but we don't know how they did it, and so that would indicate to me that maybe they were directed and assisted. Just my little theory.
 
 [03:16:43] Boris Said:  
 I wouldn't disagree with that.

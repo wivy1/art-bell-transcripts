@@ -23,7 +23,7 @@ Does that frequently happen that you dream of something and dream of it until th
 Oh yeah, I think it does.
 
 [00:00:24] Rob MacGregor:  
-One of the things that when you're attempting to interpret dreams, it's always a good idea to first actually look at the dream as possibly having a literal meaning. In other words, a friend of mine, father or father-in-law, had a dream of his house or his cottage, his cabin. I think it was falling off of its foundation, and to me, the it, I thought, well, is there something going on in his life where he feels unstable, that he's losing his foundation? Is he on the point of retiring or something like that? What he did is he went outside and looked at the foundation and found out the house was actually about to fall off the foundation into the lake.
+One of the things that when you're attempting to interpret dreams, it's always a good idea to first actually look at the dream as possibly having a literal meaning. In other words, a friend of mine's father or father-in-law had a dream of his house or his cottage, his cabin. I think it was falling off of its foundation, and to me, the it, I thought, well, is there something going on in his life where he feels unstable, that he's losing his foundation? Is he on the point of retiring or something like that? What he did is he went outside and looked at the foundation and found out the house was actually about to fall off the foundation into the lake.
 
 [00:01:12] Art Bell:  
 My God!

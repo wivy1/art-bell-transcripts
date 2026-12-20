@@ -65,7 +65,7 @@ I know it's the agenda of some, but it ain't going to happen, sir. The Second Am
 Yeah, but they're getting ready to do away with it. They're trying.
 
 [00:26:41] Art Bell:  
-They're not going to do away.
+They're not going to do away with it.
 
 [00:26:42] Caller 2:  
 People have to stop them.
@@ -428,7 +428,7 @@ Well, they don't know either. The problem is that the price of gas is a function
 That's right.
 
 [00:51:55] Donald Wulfinghoff:  
-If that coup had gone a different way, oil prices would have spiked up. If it gone a different way, the prices would have stayed down.
+If that coup had gone a different way, oil prices would have spiked up. If it had gone a different way, the prices would have stayed down.
 
 [00:52:03] Art Bell:  
 Or perhaps if we attack Iraq with a full on, you know, half million men, something or another, that's probably going to affect oil prices.
@@ -668,7 +668,7 @@ But foam, in my opinion, has no business being in a wall or being in a roof beca
 Yeah.
 
 [01:07:45] Donald Wulfinghoff:  
-So I don't, and people, by the way, get mad at me for saying that, and it's controversial, of course, because if you walk around a new housing development, you will see that it's very common to use foam for exterior sheathing on houses, which I think is bad for several reasons. But I don't like the idea of foam in a house that can burn. Now, you have foam, for example, in aircraft because it's light, it's rigid, it does have a high R value. In fact, foam is one of those temptations that you've got to stay away from because it's wonderful in all respects.
+So I don't, and people, by the way, get mad at me for saying that, and it's controversial. And it's controversial, of course, because if you walk around a new housing development, you will see that it's very common to use foam for exterior sheathing on houses, which I think is bad for several reasons. But I don't like the idea of foam in a house that can burn. Now, you have foam, for example, in aircraft because it's light, it's rigid, it does have a high R value. In fact, foam is one of those temptations that you've got to stay away from because it's wonderful in all respects.
 
 [01:08:24] Art Bell:  
 Except that it'll kill you. Yeah, acceptable. Oh yeah. Well, that's I. That's brand new to me. So okay. What about the roof? You said insulation.
