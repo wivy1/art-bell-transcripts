@@ -1681,13 +1681,7 @@ The thing I wanted to bring up was your doctor friend there wasn't quite sure ab
 Yes, and now your point being because we don't have a lot of time.
 
 [02:04:32] Caller 7 (Chuck):  
-Yes, well now when you study every atom, Art, every atom has an electric field, a magnetic field,
-
-[02:04:38] Art Bell:  
-Right?
-
-[02:04:38] Caller 7 (Chuck):  
-The gravity. In other words, light is in mass. Einstein's law says that it says that light is energy over mass, and which shows that light is in mass.
+Yes, well now when you study every atom, Art, every atom has an electric field, a magnetic field, and a gravity. In other words, light is in mass. Einstein's law says that it says that light is energy over mass, and which shows that light is in mass.
 
 [02:04:47] Art Bell:  
 And how does all of this end up as a proof of creation?

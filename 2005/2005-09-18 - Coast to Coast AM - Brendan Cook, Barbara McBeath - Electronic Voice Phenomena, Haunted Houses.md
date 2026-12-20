@@ -598,7 +598,7 @@ And what's taking place?
 [01:02:55] Unknown Speaker 1 (recording):  
 I've got that there.
 
-[01:02:59] Roger (recording):  
+[01:02:59] Roger McBeath (recording):  
 I see that.
 
 [01:03:02] Barbara McBeath (recording):  

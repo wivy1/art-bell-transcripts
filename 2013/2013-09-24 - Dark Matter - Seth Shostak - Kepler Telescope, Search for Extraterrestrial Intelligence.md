@@ -1089,13 +1089,10 @@ So then, why would we imagine that they wouldn't be?
 Well, I don't particularly imagine that. I mean, I don't know. That's alien sociology. I don't know their behavior.
 
 [02:11:13] Art Bell:  
-I mean, people. Yeah, but people, you know, in the media, they're always so advanced and they're nice, you know.
-
-[02:11:22] Seth Shostak:  
-No, I
+I mean, people. Yeah, but people, you know, in the media, they're always so advanced and they're nice, you know, spiritual beings.
 
 [02:11:22] Art Bell:  
-Spiritual beings. I think they're as likely to be warlike as not maybe even more likely to be warlike, because that's what we are.
+I think they're as likely to be warlike as not maybe even more likely to be warlike, because that's what we are.
 
 [02:11:32] Seth Shostak:  
 Yeah, well, aggression pays. At least a certain amount of aggression pays. Always, every species has a certain degree of aggression. I agree with that. Agree that, but it's a cost-benefit analysis here too, right? We may be warlike, but we're not about to mount some sort of invasion of another star system. I mean, you know, where's the benefit in that? It's extremely difficult.

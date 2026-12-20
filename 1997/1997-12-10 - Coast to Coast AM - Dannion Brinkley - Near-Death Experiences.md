@@ -1078,7 +1078,7 @@ Then let me interrupt. There's a lot of people out there right now that will sit
 Me too.
 
 [01:48:45] Art Bell:  
-I've been them, but it's not.
+That it's psychobabble. But it's not.
 
 [01:48:50] Dannion Brinkley:  
 I swear it's not, Art. And not only that, I've been them. I mean, hey guys, I've been that. I am you. But I have to look at it because it happened to me. I didn't read any of these three things in a comic book. I didn't watch it at the movies. These things happened to me, cost me hundreds of thousands of dollars, and it has to benefit everybody that cared about me and that I care about them. And through Art Bell shows how I get to do that. Tell people that I love them and care about them because they saved my life and gave me a dimension, a way to look that not only I can see it as I try to understand it, but I can figure out a way to do something about it, to intermingle those energies and change through love, through prayer, and us working and focusing on it, and becoming aware of death, because as it's going to happen around us in a lot of different ways and a lot of surprising ways to destabilize our spiritual understanding of ourselves, then that must be put into place first and foremost. And the only way that you can do it and not be attached to some kind of dogma is through the death experience, the near-death experience. It's not the only way, but it's one of the ways. And to be able to change a whole paradigm and move spirituality to mainstream, to where people in 1940 to 1964 and those a little older than that, we're losing people.

@@ -756,10 +756,10 @@ Absolutely.
 Because this is an energy mechanism. It's a vehicle transport. It's the keys to the kingdom that can be applied to everything from vehicles all the way up to probably planets and beyond. Absolutely. And there's some very interesting connections in that regard of the crop circles with things that look suspiciously like planets and the moon, et cetera, and that's part of some of the quiet work we've been looking at, you know, that we may get to someday to talk about. But there is a tremendous convergence here. Earlier in the week, Art had a gentleman named Gene Mallove on, former chief science writer MIT, who was previewing an ABC telecast earlier this week on Wednesday of a so-called free energy technology and a technology which could radically reduce in the space of a couple of hours radioactivity from uranium 235 or 238, I guess, that would have taken billions of years to do, and it was literally done on a time-lapse camera. This physics, this technology-that someone-and I really think you're exquisitely right about the gift-is trying to provide in the most crystal-clear, prime directive. Gene, are you listening? Mechanism is precisely right in terms of which side of the force we're talking about, and it is so antithetical to the paranoia, the fear, the weirdness, the woo-woo factor, all the nonsense of UFOs-is exemplified in the exact opposite. In these incredible, artistic, and overwhelmingly affirming formations that are so democratically available, and someone-you know-the person that you want to kiss, the person who asked that question? Sure. If they landed on the White House lawn and gave it to us, it wouldn't mean anything. We have to be part of the equation. We have to be figuring it out. We must be a participant.
 
 [01:36:18] Doug Ruby:  
-And what are we doing? We're doing that, Richard. That's exactly what's going on,
+And what are we doing when we're doing that, Richard?
 
-[01:36:21] Richard C. Hoagland:  
-And that's why it's the right thing to go on, and that's why I'm losing more sleep.
+[01:36:20] Richard C. Hoagland:  
+That's exactly what's going on, and that's why it's the right thing to go on, and that's why I'm losing more sleep.
 
 [01:36:25] Art Bell:  
 Somebody named Sean in Yucca Valley sent the following: Perhaps crop circles are a cosmic IQ test for the human race. If we succeed in deciphering the symbolism, we're rewarded with a secret of interstellar propulsion. If we fail, who knows?

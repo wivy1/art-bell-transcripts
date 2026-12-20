@@ -1610,7 +1610,7 @@ Yeah, you know, I think again, what people have when they're having near-death e
 Intuitive is the only word I can think of to describe it.
 
 [02:01:40] Jeffrey Long:  
-And my best guess is the vision is the same way. It's sort of you see things, but in addition to just simply seeing objects, you're not just dispassionately seeing an object, and it's you recognize it's there. You have an understanding or sort of a more in depth awareness or sense of the you know meaning of that whatever you're seeing.
+And my best guess is the vision is the same way. It's sort of you see things, but in addition to just simply seeing objects, you're not just dispassionately seeing an object, and you recognize it's there. You have an understanding or sort of a more in-depth awareness or sense of the you know meaning of that whatever you're seeing.
 
 [02:02:00] Vicki Noratuk:  
 And it's like the foreignness of the physicalness or the foreignness of the physicality of it remained to some degree, but yet I knew what things were, and I briefly had the knowledge of as I said, physics, astronomy, color, but I can't tell you what it was because it was something that was taken when I returned. I remember having the knowledge, but I don't remember it.

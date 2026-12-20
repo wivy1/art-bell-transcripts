@@ -1637,7 +1637,7 @@ Isn't it true that as with beauty, the meaning of the stars is in the eye of the
 In part.
 
 [02:11:42] Art Bell:  
-Okay.
+Well, that wasn't...
 
 [02:11:42] Richard Tarnas:  
 I know that's not yes or no, but.

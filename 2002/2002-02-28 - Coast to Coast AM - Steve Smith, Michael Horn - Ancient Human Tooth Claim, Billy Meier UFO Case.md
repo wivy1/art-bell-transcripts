@@ -1553,10 +1553,10 @@ I believe it is available on Amazon. Yes, we hope they'll go right to our site b
 Believe me, publishers are real open about that; they don't care how they sell it.
 
 [02:28:55] Michael Horn:  
-No, they
+No, they truly.
 
 [02:28:56] Art Bell:  
-Truly. So people can get it from your site, or they can probably go to Amazon, or you know, a simple.
+So people can get it from your site, or they can probably go to Amazon, or you know, a simple.
 
 [02:29:02] Michael Horn:  
 They'll probably get it quicker from the publishers because they're sitting there with boxes of them and they want to ship them out.

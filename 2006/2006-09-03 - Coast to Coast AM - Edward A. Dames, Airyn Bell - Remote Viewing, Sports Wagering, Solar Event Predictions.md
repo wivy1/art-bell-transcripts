@@ -1370,7 +1370,7 @@ My former sister in law murdered my brother. I went out there and spent several 
 I see. Okay, so you've been looking yourself. In other words, you took the training.
 
 [02:30:41] Caller 21:  
-Well, yes. Originally, I went to meet Ed at the his Mind Dazzle workshop held in Los Angeles just south of LAX at an airport, and then I continued to stay in contact with Ed, asking him the entire time every time I met him, and also you know several contacts through email to help me. And after years of pursuing him, he finally said that he would, and so which idea?
+Well, yes. Originally, I went to meet Ed at the his Mind Dazzle workshop held in Los Angeles just south of LAX at an airport, and then I continued to stay in contact with Ed, asking him the entire time every time I met him, and also you know several contacts through email to help me. And after years of pursuing him, he finally said that he would, and so, which I do appreciate.
 
 [02:31:10] Art Bell:  
 All right, I'm sorry he's not here to answer that for you. Obviously, I can't answer it for him. That's a tough one. But if you have taken the training, I would presume that you're following it yourself. At any rate, that's something he can answer if we get him back. I have no idea what has happened. No idea at all. It's pretty unusual to lose a guest, particularly one that's stateside, and not be able to get him back on. That's very, very unusual. First time caller line, you're on the air. Hi,

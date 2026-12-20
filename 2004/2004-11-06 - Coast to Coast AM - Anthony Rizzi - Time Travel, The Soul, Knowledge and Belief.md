@@ -1829,7 +1829,7 @@ No, I'm not familiar with that at all.
 What seems to be happening is, or their speculation is, that these events, these large events, are registered in a stream of mass consciousness that then will affect things like a random number generator, and they measured these incredibly large spikes in sudden non-randomness associated with these large events. It's a very interesting experiment. And do you think there might be anything to this mass consciousness thing?
 
 [02:32:36] Anthony Rizzi:  
-I really don't. I think that you know, from what we talked about before, that our soul works through the body and disconnected from the body, we just we can't do anything to know anything. So I don't see any evidence for that, and I'm not an expert in that area, but that's my opinion.
+I really don't. I think that you know, from what we talked about before, that our soul works through the body and disconnected from the body, we just—we can't do anything or know anything. So I don't see any evidence for that, and I'm not an expert in that area, but that's my opinion.
 
 [02:32:54] Art Bell:  
 Okay, good enough. First-time caller line, you're on the air with Professor Rizzi. Hi.

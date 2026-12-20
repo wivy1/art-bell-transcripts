@@ -415,7 +415,7 @@ Yeah, I'll at least get my radio off. I'll turn it off.
 Yes, it's very confusing if you don't do that.
 
 [00:38:38] Caller 4:  
-I'd like to say that. I'll turn your radio off. Are you the best thing on the radio?
+I'd like to say that you're the best thing on the radio.
 
 [00:38:42] Art Bell:  
 That's very kind of you, but again, you there, you've got it off.

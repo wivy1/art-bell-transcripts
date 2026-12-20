@@ -110,10 +110,10 @@ Uh huh. So in the range of twenty to two hundred tons, Tom, what can you levitat
 Well, I can't levitate anything. No, it's, in theory, you could still do it. But it would be difficult to produce that much sound, and for low frequencies, would be rather dangerous sound levels for the people that were involved, you know, being around. It's possible though that sound was used for other things too.
 
 [00:11:43] Art Bell:  
-Oh, absolutely! But I would like to just stop you and ask you, in your professional opinion, is there any way with technology you can even imagine that they could have used Sonics to lift these incredible rocks, and particularly as high
+Oh, absolutely! But I would like to just stop you and ask you, in your professional opinion, is there any way with technology you can even imagine that they could have used Sonics to lift these incredible rocks, and particularly as high as they did?
 
 [00:11:59] Tom Danley:  
-I see, no. Then, as short of having a time machine, though, you can't really say how they did it. Like I said, though, there are other things that sound could have been used for, like to reduce the friction of moving the stones. If you have a something that's vibrating, moving an object across it will have much less friction if there's vibration involved. So,
+Not that I see, no. Then, as short of having a time machine, though, you can't really say how they did it. Like I said, though, there are other things that sound could have been used for, like to reduce the friction of moving the stones. If you have a something that's vibrating, moving an object across it will have much less friction if there's vibration involved. So,
 
 [00:12:36] Art Bell:  
 Interesting.
@@ -311,7 +311,7 @@ Where are these openings to the outside? Because when I was in the King's Chambe
 Well, there are two. There's one on the north wall and one on the south wall, aren't they, Tom?
 
 [00:34:58] Tom Danley:  
-Well, the King's Chamber passages are blocked off. Right. The what they call the star shafts or air shafts, and it's I think somewhat questionable whether those are star shafts or not because if they were, you would think they would be set up so that you could sight through them, but instead they go about ten feet straight and then angle up. If you take the model and include both of those, excuse me, air shafts and look at the prediction, and then say, okay, well those are closed off. Let's model the main tunnel that goes into the King's Chamber. You end up with something that's almost exactly the same. So acoustically, the what you would expect with the air shafts being open is pretty similar to what you have al-Ma'mun carved to get in there.
+Well, the King's Chamber passages are blocked off. Right. The what they call the star shafts or air shafts, and it's I think somewhat questionable whether those are star shafts or not because if they were, you would think they would be set up so that you could sight through them, but instead they go about ten feet straight and then angle up. If you take the model and include both of those, excuse me, air shafts and look at the prediction, and then say, okay, well those are closed off. Let's model the main tunnel that goes into the King's Chamber. You end up with something that's almost exactly the same. So acoustically, the what you would expect with the air shafts being open is pretty similar to what you have using the access tunnel that al-Ma'mun carved to get in there.
 
 [00:36:06] Boris Said:  
 Why also are that when they built the pyramid the sides were smooth, so that effect of the wind blowing into was in fact the air shafts, which we have to assume at one point were probably open. If the sides of the pyramid were smooth, then the effect would have been more pronounced.
@@ -1271,7 +1271,7 @@ Well, that's the thing. I mean, people have had out of body experiences for real
 Boris, could it be true that what Cayce meant and what is true is what that lady said that those who would go down to that chamber and go through that tunnel, the ones who would make it would be the ones who had reached a larger understanding imparted within the pyramid within the king's chamber within perhaps even the sarcophagus.
 
 [02:23:48] Boris Said:  
-Very possible. Very why not? Of course, I would believe that. I mean, if anything that's complicated to do, you have to learn how to do. I mean, I do that in 20 minutes. You know, you have to build yourself up to a certain awareness of a certain series of tests and things that you have to be able to overcome that not everybody can do. I don't think there's a huge big sign that says "Enter here, welcome to Atlantis." I think it's complicated to find the answer to this.
+Very possible. Very why not? Of course, I would believe that. I mean, if anything that's complicated to do, you have to learn how to do. I mean, I used to drive a bobsled. I don't learn to do that in 20 minutes. You know, you have to build yourself up to a certain awareness of a certain series of tests and things that you have to be able to overcome that not everybody can do. I don't think there's a huge big sign that says "Enter here, welcome to Atlantis." I think it's complicated to find the answer to this.
 
 [02:24:19] Art Bell:  
 Well, I agree with that. Let's see if we can get one in quickly. West of the Rockies, you're on the air with Boris Said. Oh, wait a minute. Now I press the button. West of the Rockies, you're on the air with Boris Said. Hello.
@@ -1415,7 +1415,7 @@ That's right.
 Now, certainly possible. How many nights does Zahi Hawass go to sleep without thinking? You know, I've got a real good crew of guys here. Why don't I go down and open this thing and see what's there? See if I can make my way down to this secret chamber below the Sphinx before camera crews and Boris arrive.
 
 [02:34:28] Boris Said:  
-Absolutely possible.
+Absolutely possible. No question about it.
 
 [02:34:32] Art Bell:  
 Well, if something is found that profound, what makes you think it would still be there when you followed behind with cameras?
@@ -1610,7 +1610,7 @@ My name is Rod. I'm in Mississippi.
 Yes, sir.
 
 [02:43:44] Caller 9 (Rod):  
-And pyramids have always been a fascinating subject with me. The nature of them themselves is kind of interesting, and I've actually done some scientific experiments with pyramids. In particular, I've scaled my models according to those of the Great Pyramids, such as you're discussing, and there's a correlation between them. The height is always 0.54 times the base, and it forms an angle of the base. Now, that by itself is nothing, but the experiments that I performed is I took a I calculated the volume, which would be the base squared times one third the I mean the yeah one third times the base squared and times the height and formed a cube, which actually it comes out to be the cube is about 0.56 on each side times the base. But anyway, you make I made a cube and a pyramid of the same volume. I line the pyramid north, south, east, and west, and I put an orange. I cut an orange in half, put half the orange in the pyramid, half the orange in the cube, and I invite all the listeners to reproduce this experiment at home. Just make a scale model of the pyramids of Giza.
+And pyramids have always been a fascinating subject with me. The nature of them themselves is kind of interesting, and I've actually done some scientific experiments with pyramids. In particular, I've scaled my models according to those of the Great Pyramids, such as you're discussing, and there's a correlation between them. The height is always 0.54 times the base, and it forms an angle of 47.36 degrees with the base. Now, that by itself is nothing, but the experiments that I performed is I took a I calculated the volume, which would be the base squared times one third the I mean the yeah one third times the base squared and times the height and formed a cube, which actually it comes out to be the cube is about 0.56 on each side times the base. But anyway, you make I made a cube and a pyramid of the same volume. I line the pyramid north, south, east, and west, and I put an orange. I cut an orange in half, put half the orange in the pyramid, half the orange in the cube, and I invite all the listeners to reproduce this experiment at home. Just make a scale model of the pyramids of Giza.
 
 [02:44:58] Art Bell:  
 Yes,

@@ -176,10 +176,10 @@ And I gave him examples, particularly around Mars Observer, where there was an 8
 All right. Well, we already have some data, gentlemen. Correct. In other words, some photographs of the Cydonia region.
 
 [00:23:36] Richard C. Hoagland:  
-Yes, we
+Yes, we do.
 
 [00:23:37] Art Bell:  
-Do. I'm curious how you think those photographs might be or could be modified in this coming trip.
+I'm curious how you think those photographs might be or could be modified in this coming trip.
 
 [00:23:48] Richard C. Hoagland:  
 Well, see, this was what was so interesting about this woman and her attempt to tear down this poster, because it was obvious if you stood back and you objectively looked, as a member of the press who had only heard funny stories and NASA's claim that it's all tricks of light and shadow. When you see this data for the first time, for instance, John Zarrella, who was the CNN correspondent, who I ultimately wound up doing a very extensive piece.

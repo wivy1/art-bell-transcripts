@@ -1273,7 +1273,7 @@ Which is a huge, huge prison. It's built in the 1840s and has some pretty nasty,
 [01:20:31] Art Bell:  
 Okay, here we go. Listen carefully.
 
-[01:20:33] Barry (recording):  
+[01:20:33] Barry Boris (recording):  
 Did the guards kill you, or did you kill yourself?
 
 [01:20:49] Art Bell:  
@@ -1285,7 +1285,7 @@ In that, this goes back to what I was saying: being that there were so many deat
 [01:21:42] Art Bell:  
 One more time. Listen carefully now. I think we're going to get it. Here we go.
 
-[01:21:48] Barry (recording):  
+[01:21:48] Barry Boris (recording):  
 Did the guards kill you, or did you kill yourself?
 
 [01:21:55] Unknown Speaker 4 (recording):  
@@ -1312,7 +1312,7 @@ Okay, so the EVP actually comes first. Listen carefully.
 [01:22:48] Unknown Speaker 5:  
 Wow.
 
-[01:22:52] Barry (recording):  
+[01:22:52] Barry Boris (recording):  
 Anybody in here?
 
 [01:23:04] Art Bell:  
@@ -1345,7 +1345,7 @@ Forty. It was part of the Deer Lodge, Montana was part of the Oregon Trail.
 [01:23:41] Art Bell:  
 All right, one more time. This is a really good one. And again, what you're going to hear is, "Help! I'm in here." That's the EVP. And then Barry says, "Anybody in here?" So he says that after the EVP. Listen carefully.
 
-[01:24:04] Barry (recording):  
+[01:24:04] Barry Boris (recording):  
 Anybody in here?
 
 [01:24:13] Art Bell:  

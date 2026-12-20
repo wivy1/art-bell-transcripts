@@ -1251,10 +1251,16 @@ Oh, good.
 And Virgo, happy birthday. Is your Sun in the eighth house?
 
 [01:28:59] James Van Praagh:  
-Are we? Is your Sun in the eighth house? My Sun is in the eighth house.
+Pardon me?
+
+[01:28:59] Caller 2:  
+Is your Sun in the eighth house?
+
+[01:29:01] James Van Praagh:  
+My Sun is in the eighth house.
 
 [01:29:02] Caller 2:  
-Very good. Also, is mine.
+Very good. Oh, so is mine.
 
 [01:29:03] James Van Praagh:  
 I have a loaded eighth and a loaded twelfth.
@@ -1307,8 +1313,8 @@ And I'm really shocked I got through. I've been trying to contact James.
 [01:31:15] James Van Praagh:  
 Well, if you died, it probably would have been easier to contact me than to be living.
 
-[01:31:19] Caller 3 (Pat):  
-I never thought my wildest dreams I'd get through. I'm so happy.
+[01:31:18] Caller 3 (Pat):  
+I know, I think so. I never thought my wildest dreams I'd get through. I'm so happy.
 
 [01:31:23] James Van Praagh:  
 How are you?
@@ -1839,13 +1845,13 @@ He likes to laugh. Your father. Yeah. Understand that?
 Oh yeah.
 
 [01:48:46] James Van Praagh:  
-James' sister.
+Do you have a sister?
 
 [01:48:47] Caller 5 (Darcy):  
-Yeah,
+Yeah.
 
 [01:48:48] James Van Praagh:  
-And she's married.
+And she's married?
 
 [01:48:50] Caller 5 (Darcy):  
 No.

@@ -341,10 +341,10 @@ Know. So then, are you suggesting, apparently, that what they either have alread
 The the they're not. I don't believe they're into the control rooms yet. I believe where they are, however, is into the the chambers of science and mathematics. and history. I believe they have gained access to those. So in those hallways, those hallways lead to these archives. It's no different than what we're doing right now. We're burying time capsules all over the planet.
 
 [00:47:30] Art Bell:  
-Yes, we
+Yes, we are.
 
 [00:47:30] Gordon-Michael Scallion:  
-Are. And so, imagine a civilization that is advanced knows that there's great changes coming to the world, and that because they are spiritually based people, they want to leave something that's going to survive thousands of years, so that the people who come later, if they are intelligent enough to understand and read the messages, Can can gain from it, and so construction was was designed for that. And then in these rooms, they put history of their world, where they came from, archaeological items, various placemats, if you will, showing kind of recipes. These are in forms of tablets. I counted thirty-two in one room. Kind of look like a gold foil with an emerald cast to it, and they're all in symbolic form, like hieroglyphs. And so you've got these. They've got some of the tools. They've got the plans for how they built the device, and then they also lead to where you can find other things. So it's kind of like once you get into these halls, you start getting clues to the puzzle, and then you can then go to the next stage and find some more.
+And so, imagine a civilization that is advanced knows that there's great changes coming to the world, and that because they are spiritually based people, they want to leave something that's going to survive thousands of years, so that the people who come later, if they are intelligent enough to understand and read the messages, Can can gain from it, and so construction was was designed for that. And then in these rooms, they put history of their world, where they came from, archaeological items, various placemats, if you will, showing kind of recipes. These are in forms of tablets. I counted thirty-two in one room. Kind of look like a gold foil with an emerald cast to it, and they're all in symbolic form, like hieroglyphs. And so you've got these. They've got some of the tools. They've got the plans for how they built the device, and then they also lead to where you can find other things. So it's kind of like once you get into these halls, you start getting clues to the puzzle, and then you can then go to the next stage and find some more.
 
 [00:49:05] Art Bell:  
 They nevertheless, however, didn't make it. I mean, they essentially became extinct, despite the the spiritual and high technological level they had achieved with all their power, Tesla technology, and all the rest of it. They're not around. So when when you get back, I want to ask Gordon whether there's information which many people believe in centers and in this library of knowledge yet to be uncovered, we think yet to be uncovered that would tell us how to save ourselves. How can we save ourselves if they were unable to save themselves?
@@ -748,10 +748,10 @@ So, so the most important thing, though, is that if you get locked into fear, th
 I have a preparedness kit. I have one in my car, I have one in our home. You know, we're moving towards a total off the grid, as I understand you are now. Yes,
 
 [01:36:40] Art Bell:  
-Yes, I
+Yes, I am.
 
 [01:36:41] Gordon-Michael Scallion:  
-Am. So we're moving towards that, you know that that point, and then haven't done that. You know I forget about it. I just don't. I don't deal with it anymore.
+So we're moving towards that, you know that that point, and then haven't done that. You know I forget about it. I just don't. I don't deal with it anymore.
 
 It's done. I'm ready, and yeah, I've done what I can do.
 

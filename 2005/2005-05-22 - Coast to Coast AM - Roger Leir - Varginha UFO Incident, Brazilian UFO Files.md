@@ -259,7 +259,7 @@ Yes.
 It's on sheaves. One side of it is in fluid, and the other side of it would be out of fluid. The fluid side is where the buoyancy is, and it's pushing up on the chain.
 
 [00:24:57] Art Bell:  
-All right, but that's all right, but that's a force pushing up, and so in other words, you're not really defying gravity in any manner.
+All right, but that's a force pushing up, and so in other words, you're not really defying gravity in any manner.
 
 [00:25:06] Caller 4:  
 No, no, this is actually something that I've talked to physicists about, and they don't see why—none of them has wanted to work on it, but they don't see why it wouldn't work.

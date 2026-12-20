@@ -1862,7 +1862,7 @@ Huh.
 Looking at each other directly in the eye, knowing that we just dreamt the same exact thing, hearing my voice in each other's head when we woke up, and I don't sing, but I've always wanted to. And I just that made me think of it.
 
 [02:05:49] Art Bell:  
-Global consciousness. Well, I - no, I don't know if it's the same thing. I don't know if it's global consciousness, but it is. I guess it might be part of that Love Study you talked about.
+Global consciousness. Well, no, I don't know if it's the same thing. I don't know if it's global consciousness, but it is—I guess it might be part of that Love Study you talked about.
 
 [02:05:59] Dean Radin:  
 Yeah, I would call that entangled minds.

@@ -4007,6 +4007,9 @@ All right. Thanks. See you later.
 [02:41:06] Unknown Speaker 2:  
 Art Bell.
 
+[02:41:10] Art Bell:  
+Pardon that.
+
 [02:41:11] Art Bell:  
 Once again, here I am, top of the morning, everybody. I'll tell you an interesting phenomenon about talk radio. If you get a caller who obviously is a little disconnected, you know, not quite a full back and all that, and you cut them short, people will email you and fax you and say, "How can you be so rude to that person?" If on the other hand you let them just ramble on, just to see if it really is going to go anywhere, people will send you email and faxes saying, "How can you let that psychotic ramble on like that?" So it doesn't matter which way you go. All right, back to it we go. East of the Rockies, you're on the air. Hi.
 

@@ -308,10 +308,7 @@ And I made a left turn. I was floating. I was about maybe two hundred feet off t
 Oh, I suppose so. It was a flying dream.
 
 [00:36:09] Caller 5 (Charlie):  
-Did
-
-[00:36:10] Caller 5 (Charlie):  
-I die at one one time there? I have a very weird family.
+Did I die at one time there? I have a very weird family.
 
 [00:36:18] Art Bell:  
 Well, many of us
@@ -791,10 +788,7 @@ Oh yeah, yeah, yeah. About that.
 Yeah, and the response was, what they did was made money and weapons with it. You know, so they gave technology. Look, I'm not going to go into conspiracy stuff and things of that nature, because these experiences I've seen human beings, I've seen military individuals on board, and I. Oh. Yep, that's been there, and it's a big part of it. I've also seen. Well, anyway, the the explanation for that is that's what how we went about it. There's a strong environmental concern, which I can get into what led to that because it's pretty exciting. What led to that because it was a mass abduction with lots of people, and I got to walk around free and be part of it. Was one of the first times I got to do anything, and it took years to get to that point. And I can share it with you. There's time tonight,
 
 [01:46:11] Art Bell:  
-And you're
-
-[01:46:14] Art Bell:  
-Telling me then that our our government has ongoing contact, ongoing agreements with these extraterrestrials. Is that so?
+And you're telling me then that our government has ongoing contact, ongoing agreements with these extraterrestrials. Is that so?
 
 [01:46:23] Jim Sparks:  
 Yeah, which we break regularly, according to them, which we break regularly,
@@ -1262,10 +1256,7 @@ They were? Figures.
 Yeah, and I mean, literally came. You say you didn't want me go on in too much detail on some of this. Again, there's stories on top of stories with government people.
 
 [02:49:43] Art Bell:  
-You
-
-[02:49:44] Art Bell:  
-Were contacted by the government, weren't you?
+You were contacted by the government, weren't you?
 
 [02:49:47] Jim Sparks:  
 Yeah, they came to my door.

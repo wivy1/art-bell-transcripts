@@ -1611,11 +1611,8 @@ Reality of reverse speech, don't move.
 [01:25:41] David John Oates:  
 Kip, and the greater, yeah. When I'm training my new students, most students cannot hear metaphors for at least six months.
 
-[01:25:49] Art Bell:  
-Well, it
-
 [01:25:49] David John Oates:  
-Takes a long time to train your ears.
+It takes a long time to train your ears.
 
 [01:25:51] Art Bell:  
 Well, then, then, then imagine what we can't hear.

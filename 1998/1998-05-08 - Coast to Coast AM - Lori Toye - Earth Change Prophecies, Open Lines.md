@@ -941,10 +941,10 @@ Okay, let me lay this out for you and for everybody else at the same time. Let m
 But they do.
 
 [01:26:58] Art Bell:  
-Well, they
+Well, they get...
 
 [01:26:59] Caller 4:  
-Don't want to believe it. I mean, who wants to believe that two thirds of the world is going to be covered with water? Maybe.
+They don't want to believe it. I mean, who wants to believe that two thirds of the world is going to be covered with water? Maybe.
 
 [01:27:05] Art Bell:  
 Well.

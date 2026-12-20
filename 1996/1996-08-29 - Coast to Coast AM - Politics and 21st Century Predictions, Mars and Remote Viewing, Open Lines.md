@@ -3088,10 +3088,10 @@ I'm surprised by the number of people that listen to you. I I talk about how I d
 Well, I try not to think about it.
 
 [03:10:15] Caller 61 (Vicky):  
-Yeah. I
+Yeah.
 
 [03:10:15] Art Bell:  
-Mean, I'm very thankful for it, but it's better not to think about because then you get nervous.
+I mean, I'm very thankful for it, but it's better not to think about because then you get nervous.
 
 [03:10:21] Caller 61 (Vicky):  
 Yeah. Well, I had a thought. Now, I have two two questions. First of all, I'm wondering if maybe you aren't a government employee. That's your hope. Their plan is to get us all so exhausted from staying up all night listening to you that they can control us. Wow. That's a joke. That's a joke.

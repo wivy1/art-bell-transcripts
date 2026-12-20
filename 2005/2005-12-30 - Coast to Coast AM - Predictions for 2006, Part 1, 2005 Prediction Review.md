@@ -1984,7 +1984,7 @@ I was in the Sylmar quake in '71.
 Yes.
 
 [01:28:33] Caller 37 (Terry):  
-And ever since then, my mother and I both have been on the more sensitive side. We can usually sense when there's one coming. Never know where, never know when. But this has been an ongoing thing. It's coming in dreams and feelings. And all I know is it'll probably start in San Francisco. It'll work its way down. Like I said, I don't know where this Tom's place is.
+And ever since then, my mother and I both have been on the more sensitive side. We can usually sense when there's one coming. Never know where, never know when. But this has been an ongoing thing. It's come in dreams and feelings. And all I know is it'll probably start in San Francisco. It'll work its way down. Like I said, I don't know where this Tom's place is.
 
 [01:28:55] Art Bell:  
 Yeah, and where are you again, please?
@@ -3337,7 +3337,7 @@ So, space technology somehow gives us a breakthrough that does what? A medical b
 A medical breakthrough that provides information for us at the cellular level. I don't know if it's going to be related to the human genome project or stem cell research or any number of ways that you want to look at us as a race on a cellular level-
 
 [02:22:34] Art Bell:  
-Very interesting prediction. It almost sounds as though you have some real knowledge about something going on. Do you?
+That's a very interesting prediction. It almost sounds as though you have some real knowledge about something going on. Do you?
 
 [02:22:43] Caller 61 (Willow):  
 My friends tell me that I have what they call the multitasking library in my head. They show up, they say I need something, and I tell them these odd things that happen. It's like you show up and you ask me a question, and it's like a library card.

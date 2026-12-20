@@ -4519,10 +4519,16 @@ Nebraska.
 My brother's in Alaska. I'm in Nebraska.
 
 [03:03:00] Art Bell:  
-Okay. Do
+Okay.
 
 [03:03:03] Caller 65 (Steven):  
-You know is he still alive? Is he written? I know he's written some other books. Sitchin. Yeah.
+Do you know, is he still alive? Is he written? I know he's written some other books.
+
+[03:03:06] Art Bell:  
+Sitchin?
+
+[03:03:07] Caller 65 (Steven):  
+Yeah.
 
 [03:03:08] Art Bell:  
 Sure, he's alive. I interviewed him about oh four months ago.

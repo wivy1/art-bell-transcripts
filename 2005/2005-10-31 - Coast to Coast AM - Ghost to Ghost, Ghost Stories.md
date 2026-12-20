@@ -826,10 +826,10 @@ Because he had responded on numerous occasions with this situation. Well, I told
 So you were driven from the house.
 
 [00:45:35] Caller 8 (Peggy):  
-Yes, I was driven from the house. That house would be like an icebox in the middle of summer. Just the one room. And I could always.
+Yes, I was driven from the house. That house would be like an icebox in the middle of summer. Just the one room. And I could always—
 
 [00:45:47] Art Bell:  
-Was there? I mean, this is something you must have talked over with your husband.
+I mean, this is something you must have talked over with your husband.
 
 [00:45:52] Caller 8 (Peggy):  
 Oh yes, many times,
@@ -934,7 +934,7 @@ Yeah, for an hour he was dead for an hour, and he came back. He was sent back. N
 Are you saying that he was declared dead?
 
 [00:51:38] Caller 9 (Sharon):  
-Yeah, he was declared. Yeah, they said patient just died, and so I went back there, and they said he was dead for right at an hour on the way to the hospital, all the way from where we were at to they had to go to another place because it was storm. They had to go to another place.
+Yeah, he was declared. Yeah, they said patient just died, and so I went back there, and they said he was dead for right at an hour on the way to the hospital, all the way from where we were at. They had to go to another place. It was stormy. They had to go to another place.
 
 [00:51:51] Art Bell:  
 Well, that alone is just absolutely astounding.

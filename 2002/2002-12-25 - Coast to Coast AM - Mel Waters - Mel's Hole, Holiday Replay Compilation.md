@@ -14,10 +14,10 @@ To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-61
 Mel Waters has appeared on Coast to Coast AM several times over the years. Now many may remember his accounts of the mysterious hole on his property in Central Washington, which appeared to have no bottom. The hole was, by Mel's account, measured to a depth of 80,000 feet, utilizing fishing line and a weight. Since Mel's first appearance on the show, many strange, fascinating, and rather unfortunate things have happened to Mel and the people somehow related to the hole. In a moment, it's back to Mel's hole and more. And now, here he is. From you know, I don't know where he is right now. Mel Waters. Mel, welcome to the program.
 
 [00:02:07] Mel Waters:  
-I'm here in the Pacific Northwest. Somewhere in the Pacific Northwest.
+I'm here in the Pacific Northwest.
 
-[00:02:11] Art Bell:  
-That'll do. First of all, it's great to hear from you, and I guess we heard from you, Mel. Because what were you out somewhere when we did a rebroadcast of the original Mel's hole thing?
+[00:02:09] Art Bell:  
+Somewhere in the Pacific Northwest. That'll do. First of all, it's great to hear from you, and I guess we heard from you, Mel. Because what were you out somewhere when we did a rebroadcast of the original Mel's hole thing?
 
 [00:02:22] Mel Waters:  
 Yeah, yeah. I guess this was last week, sometime, and I was coming back from Nevada, and we turned up. I get a lot of rides from truckers.
@@ -371,10 +371,16 @@ That's a lot of money.
 And you know, I had agreed for them to let me relocate in Australia, a place that I love and actually wish I can go back to, but that's neither here nor there.
 
 [00:16:34] Art Bell:  
-Well, you did in fact go to Australia because I had a couple of emails.
+Well, you did in fact go to Australia because I had a couple of emails from you.
 
 [00:16:37] Mel Waters:  
-Yeah, oh yeah, when you were there, I would contact you from time to time there just to let you know I was okay.
+Yeah.
+
+[00:16:38] Art Bell:  
+Oh yeah, when you were there.
+
+[00:16:40] Mel Waters:  
+I would contact you from time to time there just to let you know I was okay.
 
 [00:16:43] Art Bell:  
 And you were in Australia. I know that's true. So you had taken the money, and I figured you were probably sipping martinis in some nice Aussie outback location with lots of nice young,
@@ -1163,7 +1169,7 @@ They are. They actually are.
 Delivered apparently to the same warehouse a number of crated instruments, large crated instruments from Lawrence Livermore Laboratory,
 
 [00:48:37] Art Bell:  
-Oh,
+Oh, gee.
 
 [00:48:38] Mel Waters:  
 California, ended up in a warehouse facility in Ellensburg. So that's pretty much where I am with Ellensburg. I told you about the coin. I told you about the deliveries. Yes, pretty much up to date.
@@ -2477,7 +2483,7 @@ And that is prior to going to Nevada. This was in late August. I was diagnosed w
 Oh, I'm so sorry.
 
 [01:46:50] Mel Waters:  
-This was a six, you know, like the kind that does he have six months to live? But you know, they're just telling you that. You know that there's, you know, like nothing they can do. But it was very fast, fast, fast growing. And one of the reasons I came back here was to see the same doctor because I started feeling a lot better, and my last examination with the doctor finds me cancer-free. I can't explain it.
+This was a six, you know, like the kind that does he have six months to live? But you know, they're just telling you that. You know that there's, you know, like nothing they can do about it. But it was very fast, fast, fast growing. And one of the reasons I came back here was to see the same doctor because I started feeling a lot better, and my last examination with the doctor finds me cancer-free. I can't explain it.
 
 [01:47:24] Art Bell:  
 Then you could document this, right? Because
@@ -2750,7 +2756,7 @@ Good night.
 Good night, Art.
 
 [02:00:55] Art Bell:  
-Yikes! All right, from the high desert, I have no further comment. I'm Art Bell.
+Yikes! All right, from the high desert, I have no further comment. I'm Art Bell. Ta-ta.
 
 [02:01:15] Unknown Speaker 1:  
 Continuing the story of Mel and Mel's Hole from just last Friday, December 20th. Here is Art and Mel Waters on the best of Coast to Coast AM.

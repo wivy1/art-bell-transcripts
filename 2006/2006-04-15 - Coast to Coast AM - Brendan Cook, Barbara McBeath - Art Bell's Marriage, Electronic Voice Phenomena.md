@@ -861,19 +861,19 @@ All right. This first one, you're going to hear Roger, one of the members of the
 [00:58:30] Art Bell:  
 Okay, let's take a listen.
 
-[00:58:32] Roger (recording):  
+[00:58:32] Roger McBeath (recording):  
 Hey, Brendan.
 
 [00:58:33] Brendan Cook (recording):  
 Yo.
 
-[00:58:34] Roger (recording):  
+[00:58:34] Roger McBeath (recording):  
 Come here when you can. I'll show you something freaky.
 
 [00:58:37] Brendan Cook (recording):  
 What?
 
-[00:58:38] Roger (recording):  
+[00:58:38] Roger McBeath (recording):  
 I'll show you something freaky.
 
 [00:58:40] Unknown Speaker 2 (recording):  
@@ -900,19 +900,19 @@ You know, to bring it inside this mausoleum, the big marble ceilings and everyth
 [00:59:18] Art Bell:  
 Lots of echo. Yeah. All right. One more time.
 
-[00:59:21] Roger (recording):  
+[00:59:21] Roger McBeath (recording):  
 Hey, Brendan.
 
 [00:59:21] Brendan Cook (recording):  
 Yo.
 
-[00:59:23] Roger (recording):  
+[00:59:23] Roger McBeath (recording):  
 Come here when you can. I'll show you something freaky.
 
 [00:59:25] Brendan Cook (recording):  
 What?
 
-[00:59:27] Roger (recording):  
+[00:59:27] Roger McBeath (recording):  
 I'll show you something freaky.
 
 [00:59:40] Art Bell:  
@@ -1638,13 +1638,13 @@ All right. Now this one, this gives you a comparison. This was actually recorded
 [01:35:24] Art Bell:  
 Okay, let's see.
 
-[01:35:25] Roger (recording):  
+[01:35:25] Roger McBeath (recording):  
 Hey, Brendan.
 
 [01:35:27] Brendan Cook (recording):  
 Yo.
 
-[01:35:28] Roger (recording):  
+[01:35:28] Roger McBeath (recording):  
 Come here when you can. I'll show you something freaky.
 
 [01:35:32] Art Bell:  

@@ -1261,10 +1261,10 @@ I'm calling from Los Angeles.
 L.A. And you're on a cell phone too, aren't you?
 
 [01:49:55] Caller 26 (Andrew):  
-Yes, I
+Yes, I am, sir.
 
 [01:49:56] Art Bell:  
-Am, sir. Okay. Well, we'll see how it goes. Go ahead.
+Okay. Well, we'll see how it goes. Go ahead.
 
 [01:49:58] Caller 26 (Andrew):  
 Okay, fine. This happened when I was about 21 years old. I had just been back from Vietnam, and I was staying with my grandmother for one day a week. She was about 87, 88 years old, and would take her to church one day a week, and everyone in the family would volunteer one day. So that night, I'm sleeping in my uncle's bed. This was the heir apparent to my grandmother's estate, who died prematurely. He was going to inherit a great deal of money, and unfortunately, he died at fifty-nine pneumonia. I'm laying in his bed in my grandmother's home, and I was very emotional because I really missed this man. He treated me like his son, and I said a little prayer. I said, "Uncle, I miss you with all my heart, and I would give anything to have you back again." And as I was falling asleep in this dark room, all of a sudden, the light, a great light, engulfed the room, where the light permeated my eyes, even though they were closed.

@@ -1146,7 +1146,7 @@ And Roger answers, "Yep." And then this voice-it sounds to me like it's a kind o
 [01:32:36] Art Bell:  
 Let's take a listen. He cut. What did he cut? All right, here we go.
 
-[01:32:40] Jenny (recording):  
+[01:32:40] Jenny Nielsen (recording):  
 Did you hear about that girl in Texas? That Walmart girl.
 
 [01:32:45] Roger McBeath (recording):  
@@ -1155,7 +1155,7 @@ Yeah.
 [01:32:49] Art Bell:  
 Hardly. I'm not. That one's hard to hear. Again, supposedly he's saying he cut. What did he cut? Now these are only the guesses of the GIS about what's being said. And you're welcome to make your own. But again, what you're listening for is he cut. What did he cut? If you don't think it's that, what do you think it is?
 
-[01:33:16] Jenny (recording):  
+[01:33:16] Jenny Nielsen (recording):  
 Did you hear about that girl in Texas? That Walmart girl.
 
 [01:33:20] Roger McBeath (recording):  
@@ -1251,19 +1251,19 @@ I don't know if it is Gaelic, but I can't understand what's going on.
 [01:37:29] Art Bell:  
 Well, somebody in the audience will. Let's try it. Here we go.
 
-[01:37:32] Jenny (recording):  
+[01:37:32] Jenny Nielsen (recording):  
 See, in Ireland, where they have the euros, it was less expensive.
 
 [01:37:51] Art Bell:  
 Ooh, I don't know what that is. I don't know what's being said. Clearly, it's a different voice. Somebody in the audience may speak whatever language is involved here. So your help, folks, listen very carefully. Once again.
 
-[01:38:04] Jenny (recording):  
+[01:38:04] Jenny Nielsen (recording):  
 See, in Ireland, where they have the euros, it was less expensive.
 
 [01:38:23] Art Bell:  
 You know, you want my shot at what was being said? What's that? I thought, I thought the voice might have said, "I seek delirium." Now, see, that's the brain going to work. Now, my having said that, would you all listen one more time, please? Hold on, folks. I thought the voice said, "I seek delirium" or something like that. See if you hear that.
 
-[01:38:46] Jenny (recording):  
+[01:38:46] Jenny Nielsen (recording):  
 See, in Ireland, where they have the euros, it was less expensive.
 
 [01:38:56] Art Bell:  

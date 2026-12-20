@@ -1819,10 +1819,10 @@ I was almost going to stop you just to see if that's what people hear, but let's
 I think it does. I think it sounds like a female voice.
 
 [02:01:18] Art Bell:  
-Well, it-
+Well, it is.
 
 [02:01:18] Barbara McBeath:  
-Was, and that used to be the women's section of the prison before they made it maximum security.
+And that used to be the women's section of the prison before they made it maximum security.
 
 [02:01:25] Art Bell:  
 Oh. Oh, all right. Well, female or male, it and whatever it said, it had desperation in it.

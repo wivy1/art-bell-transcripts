@@ -2457,7 +2457,7 @@ Yeah, there's no doubt about that. That was a you know kind of post-war period b
 We just got very bright very quickly, but it does seem like man.
 
 [02:47:57] David Darling:  
-Yeah, there's a there's a gray area there, you know, after the war when when a lot of UFO flying saucer sightings and the link with the with the you know our own weapons testing and whatnot. So you can't discount these things. I have no extra information to give you on that, but I you know that doesn't tell you information like that.
+Yeah, there's a there's a gray area there, you know, after the war when when a lot of UFO flying saucer sightings and the link with the with the you know our own weapons testing and whatnot. So you can't discount these things. I have no extra information to give you on that, but if a person tells you information like that—
 
 [02:48:16] Art Bell:  
 That's okay. All right, let's try this. West of the Rockies. You're on the air with Professor Darling. Hello.

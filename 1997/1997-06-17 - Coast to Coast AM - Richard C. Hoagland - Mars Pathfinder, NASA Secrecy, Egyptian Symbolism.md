@@ -527,10 +527,10 @@ Okay.
 But we will be able to describe it tonight. There's nothing secret. It's just the logistics are following a little behind where I thought we would be. It really is sad that it is an anniversary where public confidence began to erode because this is a time when we need maximum confidence in leadership that really will lead.
 
 [00:46:28] Art Bell:  
-Not only has it eroded, but I think it is quickening. I think that the erosion is quickening, and you're right; it will destroy a representative democracy, unless there is something to replace it.
+Not only has it eroded, but I think it is quickening. I think that the erosion is quickening, and you're right; it will destroy a representative democracy.
 
-[00:46:44] Richard C. Hoagland:  
-And the thing I want to talk about tonight is hope that the American people are bigger than the government. The American people really are sovereign. That's what this experiment was designed to be about. And by and large, the American people have pretty level heads, and they know what to do in a crisis. The crisis here is a crisis of confidence. We are being presented now with some awesome, stunning new information, which is confirming some of our most far-out models. And I will lay out what I mean by that.
+[00:46:42] Richard C. Hoagland:  
+Unless there is something to replace it. And the thing I want to talk about tonight is hope that the American people are bigger than the government. The American people really are sovereign. That's what this experiment was designed to be about. And by and large, the American people have pretty level heads, and they know what to do in a crisis. The crisis here is a crisis of confidence. We are being presented now with some awesome, stunning new information, which is confirming some of our most far-out models. And I will lay out what I mean by that.
 
 [00:47:13] Art Bell:  
 Right.
@@ -1991,10 +1991,10 @@ Well, you are presupposing though that though you won't tell it, though you can'
 There's no magic here. They'll use the thrusters. All right.
 
 [02:41:02] Art Bell:  
-I understand. My question is, what will the cover story be? Okay, I don't care how they do it. What you're saying is they will do it. The method, I don't care. You're saying they will do it. If this pattern is as robust as,
+I understand. My question is, what will the cover story be? Okay, I don't care how they do it. What you're saying is they will do it. The method, I don't care. You're saying they will do it.
 
-[02:41:13] Richard C. Hoagland:  
-And when you said opinion, no, this is not opinion. Look, I have run these numbers, these landing site calculations, past the people who got us to the moon, who are willing to stand front and center and be identified. They're not. They don't want to be anonymous. They want to be identified out there so their colleagues can analyze this data from a data point of view. They're the ones that affirm to me that for this pattern to be repeated over and over again, it can't be accidental.
+[02:41:11] Richard C. Hoagland:  
+If this pattern is as robust as, and when you said opinion, no, this is not opinion. Look, I have run these numbers, these landing site calculations, past the people who got us to the moon, who are willing to stand front and center and be identified. They're not. They don't want to be anonymous. They want to be identified out there so their colleagues can analyze this data from a data point of view. They're the ones that affirm to me that for this pattern to be repeated over and over again, it can't be accidental.
 
 [02:41:42] Art Bell:  
 Yes, there are a lot of rocks that make up your yellow brick road, and you're a long way down it right now.

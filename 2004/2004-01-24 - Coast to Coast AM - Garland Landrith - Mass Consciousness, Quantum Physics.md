@@ -2388,7 +2388,7 @@ Hi. Hi. You two were talking the last hour about something that's close to what 
 And that would be
 
 [02:39:14] Caller 20:  
-Cybernetic technology. I believe magnifies or increases the power of human consciousness. Our brains are electrical, computers are that way, and this is like a greater electrical field somehow. And I sort of believe that if it's used properly, it could be used for like a conscious evolution, or if we are totally unaware of it, it could lead to unconscious de-evolution or devolution.
+Cybernetic technology. I believe magnifies or increases the power of human consciousness. Our brains are electrical, computers are that way, and this is like a greater electrical field somehow. And I sort of believe that if it's used properly, it could be used for like a conscious evolution, or if we are totally unaware of it, it could lead to unconscious de-evolution. Devolution.
 
 [02:39:44] Art Bell:  
 Yes, yes.

@@ -971,10 +971,10 @@ The host. All right. Well, that I guess would have been easy.
 Well, I mean, the host would have been. It was a question of which network we went with. Fox didn't want Heston. NBC wanted Heston. Fox didn't tell us who they wanted.
 
 [01:48:07] Art Bell:  
-Gee, who wouldn't want Heston? That's crazy. Fox didn't want Heston.
+Gee, who wouldn't want Heston? That's crazy.
 
-[01:48:11] Boris Said:  
-He wasn't their image.
+[01:48:09] Boris Said:  
+Fox didn't want Heston. He wasn't their image.
 
 [01:48:12] Art Bell:  
 I see. All right. All right. So anyway, so look, it wasn't going to get done by Fox. You then, before you gave up on all this, and you're on my show tonight, you went to another network, right?

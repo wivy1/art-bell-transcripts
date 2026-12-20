@@ -2086,16 +2086,10 @@ Well, well, the energy coming from the universe.
 Coming from the universe. Well, let's see. You're part of the universe too. So you're emanating energy. Is that what you're saying?
 
 [02:02:51] Caller 13 (Ed):  
-Well, there's energy all around us.
-
-[02:02:53] Edward A. Dames:  
-Right.
-
-[02:02:54] Caller 13 (Ed):  
-And it's coming from the universe. You could say.
+Well, there's energy all around us, and it's coming from the universe, you could say.
 
 [02:02:58] Edward A. Dames:  
-Okay. So what was the question again, caller? My name's-
+Okay. So what was the question again, caller?
 
 [02:03:00] Caller 13 (Ed):  
 I'm just wondering if that possibly could be the conduit for all, well, the distance between the two Petri dishes.

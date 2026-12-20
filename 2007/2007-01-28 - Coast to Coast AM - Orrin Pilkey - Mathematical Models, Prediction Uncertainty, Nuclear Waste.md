@@ -1265,10 +1265,10 @@ And hi, Doctor Pilkey. Thank you for taking my call.
 Thank you.
 
 [02:31:20] Caller 19 (Bruce):  
-I was in New Orleans for the storm and for six days, so I got to watch the water rise and everything. There's a man named Douglas Brinkley that could be considered a historical modeler. He wrote "Rising Tide" on the 1927 flood, but he also has a book I read that called "Deluge," that's about the storm and it's more of a historical modeling. My question for you is, oh God, I'm nervous because I'm on the phone. Oh, oh, oh, oh, oh, oh! They had predicted with a fictional hurricane Pam almost a year to the day before Hurricane Katrina, and that came out of LSU, and that was a climatologist or a climate scientist at LSU, and he's a, I think German. I'm not sure his name escapes me. Douglas Brinkley does not. Everyone should read "Deluge," but I was wondering if you knew about that study in the Hurricane Pam scenario, they calculated a hurricane category three, and it flooded almost exactly where they said it would flood. And I was wondering,
+I was in New Orleans for the storm and for six days, so I got to watch the water rise and everything. There's a man named Douglas Brinkley that could be considered a historical modeler. He wrote "Rising Tide" on the 1927 flood, but he also has a book I read that called "Deluge," that's about the storm and it's more of a historical modeling. My question for you is, oh God, I'm nervous because I'm on the phone. Oh, oh, oh, oh, oh, oh! They had predicted with a fictional hurricane Pam almost a year to the day before Hurricane Katrina, and that came out of LSU, and that was a climatologist or a climate scientist at LSU, and he's a, I think German. I'm not sure his name escapes me. Douglas Brinkley does not. Everyone should read "Deluge," but I was wondering if you knew about that study in the Hurricane Pam scenario, they calculated a hurricane category three, and it flooded almost exactly where they said it would flood. And I was wondering if you knew about that study.
 
 [02:32:25] Art Bell:  
-That was the man that caller. That was the man that warned and warned and warned and warned. I think, in fact, I think he was on 60 Minutes, wasn't he?
+And that was the man that caller. That was the man that warned and warned and warned and warned. I think, in fact, I think he was on 60 Minutes, wasn't he?
 
 [02:32:34] Caller 19 (Bruce):  
 He was. He went to Congress.

@@ -923,11 +923,8 @@ Okay, that's fair, but it's real by by the definite by the definition you just g
 [01:22:31] Matthew Alper:  
 But but again, by the definition I'm giving, it's relative because we can't say that the real sunset is red.
 
-[01:22:38] Art Bell:  
-Well, we could
-
 [01:22:38] Matthew Alper:  
-Call it red in our perception.
+Well, we could call it red in our perception.
 
 [01:22:40] Art Bell:  
 Yeah, yeah. We we could call it pink, or we could call it.
@@ -993,10 +990,10 @@ Yeah, and are they red?
 Yeah, are they red?
 
 [01:23:48] Matthew Alper:  
-Yes, they are
+Yes, they are red.
 
 [01:23:49] Art Bell:  
-Red. Okay, well then you and I perceive it the same way.
+Okay, well then you and I perceive it the same way.
 
 [01:23:51] Matthew Alper:  
 Okay.

@@ -505,7 +505,7 @@ That's correct. That's correct. No, I just wanted to wish you a very, very happy
 I've got a request in to interview Michael Drosnin. I don't know what I think about the Bible code. Honest to God, I don't. I'm going to keep looking into it. I don't know whether I think it's real, or whether I think similar things could be achieved. I've talked to experts and they say no, you couldn't take any other book and come up with these things. It doesn't work. Others say, oh yes, it does. So I don't know what to think about it.
 
 [00:37:07] Caller 11:  
-Well, he said Sir Isaac Newton knew something, and he was again when they went in to find his papers at one of the universities, they found instead of finding, you know, prayers and stuff, they found all these interesting things, you know, from the Bible and all these things he written down. So if he was looking into this 300 years ago, and Nostradamus was doing all these things as well. There's got to be some connection. When you look in the past, you normally can find what the future will hold for us.
+Well, he said Sir Isaac Newton knew something, and he was again when they went in to find his papers at one of the universities, they found instead of finding, you know, prayers and stuff, they found all these interesting things, you know, from the Bible and all these things he'd written down. So if he was looking into this 300 years ago, and Nostradamus was doing all these things as well. There's got to be some connection. When you look in the past, you normally can find what the future will hold for us.
 
 [00:37:36] Art Bell:  
 Well, I don't know. I'm a big fan of getting to the truth and the bottom of things. But with Bible code, I haven't honestly. I have not made up my mind. I hear some amazing things, and then I hear some negative things about. So I don't know. I'm the kind of person for belief. I require an awful lot of evidence, and I have doubts. That's a better way to put it. I have doubts. West of the Rockies, you're on the air. Hi.
@@ -1156,7 +1156,7 @@ It comes as a dream, but by the time you wake up, you've turned that into a war 
 Sure.
 
 [01:16:36] Edward A. Dames:  
-Starts out pristine and it gets all covered with detritus and junk by the time it reaches the bottom. Well, animals have a different mind architecture. They do not anticipate. They just know, and they're not precognitive because mind has nothing to do. There's no precognition. Remote viewers know that mind is outside of time. So it's just cognition, and just like animals, they don't anticipate.
+Starts out pristine and it gets all covered with detritus and junk by the time it reaches the bottom. Well, animals have a different mind architecture. They do not anticipate. They just know, and they're not precognitive because mind has nothing to do. There's no 'pre' in cognition. Remote viewers know that. Mind is outside of time. So it's just cognition, and just like animals, they don't anticipate.
 
 [01:17:01] Art Bell:  
 Mind is outside of time.
@@ -1378,7 +1378,7 @@ Oh, absolutely, yeah. And there are people that do that. I have two of my studen
 Do they have any track record?
 
 [01:36:59] Edward A. Dames:  
-Oh yeah, yeah, they do. That's why they- They've won a lottery.
+Oh yeah, yeah, they do. That's why they... They've won. A mother-daughter team.
 
 [01:37:03] Art Bell:  
 Really?

@@ -2417,10 +2417,16 @@ Exactly. We have an order form on the website too that you can go through Art Be
 All right, excellent. There is a website up there right now. Just go to Dan Sherman's name and click on the link. West of the Rockies. You're Dan Sherman. Hello.
 
 [03:14:16] Caller 27:  
-Oh, this is Art Bell.
+Oh, this is Art Bell?
+
+[03:14:18] Art Bell:  
+Yes.
+
+[03:14:19] Caller 27:  
+Art?
 
 [03:14:19] Art Bell:  
-Yes. Art. Yes.
+Yes.
 
 [03:14:20] Caller 27:  
 Oh hi, I'm calling from Los Angeles, from Encino.

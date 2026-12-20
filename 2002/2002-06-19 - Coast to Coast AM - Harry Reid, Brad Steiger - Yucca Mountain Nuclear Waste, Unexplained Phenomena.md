@@ -1166,13 +1166,7 @@ Yes.
 Did you speak with him about it?
 
 [01:28:41] Brad Steiger:  
-Oh yeah, yeah. I mean, this was. What had his? This was during WW2. So when he went into the navy,
-
-[01:28:49] Unknown Speaker 4:  
-Yeah,
-
-[01:28:50] Brad Steiger:  
-Surgically removed.
+Oh yeah, yeah. I mean, this was. What had his? This was during WW2. So when he went into the Navy, he had surgically removed.
 
 [01:28:51] Art Bell:  
 I see. So what had his doctors told him about it? Do you recall?
@@ -1308,7 +1302,7 @@ Yes. Yes.
 [01:34:22] Caller 2 (Lee):  
 Okay, about ten years ago, when I was living in Washington D.C., right on 16th Street, about 24 blocks from the White House, I was, I had my back to the wall that divides the kitchen from the living area, and my neighbor from down the hall and my 18 year old daughter, we were all standing there in like a little conversation circle. In the middle of the conversation, we were talking about finding a bigger apartment, and all of a sudden, this ball at eye level, traveling, oh, I don't know, I guess you'd say about maybe 10 miles an hour. It's kind of hard to judge that, but it's moving, right? It comes from the direction of the window. When we first spotted it, it was coming from that direction. I didn't see it actually come through that window Because I didn't spot it till it was actually in the room. You see what I'm saying?
 
-[01:35:19] Unknown Speaker 5:  
+[01:35:19] Unknown Speaker 4:  
 Right.
 
 [01:35:19] Caller 2 (Lee):  
@@ -2124,7 +2118,7 @@ Well, first of all, I have a brother that lives in Amargosa Valley, and he's con
 Right.
 
 [02:27:42] Harry Reid:  
-The we. know that from the work that's been done at the Nevada Test Site that there is movement of water. We know that from some of the work that's been out there, which has been a lot of the work. So we are concerned about that, and we have to be. I don't know if it takes a great deal of understanding. They say you might be a rocket scientist to know that if you have the most poisonous substance known to man, put it in the ground, and something happens. You talked about earthquakes. Yes, we have had earthquakes. In fact, if we could view now earthquake zones in the United States, there's only one other place in the whole United States that has more earthquakes than we do here, where the test site is, the Yucca Mountain is. They're very close together. We've had eleven during the last three years. Eleven earthquakes right at the Yucca Mountain. So I don't. I think this is kind of a well. And let me just say one other thing, Art. That originally you were going to have to have three different sites the president would look at. They would characterize three sites, different rock formations. Nineteen eighty-seven, they decided to get rid of Texas and Washington and just stick with Nevada. But the scientists have determined, the DOE scientists determined, that it cannot be geologically placed in Yucca Mountain. So what they're going to do, ninety percent of the Yucca Mountain will be a something to hold the nuclear waste. I'm saying it won't be in the ground because the ground's not safe. So most people say, "Well, if that's the case, why do you need to do it there? You build it in the middle of New York City if you're going to put it in a case and store it away." So they've got all kinds of problems, but they're sticking their head in the sand like the ostrich and saying these problems don't exist. But American people are not going to let this stuff travel to 43 different states.
+The we. know that from the work that's been done at the Nevada Test Site that there is movement of water. We know that from some of the work that's been out there, which has been a lot of the work. So we are concerned about that, and we have to be. I don't know if it takes a great deal of understanding. They say you don't have to be a rocket scientist to know that if you have the most poisonous substance known to man, put it in the ground, and something happens. You talked about earthquakes. Yes, we have had earthquakes. In fact, if we could view now earthquake zones in the United States, there's only one other place in the whole United States that has more earthquakes than we do here, where the test site is, the Yucca Mountain is. They're very close together. We've had eleven during the last three years. Eleven earthquakes right at the Yucca Mountain. So I don't. I think this is kind of a well. And let me just say one other thing, Art. That originally you were going to have to have three different sites the president would look at. They would characterize three sites, different rock formations. Nineteen eighty-seven, they decided to get rid of Texas and Washington and just stick with Nevada. But the scientists have determined, the DOE scientists determined, that it cannot be geologically placed in Yucca Mountain. So what they're going to do, ninety percent of the Yucca Mountain will be a something to hold the nuclear waste. I'm saying it won't be in the ground because the ground's not safe. So most people say, "Well, if that's the case, why do you need to do it there? You build it in the middle of New York City if you're going to put it in a case and store it away." So they've got all kinds of problems, but they're sticking their head in the sand like the ostrich and saying these problems don't exist. But American people are not going to let this stuff travel to 43 different states.
 
 [02:29:46] Art Bell:  
 About gosh, I don't know, Senator. It might have been a year ago on Good Morning America. They had this incredible, incredible demonstration. A man took some really awful nuclear waste, put it through process while they were actually on the air on Good Morning America. Within 30 minutes, had cut the amount of radiation coming from it by half. You wonder what happens to things like this. I mean, that was pretty high profile on Good Morning America. Do you know anything about that?
@@ -2225,11 +2219,8 @@ Yes, it is. And so, so this is a very good message From the Art Bell show becaus
 [02:40:42] Art Bell:  
 What is the best way these days to contact your senator? Is it sending an actual letter? Is it email? I know letters are a hard thing in Washington.
 
-[02:40:51] Unknown Speaker 6:  
-No
-
-[02:40:52] Harry Reid:  
-Letters because the anthrax has really cut down their profitability. They don't work as well as they did, but you still send a letter. You the best way to do it is to call a senator's office and say, would you please deliver this message to Senator Smith of Oregon or Senator Hatch of Utah or Senator Allard of Colorado? Tell them that we do not want them to vote to allow nuclear waste to be transported across this country.
+[02:40:51] Harry Reid:  
+No, letters because the anthrax has really cut down their profitability. They don't work as well as they did, but you still send a letter. You the best way to do it is to call a senator's office and say, would you please deliver this message to Senator Smith of Oregon or Senator Hatch of Utah or Senator Allard of Colorado? Tell them that we do not want them to vote to allow nuclear waste to be transported across this country.
 
 [02:41:17] Art Bell:  
 Now, Senator, I've always wondered about that, and so has my audience. How does that work? When you make a call like that, do you, for example, in the morning, get a report on?

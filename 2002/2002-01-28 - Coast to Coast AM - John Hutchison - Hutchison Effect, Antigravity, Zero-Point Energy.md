@@ -1055,10 +1055,10 @@ The Canadian government seized all that when I was in Germany, when I was having
 What?
 
 [00:58:21] John Hutchison:  
-Yes, they
+Yes, they seized all of it.
 
 [00:58:22] Art Bell:  
-Seized. Wait, wait, wait, wait, wait, wait, wait. Why were you going? First of all, why were you going to ship all of the equipment to Germany? As a matter of interest.
+Wait, wait, wait, wait, wait, wait, wait. Why were you going? First of all, why were you going to ship all of the equipment to Germany? As a matter of interest.
 
 [00:58:31] John Hutchison:  
 Well, I had an offer from a team in Germany and a team in Austria that financed everything, and I really wanted by this time to get out of the group that is involved with, who were connected to Boeing. I felt there was going to be a major takeover, and they were suggesting that I get back into the military to study this effect as a psychotronic thing.

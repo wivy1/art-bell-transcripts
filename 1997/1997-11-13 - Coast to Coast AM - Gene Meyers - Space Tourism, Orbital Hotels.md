@@ -266,7 +266,7 @@ Oh, what an incredible idea! Absolutely incredible. No wonder you wanted to get 
 To talk with Art Bell on Coast to Coast AM from outside the U.S., first dial your access numbers to the U.S.A. Then dial 1-800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [00:43:45] Art Bell:  
-It is, and my guest is Gene Meyers with the coolest idea in the world, and maybe outside the world. Imagine if you will, a gigantic space station built inexpensively, and when I say gigantic, using the external tanks, which already go into space from the space shuttle, each one being roughly the size of a 747 aircraft. Imagine them tied together in a big circle, twelve of them, the equivalent of twelve 747s. Then imagine spokes headed toward the center. Then imagine the whole thing rotating, so that out at the ends you'd have about half gravity, and toward the middle you'd have zero g. And that, by the way, is where the suites would be located. And we're going to talk about why you would have them there. There would be it would be like taking a cruise, only you'd go to space. Each one of these stations, ladies and gentlemen, could be built. The first one for $10 billion, the second for $6 billion, and then each one after that for $4 billion each. The space shuttle commercial version of it to accomplish all this and take our lucky cruise customers into space would probably be in the order of just over half a trillion dollars, or about five make that about five hundred million, six hundred million dollars, not half trillion. That would be short of a billion dollars. Got to get my billions and trillions straight. So we could carry up to eighty or more people to these islands of luxury in space and fun. And now Gene tells me that it would be possible to propel them toward the moon, so that they would, in effect, go to the moon, go around the moon, and come back to Earth. So you could book a cruise to the moon or even Mars, a little further out. It's such an incredible idea. He'll tell you more about it in a moment. I mean, I'm staggered by this. I'm absolutely staggered by it. Now, suppose you were putting together a brochure. Let's say all this got done, and you had your first one in orbit, prepared to accept 300 passengers in space. Who? Who? Time? I mean, after all, you know, you go to orbit. That in itself, obviously, is the experience of a lifetime. I mean, every cruise is described as the experience of a lifetime. But my God, would I love to go to orbit? And I know a lot of other people feel the same way. What period of time typically would somebody go up for?
+It is, and my guest is Gene Meyers with the coolest idea in the world, and maybe outside the world. Imagine if you will, a gigantic space station built inexpensively, and when I say gigantic, using the external tanks, which already go into space from the space shuttle, each one being roughly the size of a 747 aircraft. Imagine them tied together in a big circle, twelve of them, the equivalent of twelve 747s. Then imagine spokes headed toward the center. Then imagine the whole thing rotating, so that out at the ends you'd have about half gravity, and toward the middle you'd have zero g. And that, by the way, is where the suites would be located. And we're going to talk about why you would have them there. There would be it would be like taking a cruise, only you'd go to space. Each one of these stations, ladies and gentlemen, could be built. The first one for $10 billion, the second for $6 billion, and then each one after that for $4 billion each. The space shuttle commercial version of it to accomplish all this and take our lucky cruise customers into space would probably be in the order of just over half a trillion dollars, or about five make that about five hundred million, six hundred million dollars, not half trillion. That would be short of a billion dollars. Got to get my billions and trillions straight. So we could carry up to eighty or more people to these islands of luxury in space and fun. And now Gene tells me that it would be possible to propel them toward the moon, so that they would, in effect, go to the moon, go around the moon, and come back to Earth. So you could book a cruise to the moon or even Mars, a little further out. It's such an incredible idea. He'll tell you more about it in a moment. I mean, I'm staggered by this. I'm absolutely staggered by it. Now, suppose you were putting together a brochure. Let's say all this got done, and you had your first one in orbit, prepared to accept 300 passengers in space who would be expecting a good time. I mean, after all, you know, you go to orbit. That in itself, obviously, is the experience of a lifetime. I mean, every cruise is described as the experience of a lifetime. But my God, would I love to go to orbit? And I know a lot of other people feel the same way. What period of time typically would somebody go up for?
 
 [00:46:57] Gene Meyers:  
 I would say that the minimum, for practical purposes, would probably be a couple of weeks.
@@ -1292,10 +1292,10 @@ Yeah, that's that would be the most economical way to do it as far as fuel goes.
 And we just keep going around and around.
 
 [02:15:31] Gene Meyers:  
-Right, so that station would, in effect, be an endless ferry that could carry people to the Moon and back, and it'll take you know it takes forty five minutes to swing around the backside of the Earth, and that's when you would transfer the passengers onto or off of shuttles that would drop them back down to the earth. And if there was eventually moon bases set up, you could drop them off as you spun around the back.
+Right, so that station would, in effect, be an endless ferry that could carry people to the Moon and back, and it'll take you know it takes forty five minutes to swing around the backside of the Earth, and that's when you would transfer the passengers onto or off of shuttles that would drop them back down to the earth. And if there was eventually moon bases set up, you could drop them off as you spun around the back of the Earth.
 
 [02:15:57] Art Bell:  
-Really serious about this, aren't you?
+You're pretty serious about this, aren't you?
 
 [02:15:58] Gene Meyers:  
 Oh yeah, and it's you know this stuff was those of us that grew up in the fifties and sixties. This is what we live for. I mean, Disney was talking about this, and Wernher von Braun is the guy that proposed these ring shaped space stations in the first place back in 1956 and '55. So there was nothing new about it. It's just sort of going back and revisiting what Hollywood really has been selling us since the fifties,
@@ -1808,7 +1808,7 @@ All right, go ahead.
 Well, I had two questions. One, you know, I was just wondering if, you know, like scientists could, you know, go up there and maybe, you know, try some of those Einstein experiments, looking for, you know, gravitational waves.
 
 [03:07:15] Art Bell:  
-Well, all right. You're asking about science, and now obviously, Gene, this would be an opportunity for real science to go on as well. In other words, you would have so much space. I mean, you're talking about a 747 fourteen or whatever, so you wouldn't just be able to accommodate tourists. You'd be able to accommodate scientists. As a matter of fact, what they really ought to do is take this international space station project, junk the damn thing, and do what you want to do.
+Well, all right. You're asking about science, and now obviously, Gene, this would be an opportunity for real science to go on as well. In other words, you would have so much space. I mean, you're talking about a 747 times 12 or 14 or whatever, so you wouldn't just be able to accommodate tourists. You'd be able to accommodate scientists. As a matter of fact, what they really ought to do is take this international space station project, junk the damn thing, and do what you want to do.
 
 [03:07:47] Gene Meyers:  
 Well, that's the way I see it. And these scientists, you know, right now when they do these kind of experiments, looking for gravity wells and that sort of thing, they have to do it kind of remotely. They sit down here on the surface of the earth and they launch these satellites to sort of fumble around and find out what's going on up there. With these stations, the scientists can actually be in orbit and you know do some of the experiments themselves and have a much tighter control of whatever probes they did send out, you know, beyond the moon towards the sun, or towards Mars.
@@ -2092,8 +2092,14 @@ I was on the speakerphone.
 [03:21:41] Art Bell:  
 So you're in British Columbia.
 
-[03:21:44] Caller 21:  
-Yes. My question is, he said that this thing will be the brightest thing in the star, especially if it's in new a new moon. And known that many insects and kind of nocturnal birds navigate by the stars and the moon. What is it possible this could have a detrimental environmental impact?
+[03:21:43] Caller 21:  
+Yes.
+
+[03:21:44] Art Bell:  
+All right. Go ahead.
+
+[03:21:45] Caller 21:  
+And my question is, he said that this thing will be the brightest thing in the star, especially if it's in new a new moon. And known that many insects and kind of nocturnal birds navigate by the stars and the moon. What is it possible this could have a detrimental environmental impact?
 
 [03:22:05] Art Bell:  
 All right, that there is a reasonable question. How about an EPA impact study?

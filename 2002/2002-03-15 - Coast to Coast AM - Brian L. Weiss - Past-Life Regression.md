@@ -633,13 +633,7 @@ Where heart and lungs were implanted into a woman who then began to have the cra
 Yes.
 
 [01:08:22] Art Bell:  
-And you're also familiar with the concept of, or the possibility of genetic, some sort of genetic memory. So I wonder if you consider any of these,
-
-[01:08:34] Brian L. Weiss:  
-Well, I did
-
-[01:08:35] Art Bell:  
-These anomalies, you know, as one possible answer for what you're finding.
+And you're also familiar with the concept of, or the possibility of genetic, some sort of genetic memory. So I wonder if you consider any of these anomalies, you know, as one possible answer for what you're finding.
 
 [01:08:39] Brian L. Weiss:  
 Yes, as scientists, I have to look at other explanations. I always do this because if you don't do that, you're not acting in an intelligent way.

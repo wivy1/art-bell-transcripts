@@ -1715,7 +1715,7 @@ If you want to comment on this, Gregg,
 I wanted to ask him if he thought that that was a representation of mankind being together as one.
 
 [02:27:48] Art Bell:  
-All right, hold it right there.
+All right, all right. Hold it right there.
 
 [02:27:50] Gregg Braden:  
 Three questions there.

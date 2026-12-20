@@ -1968,7 +1968,7 @@ This was in a cemetery, and Jenny recorded it, and she's saying who is present, 
 [01:35:04] Art Bell:  
 Okay, here we go. You're listening for you guys dead. See if you hear it. Come on, go.
 
-[01:35:12] Jenny (recording):  
+[01:35:12] Jenny Nielsen (recording):  
 Me, Brendan, Barbara, and Roger.
 
 [01:35:12] EVP recording:  
@@ -1989,7 +1989,7 @@ Yes, I think it's asking a question. You guys dead?
 [01:35:38] Art Bell:  
 Huh.
 
-[01:35:39] Jenny (recording):  
+[01:35:39] Jenny Nielsen (recording):  
 Me, Brendan, Barbara, and Roger.
 
 [01:35:39] EVP recording:  
@@ -2127,7 +2127,7 @@ We were at a mausoleum, and you can hear Jenny. She recorded this, and she's ask
 [01:39:56] Art Bell:  
 Okay, here we go.
 
-[01:39:59] Jenny (recording):  
+[01:39:59] Jenny Nielsen (recording):  
 Can I see the light, Brendan?
 
 [01:39:59] Brendan Cook (recording):  
@@ -2145,7 +2145,7 @@ Yeah, and a lot of them are like that. They're hard to know for sure what they'r
 [01:40:26] Art Bell:  
 Ah well. Nevertheless, we went from one that was very clear. That one to one that was hard.
 
-[01:40:32] Jenny (recording):  
+[01:40:32] Jenny Nielsen (recording):  
 Can I see the light, Brendan?
 
 [01:40:32] Brendan Cook (recording):  

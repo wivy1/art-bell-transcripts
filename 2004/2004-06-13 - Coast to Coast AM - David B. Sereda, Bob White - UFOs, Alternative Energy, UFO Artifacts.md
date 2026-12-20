@@ -995,10 +995,10 @@ Yes.
 And she might be willing to cooperate. Your story. That, of course, would, if it came along, be another story in itself.
 
 [00:39:46] Bob White:  
-Yes, it would
+Yes.
 
 [00:39:46] Art Bell:  
-Blow this whole thing back up again.
+It would blow this whole thing back up again.
 
 [00:39:48] Bob White:  
 Yeah.

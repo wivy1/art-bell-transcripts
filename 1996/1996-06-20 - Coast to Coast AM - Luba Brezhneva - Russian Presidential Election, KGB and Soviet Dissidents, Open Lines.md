@@ -396,10 +396,10 @@ Yeah, that's why I understand it. But I think most Americans think of communism.
 It's absolutely the same because both systems, communism and such. First of all, communism just is just a dream, blue dream, of some sick people, because they'll never build this kind of system, communism. But socialism, I don't see any difference, because you know, in the both way, we have the same government, communists. That's all.
 
 [00:49:04] Caller 1 (Art):  
-Yeah, it
+Yeah, it sounds like.
 
 [00:49:05] Luba Brezhneva:  
-Sounds like. Even now we have the same communists.
+Even now we have the same communists.
 
 [00:49:08] Caller 1 (Art):  
 Yeah, that's right. It sounds like the best communism can get is socialism.

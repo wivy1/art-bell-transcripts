@@ -68,10 +68,10 @@ All right. You are just so that everybody knows. You are now on county time, rig
 Oh no, no. I retired. I retired from the county, so I'm free as a bird.
 
 [00:08:32] Art Bell:  
-Oh, you
+Oh, you really are then.
 
 [00:08:33] Jim Berkland:  
-Really are then. That's what I want, without fear of censorship.
+That's what I want, without fear of censorship.
 
 [00:08:36] Art Bell:  
 So now is the time when you can say about your old boss everything you ever wanted to say.
@@ -1872,10 +1872,10 @@ So that was a big, big miss, is what it was.
 Yes, and I unsolved mysteries came out and interviewed me about that.
 
 [02:03:33] Art Bell:  
-Well, they
+Well, they did?
 
 [02:03:33] Jim Berkland:  
-Did. Yes, and I told them I didn't put any credence in it. I gave it less than one half of one percent chance of happening, and they didn't want to hear that. And I got left on the cutting room floor.
+Yes, and I told them I didn't put any credence in it. I gave it less than one half of one percent chance of happening, and they didn't want to hear that. And I got left on the cutting room floor.
 
 [02:03:43] Art Bell:  
 Uh huh. Well, those things happen when you're not saying what they want to hear.

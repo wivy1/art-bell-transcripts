@@ -2514,7 +2514,7 @@ You made an offer, or you were given an offer?
 No, I made an offer.
 
 [02:36:00] Art Bell:  
-You made an offer.
+You made an offer?
 
 [02:36:01] Caller 15:  
 Yeah.

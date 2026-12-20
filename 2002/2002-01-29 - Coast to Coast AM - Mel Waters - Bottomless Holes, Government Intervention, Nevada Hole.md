@@ -815,7 +815,13 @@ It was nine feet across and it had a retaining wall around the top of it, and th
 No splash, no crash, no bang, nothing.
 
 [00:51:07] Mel Waters:  
-And it seemed to be, and it didn't look like it tapered. It looked, you know, from everything that I could see, it looked as wide as far as you could. It was a hole.
+And it seemed to be, and it didn't look like it tapered. It looked, you know, from everything that I could see...
+
+[00:51:13] Art Bell:  
+It looked as wide as far as you could see.
+
+[00:51:15] Mel Waters:  
+It was a hole.
 
 [00:51:16] Art Bell:  
 Yeah.
@@ -1082,10 +1088,10 @@ They sent you? Did they send you the money?
 Oh yeah, it appeared regularly in my account. I got the money, Johnny on the spot. It was great. You know, they allowed me to bring my dogs with me, which I don't know if you know about transporting dogs across the seas, but you normally can't bring dogs.
 
 [01:02:04] Art Bell:  
-I know.
+I know. Well, without quarantine for a long period of time.
 
-[01:02:04] Mel Waters:  
-Well, without quarantine for a long period of time. They were not in quarantine. They just said, "Hey."
+[01:02:06] Mel Waters:  
+They were not in quarantine. They just said, "Hey."
 
 [01:02:08] Art Bell:  
 So they got you right past that.
@@ -1829,10 +1835,10 @@ They are. They actually are.
 Delivered apparently to the same warehouse a number of crated instruments, large crated instruments from Lawrence Livermore Laboratory,
 
 [01:33:13] Art Bell:  
-California,
+Oh, gee.
 
 [01:33:15] Mel Waters:  
-Ended up in a warehouse facility in Ellensburg, so that's pretty much where I am with Ellensburg. I told you about the coin. I told you about the deliveries.
+California, ended up in a warehouse facility in Ellensburg, so that's pretty much where I am with Ellensburg. I told you about the coin. I told you about the deliveries.
 
 [01:33:29] Art Bell:  
 Yes.
@@ -1862,13 +1868,13 @@ All right, all right.
 Again, that was me too. I had these things in my hand. I did little soldering around them and stuff. I mean, I, you know, so don't feel bad.
 
 [01:34:07] Art Bell:  
-All right, now, now let in view of time here. Okay, let's move this forward.
+All right, now, now let in view of time here. Okay.
 
-[01:34:12] Mel Waters:  
-Yeah, let's.
+[01:34:10] Mel Waters:  
+Let's move this forward.
 
 [01:34:12] Art Bell:  
-And what you connected, obviously, because I guess of the plants that you grow, the herbs and all the rest of it, with Native Americans, right?
+Yeah, let's. And what you connected, obviously, because I guess of the plants that you grow, the herbs and all the rest of it, with Native Americans, right?
 
 [01:34:20] Mel Waters:  
 Yeah, and all I'm going to tell you about them, I don't want to give the name to tribe because I don't want a bunch of people running down to there. These are very poor people, as you know. A lot of the Indians on the reservation are very poor people.
@@ -2264,13 +2270,13 @@ Okay.
 So we basically waited for the ice to melt about halfway on the surface, and we would hoist up the.
 
 [01:50:18] Art Bell:  
-I see. So your ice, you had test ice on the surface, yeah, to see
+I see. So your ice, you had test ice on the surface.
 
-[01:50:22] Mel Waters:  
-How that was melting.
+[01:50:21] Mel Waters:  
+Yeah.
 
-[01:50:23] Art Bell:  
-Oh, I gotcha. I gotcha. I gotcha.
+[01:50:22] Art Bell:  
+To see how that was melting. Oh, I gotcha. I gotcha. I gotcha.
 
 [01:50:25] Mel Waters:  
 Of you know your garden variety convenience store ice that you buy anywhere, and nothing magic about it or anything like that, right? Right. And so we lowered it down there. We waited for ice to melt on the surface there, and it got about half melty, you know. So it's sitting a bowl of a in a bucket of water with a few bits of ice floating around. We brought it up, and the ice in the bucket did not melt.
@@ -3149,7 +3155,7 @@ And that is, prior to going to Nevada, and this was in late August, I was diagno
 Oh, I'm so sorry.
 
 [02:31:51] Mel Waters:  
-This was a six, you know, like the kind that says you have six months to live, but you know they're just telling you that, you know, that there's, you know, like nothing they can do. But it was very fast, fast, fast growing. And one of the reasons I came back here was to see the same doctor because I started feeling a lot better. And my last examination with the doctor finds me cancer-free. I can't explain it.
+This was a six, you know, like the kind that says you have six months to live, but you know they're just telling you that, you know, that there's, you know, like nothing they can do about it. But it was very fast, fast, fast growing. And one of the reasons I came back here was to see the same doctor because I started feeling a lot better. And my last examination with the doctor finds me cancer-free. I can't explain it.
 
 [02:32:26] Art Bell:  
 Then you could document this, right? Because he had,
@@ -3314,7 +3320,7 @@ But I mean, what do you want in email? Do you want some support? Do you want? Oh
 What I really want is the people that have good, serious opinions about this, that understand some of this. That I described a lot of things that occurred. I don't understand any of them. I only described them. You know, I mean, going back to what I started with, talking about Ellensburg and bringing it up to today.
 
 [02:41:38] Art Bell:  
-Yeah, I am. Well, I get it. So, you want somebody who might understand all of this,
+Yeah, I am. Well, I get it. I'll put it out. You want somebody who might understand all of this,
 
 [02:41:45] Mel Waters:  
 And that, you know, may have been studying these types of matters that have had theories, whatever. That's good, but I'm going to be away from civilization for a good part of time, so it's going to be difficult because I'm going to be going back probably mid March, mid February, mid March, somewhere in that timeline, and then I'm going to go up there for a period of time. I'll probably give you another contact when I get back to some sort of civilization, probably from Nevada, but I probably will get in touch with you again.

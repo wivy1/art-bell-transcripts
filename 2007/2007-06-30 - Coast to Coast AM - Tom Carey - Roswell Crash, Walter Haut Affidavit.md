@@ -1463,13 +1463,13 @@ It certainly does. It seems to me, in fact, it's just me, but it cinched it for 
 They have to. There's no doubt about it.
 
 [02:17:12] Art Bell:  
-And if they don't, then. I don't know what we're to think of of our own government, and exactly it's time it's time and pastime. So
+And if they don't, then. I don't know what we're to think of of our own government, and exactly it's time. It's time and past time. So
 
 [02:17:25] Unknown Speaker 1:  
 Pastime,
 
 [02:17:26] Art Bell:  
-All right, buddy. Thank you very very much for the call. Take care, Tom. We're up at a break, so stand by and we'll be back. If you have a relevant question for Tom Carey, who's written a book called Unmasking the 60-Year Cover-Up, how timely can it get? Come on ahead. I'm Art Bell. This is Coast to Coast AM. What a ride, huh? If programs get bigger than this, I don't know how. Tom Carey is my guest. His book is Unmasking the 60-Year Cover-Up. We'll be right back.
+All right, buddy. Thank you very, very much for the call. Take care. Tom, we're up at a break, so stand by and we'll be back. If you have a relevant question for Tom Carey, who's written a book called Unmasking the 60-Year Cover-Up, how timely can it get? Come on ahead. I'm Art Bell. This is Coast to Coast AM. What a ride, huh? If programs get bigger than this, I don't know how. Tom Carey is my guest. His book is Unmasking the 60-Year Cover-Up. We'll be right back.
 
 [02:18:00] Art Bell:  
 Well, all right, Tom. Is there anything in the program thus far tonight? Has been a lot, probably too much, from your point of view. That we have not aired that we should.

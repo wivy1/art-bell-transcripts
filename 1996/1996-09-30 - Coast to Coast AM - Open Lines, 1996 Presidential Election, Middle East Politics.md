@@ -2745,10 +2745,10 @@ It up in celebration now. That's what you just said.
 Well, for L A.
 
 [02:37:53] Caller 39:  
-Oh, I
+Oh.
 
 [02:37:54] Art Bell:  
-Was celebrating being number one in Los Angeles. Are you in L A.
+I was celebrating being number one in Los Angeles. Are you in L A.
 
 [02:37:57] Caller 39:  
 Actually, no.

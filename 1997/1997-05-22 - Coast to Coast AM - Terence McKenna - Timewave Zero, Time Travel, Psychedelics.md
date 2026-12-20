@@ -536,10 +536,10 @@ Yes.
 And when we finally do reach it, I imagine there will be a kind of effortless moment of merging and recognition.
 
 [01:05:07] Art Bell:  
-Signposts along the way: life on Mars, maybe Europa, cloning, the
+Signposts along the way: life on Mars, maybe Europa, cloning, the rise of the internet, virtual reality, nanotechnology, possibly alien artifacts, all that, all that, and more.
 
-[01:05:13] Terence McKenna:  
-Rise of the internet, virtual reality, nanotechnology, possibly alien artifacts, all that, all that, and more. One image I carry of this thing, Art, is, you know, those mirrored balls they hang in dance clubs that send scintillations racing around the walls. Well, the scintillations are distortions of the thing, and so as we approach this transcendental object at the end of time, there will be more and more breakdown of ordinary reality and more and more distorted scenarios of what it is.
+[01:05:24] Terence McKenna:  
+One image I carry of this thing, Art, is, you know, those mirrored balls they hang in dance clubs that send scintillations racing around the walls. Well, the scintillations are distortions of the thing, and so as we approach this transcendental object at the end of time, there will be more and more breakdown of ordinary reality and more and more distorted scenarios of what it is.
 
 [01:05:54] Art Bell:  
 So that clearly is a process underway now.

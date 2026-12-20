@@ -349,11 +349,8 @@ Yeah.
 [00:24:35] Art Bell:  
 We only had one.
 
-[00:24:36] Caller 5 (Brian):  
-Well, we
-
 [00:24:37] Art Bell:  
-Where's the other one?
+Well, where's the other one?
 
 [00:24:38] Caller 5 (Brian):  
 Yeah, we got the one there by the Pahrump Nugget. The other one's up the street at Basin.

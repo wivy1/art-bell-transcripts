@@ -1014,10 +1014,10 @@ Just as it happens, as I was walking past there, there was some flowers for sale
 Well, there you are.
 
 [01:15:32] Caller 16:  
-I these emails just love them. Flower. I know.
+These females just love them flowers.
 
 [01:15:34] Art Bell:  
-Boy, Deborah Harry. She's a cutie.
+I know. Boy, Deborah Harry. She's a cutie.
 
 [01:15:37] Caller 16:  
 She's a good looking guy. She's not a teenager anymore. I must tell you, but no.
@@ -1026,10 +1026,10 @@ She's a good looking guy. She's not a teenager anymore. I must tell you, but no.
 Well, you know, it passes.
 
 [01:15:42] Caller 16:  
-Yeah, she she's a. When I was in high school, and that was a long time ago, she was a big thing, and so I finally got to meet her and talk to her, and she was pretty intelligent. She's into some of the things that you talk about on the show. I've read her book, the one she did with Chris Stein and the other guy, and she's into the various things that I guess Art Bellian type material. Is that a first term?
+Yeah, she she's a. When I was in high school, and that was a long time ago, she was a big thing, and so I finally got to meet her and talk to her, and she was pretty intelligent. She's into some of the things that you talk about on the show. I've read her book, the one she did with Chris Stein and the other guy, and she's into the various things that I guess Art Bellian type material. Is that a fair term?
 
 [01:16:07] Art Bell:  
-Art Bellian type material. I know. Thank you. Bellian type material. Let me think about that. It's just material. It just happens to be I'm the one who is pressing investigation into these matters. Bellian material. East of the Rockies, you're on the air. Hello.
+Art Bellian type material? I don't know. Thank you. Bellian type material. Let me think about that. It's just material. It just happens to be I'm the one who is pressing investigation into these matters. Bellian material. East of the Rockies, you're on the air. Hello.
 
 [01:16:35] Caller 17 (Brett):  
 Hello, Art.

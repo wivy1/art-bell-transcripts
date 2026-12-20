@@ -1196,7 +1196,7 @@ Yep, that's what they did with missiles back in the fifties and sixties. We've a
 Now where's— you know, I mean, this is going to take some money as well as organization. And where is that coming from?
 
 [02:26:11] Peter Davenport:  
-Yeah, that's part of the problem we have not figured out, Art. You know, let me tell you a little story about that money. I have made this presentation to what we are technically capable of doing to four billionaires. That's B billionaires with a B as in boy.
+Yeah, that's part of the problem that we have not figured out, Art. You know, let me tell you a little story about that money. I have made this presentation to what we are technically capable of doing to four billionaires. That's B billionaires with a B as in boy.
 
 [02:26:34] Art Bell:  
 Yes.

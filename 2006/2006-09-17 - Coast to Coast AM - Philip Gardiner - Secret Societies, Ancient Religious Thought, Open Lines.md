@@ -112,7 +112,7 @@ A wind funnel, and it came, stopped directly in front of me, and lowered itself 
 That's incredible.
 
 [00:30:06] Caller 2 (Dave):  
-Yeah, well, this is Mother Nature, you know, just doing her little artwork with.
+Yeah, and all of this is Mother Nature, you know, just doing her little artwork with stuff.
 
 [00:30:12] Art Bell:  
 That could be it, but you know, if that kind of phenomena did it, you wouldn't think you would get the perfect. And I appreciate your call. Thank you. You would not get the perfect symmetrical, mathematically precise designs that we seem to be getting. All right, let's go. Let's go to the west of the Rockies line and say hello. You're on the air.

@@ -732,7 +732,7 @@ Well, this was in the middle of winter, and when we go to cemeteries, we take ou
 [01:14:51] Art Bell:  
 A GIS style picnic 1:30 in the morning in the middle of the cemetery. Okay, here we go. Listen carefully.
 
-[01:14:58] Jenny (recording):  
+[01:14:58] Jenny Nielsen (recording):  
 Did you just pull the blanket?
 
 [01:15:12] Barbara McBeath (recording):  
@@ -741,7 +741,7 @@ No.
 [01:15:12] Unknown Speaker 2 (recording):  
 I did.
 
-[01:15:12] Jenny (recording):  
+[01:15:12] Jenny Nielsen (recording):  
 Did you feel like a tug?
 
 [01:15:12] Barbara McBeath (recording):  
@@ -761,13 +761,13 @@ Very interesting, Dwayne. No, not Dwayne. Excuse me, Dennis in Detroit, Michigan
 
 Now, 99.9 percent of the fast blasts I'm getting are commenting on what's being said by these entities and/or the GIS or whatever. But Dennis in Detroit is angry, and what he says is pure BS. Now, I'll tell you something. A lot of times, when people are frightened, they get angry, and their reaction to fright, their reaction to being scared, is to simply get angry. It's a defense mechanism. It happens many times when we're discussing. I've noticed that it's an interesting psychology when we're discussing, we're hearing very frightening things on the radio. Some reactions are like that. They're just anger, and that's that is, I believe, some kind of defense mechanism. At any rate, I'm going to now play number six again. We didn't get an opportunity to repeat it, so here it is.
 
-[01:17:54] Jenny (recording):  
+[01:17:54] Jenny Nielsen (recording):  
 Did you just pull the blanket?
 
 [01:17:55] Barbara McBeath (recording):  
 No.
 
-[01:17:57] Jenny (recording):  
+[01:17:57] Jenny Nielsen (recording):  
 Did you feel like a tug?
 
 [01:18:09] Art Bell:  
@@ -815,7 +815,7 @@ Yes, and it's the same cemetery. This was on a different occasion, different nig
 [01:20:05] Art Bell:  
 Boy, all right, here it comes.
 
-[01:20:07] Jenny (recording):  
+[01:20:07] Jenny Nielsen (recording):  
 This is where over here, where Roger got grabbed.
 
 [01:20:26] Art Bell:  
@@ -833,7 +833,7 @@ It's very sad. Some of the recordings that we get are very depressing, really.
 [01:20:45] Art Bell:  
 Well, yes, and that's why I don't understand how you can come up with the positive attitude you do about all of this. All right, here's number seven again. Listen to the intonation of the child's voice.
 
-[01:20:58] Jenny (recording):  
+[01:20:58] Jenny Nielsen (recording):  
 This is where over here, where Roger got grabbed.
 
 [01:21:13] Art Bell:  
@@ -917,7 +917,7 @@ On this one, you're going to hear Barry say, "Did the guards kill you, or did yo
 [01:26:16] Art Bell:  
 Let's see. Here we go.
 
-[01:26:19] Barry (recording):  
+[01:26:19] Barry Boris (recording):  
 Did the guards kill you, or did you kill yourself?
 
 [01:26:22] Unknown Speaker 3 (recording):  
@@ -932,7 +932,7 @@ Very clear.
 [01:26:37] Art Bell:  
 I hear that very clearly, and it is, "I almost had the key," and that would be something you would imagine a prisoner would think about. Listen one more time, folks.
 
-[01:26:48] Barry (recording):  
+[01:26:48] Barry Boris (recording):  
 Did the guards kill you, or did you kill yourself?
 
 [01:26:51] Unknown Speaker 3 (recording):  
@@ -977,7 +977,7 @@ Yes. We were talking about one of the guards that had worked on this at this pri
 [01:30:11] Art Bell:  
 That's odd. All right, here we go.
 
-[01:30:13] Jenny (recording):  
+[01:30:13] Jenny Nielsen (recording):  
 He probably did what they deserved. Probably gave them what they deserved.
 
 [01:30:31] Art Bell:  
@@ -989,7 +989,7 @@ Yes, the guard had told us of when they would take prisoners from the cells to f
 [01:30:53] Art Bell:  
 All right, then here it is again.
 
-[01:30:55] Jenny (recording):  
+[01:30:55] Jenny Nielsen (recording):  
 He probably did what they deserved. Probably gave them what they deserved.
 
 [01:31:12] Art Bell:  

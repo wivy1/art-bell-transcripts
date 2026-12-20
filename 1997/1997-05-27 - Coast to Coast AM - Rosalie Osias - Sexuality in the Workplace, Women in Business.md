@@ -1120,7 +1120,13 @@ And I think that her heart can be broken, her life can be destroyed, and childre
 This is why I tell women don't stay home because that's- that is correct. Those women have helped their husbands, and at the end of the game, they have nothing. That's true, and I tell women don't stay home, and don't sit there because the kids are going to leave, the husband has his career, and you're going to be left there at home without the kids and without the husband who's out there has his career, has a whole new world, and you know men get more attractive and sexier as they get older. Women, their shelf life is very short.
 
 [01:43:35] Art Bell:  
-Why is that? They're very disposable. Why is that, by the way?
+Why is that?
+
+[01:43:36] Rosalie Osias:  
+They're very disposable.
+
+[01:43:37] Art Bell:  
+Why is that, by the way?
 
 [01:43:38] Rosalie Osias:  
 Because that's human nature.
