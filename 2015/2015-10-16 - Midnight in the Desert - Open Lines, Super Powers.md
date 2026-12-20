@@ -1273,13 +1273,13 @@ Right.
 So prior to getting there, you may be pushing somebody who has one of those close parking spots into leaving early by some really devious method.
 
 [01:17:56] Caller 20 (Chuck):  
-Close, sir. Very close. What I do is I use the law of attraction to get somebody to leave, and I develop the. By after I read The Secret by Rhonda Byrne.
+Close, sir. Very close. What I do is I use the law of attraction to get somebody to leave, and I developed after I read The Secret by Rhonda Byrne.
 
 [01:18:10] Art Bell:  
 Yes.
 
 [01:18:10] Caller 20 (Chuck):  
-And one really interesting thing is, if I don't have complete faith and confidence that it works, like say I pull in and I say, "Oh, there's a spot that's close enough," and then I'll walk past, and there's the spot that I should have had. It takes me about a month to get it back, and because like I don't have faith that it's going to work. But you know, so it takes a while to develop it, and that once I get going, as long as I have confidence and faith, it's like if I'm driving and I have family member, I'll say, "Watch this," and I'll just like shake my hand, and then a couple rows down, there it is.
+And one really interesting thing is, if I don't have complete faith and confidence that it works, like say I pull in and I say, "Oh, there's a spot that's close enough," and then I'll walk past, and there's the spot that I should have had. It takes me about a month to get it back. It's because I don't have faith that it's going to work. But you know, so it takes a while to develop it, and that once I get going, as long as I have confidence and faith, it's like if I'm driving and I have family member, I'll say, "Watch this," and I'll just like shake my hand, and then a couple rows down, there it is.
 
 [01:18:49] Art Bell:  
 Wow!
@@ -1474,7 +1474,7 @@ I'm sorry.
 Where do people come from? And this sound would attract. I take it big feet.
 
 [01:25:53] Caller 22 (Ruby):  
-I just use it mostly when I go camp, and it just keeps anything that might come close to me that's furry away.
+I just use it mostly when I go camping. It just keeps anything that might come close to me that's furry away.
 
 [01:26:02] Art Bell:  
 I bet it does. I bet the wolves and the mountain lions run for their lives. All right, sir. Thank you. That's technically not a superpower, and technically it's a violation of my line policy. Steve. You're on the air on Skype. Hello. Steve?

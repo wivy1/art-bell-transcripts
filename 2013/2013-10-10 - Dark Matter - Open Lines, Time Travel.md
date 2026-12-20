@@ -457,7 +457,7 @@ Oh, that's so much better. Yes.
 Okay. All right. Well, this will do. All right. Well, first of all, I just want to say that I've been listening to you off and on for years. 24 years old, and I even remember listening to you when I was in high school, late at night, trying to find you on the AM dial, going back and forth. One station would finally go out, and I'd have to find you on another station. I'd listen to half of you part of the time, and then when that was over, I'd have to find another station. Miss part that I missed earlier.
 
 [00:40:03] Art Bell:  
-Ah, the good old days. Yeah, old days actually.
+Ah, the good old days. Bad old days, actually.
 
 [00:40:07] Caller 10:  
 Yeah, they really were. Just a couple of things. Would like to hear something on the shroud sometime. I've heard something here a few months ago. A
@@ -532,7 +532,7 @@ Yeah. So the gas on the stove would turn on at random times during the evening, 
 That's pretty weird. I'm afraid that if you know my gas was coming on by itself, I'd be thinking somebody was trying to do me in.
 
 [00:44:01] Caller 11:  
-Yeah, that'd be a pretty good assumption. But my dad and my mom went to Illinois to get some holy water for my very Catholic great grandmother.
+Yeah, that'd be a pretty good assumption. But my dad and my mom went to Illinois to get some holy water from my very Catholic great-grandmother.
 
 [00:44:10] Art Bell:  
 Oh, really?
@@ -778,7 +778,7 @@ I've pulled metal out of my hands, and it looks kind of nasty and dark and disco
 Well, if they yanked a piece of metal out of me, I'd sure as hell want to see it.
 
 [00:56:40] Caller 16:  
-Yeah, and I wanted to see it. I saw them. You know, they patted it in gauze, and they put it in their little plastic tray they had there, and I took a look at it. It was just a probably about an inch long, maybe an eighth of an inch around.
+Yeah, and I wanted to see it. I saw them. You know, they had it in gauze, and they put it in their little plastic tray they had there, and I took a look at it. It was just a probably about an inch long, maybe an eighth of an inch around.
 
 [00:56:52] Art Bell:  
 You know what? They probably took it away from you before it started glowing.
@@ -852,7 +852,7 @@ Yeah,
 I know, but you-you would think, though, you would-wouldn't you think that, you know, I mean, cattle are used to weathering storms, right?
 
 [01:01:38] Caller 18:  
-Well, you get that cold and that-that much snow, they can't move around. They can't move around. They can't get any blood flow, and they can't get no blood flow, and they can't stay warm. They all huddle together, but they-they do freeze. I'm not-that happened in the out in the West a lot back back in the olden days. The reason I called tonight, I'm one of them lucky people. I have seen a Bigfoot, a Sasquatch.
+Well, you get that cold and that-that much snow, they can't move around. They can't move around. They can't get any blood flowing. They can't get no blood flowing. They can't stay warm. They all huddle together, but they-they do freeze. I'm not-that happened in the out in the West a lot back back in the olden days. The reason I called tonight, I'm one of them lucky people. I have seen a Bigfoot, a Sasquatch.
 
 [01:02:02] Art Bell:  
 Where?

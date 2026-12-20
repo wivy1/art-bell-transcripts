@@ -405,7 +405,7 @@ I think that you can't ignore these things. See, what a report written by an inv
 Sure.
 
 [00:51:09] Raymond Fowler:  
-And if you are strictly a nuts and bolts UFO researcher, if you have a paranormal thing happen, you ignore it. Never, never comes up in the report. And there are a lot of other things. If there's a religious aspect to it, that may be dumped too.
+And if you are strictly a nuts and bolts UFO researcher, if you have a paranormal thing happen, you ignore it. It never comes up in the report. And there are a lot of other things. If there's a religious aspect to it, that may be dumped too.
 
 And what you do, unfortunately, is you just give one facet of the UFO phenomenon in that particular report. I feel that if you're going to investigate these reports,
 

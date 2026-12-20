@@ -217,7 +217,7 @@ Of course, the mainstream press has been even nastier. You know, it's amazing to
 That just plain doesn't make any sense.
 
 [00:28:59] George Knapp:  
-Doesn't make any sense, especially the RJ, which has been the most vehement critic about this stuff. The first time I ever heard or read the rumors about alien technology at Area 51, it was reported just as that, a rumor in an RJ story about the military land seizure around Groom Lake. It's interesting to me that they felt it was sufficiently interesting to throw it into a story that there's a rumor about alien technology, but weren't- didn't find it sufficiently interesting to actually assign a reporter to- check it out.
+Doesn't make any sense, especially the RJ, which has been the most vehement critic about this stuff. The first time I ever heard or read the rumors about alien technology at Area 51, it was reported just as that, a rumor in an RJ story about the military land seizure around Groom Lake. It's interesting to me that they felt it was sufficiently interesting to throw it into a story that there's a rumor about alien technology, but weren't- didn't find it sufficiently interesting to actually assign a reporter to it and check it out.
 
 [00:29:28] Art Bell:  
 Well, that just doesn't make sense. As you know, I live out there where you are at the moment, and I had my own little sighting, fairly serious sighting, George. And the newspaper in Pahrump, Nevada, printed a story the week after I had my sighting, talking about a classified C-130 mission. I couldn't believe it. A C-130 is insulting. This gigantic triangular thing floated slowly and silently above me, and they try to tell me it's a C-130. Is that typical?

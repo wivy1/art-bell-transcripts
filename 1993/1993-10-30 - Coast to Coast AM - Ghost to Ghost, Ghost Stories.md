@@ -381,7 +381,7 @@ Now, if somebody gets separated from their spirit because of drug abuse or they 
 Well, that would seem to happen, wouldn't- I mean, story after story after story.
 
 [00:46:32] Caller 6:  
-And like I say, they looked into it and they had found out that yes, a woman had died there years earlier. And then later on, they looked into it and discovered that, well, the cause of death was a heroin overdose. And this is one very angry spirit. Some people get in that house and they're and they're fine. Some people aren't go in there and they aren't fine.
+And like I say, they looked into it and they had found out that yes, a woman had died there years earlier. And then later on, they looked into it and discovered that, well, the cause of death was a heroin overdose. And this is one very angry spirit. Some people get in that house and they're fine. Some people go in there and they aren't fine.
 
 [00:46:52] Art Bell:  
 Well, if it does punch holes in the spirit, that's a big hole.
@@ -1371,7 +1371,7 @@ Right. And I really wasn't paying a whole lot of attention, you know, what was g
 
 And I had this vision, one of the first visions I've had, and I've had quite a few since, but there was this airplane. It looked like a tiny toy airplane, and these three huge angels behind it. And then you could see inside this airplane and these passengers. But this one passenger, I couldn't see their face, and it was a like a real tiny airplane. And he was wearing a gray jacket.
 
-Well, my husband had had to work overtime and said that he couldn't go to see my father, and they were real close. Well, he came. There was a knock at the door, and I looked out, and there he was. And I really didn't think anything of it, and I opened up the door, and there was this terrible feeling of death that just went right through me. And my foster brother, who was a nurse, literally ran down the hall, and he said, " Don't let me get him ready for you first." And I just got terrified, and I took a look at his face, and I said, " Let's go cross the street and see the kids because they were staying with the neighbors." And halfway through the clearing, I felt my father die, and I just felt so horrible when I felt his spirit, you know, just leave. And of course, I knew my dad was dead, and I went and tried to get him involved with look, you know, seeing the children.
+Well, my husband had had to work overtime and said that he couldn't go to see my father, and they were real close. Well, he came. There was a knock at the door, and I looked out, and there he was. And I really didn't think anything of it, and I opened up the door, and there was this terrible feeling of death that just went right through me. And my foster brother, who was a nurse, literally ran down the hall, and he said, "No, let me get him ready for you first." And I just got terrified, and I took a look at his face, and I said, " Let's go cross the street and see the kids because they were staying with the neighbors." And halfway through the clearing, I felt my father die, and I just felt so horrible when I felt his spirit, you know, just leave. And of course, I knew my dad was dead, and I went and tried to get him involved with look, you know, seeing the children.
 
 When we got back, my mom was having a glass of high cherry wine. Dad had made always made wine himself, and she looked right at my husband's face, and she just with hate in her eyes, and she said, " Well, he's dead, you know, like he had been the one to kill him."
 
@@ -1442,7 +1442,7 @@ Yeah. All right. Okay. So me and my best friend Lance, it's like you know we alw
 Right.
 
 [01:50:08] Caller 24 (Alan):  
-And was always wondering why this was happening and everything. And one night, about three o'clock in the morning, all these dogs in the neighborhood started barking. You know, we was wondering what was going on, so we walked outside and looked around and couldn't see nothing. I said we looked up in this tree and there was these red glowing eyes. It was real freaky.
+And was always wondering why this was happening and everything. And one night, about three o'clock in the morning, all these dogs in the neighborhood started barking. You know, we was wondering what was going on, so we walked outside and looked around and couldn't see nothing. All of a sudden, we looked up in this tree and there was these red glowing eyes. It was real freaky.
 
 [01:50:31] Art Bell:  
 Red glowing eyes.
