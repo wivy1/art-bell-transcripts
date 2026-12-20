@@ -442,10 +442,10 @@ I do take it you saw Contact, the movie.
 Yes, I did. Enjoyed it.
 
 [00:50:44] Art Bell:  
-Yes. Well, that alluded, of course, at the end to the concept of a federation of planets. You know that we're not alone, and that that was first contact. I God, I love that movie. I absolutely love that movie. It
+Yes. Well, that alluded, of course, at the end to the concept of a federation of planets. You know that we're not alone, and that that was first contact. I God, I love that movie. I absolutely love that movie.
 
 [00:50:58] R. Leo Sprinkle:  
-Was a marvelous that came back only with her experience, and she didn't have any physical evidence.
+And wasn't it marvelous that the scientist came back only with her experience, and she didn't have any physical evidence?
 
 [00:51:04] Art Bell:  
 That's that's what I pointed out to my audience that she was then forced to ask them to take on faith that which prevented her from from getting a seat on the first trip. That's incredible.
