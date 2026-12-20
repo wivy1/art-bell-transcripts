@@ -592,7 +592,13 @@ Yes.
 Describe to me what might do that.
 
 [01:08:17] Charles Ostman:  
-Okay. Well, I guess we're going to hop right into nanotech. Sure. I mean, I'm sorry we're kind of darting around here, but that's fine. Let me see if I can explain very, very plainly what nanotechnology actually is, at least from my understanding. And this is one of the most unfortunately misused words in the common language of the day. A lot of people see pictures of little machines and they think that's nanotech. Well, not exactly. You and I and all living things actually are nanofoundries. That is, living cells, via the mitochondria and the ribosomes and other elements within the nucleus of the cell, are given an instruction set via this quadratic numbering system called DNA, how to assemble a bunch of molecules and reproduce and do different things.
+Okay. Well, I guess we're going to hop right into nanotech.
+
+[01:08:20] Art Bell:  
+Sure.
+
+[01:08:21] Charles Ostman:  
+I mean, I'm sorry we're kind of darting around here, but that's fine. Let me see if I can explain very, very plainly what nanotechnology actually is, at least from my understanding. And this is one of the most unfortunately misused words in the common language of the day. A lot of people see pictures of little machines and they think that's nanotech. Well, not exactly. You and I and all living things actually are nanofoundries. That is, living cells, via the mitochondria and the ribosomes and other elements within the nucleus of the cell, are given an instruction set via this quadratic numbering system called DNA, how to assemble a bunch of molecules and reproduce and do different things.
 
 [01:08:54] Art Bell:  
 Right.

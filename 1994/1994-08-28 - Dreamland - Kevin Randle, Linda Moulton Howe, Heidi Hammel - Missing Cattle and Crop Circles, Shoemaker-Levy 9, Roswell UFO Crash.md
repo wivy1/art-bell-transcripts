@@ -479,7 +479,7 @@ Oh, no kidding. After
 After the movie Roswell, there was a short little thing they showed, and you see Jesse Jr. sitting in a chair out in the desert talking about that. Well, that was on the scene where they were filming the film. But according to him, the symbology was more of geometric shapes, squares and circles and triangles and things like that. But he described it as being hieroglyphic-like. I think Mac Brazel told people that it was like Chinese writing, the Chinese symbol writing, of course.
 
 [00:40:18] Art Bell:  
-All right, still just as strange, Kevin. I've got to ask you to hold on for a sec. With the top of the hour, we're going to do a little bit of news here at the top of the hour, and we'll be back. Radio is a wonderful land to be in. We have enough time to explore an issue the way it should be. Kevin Randle is my guest, and we're talking about The Truth About the UFO Crash at Roswell.
+All right, still just as strange, Kevin. I've got to ask you to hold on for a sec. We're at the top of the hour. We're going to do a little bit of news here at the top of the hour, and we'll be back. Radio is a wonderful land to be in. We have enough time to explore an issue the way it should be. Kevin Randle is my guest, and we're talking about The Truth About the UFO Crash at Roswell.
 
 We apologize network-wide. We understand there was an interruption that lasted for some period of time, some all over the network, and it is, of course, the government not wanting you to hear what it is we have to say. No, just kidding.
 

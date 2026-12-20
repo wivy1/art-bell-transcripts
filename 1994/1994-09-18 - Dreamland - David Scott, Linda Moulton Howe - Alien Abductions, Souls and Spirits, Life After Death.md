@@ -931,7 +931,7 @@ I agree with that. I agree that you're- This is the fascinating thing about it, 
 Well, yeah. I mean, we can play all kinds of what if games. I'm very interested in what actually is. Now, I understand you have no way of knowing that.
 
 [01:17:41] David Scott:  
-Well, you see, the thing is, the point I was just making there is that your thoughts, your beliefs, everything that you- that is you, is what will create, what will make up, what you receive in the next life. Do you follow my meaning?
+Well, you see, the thing is, the point I was just making there is that your thoughts, your beliefs, everything that you- that is you, is what will create, what will make up, what you receive in the next life. Can you follow my meaning?
 
 [01:17:54] Art Bell:  
 Ah, yes.
@@ -1322,7 +1322,7 @@ St. Louis. All right, great. So where is their free choice? They are chemically 
 Well, we're- we're starting to get into a realm where I haven't the wisdom to address that question.
 
 [01:41:51] Art Bell:  
-I- I appreciate you're saying that. Surely we cannot know it all, but it is, it is a very good question, isn't it?
+I- I appreciate you saying that. Surely we cannot know it all, but it is, it is a very good question, isn't it?
 
 [01:41:58] David Scott:  
 It's a- it's a great question. It's one that the individual who's experiencing that has to find the answer for themselves.

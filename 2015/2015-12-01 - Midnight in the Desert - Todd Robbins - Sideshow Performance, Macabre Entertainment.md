@@ -520,7 +520,7 @@ Yeah, yeah, you have to be very careful. Yeah, have to be very, very careful bec
 It's a grand thing, yes. All right, so my producer-I want the world to know this. She's the one behind this, not me, and not any message I'm getting on the computer. I'm getting some messages on the computer, but my-you know-nice little Heather back there, right? You talk to her, right? Very pleasant little girl. She wants proof. In other words, she wants you to eat a light bulb on the air. Now, I don't-I'm not sure I see the value in it, Todd. In that, we have this video of you eating a light bulb, and for you to crunch, crunch, crunch here on the air would be kind of interesting. But I'm not sure that it's proof. I mean, you could have the sound of crunching glass on the phone, and that wouldn't be proof. Now, You don't-
 
 [00:55:13] Todd Robbins:  
-It wouldn't. It wouldn't be proof. But if you, there's nothing that can be done for anyone that is listening at home to really prove to them, other if they see me do it live in a performance, really, and even then they may be suspect about it. I always light up the bulb in a work light so people can see it's real. Because if it is candy, you know that bulb burns for a while, and candy would melt if it gets that hot. And I hand out the bulb and let everyone examine it. It's very funny because years ago when I was doing colleges, universities, I had a poster that said, "I'll give you $10,000 if you can prove this or any of the other things are fake."
+It wouldn't. It wouldn't be proof. But if you, there's nothing that can be done for anyone that is listening at home to really prove to them, other than if they see me do it live in a performance, really, and even then they may be suspect about it. I always light up the bulb in a work light so people can see it's real. Because if it is candy, you know that bulb burns for a while, and candy would melt if it gets that hot. And I hand out the bulb and let everyone examine it. It's very funny because years ago when I was doing colleges, universities, I had a poster that said, "I'll give you $10,000 if you can prove this or any of the other things are fake."
 
 [00:55:52] Art Bell:  
 Have you got a smartphone?
@@ -1680,7 +1680,7 @@ When you eat the light bulbs, do you have a meal or a base that binds the glass 
 Yeah, what helps? What helps? I mean, you mentioned you have a special diet.
 
 [02:10:07] Todd Robbins:  
-Yeah, you know that first year out in Coney Island, I put on about fifteen pounds because I there was a little Italian restaurant around the corner, family-owned place that would deliver, and I would eat pasta almost every day for lunch. And it's part of the perils of doing glass eating is that you have a tendency to put on a lot of weight because of all the pasta and things that need to be eaten.
+Yeah, you know that first year out in Coney Island, I put on about fifteen pounds because I there was a little Italian restaurant around the corner, a family-owned place that would deliver, and I would eat pasta almost every day for lunch. And it's part of the perils of doing glass eating is that you have a tendency to put on a lot of weight because of all the pasta and things that need to be eaten.
 
 [02:10:33] Art Bell:  
 Not the light bulbs.

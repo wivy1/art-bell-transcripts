@@ -67,7 +67,7 @@ Okay, so they are they're federal, right?
 Oh yes.
 
 [00:08:49] Art Bell:  
-So it is their jurisdiction. So nobody would come marching in from a local county or any other jurisdiction at all, except maybe the FBI. I guess, was bad enough.
+So it is their jurisdiction. So nobody would come marching in from a local county or any other jurisdiction at all, except maybe the FBI, I guess, if it was bad enough.
 
 [00:09:02] David Paulides:  
 Yeah, and the FBI in some of these instances was invited in. But you're right that they hold the primary jurisdiction. Sometimes they do invite search and rescue organizations from counties and nearby jurisdictions to come in. Other times they don't let anybody in. So there's no consistency there. But you're correct in your assumption about jurisdiction.
@@ -184,7 +184,7 @@ Well, it's a real slippery slope, Art, because after digging through the policie
 Right. Got it. Missing presumed dead. All right. So anyway, did we finally get a number of all categories missing presumed dead, whatever else?
 
 [00:16:20] David Paulides:  
-No, no, they refuse to they refuse to work it, and I decided, along with a series of other people, that what we would do is we would one by one do the best we could, going through archives and finding the number of missing people at the different locations-national parks, monuments, etc.
+No, no, they refused to work it, and I decided, along with a series of other people, that what we would do is we would one by one do the best we could, going through archives and finding the number of missing people at the different locations-national parks, monuments, etc.
 
 [00:16:38] Art Bell:  
 Okay.
@@ -280,7 +280,7 @@ Oh, and I get emails about that all the time. People read the books and they say
 But no evidence yet.
 
 [00:23:10] David Paulides:  
-Well, when the people do are found, whether they're deceased or alive, and they go through either an autopsy or they go through a doctor's examination. The other thing on this is that many times the medical examiner, if they find the person, if we find them, they can't determine the cause of death, which is pretty strange.
+Well, when the people are found, whether they're deceased or alive, and they go through either an autopsy or they go through a doctor's examination. The other thing on this is that many times the medical examiner, if they find the person, if we find them, they can't determine the cause of death, which is pretty strange.
 
 [00:23:32] Art Bell:  
 It's very strange. It does occur. I mean, sometimes they are stumped and they don't know what kills somebody, but they know they do call it a natural death.

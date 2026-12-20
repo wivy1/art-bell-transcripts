@@ -597,7 +597,7 @@ Yes, I understand. All right, thank you very much for the call. It could conceiv
 Hi, this is Brian from Springfield, Illinois.
 
 [00:53:13] Art Bell:  
-How you doing there, Brian?
+How are you doing there, Brian?
 
 [00:53:13] Caller 10 (Brian):  
 Good. And I think one reason why Bill Clinton's worried is mainly because the Whitewater hearings that may come up in the next Congress.

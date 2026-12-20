@@ -1313,10 +1313,22 @@ Okay, it was on the first day of my window, and I had some very nice letters fro
 Are you forecasting anything for the in the near future for up here?
 
 [01:34:05] Jim Berkland:  
-Or yes, I daily watch the missing animals in the Seattle Times on the internet, and you're up to exciting numbers of over thirty. What's normal? It's usually over twenty. It was twenty five before the Duvall quake, and they're to thirty now. Yeah, thirty, thirty two. I think. Yeah.
+Or yes, I daily watch the missing animals in the Seattle Times on the internet, and you're up to exciting numbers of over thirty.
+
+[01:34:16] Art Bell:  
+What's normal?
+
+[01:34:17] Jim Berkland:  
+It's usually over twenty. It was twenty five before the Duvall quake.
+
+[01:34:23] Art Bell:  
+And they're to thirty now?
+
+[01:34:24] Jim Berkland:  
+Yeah, thirty, thirty two, I think. Yeah.
 
 [01:34:26] Art Bell:  
-So let me ask now. Said the numbers were going berserk in L.A. Yeah. Now you're saying they're going kind of crackers up there where this caller is in Washington. What about? Is this all along the West Coast or what?
+So let me ask now. You said the numbers were going berserk in L.A. Yeah. Now you're saying they're going kind of crackers up there where this caller is in Washington. What about? Is this all along the West Coast or what?
 
 [01:34:41] Jim Berkland:  
 Not so in San Francisco. There's only three missing animals and ordinary numbers in San Jose. I understand that a week ago there were very high numbers over 30 again in the Oakland Tribune, but I'm not monitoring that on a daily basis.
