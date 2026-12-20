@@ -669,7 +669,7 @@ Did it?
 [00:56:07] Timothy Good:  
 And a lot of stuff has been released. Nick Pope tells me that most of it's innocuous, but it has actually generated a tremendous amount of interest in the press, more than any other aspect of the Freedom of Information Act. And just last month, there were huge articles, you know, in the Times, the Telegraph, the Financial Times, the Independent. Those are, you know, main newspapers, and some of the smaller papers, local papers. But tremendous interest, and there was a huge article by Nick on the release of these things. And interestingly, those who are determined still to debunk everything, such as the Times, they had an editorial. First of all, there was an article in the Times which ignored all the really good reports by you know RAF people, the good reports, impressive reports by pilots and other military officers, which really quite startling cases. It ignored those and concentrated on the lights in the sky, and the balloons and the kites, and said how Britain's X-Files said that UFOs were just a waste of time. That was the headline, and the editorial actually said, "Pie in the sky, flying saucers are close encounters with the human imagination."
 
-[00:57:28] Art Bell:  
+[00:57:28] Timothy Good:  
 Well -
 
 [00:57:29] Timothy Good:  
