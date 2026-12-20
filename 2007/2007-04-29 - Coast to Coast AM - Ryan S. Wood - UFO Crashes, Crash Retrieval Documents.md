@@ -20,7 +20,7 @@ Now this is kind of interesting, and I thought I would relate it to you and see 
 So there you have it. The Bible was quite specific, wasn't it? All right, we're going to take some calls. Talk to some of you unscreened, open lines calls. Rules are, have something interesting to say. Say it directly and distinctly, if possible. But above all, when I answer and say you're on the air, by all means, turn your phone, your radio off. West of the Rockies, 1-800-618-8255. East of the Rockies, 800-825-5033. First time callers, area code 818-501-4721. Wildcard line, folk, area code 818-501-4109, 4109. And if you're outside the country, no problem. Toll free it is at 800-893-0903. Let's do it. West of the Rockies. You are on the air.
 
 [00:18:08] Caller 1:  
-How you doing this evening, Art?
+How are you doing this evening, Art?
 
 [00:18:10] Art Bell:  
 Ah, very well, sir.

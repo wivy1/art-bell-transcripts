@@ -309,7 +309,7 @@ Well, definitely, you got it in the evening. It's got its own little corner on y
 Yes, yes, I did.
 
 [00:30:32] Caller 7 (Roger):  
-Now, did you have a show last week? I'm not putting words in your mouth, but I just want to get a feel for. Did you say that you know it's not necessarily because of pollution, but rather because of a change that's happening in the world, I think you had a guest on that said it's every 1,500 years that's causing it to happen.
+Now, did you have a show last week? I'm not putting words in your mouth, but I just want to get a feel for it. Did you say that you know it's not necessarily because of pollution, but rather because of a change that's happening in the world, I think you had a guest on that said it's every 1,500 years that's causing it to happen.
 
 [00:30:51] Art Bell:  
 Look, there's as many opinions out there as there are body orifices, and my view is, and has been for two or three years now, at least, maybe longer, that it could be the hand of man, or it could be natural cyclical change in our climate. It really doesn't matter. The fact of the matter is, it's happening. So, in my from my point of view, we should stop arguing about it and begin doing something about it. And that means perhaps we can't stop what's going on. So we need to sort of project what's going to happen, and then begin growing crops in areas that are going to have yields for us, so we don't go hungry. We're going to begin to have to inhabit areas that are going to be inhabitable, and perhaps leave some areas that are going to be underwater or otherwise changed. That's what humans can do. We can think. We have brains. We should look ahead, and we should begin to act because it is happening. Andrea in Los Angeles, you're on the air.

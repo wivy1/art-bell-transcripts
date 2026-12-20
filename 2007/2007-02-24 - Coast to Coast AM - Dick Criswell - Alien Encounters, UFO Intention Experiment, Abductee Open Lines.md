@@ -485,7 +485,7 @@ And how? What fell apart?
 Well, we had Mister Clinton in office, and what happened was the Monica Lewinsky scandal come up, and they felt that they wouldn't be credible after that.
 
 [00:45:45] Art Bell:  
-Yeah, it did kind of take over the headlines for a while. There's no question about that. So, what happened to the witnesses, the government witnesses that were lined up?
+Yeah, it did kind of take over the headlines for quite a while. There's no question about that. So, what happened to the witnesses, the government witnesses that were lined up?
 
 [00:46:00] Dick Criswell:  
 They're still out there. As a matter of fact, there are several witnesses that I'm still in contact with.

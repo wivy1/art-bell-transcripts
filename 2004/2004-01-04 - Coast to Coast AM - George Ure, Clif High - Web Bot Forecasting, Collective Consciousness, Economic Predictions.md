@@ -1877,7 +1877,10 @@ Right.
 And it's and it's not from you know when you step back and look at it from the long wave economic perspective, it's not at all dissimilar to the period that happened in the late 1920s. If you recall, radio was the new technology of the 1920s, and
 
 [01:57:29] George Ure:  
-When the country ran into a huge economic mess in the 1930s in the depression, one of the things the government did was slapped regulations on use of radio, and and that was all embodied in the Communications Act of 1933, which resulted in several thousand radio companies being condensed into relatively few.
+When the country ran into a huge economic mess in the 1930s in the depression, one of the things the government did was slapped regulations on use of radio, and and that was all embodied in the Communications Act of 1933.
+
+[01:57:47] Clif High:  
+Which resulted in several thousand radio companies being condensed into relatively few.
 
 [01:57:53] Art Bell:  
 Right.

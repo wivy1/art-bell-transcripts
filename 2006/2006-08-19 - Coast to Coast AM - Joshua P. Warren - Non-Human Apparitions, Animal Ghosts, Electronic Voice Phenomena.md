@@ -1002,7 +1002,7 @@ All right, just about out of time here. So -
 Also, I wanted to ask Joshua if he's ever heard. I grew up in a small town called Freeport, PA, and I don't know if he's ever heard of the Abbott House, which is actually a documented haunted house. And one of the guys that, actually, a guy that's my age, grew up there.
 
 [02:20:58] Art Bell:  
-All right, hold it right there, Joshua. Yes or no? Have you heard of that?
+All right, I'll hold it right there. Joshua, yes or no? Have you heard of that?
 
 [02:21:03] Joshua P. Warren:  
 Nope, never have.

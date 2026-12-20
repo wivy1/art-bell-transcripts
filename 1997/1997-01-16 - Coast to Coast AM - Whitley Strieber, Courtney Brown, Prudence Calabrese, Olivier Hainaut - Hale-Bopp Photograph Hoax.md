@@ -1320,7 +1320,7 @@ Well, we don't have a minute. We're at the top of the hour, so
 All right.
 
 [01:25:09] Art Bell:  
-It'll have to be after the top of the hour and then we'll finish up. All right. All right. Both of you stand by. All right. This is CBC.
+It'll have to be after the top of the hour and then we'll finish up. All right. All right. Both of you stand by. All right. We're going to begin to do a repeat, I think at about 2 a.m. Pacific time, of what we've already done, so those joining late can hear it. This is CBC.
 
 All right, this is simply typical of the- Well, let me hold that for just one more moment. Professor Brown, I want to have something very clear with the audience. At no time, at the beginning of all this, or up until this very moment, have you given the name of that professor to either myself or to Whitley? Is that correct?
 
@@ -1542,7 +1542,7 @@ All right. Well, I know you're headed down a different trail. Courtney Brown, th
 God bless both of you, Art and Whitley, and thank you for giving me a chance to speak my piece.
 
 [01:36:45] Art Bell:  
-Take care, and we'll be back in a moment with Whitley Strieber. All right, back now to Whitley Strieber, and we're going to begin taking your calls for the balance of the hour. Now, to Whitley Strieber. Whitley, are you there?
+Take care, and we'll be back in a moment with Whitley Strieber. All right, back now to Whitley Strieber, and we're going to begin taking your calls for the balance of the hour. Then we are going to go into a repeat of the first two hours, the first two critical hours, for those that have joined late, so that you get the whole story. Now, to Whitley Strieber. Whitley, are you there?
 
 [01:37:14] Whitley Strieber:  
 Yes, I am.
