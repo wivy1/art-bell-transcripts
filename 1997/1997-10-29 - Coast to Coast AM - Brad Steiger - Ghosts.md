@@ -512,10 +512,10 @@ Sure,
 And I'm trying to cling to that.
 
 [01:11:31] Brad Steiger:  
-You know, it came through you. But however you want to say it, whether it was your muse, whether it was channeling, whether it was your brain, it came through you, and all the impressions that you have had as a sensitive observer, as a journalist, it all came together and just flowed when you find it. I mean, you talked about writing that book. You know, first started you. That's right.
+You know, it came through you. But however you want to say it, whether it was your muse, whether it was channeling, whether it was your brain, it came through you, and all the impressions that you have had as a sensitive observer, as a journalist, it all came together and just flowed when you find it. I mean, you talked about writing that book. You know, first started you.
 
 [01:11:55] Art Bell:  
-No, that's exactly right. But it was later. It was when I looked back on it and even reread it, and I sort of said, "Hmm, I kind of wonder if all of this sort of formed up elsewhere, and God forbid the word channeled through me." And I don't really believe that, and I don't want to believe that, but I have some suspicions about it.
+That's right. No, that's exactly right. But it was later. It was when I looked back on it and even reread it, and I sort of said, "Hmm, I kind of wonder if all of this sort of formed up elsewhere, and God forbid the word channeled through me." And I don't really believe that, and I don't want to believe that, but I have some suspicions about it.
 
 [01:12:21] Brad Steiger:  
 And what does your sister say?
@@ -932,7 +932,7 @@ Did I do what?
 Check out the detail on your door. Somebody may have thrown something at it. You know, a prank or something.
 
 [02:02:07] Art Bell:  
-You know what? I haven't looked. Now that you mention it, but it was just a. It was a. You know, there was no question about it. We're not you know, you get bangs sometimes it rattle the house or something like that. It wasn't the house, it was the door, and it wasn't a knock or a crack or a creak. This was a boom, and it scared the heck out of me.
+You know what? I haven't looked. Now that you mention it, but it was just a. It was a. You know, there was no question about it. We're not talking about a, you know, you get bangs sometimes it rattle the house or something like that. It wasn't the house, it was the door, and it wasn't a knock or a crack or a creak. This was a boom, and it scared the heck out of me.
 
 [02:02:29] Caller 3:  
 Yeah, I'd look for rocks anywhere around your porch or something like that. But now, what is this guy's name again?

@@ -789,7 +789,7 @@ You didn't, you didn't react to it as something funny when we first talked about
 Yeah.
 
 [01:14:04] Whitley Strieber:  
-And I was not in a good state psychologically by that time. I wanted to do the same to some of the morons who had done this to me, who had been laughing at me, and I, as I recall, the gentlemen who write South Park actually did an interview in which they bragged about having used me as a role model, but not in such a way that I could sue them. They had been given legal advice.
+And I was not in a good state psychologically by that time. I wanted to do the same to some of the morons who had done this to me, who had been laughing at me, and I, as I recall, the gentleman who writes South Park actually did an interview in which they bragged about having used me as a role model, but not in such a way that I could sue them. They had been given legal advice.
 
 [01:14:38] Art Bell:  
 Sure.
@@ -924,7 +924,7 @@ Well, let me tell you a story, because that's how I live and how I communicate i
 Sure, sure.
 
 [01:30:58] Whitley Strieber:  
-Okay, I am sitting in my office one day. Phone rings. It's my agents, William Morris Agency in New York. They say there is a man desperately trying to get a hold of you, Mr. Strieber. And I thought to myself, he said he's a member of the public, and I thought, you know, I'm pretty well hidden. If this guy has found my literary agency, he's trying real hard, and there must be. He says it's terribly important, and he's desperate. Right. So I call him. He tells me this story. His wife, in their bedroom, I mean in their living room, their old dog is asleep on the hearth. Night, ten o'clock or so at night. Suddenly, the dog becomes very agitated, and the dog needs to go out again. The second time, very unusual for this dog. The wife takes the dog out as she's opening the front door. She sees a fireball race off across the sky and disappear beyond the pine trees around their house. She turns back to her husband and says, "I just saw a plane going down in flames. You're going to get a call because he's with the FAA."
+Okay, I am sitting in my office one day. Phone rings. It's my agents, William Morris Agency in New York. They say there is a man desperately trying to get a hold of you, Mr. Strieber. And I thought to myself, he said he's a member of the public, and I thought, you know, I'm pretty well hidden. If this guy has found my literary agency, he's trying real hard, and there must be. He says it's terribly important, and he's desperate. Right. So I call him. He tells me this story. He and his wife are in their bedroom, I mean in their living room, their old dog is asleep on the hearth. Night, ten o'clock or so at night. Suddenly, the dog becomes very agitated, and the dog needs to go out again. The second time, very unusual for this dog. The wife takes the dog out as she's opening the front door. She sees a fireball race off across the sky and disappear beyond the pine trees around their house. She turns back to her husband and says, "I just saw a plane going down in flames. You're going to get a call because he's with the FAA."
 
 [01:32:07] Art Bell:  
 Right.

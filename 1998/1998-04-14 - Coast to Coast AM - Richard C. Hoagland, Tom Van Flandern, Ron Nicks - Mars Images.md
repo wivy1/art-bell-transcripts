@@ -1265,7 +1265,7 @@ I'm not going to say this. I'm going to say this deep to my heart. Both of you a
 Very quickly.
 
 [02:20:07] Caller 3:  
-Okay, I will definitely. Richard, out of all the respect to you, I was going to ask I do deeply in my heart. I do believe that there are other things probably discovered. I'm sure they're not just concentrating on one spot.
+Okay, I will definitely. Richard, out of all the respect to you, I was going to ask you, is there... I do deeply in my heart, I do believe that there are other things probably discovered. I'm sure they're not just concentrating on one spot.
 
 [02:20:23] Richard C. Hoagland:  
 You mean on Mars?

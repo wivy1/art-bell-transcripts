@@ -114,7 +114,7 @@ If it's ten times a year, which is ridiculously small number of abductions from 
 Yeah.
 
 [00:19:27] David Jacobs:  
-Having 400 abductions a year means nothing to me. It's standard stuff. Same thing with abductees who are real abductees. You know, they know they've been abducted throughout the course of their lives. They only may remember maybe 20 events or maybe 30. And I have one woman who I worked with, but I worked with on a daily basis almost. Who we talked about 100 different events that had happened to her, but she was being abducted a couple of times a week. And all these people wanted to stop. All these people don't like it. They want to get rid of it.
+Having 400 abductions a year means nothing to me. It's standard stuff. Same thing with abductees who are real abductees. You know, they know they've been abducted throughout the course of their lives. They only may remember maybe 20 events or maybe 30. And I have one woman who I worked with, but I worked with on a daily basis almost. Who we talked about 100 different events that had happened to her, but she was being abducted a couple of times a week. And all these people want it to stop. All these people don't like it. They want to get rid of it.
 
 [00:20:05] Art Bell:  
 Professor, I've got to say, if I was being abducted 400 times a year, I'm not-
@@ -841,7 +841,7 @@ People have tried.
 Yeah, good try. That removes that one. Is there? I guess this is a pretty good question. Is there any defense that you can imagine or that you've thought of yet against what they're doing to us?
 
 [01:40:15] David Jacobs:  
-You know, I'm not a scientist. That's the thing. And if the scientific community would pay attention to this just a little bit, they might be able to figure something out that could stymie them or slow them down, or do something that would be beneficial for us, and I just don't see that happening in the near future. And besides that, this program is now so old; I mean, it goes back down to the 20th century. That I'm and their technology is so vast, so unbelievably advanced that I just can't imagine stopping it. It just, I mean, maybe they could, but I should be talking about this.
+You know, I'm not a scientist. That's the thing. And if the scientific community would pay attention to this just a little bit, they might be able to figure something out that could stymie them or slow them down, or do something that would be beneficial for us, and I just don't see that happening in the near future. And besides that, this program is now so old; I mean, it goes back down to the 20th century. That I'm and their technology is so vast, so unbelievably advanced that I just can't imagine stopping it. It just, I mean, maybe they could, but I shouldn't be talking about this.
 
 [01:41:03] Art Bell:  
 No, I know, but I mean, that's an obvious question. I mean, there's got to be some defense. There's got to be some way to fight back,
@@ -1113,7 +1113,7 @@ Yeah, well, the key idea here is sampling. They abduct one person over and over 
 Well, no reason that we understand. It may well be.
 
 [02:03:21] David Jacobs:  
-It makes sense to them, and there is a reason for them. For me, I don't know. But this one woman, Betsy, who is sort of the star of the book, she was being abducted every other day almost for a couple of years, a year and a half or whatever it was. I can't remember exactly. Constantly, constantly, constantly. I would talk with her on the phone, or we'd do instant messaging or email, and she would hear clunking going on upstairs, and she said, "I think they're here. I have to get off." And it was and we would do a session on what happened the night before, and sure enough, you know, and this is a really wonderful person. Her life, and her husband's and children revolved around the church, and she wasn't a person who was making up stories to lie to me and all the rest of that stuff. And I'm still I've known her since 1999. I'm still in contact with her. In fact, I was in contact with her just the day before yesterday.
+It makes sense to them, and there is a reason for them. For me, I don't know. But this one woman, Betsy, who is sort of the star of the book, she was being abducted every other day almost for a couple of years, a year and a half or whatever it was. I can't remember exactly. Constantly, constantly, constantly. I would talk with her on the phone, or we'd do instant messaging or email, and she would hear clunking going on upstairs, and she would say, "I think they're here. I have to get off." And it was and we would do a session on what happened the night before, and sure enough, you know, and this is a really wonderful person. Her life, and her husband's and children revolved around the church, and she wasn't a person who was making up stories to lie to me and all the rest of that stuff. And I'm still I've known her since 1999. I'm still in contact with her. In fact, I was in contact with her just the day before yesterday.
 
 [02:04:20] Art Bell:  
 All right, Tyrone. Anything else?
