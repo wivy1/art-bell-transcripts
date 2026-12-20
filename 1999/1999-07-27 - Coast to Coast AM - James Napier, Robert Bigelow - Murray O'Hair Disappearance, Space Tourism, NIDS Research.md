@@ -174,7 +174,7 @@ And she said, "I don't see that there needs to be any purpose." And she shot me 
 That was her charm.
 
 [00:18:16] James Napier:  
-That was her. That was her charm. So I said, "Well, all right. Why do you think we're here? Is there a meaning, a purpose, a reason for the fact that, as you and I were talking before the show, and I mentioned the fact that to her that somehow we've been thrown into a life script written by who knows whom, and someone went to central casting, and all these people showed up in our lives. Some we wish weren't there, and others who've been a great source of joy for us." So I said, "Here is, here we are looking for meaning in our lives." And she looked, and I said, "We seem to need that. We need more than the immediate presence." And she looked at me and she said, "Only fools need meaning."
+That was her charm. So I said, "Well, all right. Why do you think we're here? Is there a meaning, a purpose, a reason for the fact that, as you and I were talking before the show, and I mentioned the fact that to her that somehow we've been thrown into a life script written by who knows whom, and someone went to central casting, and all these people showed up in our lives. Some we wish weren't there, and others who've been a great source of joy for us." So I said, "Here is, here we are looking for meaning in our lives." And she looked, and I said, "We seem to need that. We need more than the immediate presence." And she looked at me and she said, "Only fools need meaning."
 
 [00:19:03] Art Bell:  
 Only fools need-

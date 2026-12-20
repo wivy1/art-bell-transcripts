@@ -2170,7 +2170,7 @@ I don't know. I have no idea why he was sitting there.
 Well, if he was stopped, then I would conclude that he saw whatever it was in the road.
 
 [01:53:07] Caller 8 (Jay):  
-Yeah, and the way he blew his horn, it made me turn around and look at him, and I was like, "What the hell? What the hell's going on?" You know. And then I looked and I saw it, and it was floating in the middle of in the middle of the highway,
+Yeah, and the way he blew his horn, it made me turn around and look at him, and I was like, "What the hell? What the hell's going on?" You know. And then I looked and I saw it, and it was floating in the middle of the highway,
 
 [01:53:17] Art Bell:  
 Just floating,

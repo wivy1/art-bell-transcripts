@@ -1624,7 +1624,7 @@ And the pots and pans were laying all over the floor, and my dad had seen some, 
 Okay, well, listen, we've got to hold it right there. I appreciate the recall, and I do recall that story, and so I guess the dream was sort of the end of that. Wild Card Line, you're on the air.
 
 [02:22:32] Caller 36 (Robert):  
-Hi, Art. This is Robert calling from Little Rock. How you doing tonight?
+Hi, Art. This is Robert calling from Little Rock. How are you doing tonight?
 
 [02:22:35] Art Bell:  
 Hey, Robert.
@@ -1795,7 +1795,7 @@ Well, he's famous for his books, and he promised to help everybody who tried to 
 You might want to see an exorcist, actually. First time caller line. You're on the air.
 
 [02:32:47] Caller 41:  
-Hey, Art. I'm in. All right. Great. How you doing tonight?
+Hey, Art. I'm in. All right. Great. How are you doing tonight?
 
 [02:32:50] Art Bell:  
 I'm just fine, sir. Don't have a lot of time here, so right on.

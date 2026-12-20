@@ -1134,7 +1134,7 @@ That's right, but that would be a very inefficient way of making an explosion. T
 Okay, Lauren in Santa Monica, California. Your turn with Dr. Carroll.
 
 [02:03:34] Caller 11 (Lauren):  
-Hi, Dr. Carroll and Art. How you doing?
+Hi, Dr. Carroll and Art. How are you doing?
 
 [02:03:36] Art Bell:  
 Fine.

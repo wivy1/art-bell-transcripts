@@ -23,7 +23,7 @@ Ghost stories. We are petitioning all of you for ghost stories. I would like a s
 The government at this hour is still closed for repairs. All day long, it's been deal or no deal. Are we going to have a deal? Well, so far, no deal. The debt ceiling is the big question. You know, this government closed thing is one thing. The debt ceiling is completely something else. And I'm going to tell you how serious it is for me. I contacted my banker in the Philippines about, you know, transfer. I'm quite serious. If they go to default, I'm out of here because I'm going to be absolutely honest with you. If they really let this go, first of all, they'd be out of their minds, insane, because then the rich guys would lose their money too. I think. You know, I've been trying to think of this in every way that I can. But it does seem to me that the rich would have as much to lose as well, maybe not quite as much, but they would lose by percentage a very, you know, a whole lot of their money. So they'd be out of their minds to do this, and I just can't believe they're going to let it happen. But I've got my eyes out, and I think things would go to hell in a handbasket. I'm trying to be. Here's a Skype call. Dare I answer it? Hello there. You're on the air.
 
 [00:10:16] Caller 1 (Andy):  
-Hi, this is Andy in Melbourne, Australia. We spoke the other day.
+Hi, Art. This is Andy in Melbourne, Australia. We spoke the other day.
 
 [00:10:20] Art Bell:  
 Andy, how you doing?

@@ -301,7 +301,7 @@ Yeah, but we the faults up here are pretty big.
 Yes, they are. All right, thank you very, very much for the call, and take care. A nine-pointer in Northern California. Now, normally we get these for Southern California. East of the Rockies, where it's probably already the new year. You're on the air.
 
 [00:17:12] Caller 5:  
-How you doing there, Art?
+How are you doing there, Art?
 
 [00:17:13] Art Bell:  
 I'm fine, sir. Where are you?

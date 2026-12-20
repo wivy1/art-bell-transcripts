@@ -1011,7 +1011,7 @@ Like the sweat lodge.
 Right. These are folks that believe in the existence of an underlying field of power that connects everything everywhere. You know, I think this was really the great success of the Star Wars films twenty years ago. You know, all of us out there really understood that the force is real, and that would be a good way to describe this underlying field of power.
 
 [01:04:30] Art Bell:  
-The force is the force is real, professor.
+The force is real, professor.
 
 [01:04:33] Hank Wesselman:  
 Yes, it is. It was actually a concept that was. It may have formed the threshold for all religious awareness. This was proposed almost a hundred years ago by an anthropologist named Marett. He called his belief animatism, the belief in an impersonal supernatural power or force.
