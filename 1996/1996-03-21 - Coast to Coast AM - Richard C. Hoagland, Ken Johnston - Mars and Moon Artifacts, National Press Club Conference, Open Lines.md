@@ -1365,10 +1365,10 @@ Yeah. And I was coming in from New Mexico. I was about thirty miles west of Rosw
 All right. Well, I'm headed out then.
 
 [02:06:43] Caller 5 (Frank):  
-Okay. Just look straight up, face the east, look straight up, and then look off to your right about one o'clock, and you'll see a real bright star. All
+Okay. Just look straight up, face the east, look straight up, and then look off to your right about one o'clock, and you'll see a real bright star.
 
 [02:06:52] Art Bell:  
-Right.
+All right.
 
 [02:06:53] Caller 5 (Frank):  
 And then just east of that star, northeast, you'll see what looks like a star with cloud over it, and then you can see it real good. All right, sir. Take care.
