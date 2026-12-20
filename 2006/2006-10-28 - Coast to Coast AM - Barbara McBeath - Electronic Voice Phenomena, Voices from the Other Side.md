@@ -767,8 +767,14 @@ Did you just pull the blanket?
 [01:17:55] Barbara McBeath (recording):  
 No.
 
+[01:17:57] Unknown Speaker 2 (recording):  
+I did.
+
 [01:17:57] Jenny Nielsen (recording):  
 Did you feel like a tug?
+
+[01:18:06] Unknown Speaker 2 (recording):  
+I did.
 
 [01:18:09] Art Bell:  
 Clearly, a child's voice saying "I did." In other words, that was a direct response to the question Jenny was asking. Now, you didn't find that until hours or days later, right?
