@@ -81,7 +81,7 @@ Mine too.
 Because it actually speaks to the theme that's the core of my life, and so yeah, that is one of my favorite movies. You're right.
 
 [00:15:26] Art Bell:  
-You know, I knew it had to be, and even for me, you know, the ham radio part of it was a big connection. But that brought my wife to tears. That was a very very very touching movie.
+Yeah, I knew it had to be, and even for me, you know, the ham radio part of it was a big connection. But that brought my wife to tears. That was a very very very touching movie.
 
 [00:15:39] Ronald L. Mallett:  
 Oh, it was. It really was. And the thing is, is that in that case, he had didn't have really control of it. I mean, except for the fact that it was communication through you know the ham radio set, but the phenomenon that was causing it was you know sun distortion. I mean that was -

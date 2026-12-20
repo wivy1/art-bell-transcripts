@@ -1418,7 +1418,7 @@ I would not automatically assume that, Art. He did not say dark robes anyway. He
 Robe.
 
 [01:35:38] Edward A. Dames:  
-I would not assume that one thing is. We just don't know. That's the reason we need to penetrate into those other dimensions to assess each one of these. Have we? Thank goodness, we now have a tool to do that. Technical remote viewing is a good tool, but we have to take each one of these events at a time and then determine whether or not we're dealing with something that is, for all intents and purposes, and subjectively positive or negative.
+I would not assume that one thing is. We just don't know. That's the reason we need to penetrate into those other dimensions to assess each one of these. Have we? Thank goodness, we now have a tool to do that. Technical remote viewing is a good tool, but we have to take each one of these events at a time and assess it, and then determine whether or not we're dealing with something that is, for all intents and purposes, and subjectively positive or negative.
 
 [01:36:08] Art Bell:  
 Right. Okay. Fair enough. And the 10th century monks?

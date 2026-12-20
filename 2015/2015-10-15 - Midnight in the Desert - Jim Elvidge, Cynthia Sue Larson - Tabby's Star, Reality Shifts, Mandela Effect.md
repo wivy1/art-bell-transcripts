@@ -808,7 +808,7 @@ Yes.
 And so that would be an interesting way to see if you get anything that actually sounds informative. But what's happening with a lot of these people that are trying to pass these kind of AI tests, as they're you know designing to the tests, so they would hear something like this and say, "Aha! Now we'll make it very clever so they can't tell that you know our AI system is actually you know going to be ready for that question."
 
 [01:28:01] Art Bell:  
-Conventional wisdom has always said self-awareness would be the biggie, the big one. You think so, or you think it takes more than that?
+Conventional wisdom has always said self-awareness would be the biggie, the big one. You think so, or you think it'd take more than that?
 
 [01:28:12] Cynthia Sue Larson:  
 It takes more than that because remember, we just said that we don't even know what consciousness is, so that means we don't know what I am, and we don't know what self-awareness is. We're actually just on the. I know it sounds crazy, but we're just at the point right now of differentiating between what we pay attention to and what general background awareness is, it gets into the field of quantum cognition and the way our memory system actually has a very quantum nature to it also.

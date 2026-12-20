@@ -843,7 +843,7 @@ Hi. My prediction is that Jimmy Carter will negotiate an amicable treaty with No
 Okay.
 
 [00:54:46] Caller 18 (Lila):  
-It.
+That's it.
 
 [00:54:47] Art Bell:  
 That's it. How did you come up with that?
@@ -2380,7 +2380,7 @@ Mm-hmm. And she's going to be the apple of her daddy's eye.
 Oh boy, would she be
 
 [02:31:27] Caller 56 (Brenda):  
-Spoiled rotten
+Spoiled rotten, too.
 
 [02:31:30] Art Bell:  
 Yeah, I know.

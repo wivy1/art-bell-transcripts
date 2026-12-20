@@ -2305,10 +2305,10 @@ And it wouldn't be too long that, well, they're all going to tell you that the g
 And that's not all. I mean, assuming you get it out of the ground at some great golden price, you then have to get it over the road and to the stores.
 
 [02:25:29] Caller 26 (Ron):  
-Well,
+Well, sure.
 
 [02:25:30] Art Bell:  
-By the time it gets to the consumer, it's going to be out of sight. And this whole thing could ratchet up so quickly and in such a terrifying way that the kind of horrible questions that I'm asking could be the operative questions.
+And by the time it gets to the consumer, it's going to be out of sight. And this whole thing could ratchet up so quickly and in such a terrifying way that the kind of horrible questions that I'm asking could be the operative questions.
 
 [02:25:44] Caller 26 (Ron):  
 It's. I think it's there now. You know, you've got. I'm the towns that are in this area are essentially all bedroom communities. Okay, years ago it was well everybody probably every other house might have been a farm or they had something to do with the farm even though they lived in the little town, but not today. All right. Now where I'm at, I'm really an anomaly. I guess I'm not a farmer. I still have a connection to a farm that I grew up on. All right. My brother's just down the road, and he's handling all the operation, really. But everybody gets in their car or truck and goes at least five miles down the road, mostly ten, to get whatever they really need.

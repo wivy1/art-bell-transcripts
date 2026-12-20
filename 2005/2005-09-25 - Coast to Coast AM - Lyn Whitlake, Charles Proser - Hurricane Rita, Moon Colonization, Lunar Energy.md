@@ -689,7 +689,7 @@ All right. So maybe helium-3, if we have it sufficient quantities, would provide
 Right.
 
 [01:04:25] Art Bell:  
-Acknowledge that. Right.
+Acknowledge that, right?
 
 [01:04:27] Charles Proser:  
 Yes. Yeah.

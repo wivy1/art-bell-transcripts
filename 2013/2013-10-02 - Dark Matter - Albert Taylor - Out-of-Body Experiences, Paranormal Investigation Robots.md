@@ -1487,7 +1487,7 @@ Well, we use it to explore the universe. I don't see why, and we use it to explo
 No, I'm so totally with you. It's a great, great, great idea. Let's go here. You're on the air with Dr. Taylor. Hi.
 
 [03:23:52] Caller 18 (Steve):  
-Hey, Art. You got me.
+Hey, Art. You got me?
 
 [03:23:54] Art Bell:  
 Yeah, I have you.

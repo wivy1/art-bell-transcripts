@@ -1749,7 +1749,7 @@ It turns out it was killed at a key particular point in terms of where it was lo
 Correct.
 
 [01:47:10] Richard C. Hoagland:  
-The horse symbol in ancient Celtic mythology, stretching back through to Egypt, signifies death. It's the carrying of the soul to transcendence. The very troubling part about this is this persistent image of death on television in these commercials, simultaneous with suddenly a call from the unknown, a cry across the stellar distances of something coming to pay a call, just as we are entering the middle of the Taurid meteor stream which we're in now. And on Friday, there appears to be a possibility- phrase this carefully- that a chunk of something in that damn stream, à la Graham Hancock and his latest book. Remember Graham and his, of course, intense preoccupation with the Taurid meteor showers,
+The horse symbol in ancient Celtic mythology, stretching back through to Egypt, signifies death. It's the carrying of the soul to transcendence. The very troubling part about this is this persistent image of death on television in these commercials, simultaneous with suddenly a call from the unknown, a cry across the stellar distances of something coming to pay a call, just as we are entering the middle of the Taurid meteor stream which we're in now. And on Friday, there appears to be a possibility- just want to phrase this carefully- that a chunk of something in that damn stream, à la Graham Hancock and his latest book. Remember Graham and his, of course, intense preoccupation with the Taurid meteor showers,
 
 [01:48:00] Art Bell:  
 Yes.
@@ -2442,7 +2442,7 @@ December 7th?
 December 7th.
 
 [02:31:26] Art Bell:  
-Uh-huh. So they can check your website. Want to enlist worldwide the efforts of anybody who has the capability to listen.
+Uh-huh. So they can check your website, but we do want to enlist worldwide the efforts of anybody who has the capability to listen.
 
 [02:31:37] Richard C. Hoagland:  
 Well, the fact that all these professional antennas are suddenly going down and need maintenance all of a sudden, I find pretty interesting, don't you?

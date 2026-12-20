@@ -419,7 +419,7 @@ I especially enjoyed that overlay you had on the tourist information going to Fr
 You did. I tell you, the French are a strange people. I'm going to read little parts of that to the audience later. I think.
 
 [00:33:15] Caller 7 (Cliff):  
-If people that doesn't have a computer, I mean, they're really going to enjoy this. But anyway, Art, been a pleasure talking to you, listening to you for years. Used to be a little Northie up there in the Lowry Valley in Nevada.
+If people that doesn't have a computer, I mean, they're really going to enjoy this. But anyway, Art, been a pleasure talking to you, listening to you for years. Used to be a little north of you up there in the Lowry Valley in Nevada.
 
 [00:33:29] Art Bell:  
 Oh yes.

@@ -751,7 +751,7 @@ And oh!
 And then I go back. Then I go back to my local hospital, my local doctor. I go, that really wasn't much. And one of the nurses there just said, "Yeah, whenever anyone has one of those little pieces of metal in it, we send them into the bigger hospital in Boston."
 
 [00:55:45] Art Bell:  
-Why is it? I'm thinking there's a hospital. You said Boston.
+Why is it I'm thinking there's a hospital? You said Boston?
 
 [00:55:50] Caller 16:  
 Yeah.

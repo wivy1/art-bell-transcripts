@@ -1210,7 +1210,7 @@ Well, coming up, preparing for Y2K, we listened to your show, and a lot of us we
 Really?
 
 [01:24:15] Claude Swanson:  
-200 year old house. There were at least five entities that were there. I'm not all that sensitive, but there were a couple of places where you would just turn icy cold. You know, you could feel these things. You know, I've never seen a ghost, but you can feel the cold from them. If you go outside the house at night and take flash photographs, you get some strange things. What happens is that orbs are real, and I was slow in believing that.
+A 200-year-old house. There were at least five entities that were there. I'm not all that sensitive, but there were a couple of places where you would just turn icy cold. You know, you could feel these things. You know, I've never seen a ghost, but you can feel the cold from them. If you go outside the house at night and take flash photographs, you get some strange things. What happens is that orbs are real, and I was slow in believing that.
 
 [01:24:46] Art Bell:  
 I'm slow in believing it. I'm not so sure about orbs. I mean, I don't know what it could be. I've seen outside pictures taken with flash, and you get these orbs. Now, I don't know. I'm on the edge with this one. What do you think these orbs are?

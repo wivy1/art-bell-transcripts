@@ -1626,7 +1626,7 @@ Infinity rocks, and so does Charles Seife, and he'll be back in just a moment wi
 Alpha and Omega. That's the book about cosmology.
 
 [02:13:56] Art Bell:  
-The Search for the Beginning and End of the Universe. Right.
+The Search for the Beginning and End of the Universe, right?
 
 [02:14:00] Charles Seife:  
 Yes, and that's actually most of the discussion we've had tonight.

@@ -1196,7 +1196,7 @@ Right.
 Then indeed, I would say that it's a product of this control system, or maybe it's just something that exists and is. We'll find out.
 
 [01:32:52] Art Bell:  
-Absolutely fascinating, and they are at the very least. I mean, I get a lot of photographs, I get a lot of stories, Ed, get the kind of story we got the other night with the kind of supporting photographic evidence that we have. You can't trust computer-generated stuff anymore. But these were 35 millimeter. Very interesting. Here's another one. Question for Major Dames. On a previous appearance. I believe Major Dames conveyed briefly, without elaborating, that remote viewing investigation into the subject of false prophet had turned up data on what he referred to as a lot of child torture. Could you ask him please to elaborate on that?
+Absolutely fascinating, and they are at the very least. I mean, I get a lot of photographs, I get a lot of stories, Ed, and I rarely get the kind of story we got the other night with the kind of supporting photographic evidence that we have. You can't trust computer-generated stuff anymore. But these were 35 millimeter. Very interesting. Here's another one. Question for Major Dames. On a previous appearance. I believe Major Dames conveyed briefly, without elaborating, that remote viewing investigation into the subject of false prophet had turned up data on what he referred to as a lot of child torture. Could you ask him please to elaborate on that?
 
 [01:33:38] Edward A. Dames:  
 No, that's not correct. That- what I said was on programs last- or anybody who has been trained in remote viewing uses the search term, this is just like going into a library.

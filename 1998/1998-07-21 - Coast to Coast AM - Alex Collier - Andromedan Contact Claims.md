@@ -1540,7 +1540,7 @@ Again, it's a probability. You know, it's all a probability. It can all change. 
 Right. One of the things that can change, and you're right, everything are you know, it boils down to probabilities, not absolutes.
 
 [02:11:11] Alex Collier:  
-There are not.
+There are none.
 
 [02:11:12] Art Bell:  
 But you do mention something about discoveries that, in all probability, staying with you here, will be made in the next decade, ten years. What do you see ahead? Just immediately ahead, ten years.

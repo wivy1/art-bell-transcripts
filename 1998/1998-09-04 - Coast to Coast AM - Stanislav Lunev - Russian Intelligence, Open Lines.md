@@ -1703,7 +1703,7 @@ Hi, Art, and hi, Stan. Joe from Boston.
 Hi, Joe.
 
 [02:47:11] Caller 13 (Joe):  
-Hi, and Art. I just want to say before I ask my question, I met a guest of yours, and he said, "Say hi to you." And the way that you had him on a long time ago.
+Hi, and Art. I just want to say before I ask my question, I met a guest of yours, and he said, "Say hi to you." I don't know whether you had him on a long time ago.
 
 [02:47:18] Art Bell:  
 Who would that be?

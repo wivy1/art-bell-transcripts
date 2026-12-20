@@ -554,7 +554,7 @@ These tribes comprise of the Calabar, the Calabarians.
 Calabarians.
 
 [00:59:36] Efiong Sam:  
-Yes, Calabarians. And if right by the coast, we have the Calabarians. If you go a little about 200 miles up, this is the Edomites.
+Yes, Calabarians. And if you drive by the coast, we have the Calabarians. If you go a little about 200 miles up, this is the Edomites.
 
 [00:59:49] Art Bell:  
 The Edomites. Okay. I again, I want to ask you, how has this man proven to you that he is God? Why do you believe this? Why just because he said it? Has he shown you anything that made you believe it?

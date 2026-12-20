@@ -2315,7 +2315,7 @@ Based on everything I've been able to put piece together, and believe me, I don'
 But that would imply, okay, but
 
 [02:50:35] Tricia McGill:  
-Say he screwed up.
+He thought he was too good to say he screwed up.
 
 [02:50:36] Art Bell:  
 Okay, but that would imply that spiritual development continues after death.
