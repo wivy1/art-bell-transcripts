@@ -116,7 +116,7 @@ Hello.
 Hi.
 
 [00:20:20] Caller 2:  
-Oh hey, Art. What I want to know is if I was just hearing the Steven Gibbs show the other day with George Noory.
+Oh hey, Art. What I want to know is, I was just hearing the Steven Gibbs show the other day with George Noory.
 
 [00:20:27] Art Bell:  
 Ah yes.

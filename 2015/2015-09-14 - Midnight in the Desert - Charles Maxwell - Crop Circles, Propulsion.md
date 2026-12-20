@@ -320,7 +320,7 @@ Yeah, that's a good question. In talking with Nikola, who had originally decoded
 Well, when you have klystrons, you have magnets, right?
 
 [00:41:14] Charles Maxwell:  
-Right. Well, this was new to me. I mean, I'm not a scientist by trade. Nikola is an electrical engineer, so I was playing catch up the whole time. But what I discovered is that, in fact, there are certain things that you need, and this is where Naseem McRae with us. He said you guys were right about the rotation. You were right about trying to manipulate plasma, and you were right in general about the physics that you're playing with. But he said you guys were trying to spin metal, which is true. We were trying to spin something called a secondary disc, which is the skirt of our kind of UFO design.
+Right. Well, this was new to me. I mean, I'm not a scientist by trade. Nikola is an electrical engineer, so I was playing catch up the whole time. But what I discovered is that, in fact, there are certain things that you need, and this is where Nassim agreed with us. He said you guys were right about the rotation. You were right about trying to manipulate plasma, and you were right in general about the physics that you're playing with. But he said you guys were trying to spin metal, which is true. We were trying to spin something called a secondary disc, which is the skirt of our kind of UFO design.
 
 [00:41:48] Art Bell:  
 All right. Well, if you don't mind, how far did you actually get? Can you describe, and/or do you have photographs of?
@@ -782,7 +782,7 @@ I earlier on you made your guest made a reference to the Chilbolton radio telesc
 Yes, I know exactly what you're talking about. Yes.
 
 [01:18:25] Art Bell:  
-So, Ryan,
+So do I.
 
 [01:18:26] Caller 4:  
 Is that is that a real crop circle, or is that?

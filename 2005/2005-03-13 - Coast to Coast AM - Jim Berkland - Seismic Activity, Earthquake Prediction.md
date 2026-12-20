@@ -1615,7 +1615,7 @@ How do they do that? It has to be electrical. Now, when I had a bobcat as a pet,
 Oh, it's been well proven.
 
 [02:03:53] Jim Berkland:  
-Now it's well established. Yes. In fact, I met the author of "Dogs Know When Their Owners Are Coming Home."
+Now it's well established. Yes. In fact, I met the author of "Dogs That Know When Their Owners Are Coming Home."
 
 [02:04:00] Art Bell:  
 That's right.

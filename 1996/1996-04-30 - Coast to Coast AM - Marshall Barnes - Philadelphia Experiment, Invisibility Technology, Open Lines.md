@@ -1684,7 +1684,7 @@ I did.
 Well, I was going to suggest that Dr. Jacques Vallée might be a good person. Perhaps he would be a counterpoint to this. Well,
 
 [01:58:34] Art Bell:  
-He would be a counterpoint. That's right. Now, Mr. Marshall did not think much of Mr. Vallee, as you know. Well,
+He would be a counterpoint. That's right. Now, Mr. Marshall did not think much of Mr. Vallée, as you know. Well,
 
 [01:58:41] Caller 24:  
 But

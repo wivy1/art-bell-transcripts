@@ -1444,7 +1444,7 @@ Oh well, Art. I mean, I think it's one thing I think is interesting is the lat y
 That's right.
 
 [01:15:53] Caller 19 (Nathan):  
-Yeah. Which I mean, I'm surprised he also started off by saying he didn't want to talk to the atheist. But you would think that we were so convinced that we're about to, you know, all be destroyed, then that the atheist would cut at the core of those beliefs.
+Yeah. Which I mean, I'm surprised he also started off by saying he didn't want to talk to the atheist. But you would think that he was so convinced that we're about to, you know, all be destroyed, then that the atheist would cut at the core of those beliefs.
 
 [01:16:09] Art Bell:  
 I know. Well, he said he was trying to say something, but I've got him on hold, waiting for you know whoever is going to challenge him.
@@ -1855,7 +1855,7 @@ What difference does it make?
 On art, hold on. I believe this man is an agent of the dark side.
 
 [01:30:25] Art Bell:  
-We may be.
+Well, he may be.
 
 [01:30:26] Caller 15 (Matt):  
 I even said that my name on Twitter was Devil Britson because.
@@ -2425,7 +2425,7 @@ Did I get through here?
 Yes, you are on the air.
 
 [01:55:09] Caller 29:  
-Wow, Art, I've been a huge fan here since you did a show on Mel's Hole way back when.
+Wow, Art, I've been a huge fan of yours since you did a show on Mel's Hole way back when.
 
 [01:55:14] Art Bell:  
 Thank you.

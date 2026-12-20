@@ -1358,7 +1358,13 @@ Weird.
 This has been an unusual show all the way around. Unusual night. Maybe there is. Do you suppose, Brad, there is something to this All Hallows Eve business?
 
 [02:32:15] Brad Steiger:  
-Oh, most definitely. Really? Most definitely. I mean, you can trace it all the way back to you know the Celtic observation of the dead and the Day of the Dead in Spanish cultures and then of course the Catholic Church assuming it to All Hallows Eve, All Saints Night. But there's something about October, and there's something about October 31st that is significant in so many ways. It seems to be a window area kind of night. It seems to be a doorway to another dimension, and has been. Maybe it's connected with the harvest. Maybe it's connected with things that we can't even dream about at this point. But it significant night. There's no question about it.
+Oh, most definitely.
+
+[02:32:17] Art Bell:  
+Really?
+
+[02:32:18] Brad Steiger:  
+Most definitely. I mean, you can trace it all the way back to you know the Celtic observation of the dead and the Day of the Dead in Spanish cultures and then of course the Catholic Church assuming it to All Hallows Eve, All Saints Night. But there's something about October, and there's something about October 31st that is significant in so many ways. It seems to be a window area kind of night. It seems to be a doorway to another dimension, and has been. Maybe it's connected with the harvest. Maybe it's connected with things that we can't even dream about at this point. But it significant night. There's no question about it.
 
 [02:33:02] Art Bell:  
 Was it always your understanding? It was mine anyway. That the Catholic Church was not overly excited about astrology.
@@ -1427,10 +1433,16 @@ Well, then the opposite must be love.
 Absolutely,
 
 [02:43:15] Art Bell:  
-And I know that you actually, I think that you and Sherry have written books, have you not, about the phenomena of soulmates and the healing power of love
+And I know that you actually, I think that you and Sherry have written books, have you not, about the phenomena of soulmates?
 
 [02:43:26] Brad Steiger:  
-And the healing power of love. And then Sherry has a new one out, just out, The Power of Prayer to Heal and Transform Your Life.
+And the healing power of love.
+
+[02:43:27] Art Bell:  
+And the healing power of love.
+
+[02:43:29] Brad Steiger:  
+And then Sherry has a new one out, just out, The Power of Prayer to Heal and Transform Your Life.
 
 [02:43:37] Art Bell:  
 Oh, I'll tell you, there's no question about that. Dannion Brinkley is a living example of the healing power of prayer. Absolutely. This recent occurrence to Dannion is, I actually flew back to be with him. Oh, how wonderful! I thought he was leaving us. He had four aneurysms going at the same time. Wow! He should have been dead. Anyway, you know, picking up on this, I'm going to leave you just a little bit early on this break. Hold on, Brad. I want to sort of set something up here, just because this is sort of important to me. We were coming back from very extensive trip that you all know about by now, and we were on British Airways, and they you know how when you have your headphones on British Airways they were playing this song, which my wife immediately identified with. I'm married to kind of a wild woman, you know she is of many tempers and many personalities, and she's an intriguing one of a kind woman that I absolutely love. As you know, her name is Ramona, and she identified with this song that must have been a hit in Britain, and we had a really really hard time finding it here in America, but by gosh we found it, and I want you to hear a little bit of it because according to Ramona it perfectly describes her. And so, what I suggest is that you take a second and listen to the words of this. I'm only going to, you know, play part of it, but listen to the words of it. This is a song that they were playing on the British Airways system as we came back into America or toward America. And Ramona said, "Listen to it, Art. It's me." So, what I suggest is, if you can, listen to the words.

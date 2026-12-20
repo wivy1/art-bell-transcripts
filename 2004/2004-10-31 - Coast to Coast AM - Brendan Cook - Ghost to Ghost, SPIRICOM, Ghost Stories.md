@@ -196,8 +196,20 @@ I know. I understand, William. Well, in my case, well, I was fortunate. The rece
 [00:57:21] George Meek (recording):  
 There were many discussions on more joyful subjects than surgery and death experiences. Often, the doctor Mueller displayed his delightful humor. In this excerpt, he speaks of his fondness for carrots and cabbages.
 
-[00:57:34] Tape recording:  
-Yeah, I just turned off the tape recorder, doctor. Sorry, I was busy. He One week ago. Yeah, ho ho ho yourself.
+[00:57:34] William O'Neil (recording):  
+Yeah, I just turned on the tape recorder, Doctor.
+
+[00:57:38] Dr. Mueller (recording):  
+Very well, William.
+
+[00:57:40] William O'Neil (recording):  
+You said to hurry back, and I did. That has been exactly one week ago.
+
+[00:57:46] Dr. Mueller (recording):  
+Ho ho.
+
+[00:57:47] William O'Neil (recording):  
+Yes, ho ho ho yourself.
 
 [00:57:51] Art Bell:  
 Ho ho ho yourself.

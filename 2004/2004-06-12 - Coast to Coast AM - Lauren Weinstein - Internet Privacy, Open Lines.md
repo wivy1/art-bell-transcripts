@@ -1901,7 +1901,7 @@ Well, I need to put a stop to this, and he cannot stop it himself.
 You mean he's addicted to continually answering and sending money?
 
 [02:44:11] Caller 13 (Jane):  
-Ninety thousand, seventy thousand, four hundred, up to four hundred thousand.
+$90,000, $70,000, up to $400,000.
 
 [02:44:16] Art Bell:  
 God, my God!

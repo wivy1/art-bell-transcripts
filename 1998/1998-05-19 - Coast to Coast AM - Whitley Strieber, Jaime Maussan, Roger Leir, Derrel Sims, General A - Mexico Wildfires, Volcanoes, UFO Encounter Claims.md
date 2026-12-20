@@ -1608,7 +1608,7 @@ And saying very little and suggesting very much, and you know, hinting or promis
 Sure,
 
 [02:33:39] Caller 7 (Eric):  
-And such, and you know, I'm just very wary, and I have to think when Vallee says that you know it's interesting how a lot of energy is being placed on trying to badger the government into releasing something that you know either it doesn't have, and if it doesn't have it, it doesn't have it. If it doesn't have, if it does have it, it doesn't want to let loose, and is diverting a lot of energy from a lot of independent field research.
+And such, and you know, I'm just very wary, and I have to think when Vallée says that you know it's interesting how a lot of energy is being placed on trying to badger the government into releasing something that you know either it doesn't have, and if it doesn't have it, it doesn't have it. If it doesn't have, if it does have it, it doesn't want to let loose, and is diverting a lot of energy from a lot of independent field research.
 
 [02:34:10] Art Bell:  
 Well, well said, sir. I can't deny that any of it might be so. I have no way of knowing. I'm just glad the forum continues.

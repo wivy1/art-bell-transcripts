@@ -1235,7 +1235,7 @@ Well, what I think is happening, I think it has to do with the warming oceans. A
 Big.
 
 [01:56:13] Robert Felix:  
-That is one times bigger than all of the rest of the world's glaciers put together. So what I'm saying here is 99% of the world's glaciers are growing. We are only hearing about the ones on the edges that are melting. I think that we have started.
+That is 100 times bigger than all of the rest of the world's glaciers put together. So what I'm saying here is 99% of the world's glaciers are growing. We are only hearing about the ones on the edges that are melting. I think that we have started.
 
 [01:56:32] Art Bell:  
 Well, I guess people are not as inclined to measure one as the other. Would that be true? I mean I'm trying to. If what you're saying is correct, then why do we not hear about the? I actually, you know what? I have heard a little bit. I mean, I've seen a couple of stories about the thickening ice sheets. I have seen a couple of stories, but in general, you're right. People believe that things are melting. Why is that getting all the attention if it's not scientifically the whole story?

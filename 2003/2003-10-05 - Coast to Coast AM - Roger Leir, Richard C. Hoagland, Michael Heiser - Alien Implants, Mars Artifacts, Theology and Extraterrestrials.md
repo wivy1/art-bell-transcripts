@@ -887,19 +887,19 @@ Huge confusion. The Odyssey spacecraft carries two separate cameras. One is a es
 Right.
 
 [00:59:38] Richard C. Hoagland:  
-Even though there is one infrared band, it's so close to the visible in the near infrared, it's at eight eight thousand angstroms or something like that.
+Even though there is one infrared band, it's so close to the visible in the near infrared, it's at 8,000 angstroms or something like that.
 
 [00:59:48] Art Bell:  
 Okay.
 
 [00:59:49] Richard C. Hoagland:  
-That it's it doesn't qualify as heat at all.
+That it doesn't qualify as heat at all.
 
 [00:59:53] Art Bell:  
 Okay.
 
 [00:59:53] Richard C. Hoagland:  
-The thermal infrared is much farther out on the spectrum, and there are 15 bands of of imagery that are devoted to that in a separate camera.
+The thermal infrared is much farther out on the spectrum, and there are 15 bands of imagery that are devoted to that in a separate camera.
 
 [01:00:02] Art Bell:  
 And radiation would not

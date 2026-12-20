@@ -146,13 +146,13 @@ Benny Binion's one of my, was one of my closest friends. I was very close to Ben
 Those are the old days of Vegas.
 
 [00:17:40] Merle Haggard:  
-Yeah, they were great. They were really great.
+Yeah, they were great. They were really great. You remember those days?
 
-[00:17:40] Art Bell:  
-You remember those days?
+[00:17:41] Art Bell:  
+Well, yes. That was one wild town. It was very different than the way it is now.
 
-[00:17:41] Merle Haggard:  
-Well, yes. That was one wild town. It was very different than the way it is now. People wouldn't understand, would they?
+[00:17:45] Merle Haggard:  
+People wouldn't understand, would they?
 
 [00:17:46] Art Bell:  
 No, it is turning into Disneyland now.
@@ -242,13 +242,13 @@ I live in Palo Cedro just like due west, but straight over the mountain, over Ar
 You're not far then. Well, there's something going on with our weather, Merle.
 
 [00:24:40] Merle Haggard:  
-Oh, I know it's unbelievable. You
+Oh, I know it's unbelievable. Well, to see it cool off. This is the coolest, I think the coolest August they've ever had in history in Florida. It's 58 degrees down there this day. And now we're having the same sort of thing on the West Coast. Usually we're burning up this time of year.
 
-[00:24:42] Art Bell:  
-Well, to see it cool off. This is the coolest, I think the coolest August they've ever had in history in Florida. It's 58 degrees down there this day. And now we're having the same sort of thing on the West Coast. Usually we're burning up this time of year. Well, we're really burning up at this time of year out here, and as summer began very late, and it's ending very early. It's
+[00:25:02] Art Bell:  
+Well, we're really burning up at this time of year out here, and as summer began very late, and it's ending very early.
 
 [00:25:11] Merle Haggard:  
-Like the like we've vibrated out of our correct orbit. You know, they say the atomic clock is off something like eleven hours in the last ten years due to that vibration. That we've got to go on here.
+It's like we've vibrated out of our correct orbit. You know, they say the atomic clock is off something like eleven hours in the last ten years due to that vibration. That we've got to go on here.
 
 [00:25:26] Art Bell:  
 Well, there's something happening. There's no question. I'm just talk show host. You know, I wrote a book about it called The Quickening, and
@@ -308,16 +308,16 @@ Yeah.
 So you're right.
 
 [00:29:20] Merle Haggard:  
-Isn't there? Isn't is it rumored that there's a river the size of the Colorado River that runs like seven miles below the surface of the city of Las Vegas?
+Isn't there? Isn't is it rumored that there's a river the size of the Colorado River that runs like seven miles below the surface of the city of Las Vegas? Have you heard about that?
 
 [00:29:33] Art Bell:  
-Have you heard about that?
-
-[00:29:36] Merle Haggard:  
 I've heard that rumor.
 
+[00:29:36] Merle Haggard:  
+That's it's kind of a rumor to me. I've heard about it.
+
 [00:29:38] Art Bell:  
-That's it's kind of a rumor to me. I've heard about it. But that'd be a big well, though.
+But that'd be a big well, though.
 
 [00:29:40] Merle Haggard:  
 That'd be great to tap into that.
@@ -554,10 +554,10 @@ But my wife saw during the Arizona skirmish down there with all the sightings. W
 Yep. Is it what they act like?
 
 [00:58:44] Merle Haggard:  
-Act like they're doing a survey, and she described it that way to me. And she said that she watched them for a long time, and went to the camper. Finally, just quit watching them. They were still there, and she went to the camper. She opened up this little square camper lid on top. The air opened it all the way up, and one of them was right directly over the center of the of our camper. And we tried to call you on the line to let you know about that story,
+Act like they're doing a survey, and she described it that way to me. And she said that she watched them for a long time, and went to the camper. Finally, just quit watching them. They were still there, and she went to the camper. She opened up this little square camper lid on top. The air opened it all the way up, and one of them was right directly over the center of the of our camper. And we tried to call you on the line to let you know about that story. And I have a real estate lady that lives in Phoenix, and was one of the people that, I think, got a VCR of that thing that hung over the city there for a while whatever it was.
 
-[00:59:16] Art Bell:  
-And I have a real estate lady that lives in Phoenix, and was one of the people that, I think, got a VCR of that thing that hung over the city there for a while whatever it was. I got a call earlier today from Unsolved Mysteries about the Phoenix lights. They're going to do a big story on that. Hold on, Merle. We'll be right back, and we'll talk UFOs a little bit. I'm Art Bell. This is Coast to Coast AM.
+[00:59:32] Art Bell:  
+I got a call earlier today from Unsolved Mysteries about the Phoenix lights. They're going to do a big story on that. Hold on, Merle. We'll be right back, and we'll talk UFOs a little bit. I'm Art Bell. This is Coast to Coast AM.
 
 [01:00:20] Ross Mitchell (recording):  
 From the Kingdom of Nye, Coast to Coast AM continues with Art Bell.
@@ -1970,10 +1970,10 @@ Yes, I was wondering. Have you seen the movie Contact? And if so, what did you t
 A wonderful question. Thank you. Thank you. Thank you. Have you yet seen it, Merle?
 
 [02:51:16] Merle Haggard:  
-No, I haven't seen it. I've heard. I've heard about what the theme of it is, and I'm anxious to see it.
+No, I haven't seen it. I've heard. I've heard about what the theme of it is, and I'm anxious to see it. Have you seen it?
 
 [02:51:25] Art Bell:  
-Have you seen it? I have, and I loved it. I absolutely loved it. Interestingly, I've had an array of people on, including Mr. Spock from Star Trek, Leonard Nimoy, and he didn't much like it. And quite a few others in the industry, for some reason or another, didn't much like it, but little me, I loved it. I thought it was an extremely profound movie. I thought that anyway. I'll tell you what. We'll talk after you've seen it, and I want to get your definitely get your opinion on it. I thought it was a very profound movie. You let me know what you think.
+I have, and I loved it. I absolutely loved it. Interestingly, I've had an array of people on, including Mr. Spock from Star Trek, Leonard Nimoy, and he didn't much like it. And quite a few others in the industry, for some reason or another, didn't much like it, but little me, I loved it. I thought it was an extremely profound movie. I thought that anyway. I'll tell you what. We'll talk after you've seen it, and I want to get your definitely get your opinion on it. I thought it was a very profound movie. You let me know what you think.
 
 [02:52:06] Merle Haggard:  
 I'll read it and take a look at it.

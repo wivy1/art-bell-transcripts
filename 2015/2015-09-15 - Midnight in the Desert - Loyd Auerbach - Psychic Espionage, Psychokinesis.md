@@ -965,7 +965,7 @@ Well, you know that that is one theory. One model of time is that time is simult
 Oh, you know what? We just lost him. We just lost him. There's just as he was mentioning time slips, boom, he was gone, just like that. You know one thing: this phone that I have literally has everything that a person could want. I mean, there is a button on here for everything, and there are buttons on here for things that I don't even know, frankly, what they are, we lost them. So we'll just pick up a couple lines till the break. We'll get them back at the break. Weird stuff. Hello there, you're on the air.
 
 [01:28:42] Caller 4 (Plasmon Polariton):  
-All right, this is Plasmon Polariton in Richmond, Virginia, listening on WTWW shortwave.
+Hello, Art. This is Plasmon Polariton in Richmond, Virginia, listening on WTWW shortwave.
 
 [01:28:48] Art Bell:  
 Yes, sir.

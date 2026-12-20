@@ -1801,7 +1801,7 @@ Right, and if they didn't believe in multiple universes,
 Well, again, there is this other way out that I was describing, where you wouldn't be able to pull the trigger, that you don't have free will, and the only reason I bring up these ways around the paradoxes is to simply say that you cannot rule out time travel to the past merely by these paradoxes, because there are ways to avoid them. That does not mean that time travel to the past is possible. It simply means you have to work harder to rule it out. You can't simply use these paradoxes to accomplish that goal.
 
 [02:21:52] Caller 11:  
-I see what you're saying. Yeah. The other quick and you know, I was listening to you explain to Art about the glass of water. Could that also be stated? And here we are in a sphere. Our universe is, I guess, with 14 billion light years across a sphere, an egg. Now, on the other side of that, this wall or this membrane is what is able to contain that egg, and also what we'll say bore that egg. And, of course, in that case, it could possibly bear a lot more of them.
+I see what you're saying. Yeah. The other quick and you know, I was listening to you explain to Art about the glass of water. Could that also be stated in—here we are in a sphere. Our universe is, I guess, what, 14 billion light-years across? A sphere, an egg. Now, on the other side of that, this wall or this membrane is what is able to contain that egg, and also what we'll say bore that egg. And, of course, in that case, it could possibly bear a lot more of them.
 
 [02:22:24] Brian Greene:  
 It's a little hard to make full sense of what you're suggesting because I think you're imagining that there's something beyond sort of the end of space.
