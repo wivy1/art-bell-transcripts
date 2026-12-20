@@ -296,7 +296,7 @@ The biggest problem is going to be getting water. You know, good water. I agree 
 Yes, we have even though we're in the desert, we have one of the largest underground aquifers in the country. It's good water below the desert here.
 
 [00:29:10] Merle Haggard:  
-Not people don't realize that.
+People don't realize that.
 
 [00:29:12] Art Bell:  
 Well, yes, they do. Las Vegas realizes it, and they're trying to get our water.
@@ -875,7 +875,7 @@ So do I now. I've never even heard of it. Yep. Anyway, look, I worked in rock an
 So did I.
 
 [01:33:32] Art Bell:  
-And one day, instead of starving to death, which I was on the edge of, I took a job at a country station. And the darnest thing, when first went to work, I hated every day. I hated it. I couldn't believe that I was playing this music. And then, slowly, insidiously, first there was one song that I started to like. Then there were two. Then there were three. Then there were more. And you know, as the months went on, I spent what number of months at this country station. All of a sudden, I began to like country music. I couldn't believe it. So it's an acquired taste, I guess, huh?
+And one day, instead of starving to death, which I was on the edge of, I took a job at a country station. And the darnest thing, when first went to work, I hated every day. I hated it. I couldn't believe that I was playing this music. And then, slowly, insidiously, first there was one song that I started to like. Then there were two. Then there were three. Then there were more. And you know, as the months went on, I spent quite a number of months at this country station. All of a sudden, I began to like country music. I couldn't believe it. So it's an acquired taste, I guess, huh?
 
 [01:34:19] Merle Haggard:  
 It's changed, and there's some intelligence in country music that maybe, the wasn't in tune before, you know, and there was only a few country artists that were worth mentioning, like the great the greats like Jimmie Rodgers and Eddy Arnold, Ernest Tubb, and people like that. But those people I liked as a child and grew up listening to Bing Crosby and Bob Wills. But I did not like what they called hillbilly music.

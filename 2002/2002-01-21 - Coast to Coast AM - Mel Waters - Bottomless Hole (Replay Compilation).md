@@ -3495,10 +3495,10 @@ Your encounter with those strange folks up there- you had another encounter with
 Yeah, yeah. Well, first they intimidated the hell out of me because basically they said, "Look, you know, one of the civilian fellows there's, hey, you know, we could find a drug lab out here and we could put you out of business in a hurry." You know what I'm talking about?
 
 [02:31:29] Art Bell:  
-Oh, that's right. I remember. Yes, and
+Oh, that's right. I remember. Yes.
 
 [02:31:30] Mel Waters:  
-For all intents and purposes, it sure as heck could have looked like I had a drug lab out there. I had a lot of strange, non-native plants growing there. None of them, I have to say, of narcotic nature. These are just your typical desert, high desert type plants, and they basically said, "Hey, we can shut you down, and you know, we don't have to worry about all of this." Ultimately, they did make me an offer that I could not refuse, and I will tell you the offer that they made me, and it had to do with going to Australia, and I needed money to go to Australia, and I wanted to continue my research in medicinal plants, and so we put together a very interesting package and a very interesting lease on the land to this party.
+And for all intents and purposes, it sure as heck could have looked like I had a drug lab out there. I had a lot of strange, non-native plants growing there. None of them, I have to say, of narcotic nature. These are just your typical desert, high desert type plants, and they basically said, "Hey, we can shut you down, and you know, we don't have to worry about all of this." Ultimately, they did make me an offer that I could not refuse, and I will tell you the offer that they made me, and it had to do with going to Australia, and I needed money to go to Australia, and I wanted to continue my research in medicinal plants, and so we put together a very interesting package and a very interesting lease on the land to this party.
 
 [02:32:20] Art Bell:  
 Well, as a matter of fact, you told- did you tell me you were going to Australia? Yes, you did.

@@ -1073,10 +1073,10 @@ No, I do want to know. I do want to know, and I want to even know about my own m
 And maybe part of the answer is that time is a place where our rational minds bump into our own limitations. Maybe perhaps what we consider to be time, this medium, is somewhat like the ether we used to thought that permeated the universe. And maybe it's just something that's a product of our own biological and cultural evolution. Maybe an illusion of our own mind.
 
 [01:06:00] Art Bell:  
-Maybe it is. I've heard various references that make some sense. In the beginning, biblically, before there was anything, there really could not have been time, because there was no reference. In other words, if there was nothing, if there were not two bodies, planets or a sun and a planet or something moving around the other, there was no reference of change. So, in a sense, there could not have been time. And so then, once the Big Bang, which we won't bother to get involved with here, occurred, and there were objects traveling, moving away rapidly, there was a measurement that could be made.
+Maybe it is. I've heard various references that make some sense. In the beginning, biblically, before there was anything, there really could not have been time, because there was no reference. In other words, if there was nothing, if there were not two bodies, planets or a sun and a planet or something moving around the other, there was no reference of change. So, in a sense, there could not have been time. And so then, once the Big Bang, which we won't bother to get involved with here, occurred, and there were objects traveling, moving away rapidly, there was a measurement that could be made, yes?
 
 [01:06:39] David Anderson:  
-Yes, yes. A matter of fact, that there are many theories out there by reputable physicists that say time is a result of the expanding universe, or what we see as mechanical time, anyway, as a result of the universe expanding.
+Yes. A matter of fact, that there are many theories out there by reputable physicists that say time is a result of the expanding universe, or what we see as mechanical time, anyway, as a result of the universe expanding.
 
 [01:06:52] Art Bell:  
 Yes,

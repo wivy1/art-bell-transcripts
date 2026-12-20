@@ -827,10 +827,10 @@ Whatever. Whoever they are, they've got it.
 There is someone in possession of the property. Yes.
 
 [00:34:59] Art Bell:  
-So if a person were to go to this property, they would be halted or stopped before they could go on and make any sort of investigation or whatever.
+So if a person were to go to this property, they would be halted or stopped before they could go on and make any sort of investigation or whatever, right?
 
 [00:35:08] Mel Waters:  
-Right. I'm going to assume a number of things since I have not actually gone anywhere within five miles of the property. Since then, that there's a chain link fence around it. There's probably a sign that says "Agricultural Research, Do Not Enter" or something like that. That's what I'm going to assume. Okay. Okay. I'm also going to assume that what it looked like when I owned it, or had it in my possession, doesn't look like it now. I will also clue everybody into one thing. Art, are you familiar with the TerraServer?
+I'm going to assume a number of things since I have not actually gone anywhere within five miles of the property. Since then, that there's a chain link fence around it. There's probably a sign that says "Agricultural Research, Do Not Enter" or something like that. That's what I'm going to assume. Okay. Okay. I'm also going to assume that what it looked like when I owned it, or had it in my possession, doesn't look like it now. I will also clue everybody into one thing. Art, are you familiar with the TerraServer?
 
 [00:35:45] Art Bell:  
 No. Yes, that's
@@ -1079,7 +1079,7 @@ All right. Earlier in the program, before you got on, Mel, somebody fast blasted
 Oh yeah, in fact, so you don't even you don't you can't even consider odds, you know?
 
 [00:46:09] Art Bell:  
-That's right. So out of outlandish. And oh, by the way, one other thing before we even get to that, Richard Hoagland called at the top of the hour,
+That's right. So outlandish. And oh, by the way, one other thing before we even get to that, Richard Hoagland called at the top of the hour,
 
 [00:46:17] Mel Waters:  
 Oh,

@@ -1244,10 +1244,10 @@ I mean, and you know, monks working with herbs and stuff. I'm kind of a an itine
 Right,
 
 [01:11:33] Mel Waters:  
-And so sure enough, when I'm there, I run into a guy who's wearing one of my belt buckles. Now, and they were made with a silver fork, and I had, and yeah,
+And so sure enough, when I'm there, I run into a guy who's wearing one of my belt buckles. Now, and they were made with a silver fork, and I had, and
 
 [01:11:43] Art Bell:  
-You know your own work, yeah,
+Yeah, you know your own work, yeah,
 
 [01:11:45] Mel Waters:  
 Yeah, yeah. I mean, they were very unique, and this was kind of a little folk art thing. And I had,
@@ -1631,10 +1631,10 @@ Oh, isn't that something?
 Okay, so I mean, every listener can do this. I mean, you know, I've had, you know, people want to, you know, want to go out there, and the only thing I tell them is, don't go there. I mean, I don't know what's going to happen to you. I don't know what people do to you.
 
 [01:23:13] Art Bell:  
-Going to be nothing but grief of one sort or another. I mean, it's
+Going to be nothing but grief of one sort or another.
 
 [01:23:16] Mel Waters:  
-These guys to go to Area 51.
+I mean, it's these guys to go to Area 51.
 
 [01:23:17] Art Bell:  
 You know that people have made treks to find Mel's hole.
@@ -1742,10 +1742,10 @@ Okay.
 It is. What are the odds of any single one person finding two apparently bottomless or endless holes in one lifetime? The odds against that have got to be gazillions to one. But then
 
 [01:30:39] Mel Waters:  
-Oh yeah, in fact, so you don't even you don't you can't even consider odds. You know. That's right.
+Oh yeah, in fact, so you don't even you don't you can't even consider odds. You know.
 
 [01:30:45] Art Bell:  
-So out of outlandish. And oh, by the way, one other thing before we even get to that, Richard Hoagland called at the top of the hour.
+That's right. So outlandish. And oh, by the way, one other thing before we even get to that, Richard Hoagland called at the top of the hour.
 
 [01:30:52] Mel Waters:  
 Oh.

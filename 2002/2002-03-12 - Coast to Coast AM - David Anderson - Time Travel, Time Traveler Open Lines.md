@@ -1951,10 +1951,10 @@ All right. Well, then you're going to get a lot of orders. I hope your website i
 It's quite actually. Our website now gets on the order of several million hits a month. We've, as a matter of fact, after your show last year, we were motivated to move to a high volume server.
 
 [02:00:39] Art Bell:  
-Yeah, we motivate a lot of people to do that.
+Yeah, we motivate a lot of people to do that, actually.
 
 [02:00:42] David Anderson:  
-Actually, you know, we were quite impressed last year. Literally, seriously, we did. We moved to a high volume server after your show last year because unfortunately we crashed once as a result of all the traffic you brought.
+You know, we were quite impressed last year. Literally, seriously, we did. We moved to a high volume server after your show last year because unfortunately we crashed once as a result of all the traffic you brought.
 
 [02:00:53] Art Bell:  
 Yeah, we teach lessons in bandwidth. All right, listen, I've got a lot of people who'd like to talk to you, so let's open the lines see what we get out there. How about that?

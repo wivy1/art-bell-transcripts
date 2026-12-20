@@ -1726,7 +1726,7 @@ Well, when you die, you go to that place as well. You go to another dimensional 
 I know.
 
 [02:26:54] Alex Collier:  
-Was not Earth.
+It was not Earth.
 
 [02:26:56] Art Bell:  
 All right, the pyramids.
@@ -1762,10 +1762,10 @@ Right. You said that it would be a very difficult thing for them to do when they
 You bet.
 
 [02:27:28] Alex Collier:  
-Ladies and gentlemen, please hear me when I say this: You are a spiritual being first. Okay. You are alive. You are conscious. You are whatever you were in our long before physicality was created. Okay. You are not physicality first. That's a trap. You are so much more than that, and somehow, some way, we have to, all of us as a race, break out of this mold of that we're just physical flesh and bones. I know religions have pounded us with you are sinners and you are this. I want you to know that the Andromedans have told me that the word sin is a pre-Sumerian word and it meant genetic defect. It didn't mean evil, dark, bad doing person. It didn't mean that at all. It meant genetic defect. That we are born in sin, born with a genetic defect because our DNA has been manipulated. I hope that puts some of this into perspective for some of
+Ladies and gentlemen, please hear me when I say this: You are a spiritual being first. Okay. You are alive. You are conscious. You are whatever you were in our long before physicality was created. Okay. You are not physicality first. That's a trap. You are so much more than that, and somehow, some way, we have to, all of us as a race, break out of this mold of that we're just physical flesh and bones. I know religions have pounded us with you are sinners and you are this. I want you to know that the Andromedans have told me that the word sin is a pre-Sumerian word and it meant genetic defect. It didn't mean evil, dark, bad doing person. It didn't mean that at all. It meant genetic defect. That we are born in sin, born with a genetic defect because our DNA has been manipulated. I hope that puts some of this into perspective for some of you.
 
 [02:28:33] Art Bell:  
-Let's see what the audience has to say. First-time caller line. You're on the air with Alex Collier. Hello.
+All right, let's see what the audience has to say. First-time caller line. You're on the air with Alex Collier. Hello.
 
 [02:28:40] Caller 9 (John):  
 Yeah. How you doing, Art?
