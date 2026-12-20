@@ -189,13 +189,13 @@ Hi. Yes, Doctor Doc. You have. I had a list of the doctors that were on that. In
 All right. Are you wanting a list of researchers, ma'am? Is that it?
 
 [00:25:28] Caller 1:  
-No, I...
+No, I have them.
 
 [00:25:30] Art Bell:  
 You have them?
 
-[00:25:30] Caller 1:  
-I have.
+[00:25:31] Caller 1:  
+I have them.
 
 [00:25:31] Art Bell:  
 I would imagine. I would imagine Dr. Mack does as well. All right, thank you very much. First-time caller line, you're on the air with Harvard Professor John Mack.

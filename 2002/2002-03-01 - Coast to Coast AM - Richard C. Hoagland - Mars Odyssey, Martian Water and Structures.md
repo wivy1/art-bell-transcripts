@@ -809,10 +809,10 @@ All right, go to the middle graphic.
 Okay, the middle graphic.
 
 [01:11:48] Art Bell:  
-I'm a simple person. Now, we're not there yet.
+I'm a simple person. Now, are you going to...
 
 [01:11:51] Richard C. Hoagland:  
-We're not there yet.
+We're not there yet. We're not there yet.
 
 [01:11:52] Art Bell:  
 Well,

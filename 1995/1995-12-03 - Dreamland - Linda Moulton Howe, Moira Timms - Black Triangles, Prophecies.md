@@ -527,7 +527,7 @@ Oh, you bet, you bet. I just wanted to say that why are you making such a big de
 Oh, I don't. I'm not in the position of accomplishing anything, simply presenting the news.
 
 [00:59:37] Moira Timms:  
-Well, you see, they're going on all over the place all the time, and if it's not an earthquake, it's something else. And so this is grist for the mill, and it's something. Watch every car that goes by. You miss the big picture. You know what I'm saying?
+Well, you see, they're going on all over the place all the time, and if it's not an earthquake, it's something else. And so this is grist for the mill, and it's something. If you don't watch every car that goes by, you miss the big picture. You know what I'm saying?
 
 [00:59:50] Art Bell:  
 Ah, you were telling me earlier before the show, I think, how many 8.0 earthquakes we have on average per year?

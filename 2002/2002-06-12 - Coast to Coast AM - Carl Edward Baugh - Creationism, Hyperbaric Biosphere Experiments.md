@@ -984,13 +984,13 @@ Listen, hold hold on. We're we're here at the top of the hour, so right. Hold on
 [01:24:20] Unknown Speaker 1:  
 Up me, gonna dance the day away. Jenny
 
-[01:24:27] Unknown Speaker 5:  
+[01:24:27] Unknown Speaker 3:  
 Was
 
 [01:24:32] Unknown Speaker 1:  
 Sweet. She always smiled for the people she knew. On troubled streets, she had be a rolling stone, you know. If the cause was right, I'd
 
-[01:25:26] Unknown Speaker 6:  
+[01:25:26] Unknown Speaker 4:  
 Leave to find it, and I'm so on the road.
 
 [01:25:29] Unknown Speaker 1:  
@@ -1208,7 +1208,7 @@ All right, I'm sorry. I've got to hold it here. We're at the bottom of the hour.
 [01:46:27] Unknown Speaker 1:  
 With that?
 
-[01:46:29] Unknown Speaker 7:  
+[01:46:29] Unknown Speaker 5:  
 I like
 
 [01:47:16] Art Bell:  
@@ -1457,7 +1457,7 @@ He wasn't using much of it at that time. But it was there for him to use. All tw
 [02:06:40] Art Bell:  
 Too bad our our bodies are not. Doctor, hold on. We're at the top of the hour. I promise we'll be more into the phones this coming hour from the High Desert. I'm Art Bell. This is Coast.
 
-[02:09:01] Unknown Speaker 8:  
+[02:09:01] Unknown Speaker 6:  
 So I'll do the drowning when we're all
 
 [02:09:38] Art Bell:  
@@ -1610,7 +1610,7 @@ Essentially slept through the trip, but I've done research on Noah's Ark. Ed Dav
 [02:27:02] Art Bell:  
 All right, all right, hold on, Dr. Baugh. This is incredible stuff. You've got to admit, and I guess it's all right back where we started from, and we will be back.
 
-[02:28:36] Unknown Speaker 9:  
+[02:28:36] Unknown Speaker 7:  
 Couldn't
 
 [02:29:40] Art Bell:  

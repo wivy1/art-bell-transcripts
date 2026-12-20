@@ -613,7 +613,7 @@ You don't have to not have that good of a memory. Embarrassing me.
 I have a really good memory.
 
 [00:36:08] Brittany Petros:  
-No,
+Oh.
 
 [00:36:09] Art Bell:  
 And that of course was a gentle reference to build up of sexual tension.
@@ -898,7 +898,7 @@ Right. At times, it even seemed as if the people in the house were forgetting th
 Well, if there is another Big Brother, and I guess there is going to be, they're going to have to devise a way, I think, to change the whole dynamic of the thing, and I'm not sure how you would do that and allow the public to participate and have voting to banish somebody and all the rest of it. Same thing's going to happen, isn't it?
 
 [00:55:27] Burt Kearns:  
-I think they might stack the house with a lot more Will Megas. Might be a whole house of Will.
+I think they might stack the house with a lot more Will Megas. Might be a whole house of Wills.
 
 [00:55:33] Art Bell:  
 Yeah, they might do that. Is that what you would recommend if you were doing it?

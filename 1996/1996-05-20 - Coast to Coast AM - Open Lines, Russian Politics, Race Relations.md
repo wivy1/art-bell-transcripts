@@ -1329,7 +1329,7 @@ You're misinterpreting.
 You're misinterpreting his Views. Why don't you read Darwin's theory? Why don't you look at scores on SAT tests?
 
 [01:29:58] Caller 24 (Curtis):  
-Diwan doesn't dictate my, you know, you know my ideas and values.
+Diwan doesn't dictate my, you know, you know my ideas and values. He's not my father.
 
 [01:30:03] Caller 23 (Douglas):  
 Why don't you look at the admissions test for the for the University of California? Why don't you take a look at

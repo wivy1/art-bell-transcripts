@@ -1823,25 +1823,7 @@ You better get ready for it.
 Do you personally look forward to this world?
 
 [02:25:11] Douglas Mulhall:  
-You know -
-
-[02:25:11] Art Bell:  
-I think you do.
-
-[02:25:12] Douglas Mulhall:  
-I tell you, I wake up.
-
-[02:25:13] Art Bell:  
-I hear it in your voice.
-
-[02:25:14] Douglas Mulhall:  
-I wake up in the middle of the night.
-
-[02:25:16] Art Bell:  
-Yes.
-
-[02:25:16] Douglas Mulhall:  
-And half of the time I'm thinking, "Oh, this is going to be great," and the other half of the time I'm thinking, "Oh, God, what are we doing?"
+You know, I tell you, I wake up in the middle of the night, and half of the time I'm thinking, "Oh, this is going to be great," and the other half of the time I'm thinking, "Oh, God, what are we doing?"
 
 [02:25:24] Art Bell:  
 But you know, you have a certain-I don't know-energy in your voice, Douglas. It tells me you're really more of a cheerleader for this than not.

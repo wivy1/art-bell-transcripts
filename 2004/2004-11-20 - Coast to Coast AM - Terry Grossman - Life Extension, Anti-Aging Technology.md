@@ -396,13 +396,7 @@ Yes.
 And I didn't know what was going on.
 
 [00:38:26] Art Bell:  
-Yes, well, what's going on is something very odd, hon. We had aurora borealis due to some sun flares, but this condition has extended- Was present before the sun flares and continues now, well after the effect of the sun flares, and that's what's got me-
-
-[00:38:44] Caller 8 (Diane):  
-I think it's pretty strange.
-
-[00:38:45] Art Bell:  
-Very concerned. Otherwise, the aurora is very pretty when it's there, isn't it?
+Yes, well, what's going on is something very odd, hon. We had aurora borealis due to some sun flares, but this condition has extended- Was present before the sun flares and continues now, well after the effect of the sun flares, and that's what's got me very concerned. Otherwise, the aurora is very pretty when it's there, isn't it?
 
 [00:38:50] Caller 8 (Diane):  
 Yeah.

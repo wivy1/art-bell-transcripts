@@ -1772,7 +1772,7 @@ Really, it's like having a bad acid trip, Right?
 [01:52:57] Albert Taylor:  
 Right.
 
-[01:52:57] Unknown Speaker 4:  
+[01:52:57] Unknown Speaker 3:  
 It's
 
 [01:52:58] Albert Taylor:  
@@ -2312,7 +2312,7 @@ At
 [02:33:18] Art Bell:  
 `aol.com`.
 
-[02:33:18] Unknown Speaker 5:  
+[02:33:18] Unknown Speaker 4:  
 That's it.
 
 [02:33:20] Albert Taylor:  
@@ -2558,7 +2558,7 @@ I said hello.
 [02:41:55] Caller 9:  
 Oh, hi.
 
-[02:41:56] Unknown Speaker 6:  
+[02:41:56] Unknown Speaker 5:  
 How are you, ma'am?
 
 [02:41:56] Caller 9:  
@@ -2617,7 +2617,7 @@ You know how this energizes me.
 [02:46:56] Art Bell:  
 I do actually. All right, the book, folks. `Amazon.com` is where you get what 30% discount. It's called Soul Traveler. You can go look it up. It's linked on my website right now, or you can email Dr. Albert Taylor at Soul Traveler. That's S O L S O L, traveler, common spelling at aol dot com, soul traveler at aol dot com, or by all means, trust me when I tell you, get this book, and you will be able to do this. Now, may want to decide whether you want to do it beforehand. That's a decision that's all yours. But I'm telling you, it can be done, and I'm telling you, this book will teach you how to do it. It's up to you.
 
-[02:48:28] Unknown Speaker 7:  
+[02:48:28] Unknown Speaker 6:  
 We'll be right back.
 
 [02:49:55] Art Bell:  
@@ -3019,7 +3019,7 @@ If you've seen
 [03:15:50] Albert Taylor:  
 Them once, remember when I said I I had those fearful experiences in the beginning, and then I after a while, after I understood what was happening, I didn't.
 
-[03:15:58] Unknown Speaker 8:  
+[03:15:58] Unknown Speaker 7:  
 Right.
 
 [03:15:58] Albert Taylor:  
@@ -3162,7 +3162,7 @@ You would be snapped back right away.
 [03:23:02] Albert Taylor:  
 Right, it would be like crashing in from the ceiling. But you know, there's, I'm gonna, I can say this clearly, and and it's.
 
-[03:23:09] Unknown Speaker 9:  
+[03:23:09] Unknown Speaker 8:  
 Well,
 
 [03:23:09] Art Bell:  
@@ -3282,7 +3282,7 @@ Hello.
 [03:27:56] Caller 19:  
 My name? Well, I'm not going to say my name.
 
-[03:27:58] Unknown Speaker 10:  
+[03:27:58] Unknown Speaker 9:  
 Okay.
 
 [03:27:59] Art Bell:  

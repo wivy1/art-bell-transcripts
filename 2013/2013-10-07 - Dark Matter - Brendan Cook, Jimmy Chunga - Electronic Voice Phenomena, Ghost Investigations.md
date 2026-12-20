@@ -2112,10 +2112,10 @@ You know, we have theories. People have theories. I try not to have. I try not t
 All right, number sixteen.
 
 [02:25:31] Jimmy Chunga:  
-Takes us back to This Is the Place State Park. Now again, you must remember this is a, it's a Mormon run and funded state park. We used to go there quite frequently. We don't go there anymore because Brendan went on national TV and said there was something demonic in there. So we haven't been back. Imagine that. But we did get an awful lot of activity while we were there. This is Brendan saying, "I'm going to walk down and try and find Brian, who was a GIS member." Says, "I'm going to walk down and try and find Brian. Let me look here. Timestamp is 8:23. So at 8:23, I am now leaving." So it's kind of a long, you know, so some a
+Takes us back to This Is the Place State Park. Now again, you must remember this is a, it's a Mormon run and funded state park. We used to go there quite frequently. We don't go there anymore because Brendan went on national TV and said there was something demonic in there. So we haven't been back. Imagine that. But we did get an awful lot of activity while we were there. This is Brendan saying, "I'm going to walk down and try and find Brian, who was a GIS member." Says, "I'm going to walk down and try and find Brian. Let me look here. Timestamp is 8:23. So at 8:23, I am now leaving." So it's kind of a long, you know, a long sentence from Brendan.
 
 [02:26:16] Brendan Cook:  
-Tagging. I mean, we talked earlier about tagging audio and things like that.
+This is me tagging. We talked earlier about tagging audio and things like that.
 
 [02:26:20] Art Bell:  
 Absolutely.

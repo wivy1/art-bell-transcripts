@@ -771,11 +771,8 @@ Of course.
 [01:43:53] Colm Kelleher:  
 And sure enough,
 
-[01:43:55] Art Bell:  
-They did.
-
 [01:43:56] Colm Kelleher:  
-They did get footprints. After a particularly intense series of encounters, they found this object embedded in the towel that was. It looked like a claw, a small claw, and this was physical evidence that was directly in association with a bunch of anomalous encounters, and we're talking dozens and dozens of encounters in different houses because this family moved a couple of times because of the high stress levels.
+they did get footprints. After a particularly intense series of encounters, they found this object embedded in the towel that was. It looked like a claw, a small claw, and this was physical evidence that was directly in association with a bunch of anomalous encounters, and we're talking dozens and dozens of encounters in different houses because this family moved a couple of times because of the high stress levels.
 
 [01:44:31] Art Bell:  
 I can imagine. All right, what did the claw turn out to be?

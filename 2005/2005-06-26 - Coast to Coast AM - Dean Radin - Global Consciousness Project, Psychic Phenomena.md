@@ -2294,7 +2294,7 @@ And by comparison, we don't know anything about psi in the dead. I mean, not dir
 So it's not necessarily a natural extension of the work you're doing, which seems mystical and incredible enough to take that other jump to the other side and imagine that somehow survives in all that is so holistic?
 
 [02:27:33] Dean Radin:  
-No, I can easily imagine that what we call consciousness in terms of human awareness really is tied in some very significant way to the brain. And psychic ability then does not necessarily mean that your mind and your brain are not the same thing, are not connected in some way.
+No, I can easily imagine that what we call consciousness in terms of human awareness really is tied in some very significant way to the brain. And the psychic ability then does not necessarily mean that your mind and your brain are not the same thing, are not connected in some way.
 
 [02:27:53] Art Bell:  
 Well, what you're doing is thoroughly exciting enough. And again, your book, *The Conscious Universe*, is available. And if people want to know more, and I can't imagine how they wouldn't, they should go out and grab your book right away. My friend, thank you.

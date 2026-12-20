@@ -1631,7 +1631,7 @@ Well, they're free to believe whatever they want. You know, I'm my research was 
 I understand.
 
 [02:52:51] Paul Stonehill:  
-So I don't want to give anyone get into it. You know, you may want to get into Third Reich and their research. I think they had a lot of demonology involved, but also very interesting results.
+So I don't want to even get into it. You know, you may want to get into Third Reich and their research. I think they had a lot of demonology involved, but also very interesting results.
 
 [02:53:04] Art Bell:  
 Yes, but certainly that's one of the possible answers to some of the apparitions, some of the things that are seen.

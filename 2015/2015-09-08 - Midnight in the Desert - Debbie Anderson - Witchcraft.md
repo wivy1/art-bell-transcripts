@@ -566,10 +566,10 @@ Would you? Do you remember Father Malachi Martin? Did you listen that long ago?
 Yeah, absolutely. Yes, yes. I sure. I remember him very well. And again, his was a tragic loss, and apparently under some slightly odd circumstances.
 
 [00:40:24] Art Bell:  
-I would say yes. In a way, I mean, I cannot compare you and Father Martin, or people go crazy. But you are very high up in in what you do, and almost a conservative. Father Martin was a conserve, very conservative Catholic, very conservative. People may have forgotten that about him because he talked about a lot of things. But believe me, Father Martin was a conservative, and so are you, sort of an old, very old school practitioner, either of Catholicism or, in your case, of of witchcraft. I think
+I would say yes. In a way, I mean, I cannot compare you and Father Martin, or people go crazy. But you are very high up in in what you do, and almost a conservative. Father Martin was a conserve, very conservative Catholic, very conservative. People may have forgotten that about him because he talked about a lot of things. But believe me, Father Martin was a conservative, and so are you, sort of an old, very old school practitioner, either of Catholicism or, in your case, of witchcraft.
 
 [00:41:04] Debbie Anderson:  
-That's a fair fair assessment. Yes.
+I think that's a fair assessment, yes.
 
 [00:41:07] Art Bell:  
 Yeah, it is. People won't like it, you know, making that that analogy. But I think it's a fitting one, and so you're the real thing, and it's a little hard for me to know what to ask a witch. You know, it's funny when Sharon called when we had the trouble. Every phone line in this place lit up people with questions, and so I'm tempted to open the phone lines really early and let people ask questions. if if if that wouldn't bother you,

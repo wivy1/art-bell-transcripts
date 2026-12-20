@@ -753,7 +753,7 @@ Is there
 [00:40:40] Beverly Jaegers:  
 Now.
 
-[00:40:40] Unknown Speaker 2:  
+[00:40:40] Unknown Speaker 1:  
 Yeah,
 
 [00:40:40] Art Bell:  
@@ -849,7 +849,7 @@ Did they bring you in and have a little talk with you?
 [00:48:22] Beverly Jaegers:  
 Ah, they briefly. They they didn't understand what we were doing back then.
 
-[00:48:27] Unknown Speaker 1:  
+[00:48:27] Unknown Speaker 2:  
 Sorry.
 
 [00:48:27] Beverly Jaegers:  
@@ -1293,7 +1293,7 @@ Huh.
 [01:16:11] Beverly Jaegers:  
 Which is what we're doing, but you see, first time they didn't know where I was coming from, and because what I learned was older, it came from the the original Soviet source.
 
-[01:16:24] Unknown Speaker 1:  
+[01:16:24] Unknown Speaker 2:  
 Mm
 
 [01:16:27] Beverly Jaegers:  
@@ -1611,7 +1611,7 @@ Pretty serious thing. Is that something that, if somebody commissioned you to lo
 [01:31:58] Beverly Jaegers:  
 Well, we've done a little looking at that anyway, because of the stock market stuff that we like to mess around with.
 
-[01:32:04] Unknown Speaker 1:  
+[01:32:04] Unknown Speaker 2:  
 Huh.
 
 [01:32:04] Beverly Jaegers:  

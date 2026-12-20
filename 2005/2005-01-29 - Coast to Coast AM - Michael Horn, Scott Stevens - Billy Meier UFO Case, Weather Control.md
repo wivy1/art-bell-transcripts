@@ -221,13 +221,7 @@ Are now are these photographs of photographs?
 No. What I will have to defer on the exact technology of it. There will be a new book where many of the photographs that we've seen were digitally enhanced. They weren't altered. By the way, there are no strings and things in Meier's photographs. And I'm happy to do even an hour on the evidence in the case.
 
 [00:33:42] Art Bell:  
-Okay. Well, I think they said that the strings and things, as you put it -
-
-[00:33:45] Michael Horn:  
-I met a man -
-
-[00:33:45] Art Bell:  
-Were airbrushed out, is what they said.
+Okay. Well, I think they said that the strings and things, as you put it, were airbrushed out, is what they said.
 
 [00:33:47] Michael Horn:  
 Meier doesn't have airbrush equipment. This is 1975 to 78. I in Santa Clara, California, in August of last year, I met a man who did work for Kal Korff, this debunker that they are relying on.

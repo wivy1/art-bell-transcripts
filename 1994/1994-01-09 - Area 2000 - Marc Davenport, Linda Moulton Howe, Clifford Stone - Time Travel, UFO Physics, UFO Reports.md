@@ -57,7 +57,7 @@ Happened December 9, 1965.
 And it was shaped a little bit like an acorn.
 
 [00:08:53] Clifford Stone (recording):  
-It was shaped like everyone laughs the way I try to explain it. But to me, if you see these old-fashioned contactographs with these centers, that's the best way I can identify it, seeing it under the car because they had a tie-down tightening.
+It was shaped like an acorn. Everyone laughs the way I try to explain it. But to me, if you see these old-fashioned contactographs with these centers, that's the best way I can identify it, seeing it under the car because they had a tie-down tightening.
 
 [00:09:14] Linda Moulton Howe (recording):  
 Well, what was the either off the record or other scuttlebutt about it when you were in the military?

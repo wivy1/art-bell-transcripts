@@ -2403,7 +2403,7 @@ Well, there is erosion. I mean, Newsweek would not have even put that much in th
 [02:46:15] Art Bell:  
 Well, you're very good at behaving yourself, aren't you? In other words, you can either be George, the HBO George, or the record album George, or you can be the George under control. Even doing stuff for kids, you do some stuff.
 
-[02:46:29] Unknown Speaker 4:  
+[02:46:29] Unknown Speaker 2:  
 No,
 
 [02:46:29] George Carlin:  

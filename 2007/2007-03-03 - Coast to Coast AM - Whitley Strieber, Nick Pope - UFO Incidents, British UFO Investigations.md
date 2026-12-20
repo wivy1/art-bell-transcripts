@@ -739,10 +739,22 @@ Sorry, no, no deal.
 I understand that, but it is so frustrating. I can hear it in your voice. You know your encouragement of the Freedom of Information Act requests, all the rest of it, tells me that you quite obviously know so much more than you can tell, and it's important. And that's enough to keep me going right there. But gosh, I wish, I wish you could talk. Is this a kind of thing that you feel like you'll end up taking to your grave? I ask again.
 
 [01:57:07] Nick Pope:  
-No, because I do think that this rolling program of disclosure that the government has will eventually get to the point where all the information will come out. And I think it will take a few more years, but I think we're getting there. And the other thing is, of course, in a sense, this is as I sometimes like to say, events led. And perhaps in this multimedia age and in the age of the internet, if something like the Rendlesham Forest incident or the Roswell incident were to happen now, something on that scale Nick Pope.
+No, because I do think that this rolling program of disclosure that the government has will eventually get to the point where all the information will come out. And I think it will take a few more years, but I think we're getting there. And the other thing is, of course, in a sense, this is as I sometimes like to say, events led. And perhaps in this multimedia age and in the age of the internet, if something like the Rendlesham Forest incident or the Roswell incident were to happen now, something on that scale, and O'Hare is interesting, but it doesn't have all the features that a case like Roswell or Rendlesham has. If something like that, Roswell or Rendlesham, happened now, I think the cat would be out of the bag.
+
+[01:57:59] Art Bell:  
+Well, it's getting pretty hot out there right now, Nick.
+
+[01:58:03] Nick Pope:  
+Yes.
+
+[01:58:03] Art Bell:  
+We're having a kind of a flap now.
+
+[01:58:07] Nick Pope:  
+Yes, and there have been some interesting sightings in the UK, too. And indeed, literally yesterday a story broke, and I think it's on UFO UpDates, about a possible midair encounter over Britain with some American Air Force F-15s and a UFO.
 
 [01:58:29] Art Bell:  
-UFO.
+UFO?
 
 [01:58:30] Nick Pope:  
 Yes, indeed.

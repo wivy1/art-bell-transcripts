@@ -83,10 +83,10 @@ Oh yes, but I have more than just having met him. We have a long version. We hav
 Let's go. You tell me as we go, okay? You pick the one you like and go.
 
 [00:05:49] Caller 1 (Paulette):  
-I've never done this before, so
+I've never done this before, so let's just go for it.
 
 [00:05:51] Art Bell:  
-Let's just go for it.
+That's all right.
 
 [00:05:52] Caller 1 (Paulette):  
 Okay, well you ask me the questions. I don't make sense, but it was like 1976 or so, and I was dealing blackjack in a little place in Mesquite, and you get to know everybody there in a small town. Of course, I'm from Pennsylvania. The first time I've ever done anything like dealing a blackjack in Mesquite.
@@ -1268,7 +1268,7 @@ Oh yeah.
 Yeah, you've seen it. Okay, good. So when we go to this movie, should we imagine other than a little bit of no doubt literary, you know, license, which I'm sure they took. The most of what we're seeing has great basis in truth.
 
 [01:19:26] Chuck Barris:  
-Well, Art, don't. I would suggest that you didn't- that you don't think of it as any literary license, one way or another. I think you just go to see the film, and walk out after it's over, and say to yourself, you know, could that be, or could that not be? I think you just you judge for yourself. That's the way I'd want it. I'd want everybody.
+Well, Art, I would suggest that you don't think of it as any literary license, one way or another. I think you just go to see the film, and walk out after it's over, and say to yourself, you know, could that be, or could that not be? I think you just you judge for yourself. That's the way I'd want it. I'd want everybody.
 
 [01:19:48] Art Bell:  
 Yeah, but we've got you to tell us. I mean, should we imagine that what we're going to see in that movie has basis in truth?
@@ -1364,7 +1364,13 @@ And I think maybe is that an ulterior motive? Any chance?
 Yeah, that's right. We slowly put you in a different state until finally you blurt it all out. That's what I was thinking here during the break. Well, let's talk about a dangerous mind. What do you mean by a dangerous mind?
 
 [01:22:41] Chuck Barris:  
-Dangerous mind. Yeah. No, I without, I'm not a big psychoanalytical whatever. It's just that everybody, oh, I'll speak for myself.
+A dangerous mind?
+
+[01:22:43] Art Bell:  
+Yeah.
+
+[01:22:44] Chuck Barris:  
+You know, without, I'm not a big psychoanalytical whatever. It's just that everybody, oh, I'll speak for myself.
 
 [01:22:55] Art Bell:  
 Yeah.

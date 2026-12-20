@@ -1514,10 +1514,10 @@ Guarantee, I would have said nonsense.
 Yeah, and so I mean, things are changing so rapidly, and the area that's so dear to your heart and my heart, are this whole area of detection of extraterrestrial civilizations. I just, I mean, I'm just getting the increasing sense that we are right on the verge of it,
 
 [02:54:19] Art Bell:  
-Doctor. Doctor, we're also this was our swan song. Yeah. Okay.
+Doctor. Doctor, we're also—this was our swan song.
 
-[02:54:25] Raymond Moody:  
-Great.
+[02:54:23] Raymond Moody:  
+Yeah. Okay. Great.
 
 [02:54:25] Art Bell:  
 Referring to your next book, buddy, Doctor, Doctor Raymond Moody. Thank you, my friend.

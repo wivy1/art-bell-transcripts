@@ -650,7 +650,7 @@ Now we're slightly overstating this. All right.
 Not in my opinion.
 
 [00:52:27] Richard C. Hoagland:  
-Well, I'm not going with you. A very civilized country. There are some remarkable people in Egypt who really care about history, about communication, about legacies.
+Well, I'm not going with you. Egypt is a very civilized country. There are some remarkable people in Egypt who really care about history, about communication, about legacies.
 
 [00:52:39] Art Bell:  
 Yes.

@@ -1157,7 +1157,7 @@ Okay.
 First question: What HTML editor do you use on your page?
 
 [01:23:13] Keith Rowland:  
-I use Hot
+I use HoTMetaL Pro.
 
 [01:23:15] Art Bell:  
 Call us toll free at 1-800-618-8255.

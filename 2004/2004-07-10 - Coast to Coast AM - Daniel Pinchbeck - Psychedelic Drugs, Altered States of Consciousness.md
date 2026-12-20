@@ -1913,7 +1913,7 @@ Why not?
 Yeah, why not? All right. Well, listen, man, it really has been a pleasure having you here.
 
 [02:50:40] Daniel Pinchbeck:  
-Yeah, it's a lot of fun.
+Yeah, it's been a lot of fun.
 
 [02:50:41] Art Bell:  
 Excellent show, Daniel, and you just know we'll do it again.

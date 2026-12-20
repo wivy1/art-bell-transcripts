@@ -2819,10 +2819,10 @@ The other two questions is: Have you ever went to an area where someone notable 
 No, I haven't, but I would love to.
 
 [02:11:02] Art Bell:  
-Celebrity EVPs. You know,
+Celebrity EVPs.
 
 [02:11:05] Barbara McBeath:  
-I think the voice changes so much. So these voices that we get, I'm-I would bet that they did not sound the same in life, and I think it would be hard to recognize if you recorded a famous person's voice.
+You know, I think the voice changes so much. So these voices that we get, I'm-I would bet that they did not sound the same in life, and I think it would be hard to recognize if you recorded a famous person's voice.
 
 [02:11:28] Art Bell:  
 Maybe. And a third question, very quickly.

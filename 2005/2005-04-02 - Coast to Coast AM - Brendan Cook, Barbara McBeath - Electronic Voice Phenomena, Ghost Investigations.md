@@ -1962,8 +1962,11 @@ And to me, this child sounds like the same child in track seven.
 [02:26:24] Art Bell:  
 All right. Oh, really? Okay. Here we go.
 
+[02:26:28] Brendan Cook (recording):  
+Hey, Lee?
+
 [02:26:36] Unknown Speaker 18 (recording):  
-Hey, Lee. Wait.
+Wait.
 
 [02:26:44] Art Bell:  
 Oh, the same voice as well. That's a hard call to make because the child's voice in seven was, you know, about breathing was just really hard to hear.

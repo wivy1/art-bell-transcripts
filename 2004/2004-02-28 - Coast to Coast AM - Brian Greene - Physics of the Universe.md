@@ -919,11 +919,8 @@ Do you?
 [01:14:25] Brian Greene:  
 To tell you the truth, since it's late at night, I'm willing to speculate a little bit here. You know, I do think that consciousness is nothing but a biological computer. I mean, the brain inside our head, to my mind, is nothing but a very sophisticated, very fast
 
-[01:14:44] Art Bell:  
-Computer.
-
 [01:14:44] Brian Greene:  
-Computer. So I can imagine. I can imagine, way beyond the technology that we currently have, that one might be able to build a computer whose processing powers would rival that, and perhaps give rise to something similar to what we have been able to create through evolution.
+computer. So I can imagine. I can imagine, way beyond the technology that we currently have, that one might be able to build a computer whose processing powers would rival that, and perhaps give rise to something similar to what we have been able to create through evolution.
 
 [01:15:04] Art Bell:  
 If we were to create a being intellectually far greater than ourselves, would we have done a wise thing?
@@ -2118,13 +2115,7 @@ Okay. I'm on a cell phone.
 Ah.
 
 [02:40:16] Caller 14:  
-So okay. Yeah. Actually, my question was about entanglement. From From what I'm understanding, and I don't know. I go back to the glove analogy. The glove analogy seems to be a very passive analogy, and from what I'm understanding, the way this works is that these particles tend tend to basically decide their rotational tendency at the point that you measure them, which seems to be more of an active state.
-
-[02:40:52] Art Bell:  
-I see, on rather than an event,
-
-[02:40:54] Caller 14:  
-Rather than a passive state. Now, I'm also taking that we have the capability of being able to tell that that state changes at the point that we measure it.
+So okay. Yeah. Actually, my question was about entanglement. From From what I'm understanding, and I don't know. I go back to the glove analogy. The glove analogy seems to be a very passive analogy, and from what I'm understanding, the way this works is that these particles tend tend to basically decide their rotational tendency at the point that you measure them, which seems to be more of an active state rather than a passive state. Now, I'm also taking that we have the capability of being able to tell that that state changes at the point that we measure it.
 
 [02:41:07] Brian Greene:  
 Yes.

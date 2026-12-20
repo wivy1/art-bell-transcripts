@@ -777,17 +777,14 @@ I'm going to the Florida Community College at Jacksonville right now.
 [00:59:48] Art Bell:  
 Do they know they've got a vampire on board? I mean, I'm sorry, a werewolf.
 
-[00:59:53] Caller 10 (Maja):  
-Excuse
-
 [00:59:53] Art Bell:  
-Me. No.
+Excuse me. No?
 
 [00:59:56] Caller 10 (Maja):  
-No, it's generally not a good idea to go telling or going around telling everybody you're a
+No, it's generally not a good idea to go telling or going around telling everybody you're a werewolf.
 
 [01:00:01] Art Bell:  
-The educational system there would respond well to news like that?
+You don't think the educational system there would respond well to news like that?
 
 [01:00:04] Caller 10 (Maja):  
 No, I'd probably get a request for counseling.

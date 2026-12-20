@@ -291,7 +291,7 @@ I don't mean to worry you, but I'm just saying.
 Well, I know, but some of these people they look like some of my family members, but like in different parts of their life, like different years, like maybe I mean I don't know if these photos might be drawn from old photographs I've seen, like of my grandparents and things like that.
 
 [00:39:48] Art Bell:  
-In other words, your brain could be making those associations and doing all of that. Yeah, it could be. It could be until you get to what we're going to be presenting to you tonight, and then once you hear this tonight, and you understand the technology techniques that are used, and you understand the care that's taken, and the fact that these people are not money takers, and they've been doing what actually you know EVP began with Edison, who thought that it might be a path to hear from the dead. Did you know that? Not a lot of people do. West of the Rockies, you're on the air. Hi.
+In other words, your brain could be making those associations and doing all of that. Yeah, it could be. It could be until you get to what we're going to be presenting to you tonight. And then—no. And then once you hear this tonight, and you understand the technology techniques that are used, and you understand the care that's taken, and the fact that these people are not money takers, and they've been doing what actually you know EVP began with Edison, who thought that it might be a path to hear from the dead. Did you know that? Not a lot of people do. West of the Rockies, you're on the air. Hi.
 
 [00:40:35] Caller 7 (Mitch):  
 Hello.

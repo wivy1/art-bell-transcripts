@@ -2057,13 +2057,10 @@ Anything that goes to motive goes to who's involved, and I can't do that.
 Huh? Because whoever would be involved would have either political motive, power motive, or money motive. One of those two, and it doesn't seem like either one's been achieved.
 
 [02:49:41] Michael Drosnin:  
-Let me tell you this much, because it's in my book, so I can say it. The man who ultimately ended up with the papers was the professional thief who was brought in to do the job, and he never knew the motive of the person -
-
-[02:50:03] Art Bell:  
-Who ordered it.
+Let me tell you this much, because it's in my book, so I can say it. The man who ultimately ended up with the papers was the professional thief who was brought in to do the job, and he never knew the motive of the person
 
 [02:50:03] Michael Drosnin:  
-Who ordered it done. So I don't have an answer to that question. I do know the motives of the man who did the job, but I don't know the motive of the man who ordered the job done.
+who ordered it done. So I don't have an answer to that question. I do know the motives of the man who did the job, but I don't know the motive of the man who ordered the job done.
 
 [02:50:16] Art Bell:  
 Of the director.

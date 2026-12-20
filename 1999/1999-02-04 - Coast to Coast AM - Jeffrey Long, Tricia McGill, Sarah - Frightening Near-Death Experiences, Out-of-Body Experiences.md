@@ -256,7 +256,13 @@ Yes.
 And you got thrown sixty feet with just about everything internally ruptured.
 
 [00:25:01] Sarah:  
-Oh, it was bad. Yeah. Yeah.
+Oh, it was bad.
+
+[00:25:02] Art Bell:  
+Yeah?
+
+[00:25:02] Sarah:  
+Yeah.
 
 [00:25:03] Art Bell:  
 So they 911 ambulance comes.
@@ -409,7 +415,13 @@ You- yes.
 Yes, it was coming for me.
 
 [00:30:46] Art Bell:  
-Oh, yes. Did you at all? I mean, I'm sure you just had raw fear, so you didn't have time to intellectualize. But at some point, you must have wondered, Am I dead? Have I gone into another dimension? Have I time slipped? Something or another. Did you think about any of that? In other words, why you were here, where you were, all of that.
+Oh.
+
+[00:30:46] Sarah:  
+Yes.
+
+[00:30:47] Art Bell:  
+Did you at all? I mean, I'm sure you just had raw fear, so you didn't have time to intellectualize. But at some point, you must have wondered, Am I dead? Have I gone into another dimension? Have I time slipped? Something or another. Did you think about any of that? In other words, why you were here, where you were, all of that.
 
 [00:31:13] Sarah:  
 Only before the creature started coming toward me, did I think about anything like that. Once I realized that this was something that was coming toward me and had an intention of dealing with me, there was nothing but terror in my mind. You know, and I was just in awe because I'd never seen anything like this ever, it was so fantastic, so much beyond the realm of anything in ordinary reality, especially because nothing, there was nothing else around it to compare it to. It's just black and this thing.

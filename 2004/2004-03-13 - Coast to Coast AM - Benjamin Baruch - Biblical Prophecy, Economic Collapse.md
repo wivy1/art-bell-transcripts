@@ -1921,13 +1921,7 @@ Prices are going up.
 We have noticed inflation. Yes, we have noticed.
 
 [02:00:46] Benjamin Baruch:  
-Yeah, so this statistical chicanery is occurring in all facets. Take the other measure of inflation, the producer price index. The government refused to release the number the last two months, Art, because they haven't figured out how to cook the books. So they literally will not release the PPI number. Now that's hilarious.
-
-[02:01:10] Art Bell:  
-Did they? Did they?
-
-[02:01:11] Benjamin Baruch:  
-They've got to go back and work on the memo.
+Yeah, so this statistical chicanery is occurring in all facets. Take the other measure of inflation, the producer price index. The government refused to release the number the last two months, Art, because they haven't figured out how to cook the books. So they literally will not release the PPI number. Now that's hilarious. They've got to go back and work on the memo.
 
 [02:01:13] Art Bell:  
 Did they put that in a memo somewhere?

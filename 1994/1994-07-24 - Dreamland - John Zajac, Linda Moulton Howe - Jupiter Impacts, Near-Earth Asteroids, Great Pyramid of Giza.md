@@ -13,7 +13,7 @@ It absolutely is. Good evening, everybody. Sunday evening, another Dreamland. I'
 At any rate, I think you'll find it a fascinating adventure into areas, as the billboarding said, where things are not so neatly or easily put into a box. And now all the way to Philadelphia and Linda Moulton Howe. Well, good evening, Linda. Are you there?
 
 [00:01:24] Linda Moulton Howe:  
-Yes, and, you know, a couple of weeks I talked with Dr. Eugene Shoemaker, one of the co-discoverers of those strings of comet pieces that have been bombarding Jupiter for the last week?
+Yes, and, you know, a couple of weeks I talked with Dr. Eugene Shoemaker, who was one of the co-discoverers of those strings of comet pieces that have been bombarding Jupiter for the last week.
 
 [00:01:38] Art Bell:  
 Shoemaker-Levy 9.

@@ -802,7 +802,7 @@ Now the people may understand why we caught them up on the NASA reversals before
 We go. Just a slight delay here, and here it is. Share a secret with NASA. I know.
 
 [01:18:49] Art Bell:  
-I know. I was. I really have got to hear it now. Give me the forward part of that again. I do. This just seems too incredible.
+I know. I was. I really have got to hear it now. Give me the forward part of that again. I don't know. Okay. This just seems too incredible.
 
 [01:18:57] David John Oates:  
 Yeah, let's do it.

@@ -353,10 +353,10 @@ Yeah, this is in Singapore. Coming back. Yeah. Indonesia doesn't care.
 Yeah, Singapore is really an uptight place. You know, you don't even want to spit on the sidewalk.
 
 [00:33:21] Caller 4 (James):  
-Exactly. But I'll tell you one thing about Indonesia is it was dicey the entire time. So I mean,
+Exactly. But I'll tell you one thing about Indonesia is it was dicey the entire time.
 
 [00:33:31] Art Bell:  
-Your big story here is that
+So, I mean, your big story here is that
 
 [00:33:32] Caller 4 (James):  
 What I was doing was highly illegal.

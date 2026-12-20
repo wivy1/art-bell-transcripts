@@ -1578,4 +1578,4 @@ Good night, my friend.
 Thank you. Good night.
 
 [02:54:21] Art Bell:  
-Take care. See you all tomorrow night, Crystal. As always, with the right words to carry us out of here from the high desert, the green high desert. Good night.
+Take care. See you all tomorrow night. Crystal, as always, with the right words to carry us out of here from the high desert, the green high desert. Good night.

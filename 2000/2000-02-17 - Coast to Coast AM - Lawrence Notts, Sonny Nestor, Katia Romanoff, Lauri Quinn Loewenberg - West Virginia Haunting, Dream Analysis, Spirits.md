@@ -2011,7 +2011,7 @@ Gotcha. All right. Well, anyway, the heck with me. That's enough. I wanted to ge
 [02:02:38] Art Bell:  
 Writes the following about the first hour and a half: The man from West Virginia, this is Darrell, sounds absolutely genuine. I thought he was remarkably calm given the circumstances. There is no projection here; projection does not move beds and distort video images. My advice to him: If he can't get the hell out, I'd get the hell out, liquidate the property, and get a nice little condo in Wheeling. No demons or devils in this one; just good old-fashioned spirits of Indian origin, and they are not happy. And there may be a more complicated way around it. These are my words, but otherwise I agree with Darrell. Oh, here's a neat little capper from Dale in Vancouver, who reminds me of something that I had almost forgotten, but not quite. Dale writes, "Hey, Art, I recall a few months ago, one of your callers was going to conduct an experiment wherein he was going to send you some type of sign in your dreams. Could this be it?" And you know, Dale's right. I remember that call. It was short and sweet, and the guy said, "I'm going to conduct an experiment. You're going to find out in your dreams." I remember that. I do remember that. So, he says, "Forgive me for being vague on details. Perhaps one of your other listeners can provide more detail." You know what? I can do better than that. I can go back in the archives of my programs. Maybe one of you will do it and send me the sound file of that particular call. We don't have the archives up right now. Bad idea. We can go in the network if we can figure out when it was and get a tape of it. So, there you are. And then just one more item as we go back to the ladies. This from Doug in Phoenix. And the ladies are going to just love this. Ladies, have you been seeing the coverage of the tornadoes that have been hitting Georgia and ravaging the southeast in general?
 
-[02:05:08] Unknown Speaker 4:  
+[02:05:08] Unknown Speaker 3:  
 Yeah, yeah.
 
 [02:05:09] Art Bell:  
@@ -2047,7 +2047,7 @@ Bizarre.
 [02:08:25] Art Bell:  
 I know, and there you can't rule out the fact that the sun has a grand effect on our weather, and the sun is doing backflips right now.
 
-[02:08:33] Unknown Speaker 5:  
+[02:08:33] Unknown Speaker 4:  
 Yes.
 
 [02:08:34] Art Bell:  
@@ -2188,7 +2188,7 @@ Katia and Lauri.
 [02:14:43] Caller 2:  
 Doctor Katia. about like psychic dreams. Like I find that I get them frequently, but uncontrollably. And one of the dreams I had was seemed in real time, like actual time. I fell asleep in class.
 
-[02:15:03] Unknown Speaker 6:  
+[02:15:03] Unknown Speaker 5:  
 Huh.
 
 [02:15:04] Caller 2:  
@@ -2659,19 +2659,19 @@ We just told you we did the website. It is brand new and so cool and exciting. Y
 [02:39:31] Art Bell:  
 All right. So as the weekend wears on, probably even in the next few hours, you'll have it cooking, right?
 
-[02:39:36] Unknown Speaker 7:  
+[02:39:36] Unknown Speaker 6:  
 Yes,
 
-[02:39:37] Unknown Speaker 8:  
+[02:39:37] Unknown Speaker 7:  
 yes, yes. It is.
 
 [02:39:38] Art Bell:  
 All right, I'm going to have the two of you on again soon, and I really, really, really thank you for coming on tonight.
 
-[02:39:43] Unknown Speaker 8:  
+[02:39:43] Unknown Speaker 7:  
 Oh, we enjoyed it.
 
-[02:39:44] Unknown Speaker 7:  
+[02:39:44] Unknown Speaker 6:  
 Thank you. It was a lot of fun.
 
 [02:39:46] Art Bell:  
@@ -2839,7 +2839,7 @@ Yeah.
 [02:57:50] Caller 8 (Missing Learjet Tim):  
 Anyways, it was a beautiful summer's day in the middle of the winter, and they had an easy goal. And the guy in charge of the camp decided that it was time to move the camp because it's all about working together and doing what you're told.
 
-[02:58:06] Unknown Speaker 9:  
+[02:58:06] Unknown Speaker 8:  
 Yeah.
 
 [02:58:07] Caller 8 (Missing Learjet Tim):  

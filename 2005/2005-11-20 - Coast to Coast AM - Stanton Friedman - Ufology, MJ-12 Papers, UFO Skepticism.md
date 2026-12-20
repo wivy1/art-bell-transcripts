@@ -1120,13 +1120,7 @@ I don't think so because look, I get big crowds. I've had 2,000 people at a coll
 Oh, sure.
 
 [01:46:35] Stanton Friedman:  
-You know.
-
-[01:46:36] Art Bell:  
-Yeah, it's not -
-
-[01:46:36] Stanton Friedman:  
-Anybody who thinks you're going to convince 100% of the people of anything is wrong.
+You know, anybody who thinks you're going to convince 100% of the people of anything is wrong.
 
 [01:46:40] Art Bell:  
 It's not a bad record.
@@ -2155,16 +2149,16 @@ What do you get?
 It used to be I'd get people asking questions about where do they send the check and stuff like that. Others telling me about their experiences, like the woman who, people who may have bits and pieces of information that I would find useful. Occasionally, I'll get a request to give a lecture. That's rare, but it does happen.
 
 [02:52:39] Art Bell:  
-So you hope for all of that. That's what you want.
+So you hope for all of that? That's what you want?
 
 [02:52:43] Stanton Friedman:  
-Sure, sure. And I, the book. I'd like to see people read the book, so they'll know that the arguments against MJ-12 don't hold up to careful scrutiny.
+Sure, sure. And the book, I'd like to see people read the book, so they'll know that the arguments against MJ-12 don't hold up to careful scrutiny.
 
 [02:52:53] Art Bell:  
 So a reporter like Bernstein or Woodward or whoever, you're looking for somebody like that. And if you had them, Stanton, could you say, "Here it is. It's big enough to make it breaking news on all the networks. It's yours. Go"?
 
 [02:53:10] Stanton Friedman:  
-Yeah, I'd give them all the clues, in less than six months, they could blow the lid off the cosmic Watergate.
+Yeah, I'd give them all the clues. In less than six months, they could blow the lid off the cosmic Watergate.
 
 [02:53:17] Art Bell:  
 Okay, buddy. I want to thank you for being here, and it's always a pleasure. Stanton Friedman. Good night.

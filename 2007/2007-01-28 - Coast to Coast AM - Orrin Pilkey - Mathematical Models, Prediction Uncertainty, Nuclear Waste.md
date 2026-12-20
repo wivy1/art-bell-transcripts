@@ -785,10 +785,10 @@ I don't know. It's not very large. That doesn't help you very much, does it? But
 I know.
 
 [01:34:21] Orrin Pilkey:  
-It's so political. You know, well, you know better than I if you've been involved in it. It's the politics. I think
+It's so political. You know, well, you know better than I if you've been involved in it. It's the politics.
 
 [01:34:27] Art Bell:  
-Actually it was called the Screw Nevada bill.
+I think actually it was called the Screw Nevada bill.
 
 [01:34:30] Orrin Pilkey:  
 Yes, that's correct. Yeah, and that's back in the days when Nevada was very weak, and in the Senate they're no longer weak in the Senate. You know what? If we were going to, if the scientists, I think, if the scientists were going to take charge of this thing, I think we would probably put the radioactive waste into salt in some places in Kansas and in Texas, because salt this the salt deposits that we have there are millions of years old.

@@ -387,7 +387,7 @@ Or it would be their easy reference. Yes. Exactly. Sure.
 [00:35:03] Art Bell:  
 And you're right about the features. When you consider when you consider an ant, those similarities are quite striking. John, hold on just a second. We'll be right back to-
 
-My guest is John Rhodes, and now I'm beginning to make a bit of the connection myself. How about you? I couldn't quite understand the human reptilian connection, but I'm beginning to get there, I think. More.
+My guest is John Rhodes, and now I'm beginning to make a bit of the connection myself. How about you? I couldn't quite understand the human reptilian connection, but I'm beginning to get there, I think. More in a moment.
 
 [00:35:32] John Rhodes:  
 First of all, I started noticing that I believe that they are a species that are off the original trunk or the tree of life, the first genetic creation that took part on this planet. And this may or may not be so, but this is from what I've been able to gather. This is my perspective, and we are further genetic chains or genetic branches off that original trunk.

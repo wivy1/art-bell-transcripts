@@ -989,13 +989,7 @@ Well, it's good to be here, Art. And there is one thing that we can do, which is
 Yes, of course.
 
 [01:32:35] Whitley Strieber:  
-And which my website's newsletter sent out a request to everyone who takes that newsletter this evening to please do so. I have seen the power of prayer in my wife's situation.
-
-[01:32:50] Art Bell:  
-I'm all aware.
-
-[01:32:51] Whitley Strieber:  
-Last fall, and so I know the Coast audience is good at this. So do try. It's not an experiment.
+And which my website's newsletter sent out a request to everyone who takes that newsletter this evening to please do so. I have seen the power of prayer in my wife's situation last fall. And so I know the Coast audience is good at this. So do try. It's not an experiment.
 
 [01:33:01] Art Bell:  
 Right?
@@ -2774,4 +2768,4 @@ Do you is it your opinion, sir, that they won't hold? That New Orleans will end 
 Oh, you know, that's. I really don't know. I've spent a lot of time in New Orleans, and you stand there and you look up at those massive levees that they've built, and those massive gates and everything, and you think, how could the water possibly get that high? But then when you sit and you look at the force that's getting ready to come down on their head in just an hour and a half or two hours from now. Then you start to question. You know, maybe you start second guessing yourself. I just don't really have any kind of an educated opinion of whether it's going to hold or not. It's going to be by the skin of their teeth if it does.
 
 [03:34:57] Art Bell:  
-All right, sir. Thank you. Perhaps that's the appropriate place to end it for tonight. That's five hours of talk. We are now probably an hour, hour and a half, two hours at the most from the largest part of all this occurring. So I want to thank everybody involved tonight for doing what we do best, I think, on talk radio, and that is sort of, I don't know. I guess just let it open and let you talk about what's really happening and what is really happening right now is Katrina. So, God save those who have remained. From the High Desert, I'm Art Bell. As always, it's been an honor to be here. See you in a couple of weeks on a Sunday every now and then. From the High Desert, good night and good luck.
+All right, sir. Thank you. Perhaps that's the appropriate place to end it for tonight. That's five hours of talk. We are now probably an hour, hour and a half, two hours at the most from the largest part of all this occurring. So I want to thank everybody involved tonight for doing what we do best, I think, on talk radio, and that is sort of, I don't know, I guess just let it open and let you talk about what's really happening. And what is really happening right now is Katrina. So, God save those who have remained. From the High Desert, I'm Art Bell. As always, it's been an honor to be here. See you in a couple of weeks on a Sunday every now and then. From the High Desert, good night and good luck.

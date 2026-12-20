@@ -614,7 +614,7 @@ Dannion, Dannion, let me stop you.
 What?
 
 [01:23:13] Art Bell:  
-If I don't, if I don't make calls...
+If I don't take calls...
 
 [01:23:15] Dannion Brinkley:  
 Okay, okay, I'm sorry.

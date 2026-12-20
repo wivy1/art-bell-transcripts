@@ -104,10 +104,10 @@ Right?
 This array of lights is over a mile long, and there was no way, no structure, no residue that they could have been attached to.
 
 [00:10:50] Art Bell:  
-All right. Well, let us discuss what was officially said. Now, the press reports I saw, and I was watching very carefully, as was Peter Davenport, early on the military. Quote: I guess the Air Force at that time said they were flares. In the very beginning, there were reports saying flares. Yes. Well, let me clarify
+All right. Well, let us discuss what was officially said. Now, the press reports I saw, and I was watching very carefully, as was Peter Davenport, early on the military. Quote: I guess the Air Force at that time said they were flares. In the very beginning, there were reports saying flares. Yes.
 
-[00:11:15] Jim Dilettoso:  
-Got a telephone call. Michael Tanner here at our lab got the call. Actually, I've been speaking to the person, the public affairs officer of the National Guard. Yes. She was tired of the press and others accusing her and the National Guard of saying that they had ever said that they were flares.
+[00:11:11] Jim Dilettoso:  
+Well, let me clarify that. Today, I got a telephone call. Michael Tanner here at our lab got the call. Actually, I've been speaking to the person, the public affairs officer of the National Guard. Yes. She was tired of the press and others accusing her and the National Guard of saying that they had ever said that they were flares.
 
 [00:11:37] Art Bell:  
 All right, I got a call too. I've got to tell you, I just I'm going to level with you. Several people have called, yes, including somebody you know, Richard Motzer, I believe it is from State Field Investigator from MUFON.

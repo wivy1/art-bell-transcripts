@@ -1652,10 +1652,10 @@ So the mystery is solved.
 Yes.
 
 [01:28:20] Caller 14 (Mr. Cool):  
-Can I? I know that I'm going to ask a question, Art, and I don't know if I mean I know you've talked about the Ouija board story, and you don't really want to disclose. And so-
+Can I? I know that I'm going to ask a question, Art, and I don't know if I mean I know you've talked about the Ouija board story, and you don't really want to disclose.
 
 [01:28:33] Art Bell:  
-Your mission is to pry out of me something I have absolutely said I will not discuss.
+And so your mission is to pry out of me something I have absolutely said I will not discuss.
 
 [01:28:39] Caller 14 (Mr. Cool):  
 How about this? If I tell you what's circulating on the internet about regarding that Ouija board story, can you tell me if that's true or false? I'll tell you what's being circulated on the internet.

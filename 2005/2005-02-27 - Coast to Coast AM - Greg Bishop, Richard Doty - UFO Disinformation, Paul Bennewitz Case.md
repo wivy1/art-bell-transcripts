@@ -410,10 +410,7 @@ I mean, how are you going to feel? Are you going to accept it when they come to 
 Little chip for me to be able to buy things anywhere.
 
 [00:27:42] Art Bell:  
-Well, that too. Yes.
-
-[00:27:44] Caller 9:  
-Yeah.
+Well, that too. Yes, of course.
 
 [00:27:44] Art Bell:  
 I mean, how are you? How are you going to react? You're going to say-
@@ -819,9 +816,6 @@ On KNYE.
 
 [00:42:46] Art Bell:  
 KNYE. I had to drag it out of you.
-
-[00:42:48] Caller 17:  
-Oh, all right.
 
 [00:42:48] Art Bell:  
 All right. Listen, we don't have a lot of time. What's up?
