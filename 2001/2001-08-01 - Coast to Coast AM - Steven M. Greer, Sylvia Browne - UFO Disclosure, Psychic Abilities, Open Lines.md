@@ -164,7 +164,13 @@ That's right.
 It was obvious that the in fact, I think it was Sam Donaldson or one of the ABC news reporters a few years ago reported the same sort of thing happening over in the Soviet Union.
 
 [00:25:20] Art Bell:  
-With one little difference,
+With one little difference.
+
+[00:25:22] Steven M. Greer:  
+Beg your pardon?
+
+[00:25:23] Art Bell:  
+With one little difference.
 
 [00:25:24] Steven M. Greer:  
 What's that?
