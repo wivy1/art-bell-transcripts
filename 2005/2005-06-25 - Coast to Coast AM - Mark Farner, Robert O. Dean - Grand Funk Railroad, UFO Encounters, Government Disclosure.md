@@ -2177,7 +2177,7 @@ Well, listen, Art. I've seen so damn much in my life that I would never say Yahw
 You got it. All right, Robert. First-time caller line. You're on the air with Robert Dean. Good morning.
 
 [02:04:00] Caller 5 (Average Caller):  
-How you doing, gentlemen?
+How are you doing, gentlemen?
 
 [02:04:01] Art Bell:  
 Oh, quite well.

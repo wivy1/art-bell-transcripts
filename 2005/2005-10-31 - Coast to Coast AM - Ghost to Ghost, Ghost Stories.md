@@ -1474,7 +1474,7 @@ Just see right through. You know, I've heard that term "shadow people" for all t
 Well, I was almost going to jump to that myself. Anyway, did this all end, or how did it?
 
 [01:25:45] Caller 16 (Murray):  
-No, you know, did I mention that they were wearing period clothes? It was evident to us that.
+No, you know, did I mention that they were wearing period clothes? It was evident to us that...
 
 [01:25:50] Art Bell:  
 Oh no, you did not mention that.
