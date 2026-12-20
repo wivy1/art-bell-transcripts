@@ -67,7 +67,7 @@ Well, Richard, excuse me. I may obviously sound very, very naive here, but I bel
 [00:14:54] Richard C. Hoagland:  
 Well, let me continue with this meeting because at the meeting you and Robert came up because I brought you up very forcefully and very specifically, with Rory Milliken as my witness. And what
 
-[00:15:05] Art Bell:  
+[00:15:05] Graham Hancock:  
 Rory Milliken is the representative of the Canadian government.
 
 [00:15:08] Richard C. Hoagland:  
