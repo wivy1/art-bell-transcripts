@@ -410,8 +410,11 @@ What kind of window, as a matter of interest?
 [00:51:15] Peter Ward:  
 Well, again, we're geologists, and we think in millions of years, but we think that a billion years is a very long time for a planet to be able to have liquid water on its surface.
 
-[00:51:24] Art Bell:  
-We know our planet's already 4.6 billion years in age, and we now have, of course, Mars, which had apparently salty seas chopping their way across the surface of the planet not very long ago geologically.
+[00:51:24] Peter Ward:  
+We know our planet's already 4.6 billion years in age.
+
+[00:51:28] Art Bell:  
+And we now have, of course, Mars, which had apparently salty seas chopping their way across the surface of the planet not very long ago geologically.
 
 [00:51:38] Peter Ward:  
 Well, but then that's almost a case in point, proof of our point. Mars had an ocean, and conditions on Mars are so bad that ocean very quickly left. They may have had a billion years of ocean. They may have had a half billion years of ocean, but not enough.

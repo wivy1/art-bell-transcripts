@@ -185,7 +185,7 @@ Yeah, I did about six years ago. This is an animal that came from a rescue cente
 Why not?
 
 [00:14:05] Teresa Martino:  
-Well, because I think that if unless you've been out in the wilderness a lot yourself, it would be very difficult for you to teach them. There, it isn't that they can just go back and instinctively learn to hunt. That's it's not like that. The set of circumstances behind this particular wolf's release. Her name was Mackenzie, or is Mackenzie, was very difficult. She was second generation removed from the wild, and so her grandparents on both sides were wild, and they were very, you know, she was very very predatory and extremely shy, and that made a big difference for her going back. The thing that was interesting about her release, you know, we all know about synchronicity, but my books and living on the island and this wolf's release were very. There was a lot of things that happened that were synchronistic that made this come about. One is, I didn't have to work really during that time. I didn't have to pay rent. People on the island let me barter for my rent of the land that I live on with the wolves. Huh. That helps a lot. Sure.
+Well, because I think that if unless you've been out in the wilderness a lot yourself, it would be very difficult for you to teach them. There, it isn't that they can just go back and instinctively learn to hunt. That's it's not like that. The set of circumstances behind this particular wolf's release. Her name was McKenzie, or is McKenzie, was very difficult. She was second generation removed from the wild, and so her grandparents on both sides were wild, and they were very, you know, she was very very predatory and extremely shy, and that made a big difference for her going back. The thing that was interesting about her release, you know, we all know about synchronicity, but my books and living on the island and this wolf's release were very. There was a lot of things that happened that were synchronistic that made this come about. One is, I didn't have to work really during that time. I didn't have to pay rent. People on the island let me barter for my rent of the land that I live on with the wolves. Huh. That helps a lot. Sure.
 
 [00:15:17] Art Bell:  
 So you had free time.
@@ -209,7 +209,7 @@ It took it one year.
 One year. One year. How in the world do you teach? Now I saw Born Free, and that was in its own way similar to what you did.
 
 [00:16:19] Teresa Martino:  
-Yeah, very much so. Mackenzie started hunting small rodents around my cabin very, very early, and she actually followed my old dog Beanie around after small mice and stuff, and I fed her roadkill because I didn't want her to get a taste of domestic food. So she ate roadkill deer that we picked up on the island. And then what I started doing was taking her up with me into the wilderness areas and taking her to places where she would encounter the various game that she would normally encounter in the wild.
+Yeah, very much so. McKenzie started hunting small rodents around my cabin very, very early, and she actually followed my old dog Beanie around after small mice and stuff, and I fed her roadkill because I didn't want her to get a taste of domestic food. So she ate roadkill deer that we picked up on the island. And then what I started doing was taking her up with me into the wilderness areas and taking her to places where she would encounter the various game that she would normally encounter in the wild.
 
 [00:16:59] Art Bell:  
 One day at a time, or were you gone for long periods? Or
@@ -275,7 +275,7 @@ This is my territory. That's yours. You stay put. Really? Over here. Yeah, wolve
 Is it? Can you actually begin to discern what they are saying?
 
 [00:22:57] Teresa Martino:  
-Yeah, I was really able to do that with Mackenzie, but and with the different tapes, I went down on book tour down in California and I didn't bring my normal wolf tape I use because usually play a wolf tape before I speak. And the tape that I found at a little music shop had some wolves on it that were really sad, and the tape that I had had two wolves on it that were talking to each other across a valley, and so that really changed it for me to do the reading because these this one wolf that was howling on this tape that I got down California was really very very sad and lonely, wondering where his family was, and these wolves that are on my tape were quite kind of conversational almost, talking to each other across a valley.
+Yeah, I was really able to do that with McKenzie, but and with the different tapes, I went down on book tour down in California and I didn't bring my normal wolf tape I use because usually play a wolf tape before I speak. And the tape that I found at a little music shop had some wolves on it that were really sad, and the tape that I had had two wolves on it that were talking to each other across a valley, and so that really changed it for me to do the reading because these this one wolf that was howling on this tape that I got down California was really very very sad and lonely, wondering where his family was, and these wolves that are on my tape were quite kind of conversational almost, talking to each other across a valley.
 
 [00:23:44] Art Bell:  
 Why are wolves in trouble?
@@ -305,7 +305,7 @@ Marking it, and they're great travelers. They'll travel all around on that parti
 And so, a wolf would a wolf ever cross intentionally into another's territory?
 
 [00:24:39] Teresa Martino:  
-They really try not to do that, and that was the thing that was very difficult about putting Mackenzie back is she had to be in an area where there were a few wolves, so she would be able to finally find a pack. But she couldn't be in an area where there were a lot of wolves because they would think she was an interloper. Sure. She would have trouble going back with them.
+They really try not to do that, and that was the thing that was very difficult about putting McKenzie back is she had to be in an area where there were a few wolves, so she would be able to finally find a pack. But she couldn't be in an area where there were a lot of wolves because they would think she was an interloper. Sure. She would have trouble going back with them.
 
 [00:24:59] Art Bell:  
 So how did you do that?
@@ -386,7 +386,7 @@ And that was what made it very hard to give her the choice to go back. But you k
 Why did you decide to even try it?
 
 [00:28:32] Teresa Martino:  
-There was something about her that just seemed to me that she really needed to try it, and there was also something to me. Mackenzie's journey represented something about myself going back to about reclaiming. You know, there is something about humanity that's kind of like we've made ourselves orphans from the land, like we've separated ourselves from the land. We're all orphans.
+There was something about her that just seemed to me that she really needed to try it, and there was also something to me. McKenzie's journey represented something about myself going back to about reclaiming. You know, there is something about humanity that's kind of like we've made ourselves orphans from the land, like we've separated ourselves from the land. We're all orphans.
 
 [00:28:57] Art Bell:  
 Oh, I know.
@@ -422,7 +422,7 @@ Yeah.
 That was the right thing for her.
 
 [00:30:32] Teresa Martino:  
-And I think she also was an analogy about us. If Mackenzie couldn't return to the wild, I think that somehow in my mind I felt that we couldn't either. That we couldn't go back either. That we couldn't fix what was going on in the world.
+And I think she also was an analogy about us. If McKenzie couldn't return to the wild, I think that somehow in my mind I felt that we couldn't either. That we couldn't go back either. That we couldn't fix what was going on in the world.
 
 [00:30:47] Art Bell:  
 That it had gone too far.
@@ -440,16 +440,16 @@ Well, what I started doing the buck was totally he didn't we didn't affect him. 
 Really?
 
 [00:31:11] Teresa Martino:  
-Well, he recognized that we were very little threat to him. You know, she was half grown and I was a human being with nothing. You know, unarmed. And so I started stalking him, and that created enough in Mackenzie to get her to chase him, which is what I really wanted her to do is to chase, but in the beginning, you know, she didn't take deer. She took small animals. You know, she took, you know, little animals, rabbits and things.
+Well, he recognized that we were very little threat to him. You know, she was half grown and I was a human being with nothing. You know, unarmed. And so I started stalking him, and that created enough in McKenzie to get her to chase him, which is what I really wanted her to do is to chase, but in the beginning, you know, she didn't take deer. She took small animals. You know, she took, you know, little animals, rabbits and things.
 
 [00:31:41] Art Bell:  
-Yeah. So finally, Mackenzie took after this buck. Mm-hmm.
+Yeah. So finally, McKenzie took after this buck. Mm-hmm.
 
 [00:31:44] Teresa Martino:  
 And she chased him, and that was the beginning of her realizing that the animals that I was bringing back to her were the proper food for her to eat. These deer.
 
 [00:31:57] Art Bell:  
-Mm-hmm. Did you feel Mackenzie begin to pull away from you as the process continued, or did that bond remain as the wildness returned?
+Mm-hmm. Did you feel McKenzie begin to pull away from you as the process continued, or did that bond remain as the wildness returned?
 
 [00:32:11] Teresa Martino:  
 Well, even now I feel the bond. I mean, I feel that there's a connection to her, and you have to realize that I went back up there several times after the release. And she did actually; she went back successfully. She did mate. She did have cubs.
@@ -458,7 +458,7 @@ Well, even now I feel the bond. I mean, I feel that there's a connection to her,
 Wow!
 
 [00:32:27] Teresa Martino:  
-And so I went back over a period of two years to check on her, and she actually met me. There was a certain area in the fall that I would come to, and she would be there. And I think pulling away is a good way of putting it. She pulled away the way a child pulls away when she grows up, and an adult. My mother has a saying that I think is really good. A parent's job is to teach the child to live without the parent, and you know to survive. And that was Mackenzie knew that you wasn't a pet. She was an adult wolf with you know a life of her own and a nation of her own.
+And so I went back over a period of two years to check on her, and she actually met me. There was a certain area in the fall that I would come to, and she would be there. And I think pulling away is a good way of putting it. She pulled away the way a child pulls away when she grows up, and an adult. My mother has a saying that I think is really good. A parent's job is to teach the child to live without the parent, and you know to survive. And that was McKenzie knew that, you know, she wasn't a pet. She was an adult wolf with you know a life of her own and a nation of her own.
 
 [00:33:06] Art Bell:  
 Let me ask you about you. Another part of the back of your book says, "On the paths through the woods, hunting with the wolves, another me walks. My hair grows longer. I do not tie it up. The blackberry bushes take hairs from me that I suppose the birds will use later. Walking slowly and watching carefully, I think of the deer and their narrow slotted hooves. Step, pause, step, breathe, look. Don't slap at the twigs that grab and poke. Stroke them aside, and soon they dance with my movements and gracefully let me pass. The little wolf does these things naturally." So I guess that's your way of saying that as you were out there, you began to take on a certain wildness yourself.
@@ -512,7 +512,7 @@ Well, not many people are willing or able to be fair to them. I mean, yeah, if y
 Toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [00:39:37] Art Bell:  
-Certainly, as my guest is T. Martino, Teresa Martino. Her book is The Wolf, the Woman, the Wilderness. And it is the story of the return to wilderness of a wolf, and I guess a woman too, because Teresa is doing roughly the opposite of what I've been doing. I've been trying to tame a wild animal, and she took a wild animal that wasn't quite wild and reintroduced it to the wild. It's a small, time-consuming, incremental, incredibly delicate thing to do. It's quite a story. We'll get back to hers in a moment.  There are many, many, many wonderful pictures in Teresa's book. But there is one toward the very beginning of Mackenzie that is absolutely a classic. Teresa, welcome back.
+Certainly, as my guest is T. Martino, Teresa Martino. Her book is The Wolf, the Woman, the Wilderness. And it is the story of the return to wilderness of a wolf, and I guess a woman too, because Teresa is doing roughly the opposite of what I've been doing. I've been trying to tame a wild animal, and she took a wild animal that wasn't quite wild and reintroduced it to the wild. It's a small, time-consuming, incremental, incredibly delicate thing to do. It's quite a story. We'll get back to hers in a moment.  There are many, many, many wonderful pictures in Teresa's book. But there is one toward the very beginning of McKenzie that is absolutely a classic. Teresa, welcome back.
 
 [00:40:44] Teresa Martino:  
 Thanks.
@@ -584,7 +584,7 @@ A year.
 I really started taking her out around four months. She was already hunting rodents around the cabin and in the woods by my house. But you know, obviously she couldn't go back on the island, and so then I started taking her out at four months.
 
 [00:44:56] Art Bell:  
-And when did the final moments with Mackenzie come? In other words, that moment when Mackenzie left you.
+And when did the final moments with McKenzie come? In other words, that moment when McKenzie left you.
 
 [00:45:06] Teresa Martino:  
 Well, you have to read the book. No. Anyway, she. What happened is I never knew exactly when she would go back. You know, I had to keep trying to take her out and take her out. And the final release, I had kind of an idea when it would be, and I wanted it to be in the spring when the young animals are born because they're much easier to catch.
@@ -665,7 +665,7 @@ It could be tough. They're actually they're much more into gesture, and they'll 
 Yes, I know.
 
 [00:50:33] Teresa Martino:  
-And with wolves or with any animal or with any person, that's just a you know it's a criminal thing. It's very bad. When that happens to a wolf, they can get you know very fouled up, and I those animals can be tough to deal with. They can be potentially dangerous to deal with. Mackenzie got angry with me one time, and her she had was eating a rabbit, and I was standing I guess too close, and she was very young and ambitious at that period of time. And she saw me staring at the rabbit, and she ran up to me, and grabbed my hands in her mouth. And their back teeth-not their fangs, but their back teeth-are like shears. They're very, very sharp. And she just mouths my hands and growls. Didn't clamp, but just mouths, and I just held still. And then she let go and ran back to her rabbit.
+And with wolves or with any animal or with any person, that's just a you know it's a criminal thing. It's very bad. When that happens to a wolf, they can get you know very fouled up, and I those animals can be tough to deal with. They can be potentially dangerous to deal with. McKenzie got angry with me one time, and her she had was eating a rabbit, and I was standing I guess too close, and she was very young and ambitious at that period of time. And she saw me staring at the rabbit, and she ran up to me, and grabbed my hands in her mouth. And their back teeth-not their fangs, but their back teeth-are like shears. They're very, very sharp. And she just mouths my hands and growls. Didn't clamp, but just mouths, and I just held still. And then she let go and ran back to her rabbit.
 
 [00:51:23] Art Bell:  
 That was like a warning.
@@ -968,7 +968,7 @@ Oh. Well, I just want to say, how many wolves do you have? Because I've just bee
 I have a half wolves. I have one that's a half-bred and two wolves.
 
 [01:08:17] Art Bell:  
-And she took one wolf back to the wilderness over a period of about a year. She reintroduced this wolf named Mackenzie back to the wilderness, and she actually went with this wolf day by day to reintroduce it to being a wolf.
+And she took one wolf back to the wilderness over a period of about a year. She reintroduced this wolf named McKenzie back to the wilderness, and she actually went with this wolf day by day to reintroduce it to being a wolf.
 
 [01:08:38] Caller 4 (Colin):  
 Well, that would be kind of sad for me doing that.
@@ -1028,7 +1028,7 @@ Do you think that man is of the natural world, or do you think that we are separ
 I think that's a very good question.
 
 [01:10:37] Teresa Martino:  
-It is a good question. I think we are absolutely part of the natural world. And let me read this to you because this-I'm just looking at it. Just happened to be in the book. "Far from the wilderness, or maybe closer than you think. Listen to the blood in your veins. You belong to the earth. You are wild. Mackenzie, the gray one, gives you a gift. She gives you her name, and she asks you, hunting with piercing yellow eyes. Do you know your relatives? Look for me in the north. I still go to the mountains. I have family there, and so do we all. The wolf people teach us to hunt and care for our kin. The singing people guard the game to keep them strong. Our teachers and partners, the guides and the guardians, call us. We are invited back to Coyote's campfire to belong again, to sit on our mother's lap and be natives of the land."
+It is a good question. I think we are absolutely part of the natural world. And let me read this to you because this-I'm just looking at it. Just happened to be in the book. "Far from the wilderness, or maybe closer than you think. Listen to the blood in your veins. You belong to the earth. You are wild. McKenzie, the gray one, gives you a gift. She gives you her name, and she asks you, hunting with piercing yellow eyes. Do you know your relatives? Look for me in the north. I still go to the mountains. I have family there, and so do we all. The wolf people teach us to hunt and care for our kin. The singing people guard the game to keep them strong. Our teachers and partners, the guides and the guardians, call us. We are invited back to Coyote's campfire to belong again, to sit on our mother's lap and be natives of the land."
 
 [01:11:28] Art Bell:  
 How do you think that our instinctual wildness and we were once certainly wild manifests itself today? It's pretty well suppressed. We're civilized, supposedly. But there are little feelings of wildness occasionally, and I can only imagine as you went back into the wilderness to spend a year, you really began to get in touch with it. What did that feel like?
@@ -1085,7 +1085,7 @@ Huh. All right, are wolves, Teresa, nocturnal?
 Yeah, most of the time they are.
 
 [01:15:13] Art Bell:  
-So then, when you took Mackenzie back to the wild, were you? Did you basically become nocturnal?
+So then, when you took McKenzie back to the wild, were you? Did you basically become nocturnal?
 
 [01:15:21] Teresa Martino:  
 I pretty much had to, and then you know we tried to kind of compromise of going out real early in the morning and then at dusk. Sure. But you know they can get up and hunt any time. You know if they get hungry, there are some that it just depends on the family group what they're used to and what they want to do. But for the most part, they're quite active at night.

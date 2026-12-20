@@ -103,7 +103,7 @@ Yes.
 Is not so easy. Very high voltage, very high current will kill you quite quickly if it if it gets you. But there is no reasonable way. Well, there's a reasonable way to get it, but not store it. That's the problem.
 
 [00:12:19] Caller 2 (Benjamin):  
-All right. Well, you know, driving by all those, all wind turbines that you see them putting out there in the Midwest out there.
+All right. Well, you know, driving by all those wind turbines that you see them putting out there in the Midwest out there.
 
 [00:12:30] Art Bell:  
 Yes.
@@ -124,7 +124,7 @@ On wood. Now there is a theory that having this many towers and they're all grou
 Hey, this is Dojo. Dojo. I wanted to ask. Yeah, how you doing? I wanted to ask a question. What is your belief on? Like, what is your take as far as like if we were to discover life out there? Would it change people's belief on this planet? Like, it would like shatter the beliefs of people.
 
 [00:18:38] Art Bell:  
-I guess it would depend on. Well, let me turn it around on you. If we suddenly discovered aliens, and there was we simply had discovered that there is life elsewhere, would that bother you?
+I guess it would depend on. Well, let me turn it around on you. If we suddenly discovered aliens, and we simply had discovered that there is life elsewhere, would that bother you?
 
 [00:18:56] Caller 3 (Dojo):  
 No, I think somebody had to create them. So I mean,
@@ -169,7 +169,7 @@ Thank you.
 How you doing, Larry?
 
 [00:20:18] Caller 4 (Larry):  
-Good. I've been a long time listener, and this is my first time I've ever been able to get through to you. And I have a special request that of a guest that I would like you to interview and have on your show.
+Good. I've been a long time listener, and this is my first time I've ever been able to get through to you. And I have a special request of a guest that I would like you to interview and have on your show.
 
 [00:20:30] Art Bell:  
 Well, Paul Bowman, my producer, is surely listening right now. It's his job.
@@ -376,7 +376,7 @@ I'll see what I can find out for you, buddy.
 Okay.
 
 [00:31:19] Art Bell:  
-All right. Thank you very much. Right. Bye bye. See you. See. This is why we keep the language clean here. Quick demo on why. Dallas Thompson. Dallas Thompson. That name really isn't ringing a bell. The hole in the earth, actually, up way up north, is vaguely familiar. Flying a helicopter into it, not. Dark Matter. You're on the air. Hello.
+All right. Thank you very much. Right. Bye bye. See you. See. This is why we keep the language clean here. Quick demo on why. Dallas Thompson. Dallas Thompson. That name really isn't ringing a bell. The hole in the earth, actually, way up north, is vaguely familiar. Flying a helicopter into it, not. Dark Matter. You're on the air. Hello.
 
 [00:31:56] Caller 8 (Scott):  
 Hey, how you doing?
@@ -478,7 +478,7 @@ And seems to indicate that it might not be at all. So,
 See, there it
 
 [00:40:43] Caller 10:  
-Just be kind of, yeah, just kind of interesting. And I'd also like to hear some stuff about what the Catholics have been saying about the aliens and their all their work that they've done with astronomy.
+Just be kind of, yeah, just kind of interesting. And I'd also like to hear some stuff about what the Catholics have been saying about the aliens and all their work that they've done with astronomy.
 
 [00:41:00] Art Bell:  
 The Catholics have been very open. Actually, a lot of cardinals have had things to say, bishops about the possibility of aliens. I must say, if I could time travel, I would surely. My visit would be, I guess to the birth of Christ. I would. I'm not a particularly, as you all know, religious guy. I'm just not. But given a choice of places to go, that's where I'd go. I would want to see it with my own eyes, wouldn't you? The whole thing, follow it for as long as I could. Right on through the early years, and as he became a carpenter, and see it for myself, witness some of the miracles. Wouldn't that be something? Dark Matter, you're on the air. Hello.
@@ -813,7 +813,7 @@ Yes, that was so gracious.
 And I guess thanks for the ride, and I'm listening again.
 
 [00:59:07] Art Bell:  
-All right, take care, my friend. Thank you. It is amazing, isn't it, how one site gets around to the degree that site does, BellGab. I mean, they come and go. Sites rise. You know, these chat sites, sites that talk about things like this program and programs like it, or that discuss similar things, would be a better way to phrase it. It's an amazing age we live in today. On Twitter, I'm Art Bell 51. On Facebook, well, I'm just me. But you have to be on these things today. Although I admit to enjoying it. You know, I've got an iPhone 5 strapped right here to my hip, and it's a world that's kind of lot of fun, you know. For a techie, it's a lot of fun. I made a request during the break for a special line, and we do have a couple, frankly, but we can't give them out because they'd be abused, and we need them for, well, you know, guests, things like that. So those numbers we can't give out, but we can probably request and get another line. And I hereby make that request. So far, SiriusXM has virtually done everything I've asked for. Now I'm asking for a special line so that in the future, if we want time travelers only, if we want overseas callers only, we'll get it, and we can do that by having a special line for nothing else but that. So tonight's show proves that we need that, and I think that should be enough. What do you think? Here we go. Dark Matter, you're on the air. Hi.
+All right, take care, my friend. Thank you. It is amazing, isn't it, how one site gets around to the degree that site does, BellGab. I mean, they come and go. Sites rise. You know, these chat sites, sites that talk about things like this program and programs like it, or that discuss similar things, would be a better way to phrase it. It's an amazing age we live in today. On Twitter, I'm Art Bell 51. On Facebook, well, I'm just me. But you have to be on these things today. Although I admit to enjoying it. You know, I've got an iPhone 5 strapped right here to my hip, and it's a world that's kind of a lot of fun, you know. For a techie, it's a lot of fun. I made a request during the break for a special line, and we do have a couple, frankly, but we can't give them out because they'd be abused, and we need them for, well, you know, guests, things like that. So those numbers we can't give out, but we can probably request and get another line. And I hereby make that request. So far, SiriusXM has virtually done everything I've asked for. Now I'm asking for a special line so that in the future, if we want time travelers only, if we want overseas callers only, we'll get it, and we can do that by having a special line for nothing else but that. So tonight's show proves that we need that, and I think that should be enough. What do you think? Here we go. Dark Matter, you're on the air. Hi.
 
 [01:01:02] Caller 18:  
 Hey, Art.
@@ -939,13 +939,13 @@ Yeah, but boy, that guy's nose must have been growing. So I tell you, it was jus
 Yes.
 
 [01:07:18] Caller 19 (John):  
-I'm a pilot, and I'm building an airplane, and what I plan to do is I plan to break the absolute world's record for doing outside loops. Now my only problem is I had been sick for the last seven years. I've had like MRSA seven times. I've had like six or seven back operations. I became diabetic. That I had to sell my the airplane I had then, you know. But I became non-diabetic. You know, I lost weight and I took got off some medications I was taking. And my problem is I need like oh I don't know $25,000 or so to get this sucker finished.
+I'm a pilot, and I'm building an airplane, and what I plan to do is I plan to break the absolute world's record for doing outside loops. Now my only problem is I had been sick for the last seven years. I've had like MRSA seven times. I've had like six or seven back operations. I became diabetic. That I had to sell the airplane I had then, you know. But I became non-diabetic. You know, I lost weight and I took got off some medications I was taking. And my problem is I need like oh I don't know $25,000 or so to get this sucker finished.
 
 [01:07:56] Unknown Speaker 3:  
 Huh.
 
 [01:07:57] Caller 19 (John):  
-And I it's like I have no idea how I'm going to come up with this money, especially now with you know the government going broke. Geez, you know I was even hoping maybe you know talk to somebody about getting a grant or something. But you do you have any idea how one could get an airplane finished in this world right now?
+And I it's like I have no idea how I'm going to come up with this money, especially now with you know the government going broke. Geez, you know I was even hoping maybe you know talk to somebody about getting a grant or something. But do you have any idea how one could get an airplane finished in this world right now?
 
 [01:08:19] Art Bell:  
 No.
@@ -1044,10 +1044,10 @@ Listen, I've heard. I've heard. Maybe you can tell me. I've heard there's going 
 Yeah, they did that back in I believe Reagan days too. But I think it was some guy just kind of barking up a tree and hoping to have some followers. There might be a few hundred, but I doubt it's going to be a big jam like they participate. I mean, the price of fuel, the price of a truck. I can't afford to take a day off, you know, as it is. So why would you want to do that?
 
 [01:12:46] Art Bell:  
-I know that you guys were getting the hell squeezed out of you, and it was just getting rougher and rougher and rougher. So you're saying you got to you have to be in that truck working it virtually every day,
+I know that you guys were getting the hell squeezed out of you, and it was just getting rougher and rougher and rougher. So you're saying you have to be in that truck working it virtually every day,
 
 [01:12:58] Caller 20 (Bill):  
-Right? With the new hours of regulations they just passed this last year, is outrageous. I mean, they're forcing now. I'm you know we're only allowed to work 14 hours in a day. We're only allowed to drive 11, and anywhere any in a consistent 8-hour period, I have to take a 30-minute break. I'm forced to do that, and a 34-hour out would give me a 70-hour clock again because we work as a 70 and eight hour clock with the company I work for, and I'm only allowed to do one of those every 168 hours, which is very tough.
+Right? With the new hours of regulations they just passed this last year, is outrageous. I mean, they're forcing now. You know we're only allowed to work 14 hours in a day. We're only allowed to drive 11, and anywhere in a consistent 8-hour period, I have to take a 30-minute break. I'm forced to do that, and a 34-hour out would give me a 70-hour clock again because we work as a 70 and eight hour clock with the company I work for, and I'm only allowed to do one of those every 168 hours, which is very tough.
 
 [01:13:35] Art Bell:  
 I've got a question. I've got a question. In the old days, people used to bend the regulations. Truckers, you know, would make up one log and make up another log and stuff like that. Is that still going on?
@@ -1194,7 +1194,7 @@ Sure, I'd have Ed Dames back on.
 Yeah, he's pretty good.
 
 [01:21:15] Art Bell:  
-Sure, he is, and and you know what? You have to imagine that what he talks about, this kill shot that he talks about, everybody says, "Ah, such baloney," because it's never happened. Well, you know what? Some things just don't come true. For example, in this lifetime, in other words, what he's seeing may yet come true. It's a central tenet when he remote views; he sees it again and again and again and again. We may not be here to see to say, oh, check it out! Ed's right, we're dead.
+Sure, he is, and you know what? You have to imagine that what he talks about, this kill shot that he talks about, everybody says, "Ah, such baloney," because it's never happened. Well, you know what? Some things just don't come true. For example, in this lifetime, in other words, what he's seeing may yet come true. It's a central tenet when he remote views; he sees it again and again and again and again. We may not be here to see to say, oh, check it out! Ed's right, we're dead.
 
 [01:21:48] Caller 23:  
 Yeah, yeah, once would be enough. I just want to say welcome back to the air, and now it's sleepless nights again.
@@ -1266,7 +1266,7 @@ Hey, I just wanted to share a personal story of my cat that passed about six yea
 Sure.
 
 [01:27:19] Caller 26 (Jason):  
-So it's just a tidbit, but it's entirely true, and just for people to digest and think think about. But this cat was 20 years old. She was pure white, and I was with her when she was born, and of course there when she died. And she was deaf, completely deaf, couldn't hear anything. And if you, it's just like with people, when a cat's deaf, they have the most unique meow that you can imagine. Well, she did this her whole life, and I would know it if I heard it today. It's something that you couldn't mistake for another cat or for really any other sound. But long story short, we were she was put to sleep just due to old age and things like that. And I came back to my home. She lived with my parents. I was 29 at the time, and we were, of course, sad. She was, you know, very important to the family. But I was just sitting there on the couch with my mother. We were quiet after, you know, just just a two hours after she had been put to sleep, and we were just just sitting there, and it's a small home, but we could look straight through the door into the kitchen, and we heard this sound. It was just like her meow. I mean, it's unmistakable. It couldn't have been a cat outside or any kind of machinery. I've never heard it anything like it since then or before then, just as a random noise. And I heard it, and I just kind of stopped and thought to myself, and I just kind of turned and looked at her, and I said, "You know, that that sounds like Vanilla." And she nodded, and she said, "Yeah, I heard that too." And the state that we were in, we just just kind of acknowledged it, and then just went on. And I'm sure it was in my mind, and I know it was in her mind. So, for me,
+So it's just a tidbit, but it's entirely true, and just for people to digest and think think about. But this cat was 20 years old. She was pure white, and I was with her when she was born, and of course there when she died. And she was deaf, completely deaf, couldn't hear anything. And if you, it's just like with people, when a cat's deaf, they have the most unique meow that you can imagine. Well, she did this her whole life, and I would know it if I heard it today. It's something that you couldn't mistake for another cat or for really any other sound. But long story short, she was put to sleep just due to old age and things like that. And I came back to my home. She lived with my parents. I was 29 at the time, and we were, of course, sad. She was, you know, very important to the family. But I was just sitting there on the couch with my mother. We were quiet after, you know, just just a two hours after she had been put to sleep, and we were just just sitting there, and it's a small home, but we could look straight through the door into the kitchen, and we heard this sound. It was just like her meow. I mean, it's unmistakable. It couldn't have been a cat outside or any kind of machinery. I've never heard it anything like it since then or before then, just as a random noise. And I heard it, and I just kind of stopped and thought to myself, and I just kind of turned and looked at her, and I said, "You know, that that sounds like Vanilla." And she nodded, and she said, "Yeah, I heard that too." And the state that we were in, we just just kind of acknowledged it, and then just went on. And I'm sure it was in my mind, and I know it was in her mind. So, for me,
 
 [01:29:18] Art Bell:  
 I'm with you all the way. I'm with you all the way, my friend. Listen, my Yeti is 22 now, and I don't see how anybody can deny it. Well, if you're not, maybe if you're not an animal person, and I know the Bible doesn't speak of this, but if here's my opinion, if we have souls, and I lean toward yes, we do, and you're an animal person, and you look into the eyes of your cat or your dog, and you don't know there's a soul in there, then there's something wrong with you. They have. If you really examine, if you live with animals, then you know. They virtually have all the aspects that we have. They have love. Oh, they have lots of love. They have anger. They have hatred. They have jealousy. They have on and on and on and on. The sense of possession. Everything you can imagine. No, they can't talk. But if you look into their eyes and you don't know that they have souls, then I don't know about you. That's my belief, for whatever it's worth. Somebody wrote, "Hey Art, how could you not have remembered your OBE?" Well, sure, I had an OBE. It was a very quick one, and it occurred in Paris, France. And my wife at the time and I had gone to Paris on vacation, and maybe that had something to do with it. But I was out of my body, boom, like that. I was in a place suddenly that was the most well. There are not words to describe how joyful and amazing a place it was, and I guess I was so completely in shock that I popped right back into my body, and I immediately woke my wife up and said, "God, I was just out of my body," and I really was. But it was very quick, and I was so shocked that I'm sure that's what popped me right back in again.
@@ -1536,7 +1536,7 @@ Hey, is this Art Bell?
 I'm the only one here.
 
 [01:48:24] Caller 32 (Joey):  
-Okay. Hey, I was. I wanted to thank you. I'm a new listener, and it's awesome getting to hear you every night. So I wanted to ask a question, and I also wanted to make a comment. I remember somebody calling a little earlier about dreams and being able to control their dreams, and I don't really believe that you can control your dreams. I think there's something greater than myself when it comes to dreams. And I wanted to say that it's kind of a hard for me to say this on the air, but I'm a recovering alcoholic, and for the past 15 years, whenever I would dream about drinking, whenever alcohol would be in my dreams, I would either be chasing the drink, I would be drinking the drink, or I'd be running from something bad that happened from that from drinking. And that would be a constant thing that would happen to me. And anyways, during I'm kind of a new person in recovery, and something amazing happened to me last week. I had a dream, and you know my friends were all drinking and having a good time, and it was for the first time in my life, real in my dream, it did not faze me. I didn't want it. It was nonchalant being my dream, and I woke up, you know, just amazed that that's not that that hadn't occurred. And I guess what I just want, I guess it's like a testimony. I guess that you know I think only good and evil control your dreams, and I believe something good is working in my life.
+Okay. Hey, I was. I wanted to thank you. I'm a new listener, and it's awesome getting to hear you every night. So I wanted to ask a question, and I also wanted to make a comment. I remember somebody calling a little earlier about dreams and being able to control their dreams, and I don't really believe that you can control your dreams. I think there's something greater than myself when it comes to dreams. And I wanted to say that it's kind of hard for me to say this on the air, but I'm a recovering alcoholic, and for the past 15 years, whenever I would dream about drinking, whenever alcohol would be in my dreams, I would either be chasing the drink, I would be drinking the drink, or I'd be running from something bad that happened from that from drinking. And that would be a constant thing that would happen to me. And anyways, I'm kind of a new person in recovery, and something amazing happened to me last week. I had a dream, and you know my friends were all drinking and having a good time, and it was for the first time in my life, real in my dream, it did not faze me. I didn't want it. It was nonchalant being my dream, and I woke up, you know, just amazed that that's not that that hadn't occurred. And I guess what I just want, I guess it's like a testimony. I guess that you know I think only good and evil control your dreams, and I believe something good is working in my life.
 
 [01:50:19] Art Bell:  
 Well, maybe, maybe, sir, your dream was an actual break point for you. In other words, if you had that dream and alcohol was involved, and you were not drawn to it as you always have been in the past, that could be a true turning point, I would think, in your life. And it could be-I don't want to diminish, you know, the dream in any way-but it could be a wonderful sign for you that you have mentally turned the corner. I don't know. That's just a you know a wag, which some people refer to as a wild ass guess. Hello there, on Dark Matter, you have achieved the air.
@@ -2314,7 +2314,7 @@ I have been waiting for years to thank you.
 For a minute there, I thought you were Edna.
 
 [02:45:40] Caller 49 (Shirley):  
-No, I'm sorry. Everybody says I'm everybody else, but last I checked, my name is Shirley. I'm a truck driver, and back in '89, when you was still back on AM radio, and I had to hunt from station to station. Right. Well, I was in Ohio. It's 55 mile an hour speed limit for trucks. I had lost you, and I was trying to find you. And I looked in my mirror, and blue, blue, blue. I got pulled over. The cop says, "What were you doing?" I said, "I lost Art Bell. I'm trying to listen to him." He says, "Oh my God, my grandmother loves you." And he says, "Come back to my squad car, and we'll find him." So we went back to the squad car, and he found the. Then gave me the channel to look for, and he. I said, "Okay, well, give me the ticket." He says, "I can't give you a ticket." He says, "My grandmother would kill me if I got a little man in trouble."
+No, I'm sorry. Everybody says I'm everybody else, but last I checked, my name is Shirley. I'm a truck driver, and back in '89, when you was still back on AM radio, and I had to hunt from station to station. Right. Well, I was in Ohio. It's 55 mile an hour speed limit for trucks. I had lost you, and I was trying to find you. And I looked in my mirror, and blue, blue, blue. I got pulled over. The cop says, "What were you doing?" I said, "I lost Art Bell. I'm trying to listen to him." He says, "Oh my God, my grandmother loves you." And he says, "Come back to my squad car, and we'll find him." So we went back to the squad car, and he found the. Then gave me the channel to look for, and I said, "Okay, well, give me the ticket." He says, "I can't give you a ticket." He says, "My grandmother would kill me if I got a little man in trouble."
 
 [02:46:39] Art Bell:  
 That's funny.
@@ -2353,7 +2353,7 @@ I'm glad to hear it. My name is Kristen, and I'm calling from. I don't even know
 All right, watch your speed.
 
 [02:50:00] Caller 50 (Kristen):  
-Yeah, Gordon Lightfoot, baby. It's all right. That was a good one. I'm with you on the music. Hey, I was calling to. I wanted to share an experience that my husband and I had, and get your take on it. Yeah, this happened about a year and a half ago, and there's excuse me, out in San Bernardino County, there's a place where we go, and it's in the mountains. There we gather medicine, or you know, gather some things that we need for ceremonial purposes. And on the road where we go to do this, the layout of the land is kind of significant. So let me explain it to you briefly. It's a wide open road, and it's dead end at one. You can see in either direction from the hill. You take a dirt road like a T shaped to go up. We walk up this dirt path up the hill to where we go to gather this stuff, and I'm we're up there picking the medicine, and my husband and the dog are on one side. I'm on the other side, and my bag gets full, and so I go back down the dirt road down to where our van is parked on the main street. And just before I get there, and mind you, you can see in either direction.
+Yeah, Gordon Lightfoot, baby. It's all right. That was a good one. I'm with you on the music. Hey, I was calling to. I wanted to share an experience that my husband and I had, and get your take on it. Yeah, this happened about a year and a half ago, and there's excuse me, out in San Bernardino County, there's a place where we go, and it's in the mountains. There we gather medicine, or you know, gather some things that we need for ceremonial purposes. And on the road where we go to do this, the layout of the land is kind of significant. So let me explain it to you briefly. It's a wide open road, and it's a dead end at one. You can see in either direction from the hill. You take a dirt road like a T shaped to go up. We walk up this dirt path up the hill to where we go to gather this stuff, and I'm we're up there picking the medicine, and my husband and the dog are on one side. I'm on the other side, and my bag gets full, and so I go back down the dirt road down to where our van is parked on the main street. And just before I get there, and mind you, you can see in either direction.
 
 [02:51:26] Art Bell:  
 Right, where'd you go? Oh, oh, what a shame. We lost her. That's the nature of cell phones. I'm sorry to say.
@@ -2446,7 +2446,7 @@ I was curious. Do you think you'd ever do another show on the feral humans?
 Oh, sure. That was a fascinating topic.
 
 [02:55:00] Caller 52 (Ron):  
-Oh, I've never heard another show on it. That was had to be back in what the late '90s, maybe something like that.
+Oh, I've never heard another show on it. That had to be back in what the late '90s, maybe something like that.
 
 [02:55:06] Art Bell:  
 That's right. And you know the reason I did it, I found somebody because there was a movie about feral humans, and I found it really fascinating that in this even this modern day and age, actually, America is a lot bigger than you think it is. There's a lot of wild areas. Could a feral human exist? Yes, they could, and they have.
