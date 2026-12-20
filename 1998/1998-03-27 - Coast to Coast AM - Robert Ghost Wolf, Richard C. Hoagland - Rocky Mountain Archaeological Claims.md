@@ -118,7 +118,7 @@ Oh, hi, Art. This is Wayne. No, I am calling from Honolulu. I was wondering next
 He is going to be on later tonight.
 
 [00:23:45] Caller 4 (Wayne):  
-Yeah. Oh, yes. Oh, yeah. Oh, could you ask him that if those Navy submarine experiments could fall in line with hyperdimensional earth physics? Because there was an earthquake, you know, in Antarctica just a few days
+Yeah. Oh, yes. Oh, yeah. Oh, could you ask him that if those Navy submarine experiments could fall in line with hyperdimensional earth physics? Because there was an earthquake, you know, in Antarctica just a few days after that.
 
 [00:24:00] Art Bell:  
 You know what? That was a big earthquake. Yeah, and you know it was 7.9 is what I got.

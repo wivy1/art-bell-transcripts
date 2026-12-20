@@ -2102,10 +2102,10 @@ Satan's people. All right, right. I appreciate the call, sir. Thank you very muc
 And what case is that?
 
 [03:11:03] Art Bell:  
-The one I've been making with you for some time now. Well, but the fact that fully 20% of the people believe as that man believes, and trust me, if necessary, that man
+The one I've been making with you for some time now. Well, but the fact that fully 20% of the people believe as that man believes, and trust me, if necessary, that man and others would act.
 
 [03:11:16] Richard C. Hoagland:  
-Awful lot of terrestrial problems where people believe vehemently and fervently, and we proceed anyway. No, I don't think that should be a deterrent.
+Well, there's an awful lot of terrestrial problems where people believe vehemently and fervently, and we proceed anyway. No, I don't think that should be a deterrent.
 
 [03:11:29] Art Bell:  
 I'm not. I'm not saying. Well, maybe I am saying it should be a deterrent.

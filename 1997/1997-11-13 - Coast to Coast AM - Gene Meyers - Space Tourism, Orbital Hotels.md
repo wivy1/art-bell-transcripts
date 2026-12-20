@@ -50,7 +50,7 @@ And it'd be a rigid ring. You'd have two more of these external tanks going thro
 You would have artificial gravity.
 
 [00:12:27] Gene Meyers:  
-Right, you would, and depending on the speed it rotated at, it would probably if it rotated at one rpm, you'd have about half normal gravity. That would be enough to give tourists a sense of something very different and unusual, but it would be enough gravity to let showers and toilets and food preparation stuff
+Right, you would, and depending on the speed it rotated at, it would probably if it rotated at one rpm, you'd have about half normal gravity. That would be enough to give tourists a sense of something very different and unusual, but it would be enough gravity to let showers and toilets and food preparation stuff work.
 
 [00:12:45] Art Bell:  
 Wow!

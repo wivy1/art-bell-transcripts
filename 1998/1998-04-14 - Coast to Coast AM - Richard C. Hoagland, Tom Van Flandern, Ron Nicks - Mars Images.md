@@ -1043,7 +1043,7 @@ Good morning, everybody. All right, two quick notes. One is I have my studio cam
 Yeah, I've seen it, and I concur. And the so-called hill is actually one of the mounds that Dr. McDaniel was talking about. Part of the geometric analysis of these things that are arrayed in this stunning pattern that Horace Crater has calculated can only fit into this geometry like one in two hundred and fifty quadrillion times, or some god-awful number like that. It looks like it's a very eroded, steep pyramid, and just in front of it is this very regular hexagonal feature on the top of, like a pedestal. It's almost like a raised cylinder that is much shorter than it is wide. In other words, we are now looking at the details of the pictures that we've been analyzing for 20 years, and we're seeing ancient, incredible erosion, but we're also seeing patterns that really shouldn't exist on a natural landscape.
 
 [02:06:33] Art Bell:  
-If I were to ask you what I ask Dr. Van Flandern about your guess, and that's all I guess it can be, with regard to the age of these artifacts, Richard, what would you
+If I were to ask you what I asked Dr. Van Flandern about your guess, and that's all I guess it can be, with regard to the age of these artifacts, Richard, what would you say?
 
 [02:06:46] Richard C. Hoagland:  
 There are two processes that are destroying things on Mars. One is wind erosion, you know, sand blasting.
