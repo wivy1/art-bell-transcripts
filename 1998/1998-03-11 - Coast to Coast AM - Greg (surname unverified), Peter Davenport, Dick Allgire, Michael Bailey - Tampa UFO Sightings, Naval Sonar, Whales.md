@@ -380,13 +380,13 @@ Looking east is describing two objects that now they appeared to be coming direc
 Right.
 
 [00:36:46] Peter Davenport:  
-Is a problem. You can't tell whether light's going directly away from you or directly at you.
+Now, parallax is a problem. You can't tell whether light's going directly away from you or directly at you.
 
 [00:36:51] Art Bell:  
-Sure, we know that to be a problem.
+Sure.
 
 [00:36:53] Peter Davenport:  
-However, he and his wife both described and described emphatically how one object suddenly, in a second or less, and he said he thinks it was considerably less than one second, did a right angle turn.
+We know that to be a problem. However, he and his wife both described and described emphatically how one object suddenly, in a second or less, and he said he thinks it was considerably less than one second, did a right angle turn.
 
 [00:37:08] Art Bell:  
 Now, ICBMs don't do that, as far as I know.
@@ -635,7 +635,7 @@ Well, as a matter of fact, a large object can even enter the atmosphere, spend a
 That would be a good one.
 
 [01:03:02] Art Bell:  
-Well, it'd be a big one. I don't know about good.
+Well, I don't know. It would be a big one. I don't know about good.
 
 [01:03:05] Peter Davenport:  
 One thing I'd like to leave you with.
@@ -953,7 +953,7 @@ Under its own power, and because there's lots of money being splashed around in 
 What is the state now of whales and dolphins around the world? I know that your organization, Greenpeace, monitors this very carefully because people are hunting them and all the rest of it. We're blasting them. How are they doing?
 
 [01:25:09] Michael Bailey:  
-Overall, the whales and dolphins are hanging in there, but by and large, are often going down in numbers. Not just due to the fact that they were depleted so heavily due to whaling and due to, in the case of dolphins, due to fisheries on species such as tuna, but also due to chemical contamination, PCB, DDT, mercury. Recent studies indicate there's very high levels of premature abortion, actually, of baby dolphins and whales that may be caused by PCB, DDT, mercury contamination. And now with the active sonar now being brought to bear and other sonic technologies, we have concerns that these may also have a strong negative impact upon these endangered populations.
+Overall, the whales and dolphins are hanging in there, but quite honestly, by and large, they're often going down in numbers. Not just due to the fact that they were depleted so heavily due to whaling and due to, in the case of dolphins, due to fisheries on species such as tuna, but also due to chemical contamination, PCB, DDT, mercury. Recent studies indicate there's very high levels of premature abortion, actually, of baby dolphins and whales that may be caused by PCB, DDT, mercury contamination. And now with the active sonar now being brought to bear and other sonic technologies, we have concerns that these may also have a strong negative impact upon these endangered populations.
 
 [01:25:51] Art Bell:  
 There have, for thousands of years, been beachings of whales. However, in the last year or so, it seems like there's been a very unusual number, a big beaching, recently in South America, I think in Venezuela. Do you all have any hint of what's going on? It's almost like they're leaping out of the ocean.

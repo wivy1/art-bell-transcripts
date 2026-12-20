@@ -152,10 +152,10 @@ Right. Well, his voice drops down at the end. You've got that classic sing-song 
 I still maintain I will serve you with life. Clear, David. Not.
 
 [00:13:29] David John Oates:  
-Okay. Well, that's fine. But I guess the point I'm saying is I'm illustrating that here we have reverse speech itself saying that it can help us with our life, and I really do believe that. What reverse speech at its deepest levels taps into what is commonly known as the collective unconscious, the storehouse of knowledge that we all have buried deep inside of us. And just imagine the opportunity to touch that deeper spiritual, even sacred path of.
+Okay. Well, that's fine. But I guess the point I'm saying is I'm illustrating that here we have reverse speech itself saying that it can help us with our life, and I really do believe that. What reverse speech at its deepest levels taps into what is commonly known as the collective unconscious, the storehouse of knowledge that we all have buried deep inside of us. And just imagine the opportunity to touch that deeper spiritual, even sacred part of it.
 
 [00:14:02] Art Bell:  
-Right, David. Here's the only thing that I worry about. Yep. That either consciously or unconsciously, I mean, for example, you just told us you did a hundred hours of work to come up with the reversals we're going to hear tonight. Yep. Okay, a hundred hours. That's a long time.
+All right, David. Here's the only thing that I worry about. Yep. That either consciously or unconsciously, I mean, for example, you just told us you did a hundred hours of work to come up with the reversals we're going to hear tonight. Yep. Okay, a hundred hours. That's a long time.
 
 [00:14:18] David John Oates:  
 Yes, it is.

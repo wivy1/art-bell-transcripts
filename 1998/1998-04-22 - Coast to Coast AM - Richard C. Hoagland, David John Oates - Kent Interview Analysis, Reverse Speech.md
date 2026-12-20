@@ -620,10 +620,10 @@ Yes, that's very clear. But again, they were smart.
 Yep.
 
 [00:47:05] Art Bell:  
-Was that me?
+What does that mean?
 
 [00:47:07] David John Oates:  
-Once again, the it's not related to the forward dialogue. He's clearly talking about someone else. You put that with the reversal we do with the snide bigot. They were smart. I started to see an ulterior motive here, a plan running out. They were smart in setting up this entire scenario. Is how I came to the conclusion as I did more and more reversals.
+Once again, it's not related to the forward dialogue. He's clearly talking about someone else. You put that with the reversal we do with the snide bigot. They were smart. I started to see an ulterior motive here, a plan running out. They were smart in setting up this entire scenario. Is how I came to the conclusion as I did more and more reversals.
 
 [00:47:30] Richard C. Hoagland:  
 Art?
@@ -1175,7 +1175,7 @@ Yeah, you were offering the opportunity, literally, to come to your house. To my
 He did admit the whole thing, and then added additional, you know, bonuses, which of course we cannot verify at this point. But in consistency with the reversals, I would say that he was not acting alone. He was part of this interior NASA rogue group. They have an agenda, and as a human being, he apparently felt that I was not the person that he had been portrayed-you know-that I was portrayed to him as. And when I was able to confront him with David's work, he basically told us the truth.
 
 [01:16:53] Art Bell:  
-Remarkable. I can only assume that somebody somewhere or somebodies are very displeased with me and with you, and this was a little plan to try and get us in trouble, try in some way to get us to grasp this and the air as though it is our own belief, as so as to discredit us. That's the only thing I can imagine the motive would be behind it.
+Remarkable. I can only assume that somebody somewhere or somebodies are very displeased with me and with you, and this was a little plan to try and get us in trouble, try in some way to get us to grasp this and confirm it on the air as though it is our own belief, so as to discredit us. That's the only thing I can imagine the motive would be behind it.
 
 [01:17:25] Richard C. Hoagland:  
 I basically think you're right, but the important thing to remember is that in science and in investigative materials, you follow the yellow brick road. You follow the data wherever it leads, and in this case, it led to a rather surprising set of revelations.
