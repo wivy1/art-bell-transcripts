@@ -3253,7 +3253,7 @@ Oh, I know.
 I don't want to be biblical with you, but
 
 [02:54:48] Art Bell:  
-That's right. You can be as long as it's not quoting scripture.
+Yeah, that's all right. You can be as long as it's not quoting scripture.
 
 [02:54:52] Caller 35 (Brian):  
 Oh, well, I guess I can't then.

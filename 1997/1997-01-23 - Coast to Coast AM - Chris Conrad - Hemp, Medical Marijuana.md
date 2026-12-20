@@ -651,7 +651,7 @@ Yeah, but Chris, you know what though? Tell me, whether or not you're smoking po
 How do you know that, sir? I mean, what are you basing that on?
 
 [01:13:24] Caller 1:  
-I'm basing on true life story.
+Well, I'm basing it on true life story.
 
 [01:13:26] Art Bell:  
 No, you're you're basing it on your girlfriend, sir, who didn't smoke. You said she didn't smoke. She took the pills. Well,

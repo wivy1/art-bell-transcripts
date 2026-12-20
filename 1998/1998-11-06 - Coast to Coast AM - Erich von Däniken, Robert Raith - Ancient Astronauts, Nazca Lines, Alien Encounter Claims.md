@@ -993,7 +993,7 @@ Of course, of course.
 And it looks like a really rough surface. But if you could have, if it would have been smooth enough, would you have liked to have landed upon it?
 
 [01:06:48] Erich von Däniken:  
-With great pleasure. But did you? Look, there is one of the airstrips, the so-called airstrips, which is three point kilometers long. And today's pilots who drive, who fly tourists over the plain of Nazca, they make a nearby landing over this line.
+With great pleasure. But did you? Look, there is one of the airstrips, the so-called airstrips, which is 3.2 kilometers long. And today's pilots who drive, who fly tourists over the plain of Nazca, they make a nearby landing over this line.
 
 [01:07:04] Caller 7 (Wes):  
 Right.

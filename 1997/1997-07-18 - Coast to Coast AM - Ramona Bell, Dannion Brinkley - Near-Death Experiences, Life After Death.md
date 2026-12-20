@@ -1148,10 +1148,10 @@ Right?
 All of a sudden, I just went black, and the next thing I know, I was floating in this blue gray place again.
 
 [02:33:02] Art Bell:  
-Back in the same place,
+Back in the same place.
 
 [02:33:04] Dannion Brinkley:  
-Same system. I mean, it was identical. What was so marvelous about it all was here I was watching it again. I roll over and I see them preparing me for open heart surgery, and then I describe in detail everything I could hear the conversations. I was watching them cleaning my chest. I watch them cut me open to my navel. I watch them. Oh, listen to this one. The cutting open wasn't near as wondrous as when they put the buzz saw. I heard the.
+Same place, same system. I mean, it was identical. What was so marvelous about it, Art, was here I was watching it again. I roll over and I see them preparing me for open heart surgery, and then I describe in detail everything I could hear the conversations. I was watching them cleaning my chest. I watch them cut me open to my navel. I watch them. Oh, listen to this one. The cutting open wasn't near as wondrous as when they put the buzz saw. I heard the.
 
 [02:33:33] Art Bell:  
 Ah.
