@@ -1118,7 +1118,7 @@ Giraffes, and little bitty dinosaurs.
 You could use that argument for anything. But the thing is, rather than do that, why not just separate the two? Why combine the two? That's what religious people do. That's wrong. It's like these people calling in saying, "Oh, well."
 
 [01:57:42] Art Bell:  
-Because the two are not always mutually exclusive, Charles. There's simply not a lot of science supports what religion has said, and and vice versa.
+Because the two are not always mutually exclusive, Charles. They're simply not. A lot of science supports what religion has said, and vice versa.
 
 [01:57:51] Caller 20 (Charlie Liberal):  
 The people who wrote the Bible had very limited knowledge. Even if they were scientists back then, you're talking about 2,000 years ago. There's things that they simply did not understand. Doesn't mean the Bible is, is bad. It doesn't mean God doesn't exist. It does mean that there were things that these guys simply could not have known. And there's nothing wrong with that. And actually, if you look at if you investigate the real world, if you really want to find out who God is, then then you don't put blinders on and say, okay, the Earth is 6,000 years old. Human beings have been here. We're the first created animals. You don't do that. If you really want to know who God is, you you look at the facts and you direct yourself toward the facts. And actually, if you do that, you see a you actually see a rather awesome God. If you believe in God, you see a you see a planet that's almost five billion years old. You see a God that's capable of creating an entire species, letting it rule the planet for 143 million years, and then getting rid of that species and putting mammals on the earth. I think that's rather impressive.
@@ -2333,7 +2333,7 @@ It's doing multitasking real smooth.
 Yeah, that's what I've heard. Do you have a lot of applications?
 
 [02:55:35] Caller 39:  
-I was defragging my Burnley drive. I've got several drives hooked up and several SCSI devices, and it recognized all of them.
+I was defragging my Bernoulli drive. I've got several drives hooked up and several SCSI devices, and it recognized all of them.
 
 [02:55:45] Art Bell:  
 Really?

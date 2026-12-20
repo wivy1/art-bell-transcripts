@@ -361,7 +361,7 @@ Well, that's all I wanted to say.
 All right, thank you very much for saying it.
 
 [00:47:42] John Hogue:  
-Bye, Dee.
+Bye, Steve.
 
 [00:47:43] Art Bell:  
 We could look. We could take calls from now until Tuesday about the weird weather, and I think when the hurricane season comes again, and spring dawns, it's going to be an awful one. Once again, John, not hard to predict, is it?
