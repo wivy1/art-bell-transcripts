@@ -1115,7 +1115,10 @@ And gets restructured, and and that's that got Clif thinking. Gee, there's there
 Weeks. Well, okay, it's completely understandable why you two started down the path you did, and how you got together, and so I see how this has occurred. Well, this is the way a great deal of science happens. You know, they start out looking for one thing or at one thing, and stumble into something much, much bigger. When was it? When you had the aha moment when you said, " Hey, look at this! We've got a whole lot more here than you know the requested Microsoft information or whatever company you're looking at. We've got a whole lot more. What the hell is this? When was that?
 
 [01:01:20] Clif High:  
-That was really in in June. Some things started changing. June of 2001, by the way.
+That was really in in June. Some things started changing.
+
+[01:01:23] George Ure:  
+June of 2001, by the way.
 
 [01:01:25] Art Bell:  
 All right, that's a good place to hold it right there. You two. Okay, I I get it. You see, see folks, where we're headed here is is down the Princeton Road. We're talking about, as reflected in the web and collected by the bots that these gentlemen send out on the web, lots and lots of information from, I guess, the mass consciousness, because that's what it's all about-emotions, right?
