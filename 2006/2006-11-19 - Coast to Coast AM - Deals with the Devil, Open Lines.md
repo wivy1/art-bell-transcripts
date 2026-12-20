@@ -719,7 +719,7 @@ Present, if you would say, at the time.
 Oh, yeah. I mean, you weren't vocal either. I mean, you said all this in your head, basically, right?
 
 [01:26:28] Caller 15 (Chris):  
-That's true. But that also brings to the point: was there ever a deal? Because when I think deal and the contemporary thinking of what a deal is is you know a signed contract, and obviously there is nothing like that that has ever transpired. So has a deal really been made?
+That's true. But that also brings to the point: was there ever, ever a deal? Because when I think deal and the contemporary thinking of what a deal is is you know a signed contract, and obviously there is nothing like that that has ever transpired. So has a deal really been made?
 
 [01:26:52] Art Bell:  
 Well, if you feel comfortable in the fact that you don't have an actual signed contract, then if it comforts you, that's good. But I mean, I really think a deal's a deal. So I guess you know, at the appropriate moment, you'll find out.

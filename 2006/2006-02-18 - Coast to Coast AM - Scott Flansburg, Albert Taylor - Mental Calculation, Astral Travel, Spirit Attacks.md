@@ -1810,7 +1810,7 @@ Make touchdown too. Did you watch the USC Texas game?
 And so there's no yeah, there you go. So there's no real danger. He asks again in for example being the quarterback and getting severely injured.
 
 [01:50:39] Albert Taylor:  
-Well, I can say this, and this is what I'm drawing on because some people say, well, you got to tell them about the negative. Well, I would if I experienced it. I only experience negative and fearful things in the very beginning of my travels. It's been years now, and I don't experience any. If it if there was something negative out there, I would think periodically I would encounter it.
+Well, I can say this, and this is what I'm drawing on because some people say, well, you got to tell them about the negative. Well, I would if I experienced it. I only experienced negative and fearful things in the very beginning of my travels. It's been years now, and I don't experience any. If it if there was something negative out there, I would think periodically I would encounter it.
 
 [01:51:00] Art Bell:  
 Okay. Well, then, are there dangers for beginners that you are now past?

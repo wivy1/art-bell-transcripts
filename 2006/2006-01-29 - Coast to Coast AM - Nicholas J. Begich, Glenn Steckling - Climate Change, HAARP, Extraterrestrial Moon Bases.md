@@ -1377,7 +1377,7 @@ Met several years ago. I'm 75 years old and an acoustic and vibration engineer s
 Yeah.
 
 [02:05:09] Caller 2 (Al):  
-And one guy came up and almost knocked me down, and he said, "There's a UFO on the ground." I said, "Yes, you'll please get out of the way, I'll go and say hello to these folks." There was no fear that time. So he kind of disappeared. The ship got bright. You could hear it hum. Then the hum disappeared to a higher frequency. It rose straight up until it looked like a star, and then shot due west right over San Diego at a very rapid speed. You know, flicker fusion of the eyes took place.
+And one guy came up and almost knocked me down, and he said, "There's a UFO on the ground." I said, "Yes, if you'll please get out of the way, I'll go and say hello to these folks." There was no fear that time. So he kind of disappeared. The ship got bright. You could hear it hum. Then the hum disappeared to a higher frequency. It rose straight up until it looked like a star, and then shot due west right over San Diego at a very rapid speed. You know, flicker fusion of the eyes took place.
 
 [02:05:44] Art Bell:  
 Well, you sound very credible.
