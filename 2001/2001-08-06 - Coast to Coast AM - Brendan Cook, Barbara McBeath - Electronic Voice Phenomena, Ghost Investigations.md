@@ -974,7 +974,7 @@ Yes.
 Now that's an unusual thing for a spirit to say, isn't it?
 
 [01:09:08] Brendan Cook:  
-You know, it is. It's an original one for us, isn't it? We've never heard it before.
+You know, it is. It's an original one for us, and we've never heard it before.
 
 [01:09:13] Art Bell:  
 Because, conscious. Well, let's take a listen to it first. Here we go. You're listening for "I just got an idea." Quite clearly, almost whispered. I would say, I just got an idea. That bothers me a little because I've always preferred to think, to be honest with you two, that a ghost is nothing but a remnant of a human soul. That it is, in fact, not the human soul itself, not consciousness, as it were, but I just got an idea would be something that would come, in my opinion, from a current consciousness.

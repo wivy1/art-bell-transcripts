@@ -1060,7 +1060,7 @@ Of course they do, and but that doesn't mean that they have to die. That means t
 Sure.
 
 [01:53:10] Stephan A. Schwartz:  
-Well, why can't we make a smaller car? We can make it now. Why can't we? We can make a smaller car, which is safe. We don't have to have great big monster cars that guzzle gas, and we don't have to have the kind of engines that we have in these cars. We don't have to have that. It is possible to change. It just has to be made a priority where enough a critical consensus of people says we got to deal with this. When that happens, stuff happens. I mean, that's how we. That's what happened to the draft. Is that a critical consensus of people in the United States said we're not going to do that.
+Well, why can't we make a smaller car? We can make it now. Why can't we? We can make a smaller car, which is safe. We don't have to have great big monster cars that guzzle gas, and we don't have to have the kind of engines that we have in these cars. We don't have to have that. It is possible to change. It just has to be made a priority where enough critical consensus of people says we've got to deal with this. When that happens, stuff happens. I mean, that's what happened to the draft. Is that a critical consensus of people in the United States said we're not going to do that.
 
 [01:53:47] Art Bell:  
 All right, let's get predictive for a moment. Jason at Yale University writes, "You were right last time you were on about the stock market." I don't recall now what you had said, but he's wondering, in view of that, what you see next for the stock market through next year?

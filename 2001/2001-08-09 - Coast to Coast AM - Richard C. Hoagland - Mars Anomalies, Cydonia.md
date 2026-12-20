@@ -2384,7 +2384,7 @@ They get deformed. Planets are plastic.
 Okay, I understand that.
 
 [01:49:39] Richard C. Hoagland:  
-Don't you don't think of rock as being plastic, like toothpaste?
+You don't think of rock as being plastic, like toothpaste.
 
 [01:49:42] Art Bell:  
 Okay, I'm with you all the way.

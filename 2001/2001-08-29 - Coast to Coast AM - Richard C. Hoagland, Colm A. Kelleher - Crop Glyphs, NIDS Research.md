@@ -1290,7 +1290,7 @@ Okay, and you're saying that there's
 A that there's a lack of
 
 [01:56:39] Colm Kelleher:  
-Symmetry.
+A lack of symmetry.
 
 [01:56:40] Caller 12 (Indo):  
 Yeah, that there's a lack of symmetry. I could walk you through it if you're looking at the actual picture that I'm looking at by Steve Alexander. It's on Art's website. Let me see. It's at `artbell.com/circles5.html`.

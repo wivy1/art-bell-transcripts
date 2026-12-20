@@ -1247,7 +1247,7 @@ A few months ago, I had a situation happen to me in my home, and I woke up, and 
 In your face.
 
 [01:38:13] Caller 7:  
-In my instantly. I mean, like in an instant. As soon as I saw them, they were on me, and they were like they were like all silver, except for their faces had like a veil over it. But I could see through the veil and see their faces, but not clear faces. But I could see that see they had like human-like faces. And what they said to me was that the Earth has gone through three cycles, and this is the fourth. And that was it. And I found myself at another time. All this has happened within the last few months. I found myself at another at another time, sitting in a room with my sister, one of my older sisters.
+In my instantly. I mean, like in an instant. As soon as I saw them, they were on me, and they were like all silver, except for their faces had like a veil over it. But I could see through the veil and see their faces, but not clear faces. But I could see that see they had like human-like faces. And what they said to me was that the Earth has gone through three cycles, and this is the fourth. And that was it. And I found myself at another time. All this has happened within the last few months. I found myself at another at another time, sitting in a room with my sister, one of my older sisters.
 
 [01:38:57] Art Bell:  
 Yes.
@@ -1559,7 +1559,7 @@ I've talked to Brit and Lee privately before, and I talked to Linda last night a
 Oh. And I… did she urge you to speak publicly?
 
 [01:54:14] Caller 11 (Charlotte King):  
-Well, I've talked to I've talked to her about this before for several years.
+Well, I've talked to her about this before for several years.
 
 [01:54:18] Art Bell:  
 What I was asking is, did she urge you to speak publicly?

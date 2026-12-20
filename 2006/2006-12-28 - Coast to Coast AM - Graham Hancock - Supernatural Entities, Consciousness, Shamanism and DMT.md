@@ -267,7 +267,7 @@ I see.
 Well, then maybe he is. You know, I was flying around the world, so what do I know?
 
 [00:34:21] Caller 7 (Bruce):  
-He said it's pretty amazing. It's this guy. I didn't know him, Fred Bell. I guess he's not related to him. He. It's fascinating. God, are you familiar with his work?
+He said it's pretty amazing. It's this guy. I didn't know him, Fred Bell. I guess you're not related to him. He's a fascinating guy. Are you familiar with his work?
 
 [00:34:31] Art Bell:  
 I interviewed him years ago.

@@ -56,7 +56,7 @@ Was it ten twenty?
 Yeah, because the people on the phone told me. Yeah. Ten twenty, and actually, I was in a way thankful because I had a guest coming on, and I thought, oh man, it's going to really interrupt, you know, another another guest somewhere. So anyway, so I had a lot of calls, and everybody said that nothing happened.
 
 [00:09:08] The Amazing Kreskin:  
-They must be embarrassed today, huh? Aren't?
+They must be embarrassed today, huh, Art?
 
 [00:09:10] Art Bell:  
 No, I don't think so.
@@ -529,7 +529,7 @@ Yeah. Well, from my bedroom.
 Bedroom. Okay.
 
 [00:44:10] Phillip H. Krapf:  
-Right. And I was actually thought I was there for an examination, but because that's what most people reported. that they were there for. By the way, the only difference between me are one of the few differences between me and most other people is that I simply happen to have written about my experiences. Most most most other people haven't written books about their experiences, so there are thousands of others also. But anyway, I was found out. I was recruited to to help do a supporting role in an effort to establish diplomatic relations between aliens. That this species of aliens and us, and us, and the reason that they're doing that, they are now choosing now to do that is that this is this is the way they work. When they when a species is on the verge of going into deep space, it's at that point that they they make contact and they establish diplomatic relations. If they can, if they can't, then the the species doesn't go into space. They keep them isolated.
+Right. And I was actually thought I was there for an examination, but because that's what most people reported. that they were there for. By the way, the only difference between me, or one of the few differences between me and most other people, is that I simply happen to have written about my experiences. Most most most other people haven't written books about their experiences, so there are thousands of others also. But anyway, I was found out. I was recruited to to help do a supporting role in an effort to establish diplomatic relations between aliens. That this species of aliens and us, and us, and the reason that they're doing that, they are now choosing now to do that is that this is this is the way they work. When they when a species is on the verge of going into deep space, it's at that point that they they make contact and they establish diplomatic relations. If they can, if they can't, then the the species doesn't go into space. They keep them isolated.
 
 [00:45:14] Art Bell:  
 Yeah, I think that's a very very very important piece of background in view of the message you know that we we just heard in the last half hour.

@@ -1547,7 +1547,7 @@ Well, sure, sure. That's precisely what these images are showing. Now, before we
 No, but right ahead,
 
 [01:56:01] Gregg Braden:  
-We'll go through them on the other side of the hour. These and there are certainly other experiments that have been done, but these are three very very very poignantly describe this field of energy. The first one was done by a Russian physicist in 1991. His name is Vladimir Poponin, and on the website I've put both his unpublished lab notes as well as the link to the replicated experiments, so people can see what he did. And essentially, what he did was he took a glass tube, took all the air out of it, and created what we call a vacuum. Although we know even in a vacuum there's still something there.
+We'll go through them on the other side of the hour. And there are certainly other experiments that have been done, but these are three that very poignantly describe this field of energy. The first one was done by a Russian physicist in 1991. His name is Vladimir Poponin, and on the website I've put both his unpublished lab notes as well as the link to the replicated experiments, so people can see what he did. And essentially, what he did was he took a glass tube, took all the air out of it, and created what we call a vacuum. Although we know even in a vacuum there's still something there.
 
 [01:56:41] Art Bell:  
 Sure.

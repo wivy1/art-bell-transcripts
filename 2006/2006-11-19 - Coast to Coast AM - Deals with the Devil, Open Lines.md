@@ -2054,7 +2054,7 @@ Anton LaVey, the creator of the Satanic Bible and the Church of Satan, castrated
 Well, you know that's exactly what she said. You know that she was going to be his special assistant, not down in the burning pit of sewage with all the rest of the average sellers.
 
 [02:29:43] Caller 25 (Tammy):  
-In your last couple, they sounded real confused and not knowledgeable in the left-hand path, and it's not just kind of like they're looking and searching for spirituality, but in all the wrong places. You know, maybe they should study Wiccan or shamanic witchcraft or natural magic, or because you know people get into this because they want power, you know, or they need money. And you know, when you think about it, all we are is pawns in a war between Satan and God. That we're at a battle.
+In your last couple, they sounded real confused and not knowledgeable in the left-hand path, and it just sounded like they're looking and searching for spirituality, but in all the wrong places. You know, maybe they should study Wiccan or shamanic witchcraft or natural magic, or because you know people get into this because they want power, you know, or they need money. And you know, when you think about it, all we are is pawns in a war between Satan and God. That we're at a battle.
 
 [02:30:12] Art Bell:  
 That's certainly how I've always understood it.

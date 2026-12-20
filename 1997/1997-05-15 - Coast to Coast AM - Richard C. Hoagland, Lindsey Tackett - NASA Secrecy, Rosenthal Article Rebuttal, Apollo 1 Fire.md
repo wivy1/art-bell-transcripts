@@ -561,7 +561,7 @@ Right. And and then I I said you got you mean to tell me that you got twenty fou
 Well what were his precise words if you can remember
 
 [01:00:33] Lindsey Tackett:  
-Because it's all bunk and it doesn't really matter something like that from the get go he he he he he was calling Richard a charlatan and then he and then he called Doctor Edgar Mitchell nutcase.
+Because it's all bunk and it doesn't really matter something like that from the get go he he he he he was calling Richard a charlatan and then he called Doctor Edgar Mitchell nutcase.
 
 [01:00:46] Richard C. Hoagland:  
 Did
@@ -687,7 +687,7 @@ I'm
 Obviously Mr. Rosenthal
 
 [01:09:16] Lindsey Tackett:  
-Is not. Well, I'm trying to I'm trying to think of exact quotes because there are so many of them. My God, it it was just incredible. I'm trying to think of quotes for you. With regard to you, he he was just saying all of your work seems to be for nothing because all you're doing is running on on not tirades. That wasn't the word he used, but you're running against pipe. He didn't use pipe dreams, but that was in essence what he was saying. All the work that you're doing and all these astronauts who are coming, working with you-they're all nutcases.
+Is not. Well, I'm trying to think of exact quotes because there are so many of them. My God, it it was just incredible. I'm trying to think of quotes for you. With regard to you, he he was just saying all of your work seems to be for nothing because all you're doing is running on on not tirades. That wasn't the word he used, but you're running against pipe. He didn't use pipe dreams, but that was in essence what he was saying. All the work that you're doing and all these astronauts who are coming, working with you-they're all nutcases.
 
 [01:09:48] Art Bell:  
 And Edgar Mitchell, he said, was.
@@ -726,7 +726,7 @@ I do know that he was an astronaut. Right. Who who was at one point on the fast 
 That's right. I'll be damned! I didn't know that. So anyway, what did Mr. Rosenthal have to have to say about Gordon Cooper?
 
 [01:11:16] Lindsey Tackett:  
-Well, I I mentioned his experiences and and and I said, well and and this is where it started to get violent. Not you know not violent, violent, but he started to to show his weakness, withholding his composure, not Richard. he he said, let me use exact words here. I mentioned well well if you don't like Dr. Mitchell, Mr. Mr. Rosen Rosenthal, then what about Gordon Cooper? What do you have What do you have against Gordon Cooper? And then there were little chuckles after he said Gordon Cooper, and but there wasn't the guffaws it was with Dr. Mitchell, and he said well well what what does Dr. What does Edgar I mean Gordon Cooper have to do with anything? And I said well you don't know about his was it the UN? Did he go to the UN and talk about?
+Well, I I mentioned his experiences and and and I said, well and and this is where it started to get violent. Not you know not violent, violent, but he started to to show his weakness, withholding his composure, not Richard. he he said, let me use exact words here. I mentioned well well if you don't like Dr. Mitchell, Mr. Mr. Rosen Rosenthal, then what about Gordon Cooper? What do you have against Gordon Cooper? And then there were little chuckles after he said Gordon Cooper, and but there wasn't the guffaws it was with Dr. Mitchell, and he said well well what what does Dr. What does Edgar I mean Gordon Cooper have to do with anything? And I said well you don't know about his was it the UN? Did he go to the UN and talk about?
 
 [01:12:01] Richard C. Hoagland:  
 Yes.
@@ -756,7 +756,7 @@ Right, Savage and Villard. I didn't use their names because I didn't know their 
 What he wanted was the very worst tirades, the nut sounding cases. That's right. People were talking about the people trailing hellbop and all the rest. And wanting
 
 [01:14:35] Lindsey Tackett:  
-To take violent action and all that business. And I I just I couldn't believe it. This man is supposed to not even report, but he's supposed to not even put a slant on it. He's supposed to take both. Remember the good old days when people would call, well say Richard C. Hoagland for example, a reporter would call you if he's going to use your name or whatever, and make sure that that he had both sides of Right. This man, not he didn't. He not only did not have both sides of the story, he didn't even have he didn't even have the full story of NASA because he didn't he didn't know anything about. And then I asked him about astronaut O'Neill, and and that's when that was nearing the end of the conversation because I was I was getting him into a corner that that he didn't that he didn't want to be in because all these and I and I asked him well if you don't believe me, Mr. Rosenthal, then I said I said then you then you can do your homework and you can go and check it out for yourself, and and there's a lot more that I've skipped, but that's pretty much how it ended. And then I said, well thank you for your time, and and I hope that eventually you can come to to understand that there's more than NASA's side to to the story, and that's what fair journalism is all about, and that's how it pretty much ended.
+To take violent action and all that business. And I I just I couldn't believe it. This man is supposed to not even report, but he's supposed to not even put a slant on it. He's supposed to take both. Remember the good old days when people would call, well say Richard C. Hoagland for example, a reporter would call you if he's going to use your name or whatever, and make sure that that he had both sides of Right. This man, not he didn't. He not only did not have both sides of the story, he didn't even have the full story of NASA because he didn't he didn't know anything about. And then I asked him about astronaut O'Neill, and and that's when that was nearing the end of the conversation because I was I was getting him into a corner that that he didn't that he didn't want to be in because all these and I and I asked him well if you don't believe me, Mr. Rosenthal, then I said I said then you then you can do your homework and you can go and check it out for yourself, and and there's a lot more that I've skipped, but that's pretty much how it ended. And then I said, well thank you for your time, and and I hope that eventually you can come to to understand that there's more than NASA's side to to the story, and that's what fair journalism is all about, and that's how it pretty much ended.
 
 [01:15:58] Art Bell:  
 So, the long and short of it is, he wanted a specific set of faxes so that he could tell a story in a in a very specific way, not not a story objectively written.

@@ -526,7 +526,7 @@ Yeah, yeah. I told you about that.
 You know, if he had bit the dust back then, at the end of this movie, would it have said, “Richard”?
 
 [00:31:03] David Giammarco:  
-Well, since [unclear: Plaza] was behind this film, I don't know. We'd have to defer to Richard on that one.
+Well, since NASA was behind this film, I don't know. We'd have to defer to Richard on that one.
 
 [00:31:08] Richard C. Hoagland:  
 There are times when your sense of humor, Mister Bell, exceeds only your longevity in the industry.

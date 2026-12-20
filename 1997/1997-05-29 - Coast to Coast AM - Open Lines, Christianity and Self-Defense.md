@@ -2761,7 +2761,7 @@ It's a day at a time, but there is an interesting event out there somewhere afte
 Well, the other thing, what I like about your show is you're more interested in reporting the news rather than trying to formulate public opinion.
 
 [02:32:01] Art Bell:  
-Yeah, I. You're you're right about that. I don't really like driving agendas, you know. I mean I have some I have some definite opinions of my own, but I don't have a gigantic agenda. I'm not here to, like some talk hosts will tell you, "By God, you're gonna believe the way I believe before this is over, or else." I don't I really care whether you believe what I believe or not.
+Yeah, I. You're you're right about that. I don't really like driving agendas, you know. I mean I have some definite opinions of my own, but I don't have a gigantic agenda. I'm not here to, like some talk hosts will tell you, "By God, you're gonna believe the way I believe before this is over, or else." I don't I really care whether you believe what I believe or not.
 
 [02:32:29] Caller 34 (Mike):  
 Yeah, no issues. Personal.

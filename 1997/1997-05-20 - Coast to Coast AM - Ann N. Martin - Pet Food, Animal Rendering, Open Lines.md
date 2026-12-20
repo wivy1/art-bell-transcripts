@@ -53,7 +53,7 @@ No doubt.
 No doubt.
 
 [00:06:26] Art Bell:  
-How do you how do you know this to be true, Ann?
+How do you know this to be true, Ann?
 
 [00:06:31] Ann N. Martin:  
 I was right here in London, Ontario, and this was back in 1991. A doctor in California had advised me that this was happening. California, yes. London, Ontario. It wouldn't happen. I started then. I was able to trace the dogs and cats, the euthanized dogs and cats, from animal clinics here in London. They were in turn being shipped about 500 miles from here. They were sent to a broker. The broker, in turn, was selling them to rendering plants in Quebec. Whichever plant was paying the highest amount at the time.
@@ -424,7 +424,7 @@ Any idea how much money is involved in this horrid little process?
 Billions of dollars, billions.
 
 [00:30:41] Art Bell:  
-Well, then I'm going to step on some toes. But that's nothing new. Billions of dollars. You know this. This. This is about one of the most horrid things that I think I've ever heard in my whole life, and I still and I still have a hard time believing it.
+Well, then I'm going to step on some toes. But that's nothing new. Billions of dollars. You know this. This. This is about one of the most horrid things that I think I've ever heard in my whole life, and I still have a hard time believing it.
 
 [00:31:04] Ann N. Martin:  
 I know. I did.
@@ -2584,7 +2584,7 @@ Well, I guess when that tree grows, it's a marker.
 I understand. I understand.
 
 [02:39:57] Caller 28:  
-It was part of it was part of their heritage.
+It was part of their heritage.
 
 [02:39:59] Art Bell:  
 If you get an opportunity, go to a bookstore and and get a book called "Speaker for the Dead." You want to read a good book, and that comment with regard to the tree just reminded me of it. Get a book called "Speaker for the Dead" and read it. East of the Rockies, you're on the air. Good morning.

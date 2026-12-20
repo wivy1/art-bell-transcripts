@@ -2133,7 +2133,7 @@ Yes.
 Who knows? You know, we didn't know, and so I was leaning over the table at the laundromat waiting for my clothes, and I said, " God, where is Laura Kate?" And I, I seen the exact place where, and I described. I had a pen, pen and paper, and I I wrote it and I drew it down and I wrote my little details. A cupboard, it wasn't a concrete cupboard. It was a steel cupboard.
 
 [02:01:50] Art Bell:  
-You mean you had a you had a psychic vision?
+You mean you had a psychic vision?
 
 [02:01:54] Caller 30:  
 Don't ask me what it was. Were

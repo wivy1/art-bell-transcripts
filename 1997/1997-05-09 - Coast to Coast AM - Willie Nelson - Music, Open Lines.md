@@ -873,7 +873,7 @@ What's Gone Fishing about?
 Gone Fishing is a comedy. Joe Pesci and Danny Glover are grew up together in Connecticut, and they were always getting in trouble. And they grew up fishing; became big fishing fans. And they came to Florida. They won a fishing contest, and they came to Florida. And it's the story of what all the trouble they get into in the Everglades.
 
 [00:54:37] Art Bell:  
-You know, I've done a little bit of television, and what I want to ask you is this: It's like when I went and did some TV. I did my part, and I had no idea what the overall what the overall picture was until I got to see it on TV myself.
+You know, I've done a little bit of television, and what I want to ask you is this: It's like when I went and did some TV. I did my part, and I had no idea what the overall picture was until I got to see it on TV myself.
 
 [00:54:56] Willie Nelson:  
 Yeah.
@@ -1293,7 +1293,7 @@ For me, it has, and maybe it was a natural progression for me because whenever I
 Yeah, what kind of drinker were you? A lot of people. Some people get happy. Some people get belligerent.
 
 [01:10:42] Willie Nelson:  
-Well, I think it depends on what you have on your mind when you start drinking, you know. And I had a lot of I had a lot of negative things on my mind, bad marriages, and all that kind of stuff, and not making any headway in my career. So if a guy ever needed a reason to drink and to you know to feel sorry for himself, I just had one.
+Well, I think it depends on what you have on your mind when you start drinking, you know. And I had a lot of negative things on my mind, bad marriages, and all that kind of stuff, and not making any headway in my career. So if a guy ever needed a reason to drink and to you know to feel sorry for himself, I just had one.
 
 [01:11:01] Art Bell:  
 You know, a lot of people say bad marriages make good country music. Is that right? Is it? I mean, is a tragedy? You know, living through a bunch of really hard stuff.
@@ -2139,7 +2139,7 @@ Well, happy Mother's Day, Jean.
 That is wonderful. Her and she and my wife make me believe in God. They're wonderful women. So thank you very much.
 
 [01:45:33] Art Bell:  
-Thank you, sir. You're not a you're not a strictly religious person, are you? I mean, are you not like in a church every every Sunday or something, are Where are
+Thank you, sir. You're not a strictly religious person, are you? I mean, are you not like in a church every every Sunday or something, are Where are
 
 [01:45:45] Willie Nelson:  
 You? Well, no. Well, I I couldn't be in a church every Sunday. I hadn't gone to church in a long time, but I still I believe we walk around in our church every day. You know, so wherever we are, that's it.

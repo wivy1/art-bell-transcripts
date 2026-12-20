@@ -343,7 +343,7 @@ Oh, I see. You mean actually deliver it as opposed to putting it in wheat?
 Yeah, I mean, if they've come here to
 
 [00:18:33] Art Bell:  
-Exactly. They've come here to
+Exactly. If they've come here to...
 
 [00:18:35] Seth Shostak:  
 You know why go for grain graffiti? I guess when you could just drop a CD or something equivalent, which would have enormously more information. Part of the problem is that these crop circles or crop glyphs or whatever you want to call them have very little information. Okay, the amount of information in a glyph like that is kind of the information you would have in less than a paragraph of text.

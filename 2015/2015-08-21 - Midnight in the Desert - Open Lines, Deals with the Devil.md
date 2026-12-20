@@ -718,7 +718,7 @@ Thank you.
 And a couple of days ago, you had.
 
 [00:38:27] Art Bell:  
-Wait a minute! Wait a minute! Wait a minute! Have you? Hold on! Hold on! Hold on! Hold on! Hold on! Hold on! I'm not going to let you go on. You're going to listen to me. Have you made? Have you made a deal with the devil? No. I'm leaving the line. If they won't pause to talk, he was trying to get a story in, but it obviously wasn't the deal that I'm looking for.
+Wait a minute! Wait a minute! Wait a minute! Have you? Hold on! Hold on! Hold on! Hold on! Hold on! Hold on! I'm not going to let you go on. You've got to listen to me. Have you made? Have you made a deal with the devil? No. I'm leaving the line. If they won't pause to talk, he was trying to get a story in, but it obviously wasn't the deal that I'm looking for.
 
 [00:38:52] Art Bell:  
 On Skype, I've got Matt. Hello, Matt.
