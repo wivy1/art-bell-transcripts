@@ -515,7 +515,7 @@ I really was. I really was.
 How quickly with Hale-Bopp there now, the Blue Kachina, how quickly do you feel that the next event might follow?
 
 [00:56:38] Lori Toye:  
-I don't know, but my sense on it, I, I, I'm looking, I'm, I'm still looking for the explosion of Mount Rainier. That is the other thing that I think is very key for us to look for. There, there is the old Indian prophecy that when, when little sister speaks, grandfather will answer. Yep. Little sister, Mount St. Helens. I'm looking for Mount Rainier. I think if we see that, as soon as we see that, then we need to we need to seriously look at these prophecies, and and start taking measures. And I I mean, we need to start preparing not only spiritually, but we need to to start then with some sort of physical preparation.
+I don't know, but my sense on it, I, I, I'm looking, I'm, I'm still looking for the explosion of Mount Rainier. That is the other thing that I think is very key for us to look for. There, there is the old Indian prophecy that when, when little sister speaks, grandfather will answer. Yep. Little sister, Mount St. Helens. I'm looking for Mount Rainier. I think if we see that, as soon as we see that, then we need to seriously look at these prophecies, and and start taking measures. And I I mean, we need to start preparing not only spiritually, but we need to to start then with some sort of physical preparation.
 
 [00:57:21] Art Bell:  
 Lori, where will be will there be a safe place?
@@ -989,7 +989,7 @@ I'm sure.
 All right.
 
 [01:35:34] Lori Toye:  
-Wahanee, that is in that is in Georgia, and South Carolina. Shalahah, which is in Idaho and Montana, and Klehma, which is located in Colorado, parts of Nebraska and Kansas.
+Wahanee, that is in Georgia, and South Carolina. Shalahah, which is in Idaho and Montana, and Klehma, which is located in Colorado, parts of Nebraska and Kansas.
 
 [01:35:50] Art Bell:  
 Are you familiar with Elizabeth Clare Prophet?
@@ -2024,10 +2024,10 @@ Yes.
 Have they told you how to do that?
 
 [02:45:06] Art Bell:  
-No, and that's when I'm, you know. It's like getting it's like getting a complicated radio without an instruction manual.
+No, and that's when I'm, you know. It's like getting a complicated radio without an instruction manual.
 
 [02:45:13] Lori Toye:  
-Yeah. Why don't you Why don't you go back in and and and ask them how to do that and and see see what they tell you what to do.
+Yeah. Why don't you go back in and and and ask them how to do that and and see see what they tell you what to do.
 
 [02:45:20] Art Bell:  
 Yeah, I think that's an obvious answer. First time caller line, you're on the air with Lori Toye. Hello.
@@ -2174,7 +2174,7 @@ Yes.
 The Mormons have a church in Independence, Missouri, that they call New Jerusalem. Is supposed to be the New Jerusalem after the coming of Christ.
 
 [02:50:54] Art Bell:  
-Well, look after the movie after the movie asteroid with what happened to Kansas City, Lori had nothing but good news for you.
+Well, look after the movie asteroid with what happened to Kansas City, Lori had nothing but good news for you.
 
 [02:51:01] Lori Toye:  
 No, I didn't see asteroids. That's an interesting correlating prophecy, though. You know, this has been my experience. You know, with working with the maps from the teachers, is that there often are are hundreds of correlating prophecies. You know, Native American indigenous cultures, and in this case, the Mormon Church. Very interesting.

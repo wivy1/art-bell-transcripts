@@ -1729,7 +1729,7 @@ Well, then it's obvious what she was seeing, isn't it?
 She was seeing something.
 
 [01:50:58] Caller 24 (Marie):  
-And when she was about two, we'd watch the movie FairyTale. We have an older daughter, and we watched it. And she saw the fairies. And after she saw that movie, when she'd look up and look around and watch things moving around, she'd say, "Fairies, fairies," and she'd point at the fairies. And she was sure she could see fairies. And we'd just say, "Oh, neat, neat." And she just kind of- It was just very unusual. Children. Yeah, children are very. Yeah,
+And when she was about two, we'd watch the movie *FairyTale*. We had an older daughter, and we watched it. And she saw the fairies. And after she saw that movie, when she'd look up and look around and watch things moving around, she'd say, "Fairies, fairies," and she'd point at the fairies. And she was sure she could see fairies. And we'd just say, "Oh, neat, neat." And she just kind of- It was just very unusual. Children. Yeah, children are very. Yeah,
 
 [01:51:28] Art Bell:  
 Now, you do yourself a favor and you go look at that photograph.

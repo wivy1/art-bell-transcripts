@@ -401,7 +401,7 @@ Make sure that the information that you know that I'm about to share with you no
 Doctor, you know this place that you're talking about. Is it a place provided by God, in your opinion?
 
 [00:34:05] Melvin Morse:  
-Well, I think it is what people call God. People who interact with this, you can't really call it a place. I mean, I know I call it a place too, but it's spaceless. So, you know, it's unfortunately we don't have words as biological human beings to understand the nature of reality. But sure, people who interact with this space, well, adults call it God, but children say something very different. They'll go, "Wow, it was a place that had a lot of good things in it," or they'll say, "Oh, it was just smiling at me," or I knew everything, or you know, or it could have lasted a second. It could have lasted my whole lifetime. I mean, you know, that's what the children who interact with it describe it as.
+Well, I think it is what people call God. People who interact with this, you can't really call it a place. I mean, I know I called it a place too, but it's spaceless. So, you know, it's unfortunately we don't have words as biological human beings to understand the nature of reality. But sure, people who interact with this space, well, adults call it God, but children say something very different. They'll go, "Wow, it was a place that had a lot of good things in it," or they'll say, "Oh, it was just smiling at me," or I knew everything, or you know, or it could have lasted a second. It could have lasted my whole lifetime. I mean, you know, that's what the children who interact with it describe it as.
 
 [00:34:48] Art Bell:  
 Do you? It's just a maybe a rude question, but I'll just ask. Do you believe in the God of the Bible?

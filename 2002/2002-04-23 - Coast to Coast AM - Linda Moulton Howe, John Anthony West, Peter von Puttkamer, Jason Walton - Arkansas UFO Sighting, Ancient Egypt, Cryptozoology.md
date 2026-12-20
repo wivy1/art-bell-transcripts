@@ -2067,13 +2067,13 @@ Well, but that doesn't go together, so I decided to be cremated instead because 
 Well, there's a kind of sound with cremation too.
 
 [02:53:24] Caller 12 (recording):  
-You mean like the sizzle,
+You mean like the sizzle, like the frying?
 
 [02:53:26] Art Bell (recording):  
-Like the frying? Like
+Like listen.
 
 [02:53:27] Caller 12 (recording):  
-Listen. I don't know if I like that sound.
+I don't know if I like that sound.
 
 [02:53:34] Art Bell (recording):  
 Well, well, you'll find out. I guess it'll last.

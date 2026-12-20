@@ -1796,7 +1796,7 @@ Yes,
 Put it together, and this goes for everybody because you know the calls are just stacked up. So if everybody would be so kind, and you would be so kind as to put the details, everything you can think of, in an email, and get it to Todd Standing, I'd appreciate it. Todd would appreciate it. We'll let you know what the follow up is with Bugs. That's really something. And Todd, again, if you would give out your email address one more time, please clearly.
 
 [02:36:01] Todd Standing:  
-Yeah, it's a s y l v a n I c underscore com c o m at hotmail dot com.
+Yeah, it's S-Y-L-V-A-N-I-C underscore com c o m at hotmail dot com.
 
 [02:36:11] Art Bell:  
 Okay,

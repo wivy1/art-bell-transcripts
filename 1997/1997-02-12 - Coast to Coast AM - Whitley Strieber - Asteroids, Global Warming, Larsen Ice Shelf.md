@@ -1012,7 +1012,7 @@ That you are dabbling in these areas.
 Well, I don't know, Art. I hope I'm not.
 
 [01:40:58] Art Bell:  
-I know you've given thought- you've given thought to it, haven't you?
+I know you've given thought to it, haven't you?
 
 [01:41:01] Whitley Strieber:  
 Of course, I've given a great deal of thought to it. I mean, some of the things, as I think I've said on this show before, that I have confronted in my close encounter experiences have seemed incredibly evil. I mean, I'll be just as plain as I can about that. On the other hand, there have been many aspects of it that have not seemed that way at all, and the net result of it is it all seems really different, but profoundly human in the sense that if you look at mankind, you don't- you can't pick out people who are evil and people who are good. It's a mix. I mean, we're all in the gray area. We're good sometimes. Sometimes we do wrong. I mean, we just can't help it. And the close encounter experience reflects that. It's not a black or white deal at all. It's also in the gray area.
@@ -1335,7 +1335,7 @@ Well, it would have to be pretty big. If- let me put it this way: if an asteroid
 Did you say Kansas City?
 
 [02:11:27] Whitley Strieber:  
-I said Kansas City. It would, yeah. You would. Well, we have had on this planet situations where there were tidal waves 10,000 and 15,000 feet high. Not recently, but it has happened. The amazing thing about the Earth is, the Earth is really old, and practically everything that can happen to it has happened. There has been only one thing that has been consistent about this planet since life began, and that is that life has continued despite everything.
+I said Kansas City. It would, yeah. You would. Well, we have had on this planet situations where there were tidal waves 10,000 and 15,000 feet high. Not recently, but it has happened. The amazing thing about the Earth is really old, and practically everything that can happen to it has happened. There has been only one thing that has been consistent about this planet since life began, and that is that life has continued despite everything.
 
 [02:12:06] Art Bell:  
 Just maybe not as we know it. Well, in other words, I firmly think life is going to continue. Whatever is coming, it'll crawl back or somehow continue.
@@ -1550,7 +1550,7 @@ Yes, that's right. Disinformation. What disinformation does is it carries the li
 only he can answer that.
 
 [02:30:37] Whitley Strieber:  
-And only he can answer that. And the fraud is that there is that there is therefore nothing unusual about that comet, and that's not true. I think there is something unusual about the comet. I just don't know what it is, and there's no way to get any information because if you think that the Hubble has not published many pictures of the comet, no one has since its return. We're going to have to wait and see when the amateurs begin to get good photography of it. I must say I was surprised at the small number of amateur astronomers who appear to be willing to get up early in the morning, which is when you have to go out to look at it. Now,
+And only he can answer that. And the fraud is that there is therefore nothing unusual about that comet, and that's not true. I think there is something unusual about the comet. I just don't know what it is, and there's no way to get any information because if you think that the Hubble has not published many pictures of the comet, no one has since its return. We're going to have to wait and see when the amateurs begin to get good photography of it. I must say I was surprised at the small number of amateur astronomers who appear to be willing to get up early in the morning, which is when you have to go out to look at it. Now,
 
 [02:31:17] Art Bell:  
 well, they all know that it's going to be rising higher. I'm suffering. I've got a wonderful telescope here. Whitley, and I'm suffering because I have this mountain range between me and Las Vegas, and until the comet gets high enough in the sky, I'm dead in the water here.
@@ -2515,7 +2515,7 @@ Okay, in that, remember HAL Two Thousand?
 Of course.
 
 [03:21:32] Caller 39 (John):  
-Okay. So this is a this is a very ancient knowledge. It's it's written about in the Vedas, which are supposed to be about twelve, thirteen thousand years old. And that is that. Lucifer is called an angel in scriptures, right?
+Okay. So this is a very ancient knowledge. It's it's written about in the Vedas, which are supposed to be about twelve, thirteen thousand years old. And that is that. Lucifer is called an angel in scriptures, right?
 
 [03:21:51] Art Bell:  
 Correct.

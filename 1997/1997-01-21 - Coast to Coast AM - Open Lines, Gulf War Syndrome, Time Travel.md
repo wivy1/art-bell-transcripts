@@ -3918,7 +3918,7 @@ Yes.
 And how I said that I feel that they are going to align themselves up with the scientists and say that yes, it is evolution, and that we can see it also, and try to deceive the church or the whole church.
 
 [02:38:46] Art Bell:  
-Well, the Pope- well, the Pope, sir, thank you, has already made a statement saying that evolution is more than just a theory. Now, what does that imply to you? Evolution is more than a theory. It gives weight to the argument for evolution. A lot of Catholics went, "Oh," when he said that. How can the Pope possibly be saying that? Well, he's speaking for himself. But at other times, when you talk to Catholics about the Pope, every word he utters is the word, right? West of the Rockies, you're on the air. Hello.
+Well, the Pope, sir, thank you, has already made a statement saying that evolution is more than just a theory. Now, what does that imply to you? Evolution is more than a theory. It gives weight to the argument for evolution. A lot of Catholics went, "Oh," when he said that. How can the Pope possibly be saying that? Well, he's speaking for himself. But at other times, when you talk to Catholics about the Pope, every word he utters is the word, right? West of the Rockies, you're on the air. Hello.
 
 [02:39:26] Caller 57:  
 Ah, Mr. Art Bell.

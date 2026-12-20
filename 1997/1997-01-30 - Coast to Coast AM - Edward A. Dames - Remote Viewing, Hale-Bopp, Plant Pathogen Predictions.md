@@ -335,7 +335,7 @@ It's David Copperfield through the Great Wall trick. Those kinds of things. How 
 Can you, for example, Ed? Can you, for example, with respect again to the alien autopsy? Can you remote view when there will be solid evidence of this hoax to the public. In other words, when everybody will know through some other means than remote viewing.
 
 [00:39:09] Ed Dames:  
-We'd have to turn it into a project to do that. Rather, in a case like that, if we were if we were interested, and there are far more interesting things, what we would do is actually look for the evidence. That's what we do in the case of the Unabomber, for instance. We're looking for the evidence to walk the bureau into into that site, hoping they don't drop the ball.
+We'd have to turn it into a project to do that. Rather, in a case like that, if we were interested, and there are far more interesting things, what we would do is actually look for the evidence. That's what we do in the case of the Unabomber, for instance. We're looking for the evidence to walk the bureau into into that site, hoping they don't drop the ball.
 
 [00:39:31] Art Bell:  
 Did you do any work before we leave bombs altogether? Did you do any work on the the Olympic Park bombing?
@@ -431,7 +431,7 @@ It's a world without secrets eventually, and not everyone's going to want to com
 I'm sure all the other remote viewers out there are going. Oh my God, what's he doing?
 
 [00:47:13] Ed Dames:  
-I think it's a very exciting thing. It's a little bit scary, but it's exciting. And and when you see the when you see the tapes, when you're seeing neurosurgeons and young adults, teenagers, and and children doing this, it sort of puts things in perspective. At any rate, if if people are interested in these tapes, I can give you an eight hundred number or or the website address again, and we can talk more later in the program about these.
+I think it's a very exciting thing. It's a little bit scary, but it's exciting. And and when you see the tapes, when you're seeing neurosurgeons and young adults, teenagers, and and children doing this, it sort of puts things in perspective. At any rate, if if people are interested in these tapes, I can give you an eight hundred number or or the website address again, and we can talk more later in the program about these.
 
 [00:47:42] Art Bell:  
 All right. What is the eight hundred number?
@@ -479,7 +479,7 @@ The
 Hale-Bopp fiasco what made me livid. It was the wrong way to target something. A professional team of viewers would have known immediately that something was awry. I felt so bad for the instructors at Farsight Institute. I went onto their website and instruct them how to target properly. Target that so-called companion to not assume to simply take a photograph, the one that they had to put a circle. Then this is the actually the the the very unambiguous way that we we can target something. To draw a circle around the photograph of the so-called companion, and call that the target. And if if it is not a real thing, and in this case it apparently wasn't, what the remote a professional remote viewer will do is start to start to download information and write down sketches of somebody sitting in a room somewhere, hunched over a photograph or or a a light table, instead of being out in space somewhere.
 
 [00:52:40] Art Bell:  
-In other words, you would get the you would get the view of somebody committing a fraud
+In other words, you would get the view of somebody committing a fraud
 
 [00:52:46] Ed Dames:  
 Immediately,
@@ -509,7 +509,7 @@ That that's correct. And all
 Right, now let's get down to the harder aspect of it, the one that I have addressed. The photograph that we were given, ostensibly from a top ten university professor, has, to my satisfaction, and almost everybody else, has been shown to have been a fraud, a perpetrated hoax, a fraud taken originally from a photograph posted on the University of Hawaii's website, and it had been there since I think September one of ninety five. And can you? Will you? Would you be willing to remote view? Who committed that fraud? Because right now, if you've read Courtney's statement, and I'm sure you have, he is unwilling to allow us to pursue any of the alleged existing physical evidence.
 
 [00:55:09] Ed Dames:  
-We'd be perfectly willing to do that, but you have to you have to make a decision what you would like first, Mr. Kramer, or or the perpetrator.
+We'd be perfectly willing to do that, but you have to make a decision what you would like first, Mr. Kramer, or or the perpetrator.
 
 [00:55:18] Ed Dames:  
 Again, we we are capacity constrained, and we do have an in-house project in addition to training scientists and engineers. And I'll tell you about that if you're interested.

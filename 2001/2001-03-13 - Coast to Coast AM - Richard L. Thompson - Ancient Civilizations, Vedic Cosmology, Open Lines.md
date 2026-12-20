@@ -1460,7 +1460,7 @@ Tomorrow night, everybody, a very serious program. William Thomas will be here, 
 
 The following night, guess who's going to be here? Evelyn Paglini. That's who. And we're going to talk about witchcraft, the dark side of witchcraft. I don't know why. I really don't know why. I'm interested in that aspect of witchcraft, but I am. And believe me, Evelyn Paglini is the one to talk to about it. There's no question about that. Anybody who knows Evelyn Paglini knows she is the real McCoy. You'd mess with a lot of things in life, but the last person you'd mess with would be Evelyn Paglini.
 
-Anyway, I'm not going to really set anything up this hour. I wanted to do sort of one last hour of pure open lines, unscreened. You name it, you figure out what you want to talk about. Open lines. So if you've got something wild you want to lay down for us, I'm appropriating the time right now.
+Anyway, I'm not going to really set anything up this hour. I wanted to do sort of one last hour of pure open lines, unscreened. You name it, you figure out what you want to talk about. Open lines. So if you've got something wild you want to lay down for us, I'm appropriating the time right now. By the way, after this, for those of you that get the repeat hour, we're going to do the first hour, because I really want those of you who did not hear about what happened last night to hear about it. It was incredible.
 
 [02:09:12] Maggie (recording):  
 Hello everybody from the desert of the sea. This is Maggie. Do you want to take a ride?

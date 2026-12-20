@@ -1130,7 +1130,7 @@ Yeah, yeah, yeah, yeah.
 That's- if the only way they can step into Dharma is to come in and express that in one final blasphemous, you know, riot down the runway of life, then they're going to. And of course that just draws this energy into a stronger and stronger morphogenetic field. And of course that's why we want to look at the gold horse instead of the dark horse and start figuring out how to deal with our own dark side, our own well, even Jung referred to it as the shadow, and start approaching it from a place of understanding. We can get rid of our dark side by the way in which we live our lives in relationship to other human beings, and that's what we're here for. That's that this is a laboratory, this is a university, and I think we're here to grow and learn, and we're here to learn how to live together. And I'm not talking about integration. I'm talking about basically being able to live together in a gathering together circle in which we are proud of the differences, but the differences don't produce wars.
 
 [01:31:24] Art Bell:  
-Richard in Berkeley, California, saying, "Your guest is describing the published works of Carlos Castaneda. Everything from the term inorganic being to the luminous ball of light."
+Richard in Berkeley, California, is saying, "Your guest is describing the published works of Carlos Castaneda. Everything from the term inorganic being to the luminous ball of light."
 
 [01:31:35] Thunder Strikes:  
 That is correct. Carlos also studied with Don Juan, who was another real good friend of Don Genaro's, and that's not neither one of them's real name.

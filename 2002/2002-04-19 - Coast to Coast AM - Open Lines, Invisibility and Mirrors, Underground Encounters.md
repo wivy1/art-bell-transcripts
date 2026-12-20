@@ -3272,10 +3272,10 @@ I am now holding my spoon up to the webcam, and I want millions of you out there
 I want some action. Now that's really something. You know, it's not bent in on itself, but it's straightened a little bit. What the hell happened to this spoon? I'm telling you right now. I expected. That is not what I This is, I don't know. This is kind of freaky. Coast to coast AM with Art Bell. If it's important to you, it's important to him. You must really like enclosed spaces.
 
 [03:25:03] Caller 32 (recording):  
-Well, some. I was thinking if you could build your own coffin and get
+Well, some. I was thinking if you could build your own coffin and get used to it.
 
 [03:25:07] Art Bell (recording):  
-Used to it. People, they don't think about these things, but yeah, you could go out and buy a coffin
+People, they don't think about these things, but yeah, you could go out and buy a coffin
 
 [03:25:12] Caller 32 (recording):  
 And just
@@ -3283,14 +3283,14 @@ And just
 [03:25:13] Art Bell (recording):  
 Sort of and try to get used to sleeping. Oh, that's right. You know,
 
-[03:25:16] Caller 32 (recording):  
+[03:25:16] Art Bell (recording):  
 Spend a
 
 [03:25:17] Art Bell (recording):  
-Little recreational time in your coffin. Put
+Little recreational time in your coffin.
 
 [03:25:19] Caller 32 (recording):  
-The door down.
+Put the door down.
 
 [03:25:19] Art Bell (recording):  
 You know, when you had the urge. Every now and then.
@@ -3304,20 +3304,20 @@ Coffins are generally quiet.
 [03:25:25] Caller 32 (recording):  
 Well, that doesn't go together, so I decided to be cremated
 
-[03:25:29] Art Bell (recording):  
+[03:25:29] Caller 32 (recording):  
 Instead
 
 [03:25:30] Caller 32 (recording):  
 Too quiet.
 
 [03:25:31] Art Bell (recording):  
-Well, there's a kind of sound with cremation
+Well, there's a kind of sound with cremation too.
 
 [03:25:33] Caller 32 (recording):  
-Too. You mean like the sizzle?
+You mean like the sizzle? Like the crying?
 
 [03:25:34] Art Bell (recording):  
-Like the crying? Like listen. Yeah,
+Like listen. Yeah,
 
 [03:25:36] Caller 32 (recording):  
 I don't know if I like that sound.

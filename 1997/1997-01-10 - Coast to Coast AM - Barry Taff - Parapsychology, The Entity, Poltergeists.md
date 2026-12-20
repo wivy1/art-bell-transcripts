@@ -364,7 +364,7 @@ Oh yes, I'm sure there's research going on all over the world. The thing is, a l
 Not going to happen. So, the idea of all kinds of people with psychic powers of one sort or another concentrating on saying bursting a blood vessel in Saddam Hussein's brain-that one's a no-go.
 
 [00:40:16] Barry Taff:  
-Well, I don't think I don't think the psychokinetic effect is cumulative. I don't believe that if you had 20 people working on it, you're going to get a better result than if you had one person. Theoretically, if there was a person like an Uri Geller or whoever, or you know, psychokinetic medium who could do that. There was Nina Kulagina in the Soviet Union who could induce severe electrical burns by just touching you, and could you know all types of unusual effects through psychokinesis. And she was put on film and she was very well researched.
+Well, I don't think the psychokinetic effect is cumulative. I don't believe that if you had 20 people working on it, you're going to get a better result than if you had one person. Theoretically, if there was a person like an Uri Geller or whoever, or you know, psychokinetic medium who could do that. There was Nina Kulagina in the Soviet Union who could induce severe electrical burns by just touching you, and could you know all types of unusual effects through psychokinesis. And she was put on film and she was very well researched.
 
 [00:40:46] Art Bell:  
 Anybody who could snap a key could snap a blood vessel, I would imagine, Doctor. Hold on, we're at the top of the hour. Relax, we'll be right back to you. Doctor Barry Taff is my guest. I'm Art Bell. This is CBC.
@@ -574,7 +574,7 @@ My guest is Dr. Barry Taff, and we'll get back to him in a moment. We're talking
 Yeah, it's somewhat unsettling, although it didn't pose the direct threat to any of us. So at least myself and my colleague were pretty shocked, but we weren't. It wasn't like we didn't have the fight or flight response.
 
 [01:02:02] Art Bell:  
-But at the time, at the time it was happening, you could not have known that there might not have been a threat ahead.
+But at the time it was happening, you could not have known that there might not have been a threat ahead.
 
 [01:02:10] Barry Taff:  
 I don't know. For some reason, to me, it was more like being at an E-ticket ride at Disneyland. I was shocked and amazed, but it didn't frighten me. It didn't scare me for some reason. Well, I guess because everything was directed at the woman as opposed to us. And one of the pictures we sent you, the woman is framed by the arc of light.

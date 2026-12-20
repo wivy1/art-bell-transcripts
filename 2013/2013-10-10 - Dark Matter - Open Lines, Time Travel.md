@@ -712,7 +712,7 @@ Do you when you hear the phrase "tasty Canadian"? Do you pound the table and get
 No. Okay. No. So, I. I. What. What do you mean by that?
 
 [00:52:40] Art Bell:  
-Well, actually, it goes back a long, long way. To, we were joking about a war between Canada and the U.S. We were joking about aliens, and you know, we got to talking about who would be tasty, and I don't know, tasty Canadian came up somehow or another, and you know, I just was wondering if it was horribly offensive to you, or I mean, it's a sort of a lovable, kind of a lovable term.
+Well, actually, it goes back a long, long way. To, we were joking about a war between Canada and the U.S. We were joking about aliens, and you know, we got to talking about who would be tasty, and I don't know, tasty Canadians came up somehow or another, and you know, I just was wondering if it was horribly offensive to you, or I mean, it's a sort of a lovable, kind of a lovable term.
 
 [00:53:08] Caller 15 (Todd):  
 Oh, sure. You know, as Canadians, we're pretty peaceful people. So.

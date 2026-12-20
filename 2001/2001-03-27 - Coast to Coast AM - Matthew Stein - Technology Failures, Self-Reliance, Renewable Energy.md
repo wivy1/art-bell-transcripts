@@ -722,7 +722,7 @@ Now, how did that message come to you? You said it was instantaneous regarding t
 Well, yeah, it basically was kind of like an outline, only it was more like a picture form and a thought. In other words, it wasn't like the voice of God in the book, the Bible, speaking to Moses.
 
 [00:51:17] Art Bell:  
-No, no burning books or bushes.
+No, no burning books or bushes?
 
 [00:51:20] Matthew Stein:  
 No, no burning books and bushes. No, no, you know, voice of Charlton Heston out in the clouds or anything. It was more like one moment it wasn't there and nothing like it was there in my mind, and the next moment, an entire picture and scope and sort of outline of what a book was supposed to do, kind of like a hologram, sort of. It had a picture of everything. So certainly, I had to go through all the effort of doing the research and the writing, but it was kind of like the big picture was there one moment, and the moment before it wasn't there.

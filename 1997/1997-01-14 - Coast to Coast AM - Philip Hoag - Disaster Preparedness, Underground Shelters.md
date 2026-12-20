@@ -3288,7 +3288,7 @@ Well, I can hardly hear you.
 What's our gift going to be for that incorrect prediction this year?
 
 [03:04:48] Art Bell:  
-The same as it was, same as it was last year.
+The same as it was last year.
 
 [03:04:50] Caller 38:  
 Ah.

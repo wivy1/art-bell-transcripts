@@ -3420,7 +3420,7 @@ Huh. But I don't think that anyone could actually- could logically do something 
 In other words, you would not take from your clone.
 
 [02:24:01] Caller 53 (Kate):  
-No, no way, no. But an interesting thing is, I wonder if, I wonder if people who have learning learning disabilities or other problems growing up, maybe they had a really rotten childhood or something like that. I wonder if they think that they could take their clone and raise their clone better than their parents did. So basically, they're raising themselves and see if there's a better outcome.
+No, no way, no. But an interesting thing is, I wonder if people who have learning learning disabilities or other problems growing up, maybe they had a really rotten childhood or something like that. I wonder if they think that they could take their clone and raise their clone better than their parents did. So basically, they're raising themselves and see if there's a better outcome.
 
 [02:24:30] Art Bell:  
 That's a very interesting scenario. I thank you. I I would think that history would tend to repeat itself, and that even though you would set out to raise your clone with all the benefits that you didn't have, and all the love you didn't have, or whatever it is you missed in your life, you would end up repeating the same history and doing to your clone as was done to you. Raising the question: Do we really ever learn? Wildcard line, you're on the air. Hello.
@@ -4329,7 +4329,7 @@ What if it had been? Well, then everybody would suggest it would have something 
 You know, you wonder how you know if this really happened. You know, when I first heard it, I thought, yeah, probably somebody brought it back.
 
 [02:55:09] Art Bell:  
-Well, I mean, let's face facts here. It could be, it could be some sort of time travel, something or another.
+Well, I mean, let's face facts here. It could be some sort of time travel, something or another.
 
 [02:55:17] Caller 67:  
 Well, maybe so. I don't know. Anyway, have a good morning.

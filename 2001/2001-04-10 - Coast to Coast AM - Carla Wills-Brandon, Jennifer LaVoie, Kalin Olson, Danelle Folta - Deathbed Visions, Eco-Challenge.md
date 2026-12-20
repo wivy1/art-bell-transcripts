@@ -2009,10 +2009,10 @@ I hear you. Where are you, sir?
 I'm actually in Osan Air Base. That's in South Korea. That's about five miles from a Korean city called Pyeongtaek.
 
 [02:31:24] Art Bell:  
-Welcome to the program. Glad to have you, sir.
+Welcome to the program. Glad to have you.
 
 [02:31:26] Caller 5:  
-Ah, glad to be here. I've listened to you for years and years, and really enjoyed your show.
+Yes, sir. Oh, glad to be here. I've listened to you for years and years, and really enjoyed your show.
 
 [02:31:30] Art Bell:  
 Thank you.

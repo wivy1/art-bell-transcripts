@@ -1203,7 +1203,7 @@ Yes.
 But it's, you know, when you think about it, it's kind of interesting because right now we have a doctor in Houston, Texas, named Dr. Burzynski, who the FDA is trying to put in jail. Who is has cured some patients of.
 
 [02:33:49] Art Bell:  
-I'm very, very aware of his case, and he's been asking to come on the come on the program. And so there's a good chance that next week I will contact him and and get him on. I'm very aware of his case. I know the court case is coming down toward the end now, and it does seem like an interesting interview. And I know they're coming after him, and he's probably a pretty good test case because the man, as far as I know, with all these thousands of patients that he has treated, has never had one bitch, one complaint from anybody, and allegedly has had a great deal of success. And the FDA is going after him like a freight train. So
+I'm very, very aware of his case, and he's been asking to come on the program. And so there's a good chance that next week I will contact him and and get him on. I'm very aware of his case. I know the court case is coming down toward the end now, and it does seem like an interesting interview. And I know they're coming after him, and he's probably a pretty good test case because the man, as far as I know, with all these thousands of patients that he has treated, has never had one bitch, one complaint from anybody, and allegedly has had a great deal of success. And the FDA is going after him like a freight train. So
 
 [02:34:34] Caller 11:  
 Yeah, you kind of have to ask yourself why.
@@ -1449,7 +1449,7 @@ Oh yeah.
 I did, huh? And now they're doing it.
 
 [02:42:58] Art Bell:  
-Did you happen to did you happen to see the story on CNN?
+Did you happen to see the story on CNN?
 
 [02:43:02] Caller 16:  
 No, I don't have cable.

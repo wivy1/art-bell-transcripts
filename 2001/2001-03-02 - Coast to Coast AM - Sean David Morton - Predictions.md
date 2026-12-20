@@ -389,7 +389,7 @@ I'm simultaneously excited and pretty much terrified by a lot of the development
 Do you hear the interview I did on that?
 
 [00:40:58] Sean David Morton:  
-No, I did.
+No, I didn't.
 
 [00:40:59] Art Bell:  
 I interviewed the president of the religion here in America about the cloning that they're going to do.

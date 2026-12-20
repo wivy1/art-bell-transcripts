@@ -1298,7 +1298,7 @@ We sent the location of the Earth with respect to the quasars. So any intelligen
 So that could be a dangerous little spacecraft out there. And you would have advised against launching it.
 
 [01:38:53] Michio Kaku:  
-I would advise against putting a plaque giving our location. Now remember that aliens are probably not going to have our DNA, so they're not going to want to eat us in the *Twilight Zone* sense. Remember that episode, *To Serve Man*.
+I would advise against putting a plaque giving our location. Now remember that aliens are probably not going to have our DNA, so they're not going to want to eat us in the *Twilight Zone* sense. Remember that episode of *To Serve Man*?
 
 [01:39:03] Art Bell:  
 Oh yes,

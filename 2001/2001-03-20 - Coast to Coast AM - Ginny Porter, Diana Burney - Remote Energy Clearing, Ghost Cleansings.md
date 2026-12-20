@@ -1754,10 +1754,10 @@ Yes, and brought it back home with me.
 And brought it home with you.
 
 [01:49:52] Diana Burney:  
-Yes, yes. I had a heck of a time getting rid of that. I hadn't. I didn't learn how to do this yet. I.
+Yes, yes. I had a heck of a time getting rid of that. I didn't learn how to do this yet.
 
 [01:49:58] Art Bell:  
-You got it through customs, no problem.
+And you got it through customs, no problem.
 
 [01:50:01] Diana Burney:  
 Yes, seems to slide through pretty well.

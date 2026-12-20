@@ -860,7 +860,7 @@ Wow!
 And I think that's exactly what's happening to our planet. We're like the, our Earth is like the dye points on the balloon, and it's responding to this change in frequency. And the planet's power grid is changing into a totally new structure as this Schumann resonance rises.
 
 [01:30:50] Art Bell:  
-Let me interrupt you for just a second, Donna. I've got a man who would rather not give his name in a place. I'm not even sure he wants to give the place he is. He's in law enforcement, serious, some kind of undercover law enforcement work. And I just, I want to bring him on and let him say what he will say. You might add this to your files, sir. Welcome to the program.
+Let me interrupt you for just a second, Donna. I've got a man who would rather not give his name in a place. I'm not even sure he wants to give the place he is. He's in law enforcement, serious, some kind of undercover law enforcement work. And I just, I want to bring him on and let him say what he wants to say. You might add this to your files, sir. Welcome to the program.
 
 [01:31:14] Caller 5 (Ron):  
 Well, good morning, Art and Donna.

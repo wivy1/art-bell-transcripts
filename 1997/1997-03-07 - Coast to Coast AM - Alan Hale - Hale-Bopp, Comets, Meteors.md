@@ -53,7 +53,7 @@ No, they're not. Stars are little points of light. Presuming you've got everythi
 Sure. Fuzzy thing means generally what? Corona or is it coma?
 
 [00:07:38] Alan Hale:  
-It could mean it could mean a lot of things. There's a lot of fuzzy objects in the sky: star clusters, galaxies, gas clouds.
+It could mean a lot of things. There's a lot of fuzzy objects in the sky: star clusters, galaxies, gas clouds.
 
 [00:07:44] Art Bell:  
 Okay.
@@ -110,7 +110,7 @@ So then, it's actually more likely that an amateur would discover a comet than o
 Yes, it is.
 
 [00:10:26] Art Bell:  
-Okay, so now at this point, you think you've got you think you've got a comet? What are the odds that somebody else, the mysterious, I might add, Mister Bopp, and I'm going to ask you about that, would discover a comet at exactly the same time?
+Okay, so now at this point, you think you've got a comet? What are the odds that somebody else, the mysterious, I might add, Mister Bopp, and I'm going to ask you about that, would discover a comet at exactly the same time?
 
 [00:10:44] Alan Hale:  
 Ordinarily, they would be pretty slim, but since this comet was next to a fairly well-known star cluster, really, anyone who was looking at that star cluster at that same time, that same night, should have seen the same object.
@@ -886,7 +886,7 @@ Yeah, a
 Smaller object that we're talking about may wreak havoc over part of a continent, as it were. So you'd have say a half dozen hits, some of them which would be in water, which would create tidal waves and wipe out a few coastal areas and coastal cities.
 
 [01:07:52] Art Bell:  
-So if we had an object a few weeks out right now, and you were the one in charge of what to do about it, what would you what would you do?
+So if we had an object a few weeks out right now, and you were the one in charge of what to do about it, what would you do?
 
 [01:08:00] Alan Hale:  
 Oh, you're going to put that responsibility on my shoulders?
@@ -1585,7 +1585,7 @@ Okay. I appreciate this, Dr. Hale. I wanted to double check with you. That was t
 For space research.
 
 [01:50:35] Caller 4:  
-For space research. Is there a is there a web page involved?
+For space research. Is there a web page involved?
 
 [01:50:40] Alan Hale:  
 We are just putting one together. I actually have a colleague of mine in Memphis who has put up a a very temporary one. It's very much under construction right now.

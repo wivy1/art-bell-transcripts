@@ -1045,7 +1045,7 @@ Hi, Art Roswell.
 Thank you.
 
 [02:31:14] Caller 7:  
-I have a. Well, I've noticed that Nostradamus made a statement about the sun, and I think the Bible actually supports that in Revelations. It says death and hell was turned into like fire forever.
+I have a. Well, I've noticed that Nostradamus made a statement about the sun, and I think the Bible actually supports that in Revelation. It says death and hell was turned into the lake of fire forever.
 
 [02:31:29] Art Bell:  
 I'm sorry. I'm sorry. Back up. What did Nostradamus say?

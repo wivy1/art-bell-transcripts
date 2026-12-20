@@ -598,7 +598,7 @@ Remember with you
 On that.
 
 [00:15:58] Caller 4 (Bishop Adam):  
-Tell me this: is the human body beautiful, or is it, or is it bad?
+Tell me this: is the human body beautiful, or is it bad?
 
 [00:16:03] J. C.:  
 It's a repulsive thing.

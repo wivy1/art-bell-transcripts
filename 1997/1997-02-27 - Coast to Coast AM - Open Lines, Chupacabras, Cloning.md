@@ -3287,7 +3287,7 @@ You're my favorite alien.
 Thank you.
 
 [02:54:11] Caller 71:  
-That's why I say that because I want you to know that I don't think you're dead. I don't even think you're lukewarm. So, hey, you know how you know how when you feed your fish, and you go over and like you tap on the
+That's why I say that because I want you to know that I don't think you're dead. I don't even think you're lukewarm. So, hey, you know how when you feed your fish, and you go over and like you tap on the
 
 [02:54:24] Art Bell:  
 I don't have any fish. I'm not. I'm not a fish kind of person. I but I did. I'll tell you. I saw the funniest cartoon I've ever seen in my whole life the other day.
@@ -3947,7 +3947,7 @@ Quite a few.
 See, so that's the same with my program. When you hear something, you've got to make a decision in your own mind about the way you feel about it. And it was the way I feel about it doesn't matter.
 
 [03:16:39] Caller 83:  
-Oh no, I was just I was just curious as to your personal your personal view.
+Oh no, I was just curious as to your personal your personal view.
 
 [03:16:43] Art Bell:  
 Irrelevant.

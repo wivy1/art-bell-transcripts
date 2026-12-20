@@ -708,7 +708,7 @@ I understand. Let's California dreaming, right?
 I guess.
 
 [01:02:56] Art Bell:  
-Nice weather. No particular reason. Beach was whatever. Yep. Okay. So we were told there were UFOs circling the Hollywood area nearly nightly, huh?
+Nice weather. No particular reason. Beach was whatever. Yep. Okay. So you were told there were UFOs circling the Hollywood area nearly nightly, huh?
 
 [01:03:07] Ellen Crystall:  
 Right. I mean that's what we were told. So I said show me. So the first night, people in this apartment complex showed us things in the sky, and I said okay, there are lights in the sky. There's also airplanes. You know, they was too far. But over the next few weeks and ultimately a few months, the lights became bigger and bigger, and all of a sudden we it was a transition from lights to all of a sudden craft, and it was close. It was close enough to see what it was, and at that time it was flying saucers.

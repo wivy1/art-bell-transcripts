@@ -3409,7 +3409,7 @@ What's the matter with it?
 Well, I know it's internally because, well, I saw a transistor smoking in front of me.
 
 [02:14:54] Art Bell:  
-A transistor smoked. Yeah. Well, that's an immediate, that's an immediate bad sign. If a transistor has smoked, then at the very least you're going to have to replace that. But the odds are that something caused that transmitter, that transistor, to smoke. Now, you were not by any chance in there trying to experiment with getting more power from your CB, were you?
+A transistor smoked. Yeah. Well, that's an immediate bad sign. If a transistor has smoked, then at the very least you're going to have to replace that. But the odds are that something caused that transmitter, that transistor, to smoke. Now, you were not by any chance in there trying to experiment with getting more power from your CB, were you?
 
 [02:15:20] Caller 27 (Dennis):  
 I was not. However, since I-
@@ -4117,7 +4117,7 @@ Yeah, I just wanted to comment on your earlier caller who wanted to predict a ma
 Yes.
 
 [02:39:16] Caller 52 (Mike):  
-And I think that's kind of a negative way to start out a new year. And you know, I don't, you know, I don't think that I'm going to make a prediction here. I don't like to make predictions.
+And I think that's kind of a negative way to start out a new year. And you know, I don't think that I'm going to make a prediction here. I don't like to make predictions.
 
 [02:39:30] Art Bell:  
 That's cool.

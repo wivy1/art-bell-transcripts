@@ -1613,7 +1613,7 @@ Oh, they will. You know, they will slowly drift apart, and they may fragment int
 Yeah, this set of photographs. Okay, I think you know that's pretty supportable. What you're saying there is pretty supportable. I mean, the evidence is staring at it.
 
 [02:05:34] Richard C. Hoagland:  
-See, if that's right, if that's right, Art, it is the single most critical observation to date of Hale-Bopp and all of comets in all of history.
+See, if that's right, Art, it is the single most critical observation to date of Hale-Bopp and all of comets in all of history.
 
 [02:05:42] Art Bell:  
 Except that it does not necessarily support the idea of intelligent direction.

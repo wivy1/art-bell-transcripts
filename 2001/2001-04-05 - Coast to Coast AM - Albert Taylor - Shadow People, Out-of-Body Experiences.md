@@ -729,7 +729,7 @@ No doubt.
 Because you got on the bike.
 
 [00:52:00] Art Bell:  
-Because I got on the bike. I did it not willingly, but I did it. So I know it's true. But what I don't know is that that was my soul traveling. I don't. What I don't know is that perhaps it was something that an active living mind can do.
+Because I got on the bike. I did it not willingly, but I did it. So I know it's true. But what I don't know is that that was my soul traveling. What I don't know is that perhaps it was something that an active living mind can do.
 
 [00:52:18] Albert Taylor:  
 Mm-hmm.

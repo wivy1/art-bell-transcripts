@@ -1718,7 +1718,7 @@ Uh-huh. Kind of feel the same way as Barb, although I haven't given it a lot of 
 My husband, no way, does he want to stay. When he dies, he wants to just go where we're supposed to go. I'm-
 
 [01:35:22] Art Bell:  
-I'm with your husband. That's me too. I don't. I especially don't like the concept of hanging around the headstone.
+I'm with your husband. That's me too. I especially don't like the concept of hanging around the headstone.
 
 [01:35:29] Barbara McBeath:  
 Yeah, and I don't know. You know, we go to locations where we don't go out looking at places where there's no reported activity going. We usually go to locations where activity has been reported.

@@ -2403,7 +2403,7 @@ What you need to do is use my code course. I have. Look, it's so easy to learn t
 Well, you tell me how. Because I'll take it.
 
 [02:26:29] Caller 14:  
-Not only that, Wayne, I have a mental- I have a mental block. I think I know, and I have a solution. No need anymore.
+Not only that, Wayne, I have a mental block. I think I know, and I have a solution. No need anymore.
 
 [02:26:35] Art Bell:  
 All right. Well, listen. He's got a solution. Go ahead, Wayne.
