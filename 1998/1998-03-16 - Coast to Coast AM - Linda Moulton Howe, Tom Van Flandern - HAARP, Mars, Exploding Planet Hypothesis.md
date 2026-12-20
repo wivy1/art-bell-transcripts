@@ -1033,7 +1033,7 @@ Yeah, this is, uh, Professor Frederick Werner, retired research professor of phy
 [02:16:10] Art Bell:  
 Yes, sir.
 
-[02:16:10] Caller 3:  
+[02:16:10] Caller 3 (Frederick Werner):  
 Oh, yes. How are you? I, I just, I thought occurred, this business about the Great Stone Face or Old Man of the Mountain in New Hampshire. I think it's just a rock formation, but
 
 [02:16:22] Caller 3 (Frederick Werner):  

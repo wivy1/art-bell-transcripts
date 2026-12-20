@@ -1463,10 +1463,10 @@ And the but there's a message about experimental aircraft. You can't make mistak
 I so agree with that. I mean, we're going to hear them this hour. There are going to be a million people coming on saying, "Free energy! I know free energy, Tesla stuff. It's out there. It's hidden. It's secret." You get that all the time, right?
 
 [02:01:42] Donald Wulfinghoff:  
-Yeah, yeah, I do. And, well, I tend not to believe that the oil companies have squirreled away the carburetor that will make a car run on water. I tend to doubt that.
+Yeah, yeah, I do. And, well, I tend not to believe that the oil companies have squirreled away the carburetor that will make a car run on water. I tend to doubt that notion.
 
 [02:01:58] Art Bell:  
-I tend to doubt that notion. Well, what about some of the newer concepts being explored in zero-point? That sort of thing.
+Well, what about some of the newer concepts being explored in zero-point? That sort of thing.
 
 [02:02:05] Donald Wulfinghoff:  
 Zero point energy at this point in time. Let me answer that on two levels. First of all, as you've heard me say repeatedly, I'm interested in stuff we can do to protect our civilization right now.

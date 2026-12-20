@@ -4136,7 +4136,7 @@ Well, I have my targeted list of media people, some of whom have very well known
 
 But the fact is that every scientist who's seen this data so far is absolutely boggled.
 
-And we live in a culture where media will be driven by the scientist. If the scientist say yes, it's got to be there. We've got to find out. There'll be excitement. If scientists yawn, nothing will happen because media doesn't understand how to do any investigation on its own.
+And we live in a culture where media will be driven by the scientists. If the scientists say yes, it's got to be there. We've got to find out. There'll be excitement. If scientists yawn, nothing will happen because media doesn't understand how to do any investigation on its own.
 
 [03:17:44] Art Bell:  
 But you're telling us they're not yawning.

@@ -140,10 +140,10 @@ Okay. Can you describe from your conversations with other people your impression
 Oh, I definitely believe that they had photographs of even the entities, and also know that the tape recording that has been around within the UFO circles that that is a very condensed version of a much longer conversation.
 
 [00:13:54] Linda Moulton Howe (recording):  
-Okay, let's try to talk about what you know from your experiences there in December of 1980. First, let's start with what were the descriptions, even if they were secondhand, about the entities on the photographs? How were they? How were they depicted?
+Okay, let's try to talk about what you know from your experiences there in December of 1980. First, let's start with what were the descriptions, even if they were secondhand, about the entities on the photographs? How were they depicted?
 
 [00:14:11] Clifford Stone (recording):  
-The descriptions was of entities that seemed to pop out of the ship with no opening being seen, appearing to be
+The description was of entities that seemed to pop out of the ship with no opening being seen, appearing to be
 
 [00:14:20] Linda Moulton Howe (recording):  
 Coming through the walls of the ship.
@@ -801,7 +801,7 @@ You know, I don't think any studies have done been done about that, but I know t
 
 But what we find is these people they sit there for a period of they're not sure maybe a few minutes or even an hour or so, and then when the UFO leaves, the car starts running by itself. And sometimes, if they're not paying attention, they can you know they can be in danger of having a wreck. They have to grab a hold of the steering wheel quickly because the car starts going down the road again.
 
-And we've had the same thing happen with the power grid. There was there were cases in Argentina where UFOs overflown a city and all the lights in the city went out. And as the UFO left, the lights came back on, which is fine. Except the power company officials never could figure out how that would happen because the power grid was designed in such a way that once it went out, it had to be started restarted manually from several different locations by technicians. And of course, the technicians hadn't even weren't even aware of it yet.
+And we've had the same thing happen with the power grid. There were cases in Argentina where UFOs overflew a city and all the lights in the city went out. And as the UFO left, the lights came back on, which is fine. Except the power company officials never could figure out how that would happen because the power grid was designed in such a way that once it went out, it had to be started restarted manually from several different locations by technicians. And of course, the technicians hadn't even weren't even aware of it yet.
 
 Now the same thing happened in Kuwait a long time before Desert Storm. There was a case where a UFO flew over some automatic oil pumping equipment, the type that that was destroyed during the Gulf War. Stuff is designed so that it cannot come back on by itself for safety purposes. You know, if a pipe ruptures or something like that, you don't want the equipment to come back on and pump the oil out on the ground. But nevertheless, it stopped while the UFO was there, and it started up by itself without any help from any technicians.
 
@@ -1002,7 +1002,7 @@ All right, let's do it then. In the metropolitan area of Las Vegas, 383-8255, to
 Good evening, this is Fritz. Marc, I haven't had a chance to read your book yet, but it seems to me you've done your homework. You mentioned David Froning, time travel, and contactee. Now let's go to the best source of that. What do you think of the Billy Meier contact case? I'm sure you have your mind expanded on this case. What is your opinion?
 
 [01:35:10] Art Bell:  
-All right, Fritz, listen on the radio, please. He loves to ask everybody about the Bill Meier case. Marc. What about it?
+All right, Fritz, listen on the radio, please. He loves to ask everybody about the Billy Meier case. Marc, what about it?
 
 [01:35:16] Marc Davenport:  
 Well, I'll tell you. A lot of people who have studied Billy Meier's photographs have been baffled by how he could fake them, and I think possibly the reason for that is is maybe they aren't faked. Some some pretty high-powered photographic experts have failed to show how he could have faked these things, especially since the man only has one arm and he's you know he doesn't have you know.
