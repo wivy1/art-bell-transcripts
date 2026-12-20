@@ -1819,7 +1819,7 @@ Definitely.
 You def- If that's a definite-
 
 [02:08:10] Albert Taylor:  
-What I live for, Art.
+It's what I live for, Art.
 
 [02:08:12] Art Bell:  
 It's what you live for.

@@ -549,7 +549,7 @@ Edward Gunn. Edward Gunn, spelled with two N's. And asked him for exotic poisons
 Jack, what inspired you to play such dangerous games? And look, they were dangerous games. Let's not make any mistake about it.
 
 [01:05:31] Jack Anderson:  
-Yeah, you could. You're right about that, aren't they? They are very dangerous games. The people will do for power. Oh, they won't even do for money.
+Yeah, you could. You're right about that, Art. They are very dangerous games. The people will do for power. Oh, they won't even do for money.
 
 [01:05:40] Art Bell:  
 That's right.
