@@ -40,7 +40,7 @@ How? How would I hide it? And why would I hide it?
 They think maybe you'll sneak it out in the middle of the night, but you won't, will you?
 
 [00:27:23] Zahi Hawass (recording):  
-Come on, give me one reason. If we discover something here, you'll hide it. If you discover something here, all your gold is in there.
+Come on, give me one reason. If you discover something here, you'll hide it. If you discover something here, all your gold is in there.
 
 [00:27:32] Art Bell (recording):  
 No.
