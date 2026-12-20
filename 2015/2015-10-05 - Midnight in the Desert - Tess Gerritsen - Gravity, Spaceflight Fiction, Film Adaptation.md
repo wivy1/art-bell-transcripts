@@ -130,7 +130,7 @@ So I ended up spending a wonderful week at Johnson Space Center talking to you k
 They didn't put you through any of the testing, did they?
 
 [00:17:12] Tess Gerritsen:  
-No, no, no. No, I just got to go and drink coffee with them. But what I think what was cool was just understanding engineers, understanding the language because they do speak a completely different language from us. It's NASA is also known as the National Acronym Slinging Agency, and so you have to understand the language and really immersing myself so deeply into the space program that by the end of writing the book, and this was two years later, every night I would dream I was weightless, so that is how thoroughly immersed it became. And you know when I do these research trips, a lot of it has to do with finding out details that bother me that freak me out. As an example, it's got to be freaky for the astronauts to know when they're strapped in and about to blast off that.
+No, no, no. No, I just got to go and drink coffee with them. But what I think what was cool was just understanding engineers, understanding the language because they do speak a completely different language from us. NASA is also known as the National Acronym Slinging Agency, and so you have to understand the language and really immersing myself so deeply into the space program that by the end of writing the book, and this was two years later, every night I would dream I was weightless, so that is how thoroughly immersed it became. And you know when I do these research trips, a lot of it has to do with finding out details that bother me that freak me out. As an example, it's got to be freaky for the astronauts to know when they're strapped in and about to blast off that.
 
 [00:18:03] Art Bell:  
 Oh yes,
@@ -308,7 +308,7 @@ Right. Okay. So we're continuing the story.
 Yes.
 
 [00:29:06] Tess Gerritsen:  
-Ten years later, my movie has never been made. Warner Brothers has bought New Line. New Line still owns the rights to my book because they bought it outright, and then I started hearing congratulations from various people. Oh, you know, congrats! Your book is going to be made into a movie, and I saw a lot of parallels. And I didn't know quite what to do, and so I called my literary agent, and we just felt we don't really know that there's a connection between my book and Cuarón's project. We knew that Alfonso Cuarón and his son said that they had written this. It was an original screenplay they had come up with it entirely by themselves, and that this was something that they had created. So, you know, if you can't prove that there's any connection, there's really no nothing you can sue about. You they'll just say it's all coincidence. And besides which, I really respected Cuarón. I thought he was a great director. I loved his Children of Men. I liked his Harry Potter film. I am going to give this man the benefit of the doubt.
+Ten years later, my movie has never been made. Warner Brothers has bought New Line. New Line still owns the rights to my book because they bought it outright, and then I started hearing congratulations from various people. Oh, you know, congrats! Your book is going to be made into a movie, and I saw a lot of parallels. And I didn't know quite what to do, and so I called my literary agent, and we just felt we don't really know that there's a connection between my book and Cuarón's project. We knew that Alfonso Cuarón and his son said that they had written this. It was an original screenplay they had come up with it entirely by themselves, and that this was something that they had created. So, you know, if you can't prove that there's any connection, there's really no nothing you can sue about. They'll just say it's all coincidence. And besides which, I really respected Cuarón. I thought he was a great director. I loved his Children of Men. I liked his Harry Potter film. I am going to give this man the benefit of the doubt.
 
 [00:30:11] Art Bell:  
 Now, Alfonso Cuarón. I hope I'm saying that correctly. It's my understanding he said he wrote, knocked this out in like three weeks or something.
@@ -344,7 +344,7 @@ Yeah,
 Actually, yeah, I saw it on the big screen in 3D. Was very impressive.
 
 [00:32:18] Tess Gerritsen:  
-It has to be seen in 3D because that's really how it works. So it was a. It really, I think he did a great job as a director. I had quibbles with the science and with the character of Sandra Bullock, but this the directing itself looked pretty darn amazing.
+It has to be seen in 3D because that's really how it works. So it was a. It really, I think he did a great job as a director. I had quibbles with the science and with the character of Sandra Bullock, but the directing itself looked pretty darn amazing.
 
 [00:32:34] Art Bell:  
 Right.
@@ -404,7 +404,7 @@ So now we have a.
 Oh my.
 
 [00:34:25] Tess Gerritsen:  
-We have now we have a connection, and my agent said, "What do you want to do about this? Do you want the name of an attorney?" And that's what started the whole big mess. I so I got a terrific attorney. I got a couple of attorneys who worked for me. And we started preliminarily, of course, with the investigation. You know who knew what and when did they know it? And then finally we filed a suit. It was in April of 2014.
+We have now we have a connection, and my agent said, "What do you want to do about this? Do you want the name of an attorney?" And that's what started the whole big mess. So I got a terrific attorney. I got a couple of attorneys who worked for me. And we started preliminarily, of course, with the investigation. You know who knew what and when did they know it? And then finally we filed a suit. It was in April of 2014.
 
 [00:34:55] Art Bell:  
 Well, let me ask this: Did you ever get hold of Deep Throat?
@@ -566,7 +566,7 @@ That's right.
 That's right. We don't want to see these cases. We don't want to see you in our courtroom.
 
 [00:43:27] Tess Gerritsen:  
-So, getting back to my case, here's what the chilling part was. Okay, so I it was mine was a breach of contract case because I had a contract. I could not sue for copyright infringement because New Line owned the copyright. But since I can't sue for breach of contract, here is the upshot of this: even if the movie had copied my book word for word, I cannot sue in any way. I can't sue for copyright infringement, and I can't sue for breach of contract
+So, getting back to my case, here's what the chilling part was. Okay, so mine was a breach of contract case because I had a contract. I could not sue for copyright infringement because New Line owned the copyright. But since I can't sue for breach of contract, here is the upshot of this: even if the movie had copied my book word for word, I cannot sue in any way. I can't sue for copyright infringement, and I can't sue for breach of contract
 
 [00:43:57] Art Bell:  
 Because?
@@ -647,7 +647,7 @@ Yeah, but there are things that give me chills because I always wonder. You know
 No, I didn't know that.
 
 [00:48:28] Tess Gerritsen:  
-Yes, we had a you know a fun group of people for dinner every week who some of whom would go into trances and start to channel people from thousands of years.
+Yes, we had a you know a fun group of people for dinner every week, some of whom would go into trances and start to channel people from thousands of years.
 
 [00:48:39] Art Bell:  
 Okay, so you mean as guests?
@@ -707,7 +707,7 @@ Yeah, I know.
 They know, and I'm envious. They're very lucky indeed. They don't have questions, and they don't want to entertain questions. They simply know. And so I guess if it turns out they're wrong, it won't matter, will it?
 
 [00:52:14] Tess Gerritsen:  
-No. And but if you know if they're right, you know, good. That's great. But right now, I think you know when you don't have faith, it's the future is it looks gloomy, and what you are reminded of is that this is what we have every day. Enjoy every single day, or as Warren Zevon once said, "Enjoy every sandwich."
+No. And but if you know if they're right, you know, good. That's great. But right now, I think you know when you don't have faith, the future looks gloomy, and what you are reminded of is that this is what we have every day. Enjoy every single day, or as Warren Zevon once said, "Enjoy every sandwich."
 
 [00:52:36] Art Bell:  
 Yes.
@@ -941,7 +941,7 @@ I know it. It's just sort of falls into this whole question of evil, which I thi
 Sure.
 
 [01:08:53] Tess Gerritsen:  
-Pay attention. So anyway, this the story about Mephisto Club came about because as I have this long term question about what makes somebody do terrible things, and I happen to be browsing in a bookshop in Oxford, England, when I came across a copy of the Book of Enoch.
+Pay attention. So anyway, the story about Mephisto Club came about because I have this long term question about what makes somebody do terrible things, and I happen to be browsing in a bookshop in Oxford, England, when I came across a copy of the Book of Enoch.
 
 [01:09:13] Art Bell:  
 Right.
@@ -1391,7 +1391,7 @@ Hi, Art, this is Kevin, and just to follow up what you're saying. I'm blind. I f
 Yeah.
 
 [01:45:09] Caller 3 (Kevin):  
-And children that sometimes goes into adulthood. And I've gotten the same sense over people. I worked as a medic. I'll follow up one other thing by saying, "That's exactly right about the full moon effect."
+And children that sometimes goes into adulthood. And I've gotten the same sense over people. I worked as a medic. I'll follow up one other thing by saying, "Art's exactly right about the full moon effect."
 
 [01:45:27] Art Bell:  
 Yeah,
@@ -1463,7 +1463,7 @@ You never crammed for a final.
 It all almost sounds when you talk about hypervigilance. It almost sounds as if you're talking about you know stress, the post-traumatic stress disorder, something.
 
 [01:48:36] Caller 4 (Stephen):  
-You know, I would say it would be the same effect, basically. That like Art was saying earlier about deer hunting, it's the fight or flight instinct. I mean, you unlock that part of your brain, and everybody can have it. It's I think it's a very primitive part of our brain that somehow we've forgotten how to use.
+You know, I would say it would be the same effect, basically. That like Art was saying earlier about deer hunting, it's the fight or flight instinct. I mean, you unlock that part of your brain, and everybody can have it. I think it's a very primitive part of our brain that somehow we've forgotten how to use.
 
 [01:48:51] Art Bell:  
 Right?
@@ -2112,7 +2112,7 @@ Right, but even what you are saying, the connection that you are implying exists
 I didn't say it can't be. I just said I have no evidence, except for, except for, you know, as you said, anecdotal.
 
 [02:21:53] Caller 14 (Heather):  
-I think sometimes though that you're you project. Not that I think that sometimes your bonds with people are so close, and I think certain people can feel that those bonds with other people. I don't think that. I don't think it can't happen,
+I think sometimes though that you project. Not that I think that sometimes your bonds with people are so close, and I think certain people can feel that those bonds with other people. I don't think that. I don't think it can't happen,
 
 [02:22:11] Art Bell:  
 Caller. I know, of course, exactly what you're saying, but again, Tess will regard it as anecdotal. And as a scientist, she would have to have some kind of I don't know, great, great study, yeah, great study that would conclusively prove, statistically beyond any shadow of a doubt, that that kind of thing happened, right?
