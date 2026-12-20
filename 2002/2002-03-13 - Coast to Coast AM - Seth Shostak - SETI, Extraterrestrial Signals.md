@@ -1326,7 +1326,7 @@ But it is true that that Jill has been following a signal here. I heard your rem
 Actually, it was more like a question. What would happen if you found something that big during the program?
 
 [01:52:36] Seth Shostak:  
-Yeah. Well, needless to say, I think that it would be it would distract it would distract me a little bit. I guess I'd offer to take you with us to Stockholm to help collect that prize if it came to that. But in fact, Jill did bring over a plot here of what we were just looking at, and this is one of the reasons we don't use those headphones as they always do in the movies to listen for the signals.
+Yeah. Well, needless to say, I think that it would distract me a little bit. I guess I'd offer to take you with us to Stockholm to help collect that prize if it came to that. But in fact, Jill did bring over a plot here of what we were just looking at, and this is one of the reasons we don't use those headphones as they always do in the movies to listen for the signals.
 
 [01:53:00] Art Bell:  
 Yes.

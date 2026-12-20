@@ -1310,7 +1310,7 @@ Yeah.
 Right.
 
 [02:17:28] Graham Hancock:  
-It all ties together, as far as I'm concerned. I still remain convinced that there is a that there is a legacy in ancient Egyptian civilization, which goes back way back, thousands and thousands of years back to precisely the same period that we call the end of the ice age, and that was a period. It wasn't a single moment.
+It all ties together, as far as I'm concerned. I still remain convinced that there is a legacy in ancient Egyptian civilization, which goes back way back, thousands and thousands of years back to precisely the same period that we call the end of the ice age, and that was a period. It wasn't a single moment.
 
 [02:17:48] Art Bell:  
 Exactly.

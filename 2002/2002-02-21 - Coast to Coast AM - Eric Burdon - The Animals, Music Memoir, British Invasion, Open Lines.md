@@ -920,7 +920,7 @@ I mean, you know, Elvis is. I've heard people say that that Elvis was just a phe
 Oh my!
 
 [01:06:52] Eric Burdon:  
-Special, but I think the one thing that Presley did for every for all of us was he made it safe for us to say it's all right to feel good. It's all right to feel sexual. You know, it's all right to feel groovy.
+Special, but I think the one thing that Presley did for all of us was he made it safe for us to say it's all right to feel good. It's all right to feel sexual. You know, it's all right to feel groovy.
 
 [01:07:08] Art Bell:  
 What was it? You know, during a lot of the years that you were doing that, I was Top 40 disc jockey. I was in the air force. I was overseas. I was a disc jockey. I played that music when you were making it, and I remember the women really well, Eric. And I was just a disc jockey, and I remember the women, and I can I can't even imagine what it must have been like for you.
@@ -2372,7 +2372,7 @@ Yeah, really. Scottish, Irish pipes, yeah, and the mixture now. Some of these ba
 Well, see, I'm a musician myself, and I listen to a lot of Pink Floyd. I mean, I'm like 21 years old, but I still like it. I mean, it's really good to listen to, and I listen to all like Hank Williams stuff too. You know, I just blend everything that I listen to as well. So, yeah, I just wondered if you know, ever listen to anything like that.
 
 [02:46:06] Eric Burdon:  
-Oh yeah, yeah, I, you know, I love country music. I love folk music. Anything, anything that's got soul.
+Oh yeah, yeah, I love country music. I love folk music. Anything, anything that's got soul.
 
 [02:46:16] Art Bell:  
 There you are.
