@@ -1237,7 +1237,7 @@ Thank you.
 Basically, I'm around the corner from you over here in Northern Arizona. Back in '97, we had the Phoenix Lights. My wife and I-I would say a couple of days prior to all the hoopla-we were living here in Meadview. She woke me up to that-the sound that goes through your body-and the actual ship took. I had to. I woke up, looked out the window. Sure enough, I just had to let somebody know that has some input to the outside world that they are out there, and I think Chicago might have a little enlightenment to it, along with the folks that you just had on about the crop circles. There's got to be at least fifteen percent of them are real.
 
 [02:14:24] Art Bell:  
-You've got to wonder. I wonder if you, Greg. I wonder if you wonder if if some of this is being manifested by the researchers that are looking for it.
+You've got to wonder. I wonder if you, Greg. I wonder if you wonder if some of this is being manifested by the researchers that are looking for it.
 
 [02:14:35] Caller 17 (Greg):  
 Ah, I've, I, I, yes, I would, and I would say yes. No, it's a great thought. You know, you got to sit and contemplate that after everything we've been through in our lifetime. Absolutely.

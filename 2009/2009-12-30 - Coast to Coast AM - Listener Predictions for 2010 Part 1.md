@@ -1116,7 +1116,7 @@ Very good. I have a prediction for you.
 Good.
 
 [01:16:18] Caller 23:  
-And I do not want this to be like you think I'm stealing from you, like plagiarism or anything. But I think there's going to be a superstorm, but nothing like your book. I think it's going to be a like a hurricane or a typhoon that doesn't quit. It's going to just keep going.
+And I do not want this to be like you think I'm stealing from you, like plagiarism or anything. But I think there's going to be a superstorm, but nothing like your book. I think it's going to be like a hurricane or a typhoon that doesn't quit. It's going to just keep going.
 
 [01:16:37] Art Bell:  
 That's an interesting prediction, isn't it?

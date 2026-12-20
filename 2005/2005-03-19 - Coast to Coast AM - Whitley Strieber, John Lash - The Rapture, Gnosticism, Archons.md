@@ -340,7 +340,7 @@ No, we're not. And well, there's the Kyoto Protocol, which is an attempt to do s
 [00:34:52] Art Bell:  
 Well, I thought very hard when the United States declined to sign the protocol, and I'm not sure. You know, having thought it through, I might not have made a different decision, Whitley. Had I been president, I might not have signed it either. I mean, it would put such a grinding halt to so much of our economy that -
 
-[00:35:14] Whitley Strieber:  
+[00:35:14] Art Bell:  
 It's a real problem for our country.
 
 [00:35:16] Art Bell:  

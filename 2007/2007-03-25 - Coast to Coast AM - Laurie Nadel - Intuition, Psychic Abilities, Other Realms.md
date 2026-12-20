@@ -1215,7 +1215,7 @@ Well, again, you have to know how where is it? What's your personal signal? And 
 Yeah, I wonder if you'd want to. Well, this has all been very educational for me. I hope people will take the time to look at your website, take advantage of the offer, and get your book, Doctor. Thank you for being here.
 
 [02:36:08] Laurie Nadel:  
-Thank you so much for having me as your guest. I really enjoyed it.
+Thank you so much for having me as your guest. I've really enjoyed it.
 
 [02:36:12] Art Bell:  
 Good night, Doctor.

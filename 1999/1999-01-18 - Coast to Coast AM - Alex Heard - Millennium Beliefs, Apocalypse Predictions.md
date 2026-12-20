@@ -1064,7 +1064,7 @@ Right.
 But I just was never at the right place.
 
 [00:52:38] Art Bell:  
-Huh. Well, you've also looked at Dr. Greer, Stephen Greer, Annie and Byron Kirkwood. I've interviewed all of these people. What kind of conclusions did you come to?
+Huh. Well, you've also looked at Dr. Greer, Steven Greer, Annie and Byron Kirkwood. I've interviewed all of these people. What kind of conclusions did you come to?
 
 [00:52:53] Alex Heard:  
 Well, on the Earth Changes, I spent a lot of time. I that was one of the other groups that I learned about long ago. I was at a New Age Expo in New York, and a guy who I've lost track of named Matthew Stenger was giving a lecture about the Earth Changes, and everything he talked about I'd never heard before, and he showed the map that Lori Toye produced.

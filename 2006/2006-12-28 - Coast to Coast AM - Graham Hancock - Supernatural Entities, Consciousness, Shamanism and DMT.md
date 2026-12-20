@@ -909,7 +909,7 @@ All right, east of the Rockies, Kathy, Westfield, Mass. You're on with Graham Ha
 Oh, good morning to both of you. My question to you is: Have you ever read or even looked at the book Urantia?
 
 [02:29:00] Graham Hancock:  
-Interesting synchronicity there. A copy of the book Urantia was was given to me in Boulder, Colorado, just this this November, just just less than two months ago. And by but my goodness, it's a very big book.
+Interesting synchronicity there. A copy of the book Urantia was given to me in Boulder, Colorado, just this November, just less than two months ago. And my goodness, it's a very big book.
 
 [02:29:17] Caller 15 (Kathy):  
 It's a very big book.
