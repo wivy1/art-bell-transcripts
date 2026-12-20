@@ -347,7 +347,7 @@ It must. You know, I'm going, you know, through trying to remember what these yo
 1,200 yards. So that would have been about 3,600 feet at least. That was the first expedition into the hole.
 
 [00:14:02] Art Bell:  
-So you let it all the way out.
+So you let it all the way out?
 
 [00:14:03] Mel Waters:  
 That's right.

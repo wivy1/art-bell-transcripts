@@ -2060,7 +2060,7 @@ Nine feet in diameter.
 Nine feet in diameter. This one had a metal collar around it.
 
 [01:39:49] Art Bell:  
-A metal collar.
+A metal collar?
 
 [01:39:50] Mel Waters:  
 Metal, solid metal collar.
@@ -3377,7 +3377,7 @@ Oh, okay. And so I take it out of my pocket, and it's a 1943 Roosevelt dime. The
 Oh my God!
 
 [02:44:06] Mel Waters:  
-Up there in Nevada, Chinese red envelope, and they said they. And I said, Tom, I said, you know how valuable this thing is. I said, you know what this would sell at a coin auction. They said, No, you have to have it. You need to have this.
+Up there in Nevada, Chinese red envelope, and they said they. And I said, Tom, I said, you know how valuable this thing is. I said, "You know what this would sell at a coin auction?" They said, "No, you have to have it. You need to have this."
 
 [02:44:26] Art Bell:  
 Do you have it now?

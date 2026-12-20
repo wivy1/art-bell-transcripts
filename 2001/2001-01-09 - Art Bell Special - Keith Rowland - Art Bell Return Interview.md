@@ -92,7 +92,7 @@ Well, there was a lot of speculation before an announcement that you were coming
 No, that really wasn't it. For some reason, the audience out there, when they heard that we were about to get the license, grasped that and suggested to themselves that it would be a way I'd be back on the air. But no, we simply allowed that rumor to live. We didn't reach out and squash it because it served to mask what was really going on, which was negotiation to return to Coast to Coast AM.
 
 [00:05:58] Keith Rowland:  
-Well, prior to that happening, were you listening to the show at all? Did you get it? Did you listen much to the radio?
+Well, prior to that happening, were you listening to the show at all? Did you listen much to the radio?
 
 [00:06:03] Art Bell:  
 No, I hardly ever listened, Keith. In fact, even when I was on the air and had the opportunity to listen to my own program in repeat on the weekends or in repeat, you know, after the show, I never listened. I couldn't handle listening, and listening to it when I was gone was painful as well. So no, I didn't.
