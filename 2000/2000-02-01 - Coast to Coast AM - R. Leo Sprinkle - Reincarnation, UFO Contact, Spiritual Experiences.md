@@ -191,10 +191,7 @@ Yeah, well, that's what everybody wants is the flying saucer to come down and th
 Oh, those are are very startling. That's very startling footage. It's actually footage, and you can see them moving around.
 
 [00:25:35] R. Leo Sprinkle:  
-Yes.
-
-[00:25:35] R. Leo Sprinkle:  
-The physical evidence is overwhelming.
+Yes. The physical evidence is overwhelming.
 
 [00:25:38] R. Leo Sprinkle:  
 The psychological evidence is overwhelming. The biological evidence is overwhelming. But to my view, the spiritual evidence is what people fear. The implications of what it will mean to us as humanity, as souls-that's what we fear, and so that's why we continue to play the game of let's just argue about the physical evidence.
@@ -1101,10 +1098,7 @@ I ran down to get a portable phone.
 Oh, I see. I didn't know how much of it was physical and how much it was emotional.
 
 [01:49:03] Caller 5:  
-No,
-
-[01:49:03] Caller 5:  
-It's. I've done a lot of reading about this.
+No, I've done a lot of reading about this.
 
 [01:49:06] R. Leo Sprinkle:  
 Well, the comment is well taken. That many people argue that going from one life to another, if we remembered everything about the past, then we might be flooded with more than we could deal with. And I remember talking with my wife one time when we were jogging early in the morning and the sun was coming over the hill. And I said, " This is great. Let's get together in the next lifetime." And she said, " Please, one life at a time.

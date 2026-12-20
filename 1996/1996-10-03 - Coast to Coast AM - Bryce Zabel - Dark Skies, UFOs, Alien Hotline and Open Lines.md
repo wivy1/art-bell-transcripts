@@ -20,7 +20,7 @@ Well, you-I mean, you know-it is. Any TV series is hard to get on on on the air 
 Okay. Who who who? And well, I I don't give me names, but I mean, what kind of static did you take?
 
 [00:05:14] Bryce Zabel:  
-Well, mostly it's the concept that to get on the air these days, you know, you have to have something that someone can look at and go, well, that that ought to work. And despite the success of the X-Files, I don't think that people would necessarily say, well, you know, a UFO show should just work on its own. I think we had to prove to NBC and that that we had a show that had legs. So when I say the resistance, I mean, I mean, we we've had a remarkably good run. But I mean, once you take this kind of material and you float it out there, then a lot of people want to give you their comments. And the you know, the hardest thing in any television series is to maintain a consistent vision of any kind. So that's been our biggest struggle, I think.
+Well, mostly it's the concept that to get on the air these days, you know, you have to have something that someone can look at and go, well, that that ought to work. And despite the success of the X-Files, I don't think that people would necessarily say, well, you know, a UFO show should just work on its own. I think we had to prove to NBC and that that we had a show that had legs. So when I say the resistance, I mean, we we've had a remarkably good run. But I mean, once you take this kind of material and you float it out there, then a lot of people want to give you their comments. And the you know, the hardest thing in any television series is to maintain a consistent vision of any kind. So that's been our biggest struggle, I think.
 
 [00:05:58] Art Bell:  
 All right, if there is a vision, that vision thing that Bob Dole has so much trouble about, with respect to Dark Skies, what is the vision?
@@ -167,7 +167,7 @@ We don't think they're we don't think they're warm and fuzzy.
 That's a good answer.
 
 [00:17:30] Bryce Zabel:  
-We we we reject the notion of the benevolent space brothers. I think that you're certainly accurate. I mean, when *Close Encounters* came out, I remember a common conversation had by people after they came out of that movie was, "Boy, you know, if they would just land in my backyard, I'd get on and go away with them."
+We reject the notion of the benevolent space brothers. I think that you're certainly accurate. I mean, when *Close Encounters* came out, I remember a common conversation had by people after they came out of that movie was, "Boy, you know, if they would just land in my backyard, I'd get on and go away with them."
 
 [00:17:50] Art Bell:  
 That's right,
@@ -275,7 +275,7 @@ Even if I was a big baseball fan, I'd have to change now. I guess.
 Well, I'm going to tell you what to hope for. I too am not a big baseball fan, though I'm on many stations that, for example, ABC in Los Angeles carry the Dodgers, so they probably don't want to hear this. But, but you know, it preempts me from time to time, and frankly, I'm hoping the Umps go out on strike and stay out, ending the season forever. Anyway, so you'll be back in two weeks. I don't suppose you want to tell us anything about what is coming.
 
 [00:27:51] Bryce Zabel:  
-Oh, I'd love to tell you about all kinds of things that are coming. I, a long time ago, had this conversation with Brent when we were talking about, you know, if we in success would would our our timeline end up posted on the internet, and and would we have to be very careful about, you know, whether our scripts would be posted and things like that. And we decided there were only two tactics you could take. You could either try to keep a lid on something which maybe you could never keep a lid on, or you could be a little more open about it and let the people who don't want to know some of the things that are coming tune out. So we we've taken the attitude that unlike some shows and movies that number their scripts and try to keep them from getting out because I guess they're paranoid. We we we have enough paranoia in our show that we don't need to have it in our in our lives as well. All right, so I'll be happy to talk about anything that's coming up.
+Oh, I'd love to tell you about all kinds of things that are coming. I, a long time ago, had this conversation with Brent when we were talking about, you know, if we in success would would our our timeline end up posted on the internet, and and would we have to be very careful about, you know, whether our scripts would be posted and things like that. And we decided there were only two tactics you could take. You could either try to keep a lid on something which maybe you could never keep a lid on, or you could be a little more open about it and let the people who don't want to know some of the things that are coming tune out. So we we've taken the attitude that unlike some shows and movies that number their scripts and try to keep them from getting out because I guess they're paranoid. We have enough paranoia in our show that we don't need to have it in our in our lives as well. All right, so I'll be happy to talk about anything that's coming up.
 
 [00:28:48] Art Bell:  
 All right, we did get a fax from the guy who sent this. Said it was a joke. Ha ha ha, not funny. So not funny.
@@ -449,7 +449,7 @@ Well, the ganglion, you know, there's a couple of things about the ganglion. Fir
 I said it looked real to me.
 
 [00:40:14] Bryce Zabel:  
-Well, Todd Masters does our special effects, the the creature effects, and he's he's a pro, and he he he really delivered the the goods on that thing.
+Well, Todd Masters does our special effects, the the creature effects, and he's he's a pro, and he really delivered the the goods on that thing.
 
 [00:40:24] Art Bell:  
 Well, it was more than metaphorical. Something coming out of this guy's head. Well, see,
@@ -740,7 +740,7 @@ Thank you very much.
 And second of all, I like the JFK movie feel, the the faction type of feel that the show has. And third of all, try not to get out of the '60s too fast. I enjoy the '60s area, and also when you get into the '70s, I hope you can work in the UFO influence on disco music.
 
 [00:56:48] Bryce Zabel:  
-You know, you are not the first person, my friend, to to to bring up the disco connection. So we could hardly miss that out. Well, you know, you're right about the '60s. We are not going. We're moving on a collision course with New Year's Eve, nineteen ninety nine, for what will amount to, let's see, if this is we're coming up on New Year's of ninety six. So, and three years from now, we'll be arriving there. So that's that's our time frame. We plan to spend this season in sixty four, sixty five, and potentially getting into sixty six, and then next season we we plan to do basically the late sixties through the end of Watergate.
+You know, you are not the first person, my friend, to bring up the disco connection. So we could hardly miss that out. Well, you know, you're right about the '60s. We are not going. We're moving on a collision course with New Year's Eve, nineteen ninety nine, for what will amount to, let's see, if this is we're coming up on New Year's of ninety six. So, and three years from now, we'll be arriving there. So that's that's our time frame. We plan to spend this season in sixty four, sixty five, and potentially getting into sixty six, and then next season we we plan to do basically the late sixties through the end of Watergate.
 
 [00:57:29] Caller 5 (Tim):  
 Terrific. Well, and I know unfortunately ratings has a great deal to do with the success. So I hope that everyone that's listening who hasn't tuned in will take advantage and watch the show, and if they like it, make some kind of public comment about it, so the thing stays on the air.
@@ -821,7 +821,7 @@ We're going to definitely get involved in in the whole Watergate affair.
 I knew it. Yes, I knew it.
 
 [01:03:03] Bryce Zabel:  
-And and and I can only phrase this as a question: Who do you think is Deep Throat? Well, we're going to tell you. That's one thing that Dark Skies does. We we don't tease; we provide answers.
+And I can only phrase this as a question: Who do you think is Deep Throat? Well, we're going to tell you. That's one thing that Dark Skies does. We we don't tease; we provide answers.
 
 [01:03:15] Art Bell:  
 You're going to tell us who Deep Throat was.
@@ -893,7 +893,7 @@ I guess we just hadn't gotten around to it. I don't claim to have invented Super
 Bryce, with your experience in network television, how many shows are proposed to the major networks versus how many eventually get on the air?
 
 [01:07:14] Bryce Zabel:  
-It's a it's a shocking amount that they develop every every year. First of all, you know there's there's ten thousand members of the Writers Guild for just for an example, and and a lot of them are TV writers and trying to pitch shows to the network. the network, you know, hears thousands of pitches. There's no single network, but all the networks hear thousands of pitches out of which they may decide to, you know, develop scripts for several hundred. Out of which they may, you know, well, they actually they might develop more scripts than that. But I mean, it's a winnowing process, and it's one hoop after another. And to actually get a show on the air is is is very very difficult. And and so you know, when once you you get one on, you want to do everything you can to keep it on. That's for sure.
+It's a it's a shocking amount that they develop every every year. First of all, you know there's there's ten thousand members of the Writers Guild for just for an example, and and a lot of them are TV writers and trying to pitch shows to the network. the network, you know, hears thousands of pitches. There's no single network, but all the networks hear thousands of pitches out of which they may decide to, you know, develop scripts for several hundred. Out of which they may, you know, well, they actually they might develop more scripts than that. But I mean, it's a winnowing process, and it's one hoop after another. And to actually get a show on the air is very very difficult. And and so you know, when once you you get one on, you want to do everything you can to keep it on. That's for sure.
 
 [01:08:01] Art Bell:  
 See, that's good. You just stopped a bunch of eighteen year olds from packing from your earlier statement.
@@ -923,7 +923,7 @@ Hopefully, a little bit. Right now, we're having trouble meeting our exact budge
 Hey, listen. You mentioned you worked on the Superman thing. Sure. Any reaction to the recent news that Superman is marrying Lois Lane? Is that a mistake?
 
 [01:10:13] Bryce Zabel:  
-Well, you know, in in the world of television, there is a sort of a phrase that you you you have to keep up that unresolved sexual tension or UST, and that's what Lois and Clark have had for three seasons, and that's what Lois Lane and Clark Kent Exactly. Is it a mistake? I don't think it's a mistake because you have to grow or die in this business, and and they're simply doing with their characters what I think that we've, you know, are we're planning to do, which is to let people grow up and and and change. And Superman, by the way, is no longer quite the character that all of us grew up with. I mean, he's got long hair now, and he he gets angry, and he you know he has a whole lot of human like foibles for an alien from Krypton.
+Well, you know, in in the world of television, there is a sort of a phrase that you you you have to keep up that unresolved sexual tension or UST, and that's what Lois and Clark have had for three seasons, and that's what Lois Lane and Clark Kent Exactly. Is it a mistake? I don't think it's a mistake because you have to grow or die in this business, and and they're simply doing with their characters what I think that we've, you know, are we're planning to do, which is to let people grow up and change. And Superman, by the way, is no longer quite the character that all of us grew up with. I mean, he's got long hair now, and he he gets angry, and he you know he has a whole lot of human like foibles for an alien from Krypton.
 
 [01:11:03] Art Bell:  
 I mean, domestic abuse for Lois would be a horror.
@@ -1106,7 +1106,7 @@ California.
 California, all right. Bryce, what about God? You know, she mentioned God. Will the series, in any way, touch on a creative force?
 
 [01:18:28] Bryce Zabel:  
-I think I think you can't do a series about another life form that is perceived as a hostile one to ours, and not get involved with what is God and is is is God God to everybody, and I think these are all issues. And in fact, I must tell you, we're doing an episode that takes place during the Alaska earthquake, where it's about it's about faith and whether you you know what you believe in and so forth, and is quite interesting. The issue you raise, listen, I don't have any great answers to the the ultimate mystery of the universe, but I think that you cannot do a show of this level without looking square in the eye of the idea of a creator and coming up with at least some take on it. So we'll give it a shot.
+I think you can't do a series about another life form that is perceived as a hostile one to ours, and not get involved with what is God and is God God to everybody, and I think these are all issues. And in fact, I must tell you, we're doing an episode that takes place during the Alaska earthquake, where it's about it's about faith and whether you you know what you believe in and so forth, and is quite interesting. The issue you raise, listen, I don't have any great answers to the the ultimate mystery of the universe, but I think that you cannot do a show of this level without looking square in the eye of the idea of a creator and coming up with at least some take on it. So we'll give it a shot.
 
 [01:19:17] Art Bell:  
 Will you play with the concept that those aliens created us?
@@ -1172,7 +1172,7 @@ Well, I'll tell you one thing. I'm enjoying is I'm loving how this the word gang
 Oh, I'm sure you do. I'm telling you, it was a it was it was one of the you've almost got to turn away from the TV screen moments.
 
 [01:24:43] Bryce Zabel:  
-You know, we were all wondering, and I'm still wondering, because they haven't tested this thing to death yet. Although I'm sure they will. You you you always sort of start a TV series and say, well, what do I think the audience wants? What can I give them that'll that'll be fun and make this a worthwhile, you know, experience to watch? And the the whole ganglion thing may or may not be. I mean, I know I've already, you know, on the internet seen that some people are appalled by it and some people love it. That's right. I guess that's where we are.
+You know, we were all wondering, and I'm still wondering, because they haven't tested this thing to death yet. Although I'm sure they will. You always sort of start a TV series and say, well, what do I think the audience wants? What can I give them that'll that'll be fun and make this a worthwhile, you know, experience to watch? And the the whole ganglion thing may or may not be. I mean, I know I've already, you know, on the internet seen that some people are appalled by it and some people love it. That's right. I guess that's where we are.
 
 [01:25:16] Art Bell:  
 No, that's exactly right. Some people are appalled by it, and it was slightly appalling in one way. In a very
@@ -1190,13 +1190,13 @@ Well, I'll tell you one thing, Art. We we like to look at our series as kind of 
 Sure.
 
 [01:25:45] Bryce Zabel:  
-And so the the the notion that there there is an Alien Autopsy film that there have been knockoffs of it, you know, that may or may not be true, all of that will figure prominently into Dark Skies when we catch up with the time of the Alien Autopsy. I will tell you this, by the way, when we were shooting Dark Skies, we talked to a number of people that we were trying to hire to do our creature effects and also the computer generated effects, and we ran across someone who said that he had been approached in Europe to do the Fox autopsy film, to do the special effects for it. So, so, and and I find that shocking. I don't find it shocking that the thing is fake because it looks like a fake to me, and I think it's been fairly much talked about in that regard. But I find it shocking that Fox might actually have paid somebody to.
+And so the notion that there there is an Alien Autopsy film that there have been knockoffs of it, you know, that may or may not be true, all of that will figure prominently into Dark Skies when we catch up with the time of the Alien Autopsy. I will tell you this, by the way, when we were shooting Dark Skies, we talked to a number of people that we were trying to hire to do our creature effects and also the computer generated effects, and we ran across someone who said that he had been approached in Europe to do the Fox autopsy film, to do the special effects for it. So, so, and and I find that shocking. I don't find it shocking that the thing is fake because it looks like a fake to me, and I think it's been fairly much talked about in that regard. But I find it shocking that Fox might actually have paid somebody to.
 
 [01:26:37] Art Bell:  
 Well, yes and no. Now remember some of the the better special effects people who Fox had on and said we can't do this.
 
 [01:26:45] Bryce Zabel:  
-Sure, I I I think they were trying to say something to get on TV.
+Sure, I think they were trying to say something to get on TV.
 
 [01:26:50] Art Bell:  
 Ah, you could have done it.
@@ -1379,7 +1379,7 @@ Yeah, three people, full time,
 Helicopter.
 
 [01:35:41] Bryce Zabel:  
-And and and and even at that, if you were to look at our crop circle up close, it wouldn't bear inspection because the stalks were hardly swirled. We just crushed them down.
+And even at that, if you were to look at our crop circle up close, it wouldn't bear inspection because the stalks were hardly swirled. We just crushed them down.
 
 [01:35:50] Art Bell:  
 I see.
@@ -1625,7 +1625,7 @@ Yeah, it was like a piece of gold.
 Oh right, yes, he found he literally found a a gold plate in the crop circle that that had the the hive glyph. That is what we call it, which was also the the that is the symbol of what will come to be known as singularity, and we'll explain that in future episodes.
 
 [01:48:35] Caller 15 (Al):  
-Oh okay, and the and the two comments were well. I don't I don't mean to sound like a bad guy here, but in the second episode, I believe it was when the when when the the military parade was supposed to be taking place during Kennedy's funeral? I guess I guess part of the parade was some military planes flying overhead, and then the Air Force one, and I guess it showed that it was a seven forty-seven.
+Oh okay, and the and the two comments were well. I don't mean to sound like a bad guy here, but in the second episode, I believe it was when the when when the the military parade was supposed to be taking place during Kennedy's funeral? I guess I guess part of the parade was some military planes flying overhead, and then the Air Force one, and I guess it showed that it was a seven forty-seven.
 
 [01:49:03] Bryce Zabel:  
 I believe we said it was a seven zero seven.
@@ -1634,7 +1634,7 @@ I believe we said it was a seven zero seven.
 Oh, I might be wrong, but
 
 [01:49:07] Bryce Zabel:  
-I so and I I I was led to believe that's accurate. I think that is accurate.
+I so and I was led to believe that's accurate. I think that is accurate.
 
 [01:49:12] Art Bell:  
 Seven zero seven.
@@ -1721,7 +1721,7 @@ I don't think it's hurting anything, and and I believe that the fact that I'm on
 Yes
 
 [01:52:47] Bryce Zabel:  
-Of the real situation. So I think I think we are dramatic proof that of the negation of that.
+Of the real situation. So I think we are dramatic proof that of the negation of that.
 
 [01:52:54] Art Bell:  
 Well, in in one sense certainly that's true, and I think most people understand it is a TV show, but there are a lot of you know true believers out there that are somewhat offended at what it's psychologically doing to the American people. In other words, if we are being prepared for contact, surely that thing yanked from that guy's brain isn't isn't help anybody to walk up to the nearest spaceship, but you're saying they shouldn't.
@@ -2165,7 +2165,7 @@ No,
 It has to come.
 
 [02:13:29] Art Bell:  
-No, the answer is no. I I I think that well, or maybe you could imply that from that. I think that God, I you know, there's some things right now I can't talk about. I I you've heard me say that, and I I really can't. You mentioned smoking gun. I think that within months you will be aware of information that may be in that category, and I can't go beyond that, my friend. I'm really sorry, I can't.
+No, the answer is no. I think that well, or maybe you could imply that from that. I think that God, I you know, there's some things right now I can't talk about. I I you've heard me say that, and I I really can't. You mentioned smoking gun. I think that within months you will be aware of information that may be in that category, and I can't go beyond that, my friend. I'm really sorry, I can't.
 
 [02:13:58] Caller 22 (Terry):  
 Well, let me ask you one last thing. Linda Howe said that they would that y'all would update us in a couple weeks.
@@ -2189,7 +2189,7 @@ All right.
 All right, thank you,
 
 [02:14:09] Art Bell:  
-Sir. Thank you. As soon as we are able to tell you more, we will. But there's a lot going on. I can say that. I just I can't say any more. I'm sorry. It will become apparent to you in in in near time. That's all I can say. And I'm really sorry. I know. I'm I will be absolutely as open as can be with regard to the materials that I have. I I can promise you that. With respect to additional evidence, there's going to be some very serious information developing, and I I I can't say any more than that. All right. But with respect to my materials, and the ongoing testing, be assured you will know as we know. first time caller line, you're on the air. Hi.
+Sir. Thank you. As soon as we are able to tell you more, we will. But there's a lot going on. I can say that. I just I can't say any more. I'm sorry. It will become apparent to you in near time. That's all I can say. And I'm really sorry. I know. I'm I will be absolutely as open as can be with regard to the materials that I have. I I can promise you that. With respect to additional evidence, there's going to be some very serious information developing, and I can't say any more than that. All right. But with respect to my materials, and the ongoing testing, be assured you will know as we know. first time caller line, you're on the air. Hi.
 
 [02:15:04] Caller 23:  
 Yeah, hi, Art. I saw that flash last night.
@@ -3125,7 +3125,7 @@ And there is Hancock and Bauval.
 Bauval, you know them.
 
 [02:50:26] Caller 38:  
-Yes. They they they know of what.
+Yes. They know of what.
 
 [02:50:30] Art Bell:  
 Will there be danger when the chamber of the Sphinx is opened? Will there be danger for those who are there?
@@ -3155,7 +3155,7 @@ The planet. It is not a planet. It is the gaseous outlet. It is what you have se
 Are we talking about digestive troubles here, or? Oh no, I see. You mean the gaseous formation of new stars that Hubble is seeing.
 
 [02:51:22] Caller 38:  
-In in in the sense, yes, we are energy.
+In the sense, yes, we are energy.
 
 [02:51:26] Art Bell:  
 All right, energy beings. All right. Well, I appreciate that. No specific planet, but from an area of gas. And if the star star is birthing there, it would have to be hot gas, wouldn't it? East of the Rockies, you're on the air.
@@ -3683,7 +3683,7 @@ Well, I'll give that some thought, but I just think Earther is not politically c
 Okay, how about half human?
 
 [03:07:33] Art Bell:  
-Half human. I mean, that that that sort of sounds insulting too.
+Half human. I mean, that sort of sounds insulting too.
 
 [03:07:37] Caller 48:  
 Well, I'm sorry, Mister Bell. That's a fact. I don't know how to get back to my planet. I'm stuck here until I die. I don't want to get rich.

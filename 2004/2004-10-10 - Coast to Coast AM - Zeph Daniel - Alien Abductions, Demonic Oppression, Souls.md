@@ -481,7 +481,7 @@ Well, you got to read the story here, sir.
 I don't think it's. I think manhood has a lot more to do with your mental state than it has to do with anything physiologic?
 
 [00:42:46] Art Bell:  
-You think so? Okay, all right. Thank you very much for the call, and good luck in your new life. We'll have a guest, Zeph Daniel, coming up right after the news break at the top of the hour from the High Desert in the middle of the night, which is where we do our very best work. You're listening to Coast to Coast AM.
+You think so? You think so, huh? Okay, all right. Thank you very much for the call, and good luck in your new life. We'll have a guest, Zeph Daniel, coming up right after the news break at the top of the hour from the High Desert in the middle of the night, which is where we do our very best work. You're listening to Coast to Coast AM.
 
 [00:44:51] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at 1-775-727-1295. The first time caller line is 1-775-727-1222 to talk with Art Bell from east of the Rockies. Call toll free at 1-800-825-5033. From west of the Rockies, call 1-800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 1-800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.

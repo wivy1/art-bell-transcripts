@@ -1783,9 +1783,6 @@ Yeah. I don't. I don't.
 [02:03:40] Art Bell:  
 Well. What? Why?
 
-[02:03:43] Bob Lazar:  
-I just.
-
 [02:03:44] Art Bell:  
 No, go ahead. Just whisper it in my ear.
 

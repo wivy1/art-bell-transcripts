@@ -823,10 +823,7 @@ They've got three different types. They've got hiragana and katakana, which is t
 That's right. That's right. I remember I learned out of necessity because I would have starved to death and had a burst bladder had I not begun to learn. All right, I want to put you on the line with a couple of people from this country.
 
 [01:27:54] Art Bell:  
-Right.
-
-[01:27:54] Art Bell:  
-So let's try it. Bear in mind, folks, there is a delay between here and Japan, obviously. So you need to sort of ask your question, and then we'll get the answer from Peter. Wildcard line, you're on the air with Peter Hadfield in Tokyo. Hello,
+Right. So let's try it. Bear in mind, folks, there is a delay between here and Japan, obviously. So you need to sort of ask your question, and then we'll get the answer from Peter. Wildcard line, you're on the air with Peter Hadfield in Tokyo. Hello,
 
 [01:28:07] Caller 1 (Tim):  
 Peter Art. How do you do? Tim from Cold Lake, Canada. My favorite subject: earthquakes. I've been listening to Art Bell for four years, and got turned on to all the links on earthquake sites, and I've been monitoring them closely the last four years, and just amazed at the frequency of activity that's been going on in the last, well, maybe three, four months, and especially Japan, that region, that's just like it's filling the charts with all these small ones and the occasional larger one. You were talking earlier, Peter, about subduction and subversion zones.

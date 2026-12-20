@@ -393,7 +393,7 @@ So how in the world could that ever be done?
 [00:33:55] Marc Davenport:  
 Well, if these things have some kind of generator aboard or or whatever it is, something that creates a field around the craft that warps spacetime, then that craft is totally enveloped in that field, so that it's carrying its own little private universe around with it. It's outside of our normal spacetime, and it's sort of like the idea of a fly flying around inside your car, and you're traveling down the road at seventy miles an hour or sixty five if you want to be legal, and this fly is just buzzing around your car. It has no idea that you're going that fast because it's totally encased inside the car.
 
-When you slam on the brakes because someone turns and tries to do the fly still buzzes around, totally unconcerned about what's happening outside, even though the air outside is rushing by at 65 miles an hour.
+When you slam on the brakes because someone turns in front of you, the fly still buzzes around, totally unconcerned about what's happening outside, even though the air outside is rushing by at 65 miles an hour.
 
 [00:34:49] Art Bell:  
 That's a good analogy.

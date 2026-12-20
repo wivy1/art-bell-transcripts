@@ -1624,9 +1624,6 @@ What we need him to do is to put up in the chat room a phone number where you ca
 [01:09:27] Art Bell:  
 All right.
 
-[01:09:27] Art Bell:  
-All right.
-
 [01:09:27] Richard C. Hoagland:  
 And we have people who are watching who will call me or email me.
 

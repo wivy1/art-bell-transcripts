@@ -2625,13 +2625,19 @@ Yeah.
 Here it goes, people. Here it goes.
 
 [02:33:12] Art Bell:  
-Supposed to be hell. It's from a rock band, which. I hear the flame.
+It's supposed to be hell. It's from a rock band.
+
+[02:33:18] Art Bell:  
+I hear the flame.
 
 [02:33:22] Art Bell:  
 Yeah. I hear screaming.
 
 [02:33:25] Art Bell:  
-All right. Well, there it is. All right. That's their depiction of hell. Then there's the other hell. You see, this purports to be a real recording of hell. one taken in Siberia, Russia, where they drilled the deepest hole in the world. This was carried on news services, and then lowered mics into the hole. The scientists, after hearing the following, fled the site. Here it is. Listen. Now, if you pulled that sound out of a hole, you'd probably take off too, wouldn't you? First time caller line, you're on the air. Hello.
+All right. Well, there it is. All right. That's their depiction of hell. Then there's the other hell. You see, this purports to be a real recording of hell. one taken in Siberia, Russia, where they drilled the deepest hole in the world. This was carried on news services, and then lowered mics into the hole. The scientists, after hearing the following, fled the site. Here it is. Listen.
+
+[02:34:24] Art Bell:  
+Now, if you pulled that sound out of a hole, you'd probably take off too, wouldn't you? First time caller line, you're on the air. Hello.
 
 [02:34:33] Caller 32 (Frank):  
 Hello, Art.

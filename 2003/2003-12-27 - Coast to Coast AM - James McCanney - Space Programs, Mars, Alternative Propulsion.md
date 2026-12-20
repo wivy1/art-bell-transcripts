@@ -728,13 +728,7 @@ Well, the real logical reason for going to the moon is, first of all, it's a ste
 True.
 
 [00:58:29] James McCanney:  
-Just an example, you would have to collect and orbit a good amount of space material and equipment to then go to Mars. If two thirds of our Martian probes, which are unmanned, fail, going to Mars
-
-[00:58:48] Art Bell:  
-And they do,
-
-[00:58:49] James McCanney:  
-What is our probability of sending a first-time craft out there with people on it? Have it succeed?
+Just an example, you would have to collect and orbit a good amount of space material and equipment to then go to Mars. If two thirds of our Martian probes, which are unmanned, fail going to Mars, what is our probability of sending a first-time craft out there with people on it and have it succeed?
 
 [00:58:56] Art Bell:  
 It's a crashingly good point.

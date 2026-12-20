@@ -16,7 +16,7 @@ All right, here we go. Who is Brittany Petros? Well, along with ten other people
 Hi, thank you. Thanks for having me. What an introduction. Wow.
 
 [00:05:36] Art Bell:  
-What an introduction! Wow. Well, thank you. Well, we really, as I said, my wife and I fell in love with the show. So, what we want to do, if we can, by the way, the guest I'm going to have on in the next hour turned down the job of producing Big Brother.
+Well, thank you. Well, we really, as I said, my wife and I fell in love with the show. So, what we want to do, if we can, by the way, the guest I'm going to have on in the next hour turned down the job of producing Big Brother.
 
 [00:05:48] Brittany Petros:  
 Really?
@@ -874,7 +874,7 @@ Well, you have to remember, Big Brother was quite different. It really was like 
 Sure.
 
 [00:53:45] Burt Kearns:  
-One thing that Big Brother did show is that reality is often boring. It's not a thrill a minute. It's not lot. It's not action packed all the time. And that's that was one of the things. One of the things that they think about now is they're going into a second season of Big Brother.
+One thing that Big Brother did show is that reality is often boring. It's not a thrill a minute. It's not action packed all the time. And that's that was one of the things. One of the things that they think about now is they're going into a second season of Big Brother.
 
 [00:54:01] Art Bell:  
 Well, as you considered possibly producing that TV show, what were your thoughts about how you would have produced it? Would it have been different than what we saw on TV?

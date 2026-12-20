@@ -483,11 +483,8 @@ Oh, that's fascinating! Absolutely fascinating. All right. Computers now. Comput
 [01:06:45] Stuart Hameroff:  
 Well, I think if a computer could possibly be conscious someday, it would have to be a specific type of quantum computer, not a classical computer. But let me just talk about classical computers for a moment, because many you know AI, artificial intelligence, computer scientists, technology people believe that computers will eventually, inevitably, attain the capacity and function of the human brain, and will therefore become conscious. And that you know Moore's law that the computer computing power doubles you know per area every year and a half or so has held true, and they project that out and then make a estimate of the brain computational power, based on neurons as the fundamental unit, and if you extrapolate those two lines, they meet. I don't know, 2030 or something like that. So, that is the proposed point at which computers will become equivalent to the brain, therefore consciousness. And Ray Kurzweil calls this the singularity, and this made kind of a big deal about it. I personally think it's a bunch of -
 
-[01:07:52] Art Bell:  
-Baloney.
-
 [01:07:52] Stuart Hameroff:  
-Baloney.
+baloney.
 
 [01:07:52] Art Bell:  
 All right. So wait a minute. You're saying that based on Moore's law, if it doesn't break down before 2030, and we continue to double between now and 2030, at 2030, there would be an equivalency between the human brain and even the computers we have today in 2030.

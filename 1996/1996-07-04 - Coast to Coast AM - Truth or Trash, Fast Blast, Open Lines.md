@@ -1088,7 +1088,7 @@ So I had to pay off a few bills, so I held back like like $6,000, and I called m
 Yeah.
 
 [00:53:43] Caller 25 (Roger):  
-Okay, it's Comparator Systems. Now, somebody's knowledgeable about trading and the stock market. Don't don't know what I'm talking about. Okay, so I sank $50,000 in there.
+Okay, it's Comparator Systems. Now, if somebody's knowledgeable about trading in the stock market, they'll know what I'm talking about. Okay, so I sank $50,000 in there.
 
 [00:53:53] Unknown Speaker 1:  
 Huh.

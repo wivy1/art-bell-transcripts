@@ -1553,11 +1553,8 @@ No, no kidding. So I mean, you really think then these people who are issuing th
 [01:43:18] Richard Perez:  
 Yeah, and they're also basing their pricing at you know $1.50 to $1.70 a gallon on gasoline. When gasoline starts hitting $3-plus, then situation changes. Just the same way, where solar electricity, you know, years ago, was pretty expensive and it didn't look like a particularly good deal. But as electric rates climb and solar rates come down,
 
-[01:43:41] Art Bell:  
-It looks better and better.
-
 [01:43:42] Richard Perez:  
-It looks better and better all the time.
+it looks better and better all the time.
 
 [01:43:44] Art Bell:  
 Gotcha. So, at any rate, back to the car for a second. You're perfectly satisfied in every way, and you're getting 60 miles to the gallon with this thing.

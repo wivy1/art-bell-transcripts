@@ -686,7 +686,7 @@ Yes.
 And you make yourself a pretty picture. And unlike the broadband filters in the CCD television cameras or you know film, these are very narrow band filters. They're one one micron wide, more or less. So they're basically scientifically isolating the way the light is interacting with the ground.
 
 [00:52:40] Art Bell:  
-All right. Well, here's what
+All right.
 
 [00:52:41] Richard C. Hoagland:  
 Much more precisely than a normal color picture.

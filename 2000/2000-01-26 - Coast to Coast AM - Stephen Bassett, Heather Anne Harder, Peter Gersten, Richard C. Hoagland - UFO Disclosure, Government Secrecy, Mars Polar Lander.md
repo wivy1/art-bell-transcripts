@@ -207,10 +207,7 @@ Well, I'm sure. I'm sure you don't doubt for one second he will come up with mon
 Yeah, I want to add, I think an important comment. One of the things that's been lost in the television electioneering that we've become used to in the last 20 years is that elections in America aren't just about winning. They're really about ideas and about debate and talking to each other and talking to candidates and getting things out there. I can tell you that a great deal of the things we enjoy in this country were came to us because of ideas, concepts, and struggles of candidates that did not win elections. The media has made it so much about winning that we've lost sight of that. The money Heather is talking about, Doctor Harder is talking about $100,000.
 
 [00:25:34] Stephen Bassett:  
-Nothing.
-
-[00:25:34] Stephen Bassett:  
-I invite your readers to consider this. Whoever
+Nothing. I invite your readers to consider this. Whoever
 
 [00:25:38] Art Bell:  
 I have listeners, Steve.
@@ -967,10 +964,7 @@ Well, they certainly know where the coast to coast audience interest is.
 Well, no, even the larger audience, Richard. I mean, what do you expect? Are they going to land on some red barren rock strewn nowhere, or are they going to land where something extraordinary might occur? If you're making a movie,
 
 [01:42:49] Art Bell:  
-Well,
-
-[01:42:49] Art Bell:  
-Not a hard answer.
+Well, not a hard answer.
 
 [01:42:50] Richard C. Hoagland:  
 Given the De Palma connection with us and with Enterprise, right, and with the physics and with the experiments that De Palma conducted for years that are mind-boggling in terms of actually proving in the lab that this remarkable physics is real, all these extraordinary special effects you're going to see on the widescreen are going to be hyper-dimensional effects. I mean, this is this is the $120 million infomercial for Enterprise.

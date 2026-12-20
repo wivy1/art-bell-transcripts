@@ -431,7 +431,7 @@ Yes.
 A pretty good reason, other than don't you can't talk about that. You got to do better than that. It's like mankind isn't ready for this information. Can't know this information.
 
 [00:42:23] John Lear:  
-Maybe you're right. Maybe that's what they did. I talked with this.
+Maybe you're right. Maybe you're right. Maybe that's what they did. I talked with this.
 
 [00:42:29] Art Bell:  
 We're at a break point. Can you hold on? All right, good. We've got plenty of time. John Lear. Yes, but if you'd really done all that, if you'd really seen all that, touch the moon, wouldn't you remember?

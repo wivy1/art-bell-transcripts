@@ -89,7 +89,7 @@ Now you say Osama bin Laden wasn't responsible, but there are videotapes showing
 He may have been told at the last minute that. But if that's all we've got, people say, "Well, how come we haven't got Osama bin Laden?" And the bottom line is, we don't want to get him. We'd have to put him on trial, and other than that videotape, we don't have a shred-not a shred-of evidence against him.
 
 [00:17:44] Art Bell:  
-Yeah, that might be enough in a court.
+Yeah, that might be enough in a—it might be enough in a courtroom.
 
 [00:17:48] John Lear:  
 In a world court?

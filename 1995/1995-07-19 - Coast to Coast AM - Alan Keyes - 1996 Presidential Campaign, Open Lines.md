@@ -1288,7 +1288,7 @@ Actually, that's not that's not as true as it used to be. Thanks to some thanks 
 The problem is, is that when a when a Black person is going to qualify, say, as a police officer, or is going, or a Black company wants to get a certain contract, that company generally, or that Black person generally, has to go to a white person and ask that white person for a job. Now, are you racist? Let me make my point. If that white person happens to dislike Black people, have a cousin who happens to be a buddy of his that he wants to push up a couple notches, and guess what? That minority person is not going to get that position.
 
 [01:50:55] Caller 12 (DJ):  
-Well, guess what, Charlie? It happens to white people too. It happens to Asian people. It happens to Black people. It happens to Hispanic people. I'm sure it's happened to you before. It's called nepotism. Not...
+Well, guess what, Charlie? It happens to white people too. It happens to Asian people. It happens to Black people. It happens to Hispanic people. I'm sure it's happened to you before. It's called nepotism, not racism.
 
 [01:51:06] Caller 11 (Charles):  
 Whatever the hell it's called. We have to protect certain people in our society. Why?
@@ -1383,7 +1383,7 @@ If you look at every single law enforcement agency, and I've done this in Southe
 And you will find a person of color in every single one.
 
 [01:54:37] Caller 11 (Charles):  
-If you the majority of people at the power structure and all- most of the supervisors are white men, I took a- I took a fireman's test about four years ago. I didn't even talk to a- I didn't- I wasn't interviewed by a black person. I didn't see a black man.
+If you the majority of people at the power structure and all- most of the supervisors are white men, I took a- I took a fireman's test about four years ago. I didn't even talk to a black person. I wasn't interviewed by a black person. I didn't see a black man.
 
 [01:54:53] Caller 12 (DJ):  
 Maybe you were there on the wrong day, Charlie. Did you go back and find out if there was anyone in that position that happened to be out sick that day or on another assignment?
@@ -2405,7 +2405,7 @@ Mm-hmm.
 They didn't throw the baby out with the bathwater, and so Bill Clinton agrees with the Supreme Court, and that's exactly what his speech was about yesterday.
 
 [02:46:53] Art Bell:  
-Bill Clinton is taking cover behind the Supreme Court, Doc. Watch, tell it like it is.
+Bill Clinton is taking cover behind the Supreme Court, Doc. Why don't you tell it like it is?
 
 [02:46:57] Caller 28 (Doctor Democrat):  
 Well, he's sworn to uphold the law, and so there is a middle ground on affirmative action. It's not cut and dry like you were saying, and the middle ground is this.

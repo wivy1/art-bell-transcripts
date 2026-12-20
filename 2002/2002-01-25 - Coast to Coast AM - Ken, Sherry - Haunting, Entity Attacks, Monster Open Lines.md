@@ -1720,10 +1720,7 @@ Planetary lightning bolts and a tremendous electrical storm. Don't you got a hun
 Yes, there I do. Yes. Ooh, ooh, smoking. I will say great, just great. Planetary lightning bolts.
 
 [01:34:04] Caller 4 (Dan):  
-Yeah,
-
-[01:34:04] Caller 4 (Dan):  
-Everybody should be tuned to NOAA Weather Alert because you're not going to see the comet. It's going to go by in minutes, and people who see it are going to be in mid-Pacific.
+Yeah, everybody should be tuned to NOAA Weather Alert because you're not going to see the comet. It's going to go by in minutes, and people who see it are going to be in mid-Pacific.
 
 [01:34:16] Art Bell:  
 Do you have any idea about what time?
@@ -1915,10 +1912,7 @@ Apparently was attempting to deal with it, and apparently, well, hey, the other 
 You keep calling them your flock. Well, so she was virtually feeding on your flock.
 
 [01:41:26] Caller 6 (Cat):  
-This
-
-[01:41:26] Caller 6 (Cat):  
-Is what I was told.
+This is what I was told.
 
 [01:41:31] Art Bell:  
 Uh huh. So what happened?
@@ -2519,13 +2513,10 @@ This better?
 No, don't do that.
 
 [02:15:07] Caller 12 (Dave):  
-Okay,
-
-[02:15:07] Caller 12 (Dave):  
-Just give me one second, and I'll be
+Okay, just give me one second, and I'll be right back.
 
 [02:15:08] Art Bell:  
-Right back. You sound like you're an elf, so just go turn it off. Okay, I got you right now. I'll wait. That's not good. No, you want to have your radio nearby so you can turn it off when you actually get on the air. That's the trick. Otherwise,
+You sound like you're an elf, so just go turn it off. Okay, I got you right now. I'll wait. That's not good. No, you want to have your radio nearby so you can turn it off when you actually get on the air. That's the trick. Otherwise,
 
 [02:15:23] Caller 12 (Dave):  
 Still there, sir?

@@ -474,7 +474,7 @@ Right.
 The the material that is said to be the outer skin of the spacecraft, which we have sent off now and received testing results on, is a combination of many, many layers of bismuth and magnesium at the micron level. And there are there are scientists now that are speculating about this material. We've talked to lots of industries that deal in bismuth. It's kind of an unusual element. Right. And the speculation centers around the possibility that it may be either some sort of superconductor. There are I forget twelve, fifteen, twenty layers of this stuff, or it may have actually been a way of gathering energy while traveling through space. Does any of that make any remote sense to you as a plausible theory?
 
 [01:01:06] John Kierein:  
-Isn't bismuth used as a getter to gather electrons in vacuum tubes? And they used to do that in the olden days.
+Isn't bismuth used as a getter to gather electrons in vacuum tubes? Didn't they use to do that in the olden days?
 
 [01:01:12] Art Bell:  
 I think that might be right, John.

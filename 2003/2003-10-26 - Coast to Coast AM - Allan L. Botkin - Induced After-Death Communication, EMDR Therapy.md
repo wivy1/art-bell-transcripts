@@ -836,7 +836,7 @@ Are most are a lot of doctors now beginning to leave the physiological explanati
 You know, I offer a challenge to all skeptics, scientists and non-scientists alike, and whether they what I don't think by verbal argument I can get anybody really to buy what I'm saying, but my challenge is you come and have the experience yourself.
 
 [01:03:41] Art Bell:  
-That's a good one too, because doctor, you got to hold on. Gotta wait. We'll continue after the bottom of the hour. Here, we're facing the clock, which will not wait. From the high desert, I'm Art Bell.
+That's a good one, too. Doctor, you've got to hold on. You've got to hold on. We'll continue after the bottom of the hour here. We're facing the clock, which will not wait. From the high desert, I'm Art Bell.
 
 [01:04:52] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. Reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.

@@ -1807,7 +1807,7 @@ Are you saying that? The ability. Many practitioners are not shadow walkers. It 
 Okay,
 
 [02:05:16] Evelyn Paglini:  
-And I'm on the increase. I will answer that question. Okay, it is on the increase.
+It is on the increase. I will answer that question. It is on the increase.
 
 [02:05:21] Caller 3 (Amber):  
 I may be combining two things into the term shadow walker too, and I want to thank you for for what you're saying, and for implying the cautions. And I, you know, I will back you up on that. If you want to practice, learn first.

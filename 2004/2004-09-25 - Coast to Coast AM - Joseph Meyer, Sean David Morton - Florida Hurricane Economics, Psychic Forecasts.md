@@ -1581,7 +1581,7 @@ Well, so Congratulations on at least the successful surgery. I absolutely wish y
 Okay, sure.
 
 [02:18:21] Art Bell:  
-You advertised your newsletter that goes back to '93. That's a lot of record. Right now, if a dispassionate observer were to go through and pluck out the predictions you had made from '93 through now, what success rate would you show?
+You advertised your newsletter that goes back to '93. That's a lot of—that's a lot of record. Right. Now, if a dispassionate observer were to go through and pluck out the predictions you had made from '93 through now, what success rate would you show?
 
 [02:18:42] Sean David Morton:  
 Well, it's hard to do. It's not exactly one of those things that's been done. I mean, I would put it at, I mean, I would put it at at least eighty percent.

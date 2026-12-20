@@ -688,11 +688,8 @@ Well, Peter, how do you want to do it?
 [00:50:46] Peter Davenport:  
 Yeah. Well, just a brief preface. These two witnesses are, in my opinion, the best that we've run across in the last nine years. I invited them on tonight because number one, they had a wonderful view of the objects that went directly over their heads. Number two, each of them was with four other people, so it's not as though we have just one person telling us what she allegedly saw. And they're excellent witnesses. With that, why don't we start with Sue, who saw the object before Stacey did. Sue up in northern Phoenix, just south of Camelback Mountain, between Camelback Mountain and Sky Harbor Airport, as I remember. And just one last preface, if I may. Any of our listeners who are online who would like to see the actual objects or artist renditions of what Sue and Stacey are going to be talking about during this hour may go to our website `ufocenter.com` and click on the link that will lead them to the illustrations that I've taken from my slide presentation. With that, Sue, why don't you just take it from there and describe where you were
 
-[00:51:57] Art Bell:  
-And when,
-
 [00:51:58] Peter Davenport:  
-And when you were, and with whom, and what you saw, please.
+and when you were, and with whom, and what you saw, please.
 
 [00:52:04] Sue Watson:  
 Well, actually, my daughter Monica, who's on the phone, drove up to the house because we were all going to go out that night with three of my other children. So she came up and came running into the house and got us all to come out to the front yard, and that is when we first saw the lights coming over Camelback Mountain, and there were probably five big, huge lights in front of this. What I was calling the vehicle because we didn't know what it was, and it came very slowly over a very big mountain, just literally a mile north of me, maybe.

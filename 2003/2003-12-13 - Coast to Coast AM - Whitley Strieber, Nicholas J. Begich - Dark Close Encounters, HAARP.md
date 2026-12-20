@@ -377,7 +377,7 @@ And another question for you is: Are we getting better? I don't think so.
 I don't think so either. I think we're. I think you know. I think I read a long book a couple of years ago by a scientist who was talking about how as societies became more technologically advanced they must also become more ethically advanced and I was thinking to myself is he nuts? Didn't he notice the Nazis and the Communists who used technology like gas chambers and the communications that we had back then as a means of propaganda and all railroad trains, airplanes, all kinds of modern technology to create evil. I don't think societies get less evil as they get more technologically advanced.
 
 [00:35:11] Art Bell:  
-Do you know what I think, Whitley? I think there are this may be the wrong way to put it, but cycles of evil. The time of Hitler was certainly a cycle of evil, and then there are kind of rest periods in between. And right now, you can feel it. The word you used earlier was palpable. It's palpable. You can feel in society a societal change. People are more on edge. People are, frankly, weirded out more.
+Do you know what I think, Whitley? It might be the opposite. I think there are—this may be the wrong way to put it—but cycles of evil. The time of Hitler was certainly a cycle of evil, and then there are kind of rest periods in between. And right now, you can feel it. The word you used earlier was palpable. It's palpable. You can feel in society a societal change. People are more on edge. People are, frankly, weirded out more.
 
 [00:35:42] Whitley Strieber:  
 They are, and well, I you know I'm noticing it in the letters I get on my website.

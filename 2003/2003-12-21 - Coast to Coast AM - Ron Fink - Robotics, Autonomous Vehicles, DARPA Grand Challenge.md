@@ -890,13 +890,7 @@ Yeah, it did. It did respond. I mean, after a few minutes, and it came forward a
 Were you by yourself?
 
 [00:38:30] Caller 8:  
-Yeah, I was by myself.
-
-[00:38:32] Art Bell:  
-Four twenty?
-
-[00:38:32] Caller 8:  
-Morning. It was a very clear night.
+Yeah, I was by myself. It was 4:20 in the morning. It was a very clear night.
 
 [00:38:34] Art Bell:  
 All right. So obviously, if a TV got hold of it, then they must have had footage or got word of it. Some or did they?

@@ -1334,13 +1334,10 @@ That's right. I think a lot of people are concluding because it's going well at 
 Yes, I've realized that.
 
 [02:44:50] Art Bell:  
-Well,
-
-[02:44:50] Art Bell:  
-Listen, will
+Well, listen.
 
 [02:44:50] Caller 4:  
-Fully degrade. I suppose if they're going to.
+It will slowly degrade. I suppose if they're going to.
 
 [02:44:52] Art Bell:  
 If something really weird happens there, like a giant snowstorm, you call me

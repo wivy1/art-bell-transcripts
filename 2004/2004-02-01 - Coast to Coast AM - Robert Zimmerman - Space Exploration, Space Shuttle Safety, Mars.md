@@ -1895,7 +1895,7 @@ It's a lot of this is psychobabble. I hate to over psychoanalyze people, but I j
 That's a pretty weird psychology.
 
 [02:14:34] Robert Zimmerman:  
-It is a very weird psychology. I don't understand it. I mean, it doesn't take much research to find out very clearly that we went to the moon. You don't have to do much to really. The evidence. It's just absurd to try to make believe it was a Hollywood set. It's just not possible.
+It is a very weird psychology. I mean, I don't understand it. I mean, it doesn't take much research to find out very clearly that we went to the moon. You don't have to do much to really. The evidence. It's just absurd to try to make believe it was a Hollywood set. It's just not possible.
 
 [02:14:54] Art Bell:  
 The people who believe that are every bit as passionate as are you.

@@ -622,7 +622,7 @@ Well, this sleep paralysis-paralysis is associated often with a syndrome called 
 In other words, that in this in these situations, you have these little beings with the dark eyes around the bed that are consistently described. The person is-experiences being floated down the hall, through the wall, up into the sky. Procedures in the UFO and these stories quite consistently told. And I talked with a doctor Ansch in the St. Louis area, who's an expert of sleep paralysis. And I I spoke with him about this, and I have spoke with other experts who actually study sleep paralysis. And they say that it doesn't contain all the dimensions that are found in the abduction syndrome. So it's one. Often we find that you know that that somebody will will take one aspect of this whole syndrome and say, well, maybe that's what it's about. You know, for example, that UFOs are sort of a womb-like, so maybe this is a recollection of a birth experience or something of that kind. Was it take one aspect and then make a whole theory out of it?
 
 [00:59:58] Art Bell:  
-All right, on the wild card line, you're on Doctor Mack. Where are you calling from, please?
+All right, on the wild card line, you're on the air with Doctor Mack. Where are you calling from, please?
 
 [01:00:02] Caller 11:  
 Calling from Seattle.

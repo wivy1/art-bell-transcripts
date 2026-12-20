@@ -38,7 +38,13 @@ Yeah, yeah, I had to answer the same way. And
 But in fact, of course, I know that that briefing isn't true, and so it's a moot point.
 
 [00:13:44] Art Bell:  
-Well, all right, let's talk about that. You're not on a speakerphone, are you? No. Okay. When you say the briefing is not true, how many aspects of it, or maybe it would be easier to ask you what aspects of that briefing do you believe are true? There were a lot of facts given there.
+Well, all right, let's talk about that. You're not on a speakerphone, are you?
+
+[00:13:50] Steven M. Greer:  
+No.
+
+[00:13:51] Art Bell:  
+Okay. When you say the briefing is not true, how many aspects of it, or maybe it would be easier to ask you what aspects of that briefing do you believe are true? There were a lot of facts given there.
 
 [00:14:06] Steven M. Greer:  
 Well, in point of fact, I would say that you know I didn't count them all, but somewhere around 75 percent of the points were probably not correct. I'd have to look at it and analyze it. Was just listening to it. About a quarter of it was true, and so. But of course, what I have found in dealing with people here in Washington, where I am tonight, is that these are exactly the problems that they face. Is that how do they sort through what part is mythology, what part of it is deliberate disinformation designed to cause a certain type of emotional reaction, and what part of it is real? And I think that is the hardest part of sifting through all of this. And I think it's one of the reasons why so many people decide they don't want to deal with it. It's easier not to deal with it.
@@ -1673,7 +1679,13 @@ All right, hold on.
 I can't hear him, Art.
 
 [02:47:10] Art Bell:  
-What's he saying? You can't hear him. Do you think they're a false religion? That aliens are a false religion, as described, would come up in the Bible in Revelations.
+What's he saying? You can't hear him. Do you think they're a false religion? That aliens are a false religion, as described, would come up in the Bible?
+
+[02:47:18] Caller 9:  
+In Revelation.
+
+[02:47:19] Art Bell:  
+In Revelations, yes.
 
 [02:47:20] William Louis McDonald:  
 Well, to be quite honest, there's a lot of people that accept their existence as a false religion. Yes, I also don't subscribe to a lot of the organized religions, you know, on Earth, because I believe that some of us, if not all of us, are eventually going to outgrow them.

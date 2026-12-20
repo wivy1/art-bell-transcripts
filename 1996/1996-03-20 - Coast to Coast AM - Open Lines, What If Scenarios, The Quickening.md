@@ -2038,7 +2038,7 @@ I'm sure you're correct. Thank you very much, Amy.
 Sure.
 
 [02:26:33] Art Bell:  
-See you later. Little little little Comet is presently behind the washing machine. Art, what if David Koresh had simply surrendered and gone to jail? When you think about it, Waco coincides with the beginning of the quickening, yes, things have been quickening for years, but that day is when the madness really began. Think about it: would the Republican Revolution ever have happened? Would the Oklahoma bombing ever have happened? What if? Josh and Auburn. A lot of people are seeing the comet, and I'm not, and it's really bugging me. I'm going out after the show, and I'm going to try again. Here's another one. Aren't I finally found the comet? Here is my explanation. It's in nearly a straight line with the two bottom stars of the Big Dipper. Dipper's Dipper. About one quarter of the sky toward the horizon to the east is a very bright star. Hold your hand out at arm's length, make a fist. Just past the bottom of your fist is going to be the comet. I use binoculars, and I think I can make out the beginning of a tail. Has anyone else seen this, Mike in Olympia? What art? What if someone wrote a book about Charlie? Would it be called "Charlie is a Little Skinny Idiot"? Ha ha ha! That's Ed in Portland, east of the Rockies. You're on the air.
+See you later. Little little little Comet is presently behind the washing machine. Art, what if David Koresh had simply surrendered and gone to jail? When you think about it, Waco coincides with the beginning of the quickening, yes, things have been quickening for years, but that day is when the madness really began. Think about it: would the Republican Revolution ever have happened? Would the Oklahoma bombing ever have happened? What if? Josh and Auburn. A lot of people are seeing the comet, and I'm not, and it's really bugging me. I'm going out after the show, and I'm going to try again. Here's another one. Art, I finally found the comet. Here is my explanation. It's in nearly a straight line with the two bottom stars of the Big Dipper. Dipper's Dipper. About one quarter of the sky toward the horizon to the east is a very bright star. Hold your hand out at arm's length, make a fist. Just past the bottom of your fist is going to be the comet. I use binoculars, and I think I can make out the beginning of a tail. Has anyone else seen this, Mike in Olympia? What art? What if someone wrote a book about Charlie? Would it be called "Charlie is a Little Skinny Idiot"? Ha ha ha! That's Ed in Portland, east of the Rockies. You're on the air.
 
 [02:28:04] Caller 32 (Keith):  
 Yeah, Art. This is Keith, and I drive between St. Louis, Kansas City.
@@ -3300,10 +3300,10 @@ But a couple things. One of the things for the caller who was trying to find the
 Yes.
 
 [03:11:37] Caller 46:  
-In our local paper, they gave a real good, oh, description of how to find it. They say that you face the
+In our local paper, they gave a real good, oh, description of how to find it. They say that you face the east.
 
 [03:11:45] Art Bell:  
-East. Yes.
+Yes.
 
 [03:11:45] Caller 46:  
 Look high and spot the brightest star in this part of the sky, and then the star is

@@ -225,7 +225,7 @@ Yeah, I saw something similar, but it wasn't at nighttime. It was at dusk, and t
 No, no, not mine.
 
 [00:35:54] Caller 3:  
-I mean, it looked like some. It looked like a big electromagnet, but it had. Was not attached to anything, and it was.
+I mean, it looked like a big electromagnet, but it had. Was not attached to anything, and it was.
 
 [00:36:02] Art Bell:  
 What do you mean? It looked like a big, like a
@@ -437,7 +437,7 @@ That you're avoiding while you're awake.
 Probably, probably sound advice. I've got a lot of that kind of stuff going on. And then there's something else you should know about me, as we discuss my dreams, and that is I have two sleep periods per day, not one. In other words, after the show at about 3 a.m. Pacific time, I get off the air. Adrenaline's you know pumping along for a while, and I don't manage to get to sleep generally until at least 5 a.m. And I sleep until about maybe nine o'clock in the morning. Then, in the afternoon, I sleep at about four or five o'clock in the afternoon for another couple of hours, so I have two sleep patterns every single day because of the program I do all night here.
 
 [00:54:54] Katia Romanoff:  
-That's very unique. That's like a soldier's sleep pattern, and that is going to create variance in your REM sleep patterns because every night, every 24-hour period in your case, we spend about two hours dreaming. So even if you feel that dreaming is is exhausting to you, that you don't, you would like a night where you don't dream.
+That's very unique. That's like a soldier's sleep pattern, and that is going to create variance in your REM sleep patterns because every night, every 24-hour period in your case, we spend about two hours dreaming. So even if you feel that dreaming is exhausting to you, that you would like a night where you don't dream.
 
 [00:55:22] Art Bell:  
 Yeah.

@@ -1610,10 +1610,10 @@ Fundamentally, no. We actually end with the people who actually become members o
 When you ask the question on your website in bold red, "Do you want to live forever?" Do you really mean that?
 
 [02:15:26] Nemo Hennessy:  
-Yes, precisely.
+Yes, precisely that.
 
 [02:15:27] Art Bell:  
-Do you really mean that?
+You really mean that?
 
 [02:15:28] Nemo Hennessy:  
 Yes.

@@ -1196,7 +1196,7 @@ Now, when you consider that a minimum of 10 percent of the 1.3 billion Muslims i
 So we can't win this war.
 
 [02:22:17] Hal Lindsey:  
-No. I believe that there'll be a jockeying around, but ultimately this is going to come to a. It's going to come to Armageddon.
+No. I believe that there'll be a jockeying around, but ultimately this is going to come to Armageddon.
 
 [02:22:28] Art Bell:  
 You have to wonder how it could unwind. Could you ultimately be wrong about, for example, a U.S. invasion of Iraq, a full-on invasion to topple the government in Saddam Hussein? That could bring easily bring other countries into it. In addition to maybe a real hot kind of war with Israel, it could bring other nations in.
@@ -1205,7 +1205,7 @@ You have to wonder how it could unwind. Could you ultimately be wrong about, for
 Well, I think what that will, I think it will do that, but I think what will happen is that it will produce such a horrific effect that the world will be terrified and say, at all costs, we've got to solve this Muslim-Israeli problem. And that's when the Antichrist will step in and seemingly produce a solution to it.
 
 [02:23:13] Art Bell:  
-And that's when people like that's when people like you will say, who he is, right? And then I guess you have to fear for your life at that point, because he'll be a real popular guy for a while, right? Well, isn't that the way it's written? Yeah. Oh, we'll be right back. We're at the bottom of the hour. Hal Lindsey is my guest. You better listen to him. Military weather control, the Indiana Hum, Planet X, Earth changes, underground cities, human experiments by the Grays at New Mexico military bases, lizard people under the Denver Airport, green children, robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you can believe that, in the April issue of After Dark, subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get 2 free issues, 14 for the price of 12. The number to subscribe is 1-888-727-5505 or log on `artbell.com`. Hit the library link to the secure server to order. Call now 1-888-727-5505.
+And that's when people like you will say, who he is, right? And then I guess you have to fear for your life at that point, because he'll be a real popular guy for a while, right? Well, isn't that the way it's written? Yeah. Oh, we'll be right back. We're at the bottom of the hour. Hal Lindsey is my guest. You better listen to him. Military weather control, the Indiana Hum, Planet X, Earth changes, underground cities, human experiments by the Grays at New Mexico military bases, lizard people under the Denver Airport, green children, robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you can believe that, in the April issue of After Dark, subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get 2 free issues, 14 for the price of 12. The number to subscribe is 1-888-727-5505 or log on `artbell.com`. Hit the library link to the secure server to order. Call now 1-888-727-5505.
 
 [02:29:15] Ross Mitchell (recording):  
 Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
@@ -1925,7 +1925,7 @@ Yeah. I mean, their history is certainly older than what Bishop Ussher used to s
 History, there are many Christians who believe six thousand years is it.
 
 [03:47:45] Hal Lindsey:  
-No, there's nothing in the Bible that demands that. There is a there is there are genealogies, but you know that doesn't necessarily mean there aren't gaps in the tracing of those genealogies? For instance, Jesus is called the son of David. Well, look how many generations are between David and Jesus.
+No, there's nothing in the Bible that demands that. There are genealogies, but you know that doesn't necessarily mean there aren't gaps in the tracing of those genealogies? For instance, Jesus is called the son of David. Well, look how many generations are between David and Jesus.
 
 [03:48:10] Art Bell:  
 Indeed. All right, we might have time for one more. First-time caller line, you're on the air with Hal Lindsey. Hello.

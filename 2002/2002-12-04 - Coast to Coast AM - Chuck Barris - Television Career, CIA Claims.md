@@ -1658,7 +1658,7 @@ Yeah, Quiz Show. Yeah, that's right.
 And so you think that was pretty accurate? You think, boy, that must have been one horrible time at the network. Do you remember once it hit what it was like there?
 
 [01:43:14] Chuck Barris:  
-Oh yeah. Well, it was more or less like that picture depicted it. It was a it was completely pandemonium around the networks. I mean, they were just crazed with what to do and what not to do and how to cover their backs and you know various programs were expendable because they weren't billing that much, others they wanted to keep and they didn't know how to go about keeping it. It was bedlam, and you know people had their careers ruined and took some of them came back, but it took them years to get back.
+Oh yeah. Well, it was more or less like that picture depicted it. It was completely pandemonium around the networks. I mean, they were just crazed with what to do and what not to do and how to cover their backs and you know various programs were expendable because they weren't billing that much, others they wanted to keep and they didn't know how to go about keeping it. It was bedlam, and you know people had their careers ruined and took some of them came back, but it took them years to get back.
 
 [01:43:50] Art Bell:  
 Well, then along came finally you know Who Wants to Be a Millionaire and a lot of other shows now, and so they're back.

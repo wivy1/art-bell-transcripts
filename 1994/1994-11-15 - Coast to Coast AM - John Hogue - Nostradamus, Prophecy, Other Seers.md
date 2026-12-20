@@ -1552,7 +1552,7 @@ And and you'll open them up in that way.
 [03:20:18] John Hogue:  
 Yes, I mean in a way, it's been an uphill battle, even with Millennium Book of Prophecy. I mean, I've I've probably got one of the most terrifying examinations of Doomsday, but I have 350 pages of alternatives.
 
-I I don't think there are many books, if any books, out there at this moment that try so exhaustively with hundreds of prophecies to show that there is creative alternatives to the future. They've been there lurking in the in the in the in the prophecy business for centuries, but because of the mindset, most people are fixated on the negative.
+I I don't think there are many books, if any books, out there at this moment that try so exhaustively with hundreds of prophecies to show that there is creative alternatives to the future. They've been there working in the prophecy business for centuries, but because of the mindset, most people are fixated on the negative.
 
 [03:20:51] Art Bell:  
 Well, but I'm no different than they are. You mentioned- you've mentioned several times now this most terrifying version of Doomsday. What, what is it?

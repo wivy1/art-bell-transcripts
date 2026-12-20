@@ -2075,7 +2075,7 @@ Exactly. I believe it is. You know, and we need scientific explanation for these
 Right.
 
 [01:54:33] Barbara McBeath:  
-But there is definitely presences around us, and I think that if we could get mainstream science involved, I've-
+But there is definitely presences around us, and I think that if we could get mainstream science involved... I've kept every one of my tapes.
 
 [01:54:45] Art Bell:  
 You're not afraid of mainstream science. You would invite them.

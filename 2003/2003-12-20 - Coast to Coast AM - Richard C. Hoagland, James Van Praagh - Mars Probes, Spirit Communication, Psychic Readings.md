@@ -32,13 +32,7 @@ About two thirds of all the crafts sent from Earth to Mars since the beginning o
 Well, out of curiosity, Richard, even though I know the Moon is closer and not as complex a mission, obviously, is going to Mars. How many of our moon probes fail, percentage-wise, or launches, or low Earth orbit endeavors? You know, how does this compare to other areas?
 
 [00:09:10] Richard C. Hoagland:  
-No comparison. Even in the early, early days. In fact, I'm going to get into some of this with some remarkable new information, a la Wernher von Braun, and the early days of the space program. When we do the post Christmas show on the night of the 26th.
-
-[00:09:27] Art Bell:  
-But way-
-
-[00:09:29] Richard C. Hoagland:  
-There was a relatively small percentage of the early probes that didn't work because we were just getting used to it. There was a learning curve, and then we got better, and it stayed good. Mars is weird. Mars is this incredible statistical anomaly.
+No comparison. Even in the early, early days. In fact, I'm going to get into some of this with some remarkable new information, a la Wernher von Braun, and the early days of the space program, when we do the post Christmas show on the night of the 26th. There was a relatively small percentage of the early probes that didn't work because we were just getting used to it. There was a learning curve, and then we got better, and it stayed good. Mars is weird. Mars is this incredible statistical anomaly.
 
 [00:09:48] Art Bell:  
 Why?

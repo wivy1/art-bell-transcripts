@@ -1675,7 +1675,7 @@ There, that's correct. There's no more transmission of the light.
 That's very close to well, not exactly. But it kind of tracks a little with the Hopi, doesn't it?
 
 [02:18:03] Aaron C. Donahue:  
-Oh, absolutely. By the way, I I went to the Hopi and I gave them the missing Fire Clan tablet. After Ed again gave me another blind target way back in Beverly Hills, and I located the missing Fire Clan tablet. I discovered that the Messiah. By the way, you're all going to find this interesting. The Messiah, Muhammad is not the Messiah. This is a concept. I'm just this this stumbling white guy learning about Hopi culture, and I happened to remote view the location and meaning of the missing Fire Clan tablet. I gave it to them, and I can never go there again because white man is not supposed to know these things. But I did my job. I gave you know it's just part of history. We're part of information system.
+Oh, absolutely. By the way, I I went to the Hopi and I gave them the missing Fire Clan tablet. After Ed again gave me another blind target way back in Beverly Hills, and I located the missing Fire Clan tablet. I discovered that the Messiah. By the way, you're all going to find this interesting. The Messiah—Pahana's not the Messiah. This is a concept. I'm just this this stumbling white guy learning about Hopi culture, and I happened to remote view the location and meaning of the missing Fire Clan tablet. I gave it to them, and I can never go there again because white man is not supposed to know these things. But I did my job. I gave you know it's just part of history. We're part of information system.
 
 [02:18:45] Art Bell:  
 And how did they? How did they?
