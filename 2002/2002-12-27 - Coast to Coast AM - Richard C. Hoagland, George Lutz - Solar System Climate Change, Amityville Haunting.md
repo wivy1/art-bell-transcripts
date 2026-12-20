@@ -1148,7 +1148,7 @@ We went in at a time when the North Carolina team was out there from Duke, and I
 Right.
 
 [01:09:27] Mary Pascarella:  
-And yet we'll get in the car and go. And when we arrived there, it was there was a team there, and we could not go in. And they went up and got pizza, and I stayed in the car. And then I walked out to the back of the house because I like to get feelings of things. And when I got into the back, I had heard water, and so I saw a pool. I thought, well, that's it. There's the pool. There's the water, and discharged that. But while I was in back there, I usually say some. I'm Catholic, and I usually say some prayers before I go into a house. So it was my quiet time, and I looked up into the window, in the back of the house, and I saw the face of a young girl looking back out.
+And yet we'll get in the car and go. And when we arrived there, it was there was a team there, and we could not go in. And they went up and got pizza, and I stayed in the car. And then I walked out to the back of the house because I like to get feelings of things. And when I got into the back, I had heard water, and so I saw a pool. I thought, well, that's it. There's the pool. There's the water, and discharged that. But while I was in back there, I usually say some prayers. I'm Catholic, and I usually say some prayers before I go into a house. So it was my quiet time, and I looked up into the window, in the back of the house, and I saw the face of a young girl looking back out.
 
 [01:10:13] Art Bell:  
 A young girl.
@@ -2069,7 +2069,7 @@ Sure.
 Kathy and I, when we took the polygraph tests years later with Chris Gugas, one of the things we wanted to make sure that got covered in the test was: Is it true that you levitated at your mom at Kathy's mom's house after leaving the house and everything? Yes, we did, and we levitated together that time, and that was a pleasant experience. That was not scary or frightening. We were talking to each other, and we were in the bedroom, and we shared a little single bed there, a little cot. But that wasn't an unpleasant experience by any means.
 
 [02:18:00] Art Bell:  
-Does Kathy still talk about this or not?
+George, does Kathy still talk about this or not?
 
 [02:18:05] George Lutz:  
 She did for the History Channel two years ago. Right now, even getting up is a real problem for her physically. But there is eight hours of tape that MPH has that we did that interview side by side. So I would have to say yes, of course.

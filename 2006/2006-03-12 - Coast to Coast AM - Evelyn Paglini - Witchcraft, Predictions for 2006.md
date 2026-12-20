@@ -1345,8 +1345,11 @@ And they're that far underground. There, I mean, there are not many people like 
 [01:19:22] Evelyn Paglini:  
 Well, that's because again, most people want to consider that they are only practicing white magic, so that the normal population will not fear them.
 
-[01:19:32] Art Bell:  
-I tell it like it is. Witches probably have a good reason for not causing that kind of fear around. I mean, after all, they really did get burned. At you know, they burned a lot of witches. Right?
+[01:19:32] Evelyn Paglini:  
+They tell it like it is.
+
+[01:19:33] Art Bell:  
+Witches probably have a good reason for not causing that kind of fear around. I mean, after all, they really did get burned. At you know, they burned a lot of witches. Right?
 
 [01:19:45] Evelyn Paglini:  
 They got burned at the stake.

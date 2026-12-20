@@ -1199,7 +1199,7 @@ The paper investigates the different probabilities of the nature of this object.
 You got to love our scientists.
 
 [02:02:38] Adair Butchins:  
-Seems that the probability that it is returning man-made rocket or spacecraft is extremely low. So it's possible. Similarly, the probability of being a natural asteroid is also low. So the paper concludes that the observations provide prima facie evidence that it is a candidate alien artifact. The alternative explanations that it was a peculiar asteroid or a man-made body are both estimated to be unlikely, but require further investigation.
+It seems that the probability that it is returning man-made rocket or spacecraft is extremely low. So it's possible. Similarly, the probability of being a natural asteroid is also low. So the paper concludes that the observations provide prima facie evidence that it is a candidate alien artifact. The alternative explanations that it was a peculiar asteroid or a man-made body are both estimated to be unlikely, but require further investigation.
 
 [02:03:07] Art Bell:  
 Well, gee, that's quite a statement to make, isn't it?

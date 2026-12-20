@@ -204,7 +204,7 @@ Yeah.
 Yikes!
 
 [00:17:41] Caller 2 (Don):  
-And so the next thing I remember is waking up in the bathroom there and telling my mother, and she thought it was a dream.
+And so the next thing I remember is waking up in the bathroom there and telling my mother, and she said it was a dream.
 
 [00:17:47] Art Bell:  
 She did.
@@ -1608,7 +1608,7 @@ As I look back, I could, you know, there's other little glimpses. Now, my percep
 Yes.
 
 [01:58:25] Caller 14:  
-And is basically trying to tell you what's going wrong, what's going right, what's happen in the future, the visions that I've been given, and how they're going to help us. And the other kind is the kind that's actually jealous of us, and doesn't want us to get to the higher level after you know we go after we die.
+And is basically trying to tell you what's going wrong, what's going right, what's going to happen in the future, the visions that I've been given, and how they're going to help us. And the other kind is the kind that's actually jealous of us, and doesn't want us to get to the higher level after you know we go after we die.
 
 [01:58:42] Art Bell:  
 Oh, now that's very interesting. You think they're jealous of us?

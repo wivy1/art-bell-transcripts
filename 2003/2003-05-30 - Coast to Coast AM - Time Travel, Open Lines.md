@@ -882,7 +882,7 @@ That's right. Yes.
 This is at 16 kilohertz, and I believe that was down.
 
 [01:00:47] Art Bell:  
-Yeah, the ones you're talking about were in the air.
+Yeah, but the ones you're talking about were in the air.
 
 [01:00:49] Caller 9 (Dave):  
 Yeah, they were up in the air.
