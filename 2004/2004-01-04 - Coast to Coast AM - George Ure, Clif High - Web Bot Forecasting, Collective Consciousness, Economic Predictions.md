@@ -1673,7 +1673,7 @@ Well, what did their attacks? So their attacks told you that it was all an attem
 Correct. They wanted to see what was on my hard disk, and they were attempting to specifically look for source code relating to DLL in a compiled or or exposed C form.
 
 [01:42:10] Art Bell:  
-Oh brother! All right, this is fascinating stuff. George Ure and Clif are my guests, and what they've walked into. My goodness. From the high desert, I'm Art Bell. And roaring through the night, I'm this is Coast.
+Oh brother! All right, this is fascinating stuff. George Ure and Clif are my guests, and what they've walked into. My goodness. From the high desert, I'm Art Bell. And roaring through the nighttime, this is Coast.
 
 [01:42:28] Ross Mitchell (recording):  
 Find out more about tonight's guest. Log on to `coasttocoastam.com`.

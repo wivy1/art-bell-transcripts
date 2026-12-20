@@ -1550,7 +1550,7 @@ Maybe they were a requirement, and maybe the reason that you have not been able 
 Well, I tried that during the time that I was taking that. So.
 
 [02:23:00] Art Bell:  
-Oh, oh, oh. Okay, I'm glad you told us that. All right. Well, this gets more interesting as we go. Dan Sherman is my guest. His book is Above Black, and we'll tell you how to get that again shortly. This is Coast to
+Oh, oh, oh. Okay, I'm glad you told us that. All right. Well, this gets more interesting as we go. Dan Sherman is my guest. His book is Above Black, and we'll tell you how to get that again shortly. This is Coast to Coast AM.
 
 [02:23:52] Ross Mitchell (recording):  
 To talk with Art Bell from East of the Rockies, dial 1-800-825-5033. That's 1-800-825-5033. Now here again is Art Bell.
