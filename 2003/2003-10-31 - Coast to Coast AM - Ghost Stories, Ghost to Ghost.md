@@ -1111,7 +1111,7 @@ And he had promised, you know, at the time he was driving for a trucking firm, a
 Okay. All right.
 
 [01:08:11] Caller 10 (Elizabeth):  
-Well, on August 5, I had worked night shift, and you know, so I didn't get to bed till like about five o'clock that morning. And at about 11:20,
+Well, on August 5, 1995, I had worked night shift, and you know, so I didn't get to bed till like about five o'clock that morning. And at about 11:20,
 
 [01:08:26] Art Bell:  
 You've got your radio on, don't you?

@@ -755,7 +755,13 @@ You've got a lot of data you can work with. What you see is that in any band, th
 So what is it that we're looking at?
 
 [00:56:27] Richard C. Hoagland:  
-Okay, I think we're looking. Well, I think that's the end of the show, Art. I can go home.
+Okay, I think we're looking.
+
+[00:56:28] Art Bell:  
+It might as well be aluminum foil, Richard.
+
+[00:56:31] Richard C. Hoagland:  
+Well, I think that's the end of the show, Art. I can go home.
 
 [00:56:34] Art Bell:  
 Oh,

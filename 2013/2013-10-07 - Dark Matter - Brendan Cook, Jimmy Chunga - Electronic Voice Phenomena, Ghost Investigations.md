@@ -542,7 +542,7 @@ How relevant are the answers to the question?
 Exactly.
 
 [00:54:10] Brendan Cook:  
-And I would say that we have a little bit of. We've recorded voices from everything, and how again? How we do this? I'm not sure how it works, but I do believe we have recorded voices from hell. I believe we have recorded voices from people that have been stuck here.
+And I would say that we have a little bit of everything. We've recorded voices from everything, and how again? How we do this? I'm not sure how it works, but I do believe we have recorded voices from hell. I believe we have recorded voices from people that have been stuck here.
 
 [00:54:30] Jimmy Chunga:  
 Recorded voices from things that have never been human and have never had a body.

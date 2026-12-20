@@ -32,7 +32,7 @@ Right.
 Yeah, that's incredible, Whitley.
 
 [00:03:58] Whitley Strieber:  
-But you know what? The thing that the thing about this whole experience is, we all wonder. You know, and some of the listeners have had this experience, I'm sure. What would it be like if? And here, this tragedy struck literally out of nowhere. I mean, we came home from watching the baseball game with our son, and she suddenly fell over without warning. And the first piece of superb medicine had to do with raising the pressure inside her brain so that the aneurysm would stop bleeding, like putting a lid on it, but not raising the pressure so much that it would do further damage to her.
+But you know what? The thing that the thing about this whole experience is, we all wonder. You know, and some of the listeners have had this experience, I'm sure. What would it be like if? And here, this tragedy struck literally out of nowhere. I mean, we came home from watching the baseball game with our son, and she suddenly fell over without warning. And the first piece of superb medicine had to do with raising the pressure inside her brain so that the aneurysm would stop bleeding, like putting a lid on it, but not raising the pressure so much that it would do further damage to her brain.
 
 [00:04:40] Art Bell:  
 How do they do that?
@@ -735,7 +735,7 @@ They were able to make drawings and sketches. Later, Cynthia Hind, who was conne
 Yes,
 
 [01:32:53] J. J. Hurtak:  
-Was able to detail these drawings independent of the investigations that John and I and represented. I don't recall the actual name of the schoolmaster. I think his name was McCay. I'm not sure right now. But the point of it being is the schoolmaster's mindset could not relate to the activity that was seen by all of these children. They could see, they could observe. They came away with the sense that something more was in progress. In other words, that this event was instilled within our consciousness for other happenings that would take place in the future. Now, keep in mind that South Africa and Zimbabwe were going through this tremendous sociological upheaval,
+Was able to detail these drawings independent of the investigations that John and I and others represented. I don't recall the actual name of the schoolmaster. I think his name was McCay. I'm not sure right now. But the point of it being is the schoolmaster's mindset could not relate to the activity that was seen by all of these children. They could see, they could observe. They came away with the sense that something more was in progress. In other words, that this event was instilled within our consciousness for other happenings that would take place in the future. Now, keep in mind that South Africa and Zimbabwe were going through this tremendous sociological upheaval,
 
 [01:33:39] Art Bell:  
 Right?
@@ -834,7 +834,7 @@ Can you name that person?
 This was Sir Eric Gairy of Grenada, who was able to come to the United Nations, where he met with Group Kurt Waldheim and high leaders and scientists, and spoke privately regarding the importance to press on with this new area of science.
 
 [01:46:58] Art Bell:  
-Indeed, impressive, but doggone it, Grenada! I mean, gee, why not the White House? President Bush would be an ideal candidate. I mean, if President Bush, of course, would probably be real trouble for the campaign. Let's say after he becomes reelected, if that happens, if you were to bring forth this message, I don't know, I can't even imagine.
+Indeed, impressive, but doggone it, Grenada! I mean, gee, why not the White House? President Bush would be an ideal candidate. I mean, if President Bush, of course, would probably be real trouble for the campaign. Let's say after he becomes reelected, if that happens, if he were to bring forth this message, I don't know, I can't even imagine.
 
 [01:47:25] J. J. Hurtak:  
 If I can use a witticism and a pun, Bush becomes the Burning Bush, in other words, has the higher ability to see and to understand. I'm sure there are those more qualified than I to give him really the overall orientation. But what I'm saying in a practical way, the government of Brazil, the government of Mexico, the government of Spain that I know of have come forward. I've talked to the president, former president of Brazil, and others who have said in so many words that their military facilities were being monitored on a regular basis by flying, elusive objects.

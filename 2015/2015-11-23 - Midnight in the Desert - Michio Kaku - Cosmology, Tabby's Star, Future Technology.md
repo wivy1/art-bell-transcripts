@@ -131,7 +131,7 @@ Yeah, it's hard to say. You know, independent of whether God exists, independent
 One of the funniest remarks I think ever made on my program was made Friday. Somehow the subject of nuclear war came up, and a guy called said that if it begins, he's going to try to get as much as he can directly under one incoming, yell or signal fair catch and do himself in that way and just be right under it. It was funny.
 
 [00:20:05] Michio Kaku:  
-Well, I guess that's one way to deal.
+Well, I guess that's one way to deal with it.
 
 [00:20:07] Art Bell:  
 Well, if you watch football, you understand fair catch.

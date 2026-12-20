@@ -862,7 +862,7 @@ I'll do my best.
 All right. Are you supposed to go toward the light or the darkness?
 
 [01:03:39] Caller 12:  
-Go towards the light. That's where the transformation.
+Go towards the light. That's where the transformation happens.
 
 [01:03:41] Art Bell:  
 Are you absolutely certain about that?

@@ -479,7 +479,7 @@ And once again, the movie springing from our book is The Day After Tomorrow. You
 Hey, it's good to be with you again, Art. It's been a long time.
 
 [00:45:25] Art Bell:  
-It has been a long time, and a lot has occurred in between now and then. And so, you know, I'd like to kind of start from the beginning, Dr. Begich. What does the acronym HAARP stand for?
+It has been a long time, and a lot has occurred in between now and then. And so, you know, I'd like to kind of start from the beginning, Dr. Begich. What does the acronym HAARP, H-A-A-R-P, stand for?
 
 [00:45:43] Nick Begich:  
 It stands for the High Frequency Active Auroral Research Project, which is actually a joint effort initially of the Air Force and Navy in Alaska.

@@ -784,7 +784,7 @@ If you've been taught how to do it properly, I think you can do it.
 Well, I've watched his video. I know.
 
 [00:51:47] Caller 9 (Wolfman Mike):  
-Well, okay, you could do still do sound effects, and we.
+Well, okay, you can still do sound effects, and we.
 
 [00:51:51] Art Bell:  
 So I'm self-taught.
@@ -1744,7 +1744,7 @@ Okay, is this any better?
 No, actually, it's worse.
 
 [01:41:54] Caller 18 (Larry):  
-Hopefully, hold on a second. How about that?
+Oh, wait, hold on a second. How about that?
 
 [01:41:59] Art Bell:  
 It's really bad.
@@ -1900,7 +1900,7 @@ Anyway, okay.
 Yes.
 
 [01:46:29] Caller 20 (Fontaine):  
-So back to the story. Okay, so there, I had been doing these practices, and I had gone to bed that evening, and I was laying in my bed on my side, facing the doorway, and I was in that kind of relaxed place, kind of in between waking and sleep. And I suddenly perceives a being at my door, and I was told immediately, "Do not open your eyes, or you will lose your mind. Be still, do not move." And I did not let the fear of it override my reason, so I complied. The being approached my bed and started working on my body, leaning over me, and I could see through my eyelids. I could see that it was hooded.
+So back to the story. Okay, so there, I had been doing these practices, and I had gone to bed that evening, and I was laying in my bed on my side, facing the doorway, and I was in that kind of relaxed place, kind of in between waking and sleep. And I suddenly perceived a being at my door, and I was told immediately, "Do not open your eyes, or you will lose your mind. Be still, do not move." And I did not let the fear of it override my reason, so I complied. The being approached my bed and started working on my body, leaning over me, and I could see through my eyelids. I could see that it was hooded.
 
 [01:47:15] Art Bell:  
 Do you mean, working on your body?
@@ -1954,7 +1954,7 @@ No, it felt like a he. All my I'm pretty good at reading stuff, and you have to 
 I would not think less of you if it was a she.
 
 [01:49:21] Caller 20 (Fontaine):  
-Well, I know, but the thing I want to talk to you about is the point we made is that you're so funny. The point we made was that it seemed like it was a member of an ancient. It had never been human. It was an ancient being, very, very. I mean, like millions of years old, maybe.
+Well, I know, but the thing I want to talk to you about is the point I want to make is that, you're so funny. The point I want to make was that it seemed like it was a member of an ancient. It had never been human. It was an ancient being, very, very. I mean, like millions of years old, maybe.
 
 [01:49:41] Art Bell:  
 Which you could see through your closed eyelids, right?

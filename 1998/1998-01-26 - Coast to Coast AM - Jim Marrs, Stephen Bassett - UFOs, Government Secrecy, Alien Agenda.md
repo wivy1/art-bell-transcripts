@@ -497,7 +497,7 @@ Well, I've only kept up with the Corso story. In fact, his book came out about t
 That's right.
 
 [00:54:58] Jim Marrs:  
-And what it did was lend, of course, the two complement each other because his book lends considerable weight to what I wrote in here about the government and military secrecy and the fact that obviously something was going on, and my argument that something actually happened at Roswell. Of course, again, we do have to be careful because there's so much going on. For instance, the thing at Roswell. There's no doubt in my mind that some sort of craft that was not a conventional craft crashed. Okay, I think there's any question about that. Now the question is, was it truly extraterrestrial, or has that been a cover story that's been mounted over the years? Because there's also evidence that we picked up some very sophisticated, advanced technological craft from the Germans at the end of World War II. They had flying saucers on the drawing board. There's no question about that. That's historical fact. Now the question is, did they actually fly some? Were they really able to make them work? And that's what we don't know about. But there's a whole fascinating story that's covered in Alien Agenda about how the SS commander who was in charge of their top secret projects and disappeared, with their top secret projects, leaving behind the V-2 rockets, which of course we got hold of, along with von Braun and Dornberger and the rest of them, brought them back over to this country, and that's what
+And what it did was lend, of course, the two complement each other because his book lends considerable weight to what I wrote in here about the government and military secrecy and the fact that obviously something was going on, and my argument that something actually happened at Roswell. Of course, again, we do have to be careful because there's so much going on. For instance, the thing at Roswell. There's no doubt in my mind that some sort of craft that was not a conventional craft crashed. Okay, I don't think there's any question about that. Now the question is, was it truly extraterrestrial, or has that been a cover story that's been mounted over the years? Because there's also evidence that we picked up some very sophisticated, advanced technological craft from the Germans at the end of World War II. They had flying saucers on the drawing board. There's no question about that. That's historical fact. Now the question is, did they actually fly some? Were they really able to make them work? And that's what we don't know about. But there's a whole fascinating story that's covered in Alien Agenda about how the SS commander who was in charge of their top secret projects and disappeared, with their top secret projects, leaving behind the V-2 rockets, which of course we got hold of, along with von Braun and Dornberger and the rest of them, brought them back over to this country, and that's what
 
 [00:56:29] Art Bell:  
 Started our missile program, right?
@@ -1076,10 +1076,10 @@ Huh?
 There's a lot.
 
 [02:08:38] Art Bell:  
-Excuse me, ma'am, but he is the
+Excuse me, ma'am, but-
 
-[02:08:39] Art Bell:  
-light over Phoenix.
+[02:08:39] Caller 15 (Carolyn):  
+He is the light over Phoenix.
 
 [02:08:41] Art Bell:  
 Who is?

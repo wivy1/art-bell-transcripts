@@ -367,7 +367,7 @@ All right.
 How about instead of thinking about actually affecting something, why don't we all, as listeners, decide on creating an event?
 
 [00:38:17] Art Bell:  
-Well, all right. Because it's a Steve, the same thing. Now you've got your radio on in the background. I've got to go anyway because we're about to do a break at the top of the hour, and then speaker for the dead. But I don't. I don't see the difference whether we create an event or we attempt to manipulate the weather or we do any other mass mind experiment. I really feel like we are. We're tampering with things that we don't even begin to understand. I certainly don't.
+Well, all right. Because it's a Steve, the same thing. Now you've got your radio on in the background. I've got to go anyway because we're about to do a break at the top of the hour, and then speaker for the dead. But I don't. I don't see the difference whether we create an event or we attempt to manipulate the weather or we do any other mass mind experiment. I really feel like we are. We're tampering with things that we don't even begin to understand. I certainly don't. From the High Desert, this is Coast to Coast AM.
 
 [00:39:27] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wild card line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903 This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
@@ -589,7 +589,7 @@ Okay, we've got a break coming up. When we get back, I would very very much like
 Yes, that's it. That is the ultimate question.
 
 [00:58:31] Art Bell:  
-All right, hold it right there. I've always said that. It really is the ultimate question. That's why we deal with it a lot here on this program. I'm Art Bell from the High Desert.
+All right, hold it right there. I've always said that. It really is the ultimate question. That's why we deal with it a lot here on this program. I'm Art Bell from the High Desert. This is Coast to Coast AM.
 
 [00:58:56] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the Wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
@@ -1243,7 +1243,7 @@ Oh, okay, doctor.
 I'm not certain exactly what the rules in Washington are, but the general overall principles are that a death scene investigation is performed, a scene investigation, an investigation of the circumstances, and if the manner of death is not explained by the scene investigation, or if there are any injuries to document or specimens to gather, then a postmortem examination is performed. The King County office is highly respected; excellent work comes out of their office, and I I'm not familiar enough, and I don't know that you are either with all of the details, but I would surmise in the first case there was a miscommunication as to when the funeral director should be called, and in the second case, perhaps the screams you heard were grief, because grief has many faces. But I would dare say that after a thorough scene investigation and investigation of the circumstances and her medical history, that they decided to release her without an autopsy. And whenever there is cremation, there should be a death investigation, at least, and a discussion with the physician who was attending that person as to whether or not there was anything untoward, any accident, or a reason not to cremate.
 
 [02:07:22] Art Bell:  
-May I ask you back for a second? I have had several people call me, doctor, who have been with a loved one at the moment of death and have actually been over them, hugging them, holding them at the instant of death, and I have been told by some fair number of people, doctor, that they actually, at the instant the person passed, they felt something move through them. Have you ever heard that?
+Let me yank you back for a second. I have had several people call me, doctor, who have been with a loved one at the moment of death and have actually been over them, hugging them, holding them at the instant of death, and I have been told by some fair number of people, doctor, that they actually, at the instant the person passed, they felt something move through them. Have you ever heard that?
 
 [02:07:57] Janis Amatuzio:  
 I have heard that.
@@ -1380,7 +1380,7 @@ That's it. That's right.
 And she laughed, and I said, " Yes, I, you know, I just do wonder what that's all about. You know, maybe they're just starting to see with different eyes. You know, I don't know.
 
 [02:17:49] Art Bell:  
-And see a different place. Hold on, Doctor. We're at the bottom of the hour. A very different place. Maybe a different dimension. That's just a word, name.
+And see a different place. Hold on, Doctor. We're at the bottom of the hour. A very different place. Maybe a different dimension. That's just a word, isn't it? I'm Art Bell.
 
 [02:18:05] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
@@ -1392,7 +1392,7 @@ It certainly is. Doctor Janis Amatuzio is my guest. She's an ME from the Upper M
 It's not quite yet on Amazon. We hope it'll be on in the next week or so. Right now, you can get it through our website or by calling our office.
 
 [02:19:55] Art Bell:  
-Oh, geez.
+Oh, geez. You should have said that earlier.
 
 [02:19:58] Janis Amatuzio:  
 This has only been a couple of weeks out yet.

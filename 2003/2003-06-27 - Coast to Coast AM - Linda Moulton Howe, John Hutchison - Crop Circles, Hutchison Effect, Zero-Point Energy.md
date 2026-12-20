@@ -646,7 +646,7 @@ Yeah.
 And so, what's the wild card here? Why is it not easily repeated?
 
 [01:00:37] John Hutchison:  
-It was fairly easily repeated when I had another reincarnation of the lab back in 87 and time period.
+It was fairly easily repeated when I had another reincarnation of the lab back in '87 and '88 and '89 time period.
 
 [01:00:45] Art Bell:  
 Yes,
@@ -676,7 +676,7 @@ But I mean, you must be able to correlate what you're doing with the success rat
 Oh yeah, that takes a lot of measurements with, let's say, well, use military surplus measurement equipment. In that time period, vacuum tube tech.
 
 [01:02:31] Art Bell:  
-Yeah, I've seen an awful lot of test. I've seen some photographs with rooms, what appear to be rooms full of test equipment. Do you still have all of that?
+Yeah, I've seen an awful lot of test equipment. I've seen some photographs with rooms, what appear to be rooms full of test equipment. Do you still have all of that?
 
 [01:02:40] John Hutchison:  
 Well, I do now. I sort of reincarnated the lab because the lab was destroyed back in 1990. When I was invited to Europe, to Dr. Peter Kokoschnig, who was a very famous Austrian scientist, the lab was to be shipped over there. This is when I wanted to leave this group that wanted to take it back into the military-industrial complex by invitation of these people in Germany and Austria.

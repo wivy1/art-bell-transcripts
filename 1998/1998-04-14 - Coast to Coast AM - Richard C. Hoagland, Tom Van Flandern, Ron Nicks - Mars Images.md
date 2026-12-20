@@ -23,10 +23,10 @@ It's echoing across the solar system tonight.
 Yeah. The images now we've got new images and we're going to delve into them. So I think what I'd like to do is begin by talking about what occurred with the face, and in fact was absolute crapola. Yep. But we now know a lot more, don't we?
 
 [00:05:32] Richard C. Hoagland:  
-Assessment because Tom and I are old friends. He's been on the cutting edge, you know, hanging it out, you know, ten over the edge of the board for almost as long as I have. Sure. And he has come to some very independent and very important conclusions based particularly on Dr. Mark Carlotto's independent imaging analysis and enhancements of what's on the website. And for everyone who has a computer, you have to go to Art Bell or the Enterprise Mission website and look at what we have up there because we are linked directly through the image that Dr. Carlotto prepared, the orthographically rectified, from the ground up enhanced version of the face on Mars from the MGS Cydonia image taken last Sunday morning.
+Assessment because Tom and I are old friends. He's been on the cutting edge, you know, hanging it out, you know, ten over the edge of the board for almost as long as I have. Sure. And he has come to some very independent and very important conclusions based particularly on Dr. Mark Carlotto's independent imaging analysis and enhancements of what's on the website. And for everyone who has a computer, you have to go to Art Bell or the Enterprise Mission website and look at what we have up there because we are linked directly through the image that Dr. Carlotto prepared, the orthographically rectified, from the ground up enhanced version of the face on Mars from the MGS first Cydonia image taken last Sunday morning.
 
 [00:06:17] Art Bell:  
-How new is the Carlado imaging, Richard?
+How new is the Carlotto imaging, Richard?
 
 [00:06:20] Richard C. Hoagland:  
 It's about. A four-hour done.
@@ -782,7 +782,7 @@ They are.
 Richard, based on the first portion of the program, do you feel vindicated?
 
 [01:44:12] Richard C. Hoagland:  
-I think we're on the way to vindication. I certainly think it's astonishing that I could make predictions about artificial structures on a face on Mars ten years ago, and have Tom Van Flandern tonight quote billion to one odds that what we're looking at can be anything but artificial structures making a face on Mars. And you know that is vindication. But to me, the real vindication is going to be when we actually get a commitment from the president to go and find out what's down there. I mean, you heard Tom very artfully describing his model for what might have happened three million years ago in terms of the exploded planet hypothesis. Sure. I have tried to restrain myself from laying out what I call the soap opera, because there's too many things that we know yet, that would not allow us to make a really scientific estimate as to what really happened and who was really down there and who really left all this stuff. The neat part is, we don't have to speculate. We can go. Remember when McDaniel was on your show maybe a week and a half ago, two weeks ago?
+I think we're on the way to vindication. I certainly think it's astonishing that I could make predictions about artificial structures on a face on Mars ten years ago, and have Tom Van Flandern tonight quote billion to one odds that what we're looking at can be anything but artificial structures making a face on Mars. And you know that is vindication. But to me, the real vindication is going to be when we actually get a commitment from the president to go and find out what's down there. I mean, you heard Tom very artfully describing his model for what might have happened three million years ago in terms of the exploded planet hypothesis. Sure. I have tried to restrain myself from laying out what I call the soap opera, because there's too many things that we don't know yet that would not allow us to make a really scientific estimate as to what really happened and who was really down there and who really left all this stuff. The neat part is, we don't have to speculate. We can go. Remember when McDaniel was on your show maybe a week and a half ago, two weeks ago?
 
 [01:45:20] Art Bell:  
 Sure.
@@ -1532,7 +1532,7 @@ It was an allegory, of course. I know. I'm sure you're aware of that. Yellow Bri
 Behind the curtain.
 
 [02:36:41] Caller 8:  
-Yes, behind the curtain. And when the curtain was pulled back when he was unveiled, as you might say. He was exposed to be a fake, a charlatan. No, wasn't a god at all. Little bitty guy. Yeah, that's something to think about in the coming days. Thank you very much.
+Yes, behind the curtain. And when the curtain was pulled back when he was unveiled, as you might say. He was exposed to be a fake, a charlatan. He wasn't a god at all. Little bitty guy. Yeah, that's something to think about in the coming days. Thank you very much.
 
 [02:37:02] Art Bell:  
 Oh, wait, before you go, what was that? An up? No, he hung up. That was an allegory, I think, Richard, and I think that was a slam.

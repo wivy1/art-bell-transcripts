@@ -2579,13 +2579,13 @@ Yeah, I was going to go to bed early tonight, and something just forced me to tu
 That's how we work here at the network. We send out a beam.
 
 [02:38:00] Caller 10:  
-Yeah, I just started reading James's book, Healing Grief. Just a few, I'm just a few pages into it and love it. Thank you. Most of my family is passed over, so it was giving me a great sense of consolation.
+Yeah, I just started reading James's book, Healing Grief. Just a few, I'm just a few pages into it and love it. Thank you. Most of my family has passed over, so it was giving me a great sense of consolation.
 
 [02:38:16] James Van Praagh:  
 Oh, great! I'm glad to hear it.
 
 [02:38:17] Caller 10:  
-Thank you. And James, you mentioned you had a uncomfortable feeling about water, a problem in with water.
+Thank you. And James, you mentioned you had an uncomfortable feeling about water, a problem in with water.
 
 [02:38:26] Art Bell:  
 Yes.

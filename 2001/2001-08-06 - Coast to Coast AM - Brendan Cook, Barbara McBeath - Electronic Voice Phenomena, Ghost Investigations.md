@@ -2162,13 +2162,13 @@ Those are two different things.
 All right, Wildcard line, you're on the air with Barbara McBeath and Brendan Cook. Hello.
 
 [02:16:28] Caller 9 (Karen):  
-Yes. Hi, Barbara and Brendan, hello. This is Karen, WMT 600, Cedar Rapids, Iowa. I would just like to say number fourteen and number seventeen sound distinctly like number fourteen. My name is Jack O.
+Yes. Hi, Barbara and Brendan, hello. This is Karen, WMT 600, Cedar Rapids, Iowa. I would just like to say number fourteen and number seventeen sound distinctly like: number fourteen, "My name is Jack O."
 
 [02:16:44] Art Bell:  
 Really?
 
 [02:16:45] Caller 9 (Karen):  
-My name is Jack O.
+"My name is Jack O."
 
 [02:16:46] Art Bell:  
 Oh no, wait a minute. You say number fourteen?
@@ -2180,7 +2180,7 @@ Yeah.
 The question mark. But we weren't sure of what it said.
 
 [02:16:51] Caller 9 (Karen):  
-Right. My name is Jack.
+Right. "My name is Jack."
 
 [02:16:53] Art Bell:  
 All right, everybody, listening. It does kind of sound like that, doesn't it?
@@ -2192,7 +2192,7 @@ I couldn't hear that.
 Okay.
 
 [02:17:05] Caller 9 (Karen):  
-Number seventeen, she says, I'm a kid again.
+Number seventeen, she says, "I'm a kid again."
 
 [02:17:08] Art Bell:  
 Really?
@@ -2201,7 +2201,7 @@ Really?
 Yeah.
 
 [02:17:10] Art Bell:  
-All right. Hear it. I'm a kid again. I hear that too.
+All right. Hear it. "I'm a kid again." I hear that too.
 
 [02:17:21] Brendan Cook:  
 Yep.

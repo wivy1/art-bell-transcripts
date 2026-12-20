@@ -1259,7 +1259,7 @@ They're nowhere near that. They're in the hundred megawatt range. You know, down
 So now you're telling me we've got a energy source and a propulsion.
 
 [00:58:56] David B. Sereda:  
-That's what Dr. Van Landingham told me. So he said the studies were being done at the University of Wisconsin Madison into ion to antiproton propulsion systems, and based on the two criteria that NASA needed propulsion and an energy source, Fletcher approaches Congress. This is late '80s. Ask for the funding to complete the reactor. They turn them down. Why? It's a really amazing story. But he ends up. I'm
+That's what Dr. Van Landingham told me. So he said the studies were being done at the University of Wisconsin Madison into ion to antiproton propulsion systems, and based on the two criteria that NASA needed propulsion and an energy source, James Fletcher approaches Congress. This is late '80s. Ask for the funding to complete the reactor. They turn them down. Why? It's a really amazing story. But he ends up. I'm
 
 [00:59:28] Art Bell:  
 Amazed me. I mean, if something is that good, why would you turn it down?

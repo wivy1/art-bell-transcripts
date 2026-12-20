@@ -100,7 +100,7 @@ Nor can I.
 It's impossible, and you know, reincarnation as a way of seeing life-I don't much care for the word belief-is common to most of the population of the world, who are Hindus, who are Buddhists, who are Inuit or Eskimos. Most of the cultures throughout human history have included reincarnation in their idea of how life works.
 
 [00:15:02] Art Bell:  
-So the truth is, numerically, we are meaning in the West here, maybe in the U.S., other few other parts of the world, we're actually in a minority numbers-wise regarding belief.
+So the truth is, numerically, we are meaning in the West here, maybe in the U.S., a few other parts of the world, we're actually in a minority numbers-wise regarding belief.
 
 [00:15:16] Gregory Paxson:  
 Yes, I don't know that that means anything, but actually, in mystical Christianity, in mystical Judaism, we call it Kabbalah. In mystical Islam, for example, the Sufis all hold the belief in reincarnation.
@@ -906,7 +906,7 @@ No, no, first session.
 Wow!
 
 [00:59:35] Gregory Paxson:  
-It should be- Look, This should be a natural ability. It should be easy. It's just a matter of preparing people properly. I'm reminded of a client who told me she'd been to two or three regressions before she came to me and had no success. And I did the usual thing when I after I met with her initially and gave her a recorded hypnotic induction to practice with. I made it particularly for people to practice relaxing and going into trance and waking up again, so that you get familiar with it. Look, being hypnotized is like learning how to meditate. It's something you get better at with practice. It's intentional.
+It should be- Look, This should be a natural ability. It should be easy. It's just a matter of preparing people properly. I'm reminded of a client who told me she'd been to two or three regressionists before she came to me and had no success. And I did the usual thing when I after I met with her initially and gave her a recorded hypnotic induction to practice with. I made it particularly for people to practice relaxing and going into trance and waking up again, so that you get familiar with it. Look, being hypnotized is like learning how to meditate. It's something you get better at with practice. It's intentional.
 
 [01:00:15] Art Bell:  
 Right.
@@ -1211,7 +1211,7 @@ I just know it. I know it.
 I wouldn't dispute that.
 
 [01:19:14] Art Bell:  
-And if you could get me under, I bet that's what you'd find out. And I, million reasons for that, but anyway, I'm going to leave it at that. I spent a great deal of my adult life in Asia. This life, that is to say, living in Asia. So I have a an attraction for Asian everything, and it's almost supernatural. I guess that's what we call it.
+And if you could get me under, I bet that's what you'd find out. And I have a million reasons for that, but anyway, I'm going to leave it at that. I spent a great deal of my adult life in Asia. This life, that is to say, living in Asia. So I have a an attraction for Asian everything, and it's almost supernatural. I guess that's what we call it.
 
 [01:19:40] Gregory Paxson:  
 Well, well, you notice not everybody has that.

@@ -980,7 +980,7 @@ And it's not just the rainforest. I mean, as we know, you know, a year ago there
 Oh yes.
 
 [01:39:13] Daniel Pinchbeck:  
-So we seem to be, you know, so basically the you know what I came to understand when I put these two things together. The one hand, there's this kind of shamanic and occult and psychic reality which our society has completely negated and suppressed, but actually is completely real. And then there's this kind of materialist destruction of the planet taking place. That these had to be reconciled. And what I really began to understand is that the kind of material destruction of the biosphere is a willed cataclysm, which is carefully designed to force a evolution of human consciousness to a different level. And what I'm presenting in the next book is ultimately, I think that once we get through the transition, we'll enter an incredibly harmonious and harmonic.
+So we seem to be, you know, so basically the you know what I came to understand when I put these two things together. The one hand, there's this kind of shamanic and occult and psychic reality which our society has completely negated and suppressed, but actually is completely real. And then there's this kind of materialist destruction of the planet taking place. That these had to be reconciled. And what I really began to understand is that the kind of material destruction of the biosphere is a willed cataclysm, which is carefully designed to force a evolution of human consciousness to a different level. And what I'm presenting in the next book is ultimately, I think that once we get through the transition, we'll enter an incredibly harmonious and harmonic period.
 
 [01:40:04] Art Bell:  
 Is it going to be a sudden transition, Daniel, or a more- a subtle one?

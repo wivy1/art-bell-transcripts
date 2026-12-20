@@ -1091,7 +1091,7 @@ Well, Art, I've always been weird.
 I've I detected that immediately.
 
 [01:38:30] Laura Lee Mistycah:  
-Actually, and this story is in the book "Got Ghosts." But besides being weird all my life, it was in like the mid-'80s. We moved into a house that was extremely, extremely haunted, and it was. It's hard to describe how haunted that house and I'm trying to calm the kids down and help them not be afraid and it's really challenging.
+Actually, and this story is in the book "Got Ghosts." But besides being weird all my life, it was in like the mid-'80s. We moved into a house that was extremely, extremely haunted, and it was. It's hard to describe how haunted that house was. And I'm trying to calm the kids down and help them not be afraid and it's really challenging.
 
 [01:39:08] Art Bell:  
 Your children. You have children.

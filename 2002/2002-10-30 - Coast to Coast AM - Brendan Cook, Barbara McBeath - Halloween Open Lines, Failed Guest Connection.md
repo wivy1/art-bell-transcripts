@@ -213,7 +213,13 @@ If my back became normal again, yeah, that'd be a miracle. All right. Yeah. I ca
 Okay, and the other question is: Is the show going to go back to five hours?
 
 [00:32:29] Art Bell:  
-I can't answer. No, I don't know the answer to that either. Yeah. So I've been a big help. Thank you very much for calling, and take care. No, no, no. Answer is I don't know. And as far as miracles are concerned, well, I don't know about that either. There are miracles, but whether they occur in these sorts of areas or not, I don't know. First-time caller line, you're on the air.
+I can't answer that.
+
+[00:32:30] Caller 4 (Ron):  
+You can't answer that. Okay.
+
+[00:32:31] Art Bell:  
+No, I don't know the answer to that either. Yeah. So I've been a big help. Thank you very much for calling, and take care. No, no, no. Answer is I don't know. And as far as miracles are concerned, well, I don't know about that either. There are miracles, but whether they occur in these sorts of areas or not, I don't know. First-time caller line, you're on the air.
 
 [00:32:54] Caller 5:  
 Hello.
@@ -381,7 +387,13 @@ Ah well, I've had happier moments.
 I know you have. Well, we're sure going to miss you when come retirement. But the reason why I called, very, very quickly, is to talk about how disappointed I am with people calling in about Senator Wellstone and the way that Democrats have acted here in Minnesota, practically dancing on his grave.
 
 [00:39:12] Art Bell:  
-I'm going to have to cut you off at that point because we're coming up to the top of the hour and we've got perhaps some intractable electronic problems waiting for the times to get better. Yeah, me too. This is the pits. I'm Art Bell from the high desert with phone troubles. This is Coast to Coast AM.
+I'm going to have to cut you off at that point because we're coming up to the top of the hour and we've got perhaps some intractable electronic problems.
+
+[00:39:23] Caller 8 (Chris):  
+Waiting for the times to get better.
+
+[00:39:24] Art Bell:  
+Yeah, me too. This is the pits. I'm Art Bell from the high desert with phone troubles. This is Coast to Coast AM.
 
 [00:40:31] Ross Mitchell (recording):  
 Reach Art Bell in the Kingdom of Nye, from West of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.

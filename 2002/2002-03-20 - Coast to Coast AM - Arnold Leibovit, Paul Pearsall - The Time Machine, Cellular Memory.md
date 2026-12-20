@@ -848,7 +848,7 @@ Yeah, massive. And then they said, "There's not much we can do. We'll try." Went
 Yeah.
 
 [01:09:59] Paul Pearsall:  
-And I'm tired of that kind of. I hate to sound angry about it, but I heard a lot of that. That if you had the right attitude, you would live. That's that wasn't the point. But the point was that they were giving me a death sentence and not allowing me to heal in my way.
+And I'm tired of that kind of. I hate to sound angry about it, but I heard a lot of that. That if you had the right attitude, you would have lived. That wasn't the point. But the point was that they were giving me a death sentence and not allowing me to heal in my way.
 
 [01:10:12] Art Bell:  
 And

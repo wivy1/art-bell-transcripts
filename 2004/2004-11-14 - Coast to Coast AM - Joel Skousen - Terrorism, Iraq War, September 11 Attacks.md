@@ -514,7 +514,7 @@ Exactly.
 It's not going to happen. So the alternative is, and the question I think, the big, $64 billion question, and probably even more, is, are we at war with Islam? Is it more than just, you know, extremism we're at war with? We've got to face up to it. Is more and more of the Islamic world beginning to regard themselves at war with us?
 
 [00:37:20] Caller 11 (Patty):  
-Well, you know, bottom line, as a Christian, I feel that it's we're fighting against a we're fighting a war with poverty. War rises out of poverty, and you have got so many. And I think the Palestinian people are being used. That, in many ways, they're victims. They're being used by the politicians of that region to keep everything stirred up against the nation of Israel. Because if we could come in and end the war, or start a war against poverty in the Palestinian nations, and in Iraq, which is what we did in many ways, we could stop what's happening there. But you've got angry, angry, you've got angry youth, and yeah, it's wrong. They are now being taught to hate from an early-
+Well, you know, bottom line, as a Christian, I feel that it's we're fighting against a we're fighting a war with poverty. War rises out of poverty, and you have got so many. And I think the Palestinian people are being used. That, in many ways, they're victims. They're being used by the politicians of that region to keep everything stirred up against the nation of Israel. Because if we could come in and end the war, or start a war against poverty in the Palestinian nations, and in Iraq, which is what we did in many ways, we could stop what's happening there. But you've got angry, angry, you've got angry youth, and yeah, it's wrong. They are now being taught to hate from an early age.
 
 [00:38:15] Art Bell:  
 They are. I appreciate the call, and here's another thing that has been bothering me. Okay. Forget the arguments about whether we should or should not have gone into Iraq. We did go, right? We're there now. We're in the mop-up phase of this Fallujah mess, hopefully. Although I hear the action tonight is re-engaged with airplanes and troops and a lot of artillery and so forth, so they're into some sort of fight. But you know, the news is fairly good out of Fallujah, right? Fairly good. But we just haven't had the welcome that I would expect. I mean, here we freed the Iraqi people from the brutal dictatorship of Saddam Hussein. Found him hiding in a hole. He's gone, long gone. There'll be a trial, but he's long gone. Now, you would expect freeing people from a brutal dictatorship, they would throw their arms around you and throw wreaths on you and thank you and all the rest of it. But that clearly is not what's happening right now, and that's worth a little bit of thought. East of the Rockies, you're on the air. Hello.
@@ -1393,10 +1393,10 @@ Well, my name is Jim. I'm calling from Gastonia, North Carolina. I love your sho
 Thank you.
 
 [01:59:08] Caller 14 (Jim):  
-I'm a Gulf War veteran, and I have some info for you that backs up what Joel has said. The document itself is on a GulfLINK website, in other words, a Department of Defense official website. Joel may know that you may know.
+I'm a Gulf War veteran, and I have some info for you that backs up what Joel has said. The document itself is on a GulfLINK website, in other words, a Department of Defense official website. Joel may know of it. You may know of it.
 
 [01:59:22] Art Bell:  
-Which document are you talking? Are you talking about the videotape?
+Which document are you talking about? Are you talking about the videotape?
 
 [01:59:25] Caller 14 (Jim):  
 No, no, no, no. It's called Transfer of Nuclear, Biological, and Chemical Material During Desert Storm. Essentially, what it does is describes the transfer of these materials from Iraq to Iran before and during the Gulf War. Now, this is dated the 29th of June, 1991.

@@ -65,7 +65,7 @@ It's simply remote viewing is disciplined. attention management. We gather our i
 We've got a link up there for you tonight on my website. A lot of people are used to going there. If you go there, you'll see Major Dames link to his. It's brand new, huh?
 
 [00:14:16] Ed Dames:  
-It's brand new. It's `www.psi-tech.com`, and we have some chat rooms in there. My vice president Joni Durep is in there now in a chat room. One of our recent graduates, a neurosurgeon, is hosting another chat room, and we have, I think, a psychologist, a recent graduate, that and they're there to answer questions, both technical and layman type of questions for anyone who's interested.
+It's brand new. It's `www.psi-tech.com`, and we have some chat rooms in there. My vice president Joni Dourif is in there now in a chat room. One of our recent graduates, a neurosurgeon, is hosting another chat room, and we have, I think, a psychologist, a recent graduate, that and they're there to answer questions, both technical and layman type of questions for anyone who's interested.
 
 [00:14:43] Art Bell:  
 All right. Well, here's a layman type question. Describe for us a typical remote viewing session at Psi Tech. Let's say you want to sit down and try and view Flight 800, and I saw the videotape of the television coverage of your company's work on 800, the actual workings. In other words, you've got how many remote viewers separated from each other, typically?
@@ -113,7 +113,7 @@ Art Bell is taking calls on the Wildcard Line at 702-727-1295. That's 702-727-12
 Once again, here I am. Psi Tech's Ed Dames, Major Ed Dames is my guest. We've got a lot of ground to cover. We're doing the required basics, and we'll get down to it shortly. Many of you have no idea that our Senate has a bill, second time round in the Senate, that would require Treasury to issue a new money, eradicating, getting rid of our precious greenback and installing two new monies. One would be a multicolor. Well, both multicolored, really. One to use inside the U.S. and one out. The possibility of a domestic devaluation of currency lurking in the in in the. Well, what should I say? I should remote view this and no, but I think that you don't need to be a remote viewer to see that we're headed toward an economic crisis of great magnitude. As every dollar that would go for anybody's favorite social program will, in fact, soon be going to the to service the interest on our national debt. That's a true statement. The number to call to get a copy of this Senate bill for those who really want to know, and it's free and there's no obligation, is 1-800-877-9799. That's 1-800-877-9799. Back now to Major Ed Dames. Ed,
 
 [00:20:45] Ed Dames:  
-Hi. Let me. I've been informed in no uncertain terms that I read our website address wrong. Our new website address is `www.trv-sytec.com`. `SciTech.com`.
+Hi. Let me. I've been informed in no uncertain terms that I read our website address wrong. Our new website address is `www.trv-psitech.com`.
 
 [00:21:01] Art Bell:  
 And for those who find that too complicated, you can go to the Art Bell website and jump right across. No problem.
@@ -317,7 +317,7 @@ Sorry about
 That. I don't recall you're mentioning it.
 
 [00:37:28] Ed Dames:  
-I'll I'll put the I'll put the work up. I'll have Joni Dure put the work up on the website so people can see exactly how that hoax was perpetrated.
+I'll I'll put the I'll put the work up. I'll have Joni Dourif put the work up on the website so people can see exactly how that hoax was perpetrated.
 
 [00:37:37] Art Bell:  
 When you announce something like this, the fact that you have identified a hoax, and we're going to get to another one here in a moment, do you identify people?
@@ -449,7 +449,7 @@ Yes.
 To the website. Give it again.
 
 [00:48:15] Ed Dames:  
-It's `www.trv-siitech.com`. All right. And Psi Tech is P S I T E C H.
+It's `www.trv-psitech.com`. All right. And Psi Tech is P S I T E C H.
 
 [00:48:27] Art Bell:  
 All right, and the 800 number is 1-800-556-0391. By the way, are there any time things on that? Can they call anytime or during? Anytime. Anytime. All right. Now, the entire Courtney Brown affair. has, in the minds of many, rightfully or wrongfully, hurt the reputation of remote viewing. I believe. So, what's your take on it?
@@ -2174,7 +2174,7 @@ It's 1-800-556-0391.
 Well, I've had you on the show. I don't know four, five, six times, whatever it is. People have always asked, "Can I take your course?" Your answer has always been, "No, we're full." And so this is the first time that I know of that you have ever offered anything, and it's the big one. It's a home study course,
 
 [02:48:06] Ed Dames:  
-And we have two future modules in development, and those will be advanced skills and professional scientific technical series for geologists and archaeologists and things like that. But I don't know if we're going to have time to finish all of those. The rate things are going, we're quickly being overcome by events. I need to mention my new website one more time. We have graduates, including a a brain surgeon and Joni Duref, our vice president, in the chat rooms on that website, and that's `www.trv`. SciTech. Com, and Psi Tech is spelled P-S-I, T-E-C-H.
+And we have two future modules in development, and those will be advanced skills and professional scientific technical series for geologists and archaeologists and things like that. But I don't know if we're going to have time to finish all of those. The rate things are going, we're quickly being overcome by events. I need to mention my new website one more time. We have graduates, including a a brain surgeon and Joni Dourif, our vice president, in the chat rooms on that website, and that's `www.trv-psitech.com`, and Psi Tech is spelled P-S-I, T-E-C-H.
 
 [02:48:54] Art Bell:  
 Okay, very good. East of the Rockies, you're on the air with Major Ed Dames.

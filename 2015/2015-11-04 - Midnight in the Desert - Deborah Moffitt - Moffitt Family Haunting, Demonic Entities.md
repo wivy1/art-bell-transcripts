@@ -366,7 +366,7 @@ What I actually witnessed, the first thing was apports. We had a tenant that mov
 Right.
 
 [00:33:00] Deborah Moffitt:  
-He had a heart condition, and she just felt closer, felt safer living together. So we all lived together.
+He had a heart condition, and he just felt closer, felt safer living together. So we all lived together.
 
 [00:33:05] Art Bell:  
 Right.
@@ -798,7 +798,7 @@ After he left, about a week or so, maybe two weeks later, someone was knocking a
 Oh my God!
 
 [00:48:44] Deborah Moffitt:  
-Now I was in shock because I didn't know if this was. First of all, I didn't know if it was true. I hadn't heard anything about it on the news or in the newspapers. I was just it was just what this gentleman was telling me, and also I remembered her saying how the gentleman, her boyfriend, changed when he moved into the house. So I remember going home and telling everybody in the house what had happened. Should and I wanted to. I said, Do you think we should call the police and explain? You know what happened, and no, they said we don't even know if this really happened. How do we know this man was even telling us the truth? So I don't know if that it actually happened to Michelle or it didn't. It's just what the gentleman told me, but to me that was rather scary because at that point it changed from something that was non-threatening to something that maybe was very evil,
+Now I was in shock because I didn't know if this was. First of all, I didn't know if it was true. I hadn't heard anything about it on the news or in the newspapers. I was just it was just what this gentleman was telling me, and also I remembered her saying how the gentleman, her boyfriend, changed when he moved into the house. So I remember going home and telling everybody in the house what had happened. Should and I wanted to. I said, Do you think we should call the police and explain? You know what happened, and no, they said we don't even know if this really happened. How do we know this man was even telling us the truth? So I don't know if that had actually happened to Michelle or it didn't. It's just what the gentleman told me, but to me that was rather scary because at that point it changed from something that was non-threatening to something that maybe was very evil,
 
 [00:49:35] Art Bell:  
 Maybe. But you know, it would have been possible, Debbie, to go to either the police or a local newspaper and find out if that. I mean, after all, if somebody's found in a landfill in a rug dead, that's going to be a story.

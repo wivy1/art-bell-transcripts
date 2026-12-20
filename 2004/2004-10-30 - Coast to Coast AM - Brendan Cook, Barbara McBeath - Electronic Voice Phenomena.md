@@ -2530,7 +2530,7 @@ Yes. In this one, this is still at the mortician's home, and I was setting up eq
 Tell your friend to run. All right, here we go.
 
 [02:42:16] Art Bell:  
-Now, is there any question about that? Not to me. It's "tell your friend" or "your friends," I'm not sure about that part, "to run."
+Now, is there any question about that? Not to me. It's "tell your friend" or "your friends," I'm not sure about that part, "to run." And if I heard that, I'd be running. Listen again.
 
 [02:42:46] Brendan Cook:  
 Well, you know, if you couple that with the last voice that says "Please run," yes, and that was actually both recorded on the same night. Kind of makes you wonder what was going on in that house.

@@ -188,7 +188,7 @@ Yes, sir.
 How they were going to bounce the rubber ball and how this little crawler was going to go out and take pictures of the rocks and all that. It was most exciting. I hadn't heard of all the details. And then they had input from the audience, and I got up and waited to get to the microphone, and I asked about the face on Mars, and it produced general laughter amongst the experts on the stage, and of course there was a ripple effect in the audience. The laughter curtain continues, and the what's being called by some the government media complex seems to have complete control of the information we're getting.
 
 [00:18:41] Art Bell:  
-Well, you may have noticed, Jim, as I did, that the photograph that they somehow pulled from this black strip, the one that looked like a cat box. Now that was the one that got shown to all the world on television that day. It was on the front page of newspapers. The cat box, Dan Rather proclaimed it nothing but a pile of rocks, and that is exactly the impression the great unwashed were left with. And what you're telling me is we've been hoodwinked.
+Well, you may have noticed, Jim, as I did, that the first photograph that they somehow pulled from this black strip, the one that looked like a cat box. Now that was the one that got shown to all the world on television that day. It was on the front page of newspapers. The cat box, Dan Rather proclaimed it nothing but a pile of rocks, and that is exactly the impression the great unwashed were left with. And what you're telling me is we've been hoodwinked.
 
 [00:19:15] Jim Berkland:  
 I think that's absolutely true, and eventually the truth will out.
@@ -221,7 +221,7 @@ It's a, it's really disturbing. And see, and I have been through this with my ea
 Right.
 
 [00:24:40] Jim Berkland:  
-It was on tape. A year later, they told me they had lost that tape in the mail, and the only one they had only one they've so lost in four years of operation.
+It was on tape. A year later, they told me they had lost that tape in the mail, and the only one they had so lost in four years of operation.
 
 [00:24:48] Art Bell:  
 Oh.
@@ -1025,7 +1025,7 @@ On many days in L.A., it wouldn't be noticed.
 Well, I think it didn't do anyone any service how the press jumped on an article at a local convention by a couple of scientists from the USGS that while they'd recalculated and there was no shortage of earthquakes, earthquake gap in Southern California-that the deficit that compared to last century, this century had a big deficit in quakes. Now they re-evaluated and said there is no deficit, and the next big one may be decades away. That isn't doing anyone any service.
 
 [01:15:15] Art Bell:  
-This goes back to the earlier topic of the face on Mars, but I've got to read this. It comes from an engineer regarding deep space probe transmission errors. Are the argument that the poor picture quality of the Mars Global Surveyor pictures is due to transmission noise is just plain wrong?
+This goes back to the earlier topic of the face on Mars, but I've got to read this. It comes from an engineer regarding deep space probe transmission errors. “Art, the argument that the poor picture quality of the Mars Global Surveyor pictures is due to transmission noise is just plain wrong.”
 
 [01:15:37] Jim Berkland:  
 Right on.
@@ -1091,7 +1091,7 @@ Berkland, hold on. We'll be back to you after the break, and we'll finish this s
 Call Art Bell in the Kingdom of Nye on the Wild Card Line at area code 702-727-1295. That's area code 702-727-1295. This is Coast to Coast AM with Art Bell.
 
 [01:20:56] Art Bell:  
-My guest is geologist. The following is apparently from the Malin Space Science Systems site. Malin says Mars face photo bad because of clouds and haze. Listen to this now. We now have an explanation from Antonio. Almost black. Remember, you remember I told you again on again and again on the air that it shouldn't have been that way. And people wrote to me and said that I was a wide angled shot shows significant cloud cover. This explains why nothing was visible in the raw image, and even the enhanced image shows very detail. Furthermore, cloud cover might mean that some of the whitish areas of the face might be clouds and not actual surface features. Oh my God! How about that, folks? How about that, folks? One other piece of news: Richard C. Hoagland with a very serious allegation and proof. It's now up on his website. That's the Enterprise Mission website. `Artbel.com`. I think that's. I hope that's right. It's also available through my site at `www.artbell.com`. Get in proof up. It's up there now. So we've got a whole array of things on the website. Probably too many at one time, and that's why it keeps getting shut down. For you to see the enhanced, re-imaged, re-scanned Ghost Wolf photographs, which are astounding. The sounds from hell, and now very, very importantly, of course, the link to Richard C. Hoagland's site and the proof. I said proof of what Richard alleges is a fraud perpetrated on the American people. Now we begin to get messages from Dr. Malin indicating that clouds and haze account for the black strip, I complain mightily, and strongly, and repeatedly about that black strip. And we did not have been luck that there would not have been data loss, that there was error correction. Indeed, we should have seen a strip much like the one that I put up there. So I was right about that, obviously. And now we're beginning to hear about the worth of the photograph itself. Oh my, my, my! How things change. Back to Jim Berkland and his reaction to all this in a moment. Back now to Jim Berkland. Jim, what do you think about that?
+My guest is geologist. The following is apparently from the Malin Space Science Systems site. Malin says Mars face photo bad because of clouds and haze. Listen to this now. We now have an explanation from Antonio. Almost black. Remember, you remember I told you again and again on the air that it shouldn't have been that way. And people wrote to me and said that I was a wide angled shot shows significant cloud cover. This explains why nothing was visible in the raw image, and even the enhanced image shows very poor detail. Furthermore, cloud cover might mean that some of the whitish areas of the face might be clouds and not actual surface features. Oh my God! How about that, folks? How about that, folks? One other piece of news: Richard C. Hoagland with a very serious allegation and proof. It's now up on his website. That's the Enterprise Mission website. `enterprisemission.com`. I think that's. I hope that's right. It's also available through my site at `www.artbell.com`. Get in proof up. It's up there now. So we've got a whole array of things on the website. Probably too many at one time, and that's why it keeps getting shut down. For you to see the enhanced, re-imaged, re-scanned Ghost Wolf photographs, which are astounding. The sounds from hell, and now very, very importantly, of course, the link to Richard C. Hoagland's site and the proof. I said proof of what Richard alleges is a fraud perpetrated on the American people. Now we begin to get messages from Dr. Malin indicating that clouds and haze account for the black strip, I complain mightily, and strongly, and repeatedly about that black strip. And we did not have been luck that there would not have been data loss, that there was error correction. Indeed, we should have seen a strip much like the one that I put up there. So I was right about that, obviously. And now we're beginning to hear about the worth of the photograph itself. Oh my, my, my! How things change. Back to Jim Berkland and his reaction to all this in a moment. Back now to Jim Berkland. Jim, what do you think about that?
 
 [01:23:58] Jim Berkland:  
 I think it's great. There are a lot of things happening. My department is not even shaking. It took us a week to get there. You go. Website.
@@ -1100,7 +1100,7 @@ I think it's great. There are a lot of things happening. My department is not ev
 There you go. And we're in a bottleneck. We can barely handle all the traffic coming at us right now.
 
 [01:24:15] Jim Berkland:  
-And you might be interested. There's a fellow (who has a television show on Earth changes) called Mitch Battros. I don't know if you've heard of him, but I've been on his show a few times in the last few months. And I he asked me about my opinion early on, and I wrote him my great sense of anticipation was diminished by this version of the NASA flyby photo. I'm sure was deliberately timed to be under a high sun so that the features had no shadow. The second edition of Martian Enigmas by Carlotto, and should point out his pages 111 under different lighting conditions. The first two rows of photos on each page show rather nondescript physiognomy, but none are quite as bad as the latest NASA versions. It would be interesting to hear what comes up on Art Bell tonight. I'm sure that Richard Hoagland is fuming. Let us hope for lower sun angles with the next two flybys. Also, hope for shots of some of the other multiple pyramid, the city, and so forth.
+And you might be interested. There's a fellow (who has a television show on Earth changes) called Mitch Battros. I don't know if you've heard of him, but I've been on his show a few times in the last few months. And he asked me about my opinion early on, and I wrote him, “My great sense of anticipation was diminished by this version of the NASA flyby photo. I'm sure it was deliberately timed to be under a high sun so that the features had no shadow. The second edition of Martian Enigmas by Carlotto, and should point out his pages 111 under different lighting conditions. The first two rows of photos on each page show rather nondescript physiognomy, but none are quite as bad as the latest NASA versions. It would be interesting to hear what comes up on Art Bell tonight. I'm sure that Richard Hoagland is fuming. Let us hope for lower sun angles with the next two flybys. Also, hope for shots of some of the other multiple pyramid, the city, and so forth.”
 
 [01:25:12] Art Bell:  
 Well, a lot of the analysts have been strangely, really silent, and they've made some very tentative statements like "Let's wait and see" and so on and so on. And tonight, it's breaking wide open. I mean, it's really breaking wide open. I wonder if this seemingly incontrovertible evidence comes back, or whether they will just do as they have so many times and ignore new evidence, strong evidence.
@@ -1178,13 +1178,13 @@ Yes.
 I think they got so angry at you. In fact, the earthquake happened exactly as you predicted, and then they got so angry they suspended you or something, didn't they?
 
 [01:28:03] Jim Berkland:  
-I was yes. I was out of work for two and a half months. Cost me thousands of dollars. I went to an attorney and nobody. An contingency. So I couldn't believe this situation. Here I'm doing what I thought I was being paid to do to make predictions of landslides and flooding and ground subsidence. We didn't have any volcanoes or glaciers to worry about.
+I was yes. I was out of work for two and a half months. Cost me thousands of dollars. I went to an attorney and nobody wanted me on contingency. So I couldn't believe this situation. Here I'm doing what I thought I was being paid to do to make predictions of landslides and flooding and ground subsidence. We didn't have any volcanoes or glaciers to worry about.
 
 [01:28:27] Art Bell:  
 Right.
 
 [01:28:27] Jim Berkland:  
-So I was doing what I could with what and I've been predicting quakes for since 1974. The very first one I made in January 8th of 1974 happened two days later, and I predicted what's called the Thanksgiving Day quake in 1974, the first five magnitude quake in the Bay Area in about five years. I predicted it at a meeting of the USGS the night before it happened, and the next day I took my daughter to the Thanksgiving Day. It just happened while we're in the movies, and we didn't recognize the jolt because we thought it was part of the special effect, part of the movie earthquake.
+So I was doing what I could with what I had. And I've been predicting quakes since 1974. The very first one I made in January 8th of 1974 happened two days later, and I predicted what's called the Thanksgiving Day quake in 1974, the first five magnitude quake in the Bay Area in about five years. I predicted it at a meeting of the USGS the night before it happened, and the next day I took my daughter to the Thanksgiving Day. It just happened while we're in the movies, and we didn't recognize the jolt because we thought it was part of the special effect, the first run of the movie Earthquake.
 
 [01:29:04] Art Bell:  
 Ah, oh my! What was your USGS when you were suspended?
@@ -1379,7 +1379,7 @@ Well, there are lots of things I've got to
 Godfrey.
 
 [01:40:24] Jim Berkland:  
-I've I got that gravity-defying top. I've gotten four Baygen radios for my
+I've got that gravity-defying top. I've gotten four Baygen radios for my family.
 
 [01:40:30] Art Bell:  
 Oh, aren't they remarkable?
@@ -1391,7 +1391,7 @@ Ah, yes, they are. And I'm going on this Egyptology cruise in May with you and t
 Uh-huh.
 
 [01:40:40] Jim Berkland:  
-And so that's part of. And the limitations of quakes. We're not going to, you know, slide into the sea. Earthquakes are not going to last for ten minutes. Ten minutes is not the end of the earth. Although that that Alaskan earthquake in '64, Good Friday, lasted for three and a half minutes, and they know that because the radio announcer was practicing at home with a recorder, and his comments went on for three and a half minutes. He couldn't stand. So, let alone the instrumental measurements, but that was a practical one. You can just time that. We count on won't be available. So, first of all, you should prepare yourself and your family to say camp out in or about your home for a week. And primary, primarily, you have to make sure you have enough water. If you have a well with a pump, you probably won't have electricity. So, one little thing that I do is take my milk cartons, flush them out after I'm done with them, and fill them nine tenths full of water, and put them in the freezer. And then when the power goes off, you have a big ice box. Or if you just have a sudden even
+And so that's part of the limitations of quakes. We're not going to, you know, slide into the sea. Earthquakes are not going to last for ten minutes. Ten minutes is not the end of the earth. Although that that Alaskan earthquake in '64, Good Friday, lasted for three and a half minutes, and they know that because the radio announcer was practicing at home with a recorder, and his comments went on for three and a half minutes. He couldn't stand. So, let alone the instrumental measurements, but that was a practical one. You can just time that. We count on won't be available. So, first of all, you should prepare yourself and your family to say camp out in or about your home for a week. And primary, primarily, you have to make sure you have enough water. If you have a well with a pump, you probably won't have electricity. So, one little thing that I do is take my milk cartons, flush them out after I'm done with them, and fill them nine tenths full of water, and put them in the freezer. And then when the power goes off, you have a big ice box. Or if you just have a sudden even
 
 [01:41:54] Art Bell:  
 Even if it was horrible and the freezer door opened and it fell on the floor and bounced, you still have frozen water.

@@ -1322,7 +1322,7 @@ It's available now in manuscript form, and it will be available in a few weeks. 
 They're beautiful
 
 [03:08:15] Robert Ghost Wolf:  
-And thank you. And they can reach us through your site, or they can reach us at my website, which is www. wolf lodge. dot org. org. www. wolf lodge. dot org. And there's two phone numbers they can call in on five zero nine six two three two four nine six.
+And thank you. And they can reach us through your site, or they can reach us at my website, which is www.wolflodge.org, O-R-G, www.wolflodge.org. And there's two phone numbers they can call in on five zero nine six two three two four nine six.
 
 [03:08:38] Art Bell:  
 Wait a minute. Five zero nine.
@@ -1920,7 +1920,7 @@ Yes.
 All right. We have a full bank of lines. I would like to give you an opportunity, though, to once again give out the numbers, so people can get this incredible manuscript called Last Cry. It's going to be out eventually in paperback, but trust me, folks, the quality of Last Cry is what you really want. How do they get that?
 
 [04:06:24] Robert Ghost Wolf:  
-Well, they last. It's *Last Cry: Native American Prophecies, Tales of the End Times*, and they can get it through my website, which is www. wolf lodge. dot org. org. www. wolf lodge. dot org, or they can call five zero nine six two three two four nine six.
+Well, they last. It's *Last Cry: Native American Prophecies, Tales of the End Times*, and they can get it through my website, which is www.wolflodge.org, O-R-G, www.wolflodge.org, or they can call five zero nine six two three two four nine six.
 
 [04:06:45] Art Bell:  
 Do it again.
@@ -2162,7 +2162,7 @@ And how how do we go about getting that?
 All right, one more time. Here we go.
 
 [04:19:47] Robert Ghost Wolf:  
-Okay, they can they can contact us at the the website which is www. wolf lodge one word dot org o r g www wolf lodge dot org. They can call five zero nine six two three two four nine six. That's five zero nine six two three two four nine six, or five zero nine four six five one six zero six. Five zero nine four six five one six zero six. and when you pick up the phone, you'll hear magical intricacies. They handle all the ordering for me.
+Okay, they can contact us at the website, which is www. Wolf Lodge, one word, dot org, O-R-G, www.wolflodge.org. They can call five zero nine six two three two four nine six. That's five zero nine six two three two four nine six, or five zero nine four six five one six zero six. Five zero nine four six five one six zero six. and when you pick up the phone, you'll hear magical intricacies. They handle all the ordering for me.
 
 [04:20:20] Art Bell:  
 All right. Wildcard line, you're on the air with Robert Ghost Wolf. Hi.

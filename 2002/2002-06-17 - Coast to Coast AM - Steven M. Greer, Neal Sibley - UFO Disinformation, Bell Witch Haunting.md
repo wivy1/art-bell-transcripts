@@ -1059,16 +1059,22 @@ The dead do not talk.
 The dead do not talk to the living, and it said God could change that if He wanted to, but said I doubt He ever will because it surely would cause a lot of confusion.
 
 [01:29:11] Art Bell:  
-It would indeed. On the other hand, there are many many, many believe me people, my friend, who believe that they have encountered their dead relatives. I have people coming on this program who make recordings in graveyards, Neal.
+It would indeed. On the other hand, there are many many, many believe me people, my friend,
+
+[01:29:18] Neal Sibley:  
+Oh yeah. Oh yeah.
+
+[01:29:20] Art Bell:  
+who believe that they have encountered their dead relatives. I have people coming on this program who make recordings in graveyards, Neal.
 
 [01:29:28] Neal Sibley:  
-Yes,
+Yes, I know.
 
-[01:29:28] Art Bell:  
-I know. Of the departed. Now, obviously, from your point of view, and with what you
+[01:29:29] Art Bell:  
+Of the departed. Now, obviously, from your point of view, and with what you said,
 
 [01:29:33] Neal Sibley:  
-Said, from this, I'm just telling you what it's. Now, of course, this is in in and according to the Bible, also. And what it's basically doing is validating the Bible, and then it's giving you know its own you know testimony, basically. So,
+From this, I'm just telling you what it's. Now, of course, this is in in and according to the Bible, also. And what it's basically doing is validating the Bible, and then it's giving you know its own you know testimony, basically. So,
 
 [01:29:47] Art Bell:  
 So the dead don't talk.
@@ -1319,7 +1325,7 @@ Yeah, so
 Then you were so somehow meant to be on this trail, right? Exactly. Yeah, so then what?
 
 [01:47:28] Neal Sibley:  
-So then I go back to Tennessee to do my research. So I go to a little bookstore. You know, I have to start somewhere. Asked the lady she'd ever heard anything about this, and she said if it was a snake it bites you. She said turn around. She said a new book, the first book, and since 1935 has come out by a local author had researched and put put all the well a lot of the relevant facts from the 1934 book,
+So then I go back to Tennessee to do my research. So I go to a little bookstore. You know, I have to start somewhere. Asked the lady she'd ever heard anything about this, and she said if it was a snake it'd bite you. She said turn around. She said a new book, the first book, and since 1935 has come out by a local author had researched and put put all the well a lot of the relevant facts from the 1934 book,
 
 [01:47:56] Art Bell:  
 Right?
@@ -1598,7 +1604,7 @@ Yes. This may get a little intimidating for you because this may start getting a
 Yeah, it already is. Okay, fine. Keep going.
 
 [01:59:39] Neal Sibley:  
-Okay, so now this is an interesting fellow. He's a he's a super good fellow, but he was in a mental institution, and he had developed schizophrenia from a brain lesion and the medications they put him on, and he basically, after he got out, wanted to commit suicide. But then he prayed one last time. Make a long story short, and he instead of he woke up, you know, I know he just immediately fell asleep. Evidently, and a mockingbird was, you know, looking in the window singing to him. This gets weird, and he said, "Well, I'll die. I mean, I won't kill myself. I'll die fighting crime." And he gets this is a true story, but it's too weird to even believe.
+Okay, so now this is an interesting fellow. He's a he's a super good fellow, but he was in a mental institution, and he had developed schizophrenia from a brain lesion and the medications they put him on, and he basically, after he got out, wanted to commit suicide. But then he prayed one last time. Make a long story short, and he instead of he woke up. In other words, he just immediately fell asleep. Evidently, and a mockingbird was, you know, looking in the window singing to him. This gets weird, and he said, "Well, I'll die. I mean, I won't kill myself. I'll die fighting crime." And he gets this is a true story, but it's too weird to even believe.
 
 [02:00:18] Art Bell:  
 No, go ahead.

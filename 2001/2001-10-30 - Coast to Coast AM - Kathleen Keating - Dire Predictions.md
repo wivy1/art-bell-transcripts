@@ -217,25 +217,25 @@ And get on your boots and your pants and your cowboy hat and go across the stree
 [00:17:13] Art Bell:  
 Well, see, that's more than that's more like it than mowing the grass. Although there is some sort of parallel that I would not endeavor to follow. There I think. Wildcard line, you're on the air.
 
-[00:17:26] Caller 5:  
+[00:17:26] Caller 5 (Dean):  
 Yes, sir. How you doing tonight?
 
 [00:17:27] Art Bell:  
 Well, I'm all right. It's going to be a full moon very shortly, and I'm doing a Ghost to Ghost tomorrow night. So.
 
-[00:17:35] Caller 5:  
-Ah, perfect. Yeah. Well, in fact, you might remember me from last year when I told you the story about clarity.
+[00:17:35] Caller 5 (Dean):  
+Ah, perfect. Yeah. Well, in fact, you might remember me from last year when I told you the story about Clarity.
 
 [00:17:42] Art Bell:  
-Oh, of course I remember the clarity story. Yes. Yes, sir.
+Oh, of course I remember the Clarity story. Yes. Yes, sir.
 
-[00:17:45] Caller 5:  
+[00:17:45] Caller 5 (Dean):  
 One thing I'd like to ask you, sir, is the situation last night. I come home about five thirty. I turn on my television, and I am given what everybody else in this nation was given was a clear and present danger is upon us. But yet we can't be clear about said danger. Yeah, me to me that in a sense right there, it'd be almost like coming up to a person and saying, "I think somebody's going to kill you," and I know that.
 
 [00:18:08] Art Bell:  
 But all right, here's the deal: the government claims that they're telling us all they know. They say we know it's not much, and we're issuing this general warning that we think it's something soon within the week. But we don't know what. We don't have any specifics. Question for you: Do you believe them, sir?
 
-[00:18:28] Caller 5:  
+[00:18:28] Caller 5 (Dean):  
 I couldn't believe them any more than I could actually believe the audacity for them to actually come out and say something like that to us without even giving us a simple a piece of information. So, trust me, I'm one of those people where I believe back in the early '90s when I first heard you on the radio talk about the quickening, it is upon us, sir, and it's even getting quicker.
 
 [00:18:48] Art Bell:  
