@@ -1312,7 +1312,7 @@ Would you be disturbed, Professor, if you found out that one prayer group and it
 Well, my own view would be that God has many names, and you know, we, in the Christian world, we think of God, Father, Son, Holy Spirit. I mean, we have our own particular way of thinking about it. Muslims have different names. Hindus have different names, and the Hindus have many names for different gods or different aspects of the one God. So, I wouldn't get too hung up on what particular name is used, because I think that there's we're dealing with powers and forces that are way beyond the human level of consciousness. So,
 
 [02:38:49] Art Bell:  
-From our point of view, from our point of view, then it's God either way.
+So from our point of view, then it's God either way.
 
 [02:38:53] Rupert Sheldrake:  
 Well, from my point of view, I would say it's probably God either way. If people are praying to a higher power that's basically benevolent and does good. It doesn't seem to matter to me. It doesn't to me matter a lot what they call it because different religions call it different names.

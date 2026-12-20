@@ -1037,7 +1037,7 @@ West of L.A. In August? You're going to pin it down, huh?
 Yep.
 
 [00:53:28] Art Bell:  
-So I want to ask you, how does this? How did this come to you? It is so specific - a 6.5 earthquake west of L.A. in August. Very specific. How did that come to you?
+So I want to ask you, how did this come to you? It is so specific - a 6.5 earthquake west of L.A. in August. Very specific. How did that come to you?
 
 [00:53:39] Caller 18 (Eddie):  
 I've been dreaming earthquakes for about 15, 20 years now, and I've hit on about probably five of them.
@@ -1217,7 +1217,7 @@ So you, but you think it's now going to lead to a reversal of positions, and he'
 Yes, I really, really think he's seriously troubled. I really feel it.
 
 [00:59:38] Art Bell:  
-Okay, but this is - this prediction is somewhat psychically inspired on your part?
+Okay, but this prediction is somewhat psychically inspired on your part?
 
 [00:59:45] Caller 20 (Annie):  
 Oh, absolutely, absolutely.

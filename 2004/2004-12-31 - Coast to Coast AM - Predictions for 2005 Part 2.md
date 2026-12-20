@@ -651,7 +651,7 @@ Yeah.
 And the angel told John, he said, "The whole world's going to be startled and astonished when they see the beast that was and is not, and yet is."
 
 [00:40:58] Art Bell:  
-Well, that definitely. All right, thank you. That definitely would do it. That would be number 65. That the world will suddenly realize that the Apostle Paul is instead the Antichrist. Wow. Now, again, I want to urge caution here, and I want to be careful that people don't use the predictions because it's a misuse, even as well-intended as it is to proselytize, to simply express a, you know, express a religious view. But rather, what we're trying to get here is people looking inside their psychic self and really feeling that an event is coming, based on, for example, a repetitive dream or just something that came to you or something in that category. But you know, I'm a little worried about this sort of thing because it sounds like your religious view, you know, just getting an opportunity to call up and express that. A first-time caller line. You're on the air. Hello.
+Well, that definitely. All right, thank you. That definitely would do it. That would be number 65. That the world will suddenly realize that the Apostle Paul is instead the Antichrist. Wow. Now, again, I want to urge caution here, and I want to be careful that people don't use the predictions because it's a misuse, even as well-intended as it is to proselytize, to simply express a religious view. But rather, what we're trying to get here is people looking inside their psychic self and really feeling that an event is coming, based on, for example, a repetitive dream or just something that came to you or something in that category. But you know, I'm a little worried about this sort of thing because it sounds like your religious view, you know, just getting an opportunity to call up and express that. A first-time caller line. You're on the air. Hello.
 
 [00:41:59] Caller 9 (Dan):  
 Hi, Art Bell.
@@ -2810,7 +2810,7 @@ Yes.
 People are going to repent for their sins. They're going to come closer to God.
 
 [02:26:26] Art Bell:  
-All right. All right. I'll tell you what. I'm going to relegate that into the proselytizing category. And that's a judgment call on my part. But that's the kind of call that. And I don't think I misunderstood anything this time. You know, I could hear it. I mean, I'm sure everybody listening could hear it. It was proselytizing, and you were using the time to do that instead of, even though you said you spoke to God. I'm respectful of all that, but still, it's proselytizing. So I'm not putting that down as an exact prediction. West of the Rockies, you're on the air. Hello.
+All right. All right. I'll tell you what. I'm going to, I'm going to relegate that into the proselytizing category. And that's a judgment call on my part. But that's the kind of call that. And I don't think I misunderstood anything this time. You know, I could hear it. I mean, I'm sure everybody listening could hear it. It was proselytizing, and you were using the time to do that instead of, even though you said you spoke to God. I'm respectful of all that, but still, it's proselytizing. So I'm not putting that down as an exact prediction. West of the Rockies, you're on the air. Hello.
 
 [02:27:05] Caller 44 (Mark):  
 Hello, Art.
