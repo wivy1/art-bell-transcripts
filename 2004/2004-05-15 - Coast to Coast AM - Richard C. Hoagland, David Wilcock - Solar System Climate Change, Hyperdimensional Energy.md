@@ -778,8 +778,11 @@ Venus. Between 1978 to 1983, the amount of sulfur gases in Venus's atmosphere, a
 [01:16:45] Art Bell:  
 An increase in energy.
 
-[01:16:49] Richard C. Hoagland:  
-Actual physical green light. It's the green line of oxygen. It's the same line that's in the air glow over the Earth. Now here's the weird part: the Earth's oxygen atmosphere is like 20%, right?
+[01:16:49] David Wilcock:  
+Actual physical green light.
+
+[01:16:51] Richard C. Hoagland:  
+It's the green line of oxygen. It's the same line that's in the air glow over the Earth. Now here's the weird part: the Earth's oxygen atmosphere is like 20%, right?
 
 [01:17:01] Art Bell:  
 Yes.
