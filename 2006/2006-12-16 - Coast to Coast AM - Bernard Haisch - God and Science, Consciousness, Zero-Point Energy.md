@@ -536,7 +536,7 @@ No, you know I've got - I've gotten nothing negative.
 Really?
 
 [01:39:17] Bernard Haisch:  
-If you look at the Amazon dot com, you'll find that the reviews I've gotten from people are quite positive. I've got I've got essentially a five star review from the average of the twenty three, but I've gotten nothing negative from any colleagues of mine, which may just mean that they're totally oblivious to the fact I've written this book, which would be fine with me for a while anyway.
+If you look at the Amazon dot com, you'll find that the reviews I've gotten from people are quite positive. I've got I've got essentially a five star review from the average of the twenty three, but I've gotten nothing negative from any colleagues of mine, which may just mean that they're totally oblivious to the fact I've written this book, which will be fine with me for a while anyway.
 
 [01:39:37] Art Bell:  
 Fascinating. Well, I can imagine it got five stars. The whole concept deserves five stars easily. right, well, let's talk a bit about your twist on creation, science, and the best theoretical physicists. Why you talk to them, Doctor, and they tell you one of several things, but one thing they all seem to agree on is that prior to the Big Bang, they don't know a damn thing, nothing, zero, zip, nothing. But they will tell you that some from something smaller, perhaps than a quark, came all that is. They just don't know how that happened. And oh, that's that's music. That means we're at a break point. So when we get back, perhaps we can talk about that instant that nobody seems to understand at all. Would that be all right?

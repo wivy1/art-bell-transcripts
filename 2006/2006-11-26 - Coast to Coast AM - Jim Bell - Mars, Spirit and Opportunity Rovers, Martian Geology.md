@@ -1014,7 +1014,7 @@ Yeah, actually, the this is interesting because it's a little bit non-intuitive.
 Still, it's enough to clean off your solar panels.
 
 [02:12:44] Jim Bell:  
-It's enough. It's enough wind to lift these smoke-sized particles off the solar panels, but we don't have any evidence that it shakes the rover, that it buffets the mast, that it's really, you know, causing any violence or damage to the spacecraft. Probably, when astronauts go one day and future equipment, the biggest problem will be getting this grit and dust in everything. You know, it's just this really fine-grained. You know, imagine taking a bag of flour and just throwing it around your kitchen. You'd be cleaning up that flour for years. You'd find it in nooks and crannies. It's such fine stuff, and that's the same thing with the Martian dust.
+It's enough. It's enough wind to lift these smoke-sized particles off the solar panels, but we don't have any evidence that it shakes the rover, that it buffets the mast, that it's really, you know, causing any violence or damage to the spacecraft. Probably, when astronauts go one day and future equipment, the biggest problem would be getting this grit and dust in everything. You know, it's just this really fine-grained. You know, imagine taking a bag of flour and just throwing it around your kitchen. You'd be cleaning up that flour for years. You'd find it in nooks and crannies. It's such fine stuff, and that's the same thing with the Martian dust.
 
 [02:13:23] Art Bell:  
 Okay, let's go to the wildcard line, Jeff in Mountain View, California. You're on with Professor Bell.

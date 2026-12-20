@@ -2999,7 +2999,7 @@ Well, I bet everybody back there is heaving a big sigh of relief.
 We're not quite dancing naked, but we're close.
 
 [02:19:57] Art Bell:  
-All right, my friend. Thank you. West, west to the Rockies. You're on the air.
+All right, my friend. Thank you. West, west of the Rockies. You're on the air.
 
 [02:20:01] Caller 73:  
 Good morning, Ot.
