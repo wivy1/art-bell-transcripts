@@ -2123,7 +2123,7 @@ Oh yeah.
 But then the question is, do those people have the ability to live up there for two hundred years till Earth becomes habitable again? You know, I don't know if that's an immediate conclusion.
 
 [02:41:54] Art Bell:  
-Well, you said they- you said they would be learning to live in space, right?
+Well, you said they would be learning to live in space, right?
 
 [02:41:58] James McCanney:  
 Right. And but how long would it take them to really live up there without support at all from Earth?
@@ -2195,7 +2195,7 @@ Gotcha. West of the Rockies, you're on the air with Professor McCanney, hi.
 Wonderful to be on with you, gentlemen. I too, you know, came to my conclusion that we happened not walked on the face of the moon. Reluctantly, I saw those machines, Art, take off myself, you know, from Cocoa Beach. I stood inside the compound, but as you look and review this evidence, it does become insensible. One of the statements I recently read was from Pete Conrad. He claimed that he walked he and his partner, Wally Schirra, I think it was, walked away from the LM in a short distance. He called it a short distance, and then he couldn't see it anymore because of the curvature was of the moon was so apparent that this twenty-two, you know, twenty-one, twenty-three foot high vessel disappeared on the horizon, and I calculated that out, and you'd have to walk, you know, a mile, mile and a half for that to happen, and so I just don't believe it. It's another good example of the fact that they weren't there. This the problem with cooling is another one of these problems. You'd have to exchange that heat in a tank of water or some kind of coolant, and not and there just aren't any ways that they did that. There's nothing.
 
 [02:46:23] Art Bell:  
-I've got to admit. Look, I've got to admit some of these arguments are quite compelling, and I, you know, I don't know the answers to them, but I'm still I'm not driven over the threshold. Perhaps I've not studied it as much as the two of you, but I've I'm just not driven over this threshold.
+Look, I've got to admit some of these arguments are quite compelling, and I, you know, I don't know the answers to them, but I'm still I'm not driven over the threshold. Perhaps I've not studied it as much as the two of you, but I've I'm just not driven over this threshold.
 
 [02:46:42] Caller 19:  
 I've got one for you, then, Art. That that may drive you over that. It drove me over it. If the three of us went together to the moon, we would bond. We would become the greatest of friends. And I've done you know kind of a lot of exploring by myself. And one time, got separated from my diving buddies in a cave, and suddenly you know in a scuba suit, and suddenly I was alone down there.

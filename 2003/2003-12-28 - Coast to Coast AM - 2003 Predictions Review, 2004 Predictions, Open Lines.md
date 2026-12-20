@@ -580,7 +580,7 @@ Windsor. Okay, cool.
 And you know, you're so correct about the civilizations, and just listening to you, I smile. Yeah, I do believe that there was a higher one, and like your guests speak, we're in. If we don't shape up, we're going to be doomed too. You know, one flip of the sun. Like I like the theory about the sun with the switch. You know, if it gets too much electromagnetic or it's set, you know, of a.
 
 [00:29:52] Art Bell:  
-There was a program called Planet Storm, which I saw on Discovery HD. You know, in high definition. I was watching a. I watch a lot of Discovery these days because it's in high definition, and they did this thing on the sun, and they plainly said at the end, we have no idea how large a flare could occur. We have no idea what's occurring. Our magnetic field is weakening. It is possible. They admitted during that show that there could be a strike from the sun that would virtually sterilize the entire Earth.
+There was a program called Planet Storm, which I saw on Discovery HD. You know, in high definition. I watch a lot of Discovery these days because it's in high definition, and they did this thing on the sun, and they plainly said at the end, we have no idea how large a flare could occur. We have no idea what's occurring. Our magnetic field is weakening. It is possible. They admitted during that show that there could be a strike from the sun that would virtually sterilize the entire Earth.
 
 [00:30:28] Caller 7 (Linda):  
 I agree. I lit up when I heard that. I said that is another clue. That's another sign. That makes a lot of sense from what's happening today.

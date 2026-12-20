@@ -844,7 +844,7 @@ I remember the last time you had me on. One of the guys had called. Actually, th
 Actually, his writings. If you read his writings, they're very thoughtful.
 
 [01:23:04] Charles Ostman:  
-Sure, I understand. I can appreciate. I'm not. I'm not putting someone down for having alternative perspective. Quite the opposite. And I might point out as well that up until recently, or one time ago actually, there was a group called the Assembled Multitude, founded by a gentleman by the name of Ted Kaler, who's a very wonderful, extraordinarily bright guy.
+Sure, I understand. I can appreciate. I'm not putting someone down for having an alternative perspective. Quite the opposite. And I might point out as well that up until recently, or one time ago actually, there was a group called the Assembled Multitude, founded by a gentleman by the name of Ted Kaler, who's a very wonderful, extraordinarily bright guy.
 
 [01:23:22] Art Bell:  
 Okay, well, listen, we're moving a little bit away from your question. Okay. The answer, I think, ma'am, are you still there?

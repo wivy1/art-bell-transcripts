@@ -1966,7 +1966,7 @@ You know, you are so in love with your wife.
 I certainly am.
 
 [01:27:06] Caller 29 (Jude):  
-I just love to hear you talk. You know, I'm a for I'm not I'm kind of new to the program, and I've been listening to it. I would say since August.
+I just love to hear you talk. You know, I'm kind of new to the program, and I've been listening to it. I would say since August.
 
 [01:27:18] Art Bell:  
 Okay.

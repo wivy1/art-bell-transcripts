@@ -377,7 +377,7 @@ Oh, was he? He was also a lawyer.
 Yes, absolutely. And in fact, astronomy is one of the fields. Radio, as you know, as a ham operator, is another one of the fields in which amateurs, serious amateurs, can make serious contributions. There's no limit to the number of asteroids, minor planets, comets that have been discovered by amateurs. Variable star work significantly has been done by largely by amateurs. You can have a telescope or a tower in your backyard, but there are no amateur nuclear physicists because you can't have a reactor in your backyard.
 
 [00:48:27] Art Bell:  
-Quite correct. Hopefully not. Well, all right, professor. You believe that there are multiple, well, I guess dimensions. I, you know, I talked to people like Dr. Kaku, Michio Kaku, yes, Kaku, and he is convinced there are as many as eleven, perhaps more, dimensions. That do do is it proper to think that they coexist with us in the same space, or how do we think of how should we think of these other dimensions? It's hard to wrap your mind around.
+Quite correct. Hopefully not. Well, all right, professor. You believe that there are multiple, well, I guess dimensions. I talked to people like Dr. Kaku, Michio Kaku, yes, Kaku, and he is convinced there are as many as eleven, perhaps more, dimensions. That do do is it proper to think that they coexist with us in the same space, or how do we think of how should we think of these other dimensions? It's hard to wrap your mind around.
 
 [00:49:01] M. R. Franks:  
 We must think of them as parallel universes. But what I'd like to do, Art, with your permission, is talk a little bit this half hour about where we're going. Then, perhaps in the second half hour, explain the traditional parallel universe theory.
@@ -557,7 +557,7 @@ You're going to start to lose people here.
 Okay, well, I don't want to do that.
 
 [01:02:06] Art Bell:  
-Yeah, I don't want to do that either because you're going to you're losing me a little bit. I'm trying to put my mind around this. Two boxes. Two cats, right?
+Yeah, I don't want to do that either because you're losing me a little bit. I'm trying to put my mind around this. Two boxes. Two cats, right?
 
 [01:02:18] M. R. Franks:  
 Two boxes, two cats. The universe splits into two copies of itself.

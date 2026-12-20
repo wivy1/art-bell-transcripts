@@ -419,7 +419,7 @@ I think maybe it's your accent.
 Oh, come on! You always pick on it.
 
 [00:40:59] Art Bell:  
-What is it? What is it you're saying again? Slowly.
+What is it you're saying? Again, slowly.
 
 [00:41:03] Caller 6 (James):  
 I borrowed my mom's car one night.

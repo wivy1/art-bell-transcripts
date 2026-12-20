@@ -1829,7 +1829,7 @@ And a stunning, you know, technology, a medical science that is light years beyo
 Agreed.
 
 [01:52:55] Richard C. Hoagland:  
-We literally would only have to bring the knowledge back and put it out there. We would have textbooks. We would have videos. We would have literal living records because this is a high tech civilization, and high tech civilizations will record more and more and more of what they do. If our own experience is any is is any guide here, and given that our model says we're dealing with a human civilization, we can extrapolate from what we're doing that we simply did it better than we're doing it now, and we did more of it. So if you now look at that, take it from the medical, which goes everything from you know Mark's problem to the fundamental problem, which is, Art, do we really have to die? Remember the night that you had the anti-aging guy on,
+We literally would only have to bring the knowledge back and put it out there. We would have textbooks. We would have videos. We would have literal living records because this is a high tech civilization, and high tech civilizations will record more and more and more of what they do. If our own experience is any guide here, and given that our model says we're dealing with a human civilization, we can extrapolate from what we're doing that we simply did it better than we're doing it now, and we did more of it. So if you now look at that, take it from the medical, which goes everything from you know Mark's problem to the fundamental problem, which is, Art, do we really have to die? Remember the night that you had the anti-aging guy on,
 
 [01:53:47] Art Bell:  
 Sure,

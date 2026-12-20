@@ -647,7 +647,7 @@ You didn't think that was pretty well told?
 I think it was well told, but I still think it's trash.
 
 [00:37:37] Art Bell:  
-All right. I'll tell you. I've had a precognitive experience. Not not that far in advance, mind you, but I've had one. So I don't know. I would have said it's trash. East of the Rockies, you're on the air. Hello.
+All right. I'll tell you. I've had a precognitive experience. Not that far in advance, mind you, but I've had one. So I don't know. I would have said it's trash. East of the Rockies, you're on the air. Hello.
 
 [00:37:51] Caller 15:  
 I think it's true.
