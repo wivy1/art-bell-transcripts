@@ -369,7 +369,7 @@ Richard Hoagland and his friend, on the other hand, have estimated that this pro
 Do you lean more toward one than the other?
 
 [00:40:21] Stanley McDaniel:  
-I remain neutral on the topic. I would say this: the textual on our random theory is that the people are at a stage of development socially and culturally approximately the same as Neolithic times on Earth. In that being the case, these objects would be more like religious objects and probably not designed to send any specific, sophisticated messages to us.
+I remain neutral on the topic. I would say this: the textual on our random theory is that the people are at a stage of development socially and culturally approximately the same as Neolithic times on Earth. In that being the case, these objects would be more like religious objects and probably not designed to send any specific, sophisticated messages to the Earth.
 
 On the other hand, the Hoagland theory is that there is a mathematical message embedded in the geometry of the relationship between the objects, and this would have to come from a very sophisticated technological civilization.
 

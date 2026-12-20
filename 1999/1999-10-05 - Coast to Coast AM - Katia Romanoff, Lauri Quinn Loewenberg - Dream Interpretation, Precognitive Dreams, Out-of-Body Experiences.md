@@ -1304,7 +1304,7 @@ And found out the next day.
 Okay. Well, I've heard a lot of stuff like that.
 
 [01:47:29] Caller 6 (Eric):  
-Actually, said goodbye to me and apologized for not recognizing me. I was just young, and he had Alzheimer's.
+He actually said goodbye to me and apologized for not recognizing me. I was just young, and he had Alzheimer's.
 
 [01:47:35] Art Bell:  
 Oh, that's remarkable.

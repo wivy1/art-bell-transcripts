@@ -1142,7 +1142,13 @@ Easily. Is there? We do live in a very different age, and you don't have to couc
 Actually, I'm fairly used to that. But because of the replicability, the actual competence, fact that we have in our work and our ability to do things the right way, we can counteract any negative media because we can produce real results. Sure, we can demonstrate it for the camera. In fact, we're doing that with several documentaries. We're demonstrating for the camera that what the actuality and the validity of remote viewing work in the in the next year, of course, on things like the work that we're doing now will help to to support that. Yes, we we will continue to be burned. The vultures are hovering. This is an extremely controversial discipline that's ahead of its time in some ways, but but in other ways it's not. It's people who tend to criticize technical remote viewing are being left behind. There's too much support. There's too much truth in what's going on, and people are discerning it.
 
 [01:41:47] Art Bell:  
-All right, Wildcard Line, you're on the air with Major Ed Dames. Hi. Yes, Art. Yes, sir.
+All right, Wildcard Line, you're on the air with Major Ed Dames.
+
+[01:41:50] Caller 13 (Ron):  
+Hi. Yes, Art.
+
+[01:41:51] Art Bell:  
+Yes, sir.
 
 [01:41:52] Caller 13 (Ron):  
 I think you have a great show. I've been getting a lot of people interested in it, and my wife is hooked as well.

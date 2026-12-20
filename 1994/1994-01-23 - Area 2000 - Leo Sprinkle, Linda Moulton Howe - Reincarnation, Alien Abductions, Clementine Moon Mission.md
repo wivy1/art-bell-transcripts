@@ -243,7 +243,7 @@ Good evening, welcome back. This, of course, is Area 2000. I'm Art Bell. My gues
 [00:25:00] Leo Sprinkle:  
 I always give myself a little skeptical view about it. If I'm on a scale of one to ten, I'd say nine. A nine. Because I recognize the possibility that I may be wrong, that the process may be somewhat different than I envision it to be.
 
-But in terms of philosophy, in terms of impact upon persons' lives, I'm very impressed with what happens when a person takes the philosophy of reincarnationism, because it seems as if it provides a person with a view of being a little more kind, a little more gentle towards others. Because whatever we send out-if we send out hate and violence-we're likely to get it back. If we send out love and compassion, we're likely to get that back.
+But in terms of philosophy, in terms of impact upon a person's life, I'm very impressed with what happens when a person takes the philosophy of reincarnationism, because it seems as if it provides a person with a view of being a little more kind, a little more gentle towards others. Because whatever we send out-if we send out hate and violence-we're likely to get it back. If we send out love and compassion, we're likely to get that back.
 
 So, whether it's true or not, I like the philosophy of reincarnation.
 

@@ -1800,7 +1800,7 @@ Yeah. But isn't this a little like the guy Lori with who's sitting in a bar, sna
 Right. Exactly.
 
 [01:50:07] Art Bell:  
-I don't know whether you've heard that joke or not. And somebody finally keeps asking why are you snapping your fingers, and he says, well, it keeps the elephants away. And and the other prince says there aren't any elephants around here. And he says,
+I don't know whether you've heard that joke or not. And somebody finally keeps asking why are you snapping your fingers, and he says, well, it keeps the elephants away. And the other person says there aren't any elephants around here. And he says,
 
 [01:50:24] Lori Toye:  
 See, it works.
@@ -1930,7 +1930,7 @@ I'm wondering how. I presume that you're familiar with Gordon Michael Scallion's
 Yes. Yes, I am.
 
 [01:55:51] Caller 22:  
-Do you work together, or or you just know his work?
+Do you work together, or do you just know of his work?
 
 [01:55:55] Lori Toye:  
 Well, I think we do work together.

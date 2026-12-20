@@ -779,7 +779,7 @@ Really? And
 I'll give you. Later on, I can give you a specific example.
 
 [01:01:55] Art Bell:  
-You looking forward to another life with your ex?
+Are you looking forward to another life with your ex?
 
 [01:01:58] Walter Semkiw:  
 Oh, I mean, I still love her in many ways.

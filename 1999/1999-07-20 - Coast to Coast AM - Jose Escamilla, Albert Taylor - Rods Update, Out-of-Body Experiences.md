@@ -1150,7 +1150,7 @@ And I was fascinated to hear your- the topic being the subject of discussion ton
 You know, I was so grateful that I was complaining literally about these experiences to a friend that I trusted, and he handed me Journeys Out of the Body, the first one, and I was so relieved to read in there that I wasn't the only strange individual out there having these experiences.
 
 [01:37:09] Caller 2:  
-Yes, I-
+Yes, I am.
 
 [01:37:10] Albert Taylor:  
 It validated my experiences and gave me courage to explore it even more.

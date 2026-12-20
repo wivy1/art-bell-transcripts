@@ -913,7 +913,7 @@ I had a reason for asking that question. Over my lifetime, I've had some odd, od
 Right.
 
 [01:26:48] Caller 5:  
-Make a long story short, I'm spinning closer and closer and closer and closer. I'm about to go over the edge of this stuff. I screamed, "No!" Not in fear, but in anger. Then all of a sudden, it's as if you know a movie had stopped shooting, and then the next scene was shot three months later and was cut together. All of a sudden, the car was at a dead stop. I was so close to the edge that I couldn't get out of the car on that side. I climbed over the stick shift in the middle, got out the other side to see what had stopped me, and there was nothing.
+Make a long story short, I'm spinning closer and closer and closer and closer. I'm about to go over the edge of this stuff. I screamed, "No!" Not in fear, but in anger. Then all of a sudden, it's as if you know a movie had stopped shooting, and then the next scene was shot three months later and it was cut together. All of a sudden, the car was at a dead stop. I was so close to the edge that I couldn't get out of the car on that side. I climbed over the stick shift in the middle, got out the other side to see what had stopped me, and there was nothing.
 
 [01:27:19] Art Bell:  
 Nothing.

@@ -1061,7 +1061,7 @@ Well, if you had a large electromagnetic anomaly of some type, the F-16 is a dig
 Really? The authorities suggested that what came down was a Russian rocket booster. Would a rocket booster burning up in the atmosphere, in your opinion, produce that kind of strong magnetic pulse?
 
 [01:11:59] Gordon Cooper:  
-Well, it's hard to say. I guess it's always possible. Doesn't sound too likely, but it certainly is somewhat of a possibility, I suppose.
+Well, it's hard to say. I guess it's always possible. It doesn't sound too likely, but it certainly is somewhat of a possibility, I suppose.
 
 [01:12:09] Art Bell:  
 Didn't sound too likely to me either. All right, wildcard line. You're on the air with Gordon Cooper. Good morning.
