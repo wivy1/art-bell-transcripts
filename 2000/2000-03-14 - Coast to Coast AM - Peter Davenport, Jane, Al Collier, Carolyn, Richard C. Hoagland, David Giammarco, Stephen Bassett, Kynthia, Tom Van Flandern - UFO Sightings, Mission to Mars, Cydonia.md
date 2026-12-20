@@ -992,7 +992,7 @@ Of course,
 Unknown Hollywood producer did the Roswell incident for Showtime. He went to see it the other afternoon, and in the break in the intermission between showings, because he actually stayed and saw it twice, he ran into a young man who was really enthralled with the movie, but had no idea that there was a real Cydonia and a real face on Mars and a real controversy. So the question then is, how many people are there like that in the country that need to see it on Larry King? That in fact their tax dollars turned up 30 years ago an extraordinary set of images, and there has been an extraordinary level of independent scientific investigation for the last generation and a half or so around the real issues that De Palma is trying to communicate and code in this film.
 
 [01:21:29] Stephen Bassett:  
-Well, there's another important thing. These shows need content. They're desperate for content, and the movie in Cydonia, as it's represented, the movie is it's a modest show. The real Cydonia and the real story is a dozen programs, and so they're not stupid. They're going to seize on this. The public needs to take advantage of it, and we can get rolling. Now, we also need to not forget that all of this is happening right in the middle of a presidential election, an important presidential election, in my opinion. One, it's pits an incredibly ironic one. One, it one, in my opinion, and this is my opinion. Let me make this very clear: that pits the son of the president, who, in my view, was supposed to be the disclosure president in his second term, against the vice president of the president, who beat that man and came into the office with clear interest in UFOs. So, the UFO fan, I believe, is all is back in the context, back in the background, all over the place, and this election is underway. And interestingly enough, in the last month or two, some very interesting have happened, and one of the most important one is the emergence of John McCain. John McCain has left the campaign, but I can assure you he's going back to the Senate, more powerful than he ever was, and that's the buzz.
+Well, there's another important thing. These shows need content. They're desperate for content, and the movie in Cydonia, as it's represented, the movie is it's a modest show. The real Cydonia and the real story is a dozen programs, and so they're not stupid. They're going to seize on this. The public needs to take advantage of it, and we can get rolling. Now, we also need to not forget that all of this is happening right in the middle of a presidential election, an important presidential election, in my opinion. One, it's pits an incredibly ironic one. One, it one, in my opinion, and this is my opinion. Let me make this very clear: that pits the son of the president, who, in my view, was supposed to be the disclosure president in his second term, against the vice president of the president, who beat that man and came into the office with clear interest in UFOs. So, the UFO fan, I believe, is all is back in the context, back in the background, all over the place, and this election is underway. And interestingly enough, in the last month or two, some very interesting things have happened, and one of the most important one is the emergence of John McCain. John McCain has left the campaign, but I can assure you he's going back to the Senate, more powerful than he ever was, and that's the buzz.
 
 [01:22:40] Richard C. Hoagland:  
 Oh, unequivocally, John McCain now has a national constituency.
@@ -1400,7 +1400,7 @@ Yes, I saw it on opening night for last Friday. Haha! See that? Reaction? I like
 Sure. Your criticisms of the movie, if any?
 
 [01:54:12] Tom Van Flandern:  
-Well, the first three quarters of it were a bit melodramatic and not really that memorable. I thought it was the ending, the last quarter, that made it very worthwhile.
+Well, the first three quarters of it were a bit melodramatic and not really that memorable. I thought it was the ending of the last quarter that made it very worthwhile.
 
 [01:54:31] Art Bell:  
 I agree.
@@ -1586,7 +1586,7 @@ That was his phrase. Which is a stunning change from the previous positions of e
 Oh no, it's true. I mean, how can they make such a statement without sort of apologizing for what they might have thought in the past?
 
 [02:15:40] Tom Van Flandern:  
-Well, he was questioned closely by the reporters at the press about exactly what he meant by that, and there was some quick backpedaling there, and hastily added that the consensus in the field is that the parent body was probably no more than moon size, but that there were really very few lines of evidence that constrained it. Oh! In the meantime, they have discovered evidence of like geological layering. Oh yes, of the asteroid,
+Well, he was questioned closely by the reporters at the press conference about exactly what he meant by that, and there was some quick backpedaling there, and hastily added that the consensus in the field is that the parent body was probably no more than moon size, but that there were really very few lines of evidence that constrained it. Oh! In the meantime, they have discovered evidence of like geological layering. Oh yes, of the asteroid,
 
 [02:16:17] Art Bell:  
 Which would have, which means it would have been part of a larger body, a planet.

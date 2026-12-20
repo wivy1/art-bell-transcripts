@@ -158,10 +158,10 @@ I'm fine. It's Let's see. Where are you?
 I'm up in New Hampshire.
 
 [00:16:31] Art Bell:  
-Oh, New Hampshire. And
+Oh, New Hampshire.
 
 [00:16:32] Michelle LaVigne:  
-It's cold.
+And it's cold.
 
 [00:16:32] Art Bell:  
 I'll bet it is, and it's also very late.

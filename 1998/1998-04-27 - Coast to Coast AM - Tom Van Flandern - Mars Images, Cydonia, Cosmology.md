@@ -208,7 +208,7 @@ So then you would have to imagine that inside NASA right now, quietly where we c
 Yes, I would imagine that. Yes.
 
 [00:36:01] Art Bell:  
-Can they go back and reimage Cydonia over the next few months without great threat to the spacecraft or great threat to the remainder of the mission?
+Can they do it? Can they go back and reimage Cydonia over the next few months without great threat to the spacecraft or great threat to the remainder of the mission?
 
 [00:36:12] Tom Van Flandern:  
 That's an important question. Well, the circumstances are that Mars is now wrapping around the far side of the sun from Earth. The result is that it's going to be too close to our line of sight to the sun for the next few weeks for communications. Ah. So the spacecraft will be shut down during that period to conserve power, and somewhere near the end of May, it will emerge again from this conjunction condition, and we'll be able to power it up and communicate again. And there will be then an additional period of time when it could take photographs of Cydonia every nine days, as it has it did during the month of April.

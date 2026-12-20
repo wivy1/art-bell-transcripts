@@ -440,7 +440,7 @@ No.
 So I look at this as a correspondent, as a science journalist, as someone who was trained in the art of fact finding at the knee of you know Walter C. And my antenna, even at that early stage, this is now '81, '82, somewhere around that time frame when I encountered this story at a Case for Mars conference in Boulder, Colorado, my news sense said, "What's wrong with this picture? If NASA wants to find life on Mars, and NASA is going to the American people asking for billions of dollars for space exploration, and NASA ultimately wants a manned mission to Mars, why, when two of their own do good science and good engineering and publish in the accepted peer reviewed process of presenting at a mainstream scientific conference, why try to destroy these two individuals? And that was my first hint that this is not an honest system. It is incredibly crooked. And tonight, I cannot say to the American people we're going to get an honest test because, frankly, I don't think we are.
 
 [00:52:30] Art Bell:  
-Be blunt. Are you suggesting that these photographs will be doctored?
+Well, let's just be blunt. Are you suggesting that these photographs will be doctored?
 
 [00:52:39] Richard C. Hoagland:  
 There are many ways that this test could be, shall we say, skewed. All right.

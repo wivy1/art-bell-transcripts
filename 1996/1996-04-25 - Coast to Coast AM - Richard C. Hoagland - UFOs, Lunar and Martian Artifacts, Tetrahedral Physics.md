@@ -1986,10 +1986,10 @@ And in fact, that did not occur. We have photographs of the astronauts puzzling 
 Well, that's why I enjoy you so much, Richard. Listen to this now. See if you can make sense of this, because I don't fully. “Art and Richard, here is a way to understand the energy force that Tesla was able to tap into. Electrical fields are observable only if the potential between two poles is uneven. In other words, a battery. If we lived inside the battery, we would see no voltage potential. If the entire universe had an electrostatic potential of 110 volts, nobody would notice. Surrounded by free power, but we can't see it or use it. Tesla understood this and found out how to tap it. The term in particle physics is a scalar field. These fields exist all around us and only manifest themselves in their interaction with W and Z particles. At the far end of this discussion is the possibility of many alternate universes, each with its own law of physics or laws? When you study this field, it's easy to see how an entire universe might exist in a speck of dust. If these fields are part of the generation of existence, then the energy potential is staggering.” Would you agree?
 
 [02:11:33] Richard C. Hoagland:  
-Yeah, in basic, the guy's the guy's right on. I presume it's a guy, but it may not be. Signed, A. H. We will never know. We'll
+Yeah, in basic, the guy's the guy's right on. I presume it's a guy, but it may not be. Signed, A. H. We will never know.
 
 [02:11:40] Art Bell:  
-Never know. But but that is pretty much yeah.
+We'll never know. But but that is pretty much yeah.
 
 [02:11:44] Richard C. Hoagland:  
 Tom Bearden, for years, has been talking about scalar fields.

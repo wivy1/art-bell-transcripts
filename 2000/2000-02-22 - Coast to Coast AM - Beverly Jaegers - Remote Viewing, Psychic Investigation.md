@@ -1996,7 +1996,7 @@ And so the question was: Is there anything about the fact that we are earthbound
 Apparently
 
 [01:50:53] Beverly Jaegers:  
-Not. Actually, Mitchell was working with three receivers here on And one of them, of course, blurted out to the media and blew everything. But what was odd about that was that he was sending at other times than he had originally planned to send. Mentally, he was using a deck of Vina cards, which we consider not too good. And I could tell you why later if you want on. But he was sending at what Earth receivers would think was, say, 1:00 p.m. here. And indeed, because of the demands of being an astronaut, he couldn't take free time at that time, so he had to adjust that.
+Not. Actually, Mitchell was working with three receivers here on Earth. And one of them, of course, blurted out to the media and blew everything. But what was odd about that was that he was sending at other times than he had originally planned to send. Mentally, he was using a deck of Vina cards, which we consider not too good. And I could tell you why later if you want on. But he was sending at what Earth receivers would think was, say, 1:00 p.m. here. And indeed, because of the demands of being an astronaut, he couldn't take free time at that time, so he had to adjust that.
 
 [01:51:36] Art Bell:  
 Right.

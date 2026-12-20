@@ -1355,7 +1355,7 @@ Are you referring to possibly Linda Moulton Howe?
 I don't know. The name faded out every time I try to listen to her,
 
 [02:12:35] Art Bell:  
-But answered. It's going to be impossible for me to. You can call. I can give you a number, and you can order that program.
+All right. Well, then it's going to be impossible for me to... You can call. I can give you a number, and you can order that program.
 
 [02:12:43] Caller 16:  
 All right. Give me the name again, Linda. Who?

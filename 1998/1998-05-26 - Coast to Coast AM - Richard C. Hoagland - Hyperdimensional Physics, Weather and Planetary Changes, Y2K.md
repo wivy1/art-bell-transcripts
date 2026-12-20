@@ -2099,7 +2099,7 @@ All right, hi. I have a couple questions for you, Richard. Yes. First of all, th
 They come up from the outer mantle, and the current geological models don't really explain them. Yes.
 
 [02:36:00] Caller 4 (Lisa):  
-That have anything to do with the latitude that they're on?
+Right. Does that have anything to do with the latitude that they're on?
 
 [02:36:02] Richard C. Hoagland:  
 Absolutely, of course. Nineteen point five.
