@@ -684,7 +684,7 @@ I know him,
 Had also documented, and a young woman by the name of Sarah Cuevas was interviewed on Televisa, and I know this story also quite well. It seen unusual activity in her backyard, and she had a camera. She was able to take some video of this, and when it turned out there was a central vehicle, and then there were smaller vehicles that were networked or aligned with the mother vehicle. The beings showed the dexterity to levitate, to move very quickly, to emanate some type of bioluminescence to have a light probe over their head, a light antenna. Sarah Cuevas, who was the principal contact, he was horrified. She thought this was a demonic form. In fact, she used the words to translate from the Spanish that this is the devil. And I'm not saying that this was not non-benign, but I'm saying that the psychological state of an adult, as opposed to a child, is the key factor here. The children in Southern Africa were somewhat bemused, somewhat taken back, and deeply touched by the experience. Whereas the adult and the person I just described in Mexico City was taken back, shocked, because her psychology, her point of reference, her point of vibration, was turned inward rather than outward.
 
 [01:26:21] Art Bell:  
-All right, hold it right there, Doctor J. J. Hurtak is my guest from the High Deserts in the Darkness. I'm Art Bell.
+All right, hold it right there, Doctor. Dr. J. J. Hurtak is my guest. From the High Deserts in the Darkness, I'm Art Bell.
 
 [01:26:31] Ross Mitchell (recording):  
 Want to time travel? Go back to past shows on Streamlink. Sign up online at `coasttocoastam.com`.

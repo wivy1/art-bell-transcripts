@@ -842,7 +842,7 @@ Courtney has faded into the background, and you don't hear much about Courtney a
 I don't know what he's doing. I don't know. I think he still has his job, probably.
 
 [01:05:25] Art Bell:  
-Oh, he had deep tenure. There's no question about that. All right, hold on, Stan. We'll be right back to you. Stan Friedman is my guest. He's a nuclear physicist, and he was on that abduction show that so many of us saw. Yeah, so do I. We'll be right
+Oh, he had deep tenure. There's no question about that. All right, hold on, Stan. We'll be right back to you. Stan Friedman is my guest. He's a nuclear physicist, and he was on that abduction show that so many of us saw. Yeah, so do I. We'll be right back.
 
 [01:05:55] Ross Mitchell (recording):  
 This is Coast to Coast AM from the Kingdom of Nye Now, once again, here's Art Bell.

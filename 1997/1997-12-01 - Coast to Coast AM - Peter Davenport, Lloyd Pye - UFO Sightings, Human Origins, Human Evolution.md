@@ -728,7 +728,7 @@ When you say, well, okay, I'm sorry. When you say everything we know is wrong. W
 All life, all life? Human life we can talk about later. We were now we're talking about all life. When you look at all life, here is the history of life on Earth. At around four billion years ago, quite unexpectedly, at a time when the Earth was still very plasmic and was fundamentally nothing but a ball of lava, it had just begun to coalesce out of the primordial cloud. Right. Again, which happened at around 4.5 billion years ago. So we're looking at a half a billion years, a long time, to just say that, but relatively speaking, fairly short. When the Earth was horribly, horribly inhospitable, the first form of life on Earth appears, and that is prokaryotic bacteria. All right,
 
 [01:07:00] Art Bell:  
-Hold it, hold it right there. We're at the bottom of the hour, so we'll get back with Lloyd Pye and our four and one half billion year trip to where it all began in a moment. This is
+Hold it, hold it right there. We're at the bottom of the hour, so we'll get back with Lloyd Pye and our four and one half billion year trip to where it all began in a moment. This is Coast to Coast AM.
 
 [01:07:29] Ross Mitchell (recording):  
 Art Bell is taking your calls on the Wildcard Line at area code 702-727-1295. That's 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
