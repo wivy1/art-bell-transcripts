@@ -298,16 +298,16 @@ Yes, it was a magnitude four.
 Okay.
 
 [00:21:42] John Dvorak:  
-So people felt the shaking, but there were. I don't think there was any destruction, but the reason people are also concerned about Hayward, the last major earthquake was 1868. There was about 24,000 people lived in the East Bay. Today there's over 1.2 million people live in the East Bay.
+So people felt the shaking, but I don't think there was any destruction, but the reason people are also concerned about Hayward, the last major earthquake was 1868. There was about 24,000 people lived in the East Bay. Today there's over 1.2 million people live in the East Bay.
 
 [00:22:06] Art Bell:  
-All right, we don't have a movie for people, but if there were a 8.3 or 4 earthquake in the San Francisco Bay Area, what should we expect?
+All right, we don't have a movie for people, but if there were an 8.3 or 4 earthquake in the San Francisco Bay Area, what should we expect?
 
 [00:22:20] John Dvorak:  
 Well, during the earthquake, you won't be able to walk around. The best thing when you start feeling the shaking is to get under a desk or something, and it's just drop and hold on to it, and it's going to shake for one, two, maybe for three minutes.
 
 [00:22:38] Art Bell:  
-That'll feel like an eternity. I the one I felt went for about forty-five seconds, and I thought it was forever. You know, the 7.3.
+That'll feel like an eternity. The one I felt went for about forty-five seconds, and I thought it was forever. You know, the 7.3.
 
 [00:22:46] John Dvorak:  
 Well, that's right. If we go back to the World Series earthquake in 1989, I talked to a Stanford professor who felt it, and he said, "You know, I'm well educated. I know everything about earthquakes, but this thing shook for only twelve seconds, and I thought it was an eternity. I thought it was never going to stop."
@@ -453,7 +453,7 @@ Yes, yeah. Because part of the problem is there's always this small flurry of ea
 Got you. All right. Then there's Robert, and he wants to know: “Art, ask, please, about the New Madrid fault for all of us here in the Southwest Missouri area.”
 
 [00:36:02] John Dvorak:  
-Yes, one of the largest earthquakes in the history of the United States occurred there. In fact, four of them occurred there between 1811 and 1812. We are pretty much ignorant as to why. We're not sure why such large earthquakes occur in the middle of the continent. I'm I just have to plead ignorant.
+Yes, one of the largest earthquakes in the history of the United States occurred there. In fact, four of them occurred there between 1811 and 1812. We are pretty much ignorant as to why. We're not sure why such large earthquakes occur in the middle of the continent. I just have to plead ignorant.
 
 [00:36:27] Art Bell:  
 No problem, because nobody knows. So if you don't know, it's better to say I don't know.
@@ -477,7 +477,7 @@ Oh, that's because of the motion of the tectonic plates. As they move across the
 So there's really no way, no way. I know scientists are working really hard in California, but there's no way to predict earthquakes, is there?
 
 [00:37:47] John Dvorak:  
-No one has predicted an earthquake yet, and that and we're not sure if it's possible. If I could step back, probably the biggest question in seismology today is exactly what is a big earthquake. Meaning, is a big earthquake like what happened in Japan? Is it a small earthquake that just got very big, or was it a large segment of the plate boundary that moved all together? And the physics of that is very different. If it's a matter that it's a small earthquake that grew big, there's lots of small earthquakes all the time, and we will never be able to predict large earthquakes. But it's if it's the other case that a big earthquake actually starts off different, like a whole sliding, then it's possible, and people are frantically trying to answer that question because they know that's the key. Whether it's even possible to predict.
+No one has predicted an earthquake yet, and we're not sure if it's possible. If I could step back, probably the biggest question in seismology today is exactly what is a big earthquake. Meaning, is a big earthquake like what happened in Japan? Is it a small earthquake that just got very big, or was it a large segment of the plate boundary that moved all together? And the physics of that is very different. If it's a matter that it's a small earthquake that grew big, there's lots of small earthquakes all the time, and we will never be able to predict large earthquakes. But if it's the other case that a big earthquake actually starts off different, like a whole sliding, then it's possible, and people are frantically trying to answer that question because they know that's the key. Whether it's even possible to predict.
 
 [00:39:01] Art Bell:  
 Okay, maybe this is the wrong way to think of it, but on a mountain, if you've got pretty big rock, if that rock starts falling down the mountain, it can either go down pretty well unmolested and maybe block a road at the bottom, or it can hit a million other rocks on the way down, and you've got a total landslide on your hands. Down deep in the earth, is there an equivalent to that? I mean, you said a smaller earthquake might cause a big one. That's kind of what put that in my head.
@@ -495,7 +495,7 @@ If it's a if that's perfect. If it's a matter that it's a small earthquake that 
 Mm-hmm.
 
 [00:39:44] John Dvorak:  
-And it's exactly that. You get a small earthquake that causes more small earthquakes, and they just cascade down, and they produce this huge one. And so that's one of the models for a large earthquake. But we're not sure if it if it's the correct physics yet.
+And it's exactly that. You get a small earthquake that causes more small earthquakes, and they just cascade down, and they produce this huge one. And so that's one of the models for a large earthquake. But we're not sure if it's the correct physics yet.
 
 [00:40:01] Art Bell:  
 So conceivably, man is getting pretty powerful now. We could do something that would be powerful enough to cause an earthquake. I mean I am just over the mountain here from where they set off the nuclear weapons when they were testing them above and then below ground. And I remember being on the air in Las Vegas and having to warn people because boy, I'll tell you, Vegas would rock and roll when they set one of those things off.
@@ -753,7 +753,7 @@ Well, that's right. And when you feel in your heart, you're very much torn apart
 Yes.
 
 [00:54:49] John Dvorak:  
-But they're extremely awesome. And if I could tell you, remember there was a earthquake in Chile about four years ago. It did a huge amount of destruction.
+But they're extremely awesome. And if I could tell you, remember there was an earthquake in Chile about four years ago. It did a huge amount of destruction.
 
 [00:55:00] Art Bell:  
 I do.
@@ -966,7 +966,7 @@ Oh, mine too.
 It's it certainly is on my list of favorite planets. But you hit it on the head. We know much less about the interior of the Earth than we do about the surface of Mars.
 
 [01:05:14] John Dvorak:  
-Or even on the interior of the sun. We know a surprisingly great detail of what's happening inside the sun. The other thing is the most geologically active part of planet Earth is not on the surface. It's thousands of miles beneath our feet. The Earth is like an onion. There's a core, and that's mostly made out of iron and nickel. There's an inner core that's solid, an outer core that's liquid, and then as you learn in grade school, the mantle that's made out of a what we call just a rocky material. And actually, the most geologically active part, that is where most of the chemical changes are occurring are actually between the core and the mantle. It's not on the surface.
+Or even on the interior of the sun. We know a surprisingly great detail of what's happening inside the sun. The other thing is the most geologically active part of planet Earth is not on the surface. It's thousands of miles beneath our feet. The Earth is like an onion. There's a core, and that's mostly made out of iron and nickel. There's an inner core that's solid, an outer core that's liquid, and then as you learn in grade school, the mantle that's made out of what we call just a rocky material. And actually, the most geologically active part, that is where most of the chemical changes are occurring are actually between the core and the mantle. It's not on the surface.
 
 [01:06:06] Art Bell:  
 And what's going on between the core and the mantle?
@@ -1071,7 +1071,7 @@ That's right. I was watching
 Really intriguing.
 
 [01:13:09] Art Bell:  
-Yes, I was watching the NASA news conference, and some reporter in the back of the room said, "You know, I don't see what the big deal is. I'm we have got these pictures. It's not very exciting." And the scientist looked at him on the panel like he was from another planet, literally. He said, "Oh my God! Of course it's exciting."
+Yes, I was watching the NASA news conference, and some reporter in the back of the room said, "You know, I don't see what the big deal is. We have got these pictures. It's not very exciting." And the scientist looked at him on the panel like he was from another planet, literally. He said, "Oh my God! Of course it's exciting."
 
 [01:13:29] John Dvorak:  
 Look at this geology.
@@ -1143,7 +1143,7 @@ Oh, sure. It'll be the big discovery of the 21st century.
 You think?
 
 [01:16:29] John Dvorak:  
-Yes, and we're right on the edge of it. We and we may have collected data, and the telescope that I work at, I may have had observers which have collected data, and they're desperately working through it and trying to convince people that yes, the multiverse is out there. It's not mainstream science. It's not widely accepted, but people are very are strongly going toward that.
+Yes, and we're right on the edge of it. And we may have collected data, and the telescope that I work at, I may have had observers which have collected data, and they're desperately working through it and trying to convince people that yes, the multiverse is out there. It's not mainstream science. It's not widely accepted, but people are very are strongly going toward that.
 
 [01:17:00] Art Bell:  
 You work with a large telescope, as you just mentioned.
@@ -1161,7 +1161,7 @@ Oh no, I'm happy to talk about anything.
 Really?
 
 [01:17:21] John Dvorak:  
-But what makes me jump, as my father says, does not make a person who who's normal jump. So I'm intrigued by different things.
+But what makes me jump, as my father says, does not make a person who's normal jump. So I'm intrigued by different things.
 
 [01:17:31] Art Bell:  
 Yes, I think we've already established that.
@@ -1308,7 +1308,7 @@ Yeah. What you and I know as the big bang is sort of the coasting that goes on a
 Really?
 
 [01:31:56] John Dvorak:  
-We have this theory called general relativity that explains things in a very intense gravitational field, and on large scale, and then we have quantum physics that explains things on a very small atomic scale. But those two things are incompatible; those are inconsistent. It's we have two theories of the universe, and the universe should have only one theory. There should just be one fundamental. And until we can marry these things together, we are going to have these difficulties.
+We have this theory called general relativity that explains things in a very intense gravitational field, and on large scale, and then we have quantum physics that explains things on a very small atomic scale. But those two things are incompatible; those are inconsistent. We have two theories of the universe, and the universe should have only one theory. There should just be one fundamental. And until we can marry these things together, we are going to have these difficulties.
 
 [01:32:31] Art Bell:  
 I'm going to give you a chance to try and explain something to me that I ask most people of your caliber. Quantum physics is fascinating to me, and quantum entanglement.
@@ -1449,7 +1449,7 @@ If it was a big one, doctor, how long should she prepare for?
 I would say be prepared to be independent of any support for five days. Have enough water and food and so forth, and don't expect any communication or any help. And but after five days, hopefully people will get to you.
 
 [01:41:35] Caller 1 (Sandra):  
-Well, we're trained to be self sufficient in the program, and we're also trained to go into buildings when we're ready to just start finding people and help evacuating people. But it's a scary thing to think that could be bigger than 6.0. So thank you.
+Well, we're trained to be self sufficient in the program, and we're also trained to go into buildings when we're ready to just start finding people and help evacuate people. But it's a scary thing to think that could be bigger than 6.0. So thank you.
 
 [01:41:50] John Dvorak:  
 Right.
@@ -1683,7 +1683,7 @@ But doctor, earlier you did say there could be a sort of a rolling stone down th
 That might happen, and that's why the research in trying to figure out what triggers a large earthquake is so critical. And the ignorance is very high on this question.
 
 [01:57:19] Caller 4 (Nick):  
-Well, it's just a little bit scary. My brother was visiting in town recently, and it you know we were talking about the earthquakes, and it got to the point where there's there was an earthquake every two hours, and it got to the point where I was able to say, you know what, I think there's going to be an earthquake at 10 p.m. tonight, and I bet I'll be right within 10 minutes. And at about 10:15, there was an earthquake.
+Well, it's just a little bit scary. My brother was visiting in town recently, and it you know we were talking about the earthquakes, and it got to the point where there was an earthquake every two hours, and it got to the point where I was able to say, you know what, I think there's going to be an earthquake at 10 p.m. tonight, and I bet I'll be right within 10 minutes. And at about 10:15, there was an earthquake.
 
 [01:57:44] John Dvorak:  
 Well, I'm curious. What are the officials in the state of Texas telling you?
@@ -1695,7 +1695,7 @@ No big deal. We're talking about it. I guess in the city council meetings, it's 
 There must be a state geologist who has to issue an actual statement.
 
 [01:58:10] Caller 4 (Nick):  
-I guess yeah. I haven't looked into that, but it's definitely interesting. I had one other question. It not exactly related to earthquakes, but it does have to do with something I know is in your area of expertise, which has to do with just other life in our solar system. I'd love to get your just quick thoughts on the possibility of life on Europa or Titan, and if you think that there's any significance to those claims.
+I guess yeah. I haven't looked into that, but it's definitely interesting. I had one other question. Not exactly related to earthquakes, but it does have to do with something I know is in your area of expertise, which has to do with just other life in our solar system. I'd love to get your just quick thoughts on the possibility of life on Europa or Titan, and if you think that there's any significance to those claims.
 
 [01:58:39] John Dvorak:  
 I have to give you the non-scientific answer, okay? The one that is the passion in me, and that is microbial life is probably all over the solar system, because we know that microbes, the deepest drill holes that have ever been put into the Earth, they find microbes. You find them in the in those hot mud pots at Yellowstone. You find them in the ice in Antarctica, and the reason that they're probably spread all over the solar system is because a large impact will throw rocks out that will land on another planet or moon, and there certainly has been plenty of opportunity. But that's not a scientific answer. That's just one out of passion.
@@ -1845,7 +1845,7 @@ Not quite. No. If you're with a friend, first level. And one friend is standing.
 Right.
 
 [02:08:59] John Dvorak:  
-What is happening here is that people have heard of the P and S waves go by. The S wave carries almost all the energy, but it's slower. And so, if you're lying on the ground, you have a better contact with the ground, and you're feeling the P wave. And if you're standing, you're probably not. You're what you're feeling is the S wave, which comes later. And so, that's probably what they're feeling. In terms of the animals, people who report this are very sincere, without a doubt. But as I mentioned before, it's not consistent.
+What is happening here is that people have heard of the P and S waves go by. The S wave carries almost all the energy, but it's slower. And so, if you're lying on the ground, you have a better contact with the ground, and you're feeling the P wave. And if you're standing, you're probably not. What you're feeling is the S wave, which comes later. And so, that's probably what they're feeling. In terms of the animals, people who report this are very sincere, without a doubt. But as I mentioned before, it's not consistent.
 
 [02:09:39] Art Bell:  
 You don't buy it.
@@ -1970,7 +1970,7 @@ Well, the equation E equals M C squared just tells you that mass and energy are 
 Right.
 
 [02:20:05] John Dvorak:  
-That's actually a very good question to ask because people are doing experiments to find out, like we mentioned, the quantum computer, if the quantum computer works, that implies parallel universe. And the question is, what do we mean by a parallel universe? It's in it would be a different dimension. And this may sound strange, but they're trying to measure the distance between our universe and that universe. And to get into that, we actually have to talk a great deal of topology, as to the way you do this in a four or five or twenty dimensional space. And as you can tell, I don't think I'm prepared to talk about the multiple dimensions.
+That's actually a very good question to ask because people are doing experiments to find out, like we mentioned, the quantum computer, if the quantum computer works, that implies parallel universe. And the question is, what do we mean by a parallel universe? It would be a different dimension. And this may sound strange, but they're trying to measure the distance between our universe and that universe. And to get into that, we actually have to talk a great deal of topology, as to the way you do this in a four or five or twenty dimensional space. And as you can tell, I don't think I'm prepared to talk about the multiple dimensions.
 
 [02:20:59] Art Bell:  
 I was going to say, sailing over my head.
@@ -2228,7 +2228,7 @@ Yeah,
 And that's what people are working extremely hard on, trying to find experimental proof for it.
 
 [02:31:39] Art Bell:  
-Right. What did you say about 46 billion years? I that one stumped me.
+Right. What did you say about 46 billion years? That one stumped me.
 
 [02:31:44] John Dvorak:  
 Oh, okay. So this wall that we see, right, at 13.7 billion years, right, because it's expanding, what we see is in the past.
