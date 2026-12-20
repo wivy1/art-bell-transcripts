@@ -235,7 +235,7 @@ Have you seen it?
 I haven't. I- but I'm going to. I'm going to take a look at that as soon as we finish here tonight.
 
 [00:31:49] Art Bell:  
-Okay. So you don't have a computer in front of you right now.
+Okay. So you don't have a computer in front of you right now?
 
 [00:31:51] Todd Robbins:  
 No, I unfortunately I don't.

@@ -3460,7 +3460,7 @@ Yes.
 I'm going to tell you one of my great-granddaughters. She's 11, and she said she keeps dreaming about a huge wave. It's like a cloud, so I suppose it would be like a tsunami, but that's all she says, and then you know she just has these bad dreams over and over again.
 
 [02:26:19] Art Bell:  
-Nothing specific about where or when.
+Nothing specific about where or when?
 
 [02:26:22] Caller 66:  
 No, no. She said she just sees this huge black cloud, but it's water.

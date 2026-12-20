@@ -2251,7 +2251,7 @@ I had a little experience. This is open lines night?
 It is.
 
 [01:53:27] Caller 28 (Howard):  
-So I wanted to tell you about little experience I had. What brought this to mind was this fellow we had on several weeks ago that was talking about the disappearances in National Forest.
+So I wanted to tell you about a little experience I had. What brought this to mind was this fellow we had on several weeks ago that was talking about the disappearances in National Forest.
 
 [01:53:37] Art Bell:  
 Oh yes.
@@ -2449,7 +2449,7 @@ Hi, Art. This is Michael in England.
 Yes, how's everything in jolly old?
 
 [02:02:11] Caller 31 (Michael):  
-It is wonderful. We have a beautiful morning here, and it's lovely speak to you at a time when I'm awake, which is fabulous.
+It is wonderful. We have a beautiful morning here, and it's lovely to speak to you at a time when I'm awake, which is fabulous.
 
 [02:02:20] Art Bell:  
 Yes, what time is it actually there?
@@ -2618,7 +2618,7 @@ Yes.
 And it was just me, my husband, and a friend. And we were coming down the hill, down the trail. And I was next to our friend, and my husband was way ahead of us. He was running downhill, and my friend says, "Whoa, look at that!" And we stopped and we looked, and it was a shadow person.
 
 [02:10:23] Art Bell:  
-Now you're telling me three of you saw the shadow person.
+Now you're telling me three of you saw the shadow person?
 
 [02:10:27] Caller 33 (Millie):  
 No, just me and the friend. My husband never gets to see things like this.

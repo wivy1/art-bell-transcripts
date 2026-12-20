@@ -763,7 +763,7 @@ Okay. Runs as what, VP?
 Pardon.
 
 [00:45:28] Art Bell:  
-Vice president.
+Vice president?
 
 [00:45:30] Caller 15 (Steve):  
 No, for he'll be running for president next election. He'll announce it.

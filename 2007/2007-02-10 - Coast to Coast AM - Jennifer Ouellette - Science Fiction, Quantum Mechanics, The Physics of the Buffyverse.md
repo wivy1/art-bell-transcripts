@@ -236,7 +236,7 @@ It didn't even what?
 It didn't notice us.
 
 [00:28:00] Art Bell:  
-It didn't notice you.
+It didn't notice you?
 
 [00:28:01] Caller 4:  
 No, it just on with its own business, like we weren't even there. And then, you know, me and my friends, we were following the sidewalk as it started turning. And you know, I had asked him, you know, if he seen because he was in front of me, and I asked him, I was like, "Did you see that?" And he was like, "Yeah." And I was like, "Well, what was that? What was it?" And he was like, "I don't know. I don't know." So then I told him, I was like, "Let's turn around and see if it's still there." And we turned around, and it was gone. And the only way that it could have left was the way that we were going, or the way that we had came in through?

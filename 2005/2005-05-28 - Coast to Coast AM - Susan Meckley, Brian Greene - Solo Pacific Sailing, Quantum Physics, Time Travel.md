@@ -1827,7 +1827,7 @@ You can't feel it.
 We believe it's uniformly spread.
 
 [02:43:54] Caller 16:  
-You can't feel it or anything.
+You can't feel it or anything?
 
 [02:43:56] Brian Greene:  
 No, it's actually passing through your body right now. If these ideas are correct, then dark matter particles are streaming right through your body right now. They interact very feebly with ordinary matter, and therefore the dark matter particles typically pass right through you without any noticeable effect.

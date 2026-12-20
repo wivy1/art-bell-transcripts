@@ -461,7 +461,7 @@ I see.
 He left. He said he would go and check it out, and never came back. Three weeks later, I called there, the cops, and of course there was no answer, you know what I mean? So that was that was the first time. But but I have to say that excuse me, that very night after the cop left, I sat in the window and I said I wasn't about to leave the window until I saw it come down. I saw it sit there. I'm looking at it for hours, and I'm not going to leave until I see where it goes and what's going to happen. And I must have blinked because it must have been about four o'clock in the morning by this time.
 
 [00:38:02] Art Bell:  
-And then it was gone.
+And then it was gone?
 
 [00:38:03] Caller 8:  
 No, it was coming toward my house.

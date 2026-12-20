@@ -1335,7 +1335,7 @@ Hi, James, this is Carol. And hi, Art. I was wondering, you talk about enlighten
 The ones we're in contact with? They're intensely spiritual, and their technology actually is a form of their spirituality. You might say they grew hand in hand, so they can actually use their technology to change the frequencies and change the actually the fields around the planet to assist us in this awakening and healing process. But you know, the answer to that question is yes. They're intensely spiritual. They're extremely loving, and they're here to assist us in this awakening and healing process.
 
 [02:38:53] Art Bell:  
-But not religious, James, in the sense that we understand religion.
+But not religious, James, in the sense that we understand religion?
 
 [02:38:58] James Gilliland:  
 No, they don't understand why we would try to take you know the infinite and put it into finite words and books and then compete in war over who has the best image or the best words and it makes no sense to them because they see the creator in all creation and they see us as a part of creation that it needs help right now and you know they live omnipresence they see God in everyone and everything in all creation and you know it's time we start doing the same and treating each other you know in a godly fashion you might say being you know living in harmony with each other and the planet and cherishing life in all of its forms.

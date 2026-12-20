@@ -1420,7 +1420,7 @@ The natives as well,
 And all brought into one island.
 
 [02:19:24] Caller 2:  
-The natives too.
+The natives too?
 
 [02:19:25] Matthew Alper:  
 No, but how much influence do the natives have on present day politics in America.

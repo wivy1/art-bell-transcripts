@@ -1147,7 +1147,7 @@ Yeah, congenital. No, that doesn't. No, that doesn't.
 But he goes on to say, but he didn't have that, otherwise he wouldn't have gotten to be twenty-three in good health. I find that amusing.
 
 [01:38:02] Art Bell:  
-And so that's how he ends it.
+And so that's how he ends it?
 
 [01:38:03] Roger Leir:  
 No, he says his chance of dying when he was a boy was much higher. Any kind of disease can kill a person with immunodeficiency. So he didn't have that for sure, or at least he didn't have immunodeficiency the day he died. For this reason, the immunodeficiency was surely acquired. How he acquired that, no one knows. I say the cause of death was not found because it wasn't pneumonia or the urinary tract infection and the abscess that killed him. We still don't know what the cause.
@@ -1558,7 +1558,7 @@ I was all in my 20s, and I it was the crashing part of hang gliding.
 Well, since that was just yesterday, you know, we wouldn't expect to find any difference. But today, today, you would go in and they would tell you everything that was going to happen to you, even having a general anesthesia, the possibility you might die. They would discuss embolisms.
 
 [02:16:18] Art Bell:  
-They really would talk about all of that today.
+They really would talk about all of that today?
 
 [02:16:20] Roger Leir:  
 Yeah, today.

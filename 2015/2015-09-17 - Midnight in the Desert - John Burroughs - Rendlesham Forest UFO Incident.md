@@ -218,7 +218,7 @@ John, do you recall his making that walk toward the object?
 No, I have no memory from the time the lights got bright until they dimmed and the object went away.
 
 [00:23:40] Art Bell:  
-No memory at all.
+No memory at all?
 
 [00:23:42] John Burroughs:  
 No, no memory of any of that. Seeing any of him having any of that or any of that happening.

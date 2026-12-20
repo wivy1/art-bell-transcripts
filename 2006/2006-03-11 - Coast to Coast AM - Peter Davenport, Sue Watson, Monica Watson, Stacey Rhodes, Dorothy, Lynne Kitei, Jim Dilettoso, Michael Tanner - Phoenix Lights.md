@@ -695,7 +695,7 @@ and when you were, and with whom, and what you saw, please.
 Well, actually, my daughter Monica, who's on the phone, drove up to the house because we were all going to go out that night with three of my other children. So she came up and came running into the house and got us all to come out to the front yard, and that is when we first saw the lights coming over Camelback Mountain, and there were probably five big, huge lights in front of this. What I was calling the vehicle because we didn't know what it was, and it came very slowly over a very big mountain, just literally a mile north of me, maybe.
 
 [00:52:45] Art Bell:  
-Sue, you say your daughter's on the line right now.
+Sue, you say your daughter's on the line right now?
 
 [00:52:47] Sue Watson:  
 Yes, Monica is the first one that saw it.

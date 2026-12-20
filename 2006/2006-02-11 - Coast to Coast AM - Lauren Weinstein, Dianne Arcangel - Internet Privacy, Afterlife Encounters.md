@@ -761,7 +761,7 @@ So what? What about traditional biblical hell and the trip down?
 You know, in here again, it's just in my case studies of over 10,000, I have never found anything negative, anything hellacious, anything other than positive, love, light, healing. In fact, I had a call this afternoon. Somebody found from your website called me and said, "How can I get in touch with my mom? I've just begged, I've pleaded, I've tried everything I can to get her to come in and see me." But you know what? They're so used to love, light, peace, and joy, they won't come down to anything that's what they consider grasping or clinging. They're not used to that. They're only used to positive, love, light, peace, and joy.
 
 [00:55:25] Art Bell:  
-Okay, so you conclude then from 10,000 studies that there is no hell.
+Okay, so you conclude then from 10,000 studies that there is no hell?
 
 [00:55:32] Dianne Arcangel:  
 I have not found a hell.

@@ -1484,7 +1484,7 @@ Take me back to the Dust Bowl. You mentioned the Dust Bowl, and I've never reall
 Well, in a sense, I do. I followed the UN report on topsoils, and since about 1950, now about one quarter of the topsoil in the agricultural regions of the world has been lost. But when you look where it has been lost, and of course that's what the Dust Bowl was. This was simply all the topsoil blowing away. It almost always goes back to sort of a very primitive cut and run agriculture. And -
 
 [01:47:04] Art Bell:  
-So it was man that did this, and not a climate change.
+So it was man that did this, and not a climate change?
 
 [01:47:08] Peter Ward:  
 No, it was really crappy agricultural practices in those days. We probably had a year or two of drought, but it was mainly the way they were farming was very ineffectually and very inefficiently, and now we have systems, as I understand it, where you farm contours, you work the contours, and there's a whole lot of ways that you can keep soil in place.

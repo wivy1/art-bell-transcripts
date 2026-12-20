@@ -1244,7 +1244,7 @@ Sure, just as a test because I'm skeptical and I don't swallow things easily. I 
 All right, well you've totally freaked me out. Hold on, it's the top of the hour, and I mean totally freaked me out. My name popping out in the Bible code. Why should I be of any concern to the man? Oh my gosh. I'm Art Bell, and this is Coast to Coast AM. Kathleen Keating is here.
 
 [01:17:59] Art Bell:  
-Now to Kathleen Keating. Kathleen, you're back on the air.
+Back now to Kathleen Keating. Kathleen, you're back on the air.
 
 [01:18:08] Kathleen Keating:  
 Oh, thanks, Art. Hey, your code is now up on the page at `KathleenKeating.com`. If you want to go take a look, it is.

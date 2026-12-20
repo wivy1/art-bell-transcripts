@@ -1651,7 +1651,7 @@ All right. The earlier before the break, the caller asked for the best descripti
 Well, the hands had a normal number of digits and were, you know, looked like four fingers and a thumb extended towards me. They seemed to lack fingernails and creases at the bend points. Now there is a possibility that that was actually a surgical glove, you know, but that was the way the hands looked to me that were extended towards me. If they were in the midst of medical type procedures, perhaps they were wearing gloves. Now, as far as the eyes are concerned, now that's the reason I say, you know, people that are lumping them together as grays, the ones I saw had a pupil, an iris, and lids, eyelids that blinked. No eyelashes, but definitely a very large iris, a very large pupil. Even in that dim lighting, the pupil was fairly constricted.
 
 [02:25:08] Art Bell:  
-Almond shape, as we see depicted.
+Almond shape, as we see depicted?
 
 [02:25:12] Travis Walton:  
 No, there wasn't a huge slant to the eye, but you know, like I said, I really do think a lot of these descriptions are accurate. They just are different beings that just happen to look that way. I think it might be common that either the daytime radiation on the planet they're from is so intense that they're nocturnal, or the atmosphere is so thick that not a whole lot of light reaches during their daylight hours.

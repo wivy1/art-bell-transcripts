@@ -898,7 +898,7 @@ Okay.
 Let me respond to the six foot. Part of that's probably diet. We're all getting better and better and better food, but that's an interesting point. I don't think anybody's looked to see if humanity is evolving taller size, and I could check on this for you. And great, great call.
 
 [02:08:58] Art Bell:  
-So it could be true that we're evolving now in the exact direction you talked about.
+So it could be true that we're evolving now in the exact direction you talked about?
 
 [02:09:05] Peter Ward:  
 Yeah, maybe so. Maybe you just refuted me, Art. Won't be the first time. Won't be the first time.

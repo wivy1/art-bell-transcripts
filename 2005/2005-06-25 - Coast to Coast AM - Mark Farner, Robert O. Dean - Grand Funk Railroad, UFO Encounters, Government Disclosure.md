@@ -2318,7 +2318,7 @@ Yeah. You know what? Before you dispense this, I want you to dispense. There are
 Well, Art, for those young budding people out there, and I know they're there, and I think they're the future of our country. I have a great love and respect for them. I would tell them to inform themselves and research and learn everything you can, because as we said from the beginning of the program, this is the greatest story in human history, and it isn't about them, Art. It's not about the guys from out there.
 
 [02:13:40] Art Bell:  
-So then you wouldn't discourage them.
+So then you wouldn't discourage them?
 
 [02:13:42] Robert O. Dean:  
 No, I encourage them. As a matter of fact, on the website, my wife's website, which is `beyondzebra.com`, I've got a couple of recommended reading lists, which I've learned over the years and collected, and read, and you know, selected and material that I would recommend for these young people to get a hold of some of this material and read, inform themselves, learn all they can, because this is the greatest story in human history, and they've got to learn about it. They can't just let the government con them and lead them down the primrose path. They've got to inform themselves and research is the only answer.

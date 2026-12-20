@@ -602,7 +602,7 @@ Let's go to Winter Haven, Florida. I believe. Hello.
 Hey, this is Tom from Florida.
 
 [01:05:06] Art Bell:  
-I'm sorry, Tom Sawyer.
+I'm sorry, Tom Sawyer?
 
 [01:05:08] Caller 1 (Tom):  
 No, this is Tom from Florida. Sorry,

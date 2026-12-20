@@ -388,7 +388,13 @@ All right. All this, all this said.
 Yes.
 
 [00:51:43] Art Bell:  
-What does this mean to the average Joe, say, living down near Anaheim somewhere, living in an apartment, working every day? What does it mean to him?
+What does this mean to the average Joe, say, living down near Anaheim somewhere?
+
+[00:51:48] Charles Ostman:  
+Sure.
+
+[00:51:48] Art Bell:  
+Living in an apartment, working every day. What does it mean to him?
 
 [00:51:51] Charles Ostman:  
 It means that life may get a little more tricky. Credit will be harder to get. Cost of goods will start to go up. The free-flowing economy that looks, you know, has that apparent sort of rosy tint to it right now will not be nearly as rosy. And people should expect to be tightening their belts.

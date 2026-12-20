@@ -1211,7 +1211,7 @@ Right.
 You know, if we document junk DNA, it seems like we'd be on our way. On the international line, you're on the air with Professor Beckwith. Where are you, please?
 
 [02:26:00] Caller 9 (Jeff):  
-Hello, I'm Jeff from the UK.
+Hello, Art. It's Jeff from the UK.
 
 [02:26:02] Art Bell:  
 Jeff, United Kingdom.

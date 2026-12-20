@@ -1955,7 +1955,7 @@ Would they would? Could you find out if they'd be willing to accept a waiver?
 You call a lawyer and let us know what he says.
 
 [02:08:20] Caller 15:  
-What would have to be the lawyer for the ranch?
+Well, it would have to be the lawyer for the ranch.
 
 [02:08:22] Art Bell:  
 Well, my guess is no way in hell. Knowing what I know about lawyers, they are exceptionally cautious people, and when you go to them, they will nearly always advise you to do the most cautious, least likely to get you in trouble kind of thing.
