@@ -1574,7 +1574,7 @@ Mm-hmm. All right. Well, that's the only leap I'm unable to make so far, because
 I'm just saying there's a pattern. Don't ignore. See, where most people go wrong in trying to do this is they they come up against the brick road and oh no, I can buy this and this and this, but I can't buy that.
 
 [01:48:40] Art Bell:  
-That's what I just said, John.
+That's what I just did.
 
 [01:48:41] Richard C. Hoagland:  
 You can't do that.

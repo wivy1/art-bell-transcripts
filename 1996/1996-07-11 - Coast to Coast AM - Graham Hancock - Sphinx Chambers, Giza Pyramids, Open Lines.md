@@ -2161,7 +2161,7 @@ Yeah.
 Well, you know, another thing that I wanted to also bring into the light too, I haven't heard anybody standing on the American Indian issue. You know, everybody seems to care. I'm Cherokee Indian, and I notice that a lot of these other people-they don't care what's going on here in our country, you know-to the Native Americans, and everyone seems to be concerned with the world around us.
 
 [03:05:09] Art Bell:  
-You may want to listen tomorrow night. I may.
+You may want to listen tomorrow night. I may have.
 
 [03:05:11] Caller 31:  
 Oh, really?

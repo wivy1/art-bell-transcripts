@@ -325,7 +325,7 @@ Absolutely,
 Because this could be a forum where this could be aired. We're issuing a challenge to Egyptologists to join us at that conference and to debate with us. It's at the University of Delaware. It's called Return to the Source: Rediscovering Lost Knowledge and Ancient Wisdom. I'll be speaking at that conference. So will John Anthony West, the most courageous and far-sighted American who's been working on the problem of the age of the Sphinx for the last twenty years. So will Professor Robert Schoch of Boston University, whose geological studies have shown that the Sphinx is thousands of years older than Egyptologists think it is. So will Robert Bauval. So will Rand and Rose Flem-Ath, whose work on Earth crust displacement I reported in Fingerprints of the Gods, and whose own book When the Sky Fell I would highly recommend to anybody who's interested in ancient catastrophes. And they'll be talking about Earth crust displacement and the mystery of the end of the last ice age. So will Colin Wilson from England and many other independent thinkers who are working on the past of mankind. And this conference is taking place at the University of Delaware, 27, 28, and 29 September. And I can give out two numbers that people can call if they're interested in attending that conference.
 
 [00:43:48] Art Bell:  
-Well, give them a little incentive. If I'm an Egyptologist out there this morning, I'm not sure that I would walk into the arena you just described for fear of being ganged up on.
+Well, give them a little incentive. If I were an Egyptologist out there this morning, I'm not sure that I would walk into the arena you just described for fear of being ganged up on.
 
 [00:44:01] Graham Hancock:  
 Well, we would like a gang of Egyptologists.

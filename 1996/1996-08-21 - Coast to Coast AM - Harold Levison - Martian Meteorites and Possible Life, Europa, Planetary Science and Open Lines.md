@@ -742,7 +742,7 @@ Yes. You wanted me to speculate how my thought processes would change if these o
 That's right.
 
 [01:08:10] Harold Levison:  
-And you asked me to contemplate that question. I'm contemplating that question, and it's a very difficult question because if that did turn out to be the case, or indeed, we found evidence of intelligent life elsewhere. You know, with the SETI programs looking for radio waves, it would represent such a fundamental change in how we view ourselves that I wouldn't even I couldn't even begin. I guess I'm going to limp out on this question to speculate how my thinking would change. And the analogy I came up with while I was waiting is that I have a young baby girl. She's two years old. It's my first little girl, first baby. And somebody asked me about a month before she was born, "Well, how do you think it's going to feel to be a father?" Right. And I could have tried to answer that question, but it wouldn't even have compared to the change that actually occurred, and I really think that's it's on that kind of level. It would be, it would shake my, you know, shake my view of the universe down to such a fundamental level. I don't know how I would respond.
+And you asked me to contemplate that question. I've been contemplating that question, and it's a very difficult question because if that did turn out to be the case, or indeed, we found evidence of intelligent life elsewhere. You know, with the SETI programs looking for radio waves, it would represent such a fundamental change in how we view ourselves that I wouldn't even I couldn't even begin. I guess I'm going to limp out on this question to speculate how my thinking would change. And the analogy I came up with while I was waiting is that I have a young baby girl. She's two years old. It's my first little girl, first baby. And somebody asked me about a month before she was born, "Well, how do you think it's going to feel to be a father?" Right. And I could have tried to answer that question, but it wouldn't even have compared to the change that actually occurred, and I really think that's it's on that kind of level. It would be, it would shake my, you know, shake my view of the universe down to such a fundamental level. I don't know how I would respond.
 
 [01:09:20] Art Bell:  
 It's an interesting point, and actually, it's a good answer. There was something called the Brookings Report. Are you familiar with it?
@@ -1033,7 +1033,7 @@ And so it's hard to extrapolate one example. For example, you can read science f
 Sure.
 
 [01:37:32] Harold Levison:  
-One example. So the scientists, I guess, the answer is we can't answer that question.
+One example. So as a scientist, I guess the answer is we can't answer that question.
 
 [01:37:36] Art Bell:  
 You're cautious until you get another model.
@@ -1102,7 +1102,7 @@ So could Europa have a heat source based on the compression of the thickness of 
 And but that's very short lived, right? It only occurs during the formation of the satellite. So as far as I understand it, the only sources for heat right now are radioactive decay, which is probably the most important thing in the Earth, for example, and the tidal effects due to Jupiter. There's also in Saturn, for example, in the planet itself, there's a heat source that has to do with differentiation. Originally, for example, when Europa was made, all the rock and the ice was mixed together, but as the rock settled out, that also heated the planet. But again, that's a process that has come to completion. These systems are old enough that a lot of these initial things have probably gone away.
 
 [01:40:53] Caller 3 (Jason):  
-Right, but if the surface is flexing because of those gravitational forces from Jupiter, could it be altering the pressures enough, you know, to the surface and into the core?
+Right, but if the surface is flexing because of those gravitational forces from Jupiter, could it be altering the pressures enough, you know, through the watery surface and into the core?
 
 [01:41:05] Harold Levison:  
 Oh, well, that's exactly what's going on. The rocky core of Europa. I'm sorry, I misunderstood your question. That's exactly what's going on. It's the grinding of the rock, and as the shape of the satellite changes as it goes around Jupiter, Jupiter's tide. That's exactly what's heating things up.
@@ -1741,7 +1741,7 @@ Well, I mean,
 We may have as one working theory.
 
 [02:23:46] Harold Levison:  
-Maybe I would like to think that as we get to understand physics a little bit better, that we will be able to try to explain what happened. You know, there are two modern branches of physics, and they don't necessarily agree with one another: general relativity and Einstein, quantum mechanics, and there are regimes where each of these are valid, and regimes where they're not. And the Big Bang, right? Right after the Big Bang, is where they overlap so closely that we don't have a theory that unifies those two yet. But I think it's within. I mean, maybe within our lifetime, we may have an answer.
+Maybe I would like to think that as we get to understand physics a little bit better, that we will be able to try to explain what happened. You know, there are two modern branches of physics, and they don't necessarily agree with one another: general relativity and Einstein, quantum mechanics, and there are regimes where each of these theories are valid, and regimes where they're not. And the Big Bang, right? Right after the Big Bang, is where they overlap so closely that we don't have a theory that unifies those two yet. But I think it's within. I mean, maybe within our lifetime, we may have an answer.
 
 [02:24:28] Art Bell:  
 That would be nice. Wildcard line, you're on the air with Dr. Levison in Boulder, Colorado. Hi.
