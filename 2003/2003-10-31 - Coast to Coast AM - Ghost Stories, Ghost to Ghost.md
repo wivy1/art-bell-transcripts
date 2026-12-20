@@ -2473,7 +2473,7 @@ All by itself, and I and that really freaked me out because I was, it was almost
 Maybe it was.
 
 [02:31:16] Caller 25 (Mike):  
-Yeah. So that kind of was weird. So I pulled myself around the door and kind of threw myself out onto the porch. And the porch was kind of enclosed, so I ended up banging into this wall that was kind of on the other side of the porch, and then I ran down the porch over to a neighbor's house that was right next door, and asked them if I could stay there until my parents got home. And that door, after I exited the house, it slammed on itself. I mean, it literally just like slammed shut with a thud, and I was just kind of shocked. And I ran over there. My parents came back, and what was weird about that is that they didn't think anything was too weird about that when I told them. But years later, I would find out that my dad had experienced some strange things, and my brother had experienced some strange things there.
+Yeah. So that kind of was weird. So I pulled myself around the door and kind of threw myself out onto the porch. And the porch was kind of enclosed, so I ended up banging into this wall that was kind of on the other side of the porch, and then I ran down the porch over to a neighbor's house that was right next door, and asked them if I could stay there until my parents got home. And that door, after I had exited the house, it slammed on itself. I mean, it literally just like slammed shut with a thud, and I was just kind of shocked. And I ran over there. My parents came back, and what was weird about that is that they didn't think anything was too weird about that when I told them. But years later, I would find out that my dad had experienced some strange things, and my brother had experienced some strange things there.
 
 [02:32:14] Art Bell:  
 Well, you know, people tend not to tell each other about this sort of thing. They just don't. It's not something you talk about, unless, I guess, you're asked to.
@@ -2563,7 +2563,7 @@ Well, Tony had a real sense of humor.
 Obviously,
 
 [02:34:54] Caller 26 (Dwayne):  
-Laugh, laugh constantly, and he was laughing just like Tony was in real life. And I said, " Tony, what happened? How you do that?" And he says, " Didn't you hear? I'm dead." And I said, " What do you mean you're dead? You're sitting right here." He said, " No," he says, " I'm dead, but I told you I was going to stick around, and he wanted me to tell his wife that everything was okay, that he was just as happy in life as he was in real life.
+Laugh, laugh constantly, and he was laughing just like Tony was in real life. And I said, " Tony, what happened? How you do that?" And he says, " Didn't you hear? I'm dead." And I said, " What do you mean you're dead? You're sitting right here." He said, " No," he says, " I'm dead, but I told you I was going to stick around, and he wanted me to tell his wife that everything was okay, that he was just as happy and alive as he was in real life.
 
 [02:35:27] Art Bell:  
 Yeah, right. And through all this, how are you holding up? I mean,

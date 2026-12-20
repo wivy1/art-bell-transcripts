@@ -1821,7 +1821,7 @@ Well, all right, Robert D. Miles is here, and I have several questions, and then
 Sure.
 
 [02:10:35] Art Bell:  
-Did you come back with any physical evidence at all? One shred of physical evidence. What happened to you?
+Did you come back with any physical evidence at all, one shred of physical evidence of what happened to you?
 
 [02:10:44] Robert D. Miles:  
 Not in terms of any type of object or material.

@@ -385,7 +385,7 @@ Well, it's a very long story, but I'll just tell you that I have tried. Part of 
 Okay.
 
 [00:39:11] Michael Rugg:  
-Part of my tooth is in Oxford, England, with Brian Sykes.
+Part of my tooth is in Oxford, England, with Bryan Sykes.
 
 [00:39:15] Art Bell:  
 Yeah, they like to cut these samples up like crazy.
@@ -415,7 +415,7 @@ We have the photographs, and there are parts of the tooth, like I said, still in
 Okay.
 
 [00:39:54] Michael Rugg:  
-When Brian Sykes did his study, he opted to use only hairs, even though they asked for other things.
+When Bryan Sykes did his study, he opted to use only hairs, even though they asked for other things.
 
 [00:40:01] Art Bell:  
 Okay. Let's go up now to the mandibles up above. Those are awfully big. I mean, what are the scientists say about these?

@@ -1780,7 +1780,7 @@ When do you think you're going to have such thing on the market, John?
 Well, it all depends on what friendly investor pops up on the scene. That's the main problem. I've met a number of investors already who've seen the thing, and well, they always ask the question, " Oh, can it power a house?" I'm thinking, " Oh, not one of these problems again. Because to do that, you need to go really into heavy research and R and D to build something like that. You need to go into vacuum depositing type factories where they make microchips to build.
 
 [01:55:42] Art Bell:  
-But if it's if it's any part of the basic technology that would lead to that, then a still pretty big deal, huh?
+But if it's if it's any part of the basic technology that would lead to that, then that's still a pretty big deal, huh?
 
 [01:55:49] John Hutchison:  
 Well, yeah. I mean, that could go through the military again. They did have a solicitation in their handbook, 1998, for an energy scavenging cell, but I didn't fill out the forms. I thought, you know, this it gets kind of tough here, where I maybe won't be able to do TV shows like for Fox and doing some of my other weird experiments in this apartment here, like the flying saucer thing.

@@ -317,7 +317,7 @@ Yeah,
 And I would I would agree with you. We don't know, do we? We have no idea which it is.
 
 [00:54:10] William Louis McDonald:  
-Well, you know how Brian Sykes has found problems with the Y chromosome in the human male.
+Well, you know how Bryan Sykes has found problems with the Y chromosome in the human male.
 
 [00:54:15] Art Bell:  
 Yes,
@@ -329,7 +329,7 @@ And this problem is predominantly exhibited in human males. And
 By what percentage can you tell me?
 
 [00:54:24] William Louis McDonald:  
-I don't have those numbers yet, but I'm starting to think that this may be connected to the Y chromosome studies that Brian Sykes is doing, and we need to contact him and see if he can't correlate some of his data with some of the autism data that's coming out of the University of Washington at Seattle and out of Harvard University.
+I don't have those numbers yet, but I'm starting to think that this may be connected to the Y chromosome studies that Bryan Sykes is doing, and we need to contact him and see if he can't correlate some of his data with some of the autism data that's coming out of the University of Washington at Seattle and out of Harvard University.
 
 [00:54:48] Art Bell:  
 That's a reasonable scenario, certainly. And also is the question of evolution or de-evolution. When a prime, but your conclusion, your conclusion, Bill, that it is due to modern media, modern electronics, why and how, and the
@@ -497,7 +497,7 @@ It's no. You're absolutely right. Not enough. There you go.
 All right. Let's look at abductions for a moment. When you're an investigator, and when you look at the behavior in abduction stories, what is it that leads you to believe specifically that this is exactly the problem that they're working on?
 
 [01:19:28] William Louis McDonald:  
-Well, several key clues came together, and some of those clues dovetailed each other very strangely. One of them was that geneticists, besides Brian Sykes, were looking at problems with the Y chromosome and the male ability to reproduce in the next five thousand generations. Another problem that came about was various morphologies and psychologies that are starting to assert themselves as technology and industry and again the information superhighway takes over from five thousand years of agrarian economy and agrarian development for our societies. There are social changes that are occurring more rapidly, just in the last thirty years, than have occurred in the last three thousand years in many areas. And these problems are clustering right in those same locations. Patterns are coalescing.
+Well, several key clues came together, and some of those clues dovetailed each other very strangely. One of them was that geneticists, besides Bryan Sykes, were looking at problems with the Y chromosome and the male ability to reproduce in the next five thousand generations. Another problem that came about was various morphologies and psychologies that are starting to assert themselves as technology and industry and again the information superhighway takes over from five thousand years of agrarian economy and agrarian development for our societies. There are social changes that are occurring more rapidly, just in the last thirty years, than have occurred in the last three thousand years in many areas. And these problems are clustering right in those same locations. Patterns are coalescing.
 
 [01:20:35] Art Bell:  
 All right, hold tight, Bill. We're at the top of the hour. My God, this is scary stuff. Autism. Nineteen ninety-six. One in ten thousand. Two thousand. The year two thousand. One in five thousand. The year two thousand and six. One in a hundred and sixty-six. This is a major change. Remember that story I read you earlier about the virgin births of some lizards. Trouble with the Y chromosome. Right on target. From Manila in the Philippines. I'm a very concerned Art Bell.
