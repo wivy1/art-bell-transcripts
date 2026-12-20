@@ -100,16 +100,16 @@ Hello, Art.
 Hi, I'm looking for somebody to argue with this gentleman who says we're all dead on the 23rd.
 
 [00:10:20] Caller 3:  
-Oh no, I can't do.
+Oh no, I can't do that.
 
 [00:10:22] Art Bell:  
-You can't do that.
+You can't do that?
 
 [00:10:23] Caller 3:  
 No.
 
 [00:10:23] Art Bell:  
-All right, well then, thank thank you very much for the call. We'll keep looking around. Okay. Once again, we're looking for somebody to argue with this gentleman who says we're all dead on the twenty-third. Hello. No, huh? Hello there.
+All right, well then, thank you very much for the call. We'll keep looking around. Okay. Once again, we're looking for somebody to argue with this gentleman who says we're all dead on the twenty-third. Hello. No, huh? Hello there.
 
 [00:10:43] Caller 4 (Sharon):  
 Oh, hello, Art Bell.
@@ -148,7 +148,7 @@ Well, this is Sharon calling from Winnipeg, Canada, and I can't believe the luck
 Sure.
 
 [00:11:34] Caller 4 (Sharon):  
-Okay. Well, you know how in today in 2015 the language used now is abbreviated and shortened. And if if you allow me, I just want to I just want to give you you know how you introduce yourself and you're saying I'm Art Bell at Midnight in the Desert, right?
+Okay. Well, you know how today, in 2015, the language used now is abbreviated and shortened. And if you allow me, I just want to give you, you know how you introduce yourself and you're saying I'm Art Bell at Midnight in the Desert, right?
 
 [00:11:50] Art Bell:  
 Yes, yes, something like that.
@@ -163,13 +163,13 @@ Oh well, that's sweet. Thank you very very much.
 Well, thank you, Art.
 
 [00:12:30] Art Bell:  
-All right, take care. All right, let's let's go to real quick to Florida and say hello. Hello, Florida.
+All right, take care. All right, let's go to real quick to Florida and say hello. Hello, Florida.
 
 [00:12:40] Caller 6 (Mike):  
 Hello, Art. How are you?
 
 [00:12:41] Art Bell:  
-I'm doing I'm doing well, sir.
+I'm doing well, sir.
 
 [00:12:43] Caller 6 (Mike):  
 Yes, I'd be happy to debate with this gentleman about the 23rd.
