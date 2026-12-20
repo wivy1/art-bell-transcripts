@@ -47,7 +47,7 @@ Yeah, it was mucky, kind of brown junk, and you know it's only good for sheep to
 My God, a pound of salt for a gallon of water. That's insane. That's almost well. That's I don't know. I don't know how that salinity would compare to the ocean, but it can't be far off.
 
 [00:10:39] Stan Deyo:  
-Well, I'm not sure either. I can't remember the figures, but it's terrible stuff. And a lot of the farms that we visited, their dams were absolutely dry and cracked. You know, these mud or earth dams that you scrape out were dry and didn't look like they were going to get any for a while. And it's been let's see five five months I think here since we've had a decent rain. We it was four months before we even had a sprinkle anywhere.
+Well, I'm not sure either. I can't remember the figures, but it's terrible stuff. And a lot of the farms that we visited, their dams were absolutely dry and cracked. You know, these mud or earth dams that you scrape out were dry and didn't look like they were going to get any for a while. And it's been, let's see, five months, I think, here since we've had a decent rain. We it was four months before we even had a sprinkle anywhere.
 
 [00:11:04] Art Bell:  
 Why?
