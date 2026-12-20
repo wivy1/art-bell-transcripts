@@ -593,7 +593,7 @@ Hello. Is this Art Bell's show?
 That would - yes. Well, this is Art Bell.
 
 [00:34:04] Caller 11:  
-Oh, this Art Bell.
+Oh, this is Art Bell?
 
 [00:34:05] Art Bell:  
 Yes, in Coast to Coast AM. Would you like to make a prediction?

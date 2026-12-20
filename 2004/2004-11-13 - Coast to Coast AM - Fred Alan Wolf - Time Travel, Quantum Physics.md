@@ -358,7 +358,7 @@ Well, there are other ways to measure the passage of time: nuclear decay and so 
 Well, if you go back in time and you look at the events that have happened, there's always been some sort of celestial event close to it or right on the time.
 
 [00:41:07] Art Bell:  
-Close to, you've lost me. There's a celestial event close to what?
+Close to it? You've lost me. There's a celestial event close to what?
 
 [00:41:14] Caller 8 (Scotty):  
 Yeah, either you know there's a comet going by, or you know the planets are in a certain position.
