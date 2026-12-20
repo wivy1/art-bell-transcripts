@@ -1767,7 +1767,7 @@ Well, I mean, how many demonstration man-made circles do you have to see to be c
 So, are we saying that the demonstration man-made circle includes all circles that ever arrived? Are you saying that if I fold one banknote, do I destroy the American currency?
 
 [02:20:13] Art Bell:  
-Michael, because hold on, hold on, hold on, because of the distortion, Michael, get away from your phone a little. There, in Great Britain, we get this strange Atlantic thing.
+Michael, because hold on, hold on, hold on, because of the distortion, Michael, get away from your phone a little there in Great Britain. We did this strange Atlantic thing.
 
 [02:20:23] Simeon Hein:  
 Can I restate my position?

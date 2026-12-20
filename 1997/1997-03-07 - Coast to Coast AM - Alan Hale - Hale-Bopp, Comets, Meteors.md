@@ -275,7 +275,7 @@ Until fairly recently, now my my experience is now is that the press is discover
 All right, that that is the next question. What what is your what what's forecast? If you can do a comet forecast,
 
 [00:23:25] Alan Hale:  
-Okay. Keep in mind, there's always a amount of guesswork involved, and as my my good friend David Levy, who's a Levy and Shoemaker-Levy 9, by the way, he he has a quote that I really love to use, and that's comets are like cats; they have tails and they do whatever they want. And there's a lot of truth to that.
+Okay. Keep in mind, there's always an amount of guesswork involved, and as my good friend David Levy, who's the Levy in Shoemaker-Levy 9, by the way, he has a quote that I really love to use, and that's, "Comets are like cats; they have tails and they do whatever they want." And there's a lot of truth to that.
 
 [00:23:41] Art Bell:  
 Oh yes, there is.

@@ -520,7 +520,7 @@ I got you. All right. Well, thank you very, very much. Well. On the one hand, yo
 Happy Halloween, Art. This is Jerry from Bismarck, North Dakota, on KFYR 550 on the AM channel.
 
 [00:32:03] Art Bell:  
-Best way to do it, buddy. All right.
+That's the way to do it, buddy. All right.
 
 [00:32:06] Caller 4 (Jerry):  
 I have a good one for you.

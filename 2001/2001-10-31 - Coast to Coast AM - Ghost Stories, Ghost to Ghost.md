@@ -277,7 +277,7 @@ I mean, he was. Absolutely, and people, when I tell this story, people always sa
 Gotcha.
 
 [00:15:45] Caller 3 (John):  
-So it's kind of strange. Well, anyway, he walked through the hallway, and there was a door open on one corner of the living room, and that's where I saw him. And I was so convinced that it was him. And it was about nine thirty at night. You know, what would he be doing coming home at nine thirty at night? He hadn't lived there for five months. You don't think of that right then.
+So it's kind of strange. Well, anyway, he walked through the hallway, and there was a door open on one corner of the living room, and that's where I saw him. And I was so convinced that it was him. And it was about nine thirty at night. You know, what would he be doing coming home at nine thirty at night? He hadn't lived there four or five months. You don't think of that right then.
 
 [00:16:05] Art Bell:  
 Of course not.

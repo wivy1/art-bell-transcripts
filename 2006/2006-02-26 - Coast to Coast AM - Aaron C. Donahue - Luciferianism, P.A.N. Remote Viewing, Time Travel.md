@@ -272,7 +272,7 @@ Shadow
 Like shadows.
 
 [00:23:54] Caller 4:  
-They can run like cats. I I'm usually a very down to earth person. This is
+They can run like cats. I'm usually a very down to earth person. This is
 
 [00:24:00] Art Bell:  
 All right. Fine,

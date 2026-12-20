@@ -826,7 +826,7 @@ Many times, Dean, there have been reports of eyewitnesses seeing cattle actually
 [00:59:21] Dean Radin:  
 The important point here is the people who investigate and get there very quickly do not know what it is, and you can imagine that if it were common knowledge, the people who you would hope would know what's going on, people who can get there quickly and have spy satellites and all methods that can be used to figure it out, and they cannot, that would be somewhat disruptive.
 
-It would simply easier for the mainstream message to be well, there's nothing to it, just so that we don't disturb people.
+So it's simply easier for the mainstream message to be well, there's nothing to it, just so that we don't disturb people.
 
 [00:59:51] Art Bell:  
 Do you have any thoughts on what might be up with it? Any of that? By the way.

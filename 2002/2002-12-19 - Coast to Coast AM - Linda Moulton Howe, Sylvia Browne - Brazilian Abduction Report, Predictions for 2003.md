@@ -1985,7 +1985,7 @@ Yes.
 One is: Is it possible to come back, like reincarnate as the same exact physical person?
 
 [02:28:33] Sylvia Browne:  
-Well, you're not the exact. I mean, you're all essence. You know what I mean. You always will stay who you are.
+Well, you're not the exact. I mean, you're your own essence. You know what I mean. You always will stay who you are.
 
 [02:28:40] Caller 7:  
 Yeah.
