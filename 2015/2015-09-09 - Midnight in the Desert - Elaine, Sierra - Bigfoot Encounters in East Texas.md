@@ -1133,7 +1133,7 @@ Well, Mike, I'll wrap up my question. My question was, how does she market this 
 Do you really want to?
 
 [01:31:57] Caller 7 (Max):  
-I'm interested. I am. I, I, I don't. I, I don't want to say that you know those previous stories that I mentioned lend any credence. I think there's a huge gap there for misidentification. You know, whenever you hear about you know this wild animal wearing clothing. I see a lot of space for, you know, the feral human thing that you had mentioned earlier. And I'm interested here because, you know, she doesn't have a lot of reason to make these stories up. But if she's profiting off of them in some way, I'm curious as to what the going rate is and how she's marketing this.
+I'm interested. I am. I don't want to say that you know those previous stories that I mentioned lend any credence. I think there's a huge gap there for misidentification. You know, whenever you hear about you know this wild animal wearing clothing. I see a lot of space for, you know, the feral human thing that you had mentioned earlier. And I'm interested here because, you know, she doesn't have a lot of reason to make these stories up. But if she's profiting off of them in some way, I'm curious as to what the going rate is and how she's marketing this.
 
 [01:32:32] Art Bell:  
 I see. I haven't seen any indication that she's tried to profit in any way. Certainly hasn't written a book. She hasn't been on any other radio shows. She did, I guess, contact this one TV crew, which came out, and then she kind of told them, "Look, you're never going to see this creature because you're setting up all kinds of lights. You know what TV crews do." And I completely understand that. And she's never had anybody back since, nor wanted them back. So.

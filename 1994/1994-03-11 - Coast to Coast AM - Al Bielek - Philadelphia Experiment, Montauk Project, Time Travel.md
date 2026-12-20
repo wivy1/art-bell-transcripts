@@ -718,7 +718,7 @@ So they have literally erased your identity,
 [00:46:11] Al Bielek:  
 Totally, as Edward Cameron, and as the original Duncan Cameron, also. All the history of that is gone.
 
-Going to the lengths of going to try to trace birth certificates under my original name, we had no response even from the state of New York after nine months, and the one who knows anything at all about the earlier family history is a historian, a family, actually a town historian, in Bayshore, Long Island, who I finally was able to track down. This is well over a year ago, and he knew a great deal about the early family history, but no place in that record does anything show up about Duncan Cameron or Edward Cameron having been born in 1916 and 17.
+Going to the lengths of going to try to trace birth certificates under my original name, we had no response even from the state of New York after nine months, and the only one who knows anything at all about the earlier family history is a historian, a family, actually a town historian, in Bayshore, Long Island, who I finally was able to track down. This is well over a year ago, and he knew a great deal about the early family history, but no place in that record does anything show up about Duncan Cameron or Edward Cameron having been born in 1916 and 17.
 
 Yet, as a virtually complete history of father, he knew that he had been involved in the navy. He knew he, in fact, he knew he would get out on December 31st, 1929, and the reasons. And a lot of pictures of father during that period doing racing, racing sloops and the Long Island regattas all through the period of the thirties.
 
@@ -1083,7 +1083,7 @@ Okay.
 [01:15:16] Al Bielek:  
 I was born, as I said, in February 1916. My brother in May of 1917. Father was a navy man, of course. And the family had a lot of money. Earlier on, they had married into the Arnold Constable family. Our auntie, auntie Arnold, as we called her, originally a Cameron, had married into that family at a much earlier age, and father was a result of one of those. I can't go into the whole lineage.
 
-And in the period of prior to World War One, he, as a Navy man, had two living women. His first two wives, but they were common law. One was born by one and dumped by the other. And when 1917 came along and we became involved in the war, the Navy tapped him on the shoulder and said, " You're going to sea now." And he abandoned those two wives. So we were raised by Auntie Arnold in the big house in Long Island, which is at East Islip, or sorry, West Islip. And finished our common school education, if you will. Father encouraged us. We saw him about once a year to get a good education, and there was no lack of money.
+And in the period of prior to World War One, he, as a Navy man, had two living women. His first two wives, but they were common law. One was born by one and Duncan by the other. And when 1917 came along and we became involved in the war, the Navy tapped him on the shoulder and said, " You're going to sea now." And he abandoned those two wives. So we were raised by Auntie Arnold in the big house in Long Island, which is at East Islip, or sorry, West Islip. And finished our common school education, if you will. Father encouraged us. We saw him about once a year to get a good education, and there was no lack of money.
 
 So we went to college. I went initially to Princeton and took a bachelor's degree there and was into my master's. I met Dr. John von Neumann, who was on campus, and he took considerable interest in me and suggested that, well, if you're going to get a Ph.D., I'll encourage you most thoroughly, but I think you would do better to go to Harvard. It's a better school, and so forth. So I went to Harvard for my doctoral work. And Duncan, in the meantime, for whatever reason, went to the University of Edinburgh at Edinburgh, Scotland. We both took our Ph.D.s in the summer of 1939. And of course, father congratulated us. He was long since out of the Navy, and he arranged for us to enlist in the Navy and follow in father's footsteps.
 
@@ -2553,7 +2553,7 @@ Well, I certainly do. I'm encouraged by having him him speak well of Tesla becau
 Many people believe that. All right, thank you very much for the call. That's Hawaii, and that certainly is true. Had he lived, and on the second wild card line, you're on the air with Al Bielek. Good morning.
 
 [02:58:51] Caller 21 (Gary):  
-Yeah, good morning, Art. Now this Gary in Yountville, California.
+Yeah, good morning, Art. Now it is Gary in Yucca Valley, California.
 
 [02:58:53] Art Bell:  
 Yes. Yes. Go ahead.

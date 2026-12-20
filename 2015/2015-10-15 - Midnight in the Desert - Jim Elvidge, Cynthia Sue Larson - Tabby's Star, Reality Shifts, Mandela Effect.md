@@ -433,7 +433,7 @@ Good. Well, I hope I you know gave a little bit of a perspective here and some t
 In the you know in the story. What do you think had them go for the Dyson sphere? Why even mention something from the sci-fi realm?
 
 [00:45:15] Jim Elvidge:  
-I think because of the depth of the dip in luminosity. Nothing, a planet can't exist, and there's no known astronomical structure that's it's that big and that opaque that could cause that. So, what's left? Man-made.
+I think because of the depth of the dip in luminosity. Nothing, a planet can't exist, and there's no known astronomical structure that's that big and that opaque that could cause that. So, what's left? Man-made.
 
 [00:45:30] Art Bell:  
 Everybody has experienced less sunlight. I think most of us have been through a sun eclipse, which is really weird. You know, the sun starts going away and going away and going away, and it the air starts to look thin. It's really really weird.
