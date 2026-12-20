@@ -213,7 +213,7 @@ No, not at all. That's me.
 Howdy.
 
 [00:21:20] Caller 2 (Disconnected Seventy Six):  
-How are you doing, Art?
+How are you doing, Art? Great to be back.
 
 [00:21:21] Art Bell:  
 Very well. Oh, it's great to be back.
