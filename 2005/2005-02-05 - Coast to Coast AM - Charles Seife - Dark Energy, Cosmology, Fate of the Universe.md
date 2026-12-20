@@ -1905,10 +1905,10 @@ Hi. This is Sandra out of California.
 Oh, good morning.
 
 [02:27:01] Caller 11 (Sandra):  
-Morning. Now, he doesn't believe. He thinks there's a big bang. Well, explain co-creation. I believe there's a God. I had a near-death experience. I went through the light. I felt the love and the joy. I saw Jesus, who, by the way, does not look like those pictures that they show in churches. He looked more Middle Eastern, beautiful eyes. So that means he wouldn't. He doesn't believe that, like Jesus said, that you know, God and, you know, back in biblical times.
+Morning. Now, he doesn't believe. He thinks there's a big bang. Well, explain co-creation. I believe there's a God. I had a near-death experience. I went through the light. I felt the love and the joy. I saw Jesus, who, by the way, does not look like those pictures that they show in churches. He looked more Middle Eastern, beautiful eyes. So that means he doesn't believe that, like Jesus said, that, you know, God and, you know, back in biblical times?
 
 [02:27:28] Art Bell:  
-I think that's a no.
+No, I think that's a no.
 
 [02:27:30] Caller 11 (Sandra):  
 No? And he doesn't believe in...

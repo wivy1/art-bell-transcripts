@@ -1148,7 +1148,13 @@ Yeah, is science closing ranks on this one now?
 I really believe that the ice cores has really made a difference, and there's just you see this enormous correlation. You see carbon dioxide levels now that haven't existed before, and you see temperatures that are exactly correlated to those carbon dioxide levels. The science is there now, and it's a question of what to do about it. And I think that's something people have to realize. And so the only question, the question I was answering was just, where have I seen the pictures? And I did just happen to see it a couple of days ago in this presentation.
 
 [01:35:58] Art Bell:  
-They're terrifying, and those are pictures. Yeah.
+They're terrifying.
+
+[01:35:59] Lisa Randall:  
+And those are pictures.
+
+[01:36:00] Art Bell:  
+Yeah.
 
 [01:36:00] Lisa Randall:  
 I know. I mean, it doesn't matter who shows you those pictures. Those pictures are there. The effect looks the same.

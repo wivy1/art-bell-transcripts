@@ -857,10 +857,10 @@ All right. Now, did Murphy know him?
 Murphy had been his boss at one time. Charles went over and would just help him around the store.
 
 [01:01:58] Art Bell:  
-All right. So there was a relationship. There was a -
+All right. So there was a relationship.
 
 [01:02:02] Dianne Arcangel:  
-Relationship.
+There was a relationship.
 
 [01:02:02] Art Bell:  
 That's fine. Good.

@@ -1751,7 +1751,7 @@ The best way I can explain it to you, Art, it's kind of like Christmas. You know
 Yes, yes. Well, sometimes, yes.
 
 [01:42:11] Caller 15:  
-That's the best way I can explain it. He was like he was. He said he wanted to show me something, or it. I shouldn't say he because I don't. I never saw it. But it wanted to show me something, and I kind of got the feeling that whatever this was was either a lonely or it's real hard, Art, to explain. But it's either it was really lonely or I was special, but I'm not special. So anyway, I you know I did exactly what it asked me to do. I came inside. When I walked in, it's kind of like a- You ever go to like one of those movies where I don't know exactly what they call them, but it's like a it's not a 3-D movie, but it's a dome movie, a dome shape like.
+That's the best way I can explain it. He was like he was. He said he wanted to show me something, or it. I shouldn't say he because I don't. I never saw it. But it wanted to show me something, and I kind of got the feeling that whatever this was was either a lonely or it's real hard, Art, to explain. But it's either it was really lonely or I was special, but I'm not special. So anyway, I you know I did exactly what it asked me to do. I came inside. When I walked in, it's kind of like a- You ever go to like one of those movies where I don't know exactly what they call them, but it's like a 3-D movie, but it's a dome movie, a dome shape like.
 
 [01:43:00] Art Bell:  
 Yes.

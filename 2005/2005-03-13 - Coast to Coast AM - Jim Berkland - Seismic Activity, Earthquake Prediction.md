@@ -2344,7 +2344,7 @@ Hi.
 Hi, Jim. I wanted to salute your credibility, rather than take any away from it. Okay, and I'll give a cross-disciplinary example. You and I go back about the same time in birth, and this is Rich from Lawrence, Kansas. But back when the Earth was cooling, why I worked as a grad student and actually lived there as part of my pay at Northwestern University Dearborn Observatory.
 
 [02:46:58] Art Bell:  
-No, I thought you were saying you were here when the Earth was cooling. I was wondering.
+No, I thought you were saying you were here when the Earth was cooling.
 
 [02:47:03] Caller 22 (Rich):  
 No.
