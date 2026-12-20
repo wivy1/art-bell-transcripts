@@ -1388,7 +1388,7 @@ If that is the case, but the point is, they're doing something, and they will no
 Right.
 
 [01:58:06] Derrel Sims:  
-And I asked the question. I said, "Is there anything else that you saw, you sensed, you heard in any way that you can tell me anything that I've missed?" And she said, "No, you've got everything. We've been there for hours." I said, "Okay." I so I asked you one last question. She said, "Okay." I said, "Is there anything that you're not supposed to tell me?" And she stayed for an hour and a half and described my last abduction event of when I was 17 years old. She described all five of those beings that are not listed in the literature anywhere. She described them in detail. So then they described what they did. Everything.
+And I asked the question. I said, "Is there anything else that you saw, you sensed, you heard in any way that you can tell me anything that I've missed?" And she said, "No, you've got everything. We've been there for hours." I said, "Okay." I said, "I want to ask you one last question." She said, "Okay." I said, "Is there anything that you're not supposed to tell me?" And she stayed for an hour and a half and described my last abduction event of when I was 17 years old. She described all five of those beings that are not listed in the literature anywhere. She described them in detail. So then they described what they did. Everything.
 
 [01:58:41] Art Bell:  
 They sent this back to you?

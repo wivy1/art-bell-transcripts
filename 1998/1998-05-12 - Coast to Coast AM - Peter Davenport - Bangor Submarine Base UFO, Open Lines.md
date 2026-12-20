@@ -134,7 +134,7 @@ But you know, it's just one of those things. You go, oh, really? Oh.
 Also, the way you're setting up the table for the pictures, I haven't had a chance to look at them, and I'm no expert. I'm just a college student, but I think so. I don't. I don't know the way. The way you're setting up seems like they're either in South Korea or I mean North Korea or Iraq, from the way you're setting it up.
 
 [00:29:26] Art Bell:  
-Well, I have no. I can't comment.
+Well, I have no comment. I can't comment.
 
 [00:29:29] Caller 3:  
 I know.

@@ -443,7 +443,7 @@ And I was embarrassed, in fact, by their cover story. So, I, you know, maybe I'm
 I'm going to be talking about some of those triangles down in Phoenix at the end of this month. There's a big powwow down there.
 
 [00:40:35] Art Bell:  
-All right, doesn't matter how. Let's do that when we get back from the break. We're at the top of the hour right now.
+All right. As a matter of fact, let's do that when we get back from the break. We're at the top of the hour right now.
 
 [00:40:41] Peter Davenport:  
 That'll be fine.

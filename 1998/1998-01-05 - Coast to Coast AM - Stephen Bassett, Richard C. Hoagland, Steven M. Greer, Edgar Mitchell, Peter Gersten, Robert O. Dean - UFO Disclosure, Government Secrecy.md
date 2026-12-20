@@ -673,7 +673,7 @@ I think you can even drop it down to the level of the street for those people ou
 Time warning, gentlemen. We're about out of time. It's the first time I've heard the word cancer used. I think since Watergate. So, Dr. Greer, I'm going to say thanks a million. Thank you for standing so tall. And Dr. Mitchell, thank you as well. You both are real soldiers to get up at this time of the morning and do all of this. And I can only hope that the path we're on will be corrected, because unfortunately we are not now on a path that would have us admitted to some greater peaceful cosmos, if that's what it is really out there. So, gentlemen, thank you.
 
 [02:01:51] Edgar Mitchell:  
-Thank you for the opportunity.
+And thank you for the opportunity, Art.
 
 [02:01:52] Art Bell:  
 All right. When we come back, we're going to not shift gears. We are going to continue with the program, and we're going to be talking with a criminal defense attorney, Peter A. Gersten, and Robert O. Dean, who is a UFO researcher and analyst. And we will be analyzing some of what you have just heard. So, everybody, stand by for that. It's quite a night. Keep a notebook out, take notes, and remember my website `www.artbell.com`.

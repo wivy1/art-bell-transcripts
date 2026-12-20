@@ -286,7 +286,7 @@ You know, it was every day. It was like we were going in, and it took most of th
 At 14,000 feet, generally you require oxygen.
 
 [00:40:32] Robert Ghost Wolf:  
-Thin.
+Air gets pretty thin.
 
 [00:40:32] Art Bell:  
 It gets real thin. I you can just barely

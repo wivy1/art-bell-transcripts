@@ -842,7 +842,7 @@ All right, to give people an idea, now I have interviewed many times, Major Ed D
 I don't know. It's information I just don't. I cannot relate to. If it happened, it was information when I was not directly connected with the project, or it happened at some point later on. But I am not familiar with that incident.
 
 [01:14:07] Art Bell:  
-Okay, pass on that. All right. If I were a remote viewer, and you were my control, Dale. All right, what would be happening? Give me an example. I mean, you and I how does it? How would it work?
+Okay, pass on that. All right. If I were a remote viewer, and you were my control, Dale. All right, what would be happening? Give me an example. I mean, you and I are in a room, and how would it work?
 
 [01:14:24] Dale Graff:  
 All right. Well, first of all, we have to define how you begin the process. What is the objective? And I would assume that if you are wanting to do a remote viewing session, that there is some definition of the target.
