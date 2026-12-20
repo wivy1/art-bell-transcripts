@@ -68,13 +68,19 @@ Yeah, absolutely. Television, and you you go and scramble for those the next day
 Really?
 
 [00:07:47] Bryce Zabel:  
-And in in Great Britain, for example, where they basically put a show on and leave it on, and we have, I believe, Monday night at nine o'clock is our timeslot in Great Britain. Last I heard, we had a twenty-one share, which would make you a total hit in the United States, and and even in Great Britain, our numbers are as strong as the ER numbers are in Great Britain. So, here's what everybody's going to want to know. Sure.
+And in in Great Britain, for example, where they basically put a show on and leave it on, and we have, I believe, Monday night at nine o'clock is our timeslot in Great Britain. Last I heard, we had a twenty-one share, which would make you a total hit in the United States, and and even in Great Britain, our numbers are as strong as the ER numbers are in Great Britain.
+
+[00:08:08] Art Bell:  
+So, here's what everybody's going to want to know.
+
+[00:08:10] Bryce Zabel:  
+Sure.
 
 [00:08:10] Art Bell:  
-Is Dark Skies dead? Not at
+Is Dark Skies dead?
 
 [00:08:13] Bryce Zabel:  
-All. don't think it's dead at all. I. I. I am glad, in fact, that NBC went first. And if they were going to cancel us, I'm glad they've got it out of the way, because it's a new environment than it used to be. It used to be that if you were one of the shows on one of the big three networks and they canceled you, that was the end of the line. And it's changed because now there aren't just three networks. There's all kinds of different places. And in fact, the networks are routinely taking shows that get canceled from one network and putting them on theirs. NBC did it to several shows itself last year. So what we're planning to do, the the fans are acting in concert to tell the other networks that since NBC was foolish enough to cancel the show, that if they're smart enough to pick it up and put it on their schedule, that they will follow the show to the other guy's network.
+Not at all. I don't think it's dead at all. I. I. I am glad, in fact, that NBC went first. And if they were going to cancel us, I'm glad they've got it out of the way, because it's a new environment than it used to be. It used to be that if you were one of the shows on one of the big three networks and they canceled you, that was the end of the line. And it's changed because now there aren't just three networks. There's all kinds of different places. And in fact, the networks are routinely taking shows that get canceled from one network and putting them on theirs. NBC did it to several shows itself last year. So what we're planning to do, the the fans are acting in concert to tell the other networks that since NBC was foolish enough to cancel the show, that if they're smart enough to pick it up and put it on their schedule, that they will follow the show to the other guy's network.
 
 [00:09:05] Art Bell:  
 What about one other alternative that would be financing and syndication? I'm sure you've
