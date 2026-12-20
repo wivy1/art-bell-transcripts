@@ -2156,7 +2156,7 @@ Right?
 And there are molecular changes that cannot be produced with men with boards and chains. Period.
 
 [02:14:49] Caroline Davies:  
-I believe that, Art, and that's what makes this very very interesting because again, you know, sort of watching this objectively, is it not possible that one of the messages? Obviously, a lot of people are interpreting these a lot of different ways, and everybody's probably got a piece of the pie. Is it possible that one of the things that these circles of glyphs are teaching us is that in this particular period of time of our history, when we're in a revolution, we're growing up, we're awakening, we're in the quickening? I've heard that term used as well. That it's also to show us that we have abilities beyond what we realize. You know, the power of the mind is extraordinary.
+I believe that, Art, and that's what makes this very very interesting because again, you know, sort of watching this objectively, is it not possible that one of the messages? Obviously, a lot of people are interpreting these a lot of different ways, and everybody's probably got a piece of the pie. Is it possible that one of the things that these circles or glyphs are teaching us is that in this particular period of time of our history, when we're in a revolution, we're growing up, we're awakening, we're in the quickening? I've heard that term used as well. That it's also to show us that we have abilities beyond what we realize. You know, the power of the mind is extraordinary.
 
 [02:15:38] Art Bell:  
 What you are suggesting is that they may come from us.

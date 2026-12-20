@@ -480,7 +480,7 @@ Isn't bismuth used as a getter to gather electrons in vacuum tubes? Didn't they 
 I think that might be right, John.
 
 [01:01:14] John Kierein:  
-Possible. Maybe they were picking up some, using that to capture some of these energetic electrons that are getting heavier and heavier as they are, and tapping some of that energy that stored in them. That would be a fun thing to think about. We're going to talk about speculation.
+Possible. Maybe they were picking up some, using that to capture some of these energetic electrons that are getting heavier and heavier as they are, and tapping some of that energy that stored in them. That would be a fun thing to think about if you want to talk about speculation.
 
 [01:01:29] Art Bell:  
 Yes, indeed. All right. I appreciate the answer. Thank you. East of the Rockies, you're on the air with John Kierein. Hi.
@@ -489,10 +489,10 @@ Yes, indeed. All right. I appreciate the answer. Thank you. East of the Rockies,
 Yeah. Hi. This is Kurt calling from Edina, Minnesota.
 
 [01:01:39] Art Bell:  
-Yes,
+Yes, Kurt.
 
 [01:01:40] Caller 5 (Kurt):  
-Great, great program, Art.
+Great program, Art.
 
 [01:01:42] Art Bell:  
 Thank you.

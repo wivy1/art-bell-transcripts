@@ -299,7 +299,7 @@ Now he also tried to get someone named John Wheeler interested in these experime
 Right. Well, we can imagine a bunch of motivations for that kind of action. I really can. I mean, paradigms, careers, or black projects that are presently underway. That you, you know, science, Richard, as you well know, tends to be a very parallel thing. People developing similar things at similar times. So you can imagine a lot of motivations for suppression.
 
 [00:20:47] Richard C. Hoagland:  
-Well, if you extend this model a little further, and you get the idea that maybe these guys knew that what Bruce was doing was right, and that there was an in that knew he was right, it means that the physics that all high school kids grow up learning, and all grad students grow up learning at the college level, the university level, is wrong. It just doesn't work, and you only learn this when you go to get a job in the military-industrial complex and start working on how to fling missiles at other countries so you can kill millions of people.
+Well, if you extend this model a little further, and you get the idea that maybe these guys knew that what Bruce was doing was right, and that there was an in-crowd that knew he was right, it means that the physics that all high school kids grow up learning, and all grad students grow up learning at the college level, the university level, is wrong. It just doesn't work, and you only learn this when you go to get a job in the military-industrial complex and start working on how to fling missiles at other countries so you can kill millions of people.
 
 [00:21:28] Art Bell:  
 Right.
@@ -436,7 +436,7 @@ Faster and higher grew grew in the vertical.
 [00:28:50] Richard C. Hoagland:  
 Grew in the vertical, and it grew into a certain geometric configuration. Really, geometry.
 
-Now, 20 years. We fast forward the film. What we have are crops, plants, relative of lawn grass, lying down in extraordinary geometric patterns. True. Well, the connecting glue here is that Bruce DePalma conducted the first hyperdimensional experiments, which were a clue to me that biology is affected by rotating systems. And I have the visual proof that 20 years before we posited the theory.
+Now, 20 years. We fast forward the film. What we have are crops, plants, relatives of lawn grass, lying down in extraordinary geometric patterns. True. Well, the connecting glue here is that Bruce DePalma conducted the first hyperdimensional experiments, which were a clue to me that biology is affected by rotating systems. And I have the visual proof that 20 years before we posited the theory.
 
 [00:29:32] Art Bell:  
 How then would you transfer that knowledge, or would you dare, to a theory regarding the formation of the circles?

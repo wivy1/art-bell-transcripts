@@ -1967,10 +1967,10 @@ And I don't know if that's my intuition or living in L.A. for so long.
 It's a good practical application, though.
 
 [02:03:49] James Van Praagh:  
-And another one: you get bills in the mail before you open up. What do you see or intuit the amount to be? All different ways. You can do it every day. You can do it. The phone rings. Intuit who's on the other end. Who is it?
+And another one: you get bills in the mail before you open up. What do you see or intuit the amount to be? All different ways. You can do it every day. You can do it. The phone rings. Intuit who's on the other end.
 
 [02:04:00] Art Bell:  
-Oh, I see. So sort of a game. Make it a game. Make it a game for next events in life.
+Who is it? Oh, I see. So sort of a game. Make it a game. Make it a game for next events in life.
 
 [02:04:07] James Van Praagh:  
 Exactly. And the more you do it, the more you'll. You know, in the beginning, you might find, Oh, that's not right. It's not right. Keep on trying it because it's a very subtle energy. And the more you have faith, and the more you believe it's possible, believe me, it'll happen. It'll start happening. The more you do it, the more you use it.

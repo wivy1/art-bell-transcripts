@@ -423,7 +423,7 @@ A disc?
 [00:39:41] Michael H. Brown:  
 Like a disc that, not a UFO or anything, but just something that seemed to be shielding shielding the sunlight, so you could stare at the sun for ten minutes without blinking, and without seeing sunspots. And and instead of sunspots, at one point in association with Medjugorje, I saw these reddish, purplish hearts floating across my field of vision. And and just the we I saw other aerial phenomena while I was there, not UFOs, but rather more like the signs and wonders described in the New Testament.
 
-And I think really the most impressive thing was just this feeling in your heart of of peace. Here you are in the stony hinterlands of of Yugoslavia, with nothing around, with no pools, with no TV, with no air conditioning. A lot of times, with no heat if you're there during a cold month, and you didn't want to leave. And a peasant village that's right out of pre-World War II. And I mean, where people still used horse and buggy or horses to cart around their firewood.
+And I think really the most impressive thing was just this feeling in your heart of of peace. Here you are in the stony hinterlands of of Yugoslavia, with nothing around, with no pools, with no TV, with no air conditioning. A lot of times, with no heat if you're there during the cold months, and you didn't want to leave. And a peasant village that's right out of pre-World War II. And I mean, where people still used horse and buggy or horses to cart around their firewood.
 
 [00:40:50] Art Bell:  
 When you ask yourself, "Did I really see this, or did I see what I wanted to see?" How do you how do you answer it?
@@ -923,7 +923,7 @@ Hi. First of all, I want to thank Art Bell and, of course, his speaker Michael B
 Well, I would also say in New Orleans, you're on the front lines.
 
 [01:24:38] Caller 5 (Darlene Miller):  
-Yes, exactly. I called into a talk show about a week ago, and when I mentioned that, a lot of callers behind me called in and were furious. And that's the, that's the deception. They have been deceived. And I like when Mr. Brown used that word "deceive" because that is exactly what is going on.
+Yes, exactly. I called into a talk show about a week ago, and when I mentioned that, a lot of callers behind me called in and were furious. And that's the, that's the deception. They have been deceived. And I like when Mr. Brown used that word "deceived" because that is exactly what is going on.
 
 As, as much as I don't want to sound like a preacher or what have you, I think the more you get into the Word of God, the more He reveals to you the spiritual things, those spiritual mysteries that you can begin to see spiritually the things that are happening, the things that are Antichrist.
 
