@@ -1274,7 +1274,7 @@ Exactly.
 Now,
 
 [01:23:34] Jose Escamilla:  
-I've gotten emails from people say, "Man, there's this one object, white object, that keeps crossing the road in front of us every time we're driving out of a farm, and it just boom zips by. We don't know what it is, but we keep seeing it." You know, so I sent the email. I said, "Hey, man, videotape next time, man. Next time you're driving down, yeah, videotape. It could be a rod. You know."
+I've gotten emails from people who say, "Man, there's this one object, white object, that keeps crossing the road in front of us every time we're driving out of a farm, and it just boom zips by. We don't know what it is, but we keep seeing it." You know, so I sent the email. I said, "Hey, man, videotape next time, man. Next time you're driving down, yeah, videotape. It could be a rod. You know."
 
 [01:23:50] Art Bell:  
 All right, hold on, Jose. We'll be back after the top of the hour. For the rest of you, go to my site `www.artbell.com` and go to program tonight's guest info. The name Jose Escamilla. Photos and videos of Rods. It will blow your mind.
@@ -1532,7 +1532,7 @@ I've been getting emails, man. There's rods in his very first Cosmos episode. Ma
 You're kidding.
 
 [01:39:04] Jose Escamilla:  
-Yeah, and there's a shot, and it's on DVD, it's on video cassette, where a rod flies right over the mouth of a well, and it's a distinct rod, man. I'm serious. It's one of the. It's just as good a shot as you see here, the close up. It's that kind of rod shot.
+Yeah, and there's a shot, and it's on DVD, it's on video cassette, where a rod flies right over the mouth of a well, and it's a distinct rod, man. I'm serious. It's one of the. It's just as good a shot as you see here with the close-up. It's that kind of rod shot.
 
 [01:39:23] Art Bell:  
 Yeah, the close-up image of a cave rod is incredible, folks. You've got to see that one. You've got to see it. It's undeniable. It's there. This is absolutely undeniable. I mean, I think you have conclusively proven your case that they're here. How did you hook up with James Peters?

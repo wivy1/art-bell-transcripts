@@ -1315,7 +1315,7 @@ Well, and then, like I said earlier, they even called us back a couple days late
 You think they were just being courteous to you, or do you think?
 
 [02:13:59] Mark:  
-I didn't expect them to call back. To be honest with you, so that kind of surprised.
+I didn't expect them to call back. To be honest with you, so that kind of surprised me.
 
 [02:14:03] Art Bell:  
 I certainly would not have expected them to call you back either.

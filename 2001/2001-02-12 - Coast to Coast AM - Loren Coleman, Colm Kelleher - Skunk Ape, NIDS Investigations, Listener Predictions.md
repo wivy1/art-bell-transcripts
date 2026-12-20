@@ -830,7 +830,7 @@ Well, I know in the news section there's a there's several headlines that's from
 Okay.
 
 [01:41:46] Colm Kelleher:  
-So you remember last at the end of 1999, Christmas 1999, there was several reports from different areas of China of multiple UFO.
+So you remember last at the end of 1999, Christmas 1999, there were several reports from different areas of China of multiple UFOs.
 
 [01:41:57] Art Bell:  
 Yes.
@@ -980,7 +980,7 @@ Well, yeah, we do have a case from last June, actually, late June.
 Oh.
 
 [02:08:47] Colm Kelleher:  
-That was reported from Utah, and the reason that I like to talk about it a bit is because there was only a single eyewitness, and it seems difficult for us to believe that there was only a single eyewitness because this object was like huge. The eyewitness described it as being the size of a small airport.
+That was reported from Utah, and the reason that I'd like to talk about it a bit is because there was only a single eyewitness, and it seems difficult for us to believe that there was only a single eyewitness because this object was like huge. The eyewitness described it as being the size of a small airport.
 
 [02:09:10] Art Bell:  
 A small airport?
