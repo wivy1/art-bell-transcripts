@@ -1324,7 +1324,7 @@ Ah.
 There was blood. There was blood.
 
 [01:23:28] Art Bell:  
-Oh, good lord. There was blood. At least it's past tense. Now, if that voice had said there will be blood, it wouldn't matter. I mean, you don't hear it until you get home. But if it had said there will be blood, then I guess I'd count myself lucky that I got home at all. Relax for just Barbara. God, that was awful. On Skype we have Katie. Do you have a good ghost story, Katie?
+Oh, good lord. There was blood. At least it's past tense. Now, if that voice had said there will be blood, it wouldn't matter. I mean, you don't hear it until you get home. But if it had said there will be blood, then I guess I'd count myself lucky that I got home at all. Relax for just a moment, Barbara. God, that was awful. On Skype we have Katie. Do you have a good ghost story, Katie?
 
 [01:23:59] Caller 6 (Katie):  
 Yes, sir.

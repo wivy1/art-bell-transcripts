@@ -606,7 +606,7 @@ Doesn't believe me about not knowing the numbers?
 Yeah, I mean, you're pretty familiar with radio,
 
 [00:43:57] Art Bell:  
-Dude. I told you, I told him, and I'm going to tell you. It's complicated, you know, like on Facebook with your relationship. It's complicated. It's really complicated. There are radio stations out there. By the way, the next one will be KABC in Los Angeles. Anyway, it is really honestly, it's complicated because we've got people that listen live, of course, like yourself right now to the stream. Then we've got radio stations out there, like forty or fifty now, whatever it is, and more coming all the time. And we have no way of knowing, short of when they do surveys of what their listening audience is. I couldn't give you a number. That's I'm not. I wouldn't lie to you.
+Dude. I told you, I told him, and I'm going to tell you. It's complicated, you know, like on Facebook with your relationship. It's complicated. It's really complicated. There are radio stations out there. By the way, the next one will be KABC in Los Angeles. Anyway, it is really honestly, it's complicated because we've got people that listen live, of course, like yourself right now to the stream. Then we've got radio stations out there, like forty or fifty now, whatever it is, and more coming all the time. And we have no way of knowing, short of when they do surveys of what their listening audience is. I couldn't give you a number. I wouldn't lie to you.
 
 [00:44:41] Caller 6 (Ryan):  
 So it's a number that you want to know too, though, right?

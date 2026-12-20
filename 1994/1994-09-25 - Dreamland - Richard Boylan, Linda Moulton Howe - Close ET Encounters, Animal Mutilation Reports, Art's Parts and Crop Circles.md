@@ -291,7 +291,7 @@ Huh. Ah, fascinating. All right, you've written a book called Close Extraterrest
 Well, hundred cases now, plus 30. 131 is going to walk in this week, and these are ones I've talked to at length, not just quick phone calls or quarter conversations. But-
 
 [00:32:31] Art Bell:  
-Well, you're you're a very bright guy with very impressive credentials, and so my question, I think, is meaningful. Through all this research, this is sort of a cover statement. Have you concluded absolutely, without question, in your own mind, this is real? We are being visited. They are here, or have been here, or are coming. What have you concluded?
+Well, you're you're a very bright guy with very impressive credentials, and so my question, I think, is meaningful. Through all this research, this is sort of a cover statement. Have you concluded absolutely, without question, in your own mind, this is real, we are being visited, they are here, or have been here, or are coming? What have you concluded?
 
 [00:32:55] Richard Boylan:  
 Well, to answer that, we have to go to a couple of levels. Using in my research the traditional approaches of the behavioral and social sciences, which are to gather a number of cases and look for statistical patterns in them that- and the causes for those results. And this is inductive research for the technical-minded among you.

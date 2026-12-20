@@ -552,7 +552,7 @@ Not really. Unfortunately, they would have to support you, no matter what you di
 Well, I'll be doggone! We seem well on the way.
 
 [00:38:40] Caller 5:  
-Oh yes, and only that Richard C. Hoagland should be given some kind of medal of some kind.
+Oh yes, and not only that, Richard Hoagland should be given some kind of medal of some kind.
 
 [00:38:45] Art Bell:  
 You mean beyond the angstrom?

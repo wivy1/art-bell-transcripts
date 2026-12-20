@@ -4170,10 +4170,10 @@ Oh, I see.
 I've got several guys that talk to on two meters.
 
 [03:17:06] Art Bell:  
-There you go. Nobody
+There you go.
 
 [03:17:07] Caller 57 (Dwight):  
-Don't need it.
+I really don't need it.
 
 [03:17:08] Art Bell:  
 That makes sense.

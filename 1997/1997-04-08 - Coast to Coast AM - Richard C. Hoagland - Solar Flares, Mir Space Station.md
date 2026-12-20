@@ -647,7 +647,7 @@ This is my projection based on the fact that they didn't come home immediately.
 But if it's bad for the shuttle, then why is it okay for Mir?
 
 [00:29:51] Richard C. Hoagland:  
-Because Mir has shielding. The shuttle isn't meant to be a bus.
+Because Mir has shielding. The shuttle is meant to be a bus.
 
 [00:29:55] Art Bell:  
 I'm going to give you some news you didn't know. Okay. I have a lot of hams. In fact, I talked to MIR a couple of weeks ago. We talked to MIR.

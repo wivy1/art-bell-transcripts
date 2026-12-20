@@ -60,7 +60,7 @@ Yeah, I maybe okay. I'll admit to like driving the getaway car, but you had to h
 Okay, all right. Well, let me now ask that we've had a good look at Pluto and the amazing geography on Pluto, and the fact that it's a little bigger than we thought it was. Have you reversed your position?
 
 [00:10:02] Neil deGrasse Tyson:  
-Oh no! In fact, it's not a- It's not like I- It remains true no matter what that it and these other objects are more alike than any of them are like the rest of the eight. So and it was a little bit bigger like by a few inches. You know, this is not like oh it's twice as big. No, it's like a little bit bigger.
+Oh no! In fact, it's not like I- It remains true no matter what that it and these other objects are more alike than any of them are like the rest of the eight. So and it was a little bit bigger like by a few inches. You know, this is not like oh it's twice as big. No, it's like a little bit bigger.
 
 [00:10:20] Art Bell:  
 Right.

@@ -1534,7 +1534,7 @@ And I don't really know if I passed through her car. I know you was talking abou
 You're here talking to me, so
 
 [01:28:35] Caller 23 (Steve):  
-Yeah, I'm not, I'm here talking to you as well, and the ex, the
+Yeah, I'm here talking to you as well, and the ex, the
 
 [01:28:43] Art Bell:  
 You really should be roadkill, yeah,
