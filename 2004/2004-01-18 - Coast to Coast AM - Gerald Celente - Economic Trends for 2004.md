@@ -317,7 +317,7 @@ That would be one way.
 And then they can either they can also go on the internet and get you on `kogo.com`.
 
 [00:36:20] Art Bell:  
-You understand our dilemma, though.
+You understand our dilemma, though, don't you?
 
 [00:36:22] Caller 4 (Jamie):  
 Yeah. Sounds like they're being quite. Can't say it on the air.
@@ -836,7 +836,7 @@ Yeah,
 These are little nothing countries. You know, we're going to hit the Sudan, Libya. You know, Iran. You mess with Iran, that's a tough one. You're messing with the wrong people there. You know, this isn't a. This is a very proud civilization, the Persians, and they'll probably retaliate at some level. Instead of very educated people, you know, this isn't an Iraq, and remember, this is a country that fought Iraq, with Iraq having the strong support of the United States back in the '80s.
 
 [01:09:52] Art Bell:  
-So you wouldn't care to go out.
+So you wouldn't care to go out on a limb.
 
 [01:09:54] Gerald Celente:  
 I wouldn't mess with them.
@@ -1364,7 +1364,7 @@ That's right, and I also like I like a lot of the moving items. Again, in unders
 Well, there's no way I cannot ask you about politics. Gee, the Iowa caucuses later today, most time zones, and election 2004, and so give me what you got. What do you think?
 
 [01:52:34] Gerald Celente:  
-Well, well, we think unless there's a wild card, it's George Bush in 2004. Again, it's the economy is not going to be doing that bad because the incumbents are going to do everything they can to keep it purring along as it is now, and with interest rates as low as they are, you know, it's going to be good for big ticket items like real estate, automobiles, and you know things will go along just fine. And the Democrats don't have a candidate that has much charisma, nor a plan, an economic plan that is vastly much different. So we see him winning, and we're putting our money on him. And again, that's the that's what I'm. We're political atheists. This is how we see it. You really? So it's not with you. I don't like the God. I don't care what who likes what.
+Well, well, we think unless there's a wild card, it's George Bush in 2004. Again, it's the economy is not going to be doing that bad because the incumbents are going to do everything they can to keep it purring along as it is now, and with interest rates as low as they are, you know, it's going to be good for big ticket items like real estate, automobiles, and you know things will go along just fine. And the Democrats don't have a candidate that has much charisma, nor a plan, an economic plan that is vastly much different. So we see him winning, and we're putting our money on him. And again, that's the that's what I'm going to say. So we're political atheists. This is how we see it. You really? So it's not with you. I don't like the guy. I don't care what who likes what.
 
 [01:53:24] Art Bell:  
 You really are that way. I mean, you really aren't.

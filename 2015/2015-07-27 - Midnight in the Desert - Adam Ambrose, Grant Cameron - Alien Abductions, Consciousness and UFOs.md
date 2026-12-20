@@ -695,7 +695,7 @@ At any point, did anybody walk in and brief you? The briefing is the truth. Did 
 Right.
 
 [01:10:42] Grant Cameron:  
-If so, when was it, and what were you told? And Cheney hesitated, and he said, If I had been briefed on that subject, it would probably be classified, and I wouldn't be talking about it. And that's what it's all about. It's classified. They aren't going to talk about it. It's like nuclear weapons secrets. They're not.
+If so, when was it, and what were you told? And Cheney hesitated, and he said, If I had been briefed on that subject, it would probably be classified, and I wouldn't be talking about it. And that's what it's all about. It's classified. They aren't going to talk about it. It's like nuclear weapons secrets. They're not going to talk about it.
 
 [01:11:00] Art Bell:  
 Yeah, but they made a campaign promise.

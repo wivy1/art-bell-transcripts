@@ -1226,7 +1226,7 @@ All right, sir. Thank you. Well, a lot of it will hang on whether he really ille
 [01:22:21] Art Bell:  
 Good morning, everybody. Welcome into the best talk radio in the nighttime. Period. We're right here, wherever that is on your dial, up and down the dial, kind of like the old WKRP song. Well, there's a lot going on. I guess there's been some sort of encounter near Haiti. Shots fired over the bow, that sort of thing. A lot of news we're tracking, and let me just mention a little bit of it.
 
-Dr. Koop and President Carter are getting together, trying to urge old President A to raise the price of cigarettes by $2 a pack. They think that's just a spiffy idea. So, looks like we're going to have that argument again.
+Dr. Koop and President Carter are getting together, trying to urge El Presidente to raise the price of cigarettes by $2 a pack. They think that's just a spiffy idea. So, looks like we're going to have that argument again.
 
 There is a story about a disease in England that I'm trying desperately to get hold of. Somebody just sent me some instructions on how to resurrect it from America Online, and I'm going to try to do that.
 
@@ -2298,7 +2298,7 @@ I got the strong impression from the gentleman that he, although he agreed with 
 Yes.
 
 [02:13:49] Caller 27:  
-That right away Linda would not. I mean, she she'd freeze up. You know, she would accuse these people of being CIA plants or being government sympathizers. People people all the way up to like Bill Gates, who is, I guess, applauded her work. But whenever he. Yeah,
+That right away Linda would not. I mean, she she'd freeze up. You know, she would accuse these people of being CIA plants or being government sympathizers. People people all the way up to like Bo Gritz, who has, I guess, applauded her work. But whenever he. Yeah,
 
 [02:14:08] Art Bell:  
 They've had a feud going for a while now.

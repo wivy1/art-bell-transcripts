@@ -602,13 +602,13 @@ And I said, "You open the damn thing. I don't want to, you know." And there was 
 But there was no mistaking what you saw.
 
 [00:33:26] Chris:  
-I there was no mistake what I saw, and I turned around and I said to my gunnery sergeant, I said to the adjutant, I said, are you playing games with me again? You know, he had a bad habit of playing games on me, and he said, no, no big idea. This is the real thing. I said, well, what the hell is this? I don't know. None of us knew, you know.
+I there was no mistake what I saw, and I turned around and I said to my gunnery sergeant, I said to the adjutant, I said, are you playing games with me again? You know, he had a bad habit of playing games on me, and he said, no, no big idea. This is the real thing. I said, well, what the hell is this? And he said, I don't know. None of us knew, you know.
 
 [00:33:52] Art Bell:  
 But they were claiming that this was going back where it belonged to America. Can you tell us where in America you were going?
 
 [00:34:03] Chris:  
-We were told. Time, we had American pilots who flew the Hercules, and we were told that a British pilot would meet us in Capa into Sal in Cape Verde, and those that pilots would take over from there because the U.S. have pilots of U.S. origin have interests of conflict, so they can't make the flight into the U.S. The flight from Cape to Sal took us to Washington D.C. outside. There's outside Washington D.C. That's where they do the U.S. funerals and stuff on that base. I can't remember the name off the offhand right now.
+We were told at the time we had American pilots who flew the Hercules, and we were told that a British pilot would meet us in Capa into Sal in Cape Verde, and those that pilots would take over from there because the U.S. have pilots of U.S. origin have interests of conflict, so they can't make the flight into the U.S. The flight from Cape to Sal took us to Washington D.C. outside. There's outside Washington D.C. That's where they do the U.S. funerals and stuff on that base. I can't remember the name off the offhand right now.
 
 [00:34:47] Art Bell:  
 Could it be Andrews Air Force Base?
@@ -1013,7 +1013,7 @@ There and not be able to interact with your loved ones. Sure. Figure out why you
 There is the concept of purgatory, and then there's also the fact that many don't seem to be aware, or at least for some period of time, that they're dead, even dead.
 
 [00:59:48] Barbara McBeath:  
-That's right. I think many of them have unresolved issues, and we've had a lot of well, not a lot, but there's people that have kind of put us down for not claiming to know things that we should know, but you cannot know about the unknown. There is no way to.
+That's right. I think many of them have unresolved issues, and we've had a lot of well, not a lot, but there's people that have kind of put us down for not claiming to know things that we should know, but you cannot know about the unknown. There is no way to know that.
 
 [01:00:11] Art Bell:  
 That's fair. I mean, sure, of course, that's fair. You can't answer all the questions, nor are you here to.
@@ -1259,7 +1259,7 @@ What percentage of the time in the EVPs, does what said appear to be responding 
 I'd say a big majority of them. A big majority respond to what we're talking about.
 
 [01:17:31] Brendan Cook:  
-You know, I really- it's hard to say because, in a way, if you really think about it, some of these voices could be responding to what we're saying, and then you could look at it another way and go, "Well, no, that really doesn't have anything to do with."
+You know, I really- it's hard to say because, in a way, if you really think about it, some of these voices could be responding to what we're saying, and then you could look at it another way and go, "Well, no, that really doesn't have anything to do with all of that."
 
 [01:17:48] Art Bell:  
 How many unmistakably responsive things do you hear? I mean, the human brain does try to make sense out of chaos, and if a remark is made that doesn't seem to make sense on the face of it, you will search for something that will make it make sense, something you said or might been interpreted. So that's what our brains try and do. I just wonder how many unmistakable times something has absolutely responded to you. There can be no mistake about it.

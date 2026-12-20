@@ -1752,7 +1752,7 @@ You were asking about the millennium.
 Yeah. I mean, we're two days away. Yeah.
 
 [02:25:22] Jack Anderson:  
-What I do? You feel that this is going to bring significant change?
+What? Do you feel that this is going to bring significant change?
 
 [02:25:32] Art Bell:  
 I've wavered back and forth on what I think. With regard to Y2K, even with some of the stories I'm getting now about Great Britain, which I told you about earlier. Yeah, I still think it's going to be more of a people problem than it's going to be a machine problem.
