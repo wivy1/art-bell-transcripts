@@ -281,7 +281,7 @@ Okay, good. And if Scott hasn't passed out yet, he's here.
 Yes, I am.
 
 [00:33:09] Art Bell:  
-Okay, Scott, unfortunately, is in a room full of big servers making noise in the background. So we actually made him take his sock off and put it over the phone. And so if you hear him shifting around like backing away from the phone a lot, well, you judge for yourself what that might mean. All right, guys. So we actually have Bigfoot sounds. All kidding aside, you don't often get a crypto linguist on the air along with a Bigfoot researcher with sounds to actually talk about them. That's pretty cool. I would obviously like to play one. I guess we would call this number one, and if that's okay with you, that's exactly what I'm going to do. And I may play it actually twice, just so we or even more than that, you never know. Let's play it once and then we will talk about it. So, here it comes. I think. Ready?
+Okay, Scott, unfortunately, is in a room full of big servers making noise in the background. So we actually made him take his sock off and put it over the phone. And so if you hear him shifting around like backing away from the phone a lot, well, you can judge for yourself what that might mean. All right, guys. So we actually have Bigfoot sounds. All kidding aside, you don't often get a crypto linguist on the air along with a Bigfoot researcher with sounds to actually talk about them. That's pretty cool. I would obviously like to play one. I guess we would call this number one, and if that's okay with you, that's exactly what I'm going to do. And I may play it actually twice, just so we or even more than that, you never know. Let's play it once and then we will talk about it. So, here it comes. I think. Ready?
 
 [00:35:12] Warren Johnson (recording):  
 That's not nice.
@@ -1928,7 +1928,7 @@ I just don't believe this. I just don't believe that my Lord would allow these b
 You're going to hang up. What a chicken!
 
 [02:25:34] Caller 10 (Kurt):  
-Oh no, I won't. I won't hang up. If you want me to stay on, I'll.
+Oh no, I won't hang up. If you want me to stay on, I'll.
 
 [02:25:37] Art Bell:  
 I do. I want you to stay on. Don't say something like that and then just hang up. That's rude. Okay, I know.

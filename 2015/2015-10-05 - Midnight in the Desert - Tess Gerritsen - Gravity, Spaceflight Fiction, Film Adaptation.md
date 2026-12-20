@@ -629,7 +629,7 @@ Yeah, I think it has to do with having a scientific background and you know also
 Okay. All right. Well, that said, I have nowhere to go at all because if you believe in God, then you probably believe in Satan as well. If you don't believe in God, then you probably don't believe in Satan and think it's just lights out when it's over, right?
 
 [00:47:35] Tess Gerritsen:  
-Yeah, I'm afraid. You know what? I have to say, I agree with Carl Sagan. I'm afraid it is lights out when all is over. That's not a very pleasant thought. I mean, I would love. I wish I did believe in heaven, but then that would mean you'd have to believe in hell, which is not so nice. So, but you know, it's as I said, agnosticism always leaves open the door to other possibilities. Now, just because you don't believe in God, does not believe does not mean you don't believe in what, I guess would be religiously called evil. I think that there is a form of it that does exist.
+Yeah, I'm afraid. You know what? I have to say, I agree with Carl Sagan. I'm afraid it is lights out when all is over. That's not a very pleasant thought. I mean, I would love. I wish I did believe in heaven, but then that would mean you'd have to believe in hell, which is not so nice. So, but you know, it's as I said, agnosticism always leaves open the door to other possibilities. Now, just because you don't believe in God does not mean you don't believe in what, I guess would be religiously called evil. I think that there is a form of it that does exist.
 
 [00:48:08] Art Bell:  
 Okay, but not a supernatural form.

@@ -1245,7 +1245,7 @@ No. No. the last word I had that was that Mel was ill, and he went to Australia,
 So, based on you know everything you know, I mean you've had private conversations with him and stuff. Is there anything you have that could that you could pursue to advance the story or?
 
 [01:10:25] Art Bell:  
-Well, there are some recent photographs of what is said to be Mel's Hole. Now I don't know if it's true up near Ellensburg. I don't know if it's true or not, but I do have somebody looking into Mel's Hole. I don't. I don't want to go too far into it, but the answer to your question is yes. I'm pursuing info.
+Well, there are some recent photographs of what is said to be Mel's Hole. Now I don't know if it's true up near Ellensburg. I don't know if it's true or not, but I do have somebody looking into Mel's Hole. I don't want to go too far into it, but the answer to your question is yes. I'm pursuing info.
 
 [01:10:44] Caller 18 (Aaron):  
 Yeah, actually, I sent you an email a couple months ago.

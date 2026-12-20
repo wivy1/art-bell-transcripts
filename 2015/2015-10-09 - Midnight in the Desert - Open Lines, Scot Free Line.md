@@ -2702,7 +2702,7 @@ Hi, this is Adriana, I wanted to tell you about a paranormal attachment I had.
 Okay.
 
 [02:17:21] Caller 34 (Adriana):  
-It started when I was three, and it was in an old house that my family and I used to live in. And I don't remember how many people died in the house, but I know there was quite a few. And my brother and I, we were playing in the basement one day, and I had turned around to tell him something and saw a blue. It looked like I just saw the left side of him. It looked like a skeleton wearing a cloak. And I freaked out and I started running up the stairs and banging on the door. I mean, the basement door was locked, and there was no way that I mean, I was three years old. I was way too small. I couldn't reach the lock. My brother, you know, he was a child. He couldn't reach the lock. We didn't. We didn't know how the door got locked.
+It started when I was three, and it was in an old house that my family and I used to live in. And I don't remember how many people died in the house, but I know there was quite a few. And my brother and I, we were playing in the basement one day, and I had turned around to tell him something and saw a blue. It looked like I just saw the left side of him. It looked like a skeleton wearing a cloak. And I freaked out and I started running up the stairs and banging on the door. I mean, the basement door was locked, and there was no way that I mean, I was three years old. I was way too small. I couldn't reach the lock. My brother, you know, he was a child. He couldn't reach the lock. We didn't know how the door got locked.
 
 [02:18:05] Art Bell:  
 Ay, ay, ay!
