@@ -146,7 +146,7 @@ You can have physically dysfunctional people like Roger Penrose, sorry Stephen H
 Of course.
 
 [00:16:22] Marcus Hutter:  
-The same is with AI research. You can do a lot without thinking or doing robotics. And if you need an interface, you can have a virtual agent living in a virtual three-dimensional environment and test your systems. And to coming back to your question, yes, I think the although I'm not so sure, maybe true AI is 30 years or 20 years away, and who knows? I mean, these robots are getting better and better. It's not so clear what we will have first. You know, really versatile robots or super intelligent algorithms, which we can then put into the robots. But in any case, I think for many applications we don't need the robots, right? If you have an interface to your computer and you can talk to a virtual face and ask questions and this system provides services. It obviously can't cook then for you.
+The same is with AI research. You can do a lot without thinking or doing robotics. And if you need an interface, you can have a virtual agent living in a virtual three-dimensional environment and test your systems. And to coming back to your question, yes, I think the although I'm not so sure, maybe true AI is 30 years or 20 years away, and who knows? I mean, these robots are getting better and better. It's not so clear what we will have first. You know, really versatile robots or super intelligent algorithms, which we can then put into the robots. But in any case, I think for many applications we don't need the robots, right? If you have an interface to your computer and you can talk to a virtual face and ask questions and this system provides services, obviously it can't cook then for you.
 
 [00:17:20] Art Bell:  
 Let's try-

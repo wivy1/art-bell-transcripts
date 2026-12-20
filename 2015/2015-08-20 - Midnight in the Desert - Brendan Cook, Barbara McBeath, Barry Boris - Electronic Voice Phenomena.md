@@ -2618,7 +2618,7 @@ That's right.
 On the way home from work. Barbara, I want to echo Art's sentiment. Hearing your voice is like running into an old friend. It's good to hear you.
 
 [02:02:59] Barbara McBeath:  
-Thank you. Very nice. I appreciate that.
+Thank you. That's very nice. I appreciate that.
 
 [02:03:02] Caller 8 (Dustin):  
 I have a question, and I hope this hasn't been addressed. If it has, please forgive me. And then I have a comment to share that will be of interest to Art. First, the question is: What is the purpose of this research? What do you hope to accomplish?

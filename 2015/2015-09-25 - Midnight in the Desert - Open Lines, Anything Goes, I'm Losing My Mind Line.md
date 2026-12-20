@@ -765,7 +765,7 @@ Okay, it was. I'm sitting there and I'm looking at it. It was kind of reddish, b
 Oh, really?
 
 [00:49:24] Caller 9:  
-That creeps me out. That right there, just those. But the thing is, this what happened. I'm shaking. It happened so fast. He picked up both his hands and slammed it down, his palms on the back of the trunk. And the guy tells me, "Don't let the kids look back." And he put his foot on the gas, and boom, we were gone. Okay, now in my mind and the memory, I was so freaked. I honestly don't remember hearing a sound from the creature.
+That creeps me out. That right there, just those. But the thing is, this what happened. I'm shaking. It happened so fast. He picked up both his hands and slammed it down, his palms on the back of the trunk. And the guy tells me, "Don't let the kids look back." And he put his foot on the gas, and boom, we were gone. Okay, now in my mind and the memory, I was so freaked out. I honestly don't remember hearing a sound from the creature.
 
 [00:49:58] Art Bell:  
 Well, if you had, it would have sounded something like that. That is the sound of a Bigfoot.
