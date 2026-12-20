@@ -418,10 +418,10 @@ The the
 The original announcement that a UFO crashed.
 
 [00:35:50] Kevin Randle:  
-It went all the way to the president. I mean, the president
+It went all the way to the president. I mean, the president knew.
 
 [00:35:54] Art Bell:  
-Knew. The president knew.
+The president knew?
 
 [00:35:55] Kevin Randle:  
 There's no question. Edwin Easley, the provost marshal, told me one of the reasons he didn't like talking about this, was because he promised the president he wouldn't talk about it. Now I don't know whether Easley told the president personally, told Truman personally, he wouldn't talk about it, or Truman's representative in New Mexico. But it's in essence the same thing. Easley felt that he had promised the president he would not talk about it.

@@ -746,10 +746,10 @@ Ask it.
 How are the rich people at grocery shopping? The rich.
 
 [01:09:37] Art Bell:  
-Oh. Do they
+Oh.
 
 [01:09:37] Caller 7:  
-Get out and go grocery shopping?
+Do they get out and go grocery shopping?
 
 [01:09:39] Art Bell:  
 Well, that's an. It is an interesting question. Are there now grocery stores, supermarkets. How do people do their shopping there now?
