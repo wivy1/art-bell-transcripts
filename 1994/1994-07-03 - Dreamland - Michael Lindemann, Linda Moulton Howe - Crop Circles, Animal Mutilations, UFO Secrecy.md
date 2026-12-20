@@ -150,7 +150,7 @@ It was at night.
 And every time we heard it was at night.
 
 [00:10:28] Linda Moulton Howe (recording):  
-And no running lights? No running lights, no beam?
+And no running lights, no beams?
 
 [00:10:32] Dennis Clayborn (recording):  
 Nope.
