@@ -1970,7 +1970,7 @@ In the rainforest, it's an amazing living system that once destroyed does not ge
 East of the Rockies, you're on the air with Jim Motavalli. Hello.
 
 [02:42:43] Caller 17:  
-Hello. Am I on the?
+Hello. Am I on, Bill?
 
 [02:42:46] Art Bell:  
 You you were on the air. That's why that on the air part means something.
