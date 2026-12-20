@@ -1376,7 +1376,7 @@ Hello. I'm a fairly new caller. I commend you on the great job you're doing. I r
 Oh, thank you.
 
 [01:46:27] Caller 1 (Sarah):  
-Actually, I have a question because I have quite a few things that do happen to me, but this is like the second time I've heard about this, and I'm really curious as to whether this could be shadow people or ghosts that I'm experiencing. Because I always just figured it was ghosts.
+Actually, I have a question because I have quite a few things that do happen to me, but this is like only the second time I've heard about this, and I'm really curious as to whether this could be shadow people or ghosts that I'm experiencing. Because I always just figured it was ghosts.
 
 [01:46:44] Art Bell:  
 It might be hard to discern. Yes. Yes. What do we- What do you see?

@@ -523,7 +523,7 @@ I'm doing okay. Extinguish your radio.
 I did.
 
 [00:36:36] Art Bell:  
-You have a ghost story for us?
+Do you have a ghost story for us?
 
 [00:36:37] Caller 8:  
 I certainly do, sir.
@@ -700,7 +700,7 @@ Well, no, we didn't go back into the cell at this point. It was- it had become l
 Yeah, well, these kind of games in the movies end up with dismembered bodies. Anyway, anything else?
 
 [00:48:40] Caller 9 (Andrew):  
-Well, there was one final punctuation that made us all never go back, and that happened right outside the building in broad daylight, probably 2 o'clock in the afternoon. Up on top of the building, there are four statues, and they were the typical statue of justice holding the scales and the sword.
+Well, there was one final punctuation that made us all never go back, and that happened right outside the building in broad daylight, probably 2 o'clock in the afternoon. Up on top of the building, there were four statues, and they were the typical statue of justice holding the scales and the sword.
 
 [00:49:01] Art Bell:  
 Gotcha.

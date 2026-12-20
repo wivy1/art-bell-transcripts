@@ -1265,7 +1265,7 @@ All good questions. Or do you have dreams? Or do you wake up in the morning and 
 It's I've never found my dreams being very useful to turn into to anything. The and I as for a think tank, the I don't know. I think most writers are probably like this, but I know I am that to work up the energy and the passion to write a novel of some length, the idea has to kind of spring out of my own strange head. And as other people's ideas can look perfectly fine to me, but if I were to sit down and try to write it, I would have no interest in it. It has to be something that's secret and held within me, and that you kind of create almost as if you're feeling you're giving a gift to somebody and you don't want them to know what it is until it's finished. So they all come from within and basically come from looking at the world around me and thinking, "What if?"
 
 [02:59:26] Art Bell:  
-But is there- there must be times with all the books you've written when you go, Ah, got it! I know what I'm going to do.
+But is there- there must be times with all the books you've written when you go, Oh, my God, I've got it. I know, I know what I'm going to do.
 
 [02:59:33] Dean Koontz:  
 Yeah, there are those moments, and but often they're character driven, so I don't really know where it's going, but I may get that little little momentary thing. I- in- well, sometimes it'll just be a little glimpse. Sometimes it'll be at what you'd almost call a gimmick, but those kind of books I end up not writing. So it's generally a situation that occurs to me that sounds interesting, and then I find out where it goes from there.

@@ -2819,7 +2819,7 @@ Do you remember the things that were driving you when you were 15?
 Yes.
 
 [02:48:54] Art Bell:  
-I don't know. I just don't know. As adults, we sit here and we think about it, and we think we got it figured out. I'm not so sure. I'm sure some of it is the parents' problem, but not as big a percentage as I think you imagine.
+I don't know. I just don't know. As adults, we sit here and we think about it, and we think we've got it figured out. I'm not so sure. I'm sure some of it is the parents' problem, but not as big a percentage as I think you imagine.
 
 [02:49:07] Caller 24 (Keith):  
 Okay. Or if you can remember, this is probably about my tenth time talking to you, but I discussed once to you my daily Hall of Fame bad luck. I believe you had a witch on.

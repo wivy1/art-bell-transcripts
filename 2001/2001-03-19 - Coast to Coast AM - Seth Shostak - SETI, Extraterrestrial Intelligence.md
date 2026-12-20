@@ -1876,7 +1876,7 @@ Yeah, so, you know, they ought to check that out. But in fact, we don't pay for 
 Do you have any idea how unlikely it is that they would give Art Bell 12 hours for anything at all? I mean, come on, Seth. You're going to have to have some credentials.
 
 [01:55:02] Seth Shostak:  
-Right? Well, I can't deny that. You know, if you're on the faculty of XYZ University, you probably, you know, get looked at a little more seriously than if you're, you know, Joe Sixpack who just had this crazy idea. But in the end, and I don't say you're Joe Sixpack. Of course.
+Right? Well, I can't deny that. You know, if you're on the faculty of XYZ University, you probably, you know, get looked at a little more seriously than if you're, you know, Joe Sixpack who just had this crazy idea. But in the end, in the end, and I don't say you're Joe Sixpack. Of course.
 
 [01:55:19] Art Bell:  
 Oh no, they'd view me that way. Believe me, they'd think I was looking for the Anunnaki coming back or something.
