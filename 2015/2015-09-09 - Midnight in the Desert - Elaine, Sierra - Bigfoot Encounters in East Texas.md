@@ -836,7 +836,7 @@ Got disconnected.
 I think so. That's too bad. Dublin, Georgia. Are you there or not? Going once. Going twice. Three times. Danville. Hello, Danville, Virginia.
 
 [01:11:48] Caller 3 (John):  
-Hello, this is John. I called you on previous bigfoot show about the guy that was riding dirt bikes in the woods.
+Hello, Art, this is John. I called you on previous bigfoot show about the guy that was riding dirt bikes in the woods.
 
 [01:11:55] Art Bell:  
 Okay.

@@ -3290,7 +3290,7 @@ Was he?
 [03:16:18] Caller 44 (Kevin):  
 And I saw him last night. There was a little discussion with about ten people, and I was able to wrangle my way into that, which was great.
 
-And then tonight, [unclear: Andy] had five new predictions, and I thought I might share them with you.
+And then tonight, Andy had five new predictions, and I thought I might share them with you.
 
 [03:16:32] Art Bell:  
 Share them with us.
