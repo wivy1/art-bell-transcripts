@@ -1272,7 +1272,13 @@ Good morning, Art. Good morning, Doctor. This is Christopher calling from Honolu
 And once you get it started, people do those promos. It's great.
 
 [01:50:20] Caller 4 (Christopher):  
-Well, that's the way you want it, yes, sir. I try to remember every time. Well, two things, doctor. I'd like to talk to you about the first subject you touched on, and then the next subject. I'll try to make it brief, so hopefully somebody else can get on.
+Well, that's the way you want it.
+
+[01:50:21] Art Bell:  
+Yes, sir.
+
+[01:50:22] Caller 4 (Christopher):  
+I try to remember every time. Well, two things, doctor. I'd like to talk to you about the first subject you touched on, and then the next subject. I'll try to make it brief, so hopefully somebody else can get on.
 
 Art, I just wanted to say, last night I got in at the last minute, and I didn't get a chance to finish what I wanted to say. And what I really wanted to say at the end was, I thought you were magnificent last night, the way you handled that debate as a moderator.
 

@@ -1523,7 +1523,13 @@ And I had seen a picture of the ozone hole in the Antarctic, and I was shocked t
 We well, we can we can imagine all kinds of terrible things, sir. All kinds of things, and and that's all we're doing really is speculating until we get an air sample and find out what this really is. We're all just sort of speculating, and what I said a little while ago is nothing more than that-just just speculation. First time caller line, you are on the air. Good morning.
 
 [02:13:21] Caller 15:  
-Wow, I made it. You made it. I made it. It's been a long time.
+Wow, I made it.
+
+[02:13:22] Art Bell:  
+You made it.
+
+[02:13:23] Caller 15:  
+I made it. It's been a long time.
 
 [02:13:25] Art Bell:  
 Where are you?

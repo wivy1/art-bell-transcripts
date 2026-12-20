@@ -119,7 +119,13 @@ The pyramid itself is believed to be, you know, some 4,000 years old. In reality
 You are so right.
 
 [00:22:08] Gordon-Michael Scallion:  
-So that particular structure is presented. If you you know, I was fortunate enough to go to Egypt. I was very fortunate enough to spend three days, literally by myself, inside of that great pyramid. I was able to do a lot of inner work. I wasn't part of a group. It just happened to work out. Three days. I stayed. There's a hotel right across the street from there.
+So that particular structure is presented. If you you know, I was fortunate enough to go to Egypt. I was very fortunate enough to spend three days, literally by myself, inside of that great pyramid. I was able to do a lot of inner work. I wasn't part of a group. It just happened to work out.
+
+[00:22:32] Art Bell:  
+Three days?
+
+[00:22:34] Gordon-Michael Scallion:  
+I stayed. There's a hotel right across the street from there.
 
 [00:22:38] Art Bell:  
 That's right.
@@ -5568,7 +5574,13 @@ Exactly.
 Okay.
 
 [05:45:46] Caller 48 (Sandra):  
-Thank you very much, Art. You're very welcome. And Ramona, you both, oh, and your son, have a wonderful New Year.
+Thank you very much, Art.
+
+[05:45:48] Art Bell:  
+You're very welcome.
+
+[05:45:48] Caller 48 (Sandra):  
+And Ramona, you both, oh, and your son, have a wonderful New Year.
 
 [05:45:54] Art Bell:  
 Thank you so much.
@@ -5848,7 +5860,13 @@ More
 Of that. I mean, eventually it's going
 
 [06:01:20] Caller 51 (Chris):  
-To move that way. So we just can't seem to cross the line to get it finalized. Yeah, I hear you. Yeah. as far as a prediction, this may have been mentioned earlier. I'm not I'm not positive, but in the year 2000, I believe, that the first human clone will be perfected.
+To move that way. So we just can't seem to cross the line to get it finalized.
+
+[06:01:23] Art Bell:  
+Yeah, I hear you.
+
+[06:01:24] Caller 51 (Chris):  
+Yeah. As far as a prediction, this may have been mentioned earlier. I'm not I'm not positive, but in the year 2000, I believe, that the first human clone will be perfected.
 
 [06:01:36] Art Bell:  
 I don't think it's been mentioned.

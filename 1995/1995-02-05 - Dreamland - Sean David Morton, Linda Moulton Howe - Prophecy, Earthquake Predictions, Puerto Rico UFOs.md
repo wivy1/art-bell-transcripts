@@ -959,31 +959,31 @@ Yeah, I don't. You know, there's a lot of people out there who claim to be chann
 [01:27:12] Art Bell:  
 All right, caller, we're going to leave it there. Thank you very much. East of the Rockies, you're on the air with Sean David Morton. Hi.
 
-[01:27:18] Caller 6:  
+[01:27:18] Caller 6 (Security Steve):  
 Well, good evening, Art.
 
 [01:27:20] Art Bell:  
 Hi.
 
-[01:27:20] Caller 6:  
+[01:27:20] Caller 6 (Security Steve):  
 Fantastic show tonight, guys.
 
 [01:27:21] Art Bell:  
 Where are you?
 
-[01:27:22] Caller 6:  
-I'm call- This is [unclear: Security Steve] calling from Albuquerque.
+[01:27:22] Caller 6 (Security Steve):  
+I'm call- This is Security Steve calling from Albuquerque.
 
 [01:27:24] Art Bell:  
 Yes.
 
-[01:27:25] Caller 6:  
+[01:27:25] Caller 6 (Security Steve):  
 Got a couple quick questions. You've got me on the edge of my seat tonight. Actually, first question is a two-part question. I'll make it quick. About you said about the SOSUS warning nets, how they're pretty much being taken out.
 
 [01:27:37] Sean David Morton:  
 Yes.
 
-[01:27:38] Caller 6:  
+[01:27:38] Caller 6 (Security Steve):  
 Does that mean? Do you think that might be a smoke screen at all?
 
 [01:27:42] Sean David Morton:  

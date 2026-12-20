@@ -359,7 +359,13 @@ Morning talk shows. Yeah, anywhere from Howard Stern wannabes, you know, who com
 If you think you were ridiculed there, where do you get to, Howard?
 
 [00:32:14] Peter Gersten:  
-Well, no, he has a different approach. Also, he's had people on. He has an open mind. That's his position. He has an open mind. He doesn't ridicule it. But there were people that just from the time I got on to the time I got off, maybe ten minutes, they were just completely going crazy. I just said what I had to say. I didn't care. Well, why don't you go on with Howard? Well, he has to invite me.
+Well, no, he has a different approach. Also, he's had people on. He has an open mind. That's his position. He has an open mind. He doesn't ridicule it. But there were people that just from the time I got on to the time I got off, maybe ten minutes, they were just completely going crazy. I just said what I had to say. I didn't care.
+
+[00:32:31] Art Bell:  
+Well, why don't you go on with Howard?
+
+[00:32:33] Peter Gersten:  
+Well, he has to invite me.
 
 [00:32:34] Art Bell:  
 Hey, Howard, invite Peter on. You'd enjoy it.
