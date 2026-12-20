@@ -406,7 +406,7 @@ Yep.
 Wow.
 
 [00:35:55] Caller 8 (Jeff):  
-Been around as long as you've almost as the show has.
+Been around as long as you've been, almost as the show has.
 
 [00:36:00] Art Bell:  
 Holy moly! Well, welcome indeed, and hello to the group.
@@ -2104,7 +2104,7 @@ Hey, Art. This is Rob somewhere in Texas. How you doing?
 Doing well, sir.
 
 [01:56:10] Caller 30 (Rob):  
-What I wanted to tell you about was, my superpower is, and I'm really just recently learning more and more what it is. But for since I was real young, I constantly just kind of know something was about to happen. Especially driving, I used to race around Dallas, drag racing on motorcycles like a crazy person. And at least three different occasions, we'd be racing down the street, car pull out, and I just I would slow down way before it happened. Two of my friends went to the hospital, but just constantly, I don't see it. I don't see the car coming. I don't know that something, but I just know something's going to happen, and I pull out of whatever situation. I get out of that lane, or
+What I wanted to tell you about was, my superpower is, and I'm really just recently learning more and more of what it is. But for since I was real young, I constantly just kind of know something was about to happen. Especially driving, I used to race around Dallas, drag racing on motorcycles like a crazy person. And at least three different occasions, we'd be racing down the street, car pull out, and I just I would slow down way before it happened. Two of my friends went to the hospital, but just constantly, I don't see it. I don't see the car coming. I don't know that something, but I just know something's going to happen, and I pull out of whatever situation. I get out of that lane, or
 
 [01:56:55] Art Bell:  
 Well, that's intuition, a very strong intuition. I guess you could call that a superpower. I guess that qualifies, and not only that, but it's probably kept you alive.
@@ -2326,7 +2326,7 @@ And I got the impression that some of the pirates weren't happy that I was being
 Oh well, that's I bet leaves something to be well, I don't know, happy about. But
 
 [02:06:36] Caller 32 (George):  
-Yeah. So anyway, I rose up and up, and eventually I kind of saw the earth more or less dissolve underneath me.
+Yeah. So anyway, I rose up and up and up, and eventually I kind of saw the earth more or less dissolve underneath me.
 
 [02:06:46] Art Bell:  
 Wow!

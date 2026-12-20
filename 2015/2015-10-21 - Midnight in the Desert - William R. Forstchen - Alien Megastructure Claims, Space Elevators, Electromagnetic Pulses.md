@@ -1208,7 +1208,7 @@ Hello.
 Yes,
 
 [01:48:24] Caller 2:  
-Hello. I'm actually in Topock, but I first time I ever spoke to you was when you were interviewing now the senatorial candidate. I've lost my notes. It was Charles something.
+Hello. I'm actually in Topock, but I first time I ever spoke to you was when you were interviewing now the senatorial candidate. I've lost my notes, but it was Charles something.
 
 [01:48:43] Art Bell:  
 All right. Well, right now we've got Professor Forstchen here. So, do you have a question

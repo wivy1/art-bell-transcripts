@@ -1293,10 +1293,10 @@ Just doesn't make sense.
 But yet it is a frontier, and it's right underneath us.
 
 [01:30:24] Art Bell:  
-All right, wildcard line. You're on the air with Bonnie Crystal and Art Bell. Good morning.
+All right, wildcard line. You're on the air with Bonnie Crystal and Art Bell.
 
 [01:30:28] Caller 3 (Andy):  
-Hi, Art. This is Andy from Largo, Florida.
+Good morning. Hi, Art. This is Andy from Largo, Florida.
 
 [01:30:30] Art Bell:  
 Hi, Andy.
@@ -2028,10 +2028,10 @@ The buddy system always.
 The buddy system works. It's tried and true.
 
 [02:13:13] Art Bell:  
-Yeah, first-time caller line. You're on the air with Bonnie Crystal. Good morning.
+Yeah, first-time caller line. You're on the air with Bonnie Crystal.
 
 [02:13:17] Caller 11:  
-Am I on?
+Good morning. Am I on?
 
 [02:13:18] Art Bell:  
 You're on.

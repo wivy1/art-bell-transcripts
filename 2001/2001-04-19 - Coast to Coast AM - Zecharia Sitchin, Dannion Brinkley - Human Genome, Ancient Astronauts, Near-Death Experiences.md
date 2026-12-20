@@ -2333,10 +2333,10 @@ All right.
 Okay. Okay.
 
 [02:41:15] Art Bell:  
-Okay. Thank you for the call. East of the Rockies, you're on the air with Dannion Brinkley. Good morning.
+Okay. Thank you for the call. East of the Rockies, you're on the air with Dannion Brinkley.
 
 [02:41:19] Caller 3 (Brian):  
-Hi, this is Brian from Fort Smith.
+Good morning. Hi, this is Brian from Fort Smith.
 
 [02:41:20] Art Bell:  
 Hi, Brian.

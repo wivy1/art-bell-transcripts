@@ -677,7 +677,7 @@ No, no, I no, I'm talking purely, you know, politically, like power structure, n
 Okay, so you're talking more about an economic collapse, right?
 
 [00:48:08] Caller 7 (Ricardo):  
-Right. The same thing that you know the way that we won the Cold War was we got them to outspend to the point that they couldn't sustain themselves and as a large entity.
+Right. The same thing that you know the way that we won the Cold War was we got them to outspend to the point that they couldn't sustain themselves as a large entity.
 
 [00:48:20] Art Bell:  
 Okay. Well, you know what? We're well on the way to doing that right now. So, not such a hard prediction. I mean, look at the spending we're doing. My God, it'll never withstand another 30 years at this rate.
@@ -2023,7 +2023,7 @@ Ah, it is hard. Yes.
 Yeah, I would have to say they're, you know, if they're that technical, technologically advanced, that I would have to say their arrogance would surpass their ability for hope anymore. Hope of a god. That's what I would have to think.
 
 [01:49:01] Art Bell:  
-So be like the Trump universe.
+So it'd be like the Trump universe.
 
 [01:49:04] Caller 25 (Bob):  
 And there you go.
