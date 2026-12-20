@@ -252,7 +252,7 @@ Yes, "perfectly possessed," I believe was a phrase he used.
 Yeah, well, according to this author of They Sold Their Souls for Rock n Roll, many of the name brand rock and roll celebs have done that. But I thought that would make for some very interesting interviews in the future.
 
 [00:27:24] Art Bell:  
-Well, it might, and I'd be glad to look into it. Sold their souls for rock and roll, huh? I kind of miss the way rock was. I even miss disco a little bit. I wonder if anybody else out. A lot of people will not admit it, but there's a lot of good music that actually came out of disco. But then again, I was always a kind of a rhythm person. Daniel in Portland, Oregon, you've achieved air. Hi.
+Well, it might, and I'd be glad to look into it. Sold their souls for rock and roll, huh? I kind of miss the way rock was. I even miss disco a little bit. I wonder if anybody else out. A lot of people will not admit it, but there's a lot of good music that actually came out of disco. But then again, I was always a kind of a rhythm person. Daniel in Portland, Oregon, you've achieved the air. Hi.
 
 [00:27:53] Caller 6 (Daniel):  
 Hi, Art. I called tonight. I wanted to know why you guys aren't doing a earth healing session, love session.

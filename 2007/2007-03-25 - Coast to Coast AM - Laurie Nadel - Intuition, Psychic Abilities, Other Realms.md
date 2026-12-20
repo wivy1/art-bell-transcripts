@@ -893,7 +893,7 @@ How about that?
 Fantastic.
 
 [01:58:25] Art Bell:  
-All right. When we get back, Doctor Laurie Nadel will indeed begin to answer your questions, and I know you too have many of them. So, knowing the portals or listening carefully for those numbers when we come back will give you that opportunity. My guest is Dr. Laurie Nadel, and it's your opportunity to ask her questions. And we've covered one heck of a lot of territories, so I'm sure you've got a few. Her book is Dr. Laurie Nadel's Sixth Sense: Unlocking Your Ultimate Mind Power. It certainly does exist. It's the unlocking part of it that is the big question for me, anyway. So, anyway, we have covered a lot of ground, and if you have questions, they're coming up next. Doctor, very quickly before we go to the phone, I know you have a doctorate in clinical hypnotherapy. Have you done a lot of work in that field?
+All right. When we get back, Doctor Laurie Nadel will indeed begin to answer your questions, and I know you too have many of them. So, knowing the portals or listening carefully for those numbers when we come back will give you that opportunity. My guest is Dr. Laurie Nadel, and it's your opportunity to ask her questions. And we've covered one heck of a lot of territory, so I'm sure you've got a few. Her book is Dr. Laurie Nadel's Sixth Sense: Unlocking Your Ultimate Mind Power. It certainly does exist. It's the unlocking part of it that is the big question for me, anyway. So, anyway, we have covered a lot of ground, and if you have questions, they're coming up next. Doctor, very quickly before we go to the phone, I know you have a doctorate in clinical hypnotherapy. Have you done a lot of work in that field?
 
 [01:59:23] Laurie Nadel:  
 Yes, I have since 1991.

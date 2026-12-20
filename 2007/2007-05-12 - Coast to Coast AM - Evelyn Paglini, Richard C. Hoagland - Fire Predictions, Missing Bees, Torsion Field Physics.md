@@ -1797,7 +1797,7 @@ I'm noticing down here in Merced that the bees. Now, I've always thought that th
 Well, that's a big change, and yeah, that's one possibility. Up to and including a physical flip of the pole. I mean, that's the worst case scenario that the physics actually. Do you remember torsion physics? If you start looking at the details, it's also about inertia. It's the key to anti gravity, workable anti gravity. In fact, one of the leading theorists, a guy named Gennady Shipov, who is a good colleague and friend of Tim Ventura, who runs the American Anti Gravity website, actually has a gadget, Art, which is a space drive, which actually produces unidirectional force through spinning motion of masses in this gadget, based on the Kozyrev original experiments. And one of my fond hopes is that I can prevail upon you to put me in touch with Bob Bigelow, and we put one of these gadgets in his inflatable Genesis space modules, and we turn it on, and we watch a non-rocket propulsion system based on torsion field physics radically change the future of space travel. Interested?
 
 [02:34:43] Art Bell:  
-Perhaps so. I'm not. I'm sure you'd be concerned about what that might do to the spacecraft.
+Perhaps so. I'm sure you'd be concerned about what that might do to the spacecraft.
 
 [02:34:49] Richard C. Hoagland:  
 Well, it would change the orbit, so obviously you wouldn't want to keep it on. But the perfect-I mean, he's got what 20 cameras and stuff like that.

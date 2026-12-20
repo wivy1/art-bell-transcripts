@@ -89,7 +89,13 @@ Right.
 I've always felt that way, and I always close closets.
 
 [00:10:30] Brad Steiger:  
-Now I do too. Because you? Because of that? Because I know? I think it's a symbol, and I think when you lie there and see that it's an open door, you can't really see what's in it. Right. I think it's like a symbol of the doorway to the unknown. Maybe that's it. Maybe that's what has become to me.
+Now I do too. Because you? Because of that? Because I know? I think it's a symbol, and I think when you lie there and see that it's an open door, you can't really see what's in it. Right. I think it's like a symbol of the doorway to the unknown. Maybe that's it.
+
+[00:10:50] Art Bell:  
+Maybe that's it.
+
+[00:10:51] Brad Steiger:  
+I think that's what it's become to me.
 
 [00:10:52] Art Bell:  
 But you actually saw something there.

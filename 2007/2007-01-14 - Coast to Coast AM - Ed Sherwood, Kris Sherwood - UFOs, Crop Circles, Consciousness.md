@@ -1504,7 +1504,7 @@ Yes, Art.
 Yes, sir.
 
 [02:30:34] Caller 25 (Larry):  
-First time ever talk with you, and sure glad got the chance to. And I've been studying astronomy since what the '50s, and seeing my share of UFOs, but that's not the question I want to ask. Mars-that fascinates me, of course. And I, this is my theory. It's just a theory. Me and this other guy. I think there's life in the caverns of Mars. I think there's-that's where the life's going to be found. I think it's going to be found, and there's going to be water underneath there because the surface, of course, is very hostile.
+First time I ever talk with you. I'm sure glad I got the chance to. And I've been studying astronomy since what the '50s, and seeing my share of UFOs, but that's not the question I want to ask. Mars-that fascinates me, of course. And I, this is my theory. It's just a theory. Me and this other guy. I think there's life in the caverns of Mars. I think there's-that's where the life's going to be found. I think it's going to be found, and there's going to be water underneath there because the surface, of course, is very hostile.
 
 [02:31:10] Art Bell:  
 A lot of people agree with you. If there is going to be life on Mars, found, it's going to be found beneath the surface.

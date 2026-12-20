@@ -209,10 +209,10 @@ Hi.
 Yes, it's Kathy from Woodbridge. I haven't called you in -
 
 [00:29:51] Art Bell:  
-Oh my God, Kathy! How you doing? Still alive?
+Oh my God, Kathy! How are you doing?
 
 [00:29:55] Caller 8 (Kathy):  
-I'm okay. Art, you and I get along about 99% of the time, but on one of the worst things that happened to this country, that's changed it. That's made it the most important topic to talk about almost 24/7. Nine eleven. Even though you don't like politics, Art, politics is what has made this world a dangerous place. And 9/11 is all politics. And even though you don't want to talk about it,
+I'm still alive. I'm okay, Art. You and I get along about 99% of the time, but on one of the worst things that happened to this country, that's changed it. That's made it the most important topic to talk about almost 24/7. Nine eleven. Even though you don't like politics, Art, politics is what has made this world a dangerous place. And 9/11 is all politics. And even though you don't want to talk about it,
 
 [00:30:21] Art Bell:  
 No, I'll talk about it.

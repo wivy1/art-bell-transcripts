@@ -635,10 +635,10 @@ And we had the meditators send intention in a zigzag effect. You know, ten minut
 Now, again, let me understand the the algae, the person, they were all stressed in one way or the other, and and so they gave off more of this measurable light.
 
 [00:52:06] Lynne McTaggart:  
-Exactly, and our intention was to lower it to
+Exactly, and our intention was to lower it.
 
 [00:52:10] Art Bell:  
-Lower it. In other words, to to calm the plants or people.
+To lower it. In other words, to to calm the plants or people.
 
 [00:52:15] Lynne McTaggart:  
 Exactly, exactly. Now, I have to say, Popp was very, very, very skeptical that this was going to work. He kept saying to me, "Listen, Lynne, this is a little bit strange," and so we did our intention. And as I say, they didn't know when we were sending it. And afterward, when he did all his calculations, and remember, his equipment can count it photon by photon, he found that there was a significant effect on all four targets. And he was he was blown away. And in fact, one of his scientists, who's been studying the effect of a healer in a room doing healing, found that it was a very similar effect in what happened to the light. That the light had changed in these all of these living things very similarly to the light, the kind of change that occurs when a healer is sending healing.

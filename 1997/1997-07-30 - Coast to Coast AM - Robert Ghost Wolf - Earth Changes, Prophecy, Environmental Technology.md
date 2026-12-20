@@ -489,7 +489,7 @@ Huh? All right. Maybe I could just tell them where they can contact us on that.
 Oh, you can. You ought to know that we've got a link up, of course, from my website to yours.
 
 [01:35:43] Robert Ghost Wolf:  
-Okay, so then they can just go right to the Wolf Light site.
+Okay, so then they can just go right to the Wolf Lodge site.
 
 [01:35:45] Art Bell:  
 Yep, right from your site. They can.
@@ -501,7 +501,7 @@ They can call us at five zero nine. Wait a minute. Five zero nine four six five 
 What is the name of your manuscript?
 
 [01:35:58] Robert Ghost Wolf:  
-And it's called " Last Cry: Native American Prophecies, Tales of the End Times. It's quite extensive. It has many, many of the Native American prophecies, both contemporary and historical.
+And it's called "Last Cry: Native American Prophecies, Tales of the End Times." It's quite extensive. It has many, many of the Native American prophecies, both contemporary and historical.
 
 [01:36:13] Art Bell:  
 And you put those together by hand.

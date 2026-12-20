@@ -662,7 +662,13 @@ That's right.
 So as we go there, what we see is that Regulus and Venus are perfectly aligned. It's if you were looking at them, if you were standing on the Earth and you were looking up at them, and we looked at the angle of 51.2 centimeters, two centimeters, which would be the same angle as the Great Pyramids. And as we, if you were looking up at the stars, you were two legged standing on the Earth. What you would see is one gigantic star because you would see both stars together.
 
 [01:12:57] Art Bell:  
-And its brightness, as compared to say Venus now, which is incredibly bright anyway, it'd be many many many times brighter, many magnitudes brighter,
+And its brightness, as compared to, say, Venus now, which is incredibly bright anyway?
+
+[01:13:02] Robert Ghost Wolf:  
+It'd be many, many, many times brighter.
+
+[01:13:03] Art Bell:  
+Many magnitudes brighter?
 
 [01:13:05] Robert Ghost Wolf:  
 Many, many, maybe like five, ten times brighter because you're seeing the reflection of both stars, especially as they're merging. Right. Okay. Because we said, well, I know that there's theories that this was a UFO, but if it was a UFO, then how could the wise men have known months before and traveled by camel and donkey and everything else to get to this point?

@@ -506,7 +506,7 @@ You know, I think we might in places like libraries, and they certainly are bann
 I've always had high doubts about that.
 
 [00:53:48] Bart Kosko:  
-I do too, but I understand they don't want to take any chances with that. And beyond that, Art, it's just hard to believe that that could happen. For example, California is about to implement a law that Governor Schwarzenegger signed that said you can still have speak on a cell phone a car, but you have to have both hands on the wheel. And some cities have, in places, have experimented with banning cell phones. But I don't think those politicians stay in office very long.
+Yeah, I do too, but I understand they don't want to take any chances with that. And beyond that, Art, it's just hard to believe that that could happen. For example, California is about to implement a law that Governor Schwarzenegger signed that said you can still have speak on a cell phone a car, but you have to have both hands on the wheel. And some cities have, in places, have experimented with banning cell phones. But I don't think those politicians stay in office very long.
 
 [00:54:16] Art Bell:  
 Well, I have other complaints. You're a bright guy, Bart. Cell phone technology, in my estimation, while on the one hand has progressed, it has regressed. In other words, we've gone from the relatively good analog connections we had, correct, fairly good analog connections. They could be, could have been better, to really lousy, narrow, digital. I don't even, I barely recognize the voice on the other end, kind of connections, and I'm waiting for the first company to come along and actually increase bandwidth on cell phones and provide a really good, old-fashioned, honest-to-God connection.

@@ -2101,9 +2101,12 @@ In a dream, okay. Well, he's certainly surging away, isn't he?
 Oh, he is.
 
 [01:55:09] Art Bell:  
-And almost amazingly so. So that's an interesting prediction. Mike Huckabee, next president. Yes. Recorded as number 39. Thank you, sir.
+And almost amazingly so. So that's an interesting prediction. Mike Huckabee, next president. Yes. Recorded as number 39.
 
-[01:55:21] Caller 40 (Charles):  
+[01:55:20] Caller 40 (Charles):  
+Thank you, sir.
+
+[01:55:21] Art Bell:  
 You're very welcome.
 
 [01:55:22] Art Bell:  

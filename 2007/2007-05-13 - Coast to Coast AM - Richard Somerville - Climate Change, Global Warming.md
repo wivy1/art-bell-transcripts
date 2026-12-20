@@ -651,7 +651,7 @@ I'm sorry personally that this issue has become politically polarized in this co
 All right. What about the other side, Michael Crichton's State of Fear? I read that also.
 
 [01:28:03] Richard Somerville:  
-Yeah, Michael Crichton's a highly successful thriller writer, science fiction writer. I've debated him. He's clueless about climate science, and I think that that book does a great disservice. It promotes that fact. The footnotes in the book, whereas in fact they are full of inaccuracies, distortions, cherry picked evidence, and claims that have long ago been disproved. So I'm very sad that somebody of Michael Crichton's stature and celebrity, who has a great following and is a huge commercially successful, popular author, has chosen to go down that path.
+Yeah, Michael Crichton's a highly successful thriller writer, science fiction writer. I've debated him. He's clueless about climate science, and I think that that book does a great disservice. It promotes as fact the footnotes in the book, whereas in fact they are full of inaccuracies, distortions, cherry picked evidence, and claims that have long ago been disproved. So I'm very sad that somebody of Michael Crichton's stature and celebrity, who has a great following and is a huge commercially successful, popular author, has chosen to go down that path.
 
 [01:28:37] Art Bell:  
 I was very surprised by it. Very surprised by it. I was extremely surprised by it. I really liked most of everything Michael Crichton has done, and that one kind of stopped me cold.

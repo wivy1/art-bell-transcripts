@@ -2041,8 +2041,20 @@ Okay, it's the Creole Hotel. All right. Okay. Anyways, they have a treat here, a
 [02:33:44] Art Bell:  
 There's a lot of them.
 
+[02:33:45] Caller 5:  
+Remember those, sir?
+
+[02:33:46] Art Bell:  
+No problem.
+
+[02:33:47] Caller 5:  
+So anyways, the lights are going on and off, on and off.
+
+[02:34:09] Caller 5:  
+Everything stopped immediately.
+
 [02:34:31] Caller 5:  
-Go. I want another room now. True story.
+And so I go, "I want another room now." True story.
 
 [02:34:35] Art Bell:  
 Yeah, I appreciate it, especially all the way from Korea. Okay,
