@@ -80,7 +80,7 @@ I just want to call and ask. Well, by the way, I hope you and your wife had a wo
 'Twas jolly indeed.
 
 [00:16:40] Caller 2 (Stephen):  
-And happy New Year to you, sir. Just, I was just wondering, since you're a techno freak, did you visit the Las Vegas Consumer Electronics Show?
+And happy New Year to you, sir. I was just wondering, since you're a techno freak, did you visit the Las Vegas Consumer Electronics Show?
 
 [00:16:49] Art Bell:  
 No, no, no, no. I have many friends who are there at the show now, and I'm expecting visitors on Monday if the 45-mile-an-hour winds and driving rain doesn't keep them away. Otherwise, I'm expecting to see them on Monday. I have a very bad back, and I love going to those shows. But you know what they are? If you've ever -
@@ -452,7 +452,7 @@ Most of South Alabama, parts of Florida around Pensacola and Milton.
 Right.
 
 [00:39:52] Caller 10 (Sandy):  
-That's all being affected, and they were just saying that the it was moved by next planting season to the Midwest.
+That's all being affected, and they were just saying that it was moved by next planting season to the Midwest.
 
 [00:40:02] Art Bell:  
 All right, thank you very much. Now there's something to be concerned about when you begin to hear about mold or new blight of some sort that's affecting a major crop that we grow here in the U.S. You want to pay attention to that. Haven't heard that one in the headlines, but there she was. West of the Rockies, You're on the air. Hello.
@@ -684,7 +684,7 @@ Wanna take a ride? To talk with Art Bell, call the Wildcard line at area code 77
 Well, heck, folks, the ride is half the fun. People keep saying, "Are we there yet?" Well, the ride is half the fun, and the ride is what you're on right now. Good morning. I'm Art Bell. My guest is Professor Michio Kaku, who is one of our nation's premier theoretical physicists, and the big, broad smile I have is still there to hear what all of you have said to me, and then to hear this coming from the professor. I don't know. There's just too many parallels. Wicket from Minnesota writes, "Yes, shadow matter, shadow people, parallel universes, upper and lower planes that someday we're going to be able to travel to." More from the psychic, spiritual world: "I've done it. I know." Or John: "I myself sit at my computer at night, and every now and then I see these shadow beings out of the corner of my eye." I know eyes out there are rolling, and it goes on and on. "Yup, I see shadow mice when I'm sitting in front of the computer, and I'm glad I'm not losing my mind." Well, Kathy, I can't guarantee that, but you never know. And people just go on and on. I get these computer messages, Tom, Johnson City, New York. "Art, you just described me. I've been seeing shadows. Spend an awful lot of time at the computer." So it's just you know waves of agreement with that out there, and me too. I don't think it's so strange to imagine that what, for example, the Hopi have been saying, what others have been saying, things that we regard as lore and the metaphysical things that people have seen that are inexplicable. If what Professor Kaku is saying right now, then maybe they're not so inexplicable. Maybe there will be a meeting of science and the metaphysical. What do you think?
 
 [01:09:45] Art Bell:  
-Okay, so gravity, if I'm correct, I think I am, is a function of mass, right? Gravity is mass, or it comes from mass. You have mass, you have gravity, and so what Dr. Kaku is saying, I think, is that we're detecting the gravity, which means something is there, but doggone it, we can't see it. But the fact that there's gravity there indicates that there's mass there. So that means there probably is another universe there, Dr. Kaku. If we tried to imagine what the nature of this universe might be like, is that so impossible as to not even be worth a try, or can you make guesses as - at what it might be like?
+Okay, so gravity, if I'm correct, I think I am, is a function of mass, right? Gravity is mass, or it comes from mass. You have mass, you have gravity, and so what Dr. Kaku is saying, I think, is that we're detecting the gravity, which means something is there, but doggone it, we can't see it. But the fact that there's gravity there indicates that there's mass there. So that means there probably is another universe there, Dr. Kaku. If we tried to imagine what the nature of this universe might be like, is that so impossible as to not even be worth a try, or can you make guesses at what it might be like?
 
 [01:10:28] Michio Kaku:  
 Well, this is a very active area of theoretical physics. We physicists create universes with our equations, and each universe we think could be a well-defined parallel universe. String theory predicts millions of different kinds of universes, and we think that our universe is one of the universes predicted by string theory. Millions, billions of universes can be found within string theory.
@@ -1167,7 +1167,7 @@ Well, when you look at present environmental trends, are you encouraged or disco
 I think it's going to get worse before it gets better. I think it's going to take a major shock. I think it's going to take a major, major shock before politicians get off their butt and do something. We're talking about major storms that are going to inundate cities because of the rising of the sea level, the warming of the water to create hurricanes. We're going to see the disruption of the seasons, so that again farmers are going to complain that their crops are devastated. We'll see dust bowls forming. We'll see mosquitoes rising north, carrying malaria. It's going to take a major catastrophe before the politicians do anything, and that's human nature. Unfortunately, humans don't do anything until they have to. But I think that's what's going to happen. Basically, nothing will happen until some catastrophe happens that threatens the breadbasket of the nations, swamps cities, inundates whole nations, and creates unmitigated havoc.
 
 [01:41:42] Art Bell:  
-Can you imagine what sort of event it, or the magnitude of the event it would take to actually do that?
+Can you imagine what sort of event, or the magnitude of the event it would take to actually do that?
 
 [01:41:50] Michio Kaku:  
 Well, for example, a nor'easter almost paralyzed all of New York City where I live, putting water into the subway system.
@@ -1346,7 +1346,7 @@ And when that happened, then the rich people clamored to have a sewer system. We
 Well, at present rates of increased emissions and global warming - attendant global warming - anybody want to - Would you take a guess, or do you know anybody who would take a guess about where the breaking point would begin to be, where we might have an event of the proportion you're talking about?
 
 [02:00:44] Michio Kaku:  
-Well, I think Florida, with all the hurricanes, was a wake-up call. Not in the sense that it was directly related to the greenhouse effect. It could have been a fluctuation, but we are going to have more monster storms like this. And you know, these people vote, and they're going to say, "I can't get insurance. My beachfront property, you know, no one wants to buy it. My nest egg for retirement just evaporated, and no one's doing anything about it." And just remember, the hurricanes get their power from warm water.
+Well, I think Florida, with all the hurricanes, was a wake-up call. Not in the sense that it was directly related to the greenhouse effect. It could have been a fluctuation, but we are going to have more monster storms like this. And you know, these people vote, and they're going to say, "I can't get insurance. My beachfront property, you know, no one wants to buy it. My nest egg for retirement just evaporated, and no one's doing anything about it." And just remember that hurricanes get their power from warm water.
 
 [02:01:16] Art Bell:  
 Sure.
@@ -1619,7 +1619,7 @@ It does look like a bell-shaped curve, and we're at the top of the bell. Now, wh
 Well, the critics say, "Oh, nonsense! It is the horn of plenty for oil, and it will always be there." And what is this baloney that we're going to run out of oil? Never.
 
 [02:25:41] Michio Kaku:  
-Well, we'll always have oil because we'll always find oil with new finds. But the rate at which we find oil is decreasing now. I repeat, the rate at which we find new oil supplies is decreasing, and the total production is a bell-shaped curve, and we're at the top of the bell-shaped curve. Now, who knows what's going to happen in the next decade? But it's ominous, just like it was back in the '60s when Hubbert first predicted this for U.S. production. Now, world production is undergoing the same transition that the U.S. went through back in the 1960s, and that gives you pause because it could cause a major economic disruption of our economy unless we begin the transition slowly now to a economy free of carbon. It's a warning, basically.
+Well, we'll always have oil because we'll always find oil with new finds. But the rate at which we find oil is decreasing now. I repeat, the rate at which we find new oil supplies is decreasing, and the total production is a bell-shaped curve, and we're at the top of the bell-shaped curve. Now, who knows what's going to happen in the next decade? But it's ominous, just like it was back in the '60s when Hubbert first predicted this for U.S. production. Now, world production is undergoing the same transition that the U.S. went through back in the 1960s, and that gives you pause because it could cause a major economic disruption of our economy unless we begin the transition slowly now to an economy free of carbon. It's a warning, basically.
 
 [02:26:29] Art Bell:  
 Yes. Wildcard line, you're on the air with Professor Kaku. Good morning.
@@ -1697,7 +1697,7 @@ All right, Professor, hold it right there. We're at the bottom of the hour with 
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [02:34:08] Art Bell:  
-You're on tour this morning with one of the greats, Dr. Michio Kaku, who is one of the world's greatest theoretical physicists and latest ideas - one to really contemplate. Actually, if you are a really avid reader, I would suggest you go grab his new book. But a week, but a week, this book has been around or will be. Parallel Worlds. Everything we've been talking about this morning. Parallel Worlds: A Journey Through Creation, Higher Dimensions, and the Future of the Cosmos. A pretty big stuff, actually, huh? In a moment, we resume. Don't touch that dial. Professor Kaku, isn't this holographic scenario going to be utterly disagreeable for most people, unless, unless, unless it's the old man with the beard that pushed the play button?
+You're on tour this morning with one of the greats, Dr. Michio Kaku, who is one of the world's greatest theoretical physicists and latest ideas - one to really contemplate. Actually, if you are a really avid reader, I would suggest you go grab his new book. But a week, but a week, this book has been around or will be. Parallel Worlds. Everything we've been talking about this morning. Parallel Worlds: A Journey Through Creation, Higher Dimensions, and the Future of the Cosmos. Pretty big stuff, actually, huh? In a moment, we resume. Don't touch that dial. Professor Kaku, isn't this holographic scenario going to be utterly disagreeable for most people, unless, unless, unless it's the old man with the beard that pushed the play button?
 
 [02:35:26] Michio Kaku:  
 Yes, some people may find it hard to believe that the movie The Matrix could have anything to do with the world of theoretical physics. But yes, we physicists realize that black holes are holograms. String theory has given added credibility to this. You can actually calculate the information of a black hole, and sure enough, it's proportional to its surface area. It's proportional to a sphere, and it's finite. There's a finite amount of information you can cram into a black hole, which means that in principle you can digitalize reality.
@@ -1724,7 +1724,7 @@ This week.
 It's this week. All right.
 
 [02:37:08] Michio Kaku:  
-The book is coming out this week. If you're at the bookstore, you'll be some of the first to get a copy of my book. I'm on a book tour right now. I'm in the Bay Area, speaking in Los Altos and Palo Alto in San Francisco, and then I'll be heading on to Chicago later this week and Washington D.C. next week.
+The book is coming out this week. If you're at the bookstore, you'll be some of the first to get a copy of my book. I'm on a book tour right now. I'm in the Bay Area, speaking in Los Altos and Palo Alto and San Francisco, and then I'll be heading on to Chicago later this week and Washington D.C. next week.
 
 [02:37:25] Art Bell:  
 Is there a lot of people there in the Bay Area? Is there any place people in the Bay Area and its surroundings, can go to get the times, dates, and all the rest of that?
@@ -1805,7 +1805,7 @@ Oh well, a quantum computer is computer that is made out of individual atoms, an
 Thank God.
 
 [02:41:09] Michio Kaku:  
-However, real quantum computers, we think, will be developed perhaps in the next several decades. The first one was developed a few years ago, but full quantum computing won't come for a few more decades, and that will replace the silicon computer when it takes place. So I think the mind is a neural network, but it does exist in this quantum universe, where conceivably in one universe you're dead, and in other verse, another universe you're alive. So in some sense, your loved ones in another universe are still alive.
+However, real quantum computers, we think, will be developed perhaps in the next several decades. The first one was developed a few years ago, but full quantum computing won't come for a few more decades, and that will replace the silicon computer when it takes place. So I think the mind is a neural network, but it does exist in this quantum universe, where conceivably in one universe you're dead, and in another universe you're alive. So in some sense, your loved ones in another universe are still alive.
 
 [02:41:42] Caller 15 (Sheldon):  
 Excellent.
@@ -1841,7 +1841,7 @@ Perhaps 100%?
 I think 100%. I bet the house on it.
 
 [02:42:33] Art Bell:  
-Well, I guess in a way you might be. You might be. I mean, well, I mean, if you look at string theory, it almost, with the alternate universes, it almost demands it.
+Well, I guess in a way you might be. You might be. Well, I mean, if you look at string theory, it almost, with the alternate universes, it almost demands it.
 
 [02:42:45] Michio Kaku:  
 That's right. You know, you can count the number of stars in the visible universe. There are a hundred billion stars in our galaxy.
@@ -1871,7 +1871,7 @@ Yes, Jeffrey.
 Because I have so immense differences with Dr. Kaku, it wouldn't be enough time to go through them. But I'll say it very simply. Because I accept the supremacy of the law of identity, that which is, is what it is. I cannot have a - I have a lot of problems with string hypothesis because it hasn't been proven objectively by experiment or observations in physical reality.
 
 [02:44:10] Art Bell:  
-All right. Well, what about LISA? I mean, is - do you consider that a good chance for proof?
+All right. Well, what about LISA? I mean, do you consider that a good chance for proof?
 
 [02:44:15] Caller 17 (Jeffrey):  
 That's only one of many things that has to take place. To give you an example of the differences, when I look at a cycloplex, which you call a black hole, what I find is that it's a dark star with a gravitational field being strong enough to prevent light from escaping, rather than some kind of a hologram, which leads me to poly universes, which I can't even detect. And as far as I'm concerned, the only universe we've got right now is the universe we're living in.
@@ -1889,7 +1889,7 @@ It sure has.
 And the Chandra X-ray telescope in one sector of the universe has registered millions of black holes in outer space.
 
 [02:45:07] Art Bell:  
-By the way, Dr. Kaku, can you make any case for a manned mission to save Hubble? Is that something we should be doing in your estimation, or is it - have we gleaned as much information as we can reasonably get from Hubble? Is it not worth the trouble? What do you think?
+By the way, Dr. Kaku, can you make any case for a manned mission to save Hubble? Is that something we should be doing in your estimation, or have we gleaned as much information as we can reasonably get from Hubble? Is it not worth the trouble? What do you think?
 
 [02:45:26] Michio Kaku:  
 I think it's definitely worth the trouble. We have telescopes coming online now on the Earth that rival the accuracy of the Hubble Space Telescope.
@@ -1997,7 +1997,7 @@ Good morning. How are you today?
 Ah, fine, sir. Where are you?
 
 [02:50:32] Caller 19 (Dave):  
-My name is Dave. I'm calling from Toronto, Ontario, and I have to tell you, being able to get through and listen to your show today has been an amazing blessing for me. First of all, when you said Canada is going to be a great place to live, you know what? That kind of worked for me a little bit. I've been living here for 30 years and kind of sick of these winters, to tell you the truth. But on another note, I was just wanted to ask Dr. Kaku if, well, to introduce the subject, I believe I was on the receiving end of light coming through a wormhole. That is to say that I saw what I ended up researching to be a galaxy. And it was about the size of a quarter at arm's reach. Kind of a long, complicated story, but to cut to the gist of it, if wormholes were something that are standard in our universe, swirling around us all the time, if we were looking down or looking, sorry, up into a wormhole, would we be able to recognize the space that we see through the wormhole as space as a local space?
+My name is Dave. I'm calling from Toronto, Ontario, and I have to tell you, being able to get through and listen to your show today has been an amazing blessing for me. First of all, when you said Canada is going to be a great place to live, you know what? That kind of worked for me a little bit. I've been living here for 30 years and kind of sick of these winters, to tell you the truth. But on another note, I just wanted to ask Dr. Kaku if, well, to introduce the subject, I believe I was on the receiving end of light coming through a wormhole. That is to say that I saw what I ended up researching to be a galaxy. And it was about the size of a quarter at arm's reach. Kind of a long, complicated story, but to cut to the gist of it, if wormholes were something that are standard in our universe, swirling around us all the time, if we were looking down or looking, sorry, up into a wormhole, would we be able to recognize the space that we see through the wormhole as space as a local space?
 
 [02:51:36] Art Bell:  
 All right, but hold it right there, and let's get the answer. We're way short on time, Doctor.
