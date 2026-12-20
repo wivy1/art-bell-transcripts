@@ -1277,7 +1277,7 @@ All right, here's a very interesting question. Dave from the Bay Area asks, I ca
 Okay, certain emotions are not that hard to program into a computer. Those people who watch Star Trek know that Data is the robot that wants to be human, just like the Tin Man in The Wizard of Oz.
 
 [02:28:47] Art Bell:  
-And has the biggest problem with jokes and humor.
+And it has the biggest problem with jokes and humor.
 
 [02:28:49] Michio Kaku:  
 That's right. So certain kinds of emotions are actually rather easy to put into a computer. They're not that hard. Anger, for example, or embarrassment. However, humor is difficult because humor depends on the unexpected, the punchline, and the unexpected depends upon what you already know. Right. And that's why humor is difficult to program into a computer. However, scientists do know that humor has a definite purpose. Okay, for example, a dirty humor. The reason why dirty jokes are important is because it defines what is forbidden and what is known. And for a young teenager going through puberty, they don't know the conventions of dating and sexuality. They don't know those conventions, and so they're the first people who like a dirty humor, because that allows them to explore the limits of what is acceptable and what is not acceptable. And that's why dirty jokes are funny because we have an unexpected punchline that tells us the limits of what is acceptable behavior and what is not acceptable behavior.
@@ -1310,7 +1310,7 @@ I'm in Buffalo, New York.
 Buffalo. Okay.
 
 [02:30:39] Caller 5:  
-Very glad to have gotten through. Dr. Kaku, fantastic book. You've been talking about AI the last few minutes, and you brought up the notion of what would happen if self-aware machines turn their gaze on us and look dispassionately, without emotion, utterly logical.
+I'm very glad to have gotten through. Dr. Kaku, fantastic book. You've been talking about AI the last few minutes, and you brought up the notion of what would happen if self-aware machines turn their gaze on us and look dispassionately, without emotion, utterly logical.
 
 [02:30:58] Art Bell:  
 Saw us languishing, or worse yet, destroying ourselves as a Type Zero civilization.

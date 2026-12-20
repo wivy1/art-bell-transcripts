@@ -283,6 +283,9 @@ Which is, you know, of course, you know, you talk when you think of Satanism and
 [00:49:18] Art Bell:  
 So my frontal lobe started smoking.
 
+[00:49:20] Art Bell:  
+That's exactly it.
+
 [00:49:21] Neil Slade:  
 That's exactly it. And like in the same way that an X-ray is kind of fuzzy. Do you ever look at an X-ray picture? They're not perfectly clear. The image produced and the radiation from your frontal lobes is not, you know, it's not a really perfectly sharp image. It's more like heat radiation, electromagnetic radiation. And when I saw your picture, I mean, you know, it. I didn't even have to think about what it was. It was just, you know, click, and then I said, "Oh, there it was. This is what it is."
 

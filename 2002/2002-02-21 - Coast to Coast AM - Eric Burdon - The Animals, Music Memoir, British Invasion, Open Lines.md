@@ -1364,7 +1364,7 @@ I don't think so. I don't think he even was aware of what basic, you know, Marx,
 You had to be tough to be in that part of Liverpool.
 
 [01:43:59] Eric Burdon:  
-Absolutely, absolutely. But you know, that's part of partly what the drug culture did. It changed a lot of people. It turned a lot of people instantly into the desire for peace. And I think that the greatest thing that rock and roll music aspired to was the period during the mid-'60s through to the mid-'70s where it became an international peace movement and was accepted as such throughout the world. And never gotten back to that.
+Absolutely, absolutely. But you know, that's part of partly what the drug culture did. It changed a lot of people. It turned a lot of people instantly into the desire for peace. And I think that the greatest thing that rock and roll music aspired to was the period during the mid-'60s through to the mid-'70s where it became an international peace movement and was accepted as such throughout the world. And it's never gotten back to that.
 
 [01:44:34] Art Bell:  
 But it was the words of what he sang. We're at the bottom of the hour. It was the words of what he sang that made people think that. Maybe they just took it the wrong way. But you know, if you listen carefully,

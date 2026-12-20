@@ -1475,7 +1475,7 @@ That's what I tell people. Before the year 2000, there's going to be tremendous 
 Well, that's up to us.
 
 [01:46:59] Dolores Cannon:  
-Up to us. It's all in our hands.
+It's up to us. It's all in our hands.
 
 [01:47:00] Art Bell:  
 First time caller line. Not a lot of time left. You're on the air with Dolores Cannon.

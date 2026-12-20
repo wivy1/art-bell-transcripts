@@ -1748,7 +1748,7 @@ Thank you so much, Art, for the program.
 All right, you betcha. Take care. All right, we are at the bottom of the hour, so we will break. Hi, turn your radio off, please.
 
 [02:08:52] Caller 8:  
-I am turning it off right now.
+I am turning it off right now, sir.
 
 [02:08:54] Art Bell:  
 Okay.
