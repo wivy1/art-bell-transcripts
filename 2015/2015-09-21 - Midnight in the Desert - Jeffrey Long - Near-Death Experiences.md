@@ -490,7 +490,7 @@ Well, you know, don't forget these types of dramatic life changes are, and that'
 All right, I have more questions, but I have hogged you, and a lot of people want to talk to you. So, if you wouldn't mind, we're going to take some calls. And here we go.
 
 [01:19:08] Jeffrey Long:  
-Dive right in, Art.
+Let's dive right in, Art.
 
 [01:19:09] Art Bell:  
 All right, here we go. The water in Toronto, Canada. Hello.

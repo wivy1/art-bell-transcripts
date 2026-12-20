@@ -265,7 +265,7 @@ You never heard from him since then.
 No, sir.
 
 [00:25:31] Caller 5 (Ryan):  
-Okay, I'll send that.
+Okay, I'll send that in.
 
 [00:25:33] Art Bell:  
 But I'm totally open to it. If anybody to do with that or any other case wants to get a hold of me, hey, we'll talk. No problem. I'm open for anything. You all should know that by now. Anything at all. Hello there. You're on the air. This is Dark Matter.

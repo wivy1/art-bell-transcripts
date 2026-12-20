@@ -1739,7 +1739,7 @@ Yeah, I don't know. I was just well.
 Let's try this. Are you a furry?
 
 [02:41:09] Caller 13 (Patrick):  
-Well, well, I don't.
+Well, well, I don't know.
 
 [02:41:12] Art Bell:  
 Come on, let's hear it.

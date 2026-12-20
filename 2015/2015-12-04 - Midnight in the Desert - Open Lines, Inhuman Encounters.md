@@ -187,7 +187,7 @@ We are calling from Pahoa, Hawaii.
 From Hawaii.
 
 [00:21:42] Caller 2 (Aisa):  
-Love your show.
+We love your show.
 
 [00:21:43] Art Bell:  
 Thank you.

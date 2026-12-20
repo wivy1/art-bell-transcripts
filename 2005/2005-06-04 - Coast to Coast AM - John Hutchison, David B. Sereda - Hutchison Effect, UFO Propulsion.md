@@ -1469,7 +1469,7 @@ And I actually had to phone my doctor, and he said, "Well, knowing what you're d
 Huh.
 
 [02:04:40] John Hutchison:  
-Quite disturbing. I could move around okay, but gee, I mean, it was quite disconcerting. And then after about a week or so, that it disappeared.
+It was quite disturbing. I could move around okay, but gee, I mean, it was quite disconcerting. And then after about a week or so, that it disappeared.
 
 [02:04:49] Art Bell:  
 Very unusual.

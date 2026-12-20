@@ -1558,7 +1558,7 @@ Well, thank you, and I just wanted to let everyone know out there that they're t
 Oh, gosh. Well, enjoy her.
 
 [02:35:43] Caller 18 (Ashley):  
-Well, thank you.
+I will. Thank you.
 
 [02:35:44] Art Bell:  
 Okay, is there anything that we haven't covered in the interview? There's just so many people that want to talk to you, but we're coming to the end of it. Amelia, is there anything that we should have covered that we haven't?

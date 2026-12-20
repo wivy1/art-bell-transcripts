@@ -1409,7 +1409,7 @@ Actually, there are all kinds of applications possible. I suppose, for example, 
 But you know that's a little bit scary too, because what you know how many times you think something that you shouldn't be.
 
 [01:35:52] Art Bell:  
-Right. Well, I.
+Right. Well, I do.
 
 [01:35:53] Tess Gerritsen:  
 You have to have absolute control of your thoughts that way, and there's something about being able to filter those controls of your thoughts with what your hands are doing.

@@ -251,7 +251,7 @@ Don King?
 Well, does he have like these kind of flyaway feathers on the top of his head?
 
 [00:31:55] Art Bell:  
-I don't know about.
+I don't know about that.
 
 [00:31:57] Caller 3:  
 Okay, well you know what I was talking about. If you don't,
