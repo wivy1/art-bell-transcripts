@@ -763,10 +763,10 @@ Yeah, right.
 You know, we live in such a different age now, and I guess the age we live in demands proof beyond, you know, a friend told me.
 
 [01:33:32] Caller 1 (Pete):  
-Exactly. Exactly. Yeah, I do understand that. You know, I really try to you know investigate as much as I can, but you can as far as what I can find on that, anything, it's only thing I'm things I'm finding are you know internet sources and you that works, right?
+Exactly. Exactly. Yeah, I do understand that. You know, I really try to you know investigate as much as I can, but you can as far as what I can find on that, anything, it's only thing I'm things I'm finding are you know internet sources and you know how that works.
 
 [01:33:46] Art Bell:  
-I do, I do indeed. All right, well, listen, thank you very much. I the last thing in the world that I wanted to be was rude to Timothy Good because he's got in ufology quite a reputation. But we do live in a different age now, right? An age where some level of first person is required for extraordinary claims, and if not first person, then some evidence to go along with. And now the Adamski story, for example, I know there are a lot of older photographs associated with it, and the fact that Kodak examined them certainly is interesting, but again we ran into a situation where the only evidence we had was somebody's word that they had heard that Kodak had looked at them, that sort of thing. So there you have it. Utah brings Mike. Mike, welcome to Open Lines.
+Right. I do, I do indeed. All right, well, listen, thank you very much. I the last thing in the world that I wanted to be was rude to Timothy Good because he's got in ufology quite a reputation. But we do live in a different age now, right? An age where some level of first person is required for extraordinary claims, and if not first person, then some evidence to go along with. And now the Adamski story, for example, I know there are a lot of older photographs associated with it, and the fact that Kodak examined them certainly is interesting, but again we ran into a situation where the only evidence we had was somebody's word that they had heard that Kodak had looked at them, that sort of thing. So there you have it. Utah brings Mike. Mike, welcome to Open Lines.
 
 [01:34:48] Caller 2 (Mike):  
 Mega Roswells, Art.
