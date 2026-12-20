@@ -1205,7 +1205,7 @@ Uh huh. Amazing, amazing story, and sort of a movie that not that many people ha
 Hi, Debbie. How you doing? Hi, Art.
 
 [01:24:18] Debbie Anderson:  
-And well, thank you. How are you?
+I'm well, thank you. How are you?
 
 [01:24:21] Caller 7:  
 All right. Now, from everything I'm getting tonight, you do not practice black magic, right?

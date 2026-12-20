@@ -1309,13 +1309,13 @@ Well, again, something that there's a lot of theories about. But you know, it's 
 You know, in my case, I was so damn scared. I'm being honest here that I don't think I would have noticed a 10-degree temperature drop at all. All right, next, whoever that would be, looks like Omaha, Nebraska.
 
 [02:16:50] Caller 15:  
-Yes, sir. Hi, David. Can you hear me?
+Yes, Art. Hi, David. Can you hear me?
 
 [02:16:53] David Weatherly:  
 Good evening.
 
 [02:16:54] Caller 15:  
-You hear me? Okay.
+Can you hear me okay?
 
 [02:16:55] David Weatherly:  
 Yes, I can.

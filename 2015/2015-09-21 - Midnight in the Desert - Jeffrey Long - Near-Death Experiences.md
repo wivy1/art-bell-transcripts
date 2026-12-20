@@ -912,7 +912,7 @@ Hello, Art. Hello, Doctor. I know you don't have a lot of time, so I'll be quick
 Boy, yeah, that's good. I mean, the very classic thing that occurs in near-death experience statement. It is not your time. In other words, not time to leave your earthly life, and having a choice again. Common in near-death experience is a choice to leave your earthly life and go to that blissful unearthly life. So that is so typical that it's somewhat irrelevant if you had a you know a life-threatening a serious life-threatening event at that time. You can that's a good example of an experience. While you know even if it's not a near-death experience, it's still obviously profoundly meaningful and significant. So that would be what we call an NDE-like experience, and it's certainly in the same spectrum of near-death experiences, and certainly has that same degree of reality, significance, and meaning. So I certainly would mark that up as for real.
 
 [02:06:44] Art Bell:  
-Boy, I'm still stuck on a lady who was looking through her own mouth. Man, oh man! From her throat. That's Anthony. Hello, you're on the air with Doctor Long.
+Boy, I'm still stuck on a lady who was looking through her own mouth. Man, oh man! From her throat. Anthony, hello. You're on the air with Doctor Long.
 
 [02:06:55] Caller 11 (Anthony):  
 Hi, good evening, Art and Doctor Long. Thanks for taking my call. I'll make this quick because I know you don't have a lot of time. I'm curious, out of all of the NDE cases that you've experienced, have you ever had any that have reported contact with any kind of interdimensional or alien beings? And like I said, I'll take my answer off the air.
