@@ -383,10 +383,10 @@ All right, this is Tony from Las Vegas.
 Hi, Tony. Two Las Vegas calls. Interrupt. Yes.
 
 [00:29:57] Caller 6 (Tony):  
-I got a couple spine tinglers for you.
+I got a couple of spine tinglers for you.
 
 [00:30:00] Art Bell:  
-Rip.
+Let it rip.
 
 [00:30:01] Caller 6 (Tony):  
 Okay. Well, there's this park outside of St. Louis called Rockwoods.

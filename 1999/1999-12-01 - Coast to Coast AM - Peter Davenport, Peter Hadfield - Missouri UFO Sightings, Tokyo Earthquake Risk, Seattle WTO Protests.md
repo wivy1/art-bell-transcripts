@@ -798,8 +798,8 @@ I will be. I don't want to take your audience away from you, but if anyone is li
 [01:25:45] Peter Hadfield:  
 Yes, or whichever dateline you you care to pick. With all these islands that are arguing about where it should be, Tokyo is going to be one of the the first big cities to be hit. Sydney, of course, will be an hour ahead of
 
-[01:25:58] Art Bell:  
-Us.
+[01:25:58] Peter Hadfield:  
+us.
 
 [01:25:59] Peter Hadfield:  
 But then Tokyo will be next, and it'll be very interesting to see, you know, what happens here. I'll tell you one thing, Art. I don't know. You know, people have the impression this is a very technologically advanced country, and I hate to disillusion you, but it ain't. They are very ill prepared, or they were very ill prepared for Y2K, along the lines that I mentioned. But there is also, you know, a lack of computerisation in this country, which is quite frightening.

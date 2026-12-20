@@ -188,7 +188,7 @@ No, not at all, because I think everybody believes there is something to this, a
 I absolutely believe it. I can't imagine that not being the case.
 
 [00:36:02] Art Bell:  
-If there was this great civilization prior to ours, something the Christians will get very angry if we consider seriously here, and they built this instrument, this scientific instrument, literally into in combination with the Earth, then what may lie ahead? In other words, what may we yet discover? What do you? What secrets do you think the pyramid may yet hold, and the Sphinx?
+If there was this great civilization prior to ours, something the Christians will get very angry if we consider seriously here, and they built this instrument, this scientific instrument, literally into in combination with the Earth, then what may lie ahead? In other words, what may we yet discover? What secrets do you think the pyramid may yet hold, and the Sphinx?
 
 [00:36:34] Boris Said:  
 Well, certainly they must have a lot to do with energy, because if you look at the size of those stones, we in the mystery of the Sphinx interviewed a crane operator who couldn't imagine how even with modern cranes you could place 200 ton stones from a sand base? They must have had something to do with energy. If you go to Baalbek in Lebanon, the stones weigh 1,500 tons and they're piled three and four courses high. So obviously they must have known something about. It must have been easier for them to lift stones than cut them. Otherwise, why would the stones be so big?

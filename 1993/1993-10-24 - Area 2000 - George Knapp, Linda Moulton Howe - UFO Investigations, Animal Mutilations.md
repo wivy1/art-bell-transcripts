@@ -791,10 +791,10 @@ Well, both are the defectors from the group, and how can one man create all thos
 All right, sir. Thank you. So that is a case you find intriguing, George.
 
 [01:18:16] George Knapp:  
-I do. I find it intriguing. Like I said, I think somebody got to him or infiltrated his camp. He had all kinds of people that were living with him and staying with him and acting like his disciples. After a while, the attention may have gone to his head for a while. It's like anything else in this field. Art, everything is controversial. There's almost nothing that even ufologists can agree on. You know, the Gulf Breeze case, tremendous photographs, a lot of corroborative evidence.
+I do. I find it intriguing. Like I said, I think somebody got to him or infiltrated his camp. He had all kinds of people that were living with him and staying with him and acting like his disciples. After a while, the attention may have gone to his head for a while. It's like anything else in this field. Art, everything is controversial. There's almost nothing that even ufologists can agree on. You know, the Gulf Breeze case, tremendous photographs, a lot of corroborative evidence. No question about it.
 
 [01:18:40] Art Bell:  
-No question about it, George. Hold on, just one sec while I ID. You're listening to Area 2000 from Las Vegas, I'm Art Bell. My guest, George Knapp.
+George, hold on, just one sec while I ID. You're listening to Area 2000 from Las Vegas, I'm Art Bell. My guest, George Knapp.
 
 [01:18:51] Unknown Speaker 2 (recording):  
 From Jackie Gaughan's Plaza downtown, this is KDWN Las Vegas.

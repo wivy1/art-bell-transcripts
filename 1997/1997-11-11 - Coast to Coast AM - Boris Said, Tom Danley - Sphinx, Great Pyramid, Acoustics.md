@@ -1256,7 +1256,7 @@ All right.
 Cincinnati. If the whole I want to say this first, Boris. If the whole system were rehabbed and set up as it once was, then I think the idea of guards and vibrations would come into play. And I'll tell you what I mean. Okay. I came out of meditative state and I was in the sarcophagus, and it became clear to me that there were three things going on. One was soul travel, while the body was safely lying there. The second was meetings with teachers who were no not in bodies, and the third was a testing system that was rather severe. So the idea of guards, I think, has to do with the protection of the knowledge and the admission of people who are at the right frequency. I would say.
 
 [02:22:18] Art Bell:  
-Okay. All right. Well, that is kind of the new age take on things there, and I don't rule it out, Boris, because of what I because of what I felt when I was there.
+Okay. All right. Well, that is kind of the new age take on things there, and I don't rule it out, Boris, because of what I felt when I was there.
 
 [02:22:28] Boris Said:  
 Yeah, I mean, I think definitely that that it has to do with vibrations and awareness and everything else. I'm sure, but I don't know how we can quantify that.

@@ -439,10 +439,10 @@ But the big difference was, is that in previous missions, the camera results wer
 Well, they have not seemed very sincere throughout all of this. I'm curious, with what you've done with your report and Richard C. Hoagland running about the nation, doing interviews and so forth, what is the NASA attitude?
 
 [00:49:52] Stanley McDaniel:  
-I take exception to that characterization. Running about the nation, well,
+Let me take exception to that characterization, "running about the nation."
 
 [00:49:57] Art Bell:  
-Electronically and doing interviews.
+Well, electronically and doing interviews.
 
 [00:49:58] Stanley McDaniel:  
 Every time anybody mentions Richard C. Hoagland, there's been an effort to build up an image that Richard C. Hoagland is somehow the bad boy. I don't know how that gets out, but I have dealt with this man for over a year, and I don't find him to be
@@ -858,7 +858,7 @@ And let's see what we've got here. Good morning from Jackie Gaughan's. Good even
 Hi, my question is, what do you hope to accomplish by writing this report?
 
 [01:31:33] Art Bell:  
-All right, that's good question. Actually, where are you calling from?
+All right, that's a good question, actually. Where are you calling from?
 
 [01:31:36] Caller 1:  
 San Diego.

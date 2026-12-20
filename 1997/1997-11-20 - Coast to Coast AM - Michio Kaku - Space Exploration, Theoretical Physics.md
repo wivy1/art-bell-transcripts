@@ -293,7 +293,7 @@ Right, and the pieces of paper defy gravity. And the Earth weighs about six sext
 Is gravity a push or a pull?
 
 [00:33:38] Michio Kaku:  
-Well, gravity is nothing but the bending of space itself. And again, like Newton thought, that matter is like dancers dancing on a stage that's flat. However, if the stage begins to bend and dancers dance on a stage that is bent, they'll say that there's a force acting on them that prevents them from walking in a straight line. But that force, of course, is nothing but the stage that is warped. You know, the wood that's warped on a stage.
+Well, gravity is nothing but the bending of space itself. And again, like Newton thought, that matter is like dancers dancing on a stage that's flat. However, if the stage begins to bend, if the stage begins to bend and dancers dance on a stage that is bent, they'll say that there's a force acting on them that prevents them from walking in a straight line. But that force, of course, is nothing but the stage that is warped. You know, the wood that's warped on a stage.
 
 [00:34:06] Art Bell:  
 Right, right.
@@ -1625,7 +1625,7 @@ Okay. Well, what holds the atom together is the electromagnetic force. Okay. Tha
 Right.
 
 [03:00:37] Michio Kaku:  
-Everything has to vibrate because of uncertainty. Okay. So everything does vibrate, and everything does have a particular frequency of vibration matter does. Now what we're realizing is that space itself can also vibrate. In fact, it was Einstein who first pointed out that when space vibrates, you get gravity waves. And one day we will then one day we will actually find gravity waves coming at us from distant stars. But when higher dimensions vibrate, we get light and we get the nuclear force. The leading theory of the nuclear force is that they are created by vibrations in higher dimensions. So there is a definite link between frequency and the forces that hold the universe together. But so far, as far as I know, I don't see any papers written about the weakening of such a force because if such a weakening were to take place, we're in deep trouble because atoms, as was pointed out by the caller, would be unstable and atoms would fall apart.
+Everything has to vibrate because of uncertainty. Okay. So everything does vibrate, and everything does have a particular frequency of vibration matter does. Now what we're realizing is that space itself can also vibrate. In fact, it was Einstein who first pointed out that when space vibrates, you get gravity waves. And one day we will actually find gravity waves coming at us from distant stars. But when higher dimensions vibrate, we get light and we get the nuclear force. The leading theory of the nuclear force is that they are created by vibrations in higher dimensions. So there is a definite link between frequency and the forces that hold the universe together. But so far, as far as I know, I don't see any papers written about the weakening of such a force because if such a weakening were to take place, we're in deep trouble because atoms, as was pointed out by the caller, would be unstable and atoms would fall apart.
 
 [03:01:37] Art Bell:  
 Which means we would simply disintegrate.

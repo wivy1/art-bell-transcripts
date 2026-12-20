@@ -1243,7 +1243,7 @@ It is. Good morning. I'm Art Bell. For two hours, we have been debating and will
 Yes.
 
 [01:28:06] Art Bell:  
-Okay, I'm going to bring you up first, and I'm going to give you every. I'm going to give you a quick opportunity here to tell people how to get your tape, the one that proves we didn't go to the moon. All right,
+Okay, I'm going to bring you up first, and I'm going to give you a quick opportunity here to tell people how to get your tape, the one that proves we didn't go to the moon. All right,
 
 [01:28:16] James Collier:  
 And when people get it and see this, I want them to call their congressmen, senators, and I used to say Art Bell, but that we'll pass that one up. You can get it, Victoria House Press in New York, and if you're if you got my book Vote Scam, that's the same place you get it, and it's in the phone book. Don't get Victoria House Apartments; they're in New York too. Victoria House Press.

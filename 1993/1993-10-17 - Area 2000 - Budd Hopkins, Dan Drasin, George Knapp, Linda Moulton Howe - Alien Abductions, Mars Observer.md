@@ -1404,7 +1404,7 @@ Ma'am, we're never going to finish this story if you don't hurry.
 They saw three, three flying saucers over every one of the airplanes. The whole tribe saw them. Yeah, it was about 1970.
 
 [01:46:48] Art Bell:  
-Huh. All right. Thank you very much for relating that. Very much. Sorry we didn't have more time, but we don't have more time.
+Huh. All right. Thank you very much for relating that. Very much. Sorry we didn't have more time. Budd, we don't have more time.
 
 [01:46:55] Budd Hopkins:  
 Yep.

@@ -1266,7 +1266,13 @@ Okay. Just to ask him if he has a word of wisdom for those of us on the path to 
 Very simply, three words: pursue your passion, whatever that is, that is fire within you. Pursue that, and the rest of it actually will all fall into place.
 
 [01:50:41] Art Bell:  
-It's like saying, follow your gut, follow your instincts. Pursue your passion, yes, sir. Gosh, which so many have said, Robert. It has been a pleasure, and in your public retirement as it comes, I wish you well.
+It's like saying, follow your gut, follow your instincts.
+
+[01:50:44] Robert Morning Sky:  
+Pursue your passion, yes, sir.
+
+[01:50:45] Art Bell:  
+Gosh, which so many have said, Robert. It has been a pleasure, and in your public retirement as it comes, I wish you well.
 
 [01:50:53] Robert Morning Sky:  
 Thank you very much, sir, and thank you to your listeners and to you. And you've been very generous.

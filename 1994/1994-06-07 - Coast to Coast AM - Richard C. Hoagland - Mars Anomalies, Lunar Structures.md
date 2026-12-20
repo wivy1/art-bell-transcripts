@@ -3711,7 +3711,7 @@ You mean Aristarchus?
 Yeah. Excuse me. Oh, and that it's seen at certain times when the librations of the moon are just right, and you can look directly dead center into the crater. Mm-hmm. And well,
 
 [03:00:24] Richard C. Hoagland:  
-William Herschel, who was a brilliant astronomer, he was kind of the grandfather of the father of big time astronomy in England. He observed an eclipse of the moon with his big reflectors. He built big reflectors, and he described, Art, seeing like bonfires glowing about 150 points of red, deep red light during a total eclipse of the moon blew him away. Couldn't understand what was causing because he thought they were volcanoes.
+William Herschel, who was a brilliant astronomer, in fact he was kind of the grandfather of the father of big time astronomy in England. He observed an eclipse of the moon with his big reflectors. He built big reflectors, and he described, Art, seeing like bonfires glowing about 150 points of red, deep red light during a total eclipse of the moon blew him away. Couldn't understand what was causing because he thought they were volcanoes.
 
 [03:00:52] Art Bell:  
 Glass reflections. Glass reflections.

@@ -212,7 +212,7 @@ Do you, while we're at it, do you have any thoughts? There's been a lot of talk 
 [00:16:48] John Zajac:  
 Actually, the evidence is overwhelming that that's exactly what took place. I was not just throwing some loose terms around.
 
-It actually came about that a very leading scientist - Nobel laureate, actually, from University of Berkeley - Alvarez, has a son. And Alvarez is in many areas of physics, very diverse by himself, now, now passed away. But he was having Thanksgiving dinner with his son, who was an anthropologist. They sat there, his son was saying that in, in different parts of the world, particularly in Italy, that he could find some very high levels of, of deposits of iridium and other such materials, and that that happened about the time of the extinction of the dinosaurs.
+It actually came about that a very leading scientist - Nobel laureate, actually, from University of Berkeley - Alvarez, has a son. And Alvarez is in many areas of physics, very diverse by himself, now, now passed away. But he was having Thanksgiving dinner with his son, who was an anthropologist. And as they sat there, his son was saying that in, in different parts of the world, particularly in Italy, that he could find some very high levels of, of deposits of iridium and other such materials, and that that happened about the time of the extinction of the dinosaurs.
 
 And his father says, "Wow! But do you understand that that's not popular on Earth?" He says, "Yeah, I know it's kind of rare, but what can I say? It's a half-inch-thick layer in Italy."
 
@@ -1064,7 +1064,7 @@ All... All right. If you - if you can - if, if you can mathematically derive the
 [01:34:00] John Zajac:  
 I can't. There is a date further up where the Grand Gallery, you know, ends, and that's the year 1914, start of World War I, first global war, invention, if you will, or the culmination of modern technology from a medical standpoint, aviation standpoint, technology really started exploding in the beginning of the 20th century.
 
-But no, after that, there are those who will argue that the timeline changes to an inch per month, et cetera, et cetera, looking at making a closer cosmetic look... place. Microscopic look. I don't particularly follow it. Most people making predictions of the future have kind of put the square peg in the round hole in my mind, and usually been proven wrong if the date ever got to pass. So no, I do not see directly what it's telling us about our future.
+But no, after that, there are those who will argue that the timeline changes to an inch per month, et cetera, et cetera, looking at making a closer cosmetic look at what's taking place. Microscopic look. I don't particularly follow it. Most people making predictions of the future have kind of put the square peg in the round hole in my mind, and usually been proven wrong if the date ever got to pass. So no, I do not see directly what it's telling us about our future.
 
 It is really, I think, showing some key points, but that the most significant point was that of the birth and crucifixion of a very significant figure in our history, which most would not argue was the most significant event to happen on planet Earth. You could be Jewish or Muslim or whatever. You don't have to be Christian to say yeah. Belief in Christianity probably affected more the world than anything else.
 
@@ -1351,7 +1351,7 @@ Well, regarding the Great Pyramid, there's a couple of passages in the Old Testa
 Yes, very common passage.
 
 [01:49:24] Caller 10:  
-Oh, you're familiar with that?
+Oh, yeah. Oh, you're familiar with that?
 
 [01:49:25] John Zajac:  
 Well, of course.
