@@ -722,7 +722,7 @@ Well, a gamma ray burster is second only to the Big Bang in terms of ferocity of
 How do you see that? You just see a lack of background stars in one location. Is that it?
 
 [01:48:08] Michio Kaku:  
-Well, there's dust, unfortunately, because we are in the disk of the galaxy. The galaxy is quite dusty, and that's why the galactic center should, by rights, outshine the moon. By rights, we should see this fireball come out every night. That is as bright as the moon. That is the center of our galaxy, where there's a black hole. But our galaxy is quite dusty, and that's where we come from. By the way, we are made out of galactic dust. We're condensed galactic dust, and that's why we cannot see the black hole at the center of the Milky Way galaxy, but there are black holes that are wandering. This is no longer science fiction. We've actually tracked one now, and these wandering black holes could one day sneak up on you and give you no warning whatsoever, because they're totally invisible, and they could sneak up on you and one day just gobble you up, and the black hole wouldn't even burp, gobbling up the sun and gobbling up the earth,
+Well, there's dust, unfortunately, because we are in the disk of the galaxy. The galaxy is quite dusty, and that's why the galactic center should, by rights, outshine the moon. By rights, we should see this fireball come out every night. That is as bright as the moon. That is the center of our galaxy, where there's a black hole. But our galaxy is quite dusty, and that's where we come from. By the way, we are made out of galactic dust. We're condensed galactic dust, and that's why we cannot see the black hole at the center of the Milky Way galaxy, but there are black holes that are wandering. This is no longer science fiction. We've actually tracked one now, and these wandering black holes could one day sneak up on you and give you no warning, no warning whatsoever, because they're totally invisible, and they could sneak up on you and one day just gobble you up, and the black hole wouldn't even burp, gobbling up the sun and gobbling up the earth,
 
 [01:49:09] Art Bell:  
 Dust to dust.
@@ -896,7 +896,7 @@ The way around these paradoxes, the modern interpretation, is to look at Einstei
 I would share that doubt with you.
 
 [02:04:06] Michio Kaku:  
-Yeah, he says that there's a law of physics that prevents you from walking on the ceiling, and that law of physics is called the law of gravity. So he would like to create a law of causality that prevents you from pulling the trigger, but I don't see it. I prefer to go to this other interpretation where quantum universes peel off from our universe wherever you go back, whenever you go backwards in time, and you simply enter a different time stream, in which case you monkey with somebody else's past, and in that,
+Yeah, he says that there's a law of physics that prevents you from walking on the ceiling, and that law of physics is called the law of gravity. So he would like to create a law of causality that prevents you from pulling the trigger, but I don't see it. I prefer to go to this other interpretation where quantum universes, quantum universes peel off from our universe wherever you go back, whenever you go backwards in time, and you simply enter a different time stream, in which case you monkey with somebody else's past, and in that,
 
 [02:04:37] Art Bell:  
 I was going to say, I'd rather shoot somebody else's parents and see what happened to them,
