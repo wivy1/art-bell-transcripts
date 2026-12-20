@@ -1112,7 +1112,13 @@ That's correct.
 Right. And you replayed it a few days later because you wanted to know what was said at that exact moment?
 
 [01:06:46] Art Bell:  
-That's right. I got out my stopwatch. That's exactly correct. I got out. Now I didn't know this photograph. As it was called to my attention, this was taken.
+That's right.
+
+[01:06:46] Neil Slade:  
+I got out my stopwatch.
+
+[01:06:47] Art Bell:  
+That's exactly correct. I got out. Now I didn't know this photograph. As it was called to my attention, this was taken.
 
 [01:06:55] Neil Slade:  
 Yes.
