@@ -1559,7 +1559,7 @@ Yes. Well, I'm afraid there's always going to be rivalry and politics in any sph
 What percentage of UFO stories and contact stories and all the rest of it would you say is legitimate? And how? And what percentage would you think are outright frauds?
 
 [02:27:02] Timothy Good:  
-Wow, I'm no good at math, but of those outright frauds, I don't know. Honestly, I don't know. But I would say the percentage of absolutely legitimate cases and legitimate claimants is relatively small.
+Wow, I'm no good at math, Art, but of those outright frauds, I don't know. Honestly, I don't know. But I would say the percentage of absolutely legitimate cases and legitimate claimants is relatively small.
 
 [02:27:23] Art Bell:  
 Haha. So you would say that the bulk of them, or even the majority of them, would be fair, if not frauds, are simply untrue.

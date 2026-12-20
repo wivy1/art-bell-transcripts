@@ -486,7 +486,7 @@ Oh yeah.
 That you don't need a Hollywood studio. In the 1950s, there were two wonderful movies taken of UFOs. One in Great Falls, Montana, 1950, and one in Tremonton, Utah, 1952. And they're basically lights in the sky, but they were taken on 16 millimeter movie camera. And to do something like that, the people would have had to have some sophisticated Hollywood equipment to assist them in it. Today's world, you know, my home computer can do that sort of thing and generate much better UFO photographs and footage than came out in the 1950s.
 
 [00:53:13] Art Bell:  
-So then, in this modern day and age that you and I just documented, what in the world can we do to separate the wheat from the chaff anymore? You know, even in terms of pictures, stories, whatever.
+All right. So then, in this modern day and age that you and I just documented, what in the world can we do to separate the wheat from the chaff anymore? You know, even in terms of pictures, stories, whatever.
 
 [00:53:27] Kevin D. Randle:  
 Well, it's the same investigative problem that we've always had. It comes back to the credibility of the witness who took the pictures. You know, is it a teenage boy? Well, there's a credibility problem right there. But if you understand the background of it, if there's more than a single witness, if there's independent witnesses, what would be ideal is people in three separate locations photographing the same thing, and that way you could triangulate on it. You could get an idea of distance.
@@ -922,7 +922,7 @@ No, no, no! They tried to get him to sign a document saying that he would not re
 But, ma'am, he did reveal the results of the exam, and they passed. There was one, the one guy. I can't remember. Can't recall his name.
 
 [01:41:01] Caller 2:  
-Now, let me interject. He refused to sign the document that he would not say that they had failed, so he was free to say yes, they had failed.
+No, Mr. Bell, let me interject. He refused to sign the document that he would not say that they had failed, so he was free to say yes, they had failed.
 
 [01:41:12] Art Bell:  
 Okay, I see. All right, so they passed. I mean, so your point is
