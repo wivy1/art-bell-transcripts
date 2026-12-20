@@ -323,7 +323,7 @@ From Jackie Gaughan's Plaza downtown. This is KDWN Las Vegas.
 [00:26:45] Art Bell:  
 Good evening, everybody. I'm Art Bell. This is Area 2000. Linda Moulton Howe is here in the studio with us this evening, and I've just told you, and I'll tell you again about the big, big book giveaway beginning at nine o'clock in the morning and going until we've given away fifty of her brand new books. Glimpses of Other Realities.
 
-All right, Linda. Indeed, we've got Michael Lindemann coming up in just a moment. So, go ahead. I think he's got a way of introducing the book.
+All right, Linda. Indeed, we've got Michael Lindemann coming up in just a moment. So, go ahead. I think he's got a way of introducing himself.
 
 [00:27:17] Linda Moulton Howe:  
 Dear friend and colleague, and he and I have spent many hours discussing the poetry. Why is there so much angry denial about the possibility of another intelligence being involved with our planet in some way?

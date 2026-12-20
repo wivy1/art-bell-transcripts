@@ -942,10 +942,10 @@ All right. On the wild card line, you're on the air with Lori Toye. Good morning
 Good morning, Mr. Bell.
 
 [01:03:20] Art Bell:  
-Okay, you already called, sir. You're allowed one call on the wild card line. You're on the air.
+Okay, you already called, sir. You're allowed one call on the wild card line. You're on the air. Hello?
 
 [01:03:26] Caller 5:  
-Hello. Yes, KSMA, Santa Maria.
+Yes, KSMA, Santa Maria.
 
 [01:03:28] Art Bell:  
 Santa Maria, yes, sir.
@@ -1872,7 +1872,7 @@ Hi.
 I'd like to talk to Lori, please.
 
 [01:54:05] Art Bell:  
-Oh, she's right here.
+Oh, she's right here. Go ahead.
 
 [01:54:06] Lori Toye:  
 I'm here.

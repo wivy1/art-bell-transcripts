@@ -1103,7 +1103,7 @@ Because religion teaches one, or attempts to teach one, how to live one's life. 
 No, they're not.
 
 [01:56:32] Caller 20 (Charlie Liberal):  
-It's like well, I'll give you an example. The guy who wrote Genesis, he when he said the earth was the, and the universe was created six days, could not have possibly have known that the earth that the sun is a second generation star, and that the universe probably existed ten billion years before the sun did.
+It's like well, I'll give you an example. The guy who wrote Genesis, he when he said the earth was the, and the universe was created in six days, he could not have possibly have known that the earth that the sun is a second generation star, and that the universe probably existed ten billion years before the sun did.
 
 [01:56:49] Art Bell:  
 Well, how do we how do we know what a day meant to God?
@@ -2645,7 +2645,7 @@ Not with the PowerPCs.
 Yeah, well.
 
 [03:09:30] Caller 44:  
-The power. The PowerPC chips are blowing away the Pentiums. Yeah. The Intel's.
+The power. The PowerPC chips are blowing away the Pentiums, are blowing away the Intels.
 
 [03:09:37] Art Bell:  
 I don't know why I'm doing this. You baited me into it.

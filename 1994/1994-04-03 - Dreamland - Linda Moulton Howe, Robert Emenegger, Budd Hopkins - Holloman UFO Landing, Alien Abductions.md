@@ -764,7 +764,7 @@ All right, Budd.
 That's the news.
 
 [01:03:30] Art Bell:  
-Yes, that that might be big news. But hold on, we've got a couple of things to do. Let's get those done, and let me give Budd's address. Write simply to IF, IF, Box 30233, 30233 New York, New York, 10011. Did you get that? IF, Box 30233, New York, New York, 10011. And we'll be back to Budd Hopkins in just a moment. I want you to know us. Okay. All right. Hello there, on the toll free line. You're on the air with Budd Hopkins. Where are you calling from?
+Yes, that that might be big news. Budd, hold on. We've got a couple of things to do. Let's get those done, and let me give Budd's address. Write simply to IF, IF, Box 30233, 30233 New York, New York, 10011. Did you get that? IF, Box 30233, New York, New York, 10011. And we'll be back to Budd Hopkins in just a moment. I want you to know us. Okay. All right. Hello there, on the toll free line. You're on the air with Budd Hopkins. Where are you calling from?
 
 [01:04:05] Caller 5:  
 I'm calling from Grants Pass, Oregon.
