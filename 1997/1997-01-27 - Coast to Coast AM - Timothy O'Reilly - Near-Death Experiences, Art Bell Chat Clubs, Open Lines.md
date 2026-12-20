@@ -2035,7 +2035,7 @@ I just joined the show about like 15 minutes ago.
 Right.
 
 [02:41:33] Caller 27 (Jack):  
-I listened to you in like the morning. I just got off from work. I'm curious about the moment of death weight loss.
+I listened to you in like the morning. I just got home from work. I'm curious about the moment of death weight loss.
 
 [02:41:38] Art Bell:  
 All right. It's an- it's the find, I think, of the year for me. All my life, adult life, I've heard rumors of this medical study that was done about weight loss at the exact precise moment of death. Well, guess what? I've got it. Guess what? We've got it typed in. It's on the website.
