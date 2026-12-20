@@ -665,7 +665,7 @@ Well, what I did, I learned the art of lucid dreaming, which is you become consc
 Okay, I don't even understand that. You become conscious within the dream state.
 
 [01:14:49] J. Timothy Green:  
-In other words, you're dreaming, and something happens in the dream, and suddenly you become. You say, "Oh, I am dreaming," and now, and you can become as conscious as you are in your everyday life, and yet you are suddenly in this dreamscape, which is looks for all intents and purposes real. You can touch things, you can walk around, you can fly around. You are as conscious as you are in your normal everyday lives.
+In other words, you're dreaming, and something happens in the dream, and suddenly you become. You say, "Oh, I am dreaming," and now, and you can become as conscious as you are in your everyday life, and yet you are suddenly in this dreamscape, which is looks for all intents and purposes real. You can touch things, you can walk around, you can fly around. You are as conscious as you are in your normal everyday life.
 
 [01:15:20] Art Bell:  
 In every sense of consciousness,
