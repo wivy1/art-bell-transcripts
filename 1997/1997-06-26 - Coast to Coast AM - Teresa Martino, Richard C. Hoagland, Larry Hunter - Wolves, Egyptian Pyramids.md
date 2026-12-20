@@ -724,8 +724,11 @@ It takes about, oh, 15, 20 minutes to drive the length, and maybe 10, 12 minutes
 [00:54:30] Art Bell:  
 Mm-hmm.
 
+[00:54:32] Art Bell:  
+Not big?
+
 [00:54:33] Teresa Martino:  
-Not big. No, not too big.
+No, not too big.
 
 [00:54:35] Art Bell:  
 And is there a great population there, or fairly sparse, or what's it like?
