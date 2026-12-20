@@ -983,7 +983,7 @@ Right.
 And it's-it's not Hawaii at all. It's much more miserable.
 
 [01:10:05] Art Bell:  
-Wouldn't be my choice.
+It wouldn't be my choice.
 
 [01:10:07] Peter Ward:  
 Well, it's-it's just-it strikes me as no coincidence that every equatorial people I've ever met have evolved or produced some sort of hallucinogenic drug to take their mind off things. Everybody has their own betel nut or kava root or ganja. You know, they all have to get high.
@@ -1640,7 +1640,7 @@ Yeah, that's pretty frightening.
 It is frightening.
 
 [01:56:37] Art Bell:  
-I agree with you. That's pretty frightening. It really kind of argues against anything going to get done. Well, doesn't matter. I'm going to get raptured anyway.
+I agree with you. That's pretty frightening. It really kind of argues against anything going to get done. Well, it doesn't matter. I'm going to get raptured anyway.
 
 [01:56:49] Peter Ward:  
 There we go. I'm going to get left behind myself. And those guys are selling a few books, aren't they?

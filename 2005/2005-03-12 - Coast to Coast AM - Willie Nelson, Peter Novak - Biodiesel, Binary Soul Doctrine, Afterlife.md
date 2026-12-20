@@ -1297,7 +1297,7 @@ Well, again, the half of the mind that becomes reincarnated, the conscious half,
 I believe that there that fork in the road does occur.
 
 [01:55:53] Art Bell:  
-It does.
+It does occur.
 
 [01:55:53] Peter Novak:  
 I do not believe that that choice- Choice does not come into that situation. You do not choose at that point in time whether your mind is going to divide apart or not. If your mind is going to divide apart by that point, it has already been decided. It's already a foregone conclusion if it's going to happen or not. If it's going to happen, it's going to be because over the course of your life, you have already divided your life, divided your mind apart while you were living.

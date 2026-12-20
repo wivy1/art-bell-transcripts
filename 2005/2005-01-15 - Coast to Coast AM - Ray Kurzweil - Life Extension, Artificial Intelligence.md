@@ -516,7 +516,7 @@ Uh huh. Well, welcome to the West. You got here hopefully after the deluge of ra
 Just flew in actually.
 
 [00:47:32] Art Bell:  
-You missed it then. Good. All right. Well, you know, just before the program got started, I had about two seconds to talk to you, and I say, "Hey, do you see I, Robot?" Because obviously, we're going to be talking about artificial intelligence, robots, and all that sort of thing. And you said, "Yes."
+You missed it then. Good. All right. Well, you know, just before the program got started, I had about two seconds to talk to you, and I said, "Hey, do you see I, Robot?" Because obviously, we're going to be talking about artificial intelligence, robots, and all that sort of thing. And you said, "Yes."
 
 [00:47:51] Ray Kurzweil:  
 It was an interesting movie, but it suffered from the same thing that a lot of futurist movies do, which is it took one change. In this case, human level cyborgs, and put it on today's world as if nothing else is going to change. I mean, the reality is that there's going to be lots of changes.

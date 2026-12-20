@@ -1226,7 +1226,7 @@ Yes.
 You know, I've been a great believer in intelligent design for a long time.
 
 [01:10:28] Art Bell:  
-They couldn't say that, Robert. They just couldn't say. I mean, that's all there is to it. They couldn't say it. They would break the back of this country. They would break the back of the world.
+They couldn't say that, Robert. They just couldn't say it. I mean, that's all there is to it. They couldn't say it. They would break the back of this country. They would break the back of the world.
 
 [01:10:38] Robert O. Dean:  
 Well, that's right. So that's why our people like John and myself, and we're not by ourselves. We've reached a conclusion, Art, that it's there's no way it's going to get divulged at any time soon. You know, I've tried to talk to Steven Greer about this.

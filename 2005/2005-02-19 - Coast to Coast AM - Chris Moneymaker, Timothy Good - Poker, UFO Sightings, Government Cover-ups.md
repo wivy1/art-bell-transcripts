@@ -939,13 +939,13 @@ It happened. I mean -
 Roswell happened.
 
 [01:21:34] Art Bell:  
-Straight out. It really.
+Straight out. It really happened.
 
 [01:21:35] Timothy Good:  
 I mean, all the testimony, sworn affidavits from all those high-ranking people. You know, we have DuBose, who's often overlooked, General DuBose, who said that the cover up was ordered by General Clements McMullen at the time, and there were very very good reasons. They said, look, you know, we've just been through a world war with atomic bombs on Japan, firebombing of great cities, destruction on an unprecedented worldwide scale. Then came this flying saucer business, and it was simply too much for the public to have to deal with.
 
 [01:22:13] Art Bell:  
-Was Roswell the beginning, or and sometime between Roswell and now, when did our governments, respectively, recognize, meet, even make deals with some of these creatures? And did that in fact happen? I'm sure you believe.
+Was Roswell the beginning, or and sometime between Roswell and now, when did our governments, respectively, recognize, meet, even make deals with some of these creatures? And did that in fact happen? I'm sure you believe it.
 
 [01:22:30] Timothy Good:  
 I think it did happen. I don't know about a deal, but I think we certainly there was an exchange of information. There was a survivor, by all accounts. I'm not the only person to. Doctor Edgar Mitchell, sixth man to walk on the moon, has also established very good contacts in the military and intelligence communities, and he's also been told that there was a survivor who lasted a certain number of years, and I believe that. I think official interest began well before Roswell. It's certainly during World War II because all these pilots were reporting these things.
