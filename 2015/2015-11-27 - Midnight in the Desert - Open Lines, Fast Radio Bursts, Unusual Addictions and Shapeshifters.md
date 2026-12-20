@@ -931,7 +931,7 @@ Okay.
 First, my suggestion for a show. I think be really cool if you did something on cults. They're really fascinating. I studied them a little bit in college, and you know, just about how people manipulate.
 
 [00:51:00] Art Bell:  
-No, you're breaking up a little bit. Let me ask you a question: Have you ever thought of starting a cult?
+Now you're breaking up a little bit. Let me ask you a question: Have you ever thought of starting a cult?
 
 [00:51:07] Caller 10 (Brandon):  
 Ah, no, no, no. That would be inhumane. That's not right. That's not cool. But

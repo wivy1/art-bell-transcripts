@@ -681,7 +681,7 @@ Right.
 User, so I'm having a hard.
 
 [00:42:59] Art Bell:  
-Oh, now you're breaking up. You're breaking.
+Uh-oh, now you're breaking up. You're breaking.
 
 [00:43:03] Caller 9 (Ross):  
 Is this any better?

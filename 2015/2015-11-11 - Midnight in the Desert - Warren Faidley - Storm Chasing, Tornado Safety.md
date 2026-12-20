@@ -737,7 +737,7 @@ That's right.
 Yeah, and as the lightning cloud forms a charge in the sky, it sort of repels the opposite electrons away down in the ground, and so you get this ground charge that forms underneath the charged sky. And as the storm moves across, it drags this ground charge along with it.
 
 [01:38:48] Art Bell:  
-Yeah, I should look. I could have. I should have been hit a million times. You know, if a storm is just looking for ground, normally if it sees a metal tower sticking up in the air, and it's on ground. It's going to go right there. But in my case, because I have thirteen of these things, I mean, we're talking over twenty some odd years now. I've never been hit.
+Yeah, I should have. Look, I should have been hit a million times. You know, if a storm is just looking for ground, normally if it sees a metal tower sticking up in the air, and it's on ground. It's going to go right there. But in my case, because I have thirteen of these things, I mean, we're talking over twenty some odd years now. I've never been hit.
 
 [01:39:11] Caller 5 (Adam):  
 Well, they put in like three-quarter-inch copper pipe in a big ring ground around our entire site, and then the grounds from that went up our tower. We had a 300-foot communications tower, and it went up the tower to these ionizers. And the theory was that it would slowly drain off the ground charge, so that there wasn't enough potential for a strike.

@@ -332,7 +332,7 @@ Okay.
 Those people know about that experience. I have lost touch with them. I don't know where they are. That was when I was twenty-one, decades ago. So.
 
 [00:37:19] Art Bell:  
-Maybe they'll hear you on a you know on a radio program and get in touch.
+Maybe they'll hear you on a radio program and get in touch.
 
 [00:37:24] R. Scott Lemriel:  
 Exactly. Well, you know, from that period forward, I went into searching diligently to find ways and methods, technology, spirituality, to begin to get a handle on why these things were happening.
