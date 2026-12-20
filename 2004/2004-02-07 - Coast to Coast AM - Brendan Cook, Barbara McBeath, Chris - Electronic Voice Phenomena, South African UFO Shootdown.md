@@ -1469,7 +1469,13 @@ Oh, this is a serious schism in the GIS, actually, because you know the newer.
 I really like having the tapes, though, to be able to have them as a documentation of the investigation.
 
 [01:30:19] Art Bell:  
-But there's so much tape noise. I know there is. You know the hiss on tapes, and if it comes through digital as well, well, there's a. It's pretty obvious when you get a digital recording. Some of these are going to be digital coming up, right?
+But there's so much tape noise.
+
+[01:30:22] Barbara McBeath:  
+I know there is.
+
+[01:30:23] Art Bell:  
+You know the hiss on tapes, and if it comes through digital as well, well, there's a. It's pretty obvious when you get a digital recording. Some of these are going to be digital coming up, right?
 
 [01:30:32] Brendan Cook:  
 Yeah, yeah, that's correct.

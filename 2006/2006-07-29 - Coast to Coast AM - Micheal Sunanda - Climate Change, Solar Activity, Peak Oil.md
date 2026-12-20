@@ -220,7 +220,7 @@ Oh, good. This is Inventor X.
 Inventor X.
 
 [00:34:39] Caller 5 (Inventor X):  
-Yes. Yeah. I just want to know. I mean, I just want to tell you. You had - that was George who had a guest on the ancient civilizations. Yes. Call that night. I couldn't get through. But -
+Yes. Yeah. I just want to know. I mean, I just want to tell you. You had - no, it was George who had a guest on the ancient civilizations. Yes. Call that night. I couldn't get through. But -
 
 [00:34:54] Art Bell:  
 Well, you're through now. So what is it you wanted to say?
@@ -1286,7 +1286,7 @@ Yeah, I have a chemistry question to ask. Something's bothered me ever since I g
 Right.
 
 [02:31:29] Caller 26:  
-And you get end up you hook up your wires and then you get oh, what two inches of gas in one tube and one in the other, and they say you got two times hydrogen, one part oxygen, right? Okay. Okay, now hydrogen atoms are so much smaller than oxygen atoms. You know they got double. What else? What do I want to say right now? But
+And you get end up you hook up your wires and then you get oh, what two inches of gas in one tube and one in the other, and they say you got two times hydrogen, one part oxygen, right? Okay. Okay, now hydrogen atoms are so much smaller than oxygen atoms. You know they got double. I don’t know what I want to say right now.
 
 [02:31:56] Art Bell:  
 Why don't we try your question? What actually is your question?

@@ -406,7 +406,7 @@ So it's closer to the surface of the skull in lower animals like amphibians and 
 What about dogs, cats, monkeys?
 
 [00:50:24] Rick Strassman:  
-So that's more comparable to the location in the human. It's kind of in the center.
+So that's more comparable to the location in the human. It's kind of in the center of the brain.
 
 [00:50:28] Art Bell:  
 Okay, so at the center of the brain, Rick, if that's where the pineal gland is in those animals, you're still suggesting that it's very much like an eye. In other words, can actually see and detect light in the center of the brain.

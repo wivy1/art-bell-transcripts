@@ -2341,10 +2341,10 @@ Well, I don't know about the paint specifically because I haven't interacted wit
 And they're available now.
 
 [02:42:22] Charles Ostman:  
-And they're available now. Nanosolar is one of the companies in existence
+And they're available now. Nanosolar is one of the companies in existence that I know personally.
 
-[02:42:24] Art Bell:  
-That I know personally. All right, but but as far as paint is concerned, sir, I'm pretty sure it's available now. I'm sorry, I don't have the information.
+[02:42:26] Art Bell:  
+All right, but but as far as paint is concerned, sir, I'm pretty sure it's available now. I'm sorry, I don't have the information.
 
 [02:42:32] Charles Ostman:  
 Yeah, I don't have the name of the company.
@@ -2377,7 +2377,13 @@ Hi, this is Ben. Calling from St. George, Utah.
 Okay.
 
 [02:42:51] Caller 25 (Ben):  
-I just had a couple of questions, and I'll listen off the air. All right. I was just wondering if there was any possibility that maybe nanotechnology could be used to create some kind of a container for nuclear waste, like a seamless, non-porous.
+I just had a couple of questions, and I'll listen off the air.
+
+[02:42:56] Art Bell:  
+All right.
+
+[02:42:57] Caller 25 (Ben):  
+I was just wondering if there was any possibility that maybe nanotechnology could be used to create some kind of a container for nuclear waste, like a seamless, non-porous.
 
 [02:43:07] Art Bell:  
 Right. Oh no, a container for nuclear waste. That's a very good question. Your second one.

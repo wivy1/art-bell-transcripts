@@ -272,7 +272,13 @@ Sioux Falls, yes, sir.
 I was listening last week, and you were saying something about one of the guys who featured the call. One thing had been proven true already, and you were checking into another one.
 
 [00:30:03] Art Bell:  
-Actually, I think both came true. Okay, it was the time traveler. I think it was 2035. No, I think it was 2013 or 2017 or something like that. Originally, I thought it was 2055. Yeah. But the guy who predicted the sex scandal and the transportation tragedy.
+Actually, I think both came true. Okay, it was the time traveler.
+
+[00:30:09] Caller 4 (Ron):  
+I think it was 2035.
+
+[00:30:11] Art Bell:  
+No, I think it was 2013 or 2017 or something like that. Originally, I thought it was 2055. But the guy who predicted the sex scandal and the transportation tragedy.
 
 [00:30:25] Caller 4 (Ron):  
 Right. I hadn't heard anything more about the sex scandal than what you said last week, sometime.

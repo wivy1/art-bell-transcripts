@@ -281,7 +281,7 @@ I've worked with some people, and then I've read recounts from others who have d
 How strong is the evidence for past lives?
 
 [00:34:40] R. Leo Sprinkle:  
-No, it's very strong. I'll just mention some of the lines, and then if it's of interest, we could pursue it further. But if there are out-of-body experiences, and that's a whole line of scientific study, near-death experiences, there are past-life therapy, past-life explorations. There are a variety of anecdotes, of course, from scientific people and celebrities and writers, not only in the 19th century, a lot of people, but of course from biblical times and other ancient times. From the cultures, every culture has some kind of theory of reincarnation. Every religion, including Christianity, and of course the early Christians, according to Ed and Cranston, accepted reincarnation
+Oh, it's very strong. I'll just mention some of the lines, and then if it's of interest, we could pursue it further. But if there are out-of-body experiences, and that's a whole line of scientific study, near-death experiences, there are past-life therapy, past-life explorations. There are a variety of anecdotes, of course, from scientific people and celebrities and writers, not only in the 19th century, a lot of people, but of course from biblical times and other ancient times. From the cultures, every culture has some kind of theory of reincarnation. Every religion, including Christianity, and of course the early Christians, according to Ed and Cranston, accepted reincarnation
 
 [00:35:36] Art Bell:  
 Until it was voted out. I hear
@@ -1482,13 +1482,13 @@ Yes, if you take the alphabet with A equals one, B equals two, three equals C, a
 Six, six, six, right?
 
 [02:12:29] Caller 12:  
-Equals six, six, yes, that's right. That's kind of amazing. I don't know.
+Equals six, six, yes, that's right. That's kind of amazing.
 
 [02:12:33] Caller 12:  
-I don't know if that means,
+I don't know what that means, but...
 
 [02:12:34] Art Bell:  
-But you don't know what it means.
+You don't know what it means?
 
 [02:12:35] Caller 12:  
 Well, I mean, I know what it means, but I mean, I think that's pretty amazing how that how that's like that.
@@ -1878,10 +1878,10 @@ Well, I remember him saying that a few years ago that he wasn't even interested 
 Well, times are very hard to pin down. He did say you realize that he did say Y2K would be a non-event. He did say that, and that it would be eclipsed by an event from the sun. Now, our sun is presently doing backflips, so with with that in mind, and with the fact that a time is very difficult to call with regard to remote viewing, and he'd be the first one to tell you that, I don't think I'd relax just yet.
 
 [02:30:59] Caller 20:  
-Oh, I'm not, but just I don't know. I'm a little less excited about remote viewing these days. I was really thinking about ordering the tapes. Always seems to be followed by a, yeah, you can do this for remote viewing, but did you hear my guest tonight? When he was doing on the Super Bowl, a month ago he said that, you know, for sure he got a Florida team. I know, and
+Oh, I'm not, but just I don't know. I'm a little less excited about remote viewing these days. I was really thinking about ordering the tapes. Always seems to be followed by a, yeah, you can do this for remote viewing, but did you hear my guest tonight? When he was doing on the Super Bowl, a month ago he said that, you know, for sure he got a Florida team.
 
 [02:31:19] Art Bell:  
-He came right out and said he blew that one big time.
+I know. And he came right out and said he blew that one big time.
 
 [02:31:21] Caller 20:  
 Well, he said that there's a gatekeeper.

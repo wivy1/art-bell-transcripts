@@ -145,7 +145,13 @@ Hey, it was really cool seeing your name in the credits. At any rate, but let me
 Sure.
 
 [00:16:45] Caller 2 (Stephen):  
-But these storms are just. I mean, aren't the fronts that are coming now should have been coming in late March, early April? I know. Now here they're coming in May, and the jet stream, like you spoke of last night, is way way up north.
+But these storms are just. I mean, aren't the fronts that are coming now should have been coming in late March, early April?
+
+[00:16:53] Art Bell:  
+I know.
+
+[00:16:54] Caller 2 (Stephen):  
+Now here they're coming in May, and the jet stream, like you spoke of last night, is way way up north.
 
 [00:16:59] Art Bell:  
 It flipped north, yeah.

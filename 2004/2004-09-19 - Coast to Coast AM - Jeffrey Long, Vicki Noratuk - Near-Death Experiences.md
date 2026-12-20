@@ -464,7 +464,13 @@ It looked very solid to me. It was a man. The room was fairly dark, so I couldn'
 Boy, all right.
 
 [00:36:21] Caller 9 (Steve):  
-My first instinct is shove him as far away as possible. Of course, I sprung up, went to shove him, and went right through him.
+My first instinct is shove him as far away as possible.
+
+[00:36:25] Art Bell:  
+Of course.
+
+[00:36:26] Caller 9 (Steve):  
+I sprung up, went to shove him, and went right through him.
 
 [00:36:29] Art Bell:  
 And you went right through him.

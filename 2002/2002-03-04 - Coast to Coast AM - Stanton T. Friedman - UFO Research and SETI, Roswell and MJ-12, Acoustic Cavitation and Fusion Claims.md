@@ -220,7 +220,7 @@ Reach Art Bell in the Kingdom of Nye, from West of the Rockies, dial 1-800-618-8
 [00:25:11] Art Bell:  
 From a little high desert town in the Great American Southwest called Pahrump, Nevada, to the world, glad to be here. Stanton Friedman, a nuclear physicist, is my guest. We'll be right back.
 
-[00:25:25] Dane Spotts:  
+[00:25:25] Dane Spotts (recording):  
 You've heard Art Bell talk about technical remote viewing and how the military kept it a secret for 17 years. I'm Dane Spotts, CEO of PSI TECH, the company that ushered this classified technology out of military intel. PSI TECH is looking for qualified people to become skilled remote viewers. Call me at 1-888-242-4245 to get your quick start video training along with a free documentary. I'll also include PSI TECH's latest intelligence report on the next terrorist attack. Listen, a skilled remote viewer really can foretell future events, discover medical cures, missing people, new inventions, business trends, hidden treasure, even win at the racetrack. Call 1-888-242-4245 for more info on PSI TECH's training, free documentary, and report. The number is 1-888-242-4245, or online at `remoteviewing.com`.
 
 [00:27:29] Art Bell:  

@@ -41,7 +41,7 @@ And there are schematics, pictorials, the whole business up there of the equipme
 Oh yeah, yeah, definitely. I mean, you know, I've been into EVP for a long time, and even this one got me.
 
 [00:06:44] Art Bell:  
-All right, my friend. Thank you very much for the history. Take care.
+All right. All right, my friend. Thank you very much for the history. Take care.
 
 [00:06:48] Brendan Cook:  
 Take care.

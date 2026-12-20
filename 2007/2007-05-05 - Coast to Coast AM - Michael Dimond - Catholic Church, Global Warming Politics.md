@@ -1390,7 +1390,7 @@ No, it's actually it's we believe in the infallibility of the popes, and that th
 Well, that's exactly my point. So these guys are not infallible.
 
 [02:23:55] Michael Dimond:  
-No, that's right. They're non-infallible because they're not popes.
+No, that's right. They're not infallible because they're not popes.
 
 [02:23:59] Caller 22 (Jenny):  
 Okay, so you and I agree with Martin Luther.

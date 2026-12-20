@@ -1355,7 +1355,7 @@ You've been chuckling pretty much all through this interview.
 Well, maybe I you know in a way, I can't grasp all of this. And you know what? And wait a minute, wait a minute, let me finish. And I can't.
 
 [01:58:21] Caller 3 (Mike):  
-I'm on a three-minute, three-second delay, but go ahead.
+I'm on a three-second delay, but go ahead.
 
 [01:58:24] Art Bell:  
 No, you're not.

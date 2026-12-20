@@ -169,7 +169,7 @@ And it would be, I suppose, a horrible death. Would they die immediately or slow
 [00:23:36] Scott Portzline:  
 The people close to the plant, some of those would die rather rapidly within a day or two.
 
-[00:23:42] Unknown Speaker 5:  
+[00:23:42] Art Bell:  
 A day or two.
 
 [00:23:43] Scott Portzline:  

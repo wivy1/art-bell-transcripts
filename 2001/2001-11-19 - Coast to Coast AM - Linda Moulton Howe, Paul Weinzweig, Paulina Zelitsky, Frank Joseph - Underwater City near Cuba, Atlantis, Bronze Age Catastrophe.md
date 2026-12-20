@@ -1121,7 +1121,7 @@ Oh yes.
 Okay. How about the face of Mars?
 
 [01:58:45] Art Bell:  
-No, yes, sir. These are all things that have been constantly discussed here.
+Oh, yes, sir. These are all things that have been constantly discussed here.
 
 [01:58:48] Caller 8 (Frank):  
 The connection with what we've been talking about, or what you have talking about, have been talking about, as far as the 409 rings and everything. There's a definite connection with Atlantis, I think.

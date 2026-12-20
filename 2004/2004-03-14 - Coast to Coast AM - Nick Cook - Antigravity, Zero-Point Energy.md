@@ -349,9 +349,12 @@ He looks at himself in the mirror, and you can see him doing it. You can see him
 Yeah, my goodness, they're wonderful creatures, though.
 
 [00:36:04] Art Bell:  
-They're incredible. Thank you. Have a good night.
+They're incredible. Thank you.
 
 [00:36:06] Caller 6 (Paul):  
+Have a good night.
+
+[00:36:06] Art Bell:  
 Right, take care.
 
 [00:36:07] Art Bell:  

@@ -2009,7 +2009,7 @@ There's a great deal still available through the museum that back in his Buchare
 
 There's a great deal here available in the U.S. If you go to the International Tesla Society in Colorado Springs, Colorado, they have perhaps more specific information, documentation about his patents, his work at the Colorado Springs Laboratory in 1899 and 1900. That book is available. Lists of most of his patents are available.
 
-And of course, if you want to research the Institute of Electrical Engineers in New York, he was a regular lecturer from the period of about 1885. I'm sorry, 1885 onward. And those records all exist because the society was formed in 1884, and they kept every book and every lecture on file at their headquarters in New York City.
+And of course, if you want to research the Institute of Electrical Engineers in New York, he was a regular lecturer from the period of about 1985. I'm sorry, 1885 onward. And those records all exist because the society was formed in 1884, and they kept every book and every lecture on file at their headquarters in New York City.
 
 [02:48:28] Art Bell:  
 Al, we're coming toward the end of the time. The telephones have never let up; they're still as jammed as they were. So we may, at some point, hope to have you back again. I, I'm trying to decide what would be. How old are you, Al?

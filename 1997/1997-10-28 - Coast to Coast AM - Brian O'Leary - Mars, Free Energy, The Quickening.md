@@ -1109,7 +1109,7 @@ Okay, in the Bible, by the way, Revelation speaks about Babylon the Great, the m
 Yes.
 
 [01:31:11] Caller 18:  
-But anyway, I wish you didn't. You gave her hours to blaspheme. I wish you'd give me at least five minutes. I'll try to be brief. That all these things originated in the Old Testament: necromancy, enchantment, spirit of divination, witchcraft, superstition, sorcery, and these were the laws of Moses, the great prophet. This was an abomination in the Old Testament. Sorry, not the New. The Old Testament, and the penalty was extremely severe, even loss of life for people who practiced these things.
+But anyway, I wish you'd give me... You gave her hours to blaspheme. I wish you'd give me at least five minutes. I'll try to be brief. That all these things originated in the Old Testament: necromancy, enchantment, spirit of divination, witchcraft, superstition, sorcery, and these were the laws of Moses, the great prophet. This was an abomination in the Old Testament. Sorry, not the New. The Old Testament, and the penalty was extremely severe, even loss of life for people who practiced these things.
 
 [01:31:45] Art Bell:  
 Well, they burned them at the stake.
@@ -1583,7 +1583,7 @@ Oh, I know.
 That you just don't. That's the only place you get it is in books.
 
 [02:24:31] Art Bell:  
-Ah, what I would like to understand is where Anne Rice draws this passion from. Isn't the fact that she lives down there and lives some of this?
+Ah, what I would like to understand is where Anne Rice draws this passion from. Is it the fact that she lives down there and lives some of this?
 
 [02:24:41] Caller 26 (Carol):  
 You know, I heard in an interview that she's like so many great producers of stuff, it just comes to her. Comes to her in dreams. Comes to her. It's like another voice. It's not hers. Like even scientists that say they got a formula in a dream. And even Merle Haggard said, you know, the songs just write themselves.

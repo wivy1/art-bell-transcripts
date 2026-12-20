@@ -209,10 +209,16 @@ I think we could be sending a bulletin like that really almost any spring, summe
 I agree with you. We should let the audience know that, and I don't know how much you're allowed to say about it. But The Coming Global Superstorm is going to be a movie, isn't it?
 
 [00:29:26] Whitley Strieber:  
-Yeah, it's going to be. TBS is working on it. It's going to be. They're going to. They're planning a big push with it, and they're working on the script right now. I think that they. I think they'd like to see it scheduled this year. My guess is that they looked at the headlines recently and said, "Oh, gee, this might be kind of interesting to do."
+Yeah, it's going to be. TBS is working on it. It's going to be. They're going to. They're planning a big push with it, and they're working on the script right now. I think that they. I think they'd like to see it scheduled this year.
 
-[00:29:48] Art Bell:  
-Yes. So it'll be coming up on TNT. Everybody should be watching for that, and we'll keep you informed about when it'll be around.
+[00:29:38] Art Bell:  
+My guess is that they looked at the headlines recently and said, "Oh, gee, this might be kind of interesting to do."
+
+[00:29:48] Whitley Strieber:  
+Yes.
+
+[00:29:49] Art Bell:  
+So it'll be coming up on TNT. Everybody should be watching for that, and we'll keep you informed about when it'll be around.
 
 [00:29:55] Whitley Strieber:  
 Yeah, absolutely.
@@ -260,7 +266,7 @@ I mean, somebody, a stranger who's weird at best, hands you some white stuff and
 Well, he didn't hand it to me exactly. He got a glass. He went into the john, and I thought he'd go into the john, and he comes out with this glass with this white liquid in it, and starts drinking it. And first, I said, "Of course, I'm not going to do this." I was just, it was ridiculous. Yes. But then I remember doing it before, sometime in my life, and I finally I did it. I guess, in the interest of it, didn't it seemed innocuous enough, and I was
 
 [00:34:29] Art Bell:  
-And what did it taste like?
+Oh, Whitley. And what did it taste like?
 
 [00:34:33] Whitley Strieber:  
 I have absolutely no memory whatsoever.
@@ -365,7 +371,10 @@ It's just as if I don't know if you've ever been on the under anesthesia in surg
 I have. Yes.
 
 [00:40:19] Whitley Strieber:  
-Okay. When they put you under anesthesia, the world just goes black. That's what it was like. I mean, I remember just blackness and then waking up and feeling quite good, by the way, and at the time I was excited because I had all these notes, and I thought, "How wonderful! I'm going to go home. I'm going to write a new book. I'm going to be out there with a new book in here. It's going to be a stench because this is fabulous. I'm going to call this guy up. I'm going to talk to him more about it. It's going to be great." I was actually on my way to the airport before it hit me. How can I call him? I don't have his phone number. So I called friends in Toronto. I called the publicist who had been with me from the publisher. I had telephoned people from some of the places I had been, and also personal friends there. Nothing. Nobody. That was just the beginning of the mystery of who this man was and what he said, for that matter.
+Okay. When they put you under anesthesia, the world just goes black. That's what it was like. I mean, I remember just blackness and then waking up and feeling quite good, by the way, and at the time I was excited because I had all these notes, and I thought, "How wonderful! I'm going to go home. I'm going to write a new book. I'm going to be out there with a new book in here. It's going to be a stench because this is fabulous. I'm going to call this guy up. I'm going to talk to him more about it. It's going to be great." I was actually on my way to the airport before it hit me. How can I call him? I don't have his phone number. So I called friends in Toronto. I called the publicist who had been with me from the publisher. I had telephoned people from some of the places I had been, and also personal friends there. Nothing. Nobody. That was just the beginning of the mystery of who this man was.
+
+[00:41:19] Art Bell:  
+And what he said, for that matter.
 
 [00:41:21] Art Bell:  
 All right, Whitley, hold on and stay away from the white stuff for a while. There you are. Drink this. Good night, Charlie Brown. Yep, only Whitley Strieber. But I guess you know he was in a condition. This should be an interesting evening because what that man had to say will floor you. I'm Art Bell. This is Coast to Coast AM.
@@ -875,7 +884,7 @@ Yeah, I just was wondering.
 All I can say, my reaction to this, I thought I'd better win, because we've worked awfully hard down here for that to happen.
 
 [01:41:52] Art Bell:  
-Yeah, I suppose that's true. I'm very interested in the whole concept of angels. And of course a lot of people think that angels are all fluttery little beings with wings and they go around doing nothing but good.
+Yeah, I suppose that's true. I'm very interested and always have been very interested in the whole concept of angels. And of course a lot of people think that angels are all fluttery little beings with wings and they go around doing nothing but good.
 
 [01:42:14] Art Bell:  
 But not true of all angels, as they say, right?
@@ -899,10 +908,10 @@ I don't think that any of it would have happened by itself that it's what you're
 Yeah, you know what? You're right. That's another answer to that fellow who called earlier. There are a lot of answers in here, as the lady pointed out. Some of it appears contradictory, or perhaps it's not. That is for you to decide. But boy, this thing is chock full of answers.
 
 [01:46:40] Whitley Strieber:  
-It is, and you know the thing is that it's meant to. It's really, really a subtle thing. I mean, there are people reading this now. I'm not gonna. I'm not a pawn shooter at all. But I have to tell you that it's affecting a lot of important people. This book because they can see the depth of this. This is not something some guy cooked up at all. It's contradictory. It's got a lot of answers in it. There's useful stuff in and yet at the same time it forces you to ask questions about yourself and about the world around you, about this man who's within here. It's an interesting thing. It's a very alive thing. I think it's a beautiful thing.
+It is, and you know the thing is that it's meant to. It's really, really a subtle thing. I mean, there are people reading this now. I'm not gonna. I'm not a pawn shooter at all. But I have to tell you that it's affecting a lot of important people. This book because they can see the depth of this. This is not something some guy cooked up at all. It's contradictory. It's got a lot of answers in it. There's useful stuff in and yet at the same time it forces you to ask questions about yourself and about the world around you, about this man who's within here. It's an interesting thing. It's a very alive thing. I think it's a beautiful thing myself. I don't think it has anything to do with demons.
 
 [01:47:30] Art Bell:  
-Myself, I don't think it has anything to do with demons. Darren in San Antonio asks your guest what they said that we're stuck here on Earth. In effect, do you believe there's some sort of conspiracy against the advancement of mankind, extraterrestrial, spiritual, earthly? What do you think?
+Darren in San Antonio asks your guest what they said that we're stuck here on Earth. In effect, do you believe there's some sort of conspiracy against the advancement of mankind, extraterrestrial, spiritual, earthly? What do you think?
 
 [01:47:46] Whitley Strieber:  
 Let's hope not, because if there is, they'll probably win because they've got all the cards. I mean, you know, we are incredible. This species, mankind, we forget because we live in our lives and in our world every day. Like the guy in this, I had that conversation with, and that he says, "Look into the eyes of a child to see the condition of your own soul." You look into the eyes of a child, and you realize mankind is great, truly great, and we've got to do whatever we can to preserve this magnificent achievement.
@@ -914,10 +923,16 @@ But don't you wonder, Whitley? I mean, I watched the shuttle leave Earth earlier
 Art, you watch the shuttle leave the earth, and then you look at that video that's up on your website.
 
 [01:48:56] Art Bell:  
-I know, and it makes you want to tear your hair.
+I know.
 
-[01:48:59] Whitley Strieber:  
-Yeah, I know. You know, we need to be in that UFO. Maybe in a sense, that's what this is about-is how to get in there.
+[01:48:56] Whitley Strieber:  
+And it makes you want to tear your hair.
+
+[01:48:59] Art Bell:  
+Yeah, I know.
+
+[01:49:00] Whitley Strieber:  
+You know, we need to be in that UFO. Maybe in a sense, that's what this is about-is how to get in there.
 
 [01:49:08] Art Bell:  
 Maybe it is. Good point. Wildcard line, you're on the air with Whitley Strieber. Good morning.
@@ -989,9 +1004,12 @@ Og Mandino. You know, like the tales of the world and stuff like that.
 I've never actually read them though.
 
 [01:53:46] Caller 7 (Becky):  
-Oh gosh, he's got. I can't remember which of his books because I've read every single one. But one of his books has a character in him, such as the gentleman you're speaking of, and he never I'm not really sure if the guy was an angel or what he was, but he had the same effect, and he taught him day after day, and they would meet, and I'm sure there's many listeners out there that would know what name of which book it was, but I'm just not good on remembering the name of all of his million books. But anyway, I like you, Whitley, have had many many high strangeness experiences in my life, and just in the last three years, I started getting a raise between my index finger and my middle finger after having had an X-ray for carpal tunnel, where they make you bend your hand really straight with your fingers flat up on the table, and it was after that X-ray, this ray started coming up where it started bugging the dickens out of me and I messed with it and messed with it until a really strange object finally did come out. We never did get it all out. Part of it is still in there. And I never did go back to see if the X-rays showed anything on it or not. But I wondered, did you see this object that you're talking about, the claw?
+Oh gosh, he's got. I can't remember which of his books because I've read every single one. But one of his books has a character in him, such as the gentleman you're speaking of, and he never was really sure if the guy was an angel or what he was, but he had the same effect, and he taught him day after day, and they would meet, and I'm sure there's many listeners out there that would know what name of which book it was, but I'm just not good on remembering the name of all of his million books. But anyway, I like you, Whitley, have had many many high strangeness experiences in my life, and just in the last three years, I started getting a raise between my index finger and my middle finger after having had an X-ray for carpal tunnel, where they make you bend your hand really straight with your fingers flat up on the table, and it was after that X-ray, this ray started coming up where it started bugging the dickens out of me and I messed with it and messed with it until a really strange object finally did come out. We never did get it all out. Part of it is still in there. And I never did go back to see if the X-rays showed anything on it or not. But I wondered, did you see this object that you're talking about, the claw?
 
-[01:55:07] Art Bell:  
+[01:55:07] Whitley Strieber:  
+Yeah, it's a little claw.
+
+[01:55:14] Art Bell:  
 No, no, go ahead, Whitley.
 
 [01:55:24] Whitley Strieber:  

@@ -20,7 +20,7 @@ Hi, Art. This is Blair in Sedona, Arizona.
 Hi, Blair.
 
 [00:08:54] Caller 1 (Blair):  
-I wanted to talk about one of my favorite talks you did about eight years ago with Terence McKenna. That was '97.
+I wanted to talk about one of my favorite talks you did about eight years ago with Terence McKenna, back in '97.
 
 [00:09:01] Art Bell:  
 Terence, yes, a lot of really good memories of Terence.

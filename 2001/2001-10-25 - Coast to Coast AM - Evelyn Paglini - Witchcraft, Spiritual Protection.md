@@ -1100,7 +1100,7 @@ No, it only strengthened us. It only united us. We have a spirit here, Art, can-
 That does seem to be happening. You've got to wonder why they didn't consider that. I mean, doing such an evil thing as was done, September 11th, you would have to consider that, wouldn't you? In your planning, no, because there's backlash. The kind of backlash that would create.
 
 [01:13:20] Evelyn Paglini:  
-No, they thought that they really would. Okay, tear us apart. They thought they would frighten us and numb us and put us into such a state of trauma that we would not come back fast enough. They underestimated, but they have always underestimated America. Like I said, only because normally we walk around not harming anyone, not minding our own business. But touch us,
+No, they thought that they really would. Okay, tear us apart. They thought they would frighten us and numb us and put us into such a state of trauma that we would not come back fast enough. They underestimated, but they have always underestimated America. Like I said, only because normally we walk around not harming anyone, minding our own business. But touch us,
 
 [01:13:43] Art Bell:  
 Pretty much.
@@ -1349,10 +1349,10 @@ Ah, when in my youth, again, it's very difficult when someone touches a member o
 I'm kind of curious what you did to them.
 
 [01:27:21] Evelyn Paglini:  
-Well,
+Well, don't want to talk about it.
 
 [01:27:23] Art Bell:  
-They want to talk about it.
+Don't want to talk about it.
 
 [01:27:28] Evelyn Paglini:  
 Okay. Let's just say that they certainly paid very, very dearly. And unfortunately, first I took every person around them, and then them. I made them watch.

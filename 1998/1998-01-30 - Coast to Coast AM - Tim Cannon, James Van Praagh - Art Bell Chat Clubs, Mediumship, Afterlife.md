@@ -2075,7 +2075,13 @@ Yes.
 Okay, good. Has God revealed to you your purpose or your goal in this life?
 
 [01:55:43] James Van Praagh:  
-I'm sorry. Has God revealed to me? Has God revealed to me my
+I'm sorry. Has God revealed to me?
+
+[01:55:45] Caller 12:  
+Uh-huh.
+
+[01:55:46] James Van Praagh:  
+Has God revealed to me my
 
 [01:55:47] Caller 12:  
 Purpose or your goal in this life?

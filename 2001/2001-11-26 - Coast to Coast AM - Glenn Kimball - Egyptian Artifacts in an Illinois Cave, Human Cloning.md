@@ -239,7 +239,7 @@ To reach Art Bell in the Kingdom of Nye from west of the Rockies. Dial 1-800-618
 [00:23:50] Art Bell:  
 A little hair and a little skin, and away we go. You've got your dream lover, maybe, or your nightmare. And I guess that's the controversy, isn't it? My interesting observation. She said, "Honey, did you happen to notice that they did this over the Thanksgiving weekend? I mean, here we are in the middle of a war, and everybody takes a slight breather over a Thanksgiving weekend, and then all of a sudden, out of nowhere, over the Thanksgiving holiday weekend, a whoosh, we have clones."
 
-[00:24:22] Dane Spotts:  
+[00:24:22] Dane Spotts (recording):  
 You heard Art Bell talk about technical remote viewing and how the military kept it a secret for 17 years. I'm Dane Spotts, CEO of PSI TECH, the company that ushered this classified technology out of military intel. PSI TECH is looking for qualified people to become skilled remote viewers. Call me at 1-800-600-4001, and I'll send you a free video that shows you how. And for the first 500 callers, I'll enclose a special report on the next terrorist attack. Listen, a skilled remote viewer really can foretell future events. Discover medical cures, missing people, new inventions, business trends, lost treasures, even win at the racetrack. Call 1-800-600-4001 for your free video and special report on the next terrorist attack for just the cost of shipping. The number is 800-600-4001, or online at `remoteviewing.com`.
 
 [00:25:22] Art Bell:  

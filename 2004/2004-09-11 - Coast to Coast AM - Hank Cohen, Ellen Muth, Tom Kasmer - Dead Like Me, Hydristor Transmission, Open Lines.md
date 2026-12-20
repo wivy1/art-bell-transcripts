@@ -2951,7 +2951,16 @@ You just simply don't realize how important electricity is in your life until it
 Big time.
 
 [02:47:02] Art Bell:  
-Yeah. Big big time is right. All right. Thank you very much. And if you doubt it, I used to tell my audience this: go outside on a nice night, some night, you know, the flashlight. Don't hurt yourself. And if you're able, throw off the main power switch to your house, and what you're going back into is kind of a tomb. Actually, it's a bad idea. Don't do that. But if you were to do that, you'd return to what's virtually a tomb inside. It's really weird. And I do feel for all of you in Florida. It does look. By the way, the storm track has shifted to the west. In fact, it was almost as if the hand of God or somebody moved it away from Jamaica. I wonder how many of you watched that. It was kind of bizarre. The storm was headed in a west-northwesterly direction, directly at Jamaica. The eye was going to make landfall on Jamaica, and do absolute terror. But when it got to Jamaica, it turned left. It made a hard left and went directly west. And as much damage as was done, not nearly so much as could have been done. And that jog was almost bizarre. And then it resumed a west-northwesterly course. But I mean, it was so strange that it literally came up to that point, stopped cold, and turned left, as in going further west, just skirting Jamaica. So it was an amazing thing to watch. A wild card line. You're on the air. Hello. Hello. Hello. Yes. Turn your radio off, please.
+Yeah. Big big time is right. All right. Thank you very much. And if you doubt it, I used to tell my audience this: go outside on a nice night, some night, you know, the flashlight. Don't hurt yourself. And if you're able, throw off the main power switch to your house, and what you're going back into is kind of a tomb. Actually, it's a bad idea. Don't do that. But if you were to do that, you'd return to what's virtually a tomb inside. It's really weird. And I do feel for all of you in Florida. It does look. By the way, the storm track has shifted to the west. In fact, it was almost as if the hand of God or somebody moved it away from Jamaica. I wonder how many of you watched that. It was kind of bizarre. The storm was headed in a west-northwesterly direction, directly at Jamaica. The eye was going to make landfall on Jamaica, and do absolute terror. But when it got to Jamaica, it turned left. It made a hard left and went directly west. And as much damage as was done, not nearly so much as could have been done. And that jog was almost bizarre. And then it resumed a west-northwesterly course. But I mean, it was so strange that it literally came up to that point, stopped cold, and turned left, as in going further west, just skirting Jamaica. So it was an amazing thing to watch.
+
+[02:48:30] Art Bell:  
+Wild card line, you're on the air. Hello. Just skirting.
+
+[02:48:33] Caller 30:  
+Hello?
+
+[02:48:34] Art Bell:  
+Hello. Yes. Turn your radio off, please.
 
 [02:48:36] Caller 30:  
 All right, we're off.

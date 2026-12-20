@@ -410,7 +410,7 @@ Oh yeah, Robinson Crusoe on Mars, the movie.
 And I'm darn well thinking of doing it, and then picking out little bunny rabbits and hammers and buzzsaws and stuff like that.
 
 [00:28:58] Caller 4 (Michael):  
-Oh, I agree. I live in the desert too. I've been I desert rabbit times, and you're right.
+Oh, I agree. I live in the desert too. I've been a desert rat at times, and you're right.
 
 [00:29:03] Art Bell:  
 So I'm going to do that. As thank you, as a test, I'm going to do that. I'm going to take a picture, and as I was saying at the bottom of the hour, all do with all good deference to Richard, I think people see what they want to see. And then if I were to say to you, "Oh look, there is a picture of a hammer lying there right in the middle of the Martian desert, and it did look like a hammer," then your brain would look at it and say, "Whoa, hammer." And so, having looked at the photographs myself, I mean, I didn't go just on comments received at all. I looked very carefully at all the photographs, and yes, of course, you can begin to see shapes. The human mind forces you to do that because you're trying to identify something. And so, hallelujah, you do. And so, I understand how it's happening, but honest to goodness, looking objectively, I can't go. Wow, that's not a rock. I, I'm telling you, I see rocks. International line, you're on the air. Hello.

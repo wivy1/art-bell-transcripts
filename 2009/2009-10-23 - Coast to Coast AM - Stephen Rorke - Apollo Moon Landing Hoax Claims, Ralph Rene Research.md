@@ -74,10 +74,10 @@ Well, I guess what you're saying is they're so tied to a belief system, maybe on
 All right. Let's try and make it even a little clearer. I mean, being just really honest with me, do you? Before we get into it, do you think we went to the moon or not?
 
 [00:25:57] Stephen Rorke:  
-Yes, I'm glad you use the word "think" because belief really shouldn't come into it. I think there's evidence we went to the moon. My difficulty is with the Apollo record. There are anomalies and inconsistencies in the Apollo record at the photographic record level, the record of testimony. There's some disagreement as to the science related to radiation, which really leads back to a discussion of the Apollo photographic record, image anomalies, a lack thereof, some bizarre lighting anomalies happening.
+Yes, I'm glad you use the word "think" because belief really shouldn't come into it. I think there's evidence we went to the moon. My difficulty is with the Apollo record. There are anomalies and inconsistencies in the Apollo record at the photographic record level, the record of testimony. There's some disagreement as to the science related to radiation, which really leads back to a discussion of the Apollo photographic record, image anomalies, a lack thereof, some bizarre lighting anomalies happening in the photo.
 
 [00:26:30] Art Bell:  
-Oh, all kinds of things. I mean, whether or not they could have squeezed through the lander and you know the escape. So, I guess let's see. How can I ask this so I get an answer that I'm comfortable with? With respect to Spiricom, you felt that the evidence added up to the probability of at least a partial hoax, right?
+All kinds of things. I mean, whether or not they could have squeezed through the lander and you know the escape. So, I guess let's see. How can I ask this so I get an answer that I'm comfortable with? With respect to Spiricom, you felt that the evidence added up to the probability of at least a partial hoax, right?
 
 [00:26:57] Stephen Rorke:  
 Yes.

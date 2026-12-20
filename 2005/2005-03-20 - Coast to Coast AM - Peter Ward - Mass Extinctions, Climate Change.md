@@ -2567,10 +2567,16 @@ Oh.
 And the first question is that: Is it possible from yesterday's show that I could get a copy or something like that?
 
 [02:50:52] Art Bell:  
-Yes, that doesn't relate to today. No, I know. But you can always contact the network. You can go on and Streamlink and listen, or you can get a copy. Yes, the answer is yes. Called
+Yes, that doesn't relate to today.
+
+[02:50:53] Caller 20:  
+No, I know.
+
+[02:50:54] Art Bell:  
+But you can always contact the network. You can go on and Streamlink and listen, or you can get a copy. Yes, the answer is yes.
 
 [02:50:59] Caller 20:  
-Streamlink.
+Called Streamlink?
 
 [02:51:00] Art Bell:  
 Yes.

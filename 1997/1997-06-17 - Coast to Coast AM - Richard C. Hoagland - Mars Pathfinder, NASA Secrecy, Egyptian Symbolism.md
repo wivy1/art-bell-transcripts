@@ -431,7 +431,7 @@ All right.
 Unless it's got a mind of its own. Unless it's a vehicle not using rockets, but a very interesting form of electrogravitic propulsion.
 
 [00:38:55] Art Bell:  
-I agree with you. I agree with you. That is what is in this video now, this now the fact.
+I agree with you. I agree with you. That is what is in this video. Now, this is...
 
 [00:39:02] Richard C. Hoagland:  
 Let me interrupt. The fact that it's at nineteen point five. The fact that it's at dawn at nineteen point five. All of which are significant items in the physical, you know, model, the hyperdimensional physics model. Then other things that we're going to get to when we get to the detailed analysis tells me that if, as I said, the STS forty eight was the most amazing video I'd ever seen, this one is by far ten thousand times more amazing.

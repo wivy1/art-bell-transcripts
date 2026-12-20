@@ -2365,7 +2365,7 @@ Yeah, that's a couple of good questions, really. Some-
 Right.
 
 [02:21:49] Art Bell:  
-Some of the Star Wars technology could be used in the power gathering and transmission satellites that we were talking about a little while ago. But terrific! Please do comment on the border situation.
+Some of the Star Wars technology could be used in the power gathering and transmission satellites that we were talking about a little while ago. That would be terrific. Please do comment on the border situation.
 
 [02:22:01] Howard Bloom:  
 Border situation. America's great strength in the world. Look, we all know that the coming century is, in all probability, going to be the Chinese century, and because they've got 1.25 billion people, and those people have been students, they have been busy studying, they have been accustomed to working night and day for at least 2,200 years now. They put out their first encyclopedias 2,000 years ago. There are five times as many of us as there are of them. If we want to stay ahead in this world, it's because we have the advantage of being a mongrel culture, who have taken the best of all kinds of different cultures. There are Slavic peoples here, there are Anglo-Saxon peoples here, there are African-American peoples here, and every time we gain a new kind of people, it gives us a new kind of energy and a new kind of strength. So, if we're going to compete with the Chinese successfully in the next century, it's going to be in part because of the creativity and innovation that is created by our hybrid nature.

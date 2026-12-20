@@ -2129,7 +2129,13 @@ Yes, I certainly heard that. I actually have a question for him.
 Yes.
 
 [02:44:53] Caller 17:  
-At least we're finally starting to see in the mainstream media, even we're beginning to see on radio stations like this. Yes, that people are starting to actually discuss that there isn't so much oil that it'll last for a million years. That's true. But the thing we're not yet seeing, and I've been looking and I can't find, is descriptions of how elastic the economy is going to be, how gradually is it going to get worse, or how abruptly is it going to get worse. We see lots of pictures of where the number of barrels of oil.
+At least we're finally starting to see in the mainstream media, even we're beginning to see on radio stations like this. Yes, that people are starting to actually discuss that there isn't so much oil that it'll last for a million years.
+
+[02:45:04] Art Bell:  
+That's true.
+
+[02:45:05] Caller 17:  
+But the thing we're not yet seeing, and I've been looking and I can't find, is descriptions of how elastic the economy is going to be, how gradually is it going to get worse, or how abruptly is it going to get worse. We see lots of pictures of where the number of barrels of oil.
 
 [02:45:24] Art Bell:  
 All right, all right. That's a really good question, Matt. Well, how drastic, you know, how drastic a slide, and how quick, and so forth.

@@ -890,7 +890,7 @@ Sure.
 And I'm going to stay here. I'm going to put my 25 years in. So I doubt very seriously I would let anybody, you know, my name, address, and all this other, what department and stuff like. I doubt very seriously I'd let anybody document that even after I retired.
 
 [01:09:20] Art Bell:  
-Well, I hardly appreciate your coming forward and telling the story.
+Well, I heartily appreciate your coming forward and telling the story.
 
 [01:09:23] Caller 2:  
 Anytime.

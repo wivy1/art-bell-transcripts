@@ -1501,7 +1501,7 @@ Absolutely.
 Take care, my friend.
 
 [02:50:58] Colm Kelleher:  
-Thank you very much. Now.
+Thank you very much.
 
 [02:51:02] Art Bell:  
 I'll be back tomorrow night. But there you've got it, the straight stuff. Colm Kelleher. From the high desert. Good morning.

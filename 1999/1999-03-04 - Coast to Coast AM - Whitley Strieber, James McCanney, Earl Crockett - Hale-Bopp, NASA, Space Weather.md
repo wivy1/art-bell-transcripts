@@ -961,7 +961,7 @@ So there's still enough that the object's still there.
 [00:48:08] Art Bell:  
 Yeah, but revisiting for a second, the first photograph Chuck Shramek took, then the supposed university professor photograph that our friend down in Atlanta, Courtney Brown, Professor Brown at Emory, still will not tell us where he got.
 
-[00:48:25] Whitley Strieber:  
+[00:48:25] Art Bell:  
 Let me ask you.
 
 [00:48:26] Art Bell:  

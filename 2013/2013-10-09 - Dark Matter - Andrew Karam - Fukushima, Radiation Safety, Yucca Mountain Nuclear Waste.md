@@ -430,7 +430,7 @@ Oh, I hear you, but we don't know where the hell they are right now. Oh, so we d
 Yeah, chances are that it's not, but it's probably congealed in one big lump or mixed in with concrete and steel and other stuff that melted. But it almost certainly does not have that really precisely engineered geometry that lets you sustain a criticality.
 
 [00:49:25] Art Bell:  
-So they did measure some bursts at one point. I'm mentioning this.
+So they did measure some bursts at one point. That's the reason I'm mentioning this.
 
 [00:49:31] Andrew Karam:  
 Yeah, I know that they've measured bursts of radioactivity, but that's more likely to be coming from the water entering a pocket of radioactivity and carrying some out. That's a more likely cause. And what I base that on is that I haven't seen reports of any of the short-lived radionuclides that you would expect to see if there was criticality occurring. So it's more the longer-lived stuff that, to me, seems to be more indicative that water is carrying away stuff that was always there rather than new stuff being formed.
@@ -451,10 +451,10 @@ No, that's a very real concern.
 Uh huh.
 
 [00:51:23] Andrew Karam:  
-I do not know what it is that they're doing about that, but yeah, the way that something like that could happen would be if it were to collapse, lose its cooling water, and before they could start to cool it again, if the temperature increased to the point where the spent fuel were to melt, yeah, and then you could start releasing some of the more volatile radionuclides like the cesium-137 into the air by now. Yeah, by now pretty much all the iodines decayed away. But that's a plausible scenario. I don't.
+I do not know what it is that they're doing about that, but yeah, the way that something like that could happen would be if it were to collapse, lose its cooling water, and before they could start to cool it again, if the temperature increased to the point where the spent fuel were to melt, yeah, and then you could start releasing some of the more volatile radionuclides like the cesium-137 into the air by now. Yeah, by now pretty much all the iodines decayed away. But that's a plausible scenario.
 
 [00:51:54] Art Bell:  
-Sorry to hear that.
+I'm sorry to hear that.
 
 [00:51:55] Andrew Karam:  
 Well, I don't know how likely it is, but it's something that could happen.
@@ -1676,7 +1676,7 @@ Um, I, I just wanted to give you one statement and then one comment.
 All righty, sure.
 
 [02:18:06] Caller 15 (Scott):  
-I used to live in northern Japan. I was stationed at Misawa Air Base in northern Japan, and I've got a lot of friends there that are really worried about it. So, you know, we're just I've been offered jobs to go back, and I've kind of been hesitant to do that. So I know that it's not just me. I know it's not just my friends that are in the Air Force. I know it's a lot of other people out there that are quite scared of the area. So you know, and I don't think my answer off the air, but I was just kind of curious what your thoughts on being frightened over this in that area of Japan because it seems like they're talking about getting it fixed and not really reporting at all.
+I used to live in northern Japan. I was stationed at Misawa Air Base in northern Japan, and I've got a lot of friends there that are really worried about it. So, you know, we're just I've been offered jobs to go back, and I've kind of been hesitant to do that. So I know that it's not just me. I know it's not just my friends that are in the Air Force. I know it's a lot of other people out there that are quite scared of the area. So you know, and I'll take my answer off the air, but I was just kind of curious what your thoughts on being frightened over this in that area of Japan because it seems like they're talking about getting it fixed and not really reporting at all.
 
 And then my question was about future technologies. I was kind of curious what you thought about, like using some form of molten sodium or something, using almost like a dynamo effect instead of nuclear energy, using a dynamo.
 

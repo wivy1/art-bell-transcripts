@@ -254,7 +254,13 @@ And also, too, I like it if I may just say one thing: you are a great person. Yo
 Thank you very much. That's very kind. But look, all right, here we go again. Listen to me. I am not a great person. That's all. I mean, not in the sense of great people, as I understand them to be. Men who are nation changers, men who bring peace to the world, men who go to the moon, men you know, the normal or men who rush into burning buildings. I'm a talk show host. That's a talent, and I wouldn't dare put myself in the category of great person. Not talented, maybe. Certainly with a you know a great talent toward the kind of work I do, but great person that's a special category, and you know it's like people fly to the moon, people who lead countries and change the world. These are great people. Wildcard line, you're on the air. Hello.
 
 [00:32:32] Caller 6:  
-Yes. Good evening, Art. Good evening, sir. I just wanted to offer a possible correction regarding a caller you had earlier talking about your interview last night.
+Yes. Good evening, Art.
+
+[00:32:34] Art Bell:  
+Good evening, sir.
+
+[00:32:35] Caller 6:  
+I just wanted to offer a possible correction regarding a caller you had earlier talking about your interview last night.
 
 [00:32:44] Art Bell:  
 Okay.

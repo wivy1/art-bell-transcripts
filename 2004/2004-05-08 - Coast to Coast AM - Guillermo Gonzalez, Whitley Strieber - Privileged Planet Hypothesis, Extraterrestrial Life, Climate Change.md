@@ -1308,7 +1308,13 @@ Yeah.
 Right.
 
 [01:53:30] Guillermo Gonzalez:  
-Well, that's true, but I don't think I don't know if that would make the thought processes of a person with a finger on the red button say, "Well, there's people on Mars, so I'll push the button." Well, I don't know. I'm skeptical that that would make it that much more probable that they would push the button and therefore decide to annihilate ourselves. And but yeah, there are the threats besides nuclear war: there's biological warfare,
+Well, that's true, but I don't think I don't know if that would make the thought processes of a person with a finger on the red button say, "Well, there's people on Mars, so I'll push the button."
+
+[01:53:40] Art Bell:  
+Well, I don't know.
+
+[01:53:41] Guillermo Gonzalez:  
+I'm skeptical that that would make it that much more probable that they would push the button and therefore decide to annihilate ourselves. And but yeah, there are the threats besides nuclear war: there's biological warfare,
 
 [01:53:55] Art Bell:  
 And then there's also this interesting recent research, Professor, about our climate and the possibility of a rapid, perhaps very rapid, climate change. And there's all those old troubling things about woolly mammoths with the leaves frozen there in their mouths and digestive tracts.

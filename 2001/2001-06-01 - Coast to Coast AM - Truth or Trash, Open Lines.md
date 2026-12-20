@@ -1273,7 +1273,7 @@ Well, a pop, he just falls back on the ground, halfway knocked out. Looks like h
 Yeah.
 
 [01:03:31] Caller 23 (Clifford):  
-Well, mama said, "Well, mom's makes some. Me and my two little man, my brother, we kind of nervous and scared. We don't what think. My mama said makes us kind of calm and like, well, heck, if Everett ain't got him, ain't no knife deal to get him. So she walks on over there, and that's the big old black object, eating it, dying, and saying nothing, and everything. She leans over, look at Daddy, and Daddy, he's coming. She coming to thought couldn't come in too, and he looks up at Mama, and his first words come out of his mouth is, "Did we get him?" Well, you know what he hit, Art? It was a stump. It was about a six or seven foot stump. It was knocked him out just about cold. And my Mama and Daddy, we, my Mama hit him on the ground.
+Well, mama said, "Well, mom's makes some. Me and my two little man, my brother, we kind of nervous and scared. We don't what think. My mama said makes us kind of calm and like, well, heck, if Everett ain't got him, ain't nothing I can do to get him. So she walks on over there, and that's the big old black object, eating it, dying, and saying nothing, and everything. She leans over, look at Daddy, and Daddy, he's coming. She coming to thought couldn't come in too, and he looks up at Mama, and his first words come out of his mouth is, "Did we get him?" Well, you know what he hit, Art? It was a stump. It was about a six or seven foot stump. It was knocked him out just about cold. And my Mama and Daddy, we, my Mama hit him on the ground.
 
 [01:04:22] Art Bell:  
 Hold on, just hold on, please. Without submitting that to a jury, I'm just going to guess, and I'm going to say, I'm going to say, truth.

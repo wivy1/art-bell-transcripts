@@ -64,7 +64,7 @@ Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5
 [00:29:31] Art Bell:  
 Well, here's some cheering news for Monday. Three of the Antarctic's largest glaciers are rapidly thinning. Associated Press story, and in the last ten years, have lost up to 150 feet of thickness in some places. Holy mackerel! 150 feet of thickness in some places. The three glaciers in western Antarctica have collectively lost 37.6 cubic miles to the ocean. Holy moly, that's enough to raise global sea levels by fifteen thousandths of an inch. What's really important, said one scientist, is that we see these glaciers changing with time in a surprising manner, meaning they're beginning to melt faster and faster. Now, this also coincides with the news about Mars, right? That that you know they just somehow left the Earth part out of it. I say again, I really think, and I've thought for a long time that it's all connected to the action on the sun, whether it's on Mars or here.
 
-[00:30:52] Dane Spotts:  
+[00:30:52] Dane Spotts (recording):  
 You've heard Art Bell talk about technical remote viewing and how the military kept it a secret for 17 years. I'm Dane Spotts, CEO of PSI TECH, the company that ushered this classified technology out of military intel. PSI TECH is looking for qualified people to become skilled remote viewers. Call me at 1-800-600-4001, and I'll send you a free video that shows you how. And for the first 500 callers, I'll enclose a special report on the next terrorist attack. Listen, a skilled remote viewer really can foretell future events, discover medical cures, missing people, new inventions, business trends, lost treasures, even win at the racetrack. Call 1-800-600-4001 for your free video and special report on the next terrorist attack for just the cost of shipping. The number is 800-600-4001 or online at `remoteviewing.com`.
 
 [00:31:52] Art Bell:  
@@ -673,7 +673,7 @@ Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255, 
 [01:29:45] Art Bell:  
 I mean, you've got to admit that Ed has just hit these dead on the money, dead on the money, and now he's sticking his neck out. My phrase, he says, not about the Brokaw letter, the anthrax Brokaw letter. So we're going to talk in some detail about that coming up in just a moment. If you will keep it where you've got it,
 
-[01:30:09] Dane Spotts:  
+[01:30:09] Dane Spotts (recording):  
 You've heard Art Bell talk about technical remote viewing and how the military kept it a secret for 17 years. I'm Dane Spotts, CEO of PSI TECH, the company that ushered this classified technology out of military intel. PSI TECH is looking for qualified people to become skilled remote viewers. Call me at 1-800-600-4001 and I'll send you a free video that shows you how. And for the first 500 callers, I'll enclose a special report on the next terrorist attack. Listen, a skilled remote viewer really can foretell future events, discover medical cures, missing people, new inventions, business trends, lost treasures, even win at the racetrack. Call 1-800-600-4001 for your free video and special report on the next terrorist attack for just the cost of shipping. The number's 800-600-4001 or online at `remoteviewing.com`.
 
 [01:31:40] Art Bell:  

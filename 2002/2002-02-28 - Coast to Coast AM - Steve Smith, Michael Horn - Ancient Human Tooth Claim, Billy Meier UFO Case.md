@@ -80,7 +80,13 @@ Yeah, this area was prehistorically an inland sea. The Gulf of Mexico went up in
 Mm-hmm.
 
 [00:13:22] Steve Smith:  
-And so, eons of sedimentation building built the limestone layers that are the bedrock underneath this part of the country. Okay, and he would crack these samples open and see if he could find any fossils in them. In one particular sample, he had one of these little spelunker type hammers and hit it, and it broke into two pieces. And something fell out on the table in front of him, and he picked it up and looked at it, and he said it looked like a tooth. And he took it to the man that owned the company. I don't believe it was a big company, and showed it to him. And the man thought it was some kind of a little hoof or something. He didn't know what it was, and it was just curiosity. And my dad put in a little sample glass sample vial and kind of put it away. And we would get it's in a shoebox with rock samples. And when we were growing up, we'd get it out and look at it, and then look at the rocks, the different. In fact, there's even a core piece of a core sample in the shoebox. So something that you know, like as a kid, you'd ask your dad about. Yeah, yeah, of course, it had the some tiny fossils in it, so that was fascinating for us as kids, you know. And I forgot all about it. And a few years ago, I had just read Graham Chapman's Fingerprints of the Gods.
+And so, eons of sedimentation building built the limestone layers that are the bedrock underneath this part of the country. Okay, and he would crack these samples open and see if he could find any fossils in them. In one particular sample, he had one of these little spelunker type hammers and hit it, and it broke into two pieces. And something fell out on the table in front of him, and he picked it up and looked at it, and he said it looked like a tooth. And he took it to the man that owned the company. I don't believe it was a big company, and showed it to him. And the man thought it was some kind of a little hoof or something. He didn't know what it was, and it was just curiosity. And my dad put in a little sample glass sample vial and kind of put it away. And we would get it's in a shoebox with rock samples. And when we were growing up, we'd get it out and look at it, and then look at the rocks, the different. In fact, there's even a core piece of a core sample in the shoebox.
+
+[00:14:38] Art Bell:  
+So something that you know, like as a kid, you'd ask your dad about?
+
+[00:14:42] Steve Smith:  
+Yeah, yeah, of course, it had the some tiny fossils in it, so that was fascinating for us as kids, you know. And I forgot all about it. And a few years ago, I had just read Graham Chapman's Fingerprints of the Gods.
 
 [00:15:02] Art Bell:  
 Graham Hancock,
@@ -647,7 +653,7 @@ You know, on And Yet They Fly. The my book website. We already took some of the 
 Okay, now wait a minute. I'm on and yet they fly dot com. Right. Oh, where is oh photo gallery? Okay, what a dummy. Right below this, I see it. Photo gallery and oh yes, oh yes. Click on an image to enlarge. These are spectacular photographs, folks. And I of course it's bogging down because everybody in the world is going up there right now.
 
 [01:08:16] Michael Horn:  
-Well, there's over seventy in the book. These you can tell from the book you have in your hands, aren't they? Nice color plates. It's not a cheap production. They've got over seventy color photos in there, and not only do they have color photos of the ships, which are outstanding, some of the landing tracks, the beam weapon that they loaned him.
+Well, there's over seventy in the book. These you can tell from the book you have in your hands. They're nice color plates. It's not a cheap production. They've got over seventy color photos in there, and not only do they have color photos of the ships, which are outstanding, some of the landing tracks, the beam weapon that they loaned him.
 
 [01:08:32] Art Bell:  
 Right.
@@ -776,7 +782,13 @@ Oh no, no, I agree completely. We're a technological society, and the spiritual 
 What we haven't done, if we want to take their perspective on it, and it doesn't take an ET maybe to come up with this conclusion as well, we haven't been cultivating certain things like wisdom, understanding, self reflection. It's not part of the overall world's preoccupation at this point and for some time. They are very critical, and this will offend people. But you know what? They're equal opportunity offenders. They've got something bad to say about everybody too. They feel that we are too trapped in our belief systems, that we give in to grabbing onto a cult, a religion, a belief system, and instead of being able to think and question and challenge our way through and seek answers from within ourselves, the kind of you know might sound a little bit of a stereotypical statement, but to them, this is what we do miss, and because of that, we've been just plunging into a self-destructive greed and materialism that they are telling us will be our undoing. And this is mapped out, and it has been mapped out by them and others from their races for centuries, in the form of prophecies, in the forms of directions or hints, or having somebody come forward to announce certain things at a certain time. And they're saying that basically we do not see the signposts; we neglect to recognize what's going on when an event occurs that's been prophesied. We are not understanding that the consequence of that leads to the next thing that's prophesied. A prophet.
 
 [01:19:35] Art Bell:  
-All right, all right, all right. Yes, yes. Let's review some of the Meier or Pleiadian prophecies through Meier that have been made and have come true. That'll help. What can you tell us about that?
+All right, all right.
+
+[01:19:35] Michael Horn:  
+Do you see what I'm saying?
+
+[01:19:36] Art Bell:  
+Yes, yes. Let's review some of the Meier or Pleiadian prophecies through Meier that have been made and have come true. That'll help. What can you tell us about that?
 
 [01:19:47] Michael Horn:  
 Let me do that. And let me just say, I got an email from the publisher. They said the email the site apparently are you reach a lot of people.
@@ -1060,7 +1072,7 @@ The Prime Directive.
 Probably so. I'm not a science fiction fan. People always talk about Star Trek.
 
 [01:40:18] Art Bell:  
-I don't. Prime Directive is simple. You don't interfere with developing civilizations. There you go. You know, with higher technical stuff. Okay, don't do it.
+The Prime Directive is simple. You don't interfere with developing civilizations. There you go. You know, with higher technical stuff. Okay, don't do it.
 
 [01:40:27] Michael Horn:  
 Well, a lot of the stuff that I've been telling you so far, by the way, are from the contact notes. A lot of this is in And Yet They Fly. People can read it, and they can actually trace this back and know that it was published on the dates.

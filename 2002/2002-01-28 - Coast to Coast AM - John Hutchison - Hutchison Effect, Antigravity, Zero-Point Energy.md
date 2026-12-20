@@ -793,7 +793,10 @@ All linked together.
 Yeah, I've tried experiments with one being omitted, and then nothing would happen.
 
 [00:43:53] Art Bell:  
-Okay. Do you remember when you first saw your first anomalous occurrence? As you were, I mean, what when you when you began experimenting with all of this, John? What did what were your expectations? What did you expect to happen in the very early days?
+Okay. Do you remember when you first saw your first anomalous occurrence? As you were, I mean, what when you when you began experimenting with all of this, John? What did what were your expectations? What did you expect to happen?
+
+[00:44:08] John Hutchison:  
+In the very early days?
 
 [00:44:10] Art Bell:  
 Yes.

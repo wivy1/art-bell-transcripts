@@ -1742,7 +1742,13 @@ You know what? That's changing. And certainly now that is true. Yes.
 Yes.
 
 [01:53:38] Art Bell:  
-And I'm not going to, you know, as I said, I'm not going to turn them down. I can't think of any reason to turn them down. Why wouldn't you right now? And we'll give them the ratings guarantee. Okay. So let me go on. There's this interesting experiment going on up in Portland. We're on a big one there, KXL, big, big, big, right? And when the ratings come out, there's going to be a shock that goes across the American radio community. And I'll leave it at that.
+And I'm not going to, you know, as I said, I'm not going to turn them down. I can't think of any reason to turn them down.
+
+[01:53:45] Caller 21 (Michael):  
+Why would you, right?
+
+[01:53:46] Art Bell:  
+And we'll give them the ratings, guaranteed. Okay. So let me go on. There's this interesting experiment going on up in Portland. We're on a big one there, KXL, big, big, big, right? And when the ratings come out, there's going to be a shock that goes across the American radio community. And I'll leave it at that.
 
 [01:54:14] Caller 21 (Michael):  
 Oh, exciting! I certainly hope that you're getting good ratings up there. Anyway, my final question is one that sort of just came up in the past hour.

@@ -1532,4 +1532,4 @@ Yeah, that's a good idea. Let me go to work on that, Russell. In the meantime, w
 Thank you very much. It's always a pleasure to talk with you.
 
 [02:52:26] Art Bell:  
-Good night, Russell Targ. Again, his book "Limitless Mind: A Guide to Remote Viewing and Transformation of Consciousness." Well, folks, listen, that's it for tonight. Tomorrow night, anything goes. By the way, suggestions welcome. `artbell@mindspring.com` or `artbell@aol.com`.
+Good night. Russell Targ, again, his book "Limitless Mind: A Guide to Remote Viewing and Transformation of Consciousness." Well, folks, listen, that's it for tonight. Tomorrow night, anything goes. By the way, suggestions welcome. `artbell@mindspring.com` or `artbell@aol.com`.

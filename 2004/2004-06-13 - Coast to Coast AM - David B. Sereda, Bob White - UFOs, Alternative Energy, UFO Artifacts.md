@@ -209,7 +209,13 @@ Well, they see only one scientist told me that, and then he later denied that he
 Why do you think he would say it and then retract it?
 
 [00:11:43] Bob White:  
-You know, I think the reason is is because he didn't want publicity, and I didn't know that. And I called a newspaper reporter and told him in our small little community here in Springfield. I see. He's a friend of mine, and I told him what the scientist said, and he called the scientist who incidentally works for Los Alamos, and he denied he said it because he. The nearest I can figure out is he didn't want publicity.
+You know, I think the reason is is because he didn't want publicity, and I didn't know that. And I called a newspaper reporter and told him in our small little community here in Springfield.
+
+[00:11:53] Art Bell:  
+I see.
+
+[00:11:54] Bob White:  
+And he's a friend of mine, and I told him what the scientist said, and he called the scientist who incidentally works for Los Alamos, and he denied he said it because he. The nearest I can figure out is he didn't want publicity.
 
 [00:12:07] Art Bell:  
 Well, well, I understand that, Bob. These are men with reputations, jobs, and families.

@@ -1445,16 +1445,16 @@ Yes, absolutely. I would say as late as. Let me see. I'll give you the exact dat
 All right. Oh yes, please do.
 
 [01:44:38] Sean David Morton:  
-We're looking at April. Here we go. April of 2000. I actually got it right here. April of 2001.
+We're looking at April. Here we go. April of 2000. I actually got it right here.
 
-[01:44:47] Art Bell:  
+[01:44:46] Art Bell:  
+April of 2001.
+
+[01:44:47] Sean David Morton:  
 2002\.
 
-[01:44:48] Sean David Morton:  
-April 2002. I'm sorry. April 2002.
-
-[01:44:50] Art Bell:  
-Yeah.
+[01:44:48] Art Bell:  
+April 2002. I'm sorry. April of 2002.
 
 [01:44:51] Sean David Morton:  
 There's some you know some heavy duty stuff going on. There's once again at the same time the market was crashing. I also saw interest rates going down to two percent, which is we've got now, and I saw unemployment going up to 6.5, which is on its way to doing. But at the same time, the market is climbing. I guess we can talk about this now. But between April and June of 2002 is going to be the steady rise in the markets. That's where it's going to really pick up and pick up stability. By December of next year, the confidence in the market will be very very high. It'll be back up into the realm of high 11,000, 12,000 or so.

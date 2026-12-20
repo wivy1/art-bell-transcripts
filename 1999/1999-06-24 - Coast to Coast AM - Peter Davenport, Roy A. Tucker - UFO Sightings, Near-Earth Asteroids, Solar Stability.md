@@ -309,10 +309,10 @@ Yeah.
 That was-
 
 [00:21:41] Peter Davenport:  
-Right. Not only does it seem precise, but what they describe is very similar to what I think we'll hear our next eyewitness, Owen Mitchell, describe. And I'm going to leave it to him to discuss some of his background, some of his credentials in the military and aviation, and allow him to share with our listeners tonight what it was that he experienced and what he saw near Lava Hot Springs, Idaho, on Sunday night. Are you there, Owen?
+Right. Not only does it seem precise, but what they describe is very similar to what I think we'll hear our next eyewitness, Owen Mitchell, describe. And I'm going to leave it to him to discuss some of his background, some of his credentials in the military and aviation, and allow him to share with our listeners tonight what it was that he experienced and what he saw near Lava Hot Springs, Idaho, on Sunday night.
 
 [00:22:10] Art Bell:  
-Owen?
+Are you there, Owen? Owen?
 
 [00:22:11] Owen Mitchell:  
 Sure I am.

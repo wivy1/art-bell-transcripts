@@ -316,13 +316,19 @@ Okay, so I was actually going to see if your guest would discuss symbolism at al
 Well, no, he's not here yet.
 
 [00:24:21] Caller 6 (Kevin):  
-Oh, he's not. No. Okay.
+Oh, he's not?
+
+[00:24:22] Art Bell:  
+No.
+
+[00:24:23] Caller 6 (Kevin):  
+Okay.
 
 [00:24:24] Art Bell:  
 Haven't you been listening?
 
 [00:24:26] Caller 6 (Kevin):  
-Part of me.
+Pardon me?
 
 [00:24:26] Art Bell:  
 Haven't you been listening?
