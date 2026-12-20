@@ -2993,7 +2993,7 @@ Well, no, it was a hand.
 It was a hand on a deer.
 
 [02:34:59] Caller 30:  
-Right. This was the only recollection I had of the dream. In subsequent years, I've had flashes of continuations of this dream, where all the deer had hands and they were taking me by both hands. And I remember how I was feeling very calm and very relaxed. And it was until a few years later, after I was having more flashes of dream, where I was, you know, going towards the light, and I looked back at my car. Yes, the deer were by my car, and they were following me, and there was one or two standing by this light. Until I read this book by John Mack.
+Right. This was the only recollection I had of the dream. In subsequent years, I've had flashes of continuations of this dream, where all the deer had hands and they were taking me by both hands. And I remember how I was feeling very calm and very relaxed. And it wasn't until a few years later, after I was having more flashes of dream, where I was, you know, going towards the light, and I looked back at my car. Yes, the deer were by my car, and they were following me, and there was one or two standing by this light. Until I read this book by John Mack.
 
 [02:35:38] Art Bell:  
 Yes,

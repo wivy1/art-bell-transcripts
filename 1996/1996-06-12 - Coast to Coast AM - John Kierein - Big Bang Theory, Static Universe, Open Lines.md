@@ -375,7 +375,7 @@ Oh, great, Art. This is Jennifer from Sonora, California. Yes. And I have a degr
 All right. Anything, John?
 
 [00:52:18] John Kierein:  
-Well, I've not really looked into that at all, so I really can't can't comment on that.
+Well, I've not really looked into that at all, so I really can't comment on that.
 
 [00:52:23] Art Bell:  
 All right. Then

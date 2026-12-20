@@ -1702,7 +1702,7 @@ And I just wanted to throw in an idea. What we're doing is not only sending the 
 And I wanted to, if possible, give out my phone number because anybody in Washington State who wants to call me, I'll pay the postage and send a copy of a blank declaration to -
 
 [02:10:08] Art Bell:  
-I'm sorry, caller. Without, without checking it out, I can't just let you give out a phone number.
+I'm sorry, caller. Without checking it out, I can't just let you give out a phone number.
 
 [02:10:12] Caller 20 (Mike):  
 Okay.

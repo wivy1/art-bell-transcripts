@@ -575,7 +575,7 @@ I can't believe it. You know, I skipped over two pages, and that's exactly what 
 My, all right, Doctor. Hold on a moment. We're going to break here at the bottom of the hour. Well, have we got your attention? Certainly, the good professor has mine. We're going to break, and we'll be right back and try and digest all of this. I'm Art Bell. This is CBZ.
 
 [01:00:27] Art Bell:  
-All right, again, these are developing events, and I want to be careful. You never you never know for sure about these things. I mean, this is momentous news to say the least, and I suppose there could be inaccuracies in it. So I want you to be careful with regard to what you're hearing. I'm sure Professor Brown doesn't feel that way. As a matter of fact, let's find out, Professor. Are you there?
+All right, again, these are developing events, and I want to be careful. You never know for sure about these things. I mean, this is momentous news to say the least, and I suppose there could be inaccuracies in it. So I want you to be careful with regard to what you're hearing. I'm sure Professor Brown doesn't feel that way. As a matter of fact, let's find out, Professor. Are you there?
 
 [01:00:53] Courtney Brown:  
 Well, actually, Art, what I want to say is that I am sharing our data. This is these are three studies. These are three remote viewing probes that were just done literally this evening. It's not a full blown study, but these are very good remote viewers. And so I'm just sharing the data for whatever it's worth.

@@ -1762,7 +1762,7 @@ But the lady who lives here in this house built it, and I used to think with all
 I wouldn't like that.
 
 [02:02:30] Caller 25 (Jillian):  
-She's never- she's never threatened me. Every evening at ten o'clock, she comes in the front door, and every morning about-
+She's never threatened me. Every evening at ten o'clock, she comes in the front door, and every morning about-
 
 [02:02:39] Art Bell:  
 You mean the door opens?

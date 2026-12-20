@@ -1130,10 +1130,10 @@ You can't destroy an idea.
 You can't destroy it. So there you have it. Since you have a power which is the soul to know things, and that power cannot have parts outside of each other, it can't be destroyed.
 
 [01:36:40] Art Bell:  
-So when people say life cannot be destroyed because there are electrical impulses, and they simply don't cease to exist, even though you physically do. Those impulses, in some manner, continue.
+So when people say life cannot be destroyed because there are electrical impulses, and they simply don't cease to exist, even though you physically do, those impulses, in some manner, continue?
 
 [01:36:54] Anthony Rizzi:  
-Well, we're saying immaterially because impulses, electrical impulses, are an aspect of material things. So when we're saying non-material, we're talking about something that has no parts outside of each other. So it's not electrical. It's not something physical. It's something non-material, and that's the part that has to live because that can't. You can't destroy it because it has no parts outside of each other. The reason physical things are destroyed is because they have one part outside the other, and another part comes and intrudes, and breaks it apart. But you can't have that once you have something that has no parts outside of it.
+Well, we're saying immaterially because impulses, electrical impulses, are an aspect of material things. So when we're saying non-material, we're talking about something that has no parts outside of each other. So it's not electrical. It's not something physical. It's something non-material, and that's the part that has to live because you can't destroy it, because it has no parts outside of each other. The reason physical things are destroyed is because they have one part outside the other, and another part comes and intrudes, and breaks it apart. But you can't have that once you have something that has no parts outside of it.
 
 [01:37:29] Art Bell:  
 So then, describe to me the kind of immortality you're referring to. Are you suggesting then that we live on in the sense that our ideas live on?

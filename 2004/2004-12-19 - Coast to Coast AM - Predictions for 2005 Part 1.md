@@ -3083,7 +3083,7 @@ Yeah, I know. Well, see, the thing about it is that in both aspects of this drea
 All right, got it marked down. I mean, look what already occurred after 9/11 to the aircraft industry. Yikes!
 
 [02:37:58] Caller 54 (Jim):  
-Well, no doubt about it, and you know we're living on credit cards, and the U.S. is in debt, and we're trying to buy real estate without any debt, and something is going to trigger it, and this house of cards is going to start falling, and not as it ripples across the United States. I also feel like, according to this prediction, it's going to ripple for some of our friends up north of the border in Canada.
+Well, no doubt about it, and you know we're living on credit cards, and the U.S. is in debt, and we're trying to buy real estate without any debt, and something is going to trigger it, and this house of cards is going to start falling. And as it ripples across the United States, I also feel like, according to this prediction, it's going to ripple for some of our friends up north of the border in Canada.
 
 [02:38:22] Art Bell:  
 All right, got it. Collapse of a large corporation, and the ripples of that through the U.S. and Canada. That would not surprise me, and I'm sure many of the rest of you would not be surprised. And it could be that we have a financial house of cards set up right now. We do have a lot. I think what the maximum, the most credit card individual debt that we've had in all time, or something, and everybody's in debt. And so, yeah. East of the Rockies, you're on the air. Hi.

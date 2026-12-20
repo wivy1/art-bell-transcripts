@@ -2990,7 +2990,7 @@ Yes, sir.
 And we saw some really bizarre lights, and we just wondered if anybody else had seen anything like that, or if you've ever heard about anything like that. Just like low blinking lights, where there didn't seem to be any structures or houses or anything to make any sense of it. You know, you go back through the Badlands the next day, and there's just nothing out there except these bizarre rock formations and everything. Nothing that seems like it would be giving off.
 
 [02:49:16] Art Bell:  
-Yeah, I've got to admit, on long drives through the kind of areas that you're talking about, for me down in Texas a lot in Arizona, and I'm not. I do a lot of night driving because I prefer night driving actually, and you do see these things off in the distance that you never seem to get closer to, and they just sort of hang there and twinkle at you. It's really weird. I know what you're talking about, but I have no idea what it is.
+Yeah, I've got to admit, on long drives through the kind of areas that you're talking about, for me down in Texas a lot, in Arizona, and I do a lot of night driving because I prefer night driving, actually, and you do see these things off in the distance that you never seem to get closer to, and they just sort of hang there and twinkle at you. It's really weird. I know what you're talking about, but I have no idea what it is.
 
 [02:49:41] Caller 30:  
 Two other points. One, can you tell us where we can find out more information about that tape that you played of the noises in the holes in Siberia?

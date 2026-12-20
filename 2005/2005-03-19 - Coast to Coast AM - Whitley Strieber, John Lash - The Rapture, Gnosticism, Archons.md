@@ -1681,7 +1681,7 @@ Yes.
 Oh, okay. You got me.
 
 [02:30:20] Art Bell:  
-That would be where. All right,
+That would be you. Where are you? All right,
 
 [02:30:22] Caller 5:  
 Terrific. From Vermont.

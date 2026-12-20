@@ -41,7 +41,7 @@ All righty. What's up there?
 Several. I think it was several years ago. Mel was supposed to give a dime to Richard Hoagland.
 
 [00:17:13] Art Bell:  
-Oh yeah, I remember. I never,
+Oh, yeah, I remember that.
 
 [00:17:16] Caller 1 (Jerry):  
 Yeah, I never heard anything else about that.

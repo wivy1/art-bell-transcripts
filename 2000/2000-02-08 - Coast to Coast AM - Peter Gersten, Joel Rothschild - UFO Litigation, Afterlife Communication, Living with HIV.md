@@ -846,10 +846,10 @@ Well, having come from the background you've come from, you know, being an athei
 I have a different sense of God. In my description of God, I can tell you in a very simple, quick analogy. I saw a very famous rabbi and a cardinal one time debating on debating the nature of God. And at the end of the wrap up, the the rabbi says to the cardinal, " Look, let's just cut through to the chase. For two thousand years, Christians have believed that mankind is intrinsically bad. We inherit original sin, and we have to go to Jesus. We have to go to God for forgiveness. God being an outside source. For four thousand years, Jews have believed that mankind is intrinsically good. When we mess up, we go to God for forgiveness. My personal philosophy, after living through these experiences, that God's not an outside source, that we are all a grain of sand. Collectively, we make up a beach. The beach is God, and it's the responsibility of each of us to shine our own grain of sand so the beach is as beautiful as it can be. I don't know if that makes sense, but that's the way that I feel about it.
 
 [01:18:24] Art Bell:  
-Does that philosophy include, you know, a grain of sand and a greater consciousness? All sounds like a collective thing, but the messages you got were individual and specific, and not from a collective. Do you think there's a period of time when the individual is not yet part of the collective, when when individual action of the kind that began when Albert died, can occur.
+Does that philosophy include, you know, a grain of sand and a greater consciousness? All sounds like a collective thing, but the messages you got were individual and specific, and not from a collective. Do you think there's a period of time when the individual is not yet part of the collective, when individual action of the kind that began when Albert died can occur?
 
 [01:18:52] Joel Rothschild:  
-Wait, are you asking me if if the individual is part of the collective?
+Wait, are you asking me if the individual is part of the collective?
 
 [01:18:56] Art Bell:  
 Well, not part of the collective after death, or well, in other words, not immediately part of the collective.

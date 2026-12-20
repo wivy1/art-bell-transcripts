@@ -1402,7 +1402,7 @@ In the- once you start forming this material world, and once consciousness gets 
 But again, it's all from a single consciousness,
 
 [02:07:33] Fred Alan Wolf:  
-Right. And that's where the devil comes about. That's where all his evil and goods comes in. It starts to happen during this phase of what the Christians would call the Great Fall. It comes about in this kind of phase, and it makes perfect sense to me because the only way that you can really make conscious enter into it, the only way God can play with this stuff is He's got to get involved in it. He, she, whatever you want to call God, can't she can't remain outside of what she's created. She has to get involved in it, and getting involved in it means tinkering with it, and in getting involved in it, it means becoming it as well.
+Right. And that's where the devil comes about. That's where all his evil and goods comes in. It starts to happen during this phase of what the Christians would call the Great Fall. It comes about in this kind of phase, and it makes perfect sense to me because the only way that you can really make conscious enter into it, the only way God can play with this stuff is He's got to get involved in it. He, she, whatever you want to call God, she can't remain outside of what she's created. She has to get involved in it, and getting involved in it means tinkering with it, and in getting involved in it, it means becoming it as well.
 
 [02:08:14] Art Bell:  
 Well, let's talk about an instant of particular involvement. Earlier in the program, I asked you where you would like to go or when you would like to go, and you mentioned the formation of the Nazi movement.
@@ -1771,7 +1771,7 @@ Yes, sir. When Einstein developed his mass-energy equation, he threw out the neg
 Well, hold on. Did Einstein throw out the negative?
 
 [02:38:54] Fred Alan Wolf:  
-Well, not. It kind of depends on how you look at that. There is, I mean, the basic equation has squares in it, so you might say there is the possibility of negative appearance. So in that sense, you could say maybe he did throw it out. But there's a little bit more to it than that. It's not quite that simple. It really is Dirac, Paul Adrien Maurice Dirac, who in solving the quantum mechanics of the things that Einstein discovered, realized that he couldn't throw out the negative mass solution.
+Well, it kind of depends on how you look at that. There is, I mean, the basic equation has squares in it, so you might say there is the possibility of negative appearance. So in that sense, you could say maybe he did throw it out. But there's a little bit more to it than that. It's not quite that simple. It really is Dirac, Paul Adrien Maurice Dirac, who in solving the quantum mechanics of the things that Einstein discovered, realized that he couldn't throw out the negative mass solution.
 
 [02:39:28] Art Bell:  
 Okay, there you are, caller. What was the second question?

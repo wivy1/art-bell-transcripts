@@ -1669,7 +1669,7 @@ Or, caller, do you have any reason to believe they're not calcium deposits?
 Well, no. However,
 
 [01:55:59] Budd Hopkins:  
-Well, my feeling is that if you're really concerned about it, serious about it, I really haven't looked at by an ENT man is what you really need to do. What? And he can tell you whether it's strange or whether it's an explanation. And
+Well, my feeling is that if you're really concerned about it, serious about it, I'd really have it looked at by an ENT man is what you really need to do. What? And he can tell you whether it's strange or whether it's an explanation. And
 
 [01:56:13] Art Bell:  
 In other words, caller, go to the doctor.

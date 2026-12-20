@@ -55,7 +55,7 @@ That's a good question. You know, you think on terms of more of a microbiology k
 Do you think it will be friendly or do you think it will be? Let's see how to put this.
 
 [00:15:18] Caller 1 (Marty):  
-Get angry or not wanting us there,
+Looking angry or not wanting us there?
 
 [00:15:23] Art Bell:  
 Or worse yet, hungry.
