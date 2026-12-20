@@ -8,7 +8,7 @@
 The following program is made possible by a grant from the Bigelow Foundation. Welcome to Area 2000. This program introduces our listeners to the scientific approach to discussion of two particular subjects: UFOs and near death and after death experiences. To contact the Bigelow Foundation during the work week, call Angela Thompson between nine a.m. and five p.m. at area code 702-456-1606. That's Angela Thompson at area code 702-456-1606. And now, Area 2000.
 
 [00:00:39] Art Bell:  
-On Halloween. Good evening, everybody, and welcome to Area 2000. I'm Art Bell. This week George Knapp is traveling someplace or another and will not be with us. We'll catch up with George Knapp last week. Of course, we had two full hours of George last week, and by the way, that was a very, very popular program. An awful lot of people have called me about that particular program, and we'll have George back on again. But this week he's traveling.
+On Halloween. Good evening, everybody, and welcome to Area 2000. I'm Art Bell. This week George Knapp is traveling someplace or another and will not be with us. We'll catch up with George Knapp. Last week, of course, we had two full hours of George last week, and by the way, that was a very, very popular program. An awful lot of people have called me about that particular program, and we'll have George back on again. But this week he's traveling.
 
 However, with a glimpse into another reality, we do have with us from, I'm guessing, the San Francisco Bay Area this evening, Linda Moulton Howe. And so let us begin with Linda. And good evening, Linda.
 
