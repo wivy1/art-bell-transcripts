@@ -871,7 +871,7 @@ I don't know where these voices came from, and I but like I said, I distinctly k
 [02:24:43] Art Bell:  
 I would just accept it at face value. It is what it was. Those people were there. That's remarkable. Well, you know, and there are so many stories like that. It's just remarkable.
 
-[02:24:55] Caller 4 (George):  
+[02:24:55] Albert Taylor:  
 Oh, it totally is.
 
 [02:24:56] Albert Taylor:  
