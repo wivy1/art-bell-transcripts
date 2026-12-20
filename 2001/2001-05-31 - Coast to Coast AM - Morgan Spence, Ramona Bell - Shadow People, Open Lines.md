@@ -172,7 +172,7 @@ You never know.
 [00:29:25] Art Bell:  
 You never know.
 
-[00:29:26] Caller 1:  
+[00:29:26] Art Bell:  
 Maybe that's what we're talking about.
 
 [00:29:28] Art Bell:  

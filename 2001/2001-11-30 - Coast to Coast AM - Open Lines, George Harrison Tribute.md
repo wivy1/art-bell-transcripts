@@ -1852,10 +1852,10 @@ I appreciate the devotion, but that's really pushing it.
 Well, she was. It was light labor at that time. So anyway, but the thing about Sean Morton, though, is he affirmed The Coming Global Superstorm at one point that I heard talking about that there was a military report saying nuclear testing has thrown the Earth's rotation off a bit and it's going to precipitate a pole shift about 2012.
 
 [01:57:32] Art Bell:  
-Many believe that.
+Many believe that. Yeah. That would also count to the end of the Mayan calendar.
 
 [01:57:33] Caller 27 (John):  
-Yeah. That would also count to the end of the Mayan calendar. That's pretty much what I caught from that. But he was affirming that whole oh yeah scenario too.
+That's pretty much what I caught from that. But he was affirming that whole oh yeah scenario too.
 
 [01:57:43] Art Bell:  
 Yeah. Anybody who thinks the weather isn't changing is out of their mind. We're slowly boiling frogs here. The weather is obviously changing. In fact, I think it's such a done deal that we should begin imagining how we're going to shift the farming to account for it, and that process should begin now. You know that'll prevent a lot of starvation. The weather is changing, so we have to change with it. But I think the argument about whether or not it is changing is over. It is global warming is occurring. A cycle is changing. Whether you want to believe it a natural cycle or you want to believe man's hand in there, sort of pushing it along a little bit. Either way, it's a done deal. It's a fact. So we should begin dealing with how we're going to modify what we do to maintain our good lifestyle. West of the Rockies. You're on the air. Hello.
