@@ -413,7 +413,7 @@ Yes,
 I'm sorry, I had to throw that in. Okay, so anyway, I guess there's a lot of planets out there, and we're looking. I guess we're looking harder and harder. What's the deal with Kepler?
 
 [01:06:34] Michio Kaku:  
-Yeah, well, unfortunately, Kepler is is the satellite that discovered thousands of these planets, and it's crippled right now. So unfortunately, it's not stable. It cannot lock on to planets and make the delicate instrument, delicate measurements that it used to. However, there's enough data for us to analyze it for years to come. And Kepler only looked at a fragment of the Milky Way galaxy, and found thousands of planets. And about you know one percent or so of them are Earth-like, and so we may find a twin of the Earth in outer space, perhaps this year or next year. At the rate at which we're going, this year or next year, somebody's going to announce that we have found a twin of the Earth, same size, same characteristics, perhaps with liquid oceans, and that could be a game changer. Think about that-a twin of the Earth.
+Yeah, well, unfortunately, Kepler is is the satellite that discovered thousands of these planets, and it's crippled right now. So unfortunately, it's not stable. It cannot lock on to planets and make the delicate instrument, delicate measurements that it used to. However, there's enough data for us to analyze it for years to come. And Kepler only looked at a fragment, a fragment of the Milky Way galaxy, and found thousands of planets. And about you know one percent or so of them are Earth-like, and so we may find a twin of the Earth in outer space, perhaps this year or next year. At the rate at which we're going, this year or next year, somebody's going to announce that we have found a twin of the Earth, same size, same characteristics, perhaps with liquid oceans, and that could be a game changer. Think about that-a twin of the Earth.
 
 [01:07:30] Art Bell:  
 It could, but again, where are they? I mean, I want radio or TV or some. For example, will we ever have a instrument even in space delicate enough to detect any sign at all of civilization, even if they're not trying to communicate?
@@ -545,7 +545,7 @@ Yeah, exactly right. You got it. The bigger they are, the faster they go, the mo
 That's really meeting up with God, isn't it?
 
 [01:23:56] Michio Kaku:  
-Ah, well, that's why they call it the God particle. We are talking about the ultimate questions: Why are we here? Why does the universe exist the way it does? That's what the Higgs boson does. The Higgs boson, we think, is part of the fuse, the match that lit the Big Bang, and that's why we call it the God particle. I tell you, man, this is deep stuff.
+Ah, well, that's why they call it the God particle. We are talking about the ultimate questions: Why are we here? Why does the universe exist the way it does? That's what the Higgs boson does. The Higgs boson, we think, is part of the fuse, the match, the match that lit the Big Bang, and that's why we call it the God particle. I tell you, man, this is deep stuff.
 
 [01:24:20] Art Bell:  
 It is, and but when you talk about the match, that really makes it sound like, well, you know, when we've got the match and we've got it just right and we strike it, look out, baby, it's creation time, and you know, with that comes at least the probability of something really big.
@@ -1112,7 +1112,7 @@ Well, first go to my website because I have articles on this. It's `mkaku.org`, 
 So should I think of these strings like a I don't know like a harp, you know, parallel strings, parallel universes.
 
 [02:18:57] Michio Kaku:  
-We are what you see around us is the lowest octave, but there's a higher octave, and the higher octave we think is dark matter. So, what is dark matter? This invisible thing that holds the galaxy together. We think dark matter is nothing but a higher vibration of the string. So, everything you see around you is basically the lowest vibration, and that's called the standard model. But beyond the standard model, the next set of vibrations we think is dark matter, and we think dark matter makes up most of the universe. So high school textbooks are wrong when they say the universe is mainly made out of atoms. Atoms only make up about four percent of the universe.
+We are what you see around us is the lowest octave, but there's a higher octave, and the higher octave we think is dark matter. So, what is dark matter? This invisible thing that holds the galaxy together. We think dark matter is nothing but a higher vibration, a higher vibration of the string. So, everything you see around you is basically the lowest vibration, and that's called the standard model. But beyond the standard model, the next set of vibrations we think is dark matter, and we think dark matter makes up most of the universe. So high school textbooks are wrong when they say the universe is mainly made out of atoms. Atoms only make up about four percent of the universe.
 
 [02:19:38] Art Bell:  
 Are they going to change the books?
@@ -1454,7 +1454,7 @@ It depends how you know because we have NORAD over here, and who knows they migh
 Yeah. By the way, how are you doing weatherwise over there?
 
 [02:49:13] Caller 7 (Rafael):  
-Oh, the rain has finally stopped. It just kept raining and raining, and it finally stopped late this afternoon over here. And I think everybody just took a cursory blink of two eyes and wonder when is it going to come next.
+Oh, the rain has finally stopped. It just kept raining and raining and raining, and it finally stopped late this afternoon over here. And I think everybody just took a cursory blink of two eyes and wonder when is it going to come next.
 
 [02:49:28] Art Bell:  
 I understand. Well, hopefully everything will be okay. Some of the video coming out of that area has been unbelievable. And by the way, referencing only briefly the incident that occurred back in Washington, the shooting. I was watching CNN today earlier today as the news broke, and I really, really found it interesting. The there was a medical news conference some hours after this occurred, and that the head of I don't know the hospital there was describing the condition of various people who had been brought to the hospital, and I don't know if any of the rest of you noticed this or not. And it perhaps it was appropriate that CNN did it. But just as this lady had sort of finished up with the medical condition of the people, and she'd begun to talk about, you know, in our society, something has got to be done. There have been changes in our society. Something that's bringing this sort of thing about. She didn't say all that, but she was headed down that road. And the moment she did, CNN yanked her off like yesterday's dream. I mean, really yanked her off. Just sort of okay, on to the next show, and she's out of here. Maybe it was appropriate because she was speculating a little bit. But it's a question that really needs an answer. What's going on in our society? I'm Art Bell, and this is Dark Matter.

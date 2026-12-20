@@ -1202,7 +1202,7 @@ Yes, the triangles are very very clear and specific. The squares are very very c
 I think I've got the picture. What I'm asking is, don't send me originals, but could you send some photographs?
 
 [01:43:27] Caller 8 (Carolyn):  
-I could. Yes, I The thing that I've gotten I haven't even paid very much attention. I've got one now that faded about three weeks ago, lasted about three to four months, and as they fade, they break up into patterns of circles. But you know, even after they fade, I still have numbness there all over my back. I have numb places.
+I could. Yes, I could. The thing that I've gotten I haven't even paid very much attention. I've got one now that faded about three weeks ago, lasted about three to four months, and as they fade, they break up into patterns of circles. But you know, even after they fade, I still have numbness there all over my back. I have numb places.
 
 [01:43:51] Art Bell:  
 All right, I would very much like to see some photographs.
@@ -2310,7 +2310,7 @@ All right. So happy birthday to you, Art. We love you.
 Well, thank you. And my guess would be, by the way, now that I think about it, you will probably get the first hour as the next hour, maybe. I don't know. First time caller line, you're on the air. Hello.
 
 [02:51:21] Caller 30:  
-Hello, Mr. Bell. My great grandfather had slaves in Texas.
+Hello, Mr. Bell. My great-great-grandfather had slaves in Texas.
 
 [02:51:26] Art Bell:  
 All right. Do you- Hold on a sec. Let me redo this here. Do you? Do you want to apologize for that now?
@@ -2358,7 +2358,7 @@ Another thing tonight, President Clinton was very interesting. When Clinton came
 That they were even crushing people between the rocks. I mean, think of the apology those people ought to get.
 
 [02:52:22] Caller 30:  
-That's right. There's so many apologies due for a lot of things, and I'm not condoning what my great grandfather did. But on the other hand, I just want to say this again, please: is that Clinton came on tonight. He indicated within 30 to 50 years that the white people in the country will be outnumbered, and he's like shoving this down our throats and saying this is something we're going to have to accept and we're going to have good race relations, whether we like it or not. And I'm just going to say this, and I've said it before, and you've probably heard me when I've said it previously. Name on your left hand five things that a black person has invented, manufactured, brought to market.
+That's right. There's so many apologies due for a lot of things, and I'm not condoning what my great-great-great-grandfather did. But on the other hand, I just want to say this again, please: is that Clinton came on tonight. He indicated within 30 to 50 years that the white people in the country will be outnumbered, and he's like shoving this down our throats and saying this is something we're going to have to accept and we're going to have good race relations, whether we like it or not. And I'm just going to say this, and I've said it before, and you've probably heard me when I've said it previously. Name on your left hand five things that a black person has invented, manufactured, brought to market.
 
 [02:53:00] Art Bell:  
 Oh, well, you sound. See, you sound like a racist.

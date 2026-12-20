@@ -2378,7 +2378,7 @@ I was going to say July. And Larry and his colleague-it's getting late over here
 Because we're dealing with the helical rising of Sirius coming up on the 26th of July, which is where, from the Egyptians' point of view on the Giza Plateau and the horizon, is that Sirius will come up just before the sun after having been behind it for 70 days. And this activity of going on now is foreshadowing the event of some ceremony associated with that star rising,
 
 [03:11:37] Richard C. Hoagland:  
-And that ceremony involves reincarnation, rebirth, immortality, the arc or the end of the beginning of the end. In other words, the phoenix, the new rising from the ashes of the old.
+And that ceremony involves reincarnation, rebirth, immortality, the arc or the end of the beginning, the beginning of the end. In other words, the phoenix, the new rising from the ashes of the old.
 
 [03:11:53] Larry Hunter:  
 And Richard, if I can add a little for Art's ear because he did ask it, I would just suggest you read the Osirian funerary text, and maybe they have the opening mouth ceremony to occur with what's underneath that room, and that's very dangerous because that in a sense all this belongs to God. I mean, when you say it belongs to the Egyptians and it belongs to the world, I only see God as the architect in this, and I don't want to get religious off on a high level here. But these things are beyond anything that we in modern times can even fathom.

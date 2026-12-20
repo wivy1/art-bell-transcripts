@@ -1161,7 +1161,7 @@ And we're usually down in the mid range of the 30s, depend on the weight of the 
 Oh boy, I've heard stories from some people who were passengers during that time that occasionally pilots would make turns so passengers could get a look at the comet. Did you ever do that?
 
 [02:08:55] Doug Ruby:  
-Well, I don't know if my chief pilot'll, uh, appreciate this, but we would turn the lights out in the cabin on when we had the right visibility. Ask the folks if they'd like to see the comet from that altitude. Turn the lights out in the cabin. We make a couple of 360s, and so both sides of the aircraft could all the folks there could take a look at it.
+Well, I don't know if my chief pilot'll, uh, appreciate this, but we would turn the lights out in the cabin on when we had the right visibility. Ask the folks first if they'd like to see the comet from that altitude. Turn the lights out in the cabin. We make a couple of 360s, and so both sides of the aircraft could all the folks there could take a look at it.
 
 [02:09:16] Art Bell:  
 Wow.
@@ -1278,7 +1278,7 @@ And I stood on the top of this hill, and I turned. What is that? 360 degrees, an
 Exactly, and you're absolutely correct. There are ley lines, or lines of energy, extending out from Stonehenge to other ancient megalithic sites all around that area for eighty, ninety miles. They many of these formations form right on these ley lines, and the one we had talked about earlier, the Julia set, is smack on two of those ley lines, and Stonehenge is right in the middle of those ley lines, and that's going to magnetic north.
 
 [02:18:55] Caller 5 (Lou):  
-Okay. I have another thing. If you've completed that that answer.
+Okay. I have another thing. If you've completed that question, that answer.
 
 [02:19:01] Art Bell:  
 Yeah, go ahead.

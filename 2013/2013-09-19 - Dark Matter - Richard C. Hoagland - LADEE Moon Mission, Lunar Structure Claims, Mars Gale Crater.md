@@ -381,7 +381,7 @@ Solar system is four and a half billion years old, as currently figured, right?
 Sure.
 
 [00:24:45] Richard C. Hoagland:  
-Humans on Earth are supposedly a few million years on this planet, Homo sapiens.
+Humans on Earth are supposedly a few million years on this planet, Homo sapiens sapiens.
 
 [00:24:52] Art Bell:  
 Right.
