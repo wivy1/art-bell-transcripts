@@ -2683,7 +2683,7 @@ How you doing? All right. I like. I got a couple questions for Ma Bell there.
 All right.
 
 [02:33:05] Caller 33 (Bob):  
-How many times, Ma Bell, did you think that you have ever had to whack Art on his beyond all perump when he got out of hand?
+How many times, Ma Bell, did you think that you ever had to whack Art on his old Pahrump when he got out of hand?
 
 [02:33:15] Jane Bell:  
 Well, he got too big for me after a while. I mean, or too, and he was fast on his feet.

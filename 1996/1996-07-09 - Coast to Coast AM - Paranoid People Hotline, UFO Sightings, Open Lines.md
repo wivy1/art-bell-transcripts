@@ -159,7 +159,7 @@ Art. Hello. This is Mark in Decatur, Alabama.
 Hi, Mark.
 
 [00:28:33] Caller 2 (Mark):  
-Hi. you haven't had a chance to see the this movie Independence Day.
+Hi. So you haven't had a chance to see this movie, Independence Day?
 
 [00:28:38] Art Bell:  
 No, not yet.
@@ -312,7 +312,7 @@ Hi, this is Katie in Eugene.
 Hi, Katie. Get into that phone and yell at us a little.
 
 [00:34:01] Caller 5 (Katie):  
-Oh, sorry. I have this phone has never been very good.
+Oh, sorry. This phone has never been very good.
 
 [00:34:04] Art Bell:  
 It's probably tapped.
@@ -1072,13 +1072,13 @@ Yeah, pretty good deal, huh?
 Yeah, I set up for it. I mean, that was suddenly. I'm sorry, Sunday night.
 
 [01:02:59] Art Bell:  
-Oh,
+Oh, okay.
 
 [01:03:00] Caller 15 (Jim):  
-Anyway, I'm just curious, Mr. Hoagland, who I've followed quite a bit and listened to him on your show. It seems like Richard just kind of dissolved out of the picture here lately.
+Yeah. Anyway, I'm just curious, Mr. Hoagland, who I've followed quite a bit and listened to him on your show. It seems like Richard just kind of dissolved out of the picture here lately.
 
 [01:03:11] Art Bell:  
-Well, he went. Actually, he went to Europe.
+Well, actually, he went to Europe.
 
 [01:03:12] Caller 15 (Jim):  
 Oh, did he really?
@@ -1905,7 +1905,7 @@ I'm going to when I've got enough money to do this. I will.
 Because I think it would be infinitely cool if you could get in a little craft and just sort of slowly go up.
 
 [01:32:19] Caller 25:  
-Well, and that's and that's what I plan to do.
+Well, and that's what I plan to do.
 
 [01:32:21] Art Bell:  
 Well, I understand. Are you are you coming back or are you going to just keep going? Plus,
@@ -2040,7 +2040,7 @@ Well, there's a local rumor amongst the ufologists that there is a secret underg
 Why Sedona? No, now, I would like to first understand. By the way, we're glad to be on the air in Sedona. I made special note when your station came on the air because Sedona is sort of the mystical, new age capital of the entire universe. And I've always. And the question is, why?
 
 [01:37:03] Caller 28 (Joe):  
-Well, if you haven't been here, it's the scenery is unbelievable.
+Well, if you haven't been here, the scenery is unbelievable.
 
 [01:37:09] Art Bell:  
 It's nice at the Grand Canyon too, but it doesn't have that rep. So, what is it about Sedona?
@@ -2641,7 +2641,7 @@ Well, that's what they're saying.
 Please do go and look for yourself.
 
 [02:03:04] Art Bell:  
-That's that's what I. That's exactly what I'm going to do.
+That's exactly what I'm going to do.
 
 [02:03:06] Caller 34 (Lydia):  
 Yes, and I certainly hope you have a good time, and I'm sure you're going to enjoy it, and your wife Ramona also.
@@ -3147,7 +3147,7 @@ I just wanted to say I love the show. I I happen to be here with a couple other 
 Oh, no kidding.
 
 [02:17:04] Caller 41 (Greg):  
-Yeah, we're calling from the from the office here.
+Yeah, we're calling from the office here.
 
 [02:17:06] Art Bell:  
 You're actually at Audio AudioNet.
@@ -3200,7 +3200,7 @@ And you get roughly about ten thousand listeners a week.
 Holy mackerel!
 
 [02:18:06] Caller 41 (Greg):  
-And that's that's pretty good for a brand new medium, I think.
+And that's pretty good for a brand new medium, I think.
 
 [02:18:11] Art Bell:  
 It is. It's young and growing. As a matter of fact, I had a fellow call from in Germany near Austria listening a little while ago.

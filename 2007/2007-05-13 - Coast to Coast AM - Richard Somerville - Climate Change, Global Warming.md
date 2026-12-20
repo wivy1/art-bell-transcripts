@@ -439,7 +439,7 @@ Right.
 And my theory might be that you know down here in the South, you know, you got the different climates, and maybe you know the thicker air. I mean, it's harder for a person to breathe visiting here. Imagine what it would be for a you know little bitty honeybee that maybe they can't handle the climate change.
 
 [00:36:50] Art Bell:  
-Well, that was suggested also by somebody in Canada yesterday by email, and it's it is possible that our climate change has had an effect on the bees. Why is it not reasonable to assume that what is going to turn into a ten degree hotter summer for many of our cities, and really has already begun in well, some scientists are saying has reached the tipping point, would not affect a delicate insect first? It is as good a guess as any of the others out there, and at this point, that's all it is is a guess. A guess. A guess. West of the Rockies, you're on the air. Good morning.
+Well, that was suggested also by somebody in Canada yesterday by email, and it's it is possible that our climate change has had an effect on the bees. Why is it not reasonable to assume that what is going to turn into a ten degree hotter summer for many of our cities, and really has already begun and, well, some scientists are saying has reached the tipping point, would not affect a delicate insect first? It is as good a guess as any of the others out there, and at this point, that's all it is is a guess. A guess. A guess. West of the Rockies, you're on the air. Good morning.
 
 [00:37:30] Caller 12 (Dwight Thomas):  
 Good morning.

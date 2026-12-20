@@ -416,7 +416,7 @@ I'm sorry, I had to throw that in. Okay, so anyway, I guess there's a lot of pla
 Yeah, well, unfortunately, Kepler is is the satellite that discovered thousands of these planets, and it's crippled right now. So unfortunately, it's not stable. It cannot lock on to planets and make the delicate instrument, delicate measurements that it used to. However, there's enough data for us to analyze it for years to come. And Kepler only looked at a fragment, a fragment of the Milky Way galaxy, and found thousands of planets. And about you know one percent or so of them are Earth-like, and so we may find a twin of the Earth in outer space, perhaps this year or next year. At the rate at which we're going, this year or next year, somebody's going to announce that we have found a twin of the Earth, same size, same characteristics, perhaps with liquid oceans, and that could be a game changer. Think about that-a twin of the Earth.
 
 [01:07:30] Art Bell:  
-It could, but again, where are they? I mean, I want radio or TV or some. For example, will we ever have a instrument even in space delicate enough to detect any sign at all of civilization, even if they're not trying to communicate?
+It could, but again, where are they? I mean, I want radio or TV or some. For example, will we ever have an instrument even in space delicate enough to detect any sign at all of civilization, even if they're not trying to communicate?
 
 [01:07:50] Michio Kaku:  
 Well, it's not clear. I mean, it seems to me that a civilization that advanced may use lasers to communicate with each other rather than radio, and our satellites and our detection system are not equipped to look for extraterrestrial laser communications.

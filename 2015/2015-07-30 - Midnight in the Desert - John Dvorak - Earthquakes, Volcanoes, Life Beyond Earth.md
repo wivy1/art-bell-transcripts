@@ -1644,7 +1644,7 @@ You should be an advisor on a movie. Would you like to do that?
 Well, I would certainly entertain it. I'm actually introverted person who doesn't like to be in crowds. That's part of why I live out in the middle of the Pacific.
 
 [01:55:20] Art Bell:  
-Well, Hawaii is. I don't know if you'd say it's crowded, but fairly so. And here you are in a radio show, thousands of people. You're doing okay.
+Well, Hawaii is. I don't know if you'd say it's crowded, but fairly so. And here you are on a radio show, thousands of people. You're doing okay.
 
 [01:55:32] John Dvorak:  
 On this island, it's all rural.

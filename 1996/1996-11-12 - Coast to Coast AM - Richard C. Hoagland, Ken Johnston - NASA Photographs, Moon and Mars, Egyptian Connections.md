@@ -619,7 +619,7 @@ I guess I better stick around then.
 All right.
 
 [01:14:43] Ken Johnston:  
-You can't do without me.
+You can't do it without me.
 
 [01:14:47] Art Bell:  
 You see, I do. Apparently, we we agree somewhat, Richard, Ken, and I do. That I'm telling you right now, Richard, just take this as a as a working hypothesis. If something came down and some little guys walked out, there would be enough people who would regard these little guys, wherever they were from, as devils, as agents from the devil, whatever, and they would take their shotguns down and fill them so full of lead before any sign, any of you

@@ -1019,7 +1019,7 @@ Oh, oh, I see. All right. And
 Then they asked if it was mine.
 
 [00:50:48] Art Bell:  
-And and so now, you didn't take the money.
+And so now, you didn't take the money?
 
 [00:50:51] Caller 24 (Eugene):  
 I was surprised. I picked up. I saw. I saw all all the winnings there, and I looked at my wallet and it was empty. And I really started to scratch my head, wondering what was going on,
@@ -1151,7 +1151,7 @@ No, no, no, he said I believe he said $72,000. Isn't that right, Roger?
 Yep, that's right.
 
 [00:55:44] Caller 27:  
-So he said he said that both at the same time.
+So he said that both at the same time.
 
 [00:55:47] Art Bell:  
 So okay, so they thought they caught you misstating a figure. I say all right, well that's two for trash. Wild card line, you're on the air. Roger's story of riches in Vegas, truth or trash. Hello there. No, east of the Rockies, you're on the air. What do you think of Roger's story?
@@ -1878,7 +1878,7 @@ Yeah.
 When I stopped and thought back about it, they weren't big mature plants. They were small plants.
 
 [01:28:17] Art Bell:  
-You're saying that you're saying that you popped back in time.
+You're saying that you popped back in time.
 
 [01:28:21] Caller 50 (Cindy):  
 Exactly. So we called it our Twilight Zone story. He could see right where I had pulled in, but he couldn't see my truck. I could see where he drove by, but I couldn't see his truck.
@@ -2944,10 +2944,10 @@ I love it. I'll be calling you again, Art.
 All right, Raven. Take care.
 
 [02:04:25] Caller 78 (Raven):  
-Okay.
+Okay, bye-bye.
 
 [02:04:25] Art Bell:  
-Bye. Bye. Gotcha. So the the panel's average sinks once again. Truth or trash is what it's called. We do it every now and then. It's a holiday. We're doing it now. I'm Art Bell, and you are listening to the Unpredictable CBC Radio Network.
+Bye-bye. Gotcha. So the panel's average sinks once again. Truth or trash is what it's called. We do it every now and then. It's a holiday. We're doing it now. I'm Art Bell, and you are listening to the Unpredictable CBC Radio Network.
 
 [02:05:49] Art Bell:  
 Again, here I am. Good morning, everybody. It is awfully good to be with you. It is a holiday weekend, and we're just kind of fooling around. It's called Truth or Trash, and it will continue for the remainder of this hour. In a moment, to our Truth or Trash line for yet another story. You're on the air. What is your first name, please?

@@ -833,7 +833,7 @@ If you don't have names.
 No, because there was a first and last name on one, and just a first name of the other, and the person that wrote the letter was just referring to his friend by the first name. That's all. So unlike the Mexico City footage, excuse me, unlike the Mexico City footage where we have no names at all, at least that I know of, I wouldn't call it anonymous. Anonymous, by my definition, at least, is when we don't have
 
 [01:23:11] Art Bell:  
-Somebody who said something like Jim I'm going back and reconstructing what you just said. This footage from somebody who sent you a letter, and signed it with a first and last name, and said something like Jim or Frank.
+Somebody who said something like, “Jim gave this to me.” I'm going back and reconstructing what you just said. This footage from somebody who sent you a letter, and signed it with a first and last name, and said something like Jim or Frank.
 
 [01:23:27] Kal Korff:  
 No, what it was is this person said he was out with his friend, gave the first name, didn't give the last name, and that we quote unquote, I don't know whether he means literally we as in a literal sense or we as in a royal we sense, said they shot this.
@@ -2591,10 +2591,10 @@ I'm not. I'm still not clear what your challenge is, sir.
 The challenge is this: anybody can explain how they how these craft here was a craft where these humans were in, and then Billy, then Bob Lazar sports craft had three little seats in it. Had these? He explained,
 
 [03:02:43] Art Bell:  
-Sir. If you don't get to the challenge, I'm going to be moving on.
+Sir, if you don't get to the challenge, I'm going to be moving on. The challenge is?
 
 [03:02:46] Caller 4 (Roger):  
-Also, the challenge is anybody can explain.
+The challenge is anybody can explain.
 
 [03:02:50] Art Bell:  
 All right, thank you very much. Can anybody explain it? No, no. Billy Meier, he was there. You would listen to him talk. Bob who claims that he had contact and saw this sports model and others, how would a debunker prove anything? We're dealing with statements people made that cannot be verified. So, what is the challenge to a debunker? I'm sorry, I don't follow that. Wildcard line, you're on the air.

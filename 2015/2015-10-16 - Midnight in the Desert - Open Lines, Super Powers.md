@@ -2596,7 +2596,7 @@ I don't. I look. Sometimes you just have to say I don't know. And in this case, 
 Well, I'm curious myself, but I tend to remain as cautiously optimistic as you.
 
 [02:19:08] Art Bell:  
-I have. Thank you. I have always hoped that in my lifetime we would discover alien life. Now, this may be it. It may be that SETI will point the telescopes in that direction, radio telescopes, and they will actually detect something. It may not be a signal per se, but it may be noise. A civilization capable of doing that kind of thing may, even inadvertently, be doing something from a industrial point of view, if I can loosely use that term, that would generate radio noise that could be heard. 1,500 years later.
+I have. Thank you. I have always hoped that in my lifetime we would discover alien life. Now, this may be it. It may be that SETI will point the telescopes in that direction, radio telescopes, and they will actually detect something. It may not be a signal per se, but it may be noise. A civilization capable of doing that kind of thing may, even inadvertently, be doing something from an industrial point of view, if I can loosely use that term, that would generate radio noise that could be heard. 1,500 years later.
 
 [02:19:50] Art Bell:  
 Let's go to our first-time caller line. You're on the air.

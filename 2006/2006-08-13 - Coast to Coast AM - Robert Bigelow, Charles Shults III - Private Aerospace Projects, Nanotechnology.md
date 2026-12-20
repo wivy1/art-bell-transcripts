@@ -208,7 +208,7 @@ Are you in close communication with him?
 Well, we are. We are. We are. We are the best friend that a launch company can have because we don't go anywhere without them, and we are very codependent upon transportation for people, and robotic autonomous rendezvous and docking systems like the Progress and the Soyuz for cargo. So yeah, we're very much plugged into what's going on in this country and overseas, of course, as well. It's a very serious game that we're involved in.
 
 [00:28:58] Art Bell:  
-Ah yes, it is, Robert. I'd like to suggest, in behalf of all the amateur radio operators in the world, I've had a million messages on this already in this hour, and that is that on some future flight, you might want to consider putting an amateur radio repeater on board. Had anybody brought that up?
+Ah yes, it is, Robert. I'd like to suggest, on behalf of all the amateur radio operators in the world, I've had a million messages on this already in this hour, and that is that on some future flight, you might want to consider putting an amateur radio repeater on board. Had anybody brought that up?
 
 [00:29:18] Robert Bigelow:  
 No, no. That I would like to hear more about that.

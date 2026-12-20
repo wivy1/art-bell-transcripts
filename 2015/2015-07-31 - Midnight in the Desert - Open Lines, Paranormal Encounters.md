@@ -2113,7 +2113,7 @@ Well, I think it's pretty well known that you know if you can't remember, you kn
 Yep, that was the part that really made it work. Was that I realized this was my chance, and I took it.
 
 [01:51:47] Art Bell:  
-Gotcha. That is wild. Thank you very very much. That actually was a very cool call. Any of the rest of you able to, I don't know, sort of participate in your dream in that way? That's a first I've ever heard of that. James, you're on the air. It's midnight.
+Gotcha. That is wild. Thank you very very much. That actually was a very cool call. Any of the rest of you able to, I don't know, sort of participate in your dream in that way? That's the first I've ever heard of that. James, you're on the air. It's midnight.
 
 [01:52:05] Caller 20 (James):  
 Hey Art, how are you tonight?

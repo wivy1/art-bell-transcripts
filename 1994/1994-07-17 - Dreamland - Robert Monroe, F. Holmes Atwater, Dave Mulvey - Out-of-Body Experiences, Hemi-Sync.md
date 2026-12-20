@@ -24,7 +24,7 @@ Well, I'm glad to be here.
 Gee, do we have more than one person on the phone line here? Because it's very it's very weak. It's very weak. Very weak. Yes.
 
 [00:03:36] Robert Monroe:  
-Well, we can we can take one out and see what happens.
+Well, we can take one out and see what happens.
 
 [00:03:41] Art Bell:  
 Okay, we're going to have to do that because I can't hear you.
