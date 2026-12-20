@@ -696,10 +696,10 @@ Now I could see, I can imagine an effect on a metallic object. it's hard to imag
 Yeah.
 
 [00:36:53] Art Bell:  
-And yet, all these things, it
+And yet, all these things.
 
 [00:36:57] John Hutchison:  
-Affects everything. For some reason, none of us got hurt in these experiments.
+It affects everything. For some reason, none of us got hurt in these experiments.
 
 [00:37:03] Art Bell:  
 That's amazing in itself.
@@ -867,10 +867,10 @@ Yeah, I seen this.
 You're not referring to the stock market, right?
 
 [00:47:24] John Hutchison:  
-No, no, not the stock market. You mean
+No, no, not the stock market.
 
 [00:47:27] Art Bell:  
-Physically shrinking money?
+You mean physically shrinking money?
 
 [00:47:29] John Hutchison:  
 Physically shrinking money to one third its size, and I saw this at the Denver conference in 1994, when it was with Brian O'Leary and the whole crew there. Hal Puthoff when we're giving our lecture? Brian
@@ -1882,10 +1882,10 @@ Okay.
 Nope. No, I was not aware of it until, my colleagues inform me about all this. I can't tell you, I was not aware of anything myself.
 
 [01:34:58] Art Bell:  
-So you don't know of anybody that was reported missing after that? Not
+So you don't know of anybody that was reported missing after that?
 
 [01:35:03] John Hutchison:  
-That I'm aware of.
+Not that I'm aware of.
 
 [01:35:04] Art Bell:  
 Okay, ma'am.

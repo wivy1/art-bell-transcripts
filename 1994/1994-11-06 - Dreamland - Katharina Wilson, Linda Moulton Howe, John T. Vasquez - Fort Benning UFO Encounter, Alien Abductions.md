@@ -820,7 +820,7 @@ In that respect, I do.
 All right. On the toll-free line, you're on the air with Katharina Wilson. Hi.
 
 [01:10:42] Caller 3 (Leonard):  
-Good morning, Art. Good evening, Art. This is Leonard, Albany, Oregon.
+Good morning, Art. Good evening, Art. This is Leonard in Albany, Oregon.
 
 [01:10:45] Art Bell:  
 Hello.

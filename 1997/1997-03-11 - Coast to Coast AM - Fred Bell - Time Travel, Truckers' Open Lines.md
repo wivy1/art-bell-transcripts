@@ -1704,7 +1704,13 @@ And
 I'm walking around, and I'm like, I'm just terrified. You know what happened? The automatic sprinklers came on. I think I automatically assume fetal position.
 
 [01:37:04] Art Bell:  
-Do you remember a movie called The Babysitter? Uh huh. Okay, well that's just as well. I was going to ask if it was you, but I guess not.
+Do you remember a movie called The Babysitter?
+
+[01:37:07] Caller 8:  
+Uh-uh.
+
+[01:37:08] Art Bell:  
+Okay, well that's just as well. I was going to ask if it was you, but I guess not.
 
 [01:37:12] Caller 8:  
 Was she? Was it a nice person?
@@ -3754,7 +3760,7 @@ Do you rent cars down there?
 No.
 
 [03:02:39] Caller 51:  
-Make trips around the area?
+Do you make trips around the area?
 
 [03:02:41] Art Bell:  
 Absolutely not.
@@ -3763,10 +3769,10 @@ Absolutely not.
 Because I've been down there and.
 
 [03:02:45] Art Bell:  
-No, no. The word is do not drive down there because no, no, no. No, I
+No, no. The word is do not drive down there because no, no, no.
 
 [03:02:49] Caller 51:  
-Mean just in the little local area. You know, when when you go down there to to just relax.
+No, I mean just in the little local area. You know, when you go down there to just relax.
 
 [03:02:54] Art Bell:  
 Oh, we take we take taxis. We rent vehicles and have drivers take us because if you get into an accident in Mexico, bad news.

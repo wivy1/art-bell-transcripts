@@ -1012,10 +1012,10 @@ All the same stuff.
 Yes, except except perhaps when you do it with video, you enhance the effect even further, and maybe you're getting a look across some kind of barrier, and to be able to get a still image of that, pretty cool.
 
 [01:14:06] Caller 10:  
-Well, that's what I'm saying. Ouija boards, all that might be the same stuff. But anyway, onto the subject of red elk and inner earth and holes in the ground and
+Well, that's what I'm saying. Ouija boards, all that might be the same stuff. But anyway, onto the subject of red elk and inner earth and holes in the ground and stuff.
 
 [01:14:14] Art Bell:  
-Stuff. Oh yes, yes,
+Oh yes, yes,
 
 [01:14:15] Caller 10:  
 Yeah. You know, in the book of Revelation, when the fifth trumpet, when the fifth angel blows his trumpet, a hole opens in the ground.
@@ -2208,10 +2208,10 @@ Well, I wonder if you made a deal.
 No, because I didn't offer anything in exchange.
 
 [02:21:43] Art Bell:  
-How do you know? Because I
+How do you know?
 
 [02:21:45] Caller 26:  
-Asked for someone to volunteer
+Because I asked for someone to volunteer
 
 [02:21:47] Art Bell:  
 Volunteer really

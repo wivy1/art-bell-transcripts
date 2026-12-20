@@ -1142,10 +1142,10 @@ Sure.
 All right, here we go. First-time caller line, you're on the air with Gordon-Michael Scallion. Hello.
 
 [02:30:59] Caller 8 (Jonathan):  
-Yeah. Hi. This is Jonathan from Atlanta.
+Yeah. Hi. This is Jonathan from Atlanta. How are you?
 
 [02:31:01] Art Bell:  
-How are you? Okay, Jonathan.
+Okay, Jonathan.
 
 [02:31:03] Caller 8 (Jonathan):  
 I have a question for your caller. Really, it's a two part question. I was listening for the last couple of hours as I'm traveling tonight, and what struck me is interesting. Is I read James Redfield's books just recently about new insights, and some of the similarities with what you've talked about, how people are sort of gaining new consciousness about things that are happening in our world. I'd like you to maybe comment on that. And second, I guess this question is one that comes to mind when I hear discussions about possessions. I think about some of the events prophesized in the Bible, and you know the racing forward that seems to be taking place today, and how this is sort of foretold. Do you think this may lead us to what is foretold in the Book of Revelation?

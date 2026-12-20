@@ -1340,10 +1340,10 @@ Well, I bet you have. As you know, we're on a new FM station there.
 Yes. Actually, I listen to you over the internet.
 
 [02:27:48] Art Bell:  
-Oh, really? Okay. Well,
+Oh, really?
 
 [02:27:49] Caller 8:  
-I have been working several years on a business plan for doing a theme restaurant Based on extraterrestrial existence. One of my goals was to create a full scale replica of a UFO, and to make it levitate.
+Okay. Well, I have been working several years on a business plan for doing a theme restaurant Based on extraterrestrial existence. One of my goals was to create a full scale replica of a UFO, and to make it levitate.
 
 [02:28:10] Art Bell:  
 To make it levitate? You mean this was going to be in the restaurant, or this was going to be the restaurant?

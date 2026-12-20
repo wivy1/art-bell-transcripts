@@ -542,7 +542,7 @@ It's snowing.
 All right, get good and close to your phone and speak up, good and loud for us, sir.
 
 [01:00:36] Caller 2:  
-Okay. You, I've been listening to you, and I just want to explain some or or warn you, maybe. remember Lot was in Nineveh, in the city of Nineveh, and he, the two angels went to visit him, and he told him that they better get out of the city of Nineveh.
+Okay. You, I've been listening to you, and I just want to explain something or warn you, maybe. Do you remember Lot was in Nineveh, in the city of Nineveh? And he, the two angels went to visit him, and he told him that they better get out of the city of Nineveh.
 
 [01:00:56] Art Bell:  
 Yes. And

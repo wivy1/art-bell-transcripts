@@ -1522,10 +1522,10 @@ I suddenly look at the pavement, and I see that I'm no longer on the pavement, a
 Where were you?
 
 [02:04:05] Uri Geller:  
-And I was on the floor in a porched room, 36 miles out of Manhattan, in a house that belonged to a scientist called Andrija Puharich, and there I was. Now he found me. Took him five. I was shouting Andrija, Andrija, because I recognized the porch, and he found me. It took him minutes to locate me. And you asked me what happened. I can't explain you this thing. I in one second I was in Manhattan. Could
+And I was on the floor in a porched room, 36 miles out of Manhattan, in a house that belonged to a scientist called Andrija Puharich, and there I was. Now he found me. Took him five. I was shouting Andrija, Andrija, because I recognized the porch, and he found me. It took him minutes to locate me. And you asked me what happened. I can't explain you this thing. I in one second I was in Manhattan.
 
 [02:04:39] Art Bell:  
-He explain it?
+Could he explain it?
 
 [02:04:40] Uri Geller:  
 No, no. He suspected that maybe I was tricking him. And there was snow outside, so his first reaction was to go out to the garden to look for footprints. Of course. And this is a summer porch which was sealed with a thin metal you know sort of a mesh to keep out flies. Yes, yes. Insects, and that was torn from the outside. The glass on the table was on the floor broken. And you know when it dawned on me, the severity of this event was when he drove me back to Manhattan in his daughter's Volkswagen. That's when I realized, my God, what happened was that I just, in no time, suddenly materialized, or whatever you want to call it, bilocated into Ossining, New York. And when I wrote about it in my first book, in my story, which actually one of your listeners brought up, it really damaged me because people said, " This is too much, Geller. You know, bending spoons and reading minds is one thing, but you are telling us that what to believe you that you dematerialized from Manhattan and appeared in Ossining, New York.

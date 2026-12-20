@@ -1354,10 +1354,10 @@ Yeah, my cells remember a lot. It's been an interesting few years, to be sure.
 I know it has been.
 
 [02:03:36] Art Bell:  
-So think about all that, huh?
+So think about all that, huh? Ruminate on it.
 
 [02:03:38] Sylvia Browne:  
-Ruminate on it. Yeah, and say I don't choose to carry all this on my back anymore because you do. You did come in with this tremendous humanitarian rescue theme that you have, and that sounds very altruistic. But it's a bitch of a theme because I have one of your themes. I'm not the rescuer, but I'm the humanitarian. And boy, do we load up.
+Yeah, and say I don't choose to carry all this on my back anymore because you do. You did come in with this tremendous humanitarian rescue theme that you have, and that sounds very altruistic. But it's a bitch of a theme because I have one of your themes. I'm not the rescuer, but I'm the humanitarian. And boy, do we load up.
 
 [02:04:02] Art Bell:  
 So, are you going to keep doing this? You said yourself, you're 65 now, right? Are you going to continue to do what you're doing?

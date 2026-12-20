@@ -749,10 +749,10 @@ Oh yes, I have.
 Oh yes, you have.
 
 [01:05:45] Robert Monroe:  
-Yes. And let's put it this way: it is indeed limited. But the thing that I discovered, not unreasonably, is that we are a curiosity to other beings. Also, they have no particular desire to dominate it or something like that. We are a nice experimental species, as it were. Not much more than that.
+Yes. And let's put it this way: it is indeed limited. But the thing that I discovered, not unreasonably, is that we are a curiosity to other beings. Also, they have no particular desire to dominate it or something like that. We are a nice experimental species, as it were. Not much more than that. That's my impression.
 
 [01:06:18] Art Bell:  
-That's my impression. And the other is, do you have any better understanding because of all this of our creator or a god?
+And the other is, do you have any better understanding because of all this of our creator or a god?
 
 [01:06:29] Robert Monroe:  
 I have very much that. One of the things that I had it all the time and didn't realize it that is that this Earth life system is a I created process and a creative process, and I can, as an engineer, go look at the leaf on a tree, and see the design of it and what it aimed to do, and that is, it's a transducer, as it were, and it can stand all sorts of winds and everything else. And when it's through for the year, it drops off. That's really a very scientific, creative thing from my point of view, but it is creative.

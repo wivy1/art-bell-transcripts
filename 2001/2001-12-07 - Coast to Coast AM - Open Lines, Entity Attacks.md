@@ -2995,10 +2995,10 @@ Yeah. Yeah.
 All right. You take care.
 
 [02:25:13] Caller 27 (Jason):  
-Thank you.
+Thank you. You too.
 
 [02:25:14] Art Bell:  
-You too. With stories like this, you've got to take care, don't you? All right, we're not done yet. There's more to go. You'll just keep it right where you've got it, middle of the night, I'm Art Bell, and this is Coast to Coast and well beyond AM. If you can handle it,
+With stories like this, you've got to take care, don't you? All right, we're not done yet. There's more to go. You'll just keep it right where you've got it, middle of the night, I'm Art Bell, and this is Coast to Coast and well beyond AM. If you can handle it,
 
 [02:27:33] Art Bell:  
 Good morning, everybody. This is Coast to Coast AM in the nighttime. We go again. First-time caller line, which is actually the tonight the entity attack line. You are on the air.

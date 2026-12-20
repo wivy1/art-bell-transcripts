@@ -1078,10 +1078,10 @@ It haunts me to hear my own words come back at me. I'm just an observer. I'm not
 You're on the air with Robert Ghost Wolf. Hello. Hello. Going once. Going twice. Gone. East of the Rockies. You're on the air with Robert Ghost Wolf.
 
 [01:38:06] Caller 9:  
-Hello. Hi. I have. Well, I could ask you questions all night long, but I know. So anyway, I will give you my questions, and then I'll get off the
+Hello. Hi. I have. Well, I could ask you questions all night long, but I know. So anyway, I will give you my questions, and then I'll get off the phone.
 
 [01:38:15] Art Bell:  
-Right.
+All right.
 
 [01:38:16] Caller 9:  
 Okay. Number one is maybe you've already talked about some of these, but I haven't been able to listen to my radio all the time. So number one is on these reported alien abductions where there are exams and tests. Are these good or bad guys? Two. Oh, I'm also reading by candlelight because my power's out.

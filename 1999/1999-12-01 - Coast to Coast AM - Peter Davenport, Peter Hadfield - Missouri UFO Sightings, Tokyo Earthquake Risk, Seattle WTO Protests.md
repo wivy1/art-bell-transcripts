@@ -470,10 +470,10 @@ But I've been regular now with USA Today for several years. We have very good wo
 Yes, yes, I've heard you any number of times on ABC. So there, that's some background. And you are by choice, then, since you're freelance, obviously, in Tokyo.
 
 [00:41:50] Peter Hadfield:  
-Yeah, I mean, you know, let's not go overboard on this. There is a threat here, but you know, I I could be living in in some cities in the world, I think I was in more danger when I was living in South America. Even
+Yeah, I mean, you know, let's not go overboard on this. There is a threat here, but you know, I I could be living in in some cities in the world, I think I was in more danger when I was living in South America.
 
 [00:42:04] Art Bell:  
-Los Angeles.
+Even Los Angeles.
 
 [00:42:04] Peter Hadfield:  
 Things other than earthquakes. You know, I mean, one has to sort of take the threats as they come. And of course, part of the job of being a journalist is you go to where the threats are. I mean, I was out in Taipei when the the earthquake struck in Taiwan, and I was actually broadcasting live when one of the aftershocks happened. And you know, you can't run for cover. You just got to keep on going. And part of the job of being a journalist is to is to be in in sort of the hot spots, and and that's what makes the job, I suppose, exciting as well as interesting.
@@ -2006,10 +2006,10 @@ Yes.
 Yes. My comment is concerning the WTO and what happened this evening.
 
 [03:05:04] Art Bell:  
-You mean the WTO? WTO.
+You mean the WTO?
 
 [03:05:05] Caller 19 (Lyotta):  
-Excuse me. Yes. You know, I have been listening quite extensively to Fox and CNN, and I really appreciate Ralph Nader, and I believe he's always been someone who has been concerned for the American people.
+WTO, excuse me. Yes. You know, I have been listening quite extensively to Fox and CNN, and I really appreciate Ralph Nader, and I believe he's always been someone who has been concerned for the American people.
 
 [03:05:18] Art Bell:  
 I'm glad you mentioned that. I I put out the word to several key people that I would like to have Ralph Nader on the program.

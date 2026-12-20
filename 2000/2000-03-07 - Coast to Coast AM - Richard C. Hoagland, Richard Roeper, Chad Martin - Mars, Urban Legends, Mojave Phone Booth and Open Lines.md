@@ -27,10 +27,10 @@ Thank you. All right, let me continue. Now, twenty years ago, *The Monuments of 
 Forever,
 
 [00:05:06] Art Bell:  
-Forever, mostly forever. So here he is, Richard C. Hoagland, and this is what's going on is just a blanking mind blower, as far as I'm concerned. A mission to Mars, we all know is coming up, is going to debut on the 10th of this month, which
+Forever, mostly forever. So here he is, Richard C. Hoagland, and this is what's going on is just a blanking mind blower, as far as I'm concerned. A mission to Mars, we all know is coming up, is going to debut on the 10th of this month.
 
 [00:05:24] Richard C. Hoagland:  
-Is Friday.
+Which is Friday.
 
 [00:05:25] Art Bell:  
 Which is Friday. But man, is there a bunch of stuff going on about this movie? Un-blanking-believable is all I can say. Now, the the movie was produced by Richard.

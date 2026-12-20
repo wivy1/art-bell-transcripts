@@ -1756,10 +1756,10 @@ So that I don't break into
 Tears,
 
 [03:09:14] Art Bell:  
-Your prediction
+Your prediction is?
 
 [03:09:14] Richard C. Hoagland:  
-Is the next year between 2000 and 2001 when the real millennium transitions. All kinds of absolutely extraordinary revelations are going to come falling out of the closet, and they began tonight with this overtly hyperdimensional tetrahedral sphere lowered, representing the star Sirius in Times Square to kick it
+The next year between 2000 and 2001 when the real millennium transitions. All kinds of absolutely extraordinary revelations are going to come falling out of the closet, and they began tonight with this overtly hyperdimensional tetrahedral sphere lowered, representing the star Sirius in Times Square to kick it
 
 [03:09:40] Art Bell:  
 Off. All right, Richard. True, even down your prediction, you're incredible. Thank you, Richard, and we'll do a show soon, of course.
@@ -1774,10 +1774,10 @@ Take care, my friend. And he is now about as you are in the Mountain Time Zones,
 My name is David. I'm in Osaka right now, Osaka, Japan. Yes.
 
 [03:10:46] Art Bell:  
-How you doing, David? I'm doing fine. So
+How you doing, David?
 
 [03:10:48] Caller 8 (David):  
-Far, so good.
+I'm doing fine. So far, so good.
 
 [03:10:49] Art Bell:  
 Let's see now. It's been the new millennium in Osaka for quite a while.

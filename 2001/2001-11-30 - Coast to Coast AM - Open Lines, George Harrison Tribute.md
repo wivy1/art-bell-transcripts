@@ -1483,10 +1483,10 @@ Well, that's my best guess that you were out of your body because it was shared.
 Does that suggest that maybe that dreams are kind of like a gateway to experiences that we don't normally have when we're conscious?
 
 [01:35:50] Art Bell:  
-Oh, of course. Yeah, of course. You're in a very different state then, right? So, but that's my best guess. Could have been a shared dream, but I think you probably were out of your body. Okay, all right.
+Oh, of course. Yeah, of course. You're in a very different state then, right? So, but that's my best guess. Could have been a shared dream, but I think you probably were out of your body.
 
 [01:36:03] Caller 22:  
-Well, I appreciate it, Art.
+Okay, all right. Well, I appreciate it, Art.
 
 [01:36:04] Art Bell:  
 All right, take care and travel well. East of the Rockies, you're on the air. Hello.

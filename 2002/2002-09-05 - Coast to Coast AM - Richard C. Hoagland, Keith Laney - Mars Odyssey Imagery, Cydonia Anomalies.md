@@ -1040,10 +1040,10 @@ Now it jumps out even more if you cant your head a little bit to the left.
 Richard, it had no problem. You know me. Yes, I do. If I can't see something, I'll say it right away, and this is almost too good, Richard. Are you sure you haven't been had?
 
 [00:40:35] Richard C. Hoagland:  
-No, because let me tell you how we did this, and it's the steps, it's the process, and we've got what three minutes till, maybe a minute till the end of this segment, right? About
+No, because let me tell you how we did this, and it's the steps, it's the process, and we've got what three minutes till, maybe a minute till the end of this segment, right?
 
 [00:40:42] Art Bell:  
-A minute, yeah.
+About a minute, yeah.
 
 [00:40:44] Richard C. Hoagland:  
 All right, we will save that for when we get Keith Laney on, who we're going to go to at the top of the hour, who is the guy who actually got this image, works with the Marsoweb program at NASA Ames, has become a real damn good friend in the last month because we have literally done this day and night by phone and email. We have never met. We have simply shared a love for the truth and what's really out there, and it's due to Mr. Laney and his persistence in learning how to work with this data, Art, because he prepared the data. All I'm doing is interpreting what we're seeing. It's Keith Laney's data you are looking at right now.
@@ -3407,10 +3407,10 @@ What does that tell us?
 Let's find out.
 
 [02:35:12] Richard C. Hoagland:  
-Well, yes, we need to. I will pursue Mike's contacts to try to get some responsible official from the program on your program
+Well, yes, we need to. I will pursue Mike's contacts to try to get some responsible official from the program on your program, on your air.
 
 [02:35:19] Art Bell:  
-On your air. There you go.
+There you go.
 
 [02:35:21] Richard C. Hoagland:  
 And you will do the same thing.

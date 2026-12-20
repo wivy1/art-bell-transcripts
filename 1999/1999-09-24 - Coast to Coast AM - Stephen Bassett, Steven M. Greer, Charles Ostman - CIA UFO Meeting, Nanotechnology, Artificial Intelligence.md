@@ -325,10 +325,10 @@ So this is why Y two K is relevant. It's not so much that everything's going to 
 Right.
 
 [00:46:42] Charles Ostman:  
-What is interesting, though, and I actually sat on the International Policy Imperatives Board, and in fact, I sat right next to Dr. John Forgi, who is actually a senior board member of the World Bank. So the eyes of scrutiny were upon me. And after I gave my presentation, it was quite interesting to have him look at me and say, "Well, Charles, that was very interesting, and I think most of what you said was about right in the mark, except it was too conservative." So here was a senior board member of the World Bank telling me it's a little bit too conservative. He said
+What is interesting, though, and I actually sat on the International Policy Imperatives Board, and in fact, I sat right next to Dr. John Forgi, who is actually a senior board member of the World Bank. So the eyes of scrutiny were upon me. And after I gave my presentation, it was quite interesting to have him look at me and say, "Well, Charles, that was very interesting, and I think most of what you said was about right in the mark, except it was too conservative." So here was a senior board member of the World Bank telling me it's a little bit too conservative.
 
 [00:47:08] Art Bell:  
-It was too conservative.
+He said it was too conservative?
 
 [00:47:09] Charles Ostman:  
 Correct. And so here's what, and I won't get too complex, but here's what the majority of the talks run, and my talk as well. Not so much technology itself, precisely, because that's kind of a known thing. What is unknown are the economic and sort of what I call the social cohesion indices, which could go any number of different ways depending upon which particular set of nodes in an option matrix you want to say are going to be amplified. Well,

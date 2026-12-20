@@ -2394,10 +2394,10 @@ A real honor. I'd like to share an experience with you.
 Fire away. Sure.
 
 [02:35:08] Caller 7:  
-And specifically, I'd like to ask Dr. Taylor. I'd like get his take on this to see if to determine whether it wasn't indeed an out of body experience or whether it was a dream. And basically, about four months ago, I had this out of body experience or whatever it was. Ironically enough, while I was listening to your show, because I tend to go to sleep to your show, so I'm in bed. I
+And specifically, I'd like to ask Dr. Taylor. I'd like get his take on this to see if to determine whether it wasn't indeed an out of body experience or whether it was a dream. And basically, about four months ago, I had this out of body experience or whatever it was. Ironically enough, while I was listening to your show, because I tend to go to sleep to your show, so I'm in bed.
 
 [02:35:34] Art Bell:  
-Get that all the time.
+I get that all the time.
 
 [02:35:35] Caller 7:  
 So I mean, it could very easily have been a dream, and it was very intense. It was more intense than most dreams. So, so basically, I'm in my room, lights are out, and listening to your show. I I guess I'm drifting off to sleep because my next conscious thought is very exhilarating, drifting up and off to the right of my bed. Now I look back. towards my bed, and I'm seeing basically the room as I saw it when I went to sleep, dark, and this is pretty cool. I'm hearing, I'm hearing the audio from your show, and ironically enough, it was about out of body experiences. So I don't know how much that influenced this, but yeah, I'm drifting off and up to the right of my bed, and I'm looking back, and it was very exhilarating.

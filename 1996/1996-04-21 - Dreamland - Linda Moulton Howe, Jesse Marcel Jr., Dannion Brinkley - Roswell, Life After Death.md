@@ -893,13 +893,13 @@ They're liars.
 He said Roswell was covered up. They lied. They've lied to us about Roswell. He said we've been visited here on Earth. They're covering that up too. they lied. That was Edgar Mitchell. It was a total blowaway Friday this last Friday night when you were out of the country.
 
 [01:26:21] Dannion Brinkley:  
-Well, that's even better because listen and look at who.
+Well, that's even better because listen and look at who Neil Armstrong is.
 
 [01:26:24] Art Bell:  
-So you're telling me Neil Armstrong's going to come on Paranormal Borderline May seventh, same Joe. Seventh
+So you're telling me Neil Armstrong's going to come on Paranormal Borderline May seventh, same show you're on?
 
 [01:26:29] Dannion Brinkley:  
-At nine o'clock, and he's going to say, " Listen, I saw him. I not only know that there are there are unidentified flying objects from somewhere outside. I know it. I saw him. The government took pictures of them. You know, Edgar Mitchell wasn't at Roswell.
+May seventh at nine o'clock, and he's going to say, " Listen, I saw him. I not only know that there are there are unidentified flying objects from somewhere outside. I know it. I saw him. The government took pictures of them. You know, Edgar Mitchell wasn't at Roswell.
 
 [01:26:47] Art Bell:  
 I understand. You're going to say, are you sure of this? I mean, you you were there when he said this.

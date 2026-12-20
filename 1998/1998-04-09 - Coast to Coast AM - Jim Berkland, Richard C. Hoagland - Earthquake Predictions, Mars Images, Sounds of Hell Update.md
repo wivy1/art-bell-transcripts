@@ -98,7 +98,13 @@ Right.
 And that gave them more time to kind of figure out how they were going to reveal this to the American public and the world. When those first shots came out, as you noted, almost entirely black. Oh yeah. I did compare it with your satellite shots of the weather station.
 
 [00:11:58] Art Bell:  
-People are saying, by the way, that that is an unfair comparison because obviously an Earth orbiter is close by, whereas this other spacecraft is all the way out at Mars, and so there is going to be more noise. I have contention with that. I believe that with the large dishes, they have perfect, full quieting transmissions from that spacecraft. Have you seen any of the strips from the earlier photographs on this mission? Well, that's my other proof. In other words, they're real strips. So what happened here?
+People are saying, by the way, that that is an unfair comparison because obviously an Earth orbiter is close by, whereas this other spacecraft is all the way out at Mars, and so there is going to be more noise. I have contention with that. I believe that with the large dishes, they have perfect, full quieting transmissions from that spacecraft.
+
+[00:12:24] Jim Berkland:  
+Have you seen any of the strips from the earlier photographs on this mission?
+
+[00:12:27] Art Bell:  
+Well, that's my other proof. In other words, they're real strips. So what happened here?
 
 [00:12:33] Jim Berkland:  
 Exactly. And as you and Hoagland and your webmaster pointed out, there were what seventy one or two shades of gray instead of 258, we're only seeing one third of the resolution.
@@ -518,7 +524,13 @@ All right,
 Is Jim with us?
 
 [00:44:24] Art Bell:  
-I can arrange for that to occur. Wave your magic wand, and poof! Here is Jim Berkland. Jim?
+I can arrange for that to occur.
+
+[00:44:27] Richard C. Hoagland:  
+Wave your magic wand.
+
+[00:44:28] Art Bell:  
+And poof! Here is Jim Berkland. Jim?
 
 [00:44:32] Jim Berkland:  
 Yes, I'm here.
