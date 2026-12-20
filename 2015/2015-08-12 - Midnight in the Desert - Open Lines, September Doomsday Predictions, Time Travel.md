@@ -833,7 +833,7 @@ Oi.
 Oi.
 
 [00:46:31] Art Bell:  
-So, what else can you tell us about time travel from your perspective that we should know?
+All right. So, what else can you tell us about time travel from your perspective that we should know?
 
 [00:46:38] Caller 7 (Jay):  
 Well, there's nothing on my timeline that's any different to the timeline that everyone else is living on. If it's quite hard to explain, but I was born 17 hours in the future, and so basically time catches up to where I am.

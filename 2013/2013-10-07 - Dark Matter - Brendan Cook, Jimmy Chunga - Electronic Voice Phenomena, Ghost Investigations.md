@@ -476,7 +476,7 @@ Yeah, exactly. We were. Yeah, we
 May have mentioned that you were using a Sony. I asked you what you were using. That's what it was.
 
 [00:48:37] Brendan Cook:  
-Yeah, and people were saying, you know, is this what you're selling? So I mean, people are always going to be skeptical about.
+Yeah, and people were saying, you know, is this what you're selling? So I mean, people are always going to be skeptical about this.
 
 [00:48:44] Art Bell:  
 I know. I know. I'm not skeptical. It's why you've been on the air with me for years, because I'm not skeptical. I'm convinced that these voices are from the other side. I am absolutely convinced, and I don't convince easily. So, I'm a believer. Now, we're about to turn and actually play some of these. So, I'm telling you, folks, be careful. This will, as it adds up through the evening, be very frightening. I think for me, hearing voices from the dead is genuinely, profoundly frightening. It actually frightens me. Now, you guys can give me your take on it. Does it ever frighten you, or are you so used to it now that you just take it in stride?

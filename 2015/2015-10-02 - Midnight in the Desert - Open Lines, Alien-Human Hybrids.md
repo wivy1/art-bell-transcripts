@@ -279,7 +279,7 @@ Oh, I'm sorry. I'm sorry, Art.
 So a firefly.
 
 [00:25:28] Caller 6 (Mike):  
-Scared the crap out of me.
+It scared the crap out of me.
 
 [00:25:30] Art Bell:  
 Okay, I'll let that go. So a firefly blew up into something two feet wide. Is that right?

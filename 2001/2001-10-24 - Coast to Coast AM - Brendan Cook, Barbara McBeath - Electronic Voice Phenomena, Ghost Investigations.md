@@ -1745,7 +1745,7 @@ I was showing Todd, the anchor guy that covered this. I was showing him some vid
 I appear, huh? All right, here it is, right now. Oh my! All right, I hear something after he says, "I appear." I hear the beginning of another syllable. It almost sounds like, or was that one of you?
 
 [01:35:16] Brendan Cook:  
-Yeah, it might have been something we cut out when we cut when we put the track on the CD.
+Yeah, it might have been something we cut out when we put the track on the CD.
 
 [01:35:22] Art Bell:  
 That's kind of eerie stuff. That's an eerie one, I think. Yeah. It's again that that weird sound with it. Really weird sound. Here it is.

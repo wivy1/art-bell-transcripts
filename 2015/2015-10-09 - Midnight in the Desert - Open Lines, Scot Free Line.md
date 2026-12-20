@@ -2021,10 +2021,10 @@ Oh yes. Yes, yes, yes. And to answer your question, we stay about a month ahead 
 Okay, so like in a week or so we'll be.
 
 [01:51:39] Art Bell:  
-Well, I'm not going to give it away, but your guess is not far off.
+Well, I'm not going to give it away, but your guess is not far off, actually.
 
 [01:51:44] Caller 24 (Sean):  
-Right. And second, and I know you're very tired of hearing this, but are you doing a Halloween special this year?
+All right. And second, and I know you're very tired of hearing this, but are you doing a Halloween special this year?
 
 [01:51:53] Art Bell:  
 Of course.

@@ -2022,7 +2022,7 @@ So, for you've got to stop reading my mind, Mr. Bell. Really, you know. So, it h
 Right.
 
 [02:10:42] Richard C. Hoagland:  
-As a prelude to someday using laser communication. Now, why would lasers be a really big step forward? Because, as everybody now knows, you watch any commercials, because all of our telephone calls, even this phone call, is sent at some point via laser through fiber optics. They can hold billions and billions of telephone calls on a laser beam, or you can send zillions of photographs, high definition, 3D holograms. You name it. You've got the bandwidth using lasers that you don't.
+As a prelude to someday using laser communication. Now, why would lasers be a really big step forward? Because, as everybody now knows, you watch any commercials, because all of our telephone calls, even this phone call, is sent at some point via laser through fiber optics. They can hold billions and billions of telephone calls on a laser beam, or you can send zillions of photographs, high definition, 3D holograms. You name it. You've got the bandwidth using lasers that you don't have.
 
 [02:11:12] Art Bell:  
 All of that, and I can't get a good clean phone connection with you.

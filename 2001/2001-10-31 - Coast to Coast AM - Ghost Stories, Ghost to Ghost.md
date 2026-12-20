@@ -1237,7 +1237,7 @@ And?
 And the house was totally destroyed. I don't know how to describe it.
 
 [00:58:24] Art Bell:  
-Okay, we have no more time. Is there no more time? Is there a punchline here?
+Okay, we have no more time. Is there a punchline here?
 
 [00:58:29] Caller 11 (Dave):  
 No, I'm just telling the story.
@@ -2824,7 +2824,7 @@ Okay.
 And we were having a birthday party, and it was kind of a premonition kind of thing. I decided to go out for burgers with a friend, and I had to wait because somebody had to move their car. And while I was out in front, we were living in the country by myself. I looked over, and there was this woman in like an 1800s shirtwaist and long skirt, but I couldn't see. I couldn't see past her. I couldn't see her feet.
 
 [02:21:55] Art Bell:  
-You couldn't see her feet. You, but you should have been able to see her feet.
+You couldn't see her feet. But you should have been able to see her feet.
 
 [02:21:58] Caller 31 (Mary):  
 Yeah, it was there. I should have seen her.

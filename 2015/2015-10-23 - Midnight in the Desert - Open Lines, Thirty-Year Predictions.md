@@ -1043,7 +1043,7 @@ Oh.
 Look for the little hole.
 
 [01:03:42] Caller 12 (John):  
-That any better?
+Is that any better?
 
 [01:03:43] Art Bell:  
 Oh, John, it's so much better.

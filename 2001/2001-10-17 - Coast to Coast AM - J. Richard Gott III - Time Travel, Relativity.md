@@ -2076,7 +2076,7 @@ Yes, it's like in that picture. It's like a railway switching yard where you hav
 Sure.
 
 [02:33:14] J. Richard Gott III:  
-Oh, there's people landing on the moon. And you just see one track, but there are many parallel tracks. There may be a track there where World War II didn't happen. These every time anyone in this picture, any time anyone makes an irreversible decision or any irreversible thing happens, an atom changes from one energy level layer to another level to another. You have a branching off of another universes, but these are always branching off and converging and so forth.
+Oh, there's people landing on the moon. And you just see one track, but there are many parallel tracks. There may be a track there where World War II didn't happen. These every time anyone in this picture, any time anyone makes an irreversible decision or any irreversible thing happens, an atom changes from one energy level to another. You have a branching off of another universe, but these are always branching off and converging and so forth.
 
 [02:33:40] Art Bell:  
 So then, professor, time travel could be happening, and these explosions of universes could be actually going on around us and we'd never know the difference, would we? Because we're traveling down whatever track we're on.
