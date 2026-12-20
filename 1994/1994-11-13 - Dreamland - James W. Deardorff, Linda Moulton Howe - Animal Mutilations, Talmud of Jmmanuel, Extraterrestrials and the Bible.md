@@ -85,7 +85,7 @@ It stationary. I don't think you would have noticed it too much.
 Okay. So this blue was moving against the blue sky. And what was the shape of this darker blue?
 
 [00:09:54] Mike Harris (recording):  
-I couldn't see the entire thing. I could. I could see it. It was not uniform, and I didn't really see it very long. But it- it- it went from like the back of my head, back over the other side of the house, and it came over. So I'm looking at kind of an oblique angle up up through the trees at it. And when it- when it went by, it rocked the clouds. The clouds appeared again. But it was broad daylight. You know, the sun was out, and if it would have been a metallic thing, normal metallic, whatever. I mean, we get blimps come around for the sporting events here in town and stuff like that. I used to see those, the Fuji blimp and the Goodyear and all that. The Shamu the whale blimp. It wasn't that.
+I couldn't see the entire thing. I could. I could see it. It was not uniform, and I didn't really see it very long. But it went from like the back of my head, back over the other side of the house, and it came over. So I'm looking at kind of an oblique angle up up through the trees at it. And when it- when it went by, it rocked the clouds. The clouds appeared again. But it was broad daylight. You know, the sun was out, and if it would have been a metallic thing, normal metallic, whatever. I mean, we get blimps come around for the sporting events here in town and stuff like that. I used to see those, the Fuji blimp and the Goodyear and all that. The Shamu the whale blimp. It wasn't that.
 
 [00:10:38] Linda Moulton Howe (recording):  
 Was this oval, though?
@@ -1032,7 +1032,7 @@ Actually, when was it? I think it's actually the Second Council of Trent or some
 Why this, why they felt so antagonistic against it is that you just can't have reincarnation be a truth and resurrection both. The resurrection concept has your soul sort of being born with you at birth and it survives death, but then comes later resurrected, not to have any future lives, which is quite different from resurrection, quite different from reincarnation.
 
 [01:17:59] Art Bell:  
-But but but Jim, with the with the installation of the one lie, you then literally had to sit down and modify almost everything else or anything else that was in direct conflict, and there would have been a very great deal in that category. Correct.
+But Jim, with the installation of the one lie, you then literally had to sit down and modify almost everything else or anything else that was in direct conflict, and there would have been a very great deal in that category. Correct.
 
 [01:18:15] James W. Deardorff:  
 Well, every time reincarnation occurred in the Gnostic documents and so on, yes, yes, very little of those Gnostic documents ever survived. Some of them were found later, you know, in Upper Egypt in 1940.

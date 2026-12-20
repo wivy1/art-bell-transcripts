@@ -804,7 +804,7 @@ Ah, no, he's not there now.
 [01:24:02] Bruce Goldberg:  
 He's not there, but probably didn't. So he probably chose him. So this is very common.
 
-People, you know, one of the things I deal with in my Los Angeles office here are bereavement issues. A lot of my patients are middle-aged people who have teenage sons or daughters who who either were killed or murdered or died by accident or parents or or or loved ones, grandparents, and they can't get over the bereavement, which has depression and many other characteristics. Not only can they do that by by accessing them in their superconscious level, but they can also perceive future lives with them, so that-
+People, you know, one of the things I deal with in my Los Angeles office here are bereavement issues. A lot of my patients are middle-aged people who have teenage sons or daughters who who either were killed or murdered or died by accident or parents or loved ones, grandparents, and they can't get over the bereavement, which has depression and many other characteristics. Not only can they do that by by accessing them in their superconscious level, but they can also perceive future lives with them, so that-
 
 [01:24:31] Art Bell:  
 So then is the plane kind of like jail where you're allowed to make one phone call?

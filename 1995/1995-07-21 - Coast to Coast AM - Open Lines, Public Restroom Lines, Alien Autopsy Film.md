@@ -1159,7 +1159,7 @@ About a decade.
 About a decade. Yep. Because there used to be other shows on here. I've just started hearing your program over the last couple of weeks.
 
 [01:53:42] Art Bell:  
-Well, that's because we're beginning to take over. Okay. We, we, we own the night. It's a slogan. Thank you very much for the call, Traskville, Maine.
+Well, that's because we're beginning to take over. Okay. We own the night. It's a slogan. Thank you very much for the call, Traskville, Maine.
 
 You see, it's true. You know, a lot of people who are hearing this program are doing so nearly for the first time, because we're spreading now in the east so quickly, it's really almost frightening. It's 192 affiliates, I think, right now. We're going to be celebrating 200 very quickly, and we have become the preeminent all-night show in America, simply, truthly, and pleasantly. I like it, but I don't think about it.
 
@@ -2046,7 +2046,7 @@ Well, yeah, well, all right. I mean, all right. That's, that's maybe a little so
 Right, or sometimes there's none, and you have to get some from your neighbor, passed under the stall. So that's one idea.
 
 [02:31:19] Art Bell:  
-I, I, I don't think I'd ask. Hey, hey, over there! How about some paper? Can you pass some paper over? I've never, never done such a thing.
+I don't think I'd ask. Hey, hey, over there! How about some paper? Can you pass some paper over? I've never, never done such a thing.
 
 My big question is, why do women go in pairs? Now, now that really is an, an important question because I think it adds to it. Now you can't tell me that two girls who don't know each other and feel like gabbing don't use the opportunity to go to the bathroom as a place to gab.
 
