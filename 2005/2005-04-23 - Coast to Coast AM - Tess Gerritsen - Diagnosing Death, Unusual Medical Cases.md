@@ -96,7 +96,7 @@ There is no point. It's just done by cruel people. Yeah. For unknown reasons.
 Okay, I thought that was your favorite subject. So you.
 
 [00:25:22] Art Bell:  
-Well, it's not my favorite. It causes. It makes me angry. Yes. And I don't. Thank you very much. I don't want to be angry tonight. Makes me angry, because they're idiots. That's why, because they don't know what they're doing. Because if we had but one time, we wouldn't have to run around like little Pavlov's dogs twice a year changing millions of clocks. It's just plain stupid. So extending it by a month or two doesn't relieve one iota of stupidity from the whole idea. And those who refuse to change it, but oh, they'll take action to extend it a little bit. Wildcard line, you're on the air. Hello, hello. Going once, going twice. You've waited all this time, and now you're not going to be on the air. Oh well. East of the Rockies, you, however, are on the air. Good morning.
+Well, it's not my favorite. It makes me angry. And I don't, thank you very much. I don't want to be angry tonight. It makes me angry, because they're idiots. That's why, because they don't know what they're doing. Because if we had but one time, we wouldn't have to run around like little Pavlov's dogs twice a year changing millions of clocks. It's just plain stupid. So extending it by a month or two doesn't relieve one iota of stupidity from the whole idea. And those who refuse to change it, but oh, they'll take action to extend it a little bit. Wildcard line, you're on the air. Hello, hello. Going once, going twice. You've waited all this time, and now you're not going to be on the air. Oh well. East of the Rockies, you, however, are on the air. Good morning.
 
 [00:26:23] Caller 3:  
 Hello this evening, Mister Bell.

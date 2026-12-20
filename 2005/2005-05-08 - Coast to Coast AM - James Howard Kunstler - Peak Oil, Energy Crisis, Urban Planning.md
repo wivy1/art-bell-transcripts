@@ -96,7 +96,7 @@ Well, let's put it this way, sir: if that was the interest on your credit card, 
 Well, that's another good way of looking at it. I, you know, I hear you mention HAARP quite a bit. I think they're using HAARP to make us oblivious to this, and just to let it go right over our heads.
 
 [00:25:20] Art Bell:  
-Well, then it's not working because you're obvious not. You're obviously not oblivious, nor am I.
+Well, then it's not working because you're obviously not oblivious, nor am I.
 
 [00:25:26] Caller 2 (Steve):  
 Well, I saw the movie What the Bleep Do We Know? and that's got me conscious to the mind over matter control.
@@ -1311,7 +1311,7 @@ Well, generally, my friends around here are you know yuppie professionals. They 
 Living in the suburbs, mostly.
 
 [02:15:32] James Howard Kunstler:  
-Well, I live in small town America. I live in upstate New York, in a classic American main street town. That does have its suburban components, but my you know my friends tend to scoff at these ideas. They find the idea of the long emergency or the idea that we're really heading into big problems with energy to be rather abstract and not real. And I don't try to really I don't try to persuade them to see things from my point of view. It seems rather futile. I just try to present the facts and draw some conclusions about it and let people decide for themselves. So far, I haven't been persecuted a whole lot. There was it's a little bit early in the publication cycle, the actual official pub date is not until May 15, so there haven't been major reviews yet. I believe there was one in the New Republic about a week ago, and the title of it was "Wise Fool."
+Well, I live in small town America. I live in upstate New York, in a classic American main street town. That does have its suburban components, but my you know my friends tend to scoff at these ideas. They find the idea of the long emergency or the idea that we're really heading into big problems with energy to be rather abstract and not real. And I don't try to really persuade them to see things from my point of view. It seems rather futile. I just try to present the facts and draw some conclusions about it and let people decide for themselves. So far, I haven't been persecuted a whole lot. There was it's a little bit early in the publication cycle, the actual official pub date is not until May 15, so there haven't been major reviews yet. I believe there was one in the New Republic about a week ago, and the title of it was "Wise Fool."
 
 [02:16:44] Art Bell:  
 Wise Fool, really?

@@ -1741,7 +1741,7 @@ Yeah. God, but what does it mean? It's so easy to understand the ones that are c
 Right in this one, you're going to hear the lady that owns the building, and we were talk asking about what the room that we were in, what it was originally used for, and she says, "No, you're in the bank right now. You're in customer service." And then this voice was recorded right after that.
 
 [02:18:22] Art Bell:  
-Okay, you weren't you were in a what had been a bank, but also what had been a mental hospital, right?
+Okay, you were in what had been a bank, but also what had been a mental hospital, right?
 
 [02:18:27] Barbara McBeath:  
 Right.

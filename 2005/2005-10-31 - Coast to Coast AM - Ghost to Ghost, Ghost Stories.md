@@ -265,7 +265,7 @@ And just as I got to the point where I would go up this hill, ten, twelve foot s
 God, I hate red eyes.
 
 [00:17:23] Caller 3 (Glenn):  
-I hate red.
+I hate red eyes.
 
 [00:17:24] Art Bell:  
 I mean, of all the, so how ten feet?
@@ -274,7 +274,13 @@ I mean, of all the, so how ten feet?
 Ten or twelve.
 
 [00:17:29] Art Bell:  
-Ten or twelve feet, and red eyes. Huge. All right. Well, see, after that, for me, it wouldn't be a problem because I would have a heart attack and fall down dead, out of danger completely, and on to the next life.
+Ten or twelve feet, and red eyes.
+
+[00:17:31] Caller 3 (Glenn):  
+Huge.
+
+[00:17:32] Art Bell:  
+All right. Well, see, after that, for me, it wouldn't be a problem because I would have a heart attack and fall down dead, out of danger completely, and on to the next life.
 
 [00:17:39] Caller 3 (Glenn):  
 That would have been okay, but I froze. As horns, it's just an outline. It's dark as dark could be.
