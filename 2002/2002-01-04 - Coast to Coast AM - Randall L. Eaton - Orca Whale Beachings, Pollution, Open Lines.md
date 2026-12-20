@@ -1753,7 +1753,7 @@ Well, that's true too. Some people believe that, but I don't believe. I believe 
 Do you think it's in the earth, deep down in the bowels of the earth?
 
 [02:06:20] Caller 27 (Steve):  
-I couldn't say no, but I wouldn't couldn't say yes either. I don't really know.
+I couldn't say no, but I couldn't say yes either. I don't really know.
 
 [02:06:24] Art Bell:  
 Okay, well I take it you've heard my classic recording. Now, this allegedly, and this was backed up by a wire, a major wire service news story, which we had on the website about scientists in what then was the Soviet Union, Siberia, drive actually drilling down to the deepest depth that anyone had ever drilled, and the scientists heard noises that they lowered microphones into this very deep hole, and they heard things, and they actually made a recording, which allegedly is what I have here. And you've got to ask yourself now when you're considering the location of hell, you've got to at least consider this evidence. Listen very carefully and see if you can discern what it is they recorded, what it is this really is. I'll tell you this: if I was one of those scientists and I'd recorded something like that, I'd be covering that sucker up fast. We're going to cement that one up. Drop sticks of dynamite into it, cover that hole back up, and don't even think about it again. East of the Rockies, you're on the air. Hello. Going once. Going twice. Gone. Wildcard line, you're on the air. Hello.

@@ -1397,10 +1397,10 @@ Sorry yeah regular speed again please on that one
 Here we go the source it's not earth it's we go. The source, not Earth. The source, it's not Earth. It's not Earth. Speaks for itself. Then he, then is then there's a really fascinating one. He's talking about the when they're autopsied, they've got organs that not do regular biological functions. I'm not too sure what he means by that.
 
 [02:14:08] Victor (recording):  
-The issue here is that no one who has ever been in the presence of these beings has own.
+The issue here is that no one who has ever been in the presence of these beings has not felt as if thoughts, not his own, were entering his brain.
 
 [02:14:16] David John Oates:  
-We're entering the brain. I'm sorry, that's not what he said in that statement. But he said that just earlier. And in reverse, that's a great machine. That's a great machine.
+I'm sorry, that's not what he said in that statement. But he said that just earlier. And in reverse, that's a great machine. That's a great machine.
 
 [02:14:29] Art Bell:  
 That's a great machine. Very clear. Yeah.

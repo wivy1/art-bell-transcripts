@@ -1132,7 +1132,7 @@ To go back there the day that night after we'd seen it, and I took the photos th
 Right,
 
 [00:59:53] Ken:  
-And we went to bed that night, and the activity moved from downstairs up to our room, Sherry went to sleep at like 11:30, and I laid there till 3:30 watching this stuff. And I go, I got to go to sleep, and I'm looking. It's like almost four o'clock, and because I got to get up and go to work. So I lay in there on my side, and I close my eyes. And the next thing I know, the comforter is just sucked around me, and I'm rolled over flat on my back like I'm in a mummy bag. You know, one of them zip-up sleeping bags that you can hardly move in.
+And we went to bed that night, and the activity moved from downstairs up to our room, Sherry went to sleep at like 11:30, and I laid there till 3:30 watching this stuff. And I go, I got to go to sleep, and I'm looking. It's like almost four o'clock, and because I got to get up and go to work. So I lay in there on my side, and I close my eyes. And the next thing I know, the comforter is just sucked around me, and I'm rolled over flat on my back like I'm in a mummy bag. You know, one of them zip-up sleeping bags that you can't hardly move in.
 
 [01:00:23] Unknown Speaker 7:  
 Right.
@@ -2681,7 +2681,7 @@ In the containers along with forks and spoons and stuff like that. She was sitti
 This would slow you down, yeah. As a boyfriend,
 
 [02:24:19] Caller 13 (Shane):  
-Yeah. It got to the point where where nobody would date her because that was it. Sure, but you know this this went on and on. It didn't they didn't they didn't seem to bother her little brother. It didn't seem to bother her mother. You know, it was very focused around Janet, and you know it went on until we were you know well up in our teens. But it never, like I said, it wouldn't when I was in the house. if it did anything, it was mischievous things like hide things,
+Yeah. It got to the point where where nobody would date her because that was it. Sure, but you know this this went on and on. It didn't seem to bother her little brother. It didn't seem to bother her mother. You know, it was very focused around Janet, and you know it went on until we were you know well up in our teens. But it never, like I said, it wouldn't when I was in the house. if it did anything, it was mischievous things like hide things,
 
 [02:24:48] Art Bell:  
 Right?

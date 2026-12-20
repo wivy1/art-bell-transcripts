@@ -227,7 +227,7 @@ Well, they deserve it anyway. But it's going to be-it's going to be a righteous 
 Who do you support in the presidential race?
 
 [00:24:48] JC:  
-I support me. Haven't you heard that I put my candidacy? I put my hat, my ten-gallon, ten-star hat in. I am going to be the next president of the United States. 2008 is the year of the clampdown. JC for president. Everybody, when you go to the polls, be sure that God worked your hand to write in JC for president.
+I support me. Haven't you heard that I put my candidacy? I put my hat, my ten-gallon, ten-star hat in. I am going to be the next president of the United States. 2008 is the year of the clampdown. JC for president. Everybody, when you go to the polls, be sure and let God work your hand to write in JC for president.
 
 [00:25:08] Art Bell:  
 All right, JC. That's it. That's all I can handle. A write-in campaign for JC. I get lots of emails saying the guy is a put-on, and he may be. Well, you know what? He's not a put-on. Actually, he's not a put-on. He sends me email that is just like what you hear on the air, you know, except you can kind of sort of turn down the volume in your brain as you read. So he really believes all this stuff. He actually does. And in terms of the other thing they say, of course, is he's a plant and he's not a plant. Never has been a plant. We've never had. I've never had one plant on this show ever, ever, ever. And I wouldn't. It's not needed. The world is strange enough as it is. Believe me. First-time caller line. You're on the air. Hello.

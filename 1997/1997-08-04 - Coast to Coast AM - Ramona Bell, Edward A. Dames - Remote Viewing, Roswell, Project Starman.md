@@ -2036,7 +2036,7 @@ I was wanting to say, he touched on the subject about the Antichrist and the fal
 Yes.
 
 [02:50:25] Caller 11 (Mike):  
-And with the new information available, show, I think it was a week or so ago about the new computer sentient entity that's capable.
+And with the new information available on your show, I think it was a week or so ago about the new computer sentient entity that's capable.
 
 [02:50:38] Art Bell:  
 Sentient computers,

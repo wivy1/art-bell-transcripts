@@ -932,7 +932,7 @@ It's not quite like working with graduate students where I can kind of lose my t
 That's right. Yes. So she did a lot of the research. Or what part did she play in writing the book?
 
 [01:51:47] Orrin Pilkey:  
-She helped in several the chapter. Her main thing was Yucca Mountain. She really did all the most of the research on that, and then helped in other chapters and various chapters such as an invasive plant thing and all that. It was fun, and she did some of the writing, did a lot of the editing. You know what it's like to
+She helped in several of the chapters. Her main thing was Yucca Mountain. She really did most of the research on that, and then helped in other chapters and various chapters such as an invasive plant thing and all that. It was fun, and she did some of the writing, did a lot of the editing. You know what it's like to
 
 [01:52:11] Art Bell:  
 Oh, I do.

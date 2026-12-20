@@ -86,7 +86,7 @@ Oh, now the face on Mars.
 Now a high priority target for NASA. Isn't that- no? Isn't that, as the Church Lady would say, special?
 
 [00:26:44] Art Bell:  
-Isn't that special? Yes. Now, how do you suppose this has happened? Now, as we know, there's been some changes at NASA. You know, some of the people in high positions are now gone. Other people are there, and things have changed a little bit. But I mean, certainly, certainly, the face on Mars was never, never a high priority. If anything, it was as low as they could make it. It was if you really push us, we, you know, we don't think it's interesting. It's an anomaly of nature, whatever. It's just not interesting. And now all of a sudden, it's a high priority. How can that be?
+Isn't that special? Yes. Now, how do you suppose this has happened? Now, as we know, there's been some changes at NASA. You know, some of the people in high positions are now gone. Other people are there, and things have changed a little bit. But I mean, certainly the face on Mars was never a high priority. If anything, it was as low as they could make it. It was if you really push us, we, you know, we don't think it's interesting. It's an anomaly of nature, whatever. It's just not interesting. And now all of a sudden, it's a high priority. How can that be?
 
 [00:27:20] Richard C. Hoagland:  
 Michael Malin, you know, the principal investigator on Mars Surveyor, which is the other spacecraft currently orbiting Mars, taking really neat pictures. You know, he put like 10,000 on a list of 10,000 targets.

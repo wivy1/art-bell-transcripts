@@ -389,7 +389,7 @@ I feel something can very definitely happen with Iran between now and the end of
 Boy, all right, we'll put that one down. Carlos in Carson, California.
 
 [00:30:36] Caller 5 (Carlos):  
-Yes. Good evening, Doctor. A couple of questions. The drought here in California. Do you see any connection with weather manipulation causing the drought here, making us vulnerable to the California fires. My second question: Is there a link between this fires and the global warming laws that Congress has been working on for some time, and perhaps think has deliberately paved the way for those warming global warming laws?
+Yes. Good evening, Doctor. A couple of questions. The drought here in California. Do you see any connection with weather manipulation causing the drought here, making us vulnerable to the California fires. My second question: Is there a link between this fires and the global warming laws that Congress has been working on for some time, and perhaps being caused deliberately to pave the way for those global warming laws?
 
 [00:31:02] Art Bell:  
 Okay.
@@ -2248,7 +2248,7 @@ Here we go.
 Do you want to come talk to us? Is there something you'd like us to know?
 
 [02:08:23] Art Bell:  
-Not really. Not really. That's again, though, a direct response, isn't it? Is there something you wanted to know? Not really. So things are just going along as they are over there. Nothing the living need to know about.
+Not really. Not really. That's again, though, a direct response, isn't it? Is there something you want us to know? Not really. So things are just going along as they are over there. Nothing the living need to know about.
 
 [02:08:37] Brendan Cook:  
 Now, and you know what's interesting? Barbara brought this up tonight to me. This was recorded at a-it's a place in Salt Lake called. This Is The Place Heritage Park. It was the original Mormon. Well,

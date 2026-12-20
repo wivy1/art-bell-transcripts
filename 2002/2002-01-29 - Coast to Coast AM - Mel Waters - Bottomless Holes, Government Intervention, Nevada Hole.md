@@ -2219,7 +2219,7 @@ It didn't move. I mean, the whole thing was solid, is solid metal, but there are
 All right. What did the Basques or the Native Americans tell you about what they knew of the depth of this hole? In other words, I'm sure they've thrown things into it or have experimented with trying to find out how deep it is or something, right?
 
 [01:48:05] Mel Waters:  
-Well, actually, they didn't. They didn't do anything with lowering line it or anything to it, but they did relate to me the same phenomenons as that I had described one the fear of animals going by it, their dogs won't do it. Nothing they have nothing to do with it. There, they too have spoken of the black beam. They've spoken of that.
+Well, actually, they didn't do anything with lowering line it or anything to it, but they did relate to me the same phenomenons as that I had described: one, the fear of animals going by it. Their dogs won't do it. They have nothing to do with it. There, they too have spoken of the black beam. They've spoken of that.
 
 [01:48:32] Art Bell:  
 What kind of? What do you mean, black beam?

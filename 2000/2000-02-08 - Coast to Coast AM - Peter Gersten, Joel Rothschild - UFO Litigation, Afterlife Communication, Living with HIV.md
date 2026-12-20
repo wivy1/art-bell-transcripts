@@ -888,7 +888,13 @@ Yeah,
 Yeah, I I believe that.
 
 [01:26:22] Art Bell:  
-That's what I was about to say. Absolutely, it seems so unlikely. This woman,
+That's what I was about to say.
+
+[01:26:24] Joel Rothschild:  
+Absolutely.
+
+[01:26:24] Art Bell:  
+It seems so unlikely. This woman,
 
 [01:26:28] Joel Rothschild:  
 Exact same thing,

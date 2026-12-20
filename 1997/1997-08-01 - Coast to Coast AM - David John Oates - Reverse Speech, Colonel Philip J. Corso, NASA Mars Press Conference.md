@@ -1402,10 +1402,10 @@ And there's another reversal coming up about NASA cutting budget and the money. 
 Yes.
 
 [01:47:44] David John Oates:  
-Okay. Here's another amusing one. He's talking about a friend of his who's fluent in. He starts to say he's fluent in German, then he changes it to he's fluent in Russian. On
+Okay. Here's another amusing one. He's talking about a friend of his who's fluent in. He starts to say he's fluent in German, then he changes it to he's fluent in Russian.
 
 [01:47:54] Philip J. Corso (recording):  
-The other hand, is Victor Feday, Library of Congress librarian, one of the top men, then he went to formulation committee. Great friend of mine, born in Russian.
+On the other hand, is Victor Fediay, Library of Congress librarian, one of the top men, then he went to the Foreign Relations Committee. He's a great friend of mine, fluent in Russian.
 
 [01:48:05] David John Oates:  
 Okay, he had that little Freudian slip there.
@@ -2561,7 +2561,7 @@ No, I cannot.
 That's something from my childhood. Be interesting to see what reverse speech could do about that.
 
 [02:53:02] David John Oates:  
-You know what? I we've got time. I'm game. I want to play something. This is look. This is hilarious. This is something I put together in the studio. I've never ever played this on the hours in a very crazy moment, and it describes it's a small musical interlude, it's about 30 seconds long, and it describes how I feel after doing hours and hours of reverse. It's a crazy piece.
+You know what? I we've got time. I'm game. I want to play something. This is look. This is hilarious. This is something I put together in the studio. I've never ever played this on the air. I was in a very crazy moment, and it describes it's a small musical interlude, it's about 30 seconds long, and it describes how I feel after doing hours and hours of reverse. It's a crazy piece.
 
 [02:53:30] Art Bell:  
 All right,

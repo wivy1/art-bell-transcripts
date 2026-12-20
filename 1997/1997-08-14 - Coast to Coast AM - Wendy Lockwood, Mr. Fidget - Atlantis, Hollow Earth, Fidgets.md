@@ -1785,7 +1785,13 @@ All right. It's strange.
 I mean, I kiddingly asked him if this is a repeat tonight.
 
 [01:48:18] Art Bell:  
-It's more than strange. No, it's not a repeat. You know, you're sitting here talking. I wouldn't be here, would I? Good point, sir.
+It's more than strange. No, it's not a repeat. You know, you're sitting here talking to me.
+
+[01:48:22] Caller 12:  
+I wouldn't be here, would I?
+
+[01:48:24] Art Bell:  
+Good point, sir.
 
 [01:48:26] Caller 12:  
 Yes.
@@ -1800,7 +1806,7 @@ Keep up your good work. Okay. We need you.
 Thank you.
 
 [01:48:32] Mr. Fidget:  
-We go.
+There you go.
 
 [01:48:33] Art Bell:  
 All right.

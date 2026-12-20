@@ -1688,7 +1688,7 @@ And did you have a? That's just a statement you're kind of making. Like you saw,
 Well, I never even, I never really thought about them until I saw it, and I knew that that's what it was, and it didn't seem to be afraid of us at all. And I'd never told anybody about it because, like, my buds, everybody I worked with was hunters, and I was afraid that if I said anything, if anybody believed me, that they would try to find it and kill it.
 
 [02:22:19] Todd Standing:  
-And I would say you're a testament to the probably ten times as many people that are out there that have had these kind of experiences, and you just you don't want to be ostracized, you don't want people to laugh at you because you know what, honestly, that will happen. People will joke about it. You'll never hear the end of it. They'll get little Bigfoot things, and people will laugh and joke about you know, compare you to. Do you believe in Easter Bunny and Santa Claus and all kind of stuff?
+And I would say you're a testament to the probably ten times as many people that are out there that have had these kind of experiences, and you just you don't want to be ostracized, you don't want people to laugh at you because you know what, honestly, that will happen. People will joke about it. You'll never hear the end of it. You'll get the little Bigfoot things, and people will laugh and joke about you know, compare you to. Do you believe in Easter Bunny and Santa Claus and all kind of stuff?
 
 [02:22:40] Art Bell:  
 Are you going through a lot of that, Todd? Are you putting up with a lot of that?

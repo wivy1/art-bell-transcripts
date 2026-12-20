@@ -454,7 +454,7 @@ Yeah, it narrows it down. But it's looking for things in the desert was humbling
 Yes.
 
 [01:09:24] Ryan S. Wood:  
-And I'm going back with a magnetometer crew as the next final step to hopefully get parts out of the ground. But without parts, you have just an interesting story. You know, we've got newspaper articles. I think I've confirmed it. I've got some physical tracing going on. I've got the mining sites identified. It's mostly there, but I wouldn't rate it past a 50-50 sort of thing right now. But if I had some parts that were weird, then I would pop up to 80%.
+And I'm going back with a magnetometer crew as the next final step to hopefully get parts out of the ground. But without parts, you have just an interesting story. You know, it's got some newspaper articles. I think I've confirmed it. I've got some physical tracing going on. I've got the mining sites identified. It's mostly there, but I wouldn't rate it past a 50-50 sort of thing right now. But if I had some parts that were weird, then I would pop up to 80%.
 
 [01:10:02] Art Bell:  
 Yeah, it's not even if you get parts, Ryan. It's not a slam dunk.

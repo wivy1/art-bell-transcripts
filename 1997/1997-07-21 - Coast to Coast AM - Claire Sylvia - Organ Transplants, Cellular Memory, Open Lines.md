@@ -1609,7 +1609,7 @@ Well, I had good health insurance that covered eighty percent of it, but the oth
 Okay, so at this point, you're on a list. You get a beeper, and you wait. It's my understanding, and I guess it varies depending on the organs, but only a very relatively small percentage of people make it and get the organs. Many more, I think, die, don't they?
 
 [01:28:10] Claire Sylvia:  
-Yeah, it's usually a long wait. By this time, the few years that I had, I did a lot of networking, and I found out a lot of a few people who were waiting for these kinds of transplants. And yes, a lot of them didn't make it. There's a big, big shortage of organ donate, no donatives, and is a great need for them in this country.
+Yeah, it's usually a long wait. By this time, the few years that I had, I did a lot of networking, and I found out a lot of a few people who were waiting for these kinds of transplants. And yes, a lot of them didn't make it. There's a big, big shortage of organ donators, and there's a great need for them in this country.
 
 [01:28:35] Art Bell:  
 Yes, there is.
@@ -2089,7 +2089,7 @@ I'm in Albany, New York.
 All right. In other words, Claire, he's saying the people who have signed organ cards themselves should they, in your view, get some sort of priority for organs should they need them versus somebody who has either never considered it or rejected it?
 
 [02:10:32] Claire Sylvia:  
-Signed an organ donor card, no. I feel that someone who has-I was just on the Leeza program, which will be airing soon. There was a young woman who donated an organ. She's a living donor. She donated a kidney to her brother who was in need, who would have died if he hadn't gotten it. And then eight months later, she needed a kidney of her own, and they wouldn't list her. Now that she has changed the law, so that now if somebody donates, that they will be high up on the list, and if they are in need, that they will become able to have know, a donor get a donor.
+If they've signed an organ donor card, no. I feel that someone who has-I was just on the Leeza program, which will be airing soon. There was a young woman who donated an organ. She's a living donor. She donated a kidney to her brother who was in need, who would have died if he hadn't gotten it. And then eight months later, she needed a kidney of her own, and they wouldn't list her. Now that she has changed the law, so that now if somebody donates, that they will be high up on the list, and if they are in need, that they will become able to have know, a donor get a donor.
 
 [02:11:16] Art Bell:  
 Otherwise, Claire, how do they decide who gets priority? And there are, of course, a million stories going around about famous people, or politicians, or people with a lot of pull who go toward the head of the list. True or false?
@@ -2803,7 +2803,7 @@ And so, a lot of the people who have come here have returned with me, and we go 
 Well, when I was there in beginning at the border checkpoint, that you are you say you can overlook that and see it from where you are.
 
 [02:54:26] Caller 36 (Betty Story):  
-Well, the truck checkpoint. Now, you came on train the Kowloon-Canton Railway. Then you come in a little bit further to the west. But I'm directly overlooking the truck route on the highway that cuts over the New Territories.
+Well, the truck checkpoint. Now, if you came on the train, the Kowloon-Canton Railway, then you come in a little bit further to the west. But I'm directly overlooking the truck route on the highway that cuts over the New Territories.
 
 [02:54:45] Art Bell:  
 Did you come by train or?
