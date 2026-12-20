@@ -1369,6 +1369,7 @@ Okay, because I just looked it up at the break, and the company there are two co
 [02:17:54] Art Bell:  
 It's happening right now. That's some news. Let me tell you, I've got a fast blast from Bob Donahue in Indianapolis, Indiana, and you know what he says? "I'm a funeral director, Art, and I just heard about a company that creates diamonds out of family members of cremains, ashes. At this year's funeral directors convention, it's a new thing to market cremation and memorialize your loved one. You turn them into a diamond."
 
+[02:18:23] Douglas Mulhall:  
 I don't know whether to laugh or cry.
 
 [02:18:25] Art Bell:  

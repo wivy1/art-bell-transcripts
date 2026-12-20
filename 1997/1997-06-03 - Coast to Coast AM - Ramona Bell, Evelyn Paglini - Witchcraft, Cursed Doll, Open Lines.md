@@ -2637,7 +2637,7 @@ Fast blast?
 Fast blast. Yeah, I haven't had that in a long time.
 
 [02:35:11] Art Bell:  
-You want to
+You want to do it?
 
 [02:35:12] Caller 23:  
 Yeah. Yeah. Yeah. And another thing. You know when you got this line open for the witches?

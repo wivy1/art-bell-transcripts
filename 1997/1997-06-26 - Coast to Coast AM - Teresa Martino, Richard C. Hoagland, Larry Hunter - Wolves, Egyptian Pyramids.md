@@ -1403,7 +1403,7 @@ The ones that were being bored on the west wall, coming in the passages to the Q
 Radioactive?
 
 [01:49:13] Larry Hunter:  
-Radioactive sand, and they were stopped at that moment, or supposedly stopped. But there was a gentleman in Switzerland that sort of said that that was filmed, and there were a lot of celestial drawings on the walls, and that they did indeed see what was in those
+Radioactive sand, and they were stopped at that moment, or supposedly stopped. But there was a gentleman in Switzerland that sort of said that that was filmed, and there were a lot of celestial drawings on the walls, and that they did indeed see what was in those rooms.
 
 [01:49:31] Art Bell:  
 All right, and then there, Richard. Let me stop you. Then there is this. You have told us of this, Richard. Please refresh everybody's memory. There is a long, very narrow tunnel, which a robot was

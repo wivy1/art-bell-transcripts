@@ -220,7 +220,7 @@ Untethered.
 Wow.
 
 [00:22:12] Tess Gerritsen:  
-Yeah. Okay. So I sent that. I faxed that into Artist Management Group, which is my manager there, and also incidentally, Alfonso Cuarón's manager.
+Yeah. Okay. So I sent that. I faxed that into Artists Management Group, which is my manager there, and also incidentally, Alfonso Cuarón's manager.
 
 [00:22:21] Art Bell:  
 Stop right there. Yeah, that's so interesting. And so she is out adrift, untethered. I presume without even jets to move around, or

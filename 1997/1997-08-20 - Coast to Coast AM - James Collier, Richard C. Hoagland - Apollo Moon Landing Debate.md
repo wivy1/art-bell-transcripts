@@ -58,7 +58,7 @@ Okay, Skip, you publish something called Freedom Writer Magazine?
 Yes.
 
 [00:09:41] Art Bell:  
-Where does a person get Freedom
+Where does a person get Freedom Writer Magazine?
 
 [00:09:44] Skipp Porteous:  
 Anyone who'd like a free sample copy could just write to us. It's Freedom Writer, W-R-I-T-E-R, and we're in Great Barrington, Massachusetts, and the zip is 01230. It's Freedom Writer, Great Barrington, Mass, 01230. And just mention the Art Bell show. We'll send a free copy out.

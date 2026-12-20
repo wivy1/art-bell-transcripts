@@ -14,7 +14,7 @@ Glad to be here, Art.
 Gene, this is pretty wild stuff. You're actually talking about space tourism, if I understand all of this correctly, and the possibility of as many as, say, 300 tourists going to space at any given moment, is that roughly accurate?
 
 [00:07:37] Gene Meyers:  
-Yes, it is. It is, and the fact that it sounds like such a futuristic, you know, difficult to obtain idea to me is sort of a tribute to the way NASA has downplayed the expectations from the space program over the last one years.
+Yes, it is. It is, and the fact that it sounds like such a futuristic, you know, difficult to obtain idea to me is sort of a tribute to the way NASA has downplayed the expectations from the space program over the last twenty years.
 
 [00:07:51] Art Bell:  
 Well, let me tell you what we've got now. We've got Mir up there, which is or appears to be an experiment in the limits of mortal terror for human beings, and it is a little bitty place where guys have to just sort of squidgy around to barely even move. So it seems like, and that's very expensive, causing the Russian government to go broke. Then you look at our own space station effort as part of the consortium. The U.S. I think originally estimated it would invest about $8 billion to get the space station up. That number has escalated now to I understand in excess of $80 billion and is on the way up from there. And that's just to get a space station that'll handle I don't know seven, ten astronauts whatever at a time. You're talking about 300. You've got a lot of explaining to do. How could we possibly get that many people to space?
