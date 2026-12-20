@@ -887,7 +887,7 @@ Yeah, I'm firmly-I cannot deny that.
 In other words, you've got to make it fit.
 
 [01:16:15] Malachi Martin:  
-That's right. I've got to make it fit. I know a Baptist minister. He's an old man now, but I mean, he has done Trojan work in this matter. I cannot imagine that any demon would obey him unless Jesus gave this man the power and that was the grace of my Lord Jesus Christ that has helped him do that. And these are people who have nothing to do with Catholicism, or with some of them Christianity. But it has worked. But I have that that that experience, and I can't deny it. And actually, there's an old principle in Catholic theology which says there is no nallegapa sacramentis in Latin, which means that God is not bound by sacraments as such when He wants to be free of them. Normally, He does use them. He does use his priests, but He can use His powers wherever He wants to. And I've seen that power used for good, and I must conclude that it is the grace of my Lord Jesus.
+That's right. I've got to make it fit. I know a Baptist minister. He's an old man now, but I mean, he has done Trojan work in this matter. I cannot imagine that any demon would obey him unless Jesus gave this man the power and that was the grace of my Lord Jesus Christ that has helped him do that. And these are people who have nothing to do with Catholicism, or with some of them Christianity. But it has worked. But I have that experience, and I can't deny it. And actually, there's an old principle in Catholic theology which says there is no nallegapa sacramentis in Latin, which means that God is not bound by sacraments as such when He wants to be free of them. Normally, He does use them. He does use his priests, but He can use His powers wherever He wants to. And I've seen that power used for good, and I must conclude that it is the grace of my Lord Jesus.
 
 [01:17:13] Art Bell:  
 So there may be many channels to the same source.
@@ -1640,7 +1640,7 @@ And and the the angel Azazel, and how
 Azazel.
 
 [02:27:30] Caller 3:  
-Yes, in in in the new newly released transcripts of the Dead Sea Scrolls, it goes into how this particular angel mis basically corrupted all species. The angel Now, would that not be a a answer for for things like dinosaurs?
+Yes, in the newly released transcripts of the Dead Sea Scrolls, it goes into how this particular angel mis basically corrupted all species. The angel Now, would that not be a a answer for for things like dinosaurs?
 
 [02:27:56] Malachi Martin:  
 That's right.

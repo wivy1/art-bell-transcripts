@@ -1309,7 +1309,7 @@ I have been put on hold one too many times.
 You have not been put on hold.
 
 [01:46:51] Caller 18 (JC):  
-I just can't. I can't. I certainly. I came directly to you.
+I just can't. I can't. I certainly. I came directly to you. I was on hold for half an hour.
 
 [01:46:55] Art Bell:  
 I came to you directly. William, you weren't on hold for one second.
@@ -1768,10 +1768,10 @@ The moment I started thinking of that, I got this very peculiar chill that cross
 Okay, now let me stop you and tell you something that Richard C. Hoagland told me privately. I was not going to say this because it's so anecdotal, but Richard said he's had a whole boy. What happened to our connection?
 
 [02:16:27] Caller 26 (Ron):  
-Ah, could have been a truck going by. I'm sitting on the side of the road in my
+Ah, could have been a truck going by. I'm sitting on the side of the road in my truck right now.
 
 [02:16:29] Art Bell:  
-Right. Anyway, Richard, before the program, just before the program, told me he had all kinds of email from people who had effects just exactly like there it is again, like the effect that you're talking about. So you're not alone. I wasn't going to bring it up because it's kind of anecdotal at this point. But you felt it too, huh? Well, now he's gone. Damn cell phones. Anyway, that's all right. It got what you wanted to say. Got through, sir. And there's a little bit of a confirmation for you that you were by far not the only one. Wildcard line, you're on the air. Hello.
+All right. Anyway, Richard, before the program, just before the program, told me he had all kinds of email from people who had effects just exactly like there it is again, like the effect that you're talking about. So you're not alone. I wasn't going to bring it up because it's kind of anecdotal at this point. But you felt it too, huh? Well, now he's gone. Damn cell phones. Anyway, that's all right. It got what you wanted to say. Got through, sir. And there's a little bit of a confirmation for you that you were by far not the only one. Wildcard line, you're on the air. Hello.
 
 [02:17:10] Caller 27:  
 Good morning.
@@ -2170,7 +2170,7 @@ Okay.
 Do you understand?
 
 [02:38:12] Caller 32 (Becky):  
-How did they even come up with I mean, with numbers and
+How did they even come up with… to even do that? I mean, with numbers and…
 
 [02:38:18] Art Bell:  
 Well, you know, to really get down to be able to explain it to you technically would take somebody better than myself. I'm just giving you sort of the general concept of how they came up with the delta, the difference, the graph. Okay. Okay.

@@ -476,7 +476,7 @@ Yeah. In other words, when I get on a plane, and I think this is most people, it
 And you could end up like Apollo 13 out there halfway to the moon and nowhere to go.
 
 [00:52:46] Art Bell:  
-Yep, well that's more or less right. And so I always worry about it, and I have a sort of thought, and I try to trust my intuition, and I always get those little flicks, and you're never really sure. In other words, it should be before you walk away from that flight, and I've thought about it a few times. It should be a true overpowering feeling. Is that right? Not just sort of a gentle worry.
+Yep, well that's more or less right. And so I always worry about it, and I have a sort of thought, and I try to trust my intuition, and I always go through those little flicks, and you're never really sure. In other words, it should be before you walk away from that flight, and I've thought about it a few times. It should be a true overpowering feeling. Is that right? Not just sort of a gentle worry.
 
 [00:53:08] John Ronner:  
 Well, the people who have a powerful intuitive experiences will usually report that you know that there's no doubt in their mind about it.
@@ -920,7 +920,7 @@ Yeah.
 But there is a dark side, John. There are people publishing books, relating stories told with much more hesitantly about going to hell.
 
 [01:31:15] John Ronner:  
-Yeah, there was a lot of criticism, Art. You know, of the near-death experience some years back. It became kind of all the rage. You might have even treated the subject on your own program. The criticism was, well, the near-death experiences just too warm and fuzzy. Everybody's having a wonderful time, you know. Isn't anybody isn't anybody having a bad time in the afterlife? And there was a lot of examination about that issue in different programs. So I think what has happened. Well, first of all, let me say this: What's so bad about the overwhelming or the great majority of average people who are neither Al Capone or Mother Teresa having a rather pleasant time over in the afterlife? If we live in a sane universe, wouldn't you expect that?
+Yeah, there was a lot of criticism, Art. You know, of the near-death experience some years back. It became kind of all the rage. You might have even treated the subject on your own program. The criticism was, well, the near-death experience is just too warm and fuzzy. Everybody's having a wonderful time, you know. Isn't anybody isn't anybody having a bad time in the afterlife? And there was a lot of examination about that issue in different programs. So I think what has happened. Well, first of all, let me say this: What's so bad about the overwhelming or the great majority of average people who are neither Al Capone or Mother Teresa having a rather pleasant time over in the afterlife? If we live in a sane universe, wouldn't you expect that?
 
 [01:31:57] Art Bell:  
 Nothing's wrong with that, John.
@@ -942,7 +942,7 @@ I can just imagine what it would be like if I, if you were, say, Saddam Hussein,
 They did, yes.
 
 [01:33:25] John Ronner:  
-And to be Saddam Hussein, I'm just speculation. And you're having a life review, and suddenly you are aware on an intimate, empathetic level of every tiny bit of suffering that you have caused to everybody, and you're seeing it, you're feeling it from their heart. That would be quite a hellish experience.
+And to be Saddam Hussein, this is just speculation. And you're having a life review, and suddenly you are aware on an intimate, empathetic level of every tiny bit of suffering that you have caused to everybody, and you're seeing it, you're feeling it from their heart. That would be quite a hellish experience.
 
 As a matter of fact, near-death experiencers going through the tunnel phase. You know, first you have the out-of-body phase, and they tunnel through this dark passageway on their way to the world of light. Sometimes they have reported kind of looking to the side of the tunnel, so to speak, and seeing a drab, a gray zone around the earth, peopled with numberless spirits, kind of shuffling around, looking sad, weighted down, burdened, almost as if everybody's. Each person has his own problem. Some people shell shocked by a violent death and not realizing they're dead. Others running addictions that they ran in physical life and never dealt with, and maybe alcoholics hanging around a bar trying to vicariously get the pleasure of the alcohol and so on.
 

@@ -906,7 +906,7 @@ I know it's a good call.
 No, it was a good call, and also I'm not sure if the American people are ready either to find out about UFOs or.
 
 [01:06:11] Art Bell:  
-No, no, I'm not. I'm not sure either. I've said this, and people take me to task for it. But I think the Brookings report is probably accurate, and that really puts me in a stinking position with the materials that I've gotten. The report I'm going to be getting, assuming that it would come back anything but normal materials, you know, I'd have to sit down and think about it.
+No, no, I'm not. I'm not sure either. I've said this, and people take me to task for it. But I think the Brookings report is probably accurate, and that really puts me in a stinking position with the materials that I've got and the report I'm going to be getting, assuming that it would come back anything but normal materials, you know, I'd have to sit down and think about it.
 
 [01:06:33] Caller 19:  
 Exactly, and also about that six-year-old boy.
@@ -1034,7 +1034,7 @@ Do you honestly think that cartoons are showing any less death, dying, or smushi
 Well, I don't remember the He-Man type of thing or those He-Man or those Wonder whatever they are that show actually more humans. I mean, seeing the Road Runner and the Wile E. Coyote, I think I'm not saying that was any less, but I'm just saying that now they show more of like what looks like mommy and daddy on actually TV screen that are beaten up on on cartoon characters. That's that's all I'm trying to say.
 
 [01:11:22] Art Bell:  
-Okay, well I appreciate it. Thank you. I don't rule it out. I've always thought that television does have some effect, and I've always thought that there ought to be some sort of, you know, you hate the word censorship, but some restraint shown in the period of time during which children get home from school. A lot of them latch key, and the later evening programming. You know, there's kind of a window in there where they come home, open the door, shut it, grab a coat, sit down in front of the television, and there you, away you go. So, I don't think it's the main and/or only factor, but it probably it probably has an effect. I think it has an effect. East of the Rockies, you're on the air. Good morning. Whoops, would have been. No, west of the Rockies, you're on the air. Good morning.
+Okay, well I appreciate it. Thank you. I don't rule it out. I've always thought that television does have some effect, and I've always thought that there ought to be some sort of, you know, you hate the word censorship, but some restraint shown in the period of time during which children get home from school. A lot of them latch key, and the later evening programming. You know, there's kind of a window in there where they come home, open the door, shut it, grab a Coke, sit down in front of the television, and there you, away you go. So, I don't think it's the main and/or only factor, but it probably it probably has an effect. I think it has an effect. East of the Rockies, you're on the air. Good morning. Whoops, would have been. No, west of the Rockies, you're on the air. Good morning.
 
 [01:12:20] Caller 22 (CJ):  
 Good morning, Art.
@@ -1443,7 +1443,7 @@ And how they sustained a bit of damage sometimes doing that.
 What would you? Was there any surprise for you on the moon? Was there anything you found on the moon that you didn't expect to find?
 
 [01:38:56] Edgar Mitchell:  
-Well, not along the lines you're talking about. The only big surprise was it was much more difficult to navigate than we thought, because it looks like a fairly smooth surface where we landed, relatively smooth. But it turns out the undulations of the the crater impacts are are like sand dunes, and they're much higher than you think they are. So, whereas we thought we could navigate across the surface very very precisely within inches if we wanted to, it turns out you couldn't do that because you lose sight of your landmarks, just like walking through the desert with sand dunes. You come over one sand dune, and lo and behold, there's another one, and you can't quite see what's over the next one.
+Well, not along the lines you're talking about. The only big surprise was it was much more difficult to navigate than we thought, because it looks like a fairly smooth surface where we landed, relatively smooth. But it turns out the undulations of the crater impacts are like sand dunes, and they're much higher than you think they are. So, whereas we thought we could navigate across the surface very very precisely within inches if we wanted to, it turns out you couldn't do that because you lose sight of your landmarks, just like walking through the desert with sand dunes. You come over one sand dune, and lo and behold, there's another one, and you can't quite see what's over the next one.
 
 [01:39:44] Art Bell:  
 Would that have blocked your? In other words, with that kind of geography, which is hillier than you thought, would that have blocked your view, or did you have a great view to the moon horizon.
@@ -1640,7 +1640,7 @@ Does it seem likely to you, Doctor, that a that the Big Bang is the is the corre
 Well, all the evidence it gets stronger and stronger and stronger the more you look at it. That there's something like the Big Bang. The problem is not with the Big Bang itself; it's with what happens in the first few nanoseconds of the event, and defining precisely what happens at each instant. And they're narrowing in on that. But something close to the way the current standard description of the Big Bang did take place.
 
 [01:59:03] Art Bell:  
-If if it's the Big Bang or some modification of the Big Bang, then doesn't it follow that if Roswell really occurred, if there really was a crash at Roswell, or are there been others, or there are others to visit, that any materials gathered would likely, frankly, be very much like the materials we have here on Earth. In other words, all Material sourced from a common,
+If if it's the Big Bang or some modification of the Big Bang, then doesn't it follow that if Roswell really occurred, if there really was a crash at Roswell, or there have been others, or there are others to visit, that any materials gathered would likely, frankly, be very much like the materials we have here on Earth. In other words, all Material sourced from a common,
 
 [01:59:29] Edgar Mitchell:  
 The the in my own book, I discuss this at considerable length. What really comes out of it is that the Big Bang tells us that all matter is interconnected in some way, and this comes out of an experiment only twelve years ago called the Aspect experiment, or more formally Bell's theorem, which has been tested and proven to be correct. That matter once in connection or correlated with each other remains correlated in some sense, and I trace this up to being responsible for what we experience as our inner experience. Non-locality is the correct term, and we experience our ESP, our intuition, our creativity, as a result of that very fundamental physical relationship that that exists in nature, and it's always existed in nature, and it's responsible for us having our inner experience the way we have them.
@@ -1757,7 +1757,7 @@ I doubt if it really started that way, but there's some interesting speculation 
 Zecharia
 
 [02:10:16] Edgar Mitchell:  
-Sitchin. Zech Sitchin. Thank you. That says, well, maybe they intervened along the way, and that the the historical biblical story out of out of Samaria could very well have been that sort of influence. I would love to have Sitchin's work either confirmed or denied by additional scholarship because it's intriguing and he makes a very strong case and it's interesting stuff, and it's quite possible. But I think we probably originated much like life originated elsewhere. Of it, the model for that is what I give in my new book as to how that could possibly happen.
+Sitchin. Zech Sitchin. Thank you. That says, well, maybe they intervened along the way, and that the the historical biblical story out of out of Samaria could very well have been that sort of influence. I would love to have Sitchin's work either confirmed or denied by additional scholarship because it's intriguing and he makes a very strong case and it's interesting stuff, and it's quite possible. But I think we probably originated much like life originated elsewhere. And the model for that is what I give in my new book as to how that could possibly happen.
 
 [02:10:58] Art Bell:  
 Ah, interesting.

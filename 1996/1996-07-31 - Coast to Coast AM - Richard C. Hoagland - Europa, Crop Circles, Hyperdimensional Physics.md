@@ -259,7 +259,7 @@ It's that kind of repeated encounter with people who don't seem to want to know,
 No, that's right. No, it's understandable, actually, that they would, or that might threaten some paradigm, and along with it, careers that they have established. There could be a lot of motivations for that. Well,
 
 [00:17:49] Richard C. Hoagland:  
-See, this was in the nature, and because I know Bruce, and we've had many, many conversations, I'm not really telling you details out of school here, because he has left the United States. Bruce DePalma is no longer on American soil. he does not feel safe here. He has gone halfway around the world, and I am in touch with him from time to time. And I think he hears your show by means of tape or something.
+See, this was in the nature, and because I know Bruce, and we've had many, many conversations, I'm not really telling you the tales out of school here, because he has left the United States. Bruce DePalma is no longer on American soil. he does not feel safe here. He has gone halfway around the world, and I am in touch with him from time to time. And I think he hears your show by means of tape or something.
 
 [00:18:09] Art Bell:  
 There are many who listen that way. And
@@ -426,7 +426,7 @@ Spinning at 70 rpm. Now the mass of the turntable was a few grams. All right. Ri
 So how did the grass grow?
 
 [00:28:25] Richard C. Hoagland:  
-Ah, let me tell you how the grass grew, and of course not over the septic tank. What he found was that when he had the grass growing over a non-rotating record changer, it grew at a certain rate. The control growing over a spinning system, same lighting, same watering, same food, same everything, grew faster, higher, quicker.
+Ah, let me tell you how the grass grew, and it was not over the septic tank. What he found was that when he had the grass growing over a non-rotating record changer, it grew at a certain rate. The control growing over a spinning system, same lighting, same watering, same food, same everything, grew faster, higher, quicker.
 
 [00:28:47] Art Bell:  
 Faster and higher grew grew in the vertical.

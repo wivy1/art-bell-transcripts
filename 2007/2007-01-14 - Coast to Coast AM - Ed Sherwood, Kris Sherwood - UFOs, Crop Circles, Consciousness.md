@@ -871,7 +871,7 @@ All right. All right. We'll do that. So for now, Ed and Kris Sherwood, thank you
 And when
 
 [01:55:56] Ed Sherwood:  
-Thank you.
+Thank you very much.
 
 [01:55:57] Kris Sherwood:  
 Thank you.
