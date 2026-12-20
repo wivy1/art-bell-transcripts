@@ -2808,10 +2808,10 @@ But we are still left with the dilemma of reality.
 On, is there a way to ask this? How frequently do you have an opportunity to converse with God?
 
 [02:49:32] Benjamin Baruch:  
-I have been able to hear from Him on some occasions, on a daily basis, and at other times I've spent years without hearing a word. So it kind of comes and goes.
+I have been able to hear from Him on some occasions, on a daily basis, and at other times I've spent years without hearing a word.
 
 [02:49:44] Art Bell:  
-How do you and how do you interpret those long absences without word? Do you begin to doubt? Do you begin to question ever your own sanity?
+So it kind of comes and goes. How do you and how do you interpret those long absences without word? Do you begin to doubt? Do you begin to question ever your own sanity?
 
 [02:49:59] Benjamin Baruch:  
 Well, no, no. I don't question my sanity, and I don't doubt God or His word. But I do feel a whole lot better when He's talking to me than when it's all quiet for years at a time.
