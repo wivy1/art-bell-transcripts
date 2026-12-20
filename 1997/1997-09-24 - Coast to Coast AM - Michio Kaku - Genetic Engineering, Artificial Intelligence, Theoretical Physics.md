@@ -833,7 +833,7 @@ You fire a bullet, and eventually comes back and hits you in the back of your he
 Okay,
 
 [01:26:21] Michio Kaku:  
-The light goes completely around the universe like a bubble, just like what Columbus said. Einstein says that light can now go around the bubble, into the back of your head. Now the question is, are there other bubbles out there? Okay, now of course historically we said no, but now a majority of cosmologists say yes.
+The light goes completely around the universe like a bubble, just like what Columbus said. Einstein says that light can now go around the bubble and hit you in the back of your head. Now the question is, are there other bubbles out there? Okay, now of course historically we said no, but now a majority of cosmologists say yes.
 
 [01:26:40] Art Bell:  
 Right, another bubble equating to another or a parallel universe.
@@ -881,7 +881,7 @@ That's the old picture. We don't believe that anymore, because stars spin, galax
 Yes.
 
 [01:29:02] Michio Kaku:  
-And beautiful pictures with the Hubble Space Telescope of M87, by the way, gorgeous photographs, and they are spinning rings. And we think that at the middle of this spinning disk there is this frame of the looking glass, such that if you fall through it, you don't fall through a dot, you fall through a ring. It's a ring of neutrons rotating very rapidly. The centrifugal force, by the way, prevents it from collapsing. It rotates very rapidly. If you were to fall through it, you'd wind up in another dimension, wind up on another part of the universe. Now that was Jodie Foster's machine in the movie Contact.
+And beautiful pictures with the Hubble Space Telescope of M87, by the way, gorgeous photographs, and they are spinning rings. And we think that at the middle of this spinning disk there is this frame of the looking glass, such that if you fall through it, you don't fall through a dot, you fall through a ring. It's a ring of neutrons rotating very rapidly. The centrifugal force, by the way, prevents it from collapsing because it rotates very rapidly. And if you were to fall through it, you'd wind up in another dimension, wind up on another part of the universe. Now that was Jodie Foster's machine in the movie Contact.
 
 [01:29:37] Art Bell:  
 You bet.
@@ -1052,7 +1052,7 @@ And detected cosmic rays because if there are hidden chambers in a certain direc
 Yes,
 
 [01:49:20] Michio Kaku:  
-But unfortunately, he just found the known chambers this way. Okay, now about time travel. Okay, we physicists historically would laugh at the idea of time travel, but I'll be very frank. Einstein's equations allow for time travel. Now, if you don't believe me, read Einstein's memoirs. He states flatly in his memoirs, "I am disturbed," he said, "that there are solutions found by Gödel, Kurt Gödel, the greatest mathematical logician in the last 1,000 years. Gödel found the first time travel solution of Einstein's equations, so it bothered him. But he died thinking that they weren't practical. He couldn't do anything with them, so why bother? Since then, we found hundreds of other solutions which allow for time travel. And again, we're talking about a type two civilization. No one's talking about an inventor announcing a time machine tomorrow in his basement. We're talking about our maybe our descendants, many many generations from now, wanting to visit old Grandpa, many times removed, our self, find out what it was like to live in the end of the 20th century, right? Or maybe aliens in outer space, specifically Type II and Type III, with the capability of opening up holes in space and time. So this is no longer conjectural. Well, it is conjectural, but we now have blueprints. We now have equations. We now have proposals.
+But unfortunately, he just found the known chambers this way. Okay, now about time travel. Okay, we physicists historically would laugh at the idea of time travel, but I'll be very frank. Einstein's equations allow for time travel. Now, if you don't believe me, read Einstein's memoirs. He states flatly in his memoirs, "I am disturbed," he said, "that there are solutions found by Gödel, Kurt Gödel, the greatest mathematical logician in the last 1,000 years. Gödel found the first time travel solution of Einstein's equations, so it bothered him. But he died thinking that they weren't practical. He couldn't do anything with them, so why bother? Since then, we found hundreds of other solutions which allow for time travel. And again, we're talking about a type two civilization. No one's talking about an inventor announcing a time machine tomorrow in his basement. We're talking about our maybe our descendants, many many generations from now, wanting to visit old Grandpa, many times removed, Art Bell, to find out what it was like to live in the end of the 20th century, right? Or maybe aliens in outer space, specifically Type II and Type III, with the capability of opening up holes in space and time. So this is no longer conjectural. Well, it is conjectural, but we now have blueprints. We now have equations. We now have proposals.
 
 [01:50:42] Art Bell:  
 But we don't have as a power.
@@ -1331,7 +1331,7 @@ Right.
 So personally, I think it's not the way to go because we are the most vulnerable to this kind of technology. And even countries that cannot send satellites into space, they can build lasers. You know, it's not that hard. The instructions are published in many books. But yeah, you're right. You have to have a powerful laser that can overcome the fact that 90% of the energy goes into heating up the atmosphere, rather than shooting down a satellite in space. Now, by the way, one thing that is not going to come out of these black holes is a ray gun. Okay? You're not going to get a handheld portable ray gun coming out because of the power problem. You need a portable power pack to do that. We have lasers that are every bit as powerful as what you see in science fiction movies. That's no problem. With a nuclear power plant, you can energize a laser beam, but you can't carry a nuclear power plant in your pocket. You can't carry a nuclear power plant everywhere you go, and that's one reason why ray guns were eventually abandoned by the military. They could be used for blinding, but blast requires a big power source, and a portable power pack is not feasible.
 
 [02:10:38] Art Bell:  
-Is it feasible? Last question. We're at the bottom there, and I ignore the audience. And we're going to go to the phones. I promise. When we come back, is it feasible to collect power from the sun in space and bring it to Earth via microwave?
+Is it feasible? Last question. We're at the bottom of the hour, and I ignore the audience. And we're going to go to the phones. I promise. When we come back, is it feasible to collect power from the sun in space and bring it to Earth via microwave?
 
 [02:10:54] Michio Kaku:  
 Yes, that's being looked at. Now we're talking maybe 50 years into the future. There are some drawbacks. You know, satellites move, and therefore, you know, if you have like a magnifying glass magnifying all that solar energy to a point, that point moves.
@@ -1718,7 +1718,7 @@ Well, the major criticism of superstring theory is that you can't test it becaus
 Indeed, it does. East of the Rockies, you're on the air with Dr. Kaku. Good morning.
 
 [02:37:03] Caller 7 (Jim):  
-Yeah. Good morning. I'm Jim in St. Louis. And Dr. Kaku, I had read a book one time, or part of a book, by Stephen Hawking. He brought up the subject. I was discussing how energy could possibly leak out of a black hole somehow.
+Yeah. Good morning. I'm Jim in St. Louis. And Dr. Kaku, I had read a book one time, or part of a book, by Stephen Hawking, and he brought up the subject while he was discussing how energy could possibly leak out of a black hole somehow.
 
 [02:37:19] Michio Kaku:  
 That's right.
@@ -2141,7 +2141,7 @@ Yeah, and the Russians of course had an equal number. So at one point during the
 Even with the remaining stockpiles, if there was a full exchange, what would the result be?
 
 [03:06:12] Michio Kaku:  
-Oh, it only takes a few hundred megatons to set off nuclear winter, as Carl Sagan pointed out. Cities would burn, and they would burn for weeks at a time. The soot from all these burning cities would then blanket the earth, and we would die the way the dinosaurs died. Right? They died because they got cold because a comet also set up soot into the air. And so even if we had a fraction of our current arsenal, that would be sufficient to set off nuclear winter or nuclear autumn, and create temperatures so low that we couldn't grow crops anymore. And a lot of people would freeze to death as a consequence. So that's why we have all these threats to prevent us from attaining type one status, because we have the pull, the pull of the old world, which says we have to have lots of bombs and lots of laboratories to produce them, and lots of nuclear scientists to produce more bombs. My attitude is we have enough problems. We should take these top scientists and have them solve the greenhouse effect, solve global warming.
+Oh, it only takes a few hundred megatons to set off nuclear winter, as Carl Sagan pointed out. Cities would burn, and they would burn for weeks at a time. The soot from all these burning cities would then blanket the earth, and we would die the way the dinosaurs died. Right? They died because they got cold because a comet also set up soot into the air. And so even if we had a fraction of our current arsenal, that would be sufficient to set off nuclear winter or nuclear autumn, and create temperatures so low that we couldn't grow crops anymore. And a lot of people would freeze to death as a consequence. So that's why we have all these threats to prevent us from attaining type one status, because we have the pull, the pull of the old world, which says we have to have lots of bombs and lots of laboratories to produce them, and lots of nuclear scientists to produce more bombs. My attitude is we have enough problems. We should take these top scientists and have them solve the greenhouse effect, have them solve global warming.
 
 [03:07:13] Art Bell:  
 Is there any chance that a bunch of scientists like yourself can get together and petition the president?
