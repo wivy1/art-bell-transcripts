@@ -1825,8 +1825,11 @@ Yeah, my window open, not screen out.
 [03:01:56] Art Bell:  
 Yeah. Uh-huh. Yeah.
 
-[03:01:58] Caller 13:  
-Okay, so now there's a glowing arch. Well, it red sphere did an arch in the movement in the form of an arch.
+[03:01:58] Art Bell:  
+Okay, so now there's a glowing arch.
+
+[03:02:00] Caller 13:  
+Well, it red sphere did an arch in the movement in the form of an arch.
 
 [03:02:06] Art Bell:  
 Oh, I see. Okay.
