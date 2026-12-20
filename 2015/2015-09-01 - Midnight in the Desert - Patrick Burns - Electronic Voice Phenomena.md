@@ -346,8 +346,11 @@ I am maxed out there on my audio.
 [00:36:08] Art Bell:  
 Those are famous last words.
 
-[00:36:10] Patrick Burns:  
-You know, it works. Let's try this. Let's try this. This might be better. Let's see if this works.
+[00:36:10] Art Bell:  
+You know, it works.
+
+[00:36:11] Patrick Burns:  
+Let's try this. Let's try this. This might be better. Let's see if this works.
 
 [00:36:16] Patrick Burns (recording):  
 I'm just doing a quick test recording here. The video camera.

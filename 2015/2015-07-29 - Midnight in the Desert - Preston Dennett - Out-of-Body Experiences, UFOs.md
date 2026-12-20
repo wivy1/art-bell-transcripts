@@ -591,8 +591,11 @@ That- Well, see. That's what I mean.
 [00:42:46] Preston Dennett:  
 But you know, that's as bad as it gets. And then pop, you're out, and boy, is it worth it? And there's just so many things you can do. You can learn about your past lives, for instance. You can visit deceased loved ones.
 
-[00:43:00] Art Bell:  
-And so, by the way, slow up, slow up. Past lives, past lives. My goodness, Preston. So you believe in reincarnation?
+[00:43:00] Preston Dennett:  
+And so, by the way-
+
+[00:43:01] Art Bell:  
+Slow up, slow up. Past lives, past lives. My goodness, Preston. So you believe in reincarnation?
 
 [00:43:10] Preston Dennett:  
 Well, you know, I think I'm leaning towards it for sure because I have some weird memories flowing through my head, which I can't pinpoint to this life.
