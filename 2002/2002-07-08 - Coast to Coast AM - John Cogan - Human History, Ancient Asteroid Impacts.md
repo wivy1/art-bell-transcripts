@@ -1896,8 +1896,11 @@ Yes.
 [02:39:33] Caller 17:  
 One thing that you never took into account was the fact that a windshield doesn't have a gravitational force holding it together like the Earth does. And in order for a comet to impact the Earth hard enough to blow it apart, that comet would have to have more force than the gravitational pull of the Earth, which would be pretty well next to impossible.
 
-[02:39:57] Art Bell:  
-Yeah, it would. I think what the gentleman's saying is that boy, it'd have to be a tremendous force to chip off a piece of the Earth or something like that. Yes, that's not exactly what you're suggesting occurred. You're suggesting, yeah, this thing crashed into the sea, which is quite likely. Anybody would have to admit, as you point out, two thirds of the Earth is water, so it's going to more likely hit water than it is land. Two out of three, right?
+[02:39:57] John Cogan:  
+Yeah, it would. I think what the gentleman's saying is that boy, it'd have to be a tremendous force to chip off a piece of the Earth or something like that.
+
+[02:40:06] Art Bell:  
+Yes, that's not exactly what you're suggesting occurred. You're suggesting, yeah, this thing crashed into the sea, which is quite likely. Anybody would have to admit, as you point out, two thirds of the Earth is water, so it's going to more likely hit water than it is land. Two out of three, right?
 
 [02:40:22] John Cogan:  
 Right.

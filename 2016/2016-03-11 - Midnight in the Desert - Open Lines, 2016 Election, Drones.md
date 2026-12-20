@@ -1066,7 +1066,7 @@ Damn right I do.
 All right. Isn't it a '98?
 
 [01:18:04] Art Bell:  
-Firebird Trans Am '98. Yeah, I saw it. I saw it, sir, on the Super Bowl. They trotted it out on the Super Bowl, and it was probably around. It was right around halftime. You know, I was in a pretty good mood, and here comes this Firebird Trans Am. Oh, this incredible color-not black, not purple, but sort of a tinge of purple. It was actually called the color was called Midnight Maybe. And this thing looked like an animal, and it is an animal. It's six forward speeds, and yeah, you bet I've got it. Still got it. Low mileage, garage kept. A thing of true, no matter how you crack it up and talk about it, true beauty. I mean, true, true beauty. Overseas on Skype, you're on. Hi. Hello on Skype. Going once. Going twice. Hey,
+Firebird Trans Am '98. Yeah, I saw it, sir, on the Super Bowl. They trotted it out on the Super Bowl, and it was probably around. It was right around halftime. You know, I was in a pretty good mood, and here comes this Firebird Trans Am. Oh, this incredible color-not black, not purple, but sort of a tinge of purple. It was actually called the color was called Midnight Maybe. And this thing looked like an animal, and it is an animal. It's six forward speeds, and yeah, you bet I've got it. Still got it. Low mileage, garage kept. A thing of true, no matter how you crack it up and talk about it, true beauty. I mean, true, true beauty. Overseas on Skype, you're on. Hi. Hello on Skype. Going once. Going twice. Hey,
 
 [01:19:07] Caller 14 (Johnny Webb):  
 Ah, Johnny Webb.

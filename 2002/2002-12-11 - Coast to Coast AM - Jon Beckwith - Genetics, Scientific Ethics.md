@@ -1241,7 +1241,13 @@ Central Park, yes, of course.
 And four other individuals were arrested. I think it was four or more arrested and sentenced and convicted and sent to prison for that attack, and recently someone else has confessed, whose DNA was shown to be consistent with the rape of this woman, and he's confessed and there's evidence that in fact he was responsible for it. And that person was actually in the meantime convicted of killing someone else, and conceivably could have been put to death. Hasn't been put to death, but could have been. So I think that's a wonderful, I don't know, it's wonderful. Quite a nice word for it, but suggestion as to how that might be useful.
 
 [02:27:32] Art Bell:  
-Now I do believe actually there have been a number of people released from death row, rather concerning thing as a result of a DNA analysis. Yeah, it's rather, to me, rather extraordinary how many cases there are of that happening. Very concerning. Yes. Yeah. But that's only the beginning of the use of this technology. I mean, it's almost blunderbuss, isn't it? Even though it's fantastic that we're able to do that, it's blunderbuss stuff compared to what we're going to be able to do when we really decode how it all works, not just the genome itself, but the combinations.
+Now I do believe actually there have been a number of people released from death row, rather concerning thing as a result of a DNA analysis.
+
+[02:27:45] Jon Beckwith:  
+Yeah, it's rather, to me, rather extraordinary how many cases there are of that happening.
+
+[02:27:50] Art Bell:  
+Very concerning. Yes. Yeah. But that's only the beginning of the use of this technology. I mean, it's almost blunderbuss, isn't it? Even though it's fantastic that we're able to do that, it's blunderbuss stuff compared to what we're going to be able to do when we really decode how it all works, not just the genome itself, but the combinations.
 
 [02:28:15] Jon Beckwith:  
 Right. Well, you know, there are in some case there are supposedly safeguards. I mean, people have really been very concerned about taking the DNA of everyone who's in the military or taking DNA of people such as people on death row or other places and the military and the police argue that it's only going to be used for yes those identification purposes
