@@ -1051,7 +1051,7 @@ Well, that was my feeling too. But so then, would you say that thousands, hundre
 I think it's possible. Again, the literature, of course, is anecdotal. But say in Africa, where belief in magic is pretty prevalent, they often do this sort of thing, or rain dances. That's what it's for. The American Indians. Because they're not millions of people, but this whole idea-I know a young scientist who's trying to organize people around the world. He's got a theoretical basis for how this works to focus on achieving peace and you know creating, in other words, the kind of world society that we really need. That we can put out the energy to do it. We get our minds harmoniously vibrating together. On the other hand, I've seen experiments in which a hall of people are trying to make a red light come on and a green light stay off, and nothing much happens. It's like they're you know they're not used to this, they're not disciplined. But groups who've been working together for a time-that's a different matter. They've learned how to harmonize their consciousness, and so they can accomplish extraordinary things.
 
 [01:23:22] Art Bell:  
-Think that there is any danger in this sort of experimentation?
+Do you think that there is any danger in this sort of experimentation?
 
 [01:23:31] Alan Vaughan:  
 Well, I think there. It depends on what you're trying to do. I think that that fear that you had was kind of the fear of responsibility.

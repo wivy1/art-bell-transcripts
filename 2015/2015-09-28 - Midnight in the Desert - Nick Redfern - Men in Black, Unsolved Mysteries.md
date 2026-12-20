@@ -980,7 +980,7 @@ Howard Hughes. I had heard years ago that Howard Hughes became a recluse because
 [02:21:20] Nick Redfern:  
 I haven't actually heard that one, but what I can tell you is that Howard Hughes was good friends with one of the early famous contactees of the 1950s, a man named George Van Tassel, and he built something called the Integratron out at Landers, California, which is-
 
-[02:21:37] Caller 17:  
+[02:21:37] Nick Redfern:  
 Yeah.
 
 [02:21:38] Nick Redfern:  

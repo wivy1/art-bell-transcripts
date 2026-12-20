@@ -1719,7 +1719,7 @@ And in place of Kenny, they've got SOHO. And in the back row, you know, they got
 Richard, you've got to watch it. You've got to check out South Park. It's great.
 
 [01:45:28] Richard C. Hoagland:  
-Now that I've been intrigued, I certainly will.
+Well, now that I've been intrigued, I certainly will.
 
 [01:45:30] Art Bell:  
 Okay.

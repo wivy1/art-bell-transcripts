@@ -382,7 +382,7 @@ And it happened to me about 30 years ago.
 Okay.
 
 [00:26:53] Caller 5 (Phil):  
-I was flying out of the West Coast out of Travis. I was a navigator, and was just deadheading, get some extra time, getting some time that I had to go somewhere. So I flew as additional crew member. And it was a C-124. I don't know if you're familiar with the Globemasters.
+I was flying out of the West Coast out of Travis. I was a navigator, and I was just deadheading to get some extra time, getting some time that I had to go somewhere. So I flew as additional crew member. And it was a C-124. I don't know if you're familiar with the Globemasters.
 
 [00:27:10] Art Bell:  
 I never flew one of those. I flew. I deadheaded a lot on C-130s.

@@ -476,7 +476,10 @@ People are living so quickly that they don't have time to think about what they'
 I've kind of gone the other way in my adventure with this cat, Teresa. In other words, I'm trying to tame a wild animal.
 
 [00:35:14] Teresa Martino:  
-Yeah, a truly wild animal,
+Yeah.
+
+[00:35:15] Art Bell:  
+A truly wild animal.
 
 [00:35:17] Art Bell:  
 And it has been. I've actually thought of writing a book about it myself because it has been the biggest adventure of my life. It's impossible to convey to the listeners, but I spend hours per day trying to bond with this cat, and it works, but it works at in very tiny little increments. And had anybody else, put their hands on this cat, I guarantee they would have put this cat down as something that could never be helped, never be tamed, never bond with any human being. I have no idea how it could have become that wild, that feral, but it would not have lived. Purity, it would not have lived. They would have thought it, perhaps even diseased. You know, it was lashing out. But the truth is, when I finally got down to the basic personality of this cat, it is the sweetest animal I've ever seen, and all wildness, or what I saw as wildness or craziness, was fear.
@@ -1112,7 +1115,13 @@ This is the 1968 until 1975. There was a corner they called it the Wolf Corner, 
 Well, there was. Listen, we're about out of time, folks. But Teresa, there was a time in this country when we virtually decided to eliminate wolves.
 
 [01:17:48] Teresa Martino:  
-We did successfully, pretty much. They were gone. Yeah, we pretty much killed all of them. That's why you know they're doing the you know the return. Yeah, to put them back.
+We did successfully, pretty much.
+
+[01:17:51] Art Bell:  
+They were gone?
+
+[01:17:52] Teresa Martino:  
+Yeah, we pretty much killed all of them. That's why you know they're doing the you know the return. Yeah, to put them back.
 
 [01:18:03] Art Bell:  
 Will they come back? Do you think in large numbers, or what do you think will happen with this program?
