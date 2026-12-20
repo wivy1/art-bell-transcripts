@@ -2270,7 +2270,7 @@ Maybe you're having Ed Dames tomorrow night.
 That's right. Technically tonight.
 
 [02:45:40] Caller 2 (Tim):  
-We should. I hope the cattle mutilations all. This last case is just. We've had a bunch up here in Canada. Actually, I was at one back in 1979 before we really knew what was going on, and it was just a strange looking thing. I went out with the Mounties. I was with military police, and it happened just off a base. And the Mounties, being good friends with us, said, "Hey Tim, you want to come out and have a look at this? This is really weird." Had a look, and very strange. But not knowing all the background that we have today, it's just like you know, when is this stuff going to stop, or when will someone be caught and convicted?
+We should. I hope the cattle mutilations all. This last case is just. We've had a bunch up here in Canada. Actually, I was at one back in 1979 before we really knew what was going on, and it was just a strange looking thing. I went out with the Mounties. I was with military police, and it happened just off a base. And the Mounties, being good friends with us, said, "Hey Tim, you want to come out and have a look at this? This is really weird." And had a look, and it was very strange. But not knowing all the background that we have today, it's just like you know, when is this stuff going to stop, or when will someone be caught and convicted?
 
 [02:46:13] Art Bell:  
 Well, that's one of the better points I thought that was brought up last night. That nobody ever has been caught and convicted. Nobody ever, never. And moreover, let's consider the nature of these things. These animals, perfectly skinned with no blood.
@@ -2675,7 +2675,7 @@ On this long discussion, y'all had several. I think it's about a year or two ago
 Yes.
 
 [03:02:33] Caller 6 (Doug):  
-Did they ever find out what was on the backside of the moon? I've heard that several times, but I just I didn't ever did put one and one together. Did they find something on the backside, or they're just not going to really?
+Did they ever find out what was on the backside of the moon? I've heard that several times, but I just I didn't ever did put one and one together. Did they find something on the backside, or they're just not going to really reveal it?
 
 [03:02:41] Art Bell:  
 Well, on the moon, period. I look, Richard C. Hoagland has talked about the things that are on the moon many times, as well as Mars. And if you listen to Ingo Swann tonight, and you didn't do double and triple take when he talked about the moon. I mean, you had to read the guy very carefully as he talked.

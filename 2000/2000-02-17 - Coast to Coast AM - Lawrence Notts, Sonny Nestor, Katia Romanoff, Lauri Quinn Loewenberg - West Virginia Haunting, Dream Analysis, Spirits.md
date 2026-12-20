@@ -737,7 +737,7 @@ Lawrence, this is an important question. Have you given any consideration to whe
 Well, I mean, it means two different things.
 
 [00:38:24] Art Bell:  
-In other words, I guess you know telepathy. You might be, yeah, saying go ahead mentally, shake the bed, and it shakes the bed, but does that leave leave open slightly the possibility that this power is coming emanating from you?
+In other words, I guess you know telepathy. You might be, yeah, saying go ahead mentally, shake the bed, and it shakes the bed, but doesn't that leave leave open slightly the possibility that this power is coming emanating from you?
 
 [00:38:41] Lawrence Notts:  
 Well, it sounds like it might, but I really don't think that it is because I found one thing that two things that works on it.
