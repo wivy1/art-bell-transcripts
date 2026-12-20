@@ -625,7 +625,7 @@ Actually, audibly calling you, or sort of beckoning you to come.
 A guy under the table, calling me like, "Come here! Like, come to the dark side." I'm like, "Fuck that!" I mean.
 
 [00:49:11] Art Bell:  
-Okay, well, all right. Unfortunately, you just used some language that that I can't have on the air, so I had to eliminate that. That's what happened there, folks. I understand that people get very emotional when they're telling a story, but there are certain words, the deadly seven, I think they are, that have been articulated that you cannot use on the air, and so we have a special little thing to eliminate that, and that's what just happened. He got to a part in the story where he indicated emotionally with a word we couldn't use that he was not about to follow the suggestion of that ghost. Wildcard line, you're on the air. Good morning. Hello. Wildcard
+Okay, well, all right. Unfortunately, you just used some language that I can't have on the air, so I had to eliminate that. That's what happened there, folks. I understand that people get very emotional when they're telling a story, but there are certain words, the deadly seven, I think they are, that have been articulated that you cannot use on the air, and so we have a special little thing to eliminate that, and that's what just happened. He got to a part in the story where he indicated emotionally with a word we couldn't use that he was not about to follow the suggestion of that ghost. Wildcard line, you're on the air. Good morning. Hello. Wildcard
 
 [00:49:56] Caller 12 (Rebecca):  
 From Los Angeles.
