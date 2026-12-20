@@ -577,7 +577,10 @@ All right. My prediction for '09 will be that I'm not really which scholar it wi
 Okay. How about we put the beginning of the end of the Mayan calendar?
 
 [00:31:58] Caller 11 (Curtis):  
-The end of the Mayan calendar? It's going to be the same as.
+The end of the Mayan calendar?
+
+[00:31:59] Art Bell:  
+It's going to be the same as—
 
 [00:32:00] Art Bell:  
 Well, the beginning of the no, the beginning of the end of the Mayan calendar. In other words, we know it's going to end in 2012.
