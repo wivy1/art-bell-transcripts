@@ -649,7 +649,7 @@ The cycle, the cycle ending or at least coming by the end of the year, he predic
 Yes, so I'm, I'm, I'm interested to see that now that June is over to look towards December and one last question. You had said something, no, or I had heard something. By this, this was from a militia group in Montana, which which was talking about weather modification, and had even alluded to the fact that the UN had, they had actually had some conferences in the mid-'70s to this fact, and that they have the actual patents. Have you heard anything like this?
 
 [01:09:41] Art Bell:  
-Yes, the Boudreux Boudreux weather machine. Sure, sir. Everybody knows about that. The Boudreux Boudreux by golly weather machine. That's old news. of the Rockies, you're on the air.
+Yes, the Boudreux Boudreux weather machine. Sure, sir. Everybody knows about that. The Boudreux Boudreux by golly weather machine. That's old news. East of the Rockies, you're on the air.
 
 [01:09:58] Art Bell:  
 Hi.

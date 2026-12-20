@@ -695,7 +695,7 @@ Yeah, and it was a quick little blip. But it happened in Russia on this little i
 Well, I know it would from you. It ought to get at least some votes. And because there's a big controversy going on about New Hampshire, you can and not all other news of importance ought to be swamped and swept under the rug. And that's essentially what they did. The Indonesia earthquake, for example,
 
 [01:24:44] Charles Watson:  
-This was a monster arc. I mean, and yet it wasn't covered at all. I find there was in my local paper, the Reno Gazette-Journal, it was the way back page. There's a little blurb, a couple columns large, and they showed a little map, and they had they didn't even have the epicenter in the right spot. It was near New Guinea,
+This was a monster, Art. I mean, and yet it wasn't covered at all. I find there was in my local paper, the Reno Gazette-Journal, it was the way back page. There's a little blurb, a couple columns large, and they showed a little map, and they had they didn't even have the epicenter in the right spot. It was near New Guinea,
 
 [01:25:04] Art Bell:  
 Wasn't it?
@@ -1042,7 +1042,7 @@ Ah, yes, I know the area. In fact, there are so many people smoking pot there; i
 A foggy place.
 
 [01:47:40] Art Bell:  
-Yeah. Listen, getting serious again, what Gordon is calling for is truly frightening. The magnitudes of earthquakes that he's calling for truly are frightening, and we're here at the bottom of the hour again. But do you tend to think that Gordon be correct when he talks about near-term serious earth movement on the west coast.
+Yeah. Listen, getting serious again, what Gordon is calling for is truly frightening. The magnitudes of earthquakes that he's calling for truly are frightening, and we're here at the bottom of the hour again. But do you tend to think that Gordon is going to be correct when he talks about near-term serious earth movement on the west coast?
 
 [01:48:07] Charles Watson:  
 I believe it. It can be possible, and I want to talk to you about that more. All right.
@@ -1071,7 +1071,7 @@ That and that quake was felt in Toronto, Canada. That's right.
 [01:49:58] Art Bell:  
 That's right.
 
-That's what I remember about it. How can a quake occur that deep in the earth? Now, my understanding, I guess I don't understand. I thought plate tectonics and all the rest of it was fairly close to the surface of the earth. So explain to me, if you can, how quake can occur that far down where they're. Well, I don't even know what's supposed to be in near it that far. What's down there?
+That's what I remember about it. How can a quake occur that deep in the earth? Now, my understanding, I guess I don't understand. I thought plate tectonics and all the rest of it was fairly close to the surface of the earth. So explain to me, if you can, how quake can occur that far down where they're. Well, I don't even know what's supposed to be in the earth that far. What's down there?
 
 [01:50:24] Charles Watson:  
 Well, just real briefly, earthquakes happen because something brittle breaks. Okay, like the ground it suddenly gives.
@@ -1089,7 +1089,7 @@ And and also, normally you send out the seismic fax alerts, which I find incredi
 Well, it was also because it was so deep. Okay, you know, when you're when the source is starting out all the way down there, the waves have a lot easier mechanisms to get further lot quicker, and so with enough velocity, and so then they can, you can actually start feeling things like that when they get farther away.
 
 [01:53:24] Art Bell:  
-But if it was a gigantic event deep in the earth, the potential effect would be incredible in terms of. I mean, the circles that you draw for these are.
+But if it was a gigantic event deep in the earth, the potential effect would be incredible in terms of. I mean, the circles that you draw for these earthquakes.
 
 [01:53:38] Charles Watson:  
 Oh,
@@ -1428,13 +1428,13 @@ Oh yeah, Alabama has a definite seismic belt that runs through it. It's kind of 
 Now let's talk about another rock and roll event, and that was in the middle part of the country. And the story goes that the Mississippi River ran backwards. True story.
 
 [02:14:34] Charles Watson:  
-Well, undoubtedly, it probably did all kinds of crazy things. When you get three magnitude dates in three months or less than I think it's 47 days, that's something really significant. And you're going to get subsidence, and so lakes were created, mountains or hills were formed instantly. Subsidence was intense.
+Well, undoubtedly, it probably did all kinds of crazy things. When you get three magnitude eight in three months or less than I think it's 47 days, that's something really significant. And you're going to get subsidence, and so lakes were created, mountains or hills were formed instantly. Subsidence was intense.
 
 [02:14:58] Art Bell:  
 What is subsidence?
 
 [02:15:00] Charles Watson:  
-The ground sinks, or just kind of falls. You know, like if you've got it full of water, saturated, it's kind of the water's going to go someplace else, and the ground's going to subside.
+Subsidence is where the ground sinks, or just kind of falls. You know, like if you've got it full of water, saturated, it's kind of the water's going to go someplace else, and the ground's going to subside.
 
 [02:15:13] Art Bell:  
 It's going to sounds like sounds like a different way to phrase my nightmare to me.
