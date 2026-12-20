@@ -2096,7 +2096,7 @@ Yeah, yeah, you're really, really good. At first, it sounded a little different 
 Well, I hope everybody will take into consideration that it's the middle of the night. I haven't had any sleep. I'm not at my best tonight.
 
 [01:47:09] Art Bell:  
-Yeah, I don't think you're doing very well, myself.
+Yeah, I think you're doing very well, myself.
 
 [01:47:13] Caller 18:  
 Yeah, like the Utopia region on the moon, a sphinx and all that, you know.

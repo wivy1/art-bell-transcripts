@@ -2126,7 +2126,7 @@ Hello, Art. This is Bob from BC.
 Hi, Bob. BC Bob.
 
 [01:50:20] Caller 33 (Bob):  
-Right on. Hey, you know this number six six six? Yes. It need not always be taken pejoratively. I know. I don't think a lot of Christians and people know that.
+Right on. Hey, you know this number six six six? Yes. It need not always be taken pejoratively. I know. I think a lot of Christians and people know that.
 
 [01:50:30] Art Bell:  
 Well, what really bothered me about the caller was he had two examples of six six six, right?

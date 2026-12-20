@@ -1460,7 +1460,7 @@ Hello, Art.
 Yes.
 
 [01:34:19] Caller 20 (Esther):  
-Yeah. This is Esther from New York, and I'm listening on WABC. And I wish we were on seven. You were on seven days a week.
+Yeah. This is Esther from New York, and I'm listening on WABC. And I wish you were on seven days a week.
 
 [01:34:27] Art Bell:  
 Seventy-seven.

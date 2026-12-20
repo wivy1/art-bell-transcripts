@@ -2421,10 +2421,10 @@ I do too.
 You do too. Stay right there.
 
 [01:55:53] Willie Nelson:  
-All
+All right. Don't hang up.
 
 [01:55:53] Art Bell:  
-Right. Don't hang up. No, don't hang up. We'll be right back.
+No, don't hang up. We'll be right back.
 
 [01:56:24] Art Bell:  
 That because it seems like no matter how good a person or bad a person you are, if you're public enough, there's somebody who doesn't like you enough to probably try to do you harm. And do you think about that?
@@ -2657,10 +2657,10 @@ Ah, that's my mom in Long Island.
 A big hug to both of you, and a warm smile.
 
 [02:02:16] Willie Nelson:  
-Thank you,
+Thank you.
 
 [02:02:17] Caller 27:  
-Willie. I I couldn't name a song that you've done. I'm not a fan of your music, but I am a fan of your soul. I started liking you when Johnny Carson, who I used to idolize, started having you on a show a lot, and and I was really glad to to know you from from that.
+Willie, I couldn't name a song that you've done. I'm not a fan of your music, but I am a fan of your soul. I started liking you when Johnny Carson, who I used to idolize, started having you on a show a lot, and and I was really glad to to know you from from that.
 
 [02:02:38] Art Bell:  
 Yeah, you know, this caller is saying something really important, and they don't necessarily have to be a fan of your music to be a fan of your soul. And there is something about you, Willie, and and I don't know what it is, but it's like people can feel your soul. People can feel your realness. that's a big part of it. And it's not just music.

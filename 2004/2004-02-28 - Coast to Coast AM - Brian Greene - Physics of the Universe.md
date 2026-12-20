@@ -645,10 +645,10 @@ I'm sorry, I've got to stop and ask a question.
 Sure.
 
 [00:54:18] Art Bell:  
-Because it just, I'm, I'm not fully grasping that. For me, on the spaceship, how much linear time would have passed?
+Because I'm not fully grasping that. For me, on the spaceship, how much linear time would have passed?
 
 [00:54:26] Brian Greene:  
-In the example, in the example I was describing, one year.
+In the example I was describing, one year.
 
 [00:54:29] Art Bell:  
 One year.

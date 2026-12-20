@@ -1189,7 +1189,7 @@ And you lived a life of you were a monk for a while.
 Yes, I was. I actually even went to the Episcopal monastery in New York for a little while.
 
 [01:17:47] Art Bell:  
-What have you think? Have you seen people capable of great concentration and meditation do things that are inexplicable with their minds?
+Have you seen people capable of great concentration and meditation do things that are inexplicable with their minds?
 
 [01:18:00] Garland Landrith:  
 Yes, and I have seen it not only with that, but also with some of the research that we've done. I have not seen anybody. I have seen people, for instance, that could tell exactly if we had a coin in one hand and you know, they would get it 100%. I mean, without any, just similar to what I mean, even better than 80% which you were getting with your machines, they can do it 100%. They usually don't use that power for gain, but they have that power. If you know what I'm saying, they would never do it as a side trick. But we were testing it out just for people that would to see what you know what the capacities were.
@@ -2079,7 +2079,7 @@ Yeah, I understand completely what you're saying.
 Do you?
 
 [02:17:21] Garland Landrith:  
-The here's I'll let me put this another way. I'm going to explain this. I've been thinking about this in the last break, and I want to put it another way. What you're talking about, I agree with your position. We kind of not we're not really butting heads on this issue. What we're trying to do is understand the different elements that go into this thing. I there if you know we've kind of touched on all these issues now in the last couple hours. If pure consciousness, which is that fundamental mystical experience that all different religions have seem to have to some degree, because I can point out Saint Augustine quotes and he talks about it and all these kind of different people in the Christian religion too. If this is the fundamental substratum and if it is equivalent to the vacuum state or the quantum field level in physics, then if we can somehow stimulate it, then we can stimulate all the laws of nature. Now we have done we have shown in numerous experiments that through consciousness alone we can stimulate things. We can change the behavior of machines.
+The here's I'll let me put this another way. I'm going to explain this. I've been thinking about this in the last break, and I want to put it another way. What you're talking about, I agree with your position. We're not really butting heads on this issue. What we're trying to do is understand the different elements that go into this thing. I there if you know we've kind of touched on all these issues now in the last couple hours. If pure consciousness, which is that fundamental mystical experience that all different religions have seem to have to some degree, because I can point out Saint Augustine quotes and he talks about it and all these kind of different people in the Christian religion too. If this is the fundamental substratum and if it is equivalent to the vacuum state or the quantum field level in physics, then if we can somehow stimulate it, then we can stimulate all the laws of nature. Now we have done we have shown in numerous experiments that through consciousness alone we can stimulate things. We can change the behavior of machines.
 
 [02:18:30] Art Bell:  
 Yes.

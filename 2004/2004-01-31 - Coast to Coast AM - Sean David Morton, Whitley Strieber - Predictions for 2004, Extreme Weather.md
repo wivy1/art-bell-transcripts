@@ -688,7 +688,7 @@ I'll tell you the folklore then. The folklore is that if the AFC, the American F
 Yes,
 
 [01:12:13] Sean David Morton:  
-Usually, and it's kind of a weird thing because you know you've got the Cats and the Pats this time, and it's kind of strange because you have for the first time, well, technically the Baltimore Ravens were in, but they were the old Cleveland Browns. But you actually have a you have an NFC team that is an expansion team,
+Usually, and it's kind of a weird thing because you know you've got the Cats and the Pats this time, and it's kind of strange because you have for the first time, well, technically the Baltimore Ravens were in, but they were the old Cleveland Browns. But you actually have an NFC team that is an expansion team,
 
 [01:12:30] Art Bell:  
 Yes,
