@@ -1904,7 +1904,7 @@ I know these telescopes actually compensate for the thermal disturbances in the 
 So we've done what? Come up with software to?
 
 [02:45:49] Michio Kaku:  
-Well, we have laser beams that are shot in the atmosphere, and the laser beams register all the thermal currents, and then we can compensate by taking the mirror, chopping it up into pieces, putting a motor on each piece, and so we have a flexible mirror that realigns itself millisecond by millisecond, and that way we can have near crystal clear pictures of astronomical objects without having to worry about the atmosphere so much.
+Well, we have laser beams that are shot in the atmosphere, and the laser beams register all the thermal currents, and then we can compensate by taking the mirror, chopping it up into pieces, putting a motor on each piece, and so we have a flexible mirror, flexible mirror, that realigns itself millisecond by millisecond, and that way we can have near crystal clear pictures of astronomical objects without having to worry about the atmosphere so much.
 
 [02:46:19] Art Bell:  
 That's absolutely incredible. I did not know that. Number one, and does that then account for some of the scientific - I don't - disinterest in fixing Hubble?

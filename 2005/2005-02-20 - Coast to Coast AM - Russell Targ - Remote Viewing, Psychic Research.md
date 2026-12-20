@@ -1510,7 +1510,7 @@ Yes.
 Russell, I've looked at this six ways from Sunday, and I don't see any real holes in it. It seems real to me, and that would also suggest some form of an afterlife, not always such a comfortable one, if you listen to what's said, but definitely some sort of continuation of something. It seems real.
 
 [02:29:04] Russell Targ:  
-I'm familiar with the electronic voice data. It's been going on now for about 20 years, and I'm sorry to say that I'm like Alice in Wonderland. I can only believe in one or two impossible things at a time. So I've really not gone into the EVP, although I'm aware that there's an upsurge in that.
+I'm familiar with the electronic voice data. It's been going on now for about 20 years, and I'm sorry to say that I'm like Alice in Wonderland, though I can only believe in one or two impossible things at a time. So I've really not gone into the EVP, although I'm aware that there's an upsurge in that.
 
 [02:29:25] Art Bell:  
 Yes.
