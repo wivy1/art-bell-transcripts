@@ -913,7 +913,7 @@ It's called a rooster tail when you go water skiing or a boat, you know, a speed
 The dust particles will fly out tangential to the wheel rotating.
 
 [01:14:28] James Collier:  
-I can do. I can do that with my jeep on the beach.
+I can do that with my Jeep on the beach.
 
 [01:14:30] Richard C. Hoagland:  
 And they will fall in a parabolic arc and in a on a place where there is no air, they will follow a Newtonian trajectory and it should be a very classic example of objects moving under gravity. This case under a different gravity.

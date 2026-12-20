@@ -1775,7 +1775,7 @@ Okay, that's really a good question, Doctor. Here we are talking about all of th
 Well, I mean, from my own perspective, I'd say, for example, 98 percent of my caseload in terms of hauntings and whatever are psychokinetic, or poltergeist. That doesn't diminish their significance. It just tells us that the origin is suggestive of a living human agent. But we still have that other small percentage which strongly, strongly suggests we're dealing with discarnate intelligence of some sort. Whether it's recorded in space time that you know reconstruct itself, or it's some kind of consciousness that's trying to display itself. Who knows? The other phenomenon gets much more difficult to deal with. But the most common call we used to get at the lab was people who had precognitive dreams, and instead of thinking they perceive the future, they think they caused it. Their
 
 [02:53:01] Art Bell:  
-Well, that's there's a pretty good question.
+Well, that's a pretty good question.
 
 [02:53:03] Barry Taff:  
 That is one of the most common calls we used to get in the lab.

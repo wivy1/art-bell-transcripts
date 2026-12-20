@@ -26,7 +26,7 @@ John, please turn your radio off. Thank you, sir. Hold on. Okay. We don't screen
 I'm calling from Pittsburgh, Art. I get to turn you in between the drifts, I was wondering. First of all, if you're going to get a station around this area, so we can pick up a little better.
 
 [00:26:22] Art Bell:  
-We're working. We're working very hard on Pittsburgh right now.
+We're working very hard on Pittsburgh right now.
 
 [00:26:26] Caller 1 (John):  
 Very good.

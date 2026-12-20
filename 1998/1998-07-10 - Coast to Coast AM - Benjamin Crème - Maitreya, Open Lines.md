@@ -1829,7 +1829,7 @@ Didn't he sound like Malachi Martin?
 Yeah, he did.
 
 [02:12:59] Art Bell:  
-Why? Why? What do you hope Gary North is listening?
+Why do you hope Gary North is listening?
 
 [02:13:02] Caller 19 (Scott):  
 Well, because he said that he's talking about Japan and how the Asian market went down, and
@@ -2138,7 +2138,7 @@ That's fine.
 Okay, so under that principle, I'll allow you to go ahead.
 
 [02:29:18] Caller 22 (Eric):  
-Okay, due to the elegance with which the Dutch system of proportional representation and the generally much more civilized nature of political debate and political process in the Netherlands, the Dutch have been able to partially rid themselves of the yoke of prohibition, albeit under increasingly fierce and vitriolic international bitching, fuming, sniping, name calling, threats of impending doom, and abrogation of international treaty obligations, particularly on the part of France, Britain, and the United States. Personal possession and use of drugs, both hard and soft, are entirely legal. The open sale of marijuana, hashish, magic mushrooms, the entire range of ephedrine and pseudoephedrine products, often termed "smart drugs," and all other substances not appearing on the list of officially banned substances, like cocaine, heroin, and methamphetamine, is officially tolerated under the Dutch policy.
+Okay, due to the elegance with which the Dutch system of proportional representation functions, and the generally much more civilized nature of political debate and political process in the Netherlands, the Dutch have been able to partially rid themselves of the yoke of prohibition, albeit under increasingly fierce and vitriolic international bitching, fuming, sniping, name calling, threats of impending doom, and abrogation of international treaty obligations, particularly on the part of France, Britain, and the United States. Personal possession and use of drugs, both hard and soft, are entirely legal. The open sale of marijuana, hashish, magic mushrooms, the entire range of ephedrine and pseudoephedrine products, often termed "smart drugs," and all other substances not appearing on the list of officially banned substances, like cocaine, heroin, and methamphetamine, is officially tolerated under the Dutch policy.
 
 [02:30:19] Art Bell:  
 Right.

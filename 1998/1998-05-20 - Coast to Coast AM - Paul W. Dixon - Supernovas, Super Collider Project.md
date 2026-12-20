@@ -443,7 +443,7 @@ You don't know what's in it until you get there.
 How could? What would even create a hole that deep?
 
 [00:33:18] Caller 7:  
-I don't think probably water erosion or volcanic activity.
+Probably water erosion or volcanic activity.
 
 [00:33:22] Art Bell:  
 These are all really, really, really good questions.
@@ -1394,7 +1394,7 @@ Yeah, good morning, Art. This is Dennis calling from Phoenix.
 Yes, sir.
 
 [02:13:35] Caller 17 (Dennis):  
-Yeah, I yeah I think the lady was talking about Linda Moulton Howe.
+Yeah, I think the lady was talking about Linda Moulton Howe.
 
 [02:13:41] Art Bell:  
 That was my guess.

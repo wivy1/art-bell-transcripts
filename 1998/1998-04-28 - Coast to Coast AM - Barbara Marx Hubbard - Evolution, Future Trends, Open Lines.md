@@ -1037,7 +1037,7 @@ However, you refer to yourself as a pragmatist.
 I think I'm pragmatic.
 
 [01:27:20] Caller 6 (Joanna):  
-Well, see, all pragmatists, all pessimists, refer to themselves as pragmatists.
+Well, see, all pessimists refer to themselves as pragmatists.
 
 [01:27:25] Art Bell:  
 Well, that's perhaps because a good, honest, you know, look, I don't want to put a dent in all of this for Barbara. Let her do what she's doing.
