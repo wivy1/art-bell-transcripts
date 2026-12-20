@@ -89,7 +89,7 @@ Very,
 Very important. We can't. We can't come down on either side. I just. I just. I. I'm hoping that there'll be something more. That basically, I'll. I know somebody who's quite good at this, who's up there in Northern California now, who is got all kinds of equipment and is just basically driving the roads all day, and hopefully he'll find this thing.
 
 [00:14:06] Art Bell:  
-Ask you this, Whitley: Has Chad come forth yet? Do we know where he is?
+Let me ask you this, Whitley: Has Chad come forth yet? Do we know where he is?
 
 [00:14:10] Whitley Strieber:  
 Oh yeah, Linda has talked to him.

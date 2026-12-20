@@ -1358,7 +1358,7 @@ Yes.
 But what is interesting is that science now, for the first time, and this has only been happening the last twenty or so years, has become interested in trying to understand this, which had been previously considered purely a subject of debate for philosophy or theology. And obviously, everything that exists exists within the objective or the testable domain, and it's simply really our limitation, our scientific limitations, that sometimes don't allow us to discover what those concepts are, and I'm sure one day we'll be able to find out what consciousness is, and how our thoughts are, and what happens when we die.
 
 [02:01:40] Art Bell:  
-Doctor, if if science were to ever prove not that NDEs are real, not that there is any life after death at all, but if science were to ever conclude conclusively that in fact there is nothing after death, this is probably a question you don't get very often. Can you imagine the incredible impact it would have on the world?
+Doctor, if science were to ever prove not that NDEs are real, not that there is any life after death at all, but if science were to ever conclude conclusively that in fact there is nothing after death, this is probably a question you don't get very often. Can you imagine the incredible impact it would have on the world?
 
 [02:02:14] Sam Parnia:  
 I think it would have a huge impact.

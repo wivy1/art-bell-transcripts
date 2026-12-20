@@ -115,7 +115,7 @@ The fire in the North Tower is under control. Go back to your offices. That's wh
 Yeah. Are you? Wow. So you're comparing this? It's an economic 9/11. Is that-
 
 [00:13:16] Gerald Celente:  
-They always throw? You pick up the New York Times this weekend. Matter of fact, I have it right here. And every day I read both the New York Times, Financial Times, Wall Street Journal, plus tons of other stuff, but hard copy. Here, this is from the front page of Saturday's New York Times. Now remember, the market started sinking really bad on Thursday, Friday. Here's the headline. Here's the headline across the front page of the Business Day. This week's market sell-off may not be such a bad thing. And then the very last line this guy writes, he says, "In the meantime, the best response for most investors trying to grapple with the latest bout of volatility is to take a deep breath."
+What I’m comparing to is that they always throw- You pick up the New York Times this weekend. Matter of fact, I have it right here. And every day I read both the New York Times, Financial Times, Wall Street Journal, plus tons of other stuff, but hard copy. Here, this is from the front page of Saturday's New York Times. Now remember, the market started sinking really bad on Thursday, Friday. Here's the headline. Here's the headline across the front page of the Business Day. This week's market sell-off may not be such a bad thing. And then the very last line this guy writes, he says, "In the meantime, the best response for most investors trying to grapple with the latest bout of volatility is to take a deep breath."
 
 [00:13:58] Art Bell:  
 Yeah, yeah, that's what they're all saying.

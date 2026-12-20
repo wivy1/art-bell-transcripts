@@ -1143,7 +1143,7 @@ No, I would probably say no comment. So I'm giving you a definitive answer and s
 Well, so then if I were to ask you, does Great Britain have an ET at some secret location captured? You wouldn't say no comment.
 
 [01:09:29] Nick Pope:  
-I would not say no comment. No, I would answer your question and say, to the absolute best of my knowledge, no. Now, of course, people might say, well, maybe Nick was out of the loop. People might say, maybe the United Kingdom was out of the loop. And of course, I can't. I really can't prove a negative on that.
+I would not say no comment. No, I would answer your question and say, to the absolute best of my knowledge, no. Now, of course, people might say, well, maybe Nick was out of the loop. People might say, maybe the United Kingdom was out of the loop. And of course, I really can't prove a negative on that.
 
 [01:09:49] Art Bell:  
 Did you ever have a feeling when you were doing your job, heading up essentially Blue Book in Britain, that you were being a patsy, Nick? Did you ever have that feeling that you were just sort of a, you know, a store dressing that you were there to do what we think Blue Book did, which was to just sort of wash the whole thing away? Did you ever feel like you were being assigned to do that, Nick?

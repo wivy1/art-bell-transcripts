@@ -1643,7 +1643,7 @@ Beings in the windows.
 Yes, and in the ground track for that particular craft, the lights on the edges of the craft variously alternated with glimpses of rows of windows.
 
 [01:56:07] Art Bell:  
-Oh my gosh, doctor, how many people saw something of that magnitude? Because you know that's first for me. I had not heard the window part and beings. How many did you talk to? Who said that?
+Oh my gosh, doctor, how many people saw something of that magnitude? Because you know that's first for me. I had not heard the window part and beings. How many did you talk to who said that?
 
 [01:56:20] Michael Tanner:  
 There were probably four sets of witnesses that saw it, and I believe we're talking about two separate craft in that instance. You have to bear in mind that once the picture really began to take shape and make sense of all the varying detailed differences between the sightings, it became clear that was a veritable armada of craft that came through, ultimately, the Phoenix metropolitan area.

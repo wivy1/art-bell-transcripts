@@ -818,7 +818,7 @@ Yes.
 Aha! Oh, isn't that fascinating? All right, let's listen.
 
 [01:12:24] Barbara McBeath (recording):  
-Start documentation. Time of day. What the weather's like.
+We're going to start keeping documentation of the times of day, what the weather's like.
 
 [01:12:39] Art Bell:  
 Whispered. Whispered. So they had an infrared light radiating from the camera, and that was anybody challenge that was that not that was a whisper. Yes,

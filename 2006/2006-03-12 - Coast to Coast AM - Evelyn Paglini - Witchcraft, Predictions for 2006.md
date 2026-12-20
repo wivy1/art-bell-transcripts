@@ -113,7 +113,7 @@ I'm not clear on what you're implying here. Are you implying that you were alive
 Correct.
 
 [00:13:03] Art Bell:  
-Are you implying that you have you're either eternally alive or you have reincarnated? Which be it?
+Are you implying that you're either eternally alive or you have reincarnated? Which be it?
 
 [00:13:10] Caller 2 (Kalum):  
 Reincarnated over seven thousand times on this planet alone.

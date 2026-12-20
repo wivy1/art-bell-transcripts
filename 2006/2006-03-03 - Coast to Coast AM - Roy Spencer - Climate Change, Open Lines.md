@@ -287,7 +287,7 @@ Oh yeah, there's no question that if this were to happen, if this does happen, i
 All right, well that brings on another question: How good are ice cores in telling us what has happened in the past?
 
 [00:31:36] Roy Spencer:  
-I don't. I don't trust them. I think there's there's too many assumptions built into all that. But you know, you can get an ice core expert on here that'll you know tell you a totally different story, and and I'm not an ice core expert, so I'm probably not a good one to ask.
+I don't trust them. I think there's too many assumptions built into all that. But you know, you can get an ice core expert on here that'll you know tell you a totally different story, and and I'm not an ice core expert, so I'm probably not a good one to ask.
 
 [00:31:51] Art Bell:  
 I suppose I would say it's as good as fingerprints or something.

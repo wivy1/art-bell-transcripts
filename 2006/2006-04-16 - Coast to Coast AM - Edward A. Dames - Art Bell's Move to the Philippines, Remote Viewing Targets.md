@@ -1901,7 +1901,7 @@ Well, yeah, they were concerned because I was over Christmas holiday. I wasn't h
 Okay, well, I'll forego that story. Ed, any further comments to add to the end of that call?
 
 [02:06:08] Edward A. Dames:  
-It's a - the caller brings up a really important point, regardless of other things. That the point again is, remote viewing is a mind tool. It's just as much a mind tool as even though it uses a modality that's not not very comfortable because we don't understand consciousness and we only have working hypotheses about how we're doing what we do. It's still in the mind. When you drop down into core, your essence, that thing that's harvested when you die, what the only thing that's left that leaves, that's spiritual. That's the spirit, and what that does -
+It's a - the caller brings up a really important point, regardless of other things. That the point again is, remote viewing is a mind tool. It's just as much a mind tool as even though it uses a modality that's not very comfortable because we don't understand consciousness and we only have working hypotheses about how we're doing what we do. It's still in the mind. When you drop down into core, your essence, that thing that's harvested when you die, what the only thing that's left that leaves, that's spiritual. That's the spirit, and what that does -
 
 [02:06:42] Art Bell:  
 But I'm not sure, and I challenged this earlier, and I do again that there's not that you're not rubbing up right against the spiritual aspect of our spirituality.

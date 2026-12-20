@@ -404,7 +404,7 @@ No, I don't. It's you know what? It's something that I think I'll if I'm able to
 Oh, I would love that because it's one of the most. I mean, I've done a Google on it before, and it's this heavy mystical thing, but it's fascinating.
 
 [00:30:07] Art Bell:  
-Oh, I I couldn't agree more. Thank you very very much for your call. I I couldn't agree more. There is something about birds, and I I don't they're harbingers. I believe they're harbingers, and not just of the negative necessarily, although that has been my experience thus far. But they're definitely harbingers. I've seen them depicted. Remember Captain Trips? They used birds in that way. A lot of movies have used birds in that way, right? International line, you're on the air. Good morning. Well, if I push the button, you are. Now you're on the air. Hi.
+Oh, I couldn't agree more. Thank you very, very much for your call. I couldn't agree more. There is something about birds, and I I don't they're harbingers. I believe they're harbingers, and not just of the negative necessarily, although that has been my experience thus far. But they're definitely harbingers. I've seen them depicted. Remember Captain Trips? They used birds in that way. A lot of movies have used birds in that way, right? International line, you're on the air. Good morning. Well, if I push the button, you are. Now you're on the air. Hi.
 
 [00:30:45] Caller 8 (Jeff):  
 Good morning, Art.
