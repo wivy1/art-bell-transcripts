@@ -191,7 +191,7 @@ Science. I can't agree with that. I agree that it is physics of something. I'm n
 Okay, well let me let me stop you there. We are in the process of going through these photos, and what I did because of the very limited resources and manpower we have is I did spot checking. I randomly took sets of the pictures that Johnston had given us and started looking at them. We must go systematically and do exactly as you're saying. Look at every single frame, and there's lots of frames in. You know that's where we're really data rich, and we're in the process of putting a lab facility together, which will be ready by the summer, where we will have the the analog photographic laboratory facilities and the digital imaging facilities to do precisely that. And most important, the key manpower. Ultimately, by the end of the summer, we will have been able to do exactly what you're saying. I am heartened at the moment that the spot checking of some of these frames, looking in the same direction from different vantage points, shows the same structure.
 
 [00:23:08] Edgar Mitchell:  
-Okay, let me ask another question. What is the presumed density of such a structure? and I'm holding in my mind here the the geodesic dome structure, the Buckminster Fuller dome structure, as kind of a basic model we're talking about. What is its density?
+Okay, let me ask you another question here. What is the presumed density of such a structure? and I'm holding in my mind here the the geodesic dome structure, the Buckminster Fuller dome structure, as kind of a basic model we're talking about. What is its density?
 
 [00:23:28] Richard C. Hoagland:  
 You mean the physical density as opposed to the optical density?
@@ -356,7 +356,7 @@ And I have literally stacks of papers from the lunar science conferences.
 Okay, but go ahead and tie that in to why that is consistent with the structure, though.
 
 [00:44:10] Richard C. Hoagland:  
-Because if we're looking at a glass trestle-like material, we're looking at glass structure, which has a very low Q. No, it resonates and transmits sound very efficiently. Then that would that would be consistent with what we're seeing in the seismic data. The other thing that's interesting is the most.
+Because if we're looking at a glass trestle-like material, we're looking at glass structure, which has a very low Q, it resonates and transmits sound very efficiently. Then that would that would be consistent with what we're seeing in the seismic data. The other thing that's interesting is the most.
 
 [00:44:28] Edgar Mitchell:  
 You're pushing that too far, Richard. Let let's let our audience know that most any solid structure is going to ring to a certain extent. That what it means is that that the sound is not being attenuated or the wave is not being attenuated. That is continuing to reverberate through the structure itself.
@@ -368,16 +368,16 @@ Yep.
 So any any structure it doesn't have to be consistent with with your dome above the surface theory. Any structure.
 
 [00:45:00] Richard C. Hoagland:  
-Well, no way. It is consistent with the moon. We don't explain by it, but it is consistent with it. And the thing that makes the lunar data so anomalous.
+Well, no way. It is consistent with the moon. It doesn't have to be explained by it, but it is consistent with it. And the thing that makes the lunar data so anomalous.
 
 [00:45:07] Edgar Mitchell:  
-Wait a minute, wait a minute. You're you're misleading here. Let's keep our data separate. The ringing is consistent with many many other properties of the moon, also, not just a structure above
+Wait a minute, wait a minute. You're you're misleading here. Let's keep our data separate. The ringing is consistent with many many other properties of the moon, also, not just a structure above the surface.
 
 [00:45:22] Richard C. Hoagland:  
-The surface. Well, it's consistent with proposed models, but the models were created to explain the data. It's like you know, it's like you're explaining. Let's not push our data too far, which is what I accuse you of doing here. On the Earth, when you have seismic impacts, I had lots of discussions with Laytham on this. You have a very short time before the Earth crust attenuates the wave and the ringing goes away. The major anomaly on the moon is the moon is struck by some kind of impacting object, meteor, rocket stage, whatever. The lunar module ascent stages were used to probe this. When you when they were deorbited from Houston, you know, as you guys were coming home, and what was instantly apparent is that the moon seismically is radically different than the Earth and rings, regardless of what hits it, for hours and hours and hours. Okay, and the
+Well, it's consistent with proposed models, but the models were created to explain the data. It's like you know, it's like you're explaining. Let's not push our data too far, which is what I accuse you of doing here. On the Earth, when you have seismic impacts, I had lots of discussions with Latham on this. You have a very short time before the Earth crust attenuates the wave and the ringing goes away. The major anomaly on the moon is the moon is struck by some kind of impacting object, meteor, rocket stage, whatever. The lunar module ascent stages were used to probe this. When you when they were deorbited from Houston, you know, as you guys were coming home, and what was instantly apparent is that the moon seismically is radically different than the Earth and rings, regardless of what hits it, for hours and hours and hours.
 
 [00:46:14] Edgar Mitchell:  
-Moon also has no liquid on it to speak of. It has a very tiny core. It's virtually a solid substance.
+Okay, and the moon also has no liquid on it to speak of. It has a very tiny core. It's virtually a solid substance.
 
 [00:46:24] Richard C. Hoagland:  
 Yep, and the explanation, the conventional explanation was that you have this regolith, this this mass of debris going down hundreds of of meters, if not maybe a kilometer, which without water in a vacuum did not provide the attenuation that you get on Earth, and so the seismic waves, the sound waves, the ringing would persist.

@@ -1923,7 +1923,7 @@ I no, I'm not saying do it. I'm saying just project that thought and see if it g
 I will.
 
 [02:14:59] Art Bell:  
-Jaz. All the way from Australia. Yeah. In other words, project danger. You're not going to really do danger to somebody, but
+Thanks, Jaz. All the way from Australia. Yeah. In other words, project danger. You're not going to really do danger to somebody, but
 
 [02:15:10] Tess Gerritsen:  
 Or aggression,

@@ -717,7 +717,7 @@ And it's absolutely true. And I don't have any pictures or anything, but it happ
 Okay.
 
 [00:48:04] Caller 9:  
-Off distance, they saw something big, and they almost ran it over. So of course they slammed the brakes on.
+Off in the distance, they saw something big, and they almost ran it over. So of course they slammed the brakes on.
 
 [00:48:13] Art Bell:  
 So you're in the back you're in the back seat with the kids.

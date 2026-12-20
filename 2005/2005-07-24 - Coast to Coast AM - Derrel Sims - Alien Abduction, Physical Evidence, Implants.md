@@ -1622,7 +1622,7 @@ I again, I don't have any. I do not have any. I have the stories of that, but I 
 Travis Walton is absolutely, I think, in my mind, the best case that I ever heard about. I, as you know, I interviewed him at great length several times, and the story never screwed up. The story was right on from everybody involved. It wasn't just one witness; it was many witnesses, as you know.
 
 [01:45:55] Derrel Sims:  
-Well, he told me one time. He says- He said, ' Well, I was missing for days here,' and he said they said for days. He said I thought it was twenty minutes, and I said, ' How do you explain the disparity?' He says, ' I don't. I don't have an answer for that, Derrel.' And I said, ' Maybe I can give you one that'll help you.' He said, ' Okay.' I said, ' Suppose you were traveling at a relativistic speed? How long would you be gone?'
+Well, he told me one time. He says- He said, ' Well, I was missing for days here,' and he said they said for days. He said I thought it was twenty minutes, and I said, ' How do you explain the disparity?' He says, 'I don't have an answer for that, Derrel.' And I said, ' Maybe I can give you one that'll help you.' He said, ' Okay.' I said, ' Suppose you were traveling at a relativistic speed? How long would you be gone?'
 
 [01:46:14] Art Bell:  
 Right.

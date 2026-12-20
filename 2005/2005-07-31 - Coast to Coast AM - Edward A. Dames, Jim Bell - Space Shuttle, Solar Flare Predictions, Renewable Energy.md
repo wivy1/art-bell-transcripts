@@ -2576,7 +2576,7 @@ Well, you know, it's kind of like I figured out a long time ago. The only person
 Congratulations, Jim. That is what you have done. Your book is available on your website. Now we are ending the show. By the way, okay, and it's `www.jimbell`, J-I-M-B-E-L-L, dot com. That's simple, and you can download his book. And the title of that again, Jim?
 
 [02:30:27] Jim Bell:  
-You click on Jim's new book, and the title is Achieving Eco- No, I'm sorry, I was giving you the title. The old book. The title is Creating a Sustainable Economy and Future on Our Planet: The San Diego-Tijuana Region, a Case Study.
+You click on Jim's new book, and the title is Achieving Eco- No, I'm sorry, I was giving you the title of the old book. The title is Creating a Sustainable Economy and Future on Our Planet: The San Diego-Tijuana Region, a Case Study.
 
 [02:30:44] Art Bell:  
 A case study.

@@ -336,7 +336,7 @@ What sound?
 That eating sound.
 
 [00:19:13] J.C. Webster III:  
-No, I'm not. I don't have to do what you say.
+No, I don't have to do what you say.
 
 [00:19:15] Art Bell:  
 Come on.

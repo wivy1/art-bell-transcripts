@@ -320,7 +320,7 @@ If it becomes the worst case, I take it that you also have seen on television de
 It would be the end of it for a while. If the worst-case scenario happened, you are going to have, like you said, a terrible mixture, and it would be the end of it for a while. You are going to have huge economic impact in the United States. It is very difficult to comprehend what could happen. There are some in FEMA and the Army Corps of Engineers whose job is to try to comprehend with computer models and different types of simulations for storm surge and.
 
 [00:36:31] Art Bell:  
-I know they're actually doing those models, Mark, right now. Actually, doing them right now, trying to decide if some buildings in New Orleans will stand or fall. We've heard information there might be 200 mile per hour wind gusts. They don't. They don't know a lot about that. We've heard that just a few moments ago that they have 60-foot waves around the eye wall. That seems. I can't even imagine that.
+I know they're actually doing those models, Mark, right now. Actually, doing them right now, trying to decide if some buildings in New Orleans will stand or fall. We've heard information there might be 200 mile per hour wind gusts. They don't know a lot about that. We've heard that just a few moments ago that they have 60-foot waves around the eye wall. That seems. I can't even imagine that.
 
 [00:36:58] Mark Sudduth:  
 Six story building there. It's. It's very frightening. Let me give you another perspective on it. High rise buildings, typically 300 to 500 feet high, you can tack on a category up there for the wind speed. I have learned that by going to the National Hurricane Conference year after year for several years. A little side note: the National Hurricane Conference for this year for 2005 was held in none other than New Orleans.
@@ -2354,7 +2354,7 @@ Okay, well,
 You know what I'm talking about.
 
 [03:11:55] Art Bell:  
-I do, but I'm not. I'm definitely not the person who's going to be able to answer your question.
+I do, but I'm definitely not the person who's going to be able to answer your question.
 
 [03:12:01] Caller 19 (Brown):  
 I can hardly hear you.

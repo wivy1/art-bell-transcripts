@@ -1334,7 +1334,7 @@ Yes, and I found that -
 That's odd.
 
 [01:47:46] Charles Proser:  
-I find it shocking. I find it so shocking because all we need is for these people to work together. You know, looking at the large corporations and the administration, doing this is a new frontier. It means jobs, it means technology, it means going forward. For the ecologists, we're not-you don't have to fight people. We're not fighting. You don't have to fight. It's not either or. It's that we should be doing this because it benefits everybody, and I can't see any downside to it.
+I find it shocking. I find it so shocking because all we need is for these people to work together. You know, looking at the large corporations and the administration, doing this is a new frontier. It means jobs, it means technology, it means going forward. For the ecologists, you don't have to fight people. We're not fighting. You don't have to fight. It's not either or. It's that we should be doing this because it benefits everybody, and I can't see any downside to it.
 
 [01:48:20] Art Bell:  
 Chip, they must have some rationalization already built up, apparently, about why it's a bad idea from their point of view. What is it?

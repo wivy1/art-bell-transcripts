@@ -1218,10 +1218,10 @@ I think Jade Helm ends. I think on the fifteenth, which is part of Rosh Hashanah
 Well, I mean, if you want to really believe that it ends on that date,
 
 [01:01:56] Caller 16 (Johnny):  
-Yeah. I mean, Jade Helm is preparation for martial law somewhere. Doesn't necessarily mean it's going to be in the United States. They're right now. We've been occupying Iraq and Afghanistan. Well, not Iraq so much anymore, but Afghanistan for what ten years now? Well,
+Yeah. I mean, Jade Helm is preparation for martial law somewhere. Doesn't necessarily mean it's going to be in the United States. They're right now. We've been occupying Iraq and Afghanistan. Well, not Iraq so much anymore, but Afghanistan for what, ten years now? No, fourteen years now.
 
 [01:02:11] Art Bell:  
-We've been fighting. Yeah, better said, we have been fighting there. I don't think we're occupying just yet because we don't have control.
+Well, we've been fighting. Yeah, better said, we have been fighting there. I don't think we're occupying just yet because we don't have control.
 
 [01:02:18] Caller 16 (Johnny):  
 I don't know if we. I just I think we do a lot of house to house stuff. We do a lot of interacting with the population, and I think that's what Jade Helm is. It's training for that kind of. That's what our armed forces has been doing.

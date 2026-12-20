@@ -595,7 +595,7 @@ So we ran off down to get Doug, and he came back with Mark and Craig, and they d
 Why?
 
 [00:30:58] Caller 5 (Dana):  
-Well, they didn't. We didn't know what else to do with it. We found the casket, and you know, finders keepers. Well, I guess we didn't know any better as young boys.
+Well, we didn't know what else to do with it. We found the casket, and you know, finders keepers. Well, I guess we didn't know any better as young boys.
 
 [00:31:05] Art Bell:  
 I guess.

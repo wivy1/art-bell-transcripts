@@ -1552,7 +1552,7 @@ Wonderful to have you back on the air.
 Thank you. We don't have a lot of time, so hit us with the question.
 
 [02:54:38] Caller 9:  
-The question. All right, this is going to blow everybody. Would you comment on Graham? Thank you for coming on. Would you comment on the idea that there are two sphinxes, and that indeed the sphinxes aren't lions but dogs, because they're Anubis again, the guardian again.
+The question. All right, this is going to blow everybody. Would you comment on Graham? Thank you for coming on. Would you comment on the idea that there are two sphinxes, and that indeed the sphinxes aren't lions but dogs, because they're Anubis, the guardians of the gate?
 
 [02:54:59] Graham Hancock:  
 Okay, I definitely don't think the Sphinx is a dog. I think that's a mistaken idea connecting the Sphinx to Anubis, the psychopomp or guide of souls. I think the Sphinx has always been a lion. I think it was at one point entirely a lion, and that its head was reworked into human form during the historical period by Egyptian pharaohs. But that the body is much, and the connections of the Sphinx to the constellation of Leo at the equinox takes us back to that epoch of 12,500 years ago when the world was going through a turbulent and traumatic change. So I have no doubt about the Leonine connection. Many ancient artworks show us two Sphinxes, and it wouldn't surprise me at all if, under the sands of the desert, a second Sphinx awaits discovery.
