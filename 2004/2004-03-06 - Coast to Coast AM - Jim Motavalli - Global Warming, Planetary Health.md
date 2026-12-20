@@ -1113,7 +1113,7 @@ Right, and that's where you see spikes in West Nile virus. That's coming out of 
 Well, certainly, you've got to admit, in the last few years, we've had these strange emerging viruses that seem to have just sort of come out of nowhere or China or whatever. But I mean, suddenly they're boom, they're there.
 
 [01:34:39] Jim Motavalli:  
-And some of them, I'm not saying everything is caused by global warming. Some of the things are caused certain by the way we live today. We travel around very frequently. We ride airplanes, we take boats, we carry species from one part of the world to another. Our our planes and our boats carry species to parts of the world where they had not been before. This creates new interactions between people and plants and diseases, and that's one of the things that spread these emerging plagues, as you might call them, all around the world.
+And some of them, and I'm not saying everything is caused by global warming. Some of the things are caused certain by the way we live today. We travel around very frequently. We ride airplanes, we take boats, we carry species from one part of the world to another. Our our planes and our boats carry species to parts of the world where they had not been before. This creates new interactions between people and plants and diseases, and that's one of the things that spread these emerging plagues, as you might call them, all around the world.
 
 [01:35:17] Art Bell:  
 Well, if you take a quick walk around the world, which I know you've done in your book, describe to me, sort of continent by continent, if you're able to, what effects are likely or probable as we continue here?

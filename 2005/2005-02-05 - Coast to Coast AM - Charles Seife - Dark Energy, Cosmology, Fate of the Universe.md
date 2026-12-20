@@ -1194,7 +1194,7 @@ I wish I had that certainty. Actually, there's a comfort. There's a comfort know
 Atheism is almost itself a religion. It has to be to believe that strongly in something. It's almost exactly like a religion in a lot of senses.
 
 [01:36:10] Charles Seife:  
-In some senses it is, but in some senses it isn't. It's a negative belief in some sense, like in the same sense that not believing in purple monkeys is a positive belief. It's also a negative belief that just because you don't believe in purple monkeys doesn't make you a non-purple monkey believer. If someone handed you evidence of purple monkeys, you might become a believer. But absent that belief, absent that evidence, you don't have a belief. That's kind of a twisted-
+In some senses it is, but in some senses it isn't. It's a negative belief in some sense, like in the same sense that not believing in purple monkeys is a positive belief. It's also a negative belief that just because you don't believe in purple monkeys doesn't make you a non-purple monkey believer. If someone handed you evidence of purple monkeys, you might become a believer. But absent that belief, absent that evidence, you don't have that belief. That's kind of a twisted-
 
 [01:36:47] Art Bell:  
 Well, in today's genetic unraveling world, purple monkeys could be just around the corner. So I wouldn't reject that at all. Read that story-

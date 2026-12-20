@@ -1727,7 +1727,7 @@ Right?
 Simply another universe, another bubble would form, and everything would unfold in a different way.
 
 [01:58:13] David Darling:  
-Right, right, and yeah, that'll be the perfect way around the paradox. It's not a very economical way, you know, because just going back and you suddenly create a whole universe. It seems fantastic, but of course that's it's not really fantastic because you know, astrophysicists, cosmologists are talking about that all the time. That we're just one universe of many, you know, perhaps an infinite number of universes out there. So you know that isn't a particularly far-fetched idea in terms of even just mainstream physics these days, you know.
+Right, right, and yeah, that would be the perfect way around the paradox. It's not a very economical way, you know, because just going back and you suddenly create a whole universe. It seems fantastic, but of course that's it's not really fantastic because you know, astrophysicists, cosmologists are talking about that all the time. That we're just one universe of many, you know, perhaps an infinite number of universes out there. So you know that isn't a particularly far-fetched idea in terms of even just mainstream physics these days, you know.
 
 [01:58:43] Art Bell:  
 So, if we do encounter another intelligence and we ask them about a god, what would you expect their answer to be?
@@ -1820,7 +1820,7 @@ Endorphins. I you know I'm just saying living off with what they say.
 That would kind of make it pleasant. But why should a person instead of suddenly having this narrow, you know, selfish, private view of the world, all of a sudden, when the brain is just about to shut down, all of a sudden they say, "I wasn't there, but everything else was, and I was just suddenly, I couldn't put into words, but everything was suddenly there." That seems to me a very, very striking experience. And yes, you can explain it in terms of chemicals, and maybe you can always reduce it to physical terms. You know, that doesn't take away from what may be the higher reality of it.
 
 [02:05:43] Art Bell:  
-I have wondered for a very long time if the what we call the metaphysical now, are the kind of thing we're talking about right now, and science will ever actually find a place where they meet.
+I have wondered for a very long time if what we call the metaphysical now, the kind of thing we're talking about right now, and science will ever actually find a place where they meet.
 
 [02:05:55] David Darling:  
 Yeah, and I believe they will, but maybe we won't call it science, or we won't call it spirituality anymore. We will just call it knowledge, you know, because science is not really science these days. Science is kind of reducing things down to its nuts and bolts. It's a reductionist thing, and it misses the big picture, you know. Science cannot deal with issues like consciousness. It tends to try and analyze it in terms of little compartments in the brain, and it tries to you know take it to pieces, and it loses the big picture, you know.

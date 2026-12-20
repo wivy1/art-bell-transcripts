@@ -2241,13 +2241,13 @@ Thank you, thank you.
 Listen, do you happen to know what time you were born on your birthday?
 
 [02:14:00] Art Bell:  
-12 a.m.
+12.
 
 [02:14:03] Caller 30 (Jacqueline):  
-Or p.m.?
+A.m. or p.m.?
 
 [02:14:04] Art Bell:  
-P p.m. p.m.
+P.m., p.m.
 
 [02:14:05] Caller 30 (Jacqueline):  
 So it really isn't. You're not actually fifty till this afternoon.

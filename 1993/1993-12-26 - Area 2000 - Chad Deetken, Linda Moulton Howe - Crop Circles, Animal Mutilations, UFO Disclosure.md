@@ -808,7 +808,7 @@ Okay.
 There is a delay system here, everybody. So please, when you get on the air, immediately turn your radio off.
 
 [01:25:48] Caller 3 (Mike):  
-There was a story I heard recently about a crop circle that when they looked at the pattern on the crop circle, they found a coin inside the crop circle that was had the same pattern imprinted on it. Have you heard anything about that story at all?
+There was a story I heard recently about a crop circle that when they looked at the pattern on the crop circle, they found a coin inside the crop circle that had the same pattern printed on it. Have you heard anything about that story at all?
 
 [01:26:06] Art Bell:  
 Where was this, caller?

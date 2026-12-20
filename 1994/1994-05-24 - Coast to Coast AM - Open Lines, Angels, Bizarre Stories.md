@@ -993,7 +993,7 @@ I'm presently I'm still abiding by that oath. No matter how screwy some of our l
 I understand. Well, give KTUC a call when you can.
 
 [01:09:27] Caller 11:  
-All right. Have a good night.
+All right. Have a good night, sir.
 
 [01:09:28] Art Bell:  
 Thank you very much. And good morning. You know, I know. I wish we were on a little earlier in Tucson as well, but all things in good time. You're on the wild card line. You're on the air. Good morning.

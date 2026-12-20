@@ -1896,7 +1896,7 @@ Well, that's a. I think that would be another whole topic. But you know, I think
 Okay, take the Washington experiment that you talked about. There were thousands involved in the experiment, correct? So that that would clearly indicate that somebody believes that the power of many minds with directed intent would be more powerful than a single mind.
 
 [02:01:09] Garland Landrith:  
-Yes. Exactly. That's exactly the whole thought. Also, whether the mind is quiet or not, because the more quiet the mind is, the more powerful the mind is. If there's anxiety in the mind, it doesn't have the same kind of effect. Then, if it in the mind is very quiet. And that's why we think that we're getting such huge effects with small numbers of meditators. For instance, in one of Dean Radin's studies, he actually looked at a group of meditators. He has these machines running all the time.
+Yes. Exactly. That's exactly the whole thought. Also, whether the mind is quiet or not, because the more quiet the mind is, the more powerful the mind is. If there's anxiety in the mind, it doesn't have the same kind of effect than if the mind is very quiet. And that's why we think that we're getting such huge effects with small numbers of meditators. For instance, in one of Dean Radin's studies, he actually looked at a group of meditators. He has these machines running all the time.
 
 [02:01:44] Art Bell:  
 Right.

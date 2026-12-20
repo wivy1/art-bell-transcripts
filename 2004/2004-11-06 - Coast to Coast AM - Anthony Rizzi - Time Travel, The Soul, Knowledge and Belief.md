@@ -1436,7 +1436,7 @@ I would argue for a manned mission.
 And what aspects of a man's presence would you argue would justify the additional cost if you were trying to argue it?
 
 [01:58:29] Anthony Rizzi:  
-Okay, I was trying to argue, what I would argue is that you know the way you're going to get people to really be interested in the science is not going to be with robots, but with men actually going there, and you can get people to really tackle more a lot about this and actually get the money if you do, and to really do it if you make it an adventure rather than a dry scientific discovery.
+Okay, if I was trying to argue, what I would argue is that you know the way you're going to get people to really be interested in the science is not going to be with robots, but with men actually going there, and you can get people to really tackle more a lot about this and actually get the money if you do, and to really do it if you make it an adventure rather than a dry scientific discovery.
 
 [01:58:52] Art Bell:  
 So then your argument is the adventure, the human drama aspect of it would justify it to the people.

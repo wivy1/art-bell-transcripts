@@ -137,12 +137,12 @@ And how do you do that?
 Well, I gave him an offering after I had the face to face encounter, and I offered him three different types of food, and he took the pie.
 
 [00:16:19] Art Bell:  
-What?
+What? He took the pie.
 
 [00:16:19] Elaine:  
-He took the pie. Yeah,
+Yeah,
 
-[00:16:21] Art Bell:  
+[00:16:21] Elaine:  
 He took the pie,
 
 [00:16:22] Elaine:  
