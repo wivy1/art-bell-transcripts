@@ -332,10 +332,10 @@ Yes.
 Now, what is so incredibly ironic is that there is there are two things. First, in the movie and in our book, and throughout the whole scientific community, the fact that this is a long term repeating cycle is no longer in dispute at all. The fact that we are speeding it up is also really no longer in dispute. In other words, our emissions are like a large volcano that never stops erupting. That's how the Earth reacts to them. And we, what we as individuals could do so much with the proper leadership to reduce emissions. Big companies wouldn't even have to worry about it.
 
 [00:34:59] Art Bell:  
-Well, it is a leadership problem. It is a leadership.
+Well, it is a leadership problem.
 
 [00:35:02] Whitley Strieber:  
-It's primarily a leadership problem.
+It is a leadership problem. It's primarily a leadership problem.
 
 [00:35:03] Art Bell:  
 And that's why it's such a hot potato.
