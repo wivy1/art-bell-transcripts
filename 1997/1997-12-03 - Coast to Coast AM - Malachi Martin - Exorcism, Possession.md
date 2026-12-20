@@ -436,7 +436,7 @@ Well, once upon a time, when churchmen, bishops, in other words, and the prelate
 So the church took care of them for the rest of their lives.
 
 [00:26:39] Malachi Martin:  
-Yes, it did. Very mild and compassionate with them. And today, well, today, first of all, there are few exorcisms ever before. In a lot of dioceses, for instance, in Detroit, in the diocese of Detroit, there is no formal exorcism at all. So if you want to have an exorcism in that area, you have to go to the cardinal is the cardinal in charge, and say, listen, Bishop so and so of such and such a diocese has an exorcist. May he come in and do it because he can't do it in somebody else's diocese unless he has authority and permission. And it becomes very awkward then. Sometimes the bishop says no. Sometimes the bishop says yes. Sometimes the answer is very peculiar. Sometimes a bishop who is not respected very much for his catholicity is quite willing to experiment. It's very funny. You never know what's going to happen.
+Yes, it did. Very mild and compassionate with them. And today, well, today, first of all, there are far fewer exorcists than ever before. In a lot of dioceses, for instance, in Detroit, in the diocese of Detroit, there is no formal exorcist at all. So if you want to have an exorcism in that area, you have to go to the cardinal is the cardinal in charge, and say, listen, Bishop so and so of such and such a diocese has an exorcist. May he come in and do it because he can't do it in somebody else's diocese unless he has authority and permission. And it becomes very awkward then. Sometimes the bishop says no. Sometimes the bishop says yes. Sometimes the answer is very peculiar. Sometimes a bishop who is not respected very much for his catholicity is quite willing to experiment. It's very funny. You never know what's going to happen.
 
 [00:27:37] Art Bell:  
 So it could be in this day and age, Father, that a priest who would perform an exorcism and would come out of it basically a vegetable would not be taken care of by the church?
@@ -1348,7 +1348,7 @@ All robbery,
 Bad business deal, robbery, whatever. But there was a motive. Today's crime, though maybe less, is totally indecipherable.
 
 [01:27:12] Malachi Martin:  
-Totally, you quite well. That's the very word, indecipherable. It's extraordinary turn of events. Now, look, as I know, it means the presence of a more active evil for evil's sake.
+Totally. You're quite right. That's the very word, indecipherable. It's extraordinary turn of events. Now, look, as far as I know, it means the presence of a more active evil for evil's sake.
 
 [01:27:28] Art Bell:  
 Is there a war between heaven and hell that is constantly going on, or is it?
@@ -1720,7 +1720,7 @@ Wow! If they don't get satisfaction.
 Yeah, if they're laughed off or shrugged off or whatever.
 
 [01:40:44] Malachi Martin:  
-Yeah. I the reason I groan is that I know so many cases of that. I know so many cases where they're laughed off or brushed off or told to go away or simply told us no, go to a psychiatrist. You know, and that's what has happened within the church organization of my Roman Catholic Church. If our friend who's speaking to us from should pray about it, because prayer can obtain what this boy needs. But I have no solution at this distance out. I have no solution. I see the poignancy of it all, and the danger. And that father is very feckless.
+Yeah. I the reason I groan is that I know so many cases of that. I know so many cases where they're laughed off or brushed off or told to go away or simply told us no, go to a psychiatrist. You know, and that's what has happened within the church organization of my Roman Catholic Church. If our friend who's speaking to us from El Paso, he should pray about it, because prayer can obtain what this boy needs. But I have no solution at this distance out. I have no solution. I see the poignancy of it all, and the danger. And that father is very feckless.
 
 [01:41:33] Art Bell:  
 Father, could you become a bishop?
@@ -2011,10 +2011,10 @@ Good morning to you, ma'am.
 First, before I ask you anything, I want to thank God that we have priests like you to give us information.
 
 [01:52:30] Malachi Martin:  
-Well, we
+I'm sorry to hear that.
 
 [01:52:32] Caller 7:  
-For the information that we're starving for our group. So because you speak the truth, and this is what we very seldom hear nowadays. Okay, my question, or and I have even written this to Cardinal O'Connor, New York. Could the tampering of the Latin traditional mass of the saints and the martyrs let all hell break loose? Now the reason I'm saying that's my first question, and the reason I'm putting that together with I read the Leo the Thirteenth when he had the heard the devil come from the tabernacle. Yes. And now I don't. I'm not trying to figure out God's time, but that was in 1887. It was, right, Father?
+Well, we, for the information that we're starving for our group. So because you speak the truth, and this is what we very seldom hear nowadays. Okay, my question, or and I have even written this to Cardinal O'Connor, New York. Could the tampering of the Latin traditional mass of the saints and the martyrs let all hell break loose? Now the reason I'm saying that's my first question, and the reason I'm putting that together with I read the Leo the Thirteenth when he had the heard the devil come from the tabernacle. Yes. And now I don't. I'm not trying to figure out God's time, but that was in 1887. It was, right, Father?
 
 [01:53:21] Malachi Martin:  
 It was.
