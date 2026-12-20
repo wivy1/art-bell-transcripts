@@ -608,7 +608,7 @@ And in South and Central America, I mean, those Egyptians really got around.
 Oh yeah, they said that what the cows that they used and all the food that they used that it was.
 
 [00:39:58] Art Bell:  
-You think the Mayans? You think the Mayans learned the art of pyramid building from the Egyptians, or I mean, how did that happen? I mean, it just wasn't the same world, sir.
+You think the Mayans learned the art of pyramid building from the Egyptians, or I mean, how did that happen? I mean, it just wasn't the same world, sir.
 
 [00:40:07] Caller 9 (Chuck):  
 Oh, I know that. I don't know how it was. Maybe they had the little flying fairies that ran around and told everybody how to do it.

@@ -1037,7 +1037,7 @@ Wow! This is a real wow. Everybody out there needs to go to my website, and afte
 Now it jumps out even more if you cant your head a little bit to the left.
 
 [00:40:22] Art Bell:  
-Richard, it had no problem. You know me. Yes, I do. If I can't see something, I'll very well. I'll say it right away, and this is almost too good, Richard. Are you sure you haven't been had?
+Richard, it had no problem. You know me. Yes, I do. If I can't see something, I'll say it right away, and this is almost too good, Richard. Are you sure you haven't been had?
 
 [00:40:35] Richard C. Hoagland:  
 No, because let me tell you how we did this, and it's the steps, it's the process, and we've got what three minutes till, maybe a minute till the end of this segment, right? About
@@ -1433,7 +1433,7 @@ Okay, let's see where we're at now. Yeah, there were. We were being goaded by fa
 Hold it, one at a time, Keith.
 
 [00:57:56] Keith Laney:  
-Okay. I started processing these images. I went down to I went to the Kodak place and I downloaded their ENVI software and I asked them nicely, "Could I use it? You know, use their evaluation full version?" I told them what I was going to do with it, and they basically just granted me, you know, granted me the use of it.
+Okay. I started processing these images. I went to the Kodak place and I downloaded their ENVI software and I asked them nicely, "Could I use it? You know, use their evaluation full version?" I told them what I was going to do with it, and they basically just granted me, you know, granted me the use of it.
 
 [00:58:10] Art Bell:  
 Right.

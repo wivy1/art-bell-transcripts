@@ -943,7 +943,13 @@ Oh, yeah.
 Okay, there to visit, like a familiar, and it's like a spy.
 
 [01:17:27] Art Bell:  
-God knows, there's like remote viewing. Yes, yes, yes.
+God knows, there's-
+
+[01:17:28] Evelyn Paglini:  
+Like remote viewing?
+
+[01:17:29] Art Bell:  
+Yes, yes, yes.
 
 [01:17:31] Evelyn Paglini:  
 And therefore, you are seeing what practices they are doing, the type of rituals they are doing.

@@ -2757,10 +2757,10 @@ The result of which was
 How much would it cost to build a unit to power a house? And I gave the estimate of five million dollars research.
 
 [02:38:43] Art Bell:  
-Five million to develop a prototype. You mean that's basically it?
+Five million to develop a prototype, you mean?
 
 [02:38:48] John Hutchison:  
-Yes, Congressman Berkeley. I'll just say Berkeley and leave leave the last name out. He's a friend of mine who came personally here in '98 and wrote me a letter.
+That's basically it. Yes, Congressman Berkeley. I'll just say Berkeley and leave leave the last name out. He's a friend of mine who came personally here in '98 and wrote me a letter.
 
 [02:38:57] Art Bell:  
 Well, it's actually a hell of a good question. Can you can you believe then that given five million dollars, you could develop a unit that would power a house from, for lack of a better term, the ether?

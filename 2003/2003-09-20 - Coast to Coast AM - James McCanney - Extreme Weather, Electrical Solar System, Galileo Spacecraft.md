@@ -1426,7 +1426,7 @@ Hello.
 This is Mel in Denver.
 
 [02:12:24] Art Bell:  
-Denver, how you doing?
+Denver, how are you doing?
 
 [02:12:25] Caller 6 (Mel):  
 Hi. Welcome back, Art.

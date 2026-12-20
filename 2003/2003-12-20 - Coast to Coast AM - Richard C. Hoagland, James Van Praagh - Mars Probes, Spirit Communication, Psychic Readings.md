@@ -2516,7 +2516,7 @@ Art, did you say east?
 Ah, yes.
 
 [02:36:12] Caller 9 (Marnie):  
-Hi, James. Hi. Good to have you back.
+Hi, James. Hi. It's good to have you back.
 
 [02:36:14] Art Bell:  
 Thank you.
