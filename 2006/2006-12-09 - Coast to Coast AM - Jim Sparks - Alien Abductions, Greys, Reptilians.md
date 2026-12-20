@@ -1098,10 +1098,10 @@ Well, they got another plan for them too.
 Oh.
 
 [02:34:24] Jim Sparks:  
-Which is and you and and there's others who've who've who've mentioned this and I think tried to do it, which is well. I probably should tell you how it went in sequence if you'd like like to hear it with them because it'll.
+Which is and you and and there's others who've who've who've mentioned this and I think tried to do it, which is well. I probably should tell you how it went in sequence if you'd like like to hear it with them because it'll answer.
 
 [02:34:35] Art Bell:  
-I would yes.
+I would, yes.
 
 [02:34:36] Jim Sparks:  
 I had a few months after that, what I call earth-shattering change, and and interaction with them. I was pulled another time, and this was the first time I ever laid eyes on. And there was other types of reptilians. I never got to those species too. If you remind me later, there's time because there's others that look like kind of like snakes or snake-like, thin faces and stuff. They're the ones that are cynical, cynical sense of humor, so to speak. But yeah, these things have personalities and emotions, other than the greys, which don't at all. They're just business. But I had gotten pulled, and the whole technology that they used to pull me. When I say pull me, I means you know the abduction to get you from the technology to get you from point A to point B. Yes, yes. Was much more gentle, meaning that I heard the whirling, whipping sound, but it was slower in RPM. It was gentler inside my head. I felt the acceleration, but the acceleration wasn't to the point of. I later think that the beginning stages of that acceleration would be like normal G-force, and you blackout, and not realizing I didn't know anything about stuff like that. But now that I've seen things, I think that's the beginning part of it. You black out, and then man, you're really zipped fast. But the G forces were slower, more gentler, and I did black out. But there was something that happened that had never happened before. So now that I can say these things were flowering experiences, I actually regained consciousness prior to getting front to point B, which I was approximately a few hundred yards in a high in the sky, and I looked down to what looked like a field. It's the strangest place to pull somebody and then meet.

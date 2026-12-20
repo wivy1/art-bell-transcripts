@@ -742,7 +742,7 @@ Ah, not the god of any particular religion. All right. Is there any reasoning be
 Well, they kind of reached it because they said, well, there must be something because we've no answer for how it all began, and many of them already had their own perception that there was a kind of universal mind anyway, and so you know the feeling came back from most of them is that the name God needs changing to something else, but they certainly didn't see God as being you know a bearded guy on a cloud,
 
 [01:24:41] Art Bell:  
-Bearded guy on a cloud. Well, maybe not, but they came up with the conclusion that there is a creator. A creator - is that the way to put it?
+A bearded guy on a cloud? Well, maybe not, but they came up with the conclusion that there is a creator. A creator - is that the way to put it?
 
 [01:24:51] Philip Gardiner:  
 Well, or an intelligence, yeah. But I mean, you know, some their answer was that something must have created it.
