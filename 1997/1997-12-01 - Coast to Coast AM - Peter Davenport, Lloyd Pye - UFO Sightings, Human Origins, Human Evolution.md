@@ -140,7 +140,7 @@ Oh my! So, all right, Peter, hold on. We're at the bottom of the hour. When we c
 Okay.
 
 [00:21:19] Art Bell:  
-All right, Peter Davenport, keeping us up on the latest. Chicago, Kansas City, and how's your compass tonight? Still pointing north? Morning, everybody. This is Coast to Coast
+All right, Peter Davenport, keeping us up on the latest. Chicago, Kansas City, and how's your compass tonight? Still pointing north? Morning, everybody. This is Coast to Coast AM.
 
 [00:21:58] Ross Mitchell (recording):  
 To talk with Art Bell from west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, dial 1-800-618-8255. That's 1-800-618-8255. Now again, here's Art.

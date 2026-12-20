@@ -151,7 +151,7 @@ Yes, like it was very odd. I couldn't believe it. And then when it got to the ce
 Then around three o'clock in the afternoon on September 3rd, farmer David Robertson was swathing his brother-in-law's wheat field near Neilburg, Saskatchewan, when he came upon not just one circle, but eleven circles.
 
 [00:21:45] Art Bell:  
-Oh, and that's exactly where we're going to pick up when we come back. It is the bottom of the hour, and I've put up a diagram that Linda was kind enough to send. I quickly scanned it and sent it to Keith. It's on the website now by Linda's name. I'm Art Bell, and this is Coast to Coast.
+Oh, and that's exactly where we're going to pick up when we come back. It is the bottom of the hour, and I've put up a diagram that Linda was kind enough to send. I quickly scanned it and sent it to Keith. It's on the website now by Linda's name. I'm Art Bell, and this is Coast to Coast AM.
 
 [00:23:05] Ross Mitchell (recording):  
 First-time callers may reach Art Bell in the Kingdom of Nye at 1-775-727-1222. This is Coast to Coast AM with Art Bell.
