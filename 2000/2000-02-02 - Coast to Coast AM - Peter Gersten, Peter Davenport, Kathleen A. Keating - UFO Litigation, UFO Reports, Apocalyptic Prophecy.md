@@ -2287,7 +2287,7 @@ Oh yeah,
 Craft that are absolutely, completely undeniable. Aircraft captains of large 747s have come on my program. Police officers, people of all kinds of high positions, have come on and told what they have seen. And you don't believe? I mean, when you look up in the night sky, in all of creation, if you want to think of it that way, it's reasonable, even probable, that there are others. Why could these not be others? Why are they, of necessity, evil?
 
 [02:19:20] Kathleen A. Keating:  
-I think their very nature appeals to people as being evil. When when they when they see them or have interaction with them, people don't get a good sense from them. And I think that has spread and permeated into the sense that oh, they must be demons. I mentioned earlier that theologians believe they're demons, and that these spaceships are part of an illusion to keep us from the history of creation, that God stepped into civilization and created Adam and Eve. You're going to see a lot of debunking of creation,
+I think their very nature appeals to people as being evil. When when they when they see them or have interaction with them, people don't get a good sense from them. And I think that that has spread and permeated into the sense that oh, they must be demons. I mentioned earlier that theologians believe they're demons, and that these spaceships are part of an illusion to keep us from the history of creation, that God stepped into civilization and created Adam and Eve. You're going to see a lot of debunking of creation,
 
 [02:19:52] Kathleen A. Keating:  
 That that perhaps life started on another planet and we were deposited here.

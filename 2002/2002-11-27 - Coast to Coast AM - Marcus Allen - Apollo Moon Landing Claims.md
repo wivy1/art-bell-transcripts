@@ -2011,7 +2011,7 @@ It went into low Earth orbit, which we now happened. It goes into low Earth orbi
 Didn't go to the moon. Stayed in low Earth orbit.
 
 [02:07:31] Marcus Allen:  
-Stays in low Earth orbit, and the astronauts are in there. We know that isn't a big deal nowadays. The space shuttle does this regularly. The space station is up there doing it regularly.
+Stays in low Earth orbit, and the astronauts are in there. We know that that isn't a big deal nowadays. The space shuttle does this regularly. The space station is up there doing it regularly.
 
 [02:07:40] Art Bell:  
 Yes.

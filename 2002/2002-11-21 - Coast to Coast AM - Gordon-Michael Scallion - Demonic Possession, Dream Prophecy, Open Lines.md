@@ -944,7 +944,7 @@ I felt when I hit it, I felt the shock. But you know, you and I both work electr
 That's right.
 
 [01:59:25] Gordon-Michael Scallion:  
-So I felt that shock, and I, you know, and I was thrown back. Saw stars, you know, that kind of you squeeze your eyes really closed. And even though the lights were out, I could see streams of light that seemed to be flowing into him, versus something that's flowing out of him. And I'm assuming that was other spiritual forces that were coming into to a system. You know, once the negativity was out, it made room for you know malevolent forces to come in.
+So I felt that shock, and I, you know, and I was thrown back. Saw stars, you know, that kind of you squeeze your eyes really closed. And even though the lights were out, I could see streams of light that seemed to be flowing into him, versus something that's flowing out of him. And I'm assuming that that was other spiritual forces that were coming into the system. You know, once the negativity was out, it made room for you know malevolent forces to come in.
 
 [01:59:58] Art Bell:  
 I'm curious how did it then turn out? I mean, was that thing then gone from that locality?

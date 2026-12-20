@@ -1855,7 +1855,7 @@ Right.
 And five of them were darker color, and one was a lighter color, and it really shocked me. I guess it did. You know, about six months, and I saw more than once I saw strange things, and-
 
 [01:51:45] Art Bell:  
-All right, six at once, Rob. What's the likelihood that would be a family? I hear that these creatures, you know, a lot of people, a lot of the Bigfoot people I've interviewed have said that they're family oriented, really family oriented.
+All right, six at once, Rob. What's the likelihood that that would be a family? I hear that these creatures, you know, a lot of people, a lot of the Bigfoot people I've interviewed have said that they're family oriented, really family oriented.
 
 [01:52:03] Rob Riggs:  
 I talked. I was on doing a radio show down in Beaumont, Texas, and a lady called from Port Arthur, which is near there, and said when she was a child, I used to go out swimming in the bayou near Port Arthur, and they went out to go swimming one day and they saw a an adult and a child, you know, a smaller Bigfoot.
