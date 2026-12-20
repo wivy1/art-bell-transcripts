@@ -1153,7 +1153,7 @@ But no, there isn't anything negative about it. But it does change you forever b
 Well, that could conceivably be negative, right? A change forever. Who knows what kind of change? I mean, knowing some of the things, for example, that you know, Ed, it seems to me could lead to God. It could lead to deep depression. It could lead all kinds of things.
 
 [02:03:18] Edward A. Dames:  
-It could. It could. I mean, for me though, I mean, there's a lot of joy in what in my work. I wouldn't stuck with it for 25 years because I'm not easily entertained. Even though I'm blonde, I yes, there's some things that I wish I would not have seen. I agree.
+It could. It could. I mean, for me though, I mean, there's a lot of joy in what in my work. I wouldn't have stuck with it for 25 years because I'm not easily entertained. Even though I'm blonde, I yes, there's some things that I wish I would not have seen. I agree.
 
 [02:03:40] Art Bell:  
 Okay, well there you are, and couldn't those things? Couldn't they lead to a person becoming depressed? I mean, a lot of, after all, Ed, a lot of what you talk about is very depressing. A lot of what's actually happening right now is very depressing.
@@ -1378,7 +1378,7 @@ No. Okay. Well, I'll go somewhere else then, because I was doing something with 
 I don't concur exactly because I don't know the details. I know at least one structure, at least one structure that we that my team knows that a three-sided pyramid that is man made. It's an artificial structure that's there, the race. There were three major races that lived on the planet that we're aware of. I it does not look like they're the ones under the planet right now. Although, that's difficult to ascertain. We know there are machines, sentient machines that are moving below the planet and sometimes on the surface, but we don't know what the life forms are down there. Are they the remnants of that civilization that are in hibernation? We just don't know.
 
 [02:22:14] Art Bell:  
-Okay, well I'll say this for you: You never deviate from what you say. All the way to London, England, on the international line, Nicholas? You're on the air with Major Ed Dames.
+Okay, well I'll say this for you, Ed. You never deviate from what you say. All the way to London, England, on the international line, Nicholas? You're on the air with Major Ed Dames.
 
 [02:22:25] Caller 22 (Nicholas):  
 Hi, Art. Thanks for taking my call again. I've got quite a brief question ready for Mister Dames. Now, back in 1992, I was lying in bed one morning, and the whole of the bed and the whole of my body started to vibrate in a particularly fast manner. It was quite remarkable, and I then heard an Amer and it was an American accent. You won't convince me otherwise. Say, we're getting interference. Moments later, the whole experience stopped. My question for you, Mr. Dames, is this: Have or has the U.S. military ever experimented with a kind of real-time conscious remote viewing, as opposed to the remote viewing that I understand you talk about?

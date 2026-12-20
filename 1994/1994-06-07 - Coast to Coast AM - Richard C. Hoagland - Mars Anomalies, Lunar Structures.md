@@ -2829,7 +2829,7 @@ Okay.
 All right.
 
 [02:23:20] Richard C. Hoagland:  
-You had some questions. I think there were faxes in that were kind of intriguing.
+You had some questions, I think, that were faxed in that were kind of intriguing.
 
 [02:23:23] Art Bell:  
 Well, yes.

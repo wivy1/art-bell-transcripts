@@ -2984,10 +2984,10 @@ Well, you're going to have to get into that phone and mean business because you'
 I'm calling in from Seattle.
 
 [02:51:23] Art Bell:  
-Well, you're still not too loud.
+Well, you're still not too loud. Yell at me.
 
 [02:51:25] Caller 30:  
-Yell at me. Okay, I'll yell at you. Say, I'm calling from Seattle. Yeah. Can you hear me?
+Okay, I'll yell at you. Say, I'm calling from Seattle. Yeah. Can you hear me?
 
 [02:51:31] Art Bell:  
 Yes, I hear you.

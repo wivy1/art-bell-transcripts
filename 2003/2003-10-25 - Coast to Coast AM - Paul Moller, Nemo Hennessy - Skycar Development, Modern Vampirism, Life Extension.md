@@ -1025,7 +1025,7 @@ Yeah. Of course, that's inherent that that'll have to come about at some point i
 Somewhere up the road there.
 
 [01:38:02] Paul Moller:  
-So you're going to see a world where you have, as we do right now, have preventive maintenance where the vehicle itself will shut off and not operate, will not be able to take off if any of the required maintenance items is not has not been taken care of. It's all part of the need to provide the reliability and safety that people are going to demand in the future.
+So you're going to see a world where you have, as we do right now, have preventive maintenance where the vehicle itself will shut off and not operate, will not be able to take off if any of the required maintenance items has not been taken care of. It's all part of the need to provide the reliability and safety that people are going to demand in the future.
 
 [01:38:22] Art Bell:  
 As a matter of interest, Doctor, how much maintenance is going to be? I mean, we all know we have to take our cars down, get oil, and get the filters changed, and you know, tires taken care of, and so on and so on. What about the Skycar maintenance wise?

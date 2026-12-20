@@ -3011,7 +3011,7 @@ How you doing? This is Darren. I'm trying to.
 Darren, turn your radio off.
 
 [03:08:41] Caller 42 (Darren):  
-Okay. Darren calling from Rio.
+Okay. Darren calling from Reno.
 
 [03:08:43] Art Bell:  
 Yes.

@@ -788,7 +788,13 @@ James, and an hour is a very short time, and it's gone. It's gone. It's not enou
 Well, let's go a little further.
 
 [01:17:41] Art Bell:  
-All right, I'll stay with it. Good, good, because you brought up just a wonderful example. Stay right there, James Redfield, author of the Celestine Prophecy and much more, is my guest, and I guess we prevailed upon him. He'll be right back, as will we.
+All right.
+
+[01:17:42] James Redfield:  
+I'll stay with it.
+
+[01:17:43] Art Bell:  
+Good, good, because you brought up just a wonderful example. Stay right there, James Redfield, author of the Celestine Prophecy and much more, is my guest, and I guess we prevailed upon him. He'll be right back, as will we.
 
 [01:18:01] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye from east of the Rockies, dial 1-800-825-5033. 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico. 1-800-618-8255. 1-800-618-8255. Now again, here's Art Bell.
@@ -1886,7 +1892,7 @@ That is so true, and I just the C. Crane people, they're so good to deal with.
 Well, thank you very much, and I-you know why? I'll tell you why. Because it is a company dedicated to selling the best, and they have never left that original business principle to sell the best, either the best for the money or the best period, both categories. And they still adhere very, very, very stringently to that, and they're a good company to deal with. East of the Rockies, you're on the air. Hi.
 
 [02:36:40] Caller 20:  
-Hey, good evening, Art. How you doing?
+Hey, good evening, Art. How are you doing?
 
 [02:36:42] Art Bell:  
 I'm fine. Where are you?

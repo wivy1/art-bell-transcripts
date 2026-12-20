@@ -1910,10 +1910,10 @@ I think it's a grand experience.
 And you know, do this for do this as you go to bed tonight. You can visualize all these different things. Make a game out of it. Make it a fun game. Enjoy doing it. Think of how many things can you think of. Six things? Can you think of ten different ways to visualize? How about a thermometer? Imagine a thermometer on the side of someone's house in Florida, and the temperature on the thermometer is going down as the cool rain hits. You see what I'm saying?
 
 [02:13:42] Art Bell:  
-Oh, I see precisely what you're saying. And let's do this.
+Oh, I see precisely what you're saying.
 
 [02:13:45] Neil Slade:  
-Let's not stop after tomorrow. If it hasn't, if they, let's just keep going for a day or two days. And what you can do is you can go to any one of the. There's lots of satellite pictures up on the internet.
+And let's do this. Let's not stop after tomorrow. If it hasn't, if they, let's just keep going for a day or two days. And what you can do is you can go to any one of the. There's lots of satellite pictures up on the internet.
 
 [02:13:58] Art Bell:  
 Oh yeah.

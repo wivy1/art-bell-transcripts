@@ -231,7 +231,7 @@ But my point here is that you can't predict earthquakes scientifically. Now, psy
 No, oh no, it certainly is not. There's no question about it. Those are just quakes that occurred today.
 
 [00:25:43] Bruce Goldberg:  
-Right, but what I'm saying is that people feel that the so-called big one. You know, they they had a member on the local news here, just in Los Angeles, about a week or so, ten days ago. They interviewed a Caltech scientist, seismologist, and he said, well, you know, there's so much pressure built up, we haven't really had a big earthquake, the big one for like since 1810 or some crazy figure. So he says we're really due for one. He says, well, when's it going to be? He says, well, it could be tomorrow or in 75 years.
+Right, but what I'm saying is that people feel that the so-called big one. You know, they had, I remember on the local news here, just in Los Angeles, about a week or so, ten days ago. They interviewed a Caltech scientist, seismologist, and he said, well, you know, there's so much pressure built up, we haven't really had a big earthquake, the big one for like since 1810 or some crazy figure. So he says we're really due for one. He says, well, when's it going to be? He says, well, it could be tomorrow or in 75 years.
 
 [00:26:05] Art Bell:  
 That's right. Well, actually, I think they narrowed down to the next 30 years. Could be tomorrow or within the next 30 years, but science is out there also warning right now of a big earthquake? So you're right. You're running against the trend, but that's fine. I hope you're right.

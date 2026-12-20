@@ -263,7 +263,7 @@ I've had a feeling, a sense that something musical will unite the people of many
 Really?
 
 [00:24:36] Caller 6 (Mark):  
-Yeah, it could be something as simple as a an update of " We Are the World," which 22 years ago brought a lot of people together to feed the hungry, raising the stakes just a bit, it could be interstellar sound waves, some kind of musical notes that gives us collective reason to believe that there's life beyond Earth, and gives us all a cause to unite, if only for a moment, to realize that we get along better together than warring with one another.
+Yeah, it could be something as simple as a an update of " We Are the World," which 22 years ago brought a lot of people together to feed the hungry. Or, raising the stakes just a bit, it could be interstellar sound waves, some kind of musical notes that gives us collective reason to believe that there's life beyond Earth, and gives us all a cause to unite, if only for a moment, to realize that we get along better together than warring with one another.
 
 [00:25:05] Art Bell:  
 Well, music could well be the way we communicate with an ET life form of some, you know, it's universal.

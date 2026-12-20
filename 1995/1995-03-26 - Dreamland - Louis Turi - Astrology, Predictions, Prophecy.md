@@ -125,7 +125,7 @@ Yes, sir.
 [00:09:48] Louis Turi:  
 And those guys tonight are watching the dates of the earthquake that I gave about three weeks ago, including the March 20th. We had an earthquake in Tokyo. I gave the exact date. So giving earthquake prediction is great, but when you hit it on the day, this is where it really comes interesting as far as predictive astrology is concerned.
 
-So I'm going to ask again your people, your listeners, to make notes of those dates and please keep an eye because on those dates the energy that comes down to us will be pretty nasty and will transform either into an earthquake, disturbing weather, and it could all the way hurt Earth for the next three months. But I'm going to give you the maximum energy coming down, and I want you to remember if I give you, for example, April 2nd, the day before or the day after, the energy will be waning. But the second is the day, like tonight. The earthquake we had, the newsletter that I sent all over the place here, yes, has the date tonight. So April-
+So I'm going to ask again your people, your listeners, to make notes of those dates and please keep an eye because on those dates the energy that comes down to us will be pretty nasty and will transform either into an earthquake, disturbing weather, and it could all the way hurt us for the next three months. But I'm going to give you the maximum energy coming down, and I want you to remember if I give you, for example, April 2nd, the day before or the day after, the energy will be waning. But the second is the day, like tonight. The earthquake we had, the newsletter that I sent all over the place here, yes, has the date tonight. So April-
 
 [00:10:43] Art Bell:  
 Wait a minute. Wait a minute. You're telling us that you hit the earthquake that, that was just reported?
@@ -760,7 +760,7 @@ Well, I think it would bother me too. I would hate to go the wrong direction.
 Oh, that's right.
 
 [00:46:12] Louis Turi:  
-See that? It's just common sense, though. I mean, you're talking about light and light. If you work for happiness, if you work for kids, if you work for life and light, you'll be a happy guy.
+See that? It's just common sense, though. I mean, you're talking about light and life. If you work for happiness, if you work for kids, if you work for life and light, you'll be a happy guy.
 
 Now, if you work in a hospital or in a mortuary, trust me, you're going to feel sad. So you want to go where your instincts or your feelings are pushing you, obviously towards the light. If you happen to be there sometime, remember that.
 

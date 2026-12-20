@@ -321,7 +321,7 @@ Well, that was an interim confidentiality clause. Art, I was actually, I actuall
 Well, I'm not sure we want to. It's very complicated, Maurice. It would go over a lot of heads out there, and some of it goes over mine. Now, I'm going to tell you in a sentence or two what I know about gravity. Gravity seems to be related to the mass of an object or planet or whatever. In other words, gravity is a function of mass. Now, if that is not true, or you understand something else to be true, explain it in a way that I and others can understand.
 
 [00:42:56] Maurice Cotterell:  
-It's very quite straightforward, really. It's just high school stuff. Isaac Newton noticed around about 1660 that the presence of the moon affected the level of the tides in the ocean, and so he suggested that the moon must have some sort of a force which is pulling on the ocean.
+It's very quite straightforward, Art, really. It's just high school stuff. Isaac Newton noticed around about 1660 that the presence of the moon affected the level of the tides in the ocean, and so he suggested that the moon must have some sort of a force which is pulling on the ocean.
 
 [00:43:16] Art Bell:  
 Right.

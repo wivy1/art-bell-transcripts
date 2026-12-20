@@ -1295,7 +1295,7 @@ Okay. Well, in Nostradamus, he predicts that there will be three antichrists. Ok
 What do you mean, obviously? I know Hitler will be named, no doubt, as one, right?
 
 [02:58:13] Caller 4 (Matt):  
-Well, hindsight being 20/20, not Napoleon is considered the first. The third one, considered by most people who study Nostradamus, think that the third one's name is an anagram: Mabus, spelled M-A-B-U-S.
+Well, hindsight being 20/20, Napoleon is considered the first. The third one, considered by most people who study Nostradamus, think that the third one's name is an anagram: Mabus, spelled M-A-B-U-S.
 
 [02:58:31] Art Bell:  
 Yes.

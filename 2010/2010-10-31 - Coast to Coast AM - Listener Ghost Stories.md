@@ -235,7 +235,7 @@ Yep. And so my story is: in 2007, I was six, and I had to stay home from school,
 Right.
 
 [00:29:25] Caller 4 (Lily):  
-And so I was on her bed, and there's this hall between her office and her bedroom, and I was, and then at the end of the hall, there's this bathroom, and I see this man. He was kind of transparent, and I'm like, "What the heck? Who's in the house?" So I'm like, I just come up with the reason, and I saw these really, really old-looking buckle shoes. I'm like, "Hey, that man's probably dead, and he's a ghost" because I'm not sure but I just thought about it. So,
+And so I was on her bed, and there's this hall between her office and her bedroom, and I was, and then at the end of the hall, there's this bathroom, and I see this man. He was kind of transparent, and I'm like, "What the heck? Who's in the house?" So I'm like, I just come up with the reason, and I saw these really, really old-looking buckle shoes. I'm like, "Hey, that man's probably dead, and he's a ghost" because I'm not sure why, but I just thought about it. So,
 
 [00:30:01] Art Bell:  
 Well, if he's kind of transparent, that's a big hint right there.

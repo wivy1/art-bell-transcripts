@@ -430,7 +430,7 @@ Well, I'm going to tell you right now that most of the people who are going to g
 Yeah, these are just cropped images that we've thrown up there to show the object. Yes,
 
 [00:52:59] Kris Sherwood:  
-There are MPEGs on our website. We have MPEGs. People go to the reports on our site. Many of these are on there in the form of MPEGs where they
+There are MPEGs on our website. We have MPEGs. If people go to the reports on our site, many of these are on there in the form of MPEGs where they
 
 [00:53:07] Ed Sherwood:  
 Can see moving. If you go to the news page on our website, `CropCircleAnswers.com`, or go to the Ed and Kris Sherwood UFO Sightings page and click on some of the images. Instead of seeing the one thumbnail that you will see on the page that you have linked, you may see the whole report and you'll see more images. And also, as Kris has mentioned, there are we have posted some MPEGs so you can get more of an idea. But we are very unfunded here, and we are also you know we could do better with better equipment. But I ask the audience that's looking at the pictures to have an open mind, to follow the links, to look at the pages on our website where we give more information. And you know, if they're interested, digest that because yes, these images aren't crystal clear. They these objects were very close, but not close enough to give you that much detail. But if you watch the footage, some of the pieces we've got are very, very compelling. At least as compelling as some of the best out there.
