@@ -669,10 +669,10 @@ Well, my guess is exactly that. I consider that to be either a surface luminatio
 Second photograph.
 
 [01:12:03] Glenn Steckling:  
-Second photograph.
+Second photograph. I'm looking at a photograph here.
 
 [01:12:04] Art Bell:  
-I'm looking at a photograph here. Materials being moved from small crater and pouring into larger crater below.
+Materials being moved from small crater and pouring into larger crater below.
 
 [01:12:10] Glenn Steckling:  
 That's correct. There are actually two shots of this. The one in the book is actually a much closer up. But if you look in this central crater here, the larger one that's at about twelve o'clock and halfway up the photo.
