@@ -560,7 +560,7 @@ Well, when she gets out this way, you know, she lives three thousand miles away.
 Well, start nagging her.
 
 [00:39:27] Art Bell:  
-All right. All right. Thank you, dear. There's a half hour change in Newfoundland. They're on the half hour mark. I used to laugh about that. People would call and tell me they were in a place where it wasn't eleven o'clock. It was eleven thirty. It'd be eleven o'clock here, and they'd say it's be, or two thirty, or any half hour mark can't be. But it is true there are such time zones west of the Rockies. You're on the air.
+All right. All right. Thank you, dear. There's a half hour change in Newfoundland. They're on the half hour mark. I used to laugh about that. People would call and tell me they were in a place where it wasn't eleven o'clock. It was eleven thirty. It'd be eleven o'clock here, and they'd say it's eleven thirty. Can't be. Or two thirty, or any half hour mark. Can't be. But it is true there are such time zones west of the Rockies. You're on the air.
 
 [00:39:54] Caller 12 (John):  
 Hey Art. Hey. This is John from Sacramento listening to you on KSTE 650 AM. Dreamland's great. Your book is great.
@@ -632,7 +632,7 @@ All right. Thank you, my friend. Right. Take care. The day the animals attacked 
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. Now, here again is Art Bell.
 
 [00:44:10] Art Bell:  
-Once again, here I am coming up in a moment, four time zones to the east of us. Stanton Friedman, nuclear physicist, and victim of a UPN television show that interviewed him, I think, and then sort of took his comments and simply interspersed them in a program he never got to see. We'll talk to him about that.                 Three guys from Houston, right? Aren't we heard there was an AP report that you were mentioned in the Lewinsky tapes? Is there any truth to this? No, none that I'm aware of. I have never known Monica, met Monica, nor the president, so there'd be no reason for my name to be mentioned. But this is how these kinds of things get started. Move east, way east, to actually. Where are you located, Stan?
+Once again, here I am coming up in a moment, four time zones to the east of us. Stanton Friedman, nuclear physicist, and victim of a UPN television show that interviewed him, I think, and then sort of took his comments and simply interspersed them in a program he never got to see. We'll talk to him about that.                 Three guys from Houston, right? Aren't we heard there was an AP report that you were mentioned in the Lewinsky tapes? Is there any truth to this? No, none that I'm aware of. I have never known Monica, met Monica, nor the president, so there'd be no reason for my name to be mentioned. But this is how these kinds of things get started. Now, let us move east, way east, to actually. Where are you located, Stan?
 
 [00:47:22] Stanton Friedman:  
 Fredericton, New Brunswick, Canada, seventy-three miles east of the beautiful border town of Houlton, Maine.
@@ -761,7 +761,7 @@ Well, you know, it was a mixed reaction. The show was so corny, the video stuff.
 Used a lot of you, yes,
 
 [00:59:50] Stanton Friedman:  
-Yeah, and I'm told, although I didn't see it, that they used me in their ads. The preceding week, there was my you know, as my literary agent once said, "Oh yeah, people recognize you, Stan, mad scientist with the raised eyebrows."
+Yeah, and I'm told, although I didn't see it, that they used me in their ads. The preceding week, there was my face. And, you know, as my literary agent once said, "Oh yeah, people recognize you, Stan, mad scientist with the raised eyebrows."
 
 [01:00:08] Art Bell:  
 By the way, this show is going to air again.
@@ -1355,7 +1355,7 @@ We talk with Art Bell in the Kingdom of Nye from outside the U.S. First, dial yo
 It is.             Stanton Friedman once again. I just got a message that we were interrupted by KSFO San Francisco by the National Weather Service flood watches in Pajaro Valley Salinas River near Spreckels and Bradley all Central Coast mudslide warnings. It's getting bad out here, Stan.
 
 [02:11:07] Stanton Friedman:  
-Well, yeah, you know, not relevant to what you just said. But I was musing during there that we have this media frenzy about the possible activities of the president and a young lady, and enormous amounts of energy, tens of pages in Newsweek and all over the place. Television is consumed with it.
+Well, yeah, you know, not relevant to what you just said. But I was musing during the break there that we have this media frenzy about the possible activities of the president and a young lady, and enormous amounts of energy, tens of pages in Newsweek and all over the place. Television is consumed with it.
 
 [02:11:30] Art Bell:  
 Yep.
@@ -1541,7 +1541,7 @@ Well, it depends on how you define it. Yeah, in quotes, physics. If you get clos
 Really? You're the first person. Finally, I loved Contact.
 
 [02:31:20] Stanton Friedman:  
-Well, I read the book, and I was didn't like the book. There were too many potshots at UFOs in it. Typical Carl Sagan. But I really enjoyed it, and I was surprised. I didn't anticipate that. I, you know, it was one of those things I had to do because everybody would be asking me about, and I loved it. And so my daughter liked it too, as a matter of fact. So, what the heck? To each his own, I guess. But yeah, time travel. You know, it's not something you and I are going to be doing. Art within our lifespans, I don't believe. Effect of that, and certainly will cut the time to go large distances down. But you know, one of the things that bugs me is how the noisy negativists, as I call them, start talking about interstellar travel without really thinking about it. They'll talk about, look, how long it's going to take to get to galaxy. Frankly, I don't care about the next galaxy. I like the local neighborhood. Next galaxy is a million light years away. How about the thousand stars within fifty-four light years of here? You know, different kind of problem. In other words, it's at nine hundred speed light, just to pull a number out to go thirty-seven light years. The distance to Zeta One and Zeta Two Reticuli, the stars that come out of the Betty Hill star map, another good abduction case. But at 99.99 percent of the speed of light, you can go thirty-seven light years. Six months, pilot time. Now we've had astronauts. Others have had astronauts in space for longer than six months, you know, not such a big deal. So that sort of puts a lot of neighborhood within reach, doesn't it?
+Well, I read the book, and I was didn't like the book. There were too many potshots at UFOs in it. Typical Carl Sagan. But I really enjoyed it, and I was surprised. I didn't anticipate that. I, you know, it was one of those things I had to do because everybody would be asking me about, and I loved it. And so my daughter liked it too, as a matter of fact. So, what the heck? To each his own, I guess. But yeah, time travel. You know, it's not something you and I are going to be doing. Art within our lifespans, I don't believe. Effect of that, and certainly will cut the time to go large distances down. But you know, one of the things that bugs me is how the noisy negativists, as I call them, start talking about interstellar travel without really thinking about it. They'll talk about, look, how long it's going to take to get to the next galaxy. Frankly, I don't care about the next galaxy. I like the local neighborhood. Next galaxy is a million light years away. How about the thousand stars within fifty-four light years of here? You know, different kind of problem. In other words, it's at nine hundred speed light, just to pull a number out to go thirty-seven light years. The distance to Zeta One and Zeta Two Reticuli, the stars that come out of the Betty Hill star map, another good abduction case. But at 99.99 percent of the speed of light, you can go thirty-seven light years. Six months, pilot time. Now we've had astronauts. Others have had astronauts in space for longer than six months, you know, not such a big deal. So that sort of puts a lot of neighborhood within reach, doesn't it?
 
 [02:33:06] Art Bell:  
 It does. It has been said then, though, that if time travel is possible, where are the time travelers?
@@ -1985,7 +1985,7 @@ Well, the two money things were one what I just talked about that he challenged 
 Lots and lots
 
 [03:12:00] Stanton Friedman:  
-And it's one of those frustrating experiences. I consider Phil one of the top propagandists of the second half of the century because not only was he successful in keeping the press away from the subject, after all, he works for Aviation Week, and you know if there was anything going on, they would know about it. It's kind of the attitude, but through his work with CSICOP, the self anointed Committee for the Scientific Investigation of Claims of the Paranormal, he kept other scientists away. Carl Sagan didn't do any research on UFOs; he depended on Phil. So his impact has been much greater than he's given credit for. I may not approve, but I have to admit that he's had a powerful impact. All right, good writer.
+And it's one of those frustrating experiences. I consider Phil one of the top propagandists of the second half of the century because not only was he successful in keeping the press away from the subject, after all, he works for Aviation Week, and you know if there was anything going on, they would know about it. It's kind of the attitude, but through his work with CSICOP, the self anointed Committee for the Scientific Investigation of Claims of the Paranormal, he kept a lot of scientists away. Carl Sagan didn't do any research on UFOs; he depended on Phil. So his impact has been much greater than he's given credit for. I may not approve, but I have to admit that he's had a powerful impact. All right, good writer.
 
 [03:12:46] Art Bell:  
 Here's somebody who sounds like they're coming at you as one would come at Phil. It says, "Our it's simply one listener's opinion concerning Stan Friedman. If it doesn't have the word government stamped on it ain't true. But who the hell can believe the government these days? And he said so himself. What a perfect disinformationist this guy is!
