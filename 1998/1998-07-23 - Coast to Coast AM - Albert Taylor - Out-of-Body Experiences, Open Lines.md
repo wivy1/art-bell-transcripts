@@ -995,7 +995,13 @@ Right. Right when you're dropping off to sleep or just waking up.
 Well, I get the sensation of dropping.
 
 [01:24:07] Albert Taylor:  
-Yeah. Oh yeah. I've had that. Right. That's related to it.
+Yeah.
+
+[01:24:07] Art Bell:  
+Oh yeah. I've had that.
+
+[01:24:09] Albert Taylor:  
+Right. That's related to it.
 
 [01:24:11] Caller 11 (Dan):  
 Oh yes. Definitely. I kind of got sensation that's coming back into my body and it just kind of jerks.

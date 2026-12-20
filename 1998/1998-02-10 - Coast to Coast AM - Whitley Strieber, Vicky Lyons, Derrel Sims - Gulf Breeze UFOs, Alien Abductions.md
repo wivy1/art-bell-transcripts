@@ -304,8 +304,11 @@ I kind of wonder what would happen if eventually we did that and something lande
 [00:26:11] Vicky Lyons:  
 I think it would be thrilling.
 
-[00:26:13] Art Bell:  
-I hope it would. Well, it might be now. If you listen to Whitley's description of the behavior of some of the visitors, you might be careful what you wish for.
+[00:26:13] Whitley Strieber:  
+I hope it would.
+
+[00:26:14] Art Bell:  
+Well, it might be. Now, if you listen to Whitley's description of the behavior of some of the visitors, you might be careful what you wish for.
 
 [00:26:23] Vicky Lyons:  
 Yes, absolutely.
