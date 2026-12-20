@@ -817,10 +817,10 @@ Well, I believe that it's. I believe it's both. I believe that there is a conspi
 Yeah, and at what price? At what price would your life change?
 
 [01:09:33] Caller 11 (Scott):  
-Roughly $4 a gallon, I would say.
+Roughly $4 a gallon, I would say, vastly. I would have—
 
 [01:09:37] Art Bell:  
-Vastly, I would have a lot of commuting in this country.
+We do a lot of commuting in this country.
 
 [01:09:41] Caller 11 (Scott):  
 Yes, we do.
