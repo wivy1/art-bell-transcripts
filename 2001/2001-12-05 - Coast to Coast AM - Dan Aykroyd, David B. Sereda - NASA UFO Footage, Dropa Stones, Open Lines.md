@@ -805,10 +805,10 @@ I know.
 Signed by Steve Allen.
 
 [01:07:25] Dan Aykroyd:  
-And you know that's good because when people ask me about the paranormal and supernatural, I say, well, it's really wonderful and it's entertaining and it's great and it's where inquiry ought to be going. But look at all the things that are happening in legitimate science in terms of genetics and electronics and healing and medicine and astrophysics, quantum physics, you know, particle physics. All of these are where the keys to the supernatural and paranormal are. So if you want to be in that for life, you know, go and be a you know, go and study quantum foam, and that'll give you start to give. There you are.
+And you know that's good because when people ask me about the paranormal and supernatural, I say, well, it's really wonderful and it's entertaining and it's great and it's where inquiry ought to be going. But look at all the things that are happening in legitimate science in terms of genetics and electronics and healing and medicine and astrophysics, quantum physics, you know, particle physics. All of these are where the keys to the supernatural and paranormal are. So if you want to be in that for life, you know, go and be a you know, go and study quantum foam, and that'll give you start to give.
 
 [01:07:57] Art Bell:  
-My Snuffed Candle Award is up next to my FCC licenses, my Marconi Award nominations, all the important stuff. It's really important to me. I'm proud of it.
+There you are. My Snuffed Candle Award is up next to my FCC licenses, my Marconi Award nominations, all the important stuff. It's really important to me. I'm proud of it.
 
 [01:08:07] Dan Aykroyd:  
 Well, it's just maybe there's a threat there in terms of you know some of the conventional you know views and you know and that makes us recognize that there's that some of what we talk about is threatening. But really, it keeps us in check a little bit because you know we can get out there when we start to talk. You know about Jersey Devil and sure some spontaneous combustion, which I'm still sitting on the fence over. I'm not quite sure.

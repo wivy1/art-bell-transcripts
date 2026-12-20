@@ -1184,10 +1184,10 @@ Well, all right then. This would be a pretty good question, I guess. I guess it'
 Well, I think yeah. If there is a message behind crop circles, and even if there isn't, I think the best way to interpret them is in fact to think about that, because you're right. Crop circles make you think. They make people think. They make me think. And if you're looking at the phenomena, you're looking at the symbols. You're seeing that something is happening on a worldwide scale. There's one appearing basically every day in the last 25 to 30 years. Then it makes you think about who we are, what we're doing here, and how are we doing it. It makes you reconsider the important things in life. So if there is a message, I wouldn't be surprised if it is in fact connected to that, and that would be a good thing because obviously we need to do something, don't we?
 
 [02:17:40] Art Bell:  
-We indeed need to do something. The wildcard line, you're on the air with Professor Haselhoff. Hello. Hello.
+We indeed need to do something. The wildcard line, you're on the air with Professor Haselhoff. Hello.
 
 [02:17:48] Caller 8 (David):  
-This is David. I'm calling from Green Bay, Wisconsin.
+Hello. This is David. I'm calling from Green Bay, Wisconsin.
 
 [02:17:51] Art Bell:  
 Yes, sir.
