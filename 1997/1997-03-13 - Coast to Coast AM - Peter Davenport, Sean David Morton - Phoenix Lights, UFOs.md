@@ -756,11 +756,15 @@ I see. And then you've got a couple that I have not seen before, and so they're 
 Source. Yes. Same gentleman, and it's as I said, Randy was our original contact with with Adrain down in Miami. So we first flew down with with Randy to meet Adrain about, I guess it was May of last year. Mm-hmm. So that's probably originally how some of those photographs were released. And I'm not sure if Randy has a photograph or two on on his website or not.
 
 [01:27:38] Art Bell:  
-All right, everybody wants to. Here's what I want to cover, if I can. Earth changes. They are a coming. I call it the quickening. It is social, political, in every area of life, the the environment, the economy, socially, every area, politically, you name it, things are quickening. They're happening faster. They're more severe. They're more extreme. We're obviously headed for something, and a lot of people think it's going to be earth changes. And I know you've got prophecy regarding earth changes, and everybody wants timelines. They want to know what's going to happen and when. Yeah, yeah, yeah. Easy for them to say.
+All right, everybody wants to. Here's what I want to cover, if I can. Earth changes. They are a coming. I call it the quickening. It is social, political, in every area of life, the the environment, the economy, socially, every area, politically, you name it, things are quickening. They're happening faster. They're more severe. They're more extreme. We're obviously headed for something, and a lot of people think it's going to be earth changes. And I know you've got prophecy regarding earth changes, and everybody wants timelines. They want to know what's going to happen and when. Yeah, yeah.
 
 [01:28:22] Sean David Morton:  
+Yeah, easy for them to say.
+
+[01:28:24] Art Bell:  
 That's right.
 
+[01:28:25] Sean David Morton:  
 Well, one of the things that that I've been particularly good at is that, and one of the reasons why why I started printing the the Delphi Associates newsletter originally was so that I could have some printed form to show people that well here it is it's in black and white this is what I said and this is the process I've been on dozens of television shows here in Los Angeles I know from predicting months in advance the Northridge quake I actually predicted the exact epicenter and and magnitude of the quake I missed the exact date of the quake by less than ten days I said it was going to occur between December 25th and January 7th and it actually happened on the 17th and I literally had people calling me like threatening to kill me because I'd said that well you know because I put it out on my answering machine I'm saying look this thing is coming you guys have to be ready I'm feeling it I'm sick I'm it's running all the way up and down my back and. let's talk about some of the stuff that's going to go on.
 
 [01:29:18] Art Bell:  

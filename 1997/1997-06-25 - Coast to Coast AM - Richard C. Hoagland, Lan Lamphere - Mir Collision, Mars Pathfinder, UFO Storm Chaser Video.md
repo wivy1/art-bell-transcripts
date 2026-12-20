@@ -389,7 +389,7 @@ Yeah. It's what makes the headlines. So they took off down there to get it, and 
 Let me be clear. This was Memorial Day.
 
 [00:57:25] Lan Lamphere:  
-No, not Memorial Day. This was the Sunday, the 25th. All right. All right. Okay. This is when it was taken. Okay. This is when this was shot. This is like two weeks later. All right. I'm clear now. Okay. Anyway, he looks at me, and this white object appeared to be white at the time. Flash from right left, and it went into the hail core. I'm thinking, what in the world is this? And I said, well, rewind that, Mike. And he rewound it, and we looked at it about two more times. Well, right off the bat, I was offered a very large sum of money for this tape, and I declined. And I got up for personal reasons, I declined. I got up and I ejected the tape out of the TV, which was you know it's one of these VCR TV combination things.
+No, not Memorial Day. This was the Sunday, the 25th. All right. All right. Okay. This is when it was taken. Okay. This is when this was shot. This is like two weeks later. All right. I'm clear now. Okay. Anyway, he looks at me, and this white object, appeared to be white at the time, flashed from right to left, and it went into the hail core. I'm thinking, what in the world is this? And I said, well, rewind that, Mike. And he rewound it, and we looked at it about two more times. Well, right off the bat, I was offered a very large sum of money for this tape, and I declined. And I got up for personal reasons, I declined. I got up and I ejected the tape out of the TV, which was you know it's one of these VCR TV combination things.
 
 [00:58:13] Art Bell:  
 Sure.

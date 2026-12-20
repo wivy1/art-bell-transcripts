@@ -222,7 +222,7 @@ Know it's very sad. It's very sad to see of the loss of vision, and I think it w
 By then the peak interest had waned. There's so many things wrong with our country now, Doctor, that not having a goal, not having a vision, used to unify us as a country, and we just, you know, the biggest goal for most people now is to make it to Friday.
 
 [00:17:32] Dr. Brian O'Leary:  
-Absolutely, I couldn't agree with you more, and that's when I, you know, I started to get out of my box. When I was on the faculty, it was interesting. Introduction. You said facilities at Cornell, Princeton. I was actually in the faculty. I was a professor in each of those universities. But when I was at Princeton in 1979, I myself had a remote viewing experience. Oh, you heard the interview with Ingo Swann. It was most interesting, and it
+Absolutely, I couldn't agree with you more, and that's when I, you know, I started to get out of my box when I was on the faculty. It was interesting, your introduction. You said facilities at Cornell, Princeton. I was actually in the faculty. I was a professor in each of those universities. But when I was at Princeton in 1979, I myself had a remote viewing experience. Oh, you heard the interview with Ingo Swann. It was most interesting, and it
 
 [00:18:01] Dr. Brian O'Leary:  
 Just totally violated my paradigm at that time. Well, let's look. Where I was in the physics department of Princeton being a proper mainstream materialistic physicist.
