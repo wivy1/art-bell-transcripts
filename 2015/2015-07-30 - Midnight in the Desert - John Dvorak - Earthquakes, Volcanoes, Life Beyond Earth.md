@@ -115,7 +115,7 @@ Huh.
 And in terms of earthquakes, it's better to be on solid ground instead of very loose ground.
 
 [00:14:13] Art Bell:  
-Got it. All right. Now going for a second back to the movie. Then of course the rest of the movie happened, and there became an earthquake up and down San Andreas, virtually all the way. For all the moviegoer, and I know a lot of people saw this movie, is such a thing even possible, Doctor?
+Got it. All right. Now going for a second back to the movie. Then of course the rest of the movie happened, and there became an earthquake up and down San Andreas, virtually all the way. For all the moviegoers, and I know a lot of people saw this movie, is such a thing even possible, Doctor?
 
 [00:14:33] John Dvorak:  
 Yes.

@@ -348,7 +348,7 @@ Beautiful. Yeah.
 Understanding of how they could have been made by a bunch of guys with boards and chains.
 
 [00:37:19] Grant Cameron:  
-Yeah, the ones I saw some here in Canada in the late 1980s, and I was floored when I saw how these things were woven, how the wheat is all sort of woven together and stuff. So I was very impressed by it. But
+Yeah, the ones I saw, I saw some here in Canada in the late 1980s, and I was floored when I saw how these things were woven, how the wheat is all sort of woven together and stuff. So I was very impressed by it. But
 
 [00:37:32] Art Bell:  
 Oh, I'm so sorry. I didn't even ask. You're a tasty Canadian?

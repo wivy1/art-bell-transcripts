@@ -2194,7 +2194,7 @@ With the hummingbird avatar?
 Oh, yes. Well, I do have 5,000 friends on Facebook, but Joy, yes, I know you.
 
 [01:55:48] Caller 21 (Joy):  
-Yeah. Hi. The only problem I have with listening online is that I can't when I'm on the phone. I can't hear the show.
+Yeah. Hi. The only problem I have with listening online is that when I'm on the phone, I can't hear the show.
 
 [01:55:57] Art Bell:  
 When you're on the phone, you can't hear the show. Well, no, but we do ship the audio down the line anyway.
@@ -2293,7 +2293,7 @@ And it stood. It stayed there for about 30 minutes. That's all. Yeah. And we wer
 But by now, people should have been grabbing cameras and video cameras and all kinds of things.
 
 [01:59:31] Caller 21 (Joy):  
-You would think. I called the local radio station, and they just said, "Oh, you're just seeing a fishing boat." Like a fishing boat.
+You would think. I called the local radio station, and they just said, "Oh, you're just seeing a fishing boat." I'm like, a fishing boat?
 
 [01:59:39] Art Bell:  
 Really.
@@ -2876,7 +2876,7 @@ I'm on the air now, or-
 Yes.
 
 [02:28:01] Caller 26:  
-Okay. Well, let's see. My story is when I back when I was in college, I woke up around three o'clock in the morning one morning and there was a woman standing next to my bed and I remember exactly what she was wearing. She was wearing a like you know like a black dress and she had a navy blue polka dotted apron on, and she was holding like she was you know she had rubber gloves on, and she was like she was holding a towel in her hands, and-
+Okay. Well, let's see. My story is when I, back when I was in, back when I was in college, I woke up around three o'clock in the morning one morning and there was a woman standing next to my bed and I remember exactly what she was wearing. She was wearing a like you know like a black dress and she had a navy blue polka dotted apron on, and she was holding like she was you know she had rubber gloves on, and she was like she was holding a towel in her hands, and-
 
 [02:28:42] Art Bell:  
 Only a woman would remember the fashion statement made by the entity. But go ahead.

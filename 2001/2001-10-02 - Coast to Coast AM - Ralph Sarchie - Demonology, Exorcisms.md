@@ -800,7 +800,7 @@ The second stage would be the oppression, and it's a twofold stage now. With the
 All right.
 
 [01:04:09] Ralph Sarchie:  
-Now you'll have the weaknesses of that particular person are attacked. Their sin becomes even worse. Bad habits lead into sin. The psychotic get these thoughts, alien thoughts. They could even become violent, uncontrollable. Starts to rip the family apart because one of the tactics of the demonic is to divide and conquer. Where you have a family with no love, it's easier to break down will, and they basically have a free rein at that point because there's nothing holding the family together. They're dysfunctional at this particular point. After that, then you'll have the stage of possession, a full possession, where the demonic spirit actually takes over that focal person, which would lead into an exorcism.
+Now you'll have the weaknesses of that particular person are attacked. Their sin becomes even worse. Bad habits lead into sin. They're starting to get these thoughts, alien thoughts. They could even become violent, uncontrollable. Starts to rip the family apart because one of the tactics of the demonic is to divide and conquer. Where you have a family with no love, it's easier to break down will, and they basically have a free rein at that point because there's nothing holding the family together. They're dysfunctional at this particular point. After that, then you'll have the stage of possession, a full possession, where the demonic spirit actually takes over that focal person, which would lead into an exorcism.
 
 [01:05:03] Art Bell:  
 You know, Father Malachi Martin told me that during the last year that he was alive, the number of possessions and demonic possessions in his area, your area, went up by 800 percent. 800 percent.
@@ -1324,7 +1324,7 @@ Yeah, I would say so. You know, there is no sense in investigating it, as far as
 He was just absolutely an amazing man.
 
 [01:44:59] Ralph Sarchie:  
-Yes, know the family that was very protective of him. They adopted him basically. They adopted him. There are a lot of rumors going around that you know he had left the Jesuit order because of some woman. That was all a bunch of hogwash. That was not the case. This is just a ploy to smear his good name, which is consistent with somebody who's doing good in this world. The way I see it, and absolutely no reality to that rumor.
+Yes, he was. And, you know, the family that was very protective of him. They adopted him basically. They adopted him. There are a lot of rumors going around that you know he had left the Jesuit order because of some woman. That was all a bunch of hogwash. That was not the case. This is just a ploy to smear his good name, which is consistent with somebody who's doing good in this world. The way I see it, and absolutely no reality to that rumor.
 
 [01:45:36] Art Bell:  
 All right, Bob in Los Angeles asks a pretty good question. Why would anyone purposely invite the demonic in for a perfect possession?
@@ -1552,7 +1552,7 @@ No, I'm not.
 Tell me about it. Caller? What are you talking about? Caller? Oh, he's gone. So I guess we've probably been scammed. It was him, perhaps so. Wildcard line, you're on the air with Sergeant Ralph Sarchie. Hi.
 
 [02:01:14] Caller 15 (Dan):  
-Yeah, hi, Sergeant Ralph. This is Dan in Sacramento. I was curious to I wanted to ask you if you had any experience or if you were if it's possible that people that heavy metal rock music, like the real dark, negative music. If that's a way to open yourself up to possession or to be oppressed by demonic spirits, and also the other-I think the question was kind of answered-is how people can open themselves up to possession or how it happens.
+Yeah, hi, Sergeant Ralph. This is Dan in Sacramento. I was curious to I wanted to ask you if you had any experience or if you were if it's possible that people that immerse themselves in heavy metal rock music, like the real dark, negative music. If that's a way to open yourself up to possession or to be oppressed by demonic spirits, and also the other-I think the question was kind of answered-is how people can open themselves up to possession or how it happens.
 
 [02:01:53] Art Bell:  
 Sure. On the one hand, the answer seems to be that there is no answer; that they just go after the devil, goes after who they want. But on the other hand, it's a good question. I mean, the music that is so dark and almost evil does seem to psychologically set somebody up for something like that. That's what the average person would think, Sergeant.
