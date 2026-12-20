@@ -2072,7 +2072,7 @@ Well, it moved in a lateral fashion. Now I don't know whether that constitutes a
 They were almost out of fuel when they got there. I doubt if they'd have been thrusting.
 
 [01:46:12] Art Bell:  
-Well, that's right. They were almost out of.
+Well, that's right. They were almost out of fuel.
 
 [01:46:15] Cynthia L. Turnage:  
 I mean, they were like trying to conserve every precious drop because they wouldn't have been able to get back to Earth.

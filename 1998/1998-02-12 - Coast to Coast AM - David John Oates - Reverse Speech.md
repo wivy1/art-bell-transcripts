@@ -2084,7 +2084,7 @@ Of course.
 Many instances like that in reverse speech. It's the reverse speech is actually a communication process.
 
 [01:56:18] Art Bell:  
-It would be deja vu.
+It would be deja you.
 
 [01:56:20] David John Oates:  
 Right. Yeah. Good one. Okay. This is actually from Australian TV program. It's the reporter asking a man about a threatening letter his wife received, and right at the end he says, "Well, you know, he she offers to show him this letter."
@@ -2171,7 +2171,7 @@ Ah oin. I'm forty. Ha ha ha ha.
 Quite amazing.
 
 [01:59:05] Art Bell:  
-Deja vu.
+Deja you.
 
 [01:59:06] David John Oates:  
 Yeah. Right. This is just incredible stuff. And actually, well, looking we're looking at some of the oddities of reverse speech. Let's do another one of like that. Here we have a reversal backwards before it said forwards. I mean, a session with a client. Once again, I'm pulling out therapeutic examples here, and I play these type of reversals on my lectures, which I don't tend to play on the radio. And she's telling me about a career. Well, we'll just play it.

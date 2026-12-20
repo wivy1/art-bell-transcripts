@@ -2870,7 +2870,7 @@ To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-80
 Well, good morning. Father Charles L. Moore is my guest, and he'll be back in a moment. You know, I was just on my own website. I do that every now and then, and there is an interview that I did with the New Times, and I'm sitting here reading the interview myself and going, "Wow, it's a pretty good interview." I had forgotten that I even gave the interview. I've given so many, and somehow Keith got hold of it, and the entire interview is up there, period. And it's actually a very good interview. It's kind of funny to sit here and read your own words coming back at you so much later, and thinking, "Yeah, you know, I said the right things. I said what I meant." It's a pretty long interview, so if you get an opportunity to go to my website, as a matter of fact, there are all kinds of things to see up there. That interview you can read. There is a 1978 UFO photograph, quite a good one, ostensibly taken in Pahrump. There is the Fatima website link now that Keith just got up there, and there is a brand new ghost photo. Don't forget, we're going to tell ghost stories tomorrow night. Boy, are we going to tell ghost stories! There is a ghost photograph from the year 1916 in Kansas that you really ought to take a look at. All of that is up on my website right now. Father Moore, we'll be right back. All right. With that, we go into the final segment with Father Moore. You've held up very well, Father. Indeed.
 
 [03:02:00] Charles L. Moore:  
-Well, takes one to know one, right?
+Well, it takes one to know one, right?
 
 [03:02:02] Art Bell:  
 I guess so. West of the Rockies, you're on the air with Father Moore. Good morning.

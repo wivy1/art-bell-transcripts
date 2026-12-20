@@ -1489,13 +1489,13 @@ Wow!
 That we are going to achieve a rapid advance in technology that will enable us to do some pretty miraculous things.
 
 [01:57:25] Art Bell:  
-And this will be some sort of a mental communication.
+And this will be some sort of mental communication?
 
 [01:57:29] Alan Vaughan:  
-I believe so.
+I believe so, yeah.
 
 [01:57:31] Art Bell:  
-Yeah. And it will. Will it occur to many people at once?
+And will it occur to many people at once?
 
 [01:57:35] Alan Vaughan:  
 I think so. I think it's becoming more and more widespread. You know, the Earth's magnetic field has lost half of its strength in the last 2,000 years, and it's going to lose the rest of it over the next 2,000 years, the scientists predict. And it's during this period, where, because of the thinning of its barrier to other dimensions, that people are going to become more psychic, more intuitive, more sensitive, and more open to receiving new ideas, technology. I think we can already see this in the young generation. They call it well by various names, but nonetheless, what these problems that you cite that seem so appalling, so beyond human control,

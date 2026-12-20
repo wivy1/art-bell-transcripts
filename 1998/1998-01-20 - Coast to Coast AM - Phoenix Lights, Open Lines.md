@@ -28,7 +28,7 @@ Yes, sir.
 First of all, most commercial airline pilots, Dave. Do you want to use your last name or not?
 
 [00:04:29] Caller 1 (David Johnson):  
-Oh, not? Oh, I don't have any problem with it.
+Oh, I don't have any problem with it.
 
 [00:04:32] Art Bell:  
 David Johnson, right? Okay, David. Most commercial airline pilots would have a problem with it, with giving their name and giving the sort of report you're about to give. Or has all that sort of changed?
@@ -593,7 +593,7 @@ Yes, it would appear so.
 I'm glad to hear it. New to the program. Listen for about six months, and this is the first time I've gotten through. Okay. Amazing. I think about a month ago.
 
 [00:31:06] Art Bell:  
-Where are- where are you?
+Where are you?
 
 [00:31:07] Caller 7:  
 I'm in Ohio.
