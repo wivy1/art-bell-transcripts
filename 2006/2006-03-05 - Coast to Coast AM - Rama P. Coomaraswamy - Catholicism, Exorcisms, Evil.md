@@ -287,7 +287,7 @@ This one, this little guy, changed my attitude a lot.
 If I could turn up my mic volume a little bit, you'd hear my cats batting their heads against the door right now. I'm going to have to give in soon.
 
 [00:23:05] Caller 5:  
-Well, he was crying out there, but he pushed the door up and bless his heart, he got in. And
+Well, he was crying out there, but he pushed the door open. Bless his heart, he got in. And
 
 [00:23:10] Art Bell:  
 Yeah, cats don't like closed doors.

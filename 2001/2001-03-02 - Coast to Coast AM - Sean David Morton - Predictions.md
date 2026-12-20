@@ -995,10 +995,10 @@ Oh, we got. We have a long way to go. I mean, I. I think the reason I'm one of t
 That's not too far down the line.
 
 [01:43:54] Sean David Morton:  
-40 years, but it's not once again it's not the end of the world. We're not even now at the beginning of, I guess, what you would call the true biblical millennium. But-
+40 years, but it's not once again it's not the end of the world. We're not even now at the beginning of, I guess, what you would call the true biblical millennium.
 
 [01:44:02] Art Bell:  
-If it really is Christ coming back, that will certainly set in place a chain of events.
+But if it really is Christ coming back, that will certainly set in place a chain of events.
 
 [01:44:09] Sean David Morton:  
 It sets in place the messianic age that we go through another 500 years of a series of messiahs, and when I say the Christ, I say an embodiment of the Christos energy.

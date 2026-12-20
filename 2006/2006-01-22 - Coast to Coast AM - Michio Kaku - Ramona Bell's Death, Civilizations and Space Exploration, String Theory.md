@@ -843,7 +843,7 @@ Well, back in 1968, there were two young postdocs, Veneziano and Suzuki, who wer
 Yes, indeed.
 
 [01:40:01] Michio Kaku:  
-Thumbing through a math book, and they found the Euler beta function, which fit the properties of colliding pions. Now, science is not supposed to be done this way. You know, in elementary school, we learn about the scientific method: do an experiment, make a theory, do another experiment, make another theory, and tried and true method called the scientific method.
+Thumbing through a math book, and they found the Euler beta function, which fit the properties of colliding pi mesons. Now, science is not supposed to be done this way. You know, in elementary school, we learn about the scientific method: do an experiment, make a theory, do another experiment, make another theory, and tried and true method called the scientific method.
 
 [01:40:20] Art Bell:  
 All right.

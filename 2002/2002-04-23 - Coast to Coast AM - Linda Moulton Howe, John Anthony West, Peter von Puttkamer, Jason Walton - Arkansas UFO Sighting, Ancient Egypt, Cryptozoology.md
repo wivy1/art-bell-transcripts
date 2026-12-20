@@ -150,10 +150,10 @@ Besides, Linda, they don't stop.
 Yes, they don't stop, and people ask about iridium satellites. It's the same thing. I learned from him; you cannot see those with the naked eye either.
 
 [00:15:41] Art Bell:  
-You can see a flash of them every now and then, but
+You can see a flash of them every now and then.
 
 [00:15:45] Linda Moulton Howe:  
-not what we were seeing slowly, steadily for three minutes.
+But not what we were seeing slowly, steadily for three minutes.
 
 [00:15:49] Art Bell:  
 Not a chance, not a chance, Linda.
@@ -1120,10 +1120,8 @@ Yes.
 [01:37:24] Peter von Puttkamer:  
 They all knew they existed. The RSPCA know they're there, but here's the mystery part. No no bodies have shown up. No dead creatures on the highway, and the government has not officially acknowledged the presence of these animals in the country.
 
-So
-
 [01:37:41] Art Bell:  
-In other words, hence the name phantom, huh?
+So in other words, hence the name phantom, huh?
 
 [01:37:45] Peter von Puttkamer:  
 Yes.

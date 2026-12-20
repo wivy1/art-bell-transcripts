@@ -598,10 +598,10 @@ Oh, sure, I know.
 You're going to see more and more of those being delivered by satellite.
 
 [01:16:15] Art Bell:  
-So, in other words, even the shielded satellites, if it's a big enough EMP from the EMP, a big enough flare or coronal mass ejection, even the shielded satellites might go down. There's
+So, in other words, even the shielded satellites, if it's a big enough EMP from the EMP, a big enough flare or coronal mass ejection, even the shielded satellites might go down.
 
 [01:16:30] Gordon-Michael Scallion:  
-No doubt in my mind that they will go down. All right. The question is,
+There's no doubt in my mind that they will go down. All right. The question is,
 
 [01:16:36] Art Bell:  
 How many? How many? Well, it won't take that many. As you point out, we lost one, and nationwide, all the credit card machines wouldn't work, and a lot of other things. I'm Art Bell. My guest is Gordon Michael Scallion, and we'll be right back. AMA forty.

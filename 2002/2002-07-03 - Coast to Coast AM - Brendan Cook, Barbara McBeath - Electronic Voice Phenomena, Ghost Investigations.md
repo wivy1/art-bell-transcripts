@@ -569,10 +569,10 @@ And we've had people tell us, you know, we know that EVP can be recorded on the 
 But people really do need to know this. They really can do this themselves. All it requires is a cassette recorder, probably a good one if you can get it, and blank tapes. And you can go to now. Look, do you really recommend for somebody out there who's going to try what you know after hearing this tonight? They're going to try it now. Would you recommend they go to graveyards? Would you recommend they go to places that have a reputation for being haunted? What?
 
 [00:51:53] Brendan Cook:  
-Any place that is associated with death. Now,
+Any place that is associated with death.
 
 [00:51:57] Barbara McBeath:  
-People can go to cemeteries in the day; they don't have to go at night.
+Now, people can go to cemeteries in the day; they don't have to go at night.
 
 [00:52:01] Art Bell:  
 Right.

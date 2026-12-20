@@ -654,7 +654,13 @@ Hi, Art Bell. Great show. Thank you. Just one question for your guests or commen
 All right, thank you. Yeah, it's the eternal question. I don't understand it either. While you understand there are a lot of energy producing industries that would probably come and run you off the road and make you go over a cliff or something if you really had something, there are enough other industries and people with money, and entrepreneurs and people who want to get rich that somehow these devices would would make it.
 
 [01:08:45] Dr. Brian O'Leary:  
-Yes. Well, well, I'm very optimistic about this, Art. I think that they will, and I think that they will be made in Japan. I would love this country to wake up. Why? Why not here? Because for whatever reason, and this has been going on as we know for a number of years, and it's getting worse and worse as time goes on. And you know, we began the show, Art, with talking about the the good old Apollo days when we had goals and visions and we united in common purpose. And right now we have two very big cosmic questions that are on our platter. One is the question of extraterrestrial or interdimensional intelligence, and the other is the question of supplanting our polluting energy infrastructure and creating a clean Earth through the use of some of these new energy technologies.
+Yes. Well, well, I'm very optimistic about this, Art. I think that they will, and I think that they will be made in Japan. I would love this country to wake up. Why?
+
+[01:08:54] Art Bell:  
+Why not here?
+
+[01:08:56] Dr. Brian O'Leary:  
+Because for whatever reason, and this has been going on as we know for a number of years, and it's getting worse and worse as time goes on. And you know, we began the show, Art, with talking about the the good old Apollo days when we had goals and visions and we united in common purpose. And right now we have two very big cosmic questions that are on our platter. One is the question of extraterrestrial or interdimensional intelligence, and the other is the question of supplanting our polluting energy infrastructure and creating a clean Earth through the use of some of these new energy technologies.
 
 [01:09:33] Art Bell:  
 By the way, do you have a a favorite of the two theories? These beings, assuming for the sake of our discussion, they exist. Would you think be more likely to say they're interdimensional, or actually have come here through space.

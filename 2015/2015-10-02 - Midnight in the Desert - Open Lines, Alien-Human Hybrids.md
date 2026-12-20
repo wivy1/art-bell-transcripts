@@ -2880,7 +2880,7 @@ But it's hovering over the base of Mount Fuji, not near the top. You know,
 Michelle, I've been hearing this about Fuji in Japan. I really have. I've heard other reports. Have you talked to others?
 
 [02:16:15] Caller 38 (Michelle):  
-No, I haven't. I can't figure out what in the world it is. It looks like, like I said, like a firework or something. But it'll hover for about a minute or so, and then it'll fade away. And then sometimes another one will kind of disappear. It'll come up slowly, and then it'll hover, and then after a minute or two, it's gone.
+No, I haven't. I can't figure out what in the world it is. It looks like, like I said, like a firework or something. But it'll hover for about a minute or so, and then it'll fade away. And then sometimes another one will kind of just appear. It'll come up slowly, and then it'll hover, and then after a minute or two, it's gone.
 
 [02:16:32] Art Bell:  
 Weird. Makes no sense.

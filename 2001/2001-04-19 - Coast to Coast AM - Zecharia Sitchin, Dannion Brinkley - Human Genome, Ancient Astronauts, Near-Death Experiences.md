@@ -2849,10 +2849,10 @@ I mean, it was something I noticed more dramatic than the building itself. You k
 Interesting. Now let me ask you a very pointed question here. What is your greatest challenge as far as meeting your mission? I mean, anywhere from a day to day basis to the overall picture in general. What do you think is your greatest challenge?
 
 [03:01:53] Dannion Brinkley:  
-Okay, my personal mission, which is try to be nice to everybody for a full day. I fail that miserably, and I'm still working on it. I mean, this is my personal mission. It is the hardest thing for me to tolerate. I'm the most impatient, I mean, irritating, arrogant person you'll ever want to meet. And-
+Okay, my personal mission, which is try to be nice to everybody for a full day. I fail that miserably, and I'm still working on it. I mean, this is my personal mission. It is the hardest thing for me to tolerate. I'm the most impatient, I mean, irritating, arrogant person you'll ever want to meet.
 
 [03:02:10] Art Bell:  
-I'm thinking you will finally go to your grave that way.
+And I'm thinking you will finally go to your grave that way.
 
 [03:02:13] Dannion Brinkley:  
 But this is who I am. But in my spiritual mission-

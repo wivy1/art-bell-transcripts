@@ -2080,7 +2080,7 @@ Well, you know, at this point, look at every president we've had, and everyone f
 [02:17:35] Art Bell:  
 Well, I do. I have yeah. I have sympathy with that point of view. Actually, if any one party stays in office too long, they have too many opportunities to affect the Supreme Court. And another four or perhaps even eight years of Democrats with the nominations that would come along with them could really change everything about America. So you know there really is a lot at stake. I mean there's a lot at stake.
 
-This has been some crazy season, and I don't know that I should be admitting that I have enjoyed watching the I don't know would you call it the strife, the wild. I have enjoyed it. I just admit it. I've really enjoyed it. I am a political person at heart, and I know that probably I'll be crucified for bringing it up on the show and talking about it. But you know I'm old. I don't care. Skype, you're on the air. Hello.
+This has been some crazy season, and I don't know that I should be admitting that I have enjoyed watching the, I don't know, what do you call it, the strife, the wild. I have enjoyed it. I just admit it. I've really enjoyed it. I am a political person at heart, and I know that probably I'll be crucified for bringing it up on the show and talking about it. But you know I'm old. I don't care. Skype, you're on the air. Hello.
 
 [02:18:36] Caller 30:  
 Hello Ed. I'm on the air.

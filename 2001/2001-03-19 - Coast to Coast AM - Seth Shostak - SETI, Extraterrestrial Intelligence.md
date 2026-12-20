@@ -782,10 +782,10 @@ Yeah, and in a sense, you could say that's kind of bad news for SETI.
 Yes,
 
 [00:47:19] Seth Shostak:  
-Because maybe Arthur's only touched the tip of the iceberg. There, maybe the real problem is that most civilizations don't make very much noise. And-
+Because maybe Arthur's only touched the tip of the iceberg. There, maybe the real problem is that most civilizations don't make very much noise.
 
 [00:47:29] Art Bell:  
-Maybe a lot of them don't make any at all. Maybe they develop along totally different lines, and they don't develop technologically as we have.
+And maybe a lot of them don't make any at all. Maybe they develop along totally different lines, and they don't develop technologically as we have.
 
 [00:47:36] Seth Shostak:  
 Well, that's always a question. I mean, if you have a an intelligent species on some planet somewhere, are they going to develop radio? And you know, it depends on what you call intelligent. I mean, dolphins are claimed to be pretty smart.
