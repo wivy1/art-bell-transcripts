@@ -1095,7 +1095,7 @@ Ah, yeah, well, all right.
 First-time caller line, you're on the air with Richard Kieninger and Art Bell. Good morning.
 
 [01:49:01] Caller 1:  
-How you doing, Art?
+How are you doing, Art?
 
 [01:49:02] Art Bell:  
 All right. Where are you?

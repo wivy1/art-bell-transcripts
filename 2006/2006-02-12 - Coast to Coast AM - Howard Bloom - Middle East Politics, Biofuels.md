@@ -1786,10 +1786,10 @@ And boy, am I happy. I'm a little bit nervous, but happy. Question. I mean, why 
 There's an answer that Art has been implying, Fred, and that is that Jimmy Carter. This is ancient history. And to a lot of people who read my books, it's before they were born, but Jimmy Carter declared the equivalent, moral equivalent of war, to make us energy independent. And there was a tremendous amount of money that was being spent on alternative sources of energy, including wind power, including solar power, and I'm not sure about any of the things we're talking about now.
 
 [01:55:59] Art Bell:  
-And that would have been about the right timing to do it.
+And that would have been about the right timing to do it, too.
 
 [01:56:02] Howard Bloom:  
-Would have been the perfect timing, and that's about when Brazil really got into this. But then, when the Reagan administration came in the 1980s, it gutted all of those programs.
+It would have been the perfect timing, and that's about when Brazil really got into this. But then, when the Reagan administration came in the 1980s, it gutted all of those programs.
 
 [01:56:12] Art Bell:  
 Took the solar panels right off the roof of the White House.

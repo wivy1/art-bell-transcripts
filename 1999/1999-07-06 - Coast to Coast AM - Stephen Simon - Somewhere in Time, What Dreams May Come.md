@@ -763,7 +763,7 @@ And you have the ability to be able to do it and to be successful at it. And mor
 All right. Very quickly, first-time caller line. You're on the air with Stephen Simon. Hi.
 
 [01:16:05] Caller 1:  
-Hi. How you doing?
+Hi. How are you doing?
 
 [01:16:06] Art Bell:  
 Just fine. Where are you, sir?

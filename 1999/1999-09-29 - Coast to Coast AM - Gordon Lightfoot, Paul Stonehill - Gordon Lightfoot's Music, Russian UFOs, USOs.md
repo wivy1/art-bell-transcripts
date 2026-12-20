@@ -1944,7 +1944,7 @@ No, I think that's probably the reason-the different actual centers in the brain
 It's a point well made. Thank you very much, sir. And yes, if you listen to ABBA carefully, you've got to understand they're not Americans, for the most part. I don't think speak English, but they sing English flawlessly, absolutely, flawlessly. That's all there is to it. I've always been a big fan of girl harmony, and you know, a lot of girls in the ABBA group. First time caller line, you're on the air.
 
 [02:49:28] Caller 13 (Lance):  
-Hey, good morning, Art. How you doing?
+Hey, good morning, Art. How are you doing?
 
 [02:49:29] Art Bell:  
 I'm all right, sir.

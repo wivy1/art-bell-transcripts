@@ -1892,7 +1892,7 @@ Yes.
 Okay, that's an excellent question.
 
 [02:50:08] Timothy Good:  
-A very good question, and yes, indeed, I have. And whether these beings are aliens or from other dimensions? You know, it's not a safe, necessarily a safe universe with beings of sweetness and light. I mean, as above, so below. There's good and there is evil, and undoubtedly, in my opinion, there are beings from elsewhere who I would term evil. Definitely.
+It's a very good question, and yes, indeed, I have. And whether these beings are aliens or from other dimensions? You know, it's not a safe, necessarily a safe universe with beings of sweetness and light. I mean, as above, so below. There's good and there is evil, and undoubtedly, in my opinion, there are beings from elsewhere who I would term evil. Definitely.
 
 [02:50:39] Art Bell:  
 Then he would say, if he were still here, well, yes, evil, of course, evil, because really, we're not talking about aliens. We're talking about Lucifer and his influence here on Earth. Christians would say, well, that's real. Sure, it's real. It's Lucifer at work.

@@ -1161,7 +1161,7 @@ Hi.
 Hi.
 
 [00:54:30] Caller 20:  
-Calling from North Carolina.
+I'm calling from North Carolina.
 
 [00:54:32] Art Bell:  
 Yes, sir.

@@ -1124,7 +1124,7 @@ Yeah, and like I, you know, I, you know, like if some - somebody would maybe loo
 You wouldn't go as far as to say you live a sort of a commune type life, right?
 
 [01:11:54] Jim Bell:  
-Not really anything formal at all.
+It's not really anything formal at all.
 
 [01:11:57] Art Bell:  
 Uh huh. Your website's down, Jim.

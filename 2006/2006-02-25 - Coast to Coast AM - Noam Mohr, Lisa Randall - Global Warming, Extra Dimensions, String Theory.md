@@ -116,7 +116,7 @@ Well, I assure you, there's a lot more to eat than lima beans. I mean -
 Well, I hope so.
 
 [00:11:33] Noam Mohr:  
-Never been easier to go vegetarian. Now that there are so many products that even simulate meat, it's so easy to get a veggie burger instead of a hamburger nowadays. And more restaurants than ever before have vegetarian options.
+It's never been easier to go vegetarian. Now that there are so many products that even simulate meat, it's so easy to get a veggie burger instead of a hamburger nowadays. And more restaurants than ever before have vegetarian options.
 
 [00:11:49] Art Bell:  
 What do they put in a veggie burger?

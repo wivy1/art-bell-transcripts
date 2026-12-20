@@ -1904,7 +1904,7 @@ And I think that, like I say, things are going to look bad. But the power broker
 This is-this is. Let me stop you. This has never made sense for me, and I'll tell you why. If there's some power brokers behind all of this, you know, sort of playing us all like marionettes dancing at the end of strings, it wouldn't make sense for them to make things bad because they don't make money when that happens.
 
 [01:51:00] Caller 35:  
-About control. George always asks, why are they, you know, doing these things? It's because they're afraid of losing control, and more and more people are becoming enlightened and they're starting to gain control. And when we realize how these power of intention works, we'll be able to, you know, throw them out of power. And that's what they're afraid of losing. And I believe that you'll get people like Evelyn Paglini who will come in and she'll do her binding down the dark forces, Art. That's what you have to do to prevent the negative consequences. So my prediction is that your show will start to make the move for doing the intention experiments because things are going to look bad. You'll get probably a lot of geo or geographic type problems like volcanoes and all kinds of stuff that are going to look bad, but they won't completely be bad. It's kind of like the movie The Ten Commandments, where things happen, where Ramses finally says, "All right, fine, you can go." Kind of thing.
+It's about control. George always asks, why are they, you know, doing these things? It's because they're afraid of losing control, and more and more people are becoming enlightened and they're starting to gain control. And when we realize how these power of intention works, we'll be able to, you know, throw them out of power. And that's what they're afraid of losing. And I believe that you'll get people like Evelyn Paglini who will come in and she'll do her binding down the dark forces, Art. That's what you have to do to prevent the negative consequences. So my prediction is that your show will start to make the move for doing the intention experiments because things are going to look bad. You'll get probably a lot of geo or geographic type problems like volcanoes and all kinds of stuff that are going to look bad, but they won't completely be bad. It's kind of like the movie The Ten Commandments, where things happen, where Ramses finally says, "All right, fine, you can go." Kind of thing.
 
 [01:51:57] Art Bell:  
 Right.
@@ -2017,7 +2017,7 @@ All right, Mister Bell, nice to talk to you,
 And good to talk to you as well, sir.
 
 [01:59:24] Caller 37 (Sam):  
-I am Sam from Calabasas, and I'll tell you. Let me tell you something really quick. If you call on a cell phone on the wildcard line,
+Hi, I am Sam from Calabasas, and I'll tell you. Let me tell you something really quick. If you call on a cell phone on the wildcard line,
 
 [01:59:34] Art Bell:  
 Yes,

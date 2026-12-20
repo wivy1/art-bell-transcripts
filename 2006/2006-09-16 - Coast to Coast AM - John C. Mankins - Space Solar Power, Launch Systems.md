@@ -53,7 +53,7 @@ I think the same thing. But I also think that we're both dreaming. We are, and w
 Yeah.
 
 [00:28:15] Art Bell:  
-We have wars. We've always had wars, and I think we always will have wars. I would like to think that there will be this wonderful unifying light that will descend on all of mankind and change his ways. But I wouldn't place bets on-
+We have wars. We've always had wars, and I think we always will have wars. I would like to think that there will be this wonderful unifying light that will descend on all of mankind and change his ways. But I wouldn't place bets on it.
 
 [00:28:30] Caller 1:  
 Well, I just hope that you continue to have many years to come of your show and bringing on such wonderful, interesting guests. And sometimes it may spark some ideas or just a different way of viewing the world. Slowly, each as each day goes by.
