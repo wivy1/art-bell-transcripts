@@ -577,7 +577,7 @@ That's what we've been told.
 That's what we've been told. So why the other day I think you had Stan Deyo on, okay, and he was talking about earthquakes at the South Pole. Yep. There aren't any plates at the South Pole, boys and girls, but there is a hyperdimensional hotspot, like there is on the North Pole of Saturn. On our website, if you go and you look at this paper, you will see a composite image that I've created.
 
 [00:48:56] Art Bell:  
-There are no plates on the South Pole.
+There are no plates on the South Pole?
 
 [00:48:58] Richard C. Hoagland:  
 No.
@@ -592,7 +592,7 @@ Exactly. You got your finger on it.
 No, I don't. I just I heard what you said. That's all.
 
 [00:49:08] Richard C. Hoagland:  
-There's also increased volcanic activity at the South Pole. Mount Erebus has been burping and doing interesting things, which is the major volcano down in the Antarctic. But there are no plates that that are rifting apart the South Pole. If there were, Antarctica would no would not have remained a continent. All right. It would have sundered like the African Rift. The Rift Valley is tearing Africa apart.
+There's also increased volcanic activity at the South Pole. Mount Erebus has been burping and doing interesting things, which is the major volcano down in the Antarctic. But there are no plates that are rifting apart the South Pole. If there were, Antarctica would not have remained a continent. All right. It would have sundered like the African Rift. The Rift Valley is tearing Africa apart.
 
 [00:49:35] Art Bell:  
 Well, now wait a minute. This has got to be then a big challenge for geologists. I mean, what would they say if you said to a geologist there are no plates there? How can they have earthquakes? What would the geologist say?

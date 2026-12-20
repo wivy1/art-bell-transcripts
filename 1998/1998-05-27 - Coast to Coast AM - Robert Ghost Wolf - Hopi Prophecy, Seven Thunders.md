@@ -1994,7 +1994,7 @@ Right.
 Those who were uninformed get swept away. All of a sudden, it's like, wow, what do I do? I don't have any water. What do I do? I can't eat my vegetables. What is it's like? There's so much information coming out now that's giving us all of the tools that we need to prepare for what's going to happen. But to hide our heads in the sand and use ostrich medicine isn't going to work.
 
 [02:49:20] Caller 12 (Casey):  
-Okay. Let me ask you this: Where can I look, or what can I read? I'm assuming that maybe your books cover this, and if not, briefly tell me if you have time. What are the things that we need to be doing? I'm an individual. I'm not any. I'm not a part of any major organization. I don't have a big team of people behind me. So what do I need to do as a person?
+Okay. Let me ask you this: Where can I look, or what can I read? I'm assuming that maybe your books cover this, and if not, briefly tell me if you have time. What are the things that we need to be doing? I'm an individual. I'm not a part of any major organization. I don't have a big team of people behind me. So what do I need to do as a person?
 
 [02:49:43] Robert Ghost Wolf:  
 There's a lot in my books, or you can get a book. There are.

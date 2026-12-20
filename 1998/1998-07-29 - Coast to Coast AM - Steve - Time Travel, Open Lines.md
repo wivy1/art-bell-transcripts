@@ -2918,7 +2918,7 @@ Yeah.
 You'd have a lot of visitors.
 
 [02:49:47] Caller 29 (Tony):  
-Yeah, I know. Let's see. I don't know. I really don't have much to call about.
+Yeah, I know. Let's see. I don't know. I really didn't have much to call about.
 
 [02:49:52] Art Bell:  
 Have they announced the winner of the Powerball?

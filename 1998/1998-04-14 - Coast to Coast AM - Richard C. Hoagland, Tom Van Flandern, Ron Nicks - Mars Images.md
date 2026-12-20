@@ -632,7 +632,7 @@ That's right. Yes, it's excellent.
 And so your conclusion is much like that of Doctor Van Flandern.
 
 [01:31:02] Ron Nicks:  
-Oh, absolutely. I mean, he described it very well. And you have to also realize when you first look at that, if you're not, if you haven't lived with these things for a long time, it doesn't look like a heck of a lot, and you're kind of twist your head around trying to figure out exactly what it is you're looking at. But just as he said, you look at it and you will see the pupil in the eye, and the curvature in the mouth, all and the brow, the eye socket. You'll see that it's all there, and just as plain as can be, the nostrils. You know, it's stunning. It really is. Dr. Carlotto did an incredible job of producing that image.
+Oh, absolutely. I mean, he described it very well. And you have to also realize when you first look at that, if you haven't lived with these things for a long time, it doesn't look like a heck of a lot, and you're kind of twist your head around trying to figure out exactly what it is you're looking at. But just as he said, you look at it and you will see the pupil in the eye, and the curvature in the mouth, all and the brow, the eye socket. You'll see that it's all there, and just as plain as can be, the nostrils. You know, it's stunning. It really is. Dr. Carlotto did an incredible job of producing that image.
 
 [01:31:42] Art Bell:  
 All right.
