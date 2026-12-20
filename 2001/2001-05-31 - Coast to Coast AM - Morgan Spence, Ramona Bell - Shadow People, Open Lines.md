@@ -1553,7 +1553,7 @@ It's just that our family were lucky enough to get a television early. We got a 
 That's very interesting.
 
 [02:16:45] Caller 7 (Kim):  
-But I can remember instances when I was a child that I would think I was a very active combo a child, and I can remember instances of saying you know I should have died right then or that should have hurt me, and I had the feeling that something had moved me out of harm's way. And as I got older, I started you know seeing the shadows, but not I had not then. I just felt the presence of something there.
+But I can remember instances when I was a child that I would think I was a very active combo a child, and I can remember instances of saying you know I should have died right then or that should have hurt me, and I had the feeling that something had moved me out of harm's way. And as I got older, I started you know seeing the shadows, but I had not then. I just felt the presence of something there.
 
 [02:17:13] Art Bell:  
 Yeah, good enough. Now that's interesting, Doctor, because if they are able to in some way physically manifest, then that which we assign to devils, demons, and angels, protective angels. A lot of people think they have something or someone looking after them. And there's a lady who said that she thinks probably whatever these things are, they were looking after her.

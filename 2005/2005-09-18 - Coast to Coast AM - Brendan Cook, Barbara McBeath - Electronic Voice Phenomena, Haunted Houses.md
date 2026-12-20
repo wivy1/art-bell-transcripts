@@ -1511,7 +1511,7 @@ Yesterday, I had an email from the woman that owns it. I mean, we're in constant
 Now, you guys call me negative, but here you are. Tonight's presentation consists of a Wiccan house and a mental hospital. Now, gee whiz, your expectations from places like this should be what?
 
 [01:49:52] Brendan Cook:  
-Oh, negative. I, you know, it's the same as going to a prison. I mean, you look at the show we did with you where we went to the prison. I don't recall one happy ghost there. I mean, it was all negative stuff.
+Oh, negative. I, you know, it's the same as going to a prison. I mean, you look at the show we did with you where we went to the prison. I don't recall one happy ghost there. I mean, it was all negative, negative stuff.
 
 [01:50:07] Art Bell:  
 So, you guys kind of look for. Let's see if I can put it to in the form of a question, do you find more EVPs per hour of listening in negative places than you do in positive places?
@@ -2255,10 +2255,10 @@ You can record any time of the day. It doesn't matter if it's in the day or the 
 And to answer the second question, it is certainly possible to contact your relatives, friends, things like that. It happens all the time.
 
 [02:25:02] Art Bell:  
-Maybe if Uncle Joe was kind of a rotten, disturbed guy, you're more likely to be able to get talk to him, huh?
+Maybe if Uncle Joe was kind of a rotten, disturbed guy, you're more likely to be able to talk to him, huh?
 
 [02:25:07] Brendan Cook:  
-I don't. Maybe if he was in prison.
+I don't know. Maybe if he was in prison.
 
 [02:25:10] Art Bell:  
 Sorry, I mean it's an - it's a reasonable observation made on a lot of the recent materials.

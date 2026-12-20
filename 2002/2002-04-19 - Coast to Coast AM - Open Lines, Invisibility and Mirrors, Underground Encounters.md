@@ -3177,7 +3177,7 @@ I've never, you know, I've had conversation with the individual, my friend, that
 You ever, and I don't suppose you did, get feedback on any of the missions like that one?
 
 [03:19:38] Caller 31 (Mark):  
-No, basically, once the recovery is over, we we were not involved in not only this this vehicle, any vehicle, and some were quite obvious. We we recovered some Korean aircraft. We've never heard back. Well, once they're recovered, they're taken for analysis. We're not no longer involved in the process.
+No, basically, once the recovery is over, we we were not involved in not only this this vehicle, any vehicle, and some were quite obvious. We we recovered some Korean aircraft. We've never heard back. Well, once they're recovered, they're taken for analysis. We're no longer involved in the process.
 
 [03:19:58] Art Bell:  
 Yeah, you did your job. All right.

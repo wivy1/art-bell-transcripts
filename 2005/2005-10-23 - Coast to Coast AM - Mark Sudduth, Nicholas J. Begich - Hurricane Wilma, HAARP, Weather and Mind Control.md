@@ -128,7 +128,7 @@ And then head up towards the Canadian Maritimes, where it's going to potentially
 Well, listen, you do leave out these pods with recording equipment, some of it video, so I'm sure that you're hoping in a way that you get some daylight type action, aren't you?
 
 [00:18:06] Mark Sudduth:  
-Yeah, absolutely. We're hoping that we can see what these effects are during the hurricane because the daytime comes in and allows us to do that. That's obviously a very good thing, and for anybody that has stayed here, in the Everglades City area, maybe the daytime will allow them a chance if they see that water coming up to finally get out here. I don't know. I just think a hurricane is much more bearable during the daytime, and we can learn a lot more from it if we can see it.
+Yeah, absolutely. We're hoping that we can see what these effects are during the hurricane because the daytime comes in and allows us to do that. That's obviously a very good thing, and for anybody that has stayed here, in the Everglades City area, maybe the daytime will allow them a chance if they see that water coming up to finally get out of here. I don't know. I just think a hurricane is much more bearable during the daytime, and we can learn a lot more from it if we can see it.
 
 [00:18:37] Art Bell:  
 Why, Mark, do you chase hurricanes?

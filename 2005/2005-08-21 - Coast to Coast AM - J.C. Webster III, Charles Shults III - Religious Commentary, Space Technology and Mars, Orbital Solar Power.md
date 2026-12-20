@@ -351,7 +351,7 @@ That's not hard, J.C.
 And my message. I am trying to save America from the utter destruction of the satanic Soviet Union.
 
 [00:19:30] Art Bell:  
-Soviet Union doesn't exist anymore, buddy.
+So the Soviet Union doesn't exist anymore, buddy.
 
 [00:19:32] J.C. Webster III:  
 Yes, it does.

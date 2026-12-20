@@ -1397,7 +1397,7 @@ And you're putting a lump in my throat. And would you do me a favor? Would you d
 I would love to too. I actually had a different name and a different gender at the time. And the other thing I was going to tell you was, you, I had to leave the college because of a depression and gender issues. And you sat me down in your office before I left, and you told me that whatever I do, go back to college because the most brilliant minds you've ever met in your life, many of them were working at gas stations. And I, because you told me that, several years later, I went back to college, and now I've gotten through college, and I'm teaching in Japan, which has always been my dream job.
 
 [02:05:14] William R. Forstchen:  
-You made night. You've really made my night. Thank you.
+You made my night. You've really made my night. Thank you.
 
 [02:05:17] Art Bell:  
 Thank you, Michelle. That's amazing. That's an amazing story. You really said that, Professor. What a.

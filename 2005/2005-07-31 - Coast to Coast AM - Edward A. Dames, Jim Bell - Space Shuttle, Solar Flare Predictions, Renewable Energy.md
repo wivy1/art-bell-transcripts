@@ -509,7 +509,7 @@ The ocean waters are warming.
 Yeah, it's like we're numbed. We're almost like numb to them. And what I decided to do is say, hey, look, obviously, if we continue as now, we're gonna damage our planet's life support system so severely, it's going to fail in some fundamental way. I mean, whether it's global warming or you know too much soaking up too much pesticides or whatever it happens to be, I think the point is, is well, gee, if we haven't reached that point yet, let's you know let's redesign how we do things so that we you know have good, strong, prosperous economies.
 
 [00:43:11] Art Bell:  
-But there's actually a pretty good argument about that whether we've already gone too far. Now, you know, I don't want to invalidate the rest of what you have to say, but I should ask you about that. How much possibility is there that whatever it is that might get us well already is unstoppable?
+But there's actually a pretty good argument about that whether we've already gone too far. Now, you know, I don't want to invalidate the rest of what you have to say, but I should ask you about that. How much of a possibility is there that whatever it is that might get us already is unstoppable?
 
 [00:43:32] Jim Bell:  
 Yeah, it's you know you're familiar with many of the theories that I'm familiar with, and there's all kinds of things that you know that seem to be able to happen. You know reverberations of the weather. You start going one way and it turns the other way because of climatic effects and things like that. And but I just said, well, you know, we can get, you know, we can get all involved in those things and wonder about them and all that. But really, if we do have time, the best thing to do is develop life support, sustaining economies.

@@ -1687,7 +1687,7 @@ Yes.
 We anyway we were at our castle, Ireland, Charleville Castle, and we kind of split off from the wedding party, and immediately we headed up a long spiral staircase that was rickety and almost kind of like in that Julie Harris movie, The Haunting. And couldn't believe it got probably two or three floors up and did the thing you scream at movie characters for doing. I turn around and my wife's gone. She split off down the hallway.
 
 [01:35:07] Art Bell:  
-Always.
+Always. Always.
 
 [01:35:08] Caller 18 (Mike):  
 Always. And I told myself that, and then like this is probably the dumbest thing I've ever done. So kind of rattled around and found her, came back down the stairs, and we saw stairs going down. So we proceeded, and we ended up in the dungeon. And all this time, from the time that we came in with the wedding party, this white cat was following us around, and kind of rubbing against our legs. And we'd pick it up and pet it, and it purrs and just it followed us up the stairs and in the grand hallway, and then down into the dungeon. So we get down into the dungeon, and now we know we're really kind of in an area we shouldn't be. So our senses are really heightened because we're sure we're going to get caught, and there's really not much apologizing you can do other than just face the consequence.

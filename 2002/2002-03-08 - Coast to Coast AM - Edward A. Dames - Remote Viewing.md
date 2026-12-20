@@ -1961,7 +1961,7 @@ Absolutely not, but it reminds me of something equally as enigmatic. It's the th
 Wait a minute, Ed. Where where did this occur?
 
 [02:31:27] Edward A. Dames:  
-It it was on stage somewhere, I read it. I read about it in a respectable, not newspaper, not one of these, you know,
+It it was on stage somewhere, I read it. I read about it in a respectable newspaper, not one of these, you know,
 
 [02:31:36] Art Bell:  
 Tabloids.

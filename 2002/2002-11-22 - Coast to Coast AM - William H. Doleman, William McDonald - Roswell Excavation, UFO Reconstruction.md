@@ -56,7 +56,7 @@ Oh well, great folks in Roswell. You're a very nice town. I enjoyed being there.
 So, but you still you haven't answered my question. I mean, just sitting and observing the program and taking in all that evidence that they presented. How did it hit you? Did, in other words, at any point through that program, or even at the end, were you going? Oh God, maybe they lied.
 
 [00:12:07] William H. Doleman:  
-I didn't, I wasn't bowled over, but I was already aware of the allegations of government secrecy and cover-ups, and I, A, don't know the details of the allegations, and, B, I am firmly convinced the government always doesn't always tell us the truth. That's true today as much as it probably was back then.
+I didn't, I wasn't bowled over, but I was already aware of the allegations of government secrecy and cover-ups, and I, A, don't know the details of the allegations, and, B, I am firmly convinced the government doesn't always tell us the truth. That's true today as much as it probably was back then.
 
 [00:12:30] Art Bell:  
 Yeah, it absolutely is. That's right. I thought the text message was, but you know, kind of damning, in a way. I mean, some of the things said in there weren't exactly the story they were kneeling on there, huh? All right, so the Sci Fi Channel contacted you because you're, I guess, in New Mexico. You're at the university and you're an archaeologist. So it makes sense they would go to you, right?

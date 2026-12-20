@@ -4583,7 +4583,7 @@ Yes.
 I just I mean when I heard the for you're right, but when I heard the first time I was just saying to myself if this was my property and I had this kind of thing on my property and I wanted to go investigate it. It's my property, I know that, so I'm going to go.
 
 [03:12:41] Art Bell:  
-Well, they look, they offered him a deal he couldn't refuse. They said, Mel. They were the private. You essentially you have two choices. You can lease this to us in only perpetuity, or we can take it away from you. If we lease it, we'll pay you a bunch of money, and you can go down to Australia and live happily ever after.
+Well, they look, they offered him a deal he couldn't refuse. They said, Mel. They were the private. You essentially you have two choices. You can lease this to us in perpetuity, or we can take it away from you. If we lease it, we'll pay you a bunch of money, and you can go down to Australia and live happily ever after.
 
 [03:13:01] Caller 31:  
 They were the people that were calling the.

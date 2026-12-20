@@ -1490,7 +1490,7 @@ Very interesting.
 It is.
 
 [01:58:51] Caller 5:  
-That helps me a lot. I just I was disturbed till I made the call because I was like I can't let this go until I hear that again.
+That helps me a lot. I just I was disturbed till I made the call because I was like I can't let this go until I hear that again. Thank you.
 
 [01:59:00] Art Bell:  
 I fully understand. Believe me. Again, our public number, folks, is area code 952-225-5278. And if I could, Joel, when you're not speaking, you're kind of breathing into the mic. So just when you're not talking, Joel, just hold it away from your mouth a little bit.

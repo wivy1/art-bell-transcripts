@@ -176,7 +176,7 @@ I use, of all things, you know, is as you probably know, and as many of your lis
 Well, I'm asking, what kind of recorder you use?
 
 [00:25:10] Patrick Burns:  
-Right, exactly, exactly. That's the real catch, that's the real trick, is finding that adequate recorder. And for me, it was a search for many, many years.
+Right, exactly, exactly. That's the real catch, that's the real trick, is finding that adequate recorder. And for me, it was a search for many, many years to find one.
 
 [00:25:20] Art Bell:  
 All right, spill the beans.

@@ -410,7 +410,7 @@ No, what was sent to you? Where you know, where I have to show my ID to Melty or
 What kind of object?
 
 [00:49:12] Caller 6 (Rick):  
-It's beyond my belief. I mean, I to me, I'm going to say UFO. I mean, I do believe in UFOs.
+It's beyond my belief. I mean, I to me, I'm not going to say UFO. I mean, I do believe in UFOs.
 
 [00:49:18] Art Bell:  
 What did it? What did it look like, sir?

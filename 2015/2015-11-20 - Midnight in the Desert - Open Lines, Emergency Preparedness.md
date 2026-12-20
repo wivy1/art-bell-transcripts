@@ -553,10 +553,10 @@ Hi, this is Bodan. I'm calling from Canada.
 Canada, yes, my tasty friend. Go
 
 [00:48:41] Caller 8 (Bodan):  
-Right ahead. And just started listening to your show for the first time yesterday. Very intrigued, having trouble sleeping, so I thought I'd give you a quick shout. The reason
+Right ahead. And just started listening to your show for the first time yesterday. Very intrigued, having trouble sleeping, so I thought I'd give you a quick shout. The reason for my call-
 
 [00:48:51] Art Bell:  
-I ask a question before you do, you said you just began listening like yesterday. So how did you learn of the show? Yeah, how did you learn about the program?
+May I ask a question before you do? You said you just began listening like yesterday. So how did you learn of the show? Yeah, how did you learn about the program?
 
 [00:49:02] Caller 8 (Bodan):  
 I was just going to brush my teeth yesterday and turned on the radio, and I started listening to your show, and it kind of hit me. Your topic, and I don't remember what you spoke about yesterday, but the topic was really interesting. Thought, oh, I'm going to give you guys a try another night tonight if I'm having trouble falling asleep. So here I am again.

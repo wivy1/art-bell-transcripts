@@ -502,10 +502,10 @@ No, I wouldn't do that.
 No,
 
 [00:42:16] Art Bell:  
-Really, I wouldn't.
+Really, I wouldn't do that.
 
 [00:42:17] Caller 5 (John):  
-Call me - John is the most common name in America, or one of the most common. So you could call me that for point of reference.
+You can call me - John is the most common name in America, or one of the most common. So you could call me that for point of reference.
 
 [00:42:28] Art Bell:  
 You don't have anything to do with somebody named Titor, do you?
