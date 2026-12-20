@@ -2060,7 +2060,7 @@ Called the Big Bang, yes.
 The Big Bang, yes. Well, in that theory, he states that and uses a scientific formula. If something is rotating and it explodes, the fragments from that explosion will rotate in the same rotation that the original thing was rotating.
 
 [02:02:08] Art Bell:  
-Well, I mean, look at all right. Look at how a galaxy looks. It looks very much like something that has been in rotation and exploded, doesn't it? The typical galaxy looks exactly like that. And with regard to your brain, I-it's the final, the real final frontier-would be our own brains. And if we are only using a small portion of our brains, then it really does make sense that perhaps just thinking about using more, or using some technique, as in the clicking of the amygdala or whatever, may actually enable you to either do enhanced thought or to perhaps activate parts of your brain previously you have never used. You never know. First time caller line, you're on the air. Hi.
+Well, I mean, look at how a galaxy looks. It looks very much like something that has been in rotation and exploded, doesn't it? The typical galaxy looks exactly like that. And with regard to your brain, I-it's the final, the real final frontier-would be our own brains. And if we are only using a small portion of our brains, then it really does make sense that perhaps just thinking about using more, or using some technique, as in the clicking of the amygdala or whatever, may actually enable you to either do enhanced thought or to perhaps activate parts of your brain previously you have never used. You never know. First time caller line, you're on the air. Hi.
 
 [02:03:01] Caller 22 (Dave):  
 How you doing, sir?
@@ -2078,7 +2078,7 @@ Yes, sir.
 You know, all the time we hear about the truckers, bless them. Oh, those night watchmen out there. There's the one unsung hero of the night. We news carriers. You are keeping us company every single night. I even miss things when, you know, sometimes the guests get a little carried away with their comments. I think you did cut off Green at the correct point. He babbled.
 
 [02:03:29] Art Bell:  
-Well, I try, you know, I gave it an hour and I tried to see where it was going and.
+Well, I gave it an hour and I tried to see where it was going and.
 
 [02:03:34] Caller 22 (Dave):  
 Yeah. Well.

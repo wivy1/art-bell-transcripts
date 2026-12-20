@@ -1949,7 +1949,7 @@ I don't know answers for any of that. Do you believe that we did not go to the m
 I don't have any definitive proof, but I just wonder why we aren't able to prove that.
 
 [02:26:50] Art Bell:  
-Is that what you lean toward? Is that what you lean toward believing that we didn't go?
+Is that what you lean toward believing that we didn't go?
 
 [02:26:54] Caller 11:  
 Well, I've just had people show me some books. Like one is how NASA mooned America.

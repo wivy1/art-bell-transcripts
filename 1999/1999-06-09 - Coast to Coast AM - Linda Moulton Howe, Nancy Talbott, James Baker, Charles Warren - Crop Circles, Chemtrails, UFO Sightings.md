@@ -181,7 +181,7 @@ Well, the air traffic here is quite normal, departures and arrivals and flyovers
 Well, what especially was unusual about what you called the checkerboard?
 
 [00:26:45] Charles Warren:  
-Well, that was very strange looking to me. It had I'd say about four lines running east to west and two lines running north to south. However, the lines didn't go from horizon to horizon like the other lines did. They came to an abrupt stop, which is hardly unusual. You just can't shut off a contrail.
+Well, that was very strange looking to me. It had I'd say about four lines running east to west and two lines running north to south. However, the lines didn't go from horizon to horizon like the other lines did. They came to an abrupt stop, which is highly unusual. You just can't shut off a contrail.
 
 [00:27:06] Linda Moulton Howe:  
 I think you said it looked like somebody was playing tic-tac-toe in the sky, and that - but they weren't playing with the circles.

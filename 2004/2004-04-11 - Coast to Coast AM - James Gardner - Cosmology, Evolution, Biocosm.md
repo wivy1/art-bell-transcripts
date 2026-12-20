@@ -2189,7 +2189,7 @@ I think that there is certainly intelligence and an intelligence that will emerg
 But you only apparently believe that that intelligence will spring from our own loins.
 
 [02:42:19] James Gardner:  
-Yeah, I think that we're an essential element in the process, but I don't think that I don't think this is the first time around.
+Yeah, I think that we're an essential element in the process, but I don't think this is the first time around.
 
 [02:42:27] Art Bell:  
 Right. Why do you not think that we'll be visited by the originators?

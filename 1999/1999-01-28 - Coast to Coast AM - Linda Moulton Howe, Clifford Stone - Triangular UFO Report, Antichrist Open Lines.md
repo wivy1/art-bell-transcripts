@@ -2980,10 +2980,10 @@ And from this he derived that you were the Antichrist.
 Yes, yes, and you know I went and got my ham ticket, and in Salt Lake City. Now,
 
 [02:22:11] Art Bell:  
-Now you're really blown because I don't believe for one second. No, nobody gets a six call in Salt Lake City. Number one,
+Now you're really blown because I don't believe for one second. No, nobody gets a six call in Salt Lake City.
 
 [02:22:18] Caller 25:  
-I got assigned a six call from Salt Lake City, Utah, and then when I moved to
+I did. I got assigned a six call from Salt Lake City, Utah, and then when I moved to
 
 [02:22:23] Art Bell:  
 Let me guess W six six six right.

@@ -643,7 +643,7 @@ And I think we may have to buckle our belts and get ready for that kind of price
 Look, if gasoline was $5 a gallon in the United States, our economy would go kaboom. I mean, we we just couldn't stand it.
 
 [01:00:25] Jim Motavalli:  
-Well, it's because we're so car dependent. We're 96% car dependent in the United States. Only 4% of our trips, particularly commuting trips, are taken via mass transit. We don't have the mass transit infrastructure that Europe has or even Asia has, and we're close to closing Amtrak, which is one of our one of our few public transit links.
+Well, it's because we're so car dependent. We're 96% car dependent in the United States. Only 4% of our trips, particularly commuting trips, are taken via mass transit. We don't have the mass transit infrastructure that Europe has or even Asia has, and we're close to closing Amtrak, which is one of our few public transit links.
 
 [01:00:48] Art Bell:  
 Yes. So, you know, practically and honestly, Kyoto Treaty or not, Jim, the the you know stopping this or turning it around would mean such a drastic lifestyle change that it's not going to happen.
@@ -1886,7 +1886,7 @@ So that's one thing we we need to look at. I think we need to look at our consum
 Well, you said solutions, but what you've been giving me here sounds pretty. I don't know. Not exactly optimistic.
 
 [02:39:03] Jim Motavalli:  
-Well, no, but I just think we need to look at our consumption. A lot of what we do, a lot of what we do is waste, and I don't think it's-I don't think our consumption patterns make us happy all the time.
+Well, no, but I just think we need to look at our consumption. A lot of what we do is waste, and I don't think our consumption patterns make us happy all the time.
 
 [02:39:15] Art Bell:  
 All right, people are waiting. First-time caller line, you're on the air with Jim Motavalli. Hello. Hello.

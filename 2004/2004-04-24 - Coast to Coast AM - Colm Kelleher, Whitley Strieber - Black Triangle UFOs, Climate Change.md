@@ -303,7 +303,7 @@ Now this attempts to get this skull studied in the within the U.S. community fai
 Indeed, and I don't know how that happens to science within maybe a very strong, powerful nation like ours gets stodgy, and maybe the academic community tends to get stodgy, and why careers are you know held on certain theories, and if those theories get in trouble, then you know the feeling is the career gets in trouble too, and so.
 
 [00:40:31] Whitley Strieber:  
-Well, that's right. In this in it's very true in this country if you make a if you make an assertion against theory that proves to be wrong, your career is in jeopardy.
+Well, that's right. In this in it's very true in this country if you make an assertion against theory that proves to be wrong, your career is in jeopardy.
 
 [00:40:44] Art Bell:  
 Yeah.
