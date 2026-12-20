@@ -1439,7 +1439,7 @@ And recent, the most recent one, actually, I was listening to Art Bell, and I fe
 Well, as people begin, as people learn to have this experience, as have it more and more, you will stay in it longer. If there's anything, any strong emotion will pull you out of the experience. So if you get very frightened, or actually if you get really excited, a lot of people when they have their first lucid dream will get so excited that they will bring themselves out of the dream. So what you want to do is to kind of maintain an emotional kind of sense of detachment a little bit. The other thing that you can do is, quite often, as you're coming out of a lucid dream, you can feel yourself. You know, start to come out. You can rub your hands together, or the other thing that you can do that's found we found as effective is to twirl. And there's something about that that will keep you in the dream state. So what I do, I can feel, I can actually feel myself when I'm in a lucid dream. About two or three seconds before I'm going to come out of it, I can feel it, and if I can spin, I can stay in it quite often. But the other thing is that as you just as you have these experiences more and more, you'll stay in it for a longer period of time.
 
 [02:23:11] Art Bell:  
-Doctor.
+Doctor?
 
 [02:23:12] J. Timothy Green:  
 Yes.

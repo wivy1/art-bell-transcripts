@@ -1045,7 +1045,7 @@ Well, by the time the Antarctic has melted. I don't know that there's going to b
 Hello there, Art. So good to have you back again. I wonder if the professor knows much about T. Boone Pickens, if what he thinks about his huge windmill farms, if that's going to provide any solution for us. And could you combine the Stanley Steamer process with the Tesla battery and perhaps form a really wonderful propulsion system? What would it be his opinion in that area?
 
 [02:20:50] Peter Ward:  
-Well, for the first, I certainly applaud Pickens and his effort to diversify energy. That's what we need to do. We cannot have just one. I don't- The second question, I don't- I'm not familiar with it. Maybe you could tell me how it's going to work.
+Well, for the first, I certainly applaud Pickens and his effort to diversify energy. That's what we need to do. We cannot have just one. The second question, I'm not familiar with it. Maybe you could tell me how it's going to work.
 
 [02:21:05] Art Bell:  
 No, he can't because he's not here anymore. Okay,

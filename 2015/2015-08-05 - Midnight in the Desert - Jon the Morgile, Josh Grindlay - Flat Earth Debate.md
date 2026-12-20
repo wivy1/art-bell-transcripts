@@ -824,7 +824,7 @@ The great circle.
 Yeah. Yeah. In other words, if you go north and then around, as if you know, it's a globe, a ball.
 
 [00:51:00] Jon the Morgile:  
-Well, because you got to understand the flat Earth is sort of like the globe model, but it's wrapped around the North Pole. You haven't you have to study the model to understand it. You're trying to apply globe model laws and maps to the flat Earth map. Yes, you got to understand.
+Well, because you got to understand the flat Earth is sort of like the globe model, but it's wrapped around the North Pole. You have to study the model to understand it. You're trying to apply globe model laws and maps to the flat Earth map. Yes, you got to understand.
 
 [00:51:16] Art Bell:  
 I'm just talking mileage here.

@@ -392,7 +392,7 @@ All right, where are you?
 This is Michael. I mean, excuse me. This is the professor. Haven't heard from me for a while. The
 
 [00:24:59] Art Bell:  
-Professor.
+The professor.
 
 [00:25:00] Caller 6 (Michael):  
 That's right.

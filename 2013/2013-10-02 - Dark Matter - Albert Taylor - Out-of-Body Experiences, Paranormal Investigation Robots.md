@@ -728,7 +728,7 @@ Awesome, totally awesome. Thank you very much.
 Yeah, thank you. Let me ask this: Can you? It's a sensitive question. I mean, if you wanted to, are you now to the point, Doctor Taylor, where you can actually cause yourself to go to a specific purpose. In other words, if you want to meet your mother, you can somehow do it.
 
 [02:09:58] Albert Taylor:  
-Well, one of the things I learned a long time ago is that I can go anywhere or interact with almost anyone if I have an emotional contact connection with them. So, because of my connection with my mother, definitely to go visit the Bahamas, probably not because I you don't those are things you don't care about unless you have some emotional connection. So, definitely with my deceased loved ones, I've had they came to me first. I didn't believe in them; they came to me first. But definitely capable of interacting with the deceased loved ones, and it's extremely.
+Well, one of the things I learned a long time ago is that I can go anywhere or interact with almost anyone if I have an emotional contact connection with them. So, because of my connection with my mother, definitely to go visit the Bahamas, probably not, because those are things you don't care about unless you have some emotional connection. So, definitely with my deceased loved ones, I've had they came to me first. I didn't believe in them; they came to me first. But definitely capable of interacting with the deceased loved ones, and it's extremely.
 
 [02:10:34] Art Bell:  
 Yes, I would like to. I would like to ask this, Doctor Taylor. What do you now understand about the nature of death?
