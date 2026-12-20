@@ -440,7 +440,7 @@ I think in my experiences, I would say that Bill Gates was predestined to be Bil
 The thing that bothers me about that, Jeffrey, is that that means we're sort of all little marionettes, right, dancing to a preordained tune.
 
 [00:44:10] Jeffrey Wands:  
-In some cases, I would agree with you, but there are different elements of the map where I call the GPS changes, because we kind of go through a different, you know, longitude and latitude, and you know, I use Bill Gates as an example, but there's other examples that I know of and I can think of where people have gone through things that are not on the magnitude of Bill Gates, but end up absolutely fulfilling their soul purpose.
+In some cases, I would agree with you, but there are different elements of the map where I call the GPS changes, because we kind of go through a different, you know, longitude and latitude, and you know, I use Bill Gates as an example, but there's other examples that I know of and I could think of where people have gone through things that are not on the magnitude of Bill Gates, but end up absolutely fulfilling their soul purpose.
 
 [00:44:34] Art Bell:  
 Well, I mentioned in the first hour, I've gone some, you know, through some of the biggest mountains of happiness and the biggest valleys of tragedy you can possibly imagine, and so I don't know. I often wonder whether that's all preordained and we're supposed to trudge through these, as Ramona told me, and play out the hand we're dealt, or whether free will enters into all of this someplace or another, that old bitch of free will. What do you think?
@@ -1513,7 +1513,7 @@ Well, it doesn't. Where are you, Jeff? I don't know.
 I'm in New York.
 
 [02:21:55] Art Bell:  
-So you're in New York. That's right. I'm in Manila. In Manila, it's about what 4:41 or so in the afternoon. But doesn't matter. Go ahead and ask your question.
+So you're in New York. That's right. I'm in Manila. In Manila, it's about what 4:41 or so in the afternoon. But it doesn't matter. Go ahead and ask your question.
 
 [02:22:05] Caller 18:  
 Okay. Just a little ditty before I ask the question. When I was 15, I'm 37 years old right now. When I was 15, I went to visit my father in New York, and he took me to the World Trade Centers, and we did go to the observation deck. But when I was standing in front of it, looking up at it, and going, "Wow, this thing is really, really tall," he was telling me about some sway factor of buildings that it has because of wind and earthquakes and whatnot, and I thought to myself at that moment, "Wow, imagine if this thing tipped over and it crashed in on New York." And it's for me, it's just a coincidence that I would think something like that at the time, but I did think it, and I'll always remember thinking it. And it was a beautiful sight looking from the observation deck and just looking out across New York. My question for you, Jeff, is: Do you think that thought itself is manifested as a perceivable frequency or vibration, like throwing a stone in a lake, which can be used by everyone to predict the future, depending on their level of knowingness? And my second question is for you both.

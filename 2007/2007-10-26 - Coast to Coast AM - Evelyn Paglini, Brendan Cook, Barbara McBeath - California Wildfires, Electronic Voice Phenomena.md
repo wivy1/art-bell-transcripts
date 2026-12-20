@@ -317,7 +317,7 @@ I have a question for Ms. Paglini. My friend has a prototype electric car, and i
 All right. Well, that's that's an interesting question. Is certainly as the price of gasoline goes through the roof, we're going to have to eventually get something like that, but again, I'm not sure that Evelyn has focused on this particularly, or that's come to her. Evelyn,
 
 [00:26:20] Evelyn Paglini:  
-It has not really come to me. I do know that we are going to naturally need alternative fuels and other ways of transportation, but no, I haven't.
+No, it has not really come to me. I do know that we are going to naturally need alternative fuels and other ways of transportation, but no, I haven't.
 
 [00:26:30] Art Bell:  
 Okay, and again, you're not like your talent, Evelyn, is not like that of a remote viewer. In other words, you can't specifically go out and look, or can you, at a certain subject and get an answer?

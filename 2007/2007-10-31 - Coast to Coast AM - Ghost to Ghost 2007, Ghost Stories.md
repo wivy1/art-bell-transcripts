@@ -1678,7 +1678,7 @@ Yeah. So I was waiting to tell you that.
 That's a true story?
 
 [02:25:16] Caller 37 (Andrew):  
-True story. And the next morning, I went in and I had that radio set to FM, and you guys are on AM, and it was changed to AM. So it really happened. So and it was off too.
+True story. And then the next morning, I went in and I had that radio set to FM, and you guys are on AM, and it was changed to AM. So it really happened. So and it was off too.
 
 [02:25:28] Art Bell:  
 That's the power. I appreciate the call, sir. Thank you. Yes, indeed. The power. Wildcard line, you're on the air. Good morning.
@@ -1801,7 +1801,7 @@ Hey, Art. I'm in. All right. Great. How are you doing tonight?
 I'm just fine, sir. Don't have a lot of time here, so right on.
 
 [02:32:53] Caller 41:  
-Here we go. This is it. Okay. Wow. Okay. I'm escorting my this girlfriend of mine. She's a friend, and her boyfriend just died, and so we get there. I knew the guy, but not very well, so I leave her alone for a moment with you know there at the gravesite with the boyfriend, and I'm walking, and I come across this dug up grave that someone's going to be laid down to rest tomorrow, the next day. So I, crazy as it was, I was in my early twenties. I go, wow, you know, how would it feel to just lay down in something like this? So I jump in, you know, I jump in this thing right, and oh boy, and so that night, I'm in bed and this lady appears right, and she goes, you know, I really don't appreciate you laying where I'm going to be laid to rest, you know. In other words,
+Here we go. This is it. Okay. Wow. Okay. I'm escorting my this girlfriend of mine. She's a friend, and her boyfriend just died, and so we get there. I knew the guy, but not very well, so I leave her alone for a moment with you know there at the gravesite with the boyfriend, and I'm walking, and I come across this dug up grave that someone's going to be laid down to rest tomorrow, the next day. So I, crazy as it was, I was in my early twenties. I go, wow, you know, how would it feel to just lay down in something like this? So I jump in, you know, I jump in this thing right, and oh boy, and so that night, that night, I'm in bed and this lady appears right, and she goes, you know, I really don't appreciate you laying where I'm going to be laid to rest, you know. In other words,
 
 [02:33:57] Art Bell:  
 Yes.

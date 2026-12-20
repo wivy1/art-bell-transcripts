@@ -606,7 +606,7 @@ Because they think it's Canada now, because the magnetic pole has actually shift
 I had R. W. Whitfield on the program. He thought the magnetic poles would shift. There would be one very quick shift. Do you agree with that?
 
 [01:02:51] Sean David Morton:  
-It's possible. It it seems to be shifting very gradually now. However, it there does seem to be in in what I see in my visions. I don't see the planet flipping all the way over as many as many people see. I don't think unless there is a meteor and the visions that I've had are that there is a meteor that strikes Europe, but it's very very far off in the distant future. Well, it's like twenty.
+It's possible. It it seems to be shifting very gradually now. However, it there does seem to be in in what I see in my visions. I don't see the planet flipping all the way over as many as many people see. I don't think unless there is a meteor and the visions that I've had are that there is a meteor that strikes the Earth, but it's very very far off in the distant future. Well, it's like twenty.
 
 [01:03:16] Art Bell:  
 Do you know where it strikes?

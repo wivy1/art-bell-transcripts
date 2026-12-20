@@ -161,7 +161,7 @@ That's exactly right.
 Yeah, yeah.
 
 [00:19:23] Linda Moulton Howe (recording):  
-And that's what it has to get on the inside to cut through a whole piece. Right. But if it gets to you from all of your experience, that there would be five punchouts that were scrap material from alloy production that would each weigh exactly 150 milligrams.
+And that's what it has to get on the inside to cut through a whole piece. Would it make sense to you from all of your experience that there would be five punchouts that were scrap material from alloy production that would each weigh exactly 150 milligrams?
 
 [00:19:46] Charlie Maak (recording):  
 The

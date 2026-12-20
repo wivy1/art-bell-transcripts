@@ -166,7 +166,7 @@ Well, for one thing, they'd have hundreds of windows to board up. Just in this s
 Oh, yeah. Yeah, you used to have that cat you talked about. Did you bring that with you to the Philippines?
 
 [00:26:29] Art Bell:  
-I know. I brought two of them. I brought Abydos and Yeti are both here, and they don't much like typhoons.
+No, I brought two of them. I brought Abydos and Yeti are both here, and they don't much like typhoons.
 
 [00:26:36] Caller 3 (Lucas):  
 Yeah, I can imagine they're probably scared right now.
@@ -691,7 +691,7 @@ Yes, I believe that. I don't believe everybody stays as a ghost, but I think the
 Now, as you well know, they made a movie fairly recently about all of this called White Noise. What was your reaction to that movie, Barbara?
 
 [01:12:13] Barbara McBeath:  
-Well, it was supposed to be about EVP, and it really wasn't. And how they portrayed the entities in there-they were supposed to be ghosts. I didn't like it. I did not like that movie.
+Well, it was supposed to be about EVP, and it really wasn't. And how they portrayed the entities in there, if they were supposed to be ghosts, I didn't like it. I did not like that movie.
 
 [01:12:28] Art Bell:  
 I guess I kind of had the same reaction. Of course, you know they were trying to produce a scary movie, and they certainly did that. But you didn't-I guess you felt it wasn't fair to EVP.
