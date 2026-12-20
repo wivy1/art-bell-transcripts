@@ -373,7 +373,7 @@ Well, I'm away from it. Okay.
 All right.
 
 [00:39:44] Caller 5 (Anthony):  
-Well, what I want to say is I think the experiment again. I mean, because while you don't need the proof, and I mean, I believe it's true, you have an opportunity that probably not many other people in the world have the opportunity, and that is to organize something like this again and to prove it to the rest of the world.
+Well, what I want to say is I think you should do the experiment again. I mean, because while you don't need the proof, and I mean, I believe it's true, you have an opportunity that probably not many other people in the world have the opportunity, and that is to organize something like this again and to prove it to the rest of the world.
 
 [00:40:00] Art Bell:  
 Huh? Yeah, I suppose that's absolutely right. I wonder what the consequences. What do you think the consequences of proving it to the rest of the world are? In other words, it's so radical, and I believe we could do it. We could do it, but if we prove this to the world, there's going to be a whole lot of change in thinking going on out there.

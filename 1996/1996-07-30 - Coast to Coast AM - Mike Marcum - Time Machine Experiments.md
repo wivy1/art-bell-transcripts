@@ -1540,10 +1540,7 @@ Okay, so none of this stuff was videotaped.
 Unfortunately. No.
 
 [00:54:51] Art Bell:  
-No,
-
-[00:54:51] Art Bell:  
-This caller, hold on a second, because I can remember the original story when he was on the air. Uh huh. He got the screw through, but what was controlling this was this little laser that he had taken out of literally out of a
+No, this caller, hold on a second, because I can remember the original story when he was on the air. Uh huh. He got the screw through, but what was controlling this was this little laser that he had taken out of literally out of a
 
 [00:55:05] Mike Marcum:  
 CD player.

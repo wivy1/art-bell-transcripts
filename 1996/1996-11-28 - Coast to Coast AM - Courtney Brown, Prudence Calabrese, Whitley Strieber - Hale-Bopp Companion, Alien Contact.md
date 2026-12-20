@@ -577,7 +577,6 @@ Now all that I know is that it had some type of complicated pattern to it, and t
 [01:00:07] Prudence Calabrese:  
 Sure.
 
-[01:00:07] Prudence Calabrese:  
 But but this pattern apparently is very complex, and so it it seems to rule out some type of natural natural means. And they're working on decoding it. They don't know what it.
 
 [01:00:20] Art Bell:  
@@ -1010,10 +1009,7 @@ I bet you did. And so I have a lot of respect for you on that level. And I, you 
 All right. And Jeff, one thing that I'd like to to bring up is that there have been rumors that other other people also have some type of confirmation that there is an object out there, and we're hoping that that this is going to give them enough courage to, at the very least, pass their information on to someone who's willing to come forward with the information. So
 
 [01:30:56] Caller 1 (Jeff):  
-Yeah,
-
-[01:30:56] Caller 1 (Jeff):  
-Well, if this information is all correct, I think it's a it's a wonderful thing. I really do. I have no fear, and I think people need to be relieved of their fear.
+Yeah, well, if this information is all correct, I think it's a it's a wonderful thing. I really do. I have no fear, and I think people need to be relieved of their fear.
 
 [01:31:04] Art Bell:  
 I hope it's a wonderful thing. Yeah. Well, well, I guess we'll find out. Thank you, my friend. Yes, I guess we will. And the bottom line is that once you understand what's going on here, that this is an artificial object, that we do have radio telescope signals that have been received that don't seem ambiguous in terms of whether they are natural or not natural. Then I guess you're going to conclude. I mean, this this thing is larger than Earth. Pretty much, it's going to do what it wants to do.

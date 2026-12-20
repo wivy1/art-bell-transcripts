@@ -443,7 +443,7 @@ Yeah,
 And in their wildest imaginings, they can't imagine how you could have water for billions of years at the equator of Mars. So they're claiming, oh, the hydrogen has to be locked up in something else, but that undercuts the simple, you know, Occam's razor model.
 
 [00:17:05] Art Bell:  
-You're the most reasonable explanation. Is this water? Is it there?
+You have the most reasonable explanation. Is this water? Is it there?
 
 [00:17:09] Richard C. Hoagland:  
 It is. So if it has been there billions of years, then it means boys and girls in NASA that it wasn't there billions of years ago, it's only been there for a few million years since Mars went through this incredible catastrophe.

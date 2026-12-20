@@ -289,7 +289,7 @@ All right.
 Thank you.
 
 [00:35:46] Art Bell:  
-All right. Thank you very much for the call. And I think I would, if both desired, put them together. I have had no such request as of yet. Wildcard line, you're on the air.
+All right. Thank you very much for the call. And I think I would, if both desired it, put them together. I have had no such request as of yet. Wildcard line, you're on the air.
 
 [00:35:58] Caller 11:  
 Yeah. Hi.

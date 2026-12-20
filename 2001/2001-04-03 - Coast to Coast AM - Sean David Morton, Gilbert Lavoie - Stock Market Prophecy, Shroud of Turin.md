@@ -383,7 +383,13 @@ No argument on all that then. All right, doctor, hold on. We're at the bottom of
 Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [01:22:03] Art Bell:  
-We have an internationally recognized expert on the shroud of Turin here, Dr. Gilbert R. Lavoie, and we've got photographic evidence that you might want to follow along with on my website. You might try to make it to his website. You might make it. It's slowing up a little right now as thousands of you hit it. So good luck. There's a lot more information on his website than there is on mine right now. We just got these ten photographs so that you might follow along, just in case what's happening right now began to happen, and his website began to slow down a little bit. My, there are a lot of you out there. A question about the negative to the positive on the shroud of Turin in a moment. Stay right where you are. Back now to Doctor Lavoie, Doctor. I'm going to. I'm afraid I'm going to ask some stupid layman like questions, but going back to 84, the negative of the shroud. Here's what I'm trying to understand. Going, I think everybody knows if you have a negative as a photographer, you can create a positive, and that's what was done here. So what is the surprise? You seem to suggest that how could there be a negative and a positive? I didn't quite understand that.
+We have an internationally recognized expert on the shroud of Turin here, Dr. Gilbert R. Lavoie, and we've got photographic evidence that you might want to follow along with on my website. You might try to make it to his website. You might make it. It's slowing up a little right now as thousands of you hit it. So good luck. There's a lot more information on his website than there is on mine right now. We just got these ten photographs so that you might follow along, just in case what's happening right now began to happen, and his website began to slow down a little bit. My, there are a lot of you out there. A question about the negative to the positive on the shroud of Turin in a moment. Stay right where you are. Back now to Doctor Lavoie, Doctor. I'm going to. I'm afraid I'm going to ask some stupid layman like questions, but going back to 84, the negative of the shroud. Here's what I'm trying to understand. Going, I think everybody knows if you have a negative as a photographer, you can create a positive, and that's what was done here?
+
+[01:25:23] Gilbert Lavoie:  
+Yes.
+
+[01:25:23] Art Bell:  
+So what is the surprise? You seem to suggest that how could there be a negative and a positive? I didn't quite understand that.
 
 [01:25:31] Gilbert Lavoie:  
 Well, first of all, what you have is you have a—if you have a negative, okay?
@@ -872,7 +878,7 @@ Obviously so, yes.
 And but you see that here there's light areas around the eyes.
 
 [02:07:50] Art Bell:  
-I see that.
+I see that, yes.
 
 [02:07:51] Gilbert Lavoie:  
 Under the nose and at the lips, just like we see on the shroud. And it turned out, and that was sort of an awesome moment for me because that image does have some of the appearance of the qualities of what we see on the shroud, light areas around the eyes under the nose and at the lips.

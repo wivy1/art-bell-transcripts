@@ -1107,10 +1107,7 @@ I'm over in Chugiak, Alaska.
 Chugiak, all right.
 
 [01:04:23] Caller 1:  
-Yeah,
-
-[01:04:23] Caller 1:  
-Well, you know, you know Alaska, Art.
+Yeah, well, you know, you know Alaska, Art.
 
 [01:04:25] Art Bell:  
 I do.

@@ -195,7 +195,7 @@ I wonder if anybody else ever heard this because it was publicly broadcast on th
 Well,
 
 [00:25:25] Caller 5 (Richard):  
-I remember. I mean, those days, you got to understand.
+I remember it clearly. I mean, those days, you've got to understand.
 
 [00:25:28] Art Bell:  
 Yeah, but if it had been, that would answer the question of so many conspiracy theorists and quiet them down on that subject. That I think it would be big news.

@@ -1588,7 +1588,7 @@ Good morning to you. What shall we call you?
 Sasha.
 
 [01:26:32] Art Bell:  
-Sasha. That's a nice.
+Sasha. That's a nice name.
 
 [01:26:32] Caller 22 (Sasha):  
 Somewhere in America.
@@ -1660,7 +1660,7 @@ Area 51. Area 51, essentially America, actually America's jewel.
 It is so long as outsiders don't know what the scientists are doing in there, or the remarkable people that have the high IQs and work for the future. They are not. They don't want any contamination from outside abuse, like the general public saying, "Look, what are you doing?" And you explain to them what you are doing, and they call you crazy. They call you a liar. And so the whole surmise is to keep things quiet and keep things rolling for the best of our nation.
 
 [01:29:15] Art Bell:  
-Did you do at Area 51?
+What did you do at Area 51?
 
 [01:29:16] Caller 22 (Sasha):  
 I and as I grew up, I did most of the paperwork for everyone that was entitled there.

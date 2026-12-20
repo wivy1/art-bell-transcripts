@@ -35,7 +35,7 @@ It's actually you're right. It is the first time since your return that I've bee
 Well, thank you very much, and the very same to you. I admire your profession. I watch the practice with absolute religion. It's my favorite TV show of them all. And now you're a defense attorney, so I can identify with you. Anyway, gentlemen, you've got a lot to get on the air.
 
 [00:05:29] Richard C. Hoagland:  
-Well, let's see what Peter. Let me kind of synopsize how we got to where we are tonight by telling everyone that because of Peter's stalwart efforts in the arena of CAUS and legal, you know, assaults against the Freedom Information Act vis-a-vis the DoD and the triangles. Remember the triangles were flying over Phoenix and other places in the country.
+Well, I'll tell you what, Peter. Let me kind of synopsize how we got to where we are tonight by telling everyone that because of Peter's stalwart efforts in the arena of CAUS and legal, you know, assaults against the Freedom Information Act vis-a-vis the DoD and the triangles. Remember the triangles were flying over Phoenix and other places in the country.
 
 [00:05:51] Art Bell:  
 You're asking me, do I remember triangles?
