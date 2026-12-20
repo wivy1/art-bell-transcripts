@@ -337,7 +337,7 @@ Okay.
 Well, first of all, I want to apologize for the oh wow, I had the opportunity to talk to you on the off air, actually. This is the second time I've called you. Unfortunately, Chuck's not here. I can't talk to him now. But Whitley, I have a question. Sure.
 
 [00:16:46] Caller 1 (Justin):  
-Now there are a lot of people out there who say, "Who knows what the hell was thinking?" But do you have anything? Do you do? What do you think this thing is?
+Now there are a lot of people out there who say, "Who knows what the hell this thing is?" But do you have anything? What do you think this thing is?
 
 [00:16:59] Art Bell:  
 All right, that's a straight-out question. Whitley, what do you think it is?
@@ -787,7 +787,7 @@ Whitley, first of all, my first question is: Are you familiar with Arthur C. Cla
 Yeah, I, I think I may have read one of the books. Okay, well, first of all, Arthur
 
 [00:51:24] Caller 9:  
-Arthur's first book was like I think in like the late '60s, and then he collaborated with Gentry Lee, and I think they're on their fourth book right now. And the whole significance of it was like a visitor, kind of like an emissary, that like a huge cylindrical object that came through like in a cometary path that came around the Earth. It was set in the future, and it kept repeating over and over again like a comet.
+Arthur's first book was like I think in like the late '60s, and then he collaborated with Gentry Lee, and I think they're on their fourth book right now. And the whole significance of it was like a visitor, kind of like an emissary, that like a huge cylindrical object that came through like in a cometary path that came around the Earth. It was set in the future, and it kept visiting over and over again like a comet.
 
 [00:51:49] Whitley Strieber:  
 Maybe this is the future it was set in.

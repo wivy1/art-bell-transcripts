@@ -274,7 +274,7 @@ Well, the biggest thing art that I found is fear.
 Yeah.
 
 [00:32:34] Albert Taylor:  
-Yeah. Fear of that fear of the unknown.
+People have fear of the unknown.
 
 [00:32:36] Art Bell:  
 Sure.
@@ -937,7 +937,7 @@ Yes, I am.
 All right. Here's a fax from somebody that I want to read, and then I want to follow it. "Dear Art, please ask Mr. Taylor if, in his travels, he's observed or gained knowledge of things relating to what I call Art Bell calls the quickening." We've had a lot of people on this program in the past talk about earth changes, disastrous things that are yet to come, and that there may be a future of rather immediate disruption. Al, some pretty awful things coming. And you said it was the single warning that you give people if you travel to the future, you may see some something you don't like at all, right? And that would be disturbing. And so since you have done this so carefully, what can you, if you can, tell us about what is to come?
 
 [01:33:13] Albert Taylor:  
-See that that I haven't done as far as what I did see had to do with my life. I and you know I belong to near international association near death studies, like I mentioned before, which is IANS. And if you've read a lot of books by the people Betty Eady, Kimberly Clark Sharp, Hushy Hanta, and a few other people, you'll read that a lot of people have near death and then come back psychic. And not of the out of body experiences I've had aren't quite like that. But see, what I notice is that a lot of these people dwell on doom and gloom, and they predict all these catastrophes and things like that. And me personally, I don't see any reason to tell a person that horrible things are going to happen unless you can do something about it. I'm not into predicting doom and gloom. I do say that we need to
+See that that I haven't done as far as what I did see had to do with my life. And, you know, I belong to the International Association of Near-Death Studies, like I mentioned before, which is IANDS. And if you've read a lot of books by the people Betty Eadie, Kimberly Clark Sharp, Hushy Hanta, and a few other people, you'll read that a lot of people have near death and then come back psychic. And the out-of-body experiences I've had aren't quite like that. But see, what I notice is that a lot of these people dwell on doom and gloom, and they predict all these catastrophes and things like that. And me personally, I don't see any reason to tell a person that horrible things are going to happen unless you can do something about it. I'm not into predicting doom and gloom. I do say that we need to
 
 [01:34:04] Art Bell:  
 Straighten up. Yeah, but see, that sounds a little like you know, you know these things, and your attitude is, why tell people and put them put

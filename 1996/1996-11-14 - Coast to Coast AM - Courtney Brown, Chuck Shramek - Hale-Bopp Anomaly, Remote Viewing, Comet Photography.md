@@ -437,7 +437,7 @@ Literally, they started around eight o'clock. Actually, they started around. To 
 Tell me, what is it?
 
 [00:50:44] Courtney Brown:  
-Well, I've got three testaments here, so I've got to go through all. I got to go through three, but I'll give you one. This is a very, very competent viewer that's done spectacular stuff for us. There's a lot of information. This person's mind extended out to that area as we do in remote viewing, and got and gathered information across time and space to make sense of this thing. Now, understand this was done under blind conditions, meaning the viewer was not told what the target was.
+Well, I've got three sessions here, so I've got to go through all. I got to go through three, but I'll give you one. This is a very, very competent viewer that's done spectacular stuff for us. There's a lot of information. This person's mind extended out to that area as we do in remote viewing, and got and gathered information across time and space to make sense of this thing. Now, understand this was done under blind conditions, meaning the viewer was not told what the target was.
 
 [00:51:11] Art Bell:  
 Right.

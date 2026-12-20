@@ -39,7 +39,7 @@ Yeah, exactly. Yeah. But the group that took me out was the kind that oh, they l
 Who chose? They chose the location, right?
 
 [00:08:26] Ray Crowe:  
-Yes, uh huh. So this old campsite is way back up in the hills, and we'd stayed overnight there. This is up near Yale Reservoir in Washington. Incidentally, you're talking to Portland, Oregon.
+Yes, uh huh. And it was a little campsite, and it was way back up in the hills, and we'd stayed overnight there. This is up near Yale Reservoir in Washington. Incidentally, you're talking to Portland, Oregon.
 
 [00:08:37] Art Bell:  
 Oh, okay, good.
