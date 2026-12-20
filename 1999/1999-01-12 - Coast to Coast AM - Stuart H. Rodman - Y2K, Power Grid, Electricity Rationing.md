@@ -2438,7 +2438,7 @@ How do you feel when you listen to power company employees calling up as we had 
 Well, it's rather disconcerting. I really don't think there's going to be much of a problem I think it's mostly going to be the problem is going to be known for the hysteria that it creates. But I have to look at what my father has done, and I listen to my father. He's a wise man, and it concerns me quite a bit. What can I do? I know I plan on spending next year. I'm 30 years old. I plan on spending next year up there with him and spend the New Year's with my family, and we'll see what happens as it passes.
 
 [02:19:20] Art Bell:  
-Yeah, indeed, we'll see what happens at once. I guess. What you know? What I'm going to do? I'm going to continue to try to bring you guests on Y2K, and on all sides of it, not just those who think something is, you know, something evil this way comes, but people on all sides of the question. We've had quite a few, and I'm going to get quite a few more, and I'm open to having just about anybody on. East of the Rockies, you're on the air. Hi.
+Yeah, indeed, we'll all see what happens at once, I guess. You know what I'm going to do? I'm going to continue to try to bring you an array of guests on Y2K, and on all sides of it, not just those who think something is, you know, something evil this way comes, but people on all sides of the question. We've had quite a few, and I'm going to get quite a few more, and I'm open to having just about anybody on. East of the Rockies, you're on the air. Hi.
 
 [02:19:54] Caller 15 (Dave):  
 Hi, this is Dave in Westmoreland.

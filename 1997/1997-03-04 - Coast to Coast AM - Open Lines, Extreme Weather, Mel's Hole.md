@@ -2621,19 +2621,25 @@ Right, right. Hey, I heard that report about you being a member of all those org
 Well, they're just not
 
 [02:04:24] Caller 41:  
-[unclear] here, then they'll understand the sense of humor.
+Right here, they don't understand the sense of humor.
 
 [02:04:27] Art Bell:  
 That, that's right. And and I guess they're looking for something to say, you know, something to scare people with. Art Bell is a member now of the One World Government. You can no longer trust anything he says. He's one of them.
 
 [02:04:40] Caller 41:  
-Hey, I got a newsflash for you. Yeah, what? We have a chupacabra. My daughter has a pet chupacabra.
+Hey, I got a newsflash for you. Yeah, what? We have a Chupacatra. My daughter has a pet Chupacatra.
 
 [02:04:48] Art Bell:  
 Chupacabra?
 
 [02:04:49] Caller 41:  
-No, hers is a chupacabra. Chupacabra? Yeah, she has a kitten that she named Chupacabra. Ha ha ha ha. I called him Jubie for short. Dad, he doesn't look anything at all like the way the pictures were described. He's soft, fuzzy little critter, very affectionate. Does nibble a little bit, bite a little bit, but so far he hasn't started sucking blood.
+No, hers is a Chupacatra.
+
+[02:04:51] Art Bell:  
+Chupacatra?
+
+[02:04:52] Caller 41:  
+Yeah, she has a kitten that she named Chupacatra. Ha ha ha ha. I called him Chupi for short. Dad, he doesn't look anything at all like the way the pictures were described. He's soft, fuzzy little critter, very affectionate. Does nibble a little bit, bite a little bit, but so far he hasn't started sucking blood.
 
 [02:05:12] Art Bell:  
 Yeah, well, you watch him. You know, they suck the breath from babies in the middle of the night.

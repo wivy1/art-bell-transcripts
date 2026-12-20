@@ -80,7 +80,13 @@ It will fall.
 But the baseball size-I mean, remember a few months ago, maybe it was weeks ago-the reports from Spain and Italy of the huge chunks of ice falling from clear skies.
 
 [00:04:40] Art Bell:  
-The reports continue, by the way. And no one seems to know where they come from. There was a science conference convened. Well, you know, they were talking about aircraft, but they ruled that out. No, in fact, they have come from the atmosphere. And what the hell could make something out of a clear sky that big? What gosh!
+The reports continue, by the way.
+
+[00:04:42] Richard C. Hoagland:  
+And no one seems to know where they come from. There was a science conference convened.
+
+[00:04:46] Art Bell:  
+Well, you know, they were talking about aircraft, but they ruled that out. No, in fact, they have come from the atmosphere. And what the hell could make something out of a clear sky that big? What gosh!
 
 [00:04:57] Richard C. Hoagland:  
 Wouldn't it be maybe something like supercooling of humid layers in ways that have not happened for a long time?

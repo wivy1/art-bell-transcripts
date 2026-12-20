@@ -2057,7 +2057,7 @@ The ultimate DX, right? The ultimate 50 kilowatts.
 Yeah, the ultimate jail sentence and license loss and fired from job and you name it, but I came that close, Harold.
 
 [02:05:17] Harold Ort:  
-And, Art, we wouldn't be able to get a job tuning a radio, let alone working on it. You couldn't install a radio in a car for GM. No? I know. I've known folks that did that at a small daytimer. It was 250 at night, a kilowatt day, graveyard, and they would forget for oh for an hour or two after sunset, maybe conveniently forget to. And you know, you get a call from, oh, I know, 500 miles away.
+And, Art, we wouldn't be able to get a job tuning a radio, let alone working on it. You couldn't install a radio in a car for GM. No? I know. I've known folks that did that at a small daytimer. It was 250 at night, a kilowatt day, graveyard, and they would forget for oh for an hour or two after sunset, maybe conveniently forget to. And you know, you get a call from 500 miles away.
 
 [02:05:46] Art Bell:  
 Oh, I know. I know, but imagine doing that with 50 kW. You bet. Man, well, listen, Harold, tell everybody how they can get your magazine. Of course, on the internet, we have a- on my website we have a link right now, so they could get it that way. Otherwise, if they want to get Popular Communications and start to get informed, the easy way, how do they do it?
