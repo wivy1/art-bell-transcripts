@@ -369,11 +369,11 @@ Quite clear. What's that? And that is exactly how a child would say it.
 [00:31:21] David John Oates:  
 Oh, sure. It has the typical baby sound to it. Now let me move on and play another one on kids. This is at thirteen months of age, and let me set this scene up a little bit. My daughter was in the bath, and she was trying to pick up a cup, and she's pushing the cup along, and she couldn't pick it up, and then she looks up to me, reaches out her hands, and says forwards, "Daddy," okay?
 
-[00:31:50] Unknown Speaker 2:  
+[00:31:50] Art Bell:  
 Right.
 
 [00:31:50] David John Oates:  
-So I'm going to we'll run this forwards first, and listen to the sound, Daddy, right at the very end, okay?
+So I'm going to run this forwards first, and listen to the sound, Daddy, right at the very end, okay?
 
 [00:31:58] Art Bell:  
 All right.
@@ -912,19 +912,19 @@ Well, I can see why. Clearly, I can see why. All right, back to our friend Bill 
 [00:58:59] David John Oates:  
 Bill Clinton. Well, you know, let me start with a light example first. I don't want to get myself into too much trouble here. Okay, and I'm going to do a small clip from his inauguration first.
 
-[00:59:10] Unknown Speaker 2:  
-Okay,
+[00:59:10] Art Bell:  
+Okay.
 
 [00:59:11] David John Oates:  
 And this is actually not Bill speaking. This is someone announcing the inauguration. I want you to notice very carefully about how he talks about the outgoing president George Bush. Okay.
 
-[00:59:23] Unknown Speaker 6:  
+[00:59:23] Art Bell:  
 Sure.
 
 [00:59:25] Wendell Ford (recording):  
 Today our nation bids a gracious goodbye to an outgoing administration and warmly welcomes in a new one as William Jefferson Clinton takes office as the forty-second president of the United States.
 
-[00:59:48] Unknown Speaker 7:  
+[00:59:48] Unknown Speaker 6:  
 Okay.
 
 [00:59:49] David John Oates:  
@@ -987,8 +987,11 @@ The good side of Bill.
 [01:02:02] David John Oates:  
 Okay, so here he is. Here he is talking about America. I don't know. I think I might have played this one last time, but this is talking about an American plane of a shot down over Cuba. Okay.
 
-[01:02:12] Unknown Speaker 6:  
-Yes. All charter air travel from the United States to Cuba will be suspended indefinitely.
+[01:02:12] Art Bell:  
+Yes.
+
+[01:02:13] Bill Clinton (recording):  
+All charter air travel from the United States to Cuba will be suspended indefinitely.
 
 [01:02:20] David John Oates:  
 And backwards he says, denounce this evil.
@@ -1434,7 +1437,7 @@ And backwards we hear what he really said to her, which is "Damn your lust, neve
 [01:19:37] Unknown Speaker 5:  
 Daniel lust never see lovers. God, that's clear. Daniel lust never see lovers. Daniel
 
-[01:19:47] Unknown Speaker 8:  
+[01:19:47] Unknown Speaker 7:  
 Lust
 
 [01:19:47] Art Bell:  
@@ -1632,7 +1635,7 @@ Gotcha.
 [01:26:28] David John Oates:  
 Okay, so here's another client talking about Wolf, and this is all in the same file, so I'm playing it two together. And this man has finished session work with me. He's gone through all the trances, and he's talked about a new direction he has in his life. So I'll run it forward first.
 
-[01:26:47] Unknown Speaker 9 (recording):  
+[01:26:47] Unknown Speaker 8 (recording):  
 Just to implement the program that I've got in my mind. I mean, I can see it. I can actually see it working. You know, and all the things that I read say that it deserves the people.
 
 [01:27:01] David John Oates:  
@@ -1806,7 +1809,7 @@ I can see that clearly, and you were very kind to me. All right, brother, stay r
 [01:32:59] David John Oates:  
 Clear, quite clear. And let me run it backwards again. And this time, I've actually spliced the soundtrack and inserted the speech reversal. And you'll actually hear me finish my uncompleted sentence. And your R before I had a chance to complete it, she chips in and responds because she she's actually responding to the speech reversal. Okay. Here we go. How
 
-[01:33:24] Unknown Speaker 10:  
+[01:33:24] Unknown Speaker 9:  
 Long have you been since I
 
 [01:33:27] David John Oates:  
@@ -1818,10 +1821,10 @@ It certainly is.
 [01:33:35] David John Oates:  
 It explains the whole communication aspect of reverse speech. Here's another one of a very simple nature. I just like to lead into these slowly. I mean, this is such a complex technology. You can't even begin to imagine how far this this goes. It explains so many aspects of human intuition, ESP, extrasensory perception. On its deepest levels, it actually describes how ESP occurs over over long periods, where someone in England can hear what someone is thinking in the United States. Because reverse speech contains the totality of the collective unconscious. All secrets, all human talents, all human abilities are buried down in the deep unconscious mind. And reverse speech explains all of these functions, how they all work. it it will literally it the implications on society are just vast. I know. But let's go to let's go to a simple one. We'll start slowly. This is this is another one like like how old. This is an interview on Australian television, and it's a man who is suspected of sending his wife a threatening letter. Here we go forward.
 
-[01:34:53] Unknown Speaker 11 (recording):  
+[01:34:53] Unknown Speaker 10 (recording):  
 Well, she says it was in your handwriting.
 
-[01:34:55] Unknown Speaker 12 (recording):  
+[01:34:55] Unknown Speaker 11 (recording):  
 Well, then she should produce that letter. And let's, let's have a look.
 
 Have you seen the letter? Yes, I have. Do you want to see it? Yes.
@@ -1847,10 +1850,10 @@ Quite clear.
 [01:35:28] David John Oates:  
 And once again, we'll run the conversations forwards with the reversal superimposed, and you'll actually hear how the reporter responds to what he said backwards rather than what he said forward.
 
-[01:35:41] Unknown Speaker 11 (overlaid reversal):  
+[01:35:41] Unknown Speaker 10 (overlaid reversal):  
 Well, she says it was in your handwriting.
 
-[01:35:45] Unknown Speaker 12 (overlaid reversal):  
+[01:35:45] Unknown Speaker 11 (overlaid reversal):  
 Well then, she should produce that letter. Have you seen the letter? Yes, I have.
 
 Do you see it? Yes.

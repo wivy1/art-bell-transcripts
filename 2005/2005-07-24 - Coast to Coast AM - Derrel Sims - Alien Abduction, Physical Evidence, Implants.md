@@ -2365,25 +2365,25 @@ Yes, it's been a lot of my own money.
 [02:27:07] Art Bell:  
 All right. East of the Rockies, you're on the air with Derrel Sims. Hi.
 
-[02:27:11] Caller 13 (Christian):  
-Hi. This is Christian. I'm calling from Columbia, Missouri.
+[02:27:11] Caller 13 (Clifton):  
+Hi. This is Clifton. I'm calling from Columbia, Missouri.
 
 [02:27:13] Art Bell:  
 Yes, sir.
 
-[02:27:14] Caller 13 (Christian):  
+[02:27:14] Caller 13 (Clifton):  
 Believe it or not, I'm Irish and Cherokee, and believe I've been contacted by the aliens myself. It's very possible, however, that I have some proof I'm holding in my hand. I've got a stone. It's formed into a Native American hide scraper, and it appears to have a computer chip embedded into it. It's about a sixteenth of an inch thick, three inches long, maybe an inch tall. And on one side, it kind of looks like it could be a fossil, but it looks like a computer chip as well. And on the back side, there's little metallic or metal leads like you would find on the bottom side of a computer chip.
 
 [02:27:50] Art Bell:  
 Well, all of that is pretty intriguing. Have you had it looked at?
 
-[02:27:55] Caller 13 (Christian):  
+[02:27:55] Caller 13 (Clifton):  
 No, I've been afraid to actually let anybody have it, but me because I don't want to lose it. Well, I do, however, trust Art quite well. I wouldn't have a problem with that. I've been listening since the early '90s.
 
 [02:28:05] Art Bell:  
 I appreciate that, but please do not send it to me.
 
-[02:28:09] Caller 13 (Christian):  
+[02:28:09] Caller 13 (Clifton):  
 And I agree. I'm hesitant to release it.
 
 [02:28:12] Art Bell:  
