@@ -923,7 +923,7 @@ As I was driving to work, and I mean, I was in my car, and as I was approaching 
 Aswang.
 
 [01:46:53] Caller 8 (John):  
-Vampire type. Aswang. Yes, sir. And she said, and of course, she kind of got worried about me, but I was. And she said it's like a vampire type being, and I thought, is that what the similarity is? Is that what a black-eyed child is related to, is like a vampire type thing?
+Vampire type. Aswang. Yes, sir. And she said, and of course, she kind of got worried about me, but I was going to, and she said it's like a vampire type being, and I thought, is that what the similarity is? Is that what a black-eyed child is related to, is like a vampire type thing?
 
 [01:47:09] Art Bell:  
 Well, good question, David.
@@ -1228,7 +1228,7 @@ Yeah, this is Adam, and I'm an alien abductee, but I have experienced old hag OB
 You've had it all, huh?
 
 [02:10:25] Caller 13 (Adam):  
-I did, especially when I was under ten years old. My shadow person memory. Well, it would happen. I was under seven years old, like five, six, seven, and every not every night, but it was always the same. A dark figure would come toward my bed, and I would see it clearly. Sometimes more clearly than others. Sometimes I was so afraid; it was very threatening, is very terrifying. I would go under the covers, and then it would disappear. But sometimes I felt more empowered, and I would sort of stare at it. And this one time, it got closer and closer, and it manifested more clearly, and I could see it. It was similar to what the other caller said. It looked like I mean, no distinct facial features. It was all dark and smoky and shadowy, but it looked like it was wearing a hood, and I even saw it look like it was carrying a big chain.
+I did, especially when I was under ten years old. My shadow person memory. Well, it would happen. I was under seven years old, like five, six, seven, and every not every night, but it was always the same. A dark figure would come toward my bed, and I would see it clearly. Sometimes more clearly than others. Sometimes I was so afraid; it was very threatening, it was very terrifying. And I would go under the covers, and then it would disappear. But sometimes I felt more empowered, and I would sort of stare at it. And this one time, it got closer and closer, and it manifested more clearly, and I could see it. It was similar to what the other caller said. It looked like I mean, no distinct facial features. It was all dark and smoky and shadowy, but it looked like it was wearing a hood, and I even saw it look like it was carrying a big chain.
 
 [02:11:19] Art Bell:  
 Oh, God! Just so I'm clear, did you say it would go under the covers?

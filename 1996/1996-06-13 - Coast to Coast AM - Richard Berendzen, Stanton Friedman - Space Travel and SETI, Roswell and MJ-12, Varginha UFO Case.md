@@ -179,7 +179,7 @@ And not here, anywhere close to a human being. The last time was in 1908, and th
 If Shoemaker-Levy 9, its multitude of pieces, had plowed into the Earth, there would have been no doubt land and sea strikes, mostly sea because we have mostly sea. What would the effect of Shoemaker-Levy 9 hitting Earth have been?
 
 [00:28:29] Richard Berendzen:  
-You know, it's really quite interesting about that because we didn't know as early as one day prior to the first impact what it would be. I happened to be on a national radio broadcast that day, and one of the callers suggested that there'd be no impact at all, that it was really like a loose a ball of gravel and it would just simply disintegrate in the upper atmosphere of Jupiter. And I said, well, you may be right, you may be wrong. I don't know. Let's see how compacted this object is. It turned out that that was a fairly small comet that brought enormous damage to Jupiter. Many of the impact sites were larger than planet Earth. Many of them imparted more energy than the total nuclear arsenals of Earth combined.
+You know, it's really quite interesting about that because we didn't know as early as one day prior to the first impact what it would be. I happened to have been on a national radio broadcast that day, and one of the callers suggested that there'd be no impact at all, that it was really like a loose a ball of gravel and it would just simply disintegrate in the upper atmosphere of Jupiter. And I said, well, you may be right, you may be wrong. I don't know. Let's see how compacted this object is. It turned out that that was a fairly small comet that brought enormous damage to Jupiter. Many of the impact sites were larger than planet Earth. Many of them imparted more energy than the total nuclear arsenals of Earth combined.
 
 [00:29:09] Art Bell:  
 Now,
@@ -602,7 +602,7 @@ I'm not sure whether anybody's thought about this, but I would like to ask Dr. B
 Well, that's certainly been an interesting hypothesis. It's one that Stephen Hawking in England has written about. It would require extraordinary conditions, and the only time we know of that those kind of extraordinary conditions to have caused such a thing would have been during the Big Bang itself.
 
 [01:14:43] Richard Berendzen:  
-And so Hawking's has done the computations, and others have too, which has suggested that given the exceptional blast of radiation that we think occurred then, in theory there could be very miniature black holes, which would be tiny things, not the mass of a star, but much, much smaller. So far, none have been found, but they're fascinating to think about because they could be anywhere. They could be floating right through our own Earth.
+And so Hawking has done the computations, and others have too, which has suggested that given the exceptional blast of radiation that we think occurred then, in theory there could be very miniature black holes, which would be tiny things, not the mass of a star, but much, much smaller. So far, none have been found, but they're fascinating to think about because they could be anywhere. They could be floating right through our own Earth.
 
 [01:15:10] Art Bell:  
 Well, that's my next question. If we should run into even a miniature black hole, theoretically, what would happen?
@@ -797,7 +797,7 @@ And I have to say this: one of the highlights of the past year, besides finishin
 What a podium to share!
 
 [01:30:32] Stanton Friedman:  
-Yeah, well, yeah, it was kind of strange to watch him on television in front of that because it's a it's an old building, you know, and the audience is right on top of the speakers. I mean, there's no stage or anything, you know. You're just standing there, but you'll be pleased, or I don't know if you'll be pleased. Somebody will be pleased to hear that the topic for debate and the students involved. The men wore tuxes and the women wore gowns. I was congratulated. Was this house believes that intelligent alien life has visited planet Earth? And several of the students were speakers who knew absolutely nothing about the subject, but were very clever in their speaking. Oxford prepares politicians for future life.
+Yeah, well, yeah, it was kind of strange to watch him on television in front of that because it's a it's an old building, you know, and the audience is right on top of the speakers. I mean, there's no stage or anything, you know. You're just standing there, but you'll be pleased, or I don't know if you'll be pleased. Somebody will be pleased to hear that the topic for debate (and the students involved, the men wore tuxes and the women wore gowns, I was incredulous) was “This House believes that intelligent alien life has visited planet Earth.” And several of the students were speakers who knew absolutely nothing about the subject, but were very clever in their speaking. Oxford prepares politicians for future life.
 
 [01:31:16] Art Bell:  
 Indeed.

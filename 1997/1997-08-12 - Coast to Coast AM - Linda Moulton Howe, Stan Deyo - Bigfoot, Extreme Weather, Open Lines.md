@@ -251,7 +251,7 @@ That's pretty. That's good.
 It's all right. Well, anyway, listen. I appreciate your call.
 
 [00:37:29] Caller 2:  
-Thank you, sir. It was honored to speak with you.
+Thank you, sir. It was an honor to speak with you.
 
 [00:37:30] Art Bell:  
 Take care. Objects in mirror are closer than they appear to be. I thought that was pretty good myself. I had something, you know. So many times I get something that I want to read you, and then it's gone the next day. Oh, here it is. Here it is. U.S. Air Force complaints. Now, as you know, maintenance crews are required to sign off. Aircraft maintenance crews, civilian and Air Force, are required to sign off on a problem. You know, a pilot will notice something is wrong with the aircraft, and they write up a little ticket. And if everything goes as it should be, the maintenance guy comes in and fixes whatever the pilot complained about. You know, it's part of FAA regulations and company regulations and so forth, and Air Force regs, of course. And so a sign-off is always required. And somebody sent me a list, an actual maintenance complaint list of U.S. Air Force maintenance crew responses to pilots. Here are just a few of them. Problem: Left inside main tire almost needs replacement. Solution: Almost replaced left inside main tire. Problem: Test flight okay except auto land very rough. That was what the pilot wrote. Test flight okay except auto very rough. Solution, Autoland not installed on this aircraft. Problem, the autopilot doesn't. Signed off, it does now. Problem, something loose in cockpit. Solution, something tightened in cockpit. Problem, evidence of hydraulic leak on right main landing gear. Solution, evidence removed. Evidence removed. Problem, DME volume unbelievably loud. Solution: Volume set to more believable level. DME. I wonder what that is. DME volume level. Unbelievably loud. Solution: Volume set to more believable level. Problem: Dead bugs on windshield. Solution: Live bugs on order. Problem: Autopilot in attitude hold mode produces 200 fpm descent. That'd be feet per minute, I guess, huh? Autopilot. The problem again. Autopilot in attitude hold mode produces a 200 fpm descent. Solution: Cannot reproduce problem on ground. Yeah, that's a pretty good point. Problem. IFF inoperative. Solution. IFF inoperative in off mode. Problem. Friction locks cause throttle levers to stick. Solution. That's what they're there for. And finally, problem number three: engine missing. Solution. Engine found on right wing after brief search. I thought you would enjoy some of those. Anyone who flies would. First time caller line. You're on the air. Hello.
@@ -1304,7 +1304,7 @@ In other words, there's no way to be wrong, so you always excel.
 Exactly, and you know, I have to ask this guy who built Earth. And when you're talking about Mother Earth, you're really talking about God. And you know, along with the quickening, how long does God have to be kicked in the butt by we humans to say, "Okay, that's it." Okay, here's the. I can't take it anymore.
 
 [01:40:23] Art Bell:  
-Here's the key. I don't worship the Earth. You know, as one would worship God, no, or a creator, and maybe or not. I don't know. It depends on you. I don't worship the Earth. I simply am respectful of the.
+Here's the key. I don't worship the Earth. You know, as one would worship God, no, or a creator, and maybe or not. I don't know. It depends on you. I don't worship the Earth. I simply am respectful of the Earth.
 
 [01:40:37] Caller 14 (Fred):  
 I don't worship the Earth either, but I say there are people that do, and
@@ -1424,7 +1424,7 @@ You'd be one of those, huh?
 Might be one of us. All right, my friend.
 
 [01:47:43] Art Bell:  
-Thank you. Right, all the ships at sea. Somebody used to say, right? One night we had to do that. We had to just open a special line for ships at sea. That'd be fun, huh? West of the Rockies, you're on the air.
+Thank you. Right, all the ships at sea. Somebody used to say, right? One night we ought to do that. We ought to just open a special line for ships at sea. That'd be fun, huh? West of the Rockies, you're on the air.
 
 [01:47:57] Caller 16:  
 Hi. Hi, Art. I was wondering about the fidget guy. You know, if he's real, why didn't he go ahead in time to see what's going to happen to you?
@@ -3125,7 +3125,7 @@ So if you get up to the website to go to the Navy's website, I haven't put up th
 Well, Stan, there is no question about this weather thing, we're getting evidence too much of it, frankly, every day here now. I'm curious. On the other, since you're on the other side of the world, yeah. What have what would you say of the weather patterns there? What's the talk there? How is it normal for this kind of time of year, or are there unusual things occurring there?
 
 [03:04:34] Caller 29 (Stan Deyo):  
-Well, it's unusual as far as I'm concerned. I mean, some of the old timers say they think maybe it's psychical weather patterns, but we've had tremendous rains and things like that, and now then all of a sudden it's just bright sunny sky just broke out, and it seems as though what we're getting is weather spinning off of the South Pole. Some tremendous storms have been evident coming off of the naval satellite photos, you can see that the low pressure area spin off the pole, and they do this all the time. But there've been some bigger ones that have arms have been swept up and hit the ports of Australia where we live. I'm not sure yet what the impact would have been over on the eastern states. We've had large landslide over a ski slope a couple weeks back, which killed a few folks and trapped a lot of them. Just the side of the mountain just slid down over over the ski chalet.
+Well, it's unusual as far as I'm concerned. I mean, some of the old timers say they think maybe it's cyclical weather patterns, but we've had tremendous rains and things like that, and now then all of a sudden it's just bright sunny sky just broke out, and it seems as though what we're getting is weather spinning off of the South Pole. Some tremendous storms have been evident coming off of the naval satellite photos, you can see that the low pressure area spin off the pole, and they do this all the time. But there've been some bigger ones that have arms have been swept up and hit the ports of Australia where we live. I'm not sure yet what the impact would have been over on the eastern states. We've had large landslide over a ski slope a couple weeks back, which killed a few folks and trapped a lot of them. Just the side of the mountain just slid down over over the ski chalet.
 
 [03:05:25] Art Bell:  
 Yeah, there was a lot of coverage on CNN about that.
@@ -3461,7 +3461,7 @@ Well, the thing is, what other point I wanted to make is even a lot of people th
 I know.
 
 [03:22:44] Caller 31:  
-So the point is, the union goes down the tubes, everybody's going to take cuts. Even non union people are going to take cuts.
+So the point is, if the union goes down the tubes, everybody's going to take cuts. Even non union people are going to take cuts.
 
 [03:22:51] Art Bell:  
 Well, that that may or may not be. I think though that if the strike goes on, everybody's going to get hurt. Everybody.

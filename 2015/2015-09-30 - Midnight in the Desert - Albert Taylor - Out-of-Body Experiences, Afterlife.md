@@ -582,7 +582,7 @@ Okay, I don't think you can cause it to happen. I don't think you have that much
 Okay, I'm going to stop you again because that's so interesting. You're saying this has been a genetic trait in your family.
 
 [00:58:04] Albert Taylor:  
-Along for a long as far back as I can remember, great-great-grandmother. It's been told we since I was a little kid, and it's. But I've always thought that's what it was, and it's always been something terrible and horrifying, and none of us liked it. And I was the first one to change and just try to be an observer and discover a whole new aspect.
+Along for a long as far back as I can remember, great-great-grandmother. It's been told we since I was a little kid, and it's. But I've always thought that's what it was, and it's always been something terrible and horrifying, and none of us liked it. And I was the first one to change and just try to be an observer and discover a whole new aspect to it.
 
 [00:58:25] Art Bell:  
 Really? Okay.

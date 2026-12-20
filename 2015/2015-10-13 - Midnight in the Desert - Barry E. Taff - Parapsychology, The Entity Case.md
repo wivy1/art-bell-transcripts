@@ -269,7 +269,7 @@ Not all the time. We also- The temperature drop was also correlated with a disgu
 Right,
 
 [00:32:21] Barry E. Taff:  
-And you know we smelled it. We didn't. We smelled it. We didn't. We brought in a Hewlett-Packard sniffer, and it couldn't pick up anything. Then we began seeing these strange pops of light. And we, what's this? And so we saw them. We then tried to control Doris's environment. We put up poster boards over walls and ceiling, over the windows. This was happening primarily in her main bedroom.
+And you know we smelled it. We didn't. We smelled it. We didn't. We brought in a Hewlett-Packard sniffer, and it couldn't pick up anything. Then we began seeing these strange pops of light. And we, what's this? And so we saw them. We then tried to control Doris's environment. We put up poster boards over the walls and ceiling and over the windows. This was happening primarily in her main bedroom.
 
 [00:32:51] Art Bell:  
 Can I ask you when you say pops? I actually have a couple questions. When you say pops of light, what do you mean?
