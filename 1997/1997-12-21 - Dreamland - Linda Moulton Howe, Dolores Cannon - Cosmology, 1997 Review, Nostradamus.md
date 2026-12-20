@@ -1055,7 +1055,10 @@ In the quatrain, the name Diane is in the French, but in the interpretation, Dia
 All right, West of the Rockies, you're on the air with Dolores Cannon. Where are you calling from, please?
 
 [01:23:22] Caller 5:  
-Lansing, Michigan. All right. Yes. My question would be, if the Antichrist was able to be, let's say, picked up in some form and contained, would that affect the outcome of Miss Fuller's quatrain things there? Quatrain things.
+Lansing, Michigan. All right. Yes. My question would be, if the Antichrist was able to be, let's say, picked up in some form and contained, would that affect the outcome of Miss Fuller's quatrain things there?
+
+[01:23:45] Art Bell:  
+Quatrain things?
 
 [01:23:47] Dolores Cannon:  
 I think you mean if he was taken away some way, that and contained, would that affect it?

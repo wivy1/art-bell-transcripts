@@ -512,7 +512,7 @@ And by the way, regarding the feedback, watch this. I think I can do it live.
 Oh, that would be great.
 
 [01:06:16] Art Bell:  
-Here we go. Watch this, folks. Hear that? Hear that feedback? That's feedback coming from the speaker near a microphone, my mic, and I can turn it up. And you can get feedback. I don't know how that's coming over the air, but that's feedback. All right. As I say, I had to pull a trick to do that because they have a special mechanism, obviously, to turn the speakers off when the microphone is on, which I just defeated in a way here. So that's feedback, and surely it is endless, and surely it is continues to compile itself in numerically, presumably, infinitely. It would be infinity, wouldn't it?
+Here we go. Watch this, folks. Hear that? Hear that feedback? That's feedback coming from the speaker near a microphone, my mic, and I can turn it up. And you can get feedback. I don't know how that's coming over the air, but that's feedback. All right. As I say, I had to pull a trick to do that because they have a special mechanism, obviously, to turn the speakers off when the microphone is on, which I just defeated in a way here. So that's feedback, and surely it is endless, and surely it continues to compile itself numerically, presumably, infinitely. It would be infinity, wouldn't it?
 
 [01:06:59] Gary E. Schwartz:  
 Yes.
@@ -1103,7 +1103,7 @@ Processing it.
 Yeah.
 
 [01:51:57] Gary E. Schwartz:  
-So, in you know, when you look at the data suggests what it's not like a dead memory that's coming off a you know a CD that's not changing. Right. But it's something that's as alive as you and I are, which is most interesting.
+So, in you know, when you look at the data, the data suggests what? It's not like a dead memory that's coming off a you know a CD that's not changing. Right. But it's something that's as alive as you and I are, which is most interesting.
 
 [01:52:10] Art Bell:  
 It is a certainly is. Are you familiar with people like, for example, I've interviewed a man named James Van Praagh.

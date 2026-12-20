@@ -1033,7 +1033,7 @@ Well, if you were to file a story on the possibility of a large, devastating ear
 In what sense? Sorry.
 
 [01:52:20] Art Bell:  
-Well, in other words, Kobe had earthquake hot news in Japan, so they might be likely to run a story of the sort that you've been talking about tonight. but in the normal everyday, if you were to try to file that same story today, it probably wouldn't get attention. But it wouldn't get run, would it?
+Well, in other words, Kobe had earthquake hot news in Japan, so they might be likely to run a story of the sort that you've been talking about tonight. but in the normal everyday, if you were to try to file that same story today, it probably wouldn't get attention, probably wouldn't get run, would it?
 
 [01:52:40] Peter Hadfield:  
 Well, I mean, you mean if we're looking back on the Kobe earthquake?

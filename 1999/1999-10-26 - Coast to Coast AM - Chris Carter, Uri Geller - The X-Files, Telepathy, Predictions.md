@@ -871,7 +871,7 @@ Okay, here goes, Art. But we all must remember this is a light-hearted experimen
 All right, all right, call right now. You know what the numbers are, folks. But may I ask you why it works? Why does it work?
 
 [01:22:24] Uri Geller:  
-I, you see, Art, I wish I knew. I can tell you one thing. Yes, there are a few watches that you shake them or you warm them and all that. They will start ticking for a few minutes and stop. But I had thousands and thousands of reports from around the world from people who told me that they took their watches and pocket watches and clocks to watchmakers many times, and the watchmakers sent them home. They forget it. There's a broken part. It'll never work. Just keep it as a sentimental memento. I believe that when we say one, two, three work, we do unleash an energy, and we visualize the watch working. And somehow, I don't know the technicality of it, but somehow that energy penetrates the watch and fixes it. It's that simple, and it's actually quite amazing because some the reaction is is just staggering from people. So now, if your phone lines are, we're not busy from before.
+I, you see, Art, I wish I knew. I can tell you one thing. Yes, there are a few watches that you shake them or you warm them and all that. They will start ticking for a few minutes and stop. But I had thousands and thousands of reports from around the world from people who told me that they took their watches and pocket watches and clocks to watchmakers many times, and the watchmakers sent them home. They forget it. There's a broken part. It'll never work. Just keep it as a sentimental memento. I believe that when we say one, two, three work, we do unleash an energy, and we visualize the watch working. And somehow, I don't know the technicality of it, but somehow that energy penetrates the watch and fixes it. It's that simple, and it's actually quite amazing because some of the reaction is is just staggering from people. So now, if your phone lines are, we're not busy from before.
 
 [01:23:29] Art Bell:  
 Oh, don't worry about that.
@@ -1768,7 +1768,7 @@ Anyways, I have a question. I'm a longtime student and colleague of Dr. J.J. Hur
 All right, sir. Hold on, hold on. Let's go ahead and ask him. Is it possible that under the left paw of the Sphinx will be found something that would provide that commonality? Cayce said so.
 
 [02:20:12] Uri Geller:  
-You know, Art. I always wanted to find something that will be earth-shattering archaeologically.
+You know, Art. I always wanted to find something that would be earth-shattering archaeologically.
 
 [02:20:19] Art Bell:  
 Yes.
