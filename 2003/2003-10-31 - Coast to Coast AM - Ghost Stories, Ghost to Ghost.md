@@ -2602,7 +2602,7 @@ Yeah, I take it that's a problem on the other side that you're not seen, you're 
 Yeah, it seems if you can see them or feel them that they you become a magnet for them.
 
 [02:37:11] Art Bell:  
-That all that that would also make sense. I mean, if they finally find somebody who can either sense them or know they're there, and you know, is acknowledging them, giving them feedback, something they don't have on the other side, then naturally they're going to you know they're going to be drawn to that person.
+That would also make sense. I mean, if they finally find somebody who can either sense them or know they're there, and you know, is acknowledging them, giving them feedback, something they don't have on the other side, then naturally they're going to you know they're going to be drawn to that person.
 
 [02:37:25] Caller 27 (Jerry):  
 Well, unfortunately, I had a very bad one that stuck to me and stayed with me for several years, and occasionally still does little things to let me know that he's still around.

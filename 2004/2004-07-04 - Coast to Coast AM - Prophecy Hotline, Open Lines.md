@@ -2296,7 +2296,13 @@ Yes. I see. All in combination together as a secret operative, where they were t
 Yes.
 
 [02:17:09] Caller 33:  
-And transforming them, brainwashing them. There was complete perjury. All of this happened to you. All of this happened to me, and I have proof of much of this in documents, in abuse of law, in harassment.
+And transforming them, brainwashing them. There was complete perjury.
+
+[02:17:17] Art Bell:  
+All of this happened to you?
+
+[02:17:19] Caller 33:  
+All of this happened to me, and I have proof of much of this in documents, in abuse of law, in harassment.
 
 [02:17:29] Art Bell:  
 So who do you go to?

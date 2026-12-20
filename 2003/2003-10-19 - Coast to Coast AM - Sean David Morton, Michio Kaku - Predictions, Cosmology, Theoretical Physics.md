@@ -26,7 +26,7 @@ Yeah, yeah, it is. And so, but what we're going to focus on, I think, for the fi
 What do you think the pyramid is, by the way?
 
 [00:03:49] Sean David Morton:  
-I think that it's a- I think it's a clock in stone. I think it was used as a hall of initiation, which is one of the things that Edgar Cayce said that it was used for the initiates, and that this initiate
+I think it's a clock in stone. I think it was used as a hall of initiation, which is one of the things that Edgar Cayce said that it was used for the initiates, and that this initiate
 
 [00:04:02] Art Bell:  
 Initiate into what? Into some sort of secret society?
@@ -1127,7 +1127,7 @@ The spaceship is falling at the same rate you are.
 All right. So when our elevator gets to 22,300 miles or whatever, what do we experience?
 
 [01:44:59] Michio Kaku:  
-Well, we experience less gravity simply because the Earth's gravity is less. The Earth's gravity is less because of the inverse square law. Yes, you weigh a little bit less on the moon on the satellite, but you would still weigh something. You would not have weightlessness because you would still be tugged by the Earth's gravity. However, you have the illusion of weightlessness because everything falls at the same rate in free fall.
+Well, we experience less gravity simply because the Earth's gravity is less. The Earth's gravity is less because of the inverse square law. Yes, you weigh a little bit less on the satellite, but you would still weigh something. You would not have weightlessness because you would still be tugged by the Earth's gravity. However, you have the illusion of weightlessness because everything falls at the same rate in free fall.
 
 [01:45:22] Art Bell:  
 Well, as we went up, where would this illusion begin?

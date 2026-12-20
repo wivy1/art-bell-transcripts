@@ -1574,7 +1574,7 @@ It's a, it's a, it's an. I'm not sure.
 It's okay. That's.
 
 [01:33:10] Michael Heiser:  
-I need to be. I need to be persuaded, but I think it would be really neat.
+I need to be persuaded, but I think it would be really neat.
 
 [01:33:13] Art Bell:  
 All right, then let me try this approach.
