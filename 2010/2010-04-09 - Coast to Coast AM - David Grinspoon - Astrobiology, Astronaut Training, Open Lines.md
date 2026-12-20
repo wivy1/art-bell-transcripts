@@ -469,7 +469,7 @@ And the individuals who have gone up have not been representative of all humanit
 Sure.
 
 [01:26:36] David Grinspoon:  
-It's worked really well. But I think a much broader range of human beings are going to be going up. We're going to have artists and poets, and you know, people with a wider range of sort of emotional reactions to things and ability to relate. You know, so I think that's going to really change the experience for the rest of us as well.
+And it's worked really well. But I think a much broader range of human beings are going to be going up. We're going to have artists and poets, and you know, people with a wider range of sort of emotional reactions to things and ability to relate. You know, so I think that's going to really change the experience for the rest of us as well.
 
 [01:26:56] Art Bell:  
 I would think being able to look down on the Earth in that way would be such a sobering experience. Well, anyway, you are involved in so much research of other planetary bodies. For example, Venus, I believe, right?
@@ -805,7 +805,7 @@ I'm doing fine, sir.
 I'm just a first-time caller. Been listening to you forever.
 
 [02:02:31] Art Bell:  
-Well, I haven't been here forever, but I appreciate the thought. It makes me feel old, but-
+Well, I haven't been here forever, but I appreciate the thought. It makes me feel a little bit-
 
 [02:02:35] Caller 5:  
 Well, no, thank you. I got my kitty sitting on my lap, and I just want to thank you for everything you've done for me.

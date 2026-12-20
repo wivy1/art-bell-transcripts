@@ -190,7 +190,7 @@ And and you know that the major crime is not the crime; it's always the cover up
 Sure.
 
 [00:17:06] Richard C. Hoagland:  
-So this looks like plausible deniability because at any point that we get in the process and find real data, someone can always say, oh, they ran out of ink, or oh, they they had somebody in from a temp office to file it wrong that day. You can never pin them for the mistake.
+So this looks like plausible deniability because at any point that we get in the process and find real data, someone can always say, oh, they ran out of ink, or oh, they they had somebody in from a temp office who filed it wrong that day. You can never pin them for the mistake.
 
 [00:17:21] Art Bell:  
 All right, Richard. Very quickly, I've got to ask you about this. A number of people said that the reason C-SPAN did not cover was because you had refused to give them a list of who was going to be there.
@@ -226,13 +226,13 @@ Well, I was just explaining about whether or not I think you asked us whether we
 Right.
 
 [00:23:21] Ken Johnston:  
-And the answer is yes, we did. You have to understand that I had these pictures, my own personal set that I kept for myself, which was about a thousand pictures inside of a plastic where I could flip through them. Occasionally, someone would show some interest, and I'd flip through them. And you know, good old soldiers, we looked at them, we saw what we were told we were going to see. But when Richard and his team came over and we took a serious look at it and got up some loupes, it was amazing the things that they had seen in some of those eighth and tenth generations that just stood out blatantly right on the pictures that I had.
+And the answer is yes, we did. You have to understand that I had these pictures, my own personal set that I kept for myself, which was about a thousand pictures inside of a plastic where I could flip through them. Occasionally, someone would show some interest, and I'd flip through them. And you know, good old soldiers, we looked at them, we saw what we were told we were going to see. But when Richard and his team came over and we took a serious look at it and got out some loupes, it was amazing the things that they had seen in some of those eighth and tenth generations that just stood out blatantly right on the pictures that I had.
 
 [00:23:53] Art Bell:  
 All right, a fax. “Please ask Ken, and I think you just answered it. If he knew there were artifacts and/or structures or anything anomalous in the photos he possessed before he met Richard?”
 
 [00:24:07] Ken Johnston:  
-Well, the answer I just gave is no. I really didn't have a chance to pay that much attention to it. I guess when when they came over and we started looking at them and they started pointing out some of the features, I was taken aback because here I had had them in my possession for well eighteen, twenty some odd years, and really never seriously set out and looked at them. They were just great pictures of the lunar surface as well as orbital shots and the astronauts in them. These were men that I had worked with and knew quite well when I was one of the consultant test pilots with Grumman on the lunar module, and I never considered it there might be something there that I wasn't told to see.
+Well, the answer I just gave is no. I really didn't have a chance to pay that much attention to it. I guess when when they came over and we started looking at them and they started pointing out some of the features, I was taken aback because here I had had them in my possession for well eighteen, twenty some odd years, and really never seriously sat down and looked at them. They were just great pictures of the lunar surface as well as orbital shots and the astronauts in them. These were men that I had worked with and knew quite well when I was one of the consultant test pilots with Grumman on the lunar module, and I never considered it there might be something there that I wasn't told to see.
 
 [00:24:45] Art Bell:  
 Hiding in plain sight.
@@ -328,7 +328,7 @@ We actually ran out of time at the end, and we were not able to display those to
 Ken, have you seen these photos?
 
 [00:33:48] Ken Johnston:  
-Yes, I did. That was one of the most fascinating things I ever saw. When Richard Nim showed me, because there's clearly this dome on the the lid of the the lunar surface with the sun coming up behind it, and there's this huge chunk. It literally shows that it has been battered and beat, but it's still pretty much intact.
+Yes, I did. That was one of the most fascinating things I ever saw. When Richard Nim showed me, because there's clearly this dome on the limb of the lunar surface with the sun coming up behind it, and there's this huge chunk. It literally shows that it has been battered and beat, but it's still pretty much intact.
 
 [00:34:08] Art Bell:  
 This is also totally incredible.

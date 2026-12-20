@@ -682,7 +682,7 @@ Do you think the day may come when people who claim to be in touch on perhaps ev
 [01:03:55] Leo Sprinkle:  
 I think that it's already that way. You know, back in the '40s and the '50s, those of us who claimed UFO sightings, especially if we claimed more than one, well, we were psychotic.
 
-And then people said, No, they're not psychotic. They're not really crazy in the in the real deep sense. They're just neurotic. Well, then it was changed to they're cucks. So we people who claim UFO sightings, we misunderstand. We don't know what the moon and the stars. We don't understand physical laws and astronomical phenomena.
+And then people said, No, they're not psychotic. They're not really crazy in the in the real deep sense. They're just neurotic. Well, then it was changed to they're kooks. People who claim UFO sightings, we misunderstand. We don't know what the moon and the stars. We don't understand physical laws and astronomical phenomena.
 
 And then it was changed to, oh, these people had child abuse, and that's why they think they were abducted as a child.
 

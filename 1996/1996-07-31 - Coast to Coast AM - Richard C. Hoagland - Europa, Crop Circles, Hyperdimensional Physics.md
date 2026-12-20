@@ -181,6 +181,8 @@ Call Art Bell toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255, 
 [00:13:09] Art Bell:  
 None other. Middle of the night live talk radio. Richard C. Hoagland with us from New York City, and he'll be right back.
 
+We eat food every day. Yum, yum. But then do we know what happens to it? Most of us not only don't know, but don't care, and might not want to know. Under most circumstances, our body deals with it. It goes down to the digestive tract, where it is either absorbed as nutrients or rejected as poisons.
+
 [00:13:36] Art Bell:  
 Now, what an image, JPG or otherwise, of the Wiltshire, England, crop circle, 194 incredible circles. Please send it to me now, and we'll get it up on the net. In the meantime, we were right in the middle of an experiment. Richard, go ahead.
 

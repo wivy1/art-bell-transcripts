@@ -3221,31 +3221,34 @@ Okay. She mentioned something about purgatory and saying that it was the time to
 All the earthly things. Yes.
 
 [02:57:44] Caller 19:  
-Well, I think purgatory is a lot more serious than that because I go through that right now, you know, through awareness, seeing the things that I'm attached to. I think purgatory is a lot more than just giving up things. It is, and it's very hard to describe in just a short amount of time. But it is very serious, and some people go through it on Earth, as you said, either through physical suffering, mental anguish, or whatever. It's a lot of things.
+Well, I think purgatory is a lot more serious than that because I go through that right now, you know, through awareness, seeing the things that I'm attached to. I think purgatory is a lot more than just giving up things.
+
+[02:58:02] Kathleen A. Keating:  
+It is, and it's very hard to describe in just a short amount of time. But it is very serious, and some people go through it on Earth, as you said, either through physical suffering, mental anguish, or whatever. It's a lot of things.
 
 [02:58:15] Art Bell:  
 Is there any way to measure in time in a time frame that we would understand how long somebody might be in purgatory?
 
-[02:58:24] Caller 19:  
+[02:58:24] Kathleen A. Keating:  
 There was a question brought up by Lucy at Fatima, who asked the Blessed Mother if her friend had made it to heaven, and the blessed mother replied that no, she was in purgatory for her sins, and Lucy said, "How long would she be there?" And she said, "Until the end of time."
 
 [02:58:40] Art Bell:  
 Until the end of time.
 
-[02:58:41] Caller 19:  
+[02:58:41] Kathleen A. Keating:  
 Until the end of time. I have heard that some people are in there as 1,500 years, whatever it takes to get their soul refined.
 
 [02:58:51] Art Bell:  
 And this was a friend of-
 
-[02:58:53] Caller 19:  
+[02:58:53] Kathleen A. Keating:  
 Lucy knew her in Fatima, and she had died, I think, at the age of 18, and so she was paying for some of the sins that she had committed. Not that they weren't forgiven; they're automatically forgiven through confession, or you know, when you tell the Lord you're sorry.
 
 [02:59:11] Art Bell:  
-Well, I'm going to be seeing the year 10,000 coming. I don't know.
+Well, I'm going to be seeing the year 10,000 coming.
 
-[02:59:16] Caller 19:  
-I think if we live through this tribulation, that's our purgatorial suffering. I think that a lot of purgatory will be wiped out by enduring a lot of this stuff.
+[02:59:16] Kathleen A. Keating:  
+I don't know, Art. I think if we live through this tribulation, that's our purgatorial suffering. I think that a lot of purgatory will be wiped out by enduring a lot of this stuff.
 
 [02:59:25] Art Bell:  
 First-time caller line, you're on the air with Kathleen Keating. Good morning.

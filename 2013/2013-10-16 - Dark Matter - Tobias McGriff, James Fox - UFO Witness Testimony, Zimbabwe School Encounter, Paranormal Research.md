@@ -287,7 +287,7 @@ You're absolutely right. You can, and you know most people look at Project Blue 
 I don't mean to laugh, but I mean it's not going to ever be set resting. Look at what I read at the beginning of the program. We've got a whole country, Peru, now officially signing on to essentially something much more meaningful than Blue Book. Where are we?
 
 [00:52:21] Tobias McGriff:  
-Yeah, exactly. And I mean, well, this you know South America also seems to be Brazil, especially, you know, basically every place. The Varginha case. I mean, basically any place you can go, there is this element of disclosure with a capital D. And what I've heard time and time again throughout the making of the film is people, you know, kind of inputting what they think is going to be a result of what's going to happen in the states is don't look for disclosure with a capital D. Look for disclosure with a small D. And
+Yeah, exactly. And I mean, well, this you know South America also seems to be Brazil, especially, you know, basically every place. The Varginha case. I mean, basically any place you can go, there is this element of disclosure with a capital D. And what I've heard time and time again throughout the making of the film is people, you know, kind of inputting what they think is going to be a result of what's going to happen in the states is don't look for disclosure with a capital D. Look for disclosure with a small d. And
 
 [00:52:58] Art Bell:  
 Well, explain that. What do you mean with a small d?

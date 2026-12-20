@@ -185,7 +185,7 @@ Yes. This is another thing that I've never heard before. Besides maybe Flatwoods
 Okay, any description would be very welcome.
 
 [00:31:45] Jeremy Meador:  
-Well, I'm going to give you a story real quick, and then I'll get more into the two different types of beings that they reported.
+Well, I'm going to give you a story real quick, Art, and then I'll get more into the two different types of beings that they reported.
 
 [00:31:52] Art Bell:  
 Sure.

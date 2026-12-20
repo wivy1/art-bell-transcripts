@@ -76,7 +76,7 @@ Did they? Didn't they actually start work on it?
 Yeah, they allocated $1 billion to dig a big, a gigantic hole, and then they canceled it. Congress canceled the machine, and then they gave us a second billion dollars to fill up the hole. That's $2 billion to dig a hole and fill it up. That's Congress for you.
 
 [00:15:42] Art Bell:  
-It's America for you. We dig a hole and then another billion to fill it back up again.
+That's America for you. We dig a hole and then another billion to fill it back up again.
 
 [00:15:47] Michio Kaku:  
 Yeah, and at the last day of hearing, a congressman asked a key question. He said, "Will we find God with the super collider?" And the physicist who was asked that question didn't know what to say, so he said, "We're going to discover the Higgs boson." So all the jaws hit the floor in Congress. You know, $11 billion for another goddamn subatomic particle. So they canceled the machine. So since then, we physicists have been running through our heads: How should we have answered that question? Will we find God with your machine? I would have answered it by this. I would have said this. I would have said God by whatever signs or symbols we ascribe to the deity. This machine will take us as close as humanly possible his greatest creation, Genesis. This is a Genesis machine. It's a machine designed to probe the mysteries of the greatest event in the history of the universe, its birth.
@@ -829,7 +829,7 @@ Yeah, yeah. Well, that's right. Is it possible that such thing could be true, or
 Well, we've looked at death, and we've tried to look at the characteristics. You know, we've tried to measure the body to see if there's a soul if the body died. We don't see any noticeable change. Brain activity. We use you know EEG scans to look at brain activity, and you know, we find there's no ostensible signal that is given out when the body dies. However, you know, cats have been known to animals, dogs especially, have been known to sense things that humans cannot. Dogs can sense frequencies much higher than the hearing range of the human ear, but even with instruments, it's very difficult to detect the instant that a person dies. Even with our most sophisticated instruments, brain death, for example, we used to think would be a characteristic of death, but you know the body can still live on even after you're brain dead. So even the definition of dying is a little bit vague when you can extend the life of a person whose brain activity is flatlined to zero. So even with instruments, we have a hard time doing that.
 
 [02:24:33] Art Bell:  
-But is it possible a cat was sensing something that our instruments simply haven't been able to measure? Haven't-
+But is it possible a cat was sensing something that our instruments simply haven't been able to measure?
 
 [02:24:41] Michio Kaku:  
 Well, it's conceivable, but again, you know, science deals with measurable quantities that are reproducible. Right. It's hard to reproduce that experiment because people only die once, and so. But again, if people wanted to study this, they would put this cat in a hospital, and of course, all the patients would run for their lives. But you know, in a ward where they had terminally ill people, perhaps you can experiment with this under controlled conditions. So it's hard to say unless you have a controlled environment like the emergency ward of a hospital.

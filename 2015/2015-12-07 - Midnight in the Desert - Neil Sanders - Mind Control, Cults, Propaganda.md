@@ -811,7 +811,7 @@ Sorry?
 I believe it. Simple as that. I believe that the CIA probably has exactly that.
 
 [01:28:38] Neil Sanders:  
-Well, it's absolutely true. You'll find that they actually thank the Department of Defense on the end of the films. But a lot of films that come out today, particularly ones that are aimed at the youth market, like Transformers and Iron Man and all the Marvel sort of films and stuff like that, and also particularly things like Zero Dark Thirty and Hurt Locker, although they are interesting cases because they pretended not to have backing of the military, which is nonsense. They have the backing of the military, but what the military says is essentially, well, we get the final rewrite of the script. Even some films like Stripes. You remember that Bill Murray film?
+Well, it's absolutely true. You'll find that they actually thank the Department of Defense on the end of the films. But a lot of films that come out today, particularly ones that are aimed at the youth market, like Transformers and Iron Man and all the Marvel sort of films and stuff like that, and also particularly things like Zero Dark Thirty and Hurt Locker, although they are interesting cases because they pretended not to have backing of the military, which is nonsense. They have the backing of the military, but what the military says is essentially, well, we get the final rewrite of the script. Even some films like Stripes. You remember that Bill Murray film, Stripes?
 
 [01:29:12] Art Bell:  
 I do. I do.

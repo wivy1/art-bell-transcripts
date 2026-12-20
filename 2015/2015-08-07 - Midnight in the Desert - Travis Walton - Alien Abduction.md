@@ -810,7 +810,7 @@ But he passed away Thanksgiving before last.
 Wow. Wow. So many are gone. Is the answer?
 
 [01:18:29] Travis Walton:  
-Yeah. Two of them have gone. Mike's had some health problems of some strokes and whatnot, but he's fought back pretty good. He's back to actually you know doing tree work. He does residential tree service now. Is back in the area locally, and so is Ken. He moved back into this area.
+Yeah. Two of them have gone. Mike's had some health problems of some strokes and whatnot, but he's fought back pretty good. He's back to actually you know doing tree work. He does residential tree service now. John Goulette is back in the area locally, and so is Ken. He moved back into this area.
 
 [01:18:55] Art Bell:  
 All right. Would you? I want to plug what you've got a documentary, and we're going to talk about that in a moment, and also whatever else you've got going on. So there is new information out there that people can get, and we're going to tell them how. What I would what I really would like to do is would you mind answering a few phone calls?

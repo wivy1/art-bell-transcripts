@@ -1339,10 +1339,10 @@ He called. He said them. Yeah.
 Those are sampling missions. These are not U.S. government or anything else like that. Black helicopters. These are actual, let's call them UFOs for lack of a better word. And this is a very complex technical problem that I don't have time to go into on the show. I've talked to Linda Moulton Howe about it, you know, in person. And these are sampling missions. They go through time, they investigate the extent of damage, radiation, and pesticide damage on humankind. It would be better to take human females, but of course that would be homicide. And so they take the next best thing. They take the animals that provide milk to our human babies, and they test them. And it's an environmental sampling program.
 
 [02:32:13] Art Bell:  
-That's always that's been my
+That's always— that's been my best guess as well.
 
 [02:32:15] Ed Dames:  
-These are not U- These are not global governments that are doing it.
+Yeah, but these are not U- These are not global governments that are doing it.
 
 [02:32:21] Art Bell:  
 Gotcha. Anybody else? All right. West of the Rockies. You're on the air with Major Ed Dames. Good morning. Hello. Oh no! Wait a minute. I didn't push button. Now you're on the air. Hello.

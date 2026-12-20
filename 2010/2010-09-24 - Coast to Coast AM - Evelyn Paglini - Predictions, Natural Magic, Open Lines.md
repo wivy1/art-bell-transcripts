@@ -1462,7 +1462,7 @@ You're right on target, honey.
 Wow, and I'm curious as to the earthquakes you mentioned of what magnitude, and is it possible one could happen up here in Northern California, or are they both going to be more oriented towards Southern California?
 
 [02:22:33] Evelyn Paglini:  
-No, there is Northern California, and I do not want to mention the magnitude again because you're holding back the energy. I'm sorry, it's where I come from. In other words, I don't want to give it force. If I say it's going to be a 6.2 or 6.7, I don't want. I want it to be a 5.4, and so I don't. I'm not going to put it out there when I really know it and I can't get away from it. Then I'll say it, but until that time, I've got to try to diminish it.
+No, there is Northern California, and I do not want to mention the magnitude again because you're holding back the energy. I'm sorry, it's where I come from. In other words, I don't want to give it force. If I say it's going to be a 6.2 or 6.7, I don't want. I want it to be a 5.4, and so I'm not going to put it out there. When I really know it and I can't get away from it, then I'll say it, but until that time, I've got to try to diminish it.
 
 [02:23:05] Art Bell:  
 Boy, he's got such a. He had such a very good point, though.

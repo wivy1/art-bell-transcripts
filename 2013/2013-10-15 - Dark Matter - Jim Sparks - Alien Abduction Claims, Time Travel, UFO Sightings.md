@@ -63,7 +63,7 @@ Yeah, sure, that'd be fine.
 All right. So before 1988, you were just in business, a family guy. You were not a ufologist. You weren't following UFOs. You weren't even interested, right?
 
 [00:22:38] Jim Sparks:  
-Nope. Had no interest in the subject whatsoever. None whatsoever. Well, you know, like anybody else would. I mean, the UFO I thought was possible, and you know, I never thought there were occupants. You know, and I didn't give it a lot of thought at that time at all. So
+Nope. I had no interest in the subject whatsoever. None whatsoever. Except, well, you know, like anybody else would. I mean, the UFO I thought was possible, and you know, I never thought there were occupants. You know, and I didn't give it a lot of thought at that time at all. So
 
 [00:22:59] Art Bell:  
 Okay, you know, yeah, yeah, I understand. Okay, so take me, if you would please, to the first thing that happened to you. I mean, the you know how it began.
