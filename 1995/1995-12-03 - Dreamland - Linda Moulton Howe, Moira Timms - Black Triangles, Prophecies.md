@@ -365,7 +365,7 @@ Just to kind of, and it's not for any one person to say what, because this is a 
 Yeah, I just put it, Moira, I put it a simpler way. I put it this way: animals have instincts. We're animals. I think we have instincts. I can feel it. I can feel something like the other shoe is about to drop, and I've been feeling it for some time now. So have a lot of other people. It's just a simple, I believe, instinctual feeling. That's what you're describing.
 
 [00:44:28] Moira Timms:  
-Yes, and that is that is the guidance that really is. And so, one way to kind of make that more coherent, I think, is to look at myth. We're just getting now that myth is not fable and story and fantasy the way we thought of it, but it's kind of like metaphor. It's an encoding of ancient wisdom that has come down in story form, but it's true for all people in every culture throughout every age. And when you strip away all the fancy parts of all of the world and global myths, it gets to be very, very simple. It really boils down to the fact that there's a beginning of things and an end of things. It's not a linear movement through time. It's cyclical. Patterns of meaning tend to repeat themselves over time. And so, when we look at that, we can see from the myths that have been left us clues that could form a blueprint so that we can navigate the future. Because myth is predicated on the fact that what has happened in the past, in a slightly different way, will happen again.
+Yes, and that is that is the guidance that really is. And so, one way to kind of make that more coherent, I think, is to look at myth. We're just getting now that myth is not fable and story and fantasy the way we thought of it, but it's kind of like metaphor. It's an encodement of ancient wisdom that has come down in story form, but it's true for all people in every culture throughout every age. And when you strip away all the fancy parts of all of the world and global myths, it gets to be very, very simple. It really boils down to the fact that there's a beginning of things and an end of things. It's not a linear movement through time. It's cyclical. Patterns of meaning tend to repeat themselves over time. And so, when we look at that, we can see from the myths that have been left us clues that could form a blueprint so that we can navigate the future. Because myth is predicated on the fact that what has happened in the past, in a slightly different way, will happen again.
 
 [00:45:38] Art Bell:  
 Well, Moira, there are people who believe that our planet has been here for billions of years, and there are people who believe that civilizations, mankind himself, has come and gone many times. Yes. Do you believe that?
@@ -800,10 +800,10 @@ Good night. you want to answer that, Moira?
 Would I be a grey, or would I be one of the others?
 
 [01:21:01] Art Bell:  
-I don't care. You be any color you want. I might look at
+I don't care. You'd be any color you want.
 
 [01:21:05] Moira Timms:  
-Man. I might look at humanity as a parasite.
+I might look at man. I might look at humanity as a parasite.
 
 [01:21:09] Art Bell:  
 A parasite.
