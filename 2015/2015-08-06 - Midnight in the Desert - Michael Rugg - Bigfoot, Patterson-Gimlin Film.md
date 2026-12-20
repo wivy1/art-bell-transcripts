@@ -97,7 +97,7 @@ When yeah, when she first moved in, she was still pretty lucid, and so I asked h
 All right. So you've been studying Bigfoot then, almost I guess all your adult life.
 
 [00:11:02] Michael Rugg:  
-Well, I've been studying it all my adult life for sure, and most of my childhood as well, because '52 is when that the picture was taken by Eric Shipton on Mount Everest of the footprints.
+Well, I've been studying it all my adult life for sure, and most of my childhood as well, because '52 is when the picture was taken by Eric Shipton on Mount Everest of the footprints.
 
 [00:11:14] Art Bell:  
 Right.
@@ -340,7 +340,7 @@ Well, oh, God, I feel so sorry for that human if that's what it is.
 Yeah. Well, I showed it to seven dentists, and all seven of them said this looks like a human upper molar, but it's way too big. So what I have there is a picture of a human molar next to a human mandible. Now that mandible is a cast made from an actual human skull that I got from a museum supply house. The molar tooth, however, and then next to it is the tooth that was discovered in the mountains here, just three miles from the museum. And next to it, I have the Meganthropus jaw, which is a reconstruction done by Grover Krantz of Meganthropus. Meganthropus, the big man, was discovered on the island of Java. It's known from just a few bones. Two of them you can see there. The dark teeth are the actual fossil.
 
 [00:37:20] Art Bell:  
-All right, let me only stop long enough, please, to so everybody can catch up with this. When you go to `artbell.com`, at the very top when you get on the page, folks, you'll see a picture of Mike, who kind of looks like. Do you play Santa, you know, at Christmas?
+All right, let me only stop long enough, please, so everybody can catch up with this. When you go to `artbell.com`, at the very top when you get on the page, folks, you'll see a picture of Mike, who kind of looks like. Do you play Santa, you know, at Christmas?
 
 [00:37:37] Michael Rugg:  
 I was offered a job as a professional Santa.
@@ -466,7 +466,7 @@ More government, Mike. More government.
 Oh yes, but with people like myself running it.
 
 [00:43:35] Art Bell:  
-Oh, you really think so? I, I'll bet that's what the Apaches thought too. We'll be running things.
+Oh, you really think so? I'll bet that's what the Apaches thought too. We'll be running things.
 
 [00:43:42] Michael Rugg:  
 That's my fantasy, anyway.
@@ -787,7 +787,7 @@ And it turns out to be you know it really has nothing to do with it. What people
 That's right.
 
 [01:02:26] Michael Rugg:  
-And you have an event, and you if you have two people that describe it exactly the same way, they've rehearsed it. I expect to hear people with little differences like.
+And you have an event, and if you have two people that describe it exactly the same way, they've rehearsed it. I expect to hear people with little differences like.
 
 [01:02:34] Art Bell:  
 It's a very good point. I mean, even the police tell you, you know, eyewitnesses are absolutely generally on. Absolutely generally? Absolutely, pretty much unreliable. They, you know, they report different colors of cars. They report different clothing, different everything.
@@ -868,7 +868,7 @@ Ah, it's just the way they work. A quick word. I get these computer messages. Th
 Well, there are people who claim to have witnessed Bigfoot burials, and who claim that the Bigfoot do indeed bury their dead, and should they have a stillborn child, they'll bury the child. But of course, a great many people in the research community, any time a person claims to have habituated a Bigfoot and got to know it and spoke to it or spent time with it in any way, shape, or form, they immediately poo-poo that stuff. That's considered bogus. So your Bigfoot believers, most of them don't even want to talk about UFOs and other paranormal.
 
 [01:08:30] Art Bell:  
-Oh, I understand. Although the paranormal part, you almost have to do that a little bit. But here's what something I want to. I mean, people come to you obviously with Bigfoot stories, right?
+Oh, I understand. Although the paranormal part, you almost have to do that a little bit. But here's something I want to. I mean, people come to you obviously with Bigfoot stories, right?
 
 [01:08:42] Michael Rugg:  
 Absolutely, from all over the world.
@@ -928,7 +928,7 @@ It's too serious a matter.
 Yeah.
 
 [01:16:01] Art Bell:  
-For someone else to decide, so no. Anyway, no prank. That I absolutely guarantee. So, boy, this show is rushing by. Just enough, not enough time to do anything. We don't even have many commercials. So, where do you go from here in Bigfoot research?
+For someone else to decide, so no. Anyway, no prank. That I absolutely guarantee. So, boy, this show is rushing by. Just not enough time to do anything. We don't even have many commercials. So, where do you go from here in Bigfoot research?
 
 [01:16:27] Michael Rugg:  
 Well, of course, I will continue to take in the reports and document those. And we have a map on our wall that has pins in it. So when we have a local person come in and tell us about a sighting,
@@ -949,7 +949,7 @@ And you were asking earlier, how do you discern between
 Oh, good story and a bad story? Sure.
 
 [01:16:50] Michael Rugg:  
-Yeah, and you know, it's just really the only thing I say about that is when you've done this long enough and we've heard enough stories, and when you've been on the planet long enough so that you learn about how people operate and how stories are, you know, it's not real difficult. And I'll tell you what, I've had oh three or four different occasions where people tried to pull the wool over my eyes where they tried to pull a hoax on me, and I think one of them was hoping that I would make a big deal out of it, and then he could step forward and discredit me by proving that he had hoaxed me. I think this has done sometimes. I think this is what happened to Tom Biscardi.
+Yeah, and you know, it's just really the only thing I say about that is when you've done this long enough and we've heard enough stories, and when you've been on the planet long enough so that you learn about how people operate and how stories are, you know, it's not real difficult. And I'll tell you what, I've had oh three or four different occasions where people tried to pull the wool over my eyes where they tried to pull a hoax on me, and I think one of them was hoping that I would make a big deal out of it, and then he could step forward and discredit me by proving that he had hoaxed me. I think this is done sometimes. I think this is what happened to Tom Biscardi.
 
 [01:17:34] Art Bell:  
 It happens all the time.
@@ -961,7 +961,7 @@ Yeah, so you get discredited
 In all of these fields, whether it's a baby that looks like an alien, that or it's sighting, or it's a creature, or it's a yes. This occurs all the time to exactly do that to crush somebody.
 
 [01:17:52] Michael Rugg:  
-Yeah, I know. Linda Moulton Howe ran into that when she was working on an HBO special, and Richard Doty told her he was going to give her a movie, and then when the time came, said, "Oh, who are you? I don't know what you're talking about." And I know that she had some problems for a while because of that incident. I, you know, I was at Stanford at the same time as Linda.
+Yeah, I know. Linda Moulton Howe ran into that when she was working on an HBO special, and Richard Doty told her he was going to give her a movie, and then when the time came, said, "Oh, who are you? I don't know what you're talking about." And I know that she had some problems for a while because of that incident. You know, I was at Stanford at the same time as Linda.
 
 [01:18:16] Art Bell:  
 Mm-hmm. Ah, she is so serious about her work, as you know.
@@ -1675,7 +1675,7 @@ All right, we've got a break here, Mike. So hold tight. Bigfoot is the subject. 
 Midnight in the Desert is a wild trip across the day's divisor. Get your ticket to ride by calling 1-952-CALL-ART. That's 1-952-225-5278.
 
 [02:02:01] Art Bell:  
-Michael Rugg is my guest. He's co-founder of the Bigfoot Discovery Project and curator of the museum up in the Santa Cruz Mountains, Bigfoot Museum. He's got a number of items on display there. You can see some of them up on `artbell.com` right now. So welcome back, Mike. It's really good to have you. And if I guess you're hoping, Mike, that in your lifetime, what remains of your lifetime, you get to see an actual Bigfoot, right?
+Michael Rugg is my guest. He's co-founder of the Bigfoot Discovery Project and curator of the museum up in the Santa Cruz Mountains, Bigfoot Museum. He's got a number of items on display there. You can see some of them up on `artbell.com` right now. So welcome back, Mike. It's really good to have you. And I guess you're hoping, Mike, that in your lifetime, what remains of your lifetime, you get to see an actual Bigfoot, right?
 
 [02:02:34] Michael Rugg:  
 Oh yeah, absolutely. That's well, you know, we talk about the bullet list. For me, the bullet list number one is to see this thing established.
@@ -1843,7 +1843,7 @@ To sort of isolate or identify instances of Bigfoot.
 Well, of course, you know before you go, Google Earth takes pictures of the Earth, right? But they're just sort of taken whenever they're taken. Usually, they're old pictures, or you know, a few months old at least. And so, you mean searching those? I don't think there's enough definition in Google Earth presently to find them. Certainly, the military would be able to see them, no question of that. But you're talking about whatever kind of modern technology we could apply to it.
 
 [02:10:18] Caller 14 (Michael):  
-Right. Totally agree. I mean, if we could somehow isolate specific regions, which I think that we probably have. I and I don't know. You're talking about vast you know vast quantities of land area, of course, but I just wondered if there wouldn't be a more scientific way to sort of verify the existence of these creatures.
+Right. Totally agree. I mean, if we could somehow isolate specific regions, which I think that we probably have. And I don't know. You're talking about vast you know vast quantities of land area, of course, but I just wondered if there wouldn't be a more scientific way to sort of verify the existence of these creatures.
 
 [02:10:38] Art Bell:  
 All right, very very good question. So new science, Mike, what do you think?
@@ -2273,7 +2273,7 @@ Yeah, well there you go.
 So real quick because we're about out of time.
 
 [02:33:50] Caller 20 (Danny):  
-Okay. So what happened was I went there one night and this there were several of us there and there was something we couldn't see but we felt like we were being watched and there was the most blood curdling scream any of us had ever heard and so we bolted and got out of that place and never went back. So I guess do you want me to end your show with what I would think may be a Bigfoot scream that I heard out there in the woods in southeast Oklahoma?
+Okay. So what happened was I went there one night and there were several of us there and there was something we couldn't see but we felt like we were being watched and there was the most blood curdling scream any of us had ever heard and so we bolted and got out of that place and never went back. So I guess do you want me to end your show with what I would think may be a Bigfoot scream that I heard out there in the woods in southeast Oklahoma?
 
 [02:34:14] Art Bell:  
 I wouldn't miss it for the world, man. Go ahead.

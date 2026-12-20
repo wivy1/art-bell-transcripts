@@ -139,7 +139,7 @@ Yeah, the astronauts not very much to tell you the truth. They're at such low al
 Professor.
 
 [00:16:32] Ramon E. Lopez:  
-And this last set of storms, there were two Japanese satellites that did have problems.
+And in this last set of storms, there were two Japanese satellites that did have problems.
 
 [00:16:35] Art Bell:  
 That's what I heard, Professor. Hold it right there, and we'll be right back. You'll have to excuse me, Professor. I almost missed a commercial break, and those Los Angeles people, you just know, they get just so upset when I miss breaks. So there you are. So we did lose a couple of, or I guess, a couple Japanese satellites had a problem. I thought most of them had been hardened against this sort of thing.

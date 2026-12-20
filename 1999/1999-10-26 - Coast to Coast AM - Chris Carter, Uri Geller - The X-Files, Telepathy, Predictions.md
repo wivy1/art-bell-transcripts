@@ -967,13 +967,13 @@ Hi, Rick.
 Yeah, and well, when Uri said to go look for a watch, I went looking for oh, a rather cheap broken watch that I didn't know if I would be able to find it, and I didn't find it. Instead, I found another watch that I had stuffed away maybe ten years ago. Right. Had completely forgotten about a much more valuable watch, but I had gotten it saltwater damaged in Hawaii, and I'd pretty much given up on it. And it's working.
 
 [01:26:51] Uri Geller:  
-You know, Art, this is interesting. Where are you calling from,
+You know, Art, this is interesting. Where are you calling from?
 
 [01:26:55] Caller 2 (Rick):  
-Reno?
+Reno.
 
 [01:26:56] Uri Geller:  
-And you say that you damaged in Hawaii?
+And you say that you damaged it in Hawaii?
 
 [01:26:58] Caller 2 (Rick):  
 Yes, I did.
