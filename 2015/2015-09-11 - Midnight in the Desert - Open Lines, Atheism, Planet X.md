@@ -2698,7 +2698,7 @@ Well, you know, most of the dinosaur fossils they've supposedly found, well, man
 I see. You're saying that you think dinosaurs never existed, and that these things that we see put together with millions of bones are big fakes.
 
 [02:13:20] Caller 32:  
-No, it could very well be true that something like dinosaurs once existed, but you know, all the crazy concoctions they come up with, you know, I'm not exactly the first one step in line in the I believe everything they're saying line. You know what I mean?
+No, it could very well be true that something like dinosaurs once existed, but you know, all the crazy concoctions they come up with, you know, I'm not exactly the first one to step in line in the I believe everything they're saying line. You know what I mean?
 
 [02:13:36] Art Bell:  
 Huh. But but the big bunch of bones that would be a Tyrannosaurus rex, for example, they're frequently put on display. You just don't believe that. You think it's concocted?

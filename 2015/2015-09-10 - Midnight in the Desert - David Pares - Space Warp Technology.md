@@ -96,7 +96,7 @@ Uh huh. But the driving force on that was to try to replicate how that thing fle
 Obviously, so you became involved with MUFON for one thing, right?
 
 [00:16:58] David Pares:  
-Yeah, I'm the state director of Nebraska. Just was appointed that position. Dr. Jack Kasher just retired from the organization after 25 years. I mean, he's still a member, but I mean, he stepped down as state director.
+Yeah, I'm the state director of Nebraska. I just was appointed that position. Dr. Jack Kasher just retired from the organization after 25 years. I mean, he's still a member, but I mean, he stepped down as state director.
 
 [00:17:14] Art Bell:  
 Let's let's talk about MUFON a little bit. You probably know Peter Davenport. I interview him regularly.
@@ -801,7 +801,7 @@ I mean these things take months to do. And with our new CNC machine that we boug
 How much gain do you get using fractal technology?
 
 [01:20:47] David Pares:  
-Well, you know, here was a situation that I was trying to envision. How do I artificially induce this? Do I set up two huge radio towers, fly an airplane between and and generate like you know ten to the seventh watts of power. I mean, you know, in the free environment of thunderstorms, I mean, you get up to ten to the fifteenth watts of power generated between these storms, and I mean that's the kind of environment that these things generate. So I was pulling my hair out trying to figure. Well, what's the next big thing? You know, the put up these antennas, and then I started to think, no, you're going to have to come up with a concept, a device that is a motor, and it could be attached to the aircraft or could be designed into a spacecraft. And so we came up with this pod design, so we could actually repurpose vehicles, ships, or whatever that wanted to use one of these devices. So it's across the board. I mean, you could use this on varying sizes to lift a refrigerator, put it on a wheelchair.
+Well, you know, here was a situation that I was trying to envision. How do I artificially induce this? Do I set up two huge radio towers, fly an airplane between and and generate like you know ten to the seventh watts of power. I mean, you know, in the free environment of thunderstorms, I mean, you get up to ten to the fifteenth watts of power generated between these storms, and I mean that's the kind of environment that these things generate. So I was pulling my hair out trying to figure out, well, what's the next big thing? You know, the put up these antennas, and then I started to think, no, you're going to have to come up with a concept, a device that is a motor, and it could be attached to the aircraft or could be designed into a spacecraft. And so we came up with this pod design, so we could actually repurpose vehicles, ships, or whatever that wanted to use one of these devices. So it's across the board. I mean, you could use this on varying sizes to lift a refrigerator, put it on a wheelchair.
 
 [01:21:57] Art Bell:  
 Okay, Gary sent me a computer message here. I get them all the time through what we call the wormhole. Interestingly enough, it says it takes so much energy to lift a spacecraft. Where does that amount of energy come from, and not violate the rule that less energy in is more work energy out?

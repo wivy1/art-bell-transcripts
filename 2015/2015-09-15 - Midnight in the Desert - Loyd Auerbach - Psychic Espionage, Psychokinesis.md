@@ -200,7 +200,7 @@ Right? But there's a lot of evidence that there's much, you know, that that huma
 So you lean toward that direction.
 
 [00:19:42] Loyd Auerbach:  
-Oh, absolutely! I, you know, the evidence is there. You know, when you discuss this, I discuss with some of my colleagues in parapsychology, and frankly, not everybody comes from a perspective you can call dualism or even pluralism that consciousness is more than just the brain. People in my field, even though we're dealing with psychic ability, many people are more materialist and believe and don't believe in survival possibility at all. They think that ESP kind of covers all the experiences that we have that we would call evidence for life after death.
+Oh, absolutely! I, you know, the evidence is there. You know, when you discuss this, I discuss this with some of my colleagues in parapsychology, and frankly, not everybody comes from a perspective you can call dualism or even pluralism that consciousness is more than just the brain. People in my field, even though we're dealing with psychic ability, many people are more materialist and believe and don't believe in survival possibility at all. They think that ESP kind of covers all the experiences that we have that we would call evidence for life after death.
 
 [00:20:13] Art Bell:  
 Now that's what the search is all about, Loyd. So, I know that touching on another area that that would provide evidence of an afterlife or of something after would be ghosts, and it's yet another area. You're into all of these areas, and so you're like the perfect guy to ask about this. You have obviously investigated ghosts. Would you conclude, with all the investigating you've done, that they are there really are ghosts?
