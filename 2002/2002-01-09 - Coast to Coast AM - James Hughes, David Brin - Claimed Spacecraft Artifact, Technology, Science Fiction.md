@@ -1563,10 +1563,10 @@ Well, I I bet they're not true. But listen, I've aliens are my stock and trade, 
 Well, but why would you not then, as a science fiction writer, easily imagine that having observed us and continuing to observe us, they don't want to have contact? What, in other words, what makes you think that promises of a big party, Madonna's body, or anything else would suddenly entice them to, you know, throw some dye on a crater on the moon or something?
 
 [01:35:14] David Brin:  
-Well, there's there is basic decency. Every human culture, any human culture that we know of, and they've been pretty darn different from each other, would consider the behavior portrayed by UFO stories to be obnoxious. What
+Well, there's there is basic decency. Every human culture, any human culture that we know of, and they've been pretty darn different from each other, would consider the behavior portrayed by UFO stories to be obnoxious.
 
 [01:35:29] Art Bell:  
-About the Prime Directive?
+What about the Prime Directive?
 
 [01:35:31] David Brin:  
 That's exactly my point.

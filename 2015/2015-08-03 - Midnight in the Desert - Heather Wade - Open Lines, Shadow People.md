@@ -2709,4 +2709,4 @@ Very quickly because the darn show is ending.
 I saw something at the head of my bed that was about three and a half feet tall, right? And it looked something like the picture that's in the center of the Aztec calendar, with big ears, and it freaked me out. So I hid under the covers, and that was the last time I saw it. But ever since then, about a year after that, I experienced night dream flights.
 
 [02:37:14] Art Bell:  
-Oh, that's awful! I'm so sorry. I've got to go. Listen, everybody, thank you. This show flew by. I can't believe it's over. Richard C. Hoagland's coming up on the Dark Matter Digital Network. From the high desert, 'night, world.
+Oh, that's awful! I'm so sorry. I've got to go. Listen, everybody, thank you. This show flew by. I can't believe it's over. Richard C. Hoagland's coming up on the Dark Matter Digital Network. From the high desert, good night, world.

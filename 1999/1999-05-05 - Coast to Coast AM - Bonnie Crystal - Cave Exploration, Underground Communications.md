@@ -447,7 +447,7 @@ Is it as friendly as the competition among mountain climbers?
 Yes, it's about like that. Actually, it's a little better because we tend to share the results more than they do. And also, with caving, you don't know exactly where you're going until you get there.
 
 [00:37:06] Art Bell:  
-Yeah, but we're going to get all of that in a moment. Hold on, Bonnie. Bonnie Crystal is my guest. She goes way down into the earth. We're going to talk more about- Wonder, what do you think's down there? And does it get hot? Is there water? And what's down there? We're going to find out tonight. Stay right where you are.
+Yeah, but we're going to get to all of that in a moment. Hold on, Bonnie. Bonnie Crystal is my guest. She goes way down into the earth. We're going to talk more about- Wonder, what do you think's down there? And does it get hot? Is there water? And what's down there? We're going to find out tonight. Stay right where you are.
 
 [00:39:38] Art Bell:  
 It's almost to me unimaginable to go down 10,000 feet, go down into the earth 10,000 feet. Bonnie Crystal either has or is about to do that. We'll get back to her in a moment. Well, I think I'll try this. Speleologist, is that close?
@@ -1308,7 +1308,7 @@ Hi. Good to talk to you. Well, pretty much you just answered my question about t
 That's right.
 
 [01:30:47] Caller 3 (Andy):  
-Okay, now would this- I mean, okay, you got a 20-pound lizard. Now, how far could it possibly get? And I mean, in the laws of physics, would it get to the point where the government would say, "Okay, we got to keep a cap on some of this"? I mean, what, Bonnie, in your opinion, what do you think? I mean, you got a 20-pound creature down here.
+Okay, now would this- I mean, okay, you got a 20-pound lizard. Now, how far could it possibly get? And I mean, in the laws of physics, would it get to the point where the government would say, "Okay, we got to keep a cap on some of this"? I mean, what, Bonnie, in your opinion, what do you think? I mean, if you've got a 20-pound creature down here.
 
 [01:31:08] Bonnie Crystal:  
 Yeah.
@@ -2004,7 +2004,7 @@ What? Are there any pictures of this lizard? I raise monitor lizards, and I'm th
 Well, you know, originally there were small dinosaurs that were about the size of a chicken, and there's been you know a lot of connection made between birds and prehistoric lizards and that sort of thing. And there still are very large lizards. The particular one that I was talking about, we found the tracks of it, and it was identified as being that from people who study the tracks of animals, scientists who study the tracks of animals. We went looking as much as we could, but it didn't want to be found by us, or we likely would have found it in the cave.
 
 [02:11:52] Art Bell:  
-A 25-pound- How could a rat get to 25 pounds? I mean, how could that happen?
+A 25-pound rat. How could a rat get to 25 pounds? I mean, how could that happen?
 
 [02:12:01] Bonnie Crystal:  
 Well, I guess it had a lot to eat there. You know, there was these fish, and obviously they were part of its diet, or maybe some of the-
@@ -2331,13 +2331,13 @@ I just wanted to put a second of that vote, that this is one of the most interes
 Indeed.
 
 [02:29:56] Caller 14 (Larry):  
-Telling us, you know, in places that we haven't gone. My question, I- a couple of questions for Bonnie, and one was: Has she ever brought any equipment down and got like barometric pressures? Is that change as you go deep into the earth or even under the lake?
+Telling us, you know, in places that we haven't gone. My question, I had a couple of questions for Bonnie, and one was: Has she ever brought any equipment down and got like barometric pressures? Is that change as you go deep into the earth or even under the lake?
 
 [02:30:12] Art Bell:  
 Right.
 
 [02:30:14] Bonnie Crystal:  
-Yes, we use barometer. Actually, it's called an altimeter. We use it to tell how deep we've gone. So yes, we carry- In some cases, we carry altimeters, and now you can get them on wristwatches.
+Yes, we use a barometer. Actually, it's called an altimeter. We use it to tell how deep we've gone. So yes, we carry- In some cases, we carry altimeters, and now you can get them on wristwatches.
 
 [02:30:28] Caller 14 (Larry):  
 Does it work like in reverse? I mean-

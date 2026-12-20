@@ -3214,7 +3214,43 @@ I'm not exactly sure I understand your attitude. It's kind of like, we'll see th
 Well, we're mistreating. Well, not we, but I would say that the corporations and the greedy people are mistreating people all over the world, and the result is that they get angry and they do things. I mean, they respond, they react.
 
 [02:38:59] Art Bell:  
-So- in every measurable way, almost. I mean, we have freedom. We have honest to God, freedom. Now I know you can get down and argue some points, but compared to other countries, and baby, I've been in a lot of them, we've got freedom, and that's a biggie.
+So it's the corporations' fault?
+
+[02:39:01] Caller 44 (Rick):  
+Yeah, I think it's the greed, and I think it's the way we're exploiting people, and the environment, and the way we exploit animals and treat them like objects, and the fact that we don't really have much compassion in this world.
+
+[02:39:11] Art Bell:  
+You don't think much of us, do you?
+
+[02:39:13] Caller 44 (Rick):  
+I do. I think that we're capable of going beyond that.
+
+[02:39:15] Art Bell:  
+I have my worries, too, about us, but I don't think we're that bad. I mean, actually, no, now listen to me. Have you done any traveling?
+
+[02:39:24] Caller 44 (Rick):  
+Yes, a lot.
+
+[02:39:25] Art Bell:  
+Have you really? You've been overseas a lot?
+
+[02:39:27] Caller 44 (Rick):  
+Yeah.
+
+[02:39:27] Art Bell:  
+Then I don't know how you could be saying this.
+
+[02:39:29] Caller 44 (Rick):  
+Why?
+
+[02:39:30] Art Bell:  
+Well, because what we have here is good. I mean—
+
+[02:39:35] Caller 44 (Rick):  
+It's good materially, but remember where—
+
+[02:39:37] Art Bell:  
+No, no. You missed what I was going to say. It's good in every measurable way, almost. I mean, we have freedom. We have honest to God, freedom. Now I know you can get down and argue some points, but compared to other countries, and baby, I've been in a lot of them, we've got freedom, and that's a biggie.
 
 [02:39:59] Caller 44 (Rick):  
 Yeah, but we're also exploiting people all over the world in order to maintain this lifestyle.

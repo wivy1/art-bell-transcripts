@@ -1172,7 +1172,7 @@ They kept me out.
 Wow.
 
 [01:44:33] Travis Walton:  
-Or blocked memories. I do think with these little glimmers that have been coming through that the at least part of that time I wasn't in a coma or under anesthesia. That part of the time there was some kind of interaction, especially with these human-looking beings.
+Well, it blocked some memories. I do think with these little glimmers that have been coming through that the at least part of that time I wasn't in a coma or under anesthesia. That part of the time there was some kind of interaction, especially with these human-looking beings.
 
 [01:44:49] Art Bell:  
 Okay. The documentary name again
@@ -1738,7 +1738,7 @@ Okay.
 I was wondering if you would have Clyde Lewis on sometime, and Travis, to you. I was wondering if they spoke to you telepathically.
 
 [02:27:50] Travis Walton:  
-I think they were attempting to do so, and it wasn't working because of the brain injury. Now the brainwave scan, the EEG I underwent, was at a very, very prestigious brain trauma center, the Barrow Neurological Institute. It's world famous, and I was put in under an assumed name, which made the test double-blind. The technician did not know the nature of my injury; he was just told to look for injury, and he found it. So that brainwave pattern, that report, those scans are going to be reinterpreted with some neuroscientists, and hopefully a follow-up to see if there's any remaining evidence of that pattern.
+I think they were attempting to do so, and it wasn't working because of the brain injury. Now the brainwave scan, the EEG I underwent, was at a very, very prestigious brain trauma center, the Barrow Neurological Institute. It's world famous, and I was put in under an assumed name, which made the test double-blind. The technician did not know the nature of my injury; he was just told to look for injury, and he found it. So that brainwave pattern, that report, those scans are going to be reinterpreted with some new neuroscientists, and hopefully a follow-up to see if there's any remaining evidence of that pattern.
 
 [02:28:42] Caller 19:  
 Okay, wonderful. Thank you both.

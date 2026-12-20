@@ -55,7 +55,7 @@ I sure feel that. You know, traveling around the country and doing stories and g
 Do you think you have that same feeling, or do you think you're being infected by those who say they have it?
 
 [00:07:50] George Knapp:  
-I think the latter is the idea. That I don't have that sense, but I'm getting it after hearing it again and again from whom I greatly respect.
+I think the latter is the idea. That I don't have that sense, but I'm getting it after hearing it again and again from people whom I greatly respect.
 
 [00:07:58] Art Bell:  
 Right.
@@ -406,7 +406,7 @@ Well, that the person was taken into a ship, undressed. There was a you know a s
 
 In other words, people are put down in the wrong place, or with the wrong clothes, or whatever it is, suggesting that there's a kind of undue haste operating here. But it does, of course, give a very specific kind of physical evidence to these events. These are not out-of-body experiences. These are out-of-the-house experiences, as we like to say.
 
-But the alien haste, I think, signals something in a strange way, it signals that they're working too hard, too fast. I guess some kind of deadline would be the deduction we could make, and those all may be wrong deductions.
+But the alien haste, I think, signals something in a strange way, it signals that they're working too hard, too fast, against some kind of deadline would be the deduction we could make, and those all may be wrong deductions.
 
 [00:40:39] Art Bell:  
 All right, here's a question for you, Budd. During these abductions, have there ever been cases where the person abducted is with several other people that they're able to then describe to you, or is it a person always singly abducted without another human being ever being there?
@@ -472,7 +472,7 @@ If I can have a second, I'd like to read you something. I just read this letter 
 
 She said my room had wooden louvered shutters at the bottom halves of the windows. I always felt very exposed at night in my room, and used to dress and undress in the bathroom. I lay awake now sometimes, trying to force myself to remember more of this incident, but my mind won't let me. She wants to know why it bothers her after 23 years. I find that I cannot stand to see an exposed window at night, and even make sure the mini blinds are all angled up so no light could shine down through them.
 
-She said she was asleep in bed at the age of 11 or 12 and awoke to see light coming down through the shutters. The light was most strong in the window directly above my head, but I could see it coming through another window too. It was dark outside. She said I thought I heard what voices, barely buzzing at my hearing threshold. I was completely unable to move. Total paralysis. This couldn't have been from intense fear, I suppose, but I remember not being able to move my head, my arms, legs. I could barely breathe. I remember desperately wanting to be able to run into my dad and mom's bedroom, but being unable to do so.
+She said she was asleep in bed at the age of 11 or 12 and awoke to see light coming down through the shutters. The light was most strong in the window directly above my head, but I could see it coming through another window too. It was dark outside. She said I thought I heard what voices, barely buzzing at my hearing threshold. I was completely unable to move. Total paralysis. This could have been from intense fear, I suppose, but I remember not being able to move my head, my arms, legs. I could barely breathe. I remember desperately wanting to be able to run into my dad and mom's bedroom, but being unable to do so.
 
 I had the worst feeling of deep dread. Sometimes, even now when I'm trying to remember, I still get a sense of this numbing dread. I can feel my heart rate and respiration increase, and my muscles even get rigid with stress.
 
@@ -760,7 +760,7 @@ And an extremely bright bright flash that filled the room, and I remember waitin
 Mm.
 
 [01:08:58] Caller 2:  
-So I repeated itself in about ten minutes, and I walked out and back, and I didn't hear a sound. Everything seemed normal, but it you know I don't particularly connect it with anything. I feel that I shouldn't really try to interpret it in any way.
+So it repeated itself in about ten minutes, and I walked out and back, and I didn't hear a sound. Everything seemed normal, but it you know I don't particularly connect it with anything. I feel that I shouldn't really try to interpret it in any way.
 
 [01:09:20] Budd Hopkins:  
 And so, all right, you said you walked out the back.
@@ -860,7 +860,7 @@ All right, thank you.
 He's determined to think that it's government control.
 
 [01:15:37] Budd Hopkins:  
-They have too many situations of UFOs connected with abductions. So with these experiences.
+We have too many situations of UFOs connected with abductions. So with these experiences.
 
 [01:15:43] Art Bell:  
 All right. all right. On the first time, wild card line three. You're on the air with Budd Hopkins in Las Vegas. Good evening.
@@ -900,7 +900,7 @@ Gun. We didn't know what they were doing.
 Let me ask you one question: Did you ever have dreams about that after that?
 
 [01:17:41] Caller 4:  
-No, in fact, I haven't. But we we've been keeping in touch. But what happened? See, we called. He called. I was afraid. We told all our buddies the next day at the motorcycle meeting that we didn't want to put the gun there. But we had taken this thing was upset. It melted all the sand and the glass. This thing was so hot. And in daylight it cooled off, and we took a bunch of chunks of this stuff.
+No, in fact, I haven't. But we we've been keeping in touch. But what happened? See, we called. He called. I was afraid. We told all our buddies the next day at the motorcycle meeting that we didn't want to put the gun there. But we had taken this thing was upset. It melted all the sand into glass. This thing was so hot. And in daylight it cooled off, and we took a bunch of chunks of this stuff.
 
 Well, he got all involved, my buddy, and he called the Air Force and told them what it was. Well, the Air Force annexed this place, stripped it to the ground, and we so he tried and tried and tried. That said, just keep your mouth shut, boys, because you're not going to get no way.
 
