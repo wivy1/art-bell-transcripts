@@ -61,13 +61,13 @@ Well, what I find bizarre is if if they're not going to broadcast it, why bother
 I agree. I agree. And there were thousands of angry phone calls to C-SPAN. I know a few things. C-SPAN put in a special telephone response thing just for you. And so there was a very great deal going on. Did anybody tape that?
 
 [00:07:15] Richard C. Hoagland:  
-Did
+Did anybody tape that?
 
 [00:07:17] Art Bell:  
-Anybody tape what? The I
+Did anybody tape what? The—
 
 [00:07:18] Richard C. Hoagland:  
-Actually did not call, so I didn't hear. But I understand that when you call up, you got a one of these dial selector things. If you are, if you would like to know about the Hoagland press conference, press something or
+I actually did not call, so I didn't hear. But I understand that when you call up, you got a one of these dial selector things. If you are, if you would like to know about the Hoagland press conference, press something or
 
 [00:07:28] Art Bell:  
 Other. That's right. I don't know if anybody taped it. I didn't, but I got a lot of reports on it, so I know it's true.
