@@ -99,7 +99,7 @@ Yeah, so it's been quite an experience. But
 Yeah, you've really been through it. You've really been through it. All right. Okay.
 
 [00:29:36] Roger Leir:  
-But you know, I made the best of it. I got a new book coming out, which should be out next month. Which I can't remember. I can't mention the name because of the agreement with the publisher. But I can say that the foreword was written by Doctor Edgar Mitchell, the astronaut from Apollo 14.
+But you know, I made the best of it. I got a new book coming out, which should be out next month, which I can't mention the name because of the agreement with the publisher. But I can say that the foreword was written by Doctor Edgar Mitchell, the astronaut from Apollo 14.
 
 [00:29:59] Art Bell:  
 Excellent, of course.

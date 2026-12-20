@@ -1163,7 +1163,7 @@ In gyroscopic fashion.
 Sure.
 
 [02:23:52] Caller 11 (Steve):  
-Would- if the- anything were to happen to the moon's Revolution around the Earth would anything do each affect the balance of the other? Is what I'm.
+Would- if the- anything were to happen to the moon's Revolution around the Earth would anything—do each affect the balance of the other, is what I'm saying.
 
 [02:24:07] Jim Bell:  
 Yeah, no, Steve. That's a really good good analogy, and in fact, it is the case that the having the Moon spinning around the Earth, roughly aligned with the Earth's equator, not exactly, but roughly, does help keep the Earth's orbital tilt stable. In other words, when there are forces from other planets passing close to the Earth or whatever that would act to slowly make the Earth wobble like your bicycle tire, the fact that the Earth is going around the Moon is going around the Earth helps to prevent that wobble from being extreme, so without the moon, the effects of the other planets or passing stars in the distant future or whatever could be much more dramatic on the Earth. You're absolutely right.

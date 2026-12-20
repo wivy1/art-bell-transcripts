@@ -1706,7 +1706,7 @@ Robert? I wonder if you think that characterization I just made of you as a very
 Yes, it is fair. The other thing about my approach is I like to take as an objective and clear-minded, thoughtful look at the situation, rather than just be an advocate for this agency or this agenda or this company. So you know, if NASA can get it to happen, great. But I look at them very with a cold eye, and I especially look at them with a cold eye because as bureaucrats, they do the agency does tend to play games with the truth.
 
 [02:14:25] Art Bell:  
-People do that.
+Some people do that.
 
 [02:14:26] Robert Zimmerman:  
 I hate to say it.
