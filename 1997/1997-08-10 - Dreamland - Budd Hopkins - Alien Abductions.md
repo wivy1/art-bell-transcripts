@@ -23,13 +23,13 @@ The people that were on the tour just happened to say, "Well, what's that?" And 
 Right.
 
 [00:06:08] Steve Goodbread (recording):  
-That's what it was. It's something big and black. Well, it's probably a bear. We do have black bear down here, and that's what's called a black bear. They can be about 250 pounds and whatever. And a few seconds went by, and they're like, we got real hysterical. No, no, no. You know, what is that? What is that? It doesn't look like a bear. So I kind of try to get a better look. But I was looking across the canal and through the bushes at this thing, where some of the other tour guides actually got to see it on their side of the road. Mm-hmm. They, I thought, it was not in clear view with me, and I couldn't really tell what it was. I couldn't tell if it was looking at me or looking away or whatever. I wasn't that close, but I just knew it was big, black, seemed to be hairy, and it seemed to be found on its two legs. But I couldn't tell what size it was because I was looking through the trees. It appeared to be something around six foot tall. And I can probably say it definitely was not a bear. It didn't have movement like a bear.
+That's what it was. It's something big and black. Well, it's probably a bear. We do have black bear down here, and I'm going to tell them about black bear. They get to be about 250 pounds and whatever. And a few seconds went by, and they're like, we got real hysterical. No, no, no. You know, what is that? What is that? It doesn't look like a bear. So I kind of try to get a better look. But I was looking across the canal and through the bushes at this thing, where some of the other tour guides actually got to see it on their side of the road. Mm-hmm. They, I thought, it was not in clear view with me, and I couldn't really tell what it was. I couldn't tell if it was looking at me or looking away or whatever. I wasn't that close, but I just knew it was big, black, seemed to be hairy, and it seemed to be found on its two legs. But I couldn't tell what size it was because I was looking through the trees. It appeared to be something around six foot tall. And I can probably say it definitely was not a bear. It didn't have movement like a bear.
 
 [00:07:04] Linda Moulton Howe (recording):  
 How did it move?
 
 [00:07:07] Steve Goodbread (recording):  
-More or less side to side. It wasn't. I couldn't see it really take steps or walk, but it was moving back and forth through the bushes. There was a little bit of a clearing where you could kind of make out   something a little bit, but most of the time it was behind enough bushes where I couldn't see the whole thing.
+More or less side to side. It wasn't. I couldn't see it really take steps and walk, but it was moving back and forth through the bushes. There was a little bit of a clearing where you could kind of make out   something a little bit, but most of the time it was behind enough bushes where I couldn't see the whole thing.
 
 [00:07:25] Linda Moulton Howe (recording):  
 And how long was it in view?
@@ -41,7 +41,7 @@ Well, we probably sat there, well, probably it seemed like forever, but probably
 Okay. And in those five minutes, did anybody in the group try to go closer?
 
 [00:07:39] Steve Goodbread (recording):  
-No, I couldn't get anybody to get out of the van. I didn't have the camera with me. And the people that were there had a camera. And I tried to get them to either open the door or step out and get a photograph. They wouldn't do it. And then when I went over to my door, they all screamed at me, don't open the door, don't open the door. They were all terrified, I guess.  But nobody, nobody. We would have had to cross the canal. There was no where we were. There was no bridge. There was nothing. No way to cross. There wouldn't have been any way to get any closer. And nor the you know when you see something you don't know what it is, the best thing to do is not to go closer.
+No, I couldn't get anybody to get out of the van. I didn't have the camera with me. And the people that were there had a camera. And I tried to get them to either open the door or step out and get a photograph. They wouldn't do it. And then when I went to open my door, they all screamed at me, don't open the door, don't open the door. They were all terrified, I guess.  But nobody, nobody. We would have had to cross the canal. There was no where we were. There was no bridge. There was nothing. No way to cross. There wouldn't have been any way to get any closer. And nor the you know when you see something you don't know what it is, the best thing to do is not to go closer.
 
 [00:08:14] Linda Moulton Howe (recording):  
 Well, you've been in this country for 42 years of your life. Intuitively, at your gut level, did you feel that you were looking at something that was some sort of a separate kind of creature?
