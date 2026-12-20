@@ -1344,10 +1344,10 @@ We have the secret of noiseless propulsion. We have quite a few secret, and that
 Yes.
 
 [02:00:26] Art Bell:  
-It's wild. It's wild.
+It's wild.
 
 [02:00:28] Timothy Good:  
-One would wonder why. Why you know if they are American devices, why they would want to show themselves over the interstates?
+It's wild. One would wonder why. Why you know if they are American devices, why they would want to show themselves over the interstates?
 
 [02:00:39] Art Bell:  
 Yeah.
