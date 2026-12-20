@@ -226,7 +226,7 @@ That's right.
 They usually do it thinking it's a bear.
 
 [00:22:24] Art Bell:  
-Well, yeah, but that if you actually killed a Bigfoot, you would probably, if you were like the dentist, you'd be screaming to the media. You'd be saying, "Look what I did!" You'd be standing over it like a trophy, and then allowing the scientists in. You'd make the most of your 15 minutes or more of fame. There's no doubt about it. So, I'm thinking nobody has done it yet, except maybe the fellow I interviewed, Bugs. Bugs, if you're out there, get hold of me, buddy.
+Well, yeah, but that if you actually killed a Bigfoot, you would probably, if you were like the dentist, you'd be screaming to the media. You'd be saying, "Look what I did!" You'd be standing over it like a trophy, and then allowing the scientists in. You'd make the most of your 15 minutes or more of fame. There's no doubt about it. So, I'm thinking nobody has done it yet, except maybe the fellow I interviewed, Bugs. Bugs, if you're out there, get a hold of me, buddy.
 
 [00:22:56] Michael Rugg:  
 Well, there's a man out there right now who claims he killed two of them just recently.

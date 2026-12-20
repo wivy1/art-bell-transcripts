@@ -827,7 +827,7 @@ Maybe you are.
 Organic people here. We need food and water.
 
 [01:43:13] Art Bell:  
-Well, yeah, but Earth 2.0, sir, implies exactly that there would be things to sustain us there.
+Well, yeah, but Earth 2.0, sir, implies exactly that, that there would be things to sustain us there.
 
 [01:43:21] Caller 1 (Michael):  
 But wouldn't we have to plant

@@ -1525,7 +1525,7 @@ Oh, yeah. I'll clear the line so you can take the next caller. But I appreciate 
 Thank you very much for calling and take care. I had to Bunch the breaks up a little bit here. Let's go to gee, I don't know. Somewhere in California, I think, on the phone. Hi, you're on the air.
 
 [01:41:18] Caller 3:  
-Yeah, hi Art. I'm debating whether to talk about this previous segment or not because there's so much fertile ground to plow.
+Yeah, hi Art. I'm debating whether to talk about this previous segment or not because there's so much, there's so much fertile ground to plow.
 
 [01:41:27] Art Bell:  
 Oh, I know.
