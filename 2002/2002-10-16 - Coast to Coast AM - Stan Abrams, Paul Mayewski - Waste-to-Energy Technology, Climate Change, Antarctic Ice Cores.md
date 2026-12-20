@@ -548,7 +548,7 @@ Oh yes.
 Well, they're going to be fined by that utility to get off the grid.
 
 [00:40:37] Art Bell:  
-Are going to be fined?
+They're going to be fined?
 
 [00:40:38] Stan Abrams:  
 Yeah. The grid and the PUC works with them so that they can go back and charge these people large sums of money for getting off the grid because they go back and claim, well, we built this infrastructure for you, and now you're going to produce your own power, and we got to pay for our infrastructure that you're taking. But they have other takers for the power, but it doesn't mean anything. The PUC backs them. So there's a lot of competition in this. They don't want people like us out there. The independent power producers in the country have had a hard struggle to produce power to the grid. The only reason the grid buys it now is because they're it's legislated by the feds that they have to buy it,

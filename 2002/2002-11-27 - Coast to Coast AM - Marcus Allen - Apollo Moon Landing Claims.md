@@ -1459,10 +1459,10 @@ That would not be good. Dying wouldn't be good. Twitching wouldn't be good. Anyt
 Reaction would have been, let's say, a non-starter. Yeah. But obviously, until anybody has carried out the experiments, nobody actually knows. Now, at some point, I'm sure you're going to say to me, "Well, if this is true and it didn't happen, why didn't the Russians blow the whistle? Why didn't the Russians gain their political advantage on America not doing it as they were telling the world they were doing it?" This is an obvious question to ask. Absolutely.
 
 [01:36:37] Art Bell:  
-All right. So there you are.
+All right. So...
 
 [01:36:39] Marcus Allen:  
-Now, the Russians, as we know, were doing much the same thing, or we were told they were doing much the same thing. There was a space race on because we have to put Apollo into context, into its political context. This was the height of the Cold War. This is a few years after the Bay of Pigs fiasco, the Cuban Missile Crisis.
+There you are. Now, the Russians, as we know, were doing much the same thing, or we were told they were doing much the same thing. There was a space race on because we have to put Apollo into context, into its political context. This was the height of the Cold War. This is a few years after the Bay of Pigs fiasco, the Cuban Missile Crisis.
 
 [01:37:01] Art Bell:  
 This was also still really in the shadow of Sputnik. I mean, we heard the Russian thing going around the world, and we went all went, "Oh my God! They're in space! They won!" I know. I know. Okay, so it was in the shadow of that too. I mean, I understand the political reasons why we did what we did. I understand the political forces that were at work, but that doesn't explain why the Russians didn't scream bloody murder.

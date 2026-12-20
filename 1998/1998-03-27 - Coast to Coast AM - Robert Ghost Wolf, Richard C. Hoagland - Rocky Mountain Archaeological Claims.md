@@ -145,7 +145,7 @@ Well, all right. Listen to me. Here's what we're going to do tonight. Richard is
 Oh, great!
 
 [00:24:57] Art Bell:  
-All righty, thank you. Thank you, and take care. East of the Rockies, you are on the air. Good morning. Hello. Hello. Yes, sir. Turn your radio off, please. That's number one. Good. Where are you? Hello. Going once, going twice. Go on. West of the Rockies, you are on the air. Hi.
+All righty, thank you. Thank you, and take care. East of the Rockies, you are on the air. Good morning. Hello. Hello. Yes, sir. Turn your radio off, please. That's number one. Good. Where are you? Hello. Going once, going twice. Gone. West of the Rockies, you are on the air. Hi.
 
 [00:25:18] Caller 5:  
 Yeah, Mister Bell. On your blonde jokes, I've had one. This is not a joke. It really happened. It was about three weeks ago.
@@ -244,7 +244,7 @@ Just about, I guess, five weeks ago.
 Yeah, five weeks. And I read that to the audience, and they said, "We have been asking ever since. When? When? When? When is Ghost Wolf coming on?" And they want to know, of course, what you have found, why you went, why you thought it was there, everything.
 
 [00:33:41] Robert Ghost Wolf:  
-Well, it started out with my trying to explain. Some of the elders that I work with that in order for people to understand the impact of what they had to say and the messages that they had to deliver, that they had to see hard facts. They had to see that we're basically dealing with a Missouri attitude. Show me and I'll believe you. Right. A lot of what we deal with in prophecy, a lot of what we deal with in telling ancient mysteries and disclosing the knowledges from various cultures, we deal with the mind and we deal with potentialities and we're dealing with concepts. And there's that leaves room for a lot of people to say, well, that could be, or that couldn't be, or this is, or that isn't, or well, that may work for you, but it may not be for this. Or the Earth really isn't slowing down because of El Niño; it's just the way it appears at the moment. And what I wanted to do, because my main purpose in life is to build bridges, so we can understand the old knowledge and compare it to the new knowledge. So we can take 10,000-year-old prophecies and show the similarities of the prophecies between cultures, and that we can take them right now, today, home, so that people can see beyond a question of a doubt that these things are happening. A lot of things that tend to happen in our own reality we don't see, whether we want to shut ourselves off to them, or we just don't want to ignore them, or it's
+Well, it started out with my trying to explain to some of the elders that I work with that in order for people to understand the impact of what they had to say and the messages that they had to deliver, that they had to see hard facts. They had to see that we're basically dealing with a Missouri attitude. Show me and I'll believe you. Right. A lot of what we deal with in prophecy, a lot of what we deal with in telling ancient mysteries and disclosing the knowledges from various cultures, we deal with the mind and we deal with potentialities and we're dealing with concepts. And there's that leaves room for a lot of people to say, well, that could be, or that couldn't be, or this is, or that isn't, or well, that may work for you, but it may not be for this. Or the Earth really isn't slowing down because of El Niño; it's just the way it appears at the moment. And what I wanted to do, because my main purpose in life is to build bridges, so we can understand the old knowledge and compare it to the new knowledge. So we can take 10,000-year-old prophecies and show the similarities of the prophecies between cultures, and that we can take them right now, today, home, so that people can see beyond a question of a doubt that these things are happening. A lot of things that tend to happen in our own reality we don't see, whether we want to shut ourselves off to them, or we just don't want to ignore them, or it's
 
 [00:35:13] Art Bell:  
 Well, a good example of that, Robert. Would I had Dannion Brinkley on the other night, and he gave us news of a new discovery in Egypt, which is dating way past 10,000 years. They've discovered the ruins in Egypt, and this absolutely destroys everything Egyptians thought about themselves, and frankly, even throws into question whether the Egyptians built the Sphinx and the pyramids at all.
@@ -262,7 +262,7 @@ No, I was led here by a Métis who knew about these places. The stories have com
 Is this obviously it must be a very difficult to get to area because otherwise we'd all know about it. With what you got in those photographs, my God, we would have all known. So it's got to be in a very out of the way place, wherever it is.
 
 [00:37:23] Robert Ghost Wolf:  
-It's in an out of the way place. It is an out of the way place. And some of the problems that I ran into when I was there was strictly the weather because was still snowing, and I was trying to transverse through 16 inches of snow through the Rockies. And every day we had to climb up with my party of people, which included some representatives from the Blackfoot Nation up in Canada that came down to see these things because they had stories about them. There was supposed to be a Lakota elder that was supposed to come, but he wound up getting ill and didn't join us. But every day we had to climb up, basically 2,200 feet to the top of the site, which will be indicated when we get into the pictures. But we were at about 14,000 feet.
+It's in an out of the way place. It is an out of the way place. And some of the problems that I ran into when I was there was strictly the weather because it was still snowing, and I was trying to transverse through 16 inches of snow through the Rockies. And every day we had to climb up with my party of people, which included some representatives from the Blackfoot Nation up in Canada that came down to see these things because they had stories about them. There was supposed to be a Lakota elder that was supposed to come, but he wound up getting ill and didn't join us. But every day we had to climb up, basically 2,200 feet to the top of the site, which will be indicated when we get into the pictures. But we were at about 14,000 feet.
 
 [00:38:09] Art Bell:  
 Fourteen thousand feet. Wow. Well, then it's no wonder that nobody has seen this, at least in the outside world, until now.
@@ -541,7 +541,7 @@ With headdress.
 Yeah, the whole thing. Very clear features, sitting very imposingly, carved into this mountain. Absolutely there. God, Robert. So there possibly, possibly, be? Listen, folks. For those of you who don't have computers, trust me when I tell you this is a Sphinx, as very nearly as clear as the one in Egypt. It is symmetrical. In other words, not an accident. It's oh no, there is no accident here. It's a Sphinx. How the hell can that be?
 
 [01:02:39] Robert Ghost Wolf:  
-Well, if everybody can lend with me and use a little bit of my, let me submit an interpretation. I don't want to shock people's realities. I just would like people to wake up and realize that perhaps there's something else. And when there is something else, it doesn't mean it's the end of anything, or there's no God, or it's all darkness. It means that maybe we're a little more than we've been led to believe. And in my understanding, and in my belief pattern, and this is my belief pattern based on the countless books that I've had come across to me from seeing things like the face on Mars, from understanding what the Elders taught me about our origins and our beginnings. The Sphinxes were built way, way longer than 50,000 years ago. They were built by a race of beings that traveled through many galaxies and through many planets. And there is a strange correlation between, again, between all sacred sites. You have granite, you have limestone, you have quartz. All of these elements are used, and I used to sit there when I was younger and go. I remember when I was I saw the movie Chariots of the Gods, and I went, "Why did they build these things like this? I mean, if they were so technologically advanced, why don't they build?" Because natural elements can go through time shifts. Natural elements can survive dimensional shifts, because everything is connected to consciousness. But let's just leave that there simply for now, and get back to the Sphinx. The Sphinx in Egypt, in my opinion, is well over 28,000 years old. Just from the evidence that I saw of erosion, where you could see where the water eroded in a certain way along the bottom, along the base. That was not rain. There was no way that was rain. That was floods and rivers.
+Well, if everybody can lend with me and use a little bit of my, let me submit an interpretation. I don't want to shock people's realities. I just would like people to wake up and realize that perhaps there's something else. And when there is something else, it doesn't mean it's the end of anything, or there's no God, or it's all darkness. It means that maybe we're a little more than we've been led to believe. And in my understanding, and in my belief pattern, and this is my belief pattern based on the countless books that I've had come across to me from seeing things like the face on Mars, from understanding what the Elders taught me about our origins and our beginnings. The Sphinxes were built way, way longer than 50,000 years ago. They were built by a race of beings that traveled through many galaxies and through many planets. And there is a strange correlation between, again, between all sacred sites. You have granite, you have limestone, you have quartz. All of these elements are used, and I used to sit there when I was younger and go. I remember when I was I saw the movie Chariots of the Gods, and I wondered, "Why did they build these things like this? I mean, if they were so technologically advanced, why don't they build?" Because natural elements can go through time shifts. Natural elements can survive dimensional shifts, because everything is connected to consciousness. But let's just leave that there simply for now, and get back to the Sphinx. The Sphinx in Egypt, in my opinion, is well over 28,000 years old. Just from the evidence that I saw of erosion, where you could see where the water eroded in a certain way along the bottom, along the base. That was not rain. There was no way that was rain. That was floods and rivers.
 
 [01:04:30] Art Bell:  
 Well, I tend to go along with you, but listen, Robert. The Sphinx in Egypt and the Sphinx that you have found are virtually identical.
@@ -886,7 +886,7 @@ Okay, the face looks very... God, it almost looks like a death head. It really l
 Yes, sir.
 
 [01:38:21] Richard C. Hoagland:  
-Even when you degrade it still retains that essence of higher level creativity.
+Even when you degrade it, it still retains that essence of higher level creativity.
 
 [01:38:27] Art Bell:  
 Well, there are always those who will suggest because they wish to reject that it's a fake. There are always those, and I'm getting some of that. It's got to be a fake, they say, and it's because to accept it, to accept that these are real photographs. That's
@@ -913,13 +913,13 @@ Oh, but I mean, I the normal we didn't get. We couldn't get all the camera gear 
 What they couldn't get was all the camera gear up there, Richard. They climbed. What do you say? About two thousand five two thousand
 
 [01:39:26] Robert Ghost Wolf:  
-Feet, and there was a lot of snow. It snowed the day after it took this picture.
+Feet, and there was a lot of snow. It snowed the day after I took this picture.
 
 [01:39:31] Art Bell:  
 Every day they made about two thousand feet.
 
 [01:39:33] Robert Ghost Wolf:  
-The backside of it, the north side, because it is on the north side of the hill. The backside of it, you couldn't. I mean, it was basically coming down was like cross country skiing, right? Sort of made it on your rump down most of the hill, and going up again, the quality of the rocks is very sheer. These cliffs are very sheer, and the rubble makes it rather precarious to get footholds.
+The backside of it, the north side, because it is on the north side of the hill. The backside of it, you couldn't. I mean, it was basically coming down was like cross country skiing, right? You sort of made it on your rump down most of the hill, and going up again, the quality of the rocks is very sheer. These cliffs are very sheer, and the rubble makes it rather precarious to get footholds.
 
 [01:39:58] Richard C. Hoagland:  
 I would think. No, this looks on the order of a couple of hundred thousand years old.
@@ -1084,7 +1084,7 @@ We have to go back, and we have to collect more samples and everything else that
 You're going to have people begging, begging you for the location.
 
 [01:55:31] Robert Ghost Wolf:  
-Well, if it stood secret this long, it can stand secret a little longer. I've seen the desecration of sacred sites before. I think, like I was speaking to you this afternoon, two years ago in my book Last Cry, I talk about an opening at the Hopi took me to, and they were rather free, even though they didn't put it in public knowledge and put it on a radio show like this or in a national magazine. But they would take people to this place to show them that what they were saying was not just something out of their heads, not just something created, that these places existed and the records were there of the first, second, third, fourth, and fifth world, how we got here, what happens to man? And I was just back there a couple of weeks ago, and almost half the petroglyphs had been chipped off by rock hunters. Oh my God! I see a lot of sites like this. The you can't let these places be disclosed only for the fact that we have to understand again. When you find something like this, yes, you're going beyond cultural borders. You're going beyond religious borders. You're going to a point of spirituality and awakening that is everybody's heritage. Everybody here,
+Well, if it stood secret this long, it can stand secret a little longer. I've seen the desecration of sacred sites before. I think, like I was speaking to you this afternoon, two years ago in my book Last Cry, I talk about an opening that the Hopi took me to, and they were rather free, even though they didn't put it in public knowledge and put it on a radio show like this or in a national magazine. But they would take people to this place to show them that what they were saying was not just something out of their heads, not just something created, that these places existed and the records were there of the first, second, third, fourth, and fifth world, how we got here, what happens to man? And I was just back there a couple of weeks ago, and almost half the petroglyphs had been chipped off by rock hunters. Oh my God! I see a lot of sites like this. The you can't let these places be disclosed only for the fact that we have to understand again. When you find something like this, yes, you're going beyond cultural borders. You're going beyond religious borders. You're going to a point of spirituality and awakening that is everybody's heritage. Everybody here,
 
 [01:56:52] Art Bell:  
 Yeah.
@@ -1258,7 +1258,7 @@ The people who let us in, which were two, came armed because of strange things t
 Understood. All right, east of the Rockies, you're on the air with Robert Ghost Wolf. I take it you have seen the photos.
 
 [02:14:14] Caller 8 (Dan):  
-Yes, looking at them right now.
+Yes, I'm looking at them right now.
 
 [02:14:16] Art Bell:  
 You're gonna have to talk good and loud in your phone. Where are you?
@@ -1738,7 +1738,7 @@ Caller, caller, caller. Pause. Take a deep breath and pause, and let him answer.
 Okay.
 
 [02:46:23] Robert Ghost Wolf:  
-There was a lot of snow on certain sides of the mountain, and there was a lot of snow on the way to where I was going. And it took us some major delays to get to where we were going. It drove through some areas that had some pretty deep snow. And the strange anomaly about where we went is it was fairly warm. And one morning there was like a 14-inch snowfall, and two days later was gone.
+There was a lot of snow on certain sides of the mountain, and there was a lot of snow on the way to where I was going. And it took us some major delays to get to where we were going. It drove through some areas that had some pretty deep snow. And the strange anomaly about where we went is it was fairly warm. And one morning there was like a 14-inch snowfall, and two days later it was gone.
 
 [02:46:49] Caller 18:  
 Well, I mean, it certainly looks like there's some good snow melt where these were taken. It sort of looks to me like all three of the photos were taken from the same direction, but maybe I'm just fooled by the shadows. But it seems to me like it would be much below 14,000. And the other thing about the 14,000 peaks, they're pretty heavily traveled, especially in the summertime, when there you know would not be any snow on the ground because there's a circuit that a lot of people in Colorado like to climb and claim that they've climbed all of the 14,000-foot peaks you know in the state.
@@ -1915,7 +1915,7 @@ Yes, and their colors. That they're one of the things that was remarkable to me 
 I can see some of the patterns are very reminiscent of the effigy mound structures along the Mississippi River. Don't want to research on those. There's a lot of turtles and looks like some lizard type things.
 
 [03:01:11] Robert Ghost Wolf:  
-Well, they're really quite remarkable petroglyphs because they verify a lot of prophecies. And these particular petroglyphs, in my interpretation thus far, I haven't had a lot of time. But in my interpretation thus far, everything that I look when you look at some of these places, especially this place, you have to look at all of them get the story.
+Well, they're really quite remarkable petroglyphs because they verify a lot of prophecies. And these particular petroglyphs, in my interpretation thus far, I haven't had a lot of time. But in my interpretation thus far, everything that I look when you look at some of these places, especially this place, you have to look at all of them to get the story.
 
 [03:01:30] Art Bell:  
 There will be a great deal of interpretation, I'm sure, done over the next few days and weeks by the audience. The stories of the flood are incredible. There, sure. West of the Rockies, you're on the air with Robert Ghost Wolf. Hello.
