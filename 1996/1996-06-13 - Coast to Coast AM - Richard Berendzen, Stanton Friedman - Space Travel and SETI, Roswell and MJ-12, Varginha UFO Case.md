@@ -590,10 +590,10 @@ What
 About
 
 [01:13:19] Art Bell:  
-The comet yet to come? I think in about a year, less than a year, a comet Hale Bob.
+The comet yet to come? I think in about a year, less than a year, a comet Hale-Bopp.
 
 [01:13:25] Richard Berendzen:  
-Actually, it's up there right now. It's difficult to see, but it can be seen, and I know you are quite a computer buff. There is a homepage for Hail Bob, and also the Sky and Telescope magazine has a homepage, and you can obtain the coordinates for it. And so anyone who's listening, who's an amateur astronomer and like to take a look, you can find it. It is about seventh magnitude, which means that it is too difficult to be you can't see with your naked eye, but you can see it easily with a pair of binoculars. It is best seen, however, in about six or eight months. It'll be a delight, I think, by January or February of next year. And the current estimates are that it's going to totally outshine Hayataki, which was pretty spectacular.
+Actually, it's up there right now. It's difficult to see, but it can be seen, and I know you are quite a computer buff. There is a homepage for Hale-Bopp, and also the Sky and Telescope magazine has a homepage, and you can obtain the coordinates for it. And so anyone who's listening, who's an amateur astronomer and like to take a look, you can find it. It is about seventh magnitude, which means that it is too difficult to be you can't see with your naked eye, but you can see it easily with a pair of binoculars. It is best seen, however, in about six or eight months. It'll be a delight, I think, by January or February of next year. And the current estimates are that it's going to totally outshine Hayataki, which was pretty spectacular.
 
 [01:14:14] Art Bell:  
 I'm not sure whether anybody's thought about this, but I would like to ask Dr. Berendzen. Doctor, we've talked about black holes. Could there be such a thing, Doctor, as miniature black holes?

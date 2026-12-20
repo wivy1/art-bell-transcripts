@@ -884,7 +884,7 @@ Looking for the cylinder.
 Mm-hmm.
 
 [01:15:15] Art Bell:  
-Maybe so. I appreciate your call, ma'am. They certainly are looking at Hale Bop. They certainly could have had a better view. Quite some time ago. I wonder why they waited this long. I mean, I saw the photographs of Hale Bop as observed in IR from the shuttle, and I thought pretty pathetic. I mean, it looked held a lot better from out here in the desert when it was near us, and had they taken a look then, but might have really been something. First time caller line. You're on the air. Hi.
+Maybe so. I appreciate your call, ma'am. They certainly are looking at Hale-Bopp. They certainly could have had a better view. Quite some time ago. I wonder why they waited this long. I mean, I saw the photographs of Hale-Bopp as observed in IR from the shuttle, and I thought pretty pathetic. I mean, it looked held a lot better from out here in the desert when it was near us, and had they taken a look then, but might have really been something. First time caller line. You're on the air. Hi.
 
 [01:15:49] Caller 11:  
 Yes. How you doing, Art?

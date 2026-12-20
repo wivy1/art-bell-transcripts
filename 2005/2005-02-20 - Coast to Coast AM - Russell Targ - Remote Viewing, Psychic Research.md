@@ -853,7 +853,7 @@ Yeah, I've read that they ran to higher ground.
 Well, is that what we're talking about here?
 
 [01:21:50] Russell Targ:  
-Well, what we're talking about is finding that I want to agree with you. It's been known for thousands of years that the earliest Vedic writing and the Hindus and the Buddhists and the Gnostic Christians, the Kabbalistic Jews, the Sufis, everybody, all the mystics have known since 2,000 years before Christ that it was possible to expand your awareness and experience moving into these spacious realms. It's been talked about. We can talk about that later on, but that ability is available, but you have to find the off switch on your mental chatter. And -
+Well, what we're talking about is finding that I want to agree with you. It's been known for thousands of years that the earliest Vedic writing and the Hindus and the Buddhists and the Gnostic Christians, the Kabbalistic Jews, and the Sufis, that's everybody, all the mystics have known since 2,000 years before Christ that it was possible to expand your awareness and experience moving into these spacious realms. It's been talked about. We can talk about that later on, but that ability is available, but you have to find the off switch on your mental chatter. And -
 
 [01:22:38] Art Bell:  
 Easier said than done, actually.
