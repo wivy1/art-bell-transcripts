@@ -352,7 +352,13 @@ I'm on Skype on a HP laptop.
 Okay. Does your laptop have a little hole in it where you would have to talk to sound close?
 
 [00:34:41] Caller 5 (Glenn):  
-Am I not close? Is am I not loud enough? That's better. That's way better. Oh, I'm leaning in a bit. Okay. What's funny is this is my larger home laptop that I use at home. Apparently, the smaller one that I take to work with me actually works better.
+Am I not close? Is am I not loud enough?
+
+[00:34:44] Art Bell:  
+That's better. That's way better.
+
+[00:34:46] Caller 5 (Glenn):  
+Oh, I'm leaning in a bit. Okay. What's funny is this is my larger home laptop that I use at home. Apparently, the smaller one that I take to work with me actually works better.
 
 [00:34:56] Art Bell:  
 Well, what they should do on laptops is they should put a little arrow to microphone. You know, they don't show you where it is, and that's very thoughtless of them. And I mean all of them. There's nothing. Not one of them has little arrow says okay, mic is here, and so people don't know where they are on a laptop.

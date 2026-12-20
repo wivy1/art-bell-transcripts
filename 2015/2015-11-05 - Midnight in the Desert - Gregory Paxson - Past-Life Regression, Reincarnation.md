@@ -408,7 +408,7 @@ Well, maybe I didn't have the great Gregory.
 Oh, please! Hey, look, Art. If you're an impossible client, you're an impossible client. What can I say?
 
 [00:35:45] Art Bell:  
-Sounds like the it's better than the amazing, right? There's amazing's out there. I get them confused, but they're all kind of
+Sounds like it's better than the amazing, right? There's amazing's out there. I get them confused, but they're all kind of
 
 [00:35:57] Gregory Paxson:  
 Well, wonderful's a little much for me.
