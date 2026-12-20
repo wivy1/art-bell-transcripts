@@ -2959,10 +2959,10 @@ I take it you you don't buy their explanation, and I remember the explanation ab
 As ice crystals?
 
 [02:42:28] Art Bell:  
-Ice crystals? No, of course not.
+Ice crystals?
 
 [02:42:29] Richard C. Hoagland:  
-You have to be an idiot to believe that explanation for a whole bunch of reasons that I've gone into on the tape, and people like Jack Casser and Mark Carlotto, who are independent physicists who also analyze this data, have come to the same conclusion that we're looking at intelligently propelled vehicles thousands of miles from the cameras, you know, doing things that we, quote, "supposedly can't do." Now let me put a nail in the coffin of another theory that I've heard, which is that we're looking at back-engineered alien spacecraft.
+No, of course not. You have to be an idiot to believe that explanation for a whole bunch of reasons that I've gone into on the tape, and people like Jack Casser and Mark Carlotto, who are independent physicists who also analyze this data, have come to the same conclusion that we're looking at intelligently propelled vehicles thousands of miles from the cameras, you know, doing things that we, quote, "supposedly can't do." Now let me put a nail in the coffin of another theory that I've heard, which is that we're looking at back-engineered alien spacecraft.
 
 [02:42:55] Art Bell:  
 Right.

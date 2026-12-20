@@ -1202,7 +1202,10 @@ Fine.
 Well, Michael, I was wondering. Well, actually, I think that people feel that Bigfoot is connected to aliens because he's so hard to find.
 
 [01:31:10] Art Bell:  
-All right. I was talking about that a little bit earlier. That's exactly what I suggested.
+All right. I was talking about that a little bit earlier.
+
+[01:31:12] Michael Cremo:  
+That's exactly what I suggested.
 
 [01:31:14] Art Bell:  
 Yes, and, well, I would give you my theory that if the UFOs or the extraterrestrials, Michael, are keeping track of all of us, they've got plenty of opportunity to do that with human beings, with cattle, with many of the things we hear about being abducted, but perhaps few opportunities to interface with Bigfoot, because there are, I think, arguably very few Bigfoot creatures.
