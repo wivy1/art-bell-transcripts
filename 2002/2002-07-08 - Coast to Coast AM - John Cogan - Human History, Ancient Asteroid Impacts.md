@@ -631,7 +631,7 @@ But to begin to find underwater cities a half mile down, you've got to scratch y
 [01:11:23] John Cogan:  
 Yeah, that's a puzzle. I I've read another report that off of India, and...
 
-[01:11:31] Art Bell:  
+[01:11:31] John Cogan:  
 Oh yes, yeah, they found one there, and this one's in much more shallow water.
 
 [01:11:36] Art Bell:  
