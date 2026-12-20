@@ -971,7 +971,7 @@ Hello, Art. This is Plasmon Polariton in Richmond, Virginia, listening on WTWW s
 Yes, sir.
 
 [01:28:48] Caller 4 (Plasmon Polariton):  
-Eighty-five kilohertz, getting a good signal tonight. Sorry, we lost them right then because I had a really good question for them.
+Eighty-five kilohertz, getting a good signal tonight. Sorry, we lost them right then because I had a really good question for him.
 
 [01:28:56] Art Bell:  
 Really good. Okay, I will. I sir, I will write it down.

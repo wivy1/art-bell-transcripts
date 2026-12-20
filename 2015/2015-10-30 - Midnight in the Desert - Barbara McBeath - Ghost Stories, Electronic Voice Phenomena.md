@@ -2339,7 +2339,7 @@ Usually, it's a nose growing, not a table bowing.
 I think the lady that died in there was telling us, "Don't do it."
 
 [02:22:15] Art Bell:  
-At least I got a laugh tonight. Thank you so very much for that story. My goodness, folks! All right, let's go back over here and say, Barbara, you're back on the air again. That was quite a story, wasn't it?
+At least I got a laugh tonight. Thank you so very, very much for that story. My goodness, folks! All right, let's go back over here and say, Barbara, you're back on the air again. That was quite a story, wasn't it?
 
 [02:22:34] Barbara McBeath:  
 That's great.
@@ -2423,7 +2423,7 @@ I would say that was uttered in a proud military manner.
 I would agree.
 
 [02:26:01] Art Bell:  
-Well, Barb, it has been unusually amazing tonight, mixture that we've done, and I don't know how to thank you for doing this. I know it took a very great deal of prep on the part of my producer and working with you, and then to be able to mix it with some of the greatest stories we've ever had on a show of this sort.
+Well, Barb, it has been unusually amazing tonight, a mixture that we've done, and I don't know how to thank you for doing this. I know it took a very great deal of prep on the part of my producer and working with you, and then to be able to mix it with some of the greatest stories we've ever had on a show of this sort.
 
 [02:26:24] Barbara McBeath:  
 We really had some great stories tonight.

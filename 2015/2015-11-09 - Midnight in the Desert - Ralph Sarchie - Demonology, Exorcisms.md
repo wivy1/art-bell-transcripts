@@ -890,16 +890,16 @@ Right.
 And you know what? I don't have all the answers. Father Martin didn't have all the answers either, and he knew it. And you know, we can only do the best that we can.
 
 [01:41:33] Art Bell:  
-Well, he's got him now.
+Well, he's got them now.
 
 [01:41:36] Ralph Sarchie:  
 What's that?
 
 [01:41:36] Art Bell:  
-He's got him now.
+He's got them now.
 
 [01:41:37] Ralph Sarchie:  
-No. Oh yeah, he's got him now, and I wish he'd give me some of the answers because I could certainly use them, and I'm sure he has been.
+No. Oh yeah, he's got them now, and I wish he'd give me some of the answers because I could certainly use them, and I'm sure he has been.
 
 [01:41:44] Art Bell:  
 Right. Do you have any view of the current pope that you want to put on the air?

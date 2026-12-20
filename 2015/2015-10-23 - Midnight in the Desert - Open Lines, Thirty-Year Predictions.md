@@ -1486,7 +1486,7 @@ Right, and you had mentioned this title called Dead Air.
 Dead Air.
 
 [01:27:35] Caller 18:  
-Dead Air. Now, I just, you know, I just kind of- I thought, oh, I'm going to call in just see if I can get through because I like this kind of thing where you kind of sometimes throw out ideas and see if you know what other people might come up with. Do you want to hear what I come up with?
+Dead Air. Now, I just, you know, I just kind of- I thought, oh, I'm going to call in just see if I can get through because I like this kind of thing where you kind of sometimes throw out ideas and see if you know what other people might come up with. Do you want to hear what I came up with?
 
 [01:27:52] Art Bell:  
 I do.

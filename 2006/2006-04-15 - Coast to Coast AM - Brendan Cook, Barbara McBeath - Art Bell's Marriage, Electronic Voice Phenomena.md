@@ -2353,7 +2353,7 @@ Well, not yet. Time is sort of a relative thing over there, right?
 Well, and that's true. I even wonder if there is a concept of time.
 
 [02:08:59] Art Bell:  
-Right. There may not be any time, so it could be soon. It could be far. Who knows? What I do know is that many of you should have questions based on what you've heard. They don't take money for it. They've got a website. They support it with the jobs they have. You know, this is the real McCoy you're hearing. So, if you have questions for Brendan Cook, Barbara McBeath, this is the half hour to do it. You ready for him?
+Right. There may not be any time, so it could be soon. It could be far. Who knows? What I do know is that many of you should have questions based on what you've heard. They don't take money for it. They've got a website. They support it with the jobs they have. You know, this is the real McCoy you're hearing. So, if you have questions for Brendan Cook, Barbara McBeath, this is the half hour to do it. You ready for them?
 
 [02:09:36] Brendan Cook:  
 Anytime.
