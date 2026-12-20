@@ -372,7 +372,7 @@ Okay, the first one would be for Ed, and Ed, as a Walter Mitty astronaut. I'm go
 Me too.
 
 [00:33:12] Caller 1:  
-But my question for you is, realistically, how quickly or easily can somebody pick up remote viewing? And I say that from the experience of a jaded, cynical engineer who can never learn a foreign language.
+But my question for you is, realistically, how quickly or easily can somebody pick up remote viewing? And I say that from the experience of a jaded, cynical engineer who could never learn a foreign language.
 
 [00:33:25] Art Bell:  
 Yeah, good question. If you really bore down on it, Ed, and when you know,
@@ -2240,7 +2240,7 @@ Right.
 It's not really sufficient.
 
 [02:12:23] Art Bell:  
-Once again, here's Jim Bell. Jim, Joe from Richfield Springs, New York, says, "Art, you know, one thing always avoided when anybody, any of your guests, talk about oil-not just energy use-is the fact that most products, most things, are made of petroleum one way or the other, or their compounds. Thus, although there are other energy sources, we cannot and will not eliminate oils. So, President Bush or any other leader for national security right now has got to have oil." And I just noticed that for some reason we've lost Jim again. Maybe Jim once again thinks the program is over. I don't know. We'll call him back and find out. Maybe he didn't know how long his stay on the air would be. Anyway, it's kind of fun. I think once again, he probably concluded that he put you all to sleep, or that the program was over. I really don't know. We'll find out, Jim.
+Once again, here's Jim Bell. Jim, Joe from Richfield Springs, New York, says, "Art, you know, one thing always avoided when anybody, any of your guests, talk about oil-not just energy use-is the fact that most products, most things, are made of petroleum one way or the other, or their compounds. Thus, although there are other energy sources, we cannot and will not eliminate oil. So, President Bush or any other leader for national security right now has got to have oil." And I just noticed that for some reason we've lost Jim again. Maybe Jim once again thinks the program is over. I don't know. We'll call him back and find out. Maybe he didn't know how long his stay on the air would be. Anyway, it's kind of fun. I think once again, he probably concluded that he put you all to sleep, or that the program was over. I really don't know. We'll find out, Jim.
 
 [02:13:26] Jim Bell:  
 Sorry about that.

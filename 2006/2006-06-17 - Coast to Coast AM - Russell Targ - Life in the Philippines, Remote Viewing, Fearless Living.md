@@ -1030,7 +1030,7 @@ In general, you can't do it when you're asleep because it's an intellectual acti
 Okay, because I've had psychic experiences when I've been awake, and also in the dream state too, like precognitive dreams.
 
 [02:26:42] Russell Targ:  
-Yes, you can definitely have precognitive dreams. Generally, generally the first psychic experience a person has is a precognitive dream, where the future intrudes on the dream.
+Yes, you could definitely have precognitive dreams. Generally, generally the first psychic experience a person has is a precognitive dream, where the future intrudes on the dream.
 
 [02:26:54] Caller 17 (Big John):  
 Yeah.

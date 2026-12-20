@@ -1607,7 +1607,7 @@ That's me. Hey, dear Art and Chip. God bless you both. I'm calling from on the m
 Reno, yes.
 
 [02:07:18] Caller 11:  
-Nevada, yes. Coming through very clear tonight. I have a question and then a comment. Question being that the- ecologically, you know, it regulates our tides. I mean, women's menses. I mean, I can't tell you how many things the moon regulates. What do you think about the gentle balance that the moon gives us, as far as all that? And we start interrupting the moon. Wouldn't it have some kind of magnetic imbalance in concern with the planet?
+Nevada, yes. Coming through very clear tonight. I have a question and then a comment. Question being that the Moon, ecologically, you know, it regulates our tides. I mean, women's menses. I mean, I can't tell you how many things the moon regulates. What do you think about the gentle balance that the moon gives us, as far as all that? And we start interrupting the moon. Wouldn't it have some kind of magnetic imbalance in concern with the planet?
 
 [02:07:52] Art Bell:  
 All right, but that question assumes that we disturb the moon by what we're going to do. I think Chip would probably argue we're not going to, right, Chip?

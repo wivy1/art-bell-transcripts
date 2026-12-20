@@ -749,7 +749,7 @@ And what do you mean that ghosts don't exist?
 Yeah, exactly. I mean, the majority of people are taught that this stuff does not exist.
 
 [01:09:37] Barbara McBeath:  
-Depends on what family you're from.
+It depends on what family you're from.
 
 [01:09:38] Brendan Cook:  
 Well, that's true, but you know, it's on the lines of the tooth fairy and things like that.

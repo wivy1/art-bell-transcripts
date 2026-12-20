@@ -353,7 +353,7 @@ Okay. I was. It was. I don't know. It was one morning. I was sleeping and I hear
 Kind of noise, yes.
 
 [00:27:45] Caller 7:  
-Oh my God, you know, and it wouldn't stop. I said, "Is it a rusty door? Is it? You know, I mean, what is this?"
+Oh my God, you know, and it wouldn't stop. I thought, "Is it a rusty door? Is it? You know, I mean, what is this?"
 
 [00:27:51] Caller 7:  
 I look out and there's this goose.
