@@ -2659,7 +2659,7 @@ Well, when I say they staged it, I mean they staged it with real. Well, I'm not 
 [03:31:07] Art Bell:  
 I get. Let me get into it a little bit. In other words, you can take something that is basic truth, like the appearance of UFOs and this and all the rest of it, and you can you can stretch it to an absurdity, And when you do, you discredit all that goes before it. Really, no, essentially that's it. All right, let's keep moving here. Good morning, you're on the air, Coast to Coast AM with Art Bell and John Lear. Where are you calling from, please?
 
-[03:31:35] Caller 29:  
+[03:31:35] Caller 22:  
 I'm Scottsdale again, Art.
 
 I have one more point.
@@ -2667,31 +2667,31 @@ I have one more point.
 [03:31:37] Art Bell:  
 No, no, sir. I'm sorry. We don't allow a callback in these shows, but I appreciate the attempt. Line two, your turn.
 
-[03:31:43] Caller 30:  
+[03:31:43] Caller 29:  
 Good morning.
 
 [03:31:45] Art Bell:  
 Good morning.
 
-[03:31:46] Caller 30:  
+[03:31:46] Caller 29:  
 I have a comment and a couple of questions. I think interstellar or extraterrestrial travel. I think time is against us. Is that right or not? Against us or anybody else? The time it takes.
 
 [03:32:01] Art Bell:  
 Oh well, yes. With conventional means of transportation, sublight. That would, of course, be correct.
 
-[03:32:08] Caller 30:  
+[03:32:08] Caller 29:  
 I'm talking about light here, and even faster.
 
 [03:32:12] Art Bell:  
 Uh huh.
 
-[03:32:14] Caller 30:  
+[03:32:14] Caller 29:  
 And another thing is, what would a tablespoon of matter from a black hole weigh? And
 
 [03:32:25] Art Bell:  
 More, more than that you can imagine, and certainly more than it would be for you to be able to get the spoon then to your mouth.
 
-[03:32:32] Caller 30:  
+[03:32:32] Caller 29:  
 Right. And can any to do a true explanation on the term gravity?
 
 [03:32:41] Art Bell:  
@@ -2703,7 +2703,7 @@ Well, I, not being a physicist, I don't know, but according to Bob, there's two 
 [03:33:13] Art Bell:  
 All right, very good. Let's see, first time caller line. You're on the air, Coast to Coast AM with Art Bell and John Lear.
 
-[03:33:20] Caller 31:  
+[03:33:20] Caller 30:  
 Hello.
 
 Hello.
@@ -2711,25 +2711,25 @@ Hello.
 [03:33:22] Art Bell:  
 Hi. Where are you calling us from?
 
-[03:33:24] Caller 31:  
+[03:33:24] Caller 30:  
 I'm calling from Fresno,
 
 [03:33:25] Art Bell:  
 Fresno,
 
-[03:33:26] Caller 31:  
+[03:33:26] Caller 30:  
 California.
 
 [03:33:26] Art Bell:  
 All right, John Lear is listening. What is your question?
 
-[03:33:29] Caller 31:  
+[03:33:29] Caller 30:  
 Well, my husband years ago met Mr. Lear's father in Reno.
 
 [03:33:35] Unknown Speaker 8:  
 Yeah.
 
-[03:33:36] Caller 31:  
+[03:33:36] Caller 30:  
 And my question is, could he review again about the helicopters and the men coming in black uniforms? Kind of a review that again. I heard that before, and I didn't get all of it.
 
 [03:33:50] Art Bell:  
@@ -2755,25 +2755,25 @@ From the home of S-4, an area, Area 99, Area 51, areas that don't even have numb
 
 John, you there? All right, we'll hopscotch, and this morning will be done before you know it. Okay. Wildcard line three, you're on the air, Coast to Coast AM with Art Bell and John Lear. Hi.
 
-[03:36:25] Caller 32:  
+[03:36:25] Caller 31:  
 Hi. How you doing?
 
 [03:36:26] Art Bell:  
 We're both fine. Where are you calling from?
 
-[03:36:28] Caller 32:  
+[03:36:28] Caller 31:  
 Buttonwillow, California.
 
 [03:36:31] Art Bell:  
 Wow. Where that is, but go ahead.
 
-[03:36:33] Caller 32:  
+[03:36:33] Caller 31:  
 It's outside of Bakersfield.
 
 [03:36:34] Art Bell:  
 Ah, okay.
 
-[03:36:34] Caller 32:  
+[03:36:34] Caller 31:  
 I have a question for John. I just tuned in, and I was curious. Does he believe that there's any interbreeding going on between humans and aliens, and to what ends do they expect to achieve?
 
 [03:36:50] Art Bell:  
@@ -2788,7 +2788,7 @@ It's an ugly thought, John. I say it's an ugly thought.
 [03:36:59] John Lear:  
 Apparently, they're trying to interbreed for apparently their race is dying out. At least this is the story some of the abductees come back with, and they're trying to interbreed with us to make a stronger form of themselves.
 
-[03:37:15] Caller 32:  
+[03:37:15] Caller 31:  
 Very interesting. Okay, thank you very much.
 
 [03:37:18] Art Bell:  
@@ -2806,49 +2806,49 @@ No.
 [03:37:32] Art Bell:  
 All right. Good morning, on the first-time caller line, you're on the air, Coast to Coast AM, with Art Bell, John Lear.
 
-[03:37:41] Caller 33 (Billy):  
+[03:37:41] Caller 32 (Billy):  
 Is this Art Bell?
 
 [03:37:42] Art Bell:  
 It is. Yes.
 
-[03:37:43] Caller 33 (Billy):  
+[03:37:43] Caller 32 (Billy):  
 I'm flabbergasted. It's so nice to talk to you both. This is Billy, and I'm calling from Ontario. And John, I talked with you recently at the Congress in Las Vegas at the Hacienda.
 
 [03:38:01] John Lear:  
 Yeah.
 
-[03:38:01] Caller 33 (Billy):  
+[03:38:01] Caller 32 (Billy):  
 In the magic shop.
 
 [03:38:03] John Lear:  
 Right.
 
-[03:38:04] Caller 33 (Billy):  
+[03:38:04] Caller 32 (Billy):  
 I to have heard Al Bielek, and I picked up the Montauk Project and saw his presentation. And I am a follower of Tesla, and I happen to really buy everything that Al Bielek has said. And if you will talk to Bob Brown, who put the Congress on, and also, do you have you seen Al Bielek's presentation at all?
 
 [03:38:37] John Lear:  
 No, I have not.
 
-[03:38:37] Caller 33 (Billy):  
+[03:38:37] Caller 32 (Billy):  
 Well, I think you might. He held the audience in the palm of his hand, and everyone was absolutely not breathing. They were so entranced with everything that he had to say.
 
 [03:38:51] Art Bell:  
 Well, ma'am, what kind of things did he say? I mean, the rest of his.
 
-[03:38:54] Caller 33 (Billy):  
+[03:38:54] Caller 32 (Billy):  
 His knowledge of electronics is absolutely impeccable. I would love to hear Bob Lazar and Al Bielek get together. And if you like Art, I will send you Al Bielek's number, and maybe sometime you could do a show with him.
 
 [03:39:11] Art Bell:  
 Why not? Oh, why not? Indeed, call my network and.
 
-[03:39:15] Caller 33 (Billy):  
+[03:39:15] Caller 32 (Billy):  
 And I will I will send further information. But Montauk Project and also the knowledge I have. I went with a friend who had was on the panel, and she had some fascinating things to say also. So I really think there's a whole lot further to go in this whole area, and I really appreciate you having everybody on. And I'm sorry I didn't; my tape recorder wasn't working. I couldn't get the show tonight.
 
 [03:39:44] Art Bell:  
 All right. Well, if you listen carefully, I will shortly tell you how to get a copy of it. But we have got to go.
 
-[03:39:49] Caller 33 (Billy):  
+[03:39:49] Caller 32 (Billy):  
 Thank you for
 
 [03:39:50] Art Bell:  
@@ -2868,25 +2868,25 @@ All right, how you doing?
 [03:42:42] Art Bell:  
 Fine. Let us now continue. Wildcard line three, you're on the air, Coast to Coast AM with John Lear and Art Bell. Good morning.
 
-[03:42:50] Caller 34:  
+[03:42:50] Caller 33:  
 Yes, I'm sorry. Good morning, Art. Good morning, Mr. Lear. Sure. May I communicate with you, Mr. Lear? I'll write to you through Art Bell.
 
 [03:43:00] John Lear:  
 Sure. Sure, absolutely.
 
-[03:43:02] Caller 34:  
+[03:43:02] Caller 33:  
 All right. I will ask you, rather than take up time. Something happened with a recurrence that I was not into ufology, totally out of context and convincing enough that it left all of us an irreparable memory with me. Was there at any time a colony of aliens on Earth, who later found the atmosphere to be hostile and minimal to them. But would they ever come back and say there were remaining descendants of that colony? They could no longer stay. The atmosphere was said being hostile.
 
 [03:43:38] Art Bell:  
 It's also becoming
 
-[03:43:39] Caller 34:  
+[03:43:39] Caller 33:  
 becoming catastrophe.
 
 [03:43:41] Art Bell:  
 It's also, ma'am, becoming hostile to some of us that are here now.
 
-[03:43:46] Caller 34:  
+[03:43:46] Caller 33:  
 No, this did not have the appearance. I can't go into the detail. Time won't permit. Not at all hostile, but that there are descendants and there is a coming catastrophe, and warning us and alerting us, etc.
 
 [03:44:01] Art Bell:  
@@ -2916,19 +2916,19 @@ Right.
 [03:44:59] Art Bell:  
 All right. Wildcard line three, you're on the air, Coast to Coast AM with Art Bell and John Lear. Hi.
 
-[03:45:05] Caller 35:  
+[03:45:05] Caller 34:  
 Yeah. Good morning, Art. I take a certain amount of this is with a grain of salt. I'm sure that Mr. Lear does too. What? I wonder.
 
 [03:45:15] Art Bell:  
 No, no, he does not, sir.
 
-[03:45:17] Caller 35:  
+[03:45:17] Caller 34:  
 I wonder if
 
 [03:45:17] Art Bell:  
 He has made clear the fact that he absolutely believes what he's saying. And
 
-[03:45:23] Caller 35:  
+[03:45:23] Caller 34:  
 neither of you read the book " The Body Electric" by Dr. Robert Becker.
 
 [03:45:27] Art Bell:  
@@ -2946,13 +2946,13 @@ A couple of people said that. I remember on a show we did once before, a guy cal
 [03:46:02] Art Bell:  
 So. All right. So there, he was in Idaho. I know that. All right. Good morning. You're on the air, Coast to Coast AM with Art Bell and John Lear. Where are you calling from, please?
 
-[03:46:10] Caller 36:  
+[03:46:10] Caller 35:  
 Alaska.
 
 [03:46:11] Art Bell:  
 Alaska. Yes, sir.
 
-[03:46:12] Caller 36:  
+[03:46:12] Caller 35:  
 Yes, I've got a couple questions. I'll make this brief. I'd like your opinion of the MJ-12 report, Majestic 12 report, given to Eisenhower. I'm sure you're familiar with that. And also, Bill Cooper. What you think of the information he released? And the third thing would be what your personal opinion of who Jesus Christ is. Thank you.
 
 [03:46:44] John Lear:  
@@ -2973,7 +2973,7 @@ What's that?
 [03:47:30] Art Bell:  
 I push the next button. Line three, you're on the air with Art Bell and John Lear. Good morning.
 
-[03:47:35] Caller 37:  
+[03:47:35] Caller 36:  
 Good morning.
 
 You know, you're talking about gravity. I believe that what we currently believe is gravity is probably something totally different than what we believe it is. I'll give you an example. What I currently believe gravity to be is this: gravity is a pulling force due to the size of mass. In other words, on Earth we weigh a certain amount of weight. If we were on the Moon, we weigh one sixth the weight because the mass of the Moon is one sixth that of the Earth.
@@ -2981,31 +2981,31 @@ You know, you're talking about gravity. I believe that what we currently believe
 [03:48:10] Art Bell:  
 And I will even add to this: Do you think that people falling off very tall buildings consider things like this on the way down?
 
-[03:48:18] Caller 37:  
+[03:48:18] Caller 36:  
 Probably, especially when
 
 [03:48:20] Art Bell:  
 The nature of gravity.
 
-[03:48:21] Caller 37:  
+[03:48:21] Caller 36:  
 So they hit the third floor.
 
 [03:48:23] Art Bell:  
 Yeah.
 
-[03:48:27] Caller 37:  
+[03:48:27] Caller 36:  
 Anyway, what I wanted to say here is now with a with like a black hole, the mass in a black hole is so condensed that gentleman was talking about a tablespoon of mass from a black hole would probably have the same mass density as the Earth. So think of it this way: if two magnetic poles of the same pole, like two north poles, repel each other, say if you could get the density out of a black hole that had the same mass of the Earth, those two masses would probably repel each other, you know, like magnets do.
 
 [03:49:01] Art Bell:  
 Well, that sounds like a question for Bob or statement.
 
-[03:49:04] Caller 37:  
+[03:49:04] Caller 36:  
 Yeah, too bad. Now, I want to take this one step further. You were talking about Tesla and what Tesla was dealing with, according to him, were tachyon particles. Now, in tachyon theory, they say that gravity is not a pulling force; It's an accelerating force, and that the Earth acts as a shield for the tachyon particles. So, with that theory in mind, and I guess with that theory, it's a workable theory in the tachyon particle theory. The idea of gravity changes.
 
 [03:49:38] Art Bell:  
 All right, we've got to hold it there, sir.
 
-[03:49:40] Caller 37:  
+[03:49:40] Caller 36:  
 Okay, thank you.
 
 [03:49:40] Art Bell:  
@@ -3017,13 +3017,13 @@ Now Bob describes it as a wave, but I'll have to wait till he's on next time if 
 [03:49:56] Art Bell:  
 All right, very good. Wildcard line three, you're on the Coast to Coast AM with Art Bell and John Lear. Hello.
 
-[03:50:01] Caller 37:  
+[03:50:01] Caller 36:  
 You cut me off before I could ask my question.
 
 [03:50:03] Art Bell:  
 Okay, go ahead then, sir.
 
-[03:50:05] Caller 37:  
+[03:50:05] Caller 36:  
 Yes, sir. Don't you really feel that the great threat, the civilization, is the great imbalance of strategic nuclear forces right now, rather than anything alien?
 
 [03:50:14] Art Bell:  
@@ -3049,7 +3049,7 @@ Yeah.
 [03:51:48] Art Bell:  
 All right. Let's see. Line one, you're on the air, Coast to Coast AM with Art Bell and John Lear.
 
-[03:51:53] Caller 38:  
+[03:51:53] Caller 37:  
 Thank you.
 
 I was wondering. I know that he, Bob Lazar, has talked about a number of different kind of species of aliens or extraterrestrials. In 1984, I think a book came out called Dark Eyes. On the cover of the book was a spacecraft that looked like an upside down aircraft carrier. In other words, the bottom plate was the flat top that jets would land on.
@@ -3068,25 +3068,25 @@ Now there are some very very large ones that have been seen.
 [03:54:36] Art Bell:  
 At line two, you're on the air, Coast to Coast AM with Art Bell and John Lear. Good morning.
 
-[03:54:40] Caller 39:  
+[03:54:40] Caller 38:  
 Good morning, Mr. Lear. Have you read Communion?
 
 [03:54:46] John Lear:  
 Yes.
 
-[03:54:47] Caller 39:  
+[03:54:47] Caller 38:  
 What do you think of it?
 
 [03:54:49] John Lear:  
 It was scary when I read it. Was when I first started this research and I heard about it. I was on my way to the airport. It was a flight from Las Vegas to Cleveland, and I kind of it was it was a night flight. I kind of read it on the way, and when I got to Cleveland, it was an overnighter there. I couldn't turn the light on. I mean, it was it was so real to me. Now a lot of other people have read Communion and then they think it's you know so so, but for me it struck a true note. It felt really, really real to me.
 
-[03:55:23] Caller 39:  
+[03:55:23] Caller 38:  
 Okay, I. There's another book out called "Being" by [unclear: Michael Redson]. Have you had an opportunity to read that one?
 
 [03:55:29] John Lear:  
 No, I haven't. He's a British author, isn't he?
 
-[03:55:32] Caller 39:  
+[03:55:32] Caller 38:  
 I believe so. It has more to do with the spiritual side of these beings, and it has a lot. Well, maybe they're angels. Maybe they're not, and so forth. Another question: What is the purpose of this 115?
 
 [03:55:51] Art Bell:  
@@ -3098,19 +3098,19 @@ Element 115 is the fuel that they use in an annihilation reaction, which creates
 [03:56:14] Art Bell:  
 All right. Good morning on the first time caller line. You're on the air, Coast to Coast AM with Art Bell and John Lear. Good morning.
 
-[03:56:20] Caller 40:  
+[03:56:20] Caller 39:  
 Good morning. I have a couple of questions for John.
 
 [03:56:24] Art Bell:  
 Sure. Where are you calling us from?
 
-[03:56:26] Caller 40:  
+[03:56:26] Caller 39:  
 Tucson. I'm sorry.
 
 [03:56:27] Art Bell:  
 Tucson. That's quite all right. Go ahead.
 
-[03:56:30] Caller 40:  
+[03:56:30] Caller 39:  
 I'd like to have his opinion on the reports of instant healing that appear occasionally in the records of association with UFOs. And also, I'd like to know what he feels about these abduction cases, where usually they report being carried through solid walls or windows.
 
 [03:56:51] John Lear:  
@@ -3125,13 +3125,13 @@ I don't think so. We had kind of a falling out here about four or five years ago
 [03:58:15] Art Bell:  
 All right, very good. Wildcard line three, you're on the air, Coast to Coast AM with Art Bell and Lear.
 
-[03:58:20] Caller 41:  
+[03:58:20] Caller 40:  
 Hi, I had a question about. I had read a book. Oh God, it was about five years ago. I can't remember the name of it, but it was about the moon, and a lot of the people in Soviet Union believe the moon is actually alien aircraft of some type that it's hollow.
 
 [03:58:46] John Lear:  
 Yes, and that's what Bob is was referring to. Is the some of these theories are so far out, you know? He just wondered who cooked them up and where they came from. But yes, I have heard that. I've heard that the spaceship in there, there's aliens inside, and all that was brought here, and all that stuff.
 
-[03:59:04] Caller 41:  
+[03:59:04] Caller 40:  
 Yeah, they said there's a hole that goes into the. They can't even, you know, they can't they can see the hole, but they can't see all the way inside it.
 
 [03:59:15] Art Bell:  
@@ -3140,19 +3140,19 @@ Well, let me join this little parade of strangeness. I've also heard that there 
 [03:59:28] John Lear:  
 Oh, now the guy the guest we had on the other day, Ron Bailey. It was his father that saw the picture of the earth-moving machine. It was three hundred or a hundred yards in length, and it was shown to him by an NASA photographer, very confidentially. But in fact, yes, that picture was taken by.
 
-[03:59:48] Caller 41:  
+[03:59:48] Caller 40:  
 Am I still online?
 
 [03:59:49] Art Bell:  
 Yeah, you're online.
 
-[03:59:51] Caller 41:  
+[03:59:51] Caller 40:  
 Okay, I had another question. I heard another thing that the Soviets might have is things that can produce earthquakes.
 
 [04:00:03] Art Bell:  
 Really?
 
-[04:00:03] Caller 41:  
+[04:00:03] Caller 40:  
 Yeah.
 
 [04:00:04] Art Bell:  
@@ -3166,13 +3166,13 @@ Oh, we have not heard about that.
 [04:00:11] Art Bell:  
 All right. Well, thank you, caller. Good morning. Line three, you're on the air. Coast to Coast AM with Art Bell and John Lear. Hi.
 
-[04:00:17] Caller 42:  
+[04:00:17] Caller 41:  
 Yes. Good morning. A very interesting show. Bob Lazar was. I like to hear the science behind all these things. The and I kind of agree with Lazar's thing about ninety nine point nine something percent of this being just off the wall. But one thing that just hit me a little while ago, talking about some Soviet KGB guy who says the Soviets were never close to us in technology.
 
 [04:00:51] John Lear:  
 That was Oleg Kalugin. That was Oleg Kalugin.
 
-[04:00:56] Caller 42:  
+[04:00:56] Caller 41:  
 Well, I beg to differ with that because at one point they were way ahead of us. I mean, you know, they had Sputnik up and their throw weights as far as what they can put on a on a missile were.
 
 [04:01:08] Art Bell:  
@@ -3181,19 +3181,19 @@ Yes, sir. But that's brute force category. Technologically, we are and always ha
 [04:01:17] John Lear:  
 Well, I recall that when they were putting up Sputnik. We were probably already on the moon.
 
-[04:01:24] Caller 42:  
+[04:01:24] Caller 41:  
 Well,
 
 [04:01:25] Art Bell:  
 Deal with that caller.
 
-[04:01:27] Caller 42:  
+[04:01:27] Caller 41:  
 That goes way beyond where we started taking over was where we had the computers and because of our societal freedom, the spread of computers and the usage by the people.
 
 [04:01:42] Art Bell:  
 All right, look, time is very short, so say something very profound.
 
-[04:01:46] Caller 42:  
+[04:01:46] Caller 41:  
 Okay, I think that as far as the aliens go, until they come and have direct communication with us, it's all conjecture. And what's the point? I mean, I think that we could use our mass knowledge and working together right.
 
 [04:02:07] Art Bell:  
@@ -3215,13 +3215,13 @@ It's TriDot Corporation. That's T-R-I-D-O-T Corporation, 1324. That's 1324 South
 [04:04:02] Art Bell:  
 All right. Let's take a couple of lingering questions. People have been waiting so long. You're on the air, Coast to Coast AM with Art Bell and John Lear. Where are you coming from, please?
 
-[04:04:10] Caller 43 (Bonnie):  
+[04:04:10] Caller 42 (Bonnie):  
 Good morning, Art. This is Bonnie from Clear Lake.
 
 [04:04:12] Art Bell:  
 Clear Lake. Yes.
 
-[04:04:13] Caller 43 (Bonnie):  
+[04:04:13] Caller 42 (Bonnie):  
 I got my Ross Perot watch. It's beautiful. I have a question for John, though, does everybody have a soul? The Bible says there's only so many, and if we're all keep being reborn again, how come there's billions of people and only so many souls?
 
 [04:04:31] Art Bell:  
@@ -3233,7 +3233,7 @@ I think we talked about that once before, and I said that I knew a people, a few
 [04:04:40] Art Bell:  
 Which is my just like my going to line three. Line one is where I'm going right now. You're on the air with John Lear and Art Bell. Good morning. Hello.
 
-[04:04:51] Caller 44:  
+[04:04:51] Caller 43:  
 Is this line one?
 
 [04:04:52] Art Bell:  
@@ -3241,37 +3241,37 @@ Line one.
 
 Yes, sir. Yes.
 
-[04:04:53] Caller 44:  
+[04:04:53] Caller 43:  
 Oh yes, John. Do you know anything about the effects of magnetism on these craft, or whether they're influenced or they utilize our magnetic fields for anything?
 
 [04:05:07] John Lear:  
 No, that would be a question for Bob.
 
-[04:05:10] Caller 44:  
+[04:05:10] Caller 43:  
 Yeah. No. Okay. Well, thanks, Arthur.
 
 [04:05:13] Art Bell:  
 Thank you. Have a good morning, out of state. You're on the air, Coast to Coast AM with John Lear and Art Bell. Hello.
 
-[04:05:19] Caller 45:  
+[04:05:19] Caller 44:  
 Hello, Art.
 
 [04:05:20] Art Bell:  
 Hello, where are you coming from, sir?
 
-[04:05:21] Caller 45:  
+[04:05:21] Caller 44:  
 Kodiak.
 
 [04:05:24] Art Bell:  
 Kodiak, Alaska. All right, John Lear is here. Do you have a quick question?
 
-[04:05:29] Caller 45:  
+[04:05:29] Caller 44:  
 Yes, sir. Has he ever heard of the Ra material?
 
 [04:05:32] Art Bell:  
 What was that again?
 
-[04:05:35] Caller 45:  
+[04:05:35] Caller 44:  
 The Ra material, R-A.
 
 [04:05:38] John Lear:  
@@ -3280,7 +3280,7 @@ Oh yes, yeah. Sure
 [04:05:41] Art Bell:  
 He has. Yes, he has, sir.
 
-[04:05:41] Caller 45:  
+[04:05:41] Caller 44:  
 If he could comment, I'll listen off here.
 
 [04:05:46] Art Bell:  
@@ -3292,19 +3292,19 @@ Well, it's just a book, you know. It's like all the other stuff. It has spiritua
 [04:06:01] Art Bell:  
 Oh, that is an interesting topic, and I don't think I don't think I say that we've ever really touched on that. All right, quick quickly because we're about out of time. Line two for John Lear.
 
-[04:06:13] Caller 46:  
+[04:06:13] Caller 45:  
 Yeah, John.
 
 [04:06:13] John Lear:  
 Yeah.
 
-[04:06:14] Caller 46:  
+[04:06:14] Caller 45:  
 Is it true the UFO crash at Roswell?
 
 [04:06:18] John Lear:  
 Absolutely, positively true.
 
-[04:06:21] Caller 46:  
+[04:06:21] Caller 45:  
 True. And hangar eighteen are the four bodies at hangar eighteen, and has anybody been in that hangar?
 
 [04:06:28] John Lear:  
@@ -3318,7 +3318,7 @@ The most credible of all UFO incidents, Roswell.
 [04:06:47] John Lear:  
 Certainly, that we have most of the evidence. The evidence that Stan Friedman and Don Berliner collected on it. They interviewed over 105 witnesses, many of them still living, that either touched or had something to do with that recovery.
 
-[04:07:00] Caller 46:  
+[04:07:00] Caller 45:  
 Yeah.
 
 [04:07:00] Art Bell:  
