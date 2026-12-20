@@ -435,8 +435,8 @@ We ran back to the house, and that was the last we went up onto that that area. 
 [00:43:46] Art Bell:  
 That's one hell of a story.
 
-[00:43:48] Caller 3 (Corey):  
-And that's really a true story.
+[00:43:48] Art Bell:  
+And that's really a true story?
 
 [00:43:50] Caller 3 (Corey):  
 Yes, sir. It is. It is. We told my dad about it, and he he said he had heard about the Civil War deal going on around there and stuff like that. But you know, he didn't. He wasn't for sure exactly what all happened there, and he he tended to believe us a little bit too. So,
