@@ -998,10 +998,10 @@ Well, there'll be relative masses, but there'll be relative masses that don't ma
 Yes, very quickly.
 
 [01:25:36] Edward A. Dames:  
-All of a sudden, the moon will be look real bright and flash, right? Flash real bright. Well, that's a bad sign because the people on the day side are having a real bad day.
+All of a sudden, the moon will be look real bright and flash, right? Flash real bright.
 
 [01:25:45] Art Bell:  
-All right, Ed, stay right there. We'll be right back.
+Well, that's a bad sign because the people on the day side are having a real bad day. All right, Ed, stay right there. We'll be right back.
 
 [01:27:35] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 1-800-825-5033. From west of the Rockies, call 1-800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.

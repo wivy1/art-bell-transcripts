@@ -677,10 +677,10 @@ Well, I don't know. Where Spirit Rover is allegedly now, not much more. I'd like
 You know what NASA says, John. They say, you know, if any of the stuff that Hoagland talks about or others wish were there, was really there, that we would go berserk. We'd release the photographs and we'd get funding we never dreamed about for a manned mission to Mars. The whole world would want to investigate the possibility of a civilization or life, intelligent life ever having been on Mars. It would be the best thing that ever happened to NASA. Keep it quiet, not in a million years. That's what they say.
 
 [01:02:15] John Lear:  
-Good story. But what they really do is they seek out government disinformation artists by first of all, they have to have a PhD and be extremely knowledgeable on many subjects. Then they have to be extremely well spoken. Then they have to exude confidence and congeniality. And when they mix with the public, they do exactly what you just said. Oh, and Sagan used to do the same thing. Oh gosh, wouldn't it be just? I would. It would be great if we could just meet an alien. But you know, the facts are, it's too far away and they aren't here. But you know, it would be great. But that is a good story.
+Good story. But what they really do is they seek out government disinformation artists by first of all, they have to have a PhD and be extremely knowledgeable on many subjects. Then they have to be extremely well spoken. Then they have to exude confidence and congeniality. And when they mix with the public, they do exactly what you just said. Oh, and Sagan used to do the same thing. Oh gosh, wouldn't it be just? I would. It would be great if we could just meet an alien. But you know, the facts are, it's too far away and they aren't here. But you know, it would be great.
 
 [01:02:58] Art Bell:  
-I mean, how? It's a good story.
+But that is a good story. I mean, how? It's a good story.
 
 [01:03:01] John Lear:  
 It's a great story. I mean, you know, and but those are not what's going on.

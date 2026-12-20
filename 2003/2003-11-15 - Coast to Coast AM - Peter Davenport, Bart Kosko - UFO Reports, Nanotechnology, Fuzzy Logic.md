@@ -17,10 +17,10 @@ Good evening to you. You're off on a little vacation or something somewhere, or 
 I'm at a conference down near Branson, Missouri, down on the southwest corner of Missouri. A conference called the Tri-Lakes Conference, put on by the Museum of the Unexplained, not too far from the famous Branson, Missouri, just north of there. And I am one of several speakers. Stan Friedman has spoken, John Greenewald, there are just any number of speakers here, and I'm one of several. It's been a wonderful conference, and we've shared a lot of interesting information with our audience.
 
 [00:06:57] Art Bell:  
-Okay, you're going to have to speak up good and loud for me. Our phone connection is so-so. God only knows what this telephone is like.
+Okay, you're going to have to speak up good and loud for me. Our phone connection is so-so.
 
 [00:07:03] Peter Davenport:  
-Is that better?
+God only knows what this telephone is like. Is that better?
 
 [00:07:04] Art Bell:  
 No, actually, it is quite a bit better. Thank you.

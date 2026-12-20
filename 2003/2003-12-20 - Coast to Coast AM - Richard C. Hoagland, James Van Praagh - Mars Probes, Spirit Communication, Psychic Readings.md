@@ -410,10 +410,10 @@ Because it means there's a healthy competition. It means they, frankly, hate the
 Yeah, I know, but the English are the ones liable to get the little aliens waving and the buildings and all the rest of it.
 
 [00:20:02] Richard C. Hoagland:  
-Well, more power to them. Now, for those that want to see all this,
+Well, more power to them.
 
 [00:20:06] Art Bell:  
-If you believe in the cabal theory,
+Now, for those that want to see all this, if you believe in the cabal theory,
 
 [00:20:08] Richard C. Hoagland:  
 All right, firmly believe in the cabal theory.
