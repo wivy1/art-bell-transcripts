@@ -470,7 +470,7 @@ Just voices speaking, not in a negative way. This is a very happy house. This is
 That's not good. No, I wouldn't think of that as good. Even if it's happy footsteps, to me would cause me to run for a gun.
 
 [01:04:49] Brad Steiger:  
-Well, see, again, I grew up in a house with this kind of manifestation, and I guess I again I had a beautiful, beautiful sign for the show, and I can't help, I can't stop thinking about it. And if you, I don't suggest that people go alone to these places. I have a friend with me, who is one of the toughest. Black belt. He was everything. Right. And he, we were devoted to each other, and he was always with me. We always had police and others, but I always knew he was with me. And I guess I was kind of thinking about some of the experiences today. And your Ed Sherry left to do errands. I'm getting a little emotional here, so forgive me.
+Well, see, again, I grew up in a house with this kind of manifestation, and I guess I again I had a beautiful, beautiful sign before the show, and I can't help, I can't stop thinking about it. And if you, I don't suggest that people go alone to these places. I have a friend with me, who is one of the toughest. Black belt. He was everything. Right. And he, we were devoted to each other, and he was always with me. We always had police and others, but I always knew he was with me. And I guess I was kind of thinking about some of the experiences today. And your Ed Sherry left to do errands. I'm getting a little emotional here, so forgive me.
 
 [01:05:41] Art Bell:  
 Quite all right.

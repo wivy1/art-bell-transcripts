@@ -131,7 +131,7 @@ I think he believes that the climate system is more sensitive to extra CO2 than 
 You're talking about a kind of a a feedback loop.
 
 [00:14:12] Roy Spencer:  
-Yes, that's exactly what it is. Yeah, feedback because the direct warming from doubling of the CO two, and we will reach a point of doubled CO two sometime late in this century. That is compared to what the CO two concentration was in the atmosphere, let's say at the beginning of the industrial revolution.
+Yes, that's exactly what it is. It's feedback because the direct warming from doubling of the CO two, and we will reach a point of doubled CO two sometime late in this century. That is compared to what the CO two concentration was in the atmosphere, let's say at the beginning of the industrial revolution.
 
 [00:14:29] Art Bell:  
 Well, that's a big change for our atmosphere. Doubling of anything is a big, big change.
