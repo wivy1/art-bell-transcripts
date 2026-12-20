@@ -98,10 +98,10 @@ Caller ID.
 Yeah, yeah. I've had a number of people who have told me about that. That it came up all ones, and I have no idea what that is. But and I also have no idea whether it's related to those who have received calls from the supposed dead. That would be in the category of EVP. Now, if somebody on the other side can actually dial a number, I am really impressed. The fact that they can get their voice modulated over some sort of tonal device is incredible enough. But to imagine they can actually dial, oh, that's over the top. East of the Rockies, you're on the air. Hello. Well, I guess you're not. West of the Rockies, you're on the air. Good morning.
 
 [00:15:52] Caller 3 (Charlie):  
-Hi, hello. I'm Charlie. I'm in Hawaii.
+Hi, hello. I'm Charlie. I'm in Kauai.
 
 [00:15:55] Art Bell:  
-You're calling from Hawaii, huh?
+You're calling from Kauai, huh?
 
 [00:15:57] Caller 3 (Charlie):  
 Yes.

@@ -786,10 +786,10 @@ Yes, it's like the Mayan calendar, but the scientists that translate the Mayan c
 Well, I must say you've got your act together. I would like to expose you to some of my audience.
 
 [00:51:18] Caller 5:  
-Absolutely, and anytime you want to take a pause from that and ask me questions about the future, you know anything in general.
+Absolutely. And anytime you want to take a pause from that and ask me a question about the future, anything in general.
 
 [00:51:26] Art Bell:  
-In other words, you could literally tell us anything about the future.
+In other words, you could literally tell us anything about the future?
 
 [00:51:29] Caller 5:  
 You would be surprised.

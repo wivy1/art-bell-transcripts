@@ -1247,7 +1247,7 @@ Huh. And he said he was threatened.
 Yes, he did.
 
 [02:08:41] Caller 7 (Robert):  
-Dr. Greer about that?
+Did you ever ask Dr. Greer about that?
 
 [02:08:45] Art Bell:  
 Well, no, not other than the fact that Dr. Greer said that, as far as he know knew, nobody had been threatened. So that stopped that question cold. So I didn't proceed with that. West of the Rockies, you're on the air with Jim Marrs. Good morning.

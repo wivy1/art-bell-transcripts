@@ -2273,13 +2273,13 @@ I have heard them. I have heard them. Two scientists recently just made some kin
 Pole shift would be really bad. Really, very bad. Yeah. East of the Rockies, you're on the air with Michael C. Luckman. Hi.
 
 [02:32:50] J.C. (recording):  
-Hello. Hello. I want to say, who are you, Mister? Who are you, an atheistic, drug abusing hippie, New Ager, to come and tell us to usurp six thousand years of truth and light from the Bible. Call us Bible thumpers. Listen to this. I love the Bible. I thump the Bible. I live by the Bible. And if you want to know about hell, you tell me about hell. Hell is not a Star Trek black hole. Hell is the pits of boiling sewage where your skin is pulled from your face and you are dumped into the boiling sewage. And spiders crawl over your bodies and snakes and every orifice of your body will cover you. If that's what you want more, you want more. That is hell. You know nothing of hell. More J C.
+Hello. Hello. I want to say, who are you, Mister? Who are you, an atheistic, drug abusing hippie, New Ager, to come and tell us to usurp six thousand years of truth and light from the Bible. Call us Bible thumpers. Listen to this. I love the Bible. I thump the Bible. I live by the Bible. And if you want to know about hell, you tell me about hell. Hell is not a Star Trek black hole. Hell is the pits of boiling sewage where your skin is pulled from your face and you are dumped into the boiling sewage. And spiders crawl over your bodies and snakes and every orifice of your body will cover you. If that's what you want more, you want more. That is hell. You know nothing of hell.
 
-[02:33:32] Art Bell:  
-Give us more. I've always wanted to know what your hell boiling pits of sewage. I remember that.
+[02:33:31] Art Bell (recording):  
+More, J.C., give us more. I've always wanted to know what your hell was like, and boiling pits of sewage. I remember that.
 
 [02:33:37] J.C. (recording):  
-You are bringing more five, Mr. Bell. One.
+You are bringing forth lies, Mr. Bell. Why?
 
 [02:33:41] Art Bell:  
 Stop. Stop. Stop. That wasn't the real J.C. That was a tape of J.C. But that, on the other hand, I let go because that is J.C., and that you are hearing, no matter who was playing him to us, and that is that man's opinion of the movie, what we do here, and where it's going to lead. Yeah, and he is, albeit a rather extreme example, an example of the fanatical right, religious right.

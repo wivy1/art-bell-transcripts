@@ -800,7 +800,7 @@ All right, we'll pick it up on that point after the bottom of the hour, and that
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [01:44:07] Art Bell:  
-Tell me, do you think truth matters? Does it matter to you? Or more and more after fifty years. Jaime Shandera is my guest. He's a investigative journalist. Has been so for about thirty years, working very hard on Roswell. Also with me, Dr. J. Bond Johnson, who was the photographer then for the Fort Worth Star Telegram and took pictures of the materials that had been flown from Roswell to Fort Worth, and then I guess ultimately on to Wright Pat. I will get back to them in a moment. Back to my guest now, and Jaime, are you there?
+Tell me, do you think truth matters? Does it matter to you? Does it matter less and less or more and more after fifty years? Jaime Shandera is my guest. He's a investigative journalist. Has been so for about thirty years, working very hard on Roswell. Also with me, Dr. J. Bond Johnson, who was the photographer then for the Fort Worth Star Telegram and took pictures of the materials that had been flown from Roswell to Fort Worth, and then I guess ultimately on to Wright Pat. I will get back to them in a moment. Back to my guest now, and Jaime, are you there?
 
 [01:45:03] Jaime Shandera:  
 Yes, I am.

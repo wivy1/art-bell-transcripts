@@ -2911,7 +2911,7 @@ True.
 And that he in effect blew himself up and created all that is. That was not Father Martin.
 
 [02:27:30] Caller 42:  
-Okay. Well, I'm mistaken on that. I know I heard it on your show, though.
+Okay. Well, I'm not mistaken on that. I know I heard it on your show, though.
 
 [02:27:33] Art Bell:  
 Yeah. Oh, no question.

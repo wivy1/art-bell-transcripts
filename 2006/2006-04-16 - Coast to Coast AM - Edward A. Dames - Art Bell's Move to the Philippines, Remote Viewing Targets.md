@@ -548,7 +548,7 @@ A tremendous breakthrough. One that I'm ecstatic about. This search problem that
 Yes,
 
 [00:44:06] Edward A. Dames:  
-A terrible failure. We we've had very very few successes on that, and that that's my my my my favorite project, of course, as you know. But last week I flew into Ann Arbor and sat down with my partner Brent Miller to try to really work work the search problem over and over again. We had a we had a good method method that we developed called a geofix method, but it just became unwieldy. We wanted something that was much more streamlined and effective. So we sat down for a week, and we came up with a breakthrough that is, it's profound. It's pro it is totally profound. We can now locate a target, any target, person, place, thing, a treasure, a fugitive, a missing child, to GPS precision every single time. We field tested this this breakthrough. Brent Miller had someone hide a cigarette case within 40 miles of within 40 square mile area of Las Vegas, Nevada, and he was able by himself, without my backup or anybody else on the team's backup, to walk up to that cigarette to the rock under that the cigarette case was was hidden at and and find it.
+A terrible failure. We we've had very very few successes on that, and that that's my my my my favorite project, of course, as you know. But last week I flew into Ann Arbor and sat down with my partner Brent Miller to try to really work work the search problem over and over again. We had a good method that we developed called a geofix method, but it just became unwieldy. We wanted something that was much more streamlined and effective. So we sat down for a week, and we came up with a breakthrough that is, it's profound. It's pro it is totally profound. We can now locate a target, any target, person, place, thing, a treasure, a fugitive, a missing child, to GPS precision every single time. We field tested this this breakthrough. Brent Miller had someone hide a cigarette case within 40 miles of within 40 square mile area of Las Vegas, Nevada, and he was able by himself, without my backup or anybody else on the team's backup, to walk up to that cigarette to the rock under that the cigarette case was was hidden at and and find it.
 
 [00:45:20] Art Bell:  
 Dare I ask how
@@ -572,7 +572,7 @@ Oh, it's well. Obviously, the CIA is very very interested in this in terms of st
 Well, and if you if you so much as identify the exact whereabouts very publicly of somebody very publicly missing, you could immediately add ten tons of credibility, and you'd have people rapping at your door. No question.
 
 [00:48:50] Edward A. Dames:  
-It's going to come fast. It's going to come. We we after the field test, we immediately applied it operationally. My primary role is still that of an educator. I teach people to do this, but I'm still an intelligence officer, and I use remote viewing exclusively for the information that I collect and that my team collects. But we've got this precision guidance system now, and we took it we took it into the field very recently on a missing child case. Now, I have sent Lex Lonehood and you overhead photography. I do not want to talk about that this case, nor do I want to talk about what's on that film. But you'll see at the crosshairs in one of the overhead photos that I sent you, specifically right there is a child's body, and the murderer is on that particular property. But what we have to do, and because the FBI and law enforcement agencies are so so overworked, and these kids, for instance, when we're when we're dealing with kids, they fall off the radar screen really quickly, and we'll have more to say about the about that tonight. But but we have to do the entire. We found after all of our failures what we we went back and looked at what we were doing right and wrong, and we realized we have to do everything ourselves. Not only do the field work, but we have to investigate a culprit, and that means
+It's going to come fast. It's going to come. We we after the field test, we immediately applied it operationally. My primary role is still that of an educator. I teach people to do this, but I'm still an intelligence officer, and I use remote viewing exclusively for the information that I collect and that my team collects. But we've got this precision guidance system now, and we took it into the field very recently on a missing child case. Now, I have sent Lex Lonehood and you overhead photography. I do not want to talk about that this case, nor do I want to talk about what's on that film. But you'll see at the crosshairs in one of the overhead photos that I sent you, specifically right there is a child's body, and the murderer is on that particular property. But what we have to do, and because the FBI and law enforcement agencies are so so overworked, and these kids, for instance, when we're when we're dealing with kids, they fall off the radar screen really quickly, and we'll have more to say about the about that tonight. But but we have to do the entire. We found after all of our failures what we we went back and looked at what we were doing right and wrong, and we realized we have to do everything ourselves. Not only do the field work, but we have to investigate a culprit, and that means
 
 [00:50:06] Art Bell:  
 Well, that's a lot of resources for one thing.
@@ -584,7 +584,7 @@ Well, once you streamline the process, it we know exactly what to do. For instan
 To. You mean you mean virtually get in the murderer's mind?
 
 [00:50:47] Edward A. Dames:  
-No, no. No. We have to be on the ground and actually interact. So, in addition to, for instance, I've got to I've got to publicly express my gratitude to David Rosetta for a recent operation. one of my team members-you can see his picture on a past webcam web page, our show-he he actually had a hidden camera and video, and he actually interacted with the murderer and got close enough, put himself in harm's way, so that we could get the essential evidence we need. And he came up with some really critical data too. He was on near the murderer and about the murderer-stuff that we need to put together a portfolio to put together a case to present to FBI and other law enforcement cognizant agencies to convince them to conduct a search. Otherwise, DA won't won't grant search warrants and those kinds of things. So we've got to actually put together an entire case, and that means intelligence collection, the whole bit. We can't depend on law enforcement to do this. We'd like to. I think one of my goals has always been to become an operating arm of America's Most Wanted, and now, now we can realize that. So I'm just ecstatic.
+No, no. No. We have to be on the ground and actually interact. So, in addition to, for instance, I've got to publicly express my gratitude to David Rosetta for a recent operation. one of my team members-you can see his picture on a past webcam web page, our show-he he actually had a hidden camera and video, and he actually interacted with the murderer and got close enough, put himself in harm's way, so that we could get the essential evidence we need. And he came up with some really critical data too. He was on near the murderer and about the murderer-stuff that we need to put together a portfolio to put together a case to present to FBI and other law enforcement cognizant agencies to convince them to conduct a search. Otherwise, DA won't won't grant search warrants and those kinds of things. So we've got to actually put together an entire case, and that means intelligence collection, the whole bit. We can't depend on law enforcement to do this. We'd like to. I think one of my goals has always been to become an operating arm of America's Most Wanted, and now, now we can realize that. So I'm just ecstatic.
 
 [00:51:57] Art Bell:  
 Well, over
@@ -668,7 +668,7 @@ I'm going to put an X in the next week. I'm going to put an X exactly on a map, 
 That's exactly what you need to do. Once again, Major Ed Dames. Welcome back, Ed. Thank you. Okay, so you've got it to the point where you actually, truly, this time, and and there was you sort of made the same declaration not long ago that you would, you know, actually nail down a way for the where the exact where of things.
 
 [00:57:18] Edward A. Dames:  
-Get it down to within ten miles, and then the the system started to get it. It became unwieldy, and there were mistakes that we were making in the in the process as well. But we fixed that. We fixed that in no uncertain terms.
+Get it down to within ten miles, and then the the system started to get it. It became unwieldy, and there were mistakes that we were making in the process as well. But we fixed that. We fixed that in no uncertain terms.
 
 [00:57:32] Art Bell:  
 All right. Well, this will also extend then apparently to some gold. Tell me about this.
@@ -929,7 +929,7 @@ Yeah, I certainly. So you don't even given the. You admit there could be a timel
 We always know there's a timeline problem. We know that now.
 
 [01:13:59] Art Bell:  
-Well, see, that's a little bit of hope. Where before you were so sure, Ed, about even the when of it, really, that it was it was depressing to listen to. I mean, I guess this is going to happen, but you know, if it happens a generation or so from now, that's a big difference for most of us.
+Well, see, that's a little bit of hope. Where before you were so sure, Ed, about even the when of it, really, that it was depressing to listen to. I mean, I guess this is going to happen, but you know, if it happens a generation or so from now, that's a big difference for most of us.
 
 [01:14:18] Edward A. Dames:  
 Well, it's not going to be a generation; it's going to be within the next five years to a decade max. That's I'll hang
@@ -1082,7 +1082,7 @@ Yes, the next non-man made circle.
 Okay.
 
 [01:22:42] Edward A. Dames:  
-Okay. So that red ring is 10 kilometers in radius. If you if you go to your website.
+Okay. So that red ring is 10 kilometers in radius. If you go to your website.
 
 [01:22:47] Art Bell:  
 And on the timeline?
@@ -1292,7 +1292,7 @@ Yes, I do. But it isn't just. This is not just the solution to a mystery. For in
 Yeah, I suppose so. I certainly hope that you nail one of these soon, Ed. You really need it.
 
 [01:37:41] Edward A. Dames:  
-We we've got what it takes now, Art. We've got what it takes. I wouldn't I wouldn't be so overconfident, confident, and it's coming across as arrogance, but it's not. It's total confidence. We I know what we have now, and it's a profound discovery. It's great.
+We we've got what it takes now, Art. We've got what it takes. I wouldn't be so overconfident, confident, and it's coming across as arrogance, but it's not. It's total confidence. We I know what we have now, and it's a profound discovery. It's great.
 
 [01:37:56] Art Bell:  
 All right, fascinating, and I hope it proves out. And you've certainly got your neck out a mile tonight. So maybe want to take a few calls.
@@ -2154,7 +2154,7 @@ Hi, Art. God bless you. Major Dames, I have a question. It's not so much about p
 You're talking about the actual transmission of information that modality, yes. Well, what happened? Perhaps several modalities.
 
 [02:19:31] Caller 25:  
-Well, I'll tell you what actually - it's a visual modality, but the way it the way it works.
+Well, I'll tell you what actually - it's a visual modality, but the way it works.
 
 [02:19:35] Edward A. Dames:  
 Oh, excuse me, sir.

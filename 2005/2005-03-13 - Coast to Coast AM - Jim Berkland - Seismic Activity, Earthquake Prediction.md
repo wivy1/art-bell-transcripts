@@ -2062,7 +2062,7 @@ Hello.
 Hi.
 
 [02:28:12] Caller 18:  
-Hi. I got two questions. I guess one might be a little outside of his realm, but the first is: Does he have any like, I guess, stats for lack of a better term? I mean, just to I believe what he's saying, but to lend credibility, like, so you've predicted 100, 80 have hit.
+Hi. I got two questions. I guess one might be a little outside of Jim's realm, but the first is: Does he have any like, I guess, stats for lack of a better term? I mean, just to I believe what he's saying, but to lend credibility, like, so you've predicted 100, 80 have hit.
 
 [02:28:31] Art Bell:  
 All right. Exactly. What is your hit and miss rate, Jim?

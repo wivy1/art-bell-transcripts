@@ -662,7 +662,7 @@ I'm trying to think. Certainly, it's
 Possible,
 
 [00:48:31] Debbie Anderson:  
-Obvious on my Facebook page. I have listings under LinkedIn and also on Avvo, which are business sites. I don't believe. I don't think so. Actually, I don't think so. It's not something I push in that way. But I don't hide it. But I don't say, "Hi there, I'm a witch." You know, it's not. It's not part of what I do when first meeting somebody or my very shallow public face.
+Obvious on my Facebook page. I have listings under LinkedIn and also on Avvo, which are business sites. I don't think so. Actually, I don't think so. It's not something I push in that way. But I don't hide it. But I don't say, "Hi there, I'm a witch." You know, it's not. It's not part of what I do when first meeting somebody or my very shallow public face.
 
 [00:49:09] Art Bell:  
 So you know, if somebody looked you up on Facebook, they'd become aware. But otherwise, you've got a foot in the broom closet, sort of, or did till tonight, maybe.

@@ -1051,7 +1051,7 @@ Ah, one more time. I have got to hear this one more time. You see, I don't hear 
 [01:09:32] Unknown Speaker 1 (recording):  
 You can go to play in Derek's room, okay? Go ahead, go play.
 
-[01:09:36] Unknown Speaker 2 (recording):  
+[01:09:36] EVP recording:  
 Okay. Okay.
 
 [01:09:42] Art Bell:  
@@ -1102,7 +1102,7 @@ All right, let's see what we hear. Here it comes.
 [01:12:56] Unknown Speaker 1 (recording):  
 Did you hug her last night?
 
-[01:12:58] Unknown Speaker 2 (recording):  
+[01:12:58] EVP recording:  
 Just be okay. Just be okay. Just be okay.
 
 [01:13:07] Art Bell:  
@@ -1111,7 +1111,7 @@ Oh, oh boy, is that clear? I think it be okay is what it sounds like. I want to 
 [01:13:16] Unknown Speaker 1 (recording):  
 Did you hug her last night?
 
-[01:13:19] Unknown Speaker 2 (recording):  
+[01:13:19] EVP recording:  
 Just be okay.
 
 [01:13:28] Art Bell:  
@@ -1165,7 +1165,7 @@ Here it comes.
 [01:15:58] Unknown Speaker 1 (recording):  
 Hey, buddy.
 
-[01:16:03] Unknown Speaker 2 (recording):  
+[01:16:03] EVP recording:  
 Okay. Okay. Okay. Okay.
 
 [01:16:13] Art Bell:  
@@ -1183,7 +1183,7 @@ Oh God! I'm telling you, these are too much. These really are too much. These ar
 [01:16:50] Unknown Speaker 1 (recording):  
 Hey, buddy.
 
-[01:16:53] Unknown Speaker 2 (recording):  
+[01:16:53] EVP recording:  
 Okay. Okay. Okay. Okay. Okay. Okay.
 
 [01:17:13] Art Bell:  
@@ -1345,7 +1345,7 @@ Oh, you know I do this kind of material, and I've done it for years and years an
 [01:26:15] Unknown Speaker 1 (recording):  
 Here, buddy.
 
-[01:26:21] Unknown Speaker 2 (recording):  
+[01:26:21] EVP recording:  
 Okay. Okay. Okay. Okay. Okay.
 
 [01:26:46] Art Bell:  
@@ -1537,7 +1537,7 @@ Ah, and here we go.
 [01:37:37] Unknown Speaker 1 (recording):  
 Oh really?
 
-[01:37:38] Unknown Speaker 2 (recording):  
+[01:37:38] EVP recording:  
 You don't have to tell me.
 
 [01:37:47] Art Bell:  
@@ -1546,7 +1546,7 @@ I think that's what I heard. You don't have to tell me. Is that what it was?
 [01:37:50] Unknown Speaker 1 (recording):  
 Oh really?
 
-[01:37:57] Unknown Speaker 2 (recording):  
+[01:37:57] EVP recording:  
 You don't have to tell me.
 
 [01:37:59] Art Bell:  
@@ -1825,7 +1825,7 @@ Really? All right, let's listen to this.
 [01:51:02] Barry Boris (recording):  
 That's just a piece of crap my kid let me use.
 
-[01:51:02] Unknown Speaker 4 (recording):  
+[01:51:02] EVP recording:  
 I'll hurry back. I'll hurry back. I'll hurry back.
 
 [01:51:18] Art Bell:  
@@ -1834,7 +1834,7 @@ That's the same man's voice, clearly saying, "Hurry back."
 [01:51:22] Barry Boris (recording):  
 That's just a piece of crap my kid let me use.
 
-[01:51:22] Unknown Speaker 4 (recording):  
+[01:51:22] EVP recording:  
 I'll hurry back. I'll hurry back. I'll hurry back.
 
 [01:51:39] Art Bell:  
@@ -1918,13 +1918,13 @@ This was recorded up in Idaho at an old school that's now a museum, and you'll h
 [01:54:16] Art Bell:  
 Get out, get oh really get out. All right, let's listen.
 
-[01:54:21] Unknown Speaker 5 (recording):  
+[01:54:21] Unknown Speaker 4 (recording):  
 There's a lot of neat history behind the building.
 
 [01:54:37] Art Bell:  
 Yeah, it said get out. That's not good. Let's hear it one more time. And it was sort of a if you listened to the again the intonation, it's a kind of a real get out, you know, like you get the hell out of here kind of get out.
 
-[01:54:56] Unknown Speaker 5 (recording):  
+[01:54:56] Unknown Speaker 4 (recording):  
 There's a lot of neat history behind the building.
 
 [01:55:00] EVP recording:  
@@ -2284,7 +2284,7 @@ Should I keep this going? Yeah, I probably should, right?
 [02:12:58] Brendan Cook (recording):  
 Oh yeah, take it with you everywhere.
 
-[02:13:01] Unknown Speaker 6 (recording):  
+[02:13:01] EVP recording:  
 Great. Great.
 
 [02:13:13] Art Bell:  
@@ -2386,7 +2386,7 @@ All right, let's listen.
 [02:16:02] Roger McBeath (recording):  
 Are you going to wait a little longer?
 
-[02:16:04] Unknown Speaker 7 (recording):  
+[02:16:04] EVP recording:  
 Well, yeah. Well, yeah. Well, yeah.
 
 [02:16:09] Art Bell:  
@@ -2395,7 +2395,7 @@ That's a pretty good one. Let's hear that one more time. There's some emotion be
 [02:16:21] Roger McBeath (recording):  
 Are you going to wait a little longer?
 
-[02:16:23] Unknown Speaker 7 (recording):  
+[02:16:23] EVP recording:  
 Well, yeah. Well, yeah. Well.
 
 [02:16:30] Art Bell:  
@@ -2587,7 +2587,7 @@ Ever noticed I pick a lot of Doors music for programs like this? Have you ever n
 [02:27:30] Unknown Speaker 1 (recording):  
 Hey, buddy.
 
-[02:27:34] Unknown Speaker 2 (recording):  
+[02:27:34] EVP recording:  
 Okay. Okay. Okay. Okay. Okay. Okay. Okay. Okay. Okay.
 
 [02:27:46] Art Bell:  

@@ -287,7 +287,7 @@ Now, once again, here's Art Bell.
 Once again, here I am. My guest is Dr. Zahi Hawass. Hawass, director of antiquities at Giza in Egypt. We'll get right back to him, Dr. Zahi Hawass. Dr. Hawass, in 1997, Dr. Schor's expedition used radar at the bottom of the well under the causeway, the one that I got to explore on my recent trip. The results seem to indicate that there is no box under the black granite sarcophagus lid, but the radar did indicate a possible tunnel, two to three meters below the lid. They think that there is a tunnel down there, which might connect the second pyramid with a room or rooms under the Sphinx. Since the soil has already been disturbed in that area, why have they not been allowed excavate?
 
 [00:21:45] Zahi Hawass:  
-I, I first would like to congratulate you because you have what kind of what's your source? You always really have good, strong information. Yes, and I really have this. Can you reveal your source or this is confidential?
+I first would like to congratulate you because you have what kind of what's your source? You always really have good, strong information. Yes, and I really have this. Can you reveal your source or this is confidential?
 
 [00:22:03] Art Bell:  
 I better not.

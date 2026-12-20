@@ -128,7 +128,7 @@ Yeah.
 Or they're stretched out like that. Now, if even if that's all there is and there is no third dimension, you don't see the classic third dimension here. That thing's 1,500 feet high, as they know from the stereo photographs they got from the 1976 mission. And this looks like it's just you know a couple hundred feet high, just sand dunes. So also, but it does show this unusual pediment feature around it. This ring around it, which is the base of the face. But how was this formed? On the Earth, they might call it a laccolith, an intrusion from below that just domed up the land and then the inner part of it eroded away. There's no bedding revealing here. It, but it does make sense if we're only seeing one third of the data. If they had newspaper picture and they took away two thirds of the dots, you wouldn't have much.
 
 [00:14:29] Art Bell:  
-No, you wouldn't. Not, not, not anything recognizable.
+No, you wouldn't. Not anything recognizable.
 
 [00:14:32] Jim Berkland:  
 Yes, and in Carlotto's latest book, "The Martian Enigmas: A Closer Look," he shows how statues are almost indecipherable under certain lighting conditions, and how the face on Mars through a Martian day, based on models they've made, most of the pictures are very ambiguous, and it's only towards when the low sun angles come in that it becomes very clear.

@@ -760,7 +760,7 @@ And only really when I dipped into doing the research for The Hunt for Zero Poin
 Well, it seems like an ignorant, insulting statement to say. Well, you know, we pretty much know all there is to know about physics. Oh my goodness, why would somebody say that?
 
 [00:59:52] Nick Cook:  
-Well, you know, when I look at when I look at gravity, I mean, we know what gravity does. Its effects are very obvious. The fact that we are sitting where I'm, why I'm sitting where I am here, and I'm not floating off into space, is because of the effects of gravity. However, what is not known is why a gravitational effect is induced. It is that fundamental fact is not known. There are numerous, of course, explanations for it, and the conventional one is that large a mass will exert a gravitational pull on any object in its sphere of influence.
+Well, you know, when I look at gravity, I mean, we know what gravity does. Its effects are very obvious. The fact that we are sitting where I'm, why I'm sitting where I am here, and I'm not floating off into space, is because of the effects of gravity. However, what is not known is why a gravitational effect is induced. It is that fundamental fact is not known. There are numerous, of course, explanations for it, and the conventional one is that large a mass will exert a gravitational pull on any object in its sphere of influence.
 
 [01:00:31] Art Bell:  
 And the larger the mass, the larger the amount of gravity.

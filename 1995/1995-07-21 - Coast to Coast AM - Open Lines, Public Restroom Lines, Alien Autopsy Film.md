@@ -2859,10 +2859,10 @@ Yes.
 Great to hear from you. Let me turn my radio off.
 
 [03:10:52] Art Bell:  
-All-
+All right.
 
 [03:10:53] Caller 41:  
-Have the answer as to why women go to the bathroom in pairs.
+I have the answer as to why women go to the bathroom in pairs.
 
 [03:10:56] Art Bell:  
 God knows this has got to be solved shortly, or the program's going to end and we'll never know why.

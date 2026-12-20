@@ -257,7 +257,7 @@ Oh yes, I did hear of it. Were the chicken McNuggets?
 Bingo. There we go. Not only that, but she dreamed the name of her donor.
 
 [00:22:44] James Van Praagh:  
-Yeah, someone wrote me a letter. It was either her or a TV show. They wanted me to be along with her to bring him through and to see what was what had happened. And that never we never did that show, but yes, I am familiar with her.
+Yeah, someone wrote me a letter. It was either her or a TV show. They wanted me to be along with her to bring him through and to see what would happen. And we never did that show, but yes, I am familiar with her.
 
 [00:22:55] Art Bell:  
 Well, that's why I asked you about the nature of the soul. I mean, was that some sort of genetic echo of that young fellow? Was that part of?

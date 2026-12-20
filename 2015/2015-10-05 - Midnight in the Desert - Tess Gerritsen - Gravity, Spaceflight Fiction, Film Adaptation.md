@@ -737,7 +737,7 @@ One person said that she wanted to impart some secret information that the major
 Go ahead. LHP is-it's.
 
 [00:54:23] Tess Gerritsen:  
-I have. Let me find this. This wonderful here. I have. I had to go to the internet to look this up. The left-hand path. It originates from Hindu and it refers to belief systems and religions that see themselves as the darker side. In other words, there are some definitions that say LHP is Satanism, and there is a quote I found somewhere that many LHP private and secret groups of an extreme nature, to further the self in monetary power and influence terms, will gather together. They are old boys' networks, and membership is only granted to those considered to have attained a certain level of wealth and power. This is occult. So I thought, oh, that's kind of creepy, but you know, I don't believe the stuff. And then I got other contacts from other, different people, completely different people,
+I have. Let me find this. This wonderful here. I have. I had to go to the internet to look this up. The left-hand path. It originates from Hindu and it refers to belief systems and religions that see themselves as the darker side. In other words, there are some definitions that say LHP is Satanism, and there is a quote I found somewhere that many LHP private and secret groups of an extreme nature, to further the self in monetary power and influence terms, will gather together. They are old boys' networks, and membership is only granted to those considered to have attained a certain level of wealth and power. This is a cult. So I thought, oh, that's kind of creepy, but you know, I don't believe the stuff. And then I got other contacts from other, different people, completely different people,
 
 [00:55:22] Art Bell:  
 Okay,

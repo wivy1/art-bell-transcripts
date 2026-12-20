@@ -209,7 +209,7 @@ I feel it too.
 Ah, very exciting. yes, you can feel it, Linda. We'll look forward to hearing from you, next week, if that is your phone lines are up and your home is not buried.
 
 [00:16:30] Linda Moulton Howe:  
-Blizzard of '96. No, well, but there are. I'm one way or the other. I would get into report because there is so much coming from so many directions, and I have a lot of different interesting stories lined up for the next few weeks.
+Yeah, the blizzard of '96 begins. But one way or the other, I would get in to report because there is so much coming from so many directions, and I have a lot of different interesting stories lined up for the next few weeks.
 
 [00:16:44] Art Bell:  
 No offense, but it's about sixty degrees here. Better thee than me.
@@ -230,13 +230,19 @@ Linda, now back in the middle of the horrendous storm, and it is a bad one now, 
 From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [00:18:06] Art Bell:  
-It is coming up in a moment. Native American, Native American Robert Morning Sky from the Hopi Indian Nation, and we will talk of many things. So have a seat at the campfire. How's that? One of the best and shortest ways, I think, to introduce Robert Morning Sky would be to read you what Duncan Roads said about him. He said, " One of the most remarkable people I have ever met is Robert Morning Sky. He has two sides. On one, he is an accomplished American Indian dancer, and on the other, he contains the ancient knowledge of generations of Hopi Indian elders. He originally came to Australia to attend one of the festivals held every summer. While there, he came across some of the more radical UFO information circulating about the country these days. I say radical in the sense that Bill Cooper, John Lear, etc., are considered radical by orthodox UFO researchers. So he found himself being asked about matters relating to aliens, UFOs, etc., during his talk circles in that area, bombarded with questions. The thing I found most incredible about speaking with this full-blooded Indian medicine man is that he spoke in the presence of aliens in the USA as if they had been here all along. What's more is that he's never read a UFO magazine, never been to a UFO conference, never heard of the main UFO lecturers, and yet he's saying the same things as many of them. What I can say is he impressed me greatly. That's Duncan Roads. Let us go to Robert Morning Sky. Robert, where are you located?
+It is coming up in a moment. Native American, Native American Robert Morning Sky from the Hopi Indian Nation, and we will talk of many things. So have a seat at the campfire. How's that? One of the best and shortest ways, I think, to introduce Robert Morning Sky would be to read you what Duncan Roads said about him. He said, " One of the most remarkable people I have ever met is Robert Morning Sky. He has two sides. On one, he is an accomplished American Indian dancer, an artist, and on the other, he contains the ancient knowledge of generations of Hopi Indian elders. He originally came to Australia to attend one of the festivals held every summer. While there, he came across some of the more radical UFO information circulating about the country these days. I say radical in the sense that Bill Cooper, John Lear, etc., are considered radical by orthodox UFO researchers. So he found himself being asked about matters relating to aliens, UFOs, etc., during his talk circles in that area, bombarded with questions. The thing I found most incredible about speaking with this full-blooded Indian medicine man is that he spoke in the presence of aliens in the USA as if they had been here all along. What's more is that he's never read a UFO magazine, never been to a UFO conference, never heard of the main UFO lecturers, and yet he's saying the same things as many of them. What I can say is he impressed me greatly. That's Duncan Roads. Let us go to Robert Morning Sky. Robert, where are you located?
 
 [00:20:11] Robert Morning Sky:  
 I'm in Phoenix this evening, sir.
 
 [00:20:14] Art Bell:  
-Phoenix, sir. I guess you're on a lecture circuit, so you're you're flying around, huh?
+Phoenix, Arizona.
+
+[00:20:15] Robert Morning Sky:  
+Yes, sir.
+
+[00:20:16] Art Bell:  
+I guess you're on a lecture circuit, so you're you're flying around, huh?
 
 [00:20:19] Robert Morning Sky:  
 Yes, I am. Thank you. It's been quite a hectic year. I'm on the the last leg, as you mentioned earlier, and I look forward to retiring.
@@ -314,7 +320,7 @@ No, I'm sure it's true. What is the what is the blue kachina?
 Well, the the Blue Star Kachina is is one of the most fascinating of all the kachinas in the Hopi way of life. A kachina has three forms. It is the spirit of the things that are around us. It is the spirit of the wind, the trees, the plants, the animals. The kachina is also the dancer, a human being who dances, personifies, dresses, and becomes the spirit. And then you have the third variation, which is the actual carving, a carving that represents in three-dimensional form the figure. The Blue Star Kachina is perhaps one of the most mysterious. It there is not a great deal of information on the Blue Star Kachina. Its name is Nangasahu. It's sometimes called the Chasing Star or the Meteor Kachina. But one of the most dramatic aspects of the the carving of the figure is that it has a four-pointed black star on its face. The rest of the face is blue. There is a long trailing headdress of feathers that go, pardon me, that go down its back and trail down onto the floor. It is said that this represents the long tail of the meteor of the Blue Star.
 
 [00:34:26] Art Bell:  
-A couple of amateur astronomers, one named one named Bopp, and one, as a matter of fact, from Arizona, have discovered this thing out beyond the orbit of Jupiter called now Hale-Bopp. It's coming this way. Will miss Earth, they say, by one to one point five AU or astronomical units. Is it possible? Everybody wants to know, Mr. Morning Star, whether that might be blue Kachina.
+A couple of amateur astronomers, one named Hale and one named Bopp, and one, as a matter of fact, from Arizona, have discovered this thing out beyond the orbit of Jupiter called now Hale-Bopp. It's coming this way. Will miss Earth, they say, by one to one point five AU or astronomical units. Is it possible? Everybody wants to know, Mr. Morning Star, whether that might be blue Kachina.
 
 [00:34:52] Robert Morning Sky:  
 Well, I'm going to stick my neck out and suggest that should the the data that I have seen be accurate, that in fact it it very likely is, and that again let us upset the apple cart on the reservation a little more and suggest that I that I believe the that there are several Hopi prophecies that are being being fulfilled by the appearance of this comet, and that in the papers that I have recently released and will elaborate on in the last three appearances, the Blue Star Kachina Nangasuhu is very likely the comet Hale-Bopp. What is most curious, and, sir, if you would allow me, you are so kind, Art to allow me to hand you this last interview, a gift from me to you, because I was going to save this for California. But there is a Hopi prophecy tucked away. It can be found. It is in several books that are out there, and the prophecy says that the Blue Star Kachina Nangasuhu not appear individually. It always appears in pairs. There is another prophecy that says that in the time of the end of the world cycle, this last cycle, there is a grand white brother that will appear. His name is Bahana or Pahana, depending on the accent of the individual. Pahana, the great white brother, will appear at the end of the cycle.
@@ -341,7 +347,7 @@ Yes, sir.
 And when the other arrives, I think I was at the point of asking you how Zecharia Sitchin might pronounce it. Is it is it the rogue planet that Zecharia Sitchin imagines is going to come back?
 
 [00:40:20] Robert Morning Sky:  
-I believe so. Zecharia Sitchin is I would consider one of the most unrecognized scholars. His work is absolutely fantastic. I wish I'd had it when I was in college years ago. But the name which he assigns to the twelfth planet, to the black rogue, is Nibiru. What is most interesting about Nibiru, a Sumerian term, is that I suggest it's directly related to an ancient Egyptian word for the sun disk or the Aten, which in fact was called Neb Hru. Neb Hru literally meant Lord of the Sun. And then, if we refer to one more ancient society in ancient Babylon, the guardian and protector of the skies of a city called Lagash was named Ninurtsu. And I am again suggest that Nibiru, Neberu, Ningenirsu, and the Hopi Nangasohu, the Blue Star Kachina, are all one and the same, and that again, should the data of the Hale-Bopp comet be accurate, and at this point I'm relying on the experts, it has every appearance of being the visitor that we will see in early '97. Hopi prophecy, however, if all of this is accurate, Hopi prophecy suggests that approximately seven years later we will be visited by its second older big brother. The the curious phenomena of Hale-Bopp, if the Hopi prophecies apply, I am going to suggest that there will be a blue face, a blue corona, a blue aura. There will be some blue factor to the appearance of Hale-Bopp, and Big Brother, which will appear in about seven years after ninety-seven, will probably have a white face. It will have a white aura or a white corona.
+I believe so. Zecharia Sitchin is I would consider one of the most unrecognized scholars. His work is absolutely fantastic. I wish I'd had it when I was in college years ago. But the name which he assigns to the twelfth planet, to the black rogue, is Nibiru. What is most interesting about Nibiru, a Sumerian term, is that I suggest it's directly related to an ancient Egyptian word for the sun disk or the Aten, which in fact was called Neb Hru. Neb Hru literally meant Lord of the Sun. And then, if we refer to one more ancient society in ancient Babylon, the guardian and protector of the skies of a city called Lagash was named Ninurtsu. And I am again going to suggest that Nibiru, Neberu, Ningenirsu, and the Hopi Nangasohu, the Blue Star Kachina, are all one and the same, and that again, should the data of the Hale-Bopp comet be accurate, and at this point I'm relying on the experts, it has every appearance of being the visitor that we will see in early '97. Hopi prophecy, however, if all of this is accurate, Hopi prophecy suggests that approximately seven years later we will be visited by its second older big brother. The the curious phenomena of Hale-Bopp, if the Hopi prophecies apply, I am going to suggest that there will be a blue face, a blue corona, a blue aura. There will be some blue factor to the appearance of Hale-Bopp, and Big Brother, which will appear in about seven years after ninety-seven, will probably have a white face. It will have a white aura or a white corona.
 
 [00:42:21] Art Bell:  
 And when it gets here, as in the MASH song about suicide, bringing on many changes.
@@ -455,7 +461,7 @@ Are we talking about the decipherment of the the Santilli tape?
 I believe so. Yes.
 
 [00:55:09] Robert Morning Sky:  
-Well, it was a good. I'm surprised at the the abilities of your listeners. I have in the just the last few weeks received from Michael Hesman in the Skid Nevada conference there.
+Well, it was a good. I'm surprised at the the abilities of your listeners. I have in the just the last few weeks received from Michael Hesemann in Mesquite, Nevada, at a conference there.
 
 [00:55:25] Art Bell:  
 Yes.
@@ -809,7 +815,7 @@ Can you give Can you give me the short version of what Robert Morning Sky believ
 Very good question. There were essentially figures who assisted the star beings who colonized the solar system and planet Earth. Zecharia Sitchin refers to them as the Nephilim, the Anunnaki. The term "angel" is actually derived from two root words: Enki and El. Enki is Prince Ea; he is the essentially the star being who created And El simply means the Lord. The angels or the angels were those who assisted mankind, who helped in the development, education, and becoming more human. And so, yes, I do believe in them, but not quite in the fashion that is being portrayed. They are absolutely accurate, and I believe they exist today. I think there are star beings who continue to motivate and assist mankind in achieving a different spirituality, a different level of consciousness.
 
 [01:27:26] Art Bell:  
-All right. And by the way, for everybody out there, I have the most remarkable, remarkable photograph of what is clearly an angel that you've ever seen in your whole life. And I want to make something very clear because I have received a couple of messages to the contrary. I we have a I shouldn't say I. There is a fellow across town, retired FBI fellow, who has put up a bulletin board and is kindly carrying for us the files and photographs that we collect that are unusual that I would like to be able to share with all of you. There is no charge to go on that bulletin board one time each day and download a photograph. I urge you, if you have a computer, to go and download a photograph called angel.gif. That's angel.gif, and you can do it at the bulletin board. And I'll repeat this one more time, so I hope it's clear to all. You absolutely can go on there, member or not, free of charge, one time per day. You want to upgrade your status from there? It's fine. It'll cost you some bucks, a few bucks, not very many. But one time per day, it is free. F R E E, free. The number to call to get into the bulletin board is area code seven zero two seven two seven one seven zero nine seven zero two, area code seven two seven one seven zero nine. And we're going to be talking more about that photograph. So if you can lay your hands on it, by all means, and our phone lines west of the Rockies. You're on the air.
+All right. And by the way, for everybody out there, I have the most remarkable, remarkable photograph of what is clearly an angel that you've ever seen in your whole life. And I want to make something very clear because I have received a couple of messages to the contrary. I we have a I shouldn't say I. There is a fellow across town, retired FBI fellow, who has put up a bulletin board and is kindly carrying for us the files and photographs that we collect that are unusual that I would like to be able to share with all of you. There is no charge to go on that bulletin board one time each day and download a photograph. I urge you, if you have a computer, to go and download a photograph called angel.gif. That's angel.gif, and you can do it at the bulletin board. And I'll repeat this one more time, so I hope it's clear to all. You absolutely can go on there, member or not, free of charge, one time per day. You want to upgrade your status from there? It's fine. It'll cost you some bucks, a few bucks, not very many. But one time per day, it is free. F R E E, free. The number to call to get into the bulletin board is area code seven zero two seven two seven one seven zero nine seven zero two, area code seven two seven one seven zero nine. And we're going to be talking more about that photograph. So if you can lay your hands on it, by all means, do so. And our phone lines west of the Rockies. You're on the air.
 
 [01:29:18] Caller 8 (Todd):  
 Hi.
@@ -857,7 +863,7 @@ I guess.
 Are there are there too many of us on Earth?
 
 [01:31:30] Robert Morning Sky:  
-Of us.
+Too many of us?
 
 [01:31:31] Art Bell:  
 Yes,
@@ -1047,7 +1053,7 @@ Okay, right. Thanks a lot.
 Right, thank you very much for the call, sir. And on our first time caller line, you're on the air with Robert Morning Sky.
 
 [01:40:04] Caller 13 (Mike):  
-Hi, Art. This is Mike in Montana. I've faxed you several times.
+Hi, Art. This is Mike in Montana. I've faxed you several times in the past.
 
 [01:40:09] Art Bell:  
 I'm sorry, Mike. Where are you?

@@ -869,7 +869,7 @@ Uh huh. So you know, if you're drunk times three, legal limit, and you're doing 
 Yeah.
 
 [01:13:02] Art Bell:  
-I appreciate your call. Thank you very much. Princess Di is now frozen in time, like Elvis Presley, like a lot of others who have died young. Her memory now will be frozen forever, as it is. Good or bad, just wanted a little bit of happiness and was possibly on the verge of attaining that. And she just, you know, she died too young before she could resolve what she was supposed to resolve in this life. And so then maybe she'll have another. I doubt she's done. Wildcard line, you're on the air.
+I appreciate your call. Thank you very much. Princess Di is now frozen in time, like Elvis Presley, like a lot of others who have died young. Her memory now will be frozen forever, as it is. Good or bad, I don't know. Tragic life. She just wanted a little bit of happiness and was possibly on the verge of attaining that. And she just, you know, she died too young before she could resolve what she was supposed to resolve in this life. And so then maybe she'll have another. I doubt she's done. Wildcard line, you're on the air.
 
 [01:13:59] Caller 13 (Rick):  
 Hello. Good evening, Art.

@@ -393,7 +393,7 @@ And then the second boy was also kind of acting strange. Now he was kind of sayi
 Seven-year-old and the nine-year-old.
 
 [00:53:52] Michael Maginot:  
-So they went for and it didn't seem to. I think the girl was there, but she didn't seem to be affected at that time. They seemed like they brought the first thing, having the one boy. The next thing, having the other boy, and then that's when they called the emergency ambulance.
+So they went for and it didn't seem to. I think the girl was there, but she didn't seem to be affected at that time. It seemed like they brought—the first thing happened to one boy, the next thing happened to the other boy. And then that's when they called the emergency—the ambulance.
 
 [00:54:10] Art Bell:  
 Well, sure, yeah. I can imagine, only imagine, a family doctor in his office seeing all this going. It would be hands up, hands off, take them away.

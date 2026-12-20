@@ -16,7 +16,7 @@ Yes.
 All right, I got a couple things to say for you. I need to have some clarification on the fact that you don't believe you're talking about the government's covering up UFOs and how they're trying to deceive us, and you're always talking about that. Then you try to come on and double talk us by saying that you don't think we're responsible for the government.
 
 [00:00:27] Art Bell:  
-No, I I say that we are the government.
+No, I say that we are the government.
 
 [00:00:31] Caller 1:  
 Wait, what make of your mind? What do you mean we are the government? If we are the government, then why would they hide things from us? They are not hiding anything from us.

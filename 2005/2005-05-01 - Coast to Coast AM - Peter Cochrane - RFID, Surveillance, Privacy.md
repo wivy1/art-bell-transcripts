@@ -144,7 +144,7 @@ Hi, Art.
 Yes, hello.
 
 [00:28:41] Caller 3 (Joe):  
-Oh, hi. How you doing? This is Joe from Michigan. A few years ago, you had two pictures on your website. One picture was of there crop formations, and I don't, I think it was either in England or here in America. And NASA had sent out a signal into space in the mid-'70s, and if decoded, it would resemble a picture of a man. Our DNA structure, and then dots along the bottom representing how we viewed our solar system.
+Oh, hi. How you doing? This is Joe from Michigan. A few years ago, you had two pictures on your website. One picture was of their crop formations, and I don't, I think it was either in England or here in America. And NASA had sent out a signal into space in the mid-'70s, and if decoded, it would resemble a picture of a man. Our DNA structure, and then dots along the bottom representing how we viewed our solar system.
 
 [00:29:05] Art Bell:  
 That's right. Yes. Right.

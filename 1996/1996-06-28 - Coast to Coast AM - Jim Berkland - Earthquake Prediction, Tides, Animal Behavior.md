@@ -17,7 +17,7 @@ Hello, Art. It's from the Greek, zygos, meaning yoked together like a team of ox
 Well, let let me hear you pronounce it. Sizgy. Sizzer. Oh, it sounds like there's an R in there.
 
 [00:06:08] Jim Berkland:  
-Oh, well, it shouldn't. Sizgy. Unless you have a from New York, you might say a little R. But actually, I I put it phonetically at the on the header of my newsletter so that people first time through they they often pick it up. Sizgy. And when I went to get that for my license plate, a personalized license plate.
+Oh, well, it shouldn't. Sizgy. Unless you have a from New York, you might say a little R. But actually, I put it phonetically at the on the header of my newsletter so that people first time through they they often pick it up. Sizgy. And when I went to get that for my license plate, a personalized license plate.
 
 [00:06:28] Art Bell:  
 Yes.
@@ -236,7 +236,7 @@ Ooh, that's fascinating.
 Yeah,
 
 [00:18:10] Art Bell:  
-I I never thought about that red spot that Indian girls. It's true. Now, we're not going to have time for it because we're coming to the bottom of the hour. But one very special reason I had you on tonight is because we are we're at a very strange moment, aren't we?
+I never thought about that red spot that Indian girls. It's true. Now, we're not going to have time for it because we're coming to the bottom of the hour. But one very special reason I had you on tonight is because we are we're at a very strange moment, aren't we?
 
 [00:18:27] Jim Berkland:  
 The window's about to open. The best seismic window of the year. If you're looking best, if you're looking on behalf of earthquakes, you know. But the most, the clearest seismic window of the year, we're having the blue moon on the thirtieth,
@@ -551,7 +551,7 @@ Well, I might be a little more judicious on that. I see no reason to be right on
 Yeah, half a mile away.
 
 [00:33:53] Jim Berkland:  
-Okay, I was I was 20 miles away from the epicenter of the 7.1 World Series quake, and that's the only quake that ever frightened me. But ironically, I was just heading out the door. I was on the seventh floor of the county building here in Santa Clara County in San Jose, and most of the staff had already left to dash home and watch the game. And at three minutes after five, I started out, and then I saw the phone, and I said, " Well, maybe I'll just check with the Berkeley Seismographic Station to see if my quake has happened yet. It could have been a five off the end of the county, and I might have missed it. So I dialed up the numbers, and I was within one or two digits of getting through when the quake struck.
+Okay, I was 20 miles away from the epicenter of the 7.1 World Series quake, and that's the only quake that ever frightened me. But ironically, I was just heading out the door. I was on the seventh floor of the county building here in Santa Clara County in San Jose, and most of the staff had already left to dash home and watch the game. And at three minutes after five, I started out, and then I saw the phone, and I said, " Well, maybe I'll just check with the Berkeley Seismographic Station to see if my quake has happened yet. It could have been a five off the end of the county, and I might have missed it. So I dialed up the numbers, and I was within one or two digits of getting through when the quake struck.
 
 [00:34:30] Art Bell:  
 Oh, brother!
@@ -996,7 +996,7 @@ You've had some really interesting guests on lately, Art.
 Thank you.
 
 [01:07:01] Caller 2 (Dave):  
-I really appreciate it. I grew up near the San Andreas Fault, north end San Bernardino, and then at age 13, I moved to Alaska and commercial fish in Prince William Sound and seeing a lot of the the destruction, the aftermath from the 64 earthquake, and I I have a question. I'm still in the fishing industry. I live here in Avila Beach, fairly close to Parkfield, and I was wondering, is there any changes in regards to like sea mammals or fish before an earthquake?
+I really appreciate it. I grew up near the San Andreas Fault, north end San Bernardino, and then at age 13, I moved to Alaska and commercial fish in Prince William Sound and seeing a lot of the the destruction, the aftermath from the 64 earthquake, and I have a question. I'm still in the fishing industry. I live here in Avila Beach, fairly close to Parkfield, and I was wondering, is there any changes in regards to like sea mammals or fish before an earthquake?
 
 [01:07:36] Jim Berkland:  
 Absolutely, absolutely. For example, in the three weeks prior to our Loma Prieta quake, at Ocean Beach in San Francisco, there were two beaked whales, baby beaked whales, that washed ashore, and these things were about nine feet long. They were alive, and they'd never seen live ones before. It's extremely rare. They brought them over to Marine World, and they tried to give them ground up fish food, and and they were trying to nurse from the fingers of the keepers, and so they realized these were younger than they thought, and they brought in milk, and they survived for oh, just a couple of weeks. But they died, I believe, before the earthquake itself. While these these rare beasts were being taken care of at Marine World, another rare pygmy sperm whale washed up to Santa Cruz Beach, and that they brought down to the Monterey Aquarium, where they were taking care of that. That did last past the time of the earthquake. But just the the existence and washing up of these critters alive would have been newsworthy, even if the quake hadn't followed. So the strongest quake since 1906 in the Bay Area is accompanied by this extremely rare of marine mammal beaching. The worst case of marine mammal beaching in the history of California was in late January of 1971, and you know what happened on February 9th of 1971, on the day of the eclipse of the moon, we got the San Fernando earthquake, and there were 200 dolphins that had beached on San Clemente Island in late January.
@@ -1591,7 +1591,7 @@ Yeah, on the on my arrival in the Santa Clara County in 1973, when I started tha
 So in other words, if you lived on the Hayward Fault right now, you would not be sleeping well over the next week or so.
 
 [01:50:42] Jim Berkland:  
-Oh, I I would in fact probably want to visit someplace else for a while.
+Oh, I would in fact probably want to visit someplace else for a while.
 
 [01:50:48] Art Bell:  
 Little vacation.
@@ -1761,7 +1761,7 @@ I'm
 Getting closer to the
 
 [01:56:42] Art Bell:  
-Birds. Look, I I've got to stop both of you right now, and I've got to tell you, Jim, this is the truth. Yesterday, I don't know why I walked outside. I I built this new little spa room out back, and I walked outside, and there was a bird just sitting there next to the concrete, newly poured concrete, and I walked up to the bird, and I fully expected to get up and fly away. It didn't didn't fly away, and I reached down, I said, "Hi, little bird." Sounds dumb, I know, but that's what I said. Hi, little bird, and he didn't budge, but I could see he was alive. Jim, I reached down and I petted the bird. I petted the bird, and he just looked up at me. And I finally, I finally, I carried him over to another area. I thought I put him near one of our bushes, and eventually, I sat there and watched. There was nothing wrong with this bird. He flew away, but why would a wild bird allow you to come up and pet him?
+Birds. Look, I I've got to stop both of you right now, and I've got to tell you, Jim, this is the truth. Yesterday, I don't know why I walked outside. I built this new little spa room out back, and I walked outside, and there was a bird just sitting there next to the concrete, newly poured concrete, and I walked up to the bird, and I fully expected to get up and fly away. It didn't didn't fly away, and I reached down, I said, "Hi, little bird." Sounds dumb, I know, but that's what I said. Hi, little bird, and he didn't budge, but I could see he was alive. Jim, I reached down and I petted the bird. I petted the bird, and he just looked up at me. And I finally, I finally, I carried him over to another area. I thought I put him near one of our bushes, and eventually, I sat there and watched. There was nothing wrong with this bird. He flew away, but why would a wild bird allow you to come up and pet him?
 
 [01:57:40] Jim Berkland:  
 Well, that's the kind of reaction that you read about in the book " When the Snakes Awake" by Helmut Tributsch. Now, this is the Bible when it comes to bioseismic effects, and I just anybody can get hold of that in the library, and I hope they reprint it in soft cover. It was only about a ten dollar book. He could not publish in this country because they said it's full of anecdotes, a bunch of old wives' tales. So he published in his native German. It was so good that the Massachusetts Institute of Technology Press translated it and made it available to us. And it is fantastic. And it explains, you know, about the magnetic field changes and the earthquake fogs, earthquake lights, earthquake sounds. All of these things are real, and they were totally discredited by, you know, high science for many years. The fellow that called in from Colorado may or may not know about the controversy in the early 60s, 1962. Colorado began to shake with over 700 earthquakes over the next five years.
@@ -2516,7 +2516,7 @@ I am Minneapolis.
 Minneapolis. Oh boy. I
 
 [02:41:07] Caller 16:  
-Enjoy your program very much, but I I do work daily, so I don't get to watch listen to very often. What I was concerned about was I'm flying into to San Jose Sunday for trial for on Monday.
+Enjoy your program very much, but I do work daily, so I don't get to watch listen to very often. What I was concerned about was I'm flying into to San Jose Sunday for trial for on Monday.
 
 [02:41:21] Art Bell:  
 Or you can sure pick your times.
@@ -2710,7 +2710,7 @@ And I wonder if, regarding earthquakes, if they feel certain things in atmospher
 I think they're kind of stunned. There was a lady that had a seeing-eye dog, a German shepherd, and I've heard this now two other times. The night before a strong earthquake, the quakes over in Livermore, her dog developed convulsions, and she thought she was going to lose him. That couldn't see what was wrong, and then after a few hours, he was okay. The next morning, she walked out for a morning walk. She opened up the front door, and she said it was like almost like opening up an oven door. I felt as if the air were layered. It felt like it had a texture to it. I don't know how to describe it. She said, and then the quake happened. And about two months later, she had moved to another locality south of San Francisco, and they had a 3.8. And I called her, and she said he had convulsions the night before that one too. And then I just read from a seismologist in Mexico City that before the big Mexico quake in 1985, his German shepherd had had convulsions the night before, and he never could understand it. There's electromagnetic energy out there, and it's affecting our nervous systems.
 
 [02:49:07] Art Bell:  
-I I believe that's true. I I firmly believe that's true. East of the Rockies, you're on the air with Jim Berkland. Hi, where are you, please?
+I believe that's true. I firmly believe that's true. East of the Rockies, you're on the air with Jim Berkland. Hi, where are you, please?
 
 [02:49:13] Caller 19:  
 Hi.
@@ -2893,7 +2893,7 @@ Hello. Hello. Hey. My name is Denise. I'm from Washington State.
 Hi.
 
 [02:55:23] Caller 20 (Denise):  
-Thank you very much, Art. I love your program. Thank you. And my question is, I I truly believe, and I told a lot of friends, I happen to have a lot of dreams, and I almost when we had the San Francisco earthquake several years ago.
+Thank you very much, Art. I love your program. Thank you. And my question is, I truly believe, and I told a lot of friends, I happen to have a lot of dreams, and I almost when we had the San Francisco earthquake several years ago.
 
 [02:55:39] Jim Berkland:  
 Yeah.

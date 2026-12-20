@@ -403,7 +403,7 @@ Basically, after I won, everybody wanted to put my name and likeness on garbage 
 Huh?
 
 [00:33:31] Chris Moneymaker:  
-And so we created high-end chips, and we also went out and we're getting licenses from some big names. We went out and got Rusty Wallace. We've got Playboy, and we've got Vida, which is a girl from Maxim, and we got Death Row Records as well, we're working on several others right now.
+And so we created high-end chips, and we also went out and were getting licenses from some big names. We went out and got Rusty Wallace. We've got Playboy, and we've got Vida, which is a girl from Maxim, and we got Death Row Records as well, we're working on several others right now.
 
 [00:33:46] Art Bell:  
 So these are the kinds of things a poker champion does to capitalize on the celebrity, I guess, right?

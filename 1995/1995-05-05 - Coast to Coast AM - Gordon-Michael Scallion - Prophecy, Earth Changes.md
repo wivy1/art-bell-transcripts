@@ -602,7 +602,7 @@ It's a tough thing to do because my tendency is to want to to heal everything an
 Has that ever happened? By the way, in other words, in in your visions, have you ever had what is narrowed to one screen and something that is definitely going to occur split back into two?
 
 [00:55:08] Gordon-Michael Scallion:  
-No, I haven't never seen that. I haven't seen I haven't seen that in individuals, or nor have I seen it in the in in the in any of the maps that I've done or any of the geophysical changes that I've seen. I have not seen that. I do believe it is possible, though.
+No, I have never seen that. I haven't seen that in individuals, nor have I seen it in any of the maps that I've done or any of the geophysical changes that I've seen. I have not seen that. I do believe it is possible, though.
 
 [00:55:24] Art Bell:  
 Well, I guess ever hopeful, huh? Right. All right. What are you seeing on the one screen, Gordon?
@@ -1480,7 +1480,7 @@ The the chemicals and many of those things that's another story. I see much of t
 Water water, worth the price of gold.
 
 [02:20:17] Gordon-Michael Scallion:  
-Right. I mean, who? I wouldn't have believed ten years ago that you know you're buying a bottle of water for a couple of dollars. True. And so you know it's going to it's going to increase that that much. So we're going to have we're going to have problems. We solve some of the problems. Other the problems are going to be difficult. Fresh drinking water is going to be going to be a major problem. There will be some technology that will come out, filtration systems. There'll be a lot of that that will be it'll be forced out. Where do you have these technologies?
+Right. I mean, who? I wouldn't have believed ten years ago that you know you're buying a bottle of water for a couple of dollars. True. And so you know it's going to it's going to increase that that much. So we're going to have we're going to have problems. We solve some of the problems. Other the problems are going to be difficult. Fresh drinking water is going to be going to be a major problem. There will be some technology that will come out, filtration systems. There'll be a lot of that that will be it'll be forced out. We already have these technologies.
 
 [02:20:48] Art Bell:  
 It would it would have to. One other question. We now have AIDS. We have other things that are attacking us. We have Ebola Zaire, and Ebola, several other varieties, things that are attacking human beings, diseases, the flesh eaters, the rest of it, that are occurring now on a scale that rivals the increase in activity in every other area we've talked about. What's going on with disease?

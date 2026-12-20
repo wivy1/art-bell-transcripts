@@ -1775,7 +1775,7 @@ Exactly.
 These, I assume, are big objects, right?
 
 [02:03:52] Peter Ward:  
-Yes, they are big objects. No, this size, this class stuff is invisible, and it is, I guess, the worst case scenario. On the other hand, it's a big planet, most of its ocean. So the greatest chance is that it's not going to be over city. That chance is really tiny. But as we populate the Earth more and more, oh, but chances there.
+Yes, they are big objects. No, this size, this class stuff is invisible, and it is, I guess, the worst case scenario. On the other hand, it's a big planet, most of it's ocean. So the greatest chance is that it's not going to be over city. That chance is really tiny. But as we populate the Earth more and more, oh, but chances there.
 
 [02:04:10] Art Bell:  
 Well, yes, but see, there's this other thing to worry about in that case. Yeah, I mean, you're right. There's more water than there is land, so there's more of a chance it would hit water. However, something that would destroy a city seems to me, when it hit the water, would tend to probably displace a lot of water. Right.

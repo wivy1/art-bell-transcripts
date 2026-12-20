@@ -400,9 +400,6 @@ It got closed down, and India's even cheaper than Canada.
 [00:53:20] Douglas Mulhall:  
 Yeah, yeah, and also it's further away and it's harder to control.
 
-[00:53:23] Art Bell:  
-That's right, so God bless them.
-
 [00:53:23] Douglas Mulhall:  
 So there are a number of court cases going on right now, but-
 

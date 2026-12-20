@@ -812,7 +812,7 @@ Why can't they shut up?
 Oh man. Okay, so that one on all kinds of levels.
 
 [00:41:25] Brendan Cook:  
-Yeah, but okay, so here's a spin on that voice. You hear Barbara talking about one of the investigators who was alone when he got that voice. Yes, nothing to do with the voice we just recorded. It was a previous voice, and it almost makes you wonder if this spirit is refer, or you know, speaking back to Barbara, saying, "Well, why do they keep talking and not us, but the spirits that we're recording?"
+Yeah, but okay, so here's a spin on that voice. You hear Barbara talking about one of the investigators who was alone when he got that voice. Yes. It had nothing to do with the voice we just recorded. It was a previous voice, and it almost makes you wonder if this spirit is refer, or you know, speaking back to Barbara, saying, "Well, why do they keep talking and not us, but the spirits that we're recording?"
 
 [00:41:53] Art Bell:  
 Really? I didn't like it one bit. It sounded like a young person to me. Yes?
@@ -2672,7 +2672,7 @@ Yes. Hello. I just want to say welcome back. It's been a lonely time without you
 Thank you.
 
 [02:04:33] Caller 9:  
-Yes, sir. As I say, first time caller. I live in a shelter right now, which has turned into an insane asylum before. And there's been many things that we see at night, especially my children seeing crazy things. Some of my neighbors reported seeing somebody walking up and down the hallways at night. But my father had died over 11 years ago, and every time I come home, I see a spirit, and I hear him nonstop. And I just wanted to know what caused me to keep hearing him all the time, like at night is when I hear him the most.
+Yes, sir. As I say, first time caller. I live in a shelter right now, which has turned into an insane asylum before. And there's been many things that we see at night, especially my children seeing crazy things. Some of my neighbors reported seeing somebody walking up and down the hallways at night. But my father had died over 11 years ago, and every time I come home, I see his spirit, and I hear him nonstop. And I just wanted to know what could cause me to keep hearing him all the time, like at night is when I hear him the most.
 
 [02:05:14] Art Bell:  
 Okay. Either of you?

@@ -1075,7 +1075,7 @@ Prediction for you,
 Right?
 
 [00:56:40] Caller 20 (Rebecca):  
-I unfortunately, I'm predicting a rising death toll in 2009. From well, a number of different things: economic strife, a war in the Middle East. I don't think there's going to it's going to be from a lot of earth changes or anything like that. But that's just a feeling I get.
+I unfortunately, I'm predicting a rising death toll in 2009. From well, a number of different things: economic strife, a war in the Middle East. I don't think it's going to be from a lot of earth changes or anything like that. But that's just a feeling I get.
 
 [00:57:01] Art Bell:  
 Well, new diseases-I mean, something that would radically change, you know, the number of people dying. Otherwise, would be-I have to be something big.
@@ -2767,7 +2767,7 @@ Before in a couple of months, huh?
 Yeah.
 
 [02:12:29] Art Bell:  
-Well, that could be, well, be. All right, thank you very much. If it does, then certainly that's going to turn things around. It better hurry up because an awful lot of the companies, the green companies out there that we're doing startups, a lot of the engineering firms that were coming out with the latest and greatest solar panels and wind power and all the rest of it just got crushed when the price of oil came down, as it did. There were a lot of companies all set to go. I mean, they had gone public, they were doing very well, and they've just really been crushed by this. So it was kind of bad timing. Wildcard line, you're on the air.
+Well, that could be, well, be. All right, thank you very much. If it does, then certainly that's going to turn things around. It better hurry up because an awful lot of the companies, the green companies out there that were doing startups, a lot of the engineering firms that were coming out with the latest and greatest solar panels and wind power and all the rest of it just got crushed when the price of oil came down, as it did. There were a lot of companies all set to go. I mean, they had gone public, they were doing very well, and they've just really been crushed by this. So it was kind of bad timing. Wildcard line, you're on the air.
 
 [02:13:08] Caller 48 (Craig Bond):  
 Art Bell.

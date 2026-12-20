@@ -676,7 +676,7 @@ Well, thank you very much for calling, and take care down there.
 Thank you very much.
 
 [00:50:13] Art Bell:  
-Mhm. Tasty Australian. It's really cool. We have listeners all over the world. The odds of you're getting through, unless we had some special number to call. You know, I'll check during a break. I wonder if we have some special number where, for example, I could have people outside the country call, or time travelers. If I want time travelers, I would like to have a special line because there are zillions of you out there. So, Okay, Dark Matter, you're on the air. Hi.
+Mhm. Tasty Australian. It's really cool. We have listeners all over the world. The odds of your getting through, unless we had some special number to call. You know, I'll check during a break. I wonder if we have some special number where, for example, I could have people outside the country call, or time travelers. If I want time travelers, I would like to have a special line because there are zillions of you out there. So, Okay, Dark Matter, you're on the air. Hi.
 
 [00:50:54] Caller 15 (Todd):  
 Hi, Art. Todd here, phoning from Canada.

@@ -93,7 +93,7 @@ I know. I know. It, but it has in a way, not not in the sense of ruining, in the
 Well, I have a question for your... possibly the members of your audience can answer for me. Why does Bill Clinton merit a second term?
 
 [00:22:24] Art Bell:  
-I I have no answer for that.
+I have no answer for that.
 
 [00:22:26] Caller 1 (Tony):  
 We were asking the question about Bush four years ago, and
@@ -235,7 +235,7 @@ Yes,
 And I'm the first time I've called, and I'm not sure if you're ascribing any sort of mystical-
 
 [00:30:23] Art Bell:  
-I I don't I don't ascribe any power behind it. I just observe it. In other words, maybe it's God, maybe it's the devil at work on Earth, maybe it's the final days, maybe it's a lot of things. I don't know.
+I don't ascribe any power behind it. I just observe it. In other words, maybe it's God, maybe it's the devil at work on Earth, maybe it's the final days, maybe it's a lot of things. I don't know.
 
 [00:30:40] Caller 4:  
 Well, I've thought about this point a bit. I have a few few observations. The the thing that I've always understood is that technology. The the physical background tends to drive our culture, meaning what we can do, our possi-the things the things that are possible for us to do, that sort of thing, like you know how how large our world is, what we can see, what we can do, and the thing is is that the technology is changing so quickly. I think that's what sort of drive that's what tends to be driving our culture, and you see things that I've heard people describe as sort of half jokingly as bad craziness, like you mentioned the twelve the mother with the two boys.
@@ -256,7 +256,7 @@ The quickly.
 Well, if you can, if you think of society as a vehicle, I don't think it's got a reverse gear. I don't think there's any going back. I think we're going forward to what is next. There's going to be a change.
 
 [00:32:13] Caller 4:  
-Well, see, that that that that's that's my thought. I I don't I don't want it to go into reverse.
+Well, see, that's my thought. I don't want it to go into reverse.
 
 [00:32:16] Art Bell:  
 I likened it once to, you remember the old movie High and Mighty? Maybe you don't. You're probably not old enough. Anyway, it was a good John Wayne movie, and you know you have this thing where in the old days with the piston engine aircraft, you'd get a little more than halfway across the Pacific Ocean, and you would come to a point of no return, to where you had to go forward. If something went wrong, it was impossible. You didn't have enough gas to go back.
@@ -274,7 +274,7 @@ Yes.
 I don't mean to depress you, but I just-
 
 [00:32:57] Caller 4:  
-Oh, it doesn't depress me. In fact, I I it excites me. I think what's going to happen is, I mean, our culture has to become more dynamic. It has to be able to adjust more rapidly. And frankly, I think the coming century is going to be an extremely exciting one. And I'm glad I'm going to spend the majority of my life in it. But unfortunately, you know, we have to we have we have a lot of growing pains to go through, and we see them more and more every day.
+Oh, it doesn't depress me. In fact, it excites me. I think what's going to happen is, I mean, our culture has to become more dynamic. It has to be able to adjust more rapidly. And frankly, I think the coming century is going to be an extremely exciting one. And I'm glad I'm going to spend the majority of my life in it. But unfortunately, you know, we have to we have we have a lot of growing pains to go through, and we see them more and more every day.
 
 [00:33:24] Art Bell:  
 I appreciate the call, sir, and I agree. And that is the way I feel about it. And that's just the observation of somebody who does a talk show, day in and day out, sees stories like this one about the six-year-olds. Mom lets them go into a bloodsport fight for entertainment, tapes it for later enjoyment, that sort of thing. Oh no, the light in the cockpit-she's blinking hard. East of the Rockies, you're on the air.
@@ -334,7 +334,7 @@ Ah, no, not recently, but it's been hitting the news over and over, you know, an
 Well, our society is in an obvious state of social deterioration. There's no question.
 
 [00:35:27] Caller 5 (Pat):  
-Yeah, I I agree.
+Yeah, I agree.
 
 [00:35:29] Art Bell:  
 The only question is where it's going and what's coming next.
@@ -367,7 +367,7 @@ Yep.
 Well, I'll tell you, I'm not used to having power.
 
 [00:36:38] Art Bell:  
-I I just gave it to you.
+I just gave it to you.
 
 [00:36:40] Caller 5 (Pat):  
 Okay.
@@ -385,7 +385,7 @@ Sort of a female version of Rodney King. Why can't we all get along, huh?
 Yeah, that's right. Why can't we all get along?
 
 [00:37:18] Art Bell:  
-I don't know why not. I appreciate your call, ma'am. I I don't know why we can't all get along, but we can't. And arguably, it is becoming worse, not better. The sort of things with the twins, all of the the signs that nature is supplying us with, the general mood of the people, all of it is worsening. It's not getting better, and I think it's past the point of no return. Now that doesn't mean that I think the world is going to end, though it might. What it means is that I think there's going to be a massive redefinition, a massive-I hate to use it because it is so overused-paradigm shift. And a lot of people are not going to make it from here to there. But the ones that make it from here to there are going to be part of what comes next. And I don't like. I'm not. You know, I'm not trying to be intentionally obscure. I simply don't have all the answers. I'm just, you know, a talk show host. I monitor daily events. I monitor the news, and I've been doing so for the better part of 12 years on this show, this program, this particular all-night show. I've been very carefully monitoring the news, and I began some years ago to notice a trend that has been quickening. That's where I came up with the word quickening. Events accelerating at an ever-increasing pace. The quickening. Social deterioration, the likes of which I have never ever seen. Do I know what what it means? No, I truly don't. I am only an observer. I am not a prophet, though I have prophets on the show, and I have people like Major Dames and others who foresee very serious things ahead. I'm not one of those. At least I don't see them that way. I see merely what is going on, and I'm capable of projecting where it's headed. That's all. Not a prophet, not a seer, not even a religious person, but one who knows that if there is an object to all this religion, if there is, whoever that person or that entity is, he sure ain't happy.
+I don't know why not. I appreciate your call, ma'am. I don't know why we can't all get along, but we can't. And arguably, it is becoming worse, not better. The sort of things with the twins, all of the the signs that nature is supplying us with, the general mood of the people, all of it is worsening. It's not getting better, and I think it's past the point of no return. Now that doesn't mean that I think the world is going to end, though it might. What it means is that I think there's going to be a massive redefinition, a massive-I hate to use it because it is so overused-paradigm shift. And a lot of people are not going to make it from here to there. But the ones that make it from here to there are going to be part of what comes next. And I don't like. I'm not. You know, I'm not trying to be intentionally obscure. I simply don't have all the answers. I'm just, you know, a talk show host. I monitor daily events. I monitor the news, and I've been doing so for the better part of 12 years on this show, this program, this particular all-night show. I've been very carefully monitoring the news, and I began some years ago to notice a trend that has been quickening. That's where I came up with the word quickening. Events accelerating at an ever-increasing pace. The quickening. Social deterioration, the likes of which I have never ever seen. Do I know what what it means? No, I truly don't. I am only an observer. I am not a prophet, though I have prophets on the show, and I have people like Major Dames and others who foresee very serious things ahead. I'm not one of those. At least I don't see them that way. I see merely what is going on, and I'm capable of projecting where it's headed. That's all. Not a prophet, not a seer, not even a religious person, but one who knows that if there is an object to all this religion, if there is, whoever that person or that entity is, he sure ain't happy.
 
 [00:40:35] Art Bell:  
 Some reasons for the power outage across the West: too many people plugging in C. Crane radios at once. CIA was listening to Charlie Liberal on the phone, and their BS meter blew up. Too many shredders across the country trying to shred Clinton documents all at once. Radios all turning on to listen to Art Bell. Wrong time. Technical problem with a special effect during the film of the new movie ID4 versus Twister. All employees at the power plant eaten by a chupacabra. Radar at airports overloaded as aliens land in an attempt to get in line for ID4. Really intense testing on Art's Parts overloads circuitry. Art plugs all of his ham radio equipment in at once. Not funny. Charlie Liberal drains power, attempting to connect to his home planet.
@@ -524,7 +524,7 @@ Oh, that's correct.
 Yes. And there's no place like that I've ever seen. Any place I've been. But anyway, I think that speaking for myself, I'm just the average Joe, and I can't see the Dole doing anything and it's like the Republican Party says he's like a little baby says I want to be president, and and he got the nomination, and we don't even know who his running mate's going to be, and he seems disoriented. He's got rid of his advisers two or three times already, and Bill Clinton can keep doing all these these things wrong, and it's like we don't have any hope for you know for anything. I feel like we're all. I feel like I don't have a choice in anything, and there's there's no candidate worthy right now, and I don't know.
 
 [00:50:52] Art Bell:  
-I think your complaint, sir, is entirely a valid one. I I do. I too feel there is no choice, and and people continually ask me why I'm disenchanted with politics. Why am I disenchanted? I just I'm bored with it. I see no hope. I have no hope. I suppose the country will survive another four years with Bill Clinton. You know, we'll still be here. So maybe that's hope. We have survived so far the Clinton presidency. Nothing really horrible has happened, and my hope for the next four years is identical. Please, O Lord, let there not be a major foreign policy crisis. Let the country chug along in neutral with the economy staying reasonable, and maybe it'll all be okay. What do you think, Wildcard Line? You're on the air. Hello.
+I think your complaint, sir, is entirely a valid one. I do. I too feel there is no choice, and and people continually ask me why I'm disenchanted with politics. Why am I disenchanted? I just I'm bored with it. I see no hope. I have no hope. I suppose the country will survive another four years with Bill Clinton. You know, we'll still be here. So maybe that's hope. We have survived so far the Clinton presidency. Nothing really horrible has happened, and my hope for the next four years is identical. Please, O Lord, let there not be a major foreign policy crisis. Let the country chug along in neutral with the economy staying reasonable, and maybe it'll all be okay. What do you think, Wildcard Line? You're on the air. Hello.
 
 [00:51:55] Caller 9:  
 Hi, Art.
@@ -539,7 +539,7 @@ Hey, I've got a theory for that power outage today.
 Don't we all? What is yours?
 
 [00:52:04] Caller 9:  
-I I think it was Mad Man Marcum to tell you the truth.
+I think it was Mad Man Marcum to tell you the truth.
 
 [00:52:10] Art Bell:  
 I've got a call, Madman. I know where he is now.
@@ -653,7 +653,7 @@ There you go. All right, sir. Thank you. It takes a little while to get used to 
 [01:00:34] Art Bell:  
 And yet another list of the top ten reasons for the Western blackouts. Ten, Independence Day promotion. Nine, Rush Limbaugh microwaving lunch. Eight. Art Bell testing a new Bob Crane toy. Seven. Republican Party trying to shock life into Bob Dole. Six. Cheap trick by the National Association of Broadcasters to increase ratings. Five. Tom Leykis's electric toothbrush. Four. Millions going online for the first annual Cybersex Festival. Three. Bill Gates turned on all the lights in his new mansion. Two. The Unabomber got hold of a C battery and a bobby pin. And the number one reason for the blackout: Mad Man Marcum. If this continues, we will have to call Madman and inquire.
 
-And then this, Art, you have invited Dole for an interview? Have you invited Clinton, equal time? Signed AJ. I hereby invite Bill Clinton. I'd love to interview Bill Clinton. I'd love to. You bet I would. I'm also inviting Harry Browne. He'll be here. He is. I don't know if you want to use the phrase the presumptive nominee, but I believe that over this July Fourth convention they'll have in Washington, Harry Browne will be the nominee. And at that point, I will have him back on the air again. So I, yes, I'd like to have them all on, but not for little whistle stop interviews. I want them for an hour, minimum two to three hours would be better. I I really think that we need to get to know these men, particularly in the case of Bob Dole. I think it's a make-or-break deal, and I wouldn't say going on Imus for a little joke festival is the way to go either. I would think that a very serious, down-to-earth, relaxed conversation with Bob Dole is in order. And if nothing comes out of that-and I think it would-but if nothing comes out of that, then all hope, in my opinion, is gone. West of the Rockies, you're on the air.
+And then this, Art, you have invited Dole for an interview? Have you invited Clinton, equal time? Signed AJ. I hereby invite Bill Clinton. I'd love to interview Bill Clinton. I'd love to. You bet I would. I'm also inviting Harry Browne. He'll be here. He is. I don't know if you want to use the phrase the presumptive nominee, but I believe that over this July Fourth convention they'll have in Washington, Harry Browne will be the nominee. And at that point, I will have him back on the air again. So I, yes, I'd like to have them all on, but not for little whistle stop interviews. I want them for an hour, minimum two to three hours would be better. I really think that we need to get to know these men, particularly in the case of Bob Dole. I think it's a make-or-break deal, and I wouldn't say going on Imus for a little joke festival is the way to go either. I would think that a very serious, down-to-earth, relaxed conversation with Bob Dole is in order. And if nothing comes out of that-and I think it would-but if nothing comes out of that, then all hope, in my opinion, is gone. West of the Rockies, you're on the air.
 
 [01:02:45] Caller 12:  
 Hello.
@@ -978,7 +978,7 @@ Oh yeah. And how about your tiddly life, huh?
 [01:15:39] Art Bell:  
 How about that?
 
-How about it? I I haven't been abducted. You're the one who's been abducted.
+How about it? I haven't been abducted. You're the one who's been abducted.
 
 [01:15:44] Caller 18:  
 Oh yeah. haven't been abducted, huh?
@@ -1117,7 +1117,7 @@ Pretty good. Bob Dole. God, that was horrible with that interview today.
 I know.
 
 [01:23:43] Caller 20 (Italian Stallion):  
-And I'm a Republican, and I'm you know I'm conservative, and I'm real strong. But I tell you, the way he looked today, I I would vote for Clinton. That's really a sad statement. But I seeing him getting mad like that, just think if he was in a real horrible situation in the United States, but I wanted to mention another thing: some bad news for everybody that stays up at these times of hours.
+And I'm a Republican, and I'm you know I'm conservative, and I'm real strong. But I tell you, the way he looked today, I would vote for Clinton. That's really a sad statement. But I seeing him getting mad like that, just think if he was in a real horrible situation in the United States, but I wanted to mention another thing: some bad news for everybody that stays up at these times of hours.
 
 [01:24:11] Art Bell:  
 Yes.
@@ -1203,7 +1203,7 @@ Yeah, so am I. I understand how he feels.
 Yeah,
 
 [01:29:38] Art Bell:  
-I just can't get excited about Bob Dole. I I guess I look at things in a harder way or a more realistic way, and I watch Dole try to deal with Katie Couric yesterday unsuccessfully, and I just don't see that he's going to be able to deal with Bill Clinton at all.
+I just can't get excited about Bob Dole. I guess I look at things in a harder way or a more realistic way, and I watch Dole try to deal with Katie Couric yesterday unsuccessfully, and I just don't see that he's going to be able to deal with Bill Clinton at all.
 
 [01:29:55] Caller 22 (Ketzel):  
 Right, and she's not quite the big leagues.
@@ -1385,7 +1385,7 @@ Right, and I totally agree with you that I think the listening audience that lis
 No, it depends. I would consider, in his case, it would be entirely worth it.
 
 [01:42:10] Caller 26:  
-I well, I I totally agree with you on that. I mean, something.
+I well, I totally agree with you on that. I mean, something.
 
 [01:42:14] Art Bell:  
 So I would say, if he's back on the East Coast, where he is more times than not, that he could simply get up early. Three-hour difference, right?
@@ -1592,7 +1592,7 @@ Yeah.
 This is the first time I heard that one.
 
 [01:47:36] Caller 29:  
-Well, these these young couple they were very very pro the Constitution. They they they they loved the Constitution. They loved their Bill of Rights. They liked the Bible. They loved Jesus. They loved the God. They they they they were against heroin and cocaine and people using these drugs.
+Well, these these young couple they were very very pro the Constitution. They loved the Constitution. They loved their Bill of Rights. They liked the Bible. They loved Jesus. They loved the God. They they they they were against heroin and cocaine and people using these drugs.
 
 [01:47:52] Art Bell:  
 So they were killed for that, huh?
@@ -1688,7 +1688,7 @@ Yeah, Art, this is James in Houston.
 Yes, sir.
 
 [01:51:08] Caller 32 (James):  
-You were talking about Limbaugh. I listen to Limbaugh every day, and I I can't see how he could possibly be positive on Dole. He spends three hours a day bashing Clinton. I mean, if it's not Clinton, it's his wife, it's staff, the White House, everybody.
+You were talking about Limbaugh. I listen to Limbaugh every day, and I can't see how he could possibly be positive on Dole. He spends three hours a day bashing Clinton. I mean, if it's not Clinton, it's his wife, it's staff, the White House, everybody.
 
 [01:51:24] Art Bell:  
 So he's not exactly pro-Dole. He's more just anti-Clinton.
@@ -1697,7 +1697,7 @@ So he's not exactly pro-Dole. He's more just anti-Clinton.
 Absolutely anti-Clinton all the way. And I think you're right about all the bashing on Clinton. Limbaugh is one of the the main culprits. Like he said, he's been bashing him since day one, and people have become immune. They can't They can't believe anything that's coming out anymore. It's just just been so much dirt.
 
 [01:51:49] Art Bell:  
-Yeah, there is that. There really is. I I really think that is what has happened here. If there had not been much about Clinton, there hadn't been this constant drumbeat of bashing that really didn't end up going anywhere. And the FBI files thing had come along, people would have been genuinely shocked and upset.
+Yeah, there is that. There really is. I really think that is what has happened here. If there had not been much about Clinton, there hadn't been this constant drumbeat of bashing that really didn't end up going anywhere. And the FBI files thing had come along, people would have been genuinely shocked and upset.
 
 [01:52:09] Caller 32 (James):  
 Absolutely, abuse of power.
@@ -1720,7 +1720,7 @@ And unless we go into some kind of a a deep recession between now and November, 
 I'm not going to wish for that.
 
 [01:52:42] Caller 32 (James):  
-I think I think Clinton has definitely got this one locked up. Unless he he totally does something just so outrageous that that people just can't overlook it.
+I think Clinton has definitely got this one locked up. Unless he he totally does something just so outrageous that that people just can't overlook it.
 
 [01:52:53] Art Bell:  
 I agree.
@@ -1797,7 +1797,7 @@ Well, that saves water, doesn't it?
 [01:55:50] Art Bell:  
 That's right. I have desert. Thank you very much. And I'm one of those people who believes that the natural environment should be maintained, the natural ecology of the area. And what we have here is desert. And I think people who bring in and plant large areas of greenery, even though it can be sustained with water, are doing the wrong thing. It is abnormal, unnatural, not right. So I don't do it. 
 
-Yeah, I sometimes I don't even know why I get off on this. You know, I the problem is I care about politics. I care about our country. I care about our future. And so I guess I I just cannot help it. And I think about it. And when I see something like the Couric interview earlier today, it depresses me. It reminds me of what's about to happen. And I'm almost getting to the point where I consider it to be inevitable. And I probably shouldn't dwell on it, or I should find a way to avoid it. I'm not sure there is a way. You know, it's coming on like a freight train. and I wish I saw it in a different way. Maybe I wish I was the kind of person who could come on here and sort of be a cheerleader for the team when it's down. But I'm not that. I'm very realistic with myself. I don't lie to myself, and I'm sure as hell not going to lie to you. And what I see coming is an absolute unmitigated disaster, and I'm not happy about it. First time caller line, you're on the air. Hi. Hello. Hello.
+Yeah, I sometimes I don't even know why I get off on this. You know, I the problem is I care about politics. I care about our country. I care about our future. And so I guess I just cannot help it. And I think about it. And when I see something like the Couric interview earlier today, it depresses me. It reminds me of what's about to happen. And I'm almost getting to the point where I consider it to be inevitable. And I probably shouldn't dwell on it, or I should find a way to avoid it. I'm not sure there is a way. You know, it's coming on like a freight train. and I wish I saw it in a different way. Maybe I wish I was the kind of person who could come on here and sort of be a cheerleader for the team when it's down. But I'm not that. I'm very realistic with myself. I don't lie to myself, and I'm sure as hell not going to lie to you. And what I see coming is an absolute unmitigated disaster, and I'm not happy about it. First time caller line, you're on the air. Hi. Hello. Hello.
 
 [01:57:34] Caller 34 (Raynard):  
 Hey.
@@ -2068,7 +2068,7 @@ Well, no. The problem with see one of the most delightful things about politics.
 Yes.
 
 [02:09:25] Caller 38 (Tom):  
-But the most delightful thing about politics is, I had a dismal belief in human beings until I started sitting at these at court. I was I was supposed on jury duty.
+But the most delightful thing about politics is, I had a dismal belief in human beings until I started sitting at these at court. I was supposed on jury duty.
 
 [02:09:42] Art Bell:  
 Going to court has cheered you up.
@@ -2242,7 +2242,7 @@ I wouldn't be president.
 Ah, I just wondered if I would far.
 
 [02:14:13] Art Bell:  
-I I would much rather do what I'm doing.
+I would much rather do what I'm doing.
 
 [02:14:16] Caller 41 (Jake):  
 I don't blame you. Too big a job doing the other one. All right. Well, that's all I wanted to ask. All right. I do appreciate your show.
@@ -2414,7 +2414,7 @@ Hi, Barb.
 On the light side, what kind of shoes of shoes do frogs wear in summer?
 
 [02:22:31] Art Bell:  
-What kind of shoes do frogs wear in summer? I I don't know.
+What kind of shoes do frogs wear in summer? I don't know.
 
 [02:22:39] Caller 45 (Barb):  
 Open toad.
@@ -2586,7 +2586,7 @@ Well,
 I guarantee.
 
 [02:28:25] Art Bell:  
-I I don't think it will either, and I think these people were two people I've had call up who didn't like it.
+I don't think it will either, and I think these people were two people I've had call up who didn't like it.
 
 [02:28:31] Caller 48:  
 I heard them, and I can't believe that. If you can't go and enjoy this film, then there's there's something wrong with you. I took along an actor friend of mine who's very much the film critic and very hard to please. He went in very skeptical, said, "You're going to be disappointed. You know, it'll be just all special effects." But he came out saying, "I'm going again, and this is the blockbuster of the summer, without a doubt."

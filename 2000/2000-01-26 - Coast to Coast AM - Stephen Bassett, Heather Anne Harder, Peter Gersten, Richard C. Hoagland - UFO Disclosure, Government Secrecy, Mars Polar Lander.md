@@ -1793,7 +1793,7 @@ Well, my my question, you know, dealing with NASA, we've got actually we've got 
 Oh yes,
 
 [02:33:41] Caller 2 (Missing Learjet Tim):  
-And they're going to be up there and they're in for some cold weather, atmospheric.
+And they're going to be up there and they're in for some cold weather, that's for damn sure.
 
 [02:33:45] Richard C. Hoagland:  
 Any of the guys that went to the moon, or are these shuttle crews?

@@ -1279,7 +1279,7 @@ They followed. They followed you. All right, here we go.
 [01:19:10] Barbara McBeath (recording):  
 And I walked in the kitchen. I said, "Is there something that we can do to help you?"
 
-[01:19:10] Unknown Speaker 1 (recording):  
+[01:19:10] EVP Recording:  
 They followed you. They followed you.
 
 [01:19:24] Art Bell:  
@@ -1324,7 +1324,7 @@ Here it is again.
 [01:20:13] Barbara McBeath (recording):  
 And I walked in the kitchen. I said, "Is there something that we can do to help you?"
 
-[01:20:13] Unknown Speaker 1 (recording):  
+[01:20:13] EVP Recording:  
 He followed you. He followed you. He followed you.
 
 [01:20:27] Art Bell:  
@@ -1612,19 +1612,19 @@ Lori pet the echoplasm. All right. Let's see if we hear that.
 [01:35:44] Brendan Cook (recording):  
 That was weird.
 
-[01:35:44] Unknown Speaker 2 (recording):  
+[01:35:44] Unknown Speaker 1 (recording):  
 Yeah.
 
 [01:35:44] Brendan Cook (recording):  
 It would have just gone out suddenly. You didn't touch it, right?
 
-[01:35:44] Unknown Speaker 2 (recording):  
+[01:35:44] Unknown Speaker 1 (recording):  
 Uh-uh.
 
 [01:35:44] Brendan Cook (recording):  
 Huh.
 
-[01:35:44] Unknown Speaker 3 (recording):  
+[01:35:44] EVP Recording:  
 Lori pet the echoplasm. Ooh. Lori pet the echoplasm. Lori pet.
 
 [01:36:01] Art Bell:  
@@ -1654,19 +1654,19 @@ How interesting! One more time with feeling.
 [01:36:42] Brendan Cook (recording):  
 That was weird.
 
-[01:36:42] Unknown Speaker 2 (recording):  
+[01:36:42] Unknown Speaker 1 (recording):  
 Yeah.
 
 [01:36:42] Brendan Cook (recording):  
 That would have just gone out suddenly. You didn't touch it, right?
 
-[01:36:42] Unknown Speaker 2 (recording):  
+[01:36:42] Unknown Speaker 1 (recording):  
 Uh-uh.
 
 [01:36:42] Brendan Cook (recording):  
 Huh.
 
-[01:36:42] Unknown Speaker 3 (recording):  
+[01:36:42] EVP Recording:  
 Lori pet the echoplasm. Lori pet the echoplasm. Lori pet the echoplasm.
 
 [01:37:03] Art Bell:  
@@ -1912,13 +1912,13 @@ Well, I can fully understand that. One more time.
 [01:53:26] Barbara McBeath (recording):  
 Go in that room and see what kind of reading you pick up in that office that's in the hall.
 
-[01:53:26] Unknown Speaker 4 (recording):  
+[01:53:26] EVP Recording:  
 Hey, buddy.
 
 [01:53:34] Art Bell:  
 Child, child.
 
-[01:53:39] Unknown Speaker 4 (recording):  
+[01:53:39] EVP Recording:  
 Hey, buddy. Hey, buddy.
 
 [01:53:43] Art Bell:  
@@ -2248,7 +2248,7 @@ A man's voice. All right.
 [02:16:37] Jenny Nielsen (recording):  
 What was that? What was that? Sounds like a kid.
 
-[02:16:37] Unknown Speaker 5 (recording):  
+[02:16:37] EVP Recording:  
 Very painful. Very painful. Very painful.
 
 [02:16:52] Art Bell:  
@@ -2263,7 +2263,7 @@ Yes. Yeah, it does sound like very painful. I get that, but it sounds like a wom
 [02:17:03] Jenny Nielsen (recording):  
 What was that? What was that? Sounds like a kid.
 
-[02:17:03] Unknown Speaker 5 (recording):  
+[02:17:03] EVP Recording:  
 Very painful. Very painful.
 
 [02:17:17] Art Bell:  
@@ -2329,16 +2329,16 @@ But when I played it for everybody else, they all heard the same thing, and it w
 [02:21:26] Art Bell:  
 Well, let's see how strong the power of your suggestion is. Colton, get back here is what you're listening for.
 
-[02:21:42] Unknown Speaker 6 (recording):  
+[02:21:42] Unknown Speaker 2 (recording):  
 Can you come out and talk to us, please?
 
-[02:21:42] Unknown Speaker 7 (recording):  
+[02:21:42] EVP Recording:  
 Colton.
 
 [02:21:44] Art Bell:  
 Yeah. In my mind, no question about it. Perhaps I was suitably introduced to what I was about to hear, but it sounds like exactly like Colton. Get back here!
 
-[02:22:02] Unknown Speaker 6 (recording):  
+[02:22:02] Unknown Speaker 2 (recording):  
 Come out and talk to us, please.
 
 [02:22:20] Art Bell:  
@@ -2395,7 +2395,7 @@ Well, let's let everybody make their own judgments. Here you go.
 [02:25:18] Barbara McBeath (recording):  
 I mean, every time he'd go to a different location, he was known by a different name at this prison from other prisons that he was at, and every prison he was incarcerated in, he escaped from.
 
-[02:25:18] Unknown Speaker 8 (recording):  
+[02:25:18] EVP Recording:  
 Oh, yes.
 
 [02:25:41] Art Bell:  
@@ -2599,13 +2599,13 @@ And she recorded this voice in a cemetery, and you're going to hear the voice co
 [02:38:35] Art Bell:  
 Haha. Okay. Here we go.
 
-[02:38:37] Unknown Speaker 9 (recording):  
+[02:38:37] EVP Recording:  
 Thomas.
 
 [02:38:37] Edie Dopple (recording):  
 But I did hear you.
 
-[02:38:37] Unknown Speaker 9 (recording):  
+[02:38:37] EVP Recording:  
 Thomas.
 
 [02:38:47] Art Bell:  

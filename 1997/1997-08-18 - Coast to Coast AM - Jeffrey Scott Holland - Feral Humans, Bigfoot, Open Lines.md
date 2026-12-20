@@ -225,7 +225,7 @@ I mean, you were basically almost blamed for that, and I thought that was pretty
 Well, the press always needs somebody. They need to peg everything. And as far as the press was concerned, the angle on Heaven's Gate was the supposed UFO that was behind it. And once they heard that, they came after me. Once they read the suicide note, they went away. So you know they tried. I mean, the press always tries to do that. The national press-they want to put the blame somewhere, make a story.
 
 [00:35:27] Caller 3:  
-How? How? How may I ask you? How long have you been interested in? Was it? How in UFOs per se? How long have you been had an interest in that?
+May I ask you, how long have you been interested in UFOs per se? How long have you had an interest in that?
 
 [00:35:36] Art Bell:  
 Well, I had a mild interest about four and a half, five years ago, when I saw one close up and for real. And then I be I began to get an intense interest in anybody who has a very, very close sighting like that. Who does not become very interested is brain dead.

@@ -1178,7 +1178,7 @@ Hey, my idea is for a space elevator. Yeah, like there's three of them, three or
 Well, you know what I'm saying, Professor. He raises a good point. Being the superconductors you mentioned, they would be, and combining that with the EMP idea, none of that sounds good at all.
 
 [01:46:49] William R. Forstchen:  
-However, we're going to have to build the space elevators along the equator, and preferably on one of the island chains out in the Pacific. Almost, you could build a space elevator within the continental United States, but the stress loads would get really weird. So, I doubt if we would ever see one built in the United States. It has to be the best, the optimal place is building on the equator,
+However, we're going to have to build the space elevators along the equator, and preferably on one of the island chains out in the Pacific. Almost, you could build a space elevator within the continental United States, but the stress loads would get really weird. So, I doubt if we would ever see one built in the United States. It has to be—the best, the optimal place is—build it on the equator.
 
 [01:47:15] Art Bell:  
 Right. And the further you get away from the equator, the more more stress you have. Is that correct?

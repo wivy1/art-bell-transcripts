@@ -977,7 +977,7 @@ Yikes!
 The pool was open for three days. Kids swimming back and forth, families cavorting in the water, people having a great time, and there was a corpse in the deep end. Finally, after three days, again, the quirkiness is that some kids broke in to the pool. They climbed over the fence to take a midnight swim, and they were swimming around. And by that time, her insides had bloated. There was gas, and her body floated to the top. And they were swimming around. They bumped into something, and when they realized what it was, well, let me put it to you this way: they're not going to be breaking in and swimming in pools ever again,
 
 [01:26:27] Art Bell:  
-Right? Well, a lot of these things are like your eating a light bulb. You can't unhear that now.
+Right? Well, a lot of these things are like you're eating a light bulb. You can't unhear that now.
 
 [01:26:33] Todd Robbins:  
 Yeah,

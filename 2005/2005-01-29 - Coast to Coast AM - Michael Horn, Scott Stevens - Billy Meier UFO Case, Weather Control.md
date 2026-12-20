@@ -1658,7 +1658,7 @@ Yeah, was it Florence that kind of stalled off the coast of Florida on top of Fr
 Oh yes.
 
 [01:55:05] Scott Stevens:  
-And just became this monster, monster ninety mile width eye beast as she just churned in that area. And she stalled, waiting for the next storm to come in from the Rockies to scoop her up and give her the next direction. It's true. Slow it down. Wait for the storm to come in from the west, and then we can make the two and have a nice little rain or along the east coast, and you focus summer after summer of these heavy rainfalls pouring off the east coast, and then you begin to affect the ocean currents flowing northbound through the Gulf Stream, where dumping incredible amounts of fresh water into this Gulf Stream.
+And just became this monster, monster ninety mile width eye beast as she just churned in that area. And she stalled, waiting for the next storm to come in from the Rockies to scoop her up and give her the next direction. It's true. Slow it down. Wait for the storm to come in from the west, and then we can make the two and have a nice little rain or along the east coast, and you focus summer after summer of these heavy rainfalls pouring off the east coast, and then you begin to affect the ocean currents flowing northbound through the Gulf Stream. We're dumping incredible amounts of fresh water into this Gulf Stream.
 
 [01:55:47] Art Bell:  
 I wonder if we're the recipients, for the most part, of the benefit of control of the weather, or the victims.

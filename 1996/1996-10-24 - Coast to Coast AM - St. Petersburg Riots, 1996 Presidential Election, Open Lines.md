@@ -10,7 +10,7 @@ From the High Desert in the Great American Southwest, I bid you all good evening
 Nobody wants terrorists, obviously, but I don't know who to believe anymore. Because you know, if something happens, you would think, "Oh my gosh, this is real terrorism." But then, on the other hand, you say, "This is just their way of saying we need to implement more these controls." Not everything is a conspiracy. The problem is, you have to look at everything as if it's a conspiracy because nowadays, you just don't know.
 
 [00:16:03] Art Bell:  
-It's a big, nearly full moon up there, and I may. Now, this is just I may, depending on the situation. Decide to play some Truth or Trash later. Haven't played Truth or Trash in a long, long time, and it's a lot of fun. You know, it's a lot of fun if the moon is in the right phase, and the stories are good. It's a lot of fun. So I just sort of put that story in the back of my mind. Truth or Trash is a game where we allow somebody to come on the air, and I I take stories from you. I have one truth or a trash line, and if you have a totally weird story, something Rod Serling would be proud of, then we'll allow you to lay it out here and allow a panel to judge whether your story is truth or utter garbage, trash. And it's kind of fun if the stories are good. So I'm almost in the mood to do that. We'll see as the morning wears on. I'm going to, but we'll go with open lines probably between now and the top of the hour, and maybe the whole night long. I don't know. We'll see. East of the Rockies, you are number one on the air this morning. Good morning.
+It's a big, nearly full moon up there, and I may. Now, this is just I may, depending on the situation. Decide to play some Truth or Trash later. Haven't played Truth or Trash in a long, long time, and it's a lot of fun. You know, it's a lot of fun if the moon is in the right phase, and the stories are good. It's a lot of fun. So I just sort of put that story in the back of my mind. Truth or Trash is a game where we allow somebody to come on the air, and I take stories from you. I have one truth or a trash line, and if you have a totally weird story, something Rod Serling would be proud of, then we'll allow you to lay it out here and allow a panel to judge whether your story is truth or utter garbage, trash. And it's kind of fun if the stories are good. So I'm almost in the mood to do that. We'll see as the morning wears on. I'm going to, but we'll go with open lines probably between now and the top of the hour, and maybe the whole night long. I don't know. We'll see. East of the Rockies, you are number one on the air this morning. Good morning.
 
 [00:17:29] Caller 1:  
 Good morning, Art.
@@ -112,7 +112,7 @@ I see.
 So I was going to do that for you, but curiosity's up over tomorrow night's show.
 
 [00:20:06] Art Bell:  
-All right. Tell me about it. I don't even know. I mean, can you imagine Richard's comment to me? I ask him what it's about, and he kind of hems and haws, and really doesn't want to tell me, and and and so I said, "Come on, Richard, I got to know what it's about." He said, "Well, then you'll ask good questions."
+All right. Tell me about it. I don't even know. I mean, can you imagine Richard's comment to me? I ask him what it's about, and he kind of hems and haws, and really doesn't want to tell me, and so I said, "Come on, Richard, I got to know what it's about." He said, "Well, then you'll ask good questions."
 
 [00:20:21] Caller 2 (Tim):  
 But aren't you always asking good questions? That's one of the reasons we like to listen to you.
@@ -145,7 +145,7 @@ It? It is very surprising. I wish it would have happened before Malachi Martin w
 Absolutely right, and I would love to ask Malachi.
 
 [00:20:52] Caller 2 (Tim):  
-But it is it is something that would take an ordinary individual right back. That well,
+But it is something that would take an ordinary individual right back. That well,
 
 [00:20:57] Art Bell:  
 You know what? I didn't even bring it up with Malachi. I mean, here he is, a Catholic priest, and you would think normally you could-I guess you could ask a question like that-but you would certainly presume the answer would be, "Oh, Art, how can you ask somebody like me a question like that?" But maybe the answer's changed officially now. That's incredible. All
@@ -748,7 +748,7 @@ Well, won't we all? All right, thank you.
 Thank you.
 
 [00:42:56] Art Bell:  
-Right, he really won't tell me. I I pressed him pretty hard too, and I guess he needs to gather some last minute information or something. Anyway, we'll find out. It'll be tomorrow. That's Richard C. Hoagland. You don't want to miss that one tonight. Open lines and more or less whatever comes up.
+Right, he really won't tell me. I pressed him pretty hard too, and I guess he needs to gather some last minute information or something. Anyway, we'll find out. It'll be tomorrow. That's Richard C. Hoagland. You don't want to miss that one tonight. Open lines and more or less whatever comes up.
 
 [00:44:09] Art Bell:  
 Hey, hey, hey! Open lines tonight. Tomorrow night, Richard C. Hoagland with a mystery. He won't tell me what he's going to talk about. We'll find out together tomorrow night. Well, all right. I'm still not clear about St. Petersburg. I've heard the news, but a lot of things are unclear to me. It is unclear to me why an officer would go in front of a car during a traffic stop. Shouldn't do that. Normally would not do that until the driver is out of the car. So I'm just not clear. Hi, Art. Really enjoy your show. I live in Clearwater, ten miles north of St. Pete. And from watching the local news, it would appear that during the traffic stop, the driver did something to make the policeman concerned for his safety. This occurrence is coming on the heels of a Tampa policeman being run over and critically injured during a traffic stop of a suspected two times murderer about a week and a half ago. Well, that would certainly account for higher tensions, but would not in any way affect the way this particular traffic stop or situation is looked at. It will be looked at on its own merit or not. However, I do have questions about why a cop would be in front of a stopped vehicle. I just-that's the part I don't get. Maybe that will become clear. East of the Rockies, you're on the air. Hello.
@@ -766,7 +766,7 @@ Say, I'm Jeff from Rochester, New York. Yes, I really enjoyed your monologue thi
 Thank you.
 
 [00:45:51] Caller 11 (Jeff):  
-One of my biggest fears that I have regarding St. Petersburg, the city of Rochester, and this is a northern city, is comprised of 78 percent. I could be off by a couple digits of minority. Okay. My wife and I are stuck with this house that we have here in a really nice part of the city. And if something like that was to happen here in Rochester, you know, I I I don't know what we would do. You know.
+One of my biggest fears that I have regarding St. Petersburg, the city of Rochester, and this is a northern city, is comprised of 78 percent. I could be off by a couple digits of minority. Okay. My wife and I are stuck with this house that we have here in a really nice part of the city. And if something like that was to happen here in Rochester, you know, I don't know what we would do. You know.
 
 [00:46:25] Art Bell:  
 Well, the same thing other people have done, sir. I was in Las Vegas when the riots occurred there in Los Angeles over Rodney King, and then they occurred very much so in Las Vegas as well. And what you do is try to put the community back together again, and look for calmer, calmer heads.
@@ -931,7 +931,7 @@ Possible. Well, maybe it's also an insidious plan by restaurants that are servin
 Yeah, and maybe everything's gonna blow up in two hours.
 
 [00:55:37] Art Bell:  
-Have a good morning. It is it is a mystery, and I'm getting story after story after story on this frog business. Believe me. About two days after the major stories on the mutations began to break, they broke a story trying to suggest that it was parasites, snake parasites, and that lasted for about 24 hours. And now all the serious scientists are coming out and saying, no, not parasites. Wait a moment, that might account for something, but it doesn't account for what we're seeing here. And they are the real scientists are absolutely still mystified about what it is. So am I. Aren't you, Wildcard Line? You're on the air.
+Have a good morning. It is a mystery, and I'm getting story after story after story on this frog business. Believe me. About two days after the major stories on the mutations began to break, they broke a story trying to suggest that it was parasites, snake parasites, and that lasted for about 24 hours. And now all the serious scientists are coming out and saying, no, not parasites. Wait a moment, that might account for something, but it doesn't account for what we're seeing here. And they are the real scientists are absolutely still mystified about what it is. So am I. Aren't you, Wildcard Line? You're on the air.
 
 [00:56:25] Caller 15 (Curtis):  
 Hi, this is Curtis from San Diego.
@@ -985,7 +985,7 @@ I didn't say that.
 Well, I thought a week or so ago.
 
 [00:57:07] Art Bell:  
-Well, Linda Howl interviewed Mr. Hawass, the Egyptian curator official, and he indicated quite strongly that it was cancelled. There, I don't, I don't really want to say anything publicly here, but let us, let me just say, there may have been changes at Giza. I real, I can't go beyond that right now. I do know something about that, maybe, and I, I can't talk about it. So,
+Well, Linda Howl interviewed Mr. Hawass, the Egyptian curator official, and he indicated quite strongly that it was cancelled. There, I don't really want to say anything publicly here, but let us, let me just say, there may have been changes at Giza. I real, I can't go beyond that right now. I do know something about that, maybe, and I can't talk about it. So,
 
 [00:57:42] Caller 15 (Curtis):  
 Yeah, another interesting thing, you know that. studied the Bible somewhat in my life, and my father too, and my family, and it's amazing that they are not mentioned in the Bible anywhere. The pyramids, and them being-I guess they're like five thousand years old or so-so they're even before the Bible was written. But you would think, with Christ and all that around that area, that he would-I mean, they would have to be mentioned at least about-I don't know. But there's also books of the Bible that are missing, or or that weren't thoroughly the original Bible that was found. Whatever, there were pieces of different books that were possibly missing that maybe
@@ -1054,7 +1054,7 @@ I don't know. I don't know.
 Well, if I was president and that went on, I probably wouldn't want to be president anymore.
 
 [01:02:07] Art Bell:  
-Ah, you make an interesting point. I, I just, you know, It's so hard for me to believe that a president who would have to be aware of this could even live with himself, come out and face the American people, knowing that kind of information. I mean, it's just-it's depressing, frankly, to even think about.
+Ah, you make an interesting point. I just, you know, It's so hard for me to believe that a president who would have to be aware of this could even live with himself, come out and face the American people, knowing that kind of information. I mean, it's just-it's depressing, frankly, to even think about.
 
 [01:02:33] Caller 16:  
 Yeah, and he was the one, you know, that sent him over there and found, you know, and then this all happened, and I just wonder if that might have...
@@ -1159,7 +1159,7 @@ Yeah.
 All right. I appreciate the weather report, Manitoba, Saskatchewan.
 
 [01:06:33] Art Bell:  
-Good morning, everybody. It's great to be here. I'm Art Bell, and we'll talk about anything you want to talk about. Let me try and find out more. I've got something here on the situation in Florida. The disturbances began with a stolen Pontiac Le Mans. Police began to chase the Le Mans at about 5 p.m. At the wheel was the 18-year-old. Beside him, another teenager. Near an intersection, the Le Mans was cut off by a cruiser. Two officers, a man and woman, got out. The male officer, identified by police as Jim Knight, stood in front of the Le Mans. The female officer stood to the side. Now, here is where I'm. I'm. I'm very. I'm just not clear about why it was done. Why would anybody stand in front of the car? At any rate, Yolanda Levine and Lisa Kraft said they saw what happened next. They said the woman officer ran to her cruiser and grabbed a baton, then ran back to the car and hit the driver's side window. Knight stood in front of the car, his hands on the hood. They said. Again, that's the other policeman, Knight. Levine and Kraft said the car inched forward, and the woman yelled for Knight to shoot. He did, striking the driver. There were five shots. Five, said Kraft. Nineteen. The boy wasn't going fast enough to run them over. He wasn't even going two miles an hour. It was the seventh police shooting of the year in St. Pete. The sixth involving a police officer firing upon a car. Well, I have no way of knowing if what I just got is an accurate rendition of what occurred in St. Petersburg. If it is, I understand why they have a problem. But again, I caution everybody out there. You know, I work in these areas, and a lot of reports that you get concerning how an incident went down are at first inaccurate. So I'm going to be very cautious here, and I'm not going to jump to any conclusions. Now, obviously, if that rendition of the incident was accurate, a lot of people would understand why there has been a problem. But I just don't think we know, and I I don't like leaping to conclusions about this sort of thing. I just worked too many years in the area, and I know that until you get down to an internal affairs investigation and you really know how something came down, you don't understand whether you had a good shoot or not. You just don't know. So, there, east of the Rockies, you're on the air. Hello. Hello.
+Good morning, everybody. It's great to be here. I'm Art Bell, and we'll talk about anything you want to talk about. Let me try and find out more. I've got something here on the situation in Florida. The disturbances began with a stolen Pontiac Le Mans. Police began to chase the Le Mans at about 5 p.m. At the wheel was the 18-year-old. Beside him, another teenager. Near an intersection, the Le Mans was cut off by a cruiser. Two officers, a man and woman, got out. The male officer, identified by police as Jim Knight, stood in front of the Le Mans. The female officer stood to the side. Now, here is where I'm. I'm. I'm very. I'm just not clear about why it was done. Why would anybody stand in front of the car? At any rate, Yolanda Levine and Lisa Kraft said they saw what happened next. They said the woman officer ran to her cruiser and grabbed a baton, then ran back to the car and hit the driver's side window. Knight stood in front of the car, his hands on the hood. They said. Again, that's the other policeman, Knight. Levine and Kraft said the car inched forward, and the woman yelled for Knight to shoot. He did, striking the driver. There were five shots. Five, said Kraft. Nineteen. The boy wasn't going fast enough to run them over. He wasn't even going two miles an hour. It was the seventh police shooting of the year in St. Pete. The sixth involving a police officer firing upon a car. Well, I have no way of knowing if what I just got is an accurate rendition of what occurred in St. Petersburg. If it is, I understand why they have a problem. But again, I caution everybody out there. You know, I work in these areas, and a lot of reports that you get concerning how an incident went down are at first inaccurate. So I'm going to be very cautious here, and I'm not going to jump to any conclusions. Now, obviously, if that rendition of the incident was accurate, a lot of people would understand why there has been a problem. But I just don't think we know, and I don't like leaping to conclusions about this sort of thing. I just worked too many years in the area, and I know that until you get down to an internal affairs investigation and you really know how something came down, you don't understand whether you had a good shoot or not. You just don't know. So, there, east of the Rockies, you're on the air. Hello. Hello.
 
 [01:09:22] Caller 18:  
 Hello.
@@ -1258,7 +1258,7 @@ Hi Art. My name's Jerry from Rancho Cucamonga.
 Hi Jerry.
 
 [01:16:03] Caller 20 (Jerry):  
-Hi Art. I I wanted to ask you a question. We've heard, I believe it was Reagan who first came up with the statement against Carter. Are you better off now than you were four years ago? I wanted to ask you this question, Art. I think would be interesting. How about are we freer today than we were four years ago?
+Hi Art. I wanted to ask you a question. We've heard, I believe it was Reagan who first came up with the statement against Carter. Are you better off now than you were four years ago? I wanted to ask you this question, Art. I think would be interesting. How about are we freer today than we were four years ago?
 
 [01:16:22] Art Bell:  
 No.
@@ -1306,7 +1306,7 @@ Let me turn this up. You know, concerning the Pope statement, was that supposed 
 This this dear lady was today.
 
 [01:18:19] Caller 21:  
-Okay, let me turn this up. You will hear Art a lot of contradictory statements to church teaching these days. It's a sign of apostasy in the church. You know, you know, Michael Brown. You remember Michael Brown? You had from the final hour, he wrote that book.
+Okay, let me turn this up. You will hear Art a lot of contradictory statements to church teaching these days. It's a sign of apostasy in the church. You know, Michael Brown. You remember Michael Brown? You had from the final hour, he wrote that book.
 
 [01:18:33] Art Bell:  
 Yes.
@@ -1339,7 +1339,7 @@ When you say he's got Parkinson's, do you mean to say that that accounts for why
 No, because I don't think that's it's more of a nerve disease in the fingers and that. But
 
 [01:19:11] Art Bell:  
-Well, okay, well, it sounded like you were saying that's why he would say something like this. I I appreciate your call, ma'am. Thank Thank you. and I I that is certainly the way it sounded. He's got Parkinson's. Well, that must be why he said this. I understand the disconcerting nature of this statement for a lot of Christians out there, and what I would tell you is what I believe, and that is that there is not a problem between evolution, what the Bible says about creation. Simply think of it as somewhat metaphoric, and that God's hand has squarely been in the process of evolution all along. I have never had a problem with this, never, but I do understand that a lot of Christians are going to be very, very upset about it. And and why? Wildcard Liner on the air. Hello.
+Well, okay, well, it sounded like you were saying that's why he would say something like this. I appreciate your call, ma'am. Thank Thank you. and I I that is certainly the way it sounded. He's got Parkinson's. Well, that must be why he said this. I understand the disconcerting nature of this statement for a lot of Christians out there, and what I would tell you is what I believe, and that is that there is not a problem between evolution, what the Bible says about creation. Simply think of it as somewhat metaphoric, and that God's hand has squarely been in the process of evolution all along. I have never had a problem with this, never, but I do understand that a lot of Christians are going to be very, very upset about it. And and why? Wildcard Liner on the air. Hello.
 
 [01:20:09] Caller 22 (Tony):  
 Hey,
@@ -1882,7 +1882,7 @@ You think what happened? Yeah, of course, 34 feet under.
 Jesus.
 
 [01:40:21] Art Bell:  
-No, I'm kidding. I, I, I look. I have no idea. The, the, the volcano, as far as I know, is still going off.
+No, I'm kidding. I, I, I look. I have no idea. The volcano, as far as I know, is still going off.
 
 [01:40:28] Caller 29:  
 Ah.
@@ -2248,7 +2248,7 @@ Okay.
 First of all, do these changes at Giza relate to Art's Parts?
 
 [01:57:50] Art Bell:  
-Well, I don't think so. I I don't know. I mean, Richard C. Hoagland will not tell me what he's going to talk about, so I
+Well, I don't think so. I don't know. I mean, Richard C. Hoagland will not tell me what he's going to talk about, so I
 
 [01:57:59] Caller 34 (Tracy):  
 Don't know. Okay, and I haven't caught everything that you have talked about in terms of Art's Parts, and I'm really curious if he could maybe give me some quick and dirty information on what they
@@ -2730,7 +2730,7 @@ It was a reasonable scenario.
 Yeah. about this riot in St. Pete, I'm not a racist or anything like that. I live in Tennessee. but it's just like the riots after the OJ thing. I mean, these people, or and I'm not saying black or white, but these people have nothing to do. But you know, everything's provided for them, and they just you know anything to spark anything to get out and give them a reason to loot and burn and and just you know raise hell. I mean, it's like the young people in in the government housing and stuff. It seems like you know everything's there that they need. Then they just sit around and think about what they're going to do: sell drugs or or what they're going to do to get the things they want that they can't have. you know they and and here's a chance. Okay, here's a good reason to go loot and rob and burn. You know, let's just go wreak havoc on the town. We ain't got nothing better to do.
 
 [02:20:04] Art Bell:  
-All right, sir. I I appreciate your call. Thank you. We'll hold it there. I think right now, based on what I've read, I see both sides of this. and I'll tell you something. There is racism; it's real. And if I had been there and I had seen this, maybe I would have rioted. To the casual observer, if this came down the way it reads, it looked like this man who had his hands in the air was assassinated. I'm sure it looked that way. In fact, I also understand why the cop shot. What the only part of this I don't understand is what the cop was doing in front of the car. When you do a traffic stop, there's a certain protocol you follow, and as far as I know, it does not include going into the front of the car before the person is out. So I'm reserving judgment on all of this. On the other hand, for whatever reason, if the cop was in front of the car and he thought that guy was trying to run him over, that is attempted murder, and he is justified in drawing his gun and shooting, using fatal force against fatal force. So I see both sides of this. Frankly, it never justifies the wider rioting. That is to say, the let's go join the crowd and get a free color TV or whatever. But so far as I read this situation, I understand both sides. Wildcard line, you're on the air.
+All right, sir. I appreciate your call. Thank you. We'll hold it there. I think right now, based on what I've read, I see both sides of this. and I'll tell you something. There is racism; it's real. And if I had been there and I had seen this, maybe I would have rioted. To the casual observer, if this came down the way it reads, it looked like this man who had his hands in the air was assassinated. I'm sure it looked that way. In fact, I also understand why the cop shot. What the only part of this I don't understand is what the cop was doing in front of the car. When you do a traffic stop, there's a certain protocol you follow, and as far as I know, it does not include going into the front of the car before the person is out. So I'm reserving judgment on all of this. On the other hand, for whatever reason, if the cop was in front of the car and he thought that guy was trying to run him over, that is attempted murder, and he is justified in drawing his gun and shooting, using fatal force against fatal force. So I see both sides of this. Frankly, it never justifies the wider rioting. That is to say, the let's go join the crowd and get a free color TV or whatever. But so far as I read this situation, I understand both sides. Wildcard line, you're on the air.
 
 [02:21:51] Caller 41 (Jack):  
 Good evening, Art.
@@ -2987,7 +2987,7 @@ It looked as if there was like there were like three cars or a couple cars, you 
 I still think it is poor form for a human being to stand in front of a stopped vehicle while the driver is still in it.
 
 [02:28:14] Caller 44 (Nate):  
-Oh, definitely. I I definitely agree with you there, but it's just terrible. I mean, like I like you, I guess I can see both sides. Where you know one side, the police officer is trying to protect himself. Though I mean, shooting and killing somebody is pretty
+Oh, definitely. I definitely agree with you there, but it's just terrible. I mean, like I like you, I guess I can see both sides. Where you know one side, the police officer is trying to protect himself. Though I mean, shooting and killing somebody is pretty
 
 [02:28:28] Art Bell:  
 Serious.
@@ -3005,7 +3005,7 @@ Exactly. Hence the riots. There you go.
 Hence the riots. Yes.
 
 [02:28:43] Caller 44 (Nate):  
-Yeah. Well, hey, I guess I mean didn't have much to say. I think I should have should have thought a little bit longer before I gave you the call because here I am and not a not a word to say. So I really enjoy your show, and I'll
+Yeah. Well, hey, I guess I mean didn't have much to say. I think I should have should have thought a little bit longer before I gave you the call because here I am and not a word to say. So I really enjoy your show, and I'll
 
 [02:28:55] Art Bell:  
 You did very well, sir.

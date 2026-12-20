@@ -464,10 +464,16 @@ I'm asking you.
 Okay, it's he is a minister that has a ministry called let's see, Living Truth Ministry. The Living Truth Ministry. Right, and he has he's just a guy that examines everything, and many of the things he examines are some of the things I examine. Like, did you know that there's something called Project Lucid that's coming? Have you ever heard of Project Lucid or Lucent Technology?
 
 [00:26:57] Art Bell:  
-Lucent Technology. Yes.
+Lucent Technology?
 
 [00:26:58] Caller 6 (Michael):  
-Are you aware that six Marilyn Ferguson, who's heading up the Prophets Conference?
+Yes. Are you aware that 666 appears on the New King James Version Bible?
+
+[00:27:04] Art Bell:  
+No.
+
+[00:27:05] Caller 6 (Michael):  
+Yeah. Have you ever heard of Marilyn Ferguson, who's heading up the Prophets Conference?
 
 [00:27:08] Art Bell:  
 I've heard certainly of the Prophets Conference. You know,

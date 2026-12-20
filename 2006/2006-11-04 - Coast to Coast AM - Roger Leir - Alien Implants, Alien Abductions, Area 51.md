@@ -146,7 +146,7 @@ I'm sure it's doing well. But what I'd like to talk to tonight? I was watching B
 No, I think there's no question about it. Well, there's no question about it. The only question is by how much.
 
 [00:23:27] Caller 3 (Cliff):  
-Well, I hope it's a decent amount. I really do because I firmly feel here's my little prediction for all its worth. In '08, Hillary will win. Her husband will become president of the United Nations within four or five years. We'll be a socialist country, and within another four or five, we'll be a complete fascist country. That'll be it.
+Well, I hope it's a decent amount. I really do because I firmly feel here's my little prediction for all it's worth. In '08, Hillary will win. Her husband will become president of the United Nations within four or five years. We'll be a socialist country, and within another four or five, we'll be a complete fascist country. That'll be it.
 
 [00:23:48] Art Bell:  
 Socialism to fascism, really?

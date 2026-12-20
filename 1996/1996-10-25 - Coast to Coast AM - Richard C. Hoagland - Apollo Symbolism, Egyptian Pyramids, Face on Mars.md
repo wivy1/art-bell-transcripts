@@ -554,7 +554,7 @@ You know, drop sugar in a coffee cup and see what happens.
 Sure.
 
 [00:41:34] Richard C. Hoagland:  
-So limestone is eroded by water. It's dissolved. It is water soluble, which is the term. So if the water table is rising, and I do believe that's in part because of the industrialization and you know megapolis that Cairo has become, and probably the the the dams and the bridges built over the Nile are in part responsible for this, and as well drilling for water. You know, when you're when you're in a country in a desert, they've been drilling a lot of wells to try to find more water.
+So limestone is eroded by water. It's dissolved. It is water soluble, which is the term. So if the water table is rising, and I do believe that's in part because of the industrialization and you know megapolis that Cairo has become, and probably the dams and the bridges built over the Nile are in part responsible for this, and as well drilling for water. You know, when you're when you're in a country in a desert, they've been drilling a lot of wells to try to find more water.
 
 [00:42:07] Art Bell:  
 Right.
@@ -716,7 +716,7 @@ Members are going to be very mad at you.
 No, no, no, not me. It's you. They want to choke. I've got the facts right here. All right, so go ahead, lay it out.
 
 [00:48:46] Richard C. Hoagland:  
-Okay, so where did we last leave it? We we we we've been looking at this connection in this investigation, in our enterprise investigation, between Cydonia, the monuments of Mars, and Giza for many many years, since back in 1983 when I started to take this all seriously. And at the UN in 92, I was able to stand up and lay out the specific connection geodetic. I then went into the mathematics of the respective sites.
+Okay, so where did we last leave it? We've been looking at this connection in this investigation, in our enterprise investigation, between Cydonia, the monuments of Mars, and Giza for many many years, since back in 1983 when I started to take this all seriously. And at the UN in 92, I was able to stand up and lay out the specific connection geodetic. I then went into the mathematics of the respective sites.
 
 [00:49:12] Art Bell:  
 Right.
@@ -773,7 +773,7 @@ We need to give one brief refresher, which is the work of Robert Bauval. Bauval'
 Right.
 
 [00:54:32] Richard C. Hoagland:  
-The most brilliant and visible of all the constellations in the sky. It's brilliantly visible here now, and out there on the west coast, it's probably you know slightly further south and southeast or south yeah southeast in the sky, but it is the most outstanding figure of the celestial, you know, parade of the of the winter skies. It looks like a huge rectangle, with four bright stars at each of the corners, and in the middle, going diagonal, there are three bright stars called the Belt of Orion, that are slightly offset. They're not exactly in a line. They're offset. The last one is kind of up and to the left from where the other two are aligned. And when he was shown Orion in the desert skies one night by a friend, and he tells the story in his book, the pattern that he had seen in the architectural plans of the Giza plateau suddenly fitted over it, and he realized that what the Egyptians or whoever built them before the Egyptians had been doing was basically mimicking the Belt Stars of Orion, thousands of years before the Egyptians themselves could possibly have built the the the the pyramids to conform to that constellation. And through all kinds of subsequent work published in in his sequel with Graham Hancock, Message of the Sphinx, he pinned down he pins down the date in his calculations and stellar alignments to that wonderfully interesting date of 10,500 BC, when the precession of the Earth and the alignment of the stars and the you know juxtaposition on the ground. And he and I have some specific differences. For instance, I in fact tend to think that this plan is much older than Robert believes. Robert thinks it only goes back to ten five. There is another rogue egyptologist out in Los Angeles named Larry Hunter, who has provided me with evidence that indicates very strongly that in fact this ground plan may be hundreds of thousands of years old.
+The most brilliant and visible of all the constellations in the sky. It's brilliantly visible here now, and out there on the west coast, it's probably you know slightly further south and southeast or south yeah southeast in the sky, but it is the most outstanding figure of the celestial, you know, parade of the of the winter skies. It looks like a huge rectangle, with four bright stars at each of the corners, and in the middle, going diagonal, there are three bright stars called the Belt of Orion, that are slightly offset. They're not exactly in a line. They're offset. The last one is kind of up and to the left from where the other two are aligned. And when he was shown Orion in the desert skies one night by a friend, and he tells the story in his book, the pattern that he had seen in the architectural plans of the Giza plateau suddenly fitted over it, and he realized that what the Egyptians or whoever built them before the Egyptians had been doing was basically mimicking the Belt Stars of Orion, thousands of years before the Egyptians themselves could possibly have built the pyramids to conform to that constellation. And through all kinds of subsequent work published in in his sequel with Graham Hancock, Message of the Sphinx, he pinned down he pins down the date in his calculations and stellar alignments to that wonderfully interesting date of 10,500 BC, when the precession of the Earth and the alignment of the stars and the you know juxtaposition on the ground. And he and I have some specific differences. For instance, I in fact tend to think that this plan is much older than Robert believes. Robert thinks it only goes back to ten five. There is another rogue egyptologist out in Los Angeles named Larry Hunter, who has provided me with evidence that indicates very strongly that in fact this ground plan may be hundreds of thousands of years old.
 
 [00:56:30] Art Bell:  
 Well,
@@ -923,7 +923,7 @@ That landing date, July twentieth, sixty nine, has bothered me for a long time.
 Why?
 
 [01:12:15] Richard C. Hoagland:  
-Well, because it it it was kind of arbitrary. Let me tell you how arbitrary it was. I was, remember, first person, first witness at the right hand of God. I mean, you know, Walter. During the time that we did this, remember, I thought you know we were omnipotent. I thought sitting there next to Walter, we knew everything. Nothing escaped that NASA couldn't hide anything from us. That everything we thought they told us was the truth.
+Well, because it was kind of arbitrary. Let me tell you how arbitrary it was. I was, remember, first person, first witness at the right hand of God. I mean, you know, Walter. During the time that we did this, remember, I thought you know we were omnipotent. I thought sitting there next to Walter, we knew everything. Nothing escaped that NASA couldn't hide anything from us. That everything we thought they told us was the truth.
 
 [01:12:40] Art Bell:  
 Yes.
@@ -1010,7 +1010,7 @@ It gets better.
 It does, huh? That's pretty good, all right. The documents. What do you imagine the documents to be that they found that laid all this out for them, that caused Kennedy to set that date and that time, that only that the landing only could have been done at that very moment, that in time.
 
 [01:17:44] Richard C. Hoagland:  
-Well, keep in mind that we have been looking at NASA data now: photographs, pictures, seismic evidence. The the Lunar Science Conference is a vast compendium of of of orbiter, unmanned missions before Apollo, Apollo missions,
+Well, keep in mind that we have been looking at NASA data now: photographs, pictures, seismic evidence. The the Lunar Science Conference is a vast compendium of orbiter, unmanned missions before Apollo, Apollo missions,
 
 [01:17:59] Art Bell:  
 Sure,
@@ -1088,7 +1088,7 @@ And there are ripples coming all over the place from it. I've been hearing them 
 Well, you know, having been a Roman Catholic and having reconciled, you know, the apparently irreconcilable a long time ago, you can't have truth arguing with truth. You know, the God that I imagine is a God that you know basically didn't create paradox and contradiction. The paradox and contradiction come from the fallibility of human beings in attempting to impose their interpretations on the reality of the universe itself. And since science is a process of figuring it out, of admitting and understanding human fallibility, that's why when you keep comparing my positions on your show now to what I said four or five weeks ago, and I gently remind you that this is a moving target, this is a scientific process, and what I always say is an approximation because we're not infallible. This is a human activity of uncovering the truth, and it's a never-ending process. You never get to the end of the journey.
 
 [01:24:19] Art Bell:  
-I know, I I know, and I'm doing it for a reason, Richard. I'm doing it because if I don't, the audience will sit out there and shred your credibility based on the fact that you have changed seemingly your position, and they don't they don't like that. They're not comfortable with that, and so I need for you to explain to them why that's occurring. That the truth, as it's uncovered, is in fact a moving target, as you've
+I know, I know, and I'm doing it for a reason, Richard. I'm doing it because if I don't, the audience will sit out there and shred your credibility based on the fact that you have changed seemingly your position, and they don't they don't like that. They're not comfortable with that, and so I need for you to explain to them why that's occurring. That the truth, as it's uncovered, is in fact a moving target, as you've
 
 [01:24:41] Richard C. Hoagland:  
 Learned new stuff.
@@ -1133,7 +1133,7 @@ Now we were told, as you know, part of our our briefings with Cronkite, that the
 Makes sense. Okay.
 
 [01:27:04] Richard C. Hoagland:  
-So, I factored in all the known data, and I I picked as my source an impeccable authority. There is a geologist named Donald Wilhelms, who was one of the high-level geologists at the U.S. Geological Survey, who's written a brilliant tour de force of the scientific aspect of the Apollo missions to the moon. It's called "To a Rocky Moon," published by the University of Arizona Press. Pub date is '94, I think. It's available now in trade paperback. It's got a beautiful silver cover with an Apollo 17 image of the Taurus-Littrow region on the on the cover. I recommend strongly. Anybody interested in this, go out and get this book. Find this book, because in this book is a very careful and detailed chronology of the involvement of science and geology with the lunar process, moving through the unmanned missions, the Rangers, the Surveyors, the Lunar Orbiters, and then through Apollo and then into the post-Apollo phase. It's a meticulous step by step, with copious footnotes and a highly documented chronology of how we did it.
+So, I factored in all the known data, and I picked as my source an impeccable authority. There is a geologist named Donald Wilhelms, who was one of the high-level geologists at the U.S. Geological Survey, who's written a brilliant tour de force of the scientific aspect of the Apollo missions to the moon. It's called "To a Rocky Moon," published by the University of Arizona Press. Pub date is '94, I think. It's available now in trade paperback. It's got a beautiful silver cover with an Apollo 17 image of the Taurus-Littrow region on the on the cover. I recommend strongly. Anybody interested in this, go out and get this book. Find this book, because in this book is a very careful and detailed chronology of the involvement of science and geology with the lunar process, moving through the unmanned missions, the Rangers, the Surveyors, the Lunar Orbiters, and then through Apollo and then into the post-Apollo phase. It's a meticulous step by step, with copious footnotes and a highly documented chronology of how we did it.
 
 [01:28:14] Art Bell:  
 Less than a minute.
@@ -1376,7 +1376,7 @@ Seeing things. You're one of those conspiracy theorists. Well, the history of th
 Richard, what about Shore? He should be available to you.
 
 [01:38:51] Richard C. Hoagland:  
-Well, I think he was going. I think he's also in Cairo. I I have not called him because I I I just haven't called him because I expected to get the call from Said. But tomorrow, in my copious spare time, I am actually going to let sleeping dogs ( serious pun intended) lie here, because I'm going to lay out what's going to happen, and we'll just see whether it takes place according to what we figured out.
+Well, I think he was going. I think he's also in Cairo. I have not called him because I just haven't called him because I expected to get the call from Said. But tomorrow, in my copious spare time, I am actually going to let sleeping dogs ( serious pun intended) lie here, because I'm going to lay out what's going to happen, and we'll just see whether it takes place according to what we figured out.
 
 [01:39:17] Art Bell:  
 And what exactly do you think will occur?

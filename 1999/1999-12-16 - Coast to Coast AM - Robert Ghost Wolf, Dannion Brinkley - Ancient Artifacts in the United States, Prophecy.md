@@ -1475,7 +1475,10 @@ But yes, and that their fear was that what would come, because the pale ones wou
 All right, Robert, hold it right there. We'll be right back. Robert Ghost Wolf, it's been a very long time since we've had him on the air. Robert, welcome back. How's it going?
 
 [01:52:25] Robert Ghost Wolf:  
-It's going great. Did you see picture eighteen? Are hitting the websites like crazy. You know, I'm telling you, this is going to shake up the world.
+It's going great. Did you see picture eighteen?
+
+[01:52:28] Art Bell:  
+Let's see, picture eighteen. People are hitting the websites like crazy. You know, I'm telling you, this is going to shake up the world.
 
 [01:52:40] Art Bell:  
 That's going to take maybe needs shaking.
@@ -1484,7 +1487,13 @@ That's going to take maybe needs shaking.
 Yeah, maybe it needs shaking.
 
 [01:52:43] Art Bell:  
-I'm. It's going to take me a minute to find eighteen. I mean nineteen. Nineteen. Got it right in front of me. Oh yeah, we were talking about that earlier. That's the one with the cross, along with so much more.
+It's going to take me a minute to find eighteen.
+
+[01:52:48] Robert Ghost Wolf:  
+I mean nineteen.
+
+[01:52:49] Art Bell:  
+Nineteen. Got it right in front of me. Oh yeah, we were talking about that earlier. That's the one with the cross, along with so much more.
 
 [01:52:59] Robert Ghost Wolf:  
 So much more. Reminds me of what our guest was speaking about in New Mexico.

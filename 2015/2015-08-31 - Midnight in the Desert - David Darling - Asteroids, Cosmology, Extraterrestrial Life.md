@@ -226,7 +226,7 @@ It could happen in the sense that there could be regional destruction, possibly 
 And if you're wrong, you won't have to apologize.
 
 [00:34:43] David Darling:  
-Exactly, that's right. That's the way it goes. That's the way it goes, isn't it?
+Exactly, that's right. That's the way it goes, isn't it?
 
 [00:34:47] Art Bell:  
 I guess it is the way it goes. I really hate it, hate it, hate it, hate it when my news guy beats me. I had a picture put up on the website earlier. It is an interesting picture, Doctor. It's from NASA's space probe Dawn, and it was sent from the surface of the dwarf planet Ceres, and it has revealed this pyramid-shaped object with a flat top. As a matter of fact, I've got a photograph of it at `artbell.com` right now. It's quite a good photograph, and the astronomers that are looking at it right now are saying they have never seen anything like it in the entire solar system. That's quite a statement.

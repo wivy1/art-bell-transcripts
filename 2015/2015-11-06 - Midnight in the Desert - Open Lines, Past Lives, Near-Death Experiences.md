@@ -306,7 +306,7 @@ I saw it. I saw it because I called my husband, and this was about 3:30 in the m
 So you didn't like shout, honey, honey, a megastructure, come quick.
 
 [00:23:32] Caller 4 (Julie):  
-No, I didn't. I didn't know how to describe it. I didn't know how to describe it, and it and I closed my eyes really tight and opened them again, and I'm just to make sure that I wasn't just.
+No, I didn't know how to describe it. I didn't know how to describe it, and it and I closed my eyes really tight and opened them again, and I'm just to make sure that I wasn't just.
 
 [00:23:43] Art Bell:  
 All right, hold on. We've done. We've got a break. We've got a break. Hold on.
