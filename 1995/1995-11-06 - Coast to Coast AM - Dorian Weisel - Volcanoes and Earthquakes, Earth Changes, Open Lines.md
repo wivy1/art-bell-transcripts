@@ -1318,7 +1318,7 @@ I'm in Kansas City, Missouri.
 Okay.
 
 [01:42:36] Caller 9:  
-Yeah, got a question.
+Yeah, we've got a question.
 
 [01:42:37] Art Bell:  
 Okay.

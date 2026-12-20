@@ -149,10 +149,10 @@ Well, there's been a lot of reports of edgy and antagonistic people and road rag
 That comes under the category of the emotional part of this. Listen, I'm way short on time, Peter. I want to thank you, brother. Thank you. Come on, I know you were right in the middle of it, and take it easy the next few days.
 
 [00:09:56] Peter Davenport:  
-It was quite a ride. We got lucky this time.
+It was quite a ride. We got lucky this time. Thanks for the time.
 
 [00:09:58] Art Bell:  
-Thanks for the time. Take care, Peter. And I'll tell you what, if you'll hold on just a moment, Jim, we'll get right back to you.
+Take care, Peter. And I'll tell you what, if you'll hold on just a moment, Jim, we'll get right back to you.
 
 [00:10:07] Jim Berkland:  
 Okay.

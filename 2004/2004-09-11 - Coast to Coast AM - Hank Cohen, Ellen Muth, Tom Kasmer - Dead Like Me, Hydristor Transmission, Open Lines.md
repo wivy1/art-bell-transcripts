@@ -682,7 +682,7 @@ Yeah, well, she was, you know, pouty and had trouble with authority before she d
 That's what I thought. You talk about it in the third person because, of course, it's a character, but there really has to be a lot of that in your life, you, or can you be such a good actress that you could be something totally different? I it doesn't seem like it to me.
 
 [00:39:08] Ellen Muth:  
-No, absolutely you can. I mean, as long as you're aware of your surroundings and you can make sense of things that other people are going through, I think that's one of the unique talents that an actor can have. You know, being able to analyze and see how other people live, and that's why I'm really fortunate that I didn't grow up in Hollywood or in New York with people in my family who are in the business. You know, because nobody in my family is in the business, so I grew up you know in a normal high school, not a performing arts. It just a local high school.
+No, absolutely you can. I mean, as long as you're aware of your surroundings and you can make sense of things that other people are going through, I think that's one of the unique talents that an actor can have. You know, being able to analyze and see how other people live, and that's why I'm really fortunate that I didn't grow up in Hollywood or in New York with people in my family who are in the business. You know, because nobody in my family is in the business, so I grew up you know in a normal high school, not a performing arts. It was just a local high school.
 
 [00:39:46] Art Bell:  
 Well, so then how did all this happen to you then?

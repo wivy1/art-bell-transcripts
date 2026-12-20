@@ -919,7 +919,7 @@ Or are the ancient skulls the thirteen of them in the world not terrestrial in o
 They're not. Well, they're all believed to be terrestrial by some people, but they're all different in size and detail. There are no two alike.
 
 [00:59:16] Art Bell:  
-Also odd. Some of them have a moving or even detachable mandible.
+That's also odd. Some of them have moving or even detachable mandibles?
 
 [00:59:22] JoAnn Parks:  
 That's the Mitchell-Hedges skull in Canada. It was found in not it was not found in Guatemala. It was found in British Honduras, which is Belize now, beneath a collapsed altar, and the jawbone was found three months later. It has the moving jaw. Most of the other ones do not have moving jaws. They're all in one piece.

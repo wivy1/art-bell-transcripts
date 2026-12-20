@@ -1540,7 +1540,7 @@ No, and nothing that I said here.
 Okay, well, [unclear] the, uh, um, life from other places. I mean, he said, we are not of this world, and he had sheep which were not of this flock, and I would interpret it as...
 
 [01:58:31] John Zajac:  
-That could certainly be the tribes of the ten tribes of Israel.
+That could certainly have been the tribes of the ten tribes of Israel.
 
 [01:58:34] Caller 15 (Martin):  
 But that's what's been assumed, uh, [unclear] years-

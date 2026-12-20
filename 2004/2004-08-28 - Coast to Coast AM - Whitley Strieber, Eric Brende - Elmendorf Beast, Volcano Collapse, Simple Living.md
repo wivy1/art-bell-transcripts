@@ -172,7 +172,7 @@ We're fairly sure that there's something in the dog family in this animal, but t
 Where very strange things occur.
 
 [00:16:43] Whitley Strieber:  
-Many, many very strange things occur, and among the people who has seen the animal up there is John Alexander, none other than Colonel John Alexander, whom I'm sure you've had on your show before.
+Many, many very strange things occur, and among the people who have seen the animal up there is John Alexander, none other than Colonel John Alexander, whom I'm sure you've had on your show before.
 
 [00:16:52] Art Bell:  
 Absolutely.

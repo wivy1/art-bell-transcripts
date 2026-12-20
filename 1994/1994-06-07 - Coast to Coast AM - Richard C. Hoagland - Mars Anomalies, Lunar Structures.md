@@ -3302,7 +3302,7 @@ Well, but let's keep that for a moment on the shelf. All right, getting out here
 Less than a minute, Richard.
 
 [02:42:59] Richard C. Hoagland:  
-You begin to get my drift.
+Do you begin to get my drift?
 
 [02:43:01] Caller 8 (Greg):  
 Yeah.

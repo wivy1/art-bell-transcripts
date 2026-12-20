@@ -892,10 +892,10 @@ All right, that being the case, Marc, it occurs to me that you could literally s
 Well, this is being done now. There's a there's a man named Derrel Sims who is the I think he's the Houston MUFON director, and this is one of his main projects is to he gives he puts abductees under hypnosis and gives them posthypnotic suggestions so that the next time they're abducted, they will awaken during the process, and they will give a message to the their captors, and they will also be able to remember things that normally they couldn't remember.
 
 [01:27:14] Art Bell:  
-Oh, we darn. And
+I'll be darned.
 
 [01:27:16] Marc Davenport:  
-His message is Derrel sent me.
+And his message is Derrel sent me.
 
 [01:27:20] Art Bell:  
 Derrel sent me.

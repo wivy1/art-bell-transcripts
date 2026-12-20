@@ -2621,7 +2621,7 @@ Well, we were I'll put it this way. I was sent for psychological evaluation two 
 Huh.
 
 [02:39:28] Caller 26:  
-And well, let's see. The first time I was sent to NASA Bay there, and got to talk with some of the Air Force's people and some of the government's people, and they'd tell us, "Oh, well, you know, what you seen was an electrical phenomenon that was caused by, you know different types of gravity and all you know, just a bunch of junk." Second time was told it was some sort of fluorescent stuff caused by the ocean.
+And well, let's see. The first time I was sent to NASA Bay there, and got to talk with some of the Air Force's people and some of the government's people, and they'd tell us, "Oh, well, you know, what you seen was an electrical phenomenon that was caused by, you know different types of gravity and all you know, just a bunch of junk." The second time I was told it was some sort of fluorescent stuff caused by the ocean.
 
 But personally, I mean, believe me, I've jumped out of too many helicopters and hit that water and some cold stuff and some warm stuff, and that there was a cold that you would never forget. And it it was just that real.
 
