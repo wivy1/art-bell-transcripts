@@ -352,7 +352,7 @@ I don't know if you can hear me.
 I can hear you, Art.
 
 [00:59:27] Art Bell:  
-But we had sort of a little, we had a little glitch, is what we had, and so far it continues to glitch because we're not hearing anything coming back. Oh, bear in mind that we're working from one side of the world to the other, and so-
+But we had sort of a little, we had a little glitch, is what we had, and so far it continues to glitch because I'm not hearing anything coming back. Oh, bear in mind that we're working from one side of the world to the other, and so-
 
 [00:59:44] Robert Koontz:  
 Hello?

@@ -160,7 +160,7 @@ Well, I don't think genetic shame.
 Genetic shame.
 
 [00:21:53] Caller 2:  
-No, we're a young country, Art, and I believe that these people, you know, they saw and they heard what we did to the people in Nigeria, and also to the Native Americans in this country. What we've done to the land, we know in Australia, New Zealand, South America, on and on. And you know, it's just a to me, it's a hop, skip, and jump. Way some people said that chaos creates change.
+No, we're a young country, Art, and I believe that these people, you know, they saw and they heard what we did to the people in Nigeria, and also to the Native Americans in this country. What we've done to the land, you know, in Australia, New Zealand, South America, on and on. And you know, it's just a to me, it's a hop, skip, and jump. Way some people said that chaos creates change.
 
 [00:22:14] Art Bell:  
 Your genes are hanging their little chins on their chests.
