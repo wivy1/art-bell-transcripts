@@ -996,10 +996,10 @@ Okay.
 Angry? She's angry.
 
 [00:57:52] Richard C. Hoagland:  
-All right. Oh, you mean we can't use that other word. Okay.
+All right. Oh, you mean we can't use that other word?
 
 [00:57:55] Art Bell:  
-Well, I'd rather not.
+Okay. Well, I'd rather not.
 
 [00:57:57] Richard C. Hoagland:  
 All right, fine. My point is that these are two independent data sets taken two years apart by two different sets of instrumentation.

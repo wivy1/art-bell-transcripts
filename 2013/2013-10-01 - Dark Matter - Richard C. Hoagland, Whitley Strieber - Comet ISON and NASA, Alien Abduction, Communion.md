@@ -1497,10 +1497,10 @@ Hello.
 Oh hi. Hi. Many Roswell to you, sir. I'm actually a very, very new listener. I've only listened to three shows now, and I love it. I'm addicted. I drive a truck, so and I don't even drive throughout the night. I just listen to you just to listen to you and Mr. Whitley, I have to say that honestly, I've never actually found the anal probing to be humorous. I've always found it as a serious matter, and I don't have
 
 [02:42:12] Art Bell:  
-It's a serious matter.
+It's a serious matter. Exactly.
 
 [02:42:13] Caller 3:  
-Exactly, and you know, I could never understand why people could make fun or make light of a situation such as yours. When I was listening to your story in the beginning, and just the goosebumps, and I've never had a UFO encounter. I've always been not skeptical. I've always been interested in UFOs and aliens and abductions and sightings and things of that nature. And now that I have this resource, it's just amazing. I've been looking at all the websites and I've been browsing yours, and I'm thinking of subscribing. But my question actually is, as far as the implant that is in your ear, you said that you've had two surgeries, correct?
+And you know, I could never understand why people could make fun or make light of a situation such as yours. When I was listening to your story in the beginning, and just the goosebumps, and I've never had a UFO encounter. I've always been not skeptical. I've always been interested in UFOs and aliens and abductions and sightings and things of that nature. And now that I have this resource, it's just amazing. I've been looking at all the websites and I've been browsing yours, and I'm thinking of subscribing. But my question actually is, as far as the implant that is in your ear, you said that you've had two surgeries, correct?
 
 [02:43:02] Whitley Strieber:  
 One,
