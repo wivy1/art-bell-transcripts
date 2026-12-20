@@ -455,10 +455,10 @@ Hey, thanks for having me. And James, take care of yourself and be well.
 All right, James. I've got a fast last question, a real quick one, and that would be: you apparently use flashing lights. Now, CSETI does that as well. They believe that flashing lights attract UFOs. You use them? Why?
 
 [00:29:46] James Gilliland:  
-Well, actually, we had Stephen Greer up here, and he came and did one of his trainings up here, and I lost track of how many UFOs we saw, and we actually got two enormous triangles on film.
+Well, actually, we had Steven Greer up here, and he came and did one of his trainings up here, and I lost track of how many UFOs we saw, and we actually got two enormous triangles on film.
 
 [00:29:59] Art Bell:  
-Ah, so you got this from Stephen Greer?
+Ah, so you got this from Steven Greer?
 
 [00:30:01] James Gilliland:  
 Yeah. Well, we've been doing it here for probably I don't know how many years. We've had full blown contact going on for over ten years here. And so, you know, the flashlights. I think it's more consciousness than the flashlights. The lights help.

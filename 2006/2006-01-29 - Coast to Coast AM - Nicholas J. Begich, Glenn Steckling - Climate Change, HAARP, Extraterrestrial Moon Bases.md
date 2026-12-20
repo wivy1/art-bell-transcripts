@@ -1455,7 +1455,7 @@ Well, while I looked at the two large craters, then I went to a smaller crater. 
 Now that I don't know, there have been reports of constructions in Greater Cassini Crater with the Mount Wilson Observatory. They reported over a period of years that they saw construction tubes leading from the bottom of the crater, going through the rim, out the other side. They would appear, and then the next year they would see them taken apart again, that was documented. And then there's an area where a group of scientists say that they see an increased accumulation of domes. And so I think that the moon has a great deal of activity. I also feel that a certain amount of it has moved to the backside of the moon because in recent years we have experimented with high tech lasers and resonant field weapons and shot it at the moon. And so you know that discourages them a little bit. They move to the other side where it's a little.
 
 [02:09:29] Art Bell:  
-Speaking of discouraging them, Glenn, there are a number of people, Stephen Greer being one of them, who would tell you that we have shot at UFOs.
+Speaking of discouraging them, Glenn, there are a number of people, Steven Greer being one of them, who would tell you that we have shot at UFOs.
 
 [02:09:41] Glenn Steckling:  
 Absolutely.

@@ -596,7 +596,10 @@ I wonder that about myself all the time.
 Yeah, yeah. I mean, in the last few years, I have had so many of my close friends pass on. And again, every time you're in at the funeral, thinking, you know, that that could just as easily be me. We're the same age. We had the same experiences. They were vibrant, wonderful people, and full of life and energy. And again, we were talking earlier about pessimism, optimism. I guess what really works for me, and Sherry and I use this all the time. This is schoolhouse Earth. We are here learn certain lessons. No one said it's going to be easy. No one said it's going to be a snap to pass the test. But we are learning. We are gaining. We are growing through our life experiences.
 
 [01:07:00] Art Bell:  
-If we were to be graded today on the old school grading system A, B, C, D, E, F, what do you think we would? What do you think our today's grade would be? As a species.
+If we were to be graded today on the old school grading system A, B, C, D, E, F, what do you think we would? What do you think our today's grade would be?
+
+[01:07:14] Brad Steiger:  
+As a species?
 
 [01:07:17] Brad Steiger:  
 Oh, you know, when the year 2000 here again. You know, my idealism when I started out, age 21. I have my mission. I'm going to prove this. I'm going to prove that. I thought by the year 2000 that the new Renaissance was going to come. That there would be no bigotry, there would be no prejudice, there would be no greed, there would be no war, there would be no pollution. And I see all these things. And there again, what makes it work for me, Art, is a schoolhouse Earth. Not everyone passes. Some people are going to have to go back and start over until they get it right.

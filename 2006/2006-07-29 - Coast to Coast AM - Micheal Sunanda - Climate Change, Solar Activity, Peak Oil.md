@@ -347,7 +347,7 @@ Or well, sometimes we can measure. We can measure plasma in different ways. They
 Yes.
 
 [00:46:36] Micheal Sunanda:  
-And each of those rays has a profile or a an amount that's coming from the sun at any given time. And so I've been watching the internet on almost on a daily basis for the last six to ten years about these storms, and they do correlate to the season cycles and well the syzygy as Bertrand talks, Jim Bertrand talks about the sun and the moon. So I'm seeing all these patterns, and there is a lot we're not seeing, and a lot that NASA is not telling us that they do measure. So your question was, oh, well these things we can't measure. Well, some yes and no, and also, psychically sensitive people can feel the those some of those vibrations.
+And each of those rays has a profile or a an amount that's coming from the sun at any given time. And so I've been watching the internet on almost on a daily basis for the last six to ten years about these storms, and they do correlate to the season cycles and well the syzygy as Berkland talks, Jim Berkland talks about the sun and the moon. So I'm seeing all these patterns, and there is a lot we're not seeing, and a lot that NASA is not telling us that they do measure. So your question was, oh, well these things we can't measure. Well, some yes and no, and also, psychically sensitive people can feel the those some of those vibrations.
 
 [00:47:24] Art Bell:  
 That would again, that would be energy, excess energy that we really cannot scientifically measure. But you're saying psychics and sensitives know what's going on.
