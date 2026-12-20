@@ -1465,7 +1465,7 @@ What an ideal environment.
 [00:54:32] Art Bell:  
 I suppose.
 
-[00:54:33] Charles Shults III:  
+[00:54:33] Art Bell:  
 And other possibilities would be.
 
 [00:54:36] Art Bell:  

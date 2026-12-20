@@ -898,10 +898,10 @@ Well, I don't speak for NASA. I don't work for NASA. I'm a professor at Cornell 
 I think there may have been a bit of antagonism early on when NASA sort of regarded space as their own.
 
 [01:57:25] Jim Bell:  
-Yeah, maybe for a number of years,
+Yeah, maybe.
 
 [01:57:27] Art Bell:  
-Kind of their own private domain,
+For a number of years, kind of their own private domain,
 
 [01:57:28] Jim Bell:  
 Like a competitive spirit, maybe.
