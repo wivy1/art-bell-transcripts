@@ -434,7 +434,7 @@ Hays, Alberta.
 Okay, Alberta. All the way in Canada. Okay.
 
 [00:38:11] Caller 7:  
-So I just called to say, yeah, this first time I've ever been on.
+So I just called to say, yeah, this is the first time I've ever been on.
 
 [00:38:17] Art Bell:  
 I understand.
@@ -524,7 +524,7 @@ Oh, absolutely! Yeah,
 But nevertheless, if these animals have after lives and have some sort of substance that survives their physical death, then we need to rethink a lot of things about animals.
 
 [00:41:55] Caller 8 (Lisa):  
-Oh, I believe so, and I also think it depends very much on the sensitivity of the owner of the animal to the animal. There are people all the time who lose their animals and don't necessarily say they feel their presence afterwards. Sure. I think each of us has a certain sensitivity to our animals, and you said several times on the air that you are very much a cat lover. And we were very attached to our dog, and I think that just the that attachment somehow. Well, I'll give you an example. I would go to the grocery store several times, and if I had nothing for the dog, he wouldn't be on the deck waiting for me at the door. But that dog instinctively would know when I would come home from the grocery store, and I had bones or treats for him. He would be standing at my glass door waiting.
+Oh, I believe so, and I also think it depends very much on the sensitivity of the owner of the animal to the animal. There are people all the time who lose their animals and don't necessarily say they feel their presence afterwards. Sure. I think each of us has a certain sensitivity to our animals, and you said several times on the air that you are very much a cat lover. And we were very attached to our dog, and I think that just the that attachment somehow. Well, I'll give you an example. I would go to the grocery store several times, and if I had nothing for the dog, he wouldn't be on the deck waiting for me at the door. But that dog instinctively would know when I would come home from the grocery store, and I had bones or treats for him. He would be standing at my glass door waiting for me.
 
 [00:42:44] Art Bell:  
 That's because he read your mind, dear. I've got to go. I'm at the top of the hour. Thank you so very much, and take care. Dogs know when you're coming home, and maybe they know when you've got a little treat for them and they're extra ready. That would make sense, wouldn't it?

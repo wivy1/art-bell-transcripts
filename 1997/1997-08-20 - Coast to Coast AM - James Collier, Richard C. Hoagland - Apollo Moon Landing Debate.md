@@ -151,7 +151,7 @@ They could have. They could have, and as I say, he does ramble. He doesn't get q
 Listen. If I should get a call from the Pat Robertson folks about all of this, and he would want to come on the air, and I would want to let him on the air. Would you be interested in once again being on the other side of a microphone from Pat Robertson on this issue?
 
 [00:17:42] Danuta Soderman:  
-I sure would. I'd just love to hear him on the Art Bell show. I laugh because again he would know that he's about to be challenged and challenged outside of control, and he's not comfortable there.
+I sure would. I'd just love to hear him on the Art Bell show. I laugh because again he would know that he's about to be challenged and challenged outside of his arena of control, and he's not comfortable there.
 
 [00:18:03] Art Bell:  
 You spent five years with the man. What caused a separation? Can I ask that
@@ -1423,7 +1423,7 @@ And that is one hypothesis.
 Yes.
 
 [01:37:15] Richard C. Hoagland:  
-The other hypothesis is that Alan Shepard and a lot of other NASA people, including the ones we're discussing now, the Pathfinder problem with, are desperately trying to leak information so the cavalry comes over the hill them from this thing they're caught up in, where they can't tell us what they really found.
+The other hypothesis is that Alan Shepard and a lot of other NASA people, including the ones we're discussing now, the Pathfinder problem with, are desperately trying to leak information so the cavalry comes over the hill and rescues them from this thing they're caught up in, where they can't tell us what they really found.
 
 [01:37:36] James Collier:  
 All right, let me tell you a couple things here. Then don't talk for a minute because one that article you got, Art, was by Lloyd Mallan.
@@ -2478,10 +2478,10 @@ I have a feeling we're dealing with a person with a very closed mind.
 No, sir, I'm willing to accept it. Richard, I'm willing.
 
 [02:59:08] Richard C. Hoagland:  
-Idea and facts will not dissuade him.
+He has an idea, and facts will not dissuade him from trying to sell his idea to the American people.
 
 [02:59:12] James Collier:  
-I'm trying to sell his idea to the American that anyone is out there that knows, including all the scientists listening, to send to our national show.
+No, sir, I'm saying if anyone is out there that knows, including all the scientists listening, to send to our national show.
 
 [02:59:22] Richard C. Hoagland:  
 Wouldn't it have behooved you to find one or two experts? I mean, when I come on this show and represent incredible things, I bring an enterprise colleague, I bring an expert, I introduce strange people who we've never met to have colloquies with. You have brought no evidentiary proof of any of your assertions from anyone other than you.
