@@ -941,7 +941,7 @@ Captain Kirk leaped into the wormhole and found, you know a world before World W
 Well, is it not possible though that the properties in some other dimension would be so dissimilar that we virtually could not exist in that continuum?
 
 [01:34:07] Michio Kaku:  
-Yes and no. If the wormhole connects our universe with itself, like a handle, you know, think of a donut, right, where you wind up, you know, you go back into the universe back to itself again. So you would simply go from point A to point B in the same universe, the laws of physics.
+Yes and no. If the wormhole connects our universe with itself, like a handle, you know, think of a donut, right, where you wind up, you know, you go back into the universe back to itself again. So you would simply go from point A to point B in the same universe, and laws of physics are the same.
 
 [01:34:24] Art Bell:  
 I understand. All right, stay right where you are. Hold on, we're at the bottom of the hour. We have to break here. Clock says we have to break. Sorry, Dr. Michio Kaku is my guest. I'm Art Bell from the High Desert. This is Coast to Coast AM with a hurricane approaching.
@@ -1448,7 +1448,7 @@ That kind of sounds like modified biofeedback. That absolutely,
 I know a man, Dannion Brinkley, my good friend, recovering well now, by the way, who can regulate his own pulse rate.
 
 [02:19:43] Michio Kaku:  
-And if you can regulate your own brain waves, then of course you can begin to type letters on a typewriter by thinking about it. And again, this is not science fiction; it's already been done. I've actually seen people do this. And again, people are trained by biofeedback to recognize patterns on a oscilloscope screen, like the letter A, for example, corresponds to a certain blip on the screen. You move your right hand, and A pops up. That can then be used to drive a typewriter. And then you can actually drive cars by thinking about it, helmet on, and communicate by radio and drive a car remote control. This is already being done for people who are paraplegic who have a hard time moving their body.
+And if you can regulate your own brain waves, then of course you can begin to type letters on a typewriter by thinking about it. And again, this is not science fiction; it's already been done. I've actually seen people do this. And again, people are trained by biofeedback to recognize patterns on a oscilloscope screen, like the letter A, for example, corresponds to a certain blip on the screen. You move your right hand, and A pops up. That can then be used to drive a typewriter. And then you can actually drive cars by thinking about it. You can put the helmet on and communicate by radio and drive a car remote control. This has already been done for people who are paraplegic who have a hard time moving their body.
 
 [02:20:25] Art Bell:  
 Oh, that is wonderful!

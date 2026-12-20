@@ -926,7 +926,7 @@ In the home market.
 And all right, fine.
 
 [01:45:11] Boris Said:  
-I make you this pledge that every penny that we take in will go towards the production of this tape and getting into that room one way and another in Egypt. We are working on a not-for-profit foundation, but I think it's a long time in the doing, and it's quite expensive to do. So what I'd like to do is break it up into bite size chunks. I'd like to just solicit donations from people in return for which I'm going to send them this tape.
+I make you this pledge that every penny that we take in will go towards the production of this tape and getting into that room one way or another in Egypt. We are working on a not-for-profit foundation, but I think it's a long time in the doing, and it's quite expensive to do. So what I'd like to do is break it up into bite size chunks. I'd like to just solicit donations from people in return for which I'm going to send them this tape.
 
 [01:45:36] Art Bell:  
 All right. How do they contact you?

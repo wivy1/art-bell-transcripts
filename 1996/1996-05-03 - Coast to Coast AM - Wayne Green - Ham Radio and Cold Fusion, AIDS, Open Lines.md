@@ -3132,13 +3132,13 @@ First time caller line, you're on the air with Wayne Green. Hi. Wayne Garrett. W
 Green. Like in red. Red green.
 
 [02:30:34] Art Bell:  
-What's what's on your mind, sir? Turn
+What's on your mind, sir?
 
-[02:30:35] Caller 19:  
-Off your radio.
+[02:30:35] Wayne Green:  
+Turn off your radio.
 
 [02:30:36] Art Bell:  
-Yeah, turn off. Oh,
+Yeah, turn off your radio.
 
 [02:30:38] Caller 19:  
 We have to turn off radio.
