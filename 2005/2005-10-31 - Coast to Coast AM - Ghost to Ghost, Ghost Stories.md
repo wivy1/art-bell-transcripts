@@ -1939,7 +1939,7 @@ Wow!
 And I then the hair just stood up on my neck, and I said, "We've got to get out of here." I was just freaked out, so we crawled back out, and we were afraid to tell anybody because you know we went into the house, we didn't take anything, but later on, looking back at it, it was like stepping into a different time.
 
 [01:51:30] Art Bell:  
-You know, I sometimes wonder there are a lot of people in this world that just go missing. I mean, they're just never heard from again; no bodies ever found. You know, they just go missing. There are many, many, many cases like that, and you've got to wonder if occasionally somebody like yourself has an experience like you had, except doesn't come back.
+You know, I sometimes wonder there are a lot of people in this world that just go missing. I mean, they're just never heard from again. Nobody's ever found. You know, they just go missing. There are many, many, many cases like that, and you've got to wonder if occasionally somebody like yourself has an experience like you had, except doesn't come back.
 
 [01:51:57] Caller 22 (Linda):  
 Well, in kind of analyzing this, looking back on it, my father was in the-he was an army airman, and he helped work on the timing device that dropped the atomic bomb.

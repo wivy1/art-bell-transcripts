@@ -1306,10 +1306,16 @@ East of the Rockies, you're on the air.
 Oh yes, Art.
 
 [01:17:07] Art Bell:  
-Turn your radio off, please. Yes, Art. There you go. Yes. Yeah,
+Turn your radio off, please.
 
-[01:17:11] Caller 16:  
-I'm calling from WGNS country.
+[01:17:08] Caller 16:  
+Yes, Art.
+
+[01:17:09] Art Bell:  
+There you go.
+
+[01:17:10] Caller 16:  
+Yes. Yeah, I'm calling from WGNS country.
 
 [01:17:13] Art Bell:  
 Where?

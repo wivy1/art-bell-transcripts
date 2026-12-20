@@ -688,7 +688,7 @@ That's right.
 It runs all the way up South America. It runs right up the west coast of America, on up through Alaska, over to Japan, and on around. Now you're talking about I don't know, maybe an eighth of the world's population, maybe more. So you can't just blow right by that. Don't live where the problem is. I mean, there's a lot of people.
 
 [00:53:53] Richard C. Hoagland:  
-Yeah, the problem is that if you live where the problem is and it gets too severe, you're not going to be living. In other words, it is a self-correcting problem. It's like living on a river delta, or living in an arroyo. You're in the mountains. You put your tent in the arroyo. You're not going to have a tent if you don't not careful. You're not going to have yourself.
+Yeah, the problem is that if you live where the problem is and it gets too severe, you're not going to be living. In other words, it is a self-correcting problem. It's like living on a river delta, or living in an arroyo. You're in the mountains. You put your tent in the arroyo. You're not going to have a tent. If you're not careful, you're not going to have yourself.
 
 [00:54:12] Art Bell:  
 Well, but I would imagine that your hyperdimensional physics model offers answers that don't require everybody moving away from these areas.

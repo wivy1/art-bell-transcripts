@@ -794,7 +794,7 @@ Well, it's my way of saying, hey guys, save, you know, here don't have you can g
 Signed.
 
 [02:16:54] Dannion Brinkley:  
-I hate to say that I don't not hate to say but the people who are around me who help package these books are not they're hospice volunteers and hospice patients, and you know we help each other and we sit around and it gives me a way to bring them all to my home or I go over to where they are. They have somebody around them talking to them and spending hours and not alone, and they talk about it and we all read your mail and we think about what you say to us and we put a lot of love in those books and I sign them
+I hate to say that. I don't not hate to say, but the people who are around me who help package these books are not... They're hospice volunteers and hospice patients, and you know we help each other and we sit around and it gives me a way to bring them all to my home or I go over to where they are. They have somebody around them talking to them and spending hours and not alone, and they talk about it and we all read your mail and we think about what you say to us and we put a lot of love in those books and I sign them
 
 [02:17:27] Art Bell:  
 And what's it? What may I? Dannion. Dannion. What's the address?

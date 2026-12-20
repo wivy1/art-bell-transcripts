@@ -1696,7 +1696,7 @@ And a Christian, and I think you guys are right on, and I appreciate that. I was
 Good question.
 
 [02:30:42] John Lash:  
-The nature of the Archons, as far as I can tell, I can't give you a specific textual reference here. But what I would infer from the specifics I find is that they are cone-like beings, and because they are inorganic, they would have a much longer lifespan than we have.
+The nature of the Archons, as far as I can tell, I can't give you a specific textual reference here. But what I would infer from the specifics I find is that they are clone-like beings, and because they are inorganic, they would have a much longer lifespan than we have.
 
 [02:31:05] Art Bell:  
 Potentially, forever?

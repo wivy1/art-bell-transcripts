@@ -298,10 +298,10 @@ Just staring in the mirror. You know, sometimes you do that when you're high. An
 Well, you know, everybody out there knows that marijuana is a mild hallucinogen.
 
 [00:35:11] Caller 5 (Eric):  
-Yeah.
+Yeah, I've never seen anything like that before.
 
-[00:35:11] Art Bell:  
-So I know, but you're telling that story that way, adding adding the fact that you smoked pot first.
+[00:35:14] Art Bell:  
+I know, but you're telling that story that way, adding adding the fact that you smoked pot first.
 
 [00:35:17] Caller 5 (Eric):  
 Well, I wasn't going to lie and just say it wasn't.
@@ -907,7 +907,13 @@ Sure will, and I encourage everyone to try because I mean it. It's really incred
 Oh, you're you're. Listen, you're probably dead right on. you do at that moment have a connection with infinity, and maybe that opens a door to all kinds of things, and maybe that it not only explains the mirrors, but it becomes intensified or magnified, doing the kind of thing you're talking about.
 
 [01:10:24] Caller 9 (Mike):  
-After we started doing this, me and a couple of my buddies, we started seeing UFOs. We started filming UFOs. Oh yes, it opens you up to a lot of weird stuff. So if you want to get opened up and experience the weirdness that you can in this lifetime, I mean, do it up because I it definitely brings about.
+After we started doing this, me and a couple of my buddies, we started seeing UFOs. We started filming UFOs.
+
+[01:10:30] Art Bell:  
+What? What? Really?
+
+[01:10:31] Caller 9 (Mike):  
+Oh yes, it opens you up to a lot of weird stuff. So if you want to get opened up and experience the weirdness that you can in this lifetime, I mean, do it up because I it definitely brings about.
 
 [01:10:44] Art Bell:  
 How long have you been doing this?

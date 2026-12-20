@@ -777,7 +777,7 @@ Then they give information about the past. Of course, you know, Soviet cosmonaut
 That's quite an allegation. However, you know, Paul, we went to the moon. We walked on the moon. I maintain we did do it. There are some who say we didn't. I'm not one of them. I think we did. But it's as though after that, we, for some reason, decided that's it. You know. We'll put up communication satellites. We'll put up perhaps a space station orbiting our own planet. But that's it, baby. We're not doing anything else. And it's almost like something stopped us.
 
 [01:33:58] Paul Stonehill:  
-And you aren't, but we keep on coming to Mars. And we have a chapter in the book of the Phobos missions.
+And you know, Art, but we keep on coming to Mars. And we have a chapter in the book of the Phobos missions.
 
 [01:34:08] Art Bell:  
 Yes.

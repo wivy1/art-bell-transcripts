@@ -153,7 +153,7 @@ Absolutely. You know, that's a that's an often missed point. I think in the in t
 Is there any turning back or covering up now for the president, or is it inevitable that perhaps shortly into the second term, as you predicted, all of this is going to come tumbling down?
 
 [00:30:21] Roger Morris:  
-Well, I don't think there's any way to stop this. I think she has she has to face legal accountability for what she did as a Rose lawyer, what she said in the White House as first lady, trying to evade and in many respects, I think, falsified his record. She is looking at serious legal charges, and I think inevitably he will too. We're only talking about Whitewater and and improprieties with a savings and loan. We're talking about shady campaign contributions, as this latest trial will show. We're talking about vote fraud. We're talking about potential bribery and corruption issues that go far beyond anything we've been talking about
+Well, I don't think there's any way to stop this. I think she has she has to face legal accountability for what she did as a Rose lawyer, what she said in the White House as first lady, trying to evade and in many respects, I think, falsified his record. She is looking at serious legal charges, and I think inevitably he will too. We're not only talking about Whitewater and and improprieties with a savings and loan. We're talking about shady campaign contributions, as this latest trial will show. We're talking about vote fraud. We're talking about potential bribery and corruption issues that go far beyond anything we've been talking about
 
 [00:31:04] Art Bell:  
 So far. Remarkable. What about Mr. Clinton's very early life? He had a very troubled family life, didn't he? And and does that tell us why he acts the way he does today?
@@ -1089,13 +1089,7 @@ Oh really?
 And I certainly don't mind those sort of things.
 
 [01:45:44] Art Bell:  
-What
-
-[01:45:44] Caller 17:  
-What
-
-[01:45:44] Art Bell:  
-Is it that you didn't like about it?
+What is it that you didn't like about it?
 
 [01:45:48] Caller 17:  
 Well, it it opens like the build up is good,

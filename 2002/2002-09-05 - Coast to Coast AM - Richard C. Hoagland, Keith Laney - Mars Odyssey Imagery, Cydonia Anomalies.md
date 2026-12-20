@@ -1364,7 +1364,7 @@ Oh gosh, probably slightly over a year.
 Slightly over a year then in the employ of NASA.
 
 [00:53:40] Keith Laney:  
-Oh now now see now give me here I volunteered for this. I didn't nobody pays me anything. I don't get a paycheck with any kind of NASA symbol on it.
+Oh now now see now give me here I volunteered for this. I didn't... Nobody pays me anything. I don't get a paycheck with any kind of NASA symbol on it.
 
 [00:53:47] Art Bell:  
 All right, so you are not an official NASA employee.

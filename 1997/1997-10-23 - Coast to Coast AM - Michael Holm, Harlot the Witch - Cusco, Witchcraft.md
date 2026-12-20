@@ -614,10 +614,10 @@ To talk with Art Bell on Coast to Coast AM from outside the U.S., first dial you
 And once again here I am. My guest is Patsy, otherwise known as Harlot. She wasn't going to give her name, and suddenly at the last moment she's decided. I guess, the hell with it. She's going to use her name. This is going to be very interesting, and I'm going to tread fairly cautiously here. And I said going into the break that it was kind of like interviewing a female version of Charlie Manson. Charlie Manson, I recall seeing interviewed in jail, and I thought Charlie Manson was the antithesis of evil, and virtually said so in the interview. And you could feel it. You could just feel it when you listened to Charlie Manson. And as I listen to Harlot or Patsy, I feel the same thing, don't you? And for some reason, I want to try to understand it if I can. We'll see. All right, Harlot, welcome back.
 
 [01:02:27] Harlot the Witch:  
-Thank you, Harlot.
+Thank you.
 
 [01:02:28] Art Bell:  
-Have you ever seen Charlie Manson?
+Harlot, have you ever seen Charlie Manson?
 
 [01:02:32] Harlot the Witch:  
 Oh, Art, I respect Charles Manson as about as much as I can go right now and pick him up and throw him through a wall. What we are prepared to do is going to make Charles Manson look like a Sunday school revival teacher.

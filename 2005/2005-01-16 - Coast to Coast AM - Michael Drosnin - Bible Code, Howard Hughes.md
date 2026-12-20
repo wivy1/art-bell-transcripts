@@ -836,13 +836,7 @@ They decided that they did not want to find the truth about themselves. The CIA,
 So, do you name these people?
 
 [01:36:06] Michael Drosnin:  
-I could, but I won't.
-
-[01:36:07] Art Bell:  
-All right. All right.
-
-[01:36:09] Michael Drosnin:  
-Because my arrangement, in the end, when I did track down the burglars, was very simple. I told them I was going to write a book. It was either going to be a book about the break-in and about them, or it was going to be a book about Howard Hughes. But if it was going to be a book about Howard, then I needed those secret papers.
+I could, but I won't, because my arrangement, in the end, when I did track down the burglars, was very simple. I told them I was going to write a book. It was either going to be a book about the break-in and about them, or it was going to be a book about Howard Hughes. But if it was going to be a book about Howard, then I needed those secret papers.
 
 [01:36:35] Art Bell:  
 Right. Here's something I don't get, though, Michael. These giant powers that we just talked about-the presidency, the CIA, all the rest of them. How could they be comfortable not reaching out and touching those burglars? Because they could not know the intent of the burglars with regard to the information they held. So, how could they simply dismiss the investigation and rely on the good intentions of the burglars, who now had information that could ruin their lives?
@@ -1280,13 +1274,7 @@ Or else he would have owned an entire network.
 That's madness. That is madness.
 
 [02:01:03] Michael Drosnin:  
-His goal in buying the network.
-
-[02:01:06] Art Bell:  
-What I wanted to know.
-
-[02:01:07] Michael Drosnin:  
-Was purely again his viewing pleasure. You have to understand that his whole life-
+His goal in buying the network was purely, again, his viewing pleasure. You have to understand that his whole life-
 
 [02:01:13] Art Bell:  
 You've got to be kidding-
@@ -1412,13 +1400,7 @@ The Mormon commented to me, "It isn't good for man to be able to do anything he 
 Yep.
 
 [02:05:56] Michael Drosnin:  
-Very interesting. In a sense, people have asked me, "What's the Rosebud?" Because they think of Citizen Kane. What's the secret of Howard Hughes? Why did he go crazy? And -
-
-[02:06:13] Art Bell:  
-Is that the answer?
-
-[02:06:14] Michael Drosnin:  
-There is no one answer. You don't get that crazy for a single reason, okay? But to the extent you can give an answer, that is it. It isn't good for a man to be able to do anything he wants to.
+Very interesting. In a sense, people have asked me, "What's the Rosebud?" Because they think of Citizen Kane. What's the secret of Howard Hughes? Why did he go crazy? And there is no one answer. You don't get that crazy for a single reason, okay? But to the extent you can give an answer, that is it. It isn't good for a man to be able to do anything he wants to.
 
 [02:06:29] Art Bell:  
 A life without limitation at all.

@@ -2582,13 +2582,7 @@ Okay, and the second question is for Peter Ward. If based upon yesterday talking
 This isn't a good question for Peter Ward.
 
 [02:51:24] Peter Ward:  
-I didn't listen to the show.
-
-[02:51:26] Art Bell:  
-Yeah, there you are.
-
-[02:51:27] Peter Ward:  
-I don't quite know what you're referring to.
+I didn't listen to the show. I don't quite know what you're referring to.
 
 [02:51:29] Art Bell:  
 It was about Gnostic knowledge, ancient knowledge, and totally unfair to voice that off. That's not me. Sorry. Yeah, I understand. West of the Rockies, you're on the air with Peter Ward. Good morning.

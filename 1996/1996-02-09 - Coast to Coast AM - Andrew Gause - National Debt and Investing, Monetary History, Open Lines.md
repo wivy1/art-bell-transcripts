@@ -1926,13 +1926,7 @@ A very little amount of difference. There is a small margin there when you buy p
 Sure.
 
 [02:04:28] Art Bell:  
-Now, when you go into the uncirculated realms, then you begin to acquire numismatic collectible value. Then you're into, you know, a riskier venture. You're paying more money for it,
-
-[02:04:43] Caller 22 (Tim):  
-And
-
-[02:04:44] Art Bell:  
-You're hoping, with good reason, by the way, that it will increase in value. So there's two ways to buy gold. One is to speculate that the coins are going to be worth a lot more.
+Now, when you go into the uncirculated realms, then you begin to acquire numismatic collectible value. Then you're into, you know, a riskier venture. You're paying more money for it, and you're hoping, with good reason, by the way, that it will increase in value. So there's two ways to buy gold. One is to speculate that the coins are going to be worth a lot more.
 
 [02:04:56] Caller 22 (Tim):  
 Sure.
@@ -3083,13 +3077,7 @@ Huh.
 God was talking to you. God said, "Look, guy, go ahead, ask your questions." What would you ask God?
 
 [02:58:48] Caller 39 (Steve):  
-What
-
-[02:58:49] Art Bell:  
-Would
-
-[02:58:49] Caller 39 (Steve):  
-I ask God?
+What would I ask God?
 
 [02:58:49] Art Bell:  
 That's right.

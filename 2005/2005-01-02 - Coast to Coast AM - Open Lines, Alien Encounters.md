@@ -68,13 +68,7 @@ I was. I was walking around. I was- I actually went outside and I was walking ar
 I don't know. What do you? All right. What do you think the intent was of what was done to you? What? Why? Any idea? Guess.
 
 [00:14:40] Caller 1 (Mary):  
-Well, what I understand is that I could tell he - I'll just call it a he - had never experienced the human physical body before. He seemed somewhat maybe more dimensional. Maybe that's why he hadn't. He just seemed so amazed with-
-
-[00:15:04] Art Bell:  
-So at the time-
-
-[00:15:05] Caller 1 (Mary):  
-Petting the dog and petting the cat.
+Well, what I understand is that I could tell he - I'll just call it a he - had never experienced the human physical body before. He seemed somewhat maybe more dimensional. Maybe that's why he hadn't. He just seemed so amazed with petting the dog and petting the cat.
 
 [00:15:07] Art Bell:  
 Got it. At the time that he was in you, so to speak, or meshed with you, not only was he detecting you, but you were detecting his feelings as well.

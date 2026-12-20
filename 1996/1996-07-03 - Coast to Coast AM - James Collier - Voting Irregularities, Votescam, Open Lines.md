@@ -1858,16 +1858,10 @@ Right. Or they're on a back street in Downey, California. The the the anyway, Ja
 All right, all right, ma'am. Thank you. I I don't know how to react to what I'm hearing. It's disturbing. It's upsetting. I hope to hell it's not true, and I hope a bunch of people go out and follow the election process this next election. And I suspect they will. West of the Rockies, you're on the air with James Collier. Hi.
 
 [01:33:30] Caller 15:  
-Yeah, I'm calling from the Monterey Peninsula. I heard that the state of Nevada has passed or is passing a law that you can't bring cameras in because it will intimidate the workers. What do you know about that? I
+Yeah, I'm calling from the Monterey Peninsula. I heard that the state of Nevada has passed or is passing a law that you can't bring cameras in because it will intimidate the workers. What do you know about that?
 
 [01:33:40] James Collier:  
-Don't know anything about
-
-[01:33:41] Caller 15:  
-It.
-
-[01:33:42] James Collier:  
-The guy who would know is the guy named Tom, and I guess he doesn't want me to give him his last name, but everybody goes to him there.
+I don't know anything about it. The guy who would know is the guy named Tom, and I guess he doesn't want me to give him his last name, but everybody goes to him there.
 
 [01:33:48] Caller 15:  
 I have a question about here. We had a primary. There was a Republican running against another Republican. The guy was furious because he knew he he should win, Yet his opponent was consistently ahead because the station that was doing the live coverage was using the Secretary of State's office in Sacramento, where you know the main print. All the stuff was supposed to go up there, but nothing was happening. I called the local register. I found that the guy was winning two to one. He was relieved, of course, but what was going on there

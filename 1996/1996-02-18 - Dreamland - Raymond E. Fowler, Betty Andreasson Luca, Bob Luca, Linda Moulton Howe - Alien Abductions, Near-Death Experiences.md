@@ -567,10 +567,10 @@ Well, one of the things I think with our whole society in particular is people o
 On balance, as you two look at humankind's progression or deterioration, depending on how you look at it, are we beginning to correct the path we're on, or do you think? And I've used this metaphor so many times that like the airplane that's halfway across the Atlantic, it goes past the point of no return. Do you think the little red light in the cockpit that says point of no return has already come on?
 
 [01:11:53] Bob Luca:  
-Well, me and Betty, I think differ on this. I, mankind as a whole, I don't think I don't think that we're going to make it. I think small numbers will. But I really don't. As mankind as a whole, no. I think that we're too greedy. So the little, the little, the
+Well, me and Betty, I think differ on this. I, mankind as a whole, I don't think I don't think that we're going to make it. I think small numbers will. But I really don't. As mankind as a whole, no. I think that we're too greedy.
 
 [01:12:08] Art Bell:  
-Little red light's on.
+So the little red light's on.
 
 [01:12:09] Bob Luca:  
 Mm-hmm.

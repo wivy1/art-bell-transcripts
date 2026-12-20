@@ -133,7 +133,7 @@ All right, Linda Moulton Howe, our guest for the full Dreamland program this wee
 Two FM.
 
 [00:20:27] Ross Mitchell (recording):  
-From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll-free at 1-800-618-8255, 1-800-618-TALK. First-time callers, area code 702-727-1202, 727-1222, or the wildcard line at area code 702-727-1295, 727-1295, in the 702 area code. Now again, here's Art Bell.
+From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll-free at 1-800-618-8255, 1-800-618-TALK. First-time callers, area code 702-727-1222, 727-1222, or the wildcard line at area code 702-727-1295, 727-1295, in the 702 area code. Now again, here's Art Bell.
 
 [00:21:14] Art Bell:  
 Now again, here I am. Linda Moulton Howe. Linda Moulton Howe is my guest, and we're going to get back to her and some phone calls following her report in just a moment. Linda?

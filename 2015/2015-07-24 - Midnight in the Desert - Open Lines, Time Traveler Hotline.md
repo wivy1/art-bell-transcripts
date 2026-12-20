@@ -1782,7 +1782,7 @@ Sounds like a very very. Yeah, we're having a little problem here. It sounds lik
 My time is almost up. The portal is opening again, and I have to go through, or I'll be stuck here.
 
 [01:37:28] Art Bell:  
-All right. Well, you don't want that. Thank you very much for the call. Can you imagine a future, can you, where the world has become so dangerous in some way, or the planetary alignments have become, as he suggested, so close that we have to go underground? That's not a future I would look forward to at all. Okay. If you're outside the country, MITD55, and that means outside North America. Okay, outside North America only. MITD55. Scott on Skype. You're on midnight. Hello, Scott. Going once for Scott. Gee, you tried so hard to get through. I really hate to see not people not make it. Let's try Ray. Hello, Ray on Skype. You're on the air.
+All right. Well, you don't want that. Thank you very much for the call. Can you imagine a future, can you, where the world has become so dangerous in some way, or the planetary alignments have become, as he suggested, so close that we have to go underground? That's not a future I would look forward to at all. Okay. If you're outside the country, MITD55, and that means outside North America. Okay, outside North America only. MITD55. Scott on Skype. You're on midnight. Hello, Scott. Going once for Scott. Gee, you tried so hard to get through. I really hate to see people not make it. Let's try Ray. Hello, Ray on Skype. You're on the air.
 
 [01:38:27] Caller 17 (Ray):  
 Hey, Art, it's a pleasure to finally talk to you.
@@ -2274,7 +2274,7 @@ I want to know what's going on with Madman Marcum.
 Okay. Here's the deal. Madman is still around, alive. That is to say, I actually called him, probably now a month ago, and he is preparing a warehouse for a gigantic time machine. And so he's going to have a lot more power, a lot more voltage, and he's probably going to kill himself. To be honest with you, but that and so that's all I know. I'm free to call him, you know, pick a night, and I probably will call him and find out what's going on.
 
 [02:04:59] Caller 23 (Brandon):  
-Awesome. Is he? Did he do jail time?
+Awesome. Didn't he do jail time?
 
 [02:05:03] Art Bell:  
 Well, he did. I forget. Did he do jail time? I think he might have done a little. And of course, I talked to his arresting officer, so the whole story was absolutely true. Yeah, he had a pretty serious brush with the law.

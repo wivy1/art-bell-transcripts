@@ -710,10 +710,10 @@ How many details other than the name did you have about your supposed earlier li
 That's pretty much it. Just name and and area where I was supposed to live.
 
 [00:58:36] Art Bell:  
-And and when the years
+And when, the years that you lived?
 
-[00:58:37] Walter Semkiw:  
-That you lived. It was in colonial America, just before the American Revolution.
+[00:58:39] Walter Semkiw:  
+It was in colonial America, just before the American Revolution.
 
 [00:58:44] Art Bell:  
 Okay.
@@ -831,10 +831,8 @@ Well, then, Doctor, here's what I would ask: Why are the people then of these va
 [01:11:53] Walter Semkiw:  
 Yeah. Well, that's a very good question, and you know, it really goes to the whole issue of spiritual evolution of a person, and and I kind of explained this in the book, which is called Astrology for Regular People. But the way that I see it is, we all come into Earth lives to learn and grow, and essentially to become more powerful. And the the first step is to develop a strong ego. And and when we first come into life, we don't have a strong ego. When we first start our cycles on Earth, we don't have a strong ego. We have to build it. And then after, it's only after we have a really strong ego and sense of identity that we can start questioning who we really are. That's when people in the beginning, when people are building egos, they focus on what makes them unique. They buy expensive cars or whatever, and they think I am this car. You know, what establishes my identity is the things I own.
 
-Well, that's because
-
-[01:13:08] Art Bell:  
-We all watch television and we see the guy with the cool car gets the cool girl.
+[01:13:07] Art Bell:  
+Well, that's because we all watch television and we see the guy with the cool car gets the cool girl.
 
 [01:13:12] Walter Semkiw:  
 Right, but that's that's what I would say is in the first half of evolution. And in the same way, we identify with our ethnic background or our religious background. We identify with these what makes us separate. And in the book, I use this analogy that you can look at at all of life as a big web, and this is actually an old Hindu concept, but Christ also talks about it. And you can think of all of existence as made up of a big web, and all the knots that make up the web or the net are individual people. But each person is interconnected in this web by all the the cords of the web. Well, in the beginning, when we're just trying to form our egos, it's like we're trying to develop a stronger or bigger knot. You know, the the crosslink between the cords, and and thinking about the whole web is too confusing, and that's when people kind of focus on separateness. You know, how am I different and how am I better than other people?

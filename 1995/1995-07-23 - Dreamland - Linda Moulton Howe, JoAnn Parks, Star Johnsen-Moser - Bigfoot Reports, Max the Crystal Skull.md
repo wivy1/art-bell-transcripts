@@ -907,10 +907,10 @@ Yes.
 Have you ever considered the fact that if you knew what's the face that matches the skull, whether it was a model or whether it was the original person or being who owned the skull, so to speak? Mm-hmm. If you knew what that face looked like.
 
 [00:58:48] Art Bell:  
-You mean was it a self-portrait? Was it a
+You mean was it a self-portrait?
 
 [00:58:50] Caller 10 (Edward):  
-Self-portrait or was it a portrait of an ideal type of the type of person who the craftsman that crafted the skull?
+Was it a self-portrait or was it a portrait of an ideal type of the type of person who the craftsman that crafted the skull?
 
 [00:59:00] Art Bell:  
 Or are the ancient skulls the thirteen of them in the world not terrestrial in origin at all?

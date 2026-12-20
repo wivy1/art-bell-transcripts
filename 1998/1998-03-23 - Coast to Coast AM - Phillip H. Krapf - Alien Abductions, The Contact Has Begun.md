@@ -1115,7 +1115,7 @@ And I think I get the picture. Phillip, hold on. We're at the top of the hour. W
 Okay.
 
 [01:21:11] Art Bell:  
-Hey, Art. Phillip stated that he never read anything on UFOs and so forth because he had no interest in the subject and still hasn't read much because there is so much out there and he doesn't know who is truthful or not. Now he mentions that when he was standing next to the table talking to the alien, he states that from all he read and had heard, he assumed he was there to be examined. Is this not inconsistent with his story?
+"Hey, Art. Phillip stated that he never read anything on UFOs and so forth because he had no interest in the subject and still hasn't read much because there is so much out there and he doesn't know who is truthful or not. Now he mentions that when he was standing next to the table talking to the alien, he states that from all he read and had heard, he assumed he was there to be examined. Is this not inconsistent with his story?"
 
 [01:21:42] Phillip H. Krapf:  
 Is that a question to me?

@@ -192,13 +192,7 @@ Well, what do you mean, you people?
 I think I take objection to that. Take that back. How about our friendly neighbors, the Americans, or something like that, instead of you people?
 
 [00:20:21] Caller 4 (Andy):  
-Well, if you have a three-day supply of food -
-
-[00:20:26] Art Bell:  
-Yes.
-
-[00:20:26] Caller 4 (Andy):  
-Here's the key word: humans are omnivorous, so there is no three-day supply of food.
+Well, if you have a three-day supply of food, here's the key word: humans are omnivorous, so there is no three-day supply of food.
 
 [00:20:33] Art Bell:  
 That was three words. That was three words. So see, you can't even get your number of words straight. What do you know about our supply of food here in the states? God, one day a catapult. All right, everybody, hold tight. We're at the bottom of the hour, and you're listening to Coast to Coast AM from the High Desert. I'm Art Bell.
@@ -713,11 +707,8 @@ Yes, they are. And in fact, not to plug my event too much, but we're actually sp
 [00:58:38] Art Bell:  
 And and for how long then are you protected with regard to the use of that specific technology?
 
-[00:58:44] Unknown Speaker 1:  
-Well,
-
-[00:58:45] Charles Ostman:  
-Now this is patent law, and I don't want to claim to be an expert in patent law. I have certainly done my share of reading patents, but but I you know you can file a provisional patent, which lasts for a year, I believe, as a kind of a placeholder, and then you actually file which a regular patent. And I think the statute limitations. Oh gosh, I'm going to get this wrong probably. Some are seven years and some are 15 years, and I forget which the difference is.
+[00:58:44] Charles Ostman:  
+Well, no, this is patent law, and I don't want to claim to be an expert in patent law, although I've certainly done my share of reading patents, but but I you know you can file a provisional patent, which lasts for a year, I believe, as a kind of a placeholder, and then you actually file which a regular patent. And I think the statute limitations. Oh gosh, I'm going to get this wrong probably. Some are seven years and some are 15 years, and I forget which the difference is.
 
 [00:59:06] Art Bell:  
 You know, there are those saying that as desperate as the world's energy situation is, these patents ought not be allowed. That all of this should be given to the world free of charge.

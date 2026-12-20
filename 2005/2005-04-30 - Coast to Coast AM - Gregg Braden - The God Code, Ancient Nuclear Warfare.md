@@ -1265,13 +1265,7 @@ The book was released just a year ago. It's only been out a year. It went paperb
 Well, a year ago is plenty of time for there to have been reaction,
 
 [01:48:45] Gregg Braden:  
-And there has been the academic circles. We've had very little controversy regarding the message itself. The controversy has been
-
-[01:48:55] Art Bell:  
-Over the methodology,
-
-[01:48:56] Gregg Braden:  
-How it got there, who put it there, and what does it mean.
+And there has been the academic circles. We've had very little controversy regarding the message itself. The controversy has been how it got there, who put it there, and what does it mean?
 
 [01:48:59] Art Bell:  
 What about controversy with regard to the methodology?

@@ -1830,7 +1830,7 @@ You ready?
 Mm-hmm.
 
 [02:10:17] Art Bell:  
-Hey, Art, I'll guarantee your guest this much: if something does come from the sky in July and calls itself the King of Terror, I'll do my damn level best to blow it to hell and back and send it right back where it came from. I'll bet if you take a poll, I'm not alone.
+"Hey, Art, I'll guarantee your guest this much: if something does come from the sky in July and calls itself the King of Terror, I'll do my damn level best to blow it to hell and back and send it right back where it came from. I'll bet if you take a poll, I'm not alone."
 
 [02:10:34] William Henry:  
 I share that sentiment. Leave us the hell alone. You know why can't we develop as our own species at our own time at our own pace?

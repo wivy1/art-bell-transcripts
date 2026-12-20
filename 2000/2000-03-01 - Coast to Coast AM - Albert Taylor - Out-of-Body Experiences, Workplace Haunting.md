@@ -1986,10 +1986,10 @@ Because when you die, what happens is the first thing you have, and you don't us
 Yeah, that's some hell for you.
 
 [02:11:12] Albert Taylor:  
-Yeah. Oh, tell me about it. Now, can you imagine Hitler's panoramic past life review, or Jeffrey Dahmer, or something like that? No. To me, that would be hell, because I don't know. Since there's no time, I don't know what the duration of experiencing that that level of you know of hostility and violence and. Well, you don't
+Yeah. Oh, tell me about it. Now, can you imagine Hitler's panoramic past life review, or Jeffrey Dahmer, or something like that? No. To me, that would be hell, because I don't know. Since there's no time, I don't know what the duration of experiencing that that level of you know of hostility and violence and...
 
 [02:11:31] Art Bell:  
-Honestly believe Dahmer sprouted wings, do you?
+Well, you don't honestly believe Dahmer sprouted wings, do you?
 
 [02:11:33] Albert Taylor:  
 No, I don't think so. But I would hope not. That's not how you get them.
@@ -2016,10 +2016,10 @@ Yeah, like Robert Monroe talked about in his book, where people were obsessed wi
 I just I have this feeling that we're fooling with words. I mean, a very low or even ultra low vibrational level. Well, what do we think is going on at this extremely low vibrational level?
 
 [02:12:22] Albert Taylor:  
-Well, let's say it's like that's where the kindergartners are. That's where the the repeaters or the young souls reside until they realize what Earth life is really for and that Earth life is really a school and Earth life is here to help the individual to evolve and become self-aware. And when you you get closer to that kind of thing, like waking up spiritually, then it definitely dictates your behavior, and you can increase your vibrational rate at higher to higher levels, even beyond the astral plane. So that's kind of what we're talking about. That we're not talking about some place for eternal damnation. That's and and another thing is is you know through these experiences, I truly believe in reincarnation for a lot of reasons, and it's very difficult to believe in reincarnation and hell at the same time. So there would
+Well, let's say it's like that's where the kindergartners are. That's where the the repeaters or the young souls reside until they realize what Earth life is really for and that Earth life is really a school and Earth life is here to help the individual to evolve and become self-aware. And when you you get closer to that kind of thing, like waking up spiritually, then it definitely dictates your behavior, and you can increase your vibrational rate at higher to higher levels, even beyond the astral plane. So that's kind of what we're talking about. That we're not talking about some place for eternal damnation. That's and and another thing is is you know through these experiences, I truly believe in reincarnation for a lot of reasons, and it's very difficult to believe in reincarnation and hell at the same time.
 
 [02:13:16] Art Bell:  
-Be no such thing then as a as an eternal low vibration location.
+So there would be no such thing then as an eternal low vibration location?
 
 [02:13:23] Albert Taylor:  
 Not if you believe in reincarnation. I mean, that's a place to to maybe regroup and and reassess your your your recent experience here on Earth, but it's not it's not a home, and it's you're coming back to because the goal here is what is the meaning of life? Is that we come here to evolve in one way or another? That never changes. So just because the body dies doesn't mean that that mission is over, and wherever you got, that's where you're stuck at.

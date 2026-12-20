@@ -1613,7 +1613,7 @@ Nevada, yes. Coming through very clear tonight. I have a question and then a com
 All right, but that question assumes that we disturb the moon by what we're going to do. I think Chip would probably argue we're not going to, right, Chip?
 
 [02:08:01] Charles Proser:  
-Right. There's, you know, the moon is as big as North and South America combined. You know, we can certainly inhabit it without. You know, we're not going to change the weight of it. We're not going to. It has no magnetosphere anyway because it's all light material. It has no iron core. There's nothing unless we. You know, we're just as likely to ruin this planet. We're more likely to ruin this planet than the moon because when we get there, we'll have to be very careful. We'll have to recycle everything. It's not like here where we can pollute everything and let our grandchildren worry about it. When we go to the moon, everything will have to be in balance. Got it. Recycle everything.
+Right. There's, you know, the moon is as big as North and South America combined. You know, we can certainly inhabit it without. You know, we're not going to change the weight of it. We're not going to. It has no magnetosphere anyway because it's all light material. It has no iron core. There's nothing unless we. You know, we're just as likely to ruin this planet. We're more likely to ruin this planet than the moon because when we get there, we'll have to be very careful. We'll have to recycle everything. It's not like here where we can pollute everything and let our grandchildren worry about it. When we go to the moon, everything will have to be in balance. We'll have to recycle everything.
 
 [02:08:48] Art Bell:  
 All right, and your comment.

@@ -2345,7 +2345,13 @@ Hello?
 Yes, hello.
 
 [03:11:29] Caller 19 (Brown):  
-Yeah. Brown is the name. Or I was in one. Had one question I wanted to ask, and I'm going to hang up, and I want to see who's going to answer it. You're not the only person here. Bonnet Carré Spillway, that was built above New Orleans to take care of the Mississippi River in case it ever did get up like that. They could break it and let it run into the Lake Pontchartrain.
+Yeah. Brown is the name. Or I was in one. Had one question I wanted to ask, and I'm going to hang up, and I want to see who's going to answer it.
+
+[03:11:40] Art Bell:  
+I'm the only person here.
+
+[03:11:42] Caller 19 (Brown):  
+Bonnet Carré Spillway, that was built above New Orleans to take care of the Mississippi River in case it ever did get up like that. They could break it and let it run into the Lake Pontchartrain.
 
 [03:11:54] Art Bell:  
 Okay, well,

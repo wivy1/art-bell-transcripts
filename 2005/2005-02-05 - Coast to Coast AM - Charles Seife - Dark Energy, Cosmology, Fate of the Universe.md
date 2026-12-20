@@ -705,7 +705,7 @@ There are a number of actually direct consequences of dark energy that scientist
 But wait, Einstein wasn't alive when Hubble discovered that.
 
 [00:56:04] Charles Seife:  
-Yes, he was actually. He was.
+Yes, he was, actually.
 
 [00:56:05] Art Bell:  
 He was?
@@ -1947,13 +1947,7 @@ It does. It does because if things are too perfect, then you have to ask why did
 Yes, you do.
 
 [02:29:32] Charles Seife:  
-And the mechanism that many scientists have used to explain this is something called the anthropic principle. It's not entirely satisfying, but it basically says that things are the way they are. They have to. The universe can sustain life because if they weren't that way -
-
-[02:29:52] Art Bell:  
-We wouldn't be here.
-
-[02:29:52] Charles Seife:  
-We wouldn't be here to wonder about it. In the same way, like the very fact of your creation is billions and billions of one against. Just looking back to your procreation, there were a hundred million possible sperm that could reach the egg that created you.
+And the mechanism that many scientists have used to explain this is something called the anthropic principle. It's not entirely satisfying, but it basically says that things are the way they are. They have to. The universe can sustain life, because if they weren't that way, we wouldn't be here to wonder about it. In the same way, like the very fact of your creation is billions and billions of one against. Just looking back to your procreation, there were a hundred million possible sperm that could reach the egg that created you.
 
 [02:30:12] Art Bell:  
 Yes, but it was a real warrior that was me that made it.

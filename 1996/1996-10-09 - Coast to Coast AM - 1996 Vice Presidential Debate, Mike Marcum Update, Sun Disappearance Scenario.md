@@ -1799,13 +1799,7 @@ You know, but very good at what he does. But when you have him, like in this mar
 Mm-hmm.
 
 [01:59:35] Caller 24:  
-And you can get the people that are, let's say, more informative. The people that say that have guests on
-
-[01:59:42] Art Bell:  
-And
-
-[01:59:43] Caller 24:  
-Offer more of a diversity of opinion are the ones that are squeezed out of this market totally. He has a number of talk shows. He's even managed to get on TV sometime where they they like a sports talk show where they they goad each other on with real adolescent insults, and that's basically the whole show.
+And you can get the people that are, let's say, more informative. The people that say that have guests on and offer more of a diversity of opinion are the ones that are squeezed out of this market totally. He has a number of talk shows. He's even managed to get on TV sometime where they they like a sports talk show where they they goad each other on with real adolescent insults, and that's basically the whole show.
 
 [02:00:01] Art Bell:  
 Well, look, I wouldn't look, sir. Thank you, thank you for the call, but I wouldn't worry about it. KTRH has been a very loyal, very very good affiliate. The numbers there are very solid, and I wouldn't be concerned about it. We are simply a very different kind of talk show than Rush. Rush does what he does, and he does it very well. I choose a different path. It's not that I necessarily disagree with a lot of what Rush says, because I don't. The guy is brilliant; that cannot be denied. Rush is absolutely brilliant. I just choose a different path. And nighttime audiences and daytime audiences are different animals. And so I program to a nighttime audience, a different audience. And I hope that what we do in our time segment is as well received, and according to the surveys, it certainly is, as what is done during the day is received by that audience. Not everybody needs to follow in the big guy's footsteps. I don't do that. As a matter of fact, actually, I don't follow in anybody's footsteps. I prefer to create my own and do what I enjoy doing. And I wouldn't worry about KTRH. They are a superb affiliate, well respected in Houston, and have been carrying the show for a very, very long time. And it's been number one for a very, very long time. So, if it was number oneness that would get you done in, we would have been done in some time ago.
@@ -3040,13 +3034,7 @@ Well, no, I he could have come back pitching, but this is my whole feeling about
 And
 
 [03:05:11] Caller 35 (Peggy):  
-I taught for many years, and I saw this type of thing come into the teaching philosophy, that the professionals knew what was best for us. It even came across one time in a comment that, oh well, we know better than the parents do
-
-[03:05:28] Art Bell:  
-What's
-
-[03:05:30] Caller 35 (Peggy):  
-Good for their children, and that really curled me because I was both sides of the desk, both a teacher and a parent, and the parents are the primary teachers, and the whole philosophy now is, we'll take care of you, we'll give you everything that you need, and you don't have to do a single thing.
+I taught for many years, and I saw this type of thing come into the teaching philosophy, that the professionals knew what was best for us. It even came across one time in a comment that, oh well, we know better than the parents do what's good for their children, and that really curled me because I was both sides of the desk, both a teacher and a parent, and the parents are the primary teachers, and the whole philosophy now is, we'll take care of you, we'll give you everything that you need, and you don't have to do a single thing.
 
 [03:05:52] Art Bell:  
 Well,

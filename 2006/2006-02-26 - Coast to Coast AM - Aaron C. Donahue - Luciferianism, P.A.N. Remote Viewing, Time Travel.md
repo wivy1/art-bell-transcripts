@@ -857,13 +857,7 @@ You bet it is. It was the it was Lucifer that gave us remote viewing in the firs
 You know, I've taken a look at the pictures on the website, and I've got to say I'm a little unimpressed. They're kind of pixelated and hard. You know, they're hard to see.
 
 [01:08:34] Aaron C. Donahue:  
-Right. This the reason why I chose that particular demon because of its morphology. It matches identically to that of a locust-like being that's mentioned in the Book of Revelations, citing the end of our days. I say that we've destroyed our planet. That we're reaching it. We've already reached that breaking point, and we're dying. We're on a dying planet. That may be. Contact. We're troubled ecologically.
-
-[01:08:56] Art Bell:  
-It's
-
-[01:08:57] Aaron C. Donahue:  
-Over.
+Right. This the reason why I chose that particular demon because of its morphology. It matches identically to that of a locust-like being that's mentioned in the Book of Revelations, citing the end of our days. I say that we've destroyed our planet. That we're reaching it. We've already reached that breaking point, and we're dying. We're on a dying planet. We need to make contact. We're in trouble ecologically. It's over.
 
 [01:08:57] Art Bell:  
 Maybe.

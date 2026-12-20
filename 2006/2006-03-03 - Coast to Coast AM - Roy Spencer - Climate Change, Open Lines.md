@@ -80,7 +80,7 @@ Okay, well that's got to be possible, doesn't it, Doctor? In other words,
 Yeah, we all know that. And in fact, I'm probably not phrasing this well enough. He would probably object, object, and say he does have natural influences in there, and he does. What I'm saying is he thinks that the warming effect of extra carbon dioxide in the atmosphere. He thinks that that is a larger effect than I think it is on global temperatures and on global climate.
 
 [00:09:21] Art Bell:  
-Okay, but you would agree that he does believe that there aren't obviously there are natural cycles. It's all very well documented with ice cores and everything.
+Okay, but you would agree that he does believe that there are, obviously there are natural cycles. It's all very well documented with ice cores and everything.
 
 [00:09:30] Roy Spencer:  
 Yes, yeah, he believes there's natural cycles. He just thinks that this current really warm period we're in right now, let's say the warming in the last 30 years, can all be explained by mankind. And I think, in my view, until we understand all the natural cycles, we really can't say how much is due to mankind. But I'm willing to admit that you know at least I would guess probably half at least half of it is is due to mankind.

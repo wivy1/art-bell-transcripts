@@ -1628,16 +1628,10 @@ Well, he told me one time. He says- He said, ' Well, I was missing for days here
 Right.
 
 [01:46:15] Derrel Sims:  
-He says, ' Oh,' and I said, ' To us back here, it might be days.'
-
-[01:46:21] Art Bell:  
-Yeah, that's not something
-
-[01:46:21] Derrel Sims:  
-It might be 20 minutes to you.
+He says, ' Oh,' and I said, ' To us back here, it might be days. It might be 20 minutes to you.'
 
 [01:46:23] Art Bell:  
-Travis necessarily would have considered, but I'm telling you, I really carefully interviewed this man, his boss, and so forth and so on. That really happened. There is no question in my mind that really happened.
+Yeah, that's not something Travis necessarily would have considered, but I'm telling you, I really carefully interviewed this man, his boss, and so forth and so on. That really happened. There is no question in my mind that really happened.
 
 [01:46:40] Derrel Sims:  
 Very decent.
@@ -1670,13 +1664,7 @@ I am not here to make anyone believe anything. That is not my purpose. If anyone
 Well, what is your whole point in being here tonight?
 
 [01:47:38] Derrel Sims:  
-My point in being here is to -
-
-[01:47:40] Art Bell:  
-Are you alerting people?
-
-[01:47:41] Derrel Sims:  
-Show, in fact, there is, in fact, credible evidence that people can review if they choose to. If they -
+My point in being here is to show, in fact, there is, in fact, credible evidence that people can review if they choose to. If they -
 
 [01:47:49] Art Bell:  
 What I mean, Derrel, is, are you - Do you feel like you're warning people, informing, just informing people? You want them to know that what? That they are here, that they are doing something, but we don't know what?

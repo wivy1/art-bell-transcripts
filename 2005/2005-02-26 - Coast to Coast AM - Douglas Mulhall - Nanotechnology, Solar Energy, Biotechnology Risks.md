@@ -412,10 +412,10 @@ This is Dane from Southern Indiana, 1280 WGBF.
 Welcome, Dane.
 
 [00:36:38] Caller 9 (Dane):  
-Hi. That bumper music you had didn't do your so-called compound any good. That you had. I like that.
+Hi. That bumper music you had didn't do your so-called compound any good.
 
-[00:36:45] Art Bell:  
-Which bumper music?
+[00:36:43] Art Bell:  
+I like that. Which bumper music?
 
 [00:36:46] Caller 9 (Dane):  
 One of the drums and sounds like Indians inside of a compound.

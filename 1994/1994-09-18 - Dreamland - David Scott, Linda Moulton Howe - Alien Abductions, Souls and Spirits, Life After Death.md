@@ -380,13 +380,13 @@ That's right.
 You see, and the- the Bible is specifically designed to put people on the path, the path of spirituality, and to find the truth themselves. Anything I'm telling you, Art, you can find out for yourself. There's nothing I'm saying that you can't go out and find out for yourself.
 
 [00:38:41] Art Bell:  
-Would you describe what your- what you believe and the avenues you pursue as kind of a New Wave-y sort of thing? A
+Would you describe what your- what you believe and the avenues you pursue as kind of a New Wave-y sort of thing?
 
 [00:38:50] David Scott:  
-New Age
+A New Age type of thing?
 
 [00:38:51] Art Bell:  
-Type. New Age, yeah.
+New Age, yeah.
 
 [00:38:52] David Scott:  
 Ah, geez, I have a real problem with that. Yes, New Age philosophy and New Age thought is truly the popular thing now, and specifically, it's popular for people who want to justify- Oh, I'm trying to say this in a nice way. Trying to justify their current lifestyle. Instead of calling on their Heavenly Father, they- they call on the universal intelligence. Instead of following after one perfect man, they say, you know, "You create your own reality," and everyone, you know, there- there are great teachers throughout the world: Buddha, Gandhi, you know, all these things.

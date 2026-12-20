@@ -794,7 +794,7 @@ And that means that you're under attack. That means that they want also to affec
 And you know that person when you're in their presence.
 
 [01:18:17] Malachi Martin:  
-Exactly. It doesn't not they don't make you horse laugh every moment of the day. Sure. They do give you this, and when they leave, it goes with them, and you don't want them to go. It's a it's you know you can see and it's the simplest people have it.
+Exactly. They don't make you horse laugh every moment of the day. Sure. They do give you this, and when they leave, it goes with them, and you don't want them to go. It's a it's you know you can see and it's the simplest people have it.
 
 [01:18:30] Art Bell:  
 And the opposite is true as well. When you are in the presence of a perfectly possessed person, you you know it. You don't wonder about it. You know it.

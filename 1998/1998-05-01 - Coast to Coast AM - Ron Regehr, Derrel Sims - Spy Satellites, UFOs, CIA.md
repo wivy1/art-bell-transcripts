@@ -1614,7 +1614,7 @@ And so they really suffer from the old ostrich complex. Keep your head in the sa
 Don't make any waves.
 
 [01:29:47] Ron Regehr:  
-Yeah, but they're doing something that's exciting and challenging, and they really believe the whole story, and I do too for a lot of it. I think we do do an outstanding job. And after all, it was the defense business that brought down the Soviet Union. We've kept this country free and safe for quite a few years, and that's not to say we're not without our faults. But there's some mighty good people doing some outstanding work there, and I don't not ashamed at all to say I'm proud to be a part of it. But there's also some shady characters, and those are the ones that we don't want to talk about too much. Or expose them if we can.
+Yeah, but they're doing something that's exciting and challenging, and they really believe the whole story, and I do too for a lot of it. I think we do do an outstanding job. And after all, it was the defense business that brought down the Soviet Union. We've kept this country free and safe for quite a few years, and that's not to say we're not without our faults. But there's some mighty good people doing some outstanding work there, and I'm not ashamed at all to say I'm proud to be a part of it. But there's also some shady characters, and those are the ones that we don't want to talk about too much. Or expose them if we can.
 
 [01:30:28] Art Bell:  
 Well, what is, Derrel, the CIA doing these days? Do you have any sense of what their main missions are? Are they as active as ever? Has the ending of the Cold War put them out of business, or what's going on?

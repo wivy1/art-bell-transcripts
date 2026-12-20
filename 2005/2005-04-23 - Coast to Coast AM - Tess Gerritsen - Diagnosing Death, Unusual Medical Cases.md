@@ -153,7 +153,7 @@ Well, it's my brother, and I mean I'm doing all the legwork. He's the electronic
 Yes.
 
 [00:29:22] Caller 4:  
-Didn't want to bother them. I want to let them die, but you know, I'm realizing these guys are really ready to go, and there's one guy left, and hoping he'll get back to us.
+Didn't want to bother them. I didn't want to let them die, but you know, I'm realizing these guys are really ready to go, and there's one guy left, and hoping he'll get back to us.
 
 [00:29:32] Art Bell:  
 Well, I'm hoping that the work we did on this broadcast, thank you very much, the playing of the Spiricom tapes, and then the posting of that information, that I will try and get back up for you, will reinvigorate this study. And what it was, you may not have heard it. On Halloween, I played a pretty long track. It might have been 40 minutes or more of some of the work done by George Meek in a live, real-time communication with the dead. This was not a hoax. This was not baloney. This was a scientist, actually a group that produced electronics that produced a series of signals, different audio pitches that were then able to be modulated by somebody on the other side. So instead of EVP, sort of haphazardly interesting as it is, picking up whatever's said, this allowed actual live two-way communications with the departed. We had examples on the air, and if you were listening carefully, that absolutely set the hair on the back of your neck standing straight up. Believe me. First-time caller line, you're on the air. Hello.

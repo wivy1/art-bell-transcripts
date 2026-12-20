@@ -1288,7 +1288,7 @@ Huh?
 But I don't have any stories as far as goes with my adult life. But when I was a kid, I saw all kinds of things. I was super afraid of the dark, and I'm kind of still am to be honest with you. But I would stare at things. You know how you're a kid. I don't know if I'm the only one. I would stare at things, and those things would come to life, or I would imagine things, and they would be there. And I'll never forget those things. I don't remember my dreams today, but I remember those things. And so they would happen every night. And you remember when you were talking to that guy about? I forget the name of it. Was talking about right when you fall asleep, you start having these visions, these crazy visions between sleep and awake.
 
 [01:19:57] Art Bell:  
-Okay, I don't not so much crazy visions. I start thinking-
+Okay, I don't... Not so much crazy visions. I start thinking-
 
 [01:20:02] Caller 14 (Joseph):  
 Chaotic?

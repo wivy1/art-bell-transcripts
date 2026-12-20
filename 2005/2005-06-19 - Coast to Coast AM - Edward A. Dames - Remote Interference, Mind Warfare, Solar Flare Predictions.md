@@ -310,13 +310,7 @@ I had one four years ago that I'd had for eighteen years, and it was the longest
 Is there any doubt in your mind that that cat had a soul?
 
 [00:25:40] Caller 5 (Cindy):  
-Not at all. Not at all. In fact, I've seen her twice since she died.
-
-[00:25:47] Art Bell:  
-Well, there you are.
-
-[00:25:48] Caller 5 (Cindy):  
-In fact, I saw her night before last in my hallway.
+Not at all. Not at all. In fact, I've seen her twice since she died. In fact, I saw her night before last in my hallway.
 
 [00:25:52] Art Bell:  
 Yeah. So the number of pet ghost stories are equal to the number of people ghost stories, and that's even further proof. I mean, I'm telling you, I got well over 2,500 emails, and everybody said it. Now,

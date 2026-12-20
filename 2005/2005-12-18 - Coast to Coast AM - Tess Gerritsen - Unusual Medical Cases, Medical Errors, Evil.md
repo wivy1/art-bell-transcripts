@@ -1591,7 +1591,7 @@ I'm inclined to believe they got away. It sounds like you know they knew what th
 So you know all of this suggests, doctor, that this evil is hereditary.
 
 [01:58:07] Tess Gerritsen:  
-Well, this was a family. You know, you don't know if you were to raise a child, if you were raise a child saying that this is a normal way to live your life to kill other people, maybe they would grow up feeling that.
+Well, this was a family. You know, you don't know if you were to raise a child, if you were raise a child saying that this is a normal way to live your life to kill other people, maybe they would grow up feeling that way.
 
 [01:58:18] Art Bell:  
 Maybe they would.

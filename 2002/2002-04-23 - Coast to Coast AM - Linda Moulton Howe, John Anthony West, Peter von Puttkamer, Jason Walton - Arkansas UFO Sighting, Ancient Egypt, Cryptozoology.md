@@ -67,8 +67,8 @@ Look, look, right up here. A triangle, there.
 [00:08:51] Unknown Speaker 3 (recording):  
 Yeah. Yeah. It's huge and it's just creeping. Yeah. If that's a triangle, it must be miles.
 
-[00:09:00] Unknown Speaker 3 (recording):  
-It cannot be one thing, can it?
+[00:08:57] Unknown Speaker 3 (recording):  
+They have to be in formation. It cannot be one thing, can it?
 
 [00:09:05] Linda Moulton Howe:  
 Brent Cater, retired TV broadcast engineer from Clarksville, Arkansas.
@@ -1496,7 +1496,7 @@ The Cadborosaurus, the serpent, was about 20 feet, probably from the beach. It w
 We proceeded to land, and we landed beside this log that moved. We then realized that it was the Cadborosaurus.
 
 [02:15:36] Unknown Speaker 15 (recording):  
-There was this huge neck and head came out of the water, and about 15 feet maybe behind that, big curve of a body with fins, and about another 15 feet behind that was the second fin. Second thing,
+There was this huge neck and head came out of the water, and about 15 feet maybe behind that, there was the first big curve of a body with fins, and about another 15 feet behind that was the second fin. Second thing,
 
 [02:15:55] Art Bell:  
 And then here is yet one other.
@@ -2013,7 +2013,7 @@ Yeah.
 Regarding the sightings of Bigfoot, that really would account for a lot. Yep. Well, I don't know why I like monsters, but I do. Sitting here doing the show, talking to you, I like monsters, but in seeing one, no, thank you. Listen, we'll hold you around.
 
 [02:50:45] Unknown Speaker 14 (recording):  
-Believe or disbelieve on the chupacabra.
+I personally do not believe or disbelieve on the chupacabra.
 
 [02:50:48] Art Bell:  
 We'll we'll be back here in a moment. What we're going to do is that was actually more on the chupacabra. What we're going to do here is to take a break, and when we do get back, what I want to do is have you answer some phone calls? I mean, a lot of people are kind of into monsters. So if you wouldn't mind answering some questions about monsters,

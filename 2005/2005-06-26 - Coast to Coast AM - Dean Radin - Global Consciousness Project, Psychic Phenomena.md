@@ -1049,13 +1049,7 @@ There's always multiple people working on the same problem.
 Right.
 
 [01:11:23] Dean Radin:  
-But if the same novel idea arises in a bunch of people at the same time,
-
-[01:11:28] Art Bell:  
-It seems to.
-
-[01:11:29] Dean Radin:  
-It looks like there's some large-scale correlation that has been created, and that is essentially what an entangled system would look like.
+But if the same novel idea arises in a bunch of people at the same time, it looks like there's some large-scale correlation that has been created, and that is essentially what an entangled system would look like.
 
 [01:11:38] Art Bell:  
 Well, it causes plenty of entanglements, that's for sure, because people automatically say to themselves, "Bull! This was my idea. I know exactly when it occurred to me. I know when the light bulb went off. This was mine."

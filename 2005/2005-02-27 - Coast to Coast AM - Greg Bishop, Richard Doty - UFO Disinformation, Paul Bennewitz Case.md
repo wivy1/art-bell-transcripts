@@ -1520,7 +1520,7 @@ Tried to bring her and hook her on a hook, and she took it initially, and then w
 You were doing this on official orders?
 
 [01:32:11] Richard Doty:  
-No, yeah, official orders. Yes, absolutely.
+Oh, yeah, official orders. Yes, absolutely.
 
 [01:32:14] Art Bell:  
 All right. Linda was indeed, I guess, about to do a special on cattle mutilation. She's been concentrating on that for years. So, what was it exactly you tried to sell her?

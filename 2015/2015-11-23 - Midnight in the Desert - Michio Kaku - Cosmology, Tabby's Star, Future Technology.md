@@ -837,10 +837,10 @@ No distractions. They're poor. They're lean. They're hungry. They shut off the t
 Talk shows to do.
 
 [01:58:16] Michio Kaku:  
-Talk shows to do.
+Talk shows to do, right?
 
 [01:58:17] Art Bell:  
-Right? All right, Chris on-
+All right, Chris on-
 
 [01:58:18] Michio Kaku:  
 Talk in the morning.

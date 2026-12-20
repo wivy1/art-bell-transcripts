@@ -225,7 +225,7 @@ Well, good to hear you again.
 I'm calling to see if you heard any more about Mel's Hole.
 
 [00:23:15] Art Bell:  
-I am contemplating the possibility of doing something additional with respect to Mel's Hole. So, you know the old expression on radio: "Stay tuned, bud." I may do something new on it soon.
+No, I am contemplating the possibility of doing something additional with respect to Mel's Hole. So, you know the old expression on radio: "Stay tuned, bud." I may do something new on it soon.
 
 [00:23:36] Caller 2 (Matt):  
 Thank you.

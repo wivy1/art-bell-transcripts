@@ -816,13 +816,7 @@ But they're not the same laws.
 But they're not the same old laws. And in retrospect, why should they be? Why should everyday experience be a good guide into a realm that's so different from everyday?
 
 [01:15:59] Art Bell:  
-Can you describe in what way the rules vary?
-
-[01:16:03] Brian Greene:  
-Sure.
-
-[01:16:03] Art Bell:  
-At that level?
+Can you describe in what way the rules vary at that level?
 
 [01:16:05] Brian Greene:  
 The most important way in which they vary is we are used in everyday life to if you carry out an experiment, you throw a baseball through the air. If you know enough about the motion of the baseball, you can predict with absolute certainty where the baseball will land. And this is what we have thought about physics from the time of Newton. But when you go into the micro world, you learn that the laws are not like that. The best you can ever do, according to quantum physics, is predict the probability, the probability that things will turn out one way or another. It is absolutely impossible, according to quantum physics, to be able to predict with absolute certainty the outcomes of experiments in the micro world. And that is a very, very different framework, a probabilistic framework for how things are.

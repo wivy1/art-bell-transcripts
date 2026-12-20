@@ -1221,13 +1221,7 @@ Too much radiation, I guess.
 West of the Rockies, you're on the air with Peter Cochrane in Great Britain. Hello.
 
 [02:04:13] Caller 12:  
-Hello there, Art.
-
-[02:04:14] Art Bell:  
-Hi.
-
-[02:04:14] Caller 12:  
-How are you, Peter?
+Hello there, Art. How are you and Peter?
 
 [02:04:15] Art Bell:  
 Ah, just fine.

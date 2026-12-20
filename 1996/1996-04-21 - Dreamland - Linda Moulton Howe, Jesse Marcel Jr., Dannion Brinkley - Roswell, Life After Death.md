@@ -340,10 +340,10 @@ Yeah, well, you know, I never push it to the point where I expose something that
 Yeah, absolutely. Because first you take oaths of silence, and second, the government works in very strange and mysterious ways when they want you not to talk. My problem is this: I'm never betraying anything. You know, I don't want to live in that world. The war I fight now is for the quality of the final days of those people who are leaving this world. The war I fight now is that that no one dies alone in this country, and I've recruited thousands and thousands of hospice volunteers, and I do lectures and seminars on that. And I believe that the war that I'm fighting now, that no one dies alone in this country, and the quality of lives that we have families that are able to commit closure, because we're caught up in a situation where everybody's so afraid of death because of institutions, governments, and religions just lying, that you become so frightened that you will do anything in the world to keep that loved one alive one more day. Whereas that you're doing such an injustice, and as all these years have passed, and all the people who've done research on the near death experience, they never seem to really commit to it really matters in the quality of life in the final days.
 
 [00:37:34] Art Bell:  
-Quick, quick answer. Near death experience. You were there twice. Does a person or a soul or an entity or a light have a choice about coming back? Can you say I want to go back or forget that? Leave the body. I'm out of here. A
+Quick, quick answer. Near death experience. You were there twice. Does a person or a soul or an entity or a light have a choice about coming back? Can you say I want to go back or forget that? Leave the body. I'm out of here.
 
 [00:37:49] Dannion Brinkley:  
-Lot of people say they're given a choice. A lot of times I don't like those people because if I was given a choice, Art, you would have never got me to come back. And if those beings of light would have given me any inkling that I was going to ever return, I would have been figuring out a way from the get go to keep from having to come back.
+A lot of people say they're given a choice. A lot of times I don't like those people because if I was given a choice, Art, you would have never got me to come back. And if those beings of light would have given me any inkling that I was going to ever return, I would have been figuring out a way from the get go to keep from having to come back.
 
 [00:38:07] Art Bell:  
 Why do you think you did, Dannion?
@@ -490,7 +490,7 @@ I've heard that,
 And they're voting on it. And everyone should write their congressman.
 
 [00:53:08] Art Bell:  
-I believe it's seven years, possibly in prison. Isn't that the
+I believe it's seven years, possibly in prison. Isn't that the penalty?
 
 [00:53:11] Dannion Brinkley:  
 That's exactly what it is.

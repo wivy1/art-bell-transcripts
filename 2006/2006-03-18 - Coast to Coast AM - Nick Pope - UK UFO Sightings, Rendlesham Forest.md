@@ -1804,7 +1804,7 @@ Dating right back to the fifties.
 Is there somebody holding that job now?
 
 [01:57:14] Nick Pope:  
-There is, but the slightly, depending on your view, disheartening thing is that we have been a victim of our own openness, if I can say it that way. You can say it. Our Freedom of Information Act,
+There is, but the slightly, depending on your view, disheartening thing is that we have been a victim of our own openness, if I can say it that way. I mentioned earlier our Freedom of Information Act,
 
 [01:57:30] Art Bell:  
 Yes.
@@ -2197,10 +2197,7 @@ Not as well. No. Hang on. Let me correct that. Yes, of course. There's been a a 
 All right, good enough. Wildcard line, you're on the air with Nick Pope. Good morning.
 
 [02:24:28] Caller 15:  
-Good evening,
-
-[02:24:28] Nick Pope:  
-Gentlemen.
+Good evening, gentlemen.
 
 [02:24:29] Art Bell:  
 Hi.

@@ -707,7 +707,13 @@ I'm slowing up.
 You've created the Ark of the Covenant, or recreated the Ark of the Covenant. I guess would be more accurate. What does- What have you done? What have you done?
 
 [01:01:36] John Hutchison:  
-What have I done? Art, I've had a small version of it and a large version, and we tested the large version at PNJ Metals in Richmond, BC, here, and that thing went off ballistics, massive sparks and ionization effects, and entities flying around in the room.
+What have I done? Art, I've had a small version of it and a large version, and we tested the large version at PNJ Metals in Richmond, BC, here, and that thing went off ballistics.
+
+[01:01:49] Art Bell:  
+What?
+
+[01:01:49] John Hutchison:  
+Massive sparks and ionization effects, and entities flying around in the room.
 
 [01:01:54] Art Bell:  
 Whoa, whoa, entities flying around in the room?
@@ -893,7 +899,7 @@ But that's rather sad.
 A story like this, beings in a field. I mean, and angelic like beings, and John has had you know some of his own personal experiences. I believe just from like you said, staring in front of the computer all day, he's working around these fields all the time. And aside from you know the Hutchison effect, there's been some incredible communication experiences he's had as well.
 
 [01:11:53] John Hutchison:  
-No, it's interesting, David. I - going back some years when I was - my ex, who made a film that appeared on Entertainment Tonight called Miracle of the Unknown? She went out and interviewed such people like Tom Bearden, Burkhard Heim, reconfirming all the UFO technology. And it hasn't aired yet in the U.S. or Canada, but has aired many times overseas. I think you actually seen that one one time.
+Well, it's interesting, David. Going back some years, when I was— my ex, who made a film that appeared on Entertainment Tonight called Miracle of the Unknown? She went out and interviewed such people like Tom Bearden, Burkhard Heim, reconfirming all the UFO technology. And it hasn't aired yet in the U.S. or Canada, but has aired many times overseas. I think you actually seen that one one time.
 
 [01:12:22] Art Bell:  
 I can understand that ABC could have gone farther. They were taking a first step.

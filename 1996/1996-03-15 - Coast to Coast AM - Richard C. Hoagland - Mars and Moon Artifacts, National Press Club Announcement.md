@@ -1698,10 +1698,10 @@ The best.
 All right, we don't play to our worst. We play to our best. All right, all right.
 
 [02:08:59] Richard C. Hoagland:  
-Stuck in the
+We're stuck in the cave.
 
 [02:08:59] Art Bell:  
-Richard, west of the Rockies. You're on the air with Richard C. Hoagland.
+Phones, Richard. West of the Rockies. You're on the air with Richard C. Hoagland.
 
 [02:09:03] Caller 2:  
 Hi, Art, how you doing?

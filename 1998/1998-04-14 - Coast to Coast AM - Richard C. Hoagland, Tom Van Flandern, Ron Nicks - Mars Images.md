@@ -89,7 +89,13 @@ Okay, if you go to your website, `www.artbell.com`, or the Enterprise Mission we
 Right.
 
 [00:16:50] Richard C. Hoagland:  
-It is the first item at the top of the homepage. There is a subset image of the two views side by side. Dr. Carlotto's orthogonal rectified version and Tim Parker from JPL's earlier geometrically rectified version. You click on that, you'll go to a page which has a kind of a full display graphic with Tom's great quote at the top, and below that are direct links to Dr. Carlotto's website, with his preliminary paper, a step-by-step description of how he got this image from the same raw data we all saw and threw our hands up over about four days ago, five days ago. All right, Richard. And below that is Van Flandern's also commentary.
+It is the first item at the top of the homepage. There is a subset image of the two views side by side. Dr. Carlotto's orthogonal rectified version and Tim Parker from JPL's earlier geometrically rectified version. You click on that, you'll go to a page which has a kind of a full display graphic with Tom's great quote at the top, and below that are direct links to Dr. Carlotto's website, with his preliminary paper, a step-by-step description of how he got this image from the same raw data we all saw and threw our hands up over about four days ago, five days ago.
+
+[00:17:32] Art Bell:  
+All right, Richard.
+
+[00:17:33] Richard C. Hoagland:  
+And below that is Van Flandern's also commentary.
 
 [00:17:36] Art Bell:  
 All right, hold it right there. So all you computer people, be on your way. Go take a look. It's new. It's revolutionary, and we'll talk about it in a moment.

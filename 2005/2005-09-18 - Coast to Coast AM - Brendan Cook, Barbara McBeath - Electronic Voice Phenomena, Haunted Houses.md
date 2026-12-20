@@ -185,7 +185,7 @@ Now, see, see. That's something you can't say on the air.
 Oh, I will not. I promise you that.
 
 [00:32:40] Art Bell:  
-Well, you don't understand. Apparently, you don't understand. You've been on the air since I said hello. You're on the air. You're on the air now. So.
+Well, you don't understand. Apparently, you don't understand. You've been on the air since I said hello. You're on the air now, so—
 
 [00:32:50] Caller 6:  
 Okay. Well, let me get to my story then.

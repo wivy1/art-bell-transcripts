@@ -1349,7 +1349,7 @@ Where, how high does it have to get, Jim, before people begin to do drastic thin
 Well, you know, as it goes up, more people do it. Just you know, it doesn't make the news. We're more interested in Michael Jackson or something like that, you know, or at least the media is more interested in it.
 
 [01:21:35] Art Bell:  
-Well, yes, I have no answer for that. I can't. I don't answer the media. I don't know what they're doing. Some crazy things. But at some point, $3, $5, $6, $7 for a gallon of gasoline. At some point, the world changes. I'm somewhere before that $7 mark. The world changes.
+Well, yes, I have no answer for that. I don't answer for the media. I don't know what they're doing. Some crazy things. But at some point, $3, $5, $6, $7 for a gallon of gasoline. At some point, the world changes. Somewhere before that $7 mark, the world changes.
 
 [01:21:59] Jim Bell:  
 You know, it's like the frog in the pot.

@@ -1466,7 +1466,19 @@ The difference is that I I do not believe that he died on the cross. I believe t
 Yeah, perhaps I've demeaned it by saying it's a detail when in fact it it could be very vital to you know the belief system and what we're presenting.
 
 [02:08:01] Art Bell:  
-All right, look, Robert, let's stick. There's only one hour of the show left. I don't feel like doing an hour after this, so stick around for one more, and you will have done it. All right. One more hour, Robert. One more. Yes. Okay, Art. You got it. We'll be right back. Now to Robert Morning Sky. Robert again, thank you for staying on because the last hour after this incredible four hours plus now, I would have just been answering questions that you should have been answering, and I'd be sitting here saying, "Well, that's a question you should be asking, Mister Morning Sky."
+All right, look, Robert, let's stick. There's only one hour of the show left. I don't feel like doing an hour after this, so stick around for one more, and you will have done it. All right. One more hour, Robert.
+
+[02:08:15] Robert Morning Sky:  
+One more?
+
+[02:08:16] Art Bell:  
+Yes.
+
+[02:08:17] Robert Morning Sky:  
+Okay, Art. You got it.
+
+[02:08:18] Art Bell:  
+We'll be right back. Now to Robert Morning Sky. Robert again, thank you for staying on because the last hour after this incredible four hours plus now, I would have just been answering questions that you should have been answering, and I'd be sitting here saying, "Well, that's a question you should be asking, Mister Morning Sky."
 
 [02:08:59] Robert Morning Sky:  
 Well, I thank thank you very much. You know, for the opportunity. It's obvious I am a little tired in that, but the response, the you know, the people that have been calling and that

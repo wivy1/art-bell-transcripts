@@ -610,14 +610,11 @@ You might, but one other question, if I might, and that is, what do you believe 
 [00:56:48] Patrick Heron:  
 Well, now that is the conundrum, the enigma, and the riddle we're trying to figure out.
 
-[00:56:53] Art Bell:  
-All right.
-
 [00:56:54] Patrick Heron:  
 I'll just jump forward for a second, if I may.
 
 [00:56:56] Art Bell:  
-Sure. Sure.
+Sure.
 
 [00:56:57] Patrick Heron:  
 The first half of my book is a thesis on the Nephilim, and in the second half of my book, I go into the Apocalypse, the Book of Revelation, and I provide a summary of the prophecies of the Book of Revelation and of the signs we are told would precede the Apocalypse.

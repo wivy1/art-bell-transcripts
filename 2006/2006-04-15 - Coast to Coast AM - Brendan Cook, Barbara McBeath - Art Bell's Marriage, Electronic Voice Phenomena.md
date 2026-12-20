@@ -1117,13 +1117,13 @@ Yes.
 Here we go.
 
 [01:11:18] Barbara McBeath (recording):  
-We're inviting you to speak with us. You might have to tell your name. You talk with us and you introduce yourself. I'm Barbara.
+We invite you to speak with us. We invite you to tell your name and talk with us as you introduce yourself. I'm Barbara.
 
 [01:11:38] Art Bell:  
 That sure does sound like a woman laughing to me. And okay, so that's Barbara leaving the mausoleum, closing the door, and then comes the laugh. Is anybody here? No, no, no, no. Let's go back here. Here we go.
 
 [01:12:00] Barbara McBeath (recording):  
-We invite you to speak with us.
+We invite you to speak with us. We invite you to tell your name and talk with us as you introduce yourself. I'm Barbara.
 
 [01:12:31] Art Bell:  
 That is clearly a woman's laugh.
@@ -2292,10 +2292,13 @@ Second retirement one. This is bad. It's dead. In sort of a... I don't know. The
 [02:07:14] Brendan Cook (recording):  
 Okay, this is our second recording from the building. We are now getting ready to leave.
 
-[02:07:25] Unknown Speaker 9 (recording):  
+[02:07:22] Unknown Speaker 9 (recording):  
 It's dead.
 
 [02:07:26] Unknown Speaker 9 (recording):  
+It's dead.
+
+[02:07:30] Unknown Speaker 9 (recording):  
 It's dead.
 
 [02:07:31] Art Bell:  

@@ -1205,13 +1205,7 @@ Well, that's what I was going to add, and we found out that John Mack had been d
 Wow.
 
 [02:08:10] Stanton Friedman:  
-We interviewed this researcher and got the whole story on videotape. John Carpenter has a tape of that. He speaks great English, so there's no problem that way. We are having a lot of stuff translated, and the story as we got rid of the cultural problems. I mean, for example, one thing that bugs me: what do you mean the fire department came out with nets and captured this thing? That doesn't make any sense to me. Well, it turns out that in Brazil, if there is a mad dog or a monkey from the jungle or whatever, a strange animal that comes into a city, it's the fire department that goes out with nets, sort of like our dog catcher, you know,
-
-[02:08:53] Art Bell:  
-To
-
-[02:08:54] Stanton Friedman:  
-Capture these. Now, the man that we talked to has talked to military people, he has talked to medical people. He's well connected, as it happens, right in the area where this happened. And so, as the story evolved, it seems that several bodies were recovered. Of, I'll call them creatures because I don't know what other term to use. Frankly, I don't want to say ETS, but certainly doesn't sound like anybody from around here. Little guys, short, big heads, skinny bodies, oily skin.
+We interviewed this researcher and got the whole story on videotape. John Carpenter has a tape of that. He speaks great English, so there's no problem that way. We are having a lot of stuff translated, and the story as we got rid of the cultural problems. I mean, for example, one thing that bugs me: what do you mean the fire department came out with nets and captured this thing? That doesn't make any sense to me. Well, it turns out that in Brazil, if there is a mad dog or a monkey from the jungle or whatever, a strange animal that comes into a city, it's the fire department that goes out with nets, sort of like our dog catcher, you know, to capture these. Now, the man that we talked to has talked to military people, he has talked to medical people. He's well connected, as it happens, right in the area where this happened. And so, as the story evolved, it seems that several bodies were recovered. Of, I'll call them creatures because I don't know what other term to use. Frankly, I don't want to say ETS, but certainly doesn't sound like anybody from around here. Little guys, short, big heads, skinny bodies, oily skin.
 
 [02:09:31] Art Bell:  
 Oily skin.

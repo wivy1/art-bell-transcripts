@@ -1016,7 +1016,7 @@ Well, actually, we don't have that down. We just have the next down, and you can
 That's right. Yes, I do.
 
 [01:19:40] Edward A. Dames:  
-And other times the crops aren't just simply not found. The circles are not found. But let me give you my modus operandi behind this. It's really important, instead of just for a cute, entertaining thing.
+And other times the crops are just simply not found. The circles are not found. But let me give you my modus operandi behind this. It's really important, instead of just for a cute, entertaining thing.
 
 [01:19:54] Art Bell:  
 All right.
@@ -1208,7 +1208,7 @@ There, the only other thing I understand, but I don't. I don't know. They could 
 Instead, they've not yet digested what it is that's coming from you. Okay, that's interesting.
 
 [01:30:05] Edward A. Dames:  
-They haven't integrated. It takes them not long before they back out and they realize they've scared you. They're very, very physiologically different than we are. Whether or not they are created bionic beings or created in a test tube by another race, their progenitors or whatever, I don't know.
+They haven't integrated the emotion. It takes them that long before they back out and they realize they've scared you. They're very, very physiologically different than we are. Whether or not they are created bionic beings or created in a test tube by another race, their progenitors or whatever, I don't know.
 
 [01:30:24] Art Bell:  
 Do you know anything about their intentions? Are they friendly or benign or not?
