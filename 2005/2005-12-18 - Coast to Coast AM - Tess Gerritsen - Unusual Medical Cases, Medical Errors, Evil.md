@@ -257,7 +257,7 @@ Take care. East of the Rockies, you're on the air. Hi.
 Hi there. How are you?
 
 [00:36:28] Art Bell:  
-Quite well, sir. Where are you? Where are you?
+Quite well, sir. Where are you?
 
 [00:36:31] Caller 6:  
 I'm in Richmond Hill, which is just north of Toronto in Canada.

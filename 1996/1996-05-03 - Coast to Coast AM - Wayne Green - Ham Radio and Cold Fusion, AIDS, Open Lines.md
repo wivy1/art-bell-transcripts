@@ -2500,13 +2500,7 @@ Had and that for anybody, any age.
 I've always had kind of a strange attitude about money. I'm comfortable now. I'm not rich, but I'm comfortable, and I. It's sort of as though Wayne, when I get enough money to have the toys I want, and my house, and I'm comfortable, and then I sort of don't care whether I have any more or not. Exactly, isn't that weird?
 
 [02:09:33] Wayne Green:  
-Right. Well, no, it isn't. I'm that way. I could. I've never been interested in making money. I've never. Not one of my projects that I've ever started has been for the purpose of making money. I've always done things because oh heck somebody ought to do that,
-
-[02:09:48] Art Bell:  
-And
-
-[02:09:49] Wayne Green:  
-Then I make money.
+Right. Well, no, it isn't. I'm that way. I could. I've never been interested in making money. I've never. Not one of my projects that I've ever started has been for the purpose of making money. I've always done things because oh heck somebody ought to do that. And then I make money.
 
 [02:09:51] Art Bell:  
 Well, I've noticed that the money seems to come as a byproduct of having fun.

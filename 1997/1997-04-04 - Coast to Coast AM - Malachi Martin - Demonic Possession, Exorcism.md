@@ -2216,13 +2216,7 @@ Yes, they do, and the wiser among them are always seeking an answer to that. The
 Yes.
 
 [02:58:50] Malachi Martin:  
-And that's the beautiful thing we can do. But there's no doubt about it. The the that figure of the wild Catholic girl when she gets out of the convent, you know,
-
-[02:58:59] Art Bell:  
-It's
-
-[02:59:00] Malachi Martin:  
-It's almost a caricature, but it's true.
+And that's the beautiful thing we can do. But there's no doubt about it. The the that figure of the wild Catholic girl when she gets out of the convent, you know. It's almost a caricature, but it's true.
 
 [02:59:03] Art Bell:  
 Ah, I thought so. East of the Rockies, you're on the air with Father Malachi Martin. Good morning.
@@ -2351,7 +2345,7 @@ Yes, indeed, but I mean it would not. No,
 No,
 
 [03:03:50] Malachi Martin:  
-Not it would. It would produce a greater wonder at me at his marvelous workmanship.
+No, it would. It would produce a greater wonder at me at his marvelous workmanship.
 
 [03:03:57] Art Bell:  
 All right,

@@ -188,10 +188,10 @@ Don't hold us in suspense. You know the identity of the head. What is it? The a
 Lot of your listeners, I'm sure, are going to be sending daggers and poison thoughts my way.
 
 [00:24:15] Art Bell:  
-They do it all the time. So, so go ahead, just give it to us. The
+They do it all the time. So, so go ahead, just give it to us.
 
 [00:24:19] Robert Morning Sky:  
-Head itself. I am not convinced that it was the actual head, but at least the symbolic head was not that of a bearded man. In fact, the linguistic breakdown of kaput fifty eight identifies it as the symbolic head of the Holy Mother Mary. The term in ancient Aramaic and Egyptian kaput is essentially the same root as kaput, which means beard. but in fact it means head. This was the symbolic head of the Holy Mother Mary, not the Virgin Mary, but the Holy Mother of the children of Jesus. In fact, the Templar Knights had pledged their oath and their lives to the wife of Jesus, not to the mother of Jesus.
+The head itself. I am not convinced that it was the actual head, but at least the symbolic head was not that of a bearded man. In fact, the linguistic breakdown of kaput fifty eight identifies it as the symbolic head of the Holy Mother Mary. The term in ancient Aramaic and Egyptian kaput is essentially the same root as kaput, which means beard. but in fact it means head. This was the symbolic head of the Holy Mother Mary, not the Virgin Mary, but the Holy Mother of the children of Jesus. In fact, the Templar Knights had pledged their oath and their lives to the wife of Jesus, not to the mother of Jesus.
 
 [00:25:06] Art Bell:  
 Do you still have these papers?
@@ -1139,11 +1139,8 @@ I read an article in Perceptions magazine by Morning Sky, and he referred to a g
 [01:42:18] Robert Morning Sky:  
 Number one, the article that was in Perceptions magazine, and I am an admirer. The magazine was I did not write it; it was written by a lady who I have respect for up in the Northwest.
 
-[01:42:28] Caller 17:  
-The
-
 [01:42:28] Robert Morning Sky:  
-Individuals that I talk about, the beings that I talk about from the star system Sirius, I have portrayed them or or suggested that they are descended from a canine type race. However, they are humanoid.
+The individuals that I talk about, the beings that I talk about from the star system Sirius, I have portrayed them or or suggested that they are descended from a canine type race. However, they are humanoid.
 
 [01:42:42] Caller 17:  
 Okay,
@@ -1371,10 +1368,10 @@ Yeah. The the the support that I would find for what you're suggesting is what m
 Exactly,
 
 [02:03:18] Art Bell:  
-And I might burn them. That's our
+And I might burn them.
 
 [02:03:19] Robert Morning Sky:  
-Position, and I have spoken to to two other researchers who are known on a global scale. And the question that we have is, do you tell the public? I don't think so. No. And and you're absolutely correct. I mean, I mean, what we have talked about this evening and what we have presented in our workshops is not even close to being the tip of the iceberg of what the research shows. And so I don't want to take away from the world its faith, its belief systems, what it accepts to be true. I don't want to
+That's our position, and I have spoken to to two other researchers who are known on a global scale. And the question that we have is, do you tell the public? I don't think so. No. And and you're absolutely correct. I mean, I mean, what we have talked about this evening and what we have presented in our workshops is not even close to being the tip of the iceberg of what the research shows. And so I don't want to take away from the world its faith, its belief systems, what it accepts to be true. I don't want to
 
 [02:03:50] Art Bell:  
 Do that. The world is not ready for what you're saying. I believe. I mean, some of the people that are calling, or even a majority tonight, amazingly, are. But I'm. I know.

@@ -112,8 +112,17 @@ Jeremy in Rochester, New York, sent me a fast blast. Something you too can do at
 [00:22:00] Art Bell:  
 It is indeed a cruel, harsh world. Now, with unscreened open lines, just let them ring. Let it ring until it's answered, and then immediately turn your radio down. Cruel? What do I mean by cruel, hard world? Well, the more interesting your call, the more time you're likely to get on the air. That's cruel and hard, right? Wildcard line, you're on the air.
 
-[00:22:23] Caller 4 (Joe):  
-Hello, Art. Oh, yes, Joe in L.A. I have a question. I've been with you guys now three months. I'm a relatively new listener, and if you will please inform me, what is the Kingdom of Nye? Is my question, and I'll take your answer off the air. Thanks, Art.
+[00:22:23] Art Bell:  
+Hello.
+
+[00:22:24] Caller 4 (Joe):  
+Art, how are you?
+
+[00:22:25] Art Bell:  
+Yes.
+
+[00:22:26] Caller 4 (Joe):  
+This is Joe in L.A. I have a question. I've been with you guys now three months. I'm a relatively new listener, and if you will please inform me, what is the Kingdom of Nye? Is my question, and I'll take your answer off the air. Thanks, Art.
 
 [00:22:39] Art Bell:  
 All right, here it comes. It is Nye County, N Y E. Nye County, we're like the second or third largest county in the whole country. So that's where it comes from. There is a place up the street called the Kingdom, and a fellow who ran a newspaper here called, and he had a column called the Kingdom of Nye. And very early on, I called him up. I said, "Hey, can I steal that and use it on the air?" He said, "Sure." So that's where the Kingdom of Nye comes from, as well as where I come from, Nye County, Nevada. East of the Rockies. You're on the air. Hi.

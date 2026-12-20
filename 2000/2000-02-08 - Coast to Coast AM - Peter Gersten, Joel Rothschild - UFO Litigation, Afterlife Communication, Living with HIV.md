@@ -68,16 +68,10 @@ Well, I think maybe not generally, but in this particular case, it might have be
 What was the other side of the aisle like? What what kind of attorneys were there representing the DOD?
 
 [00:10:27] Peter Gersten:  
-Well, it's funny because didn't even show up. I I think they thought they had this.
-
-[00:10:33] Art Bell:  
-They
-
-[00:10:34] Peter Gersten:  
-Didn't.
+Well, it's funny because the DOD didn't even show up. I I think they thought they had this in their pocket.
 
 [00:10:34] Art Bell:  
-They didn't. Excuse me. They didn't have any representation there at all.
+Excuse me. They didn't have any representation there at all?
 
 [00:10:38] Peter Gersten:  
 No, I don't think. And what I heard afterwards, off the record, I don't think they're cooperating with the U.S. Attorney's Office. The U.S. Attorney was there. Two U.S. Attorneys were there. The one that has been handling all my cases that CAUS has brought, including the invasion case.

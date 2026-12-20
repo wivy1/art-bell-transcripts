@@ -2352,25 +2352,25 @@ I'll let you tell me about it.
 Okay, as far as the Coral Castle is concerned, one of the men who created it, one of his secrets is going to be revealed as to how he did it.
 
 [01:43:34] Art Bell:  
-I got to write that down.
+I've got to write that down.
 
 [01:43:36] Caller 43 (Brenda):  
-You got to write that down,
+You've got to write that down.
 
 [01:43:37] Art Bell:  
-Okay? Coral Castle secret revealed.
+Okay. Coral Castle secret revealed.
 
 [01:43:39] Caller 43 (Brenda):  
 Yes, it won't be the big one, but it will be one of them.
 
 [01:43:43] Art Bell:  
-All right. If you do it again, we'll have to do a full interview with you. All right.
+All right. All right. If you do it again, we'll have to do a full interview with you, all right?
 
 [01:43:49] Caller 43 (Brenda):  
-Oh, that would be cool.
+Oh, that would be cool. All right.
 
 [01:43:50] Art Bell:  
-All right. Thank you very much for the call and take care. So once you begin to get a record, build a record like this. If we get a super drought, food prices skyrocket, and a Coral Castle secret is revealed, she is an absolute candidate for what I've been talking about. Interviewing somebody who just keeps getting them right. First-time caller line, you're on the air. Hi.
+Thank you very much for the call and take care. So once you begin to get a record, build a record like this. If we get a super drought, food prices skyrocket, and a Coral Castle secret is revealed, she is an absolute candidate for what I've been talking about. Interviewing somebody who just keeps getting them right. First-time caller line, you're on the air. Hi.
 
 [01:44:12] Caller 44:  
 Hello, Art.

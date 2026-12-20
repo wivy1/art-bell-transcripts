@@ -1091,25 +1091,13 @@ Have they -
 The risk for going to Hubble is much less.
 
 [01:22:50] Art Bell:  
-Robert, have they actually said that the reason they don't want to fix Hubble-
-
-[01:22:54] Robert Zimmerman:  
-No.
-
-[01:22:55] Art Bell:  
-Is because they're afraid?
+Robert, have they actually said that, that the reason they don't want to fix Hubble is because they're afraid?
 
 [01:22:56] Robert Zimmerman:  
-Yes. No, they say it's safety though.
+Yes. No, they say it's safety, though.
 
 [01:22:58] Art Bell:  
-Is it-
-
-[01:22:58] Robert Zimmerman:  
-They say it's safety.
-
-[01:22:58] Art Bell:  
-Yes or no?
+Is it yes or no?
 
 [01:22:58] Robert Zimmerman:  
 Yes.

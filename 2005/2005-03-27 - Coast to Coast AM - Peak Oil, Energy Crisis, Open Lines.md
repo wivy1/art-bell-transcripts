@@ -1656,16 +1656,13 @@ Well that's okay. Don't hold back.
 No I'm well I'm not intending to, otherwise I wouldn't have phoned.
 
 [01:52:59] Art Bell:  
-But I mean that is what you're saying in a more
-
-[01:53:00] Unknown Speaker 8:  
-Well
+But I mean, that is what you're saying in a more—
 
 [01:53:01] Caller 20:  
-Well I can take it a step further.
+I can take it a step further.
 
 [01:53:03] Art Bell:  
-Oh
+Oh, no doubt.
 
 [01:53:04] Caller 20:  
 Okay

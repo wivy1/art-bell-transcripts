@@ -158,11 +158,8 @@ Right, that's right. We had a report.
 [00:23:02] Krsanna Duran:  
 Okay, and I was keeping track of crop circles and UFO activity at that time. I had a world map on the wall, and I was using pins to track activity. And I noticed that those two crop circles formed a perfect triangle with the Sun and Moon Pyramid in Mexico City.
 
-[00:23:21] Art Bell:  
-And
-
 [00:23:21] Krsanna Duran:  
-When I say perfect, I mean on the money. If you if you do your measurements on a globe, each leg of that triangle is two thousand one hundred and sixty miles long.
+And when I say perfect, I mean on the money. If you if you do your measurements on a globe, each leg of that triangle is two thousand one hundred and sixty miles long.
 
 [00:23:32] Art Bell:  
 Wow.
@@ -3145,10 +3142,10 @@ Hi.
 How are you? My mom'll be 92 next month. I'm going down to Georgia to check her out.
 
 [02:45:36] Jane Bell:  
-Wonderful. And
+Wonderful.
 
 [02:45:37] Caller 41:  
-I just want to say hello. One other thing, Art, you get the, did you get the bill, $3 bill?
+And I just want to say hello. One other thing, Art, you get the, did you get the bill, $3 bill?
 
 [02:45:45] Art Bell:  
 Did I get the what?
@@ -4195,16 +4192,16 @@ Yes, Sir.
 First off, Art, just real quick, FYI, Bell is a Scottish name. It's one of the septs of one of the three bigger clans: either Bruce, MacDonald, or Stewart. So it's a Scottish name.
 
 [03:15:51] Art Bell:  
-Makes
+Makes me feel like feuding.
 
 [03:15:51] Caller 57 (John):  
-Me feel like feudant. I'm sorry.
+I'm sorry?
 
 [03:15:53] Art Bell:  
-Makes me feel like being in a feud
+Makes me feel like being in a feud or something.
 
 [03:15:55] Caller 57 (John):  
-Or something. Mrs. Bell, I wanted to let you know. Take comfort. My mother and you could have commiserated about their boys.
+Mrs. Bell, I wanted to let you know. Take comfort. My mother and you could have commiserated about their boys.
 
 [03:16:04] Jane Bell:  
 Really,

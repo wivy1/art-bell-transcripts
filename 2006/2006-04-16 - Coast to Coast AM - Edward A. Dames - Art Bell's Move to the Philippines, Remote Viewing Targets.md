@@ -674,10 +674,10 @@ Get it down to within ten miles, and then the the system started to get it. It b
 All right. Well, this will also extend then apparently to some gold. Tell me about this.
 
 [00:57:37] Edward A. Dames:  
-It's a my team as a reward for my team, they asked to go after a gold treasure. We found using remote viewing a strong box that is sitting around in the Sierra foothills, and that is the gold target that I had talked about on your show. Now, in order to complete that promise to you, it looks like I'm going to have to fly to the Philippines to put that gold in your hand for a photo op. No, no, really, I
+It's a my team as a reward for my team, they asked to go after a gold treasure. We found using remote viewing a strong box that is sitting around in the Sierra foothills, and that is the gold target that I had talked about on your show. Now, in order to complete that promise to you, it looks like I'm going to have to fly to the Philippines to put that gold in your hand for a photo op. No, no, really.
 
 [00:58:00] Art Bell:  
-Can't.
+I can't.
 
 [00:58:00] Edward A. Dames:  
 That was a promise; I've got to keep it.

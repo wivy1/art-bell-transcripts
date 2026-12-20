@@ -334,13 +334,7 @@ Yeah, because one of the transformers that-
 Well, wait a minute. We're getting ahead of ourselves here. Yeah. Let's, let's go back. We're- see, we're with your first small contraption. That's all I can think of to call it. And you told me something about throwing a bolt or a screw or something.
 
 [00:13:47] Michael Marcum:  
-Yeah, sheet metal screw. See, I didn't know what this thing was, and it was like- I don't know. I just got the notion to throw a screw in it to see like what it did. I never saw anything like that before. So-
-
-[00:13:58] Art Bell:  
-So.
-
-[00:13:59] Michael Marcum:  
-Kind of like testing it.
+Yeah, sheet metal screw. See, I didn't know what this thing was, and it was like- I don't know. I just got the notion to throw a screw in it to see like what it did. I never saw anything like that before. So, it's kind of like testing it.
 
 [00:14:00] Art Bell:  
 What? Yeah, a screw, I guess, would be as good as anything else.

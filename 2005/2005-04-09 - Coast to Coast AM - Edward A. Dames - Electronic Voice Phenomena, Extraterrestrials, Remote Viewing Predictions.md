@@ -481,10 +481,10 @@ Now we have no way to look to know where we are. We know that the event is an ea
 Right.
 
 [00:57:55] Edward A. Dames:  
-The area in Indonesia is so homogeneous, particularly where the earthquake occurred. It's so homogeneous that everything looks the same. So even even when we sketch the the nearest unique features, it's very difficult to pinpoint where we are in Asia. So we had to go with just the geofix techniques and the geofix positions. In the case of the this next event, which happens to be not an earthquake but a volcano, an extremely powerful, dangerous eruption, very very powerful, an eruption that we've sketched. That is potentially very deadly to the people that live there. In fact, the last time this mountain erupted, the last time this area erupted, it took 150 people with it. This time, the potential that it is is much larger in terms of death.
+The area in Indonesia is so homogeneous, particularly where the earthquake occurred. It's so homogeneous that everything looks the same. So even even when we sketch the the nearest unique features, it's very difficult to pinpoint where we are in Asia. So we had to go with just the geofix techniques and the geofix positions. In the case of the this next event, which happens to be not an earthquake but a volcano, an extremely powerful, dangerous eruption, very very powerful, an eruption that we've sketched. That is potentially very deadly to the people that live there. In fact, the last time this mountain erupted, the last time this area erupted, it took 150 people with it. This time, the potential is much larger in terms of death.
 
 [00:58:45] Art Bell:  
-All right, you're but
+All right.
 
 [00:58:46] Edward A. Dames:  
 But the volcano itself is so unique in terms of its geomorphology and the way it appears to the eye that when I sketch it, it's very easy to go to all the volcanoes in New Zealand because that's where our new techniques took us and match up the sketch with that particular mountain. Very easy indeed.

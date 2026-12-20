@@ -31,75 +31,75 @@ Right,
 [00:08:15] Linda Moulton Howe:  
 And remember a couple weeks ago I interviewed the museum's secretary treasurer Max Littell and two scientists who had examined that copper and silver fragment. Physics professor C. B. Moore was not certain what it is, but hypothesized it might be a piece of microphone diaphragm from a radio transmitter used in the once top secret high altitude balloon experiments called Project Mogul that most of us have read about. Well, Max Littell sent a photograph of this artifact to Dr. Jesse Marcel Jr., son of the late Jesse Marcel, who worked in Air Force intelligence and who traveled to the ranch between Corona and Roswell in early July 1947, where the rancher Max Brazel said that he found this material, and there Jesse Marcel Sr. and others gathered fragments of what was called a crashed flying saucer. Jesse Marcel Sr. took several fragments and small thin I-beam like structures home to show his family. His young son Jesse Jr. had his hands on several of the pieces that his father brought to the house. And today, I talk with Doctor Marcel about how he would compare what he saw with his own eyes to the unidentified artifact delivered to the Roswell Museum. And now, Doctor Jesse Marcel Jr.
 
-[00:09:37] Jesse Marcel Jr.:  
-It resembles a lot of stuff that was there, you know, metal fragments. That it's kind of a generic description. I you know I can't say Absolutely yes, it was part of the wreckage. Or actually, no, it wasn't. Just you know, I don't recall seeing a copper coloration to it like that piece turned in hand. But but that either here and there, you know, it certainly could have been another part of it, yeah, wreckage. But it, you know, I can't say yes or no, but it does resemble a lot of what I had seen, with the exception of the copper coloring on it. Now,
+[00:09:37] Jesse Marcel Jr. (recording):  
+It resembles a lot of stuff that was there, you know, metal fragments. That it's kind of a generic description. I you know I can't say Absolutely yes, it was part of the wreckage. Or actually, no, it wasn't. Just you know, I don't recall seeing a copper coloration to it like that piece apparently has. But but that either here and there, you know, it certainly could have been another part of it, yeah, wreckage. But it, you know, I can't say yes or no, but it does resemble a lot of what I had seen, with the exception of the copper coloring on it. Now,
 
-[00:10:11] Linda Moulton Howe:  
+[00:10:11] Linda Moulton Howe (recording):  
 Did you personally handle the debris that night when your dad brought it home?
 
-[00:10:15] Jesse Marcel Jr.:  
+[00:10:15] Jesse Marcel Jr. (recording):  
 Yes.
 
-[00:10:16] Linda Moulton Howe:  
+[00:10:16] Linda Moulton Howe (recording):  
 And did you experience crumpling some and it flexing out?
 
-[00:10:21] Jesse Marcel Jr.:  
+[00:10:21] Jesse Marcel Jr. (recording):  
 No, I did not. No, I all I did was handle it. I looked at it. I didn't try to tear it or do anything with it except just just handle it and kind of look at it, kind of wonder what the stuff is.
 
-[00:10:32] Linda Moulton Howe:  
+[00:10:32] Linda Moulton Howe (recording):  
 And the color you remember
 
-[00:10:35] Jesse Marcel Jr.:  
+[00:10:35] Jesse Marcel Jr. (recording):  
 Is more like a dull aluminum finish. It it wasn't really reflective, you know. It's kind of more of a dull aluminum. I guess you know if you want to take some aluminum wrap, you know, core wrap. One side is real shiny, the other side is kind of dull. It'll be more like the dull side.
 
-[00:10:53] Linda Moulton Howe:  
+[00:10:53] Linda Moulton Howe (recording):  
 Okay. And when could you describe again? Were you looking or handling both pieces that appear to be torn, as well as those little tiny eye beams? And could you describe them again?
 
-[00:11:09] Jesse Marcel Jr.:  
+[00:11:09] Jesse Marcel Jr. (recording):  
 Well, you know, again, the the metal, the foil-like ribbon was just exactly that. It looked like pieces of of a type of metal foil, very thin and very light. I did not try to bend it, stress it like other people had all I'd heard later that people had, but I did not do that myself. And there's a lot of that all, a lot of that kind of debris. And of course the the I-beam, or what I would call a I-beam, you know, that's my memory now that it was an I-beam, but it was a beam that had some writing on the inside surface of it.
 
-[00:11:42] Linda Moulton Howe:  
+[00:11:42] Linda Moulton Howe (recording):  
 And it was about how wide the beam?
 
-[00:11:46] Jesse Marcel Jr.:  
+[00:11:46] Jesse Marcel Jr. (recording):  
 Well, no, I would say three eighths of an inch wide. You know, dimension with a, or maybe not quite three eighths.
 
-[00:11:56] Linda Moulton Howe:  
+[00:11:56] Linda Moulton Howe (recording):  
 And and the color of the symbols was.
 
-[00:12:02] Jesse Marcel Jr.:  
+[00:12:02] Jesse Marcel Jr. (recording):  
 Oh, they were violet, purple, too.
 
-[00:12:04] Linda Moulton Howe:  
+[00:12:04] Linda Moulton Howe (recording):  
 Not coppery.
 
-[00:12:06] Jesse Marcel Jr.:  
-Not coppery.
+[00:12:06] Jesse Marcel Jr. (recording):  
+Not coppery, no. Definitely not coppery.
 
-[00:12:07] Linda Moulton Howe:  
+[00:12:07] Linda Moulton Howe (recording):  
 Okay.
 
 And so, from your memory of what your dad brought home that night, there was nothing that had a copper and silver mix.
 
-[00:12:17] Jesse Marcel Jr.:  
+[00:12:17] Jesse Marcel Jr. (recording):  
 Not that I remember. Of course, it was under kitchen lights, and you know, just a regular incandescent light. But I don't recall any coppery type tones to it. In terms
 
-[00:12:27] Linda Moulton Howe:  
+[00:12:27] Linda Moulton Howe (recording):  
 Of your father, or you, or anybody having having secretly kept any part of that over all these years, with all these pieces emerging, would you be willing to say now if you if you or your father kept any?
 
-[00:12:46] Jesse Marcel Jr.:  
+[00:12:46] Jesse Marcel Jr. (recording):  
 No, I didn't. We definitely did not keep it because we kept. So when we finished looking at it, we put it back in the boxes and put it back in the cart and took off with it. So, but definitely did not keep any pieces of it. And
 
-[00:13:00] Linda Moulton Howe:  
+[00:13:00] Linda Moulton Howe (recording):  
 In terms of remembering any discussion by your father about whether or not he learned of any laboratory results.
 
-[00:13:08] Jesse Marcel Jr.:  
+[00:13:08] Jesse Marcel Jr. (recording):  
 He never confided that with me. The one thing that we did do shortly before he died, maybe a couple years, year or two before he died, was to kind of compare our mental notes on this thing as to what it looked like, the color of writing in the eye beam or the beam, whatever, and the description of the metal foil. We compared notes with that, and we both recall the same.
 
-[00:13:34] Linda Moulton Howe:  
+[00:13:34] Linda Moulton Howe (recording):  
 Since there is now what appears to be, anyway, testimony emerging that would say that there were a number of crash sites in different localities, and even confusion now about whether there was a crash site between Corona and Roswell, or a crash site that was further toward the Capulin Mountain. Do you know if you're right now? Could you say whether your father ever defined the latitude and longitude where he was?
 
-[00:14:04] Jesse Marcel Jr.:  
+[00:14:04] Jesse Marcel Jr. (recording):  
 No, I. He never told me about that. He did say, "I think he was involved in only one collection area, and that was one on Roswell's ranch."
 
 [00:14:12] Linda Moulton Howe:  
@@ -499,7 +499,7 @@ That's exactly what it is.
 Right,
 
 [00:53:13] Dannion Brinkley:  
-We have to alert people to that, because I believe are that without us establishing our freedom in our own medical treatments and what we go after, we were losing a battle that is one of the serious, most important quality battles for the quality of human human dignity that'll never come about. And do you know also that one of my predictions that that came about that I had was where America would be.
+We have to alert people to that, because I believe are that without us establishing our freedom in our own medical treatments and what we go after, we were losing a battle that is one of the serious, most important quality battles for the quality of human dignity that will ever come about. And do you know also that one of my predictions that that came about that I had was where America would be.
 
 [00:53:42] Art Bell:  
 Yes, that that is what I want to ask you about.

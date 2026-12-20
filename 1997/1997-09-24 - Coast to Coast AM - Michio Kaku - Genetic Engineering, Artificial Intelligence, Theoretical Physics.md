@@ -586,7 +586,7 @@ That's right, and that's what Jimmy the Greek would do. He would say these milli
 [00:58:12] Art Bell:  
 All right, Doctor, hold it there where the bottom needle. And once again, we'll be right back. Dr. Michio Kaku is my guest, and he will be right back.
 
-[00:58:24] Unknown Speaker 1:  
+[00:58:24] Ross Mitchell (recording):  
 Here again is Art Bell.
 
 [00:58:30] Art Bell:  
@@ -778,7 +778,7 @@ It could be self-annihilation.
 [01:17:23] Art Bell:  
 Self-annihilation. All right, hold it right there, and we'll be right back. Top of the hour, Dr. Michio Kaku is my guest, professor of theoretical physics. I'm Art Bell, and this is Coast to Coast AM. Dr. Kaku, keep listening. We'll be right back.
 
-[01:18:23] Unknown Speaker 1:  
+[01:18:23] Ross Mitchell (recording):  
 Now again, here's Art.
 
 [01:18:24] Art Bell:  
@@ -946,10 +946,10 @@ Yes and no. If the wormhole connects our universe with itself, like a handle, yo
 [01:34:24] Art Bell:  
 I understand. All right, stay right where you are. Hold on, we're at the bottom of the hour. We have to break here. Clock says we have to break. Sorry, Dr. Michio Kaku is my guest. I'm Art Bell from the High Desert. This is Coast to Coast AM with a hurricane approaching.
 
-[01:34:46] Ross Mitchell:  
+[01:34:46] Ross Mitchell (recording):  
 This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
-[01:34:52] Unknown Speaker 1:  
+[01:34:52] Ross Mitchell (recording):  
 Now again, here's Art.
 
 [01:34:53] Art Bell:  
@@ -1351,7 +1351,7 @@ You got to be careful. And if the satellite is very far away, so they're station
 [02:11:32] Art Bell:  
 Hopefully stationary. The satellite I'm using, GE One. Interestingly, a couple of weeks ago, Doctor, suddenly lost Earth lock. Is what GE Americom said, and we went off the air. It was quite an incident. That's right. Oh, that is right. Yes, Doctor, stay right where you are, and we'll be right back. This is Coast to Coast AM.
 
-[02:12:05] Unknown Speaker 1:  
+[02:12:05] Ross Mitchell (recording):  
 Now here again is Art.
 
 [02:12:06] Art Bell:  
@@ -1672,7 +1672,7 @@ Right,
 [02:31:38] Art Bell:  
 All right. I wanted to get that out. Stand by, we'll be right back to you, doctor. I'm Art Bell, and this is Coast to Coast AM from the High Desert, where a hurricane is bound.
 
-[02:31:53] Unknown Speaker 1:  
+[02:31:53] Ross Mitchell (recording):  
 Here is Art Bell.
 
 [02:31:54] Art Bell:  

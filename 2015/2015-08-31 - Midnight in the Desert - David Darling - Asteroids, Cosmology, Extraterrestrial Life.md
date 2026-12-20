@@ -674,7 +674,7 @@ I'm talking on my Android phone.
 That's fine.
 
 [01:27:29] Caller 5 (Timothy):  
-My question for Doctor Darling was, what was his thoughts on fast radio bursts? I think the last one happened Australia in May 2010- 2014, I'm sorry.
+My question for Doctor Darling was, what was his thoughts on fast radio bursts? I think the last one happened Australia in May 2010... 2014, I'm sorry.
 
 [01:27:46] Art Bell:  
 I missed it. Fast what?

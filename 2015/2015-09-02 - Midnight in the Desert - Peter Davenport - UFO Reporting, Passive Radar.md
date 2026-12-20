@@ -779,10 +779,10 @@ Carter. Carter,
 I'm sorry, Carter, of course, Clinton. So you, anyway, you think that he stumbled over something or was dragged somewhere and injured himself that way at the notification point or so of that incident?
 
 [01:43:11] Peter Davenport:  
-Yeah, let me give our audience a little tidbit that they can do on their own to try to confirm or repudiate what I've just said. The issue of Newsweek that was published after Vice President Cheney injured his hunting partner, I think, down in
+Yeah, let me give our audience a little tidbit that they can do on their own to try to confirm or repudiate what I've just said. The issue of Newsweek that was published after Vice President Cheney injured his hunting partner, I think, down in Texas.
 
 [01:43:32] Art Bell:  
-Texas. Oh yes, I remember that.
+Oh yes, I remember that.
 
 [01:43:34] Peter Davenport:  
 Injured him with a 28 gauge, shot him in the face. Well, in the article in Newsweek that addresses that, they talk about how President Bush and Vice President Cheney were moved by the Secret Service on the day of the 9/11 attacks, and both of them protested, according to that article, protested how they had been handled on the day of those attacks. Apparently, Vice President Cheney had been picked up like a telephone pole by two or more Secret Service agents and had been raced to a waiting vehicle, and he didn't like being handled that way, and I presume they did something similar to President Bush, and that tells us that in times of crisis, the Secret Service goes to extreme measures to race a commander-in-chief to a waiting vehicle to get him moved to a military safe area. So I think we have some evidence, maybe not proof, but some evidence as to how President Clinton might have been handled and why he might have been injured as a result of his evacuation to a military safe area.

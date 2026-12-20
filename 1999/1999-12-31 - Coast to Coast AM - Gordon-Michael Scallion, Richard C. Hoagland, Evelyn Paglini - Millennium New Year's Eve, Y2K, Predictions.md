@@ -1922,9 +1922,6 @@ What goes up must come down. That's been the real fear here in several neighborh
 [03:19:13] Sam Litzinger:  
 Don't bother wishing San Francisco artist and writer Dwayne Newtron a happy new millennium. He and about a dozen other folks took to the streets of San Francisco to protest what he says is millennium hype. Newtron says the millennium doesn't really begin until next year. Besides, the whole calendar thing is entirely arbitrary. He says this Y two K hoopla just makes people spend and drink too much. I'm Sam Litzinger, CBS News. To make this commercial.
 
-[03:20:12] Ross Mitchell:  
-It's full of pride, in a world made of steel, made of stone. When I hear the music, close my eyes, feel the rhythm.
-
 [03:20:34] Art Bell:  
 Good morning, everybody. Less than one hour now, and the millennium passes right over my head. There is a feeling out there, isn't there? Worldwide, across this country and across the whole world. It's going to be a wild one. And we're going to be here all night long.
 
@@ -2473,26 +2470,11 @@ Ah, well, that's really sick. That's the kind of stuff the FBI is looking at. I 
 [03:39:04] Art Bell:  
 Personally, appreciate the call, sir.
 
-[03:39:06] Unknown Speaker 18:  
-Me too And when I tried it I could see you fall.
-
 [03:39:57] Art Bell:  
 From the high desert, this is Coast to Coast AM. Happy New Year in about 31 minutes. It's gonna be our turn out here on the West Coast.
 
-[03:40:09] Unknown Speaker 18:  
-You taught it to me too Exactly what you do And now you love me too.
-
 [03:40:17] Unknown Speaker 23:  
 AM 840 KXNT. Look back on your childhood.
-
-[03:40:25] Unknown Speaker 24:  
-Do I want? Will I want?
-
-[03:40:28] Art Bell:  
-Oh baby, you
-
-[03:40:30] Ross Mitchell:  
-Know what I like Chantilly lace and a pretty face And a pony's tail hanging down And a wiggle in the wall And a giggle in the tall Make the world go round.
 
 [03:40:44] Art Bell:  
 Boy, think about it. Our oldies are now really getting old.

@@ -858,10 +858,10 @@ Twelve twenty? I’m sorry.
 Twenty-three. The year 23.
 
 [01:27:46] Art Bell:  
-By the year 2300? By the
+By the year 2300?
 
 [01:27:47] Robert Ghost Wolf:  
-Year 20 and 3.
+By the year 20 and 3.
 
 [01:27:51] Art Bell:  
 Oh, 23. I see. Two zero two three. I’m sorry.

@@ -680,7 +680,7 @@ That was one of the most comforting things that they talked about. That they kne
 You know, you're sitting on a planet 50 million miles away, it's rotating every 24 hours, 37 minutes, and a few seconds, and it's as reliable and as predictable, Art, as sunrise tomorrow morning.
 
 [01:09:56] Art Bell:  
-Well, I track NOAA satellites here from my home, and they are utterly, totally, completely reliable. You get the signal when you're supposed to, and it goes away when they say it will. The idea is these people. So could is it possible? Is it possible that they missed it by ten minutes, or is that some sort of story? Marvin,
+Well, I track NOAA satellites here from my home, and they are utterly, totally, completely reliable. You get the signal when you're supposed to, and it goes away when they say it will. It's as simple as that. So could is it possible? Is it possible that they missed it by ten minutes, or is that some sort of story? Marvin,
 
 [01:10:17] Marv Czarnik:  
 My estimation, it has to be a story. It can't be an oversight unless we've thrown away thirty five years of experience in running missions. Someone out there at the control site should have been yelling into the headsets that hey, you've got five minutes to go or ten minutes to go. The loss of signal, send the command. Yeah, and you know the time for acquisition and loss of signal has got to be known very precisely. Unless we've gone backwards, what is all this thirty five, forty years of experience worth if we've lost it, we thrown it away? What has happened to NASA?
@@ -2192,7 +2192,7 @@ Question for you, quick one and one and a half for Richard. Art, did you get a l
 I'm sorry I don't recall.
 
 [02:57:46] Caller 6 (Bill):  
-Okay, I'll send I'll re-read it and send it to you. Richard, is there any way of calculating from the what's sticking out of the ground the relationship in distance of the bases of the pyramids? Yep. And there thereby being able to calculate what other structures might be buried.
+Okay, I'll rewrite it and send it to you. Richard, is there any way of calculating from the what's sticking out of the ground the relationship in distance of the bases of the pyramids? Yep. And there thereby being able to calculate what other structures might be buried.
 
 [02:58:05] Richard C. Hoagland:  
 Excellent question. They're if I'm right, they're the same size as what we're seeing at Cydonia, except the Cydonia pyramids are not buried, and they're also made of pretty stern stuff. If you think of the volume of water and you do the hydrological calculations based on Earth examples like the scablands of Eastern Washington come to mind. The plucking force, this vacuum flow behind water flow in the downstream position, right, is tons per square feet, and it's ripped off that downstream side on the exposed flank of the northern pyramid, which protected because of the inhibition of the vortex formation. The same kind of force being applied to the side we see of the left-hand pyramid, which still retains its covering, and all of this is calculable. All of this is within current physics, and when you strip away in your imagination, the treatise level, it looks as if the size of these things is very comparable, about a mile square to the things we're seeing at Cydonia.
@@ -2336,7 +2336,7 @@ Well, all right. First time caller line, you're on the air with Richard C. Hoagl
 Hi, Rich. I've looked at the site myself. I saw it tonight for the first time, and I'm sorry. To me, it looks like a natural formation. It looks like something I've seen in the Southwest many times. I don't see the details that you have described. Yes, I can see they're in there, but it still is natural to me, and I just have a very hard time buying this whole story.
 
 [03:05:55] Richard C. Hoagland:  
-Well, the way that you heard Ron Nicks, who's a geologist of 30 plus years' experience, in desert terrain out here in the Southwest, saying that he has major problems in explaining this in terms of natural models.
+Well, but wait a minute. You heard Ron Nicks, who's a geologist of 30 plus years' experience, in desert terrain out here in the Southwest, saying that he has major problems in explaining this in terms of natural models.
 
 [03:06:09] Art Bell:  
 Yeah, that's what I'm hanging my hat on too, caller. I'm not a geologist. I see what he described, and if it is as he described, I mean he's got 30 years behind him, then it is anomalous, and it's reasonable to ask, okay, what is it?

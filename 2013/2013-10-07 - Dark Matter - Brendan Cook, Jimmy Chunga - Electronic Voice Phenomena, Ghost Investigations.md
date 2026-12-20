@@ -979,10 +979,10 @@ Yeah, exactly. And you're right. There is nothing. You know, we're not selling a
 Show and scare maybe
 
 [01:22:21] Brendan Cook:  
-For our own benefit, and then we show people, and they can believe what they want. And then we say, you know what? Go out and get a recorder and
+For our own benefit, and then we show people, and they can believe what they want. And then we say, you know what? Go out and get a recorder and do it yourself.
 
 [01:22:31] Art Bell:  
-Do it yourself. Yeah, that's right.
+Yeah, that's right.
 
 [01:22:33] Jimmy Chunga:  
 And it's one of those things that's so frustrating to me about people that want to have, you know, they want to offer up, you know, certification or diplomas because anyone can grab an analog cassette tape recorder and go out and try this. You know, we at the GIS we don't recommend you do it in your own home. That's something we recommend you stay far away from. However, it does not require.

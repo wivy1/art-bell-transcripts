@@ -163,13 +163,7 @@ I have, and it's been an incredible adventure. When I chose to spend my life doi
 I sure get it. I mean, the reason for all of this is to fix real world problems.
 
 [00:18:18] Gregory Paxson:  
-Absolutely.
-
-[00:18:19] Art Bell:  
-Not-
-
-[00:18:20] Gregory Paxson:  
-This is not speculative. This is people don't pay me just for the hell of it.
+Absolutely. This is not speculative. People don't pay me just for the hell of it.
 
 [00:18:24] Art Bell:  
 Of course. Of course.

@@ -1609,19 +1609,7 @@ He
 Even said that there are beings that have come down to this planet or coming that are not necessarily what they appear to be. And in this vision that I had, I was shown exactly that, and I was shown that we're that there's a great deception that is going on on this planet. But there are also, if you want to call them good aliens, which I believe that they are angelic, there is that also going on.
 
 [02:44:16] Art Bell:  
-Well, sir, there's. Look, you're welcome to believe whatever you want to believe,
-
-[02:44:20] Caller 21 (Machine Gun John):  
-And I have no
-
-[02:44:21] Art Bell:  
-Corner on
-
-[02:44:21] Caller 21 (Machine Gun John):  
-The
-
-[02:44:22] Art Bell:  
-Absolute truth about it. So, if you want to believe that all of it is religion, one way or the other, you know, UFOs, good or bad, angels or whatever you want to believe, I have no problem with that.
+Well, sir, there's. Look, you're welcome to believe whatever you want to believe. And I have no corner on the absolute truth about it. So, if you want to believe that all of it is religion, one way or the other, you know, UFOs, good or bad, angels or whatever you want to believe, I have no problem with that.
 
 [02:44:32] Caller 21 (Machine Gun John):  
 Well, I'd like to also say that in the Bible, God says that He left an ensign in Gaza for the nations to see, and I would suggest that this ensign would be the pyramids. I mean, it says in Gaza, and I would also like to say that as far as prophecy goes, that thousands of years ago there were prophets in the Bible as well as Christ that predicted the very things that are being talked about by people today. But I would also like to say that according to those prophecies, that the enemy of our own well-being would also prophesy to us in accordance with those things, and then he would also slip in some things there that would not really be entirely correct. And as far as the vision that I had goes, I mean, I saw horrendous things happening on this planet, also.

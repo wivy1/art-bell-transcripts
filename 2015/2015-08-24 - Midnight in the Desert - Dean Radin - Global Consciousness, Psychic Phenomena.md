@@ -171,10 +171,10 @@ In the middle of the desert, very isolated from the rest of the world, but betwe
 Can I ask a quick question? Stupid question: Is the amount of intention or consciousness affected by the quantity of drugs consumed?
 
 [00:19:52] Dean Radin:  
-Well, it's a very good question, and
+Well, it's a very good question.
 
 [00:19:54] Art Bell:  
-One that can be answered at Burning Man.
+And one that can be answered at Burning Man.
 
 [00:19:56] Dean Radin:  
 Yes, although we don't have a good control.

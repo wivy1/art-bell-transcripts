@@ -41,16 +41,16 @@ Negative nature.
 In this case, I I really don't know whether these changes bode ill or good for us. Considering if the status quo has not been good for us, I think changes at least got a fifty-fifty shot of you know boding better for us. So I'm encouraged by the developments, particularly the fact that you're going to get a chance to talk to Dr. Mitchell directly tomorrow night, which I have been unable to to achieve. And obviously, I have a couple of questions I would like to pass along for you to ask him.
 
 [00:03:34] Art Bell:  
-I thought on my
+I thought you might.
 
 [00:03:35] Richard C. Hoagland:  
-Behalf,
+On my behalf.
 
 [00:03:35] Art Bell:  
-And I will
+And I will.
 
 [00:03:36] Richard C. Hoagland:  
-Have thought yes.
+I thought you might have thought, yes.
 
 [00:03:37] Art Bell:  
 So if you had Dr. Mitchell here now, what would you ask?
@@ -2726,19 +2726,19 @@ Works.
 Yeah, more energy out than is coming in. And Harold Aspden, who's a physicist in England, actually is proposing in the literature an explanation for cold fusion, which is really not fusion; it's hyperdimensional physics.
 
 [02:50:40] Art Bell:  
-I recall the two scientists up in Utah said, " We've got it, we've got it, we've got it." We've got it. They said, and then everybody took a look at it and they said, " No, everybody
+I recall the two scientists up in Utah said, " We've got it, we've got it, we've got it." We've got it. They said, and then everybody took a look at it and they said, "No, you don't."
 
 [02:50:49] Richard C. Hoagland:  
-Didn't take
+No, everybody didn't take a look at it.
 
 [02:50:50] Art Bell:  
-A look." Well, a lot of people took a look at it. There was an
+Well, a lot of people took a look at it.
 
 [02:50:51] Richard C. Hoagland:  
-Intense political hatchet job carried out on these two gentlemen, who are now very nicely funded by the Japanese in France
+There was an intense political hatchet job carried out on these two gentlemen, who are now very nicely funded by the Japanese in France, by your leave.
 
 [02:50:59] Art Bell:  
-By relief. Exactly what I heard. Yes.
+Exactly what I heard. Yes.
 
 [02:51:02] Richard C. Hoagland:  
 Okay. And are are going to make money for somebody else, but not for us here in the United States. No, Gene Mallove, who has impeccable credentials and more important, and impeccable curiosity, would be a very valued guest for you to have. And this is why, because Gene will cite you chapter and verse of all kinds of stunningly credible institutions, ranging from Los Alamos to to North American Rockwell, the folks that built the Apollo Command Service Module.

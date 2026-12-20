@@ -1908,10 +1908,10 @@ About this. Okay, I've been following conventions for about these political conv
 Well, I believe that for one thing. Well, because Republicans generally have more disposable income. No, well, that's the truth.
 
 [02:19:14] Caller 44:  
-No, I
+No.
 
 [02:19:14] Art Bell:  
-Mean, you look at you look at you look, sir. You look, sir. You look at the number of millionaires who are delegates in the Republican Party convention versus the Democrats, and right there, I tell you the story.
+I mean, you look at you look at you look, sir. You look, sir. You look at the number of millionaires who are delegates in the Republican Party convention versus the Democrats, and right there, I tell you the story.
 
 [02:19:27] Caller 44:  
 Well, okay. What do you think? Do you think this should be a legitimate issue, or you know, on this Morris thing, or you know, is this kind of a grasp last gasp, last grasp of a straw, or whatever?

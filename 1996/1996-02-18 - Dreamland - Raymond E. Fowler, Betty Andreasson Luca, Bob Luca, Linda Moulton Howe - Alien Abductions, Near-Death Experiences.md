@@ -793,7 +793,7 @@ Okay. And at the tree top level,
 What's probably twenty, thirty feet above above the tops of the tallest tree there. Okay. And it's up there, and it's like they're staring over at me. Mm And and it's like I'm standing still, and it's almost like I'm scared to even swallow.
 
 [01:37:08] Unknown Speaker 4 (recording):  
-Mm hmm. You know, I'm thinking if I stand real still, maybe maybe they didn't even see me. You know. And and anyway, somewhere in this situation, and and this really sounds like BS, Sean. It's like over there, way these specks clustered together, and. wolf with horns and a long tail. And the specks collected together, and they move towards me real fast. But it's like I couldn't even duck. And it's like when they get to me, it's like I got an electric shock, which really makes it sound like a B.S. shot.
+Mm hmm. You know, I'm thinking if I stand real still, maybe maybe they didn't even see me. You know. And and anyway, somewhere in this situation, and and this really sounds like BS, Sean. It's like over there, way these specks clustered together, and it's like they collected together in the shape of a wolf with horns and a long tail. And the specks collected together, and they move towards me real fast. But it's like I couldn't even duck. And it's like when they get to me, it's like I got an electric shock, which really makes it sound like a B.S. shot.
 
 [01:38:01] Linda Moulton Howe (recording):  
 No.

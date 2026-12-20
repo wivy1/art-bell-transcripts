@@ -26,13 +26,7 @@ Yeah, I was wanting to ask you if someone did go back in time 30 years.
 Yes.
 
 [00:27:11] Caller 1:  
-Wouldn't we already know about that through history books and such? Or
-
-[00:27:16] Art Bell:  
-I don't.
-
-[00:27:17] Caller 1:  
-Would we not because our history books are?
+Wouldn't we already know about that through history books and such? Or would we not because our history books are still on this side?
 
 [00:27:19] Art Bell:  
 I don't know, sir. I don't know. I mean, you take this article for example. It's from Pravda, just released, and you know, you hear of this kind of thing, and I'm sure it'll go, you know, for some people in one ear and out the other. But that article was incredible. So maybe. I don't know. I don't know. Maybe.

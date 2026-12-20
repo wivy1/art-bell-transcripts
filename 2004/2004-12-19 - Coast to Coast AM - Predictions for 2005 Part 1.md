@@ -2636,7 +2636,7 @@ Christmas Day,
 I believe -
 
 [02:18:36] Art Bell:  
-2005 or 2000 -
+2005 or 2005?
 
 [02:18:38] Caller 47 (Scott):  
 Well, this year, but in 2005, I believe that that'll be made illegal for churches to do that and for churches to be on television.

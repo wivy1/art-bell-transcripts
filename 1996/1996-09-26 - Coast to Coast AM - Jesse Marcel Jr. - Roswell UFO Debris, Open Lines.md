@@ -1523,13 +1523,7 @@ Passed on. But it's the tourist attraction down in South Miami in the Homestead 
 Pretty selfish to, you know, leave the world with such incredible secrets.
 
 [01:33:17] Stu:  
-Yeah, I would imagine so. And
-
-[01:33:19] Art Bell:  
-It's
-
-[01:33:19] Stu:  
-The tourist attraction. I have some pictures of it that I've taken. If you like, I'll send them to you.
+Yeah, I would imagine so. And it's the tourist attraction. I have some pictures of it that I've taken. If you like, I'll send them to you.
 
 [01:33:22] Art Bell:  
 I would love it.

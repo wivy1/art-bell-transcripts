@@ -1088,10 +1088,10 @@ The old days. Rather than bouncing around in a choppy plane, you would float, an
 Would it? Well, there's an interesting question. Would so at a couple of days to get there? That would mean you'd be traveling at a speed of what, roughly?
 
 [01:30:36] Charles Proser:  
-I don't know. Take 62,000 divided by two or three days, but well,
+I don't know. Take 62,000 divided by two or three days, but—
 
 [01:30:43] Art Bell:  
-Somebody will do the math for us.
+Well, somebody will do the math for us.
 
 [01:30:44] Charles Proser:  
 Somebody will do the math. You should have Brad Edwards on, and he can give you all the exotic details. I'm just a filmmaker here. I failed chemistry in tenth grade.

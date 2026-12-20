@@ -1205,10 +1205,10 @@ And I believe that Frank actually sent this message to ten of his fellow academi
 Was the in in view of that then? In the movie Contact, the initial contact was a sequence of prime numbers, which one would presume would be a pretty good starting off launching point. In other words, give them something that's absolutely unmistakable in rhythm. A bitmap would be would appear to be somewhat random, if you didn't know what it was and how to decode it. So why not open up with something like the primes, as they did in that movie. Does that make sense?
 
 [01:28:31] Seth Shostak:  
-Well, it may. People have suggested that you know that maybe what we'll pick up from the aliens is the value of pi. I, you know, that would identify it as an alien signal, all right. But I'd be really, personally, very disappointed if they sent us the value of pi. I mean, I learned the value of pi in junior high school, or maybe earlier. I
+Well, it may. People have suggested that you know that maybe what we'll pick up from the aliens is the value of pi. I, you know, that would identify it as an alien signal, all right. But I'd be really, personally, very disappointed if they sent us the value of pi. I mean, I learned the value of pi in junior high school, or maybe earlier.
 
 [01:28:48] Art Bell:  
-Don't.
+I don't.
 
 [01:28:49] Seth Shostak:  
 Yeah, if that's the best they can do.

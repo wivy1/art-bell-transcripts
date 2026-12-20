@@ -349,13 +349,13 @@ Yes, I agree. They're not. So I consider it the next thing to the smoking gun of
 I'm thirsting for the second half of this. Carrots and cabbages are the last words you hear about it, and then that's it.
 
 [00:31:49] Art Bell:  
-I will consider the prospect of doing it. How's-
+I will consider the prospect of doing it.
 
 [00:31:53] Caller 6 (Jason):  
 I'll get an online petition. I am not alone in my thirst for this knowledge.
 
 [00:31:56] Art Bell:  
-All right, my friend. Thank you. Well, the Spiricom tapes. I did something nobody in broadcasting has ever done, and I played about I think it was about a forty-minute segment of the Spiricom tapes. George Meeks' lifelong research, and they had an active, ongoing conversation with the person on the other side. They created a series of tone generators and electronic equipment that actually allowed an ongoing conversation with the other side. I mean, so ongoing that the spirit on the other side, who was somewhat technical, actually helped out in the development of the equipment that made the voice even more legible coming from the other side. It was absolutely amazing. West of the Rockies, you're on the air. Hi. Hello.
+All right, my friend. Thank you. Well, the Spiricom tapes. I did something nobody in broadcasting has ever done, and I played about I think it was about a forty-minute segment of the Spiricom tapes. George Meek's lifelong research, and they had an active, ongoing conversation with the person on the other side. They created a series of tone generators and electronic equipment that actually allowed an ongoing conversation with the other side. I mean, so ongoing that the spirit on the other side, who was somewhat technical, actually helped out in the development of the equipment that made the voice even more legible coming from the other side. It was absolutely amazing. West of the Rockies, you're on the air. Hi. Hello.
 
 [00:32:48] Caller 7:  
 Hello, Art?

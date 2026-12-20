@@ -487,16 +487,10 @@ Ah, no, we've never had such a problem, and we've done similar shows numerous ti
 Did you really?
 
 [00:58:21] Kris Sherwood:  
-No, I
-
-[00:58:21] Art Bell:  
-Didn't.
-
-[00:58:21] Kris Sherwood:  
-We
+No, I think we did.
 
 [00:58:22] Art Bell:  
-We oh oh no yes we had a power outage but you're not connecting to me on the telephone you're connecting to The network in California, so it's on your phone.
+Oh, no, yes, we had a power outage but you're not connecting to me on the telephone you're connecting to The network in California, so it's on your phone.
 
 [00:58:33] Kris Sherwood:  
 Oh, I see. Oh, gosh. Okay. Well, maybe there's some local problem going on that we're not aware of.

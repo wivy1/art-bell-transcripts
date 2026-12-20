@@ -623,7 +623,7 @@ Oh, that was in. I'm horrible with dates. That was in ninety. I mean, eighty-six
 Hold on a second.
 
 [01:15:03] Lyn Buchanan:  
-Wasn't.
+No, it wasn't.
 
 [01:15:03] Paul H. Smith:  
 He is horrible with dates.
@@ -827,16 +827,10 @@ Yes, the data I had did not specifically match a weather balloon, but it it did 
 All right, Joe. A fact for you from Orange County, Art. In reading Joseph's book Mind Trek, by the way, I thought was a great book. He talks about a stage in which he sees creatures or ghosts or spirits, and the person wants to know: Does everybody who remote views eventually get there?
 
 [01:36:04] Joseph McMoneagle:  
-In in regard to what what they're referencing, are some chapters in there where I was discussing my interaction with what you might call entities? That this took place essentially as an experience outside of remote viewing. I want to make that very clear. While these these may have been a personal experience that I think is valid, they they were not. This information was not obtained. These are the remote viewing. I believe it's my personal belief, based on 19 years of participation in the project and in the remote viewing that I've done. It's my personal belief that that we are by nature essentially existing in two worlds: one foot physical and one foot in the spiritual. And to ignore the experiences from a spiritual side would be tantamount to cutting off the
+In in regard to what what they're referencing, are some chapters in there where I was discussing my interaction with what you might call entities? That this took place essentially as an experience outside of remote viewing. I want to make that very clear. While these these may have been a personal experience that I think is valid, they they were not. This information was not obtained. These are the remote viewing. I believe it's my personal belief, based on 19 years of participation in the project and in the remote viewing that I've done. It's my personal belief that that we are by nature essentially existing in two worlds: one foot physical and one foot in the spiritual. And to ignore the experiences from a spiritual side would be tantamount to cutting off the left leg, so to speak.
 
 [01:37:03] Art Bell:  
-Left leg, so
-
-[01:37:03] Joseph McMoneagle:  
-To
-
-[01:37:03] Art Bell:  
-Speak. All right. Ah, here. Well, then here's another good question. Other than the remote viewing of Christ, can any of you or do any of you, aside from your personal religious beliefs, in in in the context of remote viewing, is it possible to confirm the fact that there is life beyond the physical?
+All right. Ah, here. Well, then here's another good question. Other than the remote viewing of Christ, can any of you or do any of you, aside from your personal religious beliefs, in in in the context of remote viewing, is it possible to confirm the fact that there is life beyond the physical?
 
 [01:37:30] Joseph McMoneagle:  
 I I will answer that. This is Joe again. In my opinion, yes, but it's not life as we know it, the physical. It's obviously something else.
