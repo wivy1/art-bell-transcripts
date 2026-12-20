@@ -296,7 +296,7 @@ Yes, Red River Gorge near Slade, Kentucky, in Powell County.
 I wonder how something or somebody like that survives very long, or maybe they don't.
 
 [00:30:19] Jeffrey Scott Holland:  
-Well, when I talked about this to other locals, I heard a lot of similar stories in subsequent years from people who talked about old mountain men who have lost their minds, living deep in the mountains and revert to an animal like state. And so I began to think, okay, I'm onto something here. What if they really are like feral humans living in these deep remaining pockets of wilderness still in America?
+Well, when I talked about this to other locals, I heard a lot of similar stories in subsequent years from people who talked about old mountain men who have lost their minds, living deep in the mountains and revert to an animal like state. And so I began to think, okay, I'm onto something here. What if there really are like feral humans living in these deep remaining pockets of wilderness still in America?
 
 [00:30:47] Art Bell:  
 Boy, I sure would like to interview somebody like that, or in some way, I'd love it. I mean, what happened to them, and what happens to them? A psychiatrist, you know, you'd want somebody like that sit down and be analyzed. And I do understand that it can happen because God knows people are snapping in a million different ways, and there is a lot more dementia out there. We're in a period where one in fifty some odd male children are not well. I guess you've heard about that, right?

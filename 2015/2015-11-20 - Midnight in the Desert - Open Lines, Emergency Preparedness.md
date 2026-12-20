@@ -142,7 +142,7 @@ Yes, I believe that there is such a shortage of prisons in our country, and if t
 You mean to tell me that you think? Oh my God! That Walmart's would be used as prison centers.
 
 [00:20:51] Caller 2:  
-Oh, they have the trucks. They have all the trucks. They have all the equipment. The cooling centers. They have all kinds of stuff. And if one thing is kind of interesting, before I'd like to really talk. Find
+Oh, they have the trucks. They have all the trucks. They have all the equipment. They have the cooling centers. They have all kinds of stuff. And if one thing is kind of interesting, before I'd like to really talk. Find
 
 [00:21:00] Art Bell:  
 By the way, do you have any comment on people just spontaneously disappearing in their restrooms?
@@ -280,7 +280,7 @@ Yeah.
 Now I know what it sounds like when doves cry.
 
 [00:30:32] Caller 4:  
-They're just doing their usual singing. I don't know. This is any better. I have crickets in the back room.
+They're just doing their usual singing. I don't know if this is any better. I have crickets in the back room.
 
 [00:30:39] Art Bell:  
 If they made that sound around me, it'd be more like what doves do when they die. Anyway, go ahead. I sidetracked you.

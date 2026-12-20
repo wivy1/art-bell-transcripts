@@ -2782,7 +2782,7 @@ Oh, right. You know, this is the first time I've ever tried. This is Ken from Mi
 KSTP
 
 [02:35:15] Caller 35 (Ken):  
-Fifteen hundred.
+1500.
 
 [02:35:16] Art Bell:  
 Where it's very, very cold.

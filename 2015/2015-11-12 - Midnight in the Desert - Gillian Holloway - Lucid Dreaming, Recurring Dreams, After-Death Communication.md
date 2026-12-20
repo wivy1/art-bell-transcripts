@@ -128,7 +128,7 @@ No idea. Anyway, now that that's out of the way, we can get into some real stuff
 Well, I'm glad you shared that because that kind of clears the air, doesn't it?
 
 [00:13:11] Art Bell:  
-I don't know what it does to the air. It's the truth, and embarrassing truth. So, but the interesting part of it is, you know, part of that was in a dream, and then it sort of completed in reality, huh?
+I don't know what it does to the air. It's the truth, and embarrassing truth. So, but the interesting part of it is, you know, part of that was in a dream, and then it's sort of completed in reality, huh?
 
 [00:13:29] Gillian Holloway:  
 Yes, yeah, and that's you know what we speculate. We don't have to worry about this dream forcing meaning into it. But there are there is a case to be made that the way your mind wraps around the physiological problem or sensation and creates a little storyline that is partly derived from your personality and partly derived from your current circumstances. It's kind of a reality sandwich that gets wrapped around that physiological state.
