@@ -553,7 +553,7 @@ Well, I'm not quite sure I grasp that because light has a specific speed, though
 Exactly, and that's where the confusion comes in.
 
 [00:57:42] Art Bell:  
-And yeah, it is confusing because it takes so long for light to get from point A to point B, we can measure that, right? But
+And yeah, it is confusing because it takes so long for light to get from point A to point B, we can measure that, right?
 
 [00:57:49] T. Lee Baumann:  
 But see, the trick is that it's only you're talking about human measurement of light.

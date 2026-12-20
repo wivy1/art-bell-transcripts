@@ -778,7 +778,7 @@ When you actually, when all the evidence comes out about my video three, which I
 All right. Video three is not public yet, right?
 
 [00:54:16] Todd Standing:  
-No, and the reason I've kept that to myself is because my website has generated virtually no petition signatures, maybe 100. When I go and have a showing, people come out to watch video three, and when they come out, they sign my petition, and I've got thousands of signatures to that effect. And even still, beyond that, I'm also able to generate revenue for local humane societies, local animal rights activists, and I give all the proceeds to them. So I really, if anybody's going to profit from the Bigfoot video, in my opinion, I want it to be the species themselves, and that's why I've kept the video for that reason. So,
+No, and the reason I've kept that to myself is because my website has generated virtually no petition signatures, maybe 100. When I go and have a showing, people come out to watch video three, and when they come out, they sign my petition, and I've got thousands of signatures to that effect. And even still, beyond that, I'm also able to generate revenue for local humane societies, local animal rights activists, and I give all the proceeds to them. So I really, if anybody's going to profit from the Bigfoot video, in my opinion, I want it to be the species themselves, and that's why I've kept the video for that reason.
 
 [00:54:52] Art Bell:  
 So you say when people do see video three, and in what venue do you make that possible?

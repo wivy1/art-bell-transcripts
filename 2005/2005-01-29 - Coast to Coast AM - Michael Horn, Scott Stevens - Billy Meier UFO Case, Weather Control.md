@@ -2597,7 +2597,7 @@ And I listen to Oklahoma City to get the weather reports all the time down there
 Right?
 
 [02:48:02] Caller 11 (HB):  
-All right, on channel I believe it was channel 9. Who the weather man would be Gary England, and this was last winter. Well, there was a storm coming. It had just about gotten to the California coast. So he said the storm will reach Oklahoma, and he said the heaviest amounts will be around Enid and Medford. Medford's a town about forty miles from Enid. And I thought, well, the guy's got to be insane. That's 1,500 miles away. It doesn't make any sense. And
+All right, on channel I believe it was channel 9. Who the weather man would be Gary England, and this was last winter. Well, there was a storm coming. It had just about gotten to the California coast. So he said the storm will reach Oklahoma, and he said the heaviest amounts will be around Enid and Medford. Medford's a town about forty miles from Enid. And I thought, well, the guy's got to be insane. That's 1,500 miles away. It doesn't make any sense.
 
 [02:48:33] Scott Stevens:  
 And now you can't do that. And one of the things possibility you just can't forecast. The models may tell you that's where that the bullseye of the snow or the precip is going to be, but I'm to the point now where I just don't trust it. I mean, the storm can be on the doorstep, and I'm still uncertain as to whether it will arrive. Hence, the square stamped out across the state, where the clouds have just been voided, and it really adds an uncomfortable amount of uncertainty that people count on us. I mean, these are life and death situations sometimes, and they count on us to provide them with accurate, truthful information.

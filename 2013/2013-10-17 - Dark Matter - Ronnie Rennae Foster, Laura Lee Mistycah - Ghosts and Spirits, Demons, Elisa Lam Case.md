@@ -2063,7 +2063,7 @@ I would more easily buy that.
 There's so many things that it could be. We'd have to like tune into each specific incident to find out what it was, because maybe what you saw yesterday isn't what you're seeing today. Maybe it is. Maybe it's not. But you have to evaluate it and see if it's the same or if it's if you're seeing something new. So again, my advice would be to go in observation mode and don't shut it down if you're waking up psychically, don't shut yourself down. Just watch it and ask your spirit guides and guardians to help you define it and figure out what's going on and what these things are and what they're there for.
 
 [02:42:13] Art Bell:  
-Well, it scares me a little bit. I'm not sure that I want to be as open as you all are. I don't want to see these things necessarily all the time. I do understand that there are people like yourselves that do and that sort of plunge into it and open up to it, and that's fine. That's why I have you as guests. So
+Well, it scares me a little bit. I'm not sure that I want to be as open as you all are. I don't want to see these things necessarily all the time. I do understand that there are people like yourselves that do and that sort of plunge into it and open up to it, and that's fine. That's why I have you as guests.
 
 [02:42:32] Laura Lee Mistycah:  
 So maybe what you can say, Art, is okay. Duly noted. I saw you, and then go on about your business. Like okay, yeah, I saw you.

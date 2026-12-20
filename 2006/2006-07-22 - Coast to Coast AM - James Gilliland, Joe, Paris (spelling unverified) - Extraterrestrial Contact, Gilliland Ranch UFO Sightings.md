@@ -502,7 +502,7 @@ Yeah. So the more physical it becomes, the more trouble you're in, basically. So
 All right. What about the same question that I've asked of Steven Greer, and we'll get back to Steven Greer in a moment, and that is, everybody says this, James. If they're here and if they want contact with us, I'm glad they're talking to you, James. But why not the South Lawn of the White House? Why not pop on down to those that really are in control of things and have a talk with leadership? You know that sort of thing.
 
 [01:14:37] James Gilliland:  
-Well, you know, personally, I wouldn't even want to go to the South Lawn of the White House. I'd rather stay up here on the mountain. And if I were them, I would stay up in their ships right now with our present leadership. You know, it's there's old saying. They're looking for intelligent life, and you know, they're looking for people with pure intent and open minds and loving hearts. And
+Well, you know, personally, I wouldn't even want to go to the South Lawn of the White House. I'd rather stay up here on the mountain. And if I were them, I would stay up in their ships right now with our present leadership. You know, it's there's old saying. They're looking for intelligent life, and you know, they're looking for people with pure intent and open minds and loving hearts.
 
 [01:14:56] Art Bell:  
 And you don't think that our current leadership has that?

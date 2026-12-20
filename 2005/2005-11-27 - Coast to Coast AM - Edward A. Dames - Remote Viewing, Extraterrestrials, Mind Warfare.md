@@ -2229,7 +2229,7 @@ Okay. Okay. Lay it on.
 I agree.
 
 [02:09:58] Caller 9:  
-I just was. Yeah. And -
+I just was. Yeah.
 
 [02:10:00] Edward A. Dames:  
 And I'm okay with it. You know, I'm with you on this.
