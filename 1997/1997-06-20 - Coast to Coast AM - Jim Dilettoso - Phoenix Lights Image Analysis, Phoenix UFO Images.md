@@ -314,7 +314,7 @@ Shows nine lights in what can be viewed as either a very large circular or boome
 Right.
 
 [00:37:11] Jim Dilettoso:  
-Moved it to 3D Studio Max, matched the position that each of the videographers shot their video, went to exactly that position and dropped in the dots. Went to the next position. Did that with all the videos. Then rose up above 3D model, look down to see what we have. Voila, we have a V-shaped formation of lights.
+Moved it to 3D Studio Max, matched the position that each of the videographers shot their video, went to exactly that position and dropped in the dots. Went to the next position. Did that with all the videos. Then rose up above the 3D model, looked down to see what we have. Voila, we have a V-shaped formation of lights.
 
 [00:37:41] Art Bell:  
 Wow. That sounds like some solid scientific work to me. In other words, it all came together. You were able then to get a 3D view, and you go above it, and there it is.

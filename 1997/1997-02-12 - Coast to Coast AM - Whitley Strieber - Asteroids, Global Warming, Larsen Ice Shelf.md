@@ -1093,10 +1093,10 @@ I mean, like this specific thing.
 Not specifically, no.
 
 [01:47:15] Caller 7:  
-Okay, he hasn't really investigated, or I.
+Okay, he hasn't really investigated.
 
 [01:47:18] Art Bell:  
-He's got a very great deal to say about the environment, and if you listen closely, not much of it is very different, really.
+He's had a very great deal to say about the environment, and if you listen closely, not much of it is very different, really.
 
 [01:47:24] Caller 7:  
 Okay. And now for Whitley, is it possible that I know you already mentioned kind of a little bit about this earlier, but is it possible that this is just the start and it's going to be like a chain reaction type thing where more ice will break off?
