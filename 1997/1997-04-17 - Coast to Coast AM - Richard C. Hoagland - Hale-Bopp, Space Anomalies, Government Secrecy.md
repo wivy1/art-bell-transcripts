@@ -1937,7 +1937,7 @@ Feedback will be useful to see if anybody's been listening.
 Oh, I
 
 [03:02:02] Richard C. Hoagland:  
-They keep talking about these 50 million people, but so far they don't show up.
+They keep talking about these 15 million people, but so far they don't show up.
 
 [03:02:04] Art Bell:  
 Oh, they've been ringing the phones all night. Wildcard line, you're on the air with Richard C. Hoagland.

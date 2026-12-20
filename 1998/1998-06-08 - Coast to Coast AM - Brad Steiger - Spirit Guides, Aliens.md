@@ -677,9 +677,12 @@ Now, I was chatting with a doctor the other night, and I said we were talking ab
 Art.
 
 [01:15:07] Art Bell:  
-Well, you can, and if you've got a good medical team there, you can clinically kill them for quite a good period of time, bringing them back with a reasonable amount of assurance of coming back. Well, you've seen Flatliners, I'm sure.
+Well, you can, and if you've got a good medical team there, you can clinically kill them for quite a good period of time, bringing them back with a reasonable amount of assurance of coming back.
 
-[01:15:23] Brad Steiger:  
+[01:15:20] Brad Steiger:  
+Well, you've seen Flatliners, I'm sure.
+
+[01:15:23] Art Bell:  
 Oh yeah, sure. But I mean, that's a movie.
 
 [01:15:26] Art Bell:  

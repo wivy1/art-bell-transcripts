@@ -2247,7 +2247,7 @@ I'm from Washington.
 All right.
 
 [01:44:18] Caller 28 (Kim):  
-And I just wanted to know. I heard the lady from California earlier on the line saying that she thought she's going through midlife crisis or something else.
+And I just wanted to know. I heard the lady from California earlier on the line saying that she thought she was going through a midlife crisis or something else.
 
 [01:44:27] Art Bell:  
 Yes.

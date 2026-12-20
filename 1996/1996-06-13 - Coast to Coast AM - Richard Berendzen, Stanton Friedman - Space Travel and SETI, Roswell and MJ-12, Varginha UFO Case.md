@@ -1441,7 +1441,7 @@ Yeah, and this was the guy who supposedly. I mean, the reason he got involved in
 That's correct.
 
 [02:27:22] Stanton Friedman:  
-And Barnett had shot some of the early footage in Cleveland, Ohio, in the mid 50s. And after he had bought the rights to this footage from Mr. Barnett, Barnett told him that he had some other stuff that he might be interested in. He could use the money for a wedding gift for his granddaughter. Now, when you start checking back, you find that indeed, according to the book Elvis A to Z, A to Z. On page two twenty one, there is a story about the first time Elvis was filmed, and it was by Jack Barnett.
+And Barnett had shot some of the early footage in Cleveland, Ohio, in the mid 50s. And after he had bought the rights to this footage from Mr. Barnett, Barnett told him that he had some other stuff that he might be interested in. He could use the money for a wedding gift for his granddaughter. Now, when you start checking back, you find that indeed, according to the book Elvis A to Z, A to Z. On page 221, there is a story about the first time Elvis was filmed, and it was by Jack Barnett.
 
 [02:27:52] Art Bell:  
 Sounds great.

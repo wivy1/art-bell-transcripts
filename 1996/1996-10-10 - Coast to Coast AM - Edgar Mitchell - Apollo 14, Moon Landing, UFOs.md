@@ -830,7 +830,7 @@ Has been able to be brought out of that container. It's as though it goes right 
 Wow!
 
 [01:09:34] Edgar Mitchell:  
-Physicists, both here and in Europe and in the Soviet Union, in England and the Soviet Union, was doing were doing this sort of work twenty some years ago and observing positive effects, and it's only when we start to understand this non-locality we're talking about do we have a the remotest chance of being able to explain it that the white happens. That's what I talk about in the book.
+Physicists, both here and in Europe and in the Soviet Union, in England and the Soviet Union, was doing were doing this sort of work 27 years ago and observing positive effects, and it's only when we start to understand this non-locality we're talking about do we have a the remotest chance of being able to explain it that the white happens. That's what I talk about in the book.
 
 [01:09:57] Art Bell:  
 Would this? It is now well known, doctor, that for 20 years our government financed remote viewing.
