@@ -993,7 +993,6 @@ In Boulder, Colorado.
 [01:48:22] Dannion Brinkley:  
 All right.
 
-[01:48:22] Dannion Brinkley:  
 Hi, brother.
 
 [01:48:23] Caller 4 (Jack):  

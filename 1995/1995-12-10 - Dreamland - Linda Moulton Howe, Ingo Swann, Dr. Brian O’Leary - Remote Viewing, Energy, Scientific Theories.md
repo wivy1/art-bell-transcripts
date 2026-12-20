@@ -731,7 +731,6 @@ Yeah, that's that's a very good point, and I noticed that in the news clipping. 
 [01:15:37] Art Bell:  
 Right?
 
-[01:15:37] Art Bell:  
 Okay. Well, let me ask this question, Doctor. Do you think ultimately, with the Earth's problems ecologically and so forth. That our answer will come from the hard sciences, or do you think it will come from the parapsychological world? How about that?
 
 [01:15:57] Dr. Brian O'Leary:  
@@ -810,10 +809,7 @@ Boy!
 Oh, is that ever a good idea? We're at the bottom of the hour, so hang tight. We'll come back and talk about exactly that. My guest is Dr. Brian O'Leary, astronaut scientist. He'll be back with this. At least you mentioned Buzz Aldrin. You got to speak to some astronauts. You were at least within the program. There must have been a time when you guys went out and had a few martinis, if not eight. And was there ever a time that one of them, who had been there, told you anything about seeing things that they would not otherwise talk about? are you there? Oh, the doctor seems not to be there. Well, it's an interesting point to have lost him, isn't it? Doctor, are you there? Well, as usual, it looks like we've lost the doctor. So we're going to have to try to get him back on the line. Be patient, everybody. This is a fairly normal occurrence. Every now and then, the phone company simply dumps us, and I don't know what causes that. I have no way of knowing what causes that, but we'll try to get him back. Usually, it's when we're ready to talk about something very critical like this. Makes one
 
 [01:21:44] Art Bell:  
-A
-
-[01:21:44] Art Bell:  
-Little suspicious. It's Christmas time from Kus G M X. Remember, you get a signed copy of my book. Okay, we're just about there. We'll take care of the rest of the commercial messaging right now. Right.
+A little suspicious. It's Christmas time from Kus G M X. Remember, you get a signed copy of my book. Okay, we're just about there. We'll take care of the rest of the commercial messaging right now. Right.
 
 [01:22:07] Art Bell:  
 Now back to Maui, Hawaii, I trust. And Doctor, are you there?

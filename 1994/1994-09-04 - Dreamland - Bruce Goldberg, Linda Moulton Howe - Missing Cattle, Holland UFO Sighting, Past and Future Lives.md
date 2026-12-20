@@ -1420,7 +1420,6 @@ Turn, turn your radio off, ma'am.
 [01:59:52] Caller 16:  
 It is.
 
-[01:59:52] Caller 16:  
 Okay.
 
 [01:59:53] Caller 16:  

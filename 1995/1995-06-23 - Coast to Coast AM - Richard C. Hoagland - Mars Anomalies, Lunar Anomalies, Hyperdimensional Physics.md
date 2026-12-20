@@ -1102,10 +1102,7 @@ Well, there are many, Richard.
 Well, they started with religious fanatics,
 
 [01:06:21] Art Bell:  
-And they're
-
-[01:06:21] Art Bell:  
-right.
+And they're right.
 
 [01:06:22] Richard C. Hoagland:  
 Not truly religious people, but fanatic.

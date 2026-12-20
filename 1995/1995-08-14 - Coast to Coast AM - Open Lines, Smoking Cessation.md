@@ -1959,7 +1959,6 @@ Oh man, I'll tell you, it's ridiculous. You know, we've got this judge here, the
 [01:54:41] Caller 30 (Chuck):  
 Okay.
 
-[01:54:41] Caller 30 (Chuck):  
 You know, first they said, like the lady said, you know, she didn't have to cut her hair. Then they cut down the physical requirements that she- that she had to do, you know, and all of this stuff. And it's just, oh man, you know, this it's unreal.
 
 [01:54:59] Art Bell:  
