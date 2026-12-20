@@ -892,7 +892,7 @@ I've often wondered about that. There are certainly, I think that we need to und
 What about the Bible? There's so much in there-all these miracles that occurred, and then so much documentation found hither and yon to seem to back it up. It's obvious something happened.
 
 [01:11:52] Jennifer Ouellette:  
-Yeah, I mean, I tend to look at the-I mean, I find the Bible very fascinating. When I was a kid, I loved reading it. The stories are fantastic, and poetry is gorgeous. It, you know, as a literary work, it's stunning. The problem, I think, is that you know these are very, very old texts. By the time all these stories were written down, they've been passed orally for you know hundreds of years, you know, if not longer. And you know, we all know that things get lost in the translation. So there might be some element of truth in these things, but whether they were actual miracles, I'm not so sure. I personally would love to see a neurological explanation for glossolalia, for speaking in tongues.
+Yeah, I mean, I tend to look at the-I mean, I find the Bible very fascinating. When I was a kid, I loved reading it. The stories are fantastic, and poetry is gorgeous. It, you know, as a literary work, it's stunning. The problem, I think, is that you know these are very, very old texts. By the time all these stories were written down, they'd been passed orally for you know hundreds of years, you know, if not longer. And you know, we all know that things get lost in the translation. So there might be some element of truth in these things, but whether they were actual miracles, I'm not so sure. I personally would love to see a neurological explanation for glossolalia, for speaking in tongues.
 
 [01:12:31] Art Bell:  
 Uh huh. So would I.

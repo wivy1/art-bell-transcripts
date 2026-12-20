@@ -203,7 +203,7 @@ Oh yeah, man, it was howling last night, like you wouldn't believe. Amazingly, t
 All right.
 
 [00:33:52] Caller 3 (Andrew):  
-I've gotten, I've nearly gotten through his third book, and boy, Art, I'll tell you, if you want to read a book that you can really get something out of and take with you, that's practical. Man, oh man, this guy is the. You know, I don't know if he's really talking to God, but the wisdom that is written in the books is pretty profound.
+I've nearly gotten through his third book, and boy, Art, I'll tell you, if you want to read a book that you can really get something out of and take with you, that's practical. Man, oh man, this guy is the. You know, I don't know if he's really talking to God, but the wisdom that is written in the books is pretty profound.
 
 [00:34:18] Art Bell:  
 Yes. I agree with you.

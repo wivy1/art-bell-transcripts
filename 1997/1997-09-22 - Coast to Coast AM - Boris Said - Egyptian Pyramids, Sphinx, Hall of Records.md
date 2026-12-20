@@ -1610,7 +1610,7 @@ I'm in Austin, Texas.
 All right.
 
 [02:29:59] Caller 11:  
-Yes, and I was wondering. I've heard about something. There's going to be an earthquake in Giza sometime before the spring, and it's supposed to break open the Sphinx and reveal the Hall of Records. And I was wondering if you could verify any.
+Yes, and I was wondering. I've heard about something. There's going to be an earthquake in Giza sometime before the spring, and it's supposed to break open the Sphinx and reveal the Hall of Records. And I was wondering if you could verify any of that.
 
 [02:30:11] Art Bell:  
 That would be Edgar Cayce, right?

@@ -164,7 +164,7 @@ I think ultimately, in the long run, China's behind this. I think I view it as a
 They probably got something to do with it, but I don't think you could pin a big pin on China and say, "Let's go."
 
 [00:19:48] Caller 4 (Mike):  
-No, it's not. It's not clear. It's not evidence at this point. But I think down the road, in the long run, you know, the Middle East is does provide a large share of petroleum for.
+No, it's not. It's not clear. It's not evident at this point. But I think down the road, in the long run, you know, the Middle East is does provide a large share of petroleum for.
 
 [00:20:01] Art Bell:  
 Well, okay, but the big question is, how would you end it?

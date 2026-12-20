@@ -855,7 +855,7 @@ Hi, good evening, Art. Thanks for taking my call.
 Sure.
 
 [02:00:08] Caller 8 (Roxanne):  
-And geez, I was really, really, really enjoyed this show tonight. I guess one of my questions are: I live in the Midwest, in Wisconsin, and are you know through this period that you know that might you know cause a lot of weather change, we're going to be without electricity too. So is it going to be like a hot? Is the weather going to be hot? And what would we do? I mean, you know, I mean, if it would reach temperatures unbearable, do we go underground? I guess those kind of what to expect is how to react to the weather?
+And geez, I was really, really, really enjoyed this show tonight. I guess one of my questions are: I live in the Midwest, in Wisconsin, and are you know through this period that you know that might you know cause a lot of weather change, we're going to be without electricity too. So is it going to be like a hot? Is the weather going to be hot? And what would we do? I mean, you know, I mean, if it would reach temperatures unbearable, do we go underground? I guess that's kind of what to expect is how to react to the weather?
 
 [02:00:46] Art Bell:  
 All right.

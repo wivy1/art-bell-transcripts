@@ -1693,7 +1693,7 @@ Yeah, now you've got a good setup. That brings up something I wanted to. I would
 Yeah.
 
 [01:28:45] Lia Marie Danks:  
-And so don't get discouraged by this, because I think that what you have to say is important, and I think the more that we talk about it and get the word out, if we do it in a non-aggressive and a non-radical way, it's basic common sense, and I think it will you know it will start the dialogue going. We've got to start that kind of discussion of these hard subjects.
+And so don't get discouraged by this, because I think that what you have to say is important, and I think the more that we talk about it and get the word out, if we do it in a non-aggressive and a non-radical way, it's basic common sense, and I think it will start the dialogue going. We've got to start that kind of discussion of these hard subjects.
 
 [01:29:09] Art Bell:  
 Do you think that the regular American media? I'm talking now about the networks, even CNN, as the year moves on, will ease people into instructions with regard to preparation, or are they going to keep their respective heads buried in the " Let's don't panic anybody" sand right up until the last moment?

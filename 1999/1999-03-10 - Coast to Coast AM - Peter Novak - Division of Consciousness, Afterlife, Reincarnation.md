@@ -159,7 +159,7 @@ The 33rd degree Masons and their connection with satanic worship.
 I have no comment on that. Third question.
 
 [00:28:32] Caller 2 (True):  
-Oh, okay. George Bush, what do you think of George Bush and the other? I don't know if you've heard about the committee he got together that wants to go to Egypt for 2000, and also the connection is that Egypt has with the Rev- the book, you know, the Book of Revelation.
+Oh, okay. George Bush, what do you think of George Bush and the other? I don't know if you've heard about the committee he got together that wants to go to Egypt for 2000, and also the connection is that Egypt has with the Book of Revelation.
 
 [00:28:46] Art Bell:  
 I'm afraid that's like your second question, sir. I appreciate your call, though. Thank you very much. See answer to second question. First time caller line, you're on the air. Hi.
