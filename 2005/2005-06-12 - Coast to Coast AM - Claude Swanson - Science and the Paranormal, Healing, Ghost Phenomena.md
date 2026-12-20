@@ -1546,7 +1546,7 @@ Well, I have not been to him myself. I have a couple of good friends who have be
 Well, tell me something about this, John of God. What are the claims that are made, and what's proof?
 
 [01:45:36] Claude Swanson:  
-There are about 3,000 people every day that he treats. They line up outside his little casa, his little building or set of buildings in his town, 100 miles from Brasilia, and about 3,000 people go through there every day, and a lot of them, a large number, are healed or claim that they're healed, and he charges nothing. There's a variety of some are jetsetters from Europe and from America. Shirley MacLaine went there when she had cancer, and he supposedly cured her. There are peasants from Brazil who you know walk there or they take the buses there, and there's a book by a man named Pellegrino-Estrich that is probably the best book in English about the cases that - he's very, very famous, of course, in Brazil.
+There are about 3,000 people every day that he treats. They line up outside his little casa, his little building or set of buildings in his town, 100 miles from Brasilia, and about 3,000 people go through there every day, and a lot of them, a large number, are healed or claim that they're healed, and he charges nothing. There's a variety of some are jetsetters from Europe and from America. Shirley MacLaine went there when she had cancer, and he supposedly cured her. There are peasants from Brazil who you know walk there or they take the buses there, and there's a book by a man named Pellegrino-Estrich that is probably one of the best books in English about the cases that - he's very, very famous, of course, in Brazil.
 
 [01:46:28] Art Bell:  
 Well, worldwide, apparently.

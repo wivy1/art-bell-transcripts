@@ -1048,7 +1048,7 @@ Yes, they all saw the patient at two different hospitals.
 Okay.
 
 [01:30:15] Roger Leir:  
-So there's no way in the world that you can see that this gentleman didn't get the very best of care. Now here's the way it went. On January the 20th, 1996, Officer Chereze takes part in the capture of the creature. Then, after a few days, he develops a little tumor similar to a furuncle, you know, like a little boil, and this appears in the armpit, abscess and it was drained. This was done at the Hospital Bom Pastor. On February the 12th, he arrives at the Hospital Regional, and he's taken from there almost immediately to Hospital Bom Pastor with severe pains in his back. There he was seen by the cardiologist Dr. René. Examinations were carried out and two antibiotics were prescribed and administered. One was penicillin and the other was gentamicin.
+So there's no way in the world that you can see that this gentleman didn't get the very best of care. Now here's the way it went. On January the 20th, 1996, Officer Chereze takes part in the capture of the creature. Then, after a few days, he develops a little tumor similar to a furuncle, you know, like a little boil, and this appears in the armpit. It becomes abscessed, and it was drained. This was done at the Hospital Bom Pastor. On February the 12th, he arrives at the Hospital Regional, and he's taken from there almost immediately to Hospital Bom Pastor with severe pains in his back. There he was seen by the cardiologist Dr. René. Examinations were carried out and two antibiotics were prescribed and administered. One was penicillin and the other was gentamicin.
 
 [01:31:19] Art Bell:  
 Suspecting what?

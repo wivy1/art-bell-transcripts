@@ -1283,7 +1283,7 @@ And they suddenly got what appeared to be intelligent blips and signals.
 Oh, isn't that interesting? Isn't that interesting?
 
 [01:52:12] David B. Sereda:  
-These are called biophotons, and you can search biophotons on Google, and you'll get tons of pages on this stuff. But living photons versus dead radio waves may be able to communicate in this negative energy in real time.
+These are called biophotons, and you can search biophotons on Google, and you'll get tons of pages on this stuff. But living photons versus dead radio waves may be able to communicate in this sea of negative energy in real time.
 
 [01:52:36] Art Bell:  
 Once again, John Hutchison and David Sereda, and I wonder if what we're talking about here is a real world quantum effect. In other words, the seeds on the telescope. It sounds wacky on the one hand. Welcome back, you two. What kind of seeds were those again, please?
