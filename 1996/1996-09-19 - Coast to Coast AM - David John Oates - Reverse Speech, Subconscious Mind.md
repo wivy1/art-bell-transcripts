@@ -98,7 +98,7 @@ I'm sure it does. I mean, I can feel the process occurring in my own brain as I'
 Oh, sure. I track it backwards constantly. It's fairly common in reverse to see what someone has said forwards to appear backwards prior to them saying it forwards, I will frequently get a complete sentence in in reverse, and only to see that same exact same sentence repeated forwards three or four, five minutes later. And so you are actually tracking the unconscious mapping, mapping, mapping out the out the thought processes, and then transferring it to the conscious.
 
 [00:10:53] Art Bell:  
-All right, that that that makes sense. You, as is obvious now to the audience, have varying amounts of stuttering problems. Correct. Have you had that all your life?
+All right, that makes sense. You, as is obvious now to the audience, have varying amounts of stuttering problems. Correct. Have you had that all your life?
 
 [00:11:03] David John Oates:  
 Yeah. Yes, I've had it all my life. It was extremely severe when I was a teenager. At high school, I could barely talk. You know, I could barely get one. I could barely string two words together. It's actually one of the reasons why I got into ham radio because I wanted to overcome this, you know. And then when I started doing reverse speech, and then had to suddenly find myself doing radio interviews, I was forced into a position where I just simply had to become bold and confident and just go and take the and just go and take it and run run with it, you know.
@@ -1190,7 +1190,7 @@ Well, now, now again, David, I understand that it's a matter of ear calibration.
 Right, and that's exactly what I do with reverse speech training as well. It's literally sitting down for hundreds and hundreds of hours, getting used to the different sounds of backward speech. It takes a long time.
 
 [01:14:42] Art Bell:  
-All right, for the sake of an audience that doesn't have a greatly calibrated ear, some of your earlier ones were just incredible. You know, you know which ones are most easily heard.
+All right, for the sake of an audience that doesn't have a greatly calibrated ear, some of your earlier ones were just incredible. You know which ones are most easily heard.
 
 [01:14:51] David John Oates:  
 Yeah, look, here's the yeah. I know which ones are pretty easily heard. This look, this is the one I play in publicly quite a lot. This is on Steve Forbes. This is actually an example of an entire conversation backwards. Okay, so let's so let's let's run this. We'll steer clear of Bill Clinton for a little bit. This is Steve Forbes talking about abortion. Okay.
@@ -1340,7 +1340,7 @@ All right.
 Says I'm so full of, and you can guess the last word.
 
 [01:20:36] Art Bell:  
-Oh, wait, wait a minute! I don't want to have to get. I I really can't hear the last word if it's what I think he's full of.
+Oh, wait, wait a minute! I don't want to have to get. I really can't hear the last word if it's what I think he's full of.
 
 [01:20:41] David John Oates:  
 Right, that's fine. Well, then I thought I would.
@@ -1511,7 +1511,7 @@ And they pump it into the walls of a particular house.
 Yes.
 
 [01:42:31] Caller 1 (Marty):  
-And I was what I was wondering is I, I wonder how it would work if you used, let's say, the superconductivity and the if they somehow found a way to mix the liquid nitrogen with if they could make the superconductivity material into a powder, and somehow mix it, and inject it with the liquid nitrogen into the walls of a particular house, or, and somehow,
+And I was what I was wondering is I wonder how it would work if you used, let's say, the superconductivity and the if they somehow found a way to mix the liquid nitrogen with if they could make the superconductivity material into a powder, and somehow mix it, and inject it with the liquid nitrogen into the walls of a particular house, or, and somehow,
 
 [01:43:00] Art Bell:  
 Wait a minute, I think I'm with you here. And then you take the 440 volts incoming to your house, plug it into the wall, and your entire house takes off.
@@ -1601,7 +1601,7 @@ Regardless of what his name is, when you interviewed him, I after after that a c
 And
 
 [01:46:15] Caller 2:  
-I I was just wondering. I've read it. You did say that you read it.
+I was just wondering. I've read it. You did say that you read it.
 
 [01:46:21] Art Bell:  
 No, I didn't.
@@ -1622,7 +1622,7 @@ That's that's why I did the interview, sir.
 Yeah.
 
 [01:46:41] Art Bell:  
-So that you could determine what sort of man he is. But you only got two minutes of it. Well, you didn't. All right. I see. Well, I would suggest to you that you order a copy of that program so you can comment intelligently on it. That was the whole purpose, you see, of doing the interview. Kind of man that that he is can be reasonably well discerned from the interview that we did. That's why I did it. So rather than give you an assessment or my assessment Of the man, which I think was obvious to those who listened between lines, even reasonably carefully. Forget the reverse speech, just check out the forward stuff. I think it'll be very obvious. I still think that you've got had his name wrong, but I'll have to check into that. It was an interesting interview in a lot of ways, and I I did it in the spirit that I do a lot of the interviews I do, not necessarily because these are wonderful people or even good people, just because they are people with ideas that cause other people to think. It's kind of what we do around here, and it's different all the time. Otherwise, it would get boring.
+So that you could determine what sort of man he is. But you only got two minutes of it. Well, you didn't. All right. I see. Well, I would suggest to you that you order a copy of that program so you can comment intelligently on it. That was the whole purpose, you see, of doing the interview. Kind of man that that he is can be reasonably well discerned from the interview that we did. That's why I did it. So rather than give you an assessment or my assessment Of the man, which I think was obvious to those who listened between lines, even reasonably carefully. Forget the reverse speech, just check out the forward stuff. I think it'll be very obvious. I still think that you've got had his name wrong, but I'll have to check into that. It was an interesting interview in a lot of ways, and I did it in the spirit that I do a lot of the interviews I do, not necessarily because these are wonderful people or even good people, just because they are people with ideas that cause other people to think. It's kind of what we do around here, and it's different all the time. Otherwise, it would get boring.
 
 [01:49:05] Art Bell:  
 Let's take the word kook. Yeah, that's what that caller said. Sometimes you have kooks on. A lot of times, the the use of the word kook, when you examine it carefully, comes from somebody who simply is suddenly being exposed to a new idea that they don't understand. So to them, it is kooky. That doesn't make it kooky, it just makes it kooky from your perspective or your lack of understanding. So that's what we do here. Sometimes we have kooky people on, but sometimes they're really not so kooky. After you, after you, you know, you've had an opportunity to sit down and think about it a little bit. You start to you're provoked and you begin to think about it. Then all of a sudden, it doesn't seem quite so kooky. I love that kind of stuff, you know I do. Art thought you might find this interesting. I normally listen to Dreamland, but due to increased business, I don't normally listen during the week anymore. I just can't get getting old, I guess. Anyway, There was a news bulletin handed to Rush this afternoon, and it's not verbatim, but it basically says the following: The President, Bill Clinton, announced today a new space policy that will benefit all of the people of the world. He announced a policy to put robot space vehicles on Mars by the year 2000, thereby expanding the space program and opening up Earth to quote free and fair trade with anyone or anything occupying other worlds. End quote.
@@ -1631,7 +1631,7 @@ Let's take the word kook. Yeah, that's what that caller said. Sometimes you have
 Amazing.
 
 [01:50:51] Art Bell:  
-I I wouldn't know how to respond to that. Then he goes on to say, or maybe he's just about to declare Mars. a national monument. I think about it was Charles Watson. That is right, isn't it? Turner Diary. Somebody else helped me out there. Charles Watson, I think, was was correct. A very provocative interview and worth doing because it did reveal the nature of the man. Now I would not attempt to render to you my impression. I just it wasn't necessary. If you heard the interview, which unfortunately you obviously did not, you would have garnered some knowledge on the subject of that man. Wildcard line, you're on the air. Hi.
+I wouldn't know how to respond to that. Then he goes on to say, or maybe he's just about to declare Mars. a national monument. I think about it was Charles Watson. That is right, isn't it? Turner Diary. Somebody else helped me out there. Charles Watson, I think, was was correct. A very provocative interview and worth doing because it did reveal the nature of the man. Now I would not attempt to render to you my impression. I just it wasn't necessary. If you heard the interview, which unfortunately you obviously did not, you would have garnered some knowledge on the subject of that man. Wildcard line, you're on the air. Hi.
 
 [01:51:42] Caller 3 (Bennett):  
 Good morning. My name is Bennett. I'm calling from Warner Robins, Georgia.
@@ -1715,7 +1715,7 @@ Yes,
 You've been a blessing.
 
 [01:53:39] Art Bell:  
-Thank you very much. Glad to help out. Yeah, I've had some insomnia problems myself from time to time. Maybe because of the hours that I work, I don't know. I sleep in split shifts, and that's probably not good. You know, you know how I got started with that. I used to sleep solidly during the day, and you know who I have to thank for that? O.J. Simpson. Because I had to see that trial, I was hooked on it, and so I would sleep early in the morning, get up, watch the trial. That generally would start around ten, sometimes eleven or twelve. They would delay it endlessly, and I would watch the trial during the day and then go back to sleep at night. And I got into that habit, and I am still not out of it. East of the Rockies, you're on the air. Hi.
+Thank you very much. Glad to help out. Yeah, I've had some insomnia problems myself from time to time. Maybe because of the hours that I work, I don't know. I sleep in split shifts, and that's probably not good. You know how I got started with that. I used to sleep solidly during the day, and you know who I have to thank for that? O.J. Simpson. Because I had to see that trial, I was hooked on it, and so I would sleep early in the morning, get up, watch the trial. That generally would start around ten, sometimes eleven or twelve. They would delay it endlessly, and I would watch the trial during the day and then go back to sleep at night. And I got into that habit, and I am still not out of it. East of the Rockies, you're on the air. Hi.
 
 [01:54:26] Caller 4:  
 Hello. How's it going?
@@ -1751,7 +1751,7 @@ I don't like it much. I wanted to go to Mars. Well, not personally, but I wanted
 Oh, definitely. They got to be covering up something if they don't want to go there. Like,
 
 [01:55:02] Art Bell:  
-Well, you know, that is one conclusion you can you can come to that there is something there that they don't want us to meet face to face.
+Well, you know, that is one conclusion you can come to that there is something there that they don't want us to meet face to face.
 
 [01:55:12] Caller 4:  
 Yeah, exactly. And another thing, what is this with the mano like mano technology, technology or whatever it is?
@@ -2870,7 +2870,7 @@ That's all I had this morning, and it was a really good show. Maybe you could ha
 Ah, no doubt. Yeah, "Polly wanna cracker" really means, "Dumb, stupid human. I'm hungry." East of the Rockies, you're on the air.
 
 [02:52:17] Caller 20 (Chris):  
-Hi, this is Chris in Seminole, and I want to say that I'm out and about quite often, but usually I don't, I don't recognize it until I'm already out there. But I've found that it helps quite a lot to move your neck if you feel the need to want to move much more quickly. But
+Hi, this is Chris in Seminole, and I want to say that I'm out and about quite often, but usually I don't recognize it until I'm already out there. But I've found that it helps quite a lot to move your neck if you feel the need to want to move much more quickly. But
 
 [02:52:37] Art Bell:  
 Well, a lot of people can't move at all.

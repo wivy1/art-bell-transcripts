@@ -2303,7 +2303,7 @@ We talk about many things. The-
 What are your worries?
 
 [02:32:16] David Anderson:  
-Our biggest worries is not is to resist the temptation to try to test on a living person or animal too quickly, because we want to make this leap. We want to get away.
+Our biggest worries is to resist the temptation to try to test on a living person or animal too quickly, because we want to make this leap. We want to get away.
 
 [02:32:27] Art Bell:  
 But what's a mouse? What's a mouse, more or less?

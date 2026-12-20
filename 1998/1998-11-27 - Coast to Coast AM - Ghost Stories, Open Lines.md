@@ -1912,7 +1912,7 @@ I'm going, "What in the hell was that?" He goes, "Oh, it's just the beginning. Y
 Right.
 
 [02:04:35] Caller 18:  
-I'm going okay. So this is, you know, nothing new. I used to play poker in some of these rooms and stuff like that on the Enterprise. And he goes, I don't know. Just sit here and listen. So we're sitting there just shooting the breeze for a little bit, and all of a sudden I hear a whole bunch of banging and a whole bunch of yelling. And it was kind of muffled. It sounded like it was coming from the other side of the wall. And I'm going, okay, so what's going on? And it was getting louder and louder and louder. And the more that you listen to it, the more you can hear, "Help us, help us, don't let us drown," just you know, help us, all this. I'm going, what is going on here? He goes, "Come on, we're going to go explain it to you." So I'm sitting there with a whole bunch of these other guys.
+I'm going okay. So this is, you know, nothing new. I used to play poker in some of these rooms and stuff like that on the Enterprise. And he goes, “Oh, no, just sit here and listen.” So we're sitting there just shooting the breeze for a little bit, and all of a sudden I hear a whole bunch of banging and a whole bunch of yelling. And it was kind of muffled. It sounded like it was coming from the other side of the wall. And I'm going, okay, so what's going on? And it was getting louder and louder and louder. And the more that you listen to it, the more you can hear, "Help us, help us, don't let us drown," just you know, help us, all this. I'm going, what is going on here? He goes, "Come on, we're going to go explain it to you." So I'm sitting there with a whole bunch of these other guys.
 
 [02:05:12] Art Bell:  
 You're telling me this is a bolted hatch?
@@ -2830,7 +2830,7 @@ And I came in the basement, and we had a dog. He was about six months old, and I
 Right.
 
 [03:05:50] Caller 28 (Mike):  
-He was asleep upstairs, and I had mentioned to my wife, and she seen the thing walking, or in the kitchen, the living room. So we asked the neighbors if they had a cat. The guy lived here, and he died, and his wife was still alive, but she, that second, she moved into an apartment or whatever.
+He was asleep upstairs, and I had mentioned to my wife, and she seen the thing walking, or in the kitchen, the living room. So we asked the neighbors if they had a cat. The guy lived here, and he died, and his wife was still alive, but she got sick and she moved into an apartment or whatever.
 
 [03:06:10] Art Bell:  
 Was it a cat?

@@ -2462,7 +2462,7 @@ Hi, this is David from Connecticut. I was wondering if you had considered magnet
 Well, we pretty much know when the pole shifts. It wanders a little bit. There have been previous pole shifts and will be more. I'm not sure it relates to the weather question or does it, Scott?
 
 [02:41:34] Scott Stevens:  
-I don't think it does directly. I think dealing with weather is a surface. It's like changing clothes, and then dealing with a pole shift is a pole shift is something far more internal.
+I don't think it does directly. I think dealing with weather is a surface. It's like changing clothes, and then dealing with a pole shift is something far more internal.
 
 [02:41:46] Art Bell:  
 Okay.

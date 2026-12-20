@@ -1555,7 +1555,7 @@ Hi Art and Mr. Green. This is Andy in Oklahoma City. Hello. Well, one concrete, 
 All right, go ahead.
 
 [01:39:12] Caller 2 (Andy):  
-One, I'm a musician. There's not a lot of musical entrepreneurs. I wondered what Mr. Green might suggest without, except for maybe writing obsessively until I die and then make a lot of other people rich.
+One, I'm a musician. There's not a lot of musical entrepreneurs. I wondered what Mr. Green might suggest for that, except for maybe writing obsessively until I die and then make a lot of other people rich.
 
 [01:39:26] Wayne Green:  
 Anyway, well, the music industry is extremely corrupt, and having published a couple of the major magazines in the field, I'm very familiar with it.

@@ -3267,43 +3267,43 @@ Good.
 [02:39:39] Art Bell:  
 All right. Thank you very much for calling. Take care. Yeah, that's not altogether a bad idea. We consider the Taliban to be an illegitimate government, and the country is virtually destroyed now. Declare it a Palestinian homeland. Then the Taliban really has a problem. East of the Rockies, you're on the air. Hello.
 
-[02:40:06] Caller 49 (Albert):  
+[02:40:06] Caller 49 (Robert):  
 Hello, Art.
 
 [02:40:07] Art Bell:  
 Yes, sir.
 
-[02:40:08] Caller 49 (Albert):  
-Albert Walton, Pennsylvania, listening to WKST radio.
+[02:40:08] Caller 49 (Robert):  
+Robert Walton, Pennsylvania, listening to WKST radio.
 
 [02:40:11] Art Bell:  
 Welcome.
 
-[02:40:12] Caller 49 (Albert):  
+[02:40:12] Caller 49 (Robert):  
 Thank you. That idea with the bats was an excellent idea.
 
 [02:40:16] Art Bell:  
 Yes, it was.
 
-[02:40:16] Caller 49 (Albert):  
+[02:40:16] Caller 49 (Robert):  
 The idea I had is if they have to fight in the streets, if they're going to use germ warfare against us, we could use it in a milder form. We could use, you know, give them a flu of some sort, inoculate our troops, make them sick enough to where they're incapacitated to fight, which would make things, you know, a great deal easier.
 
 [02:40:39] Art Bell:  
 Do you think if we nail down those who have sent the weapons-grade anthrax, might as well call it what it is, all over the place in Washington and New York, if we nail down who did that, are we morally justified ourselves in using some kind of germ warfare?
 
-[02:40:58] Caller 49 (Albert):  
+[02:40:58] Caller 49 (Robert):  
 Well, I think we are, as long as you know we can use it in some kind of controlled fashion.
 
 [02:41:05] Art Bell:  
 That's the problem with germ warfare. Yeah, there was a guy who called earlier who said, who really had a cool idea. He said, capture one of Bin Laden's children and a real good take on the genetics of the Bin Laden family, right? And then release something that just goes after that genetic code.
 
-[02:41:25] Caller 49 (Albert):  
+[02:41:25] Caller 49 (Robert):  
 Well, you know, this is the thing. I think all of that's in the realm of possibility. If you have to go after these people in villages, I don't know whether you could use some sort of mild gas on them that wouldn't kill them, would incapacitate them, or like use some sort of terror warfare. Another thing is when we take prisoners, if we export, you know, send them to another country, if they could use hypnotics on them, if you guys got these guys really blasted on LSD, and let them think, you know, hallucinate that they're in Mecca, they're before Allah, and they're recounting their victories and how they did this, and you'd get a lot of information out. Yeah.
 
 [02:42:00] Art Bell:  
 Another thing. And actually, sending people on an unexpected trip is something that, under normal circumstances, we would never consider. But you know what? In a situation like this, the idea has a serious amount of merit.
 
-[02:42:18] Caller 49 (Albert):  
+[02:42:18] Caller 49 (Robert):  
 And another thing is that those bats go into caves. I wonder what you could infect them with to carry into the caves.
 
 [02:42:25] Art Bell:  

@@ -1060,7 +1060,7 @@ Yes,
 And she described it as it suddenly-how did she describe it? It fractured and broke up. She said it was like a newspaper consumed by the wind in a fire, and that it just suddenly blew away, crinkled away, is what she said.
 
 [01:20:51] Art Bell:  
-Only at the calling of the name.
+Only at the calling of the name?
 
 [01:20:53] Caller 14 (Barbara):  
 Only at the calling of the name.

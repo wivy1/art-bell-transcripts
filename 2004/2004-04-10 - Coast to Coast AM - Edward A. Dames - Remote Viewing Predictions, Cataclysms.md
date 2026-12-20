@@ -637,7 +637,7 @@ Art, how will it affect your life right there in Pahrump? I say that things aren
 [01:03:48] Art Bell:  
 Hold tight, hold tight, Ed. We're at the bottom of the hour and we'll be right back.
 
-[01:05:02] Ross Mitchell:  
+[01:05:02] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:05:42] Art Bell:  
@@ -889,7 +889,7 @@ Breeder reactors will be broken. Nobody's going to be tending them. So that's a 
 [01:24:31] Art Bell:  
 Okay, Ed. Hold on. Well, and that, folks, was the good news. We're going to get to the rough stuff here shortly. God, of course, kidding. That was awful, absolutely awful. My guest is Major Ed Dames, and the worry of it all is that, yes, for what misses he has had, he's had an awful lot of really big hits in my estimation. The biggest recent one being the shot across the bow.
 
-[01:26:42] Ross Mitchell:  
+[01:26:42] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:27:23] Art Bell:  

@@ -290,79 +290,79 @@ Let's see what is going on in the world. At least 76 killed as Hindu rioters att
 
 Big news coming on Mars now. I'm going to break a little bit of tradition tomorrow night. We're going to do open lines, but the first hour and a half tomorrow night or so is going to be Richard C. Hoagland because the news is breaking on Mars. Let me read you something from the New York Times. Signs of great floods on Mars, by the New York Times. Giant channels carved out of the plains of Mars tell of huge floods gushing from volcanic fissures like Old Faithful gone haywire. News photos from the Mars Global Surveyor spacecraft are suggesting that some floods may have been relatively recent. Evidence that the interior of Mars remains geologically active. The images examined by Devon M. Burr and Dr. Alfred S. McEwen, planetary scientists at the University of Arizona, show very few impact craters in the channels. The finding indicates that the channels were formed in the last few million years. Given the 4.5 billion dollar billion year age of Mars, that is geologically almost yesterday. In the floods, hundreds of cubic miles of water, possibly more water than in Lake Erie, poured out of volcanic fissures in the Athabasca Valles region, just north of the equator. The water most likely came from deep aquifers. Oh man, a couple of miles below the surface. The scientists are guessing that the water may have been pushed up by geothermal heat from sources like geysers here on Earth. Scientists reported their findings in the journal Geophysical Research Letters. Hypothesize is the word I was trying to say. Instead, I substituted guessing, which is not far off. All right, we're getting some signals that. And by the way, here at the top of the hour, we're going to be talking about the Billy Meier UFO case, and I have something never before heard. I have a recording. My guest has provided. Michael Horn has provided a recording of one of the beamships that Billy Meier saw, pretty decent quality recording that I think runs maybe over two minutes, yeah, three minutes and 14 seconds. I don't know if we'll get all of that in. Maybe we will. An actual recording of one of the Billy Meier beamships, or one precisely like it, but one of the beamships. We've got an actual audio recording. I haven't heard it yet. I generally prefer hearing or seeing all of this as close to the same time as you all do, so I can kind of, I don't know, react to it the way you are. You know, as you're hearing it, just sort of react to it on the spot. All right. So we're going to be talking about UFOs. Also next week we'll talk about UFOs and about what went on in Ohio, and what's going on in Canada. Now our brethren to the north in Canada, all of a sudden are having a big flap. CNN, cable news network, is reporting a rise in UFO sightings in Canada. Now it was not the main story, you know. Shown at the bottom of the streaming ticker that they've got now on CNN, the sentence read said a 42 percent increase in sightings of UFOs in Canada, and nobody knows why. Now this is recent time, a 42 percent increase in the number of UFOs. Nobody has a clue as of why, but that's all across Canada. So, something's going on with respect to UFOs right now, and it's going on north. Why would there be a 42 percent rise in the number of sightings? That's a big, big jump. That's a really big jump, and so it means something obviously really is going on up north. I suppose, like everything else today, you could say, well, it's because of the military increase in traffic due to the 9/11 disaster, you know, protective flying and that sort of thing. But there is not a concurrent increase in activity being reported here in the U.S. Just in Canada, so that that one perhaps does not hold up. All right, we're going to get a couple of calls in maybe this hour, and then we're going to be talking to Michael Horn. And as I said, we've got a recording. I love this kind of thing of a beamship. First time caller line, you are on the air. Hello.
 
-[00:32:54] Caller 1 (Paige):  
+[00:32:54] Caller 1 (Sage):  
 Hello, Art.
 
 [00:32:55] Art Bell:  
 Yes, sir. Now turn your radio off, please. Do that. Do that right away. First thing up, turn off your radio.
 
-[00:33:03] Caller 1 (Paige):  
+[00:33:03] Caller 1 (Sage):  
 That is so wild that I got through so quick.
 
 [00:33:05] Art Bell:  
 Well, that's why we have a first time caller line.
 
-[00:33:09] Caller 1 (Paige):  
+[00:33:09] Caller 1 (Sage):  
 I have to tell you, I'm shocked. I've called other shows and they just never get on like that.
 
 [00:33:16] Art Bell:  
 Well, that's because I don't have call screeners. I don't believe in call screening.
 
-[00:33:21] Caller 1 (Paige):  
-Well, that's amazing. Anyway, my name is Paige. I'm calling from Vancouver, Washington. Yes. And actually, I'd like to kind of set up another time, maybe, to communicate with you. But one of the reasons I'm calling, I listen to you every night, and I'm a bit concerned about what's going on with the planet on many levels. However, the bottom line is I a year ago December I died in a boating accident.
+[00:33:21] Caller 1 (Sage):  
+Well, that's amazing. Anyway, my name is Sage. I'm calling from Vancouver, Washington. Yes. And actually, I'd like to kind of set up another time, maybe, to communicate with you. But one of the reasons I'm calling, I listen to you every night, and I'm a bit concerned about what's going on with the planet on many levels. However, the bottom line is I a year ago December I died in a boating accident.
 
 [00:33:51] Art Bell:  
 You died.
 
-[00:33:52] Caller 1 (Paige):  
+[00:33:52] Caller 1 (Sage):  
 Yeah, I.
 
 [00:33:54] Art Bell:  
 You mean clinical?
 
-[00:33:56] Caller 1 (Paige):  
+[00:33:56] Caller 1 (Sage):  
 Clinical death, like Leonardo going down, DiCaprio Titanic. When I came out, my spirit just kind of resurrected my body. But when I came out, I was already sick and I was dying of lymphatic cancer. And my spirit told me I had to fast and pray, which I did. I'm trying to make this quick for. Obviously. 33 days. I actually locked myself in a room for 30 days of that, and unfolded about 20 pounds of cancer into nothingness.
 
 [00:34:28] Art Bell:  
 Oh my God. Can you document this?
 
-[00:34:32] Caller 1 (Paige):  
+[00:34:32] Caller 1 (Sage):  
 Yeah, I yeah yeah it caused me my relationship and a lot of other things. But
 
 [00:34:38] Art Bell:  
 I mean, do you have medical records?
 
-[00:34:41] Caller 1 (Paige):  
+[00:34:41] Caller 1 (Sage):  
 Ah, only of the people rescuing me, and but as far as like the actual cancer,
 
 [00:34:48] Art Bell:  
 Yes.
 
-[00:34:48] Caller 1 (Paige):  
+[00:34:48] Caller 1 (Sage):  
 They I never went. I was actually as I was dying, I was kind of looking forward to dying because I was in so much pain. You know, I've never believed in doctors. What had happened is my gallbladder hit.
 
 [00:35:02] Art Bell:  
 But you must have had at least one diagnosis so that you knew what you had.
 
-[00:35:08] Caller 1 (Paige):  
+[00:35:08] Caller 1 (Sage):  
 Actually, I didn't even know what I had. After the death scenario, my spirit came forth so powerfully that it told me what it was.
 
 [00:35:18] Art Bell:  
 All right, you well, all right. You were in a boat.
 
-[00:35:21] Caller 1 (Paige):  
+[00:35:21] Caller 1 (Sage):  
 Yeah, it was on a sailboat, and the rudder pin had fallen out. And as I was resetting the rudder, the wind was really kicking. It was December. I was foolish. I didn't have a life vest on, and as I reset the rudder pin, it kicked over the whole boat. You know, the sail was. I had the sail going straight up and flapping in the wind, and it just kicked it over and knocked me over the side. And I spent about forty five minutes out on the water, and I went into severe hypothermia. But the bottom line that I'm trying to get to is that when I came out, I my spirit took over my body. You know what I believe our bodies are-they're like a biogenetic computer that the soul incarnates into, and it's like when my biogenetic computer gave up, my spirit came forth so much more powerfully than ever in my life. It was like I became a new person, really.
 
 [00:36:27] Art Bell:  
 How did they find you?
 
-[00:36:29] Caller 1 (Paige):  
+[00:36:29] Caller 1 (Sage):  
 You know, to tell you the truth, I live right on this lake. As my body slipped under for what I believe to be the last time, I was looking right at my house, and I could see my bedroom, my ex, and my children were watching a movie. As I was, and it was just like Leonardo. I was hanging on by my fingernails. My body went into such severe hypothermia that it just let go. And as my body started drifting down into the water, I felt such a peaceful calm, you know. And I had been in such pain that you know my body was saying, "This is good."
 
 [00:37:03] Art Bell:  
 You know, physicians will tell you that was the endorphins, the final endorphins kicking in in your brain to protect you from the final stages of the dying experience, the pain of the dying experience. That's what the doctors say.
 
-[00:37:18] Caller 1 (Paige):  
+[00:37:18] Caller 1 (Sage):  
 Well, as I was going underneath, I had an experience with my son. Who was at the time I slipped under, he was about six months old, but when he was four months old, I knew that I would never hear him speak or see him walk or anything. And I was holding him up in my arms, and I said, you know, why did you come here? And like a bolt of lightning in my brain, from my son, it said, I came here to learn from you. Don't die.
 
 [00:37:51] Art Bell:  

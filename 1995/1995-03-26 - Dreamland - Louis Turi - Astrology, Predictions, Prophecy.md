@@ -5,7 +5,7 @@
 **Topics:** Astrology, Predictions, Prophecy  
 
 [00:00:00] Louis Turi:  
-My brother says, "There are people working here." He goes, "Louis, it's November. Grapes have been picked up. It's nobody's, nothing there." But I said, "Joe, I'm seeing some lights over there that I didn't see never before." He says, "Don't worry about it." See, my brother don't believe in God, devil, UFOs. He don't believe in anything. And I'm so happy, so happy that it happened with him. That was that was incredible.
+My brother says, "There are people working here." He goes, "Louis, it's November. Grapes have been picked up. It's nobody's, nothing there." But I said, "Joe, I'm seeing some lights over there that I didn't see never before." He says, "Don't worry about it." See, my brother don't believe in God, devil, UFOs. He don't believe in anything. And I'm so happy, so happy that it happened with him. That was incredible.
 
 So anyway, we were driving, and those lights will keep coming to the point where it happened once in a million. Where you happen to have that thing on top of your car. Keep in mind, I did not know what it was. The only thing I could see was bright lights all over the entire area. Was light up. So the car died. First of all, my brother and I, we were both nose against the windshield, looking up at this incredible light coming down. I said, "What is this?" And I've seen the side of my brother, which I never see before. Though he was a bit scared. You know, he was to be the tough guy, you know, the discotheque boss and everything else.
 
@@ -184,7 +184,7 @@ Yes, going through some dramatic time of his life and going through -
 Yes, what I'm asking is, how did that come to you?
 
 [00:13:43] Louis Turi:  
-Oh, gosh. I have a natural gift in entering the to entering a domain that a lot of people, which are naturally made by the stars, to rush or can enter. I, I understand the archetypal realm of consciousness. I understand the manifestation of God through the stars. I understand the design of the Creator, and it comes down to me sometimes through feelings, sometimes through. I can't explain. You know, it's like asking how Mozart and Beethoven were able to become fantastic pianists.
+Oh, gosh. I have a natural gift in entering the to entering a domain that a lot of people, which are naturally made by the stars, to rush or can enter. I understand the archetypal realm of consciousness. I understand the manifestation of God through the stars. I understand the design of the Creator, and it comes down to me sometimes through feelings, sometimes through. I can't explain. You know, it's like asking how Mozart and Beethoven were able to become fantastic pianists.
 
 They had a gift. I have one, and I want to show it and I want to prove it to your listeners by making notes of these predictions of these days for the next three months. I mean, how can I go more into the future than three months ahead of us?
 
@@ -410,7 +410,7 @@ Let me see. Yeah. To go back to my UFO experience, it's kind of important to men
 
 I arrived here, no job, no green card, and I arrived here, of course, no place to stay. This is how I started. So from there, I felt couldn't resist, you know. But I felt something in me was pushing me to do that. So I start a little job, and then I make my way up.
 
-And then I joined the Universal Life Church in Sacramento, where I graduate and I go to my doctorate, metaphysics. And I, I actually painted my first apartment, but I did I painted and overloaded with symbols of astrology, UFOs. Every single walls and my door were painted with mystical symbols and UFOs. I could not help myself to do that.
+And then I joined the Universal Life Church in Sacramento, where I graduate and I go to my doctorate, metaphysics. And I actually painted my first apartment, but I did I painted and overloaded with symbols of astrology, UFOs. Every single walls and my door were painted with mystical symbols and UFOs. I could not help myself to do that.
 
 Then this is where I realized that I had something in prediction because I was thinking, okay, this is going to happen and this is going to happen, and it, it happened. So I made the news and on the Los Angeles Times in predicting a bunch of of things, also in different newspaper in different cities, and then the city of Council Bluffs in California, the city of Oceanside, San Diego, the city board of director were impressed with my work, and I am the first astrologer that was paid by the by the city to make the horoscope of their city -
 
@@ -1089,7 +1089,7 @@ Yes.
 Can you give me some idea of how a soul or an entity progresses through the lives? In other words, do you believe there are various levels of what we think of as heaven?
 
 [01:04:12] Louis Turi:  
-Yes, there is. Put it this way: if somebody- this, this, this is a very deep subject here to explain past-
+Yes, there is. Put it this way: if somebody- this is a very deep subject here to explain past-
 
 [01:04:21] Art Bell:  
 I understand.
@@ -1117,7 +1117,7 @@ Hello. Hello.
 I am listening.
 
 [01:05:49] Caller 14:  
-Yes, I, I have a question about specific anything coming up for the New Madrid Fault.
+Yes, I have a question about specific anything coming up for the New Madrid Fault.
 
 [01:05:55] Art Bell:  
 Okay, now he, he's not doing that, sir. Everybody needs to listen very carefully. He is not predicting specific fault troubles. He's simply giving us dates, which indicate a great deal of negative energy is present. And whether it's the New Madrid fault or the California faults or faults anywhere, these will be days, correct, Doctor, that something could happen. Doesn't that even have to be an earthquake?
@@ -1166,7 +1166,7 @@ Well, he has found a large new split. That's what he's saying, and we just wante
 [01:08:36] Louis Turi:  
 I would not be surprised. Now I understand a little bit more the question, especially with all these chemicals thrown in the atmosphere and the ozone layer. So we are done to affect and to upset Mother Nature, but they are to the point of producing dramatical things. I don't believe it.
 
-You know, nature when she decides to get rid of us, she's like a dog when she scratches herself. Well, like fleas, we out of here. As simple as that. Like we have done with, like we have done with many disappeared civilizations, the, the, the Atlanteans and so forth. This is part of history. Nature is strong enough to take care of herself, and I don't think we should be worried too much about such a drastic change.
+You know, nature when she decides to get rid of us, she's like a dog when she scratches herself. Well, like fleas, we out of here. As simple as that. Like we have done with, like we have done with many disappeared civilizations, the Atlanteans and so forth. This is part of history. Nature is strong enough to take care of herself, and I don't think we should be worried too much about such a drastic change.
 
 [01:09:15] Art Bell:  
 And so we should think of ourselves like fleas on a dog's hide?

@@ -713,10 +713,10 @@ Is that what that is? The key of life.
 That's yeah, that hunk. Right, and then the rod is a serpent combining upper and lower. Yes. Periods. Yes. I would say it was Ptah, one of the four gods, symbolizing Amun Ra. The hieroglyphics. I'm not really sure about it because when you go from a Ptolemaic drawing, the Greeks added a bunch of their own symbolism to relate over the top of naturally Egyptians from the dynasties back, and so looking at that, what it is is a celebration of fertility at a time in hieroglyphics and how this thing would be put in place, usually in a tomb or something like that. The how they write out in hieroglyphics the history of their life. This would be a part of what would be on the other side, left and right, would tell me what the story was. But this is the coming to if they hold the key of life, the serpent of the upper and lower Nile. They have the female head, that means it's fertility, and it's in service to give in the land and royalty. Now the hieroglyphics is saying it's only a bunch of symbols because Dan, there's a sentence before and a structure after it. But it is, I am the celebration of, and it's divining something. So it's at least 2,000 years old.
 
 [00:55:42] Art Bell:  
-Dan uh how do you imagine something like this would come out of American soil?
+Dan, how do you imagine something like this would come out of American soil, please?
 
 [00:55:49] Dannion Brinkley:  
-Please, I would imagine that looking at all the histories, looking at the myths and the legends, that these chambers and these places of knowledge were put in place so that when we emerge to a certain level of consciousness, we would be aware of them, like Cayce says, like all the predictions that are I went through, Art. We just finished box four and five of where Russia is. So box seven is the environment, yeah, the environmental religion.
+I would imagine that looking at all the histories, looking at the myths and the legends, that these chambers and these places of knowledge were put in place so that when we emerge to a certain level of consciousness, we would be aware of them, like Cayce says, like all the predictions that are there, that are Nostradamus, especially Native nations, the Hopis. And look at just what I went through, Art. We just finished box four and five of where Russia is. So box seven is the environment, yeah, the environmental religion.
 
 [00:56:31] Art Bell:  
 Okay. Then who?

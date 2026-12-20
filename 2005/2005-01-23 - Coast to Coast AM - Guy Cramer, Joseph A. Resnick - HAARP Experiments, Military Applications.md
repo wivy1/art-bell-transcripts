@@ -109,7 +109,7 @@ Yeah, I did never recall hearing that before. But anyway, all those packages the
 [00:19:23] Art Bell:  
 Maybe, maybe not. I don't know about fighting off an alien threat. I think this is more like a threat to us. And if we have to fight anything off, it's a threat to us now. Perhaps we will hear differently tonight. Maybe they'll cancel the whole interview. I don't know, but something's going on with HAARP. HAARP is having an effect on one of our, the natural pieces of our world, the ionosphere, or something is, and my guess would be HAARP. We know it's active. We know it's operational. We know it's coming up near full power, and what we don't know is what they intend to do with it. We don't know whether we'll find that out or not tonight. I really can't say because I know there are an awful lot of aspects of this they cannot talk about now. Whether they're able to talk about the larger picture with reference to HAARP, I guess we're going to find out. Or whether some of the goals of HAARP have to remain classified, or whether only the details of technically what they're doing with HAARP have to remain classified, or I don't know. I guess we're going to find all of this out. That plus the little curveball they threw me here, causing my dilemma with regard to the bird flu-something I desperately, really would like to take the lid off of for you tonight-and will one way or the other before the program's over. Sometimes being a talk show host presents you with dilemmas, decisions that are very tough to make, and so what I'll do is I'll make a decision on this, and one way or the other, before the program's over, I'll read it to you. How's that? From the high desert, in the middle of absolute-well, you can't say absolute darkness with a full moon, can you? I'm Art Bell, and this is the best of the night.
 
-[00:23:12] Ross Mitchell:  
+[00:23:12] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:23:53] Art Bell:  
@@ -843,7 +843,7 @@ That's right.
 [01:04:27] Art Bell:  
 Is that correct? You see, I have a device exactly like that in my house. I've had one for years, so I know exactly what it is. Gentlemen, hold on. We're at the bottom of the hour. My guests are Dr. Joseph Resnick and Guy Cramer. The main topic that we're going to be discussing this night, or we'll drag as much out as we can from these fellows, is HAARP. That thing in Alaska, that giant. In fact, we've got a picture on the website of it. It's a very large antenna, indeed. Take a look.
 
-[01:06:47] Ross Mitchell:  
+[01:06:47] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:07:28] Art Bell:  
@@ -1188,7 +1188,7 @@ There's a better array that the DOD says was canceled. But if it was better, why
 [01:26:44] Art Bell:  
 All right, hold it right there. We'll get right back. Three to steer it, huh? Three are needed to steer it. All right, all right. Dr. Joseph Resnick and Guy Cramer are my guests. The subject is HAARP, the High Frequency Active Auroral Research Program. Be right back.
 
-[01:28:18] Ross Mitchell:  
+[01:28:18] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:28:59] Art Bell:  
@@ -1551,7 +1551,7 @@ Yeah, blithering idiots.
 [01:48:12] Art Bell:  
 Yeah. All right. Well, the fact that HAARP can trigger a nuclear-sized explosion without the radiation is a new one on me. And also, gentlemen, there's been some recent sightings of red skies, red parts of the upper atmosphere that scientists can't explain. Anyway, hold it right there. We're at the bottom of the hour. This is some program, isn't it? I'm Art Bell.
 
-[01:50:46] Ross Mitchell:  
+[01:50:46] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:51:27] Art Bell:  
@@ -2031,7 +2031,7 @@ Okay, he. Someone had gone onto my website because I had posted this up last wee
 [02:10:23] Art Bell:  
 Ah, yes. For the record, by the way, Guy, `newscientist.com` published 19 January 2005 headline: Columbia crew saw new atmospheric phenomena. Gentlemen, hold on. We'll be right back. From the high desert, in the middle of the night. Yes, we're harping on it a bit. This is a really, you know, it's not just cute baby cheeks, happy frogs and crops and stuff. It's the whole world we're talking about here. Okay, let's rock.
 
-[02:12:19] Ross Mitchell:  
+[02:12:19] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:13:01] Art Bell:  
@@ -2541,7 +2541,7 @@ We are using these fractals.
 [02:32:09] Art Bell:  
 All right, gentlemen, hold on. Guy Cramer and Dr. Joseph Resnick, and we've been talking about some pretty exotic stuff, HAARP, and actually a lot more from the high desert in the middle of the night, which is where we do our business. A little different than other networks you might hear on the American airwaves. This is Coast to Coast AM, Top of the Darkness.
 
-[02:34:05] Ross Mitchell:  
+[02:34:05] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:34:46] Art Bell:  

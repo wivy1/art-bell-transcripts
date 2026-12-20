@@ -826,7 +826,7 @@ No, I was just my wide range of audience. You have great people. I was just curi
 [00:43:05] Art Bell:  
 I know. Even right now, sir, you can get your cat cloned. What is it? What's the name of that guy? Well, anyway, it won't come to me. But for about $50,000, or maybe even a discounted $30,000 now, I don't know, you can get your cat cloned - an exact, precise duplicate.
 
-[00:44:52] Ross Mitchell:  
+[00:44:52] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:45:33] Art Bell:  

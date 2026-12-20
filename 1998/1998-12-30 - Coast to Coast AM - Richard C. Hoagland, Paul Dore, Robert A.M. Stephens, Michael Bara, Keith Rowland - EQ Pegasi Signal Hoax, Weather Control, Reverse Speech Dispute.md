@@ -104,7 +104,7 @@ They were reporting what they'd found on the internet.
 Yes, yes. And of course, the BBC is very well respected worldwide, not just in Great Britain, but here as well. And so, a story by the BBC gets everybody's attention.
 
 [00:07:17] Paul Dore:  
-Of course, yes. But the BBC also, removed my name from the story once I complained. Unlike Enterprise Mission, there's no way you can contact them. So there's no way I-
+Of course, yes. But the BBC also, removed my name from the story once I complained. Unlike Enterprise Mission, there's no way you can contact them. So there's no way I can say-
 
 [00:07:30] Richard C. Hoagland:  
 That is also not true.
@@ -266,7 +266,7 @@ No, that's correct.
 Do you now believe that to be true?
 
 [00:14:48] Paul Dore:  
-Yes, I still believe that.
+Yes, I still believe that to be true.
 
 [00:14:49] Art Bell:  
 You still believe it to be true. So now, either Richard is or is not the hoaxer.
@@ -962,7 +962,7 @@ All right, all right, all right. Paul, Paul, let me give you the answer. It's si
 Totally, but it's totally irrelevant to who Paul Dore is.
 
 [00:42:15] Paul Dore:  
-It's not irrelevant because the same story is on the same page. You can get the speed from the shift in frequency, but you got to know how far away, know when it's going to land.
+It's not irrelevant because the same story is on the same page. You can get the speed from the shift in frequency, but you got to know how far away it is to know when it's going to land.
 
 [00:42:25] Art Bell:  
 Okay, but this is any this is something that it's elemental physics, and anybody would come up with the same conclusion. I think.
@@ -1229,7 +1229,7 @@ You're going around in circles.
 Yeah,
 
 [00:52:24] Paul Dore:  
-I can't agree. How do I know that Andromeda Williams is genuine? Because I've had loads of fake people, etc., trying to contact me.
+I can't agree. How do I know that Andromeda Williams is genuine? Because I've had loads of fake email addresses and fake people, etc., trying to contact me.
 
 [00:52:34] Richard C. Hoagland:  
 And since you wouldn't want to meet her, and she's a rather nice person to meet in a public place,
@@ -1316,7 +1316,7 @@ Hold it right there, and when we come back, Paul will respond. Now, I really thi
 If you have a fax for Art Bell in the Kingdom of Nye, send it to him at area code 702-727-8499, 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now, here again is Art.
 
 [00:57:54] Art Bell:  
-Good morning, everybody. Paul Dore in Great Britain and Richard C. Hoagland are here for the first time together on the radio. We're going to try and make some segment, some sense of this in the final segment coming up. All right, here we go again. Here is what I would like to suggest to the both of you, gentlemen. You both have finally acknowledged that perhaps the other is not the hoaxer. If you were to combine your efforts with what you, Paul Dore, know and what you, Richard C. Hoagland, know, it might be possible to find fact, did hoax this and why.
+Good morning, everybody. Paul Dore in Great Britain and Richard C. Hoagland are here for the first time together on the radio. We're going to try and make some segment, some sense of this in the final segment coming up. All right, here we go again. Here is what I would like to suggest to the both of you, gentlemen. You both have finally acknowledged that perhaps the other is not the hoaxer. If you were to combine your efforts with what you, Paul Dore, know and what you, Richard C. Hoagland, know, it might be possible to find out who, in fact, did hoax this and why.
 
 [00:58:32] Paul Dore:  
 And I think that's what I've always wanted to know: is why it's been hoaxed.
@@ -1676,7 +1676,7 @@ Obviously, I want an email address for Richard so I can send it direct. I don't 
 No, that's fair enough. That's fair enough.
 
 [01:11:07] Paul Dore:  
-Emails to Mike Bara, and I've had no response from them.
+I've sent emails to Mike Bara, and I've had no response from them.
 
 [01:11:10] Richard C. Hoagland:  
 Lunar Anomalies email address.
@@ -1793,7 +1793,7 @@ Richard. Richard, hold it, Richard, hold it, hold it, Richard. He's willing to s
 I'm willing to look.
 
 [01:14:47] Paul Dore:  
-Yeah, you say I'm not involved. I am involved because my name was used, and since my name was used, I've tracked down this hoaxer, as you state in your OJ Simpson page. I've tracked down this hoaxer, and I'm going to find out who did it and why.
+Yeah, you say I'm not involved. I am involved because my name was used, and since my name was used, I've tracked down this hoaxer, as you state in your OJ Simpson page. I've tracked down this hoaxer, and I'm going to pursue this until I find out who did it and why.
 
 [01:15:02] Art Bell:  
 Well, I'm all for that. Whoever did this, as far as I'm concerned, a coward, a coward, and ought to be burned at the stake and then tortured after that.
@@ -1850,7 +1850,7 @@ Very heavily credentialed.
 Heavily credentialed, very serious, not a frivolous person, not a flighty fancy person, not a paranoid person.
 
 [01:19:32] Art Bell:  
-I agree with that completely. That's my personal assessment to the audience. We're not going to give this person's name for obvious reasons. I'm going to read you part of what he sent to Richard, leaving a couple of details that would identify this person out, and you can make up your own mind about what it all means. Richard, I'm not obviously for obvious reasons. I'm not going to read this entire thing, but I'm going to read enough so the audience understands what we're up against here. All right, here we go. This was a response to Richard from this person that we both respect, this credentialed person. Richard had written to this credentialed person with respect to the radar images that are on the `enterprisemission.com` site. Dear Richard, agree with much of what you have said, but it doesn't change things for me at all. As you know, I have an impression of the in quotes aliens, and that whole scene, very little change except the physics got better. In my view, we ourselves created so the critters remain rather insane, in quotes like a waking nightmare. Precisely what they are, no longer any concern of mine, as that too has been overridden by events.
+I agree with that completely. That's my personal assessment to the audience. We're not going to give this person's name for obvious reasons. I'm going to read you part of what he sent to Richard, leaving a couple of details that would identify this person out, and you can make up your own mind about what it all means. Richard, I'm not obviously for obvious reasons. I'm not going to read this entire thing, but I'm going to read enough so the audience understands what we're up against here. All right, here we go. This was a response to Richard from this person that we both respect, this credentialed person. Richard had written to this credentialed person with respect to the radar images that are on the `enterprisemission.com` site. Dear Richard, agree with much of what you have said, but it doesn't change things for me at all. As you know, I have an impression of the in quotes aliens, and that whole scene, very little change except the physics got better. In my view, we ourselves created a problem, so the critters remain rather insane, in quotes like a waking nightmare. Precisely what they are, no longer any concern of mine, as that too has been overridden by events.
 
 Now listen very closely. It's this simple: if I wish to live for even 48 hours, I cannot go into that or other things. He's referring now to these, this weather control business. Let me repeat that: if I wish to live for even 48 hours, I can't go into that or the other things or go high profile publicly. I won't do anyone any good winding up dead, very abruptly, bluntly. In my estimation, my life expectancy right now, even only May, if certain others here in the rogue U.S. groups have their way. Maybe sooner. That's it. Nothing anyone can do to prevent or affect that. As an old soldier of - I omitted an age here - a few days ago, I accept the. It doesn't change what I have to try to do in what little time I have left. Time for me to do. Most everyone else may not be very far behind. Anyway, nothing you or I or anyone else can- All the TV shows and radio talk shows and such cannot change. I'd give it a 75% probability, no higher, but would not argue that fifty- Of U.S., aliens, plots, plans, maneuvering, politics, Clintonistas, rogues, UFO conspiracy of terror have any further effect on any of this? It's really simple. The tune plays and counting down, and the initial preparation period has already begun. At this point, there are only two players in the game, and the U.S. is not either one of them. Nothing the entire United States can do can change anything at this point. Period. And that's where I'm going to stop. There is more. - scared out of his mind. It is his view that if he were to proceed to reading,
 
@@ -2211,7 +2211,7 @@ You have accused us at Enterprise of deliberately faking data, of lying.
 Yes.
 
 [01:43:40] Richard C. Hoagland:  
-Of being in error.
+Not being in error.
 
 [01:43:41] Robert A.M. Stephens:  
 I'm saying it again. You're a liar. You're a pathologic liar when you have the mental power to do otherwise. Obviously. I mean, look at your record. You're obviously an extremely intelligent man.
@@ -2836,7 +2836,7 @@ Well, in the course of the same sentence or the same speech, the same phrases th
 I recall that. Yes,
 
 [02:21:27] Michael Bara:  
-And there were a few others in there, and these were found by another researcher who sent them to Oates, who then played them on his Saturday Night Radio Show. As I begin, you know, I listened to some of David's appearances with other guests on this other show, and they were really attacking Richard, really attacking Enterprise, and you know, really distorting everything that had been presented, both in print and on your show, Art, in order to make their case. And I really got infuriated, and I you know asked for time on the air to respond, and I was you know basically turned down. So the claim that was put back there that we've been offered chances to go on this other show is not correct at all. But anyway, in the course of that, I begin to think, well, there's this other guy out here. Maybe I should get in touch with him because I'm not really trusting what I'm hearing from David anymore. So when Paul Dore made an appearance on this program back on December the eighth, I emailed this other researcher.
+And there were a few others in there, and these were found by another researcher who sent them to Oates, who then played them on his Saturday Night Radio Show. As I begin, you know, I listened to some of David's appearances with other guests on this other show, and they were really attacking Richard, really attacking Enterprise, and you know, really distorting everything that had been presented, both in print and on your show, Art, in order to make their case. And I really got infuriated, and I you know asked for time on the air to respond, and I was you know basically turned down. So the claim that was put back there that we've been offered chances to go on this other show is not correct at all. But anyway, in the course of that, I begin to think, well, there's this other guy out here. Maybe I should get in touch with him because I'm not really trusting what I'm hearing from David anymore. So when Paul Dore made an appearance on this program back on December the eighth, I emailed this other researcher and asked him-
 
 [02:22:29] Richard C. Hoagland:  
 We can use his name. He's given us permission to use his name.

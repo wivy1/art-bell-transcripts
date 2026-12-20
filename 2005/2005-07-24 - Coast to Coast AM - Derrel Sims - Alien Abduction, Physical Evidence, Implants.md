@@ -1832,7 +1832,7 @@ And here you have the little entity, the little tiny guy that picks everybody up
 They borrow you.
 
 [01:56:00] Derrel Sims:  
-That's it. Then you get brought to a guy in most cases that looks similar to him, but he's taller and a lot smarter. The little guys, the first ones you meet, are about like a 280 computer with legs. They're not really that intelligent. They're designed to do certain functions, and nothing more.
+That's it. Then you get brought to a guy in most cases that looks similar to him, but he's taller and a lot smarter. The little guys, the first ones you meet, are about like a 286 computer with legs. They're not really that intelligent. They're designed to do certain functions, and nothing more.
 
 [01:56:22] Art Bell:  
 And they take you to Father Pentium.

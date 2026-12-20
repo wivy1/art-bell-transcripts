@@ -625,7 +625,7 @@ To set them off.
 [01:03:36] Art Bell:  
 All right, doctor, we're here at the bottom of the hour. Hold on just a second. We're talking about HAARP, a project up in Alaska, which could actually directly affect all of us. We'll be right back.
 
-[01:05:35] Ross Mitchell:  
+[01:05:35] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [01:06:16] Art Bell:  

@@ -23,7 +23,7 @@ And here in the desert, as I've been telling you, well, I don't know, over the l
 
 The U.S. military, going to love this. Is funding development of a weapon that delivers a bout of excruciating pain from up to two kilometers away. Now you see, they're going to use this. Oh, for example, when there's a riot or something, it's meant to leave the victim unharmed. But pain researchers are angry as hell because it was their work at you know coming up with something that would control pain that has instead been used to develop a weapon, and they fear the technology will be used for torture. Let's see. "I am deeply concerned about the ethical aspects of this research," said Andrew Rice, a consultant in pain medicine at Chelsea and Westminster Hospital in London, in the UK. " Even if the use of temporary severe pain can be justified as a restraining measure, which I do believe it can, the long-term physical and psychological effects are unknown." So, what it boils down to is, these men have done research on a way to treat people in terrible, uncontrollable pain. They've come up with something or another that will treat this pain. It's a wonderful thing, but like most things that have, you know, one really good side, I'm sure somebody in the military said, " Whoa, ho, pain, huh? Look at that! Now we know what causes absolutely uncontrollable pain, and we can project it like a ray gun." So, of course, the military got immediately interested. They, what do they do? The military breaks things, kills people, and now inflicts pain. So, they took the idea. And but you see, the other argument to be made for this is it's better to you know make somebody feel a lot of pain than to have to put a slug through their forehead. So, there's two ways of thinking about this. These non-lethal methods of controlling crowds and people are much better than lethal ones. But still, in all, if you were the researcher doing the thing on the pain and they turned it into that, you might be pretty ticked off, as I am this morning for a few reasons that you're about to find out. We'll be right back.
 
-[00:23:13] Ross Mitchell:  
+[00:23:13] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:23:55] Art Bell:  
@@ -99,7 +99,7 @@ Okay.
 [00:42:42] Art Bell:  
 All right. Do that, and that'll help me remember. All right, coming up in a moment. You'll just stay right where you are. It's going to get pretty rough around here. Ben Chertoff is coming up. He's the top dog in this category for a magazine that I've always enjoyed, Popular Mechanics. And we're going to talk about 9/11 from a scientific perspective. We'll be right back.
 
-[00:44:59] Ross Mitchell:  
+[00:44:59] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:45:40] Art Bell:  
@@ -311,7 +311,7 @@ Exactly.
 [01:04:39] Art Bell:  
 If such an order really went out. All right, hold it right there, Ben. We'll be right back. It's bottom of the hour. Ben Chertoff is my guest, and we're discussing 9/11. Ben is from Popular Mechanics. They would be the people who would know how to look into this. So if you want to ignore this evidence, you do so at your own peril. We'll discuss each and every one of these sixteen, probably more, before the night is done. Keep your dial right there.
 
-[01:07:00] Ross Mitchell:  
+[01:07:00] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [01:07:42] Art Bell:  
@@ -521,7 +521,7 @@ Great.
 [01:26:34] Art Bell:  
 Good. All right. Hold it right there. From the high desert, my guest is Ben Chertoff from Popular Mechanics magazine. They would indeed be the right people to go to the engineers, the stress guys, the people who construct buildings, scientists who can look at the evidence, video people and picture people who can see if that pod really was there. And when we come back, one of the central parts of what the conspiracy people are saying is that that steel just could not have melted. It simply could not have melted, and it should have been standing after that jet fuel burned. When we come back.
 
-[01:27:43] Ross Mitchell:  
+[01:27:43] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:28:58] Art Bell:  
@@ -779,7 +779,7 @@ Yeah,
 [01:48:50] Art Bell:  
 Hold tight. We're at the bottom of the hour.
 
-[01:50:34] Ross Mitchell:  
+[01:50:34] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [01:51:16] Art Bell:  
@@ -1280,7 +1280,7 @@ Yeah, part of the plane, part of the fuselage, and part of the wing. And of cour
 [02:32:16] Art Bell:  
 Thank God, indeed. All right, we are at the bottom of the hour, Ben. So hold tight. We've got another thirty minutes to go. Ben Chertoff is my guest from Popular Mechanics magazine, which took sixteen of the most popular, prominent conspiratorial views and went to the scientists and the structural engineers and checked them out. And they simply didn't check out. From the High Desert, I'm Art Bell.
 
-[02:34:28] Ross Mitchell:  
+[02:34:28] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:35:09] Art Bell:  

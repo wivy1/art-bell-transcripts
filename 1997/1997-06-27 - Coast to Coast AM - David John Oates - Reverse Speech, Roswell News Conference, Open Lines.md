@@ -1414,7 +1414,7 @@ Yeah.
 They share the mark.
 
 [01:56:45] David John Oates:  
-The share the mark. Yeah, mark. I believe it's a.
+The share the mark. Yeah, mark. I believe it's not a…
 
 [01:56:47] Art Bell:  
 Mark of the beast.

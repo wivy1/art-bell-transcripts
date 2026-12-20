@@ -2151,7 +2151,7 @@ Somebody very close to him, if not him, was calling you, and you could tell just
 Benson specializes in the distasteful. You know, I saw he did a cartoon on priests and child abuse. It was truly, truly disgusting.
 
 [02:34:45] Caller 30:  
-I got to bring that one up. I like two pictures. That one.
+I got to bring that one up. I'd like to take a picture of that one.
 
 As far as your book and writing your book, yeah, I'll give you a hint to make it look like a real fast, thick one. Is what you want to do is just write on one side of the page and stick in there about a hundred pictures. And when and I might even be myself willing to go down and buy one if you put one at the top of your head in there. I'd like to see if there's the-
 
@@ -2824,7 +2824,7 @@ Huh.
 Okay, but something like that.
 
 [03:09:59] Caller 40 (PJ):  
-But now in a public place like at a sports arena,
+But now in a public place like at a sports arena or something like that,
 
 [03:10:02] Art Bell:  
 Yes.

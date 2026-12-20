@@ -2102,10 +2102,10 @@ Oh, well, that's not the same as inhabiting another person.
 No, you can't. I mean, to kick them out of their own body or another person's body, you'd have to be extremely advanced to do that.
 
 [02:15:45] Art Bell:  
-Well, you mentioned you- Yeah, you mentioned you can't move things that your hand just goes right through it or that you can walk through walls. So presumably you could walk into a person.
+Well, you mentioned you can't move things, that your hand just goes right through it or that you can walk through walls. So presumably you could walk into a person.
 
 [02:15:55] Preston Dennett:  
-Right. Well, that you can walk. Yeah, I've had people walk through me standing in front of them and it's very disconcerting.
+Right. Well, you can walk. Yeah, I've had people walk through me standing in front of them and it's very disconcerting.
 
 [02:16:02] Art Bell:  
 Right. Right. Disconcerting, put mildly.

@@ -539,13 +539,7 @@ Right.
 Turn. They said, "Oh, we're not interested." And a few years later, they made the movie The Walk of Shame. So he sued, and this is what's chilling about it. So he's lost on appeal. The other side, the studio side, has now personally sued the writer's attorney for taking the case.
 
 [00:42:39] Art Bell:  
-What? What? What? They sued his attorney for
-
-[00:42:42] Tess Gerritsen:  
-For taking the case
-
-[00:42:43] Art Bell:  
-What?
+What? What? What? They sued his attorney for—what?
 
 [00:42:44] Tess Gerritsen:  
 So the attorney is doing his job.

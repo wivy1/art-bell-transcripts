@@ -356,7 +356,7 @@ So, no Adam, no Eve.
 Oh, I'm not saying there wasn't an Adam or an Eve. I'm not getting into that controversy. I'm just saying that the whole story-that's such a tiny fraction of all of it.
 
 [00:39:45] Art Bell:  
-So it might have been Adam and Eve's seire,
+So it might have been Adam and Eve's Seres?
 
 [00:39:48] R. Scott Lemriel:  
 Correct. I mean, we're getting back into the real origins of the Earth.

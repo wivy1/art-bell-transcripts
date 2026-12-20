@@ -189,7 +189,7 @@ To raise taxes for our government.
 [00:21:00] Art Bell:  
 See. All right. Well, that might be your future, sir, but it's certainly not the one that I'm looking forward to. Yeah, I think the robots actually would eventually get smart, form a union, don't you? All right, we're going to be in open lines from now until the top of the hour. So if you have something startling, interesting, compelling, pick up that phone and dial the number that we're going to provide for you shortly. From the hideout in the middle of the darkness, with the moon creeping through, and actually quite beautiful up there in the desert night. I'm Art Bell, and this is Coast to Coast AM. Don't touch that dial.
 
-[00:23:13] Ross Mitchell:  
+[00:23:13] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:23:53] Art Bell:  
@@ -549,7 +549,7 @@ Yeah, the Long Emergency. You know, and I was looking at nuclear power and every
 [00:41:42] Art Bell:  
 Well, I think, sir, that we have to look to nuclear power because there is very little else right now on the horizon. There are promises and wishes and talk of zero point and free energy devices of all sorts and descriptions, none of which have yet panned out as a source of energy that we can use that'll even have a hint, and this even goes to biodiesel. By the way, biodiesel, as wonderful as it is, at the very best is going to offset just a very tiny percentage of the totality of the needs of America and the world for energy. So, if we are running out of oil reserves in the world, and there's every indication we are, every indication the world is not the soft-centered nugget of endless oil that some believe it is. I've read these stories and do discount them, and I do think that our oil is a finite, finite material, and we are going to eventually run out of all the easy-to-get oil. In fact, we've just about done that right now, and that means the second half of the oil that remains out there, and that's still a whole lot of oil, is not going to be cheap, nor easy to get. And as the prices go up, so will go the prices of virtually everything. Everything we have is oil or petroleum based. So the only viable alternative energy source that I even see right now is indeed nuclear. It comes with its own set of problems. If instead of trying to dig into mountains and then be shepherds of something for a hundred thousand years, we could figure out some way to efficiently recycle nuclear waste and use it for energy until it's all used up, we could just do that. We might have more of a future than we seem to have right now.
 
-[00:44:59] Ross Mitchell:  
+[00:44:59] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:45:41] Art Bell:  
@@ -777,7 +777,7 @@ And the engines are mounted on the equivalent of the cushiest sort of shock abso
 [01:04:49] Art Bell:  
 All right, hold it right there. Two submarines, each with sixteen nuclear-tipped missiles. Submarines at any time virtually could come under the influence and control of Islamic terrorists. Now that's something to think about, isn't it? From the high desert in the middle of the night with Howard Bloom, where scary stories like this are told. I'm Art Bell.
 
-[01:07:02] Ross Mitchell:  
+[01:07:02] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:07:43] Art Bell:  
@@ -963,7 +963,7 @@ Exactly, because you have influence. You're one of the most influential people t
 [01:26:28] Art Bell:  
 Well, perhaps you're right about that, Howard. Hold on, we're at the top of the hour. But as far as my having influence is concerned, I don't want to have influence. I'm a talk show host. I shouldn't have influence. Nobody in Hollywood should have influence, from my point of view. I'm not in this job for influence, and it's wrong for me to have it. Anyway, that's the way I view it. In the middle of the night, where we do our best work, and that is talk with this night, Howard Bloom. I'm Art Bell.
 
-[01:28:29] Ross Mitchell:  
+[01:28:29] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:29:32] Art Bell:  
@@ -1169,7 +1169,7 @@ Now going to be the Virgin Galactic, and the same thing happened with NASA's sup
 [01:48:29] Art Bell:  
 All right, I'll hold it right there. When we get back, I want to talk to you about the Long Emergency. I interviewed a guest recently about an article in Rolling Stone based on his book, The Long Emergency, which basically says we have extracted all of the cheap oil that we're going to get from the ground-basically, we have already extracted that. We're at the top of the curve. Everything from here onward is downhill and price-wise, uphill. We'll talk about that in a moment.
 
-[01:50:44] Ross Mitchell:  
+[01:50:44] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:51:24] Art Bell:  
@@ -1391,7 +1391,7 @@ Indeed,
 [02:10:01] Art Bell:  
 All right. Now, when we get back, we're about to take break here at the top of the hour. When we get back, I want to open up the phone lines, and I have this feeling it's going to be a very interesting ride over the next hour. All right. So gear up, grab a cup of coffee because you're going to need it. Stay right there, Howard. I'm Art Bell.
 
-[02:12:13] Ross Mitchell:  
+[02:12:13] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:13:07] Art Bell:  
@@ -1658,7 +1658,7 @@ Yep.
 [02:32:05] Art Bell:  
 Very good. All right, Howard Bloom is my guest in the nighttime, which is where we do our very best work. This is Coast to Coast AM. I'm Art Bell.
 
-[02:33:58] Ross Mitchell:  
+[02:33:58] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:34:39] Art Bell:  

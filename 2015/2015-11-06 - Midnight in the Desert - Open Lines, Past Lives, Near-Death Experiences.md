@@ -2242,10 +2242,10 @@ It's a it's an honor for me to talk to you. I have a quick story. My fiance unfo
 Oh, really?
 
 [01:57:48] Caller 33 (Bernadette):  
-I don't want to go to the. I don't want to go to the light.
+I don't want to go to the light.
 
 [01:57:50] Art Bell:  
-You, in other words, you don't want to do it again.
+In other words, you don't want to do it again.
 
 [01:57:53] Caller 33 (Bernadette):  
 I don't want to do it again, and I think it's a trap. Maybe we're going through the birth canal again.

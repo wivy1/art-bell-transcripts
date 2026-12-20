@@ -1468,7 +1468,7 @@ Hi, Art. Thanks for taking my call.
 Sure.
 
 [01:29:45] Caller 9:  
-And you're great to the world community, and I'd like to ask your guest first. I'm calling from Los Angeles, California. I would like to ask your guest if possibly he might think that I'm 34. I've been doing a lot of reading and really interested in alien abductions since I was 17.
+And you're great to the world community, and I'd like to ask your guest first. I'm calling from Los Angeles, California. I would like to ask your guest if possibly he might think that... I'm 34. I've been doing a lot of reading and really interested in alien abductions since I was 17.
 
 [01:30:06] Art Bell:  
 Huh.

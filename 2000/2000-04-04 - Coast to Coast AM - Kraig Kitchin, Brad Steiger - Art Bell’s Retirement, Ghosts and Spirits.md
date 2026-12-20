@@ -1661,7 +1661,7 @@ She says that the person with her grandfather was an angel. And-
 Okay.
 
 [01:57:28] Caller 8:  
-Anyway, the first time he said that this was going to be a short visit, and they walked off. Well, she followed, and they went into the men's room, and she wasn't paying attention to what room it was that they were going in, and she just walked on into the men's room, and there was nobody in there. When she you know she followed him on in. There was anybody there. The second time, she saw him, it was pretty much like the first visit. And but the but this time he said that when he was leaving he said you can't follow me, and so she didn't even try that time. And then they just walked off into the sanctuary, of the church, and she just stayed behind. The third time is the most interesting one, because-
+Anyway, the first time he said that this was going to be a short visit, and they walked off. Well, she followed, and they went into the men's room, and she wasn't paying attention to what room it was that they were going in, and she just walked on into the men's room, and there was nobody in there. When she you know she followed him on in. There wasn't anybody there. The second time, she saw him, it was pretty much like the first visit. And but the but this time he said that when he was leaving he said you can't follow me, and so she didn't even try that time. And then they just walked off into the sanctuary, of the church, and she just stayed behind. The third time is the most interesting one, because-
 
 [01:58:10] Brad Steiger:  
 The others have been pretty interesting to me. I want to hear you top them.

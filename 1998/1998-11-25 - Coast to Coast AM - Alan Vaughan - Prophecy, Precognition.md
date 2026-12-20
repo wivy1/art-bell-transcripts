@@ -1066,7 +1066,7 @@ Yeah, but with a group of people, there's no one person who takes responsibility
 All right, doctor.
 
 [01:24:52] Alan Vaughan:  
-On the other hand, you know, you don't see a group of you might see group of people trying to win the lottery by getting together and let's all think win win win. But I don't hear anything about it in the newspapers.
+On the other hand, you know, you might see a group of people trying to win the lottery by getting together and let's all think win win win. But I don't hear anything about it in the newspapers.
 
 [01:25:06] Art Bell:  
 Well, on the other hand, it may well be that some of the winners of the lottery did it exactly that way and aren't talking.

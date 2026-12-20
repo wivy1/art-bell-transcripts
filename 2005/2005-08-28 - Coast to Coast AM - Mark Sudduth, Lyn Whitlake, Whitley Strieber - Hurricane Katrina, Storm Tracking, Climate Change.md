@@ -1781,7 +1781,7 @@ Mario, are you outside now?
 Yeah, I'm. I'm actually. There's wind blowing in my ear right now.
 
 [02:36:59] Art Bell:  
-I was going to say I can hear the I can hear the wind affecting the cell phone.
+I was going to say I can hear the wind affecting the cell phone.
 
 [02:37:03] Caller 8 (Mario):  
 Yeah, I'm sorry. I had to get away from the radio because you said to get away from it.

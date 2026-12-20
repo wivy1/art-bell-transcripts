@@ -285,11 +285,8 @@ Sure.
 [00:34:37] Blanche Barton (recorded August 13, 2015):  
 Okay. So someone at work is really working against you. Someone is telling the boss lies about you. They're making you look bad. They're hiding your materials. They're really going out of their way to hurt you.
 
-[00:34:52] Art Bell (recorded August 13, 2015):  
-Yes.
-
 [00:34:52] Blanche Barton (recorded August 13, 2015):  
-So you go into you're really frustrated. You're thinking about this person all the time. You can't eat. You can't sleep. You're really angry, and you feel impotent. So you go into the ritual chamber. You do a destruction ritual. You concentrate on this person, and you wish them all the bad bad things to happen to them. And you let it go. You let all of it go. You build up all of that energy, and like a good orgasm, you just flow out. It goes out into the universe, and then you let go of the rope. It's done. As far as you're concerned, it is done. It's a done deal.
+So you're really frustrated. You're thinking about this person all the time. You can't eat. You can't sleep. You're really angry, and you feel impotent. So you go into the ritual chamber. You do a destruction ritual. You concentrate on this person, and you wish them all the bad bad things to happen to them. And you let it go. You let all of it go. You build up all of that energy, and like a good orgasm, you just flow out. It goes out into the universe, and then you let go of the rope. It's done. As far as you're concerned, it is done. It's a done deal.
 
 [00:35:23] Art Bell (recorded August 13, 2015):  
 As far as you're concerned,

@@ -459,73 +459,73 @@ Well, she was very interesting the last time she was on. Yes, and I've just thou
 [00:37:37] Art Bell:  
 Ah, you're very welcome, sir. West of the Rockies, you're on the air. Good morning.
 
-[00:37:41] Caller 7 (Owen):  
-Ah, yes. This is Owen in Culver City, California.
+[00:37:41] Caller 7 (Olin):  
+Ah, yes. This is Olin in Culver City, California.
 
 [00:37:45] Art Bell:  
-Yes, Owen.
+Yes, Olin.
 
-[00:37:46] Caller 7 (Owen):  
+[00:37:46] Caller 7 (Olin):  
 This subject of worldwide flood keeps coming up, and I have a theory. I believe that the loss of the carbon dioxide greenhouse gas went into the limestone beds and the coal beds, and that caused the greenhouse effect to break down, and the cloud canopy precipitated for forty days and forty nights.
 
 [00:38:09] Art Bell:  
 Could be.
 
-[00:38:10] Caller 7 (Owen):  
+[00:38:10] Caller 7 (Olin):  
 While the temperature dropped down from 98.6 degrees Fahrenheit, The fern tree forest died. The coastal cities were submerged. The cold blooded reptiles died, and the Mediterranean Valley backfilled and washed Noah's Ark up onto Mount Ararat.
 
 [00:38:28] Art Bell:  
 All the cold blooded reptiles bit it, huh? You know, my question there then is, how do we have them today?
 
-[00:38:36] Caller 7 (Owen):  
+[00:38:36] Caller 7 (Olin):  
 Well, they're left over
 
 [00:38:37] Art Bell:  
 Cold blooded reptiles.
 
-[00:38:38] Caller 7 (Owen):  
+[00:38:38] Caller 7 (Olin):  
 They're the small ones that are left over and were able to survive in the sun. But when the greenhouse effect collapsed due to loss of carbon dioxide, that was the end of the Garden of Eden.
 
 [00:38:57] Art Bell:  
 Could be. Do you think there was anything before the Garden of Eden?
 
-[00:39:03] Caller 7 (Owen):  
+[00:39:03] Caller 7 (Olin):  
 There appears in the Whitley Strieber had a guy named Robert Felix who had studied the layers of rocks in geology.
 
 [00:39:15] Art Bell:  
 Yes,
 
-[00:39:16] Caller 7 (Owen):  
+[00:39:16] Caller 7 (Olin):  
 And apparently there's been cycles of volcanic and earthquake activity followed by ice ages, and we seem to be in a peak of earthquake and volcanic activity right now, and it seems to have started when the planets were all in alignment on May 5, 2000, a couple years ago.
 
 [00:39:41] Art Bell:  
 Well, I don't know about that, but I do know that the number of earthquakes in the Nevada California region right now is startling and very high, and it's swarming. There, boy, there really are a lot of earthquakes, sir. So we're coming into a concerning period of time. You know, Jim Berkland's window.
 
-[00:40:01] Caller 7 (Owen):  
+[00:40:01] Caller 7 (Olin):  
 Yes, I heard on the radio yesterday there was a 5.0 earthquake somewhere in northern Mexico.
 
 [00:40:08] Art Bell:  
 Yeah, well, you get the feeling that it's just warming up. That was southern Mexico, I believe, Chiapas area.
 
-[00:40:14] Caller 7 (Owen):  
+[00:40:14] Caller 7 (Olin):  
 Yeah, I didn't feel it.
 
 [00:40:15] Art Bell:  
 They get a lot of them there, but I'm telling you, if you look at the number of quakes in these two states, something is really, really, really moving around down there.
 
-[00:40:26] Caller 7 (Owen):  
+[00:40:26] Caller 7 (Olin):  
 Well, I just heard on the radio news today that the moon is in an elliptical orbit, and it's going to be twenty percent brighter. And yeah,
 
 [00:40:35] Art Bell:  
 That's right. That's right. That's what Jim Berkland also said. Another factor that weighs heavily on the probability of an earthquake. And by the way, the moon I think is full tonight and tomorrow. It's a, it's doing a lot of tugging right now.
 
-[00:40:50] Caller 7 (Owen):  
+[00:40:50] Caller 7 (Olin):  
 The gravitational attraction is strong because it's so close.
 
 [00:40:55] Art Bell:  
 You've got it. You've got it. It's going to be very interesting to watch for the next about two weeks, sir.
 
-[00:41:02] Caller 7 (Owen):  
+[00:41:02] Caller 7 (Olin):  
 Well, anyway, I think the water, the deluge, came from the collapse of the greenhouse cloud canopy when the carbon dioxide ended up in the limestone beds and coal beds.
 
 [00:41:17] Art Bell:  

@@ -179,7 +179,7 @@ The ones up in the Northwest?
 Yes, indeed.
 
 [00:15:49] Edward A. Dames:  
-There are a few photos on your website.
+There were two photos on your website.
 
 [00:15:52] Art Bell:  
 The obelisk, right?
@@ -1868,7 +1868,7 @@ Yeah, physically go there, but it would take me out of the loop for a while, and
 One of the reasons I ask is I saw something on the internet the other day from CNN or CNBC, one of those sites, about somebody potentially discovering part of the airplane on some island.
 
 [01:53:59] Edward A. Dames:  
-Now that's Ric Gillespie with the TIGHAR group, the International Group for Historic Aviation Restoration, and this is just a recycle of what they've done in the past. Two unsuccessful searches. They want funds to go back for another unsuccessful search on Gardner Island, also called the old name was Nikumaroro Island. They want to go back to the same place based upon some small piece of evidence. We have told them that they're in the wrong spot, and we agree to disagree.
+No, that's Ric Gillespie with the TIGHAR group, the International Group for Historic Aviation Restoration, and this is just a recycle of what they've done in the past. Two unsuccessful searches. They want funds to go back for another unsuccessful search on Gardner Island, also called the old name was Nikumaroro Island. They want to go back to the same place based upon some small piece of evidence. We have told them that they're in the wrong spot, and we agree to disagree.
 
 [01:54:29] Caller 10 (Roy):  
 Okay, and one last question. I remember you talking a couple of months ago about potentially there being some sort of a stock market crash, and Your thought?

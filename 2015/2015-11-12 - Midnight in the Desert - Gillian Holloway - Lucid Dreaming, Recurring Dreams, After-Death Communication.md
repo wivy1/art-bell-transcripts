@@ -29,7 +29,7 @@ Yeah, yeah, me too.
 It was- what year do you think it was?
 
 [00:06:46] Gillian Holloway:  
-Yeah, I think it. I think it was.
+Yeah, I think it was.
 
 [00:06:49] Art Bell:  
 Oh no, no! I said, what year do you think it was?

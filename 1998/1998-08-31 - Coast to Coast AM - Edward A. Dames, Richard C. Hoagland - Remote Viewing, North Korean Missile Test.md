@@ -98,7 +98,7 @@ We will definitely have a new government. I've told you before that Clinton will
 Why not?
 
 [00:07:54] Ed Dames:  
-It's just bad business, aren't? And there's other things that we keep a lid on. For instance, we know of one very high U.S. official who will die a natural death in office, and that data is very solid. But we're not going to talk about that. This is not something that you do.
+It's just bad business, Art. And there's other things that we keep a lid on. For instance, we know of one very high U.S. official who will die a natural death in office, and that data is very solid. But we're not going to talk about that. This is not something that you do.
 
 [00:08:16] Art Bell:  
 I'm with you.
@@ -542,7 +542,7 @@ Then creeping upward, it's very high right now. If it continues this, it'll cree
 Two interesting, possibly unrelated things. One, I had a technical fax from a fellow who's got solar panels. I don't know, it's about a week ago, and he monitors the current and voltage draw from those solar panels. He's got meters on each. He said that the current levels from those solar panels have been going up precipitously with no explanation. And he's monitored these damn things for 10 years. That I thought was weird. Then I had people saying, you know, even here in Canada, I'm out for a little while during the day and I'm getting sunburned. Something's different. Then I had a fax from somebody else who said, you know, Art, I went out today and I did something I shouldn't have done. I looked at the sun and I didn't see any yellow component. That it was very white. And so I walked outside and I squinched my hand together so I could just, you know, I just get a tiny view of the sun, which was stupid. It's not the way to do it. And I'll be damned, it looked pure white to me. I called my boss at the network up in Oregon. I said, do me a favor, do the test. You know, you can make a little hole in a box and project the sun onto something and take a look at it for me. And he did, and he said, damn, it's all white. Now, this could just be psychological suggestion, you know, subconscious suggestion by my saying it. But I've had a lot of very odd observations about the sun. And by God, we are having X class flare after X class flare.
 
 [00:40:27] Ed Dames:  
-Well, aren't you remember a couple of programs ago that we did together, I mentioned that bees were being blinded.
+Well, Art, you remember a couple of programs ago that we did together, I mentioned that bees were being blinded.
 
 [00:40:34] Art Bell:  
 Yes, I do.
@@ -1804,7 +1804,7 @@ False prophet is actually this thing that I've talked about in the past that mas
 Well, you always manage to blow me away, and here comes a question out of left field and an answer I didn't expect. I take it, Ed, that if I were to now press you for details of the contact, you couldn't tell me much, or what could you tell me, or let me try.
 
 [01:58:53] Ed Dames:  
-I can tell you this: that it appears to involve the. Well, well, who knows? Shortly, I'm leaving on the seventh. Next week, I'm leaving on the seventh to Starman's site, to our field site in Polynesia, and then on to Micronesia in October to work to go out to Amelia Earhart's wreckage.
+I can tell you this: that it appears to involve the... Well, we'll know shortly. I'm leaving on the seventh. Next week, I'm leaving on the seventh to Starman's site, to our field site in Polynesia, and then on to Micronesia in October to work to go out to Amelia Earhart's wreckage.
 
 [01:59:19] Art Bell:  
 Right.
@@ -1947,7 +1947,7 @@ Yeah. Okay. Okay. So here's the idiot lesson.
 Sure.
 
 [02:05:26] Ed Dames:  
-The one I use for me. I have a lot of layoffs because the Asians are desperate. The Asian market is not there. We're not going to be able to sell airplanes and cars to Asia anymore, right now or a long time, because there's no money for them to buy. In fact, they're desperately trying to sell everything they can make to us to make money. There's going to be a lot of layoffs. U.S. jobs are going to evaporate very quickly, beginning now.
+The one I use for me. We're going to have a lot of layoffs because the Asians are desperate. The Asian market is not there. We're not going to be able to sell airplanes and cars to Asia anymore, right now or a long time, because there's no money for them to buy. In fact, they're desperately trying to sell everything they can make to us to make money. There's going to be a lot of layoffs. U.S. jobs are going to evaporate very quickly, beginning now.
 
 [02:05:56] Art Bell:  
 In other words, imports are going to go through the roof.

@@ -1021,7 +1021,7 @@ It's a kind of energy that gives them a kick. It's like a drug.
 Yes.
 
 [01:41:37] John Lash:  
-Yeah. Fear is their drug, human fear, and so the word terror, which I think was contained in the little passage I just read, occurs frequently in the in the Egyptian texts, and they are connected with. It's a very interesting play on words. The Archons are connected with terror and error.
+Yeah. Fear is their drug, human fear, and so the word terror, which I think was contained in the little passage I just read, occurs frequently in the Egyptian texts, and they are connected with. It's a very interesting play on words. The Archons are connected with terror and error.
 
 [01:41:59] Art Bell:  
 And what do we have today? A war on what?

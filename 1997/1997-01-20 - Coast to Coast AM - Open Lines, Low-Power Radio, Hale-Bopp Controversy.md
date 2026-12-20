@@ -3580,7 +3580,7 @@ Well, look.
 And one of these days, whatever is out there is going to hit everybody in the face, and nobody will be able to ignore it anymore.
 
 [02:52:46] Art Bell:  
-Well, maybe that'll be so, but until then, Courtney honestly has dug his own hole, and he's digging it deeper right now by not by saying he's not going to pursue, trying to prove anything at all.
+Well, maybe that'll be so, but until then, Courtney honestly has dug his own hole, and he's digging it deeper right now by saying he's not going to pursue, trying to prove anything at all.
 
 [02:52:58] Caller 48 (Rose):  
 Yeah, he shouldn't cut his bridges.

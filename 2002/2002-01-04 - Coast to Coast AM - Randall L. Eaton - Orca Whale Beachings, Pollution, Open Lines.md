@@ -1693,7 +1693,7 @@ Better watch out if I'm the devil. We're all in trouble.
 Well, if you are, I'm probably high on your list.
 
 [02:04:27] Caller 26:  
-Thanks, Doc. Yeah. Good night.
+Thanks, Art. You have a good night.
 
 [02:04:30] Art Bell:  
 Yeah, you too. Take care. First time caller line, you're on the air.

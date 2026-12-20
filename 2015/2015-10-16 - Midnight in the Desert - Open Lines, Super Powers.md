@@ -1000,7 +1000,7 @@ Well, no, nothing, nothing out of the ordinary. You know what I mean? I could ho
 Well, it depends on how you look at it, I guess. I love your accent.
 
 [01:03:17] Caller 16 (Artie):  
-Well, did you must have Scottish relatives yourself? Do you not?
+Well, you must have Scottish relatives yourself. Do you know it?
 
 [01:03:23] Art Bell:  
 I think there is a little bit of Scottish in me. I'm mostly English, Irish, but a bit of Scottish.
@@ -1858,7 +1858,7 @@ Okay, so I don't really consider it a superpower, but I've always had like a kin
 Yes.
 
 [01:44:53] Caller 26 (Todd):  
-And I'm like, you know, oh yeah, I know that Kansas City Chiefs player killed himself and his girlfriend, and she just like totally looked like, you know. Can you believe what I had said? And she's like, "How'd you know that?" I said, "Well, I had a dream about it last night, or I think I saw it on the ESPN, you know, the crawler." And she's like, "No, that didn't happen until like seven this morning." So I got up immediately. I went sat at the kitchen table. I flipped open my iPad, and immediately had the most intense deja vu I've ever experienced, where I was in that moment in my dream, and that crawler came up on the ESPN website, and I saw the player and everything that had happened.
+And I'm like, you know, oh yeah, I know that Kansas City Chiefs player killed himself and his girlfriend, and she just like totally looked like, you know, couldn't even believe what I had said. And she's like, "How'd you know that?" I said, "Well, I had a dream about it last night, or I think I saw it on the ESPN, you know, the crawler." And she's like, "No, that didn't happen until like seven this morning." So I got up immediately. I went sat at the kitchen table. I flipped open my iPad, and immediately had the most intense deja vu I've ever experienced, where I was in that moment in my dream, and that crawler came up on the ESPN website, and I saw the player and everything that had happened.
 
 [01:45:28] Art Bell:  
 Yeah, a lot of people don't believe that people like you, but what you're saying, I absolutely believe you, sir. We do have these powers. We can't use them frequently. We cannot use them at will.

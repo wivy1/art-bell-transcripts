@@ -1164,10 +1164,10 @@ Yes, I agree. But there was no. He was living it. Oh yeah. He wasn't just observ
 I'm happy to hear that. I always worry about that possibility.
 
 [01:11:33] Tish Owen:  
-Just wandering around the third century.
+They're just wandering around the third century.
 
 [01:11:37] Art Bell:  
-No, that would be awful. I. I mean, if you, if yeah, if you couldn't get somebody back, you have essentially sent them back in time, and that's where they're going to remain. If you couldn't get them back,
+That would be awful. I mean, if you couldn't get somebody back, you have essentially sent them back in time, and that's where they're going to remain if you couldn't get them back.
 
 [01:11:49] Tish Owen:  
 You couldn't get them back. I mean, they got him back eventually, but it was such a traumatizing event that you know we sat and talked about it on very numerous occasions, and how it affected him, and when and so what I was able to do was to walk him through the life choices he had made in this lifetime based on that lifetime.
@@ -2613,7 +2613,7 @@ Okay. Supposedly, if I turn up my microphone, you can't hear me. But apparently,
 Well, there is a mute function on Skype. Oh, Skype's wonderful. It makes it. That's what makes you sound like you're right here, caller. Anything else?
 
 [02:19:55] Caller 16:  
-Well, the I come from a family that can see things. Basically, like psychic ability.
+Well, I come from a family that can see things, touch things, basically like psychic ability.
 
 [02:20:05] Tish Owen:  
 Right.

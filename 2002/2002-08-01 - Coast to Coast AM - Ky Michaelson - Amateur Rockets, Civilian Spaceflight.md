@@ -2078,13 +2078,13 @@ We actually have we have the sheriff's department that blocks off the roads onto
 [02:24:24] Art Bell:  
 That. All right, thank you, and take care. And west of the Rockies, you're on the air with Ky Michaelson. Hello.
 
-[02:24:29] Caller 10 (Stan):  
-Hi, I'm Stan from Palm Springs. Yes, sir. I wanted to ask if he has a name for his rocket, like Big Bertha or something.
+[02:24:29] Caller 10 (Sven):  
+Hi, I'm Sven from Palm Springs. Yes, sir. I wanted to ask if he has a name for his rocket, like Big Bertha or something.
 
 [02:24:36] Ky Michaelson:  
 Yeah, no, they call it Premier Space Shot 2002. That's our project.
 
-[02:24:40] Caller 10 (Stan):  
+[02:24:40] Caller 10 (Sven):  
 Oh, excellent. Also, have you considered launching from Indian reservation, to skirt the government problems that you've been
 
 [02:24:48] Ky Michaelson:  

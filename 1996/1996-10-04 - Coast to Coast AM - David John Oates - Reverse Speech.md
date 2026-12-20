@@ -8,7 +8,7 @@
 This is the CBC Radio Network.
 
 [00:00:20] Art Bell:  
-It certainly is. Good morning, everybody. We'll turn now from the very serious to the lighter, or is it still the serious? That's for you to decide. It certainly is fascinating. My guest coming up is David John Oates. The subject: reverse speech. And believe me, you've never heard anything like it. It is absolutely incredible. We had David on several weeks ago, and we'll let him tell you what happened. All right, I I have the bio of David John Oates, but I've got something better. I've got a letter from somebody he knows, and he has no idea I'm going to read this, but I'm going to read it. Art, I've had the privilege of being a private client of David John Oates since September 26, 1995. I was referred to David by my former osteopath, who sensed I had some major unconscious blocks to my healing. I was poisoned from ingesting contaminated and a certain contaminated drug in January of 1990, and my life has been a downward spiral of constant pain, illness, abandonment, medical bills, insurance hassles, maltreatment from dozens of various professionals in the medical field since such time. This brief background of my life circumstance is what led me to open my mind to work with David at an unconscious level. After reading the cover story article on David John Oates in a holistic newspaper last September, I went to hear a lecture he gave in San Diego. I went intending to only briefly stay, as my pain level is such it makes sitting for extended periods hard. However, I sat mesmerized in my chair for the entire three hours, and at the insistence of the awestruck, eager crowd, David generously gave us an extra hour of his time and expertise. From the first moment I saw David and heard his genius discovery of reverse speech, I knew I was destined to work with him. Arent I been seen by some of the big name doctors at prominent research facilities up and down the West Coast? Not one of them had given me any hope for healing from my life of pain and misery. David, on the other hand, has given me genuine hope for a pain-free life by working with me on an intimate, deep, unconscious level. David has demonstrated extraordinarily high integrity in working with me and has never quit on me when many others had. Despite the fact that his discovery of reverse speech is of Nobel Prize caliber, David remains a humble, approachable man of great character and depth. I feel honored to work so closely with David. I commend you, Art, for hosting David on your prominent radio show so he can spread his amazing technology throughout the world. Reverse speech reveals the truth, and the ramifications of David's monumental discovery, can be used for tremendous good in the world. On a personal note, I'm overjoyed to report that I'm finally beginning to heal myself of things experts deemed incurable. David John Oates, remarkable man and gifted therapist, deserves all the credit for this miracle. That's from Cassandra, in San Diego. David John Oates is the founder and developer of reverse speech technologies. He proposes a theory that language, ours, all language, is twofold: forward and reverse. By analyzing speech in reverse, the newly discovered voices of the unconscious may easily be heard by a trained ear, and in many cases, an untrained ear. David is a popular guest on radio and TV, including CNN's The Larry King Show, Extra, and Strange Universe, and he conducts student training in reverse speech. And if you have never heard it, prepare to have your mind blown. This is going to be a real experience for you. Here is David John Oates, and David has a speech impediment. And this, by the way, which we discussed on the last show, is what led him logically into a study Of speech, and that's how all this really began, is it not, David?
+It certainly is. Good morning, everybody. We'll turn now from the very serious to the lighter, or is it still the serious? That's for you to decide. It certainly is fascinating. My guest coming up is David John Oates. The subject: reverse speech. And believe me, you've never heard anything like it. It is absolutely incredible. We had David on several weeks ago, and we'll let him tell you what happened. All right, I have the bio of David John Oates, but I've got something better. I've got a letter from somebody he knows, and he has no idea I'm going to read this, but I'm going to read it. Art, I've had the privilege of being a private client of David John Oates since September 26, 1995. I was referred to David by my former osteopath, who sensed I had some major unconscious blocks to my healing. I was poisoned from ingesting contaminated and a certain contaminated drug in January of 1990, and my life has been a downward spiral of constant pain, illness, abandonment, medical bills, insurance hassles, maltreatment from dozens of various professionals in the medical field since such time. This brief background of my life circumstance is what led me to open my mind to work with David at an unconscious level. After reading the cover story article on David John Oates in a holistic newspaper last September, I went to hear a lecture he gave in San Diego. I went intending to only briefly stay, as my pain level is such it makes sitting for extended periods hard. However, I sat mesmerized in my chair for the entire three hours, and at the insistence of the awestruck, eager crowd, David generously gave us an extra hour of his time and expertise. From the first moment I saw David and heard his genius discovery of reverse speech, I knew I was destined to work with him. Arent I been seen by some of the big name doctors at prominent research facilities up and down the West Coast? Not one of them had given me any hope for healing from my life of pain and misery. David, on the other hand, has given me genuine hope for a pain-free life by working with me on an intimate, deep, unconscious level. David has demonstrated extraordinarily high integrity in working with me and has never quit on me when many others had. Despite the fact that his discovery of reverse speech is of Nobel Prize caliber, David remains a humble, approachable man of great character and depth. I feel honored to work so closely with David. I commend you, Art, for hosting David on your prominent radio show so he can spread his amazing technology throughout the world. Reverse speech reveals the truth, and the ramifications of David's monumental discovery, can be used for tremendous good in the world. On a personal note, I'm overjoyed to report that I'm finally beginning to heal myself of things experts deemed incurable. David John Oates, remarkable man and gifted therapist, deserves all the credit for this miracle. That's from Cassandra, in San Diego. David John Oates is the founder and developer of reverse speech technologies. He proposes a theory that language, ours, all language, is twofold: forward and reverse. By analyzing speech in reverse, the newly discovered voices of the unconscious may easily be heard by a trained ear, and in many cases, an untrained ear. David is a popular guest on radio and TV, including CNN's The Larry King Show, Extra, and Strange Universe, and he conducts student training in reverse speech. And if you have never heard it, prepare to have your mind blown. This is going to be a real experience for you. Here is David John Oates, and David has a speech impediment. And this, by the way, which we discussed on the last show, is what led him logically into a study Of speech, and that's how all this really began, is it not, David?
 
 [00:05:18] David John Oates:  
 That is correct, Art. Yeah, I've had a speech stutter since I, well, since my early teenage years, and actually, when I was in high school, I could barely get two words out. And I can actually recall when I was in first year high school, I stood up to ask a question of my teacher at the time, and I could barely speak. And he said to me, "David, would you sit down and don't talk to me again until you can speak correctly."
@@ -83,7 +83,7 @@ Any attempt to process or compress the sound actually clips the top of the rever
 Well, what I found absolutely fascinating that we hit on in the last show, when you're listening to reverse speech, you'll go along and you'll hear a lot of mumbo jumbo that doesn't mean anything. When you get to a reverse speech item that really is reverse speech, there is a kind of a. How did you describe it last time? A sort of a.
 
 [00:11:26] David John Oates:  
-Well, it's a sing-song tone. There's there's a distinct tonal shift. Is the words I generally use the the gibberish has has has a monotone tone to it. Then there's a split second gap just before the reversal occurs, and the tonality shifts very dramatically, and it and it takes on this sing-song melodious tone for the entire duration of the reversal. And when the reversal finishes, the gibberish slots back to the normal monotone tone. And when I'm teaching my classes, that's one of the very first things I teach my students to look for is what's that tonal shift, and you can feel it too. You can actually, you can you can feel it on a fairly deep level, and a lot of my students will know there's reversal there simply by the shift in tonality, but still not yet had their ears trained enough yet to pull out what that reversal means.
+Well, it's a sing-song tone. There's there's a distinct tonal shift. Is the words I generally use the the gibberish has has has a monotone tone to it. Then there's a split second gap just before the reversal occurs, and the tonality shifts very dramatically, and it and it takes on this sing-song melodious tone for the entire duration of the reversal. And when the reversal finishes, the gibberish slots back to the normal monotone tone. And when I'm teaching my classes, that's one of the very first things I teach my students to look for is what's that tonal shift, and you can feel it too. You can actually, you can feel it on a fairly deep level, and a lot of my students will know there's reversal there simply by the shift in tonality, but still not yet had their ears trained enough yet to pull out what that reversal means.
 
 [00:12:18] Art Bell:  
 In the last program we did, I began to hear that, and when you said that, it was like a light bulb going off. Yeah, right. It is different as you listen through reverse speech. It's totally different. All of a sudden, boom! It jumps out at you, and okay, the audience should now know that reverse speech reveals not what you're consciously thinking necessarily, but what you're unconsciously thinking. And and David, you've said you've said, in reverse speech, if a person in forward has told the truth, reverse speech when you find it will tend to confirm that truth. But if they have lied, it will reveal the lie.
@@ -206,7 +206,7 @@ Correct.
 And then in reverse, and then so they can hear it properly. I think three different speeds of reverse. First the normal, and then what? Right. And then what do you do?
 
 [00:22:28] David John Oates:  
-Well, I'll run it forwards first and I'll play it at the three speeds and then probably what I'll do, I'll play it forwards and backwards and forwards and backwards successively, so you can you can just hear how it's constructed.
+Well, I'll run it forwards first and I'll play it at the three speeds and then probably what I'll do, I'll play it forwards and backwards and forwards and backwards successively, so you can just hear how it's constructed.
 
 [00:22:39] Art Bell:  
 All right, let's give it a try with Neil Armstrong, that famous sentence.
@@ -325,7 +325,7 @@ Friends' kids as well.
 What did your wife have to say about that?
 
 [00:28:39] David John Oates:  
-Well, I I can be a bit obsessive at times, and it got annoying. But I'm sort of like that. Once I get an idea in my head, I can't let let it go. I know. I'm divorced now, so what can I
+Well, I can be a bit obsessive at times, and it got annoying. But I'm sort of like that. Once I get an idea in my head, I can't let let it go. I know. I'm divorced now, so what can I
 
 [00:28:54] Art Bell:  
 Say? I see.
@@ -715,7 +715,7 @@ Yeah, absolutely. These things are extremely clear. They're occurring once every
 But I'm telling you, and I said this last time, and I'm going to say it again now. You know, some guys in suits are going to come see you.
 
 [00:51:20] David John Oates:  
-Yes, I we. It's a topic I would prefer to avoid at this stage. Just wanting to get my technology out, but I I understand what you're saying.
+Yes, I we. It's a topic I would prefer to avoid at this stage. Just wanting to get my technology out, but I understand what you're saying.
 
 [00:51:29] Art Bell:  
 Maybe the guys will come see me.
@@ -1032,7 +1032,7 @@ I can see your soul.
 Oh, that was, you know, the regular speed reverse was the best.
 
 [01:03:32] David John Oates:  
-Okay. Do you want me to run that back at Reg again? Please. You know, you know what it is, Art. Of course, you're getting an ear for it too. I mean, you've heard this for two hours the previous week, and now we're onto our second hour. Now
+Okay. Do you want me to run that back at Reg again? Please. You know what it is, Art. Of course, you're getting an ear for it too. I mean, you've heard this for two hours the previous week, and now we're onto our second hour. Now
 
 [01:03:45] Art Bell:  
 That's true.
@@ -1687,7 +1687,7 @@ Yep. Okay. And the reversal says an an excuse me an an answer no mistake divorce
 Answer no mistake divorce error. Answer no mistake divorce error. Answer no mistake divorce error.
 
 [01:29:01] Art Bell:  
-I I heard that. I heard the particularly clear was the word divorce.
+I heard that. I heard the particularly clear was the word divorce.
 
 [01:29:05] David John Oates:  
 Yes, correct.
@@ -1901,7 +1901,7 @@ Oh, totally, completely.
 Employers recording employees.
 
 [01:41:25] David John Oates:  
-The ethical problems are vast. I don't pretend to have the answer to that. I mean, I I really don't. I can see Congress and law courts going berserk. Absolutely. It's the the ethical problems are just endless. I am, you know, I have a fairly strict code of ethics in my training class for my students.
+The ethical problems are vast. I don't pretend to have the answer to that. I mean, I really don't. I can see Congress and law courts going berserk. Absolutely. It's the the ethical problems are just endless. I am, you know, I have a fairly strict code of ethics in my training class for my students.
 
 [01:41:45] Art Bell:  
 Attorneys using it to break down witnesses on the stand, as you talked about earlier.
@@ -2021,7 +2021,7 @@ Once you start to begin to believe this, you you're given real pause, and you be
 Very serious.
 
 [01:47:12] Caller 2 (Tim):  
-I'm yeah, I I kind of a little scared with that, but I I think it's a good thing. I you know I'm for truth, you know. I think overall it's better. Well, and
+I'm yeah, I kind of a little scared with that, but I think it's a good thing. I you know I'm for truth, you know. I think overall it's better. Well, and
 
 [01:47:24] David John Oates:  
 Look, I understand this gap decision too. I mean, it took me many years to fully grasp it myself. You know, I mean, I'm just basically I'm a typical Aussie from the from the outback, you know, and I'm as scept sceptical as everyone else. And I suddenly found myself in this whole new field, you know, and I'm going, oh my gosh, what on earth does this mean? And it took me it took me many years to really own it and grasp it and say, oh my gosh, this really is real.

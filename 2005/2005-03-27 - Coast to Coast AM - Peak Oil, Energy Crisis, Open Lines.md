@@ -210,7 +210,7 @@ You're saying a lot of words, but you're not answering the question yet. Is the 
 I think more than likely it's not real, and their profit margins prove that.
 
 [00:34:40] Art Bell:  
-Well, well, their profit-that's an interesting comment. Their profit margins are pretty incredible. All right, they're making tons of money. I've got article after article after article here, and I've got something or another somewhere on what the-you know-their record profits. I can tell you right now, without reading the article. Yeah, here we go. All right, this is in pounds. You know, the announcement of world-a world record profits for both Shell and BP in recent weeks has sparked a debate a debate in the UK over the need for a proposed windfall tax on oil company profits, a windfall tax. BP enjoyed annual profits of 8.7 billion pounds. Oh baby, a rise of 26% on the previous year. Shell recorded profits of 9.4 billion for the year, around a million an hour, a million pounds an hour. So they're making a lot of money. There's no question about that. International Line, you're on the air. Good morning.
+Well, well, their profit-that's an interesting comment. Their profit margins are pretty incredible. All right, they're making tons of money. I've got article after article after article here, and I've got something or another somewhere on what the-you know-their record profits. I can tell you right now, without reading the article. Yeah, here we go. All right, this is in pounds. You know, the announcement of world-a world record profits for both Shell and BP in recent weeks has sparked a debate in the UK over the need for a proposed windfall tax on oil company profits, a windfall tax. BP enjoyed annual profits of 8.7 billion pounds. Oh baby, a rise of 26% on the previous year. Shell recorded profits of 9.4 billion for the year, around a million an hour, a million pounds an hour. So they're making a lot of money. There's no question about that. International Line, you're on the air. Good morning.
 
 [00:35:51] Caller 5:  
 Good morning.
@@ -1515,10 +1515,10 @@ So we wrote a book based on this from what the guests were saying, and tried to 
 Well, what is the way to get out of it?
 
 [01:45:05] Caller 19 (Mercury Man):  
-Well, I would imagine that the research and the Stanford pod show us that we're going to have to basically create a miracle. And so, when you when you were when you were interviewing Doctor Eaton, you had a you had a couple callers call in that say that said that orcas had the ability to heal, like with autistic children.
+Well, I would imagine that the research in the Stanford pods show us that we're going to have to basically create a miracle. And so, when you were interviewing Doctor Eaton, you had a couple callers call in that said that orcas had the ability to heal, like with autistic children.
 
 [01:45:32] Art Bell:  
-Yeah, you know, I should I should say I remember now all of that the orcas and all the rest of it. I think it's all wonderful and warm and fuzzy feeling, but I don't think that it really addresses the question we're dealing with here, and I don't think the orcas are going to save the world for us, nor make the decisions about petroleum and wars and all the rest of that for us. So, as interesting as Doctor Eaton was to listen to with respect to that subject, I think that it's completely separate from this international line. You're on the air. Hello.
+Yeah, you know, I should say I remember now all of that the orcas and all the rest of it. I think it's all wonderful and warm and fuzzy feeling, but I don't think that it really addresses the question we're dealing with here, and I don't think the orcas are going to save the world for us, nor make the decisions about petroleum and wars and all the rest of that for us. So, as interesting as Doctor Eaton was to listen to with respect to that subject, I think that it's completely separate from this international line. You're on the air. Hello.
 
 [01:46:09] Caller 20:  
 Yes. Hi. I'm calling from Montreal.
@@ -1629,7 +1629,7 @@ Yes. That is a fact.
 Yes.
 
 [01:52:09] Caller 20:  
-Now, not to sugarcoat things, but with being the most powerful nation on earth comes tremendous responsibility. Okay. Not just from your government, but also from citizens, and we are at a crucial point now. We are we are approaching you know the end times, and when you and I don't want to kind of lay this all on you, but I did happen to respond to that little you know our Canadian caller, I
+Now, not to sugarcoat things, but with being the most powerful nation on earth comes tremendous responsibility. Okay. Not just from your government, but also from citizens, and we are at a crucial point now. We are approaching you know the end times, and when you and I don't want to kind of lay this all on you, but I did happen to respond to that little you know our Canadian caller, I
 
 [01:52:31] Art Bell:  
 Don't mind,
@@ -1683,7 +1683,7 @@ What's that?
 If you start us on the Schiavo case, I'm doomed.
 
 [01:53:15] Caller 20:  
-No, no, no, no, no, no! I'm not. This isn't what I did happen to hear last evening. I don't listen to the program all the time, but I did happen to hear some of the things you were speaking about, and it has absolutely nothing to do with where I'm going. The reason that I bring that up is that, like I say, with with power comes tremendous responsibility, and like I say, outsiders looking into the United States are frustrated because we don't feel that there is enough being done, you know, in terms of the citizenry. If you look at where we are now, like I say, essentially the United States is Babylon. That's that's where we are. And when I when I bring up the Schiavo case, I only reference it because the precedent is being set the euthanasia precedent is-is-I mean, this is, you know, new world order. We're we're progressing down that, you know, down that path, and that's exactly what this is. And aside from three or four protesters outside of that of her of that hospital, there's nothing. Yet when O.J. Simpson is, you know, convicted, let off a murder, there there are riots. And I realize they're two entirely different things, but that illustrates exactly what is going on and how far, you know, citizens are are completely.
+No, no, no, no, no, no! I'm not. This isn't what I did happen to hear last evening. I don't listen to the program all the time, but I did happen to hear some of the things you were speaking about, and it has absolutely nothing to do with where I'm going. The reason that I bring that up is that, like I say, with with power comes tremendous responsibility, and like I say, outsiders looking into the United States are frustrated because we don't feel that there is enough being done, you know, in terms of the citizenry. If you look at where we are now, like I say, essentially the United States is Babylon. That's that's where we are. And when I bring up the Schiavo case, I only reference it because the precedent is being set the euthanasia precedent is-is-I mean, this is, you know, new world order. We're we're progressing down that, you know, down that path, and that's exactly what this is. And aside from three or four protesters outside of that of her of that hospital, there's nothing. Yet when O.J. Simpson is, you know, convicted, let off a murder, there there are riots. And I realize they're two entirely different things, but that illustrates exactly what is going on and how far, you know, citizens are are completely.
 
 [01:54:29] Art Bell:  
 In other words, something like this could never happen anywhere but the U.S., huh?

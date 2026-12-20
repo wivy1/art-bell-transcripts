@@ -2621,7 +2621,7 @@ When I was growing up, my best friend was a girl named Janet, and I don't know, 
 Right.
 
 [02:21:30] Caller 13 (Shane):  
-And they played with Ouija board for several hours. Okay. This was a long time before the whole thing with Ouija boards come out. I had never even heard of a Ouija board back then. You know, we were just a bunch of kids, and she found it in her mom's closet and was playing with probably I'd say close to ten years after that, there we had all kinds of of problems. Every time that she would get a boyfriend, it got really bad when she started dating. Things would happen. She would wake up in the middle of the night. She would see like a a dark figure at the the foot of her bed. She turned the light on. It would be gone. She would start to leave her room, and the door would slam her face.
+And they played with Ouija board for several hours. Okay. This was a long time before the whole thing with Ouija boards come out. I had never even heard of a Ouija board back then. You know, we were just a bunch of kids, and she found it in her mom's closet and was playing with it. For the next probably, I'd say close to ten years after that, there we had all kinds of of problems. Every time that she would get a boyfriend, it got really bad when she started dating. Things would happen. She would wake up in the middle of the night. She would see like a a dark figure at the the foot of her bed. She turned the light on. It would be gone. She would start to leave her room, and the door would slam her face.
 
 [02:22:12] Art Bell:  
 Oh,
@@ -3091,59 +3091,59 @@ You?
 
 No, Bill, I wouldn't say that. I'd just say I don't know what I'd say. I'd say I wouldn't put it in the in the category of a monster or a ghost or anything else. Probably, but then again, Bill, since you don't believe in anything, why why would you put it in any category at all except it got you in trouble? East of the Rockies, you're on the air.
 
-[02:47:00] Caller 18 (Jenny):  
+[02:47:00] Caller 18 (Jimmy):  
 Oh, art.
 
 [02:47:01] Art Bell:  
 Yes.
 
-[02:47:01] Caller 18 (Jenny):  
-This is Jenny in St. Petersburg, Florida.
+[02:47:01] Caller 18 (Jimmy):  
+This is Jimmy in St. Petersburg, Florida.
 
 [02:47:04] Art Bell:  
 Yes.
 
-[02:47:05] Caller 18 (Jenny):  
+[02:47:05] Caller 18 (Jimmy):  
 WFLA.
 
 [02:47:06] Art Bell:  
 Yes, ma'am.
 
-[02:47:06] Caller 18 (Jenny):  
+[02:47:06] Caller 18 (Jimmy):  
 I just wanted to tell you. Several years ago, I was just waking up in the morning, and I saw like a small, sort of human form walking around my bed.
 
 [02:47:21] Art Bell:  
 Walking around your bed.
 
-[02:47:23] Caller 18 (Jenny):  
+[02:47:23] Caller 18 (Jimmy):  
 It was sort of like playing around my bed. Play. Yeah.
 
 [02:47:28] Art Bell:  
 You mean like a little person?
 
-[02:47:29] Caller 18 (Jenny):  
+[02:47:29] Caller 18 (Jimmy):  
 A little person. And I so opened my eyes, and it seemed to be like a sort of a-I don't know. Maybe this was just my perception. It looked sort of reddish blue or something. And when I saw it, it was surprised that I had seen it.
 
 [02:47:48] Art Bell:  
 Yeah, that's classic. Everybody that's talked to is almost about a shadow person, especially when they see them straight on the way you apparently did, and they notice each other. they get startled, and they
 
-[02:48:02] Caller 18 (Jenny):  
+[02:48:02] Caller 18 (Jimmy):  
 It was startled, and then it ran. It was so it was shocked and startled, and then it ran around my dresser and disappeared.
 
 [02:48:12] Art Bell:  
 Huh. Well, how were you at that point?
 
-[02:48:15] Caller 18 (Jenny):  
+[02:48:15] Caller 18 (Jimmy):  
 Well, I was sort of shocked, you know, and then I don't know. I didn't know what to think of it at the time. I had never heard of shadow people, so I had no idea what it was. And I was living in Virginia Beach, Virginia, at the time. That's where I'm from, and you know that the Cayce Foundation is there.
 
 [02:48:36] Art Bell:  
 I sure do.
 
-[02:48:37] Caller 18 (Jenny):  
+[02:48:37] Caller 18 (Jimmy):  
 And so I asked a few people about it, and most people seemed to think that I had seen some kind of demon.
 
 [02:48:45] Art Bell:  
-A demon. I don't know. You may have seen just the classic shadow person. It may be that shadow persons are demons. I wish I had the answers. West for the Rockies, you're on air. Hi. Hi. Turn your radio off for us, please.
+You may have seen a demon. I don't know. You may have seen just the classic shadow person. It may be that shadow persons are demons. I wish I had the answers. West for the Rockies, you're on air. Hi. Hi. Turn your radio off for us, please.
 
 [02:49:04] Caller 19:  
 Okay.

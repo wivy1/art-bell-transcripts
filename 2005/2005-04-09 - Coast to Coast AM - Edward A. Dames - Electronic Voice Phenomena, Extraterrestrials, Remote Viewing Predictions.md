@@ -280,7 +280,7 @@ It was made specifically to pull stuff out of your system.
 Well, that's certainly news to me. No,
 
 [00:42:09] Caller 8:  
-Honey, it's been out for quite a while in News Watch magazine. The church got the information out about this, and and there's other. I've got all the all the information on. My dad was with the VA at the time they did this.
+Honey, it's been out for quite a while in News Watch magazine. The church got the information out about this, and and there's other. I've got all the information on. My dad was with the VA at the time they did this.
 
 [00:42:21] Art Bell:  
 Do you think that that Mad Cow and Alzheimer's are one and the same?
@@ -1740,7 +1740,7 @@ You bet. You have to resurrect the skills. It's like music. I'm not a musician, 
 So the skill sets can continue to improve with practice. Is that correct?
 
 [02:31:39] Edward A. Dames:  
-Oh yeah, our confidence level goes way up, way up. That's why people like me have no problem sitting down in front of a television camera doing this in Tokyo next month. They can give us any target we want as long as it's correctly ginned up, as long as the search term is correct, whether it's a missing child or an event or something like that or what's broken on the subway. We have no we have no problem sitting down, you know, and and working the problem, knowing that we'll get the right answer, especially with more time we put on the target.
+Oh yeah, our confidence level goes way up, way up. That's why people like me have no problem sitting down in front of a television camera doing this in Tokyo next month. They can give us any target we want as long as it's correctly ginned up, as long as the search term is correct, whether it's a missing child or an event or something like that or what's broken on the subway. We have no problem sitting down, you know, and and working the problem, knowing that we'll get the right answer, especially with more time we put on the target.
 
 [02:32:10] Art Bell:  
 I've heard that young physicists, for example, have a very short shelf life of brilliance that people in various fields, they use you know intellectual prowess, have a very short shelf life, and they have a very few years where they're really very very good. And I wonder just a quick answer because we're coming up in the break if that's true of RVing as well. That there's a sort of a few years of extreme ability, and then does it trail off or does it keep getting better?

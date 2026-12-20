@@ -122,7 +122,7 @@ Not at all. No, no, no. I'm looking at tracking what is occurring.
 Well, all right. It's going to take a whole show for you to convince me.
 
 [00:06:58] Richard C. Hoagland:  
-Well, I want to convince anybody. I want to have the time, Art, to lay out the evidence, and I want to bring on a couple of colleagues who will work very hard, behind the scenes, to provide some of this evidence, and we will let the people decide because that's what science is: is putting the evidence on the table and letting the body politic come to a decision.
+Well, I don't want to convince anybody. I want to have the time, Art, to lay out the evidence, and I want to bring on a couple of colleagues who will work very hard, behind the scenes, to provide some of this evidence, and we will let the people decide because that's what science is: is putting the evidence on the table and letting the body politic come to a decision.
 
 [00:07:18] Art Bell:  
 Nor putting the conspiracies on the table and seeing how many people bite.
@@ -1210,7 +1210,7 @@ The Pensacola News Journal.
 Yes, called you the Gulf Breeze Six were given honorable discharges after they handed over 1,500 pages of notes. These pages contain predictions that were made in seven sessions using a Ouija board. Clearly, with all due respect, Vance, he is not as credible as Major Dames. For Richard to prop up Vance as a reliable source is questionable. Let me either one of you.
 
 [01:14:52] Richard C. Hoagland:  
-May I hit that frig on the head? Yep. If we are dealing with an unconventional physics that allows us to transcend space and time, and view events halfway around the world. Russian submarines, all the interesting skulduggery that Ed and his colleagues were involved in, and the people at SRI before, and Hal Puthoff before that, and Vance after that. Then why are we limiting the abnormal and forbidding us to consider that Ouija boards are also another technological tool of this hyperdimensional physics? Otherwise, once you have crossed the Rubicon,
+May I hit that frig on the head? Yep. If we are dealing with an unconventional physics that allows us to transcend space and time, and view events halfway around the world. Russian submarines, all the interesting skulduggery that Ed and his colleagues were involved in, and the people at SRI before, and Hal Puthoff before that, and Vance after that. Then why are we limiting the abnormal and forbidding us to consider that Ouija boards are also another technological tool of this hyperdimensional physics? In other words, once you have crossed the Rubicon,
 
 [01:15:29] Vance Davis:  
 You know me. I'll go for anything.

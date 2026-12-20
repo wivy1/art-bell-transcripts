@@ -963,10 +963,7 @@ Well, let me preface it by saying Earth is one of my favorite planets.
 Oh, mine too.
 
 [01:05:02] John Dvorak:  
-It's it certainly is on my list of favorite planets. But you hit it on the head. We know much less about the inside of the interior of the Earth than we do about the surface of Mars.
-
-[01:05:14] Art Bell:  
-Huh.
+It's it certainly is on my list of favorite planets. But you hit it on the head. We know much less about the interior of the Earth than we do about the surface of Mars.
 
 [01:05:14] John Dvorak:  
 Or even on the interior of the sun. We know a surprisingly great detail of what's happening inside the sun. The other thing is the most geologically active part of planet Earth is not on the surface. It's thousands of miles beneath our feet. The Earth is like an onion. There's a core, and that's mostly made out of iron and nickel. There's an inner core that's solid, an outer core that's liquid, and then as you learn in grade school, the mantle that's made out of a what we call just a rocky material. And actually, the most geologically active part, that is where most of the chemical changes are occurring are actually between the core and the mantle. It's not on the surface.

@@ -1052,7 +1052,7 @@ Right. So one of my questions, I guess, is: Is there anything about that convers
 None that I know of. How about you?
 
 [01:04:30] Caller 14:  
-That I know. One of the interesting things that we found is that the Ark of the Covenant. He mentioned that that may be found in Ethiopia, and I think 2037.
+None that I know of. One of the interesting things that we found is that the Ark of the Covenant. He mentioned that that may be found in Ethiopia, and I think 2037.
 
 [01:04:41] Art Bell:  
 Yeah, he may be right about that. A lot of people think it's Ethiopia where it's held.

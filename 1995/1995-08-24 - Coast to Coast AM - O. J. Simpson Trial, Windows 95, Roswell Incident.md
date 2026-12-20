@@ -1187,7 +1187,7 @@ In regards to Gordon Scallion, obviously he's not the first person in the world,
 No, there's Edgar Cayce, another very famous.
 
 [01:39:35] Caller 16:  
-Okay, if you can imagine Genghis Scallion from Upper Mongolia in prehistory, explaining to geophysical. he had no knowledge of, and what they were saying to him.
+Okay, if you can imagine Genghis Scallion from Upper Mongolia in prehistory, explaining the geophysical problems in geography that he had no knowledge of, and what they were saying to him.
 
 Two, in the light of Noah's Ark discovery.
 
@@ -2041,7 +2041,7 @@ Oh, you mean it could have been?
 It could have come that way from the craft, sir. I have no idea what I have here. I'm just telling. I described it to you. It's in a in a glass tube, sealed. Yeah. And there's liquid in there, and there is a white something. It's obviously not paper in liquid. It's a solid material of some sort.
 
 [02:20:53] Caller 29:  
-Wow. I was just wondering if you had any out here could get a hold of information about the archaeology going on at the Ark.
+Wow. I was just wondering if you had any idea where the average person out here could get a hold of information about the archaeology going on at the Ark.
 
 [02:21:09] Art Bell:  
 Well, no, I'll bring you. I will bring you what there is to bring as it comes to me. You keep listening to this program. I've got access to just about every information source you can imagine.

@@ -1145,7 +1145,7 @@ Oh, I think there's quite a few, a boxfuls of data that still have some high cla
 When this report somehow got out, were you surprised or shocked, or did you expect it?
 
 [01:38:39] Dale Graff:  
-I was shocked. Let me qualify this. Not when it comes to reports being leaked in the Washington area, I should not be shocked because that stuff happens. But in this case, since I had this personal connection, it really was shocking. I was kind of surprised to see that this get out so quick. Yeah, I knew it was going on. I knew there was a report written. I wasn't exactly sure if it was classified or unclassified. But even if it was unclassified, I didn't think it would get out that quick.
+I was shocked. Let me qualify this. When it comes to reports being leaked in the Washington area, I should not be shocked because that stuff happens. But in this case, since I had this personal connection, it really was shocking. I was kind of surprised to see that this get out so quick. Yeah, I knew it was going on. I knew there was a report written. I wasn't exactly sure if it was classified or unclassified. But even if it was unclassified, I didn't think it would get out that quick.
 
 [01:39:04] Art Bell:  
 All right, I'm going to ask you something that I ask every remote viewer I have interviewed, and I've interviewed, I would guess, about a half dozen of some of the biggies. So here it comes, Dale. If remote viewing really worked, which you affirm that it really works

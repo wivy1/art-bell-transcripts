@@ -2332,13 +2332,13 @@ Yes.
 [02:39:13] Art Bell:  
 Let's listen.
 
-[02:39:14] Roger (recording):  
+[02:39:14] Roger McBeath (recording):  
 The daughter died about two, three weeks ago.
 
 [02:39:23] Art Bell:  
 Yep. You know, you would think that would be I don't know perhaps the last thing you would think about would be the relative wealth of anybody when you don't have a body anymore, but.
 
-[02:39:42] Roger (recording):  
+[02:39:42] Roger McBeath (recording):  
 The daughter died about two, three weeks ago.
 
 [02:39:57] Art Bell:  

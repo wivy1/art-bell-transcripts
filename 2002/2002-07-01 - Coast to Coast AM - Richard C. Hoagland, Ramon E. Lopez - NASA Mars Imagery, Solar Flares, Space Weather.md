@@ -1928,7 +1928,7 @@ That's Lopez, sir. What couldn't we do for you? Do you have a question?
 Oh, Lopez, is it?
 
 [02:36:44] Art Bell:  
-Yes. Well,
+Yes. Do you have a question?
 
 [02:36:46] Caller 4:  
 Hey, the propagation on my radios are terrible out here. Yeah, sorry. Hey, you guys, look, I agree. At I'm a three day I'm three days older than you are. That humans are actually contributing to global warming, but prior to the use of oil and electricity or the implementation of, we all burn wood. Doesn't that continue to contribute to the greenhouse effect?
