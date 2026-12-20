@@ -407,7 +407,7 @@ Sure,
 But after all, they were obviously Roman Catholics, so they certainly understood and responded to that.
 
 [00:53:25] Art Bell:  
-Oh, that's quite a story. All right, Brad, hold tight. It's the bottom of the hour. My guest is Brad's explanation of that NDE, that near death experience. Please, such similar stories. Is it evidence that adds up to something? I think so. I really think so, and we will continue to pursue it for exactly that reason. From the high desert, I'm Art Bell, and this, of course, is Coast to
+Oh, that's quite a story. All right, Brad, hold tight. It's the bottom of the hour. My guest is Brad's explanation of that NDE, that near death experience. Please, such similar stories. Is it evidence that adds up to something? I think so. I really think so, and we will continue to pursue it for exactly that reason. From the high desert, I'm Art Bell, and this, of course, is Coast to Coast AM.
 
 [00:54:20] Ross Mitchell (recording):  
 702-727-8499. That's area code 702-727-8499. Please limit faxes to one or two pages.
@@ -1055,7 +1055,7 @@ Oh yes, now. But going to hold Jan on the line, okay, Jan?
 That's fine.
 
 [02:06:02] Art Bell:  
-It's a perfect we hang them up place. Ready to pull the plug, a dead brain scan, and Jan's here talking to us. This bear is listening to, and so we shall when we return from the break. I'm going to look for rocks from the high desert. This is Coast to Coast AM. My guest is Brad Steiger, and we'll be right
+It's a perfect we hang them up place. Ready to pull the plug, a dead brain scan, and Jan's here talking to us. This bears listening to, and so we shall when we return from the break. I'm going to look for rocks from the high desert. This is Coast to Coast AM. My guest is Brad Steiger, and we'll be right back.
 
 [02:07:22] Ross Mitchell (recording):  
 West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, dial one eight hundred six one eight two five five. That's 1-800-618-8255. Now again, here's Art.

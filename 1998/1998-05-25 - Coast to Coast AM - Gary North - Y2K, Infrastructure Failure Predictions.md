@@ -599,7 +599,7 @@ So we know they're not compliant. For example, in my case, if a satellite goes d
 I don't. All right, let's. I can't point to a link on my site of a guy from AT&T who says clearly it's going down. Sell your stock quick. But what you can point to in case after case is that representatives of each of the companies say we're not compliant now and we're working on it.
 
 [00:59:06] Art Bell:  
-All right, hold on, Gary. We're at the bottom of the hour. Sometimes my own show scares the hell out of me. This is one of those nights. I'm Art Bell. This is Coast to-
+All right, hold on, Gary. We're at the bottom of the hour. Sometimes my own show scares the hell out of me. This is one of those nights. I'm Art Bell. This is Coast to Coast AM.
 
 [01:00:00] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell.
