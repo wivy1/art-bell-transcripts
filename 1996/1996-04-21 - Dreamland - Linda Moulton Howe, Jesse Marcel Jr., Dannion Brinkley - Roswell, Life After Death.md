@@ -816,7 +816,10 @@ Here again, I am from the high desert to the world via the internet and this who
 It was terrific.
 
 [01:21:58] Art Bell:  
-And let me tell you a little story, just real quickly, and maybe you can react to it. About two or three years ago now, Dannion, I heard this music, which is written by a fellow named Michael Holm, who lives in Bavaria, and it was inspired by a trip to Cusco, Peru. Hence the name of the group, Cusco. And I was so drawn to it, so drawn to it. And then I met in person. Michael Holm came to my home from Bavaria, came here, and I told him that I was very drawn to it, very drawn to the idea of going to visit Cusco, Peru. Mind you, not E. T. style. I wasn't mashing potatoes and making them into little things, but I've been kind of drawn and been wanting to go to Cusco, Peru. Would it be a good experience for anybody that can get the little cash together to go?
+And let me tell you a little story, just real quickly, and maybe you can react to it. About two or three years ago now, Dannion, I heard this music, which is written by a fellow named Michael Holm, who lives in Bavaria, and it was inspired by a trip to Cusco, Peru. Hence the name of the group, Cusco. And I was so drawn to it, so drawn to it. And then I met in person. Michael Holm came to my home from Bavaria, came here, and I told him that I was very drawn to it, very drawn to the idea of going to visit Cusco, Peru. Mind you, not E. T. style. I wasn't mashing potatoes and making them into little things, but I've been kind of drawn and been wanting to go to Cusco, Peru. Would it be a good experience?
+
+[01:22:43] Dannion Brinkley:  
+For anybody that can get the little cash together to go.
 
 [01:22:47] Dannion Brinkley:  
 It changes your whole perspective. And I'm listening. See, Art, I wanted to ask you: Do you think that the the nature of the two different people that you knew-one that rowdy, you know, evangelist-and then this side of me that's this way?
@@ -1060,7 +1063,10 @@ When you break those deeply held faiths, or even cause them, a lot of people rea
 Oh yeah, those are the ones I like the best.
 
 [01:41:18] Art Bell:  
-You know, things that are not so easily put in a box. As it says, what I like about you. But Dannion, people will call me sometimes during the week, and they will be just raging at me. I had one, probably the devil himself. I'm leading people down the path. Anything else? Actually, I do. They're the most delightful people.
+You know, things that are not so easily put in a box. As it says, what I like about you. But Dannion, people will call me sometimes during the week, and they will be just raging at me. I had one, probably the devil himself. I'm leading people down the path. Anything else? Actually, I do.
+
+[01:41:34] Dannion Brinkley:  
+They're the most delightful people.
 
 [01:41:36] Dannion Brinkley:  
 Look at I'm sorry,
