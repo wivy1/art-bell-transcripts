@@ -404,7 +404,7 @@ So, did you ever see any debris or bodies associated with this particular incide
 No, sir, I did not. As a matter of fact, at the time, even with that press release, there was no mention of bodies to me.
 
 [00:36:33] John Kirby:  
-You know, one thing that people have talked about is if this was happening, wouldn't you see a lot of activity arriving dignitaries, etc., etc.? So I asked Walter if he remembered anything that was really unusual, people flying in, flying out. Now, one thing he does say, and you'll hear, is he doesn't recall any unusual activity, which I thought was a little bit odd, but certainly not necessarily inconsistent. Perhaps people were coming in and not telling the public relations person what's going on.
+You know, one thing that people have talked about, Art, is if this was happening, wouldn't you see a lot of activity arriving dignitaries, etc., etc.? So I asked Walter if he remembered anything that was really unusual, people flying in, flying out. Now, one thing he does say, and you'll hear, is he doesn't recall any unusual activity, which I thought was a little bit odd, but certainly not necessarily inconsistent. Perhaps people were coming in and not telling the public relations person what's going on.
 
 [00:36:59] Art Bell:  
 Right.
@@ -758,13 +758,13 @@ Well, we just got back today, as a matter of fact. It was a quiet a carnival her
 Great comment, because it was good for the Roswell Chamber of Commerce. Sure, you've heard some of the stories, but no. The big thing is what did he do back in 1947? Right. I specifically asked to tell the story as best he could about what happened when his dad brought the debris home, and so this is what he told me.
 
 [01:09:45] Jesse Marcel Jr. (recording):  
-Yep. Well, you know, as my as you know, my dad was a base intelligence officer, and as such, it was his job to investigate unusual events, you know, aircraft accidents things of this nature. And it wasn't too unusual for him to fill a house for a period of time. And that night in particular, I remember he woke my mother and myself up very excited because he found you know he was out to recover some debris from the desert out of Roswell, and he thought this was unusual enough that he wanted us to see it. So he then woke us up, and I think he said something like words like flags also, although I'm not sure about that. But I think that was the meaning he was getting to us.
+Yep. Well, you know, as my as you know, my dad was a base intelligence officer, and as such, it was his job to investigate unusual events, you know, aircraft accidents things of this nature. And it wasn't too unusual for him to fill a house for a period of time. And that night in particular, I remember he woke my mother and myself up very excited because he found you know he was out to recover some debris from the desert out of Roswell, and he thought this was unusual enough that he wanted us to see it. So he then woke us up, and I think he said something like words like flags also, although I'm not sure about that. But I think that was the meaning he was giving to us.
 
 [01:10:27] John Kirby (recording):  
 Can you describe what you saw?
 
 [01:10:29] Jesse Marcel Jr. (recording):  
-Well, when I well, mother, I got up in the kitchen. There was a lot of debris on the floor, and there are some metal foils, some metal structural members like I-beams, and some black plastic like bakelite at that time. And I do remember the first thing he wanted us to do was to look for any electronic components such as vacuum tubes or resistors, condensers, when, if there was anything like that.
+Well, when I well, mother, I got up in the kitchen. There was a lot of debris on the floor, and there are some metal foils, some metal structural members like I-beams, and some black plastic like bakelite at that time. And I do remember the first thing he wanted us to do was to look for any electronic components such as vacuum tubes or resistors, condensers, but there wasn't anything like that.
 
 [01:10:57] John Kirby (recording):  
 How much debris did you see?
@@ -806,7 +806,7 @@ I don't think there's anything like that. I when I went down to Roswell, I went 
 Now, were these silver-colored beams, or were they more of a balsa wood type?
 
 [01:14:10] Jesse Marcel Jr. (recording):  
-Well, they were light like balsa wood, but I don't call them. I recall them as being metal. You know, I built a lot of balsa wood projects. You know, stick models at that time, but so I think I would recognize balsa wood, but my impression was metal, not balsa wood.
+Well, they were light like balsa wood, but I don't recall them. I recall them as being metal. You know, I built a lot of balsa wood projects. You know, stick models at that time, but so I think I would recognize balsa wood, but my impression was metal, not balsa wood.
 
 [01:14:27] John Kirby:  
 So one of the other things that they claimed in terms of the mogul balloon, a mogul, if I understand correctly, had it was a balloon with rubber on the interior with a silver coating, right? And you know that could explain why it might have been resilient. You could squeeze it and it would pop back. So I asked Jesse Marcel Jr. about that. One of the unique things about the mogul balloon construction, as I recall, is it was foil on a rubberized backing, which might have given it some strange resilient characteristics. Did it look anything like that? As far as you can recall,
@@ -866,7 +866,7 @@ So once again, sometimes the license in a movie is a little bit different than r
 Sure.
 
 [01:17:48] John Kirby:  
-Now, one thing I asked him, Art, was a final question: How does this affect your dad's career? It seems like if somebody were to make a major error identifying a weather balloon as a flying saucer, it would tend to hurt their career.
+Now, one thing I asked him, Art, was a final question: How did this affect your dad's career? It seems like if somebody were to make a major error identifying a weather balloon as a flying saucer, it would tend to hurt their career.
 
 [01:18:00] Art Bell:  
 Sure.
@@ -902,7 +902,7 @@ I've got it ready to go. In fact, you heard him say at the end of that statement
 Right.
 
 [01:20:01] John Kirby:  
-It's curious. I don't know why, but when after Jesse Senior got back from Roswell, he called his son, and normally a parent would not record a telephone conversation to his son. Absolutely. In this case, he did, and he stuck the tape in some personal materials, and he put it up in the attic of Jesse Jr.'s home, and so after he died, Jesse went back and looked through some of the materials and found this tape and said, "That's really odd. What did my father leave this?" And so he played the tape. It's a long tape. I've cut it down to only a couple of minutes, and it talks about his return to Roswell and what he thought of it. It's difficult to hear all the information, but I'll we'll give it a try for about a minute or so. But he's talking about coming back and feeling tired because he was with a film crew all day and there were high winds and so it caused some problems with the filming. They visited their old house in Roswell, both inside and outside, and people took them back in the house again. They looked at the floor where the debris was spread out, and no no debris was there anymore because it was vacuumed clean. So we'll let's listen to about a minute or so of this.
+It's curious. I don't know why, but when after Jesse Senior got back from Roswell, he called his son, and normally a parent would not record a telephone conversation to his son. Absolutely. In this case, he did, and he stuck the tape in some personal materials, and he put it up in the attic of Jesse Jr.'s home, and so after he died, Jesse went back and looked through some of the materials and found this tape and said, "That's really odd. Why did my father leave this?" And so he played the tape. It's a long tape. I've cut it down to only a couple of minutes, and it talks about his return to Roswell and what he thought of it. It's difficult to hear all the information, but I'll we'll give it a try for about a minute or so. But he's talking about coming back and feeling tired because he was with a film crew all day and there were high winds and so it caused some problems with the filming. They visited their old house in Roswell, both inside and outside, and people took them back in the house again. They looked at the floor where the debris was spread out, and no no debris was there anymore because it was vacuumed clean. So we'll let's listen to about a minute or so of this.
 
 [01:21:04] Art Bell:  
 All right, let's give it a try.
@@ -1445,7 +1445,7 @@ I believe that they had some sort of robotic something that did land to be able 
 Well, it's always bothered me. I always wondered because they always said he was the first to step on the moon. Yet I always thought that someone had to be operating it, and never thought about a robot robotic before.
 
 [01:58:50] Art Bell:  
-It is a very good point, but I believe that is the answer. Thank you. And then that that camera I believe was left on the moon and actually continued to operate for some time after they left the moon. And that would be my off-the-cuff that it was some sort of robotic device. I think that's right. East of the Rockies, you're on the air. Hi.
+It is a very good point, but I believe that is the answer. Thank you. And then that that camera I believe was left on the moon and actually continued to operate for some time after they left the moon. And that would be my off-the-cuff answer, that it was some sort of robotic device. I think that's right. East of the Rockies, you're on the air. Hi.
 
 [01:59:16] Caller 7 (Charles):  
 Hi, this is Charles from Maine.
@@ -2660,7 +2660,7 @@ I don't think there's anything there, and maybe on the bottom of the ocean there
 Fascinating.
 
 [02:58:51] Caller 30 (Scott):  
-I'm in the middle of Howard Stern country here, but if I can only listen to one talk show, it would be the Art Bell show. Good night, Art.
+I'm in the middle of Howard Stern country here, but if I could only listen to one talk show, it would be the Art Bell show. Good night, Art.
 
 [02:58:57] Art Bell:  
 Thank you. Good night. Howard's all right. Howard's, Howard's all right. And you know what? I actually enjoyed his movie, and I think that I wonder how many of you saw it. It was quite good, really quite good. I don't know how much the general audience would enjoy it, but if you were either a as Howard Stern fan or be in broadcasting, I think you would enjoy it because it documented the fights he had with NBC in New York, and it was fascinating, absolutely fascinating. And anyway, so there you are. That's my comment. Wildcard line, you're on the air. Hello.

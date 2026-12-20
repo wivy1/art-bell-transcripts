@@ -503,7 +503,7 @@ I see. But well, Brendan, I thought you were using digital.
 [00:51:30] Brendan Cook:  
 No, no. This is the digital. The digital that Barbara just bought
 
-[00:51:33] Art Bell:  
+[00:51:33] Brendan Cook:  
 That she refuses to use.
 
 [00:51:35] Brendan Cook:  
