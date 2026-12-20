@@ -962,10 +962,10 @@ Voodoo is real. Every magical practice is real. The intent of the practitioner, 
 Gotcha. All right. So then, the kind of magic that you practice probably wouldn't be pursued by too many people because they would suggest that the power itself, used in the way you say it can be used. I'm not suggesting you use dark magic all the time because I know you don't, but I know you can and have. So, not too many people would pursue it because they would consider it to be from the power derived from the dark side, as opposed to the Christian God.
 
 [01:08:36] Evelyn Paglini:  
-I can understand that, Art, because again, that is a fear of the unknown. They don't have the knowledge. They haven't taken the time to study. It's a discipline, and it takes years to understand and to master, and so they would stay away from it. And the more they stay away from it, the only people who gain that power are-
+I can understand that, Art, because again, that is a fear of the unknown. They don't have the knowledge. They haven't taken the time to study. It's a discipline, and it takes years to understand and to master, and so they would stay away from it. And the more they stay away from it, the only people who gain that power-
 
 [01:08:57] Art Bell:  
-The people who use it,
+Are the people who use it.
 
 [01:08:59] Evelyn Paglini:  
 Who use it and pursue it.

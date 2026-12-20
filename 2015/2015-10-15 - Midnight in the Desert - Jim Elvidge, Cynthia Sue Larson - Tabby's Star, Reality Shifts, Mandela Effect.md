@@ -1198,7 +1198,7 @@ Oh, sorry. Yeah. Hello. I have a question for the doctor.
 Yeah, you've got to answer the phone when I come to you. Very important.
 
 [01:56:20] Caller 5 (Richard):  
-I was wondering if this could possibly be evidence of time travel. Maybe someone stirring up the time stream. Ha ha!
+I was wondering if this could possibly be evidence of time travel. Maybe someone's stirring up the time stream. Ha ha!
 
 [01:56:26] Art Bell:  
 Good question. Very good question, actually. Richard, where are you, by the way? Richard, Richard.
