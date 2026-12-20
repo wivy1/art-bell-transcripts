@@ -2127,7 +2127,7 @@ And I realized at this moment that I was out of my body, and it freaked me out.
 And you realized that you were back in time.
 
 [01:46:28] Caller 27 (John):  
-That's what it felt. Felt as though I was back in time, when to when I was nine years old.
+That's what it felt. It felt as though I was back in time to when I was nine years old.
 
 [01:46:35] Art Bell:  
 Were you physically identical?

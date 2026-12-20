@@ -1206,7 +1206,7 @@ Well, the face on Mars is real. There's an ancient city around it. There's been 
 And that's probably thanks to you.
 
 [01:14:50] Richard C. Hoagland:  
-Well, no, it's thanks to NASA people inside really wanting to know and lying through their teeth to everybody else. But the data says they are really interested, despite what they say. It was just a pile of rocks. Why do you spend billions of dollars over 30 years from the 70s taking pictures of a place?
+Well, no, it's thanks to NASA people inside really wanting to know and lying through their teeth to everybody else. But the data says they are really interested, despite what they say. If it's just a pile of rocks, why do you spend billions of dollars over 30 years from the 70s taking pictures of a place?
 
 [01:15:15] Art Bell:  
 Well,

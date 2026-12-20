@@ -1136,7 +1136,7 @@ I think so. It's a great subject. It's a great, great subject and an important o
 Indeed, so I have thought in the past that consciousness may turn out eventually, once it's all known, to be the most powerful force in the universe. I know that's a real stretch, but I honestly feel that way.
 
 [01:58:54] David Darling:  
-I think so too. It's one of those questions that if you said you know if you had three questions you could have answered, "Tell me what the nature of consciousness is, what it actually is." That's what that would be one of my big three.
+I think so too. It's one of those questions that if you said you know if you had three questions you could have answered, "Tell me what the nature of consciousness is, what it actually is." That would be one of my big three.
 
 [01:59:06] Art Bell:  
 I'm with you. All right, let's go back to the lines and say hello to, I believe it's Kalisher. Is that right?

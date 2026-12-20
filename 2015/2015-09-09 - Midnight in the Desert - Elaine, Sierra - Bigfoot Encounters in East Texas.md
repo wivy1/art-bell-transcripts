@@ -107,7 +107,7 @@ Over eight feet. Can you describe him beyond that? Did you have the million cand
 No, my son had took that, but there was a moon out, and he's light colored, and I could see him from the moon reflecting on him. And he had a big head, and it didn't seem to have much of a neck. He just went from his big head down to his wide shoulders, and he stood there with his arms hanging down, and he just stood there and looked at me for a while. It was a few seconds, you know, probably ten or fifteen seconds, and then he turned and sprinted off towards the darkness, towards the north, and the dogs started barking. The horses across the way started running.
 
 [00:15:06] Art Bell:  
-All right, can you describe anything about this creature? Did what have hair?
+All right, can you describe anything about this creature? Did it have hair?
 
 [00:15:13] Elaine:  
 Yeah, it seemed to be long hair. It was kind of a long, flowing hair.
