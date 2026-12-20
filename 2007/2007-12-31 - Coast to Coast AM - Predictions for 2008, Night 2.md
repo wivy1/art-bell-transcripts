@@ -73,7 +73,7 @@ Florida's awesome. We go there every winter.
 You do, huh?
 
 [00:08:18] Caller 1 (John):  
-Oh, we're Canadian. Where else were we going to go?
+Oh, we're Canadian. Where else are we going to go?
 
 [00:08:20] Art Bell:  
 I have no idea. How about Cuba?

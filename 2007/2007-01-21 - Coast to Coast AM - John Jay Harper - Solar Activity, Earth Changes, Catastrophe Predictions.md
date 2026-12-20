@@ -476,7 +476,7 @@ All right. During the break, I think we're going to take the opportunity to redi
 Well, that was what came across the wire from through BBC a couple hours ago. That someone in the intelligence community said that that was how they were interpreting this, and that the United States was going to basically go silent until they heard from the Chinese government. So that's where we're at right now this evening.
 
 [00:58:28] Art Bell:  
-Isn't that- All right. With regard to the coming solar cycle 24, I take it you're able to describe to us what you consider to be the worst-case scenario if 24 is everything you say or more. Yes?
+Isn't that something? All right. With regard to the coming solar cycle 24, I take it you're able to describe to us what you consider to be the worst-case scenario if 24 is everything you say or more. Yes?
 
 [00:58:45] John Jay Harper:  
 Yes. I sense that from, like I say, I wanted to preface my remarks because I want to bring in some people that I've come to trust in terms of their experiences that they've had. Again, folks call these near-death experiences, but you know, I like to also think of them as spontaneous remote viewing events, in the sense that it was something that basically was thrust upon them in a way that the information was given spontaneously, and so it was not something that they could basically conjure up, or would even have any idea that they should ask these types of questions when you know in this other state of consciousness.

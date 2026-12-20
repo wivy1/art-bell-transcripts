@@ -73,7 +73,7 @@ Okay, well, welcome.
 Well, thank you. I talk to you here real quick. I keep having déjà vu, and you had a subject on that. You had somebody on there earlier, or sometime a couple months back, and I never really get a chance to get in. And what I keep occurring is, for the last 15 years, every job that I've had, I get into the job, start working the job, and about a day or so go by, and I feel like I've been there before. And this has happened several times to me. I have a wife that's my witness to this.
 
 [00:11:39] Art Bell:  
-Maybe it's just work, you know. In other words, when you get a new job, you said to yourself, "Oh my God, I'm working again."
+Maybe it's just work, you know. In other words, when you get a new job, you say to yourself, "Oh my God, I'm working again."
 
 [00:11:46] Caller 2:  
 Oh, my God, I'm here. I've been here before. I can't put my finger on it. I come to a guy, and he's a Christian man, and he says, "Well, maybe you've been showing something in your life." Well, this keeps occurring every time I've had the last jobs I've had. I don't know how to put my finger on it because every time I start to turn around, I get into the job, start working the job, and it's like, hey, I've been here before, I've done this before. Why? Okay, Friday, last Friday, not this past Friday, but the Friday before last, here in Denver, I looked up in the sky, and I've seen UFO. I pointed it out to several people, and they laughed at me, and I said, "Hey, there's only one object there. I wonder if anybody else is seeing this." Okay. And every time that I bring any of these subjects up, everybody says I'm crazy. Well, I see this object.
@@ -136,7 +136,7 @@ I think President Bush screwed it up in the beginning with not going in with eno
 Well, we do have a lot of troops there. I don't think we're bogged down for lack of trying. I think they're certainly trying. I just think that the other side has is bound and determined to try and make this another Vietnam for us, and it certainly is shaping up that way, isn't it?
 
 [00:14:58] Caller 3 (Gary):  
-Yes, yes, definitely. That's I say. Either you know, go full force or get out.
+Yes, yes, definitely. That's what I say. Either you know, go full force or get out.
 
 [00:15:06] Art Bell:  
 Yeah. All right. Well, I appreciate the point of view. I'm not sure what going full force in this current situation would be. I'm not sure what else we can do. I'm really not. I've given it a lot of thought. I'm not sure what the U.S. should do. There's two schools of thought, and to some degree, I kind of subscribe to both. One is that we never should have gone in there in the first place. The second, I've articulated several times, that is, we're there now, and those terrorists we kill there are probably terrorists we will not have to, or possibly will not have to kill here. The enemy is clearly putting most of their resources into battling us in Iraq, so I think it is fair to say that keeping them busy there probably will keep some of them away from here. A wild card line. You're on the air. Good morning.
