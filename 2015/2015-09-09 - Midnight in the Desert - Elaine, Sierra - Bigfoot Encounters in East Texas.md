@@ -203,7 +203,7 @@ I'm a material lady.
 You have observed Bigfoot long enough now, probably, to understand something of Bigfoot's patterns. Would that be true?
 
 [00:19:07] Elaine:  
-Oh yeah. After the encounter, I just was aware of his presence, and so I just started trying to figure out his what he's doing and study him and study his ways and and just listen and see what I could hear. And I came to the conclusion that at sunset they come out and at sunrise they go and I believe he goes underground
+Oh yeah. After the encounter, I just was aware of his presence, and so I just started trying to figure out his what he's doing and study him and study his ways and just listen and see what I could hear. And I came to the conclusion that at sunset they come out and at sunrise they go and I believe he goes underground
 
 [00:19:36] Art Bell:  
 Nocturnal, then?
@@ -356,7 +356,7 @@ Yeah. And and as the crow flies, my house was about a mile and a half across the
 Right.
 
 [00:32:03] Elaine:  
-And one night he was my dogs. I had dogs in the kennels, German Shepherds, and bark, bark, all night, all night long, just barking and howling and barking. And so about three o'clock, I decided to go out and let them out, and I walked out the back into the corral and took about ten steps, and that son of a gun, he how he howled at me and screamed at me, just like that one I already sent you, but it's a different, it's a different bigfoot. So the dogs came in, and I didn't have any more really encounters with this bigfoot. My neighbor's boat got turned around mysteriously, but other, you know, other than that, it was not much to that situation. And I had a girlfriend, and she and I weren't real close, but we were friends, and she had told me, she confided in me, and and that she had been raped by either a clerk, someone in the clergy, and her parents didn't believe her, and she really never got over it. She was, you know, hurt by them not believing her, and it affected her. And so, I don't know. Sometime later, maybe a month or so later, her husband called me and asked me if I had seen her, and I said no, I haven't seen her. And he said, well, she's missing. Well, the next morning they found her. Now, at the time, none of this made sense, and nobody did anything or said anything about it, and you know, Bigfoot is just coming on nowadays. Back in the old days, there wasn't much said about it. But anyway, they found her naked next to the forest, and she was covered in cuts and scratches. And I went over there, and it was chaotic. Family was there and everything, trying to get her back together and stuff. So, some short while later, I don't know how many days it was, but maybe a week or so, she she had two children. She put them to bed and went in the living room where her husband was. Got the shotgun and shot her heart out of her chest.
+And one night he was my dogs. I had dogs in the kennels, German Shepherds, and bark, bark, all night, all night long, just barking and howling and barking. And so about three o'clock, I decided to go out and let them out, and I walked out the back into the corral and took about ten steps, and that son of a gun, he how he howled at me and screamed at me, just like that one I already sent you, but it's a different, it's a different bigfoot. So the dogs came in, and I didn't have any more really encounters with this bigfoot. My neighbor's boat got turned around mysteriously, but other, you know, other than that, it was not much to that situation. And I had a girlfriend, and she and I weren't real close, but we were friends, and she had told me, she confided in me, and that she had been raped by either a clerk, someone in the clergy, and her parents didn't believe her, and she really never got over it. She was, you know, hurt by them not believing her, and it affected her. And so, I don't know. Sometime later, maybe a month or so later, her husband called me and asked me if I had seen her, and I said no, I haven't seen her. And he said, well, she's missing. Well, the next morning they found her. Now, at the time, none of this made sense, and nobody did anything or said anything about it, and you know, Bigfoot is just coming on nowadays. Back in the old days, there wasn't much said about it. But anyway, they found her naked next to the forest, and she was covered in cuts and scratches. And I went over there, and it was chaotic. Family was there and everything, trying to get her back together and stuff. So, some short while later, I don't know how many days it was, but maybe a week or so, she she had two children. She put them to bed and went in the living room where her husband was. Got the shotgun and shot her heart out of her chest.
 
 [00:34:26] Art Bell:  
 My God, now you're so it it's alleged or thought that when she was found naked with all these bruises and everything, she was assaulted by a Bigfoot.
@@ -548,7 +548,7 @@ Both, larger.
 Larger.
 
 [00:45:40] Sierra:  
-And the size of human, and since there's like limited fruits and vegetables around here that you know around here locally. There's things like persimmon, and it's fully loaded with persimmons, and nothing's going to eat that much persimmon seed. Not even wild coyotes, because coyotes are scavengers. Everybody says, "Oh, it's a coyote!" No, they're not predators. They're scavengers, you know. And and then whatever it is, he's eating fruit from somewhere.
+And the size of human, and since there's like limited fruits and vegetables around here that you know around here locally. There's things like persimmon, and it's fully loaded with persimmons, and nothing's going to eat that much persimmon seed. Not even wild coyotes, because coyotes are scavengers. Everybody says, "Oh, it's a coyote!" No, they're not predators. They're scavengers, you know. And then whatever it is, he's eating fruit from somewhere.
 
 [00:46:08] Art Bell:  
 Eating fruit.
@@ -629,7 +629,7 @@ Yeah, I think I sent you a picture of a footprint.
 Oh, I didn't get it. You probably sent it to my producer. Oh, I'm sorry, we didn't put that up. You do have it, huh?
 
 [00:52:56] Elaine:  
-Yeah. A friend of mine came here from Hawaii, and he and I went hiking into this area, which is about two blocks from my house. Pastures start, and it's all woods and creeks and stuff. That's where I hear it. Well, we went all down through there, and we came back up, and we came through a pine forest. And at the edge of the pine forest, there was this big giant footprint. And we kept walking, and there were these giant berms. They were here when I moved here. A dozer had come in and cleaned the land and put trees and and all kinds of junk in these great big piles. Well, these piles are huge now. They have trees growing out of.
+Yeah. A friend of mine came here from Hawaii, and he and I went hiking into this area, which is about two blocks from my house. Pastures start, and it's all woods and creeks and stuff. That's where I hear it. Well, we went all down through there, and we came back up, and we came through a pine forest. And at the edge of the pine forest, there was this big giant footprint. And we kept walking, and there were these giant berms. They were here when I moved here. A dozer had come in and cleaned the land and put trees and all kinds of junk in these great big piles. Well, these piles are huge now. They have trees growing out of.
 
 [00:53:35] Art Bell:  
 Yes, ma'am.
@@ -638,7 +638,7 @@ Yes, ma'am.
 Well, we went there, and because that's where I always hear him screaming. It's not far from my house, and there was this weird thing in the ground. It was like a V shape. It wasn't really a pyramid, but it was a V shape. It was perfectly straight. Now nobody goes on this property. This is private property, and nobody lives there. Nobody goes there. And I went there because I was looking for him, Bigfoot, and just seeing what I could see. And anyway, there was a place my friends said, "Look!" And there were about eight piles of scats in this one, probably twelve-foot square area next to one of these berms. And I thought, well, this is what he's doing. He's coming out using the bathroom, and he's going back inside. He's not going to poop in his little den or whatever he's got there, you know. And I sent you pictures of some of that.
 
 [00:54:32] Art Bell:  
-Okay, I'm really sorry we didn't get those through, but we'll get them up. We'll get them up for people to see if we can. I think my producer probably has them and can get them to, to Keith, my webmaster, and we'll get them up. That helps. It really helps. People are wondering why, though. You, I mean, look. If you were going to hoax this thing, you could take a picture just like the one I got tonight from East Texas, and say, okay, here's Bigfoot. So you haven't done that. And the only thing that people are hanging on now, Elaine, is that you have not captured a photograph of this creature.
+Okay, I'm really sorry we didn't get those through, but we'll get them up. We'll get them up for people to see if we can. I think my producer probably has them and can get them to Keith, my webmaster, and we'll get them up. That helps. It really helps. People are wondering why, though. You, I mean, look. If you were going to hoax this thing, you could take a picture just like the one I got tonight from East Texas, and say, okay, here's Bigfoot. So you haven't done that. And the only thing that people are hanging on now, Elaine, is that you have not captured a photograph of this creature.
 
 [00:55:11] Elaine:  
 Well, I'll tell you, it's just not easy. And they know when there's cameras and electronics going on. I don't know if they can, if they feel the electric whatever or the radio waves or whatever's going on. I don't. But they know because I put stuff out there to get a picture, and I put it inside of a bird house with a little, like a camera that you put on your computer. I stuck it through the hole, and I had, but he don't come.
@@ -947,7 +947,7 @@ Oh well, it was just like a regular pie, you know, regular pie crust and stuff. 
 Okay. Appreciate it. Thank you much.
 
 [01:20:15] Art Bell:  
-Right, thank you. Thank you for the call, and and take care. So, when you say loose food, what do you mean?
+Right, thank you. Thank you for the call, and take care. So, when you say loose food, what do you mean?
 
 [01:20:25] Elaine:  
 I mean, like if I got macaroni and cheese left over,
@@ -1061,7 +1061,7 @@ Well,
 Were they normal human type legs, or were they a little different?
 
 [01:26:48] Elaine:  
-No, you know, it's just like comparing any animal to a human. There's a distinct difference. Human beings are human, no matter how you look at it, and and this guy is just big, tall, and hairy, and I've I've seen they have claws because he's tried to look in my windows. This was before he stopped. He don't do it much anymore, but he used to try to look in my windows, and I could see where his claws were in the ground by the windows where he had been down on his knees trying to look through the cracks, and I saw claw prints. And I've seen claw prints on my air conditioners. On the he'll take his hand and go down the back of an air conditioner. I've seen that.
+No, you know, it's just like comparing any animal to a human. There's a distinct difference. Human beings are human, no matter how you look at it, and this guy is just big, tall, and hairy, and I've I've seen they have claws because he's tried to look in my windows. This was before he stopped. He don't do it much anymore, but he used to try to look in my windows, and I could see where his claws were in the ground by the windows where he had been down on his knees trying to look through the cracks, and I saw claw prints. And I've seen claw prints on my air conditioners. On the he'll take his hand and go down the back of an air conditioner. I've seen that.
 
 [01:27:32] Art Bell:  
 That must sound great.
@@ -1094,7 +1094,7 @@ Great to be here.
 Elaine, I actually have a background of about 20 plus years researching these animals and have had the privilege, I would say, of interacting with them in the wild here in the Pacific Northwest. I used to work a lot with the BFRO. So a lot of the stuff you're saying sounds sounds pretty familiar. And I will say, this is not the first case I've ever heard of where Bigfoots are wearing clothes of different sorts. I've heard of a case. the Pacific Northwest coast of Sasquatch or Bigfoot, there on the coastal region, wearing what looked kind of like a rain slicker over his shoulders-not necessarily putting it on over the head and arms as a human would, but certainly propping it over their back. I've heard of that before, so certainly not the first there.
 
 [01:29:36] Elaine:  
-Yeah. Well, it kind of surprised me because my little boy said, "Wow, what was that?" You know, and you could see the hair down below the shirt, and and he was tall. I mean, and then the blue shirt-I thought, "Wow, I just remember the blue flannel shirt." He must have took it off somebody's clothesline.
+Yeah. Well, it kind of surprised me because my little boy said, "Wow, what was that?" You know, and you could see the hair down below the shirt, and he was tall. I mean, and then the blue shirt-I thought, "Wow, I just remember the blue flannel shirt." He must have took it off somebody's clothesline.
 
 [01:29:56] Caller 7 (Max):  
 Sure. Yeah. Yeah. You find that stuff in the ditches and out in the brush all the time. I did have a couple questions for you, if if you don't mind.
@@ -1109,7 +1109,7 @@ You talked a lot about about a lot of scat that you found, and you can tell by t
 Well, they're different, you know, according to the seasons. Like right now we're getting ready for harvest season, and there are a lot of persimmons down here, and of course what part of the country you're in too. But I've got pictures of all kinds scats. Matter of fact, I found some scats in the garage and baggies that I threw in the fire the other day, but I just take pictures of them still. But they're usually full of whatever's in season. I have acre, a couple acres of berries. They're kind of like loganberries, I guess, and there'll be a pile of scat that's just nothing but berry seeds, just solid berries.
 
 [01:31:11] Caller 7 (Max):  
-That's interesting. I kind of a funny subject here, but it's one of those things that researchers in the field, you know, we run across, and there's usually a pretty consistent theme of, of you know, we describe it as soft serve, kind of like soft serve ice cream for a lack of a better descriptor there. But it's interesting to hear what you said there. Now, you mentioned you'd sold some of this stuff. I'm curious.
+That's interesting. I kind of a funny subject here, but it's one of those things that researchers in the field, you know, we run across, and there's usually a pretty consistent theme of you know, we describe it as soft serve, kind of like soft serve ice cream for a lack of a better descriptor there. But it's interesting to hear what you said there. Now, you mentioned you'd sold some of this stuff. I'm curious.
 
 [01:31:34] Art Bell:  
 We just suddenly, sir, we just suddenly lost her on the line. I have no idea.
@@ -1136,7 +1136,7 @@ Do you really want to?
 I'm interested. I am. I, I, I don't. I, I don't want to say that you know those previous stories that I mentioned lend any credence. I think there's a huge gap there for misidentification. You know, whenever you hear about you know this wild animal wearing clothing. I see a lot of space for, you know, the feral human thing that you had mentioned earlier. And I'm interested here because, you know, she doesn't have a lot of reason to make these stories up. But if she's profiting off of them in some way, I'm curious as to what the going rate is and how she's marketing this.
 
 [01:32:32] Art Bell:  
-I see. I haven't seen any indication that she's tried to profit in any way. Certainly hasn't written a book. She hasn't been on any other radio shows. She did, I guess, contact this one TV crew, which came out, and then she kind of told them, "Look, you're never going to see this creature because you're setting up all kinds of lights. You know what TV crews do." And and I completely understand that. And she's never had anybody back since, nor wanted them back. So.
+I see. I haven't seen any indication that she's tried to profit in any way. Certainly hasn't written a book. She hasn't been on any other radio shows. She did, I guess, contact this one TV crew, which came out, and then she kind of told them, "Look, you're never going to see this creature because you're setting up all kinds of lights. You know what TV crews do." And I completely understand that. And she's never had anybody back since, nor wanted them back. So.
 
 [01:33:04] Caller 7 (Max):  
 Sure. Well, it's a great story for sure. You know, these things are happening all over the world. I'm up here in the Pacific Northwest. Most of, sadly, the habitat up here has burned up in the last couple of weeks. But keep your ear to the ground, Art. I'll let you get back to your show. Thank you very much.
@@ -1181,7 +1181,7 @@ I mean, we yeah, we. I mean, we don't know anything about these beings or creatu
 All right. Well, let me ask you this: you've been listening to her now, what for an hour and a half, something like that, a couple hours. You know, is it something you're buying into, or do you think she's got some reason to be hoaxing this, or what do you feel?
 
 [01:35:08] Caller 8 (Tom):  
-No, I absolutely believe her. I think she sounds extremely convincing. She she definitely believes what she's talking about, you know, whatever it is she's experiencing. I don't know if she knows for sure, you know, the definite if it's a bigfoot or not. I mean, it sounds like it could be, but I'm I definitely believe that she believes that this is happening. And to be honest with you, out of all the bigfoot things I've heard on these shows, she sounds more convincing than some of the professionals that come on.
+No, I absolutely believe her. I think she sounds extremely convincing. She definitely believes what she's talking about, you know, whatever it is she's experiencing. I don't know if she knows for sure, you know, the definite if it's a bigfoot or not. I mean, it sounds like it could be, but I'm I definitely believe that she believes that this is happening. And to be honest with you, out of all the bigfoot things I've heard on these shows, she sounds more convincing than some of the professionals that come on.
 
 [01:35:41] Art Bell:  
 I've got to agree with you. I really have got to agree with you. I've heard a lot of pros on. This lady is so down to earth. you know, I've I've looked for holes in the story, and if you want to consider the shirt that the thing was wearing, a hole, I guess that would be one.
@@ -1292,7 +1292,7 @@ Hi, I'm doing good.
 Elaine, I'm curious. Have you ever contacted any of the? I know that there are some organizations there in Texas that investigate Bigfoot and similar creatures. Have you considered reaching out to them?
 
 [01:43:55] Elaine:  
-I have, and I was insulted. You know, these people are supposed to be out there, you know, researching and and going out and looking for them. But I was totally insulted and.
+I have, and I was insulted. You know, these people are supposed to be out there, you know, researching and going out and looking for them. But I was totally insulted and.
 
 [01:44:09] Art Bell:  
 In what way?
@@ -1505,7 +1505,7 @@ One question I have is, she keeps referring to the creature as he. I would like 
 I ask the same question, Elaine.
 
 [01:55:45] Elaine:  
-Well, I believe it's a male because of the sound of his voice and and the strength in his voice. And I've heard a female holler, and they have a more high pitched scream. I mean, not scream, but holler to their voice. One night there was one that started at sunset, and directly north they started hollering. It wasn't like this scream that you just heard, but it was more of a oh that kind of thing. And then about you know three miles to the right, maybe a thirty forty degree angle, another one answered it back. And then another one which it screamed, and then about three more miles away, another one answered. So it was almost a complete circle of Bigfoots answering each other at sunset.
+Well, I believe it's a male because of the sound of his voice and the strength in his voice. And I've heard a female holler, and they have a more high pitched scream. I mean, not scream, but holler to their voice. One night there was one that started at sunset, and directly north they started hollering. It wasn't like this scream that you just heard, but it was more of a oh that kind of thing. And then about you know three miles to the right, maybe a thirty forty degree angle, another one answered it back. And then another one which it screamed, and then about three more miles away, another one answered. So it was almost a complete circle of Bigfoots answering each other at sunset.
 
 [01:56:43] Caller 15 (Ray):  
 Okay, I have one more question for you, Elaine. At any time when you've had a close encounter with this creature, have you felt that in any way, shape, or form it has tried to communicate with you either verbally or telepath-telepathically?
@@ -1604,7 +1604,7 @@ KQRP over here in Malakoff, Texas.
 Ah, well, I'll be doggone. Malakoff. Yeah, fellow Texan there.
 
 [02:03:47] Caller 16 (Aaron):  
-But something that I wanted to bring up, you know, there was some mention about these these Bigfoot or whatever they are, possibly knowing when there is an electronic device around. Well, if if you remember right, back when we had CRT televisions, you could hear the 15 kilohertz horizontal output tube in it. You know, there's there's oscillators and there's different kinds of integrated circuits inside devices that put off a you know they oscillate, they put off a signal.
+But something that I wanted to bring up, you know, there was some mention about these Bigfoot or whatever they are, possibly knowing when there is an electronic device around. Well, if if you remember right, back when we had CRT televisions, you could hear the 15 kilohertz horizontal output tube in it. You know, there's there's oscillators and there's different kinds of integrated circuits inside devices that put off a you know they oscillate, they put off a signal.
 
 [02:04:24] Art Bell:  
 That's right.
@@ -1616,7 +1616,7 @@ And could it be that it's above the 20k limit that humans hear, and they're they
 Of course, that could be true, sure.
 
 [02:04:38] Caller 16 (Aaron):  
-And another thing that I want to you know, wish I hadn't have gave my name now, but anyway, I want I want I won't mention the name of the other person that was involved in this. But but back during the 90s, when when I was in high school, me and a friend of mine, we used to go out coon hunting in the in the Trinity River bottom, and we would hear that exact sound that was on her recording. We would hear that sound behind us as we followed our tracking dogs. This one this went on all one all one season when we were hunting
+And another thing that I want to you know, wish I hadn't have gave my name now, but anyway, I want I want I won't mention the name of the other person that was involved in this. But but back during the 90s, when I was in high school, me and a friend of mine, we used to go out coon hunting in the in the Trinity River bottom, and we would hear that exact sound that was on her recording. We would hear that sound behind us as we followed our tracking dogs. This one this went on all one all one season when we were hunting
 
 [02:05:13] Art Bell:  
 Behind us, any direction for me. If I heard that sound, I'd be running the other direction.

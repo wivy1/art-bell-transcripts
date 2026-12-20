@@ -372,7 +372,7 @@ Well, let's say Jade Helm is supposed to end on September 15th, and President. A
 Do you, but do you really think they would tell us if they knew it was going to happen? If they knew it was going to hit, and it was game over, and there was nothing they could do about it, do you really think they would even bother telling us?
 
 [00:23:27] Caller 5 (Ronald):  
-I think they would be forced to when, when basically novice astronomers and civilians start coming out saying, "Hey, we're spotting this in the atmosphere." And
+I think they would be forced to when basically novice astronomers and civilians start coming out saying, "Hey, we're spotting this in the atmosphere." And
 
 [00:23:37] Caller 7 (Michelle):  
 Well, then where are they? We're 15 days away or less. Where are they then? Where are the amateur astronomers and all that stuff saying it?
@@ -384,7 +384,7 @@ There are
 Others than on YouTube. Exactly.
 
 [00:23:47] Caller 5 (Ronald):  
-Where else are we supposed to find them? The news media isn't going to report them because they don't want to assure anything, and the news is controlled by the government corporations. There's 600 billionaires that control all the news. They're not going to let these amateur astronomers come on and start running those kinds of stories, even if we know, and I know, and and whoever else knows is is out there in the streets, even picketing and holding up.
+Where else are we supposed to find them? The news media isn't going to report them because they don't want to assure anything, and the news is controlled by the government corporations. There's 600 billionaires that control all the news. They're not going to let these amateur astronomers come on and start running those kinds of stories, even if we know, and I know, and whoever else knows is is out there in the streets, even picketing and holding up.
 
 [00:24:10] Art Bell:  
 Okay, look, you two are great. Can you both hold on through the break here?
@@ -735,7 +735,7 @@ I always always get facts from you, Art. I mean, this nine twenty three fifteen.
 Yes.
 
 [00:41:33] Caller 8:  
-I mean, let's be honest. It's the odds of us getting hit by anything, and and whether we're talking about an asteroid, whether we're talking about planet Planet X hitting us, whether we're talking about CERN. Which, by the way, if you put nine twenty three fifteen into Google Maps, I've noticed it doesn't take you to CERN anymore.
+I mean, let's be honest. It's the odds of us getting hit by anything, and whether we're talking about an asteroid, whether we're talking about planet Planet X hitting us, whether we're talking about CERN. Which, by the way, if you put nine twenty three fifteen into Google Maps, I've noticed it doesn't take you to CERN anymore.
 
 [00:41:48] Art Bell:  
 Where does it take you now?
@@ -966,7 +966,7 @@ You you need like two manhole covers.
 Probably more like twenty.
 
 [00:49:44] Art Bell:  
-All right. Thank you. Oh, I. You know, you can't imagine. The reason I did this is again because my email is just absolutely peppered with people who say, "Art, it's coming. It's coming. Planet X is bearing down on us. We're all gonna die." And I, I thought we could get these people on the air, but they don't come on. I I admit we did get Ronald, and he's probably in motion by now. On my special line, you're on the air. Hello.
+All right. Thank you. Oh, I. You know, you can't imagine. The reason I did this is again because my email is just absolutely peppered with people who say, "Art, it's coming. It's coming. Planet X is bearing down on us. We're all gonna die." And I, I thought we could get these people on the air, but they don't come on. I admit we did get Ronald, and he's probably in motion by now. On my special line, you're on the air. Hello.
 
 [00:50:19] Caller 12 (Ian):  
 Hello. My name is Ian Joyce.
@@ -1200,7 +1200,7 @@ Well, where he goes with that is that when you take something holy and you desec
 Okay, but why would people of the same sex who get married be desecrating anything because they're actually in love? They want to be married.
 
 [01:01:03] Caller 16 (Johnny):  
-Well, well, I have kind of mixed feelings about it because constitutionally I don't see a problem with it, but from from a biblical perspective, it's just it's totally not what God taught. I mean, it's not marriage supposed to be between man and woman, and
+Well, well, I have kind of mixed feelings about it because constitutionally I don't see a problem with it, but from a biblical perspective, it's just it's totally not what God taught. I mean, it's not marriage supposed to be between man and woman, and
 
 [01:01:19] Art Bell:  
 Okay, so you think we've turned away from all of that, and that is sin, and we are about to be judged somewhere between now and what the twenty eighth,
@@ -1507,7 +1507,7 @@ Me too.
 Yeah, but I mean, I think that I think yeah, the physical evidence around us that is verifiable is pretty scary enough.
 
 [01:18:17] Art Bell:  
-It is, and all these camps they're talking about and everything. I have decided already, by the way, that I'm going to turn myself into Jade Helm. I'm going to be a trustee, and I'm going to be bossing the rest of you around. Remember, I've got my poor atheist in Denver, just languishing on the phone, waiting for one godlike person to come forward and and challenge him. We'll see. let's go here on the phone. Say hi. You're on the air.
+It is, and all these camps they're talking about and everything. I have decided already, by the way, that I'm going to turn myself into Jade Helm. I'm going to be a trustee, and I'm going to be bossing the rest of you around. Remember, I've got my poor atheist in Denver, just languishing on the phone, waiting for one godlike person to come forward and challenge him. We'll see. let's go here on the phone. Say hi. You're on the air.
 
 [01:18:49] Caller 20:  
 Hi, Art. How you doing?
@@ -1549,7 +1549,7 @@ I don't know. I'm waiting for JC Junior to call in or something.
 Yeah, JC. No, he's actually he's my son. No, you know
 
 [01:20:07] Art Bell:  
-I hate to say this, but I think JC may have passed on. Yeah, they're they're making all kinds of excuses for him, I'm connected to him actually on on Facebook, and I keep hearing from Petunia or whatever name is that he's he's off and they're searching for him. But I think he's
+I hate to say this, but I think JC may have passed on. Yeah, they're they're making all kinds of excuses for him, I'm connected to him actually on Facebook, and I keep hearing from Petunia or whatever name is that he's he's off and they're searching for him. But I think he's
 
 [01:20:26] Caller 20:  
 Well. We've got the Sunday school teacher, and that's not me. So I understand,
@@ -2149,7 +2149,7 @@ And one guy was telling me he was like 12 years old, and every spring and summer
 Yes.
 
 [01:40:27] Caller 25 (Rory):  
-So one night he's sleeping, and then he hears crashing and clanging coming from the garbage pails. And he looks up, and he he told me he goes, "I see this big hairy shape." And I said, "Well, what did you do?" He goes, "Well, I thought it was a bear, so I just curled up in a tiny ball and just said, ' You'll go away.'" Well, then after a few minutes, he heard this grunting sound, and he said it wasn't a bear; it sounded more human-like. Close, probably close enough.
+So one night he's sleeping, and then he hears crashing and clanging coming from the garbage pails. And he looks up, and he told me he goes, "I see this big hairy shape." And I said, "Well, what did you do?" He goes, "Well, I thought it was a bear, so I just curled up in a tiny ball and just said, ' You'll go away.'" Well, then after a few minutes, he heard this grunting sound, and he said it wasn't a bear; it sounded more human-like. Close, probably close enough.
 
 [01:41:05] Art Bell:  
 Okay.
@@ -2707,7 +2707,7 @@ Huh. But but the big bunch of bones that would be a Tyrannosaurus rex, for examp
 Well, we know actually. If if you look back at the records of archaeologists and paleontologists, that many of the dinosaur species that are still popularly portrayed in you know like the Jurassic Park movies, they actually never existed. They were just concocted.
 
 [02:14:08] Art Bell:  
-Okay. I guess you can believe that, and and that supports your belief in God. In what way?
+Okay. I guess you can believe that, and that supports your belief in God. In what way?
 
 [02:14:16] Caller 32:  
 It supports my belief that on both sides of the fence, the religious and the atheistic, there are many concoctions, many smoke and mirrors, if you will, and we don't have an accurate depiction of what's actually going on.
@@ -2743,7 +2743,7 @@ A little bit. I know what archons are. Yes.
 Now I would be very interested, maybe in the future, of you having an archonic guest on. It's a very interesting subject that ties into both of these topics, actually.
 
 [02:15:40] Art Bell:  
-Okay, I'll search somebody out. Sure, you know the first four days of the week we devote to guests. Some of them, and and by the way, this is what I do on my program, and what I've always done, and that is sort of go between what some people would call crazy or wild and science, and then something else that's a little crazy and wild, and back and forth, and that's what I have always done in all the years that I've been on the air. Let's go to I don't know Danville, Virginia, on the phone. Hello.
+Okay, I'll search somebody out. Sure, you know the first four days of the week we devote to guests. Some of them, and by the way, this is what I do on my program, and what I've always done, and that is sort of go between what some people would call crazy or wild and science, and then something else that's a little crazy and wild, and back and forth, and that's what I have always done in all the years that I've been on the air. Let's go to I don't know Danville, Virginia, on the phone. Hello.
 
 [02:16:14] Caller 33 (John):  
 Hi, Art. This is John in Danville.
