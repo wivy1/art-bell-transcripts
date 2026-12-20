@@ -1838,16 +1838,16 @@ So this is not a result of cheaper, faster, quicker, whatever.
 Well, I don't know whether it is or not, but it certainly isn't what we're capable of doing.
 
 [02:39:17] Richard C. Hoagland:  
-When you look at the quality of this super resolution view, and then you go to the Ames website where the background and the other examples, which by the way, you'll find this gentleman very interesting, the prime example of what the capability of the super resolution technology is capable of producing. Yes. Is a dollar bill. It's the Masonic emblem in the middle of E Pluribus and they've split it in half, and they show you the left half without the technology, and the right half after they stitch together x number of pictures, and there's a stunning eight to one improvement in resolution. So the very hallmark of the group doing this is, if I may say, very
+When you look at the quality of this super resolution view, and then you go to the Ames website where the background and the other examples, which by the way, you'll find this gentleman very interesting, the prime example of what the capability of the super resolution technology is capable of producing. Yes. Is a dollar bill. It's the Masonic emblem in the middle of E Pluribus and they've split it in half, and they show you the left half without the technology, and the right half after they stitch together x number of pictures, and there's a stunning eight to one improvement in resolution. So the very hallmark of the group doing this is, if I may say, very, very Masonic.
 
 [02:40:06] Art Bell:  
-Masonic.
-
-[02:40:06] Richard C. Hoagland:  
 Well, you may say that.
 
+[02:40:06] Richard C. Hoagland:  
+I just did.
+
 [02:40:09] Art Bell:  
-I just did. But I am impressed more with the analysis of the raw data. It's very clear when you look at the color panorama that Ron was talking about. It's quite clear that those very well may be pyramids. They certainly look like pyramids.
+But I am impressed more with the analysis of the raw data. It's very clear when you look at the color panorama that Ron was talking about. It's quite clear that those very well may be pyramids. They certainly look like pyramids.
 
 [02:40:30] Ron Nicks:  
 And yet at first glance, unless you really look, it's just a couple of hills.

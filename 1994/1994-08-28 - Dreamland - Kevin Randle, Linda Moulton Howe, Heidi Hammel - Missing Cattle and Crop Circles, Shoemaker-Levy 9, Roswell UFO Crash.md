@@ -1680,7 +1680,7 @@ Mm-hmm.
 Yeah.
 
 [01:57:17] Art Bell:  
-That that is remarkable.
+That is remarkable.
 
 [01:57:19] Caller 25 (Kim):  
 Yeah, it is. Yeah, I've been trying to.

@@ -2821,7 +2821,7 @@ Later on you should look at it and see if you see the same thing.
 What is it that you - tell the audience what you saw?
 
 [02:24:11] Caller 41:  
-Well, I was looking at to put it on the computer.
+Well, I was looking at it to put it on the computer.
 
 [02:24:15] Art Bell:  
 Yes.

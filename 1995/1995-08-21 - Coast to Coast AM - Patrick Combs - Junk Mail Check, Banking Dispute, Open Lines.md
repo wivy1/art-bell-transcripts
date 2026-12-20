@@ -2182,7 +2182,7 @@ You threw them out, huh?
 No, I didn't say I threw them out. But we already went through the photograph thing with the publisher.
 
 [02:30:25] Caller 25:  
-And for your newsletter?
+For your newsletter?
 
 [02:30:26] Art Bell:  
 No, oh no, no, no, no, for my book.

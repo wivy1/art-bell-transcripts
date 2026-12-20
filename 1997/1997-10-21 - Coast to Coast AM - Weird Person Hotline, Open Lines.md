@@ -1426,7 +1426,7 @@ Yeah, the pharaohs. Yeah.
 Okay, because that's in the Bible too. Now there's Alexandria, Egypt.
 
 [01:27:09] Art Bell:  
-I was there.
+Yeah, I was there.
 
 [01:27:10] Caller 14:  
 Okay, that was named by Alexander the Great. That was built by Alexander the Great during the Greek Empire. Is that correct? Right.
