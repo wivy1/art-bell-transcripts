@@ -808,7 +808,7 @@ The number, if you're interested in one of the items I mentioned, there's really
 Thank you.
 
 [00:56:54] Art Bell:  
-First of all, I guess we gotta know: are all the voices we're going to hear from the same location tonight, or what?
+First of all, I guess we ought to know: are all the voices we're going to hear from the same location tonight, or what?
 
 [00:57:02] Brendan Cook:  
 Three,
@@ -1054,10 +1054,10 @@ That's you know, that's kind of a shock to me.
 Isn't?
 
 [01:06:29] Art Bell:  
-Yeah, it is. I would expect, yes, references to Jesus or I don't know, Muhammad or whatever anybody's belief, wherever it takes them. I just would expect that from the other side, but well,
+Yeah, it is. I would expect, yes, references to Jesus or I don't know, Muhammad or whatever anybody's belief, wherever it takes them. I just would expect that from the other side, but...
 
 [01:06:46] Barbara McBeath:  
-You look at in reality all the people you know. That isn't in their thoughts the majority of the time.
+Well, you look at in reality all the people you know. That isn't in their thoughts the majority of the time.
 
 [01:06:56] Art Bell:  
 No, no, but that would be the top of the line over there on the other side. You would think, you know, if all the religions
@@ -1084,10 +1084,10 @@ Do you think that contributes then to their many times what we perceive as you k
 I believe myself that people that when they pass on and if they don't go to where they should be going and they stay around here and interact with the living I think that they would be very sad.
 
 [01:07:57] Art Bell:  
-Well, they don't though really interact with the living unless you count the work you do, for example, or the Meek work, that kind of thing. There's not that much going on. Well,
+Well, they don't though really interact with the living unless you count the work you do, for example, or the Meek work, that kind of thing. There's not that much going on.
 
 [01:08:06] Barbara McBeath:  
-It depends on you talk to people that are having ghost experiences, and it's a lot.
+Well, it depends on you talk to people that are having ghost experiences, and it's a lot.
 
 [01:08:14] Art Bell:  
 Yeah, there is that kind of interaction, but I mean, for the spirits on the other side, there can't be a great deal of satisfaction, and there should be a lot of frustration in trying to communicate with the living because they, for the most part, can't do it. They can come along and occasionally scare the hell out of us, but that's about it.
@@ -1732,7 +1732,7 @@ Very little additional ambient noise in the background, so it was quite clear.
 Yes, yes, and we were actually in the basement, just walking into one of the rooms there. And you know, if you go back and listen to a lot of the kids' voices that we played, I think to me they sound a lot like that.
 
 [01:38:59] Art Bell:  
-Yeah, the word I use was pushed. You know, sort of if you were going to make up a voice, kind of like you were trying to make up a voice or something. But, very interesting. And this next one, nine, real really looks interesting.
+Yeah, the word I used was pushed. You know, sort of if you were going to make up a voice, kind of like you were trying to make up a voice or something. But, very interesting. And this next one, nine, real really looks interesting.
 
 [01:39:13] Barbara McBeath:  
 Well, this next one it just came out of the blue. There was no other talking before this came in, and the interesting thing is there was a car driving by, and this voice sounds to me like the same voice that Brendan recorded on the previous one.
@@ -2146,7 +2146,7 @@ Okay, you're going to hear Brendan say, "That's scary. I wonder what happened ov
 Okay.
 
 [01:59:17] Brendan Cook (recording):  
-That's eerie. I wonder what happened over there.
+That's scary. I wonder what happened over there.
 
 [01:59:20] Art Bell:  
 Yeah.
@@ -2161,7 +2161,7 @@ Yes, that's correct.
 It sure does, boy. So, the same subject. And what are the odds of that? Here we go.
 
 [01:59:42] Brendan Cook (recording):  
-That's eerie. I wonder what happened over there.
+That's scary. I wonder what happened over there.
 
 [01:59:51] Art Bell:  
 Yeah, that's really weird. Kind of like you caught two parts of the same thought or conversation.
@@ -2752,7 +2752,7 @@ Yes, and it was about an investigative team and the executive assistant being so
 Oh yes.
 
 [02:23:27] Caller 19 (Cat):  
-It's plugged into the outlet. It has the phone line plugged in, but not into the phone line outlet. I went from landline to cell phone. I happen to be washing dishes one night, and this red button is flashing as though I have a message. And I'm like, well, ooh, the hair on the back of my neck stands up, and I go ahead and press the button, and there's really nothing there. And I listen to at least thirty minutes of the tape. There's a really small answering machine tapes. Now I could hear background noises like children, but I'm the gentleman just said a moment ago that it would be better to use a brand new tape. Of course, I'm wondering, could that be just a rollover, or could I put that into another piece of equipment?
+It's plugged into the outlet. It has the phone line plugged in, but not into the phone line outlet. I went from landline to cell phone. I happen to be washing dishes one night, and this red button is flashing as though I have a message. And I'm like, well, ooh, the hair on the back of my neck stands up, and I go ahead and press the button, and there's really nothing there. And I listened to at least thirty minutes of the tape. There's a really small answering machine tapes. Now I could hear background noises like children, but I'm the gentleman just said a moment ago that it would be better to use a brand new tape. Of course, I'm wondering, could that be just a rollover, or could I put that into another piece of equipment?
 
 [02:24:14] Art Bell:  
 Okay, well, it could be. Look, the reason they say use a blank tape is obvious. A lot of times, when an erase head hits a tape, it doesn't completely erase what was on it. So you always you have the obvious risk of having something like that, particularly with a telephone answering machine that's probably been recorded over five million times.
