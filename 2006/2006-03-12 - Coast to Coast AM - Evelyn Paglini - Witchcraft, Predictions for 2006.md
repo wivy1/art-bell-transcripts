@@ -218,7 +218,7 @@ Yeah.
 Is this a motor that runs on nothing?
 
 [00:18:51] Caller 4 (Amos):  
-Yeah, it went on magnetic. I made it half a long time, but now I got the whole thing all, all how you call it, all put in a box and everything waiting to send it, wait to you.
+Yeah, it went on magnetic. I made it half a long time, but now I got the whole thing all, all how you call it, all put in a box and everything waiting to send it away to you.
 
 [00:19:05] Art Bell:  
 All right. The way, okay, sir. Listen very carefully to me. What you're going to have to do is send it to the Premiere Radio Network, and they will get it to me. I'm no longer accepting direct mail here, so you're going to have to send it to Premiere, and I would be, as I've always said, more than happy to examine it if it's a real McCoy.
@@ -425,7 +425,7 @@ It just comes to me. I don't know. I've never had anything quite like this befor
 Well, that's quite a vision, all right. Did you have it once, or is it one of these repeated things?
 
 [00:26:22] Caller 7 (Ellen):  
-No, no. It just - I've never had anything go like this, you know. Especially with a word, you know. And this is not a place that I would ever visit or envision.
+No, no. It just - I've never had anything quite like this, you know. Especially with a word, you know. And this is not a place that I would ever visit or envision.
 
 [00:26:33] Art Bell:  
 Right.
@@ -2630,7 +2630,7 @@ I'm from Oregon. My name is Val.
 Okay.
 
 [02:20:21] Caller 27 (Val):  
-I was calling Evelyn because when I was 11 years old, my grandmother, my mother, my grandmother came to me and said that they had taken her. She was little, little Hispanic lady, and they had taken her to a white witch because she had my aunt, my great aunt, had been having experiences in the house, and I guess the people had been seeing apparitions, and I had been staying with them. My mother and I had been staying with them for the summer, and they came to me saying that she told my grandmother that they needed to cleanse the house because somebody had put a spell on the house, put a curse on them, so they came to me, and I was 11 years old, and asked me to do it because neither one of them could read very well.
+I was calling Evelyn because when I was 11 years old, my grandmother, my mother and my grandmother came to me and said that they had taken her. She was little, little Hispanic lady, and they had taken her to a white witch because she had my aunt, my great aunt, had been having experiences in the house, and I guess the people had been seeing apparitions, and I had been staying with them. My mother and I had been staying with them for the summer, and they came to me saying that she told my grandmother that they needed to cleanse the house because somebody had put a spell on the house, put a curse on them, so they came to me, and I was 11 years old, and asked me to do it because neither one of them could read very well.
 
 [02:21:06] Art Bell:  
 Here we go again, and you did, huh?
