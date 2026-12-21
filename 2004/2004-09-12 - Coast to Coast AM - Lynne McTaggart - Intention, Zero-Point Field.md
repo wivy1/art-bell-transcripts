@@ -202,7 +202,7 @@ Vaguely, and it just is kind of funny that the facilities where they do critical
 Fascinating. Well, one thing's for sure, I wouldn't want to be the one doing criticality experiments, and of course that involves getting radioactive materials. Essentially, I guess, seeing how close together you can get them, and when the reaction begins, you know, it's tickling the tail of the tiger. I think that was how it was put. Right, west of the Rockies, you're on the air. Hello.
 
 [00:19:07] Caller 4:  
-Hey, just kind of concerned about the propaganda you guys are running there on the ONDCP. ONDCP. Yeah, the Office of National Drug Control Policy.
+Hey, Art. Just kind of concerned about the propaganda you guys are running there on the ONDCP. ONDCP. Yeah, the Office of National Drug Control Policy.
 
 [00:19:19] Art Bell:  
 All right, I'll tell you what. I'm going to take a quick break. I'm going to put you on hold, and we'll come back and talk about propaganda. All right? Cool.
@@ -1522,7 +1522,7 @@ Good morning, Art and Lynne. I tell my children that God is like Play-Doh, and t
 It really sounds like it fits, Lynne.
 
 [02:40:17] Lynne McTaggart:  
-Well, yeah. It just-I mean, we're just using different words here. But if we talk about the zero-point field being the absolute, being God, in a sense, we're just talking about what is a instead of us thinking of God as a man with a long beard, maybe He is a giant energy field, and He is the creator through that field of all of us, and that is exactly what we're saying. So as I say, it's not antithetical to religion; it's just providing a different framework, a scientific framework, and showing that this is really the truth.
+Well, yeah. It's just, I mean, we're just using different words here. But if we talk about the zero-point field being the absolute, being God, in a sense, we're just talking about what is a instead of us thinking of God as a man with a long beard, maybe He is a giant energy field, and He is the creator through that field of all of us, and that is exactly what we're saying. So as I say, it's not antithetical to religion; it's just providing a different framework, a scientific framework, and showing that this is really the truth.
 
 [02:40:56] Art Bell:  
 Well, it sounded very similar. East of the Rockies, you're on the air with Lynne McTaggart. Hi, hello.

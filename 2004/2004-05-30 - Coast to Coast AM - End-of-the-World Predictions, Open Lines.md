@@ -1801,7 +1801,7 @@ They feel elevated, knowing that these people are finally getting what they. You
 Same thing, buddy. It's all the same thing. Other people's misery and pain. That you really answered the question properly, and I appreciate it.
 
 [01:34:36] Caller 25 (Mark):  
-Yeah. Anyway, but another thing that went, okay, the thing about the end of the world-I think what the deal is, realistically, if you look at nature, the natural thing is adversity is the fuel for change, and it strengthens. You know, if you challenge your immune system to you know to expose your immune system and temper it, it strengthens. And same thing when you break a bone. When you break a bone, well,
+Yeah. Anyway, but another thing that I want to... okay, the thing about the end of the world-I think what the deal is, realistically, if you look at nature, the natural thing is adversity is the fuel for change, and it strengthens. You know, if you challenge your immune system to you know to expose your immune system and temper it, it strengthens. And same thing when you break a bone. When you break a bone, well,
 
 [01:35:00] Art Bell:  
 Now that's a very controversial concept. I know doctors who say, you know, I took that to my doctor. I said to my doctor, "Doesn't it? When you get colds and flu, it really strengthens you." He said, "Bull." Actually, he said the rest of it too, because he said it's not true. You get a virus, you get a virus, you build immunities to that particular one, doesn't protect you against any others. So, and there's thousands of them out there. He said you're much smarter to just stay the hell away from it.

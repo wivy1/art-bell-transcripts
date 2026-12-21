@@ -360,10 +360,9 @@ Of course, regular wrestling is entertainment. It's a choreographed entertainmen
 So, kind of like Fear Factor. Some ways.
 
 [00:30:59] Joe Rogan:  
-Fear Factor was scripted in sense of we knew what the stunts would be, but as far as the reactions,
+Fear Factor was scripted in the sense of we knew what the stunts would be, but as far as the reactions, yes, exactly.
 
 [00:31:04] Art Bell:  
-Yes, exactly.
 
 All right. Staying or extending from DMT, I understand that you have been. This really interests me, Joe. You experiment with sensory deprivation chambers. True.
 
@@ -694,7 +693,7 @@ I came close. I took the motorcycle safety courses. I was thinking about buying 
 Yeah, I don't blame you a bit. So what does the future hold for you?
 
 [00:46:10] Joe Rogan:  
-Ah, more what I'm doing. I really really enjoyed doing the podcast, and I really enjoyed doing stand up comedy. I really enjoy working for the UFC. I'm very fortunate that I have these things that I enjoy very much. As far as like you know my career, I've just been real lucky to be able to do a lot of fun stuff, and it's led me to be able to talk to you, which is one of the highlights.
+Ah, more what I'm doing. I really enjoy doing the podcast. I really enjoyed doing stand up comedy. I really enjoy working for the UFC. I'm very fortunate that I have these things that I enjoy very much. As far as like you know my career, I've just been real lucky to be able to do a lot of fun stuff, and it's led me to be able to talk to you, which is one of the highlights.
 
 [00:46:32] Art Bell:  
 That's exactly how I feel about what we do. It's fun. I love it, Joe Rogan. Man, thank you. And I, you know what? I may take you up. I may take you up on that offer about the tank.
@@ -907,10 +906,10 @@ How in the world? You said using an atomic clock.
 Sure, you use atomic clocks to measure the speed of a transmission of one a signal to a receiver, and that he did over and over again. So what he's saying is very remarkable because Einstein's saying we don't know what the function in quantum mechanics is that this action at a distance that if you flip this you know particle over on, and it was entangled with another one. Regardless of their distance, they respond instantaneously. And then they did experiments with mothers and baby rabbits, where they connect their nervous system to electrodes, and they read it on an EEG. If you pinprick the baby, the mother responds instantly, not at the speed of light, instantly through this function. So
 
 [01:09:26] Art Bell:  
-Yeah, I might buy that, and that somehow brings us to the consciousness thing.
+Yeah, I might buy that, and that somehow brings us to the consciousness thing, I think.
 
 [01:09:33] David B. Sereda:  
-I think it does, and that's where now Google this, everybody. Google DNA transistors, and you're going to see this happened years ago that the military was developing transistors that interfaced with living tissue because of exactly what I'm talking about. Living tissue has the ability to do this, and you're going to start to see why Colonel Philip Corso said that the Roswell ETs were half living, half technology, half literally solid state technology.
+It does, and that's where now Google this, everybody. Google DNA transistors, and you're going to see this happened years ago that the military was developing transistors that interfaced with living tissue because of exactly what I'm talking about. Living tissue has the ability to do this, and you're going to start to see why Colonel Philip Corso said that the Roswell ETs were half living, half technology, half literally solid state technology.
 
 [01:10:10] Art Bell:  
 You know, I've had a lot of people on recently that have sort of debunked Corso. You're obviously not one of them.
