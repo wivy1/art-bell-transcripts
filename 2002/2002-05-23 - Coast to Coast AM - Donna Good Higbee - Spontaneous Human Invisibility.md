@@ -51,7 +51,7 @@ I'm doing much better tonight, thank you. I actually had consecutive hours of sl
 Oh, that's great for a talk show host, I'm sure.
 
 [00:25:11] Art Bell:  
-It's a good thing, yes. Uh-huh.
+That's a good thing, yes. Uh-huh.
 
 [00:25:13] Caller 1:  
 Yeah, I work late into the night all the time, too, so I know how it feels. I'm privileged to be on your show for the first time. Started listening to you back in the days of Desert Storm, but I- been a long time. I sort of faded out there, and then I recently picked you back up again.
@@ -1304,7 +1304,7 @@ Do you? You know about them?
 Well, I've heard about them. Most of the time, I have to admit, I have to go to bed because I have to get up so darn early.
 
 [02:02:06] Art Bell:  
-All right. Well, you know, I don't want to run through the whole litany, but we were able on several occasions to do all kinds of interesting things, like make rain where there was none. Millions of minds concentrating, and then there was the whole Princeton recent thing with the computers they have and the what are called eggs scattered around the world spitting out random numbers, just computers, and then the mass mind affecting those computers. They're documenting it, Donna, with things like graphs at the butt end of this line of computers, just suddenly going right off the chart into the ozone. I mean, just right incredible experiments, Donna.
+All right. Well, you know, I don't want to run through the whole litany, but we were able on several occasions to do all kinds of interesting things, like make rain where there was none. Millions of minds concentrating, and then there was the whole Princeton recent thing with the computers they have and the what are called eggs scattered around the world spitting out random numbers, just computers, and then the mass mind affecting those computers that are documenting it, Donna, with things like graphs at the butt end of this line of computers, just suddenly going right off the chart into the ozone. I mean, just right incredible experiments, Donna.
 
 [02:02:52] Donna Good Higbee:  
 Yeah, I don't doubt that at all. I don't doubt that at all. If we believe the Montauk story, where they did mind control, you know, Project Montauk, New York, went 1970 to 1983.
@@ -1514,7 +1514,7 @@ I do believe there are those people that can project, as we said earlier. But ag
 Yep.
 
 [02:19:54] Donna Good Higbee:  
-And the people that are contacting me are very upset. If anything, thinking they're going crazy. Their last thing they're doing is willingness to happen or wishing to be invisible. There's a few, you know, like maybe these people at the police department that want to not be there and would like not to be seen. And then it somehow happens. And I think they are causing that. But most of my cases, almost all of them, with the exception of just a few like that, this is happening as my little blurt spontaneously and involuntarily.
+And the people that are contacting me are very upset. If anything, thinking they're going crazy. Their last thing they're doing is willingness to happen or wishing to be invisible. There's a few, you know, like maybe these people at the police department that want to not be there and would like not to be seen. And then it somehow happens. And I think they are causing that. But most of my cases, almost all of them, with the exception of just a few like that, this is happening as my little blurb spontaneously and involuntarily.
 
 [02:20:32] Art Bell:  
 Yeah, but wouldn't that be the case if all of this is true, if I mean if everything we're talking about is true, at least people able to become invisible. If that's really true, then that would be an innate human ability that we have not that obviously we haven't really explored, except for the yogis and you know whoever all that type of person. It would be a great unknown, so it would tend to occur spontaneously and almost without the person. That doesn't mean that people couldn't train themselves to use this if they knew how.
@@ -1568,10 +1568,10 @@ No, you can't do it because
 When they have time, they can call me. I'll gladly give them the information. Yeah, it's not a long story or anything else, but it does clear up a misunderstanding.
 
 [02:23:37] Art Bell:  
-All right. I think I can put you on hold, maybe here at the bottom of the hour, and do that. Okay, any. Go ahead, sir.
+All right, all right. I think I can put you on hold, maybe here at the bottom of the hour, and do that. Okay, any. Go ahead, sir.
 
 [02:23:42] Caller 8 (Richard):  
-Go ahead.
+Go ahead?
 
 [02:23:43] Art Bell:  
 Yeah, go ahead. Is that all you want?

@@ -394,7 +394,7 @@ Okay.
 And see if he's got that. I still have my time machine. No, I have not plugged it in. No, I have not yet tried it. One day I may get up the guts to do it, but that day has not yet arrived.
 
 [00:16:18] Caller 6 (Matthew):  
-All right. I was just interested. Well, thank you.
+All right. That was just interesting. Well, thank you.
 
 [00:16:20] Art Bell:  
 All right. Thank you and good luck. I'll check with Keith on that. I have the machine. It has this incredibly giant electromagnet that plugs into 110 volts, and I'll tell you how close I've been. I've had it all hooked up, ready to plug the plug in the wall. There's always something that stops me. Maybe it's common sense.
@@ -1840,7 +1840,7 @@ Okay, along the Mississippi towards, I can't name, think of the town right now. 
 This was night, you know.
 
 [02:13:10] James McMullen:  
-It's at night.
+Is it night?
 
 [02:13:10] Caller 17 (Eric):  
 So yeah, it was nighttime, and I, you know, I heard deer, like I said, and I've heard other things, but this just, you know, it scared the bejeebies out of me.
