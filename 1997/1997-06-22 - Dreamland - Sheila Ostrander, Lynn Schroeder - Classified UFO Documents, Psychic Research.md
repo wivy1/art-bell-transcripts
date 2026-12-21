@@ -68,10 +68,10 @@ Right.
 Right? And we put in the book of inventors and all that sort of stuff. Very well known there, not so well known over here. This is a method of photography which is where you put your hand or a leaf or something on a metal plate and put high frequency electricity through, and you get an image. What it seems to show is a corona. Many people here would call that an aura around living objects. Okay, any living object probably would show that. Maybe it's just electricity.
 
 [00:03:27] Art Bell:  
-Even leaves and trees and soaps and
+Even leaves and trees and so forth.
 
 [00:03:29] Lynn Schroeder:  
-Ants and all sorts of stuff. And here you have this aura. But the thing is, whatever it is, it changes with the health of the plant. It changes with the emotions of people. Very specific change. This was a medical instrument. It still in the Soviet Union. In fact, I think it was only a couple years ago they said it was second only to X-ray for diagnosis. Diagnosis.
+Trees and ants and all that sort of stuff. And here you have this aura. But the thing is, whatever it is, it changes with the health of the plant. It changes with the emotions of people. Very specific change. This was a medical instrument. It still in the Soviet Union. In fact, I think it was only a couple years ago they said it was second only to X-ray for diagnosis. Diagnosis.
 
 [00:03:51] Art Bell:  
 Quick question: When somebody dies and they do Kirlian photography, what do they see?
