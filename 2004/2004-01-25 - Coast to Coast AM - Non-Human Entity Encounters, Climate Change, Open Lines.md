@@ -2891,10 +2891,10 @@ I agree.
 If we know that switch has been thrown and Europe is about to go into the deep freeze, then it would so disrupt the world that if we didn't do something to lessen it, something of that magnitude or whatever, I'm even happy to hear about that suggestion, then we doom ourselves.
 
 [02:44:31] Caller 40:  
-The other thing that had occurred to me is perhaps we need something on the scale of an animal slash human sperm slash ova bank kind of a thing. A sort of a
+The other thing that had occurred to me is perhaps we need something on the scale of an animal slash human sperm slash ova bank kind of a thing.
 
 [02:44:46] Art Bell:  
-A modern cryogenic Noah's Ark.
+A sort of a modern cryogenic Noah's Ark.
 
 [02:44:49] Caller 40:  
 Wonderful, exactly. Yes. Yes. The other question I had for you, and I must have missed it, where was the Woods Hole announcement made originally? You were talking about mass media response. Was it a journal article of some sort?
