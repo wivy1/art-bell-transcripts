@@ -101,7 +101,7 @@ Oh my God!
 Radio and light. In other words, they are receiving radio astronomy signals that indicate what, Doctor?
 
 [00:14:12] Courtney Brown:  
-The beings in that object are trying to communicate with us. They are trying to wake us up. They are signaling us. They're being very, very gentle with us to let us see them at such a distance, giving us time to eventually just wake up slowly, slowly, slowly. They have been flying ships under our noses for decades now, and we have been immeshed in a in a in a terrible policy of denial and secrecy. And they are trying to say, basically, by this maneuver, by this theatrical maneuver, the time has come, the jig is up. You've got to start being more mature about this, humans on Earth. You know, you can't laugh away an object like this.
+The beings in that object are trying to communicate with us. They are trying to wake us up. They are signaling us. They're being very, very gentle with us to let us see them at such a distance, giving us time to eventually just wake up slowly, slowly, slowly. They have been flying ships under our noses for decades now, and we have been enmeshed in a terrible policy of denial and secrecy. And they are trying to say, basically, by this maneuver, by this theatrical maneuver, the time has come, the jig is up. You've got to start being more mature about this, humans on Earth. You know, you can't laugh away an object like this.
 
 [00:14:58] Art Bell:  
 Oh no, you cannot. Listen, I should tell the audience: many, many, many photographs have been provided by this astronomer at a top ten university that we are now, or at least tonight, not naming. I have in my hand some of those photographs right now of the companion to Hale-Bopp, and we'll be talking with Prudence Calabrese shortly about these. But I've got them in my hand now. The question would be: why are we not posting these tonight on the internet? Why are we not putting them up?
@@ -164,7 +164,7 @@ Good morning. My guest is Professor Courtney Brown from Emory University. He is 
 I'm here, Art.
 
 [00:21:54] Art Bell:  
-People are naturally reacting and saying, "Oh, come on, give us his name." Well, his name will be apparent when he holds a news conference. In all probability, next week he's consulting with his family because he knows what's going to occur is going to be very much like that which occurred to Chuck Shramek, and he's going to take a lot of heat. And frankly, he may take it before his announcement. I'm going to ask you about this, Doctor. There are already rumors on the internet of what university this professor, this tenured professor, what top ten university he is at? And those rumors are already on the internet. And so I would ask you, as press will come to you, professor, and ask you, is it such and such a university? And how do you respond?
+People are naturally reacting and saying, "Oh, come on, give us his name." Well, his name will be apparent when he holds a news conference. In all probability, next week he's consulting with his family because he knows what's going to occur is going to be very much like that which occurred to Chuck Shramek, and he's going to take a lot of heat. And frankly, he may take it before his announcement. I've got to ask you about this, Doctor. There are already rumors on the internet of what university this professor, this tenured professor, what top ten university he is at? And those rumors are already on the internet. And so I would ask you, as press will come to you, professor, and ask you, is it such and such a university? And how do you respond?
 
 [00:22:47] Courtney Brown:  
 Well, I can only say the following: that there is only one Farsight Institute, and that's in Atlanta. And that we have never given the identity of the person, nor the university of that person, because he totally trusted us to keep that information confidential. We have never publicly stated this information, and we have to tell you, we have never publicly stated this information, and we have to tell you that, for those of us here at the Farsight Institute in Atlanta, we and that's where we are. We're not anywhere else. We have to respect that person's the time that that person needs in order to make this decision. All right. And let me say, Art, you know it's actually possible. It's absolutely possible that the person may decide. I don't think the person is going to. The person feels deeply committed, as he has communicated with us, that he must come forward with this. But it is possible that something could happen, and he would say, " This is just not something I want to do. It's just too, too big a thing or something. This is his choice. But that's why we must understand we live in a free will universe. It is his choice. It is his responsibility to make that choice, and we have never stated so. If there are rumors out there on the on the internet, there is no Farsight Institute other than Atlanta, here in Atlanta.
@@ -823,10 +823,10 @@ All right, are there any observed anomalies with Hale-Bopp itself? If you disreg
 Now that's a good question because that that's a a question that's difficult to answer. Now every comet has its own personality, really, and it's in its own little strange quirks in behavior. And Hale-Bopp has certainly had had plenty of those. People have observed different chunks coming off the nucleus. People have observed the the corona shrinking and then growing. Back in areas before the sun would have been working on on it, so so there's been some some strange anomalies there. There have been some reported anomalies as far as the path of Hale-Bopp, which seems to indicate that there it could be under the gravitational influence of some larger object at certain times. But these are this this all this evidence is is still pretty slim with with what's been released.
 
 [01:16:56] Art Bell:  
-Did Hale-Bopp have a corona before it should have? Now comets, I'm not an astronomer, but my understanding is, coronas come from pieces of the comet, literally boiling off as they near the sun. Isn't that that's exactly correct?
+Did Hale-Bopp have a corona before it should have? Now comets, I'm not an astronomer, but my understanding is, coronas come from pieces of the comet, literally boiling off as they near the sun. Isn't that?
 
 [01:17:13] Prudence Calabrese:  
-And the corona was very bright with Hale-Bopp, months before one would expect it to be. So
+That's exactly correct. And the corona was very bright with Hale-Bopp, months before one would expect it to be. So
 
 [01:17:20] Art Bell:  
 Where was the energy coming from to create that corona then?
@@ -1436,11 +1436,8 @@ Yeah, this is Mark from Eugene, Oregon.
 [01:57:18] Art Bell:  
 Hello, Mark.
 
-[01:57:19] Caller 9 (Mark):  
-Hi,
-
 [01:57:19] Prudence Calabrese:  
-Mark.
+Hi, Mark.
 
 [01:57:19] Caller 9 (Mark):  
 I'm kind of excited to be on here, Art. I kind of know you through AOL. I do Planet Earth magazine.
@@ -1572,7 +1569,7 @@ I don't think that I don't think that we have a right to hide this from the publ
 Any doubt in your mind, but that the government is well aware of this object.
 
 [02:13:03] Whitley Strieber:  
-Well, I note that the Hubble Space Telescope hasn't released any pictures of the of the Hale-Bopp in a year, despite they had the fact that they had a number of photographic sessions scheduled in 1996. I think they probably. My guess is they do know something, and However, my guess also is they actually don't know much more than the rest of us know, which is that this is an enormous object. It is somewhat luminous. It appears to be under intelligent control, and we really don't know what it is.
+Well, I note that the Hubble Space Telescope hasn't released any pictures of the of the Hale-Bopp in a year, despite the fact that they had a number of photographic sessions scheduled in 1996. I think they probably. My guess is they do know something, and However, my guess also is they actually don't know much more than the rest of us know, which is that this is an enormous object. It is somewhat luminous. It appears to be under intelligent control, and we really don't know what it is.
 
 [02:13:46] Art Bell:  
 All right. In in the warning that I read at the beginning of the program, at the end I said, "What follows is, to the best of our knowledge, real, not a drama." I just got a fax from Jerry in Sparks, Nevada, and it says, "Art, can you absolutely state that you're not kidding with this topic?" And this really will answer many people out there who are sitting there saying, "Well, come on, are these guys? Is this another War of the Worlds kind of broadcast? Is are they kidding? Is this a hoax?" To the best of your knowledge, Whitley?
@@ -2013,10 +2010,10 @@ I think not on this subject. I don't know that Ed has released the kind of detai
 Whitley, yeah. I was wondering, just on a sort of a human level about all this, you know, on a maybe even a small level, for those of us, if this happens, you know, which it seems like it will, you know, I'm a musician, and for people who are musicians and artists and all this, once this this change or whatever takes place or whatever happens, if we come into contact afterwards, you know, the you know, will music and poetry and art and things like this be of the same importance that they are?
 
 [03:05:07] Art Bell:  
-Oh, what what a very good question.
+Oh, what a very good question.
 
-[03:05:10] Caller 13 (David):  
-Yes, it's a wonderful question.
+[03:05:10] Whitley Strieber:  
+It's a wonderful question.
 
 [03:05:12] Whitley Strieber:  
 Ah. In all honesty, I don't think that anybody knows. We have some bare ideas, some outlines of what it's like after. Let me tell you where before and after are, though, and maybe this will help. Where we are right now is we're flowing inside the stream of time. We are never outside of time. Where they are is their consciousness is outside of time, looking in, and they are trying to draw us out. And it's like pulling a little fish out of the water into the air. It's hard, but it's not impossible. It's not impossible. Miracles can occur. We're all looking for a miracle here, and I suspect that in that context, when you're looking for miracles, inevitably, if you're human, the arts have to play a role in it. So, yeah, I think they're going to be really important.
