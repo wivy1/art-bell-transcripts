@@ -527,7 +527,7 @@ Well, there you have it. So there must have been at least a bit of temptation, p
 Yeah, it was tempting. It would be you know a lifetime job if I was designing hydrogen warheads. But I'd
 
 [00:56:49] Art Bell:  
-Still be doing it now, wouldn't you?
+You'd still be doing it now, wouldn't you?
 
 [00:56:51] Michio Kaku:  
 That's right. I'd still be doing it now. I might even be unemployed. But my point of view was that I'd rather not work on little bangs. I wanted to work on big bangs. I wanted to work on the biggest explosion there was, and that is the creation of the universe itself. I mean, that's real fireworks there.
@@ -692,7 +692,7 @@ Well, retooling is not going to be easy. You know, when Henry Ford and Thomas Ed
 But again, what you're describing is simply a stopgap measure, and that's going to be a hard political argument at best. Now maybe it's the only thing you can argue, but that's what it is, kind of a stopgap, right?
 
 [01:11:58] Michio Kaku:  
-Marketplace will dictate it. You the atmosphere will continue to scare the pants off people, and the marketplace will scare the pants off people at the gas pump. And remember, people don't change because they want to change.
+The marketplace will dictate it. The atmosphere will continue to scare the pants off people, and the marketplace will scare the pants off people at the gas pump. And remember, people don't change because they want to change.
 
 [01:12:11] Art Bell:  
 Yeah,
@@ -1028,7 +1028,7 @@ I think they might come out of curiosity. However, as I said before, we don't kn
 Even our DNA, I think, was involved.
 
 [01:46:37] Michio Kaku:  
-Well, they what they did was they had this disc that was sent in space, triangulating the location of the planet Earth with regards to the distant quasars in outer space, giving pictures of what we look like, giving scenes of the planet Earth. Today, of course, that disc would be considered, you know, barbarically primitive, but it's enough for aliens to get a pretty good sense of who we are, and I think that is premature to advertise our existence.
+Well, they what they did was they had this disc that was sent in space, triangulating the location of the planet Earth with regards to the distant quasars in outer space, giving pictures of what we look like, giving scenes of the planet Earth. Today, of course, that disc would be considered, you know, barbarically primitive, but it's enough for aliens to get a pretty good sense of who we are, and I think that it's premature to advertise our existence.
 
 [01:47:03] Art Bell:  
 Okay, if we received a signal, in all likelihood, I doubt that it would be incidental transmissions. I would imagine it would be an intended transmission, and that's just me saying that. But I would think an intended transmission would have a far better chance of making it here and being deciphered than would just incidental television, microwave, and what have you. Wouldn't you imagine that?
@@ -1502,7 +1502,7 @@ Thank you, Mr. Bell. Sure. Wow, what a privilege to speak with you and Dr. Kaku.
 Right, David Kagan.
 
 [02:30:48] Caller 12 (David Kagan):  
-Oh, Mister Bell, what a good memory! Looks super. Congratulations for Asia.
+Oh, Mister Bell, what a good memory! Look, super congratulations for Asia.
 
 [02:30:54] Art Bell:  
 Thank you. Anyway, your question?
