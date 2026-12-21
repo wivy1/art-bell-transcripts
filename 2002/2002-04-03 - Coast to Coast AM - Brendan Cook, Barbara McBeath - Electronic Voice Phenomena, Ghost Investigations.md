@@ -650,10 +650,10 @@ And it's an exciting thing. It's a new experience every time, and a it's almost 
 Why are graveyards better places to go?
 
 [00:58:41] Barbara McBeath:  
-I believe that any place that's associated with the dead has activity. But for some reason,
+I believe that any place that's associated with the dead has activity.
 
-[00:58:49] Art Bell:  
-My- yes, my concept of consciousness surviving physical death is you know the physical body rots away, worms crawl in, worms crawl out, and the consciousness, as was explained by my distinguished guest last night, continues in a stream just as surely as the light from the stars that we see continues in a stream. An elegant explanation of how it all occurs. I thought, and interaction back this way. Yes, indeed, he said. Certainly would be possible for an organized system. It was quite elegant what he had to say about all of this last night. Quite convincing, but somehow you two, it's worried me a lot that these dead entities, consciousnesses, whatever you want to call them, associate with their old rotting or perhaps even a burned physical body. That part I don't like.
+[00:58:48] Art Bell:  
+But for some reason, my- yes, my concept of consciousness surviving physical death is you know the physical body rots away, worms crawl in, worms crawl out, and the consciousness, as was explained by my distinguished guest last night, continues in a stream just as surely as the light from the stars that we see continues in a stream. An elegant explanation of how it all occurs. I thought, and interaction back this way. Yes, indeed, he said. Certainly would be possible for an organized system. It was quite elegant what he had to say about all of this last night. Quite convincing, but somehow you two, it's worried me a lot that these dead entities, consciousnesses, whatever you want to call them, associate with their old rotting or perhaps even a burned physical body. That part I don't like.
 
 [00:59:52] Brendan Cook:  
 You know, there are some religions, Art, and we've brought this up before. They believe that once you die, for a certain period of time, you stay by your body. They believe that the body might be resurrected, and they're supposed to stay by their body until that happens.
@@ -1502,7 +1502,7 @@ That's so, so totally creepy.
 I agree. Totally, totally creepy. We're going to do this one more time. The lady in the house who's leading the GIS members in this investigation and showing them through the house has made the comment about how the room is always cold, doesn't like it in there, has nightmares, and there's an obvious response.
 
 [01:58:16] EVP recording:  
-This room is always cold, and you just walk in here and it's cold. I don't like this room. Every time I slept in here, I had nightmares. Go to bed. Go to bed. Go to bed.
+This room is always cold. And it's, I mean, just walking here, it is cold. I don't like this room. Every time I slept in here, I had nightmares. Go to bed. Go to bed. Go to bed.
 
 [01:58:36] Barbara McBeath:  
 Did you hear him giggle too in there in the middle of her sentence?

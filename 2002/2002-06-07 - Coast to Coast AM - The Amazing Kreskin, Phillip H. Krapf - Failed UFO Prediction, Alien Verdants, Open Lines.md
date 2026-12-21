@@ -376,10 +376,10 @@ No. They, as a matter of fact, my last book that came out last year, based on my
 I sure did.
 
 [00:32:09] Phillip H. Krapf:  
-For the first time in history, we really have a chance for world peace. These two great armed camps have decided. You know they're not going to, you know, threaten each other and rattle their sabers every day. It was certainly
+For the first time in history, we really have a chance for world peace. These two great armed camps have decided. You know they're not going to, you know, threaten each other and rattle their sabers every day.
 
 [00:32:23] Art Bell:  
-A step for mankind, no question. The wall came down. Yeah, the number of nuclear weapons is being reduced. It looked pretty good.
+It was certainly a step for mankind, no question. The wall came down. Yeah, the number of nuclear weapons is being reduced. It looked pretty good.
 
 [00:32:30] Phillip H. Krapf:  
 Right, and and they really felt that we were if we weren't going to be transformed, we weren't going to go through a transformation. But we certainly probably would be marching to the beat of a different drummer going into the new millennium. And then suddenly, you know, all of a sudden, all these old ethnic and religious hatreds started spilling up again, and and you know, and and they just became. I mean, wars breaking out all over, and killings, and all kinds of stuff going on. The nineties was really very, very violent, and you know, if anything, it looks like we were marching towards the, you know, Armageddon rather than, you know, marching towards peace. You know, rehabilitation.
