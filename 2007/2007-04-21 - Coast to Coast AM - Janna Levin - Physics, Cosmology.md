@@ -867,8 +867,11 @@ Yeah.
 [01:51:01] Art Bell:  
 Now, let's go back and examine that a little bit. What happened to how in the world did you climb into the world that you're now in and not graduate from high school?
 
+[01:51:11] Art Bell:  
+How did that happen?
+
 [01:51:11] Janna Levin:  
-How did that happen? They're going to revoke my degree. Someone's going to listen to the show and revoke my degree.
+They're going to revoke my degree. Someone's going to listen to the show and revoke my degree.
 
 [01:51:15] Art Bell:  
 I doubt that.
