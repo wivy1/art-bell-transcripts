@@ -155,7 +155,7 @@ Okay, so you, the first part you didn't get. It took you how long to say, "Hey, 
 I was getting out of my car at that point. I pulled over.
 
 [00:11:00] Art Bell:  
-How did it occur to you while you were pulling over? I've got a video camera. Let's give it a try.
+Had it occurred to you while you were pulling over? I've got a video camera. Let's give it a try.
 
 [00:11:04] Stan Romanek:  
 Honestly, I was pretty terrified. Well, I was in a state of shock.
@@ -272,10 +272,10 @@ And I got to tell you, Peter Davenport, he was incredible. He was a great, great
 Yeah.
 
 [00:21:43] Stan Romanek:  
-He is. He has been very helpful. He got me hooked up with MUFON with John Schuessler and George Zeiler. George is the director of investigations from MUFON, right? And he's been doing the, you know, the bulk of the investigation. He found out all kinds of interesting, kind of scary stuff.
+He is. He has been very helpful. He got me hooked up with MUFON with John Schuessler and George Zeiler. George is the director of investigations for MUFON, right? And he's been doing the, you know, the bulk of the investigation. He found out all kinds of interesting, kind of scary stuff.
 
 [00:22:06] Art Bell:  
-Well, a lot of what you described, this hopping from one location virtually to another, that's very common, as I'm sure you've now come find out in UFO sightings, very common.
+Well, a lot of what you described, this popping from one location virtually to another, that's very common, as I'm sure you've now come find out in UFO sightings, very common.
 
 [00:22:18] Stan Romanek:  
 Exactly.
