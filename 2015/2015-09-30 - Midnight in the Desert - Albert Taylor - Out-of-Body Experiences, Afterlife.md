@@ -477,7 +477,7 @@ And because you've altered it with interrupting your sleep pattern, it increases
 All right, hold it right there. I love this subject.
 
 [00:47:38] Art Bell:  
-Love that one. Doctor Albert Taylor is my guest. We are discussing OBEs, and I hope some of you have dragged out a piece of paper and are paying attention because he's telling us how to do it. First of all, most importantly, remember. Secondly, you might set the alarm. I know that this just doesn't sound intuitive, but for two in the morning, or three in the morning, or something. When you wake up, drink something, perhaps, but don't eat, and then get into this relaxed state. Do I have it about right?
+OBEs. Doctor Albert Taylor is my guest. We are discussing OBEs, and I hope some of you have dragged out a piece of paper and are paying attention because he's telling us how to do it. First of all, most importantly, remember. Secondly, you might set the alarm. I know that this just doesn't sound intuitive, but for two in the morning, or three in the morning, or something. When you wake up, drink something, perhaps, but don't eat, and then get into this relaxed state. Do I have it about right?
 
 [00:48:08] Albert Taylor:  
 That's it. And no matter if you try to stay awake, you will something's going to happen. You're either going to drift back off into a deep state, which I doubt because of the interrupted time period, and or you're going to hear yourself snoring, or find yourself paralyzed, or you're going to hear this loud rushing wind. I mean, extremely loud.

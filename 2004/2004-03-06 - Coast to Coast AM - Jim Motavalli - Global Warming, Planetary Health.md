@@ -541,7 +541,7 @@ And of course, that is one of the drivers that is affecting what we're talking a
 How quickly is it really happening? And is it? I mean, when you look at the Arctic, that's that's really frightening. I mean, you look at like half the Arctic gone, and you go, "Half the Arctic gone? Yikes!"
 
 [00:52:27] Jim Motavalli:  
-Well, we've we're seeing icebergs the size of Rhode Island floating free, and I think people should realize that we're no longer talking about a long-term effect. It's not comfortably three hundred four hundred years ahead. It's right here now. We're already in the early stages of global warming.
+Well, we've we're seeing icebergs the size of Rhode Island floating free, and I think people should realize that we're no longer talking about a long-term effect. It's not comfortably 300, 400 years ahead. It's right here now. We're already in the early stages of global warming.
 
 [00:52:46] Art Bell:  
 All right, Jim. Here's what I've kind of concluded and said, you know, all my listeners. People will argue that it's a natural cyclical change. That yes, Mother Earth does this every so often, and there's quite a bit of geological evidence to back that up. Then then there's this big fight, Jim, between the people who believe that man's hand has a lot to do with it, and people who believe it's just a natural cycle. To me, it doesn't matter what's to blame or what's driving this. The fact is, it's happening and about to happen, and we need to make adjustments for it if we want to make it through.
@@ -2162,10 +2162,10 @@ Am I on?
 You're on.
 
 [02:51:14] Caller 21:  
-Say hi. I'm calling because of two solutions. One, Jim, get your book to those two major daytime talk show hosts, producers, because Mr. Rush Limbaugh's weakest part of his stuff is the science and environment and so forth. And also Sean Hannity. Also, the Senate committee, George Allen is from Virginia, and some of these other guys, they only will respond really to maybe a major insurance lobbyist, which you said the reinsurance Swiss Re would be concerned. So I kind of think if we could get some of these larger bodies of people to lean on these Senate committees, such as the Environment and Public Works, that we might. John Warner,
+Say hi. I'm calling because of two solutions. One, Jim, get your book to those two major daytime talk show hosts, producers, because Mr. Rush Limbaugh's weakest part of his stuff is the science and environment and so forth. And also Sean Hannity. Also, the Senate committee, George Allen is from Virginia, and some of these other guys, they only will respond really to maybe a major insurance lobbyist, which you said the reinsurance Swiss Re would be concerned. So I kind of think if we could get some of these larger bodies of people to lean on these Senate committees, such as the Environment and Public Works, John Warner's...
 
 [02:52:00] Art Bell:  
-Ma'am, we're we're out of time, so we might get there. What about that, Jim?
+Ma'am, we're out of time, so we might get there. What about that, Jim?
 
 [02:52:03] Jim Motavalli:  
 I think that's very true. I think people should be contacting their legislators, saying they're concerned about global warming, saying they want to see investment in renewable energy technologies, so we can have an alternative to fossil fuels. We don't want to end up fighting World War III over the last remaining oil supplies.

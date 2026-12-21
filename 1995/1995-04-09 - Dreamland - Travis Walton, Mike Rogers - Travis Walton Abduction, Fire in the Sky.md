@@ -461,7 +461,7 @@ Well, there was a little more discussion that went on there, but it takes a long
 [00:20:44] Art Bell:  
 All right, gentlemen. Here's where you get to take a rest. We'll be right back with you, all right?
 
-[00:20:48] Unknown Speaker 1:  
+[00:20:48] Mike Rogers:  
 Yeah.
 
 [00:20:49] Art Bell:  
