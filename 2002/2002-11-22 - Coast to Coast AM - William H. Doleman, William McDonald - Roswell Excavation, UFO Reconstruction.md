@@ -1757,7 +1757,7 @@ So they don't want to stampede us.
 They don't want to panic us. They don't want to stress us. They don't want to drive us into sociological or you know any kind of cultural meltdown because then we're less healthy. Our DNA is less harvestable. There's more diseases, and it's a whole lot more work for them. So they're not going to land on the White House lawn, and they are not going to kidnap the president.
 
 [02:19:25] Art Bell:  
-Yeah, but I'm beginning to feel like a fattening turkey.
+Yeah, but I'm still beginning to feel like I'm beginning to feel like a fattening turkey.
 
 [02:19:31] William McDonald:  
 Any cattle rancher will tell you you don't chase your cows with helicopters or jeeps. You go in with horses.

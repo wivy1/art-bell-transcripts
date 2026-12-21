@@ -1847,7 +1847,7 @@ Yes, but it hasn't. We haven't had enough of it where we can really pin it down.
 All right, doctor. It sure has been a pleasure having you on the air.
 
 [02:56:02] Barry Taff:  
-No, it's been great.
+Oh, it's been great.
 
 [02:56:03] Art Bell:  
 You always it never fails to really get me going. And we will of course have you back again. Your new book, Aliens Above, Ghosts Below, Explorations of the Unknown on the internet, folks. Doctor, thank you so very much.
