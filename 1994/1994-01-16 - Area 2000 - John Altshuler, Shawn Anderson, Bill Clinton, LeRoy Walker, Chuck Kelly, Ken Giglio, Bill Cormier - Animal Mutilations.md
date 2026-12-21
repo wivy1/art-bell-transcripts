@@ -42,7 +42,7 @@ She had heard somewhat of a convoluted tale, but without going into detail, she 
 So she came to you based on not too much more than a myth.
 
 [00:04:55] John Altshuler:  
-Well, she came to me having heard my name and having heard that I was that I had been present.
+Well, she came to me having heard my name and having heard that I had been present.
 
 [00:05:00] Art Bell:  
 Yes,
@@ -56,7 +56,7 @@ But anyway, she was persistent, and one day she turned up in my driveway.
 Oh,
 
 [00:05:58] John Altshuler:  
-And she said, " Look, I'd like to talk for a few minutes, just for a few minutes." And I felt obliged to be at least civil to her and invite her in my home, which I did. And we went down in the solarium in the house and sat down, began to talk, and we talked. I would guess for about three or four hours.
+And she said, " Look, I'd like to talk to you for a few minutes, just for a few minutes." And I felt obliged to be at least civil to her and invite her in my home, which I did. And we went down in the solarium in the house and sat down, began to talk, and we talked. I would guess for about three or four hours.
 
 After a period of time, I felt a little bit more comfortable with her and was, in fact, convinced that Linda would not do anything to publicize anything that would be detrimental to me, to my work, my reputation, and so on. So I felt that I could trust her enough to be relatively candid, not completely so, but relatively so, and relatively open, which I was.
 
@@ -355,7 +355,7 @@ Good.
 So you had a lot of physicians come up to you after your presentation, or in the second portion of it, and talk with you. Did did any of them, or I guess a number of them, you said, admitted similar findings?
 
 [00:39:59] John Altshuler:  
-No, not. They were not involved in the animal death situation. They were simply involved in having expressed their own experiences, interpreting what I had told them about the possibility of UFO involvement, and they just simply talking about their own UFO experience, unrelated to the animal situation completely.
+No. They were not involved in the animal death situation. They were simply involved in having expressed their own experiences, interpreting what I had told them about the possibility of UFO involvement, and they just simply talking about their own UFO experience, unrelated to the animal situation completely.
 
 [00:40:22] Art Bell:  
 Well, let me jump forward a little bit and just ask you this: Have you had any experience with or looked into the human abduction aspect of this.
@@ -417,7 +417,7 @@ Pretty much, yeah.
 Are you getting any help now from other colleagues, or are you still pretty much out there on your own?
 
 [00:47:05] John Altshuler:  
-Are you asking about getting someone? I'm alone at the moment. I know there are a number of veterinarians that seem to be beginning to have a little bit more of an open mind and an interest in investigative work regarding mutilation.
+Are you asking about getting someone? I'm alone at the moment, although there are a number of veterinarians that seem to be beginning to have a little bit more of an open mind and an interest in investigative work regarding mutilation.
 
 [00:47:32] Art Bell:  
 Well, I know this. The Bigelow Foundation, in an effort to get cooperation from veterinarians, has taken certain steps and is implementing a program to try to get better reporting on this, and that, no doubt, is going to help. And of course, the other thing is the time factor from the time something like this is found until until somebody like yourself gets to make an examination.
@@ -541,7 +541,7 @@ But even again, presuming they have the technological means, why is an awfully b
 [00:59:33] John Altshuler:  
 And to me, it the other thing that has been proposed, and I've heard this said, and I haven't said it. This isn't my thought, but I've heard it said time and time again that the government is doing this because there is a reality of UFOs, and because they recognize the reality of it, they are trying to confuse the public by launching unmarked helicopters to raise questions, to try and muddy the waters with information that isn't true.
 
-Now, I feel that if we were, if I were to be asked, and I would tell anybody this feeling, if I were to be asked, well, do you really believe that UFOs exist? My answer to you is very simple.
+Now, I feel that if I were to be asked, and I would tell anybody this feeling, if I were to be asked, well, do you really believe that UFOs exist? My answer to you is very simple.
 
 If you were to take every grain of sand in every beach in the entire world, think of how many grains of sand in one cup. But if you were to take it on every beach in the entire world, that you would not have the number of heavenly bodies in the universe by counting every grain, and I think that to be true.
 

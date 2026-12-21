@@ -1748,7 +1748,7 @@ We were in a car accident, t-boned by a truck. When we were in a small car, he w
 So I think, well, maybe that's a little strange, but then of course I don't go in with him. But the technician, the man comes to the door, calls his name, and says, "Well, you can't have an MRI. I just gave you one." And we argue again that no, we just got here, and he has not had this MRI. Well, the technician didn't know what to do, but at least he didn't leave the scene. He took him in and he had his MRI, and there was some damage, but nothing. You know, we're still around after forty-six years of marriage, so that was the experience, and I've that's always stuck with me.
 
 [02:11:11] Art Bell:  
-Would have been interesting. Would have been interesting to compare the two MRIs.
+Would have been interesting to compare the two MRIs.
 
 [02:11:15] Caller 20:  
 Well, yes, and I don't know what the hospital did. I mean, we just kind of let it go with that. But I I've been thinking about it. It's this happened in two thousand, and I have just been wondering about it ever since, and always wanting to approach you with it.
