@@ -1150,7 +1150,10 @@ I've got Sirius A and B here. Is it long? Do I have time?
 No, it's very short. Very short.
 
 [01:31:51] Art Bell:  
-Very short. All right, it's a sample. Yeah, let's do it. Here it comes. This will be okay. So that's Sirius A and B. Is that correct?
+Very short. All right, it's a sample. Yeah, let's do it. Here it comes. This will be...
+
+[01:32:06] Art Bell:  
+Okay, so that's Sirius A and B. Is that correct?
 
 [01:32:09] David B. Sereda:  
 And B is almost the same frequency of Earth. I mean, Robert Temple brought this up in The Sirius Mystery. It's so close to our frequency because it's such a tiny little star that, in a way, we're already naturally tuned to it, and it makes sense because if you zoomed out in space and you look back at our sun and you look at Sirius A and B and Alpha Centauri, we're like a little constellation. The distance between our stars is very similar to the distance between different Pleiadian suns in that little cluster. So we're so close. Like when you look at how each star is a different size, and that was actually breaking up a little bit. There's a little bit of scratching going on in there, and because they're very powerful frequencies, and but anyway, when you hear them in all their purity, they're with good speakers and everything. They're very very nice tones, but see what it means is that if our brainwaves all match the wavelengths of the nine planets,

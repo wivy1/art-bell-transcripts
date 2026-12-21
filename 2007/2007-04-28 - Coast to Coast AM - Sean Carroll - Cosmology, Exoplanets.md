@@ -1317,7 +1317,7 @@ Sure, why not? There's 100 billion stars in the galaxy. They're all moving aroun
 But probably would rather not.
 
 [02:27:10] Sean Carroll:  
-I would not hope that that would happen. Yeah, that would be a disaster.
+I would not hope that that would happen yet. It would be a disaster.
 
 [02:27:14] Art Bell:  
 Marlin in Flagstaff, Arizona. You're on with Dr. Carroll. Hi.

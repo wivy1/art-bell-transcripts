@@ -1640,7 +1640,7 @@ Morris from Maine.
 Yes, Morris.
 
 [02:16:42] Caller 7 (Morris):  
-Yes, and I have a something quick to say in the question.
+Yes, and I have something quick to say and a question.
 
 [02:16:46] Art Bell:  
 Okay.
