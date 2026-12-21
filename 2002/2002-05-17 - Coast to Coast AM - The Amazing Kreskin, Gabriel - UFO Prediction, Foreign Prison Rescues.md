@@ -80,7 +80,7 @@ You're talking about something the magnitude of the Phoenix Lights.
 Yeah, and yes, and I don't, and I think it will take place. Now, they've asked me just three hours ago, I've been interviewed by people, reporters in Ireland and England, are saying, well, we got the map in front of us. Can you point to them, Jesus? I'm not. Forgive me, I didn't mean to put it that way, but I'm not. I don't have contact with any. Okay, just get it straight.
 
 [00:10:49] Art Bell:  
-It was Nevada, right?
+But I also have to say, it was Nevada, right?
 
 [00:10:52] The Amazing Kreskin:  
 Yeah, it's going to be on the desert in Nevada, outside the suburbs and the outskirts of Las Vegas, and I think that the amount of UFOs, it's not going to be some star shower, you know, misinterpreted as all kinds of lights. I think will only number three or four, but it will be either this, and I said this in March, and there were full stories. Then it'll be in March or June, but I did something further.
