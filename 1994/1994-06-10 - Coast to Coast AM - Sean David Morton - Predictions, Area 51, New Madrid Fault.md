@@ -100,7 +100,7 @@ Where there's where you don't know what's on the other side of the wall. And so 
 Well, I have to say though, the UFO community is slow. It seems to declare something in its own realm to be a fraud. In other words, it almost hangs on to these things in in almost a hope.
 
 [00:12:43] Sean David Morton:  
-Well, we're working on a great fraud case right now for Encounters. There was a videotape that was circulating for a period of time. It was a one hour videotape that was a home movie of what appeared to be an actual alien abduction. And this thing was good. I mean, it was good. You had you had three brothers who were out in the woods who saw a ship, little aliens walking around the outside of the ship. Guys run back into the house. They get guns. They shoot one of these aliens off the roof.
+Well, we're working on a great fraud case right now for Encounters. There was a videotape that was circulating for a period of time. It was a one hour videotape that was a home movie of what appeared to be an actual alien abduction. And this thing was good. I mean, it was good. You had three brothers who were out in the woods who saw a ship, little aliens walking around the outside of the ship. Guys run back into the house. They get guns. They shoot one of these aliens off the roof.
 
 [00:13:13] Art Bell:  
 Really?
@@ -308,7 +308,7 @@ It is it is kind of well, it's kind of weird because I mean I won't mention him 
 Go ahead and name them.
 
 [00:29:16] Sean David Morton:  
-Well, no, because I don't like talking negatively about people on you know on the radio. It's just not my thing. But he did claim originally in his story that he had actually seen physically seen alien beings at the base, and then as he became more famous, he then claimed that he never seen he never saw aliens that he didn't see anything like it, and yet there was a story that he was working on a saucer, and that.
+Well, no, because I don't like talking negatively about people on you know on the radio. It's just not my thing. But he did claim originally in his story that he had actually seen physically seen alien beings at the base, and then as he became more famous, he then claimed that he never saw aliens that he didn't see anything like it, and yet there was a story that he was working on a saucer, and that.
 
 [00:29:39] Art Bell:  
 All right, I don't remember any claims. I think that I know who you're talking about, and I think I've interviewed this individual a number of times. Yes. And I don't recall any claims, Sean, that he ever saw any alien being at all.
@@ -335,7 +335,7 @@ And the complaints from the people were that the ordnance that had actually boun
 Yes,
 
 [00:33:55] Sean David Morton:  
-Supposedly actually took place at Area 51, back in nineteen fifty-five. That that big bowl-shaped valley where the Groom Lake facility was, that a ship physically came down, and that the agreement was that they could pretty much that they could, for long as they provided us with lists of people that were to be abducted, and that the people that abducted that were abducted were not harmed, that their memories were wiped, and that they were put back, pretty much at the exact same place where they found them. Everything would be fine.
+Supposedly actually took place at Area 51, back in nineteen fifty-five. That that big bowl-shaped valley where the Groom Lake facility was, that a ship physically came down, and that the agreement was that they could pretty much that they could, for long as they provided us with lists of people that were to be abducted, and that the people that were abducted were not harmed, that their memories were wiped, and that they were put back, pretty much at the exact same place where they found them. Everything would be fine.
 
 [00:34:24] Art Bell:  
 God, what a story! Do you believe all that?
@@ -353,7 +353,7 @@ Trying to fight its way to consciousness, and now you're seeing, you know, in al
 All right. You mentioned a kind of a genetic memory, and I'm beginning to feel that myself, Sean. That there's some sort of collective memory that human beings have. And lately, Sean, we have been getting prediction after prediction after prediction of disaster and trouble on the way. And a lot of people have the quiet sense, and I'm one of them, that something big is coming. Don't know what, just have a feeling that we're on the edge. And do you have that sense?
 
 [00:36:44] Sean David Morton:  
-Well, absolutely, and it's and it's one of the reasons why, back in 1992, I wrote my book The Millennium Factor because we have we're we're coming to the end of so many cycles, and there's so many things that are pointing to the next 30 years as being possibly the most heroic and yet the most tragic period in the history of mankind.
+Well, absolutely, and it's and it's one of the reasons why, back in 1992, I wrote my book The Millennium Factor because we're coming to the end of so many cycles, and there's so many things that are pointing to the next 30 years as being possibly the most heroic and yet the most tragic period in the history of mankind.
 
 [00:37:01] Art Bell:  
 Sounds interesting. Let's let's hear a little bit of it. In other words, what's coming?
@@ -588,7 +588,7 @@ If Mount Rainier goes, Mount Rainier has the potential of causing a great deal m
 I've been hearing rumors about venting and that sort of thing on on Rainier. Have you heard any of that, John?
 
 [01:01:03] Sean David Morton:  
-Yes, it's vented quite a few times in just the last three to four months. Matter of fact, it's considered the most dangerous volcano in the northern hemisphere by geologists. I don't know how much they're actually going to tell the people. I know that two months ago there was a vent of steam that rose very, very high. There have been a large number of quakes in the in the one and a half to two and a half range. Vance Davis put it very well because it was one of his predictions that a 5.4 quake would occur somewhere in the Seattle area directly before the eruption of Mount Rainier, and I would agree with that particular trigger. Mount Rainier has the potential, if it blows, of literally dumping enough ash and enough soot and enough junk into the atmosphere that it could quite conceivably lower the temperature of the North American continent by almost three degrees.
+Yes, it's vented quite a few times in just the last three to four months. As a matter of fact, it's considered the most dangerous volcano in the northern hemisphere by geologists. I don't know how much they're actually going to tell the people. I know that two months ago there was a vent of steam that rose very, very high. There have been a large number of quakes in the in the one and a half to two and a half range. Vance Davis put it very well because it was one of his predictions that a 5.4 quake would occur somewhere in the Seattle area directly before the eruption of Mount Rainier, and I would agree with that particular trigger. Mount Rainier has the potential, if it blows, of literally dumping enough ash and enough soot and enough junk into the atmosphere that it could quite conceivably lower the temperature of the North American continent by almost three degrees.
 
 [01:01:55] Art Bell:  
 Wow!
