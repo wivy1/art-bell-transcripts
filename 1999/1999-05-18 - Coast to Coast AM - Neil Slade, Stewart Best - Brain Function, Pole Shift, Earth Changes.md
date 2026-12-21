@@ -586,7 +586,13 @@ We'll call that an American tickler.
 It's like a jump start. Yes, an American tickler.
 
 [00:34:39] Art Bell:  
-That's good. That's good. And so once you have done that,
+That's good.
+
+[00:34:41] Neil Slade:  
+That's good.
+
+[00:34:42] Art Bell:  
+And so once you have done that,
 
 [00:34:44] Neil Slade:  
 Once you've done that, then it begins a process, and the more you do this tickling and all the other ways that you can click your amygdala forward, you actually begin to build physically new neuro-connections into the frontal lobes and throughout the frontal lobes.

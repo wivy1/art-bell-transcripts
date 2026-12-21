@@ -674,7 +674,7 @@ And when I decided to go back, I kind of came back into my body. And first thing
 You were in one piece.
 
 [01:37:47] John Hogue:  
-Yeah, I was. I look, and I kept saying, "Well, there's no, no cuts, no bruises, no broken bones." I was very calm and cool when I came back. I felt like I was a time traveler coming back from a million-light-year journey or something. I was so deeply refreshed and calm, and yet surrounded by chaos and destruction, you know.
+Yeah, I looked, and I kept saying, "Well, there's no, no cuts, no bruises, no broken bones." I was very calm and cool when I came back. I felt like I was a time traveler coming back from a million-light-year journey or something. I was so deeply refreshed and calm, and yet surrounded by chaos and destruction, you know.
 
 And I hear this tap, tap, tap, and I look and see this ashen-faced paramedic saying, screaming through the window, "Can you get out?" And I went - Yeah, about like that. You know, I think he was asking me for the -
 
@@ -1071,7 +1071,7 @@ Well, I guess the ultimate judge on that will be time, and then the people of th
 I mean, what I try to do in all radio and TV shows is I try to get tapes and transcribe everything, and actually, what I did in Nostradamus: New Revelations is is be a little critical of some of my prophetic interpretations from the first Nostradamus book, as using myself as the guinea pig, if you will.
 
 [02:35:29] Art Bell:  
-Oh, I was going to ask. I was going to ask, John, are- are some- is some portion of your wall devoted to your own interpretations?
+I was going to ask, John, is some portion of your wall devoted to your own interpretations?
 
 [02:35:36] John Hogue:  
 Oh, it's unavoidable. It's unavoidable if one has a mind that is conditioned in one particular corner of the world to see things in a certain way. There's no doubt that I will taint it, the prophecy. The difference that I propose to your listeners is that my study and practice of meditation probably makes me better able to take a step back from my own prophetic biases and examine them as well as the interpretation.
@@ -1341,7 +1341,7 @@ Oh, okay. What is your question? Yes. What is your question?
 Thanks. I have a couple of things, John. Were you aware of that quatrain that they put in one of those yellow rag sheets about O.J.?
 
 [03:06:22] John Hogue:  
-Yes. I'm trying to get a copy of it. I don't hold. I don't think it holds much weight.
+Yes. I'm trying to get a copy of it. I don't think it holds much weight.
 
 [03:06:27] Caller 11 (Sunshine):  
 I just I wondered if.
