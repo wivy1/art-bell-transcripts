@@ -1774,16 +1774,10 @@ Yes, sir.
 Yes, sir. I wanted to talk about that guy who just called a little while ago. He said about he was talking about an old guy in Florida.
 
 [01:39:59] Art Bell:  
-Yes.
-
-[01:39:59] Caller 14:  
-Who? Built a structure
-
-[01:40:03] Art Bell:  
-With stones and nobody can figure
+Yes. Who built a structure with stones and nobody can figure out how he did it?
 
 [01:40:04] Caller 14:  
-Out how he did it. Out of coral. Yeah, I saw that on In Search of. I don't remember the name either, but I remember it was it was pretty remarkable looking. And the guy was they said he was about 105 pounds. He's a very frail old man and
+Out of coral. Yeah, I saw that on In Search of. I don't remember the name either, but I remember it was it was pretty remarkable looking. And the guy was they said he was about 105 pounds. He's a very frail old man and
 
 [01:40:18] Art Bell:  
 Right
@@ -2029,7 +2023,13 @@ Oh, I see.
 I was wondering if you do any of those.
 
 [01:51:58] Caller 17:  
-Huh. I have not yet. No.
+Huh.
+
+[01:51:58] Art Bell:  
+I have not yet.
+
+[01:52:00] Caller 17:  
+No.
 
 [01:52:00] Art Bell:  
 I have not yet. I'm sitting on a lot of things that I could be doing, and I am not doing. Thank you. I'll tell you. I've heard in the last two days, I've heard from CBS that wants to do a story. I got a call from CBS, matter of fact, today. Strange Universe, Hard Copy. Two other major networks that I can't mention. I have heard from more networks lately. I've heard from everybody but Peter Jennings. I haven't heard from ABC. Let me put it this way: I've heard from every major network save ABC. All of them want to do something or another, and I am just-I have just not been. You know me in television. I-I don't like TV, and these TV folks can't understand that. They just don't understand it, and and I-I know how they feel. I mean, it is their medium and their baby, but I have always felt-I really have always felt-and I really still do-and you know-they really try to tempt you. I mean, we're talking money here. They try to tempt you into doing television, and I don't think it's a good idea. And of course, I've been invited to a million of the UFO conferences, and I could be jetting all across the country all the time, and I haven't done that either. So I try to stay focused on what I'm doing here. And I have this feeling that if I go and try to do, you know, it's the Peter Principle that people will eventually rise to a level of incompetency or to a job for which they are not competent. And I like doing what I do here, and so I'm hesitant to go out and do other things. Maybe I'll someday get over that. I don't know, or maybe not. Wildcard line, you're on the air. Hello.

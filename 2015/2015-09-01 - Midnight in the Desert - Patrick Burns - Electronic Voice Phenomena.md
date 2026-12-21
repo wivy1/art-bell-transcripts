@@ -1171,7 +1171,7 @@ Her name comes through. She was present with me on this tour this evening, and y
 [01:29:33] Patrick Burns (recording):  
 We're on the south side of 432 Abercorn.
 
-[01:29:38] Unknown Speaker 3 (recording):  
+[01:29:38] Unknown Speaker 5 (recording):  
 Marley. Marley. Marley. Marley.
 
 [01:29:44] Patrick Burns:  
@@ -1198,7 +1198,7 @@ Yeah, she's listening in on the show on the stream in the other room. I'm sure w
 [01:30:12] Patrick Burns:  
 I just tried to amplify it a little bit. Let's see if this make helps any.
 
-[01:30:18] Unknown Speaker 3 (recording):  
+[01:30:18] Unknown Speaker 5 (recording):  
 Marley. Marley. Marley.
 
 [01:30:25] Art Bell:  

@@ -1068,7 +1068,13 @@ But what you know the context of it, we have no clue. We don't know.
 Also, you would have to. Well, you don't know, but you would have to wonder. "Put that thing in his eyes," on the other side. Well, we don't know what's on the other side. We don't know if we have eyes, do we?
 
 [01:27:00] Brendan Cook:  
-Yeah, well, that's the again more questions. That's one of the voices that we had got. I think honestly, out of all the voices we've recorded, one of the most disturbing that we ever recorded was a voice that said "plastic eyes." In the mausoleum. In the mausoleum, exactly. And it was again it was a contemporary information thing. In other words, it was a voice that we had no idea what that meant until we asked somebody and found out. And you know, this voice says "plastic eyes," and then we go to the mortician and ask, you know, does "plastic eyes" mean anything to you? He's like, "Yeah, well, we put plastic eyes in the bodies." I mean, something we would never have known.
+Yeah, well, that's the problem. Again, more questions than answers. That's one of the voices that we had got. I think honestly, out of all the voices we've recorded, one of the most disturbing that we ever recorded was a voice that said "plastic eyes."
+
+[01:27:20] Jimmy Chunga:  
+In the mausoleum. In the mausoleum.
+
+[01:27:22] Brendan Cook:  
+Exactly. And it was again it was a contemporary information thing. In other words, it was a voice that we had no idea what that meant until we asked somebody and found out. And you know, this voice says "plastic eyes," and then we go to the mortician and ask, you know, does "plastic eyes" mean anything to you? He's like, "Yeah, well, we put plastic eyes in the bodies." I mean, something we would never have known.
 
 [01:27:50] Art Bell:  
 I didn't even know that. Is that standard practice?
@@ -2115,7 +2121,7 @@ You know, we have theories. People have theories. I try not to have. I try not t
 All right, number sixteen.
 
 [02:25:31] Jimmy Chunga:  
-Takes us back to This Is the Place State Park. Now again, you must remember this is a, it's a Mormon run and funded state park. We used to go there quite frequently. We don't go there anymore because Brendan went on national TV and said there was something demonic in there. So we haven't been back. Imagine that. But we did get an awful lot of activity while we were there. This is Brendan saying, "I'm going to walk down and try and find Brian, who was a GIS member." Says, "I'm going to walk down and try and find Brian. Let me look here. Timestamp is 8:23. So at 8:23, I am now leaving." So it's kind of a long, you know, a long sentence from Brendan.
+This takes us back to This Is the Place State Park. Now again, you must remember this is a, it's a Mormon run and funded state park. We used to go there quite frequently. We don't go there anymore because Brendan went on national TV and said there was something demonic in there. So we haven't been back. Imagine that. But we did get an awful lot of activity while we were there. This is Brendan saying, "I'm going to walk down and try and find Brian, who was a GIS member." Says, "I'm going to walk down and try and find Brian. Let me look here. Timestamp is 8:23. So at 8:23, I am now leaving." So it's kind of a long, you know, a long sentence from Brendan.
 
 [02:26:16] Brendan Cook:  
 This is me tagging. We talked earlier about tagging audio and things like that.
@@ -2508,7 +2514,10 @@ Well, you don't.
 At this point, you don't even have to get a recorder. I mean, use your smartphone. Yeah.
 
 [02:52:55] Art Bell:  
-Okay. And even use your smartphone. I don't care. Although you probably need more volume to listen. Well, I guess with headphones it would be. Yeah, headphones.
+Okay. And even use your smartphone. I don't care. Although you probably need more volume to listen. Well, I guess with headphones it would be.
+
+[02:53:02] Jimmy Chunga:  
+Yeah, headphones.
 
 [02:53:02] Caller 1 (Eddie):  
 Yeah, yeah. That's how I've been listening to him, Art, and with the fidelity through Sirius. I mean, it's really uncanny how much you can pick up, especially the first three that you did. It sounded like the EVP, the voice wasn't even taking on the reverb characteristics of the room at all. It sounded like they were in like a dark chamber, and you know the investigator's voice sounded like it was in like a plate or a hall in you know a much smaller room. Which I thought, well, how can that be? And then the later ones, you know, the last 15 or so, you did the voice, the reverberation sounded almost exact to-
