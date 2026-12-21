@@ -2102,7 +2102,7 @@ Hi. How you doing, Art?
 Okay.
 
 [02:04:52] Caller 15:  
-About the whole mid to early '80s, excuse me. I was logging up here in Northern California.
+About the mid to early '90s, excuse me. I was logging up here in Northern California.
 
 [02:05:01] Art Bell:  
 Oh, you mean back in the days when you could actually log in California?

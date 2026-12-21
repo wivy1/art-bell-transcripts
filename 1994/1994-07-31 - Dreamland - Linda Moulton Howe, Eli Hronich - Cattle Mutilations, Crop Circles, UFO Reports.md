@@ -587,7 +587,7 @@ Yes, I just want to talk about if you hear about the SETI program.
 SETI. Yeah. Oh yes, we are. What about it, sir?
 
 [01:03:48] Caller 4:  
-Well, right here in San Diego, we have a channel 109 with a NASA program. You know, show like a learning channel. And one of the speaker in our SETI program spoke about that. They finally had a communication from an intelligent being.
+Well, right here in San Diego, we have a channel 29 with a NASA program. You know, show like a learning channel. And one of the speaker in our SETI program spoke about that. They finally had a communication from an intelligent being.
 
 [01:04:10] Art Bell:  
 Oh, yes, Linda. There were a number of reports that the SETI program has yielded some number. I don't know about a confirmed intelligence, but that they have apparently some signals that they consider not at all to be random. Had you heard anything about that?

@@ -1085,7 +1085,7 @@ A little.
 Mr. Crème, these masters of wisdom, some of them are walking the earth now?
 
 [01:34:55] Benjamin Crème:  
-Yes, indeed, there are forty masters in some of the major cities of the world, and plus Maitreya. There's a master here in New York since 1975, one in London since 1975. Apart from Maitreya, one in Geneva, one in Darjeeling, and one in Tokyo, one in Rome. The one in Rome is the Master Jesus, who has been living there for more than seven years now, and is in charge of all the Christian churches. And one in Moscow. There's one near Los Angeles, one in Cairo, and various places around the world. Eventually, there will be about forty masters plus Maitreya.
+Yes, indeed, there are 14 masters in some of the major cities of the world, and plus Maitreya. There's a master here in New York since 1975, one in London since 1975. Apart from Maitreya, one in Geneva, one in Darjeeling, and one in Tokyo, one in Rome. The one in Rome is the Master Jesus, who has been living there for more than seven years now, and is in charge of all the Christian churches. And one in Moscow. There's one near Los Angeles, one in Cairo, and various places around the world. Eventually, there will be about forty masters plus Maitreya.
 
 [01:35:40] Caller 7:  
 The one in New York is that Howard Stern?

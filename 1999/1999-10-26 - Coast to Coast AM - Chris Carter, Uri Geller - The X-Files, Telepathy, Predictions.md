@@ -922,7 +922,7 @@ Wow. That's amazing. But you know, Art. Let me ask you this. By the way, what's 
 I'm Robert. And Uri, I am so happy to speak with you because I read your book, and this was my story with no space between the two words.
 
 [01:25:42] Uri Geller:  
-Yeah, this is a long time ago. Twenty years ago, that was my first book. But tell me, Robert, when this watch started ticking, were you amazed, or what? What was your reaction?
+Yeah, this is a long time ago. 28 years ago, that was my first book. But tell me, Robert, when this watch started ticking, were you amazed, or what? What was your reaction?
 
 [01:25:53] Caller 1 (Robert):  
 I was totally amazed because I've done so many things to try to make it work and everything.

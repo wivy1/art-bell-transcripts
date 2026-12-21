@@ -583,10 +583,10 @@ If you stood in that formation, you would not know what it is from the ground. Y
 Can you guess for me at about what altitude the airplane took the photograph we've got up on the website right now? This current one, this new one. What altitude would yield this image?
 
 [01:14:11] Doug Ruby:  
-Anywhere from four to 500 feet.
+Anywhere from 400 to 500 feet.
 
 [01:14:14] Art Bell:  
-Four to 500. So you've got to be pretty low.
+400 to 500. So you've got to be pretty low.
 
 [01:14:17] Doug Ruby:  
 Yeah, you're pretty low.
