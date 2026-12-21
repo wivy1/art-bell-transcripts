@@ -232,10 +232,10 @@ I can't.
 Okay, that that's a toll. That's a toll. I
 
 [00:25:55] Art Bell:  
-Can't speak
+I can't speak for the Pope.
 
 [00:25:55] Caller 3:  
-For the Pope. No, no, no, no. I'm talking about science. If we're talking about science, you didn't make a big point of that in reference to Hoagland. What? Who had the man on who you extolled more than anybody else in your in your lifetime?
+No, no, no, no. I'm talking about science. If we're talking about science, you didn't make a big point of that. In reference to Hoagland, you had the man on who you extolled more than anybody else in your in your lifetime?
 
 [00:26:09] Art Bell:  
 No, I don't.
@@ -868,7 +868,7 @@ Well, it would certainly do us quickly, wouldn't it? The dinosaurs, we think, we
 Oh, weird. I guess it's at a different time than mine.
 
 [00:54:00] Art Bell:  
-It's not. There's just a little bit of delay. Turn your radio off.
+No, it's not. There's just a little bit of delay. Turn your radio off.
 
 [00:54:03] Caller 14:  
 Oh, it's off now.
@@ -1254,11 +1254,8 @@ Hi Art. I wanted to ask you a question. We've heard, I believe it was Reagan who
 [01:16:22] Art Bell:  
 No.
 
-[01:16:23] Caller 20 (Jerry):  
-The
-
 [01:16:24] Art Bell:  
-Answer is clearly no. But but you know what? I am afraid that no matter which man becomes president, it's not like it's a big mystery, actually. But no matter which one would become president, in four more years, we would asking that same question would yield the same answer.
+The answer is clearly no. But but you know what? I am afraid that no matter which man becomes president, it's not like it's a big mystery, actually. But no matter which one would become president, in four more years, asking that same question would yield the same answer.
 
 [01:16:40] Caller 20 (Jerry):  
 Yeah.
