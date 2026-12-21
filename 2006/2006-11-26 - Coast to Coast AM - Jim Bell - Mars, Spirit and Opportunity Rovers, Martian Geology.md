@@ -470,9 +470,9 @@ Right. Or drive one over the lip of a crater, or down a steep mountain slope, an
 How far from the point of landing have they traveled? What is the furthest trip one of them has taken from its initial point of landing?
 
 [00:49:01] Jim Bell:  
-Yeah, they well put in context the numbers. I'll tell you that we were hoping we could take either rover five or six hundred meters. You know, maybe up to a half a mile. That would have been incredibly successful. And Spirit, the Spirit rover, the first one that landed, has gone more than sixty-eight hundred meters, or nearly four miles of driving across the landing site.
+Yeah, they well put it in context the numbers. I'll tell you that we were hoping we could take either rover five or six hundred meters. You know, maybe up to a half a mile. That would have been incredibly successful. And Spirit, the Spirit rover, the first one that landed, has gone more than sixty-eight hundred meters, or nearly four miles of driving across the landing site.
 
-And the Opportunity rover is just past 9,500 meters, or you know, more than six miles now, on the surface, and so, in that aspect of it, they've surpassed our wildest hopes as well.
+And the Opportunity rover has just passed 9,500 meters, or you know, more than six miles now, on the surface, and so, in that aspect of it, they've surpassed our wildest hopes as well.
 
 [00:49:42] Art Bell:  
 What have we learned, Professor, that we did not know before the missions?
@@ -1190,7 +1190,7 @@ Okay. Yeah. Yeah.
 I guess the conservative estimate there is about 10,000, and maybe the more liberal estimate is maybe something like 100,000. But now my question is this: regarding SETI, what I guess what I don't understand fully is if we have so many different dishes that are searching for any type of electromagnetic transmission, and I know that you know you need to pinpoint a certain location in space. I know that you need to go through a long range or many, many, many different very specific frequencies. I'm familiar with what I believe is the 21cm hole that exists in our atmosphere, which could be a limitation for dishes on Earth. But I guess I don't understand why, if we assume technology is going to evolve to some degree as it has on Earth, whereby a technological civilization would be employing some form of electromagnetic usage, why it is so difficult for us to actually find something there?
 
 [02:26:46] Jim Bell:  
-Well, Tim, Tim, I think you've hit the nail on the head earlier because the sky is big. There's a lot of stars. There's an enormous number of frequencies to search. And the other part that you didn't mention is that there's very few telescopes actually searching on the Earth. This is not something that the government is supporting; it's privately funded. It's a few small organizations that are trying to do this you know incredibly big job without a lot of public government support. So I think that just those things alone could be the reason why we haven't heard anything. Of course, another reason is that there's nobody out there. But you know those things alone could explain it.
+Well, Tim, Tim, I think you've hit the nail on the head earlier because the sky is big. There's a lot of stars. There's an enormous number of frequencies to search. And the other part that you didn't mention is that there's very few telescopes actually searching on the Earth. This is not something that the government is supporting; it's privately funded. It's a few small organizations that are trying to do this, this, you know, incredibly big job without a lot of public government support. So I think that just those things alone could be the reason why we haven't heard anything. Of course, another reason is that there's nobody out there. But you know those things alone could explain it.
 
 [02:27:29] Art Bell:  
 That's a possibility, Professor. Thank God he's still on the job. I assume, as I am, you're sitting right next to a computer.
@@ -1331,7 +1331,7 @@ Oh my gosh, that would be spectacular, absolutely. And your second question abou
 All right, from Omaha, Nebraska, here's Steve. Hi, Steve. You're on with Professor Bell.
 
 [02:36:13] Caller 14 (Steve):  
-Oh, hey, Art Bell. Really great to talk to you. I mean, your show is fantastic. Is the, I mean, I've seen like probably, four different like UFOs and different type objects. One's like a classic saucer, and then I saw like a big, huge, like maybe two mile long rectangle, rectangular ship. I guess you could say.
+Oh, hey, Art Bell. It's really great to talk to you. I mean, your show is fantastic. Is the, I mean, I've seen like probably, four different like UFOs and different type objects. One's like a classic saucer, and then I saw like a big, huge, like maybe two mile long rectangle, rectangular ship. I guess you could say.
 
 [02:36:45] Art Bell:  
 And your question for the professor is
