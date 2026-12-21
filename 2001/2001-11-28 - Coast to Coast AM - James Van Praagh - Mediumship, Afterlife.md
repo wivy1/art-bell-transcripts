@@ -38,7 +38,7 @@ Yeah, can't believe I got through. First time ever tried.
 See?
 
 [00:11:38] Caller 1:  
-Yeah, I've been listening to you for about eight months. My cousin put me on the.
+Yeah, I've been listening to you for about eight months. My cousin put me onto you.
 
 [00:11:42] Art Bell:  
 Wait a minute, it's coming to me. It's coming to me. Something's coming to me. Ah? Oh, you're north, right? Oh oh, you're in Canada.
@@ -1007,7 +1007,7 @@ Yes, and part of the reason, as I said earlier, that man came from New York, who
 Sure, sure. Most people, and I'm at the head of the pack, really want to know about the nature of the other side, Mike in Bedford, Indiana writes or blasts to me on the computer screen. Would you please ask James what happens when an evil person dies? Does the evil go with the spirit? Does the spirit go to a different place? Is there really a hell?
 
 [01:01:05] James Van Praagh:  
-Good question. And I need to send it out with this. They have to have the realization and that their conception of heaven and hell is not linear. It is not. They say black and white. It isn't. Okay, here's a place over there, the third floor. We go here in the first floor. It isn't that way at all. It is what you create. It is what you bring with you. How you lived your life in this earth. Everything is energy, first of all. Every thought is real. Thoughts are real things. It's energy. You can't see the thought floating in space, just like you can't see radio waves or television waves or cellular waves or microwaves, but they exist on another level. So what you're doing in your lifetime is you're creating, if you will, an atmosphere around you. There are many dimensions. We're in a three-dimensional world, and what happens is once your spirit leaves the physical body, you will go to where you are attracted to. Like attracts like. There's an affinity property, and you will go to that, if you will, that energy level which you have created, which you are naturally going to, based upon your thoughts, your words, your deeds.
+Good question. And I need to send it out with this. They have to have the realization and that their conception of heaven and hell is not linear. It is not, as I say, black and white. It isn't. Okay, here's a place over there, the third floor. We go here in the first floor. It isn't that way at all. It is what you create. It is what you bring with you. How you lived your life in this earth. Everything is energy, first of all. Every thought is real. Thoughts are real things. It's energy. You can't see the thought floating in space, just like you can't see radio waves or television waves or cellular waves or microwaves, but they exist on another level. So what you're doing in your lifetime is you're creating, if you will, an atmosphere around you. There are many dimensions. We're in a three-dimensional world, and what happens is once your spirit leaves the physical body, you will go to where you are attracted to. Like attracts like. There's an affinity property, and you will go to that, if you will, that energy level which you have created, which you are naturally going to, based upon your thoughts, your words, your deeds.
 
 [01:02:09] Art Bell:  
 To make the question clear and easy, where does a unrepentant axe murderer go?

@@ -110,7 +110,7 @@ You were there. Were you there at that point as a reporter?
 Yes.
 
 [00:19:29] Art Bell:  
-And you saw, you saw file marked werewolf.
+And you saw a file marked "werewolf"?
 
 [00:19:33] Linda S. Godfrey:  
 He pulled it out. Yes, he had it marked werewolf, and inside were the contact information and notes that he'd been taking from people that were calling him and saying, "I saw this thing out on Bray Road, or nearby it. I don't know what it was, but you know, and it was doing various things. One woman saw it kind of squatting, kneeling by the side of the road, holding some kind of maggoty roadkill, like maybe a dead raccoon. She thought, in its upturned palms, which is not the way that you see canines sitting and eating things, and it was huge.
