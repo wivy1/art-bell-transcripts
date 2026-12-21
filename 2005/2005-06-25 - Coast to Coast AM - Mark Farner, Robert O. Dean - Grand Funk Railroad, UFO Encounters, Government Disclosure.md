@@ -587,10 +587,10 @@ Wow. Well, I didn't expect this much. Do me a favor, if you ever have the opport
 Yeah.
 
 [00:37:39] Art Bell:  
-Okay.
+Okay. In the meantime...
 
 [00:37:39] Mark Farner:  
-In the meantime, you know, I definitely - because I think, you know, people are - there's enough fear out there. You know, we don't need more fear. We need understanding.
+You know, I definitely - because I think, you know, people are - there's enough fear out there. You know, we don't need more fear. We need understanding.
 
 [00:37:49] Art Bell:  
 And you're right about that.

@@ -2628,7 +2628,10 @@ Yes.
 Uh huh.
 
 [02:24:59] Caller 15:  
-And the other is wow. The book A Primer for Tomorrow will be on sale March first. It's on this website, your website. So it's March first where you are. I want to buy it. All right.
+And the other is wow. The book A Primer for Tomorrow will be on sale March first. It's on this website, your website. So it's March first where you are. I want to buy it.
+
+[02:25:11] Art Bell:  
+All right.
 
 [02:25:12] Jan Newcombe Hodges:  
 Well, we're the book was for sale before, and we went through another company that took credit cards, and we just didn't like the way that was going. So we're taking it over ourselves, and it begins tomorrow.
@@ -3278,7 +3281,10 @@ Yes, I will personally autograph 8 million copies.
 And all they have to do is go to your website, which is
 
 [02:51:27] Jan Newcombe Hodges:  
-`www.tamashii`, T-A-M-A-S-H-I-I. You can do it .biz or .com. There's two sites. Biz or com.
+`www.tamashii`, T-A-M-A-S-H-I-I. You can do it .biz or .com. There's two sites.
+
+[02:51:39] Art Bell:  
+Biz or com.
 
 [02:51:41] Art Bell:  
 Okay, Professor, it has been a pleasure to have you here.
