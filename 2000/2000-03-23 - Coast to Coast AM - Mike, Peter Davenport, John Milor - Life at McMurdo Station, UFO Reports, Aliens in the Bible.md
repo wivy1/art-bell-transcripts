@@ -587,10 +587,10 @@ Yep, and there was also some kind of. They called it magenta powder. I don't kno
 Yes, it is.
 
 [00:50:38] Peter Davenport:  
-And the objects they reported, and this report, this written report will be on our website probably sometime Saturday, two days from now. We will be posting all the new reports that have come in. This couple asserts that the first object that caused the gigantic flash stopped, and it had something surrounding it that they could, they were unable to describe really adequately, and shortly after the first one stopped, a second one stopped. Now, as you know, I try to stick to facts. That's my style. That's my training. But it occurred to me after our program last week, we've had two now seemingly clusters of sightings. The one over Washington D.C. and then this cluster of sightings over Arkansas. I don't know what it means. I don't know if there's any significance to it. If someone is trying to tell us something, but it does seem ironic, perhaps noteworthy. A little more than that, that the object would appear. The first object on the 3rd of March would appear in the vicinity of the White House. How far away? We don't know. Again, I emphasize that it was only one report, one witness. In the case of the sighting over Washington D.C. on the third of March, and then—
+And the objects they reported, and this report, this written report will be on our website probably sometime Saturday, two days from now. We will be posting all the new reports that have come in. This couple asserts that the first object that caused the gigantic flash stopped, and it had something surrounding it that they could, they were unable to describe really adequately, and shortly after the first one stopped, a second one stopped. Now, as you know, I try to stick to facts. That's my style. That's my training. But it occurred to me after our program last week, we've had two now seemingly clusters of sightings. The one over Washington D.C. and then this cluster of sightings over Arkansas. I don't know what it means. I don't know if there's any significance to it. If someone is trying to tell us something, but it does seem ironic, perhaps noteworthy. A little more than that, that the object would appear. The first object on the 3rd of March would appear in the vicinity of the White House. How far away? We don't know. Again, I emphasize that it was only one report, one witness. In the case of the sighting over Washington D.C. on the third of March.
 
-[00:52:00] Art Bell:  
-Are probably concerned about the sad state of the elections. Uh, listen, if you have any cuts, let's do ’em.
+[00:51:55] Art Bell:  
+They're probably concerned about the sad state of the elections. Uh, listen, if you have any cuts, let's do ’em.
 
 [00:52:04] Peter Davenport:  
 Let me play a short cut. Cut. This is the gentleman from Memphis, Tennessee, who was driving on the evening of the ninth of March, and this is what he had to report to me just this morning. Here we go. All right.
@@ -644,7 +644,7 @@ Yeah, they're certainly not meteors. It's not consistent with meteors. Their app
 Sure.
 
 [00:55:55] Peter Davenport:  
-Because the atmosphere is very dense, and the forces that that rock encounters when it's doing 10, 20, 30, or 40 miles per second are immense. So it just is like a snowball hitting a brick wall. And only one guy says he thinks that there might have been a fragmentation event, but everybody else says that the object just winked out or went sailing over the horizon. Nobody, nobody has reported a sonic boom. That by itself is not does not rule out a meteor, but it does seem unusual given the fact that this was a dramatic event and the fact that people report that it slowed down and then sped up is very unusual.
+Because the atmosphere is very dense, and the forces that that rock encounters when it's doing 10, 20, 30, or 40 miles per second are immense. So it just is like a snowball hitting a brick wall. And only one guy says he thinks that there might have been a fragmentation event, but everybody else says that the object just winked out or went sailing over the horizon. Nobody, nobody has reported a sonic boom. That by itself does not rule out a meteor, but it does seem unusual given the fact that this was a dramatic event and the fact that people report that it slowed down and then sped up is very unusual.
 
 [00:56:40] Art Bell:  
 Oh yeah, very weird. All right, if you have one more cut, we might have time for it.

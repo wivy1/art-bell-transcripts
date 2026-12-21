@@ -404,7 +404,7 @@ Right.
 Had to travel through interstellar space and past any dark matter. Now it turns out that the dark matter affects the light from these galaxies. It actually bends the light rays coming from these galaxies, and rather like looking through a wobbly sheet of glass or a magnifying glass or something, it actually distorts the shape of these background galaxies. So we look at a background sheet of galaxies, a sort of background wallpaper. They're ordinary galaxies, but they appear distorted to us because the light from them has had to travel through dark matter on its way to get to us.
 
 [00:44:24] Art Bell:  
-Huh. Well, all right. Does dark matter have any gravitational aspects to it? In other words, we know that certain things, black holes, for example, can bend light. Right.
+Huh. Well, all right. Does dark matter have any gravitational aspects to it? In other words, we know that certain things, black holes, for example, can bend light, right?
 
 [00:44:38] Richard Massey:  
 Right. That's exactly it. So the dark matter doesn't reflect or even or shine in any way, but it's through its gravity that's how this sort of process works. And I say it's like looking through a wobbly sheet of glass. That sort of distorts the light rays are distorted because light travels at different speeds in glass and air.
@@ -1013,7 +1013,7 @@ Okay, well, here's what I'm not understanding. You say we can calibrate.
 So you can calibrate that, but it only works near a near something that you know what the shape ought to be, and that's like a bright star that you know ought to be a pinpoint of light. And currently, the technology hasn't managed to make anything more than an image that's very small and just around a bright star. So there's no way to survey the whole night sky like this, at least not very effectively, because you'd have to do a very very small patch of sky at a time.
 
 [01:42:36] Art Bell:  
-Well, once once we have calibrated for a star, then I would presume things that are equidistant from it remain calibrated. Yes.
+Well, once once we have calibrated for a star, then I would presume things that are equidistant from it remain calibrated, yes?
 
 [01:42:45] Richard Massey:  
 Well, unfortunately, that's the problem. That the turbulence in the atmosphere varies a lot over time. During the course of a night, there'll be different layers of air, and even you'll probably have to turn the telescope to point in slightly different directions and look through different bits of atmosphere. And so, it all varies over time, and that's the bit that is the other problem.
