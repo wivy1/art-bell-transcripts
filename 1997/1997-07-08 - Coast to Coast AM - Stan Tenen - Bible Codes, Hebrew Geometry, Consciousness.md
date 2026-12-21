@@ -116,7 +116,7 @@ He's mentioned in the Talmud. He lived less than a century after the founder of 
 You bet.
 
 [00:17:01] Stan Tenen:  
-So we have to assume Rabbi Akiva looked into the Torah, and used his knowledge of the alphabet, and somehow was able to do this so-called Pardes, which is the root of our word paradise, and refers to the Garden of Eden. The Pardes meditation, and the story goes that Rabbi Akiva and three companions who were essentially as qualified as he was, great sages endeavored to do this Pardes meditation, and the experience was so overwhelming that the first person that attempted this didn't come out of the meditation. They died in the meditation. They were lost in paradise, never came back. The second person was a little more grounded, and they made it back, but they were so overwhelmed by what they saw and experienced in this high state of consciousness that that they became kind of a space case. We call them today. They were intoxicated with the experience. They were overwhelmed by it. They were not rational anymore. The third companion came back okay, but he was so shaken. His name is Akher, I believe. He was, which means the other. He was so shaken that he lost his religious faith entirely, and only came back with his rational mind intact. In fact, because his logic and his knowledge was still so good, he's actually still quoted in the Talmud, even though he's no longer considered to be a religious Jew.
+So we have to assume Rabbi Akiva looked into the Torah, and used his knowledge of the alphabet, and somehow was able to do this so-called Pardes, which is the root of our word paradise. It refers to the Garden of Eden. The Pardes meditation, and the story goes that Rabbi Akiva and three companions who were essentially as qualified as he was, great sages endeavored to do this Pardes meditation, and the experience was so overwhelming that the first person that attempted this didn't come out of the meditation. They died in the meditation. They were lost in paradise, never came back. The second person was a little more grounded, and they made it back, but they were so overwhelmed by what they saw and experienced in this high state of consciousness that that they became kind of a space case. We call them today. They were intoxicated with the experience. They were overwhelmed by it. They were not rational anymore. The third companion came back okay, but he was so shaken. His name is Akher, I believe. He was, which means the other. He was so shaken that he lost his religious faith entirely, and only came back with his rational mind intact. In fact, because his logic and his knowledge was still so good, he's actually still quoted in the Talmud, even though he's no longer considered to be a religious Jew.
 
 [00:18:28] Art Bell:  
 But he lost his faith.
@@ -581,10 +581,10 @@ Yes, I know.
 Some of them are speculative and people shouldn't believe me, and others that I think he's confirmed are really outrageous. I'm saying that Hebrew, Greek, and Arabic really are sacred languages, and that it's not a matter of belief. It's because they're based on hand gestures, which really do connect our conscious life and the physical world, which is what our hand really does. And to say that at this late a date, when there's been so much scholarship in the academic and religious communities for so many years, and no one else seems to have said that, that's pretty startling. That's like Poe's Purloined Letter. It's been in clear view all this time, our hands, and yet no one's noticed it. So that's a shocking thing. That no matter what the context is, that's an upsetting thing. People have to think about that a little. Have to, you know, feel comfortable with it. I give the audience a break. It took me 20 years to, you know, almost 30 years now to get on top of this. Maybe it takes some people more than an hour or so.
 
 [01:27:50] Art Bell:  
-Maybe it does.
+Maybe it does. All right.
 
 [01:27:51] Stan Tenen:  
-All right. You were going to go to the pyramids. Can I give a little context here?
+You were going to go to the pyramids. Can I give a little context here?
 
 [01:27:57] Art Bell:  
 Sure. I just want to say one thing before you open up, and that is, for years and years, Stan, I have felt drawn to Giza, drawn to the pyramids, and come hell or high water, I'm going in October. I, as a matter of fact, I had a choice of many, many tours that I could go on this year, and I scratched them all out and said, I want to go to Egypt and I want to see the pyramids, and I desperately do, and I'm going to, one way or the other. I'm in October. I'm going, and there's something about the pyramids. I can't put my finger on it. I'm just a layman, but I know there's something there. There's something that relates. I've had discussions with many people about the pyramids.
@@ -743,7 +743,7 @@ Well, I'm having the first time I presented this material to people who later be
 Yes.
 
 [01:46:32] Stan Tenen:  
-One of the people in the room stomped out in the middle, muttering, "This is the work of the devil," and never came back. People are entitled to their opinions. I think the criticism is based on a misunderstanding of what I'm saying, but I understand that that reaction. I don't know if the person who faxed heard the whole program, so maybe they missed a few of the things that I said.
+One of the people in the room stomped out in the middle, muttering, "This is the work of the devil," and never came back. People are entitled to their opinions. I think the criticism is based on a misunderstanding of what I'm saying, but I understand that that reaction. I don't know if the person in fact heard the whole program, so maybe they missed a few of the things that I said.
 
 [01:46:55] Art Bell:  
 That may well be.
@@ -839,7 +839,7 @@ And you'll also know and you'll notice when in fact you actually let go and look
 Right.
 
 [01:55:38] Stan Tenen:  
-But if you do this in a gentle and humble way, if you pay attention, if you do it beyond the point at which you have any expectation of its working,
+But if you do this in a gentle and humble way, if you pay attention, if you do it beyond the point at which you have any expectation that it's working,
 
 [01:55:46] Art Bell:  
 You're doing what Gandhi would do.
