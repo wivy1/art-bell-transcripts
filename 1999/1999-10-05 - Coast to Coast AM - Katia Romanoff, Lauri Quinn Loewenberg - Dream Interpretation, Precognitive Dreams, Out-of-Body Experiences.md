@@ -1100,7 +1100,7 @@ No, none at all.
 All right. What? Whenever we see death, and guts in a dream. It's probably talking about something in your life that's no longer needed, but still could be valuable to you. And maybe you're failing to nurture it. Instead of nurturing it, you're killing it off. Because again, the tiger is your energy. That's maybe some suppressed power you have that you're avoiding. And of course, the tiger is a cruel animal. Big cats are very cruel. They play with their prey. So it may be telling you, in the end, only kindness matters, as the song says.
 
 [01:40:20] Caller 5 (Charles):  
-It comes. It comes to me, and it just sort of. And I'm kind of afraid of it, and it's sort of paralyzing. And it comes up, and it bats man, but it won't hurt me.
+It comes. It comes to me, and it just sort of. And I'm kind of afraid of it, and it's sort of paralyzing. And it comes up, and it bats at me, but it won't hurt me.
 
 [01:40:33] Katia Romanoff:  
 You know, another thing a tiger can mean is someone else's anger. Is there someone angry with you, and you are afraid of their anger? You're having to deal with. So that dream may come to you when you are afraid of someone being ticked at you. Uh-huh. This is a powerful force.
@@ -1316,7 +1316,7 @@ Kind of upset me when I didn't.
 Oh yeah. You should report that one. Write that one down.
 
 [01:47:40] Art Bell:  
-All right, sir. I've got a. I've got a split because we've got a break here, and when we get back, we'll ask more about sex and dreams. Because apparently, that we do have a lot of those. You know, I'm Art Bell, and this is Coast to Coast AM. Stay right where you are.
+All right, sir. I've got to split because we've got a break here, and when we get back, we'll ask more about sex and dreams. Because apparently, that we do have a lot of those. You know, I'm Art Bell, and this is Coast to Coast AM. Stay right where you are.
 
 [01:49:58] Art Bell:  
 Good morning, everybody. I am Art Bell, and I have two interpreters of dreams. One is a PhD in the subject, Dr. Katia Romanoff, and the other is Lauri Quinn Loewenberg, and together they are sort of interpreting dreams. And so far, actually, we've had some pretty darn interesting ones. Well, brace yourself, here it comes.
@@ -1850,7 +1850,7 @@ Right.
 Right.
 
 [02:22:40] Katia Romanoff:  
-Not always. It depends on the dream. Some dreams are very easy to know the meaning of, but when something is multifaceted like this, and you're dealing with, you know, the contact issue of a deceased person, you have to deal with people's beliefs on that. Some people believe that contact dreams are impossible. It's just her psychological need to know that her friend is okay, and she was sort of bringing it on. Sure. But then other people really believe that that from the beyond, we can contact our loved ones and know they really are still with us. So, so you have to sort of play that one carefully. So we often, you know, we'll offer options.
+Not always. It depends on the dream. Some dreams are very easy to know the meaning of, but when something is multifaceted like this, and you're dealing with, you know, the contact issue of a deceased person, you have to deal with people's beliefs on that. Some people believe that contact dreams are impossible. It's just her psychological need to know that her friend is okay, and she was sort of bringing it on. Sure. But then other people really believe that that from the beyond, we can contact our loved ones and know they really are still with us. So, so you have to sort of play that one carefully. So we often will offer options.
 
 [02:23:29] Art Bell:  
 Well, I don't know. Both of my grandparents on my mother's side have passed away, and I never dream about them. I never have contact with them. But on the other hand, I feel the presence of a cat I once had all the time. Go figure that one.
