@@ -1138,7 +1138,13 @@ Yes, I do recall. And for those of you that have not heard the story, and I know
 You're welcome.
 
 [01:41:59] Art Bell:  
-All right, Larry. Right, yes, thank you very, very much, Larry. It takes some guts, you know, to to come forward in a situation like this. I'm going to try and call, if I'm able, and this may be quite a trick. Our last witness, who is, I'm going to do that as I'm speaking to you, and it's the only way I can do it. And then we're going to get to the whole story for those of you who may not have heard it. So let's see if we can get our last witness on the phone here.
+All right.
+
+[01:41:59] Jonathan Reed:  
+Thank you, Larry.
+
+[01:42:00] Art Bell:  
+Right, yes, thank you very, very much, Larry. It takes some guts, you know, to to come forward in a situation like this. I'm going to try and call, if I'm able, and this may be quite a trick. Our last witness, who is, I'm going to do that as I'm speaking to you, and it's the only way I can do it. And then we're going to get to the whole story for those of you who may not have heard it. So let's see if we can get our last witness on the phone here.
 
 [01:42:34] Shawn Atlanti:  
 Hello.
