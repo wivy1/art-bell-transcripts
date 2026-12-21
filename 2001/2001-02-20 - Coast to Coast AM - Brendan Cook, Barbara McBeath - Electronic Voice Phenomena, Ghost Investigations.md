@@ -1100,7 +1100,7 @@ You really are making a very good point. The strength of the personalities comin
 This one is really interesting because it's one that's directed right towards what we're talking about. Barbara had recorded a voice, and we were all sitting around her. She was playing this voice for us, and we were trying to figure out what this voice said. And this man's voice comes in, and he says, "It says Arthur."
 
 [01:08:40] Art Bell:  
-Oh, it says Arthur? Uh-huh. No, you threw this one in for me, didn't you?
+Oh, it says Arthur? Uh-huh. Oh, you threw this one in for me, didn't you?
 
 [01:08:48] Barbara McBeath:  
 We thought you'd appreciate this.
@@ -2363,7 +2363,7 @@ So WAV files would be a good thing.
 Yes. Yes. They're. Although we're. Yeah, they're easy, but most of the things that we post, we know what was happening at that time. We.
 
 [02:05:13] Art Bell:  
-In other words, you have control.
+In other words, you had control.
 
 [02:05:16] Barbara McBeath:  
 Yes.

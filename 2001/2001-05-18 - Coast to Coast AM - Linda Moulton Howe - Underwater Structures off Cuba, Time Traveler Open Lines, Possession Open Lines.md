@@ -212,7 +212,7 @@ Quite a few centuries.
 Quite a few centuries. It would be a monstrous story, and the way she has described this, one has to conclude that she used the equipment she described, or she could not possibly be describing the kind of detail we have here. Would you agree with that?
 
 [00:31:51] Linda Moulton Howe:  
-Well, that's why I ask Barbara Moffet at National Geographic if she could please check to see if she could get me some of these high-resolution sonar images, because
+Well, that's why I asked Barbara Moffet in National Geographic if she could please check to see if she could get me some of these high-resolution sonar images, because
 
 [00:32:04] Art Bell:  
 Well, no more info. She said confidential. Right.

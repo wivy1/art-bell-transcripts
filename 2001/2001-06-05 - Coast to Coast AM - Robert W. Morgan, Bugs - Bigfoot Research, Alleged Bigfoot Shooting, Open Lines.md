@@ -1636,7 +1636,7 @@ Yeah, very similar. Very similar.
 Since that's happened, since you've been on my show, the original time you appeared on my program, have you told anybody else about this?
 
 [01:44:01] Bugs:  
-Yeah, there's one other person this world knows about it because he had an encounter here back with one. He decided he was going to follow his uncle and be a great white hunter. Till one night he'd come across one about oh, I guess it's been a month and a half, two months ago. About oh, I'd say forty miles from where this happened, and he'd come home telling me about it. About three days later, he was scared, and then I told him, and he said that's exactly what I saw, and I said, well, why didn't you shoot it? He said, man, I didn't know what it was, and said I got the hell out of there. Pardon my French.
+Yeah, there's one other person this world knows about it because he had an encounter here a while back with one. He decided he was going to follow his uncle and be a great white hunter. Till one night he'd come across one about oh, I guess it's been a month and a half, two months ago. About oh, I'd say forty miles from where this happened, and he'd come home telling me about it. About three days later, he was scared, and then I told him, and he said that's exactly what I saw, and I said, well, why didn't you shoot it? He said, man, I didn't know what it was, and said I got the hell out of there. Pardon my French.
 
 [01:44:42] Art Bell:  
 You know, I imagine when you think back on your encounter, you probably wish you'd done that too. But by the time you'd shot the thing, initially so many shots, I guess you pursue it. You don't leave an animal out to die.
@@ -2017,7 +2017,7 @@ Exactly. This was the. These are the people that were perfectly adapted. You kno
 That's absolutely true.
 
 [02:06:36] Robert W. Morgan:  
-You know where we have evolved when it came to the earth. Here, these people are the Bigfoot people. They are perfectly adapted. They have the linguistic, you know, in that audio cassette that you have from Morehead, that we have actual imitation of verbiage. Otherwise, they have the hyoid bone.
+You know, we have devolved when it came to the earth. Here, these people are the Bigfoot people. They are perfectly adapted. They have the linguistic, you know, in that audio cassette that you have from Morehead, that we have actual imitation of verbiage. Otherwise, they have the hyoid bone.
 
 [02:06:59] Art Bell:  
 Do you have that, Robert? Do you have that handy?
