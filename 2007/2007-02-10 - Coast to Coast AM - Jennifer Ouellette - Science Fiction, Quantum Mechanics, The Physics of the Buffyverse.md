@@ -317,7 +317,7 @@ You know what? I'm not sure which one it is, but I'm just letting you know it wa
 Okay.
 
 [00:31:47] Caller 6:  
-I feel the - I hear a noise in my living room, and I go, "What is that noise? I think I heard the. I must have left the TV on." And then I realize I didn't leave the TV on. And then out of nowhere, I start to hear footsteps coming into my bedroom. Right then, I try to move, and I realize I'm paralyzed. I'm frozen in my sleep. I cannot get up. Just then, I'm using my eyes just to look to the doorway, and I see this black figure. And the only I can describe is like almost like smoke, but black smoke, but in the perfect figure of a four foot black girl with long, ragged, scraggly black knotted hair. She comes and she crawls onto my bed on her hands and knees, and I feel the bed move as she gets on the bed and she caught me and started to have her way, and it was the craziest, most insane thing that's ever happened to me in my whole life.
+I feel the - I hear a noise in my living room, and I go, "What is that noise? I think I heard the. I must have left the TV on." And then I realized, well, I didn't leave the TV on. And then out of nowhere, I start to hear footsteps coming into my bedroom. Right then, I try to move, and I realize I'm paralyzed. I'm frozen in my sleep. I cannot get up. Just then, I'm using my eyes just to look to the doorway, and I see this black figure. And the only way I can describe it is like almost like smoke, but black smoke, but in the perfect figure of a four foot black girl with long, ragged, scraggly black knotted hair. She comes and she crawls onto my bed on her hands and knees, and I feel the bed move as she gets on the bed and she caught me and started to have her way, and it was the craziest, most insane thing that's ever happened to me in my whole life.
 
 [00:32:43] Art Bell:  
 Oh, wait a minute, then you were raped.
@@ -907,7 +907,7 @@ It is, actually. There is. There is. It seems to be a neurochemical process. The
 If you were given the option, Jennifer, to continue to exist, but inside a processor as opposed to inside a body, would you take that option over death?
 
 [01:13:31] Jennifer Ouellette:  
-I'm not sure. I'm not sure I would. I like the body. I like food. You know, I like sex. I like all these various things that make us. You know, that tie us uniquely to this earth. There is actually an X-Files episode that was written by William Gibson, where you know a young couple did just that. They basically uploaded their consciousness into a computer. You know, to kind of live forever, be united forever, and that. I don't know. I think that one of the beauty, the beautiful things of being human, is that we do have this, you know, animal higher nature. You know, this mind and body kind of connection going, and I would really be loath to lose that.
+I'm not sure. I'm not sure I would. I like the body. I like food. You know, I like sex. I like all these various things that make us. You know, that tie us uniquely to this earth. There was actually an X-Files episode that was written by William Gibson, where you know a young couple did just that. They basically uploaded their consciousness into a computer. You know, to kind of live forever, be united forever in that. I don't know. I think that one of the beauty, the beautiful things of being human, is that we do have this, you know, animal higher nature. You know, this mind and body kind of connection going, and I would really be loath to lose that.
 
 [01:14:10] Art Bell:  
 Very well explained. Well, I'm not sure that we're all that far from it. The day may come when you know, with these new computers and all the rest of it, one day we may be able to virtually upload ourselves. And I wonder if everything would go, if our consciousness would, for example, go. I mean, we can copy a computer program, and we get a precise copy. So, wouldn't there come a time when we could virtually copy the brain?
@@ -2140,7 +2140,7 @@ Hi, Jennifer.
 Hi.
 
 [02:35:47] Caller 21 (Matt):  
-Yes, I have a question and a comment for you.
+Yes, I had a question and a comment for you.
 
 [02:35:49] Jennifer Ouellette:  
 Okay.

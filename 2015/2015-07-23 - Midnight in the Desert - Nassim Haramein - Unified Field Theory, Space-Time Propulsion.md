@@ -917,7 +917,7 @@ And again, it's your view that we are going to need something like this because 
 Absolutely, and I think that any society in the universe that develops on any sized planet eventually reach that point where there's just too many people. There's not enough resources, and they have to learn to fly.
 
 [01:49:37] Art Bell:  
-Gotcha. All right, to the phones we go. It just says anonymous. I assume not that group. Anyway, it's not a group, not that mass of
+Gotcha. All right, to the phones we go. It just says anonymous. I assume not that group. Anyway, it's not a group. Not that massive.
 
 [01:49:47] Caller 4:  
 Hi, Art.
