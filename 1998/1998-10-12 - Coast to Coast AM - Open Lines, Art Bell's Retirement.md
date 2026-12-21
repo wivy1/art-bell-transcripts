@@ -319,7 +319,7 @@ Yeah.
 Or really both.
 
 [00:15:54] Caller 2:  
-I just find an interesting phenomenon. I just wanted to get your thoughts on it because it is something that-
+I just find it an interesting phenomenon. I just wanted to get your thoughts on it because it is something that-
 
 [00:15:58] Art Bell:  
 Well, my thoughts are that people who write books go on talk shows to sell books.
@@ -651,7 +651,7 @@ Well, that was kind of on the subject of free energy and so - zero-point energy 
 I always will entertain.
 
 [00:44:27] Caller 7:  
-Okay. Well, there's a man named Don Lancaster, and he writes a column called Tech Musings in Electronics Now magazine, and he frequently writes on the subject of measuring errors that people that have these zero-point energy sources and so on make. He makes a lot of sense, and it might be interesting to have him on, just as it's interesting, say, to have Dr. Kaku or other scientists on and discuss this subject. He might be willing.
+Okay. Well, there's a man named Don Lancaster, and he writes a column called Tech Musings in Electronics Now magazine, and he frequently writes on the subject of measuring errors that people that have these zero-point energy sources and so on make. He makes a lot of sense, and it might be interesting to have him on, just because it's interesting, say, to have Dr. Kaku or other scientists on and discuss this subject. He might be willing.
 
 [00:44:58] Art Bell:  
 I am always happy to consider anybody.
@@ -888,7 +888,7 @@ Exactly. He said they weren't alien, but they were indeed man-made.
 No, that's-
 
 [00:53:55] Caller 9 (Stephen):  
-And they were from the future when they're experimenting with this. He said that they were spinning and they popped out of time and popped back-
+And they were from the future when they were experimenting with this. He said that they were spinning and they popped out of time and popped back-
 
 [00:53:59] Art Bell:  
 That's exactly correct. Yes, thank you very much.
