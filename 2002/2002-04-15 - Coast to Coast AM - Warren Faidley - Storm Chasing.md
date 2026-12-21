@@ -251,7 +251,7 @@ To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-61
 Well, Art, we'll be back in a few moments. Hello, I'm Ramona Bell, bringing you a short report from our friends over at the Alamo Ranch, who wanted to let us know that one of the ham operators here in town, near Charleston Park and Warren, lost half of their ham tower and also has a weather station that clocked a wind speed of 98 miles an hour. Now that is the scariest drive that I ever took leaving the house this afternoon, pretty close to noon, driving hard over to the station and having to stop twice on our way over there because the sand and dust was so bad that it literally just blacked out the road around us. And the scary part was not the stopping. The scary part is the oncoming traffic that did not stop and decided that they were going to outrace the wind. So that's my small pet peeve right now. There were loose horses out and about. There, and thank you very much, people who were out there trying to round them up for folks who might not have been home at the time or may not have been physically able to go on out and to round their animals up. So, you know, small bone to pick with you folks out there who want to out race this storm. Next time you might not be so lucky.
 
 [00:33:00] Art Bell:  
-Now, perfect, just what we want to hear tonight. The crack thunder. Actually, there wasn't. These were straight line winds, folks. 80, 90, maybe even as much as 98 miles an hour. They measured. That was an interesting report. On the local line, you're on the air.
+Now, perfect, just what we want to hear tonight. The crack thunder. Actually, there was none. These were straight line winds, folks. 80, 90, maybe even as much as 98 miles an hour. They measured. That was an interesting report. On the local line, you're on the air.
 
 [00:33:20] Caller 5:  
 Hi. Hi. I live on Lexus, just before you get to South Blagg.
@@ -1460,7 +1460,7 @@ In other words, when, for example, when the air falls from a thunderstorm and hi
 All right. In the desert, we have these things called dust devils, and they always they look for all the world like miniature tornadoes. Now, what is the difference in the physics, if there is a difference, between a dust devil and a tornado that's formed as a result of a or you know comes from is mothered from a thunderstorm?
 
 [01:47:37] Warren Faidley:  
-Well, they're both rotating columns of air. They're both a type of a vortice. The difference is a tornado is associated with a thunderstorm,
+Well, they're both rotating columns of air. They're both a type of vortices. The difference is a tornado is associated with a thunderstorm,
 
 [01:47:46] Art Bell:  
 Right?
@@ -1865,10 +1865,10 @@ And
 Yeah, well, we heard the 90s in Minnesota. So, in other words, all of that heat is about to meet up with something.
 
 [02:34:08] Warren Faidley:  
-Absolutely, the moisture up there and the heat and those the winds are going to come together tomorrow. And if you live up in that portion of the country, you'll want to really watch the weather tomorrow. The forecasting again, that's very rare. They issue these, and I saw the red come up on the screen. Or, matter of fact, if you go to my, we were talking about the `stormchaser.com` on the left hand side. There's actually a little graphic there from the SPC, and you can click on there; it'll give you all the
+Absolutely, the moisture up there and the heat and those the winds are going to come together tomorrow. And if you live up in that portion of the country, you'll want to really watch the weather tomorrow. The forecasting again, that's very rare. They issue these, and I saw the red come up on the screen. Or, matter of fact, if you go to my, we were talking about the `stormchaser.com` on the left hand side. There's actually a little graphic there from the SPC, and you can click on there; it'll give you all the data.
 
 [02:34:32] Art Bell:  
-All the dates. Where is it? I'm on your page.
+Where is it? I'm on your page.
 
 [02:34:35] Warren Faidley:  
 If you look on the right hand, or actually, excuse me, the left hand side.
