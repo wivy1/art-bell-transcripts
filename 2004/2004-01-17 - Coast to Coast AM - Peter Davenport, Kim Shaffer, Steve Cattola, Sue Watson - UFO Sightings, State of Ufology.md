@@ -327,7 +327,7 @@ No question about it.
 Oh, oh, really? You want to rattle off your homepage? I'm sure we've got a link, but
 
 [00:26:50] Peter Davenport:  
-Yeah, simply `ufocenter.com`, UFO C-E-N-T-E-R dot com. There is a beautiful graphic of what this gentleman allegedly saw on the fourth of January, I think that was Sunday, daylight sighting, no clouds, perfectly blue sky over Fort Myers, and this guy stood there absolutely aghast, looking at this object maneuvering in the daytime sky. I this whole first part of this program with these witnesses who have witnessed discs was predicated on my early assumption that we were going to be able to get this gentleman. We're going to twist his arm and get him on this program.
+Yeah, simply `ufocenter.com`, UFO C-E-N-T-E-R dot com. There is a beautiful graphic of what this gentleman allegedly saw on the fourth of January, I think that was Sunday, daylight sighting, no clouds, perfectly blue sky over Fort Myers, and this guy stood there absolutely aghast, looking at this object maneuvering in the daytime sky. I this whole first part of this program with these witnesses who have witnessed discs was predicated on my early assumption that we were going to be able to get this gentleman. We were going to twist his arm and get him on this program.
 
 [00:27:28] Art Bell:  
 All right, I'm on your site. There, where is it now?
@@ -372,7 +372,7 @@ You know, I do. I mean, look, people have jobs and they have lives, and nobody i
 We do indeed, and a wonderful witness who has absolutely superb credentials. And he tells his story so well. Art, our listeners can read his story on our website, his written report. They can see his illustration on our homepage. With that, I don't know what he wants to call himself. He too is a little sensitive about his public position.
 
 [00:29:13] Art Bell:  
-Well, before we do anything, let's just get them on the line and ask for ourselves. Safe in using your first name?
+Well, before we do anything, let's just get him on the line and ask for ourselves. Safe in using your first name?
 
 [00:29:21] Steve Cattola:  
 Yes, yes.
