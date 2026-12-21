@@ -386,7 +386,7 @@ And I guess by definition the answer is no. By definition, however, you can quan
 Yeah.
 
 [00:44:45] Neil deGrasse Tyson:  
-So you can contain your concerns in some way. But I have to concede at some limit if you've never can anticipate it, something could happen that you've never anticipated.
+So you can contain your concerns in some way. But I have to concede at some limit if you never can anticipate it, something could happen that you've never anticipated.
 
 [00:44:57] Art Bell:  
 Well, in a major league ballpark, you can put up a fence, and so you probably limit the you know your liability when somebody gets whacked because they're not going to get whacked
@@ -550,7 +550,7 @@ Tourist jaunts to the far side of the moon, and then all of the solar system bec
 Well, listen, Hollywood's still all aglow with it. And as an example, The Martian drew in hundreds of millions of dollars. It did very well. That indicates the American public is still very very interested. So it's just like a lack of a goal. We don't have a goal. Oh, and that interstate system you talked about-we've got potholes in it. Potholes.
 
 [01:04:37] Neil deGrasse Tyson:  
-Well, yeah, it's the infrastructure. That's a whole other conversation, of course.
+Well, yeah, I mean, it's the infrastructure. That's a whole other conversation, of course.
 
 [01:04:44] Art Bell:  
 Sort of.
@@ -866,7 +866,7 @@ Is imagining a cube in four dimensions, in five dimensions, in you know how many
 Perhaps another dimension. Do you think it might be detectable by gravity?
 
 [01:45:41] Neil deGrasse Tyson:  
-Well, so the gravity is a fascinating force because, in fact, it can. It has. I don't want to call it the power, but it has the properties of where it can emanate from our manifold, from our universe, and be felt by adjacent universes to us. So, if there's a multiverse, the different universes can, in principle, feel each other's gravity. It's significantly weaker.
+Well, so gravity is a fascinating force because, in fact, it can. It has. I don't want to call it the power, but it has the properties of where it can emanate from our manifold, from our universe, and be felt by adjacent universes to us. So, if there's a multiverse, the different universes can, in principle, feel each other's gravity. It's significantly weaker.
 
 [01:46:10] Art Bell:  
 Right.
