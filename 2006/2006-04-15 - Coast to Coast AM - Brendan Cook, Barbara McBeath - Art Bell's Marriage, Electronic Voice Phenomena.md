@@ -94,7 +94,7 @@ Unbelievable shock.
 I know.
 
 [00:26:39] Caller 2:  
-Just wanted to say that, and real quick, I'll take this off the air. I'm working kind of busy. Just wanted to say what it will be your new opening. Have you decided that?
+Just wanted to say that, and real quick, I'll take this off the air. I'm working kind of busy. Just wanted to say, what will be your new opening? Have you decided that?
 
 [00:26:47] Art Bell:  
 Ah, you know, I thought a little bit about that, and I thought something cutesy like from the rainforest south on the other side of the. I don't, I don't know. I'll come up with something. Maybe some people out there will have some ideas, but from you know it's been from the high desert, and how about from the rainforest, which technically won't be true, but it is close by. So I don't know. That could be the new opening. I don't know. West of the Rockies, you're on the air. Hello.
@@ -217,7 +217,7 @@ Oh, it's a very short list.
 Yeah, yeah. No, she really is pretty incredible.
 
 [00:29:43] Caller 5:  
-Yeah, you know, put a nice spring in your step.
+Yeah. It'll put a nice spring in your step.
 
 [00:29:47] Art Bell:  
 My step springeth already, sir.
@@ -2818,7 +2818,7 @@ Well, thank you for inviting us.
 And you know, a lot of people have got to be left, you know, scratching their heads, going, "Well, it really does seem like there is something to this." Your website is ghostpix, P-I-X dot com, right? And they can hear these and many, many others, and also give you feedback and get in touch with you and all the rest of that, and even get recommendations on how to do this for themselves, right?
 
 [02:27:28] Brendan Cook:  
-That's correct.
+That's it.
 
 [02:27:29] Art Bell:  
 Okay, folks. Again, it's been an honor to have you on the program. I really buy into all this, and you have a good night.
