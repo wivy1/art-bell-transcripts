@@ -277,7 +277,7 @@ It keeps going.
 Yeah, I understand, and we'll keep going with it. Hold it right there, please. You too, Charles. Oh my! Look who's coming to dinner. We'll be right back.
 
 [00:32:41] Art Bell:  
-Linda Howe's here. Chuck Warren put up a web page. Simple little thing. Contrails, contrails, chemtrails. I don't know what to call them. We've been talking about them on the program here since springtime, really spring. Broke the story here. All these agencies coming to his website causes - the mind literally wobbles. Linda, hit us with a few more. My God, the people coming to see this website.
+Linda Howe's here. Chuck Warren put up a web page. Simple little thing. Contrails, contrails, chemtrails. I don't know what to call them. We've been talking about them on the program here since springtime, early spring. Broke the story here. All these agencies coming to his website causes - the mind literally wobbles. Linda, hit us with a few more. My God, the people coming to see this website.
 
 [00:33:13] Linda Moulton Howe:  
 Yeah, yes, they're in the dozens. I mean, it's up to probably about fifty on this list, and probably more have been added since I downloaded this on Monday. And the one that really just hits you right from the page is Wright-Patterson Air Force Base Aeronautical Systems Center. Repeat visits daily, along with all those others. And for listeners, Art, I'd like to make sure that everybody can go to that site, which is Contrail Connection, all put together as one word, `contrailconnection.com`, and it would be very interesting for people who can bring those photos up now on that site to look at them. Well, Chuck, if you could explain what happened on May 23rd with that next set of photos that you took, that has that really unusual diamond shape in it, and what's happened since, but start with May 23rd.
@@ -634,7 +634,7 @@ Listening on 740.
 Yes, sir.
 
 [00:58:44] Caller 2 (Brett):  
-And I basically - I just have a report for you. I saw about two or three months before you started reporting these. I saw one of these spheres, but I saw it laying lines. It was the weirdest thing because I delivered papers at night and I was coming home, heading towards the sun coming up, and I saw this thing making wavy lines. And I thought that's unusual, you know, for a jet to be making these kind of lines. Then it started drawing like a rectangle on the sky. Then it drew another rectangle over the top of that, but I could see what - where the line was coming from, and it looked like one of these glowing spheres. I was wondering if anyone else had reported that.
+And I basically - I just have a report for you. I saw about two or three months before you started reporting these. I saw one of these spheres, but I saw it laying lines. It was the weirdest thing because I delivered papers at night and I was coming home, heading towards the sun coming up, and I saw this thing making wavy lines. And I thought that's unusual, you know, for a jet to be making these kind of lines. Then it started drawing like a rectangle on the sky. Then it drew another rectangle over the top of that, but I could see what - where the line was coming from, and it looked like one of these glowing spheres. I was wondering if anyone else had a report of that.
 
 [00:59:22] Art Bell:  
 All right, you two. How many glowing sphere reports, Linda - you've been boring in on that one - do you have associated with these contrails?
