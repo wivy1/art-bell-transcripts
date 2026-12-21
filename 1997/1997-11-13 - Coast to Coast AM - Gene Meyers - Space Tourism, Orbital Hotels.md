@@ -2036,7 +2036,13 @@ Cal, I think it'd be right, right, right in that ballpark. It would be higher th
 Makes sense to me. West of the Rockies, you're on the air with Gene Meyers. Good morning.
 
 [03:19:48] Caller 19 (Mike):  
-Oh, good evening, Art. Great show as always. Thank you, Mr. Meyers. Hi, my name is Mike. I'm in Fresno, California. I'm. I wanted to know if you had heard or you're familiar with any of Timothy Leary's plans and ideas for these little colonies.
+Oh, good evening, Art. Great show as always.
+
+[03:19:51] Art Bell:  
+Thank you.
+
+[03:19:52] Caller 19 (Mike):  
+Mr. Meyers, hi, my name is Mike. I'm in Fresno, California. I'm. I wanted to know if you had heard or you're familiar with any of Timothy Leary's plans and ideas for these little colonies.
 
 [03:20:06] Art Bell:  
 Tim Leary, of course, is presently in orbit.

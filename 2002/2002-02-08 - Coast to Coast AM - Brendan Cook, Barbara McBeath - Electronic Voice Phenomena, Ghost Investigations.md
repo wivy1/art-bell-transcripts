@@ -796,10 +796,10 @@ Okay, we've got a lot of stuff to get through here. So let's try number two, whi
 Well, this one had question marks by it, but over the last day, Barbara thinks she has heard what it's saying. First of all, it was recorded by GIS member Jenny, and it was in another cemetery. Actually, it was in the back part of the cemetery of the mausoleum that we go to quite frequently. And Barbara actually thinks it says Alma Berg here, and in this cemetery, we think we've seen a headstone with the last name Berg.
 
 [01:10:25] Art Bell:  
-Oh. Oh. All right. And this just comes out of nowhere, or is it? It'll
+Oh. Oh. All right. And this just comes out of nowhere, or is it?
 
 [01:10:32] Brendan Cook:  
-Literally just come out of nowhere. You'll hear the wind blowing a little bit, and then this woman's voice will come in and say, "Alma Berg here."
+It'll literally just come out of nowhere. You'll hear the wind blowing a little bit, and then this woman's voice will come in and say, "Alma Berg here."
 
 [01:10:38] Art Bell:  
 All right, let's try it.

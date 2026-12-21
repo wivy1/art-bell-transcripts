@@ -1600,7 +1600,7 @@ Well, but Brooks did even more than theories. They sort of studied the whole thi
 Yes, I agree with you on that. It's the immediacy that that would certainly provoke a reaction. But at risk of sounding glib, I think that reaction would depend what the message was. If it was prepared to be invaded, then you know I take your point. But if it's something like you're not alone, and we have technology to share with you, and we have a welcoming hand to extend,
 
 [01:44:56] Art Bell:  
-Which do you think is more likely, Nicky?
+Which do you think is the more likely, Nicky?
 
 [01:44:57] Nick Pope:  
 Obviously, the latter.
@@ -2044,7 +2044,7 @@ No. And it was going to be parked where?
 It would be. It would be the structure would be filled with this gas, and so that it would be lighter than, basically, not lighter than air, but it would be easy to elevate up to a sub orbit.
 
 [02:11:28] Art Bell:  
-You know, tomorrow night's going to be really interesting. James McCanney is going to be here. He's a physicist and he's had decades in promoting, among other things, and we're going to talk many things. His view of what comets are-not the dirty snowballs that NASA has been always saying they, you know, they thought they were, knew they were really - and now Project Stardust is done. We have obtained material from a comet tail. We have it back. We've analyzed it, and so it's going to be a hell of a night to have McCanney on the air, and that'll be tomorrow night. Tonight, Nick Pope in Great Britain, and Nick, welcome back.
+You know, tomorrow night's going to be really interesting. James McCanney is going to be here. He's a physicist and he's had decades in promoting, among other things, and we're going to talk of many things, his view of what comets are-not the dirty snowballs that NASA has been always saying they, you know, they thought they were, knew they were really - and now Project Stardust is done. We have obtained material from a comet tail. We have it back. We've analyzed it, and so it's going to be a hell of a night to have McCanney on the air, and that'll be tomorrow night. Tonight, Nick Pope in Great Britain, and Nick, welcome back.
 
 [02:12:10] Nick Pope:  
 Hello.
@@ -2083,7 +2083,7 @@ Listening on the superstation CJOB, and we're glad to have it. Just a question f
 I'll bet Nick has seen the video, haven't you, Nick?
 
 [02:14:07] Caller 13:  
-I bet he has.
+I'll bet she has.
 
 [02:14:08] Nick Pope:  
 Now, is this? There are two videos that people often mention. One is where you actually see a formation appear, and I think most of the reports that I've heard suggest that that is a fake. But the one - do you mean the one with the little ball of light moving quite fast and very low through the fields, and then coming close to a tractor? Is that the one?
@@ -2212,7 +2212,7 @@ Yes.
 Concerning. I was wondering if you had any other examples of that. I think the last caller might have diluted this question a bit, but you know the proximity you have with other European nations. I was wondering if you had any other examples, such as that.
 
 [02:24:52] Nick Pope:  
-No, there are very few. That very few examples. I my brief when I was doing the job was really just to look at sightings in the United Kingdom. Inevitably, I did try to make some contacts a little bit wider, and for example, where we got questions as we did still about the Belgian sightings.
+No, there are very few. Very few examples. My brief when I was doing the job was really just to look at sightings in the United Kingdom. Inevitably, I did try to make some contacts a little bit wider, and for example, where we got questions as we did still about the Belgian sightings.
 
 [02:25:16] Art Bell:  
 When you say brief, Nick, you mean your orders, your directive? Is that what you mean?

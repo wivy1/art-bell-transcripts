@@ -2211,7 +2211,7 @@ No real words, but it was words, my words in my head somehow or somewhere, and i
 At that point, you were back in your body.
 
 [03:25:21] Caller 24 (John):  
-Becoming back, yes, coming back. I was aware, and I could see the soul or the inner being of each one, and I were communicating on a mental level, and they were telling me how long they were going to live on, how long they were going to be on the Earth plane, and they were beautiful. I was looking into their beauty, into their soul.
+Coming back, yes, coming back. And I was aware, and I could see the soul or the inner being of each one, and I were communicating on a mental level, and they were telling me how long they were going to live on, how long they were going to be on the Earth plane, and they were beautiful. I was looking into their beauty, into their soul.
 
 [03:25:39] Art Bell:  
 Sir, I've got to leave you. I appreciate the story. Thank you so much.

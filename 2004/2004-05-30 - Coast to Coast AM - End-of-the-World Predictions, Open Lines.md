@@ -3391,7 +3391,7 @@ Really?
 The bishop, the local bishop, can. Well, he can declare it that something supernatural has gone, has taken place.
 
 [02:42:40] Art Bell:  
-Yes, but I thought then there had to be almost a court of proof presented at the Vatican ultimately for a full-on decision to be made about whether it was really a miracle. I mean, isn't that? No, it is not like the test they give saints.
+Yes, but I thought then there had to be almost a court of proof presented at the Vatican ultimately for a full-on decision to be made about whether it was really a miracle. I mean, isn't that like a test they give saints?
 
 [02:42:58] Caller 48 (Joel):  
 Well, that's true with declaring someone a saint, but for something like this, like a something of supernatural significance, the local bishop does possess that authority.
