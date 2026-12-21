@@ -362,7 +362,7 @@ Yes,
 Within a few feet of the hole, yes, look through it, he might see a different sky than what.
 
 [00:30:59] Art Bell:  
-All right. Well, that's right down the throat of what a lot of other people have said. Now, I should tell you, Mel informs me through a third party, namely Richard Hoagland. Yes, they're in communication now, as of earlier today, I guess, and I'm told that the dime in question, the '33, a '43, rather, Roosevelt dime, a picture will be taken of it and sent to us. So we'll see, we'll see.
+All right. Well, that's right down the throat of what a lot of other people have said. Now, I should tell you, Mel informs me through a third party, namely Richard Hoagland. Yes, they're in communication now, as of earlier today, I guess, and I'm told that the dime in question, the '33, a '43, rather, Roosevelt dime, will be, a picture will be taken of it and sent to us. So we'll see, we'll see.
 
 [00:31:43] Art Bell:  
 West of the Rockies, you're on the air. Hello,
@@ -1432,7 +1432,7 @@ And you see us then becoming isolationist in the face of that, right?
 We already are. I mean, look at it. We've been trying to control our borders for a couple of years, and since 9/11, we're doing a better job of it.
 
 [01:59:31] Art Bell:  
-All right, hold it right there. We'll be right back. My guest is Eugene Linden. I'm going to talk a little bit about animals coming up. Shift the subject. That's our world today, folks. I'm Art Bell.
+All right, hold it right there. We'll be right back. My guest is Eugene Linden. We're going to talk a little bit about animals coming up. Shift the subject. That's our world today, folks. I'm Art Bell.
 
 [02:00:27] Art Bell:  
 Well, I may have elbow-licking breaking news here in a moment. At the beginning of the program, I read something saying it's impossible for a human being to lick their elbow. Then the zapper was well. By the time I'd read all the rest of this stuff, 75% of you who listened to me say that tried to lick your elbows. People claimed in fast blast they had done it. I said baloney. Send me a photograph. I went through some of my email. It was all baloney, just big talk, no pictures. But then I got to Stephen's picture. I'll tell you about it in a moment. Well, maybe this is a little chapter in Ripley's Believe It or Not. I don't know, but if you go to my website right now, it's not a pretty sight. It's not a pretty sight, but Stephen, who writes, I don't really know the rules for elbow licking, but I can do it. But I have to hold my arm in place. I can almost do it without holding my arm in place, but that almost doesn't really count. Now. Stephen does appear to be licking his elbow. It may be a change in human genetics. I'm not sure. Damn, he really does look like he's licking his elbow. It's on the website now, if you dare. Thank you, Keith. We did that one at the spur of the moment.
