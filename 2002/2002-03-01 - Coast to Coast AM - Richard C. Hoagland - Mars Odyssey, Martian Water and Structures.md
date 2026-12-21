@@ -932,13 +932,7 @@ Yeah,
 That would be the amount of. I take it the redder it is, the more likely of large amounts of water. Is that correct?
 
 [01:14:56] Richard C. Hoagland:  
-No, no, no, no, no, no, no. No. The middle graphic has nothing to do with the neutrons. Nothing to do with water. It has to do with topography. The colors on the middle graphic are the elevation. The blue there is low,
-
-[01:15:07] Art Bell:  
-And the red is
-
-[01:15:08] Richard C. Hoagland:  
-High.
+No, no, no, no, no, no, no. No. The middle graphic has nothing to do with the neutrons. Nothing to do with water. It has to do with topography. The colors on the middle graphic are the elevation. The blue there is low, and the red is high.
 
 [01:15:08] Art Bell:  
 I've got you. All right, fine.

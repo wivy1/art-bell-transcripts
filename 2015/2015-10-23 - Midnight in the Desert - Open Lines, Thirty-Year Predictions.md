@@ -1411,7 +1411,13 @@ If you were given the opportunity, what would have to be done for you to have si
 Small eyes, small nerves. There's no nerves, then my nerves are dead. So people like that, I don't think that there would be no hope. But some who have are born with light perception per se, or very little vision. Like my wife, she has what they call optic nerve atrophy. There might be some hope for her, but you know, for people like me, I don't know. I don't know. Not so much now. I know there's talking in research that there is different implants that are you put in your brain. But I don't know if I want to go that far.
 
 [01:25:13] Art Bell:  
-Can I ask what probably is going to sound like a rude question, but I honestly am okay? Do you dream?
+Can I ask what probably is going to sound like a rude question?
+
+[01:25:16] Caller 17 (Lino):  
+Go ahead, sir.
+
+[01:25:17] Art Bell:  
+Honestly, I'm curious. Okay, do you dream?
 
 [01:25:21] Caller 17 (Lino):  
 Sure.
