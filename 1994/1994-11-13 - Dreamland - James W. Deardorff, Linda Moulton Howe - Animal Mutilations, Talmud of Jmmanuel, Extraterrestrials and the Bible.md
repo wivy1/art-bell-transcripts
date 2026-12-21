@@ -242,7 +242,7 @@ Yes, that occurred later, for ten years after his Middle East ventures, he didn'
 All right, but the Talmud of Jmmanuel came from the Middle East about ten years prior to those, very now very famous.
 
 [00:23:53] James W. Deardorff:  
-It was always discovered in 1963. Yeah.
+Well, it was discovered in 1963. Yeah.
 
 [00:23:54] Art Bell:  
 Right. All right. So you came upon this document written mostly in German.
@@ -447,7 +447,7 @@ Yes.
 Okay, good. If you were sitting down trying to convince somebody that these teachings were correct, and you just had but a few moments to kind of capsulize what you've written about this document, how would you do it? What would you tell them?
 
 [00:36:27] James W. Deardorff:  
-Well, I wouldn't try to in just a very few minutes. The best example I know was a little bit complicated and takes maybe three or four or five minutes.
+Well, I wouldn't try to in just a very few minutes. The best example I know of is a little bit complicated and takes maybe three or four or five minutes.
 
 [00:36:37] Art Bell:  
 Okay.
@@ -1009,7 +1009,7 @@ And what is your response to that? And I'll hang up and listen.
 All right, Jim. Thank you.
 
 [01:15:22] James W. Deardorff:  
-It doesn't connect with the Talmud of Jmmanuel hardly in any way. Ah, has a lot of interesting stuff about what happened in many centuries after the start of the Christian era, and in like thousand AD and so on in there. But it just doesn't connect.
+It doesn't connect with the Talmud of Jmmanuel hardly in any way. It has a lot of interesting stuff about what happened in many centuries after the start of the Christian era, and in like thousand AD and so on in there. But it just doesn't connect.
 
 [01:15:43] Art Bell:  
 It does not relate. All right, on the toll-free line, you're on the air with Professor Deardorff. Good evening. Hello there. No, you're not. On the wild card line, you're on the air with Jim Deardorff. Hello.
@@ -1258,7 +1258,7 @@ I was wondering, maybe you covered this a little bit. Why this occurred just thi
 All right.
 
 [01:30:55] James W. Deardorff:  
-Well, I would. I sort of went over the first part of your question. Yes. Earlier, that mankind was about ready to get the two teachings, so they were tossed out to us to one of our own who was educated himself and went to India to learn those parts of the truth there that he could, and got the rest of it from the Pleiadians as a contactee before starting his ministry. 
+Well, I would. I sort of went over the first part of your question. Yes. Earlier, that mankind was about ready to get the two teachings, so they were tossed out to us through one of our own who was educated himself and went to India to learn those parts of the truth there that he could, and got the rest of it from the Pleiadians as a contactee before starting his ministry. 
 
 And as to the Second Coming, I don't know anything more about that than basically what the Gospel of Matthew says in chapter twenty-four, although that has some editorial alterations in it from the Talmud of Jmmanuel that there will be the Second Coming, but what will happen then is quite unclear.
 
@@ -1404,7 +1404,7 @@ Good evening. Do you totally disbelieve the teachings of the Bible, and what mad
 All right, good question.
 
 [01:43:26] James W. Deardorff:  
-It was the Talmud of Jmmanuel itself that got me started looking into this, and then I suddenly realize that well, everyone's got to start looking into this for themselves. And why should I just accept what one minister or pastor tells me when there's all these other major religions in the world, and all their hundreds of millions of people that believe just what they're told and their their traditions.
+It was the Talmud of Jmmanuel itself that got me started looking into this, and then I suddenly realize that well, everyone's got to start looking into this for themselves. And why should I just accept what one minister or pastor tells me when there's all these other major religions in the world, and all, there are hundreds of millions of people that believe just what they're told and their their traditions.
 
 [01:43:47] Art Bell:  
 Let me rephrase his question, or repeat it rather. Do you totally disbelieve the teachings of the Bible?
@@ -1636,10 +1636,10 @@ Yes. Go ahead, sir.
 Thank you. What is the meaning of the animosity, animosity between Judaism, Christianity, and other world religions? And secondly, in your opinion, guest, what is the final result intended? Thank you.
 
 [01:57:18] Art Bell:  
-All right. What is the animosity between Jews and Christians?
+All right. What is the-
 
 [01:57:24] James W. Deardorff:  
-Sort of developed naturally when Christianity evolved from Paul's teachings, and the the Jews that did convert to Christianity were pretty darn disappointed that a lot more other Jews didn't convert, but just stayed with their strict Judaism, so this was one of the problems. Some of the Gentiles were easier to convert than the pagans. Now, as to the last part of your question, maybe Art can rephrase it.
+Well, the animosity between Jews and Christians sort of developed naturally when Christianity evolved from Paul's teachings, and the the Jews that did convert to Christianity were pretty darn disappointed that a lot more other Jews didn't convert, but just stayed with their strict Judaism, so this was one of the problems. Some of the Gentiles were easier to convert than the pagans. Now, as to the last part of your question, maybe Art can rephrase it.
 
 [01:57:59] Art Bell:  
 Well, no, I didn't. I don't know that I fully understood it myself, so I really can't.
