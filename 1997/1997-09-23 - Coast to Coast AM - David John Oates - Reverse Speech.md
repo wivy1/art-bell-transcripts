@@ -406,7 +406,7 @@ Okay.
 [00:26:46] David John Oates:  
 So here is this caller, and I'm going to play the first section forwards.
 
-[00:26:51] Area 51 caller (recording):  
+[00:26:51] Unknown Speaker 1 (recording):  
 All right. The man I answered to was Thomas Moran. Are you familiar with Thomas Moran?
 
 [00:26:58] David John Oates:  
@@ -418,7 +418,7 @@ Yeah. Is this man an enemy?
 [00:27:17] David John Oates:  
 Correct. And we'll do it one more time. This man, this man. And then the second reversal, believer, is even more aggressive than this. And as soon as you, and as soon as this second reversal is delivered, your whole tone begins to change. And we'll run this forwards now.
 
-[00:27:35] Area 51 caller (recording):  
+[00:27:35] Unknown Speaker 1 (recording):  
 You know all those signs, and we're aware of all these signs. And a deadly force will be used if you go beyond this perimeter.
 
 [00:27:42] David John Oates:  
@@ -829,7 +829,7 @@ That's very clear. She says, David, help me, David. I'm convinced. She says, Dav
 [00:54:00] David John Oates:  
 Right, and that's an exceptionally clear reversal. And let's look at the one. This is a kid whose pants is fallen down and broken, and Dad is bringing him a new pair of pants. And we're running it forwards now.
 
-[00:54:17] Unknown Speaker 1 (recording):  
+[00:54:17] Unknown Speaker 2 (recording):  
 Not crying baby. Not that crying. Yeah, you're a very you're a not crying baby. You're a happy baby. You're a baby whose pants are going to stay up.
 
 [00:54:32] David John Oates:  
@@ -859,7 +859,7 @@ Hello. Oh, that makes sense. That'd be a first word.
 [00:55:36] David John Oates:  
 Oh yeah, that is one of the very first words. Well, certainly with this one, I think this was found by one of my students at four months of age, and yeah, and kids are just great in reverse. Here's another one. I don't think I played as well. I've just got so many of them, and I tend to go to my standard sound bites, you know, and I forget some of the incredible portfolios I've got of them. And here's a three-year-old, and there's two children playing together, and one of them notices an inoculation mark on the other child's arm.
 
-[00:56:11] Unknown Speaker 2 (recording):  
+[00:56:11] Unknown Speaker 3 (recording):  
 You have an injection, but what
 
 [00:56:17] David John Oates:  
@@ -1397,7 +1397,10 @@ Yes.
 The rotten schmuck, as I remember it, yes. And we'll do it once more. The rotten schmuck, as I remember it, yes. Okay. And Steve was on the phone for an awfully long time, so we did get a lot of reversals on him. We just want to do. Well, actually, I'd like to do the remaining of, and they're really quite funny. He's here. Is one he's saying he tells the men in black what to do, and here it is.
 
 [01:31:21] Steve (recording):  
-Tell you. Well, it's that kind of psychology.
+Tell you.
+
+[01:31:22] Art Bell (recording):  
+Well, it's that kind of psychology.
 
 [01:31:24] Art Bell (recording):  
 What do you mean they can't get to you?
@@ -1513,37 +1516,37 @@ Okay, we're going to run this whole call forward now.
 [01:35:39] Art Bell (recording):  
 On my Area 51 line, you're on the air. Hello.
 
-[01:35:42] Area 51 employee caller (recording):  
+[01:35:42] Unknown Speaker 4 (recording):  
 Hello, Art.
 
 [01:35:43] Art Bell (recording):  
 Yes.
 
-[01:35:44] Area 51 employee caller (recording):  
+[01:35:44] Unknown Speaker 4 (recording):  
 Hi. I, I, I don't have a whole lot of time.
 
 [01:35:50] Art Bell (recording):  
 Well, look. Let's begin by finding out whether you're using this line properly or not.
 
-[01:35:55] Area 51 employee caller (recording):  
+[01:35:55] Unknown Speaker 4 (recording):  
 Area 51.
 
 [01:35:56] Art Bell (recording):  
 Yeah, that's right. Were you an employee or are you now?
 
-[01:35:59] Area 51 employee caller (recording):  
+[01:35:59] Unknown Speaker 4 (recording):  
 I a former employee. Former employee. I was let go on a medical discharge about a week ago, and I've kind of been running across the country. Man, I don't know where to start. They're gonna they'll triangulate on this position really really soon.
 
 [01:36:22] Art Bell (recording):  
 So you can't spend a lot of time on the phone. So give us something quick.
 
-[01:36:25] Area 51 employee caller (recording):  
+[01:36:25] Unknown Speaker 4 (recording):  
 Okay. Okay. Well, what we're thinking of as aliens are they're extra dimensional beings that an earlier precursor of the space program made contact with. They are not what they claim to be. They have infiltrated a lot of aspects of military establishment, particularly the Area 51. The disasters that are coming, they the military. I'm sorry, the government knows about them, and there's a lot of safe areas in this world that they could begin moving the population to now. Art, but they're not doing anything. They are not. They want the major population centers wiped out. The few that are left will be more easily controllable.
 
 [01:37:38] David John Oates:  
 You start to go down now. And one more at the end.
 
-[01:37:47] Area 51 employee caller (recording):  
+[01:37:47] Unknown Speaker 4 (recording):  
 I started it, and that's it.
 
 [01:37:51] Art Bell:  
@@ -1576,7 +1579,7 @@ Here we go with the first one.
 [01:43:23] Art Bell (recording):  
 Can't spend a lot of time on the phone, so give us something quick.
 
-[01:43:27] Area 51 employee caller (recording):  
+[01:43:27] Unknown Speaker 4 (recording):  
 Okay. Okay, what we're thinking of as aliens are they're extra dimensional beings.
 
 [01:43:40] David John Oates:  
@@ -1588,7 +1591,7 @@ I can. No, sure, they want to get through.
 [01:43:50] David John Oates:  
 And again. They want to get through. And you know, I want you to compare this to the reversals on Steve, who he played earlier, which indicated he was not being completely truthful. Now this one here is adding extra dimensions to the story. He's not saying this is not true. His reversals is giving extra information to what he's saying forwards. Right. That reversal there was also found by many many people who emailed and faxed me. So a lot of people who found that you did a very good job. And here's the next one.
 
-[01:44:24] Area 51 employee caller (recording):  
+[01:44:24] Unknown Speaker 4 (recording):  
 I'm sorry, the government knows about them, and there's a lot of safe areas in this world that they could begin moving the population to.
 
 [01:44:37] David John Oates:  
@@ -1612,7 +1615,7 @@ I think it certainly is.
 [01:45:34] David John Oates:  
 Let me play it one more time. Okay, you know, I mean, this is a guy who's very serious. He believes what he's saying. He's generally scared, but particularly in this next reversal, I'm going to play, which I would say, well over fifty percent of the people who emailed me also found this reversal as well.
 
-[01:45:58] Area 51 employee caller (recording):  
+[01:45:58] Unknown Speaker 4 (recording):  
 They want the major population centers wiped out, so that the few that are left will be more easily controllable.
 
 [01:46:11] David John Oates:  
@@ -1648,11 +1651,14 @@ I'm going to get taken off the air, and he's going to get shot.
 [01:48:13] David John Oates:  
 Right. And you want to hear what some of the people who call in say to you? These are ex-Area 51 employees. He's a man who claims he's an ex-security guard. This isn't a totally significant one, but I'll run it anyway.
 
-[01:48:26] Area 51 security guard caller (recording):  
+[01:48:26] Unknown Speaker 5 (recording):  
 About your interruption, the last caller.
 
 [01:48:30] Art Bell (recording):  
-Yes. I don't think you're going to hear from him again.
+Yes.
+
+[01:48:31] Unknown Speaker 5 (recording):  
+I don't think you're going to hear from him again.
 
 [01:48:35] David John Oates:  
 And he simply says Mega Man Free, which I've no idea what that means, but I didn't know what Rubber Duck meant either. Mega Man Free. Mega Man Free. A man free. You hear that?
@@ -1672,7 +1678,7 @@ Okay. Once again, I've got Karen here next to me who's saying that's what I said
 [01:49:24] Art Bell (recording):  
 Any idea why I was tossed off the air like that?
 
-[01:49:27] Area 51 cleaner caller (recording):  
+[01:49:27] Unknown Speaker 6 (recording):  
 I have a good idea. We worked with some things, some different satellite operations in the Gulf War, where we cut down certain transmission.
 
 [01:49:37] David John Oates:  
@@ -1696,25 +1702,25 @@ Did you get any reversals from me through all of that?
 [01:50:21] David John Oates:  
 Yes. Not this one. The one after I'm going to play. All right. All right. But I got another one. This is a man. Reversal, a man now who said he'll only stay on for 45 seconds.
 
-[01:50:30] 45-second Area 51 caller (recording):  
+[01:50:30] Unknown Speaker 7 (recording):  
 Let me just say something about that.
 
 [01:50:32] Art Bell (recording):  
 Are you an Area 51 employee?
 
-[01:50:35] 45-second Area 51 caller (recording):  
+[01:50:35] Unknown Speaker 7 (recording):  
 Not currently. No.
 
 [01:50:36] Art Bell (recording):  
 Were you?
 
-[01:50:37] 45-second Area 51 caller (recording):  
+[01:50:37] Unknown Speaker 7 (recording):  
 Yes, I was.
 
 [01:50:38] Art Bell (recording):  
 All right.
 
-[01:50:39] 45-second Area 51 caller (recording):  
+[01:50:39] Unknown Speaker 7 (recording):  
 But I only will stay on the line for 45 seconds.
 
 [01:50:43] David John Oates:  
@@ -1768,7 +1774,7 @@ Well thugged,
 [01:51:54] David John Oates:  
 And he has another reversal as well.
 
-[01:51:57] 45-second Area 51 caller (recording):  
+[01:51:57] Unknown Speaker 7 (recording):  
 And tonight was one of the very rare nights that I didn't tape it. But I'm gonna hang up now.
 
 [01:52:03] Art Bell (recording):  
@@ -1819,7 +1825,7 @@ And well, when I think of backup, which is certainly what we were trying to get 
 [01:53:37] David John Oates:  
 Right. That's what I suspect too. Here's another. Oh, God! I got a couple more important ones to play yet. And let's continue.
 
-[01:53:45] Area 51 line caller (recording):  
+[01:53:45] Unknown Speaker 8 (recording):  
 Absolutely, absolutely, and it's a necessity. And you know, at one time, it did pay my bills.
 
 [01:53:51] David John Oates:  
@@ -1834,7 +1840,7 @@ In the genuine callers, this is a man who is a current security guard. Let's run
 [01:54:14] Art Bell (recording):  
 Are you not afraid of retribution for making this call?
 
-[01:54:17] Current Area 51 security guard caller (recording):  
+[01:54:17] Unknown Speaker 9 (recording):  
 No, because we're security, and that's why Area 51 exists.
 
 [01:54:24] David John Oates:  
@@ -1846,7 +1852,7 @@ Yeah.
 [01:54:34] David John Oates:  
 Theory all set. And the next reversal says they'll shut you down.
 
-[01:54:39] Current Area 51 security guard caller (recording):  
+[01:54:39] Unknown Speaker 9 (recording):  
 And just situations have been cleaned tonight, especially.
 
 [01:54:43] David John Oates:  
@@ -1906,7 +1912,7 @@ Okay.
 [01:56:01] David John Oates:  
 And you know, I mean, I still got more on Fuhrman to play. It depends on how you want to run the program tonight, and I can go for another hour at least. But it's up to you. Let us continue on here.
 
-[01:56:14] Area 51 line caller (recording):  
+[01:56:14] Lady of Knik (recording):  
 Well, you know what, Art? I think you're more prophetic than what you realize.
 
 [01:56:18] Art Bell (recording):  
@@ -2278,7 +2284,7 @@ The more beer you can drink, the more votes you can get. All right.
 [02:27:09] David John Oates:  
 But he actually ran for election this time on the basis that he that he'd given up drinking. So he just won, and someone, a reporter, sarcastically asked him, "Well, how do you plan to celebrate?" And this was his answer.
 
-[02:27:22] Unknown Speaker 3 (recording):  
+[02:27:22] Unknown Speaker 10 (recording):  
 Thank you, then. What is your celebration plan now?
 
 [02:27:24] Bob Hawke (recording):  
