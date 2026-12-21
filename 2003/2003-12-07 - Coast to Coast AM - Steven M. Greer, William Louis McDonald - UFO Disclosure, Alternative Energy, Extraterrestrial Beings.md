@@ -509,13 +509,10 @@ Once again, the pictures. We have a man here who has drawn them, and who, accord
 Well, let's see if I can sketch the whole situation out for you. I've interviewed probably over 400 people where I actually put some time and effort into it. Out of those, 38 were people that I found credible and who I found to not be either mentally ill or victims of childhood sexual abuse or any one of a plethora of other options that would lead them into a fantasy life.
 
 [01:08:28] Art Bell:  
-Okay.
-
-[01:08:28] William Louis McDonald:  
-And with those 38 individuals,
+Okay. And with those 38 individuals,
 
 [01:08:31] Art Bell:  
-Right, a composite of what they said. What can you tell me about these beings?
+right, a composite of what they said. What can you tell me about these beings?
 
 [01:08:36] William Louis McDonald:  
 And cross-reference to these surveys from other people's research, I came across approximately seventeen species of xenomorph or non-terrestrial organisms that were vaguely humanoid in shape.
@@ -752,10 +749,10 @@ Oh, absolutely! They are harvesting us. We are livestock to them.
 Enemies is the answer.
 
 [01:28:53] William Louis McDonald:  
-The enemies is the answer. They are taking, and they are not leaving anything behind that we can use, as far as I can tell. I believe that they are a threat, ultimately, in some ways. I believe that the majority of the factions have very little consideration for the things we value, such as family stability, living our lives without being molested. I mean,
+The enemies is the answer. They are taking, and they are not leaving anything behind that we can use, as far as I can tell. I believe that they are a threat, ultimately, in some ways. I believe that the majority of the factions have very little consideration for the things we value, such as family stability, living our lives without being molested.
 
-[01:29:22] Art Bell:  
-Assuming the government knows more about them and their motives than we do, probably a safe assumption. If they are our enemies, are they also our government's enemies?
+[01:29:21] Art Bell:  
+I mean, assuming the government knows more about them and their motives than we do, probably a safe assumption. If they are our enemies, are they also our government's enemies?
 
 [01:29:36] William Louis McDonald:  
 Well, that's a very complicated question, and I'll tell you what Colonel Corso told me.

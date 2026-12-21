@@ -362,7 +362,7 @@ Sure, of course it is. And the British have it locked up.
 And that's what's so strange, weird, and unfair. And that's why I raise this. Because what if we are now at a time when we're going to have one unbelievable astronomical discovery after another, but all of the release to the public can be controlled by alleged embargoes by journals.
 
 [01:09:04] Art Bell:  
-Know what you've said is so outlandish that I actually don't know how to react except with anger.
+You know, what you've said is so outlandish that I actually don't know how to react except with anger.
 
 [01:09:12] Linda Moulton Howe:  
 Well, it is frustrating, I must say. I was looking forward, so looking forward, that we were all having this wonderful effort. In the Dawn, it felt like, didn't it, in the beginning? Oh my God, look at what we're discovering, and it's all together, and everybody in the world is seeing everything at the same time, and the astronomers are baffled, and oh, this is so exciting! And then suddenly, it becomes just as political as everything else.
@@ -445,7 +445,7 @@ Well, I'll tell you. In October of 2015, if there were six big rivers when you a
 As in running amok, but not quite.
 
 [01:20:46] Linda Moulton Howe:  
-Right. Absolutely, and what makes this extremely interesting and unusual and disturbing is that for two years and two years only, they started measuring really abnormally cold. We're not talking about just a little bit cold. We're talking about really abnormal, off the charts. They're calling record-breaking cold temperatures in the North Atlantic, and it keeps growing. It is growing and growing, and that's what they're referring to as this abnormally cold blob. But when I went to Professor Delworth to ask him about it, he said it is absolutely true that the amount of melting is increasing over Greenland, and that somehow much of that could be leading to this abnormal cooling in the Atlantic. But here's the problem: they can't get data that will explain to them why there is a two-year-long, growing, expanding, gigantic amount of this cold water when it does not appear to be that the Greenland and this is now something. Imagine everybody who is listening, put your mind down to Florida, off the coast there, and the Gulf, and know that we get up into the high eighties in the summer. That gets to be really hot water,
+Right. Absolutely, and what makes this extremely interesting and unusual and disturbing is that for two years and two years only, they started measuring really abnormally cold. We're not talking about just a little bit cold. We're talking about really abnormal, off the charts. They're calling them record-breaking cold temperatures in the North Atlantic, and it keeps growing. It is growing and growing, and that's what they're referring to as this abnormally cold blob. But when I went to Professor Delworth to ask him about it, he said it is absolutely true that the amount of melting is increasing over Greenland, and that somehow much of that could be leading to this abnormal cooling in the Atlantic. But here's the problem: they can't get data that will explain to them why there is a two-year-long, growing, expanding, gigantic amount of this cold water when it does not appear to be that the Greenland and this is now something. Imagine everybody who is listening, put your mind down to Florida, off the coast there, and the Gulf, and know that we get up into the high eighties in the summer. That gets to be really hot water,
 
 [01:22:16] Art Bell:  
 Sure.
