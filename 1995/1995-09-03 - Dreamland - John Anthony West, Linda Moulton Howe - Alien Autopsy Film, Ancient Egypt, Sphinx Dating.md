@@ -689,7 +689,7 @@ All right, your sense is though that I think you said in the next three or four 
 Yeah, I'm pretty sure there will be. Actually, I mean, just even even I mean, our work is, you know, is very in a way, even though it it kind of blows all of history out out the window, it's very orthodox. It's geology and geophysics, and you know, very hard nosed science. And of course, if we find the object, if we get into that chamber between the poles of the things, and we actually find something that that the opposition cannot deny, that in and of itself blows all of history out out
 
 [01:17:15] Art Bell:  
-Blows all of history out. All right. Well, there's, there's a good line to hang on. We are at the break point. You've got about four minutes. We'll be right back. This is Dreamland.
+Blows all of history out. All right. Well, there's a good line to hang on. We are at the break point. You've got about four minutes. We'll be right back. This is Dreamland.
 
 [01:17:38] Ross Mitchell (recording):  
 We're at 1-800-618-8255, 1-800-618-TALK. First time callers, area code 702-727-1222, 702-727-1222, or the wild card line at area code 702-727-1295, 727-1295 in the 702 area code. Now again, here's Art Bell.
