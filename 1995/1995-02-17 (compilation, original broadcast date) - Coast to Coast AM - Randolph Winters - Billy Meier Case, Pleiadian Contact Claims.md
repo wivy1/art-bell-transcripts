@@ -305,7 +305,7 @@ We just don't really have a clue where the heck we are, what's going on. So for 
 Right.
 
 [00:23:35] Randolph Winters:  
-That you would see that the universe is divided into bands or rings, looks similar to like what we'd seen a tree trunk, and that there are seven bands or rings to a universe. And if we count from the outside, calling that the seventh band-
+That you would see that the universe is divided into bands or rings, looks similar to like what we'd see in a tree trunk, and that there are seven bands or rings to a universe. And if we count from the outside, calling that the seventh band-
 
 [00:23:49] Art Bell:  
 Yes.
@@ -663,7 +663,7 @@ Okay. I was wondering if you'd ever read a book called The Rainbow Conspiracy by
 No, I haven't.
 
 [00:56:26] Caller 1:  
-Okay. It talks about different ETIs that have basically had contact with the Earth since 1943. Mm-hmm. And there's different groups, supposedly, and the group that's in question, the Pleiadians. They've been talking about.
+Okay. It talks about different ETIs that have basically had contact with the Earth since 1943. Mm-hmm. And there's different groups, supposedly, and the group that's in question, the Pleiadians that you've been talking about?
 
 [00:56:46] Art Bell:  
 Yes.
@@ -1055,7 +1055,7 @@ Pleiadian Mission. He says that they come from a small cluster of stars that we 
 Has this changed your life? I mean, obviously, if you have written a book about it, you're getting publicity. You have a business. You say of software for banks. Has this hurt you in any way?
 
 [01:28:45] Randolph Winters:  
-No, actually not. I went there out of personal interest, and I'd say it's changed my life a lot. I mean, it's it certainly increased the size of the world that I live in. It changes your thinking. And then after I spent a lot of time with him and started, you know, reading and listening to all the things that he had learned about history and science and other things. And yeah, it really broadens your horizons and changes the way that you think. But I think more than anything else, the biggest impact has been just sharing it with other people and what it does to you know to learn so much and to talk to many people. I after I got to know him and like I mentioned it was just my own personal quest to begin with. I wasn't an investigator and I wasn't you know out to tell the world all of that or anything. I went there out of my own curiosity.
+No, actually not. I went there out of personal interest, and I'd say it's changed my life a lot. I mean, it's it certainly increased the size of the world that I live in. It changes your thinking. And then after I spent a lot of time with him and started, you know, reading and listening to all the things that he had learned about history and science and other things. And yeah, it really broadens your horizons and changes the way that you think. But I think more than anything else, the biggest impact has been just sharing it with other people and what it does to you know to learn so much and to talk to many people. I after I got to know him and like I mentioned it was just my own personal quest to begin with. I wasn't an investigator and I wasn't you know out to tell the world all about it or anything. I went there out of my own curiosity.
 
 So when I got home, when I live in the L.A. area, when I got back, a lot of my friends wanted to hear about what happened and see some of the photos, you know, the curiosity. So I said, well, sure, come on over Sunday and you know bring anybody who's interested and I'll show you the photos and tell you what I've learned so far.
 

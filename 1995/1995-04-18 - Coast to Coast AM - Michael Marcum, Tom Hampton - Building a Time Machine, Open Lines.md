@@ -3282,7 +3282,7 @@ Oh, that's weird. I haven't called in about a year and a half, so I don't know.
 Well, that's, that's an even bigger delay. What, what's on your mind?
 
 [02:23:05] Caller 29:  
-I was wondering about that time travel thing. I read an article in Discovery a while back. It talked about the concept of different universes where we travel in time. We don't actually travel in time. We just travel to a different universe. And every universe is just a different setup of each other. And how, how just each concept.
+I was wondering about that time travel thing. I read an article in Discovery a while back. It talked about the concept of different universes where when you travel in time, you don't actually travel in time. We just travel to a different universe. And every universe is just a different setup of each other. And how, how just each concept.
 
 If I went back in time and killed my dad, you'd think I wouldn't be born. But actually, I'd have gone to a different universe. So in my own universe, I'd still be alive.
 
