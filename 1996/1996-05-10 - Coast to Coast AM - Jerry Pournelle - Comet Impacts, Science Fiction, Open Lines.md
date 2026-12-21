@@ -1159,7 +1159,7 @@ That's right.
 [01:17:42] Jerry Pournelle:  
 Let us say that I am more skeptical about some things than Dick Hoagland is.
 
-[01:17:49] Art Bell:  
+[01:17:49] Jerry Pournelle:  
 Well, you know, he talks
 
 [01:17:50] Jerry Pournelle:  
@@ -1244,10 +1244,10 @@ All right. Listen, is there a phone number or something that people can call to 
 I think that Fawcett Books was bought by Ballantine Books, and at the moment I don't believe it's in print. They are about to get it out again. It was. It's been through 35 or 40 printings, and this is the first time it has been out of print since it first came out. And given how much money they paid for it, I think they will get it back in print. But I believe Lucifer's Hammer is not in print. With regards to Higher Education, that should be in bookstores within the week.
 
 [01:20:59] Art Bell:  
-Oh, that's wonderful. Well, all right.
+Oh, that's wonderful.
 
 [01:21:02] Jerry Pournelle:  
-That's Tor Books.
+Well, all right. That's Tor Books.
 
 [01:21:02] Art Bell:  
 Okay, Doctor, it has been a real pleasure to have you on, and I would like to be able to file you away and come back to you when there's reason.
