@@ -1443,7 +1443,7 @@ We, you know, to be honest, we could be quite comfortable actually where we're a
 I can imagine.
 
 [01:50:53] Brendan Cook:  
-You know, even sell the shirts that we wear. So I mean, yeah, we could actually make money at of this quite easily.
+You know, even sell the shirts that we wear. So I mean, yeah, we could actually make money at this quite easily.
 
 [01:51:01] Art Bell:  
 Sure,

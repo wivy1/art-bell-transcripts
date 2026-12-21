@@ -609,13 +609,13 @@ You know, everyone has an ear that can only hear things a certain way. and and w
 
 it just depends on the it's the language it's whatever it is, and and what we're talking about there, and I'm gonna put some more New Age stuff out there.
 
-We're talking about Satsva, and Satsva in the Tibetan Buddhist tradition means
+We're talking about sattva, and sattva in the Tibetan Buddhist tradition means
 
 [00:44:54] Art Bell:  
 Rhythm,
 
 [00:44:55] Lori Toye:  
-Rhythm, rhythm. But what they're really saying that they're saying timing? Everything has a timing. You know, like.
+Rhythm, rhythm. But what they're really saying in sattva is that they're saying timing. Everything has a timing. You know, like.
 
 [00:45:08] Art Bell:  
 And you said that. Well, yes, it does. And I was talking about timing, and you said we are living in prophecy now.
@@ -698,7 +698,7 @@ Minor shift. This is not a major shift. In fact, according to the ancient prophe
 Could that be in our future?
 
 [00:52:33] Lori Toye:  
-Not, no, not presently. It's not. Of course, it is because everything has a timing or a sata, a rhythm that we talked about.
+Not, no, not presently. It's not. Of course, it is because everything has a timing or a sattva, a rhythm that we talked about.
 
 But here's something really interesting to bring this into real layman's terms, so so people can can grasp the scope of what can happen if we get shifting of the poles and that kind of stuff that are all on the I Am America map.
 
