@@ -86,7 +86,13 @@ How you doing?
 I'm doing quite well, thank you.
 
 [00:25:00] Caller 2:  
-Good. I'd like to respond to where the magnetic field is going. To where the field is going. All right. Well, they say it's going to flip. Flip. And that's what I've heard too. But it depends on whose argument you listen to. There's an area of magnetite north of Labrador in Canada, which is where the compass needle points to, which is not true north. It's magnetic north. Now, if the area of magnetite loses its strength which it has been known to been doing over the years.
+Good. I'd like to respond to where the magnetic field is going.
+
+[00:25:06] Art Bell:  
+To where the field is going.
+
+[00:25:08] Caller 2:  
+All right. Well, they say it's going to flip. Flip. And that's what I've heard too. But it depends on whose argument you listen to. There's an area of magnetite north of Labrador in Canada, which is where the compass needle points to, which is not true north. It's magnetic north. Now, if the area of magnetite loses its strength which it has been known to been doing over the years.
 
 [00:25:37] Art Bell:  
 Oh, now wait. The actual area, magnetic North, as it were, is wandering and has been wandering for some time.

@@ -41,7 +41,7 @@ Oh, okay.
 Yours is an original, and it's totally a winner. And you know, whoever took it, who took that?
 
 [00:04:53] Rebecca O'Donnell:  
-Oh, that was my coworker's name is David.
+Oh, that was my coworker. His name is David.
 
 [00:04:55] Art Bell:  
 Okay, well, boy, he did a good job. I mean, to be able to catch something like that with a camera.
@@ -1602,7 +1602,7 @@ Yes, it's well.
 Okay, explain to me, since I'm not there right now, what came out in the photograph?
 
 [02:02:13] Caller 19 (Candace):  
-Well, I- hard to explain. I've never seen that kind of light anomalies in a picture. First of all, a lot of white streaking lights. I'm holding still in the photograph, and none of us are real proficient photographers. We just rely on our auto schmato cameras.
+Well, I- it's hard to explain. I've never seen that kind of light anomalies in a picture. First of all, a lot of white streaking lights. I'm holding still in the photograph, and none of us are real proficient photographers. We just rely on our auto schmato cameras.
 
 [02:02:33] Art Bell:  
 Sure, sure.
@@ -1818,7 +1818,7 @@ Yeah, and but not only that, though he was he looked quite old. But I woke up fr
 No, I would have told. I would have told everybody. You're not telling anybody about this.
 
 [02:22:21] Caller 24 (Mike):  
-Well, I was sixteen years old. I was scared, you know, and I didn't know what my parents would think. You know, my we weren't very religious. My father's was an atheist. And my father, you know, he served in Vietnam. He was hard as nails, still is today. And you know, he just didn't believe in that stuff. And but I'd get up all day to use the bathroom. Now on the main floor, I mean, this place was huge, big living room, a den, you know, and then my brother's room was next to mine, and adjacent to ours was my parents' room. And I'd be so afraid to get up to use the bathroom because there'd be a giant mist going down the hallway. I mean, I you walk into the hallway and it was freezing cold, and I would run down the hallway. Was long, and this place wasn't a mansion, but it was big. And I would run into the bathroom, and while I was using the bathroom, I could hear whispering and footsteps all through the house, and I'm just summarizing it because it's a long story, and I'm still being terrorized by a lot of it today, as well as my family. But you know, there's been there was one occasion, like back in the '90s, with the old computers. If on the older computers when you put use a program in high res, the screens would flicker. So you'd go out and buy one of those special screens you put on with Velcro, and they would stop the flicker on the screen. Back in the old days, it was PCs and Commodore Amigas and whatnot.
+Well, I was sixteen years old. I was scared, you know, and I didn't know what my parents would think. You know, my we weren't very religious. My father was an atheist. And my father, you know, he served in Vietnam. He was hard as nails, still is today. And you know, he just didn't believe in that stuff. And but I'd get up all day to use the bathroom. Now on the main floor, I mean, this place was huge, big living room, a den, you know, and then my brother's room was next to mine, and adjacent to ours was my parents' room. And I'd be so afraid to get up to use the bathroom because there'd be a giant mist going down the hallway. I mean, I you walk into the hallway and it was freezing cold, and I would run down the hallway. Was long, and this place wasn't a mansion, but it was big. And I would run into the bathroom, and while I was using the bathroom, I could hear whispering and footsteps all through the house, and I'm just summarizing it because it's a long story, and I'm still being terrorized by a lot of it today, as well as my family. But you know, there's been there was one occasion, like back in the '90s, with the old computers. If on the older computers when you put use a program in high res, the screens would flicker. So you'd go out and buy one of those special screens you put on with Velcro, and they would stop the flicker on the screen. Back in the old days, it was PCs and Commodore Amigas and whatnot.
 
 [02:23:52] Art Bell:  
 Sure, yeah, I remember.
@@ -2316,7 +2316,7 @@ In Washington, and they decided to move here full time. Decided to sell this lit
 Yes.
 
 [03:19:07] Caller 35 (Adam):  
-And when they offered it back to the original family, the father said, "I'm too old to look after it. I'll offer it to my kid." So he called up his son, and his son was like, "No, I don't want the cabin. It's haunted." And the son, the father's like, "What do you mean?" He goes, "Well, it used to be an old man in coveralls pointing at the light switch." So the old man was like, "Okay, don't worry, I won't sell to you. I'll tell him, no thanks." So he calls back to my friend's dad, and he goes, "Sorry, we don't want it." And long story short, "My son says the place is haunted." My friend's dad goes, "Oh, that's funny. My son says the place is haunted too," and he goes, "What's wrong?" He goes, "Well, he says that there's an old man pointing at a light switch." He goes, "Oh, okay. Well, I'll ask my son what he says." Sure enough, my friend's little brother says he sees the exact same thing. This is 10 years apart that they're seeing the same ghost.
+And when they offered it back to the original family, the father said, "I'm too old to look after it. I'll offer it to my kid." So he called up his son, and his son was like, "No, I don't want the cabin. It's haunted." And the son, the father's like, "What do you mean?" He goes, "Oh, there used to be an old man in coveralls pointing at the light switch." So the old man was like, "Okay, don't worry, I won't sell to you. I'll tell him, no thanks." So he calls back to my friend's dad, and he goes, "Sorry, we don't want it." And long story short, "My son says the place is haunted." My friend's dad goes, "Oh, that's funny. My son says the place is haunted too," and he goes, "What's wrong?" He goes, "Well, he says that there's an old man pointing at a light switch." He goes, "Oh, okay. Well, I'll ask my son what he says." Sure enough, my friend's little brother says he sees the exact same thing. This is 10 years apart that they're seeing the same ghost.
 
 [03:20:04] Art Bell:  
 Well, there's, I guess, pretty good basis for that sort of thing. It is said that ghosts do things repetitively. Sometimes, again and again and again, maybe that's some sort of karma that comes upon them. But they're always doing the same thing. Some kind of cycle, some kind of repetitive cycle.
