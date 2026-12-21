@@ -1874,7 +1874,13 @@ Really. Listen to it again. Yeah. Hold on, caller. Worth hearing. Worth hearing.
 Yeah,
 
 [01:59:08] Art Bell:  
-Yeah, yeah. Maybe. Again, again, please. Yes, again.
+Yeah, yeah.
+
+[01:59:08] Patrick Burns:  
+Maybe.
+
+[01:59:09] Art Bell:  
+Again, again, please. Yes, again.
 
 [01:59:15] Patrick Burns:  
 Yeah, yeah, yeah. Let me get that on loop here.
