@@ -1167,7 +1167,7 @@ And a lot of people feel that way, sir. There's many people feel that way.
 I get a lot of flack over that.
 
 [01:25:32] Caller 5:  
-Yeah, and I'm sure you do. I went around and and we talked, sir. There you go. So and it's happening everywhere.
+Yeah, and I'm sure you do. I went around and you talked to a lot of people, sir. There you go. So and it's happening everywhere.
 
 [01:25:42] Art Bell:  
 So I I agree. So I don't know how we're going to come out of this.
