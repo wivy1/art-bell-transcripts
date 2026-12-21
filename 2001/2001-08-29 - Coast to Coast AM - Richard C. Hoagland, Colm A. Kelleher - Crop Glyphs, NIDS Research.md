@@ -291,7 +291,7 @@ And there are many, Colm, who believe that part of this could be a government pr
 Yeah.
 
 [00:33:32] Art Bell:  
-And it shows a little gray with almost a smile on its face, and it's for children. No.
+And it shows a little gray with almost a smile on its face, and it's for children. Now...
 
 [00:33:40] Colm Kelleher:  
 Yeah, the Disney. I saw that on MSNBC.

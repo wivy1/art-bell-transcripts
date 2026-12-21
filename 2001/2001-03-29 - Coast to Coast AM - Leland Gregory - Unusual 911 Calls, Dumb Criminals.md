@@ -2288,7 +2288,7 @@ There's a lot of people that have been using that as a real 911 call, when in re
 Really, really.
 
 [02:09:16] Caller 1 (Don):  
-The individual that made the call was the computer rep. About one o'clock in the morning, we had been live on the new system for about an hour. Everybody's saying good night, congratulating each other. We're all live. Everything's not a hitch. He walks out, and all of a sudden I get the call.
+The individual that made the call was the computer rep. About one o'clock in the morning, we had been live on the new system for about an hour. Everybody's saying good night, congratulating each other. We're on live. Everything's not a hitch. He walks out, and all of a sudden I get the call.
 
 [02:09:37] Art Bell:  
 And this is what, you were a dispatcher in Houston?
@@ -3158,7 +3158,13 @@ Yes.
 Prophets. I'm getting prophets coming on, doing predictions for the future, things they have seen through the power of their minds.
 
 [02:33:01] Caller 3 (Dale):  
-One of your other callers on 911. He's your antichrist caller. I thought so too. That was dead on. That voice was dead on. That's him, Art.
+One of your other callers on 911. He's your antichrist caller. I thought so too.
+
+[02:33:06] Art Bell:  
+That was dead on. That voice was dead on.
+
+[02:33:08] Caller 3 (Dale):  
+That's him, Art.
 
 [02:33:09] Art Bell:  
 I know. I believe it too.
