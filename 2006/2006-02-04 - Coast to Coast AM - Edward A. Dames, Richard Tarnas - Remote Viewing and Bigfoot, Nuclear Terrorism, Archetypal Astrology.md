@@ -818,7 +818,7 @@ Yeah, that's me.
 Well, when a person has a Sun-Uranus conjunction just by itself, this is - this tends to be a real rebel, you know, from the right, and it can express itself anywhere from being a juvenile delinquent to being a rebellious scientist like Galileo, who also had the Sun-Uranus.
 
 [01:02:05] Art Bell:  
-Yeah. So yes, well, anyway, look, these things do seem to be. I guess it's self I'll say self-evident. I cop to everything just about that it says about a Gemini. So that seems, on the face of it, Richard, to be an incredibly strong force. Now, maybe we can modify our behavior at the macro or even micro level, but at the end of the day, it kind of nails you down. That is to say, where the planets and everything were at the moment or the instant of your birth, it seems to be an extremely powerful force. And Western culture and science is in complete denial about it.
+Yeah. So yes, well, anyway, look, these things do seem to be. I guess it's self-evident. I'll say self-evident. I cop to everything just about that it says about a Gemini. So that seems, on the face of it, Richard, to be an incredibly strong force. Now, maybe we can modify our behavior at the macro or even micro level, but at the end of the day, it kind of nails you down. That is to say, where the planets and everything were at the moment or the instant of your birth, it seems to be an extremely powerful force. And Western culture and science is in complete denial about it.
 
 [01:02:56] Richard Tarnas:  
 Yes, I think much in line with a lot of the other themes that you treat in this show, there are certain areas of evidence and research that are just so threatening to the orthodox worldview that is maintained by our kind of cultural high priests, so to speak, that -
@@ -1022,7 +1022,7 @@ No question about it.
 And so I think it's just you know one of those kind of ironies of history that an astrologer both helped the timing of a lot of his actions and statements, but also seems to have influenced him in a direction that we're all grateful for now.
 
 [01:17:56] Art Bell:  
-Oh, no question about it, Richard. You probably- you might not know the answer to this, but how big an influence did that astrologer have on our national policy?
+Oh, no question about it, Richard. How- you probably- you might not know the answer to this, but how big an influence did that astrologer have on our national policy?
 
 [01:18:08] Richard Tarnas:  
 At that time?
@@ -1133,7 +1133,7 @@ Well, I think something that might be helpful for me to insert here into our con
 Yes.
 
 [01:27:44] Richard Tarnas:  
-That is the book that sets out the hundreds of pages, actually, of astrological evidence that is of evidence showing correlations between planetary alignments and human history. And unlike the earlier part of our discussion, where we are talking more about individuals and you know a birth chart, what's it like to be a Gemini and so forth, this is much more focused on the. The book itself is actually focused on the bigger picture of what I call collective archetypal dynamics and what world history goes through these large epochs in which a whole culture or many cultures throughout the world seem to become informed by a particular, like the zeitgeist, a certain spirit of the time, and so, for example,
+That is the book that sets out the hundreds of pages, actually, of astrological evidence that is of evidence showing correlations between planetary alignments and human history. And unlike the earlier part of our discussion, where we were talking more about individuals and you know a birth chart, what's it like to be a Gemini and so forth, this is much more focused on the. The book itself is actually focused on the bigger picture of what I call collective archetypal dynamics and what world history goes through these large epochs in which a whole culture or many cultures throughout the world seem to become informed by a particular, like the zeitgeist, a certain spirit of the time, and so, for example,
 
 [01:28:37] Art Bell:  
 Is all of that driven too by the same planetary bodies?
@@ -1319,7 +1319,7 @@ Yeah, and I think it seems to be much more plausible and comprehensive an explan
 But we want to understand the mechanism before we can begin to grasp and teach it, we need to understand the mechanism. And right now, they only look at gravitational influences, and that's not enough of a mechanism. So -
 
 [01:48:55] Richard Tarnas:  
-But thinking in terms of mechanism is right there a mistake. It's - that's the Newtonian Cartesian paradigm that always thinks in terms of mechanism.
+But thinking in terms of mechanism is right there a limitation. It's - that's the Newtonian Cartesian paradigm that always thinks in terms of mechanism.
 
 [01:49:06] Art Bell:  
 Well, we are stuck there, buddy.
