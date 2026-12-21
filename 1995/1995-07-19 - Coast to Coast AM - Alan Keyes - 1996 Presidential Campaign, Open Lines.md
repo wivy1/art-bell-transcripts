@@ -41,7 +41,7 @@ And so it was in that context that I stood forward and began to articulate in a 
 What do you think of Bob Dole's position on his pro-life position? A little shaky?
 
 [00:04:20] Alan Keyes:  
-Well, more than a little shaky, I think. But, but at the moment, entirely unclear. I think both Dole and Gramm have been very reluctant to deal with this issue in a forthright way, and even though they point to their record and talk about, 'Well, there I am. I don't have to say any more about it.' I think that the key thing that you have to do on the pro-life issue in America is to articulate it. That's what people who are in the national spotlight need to do. That's the way they exert leadership on those issues. So if they're not willing to talk about it, they're not really committed to it.
+Well, more than a little shaky, I think. But, but at the moment, entirely unclear. I think both Dole and Gramm have been very reluctant to deal with this issue in a forthright way, and even though they point to their record and talk about, 'Well, there I am. I don't have to say any more about it.' I think that the key thing that you have to do on the pro-life issue in America is to articulate it. That's what people who are in the national spotlight need to do. That's the way they exert leadership on this issue. So if they're not willing to talk about it, they're not really committed to it.
 
 [00:04:51] Art Bell:  
 All right. Well, you're cutting up the pro-life pie right now with Pat Buchanan. How would you define a difference between your position and his on pro-life?
@@ -137,7 +137,7 @@ What about the psychological survival of the the victim?
 [00:12:03] Alan Keyes:  
 Well, I think that you would want to do everything you can, but I think that in the context of that moral universe, you know, the mother also I would would understand that the innocent life of the child is not to be abused for the sake of the father, and I think that that moral balance would, would, you know, properly counsel prevent psychological damage from being permanent.
 
-They're going to be awful, I think, trauma to go through with rape anyway, whether a child that they are not, and the counseling that is needed to help someone survive the rape would have to take account of the need to prepare them also for the life of the child, including preparing them for the decision to make as to putting the child out to adoption or in other ways that would relieve the lifelong burden of the mother. I don't think that would necessarily be something that the mother would have to be burdened with forever. So you'd want to work with and counsel the mother to get her through this difficult situation. But I think you could do that in a way that would preserve as well the life of the child.
+There are going to be awful, I think, trauma to go through with rape anyway, whether a child is there or not, and the counseling that is needed to help someone survive the rape would have to take account of the need to prepare them also for the life of the child, including preparing them for the decision to make as to putting the child out to adoption or in other ways that would relieve the lifelong burden of the mother. I don't think that would necessarily be something that the mother would have to be burdened with forever. So you'd want to work with and counsel the mother to get her through this difficult situation. But I think you could do that in a way that would preserve as well the life of the child.
 
 [00:13:01] Art Bell:  
 All right. A tougher case: incest.
@@ -1176,10 +1176,10 @@ Because affirmative action is basically goals, they're not specific specific num
 So, so you mean they're they're goals that may not be enforced in any way whatsoever, correct?
 
 [01:44:50] Caller 11 (Charles):  
-Well, that's true.
+Well, I think that's true to the extent.
 
-[01:44:51] Art Bell:  
-But here's what the here's what the here's what the problem is.
+[01:44:51] Caller 11 (Charles):  
+But I think here's what the problem is.
 
 [01:44:55] Caller 11 (Charles):  
 There is still racism out there.
@@ -2474,7 +2474,7 @@ Hey, Art.
 Yes.
 
 [02:49:43] Caller 29 (Kathy):  
-Kathy again from Palm Desert. How you doing?
+This is Kathy again from Palm Desert. How you doing?
 
 [02:49:45] Art Bell:  
 I'm fine, Kathy.

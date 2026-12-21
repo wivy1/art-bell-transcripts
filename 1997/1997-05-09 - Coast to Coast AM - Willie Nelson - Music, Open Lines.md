@@ -2022,10 +2022,8 @@ That's what the guy told me. That's what the pastor told me. And he wouldn't let
 [01:41:56] Art Bell:  
 Now, where do you suppose a pastor might have got an idea like that, Willie?
 
-[01:41:59] Art Bell:  
-I I don't know.
-
-Are you serious? Are you?
+[01:41:59] Willie Nelson:  
+I don't know. Are you serious?
 
 [01:42:04] Caller 18 (Jeff):  
 Oh no, I'm serious. I can. It happened in '85 when I first moved to town.
@@ -2037,10 +2035,10 @@ Well, I can understand why anybody out there who's a really fanatical religious 
 Don't let your kids grow up to be like Willie."
 
 [01:42:26] Willie Nelson:  
-Yeah, there you
+Yeah, there you go.
 
 [01:42:26] Art Bell:  
-Go. you you think that you think that you've been around long enough so that you were in the old West one day, Willie? It seems like you were there.
+You you think that you think that you've been around long enough so that you were in the old West one day, Willie? It seems like you were there.
 
 [01:42:43] Willie Nelson:  
 Oh, I I probably I probably was, because I you know I really still think that way a lot.
@@ -2271,10 +2269,13 @@ Willie, this is a fellow named J.C. fancies himself to be a preacher.
 Country and western, but you give it a bad name. How about someone like Hank Williams, who sings good songs about the heartland?
 
 [01:52:13] Art Bell:  
-This is J.C. fancies himself to be a preacher, Willie. He's doing great. I have
+This is J.C. fancies himself to be a preacher, Willie.
+
+[01:52:17] Willie Nelson:  
+Oh, he's doing great.
 
 [01:52:19] Caller 23 (J.C.):  
-Administered the new revelation from the Lord, and you are against the Lord's work, just like the gentleman who told the gentleman with the T-shirt that he has to take that off, that he was causing disruption among those who are there to follow the true faith, and Art Bell, you know
+We have administered the new revelation from the Lord, and you are against the Lord's work, just like the gentleman who told the gentleman with the T-shirt that he has to take that off, that he was causing disruption among those who are there to follow the true faith, and Art Bell, you know
 
 [01:52:33] Art Bell:  
 Willie, he thinks I am the Antichrist.
