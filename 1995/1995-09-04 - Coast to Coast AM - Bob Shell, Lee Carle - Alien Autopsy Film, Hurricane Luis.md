@@ -1759,7 +1759,7 @@ And so, so then I suppose the government experts must gather and say, "What do w
 I doubt. I doubt that the whole fabric of society will collapse. I think some people will collapse, and we'll have to be gradually eased into the implications that all this has on us. The primary implication I would think being that mankind and humans aren't really the top of the, the ladder, that there's other things above us in the ladder in terms of intelligence and development and evolution and whatever else you want to talk about.
 
 [01:48:02] Art Bell:  
-Well, let me say this: the way this is developing, and I'm following the story. And if the story was beginning to lead me toward this being a fake, then at some point I would drop it, or I'd become disinterested, or I'd expose it as a fake. But the story is going just the other way. Do you- are you inclined to agree with that? In other words, each new thing we find out, much of what you've told us tonight, leads us toward thinking it is genuine. [unclear: Oh, that's know,] to respond by saying "little men from Mars," give me a break. Go back to regular programming is just a closed mind, a frightened mind.
+Well, let me say this: the way this is developing, and I'm following the story. And if the story was beginning to lead me toward this being a fake, then at some point I would drop it, or I'd become disinterested, or I'd expose it as a fake. But the story is going just the other way. Do you- are you inclined to agree with that? In other words, each new thing we find out, much of what you've told us tonight, leads us toward thinking it is genuine. You know, to respond by saying "little men from Mars," give me a break. Go back to regular programming is just a closed mind, a frightened mind.
 
 [01:48:40] Bob Shell:  
 Right.
@@ -2324,7 +2324,7 @@ What are the latest reports? Is this hurricane building and getting stronger? Do
 [02:18:44] Caller 18:  
 Well, right now we're moving at 9 miles per hour, and they say that the eye is still coming toward us between Saint Thomas, Saint Croix, and Puerto Rico.
 
-To have a watch out right now, and it's the, the baro- the metal- the baro millibars is right now at ninety, ninety-four point two. So it's getting the millibars are going back up. At last evening, it was like ninety, nine hundred and thirty-eight millibars. So it got right back up. So they say the stronger the millibars, the higher the wind goes.
+To have a watch out right now, and it's the, the baro- the metal- the baro millibars is right now at ninety, ninety-four point two. So it's getting the millibars are going back up. At last evening, it was like 938 millibars. So it got right back up. So they say the stronger the millibars, the higher the wind goes.
 
 [02:19:20] Art Bell:  
 So they think it is strengthening.
@@ -2426,7 +2426,7 @@ In fact, the governor made a decision after receiving the reports and indicating
 Art, I'm reading from an official communique from Government House and from Governor Roy Schneider. The Red Cross has begun preparing shelters for evacuation process. Shelters on Saint Croix will be open at 4 a.m. That's this morning already for those voluntarily choosing to evacuate their homes. Saint Thomas shelters are open at six o'clock this morning. That's a twenty-five minutes or so away. And on Saint John, the shelters are open at 7 a.m.
 
 [02:25:27] Lee Carle:  
-Of course, for those of you who don't know the Caribbean and know the American Virgin Islands, Saint John is our smaller island, more pristine. But there are a number of residents there, of course, and they're listening right now, as well as, as well as Saint Croix and all of the islands.
+Of course, for those of you who don't know the Caribbean and know the American Virgin Islands, Saint John is our smaller island, more pristine. But there are a number of residents there, of course, and they're listening right now, as well as Saint Croix and all of the islands.
 
 [02:25:41] Art Bell:  
 Okay, so you are heard. WSTA is heard throughout the islands.
