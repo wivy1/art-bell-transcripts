@@ -1349,7 +1349,7 @@ All right. Well, thank you. Sorry to cut you off a little early. I think isn't t
 Hi, Art.
 
 [01:44:27] Art Bell:  
-How you doing, bud?
+How are you doing, bud?
 
 [01:44:28] Caller 17 (Rob):  
 Hi, thank you, sir, for your time. This is great. This is really a privilege to speak with you. And thanks a lot for putting J.C. on because you scattered my thoughts. I thought I had everything figured out that I wanted to ask you, but I actually thought of a few things that I wanted to ask J.C.
@@ -1745,7 +1745,7 @@ Good morning, Art. This is.
 Good morning.
 
 [02:05:24] Caller 23 (Greg):  
-I'm calling you from Cape Cod. I'm sitting on my deck, enjoying your show, and the most absolute spectacular meteor shower I've ever seen.
+I'm calling you from Cape Cod. I'm sitting on my deck, enjoying your show in the most absolute spectacular meteor shower I've ever seen.
 
 [02:05:34] Art Bell:  
 Oh, no kidding!
@@ -1907,7 +1907,7 @@ It stays about 74, 75 degrees year round.
 Wow!
 
 [02:14:01] Caller 25 (Remo):  
-Oh, it's one.
+Oh, it's wonderful.
 
 [02:14:01] Art Bell:  
 I have never talked to. I've talked to a person who lived in a missile silo, but you're the first coal mine
@@ -2099,7 +2099,7 @@ I believe that. I believe that with this, they can come. I don't know how far in
 I'm starting to wonder if there's really anything at all that we can imagine that we cannot do. I mean, almost everything that we've heard about in science fiction. Now here comes invisibility. Everything we've heard about that we always thought was laughable or interesting and science fiction is beginning to come true.
 
 [02:31:05] Caller 29 (Linda):  
-Well, Art, I believe that I've been here before, and I feel what I'm doing, and I know you've been here before. The way you speak, the what you know, and your I guess your master mastering way you speak with people, and what you and the things that you just lead into so naturally. I think that well, I have two copies again of Edgar Cayce's Atlantis in my possession, I read it years ago, but now of a sudden two come into my possession. I thought, is this a sign? And then when you had that guest on the weekend, that he said, a couple of generations ahead, he had this vision or knowledge that millions were going to be terribly demolished, abolished. Do you remember that guest?
+Well, Art, I believe that I've been here before, and I feel what I'm doing, and I know you've been here before. The way you speak, the what you know, and your I guess your master mastering way you speak with people, and what you and the things that you just lean into so naturally. I think that well, I have two copies again of Edgar Cayce's Atlantis in my possession, I read it years ago, but now of a sudden two come into my possession. I thought, is this a sign? And then when you had that guest on the weekend, that he said, a couple of generations ahead, he had this vision or knowledge that millions were going to be terribly demolished, abolished. Do you remember that guest?
 
 [02:31:53] Art Bell:  
 Demolished, perhaps, yes.
