@@ -286,16 +286,16 @@ Art.
 Yes.
 
 [00:38:42] Caller 8:  
-Okay, I've been listening to you for decades and decades. No, no, no. I've been listening since '93, but as from yesterday night, somebody said they'd been saying something like that. But I wanted to comment about you talking about making a trip to Vietnam. I know you were thinking about it,
+Okay, I've been listening to you for decades and decades. No, no, no. I've been listening to you since '93, but it was from yesterday night, somebody said they'd been saying something like that. But I wanted to comment about you talking about making a trip to Vietnam. I know you were thinking about it,
 
 [00:39:04] Art Bell:  
 Thinking hard about it. Yes,
 
 [00:39:06] Caller 8:  
-I went back myself in '95 and -
+I went back myself in '95.
 
 [00:39:09] Art Bell:  
-How did it go?
+And how did it go?
 
 [00:39:11] Caller 8:  
 Pardon?

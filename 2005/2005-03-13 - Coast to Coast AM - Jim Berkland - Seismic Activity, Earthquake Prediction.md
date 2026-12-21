@@ -1189,10 +1189,10 @@ So many things to talk about with Jim Berkland, but we were with animals back, s
 Jim?
 
 [01:30:11] Jim Berkland:  
-Yo.
+Sure.
 
 [01:30:12] Art Bell:  
-So, what? How are you going to develop this thing with animals? Are you going to go further with it? I know now you watch, you know, the lost and found, the animals that run away, that sort of thing.
+So how are you going to develop this thing with animals? Are you going to go further with it? I know now you watch, you know, the lost and found, the animals that run away, that sort of thing.
 
 [01:30:25] Jim Berkland:  
 Yes, I have the daily records now for since 1979 for a couple of newspapers, and so I can if a quake comes up, I can demonstrate how the animals showed it before the World Series quake, which I named in the newspaper four days before it happened. Instead of having four or five missing cat ads, we had 27, the all-time record at that point, and we had 58 missing dog ads instead of the normal 15 or 20.
@@ -1525,7 +1525,7 @@ I read a book by that title of May you know 5/5/2005, probably seven eight years
 All right, well, let's look into that. Sure, people have been talking about that forever, and some people would say the other planets have so little gravitational effect that line up any way they want. It doesn't compare much to, for example, the effect of the moon. What do you say, Jim?
 
 [01:56:43] Jim Berkland:  
-Art, you're so right. I would have, you know, kept an open mind on it, but when you have all the other planets, the tide raising force varies with the cube of the distance, and varies with the mass and the cube of the distance, and so these planets are out so far that really planets and stars have no effect on our crust. Now, if there's something magical, astrological, then it ought to work. I mean, if it if that worked, we would see it. I have yet to have an astrological prediction come true, but I've had a number of postdictions. People say, "Oh yeah, we could have predicted that because Uranus is trine Jupiter or something." But if you combine all of the gravitational forces from the rest of the planets, there'd be less than one thousandth the effect that the Moon has. So unless we're looking for a trigger on a trigger, it's just not there. So I don't worry about that 5/5/05 thing at all.
+Art, you're so right. I would have, you know, kept an open mind on it, but when you have all the other planets, the tide raising force varies with the cube of the distance, and it varies with the mass and the cube of the distance, and so these planets are out so far that really planets and stars have no effect on our crust. Now, if there's something magical, astrological, then it ought to work. I mean, if it if that worked, we would see it. I have yet to have an astrological prediction come true, but I've had a number of postdictions. People say, "Oh yeah, we could have predicted that because Uranus is trine Jupiter or something." But if you combine all of the gravitational forces from the rest of the planets, there'd be less than one thousandth the effect that the Moon has. So unless we're looking for a trigger on a trigger, it's just not there. So I don't worry about that 5/5/05 thing at all.
 
 [01:57:47] Art Bell:  
 With regard to your colleagues, somebody fast blasted me that it was jealousy. With regard to the way they treated you, Jim. Now, do you think jealousy is at the core of it? With regard to your making predictions, or do you think that some other something else, just sort of a piling on professional?
@@ -2026,7 +2026,7 @@ So there are these kinds of clues that develop, and the people just turn their b
 Well, it's important that you be comfortable with what you're doing because it's very controversial, and without that comfort, there'd be a lot of rough moments. No question about it, Jim.
 
 [02:26:05] Jim Berkland:  
-Let me tell you, I just got a somebody named Woody and Astoria says brief little message on my website. "Has Jim just lent credibility to Art Bell?" You've got the problem too.
+Well, let me tell you, I just got somebody named Woody and Astoria says brief little message on my website. "Has Jim just lent credibility to Art Bell?" You've got the problem too.
 
 [02:26:20] Art Bell:  
 All right, Jim. You're on the air with Jim Berkland. Good morning.

@@ -107,7 +107,7 @@ Actually, I've got to. I don't want to talk about it, Ian. It's in my mind. Okay
 Well, we'll book the interview two years from now when you get it done and published. Okay.
 
 [00:24:09] Art Bell:  
-All right, Ian. Look forward to tomorrow's tomorrow night with Ian Punnett. All right, that sounds good. That sounds interesting. Yeah, I'd love to write a novel. Why not? It's been there for- in my mind now for quite a while. That's the way books are. They kind of brew inside you until you get ready, and then you start.
+All right, Ian. Look forward to Jim Marrs tomorrow night with Ian Punnett. All right, that sounds good. That sounds interesting. Yeah, I'd love to write a novel. Why not? It's been there for- in my mind now for quite a while. That's the way books are. They kind of brew inside you until you get ready, and then you start.
 
 All right, in a moment, Barbara McBeath, Brendan Cook, and the Ghost Investigators Society. All right, let me read a little bit from the GIS website. It says the society is comprised of five individuals who have come together due to a common interest-ghosts. Every member has an equal standing in the society. There's no one of higher status than any other. I don't think they have a secret handshake. Some members may have more knowledge or have had more experiences on the subject, but all members have equal status. There's a coordinator to notify members of meetings, events, and investigations, and on occasion there will be a spokesperson when needed. But there is no founder, no president, or any other such titled person. Even though we enjoy what we do and we have fun when conducting any investigation, we're also very serious about what we do.
 
@@ -1281,7 +1281,7 @@ That OnStar commercial was pretty cute. I, you know, how disappointing it would 
 All right, EVPs are what we're all about. We'll try and, we've got some real whoppers coming up, so we'll try and get through them in this half hour, and devote the following hour to your calls if we can do that. So Brendan and Barbara, on to number 16. Tell me where it was recorded.
 
 [01:41:20] Barbara McBeath:  
-All right, I believe these last ones were recorded in the same house. And this correct this house is in an area that was one of the first Mormon settlements in Utah. They have found graves there in this location that they didn't know were there, just from construction projects that have been going on around there. And you're going to there's a lot of things have taken place in this house over the years, and you're going to hear Brendan say, "I'm going to walk down and try to find Brian," who was a gentleman that was with us on this particular night. Let me look here, and he timestamps it at 8:23, and he says, "I am now leaving," and you'll hear him leave and close the door. And no one else was in the house, and then you'll hear the EVP say, "Get out!" after Brendan leaves.
+All right, I believe these last ones were recorded in the same house. And this house is in an area that was one of the first Mormon settlements in Utah. They have found graves there in this location that they didn't know were there, just from construction projects that have been going on around there. And you're going to there's a lot of things have taken place in this house over the years, and you're going to hear Brendan say, "I'm going to walk down and try to find Brian," who was a gentleman that was with us on this particular night. Let me look here, and he timestamps it at 8:23, and he says, "I am now leaving," and you'll hear him leave and close the door. And no one else was in the house, and then you'll hear the EVP say, "Get out!" after Brendan leaves.
 
 [01:42:24] Art Bell:  
 Get out. Okay. All right. Number 16, please.
@@ -1590,7 +1590,7 @@ Hi. Hi. Hello. Can you hear me?
 Sure.
 
 [02:11:18] Caller 3 (Marcia):  
-Okay. Well, I've had a similar experience in my house. I have a walk-in closet with attic access, and plain as day, very angry. I heard FUB come from my attic, and I've had lots of experiences in my house. I've had a lamp where I plugged it in, turned it on, I unplugged it, and the light bulb, the light still stayed on until I thought in my head, how could the light still be on, and then it would click off.
+Okay. Well, I've had a similar experience in my house. I have a walk-in closet with attic access, and plain as day, very angry. I heard F-U-B come from my attic, and I've had lots of experiences in my house. I've had a lamp where I plugged it in, turned it on, I unplugged it, and the light bulb, the light still stayed on until I thought in my head, how could the light still be on, and then it would click off.
 
 [02:11:52] Barbara McBeath:  
 Have you recorded? Have you tried to record?
