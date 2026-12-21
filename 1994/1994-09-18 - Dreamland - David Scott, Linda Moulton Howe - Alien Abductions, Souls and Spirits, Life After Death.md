@@ -117,7 +117,7 @@ Thank you, Art.
 [00:13:42] Art Bell:  
 Take care. I don't know that we're not going into, quote, a situation. We are going into one, but it is not going to be as, at least at the very moment they hit the shores, as contentious as it might have been. So we'll be examining this whole question of what's going on with Haiti over the next 24 hours, no doubt, talking about it on the syndicated program.
 
-In a moment, David Scott- I think you'll find him a fascinating guy- will be talking about life after death. Think Mike Rigby is David's mentor and helped bring him here, and I think you're going to enjoy it. And we'll get to David Scott in just a moment.
+In a moment, David Scott- I think you'll find him a fascinating guy- will be talking about life after death. I think Mike Rigby is David's mentor and helped bring him here, and I think you're going to enjoy it. And we'll get to David Scott in just a moment.
 
 A sense of humor and perspective are what is needed to get through this life, according to David. He's a musician, songwriter, author, philosopher, student of quantum physics, and seeker after spiritual truth. All these things and more are parts that make David who and what he is, a human being like any other, trying to get through life and make some sense out of it all. Besides, author of the soon-to-be-released book "Way of the Ultimate Warrior," David stresses the importance of creating a solid spiritual foundation in one's life as a way to battle many obstacles and challenges that one faces as they sojourn upon the earth. Understanding the varying degrees of spirituality and beliefs of others, David focuses on principles that will surely assist anyone desiring to create their own heaven on earth, while all around them there is chaos.
 
@@ -174,7 +174,7 @@ Absolutely.
 [00:20:23] David Scott:  
 And she experienced the, the opportunity to go to a plane of existence that is far higher than what others have described in their experiences. She says she actually met Christ and was permitted to tour around the universe, so to speak, and see all the creations of God.
 
-And in that, in that setting there, she was able to, as she called it, a life review. Whereas she not- and this is the interesting thing that I thought was fascinating, because it's just not her that was relating this story about the life review. It was many others, where she said that not only does she have the opportunity to see her life, but she had the opportunity to view it from the perspective of the individual that she was relating with at the time.
+And in that, in that setting there, she was able to, as she called it, a life review. And this is the interesting thing that I thought was fascinating, because it's just not her that was relating this story about the life review. It was many others, where she said that not only does she have the opportunity to see her life, but she had the opportunity to view it from the perspective of the individual that she was relating with at the time.
 
 For instance, if you hurt someone's feelings, not only were you able to see you hurting that person's feelings, but you were also able to feel how that person felt when their feelings were hurt.
 
@@ -1499,7 +1499,7 @@ Yes.
 And somehow or another, if this entity is what we all think it's cracked up to be, she wouldn't mind.
 
 [01:51:34] David Scott:  
-Absolutely. And you- and you are going to discover that things that you once believed aren't true, and things that you believed were true are not. You are going to come to the- you're going to understand. You're going to know everything eventually. It doesn't matter if you know it all at one time.
+Absolutely. And you're going to discover that things that you once believed aren't true, and things that you believed were true are not. You are going to come to the- you're going to understand. You're going to know everything eventually. It doesn't matter if you know it all at one time.
 
 [01:51:49] Art Bell:  
 All right, on the first-time caller line, you're on the air with David Scott. Good evening.
@@ -1568,7 +1568,7 @@ Well, yeah, that's significant, which can't be accounted for, in my opinion, in 
 Would you like to see experiments of the same sort repeated if it could be done in this modern day?
 
 [01:56:03] David Scott:  
-Ah, well, you know, Art, I look at that, and it would be wonderful if you could actually prove through scientific methods the existence of a spirit. But it would- it wouldn't really matter anyway because people are going to believe what they want to believe.
+Ah, well, you know, Art, I look at that, and it would be wonderful if you could actually prove through scientific methods the existence of a spirit. But it wouldn't really matter anyway because people are going to believe what they want to believe.
 
 [01:56:20] Art Bell:  
 Well, that's true. Back to the phones. A lot of people want to talk to you. Toll-free line. You're on the air with David Scott. Hi, where are you calling from, please?
@@ -1774,7 +1774,7 @@ Wichita.
 Andy. Wichita, yes, sir.
 
 [02:05:33] Caller 25:  
-I just want to give you- I'm a born-again Christian, so I get a little perspective. The one thing I wanted, I just want to make a couple quick points. One, Hebrews 9:27 says it says that it's committed to men once they die, then to judgment. So you can only accept Christ here on this earth, and after you die, your fate is determined. And once you die, the Bible says that either your spirit goes into eternal Hades, or eternal waiting place for the final judgment, or it goes to be with the Lord in heaven.
+I just want to give you- I'm a born-again Christian, so I get a little perspective. The one thing I wanted, I just want to make a couple quick points. One, Hebrews 9:27 says it says that it's committed to men once to die, then to judgment. So you can only accept Christ here on this earth, and after you die, your fate is determined. And once you die, the Bible says that either your spirit goes into eternal Hades, or eternal waiting place for the final judgment, or it goes to be with the Lord in heaven.
 
 [02:06:07] Art Bell:  
 But, but as far as you're concerned, no negotiating in the spirit world, huh?

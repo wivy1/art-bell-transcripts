@@ -2963,7 +2963,7 @@ I didn't get the sense that he hadn't. I got the sense that he believed me total
 Oh, really?
 
 [02:22:47] Pamela Reynolds:  
-Immediately, and I have no way of knowing why he believed me, other than, like I said, I assumed that his being in touch with life and death every day, I assumed that this was common occurrence, and would later find out, on no contraire, not with this operation.
+Immediately, and I have no way of knowing why he believed me, other than, like I said, I assumed that his being in touch with life and death every day, I assumed that this was common occurrence, and would later find out, au contraire, not with this operation.
 
 [02:23:09] Art Bell:  
 Anything else, caller?

@@ -283,7 +283,7 @@ And I'm just wondering what, how can you know for sure that she did not research
 [00:28:42] Bruce Goldberg:  
 Because the only way she was not a member of the family. Okay, that that's a given. She was from a totally different part of the country. And even if she did research the facts, you see, I'll accept that premise. The problem here is that this is now one of the most documented cases of the century. It's even better than the Bridey Murphy case because now we have the real. We call her Ivy. Is it not her real name? But that's what I call her. If she did research the facts, she would have given all the information that was in the newspaper reports, including the false data of her age and the son's name. It's true. She could not possibly have known that.
 
-In fact, I say I had I had an interesting confrontation. I was doing an interview of a day before the movie. The movie aired May 17, and on May 16, I was interviewed on WGR radio in Buffalo, which is a 50,000-watt station, which I've worked with for about 12 years or so. I've done interviews on and off over the years.
+In fact, I tell you, I had an interesting confrontation. I was doing an interview of a day before the movie. The movie aired May 17, and on May 16, I was interviewed on WGR radio in Buffalo, which is a 50,000-watt station, which I've worked with for about 12 years or so. I've done interviews on and off over the years.
 
 [00:29:27] Art Bell:  
 Right.
@@ -307,7 +307,7 @@ And I spoke. The gentleman was very nice gentleman. He's a supervisor, and he sa
 Right.
 
 [00:30:27] Bruce Goldberg:  
-So what he did was totally validate the idea that no, so she could not have possibly known. There's no way she could have known it. Not only that, but Grace knows what people don't know unless they read the new book, is that this is a woman whose family disowned her. I mean, nobody wants. There's no pictures of her. There's no. There's. I mean, there's. There's legal records of her marriage and her birth and her death certificate, of course. But there's no. This is not the person that people, you know, talk about at Thanksgiving dinner. This is a woman who was just like, just you know, just ostracized, if you will. So there's no way that it's physically impossible for her without getting into Department of Health records, unless she did a James Bond routine. There's no way she could have possibly gotten that information, and that makes it extremely very valuable, especially those two facts.
+So what he did was totally validate the idea that she could not have possibly known. There's no way she could have known it. Not only that, but Grace knows what people don't know unless they read the new book, is that this is a woman whose family disowned her. I mean, nobody wants. There's no pictures of her. There's no. There's. I mean, there's. There's legal records of her marriage and her birth and her death certificate, of course. But there's no. This is not the person that people, you know, talk about at Thanksgiving dinner. This is a woman who was just like, just you know, just ostracized, if you will. So there's no way that it's physically impossible for her without getting into Department of Health records, unless she did a James Bond routine. There's no way she could have possibly gotten that information, and that makes it extremely very valuable, especially those two facts.
 
 So, so now in John Mack's case, I don't know about that case, but I'll tell you one thing. I guarantee I can tell you the source. The source is most likely an organization called CSICOP, based in Buffalo, New York, by a man named Paul Kurtz, a name I'm sure you probably know. He's a parapsychological debunker who likes to use magicians to set up people. But this woman not only was she not, do I know she was not set up because of that? But here's another interesting fact.
 
@@ -961,7 +961,7 @@ Well, it wasn't me nor a relative of mine. But I'll tell you one thing: when I d
 I find that incredible. I've had root canals. I know root canals. I hate them all. My God, you can really do that, Doctor?
 
 [01:33:47] Bruce Goldberg:  
-Oh, sure. Well, not I'm retired now at a very young age. But did you have a question, sir, though, about about your experiences?
+Oh, sure. Well, I'm retired now at a very young age. But did you have a question, sir, though, about about your experiences?
 
 [01:33:52] Caller 5:  
 Well, no. I just wanted to. I was hoping it was the same, Doctor Goldberg. We had no hypnosis either. But Art and I would like you to know, as you probably know, that to along with a different time span and all the experience, to know one woman well is to know all women.
@@ -1228,7 +1228,7 @@ Right. If karmically, it's your time to go. It's your time to go. But remember, 
 And so it is with the soul and life. All right, on the toll-free line, you're on the air. Hi.
 
 [01:50:49] Caller 12:  
-This is that liberal in Memphis who those liberal ideas are as far up in space as this guy's.
+This is that liberal in Memphis whose liberal ideas are as far up in space as this guy's.
 
 [01:50:56] Art Bell:  
 All right. When people say that to you, you're spaced out. It's ridiculous. How do you respond? I mean, after listening to all of this, if he is not convinced or at least curious, and still regards it as spaced out comic book stuff, what do you say to somebody?
@@ -1278,7 +1278,7 @@ And I did do that, and I picked the one that was the highest,
 Right?
 
 [01:52:51] Caller 13 (Joyce):  
-That I saw as the highest, and can't say that I've really seen a a big physical or mental change in this lifetime. Just more of a spiritual shift in in attitude.
+That I saw as the highest, and I can't say that I've really seen a a big physical or mental change in this lifetime. Just more of a spiritual shift in in attitude.
 
 [01:53:03] Bruce Goldberg:  
 See, that that's the point that you say future lives. You really were referring to age progression in this life, I assume.
