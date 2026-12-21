@@ -563,10 +563,10 @@ All right. Well, here come some of the ladies and gentlemen. first time caller l
 Good morning.
 
 [01:30:04] Art Bell:  
-Good morning,
+Good morning, sir.
 
 [01:30:05] Caller 1 (Marco):  
-Sir. I want to first say that neither one of you are in trouble with me.
+I want to first say that neither one of you are in trouble with me.
 
 [01:30:07] Art Bell:  
 Well, where is me? Where are you?
@@ -1039,10 +1039,10 @@ Yes, and I was wondering what he, Robert Morning Sky, thought on what his though
 Well, I bet he thinks synchronicity, but Robert.
 
 [02:20:30] Robert Morning Sky:  
-Well, I think absolutely that's the case. Isn't that a fascinating coincidence? I am not familiar with all of the prophecies you've been talking about in the comments. I'd be very honest. I have not had a very good experience with the professional circuit. I don't know if this gentleman is on the circuit. I have stayed very clear of a lot of the other prophets and prophecies and visionaries, only so that I not be let's say suggested or led, however. I guess it is not a surprise that what we are saying and what this other gentleman is saying is, gee, what a remarkable coincidence,
+Well, I think absolutely that's the case. Isn't that a fascinating coincidence? I am not familiar with all of the prophecies you've been talking about in the comments. I'd be very honest. I have not had a very good experience with the professional circuit. I don't know if this gentleman is on the circuit. I have stayed very clear of a lot of the other prophets and prophecies and visionaries, only so that I not be let's say suggested or led, however. I guess it is not a surprise that what we are saying and what this other gentleman is saying is, gee, what a remarkable coincidence, isn't it? Amazing stuff.
 
 [02:21:11] Art Bell:  
-Isn't it? Amazing stuff. Amazing stuff. Wildcard line, you're on the air with Robert Morning Sky. Good morning. Hello there. Going once, going twice, gone. East of the Rockies, you're on the air with Robert Morning Sky. Hello.
+Amazing stuff. Wildcard line, you're on the air with Robert Morning Sky. Good morning. Hello there. Going once, going twice, gone. East of the Rockies, you're on the air with Robert Morning Sky. Hello.
 
 [02:21:24] Caller 12 (Tom):  
 Yes, good morning. This is Tom in Minnesota.
