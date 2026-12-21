@@ -777,7 +777,7 @@ Yeah.
 So you can.
 
 [00:50:13] Hank Wesselman:  
-We're actually involved in some extraordinary stuff, Art. We have found a very early kind of human. In 94, 95, a professor at Berkeley named Tim White, somebody I've known for oh, best part of 25 years, he invited me to go into the field with his expedition in northeastern Ethiopia, in the Middle Awash region, where he had a series of deposits which, at that time, known were known to date to around, you know, four and a half to five million years old. We're now back to almost six.
+We're actually involved in some extraordinary stuff, Art. We have found a very early kind of human. In 94, 95, a professor at Berkeley named Tim White, somebody I've known for oh, the best part of 25 years, he invited me to go into the field with his expedition in northeastern Ethiopia, in the Middle Awash region, where he had a series of deposits which, at that time, known were known to date to around, you know, four and a half to five million years old. We're now back to almost six.
 
 [00:50:42] Art Bell:  
 Wow.
@@ -792,7 +792,7 @@ You did just say back six million years.
 Yeah.
 
 [00:50:59] Art Bell:  
-Gee, that'd be about let's just one day to equal one million dollar one million dollars one day to equal one million years for God.
+Gee, that'd be about let's say, one day to equal one million dollar one million dollars one day to equal one million years for God.
 
 [00:51:08] Hank Wesselman:  
 I guess you could say that.
@@ -966,7 +966,7 @@ Well, you know,
 I'm listen. I'm with you. You know, the science is pretty hard, and you know, it does appear that's the way it was. It really does appear that way. I don't see how it can be denied. I, you know, but I mean, you can't tamper with faith. There, on the other hand, well, you can, I guess, if you have an eighteen-hour plane flight. I, all right, look, we came here to talk about other things anyway, and so I have a series of questions. One about transformational community. What, what are, what's the transformational community, and what is that?
 
 [01:02:02] Hank Wesselman:  
-Well, you know, there's something very interesting going on in Western society. There's a general awakening. You could call it a spiritual awakening, which is happening among a very disparate group of people. these are people who are found in every walk of life and every community. This is a sort of a-you could call it a cultural revitalization movement in which a large number of people are aware of the fact that our old story isn't working so well anymore, and that we need to write a new story.
+Well, you know, there's something very interesting going on in Western society. There's a general awakening. You could call it a spiritual awakening, which is happening among a very disparate group of people. these are people who are found in every walk of life, in every community. This is a sort of a-you could call it a cultural revitalization movement in which a large number of people are aware of the fact that our old story isn't working so well anymore, and that we need to write a new story.
 
 [01:02:33] Art Bell:  
 Yeah,
@@ -1376,7 +1376,7 @@ By the way, a lot of people in the audience, and I'm sorry to interrupt you, wil
 Berkeley,
 
 [01:27:52] Art Bell:  
-Berkeley, huh? Well, no wonder he was floating up out of the tents. So you want to dismiss that?
+Berkeley, huh? Well, no wonder you was floating up out of the tents. So you want to dismiss that?
 
 [01:27:59] Hank Wesselman:  
 Well, you know, as I've said, I was very straight in the '70s. I, you know, I was helping to run these field expeditions. I was doing high-powered science in in a lab, the lab of human evolutionary studies.
