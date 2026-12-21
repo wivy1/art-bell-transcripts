@@ -610,7 +610,7 @@ Well, methane is a more powerful greenhouse gas molecule for molecule, but there
 Okay, caller.
 
 [01:42:36] Caller 6 (Steve):  
-Okay, but the next thing I want to touch on too is you know I, you know as a diesel technician, you know I see the bottom line of all these, you know, emission choke holds that everybody's the government is requiring of the automotive manufacturing companies. What I don't see anybody talking about is the agricultural industry, and but I went. What I mean by that is the agriculture in raising and slaughtering livestock and producing methane. And from what I understand, in a few documentaries and a lot of literature that I've read, that the methane that these farms are producing is actually putting a lot more methane in the atmosphere, which causes what you're seeing is a more powerful, but short, um, greenhouse gas-
+Okay, but the next thing I want to touch on too is you know I, you know as a diesel technician, you know I see the bottom line of all these, you know, emission choke holds that everybody's the government is requiring of the automotive manufacturing companies. What I don't see anybody talking about is the agricultural industry, and but I went. What I mean by that is the agriculture in raising and slaughtering livestock and producing methane. And from what I understand, in a few documentaries and a lot of literature that I've read, that the methane that these farms are producing is actually putting a lot more methane in the atmosphere, which causes what you're saying is a more powerful, but short, um, greenhouse gas-
 
 [01:43:33] Art Bell:  
 But shorter-lived, he said.
