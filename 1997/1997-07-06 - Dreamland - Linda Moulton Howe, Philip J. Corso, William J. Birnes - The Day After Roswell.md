@@ -815,7 +815,13 @@ About one minute, Linda.
 Chief of Research and Development in the Pentagon. I envision expeditions, development of the proposal to establish a lunar outpost to be of critical importance to the United States Army of the future. This evaluation is apparently shared by the Chief of Staff in view of his expeditious approval and enthusiastic endorsement of initiation of the study, which said there is a requirement for a manned military outpost on the Moon. The lunar outpost is required to develop and protect potential United States interests on the Moon, to develop techniques in Moon-based surveillance of the Earth and space, in communications relay, and in operations on the surface of the Moon to serve as a base for exploration of the Moon, for further exploration into space, and for military operations on the Moon if required, and to support scientific investigations on the moon.
 
 [01:51:01] Art Bell:  
-When we come back, we'll have... Linda, I need to understand. Did the colonel say that he... Or only that it was based on the technology we were developing or trying to develop?
+When we come back, we'll have... Linda, I need to understand. Did the colonel say that we actually did that, went to the Moon?
+
+[01:51:08] Linda Moulton Howe:  
+Oh, no.
+
+[01:51:09] Art Bell:  
+Or only that it was proposed based on the technology we were developing or trying to develop?
 
 [01:51:14] Linda Moulton Howe:  
 Yeah, General Trudeau wanted this done, and this was all drawn up as a plan, and it was going forward like an extension of General Trudeau's getting these artifacts. I understand.

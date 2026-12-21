@@ -2007,10 +2007,10 @@ I'm not sure I like that. In other words, unless you go with the echo or endless
 Yes, it could be an echo.
 
 [02:43:30] Art Bell:  
-Yeah, if it's not an echo, then I'm troubled greatly by it because if monks are stuck here for some reason and nuns, then you know I'm definitely stuck here. Yeah, one way to think about it, Laurie. You've been a real pleasure to have on the air, and again, I want to plug your book for you. It's called Hollywood Haunted, and people can get it at `amazon.com`. Or really cool is an autographed copy, and you can get that by calling. By the way, is that hour number?
+Yeah, if it's not an echo, then I'm troubled greatly by it because if monks are stuck here for some reason and nuns, then you know I'm definitely stuck here. Yeah, one way to think about it, Laurie. You've been a real pleasure to have on the air, and again, I want to plug your book for you. It's called Hollywood Haunted, and people can get it at `amazon.com`. Or really cool is an autographed copy, and you can get that by calling. By the way, is that a 24-hour number?
 
 [02:44:02] Laurie Jacobson:  
-I know it isn't.
+No, it isn't.
 
 [02:44:03] Art Bell:  
 It isn't.
