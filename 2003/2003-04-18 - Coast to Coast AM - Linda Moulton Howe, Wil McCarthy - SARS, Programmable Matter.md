@@ -1514,7 +1514,7 @@ Right. So yeah, you want to avoid those dangers if you're careful at the start, 
 This year, it's not about oil. Wildcard line, you're on the air with Wil McCarthy. Hello.
 
 [02:16:57] Caller 2 (Karen):  
-Hi, Wil.
+Hi, Wil. Some of your-
 
 [02:17:00] Caller 2 (Karen):  
 This is Karen from Iowa, listening on WMT. Your houses that you're talking about how manipulate sunlight and things that sounds really neat. I had a challenge twenty five years ago to design a house 50 years in the future, in a college term paper type, and I really soul searched on this and I designed a house that was two stories, was three foot concrete, had four windows in the house, but yet there was a window in every room because the windows were on each corner. On the top of the house was a greenhouse and solar panels on the sides and a windmill to hook up your car.

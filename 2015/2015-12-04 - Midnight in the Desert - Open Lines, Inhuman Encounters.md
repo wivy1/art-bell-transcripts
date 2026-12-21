@@ -172,7 +172,7 @@ Okay, you sound far away. Are you on a speakerphone?
 No. Can you hear me now?
 
 [00:21:33] Art Bell:  
-Right. Get closer. Closer. And it's. Are you're in a vehicle of some kind, right?
+Right. Get closer. Closer. And it's... You're in a vehicle of some kind, right?
 
 [00:21:37] Caller 2 (Aisa):  
 Yes.
@@ -688,7 +688,7 @@ Well, I'm from Michigan originally, and now live in New Mexico. But when we were
 Mm-hmm.
 
 [00:47:30] Caller 8:  
-So my mom always used to tell us kids, "If we didn't behave. You know, this monster would come and get us. Go to bed, be quiet." So we decided, you know, let's go to bed. All of us kids. There were six of us, and we were poor, so we all slept in this big room, giant room together. And my oldest sister, there's six kids, so she's she goes up to shut the curtains this night. And I can already tell the story because it's hard. I've never told the story publicly to too many people. So, because I always thought people aren't going to believe this, so I watched my sister. The rest of us were just kind of watching her walk up to the window to close the curtains. As she puts her hands up to the curtains to draw the curtains closed, we saw what we thought was the devil, and it was just the scariest thing we could have ever imagined that we would ever see.
+So my mom always used to tell us kids, "If we didn't behave. You know, this monster would come and get us. Go to bed, be quiet." So we decided, you know, let's go to bed. All of us kids. There were six of us, and we were poor, so we all slept in this big room, giant room together. And my oldest sister, there's six kids, so she's she goes up to shut the curtains this night. And I can already tell the story because it's hard. I've never told the story publicly to too many people. So, because I always thought people aren't going to believe this, so I watched my sister. The rest of us were just kind of watching her walk up to the window to close the curtains. As she puts her hands up to the curtains to draw the curtains closed, we saw what we thought was the devil, and it was just the scariest thing we could ever imagine that we would ever see.
 
 [00:48:20] Art Bell:  
 Well, what describe it? What did it look like?
@@ -1681,7 +1681,7 @@ She was so scared.
 Your aunt? After you help her out? Oh my goodness! Then she leaves you in the parking lot with this grotesque, horrible thing.
 
 [01:38:53] Caller 17:  
-Well, that's the thing. I look back at her because I had to have turned white. You know what I mean? Because I turned right back around because I'm so scared, and when I turn back, it is gone. And so I was-I sat there thinking, "There's no way this could have just happened. There's no way." I'm thinking, like maybe it's PTSD, blah blah blah. But she saw this. You know what I mean? She's the one who got all scared at this. So I couldn't even get a hold of her.
+Well, that's the thing. I look back at her because I had to have turned white. You know what I mean? Because I turned right back around because I'm so scared. And then when I turned back, it was gone. And so I was-I sat there thinking, "There's no way this could have just happened. There's no way." I'm thinking, like maybe it's PTSD, blah blah blah. But she saw this. You know what I mean? She's the one who got all scared at this. So I couldn't even get a hold of her.
 
 [01:39:18] Art Bell:  
 So scared, she squeaked.
