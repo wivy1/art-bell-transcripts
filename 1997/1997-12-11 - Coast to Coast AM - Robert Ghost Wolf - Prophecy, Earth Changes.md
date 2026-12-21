@@ -752,7 +752,7 @@ Okay, the seven thunders. I guess that is sort of a chronicle of what is going t
 Yes. We're told about seven thunders.
 
 [01:24:41] Art Bell:  
-All right. Listen, we're at the top of the hour. Great place. So Robert, hold tight and thunder when we return. Rolling thunder indeed. In the meantime, both of our sides are more or less crippled. What did we do? Yeah, what did we do? Stay right where you are, Robert. Robert Ghost Wolf is my guest, and when we return, we will discuss the seven thunders. Is all of this making sense to you? By the bottom of the hour, we'll be taking calls from the high desert. This is Coast to Coast AM.
+All right. Listen, we're at the top of the hour. Great place. So Robert, hold tight and thunder when we return. Rolling thunder indeed. In the meantime, both of our sites are more or less crippled. What did we do? Yeah, what did we do? Stay right where you are, Robert. Robert Ghost Wolf is my guest, and when we return, we will discuss the seven thunders. Is all of this making sense to you? By the bottom of the hour, we'll be taking calls from the high desert. This is Coast to Coast AM.
 
 [01:25:27] Ross Mitchell (recording):  
 Coast to Coast AM with Art Bell.
@@ -869,7 +869,7 @@ Then that would bring us to the fourth thunder. The fourth thunder deals with th
 Yes, did.
 
 [01:36:28] Robert Ghost Wolf:  
-And that now, when the fourth thunder comes, what happens is that the twins, one of the twins is the guardian of the North Pole, and the other twin is the guardian of the South Pole. That they would come and they would wreck chaos, havoc with these poles. Well, that would equate to electromagnetic frequency changes that we're going to. Everything, the poles are moving; they're wobbling. And then it goes into the fact that we're going to, because of this, because of everything that is in our consciousness that's connected to the electromagnetic frequencies, which is how we get our information, how we can think and process. We're little electrical bio computers, and that we would then begin to experience hidden realities that we were not aware of. Once the first three thunders came, in the native way of looking at it, spirit warns you three times. Then you're on your own. So the fourth one has to do with what we're dealing with the shifting of realities at this time, and we're told that in this time several of the lost cities and ancient temples would be discovered. That the information, the knowledge that they had buried, not they buried it knowing that this time would come, and that we would have to have something to have as a reference point, because we would be in total chaos. We would not know what was happening. Also, if we go back to the Mayan prophecies, we or the Hopi prophecies, we're told that in this time that we walk in two worlds. What happens is that all of the structures of our society start to break down: religious structures, science structures, financial structures, social structures, they all start to break down, and the time and the dates are there. I mean, it's right now. These lost cities, and I just got an email from people who are with National Geographic. Some reporters in it that they have just found one of these cities near Lima, Peru. Really, totally intact city that they didn't even know was there. Really, I don't know about the pyramid that was supposed to be discovered. I tried to research that.
+And that now, when the fourth thunder comes, what happens is that the twins, one of the twins is the guardian of the North Pole, and the other twin is the guardian of the South Pole. That they would come and they would wreck chaos, havoc with these poles. Well, that would equate to electromagnetic frequency changes that we're going to. Everything, the poles are moving; they're wobbling. And then it goes into the fact that we're going to, because of this, because of everything that is in our consciousness that's connected to the electromagnetic frequencies, which is how we get our information, how we can think and process. We're little electrical bio computers, and that we would then begin to experience hidden realities that we were not aware of. Once the first three thunders came, in the native way of looking at it, spirit warns you three times. Then you're on your own. So the fourth one has to do with what we're dealing with the shifting of realities at this time, and we're told that in this time several of the lost cities and ancient temples would be discovered. That the information, the knowledge that they had buried, not they buried it knowing that this time would come, and that we would have to have something to have as a reference point, because we would be in total chaos. We would not know what was happening. Also, if we go back to the Mayan prophecies, we or the Hopi prophecies, we're told that in this time that we walk in two worlds. What happens is that all of the structures of our society start to break down: religious structures, science structures, financial structures, social structures, they all start to break down, and the time and the dates are there. I mean, it's right now. These lost cities, and I just got an email from people who are with National Geographic. Some reporters said that they have just found one of these cities near Lima, Peru. Really, totally intact city that they didn't even know was there. Really, I don't know about the pyramid that was supposed to be discovered. I tried to research that.
 
 [01:38:43] Art Bell:  
 Oh, I can tell you what I know.
@@ -980,10 +980,10 @@ Okay. All right. That's all that's left because we've destroyed the website.
 So. Oh, let's destroy the phones. Then all we can do is listen to you on the show.
 
 [01:49:11] Art Bell:  
-Yeah, that's right. That's right. Back to radio.
+Yeah, that's right. That's right.
 
 [01:49:13] Robert Ghost Wolf:  
-We go into the fourth thunder because I know that we have to get the calls.
+Back to radio. We go into the fourth thunder because I know that we have to get the calls.
 
 [01:49:17] Art Bell:  
 We do.
@@ -1313,7 +1313,7 @@ You're not yet.
 I know. I know. I'm sorry. That's why I'm getting to the point. Okay, Art. All right. I sent you a fax. Please try and find it. My name's David. It came from Nashville, Tennessee. It's important.
 
 [02:23:03] Art Bell:  
-All right, David. Thank you. We'll hold it right there because you're repeating yourself. I get a lot of faxes, and to call me up on the air and ask me without giving me your name or the subject, did you get my letter, Art, did you get my fax? It's a numbing question. There is no way I can possibly answer that question without understanding some of the nature of the material, or in some way. I mean, you just didn't give me enough. I'm sorry. East of the Rockies, you're on the air with Robert Ghost Wolf. Hello.
+All right, David. Thank you. We'll hold it right there because you're repeating yourself. I get a lot of faxes, and to call me up on the air and ask me without giving me your name or the subject, did you get my letter, Art, or did you get my fax? It's a numbing question. There is no way I can possibly answer that question without understanding some of the nature of the material, or in some way. I mean, you just didn't give me enough. I'm sorry. East of the Rockies, you're on the air with Robert Ghost Wolf. Hello.
 
 [02:23:32] Caller 7:  
 Hi, Art. Hi. I just have one question for your guest. Where does he? What does he use to base his information on? What? Where does he get his information?
