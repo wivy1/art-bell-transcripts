@@ -804,10 +804,10 @@ Yeah, in other words, that they're the love that they felt for you would keep th
 I think so. I mean, I wouldn't eat them. I jokingly call my birds sometimes they smell like little chicken McNuggets. You know, I mean, but I never eat them. You know, I mean, I love them. And you know, we see this in interesting relationships with animals here on Earth, where a goat and a mountain lion are friends, or a bear and a dog, or you know, people who have had like actual lions as pets, then release them into the wild, come back four years later, and the lion runs out of the crowd and tackles the owner, remembering the bond, you know, or even yeah,
 
 [01:59:58] Art Bell:  
-No, all of that is true. Nevertheless, I think that if they were starving, Jason, they chow down.
+No, all of that is true. Nevertheless, I think that if they were starving, Jason, they'd chow down.
 
 [02:00:03] Jason Martell:  
-Well, you know, it's I love them that much, Art, that if I'm dead and they need to feast on me, then hey, no problem.
+Well, you know, I love them that much, Art, that if I'm dead and they need to feast on me, then hey, no problem.
 
 [02:00:09] Art Bell:  
 Right? Okay.
@@ -821,7 +821,7 @@ Well, you know, all of this is really fascinating, and there are so many people 
 [02:00:27] Jason Martell:  
 Well, let's get back on this topic of the cycle because it's a really close thing to me that it's very esoteric to convey, but I think is immensely important for your audience to grasp, especially people who are interested in the idea of a Nibiru and a Planet X. A couple of breaks ago, we started to talk about that. There's three cycles of Earth, astronomical cycles. The first two we're aware of, and the third is a kicker. So the first one is we're spinning on our axis. This simple astronomical cycle of us spinning on our axis causes day and night. Now we don't think about it, but when it gets dark, you lose consciousness and go to sleep because of an astronomical cycle. Meaning that spin of day and night changing affects us. Cycle number two is we're going around the sun, and as we go around the sun, seasons change, winter, spring, summer, fall. Animals migrate. You know, there's a lot of things that happen simply because of us going around the sun. Well, there's a third cycle. All the ancients say that there's also another larger cycle, and we track it currently by calling it the precession of the equinox. And this cycle lasts 24,000 years, a lot larger. But all the ancient cultures, like the Mayans, had these intricate calendars that were tracking this large cycle of time, and they very very clearly said that just like the first two, this third cycle has an effect on humanity. And I think that that cause or the effect is we actually go into the dark ages and forget everything, and then go into the golden age and have this closeness with God. Now, what is causing this third cycle is the new science that I've been really latched onto and studying the last few years. There's an organization, is a business partner of mine, gentleman named Walter Cruttenden, and he does a conference every year called CPAK. Now, Walter has all of the great people like Dr. Schoch, John Anthony West, Robert Bauval, Carmen Boulter, various hard hitters that are looking at this the precession of the equinox model and starting to understand that you know this is something that has been affecting us for a very long time. There's an interesting analogy too, so that we can understand and put this into context.
 
-You know, 24,000 years is a really long time. There's an insect that lives here on Earth called the mayfly, and it only lives for twenty four hours. So, if it's born on a cloudy day, another mayfly might come up to and go, you know, I've heard these rumors of like sunshine and wind, but I've never seen it.
+You know, 24,000 years is a really long time. There's an insect that lives here on Earth called the mayfly, and it only lives for twenty four hours. So, if it's born on a cloudy day, another mayfly might come up to and go, "You know, I've heard these rumors of like sunshine and wind, but I've never seen it."
 
 [02:03:27] Art Bell:  
 It's a good point. It's a very good point.
@@ -1263,7 +1263,7 @@ Ah, hi, Art. Hi. There's a little bit of delay, so my timing's a little bit off.
 Well, just turn your radio off, and not to worry.
 
 [02:41:00] Caller 9 (Jim):  
-You got it. Yeah. I have been noticing many discussions over the last 20 years about Sitchin and the Anunnaki, and one of the things that really intrigues me is the possibility. There's quotation the Anu, the Ananu, the Anuna, the gods whom An conceived in the sky. And you know I've always conceived of a visiting civilization you know inhabiting a planet or a really huge you know orbiting object of some sort. And I wonder how much and how much thought the gentlemen have put into that concept of visiting gods on a planetary object.
+You got it. Yeah. I have been noticing many discussions over the last 20 years about Sitchin and the Anunnaki, and one of the things that really intrigues me is the possibility. There's a quotation: the Anu, the Ananu, "the Anuna, the gods whom An conceived in the sky." And you know I've always conceived of a visiting civilization you know inhabiting a planet or a really huge you know orbiting object of some sort. And I wonder how much and how much thought the gentlemen have put into that concept of visiting gods on a planetary object.
 
 [02:41:52] Art Bell:  
 Quite a bit, apparently. Jason?
@@ -1509,7 +1509,7 @@ I got a quick question. I'm curious about the pyramids, and could we not combine
 Electromagnetic pulse?
 
 [02:58:33] Caller 17 (Greg):  
-Yeah, love the white noise. The recordings of the white noise in Egyptian pyramids.
+Yeah, the white noise. The recordings of the white noise in Egyptian pyramids.
 
 [02:58:37] Jason Martell:  
 Oh, huh. So you're saying could we start to like detect resonance?

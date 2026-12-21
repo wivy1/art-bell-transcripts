@@ -41,10 +41,10 @@ Oh yes, sir.
 I think it's a kind of they want to try to keep voting fraud out, and I think a national, some kind of national voting ID would be a good idea.
 
 [00:14:07] Art Bell:  
-Well, yeah, it might not be a bad idea. I'm not in total disagreement with you. What's wrong with the national ID?
+Well, yeah, it might not be a bad idea. I'm not in total disagreement with you. What's wrong with a national ID?
 
 [00:14:16] Caller 1 (Jeff):  
-Nothing really. If it doesn't have, it just shows you're a U.S. citizen.
+Nothing really. This shows you're a U.S. citizen.
 
 [00:14:20] Art Bell:  
 Why does it scare people? I don't get it.

@@ -1,15 +1,15 @@
 **Program:** Coast to Coast AM  
 **Date:** 1995-12-20  
 **Host:** Art Bell  
-**Guest:** Emmanuel McLittle  
+**Guest:** Emanuel McLittle  
 **Topics:** Race and Politics, Destiny Magazine, Interracial Marriage  
 
 [00:00:30] Art Bell:  
-From the High Desert and the Great American Southwest. I bid you all good evening or good morning, as the case may be, and welcome to another edition of Coast to Coast AM, live talk radio throughout the nighttime, while others repeat, regurgitate, and recycle. We're actually here live from the Tahitian and Hawaiian islands in the west, all the way out east to the Caribbean and the U.S. Virgin Islands, south well into South America. I know that to be true. North to the pole. This indeed is Coast to Coast AM. You know, working these hours, I confuse myself half the time about which day I'm talking about. And I thought I had scheduled Emanuel McLittle for Thursday. Last night, I think I said he would be on tonight. So I called up Emmanuel and he said about same thing. Anyway, he's here.
+From the High Desert and the Great American Southwest. I bid you all good evening or good morning, as the case may be, and welcome to another edition of Coast to Coast AM, live talk radio throughout the nighttime, while others repeat, regurgitate, and recycle. We're actually here live from the Tahitian and Hawaiian islands in the west, all the way out east to the Caribbean and the U.S. Virgin Islands, south well into South America. I know that to be true. North to the pole. This indeed is Coast to Coast AM. You know, working these hours, I confuse myself half the time about which day I'm talking about. And I thought I had scheduled Emanuel McLittle for Thursday. Last night, I think I said he would be on tonight. So I called up Emanuel and he said about same thing. Anyway, he's here.
 
-Emanuel McLittle is the founder, publisher, and editor in chief of something called Destiny Magazine. Grew up on Detroit's west side, so a lot of the hometown folk are going to be listening in Detroit. Attended Mumford High School, getting by with poor reading skills, non-existent study habits, and a lackluster work ethic, like millions of young black males. He was programmed angry during his senior year in high school. Emmanuel and his wife, now of 27 years, Sharon, became parents. They married. Both finished high school at a later time, a high school dropout, Emmanuel eventually took a job as a security guard at Mercy College of Detroit. Very pedestrian thus far.
+Emanuel McLittle is the founder, publisher, and editor in chief of something called Destiny Magazine. Grew up on Detroit's west side, so a lot of the hometown folk are going to be listening in Detroit. Attended Mumford High School, getting by with poor reading skills, non-existent study habits, and a lackluster work ethic, like millions of young black males. He was programmed angry during his senior year in high school. Emanuel and his wife, now of 27 years, Sharon, became parents. They married. Both finished high school at a later time, a high school dropout, Emanuel eventually took a job as a security guard at Mercy College of Detroit. Very pedestrian thus far.
 
-While at Mercy, the school made tuition available to all full-time employees. And here's where I think Emmanuel takes off. Recognizing the opportunity, he found himself working to complete high school in the evenings while working during the day. At 21 years of age, he began his freshman year at Mercy College and caught fire with a thirst for reading. That'll do it. His favorite areas of interest were psychology, history, political science. In two years, he earned an associate degree. The quote, "taste of achievement," end quote, hooked him. In just 18 additional months, and I'll tell you, it's like a drug. This high school dropout graduated with a 3.6 grade point average, a bachelor of arts degree in sociology. The anger had been replaced with a drive to do something about the dark conditions, the very inner city he grew up in. A couple of more years, he earned a master's degree in psychology from the University of Detroit. By now, he was a different person altogether. A candidate for U of D's doctoral program, he had additional schooling to support his growing family. In the first job as a parole officer for the state of Michigan, a slow transformation, a morphing, I guess, of the morphing of Emmanuel. His political ideals began to take shape. Nothing would be the same after that. And now, I guess, well, we're going to find out. I wonder if he would label himself Emanuel McLittle. Welcome to McLittle. Welcome to the program. How are you?
+While at Mercy, the school made tuition available to all full-time employees. And here's where I think Emanuel takes off. Recognizing the opportunity, he found himself working to complete high school in the evenings while working during the day. At 21 years of age, he began his freshman year at Mercy College and caught fire with a thirst for reading. That'll do it. His favorite areas of interest were psychology, history, political science. In two years, he earned an associate degree. The quote, "taste of achievement," end quote, hooked him. In just 18 additional months, and I'll tell you, it's like a drug. This high school dropout graduated with a 3.6 grade point average, a bachelor of arts degree in sociology. The anger had been replaced with a drive to do something about the dark conditions, the very inner city he grew up in. A couple of more years, he earned a master's degree in psychology from the University of Detroit. By now, he was a different person altogether. A candidate for U of D's doctoral program, he had additional schooling to support his growing family. In the first job as a parole officer for the state of Michigan, a slow transformation, a morphing, I guess, of the morphing of Emanuel. His political ideals began to take shape. Nothing would be the same after that. And now, I guess, well, we're going to find out. I wonder if he would label himself Emanuel McLittle. Welcome to McLittle. Welcome to the program. How are you?
 
 [00:04:09] Emanuel McLittle:  
 Good evening, Art. How are you? I'm glad to be here.
@@ -45,7 +45,7 @@ Oh my! A
 Confusion. typical problems between black male and black female. In terms of my mother and father, my mother was dominant in our household. My father was less dominant and almost like one of the older brothers, in a sense. And and I'm being just descriptive because later on, I will be equally as descriptive in in terms of talking about some of the dynamics that exist in black homes today, and the connection and links between that kind of environment and what we see as a continuing lagging with blacks being on the bottom rung of the ladder.
 
 [00:06:49] Art Bell:  
-Fourteen children, Emmanuel.
+Fourteen children, Emanuel.
 
 [00:06:51] Emanuel McLittle:  
 All in one home at the same time.
@@ -93,7 +93,7 @@ Father is dead twenty years. Did you did you feel and do you now still feel ange
 No, I didn't feel. I felt anger towards my father and everyone else because anger was one of the personality characteristics that were considered the norm where I grew up. If you didn't, if you weren't angry at thirteen years old and you didn't know how to fight at fourteen and you didn't treat your girlfriend in a rough fashion, you were kind of like a punk where I grew up. And so yes, my resentment frequently was directed towards my father, who I knew had a kind of a lacking, in the sense that he was 20 years older than my mother, and I never saw anything loving in terms of their exchange with each other. I saw arguments and verbal violence more often than I saw anything else, and so I had a deep anger towards my parents because there was a sort of knowing inside of me, as there is in millions and millions of young blacks today, that there was some responsibility on their part for the difficulties that I experienced as a young man thrust into a world that was not very friendly.
 
 [00:11:21] Art Bell:  
-Okay, Emmanuel, back away from the phone just a little bit.
+Okay, Emanuel, back away from the phone just a little bit.
 
 [00:11:24] Emanuel McLittle:  
 Okay.
@@ -131,7 +131,7 @@ Well, what? Yeah, but what made that happen? What was the genesis of it? Was the
 Yes, there was. There was prior to my having got to Mercy College. Mercy College came as a result of a series of other things. I was, my wife and I were parents at eighteen and nineteen years old, and we lived in the heart of Detroit's bowels, sort of like in its inner city. If you know where the Detroit riots started in '67, it was at a place called 12th and Clairmount, where we lived in that vicinity when we were first married, because that is the place where you could get fifty dollar a month apartments. Sometimes it had leaky roofs and rather cheap rent, and I had what I think to be somewhat of a revelation, standing on my porch and watching the whores and the drug addicts walk down the street past my home, and I stood on my porch one day and watched my sons, who were one and two, three years old, playing in what should have been grass but mud, and I just had a sense at that very moment that I had to get out of here, that I had to take my children out of here, and I had only one difficulty, I had a value system that was very similar to the mentality that I was surrounded by, and I had no money, and I had nothing of value except a 1965 Bonneville that had more expensive speakers and skirts. I don't know that you remember what skirts are, but of course I do. My Bonneville
 
 [00:15:16] Art Bell:  
-And I remember them on cars and women. Hold on, just one moment, Emmanuel. We'll be right back to you.
+And I remember them on cars and women. Hold on, just one moment, Emanuel. We'll be right back to you.
 
 [00:16:33] Unknown Speaker 1:  
 I get asked at so many places, "Do you really believe that we're being visited?" It's amazing how many people wonder about that. The visitations have been happening since the beginning of time, haven't they?
@@ -152,7 +152,7 @@ I remember
 Nothing really there that held me back.
 
 [00:17:56] Art Bell:  
-Yeah, I remember Emmanuel when I was young and lived in the Northeast, and we would ride through on on the train areas of really rough areas of the Bronx and so forth. And I would look at the tenements there, and I would say, "Why would to myself? Why would anybody stay there? Why wouldn't they run away? Why wouldn't they grab their family and every penny every penny they could, you know, get their hands on and head for the hills?" Well,
+Yeah, I remember Emanuel when I was young and lived in the Northeast, and we would ride through on on the train areas of really rough areas of the Bronx and so forth. And I would look at the tenements there, and I would say, "Why would to myself? Why would anybody stay there? Why wouldn't they run away? Why wouldn't they grab their family and every penny every penny they could, you know, get their hands on and head for the hills?" Well,
 
 [00:18:28] Emanuel McLittle:  
 Well, they don't because they are told that there's nowhere else to be. They don't because we are constantly told as blacks that there is a world out there that does not welcome us. We are given all kinds of illusions that actually create a psychological prison around those areas that we designate ourselves to live in. You see?
@@ -179,7 +179,7 @@ Is it possible to know what the right amount of payback is?
 All right, we will talk about reparations and payback and that kind of thing when we come back in just a moment. Emanuel McLittle is my guest. There'll be more.
 
 [00:22:47] Art Bell:  
-My guest is Emanuel McLittle. He is the editor in chief of Destiny Magazine, aptly named, I guess. Came from the inner city area of Detroit, and we're not going to open the phones yet. But when we do, you know what I think I'm going to do? I'm going to restrict my East of the Rockies line to the inner city area of Detroit that might be very interesting. So if that's where you are when we open the lines, everybody else hold off. And on our east of the Rockies line, I want to hear from nobody but inner city Detroit people. Hello there, we're talking to you. The number is 1-800-825-5033. That's 1-800-825-5033. A spark, something in Emmanuel that lifted him up by bootstraps. That's something well-worn phrase, I suppose, and made him decide, "I'm out of here. I'm into a different life. I'm going to educate myself." Up, up and out, as it were. We're going to explore that and some other very interesting race-related issues with Emmanuel. There's a lot of interesting stuff coming up. In the most immediate reparations, we'll talk about that and his attitude about them compared to Minister Farrakhan's, for example.
+My guest is Emanuel McLittle. He is the editor in chief of Destiny Magazine, aptly named, I guess. Came from the inner city area of Detroit, and we're not going to open the phones yet. But when we do, you know what I think I'm going to do? I'm going to restrict my East of the Rockies line to the inner city area of Detroit that might be very interesting. So if that's where you are when we open the lines, everybody else hold off. And on our east of the Rockies line, I want to hear from nobody but inner city Detroit people. Hello there, we're talking to you. The number is 1-800-825-5033. That's 1-800-825-5033. A spark, something in Emanuel that lifted him up by bootstraps. That's something well-worn phrase, I suppose, and made him decide, "I'm out of here. I'm into a different life. I'm going to educate myself." Up, up and out, as it were. We're going to explore that and some other very interesting race-related issues with Emanuel. There's a lot of interesting stuff coming up. In the most immediate reparations, we'll talk about that and his attitude about them compared to Minister Farrakhan's, for example.
 
 [00:24:54] Art Bell:  
 Back now to Emanuel McLittle, who publishes, editor-in-chief, in fact, of Destiny magazine.
@@ -194,13 +194,13 @@ What is the message of Destiny?
 The message of Destiny is that it it actually provided a little relief for me in the beginning of my sort of journey to what I believed to be was a sort of reality that I discovered later on had been talking to me inside my head since the day I decided that the Bonneville had to go and that there was no other money for which me to escape where I was, the place that I was.
 
 [00:25:35] Art Bell:  
-I mean, Emmanuel, is this your way of trying to tell other people how to do what you did?
+I mean, Emanuel, is this your way of trying to tell other people how to do what you did?
 
 [00:25:41] Emanuel McLittle:  
 How to do what I did, and that choices-the choices that we make as individuals-are not a whole lot different than the choices that we make as a whole group, a whole race of people. That when you choose wrong, the results will be wrong, and that we have, for too long, chosen out of a sense of anger about slavery, and have therefore gone into a direction that has created an environment in our neighborhoods, in our household, that is all wrong, and this this wrong is reflected in everything, nearly everything that we read, nearly everything that we listen to, nearly everything that we are attracted to in terms of music, in terms of the culture that surrounds the minds of our children.
 
 [00:26:30] Art Bell:  
-A lot of talk about reparations, Emmanuel. Should there be reparations for black people?
+A lot of talk about reparations, Emanuel. Should there be reparations for black people?
 
 [00:26:36] Emanuel McLittle:  
 No.
@@ -299,7 +299,7 @@ If you could, you would prevent it, though. If
 I don't, I think that there is something natural that prevents it. I think it's very difficult to exist in a mixed marriage. I think is I think. Yeah, but that doesn't. I think that the basis of all real love is directed towards yourself.
 
 [00:36:09] Art Bell:  
-Emmanuel, that's a societal difference. It's not a natural one. You used the word natural a while ago.
+Emanuel, that's a societal difference. It's not a natural one. You used the word natural a while ago.
 
 [00:36:17] Emanuel McLittle:  
 It is that I am naturally different in terms of my skin tone than you are.
@@ -392,13 +392,13 @@ When you counsel them, do you counsel them that they should not be together beca
 Well, in the twelve years that I did practice, I didn't get into a habit of saying you should do or you should not do. I got a good therapist, and I since then don't believe in the powers of psychology anymore. But a good therapist would simply show them the reality that they are trying to avoid in their own minds, and they will eventually tell you themselves that they shouldn't have done it. I've heard it a thousand times that the reason that we all get married in the same race is too often trivial and fickle, and do not have enough of the deeper things that life is made out of.
 
 [00:42:50] Art Bell:  
-Emmanuel, of 15 years. Emmanuel, Emmanuel, I've got to interrupt. We're at the top of the hour. Stand by. We'll be right back to you.
+Emanuel, of 15 years. Emanuel, Emanuel, I've got to interrupt. We're at the top of the hour. Stand by. We'll be right back to you.
 
 [00:44:38] Art Bell:  
 Well, I'll tell you what, it's going to be an interesting one this morning. My guest is Emanuel McLittle. He is the founder, publisher, editor-in-chief of Destiny Magazine. He grew up in Detroit's inner city, young, angry black kid. Suddenly, the somehow the light bulb went on. He went and got an education. Went out west and now publishes a magazine with some very interesting points of view. And we'll be right back to him.
 
 [00:46:39] Art Bell:  
-All right, back now to Emanuel McLittle. Emmanuel, and oh, I want to specify. I'm going to restrict my East of the Rockies line. McLittle's birthplace, Inner City Detroit, and we're about to take calls here. So Inner City Detroit only. The number is 1-800-825-5033. This will be very interesting. All the other lines, as usual, but Inner City Detroit only on the East of the Rockies line at 1-800-825-5033. Now Emanuel McLittle, he doesn't want a country where there are mixed marriages. He's against them. Blacks should not marry whites. Whites not blacks, and so forth. He says he doesn't want reparations for blacks. Now I'm beginning to hear a few similarities with what he's saying and what Louis Farrakhan says. Louis Farrakhan is many things, but he is an intellectual. He is interesting to listen to, and I'd love to interview him. So in some ways, it's not like I'm interviewing Farrakhan here, but I do want to ask. Farrakhan says, if black people were given reparations, Emmanuel, in the form of money, that money would soon and quickly disappear non-productively. What Farrakhan wants is, in a way, what I'm going to ask you whether you want, and that is, he wants land, land in America. He wants a place where black people in America can be by themselves. How do you react to that?
+All right, back now to Emanuel McLittle. Emanuel, and oh, I want to specify. I'm going to restrict my East of the Rockies line. McLittle's birthplace, Inner City Detroit, and we're about to take calls here. So Inner City Detroit only. The number is 1-800-825-5033. This will be very interesting. All the other lines, as usual, but Inner City Detroit only on the East of the Rockies line at 1-800-825-5033. Now Emanuel McLittle, he doesn't want a country where there are mixed marriages. He's against them. Blacks should not marry whites. Whites not blacks, and so forth. He says he doesn't want reparations for blacks. Now I'm beginning to hear a few similarities with what he's saying and what Louis Farrakhan says. Louis Farrakhan is many things, but he is an intellectual. He is interesting to listen to, and I'd love to interview him. So in some ways, it's not like I'm interviewing Farrakhan here, but I do want to ask. Farrakhan says, if black people were given reparations, Emanuel, in the form of money, that money would soon and quickly disappear non-productively. What Farrakhan wants is, in a way, what I'm going to ask you whether you want, and that is, he wants land, land in America. He wants a place where black people in America can be by themselves. How do you react to that?
 
 [00:48:27] Emanuel McLittle:  
 I don't. I see myself at total opposite end of the universe of Farrakhan's thinking. I think we have all that we need in this country, and it is called not land, not money, but opportunity. I think we're living in the most prosperous place on the planet, having an opportunity to do whatever, live wherever, be whatever we want to be, is is the great prize that all of the other groups in the world want, and they're streaming across a part of our border to try to experience it. We already have it, and I believe that American blacks are the recipients of a great gift. And let me shock you a little bit more in my thinking that those slave ships that landed on the shores of parts of the African continent, in my view, while it was a harsh, harsh experience. It was a harsh ride. It was a harsh one to two hundred years of slavery. But had it not occurred, the blacks that you see having been lifted up by a tremendous tide would never have taken place. And so, if you are bothered at all about some of the things that I have said in the past, be bothered by this also that I am grateful to the powers that be that saw fit to put my ancestors on one of those boats, because I am an individual here. I am all that I am inside, and that goes so far beyond what color my skin is that I am a man that has virtually no consciousness that I'm even black.
@@ -440,7 +440,7 @@ Yes, yes, you have. I'm not saying that there's a thing wrong with what you've d
 If you were speaking, but if you were speaking as you have to white guests who live in remote areas, this question would never have formed in your mind.
 
 [00:51:56] Art Bell:  
-No, that's not what I'm questioning about what you're saying, Emmanuel. What I'm questioning about what I can't understand it. Okay, what I have questioned is your attitude about mixed marriages.
+No, that's not what I'm questioning about what you're saying, Emanuel. What I'm questioning about what I can't understand it. Okay, what I have questioned is your attitude about mixed marriages.
 
 [00:52:07] Emanuel McLittle:  
 I don't care for them.
@@ -500,7 +500,7 @@ No, I agree with you. I'm just saying, and I'll repeat what I said last hour, an
 Know, one again.
 
 [00:55:18] Art Bell:  
-No, wait, wait. Well, let me finish, Emmanuel. And I think that is true. The sex remains always to some degree, but they either become soulmates, as it were, and that takes over and continues the bond, or they get to the point where they are very different. And to me, that could happen either in a mixed marriage or in a same race marriage.
+No, wait, wait. Well, let me finish, Emanuel. And I think that is true. The sex remains always to some degree, but they either become soulmates, as it were, and that takes over and continues the bond, or they get to the point where they are very different. And to me, that could happen either in a mixed marriage or in a same race marriage.
 
 [00:55:42] Emanuel McLittle:  
 What you call irreconcilable differences is usually men who are not ready to realize that the reasons that he decided to marry this particular woman was in frequently too many of the wrong reasons, and she was looking for love in the wrong place and discovered earlier than him that this wasn't it. And love is absent. So irreconcilable difference is is a shallow way of describing what really takes place in the conflict between men and women. She wants genuine love.
@@ -652,10 +652,10 @@ All right,
 Why I agree with you about going back to family marriage sure to solving some of the problems that we face in society.
 
 [01:04:14] Art Bell:  
-All right, listen, you two, hold it, hold it, hold it, hold it. We're out of time, caller. Yeah, caller in Detroit. Thank you very much. So in essence, he was complaining to you about about what I was complaining to you about. I'm not disagreeing with you entirely, but on this one issue, I am, and I think it's going to be interesting, Emmanuel. So hold on, we'll be back with more. Stay right where you are. My guest is Emanuel McLittle. He is the editor in chief of Destiny Magazine from his home in Oregon. And there's more on the way. I'm Art Bell. This is Coast to Coast AM.
+All right, listen, you two, hold it, hold it, hold it, hold it. We're out of time, caller. Yeah, caller in Detroit. Thank you very much. So in essence, he was complaining to you about about what I was complaining to you about. I'm not disagreeing with you entirely, but on this one issue, I am, and I think it's going to be interesting, Emanuel. So hold on, we'll be back with more. Stay right where you are. My guest is Emanuel McLittle. He is the editor in chief of Destiny Magazine from his home in Oregon. And there's more on the way. I'm Art Bell. This is Coast to Coast AM.
 
 [01:06:23] Art Bell:  
-It's going to be an interesting ride this morning. Emanuel McLittle is my guest, founder, publisher, editor in chief of Destiny Magazine, and that kind of says it. He came from Center Detroit, lives in Oregon now, and has many views that are very controversial, and so it's going to be very interesting. I am holding open my East of the Rockies line, for people in inner city Detroit, it should provide, I think, an interesting contrast. I am not looking for enemies at all, despite what Emmanuel may think of his. I am simply looking for people who would comment from that area which he came.
+It's going to be an interesting ride this morning. Emanuel McLittle is my guest, founder, publisher, editor in chief of Destiny Magazine, and that kind of says it. He came from Center Detroit, lives in Oregon now, and has many views that are very controversial, and so it's going to be very interesting. I am holding open my East of the Rockies line, for people in inner city Detroit, it should provide, I think, an interesting contrast. I am not looking for enemies at all, despite what Emanuel may think of his. I am simply looking for people who would comment from that area which he came.
 
 [01:07:47] Unknown Speaker 1:  
 I get asked at so many places, "Do you really believe that we're being visited?" It's amazing how many people wonder about that. The visitations have been happening since the beginning of time, haven't they?
@@ -664,13 +664,13 @@ I get asked at so many places, "Do you really believe that we're being visited?"
 It is a very bizarre thing that is taking place. But we're having alien creatures visit this planet. Our government knows about it. They're telling us nothing about it. That is a very serious situation.
 
 [01:08:31] Art Bell:  
-Back now to Emanuel McLittle. Emmanuel, I've got two faxes here. I want to read you. One is sympathetic to you, and one is not. Which one do you want first?
+Back now to Emanuel McLittle. Emanuel, I've got two faxes here. I want to read you. One is sympathetic to you, and one is not. Which one do you want first?
 
 [01:08:42] Emanuel McLittle:  
 I get a thrill out of agreement and disagreement, so it doesn't matter to me.
 
 [01:08:48] Art Bell:  
-Well, in that case, you're going to be thrilled to death. Here they come. All right, dear. All right, thank you for your guest tonight. His rational thinking and intelligent choices give me, as a white person, hope that all races may, in the future, see that we are not different in what we, as human beings, need in the form of acceptance, love, and belongingness. At some point, no matter if you're black, white, or red, you need to give up being a professional victim, which your guest has definitely accomplished. I'd be fortunate to rub shoulders with such a person. I'd also like to thank your guest for helping me to not feel cheated for being cultureless in America, and say thanks again, Art. Your diversity never ceases to amaze me. That is from Hawaii. From Gary, the following comment: Your guest is so far off that it is pathetic. Emmanuel has made the assumption that race is synonymous with culture. This view is horribly defective. I am a Bavarian American. My girlfriend, African American. We march through life in step. In fact, she's listening to the show tonight, laughing at your guest. I would ask your guest to demonstrate that Supreme Court Justice Clarence Thomas is of the same culture as Snoopy, Snoopy Dogg, or show me how Thomas Sowell and Walter Williams are in any way related to people such as Rodney King. Or on the flip side, show me how I am of the same culture as Charles Manson or Ted Bundy or hillbillies in Appalachia. What's destroying minorities in general in America is their culture, not their race. And then he dares me to read it on the air. You want to comment?
+Well, in that case, you're going to be thrilled to death. Here they come. All right, dear. All right, thank you for your guest tonight. His rational thinking and intelligent choices give me, as a white person, hope that all races may, in the future, see that we are not different in what we, as human beings, need in the form of acceptance, love, and belongingness. At some point, no matter if you're black, white, or red, you need to give up being a professional victim, which your guest has definitely accomplished. I'd be fortunate to rub shoulders with such a person. I'd also like to thank your guest for helping me to not feel cheated for being cultureless in America, and say thanks again, Art. Your diversity never ceases to amaze me. That is from Hawaii. From Gary, the following comment: Your guest is so far off that it is pathetic. Emanuel has made the assumption that race is synonymous with culture. This view is horribly defective. I am a Bavarian American. My girlfriend, African American. We march through life in step. In fact, she's listening to the show tonight, laughing at your guest. I would ask your guest to demonstrate that Supreme Court Justice Clarence Thomas is of the same culture as Snoopy, Snoopy Dogg, or show me how Thomas Sowell and Walter Williams are in any way related to people such as Rodney King. Or on the flip side, show me how I am of the same culture as Charles Manson or Ted Bundy or hillbillies in Appalachia. What's destroying minorities in general in America is their culture, not their race. And then he dares me to read it on the air. You want to comment?
 
 [01:10:33] Emanuel McLittle:  
 No.
@@ -703,7 +703,7 @@ And I've lived about half my life in Los Angeles, half in Detroit.
 I'm from Detroit.
 
 [01:11:24] Caller 2:  
-And I'm 54 years old. And by the way, how old is Emmanuel?
+And I'm 54 years old. And by the way, how old is Emanuel?
 
 [01:11:29] Emanuel McLittle:  
 Forty-seven.
@@ -718,7 +718,7 @@ Oh, okay, good.
 I understand.
 
 [01:11:32] Caller 2:  
-Emmanuel, I, I, you know, Detroit being 80 percent Black and having lived in Detroit,
+Emanuel, I, I, you know, Detroit being 80 percent Black and having lived in Detroit,
 
 [01:11:36] Emanuel McLittle:  
 Well, you know, you can vary the numbers. I don't know how much your estimate is of the black population there, but
@@ -757,13 +757,13 @@ Don't sound you don't sound much like this contrast that I was looking for.
 Contrast?
 
 [01:14:38] Art Bell:  
-No, no, Emmanuel, stop it. I'm not looking for anything in particular.
+No, no, Emanuel, stop it. I'm not looking for anything in particular.
 
 [01:14:41] Emanuel McLittle:  
 Well, I thought I heard you say you were looking for contrast. Well, here's a contrast for you. I used to be black.
 
 [01:14:49] Art Bell:  
-You're making too many assumptions, Emmanuel. About
+You're making too many assumptions, Emanuel. About
 
 [01:14:52] Emanuel McLittle:  
 You. I listen to your words. You said the word contrast. That's not an assumption. You said it.
@@ -799,7 +799,7 @@ Why?
 Why? Why? If
 
 [01:15:37] Art Bell:  
-Destiny, Emmanuel, hold it, hold it, hold it, hold it, Emmanuel, hold it a second.
+Destiny, Emanuel, hold it, hold it, hold it, hold it, Emanuel, hold it a second.
 
 [01:15:43] Emanuel McLittle:  
 Black man.
@@ -835,10 +835,10 @@ Okay, so now Destiny Magazine. I take it, and I did ask you this earlier. Is it 
 No, it's basically an alternative to what exists in the black press. It is it points to direction to a reality that is not prevalently spoken about, talked about, sung about in our community. Yeah. It is a different. It is a different way of looking at the issues.
 
 [01:16:52] Art Bell:  
-Emmanuel's way. That's
+Emanuel's way. That's
 
 [01:16:56] Emanuel McLittle:  
-All it is. Emmanuel's way. Yes, Emmanuel's way, Clarence Thomas's way, Thomas Sowell's way, Walter Williams' way, and many, many millions of Black Americans who we can't name.
+All it is. Emanuel's way. Yes, Emanuel's way, Clarence Thomas's way, Thomas Sowell's way, Walter Williams' way, and many, many millions of Black Americans who we can't name.
 
 [01:17:07] Art Bell:  
 All right. When you said free thinker a while
@@ -910,7 +910,7 @@ Or I. I'll even requalify that. What did I say that led you to believe that?
 Well, what I've been hearing is challenges to the decisions that I've made, and the seeking for contrast. And I say to you, well, you're going to be shocked.
 
 [01:19:06] Art Bell:  
-Well, Emmanuel, if you would like, if you would like me to seek out and find people who just agree with you, I can do that.
+Well, Emanuel, if you would like, if you would like me to seek out and find people who just agree with you, I can do that.
 
 [01:19:11] Emanuel McLittle:  
 No,
@@ -958,7 +958,7 @@ No. You're fixated to it.
 No, I'm not. No, I'm not. And let us go to that line. You're on the air with Emanuel McLittle. Hello.
 
 [01:20:24] Caller 3:  
-I have a question for Emmanuel.
+I have a question for Emanuel.
 
 [01:20:25] Art Bell:  
 All right. Where are you, sir? Call the Wild Card lines. Area 702-727-1295.
@@ -967,7 +967,7 @@ All right. Where are you, sir? Call the Wild Card lines. Area 702-727-1295.
 I don't know who he is.
 
 [01:20:37] Art Bell:  
-We'll just- that was just a stupid waste of time, Emmanuel. On the first time caller line, you're on the air with Emanuel McLittle.
+We'll just- that was just a stupid waste of time, Emanuel. On the first time caller line, you're on the air with Emanuel McLittle.
 
 [01:20:45] Caller 4:  
 Hello, Mr. McLittle.
@@ -1018,19 +1018,19 @@ Yeah. We it is our second marriage. I was 25 when we were married. I was pregnan
 Well, you see, I don't want to get too psychological and talk to you about your personal relationship. Well, I'm just saying it's a decision that you made that I wouldn't make. That's all I have to say about that. I wouldn't do that. But there is sometimes there are conflicts with people of the same race that should not be ran from, should be dealt with. There even ought to be a struggle not to leave. That there is something to learn about each individual during this struggle, and the tendency to run away from it is a dead giveaway that there is something about yourself, not your mate, that you don't want to see. And if life isn't about seeing and developing as a result of progressively more seeing, then it isn't anything. So the reason that I wouldn't do it is because I think that marriage is the second opportunity for us to deal with parents, peers, all over again from a mature point of view.
 
 [01:23:04] Art Bell:  
-All right, Emmanuel.
+All right, Emanuel.
 
 [01:23:05] Emanuel McLittle:  
 We handled it all right when we were eight, but there was another chance to do it when we were 25 or 26.
 
 [01:23:10] Art Bell:  
-All right, Emmanuel.
+All right, Emanuel.
 
 [01:23:11] Emanuel McLittle:  
 No, I understand.
 
 [01:23:12] Art Bell:  
-Ma'am, hold on just one second. Emmanuel, to be fair, you said you've kind of gone from you are against the whole concept of it.
+Ma'am, hold on just one second. Emanuel, to be fair, you said you've kind of gone from you are against the whole concept of it.
 
 [01:23:22] Emanuel McLittle:  
 Yes,
@@ -1087,25 +1087,25 @@ The best of luck to you, lady.
 Thank you, sir. Thank you.
 
 [01:25:49] Art Bell:  
-You're welcome. So there are differences, and to some degree, Emmanuel, I I find you also overreactive to some of this. You know, overreacting to somebody.
+You're welcome. So there are differences, and to some degree, Emanuel, I I find you also overreactive to some of this. You know, overreacting to somebody.
 
 [01:26:02] Emanuel McLittle:  
 How so? How so? Overreactive. I simply see what I see, and I say what I see, and that's fine. And I'm not a nice guy. I say what I see. I'm a real free thinker. I hope to make friends with Art Bell, but I'm going to say exactly what I see coming out of Art Bell. Well, just as I would, the guy that I stand in back of in the grocery store, I'll probably be a little more friendly.
 
 [01:26:30] Art Bell:  
-All right, well, Emmanuel, we're.
+All right, well, Emanuel, we're.
 
 [01:26:32] Emanuel McLittle:  
 I detect some.
 
 [01:26:33] Art Bell:  
-Emmanuel, not right here. Emmanuel, Emmanuel, Emmanuel, we've got a break. It's the top. Yeah, we have no choice on that one. It's the clock coming, and it's relentless. So we'll be right back.
+Emanuel, not right here. Emanuel, Emanuel, Emanuel, we've got a break. It's the top. Yeah, we have no choice on that one. It's the clock coming, and it's relentless. So we'll be right back.
 
 [01:28:29] Art Bell:  
 My guest Emanuel McLittle, publisher editor of Destiny Magazine, grew up in Detroit, lives now in Oregon. Does not believe in mixed marriages. Thinks there's something inherently wrong with them. Does not want reparations, money nor land for blacks. Describes himself as a free thinker, and it has produced quite a conversation, and it's going to continue in just a moment.
 
 [01:30:24] Art Bell:  
-Back now to Emanuel McLittle. Emmanuel, welcome back.
+Back now to Emanuel McLittle. Emanuel, welcome back.
 
 [01:30:28] Emanuel McLittle:  
 Thank you.
@@ -1180,7 +1180,7 @@ Am I wrong? We went to look to integration for a solution that wasn't there. Bec
 Okay. Okay. My question is for girls in New York.
 
 [01:34:34] Art Bell:  
-All right, Emmanuel. Why is that better?
+All right, Emanuel. Why is that better?
 
 [01:34:36] Emanuel McLittle:  
 I didn't say that it was better. I'm saying what we are seeing is that reading scores, SAT scores, improve.
@@ -1219,7 +1219,7 @@ Okay,
 Curriculum, whether or not the children are coming to school from homes prepared to learn.
 
 [01:35:50] Art Bell:  
-Okay, Emmanuel. Why, arguably, one thing you did agree on. I hope you agreed on it earlier. I said race relations now in America are getting worse. I think you agreed with that, didn't you?
+Okay, Emanuel. Why, arguably, one thing you did agree on. I hope you agreed on it earlier. I said race relations now in America are getting worse. I think you agreed with that, didn't you?
 
 [01:36:00] Emanuel McLittle:  
 Yes.
@@ -1240,7 +1240,7 @@ Well, I think race relations are getting worse because this might be a little a 
 All right, East of the Rockies. You're on the air with Emanuel McLittle. Where are you calling from, please?
 
 [01:38:15] Caller 5:  
-Ah, good morning, Art. Good morning, Emmanuel.
+Ah, good morning, Art. Good morning, Emanuel.
 
 [01:38:17] Emanuel McLittle:  
 Good morning, sir.
@@ -1276,7 +1276,7 @@ Mm-hmm.
 Yes. Well, I do agree with that. I do agree with that. I the the sidetracked areas that we've been into occur in in his views regarding interracial marriage and and that sort of thing. So I'm not sure if that's a sidetrack. I
 
 [01:39:25] Caller 5:  
-Have a I have a divergent view from yours, Emmanuel. I think that black, particularly black males, have a a benefit. Rodney King notwithstanding, when it comes to women, particularly black women, black women are a universe of diversity, ranging from ebony, beautiful, black women to women who look like Marilyn Monroe, who are black. Were you aware of that, Art?
+Have a I have a divergent view from yours, Emanuel. I think that black, particularly black males, have a a benefit. Rodney King notwithstanding, when it comes to women, particularly black women, black women are a universe of diversity, ranging from ebony, beautiful, black women to women who look like Marilyn Monroe, who are black. Were you aware of that, Art?
 
 [01:39:59] Art Bell:  
 Oh yes.
@@ -1285,13 +1285,13 @@ Oh yes.
 Okay. Now, so I have a problem with you know taking a hard position. I'm married to a Cape Verdean woman who's very fair, but more African than me.
 
 [01:40:15] Art Bell:  
-So Emmanuel,
+So Emanuel,
 
 [01:40:17] Emanuel McLittle:  
 I don't, you know, I don't have any, I don't have any comment on this man's choice of marriage. I'm glad to hear that he is a light thinker and that he is not only not on Mack Avenue no more, and he and I know what Mack Avenue is like. They had good corned beef down on Mack Avenue, but a lot of other things there too. I appreciate your call.
 
 [01:40:43] Caller 5:  
-One question I would have for you, Emmanuel, and that is: How has objectivism and maybe ideas from people like Ayn Rand? I
+One question I would have for you, Emanuel, and that is: How has objectivism and maybe ideas from people like Ayn Rand? I
 
 [01:40:52] Emanuel McLittle:  
 Love I love her writing.
@@ -1303,7 +1303,7 @@ I thought you did. I
 Love her writing.
 
 [01:40:55] Art Bell:  
-All right, my friend. Thank you very much for the call. What about what about welfare, Emmanuel? If you were the welfare czar or the one who could change it in our lifetimes as we've known it, as the president has not yet done, which he promised he would do, what would you do with welfare?
+All right, my friend. Thank you very much for the call. What about what about welfare, Emanuel? If you were the welfare czar or the one who could change it in our lifetimes as we've known it, as the president has not yet done, which he promised he would do, what would you do with welfare?
 
 [01:41:13] Emanuel McLittle:  
 I don't know how much time I would give individuals to get off of it, but I think that in a future world, it wouldn't exist.
@@ -1321,7 +1321,7 @@ That is now the debate: how much of the future world should we continue to devot
 You know, we're not Burmia. Anything like that. We do have enough wealth in this country to take care of obvious. You know, you know, I wouldn't want to see a seventy-five-year-old woman who's blind and live alone and doesn't have any money and getting robbed every three or four days. There's something. There's something that we can do. I don't know that I would even give her welfare. I would hope all of my hopes and aspirations has to do with the changing of people's hearts and minds, and that in my future world, her family, her neighbors, would make the kind of sacrifice out of simple love for the woman, that she could live very comfortably and very secure. But we, not only do we not want to help our neighbors, we throw our parents away, we throw our parents in places where they're beaten and abused.
 
 [01:42:37] Art Bell:  
-Good question for you, Emmanuel. Why are there cultural differences between blacks and whites?
+Good question for you, Emanuel. Why are there cultural differences between blacks and whites?
 
 [01:42:45] Emanuel McLittle:  
 That there are huge cultural differences. I think that we all live in a culture called American culture, and that blacks have been encouraged to reject it, and we've been encouraged to reject it, not because we genuinely hate it, but because this is another point that I've listened to you and I know that you disagree with. But I must say that I learned the lesson as early as ten years old, living on a block where I didn't have the money to buy a bike. Never had a bike until I got to be an adult. But there was a kid on the same block who had a beautiful ten-speed. I mean, I hadn't heard anything about a three-speed, but this guy had a ten-speed, beautiful red. I wanted it. And the inference that we sometimes hear that there is no one that wants to control the wealthiest, the most powerful, the most obviously gifted nation in the world is a fallacy. There are people who want to change us. There are people who want to manipulate, to deal with us, to put us down. And I say, part of my reasons for being and doing what I do is I want to see large numbers of my kind, racially, on the right side of a great struggle that I believe is coming to this country. I don't want us to be on the side of those people that I intuitively know hate our guts, and we we misconstrue who those people are. We traditionally think that the haters of blacks are conservatives, but the true haters are very very Marxist in their thinking.
@@ -1378,7 +1378,7 @@ All right, all right, all right. Here is where I want to stop you for a second. 
 Yes.
 
 [01:46:42] Art Bell:  
-Why is that, Emmanuel? Is that cultural or is that because of racism?
+Why is that, Emanuel? Is that cultural or is that because of racism?
 
 [01:46:49] Emanuel McLittle:  
 No, I don't think it's for racism at all.
@@ -1387,10 +1387,10 @@ No, I don't think it's for racism at all.
 Okay, why?
 
 [01:46:52] Emanuel McLittle:  
-That in the early 1900s there was for black America the same scenario that existed for Emmanuel standing on their porch on 12th and Claremont. I had to make a decision, and I wrestled with that decision for three days. But car was the only thing that I had, and yet it was the only thing that I could sell, let go, and move and change my destiny. Yeah, but we had an opportunity to do that.
+That in the early 1900s there was for black America the same scenario that existed for Emanuel standing on their porch on 12th and Claremont. I had to make a decision, and I wrestled with that decision for three days. But car was the only thing that I had, and yet it was the only thing that I could sell, let go, and move and change my destiny. Yeah, but we had an opportunity to do that.
 
 [01:47:21] Art Bell:  
-Okay, now you're back to telling me about Emmanuel. I'm asking you why the black community is whole right now.
+Okay, now you're back to telling me about Emanuel. I'm asking you why the black community is whole right now.
 
 [01:47:28] Emanuel McLittle:  
 What we need to do a little bit is listen more, Archie.
@@ -1408,7 +1408,7 @@ All right, hold it. We're at the bottom of the hour. Hold it right there. We'll 
 Good morning, everybody. Good to be with you. We're talking with Emanuel McLittle. He is my guest. He is the editor, publisher, chief guy at Destiny Magazine, and we'll get back to him in just a moment.
 
 [01:51:13] Art Bell:  
-Back now to Emanuel McLittle. Emmanuel, you said I should listen a little more. I think that translates to you wish I agreed with you a little more. In other words, I am hearing what you're saying and I am comprehending it. I'm not necessarily agreeing with you fully, which you're feeling. I know, but I think if you look back on the amount of time that I've spoken, that I have spoken, we began at eleven. We're two and a half hours into it now. I would bet that you had more airtime than I've had. So you're getting your say, are you not?
+Back now to Emanuel McLittle. Emanuel, you said I should listen a little more. I think that translates to you wish I agreed with you a little more. In other words, I am hearing what you're saying and I am comprehending it. I'm not necessarily agreeing with you fully, which you're feeling. I know, but I think if you look back on the amount of time that I've spoken, that I have spoken, we began at eleven. We're two and a half hours into it now. I would bet that you had more airtime than I've had. So you're getting your say, are you not?
 
 [01:51:47] Emanuel McLittle:  
 I haven't measured. I'm having fun.
@@ -1447,7 +1447,7 @@ Okay, one of you, hold it, hold it, one at a time here, or we can't hear you.
 All right.
 
 [01:53:39] Art Bell:  
-You said something, Emmanuel.
+You said something, Emanuel.
 
 [01:53:41] Emanuel McLittle:  
 I don't. I care nothing about who this lady marries.
@@ -1633,7 +1633,7 @@ No, you don't.
 I think there is a bigger difference between us. And I don't. I'm not a religious person at all. I attend no church. I worship no way except in a small room in my home, sitting still. But I think underneath all of the issues that we fight about is is those of us who accept a false, bogus notion that we climbed out of some pool of smut, rather than the fact that there is an intelligence in the universe that created us. I think that that difference is the greatest difference between us. That we love or hate each other on this earth. That underneath all of the wars, where we seem to be fighting about things like economy and borders and territories, the truth, and I believe I've seen this in history, The truth is that there's always a side that has a view of our origin different than than the other. That, to me, is a greater difference underneath our consciousness. Because we talk enough about what we all know in our conscious mind, but there's so much stuff underneath there that we frequently don't say anything about. And I think that is there something bigger than us in the universe, and are we different than animals? And each of us have decided that on our own individually, and we cling to or divide from each other, in many instances, based on that unconscious question.
 
 [02:00:49] Art Bell:  
-All right, Emmanuel. Back to the phones. You're on the air with Emanuel McLittle. Hello. Where are you calling from, please?
+All right, Emanuel. Back to the phones. You're on the air with Emanuel McLittle. Hello. Where are you calling from, please?
 
 [02:00:56] Caller 10:  
 Hello, Baton Rouge, Louisiana.
@@ -1651,7 +1651,7 @@ Yes.
 I think I have the answer to that. I don't. I don't understand why it hasn't came about before. If you have, say, you have ten black, I mean, ten white men and two black men, one white man commits a crime and one black man commits a crime in the black race-that's fifty percent-and the white race-that's ten percent.
 
 [02:01:33] Art Bell:  
-No, sir, your numbers are incorrect because when we when we talk about the percentages, we're talking per capita. We're not we're not talking the kind of numbers you're talking about. Is that correct, Emmanuel?
+No, sir, your numbers are incorrect because when we when we talk about the percentages, we're talking per capita. We're not we're not talking the kind of numbers you're talking about. Is that correct, Emanuel?
 
 [02:01:45] Emanuel McLittle:  
 Yes, that's correct.
@@ -1660,7 +1660,7 @@ Yes, that's correct.
 And this is quite blunt, but many of those who are in jail who happen to be black-they're there because they committed crimes, and sadly, some of those crimes were committed because for thirty years we've actually been encouraged to, and in subliminal ways we've been given messages that it's okay to hate whites, that it's okay to rape, rob, and steal from them, and we can even make songs and rap music and movies that actually depict our hate for whites, and we've been encouraged to do this.
 
 [02:02:24] Art Bell:  
-Is that is that is that a culture, Emmanuel?
+Is that is that is that a culture, Emanuel?
 
 [02:02:28] Emanuel McLittle:  
 It's political. It's political.
@@ -1708,7 +1708,7 @@ Well, see that that that says or has the implications that my whole existence is
 No, no, no, sir. I don't want to talk about you personally. I don't know your mother or your dad or your. I don't know how your parents. I'm talking about a group, a mentality that existed in the '60s.
 
 [02:06:20] Art Bell:  
-Yeah, and this is where I think you're dead wrong, Emmanuel. There are some marriages that were based, as you suggest, there are also interracial marriages that are based on nothing more than any other marriage is based on, and that is mutual attraction, friendship, love, and eventual maturing of that love or a breakup, whichever way it goes.
+Yeah, and this is where I think you're dead wrong, Emanuel. There are some marriages that were based, as you suggest, there are also interracial marriages that are based on nothing more than any other marriage is based on, and that is mutual attraction, friendship, love, and eventual maturing of that love or a breakup, whichever way it goes.
 
 [02:06:40] Caller 11:  
 Let me ask you this, Mr. McLittle. Do you think that over the course of time that we should, I guess, evolve away from individual races or like races and be as one as a human race? I mean, I had someone ask me when I was applying for college what race I categorized myself under, and I looked at the man honestly said human, and he told me not to get smart with him. I was very offended, and yes, it is a smart comment, but it is also a very true comment. And I don't categorize myself as being black or white.
@@ -1717,7 +1717,7 @@ Let me ask you this, Mr. McLittle. Do you think that over the course of time tha
 Yes, you you make a good point, and I can't tell you what my view would be in a world where we have transcended. God hope that we do transcend because we are much more than our skin colors, but we are not in that world now.
 
 [02:07:24] Art Bell:  
-You see, but if we remain separate, Emmanuel, we'll never be in any other world.
+You see, but if we remain separate, Emanuel, we'll never be in any other world.
 
 [02:07:31] Emanuel McLittle:  
 It is it is it is futile and immature to want to meld the differences by way of skin color when the real differences are at a deeper level. The real differences between blacks and whites is not racial.
@@ -1744,7 +1744,7 @@ I think it's bull.
 All right, there you go. That's pretty intelligent, right there. See, I don't understand why you.
 
 [02:08:54] Art Bell:  
-I'm not sure that response is that of a free thinker. I'm sorry, Emmanuel. Well, you know, you're welcome to say what you want, as I said, and I'm letting you say what you want.
+I'm not sure that response is that of a free thinker. I'm sorry, Emanuel. Well, you know, you're welcome to say what you want, as I said, and I'm letting you say what you want.
 
 [02:09:06] Emanuel McLittle:  
 Yes.
@@ -1762,7 +1762,7 @@ Right. Is that?
 I mean, I mean, then you being a conservative, you and I ought to agree on most things, huh?
 
 [02:09:26] Art Bell:  
-Well, I think we do on a lot of things. For example, I agree certainly with you on what the liberals have done to the minorities in this country, not just blacks, and I think there has been a very great deal of damage done. Where we disagree, apparently, is in the way that this damage can be corrected. Listen, we're coming to the top of the hour, Emmanuel.
+Well, I think we do on a lot of things. For example, I agree certainly with you on what the liberals have done to the minorities in this country, not just blacks, and I think there has been a very great deal of damage done. Where we disagree, apparently, is in the way that this damage can be corrected. Listen, we're coming to the top of the hour, Emanuel.
 
 [02:09:52] Emanuel McLittle:  
 Yes.
@@ -1864,7 +1864,7 @@ All right, listen, man.
 Majority of black people.
 
 [02:19:28] Art Bell:  
-All right, we'll hold it there. He called you. Are you an extremist, Emmanuel?
+All right, we'll hold it there. He called you. Are you an extremist, Emanuel?
 
 [02:19:35] Emanuel McLittle:  
 I don't think so. Common sense owns what I think.
@@ -1897,7 +1897,7 @@ Excuse me, in Emanuel McLittle's a bio which he sent to me, it specifies where h
 Speaking about the apparent fixation.
 
 [02:20:39] Art Bell:  
-Yeah, it is part of the story. Well, look, I'm not fixated on it. I, if necessary, Emmanuel, I would be glad to reread for you, word for word, your own words in your own bio, which stresses where you came from. Is that is that accurate?
+Yeah, it is part of the story. Well, look, I'm not fixated on it. I, if necessary, Emanuel, I would be glad to reread for you, word for word, your own words in your own bio, which stresses where you came from. Is that is that accurate?
 
 [02:20:57] Emanuel McLittle:  
 No, I don't see a stress in it at all. Okay, the bio is is four or five pages, and you might be reading a line or two that mentions where I currently live.
@@ -1927,7 +1927,7 @@ I found myself easily, without strain, on your side. You're undeniably right wit
 Yeah,
 
 [02:22:31] Art Bell:  
-I I agree with all that, Emmanuel. The only place that you and I differ is in how we are to get ultimately to where the racial differences don't matter. And I think that means a mixing of the races. And you don't. I mean, that's
+I I agree with all that, Emanuel. The only place that you and I differ is in how we are to get ultimately to where the racial differences don't matter. And I think that means a mixing of the races. And you don't. I mean, that's
 
 [02:22:49] Emanuel McLittle:  
 Yes.
@@ -2070,7 +2070,7 @@ Yes.
 Oh, I agree with you. You know, O.J. Simpson had problems in his life, but that had nothing to do with the jury or their decision, as far as I see it.
 
 [02:27:29] Art Bell:  
-Yeah, but Emmanuel, here you go again. You're saying that the reason all this happened?
+Yeah, but Emanuel, here you go again. You're saying that the reason all this happened?
 
 [02:27:36] Emanuel McLittle:  
 No, I'm saying.
@@ -2094,7 +2094,7 @@ But how? How are we to know?
 He'd have found an autograph and said, "Listen, young lady, go home. I'm a married man. What are you doing?"
 
 [02:28:00] Art Bell:  
-Emmanuel, what if his first wife had been Nicole?
+Emanuel, what if his first wife had been Nicole?
 
 [02:28:04] Emanuel McLittle:  
 His first wife wasn't Nicole.
@@ -2103,7 +2103,7 @@ His first wife wasn't Nicole.
 I understand that, but you're saying if he had never left his first wife, this never would have occurred. That's fine in hindsight. And I'm asking you,
 
 [02:28:14] Emanuel McLittle:  
-What? I'm trying to get something across. More than leave his first wife, work, understand, persevere through that time that's difficult for every couple. That's what needs to have happened with O.J., Emmanuel, and many millions of us. Something happens, and I characterize that. I marked the time when I said, "When the sex gets customary," and I was no different than most other people. I married my wife at a very young age because simply she was a beautiful woman, an eighteen-year-old beautiful woman, and that was the one reason. She was also a very very nice person inside, but I didn't discover that for ten years.
+What? I'm trying to get something across. More than leave his first wife, work, understand, persevere through that time that's difficult for every couple. That's what needs to have happened with O.J., Emanuel, and many millions of us. Something happens, and I characterize that. I marked the time when I said, "When the sex gets customary," and I was no different than most other people. I married my wife at a very young age because simply she was a beautiful woman, an eighteen-year-old beautiful woman, and that was the one reason. She was also a very very nice person inside, but I didn't discover that for ten years.
 
 [02:29:08] Art Bell:  
 Well, that's no different than many other people, and and what my argument with you has been all night, is that that can be the very same situation with a black man and a white woman, white woman black man, or brown or any other color, Asian, whatever. These same forces come to bear, and same reasons for initial marriage, and then same same.
@@ -2118,7 +2118,7 @@ And well, oh yeah, I don't deny that that there may be an added complication, bu
 You agree that there was an added complication in interracial marriages?
 
 [02:29:51] Art Bell:  
-Oh, absolutely. But only because we're all the same, Emmanuel. Only because of the present state of society, not because of. In other words, that external complication comes because of external pressures, not not because of some basic cultural or significant difference born of skin color.
+Oh, absolutely. But only because we're all the same, Emanuel. Only because of the present state of society, not because of. In other words, that external complication comes because of external pressures, not not because of some basic cultural or significant difference born of skin color.
 
 [02:30:16] Emanuel McLittle:  
 I see.
@@ -2163,13 +2163,13 @@ Yes, I am black.
 If you sit down and talk to the average white man, guess what you'll find? He has the same fears, the same struggles, and life has an opposing wind against his face as it does to yours. And you'll find yourself easy to make friends and identify with people, and and not even see their color anymore.
 
 [02:32:06] Art Bell:  
-All right, Emmanuel, we've got to hold it there. Clock says bottom of the hour. We'll be right back. Emanuel McLittle is my guest. I'm Art Bell. This is Coast to Coast AM.
+All right, Emanuel, we've got to hold it there. Clock says bottom of the hour. We'll be right back. Emanuel McLittle is my guest. I'm Art Bell. This is Coast to Coast AM.
 
 [02:34:06] Art Bell:  
 My guest, Emanuel McLittle, founder, publisher, editor in chief, big guy at Destiny Magazine, and we'll get back to him in a moment.
 
 [02:35:13] Art Bell:  
-We're back to it now. Emmanuel. Are you there?
+We're back to it now. Emanuel. Are you there?
 
 [02:35:16] Emanuel McLittle:  
 I'm here.
@@ -2208,13 +2208,13 @@ I really thank you for that.
 Thank you.
 
 [02:35:49] Caller 17 (Ed):  
-I think there's a way to look at the conflict and understanding. I think Emmanuel is speaking in terms of concepts or a more right brain approach, and you're you're speaking in specifics or a left brain approach.
+I think there's a way to look at the conflict and understanding. I think Emanuel is speaking in terms of concepts or a more right brain approach, and you're you're speaking in specifics or a left brain approach.
 
 [02:36:02] Art Bell:  
 Well,
 
 [02:36:03] Caller 17 (Ed):  
-And a number of the callers have tried to to point this out. I think the the emphasis on the racial aspect is really sort of taken away from from you know the message that he has. And what what I do is I'd like to ask a question of Emmanuel. Sir, if how do you feel about the no-fault divorce? My feeling on that is it didn't help us.
+And a number of the callers have tried to to point this out. I think the the emphasis on the racial aspect is really sort of taken away from from you know the message that he has. And what what I do is I'd like to ask a question of Emanuel. Sir, if how do you feel about the no-fault divorce? My feeling on that is it didn't help us.
 
 [02:36:29] Art Bell:  
 Wait a minute, sir. You asked him how he felt. Let him answer.
@@ -2247,7 +2247,7 @@ Hi. Hi, Art. This is Alicia calling from Colorado.
 Yes.
 
 [02:39:54] Caller 18 (Alicia):  
-Yeah. Listen, on a scale of one to ten, Emmanuel, ten. I am so pleased to hear from a man, a human being, and a black that seems to have a lot of rationale. And it seems like you've been paying attention. And you know what I give the credit to is actual raw experience.
+Yeah. Listen, on a scale of one to ten, Emanuel, ten. I am so pleased to hear from a man, a human being, and a black that seems to have a lot of rationale. And it seems like you've been paying attention. And you know what I give the credit to is actual raw experience.
 
 [02:40:20] Emanuel McLittle:  
 Yes.
@@ -2259,7 +2259,7 @@ And that you're giving this back to your race, letting them know that it's the i
 Yes.
 
 [02:40:29] Caller 18 (Alicia):  
-That must do it. That our handouts, and I've been so sick of this, Emmanuel. I've called and talked until I'm blue in the face. You can't keep giving handouts and demand a person to be responsible.
+That must do it. That our handouts, and I've been so sick of this, Emanuel. I've called and talked until I'm blue in the face. You can't keep giving handouts and demand a person to be responsible.
 
 [02:40:44] Emanuel McLittle:  
 Yes.
@@ -2277,10 +2277,10 @@ Absolutely not. It takes oppression and resistance. The men should know because 
 I wish they do the same for their hearts. I don't see a nation full of men. I see a nation of feminized men, who love comfort and won't stand up and won't have conviction. Don't stick with their women and children. That's our whole problem: is the lack of men.
 
 [02:41:45] Caller 18 (Alicia):  
-Emmanuel, I hope you can reach your people because I can't.
+Emanuel, I hope you can reach your people because I can't.
 
 [02:41:48] Art Bell:  
-All right. Thank you very much, ma'am, for the call. Emmanuel, one great argument going on in this country right now about social services involves exactly how we get people off welfare, and everybody wants to change welfare, hates it the way it is, understands the damage, the profound damage it is doing. But we're we're a nation now, particularly in the black community, but whites too, filled with single family households, mom, two or three or fourteen kids, whatever.
+All right. Thank you very much, ma'am, for the call. Emanuel, one great argument going on in this country right now about social services involves exactly how we get people off welfare, and everybody wants to change welfare, hates it the way it is, understands the damage, the profound damage it is doing. But we're we're a nation now, particularly in the black community, but whites too, filled with single family households, mom, two or three or fourteen kids, whatever.
 
 [02:42:23] Emanuel McLittle:  
 Yes.
@@ -2307,7 +2307,7 @@ No, no, it's 25-year change. But I don't think that's right. If there is a pot t
 All right, west of the Rockies, you're on the air with Emanuel McLittle. Hi.
 
 [02:44:46] Caller 19 (Roxanne):  
-Hello, Art Bell. Hi, Emmanuel.
+Hello, Art Bell. Hi, Emanuel.
 
 [02:44:48] Emanuel McLittle:  
 Hello.
@@ -2328,7 +2328,7 @@ Okay. From Seattle.
 All right.
 
 [02:44:59] Caller 19 (Roxanne):  
-I listened to you during the Million Man March, and you were very fair. And I also disagree with Charlie about the the funds. All the funds in Seattle are given to the black schools first. The pools get built there first, and then the whites get them last. But I have a question, Emmanuel.
+I listened to you during the Million Man March, and you were very fair. And I also disagree with Charlie about the the funds. All the funds in Seattle are given to the black schools first. The pools get built there first, and then the whites get them last. But I have a question, Emanuel.
 
 [02:45:19] Emanuel McLittle:  
 Yes.
@@ -2439,7 +2439,7 @@ Yes, I'm calling from Los Angeles.
 Yes, ma'am.
 
 [02:50:02] Caller 21:  
-And I admire what Emmanuel is saying greatly. And my comment would be: Would you say, Emmanuel, that most people are scratching at the proverbial surface, tip of the iceberg, so to speak?
+And I admire what Emanuel is saying greatly. And my comment would be: Would you say, Emanuel, that most people are scratching at the proverbial surface, tip of the iceberg, so to speak?
 
 [02:50:17] Emanuel McLittle:  
 Yes.
@@ -2484,7 +2484,7 @@ Oh, I don't, and I think that that hopefully that you I know with your help and 
 Thank you, ma'am. On the first-time caller line, as time grows short, you're on the air with Emanuel McLittle.
 
 [02:52:00] Caller 22:  
-Hi, Emmanuel. How are you doing tonight?
+Hi, Emanuel. How are you doing tonight?
 
 [02:52:01] Emanuel McLittle:  
 Hello, sir. How are you?
@@ -2505,7 +2505,7 @@ Because for my for me, God is something that you read less about, talk less abou
 Okay.
 
 [02:52:21] Caller 22:  
-Because you're I I I'm interpreting you. Do you hear him coming from Emmanuel?
+Because you're I I I'm interpreting you. Do you hear him coming from Emanuel?
 
 [02:52:27] Art Bell:  
 Let let let him finish.
@@ -2589,13 +2589,13 @@ Oh, absolutely.
 What she about her? What she sees about you?
 
 [02:53:54] Art Bell:  
-All right. Look, we're going to have to end this on a high note, Emmanuel. We're out of time. Caller, thank you. All the callers, thank you, Emmanuel. It has been a pleasure, despite what disagreements we've had. It has been a pleasure having you on the program. I don't keep a lot of guests for five hours, so there you are.
+All right. Look, we're going to have to end this on a high note, Emanuel. We're out of time. Caller, thank you. All the callers, thank you, Emanuel. It has been a pleasure, despite what disagreements we've had. It has been a pleasure having you on the program. I don't keep a lot of guests for five hours, so there you are.
 
 [02:54:09] Emanuel McLittle:  
 I've enjoyed it immensely, and I look forward to the day that you and I sit at the same table and sip a cup of coffee together.
 
 [02:54:19] Art Bell:  
-Emmanuel, thank you for hanging in there, and you have a good night.
+Emanuel, thank you for hanging in there, and you have a good night.
 
 [02:54:23] Emanuel McLittle:  
 You too.

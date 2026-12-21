@@ -199,7 +199,7 @@ Last week, about a week ago, ten days ago, something like that.
 Okay, all right. So it wouldn't even really be operational yet.
 
 [00:28:45] Caller 4 (Sean):  
-Well, I'm not quite certain. They're not sending it that far out into space. Only some ten miles, ten million miles from the Earth, and it's a dual satellite system wherein they're going to study coronal outbursts or whatever the correct word is. I'm not sure. With two satellites simultaneously and get a stereoscopic view of magnetic flux and as well.
+Well, I'm not quite certain. They're not sending it that far out into space. It's only some ten million miles from the Earth, and it's a dual satellite system wherein they're going to study coronal outbursts or whatever the correct word is. I'm not sure. With two satellites simultaneously and get a stereoscopic view of magnetic flux and as well.
 
 [00:29:11] Art Bell:  
 That's very interesting. I was aware of the satellite they had out about ten million miles that watches the sun. So apparently, this is going to be a mate for that, and I can understand the advantage of a stereoscopic view of coronal ejections when they occur and the magnetic anomalies on the sun. I'm sure it'll tell us a lot. That's a very good idea. I'll do a little research on it and find out.
@@ -598,7 +598,13 @@ All right. Once again, let's move on. We're still in the mausoleum, right?
 Yes, that's correct. This one is one of my favorites. You're going to hear Brendan. He was going down the stairs to the basement in the mausoleum. He was by himself. You're going to hear him fall, and his tape recorder goes flying out of his hands. And this woman that he recorded, she is so-you can hear the concern in her voice, very, very strong. Her concern, and she asks, "Are you okay?"
 
 [01:04:09] Art Bell:  
-Huh. All right, here we go. Oh my god! Oh my god! That one is really something. So here we have Brendan clearly not just falling, but falling down some stairs in a mausoleum. You hear him say, you can hear him say, "Damn it!" And that's the least of what I would have said. And then you can so clearly hear this woman's voice asking if he's okay one more time.
+Huh. All right, here we go.
+
+[01:04:13] Brendan Cook (recording):  
+Damn it!
+
+[01:04:17] Art Bell:  
+Oh my god! Oh my god! That one is really something. So here we have Brendan clearly not just falling, but falling down some stairs in a mausoleum. You hear him say, you can hear him say, "Damn it!" And that's the least of what I would have said. And then you can so clearly hear this woman's voice asking if he's okay one more time.
 
 [01:04:50] Brendan Cook (recording):  
 Damn it!

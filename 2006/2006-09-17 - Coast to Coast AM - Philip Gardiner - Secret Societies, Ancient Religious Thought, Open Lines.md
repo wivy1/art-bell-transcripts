@@ -1132,7 +1132,7 @@ Reincarnation. Life review?
 Yes, it is, but it's a review of the past life that you lived. Do you understand that?
 
 [01:55:01] Art Bell:  
-Yes, I do. I understand. I understand the concepts of reincarnation.
+Yes, I do. I understand the concept, sir, of reincarnation.
 
 [01:55:06] Caller 12:  
 Okay.
@@ -1555,7 +1555,7 @@ Well, she's an adult right now, and she has been going through a great deal in o
 Well, yeah. Look, America is based on pretty much a free for all. Now, the place where I draw that line is with children. Now, she said her daughter was an adult. Now, if she's an adult and she's at all familiar, really, with the net, for the most part, you can avoid that which you don't want to see, not entirely. Yes, she's right. Occasionally, things pop up that you don't want popping up. There's no question about it. It happens on the net, but pretty much you will be. Let's see, what's the way to put it? You will be the recipient of that which you seek. Not always, but for the most part. Let's go to Florida and Diane. Hello, Diane.
 
 [02:31:51] Caller 23 (Diane):  
-Hi. Hi. I've had three different experiences of kundalini rising. One was under the tutelage of somebody that didn't know what he was doing, in my opinion. And one was a spontaneous one. It was very quiet, and another very happy one. I've had things going off for years, happening to the body that no medical thing explained, and I had lots of questions. And I hit the books mostly from India on the subject.
+Hi. Hi. I've had three different experiences of kundalini rising. One was under the tutelage of somebody that didn't know what he was doing, in my opinion. And one that was a spontaneous one that was very quiet, and another very happy one. I've had things going on for years, happening to the body that no medical thing explained, and I had lots of questions. And I hit the books mostly from India on the subject.
 
 [02:32:32] Art Bell:  
 Right.
