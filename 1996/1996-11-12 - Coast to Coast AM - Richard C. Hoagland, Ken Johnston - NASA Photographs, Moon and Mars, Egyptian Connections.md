@@ -155,10 +155,7 @@ Richard, I'm curious. Would it be unfair to say there are people within NASA, un
 Ken,
 
 [00:21:35] Ken Johnston:  
-Oh, I was there. Believe
-
-[00:21:37] Ken Johnston:  
-This,
+Oh, I would say absolutely.
 
 [00:21:37] Art Bell:  
 Really?
@@ -760,11 +757,9 @@ And then he closed his speech with the most remarkable phraseology. He said to t
 Layers.
 
 [01:32:41] Richard C. Hoagland:  
-There are places to go beyond belief. This is a man who walked on the moon, the first American to walk on the moon. Now, what you need to know about Neil Armstrong is there's a lot of rumors out there that Neil Armstrong is a Mason. Ken Johnston has been able to ascertain through his sources and his scholarship Unequivocally, that Neil Armstrong is not-I repeat, not a Mason. But this is where the story gets really interesting because Neil Armstrong, when he came home, was offered.
+There are places to go beyond belief. This is a man who walked on the moon, the first American to walk on the moon. Now, what you need to know about Neil Armstrong is there's a lot of rumors out there that Neil Armstrong is a Mason. Ken Johnston has been able to ascertain through his sources and his scholarship Unequivocally, that Neil Armstrong is not-I repeat, not a Mason. But this is where the story gets really interesting because Neil Armstrong, when he came home, was offered. Well, Ken, you you pick up the story.
 
 [01:33:11] Ken Johnston:  
-Well, Ken, you you pick up the story.
-
 Okay, Neil Armstrong Jr. is is not a Mason. The Grand Lodge of Ohio put together a an award, a presentation for you know contributions that they they award Masons for good service, and they were prepared to to present him with that, and he declined it and wanted to have nothing to do with it. My research went out a little further and found out that Neil Armstrong Jr. is a 32nd degree Mason. I thought he's a 33rd degree Mason.
 
 [01:33:41] Art Bell:  

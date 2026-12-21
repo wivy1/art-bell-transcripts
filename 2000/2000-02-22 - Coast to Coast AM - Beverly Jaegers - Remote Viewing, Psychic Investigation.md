@@ -988,10 +988,10 @@ There are three people that I know of who can claim at least a hundred under the
 But we don't talk about our case we're working on.
 
 [00:56:07] Art Bell:  
-I understand. Yes. They
+I understand. Yes.
 
 [00:56:09] Beverly Jaegers:  
-Have to know that. If when the case is over, yeah, If somebody wants to let it out, then they'll come and ask us whether we were involved in this case.
+We have to know that. If when the case is over, yeah, If somebody wants to let it out, then they'll come and ask us whether we were involved in this case.
 
 [00:56:21] Art Bell:  
 Does the police generally, rarely, at the end of a case when it's successfully solved, credit the sensitive? Ah, Beverly, hold on. We'll get right back to you. Bottom of the hour coming up, real quick. I'm Art Bell. This is Coast to Coast AM. PSI ability. Being a sensitive, you all have it to one degree or another. Do you want more?

@@ -983,13 +983,10 @@ You know, that's a real question, isn't it? At a runaway point, I mean, what sci
 Have you seen the photographs? We talked of this earlier of the North Ice Cap. Have you seen what's happened to it in the last few years?
 
 [01:23:25] Lisa Randall:  
-Yeah, I actually just saw a presentation by Al Gore, which is really quite. Whatever you think of politics, I know some of your listeners agree and disagree. It's a very effective presentation. You see just pictures of what has been happening, and you see scientific evidence in the form of ice cores, which I think is one of the most significant results that really tell us that over the thousand years we are in a very different era. We really do have different temperatures and different levels of carbon dioxide that we've seen in thousand years. Of course, we can say we don't know what happened before that, but it's clear it's not some minor phenomena. This is a major phenomena that's going to have global effects on our planet, and unless we do something soon, we will see disastrous consequences.
-
-[01:24:09] Art Bell:  
-I believe so.
+Yeah, I actually just saw a presentation by Al Gore, which is really quite. Whatever you think of politics, I know some of your listeners agree and disagree. It's a very effective presentation. You see just pictures of what has been happening, and you see scientific evidence in the form of ice cores, which I think is one of the most significant results that really tell us that over the thousand years we are in a very different era. We really do have different temperatures and different levels of carbon dioxide that we've seen in thousand years. Of course, we can say we don't know what happened before that, but it's clear it's not some minor phenomena. This is a major phenomena that's going to have global effects on our planet, and unless we do something soon, we will see disastrous consequences, I believe.
 
 [01:24:10] Lisa Randall:  
-I think it's important that we really start paying attention to this issue.
+So I think it's important that we really start paying attention to this issue.
 
 [01:24:13] Art Bell:  
 Have you spoken out on this at all publicly, other than here?
