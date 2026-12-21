@@ -242,10 +242,10 @@ Yep.
 Well, make that guy lie down over there.
 
 [00:10:47] Art Bell:  
-Obviously, they are ten feet. You'll see,
+Obviously, they are ten feet.
 
 [00:10:49] Richard C. Hoagland:  
-They're about ten feet.
+And you'll see they're about ten feet.
 
 [00:10:49] Art Bell:  
 Sure, sure.
@@ -992,7 +992,7 @@ Yeah, they're scrambling.
 Well, well, they are. And so, the context-there is a framework in other traditions that allow for the kinds of phenomena we're seeing. Our Western tradition never really allowed for that. So, to us, and to science, you know, science is relatively new. It's only three or four hundred years old. The scientific method. So, to our science, these events don't really have a frame of reference on the one hand. And when we look at other traditions, there is a frame of reference, and the bottom line is that this is a time of great change. It's an opportunity for us to know who we are, how we relate to creation, our origins, our capabilities, the capabilities, the latent capabilities that live within our bodies, and it's within that context that we're seeing the phenomenon, such as the crop circles. So I wanted to say that this is kind of a foundation that we'll tie back into.
 
 [00:52:10] Art Bell:  
-All right. By the way, our website is really experiencing just unprecedented amounts of traffic right now, and so before we call for people to look at any images, let us wait until I get word that we can do that again. Right now,
+All right. By the way, our website is really experiencing just unprecedented amounts of traffic right now, and so before we call for people to look at any images, let us wait until I get word that we can do that again. We can't do it right now.
 
 [00:52:27] Gregg Braden:  
 I actually tried to get on just before the show.
@@ -1457,7 +1457,7 @@ Well, it's good to be back, Art. And before we go any further, I'd just like to 
 Well, he was a recipient of one of the experiments when I was still doing them.
 
 [01:49:55] Gregg Braden:  
-That's right. I remember. I remember that very well. Well, the information that we shared just before the break is just one little piece of a research project. And the listeners, if they're interested in seeing that entire project, it's published in the Journal of Theoretics. And we do have a hot link to that entire article on our website. So when we give out the website, they could look for that hot link. And the researcher is M. Sue Benford, B-E-N-F-O-R-D.
+That's right. I remember. I remember that very well. Well, the information that we shared just before the break is just one little piece of a research project. And the listeners, if they're interested in seeing that entire project, it's published in the Journal of Theoretics. And we do have a hot link to that entire article on our website. So when we give out the website, they could look for that hot link. And the researcher is M., Mary Sue Benford, B-E-N-F-O-R-D.
 
 [01:50:24] Art Bell:  
 I think we've got a link to your website up there also.
