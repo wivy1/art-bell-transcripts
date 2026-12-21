@@ -1483,7 +1483,7 @@ For our area.
 I know.
 
 [01:35:31] Caller 21 (Wendy):  
-And what's really weird, I'm just wondering if everybody out there, I'm not a paranoid person or anything like that, but does everybody feel like that? That it's weird is maybe going to happen or yes,
+And what's really weird, I'm just wondering if everybody out there, I'm not a paranoid person or anything like that, but does everybody feel like that something is maybe going to happen?
 
 [01:35:46] Art Bell:  
 Yes, Wendy, yes, yes. The answer is yes. We've discussed this on the show many times. Something's up, Mama Earth, Mama Nature, God, whoever you want to talk about is getting ready to do something.
@@ -1581,7 +1581,7 @@ I want to tell you the whole plot. Well, anyhow, I just didn't think it was righ
 All right, all right, all right. Let's hold it there. Did did people die harder in the movie?
 
 [01:40:44] Caller 22 (Wayne):  
-Not really.
+No, not really.
 
 [01:40:47] Art Bell:  
 Oh, okay. Well, usually you've got to have more violence. Each new episode has got to be wilder than the last to work. We'll be back.
@@ -3490,7 +3490,7 @@ Yes. Yes. What happened to the KFOR story about the Rockies?
 The latest on KFOR is that they have run a film, or excuse me, a story purportedly connecting John Doe number 2 to some sort of Philippine, I said Philippine, terrorist group, and I'm trying to get details on it. So hang in there.
 
 [03:20:10] Caller 48 (Andrew):  
-Okay, and also one more point on the. We're going to get more pictures. I said you see, we're going to have pictures from the Roswell, and so that's good. That's going to be the next issue.
+Okay, and also one more point on the- are we going to get more pictures? I said you see, we're going to have pictures from the Roswell, and so that's good. That's going to be the next issue.
 
 [03:20:24] Art Bell:  
 Yes, sir. Next issue of the newsletter. Great. All right. Thanks a lot. Thank you. I will modem those up to the publisher hours from now. They are remarkable. Absolutely remarkable. West of the Rockies, you're on the air.

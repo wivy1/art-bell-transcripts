@@ -1615,7 +1615,7 @@ Okay. Well, the important thing to me is you saw Freddie.
 I saw Freddie. Yes.
 
 [02:16:08] Art Bell:  
-Okay. I will. You know, getting other voices to verify this is very very important, Robert. So.
+Oh, okay. And I will. You know, getting other voices to verify this is very very important, Robert. So.
 
 [02:16:14] Robert Raith:  
 I agree.
@@ -2176,7 +2176,7 @@ Thank you,
 Jonathan. I'm wondering that object that you described being stationary. That sounds an awful lot like me, like an obelisk, like in 2001.
 
 [02:50:16] Jonathan Reed:  
-That is what I called it, the obelisk.
+Well, that is what I called it, the obelisk.
 
 [02:50:22] Caller 6:  
 Okay, and, when you fell against it and you froze your hand, I'm wondering if that was its living chamber, where it's the same as if it was in your freezer.
