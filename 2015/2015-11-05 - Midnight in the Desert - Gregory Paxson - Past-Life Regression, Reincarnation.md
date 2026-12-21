@@ -642,7 +642,7 @@ It is curious, and it smacks of psychological, of course.
 Well, it smacks of well that, or you know, psychological is sort of a present time view of a karmic situation. Now, the word karma is kicked around an awful lot, but I define it simply as unfinished business. So it could be karma in this life. I mean, unfinished business is the bill you haven't paid, but it's also something that happened in a past life, a decision or declaration you made in a past life, or something that you did or failed to do, or something somebody else did or you did to them. All kinds of ideas of something that was left unfinished that we pick up again in another lifetime, and it will present itself in some, usually pretty ordinary way in our life.
 
 [00:45:54] Art Bell:  
-All right, we're at a break, so I want to pick up on karma when we get back. It's a really good, good, good, good subject. I have a little bit of a different definition.
+All right, we're at a break, so I want to pick up on karma when we get back. It's a really good, good, good, good subject. I have a little bit of a different definition of what karma is, but probably in the end it's the same thing.
 
 [00:46:02] Art Bell:  
 So, an amazing guy with a real, very serious wealth of knowledge about, well, past lives and, of course, reincarnation. And we're talking with him, and the word karma came up. Now, to me, karma has always meant, you know, you screw somebody over, you do wrong to somebody, and it's going to come back and bite you right in the butt. Something's going to happen to you. Simple explanation of karma. More complicated. Somebody did it in a past life of yours, and it's biting you in the butt. So that's kind of how I think of karma. Is that right or wrong?
@@ -1540,7 +1540,7 @@ Uh huh. We sure could. Okay. We're coming up on a break, but here's-I'll let you
 [01:36:14] Art Bell:  
 My guest is an amazing guy, Gregory Paxson, and he has done tens of thousands of past life regressions. And so, sure, I want to ask him.
 
-You know, mixed in all of this is the process coming for all of us, and that's death, right? Again and again, you keep coming around. Well, if that's true, then surely Gregory has run into a description of people at the moment of their death, which could be, you know, the reason for the trouble in the current life. Who knows? But people have described, I'm sure, to you, Gregory, death. Have they not?
+You know, mixed in all of this is the process coming for all of us, and that's death, right? Again and again and again and again. You keep coming around. Well, if that's true, then surely Gregory has run into a description of people at the moment of their death, which could be, you know, the reason for the trouble in the current life. Who knows? But people have described, I'm sure, to you, Gregory, death. Have they not?
 
 [01:36:58] Gregory Paxson:  
 I make a point of it in the regression.
