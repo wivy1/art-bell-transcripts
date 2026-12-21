@@ -2179,13 +2179,10 @@ Well, he's already gone. Oh,
 Okay. Well, in case it's the law that, as I understand it, it's the law that prohibits certain lyrics and ideas. It's a it's a horrible form of censorship. So naturally, I think anybody, any writer, anybody, any citizen, are to be against it.
 
 [01:47:56] Art Bell:  
-How in the world can they? On on what basis can they limit? I I
-
-[01:48:03] Willie Nelson:  
-I
+How in the world can they? On on what basis can they limit?
 
 [01:48:03] Art Bell:  
-Don't understand that at all. I mean, there's a lot of
+I don't understand that at all. I mean, there's a lot of
 
 [01:48:05] Willie Nelson:  
 You know, there's a lot of things that are done in the name of morality, and it's for our own good.
@@ -2194,13 +2191,13 @@ You know, there's a lot of things that are done in the name of morality, and it'
 Oh, is that what it's about? In other words, certain certain words or phrases you can't say or or you can't write about in a song. I'm
 
 [01:48:17] Willie Nelson:  
-Sure I'm sure that's the origin of it. That's the origin of the the law that I'm talking about, and I'm not sure about this other
+Sure I'm sure that's the origin of it. That's the origin of the the law that I'm talking about, and I'm not sure about this other thing.
 
 [01:48:23] Art Bell:  
-Thing. Ah, well, all right then. What about all this crazy music that's out there right now? The rap stuff, the stuff that's the
+Ah, well, all right then. What about all this crazy music that's out there right now? The rap stuff, the stuff -
 
 [01:48:31] Willie Nelson:  
-Ones they're after.
+That's the ones they're after.
 
 [01:48:31] Art Bell:  
 Yeah, I know that. Yeah, I know that. But but so kind of like Larry Flint stood and stood behind the First Amendment with flag behind all that stuff. It really applies here as well. The rap stuff is bad, but sometimes, sometimes in the name of what we call freedom, if we really mean what we say about the First Amendment, even the stuff you don't like, gotta let it go.

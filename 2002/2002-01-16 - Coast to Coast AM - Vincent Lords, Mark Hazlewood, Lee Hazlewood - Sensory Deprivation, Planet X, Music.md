@@ -935,7 +935,7 @@ It's supposed to be eerie. I think the arrangement helps it, and of course Nancy
 Well, maybe we're going to talk to her. I'll ask her, and I guess that's the answer I'm going to get, huh?
 
 [01:00:50] Lee Hazlewood:  
-That's no, that's it.
+No, that's it.
 
 [01:00:51] Art Bell:  
 On Phaedra.

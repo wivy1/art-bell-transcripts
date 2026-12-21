@@ -1328,7 +1328,7 @@ And he had the courage. Paul had the courage enough to take his woman into his b
 Yeah, it is. It is. But you know, somehow also understandable would be, you know, after the after enough years have gone by, just to sort of get together again and see if the magic's still there.
 
 [01:42:02] Eric Burdon:  
-Well, I tend to differ. You argue with that because I went through band reunions and I hated it.
+Well, I tend to argue with that because I went through band reunions and I hated it.
 
 [01:42:10] Art Bell:  
 You hated it.

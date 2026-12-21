@@ -908,7 +908,7 @@ I think it's great. This is Bob Marley.  Are you a fan of... Have you heard? I t
 No, I don't know the name, but I've heard.
 
 [01:36:56] Merle Haggard:  
-I'll get you… I'll get you a tape.
+I'll get you a tape.
 
 [01:36:57] Art Bell:  
 I'd love to hear it. All right, hang tight. We're at the bottom of the hour, and I've got a good question for you when we come back. From the high desert where the weather is weird, this is Coast to Coast AM. Back now to Merle Haggard. Merle, I'm going to ask you a real direct question. You by now you probably made a lot of money. So you must be rich.
@@ -1265,7 +1265,7 @@ So, is that right?
 Yep, absolutely.
 
 [02:05:40] Art Bell:  
-All right, Wildcard Line, you're on the air with Merle Haggard. Good, good morning.
+All right, Wildcard Line, you're on the air with Merle Haggard. Good morning.
 
 [02:05:46] Caller 2:  
 Good morning, good morning, Merle. It's an honor to speak to you. I love your music, and I had a couple questions for you. And
