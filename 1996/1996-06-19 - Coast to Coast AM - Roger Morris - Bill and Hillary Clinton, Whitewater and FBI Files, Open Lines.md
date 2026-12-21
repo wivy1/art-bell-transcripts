@@ -1719,11 +1719,14 @@ Yeah.
 [02:02:37] Art Bell:  
 Because it's it's.
 
-[02:02:38] Caller 26 (Ant Man):  
-Does it does it make more sense?
+[02:02:38] Art Bell:  
+Does it make more sense?
+
+[02:02:40] Caller 26 (Ant Man):  
+Pardon?
 
 [02:02:40] Art Bell:  
-Pardon. Does it make more sense?
+Does it make more sense?
 
 [02:02:41] Caller 26 (Ant Man):  
 Not really, but it allows us to sit back and actually concentrate instead of dealing with all the dreariness of the day. We focus in on you and everything that you have to say, and sometimes we don't agree with it. Sometimes you know we think you're wrong, but you know you're putting your opinion out there, and that's what counts.
