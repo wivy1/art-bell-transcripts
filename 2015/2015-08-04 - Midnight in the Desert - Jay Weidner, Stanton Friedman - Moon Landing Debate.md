@@ -406,7 +406,7 @@ I could actually get people to talk to me that were higher ups, and they told me
 Okay, Stanton. Stanton, you're a nuclear physicist. If something like this was going on, wouldn't you have channels to know it too?
 
 [00:47:04] Stanton Friedman:  
-Well, you know, it's kind of funny. My congressional testimony at the hearings about UFOs in 1968. Written testimony, six tests. I hear on the radio that the program was canceled. So, you know, you walk in, they say, you realize we just laid off 5,000 people. That's not a good way to start a new job.
+Well, you know, it's kind of funny. My congressional testimony at the hearings about UFOs in 1968. Written testimony, six testimonies. I hear on the radio that the program was canceled. So, you know, you walk in, they say, you realize we just laid off 5,000 people. That's not a good way to start a new job.
 
 [00:47:24] Art Bell:  
 No.
