@@ -2314,7 +2314,13 @@ I'm one of your frequent callers, relating some interesting phenomenons that hav
 Well, between you and I, when you want something good and something doesn't happen good. It's usually you're storing up something good to happen. There's nothing wrong with bad things happening.
 
 [02:24:53] Caller 13:  
-Well, there was a feeling. Well, in this one case, I felt something great was going to happen. I got a work call today, and then within an hour they called back said, "No, we don't need you." So,
+Well, there was a feeling.
+
+[02:24:53] Joseph DeLouise:  
+As long as you recognize it.
+
+[02:24:55] Caller 13:  
+Well, in this one case, I felt something great was going to happen. I got a work call today, and then within an hour they called back said, "No, we don't need you." So,
 
 [02:25:01] Joseph DeLouise:  
 Okay. You know why? We're probably going to get something better. I remember a couple of years ago I did a show in Pasadena, and actually we had a big auditorium. Hundreds of people showed up with their own booths, and we had not nobody come in. I had two ladies come in that I gave a reading, and both of these ladies were interested some type of oil stock or getting rid of the oil stock. Well, the point is, I turned around, gave the ladies the name of this lawyer that I knew that was in there, and I made a commission. I made more than everybody made there, but something, not something bad, something that didn't happen, turned out weeks later, for you know, benefited me.
@@ -2506,10 +2512,10 @@ I was very active in the metaphysical community in New York City for 25 years, a
 Oh, I know what you're talking about. You're talking about people who record the voices of the dead.
 
 [02:31:16] Caller 15 (Bill):  
-No, no, no, no. This is something.
+No, no, no, no. This is something else.
 
 [02:31:18] Art Bell:  
-No, but or demonic voices or whatever.
+Or demonic voices or whatever.
 
 [02:31:23] Caller 15 (Bill):  
 Well, it it's not exactly. I know what you're talking about. This is slightly different, and so many people started having so many problems that quietly went to sleep. I always had the feeling, through the years, that you and Mister Oates were going to have a falling out based on this. And I wonder what Mister DeLouise thinks if the voices that come on the reverse playing of the tapes are in fact not related to the people that are on the forward playing of the tapes. Could be some other forces.
@@ -2668,7 +2674,7 @@ The question is just an open one that I haven't only wondered about you, Joseph,
 Oh, in other words, I can accuse you of causing a big event, causing the floods.
 
 [02:39:27] Art Bell:  
-No, absolutely, you can, and I'll tell you I don't necessarily
+Oh, absolutely. You can, and I'll tell you I don't necessarily
 
 [02:39:32] Joseph DeLouise:  
 But you didn't do it alone. You did it with thousands of other people,

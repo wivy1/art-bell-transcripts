@@ -1471,7 +1471,7 @@ Can I hear that again, please? I'm really going to be afraid to leave the studio
 I'm sorry.
 
 [01:25:44] Art Bell:  
-Where do people come from? And this sound would attract. I take it big feet.
+Where do you people come from? And this sound would attract. I take it big feet.
 
 [01:25:53] Caller 22 (Ruby):  
 I just use it mostly when I go camping. It just keeps anything that might come close to me that's furry away.
