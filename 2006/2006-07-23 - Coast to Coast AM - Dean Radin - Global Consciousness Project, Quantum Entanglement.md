@@ -73,7 +73,7 @@ All right, Steve, right from the middle of the Bible Belt. That's Steve, and obv
 Thank you for taking my call. This is Jeff coming to you from the blackout capital of St. Louis, Missouri, right now.
 
 [00:28:30] Art Bell:  
-You say black? What do you mean?
+You say blackout? What do you mean?
 
 [00:28:32] Caller 2 (Jeff):  
 You haven't heard about the storms in St. Louis?
@@ -142,7 +142,7 @@ Yeah. Hi, Art. How you doing?
 I'm doing fine.
 
 [00:30:49] Caller 3:  
-It's good to hear your voice from over in the Philippines. There. I just saw the Al Gore's movie last night, An Inconvenient Truth.
+It's good to hear your voice from over in the Philippines there. I just saw Al Gore's movie last night, An Inconvenient Truth.
 
 [00:30:58] Art Bell:  
 Oh, really?
@@ -178,7 +178,7 @@ Yeah, right. That was a good one. You well, someone I think it was you, the guy 
 Yes, that was me.
 
 [00:32:58] Caller 3:  
-That should definitely go on record that one. No, you got to see the movie. Honest, you know, I've agreed with you on you know so many things, and I've been hooked to you too for decades and almost decades. It's really worth seeing, and you really got me in the gut when you said what Newt said last night. The beginning, I'm feeling like it's out of control. But the movie, it all ties in together. It really does, and it's not that hard to change things. In little pie pieces, add up to you know bringing the curve down and lowering CO2 emissions. It's not that hard to do. It's just that we are so engaged in this oil thing that it's you know it's almost like they want they really want to wreck the world. You know, it's for some reason the car manufacturers aren't doing well in America, but they keep having high cars. It's every the rest of the world's going ahead of us, hard. America's gone, you know. Not our infrastructure and our just way of being seems to be faded, almost intentionally to be a failure. It's absurd. And seeing this movie makes it even you know just more clear. I really know you probably don't want to see it, but if you can see it, I know you'll be singing the.
+That should definitely go on record that one. No, you got to see the movie. Honest, you know, I've agreed with you on you know so many things, and I've been hooked to you too for decades and almost decades. It's really worth seeing, and you really got me in the gut when you said what Newt said last night. The beginning, I'm feeling like it's out of control. But the movie, it all ties in together. It really does, and it's not that hard to change things. In little pie pieces, add up to you know bringing the curve down and lowering CO2 emissions. It's not that hard to do. It's just that we are so engaged in this oil thing that it's you know it's almost like they want they really want to wreck the world. You know, it's for some reason the car manufacturers aren't doing well in America, but they keep having high-mile cars. The rest of the world's going ahead of us, Art. America's gone, you know. Not our infrastructure and our just way of being seems to be faded, almost intentionally to be a failure. It's absurd. And seeing this movie makes it even you know just more clear. I really know you probably don't want to see it, but if you can see it, I know you'll be singing the.
 
 [00:34:08] Art Bell:  
 Oh, I'd love to see it. I know that a lot of people kind of roll their eyes when it's Al Gore you're talking about.
@@ -324,7 +324,7 @@ And by that, I as let me go back to what I said. In other words, with the kind o
 It's some other domain.
 
 [00:52:22] Art Bell:  
-Some other domain.
+Some other domain. Thank you.
 
 [00:52:23] Dean Radin:  
 Yeah.

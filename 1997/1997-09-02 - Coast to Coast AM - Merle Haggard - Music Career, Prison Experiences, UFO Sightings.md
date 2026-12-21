@@ -650,7 +650,7 @@ Yeah, it's a dimension. It's like two two time zones rubbing together and things
 Yep, and I'll tell you something. I think that the weirder things get in society and with the environment, the more of this that we're going to experience. Now I don't know why I feel that, but I do. Now maybe that means they're watching us, watching over us, waiting for us to destroy ourselves. I have no idea.
 
 [01:07:42] Merle Haggard:  
-Well, the increase of earthquakes alone, seismographic activity, is a reversal from all scientific ideas of the cooling of the Earth and of us being, you know, shut out of the sun some millions of years ago. And that's an opposite that shouldn't be. We should be having fewer earthquakes, but we've had more earthquakes to a degree eighteen in 1946. Now they're having something over 150. Yeah, a year.
+Well, the increase of earthquakes alone, seismographic activity, is a reversal from all scientific ideas of the cooling of the Earth and of us being, you know, shut out of the sun some millions of years ago. And that's an opposite that shouldn't be. We should be having fewer earthquakes, but we've had more earthquakes to a degree of, like, there was something like 18 in 1946. Now they're having something over 150. Yeah, a year.
 
 [01:08:25] Art Bell:  
 That's right. No, the number of six plus earthquakes has gone up very, very dramatically.
@@ -1007,7 +1007,7 @@ But you knew it was going to happen, your experience that you're having here wit
 I wasn't all that surprised, I'll put it to you like that. I felt like that when we recorded the hit record, I knew it was a hit record before the public did.
 
 [01:44:55] Art Bell:  
-You Well, it's a funny thing. I. It's like this is my second book. I wrote a book about myself, which was interesting, and about radio and all that sort of thing. But then the second book wrote itself, sort of. I didn't.
+Well, it's a funny thing. I. It's like this is my second book. I wrote a book about myself, which was interesting, and about radio and all that sort of thing. But then the second book wrote itself, sort of. I didn't.
 
 [01:45:11] Merle Haggard:  
 That's the way good songs do.
@@ -1427,10 +1427,10 @@ Well, I think you've answered the reason to why is there's not as much success i
 Well, country music was always, at least it was always my understanding that it was about the real basics of life, and uh that they're uh as a custom uh or you know like at a music store yeah and if you've never really experienced the real basics of life, if you're a pretty shallow person, how do you write about it?
 
 [02:18:55] Merle Haggard:  
-Yeah, it's like a trip that you know the Mark Twain, legendary Mark Twain. He traveled everywhere, and the stories were about what he saw and what he lived. My father passed away, and it was devastating to me. That I think that's why the Princess Diana thing was personal to me, is because my father was the hero of my life, and he died when I was nine, and. Uh I thought about those boys and uh you know and take all the royalties strip them from everything and just make them human beings they lost their murders and I identified with that.
+Yeah, it's like a trip that you know the Mark Twain, legendary Mark Twain. He traveled everywhere, and the stories were about what he saw and what he lived. My father passed away, and it was devastating to me. That I think that's why the Princess Diana thing was personal to me, is because my father was the hero of my life, and he died when I was nine, and. Uh I thought about those boys and uh you know and take all the royalties strip them from everything and just make them human beings they lost their murders and I identified with that. And I cried a tear or two.
 
 [02:19:50] Art Bell:  
-Yeah, and I cried a tear or two. Yes, it's just we were talking about it earlier. I, it's happening to most Americans, and I can't account for it fully. And I'm going to give it some thought. But this, she was more important to us than we possibly knew. Didn't realize it. It didn't realize it until she was gone, huh?
+Yes, it's just we were talking about it earlier. I, it's happening to most Americans, and I can't account for it fully. And I'm going to give it some thought. But this, she was more important to us than we possibly knew. Didn't realize it. It didn't realize it until she was gone, huh?
 
 [02:20:10] Merle Haggard:  
 Yeah, it was when the century is all done and it's all boxed up, and we look back at it, it's going to be the most notorious death in the entire century.
@@ -1586,7 +1586,7 @@ Yes,
 And there's a band member in my saxophone player that was actually there and actually saw this event. This they had something similar occur that was over the city less than four months after the bombings bombed Pearl Harbor. Here is enormous deal over Culver City in Los Angeles, and they shot 1,400 rounds of ammunition at it, and it's sound a like very similar description with the lights, in that way. And they fired at it for, I don't know, a couple of hours, and then just started to drop towards, I think, the east, and then sped away.
 
 [02:25:42] Art Bell:  
-You know. Well, I vacillate between several theories regarding our government and UFOs. One is that they know exactly are, and are somehow have made some sort of the technology. And then on the other hand, I sometimes think that the slightest idea either what these things are and what they cannot explain they deny. So I don't know what the truth is, but it's one of the above.
+You know. Well, I vacillate between several theories regarding our government and UFOs. One is that they know exactly what they are, and are somehow have made some sort of the technology. And then on the other hand, I sometimes think that the slightest idea either what these things are and what they cannot explain they deny. So I don't know what the truth is, but it's one of the above.
 
 [02:26:03] Merle Haggard:  
 What if I had a theory, a religious that the people, religious people will like, you know, just a theory. But what if the Christ was God in the flesh, and in the Bible it said he was going to reappear on this planet when we die? And what if nobody knows about Ron Ashfield and we do and from all over the universe they're coming here because it's nearing the time in which he said he might what about the biggest show in the universe might.
