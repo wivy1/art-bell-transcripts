@@ -1409,7 +1409,13 @@ Only one God.
 Yes.
 
 [01:32:35] Art Bell:  
-God of the Bible. Absolutely. Okay.
+God of the Bible?
+
+[01:32:36] Benjamin Baruch:  
+Absolutely.
+
+[01:32:37] Art Bell:  
+Okay.
 
 [01:32:37] Benjamin Baruch:  
 No question.
@@ -1978,7 +1984,13 @@ Yes,
 It is absorbing 85% of the world's savings. Now, Art, think about it. The United States is borrowing 85% of all the money saved on the planet, so that we can continue to drive our SUVs and buy their oil and their electronics and their fancy cars, and so we can float it all on more and more credit cards every year. How long do you think this will continue?
 
 [02:03:18] Art Bell:  
-I don't know. I clearly there's a day of reckoning coming. Well, you're the expert, and that's what we've got you here for. How close is that day of reckoning? I mean, one day, probably
+I don't know.
+
+[02:03:19] Benjamin Baruch:  
+Clearly, there's a day of reckoning coming.
+
+[02:03:21] Art Bell:  
+Well, you're the expert, and that's what we've got you here for. How close is that day of reckoning? I mean, one day, probably
 
 [02:03:27] Benjamin Baruch:  
 Right around. It's either right after the election or coming up shortly before.
