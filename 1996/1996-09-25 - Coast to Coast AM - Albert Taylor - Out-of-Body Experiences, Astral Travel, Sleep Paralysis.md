@@ -676,10 +676,10 @@ Yeah, that and see the thing is is during the near death experience you're drawn
 I see.
 
 [01:10:35] Albert Taylor:  
-You have far more control.
+You have far more control. Far more.
 
 [01:10:37] Art Bell:  
-All right. All right. Let's say that I'm, and this is going to be the majority of the audience. All right, Albert. I'm interested. I have this sleep paralysis. It's been occurring. It's been bothering me. It's been scaring the hell out of me. And I decide to take your advice, and I come to you, Albert, and I say, " All right, look, I'm willing to give it a try. It's been scaring me. This sounds interesting. How do I do it?
+All right. Let's say that I'm, and this is going to be the majority of the audience. All right, Albert. I'm interested. I have this sleep paralysis. It's been occurring. It's been bothering me. It's been scaring the hell out of me. And I decide to take your advice, and I come to you, Albert, and I say, " All right, look, I'm willing to give it a try. It's been scaring me. This sounds interesting. How do I do it?
 
 [01:11:03] Albert Taylor:  
 Okay. Well, the first thing I would say, you know, in my book, in chapter 14, I dedicate the whole entire chapter on how to do it, and I also dedicate a portion of the chapter on how to induce the paralysis in case you don't. You know you want to make it happen, which a lot of people once they find out what it is, they do. But what I can first I want to explain what the paralysis is and when and what it is not. First of all, it's not a defect. It's not neurological problems or something like that or breathing problems. What it is is right now as we we're awake in the physical world, we're very our spirit and our body are very tightly connected. But in the sleep during sleep when we go to sleep, the body falls asleep and as it does, it kind of releases its grip on the spirit. But the spirit hasn't moved anywhere or the astral form hasn't moved anywhere. Your consciousness
@@ -709,7 +709,7 @@ I'm an adventurous person, but I've not yet tried it. O B E. Well,
 I would rather do this than take on real terrorists or take a risk. I feel a lot safer doing this than going to Jerusalem.
 
 [01:13:02] Art Bell:  
-Well, I wouldn't say Jerusalem be a good place to go. Not right now. This morning. Not this morning. Anyway, so you will. That's the beginning stage. You can actually just feel yourself leaving your body, and you can do this simply by when this paralysis sets in, consciously wishing it to be so.
+Well, I wouldn't say Jerusalem would be a good place to go. Not right now. This morning. Not this morning. Anyway, so you will. That's the beginning stage. You can actually just feel yourself leaving your body, and you can do this simply by when this paralysis sets in, consciously wishing it to be so.
 
 [01:13:25] Albert Taylor:  
 Well, the first thing you have to do, you'll be at this fork in the road where you'll want to panic or fearful thoughts.
@@ -742,7 +742,7 @@ No. Well, you can. You know, you don't lose complete contact with the physical b
 All right.
 
 [01:14:36] Albert Taylor:  
-I before I want to ask. I want to tell you kind of just some of the things that you will experience during paralysis. All right. All right. A lot of people hear a buzzing sound.
+I wanted to tell you kind of just some of the things that you will experience during paralysis. All right. All right. A lot of people hear a buzzing sound.
 
 [01:14:46] Art Bell:  
 Yes. Oh yes. Yes. Yes. Yes.
@@ -1069,7 +1069,7 @@ Which is which was horrifying.
 Yes,
 
 [01:44:23] Albert Taylor:  
-And I really felt for her. I don't understand what that particular entity was. I wouldn't say I would say that that was definitely not an astral traveler. That appeared to be something else, and I haven't had an experience with that type of energy or person or entity. But this is something that I found out is that you're when you're OBE and even when you're not, you're capable of creating thought forms. And as a matter of fact, if you think about something like say a lion or a devil or something like that, you can experience that while OBE, but it doesn't mean that it's a separate thing that's coming to attack you. You may have created it through your own fears, and you can experience it if you experience if you visualize a lion and it bites you while OBE. You will feel the pain only because it's a mental thing that you've accepted. So you can have these experiences, but over practice, over a period of time, you begin to understand that how you create things, and you can once you understand how you create these experiences, you can control them and not create them.
+And I really felt for her. I don't understand what that particular entity was. I would say that that was definitely not an astral traveler. That appeared to be something else, and I haven't had an experience with that type of energy or person or entity. But this is something that I found out is that you're when you're OBE and even when you're not, you're capable of creating thought forms. And as a matter of fact, if you think about something like say a lion or a devil or something like that, you can experience that while OBE, but it doesn't mean that it's a separate thing that's coming to attack you. You may have created it through your own fears, and you can experience it if you experience if you visualize a lion and it bites you while OBE. You will feel the pain only because it's a mental thing that you've accepted. So you can have these experiences, but over practice, over a period of time, you begin to understand that how you create things, and you can once you understand how you create these experiences, you can control them and not create them.
 
 [01:45:31] Art Bell:  
 All right, then is it not possible if you were to have such an OBE experience that it could produce psychological damage?
@@ -1138,7 +1138,7 @@ Yeah. Yeah,
 That makes sense. But you apparently don't need it.
 
 [01:48:36] Albert Taylor:  
-I know you don't need it, and as a matter of fact, you don't need the astral body. See, Robert Monroe slipped out of the second body, and I have too. And you can exist as a pinpoint of consciousness, or in your light body, which is your natural state. You don't need the astral form, but it provides. But see, if you went from a physical reality to a non physical reality, like a pinpoint of consciousness, you'd be so disoriented, you probably would panic. So the astral form is like a security blanket in itself, because you feel like you're normal. You don't. You feel like you have hands. You feel like you have feet or torso. So it doesn't feel that that odd.
+No, you don't need it, and as a matter of fact, you don't need the astral body. See, Robert Monroe slipped out of the second body, and I have too. And you can exist as a pinpoint of consciousness, or in your light body, which is your natural state. You don't need the astral form, but it provides. But see, if you went from a physical reality to a non physical reality, like a pinpoint of consciousness, you'd be so disoriented, you probably would panic. So the astral form is like a security blanket in itself, because you feel like you're normal. You don't. You feel like you have hands. You feel like you have feet or torso. So it doesn't feel that that odd.
 
 [01:49:18] Art Bell:  
 Is this you know? Normally we'd say don't try this at home. I think we're saying now this is something you can try at home. Could somebody from listening to you tonight, somebody who's been having sleep paralysis? After hearing what you've had to say and will say, could they try it based on that motivation?
@@ -1285,7 +1285,7 @@ Yes, sir.
 Hello, Jared.
 
 [02:13:16] Caller 3 (Jared):  
-Hello. I had an episode of sleep paralysis last night. As a matter of fact, and I was laying on my side, and I was totally conscious through all of this because I was watching. I was watching the clock radio digital clock next to my bed. I was timing how long this was going to last because this is the first time I was actually conscious through something like that.
+Hello. I had an episode of sleep paralysis last night. As a matter of fact, and I was laying on my side, and I was totally conscious through all of this because I was watching. I was watching the clock radio digital clock next to my bed. I was timing how long this was going to last because it was the first time I was actually conscious through something like that.
 
 [02:13:37] Caller 3 (Jared):  
 And my first response was to fight it, to try to move my body, to try to you know jump out of bed so it would go away. The more I tried, the harder it was, and so I finally decided to let go and to see what would happen. As soon as I you know said, okay, I'm gonna let go. As soon as I let go, I started you know I was hearing this noise, very loud noise, like somebody was spraying a water hose onto the side of a tin barn. Right. Right.
@@ -2290,7 +2290,7 @@ Hi. My name is Hal, and I'm calling from Omaha, Nebraska.
 Hi, Hal.
 
 [03:42:49] Caller 13 (Hal):  
-Yeah. Well, it's more of a comment. But one time, I heard you know how you're talking about the voices calling your name. Well, I heard that and sounded awful lot like my grandfather, and he died about six years before this happened. And then you know, I was thinking I was hearing things. I was up for 36 hours before that, so I went to bed, and then I felt like something just grabbed me and pulled me from my body. Is what it felt like. And then it was more of a dream, per se. And then I saw a dark haired lady and a little blonde haired girl. And the strangest thing is, now that I'm married, my wife has black hair, and my daughter has blonde hair, and it looked just like the little girl in the dream. And it just-I don't know if it has anything to do with it.
+Yeah. Well, it's more of a comment. But one time, I heard you know how you're talking about the voices calling your name. Well, I heard that and sounded awful lot like my grandfather, and he died about six years before this happened. And then you know, I just think I was hearing things. I was up for 36 hours before that, so I went to bed, and then I felt like something just grabbed me and pulled me from my body. Is what it felt like. And then it was more of a dream, per se. And then I saw a dark haired lady and a little blonde haired girl. And the strangest thing is, now that I'm married, my wife has black hair, and my daughter has blonde hair, and it looked just like the little girl in the dream. And it just-I don't know if it has anything to do with it.
 
 [03:43:37] Albert Taylor:  
 It has a lot to do with it.
@@ -2386,6 +2386,9 @@ Tennessee.
 My name is Mary.
 
 [03:45:52] Art Bell:  
+Hi, Mary.
+
+[03:45:52] Albert Taylor:  
 Hi, Mary.
 
 [03:45:53] Caller 15 (Mary):  
