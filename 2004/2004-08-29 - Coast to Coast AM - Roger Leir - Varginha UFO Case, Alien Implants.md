@@ -77,10 +77,10 @@ Well, all right. As a matter of fact, that would be just an absolutely wonderful
 Hi, Arthur. I'd like to discuss space travel, time travel, and the speed of light.
 
 [00:25:55] Art Bell:  
-The speed of light? Yes.
+The speed of light?
 
 [00:25:57] Caller 2:  
-According to Warp Speed A Plus, the book, the faster we move through space, the faster we move through time, the faster the speed of light becomes.
+Yes. According to Warp Speed A Plus, the book, the faster we move through space, the faster we move through time, the faster the speed of light becomes.
 
 [00:26:10] Art Bell:  
 Well, that's a good theory.
