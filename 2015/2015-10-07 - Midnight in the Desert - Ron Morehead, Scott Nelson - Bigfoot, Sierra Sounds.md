@@ -217,7 +217,7 @@ Well, Scott and I have been up there. We're trying to get more. We were trying t
 All right. Well, a lot of people in the audience, not a lot. I would say you've got a more friendly audience than you would have nearly anywhere else. But even some in this audience would say, "Oh, come on, Bigfoot." How do we prove there really is such an animal, such a mammal? I guess he would be a mammal, certainly. So, best evidence, either one of you.
 
 [00:23:54] Ron Morehead:  
-The best evidence is the sounds we have. First of all, we don't. I don't try to prove that to anybody because the facts are going to present and prove themselves. The Patterson film of 1967 is pretty much accepted now. A lot of people try to debunk it and all, but I know Bob Gimlin quite well, who was there, and I just believe him. He was a he's a trustworthy person in my eyes. And our sounds because the Patterson film shows the animal walking across a place in Bluff Creek, but our sounds kind of give you more of an insight into the nature of these creatures. And as you can see, or as you will see when we play the sounds, that they go from a very antagonistic sound, which I think they were trying to scare us out, into a more of a communicative type attitude.
+The best evidence is the sounds we have. First of all, we don't. I don't try to prove that to anybody because the facts are going to present and prove themselves. The Patterson film of 1967 is pretty much accepted now. A lot of people have tried to debunk it and all, but I know Bob Gimlin quite well, who was there, and I just believe him. He was a he's a trustworthy person in my eyes. And our sounds because the Patterson film shows the animal walking across a place in Bluff Creek, but our sounds kind of give you more of an insight into the nature of these creatures. And as you can see, or as you will see when we play the sounds, that they go from a very antagonistic sound, which I think they were trying to scare us out, into a more of a communicative type attitude.
 
 [00:24:43] Art Bell:  
 Oh, actually, that was the next thing I was going to ask Scott, and that is, if you cannot translate for us what we're going to hear, and obviously you cannot, can you? I mean, no matter what language you're speaking, there are certain things that come through, certain emotions that that come through.
@@ -710,7 +710,7 @@ They will leave in a heartbeat. And just yeah, I got a lot of tips on my website
 All right. Well, here's a question for you, both actually. They are so rare. They are so hard to find. They are associated more than not many times with UFO sightings, do you think either one of you that there is a paranormal aspect to them?
 
 [01:00:53] Ron Morehead:  
-I have come to believe that there is, yes, based on all the evidence I've found over forty some years of researching this, and what I've found in our camp too. There's been some very strange things happen in our camp besides just these vocalizations.
+I have come to believe that there is, yes, based on all the evidence I've found over 40-some-odd years of researching this, and what I've found in our camp too. There's been some very strange things happen in our camp besides just these vocalizations.
 
 [01:01:10] Art Bell:  
 Oh,
@@ -799,7 +799,7 @@ How do I know the difference between the Bigfoot whistle and did you say Warren?
 [01:06:31] Ron Morehead:  
 Warren Johnson.
 
-[01:06:32] Art Bell:  
+[01:06:32] Ron Morehead:  
 Yeah, he's the one that whistled.
 
 [01:06:34] Ron Morehead:  
@@ -1249,7 +1249,7 @@ They were happy to see us,
 Right? Everybody always asks, and I'm getting messages on my computer called the wormhole. Why no bones? Why no bones? Why no remains? Are they? Do they live forever or what?
 
 [01:38:49] Ron Morehead:  
-Well, the native lore is that they take care of their own. If they're like a people, like I think they are, they probably bury their own, assuming they die. You know, we don't find bones of a lot of animals. If anything lays around, it lives very long and gets consumed. Nature takes care of itself, so it's not. It's not so unusual to not find bones.
+Well, the native lore is that they take care of their own. If they're like a people, like I think they are, they probably bury their own, assuming they die. You know, we don't find bones of a lot of animals. If anything lays around in the woods very long, it gets consumed. Nature takes care of itself, so it's not. It's not so unusual to not find bones.
 
 [01:39:09] Art Bell:  
 Okay. Somebody else said, "Well, you saw one, and they asked, 'Can you describe in any way the face of the creature?'"
@@ -1771,7 +1771,7 @@ I wanted to hello. I wanted to ask Scott and Ron if that meat was rank, which it
 No, nothing. We've looked. I've looked a lot over those mountains and find some type of evidence for them like that. But I think they probably live in caves when they're here.
 
 [02:12:07] Caller 7 (Trish):  
-Oh, and do you think that they make?
+Oh, and do you think that they make campfires?
 
 [02:12:09] Ron Morehead:  
 That would give them away, and I think they're forbidden to really interfere with humanity.
@@ -1789,7 +1789,7 @@ All right, we're going to hold it there, Trish, because there's noise coming on 
 All right.
 
 [02:12:34] Ron Morehead:  
-Okay. They're omnivores. I'm quite sure. They eat like we do. They have the protein needs like we do. The hair, the scat, all that we turn into different facilities in the 70s, but at that time DNA wasn't up for grabs. If we had the same evidence now, we could probably get some DNA out of it. Their scat, defecation they leave is masticated, chewed, like I mean huge though, and they could tell you what it was eating at the time, but they couldn't tell you what it was.
+Okay. They're omnivores. I'm quite sure. They eat like we do. They have the protein needs like we do. The hair, the scat, all that we turned in to different facilities in the 70s, but at that time DNA wasn't up for grabs. If we had the same evidence now, we could probably get some DNA out of it. Their scat, defecation they leave is masticated, chewed, like I mean huge though, and they could tell you what it was eating at the time, but they couldn't tell you what it was.
 
 [02:13:09] Art Bell:  
 All right, let's go to Delano, California, on the phone. Hi.
