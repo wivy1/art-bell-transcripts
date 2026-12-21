@@ -1358,7 +1358,7 @@ It's number twelve, I believe. No, I'm sorry, it's not number twelve. It would b
 Well, okay, seven. Seven is a graph, Richard. DePalma's spinning ball. No, no, no, no, no, no.
 
 [01:19:09] Richard C. Hoagland:  
-No, that's then is number six. No. Which was supposed to put it in the queue?
+No, that is number six. No. Which was supposed to put it in the queue?
 
 [01:19:15] Art Bell:  
 No, no, Richard, it's number seven. DePalma's spinning ball experiment.
@@ -1670,7 +1670,7 @@ It's a lot. It's a lot more passionate than that.
 Yeah, but the poll and the reality are totally different.
 
 [01:40:15] Art Bell:  
-We're dealing with really fundamental core beliefs, and I'm telling you right now there would be a incredible upset.
+We're dealing with really fundamental core beliefs, and I'm telling you right now there would be an incredible, incredible upset.
 
 [01:40:27] Richard C. Hoagland:  
 Well, I watched.
@@ -2354,7 +2354,7 @@ But kind of brings me to another thing. Sitting in this truck, I got a lot of ti
 I bet.
 
 [02:21:23] Caller 3:  
-And one of the things that I've come to realize is that the phrase "the mind is like a parachute that only works when open" is incorrect. It should read, "a mind is like a parachute that only works when open," but that only breaks your fall. Our minds are like a parasail; we soar above it all.
+And one of the things that I've come to realize is that the phrase "a mind is like a parachute; it only works when open" is incorrect. It should read, "a mind is like a parachute; it only works when open," but that only breaks your fall. Our minds are like a parasail; we soar above it all.
 
 [02:21:43] Art Bell:  
 All right, sir. All right, great.

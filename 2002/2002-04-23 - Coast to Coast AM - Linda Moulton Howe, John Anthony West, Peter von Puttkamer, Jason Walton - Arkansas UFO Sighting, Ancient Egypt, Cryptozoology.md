@@ -2286,25 +2286,25 @@ Yeah, well, that was certainly one of the theories.
 [03:16:18] Art Bell:  
 Wildcard line, you're on the air with Peter. Good morning.
 
-[03:16:23] Caller 14 (Scott):  
+[03:16:23] Caller 14 (Kat):  
 Good morning, gentlemen.
 
 [03:16:24] Art Bell:  
 Hi,
 
-[03:16:25] Caller 14 (Scott):  
-Scott from your San Francisco.
+[03:16:25] Caller 14 (Kat):  
+This is Kat from near San Francisco.
 
 [03:16:26] Art Bell:  
 Yes, sir.
 
-[03:16:27] Caller 14 (Scott):  
+[03:16:27] Caller 14 (Kat):  
 Back in the '50s when I was in college, at several of the bull sessions that we were involved in. We had this Texan there, and he was telling us all these fantastic stories, including some about pterodactyls down the Big Bend area. And I kind of passed them off and filed them for future reference, laughingly, until a couple of the people who were related to exozoology on your show happened to mention Texas sightings of pterodactyls.
 
 [03:17:02] Art Bell:  
 Yes.
 
-[03:17:06] Caller 14 (Scott):  
+[03:17:06] Caller 14 (Kat):  
 Ah, I'll grant you, there's an awful lot about places we don't know, and even here in the San Francisco Bay Area, I know for doggone sure there are places in Santa Cruz Mountains where a man has never put his foot.
 
 [03:17:18] Art Bell:  
