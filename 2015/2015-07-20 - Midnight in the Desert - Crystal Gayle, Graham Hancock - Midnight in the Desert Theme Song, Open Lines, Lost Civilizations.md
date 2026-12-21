@@ -599,7 +599,7 @@ I know, I know. The wars have got to stop. Hold it right there, Graham. We'll be
 Broadcasting from near the banks of the Upper Cumberland River. This is WTWW, Lebanon, Tennessee, USA.
 
 [01:22:27] Art Bell:  
-That should jog a few memories, huh? What is that voice? Does it remind you of somebody? Sure. Oh yeah, Dreamland.
+That should jog a few memories, huh? What is that, folks? Does it remind you of somebody? Michelle? Oh yeah, Dreamland.
 
 [01:22:37] Ross Mitchell (recording):  
 While midnight sweeps across America, you've found an oasis for the mind. To call Midnight in the Desert, please dial 1-952-CALL-ART. That's 1-952-225-5278.

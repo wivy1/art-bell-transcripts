@@ -317,7 +317,13 @@ And that's the best thing I can think of, offhand.
 Okay. And where would I send that to you?
 
 [00:33:33] Art Bell:  
-`artbell@mindspring.com`. Okay. Or `artbell@aol.com`. Doesn't matter. But my, try Mindspring first.
+`artbell@mindspring.com`.
+
+[00:33:35] Caller 4 (Desiree):  
+Mindspring. Okay.
+
+[00:33:36] Art Bell:  
+Or `artbell@aol.com`. Doesn't matter. But my, try Mindspring first.
 
 [00:33:42] Caller 4 (Desiree):  
 Okay.
