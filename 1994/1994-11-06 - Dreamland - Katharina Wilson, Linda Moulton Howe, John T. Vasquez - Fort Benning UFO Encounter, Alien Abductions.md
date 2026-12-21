@@ -101,13 +101,13 @@ They didn't move. I know we were screaming out loud for that same guy who just j
 And did the light seem to respond in any way to the sound of your yell?
 
 [00:09:03] John T. Vasquez (recording):  
-No, it just kept, it just kept coming around the building. The first building, it just kept coming around the first building. And when when it came about to the edge of the the first building, I I saw partially just the first edge of the the thing, and it was so bright, I guess I got fixed on this light. And have you ever seen those those searchlights at a car sale?
+No, it just kept, it just kept coming around the building. The first building, it just kept coming around the first building. And when when it came about to the edge of the the first building, I I saw partially just the first edge of this thing, and it was so bright, I guess I got fixed on this light. And have you ever seen those those searchlights at a car sale?
 
 [00:09:34] Linda Moulton Howe (recording):  
 Sure, yeah, it's like looking right into one of them.
 
 [00:09:37] John T. Vasquez (recording):  
-Yeah, it was that bright, and it was coming around, and and my buddy shook. My buddy was laying next to me to my to my left, and he shook me and he yanked me and shook me and says, "John, what is it? What is it?" And I kind of, I guess, I can't stop looking at this. I can't, and I I turn to my my friend and I tell him, "Whatever it is, it's coming this way."
+Yeah, it was that bright, and it was coming around, and and my buddy shook. My buddy was laying next to me to my to my left, and he shook me and he yanked me and shook me and says, "John, what is it? What is it?" And I kind of, I guess, I can't stop looking at this. I can't, and I turned to my friend, and I told him, "Whatever it is, it's coming this way."
 
 About this time, I started to feel a pressure on my forehead, a real pressure, and it was kind of a squeezing type pressure. And and I was going, I was screaming, screaming out loud, the pain, the pain, and I felt this this pain on my left forehead, and I heard, "Don't be afraid."
 
@@ -858,7 +858,7 @@ Yes.
 I don't think any of us, when we were six years old or five years old, said, "Gee, I want to be an abductee, or I want to be abducted by aliens."
 
 [01:12:35] Art Bell:  
-Well, I'm sure there are some people, Katharina, who listen to this and think, "Oh, how romantic! Oh, it'd be great! Boy, what a story I'd have to tell! I'd be unique individual if this happened to me." I mean, there are people who, for their own reasons, maybe even self-esteem, Katharina would like to have this happen.
+Well, I'm sure there are some people, Katharina, who listen to this and think, "Oh, how romantic! Oh, it'd be great! Boy, what a story I'd have to tell! I'd be a unique individual if this happened to me." I mean, there are people who, for their own reasons, maybe even self-esteem, Katharina would like to have this happen.
 
 [01:12:56] Katharina Wilson:  
 Well, I would say that we are all unique. You don't have to have this in your life to be special. I don't think I'm special at all. You know, I I'm simply a normal person who happens to be involved. You know, or they happen to be involved with me. But I I don't. You know, I I would feel a little sad for somebody that would want that would really want this in their life.
@@ -947,7 +947,7 @@ But on the other hand, I would like to invite human beings who are listening to 
 All right, on the wild card line, you're on the air with Katharina Wilson. Hi.
 
 [01:19:05] Caller 5 (Fitz):  
-Hello, this is Fitz on Phoenix.
+Hello, this is Fitz from Phoenix.
 
 [01:19:07] Art Bell:  
 Hello, Fitz.
