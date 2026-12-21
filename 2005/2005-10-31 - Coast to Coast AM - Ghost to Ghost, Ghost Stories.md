@@ -469,7 +469,7 @@ Yeah, my dad peeked his head out of the door, whatever, and he saw someone on th
 Yeah.
 
 [00:25:32] Caller 4 (Kyle):  
-So is my dad. You know, they weren't guys that would be afraid of you know, a hitchhiker on the.
+So is my dad. You know, they weren't guys that would be afraid of you know, a hitchhiker on the road.
 
 [00:25:39] Art Bell:  
 So they both went out there and did what?
@@ -967,7 +967,7 @@ All right. Well, it seems to (thank you very much) run in the family, then. Anyb
 Hi, Art. This is Debbie in Sutherlin, Oregon.
 
 [00:54:13] Art Bell:  
-Hello, Debbie. You're going to have to speak up and yell at us. You're not too loud, so get real close to. Oh, that's much better.
+Hello, Debbie. You're going to have to speak up and yell at us. You're not too loud, so get real close to it. Oh, that's much better.
 
 [00:54:18] Caller 10 (Debbie):  
 Okay, this is my shape shifting. Could be ghostly, could be not.
@@ -2350,7 +2350,7 @@ I hadn't run into anything, so I proceeded to get coffee and go about my busines
 And let me guess. The other truckers had experienced the same thing.
 
 [02:16:54] Caller 28:  
-No, they haven't. They just were relating the story. We're just kind of kicking it around. Like I say, this was a couple of months after this experience. I had not heard the story before. I just thought it was rather odd that the seat was wet.
+No, they hadn't. They just were relating the story. We were just kind of kicking it around. Like I say, this was a couple of months after this experience. I had not heard the story before. I just thought it was rather odd that the seat was wet.
 
 [02:17:10] Art Bell:  
 I should say I appreciate the call. Thank you. I would think that would be the repetitive kind of thing that worries me has always worried me this apparent repetitive action that people seem to experience in these stories. I mean, you know, in death, that they do the same thing again and again and again. A hell of its own, really, if you think about it. But again, it does lead one toward the possibility that all we're experiencing and all we're noticing is some kind of, I don't know, endless tape loop sort of a vibration that remains but not really a ghost as we think of a soul. Wildcard line, you're on the air. Hello.
