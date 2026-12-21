@@ -845,7 +845,13 @@ Yeah,
 But we can't figure out any way to market it, so we're going to discontinue.
 
 [00:46:34] Neil Slade:  
-Well, actually, that doesn't come as a surprise to me at all. And we talked a little bit about this last time, and the work at the Dormant Brain Lab, in which I was involved in, kind of led us in the same direction. In that these abilities absolutely exist; they come to our aid, but they're not the kindest thing that you can use to make reptile brain profits with. If you understand reptile brain profits. We talked about.
+Well, actually, that doesn't come as a surprise to me at all. And we talked a little bit about this last time, and the work at the Dormant Brain Lab, in which I was involved in, kind of led us in the same direction. In that these abilities absolutely exist; they come to our aid, but they're not the kind of thing that you can use to make reptile brain profits with. If you understand...
+
+[00:47:01] Art Bell:  
+Reptile brain profits.
+
+[00:47:02] Neil Slade:  
+We talked about how...
 
 [00:47:03] Art Bell:  
 Yeah, we better go over all of that again briefly, if we can.

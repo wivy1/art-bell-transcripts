@@ -1707,7 +1707,7 @@ Yeah, the last physical day.
 I don't know. I don't know. That- see, that's a religious interpretation into this experience.
 
 [01:42:52] Art Bell:  
-Yeah, I just thought.
+Yeah, I just thought. And I don't know. I just thought I could...
 
 [01:42:54] Albert Taylor:  
 You know, it may not happen like that. We may just evolve into these things. Like we may be evolved to the point where we no longer are handicapped by things like food and substance, and we may live on a- at a totally different level of awareness, where there may not be any more sickness and violence and those types of things. Maybe we will truly evolve into a galactic species, so to speak.

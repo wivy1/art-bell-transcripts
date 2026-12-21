@@ -474,7 +474,7 @@ Really?
 Oh yes, and science is inadequate to measure spiritual things and things like that, and just anything you can imagine-it's-it's really something. I've-I've lost friends over it, and it's-it's.
 
 [01:01:38] Art Bell:  
-Bill, how was the even the immediate area aware enough of what you were doing to take up this effort against it? Well, was it in the press or what?
+Bill, how was even the immediate area aware enough of what you were doing to take up this effort against it? Well, was it in the press or what?
 
 [01:01:52] Bill Sweet:  
 Oh, well, we have quite a few things in the press. In my book, for instance, *A Journey into Prayer*, I have a whole chapter there on our connections to politics. The president of Spindrift was a guy who ran for the Republican candidate as governor of Colorado, and the only thing John Andrews-the only thing they could find bad about him was his connections to a bunch of kooks, so called, that prayed for plants in a laboratory and thought they got results, and they that was the chief thing they picked on him through the whole election, and that got all over the national press. We were in the Washington Post.
@@ -699,7 +699,7 @@ The the the Klingbeils ended up committing suicide, right?
 They did, and I was the last one to speak to them.
 
 [01:33:13] Art Bell:  
-You were the last one to speak.
+You were the last one to speak to them?
 
 [01:33:14] Bill Sweet:  
 As far as I know.
@@ -1870,7 +1870,7 @@ Well, here's the thought I picked on and what he said. According to neuroscienti
 Yes, I find that unacceptable. It bothers them. You know, bothersome. Maybe it's true. I don't know, but I don't like to think.
 
 [02:48:56] Bill Sweet:  
-Well, I think that what would happen is, is that we, as we become creative thinkers and original thinkers, and really work on that, we can find ways to run around the stuff that is telling us what to do. That's why we need creative thought. That's why we have to be open, and that's why we have to expect the unexpected, and not get into routines where we're run by our education and our culture and unconscious minds.
+Well, I think that what would happen is, is that we, as we become creative thinkers and original thinkers, and really work on that, we can find ways to run around the stuff that is telling us what to do. That's why we need creative thought. That's why we have to be open, and that's why we have to expect the unexpected, and not get into routines where we're run by our education, our culture, and our unconscious minds.
 
 [02:49:19] Art Bell:  
 Well, not if all is preordained, then there is no original thinking.
