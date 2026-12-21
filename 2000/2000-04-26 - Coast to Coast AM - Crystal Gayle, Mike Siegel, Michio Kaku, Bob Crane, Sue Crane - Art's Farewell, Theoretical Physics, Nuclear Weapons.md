@@ -11,6 +11,7 @@ I've always hated them. I don't know how to say them right and all that kind of 
 
 In my life, there's been music that you know has affected me. I'm really really really attached to the music that I play. I don't play it just to play it. I play it, the bumper music I choose. I choose because it has meaning to me, and music has always been one of the best altered states in the world, and that's true for me. I can literally alter my state by listening to a certain piece of music, and as you know, and I think you will recognize, the song I'm about to play holds a lot of meaning for me. It really holds a lot of meaning for me. It just went straight to my heart and grabbed it, and sort of tore it out, and it just holds a lot of meaning. And I know when you hear it, as many times as I've played it at critical moments, and I pick my moments with music, as you well know, you know it has a lot of meaning to me.
 
+[00:05:32] Art Bell:  
 That song has held a lot of meaning for me, for all these years, and I've been playing it, playing it, playing it. And the angel who sings it is Crystal Gayle. Hi, Crystal.
 
 [00:05:43] Crystal Gayle:  
@@ -101,7 +102,7 @@ It sure is. It's God's country, that's for sure.
 Yeah, we could take you know 365 days like this. I could.
 
 [00:09:48] Art Bell:  
-All right. Well, listen, Crystal. Again, thanks for coming on because your music has really meant it's. You know, it's actually provided me comfort. How about that comfort?
+All right. Well, listen, Crystal. Again, thanks for coming on because your music has really meant it's. You know, it's actually provided me comfort. How about that? Comfort.
 
 [00:10:02] Crystal Gayle:  
 I like that.

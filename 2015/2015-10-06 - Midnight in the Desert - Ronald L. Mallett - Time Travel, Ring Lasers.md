@@ -120,7 +120,7 @@ Or they themselves have been in prison, and they would like to go back and warn 
 All right, let's discuss a couple of other aspects of it, and those are all really positive. And by the way, if I had my druthers, I-I've always said this. I would go back and observe the life of Christ. I would observe the miracles that are said to have been done by Christ, so I could really know. Because as you pointed out, death is not under our control. What comes after might well be determined about the truth of what happened then.
 
 [00:22:56] Ronald L. Mallett:  
-Absolutely, no. Seeing Christ is one of the things that I would have loved to do, and you know we'll come to that later about this notion of what you know we would what the things that would be so exciting to see and whether it's going to be possible. But yes, Christ, seeing Christ in that time would be absolutely a wonderful thing to be able to do.
+Absolutely. No, seeing Christ is one of the things that I would have loved to do, and you know we'll come to that later about this notion of what you know we would what the things that would be so exciting to see and whether it's going to be possible. But yes, Christ, seeing Christ in that time would be absolutely a wonderful thing to be able to do.
 
 [00:23:21] Art Bell:  
 Have you contemplated this, Professor? And that is, you mentioned going to the future would be wonderful. Yes, you might bring back a cure for cancer, and you might bring back information about what stocks are going to be hot. And in that, with that, in that regard, you would disrupt the entire economic everything.

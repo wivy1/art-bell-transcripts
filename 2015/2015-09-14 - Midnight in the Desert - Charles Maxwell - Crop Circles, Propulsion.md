@@ -308,7 +308,7 @@ I actually don't make that claim. Art. I claim that I found something. We defini
 Yes. I understand you ran your work by him, and with a couple of modifications, he showed you how this ship could be or drive could be made to work.
 
 [00:39:59] Charles Maxwell:  
-Yeah, his is not a ship. It's a yeah. It's a it's an energy drive. And yes. So we took. I actually flew out to Hawaii where he's based because at that stage our project was ramping down. We hit some major major roadblocks, and we were running out of money. And I'd come to the conclusion: look, we were the only people to try this in the world. We had to try, but it looks like it's going to.
+Yeah, his is not a ship. It's a yeah. It's a it's an energy drive. And yes. So we took. I actually flew out to Kauai where he's based because at that stage our project was ramping down. We hit some major major roadblocks, and we were running out of money. And I'd come to the conclusion: look, we were the only people to try this in the world. We had to try, but it looks like it's going to.
 
 [00:40:25] Art Bell:  
 All right. Well, I want to know what you did first of all. How did you? When did it come to you that what you had designed could be a drive or part of a ship? That it was a that it was essentially a schematic on how to build this drive. I mean, how did that come to you?
