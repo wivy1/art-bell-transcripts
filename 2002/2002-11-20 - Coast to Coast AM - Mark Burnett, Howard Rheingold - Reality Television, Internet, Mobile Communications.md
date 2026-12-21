@@ -41,7 +41,7 @@ Yeah, Eco-Challenge really is. It's kind of like an expedition with all the prob
 I've got a lot of questions about that, but earlier today on our own newscast here, I heard that in a survey today in America, more people knew because of Survivor where the Marquesas Islands were than knew where Afghanistan, for example, was. I mean, that's amazing, Mark. That's amazing. That number one Americans don't know half of them or a tenth of them couldn't even tell where America was on a map, but you've at least done something to educate the public about some geography, isn't that amazing?
 
 [00:06:09] Mark Burnett:  
-It is, and it isn't. I mean, let's face it. We've got 20 million people minimum per week watching Survivor. You know, one of the greatest characters in Survivor is the location. I knew that from the beginning, and so in choosing a location, I'm introducing these minimally 20 million people a week to somewhere exotic and fresh to them, almost a vicarious travel experience. And if you watch it for three months straight, you're bound to get a clue of where it is. Because these days, of course, the internet is a great extension of the television experience, and you go on the internet and find out more. And one of the things you find out is here's a map of the world, and where on earth is this thing? So that's what. What's not so surprising, and yeah, let's face it. I mean, America is such a powerful, giant country. Many Americans don't feel the need to find out what's outside of American shores.
+It is, and it isn't. I mean, let's face it. We've got 20 million people minimum per week watching Survivor. You know, one of the greatest characters in Survivor is the location. I knew that from the beginning, and so in choosing a location, I'm introducing these minimally 20 million people a week to somewhere exotic and fresh to them, almost a vicarious travel experience. And if you watch it for three months straight, you're bound to get a clue of where it is. Because these days, of course, the internet is a great extension of the television experience, and you go on the internet and find out more. And one of the things you find out is here's a map of the world, and where on earth is this thing? So that's why it's not so surprising, and yeah, let's face it. I mean, America is such a powerful, giant country. Many Americans don't feel the need to find out what's outside of American shores.
 
 [00:07:06] Art Bell:  
 That is perhaps sadly true. But anyway, at least you're showing them some small part of it that they understand, or even are motivated to go out and get a globe and say, "Gee, where is that? Oh, look, it's there." So, good. The first Survivor that you did, I think a lot of Americans think, or at least I think, that you know the characters like Rudy Boesch, Richard, Susan, boy, some of those amazingly strong characters in that first Survivor just really I thought made that show. And so, what's happened since in the latest Survivor, it doesn't seem like the characters come across quite as dominant a way as those first amazing characters came through.
@@ -191,7 +191,7 @@ Europeans. Yes, all of us in the industrialized world are.
 Yeah, I rather think that's mostly true. So, how many people are there that will go for this Eco-Challenge? Either, for example, are you left with many teams who don't get to participate? Do you have more showing up?
 
 [00:18:21] Mark Burnett:  
-Oh, it's. I'm going to tell you, you won't believe. Remember, I'm telling you, it's $15,000 a team to enter.
+What I'm going to tell you, you won't believe. Remember, I'm telling you, it's $15,000 a team to enter.
 
 [00:18:27] Art Bell:  
 Yes.
@@ -425,7 +425,7 @@ Yeah, but it's more about the fact of being cast away, being marooned. Although,
 There's a lot of secrecy while you're actually doing Survivor, isn't there? How many people have tried to find out where and make a trek and get into the middle of your set? Has that been an issue?
 
 [00:37:27] Mark Burnett:  
-It used to be. People don't really bother anymore because you know we now you know figured this out so much that quite frankly the internet and the public don't really want to guess who wins. They like playing the game along week to week, and even people like National Enquirer, yeah, have said publicly, even if they found out who won, they wouldn't publish it because their view, their readers, would be mad at them.
+It used to be. People don't really bother anymore because you know we now have figured this out so much that quite frankly the internet and the public don't really want to guess who wins. They like playing the game along week to week, and even people like National Enquirer, yeah, have said publicly, even if they found out who won, they wouldn't publish it because their view, their readers, would be mad at them.
 
 [00:37:50] Art Bell:  
 Well, then they've turned over a new leaf, huh?
@@ -473,7 +473,7 @@ Correct.
 That's interesting. Do you think reality TV is a phase that, like I suppose, everything else eventually will pass?
 
 [00:40:44] Mark Burnett:  
-No, I think that storytelling is what matters, and whether it's unscripted drama, which is what Survivor is, or whether it is comedy or drama or even news these days, it all has an entertainment storytelling value to it. And if you can tell good stories and have higher production values, you stand on TV. The audience don't really care whether it's scripted or not; they just care whether it's interesting and whether it's compelling, and that's what matters. So unscripted fare is here to stay. It's just about executing it and making it really, really good.
+No, I think that storytelling is what matters, and whether it's unscripted drama, which is what Survivor is, or whether it is comedy or drama or even news these days, it all has an entertainment storytelling value to it. And if you can tell good stories and have high production values, you stand on TV. The audience don't really care whether it's scripted or not; they just care whether it's interesting and whether it's compelling, and that's what matters. So unscripted fare is here to stay. It's just about executing it and making it really, really good.
 
 [00:41:21] Art Bell:  
 Well, what about the pushing of the envelope part of it, though? I mean, we've got you know shows like Fear Factor now, and it gets wilder and wilder and wilder, and that's going to be on some minds out there. I suppose, in a way, that's going to happen with even the shows that you do. You know, the challenges get a little harder every year.
