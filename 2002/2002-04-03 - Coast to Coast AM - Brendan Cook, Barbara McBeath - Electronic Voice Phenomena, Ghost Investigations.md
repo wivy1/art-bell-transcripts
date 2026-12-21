@@ -1249,7 +1249,7 @@ Now when she goes on to the other side, that's how she's going to remember herse
 [01:41:26] Art Bell:  
 Yeah, but if her voice sounds like that on the other side, then why shouldn't we imagine that other aspects of her are the same on the other side as well?
 
-[01:41:37] Brendan Cook:  
+[01:41:37] Art Bell:  
 To her, and that's the only one that matters to, I suppose.
 
 [01:41:41] Barbara McBeath:  

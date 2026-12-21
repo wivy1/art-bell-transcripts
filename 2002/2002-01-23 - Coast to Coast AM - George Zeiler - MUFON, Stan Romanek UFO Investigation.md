@@ -1211,10 +1211,10 @@ That's right. Which is ironic, and just for the individual, I'd like to have his
 I know he's already gone.
 
 [01:53:33] George Zeiler:  
-Oh, okay,
+Oh, okay. But, you know, the fellow...
 
 [01:53:34] Art Bell:  
-But you know the fellow. Well, that brings something up, though, for people who want to follow up with you, like that man or any others. How does somebody get hold of you? Do you have a public email address?
+Well, that brings something up, though, for people who want to follow up with you, like that man or any others. How does somebody get hold of you? Do you have a public email address?
 
 [01:53:46] George Zeiler:  
 Yes, I do. It's `aufo4u@aol.com`.
