@@ -2309,13 +2309,13 @@ We had ice cubes. I reach in the bucket of ice cube. I pick one up there.
 So in other words, nothing else-dirt, water, anything else?
 
 [01:51:25] Mel Waters:  
-No, the stuff appeared pretty much the way we had sent it down, with the exception of when I put my hand in the ice. The ice wasn't cold. Felt like ice.
+No, the stuff appeared pretty much the way we had sent it down, with the exception of when I put my hand in the ice. The ice wasn't cold. It felt like ice.
 
 [01:51:36] Art Bell:  
 What?
 
 [01:51:37] Mel Waters:  
-Wasn't cold. This is what I'm saying. It wasn't cold. Yeah, you pick up piece of ice. You put in your hand.
+It wasn't cold. This is what I'm saying. It wasn't cold. Yeah, you pick up piece of ice. You put in your hand.
 
 [01:51:44] Art Bell:  
 It's cold.
@@ -2333,10 +2333,10 @@ Well, it didn't. It wasn't cold, and in the hand, it didn't melt.
 So then it now they're more like blocks of glass.
 
 [01:52:00] Mel Waters:  
-Yeah, I would say so, but we said, "Oh, okay. What we'll do here is we take this bucket and we'll stick it on the fire." And that little place to cook, there, stick the
+Yeah, I would say so, but we said, "Oh, okay. What we'll do here is we take this bucket and we'll stick it on the fire." And we had a little place to cook there.
 
 [01:52:10] Art Bell:  
-Bucket with the unmelted ice.
+Stick the bucket with the unmelted ice?
 
 [01:52:12] Mel Waters:  
 Unmelted ice.
@@ -2417,10 +2417,7 @@ And the thing has been going since then. Now we have tried this experiment of ju
 Oh, of course.
 
 [01:55:20] Mel Waters:  
-You know, so and sometimes we would go down there and we would get nothing. Sometimes we would get melted. Sometimes, you know, not melted, but real ice. But every so often, this process duplicates itself, so we come up with the same thing. But it isn't like you know, every time you throw, you know, you lower a bucket full of stuff there that that
-
-[01:55:43] Art Bell:  
-It's going to happen every time.
+You know, so and sometimes we would go down there and we would get nothing. Sometimes we would get melted. Sometimes, you know, not melted, but real ice. But every so often, this process duplicates itself, so we come up with the same thing. But it isn't like you know, every time you throw, you know, you lower a bucket full of stuff there, that... that it's going to happen every time.
 
 [01:55:45] Mel Waters:  
 It doesn't happen every single time,

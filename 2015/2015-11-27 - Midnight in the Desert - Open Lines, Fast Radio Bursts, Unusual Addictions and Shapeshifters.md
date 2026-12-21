@@ -1111,7 +1111,7 @@ Oh, so what do you mean by getting into? Oh, I see.
 Getting into is in the they're very old, like computers from the you know 1987.
 
 [00:59:01] Art Bell:  
-Just messing with you. Okay, and you fit. You have another category, Michelle.
+Just messing with you. Okay. And you have another category, Michelle?
 
 [00:59:06] Caller 11 (Michelle):  
 Not another category. I actually wanted to mention to you about the sort of the on the lines of the signal. I've been doing a research project with my English conversation class here in my school about students believe whether students believe in UFOs or aliens. We did a sort of a survey on it, and the results were very, very surprising. And even more surprising were the number of people who said they'd seen one.
@@ -2340,7 +2340,7 @@ Hi, this is Sunny. I actually tried to call earlier on Skype, and I had some tec
 It happens.
 
 [01:53:30] Caller 26 (Sunny):  
-Yes. Well, you know, you're the alien contact that we may have possibly made.
+Yes. Well, you know the alien contacts that we may have possibly made?
 
 [01:53:36] Art Bell:  
 Yes.
@@ -2520,13 +2520,13 @@ Hey, I've been listening to you for a long time, and I've called in a few times,
 Oh yes.
 
 [01:59:24] Caller 28:  
-That I was wondering if there's anything new about him.
+I was wondering if there's anything new about him.
 
 [01:59:28] Art Bell:  
 Absolutely not. John Titor has not poked his head into 2015 yet, that I'm aware of.
 
 [01:59:35] Caller 28:  
-Oh yeah, yeah. That's kind of I guess wouldn't be an addiction, but it's kind of a little obsession with mine is that whole thing that happened with him and back in was it 2000 and 2001.
+Oh yeah, yeah. That's kind of I guess it wouldn't be an addiction, but it's kind of a little obsession with mine is that whole thing that happened with him and back in was it 2000 and 2001.
 
 [01:59:48] Art Bell:  
 Right.
