@@ -901,7 +901,7 @@ Yeah.
 And if I, you know, I think anyone in government today has taken on the most thankless, difficult task they possibly can. It's a nightmare.
 
 [01:16:21] Art Bell:  
-Would you, would you, if you were in government, would you, would you want to have it? Would you want to be deciding what to do about all this? I suppose you would actually. You spend all your time thinking about the future and about this sort of thing. So, my presumption is that you you would want the task that were given to you.
+Would you, would you, if you were in government, would you, would you want to have it? Would you want to be deciding what to do about all this? I suppose you would actually. You spend all your time thinking about the future and about this sort of thing. So, my presumption is that you would want the task if it were given to you.
 
 [01:16:39] Michael Lindemann:  
 I, my philosophy of politics would have to be, to trust the people to rise to the occasion. I do not believe we have any other viable option. I cannot say that strongly enough, and that is why I am absolutely in favor of full disclosure.

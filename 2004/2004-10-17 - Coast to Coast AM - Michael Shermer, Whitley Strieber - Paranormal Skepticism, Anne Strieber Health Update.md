@@ -932,13 +932,16 @@ It's just that it has to be a better explanation. And typically, the new explana
 Well, let's stick with the ghost part of it for a second and drift over toward. Do you are you skeptical entirely of life after death, life or consciousness, continued consciousness of any sort after physical death?
 
 [01:11:18] Michael Shermer:  
-Yeah, I don't think there's any evidence for it at all. I think the best chance we have for that ever happening is through computer technology. That is, if we eventually can download, scan our you know neural patterns, our net networks of information that represent our personalities and memories, ourselves into computers. Silicon is a much more durable medium than the electric meat of our protein, and that can last a lot longer until we have a still hardier medium to download our memories into and into the distant future. But that's pure science fiction at the moment. Although there are some people that are working on.
+Yeah, I don't think there's any evidence for it at all. I think the best chance we have for that ever happening is through computer technology. That is, if we eventually can scan our neural patterns, our networks of information that represent our personalities and memories, ourselves into computers. Silicon is a much more durable medium than the electric meat of our protein, and that can last a lot longer until we have a still hardier medium to download our memories into and into the distant future. But that's pure science fiction at the moment. Although there are some people that are working on this.
 
 [01:11:55] Art Bell:  
-So you think the only way there'll be life after death is to leap into Microsoft's world, yeah,
+So you think the only way there'll be life after death is to leap into Microsoft's world?
 
 [01:12:02] Michael Shermer:  
-Something like that. I'm not sure I'd want to trust a Windows platform for my eternal life, but yeah, it's along those lines.
+Yeah, something like that.
+
+[01:12:11] Art Bell:  
+My eternal life. I'm not sure I'd want to trust a Windows platform for my eternal life, but yeah, it's along those lines.
 
 [01:12:14] Art Bell:  
 Oh well. Have you given it any consideration? I mean, faced with what you as a skeptic, and I guess, well, gee, we could use other words. Are you? Would you say you're agnostic, or would you?
@@ -1858,7 +1861,7 @@ Okay.
 Oh, I don't have any PhDs or MDs or anything, but I wanted to ask the fine doctor if he can explain the origin of the Big Bang as far as who did it, what did it, and how it was done. If he doesn't believe in God.
 
 [02:19:27] Art Bell:  
-Well, that's yeah. Okay, fine. The Big Bang is indeed a mystery, well, but big mystery, Doctor Shermer. That all of this that we know of, apparently, according to science, came from something smaller than a quark.
+Well, that's yeah. Okay, fine. The Big Bang is indeed a mystery, a big mystery, Doctor Shermer, that all of this that we know of, apparently, according to science, came from something smaller than a quark.
 
 [02:19:44] Michael Shermer:  
 Yeah, it's a great question. You certainly don't need a PhD to ask what came before the first beginning and what created the first cause, and so on.

@@ -426,7 +426,7 @@ So the question is, how is it possible that the Sphinx could have been eroded wi
 
 Now, this, of course, raises a firestorm with Egyptologists because they have nailed down the age of the Sphinx, who built it, what it's for, and all of that. But nonetheless, the geologists have come on board like gangbusters because John Anthony West, who's no geologist at all, enlisted the aid of some geologists from various universities in the East Coast, and they went out there very grudgingly at first, but they had a look and they said, "By golly, this guy is absolutely right. This bloody monument is eroded with water, and there's some- and it's very apparent. It's not an ambiguous matter." So now every geologist that has a look at it just, you know, drops his jaw to the floor and says, "This is, this is the most fantastic thing we've ever seen."
 
-Bottom line, what does it mean? This thing can't be 5,000 or 4,000 years old like people say. It can't be an artifact of that dynasty that everyone pins it on. It is something that was built 10,000 or 12,000 years ago, long enough ago, Art, that rain, substantial amounts of rain, could have substantially eroded it before the rain stopped, and that is an absolutely stunning change in our whole view of that area.
+Bottom line, what does it mean? The Sphinx can't be 5,000 or 4,000 years old like people say. It can't be an artifact of that dynasty that everyone pins it on. It is something that was built 10,000 or 12,000 years ago, long enough ago, Art, that rain, substantial amounts of rain, could have substantially eroded it before the rain stopped, and that is an absolutely stunning change in our whole view of that area.
 
 [00:44:15] Art Bell:  
 It is, Michael. Hold on just one moment, my guest, Michael Lindemann.

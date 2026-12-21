@@ -773,7 +773,7 @@ No way.
 Yes, way.
 
 [01:51:52] Caller 2 (Kurt):  
-Oh my goodness. Oh shit. Oh.
+Oh my goodness. Oh my goodness. Oh.
 
 [01:51:59] Art Bell:  
 Okay, go ahead.
@@ -797,7 +797,7 @@ Yes, the wheels in the sky and colored lights and crazy looking.
 Yeah.
 
 [01:52:18] Caller 2 (Kurt):  
-Creatures.
+Features.
 
 [01:52:20] Art Bell:  
 Actually, that's kind of an interesting direction to go. In a way, Richard, what do you think?
@@ -1077,7 +1077,7 @@ Got that right.
 [02:19:46] Caller 8 (Ronald):  
 We are all- we are questioned out, and I started thinking about that a while ago, and I decided to write a book. And if I can say the name of the book, I'll say it.
 
-[02:19:54] Caller 8 (Ronald):  
+[02:19:54] Art Bell:  
 It's fine.
 
 [02:19:55] Caller 8 (Ronald):  
