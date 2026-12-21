@@ -397,7 +397,7 @@ Yes, yes.
 Thank you, my friend.
 
 [00:35:50] Caller 9:  
-Sure thing.
+Sure, thanks.
 
 [00:35:51] Art Bell:  
 And take care. West of the Rockies, you're on the air. Good morning.
@@ -1729,7 +1729,7 @@ What was that?
 Very little additional ambient noise in the background, so it was quite clear.
 
 [01:38:46] Brendan Cook:  
-Yes, yes, and we were actually in the basement, just walking into one of the rooms there. And you know, if you go back and listen to a lot of the kids' voices that we played, I think to me they sound a lot like that.
+Yes, yes, and we were actually in the basement, just walking into one of the rooms there. And you know, if you go back and listen to a lot of the kids' voices that we've played, I think to me they sound a lot like that.
 
 [01:38:59] Art Bell:  
 Yeah, the word I used was pushed. You know, sort of if you were going to make up a voice, kind of like you were trying to make up a voice or something. But, very interesting. And this next one, nine, real really looks interesting.
@@ -2752,7 +2752,7 @@ Yes, and it was about an investigative team and the executive assistant being so
 Oh yes.
 
 [02:23:27] Caller 19 (Cat):  
-It's plugged into the outlet. It has the phone line plugged in, but not into the phone line outlet. I went from landline to cell phone. I happen to be washing dishes one night, and this red button is flashing as though I have a message. And I'm like, well, ooh, the hair on the back of my neck stands up, and I go ahead and press the button, and there's really nothing there. And I listened to at least thirty minutes of the tape. There's a really small answering machine tapes. Now I could hear background noises like children, but I'm the gentleman just said a moment ago that it would be better to use a brand new tape. Of course, I'm wondering, could that be just a rollover, or could I put that into another piece of equipment?
+It's plugged into the outlet. It has the phone line plugged in, but not into the phone line outlet. I went from landline to cell phone. I happen to be washing dishes one night, and this red button is flashing as though I have a message. And it's like, well, ooh, the hair on the back of my neck stands up, and I go ahead and press the button, and there's really nothing there. And I listened to at least thirty minutes of the tape. There's a really small answering machine tapes. Now I could hear background noises like children, but I'm the gentleman just said a moment ago that it would be better to use a brand new tape. Of course, I'm wondering, could that be just a rollover, or could I put that into another piece of equipment?
 
 [02:24:14] Art Bell:  
 Okay, well, it could be. Look, the reason they say use a blank tape is obvious. A lot of times, when an erase head hits a tape, it doesn't completely erase what was on it. So you always you have the obvious risk of having something like that, particularly with a telephone answering machine that's probably been recorded over five million times.
