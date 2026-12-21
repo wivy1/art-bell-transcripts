@@ -52,13 +52,13 @@ We'll get to that. But what the hell is it?
 [00:01:19] Richard C. Hoagland:  
 Well, hyperdimensional physics is actually a hundred years old in terms of the current terrestrial civilization. The founder of modern physics, James Clerk Maxwell, who was a physicist working in England about 150 years ago, a little over 100 years ago, who was a a brilliant and wide spectrum kind of person.
 
-Tell you how wide a spectrum guy he was. He was primarily interested in electromagnetism, electricity, things like this. But in his spare time, he also observed Saturn through a telescope, and was the one to correctly propose that the spectral effects seen in the telescope were caused by a ring of separate particles, not a solid ring, but trillions and trillions of separate little bits of junk orbiting Saturn in a plane of particles.
+I'll tell you how wide a spectrum guy he was. He was primarily interested in electromagnetism, electricity, things like this. But in his spare time, he also observed Saturn through a telescope, and was the one to correctly propose that the spectral effects seen in the telescope were caused by a ring of separate particles, not a solid ring, but trillions and trillions of separate little bits of junk orbiting Saturn in a plane of particles.
 
 [00:02:16] Art Bell:  
 Right.
 
 [00:02:17] Richard C. Hoagland:  
-So you know this shows you the breadth of his genius and his interests. You know, it's like where are the giants of modern science? They're all a century behind us.
+So you know this shows you the breadth of his genius and his interest. You know, it's like where are the giants of modern science? They're all a century behind us.
 
 He was trying to understand the universe. He was trying to figure out what makes the universe work. And in his conceptual model, which has now come down to within in an extremely watered down form, two or three equations called Maxwell's laws, which by the way govern radio transmission. Without Maxwell, you and I would not be having this conversation tonight.
 
@@ -367,7 +367,7 @@ Because what Faraday found, unlike what you are taught in every textbook everywh
 It makes it easy to criticize.
 
 [00:25:54] Richard C. Hoagland:  
-Exactly, and in fact, it it's a politically loaded term because things in the societies are free we do not value. So there's a whole other dimension to that that we could we could get into, which I will not. I will I will avoid the sidetracks here.
+Exactly, and in fact, it it's a politically loaded term because things in the society that are free, we do not value. So there's a whole other dimension to that that we could we could get into, which I will not. I will I will avoid the sidetracks here.
 
 [00:26:08] Art Bell:  
 Okay.
@@ -443,7 +443,7 @@ When it went through the ring plane of Saturn and the plasma wave experiment fro
 Yes.
 
 [00:31:04] Richard C. Hoagland:  
-Let me read to you. You know, since we're skipping around, let me read to you from the official mission history published by NASA back in 1982, which is on your board, by the way. If people want to read all this stuff, you know, the description of what happened to the satellite, the physics, and everything, there are two releases that are going to be on, on, on our website and are all over the world on the on the internet. Simply use my name as a way to find them, or the Mars mission, or tethered satellite, or any combination of those key words.
+Let me read to you. You know, since we're skipping around, let me read to you from the official mission history published by NASA back in 1982, which is on your board, by the way. If people want to read all this stuff, you know, the description of what happened to the satellite, the physics, and everything, there are two releases that are going to be on, on, on our website and are all over the world on the internet. Simply use my name as a way to find them, or the Mars mission, or tethered satellite, or any combination of those key words.
 
 [00:31:35] Art Bell:  
 We have links between my web page and yours, right?

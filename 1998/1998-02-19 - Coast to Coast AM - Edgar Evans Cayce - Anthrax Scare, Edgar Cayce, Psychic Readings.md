@@ -277,10 +277,10 @@ Not so wild today.
 Not now. No, there's scientific evidence the poles have shifted.
 
 [00:26:30] Art Bell:  
-I've got to ask you to say good and close to your phone because our connection could be a lot better.
+I've got to ask you to stay good and close to your phone because our connection could be a lot better.
 
 [00:26:35] Edgar Evans Cayce:  
-I'm sorry. I'm trying to talk a little loud.
+I'm sorry. I'm trying to talk a little louder.
 
 [00:26:38] Art Bell:  
 Oh, that's excellent. Absolutely excellent. What else, other than pole shifts, did your father see coming for our world? Did he really look ahead at any point and give us any indication of what's coming?
@@ -748,7 +748,7 @@ As far as I know, they do not. They have some good abilities, but not psychic.
 I understand.
 
 [01:03:26] Edgar Evans Cayce:  
-Both of them. Son graduated from Duke as electrical engineer. My daughter graduated Mohawk State in psychology, a major in BS in psychology.
+Both of them. My son graduated from Duke as an electrical engineer. My daughter graduated from Ohio State in psychology, a major in BS in psychology.
 
 [01:03:35] Art Bell:  
 Boy, what a pleasure it has been to have you on the program. I know it's getting mighty late back there.

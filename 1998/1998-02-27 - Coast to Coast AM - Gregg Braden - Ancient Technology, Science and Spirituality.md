@@ -1666,7 +1666,7 @@ Oh, part two.
 That's right. Perhaps you could shed some light on this. This the Bible is replete with stories of Christ producing immediate miracle cures. If the Shroud of Turin could contain DNA from Jesus, what would you think that DNA would reveal as compared to modern man's DNA?
 
 [02:03:20] Gregg Braden:  
-Art is a whole conversation. I didn't even know we'd get into tonight. That's part of my research.
+Art, there's a whole conversation I didn't even know we'd get into tonight. That's part of my research.
 
 [02:03:26] Art Bell:  
 Hey, I like surprising people.
