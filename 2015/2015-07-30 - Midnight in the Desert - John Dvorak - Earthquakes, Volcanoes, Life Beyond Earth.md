@@ -1449,7 +1449,7 @@ If it was a big one, doctor, how long should she prepare for?
 I would say be prepared to be independent of any support for five days. Have enough water and food and so forth, and don't expect any communication or any help. And but after five days, hopefully people will get to you.
 
 [01:41:35] Caller 1 (Sandra):  
-Well, we're trained to be self sufficient in the program, and we're also trained to go into buildings when we're ready to just start finding people and help evacuate people. But it's a scary thing to think that could be bigger than 6.0. So thank you.
+Well, we're trained to be self-sufficient in the NERT program, and we're also trained to go into buildings when we're ready to just start finding people and help evacuate people. But it's a scary thing to think that could be bigger than 6.0. So thank you.
 
 [01:41:50] John Dvorak:  
 Right.

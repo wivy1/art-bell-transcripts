@@ -269,7 +269,13 @@ That's exactly right. In those temperatures, with that climb, and all those peop
 And why am I not surprised?
 
 [00:32:39] Art Bell:  
-I said some words while I was in there, and it stopped me cold because there was a an incredible. This is where it gets hard. A resonance that was more than a resonance. I could feel it in sort of every fiber of my entire body. There was definitely something happening there, and it just it was a total body feeling. It wasn't just an echo. I mean, there's a certain acoustic something or another in the King's Chamber, of course. Strange place. But there, it was much more than that. It was. I can only imagine what it would be like to go up there, say in the middle of the night when there was nobody around, and spend two or three or four hours in that sarcophagus. I'm not certain I'd be willing to do that. I might.
+I said some words while I was in there, and it stopped me cold because there was a an incredible. This is where it gets hard. A resonance that was more than a resonance. I could feel it in sort of every fiber of my entire body. There was definitely something happening there, and it just it was a total body feeling. It wasn't just an echo. I mean, there's a certain acoustic something or another in the King's Chamber, of course.
+
+[00:33:10] Brad Steiger:  
+Strange place.
+
+[00:33:11] Art Bell:  
+But there, it was much more than that. It was. I can only imagine what it would be like to go up there, say in the middle of the night when there was nobody around, and spend two or three or four hours in that sarcophagus. I'm not certain I'd be willing to do that. I might.
 
 [00:33:27] Brad Steiger:  
 Well, I think you'd really have to be prepared, you know, psychically, spiritually, emotionally, psychologically, et cetera, et cetera, et cetera. The sound that manifested. We tried to have numerous people try to analyze it, and it just goes right off the spectrum. It is the eeriest thing.
@@ -356,7 +362,13 @@ The small town in which I lived, all my friends, everyone had been told. I suppo
 What everybody's going to want to know? What had happened to you? You've got to recall, and I think I recall this story before on many many many new affiliates. Right, many people will not have heard this, so.
 
 [00:45:45] Brad Steiger:  
-Well, I'll tell it quickly because I, you know, I, as you say, I have told it before, and I don't want to be repetitive here. But I'm an Iowa farm boy. I'm a country boy, and so we were rushing to get our chores and our tasks finished so that we could do something very rare in those days: eat out to celebrate my parents' anniversary. And I did a very careless thing to hurry. Haste makes waste. To haste can also kill you with some farm machinery, and I actually fell into the scalp and head practically torn off, and I found out then that it doesn't hurt to die. So nothing at all. What everybody says who has this experience, it doesn't hurt. I was then moving toward this beautiful light. I realized I was dying. I had a moment of panic and fear, and then an almost ecstatic calm came over me, because I saw something that I cannot put in. This is I've seen when Sherry was doing a healing seminar, and she was using some slides of fractal geometry, and the closest I saw was kind of like some. I saw a symbol. I saw a kind of sign that somehow conveyed to me that there was a meaning and a purpose to life, and that if I did go into the light, it didn't really matter. Life would go on. The Western world and civilization, as we know it, would continue without me. But then I taken to what I suppose you know my kind of ideal concept. I mean, I spent what seemed like the next couple days in this beautiful kind of country village in the mountains and surrounded by animals and friendly people and ice cream vendors and so forth.
+Well, I'll tell it quickly because I, you know, I, as you say, I have told it before, and I don't want to be repetitive here. But I'm an Iowa farm boy. I'm a country boy, and so we were rushing to get our chores and our tasks finished so that we could do something very rare in those days: eat out to celebrate my parents' anniversary. And I did a very careless thing to hurry. Haste makes waste. To haste can also kill you with some farm machinery, and I actually fell into the scalp and head practically torn off, and I found out then that it doesn't hurt to die. So nothing at all.
+
+[00:46:35] Art Bell:  
+That's what everybody says who has this experience. It doesn't hurt.
+
+[00:46:39] Brad Steiger:  
+I was then moving toward this beautiful light. I realized I was dying. I had a moment of panic and fear, and then an almost ecstatic calm came over me, because I saw something that I cannot put in. This is I've seen when Sherry was doing a healing seminar, and she was using some slides of fractal geometry, and the closest I saw was kind of like some. I saw a symbol. I saw a kind of sign that somehow conveyed to me that there was a meaning and a purpose to life, and that if I did go into the light, it didn't really matter. Life would go on. The Western world and civilization, as we know it, would continue without me. But then I taken to what I suppose you know my kind of ideal concept. I mean, I spent what seemed like the next couple days in this beautiful kind of country village in the mountains and surrounded by animals and friendly people and ice cream vendors and so forth.
 
 [00:47:53] Art Bell:  
 Let me just stop you for one second. Gordon Michael Scallion, Dannion Brinkley, a gazillion other people that I've interviewed, who I considered saw geometric designs. Is there any way you can put into words? Gordon tried also.
@@ -1499,7 +1511,13 @@ That song that Ramona said is all hers probably all a lot of females. It is not 
 So, well, I just wanted to say, kind of bring it back to how we began tonight when you asked, "What is the purpose and why do we enjoy being frightened and hearing these stories?" My younger daughter was, oh, probably nine when we moved into a country house that was really had the gamut of haunting phenomenon. Just before we bought the place, one of the relatives said, "Oh boy, this is perfect for you, Steiger, writing about ghosts, because you're moving into a haunted house. That was a nephew of the person whose house we had bought, and it truly was. My daughter, the nine-year-old, being the youngest, really took the brunt of the haunting. I mean, the poor child was terrified. She's 32 now, and last summer we were kind of talking about it again and getting her responses, and she said, " You know, Dad, it was horrible living through it, but she said, at the same time, it really proved to me that there's life after death, that there is an unseen world, and the questions that so many people ask themselves, you know, is there life after death? Do we go on? She says, I had answered for me in maybe a spooky and frightening way, but she says now that I'm older, I see it in a whole different picture. Is that that answered questions for me that some people will always be asking? So I think that's what all of these ghost stories to some people who look at it superficially really mean. They are truly some of them eerie, some of them spooky, some of them positive and affirming. They do give evidence that life goes on.
 
 [02:50:56] Art Bell:  
-Well, yes, that's the larger picture, but that's the larger picture. I've got to say this. I have always, all my life, enjoyed ghost stories, and every year I do Ghost to Ghost, and we tell ghost stories for a day or two around Halloween. But it was always a sort of a vicarious enjoyment for me, enjoying being scared, like going to, you know, a scary movie or something. Sure, there's that part of it. I enjoyed the vicarious part of it, sort of. But there was a little bit of separation. A couple hours ago, when there was that giant rap on my door, my entire thought about everything modified itself because it scared the you know what out of me. I'm not kidding.
+Well, yes, that's the larger picture.
+
+[02:50:59] Brad Steiger:  
+That's the larger picture.
+
+[02:51:00] Art Bell:  
+I've got to say this. I have always, all my life, enjoyed ghost stories, and every year I do Ghost to Ghost, and we tell ghost stories for a day or two around Halloween. But it was always a sort of a vicarious enjoyment for me, enjoying being scared, like going to, you know, a scary movie or something. Sure, there's that part of it. I enjoyed the vicarious part of it, sort of. But there was a little bit of separation. A couple hours ago, when there was that giant rap on my door, my entire thought about everything modified itself because it scared the you know what out of me. I'm not kidding.
 
 [02:51:36] Brad Steiger:  
 You just got a real reality check there.
