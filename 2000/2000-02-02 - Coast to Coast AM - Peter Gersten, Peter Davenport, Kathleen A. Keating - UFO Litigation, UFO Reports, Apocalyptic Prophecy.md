@@ -357,7 +357,7 @@ Oh, I haven't seen that.
 Well, you haven't seen the new version at all.
 
 [00:24:21] Peter Davenport:  
-I haven't.
+No, I haven't.
 
 [00:24:21] Art Bell:  
 Oh, oh, it's superb. huh. Absolutely superb. Go rent it.
@@ -1596,6 +1596,7 @@ No, no, no. This is the warning. You're going to see a cross in the sky seven da
 [01:38:12] Art Bell:  
 Disappearing.
 
+[01:38:13] Kathleen A. Keating:  
 Disappearing. Something similar, like earthquake behavior, you know, cats cling to the back of the couch.
 
 [01:38:19] Art Bell:  
@@ -3381,7 +3382,7 @@ Well, you're a lot safer than those that
 Have. So I I found myself really having a hard time dealing with with aliens. And and when you said okay, they are diabolical." Diabolical. I thought, " Okay, in my heart of hearts, that's what I've always thought." But I thought, " Well, okay, maybe they aren't because I hear these people say that." But it also makes you doubt your religion. It makes you doubt God.
 
 [03:09:17] Kathleen A. Keating:  
-That's the whole idea.
+That's the whole idea behind it.
 
 [03:09:18] Caller 20 (Marla):  
 And I think that's the whole exactly the whole idea behind it. And so it's kind of like, okay, now I I understand it a little bit more. I mean, my husband totally believes in in this sort of thing and and reincarnation. I don't believe in reincarnation either. It doesn't square with the Catholic religion.
