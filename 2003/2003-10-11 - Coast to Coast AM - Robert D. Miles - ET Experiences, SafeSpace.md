@@ -1782,7 +1782,7 @@ Yeah, that's part of my mission. I want to get the first of all. The book was ju
 Right.
 
 [02:05:02] Robert D. Miles:  
-And right now we're just beginning the process of putting the information out. But the story contains the the whole skeleton and of the briefing of what the series of events that would lead to the creation of the ship, and the forming of the safe space team, which is composed of 80 men and women plus children, that build the vessel, and actually carry on the process of launching the ship, and beginning the mission on planet Earth.
+And right now we're just beginning the process of putting the information out. But the story contains the the whole skeleton of the briefing of the series of events that would lead to the creation of the ship, and the forming of the safe space team, which is composed of 80 men and women plus children, that build the vessel, and actually carry on the process of launching the ship, and beginning the mission on planet Earth.
 
 [02:05:41] Art Bell:  
 Now I think I see why they got you because you're a shipbuilder. Makes sense.

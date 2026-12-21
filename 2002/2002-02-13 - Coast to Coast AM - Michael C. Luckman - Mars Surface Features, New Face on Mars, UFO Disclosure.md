@@ -461,7 +461,7 @@ Oh, really?
 You missed that?
 
 [00:34:37] Caller 7 (Bob):  
-Oh no!
+Oh no! Where do I go?
 
 [00:34:38] Art Bell:  
 What's happened when you call up and you haven't been listening?
