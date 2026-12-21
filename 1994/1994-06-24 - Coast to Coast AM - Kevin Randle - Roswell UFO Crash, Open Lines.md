@@ -9,7 +9,7 @@ From the High Desert and the Great American Southwest, I bid you good evening an
 
 Well, there is a lot of news to talk about, and we're going to get to that this morning. We're going to get to Open Line Talk Radio. The O.J. situation continues, bombshell after bombshell by the day, and today is no exception. They've blown the grand jury right out of the water, and we'll talk about that. The president taking on conservative talk show hosts, specifically Rush Limbaugh, and I'm sure many others, probably this one included. We'll talk about that. The economy, the dollar's in big trouble. We'll talk about that. The U.S. Supreme Court rules on private property. We'll definitely talk about that. The Clinton, the Clinton week. Oh, it was a bad, bad week for the president, and we'll talk about that one too.
 
-A lot more. I've got a lot of news, but I have promised you a guest this, this evening, this morning, and I, I am going to carry through with that. There is a new book out entitled "The Truth About the UFO Crash at Roswell," and this is somebody surely I would have normally scheduled for Dreamland, but because of the timeline, Kevin Randle, co-author with Donald Schmitt, Kevin Randle is going to have, and Donald Schmitt are going to have some sort of expo or some sort of get-together up in the northwest part of the country. I believe up in the Portland area, or perhaps in Washington. And so, because of that timeline, we decided to go ahead and have on this evening.
+A lot more. I've got a lot of news, but I have promised you a guest this, this evening, this morning, and I, I am going to carry through with that. There is a new book out entitled "The Truth About the UFO Crash at Roswell," and this is somebody surely I would have normally scheduled for Dreamland, but because of the timeline, Kevin Randle, co-author with Donald Schmitt, Kevin Randle is going to have, and Donald Schmitt are going to have some sort of expo or some sort of get-together up in the northwest part of the country. I believe up in the Portland area, or perhaps in Washington. And so, because of that timeline, we decided to go ahead and have him on this evening.
 
 You all know about Roswell, don't you? On the back of the book, it says, this is the extraordinary true story of the crash of an alien spacecraft with a crew of five near Roswell, New Mexico, and the great lengths federal agencies went to to keep the news from becoming public. By the way, this is soon to be a movie on Showtime. The Chicago Sun-Times said the government covered up the crash for security reasons, and the cover-up continues to prevent panic. Panic. Chester W. Lytle. "These brilliant science writers have demonstrated the validity of this UFO crash." He is the Manhattan Project inventor, the first atomic detonator. A Dr. Richard Haines, NASA research scientist, said, "Randle and Schmitt's explosive and important book has set an extraordinary high standard of investigative scholarship." So, in other words, here are people who have looked into this closely and find apparently there to be a case, a strong case, that yes, it really happened. By most UFO scholars, this incident is considered to be the most authentic, well-documented case of a visit to Earth by aliens. Not so intentional, perhaps.
 
@@ -260,7 +260,7 @@ We're going to research.
 There's another case from Ubatuba, Brazil, in 1957 where bits of metal were picked up and analyzed by the Brazilian government, who said it was magnesium of a purity unobtainable at Earth at the time. Those, that metal was analyzed again by Condon, who, who said, "Well, the sample we looked at wasn't that pure. Therefore, the whole, all the samples were not that pure," which is a conclusion that scientifically they couldn't draw.
 
 [00:21:40] Art Bell:  
-All right, so all right, we're at the bottom of the hour, Kevin. We got to pause here. So, in, in conclusion for this half hour, Roswell is definitely the best documented case, yes?
+All right, so all right, we're at the bottom of the hour, Kevin. We've got to pause here. So, in, in conclusion for this half hour, Roswell is definitely the best documented case, yes?
 
 [00:21:48] Kevin Randle:  
 Absolutely. Yes.
@@ -654,7 +654,7 @@ I think that there is some good credibility to the abduction phenomenon. I also 
 
 But I did it - I looked at one of the abduction cases from 1973. I looked at it in 1976. And the thing that's always bothered me about this is a number of people from the same family abducted, and the oldest daughter said that she thought the abduction took place at one o'clock in the morning, but the mother told me that they had filed a police report because they, they thought there was somebody messing with the house, some kind of an intruder, although I hesitate to use that term. And I went and found the police report. The police report had been filed at 12:40 a.m.
 
-Well, there's no way that the youngest daughter could be abducted at one o'clock in the morning if they, they were conscious enough to make a police report at 12:40, but then I discovered the youngest daughter was, was nearsighted, and the clock that she saw - the hands were almost the same size. So if you didn't get a look at the clock, five minutes after twelve sounds an awful - looks an awful lot like one o'clock in the morning, and that's the kind of a detail that somebody inventing a story isn't going to make up.
+Well, there's no way that the youngest daughter could be abducted at one o'clock in the morning if they, they were conscious enough to make a police report at 12:40, but then I discovered the youngest daughter was, was nearsighted, and the clock that she saw - the hands were almost the same size. So if you didn't get a look at the clock, five minutes after twelve looks an awful lot like one o'clock in the morning, and that's the kind of a detail that somebody inventing a story isn't going to make up.
 
 So something clearly happened to this family, and I don't know what it is, and it seems to fit into the abduction phenomenon. So there are some interesting cases. I don't think it's nearly as prevalent as we're led to believe, but I think there is something to the phenomenon.
 
@@ -816,7 +816,7 @@ I can call M. Evans and Company in New York at area code 212-688-2810, and they 
 All right, repeat the number.
 
 [01:01:28] Kevin Randle:  
-Area code 212-688-2810, and, and it, it should be available in the bookstores, both in the United States and Canada. So he should be able to order it through the bookstore as well.
+Area code 212-688-2810, and, and it, it should be available in the bookstores, both in the United States and Canada. So you should be able to order it through the bookstore as well.
 
 [01:01:39] Art Bell:  
 All right, very good. On the toll-free line, you're on the air with Kevin Randle. Good morning.
@@ -3145,7 +3145,7 @@ Well, yeah, it depends on how it's applied. It might put me off the air. It migh
 
 It basically would require that if one point of view is consistently or repetitively aired, that an equal opposing voice would, would have to be provided.
 
-Now, the end effect of that for the licensees of the radio stations would be that it, they would be, there would be so much they would have to do that it would be easier for them in the end and cheaper for them to just throw up their arms and say, "We give up."
+Now, the end effect of that for the licensees of the radio stations would be that there would be so much they would have to do that it would be easier for them in the end and cheaper for them to just throw up their arms and say, "We give up."
 
 [03:12:17] Caller 43:  
 That's what I thought.
