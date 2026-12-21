@@ -95,7 +95,7 @@ And you know it's impossible to find meaning in a society that worships money an
 Well,
 
 [00:10:01] Patch Adams:  
-But I don't think it's if the consequences of that empowerment are what a spiritual path is, which, as far as I'm concerned, there's only one spiritual path, and that is service to help nature and others to spend love outwardly, and that's to me is a spiritual life, and that's why I say that very maybe many people are religious, but not very many are spiritual.
+But I don't think it's... If the consequences of that empowerment are what a spiritual path is, which, as far as I'm concerned, there's only one spiritual path, and that is service to help nature and others to spend love outwardly, and that, to me, is a spiritual life, and that's why I say that very maybe many people are religious, but not very many are spiritual.
 
 [00:10:29] Art Bell:  
 All right, we're getting pretty deep, pretty fast. Take me back, I guess. Take me back, sure. Tell me about your life. Everybody's seen the movie Patch Adams, right? Or
