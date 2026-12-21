@@ -1388,7 +1388,7 @@ Well, Price felt that Pat Price felt that he had.
 Well, after you, after what you've told me about Pat Price, then that impresses me.
 
 [02:44:22] Russell Targ:  
-Yeah, would impress me also. We'd, we did, we were not pursuing that. We were good soldiers doing what the government told us to do. Off hours, we might talk about that kind of thing, but we had not. No aliens came to interfere with our remote viewing.
+Yeah, it would impress me also. We were not pursuing that. We were good soldiers doing what the government told us to do. Off hours, we might talk about that kind of thing, but we had not. No aliens came to interfere with our remote viewing.
 
 [02:44:41] Art Bell:  
 All right, east of the Rockies, you're on the air with Russell Targ. Good morning.

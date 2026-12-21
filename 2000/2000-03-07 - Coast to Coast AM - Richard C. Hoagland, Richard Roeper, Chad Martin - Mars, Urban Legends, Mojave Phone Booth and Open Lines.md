@@ -156,7 +156,7 @@ So this is de rigueur. This is par for the course. Nothing of this yet would be 
 $120 million is on the line.
 
 [00:11:15] Richard C. Hoagland:  
-Exactly, but but for De Palma, it's not his money. It was the studio's money, but it's his reputation.
+Exactly. But for De Palma, it's not his money. It was the studio's money, but it's his reputation.
 
 [00:11:20] Art Bell:  
 Well, I know, but the studio would have every reason to have this guy in front of every camera and microphone they could find over the next few days.
@@ -215,9 +215,9 @@ I think he's the senior entertainment writer for the Post.
 [00:14:07] Art Bell:  
 Great. That's fine. Okay.
 
-[00:14:08] Richard C. Hoagland:  
 But he's the guy who's flown around you know, and they do a slew of movies and they review them all, and and he's he's seen the movie, right?
 
+[00:14:08] Richard C. Hoagland:  
 He's seen the movie, and he's going to see it again tomorrow night.
 
 [00:14:18] Art Bell:  
@@ -254,10 +254,10 @@ That we have not yet done. However, tonight we have some some new news. One of o
 Yes,
 
 [00:16:38] Richard C. Hoagland:  
-And apparently talked about the creation of two endings for Mission to Mars. That's new news, Art. You didn't you didn't even know that. Two
+And apparently talked about the creation of two endings for Mission to Mars. That's new news, Art. You didn't even know that. Two endings.
 
 [00:16:48] Art Bell:  
-Endings.
+Two endings.
 
 [00:16:49] Richard C. Hoagland:  
 Two endings. And the other thing that we can confirm on the record from Giammarco this afternoon, because he has been pursuing the Disney folks to try to get to the bottom of this, going up the ladder, you know, higher and higher executives to try to find out why De Palma won't talk to anybody, particularly people who are sympathetic, that are not going to pan the film but want to talk about all the neat points in the film. He confirmed this afternoon, according to the public relations people, who put the budgets together for these promos, these trailers, that the attack NASA campaign, you know, like attack McCain or attack Gore or whatever, the attack NASA campaign accusing the government of a cover up for twenty years to be solved by this movie is only about two weeks old.
