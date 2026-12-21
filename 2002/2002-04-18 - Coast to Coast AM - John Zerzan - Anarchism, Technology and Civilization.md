@@ -539,10 +539,10 @@ Oh yeah. Yeah. Yeah.
 Did you consider what you were doing when? I mean, going to Europe is it's wonderful. I've been there myself. It's a very different kind of place. But what about the use of that technology to get there? Since I guess we ought to start with just the how you define what you are. What is an anarchist?
 
 [01:08:11] John Zerzan:  
-Well, I guess anarchy or anarchism is a lot of things. I think most basically, it's the effort to identify and eliminate all of the different kinds of domination. Maybe on another level, anarchism is the anti-globalization movement. That movement now, by all accounts, really is pretty much totally an anarchist affair. To make it more concrete, and another way to look at it, it seems to some of us anyway. I'm not speaking for every anarchist, but I think it's in a fundamental way, it's the desire to have a world that doesn't need running. I think that's an anti-domination principle or urge. I mean, there are a lot of different radical leftist philosophies that are so many ways to run the world. But what about a what if we had a world that didn't need running? And that, to me, that's the ultimate goal: a world that didn't need running,
+Well, I guess anarchy or anarchism is a lot of things. I think most basically, it's the effort to identify and eliminate all of the different kinds of domination. Maybe on another level, anarchism is the anti-globalization movement. That movement now, by all accounts, really is pretty much totally an anarchist affair. To make it more concrete, and another way to look at it, it seems to some of us anyway. I'm not speaking for every anarchist, but I think it's in a fundamental way, it's the desire to have a world that doesn't need running. I think that's an anti-domination principle or urge. I mean, there are a lot of different radical leftist philosophies that are so many ways to run the world. But what about a what if we had a world that didn't need running? And that, to me, that's the ultimate goal.
 
 [01:09:12] Art Bell:  
-Where the trains don't have to run on time,
+A world that didn't need running, where the trains don't have to run on time,
 
 [01:09:15] John Zerzan:  
 Where there aren't any trains. For one thing.

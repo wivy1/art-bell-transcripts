@@ -979,10 +979,10 @@ From God.
 From God, we believe.
 
 [02:05:10] Michael Heiser:  
-Or, Art, by that question, did you mean that the words were sort of fed into the person's head by God. Is that which is that why you ask that?
+Or, Art, by that question, did you mean that the words were sort of fed into the person's head by God. Is that why you asked that?
 
 [02:05:19] Art Bell:  
-Well, that's that seemed to be the essence of the answer.
+Well, that seemed to be the essence of the answer.
 
 [02:05:22] Michael Heiser:  
 Well, inspiration also involves writers using sources too. For instance, Luke in his gospel in the first four verses tells us you know that he used source material. So it's not you know something that is divorced from doing the work of a historian or a scholar or something like that. It's you know those things are involved too.
@@ -2077,13 +2077,13 @@ I don't think.
 I wonder if you were named after him.
 
 [04:04:15] Caller 11 (Orson):  
-Probably so. I think my parents were fans. Ever since Citizen Kane. Oh
+Probably so. I think my parents were fans. Ever since Citizen Kane.
 
 [04:04:20] Art Bell:  
-Yeah, he was something else. Oh
+Oh, yeah, he was something else.
 
 [04:04:21] Caller 11 (Orson):  
-Yeah.
+Oh, yeah.
 
 [04:04:21] Art Bell:  
 Orson was something else. Anyway, Orson, welcome.

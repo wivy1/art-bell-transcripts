@@ -824,7 +824,7 @@ And hence, then of course, the story about the weather balloon.
 Yes, the data I had did not specifically match a weather balloon, but it it did indicate that there was probably an event, but it was probably not a alien associated.
 
 [01:35:41] Art Bell:  
-All right, Joe. A fact for you from Orange County, Art. In reading Joseph's book Mind Trek, by the way, I thought was a great book. He talks about a stage in which he sees creatures or ghosts or spirits, and the person wants to know: Does everybody who remote views eventually get there?
+All right, Joe. A fax for you from Orange County: "Art, in reading Joseph's book *Mind Trek*, which, by the way, I thought was a great book, He talks about a stage in which he sees creatures or ghosts or spirits..." And the person wants to know: "Does everybody who remote views eventually get there?"
 
 [01:36:04] Joseph McMoneagle:  
 In in regard to what what they're referencing, are some chapters in there where I was discussing my interaction with what you might call entities? That this took place essentially as an experience outside of remote viewing. I want to make that very clear. While these these may have been a personal experience that I think is valid, they they were not. This information was not obtained. These are the remote viewing. I believe it's my personal belief, based on 19 years of participation in the project and in the remote viewing that I've done. It's my personal belief that that we are by nature essentially existing in two worlds: one foot physical and one foot in the spiritual. And to ignore the experiences from a spiritual side would be tantamount to cutting off the left leg, so to speak.
@@ -971,7 +971,7 @@ I'll bet there are. All right, gentlemen, hold tight. We'll be right back to you
 Good morning, everybody. Lyn Buchanan, Joe McMoneagle, and Paul Smith, all in the government's Project Stargate, are my guests. Just wait till you hear what's coming up.
 
 [01:52:48] Art Bell:  
-Back now to my guests and gentlemen. I have a fax here from Ed Dames' secretary that says the following, and I would like you to react to it, Art. With respect to treason, remember that General Stubblebine, the commander of Inscom, whatever that is, was chairman of the board of Cytech when Ed went public in 1989. Would that would that affect anybody's comment with regard to the release of classified material?
+Back now to my guests and gentlemen. I have a fax here from Ed Dames' secretary that says the following, and I would like you to react to it: "Art, with respect to treason, remember that General Stubblebine, the commander of INSCOM," (whatever that is) "was chairman of the board of PSI TECH when Ed went public in 1989." Would that would that affect anybody's comment with regard to the release of classified material?
 
 [01:53:20] Lyn Buchanan:  
 I would ask if this exonerates Ed Dames. I mean, does this mean that he didn't do what he did?
