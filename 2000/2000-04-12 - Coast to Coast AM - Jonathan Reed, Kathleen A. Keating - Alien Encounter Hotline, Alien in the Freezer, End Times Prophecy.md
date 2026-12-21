@@ -1409,7 +1409,7 @@ Yes, absolutely. Now you can't pray for yourself when you're there, but other pe
 Sure.
 
 [01:18:53] Kathleen Keating:  
-Refining those last few points of his soul, and you can- you work your way up. I mean, if you start at 13 and you go up to 7 or whatever, and each level are depends on the kinds of sins you committed. I mean, if you had a problem with like women wearing too many rings or too many fancy things, and they had a real attachment to that to the point that it bankrupted the husband or the father or whatever.
+Refining those last few points of his soul, and you can- you work your way up. I mean, if you start at 13 and you go up to 7 or whatever, and each level depends on the kinds of sins you committed. I mean, if you had a problem with like women wearing too many rings or too many fancy things, and they had a real attachment to that to the point that it bankrupted the husband or the father or whatever.
 
 [01:19:20] Art Bell:  
 Yes.
