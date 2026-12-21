@@ -755,7 +755,7 @@ Wherever.
 Venezuela, or even to another state, other than yours. You know, certainly not your county, or you know where most of the things happen that affect your life.
 
 [00:57:27] Art Bell:  
-It's very good point.
+That's a very good point.
 
 [00:57:29] Jim Bell:  
 Yeah, and here in our - in San Diego County, you know the figure fluctuates a lot because it depends on how - what the price of energy is. But I've kind of said well, more or less $6 billion a year we export each year just to pay for the energy we import.
@@ -1088,7 +1088,7 @@ I-
 Big corporations, Jim, but maybe your guy's really good.
 
 [01:10:34] Jim Bell:  
-Yeah. Well, I've noticed. You know, I've noticed. I listen to your show enough to know that a lot of people's website have crashed.
+Yeah. Well, I've noticed. You know, I've noticed. I listen to your show enough to know that a lot of people's websites have crashed.
 
 [01:10:40] Art Bell:  
 Yes. All right, folks. So once again, for your free book in Adobe format, you simply go to `www.jimbell`, J-I-M-B-E-L-L, dot com, and you said about 80 pages, something like that?
@@ -1451,7 +1451,7 @@ Yeah. Well, no, it was definitely a wonderful, wonderful. You know, and I'm 6 fo
 Maybe, you know, maybe somebody just said they're a little too good.
 
 [01:26:13] Jim Bell:  
-They're not making enough money on them.
+You're not making enough money on them.
 
 [01:26:15] Art Bell:  
 Could that be true? I mean, a car that goes a couple hundred thousand miles, a car that gets 40 or 50 miles, or even 60 to the gallon. Well, I guess we just can't have that.

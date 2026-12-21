@@ -385,7 +385,7 @@ Well, what happened to Comet Lee, etcetera, etcetera?
 King of Terror, they call him. King of Terror. Yeah.
 
 [00:30:45] Richard C. Hoagland:  
-Obviously there were some people looking, and the Millennium Group was looking along with the rest of us. And what they did was to download, apparently, the QuickTime movie that the NASA feed from the ship just north of Ankara, Turkey, in the Baltic, was feeding. Or no, no, that was a land site. That was actually in Ankara, and there was a basically television camera digitized feeding to the web the eclipse as it happened. It was a live event. What was very curious, and everybody who you know watched this live would have seen this. The cameraman, as the eclipse is about to become total, as the moon is sliding over the sun, you know, just covering it, and you get what's called the diamond ring effect, which is that last bright speck of the photosphere that disappears behind the edge of the moon. This is something at about the two o'clock position. Reason he does is, but you're looking through the kind of little monitor that attaches TV cameras.
+Obviously there were some people looking, and the Millennium Group was looking along with the rest of us. And what they did was to download, apparently, the QuickTime movie that the NASA feed from the ship just north of Ankara, Turkey, in the Baltic, was feeding. Or no, no, that was a land site. That was actually in Ankara, and there was a basically television camera digitized feeding to the web the eclipse as it happened. It was a live event. What was very curious, and everybody who you know watched this live would have seen this. The cameraman, as the eclipse is about to become total, as the moon is sliding over the sun, you know, just covering it, and you get what's called the diamond ring effect, which is that last bright speck of the photosphere that disappears behind the edge of the moon, notices something at about the two o'clock position. Reason he does is, but you're looking through the kind of little monitor that attaches TV cameras.
 
 [00:31:47] Art Bell:  
 Right,
@@ -2284,7 +2284,7 @@ All right, they're sitting on the Encke path, on the Encke line, on that orbit t
 Yes.
 
 [02:14:49] Richard C. Hoagland:  
-She went to Iran. She had very good photographic equipment. She was going to lie down on the ground for me and take good long stills guy around the sun. So I've got two sources. One in England went to England. One, Gypsy, went to Iran. So in a few days, I will have our own data back here to analyze. There's no way that NASA can hush up if there's real objects orbiting in the Encke flight path that we're going to meet in November. That's the real break that we're discussing tonight. Albright is an interesting adjunct. That's the social soap opera. Here's a guy who we now know from Matt heard from NASA sources that something nasty was going to happen, and he got motivated enough to move four states away.
+She went to Iran. She had very good photographic equipment. She was going to lie down on the ground for me and take good long stills of the sky around the sun. So I've got two sources. One in England went to England. One, Gypsy, went to Iran. So in a few days, I will have our own data back here to analyze. There's no way that NASA can hush up if there's real objects orbiting in the Encke flight path that we're going to meet in November. That's the real break that we're discussing tonight. Albright is an interesting adjunct. That's the social soap opera. Here's a guy who we now know from Matt heard from NASA sources that something nasty was going to happen, and he got motivated enough to move four states away.
 
 [02:15:34] Art Bell:  
 Yeah.
@@ -2563,7 +2563,7 @@ Yeah.
 That the guys behind the camera knew were going to happen. Art, you got to factor this in. This is like the camera guy in Ankara following his field of view.
 
 [02:26:45] Art Bell:  
-Okay, let's say that the camera did capture something, Richard. That doesn't. Yeah, in Ankara, that doesn't automatically mean that whatever was seen is on a trajectory that is likely to cause it to impact with Earth.
+Okay, let's say that the camera did capture something, Richard. In Ankara. Yeah, in Ankara, that doesn't automatically mean that whatever was seen is on a trajectory that is likely to cause it to impact with Earth.
 
 [02:27:00] Richard C. Hoagland:  
 It's on. It's in the Encke trajectory. I'll bet dollars to navy beans on that. The only question is, is it actually going to hit us, or will it be a close miss this time around? Remember, if it's in the Encke,
@@ -2702,7 +2702,7 @@ And also, I work at the Crisis and Information Center, where I do many crisis ca
 Right.
 
 [02:37:12] Caller 5:  
-And I can tell you that what you heard was, of course, that is what we usually encounter here in Ohio. The reason why he would let him go basically is here in Ohio we cannot keep somebody
+And I can tell you that what you heard was par for the course. That is what we usually encounter here in Ohio. The reason why he would let him go basically is here in Ohio we cannot keep somebody
 
 [02:37:31] Art Bell:  
 Who really hasn't broken a law. I mean, it did say in here the sheriff arrested him based on the concept that he was a danger he thought to himself.

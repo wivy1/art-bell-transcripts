@@ -1271,10 +1271,10 @@ So there are a lot of things. So one thing that happens is that you have seasona
 So we would need millions of years to generate new oil in the manner you just described.
 
 [01:38:35] Mark Eberhart:  
-Absolutely, yeah. Now we can
+Absolutely, yeah.
 
 [01:38:38] Art Bell:  
-Okay. No dino in the tank. I don't know. All right, professor. Hold on. We're at the bottom of the hour. Dr. Mark Eberhart is my guest. We're talking about energy, and we will be right back. Here I am, my guest, Professor Mark Eberhart. We're talking about energy. Dave, I think it is. Let's see, where was Dave calling from? Where is Dave? Here he is, Washington, D.C. Says, "Art, please get Ron Paul on the show. Did you really think it was dinosaurs?" Well, yes, Dave. Actually, I did. I guess not in totality, but I thought the dinosaurs had a lot to do with that compaction that eventually became oil, and I suppose they did to some degree, but not for the most part, apparently. Doctor Eberhart, back with all of you in a moment. Well, okay, Doctor. So it wasn't the dinosaurs, although, even you would have to admit that they probably were part, at least, of the biomass that then became oil millions of years later, yes?
+Now we can. Okay. No dino in the tank. I don't know. All right, professor. Hold on. We're at the bottom of the hour. Dr. Mark Eberhart is my guest. We're talking about energy, and we will be right back. Here I am, my guest, Professor Mark Eberhart. We're talking about energy. Dave, I think it is. Let's see, where was Dave calling from? Where is Dave? Here he is, Washington, D.C. Says, "Art, please get Ron Paul on the show. Did you really think it was dinosaurs?" Well, yes, Dave. Actually, I did. I guess not in totality, but I thought the dinosaurs had a lot to do with that compaction that eventually became oil, and I suppose they did to some degree, but not for the most part, apparently. Doctor Eberhart, back with all of you in a moment. Well, okay, Doctor. So it wasn't the dinosaurs, although, even you would have to admit that they probably were part, at least, of the biomass that then became oil millions of years later, yes?
 
 [01:39:40] Mark Eberhart:  
 Yes, possibly, but you know, the dinosaurs is actually in coal beds. Your coal probably has a part of dinosaurs in it. They do find fossils in coal beds.
