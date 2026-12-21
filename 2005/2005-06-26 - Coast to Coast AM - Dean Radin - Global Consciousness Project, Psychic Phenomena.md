@@ -1337,7 +1337,7 @@ Well, I hope people are paying attention.
 Well, they've got a lot to pay attention to these days, and that probably seems rather sort of you know off the wall and esoteric to them. And but it, but I don't think so, Dean.
 
 [01:31:07] Dean Radin:  
-Well, but also keep in mind that as with any form of force or power, there are many ways of getting a job done. So it's probably much, much easier to use conventional methods if you wanted to make somebody feel ill than it would be to have a billion-dollar crash program and finding the best psychics in the world to do so. That as a use of this phenomena would not seem to be a very wise use of the money.
+Well, but also keep in mind that as with any form of force or power, there are many ways of getting a job done. So it's probably much, much easier to use conventional methods if you wanted to make somebody feel ill than it would be to have a billion-dollar crash program and finding the best psychics in the world to do it. So that, as a use of this phenomena, would not seem to be a very wise use of the money.
 
 [01:31:39] Art Bell:  
 Well, perhaps not. But are we? I mean, as far as I know, the remote viewing program has been terminated. And when you speak with remote viewers, they say that it was basically because of the embarrassment of those involved in even doing something that off the wall. They claim very good success in the program, and that that was not the reason that it was terminated, not because it wasn't reliable, not because it didn't work, but because people were embarrassed.
@@ -1817,7 +1817,7 @@ Because they're intensely boring. They're enormous fun for about five minutes, a
 Oh?
 
 [02:03:42] Dean Radin:  
-Who claims to train themselves be able to tell what playing cards were hidden playing cards. So I'm going to test it.
+Who claimed to train themselves to be able to tell what playing cards were, hidden playing cards. So I'm going to test it.
 
 [02:03:52] Art Bell:  
 I'm glad that you're able to do that. My feeling would be that if there were quite a number of individuals out there with a tremendous amount of talent, that they might, after reflection, not really want it known. I mean, it could bring many problems.

@@ -1472,8 +1472,8 @@ Happy birthday, Art! From Verland Beard, board op. What's that lights in the sky
 [01:32:59] Jim Oaks (recording):  
 Happy birthday, Art! This is Jim Oaks, copywriter. You know you don't look a day over 49.
 
-[01:33:05] Ann Fredenberg (recording):  
-Yo, baby, Art! This is Ann Fredenberg, the better half. Hey, happy birthday from all the sales staff from the flagship station.
+[01:33:05] Ann Fredinburg (recording):  
+Yo, baby, Art! This is Ann Fredinburg, the better half. Hey, happy birthday from all the sales staff from the flagship station.
 
 [01:33:13] Roy Masters (recording):  
 Happy birthday, Art Olvin, from Roy Masters.

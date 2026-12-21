@@ -406,12 +406,12 @@ It was the same kind of a vision, except this vision was very specific to him. M
 Wow.
 
 [00:35:41] Gordon-Michael Scallion:  
-And so I don't know how that part of it came out, but he knew. I mean, he, he knew and he did it. And they left. And, and then I saw him again about two three months later they stop by and I and I immediately noticed the difference in his in his aura at that time and he came I remember joking. I remember saying, "Looks, looks like he decided to stay," is what I said to him.
+And so I don't know how that part of it came out, but he knew. I mean, he, he knew and he did it. And they left. And, and then I saw him again about two three months later they stop by and I and I immediately noticed the difference in his in his aura at that time, and he came in, and I remember joking. I remember saying, "Looks, looks like he decided to stay," is what I said to him.
 
 And, and that started the the healing process for me, which which lasted up until 1991, and and at that time, all of the healing work that I had done from, from, from '82 to, to '91 stopped. It just stopped abruptly.
 
 [00:36:24] Art Bell:  
-But the the word kind of got out, I guess somehow or another, underground or above ground. You might be able to tell me that, that you had this power in people. I'm sure began coming to you, and during that period of time, how did you handle that? What did you do?
+But the the word kind of got out, I guess somehow or another, underground or above ground. You might be able to tell me that, that you had this power, and people, I'm sure, began coming to you, and during that period of time, how did you handle that? What did you do?
 
 [00:36:41] Gordon-Michael Scallion:  
 We started to just to see people and people, you know, started sending other people, and I felt that as long as, you know, as long as this thing was fairly quiet, you know, if it wasn't a lot of fanfare with it, that I would continue with it if it was helping people,
@@ -1433,7 +1433,7 @@ Any one force by itself would not would not function properly. You could build a
 You say you saw its construction. It seems impossible that human beings could have constructed that particular pyramid. I've heard that again and again. So if you saw how it was done, how was it done?
 
 [02:15:03] Gordon-Michael Scallion:  
-The the stones themselves were quarried on site. Many of them. If you would remove the pyramid from from its base, what you would find is is the center of it is a passageways that descend down four or five hundred feet deep. So underneath the pyramid, there's all kinds of cutting that was done, not only there but in and around the plateau. So a lot of the limestone came right from that side.
+The the stones themselves were quarried on site. Many of them. If you would remove the pyramid from from its base, what you would find is is the center of it is a passageways that descend down four hundred or five hundred feet deep. So underneath the pyramid, there's all kinds of cutting that was done, not only there but in and around the plateau. So a lot of the limestone came right from that side.
 
 I was watching them cut holes, and they and they used a a form of a laser. Is the only way I could describe it because it was a loud humming sound and a very sharp a light that would occur at the stone, but between the instrument and the stone, I didn't observe any light. But when it hit the stone, it was a light. So they actually cut these stones from from using a laser technology.
 
