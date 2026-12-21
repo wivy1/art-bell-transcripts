@@ -1203,10 +1203,10 @@ Because of the nature of their experiments, it's worth asking: haven't you ever 
 There are a number of people who think that. Yes.
 
 [02:03:29] Art Bell:  
-I'm one of them wondering about it. I'm I keep reaching out for how something
+I'm one of them wondering about it. I'm- how something
 
 [02:03:33] Bill Sweet:  
-Drastic. One of my good friends, who is both into religion and parapsychology, he thinks through all this and their sensitivity to phenomena, spiritual, and their experiences and everything.
+Drastic. I keep reaching out for one of my good friends, who is both into religion and parapsychology, he thinks through all this and their sensitivity to phenomena, spiritual, and their experiences and everything.
 
 [02:03:48] Art Bell:  
 Yes.
