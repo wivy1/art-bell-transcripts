@@ -584,7 +584,7 @@ Okay, well, higher authority. But well,
 You're right. You wouldn't know really if it's coming our way. I suppose eventually, though, if the signal continued, you'd find a way to determine where it was going.
 
 [01:11:50] Seth Shostak:  
-You could do this if well, at one light year, depends. You know, one light year depends a little bit on how fast it's moving. If it were moving fast enough, you could set you could determine its real motion if you can observe it with high enough resolution, as we say in the astronomy biz. In other words, you can see enough detail to see whether it's moving side to side, if it's moving off to one side or not.
+You could do this if well, at one light year, it depends. You know, one light year depends a little bit on how fast it's moving. If it were moving fast enough, you could set you could determine its real motion if you can observe it with high enough resolution, as we say in the astronomy biz. In other words, you can see enough detail to see whether it's moving side to side, if it's moving off to one side or not.
 
 [01:12:14] Art Bell:  
 Right. Is it going left, right, up, down? If it's not, then it's coming at us.
@@ -987,7 +987,7 @@ No, not really. So what you want to do is change the trajectory. You want a sche
 And your warranty, you would warranty to us, wouldn't you, that we would know how much in advance did you say?
 
 [01:56:39] Seth Shostak:  
-Well, typically, you would have. I mean, you know, depends, but typically, a big rock like that, you would know it many years in advance. Actually, it's not going to be like in the movies.
+Well, typically, you would have. I mean, you know, it depends, but typically, a big rock like that, you would know it many years in advance. Actually, it's not going to be like in the movies.
 
 [01:56:49] Art Bell:  
 Okay, all right. We know many years in advance, so now we've got our fast space program. We've got our rocket. I'm giving you that. What do we do?
@@ -2070,7 +2070,7 @@ Oh yes.
 Yeah. I'll tell you what that means, Elmer. When you think of Elmer, what do you think of? You usually think of Fudd. And indeed.
 
 [03:26:07] Art Bell:  
-No, I don't. I think Elmer is in ham radio. Somebody who helps you get the knowledge necessary to become a ham.
+No, I don't. I think Elmer is, in ham radio, somebody who helps you get the knowledge necessary to become a ham.
 
 [03:26:16] Seth Shostak:  
 Okay, well, that's a tough one.

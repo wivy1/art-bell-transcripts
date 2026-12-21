@@ -437,7 +437,7 @@ Not threatened. I don't think Walter Haut is the kind of person you threaten. I 
 Understood. Well, when the Air Force had their now infamous-it was dummies that were dropped and tried to, you know, the Mogul and then the whole Mogul business. If that had been the real cover story, certainly at that point he would have felt free to discuss any aspect of Roswell because the Air Force themselves were supposedly going public, saying, "Okay, finally, here is the real. We can finally now tell you the real truth about what happened at Roswell. It was a secret project."
 
 [00:52:00] Tom Carey:  
-That makes perfect sense. It reminds me of one of the pilots from Roswell in 1947, Pappy Henderson, when he was in the you know he was sworn to secrecy. He was in a supermarket in 1980 or 81, somewhere in there, and he saw a when one of the tabloids a story about the Roswell incident, and he told his wife Sappho, "Well, I guess I can tell you the story now. I see that the that it's out." Yes. So if Mogul had been the explanation, like you say, I would have thought that you know he would feel that okay, it's okay to talk now.
+That makes perfect sense. It reminds me of one of the pilots from Roswell in 1947, Pappy Henderson, when he was in the you know he was sworn to secrecy. He was in a supermarket in 1980 or 81, somewhere in there, and he saw on one of the tabloids a story about the Roswell incident, and he told his wife Sappho, "Well, I guess I can tell you the story now. I see that the that it's out." Yes. So if Mogul had been the explanation, like you say, I would have thought that you know he would feel that okay, it's okay to talk now.
 
 [00:52:46] Art Bell:  
 Sure,
@@ -1016,7 +1016,7 @@ Yes, yes. We've spoken to a number of witnesses who have seen and held that sort
 In your in your investigations, Tom, there obviously have been around the world. There have been many crashes and contact stories. I wonder if you've gone beyond Roswell. I mean, once you once you believe that this occurred in Roswell, then you have to begin wondering whether it's occurred legitimately elsewhere since.
 
 [01:48:46] Tom Carey:  
-Well, you know what? Until this case is finished, you know, Don has Don works full time, and so do I, and so we have to focus our attention,
+Well, you know, Art, until this case is finished, you know, Don has Don works full time, and so do I, and so we have to focus our attention,
 
 [01:49:01] Art Bell:  
 Right?
@@ -1145,7 +1145,7 @@ Yes.
 Has there been, in all the years, in all the attempts, has there been anything at all found? Any small anything?
 
 [01:57:07] Tom Carey:  
-Well, in two thousand and two, we had the the financial backing of a Sci Fi Channel, and we had a team of archaeologists, degree archaeologists from the University of New Mexico, leading us. And one of the we did find some things. And before I tell you, I just want to say that we dug in an area that, in my opinion, was not prime for finding what we were looking for. And that I mean a piece of metal, you know, some of that memory metal or some of the rigid metal.
+Well, in two thousand and two, we had the the financial backing of a Sci Fi Channel, and we had a team of archaeologists, degreed archaeologists from the University of New Mexico, leading us. And one of the we did find some things. And before I tell you, I just want to say that we dug in an area that, in my opinion, was not prime for finding what we were looking for. And that I mean a piece of metal, you know, some of that memory metal or some of the rigid metal.
 
 [01:57:51] Art Bell:  
 So what did you find?
@@ -1271,7 +1271,7 @@ Yes, we, you know, we talk to Bob as often as we can. I understand he's in a he'
 That's correct? Yes, he's had some health problems and he's not going to make it to Roswell this year. And he's sad about that. And we're all hoping he gets better. But he's a he was great guy.
 
 [02:04:43] Tom Carey:  
-Great guy. We've talked too often, and his story is.
+Great guy. We've talked to him often, and his story is...
 
 [02:04:49] Art Bell:  
 I I'll tell you what. Why don't we ask since since we got his son on the line? Why don't we ask what your dad told you?
