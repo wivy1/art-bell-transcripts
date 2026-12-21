@@ -2167,7 +2167,7 @@ Oh, hi.
 Top of the new year, actually.
 
 [01:39:44] Caller 37 (Roslyn):  
-Art.
+Hi, Art.
 
 [01:39:46] Art Bell:  
 Hi.
@@ -3376,16 +3376,16 @@ I appreciate your call and your prediction is number 100. Hope it doesn't come t
 Hello.
 
 [02:32:12] Art Bell:  
-Yes, sir.
+Yes, sir. All right.
 
 [02:32:13] Caller 57:  
-All right. How are you?
+How are you?
 
 [02:32:14] Art Bell:  
 I'm fine.
 
 [02:32:15] Caller 57:  
-That's great. I'm good to hear your voice again.
+That's great. Good to hear your voice again.
 
 [02:32:18] Art Bell:  
 Thank you.
