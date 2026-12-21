@@ -1169,7 +1169,7 @@ Yeah. In fact, just in the last three weeks, I've run across a website that you,
 I've seen some new domes here in Pahrump, where I live. They're building some dome houses. It's kind of neat. And gee, I wonder if this is why they're doing it.
 
 [01:23:42] Mark Hazlewood:  
-Well, whether it's the reason or not, they're perhaps they're acting instinctively, and they're just doing the right thing without knowing the reason why. For you, you don't need to know the reason why really for the up and coming events. I mean, there's been survivalists that have been gathering together for years, and they just know something's going to happen here. And he's following their instincts.
+Well, whether it's the reason or not, they're perhaps they're acting instinctively, and they're just doing the right thing without knowing the reason why. For you, you don't need to know the reason why really for the up and coming events. I mean, there's been survivalists that have been gathering together for years, and they just know something's going to happen here. And they're following their instincts.
 
 [01:24:06] Art Bell:  
 Yeah, we're going to have quite a bit of warning, though, right? According to you, in other words, from the time when the news is, according to you, inevitable, it's close enough that small astronomical organizations are seeing it. It's breaking all over the news. Yes, it's on the way. That's going to be a pretty wild time. But still, even after that, there's going to be how long from the time of realization of the masses? You're saying until?
@@ -1235,13 +1235,13 @@ Well, I don't expect everyone to accept this. It will for the people that newly 
 It would if you believed it were true.
 
 [01:31:10] Mark Hazlewood:  
-It sure would. Yeah, if you reach that level of clarity, if you look at the subject close enough, that's what that's the process. I know what happened to me when I first developed the clarity. It took quite a while before you know I turned around and in a way embraced it and accepted it. It just changes so many things in your mind in life.
+It sure would. Yeah, if you reach that level of clarity, if you look at the subject close enough, that's what that's the process. I know what happened to me when I first developed the clarity. It took quite a while before you know I turned around and in a way embraced it and accepted it. It just changes so many things in your mind and life.
 
 [01:31:35] Art Bell:  
 Mark, maybe it's my mission in life ultimately to talk this baby in, and maybe that's what I'm here for.
 
 [01:31:42] Mark Hazlewood:  
-Well, you know, Mark, you know, you have a great show. You bring on interesting people and fascinating subjects and serious,
+Well, you know, Art, you know, you have a great show. You bring on interesting people and fascinating subjects and serious,
 
 [01:31:53] Art Bell:  
 Oh yeah,
