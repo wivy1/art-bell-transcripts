@@ -1121,7 +1121,7 @@ Wow!
 So I served in the civil defense corps, and I never received a weapon, which is okay for me.
 
 [00:56:35] Art Bell:  
-I see. Well, is it pretty cool place to live as they go?
+I see. Well, is it a pretty cool place to live as they go?
 
 [00:56:40] Caller 9 (Mark):  
 It's a very interesting place to live. It's a good place to live. Sometimes I would say the people are not the warmest people on planet Earth.
