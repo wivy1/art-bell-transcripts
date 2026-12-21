@@ -965,7 +965,7 @@ We see directly into the mystery, and you know, for a lot of people, Art, they m
 Why is Mars a mystery?
 
 [00:42:43] Richard C. Hoagland:  
-Because it's Earth, but it's not. I mean, for literally centuries we have looked at it, you know, with the eye, you know, in the night sky is this reddish thing. By the way, I want to talk about your telescope in a little while, okay? Because obviously you have now joined the pleasured ranks of those who actually look through real glass and at real mirrors, not at images and you know JPEGs and all that stuff.
+Because it's Earth, but it's not. I mean, for literally centuries we have looked at it, you know, with the eye, you know, in the night sky is this reddish thing. By the way, I want to talk about your telescope in a little while, okay? Because obviously you have now joined the pleasured ranks of those of us that actually look through real glass and at real mirrors, not at images and you know JPEGs and all that stuff.
 
 [00:43:07] Art Bell:  
 Yeah, this thing is something else. It really is something else.
@@ -1970,7 +1970,7 @@ Well, but it takes a long time to form.
 Well, I understand, but shouldn't they be able to see, even at the macro level, some development of new oil?
 
 [01:35:54] Richard C. Hoagland:  
-It would depend on where you're drilling, and in other words, how would you know if you're drilling into a pool in sediments that isn't a abiogenically formed.
+It would depend on where you're drilling, and in other words, how would you know if you're drilling into a pool in sediments, that it isn't abiogenically formed?
 
 [01:36:04] Art Bell:  
 Well, shouldn't they see something in process in you know?

@@ -1162,7 +1162,7 @@ Well, there was another time in the house. There were three experiences in that 
 All right. So you think then that there might be both the friendlies and the unfriendlies?
 
 [01:39:52] Caller 10 (Laura):  
-Well, that's what I thought at first, and in retrospect, I think that the little ones might have been excited, and the big one realized I was scared, and he made him go away. All right. So after that, I only saw a couple of, like three of the big ones.
+Well, that's what I thought at first, and in retrospect, I think that the little ones might have been excited, and the big one realized I was scared, and he made them go away. All right. So after that, I only saw a couple of, like three of the big ones.
 
 [01:40:12] Art Bell:  
 All right. So your overall impression now is that they are friendly.
@@ -1656,7 +1656,7 @@ Yeah. Hello, Art.
 Yes. Hi.
 
 [02:02:16] Caller 15:  
-I really do believe that I was visited. I can't tell you whether they're good or bad because it's kind of a you can't tell to tell you what I what happened. I was reading a magazine book. I was in my bedroom and I always sleep with my light on. And I heard this noise that made me look up and there were these things that when I say things because they looked like about six to seven inch worms upright.
+I really do believe that I was visited. I can't tell you whether they're good or bad because it's kind of a you can't tell. I'll just tell you what happened. I was reading a magazine book. I was in my bedroom and I always sleep with my light on. And I heard this noise that made me look up and there were these things that when I say things because they looked like about six to seven inch worms upright.
 
 [02:02:41] Art Bell:  
 Worms.
