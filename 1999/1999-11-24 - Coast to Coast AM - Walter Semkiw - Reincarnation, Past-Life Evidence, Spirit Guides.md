@@ -89,7 +89,7 @@ Well, must be a different Montana. There's a couple out here, but I let me tell 
 So say hello.
 
 [00:19:24] Caller 1 (Mike):  
-Hello, you guys. Let's keep let's keep an eye on quality, eh? anyway, I listen. I worked on the night shift, but I no longer do now. I work for the same company. However, I work days. I don't get to listen to much as you. But guess what? I'm sitting at the break room table, the other day, and I was showing somebody some contrail pictures that I took in this area. Oh yeah. And guess what? We've got them up here in Kalispell and all over Montana. I saw the last one as recent as two days ago.
+Hello, you guys. Let's keep let's keep an eye on quality, eh? anyway, I listen. I worked on the night shift, but I no longer do now. I work for the same company. However, I work days. I don't get to listen to much as you. But guess what? I was sitting at the break room table, the other day, and I was showing somebody some contrail pictures that I took in this area. Oh yeah. And guess what? We've got them up here in Kalispell and all over Montana. I saw the last one as recent as two days ago.
 
 [00:19:57] Art Bell:  
 Well, sir. Sir, where you have big skies, you have big contrails.
@@ -2277,13 +2277,13 @@ A couple of them, actually. First of all, I think we need a TG two to wise up an
 No, I never learned. I mean, it's a common thing. I I get down on people for it because it makes them sound confused. So I try to impress on them why it's important to have the radio down. But after all, you don't know that I'm going to answer the phone. I don't screen calls, so boom, you're just on the air and you're shocked, and so it doesn't occur to you. It's a human thing.
 
 [02:51:08] Caller 19 (Dave):  
-Yeah, I guess the other thing I was going to ask you was, how do you know which which line to pick up right away? Because I can't figure out the method to your madness when you do when you do that.
+Yeah, I guess the other thing I was going to ask you is, how do you know which which line to pick up right away? Because I can't figure out the method to your madness when you do when you do that.
 
 [02:51:16] Art Bell:  
 Oh, there is no method to my madness. There's just madness. Usually, I try and follow a kind of a logical progression of what lines I pick up.
 
 [02:51:27] Caller 19 (Dave):  
-Yeah, because I gave him trying to figure out. Because I figured I call a couple times where I was on hold and the phone would just ring and ring and East of the Rockies the next one and then you pick up first time caller line or something like that.
+Yeah, because I gave up trying to figure out. Because I figured I call a couple times where I was on hold and the phone would just ring and ring and East of the Rockies the next one and then you pick up first time caller line or something like that.
 
 [02:51:36] Art Bell:  
 You have your radio on, don't you?

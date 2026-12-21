@@ -1249,7 +1249,7 @@ All right, good. Hold it right there. Right out of Star Trek. Yes, I can imagine
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [01:50:29] Art Bell:  
-Indeed, Doctor Fred Alan Wolf is my guest. With regard to current events and the world situation. He's very optimistic. He's also very optimistic about time travel. Yes, he says a device for time travel is going to be invented, allowing both reverse and forward time travel. That's led us to multiverses and to the quantum world, of course, and actually to artificial intelligence. That's something we just hit on, and before we move forward from there into some of the Star Trekky stuff, there are quite a number of questions I have about artif- or the possibility of probability of almost certainty of artificial intelligence. Several questions about that. Once again, Professor Fred Alan Wolf and Professor, I want to stick with AI for a second, since it could be 15, 20, 25 years, perhaps at the most, ahead of us. I really wonder about the wisdom involved of the creation of something that might be smarter than we are. We call it a machine, call it an entity. It doesn't matter. If you create something that is smarter than we are, is there a big danger?
+Indeed, Doctor Fred Alan Wolf is my guest. With regard to current events and the world situation. He's very optimistic. He's also very optimistic about time travel. Yes, he says a device for time travel is going to be invented, allowing both reverse and forward time travel. That's led us to multi-universes and to the quantum world, of course, and actually to artificial intelligence. That's something we just hit on, and before we move forward from there into some of the Star Trekky stuff, there are quite a number of questions I have about artif- or the possibility of probability of almost certainty of artificial intelligence. Several questions about that. Once again, Professor Fred Alan Wolf and Professor, I want to stick with AI for a second, since it could be 15, 20, 25 years, perhaps at the most, ahead of us. I really wonder about the wisdom involved of the creation of something that might be smarter than we are. We call it a machine, call it an entity. It doesn't matter. If you create something that is smarter than we are, is there a big danger?
 
 [01:52:06] Fred Alan Wolf:  
 Well, that is a wonderful question. What about the danger of creating something smarter? Well, you know, we face that danger every time we have a kid, don't we?
@@ -1264,7 +1264,7 @@ The kids.
 Yes.
 
 [01:52:18] Fred Alan Wolf:  
-Kids sometimes are smarter than we are. So parents have to say, "Wait a minute, you know." I mean, I'm probably smarter than my parents were, mainly because I had maybe a better education than they have, or maybe because I just got the best of both of them. Sure, we're going to be confronting machines that are smarter than us, because if they work properly, they're probably going to do things that we can't even do.
+Kids sometimes are smarter than we are. So parents are saying, "Wait a minute, you know." I mean, I'm probably smarter than my parents were, mainly because I had maybe a better education than they have, or maybe because I just got the best of both of them. Sure, we're going to be confronting machines that are smarter than us, because if they work properly, they're probably going to do things that we can't even do.
 
 [01:52:42] Art Bell:  
 Or might not.
@@ -1936,7 +1936,7 @@ It's definitely quickening.
 East of the Rockies, you're on the air with Dr. Wolf. Hello.
 
 [02:49:48] Caller 19:  
-Hi. I wanted to touch on something that we were talking about the new movie, What the Bleep Do We Know?
+Hi. I wanted to touch on something that you were talking about, the new movie, What the Bleep Do We Know?
 
 [02:49:56] Art Bell:  
 Uh huh.
