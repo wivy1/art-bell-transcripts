@@ -1688,7 +1688,7 @@ I would say that's a variant of the truth. It could could have a lot of of you k
 Oh yes.
 
 [02:08:56] Richard C. Hoagland:  
-That we have spacecraft in orbit photographed from our space shuttle, that clunky, cantankerous, primitive, no Newtonian, reactive thing that we spent billions and billions and billions of gant to go anywhere. That spacecraft has been used to photograph some other kind of spacecraft that, frankly, I don't think are aliens. I think they're ours. Let me tell you why I think they're ours. The STS-80 missions, as you know, photographed those things are at 19.5 degrees over the Amazon jungle. Things are at 19.5 degrees over the Amazon jungle at dawn with Orion on the horizon, which is the last shot when the camera pans down.
+That we have spacecraft in orbit photographed from our space shuttle, that clunky, cantankerous, primitive, no Newtonian, reactive thing that we spent billions and billions and billions and can't seem to go anywhere. That spacecraft has been used to photograph some other kind of spacecraft that, frankly, I don't think are aliens. I think they're ours. Let me tell you why I think they're ours. The STS-80 missions, as you know, photographed those things are at 19.5 degrees over the Amazon jungle. Things are at 19.5 degrees over the Amazon jungle at dawn with Orion on the horizon, which is the last shot when the camera pans down.
 
 [02:09:42] Art Bell:  
 Yep.

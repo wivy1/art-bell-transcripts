@@ -4831,7 +4831,7 @@ I am hate because I cannot be nothing but. You are hate. I am the opposite of Go
 Hate personified.
 
 [03:17:59] Caller 38:  
-Evil person.
+Evil person. I can be nothing else.
 
 [03:18:05] Art Bell:  
 Must be a rough life. I mean, always being so negative.
