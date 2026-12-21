@@ -77,7 +77,7 @@ All right, hold tight. We'll be right
 To fax Art Bell in the Kingdom of Nye, dial area code 702-727-8499. That's area code 702-727-8499. Please limit faxes to one or two pages. This is Coast to Coast AM with Art Bell.
 
 [00:22:12] Art Bell:  
-It is. I'm Art Bell. Welcome everybody. Linda Moulton Howe back in just a moment. Don't forget the American Computer Company's site, which has this incredible information on it. It is available on my site now. Go up there and you can jump right across to it. It's `www.artbell.com`. Incredible story. Linda, Philadelphia, Pennsylvania, and Linda Moulton Howe with an-
+It is. I'm Art Bell. Welcome everybody. Linda Moulton Howe back in just a moment. Don't forget the American Computer Company's site, which has this incredible information on it. It is available on my site now. Go up there and you can jump right across to it. It's `www.artbell.com`. Philadelphia, Pennsylvania, and Linda Moulton Howe with an incredible story. Linda?
 
 [00:22:36] Linda Moulton Howe:  
 Just before the break, just to clarify, Mr. Shulman is the one, the chairman at ACC, the American Computer Company, who put together the website information. Is the one who knows the consultant. Mr. Shulman is the one who is about fifty. The consultant is older, but they won't specify the details. Apparently, trying still to protect the identity of this person. So now, what I'm going to do is to share with the coast listeners an interview that I did with Jack Shulman, chairman of ACC, on Friday about why this material was put on the ACC website.
@@ -548,10 +548,16 @@ Well, the results of his investigations through the GAO were that most of the re
 Phone records, particularly.
 
 [01:18:05] Art Bell:  
-Yeah, the phone records have gone cold. All of the records, yeah. I guess all the word
+Yeah, the phone records have gone-
+
+[01:18:06] Stephen Bassett:  
+So he actually uncovered something important.
+
+[01:18:08] Art Bell:  
+All of the records, yeah. I guess all of the records.
 
 [01:18:11] Richard C. Hoagland:  
-Records. All the telecommunication traffic in and out of Roswell for this critical period literally has disappeared, and we would not know that if it weren't for Steven Schiff. Now, sometimes the phrase, you know, absence of evidence is not evidence of absence, or vice versa. In other words, by this vacuum, it reinforces the idea that something happened and somebody doesn't want us to know about it because there are a lot of other incidents we do have luminous records and they're equally hot politically, but they're not extraterrestrial.
+All the telecommunication traffic in and out of Roswell for this critical period literally has disappeared, and we would not know that if it weren't for Steven Schiff. Now, sometimes the phrase, you know, absence of evidence is not evidence of absence, or vice versa. In other words, by this vacuum, it reinforces the idea that something happened and somebody doesn't want us to know about it because there are a lot of other incidents we do have luminous records and they're equally hot politically, but they're not extraterrestrial.
 
 [01:18:43] Stephen Bassett:  
 Well, even did pay a price for this effort too.

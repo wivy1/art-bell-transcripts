@@ -2468,7 +2468,13 @@ We go, and we have a long leader on this one.
 Today, our nation bids a gracious goodbye to an outgoing administration and warmly welcomes in a new one as William Jefferson Clinton takes office as the 42nd president of the United States.
 
 [02:38:09] David John Oates:  
-And the reversal occurs in this section here. Goodbye to there it is backwards. You're fired. And again. Let me run that again. I've got a little bit of effects on this one.
+And the reversal occurs in this section here.
+
+[02:38:11] Wendell Ford (recording):  
+Gracious goodbye to an outgoing administration.
+
+[02:38:15] David John Oates:  
+And there it is backwards. You're fired. And again. Let me run that again. I've got a little bit of effects on this one.
 
 [02:38:27] Wendell Ford (recording):  
 Today our nation bids a gracious goodbye to an outgoing administration.

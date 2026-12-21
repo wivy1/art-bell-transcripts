@@ -629,7 +629,7 @@ So have I. And I looked at the live stuff when it was being done.
 And I didn't see any way that that flag could wave the way it did.
 
 [00:32:41] Art Bell:  
-Well, yeah, but Wayne, if there was a wire there and he was sitting one pole into another, essentially, there would have been motion. If it was a wire,
+Well, yeah, but Wayne, if there was a wire there and he was fitting one pole into another, essentially, there would have been motion. If it was a wire,
 
 [00:32:49] Wayne Green:  
 Some motion, yes, but you notice that the flag almost doubled up on itself at one time.
