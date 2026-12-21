@@ -389,8 +389,11 @@ To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The fir
 [00:45:04] Art Bell:  
 Best thing for you to do is decide for yourself, but don't stick your head in the sand. Go read an article that I've now got up on the website `coasttocoastam.com`. Top there, it says feature article coming ice age. We've just got it up at airtime. Click where it says article in orange, and you'll be taken to the United Kingdom, where if you sit and you read the entire article dated tonight, now it'll turn your blood cold, just like the just like parts of the Atlantic are about to turn cold, and what that's going to do. Well, that's what we're talking about. So if you're just joining us late, go read that article and join in. But it's open lines. Anything you want to talk about? Fair game. Oh, good evening. Or if you can say that about a morning when you have news like this, I don't know. West of the Rockies, you're on the air.
 
-[00:46:10] Caller 5 (Dan):  
-Hi. Hi, Art. How you doing?
+[00:46:10] Art Bell:  
+Hi.
+
+[00:46:11] Caller 5 (Dan):  
+Hi, Art. How you doing?
 
 [00:46:13] Art Bell:  
 I'm okay, sir. Where? What's your first name?
@@ -1790,7 +1793,13 @@ I don't know how I did it, but I'll tell you. To this day, I still sleep the lig
 Well, but I'd be thinking I'm going to lose all my blood while I'm asleep, or something similar to that. I mean, I there's no way the average person in my mind could sleep after that. Oh, the horn thing's gone. Oh, good. Well, go to sleep now.
 
 [01:46:15] Caller 23 (Kyle):  
-I don't know how I did it. To pen my story, I did some. I did some short research on it, and I've identified this being as being called a sky watcher. A sky watcher. Yeah, an entity that you know Peter Gabriel of the band Genesis used to dress up as this being, and he's actually seen on the cover of the album Genesis Live dressed up as this being. So that's kind of a reference point for any audience members to see exactly what I saw.
+I don't know how I did it. To pen my story, I did some. I did some short research on it, and I've identified this being as being called a sky watcher.
+
+[01:46:29] Art Bell:  
+A sky watcher.
+
+[01:46:30] Caller 23 (Kyle):  
+Yeah, an entity that you know Peter Gabriel of the band Genesis used to dress up as this being, and he's actually seen on the cover of the album Genesis Live dressed up as this being. So that's kind of a reference point for any audience members to see exactly what I saw.
 
 [01:46:47] Art Bell:  
 It looked exactly like on that album, huh?

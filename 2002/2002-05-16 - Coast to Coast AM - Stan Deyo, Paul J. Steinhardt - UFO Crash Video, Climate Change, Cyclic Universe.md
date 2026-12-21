@@ -1688,7 +1688,7 @@ It doesn't seem to have much to do with what we observe when we look at the star
 Professor, you published twice on quasicrystals. Are you about to publish on the cyclic model?
 
 [02:41:42] Paul J. Steinhardt:  
-Well, in the process of writing a book on cosmology generally, and probably going to follow it up with something on the probably my collaborator Neil and I are going to probably follow it up with something on the cyclic model, if we can find the time to do so.
+Well, in the process of writing a book on cosmology generally, and probably going to follow it up with something on the cyclic model. Probably my collaborator Neil and I are going to probably follow it up with something on the cyclic model, if we can find the time to do so.
 
 [02:41:59] Art Bell:  
 Okay, west of the Rockies, you're on the air with Professor Steinhardt. Hello.

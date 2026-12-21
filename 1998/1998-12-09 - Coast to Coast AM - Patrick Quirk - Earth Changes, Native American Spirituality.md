@@ -1866,7 +1866,7 @@ To go in, and close their windows and just sit and pray basically to wait out th
 Yes.
 
 [01:59:02] Caller 12 (Lynn):  
-To make that shift. Did you - do you know anything about that? Or they're not supposed to have any kind of synthetic like nails or any kind of synthetic material in these buildings, these structures, because in the next dimension, those things are just thought forms, and they're just going to kind of dematerialize.
+To make that shift. Did you - do you know anything about that? Or you're not supposed to have any kind of synthetic like nails or any kind of synthetic material in these buildings, these structures, because in the next dimension, those things are just thought forms, and they're just going to kind of dematerialize.
 
 [01:59:25] Patrick Quirk:  
 I think one of the misconceptions that the Spaniards had about the people on the lands of the Mesa was they misunderstood because so much is lost in translation. They believed the Native Americans at that time thought that when his life was over, that was it. They just went under the earth, which is not the case. But in the same regard, without having nails, without having anything manufactured, it's basically a way. And I don't know specifics about this; just very general. The Hopi would be the ones to actually tell you about what all of this means. But
@@ -2052,7 +2052,7 @@ Over the years, I've learned one thing to help deal with anger or rage, Art.
 Yes.
 
 [02:15:59] Caller 14:  
-That you say that you have.
+As you say that you have.
 
 [02:16:00] Art Bell:  
 Yes.
@@ -2271,7 +2271,7 @@ But your winter is not going to be that cold. The coldest part of the winter wil
 Okay.
 
 [02:36:26] Patrick Quirk:  
-That will be the real hard, and also the Southwest.
+That will be the real heart, and also the Southwest.
 
 [02:36:28] Caller 18 (Galana):  
 Okay. Thank you.
