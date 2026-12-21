@@ -410,16 +410,16 @@ Yes, absolutely, got it right here.
 All right. Would you like to bring Darren on now?
 
 [00:56:54] Whitley Strieber:  
-Yeah, let's bring Darren on now. All right.
+Yeah, let's bring Darren on now.
 
 [00:56:56] Art Bell:  
-This is from I presume. Well, let's not presume. Where are you located?
+All right. This is from I presume. Well, let's not presume. Let's ask. Darren, where are you located?
 
 [00:57:03] Darren Young:  
-I'm in Denver right now,
+I'm in Denver right now, Art.
 
 [00:57:03] Art Bell:  
-Aren't? You're in Denver, but originally Glen Rock.
+You're in Denver, but originally Glen Rock.
 
 [00:57:07] Darren Young:  
 Yeah, yeah, I get up there every Christmas and well, actually, whenever I can.
