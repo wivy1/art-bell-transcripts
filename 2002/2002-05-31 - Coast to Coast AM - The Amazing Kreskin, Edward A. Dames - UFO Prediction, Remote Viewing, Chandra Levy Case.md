@@ -1435,10 +1435,10 @@ Well, there's lots of Israeli scientists who have a really, really good theory a
 So, well, in terms of geological time, that's a whole long time ago-Jurassic, ninety-eight million years ago. Oh yes, but if you look at that city that's off the coast of that alleged city, that's at twenty-two hundred feet off the coast of Cuba, and we talked about that before. And it's really there. There's pyramids on the bottom of the ocean. It's really a city. The only way that could be there is if the Earth tilted. It's the only way.
 
 [01:51:41] Art Bell:  
-It's not the only one they're finding Under the ocean, and that
+It's not the only one they're finding Under the ocean.
 
 [01:51:48] Edward A. Dames:  
-Civilization is not ninety eight million years old. That it's probably closer to five thousand years old. We know that as remote viewers because associated with it are the Nazca lines. The civilization that that that built that city was associated in many ways with with the Nazca lines in Peru.
+And that civilization is not ninety eight million years old. That it's probably closer to five thousand years old. We know that as remote viewers because associated with it are the Nazca lines. The civilization that that that built that city was associated in many ways with with the Nazca lines in Peru.
 
 [01:52:10] Art Bell:  
 You also are suggesting, aren't you, that after this catastrophic event, when the dust settles, there will be others here on Earth to help us rebuild.
@@ -1804,19 +1804,19 @@ Yes. What I'm trying to say, if somehow we survive long enough, and the 2003 ear
 We there yes, there'll be a lot of archaeological expeditions, and I want to point one other thing out too. That the military team in working targets like this noticed in terms of the future exploring the future, and on another show we'll talk about. We can dedicate an hour to actually the operations that the military team had on on looking at Mars problems that we had in terms of trying to understand remote viewing as well as trying to to digest the data. There were a lot of Asian looking people out there in in in deep space, and there being and lots of Asians and Russians, and very few Americans, and that's disturbing.
 
 [02:16:36] Art Bell:  
-That's interesting. It's
+That's interesting.
 
 [02:16:37] Edward A. Dames:  
-Very disturbing.
+It's very disturbing.
 
 [02:16:38] Art Bell:  
-That is disturbing, and if
+That is disturbing.
 
 [02:16:39] Edward A. Dames:  
-You're an American, it's very
+If you're an American, it's very disturbing.
 
 [02:16:40] Art Bell:  
-Disturbing. You know, first time caller line, you're on the air with Major Ed Dames. Hello.
+You know, first time caller line, you're on the air with Major Ed Dames. Hello.
 
 [02:16:44] Caller 11:  
 Hello.
