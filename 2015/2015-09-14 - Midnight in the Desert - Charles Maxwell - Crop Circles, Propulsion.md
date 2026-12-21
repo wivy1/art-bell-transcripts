@@ -200,7 +200,7 @@ Oh yeah, absolutely. That's a great point. In fact, what I thought is that milit
 Well, Charles, a weather satellite would be unlikely to have a klystron. You know, they're generally doing photography and at various levels, and
 
 [00:29:33] Charles Maxwell:  
-Yeah, I wouldn't know that, Art. So I'm glad you clear that up for me. But
+Yeah, I wouldn't know that, Art. So I'm glad you cleared that up for me. But
 
 [00:29:36] Art Bell:  
 But that doesn't mean that doesn't mean, though, Charles, that a military satellite designed, for example, to stop a ICBM in its lift phase might not do something like that.
@@ -980,7 +980,7 @@ No, not that his imagination went wild. That his imagination put together, and m
 Yeah, yeah, could be.
 
 [01:28:14] Charles Maxwell:  
-Yeah, yeah. Well, you start on a very good point, my friend, and I'm not going to just let it go. I think what you're saying, to some extent, is, and I've noticed this. I'm not going to dispute it. Is that crop circles can be something like a Rorschach test? So there is the possibility that you bring your own kind of decoding, as it were. That you see what you want to see, and you could certainly levy that argument against me and say, "Well, he was looking for technology and he found it." I think actually that's a very legit question, and I don't really know how to answer except that we tried very hard by using scientific method to kind of divorce ourselves from that possibility.
+Yeah, yeah. Well, you struck on a very good point, my friend, and I'm not going to just let it go. I think what you're saying, to some extent, is, and I've noticed this. I'm not going to dispute it. Is that crop circles can be something like a Rorschach test? So there is the possibility that you bring your own kind of decoding, as it were. That you see what you want to see, and you could certainly levy that argument against me and say, "Well, he was looking for technology and he found it." I think actually that's a very legit question, and I don't really know how to answer except that we tried very hard by using scientific method to kind of divorce ourselves from that possibility.
 
 [01:28:54] Art Bell:  
 Well, to spend one hundred and fifty grand of your own money, you must have thought pretty hard about it before you took the bite of the apple.
@@ -1057,7 +1057,7 @@ All right.
 [01:32:39] Caller 8:  
 Yes. So I really don't understand what you can do to literally dump $150,000.
 
-Not that. That's a lot of money.
+It's not that hard. That's a lot of money.
 
 [01:32:50] Art Bell:  
 I know it is a lot of money, but it's not that hard. If you start building something like he was talking about, trust me, you can in a blink of an eye you can go through one hundred and fifty grand.
