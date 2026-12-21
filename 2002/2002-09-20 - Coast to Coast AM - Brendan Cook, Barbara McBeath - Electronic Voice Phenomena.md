@@ -755,10 +755,10 @@ Oh, really?
 It has resulted in really, really nice EVP.
 
 [00:52:09] Art Bell:  
-Oh, wow! What a surprise tonight! I have no idea this would lay in wait for me. So, so well,
+Oh, wow! What a surprise tonight! I have no idea this would lay in wait for me. So, so...
 
 [00:52:16] Barbara McBeath:  
-It was a surprise to us too.
+Well, it was a surprise to us too.
 
 [00:52:18] Brendan Cook:  
 We honestly didn't believe this would work.
@@ -953,10 +953,10 @@ Oh, yes.
 And you know wherever they're at, that's you know that could be what it's like. I mean we constantly one of our main questions that we ask when we're out is what is it like where you're at?
 
 [01:01:26] Art Bell:  
-You see, this does not exactly alleviate the fear of death. Well,
+You see, this does not exactly alleviate the fear of death.
 
 [01:01:32] Barbara McBeath:  
-I believe that it's a state of mind that you're in.
+Well, I believe that it's a state of mind that you're in.
 
 [01:01:36] Art Bell:  
 Both here and there, I guess. All right, hold on, we're at the bottom of the hour. It's cold and it's dark in here, in a very frightened child's voice. That you know, that just doesn't exactly alleviate the fear of dying for many, including me. I'm Art Bell, and this is Coast to Coast AM.
