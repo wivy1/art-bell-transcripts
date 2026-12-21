@@ -410,13 +410,13 @@ Okay. The explosion, 12 billion years out into space. Yes, we were talking about
 Well, this is going to throw everything they thought they knew into the "we're not so sure about everything anymore" category. That's from Michio Kaku earlier today.
 
 [00:36:14] Caller 4 (Steve):  
-Right on. Yeah. Well, Van Flandern, it was kind of prophetic in what he was saying just last week. Not prophetic, but kind of led into this. He was talking about the his I think it was a plasma cosmology about the a local Big Bang within a much larger universe, and does not seem to be what was what we seem to be witnessing.
+Right on. Yeah. Well, Van Flandern, it was kind of prophetic in what he was saying just last week. Not prophetic, but kind of led into this. He was talking about the his I think it was a plasma cosmology about the a local Big Bang within a much larger universe, And doesn't that seem to be what we seem to be witnessing?
 
 [00:36:39] Art Bell:  
 I don't know what we're witnessing. I mean, anybody's guess is as good as another's, including the professors right now, but I'll tell you what my private thoughts are. My private thoughts are that at the edge of our known universe, where there would be nothing else but, you know, this timeless nothing, there is now the beginnings of another universe.
 
 [00:37:07] Caller 4 (Steve):  
-Could not be something.
+Wouldn't that be something?
 
 [00:37:08] Art Bell:  
 That's my guess. I'm you know I'm allowed to guess.
