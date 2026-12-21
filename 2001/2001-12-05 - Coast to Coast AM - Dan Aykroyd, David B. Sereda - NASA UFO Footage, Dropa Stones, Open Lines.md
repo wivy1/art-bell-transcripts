@@ -805,7 +805,7 @@ I know.
 Signed by Steve Allen.
 
 [01:07:25] Dan Aykroyd:  
-And you know that's good because when people ask me about the paranormal and supernatural, I say, well, it's really wonderful and it's entertaining and it's great and it's where inquiry ought to be going. But look at all the things that are happening in legitimate science in terms of genetics and electronics and healing and medicine and astrophysics, quantum physics, you know, particle physics. All of these are where the keys to the supernatural and paranormal are. So if you want to be in that for life, you know, go and be a you know, go and study quantum foam, and that'll give you start to give.
+And you know that's good because when people ask me about the paranormal and supernatural, I say, well, it's really wonderful and it's entertaining and it's great and it's where inquiry ought to be going. But look at all the things that are happening in legitimate science in terms of genetics and electronics and healing and medicine and astrophysics, quantum physics, you know, particle physics. All of these are where the keys to the supernatural and paranormal are. So if you want to be in that for life, you know, go and be a you know, go and study quantum foam, and that'll give you, start to give you...
 
 [01:07:57] Art Bell:  
 There you are. My Snuffed Candle Award is up next to my FCC licenses, my Marconi Award nominations, all the important stuff. It's really important to me. I'm proud of it.
@@ -1095,14 +1095,14 @@ That's right.
 [01:33:41] Dan Aykroyd:  
 Let's go to Vancouver, David, and talk about your friend at the cable station there, and the massive material he gathered over the years, and explain the body of the material that he gathered and his process.
 
-[01:33:58] Art Bell:  
-The audience
+[01:33:58] Dan Aykroyd:  
+Yeah, the audience should understand.
 
 [01:33:59] Dan Aykroyd:  
 And how it was interrupted.
 
 [01:34:00] Art Bell:  
-Audience should understand. There's something called NASA Select. I can receive it here on C-band, and you receive at least certainly in those days, it was not tape delayed. You received live transmissions from the shuttle, and this man apparently was dedicated to recording them. Is that correct, David?
+The audience should understand. There's something called NASA Select. I can receive it here on C-band, and you receive at least certainly in those days, it was not tape delayed. You received live transmissions from the shuttle, and this man apparently was dedicated to recording them. Is that correct, David?
 
 [01:34:18] David B. Sereda:  
 That's correct. We no longer have that availability today because NASA has encrypted their broadcast. But back then, in about 1994, when I had been working with many of the top physicists from the United States and Russia in the field of nuclear fusion, and had access to some of the literally the top physicists in the world. And Martyn Stubbs, the program manager of a cable TV station, through a photographer friend of mine named Michael Boyle, had approached me and said, "Would you do an investigation into this space shuttle phenomena, into what may be UFOs?" And I said, "Yeah. I mean, I myself in 1968 in Berkeley, California, was one of hundreds of witnesses to a daylight UFO sighting. So for me, I knew they existed. So it wasn't an absurd question to me. And I took take a look at the footage and I looked at it. And originally, I thought this would be a very quick investigation that would have some sort of a plausible answer. And what I started to do was Martyn Stubbs, the program manager of the cable TV station, started giving more and more of this footage. He had spent around six or seven years of his life recording live NASA broadcasts and cataloging what appeared to be UFOs, or at least in the truest sense of the word, unidentified flying objects.

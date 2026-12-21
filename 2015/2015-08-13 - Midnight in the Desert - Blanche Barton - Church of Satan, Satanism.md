@@ -364,6 +364,9 @@ Well, there are people that use any number of contexts for their disturbances. T
 [00:46:05] Art Bell:  
 With what you've said, and I've listened to what you've said very carefully, hold tight. We're at this- another break point. It's very difficult for me to distinguish between a fact and fantasy here. Magic is real, but the devil or Satan isn't.
 
+[00:46:22] Art Bell:  
+Well, all right. My guest is Blanche Barton.
+
 [00:46:26] Art Bell:  
 That's Blanche Barton, and she is the former high priestess of the Church of Satan, as well as now the chairmistress of the Council of Nine. She was Anton LaVey's partner in life. I think that's probably a fair way to put it. And of course, you also had a child. Have a child now. Is that correct?
 

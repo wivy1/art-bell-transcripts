@@ -155,7 +155,7 @@ It's just have them type in http colon stroke stroke Millennium with two L's and
 Okay, all right.
 
 [00:13:32] Stan Deyo:  
-And get to that site, and you will see a bunch of buttons. You trying that now?
+And get to that site, and you will see a bunch of buttons. Are you trying that now?
 
 [00:13:36] Art Bell:  
 Ah, no, not yet.
@@ -272,7 +272,7 @@ Well, this on the website there on our website. If people go to it on the front 
 You know what? Somehow Keith has not caught your website yet, and I sort of expected him to. So give it to me slowly again. I'm going to type it in.
 
 [00:27:39] Stan Deyo:  
-Oh, sorry. Okay, it's M-I-L-L-I-U-M for Mary
+Oh, sorry. Okay, it's M-I-L-L-E-N-N-I-U-M for Mary
 
 [00:27:49] Art Bell:  
 Right.

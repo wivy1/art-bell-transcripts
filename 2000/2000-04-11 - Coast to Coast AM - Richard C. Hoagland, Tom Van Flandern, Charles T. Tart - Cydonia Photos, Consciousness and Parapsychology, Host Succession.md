@@ -428,7 +428,13 @@ Well, that's bad luck, but not beyond the pale. One of the snapshots I posted at
 Well, how many malfunctions like that do they have?
 
 [00:23:26] Tom Van Flandern:  
-That was the only one in the set of eight or nine strip images just released. They have had previous malfunctions. For example, in one of the original Cydonia images, there was an interruption partway through it that was recovered from after a small section of the image was lost. So these things do happen. These things do happen. It's just bad luck that it happened on the one that was headed toward at least part of the face on this occasion.
+That was the only one in the set of eight or nine strip images just released. They have had previous malfunctions. For example, in one of the original Cydonia images, there was an interruption partway through it that was recovered from after a small section of the image was lost.
+
+[00:23:46] Art Bell:  
+So these things do happen?
+
+[00:23:47] Tom Van Flandern:  
+These things do happen. It's just bad luck that it happened on the one that was headed toward at least part of the face on this occasion.
 
 [00:23:55] Art Bell:  
 All right, let us address what we do have now. I must admit, when I look at these photographs, particularly the one of the entrance, I see. Oh, I don't know, Tom. I see what Richard's talking about a little bit. It almost looks like ruins within the entrance, but it may not be. I mean, it could just be holes and crags and rocks, and it's hard to tell. But it does look kind of interesting.
