@@ -1442,7 +1442,7 @@ No, I haven't. I don't watch much TV.
 It's about medical students. I mean, you were once a medical student, and it sort of portrays the torture that they go through at everybody's hands, you know, the residents and the whatever. Is that true? Is it like?
 
 [01:37:37] Tess Gerritsen:  
-Is you know what it is. It's there is a tradition a medicine that you have to prove that you're a man. This goes back to the days when there were very few women who were in medicine.
+It is. You know what it is? It's, there is a tradition in medicine that you have to prove that you're a man. This goes back to the days when there were very few women who were in medicine.
 
 [01:37:49] Art Bell:  
 Right.
