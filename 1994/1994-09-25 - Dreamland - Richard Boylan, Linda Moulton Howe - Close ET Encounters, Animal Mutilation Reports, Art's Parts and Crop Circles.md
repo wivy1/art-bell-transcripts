@@ -210,7 +210,7 @@ Well, I've got three reasons. First of all, in 1947, the Army Air Corps Intellig
 Right.
 
 [00:21:36] Richard Boylan:  
-Well, subsequent to that, 47 years later, the Air Force a couple Fridays ago, said that they lied the last 47 years. That wasn't a balloon with a radar target dangling from the bottom of it. It was a balloon with a high-altitude particle sniffer hanging from the bottom of it to detect if the Russians had recently set off nuclear weapons tests. That's right. Two problems with that. Well, three actually.
+Well, subsequent to that, 47 years later, the Air Force a couple Fridays ago, said that they lied the last 47 years, that it wasn't a balloon with a radar target dangling from the bottom of it. It was a balloon with a high-altitude particle sniffer hanging from the bottom of it to detect if the Russians had recently set off nuclear weapons tests. That's right. Two problems with that. Well, three actually.
 
 The first one is that several years ago, Air Force General DuBose went public and said that we, we concocted the, the weather balloon story to cover up the fact that we we had to get that disc and those dead bodies out of there. We need to buy time. We need money. Everybody crawling all over the place, so we put out the weather balloon story.
 
@@ -316,7 +316,7 @@ How do you weed them out?
 [00:34:28] Richard Boylan:  
 Over time, they expose themselves. Some are obvious. You know, I've been at psychological counseling for 23 years, and I can pretty well spot people who are not in, you know, good contact with reality, or seem overly driven with an exotic agenda that doesn't line up with known facts. In a few cases, people can, who, you know, have some other problems going on in their life, can can pass a ET experience on and be somewhat hard to detect for a while because it's hard to tell whether the oddness is coming from other experiences in their life or from their ET experience. But soon enough they trip themselves up because their their accounts don't line up with what we are now getting to be a fairly clear profile of how ET contacts go. They make up just the wrong kinds of little details and elements, and they kind of give themselves away that their stories are of human manufacture and not of actual experience.
 
-Of my research sample, if we may say, I was- last time I took a, a measurement- 89 percent of the folks were psychologically sound, normal, outstanding people. They include people like a Republican political figure, a business person, somebody works for the phone company, a housewife, artist, state workers, and and people from all cross sections of life. Media journalists, former intelligence officers, former military officers.
+Of my research sample, if we may say, I was- last time I took a, a measurement- 89 percent of the folks were psychologically sound, normal, outstanding people. They include people like a Republican political figure, a business person, somebody who works for the phone company, a housewife, artist, state workers, and and people from all cross sections of life. Media journalists, former intelligence officers, former military officers.
 
 [00:36:26] Art Bell:  
 Do you know? I've got I've got to do this. Yeah. The Republican political figure. You can't give us a name, guy.
@@ -409,7 +409,7 @@ And what occurred to him at 33? Anything?
 [00:51:40] Richard Boylan:  
 On his 33rd birthday, nothing happened. But during that, during that year, he began to have dreams of flying through space and reunions with aliens who had visited him when he was eleven. And he got a secret message that he should go - here's where it gets real interesting - go to the mountains, and there would be some answers to his questions. He felt the dream was intriguing, but a little silly to drive around in the mountains waiting for something to happen. So he called his older brother, who he had always been close to, and the older brother told him he had had the same kind of dream, identical dream, the same night. And so, with the same idea that he should go driving in the mountains, that he would know know where to go, and that something important would happen.
 
-So these two brothers, kind of embarrassed to admit to each other that they felt a strong impulse to act on this message. So they got in the car and went up into the northern Sierra foothills in northern California, out of Grass Valley, and looked at some of the national forest roads, dirt roads up there. And every time they came to a turn, they they kind of instinctively knew which which fork they should take. And sometimes it would be one brother, and sometimes the other, if they turn here, but the other one would instantly agree with them, already had that feeling himself.
+So these two brothers, kind of embarrassed to admit to each other that they felt a strong impulse to act on this message. So they got in the car and went up into the northern Sierra foothills in northern California, out of Grass Valley, and looked at some of the national forest roads, dirt roads up there. And every time they came to a turn, they they kind of instinctively knew which which fork they should take. And sometimes it would be one brother, and sometimes another to say, "Turn here," but the other one would instantly agree with them, already had that feeling himself.
 
 They got to a ridge way up in the mountains with a view of the setting sun, and they got out in a clearing and waited a while there while the sun went down. And then there's some rustling in the bushes, and they were surrounded by a dozen deer all looking straight at us. And his brother, who had had some previous ET experience, knew that. He said, "They're here," and he was referring to extraterrestrials. In other words, he didn't think those deer were deer. That's not usual deer behavior for a whole herd to come out and surround a couple humans and stand still and stare at.
 
@@ -1048,7 +1048,7 @@ Hello, Art. This is Bob up in KOMO country, Seattle.
 Hi, Bob.
 
 [01:49:26] Caller 12 (Bob):  
-Hi, I have a question and a com- or a suggestion. First, Have you gotten around to having your parts tested for superconductivity themselves?
+Hi, I have a question and a suggestion. First, Have you gotten around to having your parts tested for superconductivity themselves?
 
 [01:49:36] Art Bell:  
 Well, that's what- Oh, yes, they're working on that now.

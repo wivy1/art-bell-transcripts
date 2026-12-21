@@ -3142,10 +3142,10 @@ Although it'd be interesting to go back and ask what he meant by very high radia
 Well, we've tried.
 
 [02:37:28] Art Bell:  
-Yeah, and-
+Yeah.
 
 [02:37:29] Richard C. Hoagland:  
-I got nothing at the Smithsonian. I got nothing through my Egyptian contacts.
+And I got nothing at the Smithsonian. I got nothing through my Egyptian contacts.
 
 [02:37:33] Art Bell:  
 I understand, but there's something.

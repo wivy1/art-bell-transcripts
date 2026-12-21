@@ -290,7 +290,7 @@ All right, so okay, folks, here we go.
 [00:23:52] Larry Walters (recording):  
 Do you read me, anyone? Ron, the center inspection reads me over.
 
-[00:24:01] Ground crew (recording):  
+[00:24:01] Larry Walters (recording):  
 Right there, I can hear you.
 
 [00:24:04] Larry Walters (recording):  
@@ -446,7 +446,7 @@ You're coming down San Pedro area now, but I can't promise you, but there's so m
 [00:30:30] Larry Walters (recording):  
 What?
 
-[00:30:31] Ground crew (recording):  
+[00:30:31] Carol Van Deusen (recording):  
 How many balloons are there? Forty-four?
 
 [00:30:35] Larry Walters (recording):  
