@@ -1526,9 +1526,12 @@ And you had that clock up above you that clock that you saw at Radio France.
 Yes,
 
 [01:09:04] Caller 13 (Robin):  
-I had to laugh when you said that because I have a app on this tablet that I have that's the same kind of clock, and I too saw it at Radio France. I've never seen it anywhere else except in your studio and this app that I've got. But I was taking the tour. Radio France International.
+I had to laugh when you said that because I have a app on this tablet that I have that's the same kind of clock, and I too saw it at Radio France. I've never seen it anywhere else except in your studio and this app that I've got. But I was taking the tour.
 
-[01:09:23] Art Bell:  
+[01:09:21] Art Bell:  
+Radio France International.
+
+[01:09:23] Caller 13 (Robin):  
 Yes,
 
 [01:09:23] Caller 13 (Robin):  

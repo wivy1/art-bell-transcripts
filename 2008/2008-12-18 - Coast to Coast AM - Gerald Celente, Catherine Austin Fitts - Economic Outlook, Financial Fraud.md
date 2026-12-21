@@ -436,7 +436,7 @@ We have- So does Fox. Fox Financial also is suing.
 Right? So we have trillions of dollars, and the Fed has made it clear. You know, we now have a Fed funds rate at 0%, and we have anecdotal information to suggest that the banks are lending to whoever the powers that be say please lend to. So when it comes to printing money, there's an infinite amount of money ready to cover whatever player who really needs it, who's on the inside. So this guy, so in that construct, remember, the $700 billion bailout is over on the administration side. Over on the central bank side, there appears to be an infinite amount of money to deal with whatever problems want to be kept going. And so, if you look at the amount of money that it would have taken for the Fed to ensure that J.P. Morgan or whoever the Madoff bankers are provide to keep the game going, it's there. So the question is, you know, AIG is being protected, but Lehman and Madoff are being thrown overboard. Why?
 
 [00:57:56] Art Bell:  
-Well, I'm not sure that I put Madoff in the same category, knowing what we know now. As or would I or would you? I guess you would.
+Well, I'm not sure that I'd put Madoff in the same category, knowing what we know now. As or would I or would you? I guess you would.
 
 [00:58:10] Catherine Austin Fitts:  
 Well, if you look at his operation, this was an operation that had significant institutional support. It had to have had tremendous institutional support for many years.
