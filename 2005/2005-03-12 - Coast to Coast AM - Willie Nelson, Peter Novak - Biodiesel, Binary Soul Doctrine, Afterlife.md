@@ -2032,7 +2032,7 @@ Yes, sir. This is Charles listening in on WABC in New York City.
 Of course.
 
 [02:40:46] Caller 18 (Charles):  
-And Mr. Bell, your show is a beacon in the night to me and millions of others. Thank you.
+And Mr. Bell, your show is a beacon of the night to me and millions of others. Thank you.
 
 [02:40:50] Art Bell:  
 Thank you.
@@ -2059,7 +2059,7 @@ All right. Now the answer.
 The one question. Well, the one answer is that the division between the conscious and the unconscious, the division between the soul and the spirit, it's never complete. It's never absolute. It's experiential rather than absolute. The division between the conscious and the unconscious is leaky. There's always a certain amount of leakage that occurs. You know, you hear about this with Freudian slips and all kinds of things. You cannot completely keep the unconscious down. That would be one part. The other part would be that I believe that we actually only have one soul and one spirit. However, each lifetime, it's only a portion of that soul that we use for each individual life that we use and we record all of our memories onto that one little portion. So, at the end of that life, that portion is separated away, and we get a new portion of the soul that becomes the soul for the following life.
 
 [02:42:24] Caller 18 (Charles):  
-So, you're saying that, in other words, we come back with a primarily a conscious mind, but there is some remnant of uncon- It's a big conscious, but a little unconscious.
+So, you're saying that, in other words, we come back with a primarily a conscious mind, but there is some remnant of unconscious. It's a big conscious, but a little unconscious.
 
 [02:42:33] Peter Novak:  
 Right. There is some minor connection, and it is really our purpose in life. I believe to increase that connection to reunify,
