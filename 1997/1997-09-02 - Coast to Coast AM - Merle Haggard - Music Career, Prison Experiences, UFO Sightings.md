@@ -1811,10 +1811,10 @@ Oh yes, I am.
 And I believe that the book is spiritually inspired, I'm also not sure as to whether or not there might be some demonic interference there also.
 
 [02:40:46] Caller 7:  
-Yes, yes. There's many authors I think that should be noted. What I'm saying is I think there's a lot of truth in it,
+Yes, yes. There's many authors I think that should be noted.
 
 [02:40:52] Merle Haggard:  
-And I think that it would be a perfect way for the lower power to try to confuse us on the issue as to whether who messed up on the family tree.
+What I'm saying is I think there's a lot of truth in it, and I think that it would be a perfect way for the lower power to try to confuse us on the issue as to whether who messed up on the family tree.
 
 [02:41:04] Caller 7:  
 Sure. Yes, I know the part you're alluding to. What do you think in particular about the last fourth of the book? It's the part I like best, and it's the life and teachings of Jesus, where the missing years of his life. That's it.

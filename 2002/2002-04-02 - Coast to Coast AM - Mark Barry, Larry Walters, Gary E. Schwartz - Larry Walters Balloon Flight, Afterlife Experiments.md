@@ -1199,10 +1199,10 @@ What?
 Ultimately he did.
 
 [01:15:55] Gary E. Schwartz:  
-Did you know what happened was he insisted that he talk to me and he grilled me for two to three hours. Well-
+Did you know what happened was he insisted that he talk to me and he grilled me for two to three hours.
 
 [01:16:02] Art Bell:  
-I don't blame him.
+Well, I don't blame him.
 
 [01:16:03] Gary E. Schwartz:  
 I don't blame him either.
