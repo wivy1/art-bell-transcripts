@@ -1696,7 +1696,10 @@ Yeah, I think we've got to start demanding that the biologists be given an equal
 Well, I'll tell you something very interesting that I discovered in the course of this work. They have an oceanographer working on staff. Think about that.
 
 [02:39:53] Art Bell:  
-I am. I am an oceanographer. Uh huh. I wonder what that oceanographer has been telling them. I would love to know.
+I am. I am an oceanographer. Uh huh. I wonder what that oceanographer has been telling them.
+
+[02:39:53] Charles Shults III:  
+I would love to know.
 
 [02:40:02] Caller 14:  
 With more biologists on staff, I think there'd be far more interest, and I think the public would respond to that as well.
@@ -1966,7 +1969,13 @@ I knew it,
 But you know, you have to maintain some discretion.
 
 [02:51:00] Art Bell:  
-What a place to leave somebody like me! I'm truly sorry about that. Right, it has been a pleasure having you here, it really has, and we're going to do it again.
+What a place to leave somebody like me!
+
+[02:51:00] Charles Shults III:  
+I'm truly sorry about that.
+
+[02:51:00] Art Bell:  
+Right, it has been a pleasure having you here, it really has, and we're going to do it again.
 
 [02:51:13] Charles Shults III:  
 Absolutely, my friend.
