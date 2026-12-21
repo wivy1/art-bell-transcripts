@@ -1380,7 +1380,7 @@ Really?
 There'll be no deaths. There'll be some structural damage and nothing too dramatic as far as damage, but some things will be uncovered that'll be that'll answer some questions to our questions. I mean, to answer to our questions.
 
 [01:02:29] Art Bell:  
-Well, you don't mean to imply that some things at the Smithsonian that we don't all know about.
+Well, you don't mean to imply that something's at the Smithsonian that we don't all know about.
 
 [01:02:34] Caller 24 (Joseph):  
 Yeah.
