@@ -443,7 +443,7 @@ It was mid November. I don't know the exact date. Don't remember the exact date.
 But on the left is this crop glyph, almost duplicating it with a much bigger head.
 
 [00:21:33] Richard C. Hoagland:  
-So what I am saying, back to the connection, is that this is a message about us. It's always been about us, everybody. This is not about aliens. It's about us. The hidden history of humankind, and somehow we're a lot more interesting than we have given ourselves credit for being. And somebody is now trying to point it out. Now, there are other levels of this message that are pretty intriguing. On the Arecibo message yard, on the right.
+So what I am saying, back to the connection, is that this is a message about us. It's always been about us, everybody. This is not about aliens. It's about us. The hidden history of humankind, and somehow we're a lot more interesting than we have given ourselves credit for being. And somebody is now trying to point it out. Now, there are other levels of this message that are pretty intriguing. On the Arecibo message, Art, on the right.
 
 [00:21:58] Art Bell:  
 Yes.
@@ -920,7 +920,7 @@ Yes, I understand that. And what I suppose caused me to enter a crusade, a lifel
 For example, a small child who kills. We have many of them in America, and has absolutely no regrets. Simply will recite what was done with actually some glee, and rather blank eyes.
 
 [01:00:56] Sean Manchester:  
-Yes, absolutely. That is a sort of an abstract conception. It isn't genuine evil. It's simply the lack of good. It's the lack of a moral code. But evil, in reality, is gloomy, monotonous, barren, and boring. And when one faces that sort of absence of good, it's deeply depressing. But there is something beyond that which is more linked with the devil. And I even quote a late pope from the early seventies from a speech he delivered in 1972, where he said, "Evil is not merely a lack of something, but an effective agent, a living spiritual being, perverted and perverting, a terrible reality, mysterious and frightening." And I'm afraid I would have to agree with that analysis and definition of what is in effect supernatural evil. That would, I the world of demons? Few can deny there are unseen forces, influences at work. It's how we define them that makes it interesting.
+Yes, absolutely. That is a sort of an abstract conception. It isn't genuine evil. It's simply the lack of good. It's the lack of a moral code. But evil, in reality, is gloomy, monotonous, barren, and boring. And when one faces that sort of absence of good, it's deeply depressing. But there is something beyond that which is more linked with the devil. And I even quote a late pope from the early seventies from a speech he delivered in 1972, where he said, "Evil is not merely a lack of something, but an effective agent, a living spiritual being, perverted and perverting, a terrible reality, mysterious and frightening." And I'm afraid I would have to agree with that analysis and definition of what is in effect supernatural evil. That would, I suppose, encompass the world of demons. Few can deny there are unseen forces, influences at work. It's how we define them that makes it interesting.
 
 [01:02:29] Art Bell:  
 Richard, you have done exorcisms. Could I talk you into describing for me what an exorcism is like when it's done? What is an exorcism like?

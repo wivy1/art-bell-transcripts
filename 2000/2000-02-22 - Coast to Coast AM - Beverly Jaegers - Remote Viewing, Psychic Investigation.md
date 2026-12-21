@@ -88,7 +88,7 @@ Yes, you do. You you know you should know about these things. So tell me, what i
 Either that, or they don't tell the right age.
 
 [00:06:06] Beverly Jaegers:  
-Isn't that you were? I was conditioned by the '60s. Don't talk to anybody over thirty. Yeah,
+It isn't that. I was conditioned by the '60s. Don't talk to anybody over thirty. Yeah,
 
 [00:06:11] Art Bell:  
 I remember that.
@@ -292,7 +292,7 @@ Alive.
 So, in other words, you could probably see them die too. So, you could tell a paleontologist where to dig.
 
 [00:15:11] Beverly Jaegers:  
-Ah yes, yes, we have. We've been involved in it with several groups of scientists, and are doing it now. As a matter of fact.
+Ah yes, yes, we have. We've been involved in that with several groups of scientists, and are doing it now. As a matter of fact.
 
 [00:15:19] Art Bell:  
 Really.
@@ -991,7 +991,7 @@ But we don't talk about our case we're working on.
 I understand. Yes. They
 
 [00:56:09] Beverly Jaegers:  
-Have to know that. If when the case is over, yeah, If somebody wants to write it out, then the then they'll come and ask us whether we were involved in this case.
+Have to know that. If when the case is over, yeah, If somebody wants to let it out, then they'll come and ask us whether we were involved in this case.
 
 [00:56:21] Art Bell:  
 Does the police generally, rarely, at the end of a case when it's successfully solved, credit the sensitive? Ah, Beverly, hold on. We'll get right back to you. Bottom of the hour coming up, real quick. I'm Art Bell. This is Coast to Coast AM. PSI ability. Being a sensitive, you all have it to one degree or another. Do you want more?

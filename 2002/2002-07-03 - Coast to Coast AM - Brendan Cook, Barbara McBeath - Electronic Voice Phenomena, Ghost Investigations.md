@@ -704,7 +704,7 @@ It was great. But in this clip, you'll hear Barbara say, "Come and see Brendan i
 A perfect circle. I wonder. Okay. Well, let's let's listen. Here it is, folks.
 
 [00:56:57] Barbara McBeath (recording):  
-Come and see Brendan if it if it makes a
+Come and see, Brendan, if it makes a difference with the answer.
 
 [00:57:14] Art Bell:  
 Yeah, you know, I hear it. Perfect circle. I heard it right at the end. One more time. Listen very carefully, everybody. Somehow my brain didn't hear it until the very last play. It's replayed three times. The the EVP itself, in this case, obviously a child's voice, is replayed three times after the original sentence and response. So listen very very carefully. It does say a perfect circle, I think.
