@@ -2137,7 +2137,7 @@ We also know that they were shipping bodies off to medical schools to use as cad
 Yeah. Yeah. Yeah.
 
 [02:17:11] Art Bell:  
-Oh, that's awful! Oh, God, that's awful. You go into, you know, I'm kind of surprised, frankly, that when you go into a lot of these facilities, you know, prisons and the other places, you get morticians' homes, I know that sort of thing, museums. I'm frankly surprised that you're able to get permission. I mean, wouldn't a lot of people consider this to be pretty negative publicity?
+Oh, that's awful! Oh, God, that's awful. You go into, you know, I'm kind of surprised, frankly, that when you go into a lot of these facilities, you know, prisons and the other places, you get morticians' homes, I know that sort of thing, mausoleums. I'm frankly surprised that you're able to get permission. I mean, wouldn't a lot of people consider this to be pretty negative publicity?
 
 [02:17:39] Brendan Cook:  
 Yeah, you'd be surprised how many people actually say, "Yeah, you can come in," because we do acknowledge something's happening here, but they don't want the name of the location mentioned. As far as the Rawlins Prison and Deer Lodge Prison, it is well known around the towns, both Rawlins and Deer Lodge, that these places are haunted, so they really don't have anything to hide. But you know, we'll go to hotels, and the hotel won't want the name mentioned.
