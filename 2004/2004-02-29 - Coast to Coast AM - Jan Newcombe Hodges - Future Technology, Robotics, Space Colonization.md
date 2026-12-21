@@ -1176,7 +1176,10 @@ One one particle at a time. Each particle has its own resonant frequency, its ow
 Right.
 
 [01:11:34] Jan Newcombe Hodges:  
-What you are then doing is transporting that data, no different than transporting a GIF or a JPEG over the internet. It goes into the receiver unit, and with the duplicate generator, then recreates that image, that material. All right.
+What you are then doing is transporting that data, no different than transporting a GIF or a JPEG over the internet. It goes into the receiver unit, and with the duplicate generator, then recreates that image, that material.
+
+[01:11:51] Art Bell:  
+All right?
 
 [01:11:53] Art Bell:  
 Okay. I think. I in other words, I understand the concept of scanning something.
@@ -1574,10 +1577,10 @@ You're going to get too technical.
 No, this is going to be an easy one.
 
 [01:30:55] Art Bell:  
-Okay. Okay.
+Okay.
 
 [01:30:57] Jan Newcombe Hodges:  
-Imagine you're standing in a room and your back is against one wall, and you have a hat on. You begin to walk across the room. Every step you take, your belly gets a little bit bigger, and your back is still touching the wall at every step. All right.
+Okay. Imagine you're standing in a room and your back is against one wall, and you have a hat on. You begin to walk across the room. Every step you take, your belly gets a little bit bigger, and your back is still touching the wall at every step. All right.
 
 [01:31:14] Art Bell:  
 Okay.
