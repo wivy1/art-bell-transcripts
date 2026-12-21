@@ -829,7 +829,7 @@ You were totally somewhere else, but you had your foot in the door of reality. S
 I was still kind of in my body. I was in a coma for about a month or a month and a half. So, while I was in the hospital, my mom said that, and she was there with me the whole time, day and night.
 
 [01:38:12] Art Bell:  
-Okay, then let me ask you this, and wanted to ask this of somebody who's been in a coma for a long time. If you're in coma for a month, I'm sure your mom was there and talking to you. Doctors today even advise that talking to people in comas may be a good idea because sometimes they do hear it. Do you remember anything at all?
+Okay, then let me ask you this, and I've always wanted to ask this of somebody who's been in a coma for a long time. If you're in coma for a month, I'm sure your mom was there and talking to you. Doctors today even advise that talking to people in comas may be a good idea because sometimes they do hear it. Do you remember anything at all?
 
 [01:38:31] Caller 10:  
 Well, it is a good idea to talk to people because you need to stimulate their senses, their hearing, and touch them and stuff, just to help keep them there.
@@ -1180,7 +1180,7 @@ Right, I know the feeling. They walk all over us.
 Yeah,
 
 [02:08:06] Art Bell:  
-The claws were made for walking. Oh, good God!
+Those paws were made for walking. Oh, good God!
 
 [02:08:09] Caller 13:  
 And if you've got a waterbed, all the better.
@@ -1216,7 +1216,7 @@ Now, and you live alone, huh?
 Yeah.
 
 [02:09:13] Art Bell:  
-Yeah. Well, if you were a man, you'd have big dahonies. I don't know what you need for a woman to stay in a house alone like that, but how are you managing? Are you going to stick it out?
+Yeah. Well, if you were a man, you'd have big cojones. I don't know what you need for a woman to stay in a house alone like that, but how are you managing? Are you going to stick it out?
 
 [02:09:22] Caller 13:  
 Yeah. Well, you know, Art. Since I was young, I've had paranormal manifestations in my life, so I guess it's something that to me seems fairly normal. And believe it or not, one of the things that helps me deal with it a little bit better is your program.
