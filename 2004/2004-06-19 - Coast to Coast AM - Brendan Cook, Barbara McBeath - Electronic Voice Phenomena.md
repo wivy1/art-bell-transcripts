@@ -1749,7 +1749,7 @@ Uh-huh.
 And Barbara says, "In what?" And then I point to it and say, "In there." And then you're going to hear a man's voice again and say, "Hey, get out."
 
 [02:05:48] Art Bell:  
-Hey, get out.
+Hey, get out?
 
 [02:05:50] Barbara McBeath:  
 Yes.
