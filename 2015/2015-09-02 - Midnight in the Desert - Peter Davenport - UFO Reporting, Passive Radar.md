@@ -428,7 +428,7 @@ And the journalists were, I'm told, furious at him.
 Well, they weren't the only ones.
 
 [00:59:14] Peter Davenport:  
-Yeah, boy, I was seeing red for days after that. Here we had the most dramatic case that any one of us knew about, and by June 20th, after the March 13th event, we knew pretty well that something of tremendous consequence
+Yeah, boy, I was seeing red for days after that. Here we had the most dramatic case that any one of us knew about, and by June 20th, after the March 13th event, we knew pretty well that something of tremendous consequence happened.
 
 [00:59:31] Art Bell:  
 That happened. Yes, I agree with you, and I what accounts for the press silence for so long, and then as a switch was thrown, all of them, all of the big networks, all of the magazines, suddenly went, oh my God, this was gigantic, and there was such a delay, and then suddenly we had all this coverage.

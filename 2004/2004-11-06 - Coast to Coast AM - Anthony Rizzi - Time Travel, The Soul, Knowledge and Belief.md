@@ -1091,7 +1091,7 @@ They're right there, and as opposed to physical things, if I try to put a baseba
 Yes.
 
 [01:35:39] Anthony Rizzi:  
-And that's what you mean by material. That's the very definition of material. If you analyze it deeply, that you find out that the very thing that distinguishes material things is they have parts outside of each other.
+And that's what you mean by material. That's the very definition of material. If you analyze it deeply, you'll find out that the very thing that distinguishes material things is they have parts outside of each other.
 
 [01:35:50] Art Bell:  
 Right.
