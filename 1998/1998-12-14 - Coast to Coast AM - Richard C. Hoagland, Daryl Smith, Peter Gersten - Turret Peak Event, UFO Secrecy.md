@@ -1235,10 +1235,10 @@ Well, it is. As a matter of fact, you mentioned the alien autopsy. Are you aware
 So much for integrity. I guess it's almost like impeaching your own witness on trial. Put the witness on the stand. You cross-examine him and prove that he lied.
 
 [01:15:07] Art Bell:  
-Yeah, yeah, yeah.
+Yeah, yeah, yeah. You know, it's ridiculous.
 
-[01:15:07] Peter Gersten:  
-You know, it's ridiculous. Nonsense. It's all part of a pattern to program us to believe in certain things. You know, and you know, it's like telling somebody a witness says something in court during the trial that was improper. So the judge instructs the jury to strike first. Instructs the stenographer to strike it from the record. Then tells which he can do, no problem. Then tells the jury to strike it from their memory. So basically, the jury's never going to forget what. Matter of fact, it almost highlights. You know, by the instruction, highlights the irregularity. So when they get into the jury room, that's first thing they talk about. Same thing with these hoaxes.
+[01:15:09] Peter Gersten:  
+Nonsense. It's all part of a pattern to program us to believe in certain things. You know, and you know, it's like telling somebody a witness says something in court during the trial that was improper. So the judge instructs the jury to strike first. Instructs the stenographer to strike it from the record. Then tells which he can do, no problem. Then tells the jury to strike it from their memory. So basically, the jury's never going to forget what. Matter of fact, it almost highlights. You know, by the instruction, highlights the irregularity. So when they get into the jury room, that's first thing they talk about. Same thing with these hoaxes.
 
 [01:15:46] Art Bell:  
 And so, attorneys like you know very well to go ahead and say things

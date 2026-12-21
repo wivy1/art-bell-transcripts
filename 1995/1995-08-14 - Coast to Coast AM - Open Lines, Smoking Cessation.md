@@ -1376,13 +1376,13 @@ Yeah. It seems to me that that's a pretty broad statement or a pretty broad defi
 Well, it would include coffee.
 
 [01:24:19] Caller 21:  
-Yeah, it would. And I was- what I was thinking is, it would include things like supplements and vitamins and things.
+Yeah, it would. And what I was thinking is, it would include things like supplements and vitamins and things.
 
 [01:24:27] Art Bell:  
 Sugar.
 
 [01:24:28] Caller 21:  
-Yeah. It would include a whole whole range of things. And really, if- if they wanted to, you know, start regulating like crazy, they could- they could give them their open door right there.
+Yeah. It would include a whole whole range of things. And really, if- if they wanted to, you know, start regulating like crazy, that could give them their open door right there.
 
 [01:24:40] Art Bell:  
 That's it. I think you've got it. Thank you very much for the call, sir. It would depend on the definition of food. He accepted that, but that's all.
@@ -2147,7 +2147,7 @@ So that's kind of how I relate to punishment. On the Shannon Faulkner thing, I b
 But on the other hand, dead is dead.
 
 [02:00:37] Caller 32 (Brett):  
-Well, depends on your belief system. A lot of people believe in a higher power, so we're just punishing someone to go on to be judged for what they did for their whole life.
+Well, it depends on your belief system. A lot of people believe in a higher power, so we're just punishing someone to go on to be judged for what they did for their whole life.
 
 [02:00:45] Art Bell:  
 Well, would you imagine his judgment to be any different? Should he have killed himself, or or you know gone in the chair or whatever?
@@ -2352,7 +2352,7 @@ Economics is the first way.
 I agree, but it's a long way away.
 
 [02:12:17] Caller 34 (Patriot Mark):  
-Well, yeah, but there is a- I believe there's a critical mass building, and I think if you look at the internationalism through the UN and the different organizations from 1945 to today, you see almost a parallel between that and on the gradual erosion of our institutions and respect for them. And you know, our Constitution is- I don't think people really appreciate how many thousands of years that it took the greatest minds that could come up with a document that could symbolize individual liberty, and realize that that came from a creator and not from a man-made instrument.
+Well, yeah, but I believe there's a critical mass building, and I think if you look at the internationalism through the UN and the different organizations from 1945 to today, you see almost a parallel between that and on the gradual erosion of our institutions and respect for them. And you know, our Constitution is- I don't think people really appreciate how many thousands of years that it took the greatest minds that could come up with a document that could symbolize individual liberty, and realize that that came from a creator and not from a man-made instrument.
 
 [02:12:56] Art Bell:  
 Well, the best way to realize that is travel.
@@ -2805,7 +2805,7 @@ All right, good. Because I've got a fax here that will interest you from Tacoma,
 Ah.
 
 [02:31:01] Art Bell:  
-Good morning, everybody, and welcome back. Oh no! Somehow my little my new little cat Shadow has managed to sneak in here during my break. Great. Come here, Shadow. Come on, cats. Big one's angry at me. The little one, the little one just loves me to death, and the big one used to be the buddy of my life, and now not. Yep, here we go. West of the Rockies, you're back on the air. Thank you for waiting.
+Good morning, everybody, and welcome back. Oh no! Somehow my new little cat Shadow has managed to sneak in here during my break. Great. Come here, Shadow. Come on, cats. Big one's angry at me. The little one, the little one just loves me to death, and the big one used to be the buddy of my life, and now not. Yep, here we go. West of the Rockies, you're back on the air. Thank you for waiting.
 
 [02:31:39] Caller 40 (Bill):  
 You're welcome.

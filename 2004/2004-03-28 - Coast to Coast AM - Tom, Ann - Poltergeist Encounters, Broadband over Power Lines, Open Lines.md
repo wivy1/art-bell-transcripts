@@ -1084,8 +1084,11 @@ Yeah, just real clear as a bell, and then and you look around and you look out t
 [01:11:27] Art Bell:  
 And that happened to both of you?
 
-[01:11:28] Caller 5:  
-Very bizarre. All right. Anyway, it gets weirder than that.
+[01:11:28] Art Bell:  
+Very bizarre. All right.
+
+[01:11:29] Caller 5:  
+Anyway, it gets weirder than that.
 
 [01:11:31] Art Bell:  
 Okay, go.
