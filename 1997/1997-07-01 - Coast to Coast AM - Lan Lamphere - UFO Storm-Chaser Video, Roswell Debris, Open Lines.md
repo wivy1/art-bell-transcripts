@@ -476,7 +476,7 @@ I'll ask Bugs.
 Okay, but how would we communicate with them?
 
 [00:27:44] Art Bell:  
-I
+I, with Mike Tyson, I don't know.
 
 [00:27:48] Caller 6:  
 Listen, what if extraterrestrials are that big?

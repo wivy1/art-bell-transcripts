@@ -1020,7 +1020,7 @@ And I didn't say anything, but needless to say, it was a very, very strange feel
 Seth, straight out, how much of a chance is there that if SETI continues and computer power continues to increase, as we discussed a little while ago, how much of a chance is there that we will hear a signal, and when might that happen?
 
 [01:33:40] Seth Shostak:  
-Well, of course, nobody really knows the answer to that because to know the answer to that, you need to know how many civilizations are out there, and of course, that's what you're trying to find out. So it's one of those sort of circular kinds of things where you don't know the answer because to know the answer, you need to know the answer. That makes sense.
+Well, of course, nobody really knows the answer to that because to know the answer to that, you need to know how many civilizations are out there, and of course, that's what you're trying to find out. So it's one of those sort of circular kinds of things where you don't know the answer because to know the answer, you need to know the answer, if that makes any sense.
 
 [01:33:58] Art Bell:  
 No, it does.
