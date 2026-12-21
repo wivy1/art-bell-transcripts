@@ -304,8 +304,11 @@ Yeah.
 [00:32:03] Art Bell:  
 I might have used it for him. Ah, what the hell? It's me. What do you want? As so on. What do you want? What the hell are you taking my
 
+[00:32:20] Caller 4 (Red):  
+Well, I was thinking about the Hopi elders.
+
 [00:32:33] Caller 4 (Red):  
-Were pretty benevolent people, but you know. It tastes good though. I was thinking maybe not all the Hopi people could be bad. If Hopis were criminals and they went to jail, would they be put in the Hopi pokey? I hope I can get some. I hope I can get some more to eat tonight. Goodbye.
+The Hopi elders were pretty benevolent people, but you know. It tastes good though. I was thinking maybe not all the Hopi people could be bad. If Hopis were criminals and they went to jail, would they be put in the Hopi pokey? I hope I can get some. I hope I can get some more to eat tonight. Goodbye.
 
 [00:32:52] Art Bell:  
 Wildcard line, you're on the air. Hello.
