@@ -755,7 +755,7 @@ All right, so number two. Now, Brendan, this was the Boston funeral home that we
 Yeah.
 
 [01:07:05] Jimmy Chunga:  
-And you're going to hear Brendan's voice. You're going to hear him, and Brendan's going to say, "Can you guys tell me what you like to do, where you are, something to that effect?" He says, "Can you guys tell me what you like to do, where you are?" asks a question, and again, you're going to go back to the child EVP, which you know stops my heart every time we capture one of these. The child says, "I need you. You need to hide me." Now nobody heard this at the time, obviously. And
+And you're going to hear Brendan's voice. You're going to hear him, and Brendan's going to say, "Can you guys tell me what you like to do where you are?" Something to that effect. He says, "Can you guys tell me what you like to do, where you are?" asks a question, and again, you're going to go back to the child EVP, which you know stops my heart every time we capture one of these. The child says, "I need you. You need to hide me." Now nobody heard this at the time, obviously. And
 
 [01:07:37] Brendan Cook:  
 Again, this is a funeral home, like in the middle of the night. There's no kids.
@@ -940,7 +940,13 @@ Man, that's really clear. That's too clear.
 It's - I want to say wrong. And like Jimmy brought up earlier, it's one of those things where we did this to get answers, and we've
 
 [01:17:55] Art Bell:  
-Oh no, I understand. I understand. I just don't know what answers we're getting, and I don't know if I like them. Yeah. First of all, by number, I don't think that many children die compared to adults to justify the percentage of child EVPs you get. What do you think?
+Oh no, I understand. I understand.
+
+[01:17:59] Brendan Cook:  
+I just don't know what answers we're getting, and I don't know if I like them.
+
+[01:18:05] Art Bell:  
+Yeah. First of all, by number, I don't think that many children die compared to adults to justify the percentage of child EVPs you get. What do you think?
 
 [01:18:19] Brendan Cook:  
 And that's the thing.
