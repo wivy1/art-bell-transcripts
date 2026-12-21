@@ -2808,10 +2808,10 @@ Us truck drivers want to thank you for keeping us alive and awake at night to th
 Oh, there are. There are. There are many children. In fact, right at the when you go down into the basement on the first landing, there is a wall that's. There's nothing there but children.
 
 [02:32:52] Caller 19 (Rob):  
-Oh, that's scary. What's up with the water too? We never used to hear water. Yeah, I know.
+Oh, that's scary. What's up with the water too? We never used to hear water. Yeah.
 
 [02:32:57] Barbara McBeath:  
-That's what's so unusual about that one because the building has no water source.
+I know. That's what's so unusual about that one because the building has no water source.
 
 [02:33:03] Caller 19 (Rob):  
 I just wanted to tell Art thanks. You two are in the top ten. You and Evelyn is two of my top ten. Thank you. You made my whole world tonight.
@@ -2838,7 +2838,13 @@ Huh?
 As much as possible. Yes, we do.
 
 [02:33:40] Caller 20 (Gay):  
-Do you? Have you ever written a book or anything that tells the behind the scenes stuff. No, that would be so interesting.
+Do you? Have you ever written a book or anything that tells the behind the scenes stuff?
+
+[02:33:45] Barbara McBeath:  
+No.
+
+[02:33:46] Caller 20 (Gay):  
+That would be so interesting.
 
 [02:33:48] Art Bell:  
 Well, I haven't done that because you know that it would compromise them in the sense that they would then be in a position of making money. Right, and I'm sure it's very very tempting to want to do that. But the fact that they don't make any money, they don't sell books, they don't sell anything for that matter that I'm aware of.

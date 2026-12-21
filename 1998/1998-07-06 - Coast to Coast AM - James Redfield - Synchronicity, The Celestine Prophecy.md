@@ -458,7 +458,13 @@ Oh, I know.
 And so the awareness is rising, and they have to because more and more young scientists are coming on board now. The Carl Sagans are gone, and the young scientists see the light and they say, "Hey, there's something to it. Let's work together." But again, everything is government sponsored, so they have to wait till the cue comes till somebody snaps a finger.
 
 [00:35:10] Art Bell:  
-Well, something happened, Fritz, and I'm glad to see it. It's a good thing. Thank you. Take care, my friend. And with regard to a lot of shows popping up like mine, yes, I know, and that's fine in one way, and in the sense that imitation is the sincerest. You know how that goes, right? But I'm a little bit worried from another point of view. As you know, Rush Limbaugh had great and is having great success with the style of talk radio he does. And the moment that worked, everybody out there decided, God, let's copy. You got to be. You want to be successful? Let's be like Rush Limbaugh. Let's see if we can be like Rush. And so we had a million Rush wannabes out there. We had shows like After Rush, and it was Rush, Rush, Rush, Rush, and Rush is great at what he does. But a lot of people who try to copy him are not. And I want talk radio to be a very diverse thing. And of course, I'm very thankful for the success I am having. But I would hope that people would not assume it's the only road to success in talk radio. And that people, I was talking to a New York Post reporter about this earlier in the day. I sincerely hope that talk radio kind of gets its act together, and remains innovative, because formats that are not innovative eventually die. And so, don't copy somebody. If you're out there and you're a potential talk host, and you're going to get into the business, come in with something of your own. Be original. That's your best chance to be successful. If you want to copy me, go ahead. All right. Coming up after the top of the hour, James Redfield, who wrote the Celestine Prophecy. It should be a very interesting hour. I'm Art Bell, and this is Coast to Coast AM.
+Well, something happened, Fritz, and I'm glad to see it. It's a good thing.
+
+[00:35:14] Caller 8 (Fritz):  
+Take care.
+
+[00:35:15] Art Bell:  
+Take care, my friend. And with regard to a lot of shows popping up like mine, yes, I know, and that's fine in one way, and in the sense that imitation is the sincerest. You know how that goes, right? But I'm a little bit worried from another point of view. As you know, Rush Limbaugh had great and is having great success with the style of talk radio he does. And the moment that worked, everybody out there decided, God, let's copy. You got to be. You want to be successful? Let's be like Rush Limbaugh. Let's see if we can be like Rush. And so we had a million Rush wannabes out there. We had shows like After Rush, and it was Rush, Rush, Rush, Rush, and Rush is great at what he does. But a lot of people who try to copy him are not. And I want talk radio to be a very diverse thing. And of course, I'm very thankful for the success I am having. But I would hope that people would not assume it's the only road to success in talk radio. And that people, I was talking to a New York Post reporter about this earlier in the day. I sincerely hope that talk radio kind of gets its act together, and remains innovative, because formats that are not innovative eventually die. And so, don't copy somebody. If you're out there and you're a potential talk host, and you're going to get into the business, come in with something of your own. Be original. That's your best chance to be successful. If you want to copy me, go ahead. All right. Coming up after the top of the hour, James Redfield, who wrote the Celestine Prophecy. It should be a very interesting hour. I'm Art Bell, and this is Coast to Coast AM.
 
 [00:37:29] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye on the Wildcard Line at area code 702-727-1295. That's area code 702-727-1295. This is Coast to Coast AM with Art Bell.
@@ -499,11 +505,8 @@ That something could be done. That they that
 [00:41:55] James Redfield:  
 Something could be done, and I think that's certainly my belief, and one of the things that I'm interested, I think, in getting out there equally with the prophecies, and that is that what I think now is that we do have a framework of understanding for what it is that we have to do in terms of re-entering the sacred, turning it around, repenting, that sort of thing.
 
-[00:42:24] Art Bell:  
-All right,
-
 [00:42:24] James Redfield:  
-We have a framework for that. I think we now know where we have to go.
+I think we have a framework for that. I think we now know where we have to go.
 
 [00:42:28] Art Bell:  
 I do too. But on a slightly more pessimistic note, if I look at whether, while I do see a large, relatively large percentage-wise move toward the spiritual, I see a larger percentage, I'm afraid, going in the exact opposite direction. Would that be your view?
@@ -1973,7 +1976,7 @@ Doctor Michio Kaku.
 Michio Kaku. Okay.
 
 [02:38:47] Art Bell:  
-Okay. That'd be it. So when you find that, you have struck gold. Call toll free 1-800-618-8255. Oh, Mike, you just committed the sin. That's it. Not allowed to give last names on the air.
+Okay. That'd be it. So when you find that, you have struck gold. Call toll free 1-800-618-8255. Oh, Mike, you just committed the sin. We're not allowed to give last names on the air.
 
 [02:39:02] Caller 22 (Mike):  
 Okay.
