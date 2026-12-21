@@ -3436,10 +3436,10 @@ Yeah.
 Or or do you think it might be it might be more hormonal?
 
 [02:33:32] Caller 51:  
-Well, I just I just think that we had some kind of click there. Yeah, I
+Well, I just I just think that we had some kind of click there.
 
 [02:33:37] Art Bell:  
-Know, but it wasn't a hormonal click or a soul click. That's an important statement.
+Yeah, I know, but was it a hormonal click or a soul click? That's an important statement.
 
 [02:33:42] Caller 51:  
 Well, it was like I've been. I haven't been with a woman for quite a while.

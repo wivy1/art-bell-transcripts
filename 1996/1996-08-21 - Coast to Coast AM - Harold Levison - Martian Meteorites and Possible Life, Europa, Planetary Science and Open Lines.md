@@ -778,7 +778,7 @@ Yes, and I must admit I don't know off the top of my head the escape velocity fr
 All right. He then wants to know how much volume or mass would make it through our atmosphere at those speeds, whatever it would be, escape velocity from Mars, and then impact on Earth. In other words, how much mass would likely make it through to crash into Antarctica?
 
 [01:11:49] Harold Levison:  
-The, I, you know, I don't really. It's the answer to that question is a function of how big the rock originally was. All right, and I really don't know the answer to that for this particular meteorite. It could be that most of it survived. Little things like the things that cause meteors are very small. They can be as small as a dust grain or something about the size of your thumbnail, and they don't make it through the atmosphere at all. So it depends on really how big the initial object was.
+The answer to that question is a function of how big the rock originally was. All right, and I really don't know the answer to that for this particular meteorite. It could be that most of it survived. Little things like the things that cause meteors are very small. They can be as small as a dust grain or something about the size of your thumbnail, and they don't make it through the atmosphere at all. So it depends on really how big the initial object was.
 
 [01:12:21] Art Bell:  
 Would an object have, in effect, left Mars as a rock, or would it have left more or less in liquid form?

@@ -3007,7 +3007,7 @@ Yes.
 Oh my God. Hey, I got to get on the level with you. I don't believe you're a gullible person, are you?
 
 [03:14:46] Art Bell:  
-No, I don't know. I don't know what you mean by gullibility. Do I believe things that I sometimes cannot prove or touch? Is that what you're asking, or what do you? Then what do you mean?
+Well, I don't know. I don't know what you mean by gullibility. Do I believe things that I sometimes cannot prove or touch? Is that what you're asking, or what do you? Then what do you mean?
 
 [03:14:58] Caller 43 (Bob):  
 Well, I listen to your tapes. Somebody handed me the tapes on Major Ed Dames.
