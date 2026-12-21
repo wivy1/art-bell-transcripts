@@ -1345,11 +1345,8 @@ From coast to coast and worldwide on the internet, this is Coast to Coast AM wit
 [01:19:25] Art Bell:  
 Tell you something. As a talk show host, all these years, all these years, I think this subject is the most important one that I've taken up, studied, stumbled into. However you want to put it, I'm not sure. But this whole consciousness subject is absolutely the most important thing that I've talked about on the air in all these years I've been on the air. There's no question. And here we have a guest, Professor William A. Tiller, who has hard evidence of the effect of intent, the absolute fact of effect of consciousness. It is astounding stuff, no less than astounding stuff. Now, I don't want to get lost in the minutia of the physics of what we're talking about, although I will ask where appropriate, and I think there is a danger that we could get lost in that minutia. But the overarching, archingly important fact is that this whole consciousness thing is as real as a heart attack. In street parlance, this is heavy stuff, folks. More of it in a moment. Yes, so monumental. I don't want to get lost in the minutia, Professor Tiller. Welcome back. Your first experiments, the ones you described last hour, in the first part of last hour, including measuring the size of the field, is just incredible to me. Incredible. A million questions. For example, did you attempt to measure the effect of positive intent on any given object or any effect versus negative intent?
 
-[01:21:13] William A. Tiller:  
-Well -
-
-[01:21:15] Art Bell:  
-You're going to have to talk up good and loud.
+[01:21:13] Art Bell:  
+Well, you're going to have to talk up good and loud.
 
 [01:21:16] William A. Tiller:  
 That's a complicated issue.
@@ -2266,7 +2263,7 @@ Well, I mean, yeah, it can, and this is an aspect of consciousness. I mean, the 
 Well, that would be a healthy portion of the population. Trust me.
 
 [02:21:00] William A. Tiller:  
-I know. I do trust you, and that is unfortunate. It just says where we are as a nation. We have a long way to go. But the issue is that this is the kind of science that. Well, let me go back one step. My goal had been to, from the beginning of this work, to build a reliable bridge of understanding that joins seamlessly with conventional science on one end, goes all the way through the subtle domains and the domains of emotion and mind, and is firmly planted in the bedrock of spirit on the other end, and that it would be reliable enough that people would be willing to walk across that bridge.
+No, I do trust you, and that is unfortunate. It just says where we are as a nation. We have a long way to go. But the issue is that this is the kind of science that. Well, let me go back one step. My goal had been to, from the beginning of this work, to build a reliable bridge of understanding that joins seamlessly with conventional science on one end, goes all the way through the subtle domains and the domains of emotion and mind, and is firmly planted in the bedrock of spirit on the other end, and that it would be reliable enough that people would be willing to walk across that bridge.
 
 [02:21:44] Art Bell:  
 Suppose I told you that you're going to have to tell me that this power that you've proven and talked to us about tonight comes from God, or if you don't say that, then you're going to get burned at the stake.

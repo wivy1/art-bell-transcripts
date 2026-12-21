@@ -970,7 +970,7 @@ I believe if you look up instrumental trans, T-R-A-N-S, communication, you'll fi
 That's a very interesting subject and worth pursuing. Do you would you suggest somebody be a good guest in that area?
 
 [02:09:07] Laurie Nadel:  
-A Mark Macy, who is here in Denver, who has written a number of books on the subject, and I think the most recent one is called Spirit Voices.
+Mark Macy, who is here in Denver, who has written a number of books on the subject, and I think the most recent one is called Spirit Voices.
 
 [02:09:17] Art Bell:  
 Okay, all right. I will pursue that. Thank you. Mary in Salt Lake City, Utah. You're on with Doctor Nadel.

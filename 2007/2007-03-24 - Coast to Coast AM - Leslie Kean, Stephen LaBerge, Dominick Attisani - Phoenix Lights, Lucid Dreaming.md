@@ -1203,7 +1203,7 @@ My question is, I have, I frequently remember my dreams, and they're mostly all 
 Sure, you can. In fact, I highly recommend it. You know, especially when there is pining, longing for a person who's passed on or just no longer around. Somebody overseas, parts of a relationship.
 
 [02:22:50] Art Bell:  
-But Dominick, you take no position on whether it's actually her father answering or her mind biting the answer, right?
+But Dominick, you take no position on whether it's actually her father answering or her mind providing the answer, right?
 
 [02:22:59] Dominick Attisani:  
 And I was evasive with you before when we touched upon this topic because I really don't think it makes a difference if we're trying to find a wholesome emotional balance.

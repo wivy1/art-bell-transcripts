@@ -487,7 +487,7 @@ Well, right. How's your batting average?
 Oh, that's a very funny and tricky question. A thousand, I'd have to say.
 
 [00:55:57] Art Bell:  
-In other words, you-I take it you do consults for people. You get together with the people in their animals, right?
+In other words, I take it you do consults for people. You get together with the people in their animals, right?
 
 [00:56:03] Amelia Kinkade:  
 I teach now.
@@ -767,7 +767,7 @@ Sure.
 So the quality of left field that it's so strange. You ask the dog his favorite food, and he says cream cheese on a bagel, and the person says, "Oh, I gave that to her last night." So that's the third, the second property. The third property is the level of emotion. If you're with an animal and you get hit with a wave of sadness, or you suddenly get a pang in your one of your teeth, and you go, "Whoa, I should have this cat's teeth checked," or you feel their nausea, or you feel the pain in their lower back.
 
 [01:29:58] Art Bell:  
-How do you delineate between what the cat's feeling, and same problem remote viewers have, and your own imagination.
+How do you delineate between what the cat's feeling, and same problem remote viewers have, and your own imagination?
 
 [01:30:08] Amelia Kinkade:  
 Because you check your instrument first. If you are a completely clear instrument, let's say that you don't have a bad knee, or let's say that you do, and you're aware of that, so you log that information. Then we ask the donkey on the stage. This really happened in London. Incredible story. I had 150 people in a room, and we had a donkey on the stage, and the owner said to me - the guardian, excuse me - "Is the donkey in any pain?" I look out and I ask the question. I look out into the audience, and dozens of people had one hand over their left jaw, and they were all kind of going ow. It was really obvious. Then I started walking around, and three people in the audience had drawn something that looked like a little lightning bolt. Now this is getting to the dun dun dun dun dun stage.

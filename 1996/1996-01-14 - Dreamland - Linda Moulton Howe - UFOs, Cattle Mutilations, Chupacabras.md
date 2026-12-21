@@ -5,7 +5,7 @@
 **Topics:** UFOs, Cattle Mutilations, Chupacabras  
 
 [00:00:00] Linda Moulton Howe:  
-Who argue no. Professor Marsden feels strongly that it still is. I think Professor Steel in Australia does, and to some extent, it hardly matters because it's going to be coming in a year and passing through this part of the solar system anyway, and then it's going to be gone for a long time. But in terms of orbital calculations, they have a-they're still debating it all. So that's the most I know up to date.
+Who argue no. Professor Marsden feels strongly that it still is. I think Professor Steel in Australia does, and to some extent, it hardly matters because it's going to be coming in a year and passing through this part of the solar system anyway, and then it's going to be gone for a long time. But in terms of orbital calculations, they're still debating it all. So that's the most I know up to date.
 
 [00:00:33] Art Bell:  
 Well, what bothers me is I think the earlier facts are hit it on the head. They come with what they say is a firm figure, and then that changes significantly, and they say this is the new firm figure.
@@ -59,7 +59,7 @@ I'm in Quincy, California.
 All right. Go ahead, sir.
 
 [00:03:51] Caller 2:  
-Yes, I'd like to tell you about this interesting thing that about three years ago, I guess it was up in Montana, the northwestern side of Montana, up around Glacier Park. My nieces were driving home, and they found they saw out in the field around Kalispell area, which is just outside of Glacier Park, a bright light, and the bright light moved in a westerly direction. And they heard this rumbling sound with it. It was kind of like you know when you go down the road with the windows open,
+Yes, I'd like to tell her about this interesting thing that about three years ago, I guess it was up in Montana, the northwestern side of Montana, up around Glacier Park. My nieces were driving home, and they saw out in the field around Kalispell area, which is just outside of Glacier Park, a bright light, and the bright light moved in a westerly direction. And they heard this rumbling sound with it. It was kind of like you know when you go down the road with the windows open,
 
 [00:04:28] Linda Moulton Howe:  
 Right.
@@ -137,7 +137,7 @@ But it's hard to keep up with all correspondence. And I apologize, but I do my b
 Well, I figured you was probably busy, overwhelmed or something. But he sort of like gave me the this power to see into the future. I know it sounds crazy, but he he gave me this power to see like an hour or two into the future, and I witnessed this lady get up in the first row of the church, and she put on a pink raincoat and went outside, and it started to rain. And right after church, the exact same thing that I saw happened. And this was like a gray creature, and he had like yellow, yellow cat eyes. And
 
 [00:10:32] Linda Moulton Howe:  
-Okay, now what you're saying is that you had the impression of this being in your mind's eye, or you were you thought you were.
+Okay, now what you're saying is that you had the impression of this being in your mind's eye, or you thought you were.
 
 [00:10:39] Caller 4 (Tom):  
 I really couldn't tell.
@@ -149,7 +149,7 @@ Well, there have
 To me to me the creature looked absolutely real.
 
 [00:10:44] Linda Moulton Howe:  
-Yeah. Well, there have been stories of people being in church who say that they have seen either the kind of being you're describing, where they have seen tall beings with long hair, or they have seen beings with flowing robes. What it is about the process of going into church?
+Yeah. Well, there have been stories of people being in church who say that they have seen either the kind of being you're describing, where they have seen tall beings with long hair, or they have seen beings with flowing robes. What it is about the process of going to church?
 
 [00:11:04] Art Bell:  
 I think I know.
@@ -170,7 +170,7 @@ And so I think it follows that with that kind of kind of the
 Paradigm
 
 [00:11:30] Art Bell:  
-They're in. Well, yeah, I guess "paradigm" is a fair word, a little overused, but fair. They're they're you know they're just in that mode, and so they're open to these kinds of things. That's just my best guess.
+They're in. Well, yeah, I guess "paradigm" is a fair word, a little overused, but fair. They're just in that mode, and so they're open to these kinds of things. That's just my best guess.
 
 [00:11:43] Linda Moulton Howe:  
 Well, none of us really know, but there have been repeated patterns of stories like this, gentlemen. As far as you know, they seem incredible to people, even those that experience it. But they are reported many times, so it isn't just a single event.
