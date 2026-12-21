@@ -1990,8 +1990,11 @@ I was going to say that's one heck of a telescope.
 [03:04:25] Art Bell:  
 Yeah. Can I come and look through it?
 
-[03:04:28] Richard C. Hoagland:  
-I don't know of anything that does that. No, and I don't know of any reports historically. The most common anomaly that amateur astronomers with you know six inch telescopes or twelve inch telescopes see on the moon are these incredible sparkles of light called transient lunar phenomena.
+[03:04:28] Art Bell:  
+I don't know of anything that does that.
+
+[03:04:30] Richard C. Hoagland:  
+No, and I don't know of any reports historically. The most common anomaly that amateur astronomers with you know six inch telescopes or twelve inch telescopes see on the moon are these incredible sparkles of light called transient lunar phenomena.
 
 [03:04:46] Art Bell:  
 Yes.
