@@ -884,10 +884,10 @@ I'll just so I'll just have to say it for myself is that I would probably at fir
 So you'd be like every other president.
 
 [01:30:33] Robert Felix:  
-Mm-hmm. I would probably do nothing for fear, and if it's wrong, oh my gosh, you know, you have people evacuate, and then you're so
+Mm-hmm. I would probably do nothing for fear, and if it's wrong, oh my gosh, you know, you have people evacuate, and then you're...
 
 [01:30:44] Art Bell:  
-You would doubt the scientists then, even if they laid what appeared to be concrete evidence on your Oval Office desk.
+So you would doubt the scientists then, even if they laid what appeared to be concrete evidence on your Oval Office desk.
 
 [01:30:51] Robert Felix:  
 You know, from all of the research that I have done over the years, I have discovered that I can pretty well find the figures to back up whichever position I want to back up.
@@ -1427,10 +1427,10 @@ All right, we're going to have a chance for them to do that and for others to do
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:10:55] Art Bell:  
-My guest is Robert Felix. His book is Not by Fire but by Ice. You might want to read that book, and that really is suggestive of a very good question for tomorrow night. You know, we're going to be doing open lines tomorrow night, and I thought perhaps one question I would ask you all is, how do you think the world will end? You've had so many choices presented to you here on Coast to Coast AM about the way it might end. This being one of them, more or less. So that'd make a hell of an open line question, wouldn't it? How do you think the world will end? Why not? It's that kind of weekend. From the High Desert, I'm Art Bell. Once again, my guest Robert Felix, who basically I think would say the Earth would end, the world would end by volcanoes, right?
+My guest is Robert Felix. His book is Not by Fire but by Ice. You might want to read that book, and that really is suggestive of a very good question for tomorrow night. You know, we're going to be doing open lines tomorrow night, and I thought perhaps one question I would ask you all is, how do you think the world will end? You've had so many choices presented to you here on Coast to Coast AM about the way it might end. This being one of them, more or less. So that'd make a hell of an open line question, wouldn't it? How do you think the world will end? Why not? It's that kind of weekend. From the High Desert, I'm Art Bell. Once again, my guest Robert Felix, who basically I think would say the Earth would end, the world would end by volcanoes.
 
 [02:12:03] Robert Felix:  
-Well, let me read something to you. That's the very first part of my book, and the way I came up with the name for the book.
+Right? Well, let me read something to you. That's the very first part of my book, and the way I came up with the name for the book.
 
 [02:12:10] Art Bell:  
 Yeah.
