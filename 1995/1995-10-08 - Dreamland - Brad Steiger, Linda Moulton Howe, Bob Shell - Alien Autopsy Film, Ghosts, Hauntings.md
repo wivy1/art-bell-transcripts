@@ -344,7 +344,7 @@ Yeah, I've…
 I've heard a lot of testimony about near death, but never geometric designs.
 
 [00:27:53] Brad Steiger:  
-I've let - I've lectured, and sometimes people in the audience will, of course, there'll be a just one or two that will say I know what you're talking about, and I can't put it in words either.
+I've lectured, and sometimes people in the audience will, of course, there'll be a just one or two that will say I know what you're talking about, and I can't put it in words either.
 
 [00:28:03] Art Bell:  
 Do you remember those things, kaleidoscopes, when you were a kid and you would turn them? Was it that kind of effect?

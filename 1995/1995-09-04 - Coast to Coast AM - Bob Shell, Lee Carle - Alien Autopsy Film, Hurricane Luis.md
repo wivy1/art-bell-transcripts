@@ -602,7 +602,7 @@ That doesn't make any sense.
 I think the only people that could have done that back then would have been the government. I had a very heated debate with a friend the other day about this, and he brought up the point that you know, there might be a reason for somebody trying to make the general populace believe that there is, you know, there is an extraterrestrial culture. And he said that the government might, you know, have a reason for wanting the American people to believe that there is an alien presence, either to scare them and to get some sort of control over them, or, or perhaps they already have contact and they're starting to release these things to test the waters to see, you know, how the American people would react to such an alien race if there was, you know, just- random thoughts out there.
 
 [00:33:31] Bob Shell:  
-Well, there is one suggestion that that sort of makes sense about why the government would have faked a film like this.
+Well, there is one suggestion that sort of makes sense about why the government would have faked a film like this.
 
 [00:33:39] Art Bell:  
 All right.

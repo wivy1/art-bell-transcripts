@@ -2737,7 +2737,7 @@ And yes, I wanted to ask if he's made any contact with, you know, Sightings or E
 That's a good point. What about those kinds of programs, Ray?
 
 [02:40:09] Ray Santilli:  
-I'm actually unaware of sightings as such. However, I think it's the producer of the Encounters program that that's making the special for Fox.
+I'm actually unaware of sightings as such. However, I think it's the producer of the Encounters program that's making the special for Fox.
 
 [02:40:22] Art Bell:  
 Aha! All right, and that that again will air August eighth. Is that correct?
@@ -3066,7 +3066,7 @@ Yes, sir.
 I'm unable to hear your program because they have another program on right now. But I have a real short question. The C-SPAN, they're going to delay it. Do you know of any way of how I could get in contact with them, people, or have you heard anything about that?
 
 [02:55:03] Art Bell:  
-Well, I would urge everybody to call C-SPAN and and urge that these hearings not be delayed, but broadcast live. And I cannot imagine why they're deciding to delay them.
+Well, I would urge everybody to call C-SPAN and urge that these hearings not be delayed, but broadcast live. And I cannot imagine why they're deciding to delay them.
 
 [02:55:16] Caller 41:  
 Right. Well, that was my concern about it earlier on another radio talk show. They had said something about a number two C-SPAN to call to voice my opinion about the Waco hearings being delayed.
