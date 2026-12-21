@@ -1535,7 +1535,7 @@ They had form. They had an outline and a form.
 As in humanoid, as in obviously not humanoid?
 
 [01:50:26] Dannion Brinkley:  
-The energy, beauty, you know, like watching a Christmas tree that can talk to you. Okay, okay. Chandelier that can talk to you.
+The energy, beauty, you know, like watching a Christmas tree. A Christmas tree that can talk to you. Okay, okay. Chandelier that can talk to you.
 
 [01:50:35] Art Bell:  
 Okay, that helps.
