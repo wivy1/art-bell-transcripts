@@ -1615,13 +1615,13 @@ Yeah, I can see that,
 And they all get replaced. And that's what this hinges on: is, in fact, astronomers have witnessed and measured that there is an excess current of protons in the solar wind.
 
 [02:25:01] Art Bell:  
-Okay,
+Okay.
 
 [02:25:01] James McCanney:  
-Yeah, we've got a lot of
+Yeah.
 
-[02:25:02] Art Bell:  
-People here. I've got to pay attention to them. East of the Rockies, you're on the air with James McCanney. Hello.
+[02:25:01] Art Bell:  
+We've got a lot of people here. I've got to pay attention to them. East of the Rockies, you're on the air with James McCanney. Hello.
 
 [02:25:07] Caller 8 (Dave):  
 Hi, Art.

@@ -44,7 +44,10 @@ There's really no show, in my opinion, that could survive the number of preempti
 Well, we had I think four big blocks of preemptions. This latest one being the fifth, and each one being two to three weeks. This latest one, by the way, is nine weeks. But I think that's because they already gave up on us. But that's certainly got to be some kind of a record. Although in fairness, you have to understand that any network has to preempt sometimes because if you if you look at it, if you if you're trying to put an episode a week on, well, I can't make them that fast. So obviously something has to go on. But usually what'll happen is they'll either repeat your show or they'll try very hard to let people know that you're not off the schedule and that you'll be coming back. And there are ways to reassure people. And and we we didn't get that kind of treatment.
 
 [00:05:37] Art Bell:  
-All right. Let's go back to the first episode. And you're quite right. NBC gave you a wonderful send off. It was terrific.
+All right. Let's go back to the first episode. And you're quite right. NBC gave you a wonderful send off.
+
+[00:05:43] Bryce Zabel:  
+It was terrific.
 
 [00:05:44] Art Bell:  
 We had advertising. We did here. I saw it everywhere. There was a big build up, and I would bet that the ratings were quite good in the beginning.
@@ -101,28 +104,25 @@ Well, if you're pulling 20 shares in Britain where they're running it consecutiv
 There, you know, I know a lot. I've had some friends today call and say, "Jim, I'm really sorry to hear what happened." And the the point is, the fans and myself, we've all been expecting this. We we knew this was coming weeks ago. I mean, let's face it. When someone puts you in a nine week preemption, that's pretty much you know you don't need to end of the line.
 
 [00:10:52] Bryce Zabel:  
-Yeah, I don't think you need a newspaper headline to tell you what's happening. So we've been planning all along how to how to take the show on the road. And and I have to tell you, I am quite heartened by what's going on. And I owe it all to the internet. Not only has the network situation changed, but the internet has allowed fans of television series to
+Yeah, I don't think you need a newspaper headline to tell you what's happening. So we've been planning all along how to how to take the show on the road. And and I have to tell you, I am quite heartened by what's going on. And I owe it all to the internet. Not only has the network situation changed, but the internet has allowed fans of television series to get together.
 
-[00:11:13] Art Bell:  
-Get together.
+[00:11:14] Art Bell:  
+Absolutely.
 
-[00:11:14] Bryce Zabel:  
-Absolutely. And to act in mass action in a way that gets people's attention.
+[00:11:15] Bryce Zabel:  
+And to act in mass action in a way that gets people's attention.
 
 [00:11:20] Art Bell:  
 What have you got going on the internet? How can people help out? What can they do?
 
 [00:11:24] Bryce Zabel:  
-Well, great question. Lots of places to to get involved. I'll tell you what. Let me just give you just a tiny bit of background. You'll see what you can do. When I started checking my email box a few weeks ago, I found it overflowing. Not probably as much as as as yours does, but maybe because I was harder to find. But there were all kinds of fans saying that I should do something to help save the show. And of course, my response is an executive producer can't save a show. Only the fans can really do that. And I wanted to talk to people and tell them what they could do, but I didn't have time to answer everybody individually. So I composed kind of an open letter to the fans and sent it off to these people. Well, before long, this open letter has been posted on anywhere from eight to a dozen websites internationally, where people and it's got the addresses in it where you can write and the names of the people who you should write to and their phone numbers and their email addresses. So it's really news you can use. And and more than that, these this open letter ended up becoming kind of an electronic chain letter. One guy sent it to ten thousand people on his
-
-[00:12:32] Art Bell:  
-List, and
+Well, great question. Lots of places to to get involved. I'll tell you what. Let me just give you just a tiny bit of background. You'll see what you can do. When I started checking my email box a few weeks ago, I found it overflowing. Not probably as much as as as yours does, but maybe because I was harder to find. But there were all kinds of fans saying that I should do something to help save the show. And of course, my response is an executive producer can't save a show. Only the fans can really do that. And I wanted to talk to people and tell them what they could do, but I didn't have time to answer everybody individually. So I composed kind of an open letter to the fans and sent it off to these people. Well, before long, this open letter has been posted on anywhere from eight to a dozen websites internationally, where people and it's got the addresses in it where you can write and the names of the people who you should write to and their phone numbers and their email addresses. So it's really news you can use. And and more than that, these this open letter ended up becoming kind of an electronic chain letter. One guy sent it to ten thousand people on his list.
 
 [00:12:33] Bryce Zabel:  
-It's chasing around the world right now. And and I have a feeling that there are a lot of network executives that are getting a lot of letters. And what we've been urging people to do is to send snail mail opposed to email, because you can always delete email, but when and you can't dump it on somebody's desk. That's right. If you show the commitment to buy a thirty-two cent stamp and to write a letter, that will raise their consciousness because they have to deal with that letter. They have to figure out who's going to read it, how to answer it, and when they're getting hundreds or thousands of them, that really can make a big difference. So, the answer to your question, what can people do? Is they can either try to find that letter with the addresses, which is posted on a number of websites. One of them right now that comes to mind is the sixty greatest conspiracies website. But you know what? If we could get it on your website, then people could download it from there. Well, believe
+And it's chasing around the world right now. And and I have a feeling that there are a lot of network executives that are getting a lot of letters. And what we've been urging people to do is to send snail mail opposed to email, because you can always delete email, but when and you can't dump it on somebody's desk. That's right. If you show the commitment to buy a thirty-two cent stamp and to write a letter, that will raise their consciousness because they have to deal with that letter. They have to figure out who's going to read it, how to answer it, and when they're getting hundreds or thousands of them, that really can make a big difference. So, the answer to your question, what can people do? Is they can either try to find that letter with the addresses, which is posted on a number of websites. One of them right now that comes to mind is the sixty greatest conspiracies website. But you know what? If we could get it on your website, then people could download it from there.
 
 [00:13:27] Art Bell:  
-Me, we can. If if I know where to go and get it, I would be glad to post it.
+Well, believe me, we can. If I know where to go and get it, I would be glad to post it.
 
 [00:13:33] Bryce Zabel:  
 Well, you and I will make that arrangement later, and and I would think that then, it's really boiled down to the addresses now. There are certain key players that need to get snail mail, real letters in the the very near future, to raise their consciousness that there are people out there that actually wanted to see the show, and would like to see it on their network next year. And once that happens, Sony goes out to those various people and and says, "We'll make you a deal," and then we'll be back.
@@ -140,10 +140,10 @@ All right, we can change that link if you tell me where I can find that letter. 
 Well, you know what? I think I just downloaded it to you, and I'll and I think you can probably find it.
 
 [00:14:34] Art Bell:  
-Okay. And if not,
+Okay.
 
 [00:14:34] Bryce Zabel:  
-I'll do that right after the show.
+And if not, I'll do that right after the show.
 
 [00:14:35] Art Bell:  
 Okay.
@@ -152,7 +152,7 @@ Okay.
 All right, and we will get it on the page, and then everybody can go up there and write an appropriate letter. And you're right, letters help. You can dump a big basket of them on somebody's desk,
 
 [00:14:47] Bryce Zabel:  
-And it's very impressive. Yeah, it it I think it gets their attention, and and the thing is, just we have I actually haven't whined about the reasons too much. Let me just make a couple of quick hits that people can use in their letters. did not fail on NBC because we were a bad show and people didn't want to watch. They put us on Saturday nights, which is historically the worst viewing night in all of television. They put us on at eight o'clock, which is the worst time slot on the worst night, and they put us on in a time slot where we were inappropriate. I mean, at eight o'clock at night is not when people are watching Dark Skies or should. It's got a lot of adult material in it.
+And it's very impressive. Yeah, it it I think it gets their attention, and and the thing is, just we have I actually haven't whined about the reasons too much. Let me just make a couple of quick hits that people can use in their letters. We did not fail on NBC because we were a bad show and people didn't want to watch. They put us on Saturday nights, which is historically the worst viewing night in all of television. They put us on at eight o'clock, which is the worst time slot on the worst night, and they put us on in a time slot where we were inappropriate. I mean, at eight o'clock at night is not when people are watching Dark Skies or should. It's got a lot of adult material in it.
 
 [00:15:25] Art Bell:  
 May I ask you a question?
@@ -215,7 +215,7 @@ Yeah, exactly. I mean, I I'm just willing to be a little more broad-minded about
 Sure. Look, we're coming toward the bottom of the hour, but I would love to keep you on for about a half hour and let some of the fans call in. Do you think we could do that?
 
 [00:19:49] Bryce Zabel:  
-I would. I always love to talk to the fans because that they keep us honest.
+I would. I always love to talk to the fans because they keep us honest.
 
 [00:19:53] Art Bell:  
 A lot of them are just absolutely heartbroken. Now, one more question: If you're selling 20 shares in Great Britain, what's the possibility of, in effect, turning around and producing it in Great Britain, having talks over there?
