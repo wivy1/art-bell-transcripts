@@ -2653,8 +2653,11 @@ Men in Black.
 [02:34:01] Caller 13 (Dorothy):  
 And this is the thing that you can't talk about.
 
-[02:34:04] Thunder Strikes:  
-Not for the purposes of this program. I don't know. I've had about the Men in Black from my military service, and maybe we'll do a whole another show on the Men in Black.
+[02:34:04] Art Bell:  
+Not for the purposes of this program.
+
+[02:34:07] Thunder Strikes:  
+I don't know. I've had about the Men in Black from my military service, and maybe we'll do a whole another show on the Men in Black.
 
 [02:34:14] Caller 13 (Dorothy):  
 Okay, and if I could just say one more thing, I think we've scared ourselves a little bit, but if we could just kind of move out, you know, from the shadow people into the light now, and talk about what we can do to stop it.
