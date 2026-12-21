@@ -1094,10 +1094,10 @@ Then we're now looking at well, besides $6 or $7 or $8 per gallon gasoline, we'r
 I agree with you, but I don't see it happening. Anyway, that said, what could we do, Peter? You said it could be avoided. What would we have to do?
 
 [01:17:59] Peter Ward:  
-Well, I saw Newsweek two weeks ago that they're counting the ability to produce between 100 and 200 mile per gallon cars. Certainly, if you have a hybrid and you combine it with gasoline alcohol mixtures, you really start looking at the ability to do that. And even hybrids and SUVs that are getting 35 or 40 miles per gallon make a gigantic difference. But I heard something, and I was in Portland giving lectures last week, and I heard something that just broke my heart because it showed me that maybe we won't reach for that solution. The state of Oregon has decided that hybrids are endangering its tax base. So instead of a gas tax, they are going to have a mile per.
+Well, I saw Newsweek two weeks ago that they're counting the ability to produce between 100 and 200 mile per gallon cars. Certainly, if you have a hybrid and you combine it with gasoline alcohol mixtures, you really start looking at the ability to do that. And even hybrids and SUVs that are getting 35 or 40 miles per gallon make a gigantic difference. But I heard something, and I was in Portland giving lectures last week, and I heard something that just broke my heart because it showed me that maybe we won't reach for that solution. The state of Oregon has decided that hybrids are endangering its tax base.
 
 [01:18:43] Art Bell:  
-I heard that per mile tax. Yeah.
+So instead of a gas tax, they are going to have a mile per. I heard that per mile tax. Yeah.
 
 [01:18:45] Peter Ward:  
 Per mile tax. So all these hybrids have to pay because, as it is now, they're paying less gas tax than are the SUV people. I couldn't believe it when I heard that.
