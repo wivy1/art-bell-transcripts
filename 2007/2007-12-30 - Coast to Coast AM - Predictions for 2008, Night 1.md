@@ -536,7 +536,7 @@ I'm in the western part, along the river and the I-40.
 Okay.
 
 [00:34:42] Caller 10 (Rick):  
-Started listening in '01 and on the other radio in '03. And I don't know if you're aware. I wanted to ask you: Are you aware of ABBA's movie? I know you like ABBA.
+Started listening to you in '01 and on the other radio in '03. And I don't know if you're aware. I wanted to ask you: Are you aware of ABBA's movie? I know you like ABBA.
 
 [00:34:54] Art Bell:  
 Yes, I am aware of the movie. I've seen it.
@@ -724,7 +724,7 @@ Well, it depends. Well, there's a lot of reports we won't even know that happens
 Really?
 
 [00:43:58] Caller 12 (John):  
-I think it's going to be some really big hits coming up here soon.
+I think there's going to be some really big hits coming up here soon.
 
 [00:44:02] Art Bell:  
 Might I ask why?
@@ -2452,7 +2452,7 @@ Hello, Art.
 Hello, sir.
 
 [02:09:11] Caller 48:  
-Yeah, I'd like to make a prediction. Unfortunately, my prediction is: I think this might be our last New Year's Eve prediction show because of the collapse of the United States economy, followed by the invasion of United States by Russia and China.
+Yeah, I'd like to make a prediction. Unfortunately, my prediction is: I think this might be your last New Year's Eve prediction show because of the collapse of the United States economy, followed by the invasion of United States by Russia and China.
 
 [02:09:26] Art Bell:  
 Oh my God! Last prediction show because of economy.

@@ -419,7 +419,7 @@ They'll relate the experiences that they've had, you know, in the paranormal rea
 And well, police officers have a lot of them, Barbara.
 
 [00:52:20] Barbara McBeath:  
-Yes, I know. Truck drivers, policemen, hospital staff, you know, very well-trained people.
+Yes, I know. Truck drivers, policemen, hospital staff, you know, very professional, well-trained people.
 
 [00:52:31] Art Bell:  
 These are the kind of people we hear from on a regular basis here on Coast, and they call because they've had those experiences. You're right, EMT people, nurses, even doctors. A lot of doctors have talked to me very privately. Yes. And so they all have them. At any rate, what do you say to the audience about how this has affected you and your religious belief or lack of it, whatever it is you are? How has all of this affected you, either one of you or both?
@@ -758,7 +758,7 @@ Well, that's true, but you know, it's on the lines of the tooth fairy and things
 So I'm not trying. I don't know if that's true. I, you know, there are a lot of households where they do. I mean, if you believe that the spirit continues, then the idea of or the concept of ghosts is not that difficult to grasp, is it?
 
 [01:09:59] Brendan Cook:  
-Not so much the concept, but to actually believe in it, and that's where we see a lot of this. You know, we do lectures and things like that, and people say, you know, I've been told that this doesn't exist. So what you're showing me is, and they almost start getting defensive with it because they have it set in their mind that this does not exist, and we're trying to challenge what they believed for so long.
+Not so much the concept, but to actually believe in it, and that's where we see a lot of this. You know, we do lectures and things like that, and people say, you know, I've been told that this doesn't exist. So what you're showing me is, and they almost start getting defensive with it because they have it set in their mind that this does not exist, and we're trying to challenge what they've believed for so long.
 
 [01:10:20] Art Bell:  
 Yes.
@@ -1022,7 +1022,7 @@ Oh yeah, yeah. I mean, how can it not? It's. I mean, if that's true, I mean, it'
 Have you two ever thought of trying to get into the business of live communication?
 
 [01:22:56] Brendan Cook:  
-We have. Yes, it's been a hard, hard thing. I know we mentioned about two years ago we'd started working with a real-time recorder is what we called and it was basically just a tape player that had a second playhead and -
+We have. Yes, it's been a hard, hard thing. I know we mentioned about two years ago we'd started working with a real-time recorder is what we called it. It was basically just a tape player that had a second playhead and -
 
 [01:23:12] Art Bell:  
 So that you could hear whatever it is live.
@@ -1457,7 +1457,7 @@ As far as it goes with them, I mean, we told them to do the standard thing that 
 So, what hope were you giving them that you would somehow understand what the spirit wanted, or get some information that would help them be rid of it?
 
 [01:47:23] Brendan Cook:  
-Actually, I don't think we can give them much help with these voices. It doesn't help them. If anything, it'll make things worse for them.
+Actually, I don't think we can give them much hope with these voices. It doesn't help them. If anything, it'll make things worse for them.
 
 [01:47:34] Art Bell:  
 If they were to move and physically get up and leave where they are and go someplace else, the odds of their being followed would be how high?
@@ -1655,7 +1655,7 @@ I mean, I do ask myself that.
 I mean, with as much as we put into doing this, and you know, maintaining the website and putting these together, and you know, I mean, if you look at our website, we have, I think, easily 200 samples of EVP by itself. I mean, there's just no reason we would do this. We don't make money. We don't want to make money. I mean, we don't want people to send us money. We don't want to do books. We don't want to do any of that.
 
 [01:59:07] Art Bell:  
-What can come of this, Brendan? Where can this go? I mean, okay, let's take the working assumption; it's real. Where can this go? Can we develop a ongoing talk, a relationship with the other side? Can we begin understanding, breaking down the barriers between here and the other side, or is it always going to be at a distance like this? You know, just getting little snatches and pieces.
+What can come of this, Brendan? Where can this go? I mean, okay, let's take the working assumption; it's real. Where can this go? Can we develop an ongoing talk, a relationship with the other side? Can we begin understanding, breaking down the barriers between here and the other side, or is it always going to be at a distance like this? You know, just getting little snatches and pieces.
 
 [01:59:33] Barbara McBeath:  
 You see, and that's the problem because I mean, you've got well, you know, it -
