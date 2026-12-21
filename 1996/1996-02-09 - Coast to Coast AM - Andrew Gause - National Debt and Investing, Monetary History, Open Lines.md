@@ -2176,10 +2176,10 @@ Every time I step up to the bat, I hit a home run. Bill
 Clinton is damaged goods and just how damaged he is.
 
 [02:17:20] Art Bell:  
-Yeah, but that's in my. You see, see, that's in Meister's mind. And oh,
+Yeah, but that's in my. You see, see, that's in Meister's mind.
 
 [02:17:25] Caller 25 (Rittmeister Gerhard):  
-It's not, sir. It is in the public's mind.
+No, it's not, sir. It is in the public's mind.
 
 [02:17:27] Art Bell:  
 Well, okay. Well, see, you know, end of conversation. The public's mind is revealed reasonably accurately in the polls. Now, I'm not saying I like them. I'm just saying that I believe them. And Mr. Meister, you choose to say they are all baloney. As you seem to suggest, much else is baloney. For example, for example, my angel picture. I think not. I think it's a damn good one. And as far as my Yeti yell is concerned, I'd hold on to that like gold. Anyway, the polls do say that. That doesn't mean he's going to be reelected, but it flies in the face of what you just told us.
@@ -2377,7 +2377,7 @@ Anybody that can blow up the backyard, jump off the barn, and save those Amerasi
 All right, now don't don't don't be telling don't don't be don't be telling them all about it.
 
 [02:26:50] Caller 28:  
-Okay, I'm sorry. I'm just very excited that I that I got through to you. I really can't believe it.
+Okay, I'm sorry. I'm just very excited that I got through to you. I really can't believe it.
 
 [02:26:56] Art Bell:  
 Well, as a matter of fact, soon we will be on WELI in New Haven.
@@ -2434,7 +2434,7 @@ Hello, Andy.
 I live about seven miles from Portland, where it flooded.
 
 [02:38:52] Art Bell:  
-Right. didn't flood though. Portland is safe.
+Right. Well, it didn't flood, though. Portland is safe.
 
 [02:38:55] Caller 29 (Andy):  
 I mean, where it worked flooded. I didn't mean Portland. I meant where it flooded.
@@ -2650,7 +2650,7 @@ Complicated, I know. I think that they're going down.
 Do not underestimate the power of delay.
 
 [02:46:54] Caller 32:  
-Yeah, but this this story ran national. It just it didn't just pop up in the Washington Times. It ran national, so I keep an eye on this thing. I think they're I think they're going to get him.
+Yeah, but this story ran national. It didn't just pop up in the Washington Times. It ran national, so I keep an eye on this thing. I think they're going to get him.
 
 [02:47:03] Art Bell:  
 I'll do it, sir. Thank you. Well, maybe maybe not. If I were a bet man, other than on football, I would put my money on his being able to delay any real difficulties until after the election. That's where my money would go because I know the power can be wielded from the White House, not to necessarily forestall something forever, but to keep it buried past a certain date. Remarkable things can be done. God, I'm getting so cynical. First time caller line, you're on the air.
