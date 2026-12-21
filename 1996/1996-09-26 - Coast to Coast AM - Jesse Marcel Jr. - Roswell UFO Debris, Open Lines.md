@@ -1432,7 +1432,7 @@ But about the first 15 minutes, I'm calling from Little Rock, Arkansas. First 15
 Oh yes, that's where all the secrets were told.
 
 [01:23:42] Caller 11:  
-I did not. They had some about a man, some some other show, and I guess it crossed the line. And I didn't know if there was something. I just didn't know if you guys were talking about something important. We missed. We caught the last 45 minutes. This first 15 minutes, they didn't air your show.
+I didn't know. They had something about a man, some other show, and I guess it crossed the line. And I didn't know if there was something. I just didn't know if you guys were talking about something important. We missed. We caught the last 45 minutes. This first 15 minutes, they didn't air your show.
 
 [01:23:55] Art Bell:  
 That's where he described the beings that he watched. He watched cut up on the table.
@@ -3174,7 +3174,13 @@ And it sounds like it's something that's going to be coming up on ABC.
 I'll look for it.
 
 [02:46:56] Caller 32:  
-Very very interesting. I caught I just caught the last you know like half hour of it. Sure. It was very interesting. All right, well this is down your alley.
+Very very interesting. I caught I just caught the last you know like half hour of it. Sure. It was very interesting.
+
+[02:47:03] Art Bell:  
+All right.
+
+[02:47:03] Caller 32:  
+I thought this was down your alley.
 
 [02:47:05] Art Bell:  
 I'll keep my eye open.

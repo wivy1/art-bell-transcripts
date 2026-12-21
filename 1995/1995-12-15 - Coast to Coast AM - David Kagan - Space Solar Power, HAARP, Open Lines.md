@@ -650,7 +650,7 @@ Yes,
 And they get wind of it, and they decide they don't want it, and put on pressure. Funding might dry up. Who knows what could happen?
 
 [00:54:11] David Kagan:  
-That's precisely the case. Money, vast quantities of money, in fact, billions are involved here. There is great pressure put against my publisher, the Berkley Publishing Group, and myself. We persevered, and I'm happy to say that the power of the free press prevailed. We won. We won a hard fought battle. We were sweating. We wanted that book out. Berkley is behind me 100, and we had to fight tooth and nail against The forces of Dr. Glaser and Arthur D. Little, of course, they're probably it's like an iceberg. They were just at the tip of it. Who knows what lay behind beneath them?
+That's precisely the case. Money, vast quantities of money, in fact, billions are involved here. There is great pressure put against my publisher, the Berkley Publishing Group, and myself. We persevered, and I'm happy to say that the power of the free press prevailed. We won. We won a hard fought battle. We were sweating. We wanted that book out. Berkley was behind me 100%, and we had to fight tooth and nail against The forces of Dr. Glaser and Arthur D. Little, of course, they're probably it's like an iceberg. They were just at the tip of it. Who knows what lay behind beneath them?
 
 [00:54:56] Art Bell:  
 All right, your book is about to become a movie, isn't it?

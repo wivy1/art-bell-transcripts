@@ -1192,10 +1192,10 @@ It sure is.
 It appears from what I've been able to see that, as far as tectonic plate shift and earthquakes, most earthquakes happen on a fairly shallow level, and there is a theory out that the deeper you go, the actual it is safer for you to be, and that if anything did shift over you, with the current technology, with like the nuclear boring tunnel boring machines that they have, that you could just drill your way out. As far as as far as the as far as the screams and everything, had
 
 [01:46:50] Art Bell:  
-You ever heard that report? Yeah,
+You ever heard that report?
 
 [01:46:51] John Rhodes:  
-I'd heard the report. I mean, did they drill through the the ceiling of hell?
+Yeah, I'd heard the report. I mean, did they drill through the the ceiling of hell?
 
 [01:46:57] Art Bell:  
 I mean, well, that's the obvious implication.

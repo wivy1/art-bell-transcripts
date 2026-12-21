@@ -1364,7 +1364,7 @@ After a few months, a few months after moving into my apartment, I'd be awakened
 
 As the 21st approached, the thrashing feeling would be more intense and last longer, into the to the point where I could no longer get any sleep. Now, after two days of no sleep, I came home from work, and a neighbor who I've been having a passing acquaintance with noticed my haggard look. He asked me if I was sick. Told him that I wasn't getting much sleep lately. One thing led to another, and before I knew it, I told him of my strange tale. But I left out the thing about it only happening during the month of September.
 
-Now, this guy has lived at this complex for fifteen years, and here's what he told me: "I often wondered why no one stayed for very long in your unit. Now I think I know. Back in September of 1981, a young lady lived in your apartment, and later that month was found dead on her bed. The autopsy showed that she had been strangled, and put up one hell of a fight." Now I believe the thrashing about my bed is the spirit of this lady. Another thing that's strange is that it only happens during the day, not the night. Therefore, I feel she must have died during the day. What do you think? What should I do? Jim, in Phoenix, Arizona. Buddy, I wouldn't begin to try to tell you what to do. I don't know.
+Now, this guy has lived at this complex for fifteen years, and here's what he told me: "I often wondered why no one stayed for very long in your unit. Now I think I know. Back in September of 1981, a young lady lived in your apartment, and later that month was found dead on her bed. The autopsy showed that she had been strangled, and put up one hell of a fight." End quote. Now I believe the thrashing about my bed is the spirit of this lady. Another thing that's strange is that it only happens during the day, not the night. Therefore, I feel she must have died during the day. What do you think? What should I do? Jim, in Phoenix, Arizona. Buddy, I wouldn't begin to try to tell you what to do. I don't know.
 
 More Ghost to Ghost AM in just a moment. I call it that. Normally, the name of the show, by the way, is Coast to Coast AM, but tonight and maybe a bit of tomorrow night, it's Ghost to Ghost, west of the Rockies, you're on the air. Good morning. Where are you calling from, please?
 
@@ -1623,7 +1623,7 @@ Oh, you wouldn't believe it, Art. It was just about like that, and it was echoin
 What do you guys do? You just sit there and sort of shake at the table, or what?
 
 [01:57:10] Caller 17 (Scott):  
-We're on the floor of the camper. We we just couldn't move. We didn't know if one of these rocks are going to hit us.
+We were on the floor of the camper. We we just couldn't move. We didn't know if one of these rocks are going to hit us.
 
 [01:57:16] Art Bell:  
 Oh no! You see, that sounds realistic to me. That's where I'd be, floor of the camper. You betcha.

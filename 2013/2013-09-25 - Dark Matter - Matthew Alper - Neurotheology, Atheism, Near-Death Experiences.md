@@ -1031,10 +1031,10 @@ This is it. We're done, and I can tell you why we're done. There's a-
 Are you sure you're not speaking on a purely personal level now?
 
 [01:48:38] Matthew Alper:  
-Well, sorry.
+Well, I'll...
 
 [01:48:40] Art Bell:  
-Sorry.
+Sorry, sorry.
 
 [01:48:41] Matthew Alper:  
 Well, I'm always speaking on a personal level, but I'll tell you why. This is my personal belief, and it kind of goes back to the theory again that basically, with the evolution of self-conscious awareness, humans have transcended the process of natural selection. Let me explain. So, up until humans, let's say there's a shift in the Earth's axis and the temperature of the planet drops 100 degrees. Well, what happens? The environment changes, and all of the animals that exist on the planet suddenly have to adapt. So let's say, for instance, the creature with the furriest coat tends to survive and reproduce long enough, lives long enough to reproduce, whereas the others in its species start to die off. Five million years later, we've got a furrier species such as the woolly mammoth.
@@ -1441,7 +1441,7 @@ That what?
 You just threw it out.
 
 [02:20:32] Matthew Alper:  
-Yes, there sure. Look, are there people making claims every day? People wander off the streets. I spoke to God. Do you concede to every one of those claims?
+Yes, there sure. Look, there are people making claims every day. People wander off the streets: "I spoke to God." Do you concede to every one of those claims?
 
 [02:20:43] Caller 2:  
 No, he may or may not have. He probably can't produce proof of it. As long as he's being harmless enough, he's okay to have his belief there.
@@ -1473,7 +1473,7 @@ In a multifaceted-
 I agree.
 
 [02:22:31] Matthew Alper:  
-community like America is supposed to be, the majority shouldn't rule. So if 10 out of 15 people believe in the Great Big Bird in our particular nation, they should not be able to force the other five to when they go to school to pray to Big Bird or to have Big Bird on in every storefront because it would be you know an insult to the Big Bird if we didn't have it there. That's all I'm saying. Go believe in Big Bird when you go to your church. Pray to Big Bird when you're at home. Decorate the walls with Big Bird.
+In a multifaceted community like America is supposed to be, the majority shouldn't rule. So if 10 out of 15 people believe in the Great Big Bird in our particular nation, they should not be able to force the other five to when they go to school to pray to Big Bird or to have Big Bird on in every storefront because it would be you know an insult to the Big Bird if we didn't have it there. That's all I'm saying. Go believe in Big Bird when you go to your church. Pray to Big Bird when you're at home. Decorate the walls with Big Bird.
 
 [02:23:06] Caller 2:  
 No, no, well, I think we should all pray to the pharmaceutical companies, right?
@@ -2040,7 +2040,7 @@ I'm just not sure what you're saying.
 Well.
 
 [03:01:38] Matthew Alper:  
-So certainly you see the chest. You see the chest stop moving up and down, and-
+I'm not sure what you're saying. So certainly you see the chest. You see the chest stop moving up and down, and-
 
 [03:01:43] Caller 10:  
 But that happened. That happened many a time. This was over 14 days. Pancreatic cancer, and so you know. But we always knew. Okay, he's there, and like I said, I'm agnostic. I really don't. But these things make me stop and go.
