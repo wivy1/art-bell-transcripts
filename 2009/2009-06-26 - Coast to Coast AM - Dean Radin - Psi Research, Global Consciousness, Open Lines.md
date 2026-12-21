@@ -76,7 +76,7 @@ I hope this is okay, but I just wanted to say that I really miss hearing you, an
 Thanks.
 
 [00:29:50] Caller 2:  
-I found it really strange how we lost people in threes this week.
+And I found it really strange how we lost people in threes this week.
 
 [00:29:56] Art Bell:  
 We did. In fact, it was one of the predictions at the beginning of the year when we do those predictions, somebody said we would quickly lose three, and it does. They do come in threes, don't they?
@@ -157,7 +157,7 @@ Yes, a teleportation UFO.
 Just gonna mail it out in the normal mail service?
 
 [00:33:01] Caller 3 (K. Calcoli):  
-Yes, I send it by FedEx. Where are you?
+Yes, I'll send it by FedEx. Where are you?
 
 [00:33:05] Art Bell:  
 No, send it to George.
@@ -831,7 +831,7 @@ I want to remind you. I do have email. If you want to send me email, it's easy. 
 All right, back now to Dean Radin, and a few questions before we go to the phone. I just have to ask: you recently conducted an experiment that you called the Love Study. The Love Study. What was that all about, Dean?
 
 [01:57:43] Dean Radin:  
-The Love Study. That was a study looking at whether one person's thoughts and emotions directed towards another person, typically a loved one, does it affect their body? And this is our laboratory version of a distant healing experiment. So, see, here's an interesting question. I'm sorry to hear that you have a cold. So it's frightening to think that millions of minds directed at you can have an effect. But would you be willing to have millions of beneficial thoughts directed at you to help your cold get better?
+The Love Study. That was a study looking at whether one person's thoughts and emotions directed towards another person, typically a loved one, does it affect their body? And this is our laboratory version of a distant healing experiment. So, see, here's an interesting question. I was sorry to hear that you have a cold. So it's frightening to think that millions of minds directed at you can have an effect. But would you be willing to have millions of beneficial thoughts directed at you to help your cold get better?
 
 [01:58:23] Art Bell:  
 I would. I and I at the same time I would cross my fingers that they're beneficial thoughts.
@@ -1083,7 +1083,7 @@ Yeah, no, I don't know about Alex Jones or these predictions.
 All right, got you. Albany, New York, I guess. Michael, you're on the air with Dean Radin. Good morning.
 
 [02:29:20] Caller 13 (Michael):  
-Good morning, sir. I listen to y'all all the time, and it's really interesting. I'd like to ask Dean Radin if by chance he has ever used your type of energy healing, much like I do, which is point at a certain storm, like I did with Katrina and Ike on the television screen, and seeing how they were going towards Corpus Christi. I didn't want it to go that direction, so I pointed at it, touched the screen, and sent a short little redirectional petition to the source, and they immediately turned. So
+Good morning, sir. I listen to y'all all the time, and it's really interesting. I'd like to ask Dean Radin if by chance he has ever used your type of energy healing, much like I do, which is point at a certain storm, like I did with Katrina and Ike on the television screen, and seeing how they were going towards Corpus Christi. I didn't want it to go that direction, so I pointed at it, touched the screen, and said a short little redirectional petition to the source, and they immediately turned. So
 
 [02:30:02] Art Bell:  
 Okay, let's hold it right there. The large-scale intent experiments, like producing rain or like turning a hurricane or redirecting a hurricane, something of that sort, Dean. Ah, how? What do you have to say about that? I mean, for example, the experiments I did, where you produce rain, impossibly produce rain, and you don't do it once; you do it many times. Well, you're working on a kind of a strange system anyway. The weather system. Does it make sense that intent, strong intent, can affect such systems?
