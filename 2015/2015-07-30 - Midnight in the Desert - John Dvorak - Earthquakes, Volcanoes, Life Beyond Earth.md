@@ -1194,10 +1194,10 @@ Well, there is that, but There is that.
 If you fell into a black hole, you wouldn't even know it happened to you.
 
 [01:18:53] Art Bell:  
-But you'd still be gone, or in another universe,
+But you'd still be gone, or in another universe, possibly.
 
 [01:18:58] John Dvorak:  
-Possibly. Yes. People aren't quite sure what happens once you get down at the point. But in terms of being able to sense things or to see things, you would just sort of age in a normal manner. However, people who are looking at you from outside the black hole would see you gone.
+Yes. People aren't quite sure what happens once you get down at the point. But in terms of being able to sense things or to see things, you would just sort of age in a normal manner. However, people who are looking at you from outside the black hole would see you gone.
 
 [01:19:27] Art Bell:  
 Wow.
