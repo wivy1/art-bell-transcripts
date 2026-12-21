@@ -902,7 +902,7 @@ I see. So maybe somebody out there is trying to tell you something.
 Well, I've considered a number of things. Somebody called and said, "Well, maybe there's some black ops. You live out there in the desert. Maybe somebody's got a lot of radiation in the air." And then somebody called and said, "Well, you know, maybe it's all the radio and TV transmitting and that big soup of RF that's always around us that somehow now you're managing to gather in." To which I, my wife then said, "Well, then if they put on a bad program, wouldn't that degrade the voltage?" She actually said that.
 
 [01:29:43] Michio Kaku:  
-And plus, the TV you're picking up, right? Yeah, yeah. It's not like 60-cycle AC.
+And plus, the DC you're picking up, right? Yeah, yeah. It's not like 60-cycle AC.
 
 [01:29:47] Art Bell:  
 No, no, no. Picking up stuff from the air. Yeah.
@@ -1544,10 +1544,10 @@ You have a lot of interesting things, right?
 Yeah.
 
 [02:23:15] Michio Kaku:  
-Let me try to address some of these questions that were raised. I think the solution to this cynicism, the solution to this secrecy, this solution to the problem is more democracy. Now, democracy is not something you can get from a candy machine. Democracy is something you have to work for, and that's where the internet, that's where the ballot box, that's where it comes in. People have to have their say in what's dearest to them, and I think that with regards to the situation, it's got to
+Let me try to address some of these questions that were raised. I think the solution to this cynicism, the solution to this secrecy, this solution to the problem is more democracy. Now, democracy is not something you can get from a candy machine. Democracy is something you have to work for, and that's where the internet, that's where the ballot box, that's where it comes in. People have to have their say in what's dearest to them, and I think that with regards to the situation...
 
 [02:23:45] Art Bell:  
-Be an informed say, though. That's what you said.
+It's got to be an informed say, though. That's what you said.
 
 [02:23:47] Michio Kaku:  
 Informed say, and unfortunately, a lot of people are cynical and kind of drop out. And again, you know, they saw World War II and the Cold War, where a lot of stuff did happen in secrecy. You know, a lot of stuff was covered up. You know, the Air Force itself admits that this whole Roswell thing, they did a, they had a hand in covering up a lot of that stuff.
