@@ -555,7 +555,7 @@ Well, here's one of the things, and I wanted to ask you about this. A lot of peo
 Yes, that is one third of the answer. And well, matter of fact, that's two thirds of the answer. The OBE category gets divided into living and dead because I mean, a near-death experience, leaving the physical body, that type of thing, is still an OBE. The other kind could be yourself in a way, but it has to do with a difference in time shift and reality and physical plane shift. But these are the very rare ones. The most common one that probably people see are the ones that are people who do not live or are deceased or are in between lives. And the reason I have a real couple of interesting stories that I'd like to share with you that kind of might give you a little bit idea.
 
 [00:36:33] Art Bell:  
-Are all of these? Are all of these, Albert, in the same realm?
+Are all of these, Albert, in the same realm?
 
 [00:36:38] Albert Taylor:  
 Yes.

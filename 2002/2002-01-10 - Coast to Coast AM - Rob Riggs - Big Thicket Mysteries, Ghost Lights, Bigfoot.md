@@ -587,7 +587,7 @@ This is what they call the ghost road. This is where the this is where the ghost
 This is pretty cool. Yeah. Especially the way it's presented here. The pictures peel away from each other in three dimensions. Oh, somebody did some really good work.
 
 [00:40:21] Rob Riggs:  
-Yeah. Yeah. The man named Art Kennedy from San Marcos, Texas, designed this for me. He's a real pro.
+Yeah. Yeah. The man named Ira Kennedy from San Marcos, Texas, designed this for me. He's a real pro.
 
 [00:40:28] Art Bell:  
 Oh, this is really cool.
