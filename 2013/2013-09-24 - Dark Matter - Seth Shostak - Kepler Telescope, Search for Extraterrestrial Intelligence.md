@@ -807,7 +807,7 @@ What the aliens?
 Yes.
 
 [01:42:18] Seth Shostak:  
-Wow, it never occurred to me actually. I think that's a legitimate question.
+Well, it never occurred to me, actually. I think that's a legitimate question.
 
 [01:42:24] Art Bell:  
 Absolutely. Allow it to occur to you because I, you know, I think if they landed, there would be a lot of people who would want to make Swiss cheese out of them as quickly as possible.
@@ -1131,7 +1131,7 @@ You're saying that it might actually create life.
 Well, no, but they knocked enough water off the Earth for there to be enough landmass for creatures to come onto land.
 
 [02:12:41] Art Bell:  
-I see. Okay, I think I get it. Okay, do you say that maybe it was water world, and maybe enough water was knocked off in some previous asteroid hit or something to allow for life, land?
+I see. Okay, I think I get it. Okay. Do you, Seth, that maybe it was water world, and maybe enough water was knocked off in some previous asteroid hit or something to allow for life, land?
 
 [02:12:57] Seth Shostak:  
 Yeah, I mean, well, that's an interesting thought, but there was certainly plenty of land before the dinosaurs, because there were plenty of land dwelling animals before the dinosaurs. I mean, the dinosaurs weren't that long ago. I mean, they were wiped out 65 million years ago, which I can almost remember that. I mean, that's not that long ago. And there's been life on, you know, on land, land dwelling life. There's been land dwelling life for hundreds of millions of years, many hundreds of millions of years. So there was land before the asteroid that wiped out the dinos, so that that asteroid for sure wasn't the one that produced land. I mean, land was produced. We understand that I think fairly well. It was it grew thanks to the action of volcanoes and things like that, producing these massive continents. You know, these floating plates of continents.
