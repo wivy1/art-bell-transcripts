@@ -80,7 +80,7 @@ Yeah.
 Yeah. All right. How did you feel about getting into the business of marijuana? Any reservations?
 
 [00:07:22] Sally Vander Veer:  
-Of course, yeah. When my brother started, I was helpful. I worked with them on a business plan, and I help them, you know, get some things set up early on. But I wasn't ready to jump into those waters yet. I had a career. I had younger children.
+Of course, yeah. When my brother started, I was helpful. I worked with them on a business plan, and I helped them, you know, get some things set up early on. But I wasn't ready to jump into those waters yet. I had a career. I had younger children.
 
 [00:07:42] Art Bell:  
 Sure.

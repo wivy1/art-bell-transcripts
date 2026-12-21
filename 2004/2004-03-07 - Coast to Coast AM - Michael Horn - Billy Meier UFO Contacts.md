@@ -773,10 +773,10 @@ But we're on. What I want from you is the. You know, I guess that's sort of a ba
 Oh yeah, sure there were.
 
 [01:12:46] Art Bell:  
-Okay, then just give us examples. Okay, and you don't have to pull them all up on the okay.
+Okay, then just give us examples. Okay, and you don't have to pull them all up on the...
 
 [01:12:50] Michael Horn:  
-Because some of this I do know by heart, but the newspaper articles.
+Okay, because some of this I do know by heart, but the newspaper articles.
 
 [01:12:53] Art Bell:  
 All right, let's go to what you know by heart.
@@ -2044,7 +2044,7 @@ No. What they've said, and again, let me just put this for everybody that's list
 Sounds almost like you're talking about the Bible Code.
 
 [02:43:55] Michael Horn:  
-Yeah, except that Meier was this stuff was published decades.
+Yeah, except that Meier was this stuff was published decades before.
 
 [02:43:58] Art Bell:  
 Yeah, except same concept, right?
@@ -2145,10 +2145,10 @@ Sure.
 I'm Blair from Sedona. The first has to do. There's a federation of sorts overseeing this, Michael. If Art Bell had David Sereda on back in 2001 talking about these huge balls of ice allegedly propelled from space, missing Earth satellites while replenishing the ozone. And the second, and I'll hear it off the air. Whitley Strieber and John Lear both agree about us being soul containers, whereby you know we're sort of like the best show in town, this part of the universe. We've got a lot of people watching us, a lot of entities. And if we use our inner work and sincere prayer, we're going to open up a sort of a astronomical acupuncture line, healing sound and light.
 
 [02:49:43] Art Bell:  
-I wonder if the Pleiadians actually regard us that way. All right,
+I wonder if the Pleiadians actually regard us that way.
 
 [02:49:48] Michael Horn:  
-I'll comment as best I can. Again, I might be an authorized representative. I don't know every opinion on everything, but what I gather is this: I don't have a direct comment on the balls of ice being thrown. The Pleiadians have said it's going to take several hundred years for the ozone to heal if we stopped polluting now, and that was in '75. As far as being soul containers, whatever. As I stated earlier, my understanding of the material is this: the Pleiadians state that we, like all other of the millions of existing human races at various levels of development in this universe, which is only one of billions, have a part piece, a hologram of the creation. That is what they call the living, conscious, creative energy that created all things, sustains all things, and will live and birth yet new universes. I'm giving it to you in a nutshell. That little piece of that is our human spirit. We are destined over time. Since we are not fallen, we are not inherently guilty of anything. We are not sinful by nature. We have the potential for positive and negative, through countless millions of incarnations. That human spirit form incarnates in different human beings. That's us, and we eventually remerge with the higher spiritual levels, this is information. Contemplate it, refute it, think about it.
+All right. I'll comment as best I can. Again, I might be an authorized representative. I don't know every opinion on everything, but what I gather is this: I don't have a direct comment on the balls of ice being thrown. The Pleiadians have said it's going to take several hundred years for the ozone to heal if we stopped polluting now, and that was in '75. As far as being soul containers, whatever. As I stated earlier, my understanding of the material is this: the Pleiadians state that we, like all other of the millions of existing human races at various levels of development in this universe, which is only one of billions, have a part piece, a hologram of the creation. That is what they call the living, conscious, creative energy that created all things, sustains all things, and will live and birth yet new universes. I'm giving it to you in a nutshell. That little piece of that is our human spirit. We are destined over time. Since we are not fallen, we are not inherently guilty of anything. We are not sinful by nature. We have the potential for positive and negative, through countless millions of incarnations. That human spirit form incarnates in different human beings. That's us, and we eventually remerge with the higher spiritual levels, this is information. Contemplate it, refute it, think about it.
 
 [02:51:05] Art Bell:  
 All right, Michael, we're at the end of the program. Listen, I want to thank you for being here. You're very, very, very passionate. You've been a very good guest. You're really stirring it up, but good, buddy. I hope I haven't been too hard on you. But fantastic claims sometimes do require
