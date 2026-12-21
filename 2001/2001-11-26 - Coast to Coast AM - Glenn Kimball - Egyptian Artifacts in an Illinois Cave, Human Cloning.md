@@ -1570,11 +1570,14 @@ And you notice the writing that's very prominent down the left side.
 [01:45:43] Art Bell:  
 Absolutely.
 
-[01:45:44] Glenn Kimball:  
-What do you know what that is? Because I should. Yes, we do.
+[01:45:44] Art Bell:  
+Do you know what that is?
+
+[01:45:46] Glenn Kimball:  
+Yes, we do.
 
 [01:45:47] Art Bell:  
-What is
+What is it?
 
 [01:45:47] Glenn Kimball:  
 It's a form of pidgin Hebrew. It is not exactly Hebrew because some of the symbols are transposed, and a little bit cockeyed. And if you ask Jim Long, who's Mendel Jones' sidekick, he has a term for it, but I'm not quite sure that's accurate at this moment. I call it pidgin Hebrew because it has it. It appears to me that it was originally Hebrew that has evolved over a hundred years.
