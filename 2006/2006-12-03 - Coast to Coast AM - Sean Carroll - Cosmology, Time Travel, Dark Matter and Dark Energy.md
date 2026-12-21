@@ -695,7 +695,7 @@ Should we be working?
 Yeah, should we be working harder at that? In your opinion, we have you know SETI is now basically only a privately funded effort. Should it be getting a lot more attention? Be receiving more funds?
 
 [01:31:18] Sean Carroll:  
-Well, I think actually it gets about the right amount. I'm not an expert, so I don't know exactly how many it gets, but it's a very high risk, very high gain sort of proposition, very high risk in the sense that the chances per year that you're going to succeed in finding something are very very small, but obviously the consequences of finding something would be tremendous. So it's absolutely worth doing, but it's not worth making a priority when there's plenty of other things we could be doing whose payoff is a little bit more tangible and guaranteed.
+Well, I think actually it gets about the right amount. I'm not an expert, so I don't know exactly how many it gets, but it's a very high risk, very high gain sort of proposition, very high risk in the sense that the chances per year that you're going to succeed and find something are very very small, but obviously the consequences of finding something would be tremendous. So it's absolutely worth doing, but it's not worth making a priority when there's plenty of other things we could be doing whose payoff is a little bit more tangible and guaranteed.
 
 [01:31:51] Art Bell:  
 Do you think that where the Earth is headed right now with global warming can be turned around? I'm beginning to hear some scientists suggest that it's already too late. That even if we were to begin turning things around now, which seems improbable, that is to say that we could do it. As you look around the world, the U.S. has certainly taken some steps, but gosh, I'm here in Southeast Asia, and I can tell you what's going on in China would just scare the tar out of you. In terms of what's being put into the air, that sort of thing.
@@ -1024,7 +1024,7 @@ Well, I'm about as obscure as a clerk in a patent office. Okay, but I'll give yo
 Hold on, hold on a second, caller. Did Einstein say that, doctor?
 
 [02:16:42] Sean Carroll:  
-There was some quote very much like that. I don't know the exact details, but it's close enough. Yeah.
+There was some quote very much like that. I don't know the exact details, but that's close enough. Yeah.
 
 [02:16:47] Art Bell:  
 All right, very interesting, caller. Go ahead.
@@ -1069,7 +1069,7 @@ Someday I will write a book that will be for my mom to read.
 It sounds like you ought to. You're obviously capable of explaining things in a way that I can almost understand. The exact Einstein quote, by the way, courtesy of Dennis in Plover, Wisconsin, is: "Science without religion is lame. Religion without science is blind." Would you, would you agree with that or argue with it?
 
 [02:22:11] Sean Carroll:  
-No, I wouldn't agree with it actually. And in fact, I think that we should be very cautious when interpreting Einstein talking about religion because he had very he didn't always mean the same things that the rest of us mean when we talk about God or religion and so forth. Einstein had a sense of wonder at the universe, which he spoke about in religious terms, which is very different from a more conventional church-going kind of religion. But I don't think that I think that what he was getting at is the fact that science, by itself, doesn't tell you how to live your life. Science tells you how the world works, tell you the laws of nature, but how to judge good and bad, or beautiful and ugly, or right and wrong, is not contained in any amount of scientific investigation you might do. It's going to come from somewhere else, whether it's from religion or from human agreements and careful considerations. Different people have different ideas, but science just tells you what happens.
+No, I wouldn't agree with it actually. And in fact, I think that we should be very cautious when interpreting Einstein talking about religion because he had very he didn't always mean the same things that the rest of us mean when we talk about God or religion and so forth. Einstein had a sense of wonder at the universe, which he spoke about in religious terms, which is very different from a more conventional church-going kind of religion. But I don't think that I think that what he was getting at is the fact that science, by itself, doesn't tell you how to live your life. Science tells you how the world works, tells you the laws of nature, but how to judge good and bad, or beautiful and ugly, or right and wrong, is not contained in any amount of scientific investigation you might do. It's going to come from somewhere else, whether it's from religion or from human agreements and careful considerations. Different people have different ideas, but science just tells you what happens.
 
 [02:23:11] Art Bell:  
 That's fascinating. Wild card line: Mary in Hazleton, Pennsylvania. You're on with Dr. Sean Carroll.
@@ -1102,7 +1102,7 @@ Don't. We better find one pretty soon. West of the Rockies, you're on the air wi
 Hi.
 
 [02:26:31] Caller 11 (Dave):  
-Hey, hey, Sean. How you guys doing?
+Hey, hey, Sean. How are you guys doing?
 
 [02:26:33] Sean Carroll:  
 Good.
@@ -1177,7 +1177,7 @@ Wildcard line three, Mike in Ohio. You're on with Dr. Carroll. Hi.
 Good evening, Art. Dr. Carroll. Dr. Carroll, in the Christmas Carol, when Scrooge is taken by the Ghost of Christmas Past, he could watch, but he wasn't able to interact. And Dr. Carroll, since observation affects our experiments, if we traveled out ten light years and erected a giant reflector, and we used a super telescope to see our reflection ten light years out, if this let us see twenty years into the past without being able to say change that past, would this observation have any more of an effect than say watching an old movie?
 
 [02:35:39] Sean Carroll:  
-Well, I think that there's a short answer, which is no. It would have exactly the same effect as watching an old movie. We record things that happen in the past and we observe those recordings, and they don't affect what actually did happen. And that's true whether or not it's an old movie or a DVD or a telescope put ten light years away.
+Well, I think that there's a short answer, which is no. It would have exactly the same effect as watching an old movie. We record things that happened in the past and we observe those recordings, and they don't affect what actually did happen. And that's true whether or not it's an old movie or a DVD or a telescope put ten light years away.
 
 [02:36:02] Caller 13 (Mike):  
 Would this qualify as a type of time travel?
