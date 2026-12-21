@@ -187,7 +187,7 @@ It is, it is mostly translucent. Now, what happens is when you when you shoot an
 That's correct. Yes, of course.
 
 [00:17:30] Richard C. Hoagland:  
-So what you're going to see is you're going to see light scattering off the surface of the glass from the sun, and then you'll see light transmitted through the glass from an object illuminated behind it by the sun. The effect on the right-hand picture, Castle Number Two, the Cook Forty Eight Twenty Two, is what this photograph exhibits.
+So what you're going to see is you're going to see light scattering off the surface of the glass from the sun, and then you'll see light transmitted through the glass from an object illuminated behind it by the sun. The effect on the right-hand picture, Castle Number Two, the Cook 4822, is what this photograph exhibits.
 
 [00:17:50] Art Bell:  
 Well, this and this is
@@ -337,7 +337,7 @@ The way it bends light.
 Right, and the way the sun hits it, and we're sure.
 
 [00:29:07] Richard C. Hoagland:  
-And then, if you get it, get just the right angle, you'll get a sparkle or a bounce off the first surface reflection.
+And then, if you get it, it gets just the right angle, you'll get a sparkle or a bounce off the first surface reflection.
 
 [00:29:13] Art Bell:  
 Absolutely. Anybody who drives in the sunlight knows that.
@@ -768,7 +768,7 @@ Yep.
 What's going to happen?
 
 [01:05:13] Richard C. Hoagland:  
-Well, see, here's what's kind of interesting. Let me go on this other phone now that I've got this uploaded. I'd never want to do this again during a live radio show. Yes,
+Well, see, here's what's kind of interesting. Let me go on this other phone now that I've got this uploaded. I never want to do this again during a live radio show. Yes,
 
 [01:05:20] Art Bell:  
 All right.
@@ -1050,7 +1050,7 @@ Yeah. Well, sometimes things happen that are obvious. I will tell you that we ha
 Well, see that's that, but that's but that's why I asked you. I wonder if they're going to be able to stop us. And you said, well, no, but now you're almost saying, but I'm worried that they might.
 
 [01:17:56] Richard C. Hoagland:  
-No, no, it's Murphy. Whatever can go wrong will go wrong. No, I just, you know, forewarned is forearmed. This is too important, and there's too many other people's reputations and careers and integrity on the line for us to drop a stitch now. And the main thing we don't want to have happen is that you know it's the old joke: if if a tree falls in the forest and there's nobody around to hear it, does it fall?
+No, no, it's Murphy. Whatever can go wrong will go wrong. You know, I just, you know, forewarned is forearmed. This is too important, and there's too many other people's reputations and careers and integrity on the line for us to drop a stitch now. And the main thing we don't want to have happen is that you know it's the old joke: if if a tree falls in the forest and there's nobody around to hear it, does it fall?
 
 [01:18:20] Art Bell:  
 Right.
@@ -1176,7 +1176,7 @@ Okay. Has it ever struck anybody as kind of weird that out of the blue, suddenly
 Yes,
 
 [01:30:31] Richard C. Hoagland:  
-Apollo won. A civilian project won over military. Doesn't this strike you as kind of curious? Anyway, Apollo was suddenly announced. We're going to go within 10 years safely land Americans on the moon and bring them, know, safely home to Earth. That was what John Kennedy enunciated in May of 1961 before a joint session of Congress.
+Apollo won. A civilian project won over military. Doesn't this strike you as kind of curious? Anyway, Apollo was suddenly announced. We're going to go within 10 years safely land Americans on the moon and bring them, you know, safely home to Earth. That was what John Kennedy enunciated in May of 1961 before a joint session of Congress.
 
 [01:30:52] Art Bell:  
 I remember.
