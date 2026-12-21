@@ -1045,7 +1045,7 @@ Original Christianity. Good. We'll talk about that a little bit. I'd love to tal
 Right. Art, I think that 2,000, 3,000, 4,000 years ago, there was a single world religion, and you know the Christians are going to be all upset with that phrase because they think it's coming. But I think that was something that happened a long time ago.
 
 [01:30:56] Art Bell:  
-You think there was an original world religion?
+You think it was an original world religion?
 
 [01:30:58] Peter Novak:  
 Well, I don't know if it was original. I think it was a one-world religion. I believe there was a belief system-
