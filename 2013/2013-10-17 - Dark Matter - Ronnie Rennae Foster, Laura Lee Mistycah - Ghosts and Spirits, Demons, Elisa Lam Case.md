@@ -97,10 +97,10 @@ Tom.
 Tommy D. Danheiser.
 
 [00:14:57] Ronnie Rennae Foster:  
-Yep. Yep. We call him Tommy D.
+Yep. Yep.
 
 [00:15:01] Art Bell:  
-Tommy, yeah, Tommy called, and what did Tommy say?
+We call him Tommy D. Tommy, yeah, Tommy called, and what did Tommy say?
 
 [00:15:04] Ronnie Rennae Foster:  
 You know, he said that he'd been doing some research on the net, and he had found that we were booked on the Art Bell show.
@@ -142,7 +142,7 @@ Especially after your webmaster did such a wonderful job of hosting our informat
 Absolutely.
 
 [00:17:16] Art Bell:  
-Keith is something else. He really, he's the best at what he does. I guarantee. Look, girls, I want to thank you for your integrity. I'm serious about that. I want to thank you for your integrity. I guess it was Tom that called you, but you know, I just I don't understand it. There are such strange things going on. Actually, even before I started the show, and then after the show, they were moving guests around just before the night before our guests and stuff like that. And I even spoke to Richard C. Hoagland recently, and you know, he hasn't heard from that other show since Richard has been here on Dark Matter. Not even a word. Not even a hello. And I don't get it. At any rate, I want to thank you very very much for your integrity. And I do want to note that even though I guess it was Tommy you mentioned that called you, George has publicly said that he controls who gets on and who doesn't get on his show as far as guests are concerned. So hold tight, gals, and we'll be right back. I'm Art Bell, raging in the night with Dark Matter.
+Keith is something else. He really is. He's the best at what he does. I guarantee. Look, girls, I want to thank you for your integrity. I'm serious about that. I want to thank you for your integrity. I guess it was Tom that called you, but you know, I just I don't understand it. There are such strange things going on. Actually, even before I started the show, and then after the show, they were moving guests around just before the night before our guests and stuff like that. And I even spoke to Richard C. Hoagland recently, and you know, he hasn't heard from that other show since Richard has been here on Dark Matter. Not even a word. Not even a hello. And I don't get it. At any rate, I want to thank you very very much for your integrity. And I do want to note that even though I guess it was Tommy you mentioned that called you, George has publicly said that he controls who gets on and who doesn't get on his show as far as guests are concerned. So hold tight, gals, and we'll be right back. I'm Art Bell, raging in the night with Dark Matter.
 
 [00:21:02] Ross Mitchell (recording):  
 Let your thoughts take a quantum leap straight to the input sensor of Dark Matter's conscious minds by dialing 855-REAL-UFO. That's 855-732-5836.
