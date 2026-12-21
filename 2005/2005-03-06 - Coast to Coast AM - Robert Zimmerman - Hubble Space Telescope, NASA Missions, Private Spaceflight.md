@@ -1178,7 +1178,7 @@ Having big dreams, going into space is not denigrating the great things being do
 If that's all we had, Robert, that'd be great. But the trouble is, we've got a Congress that won't cut loose with the money, for the most part, for the kind of dream missions that you and I both wish for.
 
 [01:31:28] Robert Zimmerman:  
-Well, that's the other thing I notice in the change, Congress is they gave NASA everything it asked for last year, which was very easy. Now there's a lot of details there which put crimps in what NASA wants to do. They might have, nonetheless, they did give them. And this is starkly different than in the past. Once again, when George Bush Senior proposed his Mars thing, they didn't get anything. They got less than they proposed.
+Well, that's the other thing I notice in the change, Congress is they gave NASA everything it asked for last year, which was very easy. Now there's a lot of details there which put crimps in what NASA wants to do. But nonetheless, they did give them. And this is starkly different than in the past. Once again, when George Bush Senior proposed his Mars thing, they didn't get anything. They got less than they proposed.
 
 [01:31:55] Art Bell:  
 But it may be that they were told not to ask for much.
