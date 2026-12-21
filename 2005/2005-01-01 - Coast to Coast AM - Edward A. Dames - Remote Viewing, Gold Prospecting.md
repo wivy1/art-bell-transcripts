@@ -1060,10 +1060,10 @@ To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The fir
 It is Major Ed Dames. Good morning, everybody. How you doing? There are dire predictions made on programs like this, so I've already warned you, but I'll do it again. If you're sensitive to that, can't handle this kind of info, then best not listen. For in a moment, Major Dames returns. Gold for the taking. The precise location being north 35 minutes. I'm sorry, 35 degrees, 48 minutes, 33.5 seconds, west 115, 27 minutes and 21.5 seconds. Oh, it's going to be so interesting to see what somebody does with that. Just out of curiosity, Ed, those exact numbers you gave near Pahrump here, if somebody exploits this, is there a lot of gold there?
 
 [01:07:40] Edward A. Dames:  
-We use the sear- in our search term, our remote viewing search term. We use the term "significant," and that usually means exactly what it means. So it's a-
+We use the sear- in our search term, our remote viewing search term. We use the term "significant," and that usually means exactly what it means.
 
 [01:07:51] Art Bell:  
-Bunch of gold.
+So it's a bunch of gold.
 
 [01:07:51] Edward A. Dames:  
 Yeah, a bunch of gold.

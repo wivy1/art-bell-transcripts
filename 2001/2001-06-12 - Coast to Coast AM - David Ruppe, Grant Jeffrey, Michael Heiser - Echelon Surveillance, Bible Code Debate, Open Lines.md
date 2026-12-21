@@ -611,7 +611,7 @@ There's something we're missing here.
 What's that?
 
 [01:22:10] Michael Heiser:  
-They're counting during the Middle Ages. Yes. Hey, this is the era of the Masoretes. This has nothing to do with the Dead Sea Scrolls. And Grant, just on the possibility that your Adobe might not work, I've posted what I'm going to be referring to in the next half hour. I've posted it in picture images, so if you want to go up and look at that, I would use Internet Explorer. But you said seventeen would make a great difference.
+They're counting during the Middle Ages. Yes. Hey, this is the era of the Masoretes. This has nothing to do with the Dead Sea Scrolls. And Grant, just on the possibility that your Adobe might not work, I've posted what I'm going to be referring to in the next half hour. I posted it in picture images, so if you want to go up and look at that, I would use Internet Explorer. But you said seventeen would make a great difference.
 
 [01:22:38] Grant Jeffrey:  
 No, I said that on the Internet, somebody had written that there were seventeen, and three of them were actually in a word light. Right. Right.
@@ -715,7 +715,7 @@ And are there variants between those?
 Between those texts, yes. One B probably favors. Let me get this right. B probably favors the Septuagint a little bit more than A. But
 
 [01:39:20] Grant Jeffrey:  
-The fact that A is a variant there between the two, doesn't that argue that what you've got is error or variation that is occurring in the Dead Sea Scrolls? The those people who translated the King James Bible, many of us from our tradition believe that God basically not only inspired the word, but was assured it was transmitted and carried down. Not necessarily that there's not a letter wrong anywhere, but the fact that in the Dead Sea Scrolls you have variant readings when you have multiple examples of a particular passage, doesn't that argue that perhaps the Dead Sea Scrolls, well, they're fantastic to confirm the basic text, that the basic meaning, and it does prove that the words have been transmitted, the message has not been lost or even altered. That in fact the variant spellings in that that is not necessary that's the one you should go with.
+The fact that A is a variant there between the two, doesn't that argue that what you've got is error or variation that is occurring in the Dead Sea Scrolls? The those people who translated the King James Bible, many of us from our tradition believe that God basically not only inspired the word, but was assured it was transmitted and carried down. Not necessarily that there's not a letter wrong anywhere, but the fact that in the Dead Sea Scrolls you have variant readings when you have multiple examples of a particular passage, doesn't that argue that perhaps the Dead Sea Scrolls, while they're fantastic to confirm the basic text, that the basic meaning, and it does prove that the words have been transmitted, the message has not been lost or even altered. That in fact the variant spellings in that that is not necessary that's the one you should go with.
 
 [01:40:24] Michael Heiser:  
 No, it doesn't prove that at all because I think we're missing the point between errors, as in manuscript differences.
