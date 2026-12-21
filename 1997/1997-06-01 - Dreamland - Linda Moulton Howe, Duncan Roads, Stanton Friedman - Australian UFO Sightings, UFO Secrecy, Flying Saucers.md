@@ -65,13 +65,13 @@ And that's the National Reconnaissance Office in Australia.
 Well, yeah, that's a bit of an unknown. I mean, I have heard of the National Intelligence Office here in Australia, but I'm not sure whether it's the same agency as the Joint Signals Directorate over here. It seems to be a very similar function, and I believe that they are exchanging information is without a doubt. I mean, it's common knowledge that the signals intelligence gleaned from Pine Gap is minusculely shared with the Australians on a need to know basis, but primarily transmitted straight to the UK and the USA. The public news when it was the big news in the 70s and the scandal of the Whitlam administration. I mean, Gough Whitlam, one of our former prime ministers, was allegedly going to do an overhaul and an inspection of the facility. This is shortly before a classic CIA engineered coup in Australia and the opposition party was put in power.
 
 [00:18:03] Art Bell:  
-All right, I've got to stop everybody and say hold on for a moment. I'm going to hold on to everybody through the break. Linda Moulton Howe and Company in Queensland, Australia, and Stanton Friedman, you're where stand?
+All right, I've got to stop everybody and say hold on for a moment. I'm going to hold on to everybody through the break. Linda Moulton Howe and Company in Queensland, Australia, and Stanton Friedman, you're where, Stan?
 
 [00:18:16] Stanton Friedman:  
-Fredericton, New Brunswick,
+Fredericton, New Brunswick, Canada, east of Maine.
 
 [00:18:19] Art Bell:  
-Canada, east of Maine. That's quite a spread. More of it in a moment from an area near Dreamland. This is
+That's quite a spread. More of it in a moment from an area near Dreamland. This is Dreamland.
 
 [00:18:44] Ross Mitchell (recording):  
 You're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
