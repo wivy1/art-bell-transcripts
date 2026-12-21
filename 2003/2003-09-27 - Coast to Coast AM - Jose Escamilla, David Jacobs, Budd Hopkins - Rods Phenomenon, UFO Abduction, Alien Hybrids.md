@@ -841,10 +841,10 @@ Well, you know, I'll go back to this call that that Hopkins gave me back in 1983
 Yeah
 
 [01:34:19] David Jacobs:  
-And I thought to myself gosh that's that's that is so bizarre that we will never if this is true we will never be able to communicate with these beings because they value form over function, the form is putting the baby up to the breast, and the function is feeding the baby. But there is no way to feed the baby, and therefore their style of thinking is very very different than ours. Well,
+And I thought to myself gosh that's that's that is so bizarre that we will never if this is true we will never be able to communicate with these beings because they value form over function, the form is putting the baby up to the breast, and the function is feeding the baby. But there is no way to feed the baby, and therefore their style of thinking is very very different than ours.
 
 [01:34:45] Art Bell:  
-What do you conclude from that? I mean, what is it, symbology or
+Well, what do you conclude from that? I mean, what is it, symbology or
 
 [01:34:50] David Jacobs:  
 No? It was nothing of the sort. It was just that we didn't know. What what we learned later on is that there's a procedure that takes place on the table or early on in the abduction phenomenon, which stimulates lactation, and whether a woman knows it or not, she is in fact lactating, and the baby will feed.
@@ -1264,10 +1264,10 @@ Yes.
 That that this that that this has been going on for a long time, and that the first manifestations of it that were were probably the airship wave of 1896 and the Foo Fighters of the 1940s you know and the ghost rockets of 46 and then the UFOs after that and it's all part of the same program and but the ultimate question is what what can you do about it that's that's still the ultimate question and for the life of me I I cannot figure out a way to do anything about it I keep thinking maybe there might have been a way back in 1947 if people had ever taken the subject more seriously than they did then you know and but now this program is so far advanced and these people are so advanced technologically and all that, I, I just, I, I really am at a loss as to figure out, try to figure out even a strategy for dealing with it, let alone putting something into effect. I, I just don't know. I, I really don't know. I, I, we need help. Budd and I and others are just not enough. We need serious people thinking seriously about all aspects of this subject.
 
 [02:16:08] Art Bell:  
-And money is the way we, I suppose, get there, right? We unfortunately,
+And money is the way we, I suppose, get there, right? We...
 
 [02:16:13] David Jacobs:  
-In this society, pure interest means destruction of career.
+Unfortunately, in this society, pure interest means destruction of career.
 
 [02:16:18] Art Bell:  
 Yeah, and at the university level, indeed, destruction of career and possible loss of tenure and

@@ -588,7 +588,7 @@ No, what I try to do is to narrow it down because anyone can give you some futur
 Right.
 
 [00:54:09] Evelyn Paglini:  
-And also with this, and I am going to say there will be flooding in California, Florida, Louisiana, and of course already with Texas, which is going on. But also during this time, the second warning, and the biggest, Art, was the economy.
+And also with this, and I am going to say there will be flooding in California, Florida, Louisiana, and of course already with Texas, which is going on. But also during this time, the second warning, and the biggest part was the economy.
 
 [00:54:27] Art Bell:  
 Our economy?
