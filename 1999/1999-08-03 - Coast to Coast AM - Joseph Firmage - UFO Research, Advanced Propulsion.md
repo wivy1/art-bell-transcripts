@@ -376,7 +376,7 @@ That's right.
 Many, many people at the time would not have known the real difference between a moon and a planet, or what those exactly those lights in the sky are called stars. We didn't have chips in computers. We didn't have computers. We didn't have pocket calculators, and we put a man on the moon with slide rules. You know, we've come a long way in 50 years, huh?
 
 [00:53:22] Art Bell:  
-Yes, we have. All right, good. Hold it right there. We're at the bottom of the hour. You mentioned Michael Lindemann, and what I want to pursue when we get back is CNI News. We've got a breaking story. I mean, this is a big story in my opinion, folks. There's something happening in France that Joe can tell you about because he has financed the work of Michael Lindemann, and Michael Lindemann is breaking this story. We'll tell you all about it when we come back. But it's from France. I'm Art Bell from the desert. Before the data from France that I'm treating as a breaking story, Michael Lindemann really let loose with this one. I do want to just for one second go back and revisit something that you were saying about the type of revelation and the way it might be greeted by society. I had Seth Shostak on the other night from SETI, and he said exactly the same thing that you just said, Joe. He said that it would depend on the kind of signal, the kind of you know if they should suddenly pick something up and it's close and it's ominous, then you've got Panic City. If you pick something up that's you know 30 light-years, 100 light-years out, people are going to greet it very calmly and rationally. So he said about same thing you did.
+Yes, we have. All right, good. Hold it right there. We're at the bottom of the hour. You mentioned Michael Lindemann, and what I want to pursue when we get back is CNI News. We've got a breaking story. I mean, this is a big story in my opinion, folks. There's something happening in France that Joe can tell you about because he has financed the work of Michael Lindemann, and Michael Lindemann is breaking this story. We'll tell you all about it when we come back. But it's from France. I'm Art Bell from the desert. Before the data from France that I'm treating as a breaking story, Michael Lindemann really let loose with this one. I do want to just for one second go back and revisit something that you were saying about the type of revelation and the way it might be greeted by society. I had Seth Shostak on the other night from SETI, and he said exactly the same thing that you just said, Joe. He said that it would depend on the kind of signal, the kind of you know if they should suddenly pick something up and it's close and it's ominous, then you've got Panic City. If you pick something up that's you know 30 light-years, 100 light-years out, people are going to greet it very calmly and rationally. So he said about the same thing you did.
 
 [00:54:57] Joseph Firmage:  
 Uh huh. Yeah. Well, we happen to share similar points of view on that question. Of course, I think that where we depart our beliefs a bit is in the area of exactly what form of contact will ultimately occur.
@@ -791,7 +791,7 @@ Pardon me?
 If I were guessing, you're in a truck.
 
 [01:46:00] Caller 2 (Mark):  
-Yes, I am. How you doing tonight, Art?
+Yes, I am. How are you doing tonight, Art?
 
 [01:46:03] Art Bell:  
 Just fine, sir. Welcome.
