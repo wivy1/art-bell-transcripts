@@ -1397,7 +1397,7 @@ Yes, that's right. That wand is something that is. But many people have written 
 I'm not clear on who Derrel Sims, what his relationship is with Roger.
 
 [02:45:38] Whitley Strieber:  
-Okay, well, let me. I'll let Roger talk about that also. But the Sims is a fascinating individual. He is a UFO researcher. He lives in Houston, and he has basically been collecting implants and people with them in them for a long time, and had never been able to find anyone really willing and open-minded enough to do this surgery. Because you know most doctors are, they you know they're good scientists, but they don't have the vast amount of knowledge that you see just flowing out of Roger's mouth.
+Okay, well, let me. I'll let Roger talk about that also. But Sims is a fascinating individual. He is a... 27 years as a UFO researcher. He lives in Houston, and he has basically been collecting implants and people with them in them for a long time, and had never been able to find anyone really willing and open-minded enough to do this surgery. Because you know most doctors are, they you know they're good scientists, but they don't have the vast amount of knowledge that you see just flowing out of Roger's mouth.
 
 [02:46:17] Art Bell:  
 Okay, so I now see the connection, Doctor Leir. I have a question for you, a surgeon, and there are thousands of them across the country who would remove something like this from somebody without the background of knowledge of the abduction, what would they likely do? Would they just send this thing off to pathology? Would they simply throw it away? What would be the disposition probably in a simple outpatient surgical procedure?

@@ -412,11 +412,11 @@ I see.
 [00:27:51] Kenny Young:  
 Next thing I know, I get an email from a gentleman, Starling Price.
 
-[00:27:54] Art Bell:  
+[00:27:54] Kenny Young:  
 He's the producer of Confirmation.
 
 [00:27:57] Art Bell:  
-Of Confirmation. So and so. The fact of the matter is, NBC got it from you.
+Of Confirmation. And so the fact of the matter is, NBC got it from you.
 
 [00:28:02] Kenny Young:  
 Right.
@@ -625,13 +625,13 @@ Four calls.
 [00:37:00] Roy Ann Rudolph (recording):  
 Four calls on an unidentified flying object.
 
-[00:37:03] Unknown Speaker 5 (recording):  
+[00:37:03] Bob (recording):  
 Come on down, take a look. All right, we'll check it out.
 
 [00:37:06] Roy Ann Rudolph (recording):  
 You want me to call the air base and see if there's anything in the area?
 
-[00:37:10] Unknown Speaker 5 (recording):  
+[00:37:10] Bob (recording):  
 We'll take a look.
 
 [00:37:11] Roy Ann Rudolph (recording):  
@@ -643,7 +643,7 @@ Come out here, too.
 [00:37:18] Roy Ann Rudolph (recording):  
 You want to hear the call? Wait a minute, I'll let you hear the call. Stay on?
 
-[00:37:20] Unknown Speaker 5 (recording):  
+[00:37:20] Bob (recording):  
 Ah, I believe you.
 
 [00:37:20] Roy Ann Rudolph (recording):  
@@ -658,7 +658,7 @@ Wait a minute.
 [00:37:28] Unknown Speaker 5 (recording):  
 Listen to this one.
 
-[00:37:29] Unknown Speaker 3 (recording):  
+[00:37:29] Roy Ann Rudolph (recording):  
 What's that?
 
 [00:37:30] Unknown Speaker 5 (recording):  
