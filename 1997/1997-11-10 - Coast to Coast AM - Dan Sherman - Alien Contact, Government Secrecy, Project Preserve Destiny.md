@@ -275,7 +275,7 @@ That's true, and I'm more concerned about my relationship with my mother than tr
 Well, I hear that
 
 [00:23:57] Dan Sherman:  
-Because what happens if I and you know she's a fairly conservative person. What if I do tell her this, discuss it with her, and she doesn't believe me, and then it creates a rift in the relationship? And believe me, I've already experienced that with, yeah. So anyway, with family. So
+Because what happens if I do tell her this? And, you know, she's a fairly conservative person. What if I do tell her this, discuss it with her, and she doesn't believe me, and then it creates a rift in the relationship? And believe me, I've already experienced that with, yeah. So anyway, with family. So
 
 [00:24:22] Art Bell:  
 Right, right. Many of us have. All right, so, but I mean, here you've written a book. She must be aware of the fact that you've written a book.
@@ -335,7 +335,7 @@ Not at all.
 No hint that you could do any of this.
 
 [00:26:55] Dan Sherman:  
-No, no, no. Uh huh. I mean, I'm. I've been a fairly unusual person all to that extent.
+No, no, no. Uh huh. I mean, I'm. I've been a fairly unusual person all my life, but nothing to that extent.
 
 [00:27:04] Art Bell:  
 Okay. So he sat you down. I mean, your eyes must have gone wide. Your mother was abducted. You were genetically manipulated, and that's why we have you here. And then what? What did he say?
@@ -2414,7 +2414,7 @@ Okay, so one nearly any method of payment is going to work.
 Exactly. We have an order form on the website too that you can go through Art Bell's webpage and `aboveblack.com` should be up in a couple days.
 
 [03:14:07] Art Bell:  
-All right, excellent. There is a website up there right now. Just go to Dan Sherman's name and click on the link. West of the Rockies. You're Dan Sherman. Hello.
+All right, excellent. There is a website up there right now. Just go to Dan Sherman's name and click on the link. West of the Rockies, you're on the air with Dan Sherman. Hello.
 
 [03:14:16] Caller 27:  
 Oh, this is Art Bell?

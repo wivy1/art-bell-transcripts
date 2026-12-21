@@ -2050,6 +2050,9 @@ No problem.
 [02:33:47] Caller 5:  
 Right, yeah. So anyways, the lights are going on and off, on and off.
 
+[02:33:50] Caller 5:  
+The TV set, I could physically see the knob go up, all the way up, top volume, down, click, off, right?
+
 [02:34:09] Caller 5:  
 Everything stopped immediately.
 
