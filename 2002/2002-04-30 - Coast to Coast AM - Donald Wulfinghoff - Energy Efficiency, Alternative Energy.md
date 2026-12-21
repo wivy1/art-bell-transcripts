@@ -992,10 +992,10 @@ Right. And so, my ideal house would have baseboard radiation, which is totally q
 Yeah, I'm just about to install one. They're really interesting.
 
 [01:27:24] Donald Wulfinghoff:  
-Yeah, they're and they're wonderful. We have one where the condensing unit, which is the noisy part that has the compressor and the fan, although it ought to be
+Yeah, they're and they're wonderful. We have one where the condensing unit, which is the noisy part that has the compressor and the fan.
 
-[01:27:33] Art Bell:  
-It ought to be said, they're getting very quiet compared to the way they were.
+[01:27:33] Donald Wulfinghoff:  
+Although it ought to be said they're getting very quiet compared to the way they were.
 
 [01:27:37] Donald Wulfinghoff:  
 Oh, they're very quiet on absolute basis. When we're at one end of our deck, which is 30 feet long, we can't hear the condenser running on the other end.

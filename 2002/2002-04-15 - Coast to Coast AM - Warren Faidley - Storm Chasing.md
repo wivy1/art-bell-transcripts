@@ -851,10 +851,10 @@ You watched it.
 Yeah, a 50-foot tree, and it was going to fall on this guy's trailer. So I got up on a tree with a saw, and I cut off a couple of limbs.
 
 [00:47:59] Art Bell:  
-In the middle of all this, you got up.
+In the middle of all this?
 
 [00:48:00] Caller 15 (Charles):  
-Middle of all this, and I tell you what, that tree was shaking like you wouldn't believe. In fact, the ranger, the park ranger, came around says, "Get off of that tree."
+In the middle of all this. And I tell you what, that tree was shaking like you wouldn't believe. In fact, the ranger, the park ranger, came around says, "Get off of that tree."
 
 [00:48:09] Art Bell:  
 That wasn't real.
@@ -2063,7 +2063,7 @@ And another thing is, if you're new to an area, if you're new to an area, if you
 But it will for many people.
 
 [02:46:52] Warren Faidley:  
-Yes, and one of the saddest things I've seen as a journalist, and it always breaks my heart to this day. You know, it still does, is when you see children killed in when a tornado strikes. There's absolutely no excuse for that. You know, children have a whole different way of looking at things at storms and things. They expect adults to take them to safety if there's a storm. They rely so it's always important to have a plan. You know, if the kids are at home alone, make sure they have a plan. Make sure they know where to go. Make sure they know where the shelters are. That's the best advice: is just stay informed and have a plan.
+Yes, and one of the saddest things I've seen as a journalist, and it always breaks my heart to this day. You know, it still does, is when you see children killed in when a tornado strikes. There's absolutely no excuse for that. You know, children have a whole different way of looking at things at storms and things. They expect adults to take them to safety if there's a storm. They rely on it. So it's always important to have a plan. You know, if the kids are at home alone, make sure they have a plan. Make sure they know where to go. Make sure they know where the shelters are. That's the best advice: is just stay informed and have a plan.
 
 [02:47:29] Art Bell:  
 You going to do a lot of traveling this year?
