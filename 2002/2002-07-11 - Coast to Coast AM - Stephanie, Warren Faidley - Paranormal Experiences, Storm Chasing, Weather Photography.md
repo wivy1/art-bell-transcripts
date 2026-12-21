@@ -692,7 +692,7 @@ Joe from Boston, WRKO 680.
 Yes.
 
 [00:27:37] Caller 6 (Joe):  
-Yes, sir. A comment and a question. I want to ask you at first my comment and my in your question on KNYE.
+Yes, sir. A comment and a question. I want to ask you first my comment and your question on KNYE.
 
 [00:27:42] Art Bell:  
 Sure.

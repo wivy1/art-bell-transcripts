@@ -1891,7 +1891,7 @@ Yeah, I keep bouncing back. I got some pretty wild stories, though. I don't know
 Silly Putty man. All right. Like what?
 
 [01:53:15] Caller 23:  
-Was on a head-on collision. It's pretty hard hit. It broke both cars, the front of them. I ran out to the front of them after it bounced off the windshield and passed out for a while. Trying to see if she was okay, she was fine. But I had in the windshield part of my hair and my head looked like a hamburger stuck there.
+Was on a head-on collision. It's pretty hard hit. It broke both cars, the front of them. I ran out to the front of them after it bounced off the windshield and passed out for a while. I was trying to see if she was okay. She was fine. But I had in the windshield part of my hair and my head looked like a hamburger stuck there.
 
 [01:53:40] Art Bell:  
 Like a hamburger?
