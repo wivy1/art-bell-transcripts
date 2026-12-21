@@ -131,13 +131,10 @@ Sure.
 Do you think that these hybrids are there or among us?
 
 [00:19:59] David M. Jacobs:  
-I think that they are there. However,
+I think that they are there. However, I'm wavering on that.
 
 [00:20:01] Art Bell:  
 All right, all right, hold that thought.
-
-[00:20:02] David M. Jacobs:  
-I'm wavering on that.
 
 [00:20:03] Art Bell:  
 All right, hold. I understand. Hold that thought. It's a living thing we're talking about. It's Coast to Coast AM.
@@ -1025,7 +1022,7 @@ Right.
 I'm nervous. I'm 51 years old. I'm nervous here.
 
 [01:50:55] Art Bell:  
-Oh, that's all right. Don't worry.
+Oh, that's all right. Don't worry about it.
 
 [01:50:56] Caller 3:  
 And I noticed that he would get up and turn it off, like Doctor Jacobs says, and then sometimes it was like the timing was off. And I put a big cafeteria clock over his bed, not running on power, old-fashioned clock like you used to have in the cafeterias.

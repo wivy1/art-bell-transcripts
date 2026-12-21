@@ -704,8 +704,11 @@ Well, I'm not. I'm not talking about proof of a creator, but what I'm trying to
 [01:22:59] Matthew Alper:  
 Is for every planet like Earth that has organic matter that has given emergence to life. Again, there's trillions, and to the best of our knowledge, that we can't even point to one that we know for certain even has life.
 
-[01:23:10] Art Bell:  
-So we might be the only one. Yeah, she's using the evidence of all that and so perfect to allow everything that is right now.
+[01:23:10] Matthew Alper:  
+So we might be the only one.
+
+[01:23:12] Art Bell:  
+Yeah, she's using the evidence of all that and so perfect to allow everything that is right now.
 
 [01:23:18] Caller 1:  
 And
