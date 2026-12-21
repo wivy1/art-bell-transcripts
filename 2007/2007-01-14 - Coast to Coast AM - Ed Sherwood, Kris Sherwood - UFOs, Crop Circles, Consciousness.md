@@ -56,7 +56,7 @@ Hey, Art. Well, you should be here in balmy Michigan, we're at 32 and freezing r
 It's 32 degrees there,
 
 [00:22:35] Caller 2 (Fred):  
-And it's freezing rain. And I don't know what the forecast is; they're only 40 percent accurate anyway. But here, a few weeks ago, you mentioned that you were going to resolve your smoking habit with a yes with a pharmaceutical.
+And it's freezing rain. And I don't know what the forecast is; they're only 40 percent accurate anyway. But hey, Art, a few weeks ago, you mentioned that you were going to resolve your smoking habit with a yes with a pharmaceutical.
 
 [00:22:50] Art Bell:  
 Yeah, I'm definitely thinking about it. I forget what it's called. I've got it over here, and I'm going to the doctor tomorrow morning or tomorrow afternoon, I guess. So I will ask my doctor about it then.
@@ -176,7 +176,7 @@ Yeah, we're gonna lose. We're gonna lose power. You should have saw the storm he
 Well, anybody who travels to or goes to Buffalo, New York, has got to know they're probably going to get cold and snowed upon, and probably chunks of ice will fall on them.
 
 [00:29:15] Caller 4 (the Gator):  
-This is the warmest winter I've ever seen up here. The reason why I'm calling you is that I've seen three Bigfoots in 42 years. It will see you before you'll see it. And my question is, what's going on in the world of Bigfoot?
+This is the warmest winter I've ever seen up here. The reason why I'm calling you is that I've seen three Bigfoots in 42 years. It will see you before you'll see it. And my question to you is, what's going on in the world of Bigfoot?
 
 [00:29:29] Art Bell:  
 I have no idea. I have not had a Bigfoot guest in a long time, nor have I heard of a Bigfoot sighting in a long time. Closest thing was down in Florida, and they weren't really big feet as it.
@@ -849,11 +849,8 @@ Totally self-funded and put all of our funds into into this
 [01:52:00] Ed Sherwood:  
 Project. But let me just add a positive thing to that, though. I would like to say to the audience that despite us saying that we have not seen a non-manmade formation in England since 2001, and that most and that the phenomenon from what we consider to be the primary source has mostly stopped, if you look back 20 years, look at what has appeared over the last 20 years as non-manmade pictographic formations. We have had several hundred in that time, so the fact that it has not is not continuing, does not take away the fact that we have already had an incredible series of visual communications and other things referenced in them.
 
-[01:52:47] Kris Sherwood:  
-Okay,
-
-[01:52:48] Art Bell:  
-And you maintain both of you that it has stopped because it is understood.
+[01:52:47] Art Bell:  
+Okay, and you maintain, both of you, that it has stopped because it is understood.
 
 [01:52:53] Ed Sherwood:  
 Yeah, think of a. I give you an analogy which perhaps people would understand. Poltergeist is very much like this. I witnessed a woman generating poltergeist activity years ago who didn't realise it was coming from her. She was going through a very emotional time, and she asked me to come in as a psychic to try to sense what was happening in her home. I put out my psychic feelers. I didn't pick up a spirit. I didn't pick up an ET. I didn't pick up an entity. I suspected by the behaviour of this poltergeist, which ended up aggressing me, that it was coming from her. And I tell, I said to her, I suspect that you have some issues that you have great difficulty talking about. Let's talk about them. Let's talk about the very things you have the most difficulty talking about. She broke down. It was very upsetting. She revealed all these things. No more poltergeist activity. She brought out of her subconscious into her conscious mind the very things that were generating, co-creating this this phenomena. We feel that if you take now, think of instead of one person, imagine the collective mind of six billion people on this planet, day in day out, generating psychokinetic energy in the form of thought, intention, attention, and emotion. Yes, yes, that's tremendous energy, and the we have we have seen tremendous signs of this energy manifesting. I think we exist in a psychokinetic universe. I've long thought this, and this phenomenon is partly to reveal that to us, to teach us that, you know, we're in this time with many things happening, historic things happening in our skies, on the ground, in the cosmos, and I think that this is part of one of those revelatory things for human consciousness to realize our collective energy potential and and

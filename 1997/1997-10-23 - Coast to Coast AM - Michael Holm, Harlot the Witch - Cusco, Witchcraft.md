@@ -14,7 +14,7 @@ Hi, Art. I'm very happy to be with you tonight and say hello to all the listener
 Well, there are millions of people out there, Michael, who have come to know and love your music. I am one of those millions, and I guess the first thing I would like to ask you, Michael, is how you developed and even conceived of the project for Apurimac 3. How did you come up with this music?
 
 [00:03:02] Michael Holm:  
-You know, Art. We all the time Kristian Schultze, my partner in Cusco, and I. We all the time try to first give ourselves a story, a theme. Then we go into the stories around, and then out of that we create music. Means regarding Apurimac Three, we read a lot the North American Indians. I visit all those places from Sedona to Towers to try to understand that the American Indians are not only plain Indians. That there are many, many tribes with huge diversity of culture. With all this in mind, and reading and listening to stories, then it creates at the end those melodies, like on Apurimac 3.
+You know, Art. We all the time Kristian Schultze, my partner in Cusco, and I. We all the time try to first give ourselves a story, a theme. Then we go into the stories around, and then out of that we create music. Means regarding Apurimac Three, we read a lot the North American Indians. I visit all those places from Sedona to Taos to Arizona and try to understand that the American Indians are not only plain Indians. That there are many, many tribes with huge diversity of culture. With all this in mind, and reading and listening to stories, then it creates at the end those melodies, like on Apurimac 3.
 
 [00:04:07] Art Bell:  
 And you forgot just one place. You also came to Pahrump, Nevada.
@@ -182,7 +182,7 @@ Maybe so, and even if it doesn't, it would be a very nice trip.
 Yeah, you poisoned me. You told me some great stories about these areas. I plan sooner or later, minimum, to go to Hawaii because some people told me there they there is a bay where fifty, sixty, hundred dolphins come, and you can swim with them. And this is one of my dreams to experience.
 
 [00:26:10] Art Bell:  
-All right, west of the Rockies, you're on the air with Michael Holm in Bavaria.
+All right, west of the Rockies, you're on the air with Michael Holm in Bavaria. Where are you calling from, please?
 
 [00:27:00] Caller 3:  
 And Polynesia and all the rest of the world would be connected. Maybe sit by the sea in various places and get that Earth rhythm about it.
