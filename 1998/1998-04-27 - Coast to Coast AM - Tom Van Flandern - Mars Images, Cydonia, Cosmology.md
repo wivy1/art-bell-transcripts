@@ -232,7 +232,7 @@ So in other words, basically it's the next few months, or possibly not at all.
 Possibly not at all, and the next two missions to Mars already scheduled will have no cameras on board. So, for as far ahead as we can see, the next few months are our opportunity. Then, or perhaps not again, we may not answer this question in our lifetimes if we miss this chance.
 
 [00:40:06] Art Bell:  
-Wouldn't surprise me, Doctor. What is your book?
+Wouldn't surprise me. Doctor, what is your book?
 
 [00:40:10] Tom Van Flandern:  
 Dark Matter, Missing Planets, missing- Missing Planets, and New Comets.

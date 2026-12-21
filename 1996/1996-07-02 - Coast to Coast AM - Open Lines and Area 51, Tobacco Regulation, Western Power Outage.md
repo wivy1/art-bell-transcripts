@@ -75,7 +75,7 @@ Yes.
 A lot of people piled on Dan Quayle. It did not seem to affect his numbers upward.
 
 [00:21:26] Art Bell:  
-No, it affected his numbers all right.
+Oh, it affected his numbers all right.
 
 [00:21:29] Caller 1 (Tony):  
 But
@@ -117,7 +117,7 @@ Well, he does, but he goes out on the balcony, I'm told, to do it.
 Well, he's at the White House.
 
 [00:22:55] Art Bell:  
-Thank you, thank you very much for the call. Why does Bill Clinton merit four more years? Well, he doesn't, in my opinion. But those of you who have watched Bob Dole time and time and time and time and time again, somebody sent me a copy of a speech he made earlier today by email, and I'm not even going to read it to you. It's pathetic. You know, it's basically high on Bob Dole. Bob Dole wants to be president. Bob Dole has wanted to be president for a long time, and Bob Dole's American dream is to be president, and on and on. Boy, I'll tell you, I'll say it again tonight. I have had, and I still have, an open invitation to Bob Dole to come on this program. Not for a short little interview, but to spend two or three hours with us. And it's his only chance. Not this program. I mean, he can do it with somebody else with a good national audience. But he better do it. He better, you know, maybe sitting at home, relaxed, not under pressure, and he better let the American people get to know him, or this man does not stand a chance, not a chance. So the invitation remains open. First time caller line, you're on the air. Hi. Well, you would have been. A click. West of the Rockies, you're on the air. Good morning.
+Thank you, thank you very much for the call. Why does Bill Clinton merit four more years? Well, he doesn't, in my opinion. But those of you who have watched Bob Dole time and time and time and time and time again, somebody sent me a copy of a speech he made earlier today by email, and I'm not even going to read it to you. It's pathetic. You know, it's basically, "Hi, I'm Bob Dole." Bob Dole wants to be president. Bob Dole has wanted to be president for a long time, and Bob Dole's American dream is to be president, and on and on. Boy, I'll tell you, I'll say it again tonight. I have had, and I still have, an open invitation to Bob Dole to come on this program. Not for a short little interview, but to spend two or three hours with us. And it's his only chance. Not this program. I mean, he can do it with somebody else with a good national audience. But he better do it. He better, you know, maybe sitting at home, relaxed, not under pressure, and he better let the American people get to know him, or this man does not stand a chance, not a chance. So the invitation remains open. First time caller line, you're on the air. Hi. Well, you would have been. A click. West of the Rockies, you're on the air. Good morning.
 
 [00:24:27] Caller 2:  
 Hey, Art. Hello. I called because I just got back from Independence Day.
@@ -1050,7 +1050,7 @@ KABC.
 Yeah. Oh, yes.
 
 [01:16:52] Caller 19 (Diane):  
-Listening to all the discussion about Mr. Clinton, I thought maybe I might mention something. It's hand out here in California, in the city of Fullerton.
+Listening to all the discussion about Mr. Clinton, I thought maybe I might mention something that's happened out here in California, in the city of Fullerton.
 
 [01:16:59] Art Bell:  
 Yes.
@@ -1348,7 +1348,7 @@ All right. Thanks a lot.
 All right. You're welcome. It was very discouraging, and if you take that Bob Dole and you project that Bob Dole into the campaign, I think you can readily see what's going to happen. And and as I've said several times tonight, I am not going to be I'm not going to be toting any party line just to tote it. I'm going to come on here and tell you exactly what I think. And sometimes that's not necessarily encouraging. And that is, this is one of those days. Do I see it changing? No, I really don't. Do you? Ask yourself honestly. Do you think this is a man who can beat Bill Clinton? Tell me. You tell me honestly. Do you? Make it come from the heart. We'll be right back.
 
 [01:39:28] Art Bell:  
-Good morning, everybody. With reference to the lady who called about the Fullerton, California Fire and Police Department personnel hiring, I'm well aware that is a real story, and the disgust that I seemed to radiate on hearing about it was not for the caller; it was for the story. I mean, can you imagine that somebody who was thinking of going to apply for a job, but didn't go to apply because they thought they couldn't get it, would be able to go into court and collect money, millions maybe? That's ridiculous. That's insanity, absolute insanity, as far as I'm concerned. I mean, how can you prove that you were going to get a? You were thinking of going to get a job. It's like opening the doors for everybody in the world to walk in and collect. It's insanity, absolute, unmitigated insanity. 
+Good morning, everybody. With reference to the lady who called about the Fullerton, California Fire and Police Department personnel hiring, I'm well aware that is a real story, and the disgust that I seemed to radiate on hearing about it was not for the caller; it was for the story. I mean, can you imagine that somebody who was thinking of going to apply for a job, but didn't go to apply because they thought they couldn't get it, would be able to go into court and collect money, millions maybe? That's ridiculous. That's insanity, absolute insanity, as far as I'm concerned. I mean, how can you prove that you were thinking of going to get a job? It's like opening the doors for everybody in the world to walk in and collect. It's insanity, absolute, unmitigated insanity. 
 
 Now, those perhaps who actually did go and apply, if they could prove they were turned down because of specific discriminatory reasons. Those might have a chance in court. But to imagine that people could go and apply for a settlement based on the fact that they would tell their attorney that well, they thought about going down to apply, but they didn't because they thought they'd be discriminated against. That they could collect. That's nuts. Absolutely nuts. 
 
@@ -1589,7 +1589,7 @@ Really?
 Yeah.
 
 [01:47:34] Art Bell:  
-This is the first time I heard that one.
+That's the first time I heard that one.
 
 [01:47:36] Caller 29:  
 Well, these these young couple they were very very pro the Constitution. They loved the Constitution. They loved their Bill of Rights. They liked the Bible. They loved Jesus. They loved the God. They they they they were against heroin and cocaine and people using these drugs.
@@ -2197,7 +2197,7 @@ I believe it was in the low 90s. Pretty warm. Right towards the end of the black
 So you guys probably thought the world was ending.
 
 [02:13:16] Caller 40:  
-It was it was quite interesting. Another thing I want to ask is, have you ever heard of the Frisbeterians?
+It was quite interesting. Another thing I want to ask is, have you ever heard of the Frisbeterians?
 
 [02:13:22] Art Bell:  
 The Frisbeterians.
