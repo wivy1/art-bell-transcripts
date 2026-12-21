@@ -713,7 +713,7 @@ Well, hey, if they start talking, look, you know they're going to go to the moon
 Yes, they have said so.
 
 [01:15:27] Stanton Friedman:  
-Yeah, and they've had manned flights, and more. How many? Two people in this last one, I guess. And they have so much energy when they decide to do something to push in that direction.
+Yeah, and they've had manned flights, and more than - how many? Two people in this last one, I guess. And they have so much energy when they decide to do something to push in that direction.
 
 [01:15:42] Art Bell:  
 Yes.
@@ -1309,7 +1309,7 @@ Both parents lived to be 89.
 That's good. But I mean, I'm already 60, and many of us are getting on up there. Do you expect that anything headline breaking in this area will occur while you're still alive?
 
 [02:02:00] Stanton Friedman:  
-I'm an optimist, and I say I will expect it. But of course, I could be hit by a truck tomorrow. You know. So yeah, I'm still optimistic. Art, we have a whole generation of people who are hooked on space, if you will. They don't have any problem. This new Australian survey: 60% of those, 80-some percent thought there's life in outer space, and 60% say they've already come here. So we're getting rid of the old guys who aren't paying attention to the data. You know, a great German physicist Max Planck once said, "New ideas come to be accepted not because their opponents come to believe in them, but because their opponents die, and a new generation grows up that's accustomed to them." Now, what I'm looking for is a reporter who wants a Pulitzer Prize, you know, like Woodward Bernstein kind of thing, and you know something else that's happening is relevant here: the people's trust in the government of the United States telling the truth has
+I'm an optimist, and I say I will expect it. But of course, I could be hit by a truck tomorrow. You know. So yeah, I'm still optimistic. Art, we have a whole generation of people who are hooked on space, if you will. They don't have any problem. This new Australian survey, there's 60% of those, 80-some percent thought there's life in outer space, and 60% say they've already come here. So we're getting rid of the old guys who aren't paying attention to the data. You know, a great German physicist Max Planck once said, "New ideas come to be accepted not because their opponents come to believe in them, but because their opponents die, and a new generation grows up that's accustomed to them." Now, what I'm looking for is a reporter who wants a Pulitzer Prize, you know, like Woodward Bernstein kind of thing, and you know something else that's happening is relevant here: the people's trust in the government of the United States telling the truth has
 
 [02:03:04] Art Bell:  
 Eroded.
@@ -1798,7 +1798,7 @@ Do you think there are other? They asked them a lot of things, but do you think 
 Why do you think that has shifted?
 
 [02:36:33] Stanton Friedman:  
-I don't know. Maybe people believe I've seen so much science fiction, then they think that this is all science fiction. I don't know. I'm not a psychologist.
+I don't know. Maybe people believe I've seen so much science fiction, and they think that this is all science fiction. I don't know. I'm not a psychologist.
 
 [02:36:41] Art Bell:  
 Isn't that intriguing, though?
@@ -2044,7 +2044,7 @@ Yes, I've often wondered, pondered how poor an idea it is to shoot at something 
 I think it's a bad idea too. And of course, we were trying to get more wreckage. Trying to get, you know, we were also very sensitive in '52. Many people may not realize how much concern we were about the Russians attacking us. We were busy in Korea. They had now airplanes to deliver the A bombs that they'd been testing for a couple of years. There was a great deal of concern that Stalin would attack as soon as he had the capability.
 
 [02:47:38] Art Bell:  
-Okay. In the years since Roswell, Stanton, there have been a number of. How can I classify large incidents that have occurred in South Africa, in South America? I'm sure you know the cases to which I refer. Nothing the size, perhaps, of Roswell. Some of them, though, in South America, coming pretty close in some of the stories to Roswell.
+Okay. In the years since Roswell, Stanton, there have been a number of. How can I class them, large incidents that have occurred in South Africa, in South America? I'm sure you know the cases to which I refer. Nothing the size, perhaps, of Roswell. Some of them, though, in South America, coming pretty close in some of the stories to Roswell.
 
 [02:48:03] Stanton Friedman:  
 The Varginha case is pretty exciting.
