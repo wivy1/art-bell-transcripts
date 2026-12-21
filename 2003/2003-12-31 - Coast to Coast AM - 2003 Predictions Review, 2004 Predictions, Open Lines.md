@@ -2347,7 +2347,7 @@ Yes.
 It may push that time back or give some kind of revelation about Australia that we just don't know.
 
 [01:45:56] Art Bell:  
-Wouldn't that be something? All right, thank you. Thank you very much. Oh yes, that would be very interesting. Anything that would confirm what we now don't know to be more than myth or legend or some dark tale passed on by man to man generations on through the generations, but something that would actually make one of those things of, for example, the discovery of Atlantis or any land bridge. Wildcard line, you're on the air. Hi.
+Wouldn't that be something? All right, thank you. Thank you very much. Oh yes, that would be very interesting. Anything that would confirm what we now don't know to be more than myth or legend or some dark tale passed on by man to man to man to man, generations on through the generations, but something that would actually make one of those things of, for example, the discovery of Atlantis or any land bridge. Wildcard line, you're on the air. Hi.
 
 [01:46:31] Caller 35 (Mike):  
 Hey, Art. How are you doing? This is Mike in Perrysburg, Ohio.

@@ -971,10 +971,10 @@ Yeah, well, I was an I was well, you know,
 Pretty angry.
 
 [00:58:10] Chuck Barris:  
-Well, I'm not. You know that I'm not so sure I was so angry. I was having a pretty good time. I was pretty happy. Things were good. It got angry toward the end, but only because people don't.
+Well, I'm not. You know that I'm not so sure I was so angry. I was having a pretty good time. I was pretty happy. Things were good. It got angry toward the end, but only because...
 
 [00:58:21] Art Bell:  
-Yeah, but they don't pick it up and go to France because they're real happy. I mean,
+People don't, yeah, but they don't pick it up and go to France because they're real happy. I mean,
 
 [00:58:26] Chuck Barris:  
 No, that's true. I self I had a little self exile job there, which really I was, you know, I kind of disappointed later that I exiled myself because I couldn't understand, you know, why I did that.
@@ -1829,7 +1829,7 @@ Yeah but we never fixed an act I mean we took the act as it came and we said thi
 30 Seconds to Fame.
 
 [01:54:49] Chuck Barris:  
-No, so because that established the act. But once the forty-second time was up, those guys hit those gongs quickly, and we thought they would.
+No, so, because they had to establish the act. But once the forty-second time was up, those guys hit those gongs quickly, and we thought they would.
 
 [01:54:59] Art Bell:  
 In 30 Seconds to Fame, I think they gave the contestant who wins $25,000 in the Dating Game, and some of your other games, you didn't give great giant prizes, and when your show became gigantic, when you could have afforded to give really gigantic prizes, I mean, you could have raised the bar on the prizes big time. You really didn't do that. How come?
