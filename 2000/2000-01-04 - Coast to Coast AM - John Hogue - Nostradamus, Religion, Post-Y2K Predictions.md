@@ -1063,7 +1063,13 @@ But this is the home of the free, land of the brave. Constitution, Bill of Right
 I know, but if your Bill of Rights, it'll be the home of the dead. The you know, by the dead and from the dead because it will cause wars in the 2020s with the same people in the future. If there's two billion more people on this planet, there are prophecies that are waiting to be fulfilled that will show that Armageddon came not because of what was going on in the Middle East, but because everybody's running out of water and food.
 
 [01:43:53] Art Bell:  
-Oh gosh, John, there's going to be two billion people more on the planet very quickly. In fact, eleven years will be seven, and another eleven, another it will be eight, eight billion more. So then you're suggesting that just two billion more and the prophecies, the dire prophecies, begin to unwind.
+Oh gosh, John, there's going to be two billion people more on the planet very quickly.
+
+[01:43:58] John Hogue:  
+In fact, eleven years will be seven, and another eleven, it will be eight.
+
+[01:44:04] Art Bell:  
+Eight billion more. So then you're suggesting that just two billion more and the prophecies, the dire prophecies, begin to unwind.
 
 [01:44:12] John Hogue:  
 Well, yes, unfortunately. So I'm hopeful. I don't believe in abolishing rights. I'm an American. I love my Bill of Rights, but I am I'm afraid that if people don't make these choices, like personally, what I did when I lived in India and saw where it was going, and I lived there for the both of the late '80s. Right. My reaction, my response to overpopulation was to get myself sterilized. I will never have children. If I want to have children, I will adopt the already swelling numbers of children in the world.
