@@ -1122,10 +1122,10 @@ Yes, we did, and I am just spooked. I'm like ready just to hit the ceiling. I di
 Was it? Let me ask this: the man that you saw was that the man you worked on?
 
 [01:24:11] Caller 4 (Gene):  
-Yeah, yeah, it was him.
+Yeah.
 
 [01:24:13] Art Bell:  
-Did he look in any way less than fully visibly human? Was there anything ghostly about him?
+Yeah, it was him. Did he look in any way less than fully visibly human? Was there anything ghostly about him?
 
 [01:24:21] Caller 4 (Gene):  
 No, not at all. He looked just like anybody else. And the clue was he was a big guy. He was over six feet, very obese. The clothes he was wearing: a Hawaiian shirt and white pants and sandals. And I mean, I put two and two together, and you know, I went. The doc and I went up to the cafeteria. This is you know two o'clock in the morning, and he told me he sees people all the time too.
