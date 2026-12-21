@@ -1178,7 +1178,7 @@ Well, I was thinking a lot of things because I was totally baffled by all this, 
 Yeah.
 
 [01:50:14] John A. Keel:  
-Could not discuss these things, and I was aware that these things were always clustering around certain areas, generation after generation, and if somebody named Jones saw something in 1896, somebody named Jones would see it in 1910 in the same area, and so on. It seemed like it was almost hereditary. That these things kept recurring, and of course the historical records were very vague. We had to depend on newspapers of the period, which were known for their hoaxes, and it was a difficult research job. Today, many of the newspapers in small towns have gone, and we're not getting any records at all.
+I could not discuss these things, and I was aware that these things were always clustering around certain areas, generation after generation, and if somebody named Jones saw something in 1896, somebody named Jones would see it in 1910 in the same area, and so on. It seemed like it was almost hereditary. That these things kept recurring, and of course the historical records were very vague. We had to depend on newspapers of the period, which were known for their hoaxes, and it was a difficult research job. Today, many of the newspapers in small towns have gone, and we're not getting any records at all.
 
 [01:51:10] Art Bell:  
 That's right. Wouldn't it, being West Virginia, kind of in the Bible Belt, there, wouldn't a lot of the people who saw these things probably regard them as evil entities of some sort?
@@ -1208,7 +1208,7 @@ There again, I don't know, because I put out the word to all the police up and d
 Yeah, it's not all comedy, though. Believe me.
 
 [01:53:21] John A. Keel:  
-No, I'm first one to agree with that. Something is very strange going on out there. For example, I was talking to a woman on the phone one day that I had met in West Virginia, and she said, "By the way, as I told your secretary the other day." I said, "Hey, wait a minute. I don't have a secretary."
+No, I'm the first one to agree with that. Something is very strange going on out there. For example, I was talking to a woman on the phone one day that I had met in West Virginia, and she said, "By the way, as I told your secretary the other day." I said, "Hey, wait a minute. I don't have a secretary."
 
 [01:53:46] Art Bell:  
 Right.

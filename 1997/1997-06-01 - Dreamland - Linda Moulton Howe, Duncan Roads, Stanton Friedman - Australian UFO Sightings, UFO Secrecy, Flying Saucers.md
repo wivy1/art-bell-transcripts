@@ -197,7 +197,7 @@ Oh come on, Art. Everybody knows who I am.
 Oh, all right. Then let's try it this way, Stanton. Just in case there might be somebody who doesn't know about you, tell us a little bit about your background.
 
 [00:43:19] Stanton Friedman:  
-Bachelors and masters in physics, University of Chicago. Carl Sagan and I were classmates for three years. Fourteen years in industry, working only on far out, highly advanced, classified. Eventually cancelled research and development programs, things like nuclear airplanes, fusion and fusion rockets, nuclear power plants for space. Little companies like General Electric, Westinghouse, General Motors, TRW, Aerojet, General, McDonnell Douglas. Obviously, I couldn't hold the job. I've been interested in flying saucers since 1958. Gave my first lecture in 1967. Since then, I've lectured something over 600 colleges, 100 professional groups, all 50 states, nine provinces, 10 other countries. I've published more than 70 papers and two books. The newest one is Top Secret/MAJIC, and just going into its fourth printing came out last year, and Crash at Corona is in its sixth printing. The definitive story of the Roswell incident. I'm the original investigator on Roswell, beginning in 1978, and boy, that sure kept me busy this year with travel all over the place. 13 overseas trips in two years, and I go to Italy on Thursday, and then to London a couple weeks later, and I'll be in Roswell for the big wingding.
+Bachelors and masters in physics, University of Chicago. Carl Sagan and I were classmates for three years. Fourteen years in industry, working only on far out, highly advanced, classified. Eventually cancelled research and development programs, things like nuclear airplanes, fusion and fusion rockets, nuclear power plants for space. Little companies like General Electric, Westinghouse, General Motors, TRW, Aerojet, General, McDonnell Douglas. Obviously, I couldn't hold the job. I've been interested in flying saucers since 1958. Gave my first lecture in 1967. Since then, I've lectured something over 600 colleges, 100 professional groups, all 50 states, nine provinces, 10 other countries. I've published more than 70 papers and two books. The newest one is Top Secret/MAJIC, M-A-J-I-C, and just going into its fourth printing came out last year, and Crash at Corona is in its sixth printing. The definitive story of the Roswell incident. I'm the original investigator on Roswell, beginning in 1978, and boy, that sure kept me busy this year with travel all over the place. 13 overseas trips in two years, and I go to Italy on Thursday, and then to London a couple weeks later, and I'll be in Roswell for the big wingding.
 
 [00:44:42] Art Bell:  
 That's what I was going to ask.
@@ -791,10 +791,10 @@ I've been following through the internet and stuff. I've seen summaries of his w
 So, in opposition to the abduction research, but at the same time, has led groups trying to call UFOs down.
 
 [01:48:58] Stanton Friedman:  
-Yep, he's trying to make contact. I think he wants to be Earth's first representative to the aliens. But that's foreign affairs, and the government has laws against doing that.
+Yep, he's trying to make contact. I think he wants to be Earth's first representative to the aliens. But that's foreign affairs, and the government has laws against doing that, frankly.
 
 [01:49:10] Art Bell:  
-Frankly, well, at least maybe he'd finally get the hearings he wanted, huh? All right, caller, anything else?
+Well, at least maybe he'd finally get the hearings he wanted, huh? All right, caller, anything else?
 
 [01:49:17] Caller 2:  
 Nope, that's all.
