@@ -803,7 +803,7 @@ And it seems that Mother Nature has called upon the elements to do a cleansing o
 Well, I've seen too much of it already. What are the elements? Can you name off the elements?
 
 [00:48:31] Evelyn Paglini:  
-Air, Earth, Fire, and Water. And what I want to talk about first is the elements of a combination of Water and Air. All right, I'm seeing we already have some severe flooding going on right now.
+Air, Earth, Fire, and Water. And what I want to talk about first is the elements of a combination of Water and Air. Art, I'm seeing we already have some severe flooding going on right now.
 
 [00:48:47] Art Bell:  
 Right.
@@ -1328,7 +1328,7 @@ And the kind of things that have happened to these people are what?
 I have seen people's health completely ruined, their career completely ruined, marriages destroyed, companies and businesses failed.
 
 [01:18:52] Art Bell:  
-Yeah, these are the things. These people write to me or complaining about Evelyn. They're complaining about exactly that. Yeah. Now in America, I guess we might as well talk about America. How many people are practitioners of what you're doing?
+Yeah, these are the things these people write to me are complaining about, Evelyn. They're complaining about exactly that. Yeah. Now in America, I guess we might as well talk about America. How many people are practitioners of what you're doing?
 
 [01:19:08] Evelyn Paglini:  
 Tens of thousands, maybe hundreds of thousands.
@@ -1399,11 +1399,11 @@ And it's been done. It's been done for centuries, Art. It's not something brand 
 [01:21:29] Art Bell:  
 Well, you know, law enforcement tends to say that there's very little of that kind of thing actually going on. But why would they know about
 
-[01:21:40] Evelyn Paglini:  
-It? But
+[01:21:40] Art Bell:  
+it?
 
 [01:21:41] Art Bell:  
-On the other hand, Evelyn, there have been ritual killings, haven't there?
+But on the other hand, Evelyn, there have been ritual killings, haven't there?
 
 [01:21:47] Evelyn Paglini:  
 Very much so, and the police force is not going to find out about it. They don't advertise it to the public. These are secret societies that have been around for centuries, and part of their ritual practices is sometimes the sacrificing of human.
@@ -1955,7 +1955,7 @@ Really?
 Yes. Also, for a little ha ha, under Mystical Kitchen, there is a wonderful card sharp chowder that you can oh let's say give to people who are giving you a fast shuffle, and if you want to run in poker or canasta or pinochle, I would suggest you serve it hot. So let them go to my website and have some fun. `mysticalblend.com`.
 
 [01:53:23] Art Bell:  
-Served up hot. All right, all right. Oh, I want to go to the phones and allow people to ask you questions. The phones been going totally, absolutely berserk now the whole show. So let's give them a chance. First-time caller line, you're on the air with Dr. Evelyn Paglini. Hi.
+Served up hot. All right, all right. Oh, I want to go to the phones and allow people to ask you questions. The phone's been going totally, absolutely berserk now the whole show. So let's give them a chance. First-time caller line, you're on the air with Dr. Evelyn Paglini. Hi.
 
 [01:53:39] Caller 12:  
 Hello.

@@ -2801,7 +2801,7 @@ Yeah, see there, there you go. In England, it's early morning. In Europe, so you
 Exactly, but no, I used to listen to you when you used to be on KFI back in the days you used to be on before Leo Laporte came on. That's how I first came to hear of you. So that's going back a few years. That's before all the U.S. stations started to, well, they started blocking their content outside of the United States.
 
 [02:25:01] Art Bell:  
-Yes, how were you? That's right. It is blocked, I believe. How were you hearing KFI? You were here in the U.S. Or what?
+So, yes, how were you- That's right. It is blocked, I believe. How were you hearing KFI? You were here in the U.S. Or what?
 
 [02:25:08] Caller 25 (Dave Carr):  
 That was back in this. We're talking about the early 2000s.
