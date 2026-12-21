@@ -2690,7 +2690,7 @@ Right
 When you have winds at the surface that strong, you could say you know maybe the better terminology would be jet stream type winds or something. But it's not as though the atmosphere has suddenly, you know, something's changed where the jet stream has
 
 [03:42:50] Art Bell:  
-Actually come down to the ground.
+It has actually come down to the ground.
 
 [03:42:51] Warren Faidley:  
 Correct. Right.
