@@ -1670,7 +1670,7 @@ That's pretty interesting.
 And they're expecting to sell all of them that they can build.
 
 [02:24:24] Art Bell:  
-I bet they will. Now, leave it to Ford. You think that's right, Richard? Have you heard of that?
+I bet they will. Now, leave it to Ford. Do you think that's right, Richard? Have you heard of that?
 
 [02:24:29] Richard Heinberg:  
 You know, I haven't heard this. I knew that they were planning a hybrid SUV, but I hadn't heard the announcement that it had come out. So, well,
@@ -2018,10 +2018,10 @@ So traumatic, so incredibly traumatic, and expensive, and energy consumptive. Th
 Right. Well, we have about half of the oil that nature originally gave us left.
 
 [02:48:58] Art Bell:  
-Do we really know that scientifically? How the trillion
+Do we really know that scientifically?
 
 [02:49:00] Richard Heinberg:  
-Barrels of oil in the ground.
+About a trillion barrels of oil in the ground.
 
 [02:49:01] Art Bell:  
 We scientifically know that for sure.
@@ -2048,7 +2048,7 @@ People can get this on Amazon, places like
 Oh, absolutely, yeah. In the book, I try to inform the reader just how important oil is to our way of life, and give the scientific arguments for why oil is about to peak in production, and then discuss all the various alternatives from nuclear to solar and wind, and then just in the final chapter talk about the choices that people can make in their individual lives. By the way, we have
 
 [02:50:08] Art Bell:  
-Such a short, so it's going to be a great book. Grab it up, folks. Just very quickly, the nuclear option. What is your position on that?
+By the way, we've got such a short... So it's going to be a great book. Grab it up, folks. Just very quickly, the nuclear option. What is your position on that?
 
 [02:50:17] Richard Heinberg:  
 Well, there are a number of problems with nuclear power. Of course, the safety issue, and also the possible source of weapons and terrorism.

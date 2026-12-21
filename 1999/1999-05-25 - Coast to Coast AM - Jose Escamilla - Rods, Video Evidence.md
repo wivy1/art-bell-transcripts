@@ -472,7 +472,7 @@ Well, I know, but yes, yes, maybe so, Jose. But once you have presented them wit
 Well, that's the stumbling block we've had, you know, to deal with. And so far, we've already submitted again, and we haven't gotten an answer. And time passes. I mean,
 
 [00:31:49] Art Bell:  
-Well, they're idiots then, because that's the equivalent of NASA suddenly discovering life in a rock from Mars. It may be even more. I mean, it's right here, and these are living creatures coexisting with mankind on Earth. That's not a small story, Jose.
+Well, they're idiots then, because that's the equivalent of NASA suddenly discovering life in a rock from Mars. Maybe even more. I mean, it's right here, and these are living creatures coexisting with mankind on Earth. That's not a small story, Jose.
 
 [00:32:05] Jose Escamilla:  
 I know, and believe me, I have exhausted all my resources. I mean, I'm at the point of bankruptcy anymore. I mean, it's just gotten to a point where, look, I just can't do anything else anymore. I need the funding to get over there, and I have credible scientists that'll come with us. I mean, and make the revolutionary discoveries about these things because I swear to God, Art, these things have a place on our planet and in our history. I mean, whatever these things are, whatever they do, whatever their purpose is, and whatever - however they affect us, is of great importance. We need to find out. I mean -
@@ -1300,7 +1300,7 @@ You know, it's a bug. It zooms in. It flies. It's this. It's that, so they are t
 Obviously, sir, on his videotape, the evidence -
 
 [01:24:06] Caller 7 (Posey Gilbert):  
-Oh no, no, they're not bugs. I can tell you, they're not bugs.
+No, no, no, they're not bugs. I can tell you, they're not bugs.
 
 [01:24:08] Art Bell:  
 Yeah, obviously they're not.
@@ -1705,7 +1705,7 @@ Exactly.
 Well, that's very convincing.
 
 [01:43:09] Jose Escamilla:  
-Yeah, and that's what's made this case extraordinary, is because I saw insects, dragonflies, birds, and rods on the same sequence.
+Yeah, and that's what's made this case extraordinary, is because I saw insects, dragonflies, birds, and rods all in the same sequence.
 
 [01:43:18] Art Bell:  
 Early in your investigation of rods, somebody from Oregon writes. He recalls that you thought rods had been registered as passing through walls, through rooms, through the earth, all of that, and you seem to not feel that way now.

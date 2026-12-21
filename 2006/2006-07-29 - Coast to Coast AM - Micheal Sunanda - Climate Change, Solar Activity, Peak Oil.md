@@ -690,10 +690,10 @@ I don't believe in simplistic answers. I mean, everything is multiple, and when 
 Okay. Well, fill me in on what the real reason was. I thought the Iraqis were very angry that we beat the hell out of them and set the oil wells on fire as they left. Now, do you know something else?
 
 [01:32:04] Micheal Sunanda:  
-Oh, I've heard that the U.S. set them some of them on fire. But okay, I just wanted to get back to the scarcity issue and the question that you were bringing about the deep hot biosphere, it's easy to discount a radical theory before there is much agreement on it. Well,
+Oh, I've heard that the U.S. set them some of them on fire. But okay, I just wanted to get back to the scarcity issue and the question that you were bringing about the deep hot biosphere, it's easy to discount a radical theory before there is much agreement on it.
 
 [01:32:22] Art Bell:  
-You're right.
+Well, you're right.
 
 [01:32:23] Micheal Sunanda:  
 And Thomas Gold was a brilliant scientist who had these radical theories on a few other subjects, astronomy and so on, that was discounted and doubted for decades, and then evidence finally went to support it.
