@@ -2597,10 +2597,10 @@ I wonder if there's any possibility that, or what the social implications would 
 Well, you know what they've actually done some studies on atheists and agnostics to see what kind of social people they are. It turns out that they don't have any higher divorce rates. They don't commit any more crimes, and certainly in college students, they found that they did not cheat any more in tests. So I think that ethical behavior is not necessarily wrapped up in Christianity or in religion. It's wrapped up in your parents telling you what's right or wrong.
 
 [02:49:58] Art Bell:  
-Not an inherent sense. Is there an inherent sense of right and wrong that goes beyond religion?
+Not an inherent sense. Is there an inherent sense of right and wrong that goes beyond...
 
 [02:50:07] Tess Gerritsen:  
-I think it's something that and maybe it has to do also with think about it evolution for us to get along with each other, for us to not be out there committing crimes and killing each other, we had to somehow develop a social sense that we are a community and that we have to do good to each other, and that it may actually be something about our survival. Our survival as a species.
+Beyond religion. I think it's something that and maybe it has to do also with think about it evolution for us to get along with each other, for us to not be out there committing crimes and killing each other, we had to somehow develop a social sense that we are a community and that we have to do good to each other, and that it may actually be something about our survival. Our survival as a species.
 
 [02:50:32] Art Bell:  
 Wildcard line, you're on the air with Dr. Tess Gerritsen. Good morning.
