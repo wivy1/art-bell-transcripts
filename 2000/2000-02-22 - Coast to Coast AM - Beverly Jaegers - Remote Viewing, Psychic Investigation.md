@@ -421,10 +421,10 @@ And when I took it, I started seeing these weird bushes with red berries and peo
 Huh. And I didn't know futures from futons at the time, but I understood that if he bought them at today's price, that if the crop failed, then he should make some money. Big time. So he bought two hundred contracts,
 
 [00:22:20] Beverly Jaegers:  
-$24,000. That's all the money he had in the world. And I was terrified because what if what if I was wrong? And so after a amount of time, they hadn't really moved yet, although it had. There had been a terrible freeze. And
+$24,000. That's all the money he had in the world. And I was terrified because what if what if I was wrong? And so after a amount of time, they hadn't really moved yet, although it had. There had been a terrible freeze.
 
 [00:22:41] Art Bell:  
-So, if I may, ask this: How did you identify the fact that they were coffee beans?
+If I may, let me ask this: How did you identify the fact that they were coffee beans?
 
 [00:22:51] Beverly Jaegers:  
 Well, apparently that's what was in the envelope. He didn't tell me until I had finished what I was doing.
