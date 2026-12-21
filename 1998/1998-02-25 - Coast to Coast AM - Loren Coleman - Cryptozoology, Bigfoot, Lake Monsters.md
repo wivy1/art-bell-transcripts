@@ -1774,4 +1774,4 @@ I appreciate your being here. I appreciate your expert testimony, Loren, and we'
 Great, Art. It's been fun.
 
 [01:50:35] Art Bell:  
-Take care, my friend. Take care. All right, that's Loren Coleman, who is a leading cryptozoologist in the whole world, and so I suppose if you want to say, as many will, oh boy, he was a crackpot, go ahead. But he's a scientist, and you just heard it from his own mouth. Well, that's it. In some markets, we've got an hour of open lines ahead. In others, 99. This is Coast to Coast AM.
+Take care, my friend. Take care. All right, that's Loren Coleman, who is a leading cryptozoologist in the whole world, and so I suppose if you want to say, as many will, oh boy, he was a crackpot, go ahead. But he's a scientist, and you just heard it from his own mouth. Well, that's it. In some markets, we've got an hour of open lines ahead. In others, nighty-night. This is Coast to Coast AM.

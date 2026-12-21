@@ -812,7 +812,7 @@ And Jaroff is going to have to answer for it at some level.
 Keep me informed on how that goes. And we've got to go. But Richard, thank you so much for the report. And in the next few days or next week, we'll have you back after this has occurred, and we'll see what happens. We'll talk about it. Well,
 
 [00:37:22] Richard C. Hoagland:  
-The key thing here is it's occurring at 19.5. That physics is unfortunately alive and well, and is being confirmed and there is more. So stay tuned.
+The key thing here is it's occurring at 19.5. That physics is unfortunately alive and well, and is being confirmed by this, and there is more. So stay tuned.
 
 [00:37:34] Art Bell:  
 All right, my friend. Talk to you soon, Richard C. Hoagland. From an area near Manhattan, actually, I think he is in Manhattan, overlooking it anyway. There you are. As for me, I wouldn't sue Mister Jaroff because I do on occasion absolutely nonsensical things, and sometimes very serious things. I simply assume that you are all adult enough out there to understand and separate one from the other. In other words, we're programming, I hope, to rational people.
