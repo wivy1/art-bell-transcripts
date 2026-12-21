@@ -21,7 +21,7 @@ Yes.
 [00:01:33] Linda Moulton Howe:  
 Four people there have also seen triangle-shaped craft appear to send light beams between each other. And at the end of my Dreamland segment last week, I asked people to write me about any information they have about government interactions with UFOs that might give more information about the question of a possible secret conflict with some kind of off-planet intelligence.
 
-One source that emerged this week is a man from the Navajo American Indian Nation who joined the United States Regular Army on July 27, 1977, when he was 23 years old. His name is John T. Vasquez, and I think you've had him on another one of your programs, Art. But I don't think that he has- his story has been shared on Dreamland.
+One source that emerged this week is a man from the Navajo American Indian Nation who joined the United States Regular Army on July 27, 1977, when he was 23 years old. His name is John T. Vasquez, and I think you've had him on another one of your programs, Art. But I don't think that his story has been shared on Dreamland.
 
 [00:02:21] Art Bell:  
 Okay.
@@ -282,7 +282,7 @@ And so at 16, you know, so here I am at 26. I'm thinking, "Well, I know they exi
 Wow!
 
 [00:27:49] Katharina Wilson:  
-Just odd things that, and at the time, of course, I thought it was crazy because I had not read a book about UFOs, much less about the abduction phenomenon.
+Just odd things that, and at the time, of course, I thought I was crazy because I had not read a book about UFOs, much less about the abduction phenomenon.
 
 [00:27:58] Art Bell:  
 Sure.
@@ -508,7 +508,7 @@ Well, not really. They haven't sat me down and said, "Okay, Katharina, we want y
 Mm-hmm.
 
 [00:46:30] Katharina Wilson:  
-Have pretty much had to experience and, you know, sort out, assimilate all the things that have happened to me and tried to figure out what's going on myself. It's- you know, I am not one of the people that get a lot of answers told to me. I mean, they don't just sit me down and tell me things. It's- I have to learn it for myself and figure it out for myself.
+I have pretty much had to experience and, you know, sort out, assimilate all the things that have happened to me and tried to figure out what's going on myself. It's- you know, I am not one of the people that get a lot of answers told to me. I mean, they don't just sit me down and tell me things. It's- I have to learn it for myself and figure it out for myself.
 
 I do believe that there is there is quite a bit of information that I am not remember- conscious- remembering consciously that I think that they probably have told me more as to the whys, you know, of what they're doing than I'm consciously remembering.
 
@@ -609,7 +609,7 @@ I've had a complete psychological evaluation with a psychologist that did not be
 Yeah, and for the sake of the discussion, his conclusions are perhaps more interesting. The one who did not believe.
 
 [00:56:58] Katharina Wilson:  
-The one who did not believe. me that. Well, I did at my last meeting with him. I asked him if he believed in UFOs. This wasn't something we really discussed. But at the end, he he knew that I believed in them because I'd had that sighting and everything. But this was prior to the UFO investigation.
+The one who did not believe. He told me that. Well, I did at my last meeting with him. I asked him if he believed in UFOs. This wasn't something we really discussed. But at the end, he he knew that I believed in them because I'd had that sighting and everything. But this was prior to the UFO investigation.
 
 [00:57:21] Art Bell:  
 Right.

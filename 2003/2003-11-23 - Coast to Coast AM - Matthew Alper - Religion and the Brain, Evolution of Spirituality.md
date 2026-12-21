@@ -1417,10 +1417,10 @@ Well, it may be that you don't get phone privileges in hell. I mean, I'm not sur
 On the other hand, that's a good comment because, well, first of all, it's very-it's usually when they ask somebody to, you know, make contact with the deceased that, you know, it's not like, well, it only works like one out of every ten times. You know, they generally say, "Okay, give me a thousand bucks and I'll get you to talk with the dead." And sure, they're, you know, they're-it's just-it's an amusing comment that you know they're never in hell; they're always in some nice place, and everyone's content because.
 
 [02:17:53] Art Bell:  
-Well, it's not really because they would take your phone card in hell. You know, they would. You're not getting down there with a phone card. Oh, heaven! Heaven
+Well, it's not really because they would take your phone card in hell. You know, they would. You're not getting down there with a phone card. Oh, heaven!
 
 [02:18:00] Matthew Alper:  
-Gives you a phone card. You have a communal privileges.
+Heaven gives you a phone card. You have communal privileges.
 
 [02:18:03] Art Bell:  
 I'm going to have to introduce you to some of the EVP people. East of the Rockies, you're on the air with Matthew Alper. Hi.
