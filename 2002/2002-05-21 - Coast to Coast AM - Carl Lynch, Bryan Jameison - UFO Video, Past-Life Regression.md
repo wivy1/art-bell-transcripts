@@ -2447,7 +2447,7 @@ This conversation couldn't have been a better segue. So basically, what you're s
 Yeah, actually.
 
 [02:30:50] Caller 11:  
-Two weeks ago, the Barbara Simpson Sylvia Browne was on, and she made a comment that the furthest back she's been able to regress anyone was a maximum of 50 lives, including herself.
+Two weeks ago, with Barbara Simpson, Sylvia Browne was on, and she made a comment that the furthest back she's been able to regress anyone was a maximum of 50 lives, including herself.
 
 [02:30:59] Bryan Jameison:  
 Okay.

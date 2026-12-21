@@ -3164,16 +3164,10 @@ Have you had polk fish?
 No, I don't think so. Why? Why do you ask?
 
 [02:49:21] Caller 19:  
-Well, my father's Native American, and we had polk fish every year until I was like six years
+Well, my father's Native American, and we had polk fish every year until I was like six years old.
 
-[02:49:29] Art Bell:  
-Fish that
-
-[02:49:30] Unknown Speaker 14:  
-Has
-
-[02:49:34] Caller 19:  
-Been buried in the permafrost
+[02:49:29] Caller 19:  
+Polk fish is fish that has been buried in the permafrost
 
 [02:49:37] Art Bell:  
 For oh oh
