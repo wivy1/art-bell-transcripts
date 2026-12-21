@@ -20,7 +20,7 @@ It's a big thrill to be talking to you. You're a really great man.
 Thank you.
 
 [00:15:31] Caller 1 (Steve):  
-I had an experience a couple weeks ago. After staying up late listening to your show, came home from work on Monday. Got home about 5 p.m., felt really dog tired. Got in the shower, shaved, left you know, put out water and food for my cats, and went to sleep. Slept really hard, had some really vivid dreams. Woke up feeling totally refreshed. Expected it to be about 9:30 or 10 at night. Fell asleep about 5:30. I get up, go in the bathroom, look. There's like a five o'clock shadow. Cats had drank most of the water, eat most of the food.
+I had an experience a couple weeks ago. After staying up late listening to your show, came home from work on Monday. Got home about 5 p.m., felt really dog tired. Got in the shower, shaved, left you know, put out water and food for my cats, and went to sleep. Slept really hard, had some really vivid dreams. Woke up feeling totally refreshed. Expected it to be about 9:30 or 10 at night. Fell asleep about 5:30. I get up, go in the bathroom, look. There's like a five o'clock shadow. Cats have drank most of their water, eaten most of their food.
 
 [00:16:11] Art Bell:  
 Ooh.

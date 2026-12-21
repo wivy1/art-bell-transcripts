@@ -257,7 +257,7 @@ Okay, let's paint some a picture. Let me paint a picture here for a couple of mi
 South of the bright-ray crater Copernicus.
 
 [00:32:39] Edgar Mitchell:  
-Yeah, just a bit south of Copernicus, and a little bit to the east of Copernicus. The Apollo 12 mission was almost directly south of Copernicus. We're just a bit east of that. We're a couple hundred miles apart, or maybe a little more. The immediate location of Apollo 14. Let's picture this. Picture a strip about a mile or a mile and a half running east to west, slightly tilted northeast southwest. About a mile and a half long and maybe a hundred a hundred yards wide. Now that little rectangular strip represents the area of investigation of the Apollo 14 crew.
+Yeah, just a bit south of Copernicus, and a little bit to the east of Copernicus. The Apollo 12 mission was almost directly south of Copernicus. We're just a little bit east of that. We're a couple hundred miles apart, or maybe a little more. The immediate location of Apollo 14. Let's picture this. Picture a strip about a mile or a mile and a half running east to west, slightly tilted northeast southwest. About a mile and a half long and maybe a hundred a hundred yards wide. Now that little rectangular strip represents the area of investigation of the Apollo 14 crew.
 
 [00:33:27] Richard C. Hoagland:  
 The area of
@@ -449,7 +449,7 @@ I think that's what you're looking at is optical effects.
 Well, but wait a minute. We've had four years of a lot of people, a lot of photographic experts that have looked at this film. We had eight scientists standing with us on the dais of the National Press Club in Washington. People who don't want to look silly and get egg on their face, who did not commit to go in public and talk about this without a lot of soul searching and a lot of looking at this data. You mean we're all mistaking this? We're you're the only one that can be right about this, and we all.
 
 [00:52:43] Edgar Mitchell:  
-I don't know. Not saying that at all. Not saying that at all. But I am saying that you're pushing your data much, much too hard. That there's got to be other explanation.
+No, no, no. I'm not saying that at all. I'm not saying that at all. But I am saying that you're pushing your data much, much too hard. That there's got to be other explanations.
 
 [00:52:56] Richard C. Hoagland:  
 No way. Why does there have to be?

@@ -472,7 +472,7 @@ Yeah. Good evening, Art.
 Good evening.
 
 [00:37:44] Caller 10 (Robert):  
-Yeah, Robert up in Marysville, California.
+Yeah, this is Robert up in Marysville, California.
 
 [00:37:46] Art Bell:  
 Yes, sir.

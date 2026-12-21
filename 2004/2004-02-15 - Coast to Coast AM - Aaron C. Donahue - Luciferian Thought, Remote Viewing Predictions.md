@@ -2227,7 +2227,7 @@ Yes, very much so.
 There, I mean, it's not dead on with what you're saying, but
 
 [02:47:59] Aaron C. Donahue:  
-It's amazing. Not all that close. But yeah, there's some similarities there. There's some similarities in a lot of things.
+It's amazing. Not all that close. But yeah, there's some similarities there. There's some similarities, a lot of signs.
 
 [02:48:05] Art Bell:  
 Okay, East of the Rockies. We're kind of short on time. You're on the air with Aaron Donahue. Hello.

@@ -1540,7 +1540,7 @@ No kidding. So there's just not a thing to it?
 No, there's not. I mean, people can find water, but that doesn't mean they're that that they're doing it by that effect. It's just that there's a lot of groundwater, and if you make enough guesses, you're going to be right.
 
 [01:56:37] Art Bell:  
-Well, the well, the word agnostic or atheist more likely describe you.
+Would the word agnostic or atheist more likely describe you?
 
 [01:56:43] Michael Shermer:  
 Well, honestly, I'm not crazy about labels. Agnostic is fine.
@@ -2062,7 +2062,7 @@ It is all an act. Yep. There's nobody communicating.
 Nope. Absolutely not. I to me, there's no gray area in this one at all. It's pure fraud.
 
 [02:30:18] Art Bell:  
-There is the what's the harm? Question though again
+There is the “what's the harm?” question, though, again.
 
 [02:30:22] Michael Shermer:  
 Yeah, well, I mean what's the harm of lying to people? Well, if somebody is committing fraud, what's the harm of bank scams? Well, because it's a scam, it's wrong, it's immoral, it cheats people out of their money and their well-being and so on. It's wrong.
