@@ -407,10 +407,10 @@ I say I once you get them going. I guess.
 Yeah, when you get one going, they all start.
 
 [00:37:43] Art Bell:  
-I didn't notice any specific harmony there, but really, but
+I didn't notice any specific harmony there.
 
 [00:37:47] Caller 6 (Karen):  
-They just think that's their kind of singing.
+Not really, but they just think that's their kind of singing.
 
 [00:37:51] Art Bell:  
 Oh, bless your heart! Thank you.

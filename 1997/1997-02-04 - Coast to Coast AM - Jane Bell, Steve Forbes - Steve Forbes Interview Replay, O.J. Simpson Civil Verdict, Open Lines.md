@@ -544,7 +544,7 @@ Okay.
 Do you have any idea where Wilmington, California, is?
 
 [00:52:36] Caller 6 (John):  
-No idea.
+No, I don't.
 
 [00:52:37] Art Bell:  
 I don't either. But I talked to a guy up in Oregon who said that there was a few days ago a big UFO bunch of sightings in that area. And get this, brace yourself. A 1950s vintage automobile fell out of the sky in Wilmington, California. And they roped off the whole area. And nobody knows much about it. But I talked to a man who does know about it. Now my immediate question was Ford or Chevy. But there is no report on that yet. I'm serious. Some kind of automobile.
