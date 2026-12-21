@@ -1411,7 +1411,7 @@ Yeah,
 We absolutely are. And people are stuck in old belief systems that have not served us. That were created and put into place to control us. And now we have created sophisticated technology. And you know, God bless Philip Corso for coming forward with this little piece of information that he had, and others like Richard Hoagland and Robert Morning Sky and all of them. You know, they've all contributed. If you put it all together, Art, you know, including your work, which I've not read, but what I've heard about, they're all pieces of the puzzle, and it shows clearly shows that what we've been taught has been the CliffsNotes version of the truth. That there is a whole other thing going on here. There absolutely is, and it isn't going to wait for us. It is coming anyway, because it's time for us to evolve. It absolutely is.
 
 [01:56:05] Art Bell:  
-Then I presume you already know. When you say it is time for us to evolve, you know what comes next.
+Then I presume you already know. When you say "it is time for us to evolve," you know what comes next?
 
 [01:56:16] Alex Collier:  
 I know about probabilities. I know about probabilities, and that's the only way I'll present it as a probability.
@@ -1546,7 +1546,7 @@ There are none.
 But you do mention something about discoveries that, in all probability, staying with you here, will be made in the next decade, ten years. What do you see ahead? Just immediately ahead, ten years.
 
 [02:11:33] Alex Collier:  
-Okay. According to the Andromedans, these are the highest probabilities of things that are going to occur the next ten years. Now, I gave this information in 1994, and some of these things that I'm going to read have come about. For example, between June and October of 2003, there is a strong probability that we will wake up one morning and the moon will no longer be there.
+Okay. According to the Andromedans, these are the highest probabilities of things that are going to occur in the next ten years. Now, I gave this information in 1994, and some of these things that I'm going to read have come about. For example, between June and October of 2003, there is a strong probability that we will wake up one morning and the moon will no longer be there.
 
 [02:12:03] Art Bell:  
 What?

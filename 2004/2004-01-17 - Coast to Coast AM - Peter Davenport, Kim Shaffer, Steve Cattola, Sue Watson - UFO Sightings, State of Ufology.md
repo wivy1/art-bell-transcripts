@@ -309,7 +309,7 @@ His job.
 Yeah.
 
 [00:26:08] Peter Davenport:  
-He is an investigator, and he said, "Look, I've got 30 years plus in this business, I do not. If I go on a program,"
+He is an investigator, and he said, "Look, I've got 30 years plus in this business. If I go on a program,"
 
 [00:26:19] Art Bell:  
 Yeah.
@@ -1204,7 +1204,7 @@ He said, "In all of the data you have collected that we see on your website, is 
 Right.
 
 [01:43:09] Peter Davenport:  
-This was one incident in which I was almost stunned to silence for I estimate three to five seconds, saying to myself, "Good mother of all creation, if you people don't know, do not know the question, the answer to that question you've just posed to me.
+This was one incident in which I was almost stunned to silence for I estimate three to five seconds, saying to myself, "Good mother of all creation, if you people do not know the answer to that question you've just posed to me,
 
 [01:43:27] Art Bell:  
 That's right.
