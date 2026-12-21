@@ -610,7 +610,13 @@ You just hear about this ongoing mess.
 Oh yeah, I hear about it. I don't hear anything, and I don't have time to pay attention to people like that. You know, it's difficult enough to try to keep an eye and a finger on the pulse of what's happening,
 
 [01:15:20] Art Bell:  
-And the same people, And the same people.
+And the same people.
+
+[01:15:22] Caller 10 (Bill):  
+Huh?
+
+[01:15:23] Art Bell:  
+And the same people.
 
 [01:15:24] Caller 10 (Bill):  
 Yeah, and the same people. I mean, any anybody that you know, anybody that's on it. I'm going to save the world with my uniform and my followers trip. I mean, but another thing, I've often in the last year that I've been listening to you, which is highly unusual for me, and I didn't really know why because after a while I realized that you know this new age wisdom is really kind of rehashed and recycled in a lot of ways.

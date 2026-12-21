@@ -865,10 +865,10 @@ All right.
 So we go in there and you know we stayed overnight. And the lady who was the curator of this location, she was explaining the history of it, the people that owned it. It was a doctor that had originally built it, and in this clip, you're going to hear her say she's actually looking through a picture book, and you hear her say, "This was, yeah, this was the main guy." His name was Dr. Edward Woodruff. And then she turns the page, and they says, and you'll hear her say, and this is his wife. And then you hear this old gruff man say, very feisty. And it's almost like this man is saying, you know, she was, in fact, referring -
 
 [01:16:51] Art Bell:  
-To his wife as being very feisty is how
+To his wife as being very feisty, is that what you mean?
 
 [01:16:54] Brendan Cook:  
-We mean. And you know, I was telling Barbara when we heard this, and this may show what I'm into a little bit, but it reminded me of the old Monty Python sketch, the nudge nudge, wink wink sketch.
+And you know, I was telling Barbara when we heard this, and this may show what I'm into a little bit, but it reminded me of the old Monty Python sketch, the nudge nudge, wink wink sketch.
 
 [01:17:05] Art Bell:  
 Right.
