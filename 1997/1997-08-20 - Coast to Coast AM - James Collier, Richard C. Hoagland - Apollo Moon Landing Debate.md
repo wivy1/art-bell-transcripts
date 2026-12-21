@@ -256,13 +256,13 @@ I think James was in the final preparations for his book, and he and I talked, a
 James? Is is your book out?
 
 [00:29:38] James Collier:  
-No, the book is not. So let's start from here. I started to do a book called *Was It Only a Paper Moon?* for my publishing, the company I work for in New York called Victoria House Press, which is the same one that did *Votescam*. And the way I got that was a
+No, the book is not. So let's start from here. I started to do a book called *Was It Only a Paper Moon?* for my publishing, the company I work for in New York called Victoria House Press, which is the same one that did *Votescam*. And the way I got that was a guy...
 
 [00:29:54] Art Bell:  
 Great title, by the way.
 
 [00:29:54] James Collier:  
-Oh, thank you. My wife Phyllis figured that was. Who's also a writer and co-writer with this on me, a guy named Ralph Rene came to me, and he's quite famous out there in America for a book called NASA Mooned America.
+Oh, thank you. My wife Phyllis figured that one out. Who's also a writer and co-writer with this on me, a guy named Ralph Rene came to me, and he's quite famous out there in America for a book called NASA Mooned America.
 
 [00:30:10] Art Bell:  
 Right.
