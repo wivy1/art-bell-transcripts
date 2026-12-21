@@ -17,7 +17,7 @@ Glad to be on, Art.
 Great to have you. How's the weather in New York?
 
 [00:05:46] Michio Kaku:  
-The weather is fine. In fact, you know, I've been actually gone from New York for the last three weeks. I've been on a book tour around the country, and I want to say that every time I did a book signing in Milwaukee or Madison or Berkeley or Los Angeles, people would come up to me and say that I heard you on the Art Bell show. So, with every city I was in, there were always people that were fans of yours that wanted to be there at the book signing because they heard me on your show.
+The weather is fine. In fact, you know, I've been actually gone from New York for the last three weeks. I've been on a book tour around the country, and I want to say that every time I did a book signing in Milwaukee or Madison or Berkeley or Los Angeles, people would come up to me and say that I heard you on the Art Bell show. So whatever city I was in, there were always people that were fans of yours that wanted to be there at the book signing because they heard me on your show.
 
 [00:06:13] Art Bell:  
 That's a good thing, I think. Wonderful. All right. I've got several places I would like to go right away. First of all, there was I've got from Florida today. Today, the article is entitled "First Observation of Space-Time Distortion by Black Holes." A release by NASA. "Astronomers using NASA's Rossi X-Ray Timing Explorer or RXTE spacecraft said today they have observed a black hole that is literally dragging space and time around itself as it rotates. This bizarre effect called frame dragging is the first evidence which apparently supports a prediction made in 1918 using Einstein's theory of relativity."
@@ -1079,7 +1079,7 @@ Will it be aware of itself?
 Eventually, I think it will be. It'll have silicon consciousness. It's not going to have consciousness just like ours. However, it will be indistinguishable from our consciousness. That is, we'll be able to make machines now, in mid-century, that for all intensive purposes are conscious. Now we can debate whether or not they understand that water is wet. Do they really feel the wetness of water? Right? It's just a piece of silicon sitting on a table. Right? We can debate that point. But for all intensive purposes, if you talk to it, joke with it, exchange conversation with it, it acts like a human being.
 
 [02:02:45] Art Bell:  
-All right. Well, I have after the break here. I have a critical question for you, and I sure I'm sure you can see it coming. And that question involves if we have that computer today or get it 30 years from now, and it looks at us logically, dispassionately, without the emotions. What would it likely decide with regard to our fates? We might contemplate that one. Top of the hour break. I'm Art Bell, and my guest is Professor Michio Kaku. We'll be right back.
+All right. Well, I have after the break here. I have a critical question for you, and I'm sure you can see it coming. And that question involves if we had that computer today or get it 30 years from now, and it looks at us logically, dispassionately, without the emotions. What would it likely decide with regard to our fates? We might contemplate that one. Top of the hour break. I'm Art Bell, and my guest is Professor Michio Kaku. We'll be right back.
 
 [02:03:43] Ross Mitchell (recording):  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
@@ -1310,7 +1310,7 @@ I'm in Buffalo, New York.
 Buffalo. Okay.
 
 [02:30:39] Caller 5:  
-I'm very glad to have gotten through. Dr. Kaku, fantastic book. You've been talking about AI the last few minutes, and you brought up the notion of what would happen if self-aware machines turn their gaze on us and look dispassionately, without emotion, utterly logical.
+I'm very glad to have gotten through. Dr. Kaku, fantastic book. You've been talking about AI the last few minutes, and you brought up the notion of what would happen if self-aware machines turned their gaze on us and looked dispassionately, without emotion, utterly logical.
 
 [02:30:58] Art Bell:  
 Saw us languishing, or worse yet, destroying ourselves as a Type Zero civilization.
@@ -1493,7 +1493,7 @@ Mm-hmm. You know, yeah, we've got a fellow working on that right now in Iraq.
 Right, but also on the question of time machines, you know, time
 
 [02:48:42] Art Bell:  
-Travel,
+Time travel.
 
 [02:48:42] Michio Kaku:  
 Time travel, right? That used to be considered ridiculous and beyond the pale, but that's not true anymore. And as I documented in my book *Hyperspace*, and also again in *Visions*, there are whole groups of physicists now, not just isolated pockets, but whole groups of physicists that are pursuing the paradoxes and what it would take to design a machine that would then take you back into the past. And Scientific American, Physical Review, many magazines now have published scores of articles on these things. And even Stephen Hawking, my friend, Stephen Hawking, last year made the announcement that he also believes that time travel is possible.
@@ -1532,7 +1532,7 @@ West Haven, Connecticut.
 Okay.
 
 [02:51:47] Caller 6:  
-May I present a very simple and possible, one possible definition of negentropy, with which to explain the superiority of a one-world government, sir. First, I'd like to point out that the only thing that was certain of is that the speed of light is three hundred thousand, three hundred million meters per Earth ship second. Yes. Say three hundred thousand, three hundred million meters per second is not specific enough.
+May I present a very simple and possible, one possible definition of negentropy, with which to explain the superiority of a one-world government, sir. First, I'd like to point out that the only thing that we're certain of is that the speed of light is three hundred thousand, three hundred million meters per Earth ship second. Yes. Say three hundred thousand, three hundred million meters per second is not specific enough.
 
 [02:52:28] Michio Kaku:  
 Go on.
@@ -1640,7 +1640,7 @@ Doctor, just a speculative question. Suppose you were to discover something like
 That's a good question. You know,
 
 [03:02:09] Art Bell:  
-It is a good question. Think about it during the break. We'll be right back. This is Coast to Coast AM. I'm Art-
+It is a good question. Think about it during the break. We'll be right back. This is Coast to Coast AM. I'm Art Bell.
 
 [03:03:58] Ross Mitchell (recording):  
 Ourselves in the Kingdom of Nye from east of the Rockies, dial 1-800-825-5033. That's 1-800-825-5033. From west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255. That's 1-800-618-8255. First-time callers, dial Art at area code 702-727-1222. 702-727-1222. This is Coast to Coast AM with Art Bell. Now again, here's Art.
