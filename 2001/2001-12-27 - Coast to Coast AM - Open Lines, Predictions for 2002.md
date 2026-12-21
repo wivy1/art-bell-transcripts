@@ -763,7 +763,7 @@ Okay.
 All right.
 
 [01:01:19] Art Bell:  
-Thank you very much. Would very much like to have somebody of that stature on the program. Talk about the state of the Church. Oliver Malachi Martin, boy, he really was something. Just an amazing, amazing, amazing man. I'm so honored that I had such a close relationship with him and got to interview him as many times as I did. He was just an amazing. Has to be one of the amazing men of the century, really. West of the Rockies, you are on the air. Hello.
+Thank you very much. Would very much like to have somebody of that stature on the program. Talk about the state of the Church. Father Malachi Martin, boy, he really was something. Just an amazing, amazing, amazing man. I'm so honored that I had such a close relationship with him and got to interview him as many times as I did. He was just an amazing. Has to be one of the amazing men of the century, really. West of the Rockies, you are on the air. Hello.
 
 [01:01:57] Caller 13 (Ray):  
 Oh, yes, is this Art Bell?
@@ -2578,7 +2578,7 @@ Right, right,
 All right, okay.
 
 [02:36:11] Caller 37 (Illy):  
-Anyway, my prediction is that well, one of them is going to come true. It's going to be a palindrome year, but my real prediction is that Cheney is going to have to leave office because of illness.
+Anyway, my prediction is that well, one of them is going to come true. It's going to be a palindromic year, but my real prediction is that Cheney is going to have to leave office because of illness.
 
 [02:36:26] Art Bell:  
 Well, he's been close to it already. It could certainly happen.
