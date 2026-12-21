@@ -312,7 +312,7 @@ And Keith on the right-hand side has put a thing called Nine Nineteen Hoagland I
 Okay,
 
 [00:21:49] Richard C. Hoagland:  
-And that will take you to it. We're going to go through these by...
+And that will take you to a series. We're going to go through these by...
 
 [00:21:52] Art Bell:  
 A series of photographs.
@@ -500,8 +500,11 @@ Yeah, this is wow. This is not the only data we got. We've got data from unmanne
 [00:33:14] Art Bell:  
 Yeah, yeah. All this data corroborating, not this photograph, but no.
 
-[00:33:19] Richard C. Hoagland:  
-The general idea of ancient glass structures. I mean, look, NASA in its own projected plans when they did some contracting in the '60s, looking toward a vigorous space program. What the hell happened with that? By the way,
+[00:33:19] Art Bell:  
+The general idea of ancient glass structures.
+
+[00:33:23] Richard C. Hoagland:  
+I mean, look, NASA in its own projected plans when they did some contracting in the '60s, looking toward a vigorous space program. What the hell happened with that? By the way,
 
 [00:33:34] Art Bell:  
 You know, I really hope you're right, Richard. Honest to God, I hope you're right.
@@ -2670,7 +2673,7 @@ Yes. Oh, very nice. Finally, I'm so happy to be on. It's glad to hear you back, 
 Thank you.
 
 [02:45:18] Caller 8:  
-I guess my question for Richard is if he could talk. And Richard, I'm a big fan of yours too. And Mike Bara's, I love all your work. What is the Vatican looking at there at that Mount Graham Observatory? And I'll take my question off the air. Thank you very much.
+I guess my question for Richard is if he could talk about... And Richard, I'm a big fan of yours too. And Mike Bara's, I love all your work. What is the Vatican looking at there at that Mount Graham Observatory? And I'll take my question off the air. Thank you very much.
 
 [02:45:34] Art Bell:  
 That'd be your answer, and we'll give it to you all right. Yes, the Vatican has an observatory. They certainly do. A lot of people don't know that. Go ahead, Richard.
@@ -3008,7 +3011,7 @@ Okay, turn the radio off. Yes, Roswells to you, Art. It's good to hear you back.
 Thank you. Thank you.
 
 [03:06:11] Caller 15:  
-And I'd like to ask a question on the photograph on the moon that shows what looks like a space helmet. Is that on the NASA files that can be downloaded now from the guys?
+And I'd like to ask a question on the photograph on the moon that shows what looks like a space helmet. Is that on the NASA files that can be downloaded now from the guy?
 
 [03:06:23] Richard C. Hoagland:  
 Oh, okay. He's talking about what we call either Data's head or C-3PO.
