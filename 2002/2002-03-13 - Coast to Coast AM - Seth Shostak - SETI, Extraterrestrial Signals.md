@@ -546,7 +546,7 @@ Right. And it had a small micro switch on it, a small little toggle switch. It h
 Oh, I remember that. Yeah. Yeah. Okay. So, in other words, the bulb was inside the banana, so it radiated light.
 
 [00:52:19] Seth Shostak:  
-Well, actually, the bulb was on the outside of the banana. Now it would have been really cool if it was inside and the banana was somewhat opaque, and that that would have introduced manufacturing details. I had to build this in my bedroom.
+Well, actually, the bulb was on the outside of the banana. No, it would have been really cool if it was inside and the banana was somewhat opaque, and that that would have introduced manufacturing details. I had to build this in my bedroom.
 
 [00:52:30] Art Bell:  
 I see. All right. Somebody writes already on my. You know, I get these computer messages while I'm doing the show, and in in build up on our website, let's see. It's Eric from Bartlesville, Oklahoma, says the comment in tonight's guest info is somewhat misleading. It says, quote, "Real life basis for the story portrayed in Contact." Sounds a bit exaggerated. You must admit, but it isn't. It is not really, is it? I mean yourself and Jill Tarter. I believe Jill Tarter was the model for Jodie Foster's a character in Contact, wasn't she?
@@ -908,11 +908,8 @@ That wasn't that much money, really, was it?
 [01:21:54] Seth Shostak:  
 No, it was. It amounted to about three cents per taxpayer per year.
 
-[01:21:58] Art Bell:  
-So
-
 [01:21:59] Seth Shostak:  
-I can't say that that's a whole lot of money. It didn't impress my neighbor when he heard he was going to save three cents, and his his next door neighbor was going to be out of a job. Yes. But as it turned out, I wasn't because of the generosity of some people who have given and continue to give the institute money so that we can continue the research. But I think that the small number of people is a consequence of that funding. But really, my point is this: the number of people that are involved in SETI is really quite small. It's a very highly technical exercise, of course, and it's based on our best astronomical and, for that matter, physical knowledge. We do the best experiment we can based on what we know about the universe and what we know about how to build instrumentation. There are far more people, of course, involved in looking into claims that you know the aliens are afoot in the land or buzzing the countryside and so forth. And so it seems a little odd that they would say, "Well, we've got thousands of people that are doing that, but you two dozen people who are doing this other thing should really stop what you're doing and do what we're doing."
+So I can't say that that's a whole lot of money. It didn't impress my neighbor when he heard he was going to save three cents, and his his next door neighbor was going to be out of a job. Yes. But as it turned out, I wasn't because of the generosity of some people who have given and continue to give the institute money so that we can continue the research. But I think that the small number of people is a consequence of that funding. But really, my point is this: the number of people that are involved in SETI is really quite small. It's a very highly technical exercise, of course, and it's based on our best astronomical and, for that matter, physical knowledge. We do the best experiment we can based on what we know about the universe and what we know about how to build instrumentation. There are far more people, of course, involved in looking into claims that you know the aliens are afoot in the land or buzzing the countryside and so forth. And so it seems a little odd that they would say, "Well, we've got thousands of people that are doing that, but you two dozen people who are doing this other thing should really stop what you're doing and do what we're doing."
 
 [01:23:03] Art Bell:  
 No, I'm not an advocate of that at all. I'm not at all. I think that what you're doing is very, very, very important and may yet yield results. Although SETI began in 1960. Now that's four decades of looking real hard, and still you have not heard anything that you call a sustainable Wow signal. How far how far through it are you, and is there now reason to be discouraged?
@@ -1473,10 +1470,10 @@ But actually, it could be used for SETI, couldn't it? In other words, those dish
 It could, it could, but it's actually not so good for it. It's it it would be quite expensive to set up receivers for that particular instrument, and there's not much point because if you took all 27 of those antennas out there and moved them down to Puerto Rico, I mean that's you know a fairly expensive moving job. But if you did that and dropped them into this dish outside the window where I'm sitting, they'd get lost. They would. This thing's four times larger than all of them put together.
 
 [02:02:08] Art Bell:  
-Yes. Okay.
+Yes.
 
 [02:02:09] Seth Shostak:  
-So you know, but never mind that. I mean, I think Gene's real question is, if we were to find a signal, wouldn't you know the government cover it all up?
+Okay, so, you know, but never mind that. I mean, I think Gene's real question is, if we were to find a signal, wouldn't you know the government cover it all up?
 
 [02:02:17] Art Bell:  
 That's right.

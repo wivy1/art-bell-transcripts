@@ -2762,7 +2762,13 @@ I don't doubt that you wholeheartedly believe in your own work, Richard. Not for
 Well, not only do I believe in it, but there are a lot of other people that believe in it.
 
 [01:56:54] Art Bell:  
-Yeah. There's a large segment of your audience that believe in it. Yeah, I don't doubt that. You know, your sincerity is real. Your enthusiasm, perhaps, is as some gentleman recently said, perhaps overexuberant at times. When referring to our economy, you tend to be overexuberant. I'm, but I'm weighing this, Richard, and I.
+Yeah.
+
+[01:56:54] Richard C. Hoagland:  
+There's a large segment of your audience that believe in it.
+
+[01:56:54] Art Bell:  
+Yeah, I don't doubt that. You know, your sincerity is real. Your enthusiasm, perhaps, is as some gentleman recently said, perhaps overexuberant at times. When referring to our economy, you tend to be overexuberant. I'm, but I'm weighing this, Richard, and I.
 
 [01:57:19] Richard C. Hoagland:  
 Well, you have proposed a very reasonable idea here.

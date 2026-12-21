@@ -526,7 +526,7 @@ But he's being he's being very very literal here. He's saying, "Look, if I can't
 Yeah, and I'll give give a point of view, and perhaps the listener will learn something from it. Perhaps not. There are many people I've worked with who say they can't recall even even in practices such as past life exploration. After all, if a person wants to explore past lives, well, how are you going to do it without exploring past lives? The memory is the issue, and there are a lot of psychologists and psychiatrists who have a lot of information about the experimental tests of memory and what is good memory and what is false memory and so forth. And so, with all of these controversies, I don't know if my comment will do much. But the the point of view that I would like to express is that people, in my opinion, will go through an experience over and over and over. The educational model says, if I don't like math in the third grade, I may not like math in the sixth grade, I may not like math in the ninth grade, but I'm going to get math over and over and over until I either drop out of school and say to hell with it, or until I say I'm going to deal with mathematics. That's
 
 [01:04:39] Art Bell:  
-A depressing thought, actually.
+That's a depressing thought, actually.
 
 [01:04:41] R. Leo Sprinkle:  
 And so, if a person wishes, he or she could say it doesn't really matter whether I remember my past lives or not, because I'm going to be in a family of souls. I'm going to be in relationships. I'm going to be facing the questions of greed, of anger, of fear in every lifetime. And so, the lessons will be coming to me, whether I think they come from past lives or not.
@@ -735,7 +735,7 @@ How about you, doctor?
 I'll be seventy in August.
 
 [01:23:45] Caller 1:  
-I'll see that.
+Well, see that.
 
 [01:23:46] R. Leo Sprinkle:  
 We are sixty-nine. Close call.

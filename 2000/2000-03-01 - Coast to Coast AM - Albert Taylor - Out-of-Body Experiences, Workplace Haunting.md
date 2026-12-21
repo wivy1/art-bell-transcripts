@@ -68,10 +68,10 @@ That's what I was thinking.
 Very bad.
 
 [00:19:59] Caller 1:  
-I've been hearing, you know, because we have hallways here, and
+I've been hearing, you know, because we have hallways in here.
 
 [00:20:01] Art Bell:  
-I just. And what what have you heard?
+And what have you heard?
 
 [00:20:03] Caller 1:  
 I hear I hear people running down the hallways and things.
@@ -3124,10 +3124,7 @@ All right, west of the Rockies, you're on the air with Dr. Albert Taylor. Cheeri
 Good morning, Art. Good morning, Albert.
 
 [03:21:08] Art Bell:  
-Hi. Oh, you're too kind of weak. You're going to have to yell out as
-
-[03:21:10] Caller 17 (Leonard):  
-Where.
+Hi. Oh, you're too kind of weak. You're going to have to yell at us.
 
 [03:21:11] Art Bell:  
 Where are you?
