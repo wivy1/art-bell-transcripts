@@ -251,7 +251,7 @@ Well, technically, I suppose it's not really. It's sort of defying gravity. It's
 Yeah, well, if you were to set this up and disconnect the batteries from it, it would fall over. It would tip over.
 
 [00:44:58] Art Bell:  
-But that's a very good point. So those servos have to run for it to do its balancing act.
+But that's a very good point. That's a very good point. So those servos have to run for it to do its balancing act.
 
 [00:45:07] Robert Steensen:  
 That's correct. It would be an excellent platform for a robotic, like a humanoid robotic device.
