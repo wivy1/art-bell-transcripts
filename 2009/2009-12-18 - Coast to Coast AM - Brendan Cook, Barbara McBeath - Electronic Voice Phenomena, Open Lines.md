@@ -1370,7 +1370,7 @@ Yep, gotcha. Do you think that what you were hearing on the radio in those small
 No, I honestly, I don't think they were EVPs. There was a point where I thought I heard what sounded like a child, but being rational and skeptical like I am, I that could be you know jump transmission something like that. I mean, I can't say that that was any kind of EVP. The woman at the end, I do believe, was definitely. And it's just kind of odd the whole way the situation happens, where the radio malfunctions like that, and then the EVP comes in at the end.
 
 [01:49:56] Art Bell:  
-Yeah, and if she said that, that was funny. I guess she was being humored by your frustration.
+Yeah, and if she said that, "That was funny," I guess she was being humored by your frustration.
 
 [01:50:04] Brendan Cook:  
 Well, yeah, and you can tell. I mean, I'm pretty frustrated because it literally wasn't five minutes before that that I could talk to him just fine on the radio.
@@ -1403,7 +1403,7 @@ Hi, hi.
 Hi, hi.
 
 [01:52:08] Art Bell:  
-Yeah, I don't know about funny. That was I. I can hear that was and then something.
+Yeah, I don't know about "funny." "That was"... I can hear "that was" and then something.
 
 [01:52:12] Brendan Cook:  
 Mm-hmm.
