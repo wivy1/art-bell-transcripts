@@ -302,7 +302,7 @@ All right, that's 509-465-1606. It would be it's odd that your site and my site 
 Are they there?
 
 [00:46:34] Grandfather 2:  
-A different effect in the cities.
+A different effect in the cities?
 
 [00:46:36] Art Bell:  
 Yeah. In other words, will there be more trouble in the cities in America's large cities or the world's large cities with these changes?

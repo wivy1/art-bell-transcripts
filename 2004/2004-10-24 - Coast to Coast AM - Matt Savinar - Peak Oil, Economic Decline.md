@@ -650,13 +650,13 @@ Yeah, compared to the 82.5. I mean, it's a tremendous amount. We, you know, of o
 Right. All right. Have you, since you've looked at banking and you've looked at the state of oil and you can see where prices are currently scaring people a lot at 55 a barrel and headed we don't even know where. Do you? Do you know where it's headed? 55 right now.
 
 [00:53:29] Matt Savinar:  
-It may you know drop down a little bit. You know it's not. I doubt that it's going to continue to go straight up. You know you may take three steps forward and two steps back and four steps forward and three steps back and so on and so forth. But the sky is essentially the limit. And if you talk to folks who are the true experts in this, you get people such as Matt Simmons, who is the head of one of the most reputable and reliable energy investment banks in the world, who has said it's going to go to $182 barrel. It's not going to happen overnight. It's not going to happen tomorrow. But
+It may you know drop down a little bit. You know it's not. I doubt that it's going to continue to go straight up. You know you may take three steps forward and two steps back and four steps forward and three steps back and so on and so forth. But the sky is essentially the limit. And if you talk to folks who are the true experts in this, you get people such as Matt Simmons, who is the head of one of the most reputable and reliable energy investment banks in the world, who has said it's going to go to $182 barrel. It's not going to happen overnight. It's not going to happen tomorrow.
 
 [00:54:03] Art Bell:  
-What would that make the price of a gallon of gas? About seven
+But what would that make the price of a gallon of gas?
 
 [00:54:06] Matt Savinar:  
-Dollars a gallon.
+About $7 a gallon.
 
 [00:54:07] Art Bell:  
 $7 a gallon.
@@ -668,10 +668,10 @@ Just to give your listeners an idea of how devastating 180-plus oil would go wou
 Actually, I'd be interested in your estimate of when the U.S. economy, based on, I don't know, some sort of curve, will virtually collapse, not be able to handle it. At what price per gallon do we begin to collapse, Matt?
 
 [00:54:42] Matt Savinar:  
-You know that. I mean, that's a question. I call that the "When will the stuff hit the fan?" Question, and nobody knows for sure because you know there's a lot of other factors. Well, there's
+You know that. I mean, that's a question. I call that the "When will the stuff hit the fan?" Question, and nobody knows for sure because you know there's a lot of other factors.
 
 [00:54:53] Art Bell:  
-Already particles falling into the fan right now.
+Well, there's already particles falling into the fan right now.
 
 [00:54:56] Matt Savinar:  
 Yeah, that's definitely the case. The problem is, it's not just this is only one iceberg that is hitting us. We're being hit by multiple icebergs. So if the question is, all other things remaining stable, how high does the price of gas have to go before we collapse? You know, I really can't say. I can tell you this much. I don't think we have much time before the whole ship basically breaks in two, and you know.

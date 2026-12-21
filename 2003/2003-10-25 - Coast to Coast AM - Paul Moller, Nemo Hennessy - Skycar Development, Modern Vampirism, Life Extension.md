@@ -1882,14 +1882,11 @@ Well, listen, I've challenged them on this point. You know, if on the one hand y
 [02:27:31] Nemo Hennessy:  
 There's a lot of fear which is attached to death, which is deeply embedded into human beings. Sure, always been the case. And when people are attempting, and I applaud their efforts, anyone to learn to rise above the physical, to learn to leave the body in that sense, then any fear that would cause them to hesitate, to dive back in, to be shocked and therefore become more physically aware and therefore to abort that effort, that is a problem. And so, of course, the idea that there would be all kinds of lurking monsters ready to jump into your body and take over and possess you can be a source of fear. The thing is, is that for whatever reason there is, it does seem that that kind of issue is not a real problem. Secondarily, it isn't really, to my experience, an issue of a person being unable to protect themselves or something. There aren't that many bodies that are being sought, and when the occasion occurs, it's usually at a person's death. It's when someone is going to be severely injured, but there is a chance for recovery.
 
-[02:28:39] Art Bell:  
-There's
-
 [02:28:40] Nemo Hennessy:  
-Sometimes people who, in a very real sense, aren't very much there to begin with, and so as a consequence, there isn't really, if you will, an occupant. Again, the idea that we are in a body to begin with, that's
+There's sometimes people who, in a very real sense, aren't very much there to begin with, and so as a consequence, there isn't really, if you will, an occupant. Again, the idea that we are in a body to begin with...
 
 [02:28:54] Art Bell:  
-A little bit of a judgment call. A little bit of a judgment call there.
+That's a little bit of a judgment call. A little bit of a judgment call there.
 
 [02:28:57] Nemo Hennessy:  
 Oh yes,
