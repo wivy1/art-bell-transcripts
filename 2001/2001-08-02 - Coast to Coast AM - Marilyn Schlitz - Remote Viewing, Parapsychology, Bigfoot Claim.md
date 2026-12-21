@@ -722,7 +722,7 @@ Hi, Art.
 Hi. Turn your radio off for me, please.
 
 [00:27:58] Caller 2 (Frances):  
-Frances and Tricky.
+Frances and Trekkie.
 
 [00:27:59] Art Bell:  
 Hello, Frances.

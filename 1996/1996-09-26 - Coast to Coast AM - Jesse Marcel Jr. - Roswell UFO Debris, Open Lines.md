@@ -53,7 +53,7 @@ Oh yeah, it must have been one or two o'clock in the morning, and certainly very
 Oh, so no doubt you bounded out of bed and went to take a look at what was downstairs. What had he done? Just
 
 [00:04:19] Jesse Marcel Jr.:  
-Well, you know, what he did, he came in and he wanted us to wanted me to help him unload some boxes of this material from the car. We had a 1942 Buick convertible.
+Well, you know, what he did, he came in and he wanted me to help him unload some boxes of this material from the car. We had a 1942 Buick convertible.
 
 [00:04:29] Art Bell:  
 So there were boxes of
@@ -365,10 +365,10 @@ Yeah, that's right. And I, you know, I don't don't think I'd have it now.
 Huh. There have been stories that there were large crews that went out to, in quotes, vacuum up the area.
 
 [00:20:24] Art Bell:  
-Do you know anything about that? Did your dad say that?
+Do you know anything about that? Did your dad say that? He did say they vacuumed the area.
 
 [00:20:27] Jesse Marcel Jr.:  
-He did say they vacuumed the area. Yeah, those were his words, and that was when I was talking to him. I know it was today. That conversation was in 1980.
+Yeah, those were his words, and that was when I was talking to him. I know it was today. That conversation was in 1980.
 
 [00:20:38] Art Bell:  
 1980\.
@@ -3156,7 +3156,7 @@ No, no, it was another.
 Okay.
 
 [02:46:20] Caller 32:  
-Another name I hadn't heard of before. But the fellow that's doing the show, do you know the name of the guy that is? Because I don't know. I'm a I'm a blind person, so I couldn't read the credits. Do you know the fellow that is the the guy that plays Al on Home Improvement? Do you know what I'm talking about?
+Another name I hadn't heard of before. But the fellow that's doing the show, do you know the name of the guy that is? Because I don't know. I'm a I'm a blind person, so I couldn't read the credits. Do you know the fellow that is the the guy that plays Al on Home Improvement? Do you know who I'm talking about?
 
 [02:46:39] Art Bell:  
 I don't watch it, but I know who you're talking about.
