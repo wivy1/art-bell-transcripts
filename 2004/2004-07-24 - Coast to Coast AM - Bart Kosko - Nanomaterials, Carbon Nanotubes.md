@@ -1709,7 +1709,7 @@ Best book is *Heaven in a Chip*. It's the most recent of the popular books from 
 So they didn't want you putting in the fine print.
 
 [02:49:35] Bart Kosko:  
-Not a hundred pages worth. The Germans, for example, in their version of the book, insisted that it go online. I'm sure a lot of people are willing to put down the book and go click on the internet to look at the footnotes.
+Not a hundred pages worth. The Germans, for example, in their version of the book, insisted that it go online. I'm sure a lot of people are willing to put down the book and go click on the internet to look at a footnote.
 
 [02:49:45] Art Bell:  
 Ah, yeah. All right. Well, you know, you're just a total pleasure to interview, and you really are. Even though I might not agree. In fact, it's somewhat boring when we agree with each other all the time. Much better interviews come out when we have disagreements, from my point of view. Yeah. And so I might not agree with you, but you're fascinating to interview.
