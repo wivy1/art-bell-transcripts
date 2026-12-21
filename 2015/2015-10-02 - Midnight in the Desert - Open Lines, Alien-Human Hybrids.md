@@ -1218,7 +1218,7 @@ Did you get the sheet music poster that I sent you for Somewhere in Time?
 I did not.
 
 [01:07:39] Caller 17 (John):  
-Okay, been looking for a large brown manila envelope. The wife and I were out digging in an abandoned thrift store. It's about a three foot by two foot poster Somewhere in Time with sheet music on the back.
+Okay, been looking for a large brown manila envelope. The wife and I were out digging in an abandoned thrift store. It's about a three foot by two foot poster of Somewhere in Time with sheet music on the back.
 
 [01:07:52] Art Bell:  
 Wow, I will look for it.
@@ -3030,7 +3030,7 @@ He was alive, right?
 Sure, sure.
 
 [02:20:29] Caller 40 (Sharon):  
-So my grandfather, we were at my grandparents' house, his father's house, and my grandfather asked me when I was going to see him, and I said, "Oh, I don't want to go and see him." And he said, "Why not?" I said, "Well, I just try to remember him the way he was when he was alive."
+So my grandfather, we were at my grandparents' house, his father's house, and my grandfather asked me when I was going to see him, and I said, "Oh, I don't want to go and see him." And he said, "Why not?" I said, "Well, I'd just rather remember him the way he was when he was alive."
 
 [02:20:49] Art Bell:  
 That's

@@ -128,7 +128,7 @@ Did the Maya believe in what we call creation? Did they have a view?
 Yes, yes, but like I was sketching earlier, their idea is is very alien and strange to us in many ways because they believe that creation or birth happens at the end of a process.
 
 [00:17:14] Art Bell:  
-Oh, that's not really so alien. Everything is a cycle of life and death. Everything is that, and so why not truly everything, and including everything that we regard around us? Sure, I can understand that's not so alien.
+Oh, that's not really so alien. Everything is a cycle of life and death. Everything is that, and so why not truly everything, and including everything that we regard around us? Sure, I can understand that. It's not so alien.
 
 [00:17:32] John Major Jenkins:  
 Yeah, and if we look at our times, and in your book, The Quickening, I know you were pointing out many examples of this. It seems like you know our culture and our civilization, and the rate of change and the way that things are happening, it seems to be accelerating and converging on some point in the near future, at which some profound event is bound to happen.
