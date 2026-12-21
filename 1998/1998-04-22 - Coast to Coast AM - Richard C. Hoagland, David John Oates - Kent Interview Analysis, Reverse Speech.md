@@ -1064,7 +1064,13 @@ I got the perfect guy you need to talk to, and I says, Well, who's that? I said,
 Please be sure and thank him for me.
 
 [01:10:16] David John Oates:  
-Okay. Now there's two reversal here. The first one is not a. Once again, I didn't get that one dumped. It's on my website, but it says I will, and it's a word for set you up or do you harm. Okay, and couldn't play it on the air anyway. And then the next one after that is well, you could play it on Tool Time, huh? You could play it on Tool Time. Tool Time. What Tool Time?
+Okay. Now there's two reversal here. The first one is not a. Once again, I didn't get that one dumped. It's on my website, but it says I will, and it's a word for set you up or do you harm. Okay, and couldn't play it on the air anyway. And then the next one after that is well, you could play it on Tool Time, huh?
+
+[01:10:37] Richard C. Hoagland:  
+You could play it on Tool Time.
+
+[01:10:38] David John Oates:  
+Tool Time? What's Tool Time?
 
 [01:10:40] Richard C. Hoagland:  
 That's an American reference to a comedy show about home fix-it builders.

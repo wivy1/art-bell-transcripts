@@ -950,7 +950,7 @@ You hear me?
 Yes, we hear you.
 
 [01:07:22] Caller 4 (Barbara):  
-Yes, to that. Okay. This is very interesting show, and I have a lot of interest in the whole witch thing, partly because I've been very interested in it since I was a child. I kind of always thought I was a witch, and I don't know if that's fantasy, but I do have strong ESP. I live by it. I have dreams that come true on occasion. I have a lot of interaction with ghosts, and I don't know if that has anything to do with witches or not. But I listen to their advice. I'm never sure if that's what I'm doing.
+Yes, to that. Okay. This is a very interesting show, and I have a lot of interest in the whole witch thing, partly because I've been very interested in it since I was a child. I kind of always thought I was a witch, and I don't know if that's fantasy, but I do have strong ESP. I live by it. I have dreams that come true on occasion. I have a lot of interaction with ghosts, and I don't know if that has anything to do with witches or not. But I listen to their advice. I'm never sure if that's what I'm doing.
 
 [01:07:58] Art Bell:  
 You listen to the advice of ghosts?

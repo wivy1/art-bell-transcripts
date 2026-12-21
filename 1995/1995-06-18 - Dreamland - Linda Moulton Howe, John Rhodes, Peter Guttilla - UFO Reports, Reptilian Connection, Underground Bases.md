@@ -843,7 +843,7 @@ crazy question because we're about at the top of the hour. People, a lot of peop
 Excellent point. That's an excellent point, and I think the best thing we could do is try and get to that at the top after the top of the hour because that's that's an area in all itself. I can tell you that, in the very few experiences that I personally have had that I can consciously remember, was one in particular in which I was sitting in a craft that was like the interior of a Hopi Indian or Pueblo Indian kiva.
 
 [01:17:06] Art Bell:  
-All right, hold that thought. We'll be right back to you. I want to remind everybody our bulletin board service is up with putting-
+All right, hold that thought. We'll be right back to you. I want to remind everybody our bulletin board service is up with 5 nodes.
 
 [01:17:13] John Rhodes:  
 The modern religion, but the one we can most identify with is the Christian religion for the majority of people.
