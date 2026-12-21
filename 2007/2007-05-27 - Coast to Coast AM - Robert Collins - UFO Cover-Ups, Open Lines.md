@@ -78,7 +78,7 @@ Sorry, I couldn't help it.
 That's actually pretty good, my friend. J.C. made it in during the latter part of the first hour last night, and it was actually good to hear his voice.
 
 [00:17:45] Caller 2 (Mike):  
-I missed it, but all right. I wish you the best this week.
+I missed it, but, Art, I wish you the best this week.
 
 [00:17:48] Art Bell:  
 Okay, thank you very very much. It is going to be a pretty wild week around here, and I guess that's only the beginning. But there you go, east of the west of the Rockies. I'm sorry, you're on the air.
@@ -1353,7 +1353,7 @@ Meaning it has five neutrons. And also, I wanted to suggest that the next time y
 I didn't him. I didn't go that far down, you know, looking for a response to the email. I think he took on the two or three first major points in the email. There was a lot to it.
 
 [01:33:54] Caller 14:  
-Yeah. Well, the thing is, I'm on the fence on the issue. So if you know, just if I can hear like an argument, you know, the discounting all these numbers and stuff like that, and also the expert you had on a few weeks ago said that the artificial carbon dioxide in the air was makes up a fourth of the total carbon dioxide, and expert from yesterday said half. So it's just kind of confusing.
+Yeah. Well, the thing is, I'm on the fence on the issue. So if you know, just if I can hear like an argument, you know, the, just counting all these numbers and stuff like that, and also the expert you had on a few weeks ago said that the artificial carbon dioxide in the air was makes up a fourth of the total carbon dioxide, and expert from yesterday said half. So it's just kind of confusing.
 
 [01:34:23] Art Bell:  
 Yep. It's something that I think is incredibly important and potentially will affect our lives, even our lives. It could come that soon. I thought the statement that I read to you earlier this evening was pretty important stuff. And if we get that kind of sea level rise, I think there's no question about the fact that places like old Manhattan, for example, are going to be in a very, very great deal of trouble. And this makes it a gigantic topic. Now, I haven't made any absolute decisions on it. The people who are pro global warming think that it's settled science. That's what they're calling it now. That there's really no point in debating the issue anymore. It's happening. They say, Doctor Hansen, who's head of NASA's Goddard Institute, is saying essentially, it's going to happen, and we better get our heads out from wherever they are right now and begin doing something about it, or we're going to be wading in the water pretty soon. East of the Rockies, you're on the air. Hello.
@@ -1662,7 +1662,7 @@ And I have a question for you.
 Okay.
 
 [01:52:35] Caller 21 (Bethany):  
-Earlier in the week, George had a guest on that talked about reincarnation and just past life regression and things like that. And my question was, how that might fit in with time travel? To where, if you move forward or backward into time, would it be possible to meet a previous person? You know, a previous life, or so it's just kind of one of those things that I thought about that just kind of makes you go,
+Earlier in the week, George had a guest on that talked about reincarnation and just past life regression and things like that. And my question was, how that might fit in with time travel? To where, if you move forward or backward into time, would it be possible to meet a previous person? You know, a previous life. So it was just kind of one of those things that I thought about that just kind of makes you go, hmm.
 
 [01:53:01] Art Bell:  
 Well, I tend to be a believer in reincarnation.
@@ -2433,7 +2433,7 @@ Because I don't think that she can have a more wonderful daddy.
 Very kind of you. Thank you.
 
 [02:32:22] Caller 40 (Stephen):  
-You'll be able to teach her some very interesting things.
+I think you'll be able to teach her some very interesting things.
 
 [02:32:25] Art Bell:  
 I hope so.

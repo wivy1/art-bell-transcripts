@@ -1211,7 +1211,7 @@ Oh yes, exactly. And it just stood there. It was looking at me. I was looking at
 Yeah, I bet.
 
 [01:07:25] Caller 12 (Tony):  
-And it was had to be about 45 seconds. And for the longest time, I kept thinking that, Matt, why why was he standing there so long? And I thought, well, I maybe he's the one I know.
+And it was had to be about 45 seconds. And for the longest time, I kept thinking about why, why was he standing there so long? And I thought, well, I maybe he's the one I know.
 
 [01:07:45] Art Bell:  
 What do you mean the one? What do you mean the one you know?
