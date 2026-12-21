@@ -86,7 +86,7 @@ All right, you're you're now thirty six years old, huh?
 Right.
 
 [00:06:41] Art Bell:  
-Your mom, yourself.
+You're a mom yourself.
 
 [00:06:43] Stephanie:  
 Right.
