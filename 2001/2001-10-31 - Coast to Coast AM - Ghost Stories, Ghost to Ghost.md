@@ -601,7 +601,7 @@ Yeah, it kind of takes one of those. He decides he wants to take a right and go 
 Well,
 
 [00:30:01] Caller 6 (Dean):  
-Number one, I was by myself. As I look back in front, I notice all traffic is stopped, and I'm slamming on my brakes. I look up back again, and the midsection, national, the barrier between the actual two highways.
+Number one, I was by myself. As I look back in front, I notice all traffic has stopped, and I'm slamming on my brakes. I look up back again in the midsection, national, the barrier between the actual two highways.
 
 [00:30:13] Art Bell:  
 Right.
@@ -943,7 +943,7 @@ And it has what started it all, Mr. Bell, was the night that you did your experi
 Uh-huh.
 
 [00:46:08] Caller 9 (Melanie):  
-I haven't focused or meditated on something like that, and I'd say a good few years.
+I haven't focused or meditated on something like that, and I'd say a good three years.
 
 [00:46:14] Art Bell:  
 Well, you know what that does? Yeah, it opens the door. You've got that right. All right, thank you very much. I appreciate the story. Yes, well, the combination of your participation in the experiment, and listening to Evelyn Paglini, and being in the state that you were in, without getting a lot of sleep, really had you totally open to this sort of thing. Now, bear in mind, everybody, that generally when there is a ghost seeing, if you are able to record it, you will record a significant electromagnetic phenomena associated with an appearance or an occurrence. And a sufficiently large electromagnetic phenomena would affect the electrical circuits that surround you. Bear in mind, you know, the way it happened: first one room, and then another room, then back to the other room. Pretty strange. Wildcard line. You're on the air.
