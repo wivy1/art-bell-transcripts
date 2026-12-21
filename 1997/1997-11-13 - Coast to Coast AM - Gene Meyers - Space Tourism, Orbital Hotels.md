@@ -137,10 +137,16 @@ Right.
 You've got to be kidding! Ten billion, and then how much for number two?
 
 [00:30:30] Gene Meyers:  
-Number two would be about six, and from that point on, they'd be about four each. About four each.
+Number two would be about six, and from that point on, they'd be about four each.
 
 [00:30:35] Art Bell:  
-$4 billion. And each one of these would carry and hold 300 tourists.
+About four each?
+
+[00:30:37] Gene Meyers:  
+$4 billion.
+
+[00:30:38] Art Bell:  
+And each one of these would carry and hold 300 tourists?
 
 [00:30:42] Gene Meyers:  
 Right, and they wouldn't be jammed in the way they are in a 747. Remember, a crowded 747 can hold about 500 people.

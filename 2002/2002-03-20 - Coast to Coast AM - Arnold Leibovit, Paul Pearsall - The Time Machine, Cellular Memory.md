@@ -550,8 +550,11 @@ Well, thank you.
 [00:41:15] Art Bell:  
 An hour goes that quickly.
 
-[00:41:16] Arnold Leibovit:  
-Yeah, wow. It's a time travel, for sure.
+[00:41:16] Art Bell:  
+Yeah, wow.
+
+[00:41:18] Arnold Leibovit:  
+It's a time travel, for sure.
 
 [00:41:20] Art Bell:  
 It's definitely time travel. You know, of the very of the linear sort. Anyway, what a pleasure. And everybody, go see The Time Machine. But I don't have to tell my audience to do that; they will anyway. Thank you, Arnold.

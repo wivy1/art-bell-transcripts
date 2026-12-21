@@ -407,7 +407,13 @@ Why would they do that? I mean, is it just a sound that we would recognize and i
 Well, probably. I mean, certainly the shaman knew. I mean, that's what made them shaman. They corresponded with the earth. They made flutes originally to serenade the earth, and then they were used to serenade their ladies and so forth. But they presumably knew what they were doing.
 
 [00:43:40] Art Bell:  
-All right. Somehow, mystically. All right. Boris Said and Tom Danley are my guests, and they will be back following the news at the top of the hour. And we are discussing sonics for now. We are going to get to the secret chamber, so stay right where you
+All right.
+
+[00:43:41] Boris Said:  
+Somehow, mystically.
+
+[00:43:42] Art Bell:  
+All right. Boris Said and Tom Danley are my guests, and they will be back following the news at the top of the hour. And we are discussing sonics for now. We are going to get to the secret chamber, so stay right where you
 
 [00:44:14] Ross Mitchell (recording):  
 Area code 702-727-1222. That's area code 702-727-1222. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
