@@ -98,7 +98,7 @@ I'm thinking maybe safer in the house than in the car. Well, we got the boat in 
 A good idea.
 
 [00:14:01] Caller 1 (Scott):  
-And got all our camping supplies. We're both in military. You know, he's in Coast Guard. I was in Navy for eight years.
+And we got all our camping supplies. We're both in military. You know, he's in Coast Guard. I was in Navy for eight years.
 
 [00:14:06] Art Bell:  
 A boat sounds like a really good idea.
@@ -1664,7 +1664,7 @@ And these people, they say these people didn't even bring, you know, their food,
 I think a lot of them are probably.
 
 [02:29:57] Caller 6 (Ed):  
-I think prayers need to go out to them.
+I think our prayers need to go out to them.
 
 [02:29:59] Art Bell:  
 In poverty, a lot of them in poverty. They probably didn't have much to bring.
@@ -1688,7 +1688,7 @@ But they do. I used to put the turf down, and I remember standing at one of the 
 Yes.
 
 [02:30:21] Caller 6 (Ed):  
-And I looked out, and you know, I thought a sprinkler had come on inside the dome. Went outside, and there's a little cloud up there in the top of the dome, and it was raining.
+And I looked out, and you know, I thought a sprinkler had come on inside the dome. Went outside, and there was a little cloud up there in the top of the dome, and it was raining.
 
 [02:30:29] Art Bell:  
 That is so odd.
@@ -2144,7 +2144,7 @@ Yes. Oh, I'm sure many were. I live in the overnight hours. It's a very good poi
 Well, I normally get up about five in the morning. For you know, so even on the weekends I get up early just out of habit. But you know, I just I don't turn on the TV. You know, the only thing I just turn the TV on to watch the news and weather mostly.
 
 [03:00:12] Art Bell:  
-And bang, there it was, headed right at you. So what do you do? You just packed up and took off right then, or did you what?
+And bang, there it was, headed right at you. So what did you do? You just packed up and took off right then, or did you what?
 
 [03:00:19] Caller 12 (Tom):  
 Well, actually, I was going to send the wife and the kids, and I was going to stay. And then I don't know what was it yesterday, today. I don't know. Whenever it hit 175 mile an hour winds, and before it started calming down,
@@ -2384,7 +2384,7 @@ Yes.
 This question has been addressed on your program by more than one of your esteemed guests, one that I'm going to mention now is Sean David Morton. He has predicted that the city would be left uninhabitable. He has suggested, as have others, that we could take intelligent steps towards preparing for that, and I think that needs to be addressed in a panel discussion in the future.
 
 [03:13:45] Art Bell:  
-All right. Well, thank you very much. That's kind of what we're doing right now is we're discussing it on so an panel way, but with all of you, it's your turn on the lines. We're here in the fifth hour, and we're just sort of moving along, watching, praying, and Katrina is happening. From the High Desert, I'm Art Bell.
+All right. Well, thank you very much. That's kind of what we're doing right now as we're discussing it, not so in a panel way, but with all of you, it's your turn on the lines. We're here in the fifth hour, and we're just sort of moving along, watching, praying, and Katrina is happening. From the High Desert, I'm Art Bell.
 
 [03:15:50] Ross Mitchell (recording):  
 Coast to coast, and worldwide on the Internet, this is Coast to Coast AM with Art Bell.
@@ -2699,7 +2699,7 @@ Oh, it's just you know we're here. People are entitled to their beliefs.
 Exactly, exactly what I was going to say. We're here as talk radio to allow people to express those kind of beliefs, but I don't buy into it, and obviously you don't either.
 
 [03:28:11] Caller 25:  
-Oh, no. And the guilt. There may be people who do, but I can't make myself believe that there's anything that any woman in any city has done to cause this. And the other comment that I had, and it's nothing against that caller, but someone had sort of criticized the mayor of New Orleans. I believe it was mayor earlier about not getting the word out fast enough to be able to—
+Oh, no. And the guilt. There may be people who do, but I can't make myself believe that there's anything that any woman in any city has done to cause this. And the other comment that I had, and it's nothing against that call, but someone had sort of criticized the mayor of New Orleans. I believe it was mayor earlier about not getting the word out fast enough to be able to—
 
 [03:28:38] Art Bell:  
 Well, not making the decision for mandatory fast enough. She was criticizing, yes.
