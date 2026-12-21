@@ -1870,11 +1870,8 @@ Yes, indeed.
 [02:26:58] Nemo Hennessy:  
 The difference is, is that we have people who have experiences that disagree.
 
-[02:27:03] Art Bell:  
-Well,
-
-[02:27:04] Nemo Hennessy:  
-It may just simply be that they haven't had those experiences.
+[02:27:03] Nemo Hennessy:  
+Well, it may just simply be that they haven't had those experiences.
 
 [02:27:07] Art Bell:  
 Well, listen, I've challenged them on this point. You know, if on the one hand you agree with the premise that it's possible to leave your body, and a lot of people, a lot of my listeners, know that it is true, then it only made sense to me that if you knew what you were doing, you could virtually occupy one of those bodies if you chose to. They maintain, no, I'm not so sure.

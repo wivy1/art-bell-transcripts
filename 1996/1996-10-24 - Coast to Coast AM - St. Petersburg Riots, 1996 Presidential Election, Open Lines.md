@@ -2865,8 +2865,8 @@ Maybe there's a new pesticide that came out, and all the different countries use
 [02:25:35] Art Bell:  
 All at once.
 
-[02:25:36] Caller 42 (Chris):  
-You know,
+[02:25:36] Art Bell:  
+Yeah, all at once.
 
 [02:25:36] Art Bell:  
 That's quite a coincidence.

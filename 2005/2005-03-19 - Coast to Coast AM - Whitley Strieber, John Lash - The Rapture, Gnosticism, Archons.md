@@ -293,10 +293,10 @@ Well, exactly. And if he if he believed something like that and had any honor, h
 But who do believe it.
 
 [00:29:57] Whitley Strieber:  
-Who do believe it, and who do act on it, and who do live by it, and whose beliefs color the way policy is structured and the way it's expressed, which is one of the reasons that, despite everything, despite the fact that at a very important Christian conference last week, there was an effort made to say to declare that evangelical Christians respect that God gave us the stewardship of the earth, not to simply do with it what we will, but to keep it on behalf of its creator. That the administration and -
+Who do believe it, and who do act on it, and who do live by it, and whose beliefs color the way policy is structured and the way it's expressed, which is one of the reasons that, despite everything, despite the fact that at a very important Christian conference last week, there was an effort made to say to declare that evangelical Christians respect that God gave us the stewardship of the earth, not to simply do with it what we will, but to keep it on behalf of its creator. That the administration -
 
 [00:30:41] Art Bell:  
-Not just use it till it's used up.
+And not just use it till it's used up.
 
 [00:30:44] Whitley Strieber:  
 Right. Administration representatives prevailed upon the conference not to really promulgate that. I don't think I haven't seen the final conference papers yet, so I can't be sure. But I know they were there trying to. Now, were those people doing that because secretly in their hearts they fear that improving the environment will delay the rapture, or were they doing it for political reasons or what? But why would anyone, seeing the way this world is changing, and any idiot can see it, it doesn't take a genius,
