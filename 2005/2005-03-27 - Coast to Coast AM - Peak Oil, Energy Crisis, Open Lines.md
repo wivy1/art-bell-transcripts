@@ -108,7 +108,7 @@ Right?
 It'll be a different world. All right, thank you very much for your responses. I appreciate it. It would be a very different world. You know, he's sort of. I'm not sure that I'm as pessimistic as Kunstler is in this article. He is pretty pessimistic, and you know me, I can be very pessimistic and cynical and all the rest of it. And I don't think it's going to get. I hope it's not going to get down to that. But one can see that if anything could do it, this would be what could do it. Wildcard line, you're on the air.
 
 [00:28:21] Caller 2 (Robert):  
-Hi. Hi. Excellent topic of tonight. Art, it's Robert from Los Angeles.
+Hi. Hi. Excellent topic you have tonight. Art, it's Robert from Los Angeles.
 
 [00:28:24] Art Bell:  
 Yes, sir.
@@ -708,7 +708,7 @@ And from that point on, yeah, absolute conspiracy. It really is.
 Well, I'm not sure. I'm not sure that the Enron debacle, and I read all the same stuff you did. It was sickening, but I'm not sure that that means that we're not eventually going to run out of oil.
 
 [00:59:20] Caller 9 (Scott):  
-Well, that you know, these I did in the '70s, and again, I was 16, 15, 15, living in Pennsylvania at that time. But I've seen the news reports, the long lines right around the corner, and everything.
+Well, you know, they said it in the '70s, and again, I was 16, 15, 15, living in Pennsylvania at that time. But I've seen the news reports, the long lines right around the corner, and everything.
 
 [00:59:31] Art Bell:  
 Well, it was artificial, though. I mean, we were cut off, and so yeah, it was a crisis. But it was because we were cut off, not because it didn't exist.
@@ -1132,7 +1132,7 @@ And I see a lot of Hummers up here and a lot of big vehicles too.
 Oh, yes.
 
 [01:22:05] Caller 15:  
-So not also conservative up here, or you know, but in 1979, I used to work for an oil company Fort St. John, B.C. And basically, there was a lot of natural gas fields that weren't on the books. So whatever that company, however, it was in their books, you know, it did not show as good fields. They were classed as dead fields, but
+So not all so conservative up here, or you know, but in 1979, I used to work for an oil company Fort St. John, B.C. And basically, there was a lot of natural gas fields that weren't on the books. So whatever that company, however, it was in their books, you know, it did not show as good fields. They were classed as dead fields, but
 
 [01:22:32] Art Bell:  
 Well, you know, we were kind of talking about this a little bit earlier. Domestic supplies, whatever the U.S. has left in the ground, we did peak. We've gone past peak oil, like in 1970, but we still got a fair amount of oil in the ground. I'm all in favor of leaving it there, and and yours too, pretty much leaving it there and using up other oil around the world.
