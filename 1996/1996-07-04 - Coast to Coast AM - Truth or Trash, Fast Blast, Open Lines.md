@@ -1828,7 +1828,7 @@ Okay, I've got a Twilight Zone story.
 All right.
 
 [01:25:23] Caller 50 (Cindy):  
-This happened in California about the early nineteen early nineteen ninety. Okay. And high desert area near Victorville. I was homeless, and I was living in the back of my truck, and my boyfriend was living in the back of his truck at the same time. So we had this little dirt road where we always camped out out in the desert, and it was close enough to town so that we could see the housing tracts around us onto the to the east of us.
+This happened in California about the early 1990s in a high desert area near Victorville. I was homeless, and I was living in the back of my truck, and my boyfriend was living in the back of his truck at the same time. So we had this little dirt road where we always camped out out in the desert, and it was close enough to town so that we could see the housing tracts around us onto the to the east of us.
 
 [01:25:48] Art Bell:  
 Sure.
@@ -2054,7 +2054,7 @@ Ron. All right.
 All right, Ron.
 
 [01:34:27] Caller 61 (Ron):  
-I was going down the highway and I seen this this car pulled over, and so I pulled over and it was this lady there and she had a flat tire, and so I got out of the car and I helped her fix the flat tire and everything. And she was really happy that I helped her out.
+I was going down the highway and I seen this this car pulled over, and so I pulled over and there was this lady there and she had a flat tire, and so I got out of the car and I helped her fix the flat tire and everything. And she was really happy that I helped her out.
 
 [01:34:42] Art Bell:  
 A real gentleman.
@@ -2117,7 +2117,7 @@ Why? I mean, was it the way he told the story or what?
 It was the way he told the story.
 
 [01:36:11] Art Bell:  
-All right. Well, you see now, you see, you see how the stories sell. It's the way people tell them. It's a, it's the tone of the voice. It's something like that. Two in a row for truth. Ron's Nat King Cole color TV story. What do you think?
+All right. Well, you see now, you see how the stories sell. It's the way people tell them. It's a, it's the tone of the voice. It's something like that. Two in a row for truth. Ron's Nat King Cole color TV story. What do you think?
 
 [01:36:26] Caller 64:  
 I'm gonna say Merry Christmas, and I think it's true.
@@ -2336,7 +2336,7 @@ No, that's my CB handle, Art.
 Oh, I see. All right. Okay. Go right ahead.
 
 [01:45:29] Caller 71 (Angel Eyes):  
-Well, Art, have a real interesting story for you this morning. I have a 50-gallon fish tank, you know, aquarium in my living room here.
+Well, Art, I have a real interesting story for you this morning. I have a 50-gallon fish tank, you know, aquarium in my living room here.
 
 [01:45:37] Art Bell:  
 Right.
@@ -2399,7 +2399,7 @@ Probably very expensive too.
 Yeah, they are. They're about twenty twenty five bucks a piece.
 
 [01:47:02] Art Bell:  
-Figures, you know.
+Figures, yeah.
 
 [01:47:03] Caller 71 (Angel Eyes):  
 And he couldn't go after my neon tetras for four bucks, right? He had to go after the good one.
@@ -2468,7 +2468,7 @@ Yes, Stephen in Phoenix, Arizona. I was wondering, didn't the gastric juices lik
 Well, it's a good question. What about it?
 
 [01:48:55] Caller 72:  
-Well, didn't it hurt the fish? I mean, the fish.
+Well, didn't it hurt the fish? I mean, it was the fish.
 
 [01:48:57] Art Bell:  
 Well, yeah, yeah. We'll ask. Angel eyes. What about it?
@@ -2842,7 +2842,7 @@ Ivy.
 Ivy plant.
 
 [02:00:40] Caller 78 (Raven):  
-Yeah. Okay. Beautiful, beautiful. She brought it and said, "Look what I found."
+Yeah. Okay. Beautiful, beautiful. She brought it in and said, "Look what I found."
 
 [02:00:43] Art Bell:  
 Right.
