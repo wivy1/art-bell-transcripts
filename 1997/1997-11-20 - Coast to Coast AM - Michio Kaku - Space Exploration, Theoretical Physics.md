@@ -1430,10 +1430,10 @@ One other interesting question, and I don't know there's an answer to it, but as
 Well, I'll have to look that up. I mean, I was not aware of the fact that there was an increase in solar cycle activity. However, it'd be very very easy for me to simply call my friends who are professional meteorologists
 
 [02:41:55] Art Bell:  
-And very recent
+Very recent.
 
 [02:41:56] Michio Kaku:  
-Find out precisely what's happening with the solar cycle.
+And find out precisely what's happening with the solar cycle.
 
 [02:42:00] Art Bell:  
 It is in fact very recent, Doctor.
