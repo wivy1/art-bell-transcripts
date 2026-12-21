@@ -830,7 +830,7 @@ He's busy. He pushes through. He's kind of a bull. And a friend of mine told me 
 Who? Who?
 
 [00:59:59] Dianne Arcangel:  
-Murphy. Now, what surprised me about this was Murphy owned a little tiny vacuum cleaner store. He took a an old home, an old not even a brick home, just a little frame house. In the front of it, he put his vacuum cleaner store and parts. In the back, he lived with his wife and children. No one would ever dream Murphy had any money. Well, according to this friend of mine, Charles Vance, had this apparitional experience with Murphy, and Murphy told him there was an astonishing amount of money he had hidden in the wall. Yes, and he wanted Charles to call his widow and tell him, tell her,
+Murphy. Now, what surprised me about this was Murphy owned a little tiny vacuum cleaner store. He took an old home, an old not even a brick home, just a little frame house. In the front of it, he put his vacuum cleaner store and parts. In the back, he lived with his wife and children. No one would ever dream Murphy had any money. Well, according to this friend of mine, Charles Vance, had this apparitional experience with Murphy, and Murphy told him there was an astonishing amount of money he had hidden in the wall. Yes, and he wanted Charles to call his widow and tell him, tell her,
 
 [01:00:40] Art Bell:  
 Tell her, sure.
@@ -1218,7 +1218,7 @@ Absolutely. And your body was going into exhaustion, is my guess from what you'v
 Oh yeah, I didn't eat for a week.
 
 [01:40:50] Dianne Arcangel:  
-Yeah, so that's what you did. You do what you needed to do to take care of yourself physically. And the contact. And yes, the medication does block a reunion or an afterlife contact. It will break it. It will put up this boundary between. It will put up a border.
+Yeah, so that's what you did. You did what you needed to do to take care of yourself physically. And the contact. And yes, the medication does block a reunion or an afterlife contact. It will break it. It will put up this boundary between. It will put up a border.
 
 [01:41:06] Art Bell:  
 Right.
@@ -1248,7 +1248,7 @@ That's all right. We're making it through.
 You know, we definitely are. So it's in it is in your book.
 
 [01:42:46] Dianne Arcangel:  
-It is in the yeah the percentages and are in my book. But then the other sense, of course, it can be auditory. We hear a voice, a cough. We may hear them singing. The other sense, of course, it can be olfactory. We smell pipe smoke, perfume. One story in the book, which I just love, is a young lady smelled donuts. And what was comical was when she was in high school, her boyfriend worked at a donut shop, and he would stop by her house on the way home, and she just hated it because he smelled like donuts. And she would always say, "Go home, take a shower, don't come back until you get that scent off of you."
+It is in the yeah the percentages are in my book. But then the other sense, of course, it can be auditory. We hear a voice, a cough. We may hear them singing. The other sense, of course, it can be olfactory. We smell pipe smoke, perfume. One story in the book, which I just love, is a young lady smelled donuts. And what was comical was when she was in high school, her boyfriend worked at a donut shop, and he would stop by her house on the way home, and she just hated it because he smelled like donuts. And she would always say, "Go home, take a shower, don't come back until you get that scent off of you."
 
 [01:43:24] Art Bell:  
 Interesting, but anecdotal. What's the difference between an apparition and a so-called ghost? There is a difference?
@@ -1668,7 +1668,7 @@ Oh yes, you will. And when you see it, just go and rent it or something. Think o
 Thank you, Art.
 
 [02:08:37] Art Bell:  
-And here come some questions. And by the way, your book. I oh, let me plug that. Your book. Can where can we get your book? `amazon.com`, the usual. What?
+And here come some questions. And by the way, your book. let me plug that. Your book. Where can we get your book? `amazon.com`, the usual. What?
 
 [02:08:48] Dianne Arcangel:  
 The usual. It's in most bookstores such as Barnes & Noble, Borders. It's also available through the publisher Hampton Roads.
