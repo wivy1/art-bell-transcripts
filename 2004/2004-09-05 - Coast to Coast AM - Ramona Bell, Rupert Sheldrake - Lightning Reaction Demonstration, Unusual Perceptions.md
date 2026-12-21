@@ -1441,7 +1441,7 @@ Well, I think it's possible, and I think that you know, in traditional cultures,
 Quite right. Yes,
 
 [02:45:21] Rupert Sheldrake:  
-Take it on. I mean, it's a world I don't know very much about, and I wouldn't presume to give advice on this particular one. You know, I'd suggest consulting a counsellor or an expert, because we get into an area where it's hard to disentangle what's really going on from what might be in one's own imagination, really tricky area.
+Take it on. I mean, it's a world I don't know very much about, and I wouldn't presume to give advice on this particular one. You know, I'd suggest consulting a counsellor or an expert, because we get into an area where it's hard to disentangle what's really going on from what might be in one's own imagination, and it's a really tricky area.
 
 [02:45:48] Art Bell:  
 It is, but it there are parts of it certainly that might bear investigation because oh

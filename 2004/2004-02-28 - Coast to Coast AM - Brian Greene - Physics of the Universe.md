@@ -594,7 +594,7 @@ Okay.
 It is. It's still there a little bit, but it's a little better. So.
 
 [00:49:26] Brian Greene:  
-It must be this cheap telephone I'm speaking on.
+It must be the cheap telephone I'm speaking of.
 
 [00:49:28] Art Bell:  
 You're on a cheap phone.
