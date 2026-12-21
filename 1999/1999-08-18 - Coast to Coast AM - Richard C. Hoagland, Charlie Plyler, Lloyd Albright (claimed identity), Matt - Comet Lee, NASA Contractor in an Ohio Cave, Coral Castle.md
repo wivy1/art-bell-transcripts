@@ -1735,7 +1735,7 @@ And giving us your perspective.
 No problem, I appreciate it.
 
 [01:41:04] Art Bell:  
-Take care. All right, I think people are going to have to sit out there and decide for themselves what Mr. Albright said here on the air, how they feel about what he said and what Matt just said and what you're saying. I -
+Take care. All right, I think people are going to have to sit out there and decide for themselves what Mr. Albright said here on the air, how they feel about what he said and what Matt just said and what you're saying. This is one weird damn story. I -
 
 [01:41:18] Richard C. Hoagland:  
 What I'm saying is look for consistency. When a witness begins to change his story and try to downplay all the most interesting aspects, including his physical removal four states away and a separation from his wife and his son and family.

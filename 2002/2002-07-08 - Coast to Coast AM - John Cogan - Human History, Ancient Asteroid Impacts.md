@@ -2065,7 +2065,7 @@ Yeah. Hello, Brad from Omaha.
 Yes, sir.
 
 [02:44:05] Caller 20 (Brad):  
-And question for John is well, two questions on how advanced were the people before they were, you know, set back or wiped out, and if they were somewhat advanced, maybe even to maybe what we were, you know, 200 years ago, because they had seen this asteroid coming and made preparations for, you know, kind of a little note to whoever comes after them.
+And question for John is well, two questions on how advanced were the people before they were, you know, set back or wiped out, and if they were somewhat advanced, maybe even to maybe what we were, you know, 200 years ago, could they have seen this asteroid coming and made preparations for, you know, kind of a little note to whoever comes after them?
 
 [02:44:26] Art Bell:  
 Well, yeah, but they didn't because we got smaller and stupider.
