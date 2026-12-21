@@ -2923,7 +2923,7 @@ Like a group of people will have a self sustaining community, a society, and the
 Right. Okay. And you think that'll happen starting this year?
 
 [02:18:13] Caller 49 (Missy):  
-Huh.
+Mm-hmm.
 
 [02:18:14] Art Bell:  
 Okay. I've got you down. It is prediction number 93.
