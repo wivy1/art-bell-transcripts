@@ -1559,7 +1559,7 @@ Let's see.
 It's a Russian woman, Colonel Marina Popovich.
 
 [02:33:08] Art Bell:  
-Okay. Let's see. Where is she? Oh, you've got some really good crop circle photos in here too, don't you? Mm-hmm. I'll be doggone. I'm still looking. Oh, here it is. Yeah. Here it is. I'm going to see if I can get that. And get that up there for the internet viewers to see. It may be kind of hard to see, but this is a photograph of the object that was there apparently just before they lost touch with the spacecraft. And, God, that's interesting. I wonder what that was. Something obviously is coming up to meet spacecraft that are trying to probe Mars. All right. Okay, there we got it. Just absolutely incredible. How did you happen to get that? The that photograph?
+Okay. Let's see. Where is she? Oh, you've got some really good crop circle photos in here too, don't you? Mm-hmm. I'll be doggone. I'm still looking. Oh, here it is. Yeah. Here it is. I'm going to see if I can get that. Let me try and get that up there for the internet viewers to see. It may be kind of hard to see, but this is a photograph of the object that was there apparently just before they lost touch with the spacecraft. And, God, that's interesting. I wonder what that was. Something obviously is coming up to meet spacecraft that are trying to probe Mars. All right. Okay, there we got it. Just absolutely incredible. How did you happen to get that? The that photograph?
 
 [02:34:03] Jim Marrs:  
 Yes, sir. It was part of a news article that appeared in the I think the credits right here, San Francisco Chronicle, back in '91, I think it was.
