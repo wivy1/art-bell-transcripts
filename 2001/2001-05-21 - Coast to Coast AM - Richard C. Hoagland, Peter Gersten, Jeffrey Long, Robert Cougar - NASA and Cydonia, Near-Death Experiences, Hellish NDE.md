@@ -377,10 +377,10 @@ All right. So in other words, not till tomorrow.
 Not till tomorrow. Doctor Weiler's response, and then Peter drafted another response today after calling headquarters. So, Peter, you want to tell them what happened when you did that?
 
 [00:24:04] Peter Gersten:  
-Well, let me just mention that the letters now are posted on the `infosourceresearch.com` website, which is the FACETS website. The FACETS name isn't available, so if anybody wants to check them out, it's `infosourceresearch.com`, www, and they'll be
+Well, let me just mention that the letters now are posted on the `infosourceresearch.com` website, which is the FACETS website. The FACETS name isn't available, so if anybody wants to check them out, it's `infosourceresearch.com`, www.
 
 [00:24:21] Richard C. Hoagland:  
-On Enterprise tomorrow.
+And they'll be on Enterprise tomorrow.
 
 [00:24:22] Art Bell:  
 All right.
@@ -554,7 +554,7 @@ I think all three letters, right, Peter?
 Yeah, everything should be up there.
 
 [00:33:41] Richard C. Hoagland:  
-Now there's another interesting aspect of this, and the way we interpreted this letter originally is that it was an olive branch. It was basically a kind of okay, guys, let's bury the hatchet, let's start over, and do this the way we should have done it twenty years ago. Listen to this. Point number three that Weiler makes: NASA awaits a specific list of requests for targeting, quote, the five additional areas of Mars from a list submitted by FACETS, but no such list has as yet been received. NASA welcomes a variety of opinions about the origin of enigmatic features on Mars as observed by the instruments aboard the Mars Global Surveyor. NASA relies upon the peer review process and competitive peer review to fund analyses of the data it acquires and awaits newly published or proposals to undertake such interpretations of the Cydonia face feature. Now, what that is saying, translation, folks, is if FACETS submits a scientific proposal for an analysis,
+Now there's another interesting aspect of this, and the way we interpreted this letter originally is that it was an olive branch. It was basically a kind of okay, guys, let's bury the hatchet, let's start over, and do this the way we should have done it twenty years ago. Listen to this. Point number three that Weiler makes: NASA awaits a specific list of requests for targeting, quote, the five additional areas of Mars from a list submitted by FACETS, but no such list has as yet been received. NASA welcomes a variety of opinions about the origin of enigmatic features on Mars as observed by the instruments aboard the Mars Global Surveyor. NASA relies upon the peer review process and competitive peer review to fund analyses of the data it acquires and awaits newly published (or proposals to undertake such) interpretations of the Cydonia face feature. Now, what that is saying, translation, folks, is if FACETS submits a scientific proposal for an analysis,
 
 [00:34:46] Art Bell:  
 They'll go-
@@ -1400,7 +1400,7 @@ Kill my soul. And of course, I was mortal now. I was no longer feeling any kind 
 I see. Now-
 
 [01:46:41] Robert Cougar:  
-That's floored.
+I was just floored.
 
 [01:46:42] Art Bell:  
 That's what put the chills down your spine, then.

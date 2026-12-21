@@ -194,7 +194,7 @@ You ask somebody, "Tell me what the stack of cards will be like after I shuffle 
 Right.
 
 [00:14:50] Charles T. Tart:  
-Those are the three kinds of extrasensory perception. While there are hundreds of experiments supporting the existence of each of these things, of course, you know, as people, we don't just take in information; we affect the world. Also, so you have the equivalent of motor actions, which is psychokinesis affecting the world, the physical world, just by willing.
+Those are the three kinds of extrasensory perception. Well, there are hundreds of experiments supporting the existence of each of these things, of course, you know, as people, we don't just take in information; we affect the world. Also, so you have the equivalent of motor actions, which is psychokinesis affecting the world, the physical world, just by willing.
 
 [00:15:07] Art Bell:  
 Are you including psychokinesis?

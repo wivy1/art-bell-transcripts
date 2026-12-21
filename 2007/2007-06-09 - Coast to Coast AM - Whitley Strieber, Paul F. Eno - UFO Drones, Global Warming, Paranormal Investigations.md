@@ -35,10 +35,10 @@ Okay.
 And my new book, 2012: The War for Souls, is coming out in September, and it's also going to be a movie from Warner Brothers.
 
 [00:07:56] Art Bell:  
-And I love the title, The War for Souls. Oh
+And I love the title, The War for Souls.
 
 [00:07:58] Whitley Strieber:  
-Yeah, it's about what I've put together about what's really happening in our world. I think you'll, I think people, I think it's gonna, I hope it'll really stun people. Anyway, it's a novel. It's another work of quote unquote "fiction," like The Grays, and so there's a good bit going on. But let's talk now about drones. And
+Oh, yeah, it's about what I've put together about what's really happening in our world. I think you'll, I think people, I think it's gonna, I hope it'll really stun people. Anyway, it's a novel. It's another work of quote unquote "fiction," like The Grays, and so there's a good bit going on. But let's talk now about drones. And
 
 [00:08:24] Art Bell:  
 Wait, just one second before drones. Everybody's congratulating me, of course, on you know the computer that I have sitting here with the fast blast. But except Heinrich from College Station, Texas, who says, "Hey Art, you're going to show a picture of Asia's first poo on the webcam?" No, Heinrich. But for free samples, write to the network. Okay, Whitley.
@@ -1036,7 +1036,10 @@ Right.
 I have never seen a desire to kill because we're their food source, right? But the nastiest of the nastiest, yes, I believe I have seen what can really undeniably be called evil in our sense of the word. I think that there was one in particular. This, what I call this ghost in the checkered shirt from Montreal. This one was a case where this entity was pretending to be the deceased father of this family, and there were four children and a poor woman who was trying to handle these things and didn't have enough money, and everything everything went wrong for these people. And this seemed to be the father. And what really made me suspicious was that he would demand certain things in a way. In other words, they attempted to move the father's chair out of the living room. The thing would literally pick the chair up, transport it down the hallway in front of everybody, and put it right back where it was. And I would see this man in a checkered shirt running behind the garage, say when I was outside, or just ducking around a corner, and I I would never see his face, but I would always see this checkered shirt, and I would get this incredible feeling of just unbelievable hostility, certainly toward me. And it's funny, just as an aside, there are certain, I don't know if I can call them archetypes, but there are certain patterns of figures who are seen when in parasite cases very often. There's the little girl with flowers in her hair, and when I say archetype, I mean you know universal appearances in all cultures, little girl with flowers in her hair, and a man in our culture anyway a man in a checkered shirt really strange but that's how a lot of these things seem to appear. So what the what we did here was was what I began to learn was the really the only way was to bring in positive energy, the family pull together, trying connect with the real father. And interestingly, when when I made it known, I literally spoke this in the living room of the house. I did not believe that this was the father of this family. Everything changed. It got very hostile, but it didn't pretend to be the father anymore. The family didn't believe it either. So again, things are never what they appear to be. And when you have this negativity from what's supposed to be a loved one, that's a dead giveaway to me that it's a parasite. But that was a real, real nasty one.
 
 [02:02:21] Art Bell:  
-Yeah, I've said things are just not what they seem. They're not.
+Yeah, I've said things are just not what they seem.
+
+[02:02:24] Paul F. Eno:  
+They're not.
 
 [02:02:25] Art Bell:  
 Yeah, there are people who I, I when I was younger and perhaps not so wise, Paul, I played with a Ouija board. I had an experience that I still will not talk about. It was not good. And I wonder if you have any advice for people who toy with these things as a child would play with a game, opening doors that they're well. In other words, when you open your front door in a big city, you have no idea what's going to walk through. And is it very much different?
