@@ -424,7 +424,7 @@ Yes.
 One of the things we have to take into consideration is the very distinct possibility that it could be actually used by someone else on a third world nation. The situation has reached a point of criticality where, within the third world, there are probably three or four major factions that are vying for power, and a nuclear tactical nuclear weapon detonated on the borders of say Afghanistan, Iran would be paramount to starting a third world war within the third world, and I'm more afraid of that happening than I am having tactical nukes show up in continental United States.
 
 [00:37:42] Art Bell:  
-Yeah, well, as I'm listening, I'm trying to delineate between what you are conjecturing based on current events and what you may know based on what you have remote viewed. Or, can we nail that down? In other words, you have seen through remote viewing the use of a nuclear device, or am I stepping into ground here that you can't comment on?
+Yeah, well, as I listen to you, I'm trying to delineate between what you are conjecturing based on current events and what you may know based on what you have remote viewed. Or, can we nail that down? In other words, you have seen through remote viewing the use of a nuclear device, or am I stepping into ground here that you can't comment on?
 
 [00:38:06] Joseph McMoneagle:  
 We're kind of drifting into an area I'd rather not comment on.
@@ -895,7 +895,7 @@ See, this is what we did with these weather experiments and the others. And fran
 Well, let me suggest another alternative to you, Art. I can understand where that fear would come into play, but isn't it a worse - a worst-case scenario to live your life in a world where, you know, sort of coordinated action can make changes, and where we choose to ignore that possibility and just sort of go along for the ride?
 
 [01:20:43] Art Bell:  
-Absolutely, so yes, you're absolutely correct. But I still think there's a should be a cautionary note here that it might have consequences that you wouldn't expect that would be negative, and I just would like to be more sure of what I'm doing before I proceed, and I'm not sure how I get to that point where I'm sure enough to proceed.
+Absolutely, so yes, you're absolutely correct. But I still think there should be a cautionary note here that it might have consequences that you wouldn't expect that would be negative, and I just would like to be more sure of what I'm doing before I proceed, and I'm not sure how I get to that point where I'm sure enough to proceed.
 
 [01:21:06] Joseph McMoneagle:  
 Well, you can put it in a context that's more positive. For instance, if you're proposing to change weather to water crops, then the intent there is a positive and constructive one, and I can't imagine that weather would occur that would create damage or destructive results. In other words, it's all part of the same intent.
@@ -976,10 +976,10 @@ Well, I think a lot of it is not really generated between the actual people invo
 Gee, how does that one get turned around?
 
 [01:29:25] Joseph McMoneagle:  
-I don't know. I think a lot of people ask questions, but they never listen. And what they do listen to, they listen to within the context of how they would like to hear it sound in there.
+I don't know. I think a lot of people ask questions, but they never listen. And what they do listen to, they listen to within the context of how they would like to hear it sound.
 
 [01:29:38] Art Bell:  
-Boy, do I know that's true.
+Well, I know that's true.
 
 [01:29:41] Joseph McMoneagle:  
 So, I - you know, that's happened with me quite frequently, and I know that it's happened with others. And when you don't have direct contact with some of the people, and you're not able to you know answer those questions directly, a lot gets assumed, and it's really unfortunate.

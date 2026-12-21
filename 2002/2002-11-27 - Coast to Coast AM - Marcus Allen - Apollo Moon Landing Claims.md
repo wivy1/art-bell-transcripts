@@ -316,31 +316,31 @@ Yeah, but really, really, if we did run into that problem, it would explain a lo
 [00:35:59] Art Bell:  
 It would explain it if your technical concept was accurate. It's not. I was doing it then, and many others were doing it then. That isn't that long ago, and so yes, we could easily transmit that way. A high gain dish there, and a very high gain dish here, and as I assure you, signals from the moon, no problem at all. In fact, ham radio operators, like me, without extremely sophisticated equipment, are quite capable of bouncing signals off the moon. In other words, hitting the moon so hard with a signal that it bounces back to Earth. So if we can do that, then you can quite and that's with equipment that would have been readily available then as well as now, the same equipment, the same level of technical expertise was around then as it is now. So it absolutely would have been possible, absolutely. East of the Rockies, you're on the air. Hello.
 
-[00:36:58] Caller 5 (Carter):  
+[00:36:58] Caller 5 (Kurt):  
 Hey, I just wanted to see how my cell phone works.
 
 [00:37:02] Art Bell:  
 About like the rest of them, to be honest with you, sir.
 
-[00:37:06] Caller 5 (Carter):  
-Okay, this Carter, Milwaukee.
+[00:37:06] Caller 5 (Kurt):  
+Okay, this is Kurt in Milwaukee.
 
 [00:37:08] Art Bell:  
 Uh huh.
 
-[00:37:09] Caller 5 (Carter):  
+[00:37:09] Caller 5 (Kurt):  
 I thought I'd be the last one ever to submit the cell phones, but at least it takes messages. But hey, I was just wondering. You think I? I always look forward to hearing JC call the show.
 
 [00:37:21] Art Bell:  
 Yeah.
 
-[00:37:21] Caller 5 (Carter):  
+[00:37:21] Caller 5 (Kurt):  
 And I'm waiting for him to call, George.
 
 [00:37:24] Art Bell:  
 Oh, gee, me too. I just can't wait till he calls, sir. I literally count the moments from call to call.
 
-[00:37:31] Caller 5 (Carter):  
+[00:37:31] Caller 5 (Kurt):  
 It's only I broke the time we had him on for a whole hour. That was one of the all-time classics.
 
 [00:37:38] Art Bell:  
@@ -677,7 +677,7 @@ Humans can survive with a pressure of about five pound per square inch, maybe a 
 Right.
 
 [00:55:15] Marcus Allen:  
-And we do in a spacesuit.
+And we do it in a spacesuit.
 
 [00:55:16] Art Bell:  
 Okay.
