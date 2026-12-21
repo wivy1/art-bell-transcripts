@@ -1063,7 +1063,7 @@ Yeah. Oh yeah, the objects definitely are there, and he said he placed them, and
 Yes.
 
 [01:35:26] Michael Cremo:  
-And they- there was a big letter-writing campaign on the internet and all the scientific discussion groups where scientists were being asked to write to the president of General Electric, which owns NBC, asking him to tell NBC not to show this program. Now NBC turned around, and instead made publicity, you know, saying, "Watch the program the scientists don't want you to see."
+And they- there was a big letter-writing campaign on the internet, on all the scientific discussion groups where scientists were being asked to write to the president of General Electric, which owns NBC, asking him to tell NBC not to show this program. Now NBC turned around, and instead made publicity, you know, saying, "Watch the program the scientists don't want you to see."
 
 [01:35:53] Art Bell:  
 Yeah.
@@ -1639,7 +1639,7 @@ Yes, I think you're right there. I think you're absolutely right about that. It'
 We can't have that.
 
 [02:21:29] Michael Cremo:  
-...within 10,000 years. Now, the reasons they did that had a lot to do with you know just their- the particular religious ideas they were operating under at that time. And then later on, when Darwinism more or less knock those religious foundations out, the historian still kept that very limited time frame for the histories of all these various countries. But you know, you go to the Mayans; they have these calendars going back hundreds of thousands of years, millions of years. You find it all over the world; it's a similar pattern. So, I think what we're in the process of doing is we're gradually waking up to what the real histories of these countries are. And I think, see, one thing is when the Europeans established their dominance over these countries, they took over the educational systems, and even the native peoples who live in these countries, they've more or less given up on their own histories because they've been trained in the institutions that the Europeans set up. Basically.
+...within 10,000 years. Now, the reasons they did that had a lot to do with you know just their- the particular religious ideas they were operating under at that time. And then later on, when Darwinism more or less knocked those religious foundations out, the historians still kept that very limited time frame for the histories of all these various countries. But you know, you go to the Mayans; they have these calendars going back hundreds of thousands of years, millions of years. You find it all over the world; it's a similar pattern. So, I think what we're in the process of doing is we're gradually waking up to what the real histories of these countries are. And I think, see, one thing is when the Europeans established their dominance over these countries, they took over the educational systems, and even the native peoples who live in these countries, they've more or less given up on their own histories because they've been trained in the institutions that the Europeans set up. Basically.
 
 [02:22:48] Art Bell:  
 That's an amazing thing to consider.
