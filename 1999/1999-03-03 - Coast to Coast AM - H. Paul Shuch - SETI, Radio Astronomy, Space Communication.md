@@ -2179,7 +2179,7 @@ No, you're on the air, sir. Go right ahead.
 Obviously, I'm on a cell phone. At any rate, Paul, that earlier hit-it dawned on me. You said that it was in a region of space that was not near stars. Is that correct?
 
 [02:58:54] H. Paul Shuch:  
-It was not near any nearby known star, Ben. Of course, there were stars out there. There's any time any telescope is pointing at the sky, there are going to be stars in its pattern. And with the Ohio State telescope, no matter where it's pointing, there's always, on average, about five stars in its beam width. But it was not near any of the known interesting nearby stars that appear in anybody's star list.
+It was not near any nearby known star, Ben. Of course, there were stars out there. Anytime any telescope is pointing at the sky, there are going to be stars in its pattern. And with the Ohio State telescope, no matter where it's pointing, there's always, on average, about five stars in its beam width. But it was not near any of the known interesting nearby stars that appear in anybody's star list.
 
 [02:59:15] Caller 12 (Ben):  
 All right, here's a little glitch you might put into your formula. How about a relay station that just might have been transmitting to a ship in the vicinity, and the ship and the relay station and us all align?
@@ -2305,7 +2305,7 @@ Calling from KABC.
 Yes, sir.
 
 [03:04:01] Caller 14 (Jonathan):  
-My question is probably a little bit off center. I know it's off kilter from everyone else's question. Basically, maybe about a year ago, I started hearing or picking up what I perceived to be sounds or signals or voices, and they were they seem to be audible. And so you know maybe I figured maybe I was you know something in my house maybe was picking it up and so I searched my home and I couldn't find anything. And I looked about, and you know, later on they seemed actually be, you know, they seem to be penetrating my skull.
+My question is probably a little bit off center. I know it's off kilter from everyone else's question. Basically, maybe about a year ago, I started hearing or picking up what I perceived to be sounds or signals or voices, and they seemed to be audible. And so you know maybe I figured maybe I was you know something in my house maybe was picking it up and so I searched my home and I couldn't find anything. And I looked about, and you know, later on they seemed actually be, you know, they seem to be penetrating my skull.
 
 [03:04:49] H. Paul Shuch:  
 Jonathan, there are a number of interesting communications possibilities. One of them is telepathy, and this is worthy of a lot of study. Unfortunately, my expertise is in radio. I'm not particularly knowledgeable in that area. So my belief is that I will concentrate on what I know best, and I'll expect others to do the same.
@@ -2782,7 +2782,7 @@ But so would a D4 TV receiver encrypt this?
 I've heard people say that they've had digital receivers that have been able to receive it. I don't know what kind they are, and I wish somebody would tell me because I'd love to get one.
 
 [03:25:00] Caller 19 (Steve):  
-Well, gee, I sure like to find out. And if you ever do, I'd love it if you tell us because it'd be great to get your feed after six in the morning. I work graveyard, so sometimes I miss the first couple hours your show.
+Well, gee, I'd sure like to find out. And if you ever do, I'd love it if you tell us because it'd be great to get your feed after six in the morning. I work graveyard, so sometimes I miss the first couple hours your show.
 
 [03:25:09] Art Bell:  
 All right, sir. I appreciate it. Thank you. And yeah, I'd like to know myself. We I transmit, I uplink from here, Doctor, on Ku band.

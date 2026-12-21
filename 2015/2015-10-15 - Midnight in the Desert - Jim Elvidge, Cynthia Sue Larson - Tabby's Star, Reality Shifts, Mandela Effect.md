@@ -790,7 +790,7 @@ I hope not too, but it's one alternative explanation for the kinds of things you
 It's a possible explanation, yes. And Max Tegmark is, or and people like that have definitely put it out there. But then, when you look at your own life and you ask yourself, "Does that feel?" And here we get into that the idea of consciousness and what is that, which is the so-called hard problem, because we really don't know what it is that makes each of us aware of who we are and how we uniquely feel about things. Why, when you hear a certain song, you get a certain feeling about it that's different than what someone else gets.
 
 [01:26:48] Art Bell:  
-That's true, Doctor. Since you are obviously fascinated with AI, good question for you would be: How do you- what test would you use to determine that a real AI state had been reached?
+That's true, Doctor. Since you are obviously fascinated with AI, a good question for you would be: How do you- what test would you use to determine that a real AI state had been reached?
 
 [01:27:10] Cynthia Sue Larson:  
 Wow, that's a really good question.
