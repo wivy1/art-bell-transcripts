@@ -88,7 +88,7 @@ Okay, so it was not due to that, and whatever was occurring to you was utterly s
 [00:09:18] Robert Monroe:  
 It seems that way. In other words, we were looking for any types of possible answers, and that was when we thought, well, that would affect other people because we had about a hundred subjects we had used in it, but it didn't affect anybody else anywhere, not even the semblance of it. So anyway, excuse me. The most important thing was that I was so sure that that was a beginning of a dying process, and I was terrified. And you can't imagine how terror-stricken one can be or panic-stricken, because I every time after going to doctor, not finding a still any interesting comment about it, I had great trouble of letting myself let that happen and let it and finding that if I released or just let go a little bit when that took place, I would float out of my body. And each time I thought I was dying.
 
-So anyway, that went back into more physical exams, and I finally got the courage to go to a doctor, a psychiatrist friend in New York, named Louis Wolberg, and he said, " Well, he says I can tell you one thing. He says I know that I know that you're sane. I know you too well, so don't worry about any psychotic thing because you're not that type." Well, I said, " Well, what'll I do?" He said, " I says I don't know. You can go into psychiatry, have take psychiatry, find it if you want. Might take a little while, but and I said, ' Well, I'll think about it.' So anyway, after about ten additional episodes, something like that, I finally realized that this floating out and floating around the room was not going to kill me because I could think a certain way and I'd get back in my physical body.
+So anyway, that went back into more physical exams, and I finally got the courage to go to a doctor, a psychiatrist friend in New York, named Louis Wolberg, and he said, " Well, he says I can tell you one thing. He says I know that I know that you're sane. I know you too well, so don't worry about any psychotic thing because you're not that type." Well, I said, " Well, what'll I do?" He said, " I says I don't know. You can go into psychiatry and find it if you want. Might take a little while, but and I said, ' Well, I'll think about it.' So anyway, after about ten additional episodes, something like that, I finally realized that this floating out and floating around the room was not going to kill me because I could think a certain way and I'd get back in my physical body.
 
 [00:11:15] Art Bell:  
 Until that moment, though, it must have been absolutely terrifying.
@@ -256,7 +256,7 @@ And you know, even then, in the whole idea, we were microwaving signals in. I th
 If I might, Mr. Monroe, how were you actually able to document that? If a person is there sleeping, how do you correlate the time of the out-of-body experience with a particular state of sleep?
 
 [00:26:25] Robert Monroe:  
-Well, it was very simple. In the '60s, it became a lot simpler than it might seem at first. We took various type of body measurements, electrical measurements, and occasionally then we got into EEG patterns. But we did not have the equipment at that time to be able to do it properly. Anyway, what we found is that when a person was in one stage of sleep, they our subjects who in turn became proficient. I might add, in performing this out of body, they took we took readings on them in these activities that they were doing and matched them up with the biological signs of these two different stages of sleep. And this is where we began to get the connection that led us to really where we are now.
+Well, it was very simple. In the '60s, it became a lot simpler than it might seem at first. We took various type of body measurements, electrical measurements, and occasionally then we got into EEG patterns. But we did not have the equipment at that time to be able to do it properly. Anyway, what we found is that when a person was in one stage of sleep, they our subjects who in turn became proficient. I might add, in performing this out of body, we took readings on them in these activities that they were doing and matched them up with the biological signs of these two different stages of sleep. And this is where we began to get the connection that led us to really where we are now.
 
 But through those early periods, the we did some of it. We did at UVA, for example, back in the early days in the '60s, and that's where we at least got the beginnings of working on an EEG pattern. Out of that, through the we attracted attention from various scientific people, as a result of just simply word spreading that we were looking at something from a different point of view, as against a strictly mystical approach to it.
 
@@ -473,7 +473,7 @@ The reason that if we had five thousand different subjects that we could test, w
 Of course.
 
 [00:45:05] Robert Monroe:  
-Well, it didn't work quite like that. But what happened was that we began to get calls from other people as a result of that about other programs doing this program over in other ways in other places. And I'll turn you now over to Dave Mulvey, and he'll let you he'll tell you exactly what happened. All right.
+Well, it didn't work quite like that. But what happened was that we began to get calls from other people as a result of that about other programs doing this program over in other ways in other places. And I'll turn you now over to Dave Mulvey, and he'll tell you exactly what happened. All right.
 
 [00:45:26] Art Bell:  
 All right. Wonderful. Thank you.
@@ -482,7 +482,7 @@ All right. Wonderful. Thank you.
 Hold on.
 
 [00:45:27] Art Bell:  
-Dave Mulvey coming up. He is he heads the educational portion of the Monroe Institute.
+Dave Mulvey coming up. He heads the educational portion of the Monroe Institute.
 
 [00:45:34] Dave Mulvey:  
 Well, not head exactly, but I am one of the trainers for the educational programs at the institute.
