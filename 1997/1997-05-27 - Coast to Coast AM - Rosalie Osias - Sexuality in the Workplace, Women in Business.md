@@ -1327,7 +1327,10 @@ Please, that's stereotype.
 No, females walk around saying, "Oh, let's stop using those bad words and let's not do the things that the guys do." But you know something? The guys own the world, so I don't see the problem.
 
 [01:57:32] Art Bell:  
-More men aren't insulted by what you say. I am not insulted.
+More men aren't insulted by what you say.
+
+[01:57:34] Rosalie Osias:  
+Men are insulted?
 
 [01:57:36] Caller 12 (Catherine):  
 I- my male friends would be very insulted by what you're saying. I just- it's just-
@@ -1414,7 +1417,7 @@ Pardon me?
 Is it different in your community?
 
 [02:02:24] Caller 12 (Catherine):  
-Oh, of course we have shelters, and- but-
+No, of course we have shelters, and- but-
 
 [02:02:26] Rosalie Osias:  
 And we're building more.
@@ -1465,7 +1468,7 @@ Oh, it is too.
 Oh, the '90s, women don't look like that anymore. Oh, for God's sake! Of course not. Really? Not here they don't.
 
 [02:03:52] Rosalie Osias:  
-I don't know. Again, I don't know where you live. I want to know what community you come from.
+I don't know. Again, where do you live? I want to know what community you come from.
 
 [02:03:56] Caller 12 (Catherine):  
 I'm in Salem, Oregon.
