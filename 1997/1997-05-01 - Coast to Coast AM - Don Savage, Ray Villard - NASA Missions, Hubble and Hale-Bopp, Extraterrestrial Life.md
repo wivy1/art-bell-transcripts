@@ -404,7 +404,13 @@ Good, good, good. All right, let me repose the question to you, and that is rega
 No. Let me give you the numbers, Art. Right. When Mars, the the last the time Mars was closest to Earth, the last opposition, which was in March, Mars was sixty million miles away.
 
 [00:56:09] Ray Villard:  
-Right. And we at that moment we took pictures, and we could resolve. Well, each pixel was thirteen miles right. We we release pictures just before opposition. We have a bunch of beautiful pictures. We're going to be putting out in a few weeks. And again, it's about
+Right. And we at that moment we took pictures, and we could resolve. Well, each pixel was thirteen miles across.
+
+[00:56:15] Art Bell:  
+Thirteen?
+
+[00:56:16] Ray Villard:  
+Yeah. We released pictures just before opposition. We have a bunch of beautiful pictures. We're going to be putting out in a few weeks. And again, it's about
 
 [00:56:28] Art Bell:  
 Thirteen miles per pixel. All right. Let me ask you both. It's been a long time since a man has walked on the moon. Why?

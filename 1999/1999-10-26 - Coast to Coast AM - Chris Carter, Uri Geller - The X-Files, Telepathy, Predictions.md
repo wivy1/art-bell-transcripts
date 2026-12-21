@@ -202,10 +202,10 @@ And my wife too. That's why I asked. Terry O'Quinn, for that matter, too. Listen
 No, I'm actually one of these people who believes it's going to happen imminently anyway, in spite of the millennium. So it's really just a product of my general pessimism and paranoia.
 
 [00:21:06] Art Bell:  
-Pessimism and paranoia. Yeah, I have those too. Pessimism and paranoia, and I'm beginning to get to be pretty cynical. I've noticed with age too. Now I believe, Chris, that our government knows a whole hell of a lot more than they're telling us. I believe that wholeheartedly. You do too, huh? Did you ever have the an opportunity? You probably didn't, as busy as you are, to see the Air Force's press conference. Roswell: Case Closed, it was called, and they attempted. I was a couple years ago. Yeah. Did you see that?
+Pessimism and paranoia. Yeah, I have those too. Pessimism and paranoia, and I'm beginning to get to be pretty cynical. I've noticed with age too. Now I believe, Chris, that our government knows a whole hell of a lot more than they're telling us. I believe that wholeheartedly. You do too, huh? Did you ever have the an opportunity? You probably didn't, as busy as you are, to see the Air Force's press conference. Roswell: Case Closed, it was called, and they attempted... Oh, it was a couple of years ago. Yeah. Did you see that?
 
 [00:21:45] Chris Carter:  
-Am aware of it. I saw enough material from it that we actually used it. I think, as part of our mythology in the show.
+I am aware of it. I saw enough material from it that we actually used it. I think, as part of our mythology in the show.
 
 [00:21:57] Art Bell:  
 The press conference itself was so bad.
