@@ -612,10 +612,10 @@ So the other thing that he did after talking to him, he called someone he knew a
 A comet named after him. Big, big deal.
 
 [01:05:14] Earl Crockett:  
-So what we're saying about this orbit that right now is that if this comet- when this comet could react with the solar capacitor in such a way to grow a large plasma tail, which would slow it down. If it slows down, it will change the orbit. In other words, is the orbit being predicted now, or on a straight speed basis, come in and go out at a certain orbit? But if it slows down, it'll bend back in. Now we don't know. Nobody knows. Nobody, even NASA knows, how it's going to react.
+So what we're saying about this orbit that right now is that if this comet- when this comet could react with the solar capacitor in such a way to grow a large plasma tail, which would slow it down. If it slows down, it will change the orbit. In other words, if the orbit's being predicted now, or on a straight speed basis, come in and go out at a certain orbit? But if it slows down, it'll bend back in. Now we don't know. Nobody knows. Nobody, even NASA, knows how it's going to react.
 
 [01:05:54] Art Bell:  
-Well, NASA is saying the closest it will come to Earth is about 77 million miles, bearing in mind the sun is 93 million miles from Earth, is that, and that's going to occur toward the end of September this year.
+Well, NASA is saying the closest it will come to Earth is about 77 million miles, bearing in mind the sun is 93 million miles from Earth. And that's going to occur toward the end of September this year.
 
 [01:06:07] Earl Crockett:  
 Well, see, that's the other part of the thing. NASA, it wants us to believe, by their other statement, that the only way a comet or any other astronomical body can harm us is if it impacts the Earth.

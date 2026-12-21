@@ -726,7 +726,7 @@ Yet, as a virtually complete history of father, he knew that he had been involve
 Well, how did you first find out, Al, that you were not the person you thought you were?
 
 [00:47:21] Al Bielek:  
-That came to me as rather a shock when, in January of 1988, on Saturday night, I was watching television very late at night on HBO, and I was about to retire for him in the morning when I came on and said the next feature of the evening will be the Philadelphia Experiment. Well, I missed when the movie went around. It stayed on the circuit for about two weeks, which isn't very long. In August of 1984, and I did not know of the video. I had a great interest in the subject because for years I've been researching the subject of the Philadelphia Experiment. It had a great fascination for me. Even helped research the subject with Ivan T. Sanderson when he was still alive, and I had to stay up to see it, so I did.
+That came to me as rather a shock when, in January of 1988, on Saturday night, I was watching television very late at night on HBO, and I was about to retire at 4 a.m. in the morning when I came on and said the next feature of the evening will be the Philadelphia Experiment. Well, I missed when the movie went around. It stayed on the circuit for about two weeks, which isn't very long. In August of 1984, and I did not know of the video. I had a great interest in the subject because for years I've been researching the subject of the Philadelphia Experiment. It had a great fascination for me. Even helped research the subject with Ivan T. Sanderson when he was still alive, and I had to stay up to see it, so I did.
 
 And within the first fifteen minutes, it hit me like an atom bomb, and I realized I was involved in that in some way. And it took a while for it to filter down past the box, the metal box which were installed, had been years ago, and that's part of the long story. Any case, at that point, I knew I was involved with it, and it took some time for it to filter down as to which of the two principal characters I was.
 
@@ -839,7 +839,7 @@ Wow.
 Where they put the critical equipment on board the deck of that ship, and they had other heavy equipment which is on two other ships adjacent, one starboard, one port. No one was on board the test vehicle, and they ran the equipment that was on board that ship on long cables because they didn't really know for sure what would happen.
 
 [01:00:48] Art Bell:  
-All right, Al. Again, I've got to ask you to pause and I'll reset you right after this break. All right. Stand by. You're listening to Coast to Coast AM on the CBC Radio Network. I'm Art Bell. My guest is Al Bielek, and there's more coming up in just a moment.
+All right, Al. Again, I'm going to ask you to pause and I'll reset you right after this break. All right. Stand by. You're listening to Coast to Coast AM on the CBC Radio Network. I'm Art Bell. My guest is Al Bielek, and there's more coming up in just a moment.
 
 [01:01:33] Ross Mitchell (recording):  
 You're listening to the CBC Radio Network. We own the night, and now for the best in live two-way talk radio. Here's your host, Art Bell.

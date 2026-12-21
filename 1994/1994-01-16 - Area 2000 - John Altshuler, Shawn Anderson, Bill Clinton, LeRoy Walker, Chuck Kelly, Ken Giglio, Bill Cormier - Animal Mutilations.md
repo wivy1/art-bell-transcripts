@@ -16,7 +16,7 @@ I can't say I found more than I wanted to find. I simply would put it another wa
 That's probably one of the first examined animal mutilation cases in the country, and that's why I wanted to talk to you a little bit about that. And I'm glad I did. That's a remarkable thing to have done, Doctor. And so now I guess we can move forward a little bit. When did you come back to this whole? In other words, a number of years obviously elapsed when you not only didn't think about it, but actively blocked it out. And then at some point you came back to it again. How did that happen?
 
 [00:02:05] John Altshuler:  
-The period of time from that early situation to my getting back into investigational work was a period of 22 years, and during that period of time, I would vehemently deny or refuse to accept the notion that there was anything peculiar, apostly involved in extraterrestrial behavior that could account for anything that had happened on the earth.
+The period of time from that early situation to my getting back into investigational work was a period of 22 years, and during that period of time, I would vehemently deny or refuse to accept the notion that there was anything peculiar or possibly involved in extraterrestrial behavior that could account for anything that had happened on the earth.
 
 I thought I was involved. I just would say, " Hey, this is crazy."
 
@@ -58,7 +58,7 @@ Oh,
 [00:05:58] John Altshuler:  
 And she said, " Look, I'd like to talk for a few minutes, just for a few minutes." And I felt obliged to be at least civil to her and invite her in my home, which I did. And we went down in the solarium in the house and sat down, began to talk, and we talked. I would guess for about three or four hours.
 
-After a period of time, I felt a little bit more comfortable with her and was, in fact, convinced that Linda would not do anything to publicize anything that would be detrimental to me, to my work, my reputation, and so I felt that I could trust her enough to be relatively candid, not completely so, but relatively so, and relatively open, which I was.
+After a period of time, I felt a little bit more comfortable with her and was, in fact, convinced that Linda would not do anything to publicize anything that would be detrimental to me, to my work, my reputation, and so on. So I felt that I could trust her enough to be relatively candid, not completely so, but relatively so, and relatively open, which I was.
 
 And at that time, we discussed the case of Alamosa in some depth. And after that, she had continued.
 
@@ -314,7 +314,7 @@ Will there be a Beatles reunion? Yeah, yeah, yeah. Reports New Yorker magazine, 
 In pro football, the Dallas Cowboys advanced to the NFC Championship game with a playoff win over the Green Bay Packers. That story from Chuck Kelly.
 
 [00:36:19] Chuck Kelly:  
-Aikman threw three touchdown passes, and the Cowboys capitalized on a big turnover just before the half as Dallas beat Green Bay 27-17 at Texas Stadium. Leading 10-3, the Cowboys recovered a fumble kickoff two seconds before the break. An Aikman six-yard touchdown pass to Jay Novacek made it 17-3 at intermission. Aikman's third touchdown pass of the day to Michael Irvin in the third quarter made it 24-3, and the Cowboys move on to meet San Francisco in the NFC title game, right back at Texas Stadium next week. Chuck Kelly, Irving, Texas.
+Aikman threw three touchdown passes, and the Cowboys capitalized on a big turnover just before the half as Dallas beat Green Bay 27-17 at Texas Stadium. Leading 10-3, the Cowboys recovered a fumble kickoff two seconds before the break, and Aikman's six-yard touchdown pass to Jay Novacek made it 17-3 at intermission. Aikman's third touchdown pass of the day to Michael Irvin in the third quarter made it 24-3, and the Cowboys move on to meet San Francisco in the NFC title game, right back at Texas Stadium next week. Chuck Kelly, Irving, Texas.
 
 [00:36:50] Shawn Anderson:  
 It'll be Kansas City and Buffalo in the AFC championship game. Quarterback Joe Montana drove the Kansas City Chiefs to three fourth-quarter touchdowns to give his team a 28-20 victory over the Houston Oilers.
@@ -543,7 +543,7 @@ And to me, it the other thing that has been proposed, and I've heard this said, 
 
 Now, I feel that if we were, if I were to be asked, and I would tell anybody this feeling, if I were to be asked, well, do you really believe that UFOs exist? My answer to you is very simple.
 
-If you were to take every grain of sand in every beach in the entire world, think of how many grains of sand in one cup. But if you were to take it on every beach in the entire world, that you would not have the number of heavenly bodies in the universe. I counted every grain, and I think that to be true.
+If you were to take every grain of sand in every beach in the entire world, think of how many grains of sand in one cup. But if you were to take it on every beach in the entire world, that you would not have the number of heavenly bodies in the universe by counting every grain, and I think that to be true.
 
 [01:00:44] Art Bell:  
 So the pure mathematics, and I've heard Carl Sagan expand on this. Sure.

@@ -504,7 +504,7 @@ July 5th, the military moves in, cordons off the area, recovers the craft, recov
 
 The same day, Mac Brazel finds his debris field. Sunday, July 6th, Mac Brazel comes in, alerts the Chaves County Sheriff, who in turn calls the Roswell Army Airfield Major Jesse A. Marcel and apparently Captain Sheridan Cavitt, who was in charge of the counterintelligence office, accompanied Brazel back out to the debris field. They spend the July 7th there, Monday, July 7th there. Brazel leaves them on the field. Marcel eventually sends Cavitt back to the base. He stays there until dusk, drives home, shows some of the debris, the metallic debris, to his wife and his son, and then takes it on into the base.
 
-On July military announces they have a flying saucer. “Roswell Airfield captures flying saucer in ranch in Roswell region.” Three or four hours later, General Roger Ramey, commander of the Air Force, announced, “No, no, it's nothing more than a common radar target.” The officers and men at Roswell overreacted to the hysterical times that they were in and misidentified a fairly common weather balloon as a flying disc, and that pretty well shot down the story.
+On July 8th, the military announces they have a flying saucer. “Roswell Airfield captures flying saucer in ranch in Roswell region.” Three or four hours later, General Roger Ramey, commander of the Air Force, announced, “No, no, it's nothing more than a common radar target.” The officers and men at Roswell overreacted to the hysterical times that they were in and misidentified a fairly common weather balloon as a flying disc, and that pretty well shot down the story.
 
 Until Marcel surfaces in 1970, talking to friends and, in fact, a woman who did a college thesis on it about having captured a flying saucer, and then, of course, from that point, UFO researchers became involved with Bill Moore book coming out, I believe, in 1980, detailing part of the Roswell case.
 
@@ -824,7 +824,7 @@ And then, of course, there's all sorts of other types of physical evidence, land
 All right, Kevin. Back to the telephones now on the toll-free line. You're on the air with Kevin Randle. Hi. Hi.
 
 [01:05:18] Caller 7:  
-When you were off the air, you were talking about he was talking about the crash site and then the debris field being 40 miles away. That was the part that was blacked out. When he had the thunderstorm, I was wondering if you had him explain that further.
+When you were off the air, you were talking about he was talking about the crash site and then the debris field being 40 miles away. That was the part that was blacked out. When he had the thunderstorm, I was wondering if you could have him explain that further.
 
 [01:05:32] Art Bell:  
 All right, fine, Kevin. You want to roll back over that one more time?
