@@ -559,10 +559,10 @@ Okay. Anyway, so let's take something, you know, a more abstract trait like musi
 All right. I don't think it makes any difference. Now, for example, I have zero musical talent, Matthew. However, I would report to you this: when I listen to music that I love, I have something that approximates a spiritual experience.
 
 [01:01:30] Matthew Alper:  
-Okay, I fall into a similar category, but again, musicality - it's a complex trait. It's not just one thing. So there's ability to comprehend music. Like there might be someone who's a genius as a music critic, but he'll never play a tune. You know, you give him a guitar, and you might as well give it to my cat.
+Okay, I fall into a similar category, but again, musicality - it's a complex trait. It's not just one thing. So there's ability to comprehend music. Like there might be someone who's a genius as a music critic, but he'll never play a tune. You know, you give him a guitar, and you might as well give it to my cat. So...
 
 [01:01:51] Art Bell:  
-So, but I'm saying it's kind of like a spiritual experience. It really is very close to it. It changes your outlook on life. You can sit and listen to music and go from an angry state to a relaxed state to perhaps even a joyous state.
+But I'm saying it's kind of like a spiritual experience. It really is very close to it. It changes your outlook on life. You can sit and listen to music and go from an angry state to a relaxed state to perhaps even a joyous state.
 
 [01:02:09] Matthew Alper:  
 Okay. Well, I'm not an expert on musical consciousness and musical intelligence, but there are whole books written on it, and they've done the same kind of MRI experiments, and absolutely, music changes the brain.
