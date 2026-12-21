@@ -113,7 +113,7 @@ How are you? Congratulations on your newborn. I haven't talked to you before.
 Seven months old now.
 
 [00:18:00] Caller 2 (Larry):  
-Great. Looking forward to talking to you. You mentioned last night something of your interest in chemical trails.
+Great. I look forward to talking to you. You mentioned last night something of your interest in chemical trails.
 
 [00:18:08] Art Bell:  
 I wasn't on last night.
@@ -900,7 +900,7 @@ Absolutely. I have many times. I think of that all the time. In fact, Art, I nor
 Well, of course there are.
 
 [01:32:03] Whitley Strieber:  
-There are a lot of cases of people disappearing. That happens all the time. It happens to the point where the police are not really very good about investigating cases of adult disappearance, especially if there's family trouble and so forth, but you think about here, and this is a very highly organized society. In Europe, it's highly organized. Most of the world aren't. It's not organized. People just disappear all the time.
+There are a lot of cases of people disappearing. That happens all the time. It happens to the point where the police are not really very good about investigating cases of adult disappearance, especially if there's family trouble and so forth, but you think about here, and this is a very highly organized society, and Europe's highly organized. Most of the world aren't. It's not organized. People just disappear all the time.
 
 [01:32:29] Art Bell:  
 Oh, absolutely correct.
@@ -912,7 +912,7 @@ Absolutely. So there could be, they could be pouring down a hole, down a rabbit 
 Oh yeah, but even in this well organized, well policed society, at least by comparison, people disappear all the time. Never heard from again, Whitley.
 
 [01:32:49] Whitley Strieber:  
-Oh, all the time. All the time. And you know, you think to yourself, in many of these cases, you know, you look at it, and the guy is just someone who's up to their ears in debt, or you know, having terrible family problems, and you figure, well, they just walked out on their life.
+Oh, all the time. All the time. And you know, you think to yourself, in many of these cases, you know, you look at it, and the guy is just someone who's up to their ears in debt, or you know, having terrible family problems, and you figure, well, he just walked out on their life.
 
 [01:33:05] Art Bell:  
 Well, I'm sure there is some of that,
@@ -1317,7 +1317,7 @@ I am so grateful to be able to talk to both of you. And Whitley, your book 2012 
 Oh, thanks.
 
 [02:10:26] Caller 9 (Becky):  
-It's just an absolute. Really, it's close to a lot of people's hearts, and I wanted to ask you: Do you think, in any way, that these things that you guys are calling drones could be manned by something that's more of an energetic being? And I asked this because I have a photograph, and I've already sent it to Coast a couple of days ago, of an actual, looks like a UFO type craft with just many, many orbs with like fireball tails. They look like little, little comets all over the place, and I wonder: Could they possibly be some sort of, you know, little things that came in that little craft?
+It's just an absolute. Really, it's close to a lot of people's hearts, and I wanted to ask you: Do you think, in any way, that these things that you guys are calling drones could be manned by something that's more of an energetic being? And I ask this because I have a photograph, and I've already sent it to Coast a couple of days ago, of an actual, looks like a UFO type craft with just many, many orbs with like fireball tails. They look like little, little comets all over the place, and I wonder: Could they possibly be some sort of, you know, little things that came in that little craft?
 
 [02:11:12] Whitley Strieber:  
 Well, another thing I don't think we understand is the nature of life and what is alive. We think of biological entities as being what's alive, and nothing else is alive.
