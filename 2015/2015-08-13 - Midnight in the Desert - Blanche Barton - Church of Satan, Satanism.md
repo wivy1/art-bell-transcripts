@@ -632,7 +632,7 @@ It does.
 Yeah, I see. I see where you're coming from, and you're not the first person that has presented that idea. You know that the devil is ultimately, you know, the liar, so you can't believe anything he says. But again, I use it as a metaphor for life. I use it as a representative of liberty. And if there was an evil, an absolute evil entity, and you could bring me proof that there was such an evil entity that was somehow fogging my mind, then that would be a very valuable thing to do, but maybe this creature that you're talking about, you know, it could be God just the same, you know. It could be someone like God who's got these people under their control under his control, and these humans are giving me all these all this energy, and I make them worship me, and it doesn't matter to them. I've got it worked so that there's this other guy that I blame all the bad stuff on, and if they worship me and they give me energy, then I get stronger, and you know it doesn't matter if I kill lots of kids or make people hate each other or kill lots of animals, they'll still love me. So you know, I mean, it's I understand where you're coming from, but you know it's a thought experiment that doesn't go very far for me.
 
 [01:18:49] Caller 1 (Matt):  
-Okay, that's a fair answer. And you also you express that you admire cultural and industrial trailblazers, right?
+Okay, that's a fair answer. And you also you expressed that you admired cultural and industrial trailblazers, right?
 
 [01:19:01] Blanche Barton:  
 Oh yes.
@@ -806,7 +806,7 @@ To try to gain money from them, there were also a lot of counselors, religious o
 All right. Very quickly, Leonard on Skype. You're on the air with Blanche.
 
 [01:30:59] Caller 5 (Leonard):  
-Yeah, I called to disagree with Blanche. He says that she says that God makes you do what He wants or do His will. No, you got God gives you freedom, a choice. You can make your own choice. God doesn't force you to do what He wants you to do.
+Yeah, I called to disagree with Blanche. She says that God makes you do what He wants or do His will. No, you got God gives you freedom of choice. You can make your own choice. God doesn't force you to do what He wants you to do.
 
 [01:31:19] Blanche Barton:  
 Well, he threatens you.
@@ -1296,7 +1296,7 @@ Towards the Book of Daniel's, or it's a link towards Babylonian astrology.
 It's a wink.
 
 [02:10:33] Art Bell:  
-If you wanted to link to that, sir, then it links to that. I guess people, you know, make up their own links. I don't know. Indio, California, on the phone. You're on, Blanche. Hello.
+If you wanted to link to that, sir, then it links to that. I guess people, you know, make up their own links. I don't know. Indio, California, on the phone. You're on with Blanche. Hello.
 
 [02:10:47] Caller 14:  
 Hello, Art. Thank you very much.
