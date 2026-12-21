@@ -29,7 +29,7 @@ It's really. You don't no longer think about it.
 Yeah, it's very weird, Whitley. Weird indeed. We've had it here where it's like a yellow gook descended on you, and it takes two or three days, and then our weather forecast people locally figure out what's happened, and it's come from that away. They also from China, yeah. Yeah, they showed deserts going marching right up to the very edge of towns in China where there had never before been deserts.
 
 [00:08:06] Whitley Strieber:  
-The Chinese are, if you can believe this, they have a plan in place to move Beijing if necessary if they are unable to stop the deserts, and the deserts started during the great, this particular desert started during the crazy agricultural lunacy of the Great Leap Forward, back in the fifties and sixties. In the once the desert got underway, it was just there was just never any way to stop it, and it's basically a man-made phenomenon built out of an idiotic ideology and not a lot of science.
+The Chinese are, if you can believe this, they have a plan in place to move Beijing if necessary if they are unable to stop the deserts, and the desert started during the great, this particular desert started during the crazy agricultural lunacy of the Great Leap Forward, back in the fifties and sixties. In the once the desert got underway, it was just there was just never any way to stop it, and it's basically a man-made phenomenon built out of an idiotic ideology and not a lot of science.
 
 [00:08:41] Art Bell:  
 You're telling me they have a plan to move the city of Beijing?
@@ -61,7 +61,7 @@ But you know, you were talking earlier about Ivan and rainfalls. The rainfalls i
 To which many people out there will go, "What are you okay? Then, so what's all this screeching about this global warming baloney?"
 
 [00:10:12] Whitley Strieber:  
-Oh, I know. Well, the reason for it is quite simple. And if you, when you, I have this quick watch on my website on Unknown Country, and if you click on it, one of the first things you can see is the is something that it shows a temperature gradient of the oceans, and off and on all summer, both the North Atlantic and the North Pacific have been much colder than normal, and that's because the great currents that normally drive up that far in the summer are not there. The ocean currents-they're just not strong. And the result is that that we're going to have, by the way, quite a cold winter too. I would think for the same reason.
+Oh, I know. Well, the reason for it is quite simple. And if you, when you, I have this quick watch on my website on Unknown Country, and if you click on it, one of the first things you can see is the is something that it shows a temperature gradient of the oceans, and off and on all summer, both the North Atlantic and the North Pacific have been much colder than normal, and that's because the great currents that normally drive up that far in the summer are not there. They're ocean currents. They're just not strong. And the result is that that we're going to have, by the way, quite a cold winter too. I would think for the same reason.
 
 [00:10:59] Art Bell:  
 A cold winter,
