@@ -317,7 +317,7 @@ But that was just an outline of an idea, and Velikovsky never really drew out al
 
 Now, the result of that was that I actually arrived at a very unified theory of ancient mythology. It's highly Velikovskian, but it's not strictly Velikovskian. I did come to the conclusion that Velikovsky's Venus and Mars scenarios in the 1500 BC time frame, and then the 700 BC time frame, that those have to be reconsidered, and that there is actually something like a myth-making epoch in which the primary themes of myth originated, and this myth-making epoch was prior to the dawn of civilization.
 
-Now, the reason why mentioning this point specifically is this myth-making epoch, I do now firmly believe, can be regarded as the age in which all of the great mythical traditions originated, and that the most traumatic experiences in the history of mankind were involved in this period of time. It was a completely different natural order. The planet Saturn did indeed, exactly as Velikovsky claimed, dominate the sky at that time.
+Now, the reason why I'm mentioning this point specifically is this myth-making epoch, I do now firmly believe, can be regarded as the age in which all of the great mythical traditions originated, and that the most traumatic experiences in the history of mankind were involved in this period of time. It was a completely different natural order. The planet Saturn did indeed, exactly as Velikovsky claimed, dominate the sky at that time.
 
 Now I found some really extraordinary things that I had never anticipated. One, for example, was that in a number of ancient languages, the words in those languages for sun, the- these are words that are translated as sun, such as the Greek Helios or the Latin Sol, or the Assyrian Babylonian Shamash, those words for sun were the names of the planet Saturn in those ancient languages.
 
@@ -368,7 +368,7 @@ Right.
 We were part of a planetary system in which the planet Saturn loomed throughout the age, remembered mythically as the Golden Age. It loomed as an immense body in the sky. It was the ancient sun god, the central luminary of the sky, the universal monarch. Now, if you take any region's ancient traditions of kingship, you trace the lines of kings historically backwards. You eventually reach a mythical first king who is a very luminous figure who is in fact the ancient sun god, and that and that God is the planet Saturn ruling the sky as the universal monarch, considered by every ancient culture as the prototype of kings. That's how powerful this entire experience was on the human imagination.
 
 [00:46:49] Art Bell:  
-Suggesting then what, that it was in an orbit almost similar to ours, very close to Earth, is
+Suggesting then what, that it was in an orbit almost similar to ours, very close to Earth?
 
 [00:46:55] Dave Talbott:  
 Our. Okay, now we have to get to a level of a little bit more specificity. Not only did this ancient sun god dominate the sky, it was motionless. It did not move. Now, as bizarre as it may seem, it does not matter which ancient culture you go to. That culture will place the ancient sun god at the stationary center of the sky. It is the pivot of the celestial revolutions. That means there is only one place in the sky that it could have occupied, and that's the North Celestial Pole. So, however it may have occurred dynamically, the axis of the Earth was magnetically or otherwise fixed on that large, immense orb of Saturn. 
@@ -396,7 +396,7 @@ So I did take the research significantly beyond Velikovsky's seminal work, and i
 And there was a yearning to return. For example, to Saturn's paradisal age, the yearning for paradise, the yearning for the golden age of Saturn. Remember that when Saturn is said to have ruled the world, that was an epoch of cosmic harmony. Every civilization really arose under the hope of recapturing Saturn's golden age. It's a really profound motive that you see expressed in all of the primary activities of the first civilizations: the hope to recapture the age of the universal monarch.
 
 [00:52:03] Art Bell:  
-What would what would Earth have been like, Dave, with Saturn in that position?
+What would Earth have been like, Dave, with Saturn in that position?
 
 [00:52:12] Dave Talbott:  
 Well, I I'm not able to address myself the dynamic issues or the meteorological issues from any scientific vantage point. I can only talk about the apparent themes of a collective recollection. Now, the recollection is it was an age before seasons. It was an age before cosmic cycles. There was no clear distinction of day and night. 
@@ -754,7 +754,7 @@ From Phoenix.
 From Phoenix. All right, go ahead.
 
 [01:14:09] Caller 9:  
-My question is, if Velikovsky was such a renowned scholar before he published this work, what happened that the tables turned that he was vilified for not being a good scholar? How did it not get turned around that people took the work more seriously rather than degrading the scientist?
+My question is, if Velikovsky was such a renowned scholar before he published this work, what happened that the tables turned that he was vilified for not being a good scholar? How did it not get turned around that people took the work more seriously rather than degrading the scientists?
 
 [01:14:27] Art Bell:  
 That's a good question. What, what vilified him, Dave?
@@ -845,7 +845,7 @@ But I should hasten to add that much of the doomsday psychology is rooted in the
 But Dave, that, that bolsters that idea.
 
 [01:20:43] Dave Talbott:  
-I know exactly what you're saying, and I'm not going to dispute the theoretical possibility of catastrophes happening again. And I and I think we just have to leave it as an open question. We do not know of anything at this moment such as a cometary intruder, but what did happen in the past certainly could happen again.
+I know exactly what you're saying, and I'm not going to dispute the theoretical possibility of catastrophes happening again. And I think we just have to leave it as an open question. We do not know of anything at this moment such as a cometary intruder, but what did happen in the past certainly could happen again.
 
 [01:21:05] Art Bell:  
 That's right. All right, on the toll-free line, you're on the air with Dave Talbott. Hi.
@@ -1230,7 +1230,7 @@ And my question was, in your research, did you find anything relating to the Sta
 Oh, good question, actually.
 
 [01:52:12] Dave Talbott:  
-That really is a good question, but unfortunately, no. So the answer- I just, I just never reached that particular subject, and my suspicion is that most everything that is stated in that regard is speculative. But-
+That really is a good question, but unfortunately, no. I just never reached that particular subject, and my suspicion is that most everything that is stated in that regard is speculative. But-
 
 [01:52:28] Art Bell:  
 All right. On the toll-free line, you're on the air with Dave Talbott. Good evening.

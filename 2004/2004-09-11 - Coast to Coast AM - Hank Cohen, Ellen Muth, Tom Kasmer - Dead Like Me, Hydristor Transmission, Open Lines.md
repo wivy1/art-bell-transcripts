@@ -1087,7 +1087,7 @@ Thank you.
 All right, buddy, take care. Yes, indeed. Just an amazing, amazing concept. You know, the whole conceptual thing about Dead Like Me is so different, so very different and intriguing. East of the Rockies, you're on the air. Hi.
 
 [01:13:06] Caller 2 (Dustin):  
-Hi. How you doing?
+Hi. How are you doing?
 
 [01:13:07] Art Bell:  
 Pretty, pretty well, sir. Where are you?
