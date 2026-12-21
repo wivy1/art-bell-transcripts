@@ -509,7 +509,7 @@ Morning, everybody. My guest is one of the best minds, one of the brightest mind
 And once again, Dr. Kaku, welcome back, Doctor. So you're not so optimistic, and I-I don't obviously you're not a financial expert, but I wonder what it's been like for you watching this incredible period of, you know, the last month or two.
 
 [01:21:59] Michio Kaku:  
-Well, you know, in hindsight, things are very predictable, in the sense that every time you have a wave of technology, it eventually creates a bubble, which then bursts, creating a massive depression. It first happened, by the way, in 1850. The coming of the steam-the steam power and the locomotive-created a speculative bubble with regards to locomotive stocks on the London Stock Exchange, leading to a huge crash around 1850 when the bubble burst. But the lesson here is that the railing of Europe took place in the 1870s and 1880s. So the first wave of technology was steam power. The second wave of technology was electrification and the internal combustion engine. The work of Henry Ford and Thomas Edison. That created a huge amount of speculation in the 1920s in automobile stocks and utility stocks, partially leading to the collapse of 1929. But the paving of America took place in the 1950s and 60s. Now we have the accumulation of wealth from high technology, computers, the internet, radio, television. We have all these high tech gizmos, which creates enormous wealth. The wealth has to go someplace. It doesn't, of course, just sit there in somebody's bank. It goes someplace into tulips, real estate, internet stocks. This time we went into real estate, and it crashed. But the lesson there is that the wiring of the world will continue to take place even after the current crash. So that's the third wave of technology. The big question that we scientists are asking now is, what's the fourth wave? There could be a fourth wave that seventy years from now, our grandchildren will experience the next big crash when it crashes. But the fourth wave could be nanotechnology, biotechnology, and artificial intelligence. They could be the next wave, which is just beginning to get off the ground now.
+Well, you know, in hindsight, things are very predictable, in the sense that every time you have a wave of technology, it eventually creates a bubble, which then bursts, creating a massive depression. It first happened, by the way, in 1850. The coming of the steam-the steam power and the locomotive-created a speculative bubble with regards to locomotive stocks on the London Stock Exchange, leading to a huge crash around 1850 when the bubble burst. But the lesson here is that the railing of Europe took place in the 1870s and 1880s. So the first wave of technology was steam power. The second wave of technology was electrification and the internal combustion engine. The work of Henry Ford and Thomas Edison. That created a huge amount of speculation in the 1920s in automobile stocks and utility stocks, partially leading to the collapse of 1929. But the paving of America took place in the 1950s and 60s. Now we have the accumulation of wealth from high technology, computers, the internet, radio, television. We have all these high tech gizmos, which creates enormous wealth. The wealth has to go someplace. It doesn't, of course, just sit there in somebody's bank. It goes someplace into tulips, real estate, internet stocks. This time it went into real estate, and it crashed. But the lesson there is that the wiring of the world will continue to take place even after the current crash. So that's the third wave of technology. The big question that we scientists are asking now is, what's the fourth wave? There could be a fourth wave that seventy years from now, our grandchildren will experience the next big crash when it crashes. But the fourth wave could be nanotechnology, biotechnology, and artificial intelligence. They could be the next wave, which is just beginning to get off the ground now.
 
 [01:24:08] Art Bell:  
 Let me ask you about nanotechnology. Good, you went exactly where I was hoping you would go, and I bet that is the next wave, the next bubble, if you will, and it's going to be very exciting. Is it at this point, Professor, living up to its billing, or is it going to be like the you know the robots, which never quite materialized as we wanted them to, or forecast they would?
@@ -1024,14 +1024,11 @@ The Vatican
 [02:14:15] Michio Kaku:  
 To use the Large Hadron Collider to create antimatter is possible, but it is a very inefficient way to blow up the Vatican, as many physicists have pointed out to Dan Brown. Dynamite and a simple hydrogen bomb would do the trick.
 
-[02:14:31] Art Bell:  
-You
-
 [02:14:31] Michio Kaku:  
-Don't need the Large
+You don't need the Large Hadron Collider.
 
 [02:14:32] Art Bell:  
-Hadron. The Vatican is rather small, actually.
+The Vatican is rather small, actually.
 
 [02:14:34] Michio Kaku:  
 Yeah, the amount of antimatter created by the Large Hadron Collider is extremely tiny. Again, you couldn't light a light bulb with the antimatter coming out of the Large Hadron Collider. It's a very thin beam of antimatter that'll be produced.
@@ -1070,7 +1067,7 @@ I was going to ask, Professor, there's actually quite a bit of controversy about
 Well, the winds will be solar winds. We would be hit with much more cosmic rays and solar winds than in the past, and there'd be much more radiation as a consequence. And again, we're talking about these slips happening on a scale of hundreds of thousands of years. But it turns out that we are due for one. The magnetic field is weakening around the Earth again, very slowly. We're talking about centuries to millennia before we have to worry about this. But our descendants will have to worry about the fact they may have to go underground temporarily when this happens.
 
 [02:17:08] Art Bell:  
-Yes, would leave us wide open to a blast from the sun, would it not?
+Yes, it would leave us wide open to a blast from the sun, would it not?
 
 [02:17:12] Michio Kaku:  
 That's right. And every 11 years, we get hit with the sunspot cycle when its magnetic field flips every 11 years.

@@ -550,7 +550,7 @@ And he died, and it's a gruesome scene. But that's like us. I mean, that you hav
 Well, we live in this world of the 24-hour news cycle, and then everything gets forgotten.
 
 [01:31:37] Richard Dolan:  
-Twenty-four hour news propaganda cycle. It's really, I think, designed to pacify most of us. It's my opinion. Mark and Miley Cyrus's twerking is the headline.
+Our news propaganda cycle. It's really, I think, designed to pacify most of us. It's my opinion. Mark and Miley Cyrus's twerking is the headline.
 
 [01:31:47] Art Bell:  
 Twerking.
