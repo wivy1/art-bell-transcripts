@@ -431,7 +431,7 @@ They're still doing it today, and and we we now have so many of these artificial
 Lake Havasu.
 
 [00:51:20] Robert Ghost Wolf:  
-Yes, and and they're questioning their own sanity about it, and it's that everything here. If we go back to the indigenous understanding, let's call it the indigenous understanding, because native people that I speak about and indigenous people that I speak about are not just what we stereotype as the Indian. It's not necessarily dancers with wolves in that image. What we're dealing with is the indigenous people of the globe who still hold the original teachings, the memory of the original teachings that they have perpetuated well over ten thousand years. Well over.
+Yes, and and they're questioning their own sanity about it, and it's that everything here. If we go back to the indigenous understanding, let's call it the indigenous understanding, because native people that I speak about and indigenous people that I speak about are not just what we stereotype as the Indian. It's not necessarily dancers with wolves in that image. What we're dealing with is the indigenous people of the globe who still hold the original teachings, the memory of the original teachings that they have perpetuated well over ten thousand years. Well over ten thousand years.
 
 [00:51:53] Art Bell:  
 Well, it doesn't surprise me that, as you suggest, that technology is still being experimented with. If the original story was true, and I believe the photo of the experiment did indeed occur, I've always felt that nobody would just file that technology away and stop playing with it. So, you think that things are literally almost sort of blinking in and out?

@@ -523,7 +523,7 @@ Physically, they have done things to me that have caused me pain, but I have not
 You sound like my dentist. No, no. How much pain?
 
 [00:37:37] Michelle LaVigne:  
-Enough pain that I've been in tears. often though I found that when I'm if they're doing something that hurts me, if I tell them they're doing something that hurts me, I tell them it hurts. They stop the pain. They might not stop the procedure, but they do something to numb me from not feeling the pain.
+Enough pain that I've been in tears. often though I found that when I'm if they're doing something that hurts me, if I tell them they're doing something that hurts me, if I tell them that it hurts, they stop the pain. They might not stop the procedure, but they do something to numb me from not feeling the pain.
 
 [00:37:55] Art Bell:  
 Well, that's better than my dentist most times. All right. Actually, I'm cool to her. She's very nice. She's a pain-free dentist and very nice lady.
