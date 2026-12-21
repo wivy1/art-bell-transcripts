@@ -638,7 +638,13 @@ So it's a complex thing, no doubt. We're in the middle of unraveling the human g
 2001\.
 
 [00:55:16] Art Bell:  
-2001\. They originally planned on 2003, but they're way ahead of schedule. So they're going to unravel the human genome. They will then be able to diagnose much disease and much behavior and all sorts of things about us. Well, it's going to be Gattaca. That's absolutely for sure. Everything that was in that movie will come to pass. But then, when they take the next step and they begin to be able to manipulate that which they now understand, then, then all kinds of things would begin to be possible. Ordering your body, for example, to grow a new limb. Yes. A new liver. Yes. You could actually order your body to change your eye color, if you like, or your hair color, or your facial features. If this discovery was made and implemented before those of us in our fifties now finally die, what about even the far out possibility of ordering our bodies to get younger?
+2001\. They originally planned on 2003, but they're way ahead of schedule. So they're going to unravel the human genome. They will then be able to diagnose much disease and much behavior and all sorts of things about us.
+
+[00:55:28] Ronald Klatz:  
+Well, it's going to be Gattaca. That's absolutely for sure. Everything that was in that movie will come to pass.
+
+[00:55:34] Art Bell:  
+But then, when they take the next step and they begin to be able to manipulate that which they now understand, then, then all kinds of things would begin to be possible. Ordering your body, for example, to grow a new limb. Yes. A new liver. Yes. You could actually order your body to change your eye color, if you like, or your hair color, or your facial features. If this discovery was made and implemented before those of us in our fifties now finally die, what about even the far out possibility of ordering our bodies to get younger?
 
 [00:56:24] Ronald Klatz:  
 Not far out at all, Art. There are at least five technologies that are on the horizon right now. Some of them closer than others.
